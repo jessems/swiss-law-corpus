@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/1832/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/2123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.01.2016)
+Vom 21.02.2008 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -236,8 +236,12 @@ beschliesst:[^2]
 
 - a. bei Einwilligung der oder des Berechtigten;
 - b. mit schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im Sinne des Artikels 321 Ziffer 2 StGB;
-- c. bei der Verfolgung ihrer wirtschaftlichen Interessen bei unbezahlten Rechnungen aus ihren Behandlungen gegenüber den gesetzlich vorgesehenen Instanzen;
+- c. \* zur Durchsetzung von Forderungen aus dem Behandlungsverhältnis gegenüber den gesetzlich vorgesehenen Instanzen;
 - d. gegenüber der Strafverfolgungsbehörde in Bezug auf Wahrnehmungen, die auf ein verübtes oder drohendes Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
+- e. \* zur Verteidigung in zivil- und strafrechtlichen Verfahren sowie in Verfahren medizinischer Staatshaftung;
+- f. \* gegenüber der bei medizinischen Massnahmen vertretungsberechtigten Person gemäss Art. 378 ZGB[^4];
+- g. \* gegenüber den in § 45 Abs. 2 und 3 erwähnten Bezugs- und Fachpersonen während der jeweiligen Behandlungsdauer;
+- h. \* gegenüber der für das Bedrohungsmanagement zuständigen Stelle betreffend Personen mit einer erhöhten, gegen andere Personen gerichteten Gewaltbereitschaft, wenn Gewalt konkret angedroht oder in anderer Weise in Aussicht gestellt worden ist und die physische, psychische oder sexuelle Integrität anderer Personen schwer beeinträchtigen würde.
 
 ###### § 23 Meldepflicht
 
@@ -364,7 +368,8 @@ beschliesst:[^2]
 
 <sup>2</sup> Ausgenommen sind:
 
-- a. Spitäler und Heime der Spital- und Pflegheimliste;
+- a. \* Spitäler;
+- a.<sup>bis</sup> \* Institutionen, welche über eine Betriebsbewilligung nach dem Altersbetreuungs- und Pflegegesetz verfügen;
 - b. Institutionen, welche über eine Betriebsbewilligung einer Bundesbehörde verfügen.
 
 ###### § 38 Voraussetzungen
@@ -380,7 +385,7 @@ beschliesst:[^2]
 
 <sup>3</sup> Die Bewilligung wird unter folgenden besonderen fachlichen Voraussetzungen erteilt:
 
-- a. an Organisationen der spitalexternen Krankenpflege (Spitex), wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen;
+- a. \* …
 - b. an Geburtshäuser, wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen;
 - c. an medizinischen Laboratorien und Blutspendedienste, wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen, soweit das Bundesrecht nicht etwas anderes vorsieht;
 - d. an Krankentransport- und Rettungsunternehmen, wenn sie gesamtschweizerisch anerkannten Qualitätsanforderungen entsprechen.
@@ -470,14 +475,14 @@ beschliesst:[^2]
 
 ###### § 45 Auskünfte
 
-<sup>1</sup> Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren ausdrücklichen Zustimmung erteilt werden.
+<sup>1</sup> Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren ausdrücklicher Zustimmung erteilt werden. \*
 
 <sup>2</sup> Sofern aus den Umständen nicht auf einen Geheimhaltungswillen der Patientin oder des Patienten geschlossen werden muss, wird die Zustimmung vermutet für:
 
 - a. Auskünfte an Bezugspersonen;
 - b. medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die Behandlung und Betreuung unmittelbar übernehmen.
 
-<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen in 1. Linie die Lebenspartnerin oder der Lebenspartner sowie in 2. Linie die nächsten Verwandten.
+<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen die Personen gemäss Art. 378 Absatz 1 ZGB[^5]. \*
 
 <sup>4</sup> Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
 
@@ -518,11 +523,11 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
 
-- a. über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz[^4] genügt;
+- a. über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz[^6] genügt;
 - b. über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
 - c. über ein geeignetes Qualitätssicherungssystem verfügt.
 
-<sup>2</sup> Der Regierungsrat regelt die fachlichen und betrieblichen Voraussetzungen für die Erteilung der Bewilligungen im Einzelnen, soweit sich diese nicht aus dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz[^5].
+<sup>2</sup> Der Regierungsrat regelt die fachlichen und betrieblichen Voraussetzungen für die Erteilung der Bewilligungen im Einzelnen, soweit sich diese nicht aus dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz[^7].
 
 <sup>3</sup> Die Direktion kann die Dauer und den Umfang einer Bewilligung einschränken.
 
@@ -703,7 +708,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Der Kanton führt periodisch Kurse für die kommunalen Pilzkontrolleurinnen und - Pilzkontrolleure durch.
 
-###### § 75a \* Inkonvenienzentschädigung für Hebammen[^6]
+###### § 75a \* Inkonvenienzentschädigung für Hebammen[^8]
 
 <sup>1</sup> Der Kanton richtet an selbständig tätige Hebammen eine Inkonvenienzentschädigung für geleistete Bereitschaftsdienste bei Hausgeburten und ambulanten Wochenbettbetreuungen aus.
 
@@ -731,15 +736,7 @@ beschliesst:[^2]
 
 # 7.7 Besondere Aufgaben der Gemeinden
 
-###### § 79 Spitex
-
-<sup>1</sup> Die Gemeinden stellen die Koordination und das Angebot der spitalexternen Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der Leistungsbezüger.
-
-<sup>2</sup> Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die Sozialversicherungen als Pflichtleistungen vergütet werden, die erforderlichen Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie die Tages- und Nachtangebote.
-
-<sup>3</sup> Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen als verbindlich erklären.
-
-<sup>4</sup> Die Gemeinden vollziehen die Übergangsbestimmung zu Art. 101<sup>bis</sup> gemäss Ziffer 24 des Bundesgesetzes vom 6. Oktober 2006[^7] über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen die daraus entstehenden Kosten.
+###### § 79 \* …
 
 ###### § 80 Lokale Gesundheitspolizei
 
@@ -784,32 +781,32 @@ beschliesst:[^2]
 
 ###### § 85a \* Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes
 
-<sup>1</sup> Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Absatz 2 Buchstaben a oder b der Verordnung vom 15. November 1977[^8] über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Absatz 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Absatz 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten dieses Gesetzes behält.
+<sup>1</sup> Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Absatz 2 Buchstaben a oder b der Verordnung vom 15. November 1977[^9] über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Absatz 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Absatz 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten dieses Gesetzes behält.
 
 ###### § 86 Änderung des Spitalgesetzes
 
-<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976[^9] wird wie folgt geändert: ...[^10]
+<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976[^10] wird wie folgt geändert: ...[^11]
 
 ###### § 87 Änderung des Umweltschutzgesetzes
 
-<sup>1</sup> Das Umweltschutzgesetz vom 27. Februar 1991[^11] wird wie folgt geändert: ...[^12]
+<sup>1</sup> Das Umweltschutzgesetz vom 27. Februar 1991[^12] wird wie folgt geändert: ...[^13]
 
 ###### § 88 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a. das Gesundheitsgesetz vom 10. Dezember 1973[^13];
-- b. das Epidemiendekret vom 3. Juni 1983[^14].
+- a. das Gesundheitsgesetz vom 10. Dezember 1973[^14];
+- b. das Epidemiendekret vom 3. Juni 1983[^15].
 
 ###### § 89 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^15].
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^16].
 
 GS 36.0808
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3069)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3837)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -844,6 +841,19 @@ GS 36.0808
 | 01.12.2016 | 01.01.2016 | § 75a | eingefügt | GS 2017.015 |
 | 01.12.2016 | 01.01.2016 | § 85 | aufgehoben | GS 2017.015 |
 | 01.12.2016 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2017.015 |
+| 28.09.2017 | 01.01.2018 | § 22 Abs. 2, Bst. c. | geändert | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 22 Abs. 2, Bst. e. | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 22 Abs. 2, Bst. f. | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 22 Abs. 2, Bst. g. | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 22 Abs. 2, Bst. h. | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 45 Abs. 1 | geändert | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 45 Abs. 3 | geändert | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.072 |
+| 16.11.2017 | 01.01.2018 | § 37 Abs. 2, Bst. a. | geändert | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 37 Abs. 2, Bst. a.<sup>bis</sup> | eingefügt | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 38 Abs. 3, Bst. a. | aufgehoben | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 79 | aufgehoben | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.005 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -853,6 +863,11 @@ GS 36.0808
 | § 6 Abs. 1, Bst. a. | 25.04.2013 | 01.01.2014 | aufgehoben | GS 38.231 |
 | § 6 Abs. 1, Bst. e. | 25.04.2013 | 01.04.2013 | aufgehoben | GS 38.231 |
 | § 17 Abs. 3 | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
+| § 22 Abs. 2, Bst. c. | 28.09.2017 | 01.01.2018 | geändert | GS 2017.072 |
+| § 22 Abs. 2, Bst. e. | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
+| § 22 Abs. 2, Bst. f. | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
+| § 22 Abs. 2, Bst. g. | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
+| § 22 Abs. 2, Bst. h. | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
 | § 23 Abs. 2 | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
 | § 27 Abs. 4 | 25.04.2013 | 01.01.2013 | geändert | GS 38.231 |
 | § 27 Abs. 5 | 25.04.2013 | 01.01.2013 | geändert | GS 38.231 |
@@ -860,15 +875,21 @@ GS 36.0808
 | § 32 | 25.04.2013 | 01.04.2013 | totalrevidiert | GS 38.231 |
 | § 33 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.231 |
 | § 36 | 17.11.2011 | 01.01.2012 | totalrevidiert | GS 37.876 |
+| § 37 Abs. 2, Bst. a. | 16.11.2017 | 01.01.2018 | geändert | GS 2018.005 |
+| § 37 Abs. 2, Bst. a.<sup>bis</sup> | 16.11.2017 | 01.01.2018 | eingefügt | GS 2018.005 |
+| § 38 Abs. 3, Bst. a. | 16.11.2017 | 01.01.2018 | aufgehoben | GS 2018.005 |
 | § 40a | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.876 |
 | § 43 | 08.03.2012 | 01.01.2013 | totalrevidiert | wg. GS 37.893 |
 | § 43a | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.876 |
 | § 43b | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.876 |
 | § 43c | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.876 |
+| § 45 Abs. 1 | 28.09.2017 | 01.01.2018 | geändert | GS 2017.072 |
+| § 45 Abs. 3 | 28.09.2017 | 01.01.2018 | geändert | GS 2017.072 |
 | § 46a | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.876 |
 | § 62 | 08.03.2012 | 01.01.2013 | totalrevidiert | wg. GS 37.893 |
 | § 68 Abs. 2 | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 75a | 01.12.2016 | 01.01.2016 | eingefügt | GS 2017.015 |
+| § 79 | 16.11.2017 | 01.01.2018 | aufgehoben | GS 2018.005 |
 | § 80 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 80 Abs. 1, Bst. a. | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
 | § 80 Abs. 1, Bst. b. | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
@@ -878,19 +899,22 @@ GS 36.0808
 | § 85a | 25.04.2013 | 01.04.2013 | eingefügt | GS 38.231 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 | Anhang 1 | 01.12.2016 | 01.01.2016 | Inhalt geändert | GS 2017.015 |
+| Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.072 |
+| Anhang 1 | 16.11.2017 | 01.01.2018 | Inhalt geändert | GS 2018.005 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
 [^3]: SR 811.11
-[^4]: SR 812.21
-[^5]: SR 812.21
-[^6]: Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a auf § 75a, siehe S. 3 von GS 2017.015.
-[^7]: Bbl 2006 8341
-[^8]: GS 26.597, SGS 917
-[^9]: GS 26.187, SGS 930
-[^10]: GS 36.831
-[^11]: GS 30.787, SGS 780
-[^12]: GS 36.832
-[^13]: GS 25.379, SGS 901
-[^14]: GS 28.499, SGS 961.1
-[^15]: Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
+[^4]: SR 210
+[^5]: SR 210
+[^6]: SR 812.21
+[^7]: SR 812.21
+[^8]: Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a auf § 75a, siehe S. 3 von GS 2017.015.
+[^9]: GS 26.597, SGS 917
+[^10]: GS 26.187, SGS 930
+[^11]: GS 36.831
+[^12]: GS 30.787, SGS 780
+[^13]: GS 36.832
+[^14]: GS 25.379, SGS 901
+[^15]: GS 28.499, SGS 961.1
+[^16]: Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
