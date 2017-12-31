@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.100"
 title: "Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/41298/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/41304/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7899"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 830.100
 
 Legge concernente l'Assicurazione fabbricati nel Cantone
-dei Grigioni (Legge sull'Assicurazione fabbricati; LAFab)
-del 15 giugno 2010 (stato 1 gennaio 2011)
+dei Grigioni (Legge sull'Assicurazione fabbricati, LAFab)
+del 15 giugno 2010 (stato 1 gennaio 2018)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 31 e 85 cpv. 4 della Costituzione cantonale2),
@@ -55,18 +55,14 @@ pagina 471
 Art. 3
 Obbligo e monopolio
 1
-Tutti i fabbricati del Cantone sono assicurati presso l'Assicurazione fabbricati per i
-rischi secondo la presente legge e non possono essere assicurati per questi rischi
-presso altre assicurazioni.
+I fabbricati nel Cantone in conformità all'articolo 13 sono assicurati presso l'Assicurazione fabbricati per i rischi secondo la presente legge e non possono essere assicurati per questi rischi presso altre assicurazioni. *
 
 2. Organizzazione
 Art. 4
 Vigilanza
 1
 Il Governo è competente in particolare per:
-a)
-la nomina dei membri della commissione amministrativa e la nomina della
-presidenza;
+a) * la nomina dei membri della commissione amministrativa nonché la designazione della presidenza e della vicepresidenza;
 b)
 la nomina dell'ufficio di revisione;
 c)
@@ -125,6 +121,16 @@ emanazione di direttive complementari sull'organizzazione e l'esercizio
 dell'Assicurazione fabbricati;
 emanazione di direttive complementari all'ordinanza della legge sull'Assicurazione fabbricati.
 
+Art. 6a *
+Durata della carica e della funzione
+1
+La durata della carica dei membri della commissione amministrativa è di quattro
+anni. I membri sono rieleggibili.
+2
+La durata della funzione ammonta al massimo a 12 anni, in casi eccezionali motivati a 16 anni.
+3
+Se sono dati motivi gravi, il Governo può destituire in ogni momento un membro
+della commissione amministrativa.
 Art. 7
 Direzione
 1
@@ -140,6 +146,12 @@ giuridica.
 2
 Esso controlla se la contabilità e il conto annuale corrispondono ai requisiti legali e
 presenta rapporto alla commissione amministrativa e al Governo.
+Art. 8a *
+Ricusa
+1
+Un membro di un organo dell'Assicurazione fabbricati deve ricusarsi se le circostanze lo fanno apparire prevenuto.
+2
+Su questioni di ricusa decide l'organo escludendo il membro interessato.
 Art. 9
 Responsabilità
 1
@@ -154,11 +166,15 @@ Rischi assicurati
 I fabbricati sono assicurati contro i danni dovuti a:
 a)
 incendio, fumo, calore;
+3
+
+830.100
 b)
-fulmine;
 c)
-esplosione;
 d)
+
+fulmine;
+esplosione;
 caduta di aeromobili, merci aviotrasportate e altri corpi volanti, nella misura
 in cui l'obbligo di risarcimento non spetti a terzi; in questo caso i diritti dei
 danneggiati vengono fatti valere dall'Assicurazione fabbricati a proprie spese.
@@ -178,17 +194,13 @@ a)
 tempesta;
 b)
 grandine;
-3
-
-830.100
 c)
 piene e inondazioni;
 d)
 valanghe;
 e)
 pressione della neve;
-f)
-caduta di massi, frane e smottamenti.
+f) * caduta di massi, frane, sprofondamenti e smottamenti.
 2
 Non sono assicurati i danni
 a)
@@ -219,31 +231,26 @@ Il Governo può autorizzare l'Assicurazione fabbricati a stipulare contratti o a
 intercantonali oppure ad adottare altri provvedimenti adeguati che permettano, con
 un premio adeguato, di includere del tutto o in parte nella copertura assicurativa danni conformemente al capoverso 1.
 
+4
+
+830.100
 4. Oggetto ed estensione dell'assicurazione
 Art. 13
 Fabbricati assicurati
 1
-Sono fabbricati ai sensi della presente legge opere di costruzione coperte e permanenti, con spazi utilizzabili.
+Sono fabbricati ai sensi della presente legge le costruzioni permanenti, ben ancorate al terreno, coperte e adatte ad accogliere persone, animali o cose, realizzate secondo le regole dell'arte edilizia. *
 2
 Il Governo stabilisce quali parti e infrastrutture sono assicurate insieme al fabbricato.
 3
 Non sono assicurati:
-a)
-edifici alpestri, stalle e capanne che si trovano fuori delle località e che distano
-oltre 100 metri dal più vicino fabbricato soggetto all'obbligo di assicurazione;
+a) * …
 b)
 i fabbricati che non raggiungono il valore minimo fissato dal Governo.
 Art. 14
 Convenzioni
 1
-L'Assicurazione fabbricati può assicurare contro le conseguenze di incendi e danni
-della natura oggetti simili a fabbricati e fabbricati esclusi dall'obbligo di assicurazione conformemente all'articolo 13 capoverso 3.
-
-4
-
-830.100
+…*
 2
-
 Gli assicurati possono convenire con l'Assicurazione fabbricati una franchigia per
 ogni fabbricato pari ad al massimo il due percento del valore del fabbricato, tuttavia
 al massimo fino a un importo stabilito dal Governo, con una riduzione del premio.
@@ -252,13 +259,13 @@ Sono escluse le assicurazioni per fabbricati in costruzione.
 L'Assicurazione fabbricati può inoltre assicurare le spese d'intervento dei pompieri
 a carico dei comuni e assumersi fino a un terzo del premio complessivo.
 4
-Le convenzioni conformemente ai capoversi da 1 a 3 possono essere disdette da entrambe le parti. Per il resto ad esse si applicano per analogia le disposizioni della
-presente legge.
+…*
 Art. 15
-Provvedimenti in caso di rischio particolare
 1
-In caso di nuove costruzioni e di ampliamenti, in caso di ampie trasformazioni nonché di danni considerevoli, l'Assicurazione fabbricati può esigere che i fabbricati in
-questione vengano protetti da probabili rischi di danni della natura, con misure adeguate e tali da poter essere pretese.
+…*
+
+Provvedimenti in caso di rischio particolare
+
 Art. 16
 Esclusione dall'assicurazione
 1
@@ -276,30 +283,33 @@ nuovo, il fabbricato viene escluso da singoli rischi di danni della natura.
 In caso di esclusione totale o parziale, i diritti dei creditori ipotecari conformemen te all'articolo 43 rimangono garantiti per una durata di al massimo un anno
 dall'esclusione.
 
+5
+
+830.100
+5
+
+L'esclusione di un fabbricato dalla copertura assicurativa e la riammissione di un
+fabbricato alla copertura assicurativa devono essere comunicate al proprietario e ai
+creditori ipotecari tramite una decisione. In base alla decisione cresciuta in giudica to, l'esclusione relativa al fondo interessato va menzionata nel registro fondiario. Al
+momento della riammissione, la menzione va cancellata. *
+
 5. Rapporto di assicurazione
 Art. 17
 Inizio e fine dell'assicurazione
 1
-Nuove costruzioni, costruzioni annesse, ampliamenti e trasformazioni di fabbricati
-assicurati obbligatoriamente presso l'Assicurazione fabbricati, nonché rinnovamenti
-importanti di tali fabbricati sono assicurati con il rilascio della licenza edilizia a un
-valore crescente dall'inizio dei lavori di costruzione. Gli oggetti simili a fabbricati e i
-fabbricati esclusi dall'assicurazione sono assicurati a partire dalla conferma di copertura dell'Assicurazione fabbricati. I comuni informano senza indugio l'Assicurazione
-fabbricati in merito alle licenze edilizie rilasciate.
-
-5
-
-830.100
+Nuove costruzioni, costruzioni annesse, ampliamenti e trasformazioni importanti di
+fabbricati assicurati presso l'Assicurazione fabbricati, nonché rinnovamenti importanti di tali fabbricati sono assicurati dopo il rilascio della licenza edilizia dall'inizio
+dei lavori di costruzione a un valore crescente in funzione dell'avanzamento dei la vori. I comuni informano senza indugio l'Assicurazione fabbricati in merito al rilascio della licenza edilizia e l'Ufficio per le valutazioni immobiliari in merito al col laudo. *
 2
-
 Costruzioni non soggette ad autorizzazione o realizzate senza licenza edilizia sono
 assicurate a partire dalla conferma di copertura dell'Assicurazione fabbricati o dalla
-notifica per la stima ufficiale.
+notifica per la valutazione ufficiale. *
 3
 L'assicurazione si estingue con la demolizione del fabbricato o in seguito a un danno totale.
 4
-Se dopo la stima il valore del fabbricato si è notevolmente ridotto a seguito di un
-danno parziale, si procede a una riduzione proporzionale del valore di assicurazione.
+Se dopo la valutazione ufficiale il valore del fabbricato si è notevolmente ridotto a
+seguito di un danno parziale, si procede a una riduzione proporzionale del valore di
+assicurazione. *
 Art. 18
 
 Valore di assicurazione
@@ -321,26 +331,33 @@ vendita del materiale da costruzione, se quest'ultimo supera le spese di demoliz
 Per motivi importanti, l'Assicurazione fabbricati può escludere un fabbricato
 dall'assicurazione al valore a nuovo e assicurarlo al valore attuale, oppure convenire
 con il proprietario una somma d'assicurazione fissa.
-Art. 19
-2. Accertamento
-1
-L'Ufficio delle stime accerta su incarico dell'Assicurazione fabbricati i dati deter minanti per l'assicurazione.
-2
-Per il rilevamento dei dati, l'Assicurazione fabbricati indennizza l'Ufficio delle stime in base ad aliquote riferite alle prestazioni.
-3
-L'Assicurazione fabbricati può ammettere senza stima ufficiale nell'assicurazione
-piccole costruzioni e può stabilire il nuovo valore di assicurazione in caso di trasformazioni e rinnovi che accrescono il valore senza superare il 15 percento del valore a
-nuovo dell'ultima stima ufficiale, tuttavia fino a un importo massimo fissato dal Go verno.
-Art. 20
-3. Indicizzazione
-1
-I valori di assicurazione vengono adeguati ogni anno all'evoluzione dei costi di costruzione, senza una stima.
-2
-Sono esclusi dall'indicizzazione le somme di assicurazione fisse convenute e i valori di demolizione.
 
 6
 
 830.100
+Art. 19
+2. Accertamento
+1
+L'Ufficio per le valutazioni immobiliari accerta su incarico dell'Assicurazione fabbricati i dati determinanti per l'assicurazione. *
+2
+Per il rilevamento dei dati, l'Assicurazione fabbricati indennizza l'Ufficio per le valutazioni immobiliari in base ad aliquote riferite alle prestazioni. *
+3
+…*
+4
+In caso di costruzioni annesse, trasformazioni, rinnovi e ampliamenti che accrescono il valore, il nuovo valore di assicurazione può essere stabilito senza valutazione
+ufficiale: *
+a)
+se le spese non superano un importo stabilito dal Governo;
+b)
+se le spese non superano una percentuale stabilita dal Governo del valore a
+nuovo secondo l'ultima valutazione ufficiale, tuttavia al massimo un importo
+stabilito dal Governo.
+Art. 20
+3. Indicizzazione
+1
+I valori di assicurazione vengono adeguati ogni anno all'evoluzione dei costi di costruzione senza una valutazione ufficiale. *
+2
+Sono esclusi dall'indicizzazione le somme di assicurazione fisse convenute e i valori di demolizione.
 Art. 21
 Trasmissione di dati
 1
@@ -350,14 +367,40 @@ gratuitamente a disposizione dell'Assicurazione fabbricati i dati dei fabbricati
 L'Assicurazione fabbricati comunica gratuitamente ai comuni, agli uffici del registro fondiario e agli uffici cantonali i dati che necessitano per adempiere ai loro
 compiti.
 3
-L'Assicurazione fabbricati rende accessibili all'Ufficio delle stime tramite procedura di richiamo i dati necessari per l'adempimento del mandato.
+L'Assicurazione fabbricati rende accessibili all'Ufficio per le valutazioni immobi liari e agli organi elencati nel capoverso 2 tramite procedura di richiamo i dati necessari per l'adempimento del mandato. *
 Art. 22
 Obblighi degli assicurati
 1
-Gli assicurati devono comunicare entro un mese all'Assicurazione fabbricati ogni
-modifica importante dell'utilizzazione che comporti una modifica del rischio di danno.
+…*
 2
-Essi devono adottare provvedimenti che possono essere pretesi per prevenire i danni.
+Gli assicurati devono adottare i provvedimenti per prevenire i danni e le misure
+precauzionali del caso che si possono pretendere. *
+
+7
+
+830.100
+5a. Prevenzione dei danni della natura *
+Art. 22a *
+Misure di prevenzione
+1
+In caso di nuove costruzioni e di ampliamenti, in caso di ampie trasformazioni nonché di danni considerevoli, l'Assicurazione fabbricati può esigere che i fabbricati in
+questione vengano protetti da probabili rischi di danni della natura tramite misure
+sostenibili.
+Art. 22b *
+Contributi
+1
+Al fine di ridurre il rischio di danni della natura, l'Assicurazione fabbricati può versare contributi una tantum fino a un importo pari al 40 per cento delle spese computabili derivanti da misure di prevenzione facoltative relative a fabbricati esistenti e
+agli immediati dintorni, se:
+a)
+non si tratta di lavori di ampliamento;
+b)
+i fabbricati non sono situati nella zona di pericolo rossa;
+c)
+la situazione di pericolo di fondi confinanti non viene aggravata.
+2
+I contributi possono essere concessi per misure di protezione dei fabbricati relative
+a oggetti singoli nonché a più fabbricati (protezione dei fabbricati coordinata). Le
+misure di protezione dei fabbricati devono garantire un livello di protezione equivalente a quello fornito dalle misure singole da sostituire.
 
 6. Finanziamento
 Art. 23
@@ -386,12 +429,13 @@ c)
 finanziare le spese per i provvedimenti di prevenzione e lotta contro i danni;
 d)
 accumulare riserve conformemente all'articolo 30.
-3
-In caso di buon andamento degli affari, il Governo può concedere sconti sui premi.
-
-7
+8
 
 830.100
+3
+
+In caso di buon andamento degli affari, il Governo può concedere sconti sui premi.
+
 Art. 25
 2. Premi parziali
 1
@@ -408,11 +452,21 @@ Se un fabbricato in parte non viene assicurato oppure viene parzialmente o total
 2
 In caso di esclusione completa dall'assicurazione, il premio e la tassa di prevenzione sono dovuti per intero ancora per un anno a contare dall'esclusione, se esistono
 debiti ipotecari.
+Art. 26a *
+3a. Debitori del premio
+1
+La fattura del premio deve essere saldata da chi al momento dell'emissione della
+fattura è proprietario del fabbricato.
+2
+In caso di proprietà per piani, la comunione dei proprietari per piani è debitrice del
+premio.
+3
+Il premio per l'assicurazione di fabbricati in costruzione è dovuto da chi è proprietario del fabbricato al momento della valutazione ufficiale.
 Art. 27
 4. Garanzia dei premi
 1
-Le fatture dei premi (premio e tassa di prevenzione) sono parificate a una sentenza
-esecutiva ai sensi della legge federale sulla esecuzione e sul fallimento.
+Le fatture dei premi definitive (premio e tassa di prevenzione) sono parificate a una
+sentenza esecutiva ai sensi della legge federale sulla esecuzione e sul fallimento. *
 2
 Per i premi e le tasse di prevenzione esiste un'ipoteca legale a carico del fondo, ai
 sensi della legge d'introduzione al Codice civile svizzero.
@@ -426,7 +480,11 @@ I premi e le tasse di prevenzione non riscossi o riscossi ingiustamente dall'Ass
 corso e per i cinque anni precedenti.
 2
 Il termine di prescrizione inizia a decorrere con la comunicazione relativa all'inizio
-dei lavori, con la nuova stima o con la modifica dell'utilizzazione.
+dei lavori o con la nuova valutazione ufficiale. *
+
+9
+
+830.100
 Art. 29
 Accantonamenti
 1
@@ -438,10 +496,6 @@ L'Assicurazione fabbricati accumula un fondo di riserva, fino a quando tale fond
 non ha raggiunto il cinque per mille del capitale assicurato.
 2
 Per quanto riguarda gli investimenti non è assoggettata al diritto in materia di appalti pubblici.
-
-8
-
-830.100
 Art. 31
 Riassicurazione
 1
@@ -459,7 +513,8 @@ accantonamenti assicurativi, agli accantonamenti per i rischi d'investimento, al
 Art. 33
 Obblighi del danneggiato
 1
-Dopo la scoperta, i danni vanno notificati senza indugio all'Assicurazione fabbricati. Diritti notificati con ritardo vengono negati o ridotti, se così facendo si è compro messo l'accertamento del danno. I diritti non notificati entro due anni sono perenti.
+Dopo la scoperta, i danni vanno notificati senza indugio all'Assicurazione fabbricati. Diritti notificati con ritardo vengono negati o ridotti, se così facendo si è compro messo l'accertamento del danno. I diritti non notificati entro due anni dal verificarsi
+del danno sono perenti. *
 2
 I danneggiati sono tenuti a provvedere alla riduzione del danno. Se questo obbligo
 viene violato in modo colpevole, l'Assicurazione fabbricati può ridurre la prestazione assicurativa.
@@ -474,6 +529,9 @@ L'Assicurazione fabbricati accerta il danno a proprie spese.
 Per determinare la causa di un incendio e il colpevole si deve procedere a
 un'inchiesta di polizia. L'Assicurazione fabbricati ha diritto di prendere visione degli
 atti penali.
+10
+
+830.100
 Art. 35
 
 Indennizzo
@@ -483,23 +541,25 @@ L'indennizzo non può portare a un arricchimento del danneggiato.
 2
 Se un danno è riconducibile a un evento assicurato secondo la presente legge, come
 pure, in misura notevole, anche ad altre cause, esso viene attribuito proporzionalmente all'evento assicurato.
-
-9
-
-830.100
 Art. 36
 2. Ripristino
 1
 Se un fabbricato viene ripristinato, l'Assicurazione fabbricati paga le spese effettive
 di ripristino, al massimo però l'importo del danno accertato fino all'ammontare del
-valore di assicurazione. Vanno considerate le riduzioni di valore dall'ultima stima ufficiale.
+valore di assicurazione. Si deve tener conto dei deprezzamenti del valore intervenuti
+dall'ultima valutazione ufficiale. *
+2
+Il diritto all'indennizzo dei costi del ripristino del fabbricato spetta a chi è proprietario del fabbricato nel momento del sinistro o al primo acquirente del fondo dopo il
+sinistro. *
 Art. 37
 3. Mancato ripristino
 1
 Se un fabbricato non viene ripristinato nello stesso luogo entro tre anni dal sinistro,
-viene indennizzato il valore attuale; su richiesta motivata, l'Assicurazione fabbricati
-può prolungare il termine o autorizzare una ricostruzione in un luogo diverso
-all'interno del Cantone.
+viene indennizzato il valore attuale; l'Assicurazione fabbricati può autorizzare una
+ricostruzione in un luogo diverso all'interno del Cantone. *
+1bis
+Su domanda, l'Assicurazione fabbricati può prorogare il termine per il ripristino o
+la ricostruzione due volte per al massimo tre anni per volta. Il periodo è sospeso du rante procedure di impugnazione pendenti concernenti il progetto di costruzione. *
 2
 Se un fabbricato ripristinato dopo un sinistro non presenta più o meno le stesse di mensioni e non è destinato allo stesso scopo, l'indennizzo non può superare il valore
 attuale.
@@ -523,20 +583,21 @@ le spese per misure volte a ridurre il danno, nella misura in cui queste non
 sono evidentemente inadeguate;
 c)
 le spese per misure necessarie a tutelare parti del fabbricato ancora esistenti;
+11
+
+830.100
 d)
+e)
+
 il danno insorto nel corso della lotta al sinistro, nella misura in cui riguardi un
 altro fabbricato assicurato;
-e)
 il danno insorto nel corso della lotta al sinistro accusato da altre parti
 dell'immobile come alberi, colture e recinzioni, tuttavia al massimo il 20 percento del valore di assicurazione.
+
 Art. 40
 Franchigia generale
 1
 In caso di danni della natura, gli assicurati devono farsi carico di una franchigia ge nerale il cui importo è deciso dal Governo, tuttavia non superiore a 1000 franchi.
-
-10
-
-830.100
 Art. 41
 Versamento
 1
@@ -547,12 +608,17 @@ quando l'area del sinistro è stata sgomberata oppure quando si è conclusa un'i
 Altri pagamenti avvengono in ragione dell'avanzamento dei lavori.
 3
 Il Governo definisce l'indennizzo soggetto a interessi, nonché l'ammontare e la durata degli interessi sull'indennizzo.
+4
+Premi, tasse di prevenzione, tasse nonché interessi di mora arretrati dovuti dai proprietari possono essere compensati con l'indennizzo del danno. *
 Art. 42
 Perenzione e riduzione
 1
 Gli assicurati che hanno cagionato intenzionalmente un sinistro perdono ogni diritto al risarcimento.
 2
 In caso di negligenza grave, il risarcimento può venire ridotto di al massimo un ter zo, in ragione della colpa.
+3
+Un indennizzo può essere negato o ridotto se in sede di notifica o di liquidazione
+del danno sono state consapevolmente fornite informazioni errate. *
 Art. 43
 Diritti dei creditori ipotecari
 1
@@ -570,7 +636,9 @@ dell'assicurato passano all'Assicurazione fabbricati, se essa ha versato un inde
 2
 Gli assicurati sono responsabili nei confronti dell'Assicurazione fabbricati per ogni
 azione che riduce questo diritto di regresso.
+12
 
+830.100
 8. Rimedi legali
 Art. 45
 
@@ -581,9 +649,6 @@ Opposizione
 Contro le decisioni dell'Assicurazione fabbricati è data facoltà di opposizione
 all'indirizzo della stessa entro 30 giorni dalla comunicazione.
 
-11
-
-830.100
 9. Disposizioni finali
 Art. 46
 Esecuzione
@@ -598,6 +663,19 @@ Gli obblighi dell'Assicurazione fabbricati e degli assicurati si conformano al d
 sotto il quale sono insorti. I sinistri verificatisi prima dell'entrata in vigore della presente legge vengono evasi secondo il diritto precedente.
 2
 La procedura si conforma al nuovo diritto.
+Art. 47a *
+
+Disposizioni transitorie relative alla revisione parziale del 7 dicembre 2016
+1
+Edifici alpestri, stalle e capanne finora non coperti da assicurazione sono assicurati:
+a)
+a partire dalla presentazione della proposta di assicurazione all'Assicurazione
+fabbricati;
+b)
+a partire dalla presentazione della richiesta di valutazione ufficiale all'Ufficio
+per le valutazioni immobiliari;
+c)
+a partire dalla prossima stima di revisione da parte dell'Ufficio per le valutazioni immobiliari.
 Art. 48
 
 Modifica di atti normativi1)
@@ -606,21 +684,27 @@ Art. 49
 Abrogazione di atti normativi
 1
 Con l'entrata in vigore della presente legge è abrogata la legge concernente l'assicurazione fabbricati nel Cantone dei Grigioni del 12 aprile 1970 2).
+
+1)
+2)
+
+Le modifiche del diritto previgente non vengono indicate.
+AGS 1970, 374
+
+13
+
+830.100
 Art. 50
 Referendum, entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce la data dell'entrata in vigore 3) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore 1) della presente legge.
 
 1)
-2)
-3)
 
-12
+14
 
-Le modifiche del diritto previgente non vengono indicate.
-AGS 1970, 374
 Il termine di referendum è scaduto inutilizzato il 22 settembre 2010. Posta in vigore il 1°
 gennaio 2011 con DG del 26 ottobre 2010
 
@@ -629,37 +713,395 @@ gennaio 2011 con DG del 26 ottobre 2010
 Tabella modifiche - Secondo decisione
 Decisione
 15.06.2010
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
+Art. 3 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 6a
+Art. 8a
+Art. 11 cpv. 1, f)
+Art. 13 cpv. 1
+Art. 13 cpv. 3, a)
+Art. 14 cpv. 1
+Art. 14 cpv. 4
+Art. 15 cpv. 1
+Art. 16 cpv. 5
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 4
+Art. 19 cpv. 1
+Art. 19 cpv. 2
+Art. 19 cpv. 3
+Art. 19 cpv. 4
+Art. 20 cpv. 1
+Art. 21 cpv. 3
+Art. 22 cpv. 1
+Art. 22 cpv. 2
+Titolo 5a.
+Art. 22a
+Art. 22b
+Art. 26a
+Art. 27 cpv. 1
+Art. 28 cpv. 2
+Art. 33 cpv. 1
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 37 cpv. 1
+Art. 37 cpv. 1bis
+Art. 41 cpv. 4
+Art. 42 cpv. 3
+Art. 47a
 
 Cambiamento
 prima versione
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
 
-13
+15
 
 830.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 6a
+Art. 8a
+Art. 11 cpv. 1, f)
+Art. 13 cpv. 1
+Art. 13 cpv. 3, a)
+Art. 14 cpv. 1
+Art. 14 cpv. 4
+Art. 15 cpv. 1
+Art. 16 cpv. 5
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 4
+Art. 19 cpv. 1
+Art. 19 cpv. 2
+Art. 19 cpv. 3
+Art. 19 cpv. 4
+Art. 20 cpv. 1
+Art. 21 cpv. 3
+Art. 22 cpv. 1
+Art. 22 cpv. 2
+Titolo 5a.
+Art. 22a
+Art. 22b
+Art. 26a
+Art. 27 cpv. 1
+Art. 28 cpv. 2
+Art. 33 cpv. 1
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 37 cpv. 1
+Art. 37 cpv. 1bis
+Art. 41 cpv. 4
+Art. 42 cpv. 3
+Art. 47a
 
-14
+16
 
 Decisione
 15.06.2010
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
+07.12.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Cambiamento
 prima versione
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
