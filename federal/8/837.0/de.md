@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG)"
 short: "AVIG"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20170901-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.0
 
 (Arbeitslosenversicherungsgesetz, AVIG)
-vom 25. Juni 1982 (Stand am 1. September 2017)
+vom 25. Juni 1982 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34ter Absatz 1 Buchstaben a und e und 34novies
@@ -541,7 +541,7 @@ a.
 Zeiten, in denen der Versicherte als Arbeitnehmer tätig ist, bevor er das Alter erreicht, von dem an er AHV-Beiträge bezahlen muss;
 
 b.46 schweizerischer Militär-, Zivil- und Schutzdienst, ferner obligatorische
-Hauswirtschaftskurse, die ganztägig und ununterbrochen während mindestens drei Wochen geführt werden;
+Hauswirtschaftskurse, die ganztägig und ununterbrochen während mindestens zwei Wochen geführt werden;
 
 42
 43
@@ -560,8 +560,8 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 830.1
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-Fassung gemäss Anhang Ziff. 13 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
+Fassung gemäss Anhang Ziff. 11 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
 
 Arbeitslosenversicherungsgesetz
 
@@ -5012,8 +5012,7 @@ neues Anerkennungsverfahren weiterhin als anerkannt:
 
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Juli 1997
 (AS 1996 273, 1997 60 Ziff. II 1 806; BBl 1994 I 340).
-Die Änderung kann
-unter AS 1996 273 konsultiert werden.
+Die Änderung kann unter AS 1996 273 konsultiert werden.
 [AS 1977 208, 1982 166 1894]
 [AS 1951 1163, 1959 537, 1965 321 Art. 61, 1967 25, 1968 90, 1973 1535, 1975 1078
 Ziff. I, II, VI, 1977 208 Art. 38 Abs. 1 Bst. a, 1982 1209]

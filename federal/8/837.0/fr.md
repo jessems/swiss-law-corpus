@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20170901-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.0
 
 (Loi sur l’assurance-chômage, LACI)
-du 25 juin 1982 (Etat le 1er septembre 2017)
+du 25 juin 1982 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, al. 1, let. a et e, et 34novies de la constitution1,2
@@ -574,9 +574,8 @@ a.
 exerce une activité en qualité de travailleur sans avoir atteint l’âge à partir
 duquel il est tenu de payer les cotisations AVS;
 
-b.47 sert dans l’armée, dans le service civil ou dans la protection civile conformément au droit suisse ou accomplit un cours obligatoire d’économie familiale
-qui a lieu pendant toute la journée et durant au moins trois semaines sans
-discontinuer;
+b.47 sert dans l’armée, dans le service civil ou dans la protection civile conformément au droit suisse ou accomplit un cours obligatoire d’économie familiale qui a lieu pendant toute la journée et durant au moins deux semaines
+sans discontinuer;
 
 43
 44
@@ -595,8 +594,8 @@ FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en
-vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 
 L sur l’assurance-chômage
 
@@ -3818,7 +3817,8 @@ assurés.
 2 En dérogation aux art. 32 et 33 LPGA315, les organes mentionnés à l’al. 1, let. a à
 h, peuvent être autorisés cas par cas à consulter les dossiers nécessaires ainsi que les
 données enregistrées dans le système d’information prévu à l’art. 35a, al. 1, de la loi
-du 6 octobre 1989 sur le service de l’emploi et la location de services316 aux conditions suivantes:
+du 6 octobre 1989 sur le service de l’emploi et la location de services (LSE)316 aux
+conditions suivantes:
 
 313
 
@@ -4604,9 +4604,8 @@ assurer que l’offre de mesures relatives au marché du travail est suffisante.
 2bis L’échange de données personnelles, y compris les données sensibles et les pro-
 
 fils de la personnalité, entre les systèmes d’information de l’assurance-chômage
-(art. 83, al. 1, let. i) et du service public de l’emploi (art. 35 de la loi du 6 octobre
-1989 sur le service de l’emploi et la location de service, LSE378) est autorisé dans la
-mesure où il est nécessaire à l’exécution de la présente loi et de la LSE.379
+(art. 83, al. 1, let. i) et du service public de l’emploi (art. 35 LSE378) est autorisé dans
+la mesure où il est nécessaire à l’exécution de la présente loi et de la LSE.379
 2ter Les
 
 organes de l’aide sociale peuvent accéder en ligne aux systèmes
