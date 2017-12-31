@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20170301-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul corpo professorale dei politecnici federali
 172.220.113.40
 
 (Ordinanza sul corpo professorale dei PF)
-del 18 settembre 2003 (Stato 1° marzo 2017)
+del 18 settembre 2003 (Stato 1° gennaio 2018)
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
@@ -440,19 +440,19 @@ Stipendio
 1 Al momento dell’assunzione è concordato uno stipendio iniziale compreso tra lo
 
 stipendio minimo e quello massimo della categoria cui appartiene il professore.
-2 Gli stipendi minimi e massimi ammontano (stato 2015):
+2 Gli stipendi minimi e massimi ammontano (stato 2018):
 
 a.
 
-per i professori ordinari rispettivamente a 210 530 e 277 011 franchi;
+per i professori ordinari rispettivamente a 211 793 e 278 673 franchi;
 
 b.
 
-per i professori straordinari rispettivamente a 180 070 e 246 550 franchi;
+per i professori straordinari rispettivamente a 181 150 e 248 030 franchi;
 
 c.
 
-per i professori assistenti rispettivamente a 149 574 e 216 056 franchi.18
+per i professori assistenti rispettivamente a 150 471 e 217 351 franchi.18
 
 3 Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considera-
 
@@ -478,8 +478,8 @@ degli stipendi minimi e massimi previsti dall’articolo 16 capoverso 2 lettere 
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF
-il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 14 dic. 2017, approvata dal CF
+il 21 mar. 2018, in vigore dal 1° gen. 2018 (RU 2018 1265).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
@@ -741,11 +741,11 @@ che questo sia inferiore a:
 
 a.
 
-4435 franchi all’anno per il primo figlio che ha diritto all’assegno;
+4462 franchi all’anno per il primo figlio che ha diritto all’assegno;
 
 b.
 
-2864 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
+2881 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
 
 RS 832.20
 Nuovo testo giusta il n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal
@@ -763,7 +763,7 @@ c.
 
 Consiglio federale e Amministrazione federale
 
-3237 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
+3256 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
 al guadagno.30
 
@@ -821,8 +821,8 @@ b.
 
 i prelievi anticipati secondo l’ordinanza del 3 ottobre 199435 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
 
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 18 set. 2014, approvata dal CF
-il 25 mar. 2015, in vigore dal 1° gen. 2015 (RU 2015 1041).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 14 dic. 2017, approvata dal CF
+il 21 mar. 2018, in vigore dal 1° gen. 2018 (RU 2018 1265).
 RS 836.2
 Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).

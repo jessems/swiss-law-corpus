@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordonnance du Conseil des EPF du 18 septembre 2003 concernant les professeurs des écoles polytechniques fédérales (Ordonnance concernant les professeurs des EPF)"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20170301-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des écoles polytechniques fédérales
 172.220.113.40
 
 (Ordonnance sur le corps professoral des EPF)
-du 18 septembre 2003 (Etat le 1er mars 2017)
+du 18 septembre 2003 (Etat le 1er janvier 2018)
 Approuvée par le Conseil fédéral le 26 novembre 2003
 
 Le Conseil des EPF,
@@ -438,19 +438,19 @@ Salaire
 1 Le salaire initial convenu à l’entrée en fonctions est compris entre le salaire mini-
 
 mum et le salaire maximum de la catégorie dont relève le professeur concerné.
-2 Les salaires minimums et maximums sont (état 2015):
+2 Les salaires minimums et maximums sont (état 2018):
 
 a.
 
-de 210 530 francs et 277 011 francs pour les professeurs ordinaires;
+de 211 793 francs et 278 673 francs pour les professeurs ordinaires;
 
 b.
 
-de 180 070 francs et 246 550 francs pour les professeurs associés;
+de 181 150 francs et 248 030 francs pour les professeurs associés;
 
 c.
 
-de 149 574 francs et 216 056 francs pour les professeurs assistants.18
+de 150 471 francs et 217 351 francs pour les professeurs assistants.18
 
 3 Le salaire initial convenu tient dûment compte de l’expérience professionnelle de
 
@@ -477,8 +477,8 @@ des salaires minimums et maximums visés à l’art. 16, al. 2, let. a et b.
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
-Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 18 sept. 2014, approuvée par
-le CF le 25 mars 2015, en vigueur depuis le 1er janv. 2015 (RO 2015 1041).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 14 déc. 2017, approuvée
+par le CF le 21 mars 2018, en vigueur depuis le 1er janv. 2018 (RO 2018 1265).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 
@@ -756,11 +756,11 @@ est inférieure aux montants annuels suivants:
 
 a.
 
-4435 francs pour le premier enfant donnant droit aux allocations;
+4462 francs pour le premier enfant donnant droit aux allocations;
 
 b.
 
-2864 francs pour tout enfant supplémentaire donnant droit aux allocations;
+2881 francs pour tout enfant supplémentaire donnant droit aux allocations;
 
 RS 832.20
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
@@ -778,9 +778,8 @@ c.
 
 Conseil fédéral et administration fédérale
 
-3237 francs pour tout enfant supplémentaire donnant droit aux allocations
-qui a atteint l’âge de 16 ans et qui suit une formation ou présente une
-incapacité de gain.30
+3256 francs pour tout enfant supplémentaire donnant droit aux allocations
+qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.30
 
 2 Le montant des allocations complétant l’allocation familiale correspond à la diffé-
 
@@ -841,8 +840,8 @@ a.
 
 leurs prestations de sortie;
 
-Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 18 sept. 2014, approuvée par
-le CF le 25 mars 2015, en vigueur depuis le 1er janv. 2015 (RO 2015 1041).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 14 déc. 2017, approuvée
+par le CF le 21 mars 2018, en vigueur depuis le 1er janv. 2018 (RO 2018 1265).
 RS 836.2
 Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
