@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.351.2"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/854.351.2/versions/1119/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/854.351.2/versions/2332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14205"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen über die Fischerei im Linthkanal
 
-vom 14.06.2010 (Stand 01.01.2011)
+vom 14.06.2010 (Stand 01.01.2018)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 
@@ -89,7 +89,7 @@ beschliesst:[^2]
 <sup>1</sup> Es gelten folgende Schonzeiten:
 
 - a) Forelle: 1. Oktober bis 31. Januar;
-- b) Äsche: 1. Februar bis 31. Mai;
+- b)\* Äsche: 1. Januar bis 31. Mai;
 - c) Felchen: 1. Dezember bis 31. Januar.
 
 ###### § 9 Schonmasse
@@ -97,7 +97,7 @@ beschliesst:[^2]
 <sup>1</sup> Die gefangen Fische müssen von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse folgende Mindestmasse aufweisen:
 
 - a) Forelle: 32 cm;
-- b) Äsche: 32 cm;
+- b)\* Äsche: 35 cm;
 - c) Felchen: 25 cm.
 
 ###### § 10 Fangzeiten
@@ -179,12 +179,16 @@ nGS 46–65
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–65 | 14.06.2010 | 01.01.2011 |
+| § 8, Abs. 1, b) | geändert | 2017-068 | 16.06.2017 | 01.01.2018 |
+| § 9, Abs. 1, b) | geändert | 2017-068 | 16.06.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 14.06.2010 | 01.01.2011 | Erlass | Grunderlass | 46–65 |
+| 16.06.2017 | 01.01.2018 | § 8, Abs. 1, b) | geändert | 2017-068 |
+| 16.06.2017 | 01.01.2018 | § 9, Abs. 1, b) | geändert | 2017-068 |
 
 [^1]: sGS 854.351.
 [^2]: Vom Eidg Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 23. Februar 2011; im Amtsblatt veröffentlicht am 10. Januar 2011, ABl 2011, 84 ff.; in Vollzug ab 1. Januar 2011.
