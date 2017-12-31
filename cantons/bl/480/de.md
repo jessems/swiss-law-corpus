@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "480"
 title: "Gesetz zur Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2010-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/480/versions/1817/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/480/versions/2047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2414"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>zur Förderung des öffentlichen Verkehrs
 
-Vom 18.04.1985 (Stand 01.01.2010)
+Vom 18.04.1985 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -97,7 +97,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Dem Landrat sind Abrechnungen über die Angebotsvereinbarungen und die Rechenschaftsberichte der Unternehmen des öffentlichen Verkehrs über die Erfüllung des Generellen Leistungsauftrages zur Genehmigung vorzulegen. \*
 
-<sup>2</sup> Dem Landrat steht eine angemessene Vertretung in den Organen der Unternehmen des öffentlichen Verkehrs zu. Diese Vertretung kann nur durch amtierende Landräte ausgeübt werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Landrat legt auf Antrag des Regierungsrates die Höhe des Beitrages an jedes bezogene Tarifverbund-Abonnement fest. \*
 
@@ -135,7 +135,7 @@ GS 29.89
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2960)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2964)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -162,6 +162,8 @@ GS 29.89
 | 25.06.2009 | 01.01.2010 | § 8 | aufgehoben | GS 36.1180 |
 | 25.06.2009 | 01.01.2010 | § 9 | aufgehoben | GS 36.1180 |
 | 25.06.2009 | 01.01.2010 | § 10 | aufgehoben | GS 36.1180 |
+| 15.06.2017 | 01.01.2018 | § 11 Abs. 2 | aufgehoben | 2017.077 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | 2017.077 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -185,9 +187,11 @@ GS 29.89
 | § 9 | 25.06.2009 | 01.01.2010 | aufgehoben | GS 36.1180 |
 | § 10 | 25.06.2009 | 01.01.2010 | aufgehoben | GS 36.1180 |
 | § 11 Abs. 1 | 26.06.1997 | 01.01.1998 | geändert | GS 32.1003 |
+| § 11 Abs. 2 | 15.06.2017 | 01.01.2018 | aufgehoben | 2017.077 |
 | § 11 Abs. 3 | 26.06.1997 | 01.01.1998 | eingefügt | GS 32.1003 |
 | Titel 6 | 26.06.1997 | 01.01.1998 | geändert | GS 32.1003 |
 | § 13 | 26.06.1997 | 01.01.1998 | totalrevidiert | GS 32.1003 |
+| Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | 2017.077 |
 
 [^1]: In der Volksabstimmung vom 22. September 1985 angenommen.
 [^2]: GS 21.276
