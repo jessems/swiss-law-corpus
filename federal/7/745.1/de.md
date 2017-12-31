@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)"
 short: "PBG"
 lang: "de"
-version: "2016-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20160913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20160913-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 745.1
 
 (Personenbeförderungsgesetz, PBG)
-vom 20. März 20091 (Stand am 13. September 2016)
+vom 20. März 20091 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 87, 92, 95 Absatz 1 und 122 der Bundesverfassung2,
@@ -126,18 +126,20 @@ und 8.
 2 Das Unternehmen ist verpflichtet, das Personenbeförderungsrecht nach den Vor-
 
 schriften der Gesetzgebung und der Konzession auszuüben.
-3 Die Konzession wird für höchstens 25 Jahre erteilt. Sie kann übertragen, geändert
+3 Die Konzession wird für höchstens 25 Jahre, bei Seilbahnen für höchstens 40 Jahre
 
-und erneuert werden.
+erteilt.6 Sie kann übertragen, geändert und erneuert werden.
 4 Das Bundesamt für Verkehr (BAV) ist zuständig für die Erteilung, die Übertra-
 
 gung, die Änderung, die Erneuerung, den Entzug, die Aufhebung und den Widerruf
-von Konzessionen.6
+von Konzessionen.7
 
 6
+7
 
 2
 
+Fassung gemäss Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
@@ -222,15 +224,15 @@ die ihm verliehenen Rechte nicht oder nur teilweise ausübt; oder
 b.
 
 die ihm nach Gesetz, Konzession oder Bewilligung auferlegten Pflichten
-wiederholt oder schwerwiegend verletzt.7
+wiederholt oder schwerwiegend verletzt.8
 
 4 Es kann bei bestellten Verkehrsangeboten die Konzession zudem entziehen, wenn
 
 das Unternehmen eine Zielvereinbarung (Art. 33) oder eine Vergabevereinbarung
-(Art. 32k) in mehreren Punkten oder in einem wesentlichen Punkt nicht erfüllt.8
+(Art. 32k) in mehreren Punkten oder in einem wesentlichen Punkt nicht erfüllt.9
 5 Es widerruft die Konzession oder die Bewilligung, wenn wesentliche öffentliche
 
-Interessen dies rechtfertigen. Das Unternehmen wird angemessen entschädigt.9
+Interessen dies rechtfertigen. Das Unternehmen wird angemessen entschädigt.10
 Art. 10
 
 Erleichterungen aus wichtigen Gründen
@@ -246,9 +248,9 @@ ohne Erschliessungsfunktion
 Für Angebote ohne Erschliessungsfunktion wird die Konzession oder Bewilligung
 nur erteilt, wenn folgende zusätzliche Anforderungen erfüllt sind:
 
-7
 8
 9
+10
 
 4
 
@@ -333,7 +335,7 @@ eine gemeinsame, öffentliche Fahrplansammlung aufgenommen werden. Die Weiterver
 Beschränkung und darf nicht mit einer Gebühr belegt werden.
 3 Der Bundesrat regelt das Verfahren für die Aufstellung und die Veröffentlichung
 
-der Fahrpläne unter Berücksichtigung der einschlägigen internationalen Vorschriften, Fristen und Termine. Er sieht im Verfahren eine Anhörung der Kantone vor.10
+der Fahrpläne unter Berücksichtigung der einschlägigen internationalen Vorschriften, Fristen und Termine. Er sieht im Verfahren eine Anhörung der Kantone vor.11
 Art. 14
 
 Betriebspflicht
@@ -347,7 +349,7 @@ vermeiden und deren Folgen sie nicht abwenden können.
 ein Unternehmen die Betriebspflicht, so kann die berechtigte Person
 Schadenersatz verlangen.
 
-10
+11
 
 Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
@@ -358,7 +360,7 @@ Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
 
 Personenbeförderung
 
-Art. 1511
+Art. 1512
 
 Tarifpflicht
 
@@ -409,7 +411,7 @@ Organisation
 
 seitigen Beziehungen. Sie vereinbaren insbesondere:
 
-11
+12
 
 6
 
@@ -469,7 +471,7 @@ die Mindeststandards bezüglich Qualität, Sicherheit und Stellung der Beschäft
 
 2 Der Bundesrat legt die Mindeststandards fest.
 
-3a. Abschnitt:12 Nutzung der Anlagen und Fahrzeuge
+3a. Abschnitt:13 Nutzung der Anlagen und Fahrzeuge
 Art. 18a
 
 Benützungsvorschriften
@@ -494,8 +496,7 @@ der Beförderungszweck dadurch nicht beeinträchtigt wird;
 
 b.
 
-die Anlagen und Fahrzeuge auch nicht kommerziellen Nebennutzungen
-offenstehen.
+die Anlagen und Fahrzeuge auch nicht kommerziellen Nebennutzungen offenstehen.
 
 2 Sie können Nebennutzungen des gesteigerten Gemeingebrauchs von einer Bewilli-
 
@@ -503,7 +504,7 @@ gung abhängig machen.
 3 Das Entgelt für nicht kommerzielle Nebennutzungen des allgemeinen oder des
 
 gesteigerten Gemeingebrauchs darf den Aufwand nicht übersteigen.
-12
+13
 
 Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
@@ -540,7 +541,7 @@ Reisende ohne Fahrausweis
 1 Reisende,
 
 die keinen gültigen Fahrausweis vorweisen, müssen sich über ihre
-Identität ausweisen sowie den Fahrpreis und einen Zuschlag bezahlen.13 Wer nicht
+Identität ausweisen sowie den Fahrpreis und einen Zuschlag bezahlen.14 Wer nicht
 sofort bezahlt, muss eine entsprechende Sicherheit leisten. Andernfalls kann die
 reisende Person von der Weiterfahrt ausgeschlossen werden.
 
@@ -574,7 +575,7 @@ Mal keinen gültigen Fahrausweis vorweist.
 6 Ein missbräuchlich verwendeter Fahrausweis kann eingezogen werden.
 7 Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-13
+14
 
 8
 
@@ -583,7 +584,7 @@ Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
 
 Personenbeförderungsgesetz
 
-Art. 20a14
+Art. 20a15
 
 745.1
 
@@ -641,10 +642,7 @@ unverzüglich, sobald feststeht, dass die betroffene Person keinen Einnahmenausf
 b.
 
 nach zwei Jahren, wenn die betroffene Person die Zuschläge bezahlt hat und
-während dieser Zeit nicht mehr nachweislich ohne gültigen Fahrausweis
-gereist ist; die Daten können längstens während zehn Jahren aufbewahrt
-werden, wenn sie für die Durchsetzung der Forderungen gegenüber dieser
-Person benötigt werden.
+während dieser Zeit nicht mehr nachweislich ohne gültigen Fahrausweis gereist ist; die Daten können längstens während zehn Jahren aufbewahrt werden, wenn sie für die Durchsetzung der Forderungen gegenüber dieser Person benötigt werden.
 
 5 Informationssysteme
 
@@ -653,7 +651,7 @@ Branche betrieben werden; in diesem Fall gelten die Absätze 2–4 für den Dach
 
 6 Der Bundesrat regelt insbesondere:
 
-14
+15
 
 a.
 
@@ -698,7 +696,7 @@ muss.
 3 Das Unternehmen ist von seiner Haftung befreit, wenn es beweist, dass der Scha-
 
 den auf ein Verschulden der reisenden Person zurückzuführen ist oder auf Umständen beruht, die es nicht vermeiden und deren Folgen es nicht abwenden konnte.
-Art. 2215
+Art. 2216
 
 Allgemeine Geschäftsbedingungen
 
@@ -737,7 +735,7 @@ Vertrag
 dem Transportvertrag für Reisegepäck verpflichtet sich das Unternehmen
 gegenüber der absendenden Person, Reisegepäck gegen Entgelt zwischen bestimmten Stationen zu transportieren und es gegen Nachweis der Berechtigung auszuhändigen.
 
-15
+16
 
 10
 
@@ -813,7 +811,7 @@ nicht durch diese Umstände verursacht wurde.
 
 Personenbeförderung
 
-6. Abschnitt: Bestelltes Verkehrsangebot: Allgemeine Bestimmungen16
+6. Abschnitt: Bestelltes Verkehrsangebot: Allgemeine Bestimmungen17
 Art. 28
 
 Abgeltung der ungedeckten Kosten des bestellten Verkehrsangebots
@@ -822,7 +820,7 @@ Abgeltung der ungedeckten Kosten des bestellten Verkehrsangebots
 
 und Kantone (Besteller) gelten den Unternehmen die laut Planrechnung
 ungedeckten Kosten des von ihnen gemeinsam bestellten Angebotes des regionalen
-Personenverkehrs ab.17
+Personenverkehrs ab.18
 
 2 Angebote des Ortsverkehrs sowie Angebote ohne Erschliessungsfunktion sind von
 
@@ -834,7 +832,7 @@ allen Unternehmen dienen oder offenstehen.
 4 Bund, Kantone und Gemeinden können weitere Angebote oder Angebotsverbesse-
 
 rungen oder Tariferleichterungen bestellen. Sie tragen die laut Planrechnung ungedeckten Kosten dieser Angebote.
-5 ... 18
+5 ... 19
 
 Art. 29
 
@@ -868,9 +866,9 @@ beteiligten Verwaltungseinheit tätig ist.
 
 sowie für ausländische Unternehmen mit geringem Streckenanteil in der Schweiz.
 
-16
 17
 18
+19
 
 12
 
@@ -883,7 +881,7 @@ Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 9
 
 Personenbeförderungsgesetz
 
-Art. 3019
+Art. 3020
 
 745.1
 
@@ -904,7 +902,7 @@ Anteile, soweit keine andere Übereinkunft getroffen wird, nach der Verkehrsbedi
 5 Die Kantone bestimmen, ob Gemeinden oder andere Körperschaften an der Abgel-
 
 tung beteiligt werden.
-Art. 30a20
+Art. 30a21
 
 Zahlungsrahmen
 
@@ -916,7 +914,7 @@ dessen zeitliche Aufteilung.
 
 Zahlungsrahmen wird bei der jährlichen Beratung des Voranschlages des
 Bundes berücksichtigt.
-Art. 3121
+Art. 3122
 
 Finanzhilfen
 
@@ -935,9 +933,9 @@ Einrichtungen Beiträge leisten sowie unverzinsliche Darlehen gewähren.
 bereich die rückzahlbaren Darlehen in bedingt rückzahlbare Darlehen umwandeln
 oder deren Rückzahlungen sistieren.
 
-19
 20
 21
+22
 
 Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
@@ -952,7 +950,7 @@ Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
 
 Personenbeförderung
 
-Art. 31a22
+Art. 31a23
 
 Verkehrsangebot und Bestellverfahren
 
@@ -1014,14 +1012,14 @@ Abgeltung.
 
 einer Angebotsvereinbarung nicht einigen, so legt das BAV das Verkehrsangebot
 und die Abgeltung unter Berücksichtigung der Grundsätze von Absatz 3 fest.
-Art. 31b23
+Art. 31b24
 
 Periodizität des Bestellverfahrens
 
 Das Bestellverfahren wird alle zwei Jahre durchgeführt. Das BAV stimmt das Bestellverfahren mit der Fahrplanperiode ab.
 
-22
 23
+24
 
 14
 
@@ -1032,7 +1030,7 @@ Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
 
 Personenbeförderungsgesetz
 
-Art. 31c24
+Art. 31c25
 
 745.1
 
@@ -1051,8 +1049,8 @@ Koordination zwischen den Kantonen.
 
 Beschwerde angefochten werden.
 
-6a. Abschnitt: Bestelltes Verkehrsangebot: Ausschreibungsverfahren25
-Art. 3226
+6a. Abschnitt: Bestelltes Verkehrsangebot: Ausschreibungsverfahren26
+Art. 3227
 
 Ausschreibung
 
@@ -1099,9 +1097,9 @@ bestellten regionalen Personenverkehrs auf der Schiene ausschreiben.
 
 gängig in die Ausschreibungsplanung aufgenommen wurden.
 
-24
 25
 26
+27
 
 Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
@@ -1119,7 +1117,7 @@ Personenbeförderung
 5 Die Besteller können auch dann gemeinsam Verkehrsangebote ausschreiben, wenn
 
 diese nur von den Kantonen ohne Bundesbeteiligung bestellt werden.
-Art. 32a27
+Art. 32a28
 
 Ausschreibung von Verkehrsangeboten mit Linienabschnitten
 in Nachbarstaaten
@@ -1133,7 +1131,7 @@ den Nachbarstaaten regeln.
 3 Liegt keine Vereinbarung vor, so kann das BAV auf eine Ausschreibung verzich-
 
 ten und das Angebot bei dem Unternehmen bestellen, das im Ausschreibungsverfahren für den im Nachbarstaat liegenden Linienabschnitt gesiegt hat.
-Art. 32b28
+Art. 32b29
 
 Koordination mit der Konzession
 
@@ -1145,7 +1143,7 @@ Verfügung.
 
 Konzessionsdauer entspricht der in den Ausschreibungsunterlagen für das
 Verkehrsangebot vorgesehenen Geltungsdauer.
-Art. 32c29
+Art. 32c30
 
 Besondere Bestimmungen für Ausschreibungen
 von Verkehrsangeboten auf der Strasse
@@ -1157,9 +1155,9 @@ der Strasse wird ausgeschrieben, wenn eine Konzession neu erteilt werden soll.
 
 angebot aus, wenn das Unternehmen:
 
-27
 28
 29
+30
 
 16
 
@@ -1193,7 +1191,7 @@ Personenbeförderungsgesetz
 3 Bei der Erneuerung der Konzession schreiben die Besteller das bestellte Verkehrs-
 
 angebot aus, wenn ihre Ausschreibungsplanung dies vorsieht.
-Art. 32d30
+Art. 32d31
 
 Verfahrensgrundsätze
 
@@ -1227,7 +1225,7 @@ b.
 Das Unternehmen verpflichtet sich zu einer fristgerechten Betriebsaufnahme. Verzögert sich diese aufgrund einer Beschwerde, so ist es von dieser
 Verpflichtung befreit.
 
-Art. 32e31
+Art. 32e32
 
 Eignung
 
@@ -1238,16 +1236,16 @@ Sie stellen dazu Eignungskriterien auf.
 2 Sie geben die Anforderungen an den Nachweis und die Eignungskriterien in den
 
 Ausschreibungsunterlagen bekannt.
-Art. 32f32
+Art. 32f33
 
 Ausschluss vom Ausschreibungsverfahren
 
 Die Besteller können ein Unternehmen vom Ausschreibungsverfahren ausschliessen,
 insbesondere wenn es:
 
-30
 31
 32
+33
 
 a.
 
@@ -1286,7 +1284,7 @@ f.
 
 sich in einem Konkursverfahren befindet.
 
-Art. 32g33
+Art. 32g34
 
 Vergabeentscheid
 
@@ -1300,13 +1298,13 @@ Umweltverträglichkeit.
 3 Das Verkehrsangebot wird für die in den Ausschreibungsunterlagen vorgesehene
 
 Geltungsdauer vergeben.
-Art. 32h34
+Art. 32h35
 
 Widerruf des Vergabeentscheids
 
 Die Besteller können den Vergabeentscheid aus denselben Gründen widerrufen, aus
 denen sie ein Unternehmen vom Verfahren ausschliessen können.
-Art. 32i35
+Art. 32i36
 
 Verfügungen
 
@@ -1336,9 +1334,9 @@ den Verzicht auf eine Ausschreibung aufgrund einer Ausnahme nach Artikel 32 Absa
 
 nach Absatz 1 Buchstabe c oder d eröffnen.
 
-33
 34
 35
+36
 
 18
 
@@ -1351,7 +1349,7 @@ Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
 
 Personenbeförderungsgesetz
 
-Art. 32j36
+Art. 32j37
 
 745.1
 
@@ -1362,7 +1360,7 @@ Veröffentlichung
 c, d und e.
 2 Der Bundesrat regelt die Ausnahmen und bezeichnet das Publikationsorgan.
 
-Art. 32k37
+Art. 32k38
 
 Vergabevereinbarung
 
@@ -1372,7 +1370,7 @@ Unternehmen eine Vergabevereinbarung ab.
 2 Die Vergabevereinbarung legt aufgrund der Offerte im Wesentlichen die Gel-
 
 tungsdauer, das Verkehrsangebot, die Qualität, die Kosten, die Erlöse, die Anpassungsmechanismen und das Controlling fest.
-Art. 32l38
+Art. 32l39
 
 Wechsel des beauftragten Unternehmens
 
@@ -1392,8 +1390,8 @@ des bisher beauftragten Unternehmens zu branchenüblichen Bedingungen anbieten.
 
 6b. Abschnitt:
 Bestelltes Verkehrsangebot: Besondere Bestimmungen
-für nicht ausgeschriebene Angebote39
-Art. 3340
+für nicht ausgeschriebene Angebote40
+Art. 3341
 
 Zielvereinbarung
 
@@ -1402,11 +1400,11 @@ Zielvereinbarung
 Besteller können für bestellte Verkehrsangebote, die nicht ausgeschrieben
 werden, mit dem betroffenen Unternehmen eine Zielvereinbarung abschliessen.
 
-36
 37
 38
 39
 40
+41
 
 Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
@@ -1437,13 +1435,13 @@ dass die Ziele nicht erreicht werden.
 zahlen enthalten.
 4 Sie wird für eine Dauer von mindestens zwei Fahrplanperioden abgeschlossen.
 
-Art. 33a41
+Art. 33a42
 
 Festlegung der Abgeltung
 
 Verhält sich das Unternehmen unwirtschaftlich, so kann das BAV nach Anhörung
 der Kantone eine tiefere Abgeltung festlegen, als das Unternehmen im Bestellverfahren beantragt hat.
-Art. 3442
+Art. 3443
 
 7. Abschnitt: Rechnungswesen
 Art. 35
@@ -1454,7 +1452,7 @@ Grundsätze
 
 UVEK regelt durch Verordnung nach Konsultation des Eidgenössischen
 Finanzdepartements und der Kantone die Rechnungslegung der Unternehmen mit
-einer Konzession nach Artikel 6 dieses Gesetzes oder Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195743.
+einer Konzession nach Artikel 6 dieses Gesetzes oder Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195744.
 
 2 Es
 
@@ -1462,7 +1460,7 @@ kann insbesondere weitere Buchungs-, Bilanzierungs- und Abschreibungsvorschrifte
 Spartengliederung, die Linienerfolgsrechnung und die Auskunftspflicht gegenüber
 Bund und Kantonen erlassen.
 
-3 Im Übrigen gelten die Bestimmungen des Obligationenrechts44 über die kaufmän-
+3 Im Übrigen gelten die Bestimmungen des Obligationenrechts45 über die kaufmän-
 
 nische Buchführung.
 Art. 36
@@ -1475,10 +1473,10 @@ Erträgen und den von Bund und Kantonen erbrachten finanziellen Leistungen nicht
 decken kann, verantwortet es den Fehlbetrag selbst. Es trägt diesen auf die neue
 Rechnung vor.
 
-41
 42
 43
 44
+45
 
 20
 
@@ -1518,20 +1516,20 @@ Subventionsrechtliche Prüfung durch die Aufsichtsbehörde
 1 Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres abzuschliessen.
 
 Unternehmen, die von der öffentlichen Hand Beiträge oder Darlehen erhalten,
-reichen die Jahresrechnung mit den dazugehörenden Nachweisen dem BAV zur
-Prüfung und Genehmigung ein. Das BAV kann von den Unternehmen zusätzliche
-Unterlagen verlangen.
-2 Das BAV prüft, ob die Rechnungen mit den gesetzlichen Vorschriften und den
+reichen die Jahresrechnung mit den dazugehörigen Nachweisen dem BAV ein.46 Das
+BAV kann von den Unternehmen zusätzliche Unterlagen verlangen.
+2 Das BAV prüft periodisch oder nach Bedarf, ob die Rechnungen mit den gesetz-
 
-darauf basierenden Vereinbarungen über Beiträge und Darlehen der öffentlichen
-Hand übereinstimmen. Es umschreibt den Prüfumfang näher. Die subventionsrechtliche Prüfung durch die Aufsichtsbehörde ergänzt die Prüfung der Revisionsstelle
-des Unternehmens.
+lichen Vorschriften und den darauf basierenden Vereinbarungen über Beiträge und
+Darlehen der öffentlichen Hand übereinstimmen.47 Es umschreibt den Prüfumfang
+näher. Die subventionsrechtliche Prüfung durch die Aufsichtsbehörde ergänzt die
+Prüfung der Revisionsstelle des Unternehmens.
 3 Das Unternehmen publiziert den Befund der subventionsrechtlichen Prüfung in
 
 seinem Geschäftsbericht.
 4 Über die subventionsrechtliche Prüfung hinaus kann das BAV vertiefte Prüfungen
 
-bei den Transportunternehmen vornehmen. Es kann bei Bedarf in die gesamte Geschäftsführung des Unternehmens Einsicht nehmen.45
+bei den Transportunternehmen vornehmen. Es kann bei Bedarf in die gesamte Geschäftsführung des Unternehmens Einsicht nehmen.48
 Art. 38
 
 Streitigkeiten
@@ -1539,27 +1537,35 @@ Streitigkeiten
 1 Entsprechen die Rechnungen und Ausweise nicht den Artikeln 35–37, so trifft das
 
 BAV nach Anhörung des Unternehmens die nötigen Verfügungen.
-2 Wird die Genehmigung wegen Anständen über die Verwendung des Reingewinnes
 
-verweigert, so darf über den strittigen Betrag erst verfügt werden, wenn die Sache
-rechtskräftig entschieden ist.
+46
 
-45
+47
+48
 
+Fassung des zweiten Satzes durch Ziff. I 9 des BG vom 17. März 2017 über das
+Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205;
+BBl 2016 4691).
+Fassung gemäss Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 Berichtigung des letzten Satzes der RedK vom 31. Aug. 2016, veröffentlicht am
 13. Sept. 2016 (AS 2016 3169).
 
 21
 
 745.1
-Art. 39
 
 Personenbeförderung
+
+2 Wird die Genehmigung wegen Anständen über die Verwendung des Reingewinnes
+
+verweigert, so darf über den strittigen Betrag erst verfügt werden, wenn die Sache
+rechtskräftig entschieden ist.
+Art. 39
 
 Revisionsstelle
 
 Das Unternehmen bestellt unabhängig von seiner Rechtsform eine Revisionsstelle
-nach den Bestimmungen des Obligationenrechts46 über die Revisionsstelle der
+nach den Bestimmungen des Obligationenrechts49 über die Revisionsstelle der
 Aktiengesellschaften.
 
 8. Abschnitt: Besondere Leistungen für öffentliche Verwaltungen
@@ -1601,10 +1607,7 @@ Vertragliche Haftungsbeschränkungen
 
 Tarifbestimmungen und Vereinbarungen zwischen dem Unternehmen und der
 Kundschaft, welche die Haftung des Unternehmens im Voraus ganz oder teilweise
-ausschliessen oder die Beweislast der Kundschaft übertragen, sind nichtig. Der
-Transportvertrag bleibt im Übrigen gültig.
-
-46
+49
 
 22
 
@@ -1612,9 +1615,11 @@ SR 220
 
 Personenbeförderungsgesetz
 
-Art. 45
-
 745.1
+
+ausschliessen oder die Beweislast der Kundschaft übertragen, sind nichtig. Der
+Transportvertrag bleibt im Übrigen gültig.
+Art. 45
 
 Klageberechtigung
 
@@ -1686,17 +1691,18 @@ das Gepäck äusserlich nicht erkennbar beschädigt ist, der Schaden binnen
 der vom Bundesrat festgelegten Fristen festgestellt wird und die berechtigte
 Person nachweist, dass der Schaden in der Zeit zwischen der Annahme zum
 Transport und der Ablieferung entstanden ist;
+23
+
+745.1
+
+Personenbeförderung
 
 e.
 
 eine sofortige Meldung nach Absatz 2 nicht möglich ist, weil die Station
 nicht besetzt ist und das Unternehmen keine Einrichtung zur Kommunikation mit einer besetzten Station zur Verfügung stellt.
-23
 
-745.1
 Art. 48
-
-Personenbeförderung
 
 Verjährung
 
@@ -1729,10 +1735,10 @@ der es das Reisegepäck zurückverlangen kann.
 Art. 51
 1 Für die ausservertragliche Haftung der konzessionierten Unternehmen gelten die
 
-Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195747.
+Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195750.
 2 Für
 
-Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195848.
+Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195851.
 
 11. Abschnitt: Aufsicht
 Art. 52
@@ -1742,11 +1748,9 @@ Aufsichtsbehörde
 Die Personenbeförderung im öffentlichen Verkehr untersteht der Aufsicht des BAV.
 Es ist befugt, Beschlüsse und Anordnungen von Organen oder Dienststellen der
 Unternehmen aufzuheben oder ihre Durchführung zu verhindern, wenn sie gegen
-dieses Gesetz, die Konzession, die Bewilligung oder internationale Vereinbarungen
-verstossen oder wichtige Landesinteressen verletzen.
 
-47
-48
+50
+51
 
 24
 
@@ -1755,9 +1759,11 @@ SR 741.01
 
 Personenbeförderungsgesetz
 
-Art. 53
-
 745.1
+
+dieses Gesetz, die Konzession, die Bewilligung oder internationale Vereinbarungen
+verstossen oder wichtige Landesinteressen verletzen.
+Art. 53
 
 Datenbearbeitung durch das BAV
 
@@ -1765,10 +1771,10 @@ Datenbearbeitung durch das BAV
 
 digen Daten bei den Unternehmen zu erheben und auf andere Weise zu bearbeiten.
 Die Unternehmen müssen die für die amtliche Verkehrsstatistik erforderlichen
-Angaben einreichen.49
+Angaben einreichen.52
 2 Das BAV kann Daten, die zur Ausstellung eines Ausweises dienen, bei den ent-
 
-sprechenden Personen erheben und auf andere Weise bearbeiten.50
+sprechenden Personen erheben und auf andere Weise bearbeiten.53
 3 Zum Zweck der Verkehrsplanung kann es von den Unternehmen verlangen, dass
 
 sie streckenbezogene Daten erheben und einreichen. Es kann diese Daten bekannt
@@ -1796,7 +1802,7 @@ Datenbearbeitung durch Unternehmen
 
 1 Die Unternehmen unterstehen für ihre konzessionierten und bewilligten Tätig-
 
-keiten den Artikeln 16–25bis des Bundesgesetzes vom 19. Juni 199251 über den
+keiten den Artikeln 16–25bis des Bundesgesetzes vom 19. Juni 199254 über den
 Datenschutz (DSG). Handeln sie dabei privatrechtlich, so unterstehen sie stattdessen
 den Artikeln 12–15 DSG.
 2 Sie können besonders schützenswerte Personendaten sowie Persönlichkeitsprofile
@@ -1808,21 +1814,14 @@ Bewilligung nach den Artikeln 6–8 wahrnehmen. Das Unternehmen bleibt für die
 Einhaltung der Datenschutzvorschriften verantwortlich.
 3 Die Aufsicht richtet sich nach Artikel 27 DSG.
 
-Art. 55
+52
 
-Videoüberwachung
-
-1 Die Unternehmen können zum Schutz der Reisenden, des Betriebes und der Infra-
-
-struktur eine Videoüberwachung einrichten.
-49
-
-50
-51
+53
+54
 
 Zweiter Satz eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten
-Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011
-911).
+Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603;
+BBl 2011 911).
 Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 235.1
@@ -1833,6 +1832,13 @@ SR 235.1
 
 Personenbeförderung
 
+Art. 55
+
+Videoüberwachung
+
+1 Die Unternehmen können zum Schutz der Reisenden, des Betriebes und der Infra-
+
+struktur eine Videoüberwachung einrichten.
 2 Sie können Dritte, auf die sie den Sicherheitsdienst übertragen haben, mit der
 
 Videoüberwachung beauftragen. Die Unternehmen sind für die Einhaltung der
@@ -1864,12 +1870,17 @@ die übrigen Streitigkeiten gelten die Vorschriften der Bundesverwaltungsrechtsp
 
 3 Im Beschwerdeverfahren gegen Verfügungen nach Artikel 32i ist die Rüge der
 
-Unangemessenheit unzulässig.52
-Art. 5753
+Unangemessenheit unzulässig.55
+Art. 5756
 
 Übertretungen
 
 1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
+
+55
+56
+
+26
 
 a.
 
@@ -1883,16 +1894,6 @@ c.
 
 Personen befördert und dabei einer Verfügung mit Strafandrohung nach diesem Artikel zuwiderhandelt.
 
-2 Wer fahrlässig handelt, wird mit Busse bis zu 50 000 Franken bestraft.
-3 Auf Antrag wird mit Busse bestraft, wer vorsätzlich oder fahrlässig ohne gültigen
-
-Fahrausweis oder andere Berechtigung ein Fahrzeug benützt.
-
-52
-53
-
-26
-
 Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
@@ -1902,6 +1903,10 @@ Personenbeförderungsgesetz
 
 745.1
 
+2 Wer fahrlässig handelt, wird mit Busse bis zu 50 000 Franken bestraft.
+3 Auf Antrag wird mit Busse bestraft, wer vorsätzlich oder fahrlässig ohne gültigen
+
+Fahrausweis oder andere Berechtigung ein Fahrzeug benützt.
 4 Auf Antrag wird mit Busse bestraft, wer vorsätzlich:
 
 a.
@@ -1940,7 +1945,7 @@ entgegen den Benützungsvorschriften bettelt.
 
 Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen oder
 Benützungsvorschriften für strafbar erklären.
-Art. 5854
+Art. 5857
 
 Vergehen
 
@@ -1948,14 +1953,19 @@ Vergehen
 
 sätzlich Videosignale unter Verletzung der in Artikel 55 aufgestellten Vorschriften
 aufzeichnet, aufbewahrt, nutzt oder bekannt gibt.
-2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.55
+2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.58
 
 Art. 59
 
 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch56 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
+Nach dem Strafgesetzbuch59 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
 werden:
+
+57
+58
+59
+
 a.
 
 Angestellte von Unternehmen mit einer Konzession oder Bewilligung nach
@@ -1966,29 +1976,11 @@ b.
 Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
 betraut sind.
 
-Art. 6057
-
-Zuständigkeit
-
-1 Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen
-
-nach Artikel 57 Absätze 1 und 2.58
-
-54
-55
-56
-57
-58
-
 Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
 Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
 SR 311.0
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3205; BBl 2013 7185).
 
 27
 
@@ -1996,12 +1988,19 @@ Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 
 Personenbeförderung
 
+Art. 6060
+
+Zuständigkeit
+
+1 Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen
+
+nach Artikel 57 Absätze 1 und 2.61
 2 Die Kantone sind zuständig für die Verfolgung und Beurteilung von Übertretungen
 
-nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.59
+nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.62
 3 Das Verfahren vor dem BAV richtet sich nach dem Bundesgesetz vom 22. März
 
-197460 über das Verwaltungsstrafrecht.
+197463 über das Verwaltungsstrafrecht.
 Art. 61
 
 Verwaltungsmassnahmen
@@ -2027,10 +2026,10 @@ in der Ausübung ihrer Funktionen wiederholt zu begründeten Klagen Anlass geben
 von diesen Funktionen zu entheben.
 4 Besteht der Verdacht, dass eine Übertretung nach Artikel 57 Absatz 1 oder 2
 
-begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.61
+begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.64
 5 Massnahmen nach den Absätzen 1–4 können unabhängig von der Einleitung und
 
-vom Ausgang eines Strafverfahrens getroffen werden.62
+vom Ausgang eines Strafverfahrens getroffen werden.65
 Art. 62
 
 Meldepflicht
@@ -2038,23 +2037,19 @@ Meldepflicht
 Polizei- und Strafbehörden sowie die Zollstellen melden der zuständigen Behörde
 alle Verstösse, die eine Massnahme nach Artikel 61 nach sich ziehen könnten.
 
-13. Abschnitt: Schlussbestimmungen
-Art. 63
-
-Vollzug
-
-1 Der
-
-Bundesrat erlässt die Ausführungsvorschriften. Er regelt insbesondere die
-Einzelheiten der Transportverträge.
-
-59
 60
 61
 62
+63
+64
+65
 
 28
 
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
+Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
 SR 313.0
@@ -2066,6 +2061,16 @@ Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 Personenbeförderungsgesetz
 
 745.1
+
+13. Abschnitt: Schlussbestimmungen
+Art. 63
+
+Vollzug
+
+1 Der
+
+Bundesrat erlässt die Ausführungsvorschriften. Er regelt insbesondere die
+Einzelheiten der Transportverträge.
 
 2 Er setzt die für den Vollzug dieses Gesetzes zu erhebenden Abgaben fest.
 3 Er kann Bestimmungen über die Aufbewahrungsfrist und die Versteigerung von
@@ -2079,7 +2084,7 @@ Art. 64
 
 Aufhebung bisherigen Rechts
 
-Das Personenbeförderungsgesetz vom 18. Juni 199363 wird aufgehoben.
+Das Personenbeförderungsgesetz vom 18. Juni 199366 wird aufgehoben.
 Art. 65
 
 Übergangsbestimmung
@@ -2088,24 +2093,33 @@ Verwaltungsräte oder Mitglieder vergleichbarer Organe, die die Voraussetzungen
 nach Artikel 29 Absatz 1 Buchstabe e nicht erfüllen, dürfen bis drei Jahre nach
 Inkrafttreten dieses Gesetzes im Amt bleiben, ohne dass das Unternehmen deswegen
 den Anspruch auf Abgeltungen verliert.
-Art. 6664
+Art. 6667
 
 Übergangsbestimmung zur Änderung vom 16. März 2012
 
 Der Bundesrat unterbreitet der Bundesversammlung den ersten Zahlungsrahmen
 nach Artikel 30a innerhalb von sechs Monaten nach Verabschiedung der Botschaft
 über die nächste Legislaturplanung.
-Datum des Inkrafttretens: 1. Januar 2010
-Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft65
+Art. 6768
 
-63
-64
-65
+Übergangsbestimmung zur Änderung vom 17. März 2017
+
+Konzessionen für Seilbahnen, die vor der Änderung vom 17. März 2017 für die nach
+bisherigem Recht höchstzulässige Dauer erteilt oder erneuert worden sind, gelten als
+für 40 Jahre erteilt oder erneuert.
+Datum des Inkrafttretens: 1. Januar 2010
+Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft69
+
+66
+67
+68
+69
 
 [AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2, 2006 5753
 Anhang Ziff. 2]
 Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 BRB vom 4. Nov. 2009 (AS 2009 5597)
 
 29
