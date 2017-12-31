@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 724.150"
 title: "Reglement über die Inanspruchnahme der Allmend"
 lang: "de"
-version: "2016-09-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20724.150/versions/3914/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20724.150/versions/4357/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4950"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Inanspruchnahme der Allmend
 
 (Allmendreglement)
 
-Vom 6. April 2004 (Stand 15. September 2016)
+Vom 6. April 2004 (Stand 1. Januar 2018)
 
 Der Gemeinderat Riehen
 
@@ -47,66 +47,82 @@ erlässt gestützt auf § 13 der Ordnung über die Inanspruchnahme der Allmend (
 
 <sup>1</sup> Die Grundgebühr zur Deckung des Verwaltungsaufwands beträgt: Fr. 20.–
 
+<sup>2</sup> Bei Benützungen der Allmend ohne Bewilligung beträgt die Grundgebühr für die nachträgliche Bewilligung Fr. 100.–. \*
+
 ###### § 5 Gebühren für die kommerzielle Benützung der Allmend
 
-<sup>1</sup> Für die kommerzielle Benutzung werden zusätzlich zu der Grundgebühr folgende Gebühren erhoben:
+<sup>1</sup> Für die kommerzielle Benützung werden zusätzlich zu der Grundgebühr folgende Gebühren erhoben: \*
 
-<sup>2</sup> Für Markt- und Verkaufsstände pro Stand:
+<sup>2</sup> Für Markt- und Verkaufsstände pro m² benutzte Standfläche: \*
 
-- a) Tagesgebühr ohne Samstag
-- b) Tagesgebühr Samstag
-- c) Wochengebühr (inkl. Samstag)
-- d) Monatsgebühr
-- e) Jahresgebühr
+- a) \* Tagesgebühr Montag bis Freitag
+- b) \* Tagesgebühr Samstag
+- c) \* Wochengebühr
+- d) \* Monatsgebühr:
+  -  ein Tag pro Woche
+  -  jeder weitere Tag pro Woche
+- e) \* Jahresgebühr:
+  -  ein Tag pro Woche
+  -  jeder weitere Tag pro Woche
 
 <sup>3</sup> Für Boulevard-Restaurants und Boulevard-Cafés:[^2]
 
-- a) pro m² und Jahr
-- b) Bei einer Laufzeit von sechs Monaten innerhalb eines Kalenderjahrs oder weniger wird die Jahresgebühr um die Hälfte reduziert.
+- a) \* pro m² und Jahr
+- b) \* pro m² und Saison (15. Februar bis 15. November)
 
-<sup>4</sup> Für Warenautomaten und Warenständer jeder Art
+<sup>3<sup>bis</sup></sup> Für Trottoirauslagen von Verkaufsbetrieben: \*
+
+- a) pro m² und Jahr
+- b) Mindestgebühr pro Jahr
+
+<sup>4</sup> Für unbediente Zeitungsboxen und Warenautomaten jeder Art: \*
 
 - a) pro dm³ und Jahr
 - b) Mindestgebühr pro Jahr
 
 <sup>4<sup>bis</sup></sup> Für Kulturplakate im Format A2, A3 und A4 pro Jahr und Plakat Fr. 32.–. \*
 
+<sup>4<sup>ter</sup></sup> Für provisorische Verkaufscontainer während Umbauten pro m² und Tag Fr. –.80. \*
+
 <sup>5</sup> Für übrige kommerzielle Nutzung pro m² und Tag Fr. 1.50
+
+<sup>6</sup> Für Reklamen: \*
+
+- a) pro m² und Jahr für das maximale rechteckige Ausmass der Oberfläche
+- b) Mindestgebühr pro Jahr
+
+<sup>7</sup> Firmenanschriften und Eigenreklamen bis zu einer Oberfläche von 0,5 m² sind gebührenfrei, wenn sie nicht mehr als 3 cm über die Gebäudeteile vorstehen, an denen sie angebracht sind. Pro Nutzeinheit ist eine gebührenfreie Firmenanschrift oder Eigenreklame zulässig. \*
+
+<sup>8</sup> Pro mobilem und nicht mobilem Reklamereiter bis DIN A0 und Jahr Fr. 100.–. Pro Geschäft wird maximal ein mobiler und ein nicht mobiler Reklamereiter bewilligt. \*
 
 ###### § 6 Gebühren für die nicht kommerzielle Benützung der Allmend
 
 <sup>1</sup> Für die nicht kommerzielle Benützung werden zusätzlich zu der Grundgebühr folgende Gebühren erhoben:
 
-<sup>2</sup> Für Baustelleninstallationen (Baracken, Container, Gerüste und dergleichen)
+<sup>2</sup> Für Baustelleninstallationen (Baracken, Container, Gerüste und dergleichen): \*
 
 - a) pro m² und Woche
-- b) Mindestgebühr pro Bewilligung
-- c) Angefangene Wochen zählen bei der Berechnung der Gebühren als ganze.
+- b) \* Mindestgebühr pro Bewilligung
+- b)<sup>bis</sup> \* Kabel- und Rohrüberführungen pro Laufmeter und Woche
+- c) \* angefangene Wochen zählen bei der Berechnung der Gebühren als ganze;
+- d) \* bei Ausstellung der Bewilligung für eine maximale Belegung von 50% im bewilligten Nutzungszeitraum wird die Gebühr um 50% reduziert;
+- e) \* Installationen bis 10 m² und 10 Tage sind gebührenfrei. Die Allmendbenützung ist der Gemeindeverwaltung mindestens eine Woche im Voraus zu melden.
 
-<sup>3</sup> Für Schaukästen und Schaufenster
+<sup>3</sup> … \*
 
-- a) pro dm³ und Jahr
-- b) Mindestgebühr pro Jahr
-
-<sup>4</sup> Für Schriften und Reklamen
-
-- a) pro m² und Jahr für das maximale, rechteckige Ausmass der Oberfläche
-- b) Mindestgebühr pro Jahr
+<sup>4</sup> … \*
 
 <sup>5</sup> Für übrige Benützung pro m² und Tag Fr. –.50
 
-<sup>6</sup> Für andere Objekte, welche die Allmend beanspruchen
-
-- a) pro dm³ und Jahr
-- b) Mindestgebühr pro Jahr
+<sup>6</sup> … \*
 
 # II. Verleihung von Benützungsrechten und Aufgrabung der Allmend
 
 ###### § 7 Verleihung
 
-<sup>1</sup> Gesuche um Verleihung von öffentlich-rechtlichen Benützungsrechten müssen schriftlich bei der Gemeindeverwaltung eingereicht werden.
+<sup>1</sup> Gesuche für Nutzungsbewilligungen für Bauten und Anlagen auf Allmend (Verleihung) müssen schriftlich bei der Gemeindeverwaltung eingereicht werden. \*
 
-<sup>2</sup> Der Gemeinderat oder der Einwohnerrat[^3] trifft den Entscheid in Form eines Verleihungsbeschlusses.
+<sup>2</sup> Der Gemeinderat trifft den Entscheid in Form einer Nutzungsbewilligung. \*
 
 ###### § 8 Aufgrabung
 
@@ -134,14 +150,75 @@ KB 24.04.2004
 |---|---|---|---|---|
 | 06.04.2004 | 01.05.2004 | Erlass | Erstfassung | KB 24.04.2004 |
 | 06.09.2016 | 15.09.2016 | § 5 Abs. 4<sup>bis</sup> | eingefügt | KB 14.09.2016 |
+| 06.02.2018 | 01.01.2018 | § 4 Abs. 2 | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 1 | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2 | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. a) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. b) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. c) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. d) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. d), 1. | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. d), 2. | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. e) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. e), 1. | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 2, lit. e), 2. | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 3, lit. a) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 3, lit. b) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 3<sup>bis</sup> | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 4 | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 4<sup>ter</sup> | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 6 | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 7 | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 5 Abs. 8 | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 2 | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 2, lit. b) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 2, lit. b)<sup>bis</sup> | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 2, lit. c) | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 2, lit. d) | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 2, lit. e) | eingefügt | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 3 | aufgehoben | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 4 | aufgehoben | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 6 Abs. 6 | aufgehoben | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 7 Abs. 1 | geändert | KB 14.02.2018 |
+| 06.02.2018 | 01.01.2018 | § 7 Abs. 2 | geändert | KB 14.02.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.04.2004 | 01.05.2004 | Erstfassung | KB 24.04.2004 |
+| § 4 Abs. 2 | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 1 | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 2 | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 2, lit. a) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 2, lit. b) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 2, lit. c) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 2, lit. d) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 2, lit. d), 1. | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 2, lit. d), 2. | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 2, lit. e) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 2, lit. e), 1. | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 2, lit. e), 2. | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 3, lit. a) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 3, lit. b) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 5 Abs. 3<sup>bis</sup> | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 4 | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
 | § 5 Abs. 4<sup>bis</sup> | 06.09.2016 | 15.09.2016 | eingefügt | KB 14.09.2016 |
+| § 5 Abs. 4<sup>ter</sup> | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 6 | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 7 | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 5 Abs. 8 | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 6 Abs. 2 | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 6 Abs. 2, lit. b) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 6 Abs. 2, lit. b)<sup>bis</sup> | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 6 Abs. 2, lit. c) | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 6 Abs. 2, lit. d) | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 6 Abs. 2, lit. e) | 06.02.2018 | 01.01.2018 | eingefügt | KB 14.02.2018 |
+| § 6 Abs. 3 | 06.02.2018 | 01.01.2018 | aufgehoben | KB 14.02.2018 |
+| § 6 Abs. 4 | 06.02.2018 | 01.01.2018 | aufgehoben | KB 14.02.2018 |
+| § 6 Abs. 6 | 06.02.2018 | 01.01.2018 | aufgehoben | KB 14.02.2018 |
+| § 7 Abs. 1 | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
+| § 7 Abs. 2 | 06.02.2018 | 01.01.2018 | geändert | KB 14.02.2018 |
 
 [^1]: RiE 724.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-[^3]: Vgl. § 16 Abs. 1 und 4 des Allmendgesetzes.
