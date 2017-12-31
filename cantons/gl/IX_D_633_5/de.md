@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/38565/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/194244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7566"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IX D/633/5
 Verordnung über die Viehsteuer *
 (Viehsteuerverordnung, ViehStv)
-Vom 22. April 2014 (Stand 1. März 2016)
+Vom 22. April 2014 (Stand 1. Januar 2018)
 
 Der Regierungsrat,
 gestützt auf Artikel 25 des Einführungsgesetzes zum Tierschutzgesetz und
@@ -21,8 +21,6 @@ verordnet:
 Art. 1
 
 Viehsteuer
-
-1
 
 Der Tierhalter oder die Tierhalterin respektive der Alpbewirtschafter oder
 die Alpbewirtschafterin (nachfolgend: Tierhalter) haben pro Tier zu entrichten:
@@ -45,31 +43,33 @@ f.
 Hirsch, Lama, Alpaka
 1.80 Franken;
 g.
-Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren 0.10
-Franken;
+Kaninchen (jeden Alters) für Bestände mit mehr als
+50 Zuchttieren
+0.10 Franken;
 h.
-Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren
-0.10
-Franken.
+Geflügel für Bestände mit mehr als 250 Lege- oder
+Zuchttieren
+0.10 Franken.
 2
-Je Bienenvolk beträgt die Steuer 0.50 Franken.
+Je Bienenvolk beträgt die Steuer 1.00 Franken. *
+1
+
 Art. 2
 
 Einzug
 
-1
-
-Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig
-mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung2) vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher
+Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit
+den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung2) vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher
 Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der
 Alpfahrt. *
+1
+
 Art. 3
 
 Kostentragung im Schadenfall
 
-1
-
 Im Schadenfall werden nur Tiere entschädigt, für welche die Viehsteuer bezahlt worden ist.
+1
 
 1)
 2)
@@ -83,7 +83,6 @@ SBE 2014 10
 
 IX D/633/5
 Art. 4
-1
 
 Rechtsschutz
 
@@ -92,6 +91,7 @@ ausgestaltet.
 2
 Gegen diese kann binnen 30 Tagen beim Kantonstierarzt oder bei der
 Kantonstierärztin Einsprache erhoben werden.
+1
 
 2
 
@@ -128,6 +128,16 @@ geändert
 
 SBE 2016 04
 
+26.06.2018
+
+01.01.2018
+
+Art. 1 Abs. 2
+
+geändert
+
+SBE 2018 18
+
 3
 
 IX D/633/5
@@ -152,6 +162,16 @@ Erlasstitel
 geändert
 
 SBE 2016 04
+
+Art. 1 Abs. 2
+
+26.06.2018
+
+01.01.2018
+
+geändert
+
+SBE 2018 18
 
 Art. 2 Abs. 1
 
