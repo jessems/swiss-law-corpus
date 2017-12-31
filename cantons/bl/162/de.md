@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "162"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/11688/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/11690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3003"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Information und den Datenschutz (Informationsund Datenschutzgesetz, IDG)
-Vom 10. Februar 2011 (Stand 1. Januar 2015)
+Vom 10. Februar 2011 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1 sowie § 6 Absatz 2 Buchstabe g und § 56 Absätze 2
 und 3 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
@@ -598,12 +598,34 @@ Sie oder er wird vom Landrat auf Vorschlag des Regierungsrats auf Amtsperiode ge
 § 38
 Personal
 1
-Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat genehmigten Voranschlags für Anstellungen und Beförderungen der weiteren Mitarbeitenden der Aufsichtsstelle zuständig.
-§ 39
-Voranschlag
+Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat beschlossenen Budgetkredits für Anstellungen und Beförderungen der weiteren
+Mitarbeitenden der Aufsichtsstelle zuständig. *
+§ 38a * Haushaltführung
 1
-Die Aufsichtsstelle erstellt ihren eigenen Voranschlag. Der Regierungsrat
-leitet ihn unverändert an den Landrat weiter.
+Für die Haushaltführung der Aufsichtsstelle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
+2
+Die oder der Datenschutzbeauftragte:
+a.
+verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+b.
+beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+c.
+bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat zuständig ist;
+d.
+sorgt für ein zweckmässiges Controlling.
+3
+Nachtragskreditbegehren der Aufsichtsstelle werden dem Landrat unverändert unterbreitet.
+4
+Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren der Aufsichtsstelle stellen.
+§ 39
+Aufgaben- und Finanzplan *
+1
+Die Aufsichtsstelle erstellt ihren eigenen Aufgaben- und Finanzplan. *
+2
+Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Aufsichtsstelle unverändert in denjenigen des Kantons. *
+3
+Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans
+der Aufsichtsstelle stellen. *
 § 40
 Aufgaben
 1
@@ -615,13 +637,23 @@ b.
 kontrolliert gemäss § 12 vorab Bearbeitungen von Personendaten;
 c.
 berät die öffentlichen Organe in Fragen des Umgangs mit Informationen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1165
+
+13
+
+162
+
 d.
-berät die betroffenen Personen über ihre Rechte;
 e.
-vermittelt zwischen betroffenen Personen und öffentlichen Organen;
 f.
+
+berät die betroffenen Personen über ihre Rechte;
+vermittelt zwischen betroffenen Personen und öffentlichen Organen;
 nimmt Stellung zu Erlassen, die für den Umgang mit Informationen oder
 den Datenschutz erheblich sind.
+
 § 41
 Kontrollbefugnisse
 1
@@ -633,15 +665,6 @@ Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Auf
 3
 Die Berichte, welche die Aufsichtsstelle im Rahmen der Kontrolltätigkeit erstellt oder erstellen lässt, sind samt den ihnen zugrunde liegenden Materialien
 nicht öffentlich im Sinne von § 23 Absatz 1. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1165
-
-13
-
-162
-
 § 42
 Aufforderung
 1
@@ -663,13 +686,22 @@ Keine Weisung kann gegenüber dem Kantonsgericht erlassen werden.
 Die Aufsichtsstelle kann direkt eine Weisung erlassen, wenn absehbar ist,
 dass das öffentliche Organ eine Empfehlung ablehnen oder ihr keine Folge
 leisten wird.
-4
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1165
+
+14
+
+162
+
 Das öffentliche Organ, an welches die Weisung gerichtet ist, kann sie mit einer Beschwerde gemäss den §§ 27ff. Verwaltungsverfahrensgesetz beim Regierungsrat anfechten.
 5
 Anstalten des kantonalen öffentlichen Rechts richten ihre Beschwerde direkt
 an das Kantonsgericht.
 6
 Die Aufsichtsstelle ist beschwerdeberechtigt gegen die Beschwerdeentscheide des Regierungsrats.
+4
+
 § 45
 Zusammenarbeit
 1
@@ -680,17 +712,8 @@ gleichen Aufgaben erfüllen, zusammen.
 Verschwiegenheit
 1
 Die Leiterin oder der Leiter und die Mitarbeitenden der Aufsichtsstelle unterstehen bezüglich der Informationen, die sie bei ihrer Tätigkeit zur Kenntnis nehmen, der gleichen Pflicht zur Verschwiegenheit wie das bearbeitende öffentliche Organ.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1165
-
-14
-
-162
-
-Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
 2
-
+Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
 § 47
 Berichterstattung
 1
@@ -710,6 +733,14 @@ Die oder der kommunale Beauftragte und allfällige weitere Mitarbeitende dürfen
 4
 Die §§ 40 bis 47 gelten analog für die kommunale Aufsichtsstelle in ihrem Zuständigkeitsbereich.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1165
+
+15
+
+162
+
 9 Strafbestimmungen
 § 49
 Vertragswidriges Bearbeiten von Personendaten
@@ -721,14 +752,6 @@ mit Busse bestraft.
 Wer Personendaten, die sie oder er von einem öffentlichen Organ zum Bearbeiten für einen nicht personenbezogenen Zweck erhalten hat, entgegen der
 Verpflichtung gemäss § 20 Absatz 3 vorsätzlich oder fahrlässig an Dritte weiter
 gibt, wird mit Busse bestraft.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1165
-
-15
-
-162
 
 10 Änderung und Aufhebung bisherigen Rechts
 § 50
@@ -750,16 +773,6 @@ Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorgan
 Personalgesetz: Das Gesetz vom 25. September 1997 9) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 10)
 6.
 Archivierungsgesetz: Das Gesetz vom 11. Mai 2006 11) über die Archivierung (Archivierungsgesetz) wird wie folgt geändert: ... 12)
-7.
-Gemeindegesetz: Das Gesetz vom 28. Mai 1970 13) über die Organisation
-und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...14)
-8.
-Polizeigesetz: Das Polizeigesetz vom 28. November 1996 15) wird wie folgt
-geändert: ...16)
-§ 51
-Aufhebung bisherigen Rechts
-1
-Das Gesetz vom 7. März 1991 17) über den Schutz von Personendaten (Datenschutzgesetz) wird aufgehoben.
 
 1) GS 36.685, SGS 107
 2) Vgl. GS 37.1165.
@@ -773,21 +786,30 @@ Das Gesetz vom 7. März 1991 17) über den Schutz von Personendaten (Datenschutz
 10) Vgl. GS 37.1165.
 11) GS 35.948, SGS 163
 12) Vgl. GS 37.1165.
-13) GS 24.293, SGS 180
-14) Vgl. GS 37.1165.
-15) GS 32.778, SGS 700
-16) Vgl. GS 37.1165.
-17) GS 30.625, SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
 
+16
+
 162
 
-16
-11 Schlussbestimmungen
+7.
 
+Gemeindegesetz: Das Gesetz vom 28. Mai 1970 1) über die Organisation
+und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...2)
+Polizeigesetz: Das Polizeigesetz vom 28. November 1996 3) wird wie folgt
+geändert: ...4)
+
+8.
+
+§ 51
+Aufhebung bisherigen Rechts
+1
+Das Gesetz vom 7. März 1991 5) über den Schutz von Personendaten (Datenschutzgesetz) wird aufgehoben.
+
+11 Schlussbestimmungen
 § 52
 Fristen
 1
@@ -799,9 +821,21 @@ verlängern.
 § 53
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 1).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 6).
 
-1) Vom Regierungsrat am 4. Dezember 2012 auf den 1. Januar 2013 in Kraft gesetzt.
+1)
+2)
+3)
+4)
+5)
+6)
+
+GS 24.293, SGS 180
+Vgl. GS 37.1165.
+GS 32.778, SGS 700
+Vgl. GS 37.1165.
+GS 30.625, SGS 162
+Vom Regierungsrat am 4. Dezember 2012 auf den 1. Januar 2013 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -858,9 +892,80 @@ GS 2014.120
 
 Anhang 1
 
-Name und Inhalt geändert
+Name und Inhalt ge-
 
 GS 2014.120
+
+ändert
+01.06.2017
+
+01.01.2018
+
+§ 38 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 38a
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 39
+
+Titel geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 39 Abs. 2
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 39 Abs. 3
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.063
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -901,6 +1006,66 @@ geändert
 
 GS 2014.120
 
+§ 38 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 38a
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 39
+
+01.06.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.063
+
+§ 39 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 39 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 39 Abs. 3
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
 § 41 Abs. 3
 
 18.09.2014
@@ -920,6 +1085,16 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.120
+
+Anhang 1
+
+01.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.063
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1005,6 +1180,20 @@ Bemerkungen
 
 01.07.2008
 
+01.06.2017
+
+2017.063
+
+01.01.2018
+
+LRV 2015-435
+
+11.05.2006
+
+35.948
+
+01.10.2006
+
 18.09.2014
 
 2014.120
@@ -1012,11 +1201,5 @@ Bemerkungen
 01.01.2015
 
 LRV 2013/379
-
-11.05.2006
-
-35.948
-
-01.10.2006
 
 LRV 2005-193
