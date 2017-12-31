@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "450.11"
 title: "Verordnung des Regierungsrates zum Gesetz zum Schutz und zur Pflege der Natur und der Heimat"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/91893/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/91898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18420"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 450.11
 
 Verordnung des Regierungsrates zum Gesetz zum Schutz
-und zur Pflege der Natur und der Heimat
-vom 29. März 1994 (Stand 1. Januar 2017)
+und zur Pflege der Natur und der Heimat (RRV NHG)
+vom 29. März 1994 (Stand 1. Januar 2018)
 
 1. Allgemeines
 § 1
@@ -45,13 +45,16 @@ mitzuteilen sind, sind in Anhang I zu dieser Verordnung aufgelistet.
 1
 
 450.11
-
-RRV Natur- und Heimatschutz (RRV NHG)
-
 § 5
+
+RRV NHG
+
 Schadenersatz
-1 Schadenersatzansprüche im Sinne von § 6 Absatz 2 des Gesetzes können für den
+
+Schadenersatzansprüche im Sinne von § 6 Absatz 2 des Gesetzes können für den
 Kanton bis zu einem Betrag von Fr. 5000.– durch die Departemente anerkannt werden. Die Anerkennung höherer Schadensummen bedarf der Zustimmung des Regierungsrates.
+1
+
 § 6
 Geringfügige Eingriffe
 1 Geringfügige Eingriffe gemäss § 7 Absatz 1 des Gesetzes sind Eingriffe, welche
@@ -82,7 +85,7 @@ Gesuch mit ihrer Stellungnahme an die betroffene Fachstelle weiter.
 
 2
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 450.11
 
@@ -100,7 +103,7 @@ der Empfänger seine Verpflichtungen nicht erfüllt,
 verfügte oder vereinbarte Auflagen nicht eingehalten werden oder
 3.
 das Objekt seinem Zweck entfremdet wird.
-2 Rückerstattete Beiträge und Abgeltungen des Kantons fallen in die Spezialfinanzie rung.
+2 Rückerstattete Beiträge und Abgeltungen des Kantons fallen in die Spezialfinanzierung.
 3 Das Rückforderungsrecht verjährt zehn Jahre nach der Auszahlung. Zurückzuerstattende Beiträge und Abgeltungen sind ab Entstehung des Rückforderungsanspruchs zu verzinsen. Der Zinssatz entspricht jenem der Kantonalbank für Darlehen
 an öffentlich-rechtliche Körperschaften.
 
@@ -122,12 +125,13 @@ Schutzverordnungen oder -verfügungen beschränkt oder durch Bewirtschaftungsver
 3
 
 450.11
-
-RRV Natur- und Heimatschutz (RRV NHG)
-
 § 13
+
+RRV NHG
+
 Bedingungen und Auflagen
-1 Für mit Beiträgen unterstützte Objekte gelten folgende allgemeine Bedingungen
+
+Für mit Beiträgen unterstützte Objekte gelten folgende allgemeine Bedingungen
 und Auflagen:
 1.
 auf artenreichen, extensiv genutzten Wiesen, Streueland, Hecken und Feldgehölzen dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden;
@@ -139,40 +143,48 @@ frühestens ab 15. September zulässig;
 3.
 das Streueland darf in der Regel nicht vor Anfang September geschnitten werden; die gebietsspezifischen Eigenarten sind beim Festlegen des Schnittermins
 zu berücksichtigen.
+1
+
 § 14
 Ausschluss von Beiträgen
 1 Keine Beiträge werden geleistet für Massnahmen, welche
-1.
-in Erfüllung der Unterhaltspflicht nach den §§ 6 und 20 des Wasserbaugesetzes1) erbracht werden müssen,
+1. * in Erfüllung der Unterhaltspflicht gemäss den §§ 9 und 31 des Gesetzes über
+den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG) 1)
+erbracht werden müssen,
 2.
 in Erfüllung der Unterhaltspflicht nach der Forstgesetzgebung erbracht werden müssen,
 3. * …
 § 15 *
 Ansätze
 1 Der Grundbeitrag für die Bewirtschaftung und Pflege von artenreichen, extensiv
-genutzten Wiesen und Streuflächen, von Hecken und Feldgehölzen mit einem vorgelagerten Krautsaum sowie von Hochstammobstbäumen richtet sich nach den Biodiversitätsbeiträgen der Direktzahlungsverordnung 2). *
+genutzten Wiesen und Streuflächen, von Hecken und Feldgehölzen mit einem vorgelagerten Krautsaum sowie von Hochstammobstbäumen richtet sich nach den Biodiversitätsbeiträgen der Direktzahlungsverordnung2). *
 § 16 *
 Zuschläge
-1 Für Qualitäten wie besonderer Artenreichtum, wichtige Vernetzungselemente sowie
-für erschwerte Nutzung oder Zugänglichkeit ist der Grundbeitrag angemessen, maximal um 50 % zu erhöhen.
+1 Für Qualitäten wie besonderer Artenreichtum, wichtige Vernetzungselemente sowie für erschwerte Nutzung oder Zugänglichkeit ist der Grundbeitrag angemessen,
+maximal um 50 % zu erhöhen.
 
 1)
 2)
 
 4
 
-721.1
+RB 721.1
 SR 910.13
-
-RRV Natur- und Heimatschutz (RRV NHG)
 
 450.11
 
-§ 16a * Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
-1 Die Beiträge nach den §§ 15 und 16 werden um die Beiträge gekürzt, die für die
+RRV NHG
+
+§ 16a *
+
+Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
+
+Die Beiträge nach den §§ 15 und 16 werden um die Beiträge gekürzt, die für die
 gleiche ökologische Leistung auf einer landwirtschaftlichen Nutzfläche oder der
-Betriebsfläche nach den Artikeln 55 bis 62 der Direktzahlungsverordnung1) gewährt
+Betriebsfläche nach den Artikeln 55 bis 62 der Direktzahlungsverordnung 3) gewährt
 werden. *
+1
+
 § 17
 Hecken und Feldgehölze
 1 Bei Beiträgen für die Neuanlage von Hecken und Feldgehölzen werden die vollen
@@ -195,19 +207,21 @@ Sie setzen voraus, dass die bisherige Nutzung zulässig und einem nachhaltigen N
 Natur und Landschaft sind die entsprechenden Richtlinien der landwirtschaftlichen
 Beratungsstelle „agridea“, Lindau, beizuziehen. Diese gelangen insbesondere im Zusammenhang mit dem Ausscheiden von Pufferzonen im Umfeld von Naturschutzgebieten sowie der Neuanlage von Vernetzungselementen wie Hecken oder Feldgehölzen zur Anwendung. *
 
-1)
+3)
 
 SR 910.13
 
 5
 
 450.11
-
-RRV Natur- und Heimatschutz (RRV NHG)
-
 § 21
+
+RRV NHG
+
 Weitere Beiträge
-1 Der Kanton kann weitere Beiträge gemäss Artikel 18 Absatz 1 des Gesetzes ausrichten.
+
+Der Kanton kann weitere Beiträge gemäss Artikel 18 Absatz 1 des Gesetzes ausrichten.
+1
 
 2.2.3. Bewirtschaftungsverträge, Verfahren
 § 22
@@ -228,7 +242,7 @@ die Beitragshöhe, unterteilt nach Grundbeitrag, Zuschlägen und Abgeltungen;
 6.
 den Zeitpunkt der Auszahlung;
 7.
-die Beitragsempfänger, wenn die Beiträge nicht ausschliesslich dem Bewirt schafter ausbezahlt werden;
+die Beitragsempfänger, wenn die Beiträge nicht ausschliesslich dem Bewirtschafter ausbezahlt werden;
 8.
 die Folgen der Nichterfüllung.
 § 23
@@ -246,7 +260,7 @@ Beitragszahlung
 
 6
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 450.11
 
@@ -280,7 +294,7 @@ dass unerlässliche Massnahmen andernfalls nicht finanziert werden können, kön
 die Ansätze gemäss § 27 erhöht werden. *
 2 Bei geschützten Objekten kann der Kanton einen Bonus von maximal 20 % seines
 Beitrages ausrichten.
-3 Bei Objekten im Eigentum von öffentlich-rechtlichen Körperschaften ist deren Finanzkraft angemessen zu berücksichtigen.
+3 Bei Objekten im Eigentum von öffentlich-rechtlichen Körperschaften ist deren Fi nanzkraft angemessen zu berücksichtigen.
 § 29
 Abgeltungen für archäologische Fundstellen
 1 Abgeltungen des Kantons für archäologische Objekte sind unter sinngemässer Anwendung der §§ 11 bis 24 festzulegen.
@@ -289,7 +303,7 @@ Abgeltungen für archäologische Fundstellen
 
 450.11
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 2.3.3. … *
 § 30 *
@@ -302,7 +316,7 @@ Beitragsgesuche, Auszahlung
 1 Die Gesuche sind vor der Durchführung der beabsichtigten Massnahmen einzureichen. In besonderen Fällen kann die Fachstelle eine vorzeitige Inangriffnahme bewilligen.
 2 Mit der Beitragszusicherung werden den Gesuchstellern die Einstufung der Objekte, die aufgrund des Kostenvoranschlages voraussichtlich anrechenbaren Kosten sowie der prozentuale Beitragssatz mitgeteilt. Die definitive Bemessung des Beitrages
 sowie die Auszahlung erfolgen nach Vorliegen der Schlussabrechnung und Dokumentation.
-3 Bei grösseren Beitragsleistungen sowie in anderen begründeten Fällen sind Vorausund Akonto- beziehungsweise Ratenzahlungen möglich.
+3 Bei grösseren Beitragsleistungen sowie in anderen begründeten Fällen sind Voraus- und Akonto- beziehungsweise Ratenzahlungen möglich.
 
 3. Besonderes
 3.1. Natur- und Landschaftsschutz
@@ -326,7 +340,7 @@ der Fischatlas;
 
 SR 451
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 450.11
 
@@ -349,9 +363,9 @@ das Inventar der Landschaften und Naturdenkmäler von nationaler Bedeutung,
 1 Das Departement für Bau und Umwelt erlässt die notwendigen Anordnungen zum
 Schutz und zum Unterhalt der Biotope von nationaler Bedeutung in der Form von
 Plänen.
-2 Einsprachen sind an das Departement zu richten. Im übrigen gelten für das Verfah ren die §§ 29, 30 und 31 Absätze 1 und 4 des Planungs- und Baugesetzes1).
+2 Einsprachen sind an das Departement zu richten. Im übrigen gelten für das Verfah ren die §§ 29, 30 und 31 Absätze 1 und 4 des Planungs- und Baugesetzes (PBG)1).
 3 Rechtskräftige Anordnungen, die sich an die Allgemeinheit richten wie Betretungsoder Pflanzenpflückverbote sind, gegebenenfalls unter Hinweis auf die Straffolgen
-gemäss Artikel 292 des Strafgesetzbuches 2), in geeigneter Weise am Objekt bekanntzumachen.
+gemäss Artikel 292 des Strafgesetzbuches2), in geeigneter Weise am Objekt bekanntzumachen.
 § 34
 Ökologischer Ausgleich
 1 Der ökologische Ausgleich bezweckt insbesondere, isolierte Biotope miteinander
@@ -366,14 +380,14 @@ des Gesetzes fest.
 1)
 2)
 
-700
+RB 700
 SR 311.0
 
 9
 
 450.11
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 In Ausnahmefällen, namentlich wenn eine Neuanlage gleichartiger Lebensräume
 nicht sinnvoll oder nicht möglich ist, kann der Ersatz in Form einer Geldleistung er folgen. Diese ist aufgrund einer ökologischen Gesamtwürdigung festzulegen und hat
@@ -388,13 +402,14 @@ Fangen von wildlebenden Tieren sowie die Werbung dafür sind verboten.
 § 37
 Schutz seltener Pflanzen und Tiere
 1 Das Pflücken, Ausgraben, Ausreissen, Wegführen, Feilbieten, Verkaufen, Kaufen
-oder Vernichten der in Anhang II zu dieser Verordnung aufgeführten Pflanzen ist untersagt.
+oder Vernichten der in Anhang II zu dieser Verordnung aufgeführten Pflanzen ist
+untersagt.
 2 Es ist untersagt, die im Anhang II aufgeführten Tierarten
 1.
 zu töten, zu verletzen oder zu fangen sowie ihre Eier, Larven, Puppen, Nester
 oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen,
 2.
-lebend oder tot einschliesslich der Eier, Larven, Puppen oder Nester mitzufüh ren, zu versenden, anzubieten, auszuführen, andern zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei solchen Handlungen mitzuwirken.
+lebend oder tot einschliesslich der Eier, Larven, Puppen oder Nester mitzuführen, zu versenden, anzubieten, auszuführen, andern zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei solchen Handlungen mitzuwirken.
 3 Die Fachstelle kann Ausnahmen im gleichen Umfang bewilligen, wie es das Bundesrecht zulässt.
 § 38
 Schutz von Pilzen
@@ -402,8 +417,8 @@ Schutz von Pilzen
 Grosspilze der Schweiz, Ausgabe 2007, des Bundesamtes für Umwelt aufgeführten
 Pilze ist untersagt. *
 2 … *
-3 Von allen Arten dürfen wenige Exemplare zu Studienzwecken oder zur Vorlage bei
-der amtlichen Pilzkontrollstelle gepflückt werden.
+3 Von allen Arten dürfen wenige Exemplare zu Studienzwecken oder zur Vorlage
+bei der amtlichen Pilzkontrollstelle gepflückt werden.
 4 Vom Schutz ausgenommen sind die in Kulturen gezüchteten Pilze. *
 § 39
 Sammelbeschränkung
@@ -411,14 +426,19 @@ Sammelbeschränkung
 
 10
 
-RRV Natur- und Heimatschutz (RRV NHG)
-
 450.11
 
+RRV NHG
+
 § 40
+
 Pflückverbot
-1 In Naturschutzzonen gilt ein absolutes Pflückverbot für sämtliche Pilzarten.
-2 In besonderen Fällen, namentlich für Studienzwecke, kann die Fachstelle Ausnahmen bewilligen.
+
+In Naturschutzzonen gilt ein absolutes Pflückverbot für sämtliche Pilzarten.
+In besonderen Fällen, namentlich für Studienzwecke, kann die Fachstelle Ausnahmen bewilligen.
+1
+2
+
 § 41
 Abbrennverbot
 1 Das Abbrennen von Gras, Heu, Streu und Schilf ist verboten.
@@ -464,7 +484,7 @@ das Objekt rechtskräftig nicht unter Schutz gestellt wurde;
 
 450.11
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 3.
 über das Objekt noch kein Entscheid über den Schutz gefällt wurde.
@@ -485,7 +505,7 @@ zur Information des Eigentümers auf der Versicherungspolice aufgeführt.
 Gebäudeversicherung
 1 Der Kanton versichert den historischen Mehrwert sämtlicher vom Regierungsrat
 gemäss § 44 Absatz 1 bezeichneter Gebäude in einer einheitlichen Neuwertversicherung. In diesem Umfang gilt er als eigenständiger Versicherungsnehmer.
-2 Die Versicherung wird als freiwillige Versicherung im Sinne von § 43 des Gebäudeversicherungsgesetzes 1) gestaltet. Vorbehältlich der besonderen Vereinbarungen in
+2 Die Versicherung wird als freiwillige Versicherung im Sinne von § 43 des Gebäudeversicherungsgesetzes1) gestaltet. Vorbehältlich der besonderen Vereinbarungen in
 der Police, namentlich bezüglich eines allfälligen Nichtwiederaufbaus, gelten die
 Bestimmungen über die Gebäudeversicherung sinngemäss.
 3 Im Falle von Wiederaufbau oder Wiederherstellung durch den Eigentümer entscheidet das Amt für Denkmalpflege über die Verwendung der Versicherungsleistungen, soweit sie den zusätzlich versicherten historischen Mehrwert abgelten. Nicht
@@ -502,9 +522,9 @@ die Wahrung der archäologischen Fundstellen und Objekte,
 
 12
 
-956.1
+RB 956.1
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 2.
 3.
@@ -533,14 +553,14 @@ Publikation verbunden werden. Das Publikationsrecht ist dem Kanton vorbehalten.
 § 48
 Begriffe
 1 Fundstellen sind Fundstätten aus urgeschichtlicher und historischer oder neuerer
-Zeit sowie Stätten von kulturgeschichtlicher, historischer, militärgeschichtlicher oder
-heimatkundlicher Bedeutung.
+Zeit sowie Stätten von kulturgeschichtlicher, historischer, militärgeschichtlicher
+oder heimatkundlicher Bedeutung.
 2 Naturkörper sind erd- und vegetationsgeschichtliche Zeugen wie Skelette, Fossilien
 tierischer oder pflanzlicher Herkunft, Mooreichen, Findlinge, Mineralien und dergleichen.
 3 Altertümer sind alle Erzeugnisse menschlicher Tätigkeiten aus früheren Zeiten.
 § 49
 Sicherung von Funden
-1 Zur Sicherung des Eigentums an wissenschaftlichen Gegenständen gemäss Artikel 724 des Schweizerischen Zivilgesetzbuches 1) kann die Fachstelle die erforderlichen Massnahmen, insbesondere die Einstellung von Bauarbeiten, anordnen. Die
+1 Zur Sicherung des Eigentums an wissenschaftlichen Gegenständen gemäss Artikel 724 des Schweizerischen Zivilgesetzbuches1) kann die Fachstelle die erforderlichen Massnahmen, insbesondere die Einstellung von Bauarbeiten, anordnen. Die
 Anordnungen sind sofort vollstreckbar.
 
 1)
@@ -550,18 +570,20 @@ SR 210
 13
 
 450.11
-
-RRV Natur- und Heimatschutz (RRV NHG)
-
 § 50
+
+RRV NHG
+
 Meldepflicht
-1 Finder von herrenlosen Naturkörpern oder Altertümern oder der Eigentümer des
+
+Finder von herrenlosen Naturkörpern oder Altertümern oder der Eigentümer des
 Fundgrundstückes sind verpflichtet, Funde unverzüglich der Fachstelle zu melden.
 Allfällige Arbeiten am Fundort sind sofort einzustellen, bis die Freigabe durch die
 Fachstelle erfolgt.
 2 Die Gemeindebehörden sind verpflichtet, Bauvorhaben in Gebieten mit bekannten
 oder vermuteten archäologischen Funden sowie ihnen bekanntgewordene Funde der
 Fachstelle zu melden.
+1
 
 4. Übergangs-, Schluss- und Strafbestimmungen
 § 51
@@ -597,13 +619,14 @@ SR 451
 
 450.11
 
-RRV Natur- und Heimatschutz (RRV NHG)
+RRV NHG
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 § 1 Abs. 1, 1.
 § 13 Abs. 1, 2.
+§ 14 Abs. 1, 1.
 § 14 Abs. 1, 3.
 § 15
 § 15 Abs. 1
@@ -642,6 +665,7 @@ Beschluss
 29.03.1994
 25.10.2016
 05.10.2010
+12.12.2017
 05.10.2010
 05.10.2010
 25.10.2016
@@ -680,6 +704,7 @@ Inkrafttreten
 01.04.1994
 29.10.2016
 01.11.2010
+01.01.2018
 01.11.2010
 01.11.2010
 29.10.2016
@@ -716,6 +741,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 aufgehoben
@@ -756,6 +782,7 @@ Amtsblatt
 ABl. 13/1994
 43/2016
 40/2010
+50/2017
 40/2010
 40/2010
 43/2016
