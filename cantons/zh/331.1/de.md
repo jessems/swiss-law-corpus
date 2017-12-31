@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.1"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/126475/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/126485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22620"
 format: "pdf"
 ---
@@ -16,18 +16,18 @@ Justizvollzugsverordnung (JVV)
 Justizvollzugsverordnung (JVV)
 (vom 6. Dezember 2006)1
 Der Regierungsrat,
-gestützt auf §§ 14 Abs. 2, 15, 18 und 31 des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)3, Art. 235 f. und 445 StPO9, Art. 75 ff.
+gestützt auf §§ 14 Abs. 2, 15, 18 und 31 des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)3, Art. 235 f. und 445 StPO11, Art. 75 ff.
 und 124 Abs. 2 des Bundesgesetzes vom 16. Dezember 2005 über die
-Ausländerinnen und Ausländer (AuG)4 und Art. 49 des Bundesgesetzes vom 20. März 1981 über internationale Rechtshilfe in Strafsachen
-(Rechtshilfegesetz, IRSG)10,13
+Ausländerinnen und Ausländer (AuG)5 und Art. 49 des Bundesgesetzes vom 20. März 1981 über internationale Rechtshilfe in Strafsachen
+(Rechtshilfegesetz, IRSG)12,16
 beschliesst:
-§ 1.13 Diese Verordnung regelt den Vollzug strafrechtlicher Sank- Gegenstand
+§ 1.16 Diese Verordnung regelt den Vollzug strafrechtlicher Sank- Gegenstand
 tionen, die Durchführung der Untersuchungs-, Sicherheits- und Auslieferungshaft sowie der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft.
 
 1. Teil: Amt für Justizvollzug
 § 2. 1 Bei der Direktion der Justiz und des Innern besteht ein Amt Aufbau
 für Justizvollzug.
-2 Das Amt setzt sich zusammen aus der Amtsleitung und aus folgenden Hauptabteilungen:17
+2 Das Amt setzt sich zusammen aus der Amtsleitung und aus folgenden Hauptabteilungen:20
 a. Bewährungs- und Vollzugsdienste,
 b. Justizvollzugsanstalt Pöschwies,
 c. Massnahmenzentrum Uitikon,
@@ -42,7 +42,7 @@ des Amtes und seine Vertretung gegen aussen in wesentlichen Fragen.
 3 Die Geschäftsleitung besteht aus der Amtschefin oder dem Amtschef sowie den Leiterinnen und Leitern der Hauptabteilungen. Sie
 kann weitere Personen in die Geschäftsleitung aufnehmen.
 
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 1
 
@@ -58,7 +58,8 @@ der Hauptabteilungen
 Aufträge
 a. Vollzug von
 Strafen und
-Massnahmen
+Massnahmen,
+Bewährungshilfe
 
 § 4. 1 Die Hauptabteilung wird von der Hauptabteilungsleiterin
 oder dem Hauptabteilungsleiter geführt. Die Leiterinnen oder Leiter
@@ -66,10 +67,12 @@ der Justizvollzugsanstalt Pöschwies, des Massnahmenzentrums Uitikon,
 der Untersuchungsgefängnisse Zürich und der Vollzugseinrichtungen
 Zürich werden als Direktorinnen oder Direktoren bezeichnet. Die
 Hauptabteilung Psychiatrisch-Psychologischer Dienst wird von einer
-Chefärztin oder einem Chefarzt geleitet.17
+Chefärztin oder einem Chefarzt geleitet.20
 2 Die Hauptabteilungsleitung legt zusammen mit der Amtschefin
 oder dem Amtschef die Organisation und die Fachkonzepte der
 Hauptabteilungen fest.
+22
+
 a.
 
 b.
@@ -85,24 +88,22 @@ b. Vollzug
 anderer
 Haftarten
 
-§ 5.13 Das Amt
-vollzieht die von zürcherischen Gerichten und Strafverfolgungsbehörden ausgesprochenen Freiheitsstrafen und Massnahmen, die
-vorzeitig angetretenen Freiheitsstrafen und Massnahmen sowie die
-Anordnungen von gemeinnütziger Arbeit,
+§ 5.16 Das Amt
+vollzieht die von zürcherischen Gerichten und Strafverfolgungsbehörden ausgesprochenen sowie die vorzeitig angetretenen Freiheitsstrafen und Massnahmen,
 führt die Bewährungshilfe durch und kontrolliert die auferlegten
 Weisungen,
 vollzieht im Auftrag der Jugendstrafbehörden Freiheitsentzüge
 und Massnahmen gemäss Art. 15 Abs. 2, Art. 16 Abs. 3 und Art. 25
-JStG8,
+JStG10,
 vollzieht die von Bundesstrafbehörden ausgesprochenen und dem
 Kanton Zürich zum Vollzug übertragenen Freiheitsstrafen und
 Massnahmen,
-übernimmt den Vollzug ausserkantonaler Entscheide und überträgt den Vollzug zürcherischer Urteile und Strafbefehle an andere
-Kantone gemäss Verordnung zum Strafgesetzbuch und zum Militärstrafgesetzbuch vom 19. September 20067,
+übernimmt den Vollzug ausserkantonaler Entscheide und überträgt den Vollzug zürcherischer Urteile und Strafbefehle an andere Kantone gemäss Verordnung zum Strafgesetzbuch und zum
+Militärstrafgesetzbuch vom 19. September 20069,
 übernimmt den Vollzug ausländischer oder delegiert den Vollzug
 zürcherischer Entscheide gemäss den Regelungen des Rechtshilfegesetzes und der massgeblichen internationalen Übereinkommen.
 
-§ 6.13 Das Amt vollzieht zur Sicherung von Strafverfahren Untersuchungs-, Sicherheitshaft und Auslieferungshaft sowie zur Sicherung
+§ 6.16 Das Amt vollzieht zur Sicherung von Strafverfahren Untersuchungs-, Sicherheitshaft und Auslieferungshaft sowie zur Sicherung
 von ausländerrechtlichen Entscheiden und Verfahren Vorbereitungs-,
 Ausschaffungs- und Durchsetzungshaft.
 
@@ -121,31 +122,33 @@ b. sorgt für die Durchführung und Entwicklung geeigneter Vollzugs-,
 Therapie-, Beratungs- und Behandlungsformen,
 c. arbeitet mit anderen thematisch verwandten Behörden und Institutionen sowie mit der Forschung zusammen,
 d. informiert die Öffentlichkeit über seine Tätigkeit.
-§ 8. 1 Die Bewährungs- und Vollzugsdienste
+§ 8.22 1 Die Bewährungs- und Vollzugsdienste
 b. BewährungsVollzugsa. regeln die Vorbereitung, Durchführung und Beendigung der Auf- und
 dienste
-träge gemäss § 5 lit. a, b, d und e,
-b.13 stellen die Sozialberatung der angeschuldigten und verurteilten
-Personen sowie der Personen in der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sicher; ausgenommen ist die Sozialberatung von Personen in Vollzugseinrichtungen, die über eigenes Fachpersonal verfügen,
-13
+träge gemäss § 5 lit. a, b, d, e und f,
+b. betreiben das System und die technischen Geräte für die elektronische Überwachung im Sinne von Art. 79 b Abs. 1 Bst. a StGB8,
+16
 c. vermitteln Arbeitseinsätze im Rahmen der gemeinnützigen Arbeit
 und führen Lernprogramme durch,
 d. führen Schuldensanierungen durch,
 e. erstellen zuhanden der Strafverfolgungsbehörden und Gerichte
 oder anderer Behörden Berichte,
 f.
-rekrutieren, instruieren und begleiten freiwillige Mitarbeiterinnen
-und Mitarbeiter zur Betreuung verurteilter und inhaftierter Personen; in Bezug auf Kontakte mit inhaftierten Personen sind die
-freiwilligen Mitarbeiterinnen und Mitarbeiter dem Fachpersonal
-der Bewährungs- und Vollzugsdienste gleichgestellt,
-g. betreiben die kantonale Koordinationsstelle für das automatisierte Strafregister.
-2 In einzelnen Fällen können Sozialberatungen auch nach Beendigung des gesetzlichen Auftrags auf Wunsch oder mit dem Einverständnis der verurteilten Person weitergeführt werden, wenn die Weiterführung zur Sicherung der Resozialisierung angezeigt ist und keine andere
-Fachstelle zuständig ist.
-§ 9. 1 Dem Psychiatrisch-Psychologischen Dienst obliegt die psy- c. Psychiatrischchiatrische und psychotherapeutische Normal- und Krisenversorgung Psychologischer
+rekrutieren, instruieren und begleiten freiwillige Mitarbeiterinnen und Mitarbeiter zur Betreuung verurteilter und inhaftierter
+Personen,
+g. betreiben die kantonale Koordinationsstelle für das automatisierte
+Strafregister sowie diejenige gemäss Art. 4 Abs. 2 des Bundesgesetzes vom 18. Dezember 2015 zum Internationalen Übereinkommen
+zum Schutz aller Personen vor dem Verschwindenlassen6.
+2 In einzelnen Fällen können sie im Einverständnis mit der verurteilten Person Sozialberatungen und -betreuungen nach Beendigung
+des gesetzlichen Auftrags weiterführen, solange
+a. die Weiterführung die Resozialisierung sichert und
+b. keine andere Fachstelle zuständig ist.
+3 Sie können einer verurteilten Person zur Überbrückung einer
+vorübergehenden Notlage finanzielle Unterstützung in geringem Umfang gewähren. Diese kann zurückgefordert werden.
+§ 9.22 1 Dem Psychiatrisch-Psychologischen Dienst obliegt die psy- c. Psychiatrischchiatrische und psychotherapeutische Normal- und Krisenversorgung Psychologischer
 der in den Vollzugseinrichtungen des Amts inhaftierten Personen. Er Dienst
 führt gerichtlich angeordnete Massnahmen und freiwillige deliktpräventive Therapien während und ausserhalb des Freiheitsentzugs durch.
-
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 3
 
@@ -153,25 +156,27 @@ führt gerichtlich angeordnete Massnahmen und freiwillige deliktpräventive Ther
 
 Justizvollzugsverordnung (JVV)
 
-2 Er stellt die Qualität der deliktpräventiven Behandlungen in den
-Institutionen des Justizvollzugs sicher. In begründeten Fällen werden
-externe Fachleute beigezogen, deren Eignung, Therapien nach modernen forensischen Standards durchzuführen, ausgewiesen ist.
-3 Er kann im Auftrag von Strafverfolgungsbehörden, Gerichten
+2 Er stellt die Qualität der psychiatrischen und psychotherapeutischen Normal- und Krisenversorgung sowie der deliktpräventiven
+Behandlungen in den Vollzugseinrichtungen des Amts sicher.
+3 Er kann einzelne Aufgaben an externe Fachleute oder im Einverständnis mit der Amtsleitung ganze Aufgabenbereiche an andere Institutionen übertragen, deren Eignung, diese Aufgaben nach modernen
+ärztlichen und forensischen Standards zu erfüllen, ausgewiesen ist.
+4 Er kann im Auftrag von Strafverfolgungsbehörden, Gerichten
 oder anderer Behörden und Entscheidungsträger Fachberichte, Risikoabklärungen und Fachgutachten erstellen. Dabei wird das Gebot der
 personellen Trennung zwischen den Funktionen des Behandelnden
 und des Gutachters beachtet.
-4 Er fördert insbesondere durch Weiterbildung und wissenschaftliche Aktivitäten die Entwicklung der forensischen Psychiatrie in seinem Fachbereich.
+5 Er fördert insbesondere durch Weiterbildung und wissenschaftliche Aktivitäten die Entwicklung der forensischen Psychiatrie und
+Psychologie.
 
 d. Justizvollzugsanstalt
 Pöschwies
 
-§ 10.13 1 In der Justizvollzugsanstalt Pöschwies werden Freiheitsstrafen und Verwahrungen sowie stationäre Massnahmen nach Art. 59
-Abs. 3 StGB6 im geschlossenen Haftregime an Männern vollzogen.
+§ 10.16 1 In der Justizvollzugsanstalt Pöschwies werden Freiheitsstrafen und Verwahrungen sowie stationäre Massnahmen nach Art. 59
+Abs. 3 StGB8 im geschlossenen Haftregime an Männern vollzogen.
 2 In die Justizvollzugsanstalt Pöschwies werden aufgenommen
 a. Verurteilte zum Vollzug einer Strafe oder Reststrafe von mindestens einem Jahr, wobei in der Regel weniger als sechs Monate vor
 dem Termin der bedingten Entlassung keine Aufnahme erfolgt,
 b. zu Verwahrung Verurteilte,
-c. zu einer stationären Massnahme nach Art. 59 StGB6 Verurteilte,
+c. zu einer stationären Massnahme nach Art. 59 StGB8 Verurteilte,
 sofern und solange die Behandlung aus Sicherheitsgründen im
 geschlossenen Regime durchzuführen ist.
 3 Das Amt kann in besonderen Fällen die Durchführung des Vollzugs von Untersuchungs- oder Sicherheitshaft sowie von kürzeren
@@ -190,7 +195,7 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-§ 11.17 1 Die Hauptabteilung Untersuchungsgefängnisse Zürich e. Unterumfasst die vom Amt bezeichneten Gefängnisse, in denen hauptsäch- suchungslich Untersuchungs-, Sicherheits- und Auslieferungshaft vollzogen wird. gefängnisse
+§ 11.20 1 Die Hauptabteilung Untersuchungsgefängnisse Zürich e. Unterumfasst die vom Amt bezeichneten Gefängnisse, in denen hauptsäch- suchungslich Untersuchungs-, Sicherheits- und Auslieferungshaft vollzogen wird. gefängnisse
 Zürich
 Die einzelnen Gefängnisse werden je von einer Leiterin oder einem
 Leiter geführt.
@@ -203,10 +208,10 @@ Vollzugseinrichtung eingewiesen werden können,
 d. Jugendliche:
 1. zum Vollzug von Untersuchungs- und Sicherheitshaft, bei Jugendlichen unter 15 Jahren, wenn eine begründete Ausnahme vorliegt
 und
-2. zum Freiheitsentzug gemäss Art. 25 JStG8.
+2. zum Freiheitsentzug gemäss Art. 25 JStG10.
 3 Die Gefängnisse sorgen für die Betreuung der inhaftierten Personen und für eine genügende Beschäftigung. Sie organisieren die erforderliche Sozialberatung, ärztliche Versorgung und seelsorgerische Unterstützung.
 4 Sie sorgen für die Sicherheit im Innern wie gegen aussen.
-§ 11 a.16 1 Die Hauptabteilung Vollzugseinrichtungen Zürich um- f. Vollzugsfasst die vom Amt bezeichneten Gefängnisse und Vollzugseinrichtun- einrichtungen
+§ 11 a.19 1 Die Hauptabteilung Vollzugseinrichtungen Zürich um- f. Vollzugsfasst die vom Amt bezeichneten Gefängnisse und Vollzugseinrichtun- einrichtungen
 gen, in denen hauptsächlich kürzere Freiheitsstrafen im Normalvollzug Zürich
 oder in Halbgefangenschaft sowie ausländerrechtliche Haft vollzogen
 werden. Die einzelnen Gefängnisse und Vollzugseinrichtungen werden je von einer Leiterin oder einem Leiter geführt.
@@ -218,7 +223,7 @@ der Schweiz oder in ihrem Heimatland,
 c. Gefangene in Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft,
 d. bei Bedarf Untersuchungs- und Sicherheitsgefangene sowie Gefangene in Auslieferungshaft.
 
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 5
 
@@ -229,25 +234,25 @@ Justizvollzugsverordnung (JVV)
 3 Die Gefängnisse und Vollzugseinrichtungen sorgen für die Betreuung der inhaftierten Personen und für eine genügende Beschäftigung. Sie organisieren die erforderliche Sozialberatung, ärztliche Versorgung und seelsorgerische Unterstützung.
 4 Sie sorgen für die Sicherheit im Innern wie gegen aussen.
 
-g.17 Massnahmenzentrum
+g.20 Massnahmenzentrum
 Uitikon
 
 § 12. 1 In das Massnahmenzentrum Uitikon werden aufgenommen
-a. junge Erwachsene, die zu einer Massnahme gemäss Art. 61 StGB6
+a. junge Erwachsene, die zu einer Massnahme gemäss Art. 61 StGB8
 verurteilt wurden,
 b. Jugendliche, die das 17. Altersjahr erreicht haben und zu einer
 Schutzmassnahme gemäss Art. 15 Abs. 1 in Verbindung mit Art. 16
-Abs. 3 JStG8 verurteilt wurden,
+Abs. 3 JStG10 verurteilt wurden,
 c. Jugendliche, die das 16. Altersjahr erreicht haben, wenn sie verurteilt wurden zu:
-1. einer Schutzmassnahme gemäss Art. 15 Abs. 2 JStG8,
-2. Freiheitsentzug gemäss Art. 25 JStG8.
+1. einer Schutzmassnahme gemäss Art. 15 Abs. 2 JStG10,
+2. Freiheitsentzug gemäss Art. 25 JStG10.
 2 Das Massnahmenzentrum sorgt für die notwendige berufliche und
 schulische Ausbildung, die sozialpädagogischen Förderungsmassnahmen, die therapeutische Abklärung und Behandlung sowie die Sozialberatung und die ärztliche und seelsorgerische Betreuung.
 
 Grundsätze
 der Leistungserbringung
 
-§ 13.13 1 Das Amt und seine Hauptabteilungen handeln bei ihrer
+§ 13.16 1 Das Amt und seine Hauptabteilungen handeln bei ihrer
 Leistungserbringung nach folgenden Grundsätzen:
 a. bei strafrechtlich inhaftierten und verurteilten Personen orientiert
 sich die Arbeit an deren Delikten, Risikopotenzial und Entwicklungsbedarf und zielt auf die Stärkung der Eigenverantwortung
@@ -275,7 +280,7 @@ interdisziplinär sowie nach erprobten und anerkannten Qualitätsstandards.
 § 14. Zur Durchsetzung und Erfüllung der Aufträge können im Beizug
 der Polizei
 Rahmen der Amtshilfe Polizeiorgane beigezogen werden.
-§ 15.13 Das Amt legt die nötigen Anforderungen gemäss § 17 Übertragung
+§ 15.16 Das Amt legt die nötigen Anforderungen gemäss § 17 Übertragung
 Abs. 2 StJVG3 für die Aufgabenübertragung an Private fest und kann von Vollzugsaufgaben
 Leistungsvereinbarungen abschliessen.
 an Private
@@ -291,7 +296,7 @@ zu sprechen. Die Kommissionsmitglieder unterstehen der Schweigepflicht; ihnen ge
 
 2. Teil: Vollzugsverfahren
 1. Abschnitt: Zustellung der Entscheide und Vorprüfung
-§ 17.13 Die Strafbehörden stellen die Entscheide im Sinne von Zustellung
+§ 17.16 Die Strafbehörden stellen die Entscheide im Sinne von Zustellung
 der Entscheide
 § 25 StJVG3 dem Amt zu.
 an das Amt
@@ -301,11 +306,11 @@ an das Amt
 § 18.
 Das Amt prüft seine Zuständigkeit, die Vollstreckbarkeit Vorprüfung
 und die Frage hängiger Vollzugsverfahren in anderen Kantonen und
-regelt die Vollzugsübernahme oder -abtretung.13
-2 Ist die Verbüssung in verschiedenen Vollzugsformen möglich,
-orientiert das Amt die verurteilte Person und setzt ihr Frist zur Stellungnahme.
+regelt die Vollzugsübernahme oder -abtretung.16
+2 Es prüft, ob die Verbüssung in besonderen Vollzugsformen gemäss
+§ 38 möglich ist.22
 
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 7
 
@@ -313,13 +318,13 @@ orientiert das Amt die verurteilte Person und setzt ihr Frist zur Stellungnahme.
 
 Justizvollzugsverordnung (JVV)
 
-2. Abschnitt: Vorzeitiger Straf- und Massnahmenvollzug13
+2. Abschnitt: Vorzeitiger Straf- und Massnahmenvollzug16
 Grundlagen
 
 § 19. 1 Der vorzeitige Straf- und Massnahmenvollzug im Sinne
-von Art. 236 StPO9 ist der Vollzug einer unbedingten Freiheitsstrafe
+von Art. 236 StPO11 ist der Vollzug einer unbedingten Freiheitsstrafe
 oder des unbedingten Teils einer teilbedingten Freiheitsstrafe sowie
-einer therapeutischen Massnahme vor dem Vorliegen eines rechtskräftigen und vollstreckbaren Urteils.13
+einer therapeutischen Massnahme vor dem Vorliegen eines rechtskräftigen und vollstreckbaren Urteils.16
 2 Mit dem Eintritt der Vollstreckbarkeit des Urteils beginnt der
 ordentliche Vollzug.
 
@@ -328,27 +333,27 @@ Vollzug von
 Freiheitsstrafen
 und Verwahrungen
 
-§ 20. 1 Bewilligt die Verfahrensleitung gemäss Art. 236 StPO9 den
+§ 20. 1 Bewilligt die Verfahrensleitung gemäss Art. 236 StPO11 den
 vorzeitigen Strafvollzug, sorgt das Amt für die Durchführung und die
 erforderlichen Vollzugsregelungen, wenn die Voraussetzungen dafür
-gegeben sind.13
+gegeben sind.16
 2 Der vorzeitige Antritt erfolgt in einer geschlossenen Vollzugseinrichtung nach den Regeln und Zuständigkeiten für den Vollzug
 rechtskräftiger Urteile. Vorbehalten bleiben besondere einschränkende
-Anordnungen der Strafverfolgungsbehörde. Vollzugslockerungen können gewährt werden, wenn die Strafverfolgungsbehörde nicht wegen
-strafprozessualen Haftgründen Einspruch erhebt.
-§ 21.14
+Anordnungen der Verfahrensleitung gemäss Art. 236 StPO11. Vollzugslockerungen können gewährt werden, wenn die Verfahrensleitung nicht
+wegen strafprozessualen Haftgründen Einspruch erhebt.22
+§ 21.17
 
 Vorzeitiger
 Vollzug
 therapeutischer
 Massnahmen
 
-§ 22.13 1 Die Verfahrensleitung gemäss Art. 236 StPO9 stellt vor
+§ 22.16 1 Die Verfahrensleitung gemäss Art. 236 StPO11 stellt vor
 der Bewilligung des vorzeitigen Vollzugs von therapeutischen Massnahmen sicher, dass eine geeignete Vollzugseinrichtung zur Aufnahme
 oder eine Therapeutin oder ein Therapeut zur Durchführung bereit ist.
 2 Das Amt sorgt für die Durchführung des vorzeitigen Massnahmenvollzugs und die erforderlichen Vollzugsregelungen. Die Bestimmungen über den ordentlichen Massnahmenvollzug und die Regelungen der Vollzugseinrichtungen sind anwendbar.
 3 Erweist sich eine Massnahme als nicht geeignet, stellt dies das
-Amt fest und regelt die Einstellung des vorzeitigen Vollzugs. Es beantragt der Verfahrensleitung gemäss Art. 236 StPO9 die Aufhebung des
+Amt fest und regelt die Einstellung des vorzeitigen Vollzugs. Es beantragt der Verfahrensleitung gemäss Art. 236 StPO11 die Aufhebung des
 vorzeitigen Vollzugs. Die Verfahrensleitung trifft die erforderlichen
 Sicherungsmassnahmen.
 4 Im Übrigen gelten die Bestimmungen über den vorzeitigen Strafvollzug.
@@ -356,8 +361,7 @@ Sicherungsmassnahmen.
 Entlassung oder
 Unterbruch
 
-§ 23.13 1 Die Verfahrensleitung gemäss Art. 236 StPO9 entscheidet
-über Gesuche um Entlassung sowie um Straf- oder Massnahmenunterbruch.
+§ 23.16 1 Die Verfahrensleitung gemäss Art. 236 StPO11 entscheidet über Gesuche um Entlassung sowie um Straf- oder Massnahmenunterbruch.
 2 Über die bedingte Entlassung entscheidet das Amt nach Eintritt
 der Rechtskraft des Urteils.
 8
@@ -382,28 +386,30 @@ Stelle bezogen.
 nen Geldstrafen und Bussen und der auferlegten Kosten erfolgt durch Geldstrafen
 und Bussen
 das Obergericht.
-§ 28. Ist an die Stelle einer Geldstrafe oder Busse die Ersatzfrei- Geldstrafen
-heitsstrafe oder die gemeinnützige Arbeit getreten, fällt die Geldstrafe und Bussen bei
-oder Busse bei nachträglicher Bezahlung dem Amt für Justizvollzug zu. Ersatzfreiheitsstrafen und
+§ 28.22 Ist an die Stelle einer Geldstrafe oder Busse die Ersatzfrei- Geldstrafen
+heitsstrafe getreten oder wird eine Geldstrafe oder Busse in Form von und Bussen bei
+gemeinnütziger Arbeit vollzogen, fällt die Geldstrafe oder Busse bei Ersatzfreiheitsstrafen und
+Bezahlung dem Amt für Justizvollzug zu.
 gemeinnütziger
 Arbeit
 
-4. Abschnitt: Gemeinnützige Arbeit
-§ 29. Lautet das Urteil auf gemeinnützige Arbeit, setzt das Amt Verfahren
-der verurteilten Person eine Frist an, innert der sie sich melden muss.
-Verschuldete Fristversäumnis gilt als Verweigerung der Arbeitsleistung
-und wird der anordnenden Behörde mitgeteilt.
-§ 30. 1 Das Amt bestimmt Art und Form der zu leistenden gemein- Art und Form
-des Vollzugs
-nützigen Arbeit.
-2 Es bestimmt den Zeitraum, in dem die verurteilte Person die
-gemeinnützige Arbeit zu leisten hat, und kann diese an Auflagen und
-Bedingungen knüpfen. Vom Amt angeordnete Lernprogramme werden an die Strafe angerechnet.
-3 Pro Woche sind in der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit ist innerhalb einer
-Frist von längstens zwei Jahren und bei Übertretungen innert einem
-Jahr zu leisten. Die Frist beginnt mit dem ersten Arbeitstag.
+§§ 29–37.23
 
-1. 4. 14 - 84
+4.22 Abschnitt: Freiheitsstrafen und Verwahrungen
+A. Vollzugsformen
+§ 38.22 1 Als besondere Vollzugsformen gelten
+Besondere
+Vollzugsformen
+a. die gemeinnützige Arbeit im Sinne von Art. 79 a StGB,
+b. die elektronische Überwachung im Sinne von Art. 79 b Abs. 1 Bst. a
+StGB (Electronic Monitoring),
+c. die Halbgefangenschaft im Sinne von Art. 77 b StGB.
+2 Für Zulassung und Voraussetzungen, Vollzugsmodalitäten, Abbruch und Beendigung gelten die Richtlinien der Ostschweizerischen
+Strafvollzugskommission für die besonderen Vollzugsformen (gemeinnützige Arbeit, elektronische Überwachung [electronic Monitoring,
+EM], Halbgefangenschaft)13.
+§§ 39–42.23
+
+1. 1. 18 - 99
 
 9
 
@@ -411,53 +417,50 @@ Jahr zu leisten. Die Frist beginnt mit dem ersten Arbeitstag.
 
 Justizvollzugsverordnung (JVV)
 
-Vereinbarung
+Normalvollzug
+a. Offener
+Vollzug
 
-§ 31. 1 Das Verhältnis zwischen Amt, verurteilter Person und
-arbeitgebender Institution wird mit einer Vereinbarung verbindlich
-geregelt. Diese enthält insbesondere:
-a. den Namen der verurteilten Person,
-b. den Namen der arbeitgebenden Institution,
-c. Art und Dauer der gemeinnützigen Arbeit,
-d. Vollzugsbeginn und Arbeitszeit,
-e. die Erklärung der verantwortlichen Leitung der Institution, die
-gemeinnützige Arbeit zu überwachen und die Verletzung der
-Arbeitspflicht oder andere Unregelmässigkeiten dem Amt umgehend zu melden.
-2 In der Vereinbarung können auch die Teilnahme an Lernprogrammen und begleitende Massnahmen festgelegt werden.
+§ 43. 1 Eine verurteilte Person verbüsst ihre Freiheitsstrafe ganz
+oder teilweise in einer offenen Anstalt, wenn22
+a. keine besondere Vollzugsform gemäss § 38 Abs. 1 infrage kommt
+und
+b. die beschränkten Aufsichts- und Kontrollmöglichkeiten zur Vermeidung einer Flucht, zur Verhinderung neuer Straftaten und insbesondere zum Schutz der Öffentlichkeit als ausreichend erscheinen.
+2 Unter denselben Voraussetzungen kann auch die Verwahrung teilweise in einer offenen Anstalt verbüsst werden.
 
-Modalitäten
-des Vollzugs
+b. Geschlossener
+Vollzug
 
-§ 32. 1 Die arbeitgebende Institution erstattet Bericht über die
-geleisteten Arbeitsstunden.
-2 Die verurteilte Person trägt die persönlichen Aufwendungen zur
-Erbringung der gemeinnützigen Arbeit, namentlich die Auslagen für
-Arbeitsweg und Verpflegung.
-3 Hinsichtlich der Rahmenbedingungen für die Durchführung der
-gemeinnützigen Arbeit gelten die Richtlinien der Ostschweizerischen
-Strafvollzugskommission für den Vollzug von gemeinnütziger Arbeit.
+§ 44. Als geschlossen werden Anstalten oder deren Abteilungen
+bezeichnet, die aufgrund ihrer Beschaffenheit und ihres Betriebs geeignet sind, Fluchten oder Gefahren für Dritte zu verhindern. Kommen
+andere Vollzugsformen nicht in Frage, werden Freiheitsstrafen und Verwahrungen geschlossen vollzogen.
 
-Einsatzbereich
+c. Arbeits- und
+Wohnexternat,
+elektronische
+Überwachung
 
-§ 33. Als gemeinnützige Arbeit im Sinne von Art. 37 Abs. 2 StGB6
-gilt eine Tätigkeit, die:
-a. im Interesse benachteiligter Menschen, der Allgemeinheit, des
-Natur- oder Umweltschutzes steht und
-b. bei einer Institution des Gemeinwesens oder einer privaten Organisation geleistet wird, die zur Hauptsache Ziele im Sinne von lit. a
-verfolgt.
+§ 45. 1 Das Arbeits- und das Wohnexternat sind die Vorstufen der
+Entlassung aus einer Freiheitsstrafe oder Verwahrung. Sie dienen der
+schrittweisen Eingliederung der verurteilten Person durch Zulassung
+zu auswärtiger Arbeit oder Ausbildung sowie durch auswärtiges Wohnen.
+2 Anstelle des Arbeitsexternats oder Arbeits- und Wohnexternats
+kann auf Gesuch die elektronische Überwachung für drei bis zwölf
+Monate bewilligt werden.21
 
-Anpassung und
-Änderung der
-Vollzugsregelung
+B. Einleitung des Vollzugs
+Verurteilte
+in Freiheit
+a. Bewilligung
+einer besonderen Vollzugsform
 
-§ 34. 1 Für jede Änderung der Vollzugsregelung ist die Zustimmung des Amts einzuholen.
-2 Aus wichtigen Gründen kann das Amt den Vollzug der gemeinnützigen Arbeit unterbrechen und die Einsatzdauer im Rahmen der
-Höchstdauer von zwei Jahren entsprechend verlängern.
-
-Unterbruch
-
-§ 35. Wird gegen die verurteilte Person eine Strafuntersuchung
-wegen eines Vergehens oder eines Verbrechens eingeleitet und befindet sie sich in Untersuchungshaft, kann der Vollzug der gemeinnützigen Arbeit längstens sechs Monate unterbrochen werden.
+§ 46.22 1 Das Amt teilt der verurteilten Person mit, dass die Verbüssung in besonderen Vollzugsformen gemäss § 38 möglich ist, und
+setzt ihr eine Frist zur Einreichung eines Gesuchs.
+2 Das Amt entscheidet über das Gesuch und legt bei Gutheissung
+den Vollzugsbeginn, die Vollzugsform sowie Bedingungen und Auflagen fest.
+3 Erfüllt die verurteilte Person die Voraussetzungen für die gewünschte Vollzugsform nicht, kann die Vollzugsbehörde ihr eine Frist
+ansetzen, um ein Gesuch um Bewilligung einer anderen besonderen
+Vollzugsform einzureichen.
 
 10
 
@@ -465,39 +468,36 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-§ 36. 1 Die gemeinnützige Arbeit wird abgebrochen, wenn die ver- Abbruch
-urteilte Person:
-a. auf die Weiterführung der gemeinnützigen Arbeit verzichtet, wobei die Verzichtserklärung unwiderruflich ist,
-b. den Einsatzplan mit der arbeitgebenden Institution trotz Mahnung
-nicht einhält,
-c. die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den
-Abmachungen oder Auflagen leistet,
-d. sich länger als sechs Monate in Untersuchungshaft befindet.
-2 Das Amt teilt der anordnenden Behörde den Abbruch der gemeinnützigen Arbeit unter Angabe der Gründe und der geleisteten
-Anzahl Stunden gemeinnütziger Arbeit mit.
-§ 37. Der Abschluss des Arbeitseinsatzes wird der verurteilten Beendigung des
-Arbeitseinsatzes
-Person bestätigt.
+§ 46 a.21 1 Das Amt regelt den Vollzug der gemeinnützigen Arbeit b. Vollzugsregein der Vollzugsvereinbarung. Es bestimmt den Zeitraum, in dem die lung für gemeinverurteilte Person die gemeinnützige Arbeit zu leisten hat. Die verur- nützige Arbeit
+teilte Person leistet in der Regel mindestens acht Stunden gemeinnützige Arbeit pro Woche.
+2 Das Amt schliesst mit der verurteilten Person und der arbeitgebenden Institution eine Arbeitsvereinbarung ab. Diese enthält insbesondere:
+a. Art und Dauer der gemeinnützigen Arbeit,
+b. den Einsatzplan mit dem Vollzugsbeginn und den Arbeitszeiten,
+c. die Überwachung der gemeinnützigen Arbeit sowie die Meldung
+von Verletzungen der Arbeitspflicht und des Abschlusses des Arbeitseinsatzes durch die arbeitgebende Institution.
+3 In der Vollzugsvereinbarung können auch die Teilnahme an Lernprogrammen und begleitende Massnahmen festgelegt werden. Vom
+Amt angeordnete Lernprogramme werden an die Strafe angerechnet.
+4 Das Amt benachrichtigt die für das Inkasso der Geldstrafe oder
+Busse zuständige Stelle, wenn eine Geldstrafe oder Busse in Form von
+gemeinnütziger Arbeit verbüsst wird.
+§ 46 b.21 1 Das Amt regelt den Vollzug der elektronischen Über- c. Vollzugsregewachung in einer Vollzugsvereinbarung und legt den Termin des Straf- lung für elektronische Überantritts fest.
+wachung
+2 Es erstellt mit der verurteilten Person den Vollzugsplan, der die
+persönlichen Verhältnisse berücksichtigt. Der Vollzugsplan enthält insbesondere:
+a. die psychosoziale Beratung und Betreuung der verurteilten Person
+während des Vollzugs,
+b. das Wochenprogramm, das die Arbeits- bzw. Ausbildungszeiten und
+weitere Verpflichtungen der verurteilten Person berücksichtigt,
+c. die Zeit, welche die verurteilte Person ausserhalb der Unterkunft
+verbringen darf, namentlich für Arbeit, Beschäftigung, Ausbildung,
+Behördengänge und Freizeit,
+d. die Bezahlung der Vollzugskosten,
+e. Auflagen, insbesondere die Teilnahme an Lernprogrammen, an
+Einzel- und Gruppentherapien sowie begleitende Massnahmen.
+§ 47.22 1 Das Amt regelt den Vollzug der Halbgefangenschaft in d. Vollzugsregeeiner Vollzugsvereinbarung und legt den Termin des Strafantritts lung für Halbsowie den Vollzugsort fest. Es nimmt auf Wohn- und Arbeits- oder gefangenschaft
+Ausbildungsort der verurteilten Person Rücksicht.
 
-5. Abschnitt: Freiheitsstrafen und Verwahrungen
-A. Vollzugsformen
-§ 38. 1 Freiheitsstrafen bis zu vier Wochen können auf Gesuch der Tageweiser
-Vollzug
-verurteilten Person tageweise vollzogen werden.
-2 Das Amt teilt die Freiheitsstrafe in höchstens vier Vollzugsabschnitte auf, die auf Ruhe- oder Ferientage der verurteilten Person
-entfallen.
-3 Der tageweise Vollzug ist innert drei Monaten zu vollziehen.
-§ 39. 1 Freiheitsstrafen bis zu einer Gesamtdauer von einem Jahr Halbgefangenschaft
-werden in Form der Halbgefangenschaft vollzogen, wenn:
-a. nicht zu erwarten ist, dass die verurteilte Person flieht oder weitere a. Zulassung
-Straftaten begeht,
-b. die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat,
-c. die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent nachgehen kann,
-d. die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält.
-2 Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme
-sind Arbeit oder Ausbildung gleichgestellt.
-
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 11
 
@@ -505,100 +505,23 @@ sind Arbeit oder Ausbildung gleichgestellt.
 
 Justizvollzugsverordnung (JVV)
 
-3 Das Amt kann die Bewilligung bedingt oder unter Auflagen erteilen. Es kann verlangen, dass sich die verurteilte Person bereit erklärt,
-an Lernprogrammen teilzunehmen.
+2 Die verurteilte Person verbringt die Ruhe- und Freizeit in der
+Vollzugseinrichtung. Sie muss wenigstens einen ganzen Tag pro Woche
+in der Vollzugseinrichtung verbringen.
+3 Das Amt erstellt mit der verurteilten Person den Vollzugsplan.
+Dieser enthält insbesondere:
+a. die Aus- und Einrückungszeit,
+b. die der verurteilten Person pro Arbeitstag ausserhalb der Vollzugseinrichtung zur Verfügung stehende Zeit, namentlich für Arbeit,
+Beschäftigung, Ausbildung, Verpflegung und Behördengänge,
+c. die Bezahlung der Vollzugskosten,
+d. Auflagen, insbesondere die Teilnahme an Lernprogrammen, an
+Einzel- und Gruppentherapien sowie begleitende Massnahmen.
 
-b. Kostgeld
-
-§ 40. 1 Die verurteilte Person hat ein Kostgeld zu entrichten.
-Dieses ist bei Strafantritt mit einem Barvorschuss sicherzustellen.
-2 Das Amt legt die Höhe des Kostgeldes und des Barvorschusses
-fest.
-3 Das Amt kann die verurteilte Person auf Gesuch hin ganz oder
-teilweise von der Zahlung des Kostgelds und der Leistung des Barvorschusses befreien, wenn
-a. die dieser verbleibenden Einkünfte das Existenzminimum unterschreiten würden oder
-b. die Erfüllung ihrer gesetzlichen Unterstützungspflichten beeinträchtigt würde.
-
-Gemeinsame
-Regelungen
-a. Massgebliche
-Strafdauer
-
-§ 41. 1 Für die Zulassung zum tageweisen Vollzug und zur Halbgefangenschaft ist die Dauer der von der richterlichen Behörde ausgesprochenen unbedingten Strafe oder Gesamtstrafe massgebend.
-2 Untersuchungs- und Sicherheitshaft und die im vorzeitigen Vollzug oder wegen Anrechnung stationären Massnahmenvollzugs erstandene Strafzeit werden nicht abgezogen. Vorbehalten bleiben Reststrafen im Sinne von Art. 79 Abs. 1 StGB6 von weniger als sechs Monaten.
-3 Mehrere Freiheitsstrafen werden gemeinsam vollzogen und deren
-Dauer zusammengerechnet.
-
-b. Änderung der
-massgeblichen
-Strafdauer
-
-§ 42. 1 Wird durch Einbezug einer neuen rechtskräftigen Strafe
-die zulässige Höchstdauer für die Halbgefangenschaft überschritten,
-nachdem die Vollzugsregelung mit der verurteilten Person getroffen
-worden ist, kann auf Gesuch die Erststrafe weiterhin durch Halbgefangenschaft verbüsst werden, sofern keine triftigen Gründe dagegen
-sprechen.
-2 Das Amt widerruft eine getroffene Vollzugsregelung, wenn durch
-Einbezug einer neuen rechtskräftigen Strafe die für die Zulassung des
-tageweisen Vollzugs maximale Strafdauer überschritten wird. Sprechen
-keine triftigen Gründe dagegen, so wird ein bereits begonnener Vollzugsabschnitt beendet.
-3 Die neue Strafe kann nicht im tageweisen Vollzug verbüsst werden. Ihre Verbüssung in Halbgefangenschaft ist ausgeschlossen, wenn
-bereits die erste Strafe in dieser Form verbüsst worden ist. § 57 Abs. 3
-bleibt vorbehalten.
-
-12
-
-Justizvollzugsverordnung (JVV)
-
-331.1
-
-§ 43. 1 Eine verurteilte Person verbüsst ihre Freiheitsstrafe ganz Normalvollzug
-oder teilweise in einer offenen Anstalt, wenn
-a. Offener
-Vollzug
-a. Halbgefangenschaft nicht in Frage kommt und
-b. die beschränkten Aufsichts- und Kontrollmöglichkeiten zur Vermeidung einer Flucht, zur Verhinderung neuer Straftaten und insbesondere zum Schutz der Öffentlichkeit als ausreichende erscheinen.
-2 Unter denselben Voraussetzungen kann auch die Verwahrung teilweise in einer offenen Anstalt verbüsst werden.
-§ 44. Als geschlossen werden Anstalten oder deren Abteilungen b. Geschlossener
-bezeichnet, die aufgrund ihrer Beschaffenheit und ihres Betriebs geeig- Vollzug
-net sind, Fluchten oder Gefahren für Dritte zu verhindern. Kommen
-andere Vollzugsformen nicht in Frage, werden Freiheitsstrafen und Verwahrungen geschlossen vollzogen.
-§ 45. Das Arbeits- und das Wohnexternat sind die Vorstufen der Arbeitsexternat
-Entlassung aus einer Freiheitsstrafe oder Verwahrung. Sie dienen der und
-schrittweisen Eingliederung der verurteilten Person durch Zulassung Wohnexternat
-zu auswärtiger Arbeit oder Ausbildung sowie durch auswärtiges Wohnen.
-
-B. Einleitung des Vollzugs
-§ 46. Stellt die verurteilte Person ein Gesuch um Verbüssung der Verurteilte
-Strafe in der Form des tageweisen Vollzugs, entscheidet das Amt über in Freiheit
-die Bewilligung. Es legt den Antrittstermin sowie die Termine der ein- a. Vollzugsregelung für tagezelnen Vollzugsabschnitte fest und bestimmt den Vollzugsort.
-weisen Vollzug
-§ 47. 1 Will eine verurteilte Person die Strafe in der Form der b. VollzugsregeHalbgefangenschaft verbüssen, teilt sie dies dem Amt innert der ihr lung für Halbgesetzten Frist mit. Sie muss eine Bestätigung der Arbeitgeberin oder gefangenschaft
-des Arbeitgebers, einen Ausweis für eine selbstständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung unter Angabe von Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten einreichen.
-2 Sind die Voraussetzungen erfüllt, ordnet das Amt die Halbgefangenschaft an und legt den Termin des Strafantritts sowie den Vollzugsort fest. Dabei nimmt es auf Wohn- und Arbeits- oder Ausbildungsort
-der verurteilten Person Rücksicht.
-
-1. 4. 14 - 84
-
-13
-
-331.1
-
-Justizvollzugsverordnung (JVV)
-
-3 Das Amt schliesst mit der verurteilten Person eine verbindliche
-Vollzugsvereinbarung über die Einzelheiten des Vollzugs ab. Diese
-regelt insbesondere die Teilnahme an Lernprogrammen, besondere
-Arbeits-, An- und Abwesenheitszeiten sowie die Bezahlung der Vollzugskosten.
-
-c. Offener und
+e. Offener und
 geschlossener
 Vollzug
 
-§ 48. 1 Verurteilte Personen, welche die Voraussetzungen für den
-tageweisen Vollzug oder die Halbgefangenschaft nicht erfüllen oder
-von diesen Vollzugsformen keinen Gebrauch machen, werden zum
-offenen oder geschlossenen Vollzug der Freiheitsstrafe aufgeboten.
+§ 48. 1 Das Amt bietet die verurteilte Person, welche die Voraussetzungen für den Vollzug in einer besonderen Vollzugsform nicht erfüllt oder von dieser Vollzugsform keinen Gebrauch macht, zum offenen oder geschlossenen Vollzug der Freiheitsstrafe auf.22
 2 Das Amt legt den Strafantrittstermin so fest, dass der verurteilten
 Person eine angemessene Zeit für die erforderliche Regelung beruflicher und privater Angelegenheiten verbleibt.
 3 Es kann auf Gesuch der verurteilten Person den Strafantritt auf
@@ -608,38 +531,31 @@ gutzumachende Nachteile vermieden werden und
 b. weder der Vollzug der Strafe in Frage gestellt noch erhöhte Risiken
 für Dritte entstehen.
 4 Das Gesuch um Verschiebung des Strafantrittstermins ist zu begründen, Beweismittel sind genau zu bezeichnen und soweit möglich
-vorzulegen. Das Gesuch ist sofort nach Kenntnis des Verschiebungsgrundes zu stellen.12
+vorzulegen. Das Gesuch ist sofort nach Kenntnis des Verschiebungsgrundes zu stellen.15
 
-d. Verhaftung
-und polizeiliche
-Zuführung
+f. Aufenthaltsnachforschung
+und Verhaftung
 
-§ 49. 1 Meldet sich die verurteilte Person innert der ihr gesetzten
+§ 49.22 1 Meldet sich die verurteilte Person innert der ihr gesetzten
 Frist nicht, erscheint sie nicht zum angeordneten Strafantritt oder ist
-sie unbekannten Aufenthalts, kann das Amt sie zur Aufenthaltsnachforschung oder zur Verhaftung ausschreiben und polizeilich zuführen
-lassen.
-2 Es entscheidet in diesen Fällen nach der Verhaftung umgehend,
-ob die verurteilte Person ihre Strafe vorerst im geschlossenen Vollzug
-zu verbüssen hat oder in eine offene Anstalt versetzt werden kann. Der
-Vollzug der Strafe in den Formen des tageweisen Vollzugs und der
-Halbgefangenschaft ist in der Regel nicht mehr möglich.
+sie unbekannten Aufenthalts, lässt das Amt sie zur Aufenthaltsnachforschung oder zur Verhaftung ausschreiben.
+2 Es entscheidet nach der Verhaftung umgehend, ob die verurteilte
+Person ihre Strafe im offenen oder geschlossenen Vollzug verbüssen
+muss. Der Vollzug der Strafe in einer besonderen Vollzugsform wird in
+der Regel nicht mehr bewilligt.
 
-Inhaftierte
-verurteilte
-Personen
-
-§ 50. 1 Befindet sich die verurteilte Person in Haft, macht das
-Amt den Beginn des Vollzugs des rechtskräftigen Urteils aktenkundig.
-Es prüft, ob die verurteilte Person in eine offene Anstalt versetzt werden kann.
-2 Verurteilte Personen, die zum Zeitpunkt des Eintritts der Rechtskraft ihres Urteils eine hohe Gefährdung für Dritte bedeuten oder
-fluchtgefährlich sind, verbleiben im geschlossenen Vollzug.
-
-14
+12
 
 Justizvollzugsverordnung (JVV)
 
 331.1
 
+§ 50. 1 Befindet sich die verurteilte Person in Haft, macht das Inhaftierte
+Amt den Beginn des Vollzugs des rechtskräftigen Urteils aktenkundig. verurteilte
+Es prüft, ob die verurteilte Person in eine offene Anstalt versetzt wer- Personen
+den kann.
+2 Verurteilte Personen, die zum Zeitpunkt des Eintritts der Rechtskraft ihres Urteils eine hohe Gefährdung für Dritte bedeuten oder
+fluchtgefährlich sind, verbleiben im geschlossenen Vollzug.
 § 51. 1 Das Amt entscheidet, in welcher Anstalt oder in welchem Vollzugsauftrag
 und InformaGefängnis der Vollzug erfolgt.
 tionspflicht
@@ -648,78 +564,128 @@ den mit den wesentlichen Vollzugsdaten versehenen Vollzugsauftrag
 sowie eine Kopie des begründeten Urteils und die weiteren, zur Durchführung des Vollzugs erforderlichen Informationen zur Verfügung.
 
 C. Durchführung und Beendigung des Vollzugs
-§ 52. Die verurteilte Person hat sich zum Antritt der Strafe oder Tageweiser
-eines Vollzugsabschnittes zu dem im Vollzugsauftrag angeführten Ter- Vollzug
+§ 52.22 Das Amt ermahnt eine verurteilte Person, welche die Voll- Gemeinnützige
+Arbeit
+zugsvereinbarung oder die Arbeitsvereinbarung nicht einhält.
+a. Ermahnung
+
+§ 53.22 1 Bleibt die Ermahnung erfolglos, bricht das Amt die ge- b. Abbruch und
+Unterbruch
+meinnützige Arbeit ab.
+2 Bei Dringlichkeit oder aus wichtigen Gründen kann es die gemeinnützige Arbeit ohne vorangehende Ermahnung abbrechen, insbesondere wenn
+a. der ordnungsgemässe Betrieb der arbeitgebenden Institution gefährdet ist oder
+b. aufgrund des Verhaltens der verurteilten Person ein ordentlicher
+Abschluss der gemeinnützigen Arbeit nicht erwartet werden kann.
+3 Das Amt bricht die gemeinnützige Arbeit in der Regel ab, wenn
+die verurteilte Person zusätzlich eine Ersatzfreiheitsstrafe für eine
+Geldstrafe oder Busse verbüssen muss.
+§ 53 a.21 Die verurteilte Person trägt ihre persönlichen Aufwen- c. Persönliche
+dungen zur Erbringung der gemeinnützigen Arbeit, insbesondere die Aufwendungen
+Auslagen für Arbeitsweg und Verpflegung.
+§ 54.22 Die verurteilte Person muss bei Antritt ihrer Strafe bele- Elektronische
+gen, dass sie die Voraussetzungen für die Bewilligung der elektroni- Überwachung
 a. Strafantritt
-min in der vom Amt bezeichneten Vollzugseinrichtung einzufinden.
-§ 53. Wer eine Freiheitsstrafe im tageweisen Vollzug verbüsst, b. Urlaub und
-Ausgang
-erhält weder Urlaub noch Ausgang.
-§ 54. Der tageweise Vollzug wird abgebrochen und der Vollzug c. Abbruch
-der Strafe erfolgt gemäss § 49 Abs. 2, wenn die verurteilte Person
-a. nicht zum angesetzten Termin der Strafe oder eines Vollzugsabschnittes in der Vollzugseinrichtung erscheint,
-b.13 einen Disziplinartatbestand erfüllt und dadurch den sicheren oder
-ordnungsgemässen Betrieb der Vollzugseinrichtung erheblich oder
-wiederholt stört.
-§ 55. Die verurteilte Person muss bei Antritt ihrer Strafe belegen, Halbgefangendass sie die Voraussetzungen von § 39 Abs. 1 lit. c noch immer erfüllt. schaft
-a. Nachweis der
-Arbeitsstelle bei
-Strafantritt
+schen Überwachung noch erfüllt.
 
-§ 56. 1 Urlaub und Ausgang werden gemäss den Richtlinien der b. Urlaub und
-Ostschweizerischen Strafvollzugskommission über die Ausgangs- und Ausgang sowie
-weitere VollUrlaubsgewährung bewilligt.
-zugsmodalitäten
-2 Für die weiteren Vollzugsmodalitäten gelten die Richtlinien der
-Ostschweizerischen Strafvollzugskommission für den Vollzug von
-Halbgefangenschaft.
-§ 57. 1 Die Halbgefangenschaft wird abgebrochen und der Voll- c. Abbruch und
-zug der Strafe erfolgt gemäss § 49 Abs. 2, wenn die verurteilte Person Unterbruch
-a. beim Strafantritt über keine zulässige Beschäftigung verfügt oder
-diese während der Strafverbüssung verliert und nicht innerhalb
-von 14 Tagen über eine andere Einsatzmöglichkeit verfügt,
-b. die Leistung des Barvorschusses oder Zahlung des Kostgeldes
-verweigert oder
+1. 1. 18 - 99
 
-1. 4. 14 - 84
+13
+
+331.1
+
+Justizvollzugsverordnung (JVV)
+
+b. Abbruch und
+Unterbruch
+
+§ 54 a.21 1 Das Amt ermahnt eine verurteilte Person, welche die
+Vollzugsvereinbarung oder den Vollzugsplan nicht einhält. Bleibt die
+Ermahnung erfolglos, bricht das Amt die elektronische Überwachung
+ab. Es kann bei leichtem Verschulden auf den Abbruch verzichten und
+stattdessen die der verurteilten Person eingeräumte Freizeit einschränken.
+2 Bei schweren oder wiederholten leichten Verstössen kann das
+Amt die elektronische Überwachung ohne vorangehende Ermahnung
+abbrechen.
+3 Die elektronische Überwachung wird abgebrochen, wenn die in
+der gleichen Wohnung lebenden erwachsenen Personen ihre Zustimmung widerrufen.
+4 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der elektronischen Überwachung unterbrochen oder abgebrochen werden.
+
+Halbgefangenschaft
+a. Strafantritt
+
+§ 55.22 Die verurteilte Person muss bei Antritt ihrer Strafe belegen, dass sie die Voraussetzungen für die Bewilligung der Halbgefangenschaft noch erfüllt.
+
+b. Urlaub und
+Ausgang sowie
+weitere Vollzugsmodalitäten
+
+§ 56.22 Urlaub und Ausgang werden gemäss den Richtlinien der
+Ostschweizerischen Strafvollzugskommission für die besonderen Vollzugsformen (gemeinnützige Arbeit, elektronische Überwachung [electronic Monitoring, EM], Halbgefangenschaft) sowie gemäss den Richtlinien der Ostschweizerischen Strafvollzugskommission über die
+Ausgangs- und Urlaubsgewährung13 bewilligt.
+
+c. Abbruch und
+Unterbruch
+
+§ 57.22 1 Das Amt ermahnt eine verurteilte Person, welche die Vollzugsvereinbarung oder den Vollzugsplan nicht einhält. Bleibt die Ermahnung erfolglos, bricht das Amt die Halbgefangenschaft ab und
+vollzieht die Strafe gemäss § 49 Abs. 2. Es kann bei leichtem Verschulden auf den Abbruch verzichten und die verurteilte Person erneut ermahnen. Vorbehalten bleibt die Anordnung von Disziplinarmassnahmen durch die Vollzugseinrichtung.
+2 Bei schweren oder wiederholten leichten Verstössen kann das
+Amt die Halbgefangenschaft ohne vorangehende Ermahnung abbrechen.
+3 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der Halbgefangenschaft unterbrochen oder
+abgebrochen werden.
+
+14
+
+Justizvollzugsverordnung (JVV)
+
+331.1
+
+§ 57 a.21 1 Das Amt bricht den Vollzug in der bewilligten Voll- Gemeinsame
+Bestimmungen
+zugsform ab, wenn
+Änderung
+a. eine oder mehrere weitere Strafen zu vollziehen sind und dadurch a.
+der Zulassungsdie zulässige Höchstdauer für die bewilligte Vollzugsform über- voraussetzungen
+schritten wird,
+b. die verurteilte Person die Voraussetzungen für die bewilligte Vollzugsform nicht mehr erfüllt,
+c. die verurteilte Person auf die besondere Vollzugsform verzichtet.
+2 Verliert eine verurteilte Person unverschuldet den Arbeitsplatz,
+den Ausbildungsplatz oder die Beschäftigung, kann das Amt auf einen
+Abbruch der Halbgefangenschaft oder der elektronischen Überwachung
+verzichten, wenn sie
+a. innerhalb von 14 Tagen eine andere geeignete Tätigkeit findet und
+b. in der Übergangszeit ihre Betreuung und Überwachung sichergestellt ist.
+§ 57 b.21 1 Bei der elektronischen Überwachung und der Halb- b. Kostengefangenschaft entrichtet die verurteilte Person einen vom Amt fest- beteiligung
+gelegten Beitrag an die Vollzugskosten und stellt diesen mit regelmässigen Vorschüssen sicher.
+2 Das Amt kann den Kostenbeitrag auf Gesuch ganz oder teilweise
+erlassen, wenn die verurteilte Person eine Notlage nachweist. Eine Notlage liegt insbesondere vor, wenn die Bezahlung des Kostenbeitrages
+die Erfüllung gesetzlicher Unterhalts- und Unterstützungspflichten
+beeinträchtigen würde.
+§ 58. 1 Die verurteilte Person kann während der Strafverbüssung Gemeinsame
+in eine andere gleichartige Vollzugseinrichtung versetzt werden, wenn Regelungen für
+den offenen und
+dies erforderlich ist:
+geschlossenen
+Vollzug
+a. aufgrund der Beschäftigungs- oder Ausbildungssituation,
+a. Wechsel der
+b. aus gesundheitlichen Gründen,
+Vollzugseinrichc. aus Sicherheitsgründen,
+tung
+d. zur Optimierung der Insassenzusammensetzung.
+2 Aus Sicherheitsgründen kann vorübergehend eine Verlegung in
+eine für den Strafvollzug bezeichnete Vollzugseinrichtung oder in ein
+Gefängnis erfolgen.20
+3 Eine Verlegung kann auch erfolgen, wenn dies dem Kontakt mit
+der Familie oder anderen wichtigen Bezugspersonen dient und dadurch die Wiedereingliederung erleichtert wird. Die verurteilte Person
+hat keinen Rechtsanspruch auf Versetzung in eine Vollzugseinrichtung ihrer Wahl.
+
+1. 1. 18 - 99
 
 15
 
 331.1
 
 Justizvollzugsverordnung (JVV)
-
-c.13 einen Disziplinartatbestand erfüllt und dadurch den sicheren oder
-ordnungsgemässen Betrieb der Vollzugseinrichtung erheblich oder
-wiederholt stört.
-2 Die Halbgefangenschaft kann abgebrochen werden, wenn die
-verurteilte Person die Strafe in alkoholisiertem Zustand oder unter
-Drogeneinfluss antritt.
-3 Wird gegen die verurteilte Person eine Strafuntersuchung wegen
-eines Vergehens oder eines Verbrechens eingeleitet, kann der Vollzug
-der Halbgefangenschaft unterbrochen und bei einer Verurteilung
-abgebrochen werden.
-Gemeinsame
-Regelungen für
-den offenen und
-geschlossenen
-Vollzug
-a. Wechsel der
-Vollzugseinrichtung
-
-§ 58. 1 Die verurteilte Person kann während der Strafverbüssung
-in eine andere gleichartige Vollzugseinrichtung versetzt werden, wenn
-dies erforderlich ist:
-a. aufgrund der Beschäftigungs- oder Ausbildungssituation,
-b. aus gesundheitlichen Gründen,
-c. aus Sicherheitsgründen,
-d. zur Optimierung der Insassenzusammensetzung.
-2 Aus Sicherheitsgründen kann vorübergehend eine Verlegung in
-eine für den Strafvollzug bezeichnete Vollzugseinrichtung oder in ein
-Gefängnis erfolgen.17
-3 Eine Verlegung kann auch erfolgen, wenn dies dem Kontakt mit
-der Familie oder anderen wichtigen Bezugspersonen dient und dadurch die Wiedereingliederung erleichtert wird. Die verurteilte Person
-hat keinen Rechtsanspruch auf Versetzung in eine Vollzugseinrichtung ihrer Wahl.
 
 b. Versetzung in
 den geschlossenen Vollzug
@@ -737,7 +703,7 @@ offenen Vollzug
 
 § 60. Eine verurteilte Person wird vom geschlossenen in den
 offenen Vollzug versetzt, wenn keine besonderen Umstände gemäss
-Art. 76 Abs. 2 StGB6 mehr vorliegen und die Versetzung unter Berücksichtigung des verbleibenden Strafrests für die Wiedereingliederung
+Art. 76 Abs. 2 StGB8 mehr vorliegen und die Versetzung unter Berücksichtigung des verbleibenden Strafrests für die Wiedereingliederung
 sinnvoll ist.
 
 d. Urlaub und
@@ -745,13 +711,7 @@ Ausgang
 
 § 61. 1 Urlaub und Ausgang werden gemäss den Richtlinien der
 Ostschweizerischen Strafvollzugskommission über die Ausgangs- und
-Urlaubsgewährung bewilligt.
-16
-
-Justizvollzugsverordnung (JVV)
-
-331.1
-
+Urlaubsgewährung13 bewilligt.
 2 Mit der Urlaubsgewährung können Weisungen und Auflagen über
 Verhalten, Beschäftigung, Aufenthaltsort, Meldepflicht und Begleitung
 sowie Rahmenbedingungen für die Durchführung weiterer Urlaube
@@ -762,32 +722,57 @@ des Amts oder von diesem bezeichneten Fachkräften.
 Sie werden polizeilich vorgeführt, wenn Gründe für einen Sachurlaub
 vorliegen.
 
-§ 62. 1 Gut qualifizierten Verurteilten können im Rahmen der e. Andere
-Auftragsbearbeitung der internen Werkbetriebe temporäre Arbeits- Vollzugseinsätze unter Anleitung und Beaufsichtigung von Anstaltspersonal lockerungen
+e. Andere
+Vollzugslockerungen
+
+§ 62. 1 Gut qualifizierten Verurteilten können im Rahmen der
+Auftragsbearbeitung der internen Werkbetriebe temporäre Arbeitseinsätze unter Anleitung und Beaufsichtigung von Anstaltspersonal
 ausserhalb der Vollzugseinrichtung bewilligt werden. Für verurteilte
 Personen im geschlossenen Vollzug sind solche Arbeitseinsätze frühestens nach einem Drittel der Strafzeit möglich.
-2 Für die externe Beschäftigung ohne Aufsicht von Anstaltspersonal gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über die Gewährung des Arbeits- und des Wohnexternats
-sowie über die Beschäftigung von eingewiesenen Personen bei einem
-privaten Arbeitgeber.
+2 Für die externe Beschäftigung ohne Aufsicht von Anstaltspersonal
+gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission
+über die Gewährung des Arbeitsexternats und des Wohnexternats, die
+elektronische Überwachung anstelle des Arbeits- oder Wohnexternats
+(EM-Backdoor) sowie über die Beschäftigung von eingewiesenen Personen bei einem privaten Arbeitgeber13.22
 3 Fluchtgefährliche Personen dürfen nicht ausserhalb der Vollzugseinrichtungen beschäftigt werden.
-§ 63. Die Bewilligung des Strafunterbruchs gemäss Art. 92 StGB6 f. Strafkann mit Auflagen über Verhalten, Beschäftigung, Aufenthaltsort, unterbruch
+
+16
+
+Justizvollzugsverordnung (JVV)
+
+331.1
+
+§ 63. Die Bewilligung des Strafunterbruchs gemäss Art. 92 StGB8 f. Strafkann mit Auflagen über Verhalten, Beschäftigung, Aufenthaltsort, unterbruch
 Meldepflicht sowie mit der Anordnung einer Beaufsichtigung oder
 Betreuung verbunden werden.
-§ 64. 1 Für die Voraussetzungen, Entscheidungskompetenzen und Arbeitsexternat
-Rahmenbedingungen des Arbeits- und des Wohnexternats gelten die und
-Richtlinien der Ostschweizerischen Strafvollzugskommission über die Wohnexternat
-Zulassung
-Gewährung des Arbeits- und des Wohnexternats sowie über die Be- a.
-und Rahmenschäftigung von eingewiesenen Personen bei einem privaten Arbeit- bedingungen
-geber.
-2 Persönliche, berufliche und rechtliche Angelegenheiten sind während der Arbeitszeit, des Urlaubs oder des Ausgangs zu regeln.
+§ 64.22 1 Für die Voraussetzungen, Entscheidungskompetenzen und Arbeitsexternat
+Rahmenbedingungen des Arbeits- und des Wohnexternats sowie der und Wohnelektronischen Überwachung anstelle der Externate gelten die Richt- externat,
+elektronische
+linien der Ostschweizerischen Strafvollzugskommission über die Gewäh- Überwachung
+rung des Arbeitsexternats und des Wohnexternats, die elektronische a. Zulassung
+Überwachung anstelle des Arbeits- oder Wohnexternats (EM-Back- und Rahmendoor) sowie über die Beschäftigung von eingewiesenen Personen bei bedingungen
+einem privaten Arbeitgeber13.
+2 Persönliche, berufliche und rechtliche Angelegenheiten sind während der Arbeitszeit, des Urlaubs oder des Ausgangs bzw. der Freizeit
+zu regeln.
 § 65. 1 Die verurteilte Person wird vorläufig oder dauernd in den b. Abbruch
 offenen oder geschlossenen Strafvollzug oder ins Arbeitsexternat
 zurückversetzt, wenn sie
 a. ihre Arbeitsstelle verliert und nicht innerhalb von drei Wochen
 über eine andere Arbeitsmöglichkeit verfügt,
+b. ihre Wohnmöglichkeit verliert und nicht innerhalb von 14 Tagen
+ein geeigneter Ersatz gefunden werden kann,
+c. die Zeit, die sie für die Arbeit ausserhalb der Vollzugseinrichtung
+verbringen darf, für andere Zwecke missbraucht,
+d. ein Verhalten offenbart, das es nicht mehr erlaubt, ihr das erforderliche Vertrauen entgegenzubringen, oder
+e.16 einen Disziplinartatbestand erfüllt und dadurch den sicheren oder
+ordnungsgemässen Betrieb der Vollzugseinrichtung erheblich oder
+wiederholt stört.
+2 Wird gegen die verurteilte Person eine Strafuntersuchung wegen
+eines Vergehens oder eines Verbrechens eingeleitet, kann die Zulassung zum Arbeits- oder Wohnexternat entzogen werden.
+§ 66. 1 Die verurteilte Person hat ein Kostgeld zu entrichten. Das c. Kostgeld
+Amt legt dessen Höhe fest.
 
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 17
 
@@ -795,22 +780,6 @@ a. ihre Arbeitsstelle verliert und nicht innerhalb von drei Wochen
 
 Justizvollzugsverordnung (JVV)
 
-b.
-
-ihre Wohnmöglichkeit verliert und nicht innerhalb von 14 Tagen
-ein geeigneter Ersatz gefunden werden kann,
-c. die Zeit, die sie für die Arbeit ausserhalb der Vollzugseinrichtung
-verbringen darf, für andere Zwecke missbraucht,
-d. ein Verhalten offenbart, das es nicht mehr erlaubt, ihr das erforderliche Vertrauen entgegenzubringen, oder
-e.13 einen Disziplinartatbestand erfüllt und dadurch den sicheren oder
-ordnungsgemässen Betrieb der Vollzugseinrichtung erheblich oder
-wiederholt stört.
-2 Wird gegen die verurteilte Person eine Strafuntersuchung wegen
-eines Vergehens oder eines Verbrechens eingeleitet, kann die Zulassung zum Arbeits- oder Wohnexternat entzogen werden.
-c. Kostgeld
-
-§ 66. 1 Die verurteilte Person hat ein Kostgeld zu entrichten. Das
-Amt legt dessen Höhe fest.
 2 Es kann die verurteilte Person auf Gesuch hin ganz oder teilweise
 von der Zahlung des Kostgelds befreien, wenn
 a. die dieser verbleibenden Einkünfte das Existenzminimum unterschreiten würden oder
@@ -824,13 +793,13 @@ Entlassung
 2 Verzichtet die verurteilte Person auf ein Gesuch um bedingte
 Entlassung, bestätigt sie dies schriftlich unter Angabe der Gründe.
 3 Für die Gewährung der bedingten Entlassung gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission betreffend die
-bedingte Entlassung aus dem Strafvollzug.
+bedingte Entlassung aus dem Strafvollzug13.
 
 Bewährungshilfe bei
 bedingter
 Entlassung
 
-§ 68. Das Amt ordnet die Bewährungshilfe bei bedingter Entlassung gemäss den Richtlinien der Ostschweizerischen Strafvollzugskommission über die Bewährungshilfe bei bedingter Entlassung an.
+§ 68. Das Amt ordnet die Bewährungshilfe bei bedingter Entlassung gemäss den Richtlinien der Ostschweizerischen Strafvollzugskommission über die Bewährungshilfe bei bedingter Entlassung13 an.
 
 Antragsrecht,
 Vollzugsberichte und
@@ -838,10 +807,26 @@ Informationspflicht
 
 § 69. 1 Die Vollzugseinrichtungen können Anträge auf Änderung
 der Vollzugsmodalitäten stellen.
-2 Im Zusammenhang mit Gesuchen um wesentliche Vollzugslockerungen verfassen sie Vollzugsberichte für die entscheidenden Behörden oder Gerichte.13
-3 Die Vollzugsberichte geben Auskunft über:13
+2 Im Zusammenhang mit Gesuchen um wesentliche Vollzugslockerungen verfassen sie Vollzugsberichte für die entscheidenden Behörden oder Gerichte.16
+3 Die Vollzugsberichte geben Auskunft über:16
 a. das Verhalten,
 b. die Einhaltung von Abmachungen,
+c. das Erreichen oder Nichterreichen von Teilzielen oder Zielen des
+Vollzugs gemäss Vollzugsplan,
+d. Veränderungen im deliktsrelevanten Verhalten,
+e. Erkenntnisse über soziale Strukturen nach einer bedingten Entlassung.
+4 Die Vollzugseinrichtungen informieren die einweisende Stelle
+unverzüglich und unaufgefordert über aussergewöhnliche Vorkommnisse, welche die verurteilte Person betreffen.
+
+Gemeingefährliche
+Straftäter und
+Straftäterinnen
+
+§ 70. 1 Die Feststellung der Gemeingefährlichkeit von Straftätern
+und Straftäterinnen im Sinne von Art. 75 a Abs. 3 StGB oder von Veränderungen bei dieser Einstufung erfolgt gemäss den Richtlinien der
+Ostschweizerischen Strafvollzugskommission über den Vollzug von
+Freiheitsstrafen und freiheitsentziehenden Massnahmen bei potentiell
+gefährlichen Straftätern und Straftäterinnen13.22
 
 18
 
@@ -849,36 +834,31 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-c. das Erreichen oder Nichterreichen von Teilzielen oder Zielen des
-Vollzugs gemäss Vollzugsplan,
-d. Veränderungen im deliktsrelevanten Verhalten,
-e. Erkenntnisse über soziale Strukturen nach einer bedingten Entlassung.
-4 Die Vollzugseinrichtungen informieren die einweisende Stelle
-unverzüglich und unaufgefordert über aussergewöhnliche Vorkommnisse, welche die verurteilte Person betreffen.
-§ 70. 1 Die Feststellung der Gemeingefährlichkeit von Straftätern Gemeinund Straftäterinnen im Sinne von Art. 75 a Abs. 3 StGB6 oder von Ver- gefährliche
-und
-änderungen bei dieser Einstufung erfolgt gemäss den Richtlinien der Straftäter
-Straftäterinnen
-Ostschweizerischen Strafvollzugskommission über den Vollzug von
-Freiheitsstrafen und freiheitsentziehenden Massnahmen bei gemeingefährlichen Straftätern und Straftäterinnen.
 2 Urlaub und andere Vollzugslockerungen werden solchen Verurteilten nur gewährt, wenn davon ausgegangen werden kann, dass
 a. sie nicht mehr gemeingefährlich sind oder
 b. Dritte vor einer verbleibenden Gefahr durch begleitende Massnahmen ausreichend geschützt werden können.
 
-6. Abschnitt: Therapeutische Massnahmen
+5.22 Abschnitt: Therapeutische Massnahmen
 A. Einleitung des Vollzugs
 § 71. 1 Die Durchführung der ambulanten Behandlung mit Straf- Ambulante
 aufschub wird durch das Amt zusammen mit der verurteilten Person Massnahmen
 und der Therapeutin oder dem Therapeuten geregelt. Art. 63 Abs. 3 a. Vollzugsregelung
-StGB6 bleibt vorbehalten.
+StGB8 bleibt vorbehalten.
 2 Die verurteilte Person verpflichtet sich mit der Vollzugsregelung
 zur Mitarbeit an der Erreichung der zusammen mit der Therapeutin
 oder dem Therapeuten im Behandlungsvertrag formulierten Therapieziele.
 3 Sie muss während der gesamten Behandlungsdauer erreichbar
 sein und dem Amt einen Adresswechsel unverzüglich mitteilen.
 4 Die Therapeutin oder der Therapeut verpflichtet sich mit der Vollzugsregelung zur gesetzmässigen sowie auf Rückfallverhütung ausgerichteten delikt- und problemorientierten Durchführung der Behandlung sowie zur Berichterstattung an das Amt.
+5 Eine ambulante Behandlung ohne Strafaufschub regelt die Therapeutin oder der Therapeut zusammen mit der Vollzugseinrichtung.
+Dabei ist die Vollzugseinrichtung für die Bereitstellung der Infrastruktur und die Koordination der Therapie mit der Vollzugsplanung und
+die Therapeutin oder der Therapeut für die fachgerechte Durchführung der Behandlung verantwortlich.
+§ 72. 1 Die Therapeutin oder der Therapeut schliesst mit der ver- b. Behandlungsurteilten Person einen Behandlungsvertrag ab und stellt dem Amt eine vertrag
+Kopie zu. Der Behandlungsvertrag regelt die Ziele, die Form und den
+Ablauf der Therapie.
+2 Dies gilt in der Regel auch für freiwillige, deliktpräventiv ausgerichtete Therapien während oder unabhängig von einem Freiheitsentzug.
 
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 19
 
@@ -886,27 +866,16 @@ sein und dem Amt einen Adresswechsel unverzüglich mitteilen.
 
 Justizvollzugsverordnung (JVV)
 
-5 Eine ambulante Behandlung ohne Strafaufschub regelt die Therapeutin oder der Therapeut zusammen mit der Vollzugseinrichtung.
-Dabei ist die Vollzugseinrichtung für die Bereitstellung der Infrastruktur und die Koordination der Therapie mit der Vollzugsplanung und
-die Therapeutin oder der Therapeut für die fachgerechte Durchführung der Behandlung verantwortlich.
-
-b. Behandlungsvertrag
-
-§ 72. 1 Die Therapeutin oder der Therapeut schliesst mit der verurteilten Person einen Behandlungsvertrag ab und stellt dem Amt eine
-Kopie zu. Der Behandlungsvertrag regelt die Ziele, die Form und den
-Ablauf der Therapie.
-2 Dies gilt in der Regel auch für freiwillige, deliktpräventiv ausgerichtete Therapien während oder unabhängig von einem Freiheitsentzug.
-
 Stationäre
 Massnahmen
 a. Vollzugseinrichtungen
 
 § 73. 1 Der Vollzug der stationären Massnahmen nach Art. 59 und
-Art. 60 StGB6 erfolgt in staatlichen Kliniken und Therapieeinrichtungen oder anerkannten privaten Einrichtungen.
+Art. 60 StGB8 erfolgt in staatlichen Kliniken und Therapieeinrichtungen oder anerkannten privaten Einrichtungen.
 2 Besteht die Gefahr, dass die verurteilte Person flieht oder weitere
-Straftaten begeht, wird die Massnahme nach Art. 59 StGB6 in einer
+Straftaten begeht, wird die Massnahme nach Art. 59 StGB8 in einer
 geschlossenen Einrichtung der Psychiatrie oder des Massnahmenvollzugs oder einer geschlossenen Strafanstalt, die über ein entsprechendes Behandlungsangebot verfügt, vollzogen.
-3 Massnahmen nach Art. 61 StGB6 an jungen erwachsenen Männern werden in einem Massnahmenzentrum für junge Erwachsene
+3 Massnahmen nach Art. 61 StGB8 an jungen erwachsenen Männern werden in einem Massnahmenzentrum für junge Erwachsene
 vollzogen. Junge erwachsene Frauen werden für diese Massnahme in
 der Regel in die Anstalten in Hindelbank oder eine andere, dafür vorgesehene Massnahmenvollzugseinrichtung eingewiesen.
 
@@ -916,34 +885,41 @@ b. Vollzugsregelung
 Die Vollzugsregelung richtet sich nach dem Therapiekonzept der Einrichtung. Das Amt kann bei Vorliegen besonderer Gründe weitere
 Anweisungen geben.
 2 Der Vollzugsbeginn der stationären Behandlung richtet sich nach
-Art. 439 StPO9. Wenn besondere Umstände es rechtfertigen, kann ein
-Aufschub bewilligt werden.13
+Art. 439 StPO11. Wenn besondere Umstände es rechtfertigen, kann ein
+Aufschub bewilligt werden.16
 3 Die Vollzugsregelung legt das Therapiekonzept für die verurteilte
 Person verbindlich fest. Diese muss die Betriebsordnung der Massnahmenvollzugseinrichtung einhalten.
 4 Die Massnahmenvollzugseinrichtung ist verpflichtet zur:
 a. gesetzmässigen sowie delikt- und problemorientierten Durchführung der Massnahme gemäss ihrem Therapiekonzept,
+b. Ausrichtung der Massnahme auf Rückfallverhütung,
+c. Berichterstattung an das Amt.
 
+Wirkungen des
+Behandlungsvertrags und
+der Vollzugsregelung
+
+§ 75.22 1 Die Therapeutin oder der Therapeut oder die mit der
+Durchführung der stationären oder ambulanten Massnahme beauftragte Einrichtung informiert das Amt über die Durchführung der
+Massnahme.
+2 Die mit der Durchführung der Massnahme betrauten Personen
+sind hinsichtlich der Frage der Erreichung der Behandlungsziele und
+des Behandlungsverlaufs von der beruflichen Schweigepflicht entbunden.
+3 Die verurteilte Person nimmt mit der Unterzeichnung des Behandlungsvertrags bzw. der Orientierung über die Vollzugsregelung
+von der Informationspflicht und der Entbindung von der beruflichen
+Schweigepflicht Kenntnis.
 20
 
 Justizvollzugsverordnung (JVV)
 
 331.1
 
-b. Ausrichtung der Massnahme auf Rückfallverhütung,
-c. Berichterstattung an das Amt.
-§ 75. Mit der Unterzeichnung des Behandlungsvertrags oder der Entbindung von
-unterschriftlich bestätigten Kenntnisnahme von der Vollzugsregelung der Schweigenimmt die verurteilte Person von der Berichterstattungs- und Infor- pflicht
-mationspflicht der Therapeutin oder des Therapeuten sowie der mit
-der Durchführung der stationären bzw. ambulanten Massnahme beauftragten Einrichtung Kenntnis und entbindet diese hinsichtlich der Frage
-der Erreichung der Behandlungsziele und des Behandlungsverlaufs
-gegenüber dem Amt von der Schweigepflicht.
 § 76. Meldet sich die verurteilte Person innert der ihr gesetzten AufenthaltsFrist nicht zum angeordneten Besprechungs- oder Massnahmeantritts- nachforschung,
 termin oder ist sie unbekannten Aufenthalts, kann das Amt sie zur Verhaftung
 Aufenthaltsnachforschung oder Verhaftung ausschreiben und polizeilich zuführen lassen.
 § 77. Für die Durchführung und die Rahmenbedingungen von Vollzug von
 stationären Suchtbehandlungen gelten die Richtlinien der Ostschwei- stationären
 zerischen Strafvollzugskommission für den Vollzug von stationären Suchtbehandlungen
-Suchttherapien.
+Suchttherapien13.
 
 B. Durchführung und Beendigung
 § 78. Zur Förderung der sozialen Integration der verurteilten Sozialberatung
@@ -961,18 +937,7 @@ zu vorgängig vereinbarten Terminen Bericht. Sie informieren das Amt Information
 unverzüglich und unaufgefordert:
 a. über aussergewöhnliche Vorkommnisse,
 b. wenn die verurteilte Person Abmachungen wiederholt nicht einhält.
-
-1. 4. 14 - 84
-
-21
-
-331.1
-
-Justizvollzugsverordnung (JVV)
-
-2
-
-Die Berichte geben Auskunft über:
+2 Die Berichte geben Auskunft über:
 a. die angewendete Behandlungsform,
 b. die Einhaltung von Abmachungen durch die verurteilte Person,
 c. das Erreichen oder Nichterreichen von Zielen der Therapie oder
@@ -981,31 +946,44 @@ d. die festgestellten Veränderungen,
 e. die Einschätzung der Rückfallgefahr,
 f. die Notwendigkeit der Fortsetzung der Therapie.
 3 Die Therapeutin oder der Therapeut sowie die Massnahmenvollzugseinrichtung können Änderungen der Vollzugsmodalitäten beantragen.
+
+1. 1. 18 - 99
+
+21
+
+331.1
+
+Justizvollzugsverordnung (JVV)
+
 Behandlungskosten
 
 § 81. 1 Die Kosten der ambulanten oder stationären Behandlung
 trägt das Amt, soweit sie nicht gemäss § 28 StJVG3 von Dritten oder
 anderen staatlichen Stellen zu übernehmen sind oder bei günstigen
-wirtschaftlichen Verhältnissen der verurteilten Person auferlegt werden können.13
+wirtschaftlichen Verhältnissen der verurteilten Person auferlegt werden können.16
 2 Muss eine verurteilte Person mit Wohnsitz im Kanton für die
 stationäre Behandlung in einer ausserkantonalen Einrichtung untergebracht werden, trägt die Gesundheitsdirektion die sich daraus ergebenden Mehrkosten.
 
 Urlaub und
 Ausgang,
 Arbeitsexternat
-und Wohnexternat
+und Wohnexternat,
+elektronische
+Überwachung
 
 § 82. 1 Urlaub und Ausgang werden gemäss den Richtlinien der
 Ostschweizerischen Strafvollzugskommission über die Ausgangs- und
-Urlaubsgewährung bewilligt.
-2 Für Voraussetzungen, Entscheidungskompetenzen und Rahmenbedingungen des Arbeits- und des Wohnexternats während des stationären Massnahmenvollzugs gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über die Gewährung des Arbeits- und
-des Wohnexternats sowie über die Beschäftigung von eingewiesenen
-Personen bei einem privaten Arbeitgeber.
+Urlaubsgewährung13 bewilligt.
+2 Für Voraussetzungen, Entscheidungskompetenzen und Rahmenbedingungen des Arbeits- und des Wohnexternats während des stationären Massnahmenvollzugs sowie der elektronischen Überwachung
+anstelle der Externate gelten die Richtlinien der Ostschweizerischen
+Strafvollzugskommission über die Gewährung des Arbeitsexternats
+und des Wohnexternats, die elektronische Überwachung anstelle des
+Arbeits- oder Wohnexternats (EM-Backdoor) sowie über die Beschäftigung von eingewiesenen Personen bei einem privaten Arbeitgeber13.22
 
 Massnahmeunterbruch
 
 § 83. Die Bewilligung des Massnahmeunterbruchs gemäss Art. 92
-StGB6 kann mit Auflagen über Verhalten, weitere Behandlung, Aufenthaltsort, Meldepflicht und mit der Anordnung der Beaufsichtigung
+StGB8 kann mit Auflagen über Verhalten, weitere Behandlung, Aufenthaltsort, Meldepflicht und mit der Anordnung der Beaufsichtigung
 oder Betreuung verbunden werden.
 
 Gemeingefährliche
@@ -1014,28 +992,36 @@ Straftäterinnen
 
 § 84. Die Feststellung der Gemeingefährlichkeit und das Vorgehen beim Vollzug richten sich nach § 70.
 
+Niederlegung
+des Massnahmeauftrags
+
+§ 85. Können die Therapeutin, der Therapeut oder die Massnahmenvollzugseinrichtung die Massnahme nicht nach ihrer Methode
+oder ihrem Konzept vollziehen, stellen sie die verurteilte Person dem
+Amt unter Angabe der Gründe und mit Empfehlungen für das weitere
+Vorgehen zur Verfügung.
+
+Verletzung der
+Mitwirkungspflicht
+
+§ 86. 1 Als Verletzung der Mitwirkungspflicht gemäss § 20 Abs. 3
+StJVG3 gilt es, wenn die verurteilte Person
+a. aufgrund ihres Verhaltens den Abschluss eines Behandlungsvertrags mit der Therapeutin oder dem Therapeuten verhindert,
+b. die Vollzugsregelung mit dem Amt nicht befolgt,
+c. die Abmachungen mit der Therapeutin oder dem Therapeuten nicht
+einhält,
+
 22
 
 Justizvollzugsverordnung (JVV)
 
 331.1
 
-§ 85. Können die Therapeutin, der Therapeut oder die Mass- Niederlegung
-nahmenvollzugseinrichtung die Massnahme nicht nach ihrer Methode des Massnahmeoder ihrem Konzept vollziehen, stellen sie die verurteilte Person dem auftrags
-Amt unter Angabe der Gründe und mit Empfehlungen für das weitere
-Vorgehen zur Verfügung.
-§ 86. 1 Als Verletzung der Mitwirkungspflicht gemäss § 20 Abs. 3 Verletzung der
-MitwirkungsStJVG3 gilt es, wenn die verurteilte Person
-pflicht
-a. aufgrund ihres Verhaltens den Abschluss eines Behandlungsvertrags mit der Therapeutin oder dem Therapeuten verhindert,
-b. die Vollzugsregelung mit dem Amt nicht befolgt,
-c. die Abmachungen mit der Therapeutin oder dem Therapeuten nicht
-einhält,
 d. die Regelungen der Massnahmenvollzugseinrichtung nicht befolgt,
 e. die Behandlung verweigert.
-2 In diesen Fällen wird der Vollzug der Massnahme nach vorgängiger Verwarnung eingestellt und die Massnahme im Sinne von Art. 62 c
-Abs. 1 StGB6 bzw. Art. 63a Abs. 2 lit. b StGB6 aufgehoben.
-§§ 87 und 88.14
+2 In diesen Fällen wird der Vollzug der Massnahme nach vorgängiger
+Verwarnung eingestellt und die Massnahme im Sinne von Art. 62 c
+Abs. 1 StGB bzw. Art. 63 a Abs. 2 Bst. b StGB aufgehoben.22
+§§ 87 und 88.17
 
 3. Teil: Vollzug von Freiheitsstrafen und stationären Massnahmen
 in den Betrieben des Amts
@@ -1053,29 +1039,26 @@ verurteilten
 und sachlich und vermeiden verletzendes Verhalten.
 Personen
 2 Es ist ihnen untersagt, mit den verurteilten Personen Rechtsgeschäfte abzuschliessen, insbesondere sich von diesen Arbeiten ausführen oder Dienstleistungen erbringen zu lassen.
+§ 92. Die Leitung der Vollzugseinrichtung erlässt Anordnungen Zuständigkeit
+über die Durchführung des Vollzugs. Vorbehalten bleiben besondere
+Anordnungen der einweisenden Stelle, wo es diese Verordnung, das
+Konkordat der ostschweizerischen Kantone über den Vollzug von
+Strafen und Massnahmen4 oder Richtlinien der Ostschweizerischen
+Strafvollzugskommission vorsehen13.
 
-1. 4. 14 - 84
+2. Abschnitt: Vollzugsplan
+§ 93. 1 Die Vollzugseinrichtung erstellt für die verurteilte Person Erstellung und
+Inhalt
+einen Vollzugsplan.
+
+1. 1. 18 - 99
 
 23
 
 331.1
-Zuständigkeit
 
 Justizvollzugsverordnung (JVV)
 
-§ 92. Die Leitung der Vollzugseinrichtung erlässt Anordnungen
-über die Durchführung des Vollzugs. Vorbehalten bleiben besondere
-Anordnungen der einweisenden Stelle, wo es diese Verordnung, das
-Konkordat der ostschweizerischen Kantone über den Vollzug von
-Strafen und Massnahmen oder Richtlinien der Ostschweizerischen
-Strafvollzugskommission vorsehen.
-
-2. Abschnitt: Vollzugsplan
-Erstellung und
-Inhalt
-
-§ 93. 1 Die Vollzugseinrichtung erstellt für die verurteilte Person
-einen Vollzugsplan.
 2 Der Vollzugsplan legt die Vollzugsziele fest und enthält Angaben
 über die Unterbringung und Betreuung in der Vollzugseinrichtung, die
 schulischen und beruflichen Aus- und Weiterbildungsmöglichkeiten,
@@ -1086,7 +1069,7 @@ Verfahren
 
 § 94. Für die Zuständigkeit und das Verfahren zum Erlass eines
 Vollzugsplanes sowie dessen Ausgestaltung gelten die Richtlinien der
-Ostschweizerischen Strafvollzugskommission für die Vollzugsplanung.
+Ostschweizerischen Strafvollzugskommission für die Vollzugsplanung13.
 
 3. Abschnitt: Durchführung des Vollzugs
 A. Eintritt
@@ -1106,6 +1089,17 @@ Untersuchung
 durch medizinisches Fachpersonal abgeklärt.
 2 Verurteilte Personen, die ihre Strafe im Regime der Halbgefangenschaft verbüssen oder in die Vollzugsstufe des Arbeitsexternats
 übertreten, werden nicht medizinisch abgeklärt. Ihnen steht die Möglichkeit offen, selbst eine Ärztin oder einen Arzt aufzusuchen.
+3 Bestehen begründete Zweifel an der Richtigkeit des Arztzeugnisses, kann die Leitung der Vollzugseinrichtung medizinische Abklärungen durch eine Vertrauensärztin oder einen Vertrauensarzt anordnen.
+
+Kontrollen
+und Untersuchungen
+
+§ 97. 1 Die verurteilten Personen legen alle Gegenstände vor, die
+sie mit sich führen. Die Durchführung der Kontrollen und Untersuchungen richtet sich nach Art. 85 Abs. 2 StGB8.
+2 Die persönlichen Effekten und die Unterkunft der verurteilten
+Person können während des Vollzugs durchsucht werden
+a. bei Verdacht auf schwere Disziplinarvergehen oder strafbare Handlungen,
+b. aus Ordnungs- und Sicherheitsgründen.
 
 24
 
@@ -1113,15 +1107,6 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-3 Bestehen begründete Zweifel an der Richtigkeit des Arztzeugnisses, kann die Leitung der Vollzugseinrichtung medizinische Abklärungen durch eine Vertrauensärztin oder einen Vertrauensarzt anordnen.
-
-§ 97. 1 Die verurteilten Personen legen alle Gegenstände vor, die Kontrollen
-sie mit sich führen. Die Durchführung der Kontrollen und Unter- und Untersuchungen
-suchungen richtet sich nach Art. 85 Abs. 2 StGB6.
-2 Die persönlichen Effekten und die Unterkunft der verurteilten
-Person können während des Vollzugs durchsucht werden
-a. bei Verdacht auf schwere Disziplinarvergehen oder strafbare Handlungen,
-b. aus Ordnungs- und Sicherheitsgründen.
 § 98. 1 Verurteilten Personen wird in der Regel eine Einzelzelle Unterbringung
 oder ein Einzelzimmer zugewiesen. Im offenen Vollzug und in der Halbgefangenschaft sowie bei Überbelegung auch im geschlossenen Vollzug können die inhaftierten Personen in Mehrbettzellen oder -zimmern untergebracht werden.
 2 Sie dürfen ihre Unterkunft in angemessener Weise mit eigenen
@@ -1144,7 +1129,17 @@ Aufbewahrung besonderen Aufwand verursacht, können zurückgewiesen oder auf Kos
 Effekten können zugunsten der verurteilten Person verwertet werden,
 wenn diese sie nicht anderweitig unterbringen lassen oder wenn sie die
 Kosten für die Einlagerung nicht bezahlen will oder kann. Nicht verwertbare Artikel werden vernichtet.
-1. 4. 14 - 84
+§ 101. 1 Verurteilte Personen im Normalvollzug und im Vollzug Hinterlegung
+freiheitsentziehender Massnahmen müssen Ausweisschriften wie na- von Ausweismentlich Reisepässe, Identitätsbescheinigungen und Fahrzeugführer- schriften
+ausweise der Vollzugseinrichtung abgeben. Das Amt kann Ausnahmen
+festlegen und die Abgabe auch bei anderen Vollzugsformen anordnen.
+2 Für die Aufbewahrung und Rückgabe gilt § 100 Abs. 2.
+§ 102. 1 Wertsachen einer Person, die sich auf der Flucht befindet, Verwertung von
+werden fünf Jahre nach der Flucht, die übrigen Effekten ein Jahr nach Gegenständen
+der Flucht zu ihren Gunsten verwertet. Ist eine Verwertung nicht mög- und Wertsachen
+lich, werden sie vernichtet.
+
+1. 1. 18 - 99
 
 25
 
@@ -1152,21 +1147,6 @@ Kosten für die Einlagerung nicht bezahlen will oder kann. Nicht verwertbare Art
 
 Justizvollzugsverordnung (JVV)
 
-Hinterlegung
-von Ausweisschriften
-
-§ 101. 1 Verurteilte Personen im Normalvollzug und im Vollzug
-freiheitsentziehender Massnahmen müssen Ausweisschriften wie namentlich Reisepässe, Identitätsbescheinigungen und Fahrzeugführerausweise der Vollzugseinrichtung abgeben. Das Amt kann Ausnahmen
-festlegen und die Abgabe auch bei anderen Vollzugsformen anordnen.
-2 Für die Aufbewahrung und Rückgabe gilt § 100 Abs. 2.
-
-Verwertung von
-Gegenständen
-und Wertsachen
-
-§ 102. 1 Wertsachen einer Person, die sich auf der Flucht befindet,
-werden fünf Jahre nach der Flucht, die übrigen Effekten ein Jahr nach
-der Flucht zu ihren Gunsten verwertet. Ist eine Verwertung nicht möglich, werden sie vernichtet.
 2 Zehn Jahre nach der Flucht wird die Gutschrift zusammen mit
 allfälligen Guthaben gemäss § 99 einem Fonds oder einer Stiftung zur
 Unterstützung von Gefangenen oder Entlassenen überwiesen.
@@ -1186,7 +1166,7 @@ im geschlossenen und offenen
 Vollzug
 
 § 104. 1 Für Ansatz, Bemessung, Verwendung und Auszahlung des
-Arbeitsentgelts gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über das Arbeitsentgelt in Strafvollzugsanstalten.
+Arbeitsentgelts gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über das Arbeitsentgelt in Strafvollzugsanstalten13.
 2 Für verurteilte Personen, die den Vollzugseinrichtungen nur während eines Teils der Arbeitszeit zur Verfügung stehen, wird das Arbeitsentgelt angemessen gekürzt. Bei genügender Qualifikation wird wenigstens der Mindestansatz ausgerichtet.
 3 Für Bemessung und Verwendung der Entschädigung von betrieblich bedingter Überzeitarbeit und von Zellenarbeit in der Freizeit sind
 die Richtlinien der Ostschweizerischen Strafvollzugskommission über
@@ -1196,18 +1176,21 @@ werden vom Amt besondere Vorschriften erlassen. Diese sind von der
 Vorsteherin oder dem Vorsteher der Direktion der Justiz und des
 Innern zu genehmigen.
 
+Verwendung des
+Guthabens bei
+Flucht oder Tod
+
+§ 105. 1 Stirbt die verurteilte Person während des Strafvollzugs, so
+fliesst ein dem Kanton zufallender Teil der Erbschaft in einen Fonds
+oder eine Stiftung zur Unterstützung von Gefangenen oder Entlassenen.
+2 Gutgeschriebenes Arbeitsentgelt flüchtiger Personen fällt nach
+Ablauf von fünf Jahren den in Abs. 1 genannten Einrichtungen zu.
+
 26
 
 Justizvollzugsverordnung (JVV)
 
 331.1
-
-§ 105. 1 Stirbt die verurteilte Person während des Strafvollzugs, so Verwendung des
-fliesst ein dem Kanton zufallender Teil der Erbschaft in einen Fonds Guthabens bei
-oder eine Stiftung zur Unterstützung von Gefangenen oder Entlas- Flucht oder Tod
-senen.
-2 Gutgeschriebenes Arbeitsentgelt flüchtiger Personen fällt nach
-Ablauf von fünf Jahren den in Abs. 1 genannten Einrichtungen zu.
 
 C. Gesundheit und Betreuung
 § 106. 1 Die verurteilten Personen erhalten eine ausreichende Verpflegung,
@@ -1234,7 +1217,10 @@ einrichtung. Liegen erhebliche Gründe für deren Ablehnung vor, wer- Betreuung
 den die Stellvertreterin, der Stellvertreter oder andere, von der Leitung der Vollzugseinrichtung zu bestimmende Ärztinnen oder Ärzte
 beigezogen.
 2 Die verurteilten Personen haben sich den ärztlichen Anweisungen zu unterziehen. Die Leitung der Vollzugseinrichtung kann Abklärungen durch eine Vertrauensärztin oder einen Vertrauensarzt anordnen.
-1. 4. 14 - 84
+3 Die zahnärztliche Behandlung der verurteilten Personen im Normalvollzug erfolgt nur in dringenden Fällen. Eine weiter gehende Behandlung kann auf Kosten der verurteilten Person oder nach Vorliegen
+einer Kostengutsprache durch ihre Krankenversicherung oder der fürsorgerechtlich zuständigen Behörde bewilligt werden. Die Vollzugseinrichtung bezeichnet die Zahnärztin oder den Zahnarzt.16
+
+1. 1. 18 - 99
 
 27
 
@@ -1242,8 +1228,6 @@ beigezogen.
 
 Justizvollzugsverordnung (JVV)
 
-3 Die zahnärztliche Behandlung der verurteilten Personen im Normalvollzug erfolgt nur in dringenden Fällen. Eine weiter gehende Behandlung kann auf Kosten der verurteilten Person oder nach Vorliegen
-einer Kostengutsprache durch ihre Krankenversicherung oder der fürsorgerechtlich zuständigen Behörde bewilligt werden. Die Vollzugseinrichtung bezeichnet die Zahnärztin oder den Zahnarzt.13
 4 Verurteilten Personen, die ihre Strafe in Halbgefangenschaft oder
 im Arbeitsexternat verbüssen, steht die Möglichkeit offen, auf eigene
 Kosten selbst eine Ärztin oder einen Arzt aufzusuchen.
@@ -1259,7 +1243,7 @@ sicherzustellen.
 
 Kostentragung
 
-§ 111.13 1 Fallen im Zusammenhang mit einer notwendigen ambulanten oder stationären Behandlung vollzugsbedingte Kosten an, trägt
+§ 111.16 1 Fallen im Zusammenhang mit einer notwendigen ambulanten oder stationären Behandlung vollzugsbedingte Kosten an, trägt
 diese die Vollzugseinrichtung. Zu den vollzugsbedingten Kosten gehören insbesondere:
 a. Kosten für eine Bewachung nach § 110 Abs. 2,
 b. Kosten, die unmittelbar mit der Durchführung des Straf- oder Massnahmevollzugs zusammenhängen oder durch diesen verursacht
@@ -1271,18 +1255,17 @@ Behörde.
 verurteilte Person die Kosten übernimmt oder eine Kostengutsprache
 ihrer Krankenversicherung oder der fürsorgerechtlich zuständigen
 Behörde vorliegt.
+4 Die erforderlichen Kostengutsprachen sind von der Vollzugseinrichtung oder der behandelnden Einrichtung vorgängig bei der Krankenversicherung der verurteilten Person und bei der fürsorgerechtlich
+zuständigen Behörde oder, wenn die verurteilte Person von einem anderen Kanton eingewiesen wurde, bei der einweisenden Behörde einzuholen. In dringenden Fällen wird die Behandlung ohne Kostengutsprache angeordnet. Die nachträgliche Kostengutsprache ist so rasch
+wie möglich einzuholen.
+5 Müssen Verurteilte mit Wohnsitz im Kanton in einer ausserkantonalen Klinik untergebracht werden, trägt die Gesundheitsdirektion die
+deswegen anfallenden Mehrkosten.
 
 28
 
 Justizvollzugsverordnung (JVV)
 
 331.1
-
-4 Die erforderlichen Kostengutsprachen sind von der Vollzugseinrichtung oder der behandelnden Einrichtung vorgängig bei der Krankenversicherung der verurteilten Person und bei der fürsorgerechtlich
-zuständigen Behörde oder, wenn die verurteilte Person von einem anderen Kanton eingewiesen wurde, bei der einweisenden Behörde einzuholen. In dringenden Fällen wird die Behandlung ohne Kostengutsprache angeordnet. Die nachträgliche Kostengutsprache ist so rasch
-wie möglich einzuholen.
-5 Müssen Verurteilte mit Wohnsitz im Kanton in einer ausserkantonalen Klinik untergebracht werden, trägt die Gesundheitsdirektion die
-deswegen anfallenden Mehrkosten.
 
 § 112. Pro behandeltem Krankheitsfall und pro zahnärztliche UmtriebsBehandlung entrichtet die verurteilte Person grundsätzlich eine Um- entschädigung
 triebsentschädigung von Fr. 5.
@@ -1307,18 +1290,7 @@ Medien
 2 Sie können in ihrer Zelle oder ihrem Zimmer Bücher, Zeitungen,
 Zeitschriften sowie Fernseher und Radio, Tonwiedergabegeräte und
 EDV-Geräte benützen. Diese können jederzeit kontrolliert werden.
-
-1. 4. 14 - 84
-
-29
-
-331.1
-
-Justizvollzugsverordnung (JVV)
-
-3
-
-Unzulässig sind Beschaffung, Besitz und Weitergabe von
+3 Unzulässig sind Beschaffung, Besitz und Weitergabe von
 a. Büchern, Zeitungen und anderen Medien oder Datenträgern,
 deren Inhalt gesetzlichen Vorschriften widerspricht,
 b. Büchern, Zeitungen und anderen Medien oder Datenträgern,
@@ -1329,6 +1301,15 @@ der Aussenwelt dienen.
 4 Die Vollzugseinrichtung entscheidet über Zulassung und Anzahl
 elektronischer Geräte. Sie kann die Benutzung von Fernsehgeräten
 auf Gemeinschaftsräume beschränken.
+
+1. 1. 18 - 99
+
+29
+
+331.1
+
+Justizvollzugsverordnung (JVV)
+
 Briefverkehr
 
 § 115. 1 Der Empfang und Versand von Briefen und anderen
@@ -1346,7 +1327,7 @@ Telefon
 § 116. 1 Den verurteilten Personen kann die Benützung des Telefons auf eigene Kosten gestattet werden. Den Vollzugseinrichtungen
 gewährte Mengenrabatte auf Telefonate von Verurteilten können einem
 Fonds oder einer Stiftung zur Unterstützung von Gefangenen oder
-Entlassenen gutgeschrieben werden.17
+Entlassenen gutgeschrieben werden.20
 2 Die Telefongespräche können überwacht oder aufgezeichnet werden.
 3 § 115 Abs. 2 und 3 gelten sinngemäss.
 
@@ -1358,13 +1339,6 @@ Besuche pro Monat beschränkt werden, wenn die Besuchszeit entsprechend verläng
 2 Zur Unterstützung der Resozialisierung oder der erzieherischen
 Entwicklung der verurteilten Person können zusätzliche Besuche
 gestattet werden.
-
-30
-
-Justizvollzugsverordnung (JVV)
-
-331.1
-
 3 Ehegatten, eingetragene Partnerinnen oder Partner, Lebenspartnerinnen oder -partner sowie Kinder können für längere Besuche
 zugelassen werden, wenn:
 a. der verurteilten Person keine Urlaube gewährt werden können und
@@ -1375,14 +1349,24 @@ gegeben sind.
 visuell überwacht oder in einem Raum mit Trennscheibe durchgeführt
 werden.
 
-§ 118. 1 Personen, deren Kontakt mit der verurteilten Person den Ausschluss von
-Vollzugszweck erheblich gefährdet, werden zum Besuch nicht zugelas- Besucherinnen
+Ausschluss von
+Besucherinnen
 und Besuchern
-sen.
+
+§ 118. 1 Personen, deren Kontakt mit der verurteilten Person den
+Vollzugszweck erheblich gefährdet, werden zum Besuch nicht zugelassen.
+
+30
+
+Justizvollzugsverordnung (JVV)
+
+331.1
+
 2 Personen, die wiederholt gegen die Besuchsvorschriften verstossen haben oder in anderer Weise die Sicherheit und Ordnung der Vollzugseinrichtung erheblich gefährden, können bis zu drei Monate, im
 Wiederholungsfall dauernd von Besuchen ausgeschlossen werden. Ehegatten, eingetragene Partnerinnen oder Partner, Lebenspartnerinnen
 oder -partner, Kinder, Eltern und Geschwister dürfen nicht dauernd
 vom Besuch ausgeschlossen werden.
+
 § 119. 1 Die Zulassung von Besucherinnen und Besuchern kann Kontrolle und
 von den für die Wahrung von Ordnung und Sicherheit erforderlichen Übergabe von
 Kontrollen abhängig gemacht werden. Bei Frauen wird für die Durch- Gegenständen
@@ -1398,19 +1382,10 @@ Arbeitsexternat
 
 § 121. 1 Unter Beachtung der Anstaltsordnung ist der freie Ver- Privilegierte
 Kontakte
-kehr mit den verurteilten Personen zu gewähren:15
+kehr mit den verurteilten Personen zu gewähren:18
 a. der Vormundin oder dem Vormund,
-b. der Beiständin oder dem Beistand gemäss Art. 398 ZGB5,
+b. der Beiständin oder dem Beistand gemäss Art. 398 ZGB7,
 c. der durch einem wirksam gewordenen Vorsorgeauftrag beauftragten Person,
-
-1. 4. 14 - 84
-
-31
-
-331.1
-
-Justizvollzugsverordnung (JVV)
-
 d. in der Schweiz ansässigen Personen, die zur Wahrung eines Berufsoder Amtsgeheimnisses verpflichtet sind,
 e. schweizerischen Amtspersonen,
 f. konsularischen Vertretungen.
@@ -1419,6 +1394,15 @@ ohne Trennscheibe durchgeführt und unterliegen keiner zeitlichen
 Beschränkung, soweit die Verfügbarkeit der Besuchsräume dies zulässt.
 3 Eine inhaltliche Überprüfung der Korrespondenz mit der Rechtsvertreterin oder dem Rechtsvertreter oder der Aufsichtsbehörde ist
 nicht gestattet. Gespräche oder telefonische Kontakte mit der Rechtsvertreterin oder dem Rechtsvertreter oder der Aufsichtsbehörde dürfen nicht mitgehört werden.
+
+1. 1. 18 - 99
+
+31
+
+331.1
+
+Justizvollzugsverordnung (JVV)
+
 4 Wenn die Kontaktprivilegien gemäss Abs. 1–3 missbraucht wurden
 oder wenn konkrete Anhaltspunkte für einen künftigen Missbrauch
 vorliegen, kann die Vollzugseinrichtung
@@ -1441,6 +1425,24 @@ Besucherinnen und Besuchern, Angestellten, Mitgefangenen und von
 Eigentum Dritter können die den verurteilten Personen und Besucherinnen und Besuchern aufgrund dieser Verordnung zustehenden Rechte
 im Einzelfall dauernd oder vorübergehend allgemein eingeschränkt
 werden.
+4 Solche Einschränkungen werden von der Direktorin oder dem
+Direktor der Vollzugseinrichtung in Absprache mit der Amtsleiterin
+oder dem Amtsleiter getroffen.
+
+Waffen
+
+§ 123. 1 Die Direktorin oder der Direktor einer geschlossenen
+Vollzugseinrichtung kann anordnen, dass geeignete und ausgebildete
+betriebseigene Sicherheitskräfte im Einzelfall bei besonderen dienstlichen Verrichtungen eine Waffe tragen.
+2 Anderen Personen ist das Mitführen und Aufbewahren von Waffen
+auf dem Areal der Vollzugseinrichtung untersagt. Sonderregelungen
+für Angehörige der Polizei bleiben vorbehalten.
+
+Mobiltelefone
+
+§ 124. Die Direktorin oder der Direktor einer geschlossenen
+Vollzugseinrichtung kann den Gebrauch von Mobiltelefonen auf dem
+Areal der Vollzugseinrichtung aus Sicherheitsgründen allgemein untersagen oder einschränken.
 
 32
 
@@ -1448,20 +1450,7 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-4 Solche Einschränkungen werden von der Direktorin oder dem
-Direktor der Vollzugseinrichtung in Absprache mit der Amtsleiterin
-oder dem Amtsleiter getroffen.
-
-§ 123. 1 Die Direktorin oder der Direktor einer geschlossenen Waffen
-Vollzugseinrichtung kann anordnen, dass geeignete und ausgebildete
-betriebseigene Sicherheitskräfte im Einzelfall bei besonderen dienstlichen Verrichtungen eine Waffe tragen.
-2 Anderen Personen ist das Mitführen und Aufbewahren von Waffen
-auf dem Areal der Vollzugseinrichtung untersagt. Sonderregelungen
-für Angehörige der Polizei bleiben vorbehalten.
-§ 124. Die Direktorin oder der Direktor einer geschlossenen Mobiltelefone
-Vollzugseinrichtung kann den Gebrauch von Mobiltelefonen auf dem
-Areal der Vollzugseinrichtung aus Sicherheitsgründen allgemein untersagen oder einschränken.
-§ 125.14
+§ 125.17
 
 F. Hausordnungen
 § 126. Die Amtsleitung erlässt zusammen mit den Direktorinnen Erlass
@@ -1478,15 +1467,6 @@ Vollzugseinrichtung,
 e. die Ausrichtung und Verwendung des Arbeitsentgelts oder Lohns
 sowie die Höchstbeträge der zur Auszahlung gelangenden Barbeträge und die für besondere Verwendung reservierten Mindestguthaben,
 f. den Besitz von Bargeld,
-
-1. 4. 14 - 84
-
-33
-
-331.1
-
-Justizvollzugsverordnung (JVV)
-
 g. den Erwerb, den Besitz und die Benutzung von Büchern, Zeitschriften, elektronischen Geräten und die Miete elektronischer
 Geräte,
 h. den Einkauf von Gegenständen für den persönlichen Gebrauch,
@@ -1498,6 +1478,14 @@ m. die Arzt-, Zahnarzt- und Psychiatrievisiten sowie die Seelsorge,
 n. das Besuchswesen und die Benützung des Telefons,
 o. das Verlassen der Institution für eine externe Beschäftigung und
 die Verwendung des Arbeitsentgelts.
+
+1. 1. 18 - 99
+
+33
+
+331.1
+
+Justizvollzugsverordnung (JVV)
 
 4. Teil: Untersuchungs- und Sicherheitshaft sowie Auslieferungshaft
 Anwendbare
@@ -1512,111 +1500,127 @@ Aufnahme und
 Entlassung
 
 § 129. 1 Die Aufnahme in den Vollzug von Untersuchungs- und
-Sicherheitshaft sowie die Entlassung erfolgt auf Anordnung
-a. der Strafverfolgungsbehörde,
-b. der Haftrichterin oder des Haftrichters,
-c. des zuständigen Organs des Gerichts, bei dem das Strafverfahren
-anhängig ist,
-d. des Amts.
+Sicherheitshaft sowie die Entlassung erfolgen auf Anordnung22
+a. der Verfahrensleitung gemäss Art. 236 StPO,
+b. des Zwangsmassnahmengerichts,
+c. des Amts.
 2 Die Aufnahme in den Vollzug von Auslieferungshaft sowie die
 Entlassung erfolgt aufgrund eines durch das Bundesamt für Justiz ausgestellten Auslieferungshaftbefehls.
 
 Unterbringung
 in Einzelhaft
 
-§ 130. 1 Die Strafverfolgungsbehörde kann die Unterbringung in
-Einzelhaft anordnen, wenn der Untersuchungszweck dies erfordert.
+§ 130. 1 Die Verfahrensleitung gemäss Art. 236 StPO kann die
+Unterbringung in Einzelhaft anordnen, wenn der Untersuchungszweck
+dies erfordert.22
 2 In Einzelhaft arbeiten die inhaftierten Personen alleine und verbringen ihre Freizeit in der Zelle. Beim Aufenthalt im Freien ist ihnen
 die Kontaktaufnahme mit anderen Inhaftierten untersagt.
 
+Arbeit und
+Arbeitsentgelt
+
+§ 131. 1 Die inhaftierten Personen sind nicht zur Arbeit verpflichtet. Sie können sich selbst beschäftigen, wenn sie diese Tätigkeit in der
+Zelle verrichten. Die Selbstbeschäftigung gibt keinen Anspruch auf
+zusätzliche Kontakte mit Personen innerhalb und ausserhalb des
+Gefängnisses.
+2 Die inhaftierten Personen erhalten für die zugewiesene Arbeit
+ein Arbeitsentgelt gemäss den Richtlinien der Ostschweizerischen
+Strafvollzugskommission über das Arbeitsentgelt in Strafvollzugsanstalten13.
+3 Kann eine inhaftierte arbeitswillige Person aus gesundheitlichen
+Gründen oder infolge Arbeitsmangel nicht arbeiten, wird ihr der von
+den Richtlinien13 festgelegte Mindestansatz, jedoch nicht mehr, als sie
+vorher erhalten hat, ausgerichtet.
+
+Insassenkonto
+
+§ 132. 1 Die Gefängnisse führen für jede inhaftierte Person ein
+Konto, dem die beim Eintritt vorhandene Barschaft, die Arbeitsentschädigung und während der Haft eingehende Beträge gutgeschrieben
+werden.
 34
 
 Justizvollzugsverordnung (JVV)
 
 331.1
 
-§ 131. 1 Die inhaftierten Personen sind nicht zur Arbeit verpflich- Arbeit und
-tet. Sie können sich selbst beschäftigen, wenn sie diese Tätigkeit in der Arbeitsentgelt
-Zelle verrichten. Die Selbstbeschäftigung gibt keinen Anspruch auf
-zusätzliche Kontakte mit Personen innerhalb und ausserhalb des
-Gefängnisses.
-2 Die inhaftierten Personen erhalten für die zugewiesene Arbeit
-ein Arbeitsentgelt gemäss den Richtlinien der Ostschweizerischen
-Strafvollzugskommission über das Arbeitsentgelt in Strafvollzugsanstalten.
-3 Kann eine inhaftierte arbeitswillige Person aus gesundheitlichen
-Gründen oder infolge Arbeitsmangel nicht arbeiten, wird ihr der von
-den Richtlinien festgelegte Mindestansatz, jedoch nicht mehr, als sie
-vorher erhalten hat, ausgerichtet.
-§ 132. 1 Die Gefängnisse führen für jede inhaftierte Person ein Insassenkonto
-Konto, dem die beim Eintritt vorhandene Barschaft, die Arbeitsentschädigung und während der Haft eingehende Beträge gutgeschrieben
-werden.
 2 Die inhaftierten Personen können die ihnen gutgeschriebenen
 Beträge für Einkäufe und andere Auslagen während der Haft verwenden, sofern dadurch ein von der Hausordnung festgelegtes Mindestguthaben nicht unterschritten wird, das bis zum Austritt für die
 Deckung von Schäden zurückbehalten wird. Mit ihrem Einverständnis
 oder auf Anordnung des zuständigen Betreibungsamts oder Richters
 können auch Zahlungen an Dritte erfolgen.
-§ 133. 1 Die inhaftierten Personen können zur Behandlung persön- Sozialberatung
-licher Probleme im Zusammenhang mit der Haft oder der Vorbereitung der Entlassung Sozialberatung beantragen.
-2 Die Gefängnisleitung, die Strafverfolgungsbehörde oder die Gerichte teilen den Bewährungs- und Vollzugsdiensten mit, wenn eine
-inhaftierte Person Sozialberatung benötigt.
-3 Kontakte im Rahmen der Sozialberatung erfolgen unter Vorbehalt von § 121 Abs. 4 unbeaufsichtigt. Sollen Kontakte zwischen der
-inhaftierten Person und Dritten hergestellt werden, ist die Zustimmung der Strafverfolgungsbehörde einzuholen. Besondere Anordnungen der Strafverfolgungsbehörden bleiben vorbehalten.
-4 Die zuständige Strafverfolgungsbehörde erteilt Auskünfte über
-wichtige soziale Probleme und gewährt soweit notwendig und vertretbar Einsicht in die Strafakten.
 
-1. 4. 14 - 84
+§ 133.22 1 Die inhaftierten Personen können zur Behandlung per- Sozialberatung
+sönlicher Probleme im Zusammenhang mit der Haft oder der Vorbereitung der Entlassung Sozialberatung beantragen.
+2 Kontakte im Rahmen der Sozialberatung erfolgen unter Vorbehalt von § 121 Abs. 4 unbeaufsichtigt. Sollen Kontakte zwischen der
+inhaftierten Person und Dritten hergestellt werden, ist die Zustimmung der Verfahrensleitung gemäss Art. 236 StPO einzuholen. Besondere Anordnungen der Verfahrensleitung bleiben vorbehalten.
+3 Die zuständige Strafverfolgungsbehörde und die Verfahrensleitung des Gerichts gemäss Art. 236 StPO erteilen Auskünfte über wichtige soziale Probleme.
+§ 134. 1 Die Strafverfolgungsbehörde kontrolliert die Korres- Verkehr mit der
+pondenz und andere Sendungen. Sie kann zur Sicherung des Unter- Aussenwelt
+suchungszwecks einschränkende Anordnungen erlassen oder die Kor- a. Briefe und
+respondenz mit bestimmten Personen, nahe Angehörige ausgenommen, Telefonverkehr
+vollständig untersagen. Die Strafverfolgungsbehörde kann die Kontrolle ganz oder teilweise an das Gefängnis delegieren.
+2 Den inhaftierten Personen ist der telefonische Verkehr in der
+Vollzugseinrichtung nicht gestattet. Das Amt kann in bestimmten
+Vollzugseinrichtungen oder Abteilungen davon den telefonischen Verkehr gestatten.22
+§ 135. 1 Die inhaftierten Personen können mindestens einmal pro b. Besuche
+Woche besucht werden.
+2 Besuche sind nur mit Bewilligung der Verfahrensleitung gemäss
+Art. 236 StPO zulässig. Diese kann bei Kollusionsgefahr Auflagen erlassen, die Überwachung oder Aufzeichnung der Gespräche anordnen
+und bestimmte Personen vom Besuch ausschliessen.22
+3 Ehegatten, eingetragene Partnerinnen oder Partner, Lebenspartnerinnen oder -partner, Kinder, Eltern oder Geschwister dürfen nicht
+dauerhaft vom Besuch ausgeschlossen werden.
+
+1. 1. 18 - 99
 
 35
 
 331.1
-
-Justizvollzugsverordnung (JVV)
-
-Verkehr mit der
-Aussenwelt
-a. Briefe und
-Telefonverkehr
-
-§ 134. 1 Die Strafverfolgungsbehörde kontrolliert die Korrespondenz und andere Sendungen. Sie kann zur Sicherung des Untersuchungszwecks einschränkende Anordnungen erlassen oder die Korrespondenz mit bestimmten Personen, nahe Angehörige ausgenommen,
-vollständig untersagen. Die Strafverfolgungsbehörde kann die Kontrolle ganz oder teilweise an das Gefängnis delegieren.
-2 Den inhaftierten Personen ist der telefonische Verkehr in der
-Vollzugseinrichtung nicht gestattet.
-
-b. Besuche
-
-§ 135. 1 Die inhaftierten Personen können mindestens einmal pro
-Woche besucht werden.
-2 Besuche sind nur mit Bewilligung durch die Strafverfolgungsbehörde zulässig. Diese kann bei Kollusionsgefahr Auflagen erlassen,
-die Überwachung oder Aufzeichnung der Gespräche anordnen und
-bestimmte Personen vom Besuch ausschliessen.
-3 Ehegatten, eingetragene Partnerinnen oder Partner, Lebenspartnerinnen oder -partner, Kinder, Eltern oder Geschwister dürfen nicht
-dauerhaft vom Besuch ausgeschlossen werden.
-
 c. Privilegierte
 Kontakte
 
-§ 136.15 Das Recht auf privilegierte Kontakte und Besuche ohne
+Justizvollzugsverordnung (JVV)
+
+§ 136.18 Das Recht auf privilegierte Kontakte und Besuche ohne
 Überwachung gemäss § 121 steht nur zu:
 a. der zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter,
 b. der Vormundin oder dem Vormund,
-c. der Beiständin oder dem Beistand gemäss Art. 398 ZGB5,
+c. der Beiständin oder dem Beistand gemäss Art. 398 ZGB7,
 d. der durch einen wirksam gewordenen Vorsorgeauftrag beauftragten Person,
 e. schweizerischen Amtspersonen,
 f. konsularischen Vertretungen.
 
-5. Teil: Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft13
+5. Teil: Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft16
 Anwendbare
 Bestimmungen
 
-§ 137.13 Die Durchführung der Vorbereitungs-, Ausschaffungs- und
+§ 137.16 Die Durchführung der Vorbereitungs-, Ausschaffungs- und
 Durchsetzungshaft erfolgt nach den Bestimmungen des 3. Teils, Abschnitte 1 und 3, soweit nachfolgend nicht abweichende Regelungen
 getroffen werden.
 
 Aufnahme und
 Entlassung
 
-§ 138.13 Die Aufnahme in die Vollzugseinrichtung und die Entlassung erfolgen auf schriftliche Anordnung der gemäss dem AuG4 und
+§ 138.16 Die Aufnahme in die Vollzugseinrichtung und die Entlassung erfolgen auf schriftliche Anordnung der gemäss dem AuG5 und
 den kantonalen Vorschriften dafür zuständigen Stelle.
+
+Trennung von
+anderen
+Haftarten
+
+§ 139.22 Die Durchführung erfolgt getrennt von der Untersuchungs-, Sicherheits- und Auslieferungshaft und dem Vollzug von Freiheitsstrafen oder Massnahmen. Vorbehalten bleibt Art. 81 Abs. 2 Satz 2
+AuG5.
+
+Unterbringung
+
+§ 140. 1 Den inhaftierten Personen wird nach Möglichkeit eine
+Einzelzelle zugewiesen. Vorbehalten bleibt die gemeinsame Unterbringung von Säuglingen und Kleinkindern mit ihren Müttern oder
+Vätern und von Familienangehörigen gleichen Geschlechts.
+2 Frauen und Männer werden getrennt untergebracht. Die Hausordnung regelt, in welchem Umfang weibliche und männliche Angehörige der gleichen Familie die Freizeit gemeinsam verbringen dürfen.
+
+Gemeinschaftsund Einzelhaft
+
+§ 141. 1 Die inhaftierten Personen arbeiten gemeinsam und können auch die Freizeit im Rahmen der Hausordnung gemeinsam verbringen, sobald die für die Zuteilung zu einer Gruppe erforderlichen
+Abklärungen vorgenommen sind und dort Platz zur Verfügung steht.
+Sie halten sich gemeinsam im Freien auf.
 
 36
 
@@ -1624,18 +1628,6 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-§ 139. Die Durchführung erfolgt getrennt von der Untersuchungs-, Trennung von
-Sicherheits- und Auslieferungshaft und dem Vollzug von Freiheitsstra- anderen
-Haftarten
-fen oder Massnahmen.
-§ 140. 1 Den inhaftierten Personen wird nach Möglichkeit eine Unterbringung
-Einzelzelle zugewiesen. Vorbehalten bleibt die gemeinsame Unterbringung von Säuglingen und Kleinkindern mit ihren Müttern oder
-Vätern und von Familienangehörigen gleichen Geschlechts.
-2 Frauen und Männer werden getrennt untergebracht. Die Hausordnung regelt, in welchem Umfang weibliche und männliche Angehörige der gleichen Familie die Freizeit gemeinsam verbringen dürfen.
-§ 141. 1 Die inhaftierten Personen arbeiten gemeinsam und kön- Gemeinschaftsnen auch die Freizeit im Rahmen der Hausordnung gemeinsam ver- und Einzelhaft
-bringen, sobald die für die Zuteilung zu einer Gruppe erforderlichen
-Abklärungen vorgenommen sind und dort Platz zur Verfügung steht.
-Sie halten sich gemeinsam im Freien auf.
 2 Sie können einzeln untergebracht werden, wenn sie andere Inhaftierte gefährden oder den Gemeinschaftsbetrieb erheblich stören.
 3 Inhaftierte Personen, die nicht in Gemeinschaft arbeiten oder in
 einer Gruppe untergebracht sind, dürfen an Werktagen täglich drei
@@ -1643,6 +1635,7 @@ Stunden mit anderen Inhaftierten ausserhalb ihrer Zelle zubringen.
 Erfolgt der Aufenthalt im Freien oder die körperliche Betätigung in
 Gruppen, so wird diese Zeit angerechnet.
 4 Die Hausordnung regelt, in welchem Umfang bestimmte Gruppen inhaftierter Personen ihr Essen selbst zubereiten dürfen.
+
 § 142. 1 Den inhaftierten Personen wird die Möglichkeit gegeben, Arbeitsangebot
 entschädigte Arbeit zu leisten, soweit das Arbeitsangebot dies erlaubt. und
 Die Bemessung des Arbeitsentgelts erfolgt wie bei Untersuchungs- Arbeitspflicht
@@ -1656,30 +1649,25 @@ nicht zur Arbeit verpflichtet.
 ein Konto, dem die bei Eintritt vorhandene Barschaft, das Arbeitsent- und
 gelt und die während der Haft eingehenden Beträge gutgeschrieben Verwendung
 werden.
-
-1. 4. 14 - 84
+2 Vom Guthaben wird ein Mindestbetrag bis zum Austritt für die
+Deckung von Schäden zurückbehalten. Im Übrigen können die inhaftierten Personen frei über ihre Konten verfügen. Mit ihrem Einverständnis oder auf Anordnung des zuständigen Betreibungsamts oder
+Richters können auch Zahlungen an Dritte erfolgen.
+3 Das Guthaben wird den inhaftierten Personen bei der Entlassung
+ausbezahlt.
+§ 145. 1 Die einweisende Behörde ist dafür verantwortlich, dass Kosten der
+vor der Einweisung in ein Spital oder eine Klinik und in dringenden KlinikSpitalFällen spätestens innert 30 Tagen eine Kostengutsprache der fürsorge- oder
+einweisung
+rechtlich zuständigen Behörde eingeholt wird. Durch diese nicht übernommene Kosten werden der einweisenden Behörde in Rechnung
+gestellt.
+2 Müssen inhaftierte Personen mit Wohnsitz im Kanton in einer
+ausserkantonalen Klinik untergebracht werden, trägt die Gesundheitsdirektion die deswegen anfallenden Mehrkosten.
+1. 1. 18 - 99
 
 37
 
 331.1
 
 Justizvollzugsverordnung (JVV)
-
-2 Vom Guthaben wird ein Mindestbetrag bis zum Austritt für die
-Deckung von Schäden zurückbehalten. Im Übrigen können die inhaftierten Personen frei über ihre Konten verfügen. Mit ihrem Einverständnis oder auf Anordnung des zuständigen Betreibungsamts oder
-Richters können auch Zahlungen an Dritte erfolgen.
-3 Das Guthaben wird den inhaftierten Personen bei der Entlassung
-ausbezahlt.
-
-Kosten der
-Klinikoder Spitaleinweisung
-
-§ 145. 1 Die einweisende Behörde ist dafür verantwortlich, dass
-vor der Einweisung in ein Spital oder eine Klinik und in dringenden
-Fällen spätestens innert 30 Tagen eine Kostengutsprache der fürsorgerechtlich zuständigen Behörde eingeholt wird. Durch diese nicht übernommene Kosten werden der einweisenden Behörde in Rechnung
-gestellt.
-2 Müssen inhaftierte Personen mit Wohnsitz im Kanton in einer
-ausserkantonalen Klinik untergebracht werden, trägt die Gesundheitsdirektion die deswegen anfallenden Mehrkosten.
 
 Ärztliche
 Betreuung
@@ -1715,6 +1703,17 @@ b. Telefon
 
 § 149. 1 Die inhaftierten Personen haben die Möglichkeit, auf
 eigene Kosten Telefongespräche zu führen.
+2 Bestehen konkrete Hinweise, dass Telefongespräche die Sicherheit oder den Haftzweck gefährden oder zur Fluchthilfe missbraucht
+werden, kann vorübergehend der Telefonverkehr mit bestimmten
+Personen ausgeschlossen oder auf bestimmte Personen beschränkt
+werden.
+
+c. Besuche
+
+§ 150. 1 Die inhaftierten Personen können entsprechend der Verfügbarkeit der Besuchsräumlichkeiten besucht werden. Die Besuchszeit beträgt mindestens eine Stunde pro Woche.
+2 Besucherinnen und Besucher haben bei der Gefängnisleitung
+eine Besuchsbewilligung einzuholen. Diese kann allgemein erteilt werden.
+3 Besuche werden nicht überwacht. Die Identität der Besucherinnen und Besucher wird festgehalten.
 
 38
 
@@ -1722,16 +1721,6 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-2 Bestehen konkrete Hinweise, dass Telefongespräche die Sicherheit oder den Haftzweck gefährden oder zur Fluchthilfe missbraucht
-werden, kann vorübergehend der Telefonverkehr mit bestimmten
-Personen ausgeschlossen oder auf bestimmte Personen beschränkt
-werden.
-
-§ 150. 1 Die inhaftierten Personen können entsprechend der Ver- c. Besuche
-fügbarkeit der Besuchsräumlichkeiten besucht werden. Die Besuchszeit beträgt mindestens eine Stunde pro Woche.
-2 Besucherinnen und Besucher haben bei der Gefängnisleitung
-eine Besuchsbewilligung einzuholen. Diese kann allgemein erteilt werden.
-3 Besuche werden nicht überwacht. Die Identität der Besucherinnen und Besucher wird festgehalten.
 § 151. 1 Die einweisende Stelle kann das Verlassen der Vollzugs- d. Vorführung
 einrichtung bewilligen für:
 a. den Kontakt mit schwer kranken Angehörigen,
@@ -1742,7 +1731,7 @@ c. nur persönlich zu erledigende Angelegenheiten.
 6. Teil: Disziplinarwesen
 § 152. Das Disziplinarwesen dient zur Aufrechterhaltung der Zweck
 Ordnung und Sicherheit in den Vollzugseinrichtungen.
-§§ 153–155.14
+§§ 153–155.17
 § 156. 1 Gegenstände, die bei der Begehung von Disziplinar- Sicherstellung
 verstössen verwendet wurden, werden sichergestellt. Sie werden zu und Beschlagnahmung
 den Effekten gelegt, wenn das Eigentum festgestellt werden kann.
@@ -1750,9 +1739,21 @@ den Effekten gelegt, wenn das Eigentum festgestellt werden kann.
 Gegenstände zugunsten eines Fonds zur Unterstützung von Gefangenen oder Entlassenen verwertet. Ist eine Verwertung nicht möglich oder
 eignen sich die Gegenstände nur zu einem rechtswidrigen Gebrauch,
 werden sie vernichtet.
-§§ 157 und 158.14
+§§ 157 und 158.17
+§ 159. Bei Disziplinarvergehen, die den sicheren oder ordnungs- Vorsorgliche
+gemässen Betrieb der Vollzugseinrichtung erheblich oder wiederholt Versetzung
+stören, kann in dringenden Fällen mit dem Disziplinarentscheid eine
+vorsorgliche Versetzung bis zum Entscheid der einweisenden Behörde
+im Sinne der §§ 54, 57, 59 oder 65 angeordnet werden, und zwar16
+a. vom offenen Vollzug in den geschlossenen Vollzug,
+b. von der Halbgefangenschaft oder dem Arbeitsexternat in den offenen oder geschlossenen Vollzug.
+§ 160. 1 Die Busse wird bei inhaftierten Personen im offenen oder Vollzug der
+geschlossenen Vollzug von dem für die Barauszahlung oder den Ein- Disziplinarkauf vorgesehenen Teil des Arbeitsentgelts bezogen. Bis zu ihrer voll- massnahmen
+ständigen Bezahlung wird der verurteilten Person kein Bargeldbetrag a. Busse
+ausbezahlt, unter Vorbehalt des notwendigen Mindestbetrags für die
+Deckung unumgänglicher Auslagen und den Einkauf dringend erforderlicher Artikel.
 
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 39
 
@@ -1760,24 +1761,6 @@ werden sie vernichtet.
 
 Justizvollzugsverordnung (JVV)
 
-Vorsorgliche
-Versetzung
-
-§ 159. Bei Disziplinarvergehen, die den sicheren oder ordnungsgemässen Betrieb der Vollzugseinrichtung erheblich oder wiederholt
-stören, kann in dringenden Fällen mit dem Disziplinarentscheid eine
-vorsorgliche Versetzung bis zum Entscheid der einweisenden Behörde
-im Sinne der §§ 54, 57, 59 oder 65 angeordnet werden, und zwar13
-a. vom offenen Vollzug in den geschlossenen Vollzug,
-b. von der Halbgefangenschaft oder dem Arbeitsexternat in den offenen oder geschlossenen Vollzug.
-
-Vollzug der
-Disziplinarmassnahmen
-a. Busse
-
-§ 160. 1 Die Busse wird bei inhaftierten Personen im offenen oder
-geschlossenen Vollzug von dem für die Barauszahlung oder den Einkauf vorgesehenen Teil des Arbeitsentgelts bezogen. Bis zu ihrer vollständigen Bezahlung wird der verurteilten Person kein Bargeldbetrag
-ausbezahlt, unter Vorbehalt des notwendigen Mindestbetrags für die
-Deckung unumgänglicher Auslagen und den Einkauf dringend erforderlicher Artikel.
 2 Die Disziplinarbussen fallen einem Fonds zur Unterstützung von
 Gefangenen oder Entlassenen zu.
 
@@ -1789,7 +1772,7 @@ die für die Hygiene unumgänglichen Einrichtungsgegenstände befinden. Die Zell
 Freizeitbeschäftigung, Veranstaltungen und Einkauf ausgeschlossen.
 Sie darf in der Zelle nicht rauchen und erhält weder Besuch noch
 Urlaub. Sie erhält eine beschränkte Auswahl von Lesestoff und darf
-weder Briefe schreiben noch empfangen. Vorbehalten bleibt der Verkehr mit Behörden und der Rechtsvertreterin oder dem Rechtsvertreter.13
+weder Briefe schreiben noch empfangen. Vorbehalten bleibt der Verkehr mit Behörden und der Rechtsvertreterin oder dem Rechtsvertreter.16
 3 Die Leitung der Vollzugseinrichtung kann Erleichterungen beim
 Vollzug des Arrests vorsehen. Wenn besondere Gründe, insbesondere
 gesundheitlicher Natur, dies erfordern, kann der Arrest in einer Normalzelle mit reduzierter Ausrüstung vollzogen werden.
@@ -1806,6 +1789,19 @@ für Disziplinarentscheide
 
 § 163. 1 Für die Anordnung von Disziplinarmassnahmen sind die
 Leitungen der Vollzugseinrichtungen zuständig.
+2 Arrest von mehr als fünf Tagen und die vorsorgliche Versetzung
+gemäss § 159 werden von der für die Vollzugseinrichtung zuständigen
+Hauptabteilungsleitung angeordnet.
+3 Liegt Gefahr im Verzug, kann die Leitung der Vollzugseinrichtung die vorsorgliche Versetzung gemäss § 159 anordnen. Sie holt umgehend die Zustimmung der zuständigen Hauptabteilungsleitung ein.
+
+Disziplinarverfahren
+
+§ 164. 1 Nach Abklärung des Sachverhalts wird der inhaftierten
+Person Gelegenheit zur Stellungnahme gegeben. Sachverhalt und Stellungnahme sind schriftlich festzuhalten.
+2 Der Disziplinarentscheid erfolgt aufgrund einer umfassenden
+Würdigung, insbesondere der objektiven Schwere des Disziplinarvergehens, des bisherigen Verhaltens im Vollzug und der Beweggründe.
+Die Massnahme soll zum begangenen Disziplinarvergehen in Beziehung
+stehen und geeignet sein, künftige Verstösse gegen die Anstaltsdisziplin zu verhindern.
 
 40
 
@@ -1813,27 +1809,17 @@ Justizvollzugsverordnung (JVV)
 
 331.1
 
-2 Arrest von mehr als fünf Tagen und die vorsorgliche Versetzung
-gemäss § 159 werden von der für die Vollzugseinrichtung zuständigen
-Hauptabteilungsleitung angeordnet.
-3 Liegt Gefahr im Verzug, kann die Leitung der Vollzugseinrichtung die vorsorgliche Versetzung gemäss § 159 anordnen. Sie holt umgehend die Zustimmung der zuständigen Hauptabteilungsleitung ein.
-
-§ 164. 1 Nach Abklärung des Sachverhalts wird der inhaftierten DisziplinarPerson Gelegenheit zur Stellungnahme gegeben. Sachverhalt und Stel- verfahren
-lungnahme sind schriftlich festzuhalten.
-2 Der Disziplinarentscheid erfolgt aufgrund einer umfassenden
-Würdigung, insbesondere der objektiven Schwere des Disziplinarvergehens, des bisherigen Verhaltens im Vollzug und der Beweggründe.
-Die Massnahme soll zum begangenen Disziplinarvergehen in Beziehung
-stehen und geeignet sein, künftige Verstösse gegen die Anstaltsdisziplin zu verhindern.
 3 Der Disziplinarentscheid wird mit kurzer Begründung und Rechtsmittelbelehrung schriftlich mitgeteilt und der inhaftierten Person in einer
 verständlichen Sprache erläutert. Bei zeitlicher Dringlichkeit wird der
 Entscheid mündlich eröffnet und sobald als möglich schriftlich bestätigt.
 4 Mit Ausnahme von leichten Fällen im Sinne von § 23 b Abs. 4
-StJVG3 wird die einweisende Behörde über Disziplinarvergehen benachrichtigt.13
+StJVG3 wird die einweisende Behörde über Disziplinarvergehen benachrichtigt.16
+
 § 165. 1 Bei der Beurteilung von Disziplinarvergehen werden die Anwendbares
 Bestimmungen des Allgemeinen Teils des Strafgesetzbuches sinn- Recht
 gemäss angewendet.
 2 Soweit in den Bestimmungen dieses Abschnitts keine abweichenden Regelungen getroffen werden, werden die Richtlinien der Ostschweizerischen Strafvollzugskommission für das Disziplinarrecht in
-den Konkordatsanstalten angewendet.
+den Konkordatsanstalten13 angewendet.
 § 166. 1 Die Verfolgung eines Disziplinarvergehens verjährt sechs Verjährung
 Monate nach seiner Begehung. Die Verjährung ruht während einer
 Entweichung.
@@ -1842,92 +1828,63 @@ seit seiner Begehung ein Jahr verstrichen ist.
 3 Der Vollzug einer Disziplinarmassnahme verjährt nach sechs
 Monaten.
 
-1. 4. 14 - 84
+7. Teil: Rechtsmittel und Schlussbestimmungen
+§ 167.14 Die Anordnungen des Amtes für Justizvollzug und seiner Rekurs
+Hauptabteilungen können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 19592 angefochten werden.
+§ 168. Für die Erprobung neuer Vollzugsformen und für Ver- Abweichungen
+suche zur Weiterentwicklung des Justizvollzugs kann die Direktion der für VollzugsJustiz und des Innern zeitlich beschränkte Abweichungen von dieser versuche
+Verordnung bewilligen. Die Rechte der verurteilten oder inhaftierten
+Personen dürfen dabei nicht über die in dieser Verordnung bereits
+formulierten Beschränkungen hinaus beschnitten werden.
+§ 169.23
+
+1. 1. 18 - 99
 
 41
 
 331.1
-
-Justizvollzugsverordnung (JVV)
-
-7. Teil: Rechtsmittel und Schlussbestimmungen
-Rekurs
-
-§ 167.11 Die Anordnungen des Amtes für Justizvollzug und seiner
-Hauptabteilungen können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 19592 angefochten werden.
-
-Abweichungen
-für Vollzugsversuche
-
-§ 168. Für die Erprobung neuer Vollzugsformen und für Versuche zur Weiterentwicklung des Justizvollzugs kann die Direktion der
-Justiz und des Innern zeitlich beschränkte Abweichungen von dieser
-Verordnung bewilligen. Die Rechte der verurteilten oder inhaftierten
-Personen dürfen dabei nicht über die in dieser Verordnung bereits
-formulierten Beschränkungen hinaus beschnitten werden.
-
-Übergangsbestimmungen
-
-§ 169. 1 Eine nach altem Recht bewilligte gemeinnützige Arbeit
-kann gemäss den altrechtlichen Bestimmungen weitergeführt und
-abgeschlossen oder abgebrochen werden. Im Falle eines Abbruches
-wird die Reststrafe nach neuem Recht in der Form der Halbgefangenschaft oder im Vollzug gemäss §§ 43 oder 44 vollzogen.
-2 Nach altem Recht ausgesprochene Urteile, die auf eine unbedingte Freiheitsstrafe bis zu drei Monaten lauten, können gemäss den
-altrechtlichen Bestimmungen in der Form von gemeinnütziger Arbeit
-vollzogen und abgeschlossen oder abgebrochen werden. Im Falle eines
-Abbruches wird die Reststrafe nach neuem Recht in der Form der
-Halbgefangenschaft oder gemäss §§ 43 oder 44 vollzogen.
-3 Die Durchführung von Freiheitsentzügen gemäss Art. 25 JStG8
-und Schutzmassnahmen gemäss Art. 15 Abs. 2 JStG8 ist frühestens ab
-Inbetriebnahme der erforderlichen Infrastruktur im Massnahmenzentrum Uitikon möglich. Für die Durchführung von Schutzmassnahmen
-gemäss Art. 15 Abs. 2 JStG8 gilt bis dahin die bisherige Altersgrenze
-des erreichten 17. Altersjahrs (Vorbehalt zu § 5 lit. c, § 12 Abs. 1 lit. c).
-4 Die Durchführung von stationären Massnahmen gemäss Art. 59
-Abs. 3 StGB6 in der Strafanstalt Pöschwies ist frühestens ab Inbetriebnahme der erforderlichen Infrastruktur möglich (Vorbehalt zu § 10
-Abs. 1 in Verbindung mit Abs. 2 lit. c).
 § 170.
 
 Inkrafttreten
 
 1
 
+Justizvollzugsverordnung (JVV)
+
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 OS 61, 546; Begründung siehe ABl 2006, 1771.
 LS 175.2.
 3 LS 331.
-4 SR 142.20.
-5 SR 210.
+4 LS 334.
+5 SR 142.20.
+6 SR 150.2.
+7 SR 210.
+8 SR 311.0.
+9 SR 311.01.
+10 SR 311.1.
+11 SR 312.0.
+12 SR 351.1.
+13 Einsichtnahme in die Richtlinien unter www. justizvollzug.zh.ch.
+14 Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 342; ABl 2010, 1187). In Kraft
+seit 1. Juli 2010.
+15 Eingefügt durch RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429).
+In Kraft seit 1. Januar 2011.
+16 Fassung gemäss RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
+17 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429).
+In Kraft seit 1. Januar 2011.
+18 Fassung gemäss RRB vom 7. November 2012 (OS 67, 603; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+19 Eingefügt durch RRB vom 19. März 2014 (OS 69, 123; ABl 2014-03-28). In
+Kraft seit 1. April 2014.
+20 Fassung gemäss RRB vom 19. März 2014 (OS 69, 123; ABl 2014-03-28). In
+Kraft seit 1. April 2014.
+21 Eingefügt durch RRB vom 6. Dezember 2017 (OS 72, 682; ABl 2017-12-15).
+In Kraft seit 1. Januar 2018.
+22 Fassung gemäss RRB vom 6. Dezember 2017 (OS 72, 682; ABl 2017-12-15).
+In Kraft seit 1. Januar 2018.
+23 Aufgehoben durch RRB vom 6. Dezember 2017 (OS 72, 682; ABl 2017-1215). In Kraft seit 1. Januar 2018.
 2
 
 42
-
-Justizvollzugsverordnung (JVV)
-
-331.1
-
-6
-
-SR 311.0.
-SR 311.01.
-8 SR 311.1.
-9 SR 312.0.
-10 SR 351.1.
-11 Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 342; ABl 2010, 1187). In Kraft
-seit 1. Juli 2010.
-12 Eingefügt durch RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429).
-In Kraft seit 1. Januar 2011.
-13 Fassung gemäss RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429). In
-Kraft seit 1. Januar 2011.
-14 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 789; ABl 2010, 2429).
-In Kraft seit 1. Januar 2011.
-15 Fassung gemäss RRB vom 7. November 2012 (OS 67, 603; ABl 2012-11-16).
-In Kraft seit 1. Januar 2013.
-16 Eingefügt durch RRB vom 19. März 2014 (OS 69, 123; ABl 2014-03-28). In
-Kraft seit 1. April 2014.
-17 Fassung gemäss RRB vom 19. März 2014 (OS 69, 123; ABl 2014-03-28). In
-Kraft seit 1. April 2014.
-7
-
-1. 4. 14 - 84
-
-43
