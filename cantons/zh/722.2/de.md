@@ -3,242 +3,167 @@ jurisdiction: "ZH"
 number: "722.2"
 title: "Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128092/de"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/722.2-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22845"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
+Einführungsgesetz zum Nationalstrassengesetz (EG NSG)[^1]
 
-722.2
+(vom 24. März 1963)[^2]
 
-Einführungsgesetz
-zum Nationalstrassengesetz (EG NSG)16
-(vom 24. März 1963)1
-I. Allgemeine Bestimmungen
-§ 1. Nationalstrassen im Sinne der nachfolgenden Bestimmungen Nationalsind die Strassenverbindungen im Gebiete des Kantons Zürich, die strassen;
-Begriff
-von der Bundesversammlung zu Nationalstrassen erklärt werden.
-§ 2. 1 Die Nationalstrassen stehen unter Vorbehalt der Befugnisse Hoheit und
-Eigentum
-des Bundes unter der Hoheit des Staates.
-2 Die Nationalstrassen und alle Anlagen, die zu ihrer technisch richtigen Ausgestaltung erforderlich sind, stehen im Eigentum des Staates.
+# I. Allgemeine Bestimmungen
 
-II. Bau der Nationalstrassen
-§ 3. 1 Dem Regierungsrat obliegt die Wahrung der Interessen des Planung und
-Kantons vor den Behörden des Bundes bei der Planung und Projektie- Projektierung
-rung, insbesondere die Stellungnahme zur allgemeinen Linienführung
-und Klassierung der Nationalstrassen, zum Bauprogramm sowie zu den
-generellen Projekten und den Ausführungsprojekten.
-2 Die technische Zusammenarbeit mit dem Bundesamt für Strassenbau bei der Planung und der generellen Projektierung der Nationalstrassen sowie die Ausarbeitung der Ausführungsprojekte sind Sache
-der Direktion der öffentlichen Bauten. Der Regierungsrat kann die
-Ausarbeitung der Projekte für die Teilstrecken im Gebiete der Städte
-Zürich und Winterthur diesen Städten übertragen.
-3 Die Wahrung von Gemeindeinteressen obliegt dem Gemeinderat.
-§ 4. 1 Über die Zulässigkeit baulicher Massnahmen innerhalb der Bauliche
-Projektierungszonen und der Baulinien für Nationalstrassen entschei- Massnahmen
-det nach Anhörung des Bundesamtes die zuständige Direktion.18
-2 Die polizeiliche Prüfung der Projekte aufgrund des eidgenössischen, kantonalen und des Gemeinderechtes durch die zuständigen
-Behörden bleibt vorbehalten.
-§ 5.18 Der Regierungsrat entscheidet, ob das für den Bau der Natio- Landerwerb
-nalstrassen erforderliche Land durch ein Landumlegungsverfahren zu
-beschaffen ist.
-1. 1. 12 - 75
+###### § 1 Nationalstrassen; Begriff
 
-1
+Nationalstrassen im Sinne der nachfolgenden Bestimmungen sind die Strassenverbindungen im Gebiete des Kantons Zürich, die von der Bundesversammlung zu Nationalstrassen erklärt werden.
 
-722.2
+###### § 2 Hoheit und Eigentum
 
-Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
+<sup>1</sup> Die Nationalstrassen stehen unter Vorbehalt der Befugnisse des Bundes unter der Hoheit des Staates.
 
-Umlegungen
-von Kulturland
-und Wald
+<sup>2</sup> Die Nationalstrassen und alle Anlagen, die zu ihrer technisch richtigen Ausgestaltung erforderlich sind, stehen im Eigentum des Staates.
 
-§ 6. Für Landumlegungen in landwirtschaftlichem Gebiet und im
-Waldgebiet finden die Vorschriften über die Güterzusammenlegung
-des Gesetzes betreffend die Förderung der Landwirtschaft7 Anwendung
-mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Zusammenlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung8
-festgelegt.
+# II. Bau der Nationalstrassen
 
-Baulandumlegungen
+###### § 3 Planung und Projektierung
 
-§ 7. 1 Umlegungen von Bauland können sich auf das Gebiet beidseits der Nationalstrassen erstrecken. Sie können alle Massnahmen
-umfassen, die im Interesse des Strassenbaues liegen und der bestimmungsgemässen Verwendung und Bewirtschaftung des Bodens dienen,
-wie Grenzveränderungen, Abtausch von Parzellen, Festlegung von
-Erschliessungsstrassen und nötigenfalls Zusammenlegung und Neueinteilung sämtlicher Grundstücke. Der Staat ist befugt, Restparzellen
-in die Umlegung einzuwerfen.
-2 Für das Verfahren finden sinngemäss die Bestimmungen des Planungs- und Baugesetzes2 und der Quartierplanverordnung3 über die
-Aufstellung amtlicher Quartierpläne Anwendung mit Ausnahme der
-Bestimmungen, die der besondern Zweckbestimmung der Umlegung
-beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden
-Vorschriften werden durch Verordnung festgelegt.
+<sup>1</sup> Dem Regierungsrat obliegt die Wahrung der Interessen des Kantons vor den Behörden des Bundes bei der Planung und Projektierung, insbesondere die Stellungnahme zur allgemeinen Linienführung und Klassierung der Nationalstrassen, zum Bauprogramm sowie zu den generellen Projekten und den Ausführungsprojekten.
 
-Vorzeitige
-Inbesitznahme
+<sup>2</sup> Die technische Zusammenarbeit mit dem Bundesamt für Strassenbau bei der Planung und der generellen Projektierung der Nationalstrassen sowie die Ausarbeitung der Ausführungsprojekte sind Sache der Direktion der öffentlichen Bauten. Der Regierungsrat kann die Ausarbeitung der Projekte für die Teilstrecken im Gebiete der Städte Zürich und Winterthur diesen Städten übertragen.
 
-§ 8.18 Wird das für den Strassenbau erforderliche Land in einem
-Landumlegungsverfahren im Sinne von § 6 oder § 7 ausgeschieden,
-beschliesst der Regierungsrat über die vorzeitige Inbesitznahme. Ist
-die Entschädigung für die vorzeitige Inbesitznahme streitig, so hat der
-Staat das Schätzungsverfahren gemäss dem Gesetz betreffend die
-Abtretung von Privatrechten6 einzuleiten.
-§ 9.19
+<sup>3</sup> Die Wahrung von Gemeindeinteressen obliegt dem Gemeindevorstand[^3].
 
-Stellung
-des Staates
-in Umlegungsverfahren
+###### § 4 Bauliche Massnahmen
 
-§ 10. Der Staat hat in Landumlegungsverfahren gemäss den §§ 6,
-7 und 9 die Stellung eines Beteiligten, auch wenn er nur Land anzutreten hat.
+<sup>1</sup> Über die Zulässigkeit baulicher Massnahmen innerhalb der Projektierungszonen und der Baulinien für Nationalstrassen entscheidet nach Anhörung des Bundesamtes die zuständige Direktion.[^4]
 
-Vorsorglicher
-Landerwerb
+<sup>2</sup> Die polizeiliche Prüfung der Projekte aufgrund des eidgenössischen, kantonalen und des Gemeinderechtes durch die zuständigen Behörden bleibt vorbehalten.
 
-§ 11. Der Regierungsrat ist befugt, im Bereiche der künftigen
-Nationalstrassen vorsorglich Grundstücke für den Strassenbau oder
-zum Zwecke des Abtausches freihändig zu erwerben.
-§ 12.
+###### § 5[^4] Landerwerb
 
-Baupflicht und
-Bauausführung
+Der Regierungsrat entscheidet, ob das für den Bau der Nationalstrassen erforderliche Land durch ein Landumlegungsverfahren zu beschaffen ist.
 
-2
+###### § 6 Umlegungen von Kulturland und Wald
 
-1
+Für Landumlegungen in landwirtschaftlichem Gebiet und im Waldgebiet finden die Vorschriften über die Güterzusammenlegung des Gesetzes betreffend die Förderung der Landwirtschaft[^5]
 
-Der Bau der Nationalstrassen ist Sache des Staates.
+Anwendung mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Zusammenlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung[^6] festgelegt.
 
-Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
+###### § 7 Baulandumlegungen
 
-722.2
+<sup>1</sup> Umlegungen von Bauland können sich auf das Gebiet beidseits der Nationalstrassen erstrecken. Sie können alle Massnahmen umfassen, die im Interesse des Strassenbaues liegen und der bestimmungsgemässen Verwendung und Bewirtschaftung des Bodens dienen, wie Grenzveränderungen, Abtausch von Parzellen, Festlegung von Erschliessungsstrassen und nötigenfalls Zusammenlegung und Neueinteilung sämtlicher Grundstücke. Der Staat ist befugt, Restparzellen in die Umlegung einzuwerfen.
 
-2 Der Regierungsrat kann den Bau der im Gebiete der Städte
-Zürich und Winterthur liegenden Teilstrecken diesen Städten übertragen; er trifft die erforderlichen Anordnungen zur Wahrung der Interessen des Gesamtwerkes.
+<sup>2</sup> Für das Verfahren finden sinngemäss die Bestimmungen des Planungs- und Baugesetzes[^7] und der Quartierplanverordnung[^8] über die Aufstellung amtlicher Quartierpläne Anwendung mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Umlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung festgelegt.
 
-§ 13. Zur Erteilung der Rechte für den Bau, die Erweiterung und Nebenanlagen
-den Betrieb der Nebenanlagen ist der Regierungsrat unter Vorbehalt
-der bundesrechtlichen Vorschriften10 zuständig.
+###### § 8[^4] Vorzeitige Inbesitznahme
 
-III. Übrige Aufgaben16
-§ 14.16 1 Der Kanton kann sich dem Bund gegenüber verpflich- Übernahme
-ten, für das Kantonsgebiet und im kantonsnahen Gebiet Aufgaben im von Bundesaufweitere
-Nationalstrassenbereich zu übernehmen, sofern die Erfüllung der Auf- gaben;
-Leistungen
-gabe im kantonalen Interesse liegt und der Bund die Kosten trägt.
-2 Unter dem Vorbehalt der Einwilligung des Bundes kann der Kanton unter Kostenbeteiligung weitere oder weiter gehende Leistungen
-beim Unterhalt, bei der baulichen Ausrüstung und beim Verkehrsmanagement von Nationalstrassen erbringen, wenn diese von überwiegendem kantonalem Interesse sind.
-3 Zur Sicherstellung der Finanzierung der Aufgaben gemäss Abs. 1
-können Fonds geführt werden. Aufgaben gemäss Abs. 2 werden aus
-dem Strassenfonds finanziert.
+Wird das für den Strassenbau erforderliche Land in einem Landumlegungsverfahren im Sinne von § 6 oder § 7 ausgeschieden, beschliesst der Regierungsrat über die vorzeitige Inbesitznahme. Ist die Entschädigung für die vorzeitige Inbesitznahme streitig, so hat der Staat das Schätzungsverfahren gemäss dem Gesetz betreffend die Abtretung von Privatrechten[^9] einzuleiten.
 
-IV. Finanzierung der Nationalstrassen
-§ 15. 1 Die Baukosten der Nationalstrassen sind, soweit sie nicht Baukosten,
-Gemeindevom Bund übernommen werden, vom Staate zu tragen.
-beitrag
-2 . . .15
-§ 16.17
+###### § 9[^10]
 
-V. Zufahrtsstrassen zu den Nationalstrassen
-§ 17. 1 Der Regierungsrat bezeichnet nach Anhören der interes- Bezeichnung;
-Rechtsstellung
-sierten Gemeinden die Zufahrtsstrassen zu den Nationalstrassen.
-2 . . .13
+###### § 10 Stellung des Staates in Umlegungsverfahren
 
-1. 1. 12 - 75
+Der Staat hat in Landumlegungsverfahren gemäss den §§ 6, 7 und 9 die Stellung eines Beteiligten, auch wenn er nur Land anzutreten hat.
 
-3
+###### § 11 Vorsorglicher Landerwerb
 
-722.2
-Bau und
-Verbesserung;
-Kostentragung
+Der Regierungsrat ist befugt, im Bereiche der künftigen Nationalstrassen vorsorglich Grundstücke für den Strassenbau oder zum Zwecke des Abtausches freihändig zu erwerben.
 
-Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
+###### § 12 Baupflicht und Bauausführung
 
-§ 18. 1 An die Kosten des Neu- oder Ausbaues der Zufahrtsstrassen zu den Nationalstrassen leisten die angeschlossenen Gemeinden
-nach Massgabe ihres Interesses einen Beitrag von höchstens 10% der
-gesamten Aufwendungen für die Strassenzüge. Der Regierungsrat setzt
-die Beiträge fest.20
-2 Für die Städte Zürich und Winterthur finden die Bestimmungen
-des Strassengesetzes4 über den Bau und den Unterhalt von Strassen
-mit überkommunaler Bedeutung Anwendung.14
+<sup>1</sup> Der Bau der Nationalstrassen ist Sache des Staates.
 
-VI. Strafbestimmungen
-Übertretungen
+<sup>2</sup> Der Regierungsrat kann den Bau der im Gebiete der Städte Zürich und Winterthur liegenden Teilstrecken diesen Städten übertragen; er trifft die erforderlichen Anordnungen zur Wahrung der Interessen des Gesamtwerkes.
 
-§ 19. Wer vorsätzlich ohne Bewilligung der zuständigen Behörde
-in einer Projektierungszone oder innerhalb der Baulinien bewilligungspflichtige bauliche Massnahmen trifft,
-wer vorsätzlich durch unrichtige Angaben, Verschweigen erheblicher Tatsachen oder Vorlegen falscher Pläne die Bewilligung zur Ausführung derartiger baulicher Massnahmen erschleicht,
-wird mit Busse bis zu 5000 Franken bestraft.
+###### § 13 Nebenanlagen
 
-Verantwortlichkeit für
-Geschäftsbetriebe
+Zur Erteilung der Rechte für den Bau, die Erweiterung und den Betrieb der Nebenanlagen ist der Regierungsrat unter Vorbehalt der bundesrechtlichen Vorschriften[^11] zuständig.
 
-§ 20. 1 Wird die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft oder einer
-Einzelfirma begangen, finden die Strafbestimmungen auf die Personen
-Anwendung, die für sie verantwortlich gehandelt haben.
-2 Die juristische Person, die Gesellschaft oder der Inhaber der Einzelfirma haften solidarisch mit dem Täter für Bussen und Kosten. Sie
-haben die gleichen Parteirechte wie der Angeschuldigte.
+# III. Übrige Aufgaben[^1]
 
-Verwaltungsmassnahmen
+###### § 14[^1] Übernahme von Bundesaufgaben; weitere Leistungen
 
-§ 21. Die Verpflichtung, vorschriftswidrig ausgeführte Bauten oder
-Bauteile zu beseitigen, die erforderlichen Änderungen vorzunehmen
-oder die zur Beseitigung von Übelständen nötigen Vorkehrungen zu
-treffen, wird durch die Bestrafung nicht aufgehoben.
+<sup>1</sup> Der Kanton kann sich dem Bund gegenüber verpflichten, für das Kantonsgebiet und im kantonsnahen Gebiet Aufgaben im Nationalstrassenbereich zu übernehmen, sofern die Erfüllung der Aufgabe im kantonalen Interesse liegt und der Bund die Kosten trägt.
 
-VII. Schlussbestimmungen
-Vollzug
+<sup>2</sup> Unter dem Vorbehalt der Einwilligung des Bundes kann der Kanton unter Kostenbeteiligung weitere oder weiter gehende Leistungen beim Unterhalt, bei der baulichen Ausrüstung und beim Verkehrsmanagement von Nationalstrassen erbringen, wenn diese von überwiegendem kantonalem Interesse sind.
 
-§ 22. 1 Der Regierungsrat erlässt auf dem Verordnungsweg die
-ergänzenden Vorschriften5 und trifft die Anordnungen für den Vollzug
-des Bundesgesetzes über die Nationalstrassen9 und des Einführungsgesetzes.
-2 Die Verordnung5 ist vom Kantonsrat zu genehmigen.
+<sup>3</sup> Zur Sicherstellung der Finanzierung der Aufgaben gemäss Abs. 1 können Fonds geführt werden. Aufgaben gemäss Abs. 2 werden aus dem Strassenfonds finanziert.
 
-4
+# IV. Finanzierung der Nationalstrassen
 
-Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
+###### § 15 Baukosten, Gemeindebeitrag
 
-722.2
+<sup>1</sup> Die Baukosten der Nationalstrassen sind, soweit sie nicht vom Bund übernommen werden, vom Staate zu tragen.
 
-§ 23. Das Gesetz tritt nach Annahme durch die Stimmberechtig- Inkrafttreten
-ten und nach der Genehmigung durch den Bundesrat12 auf den vom
-Regierungsrat zu bestimmenden Zeitpunkt in Kraft11.
+<sup>2</sup> ...[^12]
 
-1
+###### § 16[^13]
 
-OS 41, 523 und GS V, 443.
-LS 700.1.
-3 LS 701.13.
-4 LS 722.1.
-5 LS 722.21.
-6 LS 781.
-7 LS 910.1.
-8 LS 913.11.
-9 SR 725.11.
-10 SR 725.11 ff.
-11 In Kraft seit 1. Januar 1964 (OS 41, 635).
-12 Vom Bundesrat genehmigt am 27. September 1963.
-13 Aufgehoben durch das Strassengesetz vom 27. September 1981 (OS 48, 273).
-In Kraft seit 1. Januar 1983 (OS 48, 618).
-14 Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft
-seit 1. Januar 1983 (OS 48, 618).
-15 Aufgehoben durch RRB vom 10. März 1996. In Kraft seit 1. Januar 1997 (OS
-53, 414).
-16 Fassung gemäss G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft
-seit 1. Januar 2008.
-17 Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In
-Kraft seit 1. Januar 2008.
-18 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
-2010.
-19 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
-2010.
-20 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
-2009, 172). In Kraft seit 1. Januar 2012.
-2
+# V. Zufahrtsstrassen zu den Nationalstrassen
 
-1. 1. 12 - 75
+###### § 17 Bezeichnung; Rechtsstellung
 
-5
+<sup>1</sup> Der Regierungsrat bezeichnet nach Anhören der interessierten Gemeinden die Zufahrtsstrassen zu den Nationalstrassen.
+
+<sup>2</sup> ...[^14]
+
+###### § 18 Bau und Verbesserung; Kostentragung
+
+<sup>1</sup> An die Kosten des Neu- oder Ausbaues der Zufahrtsstrassen zu den Nationalstrassen leisten die angeschlossenen Gemeinden nach Massgabe ihres Interesses einen Beitrag von höchstens 10% der gesamten Aufwendungen für die Strassenzüge. Der Regierungsrat setzt die Beiträge fest.[^15]
+
+<sup>2</sup> Für die Städte Zürich und Winterthur finden die Bestimmungen des Strassengesetzes[^16] über den Bau und den Unterhalt von Strassen mit überkommunaler Bedeutung Anwendung.[^17]
+
+# VI. Strafbestimmungen
+
+###### § 19 Übertretungen
+
+Wer vorsätzlich ohne Bewilligung der zuständigen Behörde in einer Projektierungszone oder innerhalb der Baulinien bewilligungspflichtige bauliche Massnahmen trifft,
+
+wer vorsätzlich durch unrichtige Angaben, Verschweigen erheblicher Tatsachen oder Vorlegen falscher Pläne die Bewilligung zur Ausführung derartiger baulicher Massnahmen erschleicht, wird mit Busse bis zu 5000 Franken bestraft.
+
+###### § 20 Verantwortlichkeit für Geschäftsbetriebe
+
+<sup>1</sup> Wird die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft oder einer Einzelfirma begangen, finden die Strafbestimmungen auf die Personen Anwendung, die für sie verantwortlich gehandelt haben.
+
+<sup>2</sup> Die juristische Person, die Gesellschaft oder der Inhaber der Einzelfirma haften solidarisch mit dem Täter für Bussen und Kosten. Sie haben die gleichen Parteirechte wie der Angeschuldigte.
+
+###### § 21 Verwaltungsmassnahmen
+
+Die Verpflichtung, vorschriftswidrig ausgeführte Bauten oder Bauteile zu beseitigen, die erforderlichen Änderungen vorzunehmen oder die zur Beseitigung von Übelständen nötigen Vorkehrungen zu treffen, wird durch die Bestrafung nicht aufgehoben.
+
+# VII. Schlussbestimmungen
+
+###### § 22 Vollzug
+
+<sup>1</sup> Der Regierungsrat erlässt auf dem Verordnungsweg die ergänzenden Vorschriften[^18] und trifft die Anordnungen für den Vollzug des Bundesgesetzes über die Nationalstrassen[^19] und des Einführungsgesetzes.
+
+<sup>2</sup> Die Verordnung[^18] ist vom Kantonsrat zu genehmigen.
+
+###### § 23 Inkrafttreten
+
+Das Gesetz tritt nach Annahme durch die Stimmberechtigten und nach der Genehmigung durch den Bundesrat[^20] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^21].
+
+[^1]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft seit 1. Januar 2008.
+[^2]: OS 41, 523 und GS V, 443.
+[^3]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^5]: LS 910.1.
+[^6]: LS 913.11.
+[^7]: LS 700.1.
+[^8]: LS 701.13.
+[^9]: LS 781.
+[^10]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^11]: SR 725.11 ff.
+[^12]: Aufgehoben durch RRB vom 10. März 1996. In Kraft seit 1. Januar 1997 (OS 53, 414).
+[^13]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft seit 1. Januar 2008.
+[^14]: Aufgehoben durch das Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^15]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^16]: LS 722.1.
+[^17]: Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^18]: LS 722.21.
+[^19]: SR 725.11.
+[^20]: Vom Bundesrat genehmigt am 27. September 1963.
+[^21]: In Kraft seit 1. Januar 1964 (OS 41, 635).
