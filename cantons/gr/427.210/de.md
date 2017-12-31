@@ -3,17 +3,17 @@ jurisdiction: "GR"
 number: "427.210"
 title: "Verordnung über Hochschulen mit kantonaler Trägerschaft"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/52610/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9887"
 format: "pdf"
 ---
 
 427.210
 
-Verordnung über Hochschulen mit kantonaler Trägerschaft
-(VH)
-Vom 8. Juli 2014 (Stand 1. August 2014)
+Verordnung über Hochschulen mit kantonaler
+Trägerschaft (VH)
+Vom 8. Juli 2014 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 8. Juli 2014
@@ -50,10 +50,10 @@ BR 110.100
 1
 
 427.210
-e)
-
-die Umsetzung der Bestimmungen des Bundesgesetzes über das Urheberrecht
-und verwandte Schutzrechte.
+e) * die Umsetzung der Bestimmungen des Bundesgesetzes über das Urheberrecht
+und verwandte Schutzrechte;
+f) * das Eignungsverfahren für Studiengänge mit Zulassungsbeschränkung gemäss
+Anhang.
 3
 Der Hochschulrat lässt die zeichnungsberechtigten Personen ins Handelsregister
 eintragen, wobei für Ausgaben durchwegs Kollektivunterschriften vorzusehen sind.
@@ -112,7 +112,7 @@ Das Ausscheiden von Studierenden aus der Hochschule erfolgt durch Exmatrikulatio
 Art. 8
 Studienaufbau
 1
-Die Ausbildungen sind modular aufgebaut und richten sich nach den massgeben den Bestimmungen des Bundes sowie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren. Es sind Vollzeit- und Teilzeitstudien möglich.
+Die Ausbildungen sind modular aufgebaut und richten sich nach den massgebenden Bestimmungen des Bundes sowie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren. Es sind Vollzeit- und Teilzeitstudien möglich.
 2
 Der Hochschulrat genehmigt auf Antrag der Hochschulleitung die Lehrpläne und
 auf der Grundlage des European Credit Transfer Systems (ECTS) die Zuteilung der
@@ -163,7 +163,7 @@ Abschreibungen, Aktivierungen
 1
 Die Abschreibung der Sachanlagen richtet sich nach den Bestimmungen der kantonalen Finanzhaushaltsgesetzgebung betreffend die Abschreibung des Verwaltungsvermögens.
 2
-Aktivierungen sind nur für Investitionsausgaben und nur im Rahmen des bewillig ten Budgets zulässig. Investitionsausgaben für Sachanlagen unter 200 000 Franken
+Aktivierungen sind nur für Investitionsausgaben und nur im Rahmen des bewilligten Budgets zulässig. Investitionsausgaben für Sachanlagen unter 200 000 Franken
 pro Einheit müssen nicht aktiviert werden.
 Art. 16
 Rückstellungen
@@ -207,8 +207,7 @@ Das Umlaufvermögen wird nach kaufmännischen Grundsätzen bewertet. Die flüssi
 Nominalwert, die Wertschriften zum Kurswert am Bilanzstichtag, die Wertschriften
 ohne Kurswert zu den Anschaffungskosten bewertet.
 2
-Das Anlagevermögen ist höchstens zu seinem Beschaffungs- oder Herstellungswert
-unter Abzug der notwendigen Wertberichtigungen zu bilanzieren.
+Das Anlagevermögen ist höchstens zu seinem Beschaffungs- oder Herstellungswert unter Abzug der notwendigen Wertberichtigungen zu bilanzieren.
 3
 Das Fremdkapital wird zum Nominalwert bewertet.
 Art. 20
@@ -228,8 +227,8 @@ Das Budget ist nach den formellen und materiellen Vorgaben des Departements zu
 erstellen. Die Budgetunterlagen sind mit sämtlichen Leistungs- und Finanzdaten sowie Kennzahlen zu ergänzen, die den Anforderungen an das Beitragscontrolling im
 Sinne des Finanzhaushaltsgesetzes entsprechen.
 2
-In Bezug auf den Einsatz von Personal und Sachmitteln gelten die Vorgaben für die
-kantonale Verwaltung ausschliesslich sinngemäss.
+In Bezug auf den Einsatz von Personal und Sachmitteln gelten die Vorgaben für
+die kantonale Verwaltung ausschliesslich sinngemäss.
 Art. 22
 Globalbeitrag, Genehmigung Budget
 1
@@ -257,7 +256,7 @@ Gehaltsregelung
 Art. 25
 Jahresbericht und Jahresrechnung
 1
-Der Jahresbericht und die revidierte Jahresrechnung sind bis Mitte Mai des folgen den Jahres der Regierung zur Genehmigung zu unterbreiten. Im Jahresbericht sind
+Der Jahresbericht und die revidierte Jahresrechnung sind bis Mitte Mai des folgenden Jahres der Regierung zur Genehmigung zu unterbreiten. Im Jahresbericht sind
 die wichtigsten Leistungs- und Finanzdaten sowie Kennzahlen des Beitragscontrollings im Sinne des Finanzhaushaltsgesetzes aufzunehmen.
 2
 Sie werden dem Grossen Rat in der darauffolgenden Junisession zur Kenntnis gebracht.
@@ -297,7 +296,8 @@ e)
 f)
 
 Verordnung über Ausbildungen und Prüfungen an der Pädagogischen Hochschule vom 14. August 2007 (AusbildungsVO; BR 427.240);
-Verordnung über den Vorkurs für die Zulassung zum Studium an der Pädagogischen Hochschule vom 4. Juli 2006 (VorkursVO; BR 427.290);
+Verordnung über den Vorkurs für die Zulassung zum Studium an der
+Pädagogischen Hochschule vom 4. Juli 2006 (VorkursVO; BR 427.290);
 Verordnung zum Gesetz über die Hochschule für Technik und Wirtschaft vom
 20. Dezember 2005 (BR 427.510);
 Verordnung über Studium, Forschung und Dienstleistungen an der Hochschule für Technik und Wirtschaft vom 30. August 2011 (StudienVO HTW; BR
@@ -309,9 +309,8 @@ Art. 30
 Studierende, welche Ihre Ausbildung gestützt auf die bisherigen Rechtsgrundlagen
 begonnen haben, können auf Antrag an die Hochschulleitung ihre Ausbildung entsprechend diesen Bestimmungen abschliessen.
 2
-Die Pädagogische Hochschule Graubünden sowie die Hochschule für Technik und
-Wirtschaft schliessen das Rechnungsjahr 2014 nach den Vorgaben des bisherigen
-Rechts ab.
+Die Pädagogische Hochschule Graubünden sowie die Fachhochschule Graubünden
+schliessen das Rechnungsjahr 2014 nach den Vorgaben des bisherigen Rechts ab.
 Art. 31
 Inkrafttreten
 1
@@ -324,37 +323,89 @@ Diese Verordnung tritt auf den 1. August 2014 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 08.07.2014
+12.12.2017
+12.12.2017
+12.12.2017
 
 8
 
 Inkrafttreten
 01.08.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
+Art. 2 Abs. 2, e)
+Art. 2 Abs. 2, f)
+Anhang 1
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2017-043
+2017-043
+2017-043
 
 427.210
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 2, e)
+Art. 2 Abs. 2, f)
+Anhang 1
 
 Beschluss
 08.07.2014
+12.12.2017
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.08.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2017-043
+2017-043
+2017-043
 
 9
+
+427.210-A1
+
+Anhang 1: Studiengänge mit Zulassungsbeschränkung
+(Art. 2 Abs. 2 lit. f)
+(Stand 1. Januar 2018)
+
+1. Studiengänge mit Zulassungsbeschränkung
+Maximale Dauer der Zulassungs- RegierungsbeAnzahl
+beschränkung
+schluss/
+StudienProtokollplätze
+Nr.
+pro Jahr
+Bachelor-Studiengang 99
+01.09.2018–31.08.2021 12.12.2017/
+Medieningenieurwesen
+1059
+
+Hochschule Studiengang
+
+FHGR
+
+1
