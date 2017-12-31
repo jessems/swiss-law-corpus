@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Legge federale del 3 ottobre 1951 sugli stupefacenti e sulle sostanze psicotrope (Legge sugli stupefacenti, LStup)"
 short: "LStup"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20170501-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli stupefacenti e sulle sostanze psicotrope
 812.121
 
 (Legge sugli stupefacenti, LStup)1
-del 3 ottobre 1951 (Stato 1° maggio 2017)
+del 3 ottobre 1951 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 118 e 123 della Costituzione federale2;3
@@ -488,33 +488,32 @@ facenti necessitano di un’autorizzazione dell’Istituto svizzero per gli agen
 2 Il Consiglio federale fissa la forma, il contenuto e la durata di questi permessi,
 
 come pure le condizioni per la loro concessione, estinzione e revoca.
-Art. 5
 
-Importazione, esportazione e transito27
+24
 
-1 Per ogni importazione ed esportazione di stupefacenti soggetti a controllo è neces-
-
-saria un’autorizzazione dell’Istituto. Tale autorizzazione è rilasciata conformemente
-alle convenzioni internazionali. L’autorizzazione d’esportazione può essere rilascia24
 25
 26
-27
 
-RS 420.1
+[RU 1984 28, 1992 1027 art. 19, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858,
+2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 n. I 1,
+2012 3655 n. I 13, 2013 2639. RU 2013 4425 art. 57]. Vedi ora la LF del 14 dic. 2012
+sulla promozione della ricerca e dell’innovazione (RS 420.1).
 Introdotta dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623,
 2011 2559; FF 2006 7879 7949).
 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-Introdotta dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623,
-2011 2559; FF 2006 7879 7949).
 
 7
 
 812.121
+Art. 5
 
 Sostanze terapeutiche
 
-ta anche qualora non sia richiesta dalla presente legge e dalle convenzioni internazionali, bensì dal Paese destinatario.28
+Importazione, esportazione e transito27
+
+1 Per ogni importazione ed esportazione di stupefacenti soggetti a controllo è necessaria un’autorizzazione dell’Istituto. Tale autorizzazione è rilasciata conformemente
+alle convenzioni internazionali. L’autorizzazione d’esportazione può essere rilasciata anche qualora non sia richiesta dalla presente legge e dalle convenzioni internazionali, bensì dal Paese destinatario.28
 1bis Il Consiglio federale può prevedere disposizioni speciali per l’importazione e
 
 l’esportazione di stupefacenti da parte di viaggiatori malati. L’Istituto può trattare
@@ -549,6 +548,7 @@ do l’articolo 2. In caso affermativo, sono necessarie le autorizzazioni di cui
 articoli 4 e 5.
 3 Il Dipartimento federale dell’interno tiene un elenco di tali sostanze e preparati
 
+27
 28
 29
 
@@ -558,6 +558,8 @@ articoli 4 e 5.
 
 8
 
+Introdotta dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623,
+2011 2559; FF 2006 7879 7949).
 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 Introdotto dall’art. 3 n. 9 del DF del 17 dic. 2004 che approva e traspone nel diritto
@@ -661,21 +663,20 @@ Art. 8a43
 
 Sezione 2: Professioni sanitarie
 Art. 9
-1 Gli operatori sanitari ai sensi della legislazione sugli agenti terapeutici44 che esercitano la loro professione sotto la propria responsabilità conformemente alla legge del
-23 giugno 200645 sulle professioni mediche nonché i direttori responsabili di una
-farmacia pubblica o di una farmacia d’ospedale possono procurarsi, detenere, usare e
-dispensare stupefacenti senza autorizzazione. Sono fatte salve le disposizioni cantonali che disciplinano le dispensazione diretta da parte dei medici e dei veterinari.46
+1 Gli operatori sanitari ai sensi della legislazione sugli agenti terapeutici44 che esercitano la loro professione come attività economica privata45 sotto la propria responsabilità professionale conformemente alla legge del 23 giugno 200646 sulle professioni
+mediche o che esercitano la loro professione, sotto la propria responsabilità professionale, alle dipendenze di Cantoni o Comuni e che dispongono della relativa autorizzazione cantonale, nonché i direttori responsabili di una farmacia pubblica o di
+una farmacia d’ospedale possono procurarsi, detenere, usare e dispensare stupefacenti senza autorizzazione; sono eccettuate le autorizzazioni eccezionali di cui
+all’articolo 8. Sono fatte salve le disposizioni cantonali che disciplinano la dispensazione diretta da parte dei medici, dei dentisti e dei veterinari.47
 2 La facoltà di cui al capoverso 1 si estende agli operatori sanitari e agli studenti
 
 delle professioni mediche universitarie autorizzati dall’autorità cantonale a sostituire
-un operatore sanitario in una professione medica universitaria.47
-2a ...48
-3 I diritti degli operatori sanitari che non esercitano la loro professione sotto la propria responsabilità sono disciplinati dal Consiglio federale.49
+un operatore sanitario in una professione medica universitaria.48
+2a ...49
+3 ...50
 4 I Cantoni possono limitare i diritti dei dentisti a determinati stupefacenti.
 5 D’intesa con l’Istituto, i Cantoni stabiliscono le norme applicabili agl’istituti ospe-
 
 dalieri stranieri situati nella Svizzera.
-
 42
 
 43
@@ -685,8 +686,9 @@ dalieri stranieri situati nella Svizzera.
 46
 47
 48
-
 49
+
+50
 
 10
 
@@ -697,24 +699,25 @@ Introdotto giusta il n. I del DF del 9 ott. 1998 sulla prescrizione medica d’e
 (RU 1998 2293; FF 1998 1161). Abrogato dal n. I della LF del 20 mar. 2008, con effetto
 dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 O del 17 ott. 2001 sull’autorizzazione dei medicamenti (RS 812.212.1).
+Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 RS 811.11
-Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
-(RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+Nuovo testo giusta il n. II 1 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018
+(RU 2015 5081, 2017 2703; FF 2015 2257).
 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 Introdotto dal n. I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Abrogato dal
 n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559;
 FF 2006 7879 7949).
-Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
-(RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+Abrogato dal n. II 1 della LF del 20 mar. 2015, con effetto dal 1° gen. 2018
+(RU 2015 5081, 2017 2703; FF 2015 2257).
 
 L sugli stupefacenti
 
 812.121
 
 Art. 10
-1 I medici e i veterinari che esercitano la loro professione sotto la propria responsabilità ai sensi della legge del 23 giugno 200650 sulle professioni mediche sono
-autorizzati a prescrivere stupefacenti.51
+1 I medici e i veterinari che esercitano la loro professione sotto la propria responsabilità ai sensi della legge del 23 giugno 200651 sulle professioni mediche sono
+autorizzati a prescrivere stupefacenti.52
 2 I medici e i veterinari stranieri autorizzati a praticare nelle zone svizzere di confine
 in virtù di un accordo internazionale possono usare e prescrivere gli stupefacenti
 necessari per l’esercizio della loro professione nella Svizzera. Le loro ricette devono
@@ -730,30 +733,30 @@ nella misura ammessa dalla scienza.
 
 medicamenti per indicazioni diverse da quelle ammesse devono notificarlo entro
 30 giorni alle autorità cantonali competenti. Su richiesta di tali autorità, devono
-fornire tutte le informazioni necessarie sulla natura e lo scopo del trattamento.52
+fornire tutte le informazioni necessarie sulla natura e lo scopo del trattamento.53
 2 I capoversi 1 e 1bis si applicano anche ai dentisti per quanto concerne l’uso e la
-dispensazione di stupefacenti.53
+dispensazione di stupefacenti.54
 
 Art. 12
 1I
 
 Cantoni possono revocare, per un periodo determinato o definitivamente, le
-facoltà di cui all’articolo 9 se l’operatore sanitario54 è tossicomane o ha commesso
-un’infrazione secondo gli articoli 19–22.55
+facoltà di cui all’articolo 9 se l’operatore sanitario55 è tossicomane o ha commesso
+un’infrazione secondo gli articoli 19–22.56
 2 Tale provvedimento ha effetto su tutto il territorio della Confederazione.
-3 È riservato l’articolo 54 del Codice penale svizzero56.
+3 È riservato l’articolo 54 del Codice penale svizzero57.
 
 Art. 13
 I farmacisti possono dispensare stupefacenti al pubblico soltanto verso presentazione
 della ricetta di un medico o di un veterinario.
 
-50
 51
 52
 53
 54
 55
 56
+57
 
 RS 811.11
 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
@@ -781,10 +784,10 @@ qualora una delle persone contemplate nell’articolo 9 ne assuma la responsabil
 della detenzione e dell’uso.
 2 Qualsiasi istituto scientifico può essere autorizzato dall’autorità cantonale compe-
 
-tente a coltivare, procurarsi, detenere e usare stupefacenti nei limiti dei propri bisogni.57
-3 È riservato l’articolo 8.58
+tente a coltivare, procurarsi, detenere e usare stupefacenti nei limiti dei propri bisogni.58
+3 È riservato l’articolo 8.59
 
-Sezione 3a:59 Organizzazioni e autorità
+Sezione 3a:60 Organizzazioni e autorità
 Art. 14a
 1 Il Consiglio federale può autorizzare organizzazioni nazionali o internazionali,
 
@@ -798,9 +801,9 @@ cantonali e comunali, segnatamente alla polizia.
 
 revocare per un periodo determinato o definitivamente le autorizzazioni da essi rilasciate.
 
-57
 58
 59
+60
 
 12
 
@@ -816,38 +819,38 @@ L sugli stupefacenti
 
 812.121
 
-Sezione 4: ... 60
-Art. 1561
-Art. 15a a 15c62
+Sezione 4: ... 61
+Art. 1562
+Art. 15a a 15c63
 
 Capitolo 3: Controllo
-Art. 1663
+Art. 1664
 Per ogni fornitura di stupefacenti dev’essere allestito un bollettino di consegna da
 rimettere al destinatario con la merce. La fornitura dev’essere annunciata all’Istituto mediante una notificazione separata. La presente disposizione non è applicabile
-agli operatori sanitari64 che dispensano stupefacenti destinati alla cura di persone e
+agli operatori sanitari65 che dispensano stupefacenti destinati alla cura di persone e
 animali o ne forniscono ai medici praticanti nel Cantone che non dispensano essi
 stessi stupefacenti.
 Art. 17
 1 Le ditte, le persone e gli istituti in possesso d’un permesso in conformità degli articoli 4 e 14 capoverso 2 devono tenere una contabilità aggiornata delle operazioni
-eseguite con stupefacenti.65
+eseguite con stupefacenti.66
 2 Alla fine di ogni anno le ditte e le persone nominate nell’articolo 4, devono fare
 
-rapporto all’Istituto66 sul traffico e sulle loro scorte di stupefacenti.67
+rapporto all’Istituto67 sul traffico e sulle loro scorte di stupefacenti.68
 3 Le ditte e le persone autorizzate a coltivare, a fabbricare e a preparare stupefacenti
 
 devono inoltre informare annualmente l’Istituto in merito alla superficie delle loro
-colture nonché alla natura e ai quantitativi di stupefacenti estratti, fabbricati e preparati.68
+colture nonché alla natura e ai quantitativi di stupefacenti estratti, fabbricati e preparati.69
 
-60
 61
 62
-
 63
+
 64
 65
 66
 67
 68
+69
 
 Abrogata dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623,
 2011 2559; FF 2006 7879 7949).
@@ -879,18 +882,18 @@ sare stupefacenti o che sono responsabili nel senso dell’articolo 14 capoverso
 devono provarne il legittimo uso.
 5 Il Consiglio federale emana disposizioni su la detenzione e designazione degli stu-
 
-pefacenti, la propaganda in merito e le indicazioni figuranti nei prospetti d’imballaggio.69
+pefacenti, la propaganda in merito e le indicazioni figuranti nei prospetti d’imballaggio.70
 Art. 18
 1 Le ditte, le persone, gli stabilimenti e gli istituti soggetti al controllo ufficiale sono
 
 tenuti a rendere accessibili ai controllori le colture, i locali di fabbricazione, di spaccio e di deposito ed a presentare loro le scorte di stupefacenti, nonché i documenti
-giustificativi. Essi sono tenuti, su domanda ed in ogni tempo, ad informare le autorità.70
+giustificativi. Essi sono tenuti, su domanda ed in ogni tempo, ad informare le autorità.71
 2 I funzionari della Confederazione e dei Cantoni incaricati della vigilanza sul traffi-
 
 co degli stupefacenti sono tenuti al segreto, senza limite di tempo, conformemente
-all’articolo 320 del Codice penale svizzero71.
+all’articolo 320 del Codice penale svizzero72.
 
-Capitolo 3a:72
+Capitolo 3a:73
 Protezione dei dati nell’ambito degli accordi di associazione
 alla normativa di Schengen
 Art. 18a
@@ -899,13 +902,13 @@ Comunicazione di dati personali a uno Stato vincolato da un accordo
 di associazione alla normativa di Schengen
 
 La comunicazione di dati personali alle autorità competenti di Stati vincolati da un
-accordo di associazione alla normativa di Schengen73 è parificata alla comunicazione di dati personali fra organi federali.
-69
+accordo di associazione alla normativa di Schengen74 è parificata alla comunicazione di dati personali fra organi federali.
 70
 71
 72
-
 73
+
+74
 
 14
 
@@ -934,30 +937,30 @@ L sugli stupefacenti
 
 812.121
 
-Art. 18b74
+Art. 18b75
 Art. 18c
 
 Diritto d’accesso
 
-Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.75 Il detentore della collezione di dati fornisce inoltre le informazioni
+Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.76 Il detentore della collezione di dati fornisce inoltre le informazioni
 di cui dispone sull’origine dei dati.
-Art. 18d e 18e76
+Art. 18d e 18e77
 
 Capitolo 4: Disposizioni penali
-Sezione 1: Atti punibili77
-Art. 1978
+Sezione 1: Atti punibili78
+Art. 1979
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que:
-
-74
 
 75
 
 76
 
 77
+
 78
+79
 
 a.
 
@@ -1054,19 +1057,19 @@ l’infrazione era destinata a finanziare il proprio consumo di stupefacenti.
 
 commesso l’atto all’estero, si trova in Svizzera e non è estradato, sempreché l’atto
 sia punibile anche nel luogo in cui è stato commesso. Si applica però la legge di tale
-luogo se è più favorevole all’autore. L’articolo 6 del Codice penale79 è applicabile.
-Art. 19bis 80
+luogo se è più favorevole all’autore. L’articolo 6 del Codice penale80 è applicabile.
+Art. 19bis 81
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque,
 senza indicazione medica, offre, fornisce o rende accessibili in altro modo stupefacenti a una persona di età inferiore ai 18 anni.
-Art. 19a81
+Art. 19a82
 1. Chiunque, senza essere autorizzato, consuma intenzionalmente stupefacenti oppure chiunque commette un’infrazione giusta l’articolo 19 per assicurarsi il proprio
-consumo, è punito con la multa82.
+consumo, è punito con la multa83.
 2. Nei casi poco gravi si può abbandonare il procedimento o prescindere da ogni
 pena. Può essere pronunciato un avvertimento.
-79
 80
 81
 82
+83
 
 16
 
@@ -1085,30 +1088,30 @@ L sugli stupefacenti
 3. Si può prescindere dall’azione penale se l’autore, per aver consumato stupefacenti, sottostà o si sottopone a un’assistenza sorvegliata dal medico. L’azione penale
 è eseguita se l’autore si sottrae all’assistenza o al trattamento.
 4. Se l’autore è tossicomane, il giudice può ordinare il collocamento in una casa di
-salute. L’articolo 44 del Codice penale svizzero83 è applicabile per analogia.
-Art. 19b84
+salute. L’articolo 44 del Codice penale svizzero84 è applicabile per analogia.
+Art. 19b85
 1 Chiunque prepara un’esigua quantità di stupefacenti soltanto per il proprio consu-
 
 mo o ne fornisce gratuitamente un’esigua quantità a una persona di età superiore ai
 18 anni per renderne possibile il simultaneo consumo in comune non è punibile.
 2 Per esigua quantità si intendono 10 grammi di uno stupefacente che produce effetti
 
-del tipo della canapa.85
-Art. 19c86
+del tipo della canapa.86
+Art. 19c87
 Chiunque intenzionalmente istiga o tenta di istigare altri a consumare illecitamente
 stupefacenti, è punito con la multa.
-Art. 2087
+Art. 2088
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que:
 
-83
 84
-
 85
+
 86
 87
 88
+89
 
 a.
 
@@ -1127,7 +1130,7 @@ mette in commercio sostanze e preparati di cui all’articolo 7;
 
 d.
 
-in qualità di operatore sanitario88, usa o dispensa stupefacenti diversamente
+in qualità di operatore sanitario89, usa o dispensa stupefacenti diversamente
 da quanto previsto negli articoli 11 o 13;
 
 e.
@@ -1157,7 +1160,7 @@ Sostanze terapeutiche
 
 per mestiere, realizza una grossa cifra d’affari o un guadagno considerevole. La pena
 detentiva può essere cumulata con una pena pecuniaria.
-Art. 2189
+Art. 2190
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que, intenzionalmente:
@@ -1174,7 +1177,7 @@ si serve di bollettini di consegna o di registri di controllo contenenti indicaz
 
 2 Se l’autore ha agito per negligenza, la pena è la multa.
 
-Art. 2290
+Art. 2291
 È punito con la multa chiunque, intenzionalmente o per negligenza:
 a.
 
@@ -1197,18 +1200,18 @@ dipartimento competente la cui violazione è dichiarata punibile oppure a una
 decisione notificatagli sotto comminatoria della pena prevista nel presente
 articolo.
 
-Art. 2391
+Art. 2392
 1 La pena è adeguatamente aumentata per il funzionario incaricato dell’esecuzione
 
 della presente legge, che commette intenzionalmente un’infrazione secondo gli articoli 19 a 22.
 2 Il funzionario incaricato di combattere il traffico illecito di stupefacenti che, a fini
 d’inchiesta, accetta un’offerta di stupefacenti non è punibile neppure qualora non
-riveli la sua identità e la sua funzione.92
+riveli la sua identità e la sua funzione.93
 
-89
 90
 91
 92
+93
 
 18
 
@@ -1225,28 +1228,27 @@ L sugli stupefacenti
 
 812.121
 
-Art. 2493
+Art. 2494
 1 I vantaggi pecuniari illeciti collocati in Svizzera sono devoluti allo Stato anche
 
 quando l’infrazione è stata commessa all’estero. Se manca un foro di cui all’articolo
-32 del Codice di procedura penale del 5 ottobre 200794 (CPP), il Cantone in cui si
-trovano i beni è competente per la confisca.95
+32 del Codice di procedura penale del 5 ottobre 200795 (CPP), il Cantone in cui si
+trovano i beni è competente per la confisca.96
 2 Le autorità competenti mettono al sicuro gli stupefacenti loro affidati in esecuzione
-della presente legge e provvedono a utilizzarli o a distruggerli.96
+della presente legge e provvedono a utilizzarli o a distruggerli.97
 
-Art. 2597
+Art. 2598
 Art. 26
 In mancanza di prescrizioni della presente legge, sono applicabili le disposizioni
-generali del Codice penale svizzero98.
-Art. 2799
-1 Sono fatte salve le disposizioni speciali del Codice penale100 e le disposizioni della
+generali del Codice penale svizzero99.
+Art. 27100
+1 Sono fatte salve le disposizioni speciali del Codice penale101 e le disposizioni della
 
-legge del 20 giugno 2014101 sulle derrate alimentari.102
+legge del 20 giugno 2014102 sulle derrate alimentari.103
 2 In caso di importazione, esportazione o transito non autorizzati di stupefacenti
-secondo l’articolo 19, le disposizioni penali della legge del 18 marzo 2005103 sulle
-dogane e dell’ordinanza del 29 marzo 2000104 relativa alla legge federale concernente l’imposta sul valore aggiunto non sono applicabili.
+secondo l’articolo 19, le disposizioni penali della legge del 18 marzo 2005104 sulle
+dogane e dell’ordinanza del 29 marzo 2000105 relativa alla legge federale concernente l’imposta sul valore aggiunto non sono applicabili.
 
-93
 94
 95
 96
@@ -1258,6 +1260,7 @@ dogane e dell’ordinanza del 29 marzo 2000104 relativa alla legge federale conc
 102
 103
 104
+105
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1220; FF 1973 I 1106).
@@ -1285,10 +1288,10 @@ n. 24 6657 all. n. 9. RU 2009 6743 art. 163]. Vedi ora l’O del 27 nov. 2009 (R
 
 Sostanze terapeutiche
 
-Sezione 2: Perseguimento penale e procedura della multa disciplinare105
-Art. 28106
+Sezione 2: Perseguimento penale e procedura della multa disciplinare106
+Art. 28107
 1 Il perseguimento penale spetta ai Cantoni.
-2 Gli articoli 6 e 7 della legge federale del 22 marzo 1974107 sul diritto penale ammi-
+2 Gli articoli 6 e 7 della legge federale del 22 marzo 1974108 sul diritto penale ammi-
 
 nistrativo si applicano anche in caso di perseguimento penale da parte delle autorità
 cantonali.
@@ -1297,12 +1300,12 @@ cantonali.
 all’articolo 19 capoverso 2 devono essere immediatamente comunicati, nel loro testo
 integrale, all’Ufficio federale di polizia se l’accusa ha chiesto una pena detentiva
 senza sospensione condizionale.
-Art. 28a108
+Art. 28a109
 Le infrazioni di cui agli articoli 20–22 accertate nell’ambito di esecuzione della
 Confederazione dalla competente autorità federale sono perseguite e giudicate da
-quest’ultima. La procedura è retta dalla legge federale del 22 marzo 1974109 sul
+quest’ultima. La procedura è retta dalla legge federale del 22 marzo 1974110 sul
 diritto penale amministrativo.
-Art. 28b110
+Art. 28b111
 
 Principio
 
@@ -1316,19 +1319,19 @@ disciplinare).
 4 Il prodotto contenente canapa è messo al sicuro al momento della riscossione della
 
 multa disciplinare.
-Art. 28c111
+Art. 28c112
 
 Eccezioni
 
 La procedura della multa disciplinare è esclusa:
 
-105
 106
 107
 108
 109
 110
 111
+112
 
 20
 
@@ -1363,12 +1366,12 @@ c.
 
 in caso di infrazioni commesse da minori.
 
-Art. 28d112
+Art. 28d113
 
 Organi di polizia competenti
 
 I Cantoni designano gli organi di polizia competenti per riscuotere le multe disciplinari.
-Art. 28e113
+Art. 28e114
 
 Pagamento
 
@@ -1384,7 +1387,7 @@ mento della multa.
 5 Se l’autore non paga la multa entro il termine, l’organo di polizia competente avvia
 
 la procedura ordinaria.
-Art. 28f114
+Art. 28f115
 
 Moduli
 
@@ -1424,13 +1427,13 @@ il nome e la firma dell’agente di polizia.
 
 2 Il modulo concernente il termine di riflessione contiene le indicazioni seguenti:
 
-112
+113
 
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
-113 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
-FF 2011 7269 7295).
 114 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
+FF 2011 7269 7295).
+115 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
 
 21
@@ -1484,23 +1487,23 @@ il nome e la firma dell’agente di polizia.
 3 Una polizza di versamento deve essere allegata al modulo concernente il termine di
 
 riflessione.
-Art. 28g115
+Art. 28g116
 
 Spese
 
 Nella procedura della multa disciplinare non possono essere riscosse spese.
-Art. 28h116
+Art. 28h117
 
 Passaggio in giudicato
 
 Fatto salvo l’articolo 28k, con il pagamento la multa passa in giudicato.
-Art. 28i117
+Art. 28i118
 
 Autori non domiciliati in Svizzera
 
 L’autore non domiciliato in Svizzera che non paga immediatamente la multa deve
 depositare l’importo della medesima o prestare un’altra garanzia adeguata.
-Art. 28j118
+Art. 28j119
 
 Rifiuto della procedura della multa disciplinare
 
@@ -1509,13 +1512,13 @@ Rifiuto della procedura della multa disciplinare
 alla procedura della multa disciplinare.
 2 Se l’autore si oppone alla procedura, si applicano il diritto penale ordinario e le
 
-disposizioni procedurali del Codice di procedura penale119.
+disposizioni procedurali del Codice di procedura penale120.
 
-115
 116
 117
 118
 119
+120
 
 22
 
@@ -1525,13 +1528,13 @@ Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2
 FF 2011 7269 7295).
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451; FF
-2011 7269 7295).
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
+FF 2011 7269 7295).
 RS 312.0
 
 L sugli stupefacenti
 
-Art. 28k120
+Art. 28k121
 
 812.121
 
@@ -1539,13 +1542,13 @@ Multa disciplinare e procedura ordinaria
 
 Se, su indicazione dell’autore, accerta che è stato violato l’articolo 28c, il giudice
 annulla la multa disciplinare e applica la procedura ordinaria.
-Art. 28l121
+Art. 28l122
 
 Multa nella procedura ordinaria
 
 La multa disciplinare può essere riscossa anche nella procedura ordinaria.
 
-Capitolo 5:122 Compiti dei Cantoni e della Confederazione
+Capitolo 5:123 Compiti dei Cantoni e della Confederazione
 Sezione 1: Compiti della Confederazione
 Art. 29
 1 La Confederazione esercita l’alta vigilanza sull’esecuzione della legge.
@@ -1571,13 +1574,13 @@ no riferisce sui risultati al Consiglio federale e alle competenti commissioni d
 informazione e coordinamento.
 4 L’Istituto presenta rapporto conformemente alle convenzioni internazionali.
 
-120
+121
 
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
-121 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
+122 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
-122 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
+123 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 
 23
@@ -1590,7 +1593,7 @@ Art. 29b
 1 Nell’ambito della lotta contro il traffico illecito di stupefacenti, l’Ufficio federale
 
 di polizia adempie i compiti di un centro nazionale di analisi, di coordinamento e
-d’indagine conformemente alla legge federale del 7 ottobre 1994123 sugli Uffici
+d’indagine conformemente alla legge federale del 7 ottobre 1994124 sugli Uffici
 centrali di polizia giudiziaria della Confederazione.
 2 L’Ufficio federale di polizia adempie i compiti seguenti:
 
@@ -1610,7 +1613,7 @@ c.
 cura i contatti con:
 1. gli uffici interessati dell’Amministrazione federale (Ufficio federale
 della sanità pubblica, Direzione generale delle dogane),
-2.124 la Posta svizzera,
+2.125 la Posta svizzera,
 3. il Servizio per compiti speciali (DFGP),
 4. le autorità cantonali di polizia,
 5. gli uffici centrali degli altri Paesi,
@@ -1623,7 +1626,7 @@ autorità estere e internazionali; informano anche i Cantoni.
 4 All’assunzione di prove nell’ambito dell’assistenza giudiziaria internazionale in
 
 procedimenti penali riguardanti stupefacenti si applicano le pertinenti disposizioni
-del Codice di procedura penale del 5 ottobre 2007125.
+del Codice di procedura penale del 5 ottobre 2007126.
 Art. 29c
 1 Il Consiglio federale designa un laboratorio nazionale di riferimento, incaricato di
 
@@ -1637,13 +1640,13 @@ con i Cantoni e le organizzazioni internazionali.
 
 di coordinamento e di monitoraggio dei problemi legati alla dipendenza di cui ai
 capoversi 1 e 2.
-123
 124
+125
 
 RS 360
 Nuovo testo giusta il n. II 5 dell’all. della LF del 17 dic. 2010 sulle poste, in vigore dal
 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
-125 RS 312.0
+126 RS 312.0
 
 24
 
@@ -1699,13 +1702,13 @@ della presente legge e sulle osservazioni fatte in proposito e mettono a disposi
 dati necessari (art. 29c cpv. 2).
 2 I Cantoni sono tenuti a notificare tempestivamente all’Ufficio federale di polizia,
 
-conformemente alle disposizioni della legge federale del 7 ottobre 1994126 sugli
+conformemente alle disposizioni della legge federale del 7 ottobre 1994127 sugli
 Uffici centrali di polizia giudiziaria della Confederazione, qualsiasi procedimento
 penale promosso per infrazione alla presente legge. Le relative informazioni sono in
 linea di principio trasmesse per via elettronica o introdotte direttamente nei sistemi
 di elaborazione dei dati dell’Ufficio federale di polizia. Il Consiglio federale disciplina i dettagli.
 
-126
+127
 
 RS 360
 
@@ -1716,7 +1719,7 @@ RS 360
 Sostanze terapeutiche
 
 Capitolo 6: Disposizioni finali
-Art. 30127
+Art. 30128
 1 Il Consiglio federale emana le disposizioni necessarie per l’esecuzione della pre-
 
 sente legge.
@@ -1727,23 +1730,23 @@ trolli e le prestazioni di servizi. Può delegare tale competenza all’Istituto
 
 l’articolo 14a, il Consiglio federale definisce, caso per caso, le attribuzioni, le condizioni da adempiere per il loro esercizio e le modalità di controllo. Se necessario, nel
 disciplinare il controllo può emanare disposizioni deroganti alla legge.
-Art. 31 a 34128
-Art. 35129
-Art. 36130
+Art. 31 a 34129
+Art. 35130
+Art. 36131
 Art. 37
 1 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 2 A contare dalla sua entrata in vigore, sono abrogate la legge federale del 2 ottobre
 
-1924131 sui prodotti stupefacenti, come pure le disposizioni contrarie delle leggi e
+1924132 sui prodotti stupefacenti, come pure le disposizioni contrarie delle leggi e
 ordinanze federali e cantonali.
-Data dell’entrata in vigore: 1° giugno 1952132
+Data dell’entrata in vigore: 1° giugno 1952133
 
-127
 128
 129
 130
 131
 132
+133
 
 26
 
