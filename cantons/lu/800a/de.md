@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/61512/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/61514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "pdf"
 ---
 
 Nr. 800a
 Spitalgesetz
-vom 11. September 2006 (Stand 1. Juni 2013)
+vom 11. September 2006 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005 1,
@@ -229,6 +229,16 @@ Nr. 800a
 
 5
 
+2
+
+Die Einwohnergemeinden beteiligen sich pauschal an den Kosten der sozialpsychiatrischen Leistungen der Listenspitäler, soweit im Leistungsauftrag dafür eine Abgeltung
+über die gemeinwirtschaftlichen Leistungen vorgesehen ist und die sozialpsychiatrischen
+Leistungen einen Zusammenhang mit der persönlichen Sozialhilfe im Sinn der §§ 24 ff.
+des Sozialhilfegesetzes vom 16. März 20154 aufweisen. Der Regierungsrat regelt die
+Einzelheiten durch Verordnung, insbesondere die Arten der sozialpsychiatrischen Leistungen, an denen sich die Gemeinden zu beteiligen haben, die Höhe der Beteiligung und
+die Aufteilung unter den Gemeinden. Er zieht die Gemeinden bei der Erarbeitung und
+Änderung des Verordnungsrechts in geeigneter Weise bei. *
+
 § 6e *
 
 Modalitäten der Leistungsabgeltung
@@ -252,13 +262,25 @@ Es sorgt für ein Leistungsmonitoring und ein Kodiercontrolling.
 
 Datenschutz
 Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält,
-kommen bei der Bearbeitung von Personendaten die Bestimmungen des Datenschutzgesetzes vom 2. Juli 19904 zur Anwendung.
+kommen bei der Bearbeitung von Personendaten die Bestimmungen des Datenschutzgesetzes vom 2. Juli 19905 zur Anwendung.
 1
 
 2
 
 Das medizinische Personal der Listenspitäler ist in Bezug auf die Datenbekanntgabe
-nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches5 befreit, soweit es diesem untersteht.
+nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches6 befreit, soweit es diesem untersteht.
+
+4
+5
+6
+
+SRL Nr. 892
+SRL Nr. 38
+SR 311.0
+
+6
+
+Nr. 800a
 
 § 6h *
 
@@ -281,16 +303,6 @@ f.
 Erstellung des Voranschlagsentwurfs.
 1
 
-4
-5
-
-SRL Nr. 38
-SR 311.0
-
-6
-
-Nr. 800a
-
 § 6i *
 
 Bearbeitete Daten
@@ -305,7 +317,7 @@ c.
 Qualitätsberichte der Listenspitäler.
 2
 Die Behörden gemäss § 6h dürfen die Personendaten gemäss Absatz 1a mit den entsprechenden Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes
-vom 25. Mai 20096 abgleichen.
+vom 25. Mai 20097 abgleichen.
 1
 
 3
@@ -322,6 +334,14 @@ Datenbekanntgabe
 Der Regierungsrat und das Gesundheits- und Sozialdepartement können betriebsbezogene Daten der Listenspitäler, sofern sie von öffentlichem Interesse sind, in nichtanonymisierter Form veröffentlichen.
 1
 
+7
+
+SRL Nr. 25
+
+Nr. 800a
+
+7
+
 3 Kantonale Spitäler
 3.1 Allgemeines
 § 7
@@ -335,20 +355,9 @@ Die kantonalen Spitäler werden unter der Bezeichnung «Luzerner Kantonsspital»
 
 Das «Luzerner Kantonsspital» mit Sitz in Luzern bietet Leistungen der Akut- und Rehabilitationsmedizin an. Die «Luzerner Psychiatrie» mit Sitz in St. Urban (Gemeinde
 Pfaffnau) bietet Leistungen der Psychiatrie an.
-Der Kantonsrat7 beschliesst die Errichtung neuer und die Aufhebung bestehender
+Der Kantonsrat8 beschliesst die Errichtung neuer und die Aufhebung bestehender
 Spitalbetriebe durch Dekret.
 3
-
-6
-7
-
-SRL Nr. 25
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
-den §§ 7, 12, 13, 21, 24 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-
-Nr. 800a
-
-7
 
 4
 
@@ -380,6 +389,16 @@ Die Unternehmen sind in ihrer unternehmerischen Tätigkeit frei, soweit damit di
 
 Sie können im Spitalbereich gewerbliche Leistungen an Dritte erbringen, mit Dritten
 zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen, einzelne Betriebsbereiche in rechtlich eigenständige Einheiten überführen sowie sich an anderen Unternehmen beteiligen.
+
+8
+
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
+den §§ 7, 12, 13, 21, 24 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+8
+
+Nr. 800a
+
 3
 
 Die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und
@@ -392,24 +411,14 @@ die Beteiligung an anderen Unternehmen bedürfen der Genehmigung des Regierungsr
 Kantonsrat
 Der Kantonsrat
 a.
-setzt durch Kantonsratsbeschluss8 das Dotationskapital der Unternehmen fest,
+setzt durch Kantonsratsbeschluss9 das Dotationskapital der Unternehmen fest,
 b. * …
 c.
 genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen,
 d.
 nimmt die Geschäftsberichte der Unternehmen zur Kenntnis,
+e. * nimmt von den Finanz- und Entwicklungsplänen und von der rollenden Investitionsplanung der Unternehmen Kenntnis.
 1
-
-8
-
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
-Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
-
-8
-e. *
-
-Nr. 800a
-nimmt von den Finanz- und Entwicklungsplänen und von der rollenden Investitionsplanung der Unternehmen Kenntnis.
 
 § 13
 
@@ -435,6 +444,15 @@ j. * …
 k. * unterbreitet dem Kantonsrat jährlich die Finanz- und Entwicklungspläne und die
 rollende Investitionsplanung der Unternehmen zur Kenntnisnahme.
 1
+
+9
+
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
+Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+
+Nr. 800a
+
+9
 
 § 14 *
 
@@ -463,20 +481,15 @@ schriftlich.
 Die Revisionsstelle erstattet dem Regierungsrat Bericht über die Prüfung der Jahresrechnungen und die Einhaltung der gesetzlichen Vorschriften. Sie empfiehlt Abnahme
 mit oder ohne Einschränkungen oder Rückweisung der Jahresrechnungen.
 
-Nr. 800a
-
-9
-
 3.2.2 Organe
 3.2.2.1 Spitalrat
 
 § 16
 1
+2
 
 Funktion und Aufgaben
 Jedes Unternehmen verfügt über einen Spitalrat.
-
-2
 
 Der Spitalrat ist das oberste Organ des Unternehmens und verantwortlich für die strategische Unternehmensführung. Der Spitalrat
 a. * wird zum Leistungsauftrag angehört,
@@ -491,9 +504,15 @@ g.
 erlässt die notwendigen Reglemente, wie das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement,
 h.
 wählt den Direktor oder die Direktorin und übt die Aufsicht über diese aus,
+
+10
+
+Nr. 800a
+
 i.
-wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin,
 j.
+
+wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin,
 entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin,
 k.
 regelt die erstinstanzlichen Entscheidbefugnisse der Organe und Organisationseinheiten des Unternehmens,
@@ -523,10 +542,6 @@ dem Regierungsrat angehören.
 
 Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich. *
 
-10
-
-Nr. 800a
-
 3
 
 Der Direktor oder die Direktorin und eine Vertretung des Gesundheits- und Sozialdepartementes nehmen in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil. Sie haben das Recht, Anträge zu stellen.
@@ -539,11 +554,10 @@ Abberufung, durch Verordnung.
 
 § 18
 1
+2
 
 Funktion und Aufgaben
 Jedes Unternehmen verfügt über einen Direktor oder eine Direktorin.
-
-2
 
 Der Direktor oder die Direktorin übernimmt die operative und betriebliche Leitung und
 vertritt das Unternehmen nach aussen. Der Direktor oder die Direktorin
@@ -557,7 +571,12 @@ wählt die Co-Chefärztinnen und Co-Chefärzte sowie die Leitenden Ärztinnen un
 Ärzte,
 d.
 führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
+
+Nr. 800a
 3
+
+11
+
 Im Übrigen richtet sich die Geschäftsführung nach den Reglementen des Spitalrates.
 
 3.3 Betriebsführung und -organisation, Controlling
@@ -578,10 +597,6 @@ Die Unternehmen sind verpflichtet, dem Gesundheits- und Sozialdepartement alle f
 das Beteiligungscontrolling erforderlichen Unterlagen bereitzustellen. Die Einzelheiten
 sind im Leistungsauftrag oder in der Leistungsvereinbarung zu regeln.
 1
-
-Nr. 800a
-
-11
 
 3.4 Finanzierung
 § 21
@@ -616,6 +631,10 @@ Fremdmitteln,
 e. * den Abgeltungen des Kantons für stationäre und für gemeinwirtschaftliche Leistungen gemäss den §§ 6c und 6d.
 1
 
+12
+
+Nr. 800a
+
 § 23
 
 Tarife
@@ -644,10 +663,6 @@ Gewinnverteilung und Verlusttragung
 Der Regierungsrat beschliesst mit der Genehmigung der Jahresrechnungen über die
 Verteilung der Gewinne und die Tragung der Verluste der Unternehmen.
 1
-
-12
-
-Nr. 800a
 
 3.5 Finanzhaushalt und Rechnungsführung
 § 25
@@ -686,9 +701,14 @@ b.
 die Erfolgsrechnung,
 c.
 die Mittelflussrechnung,
+
+Nr. 800a
 d.
-einen Bericht über den Geschäftsverlauf,
 e.
+
+13
+
+einen Bericht über den Geschäftsverlauf,
 einen Anhang, bestehend aus den Rechnungslegungsgrundsätzen und zusätzlichen
 Erläuterungen.
 
@@ -701,18 +721,14 @@ Bezahlung eines angemessenen Mietzinses zur Verfügung.
 1
 
 2
-3
 
 ... *
+
+3
 
 Der Regierungsrat kann den Unternehmen die Spitalbauten als Sacheinlage im Sinn
 von § 21 Absatz 1 zu Eigentum übertragen. Die Übertragung bedarf der Genehmigung
 des Kantonsrates. In diesem Fall sind Neu-, Um- und Erweiterungsbauten sowie die notwendigen Unterhaltsarbeiten Sache der Unternehmen.
-
-Nr. 800a
-
-13
-
 4
 
 Für nicht zu Eigentum übertragene Spitalbauten erstellt der Kanton im Rahmen der
@@ -744,14 +760,18 @@ Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre rollenden In
 
 Der Regierungsrat regelt die Einzelheiten der Investitionsplanung durch Verordnung.
 
+14
+
+Nr. 800a
+
 3.7 Personal
 § 30
 1
 
 Für das Personal der Unternehmen gilt das Gesetz über das öffentlich-rechtliche
-Arbeitsverhältnis (Personalgesetz) vom 26. Juni 20019 mit Ausnahme der §§ 3, 42, 43
+Arbeitsverhältnis (Personalgesetz) vom 26. Juni 200110 mit Ausnahme der §§ 3, 42, 43
 und 69. Die §§ 31–36 und 60 sind sinngemäss anwendbar.
-Soweit das Personalgesetz10 gilt, kann der Spitalrat in einem Personalreglement aus
+Soweit das Personalgesetz11 gilt, kann der Spitalrat in einem Personalreglement aus
 betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien,
 der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
 2
@@ -760,15 +780,6 @@ der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon ab
 
 Das zuständige Organ kann den Kaderärztinnen und -ärzten bewilligen, in angemessenem Umfang im Namen und auf Rechnung des Unternehmens privatärztlich tätig zu
 sein.
-9
-10
-
-SRL Nr. 51
-SRL Nr. 51
-
-14
-
-Nr. 800a
 
 3.8 Rechtsbeziehungen, Haftung und Rechtsschutz
 § 31
@@ -800,6 +811,17 @@ Pflichten ihrer Patientinnen und Patienten in ihren Patientenreglementen.
 Unheilbar kranke und sterbende Patientinnen und Patienten haben Anspruch auf eine
 angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den
 Grundsätzen der Palliativmedizin und -pflege.
+
+10
+11
+
+SRL Nr. 51
+SRL Nr. 51
+
+Nr. 800a
+
+15
+
 4
 
 Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Spitalarzt oder der Spitalärztin
@@ -808,7 +830,7 @@ möglichst vollständige Auskunft über ihren Gesundheitszustand und befolgen di
 § 33
 
 Haftung
-Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 198811. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren
+Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 198812. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren
 geltend zu machen.
 1
 
@@ -820,17 +842,7 @@ Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine 
 
 Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch
 absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind
-vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197212 geltend zu machen.
-
-11
-12
-
-SRL Nr. 23
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 800a
-
-15
+vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197213 geltend zu machen.
 
 § 34
 
@@ -838,7 +850,7 @@ Rechtsschutz
 Entscheide des Direktors oder der Direktorin können beim Spitalrat mit Verwaltungsbeschwerde angefochten werden.
 1
 
-Entscheide des Spitalrates können beim Kantonsgericht 13 mit Verwaltungsgerichtsbeschwerde angefochten werden.
+Entscheide des Spitalrates können beim Kantonsgericht 14 mit Verwaltungsgerichtsbeschwerde angefochten werden.
 2
 
 3
@@ -856,15 +868,29 @@ Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 Mit Inkrafttreten dieses Gesetzes
 a.
 führen die Unternehmen die Betriebe weiter,
+1
+
+12
+13
+14
+
+SRL Nr. 23
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+16
+
+Nr. 800a
+
 b.
+
 gehen die Rechte und Pflichten des Kantons in Bezug auf die kantonalen Spitäler
 auf die jeweiligen Unternehmen über; vorbehalten bleibt das Eigentum an den
 Spitalbauten gemäss § 28 Absatz 1.
 2
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes legt der Regierungsrat für jedes
 Unternehmen eine Eröffnungsbilanz fest und wählt die Spitalräte.
-1
-
 3
 
 Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes
@@ -874,41 +900,19 @@ hängig sind, entscheidet der jeweils zuständige Spitalrat.
 
 Aufhebung von Bestimmungen
 
-Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 198114 werden aufgehoben.
+Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 198115 werden aufgehoben.
 1
 
 § 38
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang15 geändert:
+Folgende Erlasse werden gemäss Anhang16 geändert:
 a.
-Personalgesetz vom 26. Juni 200116,
-1
-
-13
-
-14
-15
-
-16
-
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-SRL Nr. 800
-Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz
-beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
-wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107).
-Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen
-verzichtet.
-SRL Nr. 51
-
-16
-
-Nr. 800a
-Finanzhaushaltgesetz vom 13. September 197717.
-
+Personalgesetz vom 26. Juni 200117,
 b.
+Finanzhaushaltgesetz vom 13. September 197718.
+1
 
 § 39
 
@@ -923,17 +927,28 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 18
+Der Regierungsrat bestimmt das Inkrafttreten. 19
 
 2
 
-Das Gesetz unterliegt der Volksabstimmung. 19
+Das Gesetz unterliegt der Volksabstimmung. 20
+
+15
+16
 
 17
 18
-
 19
 
+20
+
+SRL Nr. 800
+Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz
+beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
+wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107).
+Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen
+verzichtet.
+SRL Nr. 51
 SRL Nr. 600
 Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b,
 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und
@@ -964,6 +979,7 @@ Titel 2.2
 § 6b
 § 6c
 § 6d
+§ 6d Abs. 2
 § 6e
 § 6f
 Titel 2.3
@@ -1019,6 +1035,7 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 12.09.2011
+12.12.2016
 12.09.2011
 12.09.2011
 12.09.2011
@@ -1074,6 +1091,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2018
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1136,6 +1154,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1184,6 +1203,7 @@ G 2011 290
 G 2011 290
 G 2011 290
 G 2011 290
+G 2017-024
 G 2011 290
 G 2011 290
 G 2011 290
@@ -1281,6 +1301,7 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 12.09.2011
+12.12.2016
 
 Inkrafttreten
 01.07.2007
@@ -1336,6 +1357,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2018
 
 Element
 Erlass
@@ -1391,6 +1413,7 @@ Titel 2.3
 § 28 Abs. 4
 § 29a
 § 35
+§ 6d Abs. 2
 
 Änderung
 Erstfassung
@@ -1446,6 +1469,7 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 
 Fundstelle G
 K 2006 2129 | G 2007 95
@@ -1501,3 +1525,4 @@ G 2011 290
 G 2011 290
 G 2011 290
 G 2011 290
+G 2017-024
