@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/130289/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/130291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ aufweist.
 5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
 oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 10. 12 - 78
+1. 4. 18 - 100
 
 1
 
@@ -128,7 +128,7 @@ Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des 
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
 Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
 
-1. 10. 12 - 78
+1. 4. 18 - 100
 
 3
 
@@ -204,7 +204,7 @@ und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
 Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
-1. 10. 12 - 78
+1. 4. 18 - 100
 
 5
 
@@ -246,6 +246,8 @@ In Kraft seit 1. März 2011.
 Kraft seit 1. Januar 2012.
 17 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 224; ABl 2012, 1053). In Kraft
 seit 1. August 2012.
+18 Fassung gemäss RRB vom 1. November 2017 (OS 73, 24; ABl 2017-11-10). In
+Kraft seit 1. Januar 2018.
 2
 
 6
@@ -280,7 +282,7 @@ Klasse 20 a. an Mittelschulen
 Fach oder mit Fachhochschulabschluss für die
 Oberstufe und Zusatzqualifikation für Sekundarstufe II oder mit gleichwertiger Ausbildung im zu
 unterrichtenden Fach
-1. 10. 12 - 78
+1. 4. 18 - 100
 
 7
 
@@ -355,7 +357,7 @@ und dieses unterrichten
 c. Schulleitungsmitglieder
 III.11
 
-1. 10. 12 - 78
+1. 4. 18 - 100
 
 9
 
@@ -363,7 +365,7 @@ III.11
 
 Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
-B. Lohnskala (§ 6)16
+B. Lohnskala (§ 6)18
 Lohnstufen
 
 Klasse
@@ -386,59 +388,59 @@ Klasse
 
 27
 
-127 856
+128 495
 
-136 404
+137 086
 
-145 735
+146 464
 
-155 881
+156 660
 
-166 892
+167 726
 
-178 801
+179 695
 
 26
 
-126 594
+127 227
 
-135 058
+135 733
 
-144 296
+145 017
 
-154 343
+155 115
 
-165 244
+166 070
 
-177 038
+177 923
 
 25
 
-125 331
+125 958
 
-133 711
+134 380
 
-142 858
+143 572
 
-152 806
+153 570
 
-163 596
+164 414
 
-175 275
+176 151
 
 24
 
-124 070
+124 690
 
-132 367
+133 029
 
-141 420
+142 127
 
-151 268
+152 024
 
-161 949
+162 759
 
-173 509
+174 377
 
 2. Maximum
 
@@ -446,328 +448,328 @@ Klasse
 
 23
 
-122 809
+123 423
 
-131 022
+131 677
 
-139 980
+140 680
 
-149 730
+150 479
 
-160 302
+161 104
 
-171 743
+172 602
 
 22
 
-121 548
+122 156
 
-129 676
+130 324
 
-138 543
+139 236
 
-148 191
+148 932
 
-158 656
+159 449
 
-169 980
+170 830
 
 21
 
-120 285
+120 886
 
-128 329
+128 971
 
-137 106
+137 792
 
-146 652
+147 385
 
-157 010
+157 795
 
-168 215
+169 056
 
 20
 
-119 024
+119 619
 
-126 983
+127 618
 
-135 668
+136 346
 
-145 113
+145 839
 
-155 362
+156 139
 
-166 449
+167 281
 
 19
 
-117 763
+118 352
 
-125 635
+126 263
 
-134 228
+134 899
 
-143 573
+144 291
 
-153 714
+154 483
 
-164 684
+165 507
 
 18
 
-116 502
+117 085
 
-124 290
+124 911
 
-132 790
+133 454
 
-142 037
+142 747
 
-152 069
+152 829
 
-162 922
+163 737
 
 17
 
-115 239
+115 815
 
-122 946
+123 561
 
-131 351
+132 008
 
-140 498
+141 200
 
-150 421
+151 173
 
-161 158
+161 964
 
 16
 
-113 977
+114 547
 
-121 599
+122 207
 
-129 913
+130 563
 
-138 960
+139 655
 
-148 774
+149 518
 
-159 393
+160 190
 
 15
 
-112 715
+113 279
 
-120 252
+120 853
 
-128 474
+129 116
 
-137 422
+138 109
 
-147 127
+147 863
 
-157 628
+158 416
 
 14
 
-111 850
+112 409
 
-118 906
+119 501
 
-127 037
+127 672
 
-135 884
+136 563
 
-145 481
+146 208
 
-155 864
+156 643
 
 13
 
-110 984
+111 539
 
-117 559
+118 147
 
-125 600
+126 228
 
-134 346
+135 018
 
-143 834
+144 553
 
-154 101
+154 872
 
 12
 
-109 725
+110 274
 
-116 214
+116 795
 
-124 162
+124 783
 
-132 808
+133 472
 
-142 186
+142 897
 
-152 335
+153 097
 
 11
 
-108 464
+109 006
 
-114 868
+115 442
 
-122 723
+123 337
 
-131 270
+131 926
 
-140 538
+141 241
 
-150 570
+151 323
 
 10
 
-105 519
+106 047
 
-112 522
+113 085
 
-119 366
+119 963
 
-127 680
+128 318
 
-136 697
+137 380
 
-146 453
+147 185
 
 9
 
-102 574
+103 087
 
-109 380
+109 927
 
-116 010
+116 590
 
-124 089
+124 709
 
-132 852
+133 516
 
-142 334
+143 046
 
 8
 
-99 629
+100 127
 
-106 240
+106 771
 
-112 655
+113 218
 
-120 499
+121 102
 
-129 011
+129 656
 
-138 218
+138 909
 
 7
 
-96 687
+97 170
 
-103 097
+103 612
 
-110 095
+110 645
 
-116 911
+117 496
 
-125 169
+125 795
 
-134 103
+134 774
 
 6
 
-94 536
+95 009
 
-99 956
+100 456
 
-106 739
+107 273
 
-113 322
+113 889
 
-121 325
+121 932
 
-129 986
+130 636
 
 5
 
-91 595
+92 053
 
-96 818
+97 302
 
-103 382
+103 899
 
-110 527
+111 080
 
-117 482
+118 069
 
-125 866
+126 495
 
 4
 
-88 648
+89 091
 
-94 469
+94 941
 
-100 028
+100 528
 
-106 936
+107 471
 
-113 641
+114 209
 
-121 749
+122 358
 
 Minimum
 
 3
 
-85 705
+86 134
 
-91 327
+91 784
 
-96 672
+97 155
 
-103 350
+103 867
 
-110 590
+111 143
 
-117 633
+118 221
 
 Anlaufstufen
 
 2
 
-82 760
+83 174
 
-88 185
+88 626
 
-94 109
+94 580
 
-99 758
+100 257
 
-106 749
+107 283
 
-113 517
+114 085
 
 1
 
-79 815
+80 214
 
-85 047
+85 472
 
-90 754
+91 208
 
-96 168
+96 649
 
-102 905
+103 420
 
-110 193
+110 744
 
 10
