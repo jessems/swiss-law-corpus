@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.31.2"
 title: "RÈGLEMENT de l'examen professionnel en vue de l'obtention du certificat cantonal d'aptitudes et du diplôme pour licence"
 lang: "fr"
-version: "2016-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5ac8038f-ca9b-489d-ba16-f45949c359a7/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c4753a5b-26b5-4300-8ec0-9530cac3b21b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19402"
 format: "portal-html"
 ---
@@ -91,79 +91,85 @@ arrête
 
 <sup>1</sup> Le programme complet des cours comprend les modules suivants :
 
-Module A : Prescriptions d'hygiène
+a. Module A : Prescriptions d'hygiène
 
-législation sur les denrées alimentaires et hygiène,
+1. législation sur les denrées alimentaires et hygiène,
 
-achat, stockage, entretien, nettoyage, gestion des déchets en cuisine et au service.
+2. achat, stockage, entretien, nettoyage, gestion des déchets en cuisine et au service.
 
-Module B : Droit des établissements et préventions
+b. Module B : Droit des établissements et préventions
 
-loi sur les auberges et les débits de boissons (LADB),
+1. Module B1 Droit des établissements
 
-législation fédérale sur l'alcool,
+1.1. loi sur les auberges et les débits de boissons (LADB),
 
-loi fédérale sur les produits stupéfiants,
+2. Module B2 Préventions
 
-prévention des incendies,
+2.1. législation fédérale sur l'alcool,
 
-prévention des brigandages et incivilités,
+2.2. loi fédérale sur les produits stupéfiants,
 
-prévention du bruit et gestion du voisinage,
+2.3. prévention des incendies,
 
-prévention des risques liés à la consommation d'alcool.
+2.4. prévention des brigandages et incivilités,
 
-Module C : Connaissances générales de droit
+2.5. prévention du bruit et gestion du voisinage,
 
-connaissances générales de droit, contrats,
+2.6. prévention des risques liés à la consommation d'alcool.
 
-droit du travail,
+c. Module C : Connaissances générales de droit
 
-police des étrangers et lutte contre le travail illicite,
+1. Module C1 Connaissances générales de droit
 
-décomptes de salaires et assurances sociales,
+1.1. connaissances générales de droit, contrats,
 
-bail à loyer et reprise d'établissement.
+1.2. bail à loyer et reprise d'établissement,
 
-Module D : Comptabilité
+2. Module C2 Droit du travail et assurances sociales
 
-prescriptions légales et bases comptables, TVA, indices et caractéristiques de gestion.
+2.1. droit du travail, police des étrangers et lutte contre le travail illicite,
 
-Module E : Connaissances générales de l'alimentation et des produits
+2.2. décomptes de salaires et assurances sociales.
 
-principes et tendances alimentaires,
+d. Module D : Comptabilité
 
-connaissances des produits du terroir vaudois,
+1. prescriptions légales et bases comptables, TVA, indices et caractéristiques de gestion.
 
-mise en valeur et transformation des produits du terroir vaudois.
+e. Module E : Connaissances générales de l'alimentation et des produits
 
-Module F : Conduite et organisation d'un établissement
+1. principes et tendances alimentaires,
 
-marketing et communication,
+2. connaissances des produits du terroir vaudois,
 
-gestion de l'exploitation et du personnel,
+3. mise en valeur et transformation des produits du terroir vaudois.
 
-structure de l'offre et des prix,
+f. Module F : Conduite et organisation d'un établissement
 
-développement durable et organisation d'un établissement.
+1. marketing et communication,
 
-Module G : Vente, service et tourisme
+2. gestion de l'exploitation et du personnel,
 
-connaissances du service,
+3. structure de l'offre et des prix,
 
-connaissances des boissons,
+4. développement durable et organisation d'un établissement.
 
-comportement envers le client,
+g. Module G : Vente, service et tourisme
 
-le tourisme : offre, demande, tendances et opportunités.
+1. connaissances du service,
 
-Module H : Cuisine
+2. connaissances des boissons,
 
-infrastructures dans le domaine de la cuisine, réception de la marchandise, entretien et nettoyage,
+3. comportement envers le client,
 
-connaissances de la cuisine,
+4. le tourisme : offre, demande, tendances et opportunités.
 
-calcul d'un menu.
+h. Module H : Cuisine
+
+1. infrastructures dans le domaine de la cuisine, réception de la marchandise, entretien et nettoyage,
+
+2. connaissances de la cuisine,
+
+3. calcul d'un menu.
 
 <sup>2</sup> Conformément aux exigences du droit du travail, toutes les entreprises qui cotisent aux assurances accident et maladie des employés doivent mettre en place un concept de sécurité. Un cours de "Personne de Contact pour la Sécurité au Travail" (PCST) est organisé par l'association. Aucun examen ne doit être passé.
 
@@ -199,11 +205,11 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 <sup>1</sup> En fonction du type de licence que le candidat souhaite obtenir, l'examen doit porter sur les modules suivants :
 
-| Types de licences |  |  |  |  |  | Modules |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Discothèque, night-club, salon de jeux, hôtel, café-restaurant, café-bar, gite rural, table d'hôtes, chalet d'alpage, tea-room, traiteur et bar à café |  |  |  |  |  | A |  | B |  | C |  | D |  | E |  |
-| Caveau |  |  |  |  |  | A |  | B |  |  |  |  |  |  |  |
-| Buvette |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |
+- a. Discothèque, night-club, salon de jeux, hôtel, café-restaurant, café-bar, gîte rural, table d'hôtes, chalet d'alpage, tea-room, traiteur et bar à café : les modules A, B, C, D, E ;
+- b. Discothèque et night-club sans restauration : les modules A, B, C, D ;
+- c. Restauration mobile : les modules A, B1, C2 ;
+- d. Caveau : les modules A, B ;
+- e. Buvette : le module B.
 
 ###### Art. 16 Emolument d'inscription à l'examen
 
@@ -225,48 +231,34 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 - a. les titulaires de diplômes d'écoles hôtelières suisses, ainsi que les titulaires d'un certificat de tenancier d'établissement délivré par un autre canton et reconnu équivalent par le département ;
 - b. les titulaires de toutes formations, analogues aux diplômes d'écoles hôtelières suisses, reconnues par le Secrétariat d'Etat à la formation, à la recherche et à l'innovation (SEFRI) ;
-- c. les titulaires d'une formation exceptionnelle et différente de celles des lettres précitées ;
-- d. les personnes concernées par les articles 21 et 22 du présent règlement ;
+- c. les titulaires d'une formation profesionnelle exceptionnelle et différente de celles des lettres précitées, ou répondant aux conditions définies par l'article 20 alinéa 4 in fine du présent règlement ;
+- d. les personnes concernées par l'article 19 du présent règlement ;
 - e. les personnes qui reprennent un caveau ou une buvette (art.13, litt. c et 15 de la loi).
+- f. les titulaires d'un brevet fédéral ou d'un diplôme de formation supérieure dans les métiers de bouche.
 
 ###### Art. 19 Conjoint survivant ou partenaire[^6]
 
-<sup>1</sup> La personne qui a collaboré activement, pendant les trois ans au moins qui ont précédé le décès de son conjoint ou de son partenaire enregistré, à l'exploitation de l'établissement tenu par celui-ci, doit suivre les cours et passer l'examen sur les modules B et/ou E uniquement.
+<sup>1</sup> La personne qui a collaboré activement, pendant les trois ans au moins qui ont précédé le décès de son conjoint ou de son partenaire enregistré, à l'exploitation de l'établissement tenu par celui-ci, doit suivre les cours et passer l'examen sur le module B uniquement.
 
 ###### Art. 20 Dispenses du cours et de l'examen[^7]
 
-<sup>1</sup> Le département octroie les dispenses de cours et d'examen.
+<sup>1</sup> Le département octroie les dispenses de cours et d'examen, dont les modalités sont définies dans une directive.
 
 <sup>2</sup> Sont partiellement dispensés du cours et de l'examen obligatoires pour la reprise d'un établissement :
 
-- a. les titulaires de diplômes d'écoles hôtelières suisses reconnues, ainsi que les titulaires d'un certificat GastroSuisse ou de tenancier d'établissement délivré par un autre canton et reconnu équivalent par le département : ils doivent uniquement suivre les cours et subir l'examen sur les modules B et E ;
-- b. les titulaires de toutes formations analogues à l'alinéa 2 lettre a et reconnues par le SEFRI : ils doivent uniquement suivre les cours et subir l'examen sur les modules B et E ;
-- c. les titulaires d'un brevet fédéral ou d'un diplôme de formation supérieure dans les métiers de bouche : ils doivent uniquement suivre les cours et subir l'examen sur les modules B et E ;
-- d. les titulaires du brevet ou du diplôme de paysanne ou d'un titre reconnu équivalent par le département : ils doivent uniquement suivre les cours et subir l'examen sur les modules B et E ;
-- e. les titulaires d'un certificat fédéral de capacité ou d'une attestation fédérale de capacité dans les métiers de bouche : ils doivent uniquement suivre les cours et subir l'examen sur les modules B, C, D et E.
+- a. les titulaires de diplômes d'écoles hôtelières suisses reconnues, ainsi que les titulaires d'un certificat GastroSuisse ou de tenancier d'établissement délivré par un autre canton et reconnu équivalent par le département ;
+- b. les titulaires de toutes formations analogues à l'alinéa 2 lettre a et reconnues par le SEFRI ;
+- c. les titulaires d'un brevet fédéral ou d'un diplôme de formation supérieure dans les métiers de bouche ;
+- d. les titulaires du brevet ou du diplôme de paysanne ou d'un titre reconnu équivalent par le département ;
+- e. les titulaires d'un certificat fédéral de capacité ou d'une attestation fédérale de capacité dans les métiers de bouche.
 
 <sup>3</sup> En cas de dispense de l'examen sur un module au sens de l'alinéa 2, le module dispensé pourra être attesté par le département, si nécessaire.
 
-###### Art. 21 Autres dispenses et expériences professionnelles[^8]
+<sup>4</sup> Le département peut également accorder des dispenses de cours et d'examen à des personnes qui sont au bénéfice d'une formation professionnelle différente de celles mentionnées à l'alinéa 2 ou d'une expérience professionnelle exceptionnelle. Dans ce dernier cas, le département peut compléter son dossier de demande de dispense en exigeant des renseignements complémentaires, notamment un extrait du registre du commerce, des attestations de paiement d'assurances sociales AVS et LPP, etc.
 
-<sup>1</sup> Le département peut accorder d'autres dispenses de cours et d'examen à :
+###### Art. 21 …[^8]
 
-- a. des personnes qui sont au bénéfice d'un diplôme d'une école hôtelière ou d'un certificat de tenancier d'établissement délivré par un autre canton ou d'une formation professionnelle différente de celles mentionnées à l'article précédent ;
-- b. des personnes qui ont exercé une activité d'hôtellerie ou de restauration selon les modalités suivantes :
-  - 1. activité pendant trois années consécutives à titre indépendant ou en qualité de dirigeant d'entreprise. Cette activité ne doit pas avoir pris fin depuis plus de dix ans à la date du dépôt de la demande de licence ;
-  - 2. activité pendant deux années consécutives à titre indépendant ou en qualité de dirigeant d'entreprise, lorsque le requérant prouve qu'il a reçu, pour l'activité en question, une formation préalable sanctionnée par un certificat reconnu par le canton ou un état ou jugée pleinement valable par un organisme professionnel compétent ;
-  - 3. activité pendant deux années consécutives à titre indépendant ou en qualité de dirigeant d'entreprise, lorsque le requérant prouve qu'il a exercé à titre salarié l'activité en question pendant trois ans au moins. Cette activité ne doit pas avoir pris fin depuis plus de dix ans à la date du dépôt de la demande de licence ;
-  - 4. activité pendant trois années consécutives à titre salarié, lorsque le requérant prouve qu'il a reçu, pour l'activité en question, une formation préalable sanctionnée par un certificat reconnu par un canton ou un Etat ou jugée pleinement valable par un organisme professionnel compétent.
-
-<sup>2</sup> Le département peut exiger tous les renseignements complémentaires nécessaires, notamment un extrait du registre du commerce, les attestations d'assurances sociales AVS et LPP, etc.
-
-###### Art. 22 Définition du dirigeant d'entreprise[^9]
-
-<sup>1</sup> Est considérée comme exerçant une activité de dirigeant d'entreprise, au sens de l'article 21, alinéa 1, lettre b, toute personne ayant exercé dans une entreprise de la branche professionnelle correspondante :
-
-- a. soit la fonction de dirigeant d'une entreprise ou d'une succursale ;
-- b. soit la fonction d'adjoint au propriétaire ou au dirigeant d'une entreprise, si cette fonction implique une responsabilité correspondant à celle du propriétaire ou du dirigeant représenté ;
-- c. soit la fonction de cadre supérieur chargé de tâches commerciales et/ou techniques et responsable d'un ou de plusieurs départements de l'entreprise.
+###### Art. 22 …[^9]
 
 ###### Art. 23 Préavis de la commission d'examen
 
@@ -296,7 +288,7 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 | 2,5 |  | très faible |  | prestations nettement insuffisantes |
 | 2 |  | mauvais |  | erreurs graves ; incomplet |
 | 1,5 |  | très mauvais |  | erreurs très graves |
-| 1 |  | nul |  | sans valeur ou tâche non effectuée |
+| 1 |  | nul |  | sans valeur ou tâche non effectuée ou tricherie |
 
 <sup>2</sup> Des notes autres que celles mentionnées à l'alinéa 1 ne sont pas valables.
 
@@ -322,7 +314,7 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 <sup>2</sup> L'examen est considéré comme partiellement réussi, lorsque le candidat a obtenu une note moyenne inférieure à 4,0 dans un module ou dans plusieurs modules. L'intéressé n'est pas tenu de refaire les cours mais doit repasser un examen sur toutes les branches du module ou des modules insuffisants, sous réserve de l'article 35 du présent règlement.
 
-###### Art. 29 Elimination[^11]
+###### Art. 29 Troisième échec[^11]
 
 <sup>1</sup> Le candidat qui a subi trois échecs ne peut pas se représenter à l'examen sur le module échoué avant un délai de deux ans, à compter du dernier échec. Il peut toutefois suivre une nouvelle fois le cours sur le module échoué durant le délai de 2 ans, mais au plus tôt 3 mois avant la fin du délai de 2 ans.
 
@@ -366,6 +358,8 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 <sup>3</sup> Le candidat qui a échoué à l'examen selon l'ancien droit ne peut, à partir du 1er juillet 2016, le repasser qu'après avoir suivi les cours sur les modules obligatoires complémentaires D et E, au vu du nouveau droit.
 
+<sup>4</sup> Les prétendants à une licence particulière de restauration mobile disposent d'un délai à fin décembre 2019 pour suivre les cours et passer les examens des modules définis à l'article 15 du présent règlement.
+
 ###### Art. 36 Disposition abrogatoire
 
 <sup>1</sup> Le règlement du 22 novembre 2006 de l'examen professionnel en vue de l'obtention du certificat cantonal d'aptitudes et du diplôme pour licence d'établissement ou autorisation simple est abrogé.
@@ -376,14 +370,14 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 [^1]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
 [^2]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^3]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 3 du 09.09.2026 (Modification Al. 1, a, 1-2; entrée en vigueur au 09.09.2026)
-[^4]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 2 du 15.01.2025 (Introduction Art. 11a; entrée en vigueur au 01.03.2025; Modification Al. 1, d; entrée en vigueur au 01.03.2025)
-[^5]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018)
-[^6]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018)
-[^7]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018)
-[^8]: Historique: Modif. 1 du 20.12.2017 (Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Abrogation Art. 21; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018)
-[^9]: Historique: Modif. 1 du 20.12.2017 (Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Abrogation Art. 22; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018)
-[^10]: Historique: Modif. 1 du 20.12.2017 (Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018)
-[^11]: Historique: Modif. 1 du 20.12.2017 (Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Modification Al. t; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 4; entrée en vigueur au 01.01.2018)
+[^3]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 3 du 09.09.2026 (Modification Al. 1, a, 1-2; entrée en vigueur au 09.09.2026)
+[^4]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 2 du 15.01.2025 (Introduction Art. 11a; entrée en vigueur au 01.03.2025; Modification Al. 1, d; entrée en vigueur au 01.03.2025)
+[^5]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^6]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^7]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^8]: Historique: Modif. 1 du 20.12.2017 (Abrogation Art. 21; entrée en vigueur au 01.01.2018)
+[^9]: Historique: Modif. 1 du 20.12.2017 (Abrogation Art. 22; entrée en vigueur au 01.01.2018)
+[^10]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^11]: Historique: Modif. 1 du 20.12.2017 (Modification Al. t; entrée en vigueur au 01.01.2018)
 [^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^13]: Historique: Modif. 1 du 20.12.2017 (Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^13]: Historique: Modif. 1 du 20.12.2017 (Introduction Al. 4; entrée en vigueur au 01.01.2018)
