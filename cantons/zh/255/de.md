@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "255"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-11-01"
-source: "https://zh.odat.ch/cc/255-078.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/255-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21966"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -29,7 +29,7 @@ Der Regierungsrat beschliesst:
 - e. Waldabstandslinien gemäss § 66 PBG[^3],
 - f. Waldgrenzen im Sinne von Art. 13 des Bundesgesetzes über den Wald[^4].
 
-<sup>2</sup> Bei kommunalen Festsetzungen bestätigt der Gemeinderat, im übrigen die zuständige kantonale Amtsstelle die Richtigkeit der Übertragung in die amtliche Vermessung.
+<sup>2</sup> Bei kommunalen Festsetzungen bestätigt der Gemeindevorstand[^5], im Übrigen die zuständige kantonale Amtsstelle die Richtigkeit der Übertragung in die amtliche Vermessung.
 
 <sup>3</sup> Das Amt für Raumordnung und Vermessung regelt die Datenbeschreibung und die Anforderungen an die Genauigkeit und Zuverlässigkeit der Daten.
 
@@ -39,3 +39,4 @@ Der Regierungsrat beschliesst:
 [^2]: Aufgehoben durch RRB vom 27. Juni 2012 (OS 67, 340; ABl 2012-07-13). In Kraft seit 1. November 2012.
 [^3]: LS 700.1.
 [^4]: SR 921.0.
+[^5]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
