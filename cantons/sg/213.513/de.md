@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2017"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2018"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/75101/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/75102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Lohnansätze für die Volksschul-Lehrpersonen
-im Jahr 2017
-vom 6. Dezember 2016 (Stand 1. Januar 2017)
+im Jahr 2018
+vom 5. Dezember 2017 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,17 +26,17 @@ Art. 1
 
 Lohnansätze
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2017 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2018 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
 1
 2
 
 sGS 213.51.
-Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2017 (SchBl 2017, Nr. 1); im Amtsblatt
-veröffentlicht am 27. Dezember 2016, ABl 2016, 3663 ff.; in Vollzug ab 1. Januar 2017.
+Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2018 (SchBl 2018, Nr. 1); im Amtsblatt
+veröffentlicht am 18. Dezember 2017, ABl 2017, 3699 ff.; in Vollzug ab 1. Januar 2018.
 
-nGS 2017-002
+nGS 2018-005
 
 213.513
 
@@ -48,16 +48,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2017-002
+2018-005
 
 Erlassdatum Vollzugsbeginn
-06.12.2016
-01.01.2017
+05.12.2017
+01.01.2018
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-06.12.2016
-01.01.2017
+05.12.2017
+01.01.2018
 
 2
 
@@ -68,12 +68,12 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2017-002
+2018-005
 
 213.513
 Anhang
 
-Lohnansätze der Volksschul-Lehrpersonen im Jahr 2017
+Lohnansätze der Volksschul-Lehrpersonen im Jahr 2018
 1. Jahreslohn (inkl. 13. Monatslohn)
 Oberstufe
 Integrierte
@@ -136,33 +136,7 @@ Kindergarten oder Regelklasse)
 (*mit Lehrdiplom für
 Kindergarten oder Regelklasse)
 
-71'923.60
-75'404.35
-78'884.90
-78'884.90
-82'131.90
-85'380.20
-88'628.70
-91'877.10
-95'125.45
-95'125.45
-95'125.45
-95'125.45
-98'141.55
-101'157.80
-104'174.05
-107'190.20
-110'206.30
-110'206.30
-110'206.30
-110'206.30
-110'206.30
-111'366.05
-112'641.90
-113'801.60
-114'962.75
-116'238.65
-117'398.40
+1) 71'923.60
 
 80'044.65
 82'944.75
@@ -216,6 +190,38 @@ Kindergarten oder Regelklasse)
 136'308.30
 136'887.45
 
+1) 75'404.35
+
+78'884.90
+78'884.90
+82'131.90
+85'380.20
+88'628.70
+91'877.10
+95'125.45
+95'125.45
+95'125.45
+95'125.45
+98'141.55
+101'157.80
+104'174.05
+107'190.20
+110'206.30
+110'206.30
+110'206.30
+110'206.30
+110'206.30
+111'366.05
+112'641.90
+113'801.60
+114'962.75
+116'238.65
+117'398.40
+
+1)	Seit 1. August 2016 wird der Lohn für Junglehrpersonen (Kindergarten und Primarschule)
+
+der LK 1 und 2 auf den Betrag der LK 3 erhöht.
+
 213.513
 2. Lohnzulagen
 Klassenlehrerzulage Kindergarten / Primarschule
@@ -234,4 +240,4 @@ für in der Schweiz wohnhafte Kinder:
 – Ausbildungszulage3'000.—
 Geburtszulage1'360.—
 4. Ausserordentliche Leistungsprämien
-Für ausserordentliche Leistungsprämien stehen 0,3 Prozent der Lohnsumme der Lehrpersonen der Volksschule, einschliesslich Arbeitgeberbeiträge an die Personalversicherungen, zur Verfügung. Massgebend ist die Rechnung 2016.
+Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2017.
