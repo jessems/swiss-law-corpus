@@ -1,23 +1,23 @@
 ---
 jurisdiction: "TI"
 number: "640.210"
-title: "Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2016"
+title: "Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2018"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/129561/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129566/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23054"
 format: "pdf"
 ---
 
-10.2.2.1.4
+640.210
+
 Decreto esecutivo
 concernente l’imposizione delle persone fisiche
-valido per il periodo fiscale 2016
-(del 15 dicembre 2015)
+valido per il periodo fiscale 2018
+(del 7 dicembre 2017)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la Legge tributaria del 21 giugno 1994 (denominata qui di seguito LT) e in particolare
-l’articolo 322 LT;
+vista la legge tributaria del 21 giugno 1994 (di seguito LT) e in particolare l’articolo 322 LT;
 decreta:
 Reddito da sostanza immobiliare; valore locativo
 (art. 20 LT)
@@ -27,8 +27,8 @@ stesso genere nella medesima posizione.
 2Il valore locativo delle abitazioni primarie corrisponde mediamente al 60-70% del valore di
 mercato della pigione; in mancanza di altri elementi utili al suo calcolo, esso corrisponde, di
 regola, al 90% del valore di reddito determinato dall’Ufficio di stima nella decisione di stima.
-Deduzione delle spese professionali per
-attività lucrativa dipendente (art. 25 LT)
+Deduzione delle spese professionali
+per attività lucrativa dipendente (art. 25 LT)
 a) Principio
 1Il contribuente con attività lucrativa dipendente può dedurre le spese necessarie al
 Art. 2
@@ -52,8 +52,7 @@ le spese del mezzo pubblico disponibile.
 2Eccezionalmente, se nessun mezzo pubblico è a disposizione o se il contribuente non può
 servirsene (es. infermità, distanza notevole dalla più vicina fermata, orario sfavorevole, ecc.) è
 ammessa una deduzione fino a 40 cts. il km per le motociclette con targa di controllo su fondo
-bianco e 70 cts. per le automobili (limitatamente a percorrenze fino a 15’000 km) rispettivamente
-65 cts. (per la parte di percorrenza che eccede i 15’000 km).
+bianco e 60 cts. per le automobili.
 3La deduzione per il tragitto di andata e ritorno a mezzogiorno non può in ogni caso superare
 quella massima ammessa per i pasti consumati fuori casa (fr. 15.– al giorno o
 fr. 3’200.– l’anno).
@@ -66,13 +65,15 @@ relativa deduzione è ammessa se il luogo di lavoro è a notevole distanza da qu
 oppure quando, per le condizioni imposte dall’attività professionale, la pausa per i pasti è tale da
 non permettere al contribuente di rientrare a domicilio.
 2La deduzione è stabilita come segue:
-
-a)
-
-se il contribuente rientra ogni giorno al domicilio, per ogni pasto principale consumato fuori
+a) se il contribuente rientra ogni giorno al domicilio, per ogni pasto principale consumato fuori
 casa: fr. 15.– il giorno o fr. 3’200.– l’anno se i pasti a mezzogiorno sono consumati
 regolarmente fuori casa;
-b) se il contribuente soggiorna al luogo di lavoro durante i giorni lavorativi ma rientra
+1
+
+640.210
+b)
+
+se il contribuente soggiorna al luogo di lavoro durante i giorni lavorativi ma rientra
 regolarmente al proprio domicilio fiscale il fine settimana, per ogni pasto consumato fuori
 casa: fr. 15.–, vale a dire fr. 30.– il giorno o fr. 6’400.– l’anno se le medesime circostanze
 sussistono tutto l’anno.
@@ -90,16 +91,16 @@ d) Spese supplementari di alloggio
 Art. 5
 luogo di lavoro quando il contribuente vi soggiorna durante i giorni lavorativi ma rientra
 regolarmente al proprio domicilio fiscale il fine settimana.
-2È ammessa la deduzione dell’effettivo costo fino a un massimo di fr. 800.-- per l’affitto di una
-camera e dell’effettivo costo fino a un massimo di fr. 1’000.-- per l’affitto di un monolocale o di un
+2È ammessa la deduzione dell’effettivo costo fino a un massimo di fr. 800.– per l’affitto di una
+camera e dell’effettivo costo fino a un massimo di fr. 1’000.– per l’affitto di un monolocale o di un
 appartamento munito di cucina e, a titolo di spese di trasporto, le spese per il rientro regolare al
 domicilio fiscale oltre a quelle stabilite dall’art. 3 per il trasporto dalla propria abitazione al luogo di
 lavoro.
 e) Lavoro a turni o notturno
 1Il contribuente che svolge un lavoro a turni o di notte può dedurre per ogni giorno di
 Art. 6
-lavoro a turni o di notte di almeno 8 ore consecutive: fr. 15.-- oppure fr. 3’200.-- l’anno se il lavoro
-a turni o di notte è svolto tutto l’anno e se la spesa è effettivamente sostenuta; questa deduzione
+lavoro a turni o di notte di almeno 8 ore consecutive: fr. 15.– oppure fr. 3’200.– l’anno se il lavoro a
+turni o di notte è svolto tutto l’anno e se la spesa è effettivamente sostenuta; questa deduzione
 non può essere cumulata con quelle per spese supplementari per doppia economia domestica
 previste dall’art. 4.
 2Il totale dei giorni di lavoro a turni o notturno deve essere attestato dal datore di lavoro nel
@@ -113,11 +114,11 @@ professione che sono sopportate dal contribuente per l’acquisto di attrezzi e 
 (compresi hard- e software), di riviste e libri specializzati, per l’uso di una camera privata a scopi
 professionali, per abiti di lavoro, per l’usura particolare delle scarpe e degli abiti di lavoro, per
 lavori pesanti, ecc.
-2La relativa deduzione è ammessa nella misura complessiva di fr. 2’500.-- l’anno oppure delle
+2La relativa deduzione è ammessa nella misura complessiva di fr. 2500.– l’anno oppure delle
 spese effettive; in quest’ultimo caso devono essere giustificate la totalità delle spese e la loro
 necessità professionale.
-3La deduzione complessiva del capoverso 2 è dimezzata se l’attività lucrativa dipendente è
-esercitata per meno di 6 mesi all’anno o con un grado di occupazione inferiore al 50%.
+3La deduzione complessiva del capoverso 2 è dimezzata se l’attività lucrativa dipendente è esercitata
+per meno di 6 mesi all’anno o con un grado di occupazione inferiore al 50%.
 g) Attività accessoria
 1Per l’esercizio di un’attività lucrativa accessoria occasionale dipendente e in
 Art. 8
@@ -125,13 +126,16 @@ sostituzione delle spese professionali ammesse dagli articoli precedenti è acco
 deduzione complessiva di fr. 800.– l’anno.
 2Se, in luogo della deduzione complessiva del capoverso 1, il contribuente fa valere spese più
 elevate, la totalità delle spese effettive e la loro necessità professionale devono essere giustificate.
-
 Deduzione delle spese professionali
 per attività lucrativa indipendente (art. 26 LT)
 Art. 9
 Le spese di formazione a fini professionali che non sono considerate come spese
 aziendali e professionali giustificate possono, se ne adempiono le condizioni, rientrare nelle
 deduzioni generali ai sensi dell’art. 32 cpv. 1 lett. n LT.
+
+2
+
+640.210
 Spese di formazione a fini professionali
 (art. 32 cpv. 1 lett. n LT)
 Art. 10
@@ -139,7 +143,7 @@ Per spese di formazione a fini professionali si intendono le spese che permetton
 contribuente di mantenere il suo posto di lavoro, di avanzare professionalmente o che sfociano in
 una qualifica professionale che permette di esercitare una nuova attività lucrativa dipendente o
 indipendente oppure di riprenderne una già esercitata precedentemente. Le spese di formazione a
-fini professionali includono le spese di formazione e perfezionamento, nonché le spese di
+fini professionali includono le spese di formazione e di formazione continua, nonché le spese di
 riqualificazione riguardanti l’attività professionale.
 Deduzione per figli agli studi (art. 34 LT)
 1Per ogni figlio fino al 28.mo anno di età, al cui sostentamento il contribuente provvede
@@ -174,26 +178,21 @@ fonte conformemente agli articoli 106 e seguenti LT e alle direttive federali in
 1. Contributi AVS /AI /IPG
 2. Contributi AD
 
-3. Contributi AINP
-
 5.125% del salario lordo
 1.10% del salario lordo fino a
 fr. 148’200.– (massimo fr. 1’630.20)
 0.50% del salario lordo da fr. 148’201.–
+3. Contributi AINP
 1.30% del salario lordo,
 al massimo fr. 1’638.–
-5.50% del salario lordo
-
-4. Contributi alla previdenza
-professionale (2° pilastro)
+4. Contributi alla previdenza professionale 5.50% del salario lordo
+(2° pilastro)
 5. Deduzione per premi assicurativi e
-2.50%
+2.50% del salario lordo per le persone
+sole (massimo fr. 5’200.–)
 interessi sui capitali a risparmio (esclusi i
 frontalieri con rientro giornaliero)
 3%
-
-del salario lordo per le persone
-sole (massimo fr. 5’200.–)
 del salario lordo per i coniugi
 (massimo fr. 10’500.–)
 3.25% del salario lordo per i coniugi
@@ -202,54 +201,54 @@ con 1 figlio (massimo fr. 10’500.–)
 con 2 figli o più (massimo fr. 10’500.–)
 6. Deduzione per spese professionali
 fr. 5’800.– per frontalieri con rientro giornaliero
-(spese di trasporto, per pasti fuori
-con un solo reddito
-domicilio e per le altre spese necessarie fr. 10’600.– per frontalieri con rientro giornaliero
-alla professione)
+(spese di trasporto, per pasti fuori domicilio con un solo reddito
+e per le altre spese necessarie alla
+fr. 10’600.– per frontalieri con rientro giornaliero
+professione)
 coniugati con doppio reddito
-
-7. Deduzione per coniugi con doppio
-reddito
-8. Deduzione per figli
-
 fr. 4’600.– per gli altri contribuenti con un solo
 reddito
 fr. 8’200.– per gli altri contribuenti coniugati con
 doppio reddito
+7. Deduzione per coniugi con doppio
 fr. 7’700.–
-fr. 11’100.–per figlio
-
+reddito
+8. Deduzione per figli
+fr. 11’100.– per figlio
 3Il moltiplicatore comunale per i frontalieri con rientro giornaliero è del 100%.
 4Il moltiplicatore medio comunale per gli altri contribuenti è dell’80%.
 
+3
+
+640.210
+
 Restituzione dell’imposta alla fonte
-(art. 247 cpv. 1a LT)
+(art. 247 cpv. 1bis LT)
 Art. 13
 Non si procede alla restituzione dell’imposta alla fonte versata in eccedenza se questa
-è inferiore o uguale a fr. 20.-.
+è inferiore o uguale a fr. 20.–.
 Tassazione ordinaria sostitutiva (art. 113 LT)
 Art. 14
 La tassazione ordinaria sostitutiva viene eseguita quando i proventi lordi assoggettati
 all’imposta alla fonte del contribuente o del suo coniuge vivente in comunione domestica con lui
 con domicilio o dimora fiscale in Svizzera superano singolarmente, nel corso di un anno civile,
 l’importo di fr. 120’000.–.
-bis
-
-Partner registrati (art. 8 cpv. 1 LT)
+Partner registrati (art. 8 cpv. 1bis LT)
 Art. 15
 Per l’attuazione del presente decreto esecutivo, ai partner registrati si applicano per
 analogia le disposizioni dello statuto dei coniugi.
-Riparto intercomunale dell’imposta alla
-fonte dei frontalieri con rientro giornaliero
-bis
-(art. 277 cpv. 3 LT)
+Riparto intercomunale dell’imposta
+alla fonte dei frontalieri con rientro giornaliero
+(art. 277 cpv. 3bis LT)
 Art. 16
 Per i frontalieri con rientro giornaliero si dà luogo al riparto comunale dell’imposta alla
 fonte in caso di cambiamento temporaneo del Comune di lavoro, quando la durata del
 cambiamento temporaneo è superiore a 30 giorni.
 Entrata in vigore
 Art. 17
-Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore il 1° gennaio 2016.
+Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1°
+gennaio 2018.
 
-Pubblicato nel BU 2015, 577.
+Pubblicato nel BU 2017, 427.
+
+4
