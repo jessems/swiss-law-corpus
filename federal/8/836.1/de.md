@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.1
 
 (FLG)1
-vom 20. Juni 1952 (Stand am 1. Januar 2017)
+vom 20. Juni 1952 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 3 Buchstabe b und 64bis
@@ -47,8 +47,8 @@ BBl 1999 6128).
 BBl 1952 I 206
 5
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
-910, 1994 V 921, 1999 4523).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 6
 SR 830.1
 
@@ -113,11 +113,11 @@ FamZG13.14
 2
 
 Eingefügt durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
-910, 1994 V 921, 1999 4523).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Eingefügt durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
-910, 1994 V 921, 1999 4523).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 830.1
 SR 836.2
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
@@ -190,8 +190,8 @@ in Kraft seit 1. Jan. 2009 (AS 2008 131, 2008 6255; BBl 1999 3220, 2000 4784,
 2004 6887 6941).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 350; BBl 1983 IV 205).
 Aufgehoben durch Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887
-6941).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784,
+2004 6887 6941).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
@@ -410,13 +410,13 @@ SR 220
 Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
 Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921,
-1999 4523).
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 831.10
 SR 830.1
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
-910, 1994 V 921, 1999 4523).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Aufgehoben durch Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887
 6941).
@@ -476,15 +476,15 @@ Gemeinden zur Beitragsleistung heranziehen.
 
 SR 831.10
 Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999
-4523).
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 831.10
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
 SR 830.1
 Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
-910, 1994 V 921, 1999 4523).
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Fassung gemäss Ziff. I des BG vom 20. Dez. 1957, in Kraft seit 1. Jan. 1958
 (AS 1958 183; BBl 1957 I 1019).
 Fassung gemäss Ziff. I des BG vom 20. Dez. 1957, in Kraft seit 1. Jan. 1958
@@ -505,10 +505,7 @@ Arbeitnehmer und selbstständigerwerbende Landwirte
 Arbeitnehmer und selbstständigerwerbende Landwirte wird ein Drittel des Fonds
 gemäss Artikel 1 Absatz 1 Buchstabe c des Bundesbeschlusses vom 24. März 194753
 über die Errichtung von besonderen Fonds aus den Einnahmen der zentralen Ausgleichsfonds der Lohn- und Verdienstersatzordnung ausgeschieden.
-2 Die Rückstellung wird durch eine jährliche Einlage geäufnet, die durch den Bun-
-
-desrat festgesetzt wird, mindestens aber 4 Prozent des Bestandes am Jahresanfang
-beträgt.54
+2 Die Rückstellung wird verzinst.54
 3 …55
 
 Art. 2156
@@ -552,15 +549,14 @@ hat. Artikel 85bis Absätze 2 und 3 AHVG59 gilt sinngemäss.60
 8
 
 [AS 63 228, 1954 564. AS 2008 3455 Ziff. I 14].
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1969, in Kraft seit 1. Jan. 1970
-(AS 1970 70 71; BBl 1969 I 1073).
+Fassung gemäss Ziff. I 14 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 Aufgehoben durch Ziff. II 27 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
 seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Fassung gemäss Ziff. II 27 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
-910, 1994 V 921, 1999 4523).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 830.1
 SR 831.10
 Fassung gemäss Anhang Ziff. 114 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
