@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2017-03-15"
-source: "https://www.lexfind.ch/tolv/94011/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/234574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur l'utilisation des forces hydrauliques
 (LcFH)
-du 28.03.1990 (état 15.03.2017)
+du 28.03.1990 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 vu les articles 30, 37 et 44 de la Constitution cantonale;
@@ -47,11 +47,11 @@ dans le canton;
 1
 
 721.8
-c) * la réalisation d'un partenariat entre tous les acteurs concernés en
-prenant en compte les droits des communautés qui disposent de la
-force;
-d) * la réglementation de la procédure et la délimitation des compétences
-à l'intérieur du canton.
+c) *
+
+la réalisation d'un partenariat entre tous les acteurs concernés en prenant en compte les droits des communautés qui disposent de la force;
+d) * la réglementation de la procédure et la délimitation des compétences à
+l'intérieur du canton.
 2
 
 …*
@@ -60,16 +60,17 @@ Art. 2
 
 Application du droit fédéral et compétences
 
-Sous réserve des compétences des communes et de celles expressément attribuées au Grand Conseil, l'exécution de la LFH incombe au
-Conseil d'Etat et au département compétent.
+Sous réserve des compétences des communes et de celles expressément
+attribuées au Grand Conseil, l'exécution de la LFH incombe au Conseil
+d'Etat et au département compétent.
 1
 
-Le Grand Conseil est habilité à donner le consentement du canton aux
-décisions à prendre par le Conseil fédéral en application des articles 6 alinéa 3 et 15 alinéa 1 de la LFH.
+Le Grand Conseil est habilité à donner le consentement du canton aux décisions à prendre par le Conseil fédéral en application des articles 6 alinéa 3
+et 15 alinéa 1 de la LFH.
 2
 
-Le Conseil d'Etat est l'autorité compétente dans les autres cas où, selon
-la LFH, le canton doit être consulté.
+Le Conseil d'Etat est l'autorité compétente dans les autres cas où, selon la
+LFH, le canton doit être consulté.
 3
 
 Art. 2a *
@@ -78,8 +79,9 @@ Réserve de la loi sur les subventions
 
 Les dispositions de la loi cantonale sur les subventions du 13 novembre
 1995 sont applicables directement et dans leur intégralité aux subventions
-prévues par le présent texte légal. Les dispositions de ce dernier demeurent applicables dans la mesure où elles ne sont pas contraires à la loi
-sur les subventions.
+prévues par le présent texte légal. Les dispositions de ce dernier demeurent
+applicables dans la mesure où elles ne sont pas contraires à la loi sur les
+subventions.
 1
 
 Art. 3
@@ -104,9 +106,8 @@ Rhône et du lac Léman appartient à l'Etat.
 2
 
 721.8
-Celui de disposer des autres eaux publiques, y compris des eaux souterraines, appartient aux communes. Si le régime des eaux souterraines intéresse plusieurs communes, le règlement d'exécution fixe les conditions
-dans lesquelles ces eaux peuvent être utilisées à des fins autres que la
-production d'énergie électrique.
+Celui de disposer des autres eaux publiques, y compris des eaux souterraines, appartient aux communes. Si le régime des eaux souterraines intéresse plusieurs communes, le règlement d'exécution fixe les conditions dans
+lesquelles ces eaux peuvent être utilisées à des fins autres que la production d'énergie électrique.
 2
 
 Demeurent réservées la haute surveillance de la Confédération et, en ce
@@ -128,8 +129,8 @@ Conseil, ceux établis par les communes requièrent une décision du Conseil
 municipal soumise à ratification par l'Assemblée primaire ou le Conseil général et l'approbation du Conseil d'Etat.
 2
 
-Lorsqu'un projet d'auto-utilisation est établi, la commune concernée en informe le département compétent. Sur requête d'une commune, le département compétent peut examiner, dans le cadre d'une procédure préliminaire, les plans des installations de forces hydrauliques à construire en vue
-de déterminer si, dans leur conception générale, elles satisfont à une utilisation rationnelle des forces hydrauliques et sont conformes à l'intérêt public.
+Lorsqu'un projet d'auto-utilisation est établi, la commune concernée en informe le département compétent. Sur requête d'une commune, le département compétent peut examiner, dans le cadre d'une procédure préliminaire,
+les plans des installations de forces hydrauliques à construire en vue de déterminer si, dans leur conception générale, elles satisfont à une utilisation rationnelle des forces hydrauliques et sont conformes à l'intérêt public.
 3
 
 L'approbation du Conseil d'Etat est accordée aux mêmes conditions que
@@ -139,15 +140,12 @@ pour l'octroi d'une concession communale de droits d'eau.
 Art. 6
 
 2. Eaux privées
-a) Utilisation dans l'intérêt général, b) Utilisation par l'ayant
-droit
+a) Utilisation dans l'intérêt général, b) Utilisation par l'ayant droit
 
 Si la force d'un cours d'eau privé ou celle provenant de droits privés grevant un cours d'eau public est nécessaire à la création d'une oeuvre d'utilité
-publique cantonale ou communale, ou si son acquisition est indispensable
-à l'aménagement d'une oeuvre d'intérêt général par une entreprise privée,
-elle peut être expropriée avec les biens-fonds et droits réels nécessaires,
-conformément à la législation cantonale sur les expropriations (art. 19
-LFH).
+publique cantonale ou communale, ou si son acquisition est indispensable à
+l'aménagement d'une oeuvre d'intérêt général par une entreprise privée, elle
+peut être expropriée avec les biens-fonds et droits réels nécessaires, conformément à la législation cantonale sur les expropriations (art. 19 LFH).
 1
 
 3
@@ -174,16 +172,17 @@ Art. 7
 
 Concession de droits d'eau
 
-Les communautés qui disposent de la force peuvent concéder le droit
-d'utiliser les forces hydrauliques d'un cours d'eau du domaine public à un
-tiers par l'octroi d'une concession de droits d'eau.
+Les communautés qui disposent de la force peuvent concéder le droit d'utiliser les forces hydrauliques d'un cours d'eau du domaine public à un tiers
+par l'octroi d'une concession de droits d'eau.
 1
 
 Art. 8
 
 Prospections
 
-Celui qui veut établir un projet d'utilisation d'un cours d'eau en vue d'obtenir une concession peut, moyennant l'autorisation du département compétent, nonobstant l'opposition des intéressés, procéder aux mesurages, piquetages et autres recherches nécessaires, aussi bien dans le lit et sur les
+Celui qui veut établir un projet d'utilisation d'un cours d'eau en vue d'obtenir
+une concession peut, moyennant l'autorisation du département compétent,
+nonobstant l'opposition des intéressés, procéder aux mesurages, piquetages et autres recherches nécessaires, aussi bien dans le lit et sur les
 bords du cours d'eau que sur les biens-fonds touchés par le projet.
 1
 
@@ -216,7 +215,7 @@ général. Les concessions accordées par les communes ne sont valables
 que si elles ont été approuvées par le Conseil d'Etat.
 2
 
-Les droits des tiers et les articles 8 et 38 alinéas 2 et 3 de la LFH sont ré servés.
+Les droits des tiers et les articles 8 et 38 alinéas 2 et 3 de la LFH sont réservés.
 3
 
 Art. 10
@@ -230,7 +229,7 @@ aux concessions interdépendantes délivrées par plusieurs communautés. *
 
 S’il s’agit de mettre en valeur une section de cours d’eau située sur le territoire de plusieurs communes ou, dans une seule et même usine, plusieurs
 sections situées dans des communes différentes et que les communes ne
-puissent s’entendre, le Conseil d’Etat statue, après avoir entendu les com munes. *
+puissent s’entendre, le Conseil d’Etat statue, après avoir entendu les communes. *
 2
 
 3
@@ -245,9 +244,10 @@ Art. 11
 
 Représentation des pouvoirs publics dans les conseils d'administration
 
-Pour représenter les intérêts du canton au sein des sociétés concessionnaires de forces hydrauliques cantonales, le Conseil d'Etat peut, au moment de l'octroi de la concession, se réserver la faculté de désigner un ou
-deux membres du conseil d'administration de la société concessionnaire au
-sens de l'article 762 CO ou de les déléguer avec voix consultative.
+Pour représenter les intérêts du canton au sein des sociétés concessionnaires de forces hydrauliques cantonales, le Conseil d'Etat peut, au moment
+de l'octroi de la concession, se réserver la faculté de désigner un ou deux
+membres du conseil d'administration de la société concessionnaire au sens
+de l'article 762 CO ou de les déléguer avec voix consultative.
 1
 
 Le Conseil d'Etat jouit de la même compétence, après avoir entendu les
@@ -258,17 +258,19 @@ communales de droits d'eau.
 5
 
 721.8
-Les communes peuvent également au moment de l'octroi de la concession se réserver la faculté de désigner un ou deux membres du conseil
-d'administration de la société concessionnaire au sens de l'article 762 CO
-ou de les déléguer avec voix consultative. En cas de concessions interdépendantes, le nombre des membres désignés par l'ensemble des communes concédantes ne peut excéder trois et est réparti proportionnellement aux forces concédées.
+Les communes peuvent également au moment de l'octroi de la concession
+se réserver la faculté de désigner un ou deux membres du conseil d'administration de la société concessionnaire au sens de l'article 762 CO ou de
+les déléguer avec voix consultative. En cas de concessions interdépendantes, le nombre des membres désignés par l'ensemble des communes
+concédantes ne peut excéder trois et est réparti proportionnellement aux
+forces concédées.
 3
 
 Art. 12
 
 Demande de concession
 
-Les demandes pour l'octroi d'une concession de droits d'eau sont adressées aux autorités compétentes désignées à l'article 9 de la présente loi.
-Le projet à déposer avec la demande de concession doit contenir les indications obligatoires suivantes:
+Les demandes pour l'octroi d'une concession de droits d'eau sont adressées aux autorités compétentes désignées à l'article 9 de la présente loi. Le
+projet à déposer avec la demande de concession doit contenir les indications obligatoires suivantes:
 1
 
 a)
@@ -300,7 +302,8 @@ nouveau des concessions de droits d’eau pour des installations existantes. *
 2
 
 Lors d’une demande de renouvellement (anticipé) d’une concession ou
-d’une modification essentielle de la concession, un rapport complet attestant du respect de l’obligation de réaliser les travaux d’entretien et de renouvellement est joint à la demande. *
+d’une modification essentielle de la concession, un rapport complet attestant
+du respect de l’obligation de réaliser les travaux d’entretien et de renouvellement est joint à la demande. *
 3
 
 6
@@ -317,47 +320,46 @@ exigés.
 1
 
 Les documents font l'objet, dans le cadre de cette procédure préliminaire,
-d'une analyse étendue à toutes les procédures spéciales annexes et aux
-autorisations pour lesquelles le canton respectivement la Confédération
-sont compétents; un rapport sur le résultat de cet examen est établi à l'intention de la commune concédante.
+d'une analyse étendue à toutes les procédures spéciales annexes et aux autorisations pour lesquelles le canton respectivement la Confédération sont
+compétents; un rapport sur le résultat de cet examen est établi à l'intention
+de la commune concédante.
 2
 
-La commune qui dispose de la force n'octroie la concession de droits
-d'eau qu'une fois cette procédure préliminaire terminée.
+La commune qui dispose de la force n'octroie la concession de droits d'eau
+qu'une fois cette procédure préliminaire terminée.
 3
 
 Art. 14
 
 Coordination des procédures
 
-Le département chargé des forces hydrauliques est compétent, à l'intérieur de l'administration cantonale, pour coordonner les procédures de la législation spéciale qui doivent être conduites parallèlement à la procédure
-d'octroi respectivement d'approbation des concessions de droits d'eau.
+Le département chargé des forces hydrauliques est compétent, à l'intérieur
+de l'administration cantonale, pour coordonner les procédures de la législation spéciale qui doivent être conduites parallèlement à la procédure d'octroi
+respectivement d'approbation des concessions de droits d'eau.
 1
 
 Art. 15
 
 Enquête publique du projet de concession
 
-Les projets de concession de droits d'eau pour l'octroi de concessions
-cantonales et les demandes d'approbation de concessions communales de
+Les projets de concession de droits d'eau pour l'octroi de concessions cantonales et les demandes d'approbation de concessions communales de
 droits d'eau sont mis à l'enquête publique par le département compétent.
 1
 
-L'enquête publique du projet de concession ou de la demande d'approbation d'une concession ouvre également la procédure pour l'obtention des
-autorisations spéciales annexes.
+L'enquête publique du projet de concession ou de la demande d'approbation d'une concession ouvre également la procédure pour l'obtention des autorisations spéciales annexes.
 2
 
 Art. 16
 
 Procédure d'opposition
 
-Ont qualité pour former opposition auprès du département compétent
-dans le délai de 30 jours dès la publication, toutes personnes touchées par
-le projet et qui possèdent un intérêt digne de protection à ce qu'il soit annulé ou modifié.
+Ont qualité pour former opposition auprès du département compétent dans
+le délai de 30 jours dès la publication, toutes personnes touchées par le projet et qui possèdent un intérêt digne de protection à ce qu'il soit annulé ou
+modifié.
 1
 
-Pendant ce délai, la demande reste déposée, avec toutes les pièces qui
-s'y rapportent, auprès du département compétent respectivement des communes en cause à la disposition de tout intéressé.
+Pendant ce délai, la demande reste déposée, avec toutes les pièces qui s'y
+rapportent, auprès du département compétent respectivement des communes en cause à la disposition de tout intéressé.
 2
 
 7
@@ -368,8 +370,8 @@ Art. 17
 Instruction des oppositions
 
 A l'expiration du délai de dépôt, le département compétent donne connaissance au requérant et à la)aux) commune(s) concédante(s) de toutes les
-oppositions reçues et leur assigne un délai raisonnable pour rechercher
-une solution amiable et, le cas échéant, formuler leurs observations.
+oppositions reçues et leur assigne un délai raisonnable pour rechercher une
+solution amiable et, le cas échéant, formuler leurs observations.
 1
 
 Art. 18
@@ -381,17 +383,17 @@ Les oppositions de droit privé, en tant qu'elles ne peuvent être liquidées à
 l'amiable, sont renvoyées au for civil.
 1
 
-Les oppositions de droit public, y compris celles qui se rapportent aux autorisations fondées sur les lois spéciales, sont tranchées par le Conseil
-d'Etat sous réserve des compétences de la Confédération.
+Les oppositions de droit public, y compris celles qui se rapportent aux autorisations fondées sur les lois spéciales, sont tranchées par le Conseil d'Etat
+sous réserve des compétences de la Confédération.
 2
 
 L'autorité compétente doit, dans sa décision, procéder à la pesée de tous
 les intérêts en présence.
 3
 
-Les dispositions de procédure et de compétence de la présente loi sont
-applicables également aux autorisations de la législation spéciale. Toutes
-les dispositions contraires sont suspendues en cas d'application de la présente loi.
+Les dispositions de procédure et de compétence de la présente loi sont applicables également aux autorisations de la législation spéciale. Toutes les
+dispositions contraires sont suspendues en cas d'application de la présente
+loi.
 4
 
 Art. 19
@@ -402,12 +404,11 @@ Décision sur la demande et sur les oppositions
 Le Conseil d'Etat statue:
 
 a)
-
 b)
 
 s'il s'agit d'oppositions dirigées contre une concession de droits d'eau
-cantonale, en accordant la concession et en fixant les modalités ou
-en la refusant;
+cantonale, en accordant la concession et en fixant les modalités ou en
+la refusant;
 s'il s'agit d'oppositions dirigées contre une concession de droits d'eau
 communale, en accordant son approbation avec des réserves et
 charges éventuelles ou en la refusant.
@@ -432,13 +433,11 @@ concession de forces hydrauliques communales s'il correspond à l'intérêt
 public des communes, des groupements de communes et du canton.
 1
 
-En particulier, un approvisionnement sûr en eau potable doit être sauvegardé. L'approbation est refusée si le projet d'utilisation de la concession
-est contraire à l'intérêt public ou à l'utilisation rationnelle du cours d'eau.
+En particulier, un approvisionnement sûr en eau potable doit être sauvegardé.
 2
 
 L’approbation est refusée si le projet d’utilisation de la concession est
-contraire à l’intérêt public, en particulier aux buts de la présente loi ou à
-l’utilisation rationnelle du cours d’eau. *
+contraire à l’intérêt public, en particulier aux buts de la présente loi ou à l’utilisation rationnelle du cours d’eau. *
 3
 
 Un changement de contrôle économique au sein du concessionnaire est
@@ -449,9 +448,9 @@ Art. 21
 
 Pluralité de demandeurs
 
-Lorsque plusieurs demandes d'utilisation des mêmes chutes se trouvent
-en concurrence, la concession doit être accordée, renouvelée ou octroyée
-à nouveau de préférence à l'entreprise qui assure l'utilisation la plus rationnelle des eaux et préserve les intérêts publics.
+Lorsque plusieurs demandes d'utilisation des mêmes chutes se trouvent en
+concurrence, la concession doit être accordée, renouvelée ou octroyée à
+nouveau de préférence à l'entreprise qui assure l'utilisation la plus rationnelle des eaux et préserve les intérêts publics.
 1
 
 Art. 22
@@ -459,7 +458,8 @@ Art. 22
 Coordination avec le canton *
 
 Pour l'examen de concessions de droits d'eau et de projets d'auto-utilisation, le département compétent procure aux communes, dans la mesure du
-possible et gratuitement, des renseignements dans les domaines juridiques, économiques et techniques.
+possible et gratuitement, des renseignements dans les domaines juridiques,
+économiques et techniques.
 1
 
 Les communes concédantes prennent la décision d’exercer leur droit de
@@ -514,7 +514,8 @@ d'utilisation;
 la durée de la concession;
 les prestations économiques mises à la charge du concessionnaire
 telles que redevance annuelle, taxe de pompage, fourniture d'eau ou
-d'énergie électrique et autres charges ne résultant pas de prescriptions généralement obligatoires;
+d'énergie électrique et autres charges ne résultant pas de prescriptions
+généralement obligatoires;
 la participation du concessionnaire à l'entretien et à la correction du
 cours d'eau;
 les délais pour le commencement des travaux et la mise en service
@@ -524,9 +525,8 @@ voies d'accès à l'échéance de la concession;
 le sort des prestations éventuelles de remplacement à d'autres
 concessionnaires ou usagers à l'échéance de la concession.
 
-Les prescriptions de cet article sont aussi applicables par analogie aux
-demandes de modification ou d'extension de concessions de droits d'eau
-déjà octroyées.
+Les prescriptions de cet article sont aussi applicables par analogie aux demandes de modification ou d'extension de concessions de droits d'eau déjà
+octroyées.
 2
 
 Art. 26
@@ -549,14 +549,12 @@ participation de la communauté qui dispose de la force à l'administration et a
 d)
 
 que les statuts de la société et le contrat de partenaires prévoient que
-les paramètres qui ont servi à calculer les parts respectives du
-concessionnaire et de la communauté qui dispose de la force dans la
-société de partenaires sont réexaminés périodiquement jusqu'au
-terme de la concession et, le cas échéant, les parts de chacun sont
-réajustées;
+les paramètres qui ont servi à calculer les parts respectives du concessionnaire et de la communauté qui dispose de la force dans la société
+de partenaires sont réexaminés périodiquement jusqu'au terme de la
+concession et, le cas échéant, les parts de chacun sont réajustées;
 e) * que les statuts de la société et le contrat de partenaires prévoient un
-droit de préemption ou des droits comparables en faveur de la com munauté qui dispose de la force lors de l'aliénation de participations à
-des installations de forces hydrauliques concessionnées;
+droit de préemption ou des droits comparables en faveur de la communauté qui dispose de la force lors de l'aliénation de participations à des
+installations de forces hydrauliques concessionnées;
 f) * sur l'énergie électrique cédée à titre gratuit ou à prix préférentiels et,
 en tenant compte du droit supérieur, sur les tarifs et la cession de
 l'énergie électrique produite, ainsi que sur l'alimentation d'un territoire
@@ -571,7 +569,8 @@ sur le siège administratif et technique du concessionnaire;
 j) * sur l'immatriculation au Registre foncier comme droits distincts et permanents des concessions de droits d'eau accordées pour une durée
 de 30 ans au moins;
 k) * un droit de rachat de l'aménagement hydroélectrique en faveur de la
-communauté qui dispose de la force en cas de transfert de concession de droits d'eau;
+communauté qui dispose de la force en cas de transfert de concession
+de droits d'eau;
 l) * sur l'obligation du concessionnaire en cas de démantèlement des installations hydroélectriques et de rétablissement de l'état naturel des
 cours d'eau ainsi que sur les garanties financières relatives aux travaux nécessaires y afférents.
 Art. 27
@@ -600,10 +599,8 @@ Art. 28
 
 Mesures provisoires
 
-Lorsque le régime d'utilisation des forces hydrauliques n'est pas encore
-défini à l'échéance d'une concession, le Conseil d'Etat prend d'office ou sur
-demande les mesures provisoires autorisant la continuation de l'exploitation
-et nécessaires au maintien d'un état de fait ou de droit, ou à la sauvegarde
+Lorsque le régime d'utilisation des forces hydrauliques n'est pas encore défini à l'échéance d'une concession, le Conseil d'Etat prend d'office ou sur demande les mesures provisoires autorisant la continuation de l'exploitation et
+nécessaires au maintien d'un état de fait ou de droit, ou à la sauvegarde
 d'intérêts compromis.
 1
 
@@ -628,8 +625,9 @@ Art. 30
 Immatriculation au Registre foncier
 
 Les concessions accordées pour une durée de 30 ans au moins peuvent
-être immatriculées au Registre foncier comme droits distincts et permanents avec mention de la date à partir de laquelle le droit de retour pourra
-être exercé.
+être immatriculées au Registre foncier comme droits distincts et permanents
+avec mention de la date à partir de laquelle le droit de retour pourra être
+exercé.
 1
 
 2.2 Utilisation de la concession
@@ -639,21 +637,20 @@ Enquête publique et approbation des plans d'exécution
 Aménagement nouveau *
 
 Avant d'entreprendre les travaux et en vue d'obtenir une autorisation de
-construire, le concessionnaire doit soumettre à l'approbation du département compétent les plans d'exécution avec des indications détaillées de
-toutes les installations à ériger.
+construire, le concessionnaire doit soumettre à l'approbation du département
+compétent les plans d'exécution avec des indications détaillées de toutes les
+installations à ériger.
 1
 
-La procédure d'enquête publique et les compétences en tant qu'elles ne
-relèvent pas de l'alinéa premier sont réglées par les articles 14 à 18 de la
-présente loi. Toutefois, le dépôt des plans dans les communes est limité
-aux principaux ouvrages de surface à exécuter sur le territoire de celles-ci.
+La procédure d'enquête publique et les compétences en tant qu'elles ne relèvent pas de l'alinéa premier sont réglées par les articles 14 à 18 de la présente loi. Toutefois, le dépôt des plans dans les communes est limité aux
+principaux ouvrages de surface à exécuter sur le territoire de celles-ci.
 2
 
 12
 
 721.8
-Les plans d’exécution des aménagements hydroélectriques d’une puissance inférieure à 300 kilowatts ne doivent pas être mis à l’enquête publique si les plans publiés dans le cadre de la procédure de concession
-sont exécutés sans changement. *
+Les plans d’exécution des aménagements hydroélectriques d’une puissance inférieure à 300 kilowatts ne doivent pas être mis à l’enquête publique
+si les plans publiés dans le cadre de la procédure de concession sont exécutés sans changement. *
 3
 
 L’alinéa 2 est également applicable aux plans relatifs aux aménagements
@@ -677,13 +674,13 @@ a)
 b)
 c)
 
-lorsque l'exploitation d'un aménagement hydroélectrique est continuée par un futur concessionnaire;
+lorsque l'exploitation d'un aménagement hydroélectrique est continuée
+par un futur concessionnaire;
 aux aménagements avec une puissance installée de trois mégawatts
 au maximum;
 en cas de modification de la concession de droits d'eau.
 
-La procédure d’appréciation de la compatibilité du projet avec l’environnement nécessaire au sens de la loi fédérale sur l’environnement et de son
-ordonnance est également exécutée en une seule phase.
+La procédure d’appréciation de la compatibilité du projet avec l’environnement nécessaire au sens de la loi fédérale sur l’environnement et de son ordonnance est également exécutée en une seule phase.
 3
 
 Art. 33
@@ -736,9 +733,7 @@ Art. 36
 
 Octroi du droit d'expropriation
 
-Le concessionnaire peut revendiquer auprès du Conseil d'Etat le droit
-d'exproprier les biens-fonds et droits réels nécessaires à la construction, à
-l'entretien ou à l'agrandissement de son aménagement.
+Le concessionnaire peut revendiquer auprès du Conseil d'Etat le droit d'exproprier les biens-fonds et droits réels nécessaires à la construction, à l'entretien ou à l'agrandissement de son aménagement.
 1
 
 Le Conseil d'Etat peut accorder le droit d'expropriation déjà lors de l'octroi
@@ -763,8 +758,8 @@ Dérivation des eaux et modification de leur régime
 
 Sauf convention contraire, les installations situées sur le territoire d'une
 commune ne peuvent modifier le régime et les conditions d'écoulement des
-eaux sur le territoire d'autres communes si ces modifications portent préjudice à ces communes ou à des détenteurs de droits d'eau sur le territoire
-de celles-ci.
+eaux sur le territoire d'autres communes si ces modifications portent préjudice à ces communes ou à des détenteurs de droits d'eau sur le territoire de
+celles-ci.
 1
 
 14
@@ -775,8 +770,8 @@ des dérogations à ce principe. Il fixe, dans ce cas, l'indemnité à verser au
 ayants droit par les usagers avantagés de ce chef.
 2
 
-La décision fixant l'indemnité peut être attaquée dans les 20 jours devant
-le juge civil (art. 32 al. 3 LFH).
+La décision fixant l'indemnité peut être attaquée dans les 20 jours devant le
+juge civil (art. 32 al. 3 LFH).
 3
 
 4
@@ -787,7 +782,7 @@ Art. 39
 
 Répartition des frais lors de travaux d'entretien
 
-Si, en particulier, des travaux publics destinés à la protection, à la correc tion ou lors de l'entretien de cours d'eau, à la régularisation du niveau et de
+Si, en particulier, des travaux publics destinés à la protection, à la correction ou lors de l'entretien de cours d'eau, à la régularisation du niveau et de
 l'écoulement de lacs ou à la création de bassins artificiels d'accumulation
 sont utiles ou épargnent des dommages ou des frais aux concessionnaires,
 ces derniers peuvent être astreints à contribuer à la dépense en proportion
@@ -806,8 +801,8 @@ Art. 40
 
 Travaux rendus nécessaires par l'utilisation de la concession
 
-Les travaux de correction et d'entretien des cours d'eau, rendus nécessaires par la construction ou l'exploitation d'installations hydrauliques, sont
-à la charge du concessionnaire. Ce dernier est tenu de procéder au curage
+Les travaux de correction et d'entretien des cours d'eau, rendus nécessaires par la construction ou l'exploitation d'installations hydrauliques, sont à
+la charge du concessionnaire. Ce dernier est tenu de procéder au curage
 des cours d'eau au moins une fois par an.
 1
 
@@ -824,9 +819,8 @@ Art. 42
 Utilisation des canaux d'irrigation
 
 La dérivation d'eaux d'arrosage au moyen de conduites et de canaux appartenant à des consortages ou à des propriétaires fonciers est réservée.
-Sauf usage local contraire, ou dispositions spéciales de la concession,
-cette dérivation est cependant limitée à la période allant du 1 er avril au 30
-septembre.
+Sauf usage local contraire, ou dispositions spéciales de la concession, cette
+dérivation est cependant limitée à la période allant du 1er avril au 30 septembre.
 1
 
 15
@@ -876,8 +870,8 @@ Art. 45
 Responsabilité de l'usager
 
 L'usager est responsable de tous dommages résultant de la construction,
-de l'existence ou de l'exploitation de ses ouvrages, soit pour la vie, soit
-pour la santé des personnes, soit pour les biens du concédant ou de tiers.
+de l'existence ou de l'exploitation de ses ouvrages, soit pour la vie, soit pour
+la santé des personnes, soit pour les biens du concédant ou de tiers.
 1
 
 Art. 46
@@ -886,29 +880,28 @@ Assurance responsabilité civile obligatoire
 
 L'usager doit conclure en couverture de sa responsabilité d'après le droit
 fédéral pour la construction, l'existence ou l'exploitation de ses installations
-une assurance responsabilité civile auprès d'une entreprise d'assurance
-autorisée à pratiquer en Suisse.
+une assurance responsabilité civile auprès d'une entreprise d'assurance autorisée à pratiquer en Suisse.
 1
 
 16
 
 721.8
-La preuve de la conclusion de l'assurance doit être apportée dans les
-deux ans dès l'entrée en vigueur de la présente loi pour les installations
-existantes et celles en cours de construction, avant le début des travaux
-pour les nouvelles installations.
+La preuve de la conclusion de l'assurance doit être apportée dans les deux
+ans dès l'entrée en vigueur de la présente loi pour les installations existantes et celles en cours de construction, avant le début des travaux pour les
+nouvelles installations.
 2
 
-Le Conseil d'Etat fixe dans un règlement d'exécution les valeurs d'assurance et les exigences auxquelles les contrats d'assurance devront satisfaire en fonction du but de protection de l'assurance responsabilité civile
-obligatoire.
+Le Conseil d'Etat fixe dans un règlement d'exécution les valeurs d'assurance et les exigences auxquelles les contrats d'assurance devront satisfaire
+en fonction du but de protection de l'assurance responsabilité civile obligatoire.
 3
 
 Art. 47
 
 Auto-utilisation
 
-En cas d'auto-utilisation de cours d'eau publics par la communauté qui
-dispose de la force, les dispositions sur l'utilisation de la concession et l'article 8 de la loi (prospections) sont applicables par analogie pour les installations de forces hydrauliques existantes et pour les nouvelles.
+En cas d'auto-utilisation de cours d'eau publics par la communauté qui dispose de la force, les dispositions sur l'utilisation de la concession et l'article
+8 de la loi (prospections) sont applicables par analogie pour les installations
+de forces hydrauliques existantes et pour les nouvelles.
 1
 
 2.3 Durée et fin de la concession
@@ -920,44 +913,45 @@ a) En général, b) Droits acquis
 La concession procure au concessionnaire, dans les limites de son contenu, un droit exclusif d'utiliser les forces hydrauliques d'une section déterminée d'un cours d'eau.
 1
 
-La concession de droits d'eau ne peut être retirée ou restreinte par la
-communauté qui dispose de la force que pour cause d'utilité publique. Le
+La concession de droits d'eau ne peut être retirée ou restreinte par la communauté qui dispose de la force que pour cause d'utilité publique. Le
 concessionnaire a droit à une indemnité pleine et entière.
 2
 
 Le concessionnaire doit, dans l'exercice de ses droits, souffrir de restrictions ou de charges supplémentaires si elles sont de peu d'importance et
-n'attaquent pas la substance du droit concédé. Dans de tels cas, il n'y a
-pas de prétention à indemnité.
+n'attaquent pas la substance du droit concédé. Dans de tels cas, il n'y a pas
+de prétention à indemnité.
 3
 
 Art. 49
 
 2. Durée et fin de la concession de droits d'eau
 
-La durée de la concession de droits d'eau est de 80 ans au plus, à compter de la mise en service de l'usine.
+La durée de la concession de droits d'eau est de 80 ans au plus, à compter
+de la mise en service de l'usine.
 1
 
 La date de mise en service est déterminée par le Conseil d'Etat d'entente
 avec le concessionnaire et la communauté qui dispose de la force.
 2
 
-17
-
-721.8
 La mise en service correspond à la date à partir de laquelle le premier
 groupe commence à produire régulièrement du courant.
 3
 
+17
+
+721.8
 Toutefois, pour les aménagements hydrauliques comprenant plusieurs
 usines, le Conseil d'Etat peut, sur demande motivée du concessionnaire et
 après avoir entendu l'autorité concédante, déroger à cette règle pour tenir
 compte de la mise en service par étapes.
 4
 
-La durée d'une concession de droits d'eau octroyée pour un aménagement de forces hydrauliques existant commence à courir, en règle générale, dès le jour d'échéance de l'ancienne concession. Fait exception à la
-règle le cas où, avant que ne soit octroyée une concession de droits d'eau,
-la communauté qui dispose de la force exploite elle-même l'aménagement
-de forces hydrauliques.
+La durée d'une concession de droits d'eau octroyée pour un aménagement
+de forces hydrauliques existant commence à courir, en règle générale, dès
+le jour d'échéance de l'ancienne concession. Fait exception à la règle le cas
+où, avant que ne soit octroyée une concession de droits d'eau, la communauté qui dispose de la force exploite elle-même l'aménagement de forces
+hydrauliques.
 5
 
 Art. 50
@@ -966,32 +960,29 @@ Art. 50
 
 Si la concession de droits d’eau prend fin par suite d’expiration sans faire
 retour, ou par suite de caducité ou de renonciation, les installations établies
-sur le domaine privé restent la propriété du concessionnaire et les installations établies sur le domaine public deviennent la propriété de la commu nauté qui dispose de la force, à défaut d’une autre réglementation dans la
-concession. Le domaine public bourgeoisial est, à cet égard, assimilé au
-domaine public communal et retourne au domaine bourgeoisial. *
+sur le domaine privé restent la propriété du concessionnaire et les installations établies sur le domaine public deviennent la propriété de la communauté qui dispose de la force, à défaut d’une autre réglementation dans la
+concession. Le domaine public bourgeoisial est, à cet égard, assimilé au domaine public communal et retourne au domaine bourgeoisial. *
 1
 
-Si les installations ne sont plus utilisées, le concessionnaire est tenu
-d'exécuter au moins les travaux de sécurité et de restauration nécessaires
-pour prévenir les dangers résultant de la cessation de l'exploitation; sont réservées expressément les dispositions des législations spéciales.
+Si les installations ne sont plus utilisées, le concessionnaire est tenu d'exécuter au moins les travaux de sécurité et de restauration nécessaires pour
+prévenir les dangers résultant de la cessation de l'exploitation; sont réservées expressément les dispositions des législations spéciales.
 2
 
-Les communautés qui disposent de la force sont autorisées à demander
-au concessionnaire d’établir à ses frais un rapport complet sur l’ampleur
-des travaux à exécuter au sens de l’alinéa 2 avec une estimation des coûts
-y afférents. *
+Les communautés qui disposent de la force sont autorisées à demander au
+concessionnaire d’établir à ses frais un rapport complet sur l’ampleur des
+travaux à exécuter au sens de l’alinéa 2 avec une estimation des coûts y afférents. *
 3
 
 Sur la base du rapport selon l’alinéa 3, les communautés qui disposent de
-la force sont autorisées à ordonner des mesures concrètes d’exécution et,
-le cas échéant, à exiger que le concessionnaire garantisse sous une forme
+la force sont autorisées à ordonner des mesures concrètes d’exécution et, le
+cas échéant, à exiger que le concessionnaire garantisse sous une forme
 adéquate la couverture des frais de ces mesures. *
 4
 
 En cas de désaccord entre plusieurs communautés qui disposent de la
-force dans le cadre de concessions de droits d’eau interdépendantes lors
-de la mise en œuvre des alinéas 2 à 4, le département en charge des
-forces hydrauliques décide. *
+force dans le cadre de concessions de droits d’eau interdépendantes lors de
+la mise en œuvre des alinéas 2 à 4, le département en charge des forces
+hydrauliques décide. *
 5
 
 18
@@ -1002,8 +993,9 @@ Art. 51
 Rachat
 
 Agissant dans l'intérêt public, la communauté qui dispose de la force peut
-faire valoir un droit de rachat au plus tôt après écoulement de la moitié de
-la durée de la concession de droits d'eau calculée depuis le jour de son octroi; le délai d'avertissement ne sera pas inférieur à cinq ans.
+faire valoir un droit de rachat au plus tôt après écoulement de la moitié de la
+durée de la concession de droits d'eau calculée depuis le jour de son octroi;
+le délai d'avertissement ne sera pas inférieur à cinq ans.
 1
 
 Le concessionnaire est tenu, en ce qui concerne les contrats de livraison
@@ -1030,16 +1022,15 @@ a)
 b)
 c)
 
-lorsque le concessionnaire n'observe pas sans motifs suffisants les
-délais fixés dans la concession, en particulier pour la justification financière, la construction et la mise en service des installations; si
-l'autorité renonce à la déclaration de caducité et accorde une prolongation des délais, sera applicable le droit déterminant à ce momentlà;
-lorsqu'il interrompt l'exploitation pendant deux ans et ne la reprend
-pas dans un délai raisonnable;
+lorsque le concessionnaire n'observe pas sans motifs suffisants les délais fixés dans la concession, en particulier pour la justification financière, la construction et la mise en service des installations; si l'autorité
+renonce à la déclaration de caducité et accorde une prolongation des
+délais, sera applicable le droit déterminant à ce moment-là;
+lorsqu'il interrompt l'exploitation pendant deux ans et ne la reprend pas
+dans un délai raisonnable;
 lorsque, malgré les avertissements de l'autorité, il contrevient gravement à des devoirs essentiels.
 
 Le Conseil d'Etat peut, en se fondant sur les motifs légaux de déchéance,
-déclarer la concession caduque pour le cas où, sans raison légitime, la
-commune concédante omet de prononcer une telle déclaration.
+déclarer la concession caduque pour le cas où, sans raison légitime, la commune concédante omet de prononcer une telle déclaration.
 2
 
 Art. 53
@@ -1060,8 +1051,11 @@ moins cinq ans des prestations convenues avec le concessionnaire en
 n'est en soi pas justifiée ni ne découle d'une faute de sa part.
 2
 
-Lors de la remise de la déclaration de renonciation, le concessionnaire
-doit également démontrer comment il entend remplir ses obligations prévues aux articles 66 LFH et 50 alinéa 2 LcFH, dans la mesure où la com munauté qui dispose de la force ne fait pas usage de son droit selon l’article 69 alinéa 3 LFH. *
+Lors de la remise de la déclaration de renonciation, le concessionnaire doit
+également démontrer comment il entend remplir ses obligations prévues aux
+articles 66 LFH et 50 alinéa 2 LcFH, dans la mesure où la communauté qui
+dispose de la force ne fait pas usage de son droit selon l’article 69 alinéa 3
+LFH. *
 3
 
 Art. 54
@@ -1082,19 +1076,19 @@ b)
 
 gratuitement: les installations de retenue et de prise d'eau, les canaux
 d'amenée, de fuite et de pompage, les stations de pompage, les turbines, ainsi que les appareils et autres dispositifs électriques nécessaires au fonctionnement de ces installations, y compris les bâtiments
-ou cavernes qui les abritent, que ces ouvrages soient établis sur le
-domaine public ou sur le domaine privé, ainsi que le sol servant à l'exploitation de ces installations;
+ou cavernes qui les abritent, que ces ouvrages soient établis sur le domaine public ou sur le domaine privé, ainsi que le sol servant à l'exploitation de ces installations;
 moyennant une indemnité équitable: les installations servant à la production, à la transformation et au transport de l'énergie et les bâtiments de service et d'administration, si ces ouvrages se situent dans
 le canton.
 
 Pour les aménagements de forces hydrauliques à cheval sur la frontière
-cantonale, les installations et lignes de transport sont intégrées dans le
-droit de retour, pour autant qu'elles sont la propriété du concessionnaire
-et/ou qu'elles constituent des accessoires de l'usine, dont elles sont issues.
+cantonale, les installations et lignes de transport sont intégrées dans le droit
+de retour, pour autant qu'elles sont la propriété du concessionnaire et/ou
+qu'elles constituent des accessoires de l'usine, dont elles sont issues.
 3
 
-Si la communauté qui dispose de la force demande la cession des installations électriques au sens de l'alinéa 2 lettre b ci-dessus, le concessionnaire est tenu d'en transférer la propriété tant mobilière qu'immobilière. Demeure réservée l'obligation de reprise de la partie électrique, conformément
-à l'article 67 alinéa 2 LFH, par la communauté qui dispose de la force.
+Si la communauté qui dispose de la force demande la cession des installations électriques au sens de l'alinéa 2 lettre b ci-dessus, le concessionnaire
+est tenu d'en transférer la propriété tant mobilière qu'immobilière. Demeure
+réservée l'obligation de reprise de la partie électrique, conformément à l'article 67 alinéa 2 LFH, par la communauté qui dispose de la force.
 4
 
 20
@@ -1107,39 +1101,42 @@ Entretien des installations
 Le concessionnaire est tenu de maintenir, pendant toute la durée de la
 concession, en un bon état d'entretien les installations qui font l'objet d'un
 droit de retour, de sorte que soient assurées une utilisation rationnelle des
-cours d'eau avec le meilleur rendement possible et une exploitation normale et avant tout durable, lors de la reprise de l'aménagement hydroélectrique.
+cours d'eau avec le meilleur rendement possible et une exploitation normale
+et avant tout durable, lors de la reprise de l'aménagement hydroélectrique.
 1
 
-La communauté qui dispose de la force ou le canton ont le droit de procé der à des contrôles réguliers; s'il apparaît que le concessionnaire néglige
-ses obligations, ils sont autorisés à déléguer une commission paritaire d'experts pour procéder à une évaluation des travaux d'entretien et de renouvellement omis et à ordonner, sur la base de ce rapport, l'exécution des travaux s'avérant nécessaires aux frais des concessionnaires.
+La communauté qui dispose de la force ou le canton ont le droit de procéder à des contrôles réguliers; s'il apparaît que le concessionnaire néglige
+ses obligations, ils sont autorisés à déléguer une commission paritaire d'experts pour procéder à une évaluation des travaux d'entretien et de renouvellement omis et à ordonner, sur la base de ce rapport, l'exécution des travaux
+s'avérant nécessaires aux frais des concessionnaires.
 2
 
 Au cours de la dixième année précédant l’échéance de la concession, le
-concessionnaire établit à l’intention des communes qui disposent de la
-force et du département en charge des forces hydrauliques un rapport
-complet attestant du respect de l’obligation de réaliser les travaux d’entre tien et de renouvellement. *
+concessionnaire établit à l’intention des communes qui disposent de la force
+et du département en charge des forces hydrauliques un rapport complet attestant du respect de l’obligation de réaliser les travaux d’entretien et de renouvellement. *
 3
 
 Sur la base d’un rapport selon l’alinéa 3 respectivement selon l’article 12
-alinéa 3, les communautés qui disposent de la force sont autorisées, éventuellement après avoir obtenu un rapport de la commission au sens de l’alinéa 2, à ordonner l’exécution des travaux s’avérant nécessaires aux frais
-du concessionnaire. *
+alinéa 3, les communautés qui disposent de la force sont autorisées, éventuellement après avoir obtenu un rapport de la commission au sens de l’alinéa 2, à ordonner l’exécution des travaux s’avérant nécessaires aux frais du
+concessionnaire. *
 4
 
 En cas de désaccord entre plusieurs communautés qui disposent de la
-force dans le cadre de concessions de droits d’eau interdépendantes lors
-de la mise en œuvre des alinéas 2 à 4, le département en charge des
-forces hydrauliques décide. *
+force dans le cadre de concessions de droits d’eau interdépendantes lors de
+la mise en œuvre des alinéas 2 à 4, le département en charge des forces
+hydrauliques décide. *
 5
 
 Art. 56
 
 Indemnité équitable
 
-Le concessionnaire ne peut prétendre à une pleine indemnité pour le règlement financier de la cession des installations de production et de transport de l'énergie électrique.
+Le concessionnaire ne peut prétendre à une pleine indemnité pour le règlement financier de la cession des installations de production et de transport
+de l'énergie électrique.
 1
 
-L'indemnité équitable est calculée en partant de la valeur réelle au moment du retour, c'est-à-dire d'après la valeur à neuf réduite de la moins-value résultant de l'usure correspondant à la durée de vie de ces installations
-et de leur dépréciation économique et technique.
+L'indemnité équitable est calculée en partant de la valeur réelle au moment
+du retour, c'est-à-dire d'après la valeur à neuf réduite de la moins-value résultant de l'usure correspondant à la durée de vie de ces installations et de
+leur dépréciation économique et technique.
 2
 
 Toutefois, des modalités spéciales relatives à l'estimation et au calcul de
@@ -1159,8 +1156,8 @@ Art. 57
 Droits des différentes communautés en cas de concessions interdépendantes
 
 En cas de retour, si des concessions de droits d'eau interdépendantes ont
-été accordées par plusieurs communautés, celles-ci deviennent copropriétaires des installations et des terrains mentionnés à l'article 54 alinéa 2
-lettre a, proportionnellement aux forces concédées.
+été accordées par plusieurs communautés, celles-ci deviennent copropriétaires des installations et des terrains mentionnés à l'article 54 alinéa 2 lettre
+a, proportionnellement aux forces concédées.
 1
 
 Cette règle vaut, dans la même proportion, pour la reprise de la partie
@@ -1176,11 +1173,11 @@ et que celle-ci renonce totalement ou partiellement à faire usage du droit de
 retour, le droit de réquisition appartient à l'Etat et contre pleine indemnité.
 1
 
-Si des concessions de droits d'eau interdépendantes ont été accordées
-par plusieurs communautés et qu'une ou plusieurs de ces communautés
-renoncent totalement ou partiellement à faire usage du droit de retour, le
-droit de réquisition appartient aux autres communautés qui disposent de la
-force, proportionnellement aux forces concédées et contre pleine indemnité; un droit de réquisition appartient en dernier ressort à l'Etat.
+Si des concessions de droits d'eau interdépendantes ont été accordées par
+plusieurs communautés et qu'une ou plusieurs de ces communautés renoncent totalement ou partiellement à faire usage du droit de retour, le droit
+de réquisition appartient aux autres communautés qui disposent de la force,
+proportionnellement aux forces concédées et contre pleine indemnité; un
+droit de réquisition appartient en dernier ressort à l'Etat.
 2
 
 Art. 59 *
@@ -1214,9 +1211,8 @@ communales d’une puissance installée de dix mégawatts et plus.
 Art. 59a * Droit de participation du canton lors d'une première utilisation
 de forces hydrauliques communales
 Lorsqu’une commune utilise pour la première fois des forces hydrauliques
-dont elle dispose, le canton a le droit d’acquérir une participation de 30
-pour cent au maximum dans la société hydroélectrique. Il participe aux
-coûts d’investissements liés au nouvel aménagement hydroélectrique proportionnellement à son pourcentage de participation.
+dont elle dispose, le canton a le droit d’acquérir une participation de 30 pour
+cent au maximum dans la société hydroélectrique. Il participe aux coûts d’investissements liés au nouvel aménagement hydroélectrique proportionnellement à son pourcentage de participation.
 1
 
 En cas d’auto-utilisation par la commune qui dispose de la force ou si la
@@ -1230,8 +1226,8 @@ de forces hydrauliques communales dans des aménagements
 existants
 Lorsqu’une commune qui dispose de la force octroie ou renouvelle une
 concession de droits d’eau pour un aménagement existant, le canton a le
-droit d’acquérir une participation de 30 pour cent au maximum dans la société hydroélectrique. Le canton exerce ce droit si aucun intérêt prépondérant ne s’y oppose et s’il s’est prononcé favorablement à l’exercice du droit
-de retour dans le cadre de la consultation selon l’article 22 alinéa 2.
+droit d’acquérir une participation de 30 pour cent au maximum dans la société hydroélectrique. Le canton exerce ce droit si aucun intérêt prépondérant
+ne s’y oppose et s’il s’est prononcé favorablement à l’exercice du droit de retour dans le cadre de la consultation selon l’article 22 alinéa 2.
 1
 
 L’acquisition de la participation maximale s’effectue contre paiement du 30
@@ -1265,21 +1261,18 @@ d’un droit de préemption à hauteur de 30 pour cent au maximum sur:
 1
 
 a)
-
 b)
 c)
 
-les participations détenues par les communes qui disposent de la
-force dans des sociétés hydroélectriques utilisant des forces hydrauliques communales;
+les participations détenues par les communes qui disposent de la force
+dans des sociétés hydroélectriques utilisant des forces hydrauliques
+communales;
 les parts de copropriété détenues par les communes qui disposent de
 la force sur des aménagements faisant retour;
 les droits de prélèvement d'énergie appartenant aux communes qui
 disposent de la force.
 
-Le droit de préemption porte sur la différence entre le pourcentage maximum susmentionné et le pourcentage des participations, parts de copropriété et droits de prélèvement d’énergie détenus par des communes qui
-disposent de la force ou d’autres corporations valaisannes de droit public,
-respectivement par des personnes morales contrôlées par des corporations
-valaisannes de droit public.
+Le droit de préemption porte sur la différence entre le pourcentage maximum susmentionné et le pourcentage des participations, parts de copropriété et droits de prélèvement d’énergie détenus par des communes qui disposent de la force ou d’autres corporations valaisannes de droit public, respectivement par des personnes morales contrôlées par des corporations valaisannes de droit public.
 2
 
 Les personnes morales au sens de l’alinéa 2 sont tenues de s’assurer de
@@ -1287,16 +1280,14 @@ la position dominante des corporations valaisannes de droit public au sein
 de la société hydroélectrique.
 3
 
-Les communes qui disposent de la force peuvent, de leur côté, invoquer
-ledit droit de préemption lorsque le canton ou les corporations privilégiées
-au sens de l’alinéa 2, respectivement personnes morales, veulent aliéner
-leurs participations, parts de copropriété ou droits de prélèvement au sens
-de l’alinéa 1.
+Les communes qui disposent de la force peuvent, de leur côté, invoquer ledit droit de préemption lorsque le canton ou les corporations privilégiées au
+sens de l’alinéa 2, respectivement personnes morales, veulent aliéner leurs
+participations, parts de copropriété ou droits de prélèvement au sens de l’alinéa 1.
 4
 
 Lorsque des communes qui disposent de la force renoncent entièrement
-ou partiellement à exercer leur droit de retour ou à acquérir un maximum
-de 30 pour cent de participations dans des sociétés hydroélectriques, elles
+ou partiellement à exercer leur droit de retour ou à acquérir un maximum de
+30 pour cent de participations dans des sociétés hydroélectriques, elles
 doivent s’assurer, au plus tard lors de l’octroi de la concession de droits
 d’eau, que le canton puisse prélever une quantité d’énergie équivalente à
 celle prévue à l’alinéa 2.
@@ -1342,11 +1333,12 @@ A la suite d’un retour, le canton octroie à FMV une concession pour l’utili
 existante et lui vend l’aménagement hydroélectrique.
 1
 
-Lorsque, à la suite d’un retour, le canton octroie une concession pour l’utilisation des forces hydrauliques du Rhône à un tiers (société hydroélectrique) et y prend des participations, il vend ces participations à FMV.
+Lorsque, à la suite d’un retour, le canton octroie une concession pour l’utilisation des forces hydrauliques du Rhône à un tiers (société hydroélectrique)
+et y prend des participations, il vend ces participations à FMV.
 2
 
 Lorsqu’une prise de participation n’est pas possible ou paraît inopportune,
-le canton est autorisé à prendre un droit de prélèvement d’énergie corres pondant. Le canton vend à FMV ce droit de prélèvement d’énergie.
+le canton est autorisé à prendre un droit de prélèvement d’énergie correspondant. Le canton vend à FMV ce droit de prélèvement d’énergie.
 3
 
 Dans un contrat de vente conclu entre le Conseil d’Etat et FMV, sont entre
@@ -1356,8 +1348,7 @@ autres fixées les modalités de paiement.
 25
 
 721.8
-FMV entendue, l’Etat peut déroger aux dispositions des alinéas 1 à 3.
-L’alinéa 4 demeure applicable par analogie.
+FMV entendue, l’Etat peut déroger aux dispositions des alinéas 1 à 3. L’alinéa 4 demeure applicable par analogie.
 5
 
 Art. 59g * Répartition des bénéfices issus de la solidarité
@@ -1366,13 +1357,12 @@ Art. 59g * Répartition des bénéfices issus de la solidarité
 Le service cantonal en charge des forces hydrauliques répartit:
 
 a)
-
 b)
 2
 
-les bénéfices résultant de la vente des droits de participation, respectivement des droits de prélèvement d'énergie selon l'article 59e acquis par le canton en application de l'article 59b, et
-le 30 pour cent des bénéfices résultant des ventes mentionnées à
-l'article 59f.
+les bénéfices résultant de la vente des droits de participation, respectivement des droits de prélèvement d'énergie selon l'article 59e acquis
+par le canton en application de l'article 59b, et
+le 30 pour cent des bénéfices résultant des ventes mentionnées à l'article 59f.
 
 La répartition au sens de l’alinéa 1 s’effectue comme suit:
 
@@ -1415,10 +1405,9 @@ l’exercice du droit de retour.
 26
 
 721.8
-L’indemnisation ne se rapporte qu’aux installations qui font retour gratuit
-et correspond au plus à la valeur restante des investissements, compte
-tenu des taux d’amortissement usuels dans la branche et des fluctuations
-monétaires.
+L’indemnisation ne se rapporte qu’aux installations qui font retour gratuit et
+correspond au plus à la valeur restante des investissements, compte tenu
+des taux d’amortissement usuels dans la branche et des fluctuations monétaires.
 2
 
 Le canton participe au dédommagement proportionnellement à son pourcentage de participation, respectivement de prélèvement d’énergie, acquis
@@ -1441,19 +1430,16 @@ a)
 b)
 
 au moment de l'échéance d'une concession de droits d'eau;
-avant l'échéance d'une concession de droits d'eau, par un commun
-accord entre le concessionnaire et la communauté qui dispose de la
+avant l'échéance d'une concession de droits d'eau, par un commun accord entre le concessionnaire et la communauté qui dispose de la
 force, sous réserve de l'approbation par le Conseil d'Etat.
 
 La durée maximum d’une concession de droits d’eau renouvelée avant
 l’échéance court dès le jour de l’entrée en force de son octroi, respectivement de son approbation. L’article 58a alinéa 4 LFH est réservé. *
 2
 
-Le concessionnaire peut, en déposant une demande dans ce sens dans
-un délai de quinze ans avant l’échéance de la durée de la concession
-convenue, exiger de l’autorité concédante qu’elle se prononce dans un délai de dix ans avant l’expiration de la concession sur sa volonté d’accorder
-un renouvellement ou non et sur les conditions de forme qui y seraient
-liées. *
+Le concessionnaire peut, en déposant une demande dans ce sens dans un
+délai de quinze ans avant l’échéance de la durée de la concession convenue, exiger de l’autorité concédante qu’elle se prononce dans un délai de dix
+ans avant l’expiration de la concession sur sa volonté d’accorder un renouvellement ou non et sur les conditions de forme qui y seraient liées. *
 3
 
 De même, la communauté qui dispose de la force peut, dans ces mêmes
@@ -1465,7 +1451,8 @@ Art. 62
 
 Indemnité au sens de l'article 58 alinéa 2 et de l'article 12 LFH
 
-Les communautés qui, en vertu du droit fédéral, peuvent prétendre au renouvellement de la concession, ont l'obligation d'indemniser la communauté qui dispose de la force pour la perte de l'exercice du droit de retour.
+Les communautés qui, en vertu du droit fédéral, peuvent prétendre au renouvellement de la concession, ont l'obligation d'indemniser la communauté
+qui dispose de la force pour la perte de l'exercice du droit de retour.
 1
 
 Lorsque la Confédération requiert les forces de cours d'eau cantonaux ou
@@ -1486,9 +1473,7 @@ d'une concession de droits d'eau, la communauté qui dispose de la force
 perçoit une taxe initiale, dont le montant est fixé par l'acte de concession.
 1
 
-Sauf stipulation contraire, cette taxe est exigible dans les 30 jours dès
-l'entrée en force de la concession de droits d'eau, qu'elle soit cantonale ou
-communale.
+Sauf stipulation contraire, cette taxe est exigible dans les 30 jours dès l'entrée en force de la concession de droits d'eau, qu'elle soit cantonale ou communale.
 2
 
 La taxe initiale ne peut excéder, sauf stipulation contraire, le quadruple de
@@ -1499,8 +1484,8 @@ concédée.
 La taxe initiale pour les installations de pur pompage-turbinage se calcule
 d'après la puissance installée des pompes, mais ne saurait excéder douze
 francs par kilowatt. Le Conseil d'Etat peut adapter automatiquement la taxe
-en fonction de l'évolution de l'indice partiel des prix de l'énergie électrique
-de l'indice suisse des prix de gros au plus tôt le 1er janvier 1993.
+en fonction de l'évolution de l'indice partiel des prix de l'énergie électrique de
+l'indice suisse des prix de gros au plus tôt le 1er janvier 1993.
 4
 
 D'autres prestations éventuelles, contractuellement promises, ne sont pas
@@ -1519,7 +1504,9 @@ a)
 b)
 
 pour l'octroi, la modification, le renouvellement ou le transfert d'une
-concession de forces hydrauliques cantonales, ainsi que pour l'approbation de l'octroi, de la modification, du renouvellement ou du trans fert d'une concession de forces hydrauliques communales: un montant de 3'000 francs à 5'000 francs;
+concession de forces hydrauliques cantonales, ainsi que pour l'approbation de l'octroi, de la modification, du renouvellement ou du transfert
+d'une concession de forces hydrauliques communales: un montant de
+3'000 francs à 5'000 francs;
 lors de l'approbation de plans, pour leur examen et le contrôle de leur
 exécution: une finance de 1'000 francs à 3'000 francs.
 
@@ -1552,10 +1539,11 @@ janvier de l'année suivante.
 
 Aussi longtemps que le prix de la matière première force hydraulique n'est
 pas déterminé selon le marché libre, la redevance correspond au plus à 40
-pour cent du montant maximum tel que fixé par la loi fédérale sur l'utilisation des forces hydrauliques et dans la mesure où la concession de droits
-d'eau n'a pas expressément prévu un montant inférieur. Si la redevance
-maximum selon le droit fédéral est modifiée, le maximum de la redevance
-appliqué dans le canton subira une modification proportionnelle.
+pour cent du montant maximum tel que fixé par la loi fédérale sur l'utilisation
+des forces hydrauliques et dans la mesure où la concession de droits d'eau
+n'a pas expressément prévu un montant inférieur. Si la redevance maximum
+selon le droit fédéral est modifiée, le maximum de la redevance appliqué
+dans le canton subira une modification proportionnelle.
 2
 
 Pour les forces requises par la Confédération, la redevance maximum est
@@ -1569,17 +1557,19 @@ Calcul de la puissance théorique
 Fait règle pour le calcul de la redevance hydraulique la puissance théorique moyenne, calculée d'après la hauteur de chute et le débit utilisables.
 1
 
-La hauteur de chute utilisable correspond à la différence de niveau dans
-le cours d'eau naturel entre la prise d'eau et le point de restitution.
+La hauteur de chute utilisable correspond à la différence de niveau dans le
+cours d'eau naturel entre la prise d'eau et le point de restitution.
 2
 
-Est considérée comme débit utilisable la quantité d'eau disponible en ver tu de la concession de droits d'eau, pour autant que celle-ci ne dépasse
-pas la capacité d'absorption des installations autorisées.
+Est considérée comme débit utilisable la quantité d'eau disponible en vertu
+de la concession de droits d'eau, pour autant que celle-ci ne dépasse pas la
+capacité d'absorption des installations autorisées.
 3
 
 Si la détermination de la puissance théorique moyenne rencontre des difficultés d'ordre technique particulières, celle-ci peut être calculée sur la base
 de l'énergie produite, compte tenu de la hauteur de chute et du débit disponible non utilisés. Le département compétent décide dans quels cas ce
-mode de calcul peut être adopté et ordonne au besoin les mesures nécessaires. Il tient à la disposition des communes toutes les données techniques et les assiste de ses conseils pour le calcul de la redevance.
+mode de calcul peut être adopté et ordonne au besoin les mesures nécessaires. Il tient à la disposition des communes toutes les données techniques
+et les assiste de ses conseils pour le calcul de la redevance.
 4
 
 29
@@ -1593,7 +1583,8 @@ Art. 67
 
 Révision
 
-La redevance est, à la demande de l'une des parties, soumise à la révi sion lors de chaque adaptation du montant maximum fixé par le droit fédéral.
+La redevance est, à la demande de l'une des parties, soumise à la révision
+lors de chaque adaptation du montant maximum fixé par le droit fédéral.
 1
 
 En cas d'accord entre le concessionnaire et le concédant, les conventions
@@ -1612,9 +1603,10 @@ pompes est supérieure à 50 mégawatts ou de 0.50 franc par kilowatt pour
 les installations de pompage plus petites.
 1
 
-La taxe de pompage-turbinage est adaptée automatiquement, tous les
-cinq ans, à l'indice partiel des prix de l'énergie électrique de l'indice suisse
-des prix de gros la première fois au 1 er janvier 1995 compte tenu de la variation d'indice dès le 1er janvier 1991.
+La taxe de pompage-turbinage est adaptée automatiquement, tous les cinq
+ans, à l'indice partiel des prix de l'énergie électrique de l'indice suisse des
+prix de gros la première fois au 1er janvier 1995 compte tenu de la variation
+d'indice dès le 1er janvier 1991.
 2
 
 Sont considérés comme des installations de pompage-turbinage les ouvrages qui, au moyen de pompes, sont capables d'utiliser l'eau prélevée
@@ -1638,7 +1630,7 @@ Aussi longtemps que l'exploitant ou le promoteur d'une installation apporte
 la preuve que la taxe de pompage-turbinage entrave de façon prépondérante la rentabilité de l'exploitation ou de la mise en oeuvre d'une telle installation, le Conseil d'Etat peut reporter la perception de cette taxe.
 6
 
-Dès l'entrée en vigueur de la présente loi, les installations de pompageturbinage existantes sont soumises également à cette taxe.
+Dès l'entrée en vigueur de la présente loi, les installations de pompage-turbinage existantes sont soumises également à cette taxe.
 7
 
 Art. 69 *
@@ -1647,24 +1639,24 @@ Fonds pour les cours d'eau et l'indemnisation des dommages
 non assurables
 
 Le 10 pour cent des redevances de l’Etat provenant des concessions de
-forces hydrauliques est versé à un fonds géré par le département compétent et destiné à l’octroi de subventions et/ou un financement pour la renaturation des cours d’eau, pour l’aménagement et l’entretien des cours d’eau
-ainsi que pour l’indemnisation des dommages non assurables. Il en est de
-même du cinq pour cent des redevances perçues par les communes dans
-la mesure où elles dépassent 20 francs par tête de population, le chiffre de
-celle-ci étant déterminé par le dernier recensement fédéral.
+forces hydrauliques est versé à un fonds géré par le département compétent
+et destiné à l’octroi de subventions et/ou un financement pour la renaturation
+des cours d’eau, pour l’aménagement et l’entretien des cours d’eau ainsi
+que pour l’indemnisation des dommages non assurables. Il en est de même
+du cinq pour cent des redevances perçues par les communes dans la mesure où elles dépassent 20 francs par tête de population, le chiffre de celleci étant déterminé par le dernier recensement fédéral.
 1
 
 Le 20 pour cent de l’alimentation annuelle du fonds est réservé pour un
 subventionnement et/ou un financement direct des projets de renaturation.
-Le 30 pour cent est destiné à l’octroi aux communes d’une subvention
-pour l’aménagement et l’entretien des cours d’eau. Le solde du fonds est
-affecté à l’indemnisation de dommages non assurables suivant des normes
-qui sont fixées par le règlement.
+Le 30 pour cent est destiné à l’octroi aux communes d’une subvention pour
+l’aménagement et l’entretien des cours d’eau. Le solde du fonds est affecté
+à l’indemnisation de dommages non assurables suivant des normes qui sont
+fixées par le règlement.
 2
 
-Les conditions et la procédure concernant le subventionnement et/ou le financement des projets de renaturation ou d’aménagement et d’entretien
-des cours d’eau sont réglées dans la législation sur l’aménagement des
-cours d’eau.
+Les conditions et la procédure concernant le subventionnement et/ou le financement des projets de renaturation ou d’aménagement et d’entretien des
+cours d’eau sont réglées dans la législation sur l’aménagement des cours
+d’eau.
 3
 
 Art. 70 *
@@ -1674,17 +1666,22 @@ Fonds pour l'acquisition d'aménagements hydroélectriques
 
 …*
 
+Le dix pour cent de toutes les redevances et de l'impôt spécial sur les
+forces hydrauliques perçus par l'Etat est versé à un fonds spécial, rémunéré
+selon les conditions usuelles et géré par le département compétent. *
+1bis
+
 Ce fonds est affecté à l’achat ou au rachat d’aménagements hydroélectriques ou à l’acquisition de droits de participation dans des sociétés exploitant de tels aménagements. *
 2
 
+31
+
+721.8
 Ce fonds peut aussi être affecté à la réalisation des buts imposés à FMV
 par l’article 2 de la loi sur les Forces Motrices Valaisannes sous forme de
 contributions financières, de contributions à fonds perdu, de prêts sans intérêts ou de prêts à d‘autres conditions favorables. *
 3
 
-31
-
-721.8
 Lorsque les ressources ordinaires du fonds ne sont pas suffisantes pour
 répondre aux besoins de FMV, le Conseil d’Etat peut octroyer au fonds des
 avances sous forme de prêts.
@@ -1692,8 +1689,8 @@ avances sous forme de prêts.
 
 Art. 70a * Fonds des communes concédantes
 Les communes concédantes peuvent créer un fonds qui est alimenté par
-les moyens financiers provenant des retours, de la renonciation d’exercer
-le droit de retour ou de l’utilisation subséquente de leurs forces hydrauliques.
+les moyens financiers provenant des retours, de la renonciation d’exercer le
+droit de retour ou de l’utilisation subséquente de leurs forces hydrauliques.
 1
 
 Les communes concédantes règlent les modalités de fonctionnement du
@@ -1709,23 +1706,31 @@ Art. 71
 
 Etendue de l'impôt spécial et fonds cantonal de préfinancement
 
-Le canton perçoit de toute entreprise utilisant des forces hydrauliques,
-dès la mise en service de l'usine, un impôt spécial sur les forces hydrauliques égal à 60 pour cent du taux maximum prévu dans la loi fédérale sur
-l'utilisation des forces hydrauliques.
+Le canton perçoit de toute entreprise utilisant des forces hydrauliques, dès
+la mise en service de l'usine, un impôt spécial sur les forces hydrauliques
+égal à 60 pour cent du taux maximum prévu dans la loi fédérale sur l'utilisation des forces hydrauliques.
 1
 
 2
 
 …*
 
-Ce fonds de financement est exempté de tous impôts et est géré par le
-département compétent.
+Le quinze pour cent de l'impôt spécial brut revenant au canton est versé
+chaque année dans un fonds de financement destiné à l'augmentation du
+capital social des Forces motrices valaisannes (FMV). Ce fonds est à disposition du canton et des communes qui pourront l'utiliser proportionnellement
+à leurs droits dans la société organisée selon la présente loi. *
+2bis
+
+Ce fonds de financement est exempté de tous impôts et est géré par le département compétent.
 3
 
+32
+
+721.8
 Lorsque les ressources ordinaires du fonds ne sont pas suffisantes pour
 répondre aux besoins de libération du capital-actions des Forces Motrices
-Valaisannes S.A., le Conseil d'Etat peut octroyer au fonds des avances
-sous formes de prêts. *
+Valaisannes S.A., le Conseil d'Etat peut octroyer au fonds des avances sous
+formes de prêts. *
 4
 
 Le Conseil d'Etat peut, sur demande, réduire pour une durée déterminée
@@ -1736,19 +1741,16 @@ dans le canton et que celles-ci en tirent profit directement.
 
 6
 
-32
-
 L'exemption fiscale de la Confédération demeure réservée.
 
-721.8
 Art. 72
 
 Répartition de l'indemnité versée par la Confédération pour
 perte d'impôts
 
 L'indemnité que la Confédération paie au canton pour la réquisition de
-forces hydrauliques, à titre de compensation pour la perte d'impôts canto naux et communaux, revient pour la moitié au canton, l'autre moitié étant
-répartie entre les communes sur le territoire desquelles se trouvent les installations, au prorata de l'impôt qu'elles percevraient de l'entreprise si celleci n'était pas exonérée.
+forces hydrauliques, à titre de compensation pour la perte d'impôts cantonaux et communaux, revient pour la moitié au canton, l'autre moitié étant répartie entre les communes sur le territoire desquelles se trouvent les installations, au prorata de l'impôt qu'elles percevraient de l'entreprise si celle-ci
+n'était pas exonérée.
 1
 
 Art. 73
@@ -1766,25 +1768,28 @@ Règlement d'exécution cantonal
 
 Le Conseil d'Etat édicte dans un règlement d'exécution les dispositions
 concernant les modalités du calcul et de la perception des redevances, de
-l'impôt spécial sur les forces hydrauliques, de la taxe de pompage-turbinage (en particulier, relativement à la répartition entre les communes ou
-l'Etat), la participation communale au fonds pour la correction et l'entretien
-des cours d'eau cantonaux et communaux, le fonds pour le rachat d'aménagements hydroélectriques et le fonds cantonal de préfinancement du capital social des FMV ainsi que celles sur la procédure de taxation, de réclamation et de recours.
-1
-
-4 Surveillance et contrôle
-Art. 75
-
-En général
-
-Le département compétent veille, comme autorité de surveillance, à ce
-que chaque propriétaire d'installations de forces hydrauliques ainsi que les
-communes remplissent toutes les obligations qui leur incombent en vertu
-de la présente loi ou de la concession de droits d'eau.
+l'impôt spécial sur les forces hydrauliques, de la taxe de pompage-turbinage
+(en particulier, relativement à la répartition entre les communes ou l'Etat), la
+participation communale au fonds pour la correction et l'entretien des cours
+d'eau cantonaux et communaux, le fonds pour le rachat d'aménagements
+hydroélectriques et le fonds cantonal de préfinancement du capital social
+des FMV ainsi que celles sur la procédure de taxation, de réclamation et de
+recours.
 1
 
 33
 
 721.8
+4 Surveillance et contrôle
+Art. 75
+
+En général
+
+Le département compétent veille, comme autorité de surveillance, à ce que
+chaque propriétaire d'installations de forces hydrauliques ainsi que les communes remplissent toutes les obligations qui leur incombent en vertu de la
+présente loi ou de la concession de droits d'eau.
+1
+
 Le département compétent procure à la commune l'aide nécessaire dans
 ces domaines.
 2
@@ -1801,8 +1806,7 @@ Le contrôle et l'étalonnage des appareils de mesure doivent être effectués
 par des spécialistes et inspectés officiellement. Demeure réservée l'approbation par le département compétent.
 2
 
-Tous les frais d'installation, d'exploitation et de contrôle des stations de
-jaugeage incombent au concessionnaire.
+Tous les frais d'installation, d'exploitation et de contrôle des stations de jaugeage incombent au concessionnaire.
 3
 
 Art. 77
@@ -1837,8 +1841,9 @@ Art. 78
 
 Tenue du registre
 
-Le département compétent constitue et tient un registre cantonal des
-droits d'eau. Tous les droits et toutes les installations qui concernent l'utilisation des forces hydrauliques sont répertoriés dans ce registre.
+Le département compétent constitue et tient un registre cantonal des droits
+d'eau. Tous les droits et toutes les installations qui concernent l'utilisation
+des forces hydrauliques sont répertoriés dans ce registre.
 1
 
 Art. 79
@@ -1859,12 +1864,11 @@ Etablissement des lignes électriques
 
 Dans le cadre des compétences réservées aux cantons par la législation
 fédérale sur les installations électriques, le Conseil d'Etat veille à ce que la
-planification et la construction de lignes à haute tension, la pose de câbles
-et la construction de réseaux de distribution ne constituent pas un obstacle
-ou un danger pour l'utilisation de routes, places d'aviation, chemins ou
-cours d'eau publics. Il veille en particulier à ce que soient sauvegardés la
-vie, la santé et les biens de la population; il veille également à la protection
-de l'environnement, de la nature et des paysages.
+planification et la construction de lignes à haute tension, la pose de câbles et
+la construction de réseaux de distribution ne constituent pas un obstacle ou
+un danger pour l'utilisation de routes, places d'aviation, chemins ou cours
+d'eau publics. Il veille en particulier à ce que soient sauvegardés la vie, la
+santé et les biens de la population; il veille également à la protection de l'environnement, de la nature et des paysages.
 1
 
 Art. 81
@@ -1873,30 +1877,30 @@ Réserves concernant
 a) L'utilisation de lignes à haute tension
 
 Le Conseil d'Etat peut, d'office ou sur requête des communes, se réserver
-la faculté de prescrire la construction et l'utilisation de lignes à haute tension communes à plusieurs entreprises électriques.
+la faculté de prescrire la construction et l'utilisation de lignes à haute tension
+communes à plusieurs entreprises électriques.
 1
 
 Les propriétaires d'installations électriques à courant fort doivent accorder
-au canton les droits nécessaires pour le transport de l'énergie électrique
-produite en Valais. L'indemnité sera fixée conformément à la loi fédérale
-sur les installations électriques à faible et à fort courant.
+au canton les droits nécessaires pour le transport de l'énergie électrique produite en Valais. L'indemnité sera fixée conformément à la loi fédérale sur les
+installations électriques à faible et à fort courant.
 2
 
-35
-
-721.8
 Le Conseil d'Etat cède le droit conféré par l'alinéa 2 ci-dessus aux FMV. Il
 peut le céder à une commune ou à un groupement de communes.
 3
 
+35
+
+721.8
 Art. 82
 
 b) La connexion des réseaux
 
 Afin d'assurer par des échanges une utilisation rationnelle de l'énergie
-électrique et d'éviter des interruptions de courant, le Conseil d'Etat peut, à
-la demande d'intéressés, ordonner ou réserver la connexion des réseaux
-de lignes de plusieurs entreprises électriques.
+électrique et d'éviter des interruptions de courant, le Conseil d'Etat peut, à la
+demande d'intéressés, ordonner ou réserver la connexion des réseaux de
+lignes de plusieurs entreprises électriques.
 1
 
 2
@@ -1908,15 +1912,14 @@ Art. 83
 Obligation de l'entreprise d'alimenter en courant son rayon de
 distribution
 
-Chaque entreprise jouissant d'un droit exclusif pour la distribution du courant électrique est tenue d'alimenter, dans la mesure de ses possibilités et
-à des conditions normales, tous les consommateurs de son rayon.
+Chaque entreprise jouissant d'un droit exclusif pour la distribution du courant électrique est tenue d'alimenter, dans la mesure de ses possibilités et à
+des conditions normales, tous les consommateurs de son rayon.
 1
 
-Une entreprise électrique n'est pas habilitée à réserver soit à son profit
-soit en faveur d'un tiers le monopole d'installation de travaux intérieurs et
-de la vente de matériel dans son réseau de distribution et elle est tenue
-d'accorder l'autorisation d'établir les installations intérieures aux gens du
-métier, au sens de la législation fédérale sur la matière.
+Une entreprise électrique n'est pas habilitée à réserver soit à son profit soit
+en faveur d'un tiers le monopole d'installation de travaux intérieurs et de la
+vente de matériel dans son réseau de distribution et elle est tenue d'accorder l'autorisation d'établir les installations intérieures aux gens du métier, au
+sens de la législation fédérale sur la matière.
 2
 
 Art. 84
@@ -1924,17 +1927,15 @@ Art. 84
 Documents à remettre à l'Etat
 
 Les propriétaires d'installations de transport d'énergie électrique, dont la
-tension est égale ou supérieure à 65 kilovolts, sont tenus de remettre au
-département compétent et sur demande tous les plans de leurs réseaux.
+tension est égale ou supérieure à 65 kilovolts, sont tenus de remettre au département compétent et sur demande tous les plans de leurs réseaux.
 1
 
 Art. 85
 
 Droit fédéral réservé
 
-La législation fédérale sur les installations électriques à faible et à fort
-courant demeure réservée en ce qui concerne l'application des articles 80,
-81 et 82 ci-dessus.
+La législation fédérale sur les installations électriques à faible et à fort courant demeure réservée en ce qui concerne l'application des articles 80, 81 et
+82 ci-dessus.
 1
 
 Art. 86
@@ -1946,14 +1947,14 @@ annoncer chaque année au département compétent les quantités d'énergie
 produites et exportées.
 1
 
+Si l'approvisionnement dans le canton du Valais est sérieusement perturbé, le Conseil d'Etat est habilité à prendre les mesures appropriées et à restreindre l'exportation dans d'autres cantons de l'énergie produite à partir des
+forces hydrauliques indigènes. Les compétences des autorités fédérales
+sont réservées (art. 9 LFH).
+2
+
 36
 
 721.8
-Si l'approvisionnement dans le canton du Valais est sérieusement perturbé, le Conseil d'Etat est habilité à prendre les mesures appropriées et à
-restreindre l'exportation dans d'autres cantons de l'énergie produite à partir
-des forces hydrauliques indigènes. Les compétences des autorités fédérales sont réservées (art. 9 LFH).
-2
-
 7 Forces motrices valaisannes
 Art. 87 *
 
@@ -1985,17 +1986,14 @@ Art. 93 *
 
 Art. 93a * Garanties de l'Etat
 En compensation des charges découlant des buts d'intérêt public fixés par
-l'article 2 de la loi sur les Forces Motrices Valaisannes, le canton peut accorder aux Forces Motrices Valaisannes SA des garanties, sous forme de
-cautionnements solidaires, de ses engagements envers les tiers si ces mesures s'avèrent nécessaires pour assurer l'équilibre financier de la société.
+l'article 2 de la loi sur les Forces Motrices Valaisannes, le canton peut accorder aux Forces Motrices Valaisannes SA des garanties, sous forme de cautionnements solidaires, de ses engagements envers les tiers si ces mesures
+s'avèrent nécessaires pour assurer l'équilibre financier de la société.
 1
 
 L'octroi des cautionnements relève de la seule et pleine compétence du
 Grand Conseil.
 2
 
-37
-
-721.8
 8 Protection juridique et dispositions pénales
 Art. 94
 
@@ -2010,12 +2008,16 @@ décision communale. Elles peuvent invoquer comme motifs de recours la
 violation du droit et l'inopportunité de la décision.
 2
 
+37
+
+721.8
 Art. 95
 
 Contestations
 a) En général
 
-En tant qu'elles ne relèvent pas d'une autre autorité en vertu du droit fédéral ou des dispositions qui précèdent, les contestations résultant de l'application de la présente loi sont tranchées par le Conseil d'Etat, sur la proposition du département compétent.
+En tant qu'elles ne relèvent pas d'une autre autorité en vertu du droit fédéral ou des dispositions qui précèdent, les contestations résultant de l'application de la présente loi sont tranchées par le Conseil d'Etat, sur la proposition
+du département compétent.
 1
 
 Art. 96
@@ -2034,8 +2036,9 @@ c) Entre la communauté qui dispose de la force et le concessionnaire
 
 Les contestations entre le concessionnaire et la communauté qui dispose
 de la force ou le canton au sujet des droits et obligations découlant de la
-concession relèvent, sauf disposition contraire de la présente loi ou de
-l'acte de concession, en première instance du Tribunal administratif cantonal et en seconde instance du Tribunal fédéral.
+concession relèvent, sauf disposition contraire de la présente loi ou de l'acte
+de concession, en première instance du Tribunal administratif cantonal et en
+seconde instance du Tribunal fédéral.
 1
 
 Si la concession a été accordée également par un autre canton ou par le
@@ -2043,15 +2046,13 @@ Conseil fédéral, les contestations relèvent du Tribunal fédéral statuant en
 première et dernière instance.
 2
 
-38
-
-721.8
 Art. 98
 
 d) Réserve de la juridiction civile
 
 Les contestations entre le concessionnaire et la communauté qui dispose
-de la force relative aux clauses relevant du droit civil ou à celles qui, en raison de leur nature, ne peuvent être attribuées au droit public, sont du ressort de la juridiction civile.
+de la force relative aux clauses relevant du droit civil ou à celles qui, en raison de leur nature, ne peuvent être attribuées au droit public, sont du ressort
+de la juridiction civile.
 1
 
 Art. 99
@@ -2059,14 +2060,18 @@ Art. 99
 Sanctions administratives
 
 Les infractions aux dispositions de la présente loi, aux prescriptions d’exécution et aux décisions qui en découlent ainsi que la présentation d’un rapport au sens des articles 12 alinéa 3 et 55 alinéa 3 qui ne correspond pas à
-la situation réelle sont punies d’une amende allant de 1'000 francs à
-200'000 francs prononcée par le département compétent. *
+la situation réelle sont punies d’une amende allant de 1'000 francs à 200'000
+francs prononcée par le département compétent. *
 1
 
+38
+
+721.8
 Lorsque l'infraction a été commise dans la gestion d'une personne morale,
 d'une société en nom collectif ou d'une autre collectivité sans personnalité
 juridique, il est loisible de renoncer à poursuivre les personnes punissables
-et de condamner à leur place au paiement de l'amende la personne morale, la société en nom collectif ou la collectivité sans personnalité juridique.
+et de condamner à leur place au paiement de l'amende la personne morale,
+la société en nom collectif ou la collectivité sans personnalité juridique.
 2
 
 3
@@ -2093,15 +2098,11 @@ la présente loi. Sont applicables les dispositions générales de la loi canton
 
 La procédure pénale est réglée par la législation spéciale.
 
-L'action pénale se prescrit par cinq ans dès la commission de l'infraction
-et en tout cas dans les dix ans dès ce même moment. L'interruption de la
-prescription est réglée par les dispositions du Code pénal suisse. L'amende
-se prescrit par cinq ans.
+L'action pénale se prescrit par cinq ans dès la commission de l'infraction et
+en tout cas dans les dix ans dès ce même moment. L'interruption de la prescription est réglée par les dispositions du Code pénal suisse. L'amende se
+prescrit par cinq ans.
 3
 
-39
-
-721.8
 9 Dispositions transitoires et finales
 Art. 101
 1
@@ -2119,9 +2120,11 @@ la loi sur l'utilisation des forces hydrauliques du 5 février 1957;
 le règlement du 15 octobre 1986 concernant l'exécution de la loi sur
 l'utilisation des forces hydrauliques du 5 février 1957;
 le décret concernant la création d'un fonds pour le rachat d'aménagements hydroélectriques du 14 novembre 1977;
-le décret concernant la participation financière du canton à l'aménagement hydroélectrique du Valais du 3 juillet 1957, à l'exception de
-l'article 3 alinéa 2 relatif aux compétences financières.
+le décret concernant la participation financière du canton à l'aménagement hydroélectrique du Valais du 3 juillet 1957, à l'exception de l'article 3 alinéa 2 relatif aux compétences financières.
 
+39
+
+721.8
 Sont suspendues au sens de l'article 18 alinéa 4 de la présente loi toutes
 les dispositions contraires, notamment:
 2
@@ -2135,36 +2138,32 @@ d)
 e)
 f)
 g)
-
 h)
-
-40
-
-l'article 9 de la loi forestière du 1er février 1985 et les articles 9 et 10
-du règlement d'exécution du 11 décembre 1985 de ladite loi;
-l'article 32 du règlement d'exécution du 13 février 1980 de la loi fédérale sur la pêche du 14 décembre 1973 et de la loi cantonale sur la
-pêche du 14 mai 1915, en tant que l'autorité compétente pour statuer
-sur l'autorisation spéciale pour interventions techniques dans des
-eaux piscicoles ne serait pas le Conseil d'Etat;
-les articles 9, 10 et 47 alinéa 1 lettre f de la loi du 6 juillet 1932 sur les
-cours d'eau du 6 juillet 1932;
-notamment les articles 7, 22, 31 et 34 de la loi concernant l'application de la loi fédérale sur la protection des eaux contre la pollution du
-16 novembre 1978 ainsi que les articles premier et 7 à 11 de l'arrêté
-concernant l'exploitation de gravières du 10 avril 1964;
-les articles 3 et 33 à 43 de la loi concernant l'application de la loi fédérale sur l'aménagement du territoire du 23 janvier 1987;
-les articles 4 et 20 à 42 de l'ordonnance sur les constructions du 5
-janvier 1983;
-les articles 5, 6 et 8 de l'ordonnance sur l'organisation et les attributions de la Commission cantonale pour la protection de la nature, du
-paysage et des sites du 18 juin 1982;
-les articles 15, 38 à 49 et 228 à 233 de la loi sur les routes du 3 sep tembre 1965;
-
-721.8
 i)
 
 k)
 
 l)
 
+40
+
+l'article 9 de la loi forestière du 1 er février 1985 et les articles 9 et 10 du
+règlement d'exécution du 11 décembre 1985 de ladite loi;
+l'article 32 du règlement d'exécution du 13 février 1980 de la loi fédérale sur la pêche du 14 décembre 1973 et de la loi cantonale sur la
+pêche du 14 mai 1915, en tant que l'autorité compétente pour statuer
+sur l'autorisation spéciale pour interventions techniques dans des eaux
+piscicoles ne serait pas le Conseil d'Etat;
+les articles 9, 10 et 47 alinéa 1 lettre f de la loi du 6 juillet 1932 sur les
+cours d'eau du 6 juillet 1932;
+notamment les articles 7, 22, 31 et 34 de la loi concernant l'application
+de la loi fédérale sur la protection des eaux contre la pollution du 16
+novembre 1978 ainsi que les articles premier et 7 à 11 de l'arrêté
+concernant l'exploitation de gravières du 10 avril 1964;
+les articles 3 et 33 à 43 de la loi concernant l'application de la loi fédérale sur l'aménagement du territoire du 23 janvier 1987;
+les articles 4 et 20 à 42 de l'ordonnance sur les constructions du 5 janvier 1983;
+les articles 5, 6 et 8 de l'ordonnance sur l'organisation et les attributions de la Commission cantonale pour la protection de la nature, du
+paysage et des sites du 18 juin 1982;
+les articles 15, 38 à 49 et 228 à 233 de la loi sur les routes du 3 septembre 1965;
 les articles premier à 6 du règlement concernant l'établissement et
 l'exploitation des téléphériques et skilifts sans concession fédérale du
 18 octobre 1954 ainsi que les articles 2 à 6 de l'ordonnance du 5 février 1958 concernant l'établissement et l'exploitation de téléphériques
@@ -2173,20 +2172,18 @@ les articles 1, 2 et 6 de la loi cantonale sur le travail du 16 novembre
 1966 ainsi que les articles 1 et 2 du règlement d'exécution du 12 juillet
 1974 de dite loi, les articles 3 à 8 de l'arrêté concernant l'organisation
 du travail et de la protection des travailleurs sur les grands chantiers
-du 25 juillet 1973 et l'article 11 de l'arrêté concernant les machines
-utilisées dans les ouvrages souterrains de génie civil, de mines et de
-travaux publics du 27 juin 1961;
+du 25 juillet 1973 et l'article 11 de l'arrêté concernant les machines utilisées dans les ouvrages souterrains de génie civil, de mines et de travaux publics du 27 juin 1961;
 l'article 11 de la loi sur la protection contre l'incendie et les éléments
 naturels du 18 novembre 1977, les articles 3 et 11 du règlement d'application du 4 octobre 1978 de dite loi et l'article 11 de l'ordonnance
 d'exécution de la loi fédérale et de l'ordonnance fédérale sur les substances explosibles du 30 mars 1983.
 
+721.8
 Art. 102
 
 Dispositions transitoires
 a) En général
 
-Après l'entrée en vigueur de la présente loi, toutes les décisions et autorisations accordées ou renouvelées en vue d'utiliser un cours d'eau sont
-soumises au nouveau droit.
+Après l'entrée en vigueur de la présente loi, toutes les décisions et autorisations accordées ou renouvelées en vue d'utiliser un cours d'eau sont soumises au nouveau droit.
 1
 
 Les concessions de droits d'eau accordées avant l'entrée en vigueur de la
@@ -2203,18 +2200,18 @@ c)
 
 l'étendue du droit d'utilisation;
 les prestations et charges du concessionnaire en vertu de la concession;
-le principe de son existence et la portée du droit de retour, relèvent
-de la législation en force au moment de l'octroi de la concession de
-droits d'eau, pour autant que celle-ci n'ait pas réservé expressément
-ou dans le cas d'espèce l'application du nouveau droit.
+le principe de son existence et la portée du droit de retour, relèvent de
+la législation en force au moment de l'octroi de la concession de droits
+d'eau, pour autant que celle-ci n'ait pas réservé expressément ou dans
+le cas d'espèce l'application du nouveau droit.
 
-41
-
-721.8
 Pour les concessions de droits d’eau accordées avant l’entrée en vigueur
-de la loi sur l’utilisation des forces hydrauliques du 5 février 1957 mais
-après la mise en vigueur de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques (entrée en force le 1 er janvier 1918 mais applicable rétroactivement à toutes les concessions de droits d’eau octroyées
-depuis le 25 octobre 1908), sont applicables les dispositions de la législation fédérale sur la portée du droit de retour. *
+de la loi sur l’utilisation des forces hydrauliques du 5 février 1957 mais après
+la mise en vigueur de la loi fédérale du 22 décembre 1916 sur l’utilisation
+des forces hydrauliques (entrée en force le 1 er janvier 1918 mais applicable
+rétroactivement à toutes les concessions de droits d’eau octroyées depuis le
+25 octobre 1908), sont applicables les dispositions de la législation fédérale
+sur la portée du droit de retour. *
 4
 
 Art. 103
@@ -2222,23 +2219,27 @@ Art. 103
 b) Exonération fiscale
 
 Les ouvrages et installations, qui reviennent à la communauté qui dispose
-de la force lors de l'exercice du droit de retour ou par rachat et qui servent
-à l'alimentation en énergie électrique de celle-ci, ne sont pas soumis à l'impôt sur les bénéfices en capital.
+de la force lors de l'exercice du droit de retour ou par rachat et qui servent à
+l'alimentation en énergie électrique de celle-ci, ne sont pas soumis à l'impôt
+sur les bénéfices en capital.
 1
 
-Seule la réalisation des réserves latentes est soumise à l'impôt sur les bénéfices en capital, dans la mesure où ces réserves latentes sont transférées par une écriture comptable, par la vente ou l'apport contre rémunéra tion dans la fortune d'une association de communes, d'une société de personnes ou de capitaux et où ces apports de biens ne sont pas destinés au
-seul approvisionnement en énergie de la communauté qui dispose de la
-force. Le taux de l'impôt est de quatre pour cent pour l'impôt cantonal et de
-quatre pour cent pour l'impôt communal.
+Seule la réalisation des réserves latentes est soumise à l'impôt sur les bénéfices en capital, dans la mesure où ces réserves latentes sont transférées
+par une écriture comptable, par la vente ou l'apport contre rémunération
+dans la fortune d'une association de communes, d'une société de personnes
+ou de capitaux et où ces apports de biens ne sont pas destinés au seul approvisionnement en énergie de la communauté qui dispose de la force. Le
+taux de l'impôt est de quatre pour cent pour l'impôt cantonal et de quatre
+pour cent pour l'impôt communal.
 2
 
-Les dispositions relatives au remploi (au sens de la législation fiscale en
-vigueur) sont applicables par analogie. Il incombe aux autorités fiscales
-cantonales d'appliquer ces prescriptions.
+41
+
+721.8
+Les dispositions relatives au remploi (au sens de la législation fiscale en vigueur) sont applicables par analogie. Il incombe aux autorités fiscales cantonales d'appliquer ces prescriptions.
 3
 
-La procédure de taxation, de réclamation et de recours est réglée par la
-loi fiscale en vigueur.
+La procédure de taxation, de réclamation et de recours est réglée par la loi
+fiscale en vigueur.
 4
 
 Art. 104
@@ -2248,8 +2249,9 @@ hydrauliques existantes
 
 A l'entrée en vigueur de la présente loi, le Conseil d'Etat déterminera pour
 toutes les installations hydrauliques existantes, après avoir consulté le
-concessionnaire et la communauté qui dispose de la force et conformé ment aux droits d'eau concédés, la date de mise en service, pour autant
-que celle-ci n'ait pas déjà été définitivement fixée.
+concessionnaire et la communauté qui dispose de la force et conformément
+aux droits d'eau concédés, la date de mise en service, pour autant que
+celle-ci n'ait pas déjà été définitivement fixée.
 1
 
 Art. 105
@@ -2260,11 +2262,7 @@ Les représentants de l'Etat au sein des FMV veillent à ce que ses statuts
 soient conformes aux dispositions de la présente loi.
 1
 
-42
-
-721.8
-Les FMV au sens de la présente loi reprennent avec actifs et passifs les
-affaires des FMV créées par le décret du 3 juillet 1957.
+Les FMV au sens de la présente loi reprennent avec actifs et passifs les affaires des FMV créées par le décret du 3 juillet 1957.
 2
 
 L'Etat demeure subsidiairement responsable pour les engagements existants au moment de la reprise.
@@ -2298,12 +2296,12 @@ La présente loi sera soumise à la votation populaire.
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-43
+42
 
 721.8
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
 Elément
 
@@ -2531,43 +2529,43 @@ Art. 22
 
 titre modifié
 
-44
+BO/Abl. 15/2014
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
 
-BO/Abl. 15/2014
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+43
 
 721.8
-Décision
+Adoption
 
 Elément
 
@@ -2848,10 +2846,10 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 12/2017
 
-45
+44
 
 721.8
-Décision
+Adoption
 
 Elément
 
@@ -2989,47 +2987,69 @@ Art. 102 al. 4
 
 modifié
 
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+10.11.2016
 
-46
+01.01.2018
+
+Art. 70 al. 1bis
+
+introduit
+
+10.11.2016
+
+01.01.2018
+
+Art. 71 al. 2
+
+introduit
+
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+
+bis
+
+45
 
 721.8
 
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
 
 Acte législatif
 
@@ -3049,9 +3069,13 @@ première
 version
 modifié
 
+10.11.2016
+
 15.03.2017
 
 modifié
+
+Art. 1 al. 1, b)
 
 10.11.2016
 
@@ -3223,14 +3247,6 @@ Art. 26 al. 1, l)
 
 introduit
 
-Art. 27 al. 2
-
-10.11.2016
-
-15.03.2017
-
-modifié
-
 RO/AGS 1990 f 11, 172
 | d 11, 180
 BO/Abl. 49/2016,
@@ -3280,8 +3296,6 @@ BO/Abl. 49/2016,
 12/2017
 BO/Abl. 49/2016,
 12/2017
-BO/Abl. 49/2016,
-12/2017
 
 Art. 1 al. 1
 
@@ -3289,16 +3303,12 @@ Art. 1 al. 1
 
 Art. 1 al. 1, a)
 
-10.11.2016
-
-Art. 1 al. 1, b)
-
-47
+46
 
 721.8
 Elément
 
-Décision
+Adoption
 
 Modification
 
@@ -3310,10 +3320,19 @@ Entrée en
 vigueur
 15.03.2017
 
-Art. 27 al. 2, a)
-Art. 27 al. 2, b)
+Art. 27 al. 2
 
 modifié
+
+Art. 27 al. 2, a)
+
+10.11.2016
+
+15.03.2017
+
+modifié
+
+Art. 27 al. 2, b)
 
 10.11.2016
 
@@ -3513,14 +3532,6 @@ Art. 59e
 
 introduit
 
-Art. 59f
-
-10.11.2016
-
-15.03.2017
-
-introduit
-
 BO/Abl. 49/2016,
 12/2017
 BO/Abl. 49/2016,
@@ -3576,12 +3587,12 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 12/2017
 
-48
+47
 
 721.8
 Elément
 
-Décision
+Adoption
 
 Modification
 
@@ -3593,10 +3604,19 @@ Entrée en
 vigueur
 15.03.2017
 
-Art. 59g
-Art. 60
+Art. 59f
 
 introduit
+
+Art. 59g
+
+10.11.2016
+
+15.03.2017
+
+introduit
+
+Art. 60
 
 10.11.2016
 
@@ -3633,27 +3653,19 @@ Art. 70
 15.03.2017
 
 Art. 70 al. 1
-Art. 70 al. 2
-Art. 70 al. 3
-Art. 70a
+Art. 70 al. 1bis
 
 12.03.2014
-15.12.2004
-15.12.2004
 10.11.2016
 
 01.01.2015
-01.06.2005
-01.06.2005
-15.03.2017
+01.01.2018
 
 révisé
 totalement
 révisé
 totalement
 abrogé
-modifié
-modifié
 introduit
 
 BO/Abl. 49/2016,
@@ -3664,9 +3676,38 @@ BO/Abl. 49/2016,
 12/2017
 BO/Abl. 49/2016,
 12/2017
+BO/Abl. 49/2016,
+12/2017
 BO/Abl. 38/2011
 
+Art. 70 al. 2
+Art. 70 al. 3
+Art. 70a
+
+15.12.2004
+15.12.2004
+10.11.2016
+
+01.06.2005
+01.06.2005
+15.03.2017
+
+modifié
+modifié
+introduit
+
 Art. 71 al. 2
+Art. 71 al. 2bis
+
+12.03.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+abrogé
+introduit
+
 Art. 71 al. 4
 Art. 87
 Art. 88
@@ -3678,7 +3719,6 @@ Art. 93
 Art. 93a
 Art. 99 al. 1
 
-12.03.2014
 15.12.2004
 15.12.2004
 15.12.2004
@@ -3690,7 +3730,6 @@ Art. 99 al. 1
 15.12.2004
 10.11.2016
 
-01.01.2015
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3702,7 +3741,6 @@ Art. 99 al. 1
 01.06.2005
 15.03.2017
 
-abrogé
 modifié
 abrogé
 abrogé
@@ -3722,26 +3760,30 @@ Art. 102 al. 4
 
 modifié
 
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 15/2014
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 15/2014
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 2/2005
-BO/Abl. 49/2016,
-12/2017
-BO/Abl. 49/2016,
-12/2017
+48
 
-49
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 2/2005
+BO/Abl. 49/2016,
+12/2017
+BO/Abl. 49/2016,
+12/2017
