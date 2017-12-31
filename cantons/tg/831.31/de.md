@@ -3,17 +3,17 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1205/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
 
 831.31
 
-Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (TG ELV) \*
 
-vom 11.12.2007 (Stand 01.01.2016)
+vom 11.12.2007 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -68,7 +68,7 @@ vom 11.12.2007 (Stand 01.01.2016)
 
 <sup>1</sup> Anerkannte Heime im Kanton Thurgau im Sinne von Artikel 25a Absatz 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^3] sind:
 
-- 1. Einrichtungen, die auf der Spitalliste gemäss § 29 KVG[^4] und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung[^5] aufgeführt sind;
+- 1. Einrichtungen, die auf der Spitalliste gemäss § 29 TG KVG[^4] und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung[^5] aufgeführt sind;
 - 2. Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)[^6];
 - 3. Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss § 6c SHG;
 - 4. Einrichtungen mit Betriebsbewilligung gemäss Artikel 13 Absatz 1 Buchstabe a der Verordnung über die Aufnahme von Pflegekindern (PAVO)[^7];
@@ -77,7 +77,7 @@ vom 11.12.2007 (Stand 01.01.2016)
 
 ###### § 6 Maximal anrechenbare Tagestaxe \*
 
-<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
+<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
 
 <sup>1</sup> Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: \*
 
@@ -107,9 +107,9 @@ vom 11.12.2007 (Stand 01.01.2016)
 
 # 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
 
-###### § 9 Spitexorganisationen
+###### § 9 Anerkannte ambulante Organisationen \*
 
-<sup>1</sup> Kosten von nach Artikel 51 KVV[^10] anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
+<sup>1</sup> Bei den vom Kanton oder der Gemeinde anerkannten Organisationen der ambulanten Hilfe, Pflege und Betreuung zu Hause handelt es sich grundsätzlich um Organisationen gemäss § 22 TG KVG[^10]. \*
 
 ###### § 9a \* Eigenanteil an ambulante Pflegeleistungen
 
@@ -117,15 +117,15 @@ vom 11.12.2007 (Stand 01.01.2016)
 
 ###### § 10 Direkt angestelltes Personal
 
-<sup>1</sup> Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation erbracht werden kann.
+<sup>1</sup> Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit nur für den Teil der Hilfe, Pflege und Betreuung vergütet, der nicht durch eine anerkannte ambulante Organisation erbracht werden kann. \*
 
-<sup>2</sup> Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, sowie das Anforderungsprofil und den maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. \*
+<sup>2</sup> Das Amt für Gesundheit nimmt Stellung zur Hilfe, Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten ambulanten Organisation erbracht werden kann, sowie zum Anforderungsprofil und maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person. Wird das Amt für Gesundheit nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. \*
 
 <sup>3</sup> Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle über die Ablehnung des Assistenzbeitrages beizulegen. \*
 
 ###### § 11 Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft \*
 
-<sup>1</sup> Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: \*
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: \*
 
 - 1. nicht in der EL-Berechnung eingeschlossen sind und
 - 2. \* durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
@@ -133,37 +133,45 @@ vom 11.12.2007 (Stand 01.01.2016)
 
 <sup>2</sup> Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 
-<sup>3</sup> Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin oder den Partner in faktischer Lebensgemeinschaft, Spitexorganisationen oder Dritte werden nicht zusätzlich vergütet. \*
+<sup>3</sup> Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin oder den Partner in faktischer Lebensgemeinschaft, anerkannte ambulante Organisationen oder Dritte werden nicht zusätzlich vergütet. \*
 
-<sup>4</sup> Eine Vergütung darf erst ausgerichtet werden, nachdem das Gesundheitsamt die Kosten geprüft und genehmigt hat. \*
+<sup>4</sup> Eine Vergütung darf erst ausgerichtet werden, nachdem das Amt für Gesundheit die Kosten geprüft und Stellung genommen hat. \*
 
-###### § 12 Tagesstrukturen
+###### § 12 Tagesstätten und andere anerkannte ambulante Organisationen \*
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen[^11] oder in Tagesstrukturen von anerkannten Heimen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25 Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^11] oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50.– und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100.– pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist. \*
 
 <sup>2</sup> Keine Kosten werden vergütet:
 
 - 1. bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro Monat;
 - 2. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^12].
 
+###### § 12a \* Anerkannte gemeinnützige Entlastungsdienste
+
+<sup>1</sup> Kosten für Hilfe und Betreuung durch anerkannte gemeinnützige Entlastungsdienste werden höchstens für 32 Stunden pro Monat vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, jedoch höchstens Fr. 35.– pro Stunde und Haushalt.
+
 ###### § 13 Haushaltshilfe
 
-<sup>1</sup> Kosten für die notwendige Hilfe und Betreuung im Haushalt durch anerkannte Spitexorganisationen werden vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch 25 Franken pro Stunde und Haushalt. \*
+<sup>1</sup> Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25.– pro Stunde und Haushalt. \*
 
-<sup>2</sup> Kosten für die notwendige Hilfe und Betreuung im Haushalt werden mit höchstens 25 Franken pro Stunde und Haushalt und 4 800 Franken pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, welche: \*
+<sup>2</sup> Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25.– pro Stunde und Haushalt und Fr. 4 800.– pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, welche: \*
 
 - 1. nicht im gleichen Haushalt lebt oder
-- 2. nicht über eine anerkannte Spitexorganisation eingesetzt wird.
+- 2. \* nicht über eine anerkannte ambulante Organisation eingesetzt wird.
 
-###### § 14 Begleitetes oder betreutes Wohnen
+###### § 14 Begleitetes Wohnen \*
 
-<sup>1</sup> Die Kosten für begleitetes oder betreutes Wohnen zu Hause werden mit höchstens 25 Franken pro Stunde und 4 800 Franken pro Jahr vergütet, wenn die Begleitung oder Betreuung durch eine von der kantonalen Ausgleichskasse anerkannte Organisation erfolgt.
+<sup>1</sup> Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50.– pro Stunde und Fr. 9 600.– pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. \*
 
-<sup>2</sup> Die Kosten für die Bereitstellung von Grundleistungen für begleitetes oder betreutes Wohnen zu Hause werden zusätzlich mit höchstens 3 600 Franken pro Jahr und Wohnung vergütet, wenn: \*
+<sup>2</sup> … \*
+
+###### § 14a \* Betreutes Wohnen
+
+<sup>1</sup> Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu Hause werden mit höchstens Fr. 8 400.– pro Jahr und Wohnung vergütet, wenn:
 
 - 1. die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
-- 2. das Heim die Richtlinien des Kantons für begleitetes oder betreutes Wohnen erfüllt und
-- 3. die Notwendigkeit im Einzelfall ärztlich bescheinigt ist.
+- 2. das Heim die Weisungen des Departementes für Finanzen und Soziales betreffend die Bewilligung und den Betrieb von Einrichtungen für pflegebedürftige Menschen (Pflegeheime) erfüllt und
+- 3. die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist.
 
 ###### § 15 Anrechnung der Hilflosenentschädigung
 
@@ -229,6 +237,7 @@ ABl. 50/2007
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
+| Erlasstitel | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 3 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
 | § 4 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 4 Abs. 1, 3. | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
@@ -244,6 +253,7 @@ ABl. 50/2007
 | § 5b | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
 | § 6 | 28.10.2014 | 01.01.2015 | Titel geändert | 44/2014 |
 | § 6 Abs. 1a | 10.11.2015 | 01.01.2016 | eingefügt | 46/2015 |
+| § 6 Abs. 1a | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 6 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 6 Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
 | § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
@@ -270,19 +280,36 @@ ABl. 50/2007
 | § 6 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 6 Abs. 2 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
 | § 7 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 9 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
+| § 9 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 9a | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 10 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 10 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 10 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 11 | 03.12.2013 | 01.01.2014 | Titel geändert | 49/2013 |
 | § 11 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 11 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 11 Abs. 1, 2. | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
 | § 11 Abs. 1, 3. | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
 | § 11 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 11 Abs. 3 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 11 Abs. 3 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 11 Abs. 4 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 11 Abs. 4 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 12 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
+| § 12 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 12a | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 13 Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 13 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 13 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 13 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 13 Abs. 2, 2. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 14 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
+| § 14 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 14 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 14 Abs. 2 | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 14a | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 
 [^1]: SR 832.102
 [^2]: SR 832.10
@@ -293,7 +320,7 @@ ABl. 50/2007
 [^7]: SR 211.222.338
 [^8]: 411.411
 [^9]: SR 831.101
-[^10]: SR 832.102
+[^10]: 832.1
 [^11]: SR 831.26
 [^12]: SR 831.30
 [^13]: SR 831.30
