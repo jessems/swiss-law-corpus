@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2017-12-01"
-source: "https://www.lexfind.ch/tolv/108370/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/108375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 1. Dezember 2017)
+Vom 9. Dezember 1998 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwal­
@@ -154,8 +154,7 @@ Rettungsdienst
 2
 …*
 3
-Administrativ zugeteilt sind der Gesundheitsdirektion die Ambulanten
-Psychiatrischen Dienste. *
+…*
 § 8
 Finanzdirektion
 1
@@ -179,6 +178,7 @@ Die Staatskanzlei umfasst:
 Kanzlei
 2.
 Staatsarchiv
+
 3
 
 153.2
@@ -390,27 +390,32 @@ Beschluss
 10.05.2016
 27.06.2017
 27.06.2017
+27.06.2017
 
 6
 
 Inkrafttreten
 01.01.2017
 01.12.2017
+01.01.2018
 01.12.2017
 
 Element
 § 4 Abs. 2
 § 7 Abs. 1, 3.
 § 7 Abs. 3
+§ 7 Abs. 3
 
 Änderung
 geändert
+aufgehoben
 aufgehoben
 eingefügt
 
 GS Fundstelle
 GS 2016/053
 GS 2017/028
+GS 2017/077
 GS 2017/028
 
 153.2
@@ -611,6 +616,7 @@ GS 28, 107
 153.2
 Element
 § 7 Abs. 3
+§ 7 Abs. 3
 § 8 Abs. 1, 5.
 § 8 Abs. 2
 
@@ -618,20 +624,24 @@ Element
 
 Beschluss
 27.06.2017
+27.06.2017
 06.04.2004
 24.06.2008
 
 Inkrafttreten
 01.12.2017
+01.01.2018
 01.05.2004
 01.01.2008
 
 Änderung
 eingefügt
+aufgehoben
 geändert
 geändert
 
 GS Fundstelle
 GS 2017/028
+GS 2017/077
 GS 28, 73
 GS 29, 799
