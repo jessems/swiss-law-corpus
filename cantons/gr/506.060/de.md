@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/45371/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -14,81 +14,109 @@ format: "pdf"
 Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und
 pflegebedürftigen Personen (Verordnung zum
-Krankenpflegegesetz)
-Vom 11. Dezember 2007 (Stand 1. Januar 2017)
+Krankenpflegegesetz, VOzKPG)
+Vom 19. Dezember 2017 (Stand 1. Januar 2018)
 
-Gestützt auf Art. 52 des Gesetzes vom 2. Dezember 19791)
-von der Regierung erlassen am 11. Dezember 2007
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
+von der Regierung erlassen am 19. Dezember 2017
 
-1. Beiträge an die Spitäler
+1. Rechnungslegung
 Art. 1
-Definitionen
+Spitäler, Kliniken und Geburtshäuser
 1
-Ein Fall im Sinne dieser Verordnung ist ein stationärer Fall gemäss den Vorgaben
-von SwissDRG. *
+Spitäler, Kliniken und Geburtshäuser (nachfolgend Spitäler), die sich auf der
+Spitalliste des Kantons befinden und ihren Standort im Kanton haben, sind ver pflichtet:
+a)
+die Jahresrechnung gemäss den von der Stiftung für Fachempfehlungen zur
+Rechnungslegung erlassenen Grundsätzen zur Rechnungslegung (Swiss
+GAAP FER) und dem darauf beruhenden Handbuch des Bündner Spital- und
+Heimverbands zu erstellen. Das Handbuch ist vom Gesundheitsamt (Amt) zu
+genehmigen;
+b)
+einen Vergütungsbericht analog den Vorgaben von Artikel 663bbis OR2) zu erstellen;
+c)
+die Kosten und Leistungen gemäss der Verordnung über die Kostenermittlung
+und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in
+der Krankenversicherung3) (VKL) und dem Handbuch REKOLE® von
+H+ Die Spitäler der Schweiz zu ermitteln und zu erfassen.
 2
-…*
+Der Vergütungsbericht ist als Anhang zur Bilanz und auf der Webseite der Spitäler
+zu veröffentlichen.
 3
-…*
-Art. 2 *
-Publikation von Betriebsdaten
-1
-Beiträge für gemeinwirtschaftliche Leistungen werden Spitälern, Kliniken und Geburtshäusern (nachfolgend Spitäler) mit Standort im Kanton nur ausgerichtet, wenn
-das Gesundheitsamt vom Spital, der Klinik oder dem Geburtshaus ermächtigt wird,
-dessen Betriebsdaten zu veröffentlichen. Personenbezogene Daten dürfen nur in anonymisierter Form veröffentlicht werden.
-Art. 2a *
-
-…
-
-Art. 3 *
-
-…
-
+Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 1)
+2)
+3)
 
-BR 506.000
+BR 110.100
+SR 220
+SR 832.104
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 506.060
-Art. 4
-Fallbeiträge *
-1
-Fallbeiträge werden ausgerichtet für die stationäre Behandlung von KVG- und
-IV-/MV-versicherten Personen mit Wohnsitz im Kanton Graubünden. *
-2
-Voraussetzung für die Beitragsleistung des Kantons gemäss Artikel 41 Absatz 3
-KVG ist eine Kostengutsprache der Kantonsärztin beziehungsweise des Kantonsarztes oder der Stellvertretung.
-3
-…*
 4
-…*
+
+Spitäler mit einer Pflegeabteilung haben für diese eine separate Rechnung zu führen.
 5
-…*
-6
-…*
-7
-…*
-Art. 4a *
-Übrige Betriebsbeiträge
+Das Amt kann bei den Geburtshäusern die Anforderungen an die Rechnungslegung
+reduzieren oder diese von der Pflicht zur Führung einer Kostenrechnung befreien.
+Art. 2
+Alters- und Pflegeheime sowie Pflegegruppen
 1
-Das Departement teilt die Gesamtkredite für den Notfall- und Krankentransportdienst, für die universitäre Lehre und die Forschung, für die gemeinwirtschaftlichen
-Leistungen und für die Sicherstellung der Versorgung auf die Spitäler auf.
-Art. 5 *
+Die Jahresrechnung ist gemäss den von der Stiftung für Fachempfehlungen zur
+Rechnungslegung erlassenen Grundsätzen zur Rechnungslegung (Swiss GAAP
+FER) und dem darauf beruhenden Handbuch des Bündner Spital- und Heimverbands
+zu erstellen. Das Handbuch ist vom Amt zu genehmigen.
+2
+Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen.
+3
+Die Kostenrechnung ist gemäss dem Handbuch des Verbands Heime und Institutionen Schweiz und den Vorgaben des Amts zu erstellen.
+4
+Der Vergütungsbericht ist analog den Vorgaben von Artikel 663bbis OR3) zu erstellen und als Anhang zur Bilanz sowie auf der Webseite des Alters- und Pflegeheimes
+zu veröffentlichen.
+5
+Der Vergütungsbericht ist als Anhang zur Bilanz und auf der Webseite der Altersund Pflegeheime zu veröffentlichen.
+6
+Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
+Art. 3
+Dienste der häuslichen Pflege und Betreuung
+1
+Die Jahresrechnung ist gemäss den Vorgaben des Amts zu erstellen.
+2
+Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen.
+3
+Investitionen mit einem Anschaffungswert von über 3000 Franken pro Objekt sind
+in der Anlagebuchhaltung zu erfassen und während der Nutzungsdauer linear
+abzuschreiben. Die Nutzungsdauer richtet sich nach dem Handbuch des Spitex Verbands Schweiz.
+4
+Die Kostenrechnung ist gemäss dem Handbuch des Spitex Verbands Schweiz und
+den Vorgaben des Amts zu führen.
+5
+Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
+6
+Das Amt kann bei den Diensten ohne kommunalen Leistungsauftrag die Anforderungen an die Rechnungslegung reduzieren oder diese von der Pflicht zur Führung
+einer Kostenrechnung befreien.
+Art. 4
+Zugelassene Pflegefachpersonen
+1
+Die Jahresrechnung ist gemäss den Vorgaben des Amts zu erstellen.
 
-…
+3)
 
-Art. 6 *
+2
 
-…
+SR 220
 
-Art. 7
-Einzureichende Unterlagen *
+506.060
+2. Einzureichende Unterlagen
+Art. 5
+Spitäler
 1
 Spitäler, die sich auf der Spitalliste des Kantons befinden und ihren Standort im
-Kanton haben, sind verpflichtet, dem Gesundheitsamt folgende Unterlagen einzureichen: *
+Kanton haben, sind verpflichtet, dem Amt folgende Unterlagen einzureichen:
 a)
 die Krankenhausstatistik und die medizinische Statistik gemäss den Vorgaben
 des Bundesamts für Statistik;
@@ -98,268 +126,303 @@ mit Angaben über die Herkunft, das Alter, den Kostenträger und die Versicherun
 c)
 jeweils innert 30 Tagen nach Ende eines Quartals die Daten der medizinischen
 Statistik inklusive der fakultativen Daten im Minimaldatensatz;
-d) * Patientendaten soweit diese zur Überprüfung der Beitragspflicht und zur Beitragsgewährung notwendig sind;
-e) * Daten hinsichtlich Leistungsspektrum und Leistungsmenge;
-f) * die für den Kantonsbeitrag massgebenden Finanzdaten anhand eines vom Gesundheitsamt zur Verfügung gestellten Formulars;
-g) * die Betriebsrechnung REKOLE aggregiert nach dem ITAR-K Modell von H+
-Die Spitäler der Schweiz;
-
-2
-
-506.060
-h) * bis spätestens am 31. März des Folgejahres die Kostenrechnung, das Ergebnis
-der von der Regierung vorgegebenen Qualitätsmessungen, sowie die zur Beitragsbemessung und zur Überprüfung der Betriebsbewilligung notwendigen
+d)
+Patientendaten, soweit sie zur Überprüfung der Beitragspflicht und zur Beitragsgewährung notwendig sind;
+e)
+Daten hinsichtlich Leistungsspektrum und Leistungsmenge;
+f)
+die für den Kantonsbeitrag massgebenden Finanzdaten anhand eines vom Amt
+zur Verfügung gestellten Formulars;
+g)
+die Betriebsrechnung REKOLE aggregiert nach dem ITAR-K Modell von
+H+ Die Spitäler der Schweiz;
+h)
+bis spätestens am 31. März des Folgejahres die Kostenrechnung, das Ergebnis
+der von der Regierung vorgegebenen Qualitätsmessungen sowie die zur Beitragsbemessung und zur Überprüfung der Betriebsbewilligung notwendigen
 Daten und Unterlagen;
-i) * bis spätestens am 30. April des Folgejahres die einer ordentlichen Revision
-gemäss Artikel 727 OR unterzogene Jahresrechnung mit der Anlagebuchhaltung sowie den umfassenden Bericht der Revisionsstelle.
-Art. 7a *
-Anstellungsbedingungen
+i)
+bis spätestens am 30. April des Folgejahres die einer ordentlichen Revision
+gemäss Artikel 727 OR1) unterzogene Jahresrechnung mit der Anlagebuchhaltung sowie den umfassenden Bericht der Revisionsstelle;
+j)
+alle im Protokollerfassungs- und Qualitätsmanagementprogramm erfassten
+Daten der Rettungsdienste.
+Art. 6
+Alters- und Pflegeheime sowie Pflegegruppen
 1
-Spitäler erfüllen die Anforderungen branchenüblicher Anstellungsbedingungen,
-wenn sie in den Anstellungsverträgen mit den Mitarbeitenden die Bestimmungen des
-Personalmusterreglementes des Bündner Spital- und Heimverbandes nicht unterschreiten.
-Art. 8 *
-Auszahlung der Beiträge
-1
-Das Gesundheitsamt richtet jeweils Ende Monat Akontozahlungen in der Höhe von
-90 Prozent der Zahlungen des Vorjahres aus.
-2
-Per Ende des Quartalsfolgemonats richtet es jeweils auf der Basis der provisori schen Falldaten provisorische Leistungsbeiträge aus.
-3
-Die definitive Festsetzung der Leistungsbeiträge erfolgt durch das Gesundheitsamt
-nach Prüfung der statistischen Daten und der Finanzdaten.
-4
-Die übrigen Betriebsbeiträge des Kantons werden jeweils zu einem Viertel am
-Ende jedes Quartals ausgerichtet.
-5
-Der Gemeindeanteil wird durch den Kanton vorfinanziert und den Gemeinden im
-darauffolgenden Jahr in Rechnung gestellt.
-Art. 8a *
-Beitragskürzungen
-1
-Eine Kürzung gemäss Artikel 18f Absatz 1 Litera a des Gesetzes wird vorgenommen, wenn die Anforderungen gemäss Artikel 13a Absatz 1 der Verordnung zum
-Gesundheitsgesetz nicht erfüllt werden.
-
-2. Rechnungslegung der Spitäler
-Art. 9
-Anforderungen
-1
-Spitäler und Kliniken, die sich auf der Spitalliste des Kantons befinden und ihren
-Standort im Kanton haben, sind verpflichtet: *
+Alters- und Pflegeheime und Pflegegruppen, die Anspruch auf Leistungsbeiträge
+erheben, haben dem Amt:
 a)
-die Jahresrechnung gemäss den von der Stiftung für Fachempfehlungen zur
-Rechnungslegung erlassenen Grundsätzen zur Rechnungslegung (Swiss
-GAAP FER) und dem darauf beruhenden Handbuch des Bündner Spital- und
-Heimverbandes zu erstellen. Das Handbuch ist vom Gesundheitsamt zu ge nehmigen;
+bis am 30. April des Folgejahres die einer ordentlichen Revision gemäss Artikel 727 OR2) unterzogene Jahresrechnung mit der Anlagebuchhaltung, den
+umfassenden Bericht der Revisionsstelle, die Kostenrechnung, das Ergebnis
+der von der Regierung vorgegebenen Qualitätsmessungen sowie die zur Beitragsbemessung und zur Überprüfung der Betriebsbewilligung notwendigen
+Daten und Unterlagen einzureichen;
+
+1)
+2)
+
+SR 220
+SR 220
+
 3
 
 506.060
 b)
 
-die Kosten und Leistungen gemäss der Verordnung des Bundesrates über die
-Kostenermittlung und die Leistungserfassung durch Spitäler und Pflegeheime
-in der Krankenversicherung (VKL) und dem Handbuch REKOLE® von H+
-Die Spitäler der Schweiz zu ermitteln und zu erfassen.
-2
-Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
-3
-Spitäler mit einer Pflegeabteilung haben für diese eine separate Rechnung zu führen.
+jeweils innert zehn Tagen nach Ende eines Quartals die Anzahl der je Pflege bedarfsstufe erbrachten Pflegetage für Pflegeleistungen und für Leistungen
+der Akut- und Übergangspflege zu melden sowie den aktuellen Richtstellenplan einzureichen.
 
-3. Beiträge an die Angebote zur stationären Pflege und
-Betreuung von Langzeitpatienten und von betagten Personen
+Art. 7
+
+Dienste der häuslichen Pflege und Betreuung sowie zugelassene
+Pflegefachpersonen
+1
+Dienste und zugelassene Pflegefachpersonen, die Anspruch auf Leistungsbeiträge
+erheben, haben dem Amt:
+a)
+bis am 31. März des Folgejahres die Betriebsdaten gemäss den Vorgaben des
+Amts, die Jahresrechnung mit der Anlagebuchhaltung, die Kostenrechnung sowie die zur Beitragsbemessung und zur Überprüfung der Betriebsbewilligung
+beziehungsweise der Anerkennung der Beitragsberechtigung notwendigen Daten und Unterlagen einzureichen;
+b)
+jeweils innert zehn Tagen nach Ende eines Quartals die Anzahl der in den beitragsberechtigten Leistungskategorien erbrachten Leistungseinheiten zu melden.
+
+3. Spitalplanung und Spitalliste
+Art. 8
+Anstellungsbedingungen
+1
+Spitäler erfüllen die Anforderungen branchenüblicher Anstellungsbedingungen,
+wenn sie in den Anstellungsverträgen mit den Mitarbeitenden die Bestimmungen des
+Personalmusterreglements des Bündner Spital- und Heimverbands nicht unterschreiten.
+
+4. Beiträge an die Spitäler
+Art. 9
+Fallbeiträge
+1
+Fallbeiträge werden ausgerichtet für die stationäre Behandlung von KVG- und IVversicherten Personen mit Wohnsitz im Kanton Graubünden.
+2
+Ein Fall im Sinne dieser Verordnung ist ein stationärer Fall gemäss der Definition
+der SwissDRG AG.
 Art. 10
+Beitragsvoraussetzungen
+1
+Voraussetzung für die Beitragsleistung des Kantons gemäss Artikel 41 Absatz 3
+KVG1) ist eine Kostengutsprache der Kantonsärztin beziehungsweise des Kantonsarztes oder der Stellvertretung.
+1)
+
+4
+
+SR 832.10
+
+506.060
+Art. 11
+Auszahlung der Beiträge
+1
+Das Amt richtet jeweils Ende Monat Akontozahlungen in der Höhe von 90 Prozent
+der Zahlungen des Vorjahres aus.
+2
+Per Ende des Quartalsfolgemonats richtet es jeweils auf der Basis der provisori schen Falldaten provisorische Leistungsbeiträge aus.
+3
+Die definitive Festsetzung der Leistungsbeiträge erfolgt durch das Amt nach Prüfung der statistischen Daten und der Finanzdaten.
+4
+Die Beiträge des Kantons für den Notfall- und Krankentransportdienst, für die universitäre Lehre und die Forschung, für die gemeinwirtschaftlichen Leistungen und
+für die Sicherstellung der Versorgung werden jeweils zu einem Viertel am Ende jedes Quartals ausgerichtet.
+5
+Der Gemeindeanteil wird durch den Kanton vorfinanziert und den Gemeinden im
+darauffolgenden Jahr in Rechnung gestellt.
+Art. 12
+Beitragskürzungen
+1
+Eine Kürzung gemäss Artikel 25 Absatz 1 Litera a des Gesetzes2) kann vom Amt
+vorgenommen werden, wenn die Anforderungen gemäss Artikel 11 Absatz 1 sowie
+Artikel 12 bis 15 der Verordnung zum Gesundheitsgesetz 3) nicht erfüllt werden.
+2
+Eine Kürzung gemäss Artikel 25 Absatz 1 Litera d und e des Gesetzes wird vom
+Amt vorgenommen, wenn:
+a)
+die Anforderung gemäss Artikel 11 Absatz 2 der Verordnung zum Gesundheitsgesetz nicht erfüllt wird; oder
+b)
+die jährlich in der Leistungsvereinbarung festgelegte Mindestzahl an Praktikumsplätzen zu Gunsten des Bildungszentrums Gesundheit und Soziales
+(BGS) nicht zur Verfügung gestellt wird.
+3
+Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 25 Absatz 1 Litera d und e des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regierung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
+
+5. Planungsregionen für die Pflege und Betreuung
+Art. 13
+Alters- und Pflegeheimregionen
+1
+Die Einteilung des Kantonsgebiets in Planungsregionen für die stationäre Pflege
+und Betreuung und die Zuteilung der Gemeinden zu den Planungsregionen werden
+im Anhang 4 festgelegt.
+
+2)
+3)
+
+BR 506.000
+BR 500.010
+
+5
+
+506.060
+Art. 14
+Spitex-Regionen
+1
+Die Einteilung des Kantonsgebiets in Planungsregionen für die ambulante Pflege
+und Betreuung und die Zuteilung der Gemeinden zu den Planungsregionen werden
+im Anhang 5 festgelegt.
+
+6. Beiträge an die Angebote zur stationären Pflege und
+Betreuung von Langzeitpatientinnen und -patienten und von
+betagten Personen
+Art. 15
 Investitionsbeiträge
 1
-Das Departement erteilt nach Beurteilung der Grundlagen zu Zweckbestimmung,
-Bedarf, Standortwahl, Betriebsführungskonzept, Raumprogramm, Kostenschätzung,
-Terminplan und Finanzierung die zur Weiterbearbeitung des Projekts notwendigen
-Weisungen.
+Das Departement für Justiz, Sicherheit und Gesundheit (Departement) erteilt nach
+Beurteilung der Grundlagen zu Zweckbestimmung, Bedarf, Standortwahl, Betriebsführungskonzept, Raumprogramm, Kostenschätzung, Terminplan und Finanzierung
+die zur Weiterbearbeitung des Projekts notwendigen Weisungen.
 2
 Die Regierung entscheidet gestützt auf das gemäss den Weisungen des Departementes überarbeitete Projekt über die Beitragsberechtigung und die Höhe des kantonalen Beitrags.
 3
 Investitionsbeiträge werden nur gewährt, wenn der Bedarf ausgewiesen ist und eine
 positive Stellungnahme der Planungsregion vorliegt.
-Art. 11 *
-Festlegung anerkannte Kosten
+Art. 16
+Anerkannte Betriebskosten
 1
-Als wirtschaftliche Alters- und Pflegeheime und Pflegegruppen gelten die Institu tionen mit den tiefsten durchschnittlichen Kosten pro Pflegetag, die:
-a) * im Besitz einer Betriebsbewilligung ohne Auflagen zu den in Artikel 16 Absatz 1 Litera e und g, Artikel 17 Absatz 1 und Artikel 18 der Verordnung zum
-Gesundheitsgesetz vorgegebenen Anforderungen an die Strukturqualität sind
-und
-b) * in dem der Beschlussfassung vorangehenden Jahr mindestens 80 Prozent der
-von den Institutionen gemäss Litera a ausgewiesenen Pflegetage erbracht haben.
-2
 Die durchschnittlichen Kosten pro Pflegetag ergeben sich aus dem Total der Pensions-, Betreuungs- und Pflegekosten bei mittlerem Pflegebedarf.
-3
-Für die Festlegung der anerkannten Kosten und der maximalen Kostenbeteiligung
-der Bewohnerinnen und Bewohner gemäss Artikel 21b Absatz 1 des Gesetzes ist das
-gewichtete arithmetische Mittel der durchschnittlichen Kosten der wirtschaftlichen
-Alters- und Pflegeheime und Pflegegruppen massgebend. *
-4
-Die anerkannten Kosten und die Kostenbeteiligung der Bewohnerinnen und Bewohner werden im Anhang 1 zur Verordnung festgelegt. *
-
-4
-
-506.060
-Art. 11a *
-
-Leistungsbeiträge
-1. Einzureichende Unterlagen
-1
-Alters- und Pflegeheime und Pflegegruppen, die Anspruch auf Leistungsbeiträge
-erheben, haben dem Gesundheitsamt:
-a) * bis am 30. April des Folgejahres die einer ordentlichen Revision gemäss Artikel 727 OR unterzogene Jahresrechnung mit der Anlagebuchhaltung, den umfassenden Bericht der Revisionsstelle, die Kostenrechnung, das Ergebnis der
-von der Regierung vorgegebenen Qualitätsmessungen, sowie die zur Beitragsbemessung und zur Überprüfung der Betriebsbewilligung notwendigen Daten
-und Unterlagen einzureichen;
-b) * jeweils innert zehn Tagen nach Ende eines Quartals die Anzahl der je Pflege bedarfsstufe erbrachten Pflegetage für Pflegeleistungen und für Leistungen
-der Akut- und Übergangspflege zu melden sowie den aktuellen Richtstellenplan einzureichen.
-c) * …
-Art. 11b *
-2. Auszahlung
-1
-Das Gesundheitsamt richtet auf Basis der je Pflegebedarfsstufe gemeldeten Pflegetage für Pflegeleistungen und für Leistungen der Akut- und Übergangspflege jeweils
-bis Ende des Quartalsfolgemonats provisorische Leistungsbeiträge aus.
 2
-Die definitive Festsetzung der Leistungsbeiträge durch das Gesundheitsamt erfolgt
-nach Prüfung der massgebenden Daten.
+Für die nach Leistungsumfang abgestufte Festlegung der anerkannten Kosten und
+der maximalen Kostenbeteiligung der Bewohnerinnen und Bewohner gemäss Artikel 33 Absatz 1 des Gesetzes1) ist das gewichtete arithmetische Mittel der durchschnittlichen Kosten der wirtschaftlichen Alters- und Pflegeheime und Pflegegruppen massgebend.
 3
-Überschreiten die gemeldeten Pflegetage das Maximum an möglichen Pflegetagen
-gemäss den auf der Pflegeheimliste zugewiesenen Betten, werden die nicht beitragsberechtigten Pflegetage beginnend mit der tiefsten Pflegestufe in Abzug gebracht. *
-4
-Artikel 2 gilt sinngemäss. *
-Art. 11c *
-3. Rechnungslegung
-1
-Die Jahresrechnung ist gemäss den von der Stiftung für Fachempfehlungen zur
-Rechnungslegung erlassenen Grundsätzen zur Rechnungslegung (Swiss GAAP
-FER) und dem darauf beruhenden Handbuch des Bündner Spital- und Heimverbandes zu erstellen. Das Handbuch ist vom Gesundheitsamt zu genehmigen.
-2
-Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen. *
-3
-…*
-4
-Die Kostenrechnung ist gemäss dem Handbuch des Verbands Heime und Institutionen Schweiz und den Vorgaben des Gesundheitsamts zu erstellen.
-5
-Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
-
-5
-
-506.060
-Art. 11d *
-4. Beitragskürzung
-1
-Eine Kürzung gemäss Artikel 21g Litera a des Gesetzes wird vorgenommen, wenn
-die Anforderungen gemäss Artikel 16 Absatz 1 Litera d und e, Artikel 17 Absatz 1
-und Artikel 18 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
-2
-Auf eine Kürzung gemäss Artikel 21g Litera f des Gesetzes kann verzichtet werden, wenn für fehlende Ausbildungs- und Praktikumsplätze Abgeltungsbeiträge in
-den Ausbildungsfonds des Spital- und Heimverbandes Graubünden entrichtet werden.
-3
-Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung der Regierung.
-Art. 11e *
-Gemeinden
-1
-Die den Gemeinden einzureichenden Unterlagen wie auch die Periodizität der Auszahlung der kommunalen Leistungsbeiträge haben die Alters- und Pflegeheime und
-die Pflegegruppen mit den zahlungspflichtigen Wohnsitzgemeinden zu vereinbaren.
-2
-Bezüglich der Finanzierung des Gemeindeanteils an den Pflegekosten von Personen, die direkt aus dem Ausland in ein Alters- und Pflegeheim oder in eine Pflege gruppe eintreten, haben sich die Gemeinden der betreffenden Planungsregion untereinander zu verständigen.
-
-4. … *
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
-
-Art. 16 *
-
-…
-
-4a. Einrichtungen des betreuten Wohnens *
-Art. 16a *
-
-Anerkennungsvoraussetzungen für Einrichtungen des betreuten
-Wohnens
-1
-Die Bauten entsprechen den anerkannten Fachnormen für hindernisfreies Bauen,
-wenn sie:
+Als wirtschaftliche Alters- und Pflegeheime und Pflegegruppen gelten die Institu tionen mit den tiefsten durchschnittlichen Kosten pro Pflegetag, die:
 a)
-der Norm SIA 500 Hindernisfreie Bauten entsprechen;
+im Besitz einer Betriebsbewilligung ohne kostenwirksame Auflagen sind; und
+b)
+in dem der Beschlussfassung vorangehenden Jahr mindestens 80 Prozent der
+von den Institutionen gemäss Litera a ausgewiesenen Pflegetage erbracht haben.
+4
+Ein ausserordentlicher Pflege- und/oder Betreuungsaufwand von Bewohnerinnen
+und Bewohnern kann in folgenden Fällen gegeben sein:
+a)
+bei Notwendigkeit komplexer, medizinaltechnischer Pflegemassnahmen, wie
+beispielsweise Langzeitbeatmung;
+
+1)
+
 6
 
+BR 506.000
+
 506.060
 b)
 
-dem Merkblatt des Gesundheitsamtes "Bauliche Anforderungen an Einrichtungen des betreuten Wohnens" entsprechen.
-2
-Die Grundbetreuung gemäss Artikel 29c Absatz 2 Litera c des Gesetzes umfasst
-mindestens folgende Leistungen:
-a)
-die Betreuungsperson muss an Werktagen während mindestens einer Stunde
-vor Ort in der Einrichtung anwesend sein;
-b)
-die Betreuungsperson muss an Werktagen während mindestens fünf Stunden
-telefonisch erreichbar sein.
-Art. 16b *
-Einzureichende Unterlagen
-1
-Dem Anerkennungsgesuch sind folgende Unterlagen beizulegen:
-a)
-eine Bestätigung der Fachstelle "Hindernisfreies Bauen" der Pro Infirmis
-Graubünden, wonach die Bauten die Vorgaben Norm SIA 500 Hindernisfreie
-Bauten sowie das Merkblatt "Bauliche Anforderungen an Einrichtungen des
-betreuten Wohnens" des Gesundheitsamtes erfüllen;
-b)
-ein Betriebskonzept, das sich zum Angebot im Allgemeinen und insbesondere
-zur Ausgestaltung und zu den Leistungen der Grundbetreuung sowie zum weiteren Dienstleistungsangebot äussert.
-2
-Einrichtungen, welche bereits vor dem 1. Januar 2017 bestanden, haben anstelle einer Bestätigung gemäss Artikel 16b Absatz 1 Litera a dem Anerkennungsgesuch
-einen Bericht der Fachstelle "Hindernisfreies Bauen" der Pro Infirmis Graubünden
-zur Einhaltung der Norm SIA 500 Hindernisfreie Bauten und der Vorgaben gemäss
-dem Merkblatt des Gesundheitsamtes "Bauliche Anforderungen an Einrichtungen
-des betreuten Wohnens" beizulegen.
-
-5. Beiträge an die Dienste der häuslichen Pflege und Betreuung
-und an die anerkannten Pflegefachpersonen *
-Art. 17 *
-Anerkennungsvoraussetzungen für Pflegefachpersonen
-1
-Selbständig erwerbende Pflegefachpersonen werden als beitragsberechtigt anerkannt, wenn sie:
-a)
-eine zweijährige Berufserfahrung im Kompetenzbereich Pflege und Betreuung, welche nicht länger als fünf Jahre zurückliegt, nachweisen;
-b)
-über ein Pflege- und Betreuungskonzept verfügen;
+bei Notwendigkeit ausserordentlicher Hygienemassnahmen infolge einer
+schweren Infektion, insbesondere infolge einer MRSA-Infektion;
 c)
-an Werktagen während mindestens fünf Stunden telefonisch erreichbar sind;
+bei Vorliegen einer progredienten neuromuskulären Erkrankung, welche zu
+Schwierigkeiten insbesondere bei der Nahrungs- und Flüssigkeitsaufnahme
+oder bei der Mobilisierung führt;
 d)
-die Stellvertretung während Ferien und anderen Abwesenheiten geregelt ist;
-e)
-für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst rund um die Uhr bereitgestellt werden kann;
-f) * …
-g) * eine Schulung zur Abklärung des Pflegebedarfs nachweisen.
-h) * …
+bei Vorliegen einer dementiellen Erkrankung, welche eine Rund-um-die-UhrBetreuung erfordert.
+5
+Das Amt kann zusätzliche Kosten in den Fällen gemäss Absatz 4 anerkennen,
+wenn:
+a)
+der notwendige Pflegeaufwand den Aufwand gemäss der ermittelten BESAEinstufung um mindestens 60 Minuten überschreitet;
+b)
+der ausserordentliche Pflegeaufwand gemäss Litera a seit mindestens 30 Tagen besteht.
+6
+Die durch das Amt anerkannten zusätzlichen Kosten werden rückwirkend ab dem
+Zeitpunkt des Bestehens des ausserordentlichen Pflege- und/oder Betreuungsaufwands vergütet.
+7
+Die anerkannten Kosten und die Kostenbeteiligung der Bewohnerinnen und Bewohner sowie die zusätzlich infolge ausserordentlichen Pflege- und/oder Betreuungsaufwands anerkannten Kosten werden im Anhang 1 zur Verordnung festgelegt.
+Art. 17
+
+Betriebsbeiträge des Kantons
+1. Auszahlung
+1
+Das Amt richtet auf Basis der je Pflegebedarfsstufe gemeldeten Pflegetage für Pflegeleistungen und für Leistungen der Akut- und Übergangspflege jeweils bis Ende
+des Quartalsfolgemonats provisorische Leistungsbeiträge aus.
+2
+Die definitive Festsetzung der Leistungsbeiträge durch das Amt erfolgt nach Prüfung der massgebenden Daten.
+3
+Übersteigen die gemeldeten Pflegetage das Maximum an möglichen Pflegetagen
+gemäss den auf der Pflegeheimliste zugewiesenen Betten, werden die das Maximum
+übersteigenden Pflegetage beginnend mit der tiefsten Pflegestufe in Abzug gebracht.
+Art. 18
+2. Beitragskürzung
+1
+Eine Kürzung gemäss Artikel 37 Absatz 1 Litera a des Gesetzes1) kann vom Amt
+vorgenommen werden, wenn die Anforderungen gemäss den Artikeln 17 und 18 der
+Verordnung zum Gesundheitsgesetz2) nicht erfüllt werden.
+2
+Eine Kürzung gemäss Artikel 37 Absatz 1 Litera f und g des Gesetzes wird vom
+Amt vorgenommen, wenn die Anforderungen gemäss Artikel 19 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
+
+1)
+2)
+
+BR 506.000
+BR 500.010
+
 7
 
 506.060
-i) * …
-2
-…*
 3
-…*
-Art. 18
+
+Auf eine Kürzung gemäss Artikel 37 Absatz 1 Litera f des Gesetzes kann verzichtet
+werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in den
+Ausbildungsfonds des Spital- und Heimverbands Graubünden entrichtet werden.
+4
+Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung der Regierung.
+5
+Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 37 Absatz 1 Litera f und g des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regierung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
+Art. 19
+Betriebsbeiträge der Gemeinden
+1
+Bezüglich der Finanzierung des Gemeindeanteils an den Pflegekosten von Personen, die direkt aus dem Ausland in ein Alters- und Pflegeheim oder in eine Pflege gruppe eintreten, haben sich die Gemeinden der betreffenden Planungsregion untereinander zu verständigen.
+
+7. Beiträge an die Dienste der häuslichen Pflege und Betreuung
+und zugelassene Pflegefachpersonen
+Art. 20
+
+Anerkannte Kosten
+1. Dienste mit kommunalem Leistungsauftrag
+1
+Für die Festlegung der anerkannten Kosten und der maximalen Kostenbeteiligung
+der Klientinnen und Klienten gemäss Artikel 40 Absatz 1 und 2 des Gesetzes1) ist
+der Durchschnitt der gewichteten arithmetischen Mittel der durchschnittlichen
+Kosten der wirtschaftlichen Dienste mit kommunalem Leistungsauftrag der drei der
+Beschlussfassung vorangehenden Jahre massgebend.
+2
+Als wirtschaftliche Dienste gelten die Dienste mit den tiefsten durchschnittlichen
+Kosten pro verrechnete Stunde, die:
+a)
+im Besitz einer Betriebsbewilligung ohne kostenwirksame Auflagen sind; und
+b)
+in dem der Beschlussfassung vorangehenden Jahr mindestens 80 Prozent der
+von den Diensten gemäss Litera a ausgewiesenen verrechneten Stunden erbracht haben.
+3
+Die anerkannten Kosten und die maximale Kostenbeteiligung der Klientinnen und
+Klienten werden im Anhang 2 zur Verordnung festgelegt.
+Art. 21
+2. Dienste ohne kommunalen Leistungsauftrag
+1
+Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag betragen
+85 Prozent der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag.
+
+1)
+
+8
+
+BR 506.000
+
+506.060
+Art. 22
+3. Zugelassene Pflegefachpersonen
+1
+Die anerkannten Kosten der zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassenen Pflegefachpersonen betragen 90 Prozent der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag.
+Art. 23
 Anspruch auf Leistungen
 1
-Pflege- oder betreuungsbedürftige Personen gemäss Artikel 31e Absatz 2 des Gesetzes sind: *
+Anspruch auf Leistungen durch den zuständigen Dienst mit kommunalem Leistungsauftrag gemäss Artikel 41 Absatz 1 des Gesetzes2) haben:
 a)
 kranke, verunfallte, rekonvaleszente, behinderte, betagte und sterbende Menschen;
 b)
@@ -367,13 +430,15 @@ Frauen vor und/oder nach der Geburt;
 c)
 pflegende Angehörige im Sinne einer vorübergehenden Entlastung.
 2
-Ein Dienst mit kommunalem Leistungsauftrag kann vom Gesundheitsamt auf begründetes Gesuch hin von der Leistungspflicht befreit werden: *
+Ein Dienst mit kommunalem Leistungsauftrag kann vom Amt auf begründetes Gesuch hin im Einzelfall von der Leistungspflicht befreit werden:
 a)
 bei aufwändigen Therapien, welche den Einsatz von ständig zu überwachenden medizintechnischen Geräten erfordern;
-b) * bei ausgewiesener physischer und psychischer Gefährdung der Mitarbeitenden
+b)
+bei ausgewiesener physischer und psychischer Gefährdung der Mitarbeitenden
 oder anderweitiger Unzumutbarkeit der Leistungserbringung;
-c) * bei wiederholter Nichtbezahlung der Rechnungen.
-Art. 19 *
+c)
+bei wiederholter Nichtbezahlung der Rechnungen.
+Art. 24
 Beitragsberechtigte Leistungen
 1
 Beitragsberechtigt sind Pflegeleistungen und Leistungen der Akut- und Übergangspflege für im Kanton wohnhafte Personen, an welche die obligatorische Krankenpflegeversicherung Beiträge leistet.
@@ -381,7 +446,7 @@ Beitragsberechtigt sind Pflegeleistungen und Leistungen der Akut- und Übergangs
 Beitragsberechtigte hauswirtschaftliche und betreuerische Leistungen sind folgende Leistungen für im Kanton wohnhafte Personen:
 a)
 Unterstützung in der Haushaltsführung oder vorübergehende selbstständige
-Führung derselben;
+Haushaltsführung;
 b)
 Mithilfe in der Betreuung der Kinder, wenn der betreuende Elternteil wegen
 Krankheit, Unfall, Wochenbett oder Rekonvaleszenz ausfällt;
@@ -392,1554 +457,358 @@ Massnahmen zur Gesundheitsförderung und Prävention.
 3
 Der beitragsberechtigte Mahlzeitendienst umfasst die Lieferung von Mahlzeiten
 nach Hause für im Kanton wohnhafte Personen.
-Art. 20
+Art. 25
 Zeitbudget
 1
 Der maximale Umfang der beitragsberechtigten Leistungen umfasst:
-a) * bei den Pflegeleistungen und den Leistungen der Akut- und Übergangspflege
+a)
+bei den Pflegeleistungen und den Leistungen der Akut- und Übergangspflege
 den von den Krankenversicherern anerkannten Leistungsumfang;
+
+2)
+
+BR 506.000
+
+9
+
+506.060
 b)
+
 bei den hauswirtschaftlichen und betreuerischen Leistungen 20 Stunden pro
 Woche;
 c)
 beim Mahlzeitendienst eine Mahlzeit pro Tag.
-
-8
-
-506.060
 2
-
 Der Umfang der beitragsberechtigten Leistungen gemäss Absatz 1 Litera b kann
 durch die Einsatzleitung während maximal 60 Tagen ausgedehnt werden:
 a)
 auf maximal 48 Stunden pro Woche zur Entlastung pflegender Angehöriger;
 b)
 auf maximal 168 Stunden pro Woche bei Personen, denen der Eintritt in eine
-stationäre Einrichtung nicht möglich ist sowie bei Schwerkranken und Sterbenden;
+stationäre Einrichtung nicht möglich ist, sowie bei Schwerkranken und Sterbenden;
 c)
 auf maximal 168 Stunden pro Woche bei Krankheit oder Unfall der Haushalt
 führenden Person in Haushalten mit unterstützungspflichtigen Kindern und
-Jugendlichen.
-3
-Der Umfang der beitragsberechtigten Leistungen gemäss Absatz 1 Litera b kann
-durch die Einsatzleitung während der Akut- und Übergangspflege auf maximal 168
-Stunden pro Woche ausgedehnt werden. *
-Art. 21
+Jugendlichen;
+d)
+auf maximal 168 Stunden pro Woche während der Akut- und Übergangspflege.
+Art. 26
 Bedarfsabklärung
 1
-Die Bedarfsabklärung ist spätestens fünf Tage nach dem ersten Einsatz bei den Klientinnen beziehungsweise Klienten zu Hause durchzuführen. *
+Die Bedarfsabklärung ist spätestens fünf Tage nach dem ersten Einsatz bei den Klientinnen beziehungsweise Klienten zu Hause durchzuführen.
 2
-…*
-3
-Bei relevanten Veränderungen sind die zu erbringenden Leistungen dem Bedarf anzupassen. Die Bedarfsklärung ist mindestens jährlich vor Ort zu überprüfen. *
-Art. 22 *
+Bei relevanten Veränderungen sind die zu erbringenden Leistungen dem Bedarf anzupassen. Die Bedarfsklärung ist mindestens jährlich vor Ort zu überprüfen.
+Art. 27
 
-Festlegung der anerkannten Kosten
-1. Dienste mit kommunalem Leistungsauftrag
+Betriebsbeiträge des Kantons
+1. Auszahlung
 1
-Als wirtschaftliche Dienste gelten die Dienste mit den tiefsten durchschnittlichen
-Kosten pro verrechnete Stunde, die:
-a) * im Besitz einer Betriebsbewilligung ohne Auflagen zu den in Artikel 21 Litera a der Verordnung zum Gesundheitsgesetz vorgegebenen Anforderungen an
-die Strukturqualität sind und
-b) * in dem der Beschlussfassung vorangehenden Jahr mindestens 80 Prozent der
-von den Diensten gemäss Litera a ausgewiesenen verrechneten Stunden erbracht haben.
+Das Amt richtet auf der Basis der pro beitragsberechtigte Leistungskategorie gemeldeten Leistungseinheiten jeweils bis Ende des Quartalsfolgemonats provisorische Leistungsbeiträge aus.
 2
-…*
-3
-Für die Festlegung der anerkannten Kosten und der maximalen Kostenbeteiligung
-der Klientinnen und Klienten gemäss Artikel 31b Absatz 1 und 2 des Gesetzes ist
-das gewichtete arithmetische Mittel der durchschnittlichen Kosten der wirtschaftlichen Dienste mit kommunalem Leistungsauftrag massgebend. *
-4
-Die anerkannten Kosten und die maximale Kostenbeteiligung der Klientinnen und
-Klienten werden im Anhang 2 zur Verordnung festgelegt. *
-Art. 22a *
-2. Dienste ohne kommunalen Leistungsauftrag *
+Die definitive Festsetzung der Leistungsbeiträge durch das Amt erfolgt nach Prüfung der massgebenden Daten.
+Art. 28
+2. Beitragskürzung
 1
-Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag betragen
-85 Prozent der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag. *
-9
-
-506.060
-Art. 22b *
-3. Pflegefachpersonen
-1
-Die anerkannten Kosten der anerkannten Pflegefachpersonen betragen 90 Prozent
-der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag.
-Art. 23
-
-Leistungsbeiträge
-1. Einzureichende Unterlagen
-1
-Dienste und anerkannte Pflegefachpersonen, die Anspruch auf Leistungsbeiträge
-erheben, haben dem Gesundheitsamt: *
-a) * bis am 31. März des Folgejahres die Betriebsdaten gemäss den Vorgaben des
-Gesundheitsamtes, die Jahresrechnung mit der Anlagebuchhaltung, die
-Kostenrechnung sowie die zur Beitragsbemessung und zur Überprüfung der
-Betriebsbewilligung beziehungsweise der Anerkennung der Beitragsberechtigung notwendigen Daten und Unterlagen einzureichen;
-b) * jeweils innert zehn Tagen nach Ende eines Quartals die Anzahl der in den beitragsberechtigten Leistungskategorien erbrachten Leistungseinheiten zu melden.
-c) * …
-Art. 24
-2. Auszahlung
-1
-Das Gesundheitsamt richtet auf der Basis der pro beitragsberechtigte Leistungskategorie gemeldeten Leistungseinheiten jeweils bis Ende des Quartalsfolgemonats
-provisorische Leistungsbeiträge aus. *
+Eine Kürzung gemäss Artikel 44 Absatz 1 Litera a des Gesetzes1) kann vom Amt
+vorgenommen werden, wenn die Anforderungen gemäss den Artikeln 20 und 21 der
+Verordnung zum Gesundheitsgesetz2) nicht erfüllt werden.
 2
-Die definitive Festsetzung der Leistungsbeiträge durch das Gesundheitsamt erfolgt
-nach Prüfung der massgebenden Daten. *
+Eine Kürzung gemäss Artikel 44 Absatz 1 Litera g und h des Gesetzes wird vom
+Amt vorgenommen, wenn die Anforderungen gemäss Artikel 22 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
 3
-Artikel 2 gilt sinngemäss.
-Art. 25
-3. Rechnungslegung
-1
-Die Jahresrechnung ist gemäss den Vorgaben des Gesundheitsamts zu erstellen. *
-2
-Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen. *
-3
-Investitionen mit einem Anschaffungswert von über 3000 Franken pro Objekt sind
-in der Anlagebuchhaltung zu erfassen und während der Nutzungsdauer linear
-abzuschreiben. Die Nutzungsdauer richtet sich nach dem Handbuch des Spitex Verbandes Schweiz.
-4
-Die Kostenrechnung ist gemäss dem Handbuch des Spitex Verbandes Schweiz und
-den Vorgaben des Gesundheitsamts zu führen. *
-5
-Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
-6
-Das Gesundheitsamt kann bei den Diensten ohne kommunalen Leistungsauftrag
-sowie den anerkannten Pflegefachpersonen die Anforderungen an die Rechnungslegung reduzieren oder diese von der Pflicht zur Führung einer Kostenrechnung befreien. *
+Auf eine Kürzung gemäss Artikel 44 Absatz 1 Litera g des Gesetzes kann verzichtet werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in
+den Ausbildungsfonds des Spitex Verbands Graubünden entrichtet werden.
+1)
+2)
 
 10
 
+BR 506.000
+BR 500.010
+
 506.060
-Art. 25a *
-4. Beitragskürzung
-1
-Eine Kürzung gemäss Artikel 31f Litera a des Gesetzes wird vorgenommen, wenn
-die personellen Anforderungen gemäss Artikel 22 Litera c der Verordnung zum Gesundheitsgesetz nicht erfüllt werden. *
-2
-Auf eine Kürzung gemäss Artikel 31f Litera g des Gesetzes kann verzichtet werden, wenn für fehlende Ausbildungs- und Praktikumsplätze Ausbildungsbeiträge in
-den Ausbildungsfonds des Spitex Verbands Graubünden entrichtet werden.
-3
-Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Ausbildungsbeiträge bedürfen der Genehmigung der Regierung.
-Art. 26
+4
+
+Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung der Regierung.
+5
+Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 44 Absatz 1 Litera g und h des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regierung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
+Art. 29
 Anstellung pflegender Angehöriger
 1
-Pflegende Angehörige können auf ihr Begehren durch die Dienste der häuslichen
-Pflege und Betreuung im Umfang des Ergebnisses der Bedarfsklärung und im Rahmen ihrer Kompetenzen angestellt werden, wenn: *
-a) * sie eine Bestätigung über die erfolgreiche Absolvierung des Pflegehelferinnenkurses beziehungsweise des Pflegehelferkurses des Schweizerischen Roten
-Kreuzes vorweisen oder über eine Ausbildung gemäss Artikel 13 Absatz 2
-oder 3 der Verordnung zum Gesundheitsgesetz verfügen;
+Pflegende Angehörige können auf ihr Begehren hin durch die Dienste der häuslichen Pflege und Betreuung im Umfang des Ergebnisses der Bedarfsklärung und im
+Rahmen ihrer Kompetenzen angestellt werden, wenn:
+a)
+sie über ein Zertifikat Pflegehelferin oder Pflegehelfer des Schweizerischen
+Roten Kreuzes (SRK) oder über eine abgeschlossene Ausbildung in einem auf
+der Liste gemäss Artikel 10 Absatz 2 der Verordnung zum Gesundheitsgesetz 1)
+aufgeführten Beruf verfügen;
 b)
 der Einsatz einer Langzeitsituation entspricht und die Anstellung auf mindes tens zwei Monate angelegt ist;
 c)
 sie noch nicht das AHV-Alter erreicht haben.
-2
-Auf begründetes Gesuch können die Dienste im Einzelfall vom Gesundheitsamt
-von der Anstellungspflicht befreit werden. *
-Art. 27 *
-Gemeinden
+
+8. Ausbildungsplätze für Schulen des Gesundheitswesens
+Art. 30
+Abgeltung der Arbeitsleistung
 1
-Die den Gemeinden einzureichenden Unterlagen wie auch die Periodizität der Auszahlung der kommunalen Leistungsbeiträge haben die Dienste und die anerkannten
-Pflegefachpersonen mit den zahlungspflichtigen Wohnsitzgemeinden zu vereinbaren.
+Die vom Kanton subventionierten Betriebe haben die Arbeitsleistung der Praktikantinnen und Praktikanten im Umfang der gemäss Artikel 45 Absatz 2 des Gesetzes2) festgelegten Anzahl Praktikumsplätze abzugelten.
+2
+Die Höhe der Abgeltung wird im Anhang 3 zur Verordnung festgelegt.
 
-6. … *
-Art. 28 *
+9. Einrichtungen des betreuten Wohnens
+Art. 31
 
-…
+Anerkennung
+1. Voraussetzungen
+1
+Die Bauten entsprechen den anerkannten Fachnormen für hindernisfreies Bauen,
+wenn sie:
+a)
+der Norm SIA 500 Hindernisfreie Bauten entsprechen;
+b)
+dem Merkblatt des Amts "Bauliche Anforderungen an Einrichtungen des
+betreuten Wohnens" entsprechen.
 
-Art. 29 *
+1)
+2)
 
-…
-
-Art. 30 *
-
-…
-
-Art. 31 *
-
-…
+BR 500.010
+BR 506.000
 
 11
 
 506.060
-Art. 31a *
-
-…
-
-7. Beiträge an das Rettungswesen *
-Art. 31b *
-Frei praktizierende Ärzte
-1
-Ärzte und Ärztinnen, welche in den Notfall- und Krankentransportdienst des
-Spitals eingebunden sind, sind für die über 12.5 Diensttage an Wochenenden oder
-Feiertagen pro Jahr hinausgehenden Diensttage an Wochenenden oder Feiertagen
-mit 800 Franken pro Tag zu entschädigen.
 2
-Das Departement kann die Anzahl der entschädigungsberechtigten Tage und der
-entschädigungsberechtigten Ärzte und Ärztinnen pro Spitalregion limitieren.
-Art. 31c *
-Zentrale Koordinationsstelle
-1
-Für alle durch die Sanitätsnotrufzentrale 144 disponierten Einsätze sind folgende
-Pauschalen in Rechnung zu stellen: *
-a) * Primäreinsätze der Dringlichkeitsstufe 1 und 2
-Fr. 50.–
-b) * alle übrigen Einsätze
-Fr. 30.–
-2
-Bei Primäreinsätzen und bei nicht medizinisch indizierten Sekundärtransporten hat
-das für den Rettungsdienst beziehungsweise Ambulanzstützpunkt zuständige Spital
-die Dispositionspauschale separat ausgewiesen den Patientinnen und Patienten in
-Rechnung zu stellen.
-3
-Bei medizinisch indizierten Sekundäreinsätzen hat das Spital, welches die Transportkosten zu übernehmen hat, die Pauschale den Patientinnen und Patienten in
-Rechnung zu stellen.
-4
-Die Spitäler haben die entsprechenden Einnahmen bis Ende Januar des Folgejahres
-der Sanitätsnotrufzentrale 144 zu überweisen.
-5
-Für Spitalregionen, welchen die Regierung gestützt auf Artikel 38 Absatz 2 des
-Krankenpflegegesetzes den Anschluss an eine ausserkantonale Koordinationsstelle
-genehmigt hat, gelten die Absätze 1 bis 4 sinngemäss. *
 
-8. Ausbildungsplätze für Schulen des Gesundheits- und
-Sozialwesens *
-Art. 31d *
-Abgeltung der Arbeitsleistung
+Die Grundbetreuung gemäss Artikel 48 Absatz 2 Litera c des Gesetzes2) umfasst
+mindestens folgende Leistungen:
+a)
+die Betreuungsperson muss an Werktagen während mindestens einer Stunde
+vor Ort in der Einrichtung anwesend sein;
+b)
+die Betreuungsperson muss an Werktagen während mindestens fünf Stunden
+telefonisch erreichbar sein.
+Art. 32
+2. Einzureichende Unterlagen
 1
-Die vom Kanton subventionierten Betriebe haben die Arbeitsleistung der Praktikantinnen und Praktikanten im Umfang der gemäss Artikel 22 Absatz 2 des Gesetzes
-festgelegten Anzahl Praktikumsplätzte abzugelten.
+Dem Anerkennungsgesuch sind folgende Unterlagen beizulegen:
+a)
+eine Bestätigung der Fachstelle "Hindernisfreies Bauen" der Pro Infirmis
+Graubünden, wonach die Bauten die Vorgaben der Norm SIA 500 Hindernisfreie Bauten sowie des Merkblatts "Bauliche Anforderungen an Einrichtungen
+des betreuten Wohnens" des Amts erfüllen;
+b)
+ein Betriebskonzept, das sich zum Angebot im Allgemeinen und insbesondere
+zur Ausgestaltung und zu den Leistungen der Grundbetreuung sowie zum weiteren Dienstleistungsangebot äussert.
 2
-Wenn die Arbeitsleistungen durch Lohnzahlungen der Schule abgegolten werden,
-wird die Abgeltung mit dem Leistungsbeitrag des vierten Quartals an die Leistungserbringer des Gesundheits- und Sozialwesens verrechnet.
+Einrichtungen, welche bereits vor dem 1. Januar 2017 bestanden, haben anstelle einer Bestätigung gemäss Absatz 1 Litera a dem Anerkennungsgesuch einen Bericht
+der Fachstelle "Hindernisfreies Bauen" der Pro Infirmis Graubünden zur Einhaltung
+der Norm SIA 500 Hindernisfreie Bauten und der Vorgaben des Merkblatts des Amts
+"Bauliche Anforderungen an Einrichtungen des betreuten Wohnens" beizulegen.
+
+10. Rettungswesen
+10.1. ZENTRALE KOORDINATIONSSTELLE
+Art. 33
+Strassengebundene Rettung
+1
+Die strassengebundenen Primär- und Sekundäreinsätze der Notfall- und Krankentransportdienste der öffentlichen Spitäler werden durch die zentrale Koordinationsstelle koordiniert und disponiert.
+Art. 34
+Alarmierungsgespräche und Personendaten
+1
+Als Alarmierungsgespräche gelten sämtliche von Dritten an die zentrale Koordinationsstelle gemachten Mitteilungen sowie sämtliche Gespräche der Mitarbeitenden
+der zentralen Koordinationsstelle mit den Rettungskräften und der Polizei.
+2
+Als aufgebotsspezifische Personendaten gelten die Daten, welche für den notwendigen Einsatz der Rettungskräfte und die zweckmässige Durchführung des Rettungseinsatzes massgeblich sind.
+
+2)
+
 12
+
+BR 506.000
 
 506.060
 3
 
-Die Höhe der Abgeltung wird im Anhang 3 zur Verordnung festgelegt.
-
-9. Schlussbestimmungen *
-Art. 32 *
-
-Übergangsbestimmungen
-1. Spitäler
-1
-Die Jahresrechnung gemäss der Vorgabe von Artikel 9 Absatz 1 Litera a ist spätestens für das Rechnungsjahr 2014 zu erstellen.
-Art. 33 *
-
-…
-
-Art. 34 *
-
-…
-
+Zugriffsberechtigt zu den Personendaten gemäss Absatz 2 sind das Amt zur Wahrnehmung der Aufsicht und die Leitung der Koordinationsstelle zur Qualitätssicherung. Die Disponentin beziehungsweise der Disponent der Koordinationsstelle ist
+bis 24 Stunden nach Abschluss der Disposition zugriffsberechtigt.
 Art. 35
-2. Alters- und Pflegeheime und Pflegegruppen
+Datenaufbewahrung und -löschung
 1
-Teilabrechnungen von Bauprojekten werden als Abrechnungen gemäss Artikel 49c
-des Gesetzes1) anerkannt.
+Die zentrale Koordinationsstelle hat die Aufzeichnung der Alarmierungsgespräche
+sowie die aufgebotsspezifischen Daten während eines Jahres aufzubewahren.
 2
-Die Jahresrechnung gemäss der Vorgabe von Artikel 11c Absatz 1 ist spätestens für
-das Rechnungsjahr 2014 zu erstellen. *
-Art. 35a *
-
-…
-
-Art. 35b *
-
-…
-
+Nach Ablauf der Aufbewahrungsdauer hat sie die Aufzeichnung der Alarmierungsgespräche zu löschen.
 Art. 36
-Inkrafttreten, Aufhebung bisherigen Rechts
+Grossereignis
 1
-Diese Verordnung tritt zusammen mit der Teilrevision des Krankenpflegegesetzes
-vom 13. Juni 2007 in Kraft2).
+Bei Grossereignissen ist die zentrale Koordinationsstelle Alarmierungs- und Koordinationsorgan für die präklinische Versorgung. Sie alarmiert eine leitende Notärztin
+oder einen leitenden Notarzt sowie eine Einsatzleitung Sanität und bietet zur personellen und materiellen Verstärkung der regionalen Rettungsdienste die schnellen Sanitätszüge und Fachpersonen aus dem Care Team Grischun auf.
+
+10.2. ORGANISATION DES RETTUNGSWESENS
+Art. 37
+Rettungskonzept
+1
+Die Regierung legt im Rettungskonzept die lagespezifischen Massnahmen fest, die
+eine optimale und rasche Personenrettung ermöglichen, und bestimmt die dazu erforderlichen Organisationen sowie deren Aufgaben.
 2
-Auf diesen Zeitpunkt werden aufgehoben:
-a)
-Verordnung zum Krankenpflegegesetz vom 14. Dezember 20043);
-b)
-Tarifordnung für Organisationen der häuslichen Pflege und Betreuung vom
-26. September 19944);
-c)
-Reglement für den Austausch von Pflege- und Betreuungskräften und den Einsatz von überregionalen Organisationen vom 7. Juli 19985);
-d)
-Reglement zur Entlastung und Anstellung von pflegenden Angehörigen vom
-7. Juli 19986).
-1)
-2)
-3)
-4)
-5)
-6)
-
-BR 506.000
-1. Januar 2008
-AGS 2004, KA 2004_4396, BR 506.060
-AGS 1994, 3109 und Änderungen gemäss Register zur AGS; BR 506.095
-AGS 1998, 4125, BR 506.100
-AGS 1998, 4130; BR 506.110
-
+Das Rettungskonzept enthält zudem, soweit erforderlich, Vorgaben an die Organisationen insbesondere bezüglich Alarmierung, Einsatzbereitschaft, Ausrüstung sowie
+Aus-, Fort- und Weiterbildung.
+Art. 38
+Luftrettung
+1
+Die Einsätze der Luftrettung werden durch die Einsatzzentrale 1414 koordiniert
+und disponiert.
+Art. 39
+Schneesportrettung
+1
+Die Ortung, Bergung und Rettung auf den Schneesportabfahrten und der Transport
+bis zur Talstation oder zum Talboden obliegt den Konzessionsträgern.
+Art. 40
+Berg- und Wasserrettung
+1
+Zur Ortung, Bergung und Rettung in unzugänglichem Gelände werden durch die
+zentrale Koordinationsstelle oder die Kantonspolizei die mit der spezifischen Rettungsart vertrauten Organisationen aufgeboten.
 13
+
+506.060
+Art. 41
+Psychische Nothilfe
+1
+Für Personen, die durch ein Notfallereignis derart akut betroffen sind, dass sie
+psychische Nothilfe benötigen, stellt der Kanton Fachpersonen aus dem Care Team
+Grischun zur ersten psychischen Nothilfe zur Verfügung.
+Art. 42
+Laienhilfe
+1
+Der Kanton kann Laienhelferinnen und Laienhelfer in die Organisation des Rettungswesens einbeziehen.
+Art. 43
+Veranstaltungen
+1
+Bei Veranstaltungen im Sinne von Artikel 6 Absatz 3 des Gesundheitsgesetzes1)
+sind die Kosten für die Erstellung des sanitätsdienstlichen Konzepts sowie die Bereitschaftskosten im Sanitätsbereich, insbesondere jene der zentralen Koordinationsstelle und der Rettungsdienste, von der Veranstalterin beziehungsweise vom Veranstalter zu tragen.
+
+10.3. BEITRÄGE
+Art. 44
+Leistungsvereinbarung
+1
+In der Leistungsvereinbarung sind folgende Punkte zu regeln:
+a)
+der Leistungsumfang;
+b)
+das Einsatzgebiet und die zugelassenen Einsatzarten;
+c)
+die Arbeitsinstrumente und der Ausrüstungsstandard;
+d)
+die Führung des Einsatzprotokolls und die Erstellung einer Statistik;
+e)
+die Qualitätssicherung;
+f)
+die Anforderungen bezüglich der Aus-, Fort- und Weiterbildung;
+g)
+die Höhe des Beitrags;
+h)
+der Rechenschaftsbericht pro Kalenderjahr;
+i)
+die Kündigungsfrist.
+Art. 45
+Frei praktizierende Ärzte
+1
+Ärztinnen und Ärzte, welche in den Notfall- und Krankentransportdienst des
+Spitals eingebunden sind, sind für die über 12.5 Diensttage an Wochenenden oder
+Feiertagen pro Jahr hinausgehenden Diensttage an Wochenenden oder Feiertagen
+mit 800 Franken pro Tag zu entschädigen.
+2
+Das Amt kann die Anzahl der entschädigungsberechtigten Tage und der entschädigungsberechtigten Ärztinnen und Ärzte pro Spitalregion limitieren.
+
+1)
+
+14
+
+BR 500.000
+
+506.060
+Art. 46
+Kostenbeteiligung der transportierten Personen
+1
+Für alle durch die zentrale Koordinationsstelle disponierten Einsätze sind den
+transportierten Personen folgende Dispositionspauschalen in Rechnung zu stellen:
+a)
+Primäreinsätze der Dringlichkeitsstufe 1 und 2
+Fr. 50.–
+b)
+alle übrigen Einsätze
+Fr. 30.–
+2
+Bei Primäreinsätzen und bei nicht medizinisch indizierten Sekundärtransporten hat
+das für den Rettungsdienst beziehungsweise den Ambulanzstützpunkt zuständige
+Spital die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
+3
+Bei medizinisch indizierten Sekundäreinsätzen hat das Spital, welches die Transportkosten zu übernehmen hat, die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
+4
+Die Spitäler haben die entsprechenden Einnahmen bis Ende Januar des Folgejahres
+der zentralen Koordinationsstelle zu überweisen.
+5
+In der der Koordinationsstelle des Kantons Tessin angeschlossenen Spitalregion
+Mesolcina Calanca hat der zuständige Rettungsdienst bei Primär- und Sekundäreinsätzen die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
+Art. 47
+Uneinbringliche Kosten
+1
+Uneinbringliche Kosten einer Such-, Bergungs- oder Rettungsaktion werden vom
+Kanton übernommen, sofern:
+a)
+die Such-, Bergungs- oder Rettungsaktion von einer dazu berechtigten Organisation beziehungsweise Koordinationsstelle in Auftrag gegeben worden ist;
+und
+b)
+bei dieser Aktion keine Person gefunden wurde.
+
+15
 
 506.060
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-11.12.2007
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-
-14
-
-Inkrafttreten
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Element
-Erlass
-Art. 11
-Art. 11a
-Art. 11b
-Art. 11c
-Art. 11d
-Art. 11e
-Titel 5.
-Art. 17
-Art. 18 Abs. 2
-Art. 19
-Art. 20 Abs. 1, a)
-Art. 20 Abs. 3
-Art. 22
-Art. 22 Abs. 2
-Art. 22a
-Art. 23 Abs. 1
-Art. 24 Abs. 1
-Art. 24 Abs. 2
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 25 Abs. 4
-Art. 25 Abs. 6
-Art. 25a
-Art. 27
-Art. 31
-Art. 31a
-Art. 35 Abs. 2
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 3
-Art. 2
-Art. 2a
-Art. 4
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 4 Abs. 6
-Art. 4 Abs. 7
-Art. 4a
-Art. 5
-Art. 6
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 1, d)
-Art. 7 Abs. 1, e)
-Art. 7 Abs. 1, f)
-Art. 8
-Art. 8a
-Art. 9 Abs. 1
-Titel 4.
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Titel 6.
-Titel 7.
-Art. 31b
-Art. 32
-Art. 33
-
-Änderung
-Erstfassung
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-Titel geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-aufgehoben
-
-AGS Fundstelle
--
-
-506.060
-Beschluss
-01.11.2011
-01.11.2011
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-13.05.2014
-13.05.2014
-13.05.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-13.06.2016
-13.06.2016
-13.06.2016
-05.12.2016
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Element
-Art. 34
-Art. 35a
-Art. 3
-Art. 7 Abs. 1, g)
-Art. 7 Abs. 1, i)
-Art. 7a
-Art. 11 Abs. 1, b)
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 17 Abs. 1, f)
-Art. 17 Abs. 1, h)
-Art. 18 Abs. 1
-Art. 18 Abs. 2, b)
-Art. 18 Abs. 2, c)
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22 Abs. 1, b)
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Art. 26 Abs. 2
-Art. 31c
-Titel 8.
-Titel 9.
-Art. 7 Abs. 1, h)
-Art. 11 Abs. 1, a)
-Art. 11a Abs. 1, a)
-Art. 11a Abs. 1, b)
-Art. 11a Abs. 1, c)
-Art. 17 Abs. 1, g)
-Art. 17 Abs. 1, i)
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 22 Abs. 1, a)
-Art. 23 Abs. 1, a)
-Art. 23 Abs. 1, b)
-Art. 23 Abs. 1, c)
-Art. 25a Abs. 1
-Art. 35b
-Art. 4 Abs. 1
-Art. 26 Abs. 1
-Art. 26 Abs. 1, a)
-Art. 11b Abs. 3
-Art. 11b Abs. 4
-Art. 22 Abs. 1, a)
-Art. 23 Abs. 1, a)
-Art. 23 Abs. 1, b)
-Art. 23 Abs. 1, c)
-Art. 31c
-Art. 31d
-Art. 35a
-Art. 35b
-Titel 6.
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 31a
-Art. 11c Abs. 2
-Art. 11c Abs. 3
-Anhang 1
-Anhang 2
-Titel 4a.
-Art. 16a
-Art. 16b
-Art. 3
-
-Änderung
-aufgehoben
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-
-AGS Fundstelle
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
-2015-042
-2015-042
-2015-042
-2015-042
-2016-012
-2016-012
-2016-012
-2016-028
-
-15
-
-506.060
-Beschluss
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
+19.12.2017
 
 16
 
 Inkrafttreten
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2018
 
 Element
-Art. 11b Abs. 3
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 22a
-Art. 22a Abs. 1
-Art. 22b
-Art. 31c Abs. 1
-Art. 31c Abs. 1, a)
-Art. 31c Abs. 1, b)
-Art. 31c Abs. 5
-Anhang 1
-Anhang 2
+Erlass
 
 Änderung
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-Inhalt geändert
-Inhalt geändert
+Erstfassung
 
 AGS Fundstelle
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
+2017-051
 
 506.060
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 3
-Art. 2
-Art. 2a
-Art. 3
-Art. 3
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 4 Abs. 6
-Art. 4 Abs. 7
-Art. 4a
-Art. 5
-Art. 6
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 1, d)
-Art. 7 Abs. 1, e)
-Art. 7 Abs. 1, f)
-Art. 7 Abs. 1, g)
-Art. 7 Abs. 1, h)
-Art. 7 Abs. 1, i)
-Art. 7a
-Art. 8
-Art. 8a
-Art. 9 Abs. 1
-Art. 11
-Art. 11 Abs. 1, a)
-Art. 11 Abs. 1, b)
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 11a
-Art. 11a Abs. 1, a)
-Art. 11a Abs. 1, b)
-Art. 11a Abs. 1, c)
-Art. 11b
-Art. 11b Abs. 3
-Art. 11b Abs. 3
-Art. 11b Abs. 4
-Art. 11c
-Art. 11c Abs. 2
-Art. 11c Abs. 3
-Art. 11d
-Art. 11e
-Titel 4.
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Titel 4a.
-Art. 16a
-Art. 16b
-Titel 5.
-Art. 17
-Art. 17 Abs. 1, f)
-Art. 17 Abs. 1, g)
 
 Beschluss
-11.12.2007
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-18.12.2012
-05.12.2016
-01.11.2011
-13.05.2014
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-18.12.2012
-17.12.2013
-18.12.2012
-18.12.2012
-01.11.2011
-01.11.2011
-01.11.2011
-21.12.2010
-17.12.2013
-18.12.2012
-18.12.2012
-18.12.2012
-21.12.2010
-17.12.2013
-17.12.2013
-17.12.2013
-21.12.2010
-18.11.2014
-05.12.2016
-18.11.2014
-21.12.2010
-01.12.2015
-01.12.2015
-21.12.2010
-21.12.2010
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-13.06.2016
-13.06.2016
-13.06.2016
-21.12.2010
-21.12.2010
-18.12.2012
-17.12.2013
+19.12.2017
 
 Inkrafttreten
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2017
-01.01.2012
-01.06.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2011
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2011
-01.01.2015
-01.01.2017
-01.01.2015
-01.01.2011
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2014
+01.01.2018
 
 Änderung
 Erstfassung
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-aufgehoben
-geändert
 
 AGS Fundstelle
-2016-028
-2016-028
-2015-042
-2015-042
-2016-012
-2016-012
-2016-012
--
+2017-051
 
 17
-
-506.060
-Element
-Art. 17 Abs. 1, h)
-Art. 17 Abs. 1, i)
-Art. 17 Abs. 2
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 3
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 2, b)
-Art. 18 Abs. 2, c)
-Art. 19
-Art. 20 Abs. 1, a)
-Art. 20 Abs. 3
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22
-Art. 22 Abs. 1, a)
-Art. 22 Abs. 1, a)
-Art. 22 Abs. 1, b)
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Art. 22a
-Art. 22a
-Art. 22a Abs. 1
-Art. 22b
-Art. 23 Abs. 1
-Art. 23 Abs. 1, a)
-Art. 23 Abs. 1, a)
-Art. 23 Abs. 1, b)
-Art. 23 Abs. 1, b)
-Art. 23 Abs. 1, c)
-Art. 23 Abs. 1, c)
-Art. 24 Abs. 1
-Art. 24 Abs. 2
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 25 Abs. 4
-Art. 25 Abs. 6
-Art. 25a
-Art. 25a Abs. 1
-Art. 26 Abs. 1
-Art. 26 Abs. 1, a)
-Art. 26 Abs. 2
-Art. 27
-Titel 6.
-Titel 6.
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 31
-Art. 31a
-Art. 31a
-Titel 7.
-Art. 31b
-Art. 31c
-Art. 31c
-Art. 31c Abs. 1
-Art. 31c Abs. 1, a)
-Art. 31c Abs. 1, b)
-Art. 31c Abs. 5
-Titel 8.
-Art. 31d
-Titel 9.
-
-18
-
-Beschluss
-18.12.2012
-17.12.2013
-17.12.2013
-05.12.2016
-17.12.2013
-05.12.2016
-18.12.2012
-21.12.2010
-18.12.2012
-18.12.2012
-21.12.2010
-21.12.2010
-21.12.2010
-18.12.2012
-18.12.2012
-18.12.2012
-21.12.2010
-17.12.2013
-18.11.2014
-18.12.2012
-21.12.2010
-18.12.2012
-18.12.2012
-21.12.2010
-05.12.2016
-05.12.2016
-05.12.2016
-21.12.2010
-17.12.2013
-18.11.2014
-17.12.2013
-18.11.2014
-17.12.2013
-18.11.2014
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-17.12.2013
-13.05.2014
-13.05.2014
-18.12.2012
-21.12.2010
-01.11.2011
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-21.12.2010
-30.06.2015
-21.12.2010
-30.06.2015
-01.11.2011
-01.11.2011
-18.12.2012
-18.11.2014
-05.12.2016
-05.12.2016
-05.12.2016
-05.12.2016
-18.12.2012
-18.11.2014
-18.12.2012
-
-Inkrafttreten
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2014
-01.01.2015
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2011
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
-01.06.2014
-01.06.2014
-01.01.2013
-01.01.2011
-01.01.2012
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2016
-01.01.2011
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2013
-01.01.2015
-01.01.2013
-
-Änderung
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2016-028
-2016-028
-2016-028
-2016-028
-2016-028
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
-2016-028
-2016-028
-2016-028
-2016-028
--
-
-506.060
-Element
-Art. 32
-Art. 33
-Art. 34
-Art. 35 Abs. 2
-Art. 35a
-Art. 35a
-Art. 35b
-Art. 35b
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-
-Beschluss
-01.11.2011
-01.11.2011
-01.11.2011
-21.12.2010
-01.11.2011
-18.11.2014
-17.12.2013
-18.11.2014
-01.12.2015
-05.12.2016
-01.12.2015
-05.12.2016
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2011
-01.01.2012
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
-
-Änderung
-totalrevidiert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-AGS Fundstelle
-2015-042
-2016-028
-2015-042
-2016-028
-
-19
 
 506.060-A1
 
 Anhang 1: Alters- und Pflegeheime und Pflegegruppen
-(Art. 11 Abs. 4)
-(Stand 1. Januar 2017)
+(Art. 16 Abs. 7)
+(Stand 1. Januar 2018)
 
 Pension
-
-Instandsetzung / Erneuerung
 
 Betreuung
 
@@ -1960,10 +829,6 @@ Anerkannte Gesamtkosten
 10
 11
 12
-13
-14
-15
-16
 
 Pflegebedarf in Minuten
 
@@ -1985,113 +850,80 @@ keine
 161 - 180
 181 - 200
 201 - 220
-221 - 240
-241 - 300
-301 - 360
-361 - 420
-> 420
+> 220
 
 Fr./Tag
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
 
 Fr./Tag
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-
-Fr./Tag
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
 
 Fr./Tag
 0.–
-11.50
-34.50
-57.50
-80.50
-103.50
-126.50
-149.50
-172.50
-195.50
-218.50
-241.50
-264.50
-310.50
-379.50
-448.50
-517.50
+11.70
+35.10
+58.50
+81.90
+105.30
+128.70
+152.10
+175.50
+198.90
+222.30
+245.70
+269.10
 
 Fr./Tag
-161.–
-172.50
-195.50
-218.50
-241.50
-264.50
-287.50
-310.50
-333.50
-356.50
-379.50
-402.50
-425.50
-471.50
-540.50
-609.50
-678.50
+162.–
+173.70
+197.10
+220.50
+243.90
+267.30
+290.70
+314.10
+337.50
+360.90
+384.30
+407.70
+431.10
+
 1
 
 506.060-A1
 
-Pension
+Für die Pflege und Betreuung von ausserordentlich pflege- oder betreuungsaufwendigen Bewohnerinnen und Bewohnern können zusätzlich 70.20 Franken pro Stunde anerkannt werden.
+Zusätzliche Kosten können bis zu einem Aufwand von 7.5 Stunden pro Tag
+abzüglich des Aufwands gemäss der festgelegten Pflegebedarfsstufe anerkannt
+werden.
 
-Instandsetzung / Erneuerung
+2
+
+Pension
 
 Betreuung
 
@@ -2112,10 +944,6 @@ Total
 10
 11
 12
-13
-14
-15
-16
 
 Pflegebedarf in Minuten
 
@@ -2137,77 +965,42 @@ keine
 161 - 180
 181 - 200
 201 - 220
-221 - 240
-241 - 300
-301 - 360
-361 - 420
-> 420
+> 220
 
 Fr./Tag
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
-98.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
+125.–
 
 Fr./Tag
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-25.–
-
-Fr./Tag
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
 
 Fr./Tag
 0.–
-2.50
-16.50
-21.60
-21.60
-21.60
-21.60
+2.70
+17.10
 21.60
 21.60
 21.60
@@ -2220,37 +1013,30 @@ Fr./Tag
 21.60
 
 Fr./Tag
-161.–
-163.50
-177.50
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-182.60
-
-3. Zu- und Abschläge auf den anerkannten Kosten
-Auf den anerkannten Kosten können maximal folgende Zuschläge erhoben werden:
-a) ausserkantonale Leistungsbezügerinnen und Leistungsbezüger: 20 Franken pro
-Pflegetag;
-
-2
+162.–
+164.70
+179.10
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
 
 506.060-A1
+3. Zu- und Abschläge auf den anerkannten Kosten
+Auf die anerkannten Kosten können maximal folgende Zuschläge erhoben werden:
+a) ausserkantonale Leistungsbezügerinnen und Leistungsbezüger: 20 Franken pro
+Pflegetag;
 b) Infrastruktur: Miete eines Zimmers mit einer Grundfläche von mehr als 30m2
 inklusive Vorplatz und Nasszelle beziehungsweise eines zusätzlichen Zimmers:
 1 Franken pro m2 und Pflegetag für die 30m2 übersteigende Grundfläche;
 c) individuelle Zuschläge für Komfortleistungen (z.B. nicht krankheits- beziehungsweise behinderungsbedingter Service im Zimmer): 20 Prozent Zuschlag
-auf den ausgewiesenen Vollkosten;
+auf die ausgewiesenen Vollkosten;
 d) für Ferienaufenthalt von weniger als vier Wochen Dauer: 250 Franken oder
 10 Franken pro Tag.
 Die individuellen Zuschläge müssen einzeln ausgewiesen und dürfen nicht generell
@@ -2258,13 +1044,11 @@ pro Pflegebedarfsstufe erhoben werden. Sie sind klar und verständlich in den Ve
 Die Erhebung weiterer Zuschläge ist nicht zulässig.
 Nicht unter die individuellen Zuschläge fallen die persönlichen Dienstleistungen wie
 Telefonanschluss, Telefongesprächstaxen, Kabelfernsehgebühr, Internetanschlussgebühr, Taxitransporte etc. Persönliche Dienstleistungen auf Wunsch der Leistungsbezügerinnen und Leistungsbezüger können gemäss Aufwand zusätzlich in Rechnung gestellt werden.
-Auf den anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
+Auf die anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
 werden:
 a) für Zweier- und Dreierzimmer: 10 Franken pro Pflegetag;
 b) keine eigene Nasszelle: 10 Franken pro Pflegetag;
-c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 83.– pro Pflegetag) sowie die
-Instandsetzungs- und Erneuerungskosten (maximal Fr. 25.– pro Pflegetag) in
-Rechnung gestellt werden.
+c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 110.– pro Pflegetag) in Rechnung gestellt werden.
 
 4. Tages- und Nachtstrukturen der Alters- und Pflegeheime und
 Pflegegruppen
@@ -2272,26 +1056,23 @@ Für den Aufenthalt in den Tages- oder Nachtstrukturen werden die Kosten gemäss
 der Tabelle "Anerkannte Kosten der Alters- und Pflegeheime und Pflegegruppen"
 wie folgt anerkannt:
 a) Pensionskosten 50%;
-b) Instandsetzungs- und Erneuerungskosten 50%;
-c) Betreuungskosten 100%.
-
 3
 
 506.060-A1
+b) Betreuungskosten 100%.
 Die Leistungsbezügerinnen und Leistungsbezüger haben sich beim Aufenthalt in
 den Tages- oder Nachtstrukturen wie folgt an den in der Tabelle "Maximale Kostenbeteiligung der Bewohnerinnen und Bewohner der Alters- und Pflegeheime und
 Pflegegruppen" aufgeführten Beiträgen zu beteiligen:
 a) Pensionskosten 50%;
-b) Instandsetzungs- und Erneuerungskosten 50%;
-c) Betreuungskosten 100%.
+b) Betreuungskosten 100%.
 
 4
 
 506.060-A2
 
 Anhang 2: Dienste der häuslichen Pflege und Betreuung
-(Art. 22 Abs. 4)
-(Stand 1. Januar 2017)
+(Art. 20 Abs. 3)
+(Stand 1. Januar 2018)
 
 Leistungen der Akut- und
 Übergangspflege
@@ -2316,19 +1097,19 @@ Pflegeleistungen
 1. Anerkannte Kosten der Dienste der häuslichen Pflege und
 Betreuung
 
-95.10
+94.90
 
 100.–
 
-73.50
+75.30
 
-21.30
+21.50
 
-80.80
+80.70
 
 85.–
 
-85.60
+85.40
 
 90.–
 
@@ -2373,10 +1154,9 @@ Die maximale Kostenbeteiligung der Klientinnen und Klienten für Pflegeleistunge
 
 Anhang 3: Abgeltung der Arbeitsleistung der
 Praktikantinnen und Praktikanten von Schulen des
-Gesundheits- und Sozialwesens (Art. 31c Abs. 3)
-(Stand 1. Juni 2014)
+Gesundheitswesens (Art. 30 Abs. 2)
+(Stand 1. Januar 2018)
 
-Die Abgeltung beträgt 687 Franken pro geleistete Praktikumswoche und wird den
-Betrieben im Folgejahr in Rechnung gestellt.
+Die Abgeltung beträgt 687 Franken pro geleistete Praktikumswoche.
 
 1
