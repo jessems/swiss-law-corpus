@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.261"
 title: "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/116319/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/116321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21235"
 format: "pdf"
 ---
@@ -15,16 +15,20 @@ Kanton Zug
 
 Regierungsratsbeschluss über die Ausrichtung einer
 Teuerungszulage an das Staatspersonal
-Vom 22. Oktober 2013 (Stand 1. Januar 2017)
+Vom 22. Oktober 2013 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 5 Abs. 2 des Gesetzes über die Rechtsstellung der Mitglieder
 des Regierungsrats vom 1. Februar 19901), § 51 Abs. 2 des Gesetzes über
-das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19942) sowie auf § 3 Abs. 3 des Gesetzes über das Dienstverhältnis und
-die Besoldung der Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz) vom 21. Oktober 19763),
+das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. Septem­
+ber 19942) sowie auf § 3 Abs. 3 des Gesetzes über das Dienstverhältnis und
+die Besoldung der Lehrpersonen an den gemeindlichen Schulen (Lehrperso­
+nalgesetz) vom 21. Oktober 19763),
 beschliesst:
 § 1
-1 Im 2017 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994 4) eine gegenüber dem
+1
+Im 2018 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsver­
+hältnis des Staatspersonals vom 1. September 1994 4) eine gegenüber dem
 Vorjahr unveränderte Teuerungszulage ausgerichtet. *
 
 1)
@@ -43,12 +47,13 @@ GS 2013/060
 
 154.261
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 22.10.2013
 28.10.2014
 01.12.2015
 08.11.2016
+31.10.2017
 
 2
 
@@ -57,9 +62,11 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2017
+01.01.2018
 
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -69,18 +76,21 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 2013/060
 GS 2014/056
 GS 2015/059
 GS 2016/042
+GS 2017/040
 
 154.261
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -90,15 +100,18 @@ Beschluss
 28.10.2014
 01.12.2015
 08.11.2016
+31.10.2017
 
 Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -108,5 +121,6 @@ GS 2013/060
 GS 2014/056
 GS 2015/059
 GS 2016/042
+GS 2017/040
 
 3
