@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/111153/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/111158/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le pilotage des finances et des prestations (OFP)
-du 03.12.2003 (état au 01.01.2017)
+du 03.12.2003 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 77 de la loi du 26 mars 2002 sur le pilotage des finances et des
@@ -42,16 +42,14 @@ public IPSAS (International Public Sector Accounting Standards).
 Art. 1b *
 Dérogations aux IPSAS
 1
-Les principales dérogations aux IPSAS et aux principes de présentation des
-comptes fixés à l'article 5, alinéa 2 LFP sont
-a
-b
+Les principales dérogations au MCH2 et aux IPSAS ainsi qu'aux principes de
+présentation des comptes fixés à l'article 5, alinéa 2 LFP sont *
+a*
+
 1)
 
-la renonciation à appliquer le principe de la comptabilité d'exercice pour
-les impôts (principe de la délimitation des impôts),
-la renonciation à la consolidation globale des participations majoritaires et
-de la caisse de chômage, ainsi que du service de l'emploi (ORP et CCh),
+la régularisation des recettes fiscales selon les droits constatés définie
+comme norme minimale [IPSAS 23],
 
 RSB 620.0
 RSB 152.01
@@ -65,56 +63,81 @@ RSB 620.0
 
 2
 
-c
+b*
 
-l'évaluation des participations, non pas à leur valeur au capital propre,
-mais à leur coût d'acquisition ou à leur valeur vénale,
-d
-l'application de Swiss GAAP RPC (Swiss Generally Accepted Accounting
-Principles de la Fondation pour les recommandations relatives à la présentation des comptes) pour l'inscription d'engagements de prévoyance
-au bilan,
-e
-la renonciation à tenir des réserves de réévaluation, sauf la réserve
+la renonciation à la consolidation globale des participations majoritaires et
+de la caisse de chômage, ainsi que du service de l'emploi (ORP et CCh)
+[IPSAS 6, MCH2 n° 13],
+c * l'évaluation des participations, non pas à leur valeur au capital propre,
+mais à leur coût d'acquisition ou à leur valeur vénale [IPSAS 7],
+d * l'application de Swiss GAAP RPC (Swiss Generally Accepted Accounting
+Principles de la Fondation pour les recommandations relatives à la présentation des comptes) pour l'évaluation d'engagements de prévoyance
+[IPSAS 25],
+e * la renonciation à tenir des réserves de réévaluation, sauf la réserve
 constituée pour la réévaluation des actifs financés par des Fonds, qui est
-dissoute à la valeur nette,
-f
-la comptabilisation influant sur le résultat des attributions et des prélèvements concernant les financements spéciaux et les Fonds du capital
-propre via les comptes 3510/4510 (attributions aux/prélèvements sur les
-financements spéciaux du capital propre),
-g
-la comptabilisation des attributions et des prélèvements concernant les
+dissoute à la valeur nette [IPSAS 9, 23],
+f * la comptabilisation en montant brut influant sur le résultat des attributions
+et prélèvements concernant les financements spéciaux et les Fonds des
+capitaux de tiers et du capital propre exclusivement via les groupes de
+comptes 350/450 et 351/451 (attributions aux et prélèvements sur les financements spéciaux et Fonds des capitaux de tiers et du capital propre)
+[IPSAS 1, MCH2 n°04, 08],
+g * la comptabilisation des attributions et des prélèvements concernant les
 préfinancements via les charges (compte 3893) et les revenus (compte
-4893) extraordinaires du compte de résultats.
+4893) extraordinaires du compte de résultats [IPSAS 1, MCH2 n°08], le
+montant du prélèvement correspondant au projet d'investissement spécifiquement désigné,
+h * après leur enregistrement, l'amortissement immédiat, et non en fonction
+de la durée d’utilisation, des investissements versés à partir de financements spéciaux, de Fonds ou de préfinancements (à l’exception des
+prêts) [IPSAS 17],
+i * la renonciation à publier des indications sur les relations avec des personnes et entités liées [IPSAS 20].
 2
-Constituent également des dérogations aux IPSAS et aux principes fixés à
-l'article 5, alinéa 2 LFP
-a
-b
-c
-d
-e
-f
+Constituent également des dérogations au MCH2 et aux IPSAS ainsi qu'aux
+principes fixés à l'article 5, alinéa 2 LFP *
+a*
+b*
+c*
 
-la dissolution à la valeur nette de la réserve constituée pour la réévaluation des actifs financés par des Fonds,
-la renonciation à appliquer la méthode du taux d'intérêt effectif pour distinguer les agios et le coût du financement,
-l'application de la méthode de la valeur réelle lors de la première évaluation des actifs pour les subventions d'investissement et les biens-fonds,
+…
+l'évaluation des engagements financiers non pas selon la méthode du
+taux d'intérêt effectif mais à la valeur nominale ou à la valeur actuelle [IPSAS 29],
+l'application de la méthode de la valeur réelle lors de la première évaluation des actifs pour les subventions d'investissement et les biens-fonds
+[IPSAS 17],
+
+3
+
+621.1
+
+d*
+
 l'application du principe de retraitement lors de la première estimation du
-terrain dans le patrimoine administratif,
+terrain dans le patrimoine administratif [IPSAS 17],
 la renonciation à appliquer rétrospectivement les méthodes d'évaluation et
-d'établissement du bilan lors de la mise en place de la norme de présentation des comptes,
+d'établissement du bilan lors de la mise en place de la norme de présentation des comptes [IPSAS 3],
 l'inscription au bilan de la part cantonale aux routes nationales sous forme
-de provision et la renonciation à l'inscrire à l'actif sous forme de subvention d'investissement.
+de provision et la renonciation à l'inscrire à l'actif sous forme de subvention d'investissement [IPSAS 19],
+la constitution et la dissolution de réserves de retraitement sans effet sur
+le résultat lors de fluctuations de la valeur vénale des placements du patrimoine financier, aussi longtemps qu'une dépréciation de valeur peut être
+couverte via la réserve de retraitement du placement correspondant
+[MCH2 n° 12],
+l'inscription au bilan d'immeubles destinés à la vente comme immobilisations corporelles et non pas comme stocks dans le patrimoine financier
+[IPSAS 12],
+l’inscription au bilan du Fonds de loterie, du Fonds du sport et du Fonds
+d’encouragement des activités culturelles en tant que capitaux de tiers et
+leur gestion séparée conformément à l‘article 126, alinéa 1 de la loi fédérale du 29 septembre 2017 sur les jeux d‘argent (LJAr) 1). L’affectation des
+fonds n’est pas comptabilisée sur les postes du compte de résultats des
+comptes annuels [IPSAS 1, MCH2 n° 08].
+
+e*
+f*
+g*
+
+h*
+i*
 
 Art. 1c *
 Calcul de l'autofinancement
 1
 L'autofinancement est obtenu en additionnant le solde du compte de résultats
 et les amortissements sur le patrimoine administratif.
-
-3
-
-621.1
-
 Art. 2
 Unité comptable
 1
@@ -129,6 +152,14 @@ Art. 3
 Annualité
 1
 Le budget et les comptes annuels sont établis pour une année civile.
+1)
+
+RS 935.51
+
+621.1
+
+4
+
 Art. 4
 Universalité et déclaration d'universalité
 1
@@ -159,11 +190,6 @@ Echéance
 Les charges et les revenus, les dépenses et les recettes ainsi que les coûts et
 les rentrées financières doivent en règle générale être comptabilisés dès qu’ils
 sont dus ou facturés.
-
-621.1
-
-4
-
 Art. 8
 Détail
 1
@@ -178,6 +204,11 @@ urgentes.
 2
 
 Une fois l'objectif d'un projet déterminé, il convient de choisir la solution économiquement la plus favorable pour le réaliser.
+
+5
+
+621.1
+
 Art. 10
 Compétence technique pour la comptabilité et les finances
 1
@@ -201,11 +232,6 @@ analytique d’exploitation, le calcul des prestations, la comptabilité des imm
 2
 
 Les directives garantissent que les données définies par la Direction des finances peuvent être agrégées et consolidées.
-
-5
-
-621.1
-
 Art. 12
 Système de contrôle interne (SCI)
 1
@@ -218,6 +244,11 @@ Après consultation des Directions, de la Chancellerie d’Etat et du Contrôle
 des finances, l’Administration des finances peut édicter des instructions
 concernant le système de contrôle interne et ses composants, notamment pour
 la documentation des processus ainsi que pour la conservation et la destruction des livres généraux et auxiliaires, des pièces comptables et de la correspondance.
+
+621.1
+
+6
+
 Art. 13
 Création d’unités comptables
 1
@@ -247,10 +278,6 @@ Système intégré de gestion
 1
 L’exportation de données du système d’informations financières vers un système intégré de gestion est soumise à l’autorisation de l’Administration des finances.
 
-621.1
-
-6
-
 1.2 Comptabilité financière
 1.2.1 Généralités
 Art. 17
@@ -268,6 +295,10 @@ le bilan,
 le tableau des flux de trésorerie,
 les financements spéciaux,
 la comptabilité des immobilisations.
+
+7
+
+621.1
 
 Art. 18
 Plan comptable général
@@ -308,11 +339,6 @@ c * ou si les prestations sont en totalité ou en partie refacturées à des tie
 Les imputations internes et la facturation des prestations au sens de l’article
 41 LFP reflètent toutes les opérations internes du canton. Elles doivent être
 comptabilisées séparément. *
-
-7
-
-621.1
-
 3
 
 Les différentes opérations sont imputées aux comptes matériellement appropriés de la comptabilité financière et de la comptabilité analytique d’exploitation, facturées et comptabilisées selon la période. *
@@ -325,13 +351,16 @@ des prestations sont délivrées conformément à l’article 140, alinéa 1, le
 Les imputations internes et la facturation des prestations sont réalisées de
 manière uniforme sur la base du catalogue cantonal des prestations. *
 6
+7
 
 Les imputations assorties de flux monétaires ne sont pas autorisées. *
 
-7
-
 L’Administration des finances peut, dans certains cas, prévoir des dérogations
 à cet article ou en autoriser à la demande d’une unité administrative. *
+
+621.1
+
+8
 
 1.2.2 Compte de résultats et compte des investissements *
 1.2.2.1 Compte de résultats *
@@ -366,6 +395,7 @@ f*
 g*
 h*
 i*
+k*
 
 les revenus fiscaux,
 les régales et les concessions,
@@ -376,12 +406,6 @@ les prélèvements sur les financements spéciaux,
 les revenus de transfert,
 les subventions à redistribuer,
 les revenus extraordinaires,
-
-621.1
-k*
-
-8
-
 les imputations internes.
 
 Art. 22
@@ -395,6 +419,11 @@ charges matériellement approprié. *
 2
 
 Les provisions doivent être dissoutes sur le compte de charges matériellement approprié lorsqu’elles n’ont plus d’objet. *
+
+9
+
+621.1
+
 3
 
 La constitution et la dissolution d’une provision nécessitent l’autorisation de
@@ -430,11 +459,6 @@ Si une dépréciation durable est à prévoir pour un élément du patrimoine ad
 2
 
 Le patrimoine financier est périodiquement réévalué (test de dépréciation durable). *
-
-9
-
-621.1
-
 3
 
 Toute dépréciation d'actif dont le montant dépasse 100'000 francs, ou un million de francs pour les biens immobiliers, nécessite l'autorisation de l'Administration des finances. *
@@ -443,6 +467,11 @@ Intérêts internes
 1
 Les intérêts internes sont les intérêts servis dans les relations financières
 entre divisions administratives. Ils sont enregistrés dans la comptabilité financière.
+
+621.1
+
+10
+
 2
 
 Sous réserve de l’alinéa 3, le taux des intérêts internes correspond à celui
@@ -477,15 +506,15 @@ les transferts du patrimoine financier au patrimoine administratif,
 le versement de subventions d’investissement à la création ou à l'amélioration de biens du patrimoine administratif,
 l'allocation de prêts et l'achat de participations dans le cadre de l'accomplissement des tâches publiques.
 
-621.1
-
-10
-
 Art. 30
 Recettes d’investissement
 1
 Sont en particulier considérés comme recettes d’investissement:
 a
+b
+c
+d
+e
 
 les transferts de biens du patrimoine administratif moyennant une rémunération,
 les transferts du patrimoine administratif au patrimoine financier,
@@ -493,10 +522,9 @@ les remboursements de prêts inscrits à l’actif et les ventes de participatio
 les facturations à des tiers pour des biens et pour des subventions d’investissement accordées,
 les subventions d’investissement acquises.
 
-b
-c
-d
-e
+11
+
+621.1
 
 Art. 31
 Délimitation par rapport au compte de résultats *
@@ -533,21 +561,15 @@ b*
 c*
 d*
 e*
+f*
+g*
+h*
 
 les disponibilités et les placements à court terme,
 les créances,
 les placements financiers à court terme,
 les actifs de régularisation,
 les stocks et les travaux en cours,
-
-11
-
-621.1
-
-f*
-g*
-h*
-
 les placements financiers,
 les immobilisations corporelles,
 les créances envers les financements spéciaux et les Fonds des capitaux
@@ -559,6 +581,13 @@ m * les subventions d’investissement.
 3
 Les passifs comprennent *
 a*
+
+les engagements courants,
+
+621.1
+
+12
+
 b*
 c*
 d*
@@ -566,7 +595,6 @@ e*
 f*
 g*
 
-les engagements courants,
 les engagements financiers à court terme,
 les passifs de régularisation,
 les provisions à court terme,
@@ -594,11 +622,6 @@ Régularisations *
 1
 Seules les livraisons et prestations réalisées au cours de l’exercice comptable
 peuvent être débitées ou créditées sur le crédit budgétaire.
-
-621.1
-
-12
-
 2
 
 Des actifs ou des passifs de régularisation sont constitués uniquement lorsqu'une opération reposant sur les mêmes faits égale ou excède 100'000
@@ -611,6 +634,10 @@ francs peuvent être constitués dans le respect du principe de la permanence. *
 
 Les régularisations liées à la période considérée doivent être portées à la
 connaissance de l'Administration des finances avant la clôture des comptes. *
+
+13
+
+621.1
 
 1.2.4 Tableau des flux de trésorerie *
 Art. 36
@@ -655,15 +682,9 @@ Nouvel endettement
 Le Grand Conseil fixe le cadre du nouvel endettement conformément à l’article 76, lettre d de la Constitution cantonale1) dans des arrêtés distincts.
 2
 
-1)
-
 …*
-RSB 101.1
 
-13
 3
-
-621.1
 
 L’Administration des finances est chargée de l’exécution.
 
@@ -671,8 +692,19 @@ L’Administration des finances est chargée de l’exécution.
 Art. 41
 Attribution
 1
-Les financements spéciaux au sens de l’article 14 LFP 1) font partie intégrante
+Les financements spéciaux au sens de l’article 14 LFP 2) font partie intégrante
 de la comptabilité et des finances cantonales.
+
+1)
+2)
+
+RSB 101.1
+RSB 620.0
+
+621.1
+
+14
+
 2
 
 Les financements spéciaux sont attribués de manière fixe à une unité comptable. Chaque financement spécial doit être présenté au moyen d’un segment
@@ -706,25 +738,24 @@ Les avances sur le compte de résultats prévues à l’article 14, alinéa 4 LF
 doivent être remboursées à l’aide des excédents de revenus futurs des tâches
 faisant l’objet du financement spécial, dans un délai maximal de huit ans après
 leur première inscription au bilan. *
-
-1)
-
-RSB 620.0
-
-621.1
-
-14
-
 Art. 44
 Frais de gestion
 1
 Le Conseil-exécutif redéfinit au moins tous les cinq ans les montants forfaitaires pour les frais occasionnés par la gestion du financement spécial au sens
-de l’article 14, alinéa 5 LFP2).
+de l’article 14, alinéa 5 LFP1).
 Art. 45
 Compétence
 1
 Les unités comptables sont responsables de la gestion des financements
 spéciaux qui leur sont attribués.
+
+1)
+
+RSB 620.0
+
+15
+
+621.1
 
 1.2.6 Principes d’évaluation dans la comptabilité financière
 Art. 46
@@ -759,14 +790,6 @@ Immobilisations corporelles *
 1
 Les immobilisations corporelles sont enregistrées à leur valeur d’acquisition
 ou de production. *
-2)
-
-RSB 620.0
-
-15
-
-621.1
-
 2
 
 Après son enregistrement, l'immobilisation corporelle est inscrite au bilan à
@@ -784,11 +807,14 @@ Les subventions d’investissement versées sont inscrites à l'actif. *
 
 Les subventions d'investissement reçues sont inscrites au passif. *
 
+621.1
+
+16
+
 3
 
 Les subventions d'investissement promises sont inscrites, respectivement, à
-l'actif ou au passif au moment où la promesse définitive est donnée. Le passage, respectivement, à la charge ou à la décharge du compte des investissements intervient néanmoins au moment, respectivement, de la sortie ou de
-l'entrée de fonds. *
+l'actif ou au passif au moment où la promesse définitive est donnée. Leur inscription, respectivement, à la charge ou à la décharge du compte des investissements intervient conformément à la comptabilité d'exercice. *
 4
 
 Il n'y a pas de limite d'activation. *
@@ -822,11 +848,6 @@ Les immobilisations corporelles créées par le canton sont inscrites à l’act
 lorsqu’il est possible d’enregistrer et de mesurer individuellement leurs coûts
 de fabrication et lorsque leur durée d’utilisation escomptée excède une période
 comptable.
-
-621.1
-
-16
-
 2
 
 Les coûts de fabrication inscrits à l’actif ne dépassent pas la valeur d’usage
@@ -837,6 +858,10 @@ Instructions
 1
 La Direction des finances peut édicter des instructions complémentaires sur
 l’évaluation des actifs.
+
+17
+
+621.1
 
 1.2.7 Inventaire
 Art. 59
@@ -875,10 +900,6 @@ Art. 64
 Les Directions et la Chancellerie d’Etat sont responsables de la protection du
 patrimoine.
 
-17
-
-621.1
-
 1.3 Comptabilité analytique d’exploitation
 1.3.1 Généralités
 Art. 65
@@ -887,13 +908,18 @@ Définition
 La comptabilité analytique d’exploitation comprend:
 a
 b
+
+le compte de résultats,
+le bilan d’exploitation,
+
+621.1
 c
 d
 e
 f
 
-le compte de résultats,
-le bilan d’exploitation,
+18
+
 le calcul des coûts et des rentrées financières,
 le calcul des marges contributives,
 le calcul des coûts unitaires,
@@ -932,11 +958,6 @@ Rentrées financières
 1
 Les rentrées financières correspondent à la valeur objective de toutes les
 prestations fournies et facturées dans le cadre de l’activité d’exploitation.
-
-621.1
-
-18
-
 Art. 70
 Classification
 1
@@ -946,6 +967,10 @@ Art. 71
 Solde
 1
 Le solde du compte de résultats modifie la fortune nette ou le découvert du bilan d’exploitation.
+
+19
+
+621.1
 
 1.3.3 Bilan d'exploitation
 Art. 72
@@ -992,11 +1017,6 @@ Débiteurs
 1
 Les pertes probables sur débiteurs donnent lieu à une réévaluation forfaitaire
 (ducroire) dont le taux est défini par l’Administration des finances.
-
-19
-
-621.1
-
 Art. 76
 Titres et participations
 1
@@ -1006,6 +1026,11 @@ Art. 77
 Expropriations matérielles
 1
 Les expropriations matérielles sont évaluées au maximum à la valeur d’acquisition ou de fabrication.
+
+621.1
+
+20
+
 Art. 78 *
 
 …
@@ -1050,25 +1075,24 @@ a
 b
 c
 d
+e
+f
+g
+h
 
 les postes d’actifs et de passifs non nécessaires à l’exploitation,
 les différences provenant des provisions,
 les différences issues des prestations propres inscrites à l’actif,
 les différences d’évaluation entre comptabilité financière et comptabilité
 analytique d’exploitation,
-
-621.1
-e
-f
-g
-h
-
-20
-
 les différences d’amortissement entre comptabilité financière et comptabilité analytique d’exploitation,
 les différences d’amortissement des financements spéciaux,
 les postes d’actifs et de passifs des comptes spéciaux sans la comptabilité analytique d’exploitation,
 les éventuelles différences provenant des comptes spéciaux.
+
+21
+
+621.1
 
 1.3.6 Calcul des coûts et des rentrées financières
 Art. 81
@@ -1098,16 +1122,16 @@ Coûts et rentrées financières primaires
 Les coûts et les rentrées financières primaires sont les coûts et les rentrées financières générés par les flux de valeurs de biens et de services extérieurs au
 champ d’application de la LFP. Ils sont alloués à des centres de coûts ou à des
 unités d’imputation.
-
-21
-
-621.1
-
 2
 
 Ils sont repris du compte de résultats dans le calcul des charges par nature,
 où la nature comptable correspond au compte. Ils font si nécessaire l’objet
 d’une différence d’incorporation matérielle selon les instructions de l’Administration des finances. *
+
+621.1
+
+22
+
 Art. 85
 Coûts et rentrées financières secondaires
 1
@@ -1147,15 +1171,15 @@ commence qu’au début de leur utilisation.
 En principe, aucun amortissement ne doit excéder la valeur d’acquisition. Exceptionnellement, l’Administration des finances peut accorder l’autorisation de
 réévaluer l’immobilisation à sa valeur actuelle et de réaliser l’amortissement sur
 la durée d’utilisation prolongée.
-
-621.1
-
-22
-
 5
 
 Les bénéfices de réévaluation doivent figurer en tant que rentrées financières
 dans le solde I (budget global) de la structure du calcul des marges contributives. *
+
+23
+
+621.1
+
 Art. 88
 
 Amortissements non planifiés dans la comptabilité analytique
@@ -1199,9 +1223,9 @@ Structure des centres de coûts
 La structure des centres de coûts doit refléter la structure de l’organisation de
 l’unité comptable.
 
-23
-
 621.1
+
+24
 
 2
 
@@ -1250,9 +1274,9 @@ bilan d’exploitation, ainsi que dans le bilan si cela est pertinent pour la co
 Les mandats activables inachevés sont décomptés en fin de période comptable dans le bilan d’exploitation, ainsi que dans le bilan si cela est pertinent
 pour la comptabilité financière.
 
-621.1
+25
 
-24
+621.1
 
 3
 
@@ -1305,9 +1329,9 @@ Définition
 Le calcul des marges contributives met périodiquement en parallèle les coûts
 et les rentrées financières des prestations par échelon.
 
-25
-
 621.1
+
+26
 
 Art. 104
 Structure du calcul des marges contributives
@@ -1366,9 +1390,9 @@ rentrées financières afférents à l’exploitation des subventions cantonales
 RSB 620.0
 RSB 641.1
 
-621.1
+27
 
-26
+621.1
 
 1.4 Comptabilité des immobilisations
 Art. 107
@@ -1423,9 +1447,9 @@ La classe d’immobilisations constitue le plus bas niveau de classification.
 Chaque classe d’immobilisations est affectée à un compte de bilan de la catégorie d'immobilisations correspondante conformément à l’article 18 (annexe
 1). *
 
-27
-
 621.1
+
+28
 
 Art. 110
 Affectation des immobilisations
@@ -1478,9 +1502,9 @@ que portent les créances à recouvrer (ordonnance sur la perception, OPER) 2). 
 RSB 620.0
 RSB 661.733
 
-621.1
+29
 
-28
+621.1
 
 3
 
@@ -1530,9 +1554,9 @@ contrats avec des organismes gérant les cartes de crédit ou de débit.
 
 RSB 620.0
 
-29
-
 621.1
+
+30
 
 Art. 120
 Avoir sur le compte postal ou bancaire
@@ -1577,9 +1601,9 @@ Trésorerie
 1
 L’Administration des finances veille à ce que la capacité de paiement du canton soit constante.
 
-621.1
+31
 
-30
+621.1
 
 Art. 126
 Instructions
@@ -1631,9 +1655,9 @@ un programme d’exécution permettant une mise en place impeccable,
 la présentation des coûts supplémentaires liés à la mise en place et à
 l’exploitation du compte spécial,
 
-31
-
 621.1
+
+32
 
 e
 
@@ -1694,9 +1718,9 @@ b
 nom,
 coûts, rentrées financières et solde.
 
-621.1
+33
 
-32
+621.1
 
 Art. 132
 Prestations transversales
@@ -1758,9 +1782,9 @@ les tâches incombant à l’office ou à l’unité comptable,
 
 RSB 152.01
 
-33
-
 621.1
+
+34
 
 d
 
@@ -1815,9 +1839,9 @@ s'entendre avec la Direction des finances, le Conseil-exécutif tranche.
 
 RSB 620.0
 
-621.1
+35
 
-34
+621.1
 
 3
 
@@ -1874,9 +1898,9 @@ Conseil (RGC)1). *
 
 RSB 151.211
 
-35
-
 621.1
+
+36
 
 Art. 140
 Exceptions
@@ -1933,9 +1957,9 @@ de dispositions du droit fédéral, cantonal ou communal,
 
 RSB 101.1
 
-621.1
+37
 
-36
+621.1
 
 b
 
@@ -2000,9 +2024,9 @@ frais plus élevés de personnel, d'entretien ou de fonctionnement.
 
 RSB 620.0
 
-37
-
 621.1
+
+38
 
 2
 
@@ -2056,9 +2080,9 @@ Le crédit-cadre est libéré avec les arrêtés d’exécution.
 
 RSB 620.0
 
-621.1
+39
 
-38
+621.1
 
 2
 
@@ -2115,9 +2139,9 @@ RSB 620.0
 RSB 620.0
 RSB 161.1
 
-39
-
 621.1
+
+40
 
 3
 
@@ -2161,9 +2185,9 @@ dix ans.
 RSB 622.1
 RSB 620.0
 
-621.1
+41
 
-40
+621.1
 
 2.4 Contrôle des crédits d'engagement
 Art. 155
@@ -2213,9 +2237,9 @@ périmé à la fin de celui-ci, sauf si le report du crédit a été approuvé c
 
 RSB 620.0
 
-41
-
 621.1
+
+42
 
 Art. 159
 Report de crédit
@@ -2261,9 +2285,9 @@ compensation est possible et les suites de celle-ci. L'exposé contient en parti
 RSB 620.0
 RSB 620.0
 
-621.1
+43
 
-42
+621.1
 
 2.6 Système de contrôle interne pour la vérification, la comptabilisation
 et le règlement des factures
@@ -2318,9 +2342,9 @@ a
 
 respect des directives pour la mise en compte et des règles de comptabilisation,
 
-43
-
 621.1
+
+44
 
 b
 
@@ -2371,9 +2395,9 @@ pièce comptable aux autres étapes de la procédure prévue à l’article 161.
 
 Après toute modification des coordonnées de règlement d'une pièce comptable validée, le système procède à une nouvelle vérification du SCI. *
 
-621.1
+45
 
-44
+621.1
 
 5
 
@@ -2417,9 +2441,9 @@ les produits et les groupes de produits et en déduisent le personnel et les inv
 
 Elles élaborent le budget et le plan intégré «mission-financement» conformément aux consignes du Conseil-exécutif.
 
-45
-
 621.1
+
+46
 
 3
 
@@ -2466,9 +2490,9 @@ le début de la session. *
 
 RSB 620.0
 
-621.1
+47
 
-46
+621.1
 
 3.3 … *
 Art. 175 *
@@ -2526,9 +2550,9 @@ Le rapport de gestion est en règle générale soumis à l'approbation du Grand
 Conseil lors de la session de juin de l'année suivante. Il peut exceptionnellement l'être lors de la session de septembre de l'année suivante, avec l'accord
 de la Commission des finances. *
 
-47
-
 621.1
+
+48
 
 3.5 Controlling du Conseil-exécutif
 Art. 182
@@ -2583,9 +2607,9 @@ Les Directions et la Chancellerie d’Etat tiennent une liste des unités admini
 RSB 152.01
 RSB 152.01
 
-621.1
+49
 
-48
+621.1
 
 Art. 189
 Sondages
@@ -2639,9 +2663,9 @@ pour compléter le budget de produit,
 pour des mesures visant à renforcer l’efficience et l’efficacité de la fourniture des prestations,
 RSB 620.0
 
-49
-
 621.1
+
+50
 
 c*
 
@@ -2685,9 +2709,9 @@ Art. 195
 1
 Les bilans d’ouverture de la comptabilité financière et de la comptabilité analytique d’exploitation doivent être vérifiés par le Contrôle des finances et approuvés par la Direction des finances.
 
-621.1
+51
 
-50
+621.1
 
 4.3 Comptes rendus et évaluation
 Art. 196
@@ -2740,17 +2764,17 @@ RSB 661.312.56
 1.1.2005
 RSB 620.0
 
-51
+621.1
 Berne, le 3 décembre 2003
 
-621.1
+52
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-621.1
+53
 
-52
+621.1
 
 Tableau des modifications par date de décision
 Décision
@@ -2927,7 +2951,7 @@ abrogé
 abrogé
 modifié
 introduit
-titre modifié
+modifié
 
 04-33
 04-86
@@ -2971,7 +2995,7 @@ titre modifié
 15-7
 15-7
 
-53
+621.1
 Décision
 10.12.2014
 10.12.2014
@@ -3018,7 +3042,7 @@ Décision
 11.11.2015
 11.11.2015
 
-621.1
+54
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3116,7 +3140,7 @@ Art. 133 al. 2, e
 Art. 133 al. 2, f
 Art. 133 al. 3
 
-modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -3206,10 +3230,10 @@ abrogé
 15-98
 15-98
 
-621.1
+55
 Décision
 
-54
+621.1
 Elément
 
 Modification
@@ -3401,241 +3425,6 @@ introduit
 introduit
 titre modifié
 
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-
-55
-Décision
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-
-621.1
-Entrée en vigueur
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 32 al. 3
-Titre 1.2.3
-Art. 33 al. 2
-Art. 33 al. 2, a
-Art. 33 al. 2, b
-Art. 33 al. 2, c
-Art. 33 al. 2, d
-Art. 33 al. 2, e
-Art. 33 al. 2, f
-Art. 33 al. 2, g
-Art. 33 al. 2, h
-Art. 33 al. 2, i
-Art. 33 al. 2, k
-Art. 33 al. 2, l
-Art. 33 al. 2, m
-Art. 33 al. 3
-Art. 33 al. 3, a
-Art. 33 al. 3, b
-Art. 33 al. 3, c
-Art. 33 al. 3, d
-Art. 33 al. 3, e
-Art. 33 al. 3, f
-Art. 33 al. 3, g
-Art. 33 al. 3, h
-Art. 33 al. 3, i
-Art. 33 al. 3, k
-Art. 33 al. 3, l
-Art. 33 al. 3, m
-Art. 33 al. 3, n
-Art. 33 al. 3, o
-Art. 35
-Art. 35 al. 2
-Art. 35 al. 3
-Art. 35 al. 4
-Titre 1.2.4
-Art. 36 al. 1
-Art. 36 al. 3
-Art. 37 al. 1
-Art. 37 al. 1, a
-Art. 37 al. 1, b
-Art. 37 al. 1, c
-Art. 38
-
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-
-16-076
-16-076
-16-076
-16-076
 16-076
 16-076
 16-076
@@ -3777,95 +3566,95 @@ Modification
 
 Référence ROB
 
-Art. 38 al. 1
-Art. 41 al. 3
-Art. 41 al. 4
-Art. 42 al. 1
-Art. 42 al. 2
-Art. 42 al. 3
-Art. 43 al. 1
-Art. 46
-Art. 46 al. 1
-Art. 47 al. 1
-Art. 48 al. 1
-Art. 49 al. 1
-Art. 49 al. 2
-Art. 51
-Art. 51 al. 1
-Art. 51 al. 2
-Art. 53 al. 1
-Art. 53 al. 2
-Art. 53 al. 3
-Art. 53 al. 4
-Art. 54
-Art. 55
-Art. 55 al. 1
-Art. 55 al. 2
-Art. 55 al. 3
-Art. 56 al. 1
-Art. 59 al. 1
-Art. 60 al. 1
-Art. 60 al. 2
-Art. 74 al. 1, d
-Art. 78
-Art. 79
-Art. 80 al. 1
-Art. 80 al. 2
-Art. 84 al. 2
-Art. 87 al. 5
-Art. 104 al. 2
-Art. 104 al. 4
-Art. 105 al. 1
-Art. 106 al. 1
-Art. 106 al. 2
-Art. 107 al. 2
-Art. 109 al. 2
-Art. 109 al. 3
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 32 al. 3
+Titre 1.2.3
+Art. 33 al. 2
+Art. 33 al. 2, a
+Art. 33 al. 2, b
+Art. 33 al. 2, c
+Art. 33 al. 2, d
+Art. 33 al. 2, e
+Art. 33 al. 2, f
+Art. 33 al. 2, g
+Art. 33 al. 2, h
+Art. 33 al. 2, i
+Art. 33 al. 2, k
+Art. 33 al. 2, l
+Art. 33 al. 2, m
+Art. 33 al. 3
+Art. 33 al. 3, a
+Art. 33 al. 3, b
+Art. 33 al. 3, c
+Art. 33 al. 3, d
+Art. 33 al. 3, e
+Art. 33 al. 3, f
+Art. 33 al. 3, g
+Art. 33 al. 3, h
+Art. 33 al. 3, i
+Art. 33 al. 3, k
+Art. 33 al. 3, l
+Art. 33 al. 3, m
+Art. 33 al. 3, n
+Art. 33 al. 3, o
+Art. 35
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 4
+Titre 1.2.4
+Art. 36 al. 1
+Art. 36 al. 3
+Art. 37 al. 1
+Art. 37 al. 1, a
+Art. 37 al. 1, b
+Art. 37 al. 1, c
+Art. 38
 
 modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 modifié
 introduit
 introduit
-modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 titre modifié
 modifié
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-abrogé
-titre modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
 
 16-076
 16-076
@@ -3923,9 +3712,79 @@ Décision
 09.11.2016
 09.11.2016
 09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 
 621.1
 Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -3942,16 +3801,82 @@ Modification
 
 Référence ROB
 
-Art. 110 al. 2
-Art. 114 al. 1
-Art. 114 al. 2
-Art. 128 al. 2, f
-Art. 132 al. 1
-Art. 171 al. 1
-Art. 185
-Art. 186
-Annexe 1
+Art. 38 al. 1
+Art. 41 al. 3
+Art. 41 al. 4
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 42 al. 3
+Art. 43 al. 1
+Art. 46
+Art. 46 al. 1
+Art. 47 al. 1
+Art. 48 al. 1
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 51
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 53 al. 1
+Art. 53 al. 2
+Art. 53 al. 3
+Art. 53 al. 4
+Art. 54
+Art. 55
+Art. 55 al. 1
+Art. 55 al. 2
+Art. 55 al. 3
+Art. 56 al. 1
+Art. 59 al. 1
+Art. 60 al. 1
+Art. 60 al. 2
+Art. 74 al. 1, d
+Art. 78
+Art. 79
+Art. 80 al. 1
+Art. 80 al. 2
+Art. 84 al. 2
+Art. 87 al. 5
+Art. 104 al. 2
+Art. 104 al. 4
+Art. 105 al. 1
+Art. 106 al. 1
+Art. 106 al. 2
+Art. 107 al. 2
+Art. 109 al. 2
+Art. 109 al. 3
 
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+abrogé
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
 abrogé
 modifié
 modifié
@@ -3959,9 +3884,48 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
 abrogé
-Contenu modifié
+modifié
 
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
 16-076
 16-076
 16-076
@@ -3973,8 +3937,173 @@ Contenu modifié
 16-076
 
 621.1
+Décision
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 58
+Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 110 al. 2
+Art. 114 al. 1
+Art. 114 al. 2
+Art. 128 al. 2, f
+Art. 132 al. 1
+Art. 171 al. 1
+Art. 185
+Art. 186
+Annexe 1
+Art. 1b al. 1
+Art. 1b al. 1, a
+Art. 1b al. 1, b
+Art. 1b al. 1, c
+Art. 1b al. 1, d
+Art. 1b al. 1, e
+Art. 1b al. 1, f
+Art. 1b al. 1, g
+Art. 1b al. 1, h
+Art. 1b al. 1, i
+Art. 1b al. 2
+Art. 1b al. 2, a
+Art. 1b al. 2, b
+Art. 1b al. 2, c
+Art. 1b al. 2, d
+Art. 1b al. 2, e
+Art. 1b al. 2, f
+Art. 1b al. 2, g
+Art. 1b al. 2, h
+Art. 1b al. 2, i
+Art. 53 al. 3
+
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+Contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+
+59
+
+621.1
 
 Tableau des modifications par disposition
 Elément
@@ -3985,6 +4114,26 @@ Texte législatif
 Titre 1.1
 Art. 1a
 Art. 1b
+Art. 1b al. 1
+Art. 1b al. 1, a
+Art. 1b al. 1, b
+Art. 1b al. 1, c
+Art. 1b al. 1, d
+Art. 1b al. 1, e
+Art. 1b al. 1, f
+Art. 1b al. 1, g
+Art. 1b al. 1, h
+Art. 1b al. 1, i
+Art. 1b al. 2
+Art. 1b al. 2, a
+Art. 1b al. 2, b
+Art. 1b al. 2, c
+Art. 1b al. 2, d
+Art. 1b al. 2, e
+Art. 1b al. 2, f
+Art. 1b al. 2, g
+Art. 1b al. 2, h
+Art. 1b al. 2, i
 Art. 1c
 Art. 4 al. 1
 Art. 4 al. 2
@@ -4002,6 +4151,188 @@ Art. 20 al. 3
 Art. 20 al. 4
 Art. 20 al. 5
 Art. 20 al. 6
+
+03.12.2003
+09.11.2016
+09.11.2016
+09.11.2016
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+09.11.2016
+10.12.2014
+10.12.2014
+10.12.2014
+09.11.2016
+09.11.2016
+09.11.2016
+20.02.2013
+20.02.2013
+20.02.2013
+20.02.2013
+20.02.2013
+20.02.2013
+20.02.2013
+20.02.2013
+20.02.2013
+20.02.2013
+
+Entrée en vigueur
+01.01.2005
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.05.2013
+01.05.2013
+01.05.2013
+01.05.2013
+01.05.2013
+01.05.2013
+01.05.2013
+01.05.2013
+01.05.2013
+01.05.2013
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+
+04-33
+16-076
+16-076
+16-076
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+16-076
+15-7
+15-7
+15-7
+16-076
+16-076
+16-076
+13-16
+13-16
+13-16
+13-16
+13-16
+13-16
+13-16
+13-16
+13-16
+13-16
+
+621.1
+
+60
+
+Elément
+
+Décision
+
 Art. 20 al. 7
 Titre 1.2.2
 Titre 1.2.2.1
@@ -4022,188 +4353,6 @@ Art. 21 al. 3, c
 Art. 21 al. 3, d
 Art. 21 al. 3, e
 Art. 21 al. 3, f
-
-03.12.2003
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-10.12.2014
-10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-20.02.2013
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-
-Entrée en vigueur
-01.01.2005
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.05.2013
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-
-04-33
-16-076
-16-076
-16-076
-16-076
-15-7
-15-7
-15-7
-16-076
-16-076
-16-076
-13-16
-13-16
-13-16
-13-16
-13-16
-13-16
-13-16
-13-16
-13-16
-13-16
-13-16
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-
-59
-
-621.1
-
-Elément
-
-Décision
-
 Art. 21 al. 3, g
 Art. 21 al. 3, h
 Art. 21 al. 3, i
@@ -4228,27 +4377,27 @@ Art. 32 al. 1
 Art. 32 al. 2
 Art. 32 al. 3
 Titre 1.2.3
-Art. 33
-Art. 33 al. 2
-Art. 33 al. 2, a
-Art. 33 al. 2, b
-Art. 33 al. 2, c
-Art. 33 al. 2, d
-Art. 33 al. 2, e
-Art. 33 al. 2, f
-Art. 33 al. 2, g
-Art. 33 al. 2, h
-Art. 33 al. 2, i
-Art. 33 al. 2, k
-Art. 33 al. 2, l
-Art. 33 al. 2, m
-Art. 33 al. 3
-Art. 33 al. 3, a
-Art. 33 al. 3, b
-Art. 33 al. 3, c
-Art. 33 al. 3, d
-Art. 33 al. 3, e
 
+20.02.2013
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
@@ -4269,32 +4418,32 @@ Art. 33 al. 3, e
 10.12.2014
 09.11.2016
 10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
 
 Entrée en vigueur
+01.05.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -4315,26 +4464,6 @@ Entrée en vigueur
 01.01.2015
 01.01.2017
 01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -4344,6 +4473,26 @@ Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -4368,27 +4517,27 @@ modifié
 modifié
 introduit
 modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 
+13-16
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
 16-076
 16-076
 16-076
@@ -4413,35 +4562,35 @@ introduit
 16-076
 16-076
 16-076
-15-7
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
+
+61
 
 621.1
-
-60
 
 Elément
 
 Décision
 
+Art. 33
+Art. 33 al. 2
+Art. 33 al. 2, a
+Art. 33 al. 2, b
+Art. 33 al. 2, c
+Art. 33 al. 2, d
+Art. 33 al. 2, e
+Art. 33 al. 2, f
+Art. 33 al. 2, g
+Art. 33 al. 2, h
+Art. 33 al. 2, i
+Art. 33 al. 2, k
+Art. 33 al. 2, l
+Art. 33 al. 2, m
+Art. 33 al. 3
+Art. 33 al. 3, a
+Art. 33 al. 3, b
+Art. 33 al. 3, c
+Art. 33 al. 3, d
+Art. 33 al. 3, e
 Art. 33 al. 3, f
 Art. 33 al. 3, g
 Art. 33 al. 3, h
@@ -4466,6 +4615,200 @@ Art. 37 al. 1, c
 Art. 38
 Art. 38 al. 1
 Art. 39
+
+10.12.2014
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+
+Entrée en vigueur
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+
+Modification
+
+Référence ROB
+
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+
+15-7
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+15-7
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+15-7
+
+621.1
+
+62
+
+Elément
+
+Décision
+
 Art. 40 al. 2
 Art. 41 al. 3
 Art. 41 al. 4
@@ -4486,200 +4829,7 @@ Art. 52
 Art. 53 al. 1
 Art. 53 al. 2
 Art. 53 al. 3
-
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-11.11.2015
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-
-Entrée en vigueur
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-
-Modification
-
-Référence ROB
-
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-abrogé
-modifié
-introduit
-introduit
-
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-15-7
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-15-7
-15-98
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-15-7
-16-076
-16-076
-16-076
-
-61
-
-621.1
-
-Elément
-
-Décision
-
+Art. 53 al. 3
 Art. 53 al. 4
 Art. 54
 Art. 55
@@ -4703,28 +4853,28 @@ Art. 78
 Art. 79
 Art. 80 al. 1
 Art. 80 al. 2
-Art. 84 al. 2
-Art. 87 al. 5
-Art. 93 al. 2
-Art. 101 al. 1
-Art. 101 al. 2
-Art. 101 al. 3
-Art. 101 al. 4
-Art. 104 al. 2
-Art. 104 al. 2
-Art. 104 al. 4
-Art. 105 al. 1
-Art. 106 al. 1
-Art. 106 al. 2
-Art. 107 al. 2
-Art. 107 al. 3
-Art. 109 al. 2
-Art. 109 al. 3
-Art. 110 al. 2
-Art. 114 al. 1
-Art. 114 al. 1
-Art. 114 al. 2
 
+11.11.2015
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+09.11.2016
+09.11.2016
+09.11.2016
+21.11.2018
 09.11.2016
 09.11.2016
 09.11.2016
@@ -4748,29 +4898,29 @@ Art. 114 al. 2
 09.11.2016
 09.11.2016
 09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-11.11.2015
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
 
 Entrée en vigueur
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
@@ -4794,32 +4944,32 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+introduit
+modifié
 introduit
 abrogé
 titre modifié
@@ -4841,30 +4991,30 @@ modifié
 modifié
 abrogé
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-modifié
 modifié
 modifié
 
+15-98
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+15-7
+16-076
+16-076
+16-076
+18-095
 16-076
 16-076
 16-076
@@ -4888,36 +5038,36 @@ modifié
 16-076
 16-076
 16-076
-16-076
-16-076
-15-7
-15-7
-15-7
-15-7
-15-7
-15-98
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-15-7
-16-076
-16-076
-16-076
-15-7
-16-076
-16-076
+
+63
 
 621.1
-
-62
 
 Elément
 
 Décision
 
+Art. 84 al. 2
+Art. 87 al. 5
+Art. 93 al. 2
+Art. 101 al. 1
+Art. 101 al. 2
+Art. 101 al. 3
+Art. 101 al. 4
+Art. 104 al. 2
+Art. 104 al. 2
+Art. 104 al. 4
+Art. 105 al. 1
+Art. 106 al. 1
+Art. 106 al. 2
+Art. 107 al. 2
+Art. 107 al. 3
+Art. 109 al. 2
+Art. 109 al. 3
+Art. 110 al. 2
+Art. 114 al. 1
+Art. 114 al. 1
+Art. 114 al. 2
 Art. 118 al. 1
 Art. 119 al. 1
 Art. 127 al. 1, a
@@ -4941,28 +5091,28 @@ Art. 152 al. 2
 Art. 152 al. 3
 Art. 152 al. 4
 Art. 154a
-Art. 160 al. 4
-Art. 161 al. 1, f
-Art. 161 al. 1, g
-Art. 164 al. 2
-Art. 167 al. 4
-Art. 169 al. 1
-Art. 171 al. 1
-Art. 171 al. 3
-Art. 173 al. 2
-Art. 173 al. 4
-Art. 174 al. 1
-Titre 3.3
-Art. 175
-Art. 176
-Art. 177
-Art. 178 al. 1
-Art. 179 al. 1
-Art. 180 al. 2
-Art. 181 al. 1
-Art. 181 al. 1
-Art. 182 al. 1
 
+09.11.2016
+09.11.2016
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+11.11.2015
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+09.11.2016
+09.11.2016
 10.12.2014
 10.12.2014
 10.12.2014
@@ -4986,29 +5136,29 @@ Art. 182 al. 1
 10.12.2014
 10.12.2014
 10.12.2014
-10.12.2014
-11.11.2015
-11.11.2015
-10.12.2014
-10.12.2014
-10.12.2014
-09.11.2016
-10.12.2014
-10.12.2014
-10.12.2014
-19.02.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-21.12.2005
-10.12.2014
-10.12.2014
 
 Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
 01.01.2015
@@ -5032,27 +5182,6 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.06.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2006
-01.01.2015
-01.01.2015
 
 Modification
 
@@ -5068,6 +5197,27 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 abrogé
 abrogé
 introduit
@@ -5081,28 +5231,28 @@ modifié
 modifié
 modifié
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
 
+16-076
+16-076
+15-7
+15-7
+15-7
+15-7
+15-7
+15-98
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+15-7
+16-076
+16-076
+16-076
+15-7
+16-076
+16-076
 15-7
 15-7
 15-7
@@ -5126,6 +5276,144 @@ modifié
 15-7
 15-7
 15-7
+
+621.1
+
+64
+
+Elément
+
+Décision
+
+Art. 160 al. 4
+Art. 161 al. 1, f
+Art. 161 al. 1, g
+Art. 164 al. 2
+Art. 167 al. 4
+Art. 169 al. 1
+Art. 171 al. 1
+Art. 171 al. 3
+Art. 173 al. 2
+Art. 173 al. 4
+Art. 174 al. 1
+Titre 3.3
+Art. 175
+Art. 176
+Art. 177
+Art. 178 al. 1
+Art. 179 al. 1
+Art. 180 al. 2
+Art. 181 al. 1
+Art. 181 al. 1
+Art. 182 al. 1
+Art. 185
+Art. 186
+Art. 192 al. 3, c
+Art. 192 al. 3, d
+Annexe 1
+Annexe 2
+
+10.12.2014
+11.11.2015
+11.11.2015
+10.12.2014
+10.12.2014
+10.12.2014
+09.11.2016
+10.12.2014
+10.12.2014
+10.12.2014
+19.02.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+21.12.2005
+10.12.2014
+10.12.2014
+09.11.2016
+09.11.2016
+15.10.2008
+15.10.2008
+09.11.2016
+11.11.2015
+
+Entrée en vigueur
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.06.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2006
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2009
+01.01.2009
+01.01.2017
+01.01.2016
+
+Annexe 3
+Annexe 3
+
+27.10.2010
+10.12.2014
+
+01.01.2011
+01.01.2015
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+
 15-7
 15-98
 15-98
@@ -5147,60 +5435,6 @@ modifié
 06-15
 15-7
 15-7
-
-63
-
-621.1
-
-Elément
-
-Décision
-
-Art. 185
-Art. 186
-Art. 192 al. 3, c
-Art. 192 al. 3, d
-Annexe 1
-Annexe 2
-
-09.11.2016
-09.11.2016
-15.10.2008
-15.10.2008
-09.11.2016
-11.11.2015
-
-Entrée en vigueur
-01.01.2017
-01.01.2017
-01.01.2009
-01.01.2009
-01.01.2017
-01.01.2016
-
-Annexe 3
-Annexe 3
-
-27.10.2010
-10.12.2014
-
-01.01.2011
-01.01.2015
-
-Modification
-
-Référence ROB
-
-abrogé
-abrogé
-modifié
-modifié
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-
 16-076
 16-076
 08-114
