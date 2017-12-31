@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 412.10
 
 (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 2002 (Stand am 1. Januar 2017)
+vom 13. Dezember 2002 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
@@ -364,7 +364,7 @@ c.
 in überbetrieblichen Kursen und vergleichbaren dritten Lernorten für Ergänzungen der beruflichen Praxis und der schulischen Bildung.
 
 SR 415.0
-Fassung gemäss Art. 34 Ziff. 3 des Sportförderungsgesetzes vom 17. Juni 2012, in Kraft
+Fassung gemäss Art. 34 Ziff. 3 des Sportförderungsgesetzes vom 17. Juni 2011, in Kraft
 seit 1. Okt. 2012 (AS 2012 3953; BBl 2009 8189).
 
 5
@@ -897,7 +897,6 @@ Fachausweis und Diplom; Registereintrag
 1 Wer die eidgenössische Berufsprüfung bestanden hat, erhält einen Fachausweis.
 
 Wer die eidgenössische höhere Fachprüfung bestanden hat, erhält ein Diplom.
-2 Der Fachausweis und das Diplom werden vom SBFI ausgestellt.
 
 12
 
@@ -910,6 +909,7 @@ BBl 2009 4561).
 
 Berufsbildung
 
+2 Der Fachausweis und das Diplom werden vom SBFI ausgestellt.
 3 Das SBFI führt ein öffentliches Register mit den Namen der Inhaberinnen und
 
 Inhaber der Fachausweise und der Diplome.
@@ -962,9 +962,7 @@ Förderung der Berufspädagogik; Eidgenössisches Hochschulinstitut
 für Berufsbildung (Institut)13
 
 1 Der Bund fördert die Berufspädagogik.
-2 Er führt zu diesem Zweck ein Institut auf Hochschulstufe, das folgende Aufgaben
 
-hat:
 13
 
 14
@@ -976,6 +974,9 @@ Berufsbildungsgesetz
 
 412.10
 
+2 Er führt zu diesem Zweck ein Institut auf Hochschulstufe, das folgende Aufgaben
+
+hat:
 a.
 
 Bildung und Weiterbildung von Berufsbildungsverantwortlichen, insbesondere von Lehrkräften, soweit nicht die Kantone zuständig sind;
@@ -1114,8 +1115,10 @@ c.
 412.10
 
 Dritte für die Durchführung von eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen sowie für Bildungsgänge höherer
-Fachschulen (Art. 56).
+Fachschulen (Art. 56);
 
+d.17 Personen, die Kurse absolviert haben (Absolventinnen und Absolventen),
+die auf eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen vorbereiten (Art. 56a).
 Art. 53
 
 Pauschalbeiträge an die Kantone
@@ -1125,8 +1128,11 @@ Pauschalbeiträge an die Kantone
 der Anzahl Personen bemessen, die sich in der beruflichen Grundbildung befinden.
 Sie tragen zudem dem Umfang und der Art der Grundbildung sowie dem Angebot
 an höherer Berufsbildung angemessen Rechnung. Der Bundesrat kann weitere
-Kriterien berücksichtigen.17
+Kriterien berücksichtigen.18
 2 Die Pauschalbeiträge werden für folgende Aufgaben geleistet:
+
+17
+18
 
 a.
 
@@ -1152,24 +1158,23 @@ b.
 die Durchführung von Prüfungen und anderen Qualifikationsverfahren
 (Art. 40 Abs. 1) unter Vorbehalt von Artikel 52 Absatz 3 Buchstabe c.
 
-Art. 54
-
-Beiträge für Projekte zur Entwicklung der Berufsbildung
-und zur Qualitätsentwicklung
-
-Die Beiträge für Projekte zur Entwicklung der Berufsbildung nach Artikel 4 Absatz 1 und die Beiträge für Projekte zur Qualitätsentwicklung nach Artikel 8 Absatz 2 sind befristet.
-
-17
-
+Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
 Fassung gemäss Ziff. II 4 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 17
 
 412.10
-Art. 55
+Art. 54
 
 Berufsbildung
+
+Beiträge für Projekte zur Entwicklung der Berufsbildung
+und zur Qualitätsentwicklung
+
+Die Beiträge für Projekte zur Entwicklung der Berufsbildung nach Artikel 4 Absatz 1 und die Beiträge für Projekte zur Qualitätsentwicklung nach Artikel 8 Absatz 2 sind befristet.
+Art. 55
 
 Beiträge für besondere Leistungen im öffentlichen Interesse
 
@@ -1236,6 +1241,89 @@ Fachprüfungen; Bildungsgänge höherer Fachschulen
 
 Der Bund kann die Durchführung von eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen sowie Bildungsgänge höherer Fachschulen,
 die von Organisationen der Arbeitswelt angeboten werden, mit Beiträgen unterstützen.
+
+18
+
+Berufsbildungsgesetz
+
+Art. 56a19
+
+412.10
+
+Beiträge an Absolventinnen und Absolventen
+von vorbereitenden Kursen
+
+1 Der Bund kann an Absolventinnen und Absolventen von Kursen, die auf eidgenös-
+
+sische Berufsprüfungen oder eidgenössische höhere Fachprüfungen (Art. 28) vorbereiten, Beiträge leisten.
+2 Die Beiträge decken höchstens 50 Prozent der anrechenbaren Kursgebühren.
+3 Der Bundesrat legt die Voraussetzungen für die Beitragsberechtigung, den Bei-
+
+tragssatz sowie die anrechenbaren Kursgebühren fest.
+4 Der Bund kann auf Antrag hin Teilnehmenden von Kursen, die auf eidgenössische
+
+Berufsprüfungen oder eidgenössische höhere Fachprüfungen vorbereiten, Teilbeiträge gewähren. Der Bundesrat regelt die Einzelheiten.
+Art. 56b20
+
+Informationssystem
+
+1 Das
+
+SBFI führt ein Informationssystem, um die Zahlung von Beiträgen nach
+Artikel 56a zu kontrollieren und diesbezügliche Statistiken zu erstellen und auszuwerten.
+
+2 Es bearbeitet im Informationssystem folgende Daten:
+
+a.
+
+Angaben zur Identifikation von Empfängerinnen und Empfängern der Beiträge nach Artikel 56a Absätze 1 und 4;
+
+b.
+
+Angaben zur Identifikation von Absolventinnen und Absolventen von eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen
+nach Artikel 28;
+
+c.
+
+die Versichertennummer nach Artikel 50c des Bundesgesetzes vom
+20. Dezember 194621 über die Alters- und Hinterlassenenversicherung von
+den Personen nach den Buchstaben a und b;
+
+d.
+
+Angaben über den empfangenen Beitrag nach Artikel 56a Absätze 1 und 4;
+
+e.
+
+Angaben über die absolvierten vorbereitenden Kurse;
+
+f.
+
+Angaben über die absolvierten eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen.
+
+3 Der Bundesrat erlässt Bestimmungen zu Organisation und Betrieb des Informa-
+
+tionssystems und zu Sicherheit, Dauer der Aufbewahrung und Löschung der Daten.
+4 Er kann Dritte mit der Führung des Informationssystems und der Bearbeitung der
+
+Daten beauftragen.
+
+19
+20
+21
+
+Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
+SR 831.10
+
+19
+
+412.10
+
+Berufsbildung
+
 Art. 57
 
 Bedingungen und Auflagen
@@ -1243,9 +1331,6 @@ Bedingungen und Auflagen
 1 Beiträge nach den Artikeln 53–56 werden nur gewährt, wenn das zu subventionie-
 
 rende Vorhaben:
-
-18
-
 a.
 
 bedarfsgerecht ist;
@@ -1258,10 +1343,6 @@ c.
 
 ausreichende Massnahmen zur Qualitätsentwicklung einschliesst.
 
-Berufsbildungsgesetz
-
-412.10
-
 2 Der Bundesrat kann weitere Bedingungen und Auflagen vorsehen. Er regelt die
 
 Bemessung der Beiträge.
@@ -1271,7 +1352,7 @@ Kürzung und Verweigerung von Beiträgen
 
 Der Bund kürzt bewilligte Beiträge oder verweigert neue Beiträge, wenn die Beitragsempfänger ihre Aufgaben und Pflichten nach diesem Gesetz in erheblicher
 Weise vernachlässigen oder verletzen.
-Art. 59
+Art. 5922
 
 Finanzierung und Bundesanteil
 
@@ -1281,19 +1362,36 @@ Bundesversammlung bewilligt jeweils mit einfachem Bundesbeschluss für
 eine mehrjährige Beitragsperiode:
 a.
 
-den Zahlungsrahmen für die Pauschalbeiträge an die Kantone nach Artikel 53;
+den Zahlungsrahmen für:
+1. die Pauschalbeiträge an die Kantone nach Artikel 53,
+2. die Beiträge nach Artikel 56 an die Durchführung eidgenössischer Berufsprüfungen und eidgenössischer höherer Fachprüfungen sowie an
+Bildungsgänge höherer Fachschulen,
+3. die Beiträge nach Artikel 56a an Absolventinnen und Absolventen von
+vorbereitenden Kursen;
 
 b.
 
-den Verpflichtungskredit für die Beiträge an Projekte nach Artikel 54, an
-besondere Leistungen im öffentlichen Interesse nach Artikel 55, an die
-Durchführung eidgenössischer Berufsprüfungen und eidgenössischer höherer Fachprüfungen sowie an Bildungsgänge höherer Fachschulen nach Artikel 56.
+den Verpflichtungskredit für:
+1. die Beiträge nach Artikel 54 an Projekte zur Entwicklung der Berufsbildung und zur Qualitätsentwicklung,
+2. die Beiträge nach Artikel 55 an besondere Leistungen im öffentlichen
+Interesse.
 
 2 Als Richtgrösse für die Kostenbeteiligung des Bundes gilt ein Viertel der Aufwen-
 
-dungen der öffentlichen Hand für die Berufsbildung nach diesem Gesetz. Davon
-entrichtet der Bund 10 Prozent als Beitrag an Projekte und Leistungen nach den
-Artikeln 54 und 55.
+dungen der öffentlichen Hand für die Berufsbildung nach diesem Gesetz. Von seiner
+Kostenbeteiligung entrichtet der Bund höchstens 10 Prozent als Beitrag nach den
+Artikeln 54 und 55 an Projekte und Leistungen.
+
+22
+
+20
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
+
+Berufsbildungsgesetz
+
+412.10
 
 2. Abschnitt: Berufsbildungsfonds
 Art. 60
@@ -1303,24 +1401,10 @@ Bildung und Weiterbildung sowie Prüfungen zuständig sind, eigene Berufsbildung
 2 Die Organisationen umschreiben den Förderungszweck ihres Berufsbildungsfonds.
 
 Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen
-Bildung unterstützen.18
+Bildung unterstützen.23
 3 Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbil-
 
-dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195619 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
-
-18
-19
-
-Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die
-Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-SR 221.215.311
-
-19
-
-412.10
-
-Berufsbildung
-
+dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195624 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
 4 Voraussetzung für die Verbindlicherklärung ist, dass:
 
 a.
@@ -1353,6 +1437,19 @@ Bildungs- oder Weiterbildungsleistungen erbringen, dürfen nicht zu weiteren Zah
 
 Details über Rechnungslegung und Revision werden in der Verordnung geregelt.
 
+23
+24
+
+Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die
+Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+SR 221.215.311
+
+21
+
+412.10
+
+Berufsbildung
+
 9. Kapitel: Rechtsmittel, Strafbestimmungen, Vollzug
 1. Abschnitt: Rechtsmittel
 Art. 61
@@ -1362,25 +1459,11 @@ a.
 
 eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
 
-b.20 das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
-c. und d.21 …
+b.25 das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
+c. und d.26 …
 2 Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über
 
 die Bundesverwaltungsrechtspflege.
-
-20
-21
-
-20
-
-Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-Berufsbildungsgesetz
-
-412.10
 
 2. Abschnitt: Strafbestimmungen
 Art. 62
@@ -1416,10 +1499,26 @@ b.
 
 einen Titel verwendet, der den Eindruck erweckt, er oder sie habe die entsprechende Prüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen.
 
-2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198622 gegen den
+2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198627 gegen den
 unlauteren Wettbewerb bleiben vorbehalten.
 
+25
+26
+27
+
+22
+
+Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 241
+
+Berufsbildungsgesetz
+
 Art. 64
+
+412.10
 
 Strafverfolgung
 
@@ -1449,16 +1548,7 @@ Bildungsverordnungen.
 
 4 Der Bund hat die Oberaufsicht über den Vollzug dieses Gesetzes durch die Kantone.
 
-22
-
-SR 241
-
-21
-
-412.10
 Art. 66
-
-Berufsbildung
 
 Kantone
 
@@ -1467,7 +1557,7 @@ Art. 67
 
 Übertragung von Aufgaben an Dritte
 
-Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.23
+Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.28
 Art. 68
 
 Anerkennung ausländischer Diplome und Ausweise; internationale
@@ -1488,7 +1578,18 @@ Eidgenössische Berufsbildungskommission
 
 Organisationen der Arbeitswelt sowie der Wissenschaft zusammen. Die Kantone
 haben für drei Mitglieder das Vorschlagsrecht.
-3 Sie wird von der Staatssekretärin oder dem Staatssekretär des SBFI24 geleitet.
+28
+
+Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
+(AS 2005 4635; BBl 2004 145).
+
+23
+
+412.10
+
+Berufsbildung
+
+3 Sie wird von der Staatssekretärin oder dem Staatssekretär des SBFI geleitet.
 4 Das SBFI führt das Sekretariat.
 
 Art. 70
@@ -1515,25 +1616,11 @@ Artikel 48 Absatz 2 Buchstabe b.
 2 Sie kann von sich Anträge stellen und gibt zu den zu beurteilenden Projekten
 
 zuhanden der Subventionsbehörde Empfehlungen ab.
-23
-24
-
-22
-
-Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635; BBl 2004 145).
-Ausdruck gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-
-Berufsbildungsgesetz
-
 Art. 71
-
-412.10
 
 Eidgenössische Berufsmaturitätskommission
 
-Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.25 Die
+Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.29 Die
 Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in
 Fragen der Anerkennung von Qualifikationsverfahren.
 
@@ -1558,22 +1645,31 @@ innert vier Jahren statt.
 4 Die Kostenbeteiligung des Bundes wird innert vier Jahren stufenweise auf den in
 
 Artikel 59 Absatz 2 festgelegten Anteil erhöht.
+
+29
+
+24
+
+Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+Berufsbildungsgesetz
+
 Art. 74
+
+412.10
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200426
+Datum des Inkrafttretens: 1. Januar 200430
 
-25
-26
+30
 
-Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 BRB vom 19. Nov. 2003
 
-23
+25
 
 412.10
 
@@ -1587,22 +1683,22 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 19. April 197827 über die Berufsbildung;
+Bundesgesetz vom 19. April 197831 über die Berufsbildung;
 
 2.
 
-Bundesgesetz vom 19. Juni 199228 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
+Bundesgesetz vom 19. Juni 199232 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…29
+…33
 
-27
+31
 
-28
-29
+32
+33
 
-24
+26
 
 [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang
