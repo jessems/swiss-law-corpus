@@ -3,90 +3,109 @@ jurisdiction: "SH"
 number: "211.221"
 title: "Kantonale Adoptionsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72211/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.221/versions/1887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14289"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.221
 
-Kantonale Adoptionsverordnung 2)
-vom 10. Dezember 2002
+Kantonale Adoptionsverordnung \*
+
+Vom 10.12.2002 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 268 ff. ZGB und die Verordnung über die Adoption
-3) 2)
-vom 29. Juni 2011 ,
-verordnet:
-§ 1
 
-2)
+gestützt auf Art. 268 ff. ZGB und die Verordnung über die Adoption vom 29. Juni 2011[^1], \*
 
-Das Amt für Justiz und Gemeinden ist zuständig für die Erteilung Zuständigkeit 4)
-und den Widerruf der Bewilligung zur Aufnahme eines Kindes
-zwecks Adoption (Art. 316 Abs. 1bis ZGB) sowie für die Aussprechung der Adoption. Es ist zudem zentrale Behörde gemäss Art. 3
-des Bundesgesetzes zum Haager Adoptionsübereinkommen.
-§ 2
-Adoptionsgesuche sind dem Amt für Justiz und Gemeinden einzu- Adoptionsgesuche 4)
-reichen.
-2
-Dem Gesuch sind beizulegen
-a) die erforderlichen Zivilstandsdokumente,
-b) die Zustimmung der Eltern nach Art. 265a ZGB,
-c) bei Bevormundeten die Zustimmung der Kindesschutzbehör2)
-de.
-3 Das Amt für Justiz und Gemeinden kann weitere Unterlagen einverlangen.
-1
+beschliesst:
 
-§ 3
+###### Art. 1 \* Zuständigkeit
 
-2)
+<sup>1</sup> Das Amt für Justiz und Gemeinden ist zuständig für:
 
-Das Amt für Justiz und Gemeinden untersucht den Sachverhalt. Abklärungen 4)
-Es kann die Adoptierenden zu einem Gespräch einladen.
-2 Es holt bei der Kindes- und Erwachsenenschutzbehörde einen
-Bericht über das im Hinblick auf eine Adoption eingerichtete Pfle1
+- a) die Erteilung und den Widerruf der Bewilligung zur Aufnahme eines Kindes zwecks Adoption (Art. 316 Abs. 1<sup>bis</sup> ZGB)
+- b) die Aussprechung der Adoption
+- c) die unterstützende Beratung der leiblichen Eltern, deren direkten Nachkommen und des Kindes
 
-Amtsblatt 2002, S. 1937.
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Es ist zudem die zentrale Behörde gemäss Art. 3 des Bundesgesetzes zum Haager Adoptionsübereinkommen.
 
-1/2013
+###### Art. 2 Adoptionsgesuche \*
 
-1
+<sup>1</sup> Adoptionsgesuche sind dem Amt für Justiz und Gemeinden einzureichen.
 
-211.221
+<sup>2</sup> Dem Gesuch sind beizulegen: \*
 
-Kantonale Adoptionsverrodnung
+- a) die erforderlichen Zivilstandsdokumente
+- b) die Zustimmung der Eltern nach Art. 265a ZGB
+- c) die Zustimmung der Kindesschutzbehörde bei bevormundeten oder verbeiständeten Kindern
 
-geverhältnis ein. Die Berichterstattung erfolgt bei besonderen Vorkommnissen, mindestens jedoch einmal jährlich.
-3 Es unterstützt das Kind beratend, falls dieses Auskunft über die
-Personalien der Eltern wünscht.
-§ 4
-Mitteilungen 4)
+<sup>3</sup> Das Amt für Justiz und Gemeinden kann weitere Unterlagen einverlangen.
 
-Die Mitteilungen erfolgen gemäss den Vorschriften der eidgenössischen Zivilstandsverordnung.
-§ 5
+###### Art. 3 \* Abklärungen \*
 
-Schlussbestimmungen 4)
+<sup>1</sup> Das Amt für Justiz und Gemeinden untersucht den Sachverhalt. Es kann die Adoptierenden zu einem Gespräch einladen.
 
-Diese Verordnung tritt unter dem Vorbehalt der Genehmigung
-durch den Bundesrat am 1. Januar 2003 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die gleichnamige Verordnung vom 15. August 1989.
-1
+<sup>2</sup> Es holt bei der Kindes- und Erwachsenenschutzbehörde einen Bericht über das im Hinblick auf eine Adoption eingerichtete Pflegeverhältnis ein. Die Berichterstattung erfolgt bei besonderen Vorkommnissen, mindestens jedoch einmal jährlich.
 
-Fussnoten:
-1) Amtsblatt 2002, S. 1937.
-2) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1817). Die Berichte im Zusammenhang mit der Aufsicht über die Pflegeverhältnisse zum Zweck
-der Adoption werden in den Verfahren, welche am 1. Januar 2013
-hängig sind, vom Amt für Justiz und Gemeinden unter Beiziehung
-der bisherigen Vertrauensperson erstellt.
-3) AdoV; SR 211.221.36.
-4) Eingefügt durch RRB vom 4. Dezember 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1817).
+<sup>3</sup> … \*
 
-2
+###### Art. 4 Mitteilungen \*
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Mitteilungen erfolgen gemäss den Vorschriften der eidgenössischen Zivilstandsverordnung.
+
+###### Art. 5 Schlussbestimmungen \*
+
+<sup>1</sup> Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat am 1. Januar 2003 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>3</sup> Sie ersetzt die gleichnamige Verordnung vom 15. August 1989.
+
+###### Art. T1 \* Übergangsbestimmung zur Änderung vom 4. Dezember 2012
+
+<sup>1</sup> Die Berichte im Zusammenhang mit der Aufsicht über die Pflegeverhältnisse zum Zweck der Adoption werden in den Verfahren, welche am 1. Januar 2013 hängig sind, vom Amt für Justiz und Gemeinden unter Beiziehung der bisherigen Vertrauensperson erstellt.
+
+Abl. 2002, S. 1937
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.12.2002 | 01.01.2003 | Erlass | Erstfassung | Abl. 2002, S. 1937 |
+| 04.12.2012 | 01.01.2013 | Erlasstitel | geändert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Ingress | geändert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Art. 1 | totalrevidiert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Art. 2 | Titel geändert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Art. 3 | Titel geändert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Art. 3 | totalrevidiert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Art. 4 | Titel geändert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Art. 5 | Titel geändert | Abl. 2012, S. 1817 |
+| 04.12.2012 | 01.01.2013 | Art. T1 | eingefügt | Abl. 2012, S. 1817 |
+| 19.12.2017 | 01.01.2018 | Art. 1 | totalrevidiert | Abl. 2017, S. 2049 |
+| 19.12.2017 | 01.01.2018 | Art. 2 Abs. 2 | geändert | Abl. 2017, S. 2049 |
+| 19.12.2017 | 01.01.2018 | Art. 2 Abs. 2 | geändert | Abl. 2017, S. 2049 |
+| 19.12.2017 | 01.01.2018 | Art. 3 Abs. 3 | aufgehoben | Abl. 2017, S. 2049 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.12.2002 | 01.01.2003 | Erstfassung | Abl. 2002, S. 1937 |
+| Erlasstitel | 04.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1817 |
+| Ingress | 04.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1817 |
+| Art. 1 | 04.12.2012 | 01.01.2013 | totalrevidiert | Abl. 2012, S. 1817 |
+| Art. 1 | 19.12.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 2049 |
+| Art. 2 | 04.12.2012 | 01.01.2013 | Titel geändert | Abl. 2012, S. 1817 |
+| Art. 2 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2049 |
+| Art. 2 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2049 |
+| Art. 3 | 04.12.2012 | 01.01.2013 | Titel geändert | Abl. 2012, S. 1817 |
+| Art. 3 | 04.12.2012 | 01.01.2013 | totalrevidiert | Abl. 2012, S. 1817 |
+| Art. 3 Abs. 3 | 19.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 2049 |
+| Art. 4 | 04.12.2012 | 01.01.2013 | Titel geändert | Abl. 2012, S. 1817 |
+| Art. 5 | 04.12.2012 | 01.01.2013 | Titel geändert | Abl. 2012, S. 1817 |
+| Art. T1 | 04.12.2012 | 01.01.2013 | eingefügt | Abl. 2012, S. 1817 |
+
+[^1]: AdoV; SR 211.221.36.
+[^2]: Amtsblatt 2002, S. 1937.
