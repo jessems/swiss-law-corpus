@@ -4,23 +4,23 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal suo protocollo"
 lang: "it"
-version: "2017-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170627/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170627-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.652.1
 
 Convenzione
 sulla reciproca assistenza amministrativa in materia fiscale
 Conclusa il 25 gennaio 1988, emendata dal Protocollo del 27 maggio 2010
-Approvata dall’Assemblea federale il 18 dicembre 20152
+Approvata dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 26 settembre 2016
 Entrata in vigore per la Svizzera il 1° gennaio 2017
 
-(Stato 27 giugno 2017)
+(Stato 1° gennaio 2018)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e i Paesi membri dell’Organizzazione per
@@ -46,11 +46,9 @@ convinti pertanto che gli Stati dovrebbero prendere misure o fornire informazion
 tenendo conto della necessità di tutelare la confidenzialità delle informazioni nonché
 degli strumenti internazionali relativi alla tutela della sfera privata e ai flussi di dati
 di carattere personale;
+considerando che un nuovo quadro di cooperazione è stato attuato e che è auspicabile disporre di uno strumento multilaterale per permettere al più ampio numero di
 RU 2016 5071; FF 2015 4613
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta..
-2
 RU 2016 5059
 
 1
@@ -59,7 +57,6 @@ RU 2016 5059
 
 Assistenza amministrativa reciproca in materia fiscale
 
-considerando che un nuovo quadro di cooperazione è stato attuato e che è auspicabile disporre di uno strumento multilaterale per permettere al più ampio numero di
 Stati di beneficiare di questo nuovo quadro e di applicare i più elevati standard
 internazionali di cooperazione per quanto concerne la fiscalità;
 desiderosi di concludere una Convenzione sulla reciproca assistenza amministrativa
@@ -114,15 +111,14 @@ ii. contributi obbligatori della sicurezza sociale dovuti alle amministrazioni p
 iii. imposte di altre categorie, esclusi i dazi riscossi per conto di una Parte,
 ovvero:
 A. imposte sulle successioni o sulle donazioni,
+B. imposte sulla proprietà immobiliare,
 
 Reciproca assistenza amministrativa in materia fiscale. Conv.
 
 0.652.1
 
-B.
 C.
 
-imposte sulla proprietà immobiliare,
 imposte generali su beni e servizi, come le imposte sul valore
 aggiunto o le imposte sulle vendite,
 D. determinate imposte su beni e servizi come le accise,
@@ -175,17 +171,13 @@ e.
 
 il termine «cittadini», per ogni Parte, designa:
 i. le persone fisiche che hanno la cittadinanza di questa Parte, e
-
+ii. tutte le persone giuridiche, società di persone, associazioni e altri enti
+costituiti in conformità con la legislazione in vigore in questa Parte.
 3
 
 0.652.1
 
 Assistenza amministrativa reciproca in materia fiscale
-
-ii.
-
-tutte le persone giuridiche, società di persone, associazioni e altri enti
-costituiti in conformità con la legislazione in vigore in questa Parte.
 
 Per ogni Parte che ha formulato una dichiarazione a tal fine, termini ed espressioni
 utilizzate qui sopra sono intese ai sensi delle definizioni contenute nell’allegato C.
@@ -876,7 +868,7 @@ trasmetteranno una copia autenticata a ogni Parte della Convenzione, come emenda
 
 Reciproca assistenza amministrativa in materia fiscale. Conv.
 
-Campo d’applicazione il 27 giugno 20173
+Campo d’applicazione il 27 giugno 20172
 Stati partecipanti
 
 Ratifica
@@ -895,7 +887,7 @@ Brasile*
 Bulgaria*
 Camerun*
 Canada*
-Ceca, Repubblica *
+Ceca, Repubblica*
 Cile*
 Cina*
 Cipro* **
@@ -963,7 +955,7 @@ Israele*
 28 ottobre
 31 agosto
 
-3
+2
 
 Entrata in vigore
 
@@ -1070,7 +1062,7 @@ Entrata in vigore
 1° febbraio 2012
 1° dicembre 2016
 
-RU 2016 5071 e 2017 3729
+RU 2016 5071, 2017 3729, 2018 25
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1177,6 +1169,40 @@ San Marino*
 2013
 2013
 
+1° maggio
+2012
+1° agosto
+2015
+1° novembre 2014
+1° settembre 2017
+1° dicembre 2016
+1° giugno
+2014
+1° novembre 2014
+1° maggio
+2017
+1° settembre 2013
+1° aprile
+2017
+1° dicembre 2015
+1° settembre 2012
+1° marzo
+2012
+1° maggio
+2017
+1° ottobre
+2016
+1° settembre 2015
+1° ottobre
+2016
+1° giugno
+2011
+1° marzo
+2014
+1° settembre 2013
+1° settembre 2013
+1° settembre 2013
+
 29 maggio
 29 maggio
 14 dicembre
@@ -1225,45 +1251,7 @@ San Marino*
 2016
 2015
 
-18
-
-Entrata in vigore
-
-1° maggio
-2012
-1° agosto
-2015
-1° novembre 2014
-1° settembre 2017
-1° dicembre 2016
-1° giugno
-2014
-1° novembre 2014
-1° maggio
-2017
 1° settembre 2013
-1° aprile
-2017
-1° dicembre 2015
-1° settembre 2012
-1° marzo
-2012
-1° maggio
-2017
-1° ottobre
-2016
-1° settembre 2015
-1° ottobre
-2016
-1° giugno
-2011
-1° marzo
-2014
-1° settembre 2013
-1° settembre 2013
-1° settembre 2013
-2013
-1° settembre
 1° settembre 2013
 1° maggio
 2017
@@ -1301,6 +1289,10 @@ Entrata in vigore
 1° dicembre 2016
 1° dicembre 2015
 
+18
+
+Entrata in vigore
+
 0.652.1
 
 Reciproca assistenza amministrativa in materia fiscale. Conv.
@@ -1318,7 +1310,7 @@ Singapore*
 Slovacchia*
 Slovenia*
 Spagna*
-Stati Uniti d’America4
+Stati Uniti d’America3
 Sudafrica*
 Svezia*
 Svizzera*
@@ -1402,14 +1394,14 @@ Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le r
 dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
 Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-Riserve e dichiarazioni5
+Riserve e dichiarazioni4
 Svizzera
 Riserve concernenti gli articoli 2 paragrafo 1, 11–17 e 28 paragrafo 7
 della Convenzione:
 
-4
+3
 
-5
+4
 
 1.
 
@@ -1494,10 +1486,65 @@ Reciproca assistenza amministrativa in materia fiscale. Conv.
 
 L’autorità svizzera competente che va menzionata nell’allegato B della Convenzione è il «capo del Dipartimento federale delle finanze o il suo supplente» (richiamo della comunicazione della Svizzera del 22 gennaio 2016).
 
+Dichiarazione relativa alla data effettiva per lo scambio di informazioni previsto
+dall’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese
+1° dicembre 2017
+Considerato che la Svizzera intende avviare lo scambio automatico delle rendicontazioni Paese per Paese a partire dal 2018 e che, per poter scambiare automaticamente
+tali informazioni in virtù dell’articolo 6 della Convenzione sulla reciproca assistenza
+amministrativa in materia fiscale, conclusa a Strasburgo il 25 gennaio 1988 ed
+emendata dal Protocollo del 2010, concluso a Parigi il 27 maggio 2010 (di seguito
+«Convenzione emendata»), il 27 gennaio 20165 la Svizzera ha firmato l’Accordo
+multilaterale tra autorità competenti concernente lo scambio di rendicontazioni
+Paese per Paese (di seguito «Accordo»);
+considerato che l’obbligo legale della Svizzera conformemente all’Accordo è di
+trasmettere le rendicontazioni Paese per Paese riguardanti i periodi fiscali che iniziano il o dopo il 1° gennaio 2018 o, in assenza di periodo fiscale, concernenti l’assistenza amministrativa relativa agli obblighi fiscali sorti dal 2018 e che, per quanto
+attiene ai periodi fiscali 2016 e 2017 o agli obblighi fiscali sorti nel 2016 o 2017, la
+Svizzera trasmette unicamente le rendicontazioni Paese per Paese che le sono state
+fornite su base volontaria;
+considerato che, secondo l’articolo 28 paragrafo 6 della Convenzione emendata, le
+disposizioni della Convenzione si applicano all’assistenza amministrativa dai periodi
+fiscali che iniziano il o dopo il 1° gennaio dell’anno successivo all’entrata in vigore
+della Convenzione emendata in riferimento a una Parte o che, in assenza di periodo
+fiscale, le disposizioni si applicano all’assistenza amministrativa relativa agli obblighi fiscali sorti il 1° gennaio o dopo il 1° gennaio dell’anno successivo all’entrata in
+vigore della Convenzione emendata in riferimento a una Parte;
+considerato che, secondo l’articolo 28 paragrafo 6 della Convenzione emendata, due
+o più Parti possono convenire che la Convenzione emendata abbia effetto per quel
+che concerne l’assistenza amministrativa relativa ai periodi fiscali o agli obblighi
+fiscali anteriori;
+consapevoli del fatto che, in virtù della Convenzione emendata, una Giurisdizione
+può trasmettere unicamente informazioni relative ai periodi fiscali o agli obblighi
+fiscali della Giurisdizione che riceve le informazioni ai quali si applica la Convenzione emendata, e che, di conseguenza, le Giurisdizioni che trasmettono le informazioni per cui la Convenzione emendata è entrata in vigore di recente in un determinato anno possono unicamente fornire assistenza amministrativa alle Giurisdizioni
+5
+
+RS 0.654.1
+
 21
 
 0.652.1
 
-22
-
 Assistenza amministrativa reciproca in materia fiscale
+
+che ricevono le informazioni per i periodi fiscali che iniziano il 1° gennaio o dopo il
+1° gennaio o gli obblighi fiscali sorti il 1° gennaio o dopo il 1° gennaio dell’anno
+successivo;
+riconosciuto che una Parte già aderente alla Convenzione emendata può ricevere da
+una nuova Parte informazioni in virtù dell’articolo 6 della Convenzione emendata e
+dell’Accordo per quel che concerne i periodi fiscali o gli obblighi fiscali anteriori
+alla data prevista nella Convenzione emendata se le due Parti dichiarano di accettare
+l’applicabilità di un’altra data;
+riconosciuto inoltre che una nuova Parte della Convenzione emendata può trasmettere a una Parte già aderente informazioni in virtù dell’articolo 6 della Convenzione
+emendata e in virtù dell’Accordo per quel che concerne i periodi fiscali o gli obblighi fiscali anteriori alla data prevista nella Convenzione emendata se le due Parti
+dichiarano di accettare l’applicabilità di un’altra data;
+confermato che la facoltà di una Giurisdizione di trasmettere rendicontazioni Paese
+per Paese in virtù dell’articolo 6 della Convenzione emendata e in virtù
+dell’Accordo è disciplinata dalle disposizioni dell’Accordo, compresi i periodi di
+rendicontazione pertinenti che vi figurano della Giurisdizione che trasmette le
+informazioni, indipendentemente dai periodi fiscali o dagli obblighi fiscali della
+Giurisdizione che riceve le informazioni, ai quali le informazioni si riferiscono;
+la Svizzera dichiara che la Convenzione emendata è applicabile, conformemente alle
+disposizioni dell’Accordo, anche all’assistenza amministrativa in virtù dell’Accordo
+tra la Svizzera e le altre Parti aderenti alla Convenzione emendata che hanno fatto
+dichiarazioni analoghe, indipendentemente dai periodi fiscali o dagli obblighi fiscali
+della Giurisdizione che riceve le informazioni, ai quali le informazioni si riferiscono.
+
+22

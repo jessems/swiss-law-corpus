@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole"
 lang: "fr"
-version: "2017-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170627-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 26 septembre 2016
 Entrée en vigueur pour la Suisse le 1er janvier 2017
 
-(Etat le 27 juin 2017)
+(Etat le 1er janvier 2018)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -921,7 +921,7 @@ Chili*
 Chine*
 Chypre* **
 Colombie*
-Corée (Sud)*
+Corée (Sud) *
 Costa Rica*
 Croatie*
 Danemark*
@@ -1097,7 +1097,7 @@ Iles Cook*
 
 Entrée en vigueur
 
-RO 2016 5071, 2017 3729.
+RO 2016 5071, 2017 3729, 2018 25.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Seule la Convention concernant l’assistance administrative mutuelle en matière fiscale du
@@ -1466,8 +1466,9 @@ Entrée en vigueur
 
 * Réserves et déclarations
 ** Objections
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
-réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux,
+Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
+Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 
 Réserves et déclarations4
@@ -1553,3 +1554,71 @@ fortune mobilière et immobilière, fortune industrielle et commerciale, capital
 L’autorité suisse compétente à mentionner à l’annexe B de la Convention est
 «Le chef du Département fédéral des finances ou son représentant autorisé»
 (rappel de la communication suisse du 22 janvier 2016).
+
+Assistance administrative mutuelle en matière fiscale. Conv.
+
+0.652.1
+
+Déclaration
+relative à la date d’effet pour les échanges de renseignements prévus par
+l’Accord multilatéral entre autorités compétentes portant sur l’échange des
+déclarations pays par pays
+1er décembre 2017
+Considérant que la Suisse a l’intention de commencer à échanger automatiquement
+les déclarations pays par pays à partir de 2018 et que, pour être en mesure
+d’échanger automatiquement ces renseignements en vertu de l’art. 6 de la Convention concernant l’assistance administrative mutuelle en matière fiscale, faite à Strasbourg le 25 janvier 1988, telle qu’amendée par le Protocole de 2010, fait à Paris le
+27 mai 2010 (ci-après la Convention amendée), la Suisse a signé l’Accord multilatéral entre Autorités compétentes portant sur l’échange des déclarations pays par pays5
+(ci-après l’Accord) le 27 janvier 2016;
+considérant que l’obligation légale de la Suisse en vertu de l’Accord est de transmettre les déclarations pays par pays portant sur les périodes d’imposition qui débutent le 1er janvier 2018, ou après ou, en l’absence de période d’imposition, pour
+l’assistance administrative portant sur des obligations fiscales prenant naissance à
+partir de 2018, et qu’en ce qui concerne les périodes d’imposition 2016 et 2017 ou
+des obligations fiscales prenant naissance en 2016 ou 2017, la Suisse transmettra
+uniquement des déclarations pays par pays qui lui ont été fournies volontairement;
+considérant que, conformément à son art. 28(6), la Convention amendée s’applique à
+l’assistance administrative couvrant les périodes d’imposition qui débutent le
+1er janvier, ou après le 1er janvier de l’année qui suit celle durant laquelle la Convention amendée est entrée en vigueur à l’égard d’une Partie ou, en l’absence de période
+d’imposition, elle s’applique à l’assistance administrative portant sur des obligations
+fiscales prenant naissance le 1er janvier, ou après le 1er janvier de l’année qui suit
+celle durant laquelle la Convention amendée est entrée en vigueur à l’égard d’une
+Partie;
+considérant que l’art. 28(6) de la Convention amendée prévoit que deux Parties ou
+plus peuvent convenir que la Convention amendée prendra effet pour ce qui concerne l’assistance administrative portant sur des périodes d’imposition ou des obligations fiscales antérieures;
+conscient que, en vertu de la Convention amendée, des renseignements ne peuvent
+être transmis par une juridiction que pour les périodes d’imposition ou obligations
+fiscales de la juridiction destinataire pour lesquelles la Convention amendée est
+applicable et que, par conséquent, les juridictions émettrices pour lesquelles la
+Convention vient d’entrer en vigueur à une année donnée ne peuvent apporter une
+assistance administrative aux juridictions destinataires que pour les périodes fiscales
+ou les obligations fiscales prenant naissance le 1er janvier ou après le 1er janvier de
+l’année suivante;
+5
+
+RS 0.654.1
+
+21
+
+0.652.1
+
+Assistance administrative mutuelle en matière fiscale
+
+reconnaissant qu’une Partie existante à la Convention amendée pourrait recevoir
+d’une nouvelle Partie des renseignements en vertu de l’art. 6 de la Convention
+amendée et de l’Accord pour ce qui concerne des périodes d’imposition ou des
+obligations fiscales antérieures à la date prévue dans la Convention amendée si les
+deux Parties déclarent s’entendre sur l’application d’une autre date d’effet;
+reconnaissant en outre qu’une nouvelle Partie à la Convention amendée pourrait
+transmettre à une Partie existante des renseignements en vertu de l’art. 6 de la Convention amendée et de l’Accord pour ce qui concerne des périodes d’imposition ou
+des obligations fiscales antérieures à la date prévue dans la Convention amendée si
+les deux Parties déclarent s’entendre sur l’application d’une autre date d’effet;
+confirmant que la capacité d’une juridiction de transmettre les déclarations pays par
+pays en vertu de l’art. 6 de la Convention amendée et de l’Accord est régie par les
+dispositions de l’Accord, y compris les périodes de déclaration pertinentes de la
+juridiction émettrice qui y figurent, quelles que soient les périodes d’imposition ou
+les obligations fiscales de la juridiction destinataire auxquelles ces renseignements
+se rapportent;
+la Suisse déclare que la Convention amendée aura effet, conformément aux termes
+de l’Accord, pour l’assistance administrative en vertu de l’Accord entre la Suisse et
+les autres Parties à la Convention amendée qui ont fait des déclarations similaires,
+quelles que soient les périodes d’imposition ou les obligations fiscales de la juridiction destinataire auxquelles ces renseignements se rapportent.
+
+22

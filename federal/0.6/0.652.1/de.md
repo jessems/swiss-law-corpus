@@ -4,23 +4,23 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll"
 lang: "de"
-version: "2017-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170627/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170627-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.652.1
 
 Übereinkommen
 über die gegenseitige Amtshilfe in Steuersachen
 Abgeschlossen am 25. Januar 1988, geändert durch das Protokoll vom 27. Mai 2010
-Von der Bundesversammlung genehmigt am 18. Dezember 20152
+Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 26. September 2016
 Für die Schweiz in Kraft getreten am 1. Januar 2017
 
-(Stand am 27. Juni 2017)
+(Stand am 1. Januar 2018)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die Mitgliedstaaten der Organisation für
@@ -41,10 +41,10 @@ die Steuerpflichtigen bei der Wahrnehmung ihrer Rechte zu unterstützen;
 in der Erwägung, dass die Grundprinzipien, nach denen jede Person bei der Feststellung ihrer Rechte und Pflichten Anspruch auf ein ordnungsgemässes rechtliches
 Verfahren hat, in allen Staaten als für Steuersachen geltend anerkannt werden sollen
 und dass sich die Staaten bemühen sollen, die berechtigten Interessen der Steuerpflichtigen zu schützen und auch einen angemessenen Schutz gegen Ungleichbehandlung und Doppelbesteuerung zu gewähren;
-in der Überzeugung demzufolge, dass die Staaten Massnahmen ergreifen oder Informationen erteilen sollen, wobei der Notwendigkeit, die Vertraulichkeit der Informationen zu wahren, Rechnung zu tragen ist und die völkerrechtlichen ÜbereinkünfAS 2016 5071; BBl 2015 5585
+in der Überzeugung demzufolge, dass die Staaten Massnahmen ergreifen oder Informationen erteilen sollen, wobei der Notwendigkeit, die Vertraulichkeit der Informationen zu wahren, Rechnung zu tragen ist und die völkerrechtlichen Übereinkünfte zum Schutz der Privatsphäre und des Verkehrs personenbezogener Daten zu
+berücksichtigen sind;
+AS 2016 5071; BBl 2015 5585
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2016 5059
 
 1
@@ -53,8 +53,6 @@ AS 2016 5059
 
 Gegenseitige Amtshilfe in Steuersachen
 
-te zum Schutz der Privatsphäre und des Verkehrs personenbezogener Daten zu
-berücksichtigen sind;
 in der Erwägung, dass ein neues Umfeld für die Zusammenarbeit entstanden ist und
 dass es wünschenswert ist, eine mehrseitige Übereinkunft verfügbar zu machen, um
 einer möglichst grossen Anzahl von Staaten die Nutzung der Vorteile des neuen
@@ -108,14 +106,12 @@ b.
 2
 
 für die folgenden Steuern:
+i. Steuern, die für Rechnung der politischen Unterabteilungen oder lokalen Gebietskörperschaften einer Vertragspartei vom Einkommen, vom
 
 Gegenseitige Amtshilfe in Steuersachen. Übereink.
 
 0.652.1
 
-i.
-
-Steuern, die für Rechnung der politischen Unterabteilungen oder lokalen Gebietskörperschaften einer Vertragspartei vom Einkommen, vom
 Gewinn, von Gewinnen aus der Veräusserung von Vermögen oder vom
 Vermögen erhoben werden,
 ii. Pflichtbeiträge zur Sozialversicherung, die an den Staat oder an öffentlich-rechtliche Sozialversicherungseinrichtungen zu zahlen sind,
@@ -150,18 +146,16 @@ Begriffsbestimmungen
 
 1. Im Sinne dieses Übereinkommens, wenn der Zusammenhang nichts anderes
 erfordert:
-
-3
-
-0.652.1
-
-Gegenseitige Amtshilfe in Steuersachen
-
 a.
 
 bedeuten die Ausdrücke «ersuchender Staat» und «ersuchter Staat» eine
 Vertragspartei, die um Amtshilfe in Steuersachen ersucht, beziehungsweise
 eine Vertragspartei, die um solche Amtshilfe ersucht wird;
+3
+
+0.652.1
+
+Gegenseitige Amtshilfe in Steuersachen
 
 b.
 
@@ -204,16 +198,15 @@ Allgemeine Bestimmungen
 1. Die Vertragsparteien tauschen alle Informationen aus, insbesondere wie in diesem Abschnitt vorgesehen, die für die Anwendung beziehungsweise Durchsetzung
 ihres innerstaatlichen Rechts betreffend die unter dieses Übereinkommen fallenden
 Steuern voraussichtlich erheblich sind.
-
+2. Gestrichen
+3. Jede Vertragspartei kann durch eine an einen der Verwahrer gerichtete Erklärung
+anzeigen, dass ihre Behörden in Übereinstimmung mit ihren innerstaatlichen
 4
 
 Gegenseitige Amtshilfe in Steuersachen. Übereink.
 
 0.652.1
 
-2. Gestrichen
-3. Jede Vertragspartei kann durch eine an einen der Verwahrer gerichtete Erklärung
-anzeigen, dass ihre Behörden in Übereinstimmung mit ihren innerstaatlichen
 Rechtsvorschriften die betroffene ansässige Person oder den betroffenen Staatsangehörigen unterrichten können, bevor sie nach den Artikeln 5 und 7 Informationen
 über sie beziehungsweise ihn übermitteln.
 Art. 5
@@ -265,6 +258,7 @@ von der anderen Vertragspartei übermittelt worden sind, ein Sachverhalt ermitte
 2. Jede Vertragspartei trifft die Massnahmen und führt die Verfahren durch, die
 erforderlich sind, um sicherzustellen, dass die in Absatz 1 genannten Informationen
 für die Weiterleitung an eine andere Vertragspartei zur Verfügung gestellt werden.
+
 5
 
 0.652.1
@@ -882,7 +876,7 @@ Staaten beglaubigte Abschriften.
 
 Gegenseitige Amtshilfe in Steuersachen
 
-Geltungsbereich am 27. Juni 20173
+Geltungsbereich am 27. Juni 20172
 Vertragsstaaten
 
 Ratifikation
@@ -904,32 +898,6 @@ China*
 Cook-Inseln*
 Costa Rica*
 Deutschland*
-Dänemark*
-Färöer
-Grönland
-Estland*
-Finnland*
-Frankreich*
-Georgien*
-Ghana*
-Griechenland*
-Guatemala*
-Indien*
-Indonesien*
-Irland*
-Island*
-Israel*
-Italien*
-Japan*
-Kamerun*
-Kanada*
-Kasachstan*
-Kolumbien*
-Korea (Süd-)*
-Kroatien*
-Lettland*
-Libanon*
-Liechtenstein*
 
 8. August
 2013
@@ -959,6 +927,55 @@ Liechtenstein*
 2013
 28. August
 2015
+
+1. Dezember 2013
+1. Dezember 2016
+1. Januar
+2013
+1. September 2015
+1. Dezember 2012
+1. November 2016
+1. April
+2015
+1. September 2013
+1. Oktober
+2016
+1. Juli
+2016
+1. November 2016
+1. Februar
+2016
+1. September 2017
+1. August
+2013
+1. Dezember 2015
+
+Dänemark*
+Färöer
+Grönland
+Estland*
+Finnland*
+Frankreich*
+Georgien*
+Ghana*
+Griechenland*
+Guatemala*
+Indien*
+Indonesien*
+Irland*
+Island*
+Israel*
+Italien*
+Japan*
+Kamerun*
+Kanada*
+Kasachstan*
+Kolumbien*
+Korea (Süd-)*
+Kroatien*
+Lettland*
+Libanon*
+
 28. Januar
 2011
 28. Januar
@@ -1006,30 +1023,7 @@ Liechtenstein*
 2014
 12. Mai
 2017
-22. August
-2016
 
-1. Dezember 2013
-1. Dezember 2016
-1. Januar
-2013
-1. September 2015
-1. Dezember 2012
-1. November 2016
-1. April
-2015
-1. September 2013
-1. Oktober
-2016
-1. Juli
-2016
-1. November 2016
-1. Februar
-2016
-1. September 2017
-1. August
-2013
-1. Dezember 2015
 1. Juni
 2011
 1. Juni
@@ -1073,14 +1067,13 @@ Liechtenstein*
 2014
 1. November 2014
 1. September 2017
-1. Dezember 2016
 
-3
+2
 
 18
 
-AS 2016 5071 und 2017 3729. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2016 5071, 2017 3729 und 2018 25. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.652.1
 
@@ -1092,6 +1085,7 @@ Ratifikation
 
 Inkrafttreten
 
+Liechtenstein*
 Litauen*
 Luxemburg*
 Malaysia*
@@ -1137,8 +1131,9 @@ Südafrika*
 Tschechische Republik*
 Tunesien*
 Uganda*
-Ukraine*
 
+22. August
+2016
 4. Februar
 2014
 11. Juli
@@ -1164,6 +1159,7 @@ Ukraine*
 29. Mai
 2013
 
+1. Dezember 2016
 1. Juni
 2014
 1. November 2014
@@ -1238,8 +1234,6 @@ Ukraine*
 2013
 26. Mai
 2016
-22. Mai
-2013
 
 1. September 2013
 1. September 2013
@@ -1289,7 +1283,6 @@ Ukraine*
 1. Februar
 2014
 1. September 2016
-1. September 2013
 19
 
 0.652.1
@@ -1302,6 +1295,7 @@ Ratifikation
 
 Inkrafttreten
 
+Ukraine*
 Ungarn*
 Uruguay*
 Vereinigtes Königreich*
@@ -1315,9 +1309,9 @@ Jersey*
 Kaimaninseln*
 Montserrat*
 Turks- und Caicosinseln*
-Vereinigte Staaten4
-Zypern* **
 
+22. Mai
+2013
 7. November 2014
 31. August
 2016
@@ -1343,6 +1337,7 @@ Zypern* **
 2013
 1. Dezember 2013
 
+1. September 2013
 1. März
 2015
 1. Dezember 2016
@@ -1368,6 +1363,9 @@ Zypern* **
 2013
 1. Dezember 2013
 
+Vereinigte Staaten3
+Zypern* **
+
 19. Dezember 2014
 
 1. April
@@ -1382,12 +1380,12 @@ Texte können auf der Internetseite des Europarates: http://conventions.coe.int 
 oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
-Schweiz5
+Schweiz4
 Vorbehalte zu Art. 2 Abs. 1, 11–17 und 28 Abs. 7 des Übereinkommens:
 
-4
+3
 
-5
+4
 
 20
 
@@ -1401,12 +1399,7 @@ fallen.
 2.
 
 Gestützt auf Artikel 30 Absatz 1 Buchstabe b leistet die Schweiz keine
-Amtshilfe bei der Vollstreckung von Steuerforderungen gemäss den Artikeln 11 bis 16 hinsichtlich Steuern, die in Artikel 2 Absatz 1 des Übereinkommens aufgeführt sind.
-
-3.
-
-Gestützt auf Artikel 30 Absatz 1 Buchstabe c leistet die Schweiz keine
-Amtshilfe in Bezug auf Steuerforderungen, die im Zeitpunkt des Inkrafttretens des Übereinkommens für die Schweiz bestehen; bei der Rücknahme
+Amtshilfe bei der Vollstreckung von Steuerforderungen gemäss den Arti-
 
 Ratifiziert wurde nur das Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25.1.1988. Der französische und englische Text können auf der Internetseite
 des Europarates eingesehen werden:
@@ -1417,9 +1410,15 @@ Gegenseitige Amtshilfe in Steuersachen. Übereink.
 
 0.652.1
 
+keln 11 bis 16 hinsichtlich Steuern, die in Artikel 2 Absatz 1 des Übereinkommens aufgeführt sind.
+3.
+
+Gestützt auf Artikel 30 Absatz 1 Buchstabe c leistet die Schweiz keine
+Amtshilfe in Bezug auf Steuerforderungen, die im Zeitpunkt des Inkrafttretens des Übereinkommens für die Schweiz bestehen; bei der Rücknahme
 eines Vorbehalts gemäss den Ziffern 1 und 2 leistet die Schweiz keine
 Amtshilfe in Bezug auf Steuerforderungen, die im Zeitpunkt der Rücknahme
 des Vorbehalts hinsichtlich Steuern der betreffenden Kategorie bestehen.
+
 4.
 
 Gestützt auf Artikel 30 Absatz 1 Buchstabe d leistet die Schweiz keine
@@ -1456,20 +1455,88 @@ a. Artikel 2 Absatz 1 Buchstabe a Ziffer i:
 b. Artikel 2 Absatz 1 Buchstabe b Ziffer i:
 – von Kantonen und Gemeinden erhobene Steuern vom Einkommen
 (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinn und andere Einkünfte),
-– von Kantonen und Gemeinden erhobene Steuern vom Vermögen
-(Gesamtvermögen, bewegliches und unbewegliches Vermögen,
-Geschäftsvermögen, Kapital und Reserven und andere Vermögensteile).
 
-2.
-
-Als zuständige Schweizer Behörde ist in Anlage B des Übereinkommens der
-«Vorsteher des Eidgenössischen Finanzdepartements oder sein Stellvertre21
+21
 
 0.652.1
 
 Gegenseitige Amtshilfe in Steuersachen
 
-ter» aufzuführen (Wiederholung der Mitteilung der Schweiz vom 22. Januar
+–
+
+2.
+
+von Kantonen und Gemeinden erhobene Steuern vom Vermögen
+(Gesamtvermögen, bewegliches und unbewegliches Vermögen,
+Geschäftsvermögen, Kapital und Reserven und andere Vermögensteile).
+
+Als zuständige Schweizer Behörde ist in Anlage B des Übereinkommens der
+«Vorsteher des Eidgenössischen Finanzdepartements oder sein Stellvertreter» aufzuführen (Wiederholung der Mitteilung der Schweiz vom 22. Januar
 2016).
 
+Erklärung zum zeitlichen Geltungsbereich für den
+Informationsaustausch gemäss der multilateralen Vereinbarung der
+zuständigen Behörden über den Austausch länderbezogener Berichte
+1. Dezember 2017
+In der Erwägung, dass die Schweiz beabsichtigt, ab 2018 die ersten länderbezogenen
+Berichte automatisch auszutauschen, und um sicherzustellen, dass sie in der Lage
+sein wird, diese Informationen gestützt auf Artikel 6 des Übereinkommens über die
+gegenseitige Amtshilfe in Steuersachen, geschehen am 25. Januar 1988 in Strassburg, in der durch das Änderungsprotokoll von 2010, geschehen am 27. Mai 2010 in
+Paris, geänderten Fassung (im Folgenden: das geänderte Übereinkommen) automatisch auszutauschen, hat die Schweiz am 27. Januar 20165 die Multilaterale Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte (im
+Folgenden: die Vereinbarung) unterzeichnet;
+in der Erwägung, dass die Schweiz aufgrund der Vereinbarung rechtlich verpflichtet
+ist, die länderbezogenen Berichte für Besteuerungszeiträume, die am oder nach dem
+1. Januar 2018 beginnen auszutauschen, oder, wenn es keinen Besteuerungszeitraum
+gibt, für die Amtshilfe im Zusammenhang mit Steuerverbindlichkeiten, die ab 2018
+entstehen, und dass die Schweiz für die Besteuerungszeiträume 2016 und 2017
+sowie für die 2016 oder 2017 entstandenen Steuerverbindlichkeiten nur freiwillig
+eingereichte länderbezogene Berichte austauschen wird;
+in der Erwägung, dass das geänderte Übereinkommen gemäss dessen Artikel 28
+Absatz 6 für die Amtshilfe im Zusammenhang mit Besteuerungszeiträumen gilt, die
+am oder nach dem 1. Januar des Jahres beginnen, das auf das Jahr folgt, in dem das
+geänderte Übereinkommen für eine Vertragspartei in Kraft getreten ist, oder, wenn
+es keinen Besteuerungszeitraum gibt, für die Amtshilfe im Zusammenhang mit
+Steuerverbindlichkeiten, die am oder nach dem 1. Januar des Jahres entstehen, das
+auf das Jahr folgt, in dem das geänderte Übereinkommen für eine Vertragspartei in
+Kraft getreten ist;
+in der Erwägung, dass nach Artikel 28 Absatz 6 des geänderten Übereinkommens
+zwei oder mehr Vertragsparteien vereinbaren können, dass das geänderte Überein5
+
 22
+
+SR 0.654.1
+
+Gegenseitige Amtshilfe in Steuersachen. Übereink.
+
+0.652.1
+
+kommen für die Amtshilfe im Zusammenhang mit früheren Besteuerungszeiträumen
+oder Steuerverbindlichkeiten gilt;
+wissend, dass gemäss geändertem Übereinkommen Informationen nur für Besteuerungszeiträume oder Steuerverbindlichkeiten eines Empfängerstaates, auf den das
+geänderte Übereinkommen anwendbar ist, ausgetauscht werden dürfen, und demzufolge die Senderstaaten, für die das Übereinkommen in einem bestimmten Jahr in
+Kraft getreten ist, den Empfängerstaaten nur für die am oder nach dem 1. Januar des
+Folgejahres entstandenen Besteuerungszeiträume oder Steuerverbindlichkeiten
+Amtshilfe leisten dürfen;
+in Anerkennung dessen, dass eine bestehende Vertragspartei des geänderten Übereinkommens von einer neuen Vertragspartei gestützt auf Artikel 6 des geänderten
+Übereinkommens sowie gestützt auf die Vereinbarung Informationen über Besteuerungszeiträume oder Steuerverbindlichkeiten aus der Zeit vor dem im geänderten
+Übereinkommen vorgesehenen Datum erhalten kann, wenn die beiden Vertragsparteien sich auf einen anderen zeitlichen Geltungsbereich geeinigt haben;
+und in Anerkennung dessen, dass eine neue Vertragspartei des geänderten Übereinkommens einer bestehenden Vertragspartei gestützt auf Artikel 6 des geänderten
+Übereinkommens sowie gestützt auf die Vereinbarung Informationen über Besteuerungszeiträume oder Steuerverbindlichkeiten aus der Zeit vor dem im geänderten
+Übereinkommen vorgesehenen Datum senden kann, wenn die beiden Vertragsparteien sich auf einen anderen zeitlichen Geltungsbereich geeinigt haben;
+in Bestätigung der Tatsache, dass sich die Befugnis eines Staates, gestützt auf Artikel 6 des geänderten Übereinkommens sowie gestützt auf die Vereinbarung länderbezogene Berichte auszutauschen, nach den Bestimmungen der Vereinbarung,
+einschliesslich den darin genannten Meldezeiträumen des Senderstaates richtet,
+unabhängig von den Besteuerungszeiträumen oder den Steuerverbindlichkeiten des
+Empfängerstaates, auf die sich die Informationen beziehen;
+erklärt die Schweiz, dass in Übereinstimmung mit den Bestimmungen der Vereinbarung das geänderte Übereinkommen auch Anwendung findet auf die Amtshilfe
+gemäss der Vereinbarung zwischen der Schweiz und den anderen Vertragsparteien
+des geänderten Übereinkommens, die ähnliche Erklärungen abgegeben haben,
+unabhängig von den Besteuerungszeiträumen oder den Steuerverbindlichkeiten des
+Empfängerstaates, auf die sich die Informationen beziehen.
+
+23
+
+0.652.1
+
+24
+
+Gegenseitige Amtshilfe in Steuersachen
