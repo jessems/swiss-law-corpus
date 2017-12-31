@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/84176/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/84178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17040"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.11
 
 Personalverordnung
-vom 13. Dezember 2011 (Stand 1. Januar 2015)
+vom 13. Dezember 2011 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -1106,67 +1106,30 @@ Die Zuordnung der Funktionen zu den Lohnklassen richtet sich nach Anhang 1
 zu diesem Erlass.
 1
 
+Art. 70*
+
 18
 
+…
+
 143.11
-Art. 70
+Art. 71*
 
-Beförderung innerhalb einer Lohnklasse
-a) Grundsatz
+…
 
-Bei guten Leistungen wird der Lohn jährlich bis zur Erreichung des Höchstansatzes der Lohnklasse um eine Lohnspanne erhöht. Vorbehalten bleibt der Beschluss
-der Regierung über das allgemeine Aussetzen des Stufenanstiegs.
-1
+Art. 72*
 
-Sind die Leistungen besonders gut, können zusätzliche Lohnspannen gewährt
-werden.
-2
+…
 
-Die Mitarbeiterin oder der Mitarbeiter kann verlangen, dass die Verweigerung
-der Lohnerhöhung schriftlich begründet wird.
-3
+Art. 73*
 
-Art. 71
-
-b) Vorbehalt
-
-Die Regierung kann den Stufenanstieg innerhalb einer Lohnklasse ganz oder teilweise aussetzen, wenn die Finanzlage des Kantons oder die Wirtschaftslage es erfordern.
-1
-
-Der Stufenanstieg kann auf Beginn des Folgejahres ausgesetzt werden:
-a) bei Beförderung während des Jahres;
-b) bei Beginn des Arbeitsverhältnisses im letzten Quartal des Jahres.
-2
-
-Art. 72
-
-Beförderung in eine höhere Lohnklasse
-a) Lohnklassen 1 bis 31
-
-Bei guten oder besonders guten Leistungen kann die Beförderung in eine höhere
-Lohnklasse erfolgen.
-1
-
-2
-
-Es wird in der Regel eine Lohnspanne der neuen Lohnklasse gewährt.
-
-3
-
-Der neue Jahreslohn wird auf den Betrag der nächsten Lohnstufe aufgerundet.
-
-Art. 73
-
-b) Überklassen
-
-Bei guten oder besonders guten Leistungen kann die Beförderung schrittweise in
-die erste oder eine höhere Überklasse erfolgen.
-1
+…
 
 Art. 74
-1
 
 Zeitpunkt der Beförderung
+
+1
 
 Beförderungen erfolgen in der Regel auf Beginn eines Kalenderjahres.
 
@@ -1177,9 +1140,6 @@ Variabler Lohnbestandteil
 Der Jahreslohn wird herabgesetzt, wenn im Arbeitsvertrag ein variabler Lohnbestandteil vereinbart ist.
 1
 
-19
-
-143.11
 Bei einem variablen Lohnbestandteil ist eine Spannweite festzulegen, die einen
 Zuschlag und einen Abschlag zum Jahreslohn vorsieht.
 2
@@ -1219,6 +1179,9 @@ Ruhetagen
 Ferien und Kurzabsenzen sowie Feier- und Ruhetage werden pauschal nach Anhang 2 zu diesem Erlass abgegolten.
 1
 
+19
+
+143.11
 Kurzabsenzen sind:
 a) Urlaub nach Art. 66 dieses Erlasses;
 b) die ersten drei Tage der Absenz wegen Krankheit oder Unfalls.
@@ -1239,9 +1202,6 @@ Massgebend ist der Beschäftigungsgrad der letzten zwölf Arbeitsmonate vor der
 Geburt.
 2
 
-20
-
-143.11
 Art. 80
 1
 
@@ -1284,6 +1244,9 @@ Arbeitsmarkt die Gewinnung von Mitarbeiterinnen oder Mitarbeitern erschweren
 oder deren Erhaltung gefährden.
 1
 
+20
+
+143.11
 Art. 84
 1
 
@@ -1305,9 +1268,6 @@ Die Arbeitgeberin oder der Arbeitgeber bestimmt die Höhe der Marktzulage sowie 
 Sind die Voraussetzungen für eine Marktzulage an Mitarbeiterinnen oder Mitarbeiter einer Berufsgruppe erfüllt, beschliesst die Regierung über deren Ausrichtung und Höhe.
 2
 
-21
-
-143.11
 c) Inkonvenienzentschädigungen
 Art. 86
 
@@ -1340,6 +1300,13 @@ a)* Aufgebote an den Arbeitsplatz ausserhalb der Dienstzeit;
 b)* Pikettdienst zu Hause.
 2
 
+13
+
+sGS 451.11.
+
+21
+
+143.11
 Die Inkonvenienzentschädigungen nach Abs. 1 Bst. a und Abs. 2 Bst. a dieser Bestimmung werden in Form eines Pauschalbetrags nach Anhang 3 zu diesem Erlass
 ausgerichtet.*
 3
@@ -1363,13 +1330,6 @@ a) Arbeit ausserhalb der Dienstzeit;
 b) Pikettdienst.
 1
 
-13
-
-22
-
-sGS 451.11.
-
-143.11
 Oberärztinnen und Oberärzte beziehen Inkonvenienzentschädigungen für Pikettdienst.*
 2
 
@@ -1404,6 +1364,9 @@ Form
 Inkonvenienzentschädigungen werden unter Vorbehalt von besonderen Bestimmungen in Form einer Geldleistung je Stunde ausgerichtet.
 1
 
+22
+
+143.11
 Das Departement, die Staatskanzlei, das Gericht und das zuständige Organ der
 selbständigen öffentlich-rechtlichen Anstalt können im Einvernehmen mit dem
 Personalamt für einzelne Personalkategorien die Inkonvenienzentschädigungen
@@ -1419,9 +1382,6 @@ Der Ansatz der Inkonvenienzentschädigungen richtet sich unter Vorbehalt von
 besonderen Bestimmungen nach Anhang 3 zu diesem Erlass.
 1
 
-23
-
-143.11
 Art. 94
 
 Ausrichtung bei Abwesenheit
@@ -1457,6 +1417,15 @@ Lässt sich der Durchschnitt nicht ermitteln, wird auf Erfahrungswerte abgestell
 Die Auszahlung der Inkonvenienzentschädigung erfolgt wenigstens vierteljährlich.
 3
 
+14
+15
+
+In Vollzug ab 1. Januar 2013.
+In Vollzug ab 1. Januar 2013.
+
+23
+
+143.11
 d) Auszahlung
 Art. 96
 
@@ -1475,15 +1444,6 @@ d) der Stundenlohn aufgrund der im Vormonat geleisteten Arbeit.
 Für die monatliche Auszahlung wird eine Lohnabrechnung erstellt. Die Arbeitgeberin oder der Arbeitgeber bestimmt Form und Zeitpunkt der monatlichen Lohnabrechnung.*
 2
 
-14
-15
-
-24
-
-In Vollzug ab 1. Januar 2013.
-In Vollzug ab 1. Januar 2013.
-
-143.11
 Art. 97
 1
 
@@ -1521,6 +1481,13 @@ Der Anspruch auf Lohnfortzahlung besteht ab dem Beginn bis zum Ende des
 Arbeitsverhältnisses.
 1
 
+16
+
+24
+
+Vgl. insbesondere Art. 10 der Steuerverordnung, sGS 811.11.
+
+143.11
 Art. 100
 
 b) Probezeit
@@ -1540,13 +1507,6 @@ Der Anspruch auf Lohnfortzahlung infolge Krankheit oder Unfall wird während
 des Bezugs der Mutterschaftsentschädigung unterbrochen.
 1
 
-16
-
-Vgl. insbesondere Art. 10 der Steuerverordnung, sGS 811.11.
-
-25
-
-143.11
 Art. 102
 
 Lohnfortzahlung und Kündigungsschutz
@@ -1583,6 +1543,15 @@ Abs. 1 dieser Bestimmung ermittelten Dauer zu 24 Monaten ergibt. Die Fristen
 nach Art. 47 des Personalgesetzes 18 verlängern sich bei teilweiser Arbeitsunfähigkeit nicht.*
 2
 
+17
+18
+
+sGS 143.1.
+sGS 143.1.
+
+25
+
+143.11
 Die Arbeitgeberin oder der Arbeitgeber kann die Dauer der Lohnfortzahlung mit
 Zustimmung des Personalamtes in Härtefällen verlängern.
 3
@@ -1595,15 +1564,6 @@ Bei wiederholter Arbeitsunfähigkeit infolge Unfalls innert fünf Jahren wegen d
 die gesamte Dauer der Arbeitsunfähigkeit zwölf Monate betragen hat. Danach beträgt die Lohnfortzahlung während weiterer zwölf Monate 80 Prozent des Lohns.
 1
 
-17
-18
-
-26
-
-sGS 143.1.
-sGS 143.1.
-
-143.11
 Art. 106
 
 Anrechenbarer Lohn
@@ -1648,6 +1608,13 @@ Die Regierung legt die Beiträge nach dem Grundsatz einer ausgeglichenen
 Fondsrechnung fest.
 2
 
+19
+
+26
+
+Abs. 3 in Vollzug ab 1. Januar 2013.
+
+143.11
 Art. 110
 
 b) Fonds für Berufsunfälle
@@ -1660,13 +1627,6 @@ a) Prämien an die Berufsunfallversicherung;
 b) anteilmässige Kosten für die Fallbewirtschaftung.
 2
 
-19
-
-Abs. 3 in Vollzug ab 1. Januar 2013.
-
-27
-
-143.11
 Art. 111
 
 c) Fonds für Nichtberufsunfälle
@@ -1710,6 +1670,13 @@ Höhe
 Die Höhe der Treueprämie bemisst sich nach dem Lohn am Ende des Dienstjahres, bei dessen Erfüllung die Prämie ausgerichtet wird. Massgebend ist der durchschnittliche Beschäftigungsgrad der letzten fünf Dienstjahre.
 1
 
+20
+
+sGS 143.1.
+
+27
+
+143.11
 Der 13. Monatslohn sowie die Inkonvenienzentschädigung und die Sozialzulagen, die befristeten Funktionszulagen und die Marktzulagen werden nicht angerechnet.*
 a) 21
 b) …
@@ -1717,16 +1684,6 @@ c) …
 d) …
 2
 
-20
-21
-
-28
-
-sGS 143.1.
-Bei der Datenmigration im September 2013 wurden Abs. 2 und Abs. 3 irrtümlicherweise zusammengefasst. Der Fehler wurde im Zusammenhang mit dem Nachtrag (nGS2014-046)
-korrigiert. Aus technischen Gründen lässt sich die Aufzählung nicht mehr entfernen.
-
-143.11
 Die Treueprämie wird anteilmässig ausgerichtet, wenn die Mitarbeiterin oder der
 Mitarbeiter nach mehr als zehn Dienstjahren aus dem Arbeitsverhältnis mit dem
 Kanton ausscheidet wegen:
@@ -1768,23 +1725,33 @@ Höhe
 
 Die Höhe der Abgangsentschädigung richtet sich nach:
 a) den persönlichen Verhältnissen der Mitarbeiterin oder des Mitarbeiters;
-b) den Chancen der Mitarbeiterin oder des Mitarbeiters auf dem Arbeitsmarkt;
-c) der Dauer des Arbeitsverhältnisses;
-d) dem Kündigungsgrund;
-e) der Dauer einer Freistellung von der Arbeitsleistung;
-f) der Altersvorsorge der Mitarbeiterin oder des Mitarbeiters.
 1
+
+21
+22
+
+28
+
+Bei der Datenmigration im September 2013 wurden Abs. 2 und Abs. 3 irrtümlicherweise zusammengefasst. Der Fehler wurde im Zusammenhang mit dem Nachtrag (nGS2014-046)
+korrigiert. Aus technischen Gründen lässt sich die Aufzählung nicht mehr entfernen.
+sGS 143.1.
+
+143.11
+b)
+c)
+d)
+e)
+f)
+
+den Chancen der Mitarbeiterin oder des Mitarbeiters auf dem Arbeitsmarkt;
+der Dauer des Arbeitsverhältnisses;
+dem Kündigungsgrund;
+der Dauer einer Freistellung von der Arbeitsleistung;
+der Altersvorsorge der Mitarbeiterin oder des Mitarbeiters.
 
 Sie bemisst sich nach dem Jahreslohn einschliesslich 13. Monatslohn ohne Zulagen und variable Lohnbestandteile.
 2
 
-22
-
-sGS 143.1.
-
-29
-
-143.11
 5. Lohnnachgenuss
 Art. 118
 
@@ -1824,6 +1791,13 @@ b) Unterkunft;
 c) Dienstreisen.
 1
 
+23
+
+sGS 143.1.
+
+29
+
+143.11
 Art. 121
 
 Grundsatz
@@ -1836,13 +1810,6 @@ In begründeten Fällen können das Departement, die Staatskanzlei, das Gericht
 und das zuständige Organ der selbständigen öffentlich-rechtlichen Anstalt im Einvernehmen mit dem Personalamt pauschale Vergütungen festlegen.
 2
 
-23
-
-30
-
-sGS 143.1.
-
-143.11
 2. Verpflegung
 Art. 122
 
@@ -1887,6 +1854,14 @@ Vergütet werden die tatsächlichen Auslagen einschliesslich Morgenessen, nicht
 jedoch Privatauslagen.
 2
 
+24
+
+30
+
+In der gedruckten Fassung des Erlasses vom April 2012 (nGS 47–32) ist irrtümlicherweise
+ein Ansatz von Fr. 8.– aufgeführt.
+
+143.11
 4. Dienstreisen
 Art. 125
 
@@ -1902,14 +1877,6 @@ Die Arbeitgeberin oder der Arbeitgeber rechnet den Mitarbeiterinnen und Mitarbei
 Spesen an.
 2
 
-24
-
-In der gedruckten Fassung des Erlasses vom April 2012 (nGS 47–32) ist irrtümlicherweise
-ein Ansatz von Fr. 8.– aufgeführt.
-
-31
-
-143.11
 Art. 126
 
 Privatfahrzeuge
@@ -1944,6 +1911,13 @@ a) für Motorfahrräder: Rp. 20
 b) für Motorräder und Roller: Rp. 30
 1
 
+25
+
+Abs. 1 in Vollzug ab 1. Januar 2013.
+
+31
+
+143.11
 Art. 129
 
 Flugzeug
@@ -1962,13 +1936,6 @@ Weitere Auslagen
 Weitere mit Dienstreisen zusammenhängende Auslagen werden entschädigt, soweit sie durch Belege ausgewiesen sind.
 1
 
-25
-
-32
-
-Abs. 1 in Vollzug ab 1. Januar 2013.
-
-143.11
 5. Wegentschädigung
 Art. 131
 
@@ -2004,6 +1971,15 @@ besonderen gesetzlichen Bestimmungen bezeichneten Arbeitsverhältnissen zuständ
 a) in der Staatskanzlei von:
 1. Vizestaatssekretärin oder Vizestaatssekretär;
 2. Mitarbeiterin oder Mitarbeiter der Regierungspräsidentin oder des Regierungspräsidenten;
+1
+
+26
+
+32
+
+sGS 143.1.
+
+143.11
 3. Leiterin oder Leiter Recht und Legistik;
 4. Leiterin oder Leiter Kommunikation;
 5. Leiterin oder Leiter Koordinationsstelle für Aussenbeziehungen;
@@ -2015,15 +1991,6 @@ e) im Gesundheitsdepartement von:
 2. Kantonstierärztin oder Kantonstierarzt;
 3. Kantonschemikerin oder Kantonschemiker;
 4. Kantonsapothekerin oder Kantonsapotheker.
-1
-
-26
-
-sGS 143.1.
-
-33
-
-143.11
 Art. 133
 
 Übertragung von Aufgaben
@@ -2063,6 +2030,13 @@ handelt27 oder eine besondere Vertretung bezeichnet.
 
 Das Personalamt führt die Geschäfte der Sozialpartnerschaft.
 
+27
+
+Art. 69 Abs. 2 der Kantonsverfassung, sGS 111.1.
+
+33
+
+143.11
 b) Zusammenarbeit
 Art. 136
 
@@ -2079,15 +2053,6 @@ Departementes28 betreffen, soweit die Regierung keine andere Regelung trifft. Es
 kann das Personalamt beiziehen.
 2
 
-27
-28
-
-34
-
-Art. 69 Abs. 2 der Kantonsverfassung, sGS 111.1.
-Geschäftsreglement der Regierung und der Staatskanzlei, sGS 141.3.
-
-143.11
 Mitarbeiterinnen und Mitarbeitern wird die Teilnahme an Sitzungen der Personalverbändekonferenz und der Verhandlungsdelegation sowie, wenn die Regierung oder das Finanzdepartement einlädt, an weiteren Sitzungen im Rahmen der
 Sozialpartnerschaft als Arbeitszeit angerechnet.
 3
@@ -2124,6 +2089,17 @@ Infrastrukturbeitrag
 Die Personalverbändekonferenz erhält jährlich einen im Rahmen des Voranschlags des Kantons St.Gallen festgelegten Infrastrukturbeitrag.
 1
 
+28
+29
+30
+
+34
+
+Geschäftsreglement der Regierung und der Staatskanzlei, sGS 141.3.
+sGS 143.1.
+sGS 143.1.
+
+143.11
 3. Personalamt
 Art. 140
 
@@ -2138,15 +2114,6 @@ in Personalangelegenheiten.
 Es erfüllt die ihm durch Gesetz und Verordnung sowie von Regierung und Finanzdepartement zugewiesenen Aufgaben.
 2
 
-29
-30
-
-sGS 143.1.
-sGS 143.1.
-
-35
-
-143.11
 Art. 141
 
 Zusammenarbeit
@@ -2182,9 +2149,12 @@ Das Personalamt:
 a) unterstützt Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden in der Führungstätigkeit sowie der Personal- und Organisationsentwicklung;
 b) steuert die zentrale Fort- und Weiterbildung;
 c) stellt Konzepte, Instrumente und Angebote für die Personal- und Organisationsentwicklung bereit;
-d) koordiniert die verwaltungsinterne Berufsausbildung.
 1
 
+35
+
+143.11
+d) koordiniert die verwaltungsinterne Berufsausbildung.
 Art. 144
 
 c) Information
@@ -2193,9 +2163,6 @@ Das Personalamt informiert die Mitarbeiterinnen und Mitarbeiter der Departemente
 Personalangelegenheiten von allgemeiner Bedeutung.
 1
 
-36
-
-143.11
 Art. 145
 
 d) Vollzug des Personalrechts
@@ -2234,6 +2201,9 @@ deren Weiterentwicklung;
 g) führt das innerbetriebliche Case Management für Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden nach Art. 21 dieses Erlasses.
 1
 
+36
+
+143.11
 Art. 147
 
 Antragsrecht
@@ -2248,9 +2218,6 @@ Personaldienstleiterkonferenz
 Die von den Departementen und der Staatskanzlei sowie den Gerichten bezeichneten Leiterinnen und Leiter der für Personalangelegenheiten zuständigen Dienststellen bilden die Personaldienstleiterkonferenz.
 1
 
-37
-
-143.11
 Die Personaldienstleiterkonferenz behandelt unter Leitung und zuhanden des
 Personalamtes allgemeine Personalangelegenheiten.
 2
@@ -2291,6 +2258,15 @@ Abs. 1 dieser Bestimmung wird für Mitarbeiterinnen und Mitarbeiter von Staatska
 Im Übrigen werden die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196532 über den Ausstand sachgemäss angewendet.
 3
 
+31
+32
+
+sGS 941.13.
+sGS 951.1.
+
+37
+
+143.11
 2. Schlichtungsbegehren
 Art. 151
 
@@ -2305,15 +2281,6 @@ Das Schlichtungsbegehren wird der Schlichtungsstelle in Personalsachen schriftli
 
 Es bezeichnet die andere Partei und enthält Antrag sowie Begründung.
 
-31
-32
-
-38
-
-sGS 941.13.
-sGS 951.1.
-
-143.11
 Art. 152
 
 Behandlung
@@ -2368,6 +2335,9 @@ Die Aussagen der Parteien sind vertraulich.
 
 Sie werden im Verfahren der personalrechtlichen Klage nicht verwendet.
 
+38
+
+143.11
 Art. 156
 
 c) Empfehlung der Schlichtungsstelle in Personalsachen
@@ -2377,13 +2347,6 @@ Art. 79 des Personalgesetzes33 Streitgegenstand der personalrechtlichen Klage si
 eine Empfehlung zur gütlichen Verständigung abgeben.
 1
 
-33
-
-sGS 143.1.
-
-39
-
-143.11
 Das Schlichtungsverfahren ist gescheitert, wenn nicht beide Vertragsparteien der
 Empfehlung zustimmen.
 2
@@ -2430,16 +2393,18 @@ Bei Säumnis der anderen Partei stellt die Schlichtungsstelle in Personalsachen 
 Scheitern der Verständigungsverhandlung fest.
 2
 
+33
+34
+
+sGS 143.1.
+sGS 143.1.
+
+39
+
+143.11
 Bei Säumnis beider Vertragsparteien schreibt die Schlichtungsstelle in Personalsachen das Verfahren als gegenstandslos ab.
 3
 
-34
-
-40
-
-sGS 143.1.
-
-143.11
 Art. 160
 
 Ergänzendes Recht
@@ -2502,6 +2467,8 @@ mit Wirkung ab 1. Januar 2013 aufgehoben.
 40
 41
 
+40
+
 SR 272.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -2509,8 +2476,6 @@ SR 272.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 43–1 (sGS 143.2).
 nGS 43–3 (sGS 143.20).
-
-41
 
 143.11
 Art. 167
@@ -2563,17 +2528,45 @@ Unterschied zwischen dem tatsächlichen Jahreslohn und dem Jahreslohn zu 100
 Prozent.
 1
 
+Art. 174*
+
+b) Beförderungen im Jahr 2018
+
+Bei guten oder besonders guten Leistungen kann im Jahr 2018 die Beförderung in
+eine höhere Lohnstufe innerhalb der derselben Lohnklasse, in eine höhere Lohnklasse oder, sofern dies aufgrund der bisherigen Lohneinstufung geboten ist, in die
+erste oder eine höhere Überklasse erfolgen.
+1
+
 42
 43
 44
 45
 
-42
-
 nGS 32–52 (sGS 143.22).
 nGS 46–3 (sGS 143.6).
 sGS 143.20.
 nGS 2014-059.
+
+41
+
+143.11
+Art. 175*
+
+c) schriftliche Mitteilung bei bestehenden Arbeits- und Dienstverhältnissen
+
+Den Mitarbeiterinnen und Mitarbeitern werden vor dem 1. Januar 2019 die Zuordnung ihrer Stelle zur entsprechenden Referenzfunktion, das massgebende
+Lohnband sowie die Höhe des Lohns ab 1. Januar 2019 schriftlich mitgeteilt.
+1
+
+Bestehende Arbeitsverträge sowie Verfügungen, mit denen bestehende Dienstverhältnisse vor Vollzugsbeginn des Personalgesetzes 46 begründet wurden, bedürfen
+keiner Anpassung an Art. 3 Bst. e dieses Erlasses.
+2
+
+46
+
+42
+
+sGS 143.1.
 
 143.11
 
@@ -2596,6 +2589,10 @@ Art. 58, Abs. 1
 Art. 58, Abs. 2
 Art. 65, Abs. 1
 Art. 66, Abs. 1, e), 4.
+Art. 70
+Art. 71
+Art. 72
+Art. 73
 Art. 77, Abs. 1, c)
 Art. 77, Abs. 1, c), 1.
 Art. 77, Abs. 1, c), 2.
@@ -2613,14 +2610,13 @@ Art. 104, Abs. 2
 Art. 114, Abs. 2
 Art. 132, Abs. 1, b)
 Art. 171
-Anhang 3
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2633,6 +2629,10 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -2650,7 +2650,6 @@ geändert
 geändert
 aufgehoben
 eingefügt
-Inhalt geändert
 
 nGS-Fundstelle
 47–32
@@ -2670,6 +2669,10 @@ nGS-Fundstelle
 2014-059
 2014-059
 2014-059
+2017-055
+2017-055
+2017-055
+2017-055
 2014-046
 2014-046
 2014-046
@@ -2697,6 +2700,10 @@ Erlassdatum
 07.10.2014
 07.10.2014
 07.10.2014
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
 28.01.2014
 28.01.2014
 28.01.2014
@@ -2710,20 +2717,24 @@ Vollzugsbeginn
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2014
-01.01.2014
 01.01.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2742,10 +2753,8 @@ Vollzugsbeginn
 2014-059
 2014-059
 2014-059
-2014-059
 
 28.01.2014
-07.10.2014
 07.10.2014
 07.10.2014
 07.10.2014
@@ -2764,11 +2773,85 @@ Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
 
 43
 
 143.11
+Bestimmung
+Art. 174
+Art. 175
+Anhang 3
+
+Änderungstyp
+eingefügt
+eingefügt
+Inhalt geändert
+
+nGS-Fundstelle
+2017-055
+2017-055
+2014-059
+
+Erlassdatum
+04.07.2017
+04.07.2017
+07.10.2014
+
+Vollzugsbeginn
+01.01.2018
+01.01.2018
+01.01.2015
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+47–32
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 13.12.2011
@@ -2834,12 +2917,10 @@ Art. 89
 07.10.2014
 07.10.2014
 07.10.2014
-07.10.2014
 
 01.01.2014
+01.01.2015
 01.01.2014
-01.01.2015
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2882,83 +2963,79 @@ Art. 104, Abs. 2
 Art. 114, Abs. 2
 Art. 132, Abs. 1, b)
 Art. 171
-Anhang 3
 
 44
 
+2014-046
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+
+143.11
+Erlassdatum
+07.10.2014
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+
+Vollzugsbeginn
+01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Bestimmung
+Anhang 3
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+Art. 174
+Art. 175
+
 Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
 Inhalt geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 nGS-Fundstelle
-47–32
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
 2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
+2017-055
+2017-055
+2017-055
+2017-055
+2017-055
+2017-055
+
+45
 
 143.11
 Anhang 1: Lohnklassen (Art. 69)
