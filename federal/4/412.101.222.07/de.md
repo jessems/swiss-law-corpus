@@ -4,8 +4,8 @@ sr: "412.101.222.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/462"
 title: "Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Malerin/Maler mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/462/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2014-462-20150101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/462/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2014-462-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Malerin/Maler <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 22. Juli 2014 (Stand am 1. Januar 2015)
+vom 22. Juli 2014 (Stand am 1. Januar 2018)
 
 | 53002 | Malerin EFZ/Maler EFZ Peintre CFC Pittrice AFC/Pittore AFC |
 |---|---|
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI) <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) und auf Artikel 4 Absatz 4 der Verordnung 5 vom 28. September 2007[^3] <br>zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -77,23 +77,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup>
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-
-- a. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 2005[^4] versehen sind: R39, R40, R42, R43, R45, R46, R48, R60 und R61;
-- b. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- c. Arbeiten in gefährlichen Höhen.
-
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Bildungsplan in Leistungszielen zur Arbeitssicherheit und zum Gesundheitsschutz festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten <br>und Unterrichtssprache
 
@@ -118,7 +112,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -262,7 +256,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3. | Dekorieren und Gestalten | schriftlich | 10 % |
 | 4. | Fachgespräch (handlungskompetenzbereichs-übergreifend) | mündlich/60 Min. | 40 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -383,8 +377,8 @@ Trägerin für die überbetrieblichen Kurse sind:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 11. November 1981<sup>[^7]</sup> über die Ausbildung und die Lehrabschlussprüfung Maler;
-- b. der Lehrplan vom 11. November 1981<sup>[^8]</sup> für den beruflichen Unterricht Maler.
+- a. das Reglement vom 11. November 1981<sup>[^8]</sup> über die Ausbildung und die Lehrabschlussprüfung Maler;
+- b. der Lehrplan vom 11. November 1981<sup>[^9]</sup> für den beruflichen Unterricht Maler.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 26. Februar 1996 über die Einführungskurse für Malerlehrlinge wird widerrufen.
 
@@ -398,13 +392,14 @@ Es werden aufgehoben:
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2015 in Kraft.
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16 bis 22) treten am 1. Januar 2018 in Kraft.
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) treten am 1. Januar 2018 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 813.11
-[^5]: SR 412.101.241
+[^4]: Fassung gemäss Ziff. I 154 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 154 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: BBl 1981 III 1020
+[^7]: SR 412.101.241
 [^8]: BBl 1981 III 1020
+[^9]: BBl 1981 III 1020
