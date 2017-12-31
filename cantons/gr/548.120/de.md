@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/44300/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum Gesetz über die
 Familienzulagen (ABzKFZG)
-Vom 28. Oktober 2008 (Stand 1. Januar 2015)
+Vom 28. Oktober 2008 (Stand 1. Januar 2018)
 
 Von der Regierung erlassen am 28. Oktober 2008
 
@@ -118,10 +118,9 @@ mit Arbeitgebenden ohne Beitragspflicht sind in der Regel quartalsweise auszuzah
 Art. 9
 Von AHV-Ausgleichskassen geführte Familienausgleichskassen
 1
-Familienausgleichskassen nach Artikel 14 Litera c FamZG 1) können ihre Geschäftstätigkeit im Kanton Graubünden jeweils auf Jahresbeginn aufnehmen. Die Meldung
-gemäss Artikel 14 Absatz 4 des kantonalen Gesetzes über die Familienzulagen
-(KFZG)2) ist der kantonalen Kasse bis zum 30. September des vorangehenden Jahres
-einzureichen.
+Familienausgleichskassen nach Artikel 14 Litera c FamZG1) können ihre Geschäftstätigkeit im Kanton Graubünden jeweils auf Jahresbeginn aufnehmen. Die
+Meldung gemäss Artikel 14 Absatz 4 des kantonalen Gesetzes über die Familienzulagen (KFZG)2) ist der kantonalen Kasse bis zum 30. September des vorangehenden
+Jahres einzureichen.
 2
 Familienausgleichskassen nach Artikel 14 Litera c FamZG haben der Meldung beizulegen:
 a)
@@ -217,7 +216,7 @@ Verzugszinsen auf Beiträgen.
 2
 Die Bewertung der Aktiven und Passiven richtet sich nach den für die AHV-Ausgleichskassen geltenden Richtlinien.
 3
-Die Ausgleichsabgabe beträgt 0.02 Prozent der beitragspflichtigen Lohnsummen
+Die Ausgleichsabgabe beträgt 0.07 Prozent der beitragspflichtigen Lohnsummen
 respektive der gemäss Artikel 16 Absatz 4 FamZG plafonierten AHV-beitragspflichtigen Einkommen. *
 
 4. Rechtspflege
@@ -232,6 +231,16 @@ Aufhebung bisherigen Rechts
 1
 Die Ausführungsbestimmungen zum Gesetz über die Familienzulagen vom 1. Juni
 20042) werden aufgehoben.
+
+1)
+2)
+
+BR 548.100
+AGS 2004, KA 4281; AGS 2006, KA 4409 und AGS 2006 KA 4410
+
+5
+
+548.120
 Art. 18 *
 Interkantonale Vereinbarungen
 1
@@ -240,17 +249,13 @@ oder ausserkantonalen Familienausgleichskassen für die Unterstellung von Zweign
 Art. 19
 In-Kraft-Treten
 1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 3) dieser Ausführungsbestimmungen.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 1) dieser Ausführungsbestimmungen.
 
 1)
-2)
-3)
 
-BR 548.100
-AGS 2004, KA 4281; AGS 2006, KA 4409 und AGS 2006 KA 4410
+6
+
 Mit RB vom 28. Oktober 2008 auf den 1. Januar 2009 in Kraft gesetzt.
-
-5
 
 548.120
 
@@ -268,8 +273,7 @@ Beschluss
 18.12.2012
 22.04.2014
 22.04.2014
-
-6
+24.10.2017
 
 Inkrafttreten
 01.01.2009
@@ -284,6 +288,7 @@ Inkrafttreten
 01.01.2013
 01.01.2015
 01.01.2015
+01.01.2018
 
 Element
 Erlass
@@ -298,6 +303,7 @@ Art. 15 Abs. 3
 Art. 18
 Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 15 Abs. 3
 
 Änderung
 Erstfassung
@@ -312,9 +318,12 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
--
+2017-036
+
+7
 
 548.120
 
@@ -331,7 +340,10 @@ Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 14
 Art. 15 Abs. 3
+Art. 15 Abs. 3
 Art. 18
+
+8
 
 Beschluss
 28.10.2008
@@ -345,6 +357,7 @@ Beschluss
 22.04.2014
 18.12.2012
 18.12.2012
+24.10.2017
 18.12.2012
 
 Inkrafttreten
@@ -359,6 +372,7 @@ Inkrafttreten
 01.01.2015
 01.01.2013
 01.01.2013
+01.01.2018
 01.01.2013
 
 Änderung
@@ -373,9 +387,9 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
 totalrevidiert
 
 AGS Fundstelle
+2017-036
 -
-
-7
