@@ -3,23 +3,21 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/177804/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/190590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
 
 Contrat-type de travail avec salaires minimaux
-impératifs de l’économie domestique (3)
-(CTT‑EDom)
+impératifs de l’économie domestique(3)
+(CTT-EDom)
 
 J 1 50.03
 
 Tableau historique
-du 13 décembre 2011 (a)
-(Entrée en vigueur : 1 erjanvier 2012)
-
-Etat au 1 er janvier 2017
+du 13 décembre 2011(a)
+(Entrée en vigueur : 1erjanvier 2012)
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -40,7 +38,7 @@ aux malades dans la vie quotidienne.(3)
 a) aux travailleurs régis par le contrat-type de travail des travailleurs au pair;
 b) aux travailleurs régis par le contrat-type de travail des jeunes gens au pair mineurs;
 c) aux travailleurs régis par le contrat-type de travail de l’agriculture;
-d) aux travailleurs soumis à une convention collective de travail étendue au secteur d’activité; (2)
+d) aux travailleurs soumis à une convention collective de travail étendue; (4)
 e) aux personnes effectuant un apprentissage ménager officiellement reconnu;
 f) aux travailleurs de l’économie domestique assujettis au droit public de la Confédération ou des cantons ou au droit international public;
 g) aux travailleurs régis par l’ordonnance fédérale sur les conditions d’entrée, de séjour et de travail des domestiques privés des personnes bénéficiaires de privilèges,
@@ -49,9 +47,7 @@ h) au personnel soignant (infirmiers-ières, aides soignant(e)s); (1)
 i) aux personnes qui prennent en charge des enfants en dehors de la famille (mamans de jour, accueil à midi);
 j) aux jeunes gens en formation, exerçant une activité occasionnelle (par exemple baby-sitting) dans la limite de l’article 34d du règlement sur l'assurance-vieillesse et survivants,
 du 31 octobre 1947;(3)
-k) aux secrétaires personnels, assistants administratifs employés par des personnes physiques ou ménages privés; (3)
-l) aux travailleurs du secteur de l’économie domestique soumis à une convention collective de travail étendue (CCT), si elle s’avère plus favorable (par exemple, CCT du
-nettoyage ou de la location de services). (3)
+k) aux secrétaires personnels, assistants administratifs employés par des personnes physiques ou ménages privés. (3)
 Art. 2 Dérogations
 1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en italiques.
 2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
@@ -89,10 +85,10 @@ renoncé à toute prétention.
 Chapitre IV Obligations de l’employeur
 Art. 10 Salaires (art. 322, 322c et 360a CO)
 1 Les salaires minimaux sont les suivants :
-F/mois
+fr./mois
 a) Jardinier et jardinière qualifiés avec CFC ou porteurs d’un titre ou d’une expérience équivalents
 
-4 831 F
+4 889 fr.
 
 b) Employé qualifié avec CFC ou, dans les métiers ci‑après, porteur d’un titre ou d’une expérience de 5 ans équivalents :
 –
@@ -103,25 +99,26 @@ cuisiniers/cuisinières et chauffeurs
 
 maîtres d'hôtel et gouvernantes
 
-4 434 F
+4 509 fr.
 
 c) Employé qualifié avec AFP
 
-4 029 F
+4 095 fr.
 
 d) Employé qualifié porteur d’un autre titre
 
-4 029 F
+4 077 fr.
 
 e) Employé non qualifié avec au moins 4 ans d’expérience professionnelle utile au poste
 
-4 029 F
+4 077 fr.
 
 f) Employé non qualifié
 
-3 756 F(3)
+3 801 fr. (4)
 
-1bis Lorsque le travailleur accomplit des veilles de nuit, les salaires minimaux sont majorés d’une indemnité de 7,55 F par heure de veille, pour les heures entre 20 h 00 et 07 h 00. (3)
+1bis Lorsque le travailleur accomplit des veilles de nuit, les salaires minimaux sont majorés d’une indemnité de 7,55 francs par heure de veille, pour les heures entre 20 h 00 et
+07 h 00.(3)
 2 Le travailleur ne peut prétendre à sa collocation dans l’une des deux premières catégories (a et b) qu’à partir du jour où il a remis à l’employeur toutes les attestations nécessaires.
 3 Les montants ci-dessus comprennent le salaire en nature pour le logement et pour la nourriture. S’il est logé ou nourri par l’employeur, le travailleur reçoit en espèces la différence
 entre ces montants et la valeur du logement ou de la nourriture selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type.
@@ -131,12 +128,13 @@ entre ces montants et la valeur du logement ou de la nourriture selon les normes
 source) est remis chaque mois au travailleur.
 7 Les salaires minimaux prévus aux alinéas 1 et 1bis ont un caractère impératif au sens de l’article 360a CO pour une durée hebdomadaire de 45 heures. En cas de travail partiel, le
 salaire minimum est calculé prorata temporis.(3)
-8 Le caractère impératif des salaires minimaux est prorogé jusqu’au 31 décembre 2017. (3)
+8 Le caractère impératif des salaires minimaux est valable pour une durée de 3 ans, soit jusqu’au 31 décembre 2020. (4)
 Art. 10bis (3) Contrat de travail et registre des heures
 1 Il est recommandé d’établir le contrat de travail par écrit avant l’entrée en fonction.
 2 Le travailleur peut exiger la confirmation écrite du contrat de travail (art. 330b CO).
 3 L’employeur tient un registre des heures de travail et des jours de repos effectifs. Le travailleur peut s’informer en tout temps sur ses heures de travail, jours de repos, jours fériés et
 vacances qui lui restent à prendre.
+4 Si l'employeur faillit à son obligation de tenir un registre, l'enregistrement de la durée du travail faite par le collaborateur vaut moyen de preuve en cas de litige. (4)
 Art. 11 Logement
 1 Le travailleur logé par l’employeur a droit à une chambre particulière pouvant être fermée à clé, bien éclairée par la lumière naturelle (et par l’artificielle), bien chauffée et disposant
 des meubles nécessaires (lit, table, chaise, armoire à vêtements fermant à clé).
@@ -152,10 +150,10 @@ paritairement chaque mois, sauf accord écrit mettant la totalité des primes à
 2 En l’absence d’assurance, lorsque les rapports de travail ont duré plus de 3 mois ou ont été conclus pour plus de 3 mois, l’employeur verse au travailleur le salaire pour un temps
 limité s’il est empêché de travailler pour un motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
 a) 3 semaines au cours de la première année de service chez le même employeur;
-b) 1 mois, après 1 an de service chez le même employeur;
-c) 2 mois, après 2 ans de service chez le même employeur;
-d) 3 mois, après 5 ans de service chez le même employeur;
-e) 4 mois, après 10 ans de service chez le même employeur.
+b) 1 mois, dès 1 an de service chez le même employeur; (4)
+c) 2 mois, dès 2 ans de service chez le même employeur; (4)
+d) 3 mois, dès 5 ans de service chez le même employeur; (4)
+e) 4 mois, dès 10 ans de service chez le même employeur. (4)
 3 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas responsable du défaut d’assurance.
 Art. 14 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins 8 heures par semaine, contre les accidents non professionnels.
@@ -184,6 +182,7 @@ a) 1er Janvier;
 b) Vendredi-Saint;
 c) Lundi de Pâques;
 d) Ascension;
+
 e) Lundi de Pentecôte;
 f) 1er Août;
 g) Jeûne genevois (b);
@@ -192,7 +191,6 @@ i) 31 Décembre.
 3 Les jours fériés n’entraînent aucune réduction de salaire pour les travailleurs payés au mois. Le 1 er Août n’entraîne aucune réduction de salaire pour les travailleurs payés à l’heure.
 4 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en vigueur.
 5 Les travailleurs payés au mois et obligés par leur service à travailler les jours fériés bénéficient d’un jour de congé payé en compensation, dans les 4 semaines qui précèdent ou qui
-
 suivent le jour férié. Cette règle s’applique aux travailleurs payés à l’heure et qui travaillent le 1 er août.(3)
 Art. 20 Absences justifiées (art. 329 al. 3 CO)
 1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
@@ -244,30 +242,33 @@ Art. 27 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe(3)
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation
-L'ordonnance fédérale du 6 juin 2011 sur les domestiques privés peut être téléchargée à l'adresse Internet suivante : http://www.admin.ch/ch/f/rs/1/192.126.fr.pdf
-Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
-Au 1 er janvier 2016, les montants sont les suivants :
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante :
+http://www.ge.ch/legislation/rsg/f/rsg_j1_50p03.html
+L'ordonnance fédérale du 6 juin 2011 sur les domestiques privés peut être téléchargée à l'adresse Internet suivante :
+http://www.admin.ch/ch/f/rs/1/192.126.fr.pdf
+Les normes AVS sont tirées de l'article 11 RAVS ( http://www.admin.ch/ch/f/rs/831_101/a11.html)
+Au 1 erjanvier 2018, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
-3,50 F
+3,50 fr.
 
-– repas de midi 10,00 F
+– repas de midi
+
+10,00 fr.
+
 – repas du soir
 
-8,00 F
+8,00 fr.
 
 – logement
 
-11,50 F
+11,50 fr.
 
-Total journalier 33,00 F
+Total journalier 33,00 fr. (4)
 
-Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés,respectivement pour veilles de nuit, s’obtient en divisant le salaire mensuel minimum brut
-par les 195 heures travaillées par mois correspondant à un horaire hebdomadaire de 45 heures (ex. employé non qualifié : 3 756 F/mois : 195 heures = 19,25 F/heure).
-Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
-(suivre le lien « Contrats-types de travail »).
+Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, respectivement pour veilles de nuit, s’obtient en divisant le salaire mensuel minimum brut
+par les 195 heures travaillées par mois correspondant à un horaire hebdomadaire de 45 heures (ex. employé non qualifié : 3 801 francs/mois : 195 heures = 19,50 francs/heure).(4)
 
 RSG
 
@@ -295,6 +296,10 @@ CTT avec salaires minimaux impératifs de l’économie domestique
 01.01.2014
 01.01.2016
 
+19.01.2018
+
+01.01.2018
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 19/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -303,3 +308,6 @@ Modifications :
 2. n.t. : 1/4d, 10/1, annexe
 3. n. : 1/4k, 1/4l, 10/1bis, 10bis;
 n.t. : intitulé du CTT, 1/2, 1/4j, 10/1, 10/7, 10/8, 19/5, 22, 23/1, annexe
+4. n. : 10bis/4;
+n.t. : 1/4d, 10/1, 10/8, 13/2b, 13/2c, 13/2d, 13/2e, annexe (paragraphe 4), annexe (paragraphe 5);
+a. : 1/4l, annexe (paragraphe 6)
