@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordonnance du 29 octobre 2003 concernant le sport militaire"
 short: "OAHST"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20131001-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ concernant le sport militaire1
 
 512.38
 
-du 29 octobre 2003 (Etat le 1er octobre 2013)
+du 29 octobre 2003 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu l’art. 30, al. 1, de la loi fédérale du 17 juin 2011 sur l’encouragement du sport et
-de l’activité physique2,
-vu les art. 62, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée3,4
+vu les art. 16, al. 2, let. c, et 30, al. 1, de la loi du 17 juin 2011
+sur l’encouragement du sport2,
+vu les art. 41, al. 3, 51, al. 4, 62, al. 3, et 150, al. 1, de la loi du 3 février 1995
+sur l’armée3,4
 arrête:
 
 Chapitre 1
@@ -54,7 +55,6 @@ Groupement Défense.
 
 les performances des sportifs d’élite. L’Office fédéral du sport conseille et soutient
 le Groupement Défense dans le domaine sportif.7
-
 RO 2003 4019
 1
 Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
@@ -64,8 +64,8 @@ RS 415.0
 3
 RS 510.10
 4
-Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7493).
 5
 Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
 (RO 2013 2761).
@@ -80,7 +80,7 @@ Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 
 
 512.38
 
-Instruction
+Instruction militaire
 
 Chapitre 2
 Section 1
@@ -104,9 +104,11 @@ Art. 58
 
 Participation
 
-1 Peuvent participer aux concours: les militaires, les anciens militaires et les mem-
+1 Peuvent
 
-bres du Corps des gardes-frontière.
+participer aux concours: les militaires, les anciens militaires et les
+membres du Corps des gardes-frontière.
+
 2 Lors de la publication, des contingents peuvent être attribués à chaque groupe de
 
 participants.
@@ -120,7 +122,9 @@ Frais d’organisation
 Le décompte des frais d’organisation doit être établi dans le cadre des crédits budgétisés et accordés.
 
 Section 2
+
 Conseil International du Sport Militaire11
+
 Art. 7
 
 Activités du CISM
@@ -144,16 +148,16 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 (RO 2010 2667).
 Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
 (RO 2013 2761).
-Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 2667). Abrogé par le ch. I de
-l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 2667). Abrogé par le ch. I de l’O du
+21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
 Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
 (RO 2013 2761).
 Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
 (RO 2013 2761).
-
-Activité hors du service de la troupe
 
 512.38
+
+Sport militaire. O
 
 3 Le Groupement Défense désigne le chef de délégation et nomme les délégués suis-
 
@@ -230,7 +234,7 @@ Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 
 512.38
 Art. 12
 
-Instruction
+Instruction militaire
 
 Frais d’organisation
 
@@ -292,7 +296,9 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1
 (RO 2013 2761).
 Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
 
-Activité hors du service de la troupe
+512.38
+
+Sport militaire. O
 
 Section 5
 
@@ -301,8 +307,6 @@ Cours alpins facultatifs
 Art. 17
 
 Organisation
-
-512.38
 
 1 Le Centre de compétences du Service alpin de l’armée peut organiser des cours
 
@@ -365,7 +369,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1
 
 512.38
 
-Instruction
+Instruction militaire
 
 Section 7
 Personnel nécessaire à l’organisation des cours et des concours
@@ -432,11 +436,11 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
 (RO 2013 2761).
 
-Activité hors du service de la troupe
+512.38
+
+Sport militaire. O
 
 b.
-
-512.38
 
 les autres participants.
 
@@ -506,10 +510,12 @@ Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 
 
 512.38
 
-Instruction
+Instruction militaire
 
-2 Les soldats de sport et les soldats CISM peuvent chaque année:
+2 Les soldats de sport et les soldats CISM, ainsi que les militaires engagés comme
 
+entraîneurs, accompagnateurs ou fonctionnaires au profit de ceux-ci peuvent chaque
+année:29
 a.
 
 consacrer au plus 30 jours de service militaire soldés et imputés sur les services d’instruction obligatoires à la pratique du sport d’élite dans le cadre de
@@ -523,12 +529,12 @@ mais non imputés sur les services d’instruction obligatoires.
 3 Les al. 1 et 2 ne s’appliquent pas aux soldats de sport ni aux soldats CISM engagés
 
 comme militaires contractuels.
-4 Les militaires engagés comme entraîneurs, accompagnateurs ou fonctionnaires au
+4 Les militaires incorporés dans l’état-major du Centre de compétences du sport dans
 
-profit de soldats de sport ou de soldats CISM peuvent, après avoir accompli la durée
-totale des services d’instruction et au plus jusqu’à la fin de l’année au cours de
-laquelle ils atteignent l’âge de 65 ans, accomplir chaque année un maximum de
-100 jours de service militaire soldés.
+l’armée ou dans l’état-major spécialisé Sport peuvent être convoqués pour accomplir
+leurs cours de répétition à la journée.30
+5 Le service militaire est accompli sans arme.31
+
 Art. 27c
 
 Entraînement et concours
@@ -537,20 +543,80 @@ Dans le cadre des services militaires visés à l’art. 27b ou de l’engagemen
 de militaire contractuel, il est possible:
 a.
 
-pour les soldats de sport, d’effectuer des jours de préparation en vue de
-concours internationaux (par ex. Jeux olympiques, championnats du monde
-et d’Europe) et de participer à ces concours;
+pour les soldats de sport, d’effectuer des jours de préparation en vue de concours internationaux (par ex. Jeux olympiques, championnats du monde et
+d’Europe) et de participer à ces concours;
 
 b.
 
-pour les soldats CISM, d’effectuer des cours d’entraînement en vue de
-concours CISM et de participer à ces concours.
+pour les soldats CISM, d’effectuer des cours d’entraînement en vue de concours CISM et de participer à ces concours.
+
+Art. 27d32
+
+Attribution ou affectation
+
+1 Peut, à sa demande, être attribuée ou affectée à l’armée en qualité d’entraîneur,
+
+d’accompagnateur ou de fonctionnaire au profit de soldats de sport ou de soldats
+CISM, la personne qui:
+a.
+
+a suivi une formation prescrite par sa fédération sportive nationale;
+
+b.
+
+est reconnue par sa fédération sportive nationale et est supposée exercer
+cette fonction à long terme.
+
+2 Les personnes attribuées ou affectées conformément à l’al. 1:
+
+a.
+
+29
+30
+31
+32
+
+8
+
+accomplissent un service militaire sans arme;
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7493).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7493).
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7493).
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7493).
+
+512.38
+
+Sport militaire. O
+
+b.
+
+suivent une instruction de base militaire minimale;
+
+c.
+
+sont promues au grade de soldat à l’issue de cette instruction dans la mesure
+où elles ne revêtent pas déjà un grade militaire suisse;
+
+d.
+
+ne peuvent recevoir ni une proposition pour la prise d’un grade supérieur ni
+une promotion, mais peuvent au besoin être nommées officiers spécialistes;
+
+e.
+
+peuvent, au plus tard jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de 65 ans, accomplir chaque année un maximum de 100 jours de
+service militaire soldés.
 
 Chapitre 3
 
 Dispositions finales
 
-Art. 2829
+Art. 2833
 Art. 29
 
 Exécution
@@ -558,11 +624,6 @@ Exécution
 1 Le Groupement Défense est chargé de l’exécution de la présente ordonnance et
 
 d’émettre les prescriptions nécessaires. Il fixe notamment les détails concernant:
-
-29
-
-8
-
 a.
 
 l’activité des cours d’entraînement et des concours des cadres et des concurrents dans les diverses disciplines du CISM;
@@ -576,19 +637,11 @@ c.
 
 la participation à des concours d’armées étrangères, la sélection, la délégation et le décompte des coûts imputables;
 
-Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-
-Activité hors du service de la troupe
-
 d.
-
-512.38
 
 l’organisation et la participation à des concours militaires lors de fêtes cantonales de tir;
 
-e.30 …
+e.34 …
 2 Il désigne un service central responsable de:
 
 a.
@@ -599,17 +652,35 @@ b.
 
 faire respecter les prescriptions relatives à la solde et à l’imputation des
 cours et des concours hors du service de la troupe aux services d’instruction
-obligatoires.31
+obligatoires.35
 
 3 Il remet au chef de l’armée un rapport annuel sur les cours et les concours hors du
 
 service de la troupe, dans lequel il évalue les besoins de l’armée en la matière et le
-profit qu’elle en retire.32
+profit qu’elle en retire.36
+33
+34
+35
+36
+
+Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
+totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+
+9
+
+512.38
 Art. 30
+
+Instruction militaire
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe33 est
+L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe37 est
 abrogée.
 Art. 31
 
@@ -617,22 +688,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-30
-31
-32
-33
-
-Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 2761).
-[RO 1996 1026, 1999 1295]
-
-9
-
-512.38
+37
 
 10
 
-Instruction
+[RO 1996 1026, 1999 1295]
