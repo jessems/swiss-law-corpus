@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/177351/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/177352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -21,40 +21,36 @@ du 7 janvier 2009
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 82, 93 à 96 et 376 du code pénal suisse, du 21 décembre 1937;
-vu les articles 5, alinéa 2, lettres e et f, 5, alinéas 3 à 6, 6, alinéa 1, lettre c, 6, alinéa 2, 40 et 42 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale,
-du 27 août 2009;(2)
+vu l’article 237 du code de procédure pénale suisse, du 5 octobre 2007 (ci‑après : CPP); (8)
 vu le concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention
-pénale des adultes), du 10 avril 2006;
-vu les décisions de la Conférence romande des autorités cantonales compétente en matière pénitentiaire,
+pénale des adultes), du 10 avril 2006;(8)
+vu les règlements, les décisions et les recommandations de la Conférence latine des chefs des départements de justice et police; (8)
+vu les règlements, les décisions et les recommandations de la Conférence latine des autorités cantonales compétentes en matière d'exécution des peines et des mesures; (8)
+vu les articles 5, alinéa 2, lettres d, f, g et h, 5, 6, alinéa 1, lettre c, 40 et 42 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, (8)
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Rattachement et organisation
-1 Le service de probation et d'insertion (ci-après : service) dépend de l'office cantonal de la détention. (4)
-2 Le service est composé d'une direction, de travailleurs sociaux, de maîtres socioprofessionnels, de formateurs d'adultes et de personnel administratif en nombre suffisant.
-Art. 2 Missions
+Art. 1 (8) Rattachement et organisation
+Le rattachement et l’organisation du service de probation et d’insertion (ci‑après : service) sont réglés par le règlement sur l’exécution des peines et mesures, du 19 mars 2014.
+Art. 2 (8) Missions
 Missions découlant du code pénal
 
-1 Le service a pour mission de fournir :
-a) l’assistance de probation, au sens de l'article 93 du code pénal suisse;
-b) l'assistance sociale, au sens de l'article 96 du code pénal suisse, pendant la procédure pénale et pendant l'exécution de la peine ou de la mesure jusqu'à libération définitive, à
-la demande des personnes concernées.
-2 Le service doit contrôler le respect des règles de conduite lorsqu'il est désigné à cet effet.
+1 Les compétences du service découlant du code pénal sont prévues par le règlement sur l’exécution des peines et mesures, du 19 mars 2014, et le règlement sur les formes
+alternatives d'exécution des peines, du 13 décembre 2017.
 Autres missions
 
-3 Le service a également pour mission de fournir :
-a) une assistance socioéducative, pendant la procédure pénale, notamment en cas de mise en liberté provisoire ou de relaxe, à la demande des autorités pénales;
-b) des possibilités de formation aux personnes détenues dans un établissement pénitentiaire genevois; (7)
-c) une assistance socioéducative après libération définitive à toute personne âgée de plus de 18 ans, admise sur le territoire genevois et ayant exécuté une peine ou une mesure
-depuis moins d’un an, à la demande des personnes concernées et pour autant que cette aide réponde au mieux aux intérêts de l'intéressé.
+2 Le service a également pour mission de fournir :
+a) le suivi socio-judiciaire des personnes astreintes à des mesures de substitution à la détention provisoire ou à la détention pour motifs de sûreté (art. 237 CPP);
+b) des possibilités de formation aux personnes détenues dans un établissement pénitentiaire genevois;
+c) une assistance socio-éducative après libération définitive à toute personne majeure, admise sur le territoire genevois et ayant exécuté une peine ou une mesure depuis moins
+d’un an, à la demande des personnes concernées et pour autant que cette aide réponde au mieux aux intérêts de l'intéressé;
+d) l’accompagnement psychosocial des personnes condamnées bénéficiant du régime de surveillance électronique et de travail d’intérêt général.
 Art. 3 Exercice de l'assistance de probation
-1 L'assistance de probation doit préserver les personnes prises en charge de la commission de nouvelles infractions, notamment en favorisant leur intégration sociale, et promouvoir les
-intérêts du condamné.
+1 L’assistance de probation doit préserver les personnes prises en charge de la commission de nouvelles infractions, notamment en favorisant leur intégration sociale. (8)
 2 Lors de la mise en œuvre de l'assistance de probation, le service doit prendre en compte le respect de la sécurité publique.
 3 Le service vérifie régulièrement le respect des conditions spécifiques fixées dans le jugement ou la décision instaurant l'assistance de probation et/ou les règles de conduite.
-Art. 4 Exercice de l'assistance sociale en milieu fermé
-L'assistance sociale en milieu fermé telle que citée à l'article 2, alinéa 1, lettre b, du présent règlement est fournie par le service, sous réserve d'une délégation à d'autres organismes,
-lorsque les circonstances le justifient, et des compétences des cantons du siège des établissements.
+Art. 4 (8) Exercice de l'assistance sociale en milieu fermé
+L'assistance sociale en milieu fermé est fournie par le service, sous réserve des compétences des cantons du siège des établissements.
 
 Chapitre II Collaboration et rapports
 Art. 5 Collaboration en général
@@ -73,15 +69,17 @@ Fondation des Ateliers Feux-Verts
 3 La fondation est une fondation de droit privé qui a pour but de gérer des ateliers favorisant des mesures éducatives ainsi que la réinsertion sociale. La modification des buts de la
 fondation doit être approuvée par le Conseil d'Etat.
 4 La société et la fondation sont placées sous la surveillance du département de la sécurité et de l’économie (5).
-Art. 7 Rapports
-1 A la demande du juge ou de l'autorité d'exécution, le service établit un rapport sur la personne susceptible de faire l'objet d'une assistance de probation ou de règles de conduite. La
-personne est entendue. Les avis divergents sont mentionnés dans le rapport qui est également signé par la personne concernée.
-2 Pendant la mise en œuvre de l'assistance de probation et des règles de conduite, les autorités de l'administration pénale peuvent demander au service un rapport sur la personne
-prise en charge. Ce rapport contient des informations d'ordre personnel et social utiles pour apprécier l'intégration de l'intéressé. Il renseigne notamment sur les circonstances du
-développement de l'intéressé, sur les particularités de son caractère et sur son environnement personnel, mais aussi sur les possibilités dont dispose le service pour opérer
-concrètement son travail d'intégration et sur les expériences faites par l’intéressé à ce jour.
-3 Lorsque le service constate l'inobservation, l'impossibilité d'exécuter ou la contingence de l'assistance de probation et des règles de conduite, il adresse un rapport au Ministère public.
-Une copie de ce rapport est remise au service de l'application des peines et mesures.(2)
+Art. 7 (8) Rapports
+1 A la demande du juge ou de l'autorité d'exécution, dans le cadre de l’examen de la libération conditionnelle, le service établit un rapport sur la personne susceptible de faire l'objet
+d'une assistance de probation ou de règles de conduite. La personne est entendue. Les avis divergents sont mentionnés dans le rapport qui est, dans la mesure du possible, également
+signé par la personne concernée.
+2 Pendant la mise en œuvre de l'assistance de probation, des règles de conduite et du suivi de personnes sous mesures de substitution, les autorités de l'administration pénale peuvent
+demander au service un rapport sur la personne prise en charge. Ce rapport contient des informations d'ordre personnel et social utiles pour apprécier l'intégration de l'intéressé. Il
+renseigne notamment sur les circonstances du développement de l'intéressé, sur les particularités de son caractère et sur son environnement personnel, mais aussi sur les possibilités
+dont dispose le service pour opérer concrètement son travail d'intégration et sur les expériences faites par l’intéressé à ce jour.
+3 Lorsque le service constate l'inobservation ou l'impossibilité d'exécuter de l'assistance de probation ou des règles de conduite, ou encore si ces dernières ne semblent plus
+nécessaires, il adresse un rapport au Ministère public. Une copie de ce rapport est remise au service de l'application des peines et mesures lorsque celui-ci a délégué le suivi de la règle
+de conduite au service.
 
 Chapitre III Gestion financière
 Art. 8 Ressources
@@ -130,6 +128,7 @@ Entrée en vigueur
 15.05.2014
 28.05.2014
 22.02.2017
+13.12.2017
 
 18.05.2010
 14.04.2011
@@ -138,6 +137,7 @@ Entrée en vigueur
 15.05.2014
 01.06.2014
 01.03.2017
+01.01.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
@@ -147,3 +147,5 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4, 10/2)
 6. n.t. : 10/2
 7. n.t. : 2/3b, 11
+8. n. : 5°cons., 6°cons.;
+n.t. : 2°cons., 3°cons., 4°cons., 1, 2, 3/1, 4, 7
