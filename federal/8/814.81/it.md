@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2017-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20171231/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20171231-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,20 +19,21 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 31 dicembre 2017)
+del 18 maggio 2005 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2,
-44 capoverso 2, 45 capoversi 2 e 5 nonché 46 capoverso 1 della legge del
-15 dicembre 20001 sui prodotti chimici (LPChim);
-gli articoli 27 capoverso 2, 29, 30a, 30b, 30c capoverso 3, 30d, 32abis,
-38 capoverso 3, 39 capoversi 1 e 1bis, 41 capoverso 3, 44 capoversi 2 e 3,
-46 capoversi 2 e 3, 48 capoverso 2 e 63 capoverso 2 della legge del 7 ottobre 19832
-sulla protezione dell’ambiente (LPAmb);
-gli articoli 9 capoverso 2 lettera c, 27 capoverso 2 e 48 capoverso 2 della legge
-del 24 gennaio 19913 sulla protezione delle acque;
-gli articoli 9 e 14 capoverso 2 della legge del 9 ottobre 19924 sulle derrate alimentari,
-nonché in esecuzione della legge federale del 6 ottobre 19955 sugli ostacoli tecnici al
+visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
+capoverso 2, 45 capoversi 2 e 5 e 46 capoverso 1 della legge del 15 dicembre 20001
+sui prodotti chimici (LPChim);
+visti gli articoli 27 capoverso 2, 29, 30a, 30b, 30c capoverso 3, 30d, 32abis, 38
+capoverso 3, 39 capoversi 1 e 1bis, 41 capoverso 3, 44 capoversi 2 e 3, 46 capoversi 2 e
+3, 48 capoverso 2 e 63 capoverso 2 della legge del 7 ottobre 19832 sulla protezione
+dell’ambiente (LPAmb);
+visti gli articoli 9 capoverso 2 lettera c, 27 capoverso 2 e 48 capoverso 2 della legge
+federale del 24 gennaio 19913 sulla protezione delle acque;
+visto l’articolo 15 capoversi 4 e 5 della legge del 20 giugno 20144 sulle derrate
+alimentari;
+in esecuzione della legge federale del 6 ottobre 19955 sugli ostacoli tecnici al
 commercio,6
 ordina:
 
@@ -61,15 +62,12 @@ RS 814.01
 3
 RS 814.20
 4
-[RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003
-4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n.
-I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014
-(RS 817.0).
+RS 817.0
 5
 RS 946.51
 6
-Nuovo testo giusta il n. I 1 dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 113).
+Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5963).
 
 1
 
@@ -77,17 +75,15 @@ Nuovo testo giusta il n. I 1 dell’O del 10 dic. 2010, in vigore dal 1° feb. 2
 
 Protezione dell’equilibrio ecologico
 
-2 Fatte salve le prescrizioni specifiche della presente ordinanza in materia di smaltimento, alle sostanze, ai preparati e agli oggetti considerati rifiuti secondo l’articolo 7
-capoverso 6 LPAmb si applicano:
+2 Fatte salve le prescrizioni specifiche della presente ordinanza in materia di smalti-
 
+mento, alle sostanze, ai preparati e agli oggetti considerati rifiuti secondo l’articolo 7
+capoverso 6 LPAmb si applicano:
 a.7 l’ordinanza del 4 dicembre 20158 sui rifiuti;
 b.9 l’ordinanza del 22 giugno 200510 sul traffico di rifiuti; e
-l’ordinanza del 14 gennaio 199811 concernente la restituzione, la ripresa e lo
-smaltimento delle apparecchi elettrici ed elettronici apparecchiature elettriche
-ed elettroniche.
 
-c.
-
+c.11 l’ordinanza del 14 gennaio 199812 concernente la restituzione, la ripresa e lo
+smaltimento degli apparecchi elettrici ed elettronici.
 3 La presente ordinanza non si applica:
 
 a.
@@ -95,14 +91,14 @@ a.
 al trasporto di sostanze, preparati e oggetti su strada, per ferrovia, per via
 navigabile o aerea e attraverso impianti di trasporto in condotta;
 
-b.12 al transito di sostanze, preparati e oggetti sotto vigilanza doganale, purché
+b.13 al transito di sostanze, preparati e oggetti sotto vigilanza doganale, purché
 durante tale transito non vengano trattati o trasformati.
 Art. 2
 
 Definizioni
 
 Fatte salve le definizioni specifiche contenute negli allegati, nella presente ordinanza
-si intende per:13
+si intende per:14
 
 7
 8
@@ -111,6 +107,7 @@ si intende per:13
 11
 12
 13
+14
 
 2
 
@@ -135,6 +132,8 @@ RS 814.600
 Nuovo testo giusta il n. II 8 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti, in vigore
 dal 1° gen. 2006 (RU 2005 4199).
 RS 814.610
+Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5963).
 RS 814.620
 Nuovo testo giusta il n. 45 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
@@ -153,11 +152,10 @@ Art. 3
 preparati e oggetti, come pure le relative autorizzazioni eccezionali, sono disciplinati
 negli allegati.
 2 Le autorizzazioni eccezionali secondo gli allegati vengono concesse soltanto a
-
 persone con domicilio o sede in Svizzera.
 
 Sezione 2: Autorizzazioni d’impiego
-Art. 414
+Art. 415
 
 Impieghi soggetti ad autorizzazione
 
@@ -179,7 +177,7 @@ con lʼUfficio federale della sicurezza alimentare e di veterinaria
 dellʼagricoltura (UFAG) e lʼUfficio
 federale dellʼambiente (UFAM)
 
-b.15 lo spruzzamento e lo spargimento
+b.16 lo spruzzamento e lo spargimento
 di prodotti fitosanitari, biocidi e concimi
 dall’aria
 
@@ -196,8 +194,8 @@ lettere a o b
 
 autorità cantonale
 
-14
 15
+16
 
 Nuovo testo giusta il n. I 6 dell’O del 4 set. 2013 (Riorganizzazione del settore della
 sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
@@ -210,7 +208,7 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 20
 
 Protezione dell’equilibrio ecologico
 
-Art. 4a16
+Art. 4a17
 
 Impieghi non soggetti ad autorizzazione
 
@@ -223,11 +221,12 @@ Presupposti per il rilascio dell’autorizzazione
 1 Un’autorizzazione per l’impiego secondo l’articolo 4 lettere a oppure c è concessa
 
 quando non c’è da temere che l’impiego previsto metta in pericolo l’ambiente. Essa è
-di durata limitata e vale per uno spazio geografico limitato.17
+di durata limitata e vale per uno spazio geografico limitato.18
+
 1bis Un’autorizzazione per l’impiego secondo l’articolo 4 lettera b è di durata limitata
+
 e valida per uno spazio geografico limitato ed è concessa soltanto se per l’impiego
 previsto:
-
 a.
 
 lo spargimento da terra non è praticabile oppure lo spargimento dall’aria porta
@@ -240,13 +239,13 @@ della migliore tecnologia disponibile per la protezione della salute delle perso
 
 c.
 
-non vi è da temere alcun pericolo per la salute delle persone e l’ambiente.18
+non vi è da temere alcun pericolo per la salute delle persone e l’ambiente.19
 
 2 Le autorizzazioni d’impiego vengono concesse soltanto a persone con domicilio o
 
 sede in Svizzera, in uno Stato membro dell’Unione europea (UE) o in uno Stato
 membro dell’Associazione europea di libero scambio (AELS).
-Art. 619
+Art. 620
 
 Coordinamento
 
@@ -266,10 +265,10 @@ Utilizzazioni di sostanze e preparati soggette ad autorizzazione
 soltanto da persone fisiche che dispongono di un’apposita autorizzazione speciale o
 sotto la loro direzione:
 a.
-16
 17
 18
 19
+20
 
 4
 
@@ -295,13 +294,14 @@ antiparassitari per conto di terzi,
 prodotti per la disinfezione dell’acqua nelle piscine pubbliche,
 prodotti per la protezione del legno;
 
-b.20 l’utilizzazione di prodotti refrigeranti:
+b.21 l’utilizzazione di prodotti refrigeranti:
 1. nella fabbricazione, nel montaggio, nella manutenzione e nello smaltimento di apparecchi o impianti che servono per la refrigerazione, la
 climatizzazione o la produzione di calore,
 2. nello smaltimento di prodotti refrigeranti.
 2 La lotta antiparassitaria con fumiganti può essere effettuata soltanto da persone
 
 fisiche che dispongono di un’apposita autorizzazione speciale.
+
 3 Il
 
 Dipartimento competente disciplina i dettagli delle autorizzazioni speciali.
@@ -342,11 +342,11 @@ gli apparecchi e il loro uso corretto.
 
 corrispondenti autorizzazioni speciali rilasciate in Stati membri dell’UE e
 dell’AELS sono equiparate a quelle emesse in Svizzera.
-
 3 Il Dipartimento competente o l’organo da esso designato decide, su domanda di una
 
 scuola o di un’istituzione di formazione professionale se un determinato diploma può
 essere considerato equivalente a un’autorizzazione speciale.
+
 4 Il Dipartimento competente stabilisce quale organo, e a quali condizioni, riconosce
 
 l’esperienza professionale come equivalente a un’autorizzazione professionale.
@@ -354,7 +354,7 @@ l’esperienza professionale come equivalente a un’autorizzazione professional
 
 a.
 
-20
+21
 
 alle autorizzazioni speciali rilasciate in Stati membri dell’UE e dell’AELS
 (cpv. 2);
@@ -414,11 +414,10 @@ Competenze
 
 cazioni (DATEC) è competente per le autorizzazioni speciali secondo l’articolo 7
 capoverso 1 lettera a numeri 1 e 4 e lettera b.
-2 Il
 
-Dipartimento federale dell’interno (DFI) è competente per le autorizzazioni
-speciali secondo l’articolo 7 capoverso 1 lettera a numeri 2 e 3 e capoverso 2.
+2 Il Dipartimento federale dell’interno è competente per le autorizzazioni speciali
 
+secondo l’articolo 7 capoverso 1 lettera a numeri 2 e 3 e capoverso 2.
 3 Il Dipartimento definisce:
 
 a.
@@ -454,7 +453,7 @@ Art. 14
 Confederazione
 
 Alla Confederazione competono:
-a.21 i compiti a essa attribuiti negli articoli 4, 7–12 (autorizzazioni speciali) e 19;
+a.22 i compiti a essa attribuiti negli articoli 4, 7–12 (autorizzazioni speciali) e 19;
 b.
 
 la concessione di autorizzazioni secondo gli allegati;
@@ -484,21 +483,24 @@ Art. 16
 
 Disposizioni esecutive particolari
 
-1 Per i dispositivi medici l’esecuzione è retta dall’ordinanza del 17 ottobre 200122
+1 Per i dispositivi medici l’esecuzione è retta dall’ordinanza del 17 ottobre 200123
 
 relativa ai dispositivi medici.
+
 2 Per le sostanze, i preparati e gli oggetti connessi a impianti e attività che servono alla
 
 difesa nazionale l’esecuzione è retta dall’articolo 82 dell’ordinanza del 5 giugno
-201523 sui prodotti chimici (OPChim).24
-3 Per i concimi l’esecuzione è inoltre retta, a titolo supplementare, dalle prescrizioni
-esecutive dell’ordinanza del 10 gennaio 200125 sui concimi.
+201524 sui prodotti chimici (OPChim).25
 
-21
+3 Per i concimi l’esecuzione è inoltre retta, a titolo supplementare, dalle prescrizioni
+
+esecutive dell’ordinanza del 10 gennaio 200126 sui concimi.
+
 22
 23
 24
 25
+26
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6161).
@@ -521,6 +523,7 @@ Sorveglianza dell’importazione e dell’esportazione
 
 se le sostanze, i preparati o gli oggetti corrispondono alle disposizioni della presente
 ordinanza.
+
 2 Se sospettano un’infrazione, gli uffici doganali sono autorizzati a trattenere la merce
 
 alla frontiera e a consultare le altre autorità esecutive ai sensi della presente ordinanza.
@@ -534,16 +537,16 @@ Controlli
 
 trovano sul mercato, prelevando campioni o su domanda dell’UFSP, dell’UFAG,
 dell’UFAM o della SECO, presso fabbricanti, commercianti e utilizzatori professionali o commerciali. Esse verificano se le sostanze, i preparati e gli oggetti corrispondono alle disposizioni degli allegati, segnatamente per quanto riguarda la loro
-composizione, l’etichettatura e le relative informazioni date agli acquirenti.26
+composizione, l’etichettatura e le relative informazioni date agli acquirenti.27
 2 Controllano inoltre se l’utilizzazione delle sostanze, dei preparati e degli oggetti è
 conforme alle prescrizioni della presente ordinanza.
 3 Se le sostanze, i preparati o gli oggetti controllati o la loro utilizzazione danno adito
-
 a contestazioni, l’autorità incaricata del controllo ne informa le autorità competenti
 per le decisioni in virtù dell’articolo 19. Se queste ultime sono autorità cantonali,
 l’autorità incaricata del controllo informa inoltre lʼUFSP, lʼUFAM e la SECO come
 pure l’USAV e l’UFAG in caso di contestazioni riguardanti prodotti fitosanitari e
-l’UFAG in caso di contestazioni riguardanti concimi.27
+l’UFAG in caso di contestazioni riguardanti concimi.28
+
 Art. 19
 
 Decisioni in base ai controlli
@@ -558,12 +561,13 @@ Consulenza tecnica per l’impiego di concimi e prodotti fitosanitari
 1 I Cantoni provvedono affinché sia offerta una consulenza tecnica per l’impiego dei
 
 concimi e dei prodotti fitosanitari; essi ne garantiscono il finanziamento.
+
 2 Possono disporre che le persone che impiegano a titolo professionale o commerciale
 
 concimi o prodotti fitosanitari in zone inquinate debbano:
 
-26
 27
+28
 
 8
 
@@ -582,20 +586,20 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 20
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Art. 2128
+Art. 2129
 
 814.81
 
 Carattere confidenziale dei dati e scambio di dati
 
 Il carattere confidenziale dei dati e lo scambio di dati fra le autorità esecutive e con
-l’estero sono retti dagli articoli 73–76 OPChim29.
+l’estero sono retti dagli articoli 73–76 OPChim30.
 Art. 22
 
 Emolumenti
 
 L’obbligo di pagare gli emolumenti e il calcolo degli stessi per atti amministrativi
-delle autorità esecutive federali secondo la presente ordinanza sono retti dall’ordinanza del 18 maggio 200530 sugli emolumenti per l’esecuzione della legislazione in
+delle autorità esecutive federali secondo la presente ordinanza sono retti dall’ordinanza del 18 maggio 200531 sugli emolumenti per l’esecuzione della legislazione in
 materia di prodotti chimici da parte delle autorità federali.
 
 Capitolo 4: Disposizioni finali
@@ -606,9 +610,11 @@ Disposizioni transitorie
 1 Le disposizioni transitorie relative alle autorizzazioni speciali secondo gli artico-
 
 li 7–12 sono emanate dal Dipartimento competente.
-2 Le autorizzazioni eccezionali concesse in base all’ordinanza del 9 giugno 198631
+
+2 Le autorizzazioni eccezionali concesse in base all’ordinanza del 9 giugno 198632
 
 sulle sostanze restano valide fino allo scadere del termine previsto.
+
 3 Le domande di autorizzazioni eccezionali ancora in sospeso al momento dell’entrata
 
 in vigore della presente ordinanza sono giudicate in base alla presente ordinanza.
@@ -618,10 +624,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-28
 29
 30
 31
+32
 
 Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
 (RU 2015 2367).
@@ -638,7 +644,7 @@ RS 813.153.1
 
 Protezione dell’equilibrio ecologico
 
-Allegati32
+Allegati33
 
 1
 
@@ -760,7 +766,7 @@ Prodotti refrigeranti
 
 Prodotti estinguenti
 
-32
+33
 
 10
 
@@ -808,7 +814,7 @@ Allegato 1
 
 Disposizioni per determinate sostanze
 
-Allegato 1.133
+Allegato 1.134
 (art. 3)
 
 Inquinanti organici persistenti
@@ -828,11 +834,13 @@ b.
 sostanze e preparati che contengono inquinanti organici persistenti di cui al
 numero 3 non solo come impurità inevitabile.
 
-2 Gli oggetti nuovi non possono essere immessi sul mercato se essi o i loro componenti contengono inquinanti organici persistenti di cui al numero 3 non solo come
+2 Gli oggetti nuovi non possono essere immessi sul mercato se essi o i loro compo-
+
+nenti contengono inquinanti organici persistenti di cui al numero 3 non solo come
 impurità inevitabile.
+
 3 Per l’acido perfluorottano sulfonato e suoi derivati (PFOS) si applica l’allegato 1.16.
 4 Per le apparecchiature elettriche ed elettroniche che contengono esabromobifenile o
-
 difenileteri bromati si applica l’allegato 2.18
 
 2
@@ -865,7 +873,8 @@ non supera per ciascuno lo 0,001 per cento (10 mg/kg).
 3 I divieti di cui al numero 1 capoverso 1 lettera b nonché capoverso 2 non si appli-
 
 cano inoltre a preparati e oggetti fabbricati parzialmente o totalmente con materiali
-33
+
+34
 
 12
 
@@ -915,7 +924,7 @@ c.
 Bifenili e naftaline alogenati
 – bifenili policlorurati (n. CAS 1336-36-3 e altri);
 – esabromobifenile (n. CAS 36355-01-8);
-– naftaline policlorurate con formula C10HnCl8–n con n  7.
+– naftaline policlorurate con formula C10HnCl8–n con≤ n ≤ 7.
 
 d.
 
@@ -959,16 +968,14 @@ la prima immissione sul mercato di pannelli isolanti in polistirene estruso
 contenente HBCDD, per l’impiego all’interno e all’esterno di edifici.
 
 2 Il divieto di cui al numero 1 capoverso 2 non si applica ai pannelli isolanti di
-
 polistirene espanso o estruso per l’impiego all’interno e all’esterno di edifici se i
 pannelli isolanti sono fabbricati con sezioni contenenti HBCDD che risultano dalla
 lavorazione dentro e fuori gli edifici di pannelli isolanti nuovi.
-3 Su domanda motivata, l’Ufficio federale dell’ambiente (UFAM) può concedere
+3 Su domanda motivata, l’UFAMpuò concedere deroghe temporanee ai divieti di cui
 
-deroghe temporanee ai divieti di cui al capoverso 1 lettere a e b se il richiedente può
-dimostrare che per i preparati o gli oggetti non è effettivamente possibile acquistare
-un sostituto senza HBCDD. Le deroghe sono valide al massimo fino al 1° marzo
-2018.
+al capoverso 1 lettere a e b se il richiedente può dimostrare che per i preparati o gli
+oggetti non è effettivamente possibile acquistare un sostituto senza HBCDD. Le
+deroghe sono valide al massimo fino al 1° marzo 2018.
 
 14
 
@@ -976,7 +983,7 @@ un sostituto senza HBCDD. Le deroghe sono valide al massimo fino al 1° marzo
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 1.234
+Allegato 1.235
 (art. 3)
 
 Sostanze organiche alogenate
@@ -1003,11 +1010,9 @@ loro componenti contengono sostanze organiche alogenate di cui al numero 3 lette
 
 contengono sostanze di cui al numero 3 lettera f oppure g non solo come impurità
 inevitabile.
-4 Per
 
-i bifenili e le naftaline clorurati nonché per l’esabromobifenile si applica
+4 Per i bifenili e le naftaline clorurati nonché per l’esabromobifenile si applica
 l’allegato 1.1.
-
 5 Per le apparecchiature elettriche ed elettroniche che contengono ottabromodifeni-
 
 letere si applica l’allegato 2.18.
@@ -1018,7 +1023,7 @@ Deroghe
 
 1 I divieti di cui al numero 1 non si applicano:
 
-34
+35
 
 a.
 
@@ -1066,7 +1071,6 @@ solventi di processo in sistemi chiusi per reazioni di clorurazione;
 all’immissione sul mercato e all’impiego di sostanze e preparati con un contenuto in massa di al massimo lo 0,1 per cento di 1,2,4-triclorobenzene.
 
 2 Il divieto di cui al numero 1 capoverso 2 non si applica all’importazione di nuovi
-
 prodotti tessili e in pelle se sono solo ulteriormente lavorati o diversamente imballati
 in Svizzera e riesportati nella loro totalità.
 3 In relazione alla sostanza menzionata al numero 3 lettera g, il divieto di cui al
@@ -1110,11 +1114,11 @@ c.
 
 Bifenili, terfenili e naftaline alogenati
 – bifenili alogenati con formula C12HnX10-n;
-X = alogeno, 0  n  9;
+X = alogeno, 0 ≤ n ≤ 9;
 – terfenili alogenati con formula C18HnX14-n;
-X = alogeno, 0  n  13;
+X = alogeno, 0 ≤ n ≤ 13;
 – naftaline alogenate con formula C10HnX8-n;
-X = alogeno, 0  n  7.
+X = alogeno, 0 ≤ n ≤ 7.
 
 f.
 
@@ -1152,7 +1156,7 @@ i.
 
 Protezione dell’equilibrio ecologico
 
-Allegato 1.335
+Allegato 1.336
 (art. 3)
 
 Idrocarburi clorurati alifatici
@@ -1206,10 +1210,8 @@ ai farmaci;
 
 b.
 
-prodotti cosmetici per i quali il DFI, in virtù dell’articolo 35 capoverso 4
-lettera a dell’ordinanza del 23 novembre 200536 sulle derrate alimentari e gli
-oggetti d’uso, stabilisce che possono contenere le sostanze di cui al numero 1
-capoverso 1;
+prodotti cosmetici che in virtù dell’articolo 54 capoversi 2–5 e 7 dell’ordinanza del 16 dicembre 201637 sulle derrate alimentari e gli oggetti d’uso
+possono contenere le sostanze di cui al numero 1 capoverso 1;
 
 c.
 
@@ -1219,36 +1221,32 @@ d.
 
 alle sostanze e ai preparati per scopi di analisi e ricerca.
 
-2 L’UFAM, d’intesa con la Segreteria di Stato dell’economia (SECO) e con l’UFSP,
+2 L’UFAM, d’intesa con la SECO e con l’UFSP, può, su domanda motivata, conce-
 
-può, su domanda motivata, concedere deroghe temporanee ai divieti di cui al numero
-1 capoversi 1 e 2 per l’impiego di cloroformio, se:
-
-35
+dere deroghe temporanee ai divieti di cui al numero 1 capoversi 1 e 2 per l’impiego di
+cloroformio, se:
+a.
 
 36
 
+37
+
 18
 
+secondo lo stato della tecnica per l’impiego in questione non esistono alternative al cloroformio; e
+
 Aggiornato dal n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti
-d’uso (RU 2005 5451) e dal n. I 6 dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011
-(RU 2011 113).
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n.
-I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5.
-RU 2017 283 art. 94]. Vedi ora l'O del 16 dic. 2016 (RS 817.02).
+d’uso (RU 2005 5451), dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113) e dal n. I dell’O del
+25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+RS 817.02
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+b.
 
 3
 
 814.81
-
-a.
-
-secondo lo stato della tecnica per l’impiego in questione non esistono alternative al cloroformio; e
-
-b.
 
 la quantità di cloroformio impiegata non supera quella necessaria per lo scopo
 perseguito, ma al massimo 20 litri all’anno.
@@ -1266,7 +1264,7 @@ provvisto della seguente indicazione: «Destinato all’uso esclusivo in impiant
 
 Protezione dell’equilibrio ecologico
 
-Allegato 1.437
+Allegato 1.438
 (art. 3)
 
 Sostanze che impoveriscono lo strato di ozono
@@ -1329,7 +1327,7 @@ bromoclorometano (n. CAS 74-97-5).
 sostanze di cui al capoverso 1, sempre che si trovino in contenitori che servono
 esclusivamente al trasporto o allo stoccaggio di tali preparati.
 
-37
+38
 
 20
 
@@ -1340,12 +1338,9 @@ O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-3 Sono
-
-considerate sostanze rigenerate che impoveriscono lo strato di ozono le
+3 Sono considerate sostanze rigenerate che impoveriscono lo strato di ozono le
 sostanze prodotte riciclando sostanze che impoveriscono lo strato di ozono senza che
 ne sia modificata la composizione chimica.
-
 4 È considerato importazione anche lo stoccaggio in un deposito doganale aperto, in
 
 un deposito di merci di gran consumo o in un deposito franco doganale.
@@ -1391,19 +1386,19 @@ per gli impieghi di cui al numero 6.2; e
 
 b.
 
-da Stati che si attengono alle disposizioni approvate dalla Svizzera del Protocollo di Montreal del 16 settembre 198738 sulle sostanze che impoveriscono
-lo strato di ozono e delle sue modifiche del 29 giugno 199039, 25 novembre
-199240, 17 settembre 199741 e 3 dicembre 199942 (Protocollo di Montreal).
+da Stati che si attengono alle disposizioni approvate dalla Svizzera del Protocollo di Montreal del 16 settembre 198739 sulle sostanze che impoveriscono
+lo strato di ozono e delle sue modifiche del 29 giugno 199040, 25 novembre
+199241, 17 settembre 199742 e 3 dicembre 199943 (Protocollo di Montreal).
 
 2 Per le sostanze di cui al numero 1 capoverso 1 lettere a e c–h, l’autorizzazione
 
 generale d’importazione viene inoltre concessa soltanto limitatamente alle quantità
 approvate e agli impieghi approvati dalle Parti contraenti del Protocollo di Montreal.
-38
 39
 40
 41
 42
+43
 
 RS 0.814.021
 RS 0.814.021.1
@@ -1424,14 +1419,10 @@ Autorizzazione generale d’importazione
 Principi
 
 1 Chi intende importare sostanze che impoveriscono lo strato di ozono secondo il
-
 numero 3.1.2 necessita di un’autorizzazione dell’UFAM.
-2 Essa
-
-è concessa quale autorizzazione generale d’importazione di determinate
+2 Essa è concessa quale autorizzazione generale d’importazione di determinate
 sostanze per un periodo massimo di 18 mesi, scade di volta in volta alla fine dell’anno
 civile ed è munita di un numero.
-
 3 Un’autorizzazione generale d’importazione autorizza il suo titolare a importare da
 
 determinati esportatori esteri determinate quantità di sostanze che impoveriscono lo
@@ -1455,9 +1446,11 @@ doganale una copia dell’autorizzazione generale d’importazione.
 
 deve provare che l’importazione è avvenuta secondo le modalità prescritte. L’UFAM
 può richiedere tale prova entro i cinque anni successivi all’imposizione doganale.
+
 7 L’UFAM revoca l’autorizzazione generale d’importazione se il titolare viola o non
 
 rispetta più le disposizioni ivi contenute.
+
 8 L’UFAM informa i Cantoni in merito alla concessione ed alla revoca di autorizza-
 
 zioni generali d’importazione.
@@ -1469,9 +1462,10 @@ Domanda
 1 Chi desidera ottenere un’autorizzazione generale d’importazione deve presentare
 
 una domanda all’UFAM.
+
 2 Nella domanda devono figurare le seguenti indicazioni:
 
-43
+44
 
 22
 
@@ -1487,7 +1481,7 @@ c.
 
 per ogni sostanza da importare:
 1. il nome chimico secondo una nomenclatura internazionale riconosciuta,
-2. la voce tariffale secondo gli allegati della legge del 9 ottobre 198643
+2. la voce tariffale secondo gli allegati della legge del 9 ottobre 198644
 sulla tariffa delle dogane (LTD),
 3. la quantità prevista in chilogrammi,
 RS 632.10
@@ -1503,8 +1497,8 @@ i tipi d’impiego.
 3 L’UFAM può esigere ulteriori dati sulla provenienza e sulla destinazione delle
 
 sostanze.
-4 Le domande che riguardano sostanze contemplate al numero 1 capoverso 1 lettere a
 
+4 Le domande che riguardano sostanze contemplate al numero 1 capoverso 1 lettere a
 e c–h devono essere inoltrate almeno 14 mesi prima dell’inizio dell’anno civile in cui
 è prevista l’importazione.
 5 In merito alle domande secondo il capoverso 4, l’UFAM decide entro 2 mesi dalla
@@ -1579,25 +1573,31 @@ Principi
 1 Chi intende esportare sostanze che impoveriscono lo strato di ozono con un peso
 
 lordo superiore a 20 kg necessita di un’autorizzazione dell’UFAM.
+
 2 Essa è concessa quale autorizzazione all’esportazione di determinate sostanze, è
 
 limitata a dodici mesi ed è munita di un numero.
+
 3 L’autorizzazione d’esportazione autorizza il titolare ad una sola esportazione di
 
 determinate quantità di sostanze che impoveriscono lo strato di ozono verso un
 determinato importatore straniero di uno Stato che si attiene alle disposizioni del
 Protocollo di Montreal approvate dalla Svizzera. Essa è personale e non trasferibile.
+
 4 Le sostanze che vengono esportate devono essere munite di una denominazione
 
 d’origine.
+
 5 La persona soggetta all’obbligo di dichiarazione conformemente alla legislazione
 
 doganale deve esibire l’autorizzazione d’esportazione al momento della dichiarazione
 doganale.
+
 6 Su domanda dell’UFAM, si deve poter provare in qualsiasi momento, con la relativa
 
 documentazione, che l’esportazione è avvenuta secondo le modalità prescritte.
 L’onere della prova si estingue cinque anni dopo l’imposizione doganale.
+
 7 L’UFAM revoca l’autorizzazione generale d’esportazione se le disposizioni ivi
 
 contenute non sono più rispettate.
@@ -1613,7 +1613,6 @@ Domanda
 
 desidera ottenere un’autorizzazione d’esportazione deve presentare una
 domanda all’UFAM.
-
 2 Nella domanda devono figurare le seguenti indicazioni:
 
 a.
@@ -1635,6 +1634,7 @@ per ogni sostanza da esportare:
 3 L’UFAM può esigere ulteriori dati sulla provenienza e sulla destinazione delle
 
 sostanze.
+
 4 L’UFAM decide sulla domanda completa entro due mesi.
 
 24
@@ -1675,10 +1675,10 @@ scono lo strato di ozono nella fabbricazione di preparati o oggetti che, secondo
 disposizioni degli allegati 2.3, 2.9, 2.10, 2.11 e 2.12, possono essere immessi sul
 mercato o importati per scopi privati.
 2 Se, secondo lo stato della tecnica, non esistono sostanze alternative a quelle che
-
 impoveriscono lo strato di ozono o preparati e oggetti alternativi a quelli fabbricati
 con tali sostanze, il divieto di cui al numero 6.1 non si applica quando le sostanze che
 impoveriscono lo strato di ozono vengono impiegate:
+
 a.
 
 come prodotti intermedi in vista della successiva trasformazione chimica
@@ -1687,15 +1687,15 @@ completa;
 b.
 
 per gli scopi di ricerca e di analisi autorizzati ai sensi della decisione X/19
-delle Parti contraenti del Protocollo di Montreal44.
+delle Parti contraenti del Protocollo di Montreal45.
 
 3 L’UFAM
 
-può, su domanda motivata, concedere deroghe temporanee per altri
-
 impieghi se:
 
-44
+45
+
+può, su domanda motivata, concedere deroghe temporanee per altri
 
 a.
 
@@ -1733,7 +1733,7 @@ Protocollo di Montreal.
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 1.545
+Allegato 1.546
 (art. 3)
 
 Sostanze stabili nell’aria
@@ -1763,7 +1763,6 @@ il trifluoruro di azoto (n. CAS 7783-54-2).
 capoverso 1, sempre che si trovino in contenitori che servono esclusivamente al
 trasporto o allo stoccaggio di tali preparati.
 4 Per le sostanze stabili nell’aria che impoveriscono lo strato di ozono si applica
-
 l’allegato 1.4.
 
 2
@@ -1781,7 +1780,7 @@ Deroghe
 
 Il divieto di cui al numero 2.1 non si applica all’importazione di preparati e oggetti:
 
-45
+46
 
 a.
 
@@ -1888,7 +1887,7 @@ c.
 per la fabbricazione di impianti elettrici di erogazione con tensione nominale
 secondo la Commissione elettrotecnica internazionale (CEI) superiore a 1 kV
 e i cui compartimenti a gas sono costantemente monitorati o ermeticamente
-chiusi in conformità alla norma CEI 60694 edizione 2002-0146;
+chiusi in conformità alla norma CEI 60694 edizione 2002-0147;
 
 d.
 
@@ -1951,7 +1950,7 @@ Obbligo di notifica per l’esafluoruro di zolfo
 oltre 1 kg di esafluoruro di zolfo deve notificarlo all’UFAM.
 2 Nella notifica devono figurare le seguenti indicazioni:
 
-46
+47
 
 La norma è disponibile presso l’Associazione svizzera di normalizzazione (snv),
 Bürglistr. 29, 8499 Winterthur (www.snv.ch). Può essere consultata gratuitamente
@@ -1987,7 +1986,7 @@ accordo settoriale garantisce che l’UFAM venga informato.
 2 Sono inoltre esentati dall’obbligo di notifica di cui al numero 4.3.1 i detentori di
 
 apparecchi e impianti contenenti oltre 1 kg di esafluoruro di zolfo in sistemi di
-pressione chiusi ermeticamente secondo la norma CEI 60694 edizione 2002-0147 se
+pressione chiusi ermeticamente secondo la norma CEI 60694 edizione 2002-0148 se
 un firmatario di un accordo settoriale si fa carico dell’obbligo di notifica.
 
 5
@@ -1997,7 +1996,7 @@ Etichettatura particolare
 1 Il fabbricante può immettere sul mercato contenitori con sostanze stabili nell’aria
 
 elencate nell’allegato A del Protocollo di Kyoto dell’11 dicembre 1997 sulla
-Convenzione quadro delle Nazioni Unite sui cambiamenti climatici48 (Protocollo di
+Convenzione quadro delle Nazioni Unite sui cambiamenti climatici49 (Protocollo di
 Kyoto) e impianti di distribuzione contenenti esafluoruro di zolfo o preparati contenenti esafluoruro di zolfo soltanto se etichettati con i seguenti dati:
 a.
 
@@ -2022,9 +2021,9 @@ impianti.
 
 visibile, ben leggibile e duratura.
 
-47
-
 48
+
+49
 
 30
 
@@ -2074,6 +2073,7 @@ tremolite (n. CAS 77536-68-6).
 2 Sono considerati preparati contenenti amianto quelli che contengono amianto non
 
 solo come impurità inevitabile.
+
 3 Sono considerati oggetti contenenti amianto quelli che contengono amianto non solo
 
 come impurità inevitabile nonché gli apparecchi e gli impianti quali veicoli, macchine
@@ -2173,9 +2173,11 @@ oggetti contenenti amianto. Se l’etichetta è stampata direttamente sul prepar
 sull’oggetto, per la testa e la colonna è sufficiente un solo colore, purché si distingua
 nettamente dallo sfondo. In questo caso le colonne con il testo possono anche essere
 disposte, sotto un’unica testa, una accanto all’altra o una sotto l’altra.
+
 3 Per quanto concerne preparati e oggetti con componenti che contengono amianto,
 
 tali componenti devono riportare bene in vista le indicazioni di cui al capoverso 1.
+
 4 Se, per motivi validi, non è possibile etichettare il preparato o l’oggetto secondo le
 
 disposizioni dei capoversi 1–3, l’UFAM, su domanda motivata e, d’intesa con
@@ -2228,29 +2230,62 @@ fino a quando non saranno disponibili sostituti idonei privi di amianto.
 
 Protezione dell’equilibrio ecologico
 
-Allegato 1.749
+Allegato 1.750
 (art. 3)
 
 Mercurio
 1
 1.1
 
-Divieti
 Immissione sul mercato
+Divieti
 
-1 È vietata l’immissione sul mercato:
+1 È vietata l’immissione sul mercato dei seguenti composti di mercurio e dei preparati
+contenenti tali composti di mercurio se il loro contenuto in massa di mercurio è pari o
+superiore allo 0,01 per cento:
+
+a.
+
+acetato di fenilmercurio (n. CAS 62-38-4);
+
+b.
+
+propionato di fenilmercurio (n. CAS 103-27-5);
+
+c.
+
+2-etilesanoato di fenilmercurio (n. CAS 13302-00-6);
+
+d.
+
+ottanoato di fenilmercurio (n. CAS 13864-38-5);
+
+e.
+
+neodecanoato di fenilmercurio (n. CAS 26545-49-3);
+
+f.
+
+altri composti di mercurio diversi da quelli menzionati nelle lettere a–e, se
+sono destinati alla fabbricazione di poliuretani.
+
+2 È vietata l’immissione sul mercato:
+
+50
+
+34
 
 a.
 
 di termometri per la misurazione della temperatura corporea e altri strumenti
 di misurazione contenenti mercurio (n. CAS 7439-97-6) e destinati al grande
-pubblico (n. CAS 7439-97-6);
+pubblico;
 
 b.
 
 dei seguenti strumenti di misurazione contenenti mercurio (n.
-CAS 7439-97-6) e destinati all’uso professionale o commerciale (n.
-CAS 7439-97-6):
+CAS 7439-97-6) o il cui impiego richiede l’uso di mercurio e destinati all’uso
+professionale o commerciale:
 1. barometri,
 2. igrometri,
 3. manometri,
@@ -2259,110 +2294,64 @@ CAS 7439-97-6):
 6. tensiometri,
 7. termometri e altre applicazioni termometriche non elettriche,
 8. picnometri,
-9. strumenti per la determinazione del punto di rammollimento.
-
-2 I divieti di cui al capoverso 1 lettera b si applicano anche agli strumenti di misura-
-
-zione che, pur non contenendo mercurio, richiedono l’uso di mercurio per il loro
-impiego.
-3 È vietata l’immissione sul mercato dei seguenti tipi di prodotti, se contenenti
-
-composti del mercurio:
-a.
-
-prodotti fitosanitari;
-
-b.
-
-biocidi secondo l’articolo 1a dell’ordinanza del 18 maggio 200550 sui biocidi
-(OBioc);
+9. strumenti per la determinazione del punto di rammollimento;
 
 c.
 
-pitture e lacche.
+di interruttori e relè contenenti mercurio (n. CAS 7439-97-6);
 
-4 È vietata l’immissione sul mercato dei seguenti composti del mercurio nonché dei
+d.
 
-preparati contenenti tali composti del mercurio, se il loro contenuto in massa di
-mercurio è pari o superiore allo 0,01 per cento:
+dei seguenti tipi di prodotti contenenti composti di mercurio:
+1. prodotti fitosanitari,
 
-49
-50
-
-34
-
-a.
-
-acetato di fenilmercurio (n. CAS 62-38-4);
-
-b.
-
-propionato di fenilmercurio (n. CAS103-27-5);
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 e il n. 1.2
-lett. c dal 31 dic. 2017 (RU 2015 2367).
-RS 813.12
+Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018, i n. 2.2 e 4.2
+entrano in vigore il 1° lug. 2018, il n. 1.1 cpv. 2. lett. c entra in vigore il 1° gen. 2021
+(RU 2017 5963).
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-c.
+2.
+3.
+4.
 
-2-etilesanoato di fenilmercurio (n. CAS13302-00-6);
-
-d.
-
-ottanoato di fenilmercurio (n. CAS 13864-38-5);
-
+5.
 e.
-
-neodecanoato di fenilmercurio (n. CAS 26545-49-3).
 
 814.81
 
-5 È inoltre vietata l’immissione sul mercato di oggetti, se essi o i loro componenti
+biocidi secondo l’articolo 1a dell’ordinanza del 18 maggio 200551 sui
+biocidi (OBioc),
+pitture e lacche,
+prodotti cosmetici che, in virtù dell’articolo 54 capoversi 4 e 7
+dell’ordinanza del 16 dicembre 2016 52 sulle derrate alimentari e gli
+oggetti d’uso, non possono contenere composti di mercurio quali conservanti in prodotti per gli occhi,
+antisettici topici;
 
-contengono composti del mercurio di cui al capoverso 4 e il loro contenuto in massa di
-mercurio negli oggetti o in loro componenti è pari o superiore allo 0,01 per cento.
-6 Per l’immissione sul mercato di batterie, imballaggi e componenti di imballaggi,
+preparati e oggetti contenenti mercurio (n. CAS 7439-97-6) o composti di
+mercurio destinati a un’utilizzazione ignota prima del 1° gennaio 2018.
 
-veicoli e loro materiali e componenti, materiali legnosi nonché di apparecchiature
-elettriche ed elettroniche e dei loro pezzi di ricambio si applicano gli allegati
-2.15-2.18.
+3 È inoltre vietata l’immissione sul mercato di oggetti se essi o i loro componenti
+contengono composti di mercurio di cui al capoverso 1 e il contenuto in massa di
+mercurio negli oggetti o nei loro componenti è pari o superiore allo 0,01 per cento.
+4 Per l’immissione sul mercato di pile, imballaggi e componenti di imballaggi, veicoli
+
+e loro materiali e componenti, materiali legnosi nonché di apparecchiature elettriche
+ed elettroniche e dei loro pezzi di ricambio si applicano gli allegati 2.15-2.18.
 
 1.2
 
-Impiego
-
-È vietato l’impiego di:
-a.
-
-mercurio (n. CAS 7439-97-6), composti del mercurio e preparati mercuriali
-per la fabbricazione di sostanze, preparati e oggetti contenenti mercurio, nella
-misura in cui, fatti salvi il numero 2.1 capoversi 1–3 e il numero 3 capoverso
-3, non possono essere immessi sul mercato secondo il numero 1.1 capoversi
-1–5;
-
-b.
-
-amalgama dentale, se per ragioni mediche è possibile preferire un altro materiale da otturazione;
-
-c.
-
-mercurio (n. CAS 7439-97-6) nell’elettrolisi cloroalcalina;
-
-d.
-
-mercurio (n. CAS 7439-97-6), composti del mercurio e preparati mercuriali
-come sostanze ausiliari per sintesi chimiche su scala industriale.
-
-2
-2.1
-
 Deroghe
-Immissione sul mercato
 
-1 I divieti di immissione sul mercato di strumenti di misurazione di cui al numero 1.1
-capoverso 1 lettera b e capoverso 2 non si applicano:
+1 I divieti di immissione sul mercato di composti di mercurio di cui al numero 1.1
+
+capoverso 1 e di oggetti di cui al numero 1.1 capoverso 3 non si applicano
+all’immissione sul mercato per scopi di analisi e ricerca.
+2 Il divieto di immissione sul mercato di strumenti di misurazione di cui al numero 1.1
+
+capoverso 2 lettera a non si applica agli apparecchi che il 1° settembre 2015 superavano i 50 anni d’età e sono considerati oggetti d’antiquariato o beni culturali.
+3 I divieti di immissione sul mercato di strumenti di misurazione di cui al numero 1.1
+capoverso 2 lettera b non si applicano:
 
 a.
 
@@ -2384,7 +2373,17 @@ considerati oggetti d’antiquariato o beni culturali;
 
 e.
 
-agli apparecchi destinati a esposizioni pubbliche per scopi culturali e storici.
+agli apparecchi che sono esposti al pubblico per scopi culturali e storici.
+
+4 Il divieto di immissione sul mercato di cui al numero 1.1 capoverso 2 lettera c non si
+
+applica agli interruttori e ai relè:
+
+51
+52
+
+RS 813.12
+RS 817.02
 
 35
 
@@ -2392,42 +2391,448 @@ agli apparecchi destinati a esposizioni pubbliche per scopi culturali e storici.
 
 Protezione dell’equilibrio ecologico
 
-2 Il divieto di cui al numero 1.1 capoverso 3 lettera b non si applica agli scopi di
-
-ricerca e sviluppo.
-3 I divieti di immissione sul mercato di composti del mercurio di cui al numero 1.1
-
-capoverso 4 e di oggetti di cui al numero 1.1 capoverso 5 non si applicano
-all’immissione sul mercato per scopi di analisi e ricerca.
-
-2.2
-
-Impiego
-
-1 Su domanda motivata, l’UFAM, d’intesa con l’Ufficio federale della sanità pubblica
-
-(UFSP), può concedere deroghe temporanee al divieto di cui al numero 1.2 lettera d
-se:
 a.
 
-per motivi tecnici non è possibile utilizzare sostanze ausiliarie esenti da
-mercurio; oppure
+destinati ad apparecchiature che, secondo l’allegato 2.18 numero 3 capoverso
+1 lettere a e c, possono comprendere interruttori e relè contenenti mercurio;
 
 b.
 
-l’impiego di queste sostanze ausiliarie non è finanziariamente sostenibile da
-un’impresa media ed economicamente sana del settore in questione; e
+destinati a essere utilizzati come pezzi di ricambio per apparecchiature di cui
+all’allegato 2.18 numero 1 capoverso 1 se allo stato della tecnica non esiste
+un’alternativa esente da mercurio.
+
+5 Il divieto di immissione sul mercato di biocidi di cui al numero 1.1 capoverso 2
+
+lettera d numero 2 non si applica agli scopi di ricerca e di sviluppo.
+6 Il divieto di immissione sul mercato di cui al numero 1.1 capoverso 2 lettera e non si
+
+applica:
+a.
+
+ai preparati e agli oggetti contenenti mercurio che sono necessari per la tutela
+degli interessi di sicurezza essenziali della Svizzera, compresi armi, munizioni e materiale bellico per scopi militari;
+
+b.
+
+ai preparati e agli oggetti contenenti mercurio per l’impiego nello spazio;
 
 c.
+
+ai preparati contenenti mercurio per l’impiego come sostanze ausiliarie nei
+processi di fabbricazione industriali, la cui utilizzazione è stata autorizzata
+secondo il numero 3.2.1 capoverso 1.
+
+1.3
+Deroghe con autorizzazione
+1.3.1 Principio
+L’UFAM, d’intesa con l’UFSP, può, su domanda, autorizzare deroghe temporanee al
+divieto di cui al numero 1.1 capoverso 2 lettera e.
+
+1.3.2 Presupposti per il rilascio dell’autorizzazione
+È rilasciata un’autorizzazione eccezionale se:
+a.
+
+per motivi tecnici non è possibile un impiego del preparato o dell’oggetto
+senza mercurio o l’impiego del preparato o dell’oggetto senza mercurio non è
+finanziariamente sostenibile da un’impresa media ed economicamente sana
+del settore in questione; ed
+
+b.
+
+è fornita la prova che l’impiego del preparato contenente mercurio o
+dell’oggetto contenente mercurio non comporta alcun rischio considerevole
+per la salute umana e l’ambiente.
+
+1.3.3 Domanda
+Nella domanda devono figurare almeno:
+a.
+
+36
+
+indicazioni sullo scopo a cui il preparato contenente mercurio o l’oggetto
+contenente mercurio è destinato e sulla funzione del mercurio o del composto
+di mercurio;
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+b.
+
+indicazioni sul contenuto in massa del mercurio o sull’identità e sul contenuto
+in massa del composto di mercurio nel preparato o nell’oggetto;
+
+c.
+
+indicazioni sulla quantità annua prevista del preparato o sul peso complessivo
+degli oggetti che si intendono immettere sul mercato;
+
+d.
+
+una valutazione dei rischi per la salute umana e per l’ambiente legati
+all’impiego del preparato o dell’oggetto nonché indicazioni sulle necessarie
+misure di protezione;
+
+e.
+
+un’analisi se sussiste il presupposto di cui al numero 1.3.2 lettera a;
+
+f.
+
+una descrizione delle attività di ricerca e di sviluppo svolte al fine di rinunciare all’impiego di mercurio nel preparato o nell’oggetto.
+
+1.4
+Importazione
+1.4.1 Obbligo di autorizzazione
+1 Necessita di un’autorizzazione dell’UFAM chi intende importare a scopi profes-
+
+sionali o commerciali:
+a.
+
+mercurio (n. CAS 7439-97-6);
+
+b.
+
+un preparato con un contenuto in massa di mercurio pari o superiore al 95 per
+cento;
+
+c.
+
+un composto di mercurio non menzionato al numero 1.1 capoverso 1;
+
+d.
+
+una lega di mercurio.
+
+2 Necessita di un’autorizzazione d’importazione secondo il capoverso 1 chi intende
+
+stoccare le sostanze e i preparati ivi menzionati o altri composti di mercurio in un
+deposito doganale aperto, in un deposito di merci di gran consumo o in un deposito
+franco doganale.
+
+1.4.2 Deroga
+Non necessita di un’autorizzazione chi importa:
+
+53
+54
+
+a.
+
+mercurio (n. CAS 7439-97-6) o un preparato con un contenuto in massa di
+mercurio pari o superiore al 95 per cento da uno Stato Parte53 della Convenzione del 10 ottobre 201354 sul mercurio (Convenzione di Minamata), se la
+sostanza o il preparato è destinato a scopi di analisi e ricerca;
+
+b.
+
+un composto di mercurio o una lega di mercurio se la sostanza o il preparato è
+destinato a scopi di analisi e ricerca;
+
+La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch
+> Prodotti chimici > Disposizioni e procedure.
+RS 0.814.82
+
+37
+
+814.81
+c.
+
+Protezione dell’equilibrio ecologico
+
+una sostanza menzionata alla lettera a o b oppure un preparato ivi menzionato
+per essere utilizzato quale sostanza, o in un preparato o in un oggetto, se la
+sostanza, il preparato o l’oggetto è destinato a scopi di analisi e di ricerca.
+
+1.4.3 Presupposti per il rilascio dell’autorizzazione
+Un’autorizzazione d’importazione è rilasciata su domanda se:
+a.
+
+la sostanza o il preparato destinati all’importazione sono previsti per un impiego autorizzato secondo il numero 3;
+
+b.
+
+l’importatore conferma che la sostanza o il preparato destinati all’importazione non sono destinati a essere riesportati in forma chimica modificata o
+meno;
+
+c.
+
+nel caso in cui il Paese di esportazione non è Parte della Convenzione di
+Minamata, all’UFAM è presentata una certificazione del Paese di esportazione secondo la quale il mercurio (n. CAS 7439-97-6) o il preparato con un
+contenuto in massa di mercurio pari o superiore al 95 per cento destinato
+all’esportazione non proviene né dall’estrazione primaria di mercurio né da
+un’industria che produce cloro-alcali.
+
+1.4.4 Domanda
+Nella domanda devono figurare almeno:
+a.
+
+il nome e l’indirizzo del richiedente;
+
+b.
+
+il nome e l’indirizzo dell’esportatore estero;
+
+c.
+
+per ogni sostanza e ogni preparato da importare:
+1. il nome chimico secondo una nomenclatura internazionale riconosciuta,
+2. la voce tariffale secondo gli allegati della legge del 9 ottobre 198655
+sulla tariffa delle dogane (LTD),
+3. il tipo d’impiego,
+4. la quantità prevista per l’importazione in chilogrammi,
+5. la conferma di cui al numero 1.4.3 lettera b;
+
+d.
+
+la certificazione di cui al numero 1.4.3 lettera c.
+
+1.4.5 Decisione
+1 L’UFAM decide entro 30 giorni dalla ricezione della documentazione richiesta.
+
+Attribuisce un numero all’autorizzazione d’importazione.
+2 Un’autorizzazione d’importazione è rilasciata per un periodo limitato a un massimo
+
+di 12 mesi.
+55
+
+38
+
+RS 632.10
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+1.4.6 Obblighi al momento dell’importazione e del conferimento in
+un deposito
+1 La persona soggetta all’obbligo di dichiarazione di cui all’articolo 26 della legge del
+18 marzo 200556 sulle dogane (LD) deve indicare nella dichiarazione doganale:
+
+a.
+
+che l’importazione di mercurio (n. CAS 7439-97-6), di un preparato con un
+contenuto in massa di mercurio pari o superiore al 95 per cento, di un composto di mercurio o di una lega di mercurio è soggetta ad autorizzazione secondo il presente allegato;
+
+b.
+
+il numero dell’autorizzazione d’importazione.
+
+2 Su domanda dell’ufficio doganale la persona soggetta all’obbligo di dichiarazione
+
+deve presentare una copia dell’autorizzazione d’importazione secondo il presente
+allegato.
+3 In caso di stoccaggio in un deposito doganale aperto, in un deposito di merci di gran
+
+consumo o in un deposito franco doganale, il depositario o il depositante devono
+indicare il numero dell’autorizzazione d’importazione in un inventario di tutte le
+merci depositate.
+
+1.4.7 Obbligo di conservazione
+Il detentore dell’autorizzazione d’importazione deve conservarla per un periodo di
+cinque anni.
+
+1.5
+
+Obbligo di notifica
+
+1 Chi importa mercurio (n. CAS 7439-97-6), un preparato con un contenuto in massa
+
+di mercurio pari o superiore al 95 per cento, un composto di mercurio o una lega di
+mercurio e, secondo il numero 1.4.2, non necessita di un’autorizzazione
+d’importazione, deve comunicare all’UFAM ogni anno entro il 30 aprile le quantità
+importate l’anno precedente, suddivise per sostanze e preparati.
+2 Chi fornisce per la prima volta mercurio proveniente da rifiuti trattati in Svizzera o
+
+un composto di mercurio proveniente da rifiuti trattati in Svizzera deve comunicare
+all’UFAM ogni anno entro il 30 aprile le quantità fornite l’anno precedente, suddivise
+per sostanze e per il nome e l’indirizzo dei destinatari.
+
+2
+2.1
+
+Esportazione
+Divieti
+
+È vietata l’esportazione di strumenti di misurazione, interruttori e relè che non
+possono essere immessi sul mercato.
+
+56
+
+RS 631.0
+
+39
+
+814.81
+
+Protezione dell’equilibrio ecologico
+
+2.2
+Autorizzazione d’esportazione
+2.2.1 Obbligo di autorizzazione
+Chi intende esportare mercurio (n. CAS 7439-97-6) o preparati con un contenuto in
+massa di mercurio pari o superiore al 95 per cento destinati all’uso professionale o
+commerciale, o intende trasferirli in un altro Paese da un deposito doganale aperto, da
+un deposito di merci di gran consumo o da un deposito franco doganale, necessita di
+un’autorizzazione dell’UFAM.
+
+2.2.2 Presupposti per il rilascio dell’autorizzazione
+1 Un’autorizzazione
+
+d’esportazione è rilasciata su domanda se il mercurio (n.
+CAS 7439-97-6) o i preparati con un contenuto in massa di mercurio pari o superiore
+al 95 per cento sono destinati, nel Paese di importazione, a scopi di analisi e ricerca e
+se all’UFAM è stata presentata una certificazione del Paese di importazione che
+approva tale importazione.
+
+2 Se l’esportazione è destinata a un Paese che non è Parte57 della Convenzione di
+Minamata, l’autorizzazione d’esportazione è rilasciata solo se è presentata all’UFAM
+una certificazione del Paese di importazione, secondo la quale quest’ultimo ha
+definito misure volte a proteggere la salute umana e l’ambiente per la manipolazione
+del mercurio.
+
+2.2.3 Domanda
+Nella domanda devono figurare almeno:
+a.
+
+il nome e l’indirizzo del richiedente;
+
+b.
+
+i nomi e gli indirizzi degli importatori esteri, suddivisi per Paesi destinatari;
+
+c.
+
+la quantità prevista per l’esportazione in chilogrammi, per importatore e Paese
+destinatario;
+
+d.
+
+la data prevista per la prima esportazione, indicata per Paese destinatario;
+
+e.
+
+la conferma che il mercurio (n. CAS 7439-97-6) o i preparati con un contenuto in massa di mercurio pari o superiore al 95 per cento sono esportati a
+scopi di analisi e ricerca;
+
+f.
+
+le certificazioni di cui al numero 2.2.2 capoversi 1 e 2.
+
+2.2.4 Decisione
+1 L’UFAM decide entro 30 giorni dalla ricezione della documentazione richiesta.
+
+Attribuisce un numero all’autorizzazione d’esportazione.
+
+57
+
+40
+
+La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch
+> Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure.
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+2 L’autorizzazione d’esportazione è rilasciata per un periodo massimo di 12 mesi e
+
+scade di volta in volta al termine dell’anno civile.
+
+2.2.5 Obblighi in caso di esportazione
+1 La persona soggetta all’obbligo di dichiarazione di cui all’articolo 26 della LD deve
+
+indicare nella dichiarazione doganale:
+a.
+
+che l’esportazione di mercurio (n. CAS 7439-97-6) o di un preparato con un
+contenuto in massa di mercurio pari o superiore al 95 per cento è soggetta ad
+autorizzazione secondo il presente allegato;
+
+b.
+
+il numero dell’autorizzazione d’esportazione.
+
+2 Su domanda dell’ufficio doganale la persona soggetta all’obbligo di dichiarazione
+
+deve presentare una copia dell’autorizzazione d’esportazione secondo il presente
+allegato.
+3 Nel caso di uno stoccaggio in un deposito doganale aperto, in un deposito di merci di
+
+gran consumo o in un deposito franco doganale, il depositario o il depositante deve
+indicare il numero dell’autorizzazione d’esportazione in un inventario di tutte le merci
+depositate.
+
+2.2.6 Obbligo di conservazione
+L’esportatore deve conservare l’autorizzazione d’esportazione per un periodo di
+cinque anni.
+
+3
+3.1
+
+Impiego
+Divieti
+
+È vietato l’impiego di:
+a.
+
+mercurio (n. CAS 7439-97-6), composti di mercurio e preparati mercuriali
+per la fabbricazione di:
+1. sostanze, preparati e oggetti contenenti mercurio, nella misura in cui,
+conformemente ai numeri 1.1 capoversi 1–3, 1.2 e 1.3, non possono essere immessi sul mercato,
+2. pile con un tenore di mercurio superiore a 5 mg per kg e loro componenti;
+
+b.
+
+amalgama dentale, se per ragioni mediche è possibile preferire un altro materiale da otturazione;
+
+c.
+
+mercurio (n. CAS 7439-97-6), composti di mercurio e preparati mercuriali
+come sostanze ausiliarie in processi di fabbricazione industriali.
+
+41
+
+814.81
+
+Protezione dell’equilibrio ecologico
+
+3.2
+Deroghe
+3.2.1 Principio
+1 Se il mercurio (n. CAS 7439-97-6), il composto di mercurio o il preparato mercu-
+
+riale non è destinato all’elettrolisi cloroalcalina o alla fabbricazione di acetaldeide,
+cloruro di vinile, metilato o etilato di sodio o potassio, su domanda l’UFAM può,
+d’intesa con l’UFSP, autorizzare deroghe temporanee al divieto di cui al numero 3.1
+lettera c.
+2 È considerata autorizzazione concessa ai sensi del capoverso 1 un’autorizzazione
+basata sul numero 2.2 capoverso 1 del presente allegato nella versione del 1° luglio
+201558.
+
+3.2.2 Presupposti per il rilascio dell’autorizzazione
+È concessa una deroga se:
+a.
+
+per motivi tecnici non è possibile utilizzare sostanze ausiliarie esenti da
+mercurio o l’impiego di queste sostanze ausiliarie non è finanziariamente
+sostenibile da un’impresa media ed economicamente sana del settore in questione; e
+
+b.
 
 la quantità di emissioni di mercurio nell’ambiente è ridotta al minimo e sono
 adottate le necessarie misure volte a proteggere la salute umana e l’ambiente.
 
-2 Una domanda secondo il capoverso 1 deve contenere almeno i seguenti dati:
+3.2.3 Domanda
+Nella domanda devono figurare almeno:
+
+58
+
+42
 
 a.
 
-identità della sostanza ausiliaria contenente mercurio e indicazioni dell’impiego per il quale se ne chiede l’autorizzazione;
+l’identità della sostanza ausiliaria contenente mercurio e indicazioni
+sull’impiego per il quale si chiede l’omologazione della sostanza ausiliaria;
 
 b.
 
@@ -2436,60 +2841,135 @@ del mercurio nell’ambiente e nei rifiuti;
 
 c.
 
-una valutazione dei rischi per la salute umana e per l’ambiente nonché le
-necessarie misure di protezione;
+una valutazione dei rischi per la salute umana e per l’ambiente legati
+all’impiego della sostanza ausiliaria nonché indicazioni sulle necessarie misure di protezione;
 
 d.
 
-un’analisi delle sostanze ausiliarie alternative esenti da mercurio e della fattibilità tecnica ed economica della sostituzione;
+un’analisi se è soddisfatto il presupposto di cui al numero 3.2.2 lettera a;
 
 e.
 
-una descrizione delle attività di ricerca e sviluppo svolte al fine di rinunciare
-all’impiego di sostanze contenenti mercurio.
+una descrizione delle attività di ricerca e di sviluppo svolte al fine di rinunciare all’impiego di sostanze contenenti mercurio.
 
-3 Il capoverso 1 non si applica all’impiego di mercurio (n. CAS 7439-97-6), composti
-
-di mercurio e preparati mercuriali nella fabbricazione di acetaldeide e cloruro di
-vinile.
-
-3
-
-Disposizioni transitorie
-
-1 Il divieto di cui al numero 1.1 capoverso 1 lettera a non si applica agli strumenti di
-
-misurazione contenenti mercurio immessi sul mercato per la prima volta prima del 1°
-settembre 2015.
-2 Il divieto di cui al numero 1.1 capoverso 1 lettera b non si applica all’immissione sul
-
-mercato di sfigmomanometri destinati ad analisi epidemiologiche non ancora concluse al 1° settembre 2015.
-
-36
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+RU 2015 2367
 
 814.81
 
-3 I divieti di cui al numero 1.1 capoversi 4 e 5 non si applicano ai composti del
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-mercurio, ai preparati e agli oggetti contenenti composti del mercurio di cui al numero
-1.1 capoverso 4 immessi sul mercato per la prima volta prima del 10 ottobre 2017.
-4 Mercurio (n. CAS 7439-97-6), composti del mercurio e preparati mercuriali possono
+4
+4.1
 
-essere ancora utilizzati senza l’autorizzazione di cui al numero 2.2 capoverso 1 fino al
-31 dicembre 2017 come sostanze ausiliarie per sintesi chimiche su scala industriale se
-secondo lo stato della tecnica non è disponibile un sostituto senza sostanze ausiliarie
-esenti da mercurio e non sono utilizzate più sostanze ausiliarie contenenti mercurio di
-quanto sia necessario.
+Disposizioni transitorie
+Immissione sul mercato
 
-37
+1 I divieti di cui al numero 1.1 capoversi 1 lettere a–e e 3 non si applicano ai composti
+
+di mercurio nonché ai preparati e agli oggetti contenenti composti di mercurio di cui al
+numero 1.1 capoverso 1 lettere a–e immessi sul mercato per la prima volta prima del
+10 ottobre 2017.
+2 I divieti di cui al numero 1.1 capoversi 1 lettera f e 3 non si applicano ai composti di
+
+mercurio nonché ai preparati e agli oggetti contenenti composti di mercurio di cui al
+numero 1.1 capoverso 1 lettera f immessi sul mercato per la prima volta prima del 1°
+gennaio 2018.
+
+3 Il divieto di cui al numero 1.1 capoverso 2 lettera b non si applica all’immissione sul
+
+mercato di sfigmomanometri destinati ad analisi epidemiologiche non ancora concluse al 1° settembre 2015.
+
+4.2
+
+Esportazione
+
+1 In deroga ai numeri 2.2.1–2.2.2, su domanda l’UFAM autorizza l’esportazione di
+
+mercurio (n. CAS 7439-97-6) importato prima del 1° gennaio 2018 o ottenuto in
+Svizzera da rifiuti contenenti mercurio per le utilizzazioni seguenti fino alle date ivi
+indicate, se gli è presentata una certificazione del Paese di importazione, che approva
+l’importazione:
+Utilizzazione
+
+Data
+
+Fabbricazione di lampade a scarica
+Manutenzione di saldatrici a rulli che funzionano con teste
+contenenti mercurio
+Fabbricazione di capsule di amalgama dentale
+
+31 dicembre 2020
+31 dicembre 2020
+31 dicembre 2027
+
+2 Se l’esportazione è destinata a un Paese che non è Parte59 della Convezione di
+Minamata, l’autorizzazione d’esportazione è rilasciata solo se è presentata all’UFAM
+una certificazione del Paese di importazione, secondo la quale quest’ultimo ha
+definito misure volte a proteggere la salute umana e l’ambiente per la manipolazione
+del mercurio.
+3 Nella domanda devono figurare almeno:
+
+59
+
+a.
+
+il nome e l’indirizzo del richiedente;
+
+b.
+
+il nome e l’indirizzo dell’importatore estero;
+
+c.
+
+il tipo d’impiego;
+
+d.
+
+la quantità prevista per l’esportazione in chilogrammi;
+
+La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch
+> Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure.
+
+43
 
 814.81
 
 Protezione dell’equilibrio ecologico
 
-Allegato 1.851
+e.
+
+una dichiarazione scritta del destinatario, nella quale egli si impegna a utilizzare il mercurio (n. CAS 7439-97-6) per uno degli impieghi menzionati al
+capoverso 1;
+
+f.
+
+le certificazioni di cui ai capoversi 1 e 2.
+
+4 Per la decisione, gli obblighi in caso di esportazione e l’obbligo di conservare i
+
+documenti si applicano i numeri 2.2.4–2.2.6.
+
+5 Il DATEC può prorogare il termine per la fabbricazione di capsule di amalgama
+
+dentale indicato nel capoverso 1. Nel concedere la proroga tiene conto della domanda
+di mercurio per l’uso nell’amalgama dentale nelle Parti alla Convenzione di Minamata, dei provvedimenti volti a ridurre il rilascio di mercurio derivante dall’uso di
+amalgama dentale adottati dalle Parti nonché dello stato dell’attuazione
+dell’abbandono dell’uso di amalgama dentale nell’Unione europea.
+
+4.3
+
+Utilizzazione
+
+Una richiesta basata sul numero 2.2 capoverso 1 conformemente al diritto previgente
+viene valutata secondo il diritto previgente.
+
+44
+
+814.81
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+Allegato 1.860
 (art. 3)
 
 Octilfenolo, nonilfenolo e loro etossilati
@@ -2497,10 +2977,10 @@ Octilfenolo, nonilfenolo e loro etossilati
 
 Divieti
 
-1 È vietata l’immissione sul mercato dei seguenti tipi di prodotto se il loro contenuto in
+1 È vietata l’immissione sul mercato dei seguenti tipi di prodotto se il loro contenuto
 
-massa di octilfenolo (formula bruta C14H22O), nonilfenolo (formula bruta C15H24O) o
-dei loro etossilati è pari o superiore allo 0,1 per cento:
+in massa di octilfenolo (formula bruta C14H22O), nonilfenolo (formula bruta C15H24O)
+o dei loro etossilati è pari o superiore allo 0,1 per cento:
 a.
 
 detersivi per tessili secondo l’allegato 2.1;
@@ -2511,7 +2991,7 @@ prodotti di pulizia secondo l’allegato 2.2;
 
 c.
 
-cosmetici secondo l’articolo 35 dell’ordinanza del 23 novembre 200552 sulle
+cosmetici secondo l’articolo 53 dell’ordinanza del 16 dicembre 201661 sulle
 derrate alimentari e gli oggetti d’uso;
 
 d.
@@ -2540,7 +3020,6 @@ biocidi e prodotti fitosanitari che contengono tali sostanze come sostanze
 ausiliarie per la loro formulazione.
 
 2 È vietato l’impiego di octilfenolo, nonilfenolo e loro etossilati a scopi per i quali
-
 sono impiegati i tipi di prodotti di cui al capoverso 1.
 
 2
@@ -2549,10 +3028,9 @@ Deroghe
 
 I divieti di cui al numero 1 non si applicano:
 
-51
-52
+60
 
-38
+61
 
 a.
 
@@ -2567,23 +3045,23 @@ di octilfenolo o di nonilfenolo, oppure
 la frazione organica è eliminata completamente dall’acqua di processo
 prima del trattamento biologico delle acque di scarico;
 
-Aggiornato dal n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti
-d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n.
-I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5.
-RU 2017 283 art. 94]. Vedi ora l'O del 16 dic. 2016 (RS 817.02).
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
 c.
-
-3
-
-814.81
 
 ai prodotti per la lavorazione dei metalli destinati all’impiego in sistemi
 controllati e chiusi nei quali il liquido detergente è riciclato o incenerito.
+
+Aggiornato dal n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso (RU 2005 5451) e dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5963).
+RS 817.02
+
+45
+
+814.81
+
+3
+
+Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
@@ -2603,6 +3081,7 @@ dal 1° agosto 2008 se contengono octilfenolo o i suoi etossilati.
 come sostanze ausiliarie per la formulazione nei biocidi o nei prodotti fitosanitari la
 cui immissione sul mercato è stata autorizzata prima del 1° agosto 2005 ancora fino
 allo scadere della durata di validità di tale autorizzazione.
+
 3 Il nonilfenolo e i suoi etossilati possono essere impiegati ancora fino al 31 luglio
 
 2006 a scopi per i quali sono impiegati i tipi di prodotti di cui al numero 1 capoverso 1
@@ -2616,13 +3095,12 @@ lettere b–h.
 ausiliarie per la formulazione nei biocidi o nei prodotti fitosanitari conformemente al
 capoverso 2.
 
-39
+46
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
-
-Allegato 1.953
+Allegato 1.962
 (art. 3)
 
 Sostanze con effetti ignifughi
@@ -2653,19 +3131,20 @@ dal fabbricante.
 
 2
 
-53
-
-40
+62
 
 ...
 
 Aggiornato dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161) e dal n. II cpv. 2 dell’O
 del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+47
 
 814.81
-Allegato 1.1054
+
+Protezione dell’equilibrio ecologico
+
+Allegato 1.1063
 (art. 3)
 
 Sostanze cancerogene, mutagene o pericolose per la riproduzione
@@ -2676,14 +3155,12 @@ Divieto
 1 Le
 
 sostanze cancerogene, mutagene o pericolose per la riproduzione di cui
-all’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006 55 nonché le
+all’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006 64 nonché le
 sostanze e i preparati che contengono sostanze di questo tipo non possono essere
-forniti al grande pubblico se il loro contenuto in massa supera il valore soglia determinante di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/200856.
-2 L’Ufficio federale della sanità pubblica (UFSP), d’intesa con l’Ufficio federale
+forniti al grande pubblico se il loro contenuto in massa supera il valore soglia determinante di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/200865.
+2 L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 alle modifiche
 
-dell’ambiente (UFAM) e con la Segreteria di Stato dell’economia (SECO), adegua il
-capoverso 1 alle modifiche dell’allegato XVII appendici 1–6 del regolamento (CE) n.
-1907/2006.
+dell’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006.
 
 2
 
@@ -2691,21 +3168,13 @@ Deroghe
 
 1 Il divieto di cui al numero 1 non si applica a:
 
-54
-
-55
-
-56
-
-57
-
 a.
 
 farmaci;
 
 b.
 
-colori per la pittura artistica;
+colori per la pittura artistica, fatto salvo l’allegato 1.17;
 
 c.
 
@@ -2719,11 +3188,26 @@ combustione mobili o fissi e come combustibili in sistemi chiusi;
 e.
 
 sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento
-(CE) n. 1907/200657 con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
+(CE) n. 1907/200666 con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
+
+2 L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 lettera e alle
+
+modifiche dell’allegato XVII appendice 11 del regolamento (CE) n. 1907/2006.
+
+63
+
+64
+
+65
+
+66
+
+48
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n.
-I dell’O dell’UFSP del 17 nov. 2014 (RU 2014 3891) e dal n. II cpv. 2 dell’O del 1° lug.
-2015, in vigore dal 1° set. 2015 (RU 2015 2367).
+I dell’O dell’UFSP del 17 nov. 2014 (RU 2014 3891), dal n. II cpv. 2 dell’O del 1° lug.
+2015 (RU 2015 2367) e dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017
+5963).
 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la
 restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le
@@ -2739,19 +3223,12 @@ reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1;
 modificato da ultimo dal regolamento (UE) n. 2015/491, GU L 78 del 24.3.2015, pag. 12.
 Cfr. nota al n. 1 cpv. 1.
 
-41
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-Protezione dell’equilibrio ecologico
-
-2 L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 lettera e alle
-
-modifiche dell’allegato XVII appendice 11 del regolamento (CE) n. 1907/2006.
 3 Per le sostanze cancerogene, mutagene e pericolose per la riproduzione contenute in
-
-prodotti cosmetici si applica l’ordinanza del 23 novembre 2005 58 sulle derrate
-alimentari e gli oggetti d’uso.
+prodotti cosmetici si applica l’ordinanza del 16 dicembre 201667 sulle derrate alimentari e gli oggetti d’uso.
 
 3
 
@@ -2760,6 +3237,7 @@ Etichettatura particolare
 1 L’imballaggio di sostanze e preparati che rientrano nel divieto di cui al numero 1
 
 deve recare la seguente indicazione: «A uso esclusivamente commerciale».
+
 2 L’etichetta deve essere scritta in almeno due lingue ufficiali, in modo visibile,
 
 leggibile e indelebile.
@@ -2768,30 +3246,27 @@ leggibile e indelebile.
 
 Disposizione transitoria della modifica del 17 novembre 2014
 
-Le sostanze menzionate negli allegati I e II del regolamento (UE) n. 317/201459
+Le sostanze menzionate negli allegati I e II del regolamento (UE) n. 317/201468
 nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere
 forniti al grande pubblico fino al 31 maggio 2015.
 
-58
+67
+68
 
-59
-
-42
-
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n.
-I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5.
-RU 2017 283 art. 94]. Vedi ora l'O del 16 dic. 2016 (RS 817.02).
+RS 817.02
 Regolamento (UE) n. 317/2014 della Commissione, del 27 marzo 2014, che modifica
 il regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente
 la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche
 (REACH) per quanto riguarda l’allegato XVII (sostanze CMR), GU L 93 del 28.3.2014,
 pag. 24.
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+49
 
 814.81
-Allegato 1.1160
+
+Protezione dell’equilibrio ecologico
+
+Allegato 1.1169
 (art. 3)
 
 Sostanze liquide pericolose
@@ -2800,9 +3275,9 @@ Sostanze liquide pericolose
 Definizione
 
 Sono considerati sostanze o preparati liquidi pericolosi i preparati liquidi con una
-delle caratteristiche di cui all’articolo 2 paragrafo 2 della direttiva 1999/45/CE61 e le
+delle caratteristiche di cui all’articolo 2 paragrafo 2 della direttiva 1999/45/CE70 e le
 sostanze e i preparati liquidi che soddisfano i criteri relativi a una delle seguenti classi
-o categorie di pericolo di cui all’allegato I del regolamento (CE) n. 1272/200862:
+o categorie di pericolo di cui all’allegato I del regolamento (CE) n. 1272/200871:
 a.
 
 classi di pericolo 2.1–2.4, 2.6, 2.7, 2.8 tipi A e B, 2.9, 2.10, 2.12, 2.13 categorie 1 e 2, 2.14 categorie 1 e 2, 2.15 tipi A–F;
@@ -2844,14 +3319,16 @@ giochi o oggetti che, oltre all’uso prestabilito, fungono anche da decorazione
 
 sostanze e i preparati liquidi pericolosi:
 
-60
-61
+69
+70
 
-62
+71
+
+50
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6161).
-Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 mag. 1999,
+Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999,
 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
 amministrative degli Stati membri relative alla classificazione, all’imballaggio e
 all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata
@@ -2859,29 +3336,26 @@ l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag
 I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati
 all’indirizzo http://eur-lex.europa.eu/.
 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
-16 dic. 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze
-e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
-modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato
-l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
+16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
+sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che
+reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
 
-43
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-3
-
-Protezione dell’equilibrio ecologico
 
 a.
 
 che sono classificati come pericolosi se inalati e contrassegnati con la frase
-R 65 secondo l’allegato III della direttiva 67/548/CEE63 o con la frase H304
-secondo l’allegato III del regolamento (CE) n. 1272/200864; e
+R 65 secondo l’allegato III della direttiva 67/548/CEE72 o con la frase H304
+secondo l’allegato III del regolamento (CE) n. 1272/200873; e
 
 b.
 
 che possono essere impiegati come combustibile in lampade ornamentali (oli
 lampanti) e sono destinati al grande pubblico.
+
+3
 
 Etichettatura particolare
 
@@ -2895,7 +3369,9 @@ polmonari potenzialmente fatali».
 
 pubblico devono recare l’indicazione seguente sull’imballaggio: «Anche un solo
 sorso di accendifuoco può causare lesioni polmonari potenzialmente fatali».
-3 L’etichetta deve essere scritta in almeno due lingue ufficiali, ben leggibile e indelebile.
+3 L’etichetta deve essere scritta in almeno due lingue ufficiali, ben leggibile e inde-
+
+lebile.
 
 4
 
@@ -2907,17 +3383,15 @@ H304 e sono destinati al grande pubblico devono essere imballati in un recipient
 e opaco, con una capacità non superiore a un litro.
 2 Le lampade a olio decorative destinate al grande pubblico possono essere immesse
 
-sul mercato solo se conformi alle norma SN EN 14059:200265.
+sul mercato solo se conformi alle norma SN EN 14059:200274.
 
-63
+72
 
-64
-65
+73
+74
 
-44
-
-Direttiva 67/548/CEE del Consiglio, del 27 giu. 1967, concernente il ravvicinamento delle
-disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
+Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento
+delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
 all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag.
 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
 Cfr. nota al n. 1.
@@ -2925,11 +3399,13 @@ La norma è disponibile presso l’Associazione svizzera di normalizzazione (snv
 Bürglistr. 29 8499 Winterthur (www.snv.ch). Può essere consultata gratuitamente
 presso l’UFAM, Worblentalstr. 68, 3063 Ittigen.
 
+51
+
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
-Allegato 1.1266
+Allegato 1.1275
 (art. 3)
 
 Benzene e omologhi
@@ -2959,11 +3435,11 @@ b.
 
 a scopi di analisi e di ricerca.
 
-2 Per le benzine sono fatte salve le disposizioni dell’ordinanza del 16 dicembre 198567
+2 Per le benzine sono fatte salve le disposizioni dell’ordinanza del 16 dicembre 198576
 
 contro l’inquinamento atmosferico.
 
-268
+277
 
 Toluene
 
@@ -2971,22 +3447,22 @@ Sono vietati l’immissione sul mercato e l’impiego di toluene (n. CAS 108-88-
 preparati con un contenuto in massa pari o superiore allo 0,1 per cento di toluene in
 colle e vernici spray destinate alla vendita al pubblico.
 
-66
-67
-68
+75
+76
+77
+
+52
 
 Nuovo testo giusta il n. I 2 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007
 (RU 2007 111).
 RS 814.318.142.1
 In vigore dal 1° set. 2008.
 
-45
-
 814.81
 
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 1.1369
+Allegato 1.1378
 (art. 3)
 
 Nitroaromatici, ammine aromatiche e coloranti azoici
@@ -3046,22 +3522,21 @@ Deroghe
 
 mercato e all’impiego a scopi di analisi e di ricerca.
 
-69
+78
 
-46
+Aggiornato dal n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso (RU 2005 5451) e dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5963).
 
-Aggiornato dal n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti
-d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+53
 
 814.81
 
-2 Per i coloranti azoici impiegati in prodotti tessili e in pelle e che possono emettere
+Protezione dell’equilibrio ecologico
 
+2 Per i coloranti azoici impiegati in prodotti tessili e in pelle e che possono emettere
 sostanze di cui al numero 2 capoverso 1 o altre ammine aromatiche si applica
-l’articolo 42 capoverso 3 dell’ordinanza del 23 novembre 2005 70 sulle derrate
-alimentari e gli oggetti d’uso.
+l’articolo 64 capoverso 2 dell’ordinanza del 16 dicembre 201679 sulle derrate alimentari e gli oggetti d’uso.
 
 4
 
@@ -3069,20 +3544,16 @@ Disposizione transitoria
 
 I divieti di cui al numero 2 capoverso 3 entrano in vigore il 1° agosto 2006.
 
-70
+79
 
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n.
-I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5.
-RU 2017 283 art. 94]. Vedi ora l'O del 16 dic. 2016 (RS 817.02).
+54
 
-47
+RS 817.02
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
-
-Allegato 1.1471
+Allegato 1.1480
 (art. 3)
 
 Composti organostannici
@@ -3092,7 +3563,9 @@ Composti organostannici
 Composti organostannici disostituiti
 Definizioni
 
-1 Sono considerati preparati con composti di dibutilstagno o di diottilstagno i preparati contenenti questi composti e il cui contenuto in massa di stagno è pari o superiore
+1 Sono considerati preparati con composti di dibutilstagno o di diottilstagno i prepa-
+
+rati contenenti questi composti e il cui contenuto in massa di stagno è pari o superiore
 allo 0,1 per cento.
 2 Sono considerati oggetti con composti di dibutilstagno o di diottilstagno gli oggetti
 contenenti questi composti e il cui contenuto in massa di stagno, nell’oggetto intero o
@@ -3118,7 +3591,7 @@ pubblico per i seguenti impieghi:
 
 1.3
 
-Relazione con l’ordinanza del 23 novembre 200572 sulle derrate
+Relazione con l’ordinanza del 16 dicembre 201681 sulle derrate
 alimentari e gli oggetti d’uso
 
 Si applica l’ordinanza sulle derrate alimentari e gli oggetti d’uso per i materiali tessili,
@@ -3128,26 +3601,23 @@ contenenti composti di dibutilstagno e destinati a entrare in contatto con le de
 alimentari nell’ambito della fabbricazione, dell’impiego o dell’imballaggio delle
 stesse.
 
-71
+80
 
-72
+81
 
-48
+Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n.
+II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O del 25 ott. 2017, in vigore
+dal 1° gen. 2018 (RU 2017 5963).
+RS 817.02
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6161). Aggiornato dal n. II cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set.
-2015 (RU 2015 2367).
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n.
-I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5.
-RU 2017 283 art. 94]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
+55
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 2
 2.1
 
-814.81
+Protezione dell’equilibrio ecologico
 
 Composti organostannici trisostituiti
 Definizioni
@@ -3161,8 +3631,7 @@ i biocidi per la protezione dell’acqua non potabile dall’infestazione di org
 b.
 
 i biocidi appartenenti al tipo di prodotto 6 (preservanti per prodotti in scatola)
-di cui all’allegato 10 dell’ordinanza del 18 maggio 2005 73 sui biocidi
-(OBioc);
+di cui all’allegato 10 OBioc82;
 
 c.
 
@@ -3172,6 +3641,7 @@ all’allegato 10 OBioc.
 2 Le vernici antivegetative sono biocidi appartenenti al tipo di prodotto 21 di cui
 
 all’allegato 10 OBioc.
+
 3 Sono considerati oggetti con composti organostannici trisostituiti gli oggetti con-
 
 tenenti questi composti e in cui il contenuto in massa di stagno, negli oggetti interi o in
@@ -3204,22 +3674,13 @@ Deroghe
 1 I divieti di cui al numero 2.2 lettere a e b non si applicano agli scopi di ricerca e
 
 sviluppo.
+
 2 I divieti di cui al numero 2.2 lettera a non si applicano alle pitture e alle lacche in cui
 
 i composti trialchilici o triarilici dello stagno sono legati chimicamente.
 
-73
-
-RS 813.12
-
-49
-
-814.81
-
 3
 3.1
-
-Protezione dell’equilibrio ecologico
 
 Di-µ-ossi-di-n-butilstannio-idrossiborano (DBB)
 Divieti
@@ -3234,7 +3695,17 @@ e
 l’impiego
 di-µ-ossi-di-n-butilstannio-idrossiborano (DBB, n. CAS 75113-37-0).
 
+82
+
+56
+
+RS 813.12
+
 di
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
 
 2 Sono inoltre vietati l’immissione sul mercato e l’impiego di sostanze e preparati con
 
@@ -3261,6 +3732,7 @@ Disposizioni transitorie
 1 Il divieto di cui al numero 1.2 lettera a non si applica a oggetti contenenti composti
 
 di dibutilstagno immessi sul mercato per la prima volta prima del 1° giugno 2013.
+
 2 I seguenti preparati e oggetti contenenti composti di dibutilstagno possono ancora
 
 essere immessi sul mercato fino al 1° gennaio 2015:
@@ -3292,7 +3764,6 @@ tubi, grondaie e guarnizioni esterne per l’acqua piovana, nonché materiale di
 copertura per tetti e facciate.
 
 3 Il divieto di cui al numero 1.2 lettera b non si applica a stampi RTV-2 contenenti
-
 composti di diottilstagno e rivestimenti per pareti e pavimenti, immessi sul mercato
 per la prima volta prima del 1° giugno 2013.
 4 Il divieto di immissione sul mercato di cui al numero 2.2 lettera c non si applica a
@@ -3300,12 +3771,13 @@ per la prima volta prima del 1° giugno 2013.
 oggetti contenenti composti organostannici trisostituiti immessi sul mercato per la
 prima volta prima del 1° giugno 2013.
 
-50
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+57
 
 814.81
-Allegato 1.1574
+
+Protezione dell’equilibrio ecologico
+
+Allegato 1.1583
 (art. 3)
 
 Catrami
@@ -3321,7 +3793,7 @@ Preparati
 
 Valore limite
 
-Leganti per la produzione di rivestimenti come strati di fondazione, 100 mg/kg75
+Leganti per la produzione di rivestimenti come strati di fondazione, 100 mg/kg84
 portanti, leganti e di copertura
 Preparati per il trattamento in superficie di rivestimenti
 
@@ -3337,7 +3809,7 @@ Pitture e lacche
 
 2 Sono considerati piattelli contenenti catrame gli oggetti che servono quale bersaglio
 
-aereo per il tiro sportivo e che contengono più di 30 mg di PAH per chilogrammo76.
+aereo per il tiro sportivo e che contengono più di 30 mg di PAH per chilogrammo85.
 
 2
 
@@ -3345,10 +3817,12 @@ Divieti
 
 E vietata:
 
-74
-75
+83
+84
 
-76
+85
+
+58
 
 a.
 
@@ -3378,11 +3852,7 @@ Pirene (129-00-0), Benzo[a]antracene (56-55-3), Crisene (218-01-9), Benzo[b]fluo
 Indeno[1,2,3-cd]pirene (193-39-5), Dibenzo[a,h]antracene (53-70-3) e
 Benzo[g,h,i]perilene (191-24-2).
 
-51
-
-814.81
-
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 d.
 
@@ -3394,19 +3864,19 @@ l’immissione sul mercato di pitture e lacche contenenti catrame.
 
 3
 
+814.81
+
 Deroghe
 
 1 I divieti di cui al numero 2 non si applicano se la Commissione Europea ha rilasciato
 
 autorizzazioni secondo l’articolo 60 capoverso 1 del regolamento (CE)
-n. 1907/200677.
+n. 1907/200686.
 2 Su richiesta motivata, l’UFAM d’intesa con l’UFSP e la SECO può concedere
 
 deroghe temporanee ai divieti di cui al numero 2 lettere a–c ed e se:
 
-77
-
-52
+86
 
 a.
 
@@ -3421,21 +3891,24 @@ c.
 
 il rischio per la salute e per l’ambiente è limitato a sufficienza.
 
-Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006,
-concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze
-chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e
-il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del
-Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e
-2000/21/CE, GU L 396 del 30 dic. 2006, pag. 1; modificata dal regolamento (CE) n.
-453/2010 della Commissione del 20 mag. 2010, GU L 133 del 31 mag. 2010, pag. 1. I testi
-degli atti giuridici dell’UE citati nel presente allegato possono essere consultati
+Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre
+2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle
+sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche,
+che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del
+Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva
+76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE,
+93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificata dal regolamento
+(CE) n. 453/2010 della Commissione del 20 maggio 2010, GU L 133 del 31.5.2010, pag. 1.
+I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati
 all’indirizzo www.cheminfo.ch.
+
+59
 
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
-Allegato 1.1678
+Allegato 1.1687
 (art. 3)
 
 Perfluorottano sulfonati
@@ -3454,9 +3927,9 @@ Divieti
 
 di sostanze e preparati con un contenuto in massa di PFOS pari o superiore allo 0,001
 per cento.
-2 È vietata l’immissione sul mercato di nuovi oggetti e di loro componenti, se supe-
 
-rano i seguenti valori:
+2 È vietata l’immissione sul mercato di nuovi oggetti e di loro componenti, se superano i seguenti valori:
+
 a.
 
 un contenuto in massa di PFOS superiore allo 0,1 per cento calcolato in relazione alla massa dei diversi componenti strutturali e microstrutturali che
@@ -3464,7 +3937,7 @@ contengono PFOS; oppure
 
 b.
 
-nel caso di tessili o altri materiali rivestiti, più di 1 g PFOS per metro quadrato del materiale rivestito.
+nel caso di tessili o altri materiali rivestiti, più di 1 μg PFOS per metro quadrato del materiale rivestito.
 
 3
 
@@ -3477,7 +3950,9 @@ mercato e all’utilizzazione a scopi di analisi e di ricerca.
 
 sostanze né ai preparati necessari per la loro fabbricazione:
 
-78
+87
+
+60
 
 a.
 
@@ -3499,13 +3974,11 @@ fluidi idraulici per la navigazione aerea;
 Introdotto dal n. I 4 dell’O del 10 dic. 2010 (RU 2011 113). Aggiornato dal n. II cpv. 3
 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
 
-53
-
-814.81
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 4
 
-Protezione dell’equilibrio ecologico
+814.81
 
 Obbligo di notifica
 
@@ -3566,16 +4039,17 @@ agenti imbimenti utilizzati in sistemi controllati di elettroplaccatura e alle s
 ai preparati necessari per la loro fabbricazione, se le emissioni di PFOS nell’ambiente
 sono limitate al minimo.
 
-54
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+61
 
 814.81
-Allegato 1.1779
+
+Protezione dell’equilibrio ecologico
+
+Allegato 1.1788
 (art. 3)
 
 Sostanze di cui all’allegato XIV del regolamento (CE)
-n. 1907/200680
+n. 1907/200689
 1
 
 Divieti
@@ -3591,16 +4065,17 @@ Deroghe
 
 1 I divieti di cui al numero 1 non si applicano all’impiego:
 
-79
+88
 
-80
+89
 
-81
+90
+
+62
 
 a.
 
-come prodotto intermedio secondo l’articolo 2 capoverso 2 lettera j
-dell’ordinanza del 5 giugno 201581 sui prodotti chimici (OPChim);
+come prodotto intermedio secondo l’articolo 2 capoverso 2 lettera j OPChim90;
 
 b.
 
@@ -3651,11 +4126,9 @@ Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la diretti
 regolamento (UE) n. 895/2014, GU L 244 del 19.8.2014, pag. 6.
 RS 813.11
 
-55
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 seguenti proprietà intrinseche: «cancerogena», «mutagena», «pericolosa per
 la riproduzione» o «avente altri effetti gravi sulla salute umana»;
@@ -3667,12 +4140,12 @@ k.
 
 di sostanze presenti in preparati la cui concentrazione è inferiore allo 0,1 per
 cento in massa e incluse nell’elenco di cui al numero 5 sulla base dell’articolo
-57 lettere d, e o f del regolamento (CE) n. 1907/200682;
+57 lettere d, e o f del regolamento (CE) n. 1907/200691;
 
 l.
 
 di sostanze presenti in preparati la cui concentrazione è inferiore ai valori
-soglia di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/200883
+soglia di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/200892
 che determinano la classificazione del preparato come pericoloso e incluse
 nell’elenco di cui al numero 5 non sulla base dell’articolo 57 lettere d, e o f del
 regolamento (CE) n. 1907/2006.
@@ -3696,12 +4169,10 @@ all’articolo 77 OPChim, su richiesta dell’organo di notifica
 l’importatore deve presentare il fascicolo relativo all’autorizzazione inoltrato
 all’Agenzia europea per le sostanze chimiche, nella misura in cui possa procurarselo
 con un onere sopportabile.
+4 D’intesa con l’UFAM, l’UFSP e la SECO, l’organo di notifica può, su domanda
 
-4 D’intesa con l’Ufficio federale dell’ambiente (UFAM), l’Ufficio federale della
-
-sanità pubblica (UFSP) e la Segreteria di Stato dell’economia (SECO), l’organo di
-notifica può, su domanda motivata, concedere altre deroghe temporanee ai divieti di
-cui al numero 1 rilasciando un numero (numero del permesso), se:
+motivata, concedere altre deroghe temporanee ai divieti di cui al numero 1 rilasciando
+un numero (numero del permesso), se:
 a.
 
 il richiedente mette a disposizione le informazioni secondo l’articolo 62
@@ -3712,15 +4183,14 @@ b.
 i requisiti per il rilascio di un’autorizzazione secondo l’articolo 60 paragrafi 2–10 del regolamento (CE) n. 1907/2006 sono soddisfatti per analogia.
 
 4bis D’intesa con gli organi di valutazione dell’UFAM, dell’UFSP e della SECO,
+
 l’organo di notifica può rinunciare, ove appropriato, a presentare determinate informazioni ai sensi del capoverso 4.
 5 Le domande secondo il capoverso 4 devono essere inoltrate almeno 18 mesi prima
-
 della scadenza del periodo transitorio di cui al numero 5 capoverso 1. L’ufficio di
 notifica concede una proroga adeguata del termine se al più tardi 18 mesi dalla
-82
-83
 
-56
+91
+92
 
 Cfr. nota a piè di pagina relativa al titolo del presente allegato.
 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
@@ -3728,9 +4198,11 @@ Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
 sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che
 reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) n. 2015/491, GU L 78 del 24.3.2015, pag. 12.
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+63
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 scadenza del termine del periodo transitorio può essere reso verosimile che la documentazione necessaria non può essere prodotta nel rispetto del termine.
 6 Per gli impieghi per cui la Commissione europea ha rifiutato l’autorizzazione in
@@ -3755,6 +4227,7 @@ sostanza sono autorizzate, in deroga al numero 1.
 
 Internet informazioni sugli impieghi previsti delle sostanze e fissa un termine entro il
 quale gli ambienti interessati possono comunicare informazioni su sostanze o tecnologie alternative.
+
 9 Esso tiene un elenco pubblico, in forma elettronica, delle autorizzazioni di cui al
 
 capoverso 4. L’elenco contiene le seguenti informazioni:
@@ -3805,13 +4278,13 @@ Etichettatura particolare
 Sull’etichetta delle sostanze per le quali è stata concessa un’autorizzazione secondo il
 numero 2 capoverso 2 o 4, nonché dei preparati contenenti tali sostanze deve essere
 riportato il numero dell’autorizzazione o il numero dell’autorizzazione UE.
-57
+64
 
 814.81
 
-5
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Protezione dell’equilibrio ecologico
+5
 
 Elenco delle sostanze di cui al numero 1 e disposizioni transitorie
 
@@ -3886,11 +4359,11 @@ riproduzione
 Usi nel confezionamento primario dei
 medicinali di cui al
 regolamento (CE)
-n. 726/200484, alla
+n. 726/200493, alla
 direttiva 2001/82/
-CE85 e/o alla
+CE94 e/o alla
 direttiva
-2001/83/CE86
+2001/83/CE95
 
 5.
 
@@ -3914,13 +4387,11 @@ direttiva 2001/82/CE
 e/o alla direttiva
 2001/83/CE
 
-84
+93
 
-85
+94
 
-86
-
-58
+95
 
 Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 mar. 2004
 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali
@@ -3928,18 +4399,20 @@ per uso umano e veterinario, e che istituisce l’agenzia europea per i medicina
 del 30.4.2004, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 1235/2010 del
 Parlamento europeo e del Consiglio del 15 dic. 2010, GU L 348 del 31.12.2010,
 pag. 1.
-Direttiva 2001/82/CE del Parlamento europeo e del Consiglio, del 6 nov. 2001, recante un
-codice comunitario relativo ai medicinali veterinari, GU L 311del 28.11.2001, pag. 1;
-modificata l’ultima volta dal regolamento (CE) n. 596/2009 del Parlamento europeo e del
-Consiglio del 18 giu. 2009, GU L 188 del 18.7.2009, pag 14.
-Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 nov. 2001, recante un
-codice comunitario relativo ai medicinali per uso umano, GU L 311del 28.11.2001, pag.
-67; modificata l’ultima volta dalla direttiva 2011/62/UE del Parlamento europeo e del
-Consiglio dell’8 giu. 2011, GU L 174 del 1.7.2011, pag. 74.
+Direttiva 2001/82/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001,
+recante un codice comunitario relativo ai medicinali veterinari, GU L 311del 28.11.2001,
+pag. 1; modificata l’ultima volta dal regolamento (CE) n. 596/2009 del Parlamento europeo
+e del Consiglio del 18 giugno 2009, GU L 188 del 18.7.2009, pag 14.
+Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001,
+recante un codice comunitario relativo ai medicinali per uso umano, GU L 311del
+28.11.2001, pag. 67; modificata l’ultima volta dalla direttiva 2011/62/UE del Parlamento
+europeo e del Consiglio dell’8 giugno 2011, GU L 174 del 1.7.2011, pag. 74.
+
+65
 
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
 N° di Sostanza
 registrazione
@@ -4114,11 +4587,11 @@ Cancerogeno
 21 agosto
 2015
 
-59
+66
 
 814.81
 
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 N° di Sostanza
 registrazione
@@ -4259,13 +4732,13 @@ riproduzione
 
 –
 
-60
-
 (categoria 1B)
+
+67
 
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
 N° di Sostanza
 registrazione
@@ -4324,22 +4797,21 @@ riproduzione
 2 L’UFAM, d’intesa con l’UFSP e la SECO, adegua le disposizioni di cui al capo-
 
 verso 1. Nel far questo tiene conto delle modifiche dell’allegato XIV al regolamento
-(CE) n. 1907/200687 e delle registrazioni nell’allegato 3 OPChim.
+(CE) n. 1907/200696 e delle registrazioni nell’allegato 3 OPChim.
 
-87
+96
+
+68
 
 Cfr. nota a piè di pagina relativa al titolo di questo all.
 
-61
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
-
 Allegato 2
 
 Disposizioni per gruppi di preparati e oggetti
-Allegato 2.188
+Allegato 2.197
 (art. 3)
 
 Detersivi per tessili
@@ -4377,6 +4849,7 @@ gli ammorbidenti.
 2 Non sono considerati detersivi per tessili i prodotti usati in processi speciali di
 
 lavatura e pulizia nella fabbricazione e lavorazione dei tessili.
+
 3 Per ingrediente si intende qualsiasi sostanza chimica, di origine artificiale o naturale,
 
 aggiunta intenzionalmente al detersivo. Ai fini del presente allegato, un profumo, un
@@ -4391,9 +4864,7 @@ Divieti
 
 mercato se contengono:
 
-88
-
-62
+97
 
 a.
 
@@ -4418,9 +4889,11 @@ Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I dell’O
 (RU 2008 561), dal n. 2 dell’all. all’ O del 14 gen. 2009 (RU 2009 401) e dal n. II cpv. 2
 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 
+69
+
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
 e.
 
@@ -4438,10 +4911,10 @@ tensioattivi la cui biodegradabilità finale sia inferiore al 60 per cento (mine
 h.
 
 tensioattivi compresi nell’elenco di cui all’allegato VI del regolamento (CE)
-n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 200489, sui
+n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 200498, sui
 detergenti:
 Nome (Nomenclatura
-IUPAC90)
+IUPAC99)
 
 N. EINECS o
 N. ELINCS
@@ -4453,6 +4926,7 @@ Limitazioni
 2 L’UFAM adegua le disposizioni di cui al capoverso 1 lettera h alle modifiche del
 
 regolamento (CE) n. 648/2004.
+
 3 I metodi di verifica e di analisi sono disciplinati dagli allegati II, III e VIII del
 
 regolamento (CE) n. 648/2004.
@@ -4465,9 +4939,11 @@ Etichettatura particolare
 
 loro contenuto in massa è superiore allo 0,2 per cento:
 
-89
+98
 
-90
+99
+
+70
 
 a.
 
@@ -4509,17 +4985,13 @@ j.
 
 EDTA (n. CAS 60-00-4) e i suoi sali;
 GU L 104 dell’8/4/2004, p. 1, modificata da ultimo dal regolamento (CE) n. 907/2006 della
-Commissione, del 20 giu. 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici
+Commissione, del 20 giugno 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici
 dell’UE citati nel presente allegato possono essere ordinati contro pagamento presso
 l’Organo di notifica per i prodotti chimici, 3003 Berna, possono essere visionati
 gratuitamente oppure consultati al seguente sito Internet: www.cheminfo.ch
 International Union of Pure and Applied Chemistry.
 
-63
-
-814.81
-
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 k.
 
@@ -4528,6 +5000,8 @@ acido nitrilotriacetico (NTA, n. CAS 139-13-9) e i suoi sali;
 l.
 
 saponi;
+
+814.81
 
 m. zeoliti;
 n.
@@ -4576,41 +5050,41 @@ e.
 
 le sostanze odorose.
 
-3bis Se esiste una definizione INCI91, i conservanti devono essere indicati secondo tale
+3bis Se esiste una definizione INCI100, i conservanti devono essere indicati secondo
 
-definizione.
+tale definizione.
+
 4 Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67 oppure
 da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n.
-1223/200992 sono aggiunte in concentrazione superiore allo 0,01 per cento del peso,
+1223/2009101 sono aggiunte in concentrazione superiore allo 0,01 per cento del peso,
 esse devono essere indicate secondo la nomenclatura contemplata nel regolamento.
 4bis Per i detersivi per tessili occorre indicare il nome del prodotto nonché il nome,
+
 l’indirizzo e il numero di telefono del fabbricante. Se il detersivo per tessili è importato da uno Stato membro dello SEE è possibile indicare il nome, l’indirizzo e il
 numero di telefono del responsabile per la prima immissione sul mercato nello SEE.
 Ciò non si applica all’importazione di detersivi per tessili pericolosi ai sensi
-dell’articolo 3 dell’ordinanza del 5 giugno 201593 sui prodotti chimici (OPChim) che
-sono destinati al grande pubblico.
+dell’articolo 3 OPChim102 che sono destinati al grande pubblico.
 5 Per i detersivi per tessili devono essere indicati l’indirizzo postale, l’indirizzo
 e-mail, se disponibile, e il numero di telefono ai quali si può richiedere la scheda dei
 dati relativi agli ingredienti di cui al numero 5.
 6 Le indicazioni sono da apporre sull’imballaggio. Se il detersivo per tessili è fornito
 
 per un impiego professionale o commerciale, le stesse indicazioni possono essere
-91
-92
 
-93
-
-64
+100
+101
 
 International Nomenclature of Cosmetic Ingredients.
 Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del
 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato
 da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
-RS 813.11
+102 RS 813.11
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+71
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 comunicate in un’altra forma appropriata (ad es. mediante schede tecniche dei dati o
 schede dei dati di sicurezza).
@@ -4625,9 +5099,8 @@ Istruzioni per l’uso
 1 Nelle istruzioni per l’uso dei detersivi forniti al grande pubblico, il dosaggio deve
 
 essere indicato in unità SI (millilitri o grammi).
-2 Un dosaggio dipendente dalla durezza dell’acqua deve essere adeguato alle grada-
 
-zioni di durezza totale, ovvero dolce, media (25° df = 2.5 mmol CaCO3/l) e dura.
+2 Un dosaggio dipendente dalla durezza dell’acqua deve essere adeguato alle gradazioni di durezza totale, ovvero dolce, media (25° df = 2.5 mmol CaCO3/l) e dura.
 
 5
 
@@ -4640,12 +5113,16 @@ l’esecuzione secondo l’articolo 13 una scheda dei dati relativi agli ingredi
 2 Su domanda, inoltre, i fabbricanti devono fornire immediatamente e gratuitamente,
 
 per scopi medici, la scheda dei dati relativi agli ingredienti ai medici e al loro personale ausiliario, i quali sono vincolati al segreto professionale.
+
 3 I medici e il loro personale ausiliario secondo il capoverso 2 devono trattare in modo
 
 confidenziale i dati loro forniti e possono utilizzarli esclusivamente per scopi medici.
+
 4 La scheda dei dati relativi agli ingredienti deve contenere le seguenti indicazioni:
 
-94
+103
+
+72
 
 a.
 
@@ -4669,18 +5146,16 @@ peso, secondo la suddivisione seguente:
 d.
 
 per ogni ingrediente devono essere indicate la denominazione chimica o
-IUPAC, il numero CAS e, se disponibili, la definizione INCI94 e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non
+IUPAC, il numero CAS e, se disponibili, la definizione INCI103 e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non
 sono considerate ingredienti.
 
 International Nomenclature of Cosmetic Ingredients.
 
-65
-
 814.81
 
-6
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Protezione dell’equilibrio ecologico
+6
 
 Deroghe
 
@@ -4688,14 +5163,12 @@ Deroghe
 
 tessili se essi sono solo ulteriormente lavorati o diversamente imballati in Svizzera e
 riesportati nella loro totalità.
+
 2 Il numero 2 capoverso 1 lettere e–h non si applica ai tensioattivi che sono principi
 
-attivi di disinfettanti omologati secondo l’ordinanza del 18 maggio 200595 sui biocidi
-(OBioc). Inoltre, per tali disinfettanti non si applicano i numeri 4 e 5.
-
-3 Il divieto di cui al numero 2 capoverso 1 lettera g non si applica ai seguenti ten-
-
-sioattivi figuranti nell’elenco dell’allegato V del regolamento (CE) n. 648/2004:
+attivi di disinfettanti omologati secondo l’OBioc104. Inoltre, per tali disinfettanti non
+si applicano i numeri 4 e 5.
+3 Il divieto di cui al numero 2 capoverso 1 lettera g non si applica ai seguenti tensioattivi figuranti nell’elenco dell’allegato V del regolamento (CE) n. 648/2004:
 Nome (Nomenclatura
 IUPAC)
 
@@ -4706,11 +5179,8 @@ N. CAS
 
 Limitazioni
 
-4 L’UFAM adegua le disposizioni di cui al capoverso 3 alle modifiche del regola-
-
-mento (CE) n. 648/2004.
+4 L’UFAM adegua le disposizioni di cui al capoverso 3 alle modifiche del regolamento (CE) n. 648/2004.
 5 In seguito a una domanda motivata, l’UFAM può ammettere altre deroghe al divieto
-
 di cui al numero 2 capoverso 1 lettera g per tensioattivi che non sono elencati negli
 allegati V o VI del regolamento (CE) n. 648/2004 se essi sono utilizzati in detersivi
 per tessili impiegati esclusivamente per usi non domestici. In tale ambito tiene conto
@@ -4739,23 +5209,24 @@ le disposizioni concernenti la scheda dei dati di cui al numero 5.
 lettera g e che erano già sul mercato prima dell’8 ottobre 2005 possono continuare ad
 essere fabbricati per uso privato o immessi sul mercato al massimo fino al 7 ottobre
 2007.
+
 3 A partire dall’8 ottobre 2007, i detersivi per tessili di cui al capoverso 2 possono
 
 essere fabbricati per uso privato o immessi sul mercato solo se all’UFAM:
 a.
 
-95
-
-66
+104
 
 è stata fornita la prova che, prima di quella data, è stata presentata in uno Stato
 membro dell’UE una domanda di deroga relativa al campo d’impiego in
 
 RS 813.12
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+73
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 questione secondo la procedura fissata dal regolamento (CE) n. 648/2004;
 oppure
@@ -4767,13 +5238,12 @@ b.
 
 tente non decide in merito alla richiesta di approvazione di una deroga.
 
-67
+74
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
-
-Allegato 2.296
+Allegato 2.2105
 (art. 3)
 
 Prodotti di pulizia e disodorizzanti
@@ -4852,9 +5322,7 @@ Divieti
 
 mercato se contengono:
 
-96
-
-68
+105
 
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I dell’O del 13 feb. 2008
 (RU 2008 561), dal n. 2 dell’all. all’ O del 14 gen. 2009 (RU 2009 401), dal n. I dell’O
@@ -4863,9 +5331,11 @@ dell’UFAM del 19 ott. 2009 (RU 2009 5429), dal n. I 6 dell’O del 10 dic. 201
 1° lug. 2015, in vigore dal 1° set. 2016 (RU 2015 2367). Correzione del 20 giu. 2017
 (RU 2017 3541).
 
+75
+
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
 a.
 
@@ -4895,20 +5365,22 @@ tensioattivi la cui biodegradabilità finale è inferiore al 60 per cento (miner
 f.
 
 tensioattivi figuranti nell’elenco dell’allegato VI del regolamento (CE)
-n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 200497, sui
-detergenti:
+n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004106,
+sui detergenti:
 Nome (Nomen- N. EINECS o
 clatura
 N. ELINCS
-IUPAC98)
+IUPAC107)
 
 N. CAS
 
 Limitazioni
 
 1bis I detersivi per lavastoviglie domestiche non possono essere immessi sul mercato
+
 se il loro contenuto complessivo in massa di fosforo è pari o superiore allo 0,3 per
 cento del dosaggio standard secondo il numero 4 capoverso 1.
+
 2 L’UFAM adegua le disposizioni di cui al capoverso 1 lettera f alle modifiche del
 
 regolamento (CE) n. 648/2004.
@@ -4922,22 +5394,20 @@ essere immessi sul mercato se il loro contenuto in massa di 1,4 diclorobenzene (
 CAS 106-46-7) è pari o superiore all’1 per cento.
 5 L’impiego di 1,4-diclorobenzene per scopi di cui al capoverso 4 è vietato.
 
-97
-
-98
+106
 
 GU L 104 dell’8/4/2004, pag. 1, modificato da ultimo dal regolamento (CE) n. 551/2009
-della Commissione, del 25 giu. 2009 (GU L 164 del 26/6/2009, pag. 3). I testi degli atti
+della Commissione, del 25 giugno 2009 (GU L 164 del 26.6.2009, pag. 3). I testi degli atti
 giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento o
 visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna,
 oppure consultati al sito internet www.cheminfo.ch.
-International Union of Pure and Applied Chemistry.
+107 International Union of Pure and Applied Chemistry.
 
-69
+76
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 Etichettatura particolare
 
@@ -5049,36 +5519,38 @@ d.
 
 le sostanze odorose.
 
-3bis Se esiste una definizione INCI,99 i conservanti devono essere indicati secondo
-tale definizione.
-99
+3bis Se esiste una definizione INCI108, i conservanti devono essere indicati secondo
 
-70
+tale definizione.
+108
 
 International Nomenclature of Cosmetic Ingredients.
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+77
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 4 Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67, oppure
 
 da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n.
-1223/2009100 sono aggiunte in concentrazione superiore allo 0,01 per cento del peso,
+1223/2009109 sono aggiunte in concentrazione superiore allo 0,01 per cento del peso,
 esse devono essere indicate secondo la nomenclatura contemplata nel regolamento.
+
 4bis Per i prodotti di pulizia occorre indicare il nome del prodotto nonché il nome,
 
 l’indirizzo e il numero di telefono del fabbricante. Se il prodotto di pulizia è importato
 da uno Stato membro dello SEE è possibile indicare il nome, l’indirizzo e il numero di
 telefono dell’operatore economico responsabile per la prima immissione sul mercato
 nello SEE. Ciò non si applica all’importazione di prodotti di pulizia pericolosi ai sensi
-dell’articolo 3 dell’ordinanza del 5 giugno 2015101 sui prodotti chimici (OPChim)
-che sono destinati al grande pubblico.
+dell’articolo 3 OPChim110 che sono destinati al grande pubblico.
 5 Per i prodotti di pulizia devono essere indicati l’indirizzo postale, l’indirizzo e-mail,
+
 se disponibile, e il numero di telefono ai quali si può richiedere la scheda dei dati
 relativi agli ingredienti di cui al numero 5.
-6 Le indicazioni sono da apporre sull’imballaggio. Se il prodotto di pulizia è fornito
 
+6 Le indicazioni sono da apporre sull’imballaggio. Se il prodotto di pulizia è fornito
 per un impiego professionale o commerciale, le stesse indicazioni possono essere
 comunicate in un’altra forma appropriata (ad es. mediante schede tecniche dei dati o
 schede dei dati di sicurezza).
@@ -5096,6 +5568,7 @@ standard deve essere indicato in grammi o millilitri o in quantità di pastiglie
 per 12 coperti colma; se il dosaggio dipende dalla durezza dell’acqua, le istruzioni
 devono essere completate con le indicazioni relative alle gradazioni di durezza
 morbida, media e dura.
+
 2 Le indicazioni secondo il capoverso 1 devono essere scritte sulla confezione in
 
 almeno una lingua ufficiale, ben leggibile e in modo duraturo.
@@ -5108,23 +5581,23 @@ Scheda dei dati relativi agli ingredienti
 
 all’organo di notifica (art. 77 OPChim) e all’autorità cantonale competente per
 l’esecuzione secondo l’articolo 13 una scheda dei dati relativi agli ingredienti.
+2 Su domanda, inoltre, i fabbricanti devono fornire immediatamente e gratuitamente,
 
-100
+per scopi medici, la scheda dei dati relativi agli ingredienti ai medici e al loro personale ausiliario, i quali sono vincolati al segreto professionale.
+
+109
 
 Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del
 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato
 da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
-101 RS 813.11
+110 RS 813.11
 
-71
+78
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-Protezione dell’equilibrio ecologico
-
-2 Su domanda, inoltre, i fabbricanti devono fornire immediatamente e gratuitamente,
-
-per scopi medici, la scheda dei dati relativi agli ingredienti ai medici e al loro personale ausiliario, i quali sono vincolati al segreto professionale.
 3 I medici e il loro personale ausiliario secondo il capoverso 2 devono trattare in modo
 
 confidenziale i dati loro forniti e possono utilizzarli esclusivamente per scopi medici.
@@ -5152,7 +5625,7 @@ peso, secondo la suddivisione seguente:
 d.
 
 per ogni ingrediente devono essere indicate la denominazione chimica o
-IUPAC, il numero CAS e, se disponibili, la definizione INCI102 e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non
+IUPAC, il numero CAS e, se disponibili, la definizione INCI111 e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non
 sono considerate ingredienti.
 
 6
@@ -5177,26 +5650,26 @@ necessarie per lo scopo perseguito.
 
 3 Il numero 2 capoverso 1 lettere c–f non si applica ai tensioattivi che sono principi
 
-attivi di disinfettanti omologati secondo l’OBioc103 o che soddisfano i requisiti fissati
-dall’ordinanza del 17 ottobre 2001104 relativa ai dispositivi medici. Inoltre, per tali
+attivi di disinfettanti omologati secondo l’OBioc112 o che soddisfano i requisiti fissati
+dall’ordinanza del 17 ottobre 2001113 relativa ai dispositivi medici. Inoltre, per tali
 disinfettanti non si applicano i numeri 4 e 5.
 4 Il divieto di cui al numero 2 capoverso 1 lettera e non si applica ai seguenti ten-
 
 sioattivi figuranti nell’elenco dell’allegato V del regolamento (CE) n. 648/2004:
 
-102
-103
-104
-
-72
+111
+112
+113
 
 International Nomenclature of Cosmetic Ingredients.
 RS 813.12
 RS 812.213
 
+79
+
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
 Nome (Nomenclatura
 IUPAC)
@@ -5222,11 +5695,8 @@ industriali fino al
 (CIP)
 – pulizia dei metalli
 
-5 L’UFAM adegua le disposizioni di cui al capoverso 4 alle modifiche del regola-
-
-mento (CE) n. 648/2004.
+5 L’UFAM adegua le disposizioni di cui al capoverso 4 alle modifiche del regolamento (CE) n. 648/2004.
 6 In seguito a una domanda motivata, l’UFAM può ammettere altre deroghe al divieto
-
 di cui al numero 2 capoverso 1 lettera e per tensioattivi che non sono elencati negli
 allegati V o VI del regolamento (CE) n. 648/2004. In tale ambito tiene conto dei criteri
 stabiliti nell’allegato IV del regolamento (CE) n. 648/2004.
@@ -5254,6 +5724,7 @@ le disposizioni concernenti la scheda dei dati di cui al numero 5.
 lettera e, e che erano già sul mercato prima dell’8 ottobre 2005, possono continuare ad
 essere fabbricati per uso privato o immessi sul mercato al massimo fino al 7 ottobre
 2007.
+
 3 A partire dall’8 ottobre 2007, i prodotti di pulizia di cui al capoverso 2 possono
 
 essere fabbricati per uso privato o immessi sul mercato solo se all’UFAM:
@@ -5271,16 +5742,17 @@ b.
 4 Le disposizioni di cui ai capoversi 2 e 3 si applicano solo finché l’autorità compe-
 
 tente non decide in merito alla richiesta di approvazione di una deroga.
+
 5 Il divieto di cui al numero 2 capoverso 1bis e gli obblighi di cui al numero 4 capo-
 
 verso 1 non si applicano ai detersivi per lavastoviglie domestiche immessi sul mercato
 la prima volta prima del 1° gennaio 2017.
 
-73
+80
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 6 Nelle istruzioni per l’uso dei detersivi per lavastoviglie domestiche immessi sul
 
@@ -5288,12 +5760,13 @@ mercato secondo il capoverso 5, il dosaggio deve essere indicato in modo tale ch
 rispettando dette istruzioni, non si impieghino più di 2,5 g di fosforo per ciclo di
 lavaggio.
 
-74
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+81
 
 814.81
-Allegato 2.3105
+
+Protezione dell’equilibrio ecologico
+
+Allegato 2.3114
 (art. 3)
 
 Solventi
@@ -5329,8 +5802,8 @@ Etichettatura particolare
 
 impiegate come vernici a spruzzo e destinate al grande pubblico devono essere munite
 di un’etichetta con la dicitura: «Non utilizzare in dispositivi di verniciatura a spruzzo».
-2 La dicitura di cui al capoverso 1 deve essere scritta in almeno due lingue ufficiali, in
 
+2 La dicitura di cui al capoverso 1 deve essere scritta in almeno due lingue ufficiali, in
 modo visibile, leggibile e indelebile.
 
 2
@@ -5346,20 +5819,19 @@ devono essere muniti di un’etichetta con la dicitura: «Questo prodotto non pu
 utilizzato in condizioni di scarsa ventilazione. – Questo prodotto non può essere
 utilizzato per la posa di moquette».
 
-105
+114
+
+82
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012, salvo i n.
 1.1 e 3.1 cpv. 1 lett. a, in vigore dal 1° giu. 2013, i n. 1.2 e 2, in vigore dal 1° dic. 2013, i n.
 3.1 cpv. 1 lett. b, cpv. 2 e 3.2, in vigore dal 1° dic. 2014 (RU 2012 6161).
 
-75
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-Protezione dell’equilibrio ecologico
-
 2 La dicitura di cui al capoverso 1 deve essere scritta in almeno due lingue ufficiali, in
-
 modo visibile, leggibile e indelebile.
 
 2.2
@@ -5390,6 +5862,7 @@ sono destinati all’impiego a titolo professionale o commerciale al di fuori di
 impianti industriali.
 
 2 È vietato l’impiego, a scopi professionali o commerciali al di fuori di impianti
+
 industriali, di svernicianti con un contenuto in massa di diclorometano pari o superiore allo 0,1 per cento.
 
 3.2
@@ -5406,7 +5879,6 @@ dell’Unione europea. Verificare dove ne sia autorizzato l’impiego».
 Svizzera possono essere muniti di un’etichetta con la dicitura: «Solo per impiego
 industriale».
 3 La dicitura di cui ai capoversi 1 e 2 deve essere scritta in almeno due lingue ufficiali,
-
 in modo visibile, leggibile e indelebile.
 
 4
@@ -5419,14 +5891,14 @@ Divieti
 Sono vietati:
 a.
 
-76
-
 la fabbricazione, l’immissione sul mercato, l’importazione per scopi privati e
 l’impiego per scopi di pulitura, dissoluzione, emulsione o sospensione sia di
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+83
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 sostanze che impoveriscono lo strato di ozono (allegato 1.4) o di sostanze
 stabili nell’aria (allegato 1.5) sia di preparati che contengono tali sostanze;
@@ -5445,7 +5917,7 @@ Deroghe
 
 ai preparati contenenti sostanze stabili nell’aria che sono impiegati in impianti per il
 trattamento delle superfici secondo l’allegato 2 numero 87 dell’ordinanza del
-16 dicembre 1985106 contro l’inquinamento atmosferico.
+16 dicembre 1985115 contro l’inquinamento atmosferico.
 2 Su domanda motivata, l’UFAM può concedere deroghe temporanee ai divieti di cui
 
 al numero 4.1 per altri impieghi se:
@@ -5491,18 +5963,18 @@ la quantità di sostanze stabili nell’aria, in kg.
 
 modo visibile, leggibile e indelebile.
 
-106
+115
+
+84
 
 RS 814.318.142.1
 
-77
-
-814.81
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 5
 5.1
 
-Protezione dell’equilibrio ecologico
+814.81
 
 Utilizzazione di rifiuti di solventi alogenati
 Definizioni
@@ -5565,6 +6037,7 @@ con altri rifiuti, sostanze, preparati o oggetti.
 2 Il divieto di cui al capoverso 1 lettera b non si applica a chi non impiega annual-
 
 mente più di 20 litri di una sostanza di cui al numero 5.1.
+
 3 I divieti di cui al capoverso 1 non si applicano a chi ricicla o incenerisce corretta-
 
 mente per proprio conto i rifiuti di solventi alogenati.
@@ -5584,9 +6057,6 @@ Riciclaggio
 
 Il Cantone può esigere dal detentore di rifiuti di solventi alogenati e dalle ditte che
 accettano tali rifiuti per smaltirli:
-
-78
-
 a.
 
 che accertino se esistono possibilità di riciclaggio o se è possibile crearle;
@@ -5594,24 +6064,24 @@ che accertino se esistono possibilità di riciclaggio o se è possibile crearle;
 b.
 
 che informino il Cantone sui risultati dei loro accertamenti;
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
-c.
+85
 
 814.81
+c.
+
+86
+
+Protezione dell’equilibrio ecologico
 
 che provvedano al riciclaggio di tali rifiuti se ciò è tecnicamente possibile e
 sopportabile sotto il profilo economico e non causa un consumo di energia
 sproporzionato.
 
-79
-
 814.81
 
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 2.4107
+Allegato 2.4116
 (art. 3)
 
 Biocidi
@@ -5623,7 +6093,8 @@ Definizioni
 
 1 I prodotti per la protezione del legno sono biocidi appartenenti al tipo di prodotto 8
 
-di cui all’allegato 10 dell’OBioc108.
+di cui all’allegato 10 dell’OBioc117.
+
 2 Sono considerate oli di catrame in particolare le seguenti sostanze:
 
 a.
@@ -5678,7 +6149,10 @@ b.
 
 oli di catrame.
 
-2 Sono vietati la fornitura e l’impiego di legname trattato con prodotti per la protezione del legno contenenti olio di catrame.
+2 Sono vietati la fornitura e l’impiego di legname trattato con prodotti per la prote-
+
+zione del legno contenenti olio di catrame.
+
 3 Il legname trattato con prodotti per la protezione del legno e gli oggetti contenenti
 
 tale legname possono essere importati a scopi professionali o commerciali soltanto se
@@ -5686,25 +6160,24 @@ ogni sostanza attiva contenuta nel prodotto per la protezione figura come tipo d
 prodotto 8:
 a.
 
-107
-
 nella lista delle sostanze attive notificate secondo l’articolo 9 capoverso 1
 lettera d in combinato disposto con i capoversi 2 lettera b e 3 OBioc; o
+
+116
 
 Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7
 nov. 2012 (RU 2012 6161), dal n. II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367) e dal n.
 2 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-108 RS 813.12
+117 RS 813.12
 
-80
+87
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
+814.81
 b.
 
 1.3
 
-814.81
+Protezione dell’equilibrio ecologico
 
 nell’allegato 1 lista I oppure nell’allegato 2 lista IA OBioc e nelle condizioni
 ivi stabilite.
@@ -5729,6 +6202,7 @@ contengono almeno 20 litri.
 2 I divieti di cui al numero 1.2 capoverso 2 non si applicano alle traversine che
 
 un’impresa ferroviaria fornisce a un’altra per l’impiego in binari ferroviari.
+
 3 I divieti di cui al numero 1.2 capoverso 2 non si applicano inoltre al legname che:
 
 a.
@@ -5752,22 +6226,23 @@ consultato gli uffici federali interessati, l’UFAM emana delle raccomandazioni
 
 legname se esso è solo ulteriormente lavorato o diversamente imballato in Svizzera e
 riesportato nella sua totalità.
-5 L’organo di notifica (art. 77 dell’O del 5 giu. 2015109 sui prodotti chimici) può
 
-concedere deroghe dal divieto di cui al numero 1.2 capoverso 3. Tale decisione è presa
-d’intesa con i servizi di valutazione competenti definiti nell’articolo 52 OBioc.
+5 L’organo di notifica (art. 77 OPChim118) può concedere deroghe dal divieto di cui al
 
-109
+numero 1.2 capoverso 3. Tale decisione è presa d’intesa con i servizi di valutazione
+competenti definiti nell’articolo 52 OBioc.
+
+118
+
+88
 
 RS 813.11
 
-81
-
-814.81
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 1.4
 
-Protezione dell’equilibrio ecologico
+814.81
 
 Impiego in zone di protezione delle acque sotterranee
 
@@ -5815,13 +6290,13 @@ Divieti
 1 È vietato immettere sul mercato o impiegare, in pitture e lacche nonché per l’acqua
 
 non potabile prodotti di protezione che contengono arsenico o composti dell’arsenico.
+
 2 Per i prodotti di protezione in pitture e lacche nonché per l’acqua non potabile
 
 contenenti composti trialchilici o triarilici dello stagno si applicano le disposizioni
 dell’allegato 1.14.
-3 Sono vietate la fabbricazione e l’immissione sul mercato di oggetti o di loro com-
 
-ponenti il cui contenuto di dimetilfumarato (n. CAS 624-49-7) supera 0,1 mg per
+3 Sono vietate la fabbricazione e l’immissione sul mercato di oggetti o di loro componenti il cui contenuto di dimetilfumarato (n. CAS 624-49-7) supera 0,1 mg per
 chilogrammo.
 
 3
@@ -5833,13 +6308,13 @@ Definizione
 I rodenticidi sono biocidi appartenenti al tipo di prodotto 14 di cui all’allegato 10
 OBioc.
 
-82
+89
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 3.2
 
-814.81
+Protezione dell’equilibrio ecologico
 
 Divieto
 
@@ -5873,7 +6348,6 @@ Divieti
 
 vietato immettere sul mercato e impiegare vernici antivegetative contenenti
 composti dell’arsenico.
-
 2 Per le vernici antivegetative contenenti composti trialchilici o triarilici dello stagno
 
 si applicano le disposizioni dell’allegato 1.14.
@@ -5886,6 +6360,7 @@ Obbligo di riconsegna
 
 smaltire a una persona tenuta a riprenderli o a un centro di raccolta appositamente
 designato.
+
 2 Le piccole quantità di biocidi vengono riprese gratuitamente.
 
 6
@@ -5908,13 +6383,12 @@ requisiti elencati nel numero 1.3 capoverso 1 lettera a, può essere impiegato n
 d’impiego menzionati nel numero 1.3 capoverso 3 lettera b se è stato fornito entro il
 30 giugno 2005 e la cui utilizzazione è prevista entro il 31 dicembre 2011.
 
-83
+90
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
-
-Allegato 2.5110
+Allegato 2.5119
 (art. 3)
 
 Prodotti fitosanitari
@@ -5947,12 +6421,12 @@ e.
 
 nelle acque superficiali e in una striscia di 3 metri di larghezza lungo le rive
 delle stesse; nel caso di corsi d’acqua per i quali è stato stabilito uno spazio
-riservato ai corsi d’acqua giusta l’articolo 41a OPAc 111 oppure, in virtù
+riservato ai corsi d’acqua giusta l’articolo 41a OPAc 120 oppure, in virtù
 dell’articolo 41a capoverso 5 OPAc, si è rinunciato espressamente a stabilire
 uno spazio riservato ai corsi d’acqua, la striscia viene misurata a partire dalla
 linea di sponda e per gli altri corsi d’acqua nonché per le acque stagnanti a
 partire dal ciglio della scarpata conformemente al Promemoria sulla corretta
-misurazione e gestione delle fasce tampone KIP/PIOCH 2009112;
+misurazione e gestione delle fasce tampone KIP/PIOCH 2009121;
 
 f.
 
@@ -5963,8 +6437,8 @@ g.
 su e lungo binari ferroviari nelle zone S2 e Sh di protezione delle acque sotterranee.
 
 2 I prodotti fitosanitari destinati a distruggere piante o parti di piante indesiderate o a
-
 influenzare la crescita indesiderata delle piante non possono inoltre essere impiegati:
+
 a.
 
 su tetti e terrazze;
@@ -5983,23 +6457,23 @@ su scarpate e strisce verdi lungo le strade e i binari ferroviari.
 
 3 L’impiego di prodotti fitosanitari nelle zone S2 e Sh di protezione delle acque
 
-sotterranee è disciplinato dall’ordinanza del 12 maggio 2010113 sui prodotti fitosanitari.
+sotterranee è disciplinato dall’ordinanza del 12 maggio 2010122 sui prodotti fitosanitari.
 
-110
+119
 
 Aggiornato dal n. I 3 dell’O del 29 giu. 2011 (RU 2011 3379), dal n. II cpv. 3 dell’O del 7
 nov. 2012 (RU 2012 6161), dal n. 1 dall’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti
-(RU 2013 4145) ) e dal n. 2 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU
-2015 4791).
-111 RS 814.201
-112 Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
-113 RS 916.161
+(RU 2013 4145) ) e dal n. 2 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4791).
+120 RS 814.201
+121 Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
+122 RS 916.161
 
-84
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+91
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 4 Per l’impiego di prodotti fitosanitari nei settori di alimentazione Zu e Zo i Cantoni,
 tenendo conto delle deroghe di cui al numero 1.2 capoversi 2, 4 e 5, fissano limitazioni che vanno oltre i requisiti posti dai capoversi 1 e 2 se ciò è necessario per la
@@ -6029,11 +6503,15 @@ concerne pascoli alberati o una striscia di tre metri di larghezza lungo il marg
 bosco, non si applicano ai trattamenti pianta per pianta su piante problematiche,
 sempre che esse non possano essere combattute efficacemente con altre misure, come
 lo sfalcio regolare.
+
 3 Se nel bosco non è possibile sostituire i prodotti fitosanitari con misure meno
 
 inquinanti, l’autorità cantonale competente concede, in deroga al divieto di cui al
 numero 1.1 capoverso 1 lettera d, un’autorizzazione secondo gli articoli 4‒6 per l’uso
 di prodotti fitosanitari:
+
+92
+
 a.
 
 per il trattamento nel bosco del legname da cui possono scaturire danni al
@@ -6058,17 +6536,16 @@ d.
 per l’eliminazione dei danni causati dalla fauna selvatica alle rinnovazioni
 naturali come pure alle piantagioni o ai rimboschimenti se ciò è indispensabile
 per la conservazione del patrimonio forestale.
-85
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-Protezione dell’equilibrio ecologico
-
 3bis In deroga al divieto di cui al numero 1.1 capoverso 1 lettera g, l’Ufficio federale
+
 dei trasporti concede nei singoli casi, d’intesa con l’UFAM, un’autorizzazione per
 l’uso di prodotti fitosanitari nelle zone S2 e Sh di protezione delle acque sotterranee
 se:
-
 a.
 
 il binario ferroviario si trova in una vasca impermeabile;
@@ -6084,6 +6561,7 @@ la sostituzione dei prodotti fitosanitari con misure meno inquinanti risulta
 sproporzionata.
 
 4 Il divieto di cui al numero 1.1 capoverso 2 lettera c non si applica ai trattamenti
+
 pianta per pianta su piante problematiche lungo le strade nazionali e cantonali, sempre
 che non possano essere combattute efficacemente con altre misure, come lo sfalcio
 regolare.
@@ -6107,6 +6585,7 @@ cui al numero 1.1 capoverso 2.
 capoverso 1 OPF e destinati a distruggere piante o parti di piante indesiderate o a
 influenzare la crescita indesiderata delle piante, deve fornire agli acquirenti informazioni sui divieti secondo il numero 1.1 capoverso 2 mediante un’etichetta o un’altra
 indicazione scritta equivalente.
+
 3 L’etichetta di cui al capoverso 1 e l’informazione di cui al capoverso 2 devono
 fornire le seguenti indicazioni: «L’impiego su tetti e terrazze, su piazzali adibiti a
 deposito, su e lungo strade, sentieri e spiazzi, su scarpate e strisce verdi lungo le strade
@@ -6122,12 +6601,13 @@ Obbligo di riconsegna
 che vuole smaltire a una persona tenuta a riprenderli o a un centro di raccolta appositamente designato.
 2 Le piccole quantità di prodotti fitosanitari devono essere riprese gratuitamente.
 
-86
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+93
 
 814.81
-Allegato 2.6114
+
+Protezione dell’equilibrio ecologico
+
+Allegato 2.6123
 (art. 3)
 
 Concimi
@@ -6137,7 +6617,7 @@ Definizioni
 
 1 Nel
 
-presente allegato si applicano le definizioni dell’ordinanza del 10 gennaio 2001115 sui concimi (OCon).
+presente allegato si applicano le definizioni dell’ordinanza del 10 gennaio 2001124 sui concimi (OCon).
 
 2 Le superfici coltivate a foraggio sono prati e pascoli, nonché superfici agricole, il cui
 
@@ -6152,7 +6632,6 @@ Prescrizioni di fornitura particolari
 Fornitura di concimi
 
 1 I concimi possono essere forniti soltanto se, oltre ai requisiti posti dall’OCon,
-
 soddisfano anche quelli di cui al numero 2.2.
 2 I fanghi di depurazione non possono essere forniti.
 
@@ -6184,19 +6663,19 @@ Nichel (Ni)
 
 30
 
-114
+123
 
 Aggiornato dall’all. all’O del 14 nov. 2007 (RU 2007 6295), dal n. 1 dall’all. 9 all’O
 del 23 ott. 2013 (RU 2013 4145), dal n. 2 dell’all. all’O del 4 nov. 2015 (RU 2015 4791)
 e dal n. 11 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016
 (RU 2015 5699).
-115 RS 916.171
+124 RS 916.171
 
-87
+94
 
 814.81
 
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 Inquinante
 
@@ -6216,8 +6695,8 @@ sostanza secca 150 g/t TS
 ** a partire da una quota superiore al 50 % di escrementi di suini rispetto alla
 sostanza secca 600 g/t TS
 2 Per il compost e il digestato si applicano in via suppletiva le seguenti esigenze
-
 relative ai corpi estranei inerti:
+
 a.
 
 i corpi estranei (metallo, vetro, carta usata, cartone ecc.) possono rappresentare al massimo lo 0,4 per cento del peso della sostanza secca;
@@ -6258,7 +6737,6 @@ indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene
 I-TEQ = equivalente internazionale di tossicità
 
 4 Le disposizioni di cui al capoverso 1 non si applicano per i concimi aziendali
-
 destinati ad essere utilizzati nella propria azienda né per quelli forniti da un’azienda
 con allevamento di animali da reddito direttamente al consumatore finale. Sono fatte
 salve parimenti le disposizioni di cui all’articolo 30a capoverso 2 OCon.
@@ -6268,11 +6746,11 @@ animale
 Il tenore di inquinanti nei concimi minerali e nei prodotti derivati da sottoprodotti di
 origine animale non deve superare i seguenti valori limite:
 
-88
+95
 
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
 Inquinante
 
@@ -6327,8 +6805,10 @@ delle limitazioni imposte o concordate in base alla legislazione concernente la
 protezione delle acque, la protezione della natura e del paesaggio e la protezione dell’ambiente.
 
 2 Chi dispone di concimi aziendali può impiegare concimi ottenuti dal riciclaggio e
+
 concimi minerali soltanto se il concime aziendale non è sufficiente o non è adatto a
 coprire il fabbisogno nutritivo delle piante.
+
 3 L’immissione di sostanze inquinanti nei terreni utilizzati a scopi agricoli dev’essere
 
 per quanto possibile evitata.
@@ -6341,11 +6821,11 @@ Limitazioni
 grado di assimilare l’azoto. Se tuttavia esigenze particolari della coltivazione richiedono una concimazione al di fuori di tali periodi, detti concimi possono essere
 sparsi, purché non pregiudichino la qualità delle acque.
 
-89
+96
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 2 I concimi fluidi possono essere sparsi soltanto quando il suolo è in grado di riceverli
 
@@ -6381,9 +6861,7 @@ Divieti e deroghe
 3.3.1 Divieti
 1 I concimi non possono essere impiegati:
 
-116
-
-90
+125
 
 a.
 
@@ -6403,19 +6881,21 @@ d.
 
 nelle acque superficiali e in una striscia di 3 metri di larghezza lungo le rive
 delle stesse; nel caso di corsi d’acqua per i quali è stato stabilito uno spazio
-riservato ai corsi d’acqua giusta l’articolo 41a OPAc 116 oppure, in virtù
+riservato ai corsi d’acqua giusta l’articolo 41a OPAc 125 oppure, in virtù
 dell’articolo 41a capoverso 5 OPAc, si è rinunciato espressamente a stabilire
 
 RS 814.201
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+97
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 uno spazio riservato ai corsi d’acqua, la striscia viene misurata a partire dalla
 linea di sponda e per gli altri corsi d’acqua nonché per le acque stagnanti a
 partire dal ciglio della scarpata conformemente al Promemoria sulla corretta
-misurazione e gestione delle fasce tampone KIP/PIOCH 2009117;
+misurazione e gestione delle fasce tampone KIP/PIOCH 2009126;
 e.
 
 nella zona S1 di protezione delle acque sotterranee.
@@ -6427,8 +6907,10 @@ essere impiegati nelle zone S2 e Sh di protezione delle acque sotterranee.
 
 nale fissa limitazioni che vanno oltre i requisiti dei capoversi 1 e 2 se ciò è necessario
 per la protezione delle acque.
+
 4 I fanghi di depurazione non possono essere impiegati.
 5 È vietata l’utilizzazione di concimi nel bosco e in una striscia larga tre metri lungo il
+
 suo margine.
 
 3.3.2 Deroghe
@@ -6465,15 +6947,16 @@ Analisi effettuate dalle autorità
 1 L’UFAM esamina a intervalli dettati dalle conoscenze scientifiche il tenore di PAH,
 
 di diossine e di furani nel compost e nel digestato. Pubblica un riassunto dei risultati
-117
+
+126
+
+98
 
 Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
 
-91
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 analizzati dopo averli comunicati all’autorità cantonale, all’UFAG e ai detentori degli
 impianti esaminati.
@@ -6482,13 +6965,13 @@ impianti esaminati.
 al numero 2.2.1 capoverso 3 e provvedono affinché il compost e il digestato non
 vengano forniti se la loro utilizzazione può danneggiare la fertilità del suolo.
 
-92
+99
 
 814.81
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell’equilibrio ecologico
 
-Allegato 2.7118
+Allegato 2.7127
 (art. 3)
 
 Prodotti disgelanti
@@ -6549,7 +7032,9 @@ impiegati soltanto negli aerodromi e su strade pedonali confinanti con aree verd
 impiegati soltanto come additivi per salamoie e unicamente:
 a.
 
-118
+127
+
+100
 
 sulle strade nazionali, se:
 1. lo spargimento della salamoia è effettuato meccanicamente con la tecnica della salamoia o del sale umido, e
@@ -6559,11 +7044,9 @@ contenuto in massa non supera i 20 grammi per chilogrammo di salamoia
 Aggiornato dal n. II cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
 (RU 2015 2367).
 
-93
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 in caso di utilizzo della tecnica della salamoia e i 10 grammi per chilogrammo di sale umido nel caso di utilizzo della tecnica del sale umido;
 b.
@@ -6590,8 +7073,8 @@ Impiego per il servizio invernale sulle strade pubbliche
 
 prima di impiegare prodotti disgelanti.
 2 Per il servizio invernale sulle strade pubbliche i prodotti disgelanti possono essere
-
 impiegati:
+
 a.
 
 solo se per lo spargimento meccanico sono utilizzati strumenti che coprono le
@@ -6607,12 +7090,13 @@ sulle strade nazionali nonché in luoghi esposti.
 stabiliti i periodi, i luoghi e le modalità di impiego dei prodotti disgelanti oppure di
 altre procedure contro superfici ghiacciate e neve gelata.
 
-94
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+101
 
 814.81
-Allegato 2.8119
+
+Protezione dell’equilibrio ecologico
+
+Allegato 2.8128
 (art. 3)
 
 Pitture e lacche
@@ -6624,6 +7108,7 @@ Definizioni
 
 cadmio o composti del cadmio e in cui il contenuto in massa di cadmio è pari o
 superiore allo 0,01 per cento.
+
 2 Sono considerate pitture e lacche al piombo le pitture e le lacche che contengono
 
 piombo o composti del piombo e in cui il contenuto in massa di piombo è pari o
@@ -6650,6 +7135,7 @@ Deroghe
 1 Il divieto di cui al numero 2 capoverso 1 non si applica all’immissione sul mercato
 
 di:
+
 a.
 
 pitture e lacche con un contenuto in massa di zinco pari o superiore al 10 per
@@ -6664,8 +7150,6 @@ oggetti trattati con pitture o lacche secondo la lettera a.
 
 per:
 
-119
-
 a.
 
 l’importazione di pitture e lacche per il trattamento di oggetti esportati nella
@@ -6679,17 +7163,21 @@ c.
 
 l’immissione sul mercato di pitture e lacche per il trattamento degli oggetti
 menzionati al capoverso 3.
+
+128
+
+102
+
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. II cpv. 3 dell’O del 7 nov.
 2012, (RU 2012 6161) e dal n. II cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
 (RU 2015 2367).
 
-95
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-Protezione dell’equilibrio ecologico
-
 3 Fatto salvo l’allegato 2.16 numeri 5 e 7 capoversi 2 e 3 nonché l’allegato 2.18
+
 numeri 3 e 8, il divieto di cui al numero 2 capoverso 2 non si applica neppure
 all’immissione sul mercato di veicoli, apparecchiature elettriche ed elettroniche
 nonché ai componenti di questi veicoli e apparecchiature trattati con queste pitture o
@@ -6702,12 +7190,13 @@ Disposizioni transitorie
 Le pitture e le lacche al piombo come pure gli oggetti trattati con tali prodotti possono
 essere immessi sul mercato dal fabbricante ancora fino al 31 luglio 2006.
 
-96
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+103
 
 814.81
-Allegato 2.9120
+
+Protezione dell’equilibrio ecologico
+
+Allegato 2.9129
 (art. 3)
 
 Materie plastiche, loro monomeri e additivi
@@ -6720,7 +7209,6 @@ Definizioni
 considerate materie plastiche al cadmio, le materie plastiche contenenti
 cadmio o composti del cadmio ed esistenti sotto forma di oggetti costituiti, completamente o in parte, di tali materie plastiche oppure contenenti tali materie plastiche
 sotto forma di preparati.
-
 2 È considerato PVC riciclato un preparato contenente rifiuti di PVC.
 3 Sono pneumatici ai sensi del presente allegato i pneumatici di veicoli delle classi
 
@@ -6728,16 +7216,16 @@ seguenti:
 a.
 
 classe M, N o O secondo l’allegato II paragrafo A della direttiva
-2007/46/CE121;
+2007/46/CE130;
 
 b.
 
-classe T, R o S secondo l’allegato II capitolo A della direttiva 2003/37/CE122;
+classe T, R o S secondo l’allegato II capitolo A della direttiva 2003/37/CE131;
 
 c.
 
 classi L1e–L7e secondo l’articolo 1 paragrafi 2 e 3 della direttiva
-2002/24/CE123.
+2002/24/CE132.
 
 2
 
@@ -6747,37 +7235,38 @@ Divieti
 
 a.
 
+129
+
 la fabbricazione e l’immissione sul mercato da parte del fabbricante di materie
 plastiche al cadmio se il loro tenore di cadmio è pari o superiore allo 0,01 per
 cento in massa delle materie plastiche;
 
-120
-
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I 6 dell’O del 10 dic. 2010
 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161), dal n. II cpv. 2
-dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. 3 dell’all. all’O del 16 dic. 2016 sulle
-derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-121 Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 set. 2007, che istituisce
-un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi,
-componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del
-9.10.2007, pag.1; modificata l’ultima volta dal regolamento (UE) n. 65/2012, GU L 28 del
-31.1.2012, pag. 24. I testi degli atti giuridici dell’UE citati nel presente allegato possono
-essere consultati all’indirizzo http://eur-lex.europa.eu/
-122 Direttiva 2003/37/CE del Parlamento europeo e del Consiglio, del 26 mag. 2003, relativa
+dell’O del 1° lug. 2015 (RU 2015 2367), dal n. 3 dell’all. all’O del 16 dic. 2016 sulle derrate
+alimentari e gli oggetti d’uso (RU 2017 283) e dal n. I dell’O del 25 ott. 2017, in vigore dal
+1° gen. 2018 (RU 2017 5963).
+130 Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che
+istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei
+sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L
+263 del 9.10.2007, pag.1; modificata l’ultima volta dal regolamento (UE) n. 65/2012, GU L
+28 del 31.1.2012, pag. 24. I testi degli atti giuridici dell’UE citati nel presente allegato
+possono essere consultati all’indirizzo http://eur-lex.europa.eu/
+131 Direttiva 2003/37/CE del Parlamento europeo e del Consiglio, del 26 maggio 2003, relativa
 all’omologazione dei trattori agricoli o forestali, dei loro rimorchi e delle loro macchine
 intercambiabili trainate, nonché dei sistemi, componenti ed entità tecniche di tali veicoli e
 abroga la direttiva 74/150/CEE, GU L 171 del 9.7.2003, pag. 1; modificata l’ultima volta
 dalla direttiva 2010/62/UE, GU L 238 del 9.9.2010, pag. 7.
-123 Direttiva 2002/24/CE del Parlamento europeo e del Consiglio, del 18 mar. 2002, relativa
+132 Direttiva 2002/24/CE del Parlamento europeo e del Consiglio, del 18 marzo 2002, relativa
 all’omologazione dei veicoli a motore a due o tre ruote e che abroga la direttiva 92/61/CEE
 del Consiglio, GU L124 del 9.5.2002, pag. 1; modificata l’ultima volta dal regolamento
 (CE) n. 1137/2008, GU L 311 del 21.11.2008, pag. 1.
 
-97
+104
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 b.
 
@@ -6825,21 +7314,23 @@ brevi, con la pelle o con la cavità orale delle persone. Ciò vale in particola
 – orologi da polso, bracciali, maschere, fasce per la fronte;
 f.
 
-98
-
 l’immissione sul mercato e l’impiego di acrilammide (n. CAS 79-06-1)
 nonché di sostanze e preparati con un contenuto in massa di acrilammide pari
 o superiore allo 0,1 per cento per applicazioni di consolidamento del suolo
 quali ad esempio l’iniezione, l’iniezione in profondità, la ripassatura dei
 giunti o la sigillatura.
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+105
 
 814.81
 
+Protezione dell’equilibrio ecologico
+
 1bis I metodi di verifica e di analisi per la determinazione dei valori limite di cui al
+
 capoverso 1 lettere d ed e si fondano sull’allegato XVII voce 50 del regolamento (CE)
-n. 1907/2006124.
+n. 1907/2006133.
+
 2 Per le confezioni aerosol destinate alla fabbricazione di materie plastiche espanse si
 
 applica l’allegato 2.12.
@@ -6847,7 +7338,8 @@ applica l’allegato 2.12.
 4 Ai giocattoli e agli oggetti per lattanti e bambini in tenera età contenenti idrocarburi
 
 policiclici aromatici di cui al capoverso 1 lettera d numero 2 si applica l’ordinanza del
-23 novembre 2005125 sulle derrate alimentari e gli oggetti d’uso.
+134
+16 dicembre 2016 sulle derrate alimentari e gli oggetti d’uso.
 
 3
 
@@ -6887,7 +7379,11 @@ la quantità e il potenziale di effetto serra delle sostanze stabili nell’aria
 impiegate non sono superiori ai livelli necessari, secondo lo stato della
 tecnica, per raggiungere lo scopo perseguito; e
 
-124
+c.
+
+le emissioni di sostanze stabili nell’aria durante l’intero ciclo di vita dell’impiego previsto sono mantenute al minimo livello possibile, specialmente in
+
+133
 
 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE)
@@ -6895,26 +7391,21 @@ n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonc
 direttiva 76/769/CEE del Consiglio e le direttive della Commissione n. 91/155/CEE,
 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da
 ultimo dal regolamento (UE) n. 326/2015, GU L 58 del 3.3.2015, pag. 43.
-125 [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n.
-I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5.
-RU 2017 283 art. 94]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
+134 RS 817.02
 
-99
+106
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-c.
 
-Protezione dell’equilibrio ecologico
-
-le emissioni di sostanze stabili nell’aria durante l’intero ciclo di vita dell’impiego previsto sono mantenute al minimo livello possibile, specialmente in
 occasione dello smaltimento dei rifiuti delle materie plastiche espanse e delle
 sostanze stabili nell’aria in esse contenute.
+3 Dopo
 
-3 Dopo aver consultato le cerchie interessate e i Cantoni, l’Ufficio federale dell’am-
-
-biente (UFAM) emana, all’attenzione delle autorità esecutive, raccomandazioni sullo
-stato della tecnica e sullo smaltimento dei rifiuti di cui al capoverso 2.
+aver consultato le cerchie interessate e i Cantoni, l’UFAM emana,
+all’attenzione delle autorità esecutive, raccomandazioni sullo stato della tecnica e
+sullo smaltimento dei rifiuti di cui al capoverso 2.
 4 Su domanda motivata, l’UFAM può concedere una deroga temporanea ai divieti di
 
 cui al numero 2 capoverso 1 lettera c se:
@@ -6935,6 +7426,7 @@ occasione dello smaltimento dei rifiuti delle materie plastiche espanse e delle
 sostanze stabili nell’aria in esse contenute.
 
 5 Il divieto di cui al numero 2 capoverso 1 lettera e non si applica per l’immissione sul
+
 mercato di pneumatici rigenerati se i loro battistrada contengono oli diluenti che
 rispettano i valori limite di cui al numero 2 capoverso 1 lettera d.
 
@@ -6961,19 +7453,20 @@ protettiva con un idoneo filtro antigas (di tipo A1 conforme alla norma EN 14387
 4 Le informazioni di cui al capoverso 1 e le diciture di cui ai capoversi 2 e 3 devono
 
 essere scritte in almeno due lingue ufficiali, in modo visibile, leggibile e indelebile.
-100
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+107
+
+814.81
 
 4bis
 
-814.81
+Protezione dell’equilibrio ecologico
 
 Imballaggio particolare
 
 L’imballaggio di un preparato, il cui contenuto in massa di diisocianato di metilendifenile è pari o superiore allo 0,1 per cento e che è destinato al grande pubblico, deve
 contenere guanti protettivi conformi alle prescrizioni di cui all’articolo 13 capoverso 2 in combinato disposto con l’articolo 12 capoverso 2 dell’ordinanza del
-19 maggio 2010126 sulla sicurezza dei prodotti. Ciò non si applica agli imballaggi di
+19 maggio 2010135 sulla sicurezza dei prodotti. Ciò non si applica agli imballaggi di
 colle a caldo.
 
 5
@@ -7025,30 +7518,32 @@ stati forniti prima del 1° gennaio 2004.
 
 mercato e l’impiego di oli diluenti per la fabbricazione di pneumatici o di componenti
 di pneumatici a partire dal 1° gennaio 2010.
+4 Il divieto di cui al numero 2 capoverso 1 lettera e non si applica per l’immissione sul
 
-126
+mercato di pneumatici e battistrada per la rigenerazione fabbricati prima del
+1° gennaio 2010.
+
+135
+
+108
 
 RS 930.111
 
-101
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+5 Il divieto di cui al numero 2 capoverso 1 lettera ebis non si applica agli oggetti
+
+immessi sul mercato per la prima volta prima del 1° settembre 2016.
+
+109
 
 814.81
 
 Protezione dell’equilibrio ecologico
 
-4 Il divieto di cui al numero 2 capoverso 1 lettera e non si applica per l’immissione sul
-mercato di pneumatici e battistrada per la rigenerazione fabbricati prima del
-1° gennaio 2010.
-5 Il divieto di cui al numero 2 capoverso 1 lettera ebis non si applica agli oggetti
-immessi sul mercato per la prima volta prima del 1° settembre 2016.
-
-102
-
-814.81
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
-Allegato 2.10127
+Allegato 2.10136
 (art. 3)
 
 Prodotti refrigeranti
@@ -7060,12 +7555,11 @@ Definizioni
 
 negli impianti, trasportano il calore da una temperatura bassa a una temperatura più
 elevata.
-2 Sono considerati prodotti refrigeranti che impoveriscono lo strato di ozono i prodotti
 
+2 Sono considerati prodotti refrigeranti che impoveriscono lo strato di ozono i prodotti
 refrigeranti che contengono sostanze che impoveriscono lo strato di ozono (allegato
 1.4).
 3 Sono considerati prodotti refrigeranti stabili nell’aria i prodotti refrigeranti che
-
 contengono sostanze stabili nell’aria (allegato 1.5).
 4 Un impianto è costituito da tutti i circuiti del prodotto refrigerante destinati allo
 
@@ -7079,7 +7573,9 @@ all’immissione sul mercato di impianti.
 condotto di distribuzione del freddo o del calore. Gli apparecchi fissi sono considerati
 apparecchi e non impianti.
 7 Il freddo positivo è la refrigerazione con una temperatura di evaporazione (t0) non
+
 inferiore a –10 °C e una temperatura di condensazione (tc) non superiore a +45 °C.
+
 8 Il freddo negativo è la refrigerazione con una temperatura di evaporazione (t0) non
 
 inferiore a –33 °C e una temperatura di condensazione (tc) non superiore a +40 °C.
@@ -7095,9 +7591,6 @@ Divieti
 1 Sono vietate la fabbricazione, l’immissione sul mercato, l’importazione a scopi
 
 privati e l’esportazione di:
-
-127
-
 a.
 
 prodotti refrigeranti che impoveriscono lo strato di ozono;
@@ -7107,15 +7600,17 @@ b.
 apparecchi e impianti che funzionano con sostanze che impoveriscono lo
 strato di ozono.
 
+136
+
+110
+
 Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov.
 2012 (RU 2012 6161) e dal n. II cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
 (RU 2015 2367).
 
-103
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 2 Sono vietate la fabbricazione e l’immissione sul mercato come pure l’importazione
 
@@ -7181,15 +7676,14 @@ Deroghe
 
 all’importazione e all’esportazione di apparecchi appartenenti a un’economia domestica.
 2 I divieti di cui al numero 2.1 capoverso 2 lettere a–c non si applicano alla fornitura e
-
 all’importazione di apparecchi appartenenti a un’economia domestica.
 3 I divieti di cui al numero 2.1 capoverso 2 lettere b–d non si applicano se:
 
-104
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+111
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 a.
 
@@ -7201,8 +7695,8 @@ sono state adottate le misure disponibili secondo lo stato della tecnica per
 evitare le emissioni del prodotto refrigerante.
 
 3bis I divieti di cui al numero 2.1 capoverso 3 non si applicano agli impianti in cascata
-con temperature di evaporazione inferiori a – 50°C se:
 
+con temperature di evaporazione inferiori a – 50°C se:
 a.
 
 secondo lo stato della tecnica non è disponibile un sostituto; e
@@ -7236,7 +7730,7 @@ a.
 
 secondo lo stato della tecnica non è possibile rispettare le norme
 SN EN 378-1:2008+A2:2012, SN EN 378-2:2008+A2:2012 e SN EN
-378-3:2008+A1:2012 128 senza impiegare un prodotto refrigerante stabile
+378-3:2008+A1:2012 137 senza impiegare un prodotto refrigerante stabile
 nell’aria;
 
 b.
@@ -7259,21 +7753,22 @@ deroghe
 
 secondo il numero 2.2 capoverso 5, può essere messo in esercizio unicamente se il
 gestore di questo impianto si è previamente accertato dell’esistenza di tale deroga.
+
 2 Chi immette sul mercato un tale impianto deve mettere a disposizione del gestore
 
 gratuitamente una copia della deroga.
 
-128
+137
+
+112
 
 Le norme sono disponibili presso l’Associazione Svizzera di Normazione (SNV), Bürglistr. 29, 8400 Winterthur (www.snv.ch). Possono essere consultate presso l’UFAM, Worblenthalstr. 68, 3063 Ittigen.
 
-105
-
-814.81
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 2.3
 
-Protezione dell’equilibrio ecologico
+814.81
 
 Riduzione della quantità di prodotto refrigerante
 
@@ -7283,7 +7778,6 @@ impianti per il raffreddamento dell’aria (freddo positivo), che contengono
 prodotti refrigeranti stabili nell’aria e che dispongono di almeno tre refrigeratori
 d’aria e di una potenza di raffreddamento dell’impianto superiore a 80 kW, devono
 essere dotati di un circuito del vettore del freddo.
-
 2 I condensatori raffreddati ad aria sono vietati per:
 
 a.
@@ -7320,7 +7814,6 @@ serra superiore a 1900.
 
 fabbricanti di apparecchi e impianti devono indicare inequivocabilmente
 sull’apparecchio o l’impianto il tipo e la quantità dei refrigeranti impiegati.
-
 2 Nel caso degli apparecchi e impianti che contengono o conterranno refrigeranti
 
 stabili nell’aria che sono elencati nell’allegato A del Protocollo di Kyoto l’etichettatura deve contenere le informazioni seguenti:
@@ -7343,11 +7836,11 @@ d.
 
 l’aggiunta: «chiuso ermeticamente», se pertinente.
 
-106
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+113
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 3 I fabbricanti devono etichettare con l’avvertenza «Materiale espanso mediante gas
 
@@ -7375,8 +7868,8 @@ Prescrizioni concernenti la fornitura di prodotti refrigeranti
 in esercizio richiede un intervento sul circuito di raffreddamento possono essere
 forniti soltanto a destinatari che soddisfano i requisiti di cui all’articolo 7 capoverso 1
 lettera b concernenti l’utilizzazione dei prodotti refrigeranti.
-2 Singole quantità superiori a 100 g di prodotti refrigeranti che impoveriscono lo
 
+2 Singole quantità superiori a 100 g di prodotti refrigeranti che impoveriscono lo
 strato di ozono o stabili nell’aria possono essere fornite soltanto in contenitori riutilizzabili.
 
 3
@@ -7408,11 +7901,11 @@ ozono
 
 al numero 3.2.1 per clorofluorocarburi rigenerati parzialmente alogenati se:
 
-107
+114
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 a.
 
@@ -7452,9 +7945,7 @@ impianti di refrigerazione e di climatizzazione impiegati nei veicoli a motore e
 che contengono prodotti refrigeranti che impoveriscono lo strato di ozono o
 sono stabili nell’aria.
 
-2 Qualora
-
-rilevi una perdita, il detentore deve immediatamente far riparare
+2 Qualora rilevi una perdita, il detentore deve immediatamente far riparare
 l’apparecchio o l’impianto.
 
 3.5
@@ -7467,10 +7958,9 @@ ranti devono provvedere affinché venga costituito un registro di manutenzione.
 2 Nel registro di manutenzione deve figurare il nome del detentore dell’apparecchio o
 
 dell’impianto.
-3 Il tecnico specializzato che esegue i lavori deve annotare nel registro di manuten-
-
-zione, dopo ogni intervento o ogni manutenzione dell’apparecchio o dell’impianto, le
+3 Il tecnico specializzato che esegue i lavori deve annotare nel registro di manutenzione, dopo ogni intervento o ogni manutenzione dell’apparecchio o dell’impianto, le
 seguenti indicazioni:
+
 a.
 
 la data dell’intervento o della manutenzione;
@@ -7495,13 +7985,13 @@ f.
 
 la ditta, il proprio nome e la propria firma.
 
-108
+115
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 4
 
-814.81
+Protezione dell’equilibrio ecologico
 
 Smaltimento
 
@@ -7552,9 +8042,6 @@ dall’UFAM.
 Raccomandazioni
 
 L’UFAM emana raccomandazioni:
-
-7
-
 a.
 
 sullo stato della tecnica di cui al numero 2.2 capoverso 5;
@@ -7567,6 +8054,8 @@ c.
 
 sul registro di manutenzione di cui al numero 3.5.
 
+7
+
 Disposizioni transitorie
 
 1 Il divieto di immissione sul mercato e di importazione a scopi privati di cui al
@@ -7577,26 +8066,26 @@ domestico, deumidificatori e climatizzatori fabbricati prima del 1° gennaio 200
 
 refrigerante stabile nell’aria è stata concessa un’autorizzazione prima del 1° dicembre
 
-109
+116
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+2013 secondo il numero 3.3 della versione del 18 maggio 2005138, l’impianto può
+essere allestito solo entro il 31 dicembre 2016.
+
+138
+
+RU 2005 2917
+
+117
 
 814.81
 
 Protezione dell’equilibrio ecologico
 
-2013 secondo il numero 3.3 della versione del 18 maggio 2005129, l’impianto può
-essere allestito solo entro il 31 dicembre 2016.
-
-129
-
-110
-
-RU 2005 2917
-
-814.81
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
-Allegato 2.11130
+Allegato 2.11139
 (art. 3)
 
 Prodotti estinguenti
@@ -7636,9 +8125,6 @@ impianti contenenti tali prodotti estinguenti sono vietate.
 Deroghe
 
 I divieti di cui al numero 2.1 non si applicano:
-
-130
-
 a.
 
 alla fornitura a scopo di riciclaggio;
@@ -7662,17 +8148,19 @@ senza l’impiego di prodotti estinguenti che impoveriscono lo strato di ozono o
 che sono stabili nell’aria; in altri casi analoghi l’UFAM può concedere
 deroghe temporanee ai detentori di singoli oggetti.
 
+139
+
+118
+
 Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113) e dal n. II cpv. 2 dell’O del
 1° lug. 2015, in vigore dal 1° set. 2016 (RU 2015 2367).
 
-111
-
-814.81
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 3
 3.1
 
-Protezione dell’equilibrio ecologico
+814.81
 
 Esportazione
 Divieti
@@ -7727,7 +8215,7 @@ c.
 
 per ogni prodotto estinguente che impoverisce lo strato di ozono da esportare:
 1. il nome chimico secondo una nomenclatura internazionale riconosciuta,
-2. la voce tariffale secondo gli allegati della legge del 9 ottobre 1986131
+2. la voce tariffale secondo gli allegati della legge del 9 ottobre 1986140
 sulla tariffa delle dogane (LTD),
 3. il nome e l’indirizzo del detentore precedente,
 4. la quantità prevista per l’esportazione in chilogrammi,
@@ -7735,22 +8223,22 @@ sulla tariffa delle dogane (LTD),
 
 3 Un’autorizzazione d’esportazione è concessa se:
 
-131
-
-112
+140
 
 RS 632.10
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+119
 
 814.81
 
+Protezione dell’equilibrio ecologico
+
 a.
 
-l’esportazione è effettuata verso Stati che si attengono alle disposizioni approvate dalla Svizzera132 del Protocollo di Montreal del 16 settembre 1987133
+l’esportazione è effettuata verso Stati che si attengono alle disposizioni approvate dalla Svizzera141 del Protocollo di Montreal del 16 settembre 1987142
 sulle sostanze che impoveriscono lo strato di ozono e alle sue modifiche del
-29 giugno 1990134, 25 novembre 1992135, 17 settembre 1997136 e 3 dicembre
-1999137 (Protocollo di Montreal); e
+29 giugno 1990143, 25 novembre 1992144, 17 settembre 1997145 e 3 dicembre
+1999146 (Protocollo di Montreal); e
 
 b.
 
@@ -7767,6 +8255,7 @@ completa entro due mesi.
 
 doganale deve esibire l’autorizzazione d’esportazione al momento della dichiarazione
 doganale.
+
 6 L’esportatore deve conservare l’autorizzazione d’esportazione per un periodo di
 
 cinque anni dall’esportazione del prodotto estinguente che impoverisce lo strato di
@@ -7787,12 +8276,14 @@ Raccomandazioni
 L’UFAM pubblica per le autorità esecutive raccomandazionisull’esportazione e lo
 smaltimento corretto dei prodotti estinguenti che impoveriscono lo strato di ozono.
 
-132
-133
-134
-135
-136
-137
+141
+142
+143
+144
+145
+146
+
+120
 
 L’elenco degli Stati può essere consultato nel sito Internet dell’UFAM all’indirizzo
 www.bafu.admin.ch > Prodotti chimici > Disposizioni e procedure.
@@ -7802,14 +8293,12 @@ RS 0.814.021.2
 RS 0.814.021.3
 RS 0.814.021.4
 
-113
-
-814.81
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 6
 6.1
 
-Protezione dell’equilibrio ecologico
+814.81
 
 Apparecchi e impianti contenenti prodotti estinguenti che
 impoveriscono lo strato di ozono o che sono stabili nell’aria
@@ -7848,7 +8337,6 @@ Manutenzione
 di ozono o che sono stabili nell’aria devono sottoporli a una manutenzione appropriata
 ogni tre anni.
 2 I detentori di impianti contenenti prodotti estinguenti che impoveriscono lo strato di
-
 ozono o che sono stabili nell’aria devono sottoporli a una manutenzione appropriata
 una volta all’anno.
 
@@ -7890,11 +8378,13 @@ la quantità di prodotti estinguenti reimportata dopo un trattamento di riciclag
 
 a.
 
-114
-
 apparecchi e impianti esistenti e nuovi;
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+121
+
+814.81
+
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -7903,8 +8393,6 @@ tipo di prodotto estinguente;
 c.
 
 tipo di trattamento.
-
-814.81
 
 3 Chi esporta prodotti estinguenti che impoveriscono lo strato di ozono deve comu-
 
@@ -7937,13 +8425,13 @@ la quantità di prodotti estinguenti stabili nell’aria, in kg.
 
 visibile, ben leggibile e duratura.
 
-115
+122
 
 814.81
 
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 2.12138
+Allegato 2.12147
 (art. 3)
 
 Confezioni aerosol
@@ -8009,9 +8497,7 @@ sostanze stabili nell’aria (allegato 1.5).
 privati e l’impiego di confezioni aerosol se:
 a.
 
-138
-
-116
+147
 
 contengono cloruro di vinile; o
 
@@ -8019,14 +8505,15 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012 (RU 2012 6161). Aggi
 3 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal
 1° mag. 2017 (RU 2017 283).
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
-b.
+123
 
 814.81
+b.
 
-contengono basi o acidi in fase liquida o solventi e devono essere contrassegnate conformemente all’allegato III della direttiva 67/548/CEE 139 o
-all’allegato III del regolamento (CE) n. 1272/2008140 nel modo seguente:
+Protezione dell’equilibrio ecologico
+
+contengono basi o acidi in fase liquida o solventi e devono essere contrassegnate conformemente all’allegato III della direttiva 67/548/CEE 148 o
+all’allegato III del regolamento (CE) n. 1272/2008149 nel modo seguente:
 1. R23, R26, o
 2. H330, H331.
 
@@ -8074,26 +8561,24 @@ la quantità e il potenziale effetto serra delle sostanze stabili nell’aria im
 non sono superiori a quelli necessari secondo lo stato della tecnica a fini della
 realizzazione dell’obiettivo stabilito.
 
-2 Su domanda motivata, l’UFAM, d’intesa con l’UFSP, può concedere a un fabbri-
-
-cante una deroga temporanea ai divieti di cui al numero 2 capoverso 1 lettera b se:
-139
+2 Su domanda motivata, l’UFAM, d’intesa con l’UFSP, può concedere a un fabbricante una deroga temporanea ai divieti di cui al numero 2 capoverso 1 lettera b se:
+148
 
 Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento
 delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
 all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.08.1967, pag.
 1; modificata da ultimo dalla direttiva 2009/2/CE, GU L 11 del 16.01.2009, pag. 6.
-140 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
+149 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle
 miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al
 regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; nella versione menzionata nell’allegato 2 numero 1 dell’ordinanza del 5 giugno 2015 sui prodotti chimici
 (OPChim).
 
-117
+124
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 a.
 
@@ -8107,9 +8592,8 @@ non sono superiori a quelli necessari secondo lo stato della tecnica ai fini del
 realizzazione degli obiettivi previsti.
 
 3 Il divieto di fornire al grande pubblico di cui al numero 2 capoverso 3 non si applica
-
 alle confezioni aerosol menzionate nell’articolo 8 paragrafo 1a della direttiva
-75/324/CEE141, e conformi ai requisiti ivi riportati.
+75/324/CEE150, e conformi ai requisiti ivi riportati.
 
 4
 
@@ -8118,6 +8602,7 @@ Etichettatura particolare
 1 Sull’etichetta delle confezioni aerosol di cui al numero 2 capoverso 3 deve figurare
 
 la dicitura seguente: «A uso esclusivamente commerciale».
+
 2 La dicitura deve essere scritta in almeno due lingue ufficiali, in modo visibile,
 
 leggibile e indelebile.
@@ -8132,17 +8617,19 @@ singola sostanza impiegate negli ultimi tre anni; le indicazioni vanno suddivise
 secondo le categorie seguenti: importazione, consumo in Svizzera, esportazione e tipi
 d’impiego.
 
-141
+150
 
-118
-
-Direttiva 75/324/CEE del Consiglio del 20 mag. 1975 per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40;
+Direttiva 75/324/CEE del Consiglio del 20 maggio 1975 per il ravvicinamento delle
+legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40;
 modificata l’ultima volta dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009,
 pag. 109.
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+125
 
 814.81
+
+Protezione dell’equilibrio ecologico
+
 Allegato 2.13
 (art. 3)
 
@@ -8181,19 +8668,19 @@ tura.
 Aggiunta a combustibili
 
 Per l’aggiunta di additivi a combustibili si applicano i requisiti di cui all’allegato 5
-dell’ordinanza del 16 dicembre 1985142 contro l’inquinamento atmosferico.
+dell’ordinanza del 16 dicembre 1985151 contro l’inquinamento atmosferico.
 
-142
+151
+
+126
 
 RS 814.318.142.1
 
-119
-
 814.81
 
-Protezione dell’equilibrio ecologico
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 2.14143
+Allegato 2.14152
 (art. 3)
 
 Condensatori e trasformatori
@@ -8242,31 +8729,29 @@ Sorveglianza
 1 Gli
 
 organi di controllo elencati nell’articolo 26 capoverso 1 dell’ordinanza del
-7 novembre 2001144 sugli impianti a bassa tensione, nel quadro dei compiti esecutivi
+7 novembre 2001153 sugli impianti a bassa tensione, nel quadro dei compiti esecutivi
 loro affidati, verificano anche se vengono utilizzati condensatori con un peso complessivo superiore a 1 kg contenenti sostanze nocive.
-2 Se sospettano o constatano un tale impiego, informano il proprietario dell’installa-
-
-zione e l’autorità del Cantone, sul cui territorio si trova l’installazione.
+2 Se sospettano o constatano un tale impiego, informano il proprietario dell’installazione e l’autorità del Cantone, sul cui territorio si trova l’installazione.
 3 L’autorità informata secondo il capoverso 2 ordina, se necessario, la messa fuori
-
 servizio o la sostituzione dei condensatori menzionati nel capoverso 1 e il loro
 smaltimento.
 4 I costi del controllo menzionato al capoverso 1 sono a carico del proprietario
 
 dell’installazione.
 
-143
-144
-
-120
+152
+153
 
 Aggiornato dal n. I 6 dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 113).
 RS 734.27
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+127
 
 814.81
-Allegato 2.15145
+
+Protezione dell’equilibrio ecologico
+
+Allegato 2.15154
 (art. 3)
 
 Pile
@@ -8278,7 +8763,10 @@ Definizioni
 
 l’energia chimica in energia elettrica e sono composte da una o più cellule non
 ricaricabili (batterie primarie) o da una e più cellule ricaricabili (accumulatori).
-2 Sono considerate pile per autoveicoli le pile destinate all’avviamento, all’illuminazione o all’accensione di autoveicoli.
+
+2 Sono considerate pile per autoveicoli le pile destinate all’avviamento, all’illumina-
+
+zione o all’accensione di autoveicoli.
 3 Sono considerate pile portatili le pile che:
 
 a.
@@ -8302,12 +8790,15 @@ non sono pile per autoveicoli.
 
 maggior dell’altezza e che sono destinate a scopi particolari come l’approvvigionamento energetico di apparecchi acustici, orologi da polso e piccoli apparecchi
 portatili o destinati all’alimentazione elettrica di riserva.
+
 5 Sono considerate pile industriali, le pile destinate esclusivamente a scopi industriali
+
 o commerciali o alla propulsione di veicoli elettrici di ogni tipo, nonché le altre pile
 che non sono considerate pile portatili o batterie per autoveicoli.
-6 Sono considerate apparecchiature le apparecchiature elettriche ed elettroniche146 di
 
-cui all’articolo 3 lettera a della direttiva 2002/96/CE147, alimentate o capaci di essere
+6 Sono considerate apparecchiature le apparecchiature elettriche ed elettroniche155 di
+
+cui all’articolo 3 lettera a della direttiva 2002/96/CE156, alimentate o capaci di essere
 alimentate interamente o parzialmente da pile.
 
 2
@@ -8318,25 +8809,26 @@ Divieti
 
 kg non possono essere immesse sul mercato.
 
-145
+154
 
 Nuovo testo giusta il n. I 5 dell’O del 10 dic. 2010 (RU 2011 113). Aggiornato dal n. II cpv.
 3 dell’O del 7 nov. 2012 (RU 2012 6161) e dal n. II cpv. 2 dell’O del 1° lug. 2015, in vigore
 dal 1° set. 2015 (RU 2015 2367).
-146 Nuova espressione giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+155 Nuova espressione giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6161). Di detta mod. è tenuto conto in tutto il presente testo.
-147 Direttiva 2002/96/CE del Parlamento Europeo e del Consiglio, del 27 gen. 2003, sui rifiuti
-di apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 24.
+156 Direttiva 2002/96/CE del Parlamento Europeo e del Consiglio, del 27 gennaio 2003, sui
+rifiuti di apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 24.
 I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati
 all’indirizzo www.cheminfo.ch.
 
-121
+128
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-Protezione dell’equilibrio ecologico
-
 2 Pile portatili, incluse quelle contenute in apparecchi, contenenti più di 20 mg di
+
 cadmio per kg non possono essere immesse sul mercato.
 
 3
@@ -8362,6 +8854,7 @@ Informazione
 Etichettatura particolare
 
 1 I fabbricanti di pile e di veicoli o apparecchiature in cui sono incorporate pile devono
+
 garantire che sulle pile venga apposta un’indicazione relativa allo smaltimento
 attraverso la raccolta differenziata, visibile, ben leggibile e duratura. Sulle pile che
 contengono oltre 5 mg di mercurio, oltre 20 mg di cadmio o oltre 40 mg di piombo per
@@ -8369,7 +8862,8 @@ kg, deve inoltre essere apposto il simbolo chimico Hg, Cd o Pb per il rispettivo
 metallo.
 2 Le modalità di apposizione delle indicazioni secondo il capoverso 1 sono rette
 
-dall’articolo 21 della direttiva 2006/66/CE148.
+dall’articolo 21 della direttiva 2006/66/CE157.
+
 3 I fabbricanti di pile per autoveicoli e di pile ricaricabili portatili, nonché di veicoli e
 
 apparecchiature in cui sono incorporate tali pile, devono garantire che sulle pile dei
@@ -8377,31 +8871,30 @@ veicoli e sulle pile portatili sia indicata la loro capacità, in modo visibile,
 duraturo.
 4 Il capoverso 3 non si applica alle pile ricaricabili portatili di cui all’allegato I del
 
-regolamento (UE) n. 1103/2010149.
+regolamento (UE) n. 1103/2010158.
 5 Le
 
 determinazione della capacità di cui al capoverso 3 e la veste grafica
 dell’etichetta indicante la capacità è retta dagli articoli 2–4 del regolamento (UE)
 n. 1103/2010.
 
-148
+157
 
-Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 set. 2006, relativa a
-pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva 91/157/CEE,
-GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva 2008/103/CE, GU L
-327 del 5.12.2008, pag. 7.
-149 Regolamento (UE) n. 1103/2010 della Commissione, del 29 nov. 2010, che stabilisce,
-secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme relative
-all’etichettatura indicante la capacità di pile e accumulatori portatili secondari (ricaricabili)
-e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
+Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 settembre 2006,
+relativa a pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva
+91/157/CEE, GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva
+2008/103/CE, GU L 327 del 5.12.2008, pag. 7.
+158 Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme
+relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari
+(ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
 
-122
+129
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 4.2
 
-814.81
+Protezione dell’equilibrio ecologico
 
 Punti vendita e pubblicità
 
@@ -8434,7 +8927,7 @@ Obbligo di riconsegna
 I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante che
 è tenuto a riprenderle o a un centro di raccolta per pile oppure nell’ambito delle
 apposite raccolte di pile. Le batterie dei veicoli possono essere consegnate anche a
-imprese di smaltimento titolari di un’autorizzazione secondo l’articolo 10 dell’ordinanza del 22 giugno 2005 150 sul traffico di rifiuti, a condizione che dette
+imprese di smaltimento titolari di un’autorizzazione secondo l’articolo 10 dell’ordinanza del 22 giugno 2005 159 sul traffico di rifiuti, a condizione che dette
 imprese di smaltimento ne accettano la consegna.
 
 5.2
@@ -8445,7 +8938,6 @@ Obbligo di ripresa
 
 consumatori in ogni punto vendita.
 2 I commercianti che forniscono pile per veicoli o pile industriali devono riprendere
-
 gratuitamente in ogni punto vendita dai consumatori i tipi di pile che hanno
 nell’assortimento.
 3 Per i fabbricanti si applicano gli obblighi di cui ai capoversi 1 e 2 nei confronti dei
@@ -8461,9 +8953,6 @@ Obbligo della tassa
 1 Devono versare una tassa di smaltimento anticipata (tassa) per le pile immesse sul
 
 mercato (pile soggette a tassa) a un’organizzazione privata (organizzazione) incaricata dall’UFAM conformemente al numero 6.7:
-
-150
-
 a.
 
 i fabbricanti di pile;
@@ -8473,17 +8962,20 @@ b.
 i fabbricanti di veicoli o apparecchiature che contengono pile, se queste pile
 non sono già gravate da una tassa.
 
+159
+
+130
+
 RS 814.610
 
-123
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 2 Il capoverso 1 lettera b non si applica se terzi si sono assunti l’obbligo della tassa
 
 secondo il capoverso 1 e l’obbligo di notifica secondo il numero 6.3 capoverso 1.
+
 3 Su domanda, l’organizzazione esenta dall’obbligo della tassa i fabbricanti di pile per
 
 autovetture e di pile industriali nonché di veicoli e di apparecchiature che contengono
@@ -8507,6 +8999,7 @@ Ammontare della tassa
 
 al numero 6.5. Esso varia da un minimo di 0,1 a un massimo di 7 franchi per chilogrammo di pile soggette a tassa, ma almeno a 0,03 franchi per pila.
 2 Il DATEC fissa l’ammontare della tassa, lo riesamina ogni anno e lo adegua se del
+
 caso.
 
 6.3
@@ -8519,6 +9012,7 @@ pile soggette a tassa immessa sul mercato, secondo le prescrizioni emanate dalla
 stessa, indicando in particolare i tipi di pile e il loro tenore di sostanze nocive. La
 comunicazione avviene mensilmente, salvo che le parti assoggettate alla tassa non
 concordino con l’organizzazione una periodicità diversa.
+
 2I
 
 fabbricanti che conformemente al numero 6.1 capoverso 3 sono esentati
@@ -8526,24 +9020,24 @@ dall’obbligo della tassa devono notificare ogni anno, entro il 31 marzo, all�
 tipi e il loro tenore di sostanze nocive. L’organizzazione mette a loro disposizione
 formulari per la domanda in forma cartacea o elettronica. Essa trasmette all’UFAM le
 notifiche inoltrate, secondo le prescrizioni emanate da quest’ultimo.
-
 3 Le imprese di smaltimento, autorizzate a prendere in consegna pile in virtù di
-un’autorizzazione di cui all’articolo 10 dell’ordinanza del 22 giugno 2005 151 sul
+
+un’autorizzazione di cui all’articolo 10 dell’ordinanza del 22 giugno 2005 160 sul
 traffico di rifiuti, devono notificare entro il 30 aprile di ogni anno all’organizzazione,
 secondo le prescrizioni emanate dalla stessa, le quantità di pile riprese in Svizzera
 durante l’anno precedente che hanno riciclato o esportato per lo smaltimento.
 
-151
-
-124
+160
 
 RS 814.610
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+131
+
+814.81
 
 6.4
 
-814.81
+Protezione dell’equilibrio ecologico
 
 Scadenza della tassa e termine di pagamento
 
@@ -8551,6 +9045,7 @@ Scadenza della tassa e termine di pagamento
 
 esigibile non appena la fattura perviene alle parti assoggettate, oppure, nel caso di una
 fattura contestata, con il passaggio in giudicato della decisione relativa all’emolumento secondo il numero 6.9 capoverso 2.
+
 2 Il termine di pagamento è di 30 giorni a partire dalla scadenza. In caso di pagamento
 
 ritardato viene addebitato un interesse di mora del 5 per cento; sui pagamenti anticipati l’organizzazione può accordare un interesse remunerativo.
@@ -8589,10 +9084,12 @@ Finanziamenti a terzi
 6.5 devono inoltrare a quest’ultima, al più tardi entro il 31 marzo dell’anno seguente,
 una domanda motivata. L’organizzazione mette a disposizione formulari per la
 domanda in forma cartacea o elettronica.
+
 2 L’organizzazione elargisce finanziamenti a terzi soltanto se essi svolgono le attività
 
 in modo economico e appropriato. Può adottare le misure necessarie per la verifica di
 detti presupposti.
+
 3 L’organizzazione elargisce finanziamenti per le attività di cui al numero 6.5 lettere a
 
 e b nel quadro dei mezzi finanziari disponibili.
@@ -8606,26 +9103,28 @@ Organizzazione
 un’organizzazione privata idonea. Detta organizzazione non può svolgere essa stessa
 attività economiche in relazione con la fabbricazione, l’importazione, la vendita o il
 riciclaggio di pile.
+
 2 L’UFAM stipula di volta in volta per un periodo massimo di cinque anni un con-
 
 tratto con l’organizzazione. Il contratto stabilisce in particolare la parte della tassa che
-125
+132
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 l’organizzazione può utilizzare per lo svolgimento delle proprie attività nonché le
 condizioni e le conseguenze di uno scioglimento anticipato del contratto.
 3 L’organizzazione deve affidare la revisione a terzi indipendenti. Deve fornire loro
-
 tutte le informazioni necessarie e garantire loro la consultazione degli atti.
 4 L’organizzazione deve salvaguardare il segreto d’affari delle parti assoggettate alla
 
 tassa e di chi si occupa dello smaltimento.
+
 5 L’Amministrazione federale delle dogane può comunicare all’organizzazione i dati
 
 figuranti nelle dichiarazioni doganali e altre constatazioni in relazione all’importazione o all’esportazione di pile.
+
 6 L’organizzazione può concordare con l’Amministrazione federale delle dogane la
 
 riscossione della tassa al momento dell’importazione. In tale caso, per la riscossione,
@@ -8676,18 +9175,20 @@ Procedura
 1 L’organizzazione statuisce mediante decisione sulle deroghe all’obbligo della tassa
 
 e sulle domande concernenti i finanziamenti a terzi.
+
 2 In caso di controversia sulla fattura, essa emana una decisione relativa all’emolu-
 
 mento conformemente al numero 6.4 capoverso 1 periodo 1.
+
 3 Le procedure sono rette dalle disposizioni della procedura amministrativa federale.
 
-126
+133
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 7
 
-814.81
+Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
@@ -8735,19 +9236,22 @@ b.
 alle batterie contenute in veicoli o apparecchi che sono state immesse sul
 mercato per la prima volta entro il 1° ottobre 2011.
 
-2bis I requisiti di cui al numero 4.1 capoverso 3 non si applicano alle pile per autoveicoli e alle pile ricaricabili portatili, né agli autoveicoli e alle apparecchiature in cui
+2bis I requisiti di cui al numero 4.1 capoverso 3 non si applicano alle pile per auto-
+
+veicoli e alle pile ricaricabili portatili, né agli autoveicoli e alle apparecchiature in cui
 sono incorporate tali pile, se sono state immesse sul mercato per la prima volta prima
 del 1° luglio 2013.
+
 3 L’obbligo della tassa secondo il numero 6.1 non si applica alle batterie con un peso
+
 superiore a 5 kg che sono state immesse sul mercato entro il 1° gennaio 2012.
 
-127
+134
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
-
-Allegato 2.16152
+Allegato 2.16161
 (art. 3)
 
 Disposizioni particolari concernenti i metalli
@@ -8783,38 +9287,37 @@ cromo(VI) solubile superiore allo 0,0002 per cento rispetto alla massa anidra de
 cemento stesso devono essere muniti di un’etichetta con la dicitura «Contiene cromo(VI). Può provocare reazioni allergiche».
 2 Il capoverso 1 non si applica né al cemento né ai preparati contenenti cemento che
 
-sono classificati come sensibilizzanti secondo i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008153 oppure secondo i criteri di cui all’allegato II parte A
-della direttiva 1999/45/CE154 e che devono essere contrassegnati con la frase H317
-152
+sono classificati come sensibilizzanti secondo i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008162 oppure secondo i criteri di cui all’allegato II parte A
+della direttiva 1999/45/CE163 e che devono essere contrassegnati con la frase H317
+161
 
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I 6 dell’O del 10 dic.
 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161), dal n. II cpv.
-2 dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O dell’UFAG del 27 ott. 2016, in
-vigore dal 1° dic. 2016 (RU 2016 4051). La correzione del 20 giu. 2017 concerne soltanto il
-testo francese (RU 2017 3541).
-153 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
-16 dic. 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze
-e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
-modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato
-l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
-154 Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 mag. 1999
+2 dell’O del 1° lug. 2015 (RU 2015 2367), dal n. I dell’O dell’UFAG del 27 ott. 2016, (RU
+2016 4051) e dal n. I del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963). La
+correzione del 20 giu. 2017 concerne soltanto il testo francese (RU 2017 3541).
+162 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
+16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
+sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che
+reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
+163 Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999
 concernente il ravvicinamento delle disposizioni legislative concernente il ravvicinamento
 delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
 all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 200 del 30.7.1999, pag.
 1; modificata l’ultima volta dalla direttiva 1272/2008 (CE), GU L 353 del 31.12.2008, pag.
 1.
 
-128
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+135
 
 814.81
 
-conformemente all’allegato III del regolamento (CE) n. 1272/2008 o con la frase
-R 43 conformemente all’allegato III della direttiva 67/548/CEE155.
-3 Per i cementi o i preparati contenenti cemento che contengono agenti riducenti è
-necessario indicare sull’imballaggio:
+Protezione dell’equilibrio ecologico
 
+conformemente all’allegato III del regolamento (CE) n. 1272/2008 o con la frase
+R 43 conformemente all’allegato III della direttiva 67/548/CEE164.
+3 Per i cementi o i preparati contenenti cemento che contengono agenti riducenti è
+
+necessario indicare sull’imballaggio:
 a.
 
 la data d’imballaggio;
@@ -8828,6 +9331,7 @@ cemento stesso.
 4 Il numero 3 non si applica all’immissione sul mercato per impieghi secondo il
 
 numero 1.2.
+
 5 Le etichette devono essere scritte in almeno due lingue ufficiali, ben leggibili e
 
 durature.
@@ -8835,13 +9339,12 @@ durature.
 1bis
 Cromo(VI) nei prodotti in pelle
 bis
-1.1
-Definizione
+1 .1 Definizione
 Sono considerati prodotti in pelle contenenti cromo gli oggetti fabbricati interamente
 o parzialmente in pelle, se il loro tenore in cromo(VI) è pari o superiore allo 0,0003
 per cento in massa del peso a secco della pelle.
 
-1.2bis Divieto
+1bis.2 Divieto
 È vietata l’immissione sul mercato di prodotti in pelle contenenti cromo che vengono
 in contatto con la pelle.
 
@@ -8868,18 +9371,19 @@ Divieti
 1 La fabbricazione e l’immissione sul mercato di oggetti cadmiati da parte di un
 
 fabbricante sono vietate.
-155
 
-Direttiva 67/548/CEE del Consiglio, del 27 giu. 1967, concernente il ravvicinamento delle
-disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
+164
+
+136
+
+Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento
+delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
 all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag.
 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
 
-129
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell’equilibrio ecologico
 
 2 Per l’immissione sul mercato di apparecchiature elettriche ed elettroniche si applica
 
@@ -8923,6 +9427,9 @@ ai pezzi di ricambio per oggetti cadmiati.
 3 Su domanda motivata, l’UFAM, d’intesa con l’UFSP, può ammettere deroghe per
 
 altri oggetti se:
+
+3
+
 a.
 
 secondo lo stato della tecnica non esiste un prodotto alternativo non cadmiato;
@@ -8933,30 +9440,31 @@ b.
 non viene applicato più cadmio di quello necessario per l’impiego al quale
 l’oggetto è destinato.
 
-3
-
 Cadmio in oggetti zincati
 
 1 I fabbricanti che procedono alla zincatura di oggetti devono provvedere affinché il
 
 contenuto in massa di cadmio nello zinco applicato non superi lo 0,025 per cento.
+
 2 Il valore di cui al capoverso 1 è considerato rispettato se il tenore di cadmio della
 
 soluzione o della massa in fusione impiegata per la zincatura non è superiore ad esso.
+
 3 Gli oggetti zincati possono essere importati per scopi professionali o commerciali
 
 solo se il tenore di cadmio nello zinco applicato non supera il valore massimo di cui al
 capoverso 1.
+
 4 Il capoverso 3 non si applica all’importazione di oggetti zincati se sono solo
 
 ulteriormente lavorati o diversamente imballati in Svizzera e riesportati nella loro
 totalità.
 
-130
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
+137
 
 814.81
+
+Protezione dell’equilibrio ecologico
 
 5 Per l’immissione sul mercato di materiali e componenti per veicoli, veicoli nonché
 
@@ -8965,27 +9473,136 @@ componenti zincati si applicano i numeri 5, 7 capoversi 2 e 3 nonché l’allega
 
 3bis
 Cadmio nelle leghe per brasatura
-3.1bis Definizione
+3bis.1 Definizione
 Per brasatura s'intende un procedimento di giunzione realizzato con l'ausilio di leghe a
 temperature superiori a 450°C.
 
-3.2bis Divieti
+3bis.2 Divieti
 Sono vietate la fabbricazione e l’immissione sul mercato di leghe per brasatura con un
 contenuto in massa di cadmio pari o superiore allo 0,01 per cento.
 
-3.3bis Deroghe
-I divieti di cui al numero 3.2bis non si applicano alle leghe per brasatura utilizzate in
+3bis.3 Deroghe
+I divieti di cui al numero 3bis.2 non si applicano alle leghe per brasatura utilizzate in
 applicazioni militari e aerospaziali e alle leghe per brasatura utilizzate per motivi di
 sicurezza.
 
+3ter
+Piombo e suoi composti in oggetti destinati al grande pubblico
+3ter.1 Definizioni
+1 Si considera che un oggetto contenga piombo (n. CAS 7439-92-1) o un composto di
+
+piombo se esso, o una sua parte accessibile, presenta un contenuto in massa di piombo
+(espresso in metallo) pari o superiore allo 0,05 per cento.
+
+2 Un oggetto o una sua parte accessibile può essere messo in bocca dai bambini se è di
+altezza, lunghezza o larghezza inferiore a 5 cm o se presenta una parte staccabile o
+sporgente di tale dimensione.
+
+3ter.2 Divieti
+1 L’immissione sul mercato di oggetti contenenti piombo destinati al grande pubblico
+
+è vietata se, in condizioni d’uso normali o ragionevolmente prevedibili, gli oggetti o
+loro parti accessibili possono essere messi in bocca dai bambini.
+
+2 Per l’immissione sul mercato di imballaggi, oggetti trattati con pitture e lacche,
+
+materiali legnosi nonché apparecchiature elettriche ed elettroniche contenenti piombo
+o composti di piombo si applicano il numero 4 e gli allegati 2.8, 2.17 e 2.18.
+
+138
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+3ter.3 Relazione con l’ordinanza del 16 dicembre 2016165 sulle derrate
+alimentari e gli oggetti d’uso (ODerr)
+Si applica l’ODerr per l’immissione sul mercato di oggetti d’uso, giocattoli, gioielli e
+stoppini di candele contenenti piombo o composti di piombo destinati al grande
+pubblico, e tali oggetti o loro parti accessibili possono, in condizioni d’uso normali o
+ragionevolmente prevedibili, essere messi in bocca dai bambini.
+
+3ter.4 Deroghe
+1 Il divieto di cui al numero 3ter.2 non si applica:
+
+a.
+
+al vetro cristallo secondo l’allegato I (categorie 1, 2, 3 e 4) della direttiva
+69/493/CEE166;
+
+b.
+
+alle pietre preziose e semipreziose non sintetiche o ricostituite (voce tariffale
+7103), eccetto quelle trattate con piombo, suoi composti o suoi preparati
+contenenti tale sostanza;
+
+c.
+
+agli smalti, definiti come miscele vetrificabili risultanti dalla fusione, dalla
+vetrificazione o dalla sinterizzazione di minerali a una temperatura di almeno
+500°C;
+
+d.
+
+alle chiavi e alle serrature, compresi i lucchetti;
+
+e.
+
+agli strumenti musicali;
+
+f.
+
+agli oggetti e alle parti di oggetti contenenti leghe di ottone, se la concentrazione di piombo (espressa in metallo) nella lega di ottone non supera lo
+0,5 per cento in peso;
+
+g.
+
+alle punte per strumenti di scrittura;
+
+h.
+
+a oggetti devozionali;
+
+i.
+
+alle pile portatili zinco-carbone e alle pile a bottone.
+
+2 Il divieto di cui al numero 3ter.2 capoverso 1 non si applica inoltre a:
+
+165
+166
+
+a.
+
+oggetti contenenti piombo non rivestiti, se esiste la prova che il tasso di cessione del piombo dall’oggetto o da sue parti accessibili non supera
+0,05 μg/cm2 l’ora (equivalente a 0,05 μg/g/h);
+
+b.
+
+oggetti contenenti piombo rivestiti, se esiste la prova che non superano il tasso
+di cessione di cui alla lettera a e il rivestimento è sufficiente a garantire che
+questo tasso di cessione non è superato per un periodo di almeno due anni, in
+condizioni d’uso normali o ragionevolmente prevedibili.
+
+RS 817.02
+Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle
+legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969,
+pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006,
+pag. 81.
+
+139
+
+814.81
+
 4
 4.1
+
+Protezione dell’equilibrio ecologico
 
 Metalli pesanti in imballaggi
 Definizioni
 
 1 Sono considerati metalli pesanti il piombo, il cadmio, il mercurio e i loro composti
-
 nonché il cromo(VI).
 2 Sono considerati imballaggi, inclusi i componenti, i prodotti fabbricati con diversi
 
@@ -9013,14 +9630,8 @@ b.
 
 agli imballaggi fabbricati con altro vetro se il superamento del tenore di
 metalli pesanti di cui al numero 4.2 è riconducibile a materie prime secondarie
-
-131
-
-814.81
-
-Protezione dell’equilibrio ecologico
-
 e i metalli pesanti non sono stati aggiunti di proposito come componenti durante il processo di fabbricazione;
+
 c.
 
 alle capsule su bottiglie che contengono vino di un’annata anteriore al 1996;
@@ -9041,18 +9652,29 @@ pesanti.
 
 altri imballaggi. A tal fine tiene conto delle decisioni della Commissione basate
 sull’articolo 11 paragrafo 3 della direttiva 94/62/CE del Parlamento europeo e del
-Consiglio, del 20 dicembre 1994156, sugli imballaggi e sui rifiuti d’imballaggio, come
+Consiglio, del 20 dicembre 1994167, sugli imballaggi e sui rifiuti d’imballaggio, come
 pure dello stato della tecnica.
+
+167
+
+140
+
+GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente
+allegato possono essere consultati all’indirizzo www.cheminfo.ch.
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 5
 5.1
+
+814.81
 
 Metalli pesanti in veicoli
 Definizioni
 
 Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiva
-2000/53/CE157 appartenenti alle categorie M1 o N1 dell’allegato II parte A numero 1
-della direttiva 2007/46/CE158.
+2000/53/CE168 appartenenti alle categorie M1 o N1 dell’allegato II parte A numero 1
+della direttiva 2007/46/CE169.
 
 5.2
 
@@ -9064,27 +9686,10 @@ nuto per ogni materiale omogeneo in massa di piombo, mercurio o cromo(VI) è
 superiore allo 0,1 per cento o il cui contenuto in massa di cadmio è superiore allo 0,01
 per cento è vietata.
 2 È inoltre vietata l’immissione sul mercato di veicoli nuovi che contengono materiali
+
 o componenti secondo il capoverso 1.
 
-156
-
-GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente
-allegato possono essere consultati all’indirizzo www.cheminfo.ch.
-157 Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
-relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
-158 Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che
-istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei
-sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L
-263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del
-15.1.2015, pag. 1.
-
-132
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
 5.3
-
-814.81
 
 Deroghe
 
@@ -9093,7 +9698,7 @@ Deroghe
 a.
 
 ai materiali e ai componenti per veicoli elencati senza un limite temporale
-nell’allegato II della direttiva 2000/53/CE159, alle condizioni ivi specificate;
+nell’allegato II della direttiva 2000/53/CE170, alle condizioni ivi specificate;
 
 b.
 
@@ -9108,13 +9713,32 @@ del 1° agosto 2006 sul mercato, ad eccezione di:
 materiali o componenti i quali, secondo il capoverso 1 lettera a, possono essere
 immessi sul mercato.
 
+168
+
+Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
+relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
+169 Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che
+istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei
+sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L
+263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del
+15.1.2015, pag. 1.
+170 Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
+relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla
+direttiva 2016/774/UE, GU L 128 del 19.5.2016, pag. 4.
+
+141
+
+814.81
+
 5.4
+
+Protezione dell’equilibrio ecologico
 
 Etichettatura particolare
 
 I materiali e i componenti per veicoli devono essere etichettati o resi identificabili in
 con altri mezzi appropriati conformemente all’allegato II della direttiva
-2000/53/CE160.
+2000/53/CE171.
 
 5.5
 
@@ -9122,9 +9746,9 @@ Adeguamento delle eccezioni ed etichettatura
 
 1 D’intesa con l’UFSP, l’UFAM può adeguare i numeri 5.3 capoverso 1, 5.4 e 7
 
-capoverso 2 alla versione vigente dell’allegato II della direttiva 2000/53/CE161.
-2 Se nell’allegato II della direttiva 2000/53/CE è specificato per un materiale o un
+capoverso 2 alla versione vigente dell’allegato II della direttiva 2000/53/CE172.
 
+2 Se nell’allegato II della direttiva 2000/53/CE è specificato per un materiale o un
 componente originale un termine di scadenza antecedente il 1° agosto 2006, per la
 loro immissione sul mercato come pezzi di ricambio si applica la disposizione di cui al
 numero 5.3 capoverso 1 lettera b.
@@ -9134,28 +9758,18 @@ numero 5.3 capoverso 1 lettera b.
 
 Disposizioni transitorie
 
-1 Il divieto di cui al numero 1.2bis non si applica all’immissione sul mercato di prodotti
+1 Il divieto di cui al 1bis.2 non si applica all’immissione sul mercato di prodotti in pelle
 
-in pelle contenenti cromo forniti ai consumatori finali per la prima volta prima del 1°
-settembre 2016.
+contenenti cromo forniti ai consumatori finali per la prima volta prima del
+1° settembre 2016.
 
-159
+1bis Il divieto di cui al numero 3ter.2 capoverso 1 non si applica agli oggetti immessi sul
 
-Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
-relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla
-direttiva 2016/774/UE, GU L 128 del 19.5.2016, pag. 4.
-160 Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-161 Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-
-133
-
-814.81
-
-Protezione dell’equilibrio ecologico
+mercato per la prima volta prima del 1° gennaio 2019.
 
 2 Il divieto di cui al numero 5.2 capoverso 1 non si applica ai materiali e componenti
 
-per veicoli, se sono elencati nell’allegato II della direttiva 2000/53/CE162 e se sono
+per veicoli, se sono elencati nell’allegato II della direttiva 2000/53/CE173 e se sono
 stati immessi sul mercato per la prima volta entro i termini e alle condizioni menzionati in tale allegato.
 3 Il divieto di cui al numero 5.2 capoverso 2 non si applica ai veicoli che sono stati
 
@@ -9163,17 +9777,21 @@ immessi per la prima volta sul mercato in Svizzera o in uno Stato membro dell’
 dell’AELS che contengono materiali o componenti che possono essere immessi sul
 mercato secondo il capoverso 2.
 
-162
+171
+172
+173
 
-134
+142
 
+Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
+Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
 Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
 
 814.81
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 2.17163
+Allegato 2.17174
 (art. 3)
 
 Materiali legnosi
@@ -9184,6 +9802,7 @@ Definizioni
 1 Sono considerati materiali legnosi gli oggetti formati a partire da trucioli o fibre del
 
 legno, in particolare pannelli truciolari o pannelli di fibre grezzi o laminati.
+
 2 È definito materia prima secondaria il legno usato (legname di scarto) impiegato per
 
 la fabbricazione di materiali legnosi.
@@ -9226,7 +9845,7 @@ riesportati nella loro totalità.
 
 divieti di cui al numero 2 se:
 
-163
+174
 
 a.
 
@@ -9241,7 +9860,7 @@ o servono per l’impiego previsto.
 
 Aggiornato dal n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 561).
 
-135
+143
 
 814.81
 
@@ -9253,12 +9872,12 @@ Disposizione transitoria
 
 I divieti di cui al numero 2 entrano in vigore il 1° agosto 2006.
 
-136
+144
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-Allegato 2.18164
+Allegato 2.18175
 (art. 3)
 
 Apparecchiature elettriche ed elettroniche
@@ -9269,13 +9888,14 @@ Definizioni
 1 Per apparecchiature elettriche ed elettroniche si intendono gli apparecchi di cui
 
 all’articolo 3 punto 1 in combinato disposto con il punto 2 della direttiva
-2011/65/UE165, che rientrano nelle categorie di cui all’allegato I di questa direttiva.
-2 Per cavi si intendono tutti i cavi con una tensione nominale inferiore ai 250 volt che
+2011/65/UE176, che rientrano nelle categorie di cui all’allegato I di questa direttiva.
 
+2 Per cavi si intendono tutti i cavi con una tensione nominale inferiore ai 250 volt che
 servono da collegamento o da prolunga per collegare le apparecchiature elettriche ed
 elettroniche alla presa elettrica o per collegare tra di loro due o più apparecchiature
 elettriche ed elettroniche.
 3 Per pezzo di ricambio si intende una parte distinta di un’apparecchiatura elettrica o
+
 elettronica che può sostituire una parte di un’apparecchiatura elettrica o elettronica.
 L’apparecchiatura elettrica o elettronica non può funzionare come previsto in assenza
 di tale parte. La funzionalità dell’apparecchiatura elettrica o elettronica è ristabilita o è
@@ -9305,22 +9925,22 @@ Divieti
 
 possono essere immessi sul mercato se il contenuto in massa delle seguenti sostanze
 
-164
+175
 
 Introdotto dal n. II cpv. 1 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n. II
 cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O dell’UFAG del 27 ott. 2016,
 in vigore dal 1° dic. 2016 (RU 2016 4051).
-165 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla
+176 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla
 restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
 elettroniche, versione della GU L 174 del 1.7.2011, pag. 88.
 
-137
+145
 
 814.81
 
 Protezione dell’equilibrio ecologico
 
-elencate nell’allegato II della direttiva 2011/65/UE 166 supera i valori massimi di
+elencate nell’allegato II della direttiva 2011/65/UE 177 supera i valori massimi di
 concentrazione nei materiali omogenei:
 N.
 
@@ -9389,27 +10009,27 @@ b.
 
 agli oggetti, alle apparecchiature, agli utensili di grandi dimensioni, agli
 impianti di grandi dimensioni, ai mezzi di trasporto, alle macchine e ai pannelli fotovoltaici di cui all’articolo 2 paragrafo 4 lettere b–j della direttiva
-2011/65/UE167 secondo le definizioni di cui all’articolo 3 della direttiva;
+2011/65/UE178 secondo le definizioni di cui all’articolo 3 della direttiva;
 
 c.
 
 alle apparecchiature elettriche ed elettroniche, ai cavi e alle parti di ricambio
 che contengono le sostanze menzionate negli allegati III e IV della direttiva
-2011/65/UE168 per le applicazioni ivi riportate.
+2011/65/UE179 per le applicazioni ivi riportate.
 
 2 Il capoverso 1 lettere a e b non si applica agli oggetti, alle apparecchiature, agli
 
 utensili di grandi dimensioni, agli impianti di grandi dimensioni, ai mezzi di trasporto,
-166
+177
 
 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla
 restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
 elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata
 2016/1029/UE, GU L 168 del 25.6.2016, pag. 15.
-167 Cfr.nota al n. 1 cpv. 1.
-168 Cfr. nota al n. 2 cpv. 1.
+178 Cfr.nota al n. 1 cpv. 1.
+179 Cfr. nota al n. 2 cpv. 1.
 
-138
+146
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -9430,7 +10050,8 @@ elettrica o elettronica deve garantire che sia stata progettata e fabbricata con
 2 Il fabbricante deve predisporre la documentazione tecnica necessaria ed eseguire
 
 personalmente o fare eseguire la procedura di controllo interno della produzione
-conformemente all’allegato II, modulo A, della decisione n. 768/2008/CE169.
+conformemente all’allegato II, modulo A, della decisione n. 768/2008/CE180.
+
 3 Qualora la conformità delle apparecchiature elettriche o elettroniche alle prescri-
 
 zioni di cui al numero 2 sia stata dimostrata dalla procedura di cui al capoverso 2, il
@@ -9441,11 +10062,11 @@ conformità alle prescrizioni di cui al numero 2 può essere dimostrata nel cont
 tale procedura. Può essere redatta una documentazione tecnica unica.
 4 La dichiarazione di conformità deve avere la struttura tipo di cui all’allegato VI della
 
-direttiva 2011/65/UE170, contenere gli elementi indicati in tale allegato VI ed essere
+direttiva 2011/65/UE181, contenere gli elementi indicati in tale allegato VI ed essere
 aggiornata periodicamente. Essa va redatta in una delle lingue ufficiali svizzere o in
 inglese.
-5 Il fabbricante deve garantire che siano predisposte le procedure volte a garantire che
 
+5 Il fabbricante deve garantire che siano predisposte le procedure volte a garantire che
 la produzione in serie continui a essere conforme ai requisiti di cui al presente allegato. Vanno tenute in debito conto le modifiche della progettazione o delle caratteristiche degli apparecchi, nonché le modifiche delle norme armonizzate o delle specifiche tecniche in riferimento a cui è dichiarata la conformità delle apparecchiature
 elettriche ed elettroniche.
 6 Il fabbricante deve conservare la documentazione tecnica e la dichiarazione di
@@ -9461,14 +10082,14 @@ qualora le dimensioni o la natura delle apparecchiature non lo consentano, che
 le informazioni prescritte siano fornite sull’imballaggio o in un documento di
 accompagnamento delle apparecchiature;
 
-169
+180
 
 Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008,
 relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la
 decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
-170 Cfr. nota al n. 1 cpv. 1.
+181 Cfr. nota al n. 1 cpv. 1.
 
-139
+147
 
 814.81
 b.
@@ -9533,7 +10154,7 @@ un periodo di dieci anni dall’immissione dell’apparecchiature elettriche o
 elettroniche sul mercato, l’importatore deve tenere a disposizione dell’autorità cantonale competente una copia della dichiarazione UE di conformità secondo l’articolo 13 della direttiva 2011/65/UE e garantire che, su richiesta, la documentazione
 tecnica possa essere messa a disposizione di tale autorità.
 
-140
+148
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -9545,6 +10166,7 @@ elettronica non sia conforme ai requisiti del numero 2, fatti salvi i numeri 3 e
 può immettere tale apparecchiatura sul mercato prima che l’apparecchiatura sia
 conforme a detti requisiti; egli deve informarne il fabbricante e l’autorità cantonale
 competente.
+
 6 L’importatore che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
 
 elettronica che ha immesso sul mercato non sia conforme ai requisiti del presente
@@ -9573,6 +10195,7 @@ cui al numero 4.1 capoverso 7 nonché al numero 4.2 capoverso 3.
 elettronica non sia conforme ai requisiti del numero 2, fatti salvi i numeri 3 e 8, può
 mettere tale apparecchiatura a disposizione sul mercato solo dopo che è stato garantito
 che l’apparecchiatura è conforme a questi requisiti; egli deve informarne il fabbricante o l’importatore nonché l’autorità cantonale competente.
+
 3 Il commerciante che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
 
 elettronica che ha immesso sul mercato non sia conforme ai requisiti del presente
@@ -9592,7 +10215,7 @@ conformità siano conformi ai requisiti del presente allegato.
 
 siderati conformi ai requisiti del presente allegato se:
 
-141
+149
 
 814.81
 
@@ -9618,7 +10241,7 @@ allegato nel modo seguente:
 a.
 
 il numero 2 conformemente alle modifiche dell’allegato II della direttiva
-2011/65/UE171;
+2011/65/UE182;
 
 b.
 
@@ -9626,7 +10249,6 @@ il numero 3 capoverso 1 lettera c, alla versione vigente degli allegati III e IV
 della direttiva 2011/65/UE.
 
 2 L’UFAM indica nel Foglio federale il titolo nonché il riferimento o la fonte delle
-
 norme armonizzate di cui al numero 5 capoverso 2 lettera b.
 
 7
@@ -9644,9 +10266,9 @@ Disposizioni transitorie
 
 a.
 
-171
+182
 
-142
+150
 
 alle seguenti apparecchiature immesse sul mercato per la prima volta in
 Svizzera o in uno Stato membro dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS) prima delle date indicate:
@@ -9676,8 +10298,8 @@ Apparecchiatura
 
 Data
 
-Apparecchiature che non rientrano nell’ambito di applicazione della direttiva 2002/95/CE172 e che non sarebbero
-conformi ai requisiti della direttiva 2011/65/UE173
+Apparecchiature che non rientrano nell’ambito di applicazione della direttiva 2002/95/CE183 e che non sarebbero
+conformi ai requisiti della direttiva 2011/65/UE184
 (art. 2 par. 2 della direttiva 2011/65/UE)
 
 22 luglio 2019
@@ -9704,8 +10326,8 @@ dell’Associazione europea di libero scambio (AELS) prima del 22 luglio
 2019.
 
 3 I divieti di cui al numero 2 non si applicano ai cavi e ai pezzi di ricambio delle
-apparecchiature elettriche ed elettroniche che:
 
+apparecchiature elettriche ed elettroniche che:
 a.
 
 sono state immesse sul mercato secondo i capoversi 1 e 2; oppure
@@ -9729,23 +10351,22 @@ dell’Associazione europea di libero scambio (AELS) prima del 1° luglio 2016, 
 condizione che il riutilizzo avvenga in sistemi controllabili di restituzione a circuito
 chiuso da impresa a impresa e che la presenza di parti riutilizzate sia comunicata al
 consumatore.
-172
+183
 
 Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, sulla
 restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
 elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata l’ultima volta dalla decisione
 2011/534/UE, GU L 234 del 10.9.2010, pag. 44, abrogata dalla direttiva 2011/65/UE GU
 L 174 del 1.7.2011 pag. 88.
-173 Cfr. nota al n. 1 cpv. 1.
+184 Cfr. nota al n. 1 cpv. 1.
 
-143
+151
 
 814.81
 
 Protezione dell’equilibrio ecologico
 
 5 I capoversi 1 lettera a, 3 e 4 non si applicano alle apparecchiature elettriche ed
-
 elettroniche, ai cavi e ai pezzi di ricambio che contengono esabromobifenile o difenileteri polibromati ad eccezione del decabromodifeniletere.
 
-144
+152
