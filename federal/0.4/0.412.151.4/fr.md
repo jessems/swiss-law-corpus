@@ -4,12 +4,12 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-16-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-16-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduction1
+Traduction
 
 0.412.151.4
 
@@ -20,7 +20,7 @@ capacité et des attestations de la formation professionnelle initiale
 Conclu le 30 octobre 2014
 Entré en vigueur par échange de notes le 1er janvier 2015
 
-(Etat le 1er janvier 2017)
+(Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse
 et
@@ -56,8 +56,6 @@ d.
 certificat de capacité (CC) liechtensteinois.
 
 RO 2015 53
-1
-Texte original allemand.
 
 1
 
@@ -179,18 +177,17 @@ de la Principauté du Liechtenstein:
 Johann N. Schneider-Ammann
 
 Aurelia Frick
-
 3
 
 0.412.151.4
 
 Formation professionnelle
 
-Annexe2
+Annexe1
 (art. 4, al. 1)
 
 Reconnaissance mutuelle des certificats de la formation
-professionnelle initiale3
+professionnelle initiale2
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
 sion
@@ -199,6 +196,8 @@ Dénominations professionnelles CH/FL
 au féminin
 
 80200 Agent d’exploitation CFC/
+Agent d’exploitation CC
+95004 Agent d’exploitation CFC/
 Agent d’exploitation CC
 80103 Agent de propreté AFP/
 Agent de propreté AP
@@ -216,19 +215,17 @@ Agriculteur CC
 l’agriculture)
 15008 Agropraticien AFP/
 Agropraticien AP
-15010 Agropraticien AFP/
-Agropraticien AP
 15009 Agropraticien AFP/
+Agropraticien AP
+15010 Agropraticien AFP/
 Agropraticien AP
 15011 Agropraticien AFP/
 Agropraticien AP
 47116 Aide en informatique AFP/
 Aide en informatique AP
-86913 Aide en soins et
-accompagnement AFP/
-Aide en soins et
-accompagnement AP
 
+Agente d’exploitation CFC/
+Agente d’exploitation CC
 Agente d’exploitation CFC/
 Agente d’exploitation CC
 Agente de propreté AFP/
@@ -255,33 +252,29 @@ Agropraticienne AFP/
 Agropraticienne AP
 Aide en informatique AFP/
 Aide en informatique AP
-Aide en soins et
-accompagnement AFP/
-Aide en soins et
-accompagnement AP
 
+1
 2
-3
 
 4
 
 Orientations
 
+Agriculture
 Cultures
 spéciales
-Agriculture
 Vinification
 
-Mise à jour selon les mod. entrées en vigueur respectivement le 1er janv. 2016
-(RO 2016 47) et le 1er janv. 2017 (RO 2016 3151).
+Mise à jour selon les mod. entrées en vigueur le 1er janv. 2016 (RO 2016 47), le
+1er janv. 2017 (RO 2016 3151) et le 1er janv. 2018 (RO 2017 5201).
 Jusqu’au 1er janv. 2016, pour chaque titre professionnel une publication sous la forme
-d’un renvoi à l’ordonnance relative était publiée dans le RO. Actuellement, les ordonnances suisses qui s’appliquent à la reconnaissance mutuelle des certificats ne sont publiées intégralement dans le RO.
+d’un renvoi à l’ordonnance relative était publiée dans le RO. Actuellement, les ordonnances suisses qui s’appliquent à la reconnaissance mutuelle des certificats sont publiées
+intégralement dans le RO.
 Pour chaque titre professionnel une publication sous la forme d’un renvoi à la source où
 l’ordonnance relative est disponible est publiée dans le Liechtensteinischen
-Landesgesetzblatt. Les ordonnances liechtensteinoises qui s’appliquent à la reconnaissance mutuelle des certificats ne sont pas publiées dans le Liechtensteinischen
-Landesgesetzblatt. Le texte intégral des ordonnance peut être commandé auprès du Amt
-für Berufsbildung und Berufsberatung, Postplatz 2, 9494 Schaan, ou être consulté sur
-Internet sous: www.abb.llv.li > Bildungsverordnungen.
+Landesgesetzblatt. Les ordonnances liechtensteinoises qui s’appliquent à la reconnaissance mutuelle des certificats sont pas publiées dans le Liechtensteinischen
+Landesgesetzblatt. Le texte intégral des ordonnance peut être commandé auprès de l’Amt
+für Berufsbildung und Berufsberatung, Postplatz 2, 9494 Schaan, ou être consulté sur Internet sous: www.abb.llv.li > Bildungsverordnungen.
 
 Reconnaissance mutuelle des certificats de capacité et des attestations
 de la formation professionnelle initiale. Ac. avec le Liechtenstein
@@ -297,8 +290,16 @@ au féminin
 
 Orientations
 
-47705 Aide en technique du
+Aide en soins et
+86913 Aide en soins et
+accompagnement AFP/
+accompagnement AFP/
+Aide en soins et
+Aide en soins et
+accompagnement AP
+accompagnement AP
 Aide en technique du
+47705 Aide en technique du
 bâtiment AFP/
 bâtiment AFP/
 Aide en technique du bâtiment APAide en technique du bâtiment AP
@@ -315,22 +316,29 @@ Aide-constructeur métallique AP Aide-constructrice métallique AP
 Aide-maçonne AFP/
 Aide-maçon AP
 Aide-maçonne AP
-30506 Aide-menuisier AFP/
 Aide-menuisière AFP/
-Aide-menuisier AP
+30506 Aide-menuisier AFP/
 Aide-menuisière AP
-Aide-peintre AFP
+Aide-menuisier AP
 53003 Aide-peintre AFP
+Aide-peintre AFP
 Aide-peintre AP
 Aide-peintre AP
 Aide-plâtrière AFP
 52003 Aide-plâtrier AFP
 Aide-plâtrière AP
 Aide-plâtrier AP
-51913 Aide-polybâtisseur AFP/
 Aide-polybâtisseuse AFP/
-Aide-polybâtisseur AP
+51913 Aide-polybâtisseur AFP/
 Aide-polybâtisseuse AP
+Aide-polybâtisseur AP
+16003 Arboriculteur CFC (Champ
+Arboricultrice CFC (Champ
+professionnel de l’agriculture)/ professionnel de l’agriculture)/
+Arboriculteur CC (Champ
+Arboricultrice CC (Champ
+professionnel de l’agriculture)
+professionnel de l’agriculture)
 68103 Assistant de bureau AFP/
 Assistante de bureau AFP/
 Assistant de bureau AP
@@ -347,27 +355,18 @@ Assistant du commerce de
 Assistante du commerce de
 détail AP
 détail AP
-71195 Assistant du commerce de
+71104 Assistant du commerce de
 Assistante du commerce de
 Branche:
 détail AFP/
 détail AFP/
-Logistique des
-pièces détachées
+Supports audio,
 Assistant du commerce de
 Assistante du commerce de
+audiovisuel et
 détail AP
 détail AP
-71112 Assistant du commerce de
-Assistante du commerce de
-Branche:
-détail AFP/
-détail AFP/
-BoulangeriepatîsserieAssistant du commerce de
-Assistante du commerce de
-confiserie
-détail AP
-détail AP
+musiques
 71105 Assistant du commerce de
 Assistante du commerce de
 Branche:
@@ -378,23 +377,14 @@ Assistante du commerce de
 Electronics
 détail AP
 détail AP
-71129 Assistant du commerce de
-Assistante du commerce de
-Branche: Do-itdétail AFP/
-détail AFP/
-yourself
-Assistant du commerce de
-Assistante du commerce de
-détail AP
-détail AP
-71126 Assistant du commerce de
+71106 Assistant du commerce de
 Assistante du commerce de
 Branche:
 détail AFP/
 détail AFP/
-Quincaillerie
-Assistant du commerce de
+Montres-BijouxAssistant du commerce de
 Assistante du commerce de
+Pierres
 détail AP
 détail AP
 
@@ -413,164 +403,6 @@ au féminin
 
 Orientations
 
-71125 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71123 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71114 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71193 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71120 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71127 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71197 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71194 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71118 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71124 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71192 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71111 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-Assistante du commerce de
-détail AFP/
-Assistante du commerce de
-détail AP
-
-Branche: Electroménagers
-
-6
-
-Branche:
-Peinture
-Branche:
-Economie carnée
-Branche: Flower
-
-Branche: Garden
-
-Branche: Ménage
-
-Branche:
-Kiosque
-Branche: Landi
-
-Branche:
-Maroquinerie et
-articles de sport
-Branche:
-Ameublement
-Branche:
-Instruments de
-musique
-Branche:
-Produits nutritifs
-et stimulants
-
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
-
-0.412.151.4
-
-No de la Dénominations professionnelles CH/FL
-profes- au masculin
-sion
-
-Dénominations professionnelles CH/FL
-au féminin
-
-Orientations
-
-71122 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71119 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71198 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
-71117 Assistant du commerce de
-détail AFP/
-Assistant du commerce de
-détail AP
 71109 Assistant du commerce de
 détail AFP/
 Assistant du commerce de
@@ -579,7 +411,15 @@ détail AP
 détail AFP/
 Assistant du commerce de
 détail AP
-71128 Assistant du commerce de
+71111 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71112 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71114 Assistant du commerce de
 détail AFP/
 Assistant du commerce de
 détail AP
@@ -587,11 +427,19 @@ détail AP
 détail AFP/
 Assistant du commerce de
 détail AP
-71104 Assistant du commerce de
+71117 Assistant du commerce de
 détail AFP/
 Assistant du commerce de
 détail AP
-71106 Assistant du commerce de
+71118 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71119 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71120 Assistant du commerce de
 détail AFP/
 Assistant du commerce de
 détail AP
@@ -645,45 +493,185 @@ détail AFP/
 Assistante du commerce de
 détail AP
 
-Branche:
-Papeterie
-
-21807 Assistant en boucherie et
-charcuterie AFP/
-Assistant en boucherie et
-charcuterie AP
-
-Assistante en boucherie et
-charcuterie AFP/
-Assistante en boucherie et
-charcuterie AP
-
-Branche:
-Parfumerie
-Branche: Poste
-
-Branche:
-Chaussures
 Branche: Jouets
+
+71122 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+
+6
 
 Branche:
 Articles de sport
-Branche: Tapis et
-revêtements de
-sols
+Branche:
+Produits nutritifs
+et stimulants
+Branche:
+Boulangeriepatîsserieconfiserie
+Branche:
+Economie carnée
 Branche: Textile
 
 Branche:
-Supports audio,
-audiovisuel et
-musiques
+Chaussures
 Branche:
-Montres-BijouxPierres
+Maroquinerie et
+articles de sport
+Branche:
+Parfumerie
+Branche: Garden
+
 Branche:
 Magasins
 soécialisés en
 biens
 zoologiques
+Branche:
+Papeterie
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
+
+0.412.151.4
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Dénominations professionnelles CH/FL
+au féminin
+
+Orientations
+
+71123 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71124 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71125 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71126 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71127 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71128 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71129 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71192 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71193 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71194 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71195 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+71197 Assistant du commerce de
+détail AFP/
+Assistant du commerce de
+détail AP
+
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+Assistante du commerce de
+détail AFP/
+Assistante du commerce de
+détail AP
+
+Branche:
+Peinture
+Branche:
+Ameublement
+Branche: Electroménagers
+Branche:
+Quincaillerie
+Branche: Ménage
+
+Branche: Tapis et
+revêtements de
+sols
+Branche: Do-ityourself
+Branche:
+Instruments de
+musique
+Branche: Flower
+
+Branche: Landi
+
+Branche:
+Logistique des
+pièces détachées
+Branche:
+Kiosque
 
 7
 
@@ -700,6 +688,23 @@ au féminin
 
 Orientations
 
+71198 Assistant du commerce de
+Assistante du commerce de
+Branche: Poste
+détail AFP/
+détail AFP/
+Assistant du commerce de
+Assistante du commerce de
+détail AP
+détail AP
+21807 Assistant en boucherie et
+Assistante en boucherie et
+charcuterie AFP/
+charcuterie AFP/
+Assistant en boucherie et
+Assistante en boucherie et
+charcuterie AP
+charcuterie AP
 46317 Assistant en maintenance
 Assistante en maintenance
 d’automobiles AFP/
@@ -708,23 +713,23 @@ Assistant en maintenance
 Assistante en maintenance
 d’automobiles AP
 d’automobiles AP
-Assistante en médias
 35316 Assistant en médias
+Assistante en médias
 imprimés AFP/
 imprimés AFP/
 Assistant en médias imprimés AP Assistante en médias imprimés AP
-70610 Assistant en pharmacie CFC/
 Assistante en pharmacie CFC/
-Assistant en pharmacie CC
+70610 Assistant en pharmacie CFC/
 Assistante en pharmacie CC
+Assistant en pharmacie CC
 Assistante en podologie CFC/
 82116 Assistant en podologie CFC/
 Assistante en podologie CC
 Assistant en podologie CC
-Assistante en podologie CFC/
 82117 Assistant en podologie CFC/
-Assistante en podologie CC
+Assistante en podologie CFC/
 Assistant en podologie CC
+Assistante en podologie CC
 85701 Assistant en promotion de
 Assistante en promotion de
 l’activité physique et de la
@@ -737,7 +742,14 @@ l’activité physique et de la
 l’activité physique et de la
 santé CC
 santé CC
+Assistante en soins et santé
 86911 Assistant en soins et santé
+communautaire
+communautaire
+CFC/Assistant en soins et santé CFC/Assistante en soins et santé
+communautaire CC
+communautaire CC
+86914 Assistant en soins et santé
 Assistante en soins et santé
 communautaire CFC/
 communautaire CFC/
@@ -764,19 +776,36 @@ Assistante socio-éducative CFC/ AccompagneAssistant socio-éducatif CC
 Assistante socio-éducatif CC
 ment des
 personnes âgées
+94306 Assistant socio-éducatif CFC/
+Assistante socio-éducative CFC/ AccompagneAssistant socio-éducatif CC
+Assistante socio-éducatif CC
+ment des enfants
 94307 Assistant socio-éducatif CFC/
 Assistante socio-éducative CFC/ Variante
 Assistant socio-éducatif CC
 Assistante socio-éducatif CC
 généraliste
-94306 Assistant socio-éducatif CFC/
-Assistante socio-éducative CFC/ Accompagnement des enfants
-Assistant socio-éducatif CC
-Assistante socio-éducatif CC
-Assistante vernisseuse AFP/
+
+8
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Dénominations professionnelles CH/FL
+au féminin
+
+0.412.151.4
+
+Orientations
+
 45305 Assistant vernisseur AFP/
-Assistante vernisseur AP
+Assistante vernisseuse AFP/
 Assistant vernisseur AP
+Assistante vernisseur AP
 Assistante-constructrice de
 51412 Assistant-constructeur de
 fondations AFP
@@ -795,23 +824,6 @@ de voies de communication)
 (champ professionnel
 Construction de voies de
 communication)
-
-8
-
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
-
-No de la Dénominations professionnelles CH/FL
-profes- au masculin
-sion
-
-Dénominations professionnelles CH/FL
-au féminin
-
-0.412.151.4
-
-Orientations
-
 Assistante-constructrice de
 51423 Assistant-constructeur de
 fondations AFP
@@ -830,15 +842,15 @@ de voies de communication)
 (champ professionnel
 Construction de voies de
 communication)
-51415 Assistant-constructeur de
 Assistante-constructrice de
+51415 Assistant-constructeur de
 routes AFP (champ professionnel routes AFP (champ professionnel
 Construction de voies de
 Construction de voies de
 communication)/
 communication)/
-Assistant-constructeur de
 Assistante-constructrice de
+Assistant-constructeur de
 routes AP (champ professionnel routes AP (champ professionnel
 Construction de voies de
 Construction de voies de
@@ -876,6 +888,22 @@ de voies de communication)
 (champ professionnel
 Construction de voies de
 communication)
+
+9
+
+0.412.151.4
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Formation professionnelle
+
+Dénominations professionnelles CH/FL
+au féminin
+
+Orientations
+
 Assistante-constructrice de sols
 51424 Assistant-constructeur de sols
 industriels et de chapes AFP
@@ -894,22 +922,6 @@ de voies de communication)
 (champ professionnel
 Construction de voies de
 communication)
-
-9
-
-0.412.151.4
-
-No de la Dénominations professionnelles CH/FL
-profes- au masculin
-sion
-
-Formation professionnelle
-
-Dénominations professionnelles CH/FL
-au féminin
-
-Orientations
-
 51422 Assistant-constructeur de voies Assistante-constructrice de voies
 ferrées AFP
 ferrées AFP (champ professionnel
@@ -925,14 +937,44 @@ communication)
 Automaticienne CFC/
 Automaticien CC
 Automaticienne CC
-Bottière-orthopédiste CFC/
+16403 Aviculteur CFC (Champ profes- Avicultrice CFC (Champ professionnel de l’agriculture)/
+sionnel de l’agriculture)/
+Aviculteur CC (Champ profes- Avicultrice CC (Champ professionnel de l’agriculture)
+sionnel de l’agriculture)
 36105 Bottier-orthopédiste CFC/
-Bottière-orthopédiste CC
+Bottière-orthopédiste CFC/
 Bottier-orthopédiste CC
-Bouchère-charcutière CFC/
+Bottière-orthopédiste CC
+Bouchère-charcutière AFP/
+21812 Boucher-charcutier AFP/
+Bouchère-charcutière AP
+Boucher-charcutier AP
 21806 Boucher-charcutier CFC/
+Bouchère-charcutière CFC/
+Boucher-charcutier CC
+Bouchère-charcutière CC
+Bouchère-charcutière CFC/
+21808 Boucher-charcutier CFC/
 Bouchère-charcutière CC
 Boucher-charcutier CC
+Bouchère-charcutière CFC/
+Production
+21809 Boucher-charcutier CFC/
+Bouchère-charcutière CC
+Boucher-charcutier CC
+21810 Boucher-charcutier CFC/
+Bouchère-charcutière CFC/
+Transformation
+Boucher-charcutier CC
+Bouchère-charcutière CC
+Bouchère-charcutière CFC/
+Commercialisa21811 Boucher-charcutier CFC/
+Bouchère-charcutière CC
+tion
+Boucher-charcutier CC
+21107 Boulanger-pâtissierBoulangère-pâtissièreconfiseur AFP/
+confiseuse AFP/
+Boulanger-pâtissier-confiseur AP Boulangère-pâtissièreconfiseuse AP
 21104 Boulanger-pâtissierBoulangère-pâtissièreconfiseur CFC/
 confiseuse CFC/
 Boulanger-pâtissier-confiseur CC Boulangère-pâtissièreconfiseuse CC
@@ -940,45 +982,6 @@ Boulanger-pâtissier-confiseur CC Boulangère-pâtissièreconfiseuse CC
 confiseuse CFC/
 pâtisserie
 Boulanger-pâtissier-confiseur CC Boulangère-pâtissièreconfiseuse CC
-21106 Boulanger-pâtissierBoulangère-pâtissièrePâtisserieconfiseur CFC/
-confiseuse CFC/
-confiserie
-Boulanger-pâtissier-confiseur CC Boulangère-pâtissièreconfiseuse CC
-21107 Boulanger-pâtissierBoulangère-pâtissièreconfiseur AFP/
-confiseuse AFP/
-Boulanger-pâtissier-confiseur AP Boulangère-pâtissièreconfiseuse AP
-51103 Carreleur CFC/Carreleur CC
-Carreleuse CFC/Carreleuse CC
-45304 Carrossier-peintre CFC/
-Carrossière-peintre CFC/
-Carrossier-peintre CC
-Carrossière-peintre CC
-Carrossière-tôlière CFC/
-45303 Carrossier-tôlier CFC/
-Carrossière-tôlière CC
-Carrossier-tôlier CC
-39506 Céramiste CFC/
-Céramiste CFC/
-Céramiste CC
-Céramiste CC
-30303 Charpentier CFC/
-Charpentière CFC/
-Charpentier CC
-Charpentier CC
-Coiffeuse AFP/Coiffeuse AP
-82013 Coiffeur AFP/Coiffeur AP
-82012 Coiffeur CFC/Coiffeur CC
-Coiffeuse CFC/Coiffeuse CC
-82014 Coiffeur CFC/Coiffeur CC
-Coiffeuse CFC/Coiffeuse CC
-Conductrice de véhicules
-73305 Conducteur de véhicules
-légers AFP
-légers AFP
-Conductrice de véhicules
-Conducteur de véhicules
-légers AP
-légers AP
 
 10
 
@@ -996,6 +999,46 @@ au féminin
 
 Orientations
 
+21106 Boulanger-pâtissierBoulangère-pâtissièrePâtisserieconfiseur CFC/
+confiseuse CFC/
+confiserie
+Boulanger-pâtissier-confiseur CC Boulangère-pâtissièreconfiseuse CC
+51103 Carreleur CFC/Carreleur CC
+Carreleuse CFC/Carreleuse CC
+Carrossière-peintre CFC/
+45304 Carrossier-peintre CFC/
+Carrossière-peintre CC
+Carrossier-peintre CC
+45303 Carrossier-tôlier CFC/
+Carrossière-tôlière CFC/
+Carrossier-tôlier CC
+Carrossière-tôlière CC
+Caviste CFC (Champ profes22603 Caviste CFC (Champ professionnel de l’agriculture)/
+sionnel de l’agriculture)/
+Caviste CC (Champ profesCaviste CC (Champ professionnel de l’agriculture)
+sionnel de l’agriculture)
+39506 Céramiste CFC/
+Céramiste CFC/
+Céramiste CC
+Céramiste CC
+Charpentière CFC/
+30303 Charpentier CFC/
+Charpentier CC
+Charpentier CC
+82013 Coiffeur AFP/Coiffeur AP
+Coiffeuse AFP/Coiffeuse AP
+Coiffeuse CFC/Coiffeuse CC
+82012 Coiffeur CFC/Coiffeur CC
+82014 Coiffeur CFC/Coiffeur CC
+Coiffeuse CFC/Coiffeuse CC
+Conductrice de véhicules
+73305 Conducteur de véhicules
+légers AFP
+légers AFP
+Conductrice de véhicules
+Conducteur de véhicules
+légers AP
+légers AP
 73304 Conducteur de véhicules
 Conductrice de véhicules
 lourds CFC/
@@ -1026,6 +1069,20 @@ Constructeur d’installation de
 Constructrice d’installation de
 ventilation CC
 ventilation CC
+
+11
+
+0.412.151.4
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Formation professionnelle
+
+Dénominations professionnelles CH/FL
+au féminin
+
 51408 Constructeur de fondations CFC Constructrice de fondations CFC
 (champ professionnel
 (champ professionnel Construction
@@ -1078,22 +1135,6 @@ de voies de communication)
 (champ professionnel
 Construction de voies de
 communication)
-
-11
-
-0.412.151.4
-
-No de la Dénominations professionnelles CH/FL
-profes- au masculin
-sion
-
-Formation professionnelle
-
-Dénominations professionnelles CH/FL
-au féminin
-
-Orientations
-
 51409 Constructeur de sols industriels et Constructrice de sols industriels et
 de chapes CFC
 de chapes CFC
@@ -1126,16 +1167,35 @@ de voies de communication)
 (champ professionnel
 Construction de voies de
 communication)
-Constructrice de voies ferrées CFC
+
+12
+
+Orientations
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Dénominations professionnelles CH/FL
+au féminin
+
+0.412.151.4
+
+Orientations
+
 51407 Constructeur de voies
+Constructrice de voies ferrées CFC
 ferrées CFC (champ professionnel (champ professionnel Construction
-de voies de communication)/
 Construction de voies de
-Constructrice de voies ferrées CC
+de voies de communication)/
 communication)/
+Constructrice de voies ferrées CC
 Constructeur de voies ferrées CC (champ professionnel Construction
-de voies de communication)
 (champ professionnel
+de voies de communication)
 Construction de voies de
 communication)
 Constructrice de voies ferrées CFC
@@ -1161,35 +1221,68 @@ Travaux de forge
 44505 Constructeur métallique CFC/
 Constructrice métallique CC
 Constructeur métallique CC
-44507 Constructeur métallique CFC/
 Constructrice métallique CFC/
 Charpente
-Constructeur métallique CC
+44507 Constructeur métallique CFC/
 Constructrice métallique CC
 métallique
-Cordonnière CFC/
+Constructeur métallique CC
 36104 Cordonnier CFC/
-Cordonnière CC
+Cordonnière CFC/
 Cordonnier CC
+Cordonnière CC
 Courtepointière CFC/
 28502 Courtepointier CFC/
 Courtepointière CC
 Courtepointier CC
-28503 Couturier d’intérieur AFP/
 Couturière d’intérieur AFP/
+28503 Couturier d’intérieur AFP/
 Couturier d’intérieur AP
 Couturier d’intérieur AP
+51915 Couvreur CFC (champ profesCouvreuse CFC (champ professionnel Enveloppe des édifices)/ sionnel Enveloppe des édifices)/
+Couvreur CC (champ profesCouvreuse CC (champ professionnel Enveloppe des édifices) sionnel Enveloppe des édifices)
 27121 Créateur de vêtements CFC/
 Créatrice de vêtements CFC/
 Créateur de vêtements CC
 Créatrice de vêtements CC
-79007 Cuisinier CFC/Cuisinier CC
+Cuisinière en diététique CFC/
+79004 Cuisinier en diététique CFC/
+Cuisinière en diététique CC
+Cuisinier en diététique CC
 Cuisinière CFC/Cuisinière CC
+79007 Cuisinier CFC/Cuisinier CC
+64008 Dessinateur CFC/
+Dessinatrice CFC/
+orientation
+Dessinateur CC
+Dessinatrice CC
+Architecture
+Dessinatrice CFC/
+orientation Génie
+64009 Dessinateur CFC/
+Dessinatrice CC
+civil
+Dessinateur CC
+64010 Dessinateur CFC/
+Dessinatrice CFC/
+orientation
+Dessinateur CC
+Dessinatrice CC
+Architecture
+d’intérieur
+64011 Dessinateur CFC/
+Dessinatrice CFC/
+orientation
+Dessinateur CC
+Dessinatrice CC
+Architecture
+paysagère
 
-12
+13
 
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
+0.412.151.4
+
+Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -1198,29 +1291,7 @@ sion
 Dénominations professionnelles CH/FL
 au féminin
 
-79004 Cuisinier en diététique CFC/
-Cuisinier en diététique CC
-64008 Dessinateur CFC/
-Dessinateur CC
-64009 Dessinateur CFC/
-Dessinateur CC
-64010 Dessinateur CFC/
-Dessinateur CC
-
-Cuisinière en diététique CFC/
-Cuisinière en diététique CC
-Dessinatrice CFC/
-Dessinatrice CC
-Dessinatrice CFC/
-Dessinatrice CC
-Dessinatrice CFC/
-Dessinatrice CC
-
-64011 Dessinateur CFC/
-Dessinateur CC
-
-Dessinatrice CFC/
-Dessinatrice CC
+Orientations
 
 64012 Dessinateur CFC/
 Dessinateur CC
@@ -1228,20 +1299,6 @@ Dessinateur CC
 Dessinatrice CFC/
 Dessinatrice CC
 
-0.412.151.4
-
-Orientations
-
-orientation
-Architecture
-orientation Génie
-civil
-orientation
-Architecture
-d’intérieur
-orientation
-Architecture
-paysagère
 orientation
 Planification du
 territoire
@@ -1276,6 +1333,18 @@ Ebéniste CC/Menuisier CC
 Ebéniste CC/Menuisière CC
 ski
 Ebéniste CC/Menuisier CC
+51917 Echafaudeur CFC (champ
+Echafaudeuse CFC (champ
+professionnel Enveloppe
+professionnel Enveloppe
+des édifices)/
+des édifices)/
+Echafaudeur CC (champ
+Echafaudeuse CC (champ
+professionnel Enveloppe
+professionnel Enveloppe
+des édifices)
+des édifices)
 47414 Electricien de montage CFC/
 Electricienne de montage CFC/
 Electricien de montage CC
@@ -1288,24 +1357,37 @@ Electricienne de réseau CFC/
 47417 Electricien de réseau CFC/
 Electricienne de réseau CC
 Electricien de réseau CC
+47006 Electronicien en multimédia CFC/ Electronicienne en multiméElectronicien en multimédia CC dia CFC/
+Electronicienne en multimédia CC
 46505 Electronicien CFC/
 Electronicienne CFC/
 Electronicien CC
 Electronicienne CC
-47006 Electronicien en multimédia CFC/ Electronicienne en multiméElectronicien en multimédia CC dia CFC/
-Electronicienne en multimédia CC
+80201 Employé d’exploitation AFP
+Employée d’exploitation AFP
+Employé d’exploitation AP
+Employée d’exploitation AP
 68500 Employé de commerce CFC/
 Employée de commerce CFC/
 Formation
 initiale de base
 Employé de commerce CC
 Employée de commerce CC
+68501 Employé de commerce CFC/
+Employée de commerce CFC/
+Formation
+Employé de commerce CC
+Employée de commerce CC
+initiale de base/
+branche:
+Automobile
 
-13
+14
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
 
 0.412.151.4
-
-Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -1315,12 +1397,6 @@ Dénominations professionnelles CH/FL
 au féminin
 
 Orientations
-
-68501 Employé de commerce CFC/
-Employé de commerce CC
-
-Employée de commerce CFC/
-Employée de commerce CC
 
 68502 Employé de commerce CFC/
 Employé de commerce CC
@@ -1384,10 +1460,6 @@ Employée de commerce CC
 
 Formation
 initiale de base/
-branche:
-Automobile
-Formation
-initiale de base/
 branche: Banque
 Formation
 initiale de base/
@@ -1433,12 +1505,11 @@ machines, des
 électriques et des
 métaux
 
-14
-
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
+15
 
 0.412.151.4
+
+Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -1511,7 +1582,11 @@ Employée de commerce CC
 
 68600 Employé de commerce CFC/
 Employé de commerce CC
+68601 Employé de commerce CFC/
+Employé de commerce CC
 
+Employée de commerce CFC/
+Employée de commerce CC
 Employée de commerce CFC/
 Employée de commerce CC
 
@@ -1560,12 +1635,16 @@ branche:
 Fiduciaire/immobilière
 Formation
 initiale élargie
+Formation
+initiale élargie/
+branche: Automobile
 
-15
+16
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
 
 0.412.151.4
-
-Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -1575,12 +1654,6 @@ Dénominations professionnelles CH/FL
 au féminin
 
 Orientations
-
-68601 Employé de commerce CFC/
-Employé de commerce CC
-
-Employée de commerce CFC/
-Employée de commerce CC
 
 68602 Employé de commerce CFC/
 Employé de commerce CC
@@ -1644,9 +1717,6 @@ Employée de commerce CC
 
 Formation
 initiale élargie/
-branche: Automobile
-Formation
-initiale élargie/
 branche: Banque
 Formation
 initiale élargie/
@@ -1690,12 +1760,11 @@ machines, des
 électriques et des
 métaux
 
-16
-
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
+17
 
 0.412.151.4
+
+Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -1811,28 +1880,33 @@ initiale élargie/
 branche: Fiduciaire/immobilièr
 e
 
-80201 Employé d’exploitation AFP
-Employé d’exploitation AP
+56503 Employé de remontées
+mécaniques AFP/
+Employé de remontées
+mécaniques AP
 79022 Employé en cuisine AFP/
 Employé en cuisine AP
 
-Employée d’exploitation AFP
-Employée d’exploitation AP
+Employée de remontées
+mécaniques AFP/
+Employée de remontées
+mécaniques AP
 Employée en cuisine AFP/
 Employée en cuisine AP
 
-17
+18
 
-0.412.151.4
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
 sion
 
-Formation professionnelle
-
 Dénominations professionnelles CH/FL
 au féminin
+
+0.412.151.4
 
 Orientations
 
@@ -1859,6 +1933,10 @@ Employé en restauration AP
 Esthéticienne CFC/
 Esthéticien CC
 Esthéticienne CC
+51914 Etancheur CFC (champ profes- Etancheuse CFC (champ professionnel Enveloppe des édifices)/ sionnel Enveloppe des édifices)/
+Etancheur CC (champ profesEtancheuse CC (champ professionnel Enveloppe des édifices) sionnel Enveloppe des édifices)
+51916 Façadier CFC (champ profesFaçadière CFC (champ professionnel Enveloppe des édifices)/ sionnel Enveloppe des édifices)/
+Façadier CC (champ profesFaçadière CC (champ professionnel Enveloppe des édifices) sionnel Enveloppe des édifices)
 45404 Ferblantier CFC/Ferblantier CC Ferblantière CFC/Ferblantière CC
 17205 Fleuriste AFP/Fleuriste AP
 Fleuriste AFP/Fleuriste AP
@@ -1915,26 +1993,12 @@ Gestionnaire du commerce de
 Gestionnaire du commerce de
 détail CC
 détail CC
-71295 Gestionnaire du commerce de
-Gestionnaire du commerce de
-Conseil à la
-détail CFC/
-détail CFC/
-clientèle/
-Gestionnaire du commerce de
-Gestionnaire du commerce de
-Branche:
-détail CC
-détail CC
-Logistique des
-pièces détachées
 
-18
-
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
+19
 
 0.412.151.4
+
+Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -1945,7 +2009,7 @@ au féminin
 
 Orientations
 
-71212 Gestionnaire du commerce de
+71204 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
@@ -1965,39 +2029,80 @@ détail CFC/
 Gestionnaire du commerce de
 détail CC
 
-71229 Gestionnaire du commerce de
+71206 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71226 Gestionnaire du commerce de
+
+Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71225 Gestionnaire du commerce de
+
+71209 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71223 Gestionnaire du commerce de
+71210 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
+71211 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Conseil à la
+clientèle/
+Branche:
+Supports audio,
+audiovisuel et
+musiques
+Conseil à la
+clientèle/
+Branche:
+ConsumerElectronics
+Conseil à la
+clientèle/
+Branche:
+Montres-BijouxPierres
+précieuses
+Conseil à la
+clientèle/
+Branche: Jouets
+
+71212 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
 71214 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71293 Gestionnaire du commerce de
+71216 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71220 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71227 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71297 Gestionnaire du commerce de
+71217 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
@@ -2014,31 +2119,18 @@ Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
 
+20
+
+Conseil à la
+clientèle/
+Branche: Articles
+de sport
+Conseil à la
+clientèle/
+Branche:
+Produits nutritifs
+et stimulants
 Conseil à la
 clientèle/
 Branche:
@@ -2046,44 +2138,19 @@ Boulangeriepatîsserieconfiserie
 Conseil à la
 clientèle/
 Branche:
-ConsumerElectronics
-Conseil à la
-clientèle/
-Branche: Do-ityourself
-Conseil à la
-clientèle/
-Branche:
-Quincaillerie
-Conseil à la
-clientèle/
-Branche: Electroménagers
-Conseil à la
-clientèle/
-Branche:
-Peinture
-Conseil à la
-clientèle/
-Branche:
 Economie carnée
 Conseil à la
 clientèle/
-Branche: Flower
-Conseil à la
-clientèle/
-Branche: Garden
-Conseil à la
-clientèle/
-Branche: Ménage
+Branche: Textile
 Conseil à la
 clientèle/
 Branche:
-Kiosque
+Chaussures
 
-19
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
 
 0.412.151.4
-
-Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -2094,15 +2161,33 @@ au féminin
 
 Orientations
 
-71294 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
 71218 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
 
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+71219 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71220 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71221 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
@@ -2114,53 +2199,39 @@ détail CC
 
 Conseil à la
 clientèle/
-Branche: Landi
-
-71224 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71292 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71211 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
+Branche:
+Maroquinerie et
+articles de
+voyage
+Conseil à la
+clientèle/
+Branche:
+Parfumerie
+Conseil à la
+clientèle/
+Branche: Garden
 
 71222 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71298 Gestionnaire du commerce de
+71223 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71217 Gestionnaire du commerce de
+71224 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71209 Gestionnaire du commerce de
+71225 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71210 Gestionnaire du commerce de
+71226 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71227 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
@@ -2193,176 +2264,11 @@ Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-
-20
-
-Conseil à la
-clientèle/
-Branche:
-Maroquinerie et
-articles de
-voyage
-Conseil à la
-clientèle/
-Branche:
-Ameublement
-Conseil à la
-clientèle/
-Branche:
-Instruments de
-musique
-Conseil à la
-clientèle/
-Branche:
-Produits nutritifs
-et stimulants
-Conseil à la
-clientèle/
-Branche:
-Papeterie
-Conseil à la
-clientèle/
-Branche: Poste
-Conseil à la
-clientèle/
-Branche:
-Chaussures
-Conseil à la
-clientèle/
-Branche: Jouets
-Conseil à la
-clientèle/
-Branche: Articles
-de sport
-Conseil à la
-clientèle/
-Branche: Tapis et
-revêtements de
-sols
-
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
-
-0.412.151.4
-
-No de la Dénominations professionnelles CH/FL
-profes- au masculin
-sion
-
-Dénominations professionnelles CH/FL
-au féminin
-
-Orientations
-
-71216 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71204 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
 
-Conseil à la
-clientèle/
-Branche: Textile
-
-71206 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71221 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71300 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71395 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71312 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71305 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71329 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71326 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Conseil à la
-clientèle/
-Branche:
-Supports audio,
-audiovisuel et
-musiques
-Conseil à la
-clientèle/
-Branche:
-Montres-BijouxPierres
-précieuses
 Conseil à la
 clientèle/
 Branche:
@@ -2370,28 +2276,33 @@ Magasins
 spécialisés en
 biens
 zoologiques
-Gestion des
-marchandises
-Gestion des
-marchandises/
+Conseil à la
+clientèle/
 Branche:
-Logistique des
-pièces détachées
-Gestion des
-marchandises/
+Papeterie
+Conseil à la
+clientèle/
 Branche:
-Boulangeriepatîsserieconfiserie
-Gestion des
-marchandises/
+Peinture
+Conseil à la
+clientèle/
 Branche:
-ConsumerElectronics
-Gestion des
-marchandises/
-Branche: Do-ityourself
-Gestion des
-marchandises/
+Ameublement
+Conseil à la
+clientèle/
+Branche: Electroménagers
+Conseil à la
+clientèle/
 Branche:
 Quincaillerie
+Conseil à la
+clientèle/
+Branche: Ménage
+Conseil à la
+clientèle/
+Branche: Tapis et
+revêtements de
+sols
 
 21
 
@@ -2408,35 +2319,213 @@ au féminin
 
 Orientations
 
-71325 Gestionnaire du commerce de
+71229 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71323 Gestionnaire du commerce de
+71292 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+71293 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71294 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71295 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Conseil à la
+clientèle/
+Branche: Do-ityourself
+Conseil à la
+clientèle/
+Branche:
+Instruments de
+musique
+Conseil à la
+clientèle/
+Branche: Flower
+
+71297 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71298 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71300 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71304 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+71305 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+71306 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+22
+
+Conseil à la
+clientèle/
+Branche: Landi
+Conseil à la
+clientèle/
+Branche:
+Logistique des
+pièces détachées
+Conseil à la
+clientèle/
+Branche:
+Kiosque
+Conseil à la
+clientèle/
+Branche: Poste
+Gestion des
+marchandises
+Gestion des
+marchandises/
+Branche: Supports audio,
+audiovisuel et
+musiques
+Gestion des
+marchandises/
+Branche:
+ConsumerElectronics
+Gestion des
+marchandises/
+Branche:
+Montres-BijouxPierres
+précieuses
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
+
+0.412.151.4
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Dénominations professionnelles CH/FL
+au féminin
+
+Orientations
+
+71309 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71310 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71311 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestion des
+marchandises/
+Branche: Jouets
+
+71312 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
 71314 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71393 Gestionnaire du commerce de
+71316 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71320 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71327 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71397 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71394 Gestionnaire du commerce de
+71317 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
@@ -2461,18 +2550,16 @@ Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-Gestionnaire du commerce de
+
+71319 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-Gestionnaire du commerce de
+71320 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
+
 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
@@ -2484,62 +2571,28 @@ détail CC
 
 Gestion des
 marchandises/
-Branche: Electroménagers
+Branche: Articles
+de sport
 Gestion des
 marchandises/
 Branche:
-Peinture
+Produits nutritifs
+et stimulants
+Gestion des
+marchandises/
+Branche:
+Boulangeriepatîsserieconfiserie
 Gestion des
 marchandises/
 Branche:
 Economie carnée
 Gestion des
 marchandises/
-Branche: Flower
-
-71324 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71392 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71311 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-22
-
-Gestion des
-marchandises/
-Branche: Garden
-Gestion des
-marchandises/
-Branche: Ménage
+Branche: Textile
 Gestion des
 marchandises/
 Branche:
-Kiosque
-Gestion des
-marchandises/
-Branche: Landi
+Chaussures
 Gestion des
 marchandises/
 Branche:
@@ -2549,22 +2602,16 @@ voyage
 Gestion des
 marchandises/
 Branche:
-Ameublement
+Parfumerie
 Gestion des
 marchandises/
-Branche:
-Instruments de
-musique
-Gestion des
-marchandises/
-Branche:
-Produits nutritifs
-et stimulants
+Branche: Garden
 
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
+23
 
 0.412.151.4
+
+Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -2575,27 +2622,37 @@ au féminin
 
 Orientations
 
+71321 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
 71322 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71319 Gestionnaire du commerce de
+71323 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71398 Gestionnaire du commerce de
+71324 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71317 Gestionnaire du commerce de
+71325 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71309 Gestionnaire du commerce de
+71326 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
-71310 Gestionnaire du commerce de
+71327 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
@@ -2633,6 +2690,13 @@ détail CFC/
 Gestionnaire du commerce de
 détail CC
 
+Gestion des
+marchandises/
+Branche:
+Magasins
+spécialisés en
+biens
+zoologiques
 Gestion der
 marchandises/
 Branche:
@@ -2640,50 +2704,52 @@ Papeterie
 Gestion des
 marchandises/
 Branche:
-Parfumerie
-Gestion des
-marchandises/
-Branche: Poste
-
-71316 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-71304 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-71306 Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
-Gestionnaire du commerce de
-détail CFC/
-Gestionnaire du commerce de
-détail CC
-
+Peinture
 Gestion des
 marchandises/
 Branche:
-Chaussures
+Ameublement
 Gestion des
 marchandises/
-Branche: Jouets
+Branche: Electroménagers
 Gestion des
 marchandises/
-Branche: Articles
-de sport
+Branche:
+Quincaillerie
+Gestion des
+marchandises/
+Branche: Ménage
+
+71329 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71392 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+71393 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+
+24
+
 Gestion des
 marchandises/
 Branche: Tapis et
@@ -2691,23 +2757,20 @@ revêtements de
 sols
 Gestion des
 marchandises/
-Branche: Textile
-Gestion des
-marchandises/
-Branche: Supports audio,
-audiovisuel et
-musiques
+Branche: Do-ityourself
 Gestion des
 marchandises/
 Branche:
-Montres-BijouxPierres
-précieuses
+Instruments de
+musique
+Gestion des
+marchandises/
+Branche: Flower
 
-23
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
 
 0.412.151.4
-
-Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -2718,11 +2781,19 @@ au féminin
 
 Orientations
 
-71321 Gestionnaire du commerce de
+71394 Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
+71395 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
 détail CC
 
+Gestionnaire du commerce de
+détail CFC/
+Gestionnaire du commerce de
+détail CC
 Gestionnaire du commerce de
 détail CFC/
 Gestionnaire du commerce de
@@ -2730,17 +2801,9 @@ détail CC
 
 Gestion des
 marchandises/
-Branche:
-Magasins
-spécialisés en
-biens
-zoologiques
-Conseil à la
-clientèle/
-Branche:
-Parfumerie
+Branche: Landi
 
-71219 Gestionnaire du commerce de
+71397 Gestionnaire du commerce de
 Gestionnaire du commerce de
 détail CFC/
 détail CFC/
@@ -2748,6 +2811,22 @@ Gestionnaire du commerce de
 Gestionnaire du commerce de
 détail CC
 détail CC
+71398 Gestionnaire du commerce de
+Gestionnaire du commerce de
+détail CFC/
+détail CFC/
+Gestionnaire du commerce de
+Gestionnaire du commerce de
+détail CC
+détail CC
+80607 Gestionnaire en entretien
+Gestionnaire en entretien
+des textiles CFC/
+des textiles CFC/
+Gestionnaire en entretien
+Gestionnaire en entretien
+des textiles CC
+des textiles CC
 79613 Gestionnaire en intendance CFC/ Gestionnaire en intendance CFC/
 Gestionnaire en intendance CC Gestionnaire en intendance CC
 79615 Gestionnaire en intendance CFC/ Gestionnaire en intendance CFC/
@@ -2760,10 +2839,14 @@ Horticultrice AFP/
 17016 Horticulteur AFP/
 Horticultrice AP
 Horticulteur AP
-17017 Horticulteur AFP/
 Horticultrice AFP/
-Horticulteur AP
+17017 Horticulteur AFP/
 Horticultrice AP
+Horticulteur AP
+17000 Horticulteur CFC/
+Horticultrice CFC/
+Horticulteur CC
+Horticultrice CC
 Horticultrice CFC/
 17012 Horticulteur CFC/
 Horticultrice CC
@@ -2780,16 +2863,8 @@ Horticultrice CFC/
 17015 Horticulteur CFC/
 Horticultrice CC
 Horticulteur CC
-Horticultrice CFC/
-17000 Horticulteur CFC/
-Horticultrice CC
-Horticulteur CC
 47110 Informaticien CFC/
 Informaticienne CFC/
-Informaticien CC
-Informaticienne CC
-Informaticienne CFC/
-88600 Informaticien CFC/
 Informaticien CC
 Informaticienne CC
 47112 Informaticien CFC/
@@ -2800,29 +2875,24 @@ Informaticienne CC
 Informaticienne CFC/
 Informaticien CC
 Informaticienne CC
-88601 Informaticien CFC/
-Informaticien CC
-47114 Informaticien CFC/
-Informaticien CC
-88602 Informaticien CFC/
-Informaticien CC
-47115 Informaticien CFC/
-Informaticien CC
 
-24
-
-Informaticienne CFC/
-Informaticienne CC
-Informaticienne CFC/
-Informaticienne CC
-Informaticienne CFC/
-Informaticienne CC
-Informaticienne CFC/
-Informaticienne CC
+Gestion des
+marchandises/
+Branche:
+Logistique des
+pièces détachées
+Gestion des
+marchandises/
+Branche:
+Kiosque
+Gestion des
+marchandises/
+Branche: Poste
 
 Paysagisme
 Production de
 plantes
+
 Paysagisme
 Pépinière
 Plantes vivaces
@@ -2832,20 +2902,12 @@ Option généraliste
 Orientation
 «développement
 d’applications»
-Développement
-d’applications
-Orientation
-«support»
-Informatique
-d’entreprise
-Orientation
-«technique
-systèmes»
 
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
+25
 
 0.412.151.4
+
+Formation professionnelle
 
 No de la Dénominations professionnelles CH/FL
 profes- au masculin
@@ -2856,6 +2918,28 @@ au féminin
 
 Orientations
 
+47114 Informaticien CFC/
+Informaticien CC
+47115 Informaticien CFC/
+Informaticien CC
+
+Informaticienne CFC/
+Informaticienne CC
+Informaticienne CFC/
+Informaticienne CC
+
+Orientation
+«support»
+Orientation
+«technique
+systèmes»
+
+88600 Informaticien CFC/
+Informaticien CC
+88601 Informaticien CFC/
+Informaticien CC
+88602 Informaticien CFC/
+Informaticien CC
 88603 Informaticien CFC/
 Informaticien CC
 47604 Installateur en chauffage CFC/
@@ -2866,6 +2950,8 @@ Installateur sanitaire CC
 Installateur-électricien CC
 47418 Installateur-électricien CFC/
 Installateur-électricien CC
+65328 Laborantin en physique CFC
+Laborantin en physique CC
 65324 Laborantin CFC/
 Laborantin CC
 65325 Laborantin CFC/
@@ -2874,16 +2960,14 @@ Laborantin CC
 Laborantin CC
 65327 Laborantin CFC/
 Laborantin CC
-65328 Laborantin en physique CFC
-Laborantin en physique CC
 70512 Libraire CFC/
 Libraire CC
 95505 Logisticien AFP/
 Logisticien AP
-95504 Logisticien CFC/
-Logisticien CC
 95511 Logisticien AFP/
 Logisticien AP
+95504 Logisticien CFC/
+Logisticien CC
 95506 Logisticien CFC/
 Logisticien CC
 95507 Logisticien CFC/
@@ -2892,19 +2976,15 @@ Logisticien CC
 Logisticien CC
 95509 Logisticien CFC/
 Logisticien CC
-51006 Maçon CFC/
-Maçon CC
-39206 Marbrier du bâtiment CFC
-(Champ professionnel travail de
-la pierre)/
-Marbrier du bâtiment CC
-(Champ professionnel travail de
-la pierre)
 
 Informaticienne CFC/
-Technique des
 Informaticienne CC
-systèmes
+Informaticienne CFC/
+Informaticienne CC
+Informaticienne CFC/
+Informaticienne CC
+Informaticienne CFC/
+Informaticienne CC
 Installatrice en chauffage CFC/
 Installatrice en chauffage CC
 Installatrice sanitaire CFC/
@@ -2913,49 +2993,156 @@ Installatrice-électricienne CFC/
 Installatrice-électricienne CC
 Installatrice-électricienne CFC/
 Installatrice-électricienne CC
-Laborantine CFC/
-Biologie
-Laborantine CC
-Laborantine CFC/
-Chimie
-Laborantine CC
-Laborantine CFC/
-Textile
-Laborantine CC
-Laborantine CFC/
-Peinture et vernis
-Laborantine CC
 Laborantine en physique CFC
 Laborantine en physique CC
+Laborantine CFC/
+Laborantine CC
+Laborantine CFC/
+Laborantine CC
+Laborantine CFC/
+Laborantine CC
+Laborantine CFC/
+Laborantine CC
 Libraire CFC/
 Libraire CC
 Logisticienne AFP/
 Logisticienne AP
-Logisticienne CFC/
-Logisticienne CC
 Logisticienne AFP/
 Logisticienne AP
 Logisticienne CFC/
 Logisticienne CC
 Logisticienne CFC/
+Logisticienne CC
+Logisticienne CFC/
+Logisticienne CC
+Logisticienne CFC/
+Logisticienne CC
+Logisticienne CFC/
+Logisticienne CC
+
+26
+
+Développement
+d’applications
+Informatique
+d’entreprise
+Technique des
+systèmes
+
+Biologie
+Chimie
+Textile
+Peinture et vernis
+
 Distribution
-Logisticienne CC
-Logisticienne CFC/
 Stockage
-Logisticienne CC
-Logisticienne CFC/
 Transport
-Logisticienne CC
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Dénominations professionnelles CH/FL
+au féminin
+
+51006 Maçon CFC/
+Maçon CC
+17011 Maraîcher CFC (Champ professionnel de l’agriculture)/
+Maraîcher CC (Champ professionnel de l’agriculture)
+39206 Marbrier du bâtiment CFC
+(Champ professionnel travail de
+la pierre)/
+Marbrier du bâtiment CC
+(Champ professionnel travail de
+la pierre)
+43907 Mécanicien d’appareils à moteur CFC/
+Mécanicien d’appareils à moteur CC
+45716 Mécanicien de production CFC/
+Mécanicien de production CC
+46105 Mécanicien en cycles CFC/
+Mécanicien en cycles CC
+43905 Mécanicien en machines
+agricoles CFC/
+Mécanicien en machines
+agricoles CC
+43906 Mécanicien en machines de
+chantier CFC/
+Mécanicien en machines de
+chantier CC
+46314 Mécanicien en maintenance
+d’automobiles CFC/
+Mécanicien en maintenance
+d’automobiles CC
+46315 Mécanicien en maintenance
+d’automobiles CFC/
+Mécanicien en maintenance
+d’automobiles CC
+46316 Mécanicien en maintenance
+d’automobiles CFC/
+Mécanicien en maintenance
+d’automobiles CC
+46106 Mécanicien en motocycles de
+petite cylindrée et cycles CFC/
+Mécanicien en motocycles de
+petite cylindrée et cycles CC
+46204 Mécanicien en motocycles CFC/
+Mécanicien en motocycles CC
+
 Maçonne CFC/
 Maçonne CC
+Maraîchère CFC (Champ professionnel de l’agriculture)/
+Maraîchère CC (Champ professionnel de l’agriculture)
 Marbrière du bâtiment CFC
 (Champ professionnel travail de la
 pierre)/
 Marbrière du bâtiment CC
 (Champ professionnel travail de la
 pierre)
+Mécanicienne d’appareils à moteur CFC/
+Mécanicienne d’appareils à moteur CC
 
-25
+0.412.151.4
+
+Orientations
+
+Mécanicienne de production CFC/
+Mécanicienne de production CC
+Mécanicienne en cycles CFC/
+Mécanicienne en cycles CC
+Mécanicienne en machines
+agricoles CFC/
+Mécanicienne en machines
+agricoles CC
+Mécanicienne en machines de
+chantier CFC/
+Mécanicienne en machines de
+chantier CC
+Mécanicienne en maintenance
+d’automobiles CFC/
+Mécanicienne en maintenance
+d’automobiles CC
+Mécanicienne en maintenance
+Véhicules légers
+d’automobiles CFC/
+Mécanicienne en maintenance
+d’automobiles CC
+Mécanicienne en maintenance
+Véhicules
+d’automobiles CFC/
+utilitaires
+Mécanicienne en maintenance
+d’automobiles CC
+Mécanicienne en motocycles de
+petite cylindrée et cycles CFC/
+Mécanicienne en motocycles de
+petite cylindrée et cycles CC
+Mécanicienne en motocycles CFC/
+Mécanicienne en motocycles CC
+
+27
 
 0.412.151.4
 
@@ -2970,72 +3157,8 @@ au féminin
 
 Orientations
 
-Mécanicienne d’appareils à mo43907 Mécanicien d’appareils à moteur CFC/
-teur CFC/
-Mécanicienne d’appareils à moMécanicien d’appareils à moteur CC
-teur CC
-45716 Mécanicien de production CFC/ Mécanicienne de production CFC/
-Mécanicien de production CC
-Mécanicienne de production CC
-Mécanicienne en cycles CFC/
-46105 Mécanicien en cycles CFC/
-Mécanicienne en cycles CC
-Mécanicien en cycles CC
-Mécanicienne en machines
-43905 Mécanicien en machines
-agricoles CFC/
-agricoles CFC/
-Mécanicienne en machines
-Mécanicien en machines
-agricoles CC
-agricoles CC
-43906 Mécanicien en machines de
-Mécanicienne en machines de
-chantier CFC/
-chantier CFC/
-Mécanicien en machines de
-Mécanicienne en machines de
-chantier CC
-chantier CC
-46314 Mécanicien en maintenance
-Mécanicienne en maintenance
-d’automobiles CFC/
-d’automobiles CFC/
-Mécanicien en maintenance
-Mécanicienne en maintenance
-d’automobiles CC
-d’automobiles CC
-46315 Mécanicien en maintenance
-Mécanicienne en maintenance
-Véhicules légers
-d’automobiles CFC/
-d’automobiles CFC/
-Mécanicien en maintenance
-Mécanicienne en maintenance
-d’automobiles CC
-d’automobiles CC
-46316 Mécanicien en maintenance
-Mécanicienne en maintenance
-Véhicules
-d’automobiles CFC/
-d’automobiles CFC/
-utilitaires
-Mécanicien en maintenance
-Mécanicienne en maintenance
-d’automobiles CC
-d’automobiles CC
-46106 Mécanicien en motocycles de
-Mécanicienne en motocycles de
-petite cylindrée et cycles CFC/ petite cylindrée et cycles CFC/
-Mécanicien en motocycles de
-Mécanicienne en motocycles de
-petite cylindrée et cycles CC
-petite cylindrée et cycles CC
-46204 Mécanicien en motocycles CFC/ Mécanicienne en motocycles CFC/
-Mécanicienne en motocycles CC
-Mécanicien en motocycles CC
-Mécatronicienne
 46311 Mécatronicien
+Mécatronicienne
 d’automobiles CFC/
 d’automobiles CFC/
 Mécatronicien d’automobiles CC Mécatronicienne
@@ -3055,6 +3178,18 @@ d’automobiles CFC/
 utlitaires
 Mécatronicien d’automobiles CC Mécatronicienne
 d’automobiles CC
+Mécatronicienne de remontées
+56502 Mécatronicien de remontées
+mécaniques CFC/
+mécaniques CFC/
+Mécatronicienne de remontées
+Mécatronicien de remontées
+mécaniques CC
+mécaniques CC
+47121 Médiamaticien CFC/
+Médiamaticienne CFC/
+Médiamaticien CC
+Médiamaticienne CC
 46426 Monteur automaticien CFC/
 Monteuse automaticienne CFC/
 Monteur automaticien CC
@@ -3063,24 +3198,15 @@ Monteuse automaticienne CC
 Nettoyeuse de textiles CFC/
 Nettoyeur de textiles CC
 Nettoyeuse de textiles CC
-
-26
-
-Reconnaissance mutuelle des certificats de capacité et des attestations
-de la formation professionnelle initiale. Ac. avec le Liechtenstein
-
-No de la Dénominations professionnelles CH/FL
-profes- au masculin
-sion
-
-Dénominations professionnelles CH/FL
-au féminin
-
-0.412.151.4
-
-Orientations
-
 44726 Opérateur de machines
+Opératrice de machines
+automatisées
+automatisées
+CFC/Opérateur de machines
+CFC/Opératrice de machines
+automatisées CC
+automatisées CC
+44702 Opérateur de machines
 Opératrice de machines
 automatisées CFC/
 automatisées CFC/
@@ -3114,6 +3240,15 @@ Opératrice de médias imprimés CC
 Opérateur de médias
 imprimés CC
 Opératrice de médias
+Technologie
+35314 Opérateur de médias
+imprimés CFC/
+d’expédition
+imprimés CFC/
+Opératrice de médias imprimés CC (Durée 4 années)
+Opérateur de médias
+imprimés CC
+Opératrice de médias
 Façonnage de
 35315 Opérateur de médias
 imprimés CFC/
@@ -3123,35 +3258,46 @@ Opératrice de médias imprimés CC imprimés (Durée
 Opérateur de médias
 imprimés CC
 3 années)
-Opératrice de médias
-Technologie
-35314 Opérateur de médias
-imprimés CFC/
-d’expédition
-imprimés CFC/
-Opératrice de médias imprimés CC (Durée 4 années)
-Opérateur de médias
-imprimés CC
-Opératrice de sciage
+
+28
+
+Reconnaissance mutuelle des certificats de capacité et des attestations
+de la formation professionnelle initiale. Ac. avec le Liechtenstein
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Dénominations professionnelles CH/FL
+au féminin
+
+0.412.151.4
+
+Orientations
+
 51005 Opérateur de sciage
+Opératrice de sciage
 d’édifice CFC/
 d’édifice CFC/
 Opérateur de sciage d’édifice CC Opératrice de sciage d’édifice CC
-Opticienne CFC/Opticienne CC
 85504 Opticien CFC/Opticien CC
-51410 Paveur CFC
+Opticienne CFC/Opticienne CC
+51419 Paveur CFC (champ
 Paveuse CFC
-(champ professionnel Constructio (champ professionnel Construction
-n de voies de communication)/ de voies de communication)/
+professionnel Construction de
+(champ professionnel Construction
+voies de communication)/
+de voies de communication)/
 Paveur CC (champ professionnel Paveuse CC (champ professionnel
 Construction de voies de
 Construction de voies de
 communication)
 communication)
-51419 Paveur CFC
-Paveuse CFC
-(champ professionnel Constructio (champ professionnel Construction
-n de voies de communication)/ de voies de communication)/
+51410 Paveur CFC (champ professionnelPaveuse CFC
+Construction de voies de
+(champ professionnel Construction
+communication)/
+de voies de communication)/
 Paveur CC (champ professionnel Paveuse CC (champ professionnel
 Construction de voies de
 Construction de voies de
@@ -3162,36 +3308,20 @@ Peintre CFC
 Peintre CC
 Peintre CC
 64504 Planificateur-électricien CFC/
-Planificatrice-électricienne CFC/
+Planificateur-électricien CFC/
 Planificateur-électricien CC
-Planificatrice-électricienne CC
-Planificatrice-électricienne CFC/
+Planificateur-électricien CC
+Planificateur-électricien CFC/
 64505 Planificateur-électricien CFC/
-Planificatrice-électricienne CC
+Planificateur-électricien CC
 Planificateur-électricien CC
 52002 Plâtrier constructeur à sec CFC Plâtrière constructrice à sec CFC
 Plâtrier constructeur à sec CC
 Plâtrière constructrice à sec CC
-
-27
-
-0.412.151.4
-
-No de la Dénominations professionnelles CH/FL
-profes- au masculin
-sion
-
-Formation professionnelle
-
-Dénominations professionnelles CH/FL
-au féminin
-
-Orientations
-
-51204 Poêlier-fumiste CFC/
 Poêlière-fumiste CFC/
-Poêlier-fumiste CC
+51204 Poêlier-fumiste CFC/
 Poêlière-fumiste CC
+Poêlier-fumiste CC
 Polybâtisseuse CFC/
 Etanchéité
 51908 Polybâtisseur CFC/
@@ -3244,22 +3374,38 @@ Polymécanicienne CFC/
 45705 Polymécanicien CFC/
 Polymécanicienne CC
 Polymécanicien CC
+
+29
+
+0.412.151.4
+
+No de la Dénominations professionnelles CH/FL
+profes- au masculin
+sion
+
+Formation professionnelle
+
+Dénominations professionnelles CH/FL
+au féminin
+
+Orientations
+
 45706 Polymécanicien CFC/
 Polymécanicienne CFC/
 profil G
 Polymécanicien CC
 Polymécanicienne CC
 Polymécanicienne CFC/
-profil E
 45707 Polymécanicien CFC/
+profil E
 Polymécanicienne CC
 Polymécanicien CC
-51414 Poseur de pierres AFP
 Poseuse de pierres AFP
+51414 Poseur de pierres AFP
 (champ professionnel Construc- (champ professionnel Construction
 tion de voies de communication)/ de voies de communication)/
-Poseur de pierres AP
 Poseuse de pierres AP
+Poseur de pierres AP
 (champ professionnel Construc- (champ professionnel Construction
 tion de voies de communication) de voies de communication)
 51425 Poseur de pierres AFP
@@ -3270,21 +3416,33 @@ Poseur de pierres AP
 Poseuse de pierres AP
 (champ professionnel Construc- (champ professionnel Construction
 tion de voies de communication) de voies de communication)
-Poseuse de sol – parquet CFC/
 51706 Poseur de sol – parquet CFC/
-Poseuse de sol – parquet CC
+Poseuse de sol – parquet CFC/
 Poseur de sol – parquet CC
+Poseuse de sol – parquet CC
 51707 Poseur de sol – parquet CFC/
 Poseuse de sol – parquet CFC/
 Revêtements
 Poseur de sol – parquet CC
 Poseuse de sol – parquet CC
 textiles et résilients
-51708 Poseur de sol – parquet CFC/
 Poseuse de sol – parquet CFC/
 Parquets
-Poseur de sol – parquet CC
+51708 Poseur de sol – parquet CFC/
 Poseuse de sol – parquet CC
+Poseur de sol – parquet CC
+51920 Praticien en couverture AFP
+Praticien en couverture AFP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)/
+Enveloppe des édifices)/
+Praticien en couverture AP
+Praticien en couverture AP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)
+Enveloppe des édifices)
 21415 Praticien en denrées
 Praticienne en denrées
 alimentaires AFP/
@@ -3293,8 +3451,44 @@ Praticien en denrées
 Praticienne en denrées
 alimentaires AP
 alimentaires AP
+51922 Praticien en échafaudage AFP
+Praticienne en échafaudage AFP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)/
+Enveloppe des édifices)/
+Praticien en échafaudage AP
+Praticienne en échafaudage AP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)
+Enveloppe des édifices)
+51919 Praticien en étanchéité AFP
+Praticienne en étanchéité AFP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)/
+Enveloppe des édifices)/
+Praticien en étanchéité AP
+Praticienne en étanchéité AP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)
+Enveloppe des édifices)
+51921 Praticien en façades AFP
+Praticienne en façades AFP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)/
+Enveloppe des édifices)/
+Praticien en façades AP
+Praticienne en façades AP
+(champ professionnel
+(champ professionnel
+Enveloppe des édifices)
+Enveloppe des édifices)
 
-28
+30
 
 Reconnaissance mutuelle des certificats de capacité et des attestations
 de la formation professionnelle initiale. Ac. avec le Liechtenstein
@@ -3314,99 +3508,99 @@ Orientations
 Praticien en mécanique AP
 46320 Praticien en pneumatiques AFP/
 Praticien en pneumatiques AP
+51923 Praticien en stores AFP
+(champ professionnel
+Enveloppe des édifices)/
+Praticien en stores AP
+(champ professionnel
+Enveloppe des édifices)
 19103 Praticien forestier AFP/
 Praticien forestier AP
 30206 Praticien sur bois AFP/
 Praticien sur bois AP
-18114 Professionnel du cheval CFC/
-Professionnel du cheval CC
 18104 Professionnel du cheval CFC/
-Professionnel du cheval CC
-18115 Professionnel du cheval CFC/
 Professionnel du cheval CC
 18105 Professionnel du cheval CFC/
 Professionnel du cheval CC
-18116 Professionnel du cheval CFC/
-Professionnel du cheval CC
 18106 Professionnel du cheval CFC/
-Professionnel du cheval CC
-18117 Professionnel du cheval CFC/
 Professionnel du cheval CC
 18107 Professionnel du cheval CFC/
 Professionnel du cheval CC
-18118 Professionnel du cheval CFC/
-Professionnel du cheval CC
 18108 Professionnel du cheval CFC/
+Professionnel du cheval CC
+18114 Professionnel du cheval CFC/
+Professionnel du cheval CC
+18115 Professionnel du cheval CFC/
+Professionnel du cheval CC
+18116 Professionnel du cheval CFC/
+Professionnel du cheval CC
+18117 Professionnel du cheval CFC/
+Professionnel du cheval CC
+18118 Professionnel du cheval CFC/
 Professionnel du cheval CC
 18119 Professionnel du cheval CFC/
 Professionnel du cheval CC
 18120 Professionnel du cheval CFC/
 Professionnel du cheval CC
-64618 Projeteur en technique du
-bâtiment sanitaire CFC/
-Projeteur en technique du
-bâtiment sanitaire CC
-64617 Projeteur en technique du
-bâtiment ventilation CFC/
-Projeteur en technique du
-bâtiment ventilation CC
 64616 Projeteur en technique du
 bâtiment chauffage CFC/
 Projeteur en technique du
 bâtiment chauffage CC
-80003 Ramoneur CFC/
-Ramoneur CC
+64618 Projeteur en technique du
+bâtiment sanitaire CFC/
+Projeteur en technique du
+bâtiment sanitaire CC
 
 Praticienne en mécanique AFP/
 Praticienne en mécanique AP
 Praticienne en pneumatiques AFP/
 Praticienne en pneumatiques AP
+Praticienne en stores AFP
+(champ professionnel
+Enveloppe des édifices)/
+Praticienne en stores AP
+(champ professionnel
+Enveloppe des édifices)
 Praticienne forestière AFP/
 Praticienne forestier AP
 Praticienne sur bois AFP/
 Praticienne sur bois AP
 Professionnelle du cheval CFC/
-Professionnelle du chevCC
+Professionnelle du cheval CC
 Professionnelle du cheval CFC/
 Professionnelle du cheval CC
+Professionnelle du cheval CFC/
+Professionnelle du cheval CC
+Professionnelle du cheval CFC/
+Professionnelle du cheval CC
+Professionnelle du cheval CFC/
+Professionnelle du cheval CC
+Professionnelle du cheval CFC/
+Professionnelle du chevCC
 Professionnelle du cheval CFC/ Soins aux cheProfessionnelle du cheval CC
 vaux
-Professionnelle du cheval CFC/
-Professionnelle du cheval CC
 Professionnelle du cheval CFC/ Monte classique
 Professionnelle du cheval CC
-Professionnelle du cheval CFC/
-Professionnelle du cheval CC
 Professionnelle du cheval CFC/ Monte western
-Professionnelle du cheval CC
-Professionnelle du cheval CFC/
 Professionnelle du cheval CC
 Professionnelle du cheval CFC/ Chevaux
 Professionnelle du cheval CC
 d’allures
-Professionnelle du cheval CFC/
-Professionnelle du cheval CC
 Professionnelle du cheval CFC/ Chevaux de
 Professionnelle du cheval CC
 course
 Professionnelle du cheval CFC/ Attelage
 Professionnelle du cheval CC
 Projeteuse en technique du
-bâtiment sanitaire CFC/
-Projeteuse en technique du
-bâtiment sanitaire CC
-Projeteuse en technique du
-bâtiment ventilation CFC/
-Projeteuse en technique du
-bâtiment ventilation CC
-Projeteuse en technique du
 bâtiment chauffage CFC/
 Projeteuse en technique du
 bâtiment chauffage CC
-Ramoneuse CFC/
-Ramoneuse CC
+Projeteuse en technique du
+bâtiment sanitaire CFC/
+Projeteuse en technique du
+bâtiment sanitaire CC
 
-29
+31
 
 0.412.151.4
 
@@ -3421,10 +3615,22 @@ au féminin
 
 Orientations
 
-53108 Réalisateur publicitaire CFC/
+Projeteuse en technique du
+64617 Projeteur en technique du
+bâtiment ventilation CFC/
+bâtiment ventilation CFC/
+Projeteuse en technique du
+Projeteur en technique du
+bâtiment ventilation CC
+bâtiment ventilation CC
+80003 Ramoneur CFC/
+Ramoneuse CFC/
+Ramoneur CC
+Ramoneuse CC
 Réalisatrice publicitaire CFC/
-Réalisateur publicitaire CC
+53108 Réalisateur publicitaire CFC/
 Réalisatrice publicitaire CC
+Réalisateur publicitaire CC
 Recycleuse CFC/
 95005 Recycleur CFC/
 Recycleuse CC
@@ -3446,21 +3652,26 @@ la pierre)
 Serrurière sur véhicules CFC/
 Serrurier sur véhicules CC
 Serrurière sur véhicules CC
+79200 Spécialiste en communication
+Spécialiste en communication
+hôtelière CFC/
+hôtelière CFC/
+Spécialiste en communication
+Spécialiste en communication
+hôtelière CC
+hôtelière CC
 78403 Spécialiste en hôtellerie CFC/
 Spécialiste en hôtellerie CFC/
 Spécialiste en hôtellerie CC
 Spécialiste en hôtellerie CC
 35210 Spécialiste en photographie CFC/ Spécialiste en photographie CFC/
 Spécialiste en photographie CC Spécialiste en photographie CC
-35213 Spécialiste en photographie CFC/ Spécialiste en photographie CFC/ Conseil et vente
+35211 Spécialiste en photographie CFC/ Spécialiste en photographie CFC/ Photographie
 Spécialiste en photographie CC Spécialiste en photographie CC
 35212 Spécialiste en photographie CFC/ Spécialiste en photographie CFC/ Finishing
 Spécialiste en photographie CC Spécialiste en photographie CC
-35211 Spécialiste en photographie CFC/ Spécialiste en photographie CFC/ Photographie
+35213 Spécialiste en photographie CFC/ Spécialiste en photographie CFC/ Conseil et vente
 Spécialiste en photographie CC Spécialiste en photographie CC
-78704 Spécialiste en restauration CFC/ Spécialiste en restauration CFC/
-Spécialiste en restauration CC
-Spécialiste en restauration CC
 Spécialiste en restauration de
 79008 Spécialiste en restauration de
 système CFC/
@@ -3469,40 +3680,23 @@ Spécialiste en restauration de
 Spécialiste en restauration de
 système CC
 système CC
-39204 Tailleur de pierre CFC
+78704 Spécialiste en restauration CFC/ Spécialiste en restauration CFC/
+Spécialiste en restauration CC
+Spécialiste en restauration CC
+51918 Storiste CFC (champ profesStoriste CFC (champ professionnel Enveloppe des édifices)/ sionnel Enveloppe des édifices)/
+Storiste CC (champ profesStoriste CC (champ professionnel Enveloppe des édifices) sionnel Enveloppe des édifices)
 Tailleuse de pierre CFC
+39204 Tailleur de pierre CFC
 (Champ professionnel travail de (Champ professionnel travail de la
-la pierre)/
 pierre)/
-Tailleur de pierre CC
+la pierre)/
 Tailleuse de pierre CC
+Tailleur de pierre CC
 (Champ professionnel travail de (Champ professionnel travail de la
-la pierre)
 pierre)
-54103 Technicien-dentiste CFC/
-Technicienne-dentiste CFC/
-Technicien-dentiste CC
-Technicienne-dentiste CC
-66500 Techniscéniste CFC/
-Techniscéniste CFC/
-Techniscéniste CC
-Techniscéniste CC
-21605 Technologue du lait CFC/
-Technologue du lait CFC/
-Technologue du lait CC
-Technologue du lait CC
-21416 Technologue en denrées
-Technologue en denrées
-alimentaires CFC/
-alimentaires CFC/
-Technologue en denrées
-Technologue en denrées
-alimentaires CC
-alimentaires CC
-34126 Technologue en impression CFC/ Technologue en impression CFC/ Sérigraphie
-Technologue en impression CC Technologue en impression CC
+la pierre)
 
-30
+32
 
 Reconnaissance mutuelle des certificats de capacité et des attestations
 de la formation professionnelle initiale. Ac. avec le Liechtenstein
@@ -3514,6 +3708,28 @@ sion
 Dénominations professionnelles CH/FL
 au féminin
 
+54103 Technicien-dentiste CFC/
+Technicienne-dentiste CFC/
+Technicien-dentiste CC
+Technicienne-dentiste CC
+66500 Techniscéniste CFC/
+Techniscéniste CFC/
+Techniscéniste CC
+Techniscéniste CC
+Technologue du lait CFC/
+21605 Technologue du lait CFC/
+Technologue du lait CC
+Technologue du lait CC
+21416 Technologue en denrées
+Technologue en denrées
+alimentaires CFC/
+alimentaires CFC/
+Technologue en denrées
+Technologue en denrées
+alimentaires CC
+alimentaires CC
+34126 Technologue en impression CFC/ Technologue en impression CFC/
+Technologue en impression CC Technologue en impression CC
 34127 Technologue en impression CFC/ Technologue en impression CFC/
 Technologue en impression CC Technologue en impression CC
 34128 Technologue en impression CFC/ Technologue en impression CFC/
@@ -3536,21 +3752,29 @@ Vernisseuse industrielle CC
 Vernisseuse industrielle CFC/
 Vernisseur industriel CC
 Vernisseuse industrielle CC
+Viticultrice CFC (Champ
+16103 Viticulteur CFC (Champ
+professionnel de l’agriculture)/ professionnel de l’agriculture)/
+Viticulteur CC (Champ
+Viticultrice CC (Champ
+professionnel de l’agriculture)
+professionnel de l’agriculture)
 
 0.412.151.4
 
 Orientations
 
+Sérigraphie
 Reprographie
 Impression
 feuilles
 Impression
 rotative
 
-31
+33
 
 0.412.151.4
 
-32
+34
 
 Formation professionnelle
