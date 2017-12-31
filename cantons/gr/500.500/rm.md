@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.500"
 title: "Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52093/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245140/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9822"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 
 Lescha introductiva tar la lescha federala davart ils
 medicaments ed ils products medicinals (lescha
-introductiva tar la lescha davart ils products terapeutics;
+introductiva tar la lescha davart ils products terapeutics,
 LItLPTer)
-dals 27-08-2010 (versiun dals 01-01-2011)
+dals 27-08-2010 (versiun dals 01-01-2018)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 87 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 25 da matg 2010 3),
+suenter avair gì invista da la missiva da la regenza dals 25 da matg 20103),
 concluda:
 
 1. Disposiziuns generalas
@@ -277,12 +277,59 @@ garantì ch'igl è avert mo in manaschi il medem mument.
 Ella sto per regla esser preschenta en l'apoteca durant las uras d'avertura.
 3
 Sch'ella è absenta, ha ella da procurar per ina substituziun. La persuna che la
-substituescha sto posseder ina permissiun per pratitgar la professiun u ina
-permissiun per far ina substituziun sco apotecra u sco apotecher.
+substituescha sto posseder ina permissiun per pratitgar la professiun u ina permissiun
+per far ina substituziun sco apotecra u sco apotecher.
+Art. 19a *
+Servetsch d'urgenza
+1
+En vischnancas senza medias e medis che consegnan sezs medicaments èn las
+apotecas publicas obligadas da mantegnair di e notg in servetsch d'urgenza
+permanent per garantir il provediment farmaceutic da la populaziun.
 
 5
 
 500.500
+2
+
+Apotecas che sa chattan en stretga vischinanza pon – cun l'approvaziun da l'uffizi –
+far ensemen il servetsch d'urgenza.
+
+3.2.A APOTECAS PRIVATAS DA MEDIAS E MEDIS *
+Art. 19b *
+Permissiun
+1
+Cun la permissiun da l'uffizi pon medias e medis manar in'apoteca privata.
+2
+La permissiun per medias e medis vegn concedida, sch'igl è garantì ch'ils
+medicaments vegnian depositads e consegnads en moda e maniera cumpetenta. La
+vendita libra u la furniziun da revendidras e revendiders n'è betg permessa.
+Art. 19c *
+
+Apotecas privatas cun ina permissiun restrenschida da consegnar
+medicaments
+1
+Medias e medis che mainan ina pratica en in lieu, nua ch'i dat in'apoteca publica
+che garantescha di e notg il provediment farmaceutic da la populaziun, han mo il
+dretg:
+a)
+d'applitgar medicaments durant la consultaziun;
+b)
+da consegnar per mintga diagnosa suenter la consultaziun l'unitad originala la
+pli pitschna d'in medicament.
+2
+Sch'i dat in suspect motivà ch'i vegnia cuntrafatg cunter la restricziun da la
+permissiun da consegnar medicaments, ston las medias ed ils medis respectivs
+permetter a l'uffizi ina invista dals quints da las furnituras e dals furniturs da
+medicaments, dals quints da medicaments a las assicuranzas e dal rapport medical.
+Art. 19d *
+Privaziun da la permissiun da consegnar medicaments
+1
+En cas da cuntravenziuns intenziunadas u per negligientscha cunter la restricziun
+da consegnar medicaments da l'artitgel 19c alinea 1 litera b u en cas che la
+concessiun da prender invista dals documents tenor l'artitgel 19c alinea 2 vegn
+refusada, po l'uffizi privar las medias ed ils medis respectivs da la permissiun da
+consegnar medicaments per ina durada dad 1 fin 5 onns.
+
 3.3. APOTECAS PRIVATAS DA DENTISTAS E DA DENTISTS
 Art. 20
 Premissas per la permissiun
@@ -295,7 +342,11 @@ Dentistas e dentists èn autorisads da consegnar ils medicaments che vegnan
 duvrads normalmain en la medischina dentala.
 3
 La vendita libra u la furniziun da revendidras e da revendiders n'è betg permessa.
+6
+
+500.500
 4
+
 La persuna che ha la responsabladad professiunala per manar ina pratica da gruppa
 sto avair ina permissiun per pratitgar la professiun en il sectur da la medischina
 umana, da la medischina dentala u da la farmazia.
@@ -326,9 +377,6 @@ Apotecas privatas che vegnan manadas d'ina apotecra u d'in apotecher che ha la
 responsabladad professiunala dastgan consegnar medicaments er al persunal da
 l'atgna instituziun.
 
-6
-
-500.500
 3.5. DROGARIAS
 Art. 23
 Premissas per la permissiun
@@ -344,6 +392,10 @@ moda irreproschabla.
 2
 Sche la persuna che ha la responsabladad professiunala n'è betg la possessura dal
 manaschi, sto sia independenza professiunala esser garantida.
+
+7
+
+500.500
 Art. 24
 Persuna che ha la responsabladad professiunala
 1
@@ -368,6 +420,14 @@ Consentiment da la cumissiun d'etica
 Experiments clinics cun medicaments vi da persunas dastgan mo vegnir fatgs,
 sch'els èn vegnids approvads da la cumissiun chantunala d'etica ch'è incumbensada
 dal chantun d'examinar dumondas da quest gener.
+Art. 25a *
+Taxas
+1
+Las taxas sa drizzan tenor il reglament da la cumissiun d'etica incumbensada dal
+chantun.
+2
+Uschenavant che las taxas na cuvran betg ils custs, surpiglia il chantun ils custs
+restants.
 
 5. Execuziun e disposiziuns penalas
 Art. 26
@@ -378,10 +438,6 @@ controllescha, sche las prescripziuns legalas vegnan observadas.
 2
 Ultra da quai fa el inspecziuns en cas da midadas da maun, en cas da midadas da la
 direcziun dal manaschi sco er en cas da midadas architectonicas essenzialas.
-
-7
-
-500.500
 Art. 27
 Mesiras administrativas
 1
@@ -391,7 +447,11 @@ Art. 28
 Emprovas da rauba
 1
 L'uffizi po prender gratuitamain emprovas da medicaments.
+8
+
+500.500
 2
+
 Sche las emprovas controlladas na correspundan betg a las prescripziuns da la
 legislaziun u sch'ellas sa mussan sco privel per la sanadad, po el confiscar, tegnair en
 salv uffizialmain u destruir ils medicaments.
@@ -404,6 +464,11 @@ Per far valair la legislaziun davart ils products terapeutics è l'uffizi autori
 da tut temp e dapertut controllas sco er da prender cumprovas, e quai senza
 s'annunziar u tenor cunvegna. Per quest intent po el prender invista da las localitads
 da fatschenta, da manaschi, da deposit e da pratica sco er dals documents respectivs.
+Art. 29a *
+Recurs cunter decisiuns da la cumissiun d'etica
+1
+Cunter decisiuns da la cumissiun chantunala d'etica nominada da la regenza poi
+vegnir fatg recurs tar la dretgira administrativa.
 Art. 30
 Disposiziuns penalas
 1
@@ -430,10 +495,6 @@ Permissiun per manar in'apoteca privata
 Dentistas e dentists che mainan in'apoteca privata il mument che questa lescha
 entra en vigur, ston inoltrar ina dumonda per la permissiun entaifer 6 mais dapi
 l'entrada en vigur da questa lescha.
-
-8
-
-500.500
 Art. 33
 
 Annunzia da medicaments che vegnan producids tenor in'atgna
@@ -441,6 +502,9 @@ furmla
 1
 Tut ils medicaments che vegnan producids tenor in'atgna furmla ston vegnir
 annunziads a l'uffizi entaifer 1 onn suenter l'entrada en vigur da questa lescha.
+9
+
+500.500
 Art. 34
 Dumondas da permissiun pendentas
 1
@@ -450,63 +514,131 @@ lescha vegnan giuditgadas tenor il dretg nov.
 7. Disposiziuns finalas
 Art. 35
 
-Midada dal dretg vertent1)
+Midada dal dretg vertent5)
 
 Art. 36
 Entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 2).
+Questa lescha è suttamessa al referendum facultativ6).
 2
-La regenza fixescha il termin da l'entrada en vigur 3).
+La regenza fixescha il termin da l'entrada en vigur7).
 
-1)
-2)
+5)
+6)
 
-3)
+7)
+
+10
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 Il termin da referendum è scadì ils 8 da december 2010. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
 mess en vigur cun CR dals 21 da december 2010 per il 1. da schaner 2011
 
-9
-
 500.500
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 27-08-2010
-
-10
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
 
 Entrada en vigur
 01-01-2011
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
+Art. 19a
+Titel 3.2.a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 25a
+Art. 29a
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+
+11
 
 500.500
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 19a
+Titel 3.2.a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 25a
+Art. 29a
+
+12
 
 Conclus
 27-08-2010
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
+02-09-2016
 
 Entrada en vigur
 01-01-2011
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
-
-11
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
