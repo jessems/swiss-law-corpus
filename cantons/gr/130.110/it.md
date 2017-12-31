@@ -3,834 +3,420 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/50512/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/263042/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-130.110
+Ordinanza sulla cittadinanza del Cantone dei Grigioni (OCCit)
 
-Ordinanza sulla cittadinanza del Cantone dei Grigioni
-(OCCit)
-del 13 dicembre 2005 (stato 1 giugno 2014)
+del 12 dicembre 2017 (stato 1 gennaio 2018)
 
-emanata dal Governo il 13 dicembre 2005
-visto l'art. 45 della Costituzione cantonale1)
+emanata dal Governo il 12 dicembre 2017
 
-1. In generale
-Art. 1
+visto l'art. 45 cpv. 1 della Costituzione cantonale[^1]
 
-Competenza
-1. Dipartimento di giustizia, sicurezza e sanità *
-1
-Il Dipartimento è competente:
-a)
-per la concessione o il rifiuto della cittadinanza cantonale (art. 9 LCCit2));
-b)
-per l'annullamento di naturalizzazioni ordinarie di stranieri (art. 41 cpv. 2
-LCit3));
-c)
-per ricorsi ai sensi dell'articolo 51 capoverso 2 LCit.
+# 1. In generale
 
-1)
-2)
-3)
+###### Art. 1 Competenza 1. Governo
 
-CSC 110.100
-CSC 130.100
-RS 141.0
+<sup>1</sup> Il Governo è competente per:
 
-* Tabelle con le modifiche in fondo all'atto normativo
+- a) la concessione o il rifiuto della cittadinanza cantonale, se i termini di domicilio cantonali non sono soddisfatti (art.16 cpv. 2 LCCit[^2]);
+- b) la concessione della cittadinanza onoraria cantonale (art. 18 LCCit).
 
-1
+###### Art. 2 2. Dipartimento di giustizia, sicurezza e sanità
 
-130.110
-Art. 2
-2. Ufficio della migrazione e del diritto civile *
-1
-L'Ufficio è competente per tutte le disposizioni per quanto la legge e l'ordinanza
-non prevedano altre autorità, in particolare:
-a)
-per la determinazione dell'attinenza comunale in caso di naturalizzazioni agevolate (art. 29 cpv. 2 LCit1));
-b)
-per il consenso alla revoca della cittadinanza svizzera (art. 48 LCit);
-c)
-per l'accertamento della cittadinanza svizzera (art. 49 LCit);
-d)
-per lo svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera (art. 19 LCCit e art. 42 cpv. 2 LCit);
-e)
-per l'approvazione della concessione della cittadinanza onoraria (art. 16 cpv. 2
-LCCit2));
-f)
-per la presa di posizione nei confronti dell'autorità federale in caso di reintegrazione e naturalizzazione agevolata (art. 25 e 32 LCit);
-g)
-per l'accettazione di incarichi d'inchiesta dell'autorità federale (art. 37 LCit);
-h)
-per l'evasione delle domande su incarico dell'autorità federale;
-i)
-per la richiesta dell'autorizzazione federale di naturalizzazione in caso di naturalizzazioni ordinarie di stranieri;
-j)
-per l'emanazione di decisioni di stralcio e di decisioni di non entrata in materia.
-Art. 3
-Commissione speciale
-1
-La Commissione speciale del comune patriziale conta almeno tre membri e può essere composta da rappresentanti del comune patriziale e del comune politico.
-Art. 4
-Comunicazioni ufficiali
-1
-L'Ufficio comunica la naturalizzazione decisa dal Dipartimento, la naturalizzazione
-agevolata, la reintegrazione, l'annullamento di una naturalizzazione, lo svincolo
-dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera, nonché decisioni di stralcio alle autorità e agli uffici che per l'adem pimento dei loro compiti dipendono da questa comunicazione. *
-2
-Il comune patriziale comunica all'Ufficio dello stato civile competente la naturalizzazione di persone che sono già in possesso della cittadinanza cantonale.
-3
-L'Ufficio dello stato civile competente effettua le necessarie comunicazioni. *
+<sup>1</sup> Il Dipartimento è competente per:
 
-1)
-2)
+- a) la concessione o il rifiuto della cittadinanza cantonale nel quadro di naturalizzazioni ordinarie e privilegiate (art. 11 cpv. 1, art. 12 cpv. 3 e art. 19 cpv. 3 LCCit);
+- b) l'annullamento di naturalizzazioni ordinarie di stranieri (art. 36 cpv. 3 LCit[^3]);
+- c) ricorsi ai sensi dell'articolo 47 capoverso 2 LCit.
 
-2
+###### Art. 3 3. Ufficio della migrazione e del diritto civile
 
-RS 141.0
-CSC 130.100
+<sup>1</sup> L'Ufficio è competente per tutti i compiti e per tutte le disposizioni per quanto la legge e l'ordinanza non prevedano altre autorità, in particolare per:
 
-130.110
-2. Acquisto per naturalizzazione
-2.1. DISPOSIZIONI GENERALI
-Art. 5
-Integrazione e familiarizzazione
-1
-Si è integrato nella comunità cantonale e comunale in particolare chi:
-a)
-cura le relazioni sociali sul posto di lavoro, con il vicinato, nel comune, nel
-quartiere, nella chiesa, in associazioni o altre istituzioni locali;
-b)
-si è integrato nella vita pubblica e sociale e prende parte alle attività di paese o
-del quartiere.
-2
-Si è familiarizzato con il modo di vita e le situazioni cantonali e comunali, nonché
-con una lingua cantonale chi: *
-a)
-possiede conoscenze di base sull'ordinamento politico, sullo stato di diritto e
-sull'ordinamento sociale;
-b)
-sostiene apertamente le istituzioni democratiche e vive secondo i valori e i diritti fondamentali vigenti in Svizzera;
-c)
-conosce gli usi e costumi locali e li rispetta;
-d)
-dispone di conoscenze linguistiche orali equivalenti al livello di riferimento
-B1 del Quadro comune di riferimento europeo (QCER).
-Art. 6 *
-Rispetto dell'ordinamento giuridico svizzero
-1
-Si conforma all'ordinamento giuridico svizzero chi:
-a)
-gode di una fedina penale pulita;
-b)
-adempie agli obblighi di diritto civile e di diritto pubblico, segnatamente ai
-doveri coniugali, nei confronti del partner e ai doveri di genitore, agli obblighi
-di incoraggiamento e di sostegno nell'integrazione del coniuge, del partner registrato e dei propri figli, nonché agli obblighi di pagamento risultanti da crediti di diritto pubblico;
-c)
-osserva le regole di comportamento e i principi necessari per una convivenza
-pacifica.
-Art. 7 *
-Mezzi di sostentamento sicuri
-1
-Dispone di mezzi di sostentamento sicuri chi è in grado di far fronte in misura adeguata alle spese di sostentamento e agli obblighi di mantenimento con il proprio reddito, la propria sostanza e con pretese giuridiche nei confronti di terzi, di modo che il
-rischio di un'eventuale dipendenza dall'assistenza pubblica risulti poco probabile.
-Non deve inoltre esserci una dipendenza che possa compromettere i mezzi di sostentamento sicuri.
-2
-A priori, i mezzi di sostentamento sicuri non sono dati in caso di:
-a)
-dipendenza dall'assistenza pubblica;
-b)
-indebitamento eccessivo rispetto alla capacità economica;
-3
+- a) la determinazione dell'attinenza comunale in caso di naturalizzazioni agevolate (art. 22 cpv. 2 LCit);
+- b) il consenso alla revoca della cittadinanza svizzera (art. 42 LCit);
+- c) l'accertamento della cittadinanza svizzera (art. 43 LCit);
+- d) lo svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera (art. 19 LCCit e art. 37 cpv. 2 LCit);
+- e) la presa di posizione nei confronti dell'autorità federale in caso di naturalizzazioni agevolate e di reintegrazioni (art. 25 e 29 LCit);
+- f) l'accettazione e l'evasione di incarichi d'inchiesta dell'autorità federale (art. 34 LCit);
+- g) l'evasione delle domande su incarico dell'autorità federale;
+- h) la richiesta dell'autorizzazione federale di naturalizzazione in caso di naturalizzazioni ordinarie di stranieri (art. 13 cpv. 2 LCit);
+- i) l'emanazione di decisioni di stralcio e di decisioni di non entrata in materia.
 
-130.110
-c)
-esecuzioni ripetute;
-d)
-esistenza di un pignoramento o di un attestato di carenza di beni;
-e)
-fallimento verificatosi negli ultimi cinque anni.
-3
-Le prestazioni assistenziali pubbliche percepite negli ultimi dieci anni, nonché i
-premi delle casse malati e le spese per l'assistenza giudiziaria gratuita anticipati negli
-ultimi dieci anni devono essere stati rimborsati.
-Art. 7a *
-Minorenni e persone con problemi psichici o mentali
-1
-I minorenni e le persone con problemi psichici o mentali devono adempiere ai presupposti di idoneità secondo le loro capacità.
-Art. 8
-Permesso di residenza
-1
-Sono considerati permessi di residenza permanente:
-a)
-il permesso di domicilio (permesso C CE/AELS; permesso C);
-b)
-il permesso di dimora senza permessi per scolari e studenti (permesso B
-CE/AELS; permesso B);
-c)
-i permessi di dimora per dimoranti temporanei rilasciati nell'ambito di un soggiorno ininterrotto (permesso L CE/AELS).
-Art. 9
-Inclusione di figli minorenni *
-1
-I figli minorenni che hanno compiuto 10 anni vengono inclusi nella naturalizzazio ne dei genitori richiedenti o del genitore richiedente che detiene l'autorità parentale
-soltanto se essi vivono effettivamente da almeno due anni nel comune del quale intendono acquistare l'attinenza. *
-2
-I figli minorenni che temporaneamente non si trovano nel comune per motivi di
-formazione, possono essere inclusi nella naturalizzazione su richiesta dei genitori richiedenti o del genitore richiedente che detiene l'autorità parentale. *
-3
-Fatti rilevanti in ambito disciplinare o penale o altro comportamento negativo
-escludono di regola un'inclusione. *
-Art. 10
-Computo della durata del domicilio
-1
-I comuni patriziali possono computare la durata del domicilio in altri comuni del
-Cantone soltanto nella misura in cui hanno superato la durata del domicilio minima
-di quattro anni.
+###### Art. 4 Commissione speciale a livello comunale
 
-4
+<sup>1</sup> Qualora il comune patriziale affidi dei compiti a una commissione speciale, quest'ultima deve contare almeno tre membri.
 
-130.110
-2.2. PROCEDURA
-Art. 11
+<sup>2</sup> La commissione speciale può essere composta da rappresentanti del comune patriziale e del comune politico.
 
-Domanda
-1. Allegati in generale
-1
-Gli atti, i certificati e le attestazioni necessari devono essere allegati alla domanda
-di naturalizzazione quali originali o quali copie autenticate. Gli allegati alla doman da che non sono redatti in una lingua nazionale, devono essere completati da una tra duzione autenticata.
-2
-Di regola, i documenti non devono essere più vecchi di sei mesi.
-Art. 12
-2. Cittadini svizzeri
-1
-La domanda di naturalizzazione deve essere inoltrata al comune patriziale con il
-modulo ufficiale e unitamente alla seguente documentazione:
-a)
-documenti di stato civile:
-1. * nubili/celibi senza discendenti: certificato di stato civile;
-2. * coniugati, vedovi, divorziati, nonché nubili/celibi con discendenti: certificato relativo allo stato di famiglia registrato/certificato di famiglia;
-3. * persone che vivono in unione domestica registrata: certificato di unione
-domestica;
-b)
-comprova dell'autorità parentale, qualora essa non venga esercitata congiuntamente da entrambi i genitori;
-c) * certificati di domicilio per i periodi prescritti per legge;
-d)
-estratto del casellario giudiziale centrale;
-e) * estratto del registro delle esecuzioni per gli ultimi cinque anni;
-f) * attestazione relativa ai fattori fiscali attuali e al pagamento delle imposte tassate;
-g)
-indicazioni relative ad eventuali debiti;
-h)
-curriculum vitae.
-Art. 13
-3. Cittadini stranieri
-1
-La domanda di naturalizzazione deve essere inoltrata all'Ufficio con il modulo ufficiale e unitamente alla seguente documentazione:
-a) * documenti di stato civile:
-1.
-nubili/celibi senza discendenti: conferma relativa allo stato civile registrato;
-2.
-coniugati, vedovi, divorziati, nonché nubili/celibi con discendenti: certificato relativo allo stato di famiglia registrato/certificato di famiglia;
-3.
-persone che vivono in unione domestica registrata: certificato di unione
-domestica;
-b) * …
-c)
-comprova dell'autorità parentale, qualora essa non venga esercitata congiuntamente da entrambi i genitori;
-d)
-attestato relativo alla nazionalità e libretto per stranieri;
-5
+# 2. Condizioni di naturalizzazione
 
-130.110
-e)
-f) *
-g)
-h) *
-i) *
-j)
-k)
-l)
+## 2.1. STRANIERI
 
-comprova dello statuto di residenza per la durata del domicilio richiesta;
-certificati di domicilio per i periodi prescritti per legge;
-estratto del casellario giudiziale centrale svizzero;
-estratto del registro delle esecuzioni per gli ultimi cinque anni;
-attestazione relativa ai fattori fiscali attuali e al pagamento delle imposte tassate;
-indicazioni relative ad eventuali debiti;
-curriculum vitae;
-contratto di lavoro valido.
+###### Art. 5 Requisiti del domicilio in caso di inclusione di figli minorenni
 
-Art. 14
-Entrata in materia
-1
-Si può entrare in materia della domanda se i requisiti del domicilio sono soddisfatti, se non è in corso una procedura penale o non esiste un'iscrizione nel casellario
-giudiziale e se negli ultimi cinque anni non sono state inflitte diverse pene per contravvenzioni. *
-2
-Per i giovani, non devono inoltre esistere condanne penali per un crimine o per un
-delitto pronunciate dalla Procura dei minorenni negli ultimi cinque, rispettivamente
-tre anni. *
-3
-In caso di cittadini stranieri non vi possono inoltre essere motivi di polizia degli
-stranieri contrari alla naturalizzazione. *
-Art. 15
-Obbligo di notifica
-1
-Dopo l'inoltro della domanda, il richiedente è tenuto a notificare immediatamente
-al comune patriziale o all'Ufficio: *
-a) * cambiamenti dello stato civile e di famiglia, del cognome e dell'indirizzo, nonché nascite e decessi;
-b) * cambiamenti avvenuti di fatti rilevanti per la decisione di naturalizzazione.
-2
-In caso di cittadini stranieri e di persone che non sono in possesso della cittadinan za cantonale, il comune patriziale fa per quanto necessario notifica all'Ufficio ai sen si del capoverso 1 lettere a e b.
-Art. 16
-Obbligo di collaborazione
-1
-Le persone interessate dalla procedura sono tenute a fornire informazioni veritiere
-alle autorità di naturalizzazione competenti. Ciò interessa in particolare il curriculum
-vitae precedente, la situazione familiare, il reddito e la sostanza, nonché eventuali
-debiti e precedenti penali.
-Art. 16a *
-Protezione della sfera privata
-1
-Le autorità cantonali e comunali, nonché gli aventi diritto di voto dell'assemblea
-patriziale devono rispettare la sfera privata del richiedente.
+<sup>1</sup> I figli minorenni che hanno compiuto dieci anni vengono inclusi nella naturalizzazione dei genitori richiedenti o del genitore richiedente che detiene l'autorità parentale soltanto se essi hanno vissuto effettivamente da almeno due anni nel comune di naturalizzazione.
 
-6
+<sup>2</sup> I figli minorenni che temporaneamente non si trovano nel comune per motivi di formazione, possono essere inclusi nella naturalizzazione su richiesta dei genitori richiedenti o del genitore richiedente che detiene l'autorità parentale.
 
-130.110
-2
+###### Art. 6 Familiarità con le situazioni cantonali e comunali
 
-Agli aventi diritto di voto possono essere comunicati i seguenti dati del richiedente
-e delle persone incluse nella domanda di naturalizzazione:
-a)
-nome e cognome, nonché data e luogo di nascita;
-b)
-cittadinanza;
-c)
-indirizzo;
-d)
-durata del domicilio in Svizzera, nel Cantone e nel comune;
-e)
-curriculum vitae e stato di famiglia;
-f)
-accertamento e motivazione dell'idoneità o della mancata idoneità.
-3
-Dati personali particolarmente degni di protezione e informazioni dettagliate sulla
-situazione di vita non possono essere comunicati agli aventi diritto di voto
-dell'assemblea patriziale.
-Art. 17
-Attinenza comunale
-1
-Il comune patriziale può demandare l'esecuzione degli accertamenti alla sovrastanza o ad una commissione speciale.
-2
-L'organo competente del comune patriziale è tenuto a verificare i presupposti di naturalizzazione formali e materiali. I richiedenti stranieri devono essere sentiti personalmente. In casi motivati, l'Ufficio può esonerare il comune patriziale dall'obbligo
-di audizione.
-3
-Se i presupposti non sono soddisfatti, ciò deve essere comunicato al richiedente indicando i motivi. La domanda viene trasmessa all'organo competente soltanto se il
-richiedente lo richiede espressamente.
-4
-In caso di procedure di naturalizzazione di cittadini stranieri, le decisioni di stralcio
-passate in giudicato in seguito ad un ritiro della domanda o ad un cambiamento di
-domicilio, nonché decisioni di naturalizzazione negative devono essere comunicate
-all'Ufficio dietro restituzione degli atti.
-Art. 18
-Cittadinanza cantonale
-1
-Dopo che il comune patriziale ha trasmesso la garanzia dell'attinenza comunale
-unitamente agli atti, l'Ufficio procede se necessario ad accertamenti supplementari,
-richiede se necessario l'autorizzazione di naturalizzazione della Confederazione e
-prepara la decisione a destinazione del Dipartimento.
-2
-Il Dipartimento comunica alla persona naturalizzata la concessione della cittadinanza inviandole l'atto di cittadinanza.
-Art. 19
-Efficacia giuridica
-1
-La cittadinanza cantonale ottiene efficacia giuridica con la decisione del Dipartimento.
-2
-Con la concessione della cittadinanza cantonale vengono contemporaneamente acquistate l'attinenza comunale assicurata ed eventualmente la cittadinanza svizzera.
-3
-La concessione di un'ulteriore attinenza comunale ad un cittadino cantonale ottiene
-efficacia giuridica con la decisione dell'organo competente.
-7
+<sup>1</sup> Il richiedente si è familiarizzato con le condizioni di vita cantonali e comunali segnatamente se:
 
-130.110
-Art. 20
-Archiviazione
-1
-Il comune patriziale la cui attinenza è stata acquistata archivia gli atti di naturalizzazione di cittadini svizzeri.
-2
-L'Ufficio archivia gli atti di naturalizzazione di cittadini esteri.
-3
-Gli atti di naturalizzazione devono essere conservati per almeno 50 anni.
-4
-Gli atti assicurati mediante registrazione su microfilm o salvataggio elettronico
-possono essere distrutti dopo dieci anni.
+- a) possiede conoscenze basilari del contesto geografico, storico, politico e sociale;
+- b) partecipa alla vita sociale e culturale della società locale; e
+- c) intrattiene rapporti con cittadini svizzeri.
 
-3. Svincolo dalla cittadinanza
-Art. 21
-Domanda
-1
-La domanda di svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed
-eventualmente dalla cittadinanza svizzera deve essere inoltrata all'Ufficio unitamente alla seguente documentazione: *
-a)
-documenti di stato civile:
-1. * nubili/celibi senza discendenti: certificato di stato civile;
-2. * coniugati, vedovi, divorziati, nonché nubili/celibi con discendenti: certificato relativo allo stato di famiglia registrato/certificato di famiglia;
-3. * persone che vivono in unione domestica registrata: certificato di unione
-domestica;
-b)
-comprova dell'autorità parentale, qualora essa non venga esercitata congiuntamente da entrambi i genitori;
-c) * attestazione del possesso o della garanzia dell'attinenza di un altro comune,
-della cittadinanza di un altro Cantone o di un altro Stato.
-2
-Per uno svincolo dalla cittadinanza svizzera è inoltre necessario un certificato di
-domicilio straniero. *
-3
-Di regola, i documenti non devono essere più vecchi di sei mesi.
-Art. 22
-Conseguenze giuridiche
-1
-Lo svincolo dalla cittadinanza cantonale ha come conseguenza la perdita delle attinenze comunali grigionesi.
-2
-Lo svincolo dalla cittadinanza svizzera ha come conseguenza la perdita della cittadinanza cantonale e delle attinenze comunali grigionesi.
-Art. 23
-Efficacia giuridica
-1
-La perdita della cittadinanza risp. attinenza entra in vigore con il recapito dell'atto
-di svincolo.
+###### Art. 7 Inosservanza della sicurezza e dell'ordine pubblici 1. Principio
 
-8
+<sup>1</sup> Il richiedente non osserva la sicurezza e l'ordine pubblici nella misura richiesta se:
 
-130.110
-4. Tasse
-Art. 24 *
-Procedura di naturalizzazione di cittadini svizzeri
-1
-Per decisioni in procedure di naturalizzazione di cittadini svizzeri il Cantone ri scuote, a seconda dell'onere di lavoro, le seguenti tasse:
-a)
-Persona singola adulta: da fr. 100.– a 400.–
-b)
-Coniugi e coppia che vive in unione domestica registrata: da fr. 150.– a 600.–
-c)
-Coniugi e coppia che vive in unione domestica registrata con figli: da fr. 150.–
-a 700.–
-d)
-Genitore con figli: da fr. 100.– a 500.–
-e)
-Persona singola minorenne: da fr. 100.– a 300
-Art. 25 *
-Procedura di naturalizzazione di cittadini esteri
-1
-Per decisioni in procedure di naturalizzazione di cittadini stranieri il Cantone riscuote, a seconda dell'onere di lavoro, le seguenti tasse:
-a)
-Persona singola adulta: da fr. 100.– a 1100.–
-b)
-Coniugi e coppia che vive in unione domestica registrata: da fr. 150.– a 1400.–
-c)
-Coniugi e coppia che vive in unione domestica registrata con figli: da fr. 150.–
-a 1600.–
-d)
-Genitore con figli: da fr. 100.– a 1300.–
-e)
-Persona singola minorenne: da fr. 100.– a 900.–
-Art. 26
-Svincolo dalla cittadinanza
-1
-Per la decisione sullo svincolo dall'attinenza comunale, dalla cittadinanza cantonale
-ed eventualmente dalla cittadinanza svizzera, il Cantone riscuote, a seconda dell'one re di lavoro, una tassa da 100 franchi fino a 500 franchi.
-Art. 27
-Supplemento di tassa
-1
-L'importo della tassa può essere aumentato fino ad essere raddoppiato se l'evasione
-della domanda richiede un onere di lavoro superiore alla media.
-Art. 28
-Altre operazioni
-1
-Le operazioni non previste nel tariffario di autorità cantonali devono per analogia
-essere indennizzate secondo l'onere di tempo. L'onere viene fatturato con 100 fran chi all'ora.
-Art. 29
-Scadenza
-1
-La tassa diventa esigibile;
-a)
-con la comunicazione al debitore della tassa;
-b)
-in caso di contestazione con il passaggio in giudicato della decisione su ricor so.
-9
+- a) non rispetta in modo grave o ripetuto disposizioni di legge e decisioni delle autorità;
+- b) temerariamente non adempie importanti doveri di diritto pubblico o privato; oppure
+- c) è dimostrato che approva o incoraggia pubblicamente un crimine o un reato contro la pace pubblica, un genocidio, un crimine contro l'umanità o un crimine di guerra.
 
-130.110
-2
+###### Art. 8 2. Fedina penale a) Iscrizioni in VOSTRA
 
-Il termine di pagamento è di 30 giorni dalla fatturazione.
+<sup>1</sup> Il richiedente non soddisfa i presupposti per l'integrazione se nel sistema d'informazione sul casellario giudiziale VOSTRA sussiste un'iscrizione visibile per l'Ufficio dal contenuto seguente:
 
-Art. 30
-Prescrizione
-1
-Il diritto alla tassa si prescrive in dieci anni dalla sua scadenza.
-2
-La prescrizione è interrotta da ogni atto amministrativo volto a far valere la pretesa
-nei confronti del debitore.
+- a) una pena senza la condizionale o una pena detentiva con la condizionale parziale per un delitto o un crimine;
+- b) una misura stazionaria in età adulta oppure un collocamento in un istituto chiuso in età adolescenziale;
+- c) un'interdizione di esercitare un'attività, un divieto di avere contatti e di accedere ad aree determinate o un'espulsione;
+- d) una pena pecuniaria con la condizionale o con la condizionale parziale di oltre 90 aliquote giornaliere, una pena detentiva con la condizionale di oltre tre mesi, una privazione della libertà con la condizionale o con la condizionale parziale di oltre tre mesi o un lavoro di pubblica utilità con la condizionale o con la condizionale parziale di oltre 360 ore quale pena principale;
+- e) una pena pecuniaria con la condizionale o con la condizionale parziale di massimo 90 aliquote giornaliere, una pena detentiva con la condizionale di massimo tre mesi, una privazione della libertà con la condizionale o con la condizionale parziale di massimo tre mesi o un lavoro di pubblica utilità con la condizionale o con la condizionale parziale di massimo 360 ore quale pena principale, se il richiedente non ha superato con successo il periodo di prova.
 
-5. Entrata in vigore
-Art. 31
-Entrata in vigore
-1
-L'ordinanza entra in vigore contemporaneamente alla legge.
+<sup>2</sup> Per tutte le altre iscrizioni visibili in VOSTRA, l'Ufficio decide in base all'entità della sanzione se il richiedente nonostante ciò può essere considerato integrato con successo. Ciò presuppone imperativamente che la sanzione ordinata sia stata eseguita o il periodo di prova sia scaduto.
 
-10
+<sup>3</sup> In caso di iscrizioni in casellari giudiziari esteri si applicano per analogia i capoversi 1 e 2.
 
-130.110
+###### Art. 9 b) Condanne per un crimine o un delitto pronunciate dalla Procura dei minorenni
+
+<sup>1</sup> La condanna a una multa, a un ammonimento o a una prestazione personale pronunciata dalla Procura dei minorenni per un crimine o un delitto esclude un'integrazione di successo nei primi tre anni dopo la decisione di prima istanza.
+
+<sup>2</sup> Condanne ad altre pene possono essere tenute in considerazione in modo adeguato dal comune patriziale nel quadro della propria verifica dell'integrazione.
+
+###### Art. 10 c) Pene inflitte per contravvenzioni
+
+<sup>1</sup> Diverse pene inflitte per contravvenzioni negli ultimi cinque anni possono di per sé essere di ostacolo a un'integrazione di successo.
+
+<sup>2</sup> L'Ufficio decide a riguardo in base alla gravità e alla frequenza delle pene.
+
+###### Art. 11 d) Procedimenti penali pendenti
+
+<sup>1</sup> In caso di procedimenti penali pendenti contro un richiedente, la procedura di naturalizzazione viene sospesa fino alla conclusione passata in giudicato del procedimento penale da parte della giustizia penale.
+
+###### Art. 12 Rispetto dei valori della Costituzione federale
+
+<sup>1</sup> Sono considerati valori della Costituzione federale segnatamente i seguenti principi fondamentali, diritti fondamentali e obblighi:
+
+- a) i principi dello Stato di diritto e l'ordinamento fondato sulle libertà e sulla democrazia della Svizzera;
+- b) i diritti fondamentali quali la parità tra uomo e donna, il diritto alla vita e alla libertà personale, la libertà di credo e di coscienza e la libertà di espressione;
+- c) l'obbligo di prestare servizio militare o servizio civile sostitutivo e di assolvere la scuola dell'obbligo.
+
+###### Art. 13 Dimostrazione delle competenze linguistiche
+
+<sup>1</sup> Il richiedente deve dimostrare di possedere, per quanto riguarda le competenze orali di una lingua cantonale, almeno il livello di riferimento B1 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A2 del quadro di riferimento per le lingue generalmente riconosciuto in Europa.
+
+<sup>2</sup> Le competenze linguistiche di cui al capoverso 1 sono considerate dimostrate se il richiedente:
+
+- a) parla e scrive una lingua cantonale in quanto lingua madre;
+- b) ha frequentato almeno cinque anni della scuola dell'obbligo in una lingua cantonale;
+- c) ha ultimato una formazione di livello secondario II o terziario in una lingua cantonale; oppure
+- d) produce un certificato attestante le competenze linguistiche richieste conformemente al capoverso 1, basato su un test linguistico e accettato dalla Segreteria di Stato della migrazione.
+
+###### Art. 14 Partecipazione alla vita economica o acquisizione di una formazione
+
+<sup>1</sup> Partecipa alla vita economica il richiedente che attualmente e in un futuro prossimo è in grado di mantenere sé stesso e la sua famiglia e di adempiere le proprie obbligazioni alimentari con il suo reddito, il suo patrimonio o le prestazioni di terzi cui ha diritto.
+
+<sup>2</sup> Acquisisce una formazione il richiedente che al momento di presentare la domanda o al momento della naturalizzazione sta seguendo una formazione e una formazione continua in pianta stabile.
+
+<sup>3</sup> Un'attuale dipendenza dall'assistenza pubblica esclude l'adempimento del criterio di integrazione. Nel caso di persone minorenni che presentano una domanda di naturalizzazione indipendente, finché esse non hanno compiuto i 16 anni è determinante la dipendenza dall'assistenza pubblica dei genitori o del genitore presso i quali o il quale vivono.
+
+###### Art. 15 Situazione finanziaria ordinata
+
+<sup>1</sup> Il richiedente non si trova in una situazione finanziaria ordinata in particolare se:
+
+- a) rispetto alla capacità economica vi è un indebitamento eccessivo;
+- b) gli estratti del registro delle esecuzioni degli ultimi cinque anni documentano una o più esecuzioni aperte o attestati di carenza di beni;
+- c) gli estratti del registro delle esecuzioni degli ultimi cinque anni documentano diverse esecuzioni saldate che al contempo sono da considerare un'infrazione all'ordinamento giuridico (art. 7 cpv. 1 lett. a e b); oppure
+- d) sussistono arretrati d'imposta e negli ultimi due anni precedenti la presentazione della domanda sono state avviate una o più esecuzioni a seguito di imposte tassate.
+
+<sup>2</sup> Fatta salva un'evidente irrecuperabilità, esecuzioni aperte contro le quali è stata sollevata opposizione non sono da tenere in considerazione se entro un anno dalla presentazione dell'opposizione il creditore non ha intrapreso sforzi volti a eliminare l'opposizione.
+
+<sup>3</sup> Nel caso di persone minorenni che presentano una domanda di naturalizzazione indipendente, finché esse non hanno compiuto i 16 anni è determinante la situazione finanziaria dei genitori o del genitore presso i quali o il quale vivono.
+
+###### Art. 16 Rimborso di prestazioni assistenziali
+
+<sup>1</sup> Persone che durante il matrimonio o l'unione domestica registrata hanno percepito in comune prestazioni assistenziali sono responsabili solidalmente per il rimborso ai sensi dell'articolo 5 capoverso 2 lettera c LCCit.
+
+###### Art. 17 Incoraggiamento all'integrazione dei membri della famiglia
+
+<sup>1</sup> Il richiedente incoraggia l'integrazione dei membri della sua famiglia ai sensi dell'articolo 6 capoverso 1 lettera e LCCit se li sostiene:
+
+- a) nell'acquisizione di competenze linguistiche in una lingua cantonale;
+- b) nella partecipazione alla vita economica o nell'acquisizione di una formazione;
+- c) nella partecipazione alla vita sociale e culturale della società in Svizzera, nel Cantone dei Grigioni o nel comune di domicilio; oppure
+- d) in altre attività propizie all'integrazione nel Cantone o nel comune di domicilio.
+
+## 2.2. CITTADINI SVIZZERI
+
+###### Art. 18 Fedina penale
+
+<sup>1</sup> Se l'estratto per privati del casellario giudiziale svizzero contiene un'unica iscrizione, la fedina penale può comunque essere considerata non gravemente compromessa se:
+
+- a) la condanna è stata pronunciata per un'infrazione stradale o per un altro reato commesso per negligenza; e
+- b) con la condanna non è stata pronunciata una pena che ecceda una pena privativa della libertà di tre settimane, una pena pecuniaria di 21 aliquote giornaliere o lavori di pubblica utilità di 84 ore.
+
+<sup>2</sup> Anche in caso di un eventuale inasprimento dei presupposti da parte del comune patriziale, la valutazione della fedina penale di cittadini grigionesi non avviene in base al sistema d'informazione relativo al casellario giudiziale VOSTRA.
+
+<sup>3</sup> Per i cinque anni successivi alla condanna di prima istanza, le condanne pronunciate dalla Procura dei minorenni vengono prese in considerazione in sede di valutazione della fedina penale.
+
+###### Art. 19 Rispetto degli impegni finanziari
+
+<sup>1</sup> Il richiedente rispetta gli impegni finanziari se dagli estratti del registro delle esecuzioni degli ultimi cinque anni precedenti la presentazione della domanda non risultano esecuzioni aperte o attestati di carenza di beni.
+
+<sup>2</sup> Fatta salva un'evidente irrecuperabilità, esecuzioni aperte contro le quali è stata sollevata opposizione non sono da tenere in considerazione se il creditore entro un anno dalla presentazione dell'opposizione non ha intrapreso sforzi per evadere l'opposizione.
+
+<sup>3</sup> Arretrati d'imposta escludono la conferma di una situazione finanziaria ordinata finché non esistano accordi di pagamento rateale che vengono rispettati.
+
+## 2.3. ECCEZIONI
+
+###### Art. 20 Deroga a condizioni di naturalizzazione materiali
+
+<sup>1</sup> Nella valutazione delle singole condizioni di naturalizzazione materiali, l'autorità competente considera debitamente le capacità e le circostanze personali del richiedente.
+
+<sup>2</sup> È possibile derogare a queste condizioni se il richiedente non le soddisfa o le soddisfa solo con grande difficoltà a causa di:
+
+- a) una disabilità fisica, mentale o psichica;
+- b) una malattia grave o cronica;
+- c) grandi difficoltà a leggere, imparare o scrivere;
+- d) una dipendenza dall'assistenza sociale dovuta a una prima formazione formale conseguita in Svizzera, sempreché la dipendenza dall'assistenza pubblica non sia stata indotta da un comportamento personale e il richiedente abbia almeno compiuto i 16 anni;
+- e) altre gravi circostanze personali, segnatamente perché è un lavoratore povero o assolve compiti di assistenza, se queste circostanze rendono impossibile la naturalizzazione per un periodo inadeguatamente lungo e vi è associato un rigore particolare.
+
+# 3. Procedura di naturalizzazione
+
+###### Art. 21 Presentazione della domanda 1. Allegati
+
+<sup>1</sup> Gli atti, i certificati e le attestazioni necessari devono essere allegati alla domanda di naturalizzazione nella forma richiesta secondo il modulo ufficiale.
+
+<sup>2</sup> Di regola, gli allegati alla domanda non devono essere più vecchi di due mesi.
+
+###### Art. 22 2. Stranieri
+
+<sup>1</sup> Per la domanda di naturalizzazione, i cittadini stranieri devono utilizzare il modulo ufficiale e inoltrarlo all'Ufficio unitamente alla seguente documentazione:
+
+- a) permesso di domicilio;
+- b) certificati di domicilio per i termini prescritti dalla legge (incluso il periodo di dieci anni richiesto dalla Confederazione);
+- c) attestato relativo alla nazionalità;
+- d) certificato di stato civile relativo ai dati dello stato civile registrati;
+- e) dimostrazione delle competenze linguistiche secondo il motivo di adempimento ai sensi dell'articolo 13 capoverso 2 lettere a-d;
+- f) curriculum vitae o autodichiarazione relativa all'ordinamento giuridico e ai debiti;
+- g) attestato di lavoro o, in caso di attività lucrativa indipendente, conti annuali degli ultimi due anni;
+- h) estratti dei registri delle esecuzioni dei comuni di domicilio degli ultimi cinque anni;
+- i) attestazione relativa ai fattori fiscali attuali e al pagamento delle imposte tassate;
+- j) informazioni ufficiali relative a eventuali prestazioni sociali percepite dai comuni di domicilio degli ultimi dieci anni;
+- k) prova della titolarità dell'autorità parentale, qualora essa non venga esercitata congiuntamente da entrambi i genitori.
+
+###### Art. 23 3. Cittadini svizzeri a) Senza cittadinanza cantonale
+
+<sup>1</sup> Per la domanda di naturalizzazione, i cittadini svizzeri non ancora in possesso della cittadinanza grigionese devono utilizzare il modulo ufficiale e inoltrarlo al comune patriziale unitamente alla seguente documentazione:
+
+- a) certificati di domicilio per i termini prescritti dalla legge;
+- b) certificato di stato civile relativo ai dati dello stato civile registrati;
+- c) estratto per privati del casellario giudiziale svizzero;
+- d) curriculum vitae;
+- e) estratti dei registri delle esecuzioni dei comuni di domicilio degli ultimi cinque anni;
+- f) attestazione da parte delle autorità fiscali relativa al pagamento delle imposte tassate;
+- g) prova della titolarità dell'autorità parentale, qualora essa non venga esercitata congiuntamente da entrambi i genitori.
+
+<sup>2</sup> Se il comune patriziale inasprisce le condizioni di naturalizzazione per le naturalizzazioni ordinarie, esso definisce la documentazione supplementare da allegare o da inoltrare a posteriori.
+
+<sup>3</sup> Nel caso di naturalizzazioni privilegiate deve essere allegata in aggiunta la documentazione attestante la relativa fattispecie.
+
+###### Art. 24 b) Con cittadinanza cantonale
+
+<sup>1</sup> I cittadini svizzeri che sono già in possesso della cittadinanza cantonale devono presentare la domanda nella forma prescritta dal comune patriziale.
+
+<sup>2</sup> Per il resto di applica l'articolo 23.
+
+###### Art. 25 Evasione della domanda 1. Stranieri a) Entrata in materia
+
+<sup>1</sup> L'Ufficio entra nel merito della domanda se:
+
+- a) i termini di domicilio vengono comprovati con certificati di domicilio;
+- b) la fedina penale soddisfa i requisiti; e
+- c) l'integrazione linguistica può essere confermata.
+
+<sup>2</sup> Qualora l'integrazione linguistica debba essere negata, l'Ufficio decide in merito a una deroga a questo criterio di integrazione.
+
+###### Art. 26 b) Indagini svolte dal comune patriziale
+
+<sup>1</sup> L'organo competente del comune patriziale verifica i requisiti effettivi del domicilio e le condizioni di naturalizzazione materiali non ancora valutate dall'Ufficio. Le informazioni acquisite vengono riportate in un rapporto d'indagine ufficiale.
+
+<sup>2</sup> Nel quadro delle indagini è imperativo lo svolgimento di un colloquio di naturalizzazione con il richiedente che andrà messo a verbale. In casi motivati, l'Ufficio può esonerare il comune patriziale da questo obbligo.
+
+<sup>3</sup> Il comune patriziale è libero di verificare le competenze di cui all'articolo 6 capoverso 1 lettera a nel quadro di un test scritto. In casi motivati, il comune patriziale garantisce che il richiedente:
+
+- a) abbia modo di prepararsi al test orale o scritto grazie ad ausili o corsi idonei; e
+- b) possa superare un esame grazie alle competenze linguistiche orali ed eventualmente scritte richieste per la naturalizzazione.
+
+###### Art. 27 c) Rifiuto dell'assicurazione dell'attinenza comunale
+
+<sup>1</sup> Se l'organo del comune patriziale incaricato delle indagini giunge alla conclusione che le condizioni di naturalizzazione non sono soddisfatte, esso comunica tale constatazione al richiedente indicando le ragioni e ne informa l'Ufficio.
+
+<sup>2</sup> Se il richiedente non ritira la domanda, la decisione relativa al rifiuto dell'assicurazione spetta all'organo del comune patriziale competente in materia.
+
+<sup>3</sup> Il comune patriziale comunica all'Ufficio, dietro restituzione degli atti, decisioni di stralcio passate in giudicato a seguito di un ritiro della domanda o di un cambiamento di domicilio.
+
+###### Art. 28 d) Ulteriori indagini e richiesta dell'autorizzazione federale
+
+<sup>1</sup> Dopo che il comune patriziale ha trasmesso l'assicurazione dell'attinenza comunale unitamente agli atti, l'Ufficio procede se necessario ad accertamenti supplementari, richiede l'autorizzazione di naturalizzazione della Confederazione e prepara la decisione a destinazione del Governo o del Dipartimento.
+
+<sup>2</sup> L'assicurazione da parte del comune patriziale decade se in seguito alla stessa la procedura viene stralciata o la cittadinanza cantonale viene rifiutata.
+
+###### Art. 29 2. Cittadini svizzeri
+
+<sup>1</sup> Il comune patriziale verifica le condizioni di naturalizzazione; in tale contesto può rinunciare a un colloquio di naturalizzazione con il richiedente.
+
+<sup>2</sup> Nel caso di persone che non sono ancora in possesso della cittadinanza cantonale, il comune patriziale trasmette la domanda all'Ufficio unitamente agli atti. Se necessario, quest'ultimo procede a ulteriori accertamenti e prepara la decisione a destinazione del Governo o del Dipartimento.
+
+<sup>3</sup> Per il resto fanno stato per analogia l'articolo 27 capoversi 1 e 2 nonché l'articolo 28.
+
+###### Art. 30 Principi generali 1. Obbligo di collaborazione e di notifica
+
+<sup>1</sup> I richiedenti sono tenuti a collaborare all'accertamento della fattispecie determinante per la procedura. In tale contesto sono tenuti in particolare a fornire informazioni esaustive e corrette.
+
+<sup>2</sup> Essi devono notificare all'Ufficio o al comune patriziale senza indugio cambiamenti intervenuti successivamente se questi:
+
+- a) concernono il loro stato civile e di famiglia, il nome e il domicilio; oppure
+- b) possono avere ripercussioni sull'esito della domanda (ad esempio cambio o perdita del posto di lavoro, peggioramento della situazione finanziaria, esistenza di sanzioni penali all'estero).
+
+###### Art. 31 2. Protezione della sfera privata
+
+<sup>1</sup> Le autorità cantonali e comunali, nonché gli aventi diritto di voto dell'assemblea patriziale devono rispettare la sfera privata del richiedente.
+
+<sup>2</sup> Agli aventi diritto di voto possono essere comunicati i seguenti dati del richiedente e delle persone incluse nella domanda di naturalizzazione:
+
+- a) nome e cognome nonché data e luogo di nascita;
+- b) nazionalità;
+- c) indirizzo;
+- d) durata del domicilio in Svizzera, nel Cantone e nel comune;
+- e) curriculum vitae e stato di famiglia;
+- f) accertamento e motivazione dell'idoneità o della mancata idoneità.
+
+<sup>3</sup> Dati personali particolarmente degni di protezione nonché informazioni dettagliate sulla situazione di vita non possono essere comunicati agli aventi diritto di voto dell'assemblea patriziale.
+
+###### Art. 32 3. Obbligo ufficiale di comunicazione
+
+<sup>1</sup> L'Ufficio comunica le naturalizzazioni, le naturalizzazioni agevolate, le reintegrazioni, le dichiarazioni di annullamento di naturalizzazioni, gli svincoli dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera nonché le decisioni di stralcio alle autorità e agli uffici che per l'adempimento dei loro compiti dipendono da questa comunicazione.
+
+<sup>2</sup> Il comune patriziale comunica all'Ufficio dello stato civile competente la concessione dell'attinenza comunale passata in giudicato di persone che sono già in possesso della cittadinanza cantonale.
+
+###### Art. 33 4. Conservazione degli atti
+
+<sup>1</sup> Il comune patriziale la cui attinenza è stata acquistata conserva gli atti di naturalizzazione di cittadini svizzeri e l'Ufficio conserva gli atti di naturalizzazione di stranieri.
+
+<sup>2</sup> Gli atti di naturalizzazione devono essere conservati per almeno 30 anni.
+
+<sup>3</sup> Gli atti originali possono essere distrutti dopo dieci anni, se prima sono stati salvati mediante microfilm o su un supporto dati elettronico.
+
+# 4. Svincolo dalla cittadinanza
+
+###### Art. 34 Domanda
+
+<sup>1</sup> La domanda di svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera deve essere presentata all'Ufficio unitamente alla seguente documentazione:
+
+- a) documenti dello stato civile:
+  - 1. nubili/celibi senza discendenti: certificato di stato civile;
+  - 2. coniugati, vedovi, divorziati, nonché nubili/celibi con discendenti: certificato relativo allo stato di famiglia registrato o certificato di famiglia;
+  - 3. persone che vivono in unione domestica registrata: certificato di unione domestica;
+- b) prova della titolarità dell'autorità parentale, qualora essa non venga esercitata congiuntamente da entrambi i genitori;
+- c) attestazione del possesso o dell'assicurazione dell'attinenza di un altro comune, della cittadinanza di un altro Cantone o di un altro Stato.
+
+<sup>2</sup> Per uno svincolo dalla cittadinanza svizzera è inoltre necessario un certificato di domicilio straniero.
+
+<sup>3</sup> Di regola, i documenti non devono essere più vecchi di due mesi.
+
+###### Art. 35 Conseguenze giuridiche
+
+<sup>1</sup> Lo svincolo dalla cittadinanza cantonale ha come conseguenza la perdita delle attinenze comunali grigionesi.
+
+<sup>2</sup> Lo svincolo dalla cittadinanza svizzera ha come conseguenza la perdita della cittadinanza cantonale e delle attinenze comunali grigionesi.
+
+<sup>3</sup> La perdita della cittadinanza svizzera, della cittadinanza cantonale e dell'attinenza comunale grigionese diviene efficace con il recapito dell'atto di svincolo.
+
+###### Art. 36 Conservazione degli atti
+
+<sup>1</sup> L'Ufficio conserva gli atti di svincolo per 30 anni.
+
+<sup>2</sup> Gli atti originali possono essere distrutti dopo dieci anni, se prima sono stati salvati mediante microfilm o su un supporto dati elettronico.
+
+# 5. Emolumenti
+
+###### Art. 37 Procedura di naturalizzazione di stranieri
+
+<sup>1</sup> Per decisioni in procedure di naturalizzazione di stranieri il Cantone riscuote, a seconda dell'onere di lavoro, i seguenti emolumenti:
+
+- a) persona singola adulta: da fr. 100.– a fr. 1300.–
+- b) coniugi e coppia che vive in unione domestica registrata: da fr. 150.– a fr. 1600.–
+- c) coniugi e coppia che vive in unione domestica registrata con figli: da fr. 150.– a fr. 1800.–
+- d) genitore con figli: da fr. 100.– a fr. 1500.–
+- e) persona singola minorenne: da fr. 100.– a fr. 1100.–
+
+###### Art. 38 Procedura di naturalizzazione di cittadini svizzeri
+
+<sup>1</sup> Per decisioni in procedure di naturalizzazione di cittadini svizzeri il Cantone riscuote, a seconda dell'onere di lavoro, i seguenti emolumenti:
+
+- a) persona singola adulta: da fr. 100.– a fr. 400.–
+- b) coniugi e coppia che vive in unione domestica registrata: da fr. 150.– a fr. 600.–
+- c) coniugi e coppia che vive in unione domestica registrata con figli: da fr. 150.– a fr. 700.–
+- d) genitore con figli: da fr. 100.– a fr. 500.–
+- e) persona singola minorenne: da fr. 100.– a fr. 300.–
+
+###### Art. 39 Svincolo dalla cittadinanza
+
+<sup>1</sup> Per la decisione sullo svincolo dall'attinenza comunale, dalla cittadinanza cantonale ed eventualmente dalla cittadinanza svizzera, il Cantone riscuote, a seconda dell'onere di lavoro, un emolumento da 100 franchi fino a 500 franchi.
+
+###### Art. 40 Supplemento sugli emolumenti
+
+<sup>1</sup> L'importo dell'emolumento può essere aumentato fino a essere raddoppiato se l'evasione della domanda richiede un onere di lavoro superiore alla media.
+
+###### Art. 41 Altre prestazioni
+
+<sup>1</sup> Le prestazioni non previste nella tariffa degli emolumenti di autorità cantonali devono per analogia essere indennizzate secondo l'onere di tempo. L'onere viene fatturato con 100 franchi all'ora.
+
+###### Art. 42 Scadenza
+
+<sup>1</sup> L'emolumento diventa esigibile:
+
+- a) con la comunicazione al debitore dell'emolumento;
+- b) in caso di contestazione con il passaggio in giudicato della decisione su ricorso.
+
+<sup>2</sup> Il termine di pagamento è di 30 giorni dalla fatturazione.
+
+###### Art. 43 Prescrizione
+
+<sup>1</sup> Il diritto all'emolumento si prescrive in dieci anni dalla scadenza dell'emolumento.
+
+<sup>2</sup> La prescrizione è interrotta da ogni atto amministrativo volto a far valere la pretesa nei confronti del debitore.
 
 Tabella modifiche - Secondo decisione
-Decisione
-13.12.2005
-24.10.2006
-20.03.2007
-20.03.2007
-20.03.2007
-15.09.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-25.09.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-06.05.2014
-06.05.2014
 
-Entrata in vigore
-01.01.2006
-01.01.2007
-01.04.2007
-01.04.2007
-01.04.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.06.2014
-01.06.2014
-
-Elemento
-atto normativo
-Art. 1
-Art. 12 cpv. 1, a), 3.
-Art. 15 cpv. 1, b)
-Art. 21 cpv. 1, a), 3.
-Art. 12 cpv. 1, a), 2.
-Art. 4 cpv. 1
-Art. 4 cpv. 3
-Art. 5 cpv. 2
-Art. 6
-Art. 7
-Art. 9 cpv. 3
-Art. 12 cpv. 1, a), 1.
-Art. 12 cpv. 1, c)
-Art. 12 cpv. 1, e)
-Art. 12 cpv. 1, f)
-Art. 13 cpv. 1, f)
-Art. 13 cpv. 1, h)
-Art. 13 cpv. 1, i)
-Art. 14 cpv. 1
-Art. 14 cpv. 2
-Art. 14 cpv. 3
-Art. 15 cpv. 1
-Art. 15 cpv. 1, a)
-Art. 16a
-Art. 21 cpv. 1
-Art. 21 cpv. 1, a), 1.
-Art. 21 cpv. 1, a), 2.
-Art. 21 cpv. 1, c)
-Art. 21 cpv. 2
-Art. 2
-Art. 7a
-Art. 9
-Art. 9 cpv. 1
-Art. 9 cpv. 2
-Art. 24
-Art. 25
-Art. 13 cpv. 1, a)
-Art. 13 cpv. 1, b)
-
-Cambiamento
-prima versione
-modifica titolo
-introduzione
-modifica
-introduzione
-modifica
-modifica
-modifica
-modifica
-revisione totale
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-revisione totale
-modifica titolo
-modifica
-modifica
-revisione totale
-revisione totale
-modifica
-abrogazione
-
-Rimando AGS
-2006, 4280
-2007, 1030
-2007, 1030
-2007, 1031
--
-
-11
-
-130.110
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 12.12.2017 | 01.01.2018 | atto normativo | prima versione | 2017-046 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 1
-Art. 2
-Art. 4 cpv. 1
-Art. 4 cpv. 3
-Art. 5 cpv. 2
-Art. 6
-Art. 7
-Art. 7a
-Art. 9
-Art. 9 cpv. 1
-Art. 9 cpv. 2
-Art. 9 cpv. 3
-Art. 12 cpv. 1, a), 1.
-Art. 12 cpv. 1, a), 2.
-Art. 12 cpv. 1, a), 3.
-Art. 12 cpv. 1, c)
-Art. 12 cpv. 1, e)
-Art. 12 cpv. 1, f)
-Art. 13 cpv. 1, a)
-Art. 13 cpv. 1, b)
-Art. 13 cpv. 1, f)
-Art. 13 cpv. 1, h)
-Art. 13 cpv. 1, i)
-Art. 14 cpv. 1
-Art. 14 cpv. 2
-Art. 14 cpv. 3
-Art. 15 cpv. 1
-Art. 15 cpv. 1, a)
-Art. 15 cpv. 1, b)
-Art. 16a
-Art. 21 cpv. 1
-Art. 21 cpv. 1, a), 1.
-Art. 21 cpv. 1, a), 2.
-Art. 21 cpv. 1, a), 3.
-Art. 21 cpv. 1, c)
-Art. 21 cpv. 2
-Art. 24
-Art. 25
 
-12
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 12.12.2017 | 01.01.2018 | prima versione | 2017-046 |
 
-Decisione
-13.12.2005
-24.10.2006
-25.09.2012
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-15.12.2009
-15.12.2009
-15.09.2009
-20.03.2007
-15.12.2009
-15.12.2009
-15.12.2009
-06.05.2014
-06.05.2014
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-20.03.2007
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-20.03.2007
-15.12.2009
-15.12.2009
-11.12.2012
-11.12.2012
-
-Entrata in vigore
-01.01.2006
-01.01.2007
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.04.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.06.2014
-01.06.2014
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.04.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.04.2007
-01.01.2010
-01.01.2010
-01.01.2013
-01.01.2013
-
-Cambiamento
-prima versione
-modifica titolo
-modifica titolo
-modifica
-modifica
-modifica
-revisione totale
-revisione totale
-revisione totale
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-revisione totale
-revisione totale
-
-Rimando AGS
-2006, 4280
-2007, 1030
-2007, 1030
-2007, 1031
--
+[^1]: CSC 110.100
+[^2]: CSC 130.100
+[^3]: RS 141.0
