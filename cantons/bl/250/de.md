@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/16628/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/16632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3844"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EG StPO)
-Vom 12. März 2009 (Stand 1. Januar 2015)
+Vom 12. März 2009 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Allgemeine Bestimmungen
@@ -498,9 +498,10 @@ Im Anklage- und Gerichtsverfahren kommen der Verwaltungsbehörde dieselben Infor
 
 GS 37.0085
 
+10
+
 250
 
-10
 § 29
 
 Meldung von Strafverfahren und Strafurteilen an weitere Behörden (Art. 75 StPO1))
@@ -529,22 +530,17 @@ Jedem Empfänger und jeder Empfängerin der Meldung ist es untersagt, diese
 Informationen an unberechtigte Dritte weiterzugeben.
 5
 Auf Ersuchen übermittelt das Gericht oder die Strafbehörde den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben. Soweit erforderlich kann Akteneinsicht gewährt werden.
+6
+Auf Ersuchen oder von sich aus informieren das Gericht oder die Strafbehörde die für das Bedrohungsmanagement zuständige Stelle über hängige oder
+abgeschlossene Strafverfahren. Sie übermitteln die notwendigen Angaben und
+gewähren Akteneinsicht, soweit die für das Bedrohungsmanagement zuständige Stelle dies zur Erfüllung ihrer gesetzlichen Aufgabe benötigt. Die Bestimmungen der Absätze 2 bis 5 sowie § 30 sind nicht anwendbar. *
 § 30
 Meldung während des Strafverfahrens
 1
 Über ein hängiges Strafverfahren erfolgt eine Meldung gemäss § 29 Absätze 2-5, wenn dessen Voraussetzungen sinngemäss erfüllt sind und von einer
 unmittelbaren Gefährdung auszugehen ist.
-2
-Über ein hängiges Strafverfahren kann eine Meldung gemäss § 29 Absatz 2 Buchstabe b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt sind und das Strafverfahren Delikte nach Art. 197 Ziffer 1 StGB3) oder Kinderpornografie gemäss Art. 197 Ziffer 3 und 3bis StGB4) zum Gegenstand hat.
-1)
-2)
-3)
-4)
-
-SR 312.0
-SR 311.0
-SR 311.0
-SR 311.0
+1) SR 312.0
+2) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -554,6 +550,8 @@ GS 37.0085
 
 11
 
+Über ein hängiges Strafverfahren kann eine Meldung gemäss § 29 Absatz 2 Buchstabe b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt sind und das Strafverfahren Delikte nach Art. 197 Ziffer 1 StGB1) oder Kinderpornografie gemäss Art. 197 Ziffer 3 und 3bis StGB2) zum Gegenstand hat.
+3
 Die Staatsanwaltschaft reicht dem Präsidium des Strafgerichts einen Antrag
 samt den Akten und einer kurzen Begründung zur Genehmigung ein. Das Präsidium leitet der betroffenen Person den Antrag mit einer kurzen, nicht erstreckbaren Frist zur Stellungnahme weiter.
 4
@@ -567,7 +565,7 @@ Jedem Empfänger und jeder Empfängerin der Meldung ist es untersagt, diese
 Informationen an unberechtigte Dritte weiterzugeben.
 8
 Auf Ersuchen übermittelt das Gericht oder die Staatsanwaltschaft den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben.
-3
+2
 
 § 31
 Aufführen der Meldungen
@@ -584,29 +582,19 @@ im Einstellungsbeschluss;
 e.
 im Urteilsdispositiv.
 § 32
-Schutz von Berufsgeheimnissen (Art. 271 StPO1)) *
+Schutz von Berufsgeheimnissen (Art. 271 StPO3)) *
 1
-Bei einer Überwachung von Berufsgeheimnisträgerinnen oder Berufsgeheimnisträgern nach Art. 170 bis 173 StPO2) leitet das Präsidium des Zwangsmassnahmengerichts die Triage. *
-
-8 Änderung und Aufhebung bisherigen Rechts
-§ 33
-Änderung bisherigen Rechts
-1
-Es werden geändert:
-1.
-Haftungsgesetz: Das Gesetz vom 24. April 2008 3) über die Haftung des
-Kantons und der Gemeinden (Haftungsgesetz) wird wie folgt
-geändert: ...4)
+Bei einer Überwachung von Berufsgeheimnisträgerinnen oder Berufsgeheimnisträgern nach Art. 170 bis 173 StPO4) leitet das Präsidium des Zwangsmassnahmengerichts die Triage. *
 
 1)
 2)
 3)
 4)
 
+SR 311.0
+SR 311.0
 SR 312.0
 SR 312.0
-GS 36.732, SGS 105
-GS 37.94
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -616,59 +604,59 @@ GS 37.0085
 
 250
 
+8 Änderung und Aufhebung bisherigen Rechts
+§ 33
+Änderung bisherigen Rechts
+1
+Es werden geändert:
+1.
+Haftungsgesetz: Das Gesetz vom 24. April 2008 1) über die Haftung des
+Kantons und der Gemeinden (Haftungsgesetz) wird wie folgt
+geändert: ...2)
 2.
-
 Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht:
-Das Kantonale Gesetz vom 20. Mai 1996 1) über die Zwangsmassnahmen
-im Ausländerrecht wird wie folgt geändert: ... 2)
-Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981 3)
-über die politischen Rechte wird wie folgt geändert: ... 4)
-Landratsgesetz: Das Gesetz vom 21. November 1994 5) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie
-folgt geändert: ...6)
-Geschäftsordnung des Landrats: Das Dekret vom 21. November 1994 7)
-über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats) wird wie folgt geändert: ... 8)
-Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 9) über die
-Organisation des Regierungsrats und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 10)
-Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
-198311) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 12)
-Personalgesetz: Das Gesetz vom 25. September 1997 13) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 14)
-Dekret zum Personalgesetz (Personaldekret): Das Dekret vom 8. Juni
-200015) zum Personalgesetz (Personaldekret) wird wie folgt geändert: ... 16)
-Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 17) über den
-Ombudsman wird wie folgt geändert: ... 18)
-Gerichtsorganisationsgesetz: Das Gesetz vom 22. Februar 2001 19) über
-die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsgesetz, GOG) wird wie folgt geändert: ... 20)
-
+Das Kantonale Gesetz vom 20. Mai 1996 3) über die Zwangsmassnahmen
+im Ausländerrecht wird wie folgt geändert: ... 4)
 3.
+Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981 5)
+über die politischen Rechte wird wie folgt geändert: ... 6)
 4.
+Landratsgesetz: Das Gesetz vom 21. November 1994 7) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie
+folgt geändert: ...8)
 5.
+Geschäftsordnung des Landrats: Das Dekret vom 21. November 1994 9)
+über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats) wird wie folgt geändert: ... 10)
 6.
+Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 11) über
+die Organisation des Regierungsrats und der kantonalen Verwaltung
+(Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 12)
 7.
+Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
+198313) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 14)
 8.
+Personalgesetz: Das Gesetz vom 25. September 1997 15) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 16)
 9.
-10.
-11.
+Dekret zum Personalgesetz (Personaldekret): Das Dekret vom 8. Juni
+200017) zum Personalgesetz (Personaldekret) wird wie folgt geändert: ... 18)
 
-1) GS 32.581, SGS 112
+1) GS 36.732, SGS 105
 2) GS 37.94
-3) GS 27.820, SGS 120
-4) GS 37.95
-5) GS 32.58, SGS 131
+3) GS 32.581, SGS 112
+4) GS 37.94
+5) GS 27.820, SGS 120
 6) GS 37.95
-7) GS 32.77, SGS 131.1
+7) GS 32.58, SGS 131
 8) GS 37.95
-9) GS 28.436, SGS 140
-10) GS 37.96
-11) GS 28.448, SGS 140.1
+9) GS 32.77, SGS 131.1
+10) GS 37.95
+11) GS 28.436, SGS 140
 12) GS 37.96
-13) GS 32.1008, SGS 150
+13) GS 28.448, SGS 140.1
 14) GS 37.96
-15) GS 33.1248, SGS 150.1
-16) GS 37.97
-17) GS 29.704, SGS 160
-18) GS 37.96
-19) GS 34.161, SGS 170
-20) GS 37.98
+15) GS 32.1008, SGS 150
+16) GS 37.96
+17) GS 33.1248, SGS 150.1
+18) GS 37.97
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -678,32 +666,34 @@ GS 37.0085
 
 250
 
-12.
+10.
 
-Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 1) zum Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsdekret, GOD) wird wie folgt geändert: ... 2)
-Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz BaselLandschaft (VwVG BL) vom 13. Juni 19883) wird wie folgt geändert: ... 4)
+Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 1) über den
+Ombudsman wird wie folgt geändert: ... 2)
+Gerichtsorganisationsgesetz: Das Gesetz vom 22. Februar 2001 3) über
+die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsgesetz, GOG) wird wie folgt geändert: ... 4)
+Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 5) zum Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsdekret, GOD) wird wie folgt geändert: ... 6)
+Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz BaselLandschaft (VwVG BL) vom 13. Juni 19887) wird wie folgt geändert: ... 8)
 Anwaltsgesetz: Das Anwaltsgesetz Basel-Landschaft vom 25. Oktober
-20015) wird wie folgt geändert: ... 6)
-Gemeindegesetz: Das Gesetz vom 28. Mai 1970 7) über die Organisation
-und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...8)
+20019) wird wie folgt geändert: ... 10)
+Gemeindegesetz: Das Gesetz vom 28. Mai 1970 11) über die Organisation
+und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...12)
 Gesetz über die Einführung des Obligationenrechts: Das Gesetz vom 17.
-Oktober 20029) über die Einführung des Obligationenrechts (EG OR) wird
-wie folgt geändert: ...10)
+Oktober 200213) über die Einführung des Obligationenrechts (EG OR) wird
+wie folgt geändert: ...14)
 Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
-und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 11)
+und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 15)
 über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
-Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 12)
+Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 16)
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs: Das Einführungsgesetz vom 19. September 1996 13) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
-geändert: ...14)
-Strafvollzugsgesetz: Das Gesetz vom 21. April 2005 15) über den Vollzug
+Konkurs: Das Einführungsgesetz vom 19. September 1996 17) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
+geändert: ...18)
+Strafvollzugsgesetz: Das Gesetz vom 21. April 2005 19) über den Vollzug
 von Strafen und Massnahmen (Strafvollzugsgesetz, StVG) wird wie folgt
-geändert: ...16)
-Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 17)
-über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 18)
-Steuergesetz: Das Gesetz vom 7. Februar 1974 19) über die Staats- und
-Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ... 20)
+geändert: ...20)
 
+11.
+12.
 13.
 14.
 15.
@@ -713,29 +703,27 @@ Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ... 20)
 18.
 
 19.
-20.
-21.
 
-1) GS 34.216, SGS 170.1
-2) GS 37.102
-3) GS 29.677, SGS 175
-4) GS 37.103
-5) GS 34.523, SGS 178
-6) GS 37.103
-7) GS 24.293, SGS 180
+1) GS 29.704, SGS 160
+2) GS 37.96
+3) GS 34.161, SGS 170
+4) GS 37.98
+5) GS 34.216, SGS 170.1
+6) GS 37.102
+7) GS 29.677, SGS 175
 8) GS 37.103
-9) GS 34.809, SGS 212
-10) GS 37.104
-11) GS 32.210, SGS 223
-12) GS 37.104
-13) GS 32.753, SGS 233
+9) GS 34.523, SGS 178
+10) GS 37.103
+11) GS 24.293, SGS 180
+12) GS 37.103
+13) GS 34.809, SGS 212
 14) GS 37.104
-15) GS 35.1092, SGS 261
-16) GS 37.105
-17) GS 31.847, SGS 271
-18) GS 37.106
-19) GS 25.427, SGS 331
-20) GS 37.106
+15) GS 32.210, SGS 223
+16) GS 37.104
+17) GS 32.753, SGS 233
+18) GS 37.104
+19) GS 35.1092, SGS 261
+20) GS 37.105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -745,31 +733,33 @@ GS 37.0085
 
 250
 
-22.
+20.
 
-Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 1) über die
-Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz) wird wie folgt geändert: ... 2)
-Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 3) über die
-Enteignung wird wie folgt geändert: ... 4)
+Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 1) über
+die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 2)
+Steuergesetz: Das Gesetz vom 7. Februar 1974 3) über die Staats- und
+Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ... 4)
+Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 5) über die
+Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz) wird wie folgt geändert: ... 6)
+Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 7) über die
+Enteignung wird wie folgt geändert: ... 8)
 Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg.
 Luftfahrtsgesetz: Die Verordnung (des Landrates) vom 17. November
-19525) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ... 6)
-Gesetz über den Anbau und die Weitergabe von Hanf und Hanfprodukten: Das Gesetz vom 12. Mai 2005 7) über den Anbau und die Abgabe von
-Hanf und Hanfprodukten wird wie folgt geändert: ... 8)
-Gastgewerbegesetz: Das Gastgewerbegesetz vom 5. Juni 2003 9) wird wie
-folgt geändert: ...10)
-Verordnung zum Bundesgesetz über das Messwesen: Die Verordnung
-(des Landrates) vom 21. März 1985 11) zum Bundesgesetz über das Messwesen wird wie folgt geändert: ... 12)
-Polizeigesetz: Das Polizeigesetz vom 28. November 1996 (PolG) 13) wird
+19529) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ... 10)
+Gesetz über den Anbau und die Weitergabe von Hanf und Hanfprodukten: Das Gesetz vom 12. Mai 2005 11) über den Anbau und die Abgabe
+von Hanf und Hanfprodukten wird wie folgt geändert: ... 12)
+Gastgewerbegesetz: Das Gastgewerbegesetz vom 5. Juni 2003 13) wird
 wie folgt geändert: ...14)
+Verordnung zum Bundesgesetz über das Messwesen: Die Verordnung
+(des Landrates) vom 21. März 1985 15) zum Bundesgesetz über das Messwesen wird wie folgt geändert: ... 16)
+Polizeigesetz: Das Polizeigesetz vom 28. November 1996 (PolG) 17) wird
+wie folgt geändert: ...18)
 Gesetz über die Bekämpfung der Schwarzarbeit (GSA): Das Gesetz vom
-24. Januar 200815) über die Bekämpfung der Schwarzarbeit (GSA) wird
-wie folgt geändert: ...16)
-Verordnung zum Bundesgesetz über die Heimarbeit: Die Verordnung
-(des Landrates) vom 27. Oktober 1983 17) zum Bundesgesetz über die
-Heimarbeit wird wie folgt geändert: ... 18)
-Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 19) wird wie folgt geändert: ...20)
+24. Januar 200819) über die Bekämpfung der Schwarzarbeit (GSA) wird
+wie folgt geändert: ...20)
 
+21.
+22.
 23.
 24.
 
@@ -778,28 +768,26 @@ Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 19) wird wie folgt geändert: .
 27.
 28.
 29.
-30.
-31.
 
-1) GS 27.690, SGS 350
-2) GS 37.107
-3) GS 20.169, SGS 410
-4) GS 37.107
-5) GS 20.520, SGS 486.1
+1) GS 31.847, SGS 271
+2) GS 37.106
+3) GS 25.427, SGS 331
+4) GS 37.106
+5) GS 27.690, SGS 350
 6) GS 37.107
-7) GS 35.681, SGS 517
+7) GS 20.169, SGS 410
 8) GS 37.107
-9) GS 34.1331, SGS 540
-10) GS 37.108
-11) GS 29.44, SGS 563.1
-12) GS 37.108
-13) GS 32.778, SGS 700
+9) GS 20.520, SGS 486.1
+10) GS 37.107
+11) GS 35.681, SGS 517
+12) GS 37.107
+13) GS 34.1331, SGS 540
 14) GS 37.108
-15) GS 36.562, SGS 814
-16) GS 37.110
-17) GS 28.366, SGS 824.1
-18) GS 37.110
-19) GS 26.187, SGS 930
+15) GS 29.44, SGS 563.1
+16) GS 37.108
+17) GS 32.778, SGS 700
+18) GS 37.108
+19) GS 36.562, SGS 814
 20) GS 37.110
 
 * Änderungstabellen am Schluss des Erlasses
@@ -810,33 +798,48 @@ GS 37.0085
 
 250
 
-32.
+30.
 
-Spitaldekret: Das Spitaldekret vom 22. November 2001 1) wird wie folgt geändert: ...2)
+Verordnung zum Bundesgesetz über die Heimarbeit: Die Verordnung
+(des Landrates) vom 27. Oktober 19831) zum Bundesgesetz über die
+Heimarbeit wird wie folgt geändert: ... 2)
+Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 3) wird wie folgt geändert: ...4)
+Spitaldekret: Das Spitaldekret vom 22. November 2001 5) wird wie folgt geändert: ...6)
+
+31.
+32.
 
 § 34
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-Das Gesetz vom 3. Juni 1999 3) betreffend die Strafprozessordnung
+Das Gesetz vom 3. Juni 1999 7) betreffend die Strafprozessordnung
 (StPO).
 b.
-Das Dekret vom 29. März 1982 4) über internationale Rechtshilfe in
+Das Dekret vom 29. März 1982 8) über internationale Rechtshilfe in
 Strafsachen.
 
 9 Schlussbestimmung
 § 35
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 5).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 9).
 
 1)
 2)
 3)
 4)
 5)
+6)
+7)
+8)
+9)
 
+GS 28.366, SGS 824.1
+GS 37.110
+GS 26.187, SGS 930
+GS 37.110
 GS 34.449, SGS 930.1
 GS 37.110
 GS 33.825, SGS 251
@@ -896,23 +899,21 @@ GS 37.912
 
 01.01.2013
 
-§ 14 Abs. 1, lit. b.,
+§ 14 Abs. 1, lit. b., 1.
 
 geändert
 
 GS 37.1007
 
-geändert
-
-GS 37.1007
-
-1.
 22.03.2012
 
 01.01.2013
 
-§ 14 Abs. 1, lit. b.,
-4.
+§ 14 Abs. 1, lit. b., 4.
+
+geändert
+
+GS 37.1007
 
 16.01.2014
 
@@ -980,9 +981,30 @@ GS 2014.045
 
 Anhang 1
 
-Name und Inhalt geändert
+Name und Inhalt ge-
 
 GS 2014.045
+
+ändert
+28.09.2017
+
+01.01.2018
+
+§ 29 Abs. 6
+
+eingefügt
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.072
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1093,6 +1115,16 @@ geändert
 
 GS 37.912
 
+§ 29 Abs. 6
+
+28.09.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.072
+
 § 32
 
 16.01.2014
@@ -1119,11 +1151,19 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.045
 
-dert
+Anhang 1
+
+28.09.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.072
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1160,6 +1200,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+28.09.2017
+
+2017.072
+
+01.01.2018
+
+LRV 2016-324
 
 16.01.2014
 
