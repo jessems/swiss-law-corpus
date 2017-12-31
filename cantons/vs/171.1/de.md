@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2017-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2287/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Räte und die Beziehungen zwischen den Gewa
 
 (GORBG)
 
-vom 28.03.1996 (Stand 01.05.2017)
+vom 28.03.1996 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -935,7 +935,7 @@ verordnet:
 
 <sup>2</sup> Wird der Entscheid bestritten, entscheidet der Grosse Rat.
 
-<sup>3</sup> Die finanziellen Auswirkungen der parlamentarischen Vorstösse werden vom Staatsrat baldmöglichst, spätestens aber anlässlich der Behandlung beurteilt. Zu diesem Zweck wird jeweils eine aktualisierte Übersicht über die finanziellen Auswirkungen (Kosten und Finanzierung) sämtlicher vom Grossen Rat seit dem 1. Mai 2013 angenommener Motionen und Postulate erstellt. \*
+<sup>3</sup> Die finanziellen Auswirkungen der parlamentarischen Vorstösse werden vom Staatsrat baldmöglichst, spätestens jedoch anlässlich der Behandlung beurteilt. Hierzu wird jeweils eine aktualisierte Übersicht über die finanziellen Auswirkungen (Kosten und Finanzierung) sämtlicher vom Grossen Rat angenommenen Motionen und Postulate erstellt. \*
 
 ###### Art. 106 Dringlichkeit
 
@@ -1401,6 +1401,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | 11.09.2014 | 01.05.2017 | Art. 13 Abs. 5 | eingefügt | BO/Abl. 40/2014, 22/2017 |
 | 11.09.2014 | 01.05.2017 | Art. 13a | eingefügt | BO/Abl. 40/2014, 22/2017 |
 | 11.09.2014 | 01.05.2017 | Art. 13b | eingefügt | BO/Abl. 40/2014, 22/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 105 Abs. 3 | geändert | BO/Abl. 49/2016, 34/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1498,6 +1499,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 103 Abs. 5 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 105 | 12.03.2014 | 01.01.2015 | Titel geändert | BO/Abl. 15/2014 |
 | Art. 105 Abs. 3 | 12.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
+| Art. 105 Abs. 3 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
 | Art. 106 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 110 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 113 Abs. 3 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
