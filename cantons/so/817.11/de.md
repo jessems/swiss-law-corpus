@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/4581/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/4651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalgesetz
 
 (SpiG)
 
-Vom 12.05.2004 (Stand 01.01.2017)
+Vom 12.05.2004 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -61,7 +61,7 @@ beschliesst:
 - c) die Bereitschaft und Fähigkeit zur Erfüllung des Leistungsauftrags;
 - d) eine angemessene Beteiligung am Notfalldienst;
 - e) die Bereitschaft zur Aufnahme von Patienten und Patientinnen gemäss § 5;
-- f) eine angemessene Beteiligung an der Aus- und Weiterbildung der Berufe im Gesundheitswesen;
+- f)\* …
 - g) die Einhaltung bestimmter Vorgaben zur Rechnungslegung und Rechnungskontrolle;
 - h) die Bereitschaft von Spitälern, in denen keine verbindlichen Gesamtarbeitsverträge bestehen, sich in Bezug auf die Arbeitsbedingungen mindestens nach den Vorgaben des kantonalen Gesamtarbeitsvertrages (GAV) vom 25. Oktober 2004 zu richten.
 
@@ -90,6 +90,24 @@ beschliesst:
 <sup>3</sup> Der Kanton führt eine Alarmzentrale. Der Regierungsrat kann einen Dritten mit der Führung der Alarmzentrale beauftragen.
 
 <sup>4</sup> Die Koordination des Rettungsdienstes erfolgt über die Einsatzleitstelle der Alarmzentrale.
+
+###### § 3<sup>quinquies</sup>\* Aus- und Weiterbildung
+
+<sup>1</sup> Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der nicht-universitären Gesundheitsberufe zu beteiligen.
+
+<sup>2</sup> Der Umfang der Aus- und Weiterbildungsverpflichtung wird unter Berücksichtigung der Grösse und des Angebots des Betriebes, der Kosten der Aus- und Weiterbildungen sowie im Verhältnis zum Bedarf festgelegt.
+
+<sup>3</sup> Gesundheitlich beeinträchtigten Personen sind bei Möglichkeit zweckmässige Aus- und Weiterbildungsplätze anzubieten. Die Spitäler streben diesbezüglich eine enge Zusammenarbeit mit den zuständigen IV-Stellen an.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung und kann in dieser Richtlinien von Fachorganisationen oder Branchenverbänden für verbindlich erklären.
+
+###### § 3<sup>sexies</sup>\* Vollzug und Vollstreckung der Aus- und Weiterbildung
+
+<sup>1</sup> Der Regierungsrat kann den Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung an Fachorganisationen oder Branchenverbände delegieren. Er schliesst mit diesen eine Leistungsvereinbarung ab, welche die Pflichten und die Berichterstattung regelt.
+
+<sup>2</sup> Gegen die Verfügungen von Fachorganisationen oder Branchenverbänden gemäss Absatz 1 kann innert 10 Tagen beim Departement Beschwerde geführt werden.
+
+<sup>3</sup> Bei Nichterfüllen der Aus- und Weiterbildungsverpflichtung ordnet das Departement die Ersatzvornahme an. Es kauft die entsprechenden Leistungen ein. Der säumige Betrieb hat die entstandenen Kosten (eingekaufte Leistungen zuzüglich Verwaltungsaufwand) zu tragen.
 
 ###### § 4\* …
 
@@ -215,9 +233,9 @@ beschliesst:
 
 ###### § 19<sup>quater</sup>\* Weitere Verfahrensbestimmungen
 
-<sup>1</sup> Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können Verfahrens- und Gerichtskosten auferlegt und Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> und § 77 Satz 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^5] sinngemäss anwendbar sind und der Gebührentarif (GT) vom 24. Oktober 1979[^6] massgebend ist. Der Aktiengesellschaft wird in der Regel keine Parteientschädigung zugesprochen.
+<sup>1</sup> Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können Verfahrens- und Gerichtskosten auferlegt und Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> und § 77 Satz 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^5] sinngemäss anwendbar sind und der Gebührentarif (GT) vom 8. März 2016[^6] massgebend ist. Der Aktiengesellschaft wird in der Regel keine Parteientschädigung zugesprochen.\*
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^7].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^7]. Danach richtet sich auch der Zugang zu amtlichen Dokumenten im hängigen und abgeschlossenen Haftungsverfahren.\*
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -327,6 +345,11 @@ GS 99, 127
 | 16.11.2016 | 01.01.2017 | § 16 Abs. 2<sup>bis</sup> | geändert | GS 2016, 41 |
 | 16.11.2016 | 01.01.2017 | § 16 Abs. 2<sup>ter</sup> | aufgehoben | GS 2016, 41 |
 | 16.11.2016 | 01.01.2017 | § 18 | aufgehoben | GS 2016, 41 |
+| 05.07.2017 | 01.01.2018 | § 3<sup>bis</sup> Abs. 2, f) | aufgehoben | GS 2017, 35 |
+| 05.07.2017 | 01.01.2018 | § 3<sup>quinquies</sup> | eingefügt | GS 2017, 35 |
+| 05.07.2017 | 01.01.2018 | § 3<sup>sexies</sup> | eingefügt | GS 2017, 35 |
+| 05.07.2017 | 01.01.2018 | § 19<sup>quater</sup> Abs. 1 | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 19<sup>quater</sup> Abs. 2 | geändert | GS 2017, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -338,8 +361,11 @@ GS 99, 127
 | § 1 Abs. 2, b) | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
 | § 2 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
 | § 3<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 3<sup>bis</sup> Abs. 2, f) | 05.07.2017 | 01.01.2018 | aufgehoben | GS 2017, 35 |
 | § 3<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
 | § 3<sup>quater</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 3<sup>quinquies</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
+| § 3<sup>sexies</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
 | § 4 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
 | § 5 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
 | § 5 Abs. 2 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
@@ -385,6 +411,8 @@ GS 99, 127
 | § 19<sup>bis</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 | § 19<sup>ter</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 | § 19<sup>quater</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
+| § 19<sup>quater</sup> Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
+| § 19<sup>quater</sup> Abs. 2 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 22<sup>bis</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 
 [^1]: BGS 111.11.
