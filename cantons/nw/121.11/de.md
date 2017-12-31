@@ -1,381 +1,238 @@
 ---
 jurisdiction: "NW"
 number: "121.11"
-title: "Vollziehungsverordnung zum Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts"
+title: "Vollzugsverordnung zum kantonalen Bürgerrechtsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/68399/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/231324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13339"
 format: "pdf"
 ---
 
 121.11
-Vollziehungsverordnung
-zum Gesetz über Erwerb und Verlust des Kantons- und
-des Gemeindebürgerrechts
-(Kantonale Bürgerrechtsverordnung, kBüV)9
-vom 14. Juni 19691
+Vollzugsverordnung
+zum kantonalen Bürgerrechtsgesetz
+(Kantonale Bürgerrechtsverordnung, kBüV)
+vom 19. September 2017 (Stand 1. Januar 2018)
 
-De r Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 35
-des Gesetzes vom 27. April 1969 über Erwerb und Verlust des Kantonsund Gemeindebürgerrechts (Bürgerrechtsgesetz)2,
-b e sch li e s st:
-I.
+Der Regierungsrat von Nidwalden,
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung der Art. 3, 7,
+9 und Art. 36 Abs. 1 des Gesetzes vom 28. Juni 2017 über das
+Kantons- und das Gemeindebürgerrecht (Kantonales Bürgerrechtsgesetz, kBüG)1),
+beschliesst:
+§ 1
 
-ERWERB UND VERLUST VON GESETZES WEGEN
+Einbürgerungsgesuch
+1. Inhalt, Einreichung
 
-§1
-
-...3
-
-§2
-
-Verlust durch Erwerb eines andern Kantons- oder Gemeindebürgerrechts
-1. Verfahren
-
-Kantonsbürger, die das Bürgerrecht eines andern Kantons oder einer
-weitern Nidwaldnergemeinde erwerben, sind vom Zivilstandsbeamten
-der bisherigen Heimatgemeinde mit eingeschriebenem Brief darauf
-aufmerksam zu machen, dass sie das bisherige Bürgerrecht verlieren,
-sofern nicht binnen 30 Tagen eine schriftliche Beibehaltungserklärung
-eingereicht wird; eine Beibehaltungserklärung kann nur erfolgen, wenn
-dadurch die Bürgerrechte von höchstens zwei Kantonen und höchstens
-zwei Gemeinden erlangt beziehungsweise binnen der gleichen Frist bei
-der zuständigen Behörde das Gesuch um Entlassung aus den weiteren
-Bürgerrechten gestellt wird.
-
-Stand: 1. Januar 2015
-
+Das Gesuch um ordentliche Einbürgerung ist zusammen mit den Gesuchsunterlagen auf amtlichem Formular beim Amt einzureichen und
+von den Bewerberinnen oder Bewerbern oder deren gesetzlichen Vertretung zu unterzeichnen.
 1
 
-121.11
-§3
-
-Kantonale Bürgerrechtsverordnung, kBüV
-
-2. Nichtigerklärung des in einem andern Kanton oder
-einer Nidwaldnergemeinde erworbenen Bürgerrechts
-
-Wird das in einem andern Kanton oder einer andern Nidwaldnergemeinde erworbene Bürgerrecht durch die zuständige Behörde nichtig
-erklärt, lebt das Bürgerrecht, das wegen Fehlens einer Beibehaltungserklärung untergegangen ist, wieder auf, sofern der Betroffene sonst
-kein Kantons- und Gemeindebürgerrecht mehr besitzen würde.
-§4
-
-Entlassungsurkunde
-
-Tritt aufgrund der Bestimmungen von Art. 2 bis 5 des Bürgerrechtsgesetzes2 der Verlust eines Bürgerrechtes ein, hat der Zivilstandsbeamte
-jener Gemeinde, deren Bürgerrecht dahinfällt, den Bürgerrechtsverlust
-dem Betroffenen mitzuteilen.
-II.
-
-EINBÜRGERUNG
-
-§5
-
-Berechnung der Wohnsitzdauer
-
-Als Wohnsitzdauer gilt die Zeit, während welcher der Gesuchsteller
-mit Aufenthalts- beziehungsweise Niederlassungsbewilligung im Kanton
-anwesend ist.
-1
-
-Kurzfristiger Aufenthalt ausser dem Kanton mit der Absicht auf Rückkehr unterbricht den Wohnsitz nicht; der Wohnsitz wird jedoch unterbrochen, wenn der Gesuchsteller während mehr als vier Monaten innerhalb
-eines Kalenderjahres tatsächlich ausser dem Kanton weilt.
-2
-
-Die vorgeschriebene Wohnsitzdauer muss im Zeitpunkt der Einreichung des Einbürgerungsgesuches beim Gemeinderat erfüllt sein.
-3
-
-§6
-
-Einbürgerungsgesuch7
-
-Das Einbürgerungsgesuch ist auf amtlichem Formular zusammen mit
-den Gesuchsunterlagen an das Amt zu richten und von der gesuchstellenden Person oder deren gesetzlichen Vertretung zu unterzeichnen.
-1
-
-Dem Einbürgerungsgesuch sind beizulegen:
-1. zivilstandsamtliche Ausweise der gesuchstellenden Personen und
-ihrer in die Einbürgerung einzubeziehenden minderjährigen Kinder;
-2. Ausweis über die Dauer des Wohnsitzes;
-3. Auszug aus dem Strafregister;
-2
-
-9
-
-2
-
-Kantonale Bürgerrechtsverordnung, kBüV
-
+Dem Einbürgerungsgesuch sind insbesondere beizulegen:
+1.
+die Niederlassungsbewilligung;
+2.
+die zivilstandsamtlichen Ausweise der Bewerberinnen oder Bewerber und ihrer in die Einbürgerung einzubeziehenden minderjährigen Kinder;
+3.
+die Bescheinigung über die Dauer des Wohnsitzes;
 4.
+die Bescheinigung des Betreibungsamtes über in den letzten fünf
+Jahren durchgeführte Pfändungen, ausgestellte Verlustscheine
+und eingeleitete Betreibungen;
+5.
+der Lebenslauf;
+6.
+der Sprachnachweis, soweit die Bewerberinnen oder Bewerber
+davon nicht befreit sind.
+2
+
+1)
+
+NG 121.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
 
 121.11
+§ 2
 
-Bescheinigung des Betreibungsamtes über in den letzten zehn
-Jahren durchgeführte Pfändungen, ausgestellte Verlustscheine und
-eingeleitete Betreibungen;
-Lebenslauf;
-Erklärung betreffend Verzicht auf weitere Bürgerrechte gemäss
-Art. 14 des Bürgerrechtsgesetzes2.
+2. Erhebungsbericht
+
+Das Amt beauftragt die Kantonspolizei mit der Erstellung eines Erhebungsberichts gemäss Art. 17 der eidgenössischen Verordnung über
+das Schweizer Bürgerrecht (Bürgerrechtsverordnung, BüV)2).
+1
+
+§ 3
+
+Sprachnachweis
+1. Inhalt, Mindestanforderungen
+
+Der Sprachnachweis gibt Auskunft darüber, ob die Bewerberinnen
+oder Bewerber in den Bereichen Lese-, Sprach- und Hörverständnis,
+Wortschatz und Grammatik sowie Schreiben über hinreichende Sprachkenntnisse verfügen.
+1
+
+Er ist erbracht, wenn die Bewerberinnen oder Bewerber in deutscher
+Sprache mindestens erreichen:
+1.
+Sprechen, Sprachverständnis, Lesen:
+Niveau B2
+2.
+im Schreiben:
+Niveau B1
+2
+
+§ 4
+
+2. Befreiung
+
+Bewerberinnen und Bewerber sind von der Verpflichtung zur Erbringung des Sprachnachweises gemäss § 3 Abs. 2 befreit, wenn sie:
+1.
+die deutsche Sprache als Muttersprache sprechen und schreiben;
+2.
+während mindestens sechs Jahren die obligatorische Schule in
+deutscher Sprache besucht haben;
+3.
+eine Berufslehre oder ein Studium in deutscher Sprache abgeschlossen haben; oder
+4.
+als Kinder in das Einbürgerungsgesuch von Eltern oder Elternteilen miteinbezogen sind.
+1
+
+§ 5
+
+Erfüllen der Verpflichtungen
+
+Bewerberinnen oder Bewerber kommen ihren Verpflichtungen gemäss
+Art. 7 Abs. 1 Ziff. 3 kBüG3) nach, wenn:
+1.
+ihre Lebenskosten und Unterhaltsverpflichtungen in angemessenem Umfang durch Einkommen und Vermögen sowie, mit Ausnahme von Sozialhilfeleistungen, durch Rechtsansprüche gegenüber Dritten (wie Forderungen gegenüber Versicherungsgesellschaften, Vorsorgeeinrichtungen oder dem Staat) gedeckt sind;
+1
+
+2)
+3)
+
+2
+
+SR 141.01
+NG 121.1
+
+121.11
+2.
+
+sie in den letzten fünf Jahren vor Einreichung des Einbürgerungsgesuchs sowie während des Einbürgerungsverfahrens keine
+wirtschaftliche Sozialhilfe gemäss Sozialhilfegesetz 4) oder keine
+Leistungen der Asylfürsorge bezogen haben; Rückforderungen
+für erbrachte Sozialhilfeleistungen müssen beglichen sein;
+keine Hinweise für eine absehbare Beanspruchung der wirtschaftlichen Sozialhilfe gemäss Sozialhilfegesetz vorliegen;
+das Betreibungsregister keine offenen Verlustscheine und Betreibungen sowie für die letzten fünf Jahre vor Einreichung des Gesuchs und während des Einbürgerungsverfahrens keine Konkursverfahren, keine Einträge von Verlustscheinen und keine Einträge
+von erledigten Betreibungen von öffentlich-rechtlichen Körperschaften sowie von Versicherern der obligatorischen Krankenversicherung aufweist; die allgemeine Zahlungsmoral ist in die Beurteilung miteinzubeziehen;
+keine fälligen Steuerforderungen vorhanden sind; die Zahlungsmoral der vorangegangenen fünf Jahre ist in die Beurteilung miteinzubeziehen; und
+in den letzten fünf Jahren vor Einreichung des Einbürgerungsgesuches sowie während des Einbürgerungsverfahrens keine Leistungen aufgrund selbstverschuldeter Arbeitslosigkeit bezogen
+hat.
+
+3.
+4.
 
 5.
 6.
 
-Sofern das Gesuch den formellen Erfordernissen genügt, überweist
-es das Amt dem Gemeinderat der Einbürgerungsgemeinde.
-3
+§ 6
 
-§ 6a
+Prüfung der Integration
 
-...7
-
-§7
-
-Verfahren7
-
-Nach erfolgter Zusicherung des Gemeindebürgerrechts leitet die
-Gemeinde das Gesuch um Erteilung des Kantonsbürgerrechts zusammen mit den Beilagen an das Amt weiter.
+Die Gemeinde prüft die Integration von Bewerberinnen oder Bewerbern und klärt insbesondere, ob diese mit den schweizerischen Lebensverhältnissen in sozialer, kultureller, politischer und staatsbürgerlicher
+Hinsicht hinreichend vertraut sind.
 1
 
+Die Prüfung erfolgt insbesondere aufgrund:
+1.
+eines persönlichen Gesprächs;
+2.
+des Lebenslaufs;
+3.
+der Auskunft aktueller oder früherer Arbeitgeberinnen oder Arbeitgeber; und
+4.
+weiterer Referenzauskünfte im Einzelfall bei Behörden und Privaten wie Lehrerinnen oder Lehrern.
 2
 
-Das Amt führt das Einwendungsverfahren durch.10
+§ 7
 
-Ist die Erteilung der eidgenössischen Einbürgerungsbewilligung erforderlich, leitet das Amt das Einbürgerungsgesuch zusammen mit den
-Beilagen sowie seiner Stellungnahme an die zuständige Bundesstelle
-weiter.
-3
+Zustellung von Beschlüssen
 
-In den übrigen Fällen beziehungsweise nach dem Vorliegen der eidgenössischen Einbürgerungsbewilligung leitet das Amt das Einbürgerungsgesuch zusammen mit den Beilagen an die zuständige kantonale
-Instanz weiter.
-4
-
-§8
-
-...7
-
-§9
-
-Prüfung des Gesuches7
-1. allgemein
-
-Die kommunalen und kantonalen Instanzen prüfen in jedem Stadium
-des Verfahrens, ob die gesetzlichen Erfordernisse erfüllt sind.
-§ 10
-
-2. Verfahren
-
-Sämtliche Behörden und Amtsstellen des Kantons und der Gemeinden sind verpflichtet, in Einbürgerungsangelegenheiten sich gegenseitig
-die erforderlichen Auskünfte zu erteilen.
+Beschlüsse über Einbürgerungen oder Zusicherungen sind binnen 20
+Tagen seit der Beschlussfassung dem Amt zuzustellen.
 1
 
-Die Auskünfte über den Gesuchsteller und seine Angehörigen sind
-vertraulich zu behandeln, sofern der Auskunftsgeber nicht ausdrücklich
-2
+4)
 
-Stand: 1. Januar 2015
+NG 761.1
 
 3
 
 121.11
+§ 8
 
-Kantonale Bürgerrechtsverordnung, kBüV
+Mitteilung an das Zivilstandsamt
 
-darauf verzichtet; die zuständige Behörde kann Ausnahmen nur gestatten, wenn sich eine Auskunft als bewusst wahrheitswidrig herausstellt.
-Vor dem Entscheid über den Antrag des Gemeinderates beziehungsweise Regierungsrates ist dem Gesuchsteller Gelegenheit zu
-geben, sich zu dem zu äussern, was ihm zur Last gelegt wird; der Gesuchsteller hat jedoch keinen Anspruch auf Akteneinsicht.
-3
+Das Amt teilt dem Zivilstandsamt nach Rechtskraft der Entscheide die
+Änderungen im Bürgerrecht mit.
+1
 
-§ 11-12
-
-...7
-
-§ 13
-
-Mitteilung des Einbürgerungsbeschlusses7
-1. Gemeindebürgerrecht
-
-Die Erteilung beziehungsweise Zusicherung des Gemeindebürgerrechts
-ist der gesuchstellenden Person mitzuteilen und hat gegebenenfalls das
-Ergebnis der Urnenabstimmung zu enthalten.
-§ 14
-
-2. Kantonsbürgerrecht7
-
-Die Erteilung des Kantonsbürgerrechts ist der gesuchstellenden Person,
-der Staatskanzlei, der Direktion, dem Amt, der Finanzverwaltung, der
-Wohnsitzgemeinde und bei Ausländerinnen und Ausländern der kantonalen Migrationsbehörde mitzuteilen.
-§ 15
-
-Eintragung von Doppelbürgerrechten7
-
-Das Zivilstandsamt darf bei Doppelbürgerinnen und Doppelbürgern den
-Einbürgerungsbeschluss erst dann in das elektronische Personenstandsregister eintragen, wenn die eingebürgerte Person den Nachweis
-erbracht hat, dass von der zuständigen Behörde die Entlassung aus
-weiteren Bürgerrechten im Rahmen von Art. 14 des Bürgerrechtsgesetzes2 ausgesprochen worden ist.
-§ 16
-
-...7
-
-§ 17
-
-Ehrenbürgerrecht
-
-Die Verleihung des Ehrenbürgerrechts durch Kanton oder Gemeinde ist
-ausgeschlossen.
+§ 9
+1
 
 4
 
-Kantonale Bürgerrechtsverordnung, kBüV
+Inkrafttreten
 
-III.
-§ 18
+Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 121.11
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-ENTLASSUNG
-Gesuch
+Inkrafttreten
 
-Gesuche um Entlassung aus dem Bürgerrecht sind gemäss Art. 23
-und folgende des Bürgerrechtsgesetzes2 beim Regierungsrat beziehungsweise beim Gemeinderat einzureichen.
-4
+Element
 
-Dem Gesuch sind beizulegen:
-1. Wohnsitzbescheinigung;
-2. zivilstandsamtlicher Ausweis für den Gesuchsteller und die in die
-Entlassung einzubeziehenden Personen;
-3. Ausweis über die Erteilung oder die Zusicherung des Bürgerrechts
-eines andern Staates beziehungsweise eines andern Kantons beziehungsweise einer andern Nidwaldnergemeinde.
-5
+Änderung
 
-§ 19
+Fundstelle
 
-Einbezug der Kinder4
+19.09.2017
 
-Die Entlassungsbehörde hat vor der Beschlussfassung zu prüfen, ob
-auch die Kinder des Gesuchstellers in die Entlassung aus dem Bürgerrecht einzubeziehen sind.
-6
+01.01.2018
 
-Die gemäss Art. 26 des Bürgerrechtsgesetzes2 erforderlichen schriftlichen Zustimmungen sind beizubringen.
-7
+Erlass
 
-§ 20
+Erstfassung
 
-Urkunde
-
-Die Entlassungsbehörde hat in der Entlassungsurkunde alle Personen aufzuführen, auf die sich die Entlassung aus dem Bürgerrecht bezieht.
-8
-
-Der Verlust des Bürgerrechts tritt mit der Zustellung der Entlassungsurkunde ein.
-9
-
-IV.
-§ 21
-
-ALLGEMEINE BESTIMMUNGEN
-Meldungen7
-
-Jede aufgrund des Bürgerrechtsgesetzes sich ergebende Änderung im
-Bürgerrecht ist dem Zivilstandsamt mitzuteilen.
-§ 22
-
-Bürgerregister7
-
-Als Bürgerregister dient das Familienregister beziehungsweise das
-elektronische Personenstandsregister.
-Stand: 1. Januar 2015
+A 2017, 1613
 
 5
 
 121.11
-§ 23
+Änderungstabelle - Nach Artikel
+Element
 
-Kantonale Bürgerrechtsverordnung, kBüV
+Beschluss
 
-Alte Landleute von Obwalden
-1. Bestand
+Inkrafttreten
 
-Als alte Landleute von Obwalden gelten die Nachkommen jener Geschlechter, die im Jahre 1563 das Obwaldner Landrecht besessen haben.
-10
+Änderung
 
-Der von der zuständigen Behörde des Kantons Obwalden getroffene
-Entscheid über den Bestand eines Kantons- und Gemeindebürgerrechts
-sowie über die Entlassung aus dem Schweizer- und Kantonsbürgerrecht
-wird in bezug auf alte Landleute auch mit Wirkung für den Kanton Nidwalden anerkannt.
-11
+Fundstelle
 
-§ 24
+Erlass
 
-2. Einbürgerung
+19.09.2017
 
-Angehörige der alten Landleutegeschlechter, die sich in Nidwalden
-einbürgern wollen, haben nach dem ordentlichen Verfahren die Zusicherung eines Gemeindebürgerrechts einzuholen.
-12
+01.01.2018
 
-Für die Erteilung des Kantonsbürgerrechts tritt anstelle der Beschlussfassung durch den Landrat die Feststellung des Regierungsrates, dass der Gesuchsteller Angehöriger eines alten Landleutegeschlechts und deshalb ohne weiteres Kantonsbürger ist.
-13
+Erstfassung
 
-§ 25
-
-Gebühren7
-
-Die kantonalen und kommunalen Behörden erheben für ihre Entscheide Gebühren, welche die Verfahrenskosten decken und sich nach
-dem vom Regierungsrat erlassenen Gebührentarif8 richten.
-14
-
-Ausserordentliche Aufwendungen können zusätzlich bis höchstens
-zum doppelten Ansatz gemäss Gebührentarif in Rechnung gestellt werden.
-15
-
-V.
-
-SCHLUSSBESTIMMUNG
-
-§ 26
-
-Rechtskraft
+A 2017, 1613
 
 6
-
-16
-
-Diese Verordnung untersteht dem Referendum.
-
-17
-
-Sie tritt gemäss Art. 46 des Organisationsgesetzes6 in Kraft.
-
-Kantonale Bürgerrechtsverordnung, kBüV
-
-121.11
-
-____________________
-1
-
-A 1969, 714, 914
-NG 121.1
-3
-Fassung gemäss Landratsbeschluss vom 26. März 1982, A 1982, 699
-4
-Fassung gemäss Landratsbeschluss vom 5. Februar 1992, A 1992, 229, 938
-5
-Fassung gemäss Landratsbeschluss vom 3. Juni 1998, A 1998, 1028, 1530; in Kraft seit
-1. Januar 1999
-6
-NG 151.1 (heute aufgehoben)
-7
-Fassung gemäss Landratsbeschluss vom 15. Februar 2006, A 2006, 238, 666; in Kraft
-seit 1. Mai 2006
-8
-NG 121.111
-9
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012,
-558; in Kraft seit 1. Januar 2013
-10
-Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in
-Kraft seit 1. Januar 2015
-2
-
-Stand: 1. Januar 2015
-
-7
