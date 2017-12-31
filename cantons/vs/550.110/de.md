@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "550.110"
-title: "Verordnung betreffend die Besoldung der Mitglieder des Korps der Kantonspolizei"
+title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/98266/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/98267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "pdf"
 ---
@@ -12,248 +12,53 @@ format: "pdf"
 550.110
 
 Verordnung
-betreffend die Besoldung der Mitglieder des
-Korps der Kantonspolizei
-vom 20.12.1995 (Stand 01.05.2008)
+über Besoldung, Auslagen und Spesen der
+Mitglieder des Korps der Kantonspolizei
+(BesPolV)
+vom 20.12.2017 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
-eingesehen den Artikel 57 der Kantonsverfassung,
-eingesehen den Artikel 8 des Gesetzes über die Kantonspolizei vom 20. Januar 1953,
-auf Antrag des Departementes für Sicherheit und Institutionen,
-verordnet:
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung (KV);
+eingesehen Artikel 71 Absatz 1 Buchstabe b und d des Gesetzes über die
+Kantonspolizei vom 11. November 2016 (PolG);
+eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die
+Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
+auf Antrag des Departements für Sicherheit, Institutionen und Sport,
+verordnet: 1)
 
-1 Allgemeine Bestimmungen
+1 Gegenstand
 Art. 1
-
-Anwendungsbereich
-
-Die vorliegende Verordnung setzt die Besoldung der Mitglieder der
-Kantonspolizei fest.
+Die vorliegende Verordnung bestimmt die Besoldung, die Auslagen und
+Spesen der Mitglieder der Kantonspolizei.
 1
 
-Die Besoldung der Verwaltungsbeamten der Polizei sowie des Personals
-der Intendanz wird gemäss den gesetzlichen Bestimmungen, welche für die
-Beamten und Angestellten des Staates Wallis gelten, festgesetzt.
+Unter Vorbehalt der besonderen Bestimmungen aus der vorliegenden Verordnung gelten analog das Gesetz betreffend die Besoldung der Angestellten des Staates Wallis vom 12. November 1982, die Verordnung über die
+Besoldung der Angestellten des Staates Wallis vom 10. Juli 1997, das Reglement über die Arbeitszeit in der kantonalen Verwaltung vom 29. November 2011 und das Spesenreglement vom 24. Juni 2010.
 2
 
-Art. 2
+1)
 
-Anspruch und Komponenten
-
-Die Mitglieder der Kantonspolizei haben Anspruch auf eine Besoldung.
-Diese wird, ausgenommen der dreizehnte Monatslohn, am Monatsende
-ausbezahlt und setzt sich zusammen aus:
-1
-
-a)
-b)
-c)
-d)
-e)
-
-Grundbesoldung;
-Individuelle Erhöhung aufgrund der Leistung;
-Dreizehnter Monatslohn;
-Leistungsprämie;
-Familienzulagen;
-
+In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann oder Frau.
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 550.110
-f)
-
-Spesenentschädigungen und andere Zulagen.
-
-2 Grundbesoldung
-Art. 3
+2 Besoldung
+Art. 2
 
 Grundbesoldung
 
-Die Grundbesoldung ist in der für die kantonale Verwaltung geltenden Besoldungstabelle festgelegt.
+Die Grundbesoldung ist in der Besoldungstabelle für die Kantonsverwaltung festgesetzt.
 1
 
-Sofern der Arbeitsmarkt es erfordert und die finanzielle und wirtschaftliche
-Situation des Kantons es erlaubt, kann der Staatsrat die Grundbesoldung
-angemessen bis höchstens fünf Prozent erhöhen.
-2
+Art. 3
 
-Art. 4
+Funktionskategorien
 
-Einreihung
-a) Funktionsstufen
-
-Jede Funktion der Kantonspolizei ist in einer der vier folgenden Funktionsstufen eingereiht:
+Jede Funktion der Kantonspolizei ist einer der sechs folgenden Funktionskategorien zugeteilt:
 1
-
-a)
-b)
-c)
-d)
-
-I: Agenten und Inspektoren;
-II: Gruppenchefs;
-III: Kader;
-IV: Direktion.
-
-Das Ausbildungsprofil und das Profil des Postens sind durch Funktionsstufen definiert gemäss Beilage 1 der vorliegenden Verordnung.
-2
-
-Jede Funktionsstufe ist in einer Besoldungstabelle eingereiht, bestehend
-aus mehreren Lohnklassen.
-3
-
-Art. 5
-
-b) Klassenketten
-
-Im Rahmen der Funktionsstufe ist jede Funktion nach Schwierigkeitsgrad
-in eine Klassenkette der Besoldung, bestehend aus drei Stufen, eingereiht,
-nämlich:
-1
-
-a)
-b)
-c)
-
-2
-
-die Ausbildungsklasse;
-die Funktionsklasse;
-und die Endklasse.
-
-550.110
-Art. 6
-
-c) Kriterien
-
-Die Einreihung wird bestimmt durch die erlangte Ausbildung und Erfahrung, die geistige Anforderung, den Grad der Verantwortlichkeit und der
-Eigenständigkeit, die Wichtigkeit der mit der Funktion verbundenen Führungsaufgabe, die psychische und körperliche Anforderung, die sie stellt,
-sowie die Umwelteinflüsse, denen der Funktionsinhaber ausgesetzt ist.
-1
-
-Der Grad, das Alter und die Dienstjahre des Inhabers sind Kriterien, die indirekt hinzukommen.
-2
-
-Eine neue Bewertung erfolgt, wenn Elemente, welche die Einreihung einer
-bestehenden Funktion bestimmen, sich erheblich ändern.
-3
-
-Art. 7
-
-d) Zuständigkeit und Vorgehen
-
-Die Einreihung erfolgt durch den Staatsrat auf Antrag der Klassifizierungskommission, verlangt durch die Gesetzgebung betreffend die Besoldung
-der Beamten und Angestellten des Staates Wallis, deren Zusammensetzung durch einen Vertreter der Kantonspolizei erweitert wird.
-1
-
-Art. 8
-
-e) Ausbildungsklasse
-
-Die Ausbildungsklasse wird im ersten Dienstjahr entsprechend der ausgeübten Funktion zugeteilt.
-1
-
-Die Ausbildungsklasse wird nicht angewendet, wenn die Anlaufstufe berücksichtigt wird oder wenn die Grundbesoldung zwischen der alten und
-neuen Funktion nicht mehr als um eine Klasse steigt.
-2
-
-Art. 9
-
-f) Funktionsklasse
-
-Unter Vorbehalt der im vorangehenden Artikel vorgesehenen Ausnahmen
-wird die Funktionsklasse nach der Ausbildungsklasse zugeteilt.
-1
-
-Art. 10
-
-g) Endklasse
-
-Die Endklasse wird Polizeibeamten zugeteilt, die mindestens seit vier
-Jahren in der Funktionsklasse eingereiht sind und in den letzten zwei
-Jahren eine durchschnittliche Qualifikation erhalten haben, die 90 Prozent
-der maximalen Qualifikation erreicht.
-1
-
-Der Polizeibeamte hat kein generelles Recht auf Erlangung der Endklasse. Diese ist bestimmt für Mitarbeiter mit grösserer Erfahrung und Leistun gen, die den Durchschnitt übersteigen.
-2
-
-3
-
-550.110
-Im Falle einer Beförderung wird die Endklasse zugeteilt, wenn die Einreihung des Betroffenen unverändert bleibt.
-3
-
-Bei Pflichtverletzung kann nach Anhörung des Mitarbeiters die Endklasse
-durch Staatsratsentscheid aufgehoben werden; sie stellt auf keinen Fall erworbenes Recht dar.
-4
-
-Art. 11
-
-Beförderung
-
-Der Wechsel von einer Funktion in eine andere, höher eingereihte Funktion, unterliegt der Zuständigkeit des Staatsrates.
-1
-
-Für den Wechsel in der Funktionsstufe I sind folgende Voraussetzungen
-zu erfüllen:
-2
-
-a)
-b)
-c)
-
-gutes Leistungsergebnis in der ausgeübten Funktion;
-Ergebnis der vom Kandidaten abgelegten Fähigkeitsprüfung;
-genügende Anzahl Dienstjahre.
-
-Nur Mitarbeiter, die einen verantwortungsvollen Posten oder einen Führungsposten bekleiden, können die Funktionsstufe II erlangen.
-3
-
-Nur ein strukturelles Bedürfnis berechtigt die Besetzung der Funktionsstufen III und IV.
-4
-
-3 Andere Besoldungselemente
-Art. 12
-
-Individuelle Erhöhung aufgrund der Leistung
-
-Die Differenz zwischen der Minimalbesoldung und der Höchstbesoldung
-beträgt 40 Prozent.
-1
-
-Der Staatsrat gewährt dem Polizeibeamten jedes Jahr, sofern seine Leistungen und sein Verhalten dies rechtfertigen, eine Erhöhung, die bis zu drei
-Prozent betragen kann.
-2
-
-Der Staatsrat kann vorsehen, dass diese Entwicklung erst nach Erschöpfung der Anlaufstufen erfolgt.
-3
-
-Für den neuernannten Polizeibeamten, der über praktische Erfahrung verfügt oder andere bereits erworben hat, setzt der Staatsrat die Grunderhö hung fest unter Berücksichtigung der Art und der Dauer der früher ausgeübten Tätigkeit.
-4
-
-4
-
-550.110
-Bei jeder neuen Einreihung behält der Polizeibeamte in der Regel die erworbenen Erhöhungen.
-5
-
-Je nach Finanzlage des Staates kann der Staatsrat auf die Skala von Absatz 2 einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen
-Beschluss beträgt der Koeffizient 1.
-6
-
-Art. 13
-
-Leistungsprämie
-
-Der Polizeibeamte, der das Besoldungsmaximum erreicht hat, kann aufgrund seiner Leistungen und seines Verhaltens (Qualifikationen) in den Genuss einer Leistungsprämie gelangen.
-1
-
-Die Leistungen und das Verhalten des Polizeibeamten werden namentlich
-aufgrund der folgenden Kriterien beurteilt:
-2
 
 a)
 b)
@@ -261,374 +66,273 @@ c)
 d)
 e)
 
-qualitatives Arbeitsergebnis;
-quantitatives Arbeitsergebnis;
-wirtschaftliches Verhalten;
-soziales Verhalten;
-Einhalten von Vorschriften, Anordnungen und Vereinbarungen.
+I Stabsoffiziere;
+II Offiziere;
+III höhere Unteroffiziere;
+IV Polizisten und Unteroffiziere;
+V Aspiranten.
 
-Der Staatsrat kann andere Kriterien festlegen, welche die vorstehenden
-Kriterien ergänzen oder ersetzen.
+Das Ausbildungsprofil und das Funktionsprofil sind je Funktionskategorie
+festgelegt.
+2
+
+Für jede Funktionskategorie gibt es einen Gehaltsrahmen, der mehrere
+Besoldungsklassen umfasst.
 3
 
-Die Leistungsprämie beträgt bis zu sieben Prozent, berechnet auf die
-Grundbesoldung und die individuelle Erhöhung.
-4
+Art. 4
 
-Je nach Finanzlage des Staates kann der Staatsrat auf diese Skala einen
-Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen Beschluss beträgt der Koeffizient 1.
-5
+Funktionsketten
 
-Die Gewährung der alljährlich neu zugeteilten Leistungsprämie stellt kein
-erworbenes Recht dar.
-6
-
-Art. 14
-
-Dreizehnter Monatslohn
-
-Zusätzlich zur jährlichen Besoldung hat der Polizeibeamte Anrecht auf den
-dreizehnten Monatslohn.
+Jede Funktion ist im für ihre Kategorie geltenden Rahmen gemäss ihrem
+Schwierigkeitsgrad in eine Besoldungsklassenkette eingeordnet, die zwei
+Stufen umfasst; und zwar:
 1
 
-Dieser entspricht einem Zwölftel der Jahresbesoldung, bestehend aus der
-Grundbesoldung und der individuellen Erhöhung. Er wird im Monat Dezember ausbezahlt.
+a)
+b)
+
+die Ausbildungsklasse;
+die Funktionsklasse.
+
+Art. 5
+
+Ausbildungsklasse
+
+Unter Vorbehalt der Ausnahme aus Absatz 3 wird jeder neu eingestellte
+Angestellte in eine Klasse direkt unter der normalen Funktionsklasse eingestuft.
+1
+
+Die Ausbildungsklasse gilt im Rahmen der neuen betreffenden Funktion
+im ersten Jahr.
+2
+
+2
+
+550.110
+Die Ausbildungsklasse gilt nicht, wenn die Anlaufstufenlösung Anwendung
+findet oder wenn der Unterschied der Grundbesoldung zwischen der alten
+und der neuen Funktion nicht mehr als eine Klasse beträgt.
+3
+
+Art. 6
+
+Funktionsklasse
+
+Die Funktionsklasse gilt im ersten Dienstjahr, das auf die Ausbildungsklasse folgt.
+1
+
+3 Auslagen und Spesen
+Art. 7
+
+Ermittlungskosten
+
+Die Mitglieder der Kantonspolizei haben das Recht auf die vollständige
+Rückerstattung sämtlicher Kosten, die durch Untersuchungen, Recherchen
+und Einsätze entstanden sind.
+1
+
+Jegliche Kostenerstattung kann nur dann geltend gemacht werden, wenn
+tatsächlich Kosten entstanden sind, und dies nur unter Vorweisung von
+Quittungen oder Nachweisen.
+2
+
+Art. 8
+
+Reise- und Unterkunftsspesen
+
+Den Mitgliedern der Kantonspolizei, die für Dienstfahrten mit Genehmigung ihr Privatfahrzeug nutzen, erhalten eine Kilometerpauschale.
+1
+
+Der Kommandant setzt in den Dienstanweisungen die Bedingungen für
+die Nutzung von Dienst- und Privatfahrzeugen fest.
+2
+
+Dienstreisen ins Ausland müssen vom Kommandanten genehmigt werden.
+3
+
+Im Rahmen von besonderen vom Kommandanten angeordneten Aufträgen, die in den Dienstanweisungen bestimmt sind, kann die Kostenrückerstattung für Zugreisen durch Verrechnung mit den gezahlten Vorschussbeträgen erfolgen.
+4
+
+Es gelten die Bestimmungen aus dem Spesenreglement vom 24. Juni
+2010 und der dazugehörigen Anhänge (Kost und Logis).
+5
+
+3
+
+550.110
+Art. 9
+
+Zulagen und Zeitausgleich
+a) Allgemeine Bestimmungen
+
+In Anwendung der Artikel 29 Absatz 5 und 29b Absatz 5 der Verordnung
+zur Besoldung von Angestellten des Staates Wallis vom 10. Juli 1997 werden die Zulagen für Nacht-, Pikett-, Sonn- und Feiertagsdienst sowie der
+Zeitausgleich der Mitglieder der Kantonspolizei gemäss den Artikeln 10 und
+11 der vorliegenden Verordnung geregelt.
+1
+
+Als Nachtdienst gilt der Dienst zwischen 20.00 Uhr und 6.00 Uhr und an
+Samstagen, Sonntagen, Vorabenden zu Feiertagen oder arbeitsfreien Tagen und an Feiertagen oder arbeitsfreien Tagen der Dienst ab 18.00 Uhr.
+2
+
+Als Sonntagsdienst gilt der Dienst zwischen Samstag oder dem Vorabend
+zu einem arbeitsfreien Tag oder Feiertag ab 18.00 Uhr und Montag oder
+dem Tag nach dem Feiertag oder arbeitsfreien Tag bis 6.00 Uhr.
+3
+
+Die Mitarbeiter der Kantonspolizei verfügen über Kommunikationsmittel,
+die ihnen im Rahmen des vom Kommandanten eingeführten Grundsatzes
+der Erreichbarkeit vom Arbeitgeber zur Verfügung gestellt werden. Diese
+Verfügbarkeit begründet keinerlei Recht auf finanzielle Entschädigung oder
+Zeitausgleich.
+4
+
+Die blosse Annahme eines Anrufs bei einem Ersuchen im Pikettdienst begründet keinerlei Recht auf Zulage oder Zeitausgleich.
+5
+
+Die Mitarbeiter, die zur Verstärkung eines Kollegen im Pikettdienst oder
+bei einer nicht geplanten durch den Kommandanten angeordneten Mobilisation ausrücken, erhalten ebenfalls Zulagen und Zeitausgleiche, wie wenn
+sie im Pikettdienst tätig gewesen wären.
+6
+
+Art. 10
+
+b) Zulagen
+
+1
+
+Für den Nachtdienst beträgt die Zulage 7 Franken pro Stunde.
+
+2
+
+Für den Sonntagsdienst beträgt die Zulage 6 Franken pro Stunde.
+
+Es ist zulässig, die Zulagen für den Nacht- und den Sonntagsdienst zu kumulieren.
+3
+
+Für den Pikettdienst erhalten die Mitarbeiter der Kantonspolizei eine
+Pauschalzulage in Höhe von 30 Franken pro Arbeitstag (einschliesslich an
+Sonn-, Feier- und arbeitsfreien Tagen).
+4
+
+Die Zulage für den Pikettdienst wird auch bei einer Intervention bei einem
+unvorhergesehenen Einsatz während des Pikettdienstes verbucht.
+5
+
+4
+
+550.110
+Bei ganztägigem Bereitschaftsdienst (24 Stunden) zuhause oder in der
+Umgebung beträgt die Zulage 48 Franken.
+6
+
+Bei einzelnen Stunden Pikettdienst beträgt die Zulage 2 Franken pro
+Stunde.
+7
+
+Art. 11
+
+c) Kompensation - Überstunden
+
+Überstunden, die während eines geplanten Dienstes geleistet werden,
+werden zu 100 Prozent kompensiert.
+1
+
+Überstunden, die für einen unvorhergesehenen Einsatz während des Pikettdienstes geleistet werden (einschliesslich Fahrtzeit), werden zu 125
+Prozent mit Überstunden kompensiert.
+2
+
+3
+
+Für Nachtdienst wird eine Zeitkompensation von 25 Prozent gewährt.
+
+Die Kumulierung von Stunden, die zu 25 Prozent mit Zeit kompensiert
+werden (Nachteinsätze im Pikettdienst), ist nicht zulässig.
+4
+
+In Ausnahmefällen in denen die Bedürfnisse des Dienstes eine Kompensation nicht erlauben, werden die nicht kompensierten Stunden durch die
+Gewährung einer zusätzlichen Zulage von 5 Franken pro Stunde entschädigt.
+5
+
+Art. 12
+
+Verpflegung
+
+Bei jeglicher Teamarbeit (rund um die Uhr) von über 5 Stunden am Stück
+wird jedem Polizisten eine Verpflegungszulage von 6 Franken gewährt.
+1
+
+Diese Zulage entfällt bei organisierter Verpflegung bei einem Sondereinsatz.
+2
+
+Art. 13
+
+Umzug
+
+Die Umzugskosten, die durch eine Versetzung entstehen, werden vom
+Staat übernommen.
+1
+
+Jeder Polizist erhält darüber hinaus eine Zulage von 1'500 Franken als
+teilweise Kompensation für die Aufwendungen, die für die Einrichtung der
+neuen Wohnung angefallen sind.
 2
 
 5
 
 550.110
-Art. 15
+Art. 14
+
+Mietzulage
+
+Polizisten, deren Wohnort vorgegeben wird, können eine jährliche Mietzulage beantragen. Die Höhe dieser Zulage entspricht der Differenz zwischen
+13 Prozent des Bruttogehalts des Vorjahres und dem Betrag der Durchschnittsmiete für eine Wohnung, die für die private Situation des betreffen den Mitarbeiters angemessen ist.
 1
 
-Familienzulage
-
-Der Polizeibeamte mit Familienlasten erhält:
-
-a)
-
-b)
-
-c)
-
-eine monatliche Kinderzulage für Kinder bis zum 18. respektive bis
-zum 25. Altersjahr, welche Schulen besuchen oder sich im Studium
-oder in einer Berufslehre befinden, einen Betrag in der Höhe von 200
-Franken für die zwei ersten Kinder und 280 Franken für das Dritte
-und die folgenden Kinder;
-eine zusätzliche monatliche Zulage von 80 Franken für die berufliche
-Ausbildung für Kinder zwischen dem 16. und dem vollendeten 25. Altersjahr, die eine Schule besuchen oder sich im Studium oder in einer
-Berufslehre befinden;
-eine Geburts- oder Aufnahmezulage von 1'300 Franken. (Index 135.7
-Punkte (Stand am 1. Januar 1993))
-
-Die Kinderzulage wird für kranke oder invalide Kinder ohne Rücksicht auf
-deren Alter für die Dauer der Invalidität ausgerichtet, sofern der Invaliditätsgrad 50 Prozent erreicht.
+In jedem Fall ist ausschliesslich der Kommandant für die Gewährung dieser Zulage zuständig.
 2
 
-Im Übrigen sind die Bestimmungen der kantonalen Gesetzgebung über
-die Familienzulagen an die Arbeitnehmer anwendbar, insbesondere betreffend die Anpassung an die Teuerung.
-3
+Art. 15
+
+Abrechnung und Kontrollen
+
+Die Berechtigung zu den in der vorliegenden Verordnung vorgesehenen
+Auslagen und Spesen wird von den Dienstvorgesetzten geprüft und durch
+kontrollierte und archivierte Nachweise belegt. Die Spesenlisten und Abrechnungen werden monatlich der Einheit Verwaltung und Rechtsangelegenheiten übermittelt.
+1
+
+In Sonderfällen, in denen kein Beleg vorgelegt wird oder sich die Erstellung als schwierig erweist, verfasst der Agent eine Erklärung mit Datum,
+Begründung und Betrag der Ausgaben sowie mit einer Erklärung, warum
+der Beleg nicht erstellt werden konnte. Diese Erklärung wird vom Vorgesetzten mit einem Sichtvermerk versehen und archiviert.
+2
 
 Art. 16
 
-Entschädigungen
+Neuanpassung der Zulagen
 
-Die den Polizeibeamten zu entrichtenden Entschädigungen zur Vergütung
-der zusätzlichen Auslagen, die in Ausübung polizeilicher Aufgaben erwachsen, sind im Reglement betreffend die Entschädigungen an die Mitglieder der Kantonspolizei vom 21. September 1994 festgelegt.
+Die in der vorliegenden Verordnung vorgesehenen Zulagen werden zur
+gleichen Zeit angepasst wie die der anderen Angestellten des Staates.
 1
 
-4 Verschiedene Bestimmungen
 Art. 17
 
-Beginn und Ende des Besoldungsanspruchs
+Beschwerde
 
-Der Anspruch auf Besoldung beginnt mit dem Tag des Dienstantritts und
-endet mit dem Tag der Auflösung des Dienstverhältnisses.
+Gegen die vom Kommandanten in Anwendung der vorliegenden Verordnung getroffenen Entscheidungen kann eine Verwaltungsbeschwerde beim
+Staatsrat eingereicht werden.
 1
-
-Stirbt ein Polizeibeamter im Staatsdienst, so erhält seine Familie, sofern
-er deren Versorger war, einen Besoldungsnachgenuss während dreier Monate, unter Abzug der Leistungen der Vorsorgekasse.
-2
 
 6
-
-550.110
-Art. 18
-
-Anlaufstufe
-
-Der Staatsrat kann für die ersten Dienstjahre Anlaufstufen festlegen, die
-eine Verminderung der Besoldung gemäss den ordentlichen Bestimmungen
-um höchstens sechs Prozent zur Folge haben.
-1
-
-Bei der Ausgestaltung dieser Anlaufstufen kann den Leistungen und dem
-Verhalten des Polizeibeamten Rechnung getragen werden.
-2
-
-Art. 19
-
-Besoldung bei Krankheit
-
-Jede krankheitsbedingte Abwesenheit ist durch eine Krankheitsmeldung
-(ab dem 3. Tag durch ein ärztliches Zeugnis) zu rechtfertigen.
-1
-
-Für den Polizeibeamten, der seit wenigstens drei Jahren im Dienste steht,
-tritt keine Kürzung der Besoldung ein, wenn die Krankheit, Samstage,
-Sonntage und Feiertage inbegriffen, höchstens zwölf Monate dauert. Nach
-Ablauf dieser Zeit wird die Besoldung um die Hälfte gekürzt und noch während dreier Monate ausgerichtet. Nach einem Jahr und drei Monaten oder
-nach dreizehneinhalb Monaten entfällt jeder Besoldungsanspruch.
-2
-
-3
-
-In allen anderen Fällen gelten folgende Vergütungen:
-
-a)
-b)
-c)
-
-für das erste Jahr: vollständige Besoldung während sechs Monaten;
-für das zweite Jahr: während acht Monaten;
-für das dritte Jahr: während zwölf Monaten.
-
-Nach Ablauf der in den Absätzen 2 und 3 gewährten Lohnleistungen kommen die einschlägigen Bestimmungen der Vorsorgekasse zur Anwendung.
-4
-
-Art. 20
-
-Besoldung bei Unfall
-
-Bei Betriebsunfall ohne grobes Verschulden des Polizeibeamten wird diesem unter Vorbehalt von Artikel 32 Absatz 2 des Gesetzes betreffend das
-Dienstverhältnis der Beamten und Angestellten, bis zu seiner Genesung die
-volle Besoldung ausbezahlt. Ist der Polizeibeamte obligatorisch versichert,
-so fallen die Versicherungsleistungen dem Staate zu.
-1
-
-2
-
-Bei Berufskrankheiten gelten die gleichen Bestimmungen wie in Absatz 1.
-
-7
-
-550.110
-Bei Nichtbetriebsunfall bezieht der Polizeibeamte dieselbe Besoldung wie
-im Krankheitsfall. Ist der Polizeibeamte obligatorisch versichert, fallen die
-Versicherungsleistungen an den Staat, solange dieser die Besoldung leistet. Für die Zeit, während welcher der Polizeibeamte 50 Prozent seiner Besoldung erhält, verbleiben ihm die Leistungen der Unfallversicherung bis
-zur Höhe der vollen Besoldung. Der Bezüger von Leistungen der Militärversicherung oder der Invalidenversicherung gilt als obligatorisch versicherter
-Polizeibeamter.
-3
-
-Bei grobem Verschulden hat der verunfallte Polizeibeamte, sofern er obligatorisch versichert ist, keinen Besoldungsanspruch, bezieht aber gegebenenfalls die Leistungen der Versicherung. Ist er nicht obligatorisch versichert, so kann der Staatsrat die in Artikel 12 vorgesehenen Leistungen
-kürzen.
-4
-
-Erleidet ein Polizeibeamter einen Unfall, so gehen die Ansprüche desselben gegenüber dem verantwortlichen Dritten oder der das Risiko deckenden Versicherungsgesellschaft bis zur Höhe der unmittelbaren Ansprüche
-(Besoldung, verschiedene Zulagen usw.) oder der mittelbaren (Arbeitgeberbeiträge an die Vorsorgekasse, die AHV, die IV und die Erwerbsersatzordnung usw.), sowie die Entschädigung, die dem Polizeibeamten während der
-Arbeitsunfähigkeit erbracht werden, von Gesetzes wegen auf den Staat
-über. Diese Bestimmungen sind ebenfalls in Krankheitsfällen anwendbar.
-5
-
-Art. 21
-
-Besoldung bei Mutterschaft
-
-Bei Mutterschaft besteht Anspruch auf Besoldung während der Dauer von
-16 Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach der Niederkunft noch während mindestens sechs Monaten weitergeführt wird.
-1
-
-Endet das Arbeitsverhältnis auf den Zeitpunkt der Niederkunft oder wird
-die Arbeit nicht innerhalb der sechs Monate nach der Niederkunft wieder
-aufgenommen, besteht ein Besoldungsanspruch von höchstens acht Wochen.
-2
-
-Ist die Arbeitszeit nach der Niederkunft kürzer als sechs Monate, wird der
-Besoldungsanspruch pro rata temporis gekürzt.
-3
-
-Die Abwesenheit wegen medizinischer Komplikationen in Zusammenhang
-mit der Schwangerschaft, die vom Arzt bestätigt werden, und zwei Wochen
-vor der Niederkunft erfolgen, wird dem Mutterschaftsurlaub angerechnet,
-soweit dieser 14 Wochen übersteigt. *
-4
-
-Dauert die Abwesenheit aus medizinischen Gründen, die vom Arzt bestätigt werden, länger als 16 Wochen, sind ab dem ersten Tag der Abwesenheit die Bestimmungen betreffend Krankheit anwendbar.
-5
-
-8
-
-550.110
-6
-
-…*
-
-Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das Dienstverhältnis zum Zeitpunkt der Niederkunft nicht mehr besteht oder sistiert
-ist. *
-7
-
-Unter Vorbehalt der Absätze 4 und 9 des vorliegenden Artikels beginnt der
-Besoldungsanspruch bei Mutterschaft erst bei der Niederkunft zu laufen. *
-8
-
-Die Polizistin, die einen Besoldungsanspruch bei Mutterschaft von 16 Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis zu
-höchstens zwei Wochen verlangen. *
-9
-
-Art. 21a * Mutterschaftsentschädigung
-Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene Mutterschaftsentschädigung fällt an den Staat, solange dieser die Besoldung ausrichtet.
-1
-
-Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo
-der Mutterschaftsentschädigung direkt durch die Polizeibeamtin einzufordern.
-2
-
-Art. 21b * Urlaub zur Adoption
-Bei der Aufnahme von noch nicht schulpflichtigen Kindern zur Adoption
-wird dem Polizeibeamten Adoptionsurlaub gewährt.
-1
-
-2
-
-Dieser gilt gleichermassen für männliche und weibliche Angestellte.
-
-3
-
-Die Dauer des Urlaubs beträgt 3/4 des Mutterschaftsurlaubs.
-
-Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um
-Vorkehrungen im Hinblick auf die Adoption vorzunehmen.
-4
-
-Falls beide Adoptiveltern Anspruch auf Adoptionsurlaub im Sinne der Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube gesamthaft auf 16 Wochen festgelegt, wobei diese zwischen den beiden Eltern
-nach ihrem Willen aufgeteilt werden können.
-5
-
-Art. 22
-
-Herabsetzung des Beschäftigungsgrades
-
-Der Polizeibeamte kann auf sein Gesuch hin ermächtigt werden, seinen
-Beschäftigungsgrad in den letzten fünf Jahren vor Erreichung der statutarischen Alterslimite um höchstens 20 Prozent herabzusetzen.
-1
-
-9
-
-550.110
-Diese Herabsetzung hat eine entsprechende Verminderung seiner Besoldung zur Folge.
-2
-
-Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades die Bezahlung sämtlicher Beiträge (Arbeitgeber- und Arbeitnehmeranteile) an die berufliche Vorsorgekasse, um das versicherte Gehalt auf dem
-früheren Stand zu behalten.
-3
-
-Art. 23
-
-Kapitalabfindung
-
-Der Polizeibeamte, der sich vorzeitig pensionieren lässt, erhält bei seinem
-Austritt eine Kapitalabfindung.
-1
-
-Diese beträgt zwischen 20'000 und 35'000 Franken bei einer Vorpensionierung von mindestens einem Jahr vor der statutarischen Pensionierung.
-Dieser Betrag wird vom Staatsrat alljährlich festgelegt, insbesondere aufgrund der Arbeitsmarktsituation und der Ausrichtung der Personalpolitik;
-Bruchteile eines Jahres werden pro rata temporis berücksichtigt. *
-2
-
-Die Höhe dieser Abfindung darf das versicherte Jahresgehalt nicht übersteigen.
-3
-
-Art. 24
-
-Teuerung
-
-Die Lohnbestandteile mit Ausnahme der Familienzulagen und der Entschädigungen werden einmal pro Jahr am 1. Januar aufgrund des Landesindexes der Konsumentenpreise des vorherigen Monats Dezember der
-Teuerung angepasst.
-1
-
-Sofern es die Finanzlage des Staates erfordert, kann der Staatsrat beschliessen, die Teuerungszulage ausnahmsweise ganz oder teilweise nicht
-auszubezahlen.
-2
-
-Die nicht ausbezahlte Teuerungszulage kann je nach Finanzlage des
-Staates zu einem späteren Zeitpunkt ganz oder teilweise kompensiert werden.
-3
-
-Art. 25
-
-Verweis
-
-Für alle in der vorliegenden Verordnung nicht vorgesehenen Fälle, die
-nicht Gegenstand einer speziellen gesetzlichen Regelung sind, sind die Bestimmungen betreffend die Besoldung der Beamten und Angestellten des
-Staates Wallis analog anwendbar.
-1
-
-10
-
-550.110
-5 Schluss- und Übergangsbestimmungen
-Art. 26
-
-Dreizehnter Monatslohn
-
-Die Auszahlung des letzten Sechstels des dreizehnten Monatslohnes wird
-sistiert.
-1
-
-Der Grosse Rat kann diese Massnahme mit einem Beschluss aufheben,
-wenn die Finanzlage des Kantons dies erlaubt.
-2
-
-Art. 27
-
-Aufhebung und Abänderung
-
-Aufgehoben sind alle gleichrangigen und untergeordneten Bestimmungen,
-welche dieser Verordnung widersprechen.
-1
-
-Die Verordnung vom 27. September 1995, welche das Ausführungsreglement des Gesetzes über die Kantonspolizei vom 20. Januar 1953 abändert,
-wird geändert.
-2
-
-Art. 28
-
-Übergangsrecht
-
-Die Polizeibeamten, die zum Zeitpunkt der Inkrafttretung der vorliegenden
-Verordnung im Dienste stehen, behalten die Erfahrungsanteile vollumfänglich.
-1
-
-Die Entwicklung der Besoldung nach Inkrafttretung der vorliegenden Verordnung ist im Prinzip den neuen Bestimmungen unterworfen.
-2
-
-Die Polizeibeamten, die vor Inkrafttretung der vorliegenden Verordnung im
-Genuss einer Leistungsprämie sind, bleiben den alten Bestimmungen unterworfen, welche die Erfahrungsanteile und die Leistungsprämie regeln,
-bis sie das Besoldungsmaximum erreichen. Der Staatsrat behält sich indessen die Möglichkeit vor, einen Koeffizienten von 0.6 bis 1.4 anzuwenden.
-3
-
-Art. 29
-
-Genehmigung und Inkrafttreten
-
-Die vorliegende Verordnung wird dem Grossen Rat zur Genehmigung unterbreitet.
-1
-
-2
-
-Der Staatsrat bestimmt den Zeitpunkt ihrer Inkrafttretung.
-
-11
 
 550.110
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-20.12.1995
+20.12.2017
 
 Inkrafttreten
-01.01.1997
+01.01.2018
 
 Element
 Erlass
@@ -636,70 +340,10 @@ Erlass
 Änderung
 Erstfassung
 
-27.06.2001
-
-24.08.2001
-
-Art. 23 Abs. 2
-
-geändert
-
-22.12.2004
-29.06.2005
-29.06.2005
-29.06.2005
-29.06.2005
-29.06.2005
-29.06.2005
-29.01.2008
-29.01.2008
-
-01.01.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.05.2008
-01.05.2008
-
-Art. 23 Abs. 2
-Art. 21 Abs. 4
-Art. 21 Abs. 6
-Art. 21 Abs. 7
-Art. 21 Abs. 8
-Art. 21a
-Art. 21b
-Art. 21 Abs. 8
-Art. 21 Abs. 9
-
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-
-12
-
 Quelle Publikation
-RO/AGS 1996 f 217,
-268 | d 223, 276
-RO/AGS 2001 f 161 | d
-167
-BO/Abl. 3/2005
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 21/2008
-BO/Abl. 21/2008
+BO/Abl. 52/2017
+
+7
 
 550.110
 
@@ -707,76 +351,16 @@ BO/Abl. 21/2008
 Element
 Erlass
 
+8
+
 Beschluss
-20.12.1995
+20.12.2017
 
 Inkrafttreten
-01.01.1997
+01.01.2018
 
 Änderung
 Erstfassung
 
-Art. 21 Abs. 4
-Art. 21 Abs. 6
-Art. 21 Abs. 7
-Art. 21 Abs. 8
-Art. 21 Abs. 8
-Art. 21 Abs. 9
-Art. 21a
-Art. 21b
-Art. 23 Abs. 2
-
-29.06.2005
-29.06.2005
-29.06.2005
-29.06.2005
-29.01.2008
-29.01.2008
-29.06.2005
-29.06.2005
-27.06.2001
-
-01.07.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.05.2008
-01.05.2008
-01.07.2005
-01.07.2005
-24.08.2001
-
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-Art. 23 Abs. 2
-
-22.12.2004
-
-01.01.2005
-
-geändert
-
 Quelle Publikation
-RO/AGS 1996 f 217,
-268 | d 223, 276
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-BO/Abl. 21/2008
-BO/Abl. 21/2008
-BO/Abl. 47/2005
-BO/Abl. 47/2005
-RO/AGS 2001 f 161 | d
-167
-BO/Abl. 3/2005
-
-13
+BO/Abl. 52/2017
