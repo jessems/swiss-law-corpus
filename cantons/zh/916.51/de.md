@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.51"
 title: "Verordnung über den Rebbau"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/121897/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22017"
 format: "pdf"
 ---
@@ -26,26 +26,23 @@ A. Organisation
 Rebbaus obliegt
 a. Im
 Allgemeinen
-1. dem Regierungsrat;
-2. der Baudirektion7;
-3. dem Rebbaukommissariat als der Baudirektion7 unterstellter kantonaler Zentralstelle für den Rebbau;
+1. dem Regierungsrat,
+2. der Baudirektion7,
+3. dem Rebbaukommissariat als der Baudirektion7 unterstellter kantonaler Zentralstelle für den Rebbau,
 4. den Gemeinden, in denen Rebbau betrieben wird.
 2 Die Baudirektion7 ist zuständig für alle Aufgaben, die nicht ausdrücklich einer andern Stelle übertragen sind. Sie kann Aufgaben von
 geringer Bedeutung dem Rebbaukommissariat übertragen.
-3 Die Gemeinden bezeichnen als ihre zuständige Stelle einen
-besondern Beauftragten, die Landwirtschaftskommission, eine Rebbaukommission oder eine in der Gemeinde tätige Rebbauorganisation. Die zuständige Gemeindestelle untersteht fachtechnisch dem
-Rebbaukommissariat.
+3 Die Gemeinden bezeichnen als ihre zuständige Stelle einen besondern Beauftragten, die Landwirtschaftskommission, eine Rebbaukommission oder eine in der Gemeinde tätige Rebbauorganisation. Die
+zuständige Gemeindestelle untersteht fachtechnisch dem Rebbaukommissariat.
 § 2. Die zuständige Gemeindestelle
 b. Der
 a. überwacht den Gesundheitszustand der Rebberge und die Rebpflege Gemeinden
-sowie die Durchführung der vom Regierungsrat obligatorisch
-erklärten Massnahmen gegen Krankheiten und Schädlinge;
+sowie die Durchführung der vom Regierungsrat obligatorisch erklärten Massnahmen gegen Krankheiten und Schädlinge,
 b. meldet dem Rebbaukommissariat unverzüglich einen erstmaligen
-oder besonders starken Befall durch Schädlinge oder Krankheiten;
-c. kontrolliert die Neupflanzungen;
-d. berät den Gemeinderat hinsichtlich des Beginns der Weinlese;
-
-1. 10. 08 - 62
+oder besonders starken Befall durch Schädlinge oder Krankheiten,
+c. kontrolliert die Neupflanzungen,
+d. berät den Gemeindevorstand10 hinsichtlich des Beginns der Weinlese,
+1. 1. 18 - 99
 
 1
 
@@ -53,7 +50,7 @@ d. berät den Gemeinderat hinsichtlich des Beginns der Weinlese;
 
 Verordnung über den Rebbau
 
-e. wirkt bei statistischen Erhebungen über den Rebbau und die Weinlese mit;
+e. wirkt bei statistischen Erhebungen über den Rebbau und die Weinlese mit,
 f. führt weitere ihr übertragene Massnahmen durch.
 c. Des Rebbaukommissariates
 1. Beratung
@@ -119,13 +116,13 @@ und auf Terrassen
 Fr. 1.50
 Fr. 4.50
 
-§ 7. 1 Die Beitragsleistung ist für die Dauer von 20 Jahren an Bedingungen
-folgende Bedingungen geknüpft:
+§ 7. 1 Die Beitragsleistung ist für die Dauer von 20 Jahren an fol- Bedingungen
+gende Bedingungen geknüpft:
 a. das Rigolen, die Bestimmung der Pflanzenabstände, das Pflanzen
 und die Pflege, insbesondere die Stockpflege, die Bekämpfung von
-Krankheiten und Schädlingen sowie die Bodenpflege haben sachgemäss zu erfolgen;
-b. Europäerreben und Direktträgerreben sind getrennt anzupflanzen;
-c. Gemüse darf in den Rebparzellen ohne Bewilligung des Rebbaukommissariates nicht gepflanzt werden;
+Krankheiten und Schädlingen sowie die Bodenpflege haben sachgemäss zu erfolgen,
+b. Europäerreben und Direktträgerreben sind getrennt anzupflanzen,
+c. Gemüse darf in den Rebparzellen ohne Bewilligung des Rebbaukommissariates nicht gepflanzt werden,
 d. in zusammengelegten Rebbergen sind die statutarischen Bestimmungen und die Weisungen der zuständigen Meliorations- oder
 Unterhaltsorganisationen einzuhalten.
 2 Die Gemeinden melden Widerhandlungen dem Rebbaukommissariat; wird seinen Anordnungen nicht nachgekommen, sind die Beiträge zurückzuerstatten.
@@ -137,14 +134,16 @@ C. Weinlesekontrolle und Qualitätsbezahlung
 für ihre Ausbildung und versieht sie mit den erforderlichen Hilfsmitteln.
 Der Regierungsrat legt die Entschädigung der Kontrolleure fest.
 § 9. Die Weinlesekontrolle erfüllt vor allem folgende Aufgaben: Weinlesea. die Beurteilung der Reben nach Behang, Reifegrad und Gesund- kontrolle
-heitszustand der Trauben sowie – zusammen mit der Gemeindestelle – die Beratung der Produzenten und der Gemeinderäte über
-den Beginn der Weinlese und die Durchführung von Vor-, Hauptund Nachlesen;
+heitszustand der Trauben sowie – zusammen mit der Gemeindestelle – die Beratung der Produzenten und der Gemeindevorstände10
+über den Beginn der Weinlese und die Durchführung von Vor-,
+Haupt- und Nachlesen,
 b. die Beratung über die sachgemässe Durchführung der Lesearbeiten
-und deren Überwachung;
-c. die Bestimmung des natürlichen Zuckergehaltes;
+und deren Überwachung,
+c. die Bestimmung des natürlichen Zuckergehaltes,
 d. die Ausstellung eines Wägungsattestes als Beleg für jeden kontrollierten Trauben- oder Weinposten zuhanden des Produzenten, des
 Käufers und des Rebbaukommissariates.
-1. 10. 08 - 62
+
+1. 1. 18 - 99
 
 3
 
@@ -154,15 +153,13 @@ Verordnung über den Rebbau
 
 Prüfung
 
-§ 10. Die Produzenten und die Käufer sind verpflichtet, ihre
-Trauben durch den örtlich zuständigen Kontrolleur ordnungsgemäss
-prüfen und von ihm den natürlichen Zuckergehalt bestimmen zu lassen.
+§ 10. Die Produzenten und die Käufer sind verpflichtet, ihre Trauben durch den örtlich zuständigen Kontrolleur ordnungsgemäss prüfen
+und von ihm den natürlichen Zuckergehalt bestimmen zu lassen.
 
 Wägungsattest
 
-§ 11. 1 Eine Einsprache gegen die Feststellung des Zuckergehaltes kann nur unmittelbar nach der Vornahme erhoben werden. In
-diesem Fall nimmt der Kontrolleur sofort eine zweite Kontrolle vor,
-welche für die Eintragung in das Wägungsattest massgebend ist.
+§ 11. 1 Eine Einsprache gegen die Feststellung des Zuckergehaltes kann nur unmittelbar nach der Vornahme erhoben werden. In diesem Fall nimmt der Kontrolleur sofort eine zweite Kontrolle vor, welche
+für die Eintragung in das Wägungsattest massgebend ist.
 2 Die Wägungsatteste bilden die Grundlage für die nach der Qualität abgestufte Bezahlung. Sie geben die Traubensorte und die Ursprungsbezeichnung genau an und werden vom Kontrolleur unterschrieben.
 
 Qualitätsbezahlung
@@ -184,10 +181,8 @@ beim Rebbaukommissariat.
 Weinbezeichnungen
 
 § 12 b.8 1 Die Baudirektion legt die zulässigen Ursprungsbezeichnungen und die dazugehörigen geografischen Gebiete der Traubenproduktion fest.
-2 Sie kann Produktionsgebiete festlegen, welche die Gebiete mehrerer politischer Gemeinden umfassen. Sie legt fest, unter welchen
-Voraussetzungen und in welchem Masse Weine, die in einer Gemeinde
-eines Produktionsgebietes hergestellt worden sind, zur Ergänzung von
-Weinen einer anderen Gemeinde desselben Produktionsgebietes verwendet werden dürfen.
+2 Sie kann Produktionsgebiete festlegen, welche die Gebiete mehrerer politischer Gemeinden umfassen. Sie legt fest, unter welchen Voraussetzungen und in welchem Masse Weine, die in einer Gemeinde eines
+Produktionsgebietes hergestellt worden sind, zur Ergänzung von Weinen einer anderen Gemeinde desselben Produktionsgebietes verwendet werden dürfen.
 3 Die Baudirektion kann die Festlegungen vornehmen, die nach
 der Weinverordnung6 den Kantonen obliegen.
 
@@ -213,8 +208,7 @@ werden,
 d. die Traubenposten die vom Amt für Landschaft und Natur festgelegten Mindestzuckergehalte nicht unterschreiten,
 e. die Erträge pro Flächeneinheit die vom Amt für Landschaft und
 Natur festgelegten Höchstwerte nicht überschreiten,
-f. die Weine nach den Methoden der guten önologischen Praxis
-bereitet worden sind,
+f. die Weine nach den Methoden der guten önologischen Praxis bereitet worden sind,
 g. die Weine nach § 12 e analysiert und erfolgreich geprüft worden
 sind.
 2 Die kontrollierte Ursprungsbezeichnung setzt sich aus einer für
@@ -236,7 +230,7 @@ und der Geschmack eines Weines beurteilt.
 und 12 e nicht, entzieht das Amt für Landschaft und Natur die kontrol- der kontrollierten Ursprungslierte Ursprungsbezeichnung.
 bezeichnung
 
-1. 10. 08 - 62
+1. 1. 18 - 99
 
 5
 
@@ -270,17 +264,17 @@ F. Schlussbestimmungen9
 Ausschluss von
 Unterstützungsmassnahmen
 
-§ 16. Wer den Bestimmungen dieser Verordnung zuwiderhandelt, kann von den Unterstützungsmassnahmen ausgeschlossen werden.
+§ 16. Wer den Bestimmungen dieser Verordnung zuwiderhandelt,
+kann von den Unterstützungsmassnahmen ausgeschlossen werden.
 
 Aufhebung
 bisherigen
 Rechts
 
 § 17. 1 Die nachstehenden Verordnungen werden aufgehoben:
-a. die Verordnung über die Weinlesekontrolle vom 17. September 1959;
-b. die Verordnung über die Beitragsleistung des Staates an die
-Erneuerung und die Neuanpflanzung von veredelten Reben vom
-16. April 1959.
+a. die Verordnung über die Weinlesekontrolle vom 17. September 1959,
+b. die Verordnung über die Beitragsleistung des Staates an die Erneuerung und die Neuanpflanzung von veredelten Reben vom 16. April
+1959.
 2 Die gestützt auf die Verordnung über die Beitragsleistung des
 Staates an die Erneuerung und die Neuanpflanzung von veredelten
 Reben vom 16. April 19594 auferlegten Bedingungen bleiben weiterhin
@@ -314,8 +308,10 @@ seit 15. Mai 2006.
 Kraft seit 1. Januar 2008.
 9 Fassung gemäss RRB vom 13. August 2008 (OS 63, 481; ABl 2008, 1422). In
 Kraft seit 1. Januar 2008.
+10 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 6
 
-1. 10. 08 - 62
+1. 1. 18 - 99
 
 7
