@@ -4,27 +4,27 @@ sr: "412.101.220.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/41"
 title: "Ordinanza della SEFRI del 5 dicembre 2008 sulla formazione professionale di base Artigiana del legno/Artigiano del legno con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2009-41-20130101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2009-41-20180101-it-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.99
 
-Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Artigiana del legno/Artigiano del legno <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Artigiana del legno/Artigiano del legno <br>con attestato federale di capacità (AFC)
 
-del 5 dicembre 2008 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+del 5 dicembre 2008 (Stato 1° gennaio 2018)
 
 | 30203 | Artigiana del legno AFC/Artigiano del legno AFC Holzhandwerkerin EFZ/Holzhandwerker EFZ Artisane du bois CFC/Artisan du bois CFC |
 |---|---|
 | 30204 | Tornitura |
 | 30205 | Produzione di mastelli |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^4]
 
 # Sezione 1: Oggetto, indirizzi professionali e durata
 
@@ -97,19 +97,17 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup>
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità al loro stato di formazione per le attività qui di seguito designate conformemente all’articolo 1 lettera g dell’ordinanza del DEFR[^5] del 4 dicembre 2007[^6] sui lavori pericolosi per i giovani:
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-- – lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire.
-
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -157,16 +155,16 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
+# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
 ###### Art. 12 Requisiti professionali minimi richiesti ai formatori
 
 I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
 
 - a. attestato federale di capacità di artigiano del legno e almeno tre anni di pratica professionale del campo d’insegnamento;
-- b. attestato di capacità di tornitore su legno qualificato o di *gelernter Weiss**k**ü**fer*[^8] e almeno tre anni di pratica professionale nel campo d’insegnamento;
+- b. attestato di capacità di tornitore su legno qualificato o di *gelernter Weiss**küfer*[^7] e almeno tre anni di pratica professionale nel campo d’insegnamento;
 - c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’artigiano del legno AFC e almeno cinque anni di pratica professionale nel campo d’insegnamento;
 - d. diploma di formazione professionale superiore in ambito pertinente.
 
@@ -231,7 +229,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 
 - a. «lavoro pratico», della durata di 20–24 ore. La persona in formazione deve dimostrare di poter eseguire in modo professionalmente corretto e adeguato alle necessità e alla situazione le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e del materiale relativo ai corsi interaziendali;
 - b. «conoscenze professionali», della durata di quattro ore. L’esame è orale e scritto. L’esame orale consiste in un colloquio professionale e dura al massimo un’ora. Il colloquio professionale si basa sulla documentazione dell’apprendimento, di cui i presenti sono in possesso;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 ###### Art. 19 Superamento, calcolo e ponderazione delle note
 
@@ -290,7 +288,7 @@ Nel certificato delle note figurano:
 - b. le note di ogni campo di qualificazione dell’esame finale e la nota dei luoghi di formazione;
 - c. l’indirizzo professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per artigiani del legno AFC
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per artigiani del legno AFC
 
 ###### Art. 23
 
@@ -298,15 +296,15 @@ Nel certificato delle note figurano:
 
 La Commissione svizzera per lo sviluppo professionale e la qualità per artigiani del legno AFC ha la seguente composizione:
 
-- a. da uno a due rappresentanti dell’associazione *Schweizerischer Drechsle**r**meister Verband (SDV)*;
-- b. da uno a due rappresentanti della comunità d’interessi *Schweizerische**Int**e**ressengemeinschaft**Weissküfer (IGW)*;
-- c. da due a quattro rappresentanti della comunità d’interessi *Interessengemei**n**schaft Kunsthandwerk Holz (IGKH)*;
+- a. da uno a due rappresentanti dell’associazione *Schweizerischer Drechslermeister Verband (SDV)*;
+- b. da uno a due rappresentanti della comunità d’interessi *Schweizerische**Interessengemeinschaft**Weissküfer (IGW)*;
+- c. da due a quattro rappresentanti della comunità d’interessi *Interessengemeinschaft Kunsthandwerk Holz (IGKH)*;
 - d. da uno a due rappresentanti dei docenti di materie professionali;
 - e. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^10] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^9] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -323,9 +321,9 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 1° dicembre 1997[^11] concernente il tirocinio e l’esame finale di tirocinio per tornitori su legno;
-- b. il programma del 1° dicembre 1997[^12] per l’insegnamento professionale dei tornitori su legno;
-- c. il regolamento del 31 gennaio 1952[^13] concernente il tirocinio e l’esame finale di tirocinio per *Weissküfer*.
+- a. il regolamento del 1° dicembre 1997[^10] concernente il tirocinio e l’esame finale di tirocinio per tornitori su legno;
+- b. il programma del 1° dicembre 1997[^11] per l’insegnamento professionale dei tornitori su legno;
+- c. il regolamento del 31 gennaio 1952[^12] concernente il tirocinio e l’esame finale di tirocinio per *Weissküfer*.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 2 giugno 1995 concernente i corsi d’introduzione per tornitori su legno.
 
@@ -343,16 +341,15 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 17–22) entrano in vigore il 1° gennaio 2013.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^6]: RS 822.115.2
-[^7]: RS 412.101.241
-[^8]: Denominazione in italiano non disponibile.
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 69 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 69 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: RS 412.101.241
+[^7]: Denominazione in italiano non disponibile.
+[^8]: RS 412.101.241
 [^9]: RS 412.101.241
-[^10]: RS 412.101.241
+[^10]: FF 1998 2143
 [^11]: FF 1998 2143
-[^12]: FF 1998 2143
-[^13]: FF 1952 I 593–608; testo pubblicato in tedesco.
+[^12]: FF 1952 I 593–608 (testo pubblicato in tedesco).
