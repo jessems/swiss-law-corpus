@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti dell’Ufficio federale dell’ambiente
 814.014
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)1
-del 3 giugno 2005 (Stato 1° gennaio 2016)
+del 3 giugno 2005 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 2 della legge federale del 7 ottobre 19832
@@ -51,8 +51,8 @@ federali.
 
 RU 2005 2603
 1
-Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
-in vigore dal 1° gen. 2007 (RU 2006 4889).
+Nuovo testo giusta l’all. 2 n. 5 dell’O del 22 nov. 2006 sugli emolumenti dell’UFE, in
+vigore dal 1° gen. 2007 (RU 2006 4889).
 2
 RS 814.01
 3
@@ -62,10 +62,10 @@ RS 814.91
 5
 RS 172.010
 6
-Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
-in vigore dal 1° gen. 2007 (RU 2006 4889).
+Nuovo testo giusta l’all. 2 n. 5 dell’O del 22 nov. 2006 sugli emolumenti dell’UFE, in
+vigore dal 1° gen. 2007 (RU 2006 4889).
 7
-Nuova espr. giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
+Nuova espr. giusta l’all. 2 n. 5 dell’O del 22 nov. 2006 sugli emolumenti dell’UFE,
 in vigore dal 1° gen. 2007 (RU 2006 4889). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
@@ -198,7 +198,7 @@ Nuovo testo giusta il n. III dell’O dell’8 ott. 2014, in vigore dal 1° dic.
 [RU 1996 272, 2000 548]
 [RU 2001 2877]
 Le mod. possono essere consultate alla RU 2005 2603.
-Introdotto dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE, in vigore
+Introdotto dall’all. 2 n. 5 dell’O del 22 nov. 2006 sugli emolumenti dell’UFE, in vigore
 dal 1° gen. 2007 (RU 2006 4889).
 
 3
@@ -219,64 +219,52 @@ Pareri in caso di consultazione e approvazioni
 Per pareri e approvazioni secondo gli atti normativi sotto
 elencati valgono le aliquote e i quadri tariffari seguenti:
 a. pareri che richiedono poco dispendio
+b. pareri che richiedono un certo dispendio
+c. pareri che richiedono molto dispendio
 
 200
-
-b. pareri che richiedono un certo dispendio
-
 2 000
-
-c. pareri che richiedono molto dispendio secondo il
-dispendio, ma al
-massimo
-
+secondo il
+dispendio, ma
+al massimo
 20 000
 
-–
-
-legge federale del 1° luglio 196615 sulla protezione della
+– legge federale del 1° luglio 196615 sulla protezione della
 natura e del paesaggio (art. 3 cpv. 4)
-
 – legge federale del 21 dicembre 194816 sulla navigazione
 aerea (art. 42 cpv. 3)
 – ordinanza del 14 novembre 197317 sulla navigazione
 aerea (art. 86 cpv. 1)
-– legge federale del 7 ottobre 198318 sulla protezione
+– legge federale del 7 ottobre 1983 sulla protezione
 dell’ambiente (art. 41 cpv. 2)
-– ordinanza del 19 ottobre 198819 concernente l’esame
+– ordinanza del 19 ottobre 198818 concernente l’esame
 dell’impatto sull’ambiente (art. 12 cpv. 2)
-– legge federale del 24 gennaio 199120 sulla protezione
-delle acque (art. 35 cpv. 3 e 48 cpv. 1)
-– legge del 21 marzo 200321 sull’ingegneria genetica
+– legge federale del 24 gennaio 1991 sulla protezione delle
+acque (art. 35 cpv. 3 e 48 cpv. 1)
+– legge del 21 marzo 2003 sull’ingegneria genetica
 (art. 21 cpv. 1)
+
 14
 
 15
 16
 17
 18
-19
-20
-21
 
 4
 
-Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di rifiuti (RU 2005
-4199), dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE (2006 4889,
-2007 2267), dal n. 4 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente (RU 2008 4377), dall’art. 61 n. 1 dell’O del 27 ott. 2010 sulla protezione
-dei vegetali (RU 2010 6167), dai n. II delle O dell’11 mar. 2011 (RU 2011 1063), del
-26 ott. 2011 (RU 2011 5293), dal n. 8 dell’all. 5 all’O del 9 mag. 2012 sull’impiego
-confinato (RU 2012 2777) e dal n. II 1 dell’all. all’O del 18 nov. 2015 concernente
-l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con
-Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+Aggiornato dall’all. 3 n. II 3 dell’O del 22 giu. 2005 sul traffico di rifiuti (RU 2005 4199),
+dall’all. 2 n. 5 dell’O del 22 nov. 2006 sugli emolumenti dell’UFE (2006 4889,
+2007 2267), dall’all. 5 n. 4 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente
+(RU 2008 4377), dai n. II delle O dell’11 mar. 2011 (RU 2011 1063), dall’all. n. II 1
+dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali
+e prodotti animali nel traffico con Paesi terzi (RU 2015 5201), dal n. I 1 dell’O del
+1° mag. 2019 (RU 2019 1615), dal n. I dell’O del 27 set. 2019 (RU 2019 3129) e dal n. III
+dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
 RS 451
 RS 748.0
 RS 748.01
-RS 814.01
 RS 814.011
-RS 814.20
-RS 814.91
 
 O sugli emolumenti dell’UFAM
 
@@ -286,22 +274,19 @@ franchi
 
 –
 
-ordinanza del 10 settembre 200822 sull’emissione
-deliberata nell’ambiente (art. 44 cpv. 1)
+ordinanza del 10 settembre 200819 sull’emissione deliberata nell’ambiente (art. 44 cpv. 1)
 
-– ordinanza del 9 maggio 201223 sull’impiego confinato
+– ordinanza del 9 maggio 201220 sull’impiego confinato
 (art. 19 cpv. 1 e 2, 20 cpv. 1 nonché 21 cpv. 1)
-– ordinanza del 18 maggio 200524 sui prodotti fitosanitari
+– ordinanza del 18 maggio 200521 sui prodotti fitosanitari
 (art. 56 cpv. 1–4)
-– ordinanza del 10 gennaio 200125 sui concimi
+– ordinanza del 10 gennaio 200122 sui concimi
 (art. 18 cpv. 3 e 30 cpv. 1 e 2)
-– ordinanza del 28 febbraio 200126 sulla protezione dei
-vegetali (art. 7 cpv. 2)
-– ordinanza del 26 maggio 199927 sugli alimenti per animali (art. 26 cpv. 2 e 3)
-– ordinanza del 27 giugno 199528 sulle epizozie
+– ordinanza del 26 maggio 199923 sugli alimenti per animali (art. 26 cpv. 2 e 3)
+– ordinanza del 27 giugno 199524 sulle epizozie
 (art. 279 cpv. 1)
-– legge del 4 ottobre 199129 sulle foreste (art. 49 cpv. 2)
-– legge del 21 giugno 199130 sulla pesca (art. 21 cpv. 4)
+– legge del 4 ottobre 199125 sulle foreste (art. 49 cpv. 2)
+– legge del 21 giugno 199126 sulla pesca (art. 21 cpv. 4)
 2.
 
 Revoca di decisioni di sussidi federali
@@ -309,7 +294,10 @@ Revoca di decisioni di sussidi federali
 2a.
 
 Atti amministrativi secondo l’ordinanza del 22 giugno
-200531 sul traffico di rifiuti
+200527 sul traffico di rifiuti
+
+500
+
 a. autorizzazione per l’esportazione di rifiuti
 
 350–2 500
@@ -319,26 +307,20 @@ b. consenso per l’importazione di rifiuti
 350–2500
 
 c. ordinazione di 50 o più moduli di accompagnamento
-elettronici per anno civile, per ogni modulo di
-accompagnamento
+0.40
+elettronici per anno civile, per ogni modulo di accompagnamento
+
+19
+20
+21
 
 22
 23
-24
 
+24
 25
 26
-
 27
-
-28
-29
-30
-31
-
-500
-
-0.40
 
 RS 814.911
 RS 814.912
@@ -346,10 +328,6 @@ RS 814.912
 2008 2155 4377 all. 5 n. 11 5271, 2009 401 all. n. 3 2845, 2010 2101. RU 2010 2331 art.
 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
 RS 916.171
-[RU 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201 4477 n. IV 69, 2005
-1103 1443 2603 art. 8 n. 2, 2006 2531, 2007 1469 all. 4 n. 55 2369 4477 4723 5823 n. II
-20, 2008 4377 all. 5 n. 13 5865, 2009 2593 5435, 2010 1057. RU 2010 6167 art. 60 n. 1].
-Vedi ora l’O del 27 ott. 2010 (RS 916.20).
 [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 n. II 14, 2002 4065, 2003 4927, 2005 973
 2695 n. II 19 5555, 2007 4477 n. IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011
 2405]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
@@ -374,11 +352,6 @@ a. autorizzazione di disseminazioni sperimentali
 
 3a.
 
-1000–20 000
-
-b. sorveglianza di disseminazioni sperimentali, per mezza
-giornata e per persona
-
 600–
 
 c. autorizzazione di immissione sul mercato
@@ -389,185 +362,133 @@ d. decisione relativa ad altre misure
 
 1000– 5 000
 
+b. controlli effettuati nell’ambito di una misura preventiva
+(art. 10 cpv. 4) durante i quali sono state riscontrate violazioni dell’OSalV:
+1. Importo forfettario di trasferta
+2. Esecuzione dei controlli
+c. controlli dei materiali da imballaggio in legno non lavorato soggetti a notifica (Accordo del 21 giugno 199929 tra la
+Confederazione Svizzera e la Comunità europea sul
+commercio di prodotti agricoli):
+1. Importo forfettario di trasferta
+2. Emolumento minimo per invio
+3. Decisione in caso di materiali da imballaggio non conformi
+d. controlli per campionatura concernenti il rispetto delle
+esigenze dei materiali da imballaggio in legno non lavorato (art. 35), durante i quali sono state riscontrate violazioni dell’OSalV:
+1. Importo forfettario di trasferta
+
+6
+
 900
 
-Atti amministrativi secondo l’ordinanza del 27 ottobre 201032 sulla
-protezione dei vegetali:
-a. Rilascio di un passaporto fitosanitario
+Atti amministrativi secondo l’ordinanza del 31 ottobre
+201828 sulla salute dei vegetali (OSalV):
+a. controlli periodici delle condizioni di omologazione per
+il trattamento o la marcatura di legno, materiale da imballaggio e altri oggetti in legno (art. 91 cpv. 1):
+1. Importo forfettario di trasferta
+2. Esecuzione dei controlli
+
+28
+29
+
+1000–20 000
+
+b. sorveglianza di disseminazioni sperimentali, per mezza
+giornata e per persona
+
+RS 916.20
+RS 0.916.026.81
+
+100
+secondo il
+dispendio
+
+100
+secondo il
+dispendio
+
+100
+50
+200
+
+100
+
+O sugli emolumenti dell’UFAM
+
+814.014
+
+franchi
+
+2. Emolumento minimo per invio
+3. Decisione in caso di materiali da imballaggio non conformi
+e. riconoscimento delle stazioni di quarantena e delle strutture di confinamento (art. 53):
+1. Importo forfettario di trasferta
+2. Emolumento minimo
+3. Collaudo della stazione di quarantena, della struttura
+di confinamento o dell’azienda del destinatario autorizzato
+f. rilascio di un certificato fitosanitario di esportazione o di
+riesportazione come pure rilascio di un certificato di preesportazione (art 57, 58 e 59):
+1. Importo forfettario di trasferta
+2. Emolumento minimo
+3. Ulteriori accertamenti amministrativi e tecnici per
+completare la domanda
+4. Esecuzione dei controlli
+g. rilascio di un’autorizzazione eccezionale:
+1. per l’utilizzo di organismi da quarantena al di fuori di
+sistemi chiusi (art. 7 e 27 cpv. 2)
+2. per l’importazione di merci (art. 37)
+3. per il trasferimento di merci in zone protette (art. 42)
+4. per merci messe in commercio a scopo di ricerca e per
+la conservazione di risorse (art. 62)
+
+50
+200
+
+100
+50
+secondo il
+dispendio
+
+100
+50
+secondo il
+dispendio
+secondo il
+dispendio
+50
+50
+50
+50
+
+h. omologazione delle aziende che trattano o marcano
+legno, materiale da imballaggio e altri oggetti in legno
+(art. 89 e 90)
 
 50
 
-b. Rilascio di un certificato fitosanitario
+i. corrispondenza ufficiale relativa ai requisiti fitosanitari
 
 50
-
-c. Trattamento di una domanda d’importazione
-
-50
-
-d. Controllo alla frontiera per merci provenienti da Stati
-terzi:
-1. emolumento minimo per invio
-2. inoltre, per ogni invio parziale
-
-50
-10
 
 4.
 
-Controllo della gestione del materiale forestale di
-riproduzione secondo l’ordinanza del 30 novembre 199233
-sulle foreste
+Controllo della gestione del materiale forestale di riproduzione secondo l’ordinanza del 30 novembre 199230 sulle
+foreste
 
 200– 1 000
 
 5.
 
-Autorizzazioni secondo l’ordinanza del 29 febbraio 198834
+Autorizzazioni secondo l’ordinanza del 29 febbraio 198831
 sulla caccia
 
 500
 
-6.
+30
+31
 
-Autorizzazione per l’introduzione di pesci e gamberi non
-indigeni secondo l’ordinanza del 24 novembre 199335
-relativa alla legge federale sulla pesca
-
-500
-
-Sedute di informazione e di perfezionamento, per persona e
-per giorno
-
-200
-
-7.
-8.
-
-Atti amministrativi nel settore dell’idrologia (art. 57 della LF
-del 24 gen. 199136 sulla protezione delle acque, art. 13 della
-LF del 21 giu. 199137 sulla sistemazione dei corsi d’acqua e
-art. 26 dell’O del 2 nov. 199438 sulla sistemazione dei corsi
-d’acqua):
-
-8.1
-
-Fornitura di dati idrologici
-
-32
-33
-34
-35
-36
-37
-38
-
-6
-
-RS 916.20
 RS 921.01
 RS 922.01
-RS 923.01
-RS 814.20
-RS 721.100
-RS 721.100.1
 
-814.014
-
-O sugli emolumenti dell’UFAM
-
-franchi
-
-8.1.1
-
-In abbonamento
-Invio settimanale
-– registrazioni limnigrafiche
-– per ogni copia supplementare
-Invio mensile
-– emolumento di base
-Supplemento per
-– registrazioni limnigrafiche, delle temperature o NADUF
-– per ogni copia supplementare
-– per medie giornaliere o orarie o idrogrammi su supporti
-informatici
-Invio non appena disponibili dei risultati idrometrici
-– emolumento di base
-Supplemento per idrometria
-
-8.1.2
-
-8.1.3
-
-Invio senza abbonamento
-Emolumento di base per ordinazione
-Supplemento per
-– tabelle dei risultati P, Q, T, S
-– tabelle delle relazioni livello/portata,
-tabelle NADUF
-– risultati idrometrici
-– registrazioni limnigrafiche per mese
-(intero o iniziato)
-– registrazioni limnigrafiche, delle
-temperature o NADUF
-
-140
-96
-24
-12
-70
-15
-70
-
-per tabella
-
-3
-
-per tabella
-per misura
-
-6
-3
-
-per mese
-
-10
-
-per grafico
-
-3
-
-Invio di dati idrologici su supporti informatici o in forma
-grafica
-Emolumento di base per ordinazione
-Supplemento per stazione, parametro di misura e anno
-– per medie giornaliere, mensili o valori estremi
-
-100
-
-Supplemento per stazione, parametro di misura e mese
-– per medie orarie o idrogrammi
-Supplemento per statistiche dei valori estremi secondo la
-procedura standard
-– per ogni serie temporale
-Supplemento per analisi, grafici e tabulati speciali
-
-8.2
-
-540
-24
-
-Invio di dati dalle stazioni di misura
-Raccordo al sistema d’allarme-piena
-
-1
-1
-15
-secondo il
-dispendio
-
-secondo il
-dispendio
 7
 
 814.014
@@ -576,48 +497,98 @@ Protezione dell’equilibrio ecologico
 
 franchi
 
-Abbonamento per stazione e anno
-Autorizzazione per interrogazione telefonica dei dati di
-misura
-– digitale (con modem), per stazione e anno
-Uso in comune di stazioni di misura con apparecchiature del
-cliente e fornitura del segnale di misura
-– par stazione e anno
-8.3
+6.
 
-8.4
+Autorizzazione per l’introduzione di pesci e gamberi non
+indigeni secondo l’ordinanza del 24 novembre 199332 relativa alla legge federale sulla pesca
 
-Fornitura di previsioni dei livelli e delle portate
-Abbonamento annuale alle previsioni giornaliere per fax
-– per la trasmissione in Svizzera
-– per la trasmissione nei Paesi limitrofi
-Abbonamento annuale alle previsioni per fax trasmesse solo
-in caso di piena, a seconda delle esigenze del cliente
-Ordinazione di previsioni per fax per un periodo limitato nel
-tempo:
-– emolumento di base: per ordinazione
-– supplemento per previsione
+500
+
+7.
+
+Sedute di informazione e di perfezionamento, per persona e
+per giorno
+
+200
+
+8.
+
+Atti amministrativi nel settore dell’idrologia (art. 57 della LF
+del 24 gen. 199133 sulla protezione delle acque, art. 13 della
+LF del 21 giu. 199134 sulla sistemazione dei corsi d’acqua e
+art. 26 dell’O del 2 nov. 199435 sulla sistemazione dei corsi
+d’acqua):
+
+8.1
+
+Invio diretto di dati dalle stazioni di misura
+
+8.1.1
+
+Installazione del sistema di avvertimento di piena
+(una tantum)
+– se l’apparecchiatura è disponibile
+– se occorre installare l’apparecchiatura in loco
+
+500
+1500
+
+Sistema di avvertimento di piena: abbonamento per stazione
+e anno (inclusa la gestione di tre criteri di attivazione e di tre
+destinatari dell’avviso)
+
+800
+
+Uso in comune di stazioni di misura con apparecchiature
+del cliente e fornitura del segnale di misura
+– invio per stazione e anno per un sensore
+– ogni sensore supplementare, per stazione e anno
+
+1100
+500
+
+8.1.2
+
+8.1.3
+
+8.2
+
 Idrometrie
-Idrometria
-Supplemento per idrometria
+
+8.2.1
+
+Idrometria secondo il dispendio e supplemento
+per idrometria
 – equipaggiamento per idrometria, a seconda del metodo
 – analisi e foglio dei risultati, a seconda del metodo
+
+130–800
+160–450
+
+8.2.2
+
 Supplemento per giorno
-– rimorchio per taratura
+– rimorchio di misura completo
+
+200
+
+9.
+
+Esame della domanda di fideiussione secondo l’ordinanza
+del 30 novembre 201236 sul CO2
+
+3000
+
+32
+33
+34
+35
+36
 
 8
 
-800
-540
-1100
-
-3980
-4160
-300–1500
-100
-15
-secondo il
-dispendio
-130–800
-160–450
-200
+RS 923.01
+RS 814.20
+RS 721.100
+RS 721.100.1
+RS 641.711
