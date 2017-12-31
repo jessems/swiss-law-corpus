@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.28"
 title: "Verordnung über die Beteiligung der Versicherten an der Ausfinanzierung der St.Galler Pensionskasse"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.28/versions/1753/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.28/versions/2340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17195"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beteiligung der Versicherten an der Ausfinanzierung der 
 
 (AusfV)
 
-vom 05.11.2013 (Stand 01.01.2015)
+vom 05.11.2013 (Stand 01.01.2018)
 
 Die Regierung des Kantons St.Gallen
 
@@ -44,7 +44,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Versicherten nach Art. 1 dieses Erlasses leisten dem Kanton in den Jahren 2015 bis 2017 eine Rückerstattung von 1 Prozent ihres bei der St.Galler Pensionskasse versicherten Lohns.\*
 
-<sup>3</sup> Die Regierung legt durch Nachtrag zu diesem Erlass Höhe und Dauer der Beteiligung der Versicherten im Jahr 2018 fest.\*
+<sup>3</sup> Die Versicherten nach Art. 1 dieses Erlasses leisten dem Kanton in den Monaten Januar und Februar des Jahres 2018 eine Rückerstattung von 0,9 Prozent ihres bei der St.Galler Pensionskasse versicherten Lohns.\*
 
 ###### Art. 4 Vollzugsbeginn
 
@@ -60,6 +60,7 @@ nGS 2014-004
 | Art. 3, Abs. 1 | aufgehoben | 2014-060 | 14.10.2014 | 01.01.2015 |
 | Art. 3, Abs. 2 | eingefügt | 2014-060 | 14.10.2014 | 01.01.2015 |
 | Art. 3, Abs. 3 | eingefügt | 2014-060 | 14.10.2014 | 01.01.2015 |
+| Art. 3, Abs. 3 | geändert | 2018-003 | 05.12.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -69,6 +70,7 @@ nGS 2014-004
 | 14.10.2014 | 01.01.2015 | Art. 3, Abs. 1 | aufgehoben | 2014-060 |
 | 14.10.2014 | 01.01.2015 | Art. 3, Abs. 2 | eingefügt | 2014-060 |
 | 14.10.2014 | 01.01.2015 | Art. 3, Abs. 3 | eingefügt | 2014-060 |
+| 05.12.2017 | 01.01.2018 | Art. 3, Abs. 3 | geändert | 2018-003 |
 
 [^1]: sGS 864.1.
 [^2]: Abgekürzt AusfV. In Vollzug ab 1. Januar 2014.
