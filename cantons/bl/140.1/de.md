@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/13013/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/13015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Dekret
 zum Verwaltungsorganisationsgesetz *
-Vom 6. Juni 1983 (Stand 1. Januar 2016)
-
+Vom 6. Juni 1983 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 48 des Gesetzes vom 6. Juni 19831) über die Organisation des
 Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz), *
@@ -45,8 +44,7 @@ die Tätigkeiten der Dienststellen koordiniert.
 Verkehr mit anderen Behörden
 1
 Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons,
-mit den Departementen und den Ämtern des Bundes, mit gleichgestellten
-Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten, soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
+mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten, soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
 2
 Sie können diese Befugnisse an ihre Dienststellen abtreten.
 1) SGS 140, GS 28.436
@@ -174,9 +172,12 @@ GS 28.448
 140.1
 
 § 6
-Organisation und Befugnisse der Dienststellen
+Organisation und Zuständigkeiten der Dienstellen *
 1
-Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation und die Befugnisse der Dienststellen und ihrer Abteilungen.
+Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation der Dienstellen. *
+2
+Die Direktionen regeln in Reglementen die Zuständigkeiten der Dienststellen
+und ihrer Abteilungen. *
 
 3 Die Landeskanzlei
 § 7
@@ -217,10 +218,6 @@ Einteilung der Bezirksschreibereibezirke
 Der Bezirksschreibereibezirk Arlesheim mit Amtssitz in Arlesheim umfasst die
 Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen
 und Reinach.
-2
-Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die
-Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen, Oberwil,
-Schönenbuch und Therwil.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -228,20 +225,25 @@ GS 28.448
 140.1
 
 5
-3
 
+Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die
+Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen, Oberwil,
+Schönenbuch und Therwil.
+3
 Die Bezirksschreibereibezirke Liestal, Sissach und Waldenburg umfassen die
 Gemeinden ihrer Verwaltungsbezirke.
+2
 
 5 Schlussbestimmungen
 § 12
 Information bei Änderungen der Organisation
 1
 Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig zu benachrichtigen.
-§ 12a * Genehmigung von Gemeindereglementen
+§ 12a * Übertragung der Genehmigungsbefugnis *
 1
 Der Regierungsrat kann durch Verordnung die Befugnis zur Genehmigung
-von Gemeindereglementen den Direktionen übertragen.
+von kommunalen Reglementen sowie von kommunalen und interkommunalen
+Verträgen mit reglementswesentlichem Inhalt den Direktionen übertragen. *
 § 12b *
 1
 Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat,
@@ -249,7 +251,7 @@ wo erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortko
 § 13
 Änderung bisherigen Rechts
 1
-Die Vollziehungsverordnung vom 29. Mai 19331) zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...2)
+Die Vollziehungsverordnung vom 29. Mai 1933 1) zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose wird wie folgt geändert: ... 2)
 § 14
 Aufhebung bisherigen Rechts
 1
@@ -558,6 +560,76 @@ Inhalt geändert
 
 GS 2015.068
 
+01.06.2017
+
+01.01.2018
+
+§ 12a
+
+Titel geändert
+
+GS 2017.033
+
+01.06.2017
+
+01.01.2018
+
+§ 12a Abs. 1
+
+geändert
+
+GS 2017.033
+
+01.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.033
+
+01.06.2017
+
+01.01.2018
+
+§6
+
+Titel geändert
+
+GS 2017.065
+
+01.06.2017
+
+01.01.2018
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2017.065
+
+01.06.2017
+
+01.01.2018
+
+§ 6 Abs. 2
+
+eingefügt
+
+GS 2017.065
+
+01.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.065
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -797,6 +869,36 @@ geändert
 
 GS 34.257
 
+§6
+
+01.06.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.065
+
+§ 6 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.065
+
+§ 6 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.065
+
 § 12a
 
 09.09.1985
@@ -806,6 +908,26 @@ GS 34.257
 eingefügt
 
 GS 29.87
+
+§ 12a
+
+01.06.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.033
+
+§ 12a Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.033
 
 § 12b
 
@@ -847,6 +969,26 @@ Inhalt geändert
 
 GS 2015.068
 
+Anhang 1
+
+01.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.033
+
+Anhang 1
+
+01.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.065
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -885,6 +1027,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+01.06.2017
+
+2017.065
+
+01.01.2018
+
+LRV 2015-435
+
+01.06.2017
+
+2017.033
+
+01.01.2018
+
+LRV 2015-068 / 2016-136
 
 12.11.2015
 
@@ -997,6 +1155,9 @@ Traktandum 8
 
 Traktandum 15
 
+Im Zusammenhang mit dem Finanzkontrollgesetz
+
+2
 20.09.2001
 
 34.257
@@ -1013,9 +1174,6 @@ Traktandum 5
 
 Nicht online verfügbar
 
-Im Zusammenhang mit dem Finanzkontrollgesetz
-
-2
 31.01.1994
 
 31.632
