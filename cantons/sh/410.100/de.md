@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/72189/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/72192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "pdf"
 ---
@@ -40,24 +40,26 @@ Grundlagen für die spätere Berufsausbildung und das Leben in der
 Familie.
 4 In der praktisch-körperlichen Erziehung fördert sie die Gewandtheit
 und Gesundheit sowie die handwerklichen Anlagen der Schüler.
-5 Mit der musisch-schöpferischen Erziehung weckt die Schule Interesse und Verständnis für die künstlerischen Werte und Aussagen,
 
 Amtsblatt 1981 S. 829; Rechtsbuch 1964, Nr. 53.
 Schaffhauser Rechtsbuch 1997
 
 1/2015
 
+1
+
 410.100
 
 Schulgesetz
 
+5 Mit der musisch-schöpferischen Erziehung weckt die Schule Interesse und Verständnis für die künstlerischen Werte und Aussagen,
 fördert und erweitert sie die Kräfte der Fantasie und die individuellen
 Ausdrucksmöglichkeiten.
 
+Art. 4
 Die öffentlichen
 Schulen
 
-Art. 4
 Als öffentliche Schulen im Sinne des Schulgesetzes gelten:
 a) der Kindergarten
 b) die Primarschule (inkl. Sonderklassen)
@@ -69,20 +71,20 @@ f) die Pädagogische Hochschule. 38)
 die Berufsbildung 2) durch besondere gesetzliche Erlasse 3) geregelt.
 3 Der Begriff Sekundarstufe I wird dem Begriff Orientierungsschule
 gleichgestellt. 60)
-1
 
-Art. 5
 Schulträger
 
 Als Schulträger gilt das Gemeinwesen, das für die Einrichtung und
 die Führung der Schulen nach den gesetzlichen Bestimmungen verantwortlich ist.
-2 Schulträger des Kindergartens und der Primarschule sind die Gemeinden.
+2
+Schulträger des Kindergartens und der Primarschule sind die Gemeinden.
 3 Schulträger der Orientierungsschule und der Sonderklassen sind
 die Schulortsgemeinden. Das Einzugsgebiet der Schulortsgemeinde
 ist der Schulkreis. Die Gemeinden des Schulkreises können sich zur
 Einrichtung und Führung einer gemeinsamen Schule zusammenschliessen.
 4 Schulträger der Kantonsschule ist der Kanton.
-5 Schulträger der Sonderschulen im Sinne von Art. 52a dieses Gesetzes ist der Kanton. 44)
+5
+Schulträger der Sonderschulen im Sinne von Art. 52a dieses Gesetzes ist der Kanton. 44)
 6 Schulträger der Pädagogischen Hochschule, welche in Zusammenarbeit mit der Pädagogischen Hochschule Zürich geführt wird,
 ist der Kanton. 38)
 
@@ -92,6 +94,9 @@ Die Schulkreise werden auf Antrag des Erziehungsrates durch den
 Regierungsrat festgelegt 4). Die Gemeinden sind anzuhören.
 2 Der Regierungsrat regelt die Verhältnisse zwischen den Gemeinden eines Schulkreises durch Verordnung.
 
+1
+
+Art. 5
 1
 
 Art. 6
@@ -388,8 +393,7 @@ Lehrpläne
 
 Lehrfächer, Lehrpläne, Lehrmittel und Stundentafeln werden durch
 Verordnung des Erziehungsrates bestimmt. 14)
-2
-Die Lehrpläne sind so zu gestalten, dass:
+2 Die Lehrpläne sind so zu gestalten, dass:
 a) Bildungswerte und Ausbildungsziele eine Ganzheit bilden,
 b) sie dem Entwicklungsstand der Schüler gerecht werden,
 c) die Lehrstoffe grundlegend und exemplarisch sind und der Welt,
@@ -399,32 +403,33 @@ körperlicher Förderung besteht,
 e) Bildungsgänge möglichst lange offen bleiben,
 f) sie innerhalb der einzelnen Schulstufen und bis zu den verschiedenen Schulabschlüssen auch der weiterführenden Schulen
 eine Einheit bilden.
+g) während der Primarschule und der Orientierungsschule gesamthaft nicht weniger als 259 Pflichtlektionen angeboten werden. 66)
 3 Für Knaben und Mädchen ist die gleiche Ausbildung anzubieten. 15)
+
+Art. 21
+1
+
+Art. 22
 
 Lehrverfahren
 
+8
+
+1
+
+Art. 23
 Die Lehrverfahren müssen darauf ausgerichtet sein, dass
 a) die Schüler zu selbständigem Lernen angeleitet werden,
 b) sinnvolle Beweggründe zum Lernen entstehen,
 c) die Förderung verschiedenartiger Lernfähigkeit möglich ist.
-2 Der Unterricht kann erteilt werden:
+2
+Der Unterricht kann erteilt werden:
 a) als Unterricht in der ganzen Klasse,
 b) in Abteilungen einer Klasse,
 c) als Gruppenunterricht,
 d) als abteilungsübergreifender Unterricht,
 e) als klassenübergreifender Unterricht,
 f) als fächerübergreifender Unterricht.
-
-Art. 21
-1
-
-Art. 22
-1
-
-Art. 23
-
-8
-
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -659,7 +664,8 @@ Schultypen
 Die Abteilungen der Kantonsschule Schaffhausen sind: 54)
 a) die Maturitätsschule,
 b) die Fachmittelschule.
-2 Durch Dekret des Kantonsrates 48) können an der Kantonsschule
+2
+Durch Dekret des Kantonsrates 48) können an der Kantonsschule
 weitere Abteilungen eingerichtet oder bestehende ganz oder vorübergehend aufgehoben werden. 39)
 3 Der Kantonsrat 48) regelt durch Dekret 11) die Organisation, die
 Dauer und die Aufnahmebedingungen an der Kantonsschule. Einzelheiten regelt der Regierungsrat durch Verordnung.
@@ -677,6 +683,7 @@ Art. 49
 Die Schüler der Kantonsschule sind berechtigt, sich in einer Schü- Schülerlerorganisation zusammenzuschliessen. Die Stellung, die Rechte organisation
 und die Pflichten der Schülerorganisation werden durch Verordnung
 der Aufsichtskommission der Kantonsschule festgelegt.
+
 Schaffhauser Rechtsbuch 1997
 
 1/2018
@@ -1404,6 +1411,8 @@ Leistungsvereinbarung zustande gekommen ist (Übergangsbestimmung gemäss G vom 
 1. August 2017 (Amtsblatt 2016, S. 2027, Amtsblatt 2017, S. 560).
 65) Eingefügt durch G vom 12. Dezember 2016, in Kraft getreten am
 1. August 2017 (Amtsblatt 2016, S. 2027, Amtsblatt 2017, S. 560).
+66) Fassung gemäss G vom 24. September 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, S. 1763, 1764).
 
 28
 
