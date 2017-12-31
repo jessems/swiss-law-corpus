@@ -4,25 +4,25 @@ sr: "412.101.221.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/422"
 title: "Ordonnance du SEFRI du 5 mai 2009 sur la formation professionnelle initiale de cuisinière/cuisinier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/422/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-422-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/422/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-422-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.06
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Cuisinière/Cuisinier avec <br>certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale de cuisinière/cuisinier avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 5 mai 2009 (Etat le 1<sup>er</sup> janvier 2013)
+du 5 mai 2009 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 79007 | Cuisinière CFC/Cuisinier CFC Köchin EFZ/Koch EFZ Cuoca AFC/Cuoco AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, profil de la profession et durée
 
@@ -85,11 +85,17 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -140,7 +146,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 12 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -210,7 +216,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 7 à 8 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, la littérature spécialisée et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 - [tab] <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
 ###### Art. 20 Conditions de réussite, calcul et pondération des notes
@@ -283,7 +289,7 @@ La Commission suisse pour le développement professionnel et la qualité (commis
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^6]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^9]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -300,8 +306,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 23 février 1996 concernant l’apprentissage et l’examen de fin d’apprentissage de cuisinier qualifié[^7];
-- b. le programme d’enseignement professionnel du 23 février 1996 pour les cuisiniers qualifiés[^8].
+- a. le règlement du 23 février 1996 concernant l’apprentissage et l’examen de fin d’apprentissage de cuisinier qualifié[^10];
+- b. le programme d’enseignement professionnel du 23 février 1996 pour les cuisiniers qualifiés[^11].
 
 <sup>2</sup> L’approbation du règlement du 30 décembre 1987 concernant les cours d’introduction pour les cuisiniers qualifiés est révoquée.
 
@@ -317,11 +323,14 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 17 à 23) entrent en vigueur le 1<sup>er</sup> janvier 2013.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: RS 172.31
-[^7]: FF 1996 II 539
-[^8]: FF 1996 II 539
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 75 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 75 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: RS 172.31
+[^10]: FF 1996 II 539
+[^11]: FF 1996 II 539
