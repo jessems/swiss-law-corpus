@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/71486/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/71491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ q) Alimenteninkassohilfe und -bevorschussung 51).
 Amtsblatt 1986, S. 435.
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 1
 
@@ -63,24 +63,23 @@ Organisationsverordnung
 2
 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
-a) Sekretariat (mit Gesundheitsamt und Koordinationsstelle für
-Umweltschutz)
+a) Sekretariat (mit Veterinäramt und Koordinationsstelle für Umweltschutz) 57)
 b) Migrationsamt und Passbüro 31)
 c) Interkantonales Labor 36)
-d) ... 17)
+d) Gesundheitsamt (mit Kantonsärztlichem Dienst) 57)
 e) ... 17)
 f) ... 12)
 g) Sozialamt
 h) Sozialversicherungsamt
 3 Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen zugeordnet. 18)
 
+§ 2 23)
 Erziehungsdepartement
 
 2
 
-§ 2 23)
-1
-Der Aufgabenbereich des Erziehungsdepartementes umfasst:
+1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
+
 a) Kindergarten / Vorschule
 b) Primarschule, Schulen der Sekundarstufe I
 c) Sonderpädagogik
@@ -105,19 +104,21 @@ c) Mittelschul- und Berufsbildung
 d) Berufsbildungszentrum BBZ mit höheren Fachschulen
 e) Kantonsschule
 f) Pädagogische Hochschule
+
 Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
 172.101
 
-g) Sport (mit Inspektorat für den Sport)
+g) Dienststelle Sport, Familie und Jugend (mit Inspektorat für den
+Sport) 56)
 3 Ausserdem werden dem Erziehungsdepartement die Fachstelle
 für Kulturfragen und die Schaffhauser Sonderschulen sowie mit
 privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen Verbandes zugeordnet. 33)
 § 3 3)
-BauDer Aufgabenbereich des Baudepartementes umfasst:
-departement
+1 Der Aufgabenbereich des Baudepartementes umfasst:
+Baudepartement
 a) Hochbau
 b) Tiefbau (inkl. Nationalstrassen)
 c) Strassenverkehr und Schifffahrt
@@ -136,29 +137,24 @@ a) Sekretariat (mit Rechtsdienst und Energiefachstelle) 46)
 b) … 47)
 c) … 24)
 d) Planungs- und Naturschutzamt (mit Bauinspektorat) 35)
-e) Tiefbauamt
+e) Tiefbau Schaffhausen 57)
 f) Strassenverkehrs- und Schifffahrtsamt
 g) Hochbauamt 49)
 h) Kantonsforstamt
 i) Koordinationsstelle öffentlicher Verkehr 7)
 j) Amt für Denkmalpflege und Archäologie 50)
-3
-Dem Baudepartement werden zugeordnet: 7)
+3 Dem Baudepartement werden zugeordnet: 7)
 a) Elektrizitätswerk des Kantons Schaffhausen AG
 b) Regionale Verkehrsbetriebe Schaffhausen RVSH
-1
-
 § 4 3)
-1
-Der Aufgabenbereich des Volkswirtschaftsdepartementes um- Volkswirtschaftsdepartement
+1 Der Aufgabenbereich des Volkswirtschaftsdepartementes um- Volkswirtschaftsdepartement
 fasst:
 a) Industrie, Gewerbe und Arbeit
 b) Wirtschaftsförderung
 c) Landwirtschaft
-
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 3
 
@@ -204,15 +200,16 @@ b) … 27)
 c) Bauernkreditkasse
 d) Aufsichtsstelle über den Datenschutz
 e) Wirtschaftsförderungsstelle
-
 Finanzdepartement
 
 4
 
 § 5 3)
-1 Der Aufgabenbereich des Finanzdepartementes umfasst:
+Der Aufgabenbereich des Finanzdepartementes umfasst:
 a) Finanzverwaltung
 b) Finanzkontrolle
+1
+
 Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
@@ -380,7 +377,7 @@ am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 1. Januar 2014 (Amtsblatt 2013, S. 1801).
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 7
 
@@ -410,6 +407,10 @@ am 1. Januar 2017 (Amtsblatt 2016, S. 2019).
 1. Januar 2017 (Amtsblatt 2017, S. 58).
 55) Aufgehoben durch RRB vom 10. Januar 2017, in Kraft getreten am
 1. Januar 2017 (Amtsblatt 2017, S. 58).
+56) Fassung gemäss RRB vom 14. November 2017, in Kraft getreten
+am 1. Januar 2018 (Amtsblatt 2017, S. 1814).
+57) Fassung gemäss RRB vom 19. Dezember 2017, in Kraft getreten
+am 1. Januar 2018 (Amtsblatt 2017, S. 2054).
 
 8
 
