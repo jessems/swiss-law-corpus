@@ -3,110 +3,66 @@ jurisdiction: "LU"
 number: "203"
 title: "Kantonale Verordnung über die Adoption"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/56105/de"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/203/versions/3189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10564"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 203
-Kantonale Verordnung
-über die Adoption
-vom 18. März 2014 (Stand 1. Juli 2014)
+203
+
+Kantonale Verordnung<br>über die Adoption
+
+vom 18.03.2014 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 5 Unterabsatz d und 98 Absatz 2c des Einführungsgesetzes zum
-Schweizerischen Zivilgesetzbuch vom 20. November 20001,
+
+gestützt auf die §§ 5 Unterabsatz d und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-§ 1
+###### § 1 Zuständigkeit
 
-Zuständigkeit
-Das Justiz- und Sicherheitsdepartement ist zuständig für Entscheide über Adoptionen
-und für Auskünfte über die Personalien der leiblichen Eltern gemäss Artikel 268c des
-Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 2.
-1
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für Entscheide über Adoptionen und für Auskünfte über die leiblichen Eltern, über deren direkte Nachkommen sowie über das Kind gemäss Artikel 268d des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^2]. \*
 
-§ 2
+<sup>2</sup> Es unterstützt die leiblichen Eltern, deren Nachkommen sowie das Kind auf Wunsch beratend (Art. 268d Abs. 4 ZGB). Es kann dafür geeignete Fachpersonen oder Fachstellen beiziehen. \*
 
-Abklärung des Sachverhalts
-Das Justiz- und Sicherheitsdepartement zieht für die Abklärungen die Gemeinde, in
-welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen
-bei.
-1
+###### § 2 Abklärung des Sachverhalts
 
-2
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement zieht für die Abklärungen die Gemeinde, in welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen bei.
 
-Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden des Departementes. Sie wird für ihre Mitarbeit angemessen entschädigt,
-sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
+<sup>2</sup> Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden des Departementes. Sie wird für ihre Mitarbeit angemessen entschädigt. \*
 
-§ 3
-1
+###### § 3 Aufhebung eines Erlasses
 
-1
-2
-3
+<sup>1</sup> Die Verordnung über die Adoption vom 25. September 2001[^3] wird aufgehoben.
 
-*
+###### § 4 Inkrafttreten
 
-Aufhebung eines Erlasses
-
-Die Verordnung über die Adoption vom 25. September 20013 wird aufgehoben.
-
-SRL Nr. 200
-SR 210
-G 2001 446 (SRL Nr. 203)
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Die Verordnung tritt am 1. Juli 2014 in Kraft. Sie ist zu veröffentlichen.
 
 G 2014 176
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 203
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 18.03.2014 | 01.07.2014 | Erstfassung | G 2014 176 |
+| § 1 Abs. 1 | 21.11.2017 | 01.01.2018 | geändert | G 2017-107 |
+| § 1 Abs. 2 | 21.11.2017 | 01.01.2018 | eingefügt | G 2017-107 |
+| § 2 Abs. 2 | 21.11.2017 | 01.01.2018 | geändert | G 2017-107 |
 
-§ 4
-1
+# Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten
-Die Verordnung tritt am 1. Juli 2014 in Kraft. Sie ist zu veröffentlichen.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 18.03.2014 | 01.07.2014 | Erlass | Erstfassung | G 2014 176 |
+| 21.11.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | G 2017-107 |
+| 21.11.2017 | 01.01.2018 | § 1 Abs. 2 | eingefügt | G 2017-107 |
+| 21.11.2017 | 01.01.2018 | § 2 Abs. 2 | geändert | G 2017-107 |
 
-Nr. 203
-
-3
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-18.03.2014
-
-Inkrafttreten
-01.07.2014
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2014 176
-
-4
-
-Nr. 203
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-18.03.2014
-
-Inkrafttreten
-01.07.2014
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2014 176
+[^1]: SRL Nr. 200
+[^2]: SR 210
+[^3]: G 2001 446 (SRL Nr. 203)
