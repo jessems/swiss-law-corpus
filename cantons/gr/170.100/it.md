@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/191392/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50261/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Legge sul Gran Consiglio (LGC)
 del 8 dicembre 2005 (stato 1 gennaio 2017)
 
-Il Gran Consiglio del Cantone dei Grigioni1),
+Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione cantonale2);
 visto il rapporto della Conferenza dei presidenti del 19 settembre 2005,
 decide:
@@ -75,7 +75,7 @@ deputati, ma al massimo dieci supplenti. *
 Art. 5
 Ricorsi contro elezioni
 1
-La Segreteria del Gran Consiglio sottopone immediatamente al presidente dell'ufficio elettorale per parere il ricorso pervenuto alla Cancelleria dello Stato, ordina se
+La Segreteria del Gran Consiglio sottopone immediatamente al presidente dell'uffi cio elettorale per parere il ricorso pervenuto alla Cancelleria dello Stato, ordina se
 necessario ulteriori accertamenti e presenta gli atti alla Commissione di giustizia e
 sicurezza.
 2
@@ -277,7 +277,7 @@ delle frazioni per i lavori di segretariato e di preparazione degli affari del G
 
 170.100
 3. Diritti d'informazione e segreto d'ufficio
-3.1. MEMBRI DEL GRAN CONSIGLIO
+3.1. MEMBRI DEL GRAN CONSILIO
 Art. 26
 Diritto all'informazione e alla visione degli atti
 1
@@ -410,7 +410,7 @@ interrogare quali testimoni persone dell'Amministrazione;
 b)
 consultare informatori;
 c)
-richiedere informazioni verbali o scritte ad uffici, membri delle autorità e persone dell'Amministrazione;
+richiedere informazioni verbali o scritte ad uffici, membri delle autorità e per sone dell'Amministrazione;
 d)
 consultare esperti;
 e)
@@ -418,7 +418,7 @@ esigere la consegna di tutti gli atti ufficiali necessari all'adempimento del pr
 f)
 effettuare sopralluoghi.
 2
-Per quanto concerne l'audizione di testimoni fanno stato per analogia le disposizioni del codice di procedura civile1).
+Per quanto concerne l'audizione di testimoni fanno stato per analogia le disposizioni del codice di procedura civile 1).
 
 3.3. SEGRETO D'UFFICIO
 Art. 36
@@ -473,7 +473,7 @@ Se per motivi legali di ricusa non è più raggiunta la metà dei membri, il Gra
 Art. 42
 Obbligo di presenza
 1
-I membri sono tenuti a partecipare regolarmente alle sedute. Gli impedimenti vanno annunciati al presidente.
+I membri sono tenuti a partecipare regolarmente alle sedute. Gli impedimenti van no annunciati al presidente.
 Art. 43
 Ricusa
 1
@@ -556,7 +556,7 @@ Proposta di decreto diretto
 Con la proposta di decreto diretto si può esigere che il Gran Consiglio prenda una
 decisione nei limiti della propria competenza.
 2
-Oggetto di una simile proposta può essere in particolare l'esercizio dei diritti federali di partecipazione.
+Oggetto di una simile proposta può essere in particolare l'esercizio dei diritti fede rali di partecipazione.
 Art. 51
 Iniziativa parlamentare
 1
@@ -640,7 +640,7 @@ Esse devono essere sottoscritte da almeno 25 membri del Gran Consiglio.
 Art. 60
 Principio
 1
-Il Gran Consiglio ed il Governo cooperano nelle pianificazioni politiche e strategiche.
+Il Gran Consiglio ed il Governo cooperano nelle pianificazioni politiche e strategi che.
 2
 Le basi vengono elaborate e utilizzate in comune e le pianificazioni vengono coordinate dal punto di vista del contenuto.
 3
@@ -1145,9 +1145,9 @@ Rimando AGS
 170.100-A1
 
 Allegato 1: art. 1 cpv. 2
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2018)
 
-I comuni sono attribuiti ai circondari elettorali come segue1:
+I comuni sono attribuiti ai circondari elettorali come segue 1:
 Circondario elettorale
 Alvaschein
 Avers
@@ -1202,7 +1202,7 @@ Luzein
 Fläsch, Jenins, Maienfeld, Malans
 Lostallo, Mesocco, Soazza
 Bever, Celerina/Schlarigna, Madulain,
-Pontresina, La Punt Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
+Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
 Silvaplana, Zuoz
 Poschiavo
 
@@ -1233,12 +1233,12 @@ Val Müstair
 
 Samnaun, Valsot
 Bonaduz, Domat/Ems, Rhäzüns
-Rheinwald, Sufers
+Hinterrhein, Nufenen, Splügen, Sufers
 Cama, Grono, Roveredo, San Vittore
 Breil/Brigels
 Safiental
 Andeer, Casti-Wergenstein, Donat, Ferrera, Lohn, Mathon, Rongellen, ZillisReischen
-Arosa
+Arosa, Maladers
 Grüsch, Schiers
 Seewis
 Scuol
