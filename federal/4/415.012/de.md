@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Verordnung des VBS vom 3. August 2012 über die Eidgenössische Hochschule für Sport Magglingen (EHSM-Verordnung, EHSM-V)"
 short: "EHSM-V"
 lang: "de"
-version: "2016-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160503-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des VBS
 über die Eidgenössische Hochschule für Sport Magglingen
 (EHSM-Verordnung, EHSM-V)
-vom 3. August 2012 (Stand am 3. Mai 2016)
+vom 3. August 2012 (Stand am 1. Januar 2018)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -984,6 +984,16 @@ Art. 47a31
 Weitere Ausbildungsgänge
 
 Die EHSM kann die folgenden weiteren Ausbildungsgänge anbieten:
+
+26
+27
+28
+29
+30
+31
+
+14
+
 a.
 
 Ausbildung von Studierenden an pädagogischen Hochschulen oder von Studierenden eines sportwissenschaftlichen Studiengangs oder einer verwandten Disziplin an universitären Hochschulen in einzelnen Sportfächern;
@@ -998,22 +1008,6 @@ c.
 Weiterbildungslehrgänge für Sportleiterinnen und Sportleiter im Bereich
 Ausbildung der Ausbildenden, namentlich solche, die zum Zertifikat des
 Schweizerischen Verbandes für Weiterbildung führen.
-
-4. Kapitel: Gebühren
-Art. 48
-1 Für
-
-die Studiengänge an der EHSM sowie die Lehrgänge der Trainerbildung
-werden Gebühren erhoben.
-
-26
-27
-28
-29
-30
-31
-
-14
 
 Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
 (AS 2016 939).
@@ -1031,6 +1025,11 @@ EHSM-Verordnung
 
 415.012
 
+4. Kapitel: Gebühren
+Art. 48
+1 Für die Studien- und Ausbildungsgänge, Kurse und Kompetenznachweise an der
+
+EHSM sowie für die Lehrgänge der Trainerbildung werden Gebühren nach Anhang 3 erhoben.32
 2 Die Nichtbezahlung oder die nach erfolgter Mahnung verspätete Bezahlung einer
 
 Gebühr, führt zum Ausschluss von sämtlichen Lehrveranstaltungen und Kompetenznachweisen im betreffenden Semester.
@@ -1046,20 +1045,20 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-die Verordnung vom 1. Juni 197832 über Turnen und Sport an Berufsschulen;
+die Verordnung vom 1. Juni 197833 über Turnen und Sport an Berufsschulen;
 
 2.
 
-die Verordnung vom 11. Dezember 198733 über die Mindestanforderungen
+die Verordnung vom 11. Dezember 198734 über die Mindestanforderungen
 an Prüfungen für die eidgenössischen Turn- und Sportlehrerdiplome I und II;
 
 3.
 
-die Verordnung vom 21. Januar 199234 über Entschädigungen an Fortbildungskurse für Turn- und Sportunterricht.
+die Verordnung vom 21. Januar 199235 über Entschädigungen an Fortbildungskurse für Turn- und Sportunterricht.
 
 4.
 
-die Verordnung des VBS vom 14. Januar 200535 über die Bachelor- und
+die Verordnung des VBS vom 14. Januar 200536 über die Bachelor- und
 Masterstudiengänge Sport an der Eidgenössischen Hochschule für Sport.
 
 Art. 50
@@ -1072,13 +1071,6 @@ Jahre 1999 erworben haben, können den bisherigen Fachhochschultitel «Sportlehr
 Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Berufspraxis im Bereich Sport ausweisen können. Sie sind berechtigt, den Titel «Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sport» oder
 «Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sports»
 zu führen.
-2 Bis zum Inkrafttreten des Hochschulförderungs- und Koordinationsgesetzes vom
-
-30. September 201136 werden die Diplome der Studiengänge gemeinsam durch die
-EHSM und die Berner Fachhochschule ausgestellt.
-3 Für Personen, die bei Inkrafttreten dieser Verordnung ihr Studium bereits auf-
-
-genommen haben, gilt das bisherige Recht; für Personen, die ihr Studium im Wintersemester 2012/2013 aufnehmen, gilt in jedem Fall die vorliegende Verordnung.
 
 32
 33
@@ -1086,11 +1078,12 @@ genommen haben, gilt das bisherige Recht; für Personen, die ihr Studium im Wint
 35
 36
 
+Fassung gemäss Ziff. I der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7379).
 [AS 1978 1240, 1998 1833 Art. 2 Bst. p]
 [AS 1988 243, 1996 3113]
 [AS 1992 492, 1996 3114]
 [AS 2005 487, 2006 4787 Ziff. II, 2007 4299, 2010 3869]
-BBl 2011 7455
 
 15
 
@@ -1098,9 +1091,16 @@ BBl 2011 7455
 
 Sport und Bewegung
 
-4 Für Personen, die bei Inkrafttreten der Änderung vom 12. März 201637 dieser
+2 Bis zum Inkrafttreten des Hochschulförderungs- und Koordinationsgesetzes vom
+
+30. September 201137 werden die Diplome der Studiengänge gemeinsam durch die
+EHSM und die Berner Fachhochschule ausgestellt.
+3 Für Personen, die bei Inkrafttreten dieser Verordnung ihr Studium bereits auf-
+
+genommen haben, gilt das bisherige Recht; für Personen, die ihr Studium im Wintersemester 2012/2013 aufnehmen, gilt in jedem Fall die vorliegende Verordnung.
+4 Für Personen, die bei Inkrafttreten der Änderung vom 12. März 201638 dieser
 Verordnung bereits einen Studiengang begonnen haben, gilt für diesen Studiengang
-das Recht, das bei Beginn des Studiengangs Gültigkeit hatte.38
+das Recht, das bei Beginn des Studiengangs Gültigkeit hatte.39
 
 Art. 51
 
@@ -1110,9 +1110,11 @@ Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
 37
 38
+39
 
 16
 
+BBl 2011 7455
 AS 2016 939
 Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
 (AS 2016 939).
@@ -1120,7 +1122,7 @@ Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. Apri
 EHSM-Verordnung
 
 415.012
-Anhang 139
+Anhang 140
 (Art. 24 Abs. 1)
 
 Studieninhalte des Bachelorstudiengangs
@@ -1183,7 +1185,7 @@ C.
 Vertiefung Sportmanagement
 «Sportmanagement» mit Kursen zu Führung und Organisation, zum Marketing, zu Sportevents und zu Sportanlagen.
 
-39
+40
 
 Fassung gemäss Ziff. II der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
 (AS 2016 939).
@@ -1194,7 +1196,7 @@ Fassung gemäss Ziff. II der V der VBS vom 12. März 2016, in Kraft seit 1. Apri
 
 Sport und Bewegung
 
-Anhang 240
+Anhang 241
 (Art. 24 Abs. 2)
 
 Studieninhalte des Masterstudiengangs
@@ -1265,9 +1267,97 @@ Sporteventmanagement;
 
 «Praktikum» mit einem Praktikum in Sportmanagement.
 
-40
+41
 
 18
 
 Fassung gemäss Ziff. II der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
 (AS 2016 939).
+
+415.012
+
+EHSM-Verordnung
+
+Anhang 342
+(Art. 48 Abs. 1)
+
+Gebühren
+Gebühren in Franken
+
+Einheit
+
+Anmeldung zur Eignungsabklärung Bachelorstudiengang der EHSM
+
+100
+
+Anmeldung zum Masterstudiengang und
+zu Nachdiplomstudiengängen der EHSM
+
+100
+
+Semestergebühr EHSM (Bachelor- und Masterstudiengänge)
+
+900
+
+Anmeldung als Hörerin oder Hörer zu Lehrveranstaltungen der EHSM
+
+100
+
+je ECTS-Punkt
+
+Nachdiplomstudiengänge CAS, DAS, MAS
+(auf der Grundlage der Kosten- und Leistungsrechnung)
+
+600–1000
+
+je ECTS-Punkt
+
+Prüfungsgebühr in Studiengängen der EHSM
+
+100
+
+je Studiengang
+
+Abmeldung von oder Nichterscheinen an Prüfungen und Kompetenznachweisen in Studien- und
+Ausbildungsgängen der EHSM
+
+50
+
+Äquivalenzprüfung von Hochschuldiplomen
+
+50
+
+je Diplom
+
+50–250
+
+je Kurstag
+
+250
+
+je Diplom
+
+50–250
+
+je Kurstag
+
+Kurse und Module der Trainerbildung
+Äquivalenzprüfung von ausländischen Diplomen
+der Trainerbildung
+Übrige Aus- und Weiterbildungsangebote
+(je nach Umfang und Aufwand)
+
+42
+
+je Studiengang
+
+Eingefügt durch Ziff. II der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7379).
+
+19
+
+415.012
+
+20
+
+Sport und Bewegung
