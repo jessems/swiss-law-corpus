@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/111153/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/111158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Steuerung von Finanzen und Leistungen (FLV)
-vom 03.12.2003 (Stand 01.01.2017)
+vom 03.12.2003 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 77 des Gesetzes vom 26. März 2002 über die Steuerung
@@ -40,12 +40,13 @@ Die Rechnungslegung erfolgt nach dem Harmonisierten Rechnungslegungsmodell 2 (HR
 Art. 1b *
 Abweichungen zu IPSAS
 1
-Die wesentlichen Abweichungen zu IPSAS und den Grundsätzen der Rechnungslegung gemäss Artikel 5 Absatz 2 FLG sind
-a
+Die wesentlichen Abweichungen zu HRM2/IPSAS und den Grundsätzen der
+Rechnungslegung gemäss Artikel 5 Absatz 2 FLG sind *
+a*
 
 1)
 
-Verzicht auf die Periodengerechtigkeit bei den Steuern (Steuerabgrenzungsprinzip),
+Steuererträge werden mindestens nach dem Steuer-Soll-Prinzip abgegrenzt (IPSAS 23),
 
 BSG 620.0
 BSG 152.01
@@ -59,46 +60,69 @@ BSG 620.0
 
 2
 
-b
+b*
 
 Verzicht auf die Vollkonsolidierung der Mehrheitsbeteiligungen und der
-Arbeitslosenkasse sowie der Arbeitsvermittlung (ALK/RAV),
-c
-Bewertung der Beteiligungen nicht mit den Eigenkapitalwerten, sondern
-zu Anschaffungs- oder Verkehrswerten,
-d
-Verwendung von Swiss GAAP FER (Swiss Generally Accepted Accounting Principles der Stiftung für Fachempfehlungen zur Rechnungslegung)
-für die Bilanzierung von Vorsorgeverpflichtungen,
-e
-Verzicht auf die Führung von Aufwertungsreserven, ausgenommen die
+Arbeitslosenkasse sowie der Arbeitsvermittlung (ALK/RAV) (IPSAS 6,
+HRM2 Nr. 13),
+c * Bewertung der Beteiligungen nicht mit den Eigenkapitalwerten, sondern
+zu Anschaffungs- oder Verkehrswerten (IPSAS 7),
+d * Verwendung von Swiss GAAP FER (Swiss Generally Accepted Accounting Principles der Stiftung für Fachempfehlungen zur Rechnungslegung)
+für die Bewertung von Vorsorgeverpflichtungen (IPSAS 25),
+e * Verzicht auf die Führung von Aufwertungsreserven, ausgenommen die
 Aufwertung der fondsfinanzierten Vermögenswerte, die zum Nettowert
-aufgelöst werden,
-f
-erfolgswirksame Verbuchung von Einlagen in und Entnahmen aus Spezialfinanzierungen sowie Fonds im Eigenkapital über die Konten 3510/4510
-(Einlagen in bzw. Entnahmen aus Spezialfinanzierungen im Eigenkapital),
-g
-Verbuchung von Einlagen in und Entnahmen aus Vorfinanzierungen über
+aufgelöst werden (IPSAS 9, 23),
+f * erfolgswirksame Verbuchung von Einlagen in und Entnahmen aus Spezialfinanzierungen sowie Fonds im Fremd- und Eigenkapital über die Kontengruppen 350/450 bzw. 351/451 (Einlagen in und Entnahmen aus
+Spezialfinanzierungen sowie Fonds im Fremd- und Eigenkapital) (IPSAS
+1, HRM2 Nr. 04, 08),
+g * Verbuchung von Einlagen in und Entnahmen aus Vorfinanzierungen über
 den ausserordentlichen Aufwand (Konto 3893) bzw. Ertrag (Konto 4893)
-der Erfolgsrechnung.
+der Erfolgsrechnung (IPSAS 1, HRM2 Nr. 08), wobei die Entnahme betragsmässig den besonders bezeichneten Investitionsvorhaben entspricht,
+h * Aus Spezialfinanzierungen sowie Fonds und Vorfinanzierungen vergütete
+Investitionen (mit Ausnahme von Darlehen) werden nach der Erfassung
+nicht nach der Nutzungsdauer, sondern sofort abgeschrieben (IPSAS 17),
+i * Verzicht auf die Offenlegung der Angaben über Beziehungen zu nahestehenden Einheiten und Personen (IPSAS 20).
 2
-Weitere Abweichungen zu IPSAS und den Grundsätzen der Rechnungslegung gemäss Artikel 5 Absatz 2 FLG sind
-a
-b
-c
-d
-e
-f
+Weitere Abweichungen zu HRM2/IPSAS und den Grundsätzen der Rechnungslegung gemäss Artikel 5 Absatz 2 FLG sind *
+a*
+b*
+c*
+d*
+e*
 
-Auflösung der Aufwertung der fondsfinanzierten Vermögenswerte zum
-Nettowert,
-Verzicht auf die Effektivzinsmethode bei der Abgrenzung von Agio/Kapitalbeschaffungskosten,
+…
+Finanzverbindlichkeiten werden nicht zur Effektivzinsmethode, sondern
+zum Nominalwert oder Barwert bewertet (IPSAS 29),
 Bei der erstmaligen Bewertung der Vermögenswerte Anwendung der
-Sachwertmethode bei Investitionsbeiträgen und Liegenschaften,
+Sachwertmethode bei Investitionsbeiträgen und Liegenschaften (IPSAS
+17),
 Anwendung des Neubewertungsprinzips bei der erstmaligen Bewertung
-des Landes im Verwaltungsvermögen,
-Verzicht auf eine retrospektive Anwendung der Bilanzierungs- und Bewertungsmethoden bei der Einführung der Rechnungslegungsnorm,
+des Landes im Verwaltungsvermögen (IPSAS 17),
+Verzicht auf eine retrospektive Anwendung der Bilanzierungs- und Bewertungsmethoden bei der Einführung der Rechnungslegungsnorm (IPSAS
+3),
+
+3
+
+621.1
+
+f*
+
 Bilanzierung des Kantonsanteils an den Nationalstrassen als Rückstellung
-und Verzicht auf die Aktivierung als Investitionsbeitrag.
+und Verzicht auf die Aktivierung als Investitionsbeitrag (IPSAS 19),
+erfolgsunwirksame Bildung und Auflösung von Neubewertungsreserven
+bei Verkehrswertschwankungen der Anlagen im Finanzvermögen, solange
+eine Wertminderung über die Neubewertungsreserve der entsprechenden
+Anlage gedeckt werden kann (HRM2 Nr. 12),
+Bilanzierung von zum Verkauf bestimmten Immobilien im Finanzvermögen
+als Sachanlagen und nicht als Vorräte (IPSAS 12),
+Die Lotterie-, Sport- und Kulturförderungsfonds werden im Fremdkapital
+bilanziert und gemäss Artikel 126 Absatz 1 des Bundesgesetzes vom 29.
+September 2017 über Geldspiele (Geldspielgesetz, BGS) 1) separat verwaltet. Die Geschäftsfälle werden nicht über die Erfolgsrechnungspositionen der Jahresrechnung verbucht (IPSAS 1, HRM2 Nr. 08).
+
+g*
+
+h*
+i*
 
 Art. 1c *
 Berechnung der Selbstfinanzierung
@@ -110,11 +134,6 @@ Rechnungsführende Organisationseinheit
 1
 Eine rechnungsführende Organisationseinheit führt einen Rechnungskreis mit
 in sich abgeschlossener Finanzbuchhaltung, Betriebsbuchhaltung, Leistungsrechnung und Anlagenbuchhaltung.
-
-3
-
-621.1
-
 2
 
 Ein Rechnungskreis kann in der Finanzbuchhaltung inklusive Nebenbücher
@@ -127,6 +146,15 @@ Art. 4
 Vollständigkeit und Vollständigkeitserklärung
 1
 Alle Finanzvorfälle und Buchungstatbestände sind den Tatsachen entsprechend korrekt, periodengerecht und nachprüfbar in der Buchhaltung aufzuzeichnen. *
+
+1)
+
+SR 935.51
+
+621.1
+
+4
+
 2
 
 Die Direktionen, die Staatskanzlei, die Gerichtsbehörden, die Staatsanwaltschaft, die rechnungsführenden Organisationseinheiten und weitere im Erstellungsprozess zur Jahresrechnung verantwortliche Stellen bestätigen der Finanzdirektion im Rahmen des Jahresabschlusses die Vollständigkeit der Rechnungslegung in ihrem Verantwortungsbereich durch eine Vollständigkeitserklärung. *
@@ -151,11 +179,6 @@ Art. 8
 Detailprinzip
 1
 Aufwand und Ertrag, Ausgaben und Einnahmen bzw. Kosten und Erlöse sowie Bilanzpositionen sind dem sachlich richtigen Konto zuzuordnen.
-
-621.1
-
-4
-
 Art. 9
 Sparsamkeit und Wirtschaftlichkeit
 1
@@ -170,6 +193,11 @@ Fachtechnische Zuständigkeit für das Finanz- und Rechnungswesen
 1
 Das Finanz- und Rechnungswesen steht fachtechnisch unter der Leitung der
 Finanzdirektion. Ihr obliegen insbesondere die Organisation und die Koordination des Rechnungswesens sowie die Aggregierung und Konsolidierung auf Stufe Gesamtstaat.
+
+5
+
+621.1
+
 2
 
 Die zuständige Stelle der Finanzdirektion erlässt nach Anhörung der Direktionen und der Staatskanzlei die notwendigen Weisungen und erteilt die Bewilligungen nach Massgabe dieser Verordnung.
@@ -191,11 +219,6 @@ Internes Kontrollsystem (IKS)
 Die Direktionen, die Staatskanzlei und ihre rechnungsführenden Organisationseinheiten haben in ihrem Zuständigkeitsbereich alle notwendigen organisatorischen Massnahmen zu treffen, um das Vermögen des Kantons zu schützen,
 eine ordnungsgemässe Rechnungslegung zu gewährleisten und die Einhaltung
 der gesetzlichen Vorschriften zu sichern.
-
-5
-
-621.1
-
 2
 
 Die Finanzverwaltung kann nach Anhörung der Direktionen, der Staatskanzlei
@@ -208,6 +231,11 @@ und ihrer Rechnungskreise ist die Finanzverwaltung zuständig. Sie kann zeitlich
 2
 
 Die Segmente und Funktionsbereiche werden nach Anhörung der Finanzverwaltung und unter Berücksichtigung der gesetzlichen Erfordernisse von den Direktionen und der Staatskanzlei festgelegt.
+
+621.1
+
+6
+
 Art. 14
 Finanzinformationssystem (FIS)
 1
@@ -236,17 +264,12 @@ Die Finanzbuchhaltung umfasst
 a*
 b
 c*
+d
+e
 
 die Erfolgsrechnung und die Investitionsrechnung,
 die Bilanz (Bestandesrechnung),
 die Geldflussrechnung,
-
-621.1
-d
-e
-
-6
-
 die Spezialfinanzierungen,
 die Anlagenbuchhaltung.
 
@@ -268,6 +291,10 @@ Die Finanzverwaltung kann weitere Gliederungen des Kontenrahmens vorsehen.
 3
 
 Die Gliederung berücksichtigt die Vorgaben von HRM2. *
+
+7
+
+621.1
 
 Art. 19
 Änderungen des Kontenrahmens
@@ -304,10 +331,6 @@ Pagatorische Verrechnungen sind nicht zulässig. *
 
 7
 
-621.1
-
-7
-
 Die Finanzverwaltung kann für gewisse Fälle Abweichungen von den Bestimmungen dieses Artikels anordnen oder solche auf Ersuchen einer Organisationseinheit bewilligen. *
 
 1.2.2 Erfolgsrechnung und Investitionsrechnung *
@@ -321,8 +344,16 @@ Begriffe
 
 Der Aufwand setzt sich zusammen aus *
 
-a * Personal-, Sach- und übrigem Betriebsaufwand,
-b * Abschreibungen,
+a*
+b*
+
+Personal-, Sach- und übrigem Betriebsaufwand,
+Abschreibungen,
+
+621.1
+
+8
+
 c * Finanzaufwand,
 d * Einlagen in Spezialfinanzierungen,
 e * Transferaufwand,
@@ -364,11 +395,6 @@ sachlich zugehörige Aufwandkonto. *
 
 Rückstellungen sind über das sachlich zugehörige Aufwandkonto aufzulösen,
 wenn der Grund dafür wegfällt. *
-
-621.1
-
-8
-
 3
 
 Bildung und Auflösung einer Rückstellung bedürfen der Bewilligung der Finanzverwaltung und ab 1 Million Franken pro Einzelereignis der Genehmigung
@@ -380,6 +406,10 @@ Rückstellungen für Personalaufwand sind in jedem Fall zu bilden. Eine Bewillig
 Art. 24 *
 
 …
+
+9
+
+621.1
 
 Art. 25
 Planmässige Abschreibungen
@@ -416,11 +446,6 @@ werden. Sie werden in der Finanzbuchhaltung verbucht.
 Der Satz für interne Zinsen richtet sich nach dem jeweiligen, um ¼ Prozent
 erhöhten Kontokorrentzinssatz der Berner Kantonalbank vom 1. Januar bzw. 1.
 Juli des laufenden Jahres. Vorbehalten bleibt Absatz 3. *
-
-9
-
-621.1
-
 3
 
 Für Drittmittel, unselbständige Stiftungen und Legate kann die zuständige
@@ -432,6 +457,11 @@ Begriff
 1
 Die Investitionsrechnung enthält die Ausgaben und Einnahmen zur Schaffung
 oder Auflösung von Verwaltungsvermögen.
+
+621.1
+
+10
+
 Art. 29
 Investitionsausgaben
 1
@@ -471,11 +501,6 @@ Abgrenzung zur Erfolgsrechnung *
 1
 Der Investitionsrechnung werden alle Investitionen für Anlagegüter mit einer
 mehrjährigen Nutzungsdauer des Verwaltungsvermögens belastet. *
-
-621.1
-
-10
-
 Art. 32
 Darlehen und Beteiligungen des Verwaltungsvermögens
 1
@@ -490,6 +515,10 @@ zur Erfüllung öffentlicher Aufgaben im Vordergrund steht. *
 3
 
 Es besteht keine Aktivierungsgrenze. *
+
+11
+
+621.1
 
 1.2.3 Bilanz *
 Art. 33
@@ -539,14 +568,7 @@ kurzfristigen Rückstellungen,
 langfristigen Finanzverbindlichkeiten,
 langfristigen Rückstellungen,
 Verbindlichkeiten gegenüber Spezialfinanzierungen und Fonds im Fremdkapital,
-
-11
-
-621.1
-
-h*
-
-Verpflichtungen bzw. Vorschüssen gegenüber Spezialfinanzierungen im
+h * Verpflichtungen bzw. Vorschüssen gegenüber Spezialfinanzierungen im
 Eigenkapital,
 i * Fonds im Eigenkapital,
 k * Vorfinanzierungen,
@@ -554,7 +576,13 @@ l * Aufwertungsreserven,
 m * Neubewertungsreserven Finanzvermögen,
 n * übrigem Eigenkapital,
 o * Bilanzüberschuss bzw. -fehlbetrag.
+
+621.1
+
+12
+
 4
+
 Ein Vermögenszugang wird auf Grund der Nutzung oder des Verwendungszwecks dem Finanz- oder Verwaltungsvermögens zugewiesen, sofern die Aktivierungskriterien erfüllt sind. *
 Art. 34
 Anlagen des Finanzvermögens
@@ -588,10 +616,6 @@ Die Geldflussrechnung gibt auf Stufe Gesamtstaat Auskunft über die Liquiditäts
 
 Sie stellt die Zu- und Abgänge des Fonds «Flüssige Mittel» dar.
 
-621.1
-
-12
-
 3
 
 Der Fonds «Flüssige Mittel» beinhaltet die flüssigen Mittel und die kurzfristigen Finanzanlagen, die innerhalb von drei Monaten verflüssigt werden können
@@ -603,10 +627,14 @@ Die Darstellung der Geldzuflüsse und Geldabflüsse in der Geldflussrechnung
 erfolgt nach *
 a*
 b*
-c*
 
 operativer Tätigkeit,
 Geldfluss aus Investitionstätigkeit,
+
+13
+c*
+
+621.1
 Geldfluss aus Finanzierungstätigkeit.
 
 Art. 38
@@ -639,17 +667,6 @@ Die Spezialfinanzierungen gemäss Artikel 14 FLG 2) bilden einen integrierenden 
 
 Spezialfinanzierungen sind fest einer rechnungsführenden Organisationseinheit zugewiesen. Jede Spezialfinanzierung ist mittels eines eigenen Segments
 auszuweisen.
-
-1)
-2)
-
-BSG 101.1
-BSG 620.0
-
-13
-
-621.1
-
 3
 
 Die Zuweisung zum Fremdkapital erfolgt, wenn die Rechtsgrundlage auf
@@ -663,6 +680,16 @@ Einlagen und Entnahmen
 1
 Einlagen in Spezialfinanzierungen und Entnahmen daraus werden nur in der
 Erfolgsrechnung verbucht. *
+1)
+2)
+
+BSG 101.1
+BSG 620.0
+
+621.1
+
+14
+
 2
 
 Bestandesveränderungen bei Spezialfinanzierungen im Eigenkapital werden
@@ -691,14 +718,6 @@ Art. 46
 Forderungen *
 1
 Für zweifelhafte Forderungen, bei allgemeinem Kreditrisiko und für zu erwartende Ertragsminderungen (Rabatte, Preisnachlässe usw.) sind Wertberichtigungen (Delkredere) zu bilden. *
-1)
-
-BSG 620.0
-
-621.1
-
-14
-
 Art. 47
 Vorräte
 1
@@ -712,6 +731,14 @@ Wertschriften und Beteiligungen
 1
 Bei der Erfassung erfolgt die Bewertung der Wertschriften und Beteiligungen
 zum Anschaffungswert. *
+1)
+
+BSG 620.0
+
+15
+
+621.1
+
 2
 
 Die Folgebewertungen erfolgen im Verwaltungsvermögen nach dem Anschaffungskostenmodell und im Finanzvermögen nach dem Modell des tatsächlichen Werts. *
@@ -741,7 +768,7 @@ Empfangene Investitionsbeiträge werden passiviert. *
 
 3
 
-Zugesicherte Investitionsbeiträge werden zum Zeitpunkt der definitiven Zusicherung aktiviert bzw. passiviert. Die Belastung bzw. Entlastung der Investitionsrechnung erfolgt jedoch erst zum Zeitpunkt des Geldabflusses bzw. Geldzuflusses. *
+Zugesicherte Investitionsbeiträge werden zum Zeitpunkt der definitiven Zusicherung aktiviert bzw. passiviert. Die Belastung bzw. Entlastung der Investitionsrechnung erfolgt periodengerecht. *
 4
 
 Es besteht keine Aktivierungsgrenze. *
@@ -749,10 +776,6 @@ Es besteht keine Aktivierungsgrenze. *
 Art. 54 *
 
 …
-
-15
-
-621.1
 
 Art. 55
 Immaterielle Anlagen *
@@ -770,6 +793,11 @@ Art. 56
 Aufwertungen
 1
 Vermögenswerte im Verwaltungsvermögen dürfen nicht aufgewertet werden. *
+
+621.1
+
+16
+
 Art. 57
 Aktivierbare Eigenleistungen
 1
@@ -804,11 +832,6 @@ Art. 61
 Wertschriften und Beteiligungen
 1
 Die Finanzverwaltung führt das Inventar über sämtliche Wertschriften und Beteiligungen des Kantons einschliesslich derjenigen der Spezialfinanzierungen.
-
-621.1
-
-16
-
 Art. 62 *
 Eventualguthaben und -verpflichtungen *
 1
@@ -819,6 +842,10 @@ Art. 63
 Weisungen
 1
 Die Finanzdirektion kann weiter gehende Weisungen über die Inventarisierung erlassen.
+
+17
+
+621.1
 
 1.2.8 Vermögensschutz
 Art. 64
@@ -863,10 +890,6 @@ ausserordentlicher Aufwand und Ertrag,
 sachliche Abgrenzungen von Bilanzpositionen,
 Rückstellungen in der betrieblichen Bilanz.
 
-17
-
-621.1
-
 1.3.2 Betriebliche Erfolgsrechnung
 Art. 67
 Begriff
@@ -877,6 +900,11 @@ Art. 68
 Kosten
 1
 Die Kosten entsprechen dem objektiven Wert aller verbrauchten bzw. in Anspruch genommenen Güter und Dienstleistungen für die Erstellung der betrieblichen Leistungen.
+
+621.1
+
+18
+
 Art. 69
 Erlöse
 1
@@ -913,10 +941,6 @@ vorgenommen werden.
 
 Die Finanzverwaltung kann Weisungen zur Bewertung erlassen.
 
-621.1
-
-18
-
 Art. 74
 Bewertungsgrundsätze
 1
@@ -933,6 +957,10 @@ landwirtschaftliche Güter und Viehhabe,
 Darlehen,
 Sachanlagen,
 Investitionsbeiträge.
+
+19
+
+621.1
 
 Art. 75
 Debitoren
@@ -969,19 +997,13 @@ a
 b
 c
 d
+e
+f
 
 nicht betriebsnotwendige Aufwände und Erträge,
 ausserordentliche Aufwände und Erträge,
 ordentliche sachliche Abgrenzungen,
 kalkulatorische Kosten,
-
-19
-
-621.1
-
-e
-f
-
 Leistungsverrechnungen,
 Differenzen aus der unterschiedlichen Behandlung von Spezialfinanzierungen,
 g
@@ -992,6 +1014,11 @@ allfällige Differenzen aus Besonderen Rechnungen.
 Die Elemente der Überleitung von der Bilanz zur betrieblichen Bilanz sind namentlich
 a
 b
+
+nicht betriebsnotwendige Aktiv- und Passivpositionen,
+Differenzen aus Rückstellungen,
+
+621.1
 c
 d
 e
@@ -999,8 +1026,8 @@ f
 g
 h
 
-nicht betriebsnotwendige Aktiv- und Passivpositionen,
-Differenzen aus Rückstellungen,
+20
+
 Differenzen aus aktivierten Eigenleistungen,
 Differenzen aus der Bewertung Finanz- und Betriebsbuchhaltung,
 Differenzen aus den Abschreibungen Finanz- und Betriebsbuchhaltung,
@@ -1029,11 +1056,6 @@ Kontenrahmen
 1
 Die Finanzverwaltung gibt mit dem Kontenrahmen die Kosten- und Erlösarten
 für alle rechnungsführenden Organisationseinheiten verbindlich vor.
-
-621.1
-
-20
-
 Art. 84
 Primäre Kosten und Erlöse
 1
@@ -1045,6 +1067,11 @@ zugerechnet.
 
 Sie werden von der Erfolgsrechnung in die Kostenartenrechnung übernommen, wobei die Kostenart dem Konto entspricht. Wo nötig, werden sie gemäss
 Weisungen der Finanzverwaltung sachlich abgegrenzt. *
+
+21
+
+621.1
+
 Art. 85
 Sekundäre Kosten und Erlöse
 1
@@ -1079,11 +1106,6 @@ Nutzungsdauer wird je Anlageklasse durch die Finanzverwaltung festgelegt.
 
 Für Anlagegüter im Bau werden kalkulatorische Abschreibungen erst ab dem
 Beginn der betrieblichen Nutzung vorgenommen.
-
-21
-
-621.1
-
 4
 
 Grundsätzlich werden keine Abschreibungen über den Anschaffungswert hinaus vorgenommen. In Ausnahmefällen kann die Finanzverwaltung die Bewilligung erteilen, das Anlagegut auf den aktuellen Wert aufzuwerten und über die
@@ -1092,6 +1114,11 @@ verlängerte Nutzungsdauer abzuschreiben.
 
 Aufwertungsgewinne sind als Erlös im Saldo I (Globalbudget) des Deckungsbeitragsausweises auszuweisen.
 *
+
+621.1
+
+22
+
 Art. 88
 Ausserplanmässige Abschreibungen in der Betriebsbuchhaltung
 1
@@ -1129,16 +1156,16 @@ Art. 93
 Kostenstellenstruktur
 1
 Die Bildung der Kostenstellen hat sich an der Organisationsstruktur der rech nungsführenden Organisationseinheit zu orientieren.
-
-621.1
-
-22
-
 2
 
 Kostenstellen können von der Finanzverwaltung auf Stufe Gesamtstaat und
 von den Direktionen, der Staatskanzlei, den Gerichtsbehörden und der Staatsanwaltschaft in ihren organisatorischen Zuständigkeitsbereichen verbindlich
 vorgegeben werden. *
+
+23
+
+621.1
+
 Art. 94
 Verrechnungs- und Umlageverfahren
 1
@@ -1176,17 +1203,17 @@ Aktivierbare und nicht aktivierbare Aufträge (Projekte)
 1
 Aktivierbare Aufträge werden zum Zeitpunkt ihrer Fertigstellung in die betriebliche Bilanz und, falls dies für die Finanzbuchhaltung relevant ist, in die Bilanz
 abgerechnet.
-
-23
-
-621.1
-
 2
 
 Nicht fertig gestellte aktivierbare Aufträge werden am Ende der Rechnungsperiode in die betriebliche Bilanz und, falls dies für die Finanzbuchhaltung relevant ist, in die Bilanz abgerechnet.
 3
 
 Nicht aktivierbare Aufträge (Projekte) müssen am Ende der Laufzeit, spätestens aber am Ende der Rechnungsperiode, den Kostenstellen oder Kostenträgern belastet werden, für welche sie ausgeführt worden sind.
+
+621.1
+
+24
+
 Art. 99
 Spezialfinanzierungen
 1
@@ -1220,10 +1247,6 @@ Externe Aufträge
 Externe Aufträge stellen Aufgaben dar, welche der rechnungsführenden Organisationseinheit von externen Dritten übertragen werden. Sie müssen eindeutig
 einem Teilprodukt zugeordnet werden.
 
-621.1
-
-24
-
 1.3.7 Deckungsbeitragsrechnung
 Art. 103
 Begriff
@@ -1234,6 +1257,11 @@ Deckungsbeitragsausweis
 1
 Die Deckungsbeitragsrechnung ist gemäss dem Ausweis in Anhang 2 dieser
 Verordnung zu gliedern.
+
+25
+
+621.1
+
 2
 
 Der Saldo I (Globalbudget) des Deckungsbeitragsausweises je Produktgruppe ist als Steuerungsgrösse gemäss Artikel 55 Absatz 1 Buchstabe b FLG relevant. *
@@ -1277,14 +1305,6 @@ die Kosten und Erlöse sämtlicher Staatsbeiträge je Produktgruppe bezeichnet.
 Kosten und Erlöse aus der Bewirtschaftung der Staatsbeiträge gehören nicht
 dazu. *
 
-1)
-
-BSG 641.1
-
-25
-
-621.1
-
 1.4 Anlagenbuchhaltung
 Art. 107
 Begriff
@@ -1297,7 +1317,14 @@ Sie liefert die notwendigen Buchungsdaten (Bilanzwerte, Abschreibungen,
 kalkulatorische Abschreibungen und kalkulatorische Zinsen) für die Finanz- und
 die Betriebsbuchhaltung sowie statistische Werte für die ergänzenden Angaben
 zur Jahresrechnung und für das Inventar. *
+1)
+
+BSG 641.1
+
+621.1
 3
+
+26
 
 …*
 
@@ -1336,11 +1363,7 @@ Art. 110
 Zuordnung von Anlagegütern
 1
 Jedes Anlagegut wird eindeutig einer Anlageklasse zugeordnet.
-
-621.1
 2
-
-26
 
 …*
 
@@ -1355,6 +1378,11 @@ Gebühren und Preise
 1
 Bei der Festsetzung der Gebühren sind die Vollkosten der Leistung gemäss
 der Kostenträgerrechnung zu berücksichtigen.
+
+27
+
+621.1
+
 2
 
 Bei der Festsetzung der Preise sind die Vollkosten der Leistung gemäss der
@@ -1383,19 +1411,6 @@ und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen
 3
 
 Bei Gebühren gilt Artikel 74 FLG 3). Weitere Vorschriften der besonderen Gesetzgebung bleiben vorbehalten.
-
-1)
-2)
-3)
-
-BSG 620.0
-BSG 661.733
-BSG 620.0
-
-27
-
-621.1
-
 Art. 115
 Weisungen
 1
@@ -1409,7 +1424,18 @@ Die flüssigen Mittel des Kantons werden bei den zuständigen Stellen der Finanz
 Die Finanzverwaltung regelt die Eröffnung, Führung und Auflösung der Kassen sowie der Post- und Bankkonten.
 3
 
+1)
+2)
+3)
+
 Der Zahlungsverkehr ist soweit als möglich bargeldlos zu vollziehen.
+BSG 620.0
+BSG 661.733
+BSG 620.0
+
+621.1
+
+28
 
 Art. 117
 Fremdwährungen
@@ -1444,11 +1470,6 @@ wobei höchstens eine Person, welche auch die Verbuchungsprüfung vorgenommen ha
 2
 
 Mitglieder des Regierungsrates und die Staatsschreiberin oder der Staatsschreiber verfügen mit Einzelunterschrift.
-
-621.1
-
-28
-
 3
 
 Die Direktionen und die Staatskanzlei bestimmen die Unterschriftsberechtigten, führen eine entsprechende Kontrolle und melden sie der Finanzkontrolle.
@@ -1462,6 +1483,11 @@ Aufbewahrung und Sicherung
 1
 Bargeld, Wertschriften und andere Wertgegenstände sind möglichst feuerund diebstahlsicher zu verwahren. Private Werte sind getrennt von kantonalen
 Beständen aufzubewahren.
+
+29
+
+621.1
+
 Art. 123
 Höhe der Bestände
 1
@@ -1490,19 +1516,12 @@ Legate und unselbstständige Stiftungen
 1
 Zuständig für die Annahme von Legaten und unselbstständigen Stiftungen ist
 a*
-b*
 
 der Regierungsrat bzw. die Justizleitung, sofern die Zuwendung 200'000
 Franken übersteigt oder wenn der Kanton mit der Annahme Verpflichtungen eingehen muss,
-die sachlich zuständige Direktion, die Staatskanzlei, die Gerichtsbehörden
+b * die sachlich zuständige Direktion, die Staatskanzlei, die Gerichtsbehörden
 oder die Staatsanwaltschaft in den übrigen Fällen.
-
-29
-
-621.1
-
 2
-
 Für jedes Legat und jede unselbstständige Stiftung erlassen die sachlich zuständige Direktion, die Staatskanzlei, die Gerichtsbehörden oder die Staatsanwaltschaft ein Reglement. *
 3
 
@@ -1512,6 +1531,10 @@ Stiftung verursachten Kosten gehen zu Lasten des Legates oder der unselbstständ
 
 Nicht genau zuteilbare Kosten werden über Pauschalen abgegolten. Diese
 werden alle fünf Jahre vom Regierungsrat überprüft.
+
+621.1
+
+30
 
 1.6 Besondere Rechnung
 Art. 128
@@ -1549,11 +1572,6 @@ Leistungen und ihre qualitativen und quantitativen Ausprägungen.
 
 Sie bildet zusammen mit der Kosten- und Erlösrechnung gemäss Artikel 81
 die Kosten-, Leistungs- und Erlösrechnung (KLER).
-
-621.1
-
-30
-
 Art. 130
 Produkt
 1
@@ -1569,7 +1587,6 @@ c
 d
 e*
 f
-g
 
 Name,
 verbale Umschreibung,
@@ -1577,6 +1594,13 @@ Rechtsgrundlagen,
 Leistungsempfängerinnen und Leistungsempfänger,
 Leistungsinformationen,
 Kosten, Erlöse und Saldo,
+
+31
+
+621.1
+
+g
+
 Leistungsumfang (Aussagen über die Menge, die Anzahl oder die Stückzahl eines Produkts).
 3
 Die im Rahmen des Planungsprozesses festgelegten Elemente eines Produkts bzw. dessen Zuordnung zu einer Produktgruppe dürfen nur im neuen
@@ -1613,14 +1637,8 @@ c
 ähnliche Wirkungen,
 gleiche rechnungsführende Organisationseinheit,
 fachliche und politische Stufengerechtigkeit.
-
-31
 2
-
-621.1
-
 Eine Produktgruppe wird durch folgende Elemente bestimmt:
-
 a
 Name,
 b
@@ -1638,6 +1656,11 @@ Kosten, Erlöse und Saldo.
 4
 
 Die im Rahmen des Planungsprozesses festgelegten Elemente einer Produktgruppe dürfen nur im neuen Planungsprozess verändert werden.
+
+621.1
+
+32
+
 Art. 134
 Leistungsvereinbarungen
 1
@@ -1671,10 +1694,6 @@ Weisungen
 1
 Die Finanzdirektion kann weiter gehende Weisungen über die Leistungsrechnung erlassen.
 
-621.1
-
-32
-
 2 Ausgaben, Ausgabenbewilligungen
 2.1 Allgemeines
 2.1.1 Grundsätze
@@ -1683,6 +1702,11 @@ Eingehen von Verpflichtungen
 1
 Verpflichtungen, die Ausgaben nach sich ziehen, dürfen erst eingegangen
 werden, wenn eine Ausgabenbewilligung des dazu befugten Organs vorliegt.
+
+33
+
+621.1
+
 Art. 137
 Rechtsgrundlagen
 1
@@ -1717,14 +1741,6 @@ Belastung von Grundstücken sowie Abschluss von Miet- und Pachtverträgen.
 Können sich die beteiligten Direktionen oder die Staatskanzlei nicht mit der
 Bau-, Verkehrs- und Energiedirektion einigen, entscheidet der Regierungsrat.
 
-1)
-
-BSG 620.0
-
-33
-
-621.1
-
 2.1.2 Ausgabenbewilligung
 Art. 139
 Inhalt
@@ -1736,9 +1752,7 @@ c
 d
 e
 f
-g
-h
-i
+1)
 
 die genaue Umschreibung des Gegenstands,
 die Rechtsgrundlagen,
@@ -1746,6 +1760,16 @@ die Ausgabenart (einmalig oder wiederkehrend),
 die rechtliche Qualifikation der Ausgabe (neu oder gebunden),
 die Kreditart,
 die Kreditsumme,
+BSG 620.0
+
+621.1
+
+34
+
+g
+h
+i
+
 die zu belastenden Konti,
 die Rechnungsjahre,
 eine möglichst umfassende Darstellung allfälliger Folgekosten gemäss Artikel 145.
@@ -1764,31 +1788,20 @@ a
 b
 c
 d
-e*
-f
-g
-h
-i*
-1)
 
 Ausgaben bis zum Betrag von 10'000 Franken,
 Löhne und Sozialleistungen,
 gesetzlich vorgeschriebene Abgaben und Gebühren,
 Rechnungen für Telefonie (ohne Telefoninstallationskosten und Gebührenablösungen) und für Frankaturen,
-Gebühren und Spesen von Geldinstituten sowie Kapitalbeschaffungskosten,
+e * Gebühren und Spesen von Geldinstituten sowie Kapitalbeschaffungskosten,
+f
 Strom- und Wasserrechnungen,
+g
 Zahlungen aufgrund von Urteilen verwaltungsunabhängiger Gerichtsbehörden im Sinn von Artikel 97 KV,
+h
 Kapitalrückzahlungen und Zahlungen von Zinsen,
-interne Verrechnungen und Leistungsverrechnungen gemäss Artikel 20.
-
-BSG 151.211
-
-621.1
-
-34
-
+i * interne Verrechnungen und Leistungsverrechnungen gemäss Artikel 20.
 2
-
 Die Finanzdirektion kann durch den Erlass von Weisungen weitere Ausnahmen vorsehen.
 
 2.1.3 Massgebliche Kreditsumme
@@ -1799,7 +1812,15 @@ Die antragstellende Organisationseinheit ist für die sorgfältige Berechnung
 der Kreditsumme auf dem letztbekannten Preisstand verantwortlich.
 2
 
+1)
+
 Bei Unsicherheiten wird eine offen ausgewiesene Reserve aufgenommen.
+
+BSG 151.211
+
+35
+
+621.1
 
 Art. 142
 Nettoprinzip
@@ -1846,13 +1867,7 @@ die Grundeigentümerbeiträge,
 die Aufwendungen für die erforderlichen Ausstattungen,
 der Aufwand für die unmittelbare Projektierung nach Massgabe von Artikel
 45 Absatz 2 FLG.
-
-35
-
-621.1
-
 2
-
 Die Kosten der unmittelbaren Projektierung bilden Gegenstand einer besonderen Ausgabenbewilligung. Zur Bestimmung der Ausgabenbefugnis für den
 eigentlichen Realisierungskredit sind die Projektierungskosten dazuzurechnen.
 3
@@ -1863,9 +1878,14 @@ Projektierungskosten
 1
 Zum Aufwand für die unmittelbare Projektierung von Bauvorhaben und anderen Projekten gehören insbesondere die Ausgaben für
 a
-b
 
 die Erstellung des Projekts,
+
+621.1
+b
+
+36
+
 die Erstellung des Kostenvoranschlags.
 
 Art. 145
@@ -1898,14 +1918,6 @@ Verschiedene Ausgabenarten
 Fallen bei einem Projekt sowohl neue Ausgaben gemäss Artikel 48 Absatz 1
 FLG als auch gebundene Ausgaben gemäss Artikel 48 Absatz 2 FLG an, ist der
 jeweilige Anteil auszuweisen. *
-1)
-
-BSG 620.0
-
-621.1
-
-36
-
 2
 
 Die Höhe der neuen Ausgaben bestimmt das zur Bewilligung der Ausgabe befugte Organ, sofern die Höhe der gebundenen Ausgaben nicht die Zuständigkeit eines übergeordneten Organs begründet.
@@ -1914,6 +1926,15 @@ Die Höhe der neuen Ausgaben bestimmt das zur Bewilligung der Ausgabe befugte Or
 Fallen bei einem Projekt sowohl einmalige Ausgaben gemäss Artikel 46 FLG
 als auch wiederkehrende Ausgaben gemäss Artikel 47 FLG an, bestimmt die
 Höhe der wiederkehrenden Ausgaben das zur Bewilligung der Ausgabe befugte Organ, sofern die Höhe der einmaligen Ausgaben nicht die Zuständigkeit eines übergeordneten Organs begründet. *
+
+1)
+
+BSG 620.0
+
+37
+
+621.1
+
 Art. 148
 Objektkredit
 1
@@ -1944,17 +1965,6 @@ Für die Zeitspanne zwischen dem Zeitpunkt der Berechnung der Kreditsumme (Preis
 
 Für die Zeitspanne zwischen Arbeitsvergebung (Vertragsabschluss) und Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu deren
 Übernahme sich der Kanton vertraglich verpflichtet hat.
-
-1)
-2)
-
-BSG 620.0
-BSG 620.0
-
-37
-
-621.1
-
 3
 
 Für teuerungs- oder währungsbedingte Mehrkosten muss kein Zusatzkredit
@@ -1967,11 +1977,21 @@ Ausgabenbefugnisse
 Die Direktionen und die Staatskanzlei bewilligen Ausgaben wie folgt:
 a
 b
-c
-d
+1)
+2)
 
 neue einmalige Ausgaben bis 500'000 Franken,
 neue wiederkehrende Ausgaben bis 100'000 Franken,
+BSG 620.0
+BSG 620.0
+
+621.1
+
+38
+
+c
+d
+
 gebundene einmalige Ausgaben bis 1 Million Franken,
 gebundene wiederkehrende Ausgaben bis 200'000 Franken.
 2
@@ -1996,21 +2016,10 @@ Delegierte Ausgabenbefugnisse sind umgehend der Finanzkontrolle zu melden.
 
 Der Regierungsrat oder die Direktionen und die Staatskanzlei können einem
 unterstellten Organ die Ausgabenbefugnisse beschränken oder entziehen.
-
-1)
-2)
-
-BSG 161.1
-BSG 622.1
-
-621.1
-
-38
-
 Art. 154
 Ausgabenbewilligungen gemäss Artikel 48 Absatz 3 FLG
 1
-Ausgabenbewilligungen des Regierungsrats für gebundene Ausgaben im Sinne von Artikel 48 Absatz 3 FLG1) werden von der Staatskanzlei der Finanzkommission des Grossen Rates, der Finanzkontrolle und der Finanzdirektion zur
+Ausgabenbewilligungen des Regierungsrats für gebundene Ausgaben im Sinne von Artikel 48 Absatz 3 FLG3) werden von der Staatskanzlei der Finanzkommission des Grossen Rates, der Finanzkontrolle und der Finanzdirektion zur
 Kenntnis gebracht.
 Art. 154a * Befristung von Ausgabenbewilligungen
 1
@@ -2020,6 +2029,18 @@ Ausgabenbewilligungen für wiederkehrende Ausgaben sind zu befristen.
 Sofern die Umstände des Einzelfalls keine längere Dauer erfordern, ist eine
 Ausgabenbewilligung für wiederkehrende Ausgaben auf in der Regel fünf,
 höchstens aber zehn Jahren zu befristen.
+
+1)
+2)
+3)
+
+BSG 161.1
+BSG 622.1
+BSG 620.0
+
+39
+
+621.1
 
 2.4 Verpflichtungskreditkontrolle
 Art. 155
@@ -2052,13 +2073,6 @@ delegierten Ausgabenbefugnissen gemäss Artikel 153 Absatz 1 durch die zuständi
 Abrechnungen für Bauten, die der Kanton subventioniert hat, sind vor der
 Schlusszahlung durch ein verwaltungsinternes Baufachorgan zu prüfen. Organisationseinheiten, die über keine eigenen Baufachleute verfügen, lassen die
 Prüfung von der Bau-, Verkehrs- und Energiedirektion durchführen.
-1)
-
-BSG 620.0
-
-39
-
-621.1
 
 2.5 Voranschlagskredit, Kreditübertragung und Nachkreditwesen
 Art. 158
@@ -2071,6 +2085,16 @@ Kreditübertragung
 Die Direktionen und die Staatskanzlei unterbreiten dem Regierungsrat für die
 Kreditübertragungen gemäss Artikel 56 FLG2) jährlich einen Sammelantrag. Die
 Kreditübertragungen sind projektweise auszuweisen und zu begründen.
+1)
+2)
+
+BSG 620.0
+BSG 620.0
+
+621.1
+
+40
+
 2
 
 Die Übertragung erfolgt in der Betriebsbuchhaltung spezifiziert nach Kostenträgern oder Kostenstellen und in der Finanzbuchhaltung spezifiziert nach den
@@ -2092,21 +2116,8 @@ der Nachkredit vom Grossen Rat bewilligt wird.
 
 Bis zur Bewilligung des Nachkredits durch den Grossen Rat dürfen die Verpflichtungen, die zu einer Überschreitung der Voranschlagskredite führen, nicht
 eingegangen werden. Vorbehalten bleiben unaufschiebbare Verpflichtungen
-gemäss Artikel 58 FLG3). Im Vortrag zum Nachkredit ist zu begründen, wieso
+gemäss Artikel 58 FLG1). Im Vortrag zum Nachkredit ist zu begründen, wieso
 die Verpflichtung unaufschiebbar war.
-
-1)
-2)
-3)
-
-BSG 620.0
-BSG 620.0
-BSG 620.0
-
-621.1
-
-40
-
 4
 
 In Nachkreditvorlagen ist bei den Angaben zur Kompensation (Art. 57 Abs. 4
@@ -2124,18 +2135,27 @@ Schritte auf:
 a
 b
 c
-d
-e
-f*
-g*
+1)
 
 Identifizierung und Registrierung der einzelnen Rechnungen,
 Leistungsprüfung,
 Rechnungsprüfung,
+BSG 620.0
+
+41
+
+621.1
+
+d
+e
+
 Verbuchungsprüfung,
 Freigabe des Zahlungsvorschlags durch die rechnungsführende Organisationseinheit,
 Freigabe des Zahlungsvorschlags durch die Tresorerie,
 Freigabe des E-Bankings durch die Tresorerie.
+
+f*
+g*
 
 Art. 162
 Leistungsprüfung
@@ -2158,11 +2178,6 @@ Die Person, welche die formelle Richtigkeit bestätigt, prüft, ob die Belege or
 3
 
 Die Person, welche die rechnerische Richtigkeit bestätigt, prüft die Rechenvorgänge und zieht allfällige Rabatte, Skonti usw. ab.
-
-41
-
-621.1
-
 Art. 164
 Verbuchungsprüfung
 1
@@ -2184,6 +2199,11 @@ die Durchführung und das Visieren der materiellen, formellen und rechnerischen 
 Belege in eigener Sache, wie Spesenentschädigungen, Rückerstattungen
 oder Auszahlungen an die betroffene Person, sind von der vorgesetzten Stelle
 visieren zu lassen. *
+
+621.1
+
+42
+
 3
 
 Die Finanzverwaltung kann für die einzelnen Kontrollen Stichprobenverfahren
@@ -2216,11 +2236,6 @@ Die Rechnungsprüfung gemäss Artikel 163 kann den mit der Rechnungsführung in 
 
 Die Person, welche die Verbuchungsprüfung ausführt, darf das Beleg in den
 übrigen Prozessschritten gemäss Artikel 161 nicht bearbeiten.
-
-621.1
-
-42
-
 4
 
 Nach Mutationen von Zahlungsverbindungen an freigegebenen Belegen ist
@@ -2239,6 +2254,11 @@ Aufgaben und Ressourcen werden koordiniert gesteuert.
 2
 
 Die zu erbringenden Leistungen bestimmen den Einsatz der verfügbaren finanziellen Mittel.
+
+43
+
+621.1
+
 3
 
 Reichen die Mittel nicht aus, sind die in den Produkten und Produktgruppen
@@ -2269,11 +2289,6 @@ Produktgruppen definierten Leistungen und leiten den Personal- und Investitionsb
 
 Sie erstellen den Voranschlag und den Aufgaben- und Finanzplan gemäss
 den Vorgaben des Regierungsrats.
-
-43
-
-621.1
-
 3
 
 Die Finanzdirektion plausibilisiert die Planungsergebnisse der Direktionen,
@@ -2293,6 +2308,11 @@ Bericht des Regierungsrates,
 Planungsergebnis und Berichterstattung über die einzelnen Bereiche.
 2
 Die weitere Gliederung wird von der Finanzdirektion festgelegt.
+
+621.1
+
+44
+
 Art. 173
 
 Kommentierung im Voranschlag, im Aufgaben- und Finanzplan
@@ -2318,14 +2338,6 @@ Der Regierungsrat verabschiedet den Voranschlag und den Aufgaben- und Finanzplan
 spätestens zweieinhalb Monate und der Grosse Rat spätestens einen Monat
 vor Beginn der Session die Dokumente erhalten. *
 
-1)
-
-BSG 620.0
-
-621.1
-
-44
-
 3.3 … *
 Art. 175 *
 
@@ -2345,6 +2357,15 @@ Vorbereitung des Abschlussprozesses
 1
 Der Regierungsrat beauftragt die Direktionen, die Staatskanzlei, die Gerichtsbehörden und die Staatsanwaltschaft mit der Erarbeitung der Geschäftsberichtsteile in ihrem Zuständigkeitsbereich. Er legt zudem fest, welche Angaben
 Institutionen zu liefern haben, die im Geschäftsbericht dargestellt werden, jedoch nicht zur Kantonsverwaltung gehören. *
+
+1)
+
+BSG 620.0
+
+45
+
+621.1
+
 Art. 179
 Erstellung des Geschäftsberichts
 1
@@ -2378,10 +2399,6 @@ des nachfolgenden Jahres zur Genehmigung unterbreitet. Mit Zustimmung der
 Finanzkommission kann er ausnahmsweise in der Septembersession des
 nachfolgenden Jahres zur Genehmigung unterbreitet werden. *
 
-45
-
-621.1
-
 3.5 Controlling des Regierungsrates
 Art. 182
 Grundsatz
@@ -2398,6 +2415,10 @@ der Staatskanzlei und der Ämter
 1
 Die Direktionen, die Staatskanzlei sowie die Ämter und die rechnungsführenden Organisationseinheiten sind verpflichtet, ihr Controlling auf dasjenige des
 Regierungsrates abzustimmen.
+
+621.1
+
+46
 
 3.6 Anlaufstelle
 Art. 185 *
@@ -2430,16 +2451,6 @@ c
 die Verwaltung in Konkurrenz zu anderen zertifizierten Anbietern steht.
 2
 Die Direktionen und die Staatskanzlei führen eine Liste der zertifizierten Organisationseinheiten und Abläufe.
-1)
-2)
-
-BSG 152.01
-BSG 152.01
-
-621.1
-
-46
-
 Art. 189
 Befragungen
 1
@@ -2458,15 +2469,26 @@ Art. 191
 Anonymität der Befragungen
 1
 Befragungen sind grundsätzlich in anonymisierter Form durchzuführen.
+1)
+2)
+
+BSG 152.01
+BSG 152.01
+
+47
 2
 
-a
-b
+621.1
 
 Ausnahmen von der anonymen Befragung sind zulässig, wenn
+
+a
+
 eine genügende Rechtsgrundlage zur Bearbeitung der betreffenden Personendaten besteht und
 eine anonyme Befragung methodisch nicht die gewünschten Ergebnisse
 erbringen würde.
+
+b
 
 4 Übergangsbestimmungen
 4.1 Weiterführung aufgelaufener Boni und Mali
@@ -2483,20 +2505,10 @@ Vorbehältlich der ausdrücklich unzulässigen Verwendungszwecke gemäss
 Absatz 4 kann ein Bonus für folgende Zwecke verwendet werden:
 a
 b
-
-1)
+c*
 
 zur Ergänzung des Produktebudgets,
 für Massnahmen zur effizienteren und wirksameren Leistungserstellung,
-
-BSG 620.0
-
-47
-
-621.1
-
-c*
-
 zu Zwecken der Personalentwicklung, namentlich für die Aus-, Fort- und
 Weiterbildung im Sinne von Artikel 170 der Personalverordnung (PV) vom
 18. Mai 2005,
@@ -2514,8 +2526,16 @@ Unzulässig ist die Verwendung eines Bonus
 a
 b
 
+1)
+
 zur Ausschüttung von Geld oder geldwerten Leistungen an Mitarbeiterinnen und Mitarbeiter und
 zur Erhöhung oder Erweiterung der Staatsbeiträge.
+
+BSG 620.0
+
+621.1
+
+48
 
 Art. 193
 Abbau eines Malus
@@ -2539,10 +2559,6 @@ Art. 195
 Die Eröffnungsbilanzen der Finanzbuchhaltung und der Betriebsbuchhaltung
 sind durch die Finanzkontrolle zu prüfen und durch die Finanzdirektion zu genehmigen.
 
-621.1
-
-48
-
 4.3 Berichterstattung und Evaluation
 Art. 196
 1
@@ -2565,12 +2581,19 @@ dem Grossen Rat in Form eines besonderen Berichts unterbreitet.
 
 Der Regierungsrat setzt eine Projektorganisation ein, welche die Einführung
 der Verwaltungsreform begleitet und evaluiert sowie die Berichterstattung vorbereitet.
+1)
+
+BSG 620.0
+
+49
+
+621.1
 
 5 Schlussbestimmungen
 Art. 197
 Änderung eines Erlasses
 1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV2)) wird wie folgt geändert:
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV1)) wird wie folgt geändert:
 Art. 198
 Aufhebung eines Erlasses
 1
@@ -2580,22 +2603,18 @@ Art. 199
 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit dem Gesetz vom 26. März 2002 über
-die Steuerung von Finanzen und Leistungen3) in Kraft4).
+die Steuerung von Finanzen und Leistungen2) in Kraft3).
+
+Bern, 3. Dezember 2003
 
 1)
 2)
 3)
-4)
 
-BSG 620.0
 BSG 154.21
 BSG 620.0
 1.1.2005
 
-49
-Bern, 3. Dezember 2003
-
-621.1
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
@@ -2778,8 +2797,8 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 
 BAG-Fundstelle
 04-33
@@ -3780,6 +3799,27 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 621.1
 Inkrafttreten
@@ -3787,24 +3827,108 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 171 Abs. 1
 Art. 185
 Art. 186
 Anhang 1
+Art. 1b Abs. 1
+Art. 1b Abs. 1, a
+Art. 1b Abs. 1, b
+Art. 1b Abs. 1, c
+Art. 1b Abs. 1, d
+Art. 1b Abs. 1, e
+Art. 1b Abs. 1, f
+Art. 1b Abs. 1, g
+Art. 1b Abs. 1, h
+Art. 1b Abs. 1, i
+Art. 1b Abs. 2
+Art. 1b Abs. 2, a
+Art. 1b Abs. 2, b
+Art. 1b Abs. 2, c
+Art. 1b Abs. 2, d
+Art. 1b Abs. 2, e
+Art. 1b Abs. 2, f
+Art. 1b Abs. 2, g
+Art. 1b Abs. 2, h
+Art. 1b Abs. 2, i
+Art. 53 Abs. 3
 
 Änderung
 geändert
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 16-076
 16-076
 16-076
 16-076
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
 
 621.1
 
@@ -3816,6 +3940,26 @@ Erlass
 Titel 1.1
 Art. 1a
 Art. 1b
+Art. 1b Abs. 1
+Art. 1b Abs. 1, a
+Art. 1b Abs. 1, b
+Art. 1b Abs. 1, c
+Art. 1b Abs. 1, d
+Art. 1b Abs. 1, e
+Art. 1b Abs. 1, f
+Art. 1b Abs. 1, g
+Art. 1b Abs. 1, h
+Art. 1b Abs. 1, i
+Art. 1b Abs. 2
+Art. 1b Abs. 2, a
+Art. 1b Abs. 2, b
+Art. 1b Abs. 2, c
+Art. 1b Abs. 2, d
+Art. 1b Abs. 2, e
+Art. 1b Abs. 2, f
+Art. 1b Abs. 2, g
+Art. 1b Abs. 2, h
+Art. 1b Abs. 2, i
 Art. 1c
 Art. 4 Abs. 1
 Art. 4 Abs. 2
@@ -3834,32 +3978,32 @@ Art. 20 Abs. 4
 Art. 20 Abs. 5
 Art. 20 Abs. 6
 Art. 20 Abs. 7
-Titel 1.2.2
-Titel 1.2.2.1
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 2, a
-Art. 21 Abs. 2, b
-Art. 21 Abs. 2, c
-Art. 21 Abs. 2, d
-Art. 21 Abs. 2, e
-Art. 21 Abs. 2, f
-Art. 21 Abs. 2, g
-Art. 21 Abs. 2, h
-Art. 21 Abs. 3
-Art. 21 Abs. 3, a
-Art. 21 Abs. 3, b
-Art. 21 Abs. 3, c
-Art. 21 Abs. 3, d
-Art. 21 Abs. 3, e
-Art. 21 Abs. 3, f
-Art. 21 Abs. 3, g
 
 Beschluss
 03.12.2003
 09.11.2016
 09.11.2016
 09.11.2016
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 09.11.2016
 10.12.2014
 10.12.2014
@@ -3878,32 +4022,32 @@ Beschluss
 20.02.2013
 20.02.2013
 20.02.2013
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
 
 Inkrafttreten
 01.01.2005
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2017
 01.01.2015
 01.01.2015
@@ -3922,30 +4066,30 @@ Inkrafttreten
 01.05.2013
 01.05.2013
 01.05.2013
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3966,32 +4110,32 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 04-33
 16-076
 16-076
 16-076
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
+18-095
 16-076
 15-7
 15-7
@@ -4010,29 +4154,29 @@ BAG-Fundstelle
 13-16
 13-16
 13-16
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
 
 57
 Element
+Titel 1.2.2
+Titel 1.2.2.1
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 2, a
+Art. 21 Abs. 2, b
+Art. 21 Abs. 2, c
+Art. 21 Abs. 2, d
+Art. 21 Abs. 2, e
+Art. 21 Abs. 2, f
+Art. 21 Abs. 2, g
+Art. 21 Abs. 2, h
+Art. 21 Abs. 3
+Art. 21 Abs. 3, a
+Art. 21 Abs. 3, b
+Art. 21 Abs. 3, c
+Art. 21 Abs. 3, d
+Art. 21 Abs. 3, e
+Art. 21 Abs. 3, f
+Art. 21 Abs. 3, g
 Art. 21 Abs. 3, h
 Art. 21 Abs. 3, i
 Art. 21 Abs. 3, k
@@ -4058,32 +4202,32 @@ Art. 32 Abs. 3
 Titel 1.2.3
 Art. 33
 Art. 33 Abs. 2
-Art. 33 Abs. 2, a
-Art. 33 Abs. 2, b
-Art. 33 Abs. 2, c
-Art. 33 Abs. 2, d
-Art. 33 Abs. 2, e
-Art. 33 Abs. 2, f
-Art. 33 Abs. 2, g
-Art. 33 Abs. 2, h
-Art. 33 Abs. 2, i
-Art. 33 Abs. 2, k
-Art. 33 Abs. 2, l
-Art. 33 Abs. 2, m
-Art. 33 Abs. 3
-Art. 33 Abs. 3, a
-Art. 33 Abs. 3, b
-Art. 33 Abs. 3, c
-Art. 33 Abs. 3, d
-Art. 33 Abs. 3, e
-Art. 33 Abs. 3, f
-Art. 33 Abs. 3, g
 
 621.1
 Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 10.12.2014
 09.11.2016
 09.11.2016
@@ -4105,32 +4249,32 @@ Beschluss
 09.11.2016
 09.11.2016
 10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
 09.11.2016
 
 Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2017
 01.01.2017
@@ -4152,29 +4296,29 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 01.01.2017
 
 Änderung
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4200,31 +4344,31 @@ eingefügt
 geändert
 Titel geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 16-076
 16-076
 16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
 15-7
 16-076
 16-076
@@ -4246,30 +4390,30 @@ BAG-Fundstelle
 16-076
 16-076
 15-7
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
 16-076
 
 621.1
 Element
+Art. 33 Abs. 2, a
+Art. 33 Abs. 2, b
+Art. 33 Abs. 2, c
+Art. 33 Abs. 2, d
+Art. 33 Abs. 2, e
+Art. 33 Abs. 2, f
+Art. 33 Abs. 2, g
+Art. 33 Abs. 2, h
+Art. 33 Abs. 2, i
+Art. 33 Abs. 2, k
+Art. 33 Abs. 2, l
+Art. 33 Abs. 2, m
+Art. 33 Abs. 3
+Art. 33 Abs. 3, a
+Art. 33 Abs. 3, b
+Art. 33 Abs. 3, c
+Art. 33 Abs. 3, d
+Art. 33 Abs. 3, e
+Art. 33 Abs. 3, f
+Art. 33 Abs. 3, g
 Art. 33 Abs. 3, h
 Art. 33 Abs. 3, i
 Art. 33 Abs. 3, k
@@ -4295,29 +4439,29 @@ Art. 39
 Art. 40 Abs. 2
 Art. 41 Abs. 3
 Art. 41 Abs. 4
-Art. 42 Abs. 1
-Art. 42 Abs. 2
-Art. 42 Abs. 3
-Art. 43 Abs. 1
-Art. 46
-Art. 46 Abs. 1
-Art. 47 Abs. 1
-Art. 48 Abs. 1
-Art. 49 Abs. 1
-Art. 49 Abs. 2
-Art. 51
-Art. 51 Abs. 1
-Art. 51 Abs. 2
-Art. 52
-Art. 53 Abs. 1
-Art. 53 Abs. 2
-Art. 53 Abs. 3
-Art. 53 Abs. 4
-Art. 54
-Art. 55
 
 58
 Beschluss
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
@@ -4343,28 +4487,28 @@ Beschluss
 11.11.2015
 09.11.2016
 09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -4390,26 +4534,6 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 
 Änderung
 eingefügt
@@ -4420,6 +4544,26 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -4437,28 +4581,28 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
 
 BAG-Fundstelle
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
 16-076
 16-076
 16-076
@@ -4484,29 +4628,30 @@ BAG-Fundstelle
 15-98
 16-076
 16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-15-7
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
 
 59
 Element
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 43 Abs. 1
+Art. 46
+Art. 46 Abs. 1
+Art. 47 Abs. 1
+Art. 48 Abs. 1
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 51
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 52
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 53 Abs. 3
+Art. 53 Abs. 3
+Art. 53 Abs. 4
+Art. 54
+Art. 55
 Art. 55 Abs. 1
 Art. 55 Abs. 2
 Art. 55 Abs. 3
@@ -4531,30 +4676,30 @@ Art. 84 Abs. 2
 Art. 87 Abs. 5
 Art. 93 Abs. 2
 Art. 101 Abs. 1
-Art. 101 Abs. 2
-Art. 101 Abs. 3
-Art. 101 Abs. 4
-Art. 104 Abs. 2
-Art. 104 Abs. 2
-Art. 104 Abs. 4
-Art. 105 Abs. 1
-Art. 106 Abs. 1
-Art. 106 Abs. 2
-Art. 107 Abs. 2
-Art. 107 Abs. 3
-Art. 109 Abs. 2
-Art. 109 Abs. 3
-Art. 110 Abs. 2
-Art. 114 Abs. 1
-Art. 114 Abs. 1
-Art. 114 Abs. 2
-Art. 118 Abs. 1
-Art. 119 Abs. 1
-Art. 127 Abs. 1, a
-Art. 127 Abs. 1, b
 
 621.1
 Beschluss
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+09.11.2016
+09.11.2016
+09.11.2016
+21.11.2018
+09.11.2016
+09.11.2016
+09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
@@ -4579,29 +4724,29 @@ Beschluss
 09.11.2016
 10.12.2014
 10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-11.11.2015
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
-09.11.2016
-10.12.2014
-09.11.2016
-09.11.2016
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -4626,29 +4771,29 @@ Inkrafttreten
 01.01.2017
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+Titel geändert
 geändert
 eingefügt
 eingefügt
@@ -4673,29 +4818,29 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+15-7
+16-076
+16-076
+16-076
+18-095
+16-076
+16-076
+16-076
 16-076
 16-076
 16-076
@@ -4720,30 +4865,30 @@ BAG-Fundstelle
 16-076
 15-7
 15-7
-15-7
-15-7
-15-7
-15-98
-16-076
-16-076
-16-076
-16-076
-16-076
-16-076
-15-7
-16-076
-16-076
-16-076
-15-7
-16-076
-16-076
-15-7
-15-7
-15-7
-15-7
 
 621.1
 Element
+Art. 101 Abs. 2
+Art. 101 Abs. 3
+Art. 101 Abs. 4
+Art. 104 Abs. 2
+Art. 104 Abs. 2
+Art. 104 Abs. 4
+Art. 105 Abs. 1
+Art. 106 Abs. 1
+Art. 106 Abs. 2
+Art. 107 Abs. 2
+Art. 107 Abs. 3
+Art. 109 Abs. 2
+Art. 109 Abs. 3
+Art. 110 Abs. 2
+Art. 114 Abs. 1
+Art. 114 Abs. 1
+Art. 114 Abs. 2
+Art. 118 Abs. 1
+Art. 119 Abs. 1
+Art. 127 Abs. 1, a
+Art. 127 Abs. 1, b
 Art. 127 Abs. 2
 Art. 128 Abs. 2, f
 Art. 130 Abs. 2, e
@@ -4768,30 +4913,30 @@ Art. 161 Abs. 1, f
 Art. 161 Abs. 1, g
 Art. 164 Abs. 2
 Art. 167 Abs. 4
-Art. 169 Abs. 1
-Art. 171 Abs. 1
-Art. 171 Abs. 3
-Art. 173 Abs. 2
-Art. 173 Abs. 4
-Art. 174 Abs. 1
-Titel 3.3
-Art. 175
-Art. 176
-Art. 177
-Art. 178 Abs. 1
-Art. 179 Abs. 1
-Art. 180 Abs. 2
-Art. 181 Abs. 1
-Art. 181 Abs. 1
-Art. 182 Abs. 1
-Art. 185
-Art. 186
-Art. 192 Abs. 3, c
-Art. 192 Abs. 3, d
-Anhang 1
 
 60
 Beschluss
+10.12.2014
+10.12.2014
+10.12.2014
+11.11.2015
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+09.11.2016
+09.11.2016
+09.11.2016
+10.12.2014
+09.11.2016
+09.11.2016
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
 10.12.2014
 09.11.2016
 11.11.2015
@@ -4816,29 +4961,29 @@ Beschluss
 11.11.2015
 10.12.2014
 10.12.2014
-10.12.2014
-09.11.2016
-10.12.2014
-10.12.2014
-10.12.2014
-19.02.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
-21.12.2005
-10.12.2014
-10.12.2014
-09.11.2016
-09.11.2016
-15.10.2008
-15.10.2008
-09.11.2016
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2017
 01.01.2016
@@ -4863,27 +5008,6 @@ Inkrafttreten
 01.01.2016
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.06.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2006
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2009
-01.01.2009
-01.01.2017
 
 Änderung
 geändert
@@ -4892,6 +5016,27 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -4910,29 +5055,29 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-Inhalt geändert
 
 BAG-Fundstelle
+15-7
+15-7
+15-7
+15-98
+16-076
+16-076
+16-076
+16-076
+16-076
+16-076
+15-7
+16-076
+16-076
+16-076
+15-7
+16-076
+16-076
+15-7
+15-7
+15-7
+15-7
 15-7
 16-076
 15-98
@@ -4957,6 +5102,120 @@ BAG-Fundstelle
 15-98
 15-7
 15-7
+
+61
+
+621.1
+
+Element
+Art. 169 Abs. 1
+Art. 171 Abs. 1
+Art. 171 Abs. 3
+Art. 173 Abs. 2
+Art. 173 Abs. 4
+Art. 174 Abs. 1
+Titel 3.3
+Art. 175
+Art. 176
+Art. 177
+Art. 178 Abs. 1
+Art. 179 Abs. 1
+Art. 180 Abs. 2
+Art. 181 Abs. 1
+Art. 181 Abs. 1
+Art. 182 Abs. 1
+Art. 185
+Art. 186
+Art. 192 Abs. 3, c
+Art. 192 Abs. 3, d
+Anhang 1
+Anhang 2
+
+Beschluss
+10.12.2014
+09.11.2016
+10.12.2014
+10.12.2014
+10.12.2014
+19.02.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+21.12.2005
+10.12.2014
+10.12.2014
+09.11.2016
+09.11.2016
+15.10.2008
+15.10.2008
+09.11.2016
+11.11.2015
+
+Inkrafttreten
+01.01.2015
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.06.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2006
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2009
+01.01.2009
+01.01.2017
+01.01.2016
+
+Anhang 3
+Anhang 3
+
+27.10.2010
+10.12.2014
+
+01.01.2011
+01.01.2015
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
 15-7
 16-076
 15-7
@@ -4978,36 +5237,6 @@ BAG-Fundstelle
 08-114
 08-114
 16-076
-
-61
-
-621.1
-
-Element
-Anhang 2
-
-Beschluss
-11.11.2015
-
-Inkrafttreten
-01.01.2016
-
-Anhang 3
-Anhang 3
-
-27.10.2010
-10.12.2014
-
-01.01.2011
-01.01.2015
-
-Änderung
-Name und Inhalt
-geändert
-Inhalt geändert
-Inhalt geändert
-
-BAG-Fundstelle
 15-98
 10-108
 15-7
