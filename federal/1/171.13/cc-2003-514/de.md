@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 short: "GRN"
 lang: "de"
-version: "2015-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20151130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20151130-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Geschäftsreglement des Nationalrates
 171.13
 
 (GRN)
-vom 3. Oktober 2003 (Stand am 30. November 2015)
+vom 3. Oktober 2003 (Stand am 1. Januar 2018)
 
 Der Nationalrat (N),
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
@@ -445,7 +445,7 @@ Art. 16
 
 Leitung
 
-1 Die Präsidentin oder der Präsident der Kommission :
+1 Die Präsidentin oder der Präsident der Kommission:
 
 a.
 b.
@@ -971,8 +971,8 @@ Geschäftsreglement des Nationalrates
 
 171.13
 
-e.31 Geschäftsbericht des Bundesrates
-Art. 33cbis
+e. …
+Art. 33cbis 31
 In der Regel vertreten die Mitglieder des Bundesrates und die Bundeskanzlerin oder
 der Bundeskanzler vor dem Nationalrat diejenigen Teile des Geschäftsberichts des
 Bundesrates, die vom Geschäftsbereich ihres Departements beziehungsweise der
@@ -1011,6 +1011,7 @@ Sitzungszeiten
 1 Der Rat tagt in der Regel wie folgt:
 
 31
+
 32
 33
 
@@ -1022,12 +1023,9 @@ b.
 
 Dienstag: von 8.00 bis 13.00 Uhr; der Dienstagnachmittag bleibt für Fraktionssitzungen frei;
 
-c.
-
-Mittwoch: von 8.00 bis 13.00 Uhr und von 15.00 bis 19.00 Uhr;
-
 Eingefügt durch Ziff. I des Beschlusses des N vom 19. Dez. 2008 (Geschäftsbericht des
-Bundesrates), in Kraft seit 1. März 2009 (AS 2009 699; BBl 2008 1095 1105).
+Bundesrates) (AS 2009 699; BBl 2008 1095 1105). Aufgehoben durch Ziff. I des Beschlusses vom 29. Sept. 2017 (Geschäftsbericht des Bundesrates), mit Wirkung seit
+1. Jan. 2018 (AS 2017 5141; BBl 2017 3419 3425).
 Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
 Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 
@@ -1036,6 +1034,10 @@ Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008 (Parlamentsrecht
 171.13
 
 Bundesversammlung
+
+c.
+
+Mittwoch: von 8.00 bis 13.00 Uhr und von 15.00 bis 19.00 Uhr;
 
 d.
 
@@ -1083,7 +1085,10 @@ a.
 
 die behandelten und zurückgezogenen Beratungsgegenstände;
 
-b.34 …
+b.34
+
+…
+
 c.
 
 die Anträge;

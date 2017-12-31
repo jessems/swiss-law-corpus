@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2015-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20151130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20151130-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio nazionale
 171.13
 
 (RCN)
-del 3 ottobre 2003 (Stato 30 novembre 2015)
+del 3 ottobre 2003 (Stato 1° gennaio 2018)
 
 Il Consiglio nazionale,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -948,10 +948,8 @@ procede a un dibattito organizzato secondo l’articolo 47.30
 missione incaricata dell’esame preliminare inizi a deliberare sul decreto federale.
 3 Per ogni gruppo parlamentare il tempo di parola è di almeno 10 minuti.
 
-e.31 Rapporto di gestione del Consiglio federale
-Art. 33cbis
-Di norma, i consiglieri federali e il cancelliere della Confederazione difendono
-dinanzi alla Camera le parti del rapporto di gestione del Consiglio federale concernenti rispettivamente il loro dipartimento e la Cancelleria federale.
+e. ...
+Art. 33cbis31
 
 27
 28
@@ -968,7 +966,9 @@ Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di leg
 Nuovo testo giusta il n. I del D del CN del 25 set. 2015 (Procedura relativa al programma
 di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
 Introdotto dal n. I del D del CN del 19 dic. 2008 (Rapporto di gestione del Consiglio
-federale), in vigore dal 1° mar. 2009 (RU 2009 699; FF 2008 939 949).
+federale) (RU 2009 699; FF 2008 939 949). Abrogato del n. I del D del CN del 29 set.
+2017 (Rapporto di gestione del Consiglio federale), con effetto dal 1° gen. 2018
+(RU 2017 5141; FF 2017 2977 2983).
 
 Consiglio nazionale. R
 
