@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.405"
 title: "Richtlinien zur Freiwilligenarbeit"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/134085/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/134087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23968"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Freiwilligensie namentlich
 arbeit
 a. geeignete und ansprechende Rahmenbedingungen für die Freiwilligen und die Freiwilligenarbeit schaffen,
 b. die Kirchgemeindemitglieder und weitere Personen für die Freiwilligenarbeit gewinnen,
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 1
 
@@ -66,7 +66,8 @@ c. Planung, Koordination, Begleitung und Auswertung der Einsätze
 von Freiwilligen,
 d. Abschluss von Einsatzvereinbarungen mit Freiwilligen und Überprüfung des Einhaltens der Einsatzvereinbarungen,
 e. Planung und Organisation der Weiterbildung von Freiwilligen,
-f. Anweisung von Freiwilligen zum Besuch von Fort- und Weiterbildungen sowie Bewilligung von Gesuchen um Teilnahme an Fortund Weiterbildungen,
+f. Anweisung von Freiwilligen zum Besuch von Weiterbildungen6
+sowie Bewilligung von Gesuchen um Teilnahme an Weiterbildungen6,
 g. periodische Überprüfung der Rahmenbedingungen für die Freiwilligen und die Freiwilligenarbeit in der Kirchgemeinde.
 
 Unterstützung
@@ -99,8 +100,11 @@ der zugewiesenen Aufgabe,
 d. Genügen von Planung, Koordination und Begleitung der Einsätze,
 e. Zufriedenheit der Person oder Stelle, welcher der Einsatz zugutekommt.
 
-§ 10. Die Kirchgemeinden versichern Freiwillige gegen Unfälle, Unfallversicherung
-die diese im Zusammenhang mit der Freiwilligenarbeit erleiden.
+§ 10.6 1 Die Kirchgemeinden versichern Freiwillige, die nicht im UnfallRahmen eines Arbeitsverhältnisses obligatorisch gegen Nichtberufs- versicherung
+unfall versichert sind, gegen Unfälle, die diese im Zusammenhang mit
+der Freiwilligenarbeit erleiden.
+2 Die Versicherung gemäss Abs. 1 umfasst mindestens die Heilungskosten bei Spitalaufenthalten, ein Taggeld sowie Kapitalleistungen bei
+Invalidität und Tod.
 § 11. Die Haftung für Schäden, die Freiwillige im Rahmen ihrer Haftung
 Freiwilligenarbeit verursachen, richtet sich nach den Bestimmungen
 des Haftungsgesetzes2. Diese Bestimmungen sind sinngemäss anwendbar.
@@ -119,17 +123,18 @@ wendbar.
 § 15. Der Ersatz von Sachschäden, die Freiwillige im Zusammen- b. Sachschaden
 hang mit der Freiwilligenarbeit erleiden, richtet sich nach §§ 78 und 79
 der Vollzugsverordnung zur Personalverordnung5. Diese Bestimmungen sind sinngemäss anwendbar.
-§ 16. Der Schutz von Freiwilligen vor ungerechtfertigten Angrif- c. Rechtsschutz
-fen richtet sich nach § 49 der Personalverordnung4. Diese Bestimmung
-ist sinngemäss anwendbar.
-
-1. 4. 14 - 84
+1. 1. 18 - 99
 
 3
 
 181.405
 
 Richtlinien zur Freiwilligenarbeit
+
+c. Rechtsschutz
+
+§ 16. Der Schutz von Freiwilligen vor ungerechtfertigten Angriffen richtet sich nach § 49 der Personalverordnung4. Diese Bestimmung
+ist sinngemäss anwendbar.
 
 d. Auslagenersatz
 
@@ -149,13 +154,11 @@ zuständigen Person der Kirchgemeinde.
 3 Freiwillige, die nicht in der Lage sind, die vereinbarte Freiwilligenarbeit zu leisten, informieren unverzüglich die Ansprechperson gemäss
 § 6 Abs. 1 oder die für sie zuständige Person der Kirchgemeinde.
 
-b. Fort- und
-Weiterbildung
+b. Weiterbildung6
 
-§ 19. 1 Die Freiwilligen besuchen Fort- und Weiterbildungen, die
-sie persönlich und fachlich befähigen, Freiwilligenarbeit zu leisten.
-2 Die Kirchgemeinde trägt die Kosten für Fort- und Weiterbildungen, welche die Freiwilligen auf Anweisung oder mit Bewilligung der
-Ansprechperson gemäss § 6 Abs. 1 besuchen.
+§ 19. 1 Die Freiwilligen besuchen Weiterbildungen6, die sie persönlich und fachlich befähigen, Freiwilligenarbeit zu leisten.
+2 Die Kirchgemeinde trägt die Kosten für Weiterbildungen6, welche
+die Freiwilligen auf Anweisung oder mit Bewilligung der Ansprechperson gemäss § 6 Abs. 1 besuchen.
 
 c. Schweigepflicht
 
@@ -174,6 +177,8 @@ LS 170.1.
 3 LS 181.10.
 4 LS 181.40.
 5 LS 181.401.
+6 Fassung gemäss B vom 20. September 2017 (OS 72, 617; ABl 2017-10-06). In
+Kraft seit 1. Januar 2018.
 2
 
 4
