@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "511.61"
 title: "Vereinbarung über die interkantonalen Polizeieinsätze"
 lang: "de"
-version: "2006-11-09"
-source: "https://bgs.zg.ch/api/de/texts_of_law/511.61/versions/471/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/511.61/versions/1730/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21084"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vereinbarung über die interkantonalen Polizeieinsätze
 
 (IKAPOL)
 
-Vom 6. April 2006 (Stand 9. November 2006)
+Vom 6. April 2006 (Stand 1. Januar 2018)
 
 Die Regierungen der Kantone schliessen,[^1]
 
@@ -135,7 +135,7 @@ Nach Bedarf wird der Stab mit Vertretern weiterer Organisationen wie Armee, Gren
 
 ###### Art. 9 Abläufe
 
-<sup>1</sup> Sobald ein planbares oder unvorhergesehenes Grossereignis bekannt wird, orientiert der in erster Linie betroffene Kanton den Präsidenten der KKPKS, unter dessen Leitung die AG OP zusammentritt. Die Kantone regeln selber, wer innerhalb des Kantons und wann mit dem Antrag für einen IKAPOL-Einsatz an das Konkordat gelangt.
+<sup>1</sup> Sobald ein planbares oder unvorhergesehenes Grossereignis bekannt wird, orientiert der in erster Linie betroffene Kanton den Präsidenten der KKPKS, unter dessen Leitung die AG OP zusammentritt. Die Kantone regeln selber, wer innerhalb des Kantons und wann mit dem Antrag für einen IKAPOL-Einsatz an das Konkordat gelangt.[^3] \*
 
 <sup>2</sup> Das Konkordat prüft den Antrag und beurteilt den beantragten Kräfteeinsatz. Kommt es dabei zum Schluss, dass die Kräfte innerhalb des Konkordats selber und trotz bilateraler Unterstützung durch andere Korps nicht ausreichen, stellt es Antrag an die AG OP.
 
@@ -189,7 +189,7 @@ Nach Bedarf wird der Stab mit Vertretern weiterer Organisationen wie Armee, Gren
 
 ###### Art. 17 Aufhebung der geltenden Verwaltungsvereinbarung
 
-<sup>1</sup> Mit Inkrafttreten dieser Vereinbarung wird die geltende Verwaltungsvereinbarung vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss Artikel 16 der Bundesverfassung[^3] aufgehoben.
+<sup>1</sup> Mit Inkrafttreten dieser Vereinbarung wird die geltende Verwaltungsvereinbarung vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss Artikel 16 der Bundesverfassung[^4] aufgehoben.
 
 Bern, 14. März 2006
 
@@ -202,13 +202,16 @@ GS 28, 929
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 06.04.2006 | 09.11.2006 | Erlass | Erstfassung | GS 28, 929 |
+| 28.11.2017 | 01.01.2018 | Art. 9 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.04.2006 | 09.11.2006 | Erstfassung | GS 28, 929 |
+| Art. 9 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
 [^1]: Beschluss des RR’s des Kantons Zug vom 27. Juni 2006.
 [^2]: SR 101
-[^3]: AS 1 1
+[^3]: Delegation an die Sicherheitsdirektion für Anträge für einen IKAPOL-Einsatz an das Konkordat (§ 8 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^4]: AS 1 1
