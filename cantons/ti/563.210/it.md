@@ -1,18 +1,20 @@
 ---
 jurisdiction: "TI"
 number: "563.210"
-title: "Regolamento concernente l’uniformazione dei gradi e delle condizioni di stipendio dei Corpi di polizia cantonale e comunali"
+title: "Regolamento concernente l’uniformazione dei gradi e delle condizioni di stipendio dei corpi di polizia cantonale e comunali"
 lang: "it"
-version: "2017-06-06"
-source: "https://www.lexfind.ch/tolv/131842/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/131848/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23464"
 format: "pdf"
 ---
 
-1.4.2.5.2
+563.210
+
 Regolamento
 concernente l’uniformazione dei gradi e delle condizioni di stipendio
-dei Corpi di polizia cantonale e comunali (RUGraS)
+dei corpi di polizia cantonale e comunali
+(RUGraS)
 (del 1 giugno 2017)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -64,35 +66,60 @@ Art. 4
 Le indennità e la compensazione del lavoro straordinario sono uniformate con le
 condizioni cantonali. I Comuni applicano per analogia le disposizioni cantonali vigenti in materia e
 non possono erogare indennità non previste da tali normative.
-Formazione dei quadri
-Art. 5
-La formazione dei quadri delle polizie comunali corrisponde a quella della polizia
-cantonale; le polizie comunali applicano le disposizioni della polizia cantonale concernenti i
-contenuti obbligatori per la nomina a funzioni dirigenziali e di gendarmeria.
-Stipendi
-Art. 6
-Gli stipendi conseguiti al momento dell’entrata in vigore del presente regolamento
-possono essere mantenuti. La decisione spetta al Comune competente.
+Formazione1
+1La formazione per ciascuna funzione e il relativo grado è definita nell’allegato. Essa di
+Art. 52
+principio corrisponde alle esigenze per funzioni dirigenziali e di gendarmeria della polizia
+cantonale ed è vincolante anche per le polizie comunali.
+1
+2
 
-Periodo transitorio
-1I Comuni sede di un Corpo di polizia adeguano le proprie normative alle presenti
-Art. 7
-disposizioni entro il 31 dicembre 2017.
-2Il grado raggiunto dai singoli funzionari di polizia comunale deve essere adeguato entro al
-massimo due anni dall’entrata in vigore del presente regolamento.
+Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+1
+
+563.210
+2Per le funzioni di condotta o specialistiche sussiste l’obbligo di formazione fino al 56° anno di età.
+
+Per coloro che assumono tali posizioni oltre il 56° anno di età, sono definiti dei percorsi formativi
+ad hoc, d’intesa tra il relativo Comandante e il Centro formazione di polizia (CFP).
+Norme transitorie
+a) gradi, stipendi, e formazione3
+1I gradi e gli stipendi conseguiti al momento dell’entrata in vigore del presente
+Art. 64
+regolamento possono essere mantenuti. La decisione spetta al Comune competente.
+2Laddove il salario conseguito con il grado acquisito al 1° giugno 2017 dovesse risultare superiore
+all’importo massimo della classe di riferimento di cui all’allegato, sarà erogato un salario fisso
+corrispondente a quanto percepito a tale data.
+3Coloro che hanno assunto una funzione di condotta o specialistica dopo il 1° gennaio 2013 e
+ancora non dispongono della relativa formazione, sono tenuti ad ottenerla entro il 31 dicembre
+2022.
+4Qualora per una delle posizioni di cui all’allegato venga mantenuto un grado superiore
+precedentemente ottenuto, è necessario conseguire entro il 31 dicembre 2022 la formazione
+corrispondente al grado in uso.
+b) adeguamento normative5
+Art. 76
+I Comuni adeguano le proprie normative alle presenti disposizioni entro il 31 dicembre
+2018.
 Entrata in vigore
 Art. 8
 Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale
-1
-delle leggi ed entra immediatamente in vigore .
+delle leggi ed entra immediatamente in vigore.7
 
 Pubblicato nel BU 2017, 145.
 
-1
+Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+5 Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+6 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+7 Entrata in vigore: 6 giugno 2017 - BU 2017, 145.
+3
+4
 
-Entrata in vigore: 6 giugno 2017 - BU 2017, 145.
+2
 
-Allegato
+563.210
+Allegato8
 Per ognuna delle categorie di cui all’art. 2 RUGraS sono stati definiti gradi, funzioni e stipendi a
 partire dalla funzione di aspirante fino a quella di comandante.
 Seguono le tabelle da A a D con la seguente legenda:
@@ -164,495 +191,758 @@ aspirante
 Tabella A Polizia polo 1
 Funzione
 Grado
+Classi
 (min - max)
 
-Classi
-
-Formazione
-obbligatoria
-CAS CEP/CAS FIP,
-cours tactique pour
-of EM
-CAS CEP/CAS FIP,
-cours tactique pour
-of EM
+8
 
 comandante
 
 fino a magg
 
-vice
-comandante
+vice comandante
 
 fino a cap
 
-ufficiali
-
-Iten - ten
-
-classe dirigenti
-(direttori) secondo
-rod comunale
-classe dirigenti (vice
-direttori) secondo
-rod comunale.
-Fino al massimo
-della classe 36
-33 - 35
-
-sottufficiali
-specialisti
-
-sgt - sgtm c
-
-26 - 28
-
-CAS CEP/CAS FIP
-
-Osservazioni
-
-capo sezione/capo area. Il
-grado di Iten viene conferito
-solo al superamento del CAS
-CEP/CAS FIP e dopo 4 anni
-dalla precedente promozione
-formazione
-possono essere promossi ai
-specialistica definita gradi di sgt fino a sgtm c
-ad hoc in funzione
-anche gli agenti SAD 3, in
-dei compiti, che può modo da permettere che
-integrare periodi di vengano loro assegnate le
-stage pratici
-classi 27 o 28 come presso la
-comprensivi di un
-polizia cantonale
-
-sottufficiali
-superiori
-
-sottufficiali
-
-agenti
-
-aspiranti
-
-aiut c
-
-30 - 31
-
-aiut
-
-29 - 30
-
-sgtm c
-
-28 - 29
-
-sgtm
-
-27 - 28
-
-sgt c
-
-27
-
-sgt
-
-26
-
-cpl
-
-25
-
-app
-
-24
-
-agt
-
-23
-
-agt in formaz
-
-21
-
-asp
-
-18
-
-Tabella B Polizia polo 2
-Funzione
-Grado
-(min - max)
-
-lavoro d’esame.
-Giorni minimi di
-formazione: sgt c: 15
-giorni sgtm-sgtm c:
-20 giorni
-S CC1, CC1, FQ1 B, capo sezione/capo/gruppo/
-FQ1 ICT, FQ1
-responsabile di un servizio o
-SMEPI, UF1, S
-rispettivi sostituti
-CC2, CC2 e EPS
-S CC1, CC1, FQ1 B,
-FQ1 ICT, FQ1
-SMEPI, UF1, S CC2,
-CC2 e EPS
-S CC1, CC1, FQ1 B,
-FQ1 ICT, FQ1
-SMEPI, UF1, S CC2
-e CC2
-S CC1, CC1, FQ1 B,
-FQ1 ICT, FQ1
-SMEPI e UF1
-S CC1, CC1, FQ1 B,
-FQ1 ICT e FQ1
-SMEPI
-di regola il grado viene
-conseguito dopo 5 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 6 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 4 anni di
-servizio
-agenti a partire dal secondo
-anno di servizio
-agenti di nuova nomina
-nell’anno di introduzione alla
-professione. Nota: è
-obbligatorio il conseguimento
-dell’APF per agenti di polizia
-
-Classi
-
-Formazione
-obbligatoria
-CAS CEP/CAS FIP,
-cours tactique pour
-of EM
-CAS CEP/CAS FIP
-
-comandante
-
-fino a cap
-
-secondo rod
+Classe
+dirigenti
+(direttori)
+secondo
+ROD
 comunale
+14
 
-vice
-comandante
+ufficiali CA
 ufficiali
 sottufficiali
 specialisti
 
 fino a Iten
+ten
+Sgt
+sgt ccs
+sgtm
 
-34 - 35
+13
+12
+6
+7
+7
 
-fino a ten
-sgt - sgtm c
+Formazione
+obbligatoria
 
-33 - 34
-26 - 28
+Osservazioni
+
+CAS CEP/CAS FIP,
+cours tactique pour
+of EM
+
+CAS CEP/CAS FIP,
+cours tactique pour
+of EM
+CAS CEP/CAS FIP
+CAS CEP/CAS FIP
+Formazione
+specialistica definita
+ad hoc in funzione
+dei compiti, che può
+integrare periodi di
+stage pratici
+comprensivi di un
+
+possono essere
+promossi ai gradi di
+sgt
+fino a sgtm anche gli
+agenti SAD 3, in
+modo da permettere
+che
+
+Allegato modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+3
+
+563.210
 
 sottufficiali
 superiori
 
+sottufficiali
+
+agenti
+
+aspiranti
+
 aiut c
 
-30 - 31
+10
 
 aiut
 
-29 - 30
+9
 
 sgtm c
 
-28 - 29
+8
 
 sgtm
 
-27 - 28
+7
 
-Osservazioni
+sgt c
 
-CAS CEP/CAS FIP capo sezione/capo area
-formazione
-possono essere promossi ai
-specialistica definita gradi di sgt fino a sgtm c
-ad hoc in funzione
-anche gli agenti SAD 3, in
-dei compiti, che può modo da permettere che a loro
-integrare periodi di vengano assegnate le classi
-stage pratici
-27 o 28 come presso la polizia
-comprensivi di un
-cantonale
+7
+
+sgt
+
+6
+
+cpl
+
+5
+
+app
+
+5
+
+agt
+
+4
+
+agt in formaz
+
+Salario
+annuo
+62’806
+
+asp
+
+Salario
+annuo
+55’011
+4
+
+operatore di
+assistenti I
+centrale (117/118)
+operatore del
+assistente II
+traffico (controllo
+traffico, radar),
+assistenti di
+polizia locale e
+operatore di
+centrale polizia
+comunale
+operatore di
+assistente III /
+sportello,
+ausiliario
+cancelleria,
+supporto logistico,
+ausiliario polizia
+
+4
+
+3
+
+2
+
 lavoro d’esame.
-Giorni minimi di
-formazione: sgt c: 15
-giorni sgtm-sgtm c:
-20 giorni
-S CC1, CC1, FQ1 B, capo sezione/capo/gruppo/
+venga loro assegnata
+Giorni minimi
+la classe 7
+di formazione
+analogamente agli
+sgt-sgt css: 15
+isp della polizia
+sgtm: 20
+cantonale
+S CC1, CC1, FQ1 B, aiutc dev’essere il
 FQ1 ICT, FQ1
-responsabile di un servizio o
+sostituto di un
 SMEPI, UF1, S
-rispettivi sostituti
-CC2, CC2 e EPS
-S CC1, CC1, FQ1 B,
+ufficiale
+CC2, CC2
+e EPS
+S CC1, CC1, FQ1 B, per il resto: capo
 FQ1 ICT, FQ1
+sezione / capogruppo
 SMEPI, UF1, S
-CC2, CC2 e EPS
+/ responsabile di un
+CC2, CC2
+servizio o rispettivi
+e EPS
+sostituti
 S CC1, CC1, FQ1 B,
 FQ1 ICT, FQ1
 SMEPI, UF1, S CC2
 e CC2
 S CC1, CC1, FQ1 B,
+FQ1 ICT, FQ1
+SMEPI
+e UF1
+S CC1, CC1, FQ1 B,
+FQ1 ICT e FQ1
+SMEPI
+di regola il grado
+viene conseguito
+dopo 8 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 6 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 3 anni di
+servizio quale agente
+la promozione
+avviene di regola
+dopo 1 anno dal
+conseguimento
+dell’attestato
+professionale
+federale di agente di
+polizia.
+la promozione a
+agente in formazione
+attesta il
+completamento della
+Scuola di polizia e il
+conseguimento
+dell’attestato
+professionale
+federale di agente di
+polizia.
+
+Scuola assistenti
+di polizia
+Scuola assistenti
+di polizia
+
+563.210
+comunale
+
+Tabella B Polizia polo 2
+Funzione
+Grado
+Classi
+(min - max)
+comandante
+
+fino a cap
+
+vice comandante
+ufficiali
+
+fino a Iten
+ten
+
+Secondo
+ROD
+comunale,
+fino al max
+cl. 15
+13
+12
+
+sottufficiali
+specialisti
+
+sgt
+sgt ccs
+
+6
+7
+
+sottufficiali
+superiori
+
+aiut c
+
+10
+
+aiut
+
+9
+
+sgtm c
+
+8
+
+sgtm
+
+7
+
+sgt c
+
+7
+
+sgt
+
+6
+
+cpl
+
+5
+
+app
+
+5
+
+agt
+
+4
+
+agt in formaz
+
+salario
+annuo
+62’806
 
 sottufficiali
 
 agenti
 
-aspiranti
+Formazione
+obbligatoria
 
-sgt c
+Osservazioni
 
-27
+CAS CEP/CAS FIP,
+cours tactique pour
+of EM
+CAS CEP/CAS FIP
+CAS CEP/CAS FIP
 
-sgt
-
-26
-
-cpl
-
-25
-
-app
-
-24
-
-agt
-
-23
-
-agt in formaz
-
-21
-
-asp
-
-18
-
-Tabella C Polizia strutturata 1
-Funzione
-Grado
-(min - max)
-
+capo sezione/capo
+area
+Formazione
+possono essere
+specialistica definita promossi ai gradi di
+ad hoc in funzione
+sgt fino a sgt ccs
+dei compiti, che può anche gli agenti SAD
+integrare periodi di 3, in modo da
+stage pratici
+permettere che
+comprensivi di un
+venga loro assegnata
+lavoro d’esame.
+la classe 7
+Giorni minimi
+analogamente agli
+di formazione
+isp della polizia
+sft-sgt ccs: 15
+cantonale
+S CC1, CC1, FQ1 B, aiutc dev’essere il
+FQ1 ICT, FQ1
+sostituto di un
+SMEPI, UF1, S
+ufficiale; Per il resto:
+CC2, CC2 e EPS
+Capo sezione /
+capogruppo /
+responsabile di un
+servizio o rispettivi
+sostituti
+S CC1, CC1, FQ1 B,
+FQ1 ICT, FQ1
+SMEPI, UF1, S
+CC2, CC2
+e EPS
+S CC1, CC1, FQ1 B,
+FQ1 ICT, FQ1
+SMEPI, UF1, S CC2
+e CC2
+S CC1, CC1, FQ1 B,
 FQ1 ICT, FQ1
 SMEPI e UF1
 S CC1, CC1, FQ1 B,
 FQ1 ICT e FQ1
 SMEPI
-di regola il grado viene
-conseguito dopo 5 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 6 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 4 anni di
+di regola il grado
+viene conseguito
+dopo 8 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 6 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 3 anni di
 servizio
-agenti a partire dal secondo
-anno di servizio
-agenti di nuova nomina
-nell’anno di introduzione alla
-professione. Nota: è
-obbligatorio il conseguimento
-dell’APF per agenti di polizia
+la promozione
+avviene di regola
+dopo 1 anno dal
+conseguimento
+dell’attestato
+professionale
+federale di agente di
+polizia.
+la promozione a
+agente in formazione
+attesta il
+completamento della
+Scuola di polizia e il
+conseguimento
 
+5
+
+563.210
+dell’attestato
+professionale
+federale di agente di
+polizia.
+aspiranti
+
+asp
+
+operatore di
+centrale (117/118)
+operatore del
+traffico (controllo
+traffico, radar),
+assistenti di
+polizia locale e
+operatore di
+centrale polizia
+comunale
+operatore di
+sportello,
+cancelleria,
+supporto
+logistico,
+ausiliario polizia
+comunale
+
+assistenti I
+
+salario
+annuo
+55’011
+4
+
+assistente II
+
+3
+
+assistente III /
+ausiliario
+
+2
+
+Tabella C Polizia strutturata 1
+Funzione
+Grado
 Classi
-
-Formazione
-obbligatoria
+(min - max)
+comandante
+vice comandante
 
 ten
-aiut c
+Aiut c
 aiut
-sgtm c
 
-33
-30 - 31
-29 - 30
-28 - 29
-
-CAS CEP/CAS FIP
+12
+10
+9
 
 sottufficiali
 superiori
 
 sgtm
 
-27 - 28
+7
 
 sottufficiali
 
 sgt c
+
+7
+
 sgt
 
-27
-26
+6
 
 cpl
 
-25
+5
 
 app
 
-24
+5
 
 agt
 
-23
+4
 
 agt in formaz
 
-21
+Salario
+annuo
+62’806
 
 asp
 
-18
-
-comandante
-vice
-comandante
+Salario
+annuo
+55’011
 
 agenti
 
 aspiranti
 
-Tabella D Polizia strutturata 2
-Funzione
-Grado
-(min - max)
+6
 
-Osservazioni
-
-S CC1, CC1, FQ1 B,
-FQ1 ICT, FQ1
-SMEPI, UF1, S
-CC2, CC2 e EPS
-S CC1, CC1, FQ1 B, capo gruppo/responsabile di
-FQ1 ICT, FQ1
-un servizio o rispettivi sostituti
-SMEPI e UF1
-di regola il grado viene
-conseguito dopo 5 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 6 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 4 anni di
-servizio
-agenti a partire dal secondo
-anno di servizio
-agenti di nuova nomina
-nell’anno di introduzione alla
-professione. Nota: è
-obbligatorio il conseguimento
-dell’APF per agenti di polizia
-
-Classi
+Scuola assistenti
+di polizia
+Scuola assistenti
+di polizia
 
 Formazione
 obbligatoria
 
-S CC1, CC1, FQ1 B,
-FQ1 ICT, FQ1
-SMEPI, UF1, S
-CC2, CC2, EPS
-S CC1, CC1, FQ1 B,
-FQ1 ICT, FQ1
-SMEPI, UF1, S
-CC2, CC2, EPS
-S CC1, CC1, FQ1 B, capo gruppo/responsabile di
-FQ1 ICT, FQ1
-un servizio
-SMEPI
-sostituto capo gruppo/
-responsabile servizio o
-sostituto oppure il grado viene
-conseguito di regola dopo 5
-anni dall’ultima promozione
-di regola il grado viene
+Osservazioni
 
+CAS CEP/CAS FIP
+S CC1, CC1, FQ1 B,
+FQ1 ICT, FQ1
+SMEPI, UF1, S
+CC2, CC2 e EPS
+S CC1, CC1, FQ1 B, capo gruppo/
+FQ1 ICT, FQ1
+responsabile di un
+SMEPI e UF1
+servizio o rispettivi
+sostituti
+S CC1, CC1, FQ1 B,
+FQ1 ICT e FQ1
+SMEPI
+di regola il grado
+viene conseguito
+dopo 8 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 6 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 3 anni di
+servizio
+la promozione
+avviene di regola
+dopo 1 anno dal
+conseguimento
+dell’attestato
+professionale
+federale di agente di
+polizia.
+la promozione a
+agente in formazione
+attesta il
+completamento della
+Scuola di polizia e il
+conseguimento
+dell’attestato
+professionale
+federale di agente di
+polizia.
+
+563.210
+operatore di
+centrale (117/118)
+operatore del
+traffico (controllo
+traffico, radar),
+assistenti di
+polizia locale e
+operatore di
+centrale polizia
+comunale
+operatore di
+sportello,
+cancelleria,
+supporto
+logistico,
+ausiliario polizia
+comunale
+
+assistenti I
+
+4
+
+assistente II
+
+3
+
+assistente III /
+ausiliario
+
+2
+
+Tabella D Polizia strutturata 2
+Funzione
+Grado
+Classi
+(min - max)
 comandante
 
 aiut c
 aiut
 
-30 - 31
-29 - 30
+10
+9
 
-vice
-comandante
+vice comandante
 
 sgtm c
 sgtm
 
-28 - 29
-27 - 28
+8
+7
 
 sottufficiali
 
 sgt c
 
-27
+7
 
 sgt
 
-26
+6
 
 cpl
 
-25
-
-Osservazioni
-
-agenti
-
-aspiranti
+5
 
 app
 
-24
+5
 
 agt
 
-23
+4
 
 agt in formaz
 
-21
+Salario
+annuo
+62’806
+
+aspiranti
 
 asp
 
-18
+operatore di
+centrale (117/118)
+operatore del
+traffico (controllo
+traffico, radar),
+assistenti di
+polizia locale e
 
-conseguito dopo 6 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 4 anni di
+assistenti I
+
+Salario
+annuo
+55’011
+4
+
+assistente II
+
+3
+
+agenti
+
+Scuola assistenti
+di polizia
+Scuola assistenti
+di polizia
+
+Formazione
+obbligatoria
+S CC1, CC1, FQ1
+B, FQ1 ICT, FQ1
+SMEPI, UF1, S
+CC2, CC2, EPS
+S CC1, CC1, FQ1
+B, FQ1 ICT, FQ1
+SMEPI, UF1, S
+CC2, CC2
+S CC1, CC1, FQ1
+B, FQ1 ICT, FQ1
+SMEPI
+
+Osservazioni
+
+capo gruppo/
+responsabile di un
 servizio
-agenti a partire dal secondo
-anno di servizio
-agenti di nuova nomina
-nell’anno di introduzione alla
-professione. Nota: è
-obbligatorio il conseguimento
-dell’APF per agenti di polizia
+sostituto capo
+gruppo/responsabile
+servizio o sostituto
+oppure il grado viene
+conseguito di regola
+dopo 8 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 6 anni
+dall’ultima
+promozione
+di regola il grado
+viene conseguito
+dopo 3 anni di
+servizio
+la promozione
+avviene di regola
+dopo 1 anno dal
+conseguimento
+dell’attestato
+professionale federale
+di agente di polizia.
+la promozione a
+agente in formazione
+attesta il
+completamento della
+Scuola di polizia e il
+conseguimento
+dell’attestato
+professionale federale
+di agente di polizia.
+
+Scuola assistenti
+di polizia
+Scuola assistenti
+di polizia
+
+7
+
+563.210
+operatore di
+centrale polizia
+comunale
+operatore di
+assistente III /
+sportello,
+ausiliario
+cancelleria,
+supporto logistico,
+ausiliario polizia
+comunale
+
+8
+
+2
