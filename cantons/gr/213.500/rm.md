@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49024/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49029/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart il stadi civil dal chantun Grischun
 (OSCC)
-dals 20-03-2007 (versiun dals 01-01-2016)
+dals 20-03-2007 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 20 da la lescha
 introductiva tar il cudesch civil svizzer 2)
@@ -34,12 +34,12 @@ Sco circuls da stadi civil vegnan designads: *
 Müstair;
 4. * Landquart cun sedia uffiziala a Landquart, cumpigliond la regiun Landquart;
 5. * Malögia cun sedia uffiziala a San Murezzan, cumpigliond la regiun Malögia;
-6. * Moesano cun sedia uffiziala a Sta. Maria i.C., cumpigliond la regiun Moesa;
+6. * Moesa cun sedia uffiziala a Sta. Maria i.C., cumpigliond la regiun Moesa;
 7. * Plessur cun sedia uffiziala a Cuira, cumpigliond la regiun Plessur;
 8. * Partenz/Tavau cun sedia uffiziala a Tavau, cumpigliond la regiun
 Partenz/Tavau;
 9. * Surselva cun sedia uffiziala a Glion, cumpigliond la regiun Surselva;
-10. * Valposchiavo cun sedia uffiziala a Puschlav, cumpigliond la regiun Bernina;
+10. * Bernina cun sedia uffiziala a Puschlav, cumpigliond la regiun Bernina;
 11. * Viamala cun sedia uffiziala a Cazas, cumpigliond la regiun Viamala.
 12. * …
 13. * …
@@ -230,34 +230,79 @@ CS 211.112.2
 …
 
 213.500
+Art. 14a *
+
+Renviament a la derivanza en cas dal dretg da burgais (supplement
+en parantesas)
+1. dumonda
+1
+Dumondas tenor l'artitgel 89 alinea 2bis da la lescha da vischnancas dal chantun
+Grischun1) ston vegnir inoltradas cun il formular uffizial a l'uffizi da stadi civil ch'è
+cumpetent per il lieu d'origin, agiuntond ina copia dal passaport u da la carta
+d'identitad. Persunas che n'abitan betg en il chantun Grischun ston er anc agiuntar in
+attest da domicil.
+2
+Conjugals u persunas che vivan en in partenadi registrà pon inoltrar ina dumonda
+cuminaivla, sche la medema anteriura vischnanca burgaisa duai vegnir inscritta en
+parantesas.
+3
+Uffants pon vegnir inclus en la dumonda dals geniturs u d'in genitur, sche:
+a)
+els èn minorens cur che la dumonda vegn inoltrada;
+b)
+els han il medem dretg da burgais sco ils geniturs petents u il genitur petent; e
+c)
+il consentiment da las persunas cun dretg da tgira è avant maun.
+4
+Uffants minorens da 16 onns e dapli ston declerar en scrit lur atgna voluntad.
+Art. 14b *
+2. taxas
+1
+Sche la dumonda vegn acceptada, importa la taxa 75 francs per ina persuna singula
+e supplementarmain 10 francs per mintga ulteriura persuna che vegn inclusa en la
+dumonda cuminaivla.
+2
+Dal rest èn applitgablas las disposiziuns da l'ordinaziun davart ils custs en
+proceduras administrativas2).
 Art. 15
 Procedura da recurs
 1
 La procedura da recurs sa drizza tenor las disposiziuns da la lescha davart la
-giurisdicziun administrativa1) concernent il recurs administrativ.
+giurisdicziun administrativa3) concernent il recurs administrativ.
 
 3. Disposiziuns finalas
 Art. 16
 
-Midada dal dretg vertent2)
+Midada dal dretg vertent4)
 
 Art. 17
 Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur il 1. d'avrigl 2007.
-2
-Cun quest termin vegn abolida l'ordinaziun davart il stadi civil (OSCC) dal 1. da
-favrer 20053).
 
 1)
 2)
 3)
+4)
 
+DG 175.050
+DG 370.120
 DG 370.100
 Las midadas dal dretg vertent na vegnan betg inditgadas.
-CUL 2005, FUC 354
 
 5
+
+213.500
+2
+
+Cun quest termin vegn abolida l'ordinaziun davart il stadi civil (OSCC) dal 1. da
+favrer 20055).
+
+5)
+
+6
+
+CUL 2005, FUC 354
 
 213.500
 
@@ -300,8 +345,10 @@ Conclus
 01-12-2015
 01-12-2015
 01-12-2015
-
-6
+12-12-2017
+12-12-2017
+12-12-2017
+12-12-2017
 
 Entrada en vigur
 01-04-2007
@@ -341,6 +388,10 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
@@ -380,6 +431,10 @@ Art. 10 al. 1, b), 3.
 Art. 10 al. 1, b), 4.
 Art. 10 al. 2
 Art. 14
+Art. 1 al. 2, 6.
+Art. 1 al. 2, 10.
+Art. 14a
+Art. 14b
 
 Modificaziun
 emprima versiun
@@ -419,6 +474,10 @@ midada
 integraziun
 integraziun
 aboliziun
+midada
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-043
@@ -451,6 +510,12 @@ Publicaziun en la CUL
 2015-043
 2015-043
 2015-043
+2017-044
+2017-044
+2017-044
+2017-044
+
+7
 
 213.500
 
@@ -465,9 +530,11 @@ Art. 1 al. 2, 3.
 Art. 1 al. 2, 4.
 Art. 1 al. 2, 5.
 Art. 1 al. 2, 6.
+Art. 1 al. 2, 6.
 Art. 1 al. 2, 7.
 Art. 1 al. 2, 8.
 Art. 1 al. 2, 9.
+Art. 1 al. 2, 10.
 Art. 1 al. 2, 10.
 Art. 1 al. 2, 11.
 Art. 1 al. 2, 12.
@@ -493,6 +560,10 @@ Art. 10 al. 2
 Art. 11
 Art. 12 al. 1
 Art. 14
+Art. 14a
+Art. 14b
+
+8
 
 Conclus
 20-03-2007
@@ -504,10 +575,12 @@ Conclus
 01-12-2015
 01-12-2015
 01-12-2015
+12-12-2017
 01-12-2015
 01-12-2015
 01-12-2015
 01-12-2015
+12-12-2017
 01-12-2015
 01-12-2015
 01-12-2015
@@ -532,6 +605,8 @@ Conclus
 23-02-2010
 21-12-2010
 01-12-2015
+12-12-2017
+12-12-2017
 
 Entrada en vigur
 01-04-2007
@@ -543,10 +618,12 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2018
 01-01-2016
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2018
 01-01-2016
 01-01-2016
 01-01-2016
@@ -571,9 +648,13 @@ Entrada en vigur
 01-04-2010
 01-01-2011
 01-01-2016
+01-01-2018
+01-01-2018
 
 Modificaziun
 emprima versiun
+midada
+midada
 midada
 midada
 midada
@@ -610,6 +691,8 @@ integraziun
 revisiun totala
 midada
 aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-043
@@ -619,6 +702,12 @@ Publicaziun en la CUL
 2015-043
 2015-043
 2015-043
+2017-044
+2015-043
+2015-043
+2015-043
+2015-043
+2017-044
 2015-043
 2015-043
 2015-043
@@ -638,9 +727,5 @@ Publicaziun en la CUL
 2015-043
 2015-043
 2015-043
-2015-043
-2015-043
-2015-043
-2015-043
-
-7
+2017-044
+2017-044
