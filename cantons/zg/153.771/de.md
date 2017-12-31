@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.771"
 title: "Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion"
 lang: "de"
-version: "2017-03-25"
-source: "https://www.lexfind.ch/tolv/117133/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/117135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21320"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verfügung über die Zeichnungsberechtigung und die
 Delegation von Zuständigkeiten in der Finanzdirektion
-Vom 17. Februar 2012 (Stand 25. März 2017)
+Vom 17. Februar 2012 (Stand 1. Januar 2018)
 
 Die Finanzdirektion des Kantons Zug,
 gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der
@@ -23,8 +23,8 @@ Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)1),
 § 1 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Per­
 sonalgesetz, PG) vom 1. September 19942), § 40 des Gesetzes über den Fi­
 nanzhaushalt des Kantons und der Gemeinden vom 31. August 2006 (Fi­
-nanzhaushaltgesetz, FHG)3) und auf § 2 der Delegationsverordnung vom
-23. November 1999 (DelV)4),
+nanzhaushaltgesetz, FHG)3) und auf § 2 der Delegationsverordnung (DelV)
+vom 28. November 20174), *
 verfügt:
 § 1
 Geltungsbereich
@@ -139,8 +139,8 @@ Entscheide gemäss Delegationsverordnung
 Die Amtsleiterinnen und Amtsleiter entscheiden bis zu einem Betrag von
 150 000 Franken über die Einholung von verwaltungsexternen Gutachten
 gemäss § 20 des Kantonsratsbeschlusses über die Geschäftsordnung des Re­
-gierungsrats (GO RR) vom 26. September 20132) sowie § 3 Abs. 1 Bst. a
-der Delegationsverordnung vom 23. November 19993).
+gierungsrats (GO RR) vom 26. September 20132) sowie § 3 Abs. 1 Ziff. 1
+der Delegationsverordnung (DelV) vom 28. November 20173). *
 § 7
 Vorbehalt weiterer Vorschriften
 1
@@ -180,6 +180,8 @@ Beschluss
 17.03.2017
 17.03.2017
 17.03.2017
+28.11.2017
+28.11.2017
 
 4
 
@@ -189,6 +191,8 @@ Inkrafttreten
 25.03.2017
 25.03.2017
 25.03.2017
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -196,6 +200,8 @@ Erlass
 § 6 Abs. 1
 § 6a
 § 6b
+Ingress
+§ 6b Abs. 1
 
 Änderung
 Erstfassung
@@ -203,6 +209,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 413
@@ -210,43 +218,55 @@ GS 2017/015
 GS 2017/015
 GS 2017/015
 GS 2017/015
+GS 2017/076
+GS 2017/076
 
 153.771
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
 § 1 Abs. 2
 § 6 Abs. 1
 § 6a
 § 6b
+§ 6b Abs. 1
 
 Beschluss
 17.02.2012
+28.11.2017
 17.03.2017
 17.03.2017
 17.03.2017
 17.03.2017
+28.11.2017
 
 Inkrafttreten
 01.03.2012
+01.01.2018
 25.03.2017
 25.03.2017
 25.03.2017
 25.03.2017
+01.01.2018
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 31, 413
+GS 2017/076
 GS 2017/015
 GS 2017/015
 GS 2017/015
 GS 2017/015
+GS 2017/076
 
 5
