@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.16"
 title: "Verordnung über das Risikomanagement"
 lang: "de"
-version: "2014-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.16/versions/2071/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.16/versions/2090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3899"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über das Risikomanagement
 
-Vom 09.04.2013 (Stand 01.02.2014)
+Vom 09.04.2013 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], § 4 Absatz 1 des Gesetzes vom 6. Juni 1983[^2] über die Organisation des Regierungsrates und der kantonalen Verwaltung sowie § 2 Finanzhaushaltsgesetz vom 18. Juni 1987[^3],
+gestützt auf § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -136,13 +136,13 @@ GS 38.0098
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 09.04.2013 | 01.02.2014 | Erlass | Erstfassung | GS 38.0098 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.04.2013 | 01.02.2014 | Erstfassung | GS 38.0098 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 28.436, SGS 140
-[^3]: GS 29.492, SGS 310
+[^1]: GS 2017.083, SGS 140
