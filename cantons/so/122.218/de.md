@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2017-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4600/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.06.2017)
+Vom 25.05.2004 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -273,9 +273,9 @@ beschliesst:
   -  Erteilung der Fähigkeitsausweise für Bieneninspektoren und Bieneninspektorinnen;
   -  Wahl der Schätzungsexperten und Schätzungsexpertinnen;
   -  Wahl der Bieneninspektoren und Bieneninspektorinnen.
-- f) vom Chef oder von der Chefin des Amtes für Berufliche Vorsorge und Stiftungsaufsicht:
-  -  Verfügungen in Ausübung der Aufsicht nach Artikel 84 Absatz 2 sowie Artikel 89<sup>bis</sup> des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 in Verbindung mit Artikel 62 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982;
-  -  Eintragungen und Streichungen von Personalvorsorgeeinrichtungen im Register für die berufliche Vorsorge.
+- f)\* vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin der Abteilung Stiftungsaufsicht:
+  -  Verfügungen in Ausübung der Aufsicht gemäss Schweizerischem Zivilgesetzbuch vom 10. Dezember 1907.
+  -  …
 - g) vom Chef oder von der Chefin des Amtes für Gemeinden: Verfügungen und Anordnungen nach der Gesetzgebung über
   -  die Gemeinden;
   -  das Bürgerrecht; diese Verrichtungen können auch vom Leiter oder von der Leiterin Bürgerrecht unterzeichnet werden;
@@ -507,6 +507,9 @@ GS 99, 156
 | 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 17. | eingefügt | GS 2016, 30 |
 | 21.03.2017 | 01.06.2017 | § 4 Abs. 1, l<sup>bis</sup>), 2. | geändert | GS 2017, 11 |
 | 21.03.2017 | 01.06.2017 | § 4 Abs. 1, l<sup>bis</sup>), 3. | eingefügt | GS 2017, 11 |
+| 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f) | geändert | GS 2017, 59 |
+| 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 1. | geändert | GS 2017, 59 |
+| 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 2. | aufgehoben | GS 2017, 59 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -695,6 +698,9 @@ GS 99, 156
 | § 7 Abs. 1, d) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, e) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, e), 2. | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
+| § 7 Abs. 1, f) | 19.12.2017 | 01.01.2018 | geändert | GS 2017, 59 |
+| § 7 Abs. 1, f), 1. | 19.12.2017 | 01.01.2018 | geändert | GS 2017, 59 |
+| § 7 Abs. 1, f), 2. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017, 59 |
 | § 7 Abs. 1, g), 2. | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, g), 3. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | § 7 Abs. 1, g), 4. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
