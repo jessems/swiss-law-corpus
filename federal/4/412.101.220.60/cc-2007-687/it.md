@@ -4,363 +4,783 @@ sr: "412.101.220.60"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/687"
 title: "Ordinanza della SEFRI dell' 8 agosto 2007 sulla formazione professionale di base Fabbricante di strumenti musicali con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/687/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-687-20130101-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/687/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-687-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
+
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Fabbricante di strumenti musicali con
+attestato federale di capacità (AFC)
 
 412.101.220.60
 
-Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Fabbricante di strumenti musicali con <br>attestato federale di capacità (AFC)
+dell’8 agosto 2007 (Stato 1° gennaio 2018)
 
-dell’8 agosto 2007 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+Fabbricante di strumenti musicali AFC
+Musikinstrumentenbauerin EFZ/Musikinstrumentenbauer EFZ
+Factrice d’instruments de musique CFC/
+Facteur d’instruments de musique CFC
+54208
+54209
+54210
+54211
+54212
 
-|  | Fabbricante di strumenti musicali AFC |
-|---|---|
-|  | Musikinstrumentenbauerin EFZ/Musikinstrumentenbauer EFZ |
-|  | Factrice d’instruments de musique CFC/ Facteur d’instruments de musique CFC |
-| 54208 | Fabbricazione di strumenti a fiato |
-| 54209 | Riparazione di strumenti a fiato |
-| 54210 | Fabbricazione di pianoforti |
-| 54211 | Fabbricazione di organi |
-| 54212 | Fabbricazione di canne d’organo |
+Fabbricazione di strumenti a fiato
+Riparazione di strumenti a fiato
+Fabbricazione di pianoforti
+Fabbricazione di organi
+Fabbricazione di canne d’organo
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002<sup>[^2]</sup> sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003<sup>[^3]</sup> sulla formazione <br>professionale (OFPr),
+Sezione 1: Oggetto, indirizzi professionali e durata
+Art. 1
 
-ordina:
+Denominazione, profilo e indirizzi professionali
 
-# Sezione 1: Oggetto, indirizzi professionali e durata
+1 La denominazione professionale è fabbricante di strumenti musicali AFC.
+2 I fabbricanti di strumenti musicali AFC dispongono di capacità e competenze
 
-###### Art. 1 Denominazione, profilo e indirizzi professionali
+fondamentali per far fronte in modo sicuro a compiti ed esigenze nei seguenti campi:
+strumento, fabbricazione, lavorazione artigianale e approccio economico-aziendale a
+livello teorico e operativo. Sono in grado di suonare lo strumento; ai clienti manife-
 
-<sup>1</sup> La denominazione professionale è fabbricante di strumenti musicali AFC.
+RU 2007 4939
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 39 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
+delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>2</sup> I fabbricanti di strumenti musicali AFC dispongono di capacità e competenze fondamentali per far fronte in modo sicuro a compiti ed esigenze nei seguenti campi: strumento, fabbricazione, lavorazione artigianale e approccio economico-aziendale a livello teorico e operativo. Sono in grado di suonare lo strumento; ai clienti manifestano gioia per la musica e forniscono consulenza. La fabbricazione di strumenti musicali è l’arte di produrre e riparare strumenti musicali.
+1
 
-Per eseguire in modo autonomo e competente i singoli lavori, i fabbricanti di strumenti musicali AFC possiedono abilità manuale e interesse per compiti organizzativi e pianificatori. Dimostrano un atteggiamento orientato alla clientela, impegno sociale, consapevolezza e comportamento ecologico, nonché adeguata flessibilità. Essi hanno altresì una buona resistenza fisica.
+412.101.220.60
 
-<sup>3</sup>
+Istruzione professionale
 
-Nella professione di fabbricante di strumenti musicali AFC sono previsti i seguenti indirizzi professionali:
+stano gioia per la musica e forniscono consulenza. La fabbricazione di strumenti
+musicali è l’arte di produrre e riparare strumenti musicali.
+Per eseguire in modo autonomo e competente i singoli lavori, i fabbricanti di strumenti musicali AFC possiedono abilità manuale e interesse per compiti organizzativi
+e pianificatori. Dimostrano un atteggiamento orientato alla clientela, impegno sociale, consapevolezza e comportamento ecologico, nonché adeguata flessibilità. Essi
+hanno altresì una buona resistenza fisica.
+3 Nella professione di fabbricante di strumenti musicali AFC sono previsti i seguenti
 
-- a. fabbricazione di strumenti a fiato;
-- b. riparazione di strumenti a fiato;
-- c. fabbricazione di pianoforti;
-- d. fabbricazione di organi;
-- e. fabbricazione di canne d’organo.
+indirizzi professionali:
+a.
 
-<sup>4</sup> L’indirizzo professionale è specificato nel contratto di tirocinio prima dell’inizio della formazione professionale di base.
+fabbricazione di strumenti a fiato;
 
-###### Art. 2 Durata e inizio
+b.
 
-<sup>1</sup> La formazione professionale di base dura quattro anni.
+riparazione di strumenti a fiato;
 
-<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+c.
 
-# Sezione 2: Obiettivi ed esigenze
+fabbricazione di pianoforti;
 
-###### Art. 3 Competenze
+d.
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative secondo gli articoli da 4 a 6.
+fabbricazione di organi;
 
-<sup>2</sup> Essi valgono per tutti i luoghi di formazione.
+e.
 
-###### Art. 4 Competenza professionale
+fabbricazione di canne d’organo.
+
+4 L’indirizzo professionale è specificato nel contratto di tirocinio prima dell’inizio
+
+della formazione professionale di base.
+Art. 2
+
+Durata e inizio
+
+1 La formazione professionale di base dura quattro anni.
+2 L’inizio della formazione professionale di base segue il calendario scolastico della
+
+relativa scuola professionale.
+
+Sezione 2: Obiettivi ed esigenze
+Art. 3
+
+Competenze
+
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
+
+sotto forma di competenze operative secondo gli articoli da 4 a 6.
+2 Essi valgono per tutti i luoghi di formazione.
+
+Art. 4
+
+Competenza professionale
 
 La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
 
-- a. familiarità con lo strumento musicale;
-- b. lavorazione artigianale;
-- c. riparazione e fabbricazione;
-- d. contatto con la clientela;
-- e. approccio economico-aziendale a livello teorico e operativo;
-- f. contratti, diritto del lavoro e amministrazione.
+2
 
-###### Art. 5 Competenza metodologica
+a.
+
+familiarità con lo strumento musicale;
+
+b.
+
+lavorazione artigianale;
+
+c.
+
+riparazione e fabbricazione;
+
+d.
+
+contatto con la clientela;
+
+e.
+
+approccio economico-aziendale a livello teorico e operativo;
+
+f.
+
+contratti, diritto del lavoro e amministrazione.
+
+Formazione professionale di base Fabbricante di strumenti musicali
+con AFC. O della SEFRI
+
+Art. 5
+
+412.101.220.60
+
+Competenza metodologica
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. tecniche di lavoro e risoluzione di problemi;
-- b. approccio reticolare, orientato al processo, a livello teorico e operativo;
-- c. strategie d’apprendimento;
-- d. modo di lavorare creativo;
-- e. approccio economico a livello teorico e operativo.
+tecniche di lavoro e risoluzione di problemi;
 
-###### Art. 6 Competenza sociale e personale
+b.
 
-La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
+approccio reticolare, orientato al processo, a livello teorico e operativo;
 
-- a. apprendimento continuo;
-- b. sensibilità;
-- c. interesse musicale;
-- d. interessi culturali;
-- e. responsabilità personale;
-- f. capacità di rappresentazione spaziale;
-- g. disciplina, precisione;
-- h. orientamento verso la qualità;
-- i. comportamento ecologico;
-- j. forme comportamentali.
+c.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+strategie d’apprendimento;
 
-###### Art. 7
+d.
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+modo di lavorare creativo;
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+e.
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+approccio economico a livello teorico e operativo.
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+Art. 6
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+Competenza sociale e personale
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1440 lezioni. Esso include 160 lezioni per l’insegnamento dello sport.
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti
+ambiti:
+a.
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 30 e massima di 58 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+apprendimento continuo;
 
-###### Art. 9 Lingua d’insegnamento
+b.
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+sensibilità;
 
-<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+c.
 
-<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+interesse musicale;
 
-# Sezione 5: Piano di formazione e cultura generale
+d.
 
-###### Art. 10 Piano di formazione
+interessi culturali;
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+e.
 
-<sup>2</sup>
+responsabilità personale;
 
-Esso specifica le competenze operative di cui agli articoli da 4 a 6 come segue:
+f.
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+capacità di rappresentazione spaziale;
 
-<sup>3</sup>
+g.
 
-Il piano di formazione stabilisce inoltre:
+disciplina, precisione;
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
-- c. i campi di qualificazione e la nota dei luoghi di formazione menzionati nel certificato delle note di cui all’articolo 22 capoverso 3 e rilevanti per le ripetizioni di cui all’articolo 20;
-- d. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+h.
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente la realizzazione della formazione professionale di base per fabbricanti di strumenti musicali AFC con indicazione di titolo, data e centro di distribuzione.
+orientamento verso la qualità;
 
-###### Art. 11 Cultura generale
+i.
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+comportamento ecologico;
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
+j.
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+forme comportamentali.
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 75
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-- a. attestato federale di capacità di fabbricante di strumenti musicali e almeno tre anni di pratica professionale nel campo d’insegnamento;
-- b.
-  una delle seguenti qualifiche e almeno tre anni di pratica professionale nel campo d’insegnamento:
-  - 1. attestato federale di capacità di fabbricante qualificato di strumenti a fiato in ottone;
-  - 2. attestato federale di capacità di riparatore qualificato di strumenti a fiato;
-  - 3. attestato federale di capacità di pianofortaio qualificato;
-  - 4. attestato federale di capacità di fabbricante qualificato di organi;
-  - 5. attestato federale di capacità di fabbricante qualificato di canne d’organo.
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-###### Art. 13 Numero massimo di persone in formazione
+considerate nelle procedure di qualificazione.
 
-<sup>1</sup>
+5
 
-In un’azienda può svolgere il tirocinio una persona in formazione se:
+Nuovo testo giusta il n. II 39 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-- a. è occupato al 100 per cento un formatore qualificato; oppure
-- b. sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+3
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+412.101.220.60
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in più.
+Istruzione professionale
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-###### Art. 14 Formazione in azienda
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 8
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione ogni trimestre. La discute con la persona in formazione almeno una volta al semestre.
+Parti svolte dai luoghi di formazione
 
-<sup>3</sup> Alla fine di ogni semestre il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in formazione.
+1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
 
-###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+mana per tutta la durata della formazione professionale di base.
+2 L’insegnamento
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+scolastico obbligatorio comprende 1440 lezioni. Esso include
+160 lezioni per l’insegnamento dello sport.
 
-###### Art. 16 Formazione nei corsi interaziendali
+3 I corsi interaziendali hanno una durata complessiva minima di 30 e massima di
 
-Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione nei corsi frequentati mediante controlli delle competenze.
+58 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
+non si svolgono corsi interaziendali.
+Art. 9
 
-<sup>2</sup> I controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 19 capoverso 4.
+Lingua d’insegnamento
 
-# Sezione 8: Procedura di qualificazione
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-###### Art. 17 Ammissione
+la scuola professionale.
+2 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
 
-<sup>1</sup>
+lingua nazionale o in inglese.
+3 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-È ammesso alla procedura di qualificazione chi ha assolto la formazione professionale di base:
+Sezione 5: Piano di formazione e cultura generale
+Art. 10
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; oppure
-- c. al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+Piano di formazione
 
-<sup>2</sup> Dell’esperienza professionale richiesta per l’ammissione a una procedura di qualificazione di cui all’articolo 32 OFPr devono essere stati svolti almeno tre anni nel rispettivo indirizzo professionale.
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
 
-###### Art. 18 Oggetto, durata e svolgimento
+di formazione, redatto dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Esso specifica le competenze operative di cui agli articoli da 4 a 6 come segue:
 
-<sup>1</sup> Nella procedura di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui agli articoli da 4 a 6.
+4
 
-<sup>2</sup>
+Formazione professionale di base Fabbricante di strumenti musicali
+con AFC. O della SEFRI
 
-Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+412.101.220.60
 
-- a. «lavoro pratico», della durata di 24 ore. La persona in formazione deve dimostrare di essere in grado di eseguire, in modo professionalmente corretto e adeguato alle necessità e alla situazione, le attività richieste nell’ambito di un lavoro prestabilito. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «conoscenze professionali», della durata di sei ore. L’esame è orale e scritto. La durata massima dell’esame orale è di un’ora.
-- c. «cultura generale». Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+a.
 
-###### Art. 19 Superamento, calcolo e ponderazione delle note
+spiega la loro rilevanza per la formazione professionale di base;
 
-<sup>1</sup>
+b.
 
-L’esame finale è superato se:
+definisce il tipo di comportamento atteso in determinate situazioni operative
+sul posto di lavoro;
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
-- b. la nota complessiva raggiunge o supera il 4.
+c.
 
-<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione.
+precisa le competenze operative mediante obiettivi di valutazione concreti;
 
-<sup>3</sup>
+d.
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-- a. lavoro pratico: conta doppio;
-- b. conoscenze professionali: conta una volta sola;
-- c. cultura generale: conta una volta sola;
-- d. nota dei luoghi di formazione: conta una volta sola.
+3 Il piano di formazione stabilisce inoltre:
 
-<sup>4</sup>
+a.
 
-Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative:
+la struttura curricolare della formazione professionale di base;
 
-- a. all’insegnamento professionale;
-- b. ai corsi interaziendali.
+b.
 
-<sup>5</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali conseguite nell’insegnamento professionale.
+l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
+della formazione di base;
 
-<sup>6</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
+c.
 
-###### Art. 20 Ripetizioni
+i campi di qualificazione e la nota dei luoghi di formazione menzionati nel
+certificato delle note di cui all’articolo 22 capoverso 3 e rilevanti per le ripetizioni di cui all’articolo 20;
 
-<sup>1</sup> La ripetizione delle procedure di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+d.
 
-<sup>2</sup> Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente l’insegnamento professionale o i corsi interaziendali, per il calcolo della nota dei luoghi di formazione restano valide le note conseguite in precedenza. Se si ripetono almeno due semestri di insegnamento professionale e gli ultimi due corsi interaziendali, fanno stato le nuove note.
+le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
+protezione della salute e dell’ambiente.
 
-###### Art. 21 Caso particolare
+4 Al piano di formazione è allegato l’elenco della documentazione concernente la
 
-Per le persone che hanno assolto la formazione precedente diversamente da quanto disciplinato dalla presente ordinanza, invece della nota dei luoghi di formazione si terrà in considerazione il campo di qualificazione «conoscenze professionali».
+realizzazione della formazione professionale di base per fabbricanti di strumenti
+musicali AFC con indicazione di titolo, data e centro di distribuzione.
+Art. 11
 
-# Sezione 9: Attestazioni e titolo
+Cultura generale
 
-###### Art. 22
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-<sup>1</sup> Chi ha superato la procedura di qualificazione, riceve l’attestato federale di capacità (AFC).
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 12
 
-<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «fabbricante di strumenti musicali AFC».
+Requisiti professionali minimi richiesti ai formatori
 
-<sup>3</sup>
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
 
-Nel certificato delle note figurano:
+6
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e la nota dei luoghi di formazione;
-- c.
-  l’indirizzo professionale:
-  - – fabbricazione di strumenti a fiato;
-  - – riparazione di strumenti a fiato;
-  - – fabbricazione di pianoforti;
-  - – fabbricazione di organi;
-  - – fabbricazione di canne d’organo.
+a.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per fabbricanti di strumenti musicali AFC
+attestato federale di capacità di fabbricante di strumenti musicali e almeno
+tre anni di pratica professionale nel campo d’insegnamento;
 
-###### Art. 23
+b.
 
-<sup>1</sup>
+una delle seguenti qualifiche e almeno tre anni di pratica professionale nel
+campo d’insegnamento:
+1. attestato federale di capacità di fabbricante qualificato di strumenti a
+fiato in ottone;
 
-La Commissione svizzera per lo sviluppo professionale e la qualità per fabbricanti di strumenti musicali AFC ha la seguente composizione:
+RS 412.101.241
 
-- a. sei rappresentanti della comunità d’interessi fabbricanti di strumenti musicali *Interessengemeinschaft Musikinstrumentenbauer (IGMIB);*
-- b. tre rappresentanti dei docenti di materie professionali;
-- c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+5
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+412.101.220.60
+2.
+3.
+4.
+5.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^6] sulle commissioni. Essa si autocostituisce.
+Art. 13
 
-<sup>4</sup>
+Istruzione professionale
 
-La Commissione ha i seguenti compiti:
+attestato federale di capacità di riparatore qualificato di strumenti a fiato;
+attestato federale di capacità di pianofortaio qualificato;
+attestato federale di capacità di fabbricante qualificato di organi;
+attestato federale di capacità di fabbricante qualificato di canne
+d’organo.
+Numero massimo di persone in formazione
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Le modifiche devono essere approvate dai rappresentanti della Confederazione e dei Cantoni;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui agli articoli da 4 a 6.
+1 In un’azienda può svolgere il tirocinio una persona in formazione se:
 
-# Sezione 11: Disposizioni finali
+a.
 
-###### Art. 24 Abrogazione del diritto previgente
+è occupato al 100 per cento un formatore qualificato; oppure
 
-<sup>1</sup>
+b.
 
-Sono abrogati:
+sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
 
-- a. il regolamento del 27 dicembre 1965[^7] concernente il tirocinio e l’esame finale di tirocinio dei riparatori di strumenti a fiato;
-- b. il regolamento del 3 marzo 1951[^8] concernente il tirocinio e l’esame finale di tirocinio dei fabbricanti di strumenti a fiato in ottone;
-- c. il regolamento del 9 settembre 1985[^9] concernente il tirocinio e l’esame finale di tirocinio dei pianofortai;
-- d. il programma del 9 settembre 1985[^10] per l’insegnamento professionale dei pianofortai;
-- e. il regolamento del 20 agosto 1970[^11] concernente il tirocinio e l’esame finale di tirocinio dei fabbricanti di organi;
-- f. il regolamento del 20 agosto 1970[^12] concernente il tirocinio e l’esame finale di tirocinio dei fabbricanti di canne d’organo.
+2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
 
-<sup>2</sup> È revocata l’approvazione del regolamento del 15 ottobre 2001 concernente i corsi d’introduzione per pianofortai.
+un’altra persona in formazione può iniziare il tirocinio.
+3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
 
-###### Art. 25 Disposizioni transitorie
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+più.
+4 È considerato specialista il titolare di un attestato federale di capacità nel campo
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di riparatore di strumenti a fiato, fabbricante di strumenti a fiato in ottone, pianofortaio, fabbricante di organi oppure fabbricante di canne d’organo prima del 1° gennaio 2008, la portano a termine in base al diritto previgente.
+della persona in formazione o chi dispone di una qualifica equivalente.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
 
-<sup>2</sup> Fino al 31 dicembre 2012, chi ripete l’esame finale di tirocinio per fabbricante di strumenti a fiato in ottone, pianofortaio oppure fabbricante di organi e fino al 31 dicembre 2011, chi ripete l’esame finale di tirocinio per riparatore di strumenti a fiato e fabbricante di canne d’organo viene valutato, su richiesta, in base al diritto previgente.
+massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-###### Art. 26 Entrata in vigore
+Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Art. 14
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2008.
+Formazione in azienda
 
-<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. da 17 a 22) entrano in vigore il 1° gennaio 2012.
+1 La persona in formazione tiene una documentazione dell’apprendimento, in cui
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: RS 172.31
-[^7]: FF 1966 I 1099
-[^8]: FF 1951 I 1099
-[^9]: FF 1985 II 751
-[^10]: FF 1985 II 751
-[^11]: FF 1971 I 1099
-[^12]: FF 1971 I 1099
+annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
+fatte in azienda.
+2 Il formatore controlla e firma tale documentazione ogni trimestre. La discute con la
+
+persona in formazione almeno una volta al semestre.
+3 Alla fine di ogni semestre il formatore rileva in un rapporto scritto il livello rag-
+
+giunto dalla persona in formazione.
+Art. 15
+
+Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+
+6
+
+Formazione professionale di base Fabbricante di strumenti musicali
+con AFC. O della SEFRI
+
+Art. 16
+
+412.101.220.60
+
+Formazione nei corsi interaziendali
+
+Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
+formazione nei corsi frequentati mediante controlli delle competenze.
+2 I controlli delle competenze vengono espressi in note e confluiscono nel calcolo
+della nota dei luoghi di formazione di cui all’articolo 19 capoverso 4.
+
+Sezione 8: Procedura di qualificazione
+Art. 17
+
+Ammissione
+
+1 È ammesso alla procedura di qualificazione chi ha assolto la formazione professio-
+
+nale di base:
+a.
+
+secondo le disposizioni della presente ordinanza;
+
+b.
+
+in un istituto di formazione autorizzato dal Cantone; oppure
+
+c.
+
+al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+
+2 Dell’esperienza professionale richiesta per l’ammissione a una procedura di quali-
+
+ficazione di cui all’articolo 32 OFPr devono essere stati svolti almeno tre anni nel
+rispettivo indirizzo professionale.
+Art. 18
+
+Oggetto, durata e svolgimento
+
+1 Nella procedura di qualificazione si deve dimostrare di aver acquisito le competen-
+
+ze operative di cui agli articoli da 4 a 6.
+2 Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel
+
+modo seguente:
+
+7
+
+a.
+
+«lavoro pratico», della durata di 24 ore. La persona in formazione deve
+dimostrare di essere in grado di eseguire, in modo professionalmente corretto e adeguato alle necessità e alla situazione, le attività richieste nell’ambito
+di un lavoro prestabilito. È ammessa come ausilio la consultazione della
+documentazione dell’apprendimento e dei corsi interaziendali;
+
+b.
+
+«conoscenze professionali», della durata di sei ore. L’esame è orale e scritto.
+La durata massima dell’esame orale è di un’ora.
+
+c.
+
+«cultura generale». Per l’esame finale nel campo di qualificazione «cultura
+generale» fa stato l’ordinanza della SEFRI del 27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale
+di base.
+
+RS 412.101.241
+
+7
+
+412.101.220.60
+Art. 19
+
+Istruzione professionale
+
+Superamento, calcolo e ponderazione delle note
+
+1 L’esame finale è superato se:
+
+a.
+
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore; e
+
+b.
+
+la nota complessiva raggiunge o supera il 4.
+
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
+
+ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione.
+3 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
+
+a.
+
+lavoro pratico: conta doppio;
+
+b.
+
+conoscenze professionali: conta una volta sola;
+
+c.
+
+cultura generale: conta una volta sola;
+
+d.
+
+nota dei luoghi di formazione: conta una volta sola.
+
+4 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
+
+delle note relative:
+a.
+
+all’insegnamento professionale;
+
+b.
+
+ai corsi interaziendali.
+
+5 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+
+punto o al mezzo punto di tutte le note semestrali conseguite nell’insegnamento
+professionale.
+6 Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al
+
+mezzo punto delle note conseguite nei controlli delle competenze.
+Art. 20
+
+Ripetizioni
+
+1 La
+
+ripetizione delle procedure di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
+interamente.
+
+2 Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente
+
+l’insegnamento professionale o i corsi interaziendali, per il calcolo della nota dei
+luoghi di formazione restano valide le note conseguite in precedenza. Se si ripetono
+almeno due semestri di insegnamento professionale e gli ultimi due corsi interaziendali, fanno stato le nuove note.
+Art. 21
+
+Caso particolare
+
+Per le persone che hanno assolto la formazione precedente diversamente da quanto
+disciplinato dalla presente ordinanza, invece della nota dei luoghi di formazione si
+terrà in considerazione il campo di qualificazione «conoscenze professionali».
+
+8
+
+Formazione professionale di base Fabbricante di strumenti musicali
+con AFC. O della SEFRI
+
+412.101.220.60
+
+Sezione 9: Attestazioni e titolo
+Art. 22
+1 Chi ha superato la procedura di qualificazione, riceve l’attestato federale di capa-
+
+cità (AFC).
+2 L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della
+
+designazione legalmente protetta di «fabbricante di strumenti musicali AFC».
+3 Nel certificato delle note figurano:
+
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e la nota dei luoghi
+di formazione;
+
+c.
+
+l’indirizzo professionale:
+– fabbricazione di strumenti a fiato;
+– riparazione di strumenti a fiato;
+– fabbricazione di pianoforti;
+– fabbricazione di organi;
+– fabbricazione di canne d’organo.
+
+Sezione 10:
+Commissione svizzera per lo sviluppo professionale e la qualità per
+fabbricanti di strumenti musicali AFC
+Art. 23
+1 La Commissione svizzera per lo sviluppo professionale e la qualità per fabbricanti
+
+di strumenti musicali AFC ha la seguente composizione:
+a.
+
+sei rappresentanti della comunità d’interessi fabbricanti di strumenti musicali Interessengemeinschaft Musikinstrumentenbauer (IGMIB);
+
+b.
+
+tre rappresentanti dei docenti di materie professionali;
+
+c.
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno
+
+19968 sulle commissioni. Essa si autocostituisce.
+4 La Commissione ha i seguenti compiti:
+
+a.
+
+8
+
+adegua costantemente, ma almeno ogni cinque anni, il piano di formazione
+di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal
+RS 172.31
+
+9
+
+412.101.220.60
+
+Istruzione professionale
+
+fine tiene conto di eventuali nuovi aspetti organizzativi della formazione
+professionale di base. Le modifiche devono essere approvate dai rappresentanti della Confederazione e dei Cantoni;
+b.
+
+richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi
+osservati interessino disposizioni della stessa, segnatamente le competenze
+di cui agli articoli da 4 a 6.
+
+Sezione 11: Disposizioni finali
+Art. 24
+
+Abrogazione del diritto previgente
+
+1 Sono abrogati:
+
+a.
+
+il regolamento del 27 dicembre 19659 concernente il tirocinio e l’esame finale di tirocinio dei riparatori di strumenti a fiato;
+
+b.
+
+il regolamento del 3 marzo 195110 concernente il tirocinio e l’esame finale
+di tirocinio dei fabbricanti di strumenti a fiato in ottone;
+
+c.
+
+il regolamento del 9 settembre 198511 concernente il tirocinio e l’esame finale di tirocinio dei pianofortai;
+
+d.
+
+il programma del 9 settembre 198512 per l’insegnamento professionale dei
+pianofortai;
+
+e.
+
+il regolamento del 20 agosto 197013 concernente il tirocinio e l’esame finale
+di tirocinio dei fabbricanti di organi;
+
+f.
+
+il regolamento del 20 agosto 197014 concernente il tirocinio e l’esame finale
+di tirocinio dei fabbricanti di canne d’organo.
+
+2 È revocata l’approvazione del regolamento del 15 ottobre 2001 concernente i corsi
+
+d’introduzione per pianofortai.
+Art. 25
+
+Disposizioni transitorie
+
+1 Le persone che hanno iniziato la formazione di riparatore di strumenti a fiato,
+
+fabbricante di strumenti a fiato in ottone, pianofortaio, fabbricante di organi oppure
+fabbricante di canne d’organo prima del 1° gennaio 2008, la portano a termine in
+base al diritto previgente.
+2 Fino al 31 dicembre 2012, chi ripete l’esame finale di tirocinio per fabbricante di
+
+strumenti a fiato in ottone, pianofortaio oppure fabbricante di organi e fino al
+31 dicembre 2011, chi ripete l’esame finale di tirocinio per riparatore di strumenti a
+
+9
+10
+11
+12
+13
+14
+
+10
+
+FF 1966 I 1099
+FF 1951 I 1099
+FF 1985 II 751
+FF 1985 II 751
+FF 1971 I 1099
+FF 1971 I 1099
+
+Formazione professionale di base Fabbricante di strumenti musicali
+con AFC. O della SEFRI
+
+412.101.220.60
+
+fiato e fabbricante di canne d’organo viene valutato, su richiesta, in base al diritto
+previgente.
+Art. 26
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° gennaio 2008.
+2 Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo
+
+(art. da 17 a 22) entrano in vigore il 1° gennaio 2012.
+
+11
+
+412.101.220.60
+
+12
+
+Istruzione professionale
