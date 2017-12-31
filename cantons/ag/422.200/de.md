@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/4801/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/4803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Berufs- und Weiterbildung (GBW)
-Vom 6. März 2007 (Stand 1. August 2016)
+Vom 6. März 2007 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 1) sowie die §§ 30 Abs. 2–4 und 32 der Kantonsverfassung,
@@ -537,10 +537,10 @@ sie dazu nicht vom Bund aufgeboten werden.
 § 42
 Kantonales Angebot
 1
-Neben der Wahrnehmung der im Schulgesetz vom 17. März 1981 1) festgehaltenen
-Aufgaben können die Beratungsdienste für Ausbildung und Beruf Interessierte bei
-der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Unterstützung ist eine Zusatzleistung im Sinne von § 1 Abs. 2 des Dekrets über die
-Schuldienste vom 29. April 1986 2).
+Die Berufs-, Studien- und Laufbahnberatung ist in § 61 des Schulgesetzes vom
+17. März 1981 1) geregelt. *
+2
+Zusätzlich zu den dort festgehaltenen Aufgaben kann sie Interessierte bei der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Dienstleistung ist kostenpflichtig. *
 
 8. Finanzierung
 8.1. Allgemeines
@@ -573,12 +573,10 @@ Das Departement Bildung, Kultur und Sport kann in Härtefällen die Gebühren
 ganz oder teilweise erlassen.
 
 1)
-2)
 
 12
 
 SAR 401.100
-SAR 405.110
 
 422.200
 § 46
@@ -625,7 +623,6 @@ fest.
 Bei zweijähriger Grundbildung mit eidgenössischem Berufsattest können aufgrund
 besonderer Bedingungen um maximal 100 % höhere Pflichtlektionenpauschalen
 vorgesehen werden.
-
 13
 
 422.200
@@ -725,7 +722,6 @@ Berufsfachschule
 1
 Ein Überschuss, der aus der Auflösung einer Berufsfachschule entsteht, ist für
 Zwecke der Berufsbildung zu verwenden.
-
 15
 
 422.200
@@ -803,6 +799,7 @@ Der Kanton leistet Beiträge gemäss Leistungsvereinbarungen an kantonale und
 ausserkantonale Lehrwerkstätten, an Anbieter von überbetrieblichen Kursen oder
 vergleichbaren Angeboten, an durchführende Organisationen von Kursen zur Bildung von Berufsbildungsverantwortlichen, an Internate sowie an kantonale und
 interkantonale Konferenzen.
+
 1
 
 8.4. Höhere Berufsbildung
@@ -1044,6 +1041,8 @@ Beschluss
 20.10.2015
 20.10.2015
 20.10.2015
+22.11.2016
+22.11.2016
 
 22
 
@@ -1090,6 +1089,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2018
+01.01.2018
 
 Element
 § 47 Abs. 1
@@ -1134,6 +1135,8 @@ Element
 § 70
 § 71 Abs. 4bis
 § 72
+§ 42 Abs. 1
+§ 42 Abs. 2
 
 Änderung
 geändert
@@ -1178,6 +1181,8 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2007 S. 332
@@ -1222,6 +1227,8 @@ AGS 2016/3-2
 AGS 2016/3-2
 AGS 2016/3-2
 AGS 2016/3-2
+AGS 2017/8-2
+AGS 2017/8-2
 
 422.200
 
@@ -1231,6 +1238,8 @@ Element
 § 5b
 § 20 Abs. 1
 § 20 Abs. 1bis
+§ 42 Abs. 1
+§ 42 Abs. 2
 § 44 Abs. 1
 § 47 Abs. 1
 § 47 Abs. 3
@@ -1275,6 +1284,8 @@ Beschluss
 20.10.2015
 20.10.2015
 20.10.2015
+22.11.2016
+22.11.2016
 20.10.2015
 26.06.2007
 20.10.2015
@@ -1319,6 +1330,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2018
+01.01.2018
 01.08.2016
 01.01.2008
 01.08.2016
@@ -1364,6 +1377,8 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1407,6 +1422,8 @@ AGS 2016/3-2
 AGS 2016/3-2
 AGS 2016/3-2
 AGS 2016/3-2
+AGS 2017/8-2
+AGS 2017/8-2
 AGS 2016/3-2
 AGS 2007 S. 332
 AGS 2016/3-2
