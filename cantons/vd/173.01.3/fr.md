@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/120516/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/120520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2016 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2018 (en vigueur)
 
 RÈGLEMENT
 d'administration de l'ordre judiciaire
@@ -352,7 +352,7 @@ susceptibles de fonctionner dans la commission d'examens d'avocat (art. 33, al. 
 Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets ou l'autorisation mentionnés à
 l'alinéa 1 (art. 35, al. 1 LPAv, art. 15 LPAg, art. 6 RRPLP).
 Art. 36
-Avocats et agents d'affaires brevetés5, 8
+Avocats et agents d'affaires brevetés5, 8, 9
 1
 La Cour administrative :
 a. statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 21 ss LPAvA) ;
@@ -366,7 +366,7 @@ g. délie du secret professionnel un avocat (art. 321, ch. 2 CPB) ;
 h. fixe les indemnités allouées aux membres de la Chambre des avocats et de la Chambre du stage (art. 18 LPAv) ;
 i. ...
 Art. 37
-Promesses solennelles8
+Promesses solennelles8, 9
 1
 La Cour administrative reçoit les promesses solennelles :
 
@@ -570,7 +570,7 @@ Information
 1
 Le secrétaire général assure les moyens d'une information adéquate à l'intérieur et à l'extérieur de l'ordre judiciaire.
 Art. 61
-Rôles et dossiers 1, 5
+Rôles et dossiers 1, 5, 9
 1
 Le secrétaire général tient à jour les rôles et dossiers :
 a. des juges et des juges suppléants du Tribunal cantonal (avec leur répartition entre les différentes cours et sections)
@@ -938,7 +938,7 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il abroge le règlement d'administration judiciaire du 7 juillet 1992.
 
 en vigueur
-Etat au 01.01.2016
+Etat au 01.01.2018
 
 Tableau des modifications ( RAOJ )
 
