@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC)"
 short: "OVCC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i loro conducenti
 514.31
 
 (OVCC)
-del 23 febbraio 2005 (Stato 1° gennaio 2017)
+del 23 febbraio 2005 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge federale del 21 marzo 19971 sull’organizzazione
@@ -777,7 +777,9 @@ veicoli, se tali modalità d’acquisizione risultano più convenienti dal profi
 3 La scelta dei veicoli dev’essere fondata su principi economici ed ecologici, e in
 
 particolare sul principio di efficienza energetica. I servizi di cui all’articolo 2 capoverso 1 devono motivare l’ordinazione di veicoli delle categorie di efficienza energetica C e D. Non è permessa l’acquisizione di veicoli delle categorie di efficienza
-energetica E, F e G (Appendice 3.6 dell’O del 7 dic. 199851 sull’energia). Le Segreterie generali dei servizi di cui all’articolo 2 capoverso 1 decidono in merito a eccezioni.52
+energetica E, F e G (allegato 4 dell’ordinanza del 1° novembre 201751 sull’efficienza
+energetica). La Segreteria generale dei servizi di cui all’articolo 2 capoverso 1 decide
+in merito a eccezioni.52
 4 L’acquisizione di veicoli di servizio personali è retta dall’articolo 71 dell’ordinanza
 
 del 3 luglio 200153 sul personale federale.
@@ -811,9 +813,9 @@ di cui all’articolo 2 capoverso 1.54
 
 Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
 (RU 2006 793).
-RS 730.01
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1871).
+RS 730.02
+Nuovo testo giusta il n. I 2 dell’all. 5 all’O del 1° nov. 2017 sull’efficienza energetica, in
+vigore dal 1° gen. 2018 (RU 2017 6951).
 RS 172.220.111.3
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1871).
