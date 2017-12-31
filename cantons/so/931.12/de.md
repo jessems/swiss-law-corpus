@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "931.12"
 title: "Waldverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/931.12/versions/3309/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/931.12/versions/4689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15429"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldverordnung
 
 (WaVSO)
 
-Vom 14.11.1995 (Stand 01.08.2008)
+Vom 14.11.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -495,7 +495,7 @@ beschliesst:
 <sup>1</sup> Der Kanton kann Finanzhilfen an folgende Massnahmen leisten:
 
 - a) das Errichten und den Unterhalt von Waldreservaten und anderen ökologisch wertvollen Waldlebensräumen:
-- b) die Erhaltung und Förderung standortheimischer und seltener Baum- und Straucharten;
+- b)\* die Erhaltung und Förderung von Baum- und Straucharten, die den Empfehlungen der forstlichen Standortkartierungen entsprechen, sowie zur Verhütung von Wildschaden an denselben;
 - c) die Erhaltung und Förderung traditioneller Waldbewirtschaftungsformen;
 - d) die Gewinnung von forstlichem Vermehrungsgut aus einheimischen, regionstypischen Provenienzen.
 
@@ -696,6 +696,7 @@ GS 93, 681
 | 20.05.2008 | 01.08.2008 | § 58 | totalrevidiert | - |
 | 20.05.2008 | 01.08.2008 | § 58<sup>bis</sup> | totalrevidiert | - |
 | 20.05.2008 | 01.08.2008 | § 59 | totalrevidiert | - |
+| 26.09.2017 | 01.01.2018 | § 54 Abs. 1, b) | geändert | GS 2017, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -757,6 +758,7 @@ GS 93, 681
 | § 52 | 20.05.2008 | 01.08.2008 | totalrevidiert | - |
 | § 53 | 20.05.2008 | 01.08.2008 | totalrevidiert | - |
 | § 54 | 20.05.2008 | 01.08.2008 | totalrevidiert | - |
+| § 54 Abs. 1, b) | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 46 |
 | § 55 | 20.05.2008 | 01.08.2008 | totalrevidiert | - |
 | § 56 | 20.05.2008 | 01.08.2008 | totalrevidiert | - |
 | § 57 | 20.05.2008 | 01.08.2008 | Sachüberschrift geändert | - |
