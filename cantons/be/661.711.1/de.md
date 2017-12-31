@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.711.1"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/109254/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/109256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20532"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 661.711.1
 
 Quellensteuerverordnung (QSV)
-vom 28.10.2009 (Stand 01.01.2015)
+vom 28.10.2009 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 125 und 246 Absatz 2 Buchstabe c des Steuergesetzes
@@ -292,8 +292,8 @@ nicht oder nur verspätet nachkommen, kann die Abrechnungsperiodizität von
 den zuständigen Ansprechpartnerinnen neu festgelegt werden.
 7
 
-Rückerstattungen von Quellensteuern auf Kapitalleistungen (Art. 11 Abs. 2)
-werden monatlich abgerechnet. *
+Die Abrechnung über die Quellensteuer auf Kapitalleistungen (Art. 11 Abs. 2)
+ist innert zwanzig Tagen nach Monatsende einzureichen. *
 Art. 18
 6. Rechnungsstellung
 1
@@ -309,7 +309,7 @@ Bei Einhaltung der Abrechnungsfrist gemäss Artikel 17 wird die Bezugsprovision 
 falsch erstellte Abrechnung zur Verbesserung zurückgewiesen, ist für die Einhaltung der Frist das Datum der erneuten Einreichung massgebend.
 3
 
-Die Bezugsprovision beträgt drei Prozent der rechtzeitig abgerechneten und
+Die Bezugsprovision beträgt zwei Prozent der rechtzeitig abgerechneten und
 abgelieferten Beträge. Wird die Abrechnung nicht über das Internetportal des
 Kantons oder über das elektronische Lohnmeldeverfahren ELM eingereicht,
 beträgt sie ein Prozent. *
@@ -340,8 +340,8 @@ Abs. 1 Bst. d).
 Art. 19a * 7a Rückerstattung
 1
 Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu
-hohen Steuerabzug vorgenommen (Art. 199 Abs. 2 StG) und hierüber bereits
-mit der kantonalen Steuerverwaltung abgerechnet, so kann diese den Differenzbetrag direkt der steuerpflichtigen Person zurückerstatten.
+hohen Steuerabzug vorgenommen (Art. 188 Abs. 2 StG) und hierüber bereits
+mit der kantonalen Steuerverwaltung abgerechnet, so kann diese den Differenzbetrag direkt der steuerpflichtigen Person zurückerstatten. *
 Art. 20
 8. Auskunftspflicht
 1
@@ -534,6 +534,9 @@ Beschluss
 18.09.2013
 18.09.2013
 18.09.2013
+13.12.2017
+13.12.2017
+13.12.2017
 
 Inkrafttreten
 01.01.2010
@@ -566,6 +569,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -598,6 +604,9 @@ Art. 19a
 Art. 21 Abs. 1
 Titel A1
 Art. A1-1
+Art. 17 Abs. 7
+Art. 18 Abs. 3
+Art. 19a Abs. 1
 
 Änderung
 Erstfassung
@@ -630,6 +639,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 09-133
@@ -662,6 +674,9 @@ BAG-Fundstelle
 13-74
 13-74
 13-74
+17-072
+17-072
+17-072
 
 661.711.1
 
@@ -691,11 +706,14 @@ Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 17 Abs. 5
 Art. 17 Abs. 7
+Art. 17 Abs. 7
+Art. 18 Abs. 3
 Art. 18 Abs. 3
 Art. 18 Abs. 5
 Art. 19 Abs. 1, c
 Art. 19 Abs. 1, d
 Art. 19a
+Art. 19a Abs. 1
 Art. 21 Abs. 1
 Titel A1
 Art. A1-1
@@ -723,11 +741,14 @@ Beschluss
 26.10.2011
 18.09.2013
 18.09.2013
+13.12.2017
 18.09.2013
+13.12.2017
 18.09.2013
 26.10.2011
 18.09.2013
 18.09.2013
+13.12.2017
 18.09.2013
 18.09.2013
 18.09.2013
@@ -755,11 +776,14 @@ Inkrafttreten
 01.01.2012
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2015
+01.01.2018
 01.01.2015
 01.01.2012
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -788,10 +812,13 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -819,11 +846,14 @@ BAG-Fundstelle
 11-124
 13-74
 13-74
+17-072
 13-74
+17-072
 13-74
 11-124
 13-74
 13-74
+17-072
 13-74
 13-74
 13-74
