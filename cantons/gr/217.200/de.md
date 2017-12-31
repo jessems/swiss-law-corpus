@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.200"
 title: "Verordnung über die Gebühren der Grundbuchämter"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48931/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/242148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9234"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 217.200
 
 Verordnung über die Gebühren der Grundbuchämter
-Vom 5. Dezember 2000 (Stand 1. Januar 2015)
+Vom 5. Dezember 2000 (Stand 1. Januar 2018)
 
-Gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches 1) und auf Art. 140 des
+Gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches1) und auf Art. 140 des
 kantonalen Einführungsgesetzes hierzu2)
 von der Regierung erlassen am 5. Dezember 2000
 
@@ -24,7 +24,7 @@ Anwendungsbereich
 1
 Für die Eintragung in das Grundbuch sowie für weitere Dienstleistungen und Aufwendungen erheben die Grundbuchämter Gebühren.
 2
-Die Gebühren für die Amtsverrichtungen des Grundbuchverwalters als Notariatsperson richten sich nach der Verordnung über die Notariatsgebühren 3).
+Die Gebühren für die Amtsverrichtungen des Grundbuchverwalters als Notariatsperson richten sich nach der Verordnung über die Notariatsgebühren3).
 Art. 2
 Grundbuchkreise
 1
@@ -74,7 +74,8 @@ Bedürftigen sowie gemeinnützigen oder wohltätigen Institutionen oder aus Bill
 Art. 6
 Zahlungspflicht
 1
-Wenn die Parteien keine andere Vereinbarung getroffen haben, schulden sie die Gebühren solidarisch.
+Wenn die Parteien keine andere Vereinbarung getroffen haben, schulden sie die
+Gebühren solidarisch.
 2
 Für Eintragungen, die von Amtsstellen angeordnet werden, sind die Gebühren vom
 Eigentümer zu erheben.
@@ -84,7 +85,7 @@ Beschwerde
 Beschwerden gegen Rechnungsverfügungen betreffend Grundbuchgebühren sind
 innert 30 Tagen an das Departement für Volkswirtschaft und Soziales zu richten.
 2
-Gegen den Entscheid des Departementes kann innert 30 Tagen beim Verwaltungs gericht Beschwerde erhoben werden.
+Gegen den Entscheid des Departementes kann innert 30 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 
 2. Bemessungsgrundlagen
 Art. 8
@@ -104,7 +105,7 @@ nach den Vertragssummen zu berechnen.
 2
 
 Werden keine Vertragssummen festgelegt, so ist der für die Gebührenerhebung
-festzulegende Wert in Absprache mit den Parteien zu ermitteln. Kommt keine Einigung zustande, haben die Parteien zu ihren Lasten eine aktuelle amtliche Verkehrs wertschätzung beizubringen, nach welcher die Gebühr zu erheben ist.
+festzulegende Wert in Absprache mit den Parteien zu ermitteln. Kommt keine Einigung zustande, haben die Parteien zu ihren Lasten eine aktuelle amtliche Verkehrswertbewertung beizubringen, nach welcher die Gebühr zu erheben ist. *
 3
 Wird ein Grundstück gestützt auf einen bundesrechtlich festgesetzten Anspruch
 zum Ertragswert übertragen, ist die Gebühr nach diesem Wert zu erheben.
@@ -113,8 +114,7 @@ Bemessung nach Zeitaufwand
 1
 Fehlt in dieser Verordnung ein Gebührenansatz, so werden die Gebühren für die
 tatsächlich erbrachten Leistungen nach der aufgewendeten Zeit (Art. 18 lit. d) und
-der Bedeutung des Geschäfts beim Auftraggeber erhoben. Die Mindestgebühr
-beträgt 30 Franken.
+der Bedeutung des Geschäfts beim Auftraggeber erhoben. Die Mindestgebühr beträgt 30 Franken.
 
 3. Gebührenansätze
 Art. 11
@@ -122,16 +122,14 @@ Art. 11
 Errichten
 1. Im Allgemeinen
 1
-Für das Errichten nicht beurkundungspflichtiger Dokumente sind, soweit nachstehend keine besonderen Ansätze festgelegt werden und unter Vorbehalt von Absatz 2,
-die gleichen Gebühren wie für den grundbuchlichen Vollzug der darin begründeten
-Rechte zu erheben. Die Minimalgebühr in diesen Fällen beträgt 100 Franken.
+Für das Errichten nicht beurkundungspflichtiger Dokumente sind, soweit nachstehend keine besonderen Ansätze festgelegt werden und unter Vorbehalt von Absatz 2, die gleichen Gebühren wie für den grundbuchlichen Vollzug der darin begründeten Rechte zu erheben. Die Minimalgebühr in diesen Fällen beträgt 100 Franken.
 2
 Sind nachstehend keine besonderen Ansätze festgelegt und bestimmen sich die entsprechenden Eintragungsgebühren nach der Anzahl vorzunehmender Buchungen, ist
 die Gebühr für das Errichten der erforderlichen schriftlichen Dokumente nach Artikel 10 zu erheben.
 3
 Gelangt ein fertig vorbereitetes Geschäft nicht zur Unterzeichnung, so ist die für
-das Verfassen des Geschäfts vorgesehene Gebühr beim Auftraggeber in Rechnung zu
-stellen.
+das Verfassen des Geschäfts vorgesehene Gebühr beim Auftraggeber in Rechnung
+zu stellen.
 Art. 12
 
 2. Im Einzelnen
@@ -159,7 +157,6 @@ Schuldbrief (Titel-Ausfertigung): 1‰
 Minimum Fr. 100.–
 2.
 Maximum Fr. 1000.–
-
 3
 
 217.200
@@ -210,7 +207,7 @@ oder Gesamteigentum mehrerer Personen stehen, Umwandlung von Miteigentum in Gesa
 Minimum Fr. 50.–
 2.
 Maximum Fr. 15 000.–
-dbis) * Änderung des Eigentumseintrags aufgrund von Tatbeständen nach dem Fusionsgesetz1): Fusion, Spaltung, Vermögensübertragung pro Grundstück
+dbis) * Änderung des Eigentumseintrags aufgrund von Tatbeständen nach dem Fusionsgesetz4): Fusion, Spaltung, Vermögensübertragung pro Grundstück
 1.
 bis 5 Grundstücke je Fr. 250.–
 2.
@@ -237,7 +234,7 @@ Gütliche Vereinbarung, Expropriationsentscheid und Ersitzung: 1‰
 Minimum Fr. 50.–
 2.
 Maximum Fr. 15 000.–
-1)
+4)
 
 4
 
@@ -362,19 +359,7 @@ Andere Bemühungen
 
 1
 
-a)
-
-a)'
-
-b)
-c)
-d)
-
-e)
-f)
-6
-
-Auszug aus dem elektronischen Auskunftsportal (Grundbuchgebühr exklusive
+a) * Auszug aus dem elektronischen Auskunftsportal (Grundbuchgebühr exklusive
 externe Transaktionskosten)
 1.
 Basisauszug Fr. 2.–
@@ -384,37 +369,43 @@ Erweiterter Auszug Fr. 5.–
 Elektronisch beglaubigter Auszug Fr. 50.–
 4.
 Grundbuchauszug in Papierform je Seite Fr. 25.– (Minimum Fr. 50.–)
-Auszug in Form einer Fotokopie des Hauptbuchblattes aus dem Papier-Grundbuch
+a)' * Auszug in Form einer Fotokopie des Hauptbuchblattes aus dem Papier-Grundbuch
 1.
 erste Seite Fr. 25.–
 2.
 jede weitere Seite Fr. 5.–
 3.
 Minimum Fr. 50.–
+b)
 Handänderungsanzeige
 1.
 Erste Anzeige Fr. 30.–
 2.
 jede weitere Anzeige Fr. 15.–
+c)
 Nachführen von Schuldbriefen (inkl. Neuausstellung)
 1.
 Minimum Fr. 20.–
 2.
 Maximum Fr. 100.–
+d)
 Abweisung einer Grundbuchanmelung, Zeitaufwand für zur Prüfung entgegengenommene Entwürfe sowie Zeitaufwand für Auskünfte, Nachforschungen und Verrichtungen, die in diesem Tarif nicht aufgeführt sind: gemäss dem
 für die 20. Gehaltsklasse festgelegten kantonalen Verrechungsansatz pro Stunde
+e)
 Porto, Telefonauslagen, Büralkosten, sowie Fahrspesen (letztere gemäss
 kantonalen Entschädigungsansätzen): werden gesondert berechnet
+f)
 Korrespondenz: gemäss Stundenansatz (Art. 18 lit. d)
+6
 
 217.200
 4. Schlussbestimmung
 Art. 19
 In-Kraft-Treten, Aufhebung bisherigen Rechts
 1
-Diese Verordnung tritt am 1. Januar 2001 in Kraft und ersetzt die Gebührenverordnung der Regierung vom 28. Mai 19841).
+Diese Verordnung tritt am 1. Januar 2001 in Kraft und ersetzt die Gebührenverordnung der Regierung vom 28. Mai 19845).
 
-1)
+5)
 
 AGS 1984, 1282
 
@@ -428,6 +419,12 @@ Beschluss
 20.10.2014
 20.10.2014
 20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+26.09.2017
 
 8
 
@@ -436,39 +433,75 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2018
 
 Element
 Erlass
 Art. 13 Abs. 1, d)
+Art. 13 Abs. 1, d)
+Art. 13 Abs. 1, dbis)
 Art. 13 Abs. 1, dbis)
 Art. 13 Abs. 1, dbis)'
+Art. 13 Abs. 1, dbis)'
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, a)'
+Art. 9 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
--
+2017-035
 
 217.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9 Abs. 2
+Art. 13 Abs. 1, d)
 Art. 13 Abs. 1, d)
 Art. 13 Abs. 1, dbis)
+Art. 13 Abs. 1, dbis)
 Art. 13 Abs. 1, dbis)'
+Art. 13 Abs. 1, dbis)'
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, a)'
 
 Beschluss
 05.12.2000
+26.09.2017
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
 20.10.2014
 20.10.2014
 20.10.2014
 
 Inkrafttreten
 01.01.2001
+01.01.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -476,10 +509,17 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
+2017-035
 -
 
 9
