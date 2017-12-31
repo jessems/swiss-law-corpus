@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/170228/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/170229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -60,10 +60,9 @@ de conduite (art. 95, al. 3, CP).(11)
 Art. 3 Tribunal d’application des peines et des mesures
 Le Tribunal d’application des peines et des mesures est compétent pour statuer dans toutes les procédures postérieures au jugement, notamment pour :
 a) (11)
-b) suspendre l’exécution de la peine privative de liberté de substitution et prolonger le délai de paiement, réduire le montant du jour-amende ou de l’amende ou ordonner un
-travail d’intérêt général (art. 36, al. 3 et 4, et 106, al. 5, CP);
-c) convertir le travail d’intérêt général en une peine pécuniaire ou en une peine privative de liberté (art. 39, al. 1, CP);
-d) ordonner l’exécution de l’amende si le condamné n’accomplit pas le travail d’intérêt général (art. 107, al. 3, CP);
+b) (11)
+c) (11)
+d) (11)
 e) ordonner la prolongation de la mesure thérapeutique institutionnelle (art. 59, al. 4, phr. 2, et 60, al. 4, phr. 2, CP);
 f) ordonner la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle, fixer le délai d’épreuve, ordonner un traitement ambulatoire, ordonner une
 assistance de probation et imposer des règles de conduite (art. 62, al. 1 à 3, et 62d CP);
@@ -135,7 +134,7 @@ Art. 5 Département compétent (11)
 1 Le département compétent (ci-après : département) est l’autorité d’exécution compétente pour : (11)
 a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement
 immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35 et 106, al. 5, CP);
-b) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107, al. 2, CP);
+b) (11)
 c) exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a,
 al. 1, CP);
 d) s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a
@@ -144,8 +143,8 @@ commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut 
 e) statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution d'une peine ou d'une mesure (art. 92a CP). (11)
 2 Le département est compétent pour : (11)
 a) ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
-b) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d’exécution et en arrêter les charges (art. 39, al. 1, et 375, al. 2, CP);
-c) prononcer l’avertissement à l’endroit du condamné qui n’exécute pas le travail d’intérêt général (art. 36, al. 5, 39, al. 1, et 107, al. 3, CP);
+b) (11)
+c) (11)
 d) ordonner l’utilisation d’un appareil technique fixé à l’auteur pour exécuter l’interdiction de contact ou l’interdiction géographique (art. 67b, al. 3, CP); (11)
 e) prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des
 décisions visées aux articles 75, alinéa 6, et 86 à 89 CP; (11)
@@ -201,8 +200,8 @@ g) adhérer aux accords intercantonaux sur la création et l’exploitation conj
 h) désigner les établissements privés d’exécution des peines et des mesures (art. 379, al. 1, CP);
 i) édicter par voie de règlement les dispositions précisant les modalités de participation des condamnés aux frais d’exécution des peines et des mesures (art. 380, al. 3, CP).
 2 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
-Art. 7 Grand Conseil
 
+Art. 7 Grand Conseil
 1 Le Grand Conseil exerce le droit de grâce (art. 381, lettre b, CP).
 2 Il peut déléguer ce droit à une commission formée dans son sein.
 
@@ -282,8 +281,8 @@ l’assistance judiciaire.
 2 Il administre les preuves nécessaires à cet effet.
 
 Chapitre IV Moyens de preuve
-Art. 21 Auditions par le Ministère public
 
+Art. 21 Auditions par le Ministère public
 1 Les collaborateurs scientifiques du Ministère public peuvent procéder à des auditions (art. 142, al. 1, phr. 2, CPP). (11)
 2 Les collaborateurs scientifiques du Ministère public peuvent assister et participer aux auditions exécutées par les magistrats du Ministère public. (11)
 Art. 22 Auditions par les autorités pénales compétentes en matière de contraventions
@@ -363,8 +362,8 @@ Art. 35 Procédure pénale en matière de contraventions
 Dans la procédure pénale en matière de contraventions, le Ministère public a qualité pour :
 a) former opposition à l’ordonnance pénale de l’autorité administrative compétente (art. 354 en relation avec l’art. 357, al. 2, CPP);
 b) recourir contre l'ordonnance de classement de l'autorité administrative compétente (art. 393 CPP en relation avec l'art. 357, al. 3, CPP).
-Art. 36 Procédure en cas de décisions judiciaires ultérieures indépendantes (11)
 
+Art. 36 Procédure en cas de décisions judiciaires ultérieures indépendantes (11)
 1 Le Tribunal d’application des peines et des mesures connaît des procédures postérieures au jugement visées à l’article 3, aux fins desquelles le droit fédéral impose l’intervention du
 juge (art. 363, al. 1, CPP).(11)
 2 Il est notamment saisi par :
@@ -447,8 +446,8 @@ d) l’autorité d’exécution (art. 16, 16a, al. 3, 17, 18, al. 1, phr. 1, 19,
 a) restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou
 l’ordonnance de confiscation (art. 70, al. 4, phr. 2, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 b) allouer au lésé le montant de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation ainsi que les créances compensatrices lorsque ces
-mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 
+mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 c) ordonner l’interruption puis la reprise de l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 92 CP en relation avec l’art. 1, al. 2,
 lettre i, DPMin).
 Art. 45(11) Tribunal des mineurs
@@ -702,8 +701,8 @@ d’un grade ou d’une fonction déterminés.
 lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec al. 5, LPADN).
 5 Les ordonnances rendues par le Ministère public en application du présent article peuvent faire l’objet d’un recours auprès de la chambre pénale de recours de la Cour de justice. Les
 articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.(11)
-Art. 85A(11) Service central
 
+Art. 85A(11) Service central
 Le Ministère public assume les tâches du service central visé à l’article 12, alinéa 1, phrase 2, de l’ordonnance fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et
 sur l’identification de personnes inconnues ou disparues, du 3 décembre 2004.
 
@@ -752,7 +751,8 @@ a. : 3/ze, 11/5
 36A, 39/3, 41A, 43/3, 43/4, 85A;
 n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41,
 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
-a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2
+a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2;
+a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
 12. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66/phr. 1, 70, 73, 85/2, 85/3)
 
 27.05.2011 27.09.2011
@@ -768,4 +768,5 @@ a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 
 04.02.2016 09.04.2016
 23.09.2016 01.01.2017
 
+01.01.2018
 15.04.2017 15.04.2017
