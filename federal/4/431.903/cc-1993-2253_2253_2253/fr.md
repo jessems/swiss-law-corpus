@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20141215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20141215-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Registre des entreprises et des établissements
 431.903
 
 (OREE1)
-du 30 juin 1993 (Etat le 15 décembre 2014)
+du 30 juin 1993 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale
@@ -142,7 +142,6 @@ naissance de la personne responsable;
 kbis.11 pour les exploitations agricoles: en plus des données mentionnées à la
 let. k, la structure de l’exploitation, le nombre d’unités de gros bétail et des
 données sur l’utilisation du sol;
-l.
 
 5
 6
@@ -150,11 +149,10 @@ l.
 8
 9
 10
+
 11
 
 2
-
-pour les entreprises forestières publiques: la surface boisée.
 
 Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3945).
@@ -163,13 +161,20 @@ Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1
 RS 910.1
 RS 916.40
 RS 455
-RS 817.0
+[RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe
+ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II,
+2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I].
+Voir actuellement: LF du 20 juin 2014 (RS 817.0).
 Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3945).
 
 Registre des entreprises et des établissements. O
 
+l.
+
 431.903
+
+pour les entreprises forestières publiques: la surface boisée.
 
 m. un numéro d’enregistrement non significatif (numéro ENTID) de l’unité
 entreprise;
@@ -201,8 +206,11 @@ c.
 
 les coordonnées des bâtiments;
 
-d.15 l’appartenance à des zones du cadastre de la production agricole et à des
+d.15
+
+l’appartenance à des zones du cadastre de la production agricole et à des
 zones de planification;
+
 e.
 
 le nombre d’apprentis;
@@ -223,10 +231,7 @@ i.
 
 le chiffre d’affaires;
 
-j.16
-
-des données auxiliaires pour les relevés statistiques;
-
+j.16 des données auxiliaires pour les relevés statistiques;
 k.
 
 les participations financières majoritaires dans d’autres entreprises (exprimées en %);
@@ -346,8 +351,8 @@ Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2851).
 RS 431.012.1
-Nouvelle teneur selon le ch. II 25 de l’O du 1er déc. 1997, en vigueur depuis
-le 1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur selon le ch. II 25 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
@@ -361,8 +366,7 @@ k.26 les banques de données privées des entreprises;
 l.27 le registre des entreprises soumises à la taxe sur la valeur ajoutée de
 l’Administration fédérale des contributions (AFC);
 m.28 la banque de données STOLIS de l’AFC;
-n.29 le Système d’information pour les données sur les exploitations, les structures et les contributions (AGIS) de l’Office fédéral de l’agriculture
-(OFAG);
+n.29 le Système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) de l’Office fédéral de l’agriculture (OFAG);
 o.30 le registre IDE de l’OFS.
 Art. 5
 
@@ -486,8 +490,7 @@ nombre des personnes occupées d’après le sexe et le degré d’occupation;
 Nouvelle teneur selon le ch. 1 de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 R (CE) no 177/2008 du Parlement européen et du Conseil du 20 fév. 2008 établissant un
-cadre commun pour le développement de répertoires d’entreprises utilisées à des fins
-statistiques et abrogeant le R (CEE) no 2186/93 du Conseil, teneur selon JO L 61 du
+cadre commun pour le développement de répertoires d’entreprises utilisées à des fins statistiques et abrogeant le R (CEE) no 2186/93 du Conseil, teneur selon JO L 61 du
 5.3.2008, p. 6.
 R (CE) no 192/2009 de la Commission du 11 mars 2009 portant mise en œuvre du R (CE)
 no 177/2008 du Parlement européen et du Conseil établissant un cadre commun pour le
@@ -495,8 +498,8 @@ développement de répertoires d’entreprises utilisés à des fins statistique
 membres, teneur selon JO L 67 du 12.3.2009, p. 14.
 R (UE) no 1097/2010 de la Commission du 26 nov. 2010 portant mise en œuvre du R CE)
 no 177/2008 du Parlement européen et du Conseil établissant un cadre commun pour le
-développement de répertoires d’entreprises utilisés à des fins statistiques, en ce qui concerne l’échange de données confidentielles entre la Commission (Eurostat) et les
-Banques centrales, teneur selon JO L 312 du 27.11.2010, p. 1.
+développement de répertoires d’entreprises utilisés à des fins statistiques, en ce qui concerne l’échange de données confidentielles entre la Commission (Eurostat) et les Banques
+centrales, teneur selon JO L 312 du 27.11.2010, p. 1.
 
 Registre des entreprises et des établissements. O
 
@@ -605,7 +608,7 @@ a.43 l’OFS;
 b.44 le Secrétariat d’Etat à l’économie (SECO);
 c.
 
-l’Office fédéral des migrations (ODM)45;
+le Secrétariat d’Etat aux migrations (SEM)45;
 
 d.
 
@@ -624,11 +627,10 @@ h.47 les offices communaux et régionaux de l’économie et du travail (OET);
 i.48 l’AFC;
 j.49 l’Administration fédérale des douanes (AFD);
 k.50 les offices cantonaux de l’agriculture (OCA);
-l.51 la Régie fédérale des alcools (RFA);
+l.51 …
 m.52 la Banque nationale Suisse (BNS);
 n.53 l’Office fédéral du développement territorial (ARE);
 o.54 l’Office fédéral de l’environnement (OFEV).
-
 42
 43
 44
@@ -640,6 +642,7 @@ o.54 l’Office fédéral de l’environnement (OFEV).
 49
 50
 51
+
 52
 53
 54
@@ -651,9 +654,9 @@ Introduite par le ch. I de l’O du 29 juin 1994, en vigueur depuis le 1er août
 (RO 1994 1585).
 Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette mod. dans tout le texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2003, en vigueur depuis le 1er août 2003
 (RO 2003 1989).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2003, en vigueur depuis le 1er août 2003
@@ -664,8 +667,9 @@ Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 20
 (RO 2012 1779).
 Nouvelle teneur selon le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
-Introduite par le ch. I de l’O du 26 juin 1996 (RO 1996 2274). Nouvelle teneur selon le
-ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+Introduite par le ch. I de l’O du 26 juin 1996 (RO 1996 2274). Abrogée par le ch. II 5 de
+l’annexe 2 à l’O du 15 sept. 2017 sur l’alcool, en vigueur depuis le 1er janv. 2018
+(RO 2017 5161).
 Introduite par le ch. I de l’O du 26 juin 1996 (RO 1996 2274). Nouvelle teneur selon le
 ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
@@ -685,7 +689,7 @@ a.55 le SECO;
 abis.56 l’OFS pour la gestion du registre IDE.
 b.
 
-l’ODM;
+le SEM;
 
 c.
 
@@ -740,12 +744,12 @@ Nouvelle teneur selon le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er
 Introduite par le ch. I de l’O du 27 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3502).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 La désignation de l’unité administrative a été adaptée au 1er mai 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. I de l’O du 27 juin 1995 (RO 1995 3502). Nouvelle teneur selon le
 ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
@@ -816,7 +820,7 @@ ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
 ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
 ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
@@ -882,8 +886,8 @@ Introduite par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 
 Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 [RO 1993 2243, 1995 153 annexe 1 ch. 3, 2000 667 1555 art. 18. RO 2003 2197 art. 23].
-Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perçus pour
-les prestations de services statistiques des unités administratives de la Confédération
+Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perçus pour les
+prestations de services statistiques des unités administratives de la Confédération
 (RS 431.09).
 RS 235.1
 
@@ -1011,10 +1015,6 @@ OCS
 
 Offices cantonaux et communaux de statistique
 
-ODM
-
-Office fédéral des migrations
-
 OET
 
 Offices communaux et régionaux de l’économie et du travail
@@ -1047,22 +1047,21 @@ OFEN
 
 Office fédéral de l’énergie
 
+OFS
+
+Office fédéral de la statistique
+
 92
 
 Nouvelle teneur selon le ch. II de l’O du 4 avr. 2012 (RO 2012 1779). Mise à jour selon le
-ch. II 1 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du
-service vétérinaire public (RO 2014 1691) et par le ch. II de l’O du 29 oct. 2014, en
-vigueur depuis le 15 déc. 2014 (RO 2014 3677).
+ch. II 1 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public (RO 2014 1691) et par le ch. II de l’O du 29 oct. 2014, en vigueur
+depuis le 15 déc. 2014 (RO 2014 3677).
 
 13
 
 431.903
 
 Statistique
-
-OFS
-
-Office fédéral de la statistique
 
 OFSP
 
@@ -1096,6 +1095,10 @@ SEFRI
 
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation
 
+SEM
+
+Secrétariat d’Etat aux migrations
+
 SPE
 
 Services de protection de l’environnement des cantons
@@ -1106,23 +1109,21 @@ Unité fédérale pour la filière alimentaire
 
 1
 
-Système d’information pour les données sur les exploitations,
-les structures et les contributions de l’OFAG
+Système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) de l’OFAG
 
 2
 
-Système ASAN, système d’information pour
-d’exécution du service vétérinaire public (OSAV)
+Système ASAN, système d’information pour les données d’exécution du
+service vétérinaire public (OSAV)
 
 3
 
-Système PLASTA Placement et statistique du marché du travail
-(SECO)
+Système PLASTA Placement et statistique du marché du travail (SECO)
 
 4
 
-SYMIC Système d’information central sur la migration Registre
-central des étrangers (ODM)
+SYMIC Système d’information central sur la migration Registre central
+des étrangers (SEM)
 
 5
 
@@ -1135,10 +1136,6 @@ Système MOLIS (AFC)
 7
 
 Système STOLIS (AFC)
-
-les
-
-données
 
 8
 
@@ -1214,8 +1211,8 @@ Numéro de référence non significatif
 REF-ENT
 Numéro d’identification de l’entreprise
 (IDE)
-Nom et adresse de l’entreprise et
-de l’établissement
+Nom et adresse de l’entreprise et de
+l’établissement
 Numéro de la commune
 
 X
@@ -1225,9 +1222,8 @@ X
 
 Nombre de personnes occupées
 (classe de grandeur)
-Nombre des personnes
-occupées d’après le sexe
-et le degré d’occupation
+Nombre des personnes occupées
+d’après le sexe et le degré d’occupation
 
 X
 
@@ -1282,9 +1278,9 @@ OFEV,
 SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
-ODM, OCET, OET, OFAC,
-OFCOM, OFEN, PostCom, RFA,
-RCCC, SEFRI
+OCET, OET, OFAC, OFCOM,
+OFEN, PostCom, RFA, RCCC,
+SEFRI, SEM
 
 OFAS,
 CCC,
@@ -1454,25 +1450,26 @@ Indications des sources
 
 X
 
-Date de l’enregistrement dans
+Date de l’enregistrement dans le REE
+
 X
-le REE
-Date de l’inscription au registre
+
+Date de l’inscription au registre du
 X
-du commerce ou de la radiation
-Date à laquelle la fermeture
+commerce ou de la radiation
+Date à laquelle la fermeture d’une
 X
-d’une entreprise ou
-d’un établissement a été connue
+entreprise ou d’un établissement a été
+connue
 X
 Capital social libéré des sociétés
 anonymes
 X
 Pour les exploitations agricoles:
-le nombre d’unités de gros bétail,
-des données sur l’utilisation du sol,
-la profession et l’année de naissance
-du chef d’exploitation
+le nombre d’unités de gros bétail, des
+données sur l’utilisation du sol, la
+profession et l’année de naissance du
+chef d’exploitation
 Pour les entreprises forestières publiques: X
 les données sur la surface boisée et sur
 les livraisons de bois
@@ -1508,9 +1505,9 @@ OFEV,
 SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
-ODM, OCET, OET, OFAC,
-OFCOM, OFEN, PostCom, RFA,
-RCCC, SEFRI
+OCET, OET, OFAC, OFCOM,
+OFEN, PostCom, RFA, RCCC,
+SEFRI, SEM
 
 OFAS,
 CCC,
@@ -1672,8 +1669,8 @@ Coordonnées des bâtiments
 F
 
 Appartenance à des zones du cadastre
-de la production agricole et à
-des zones de planification
+de la production agricole et à des zones
+de planification
 Nombre d’apprentis
 Secteur institutionnel
 Structure de l’entreprise
@@ -1693,30 +1690,27 @@ B
 B
 B
 
-Relations de dépendance avec
+Relations de dépendance avec les
 F
-les entreprises étrangères
+entreprises étrangères
 Chiffre d’affaires
 F
 Participations financières majoritaires
 F
 dans d’autres entreprises, en pour-cent
-F
-Données auxiliaires telles que le code
-et les numéros d’identification nécessaires
-à la tenue et à l’utilisation du registre
+Données auxiliaires telles que le code et F
+les numéros d’identification nécessaires à
+la tenue et à l’utilisation du registre
 Indication «unité importatrice»
 F
 Indication «unité exportatrice»
 
 F
 
-Nom et adresse de l’exploitation,
-nom et adresse de l’exploitant ou de
-l’éleveur, nom, profession et année de
-naissance de la personne responsable
-
-X
+Nom et adresse de l’exploitation, nom et X
+adresse de l’exploitant ou de l’éleveur,
+nom, profession et année de naissance de
+la personne responsable
 
 17
 
@@ -1732,9 +1726,9 @@ OFEV,
 SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
-ODM, OCET, OET, OFAC,
-OFCOM, OFEN, PostCom, RFA,
-RCCC, SEFRI
+OCET, OET, OFAC, OFCOM,
+OFEN, PostCom, RFA, RCCC,
+SEFRI, SEM
 
 A,C,D A,C,D
 
@@ -1866,9 +1860,9 @@ OFEV,
 SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
-ODM, OCET, OET, OFAC,
-OFCOM, OFEN, PostCom, RFA,
-RCCC, SEFRI
+OCET, OET, OFAC, OFCOM,
+OFEN, PostCom, RFA, RCCC,
+SEFRI, SEM
 
 OFAS,
 CCC,
