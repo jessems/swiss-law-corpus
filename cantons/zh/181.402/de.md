@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2016-09-01"
-source: "https://zh.odat.ch/cc/181.402-094.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/181.402-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -693,7 +693,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 ###### § 76 Begriff
 
-<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO sowie §§ 88 Abs. 1 und 88 a Abs. 1 und 2 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^13]
+<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2 sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^13]
 
 <sup>2</sup> Die Einzelvertretung erfolgt als Übernahme eines einzelnen Gottesdienstes oder einer anderen pfarramtlichen Aufgabe im Einzelfall oder als Amtswochenvertretung.
 
@@ -706,7 +706,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 - e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
 - f. Krankheit und Unfall,
 - g. Bezug eines Freisonntags gemäss § 132 Abs. 1–3 VVO PVO,
-- h. Fort- und Weiterbildung gemäss § 163 VVO PVO,
+- h. [^13] Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
 - i. Retraite des Pfarrkapitels,
 - j. Veranstaltungen der Kirchgemeinde.
 
@@ -720,19 +720,19 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich, so erfolgt sie als Amtswochenvertretung.
 
-###### § 79 Entschädigung
+###### § 79[^13] Entschädigung
 
-<sup>1</sup> Pfarrerinnen und Pfarrer, die eine Einzelvertretung leisten, erhalten eine Tagespauschale und die Reisekosten vergütet.
+<sup>1</sup> Pfarrerinnen und Pfarrer, die eine Einzelvertretung leisten, erhalten eine Pauschalentschädigung.
 
 <sup>2</sup> Nehmen sie eine Amtswochenvertretung wahr, so wird ihnen für die Tage der Amtswochenvertretung, an denen sie keinen Gottesdienst halten und keine andere pfarramtliche Aufgabe ausüben, ein Amtswochengeld ausgerichtet.
 
-<sup>3</sup> Der Kirchenrat setzt die Tagespauschale fest. Das Amtswochengeld beträgt einen Fünftel der Tagespauschale.
+<sup>3</sup> Der Kirchenrat setzt die Entschädigungen gemäss Abs. 1 und 2 fest.
 
-<sup>4</sup> Als Reisekosten werden Billette zweiter Klasse für die Benützung öffentlicher Verkehrsmittel zwischen dem Wohnort und dem Ort, an dem die Einzelvertretung geleistet wird, zur vollen Taxe vergütet.
+<sup>4</sup> Als Reisekosten wird eine Tageskarte zweiter Klasse für alle Zonen des Zürcher Verkehrsverbundes zur vollen Taxe vergütet.
 
 ###### § 80 Kostentragung
 
-<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:
+<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:[^13]
 
 - a. Ferien gemäss § 88 Abs. 3 VVO PVO, soweit es sich um eine Kirchgemeinde mit nur einer Pfarrstelle handelt,
 - b. bezahltem Urlaub gemäss §§ 92–99 VVO PVO,
@@ -740,10 +740,9 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 - d. Vaterschaftsurlaub gemäss § 105 VVO PVO,
 - e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
 - f. Krankheit und Unfall,
-- g. Fort- und Weiterbildung gemäss § 163 VVO PVO,
-- h. Retraiten des Pfarrkapitels, sofern der Kirchenrat die Teilnahme an diesen als verbindlich erklärt,
-- i. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss § 123,
-- j. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
+- g. Retraiten des Pfarrkapitels, sofern der Kirchenrat die Teilnahme an diesen als verbindlich erklärt,
+- h. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss § 123,
+- i. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
 
 <sup>2</sup> Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.[^14]
 
@@ -1245,7 +1244,7 @@ Die Kirchenpflegen passen bestehende Regelungen und Vereinbarungen mit Pfarrerin
 
 ###### § 136 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 - a. Verordnung über die Neuwahl von Pfarrern vom 1. Dezember 1976,
 - b. Satzungen für Kolloquien vom 18. August 1982,
@@ -1278,7 +1277,8 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 [^10]: LS 101.
 [^11]: LS 180.1.
 [^12]: LS 180.11.
-[^13]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^13]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
 [^14]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
 [^15]: SR 220.
 [^16]: Text siehe OS 69, 451.
+[^17]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
