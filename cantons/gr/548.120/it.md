@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/44300/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44307/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge sugli assegni familiari (DE
 LAF)
-del 28 ottobre 2008 (stato 1 gennaio 2015)
+del 28 ottobre 2008 (stato 1 gennaio 2018)
 
 emanate dal Governo il 28 ottobre 2008
 
@@ -220,7 +220,7 @@ interessi di mora sui contributi.
 2
 La valutazione degli attivi e dei passivi si conforma alle direttive valide per le casse di compensazione AVS.
 3
-La tassa di compensazione ammonta allo 0,02 per cento delle masse salariali sog gette a contributi, rispettivamente al reddito sottoposto all'AVS sino all'importo massimo conformemente all'articolo 16 capoverso 4 LAFam. *
+La tassa di compensazione ammonta allo 0,07 per cento delle masse salariali sog gette a contributi, rispettivamente al reddito sottoposto all'AVS sino all'importo massimo conformemente all'articolo 16 capoverso 4 LAFam. *
 
 4. Rimedi legali
 Art. 16
@@ -277,6 +277,7 @@ Decisione
 18.12.2012
 22.04.2014
 22.04.2014
+24.10.2017
 
 Entrata in vigore
 01.01.2009
@@ -291,6 +292,7 @@ Entrata in vigore
 01.01.2013
 01.01.2015
 01.01.2015
+01.01.2018
 
 Elemento
 atto normativo
@@ -305,6 +307,7 @@ Art. 15 cpv. 3
 Art. 18
 Art. 13 cpv. 1
 Art. 13 cpv. 2
+Art. 15 cpv. 3
 
 Cambiamento
 prima versione
@@ -319,9 +322,10 @@ modifica
 revisione totale
 modifica
 modifica
+modifica
 
 Rimando AGS
--
+2017-036
 
 7
 
@@ -340,6 +344,7 @@ Art. 13 cpv. 1
 Art. 13 cpv. 2
 Art. 14
 Art. 15 cpv. 3
+Art. 15 cpv. 3
 Art. 18
 
 8
@@ -356,6 +361,7 @@ Decisione
 22.04.2014
 18.12.2012
 18.12.2012
+24.10.2017
 18.12.2012
 
 Entrata in vigore
@@ -370,6 +376,7 @@ Entrata in vigore
 01.01.2015
 01.01.2013
 01.01.2013
+01.01.2018
 01.01.2013
 
 Cambiamento
@@ -384,7 +391,9 @@ modifica
 modifica
 revisione totale
 modifica
+modifica
 revisione totale
 
 Rimando AGS
+2017-036
 -
