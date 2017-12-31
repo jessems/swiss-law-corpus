@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2016-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.31/versions/1913/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.31/versions/2022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Mitberichtsverfahren und das Vernehmlassungsverfahren
 
-Vom 16.05.2006 (Stand 01.06.2016)
+Vom 16.05.2006 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -88,11 +88,11 @@ beschliesst:
 
 <sup>2</sup> Allfällige Differenzen zwischen der Antrag stellenden Direktion und der teilnehmenden Stelle sind bilateral zu bereinigen, bevor der Antrag an den Regierungsrat gestellt wird. Bleiben Differenzen bestehen bzw. lassen sich diese bilateral nicht bereinigen, so sind diese in der Vorlage zu begründen und auf das durchgeführte Bereinigungsverfahren hinzuweisen.
 
-<sup>3</sup> Nach der Auswertung des Mitberichtsverfahrens unterbreitet die Antrag stellende Direktion definitive Vorlagen mit finanziellen Auswirkungen, zu welchen ein Vernehmlassungsverfahren durchgeführt werden soll oder welche an den Landrat überwiesen werden, der Finanz- und Kirchendirektion zur abschliessenden finanzrechtlichen Prüfung.
+<sup>3</sup> Nach der Auswertung des Mitberichtsverfahrens unterbreitet die Antrag stellende Direktion die Landratsvorlagen mit finanziellen Auswirkungen vor deren Weiterleitung zur Vernehmlassung sowie vor deren Überweisung an den Landrat der Finanz- und Kirchendirektion zwecks Ausstellung des finanzhaushaltsrechtlichen Prüfergebnisses. \*
 
-<sup>4</sup> Die Finanz- und Kirchendirektion hält das Ergebnis der finanzrechtlichen Prüfung in einem Formular schriftlich fest und erstattet dieses der Antrag stellenden Direktion innert 5 Arbeitstagen.
+<sup>4</sup> Die Finanz- und Kirchendirektion stellt der Antrag stellenden Direktion das Prüfergebnis schriftlich innert 5 Arbeitstagen zu. \*
 
-<sup>5</sup> Die Antrag stellende Direktion fügt das Ergebnis der finanzrechtlichen Prüfung am Schluss des Kapitels zu den finanziellen Auswirkungen in die Landratsvorlage ein.
+<sup>5</sup> Die Antrag stellende Direktion fügt das Prüfergebnis in den Erläuterungen zum Antrag im Anschluss an das Kapitel über die finanziellen Auswirkungen ein. \*
 
 ###### § 5 \* Antrag an den Regierungsrat
 
@@ -102,7 +102,7 @@ beschliesst:
 
 - a. die Mitberichte und allfällige Unterlagen im Wortlaut;
 - b. eine kurze schriftliche Begründung, warum im Mitberichtsverfahren gestellte Anträge nicht berücksichtigt worden sind;
-- c. bei Landratsvorlagen mit finanziellen Auswirkungen: das Formular mit dem Ergebnis der finanzrechtlichen Prüfung der Finanz- und Kirchendirektion.
+- c. \* das Ergebnis der finanzhaushaltsrechtlichen Prüfung der Finanz- und Kirchendirektion bei Landratsvorlagen mit finanziellen Auswirkungen.
 
 ###### § 6 Kontrolle
 
@@ -169,6 +169,10 @@ GS 35.0929
 | 19.08.2014 | 01.09.2014 | § 4a | eingefügt | GS 2014.086 |
 | 19.08.2014 | 01.09.2014 | § 5 | totalrevidiert | GS 2014.086 |
 | 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. g.<sup>ter</sup> | eingefügt | GS 2016.013 |
+| 14.11.2017 | 01.01.2018 | § 4a Abs. 3 | geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 4a Abs. 4 | geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 4a Abs. 5 | geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 5 Abs. 2, Bst. c. | geändert | GS 2017.064 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -180,7 +184,11 @@ GS 35.0929
 | § 3 Abs. 3 | 24.09.2013 | 01.11.2013 | geändert | GS 38.260 |
 | § 4 Abs. 1<sup>bis</sup> | 24.09.2013 | 01.11.2013 | eingefügt | GS 38.260 |
 | § 4a | 19.08.2014 | 01.09.2014 | eingefügt | GS 2014.086 |
+| § 4a Abs. 3 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
+| § 4a Abs. 4 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
+| § 4a Abs. 5 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
 | § 5 | 19.08.2014 | 01.09.2014 | totalrevidiert | GS 2014.086 |
+| § 5 Abs. 2, Bst. c. | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 34.1111, SGS 140.32
