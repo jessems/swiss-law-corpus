@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/56700/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/56702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ territoire (RELCAT)
 
 Etat au
 er
-1 janvier 2017
+1 janvier 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
@@ -1286,88 +1286,156 @@ D'autres dispositions peuvent être prises par les communes, sur la base des
 normes de l'USPR (VSS).
 
 CHAPITRE 11
-Taxes d'administration
+Émoluments77)
 Département
 
-Art. 7177) Les décisions du département font l'objet d'une taxe
-d'administration d'un montant de 100 à 3000 francs à charge du requérant.
+Art. 7178) Les décisions du département font l'objet d'un émolument d'un
+montant de 100 à 5'000 francs à charge du requérant.
 
 Préavis du
-département
+département et de
+ses services
 a) principe
 
-Art. 71a78) 1Le préavis du département concernant des plans spéciaux ou des
-plans de quartier fait l'objet d'une taxe d'administration à charge de la
-commune, d'un montant maximum de 5000 francs.
-2
-
-La commune peut reporter la taxe d'administration sur les propriétaires.
+Art. 71a79) 1Le préavis du département et de ses services concernant les
+révisions générales des plans communaux d’affectation des zones et des
+plans d’alignement fait l’objet d’un émolument forfaitaire à charge de la
+commune de 500 francs par dossier.
 
 76)
 
 er
 
 RLN III 612; actuellement R du 1 novembre 2000 (RSN 631.01)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) et A du 24 mai 2006 (FO 2006 N° 39)
+er
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
 78)
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
+Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 24 mai 2006 (FO 2006 N° 39) et A
+er
+du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+79)
+Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
+er
+N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
 77)
 
 16
 
 701.02
+2
+
+Les autres préavis du département et de ses services font l'objet d'un
+émolument à charge de la commune d'un montant maximum de 25'000 francs
+calculé conformément aux articles 71b à 71f.
+3
+
+Les préavis relatifs à la prévention et la défense contre les incendies et les
+éléments naturels établis dans le cadre des cas prévus aux articles 71a, alinéa
+2 et 71b à 71f du présent règlement font dans tous les cas l’objet d’un
+émolument supplémentaire à charge de la commune selon le tarif arrêté par le
+Conseil d’Etat.
+4
+
+La commune peut reporter l’émolument sur les propriétaires.
+
 b) plans de
 quartier
 
-Art. 71b79) 1La taxe d'administration est calculée à raison d'une taxe de base
-d'un montant de 500 francs par dossier et de 0,40 franc par m2 de surface
+Art. 71b80) 1L’émolument est calculé à raison d'une taxe de base d'un
+montant de 500 francs par dossier et de 0,50 franc par m2 de surface
 constructible comprise dans le plan de quartier.
 2
 
-Elle couvre les prestations usuelles du service pour l'examen d'un plan de
+Il couvre les prestations usuelles du service pour l'examen d'un plan de
 quartier, depuis les premiers contacts et jusqu'au préavis du département, à
 savoir l'élaboration et la rédaction du préavis et trois séances au maximum
 avec le service.
 3
 
 Pour toute prestation supplémentaire par rapport à celles définies à l'alinéa 2,
-une taxe d'administration complémentaire est due selon le temps consacré,
-aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
-ponts et chaussées pour l'année en cours.
+un émolument complémentaire est dû selon le temps consacré, aux 80% du
+tarif "honoraires des bureaux d'études" prévu par le service des ponts et
+chaussées pour l'année en cours.
 c) plans spéciaux
 
-Art. 71c80) 1La taxe d'administration est calculée à raison d'une taxe de base
-d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
+Art. 71c81) 1L’émolument est calculé à raison d'une taxe de base d'un
+montant de 500 francs par dossier à laquelle s'ajoute un montant
 correspondant à:
-a) 0,80 franc par m2 de surface de vente, pour les centres d'achats jusqu'à
-2499 m2 de surface de vente;
-b) 1 franc par m2 de surface de vente, pour les centres d'achats de plus de
-2500 m2 de surface de vente;
+a) 2 francs par m2 de surface de vente, pour les centres d'achats jusqu'à 2’499
+m2 de surface de vente;
+b) 4 francs par m2 de surface de vente, pour les centres d'achats de plus de
+2’500 m2 de surface de vente;
 c) 100 francs par boxe de chevaux, pour les plans spéciaux concernant des
 manèges;
-d) 5‰ des garanties déposées, pour les plans d'extraction;
-e) 0,40 franc par m2 de surface constructible, pour tous les autres plans
+d) 1% des garanties déposées, pour les plans d'extraction, à verser dès que
+les garanties à déposer sont connues;
+e) 0,50 franc par m2 de surface constructible, pour tous les autres plans
 spéciaux.
 2
 
-Elle couvre les prestations usuelles du service pour l'examen d'un plan
-spécial, depuis les premiers contacts et jusqu'au préavis du département, à
-savoir l'élaboration et la rédaction du préavis et trois séances au maximum
-avec le service.
+Il couvre les prestations usuelles du service pour l'examen d'un plan spécial,
+depuis les premiers contacts et jusqu'au préavis du département, à savoir
+l'élaboration et la rédaction du préavis et trois séances au maximum avec le
+service.
 3
 
 Pour toute prestation supplémentaire par rapport à celles définies à l'alinéa 2,
-une taxe d'administration complémentaire est due selon le temps consacré,
-aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
-ponts et chaussées pour l'année en cours.
-d) modification de
-plans de
-quartier et de
-plans spéciaux
+un émolument complémentaire est dû selon le temps consacré, aux 80% du
+tarif "honoraires des bureaux d'études" prévu par le service des ponts et
+chaussées pour l'année en cours.
 
-Art. 71d81) En cas de modification d'un plan de quartier ou d'un plan spécial,
-la taxe d'administration est calculée selon le temps consacré, aux 80% du tarif
+80)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
+er
+N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+81)
+Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
+er
+N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+
+17
+
+701.02
+d) modification de
+plans
+
+Art. 71d82) 1Pour les modifications des plans, l’émolument est calculé selon le
+temps consacré, aux 80% du tarif "honoraires des bureaux d'études" prévu par
+le service des ponts et chaussées pour l'année en cours.
+2
+
+Il en va de même des modifications des plans en cours de procédure et après
+des oppositions.
+e) plans de
+quartier valant
+permis de
+construire en
+sanction
+préalable
+
+Art. 71e83) 1L’émolument est calculé conformément à la législation sur les
+constructions à moins que l’émolument calculé selon les articles 71 à 71d du
+présent règlement soit plus élevé.
+
+f) plans
+d’affectation
+cantonaux
+
+Art. 71f84) 1Le préavis du département et de ses services concernant les
+plans d’affectation cantonaux et leurs modifications fait l’objet d’un émolument
+à charge de la commune uniquement dans les cas prévus à l’article 16, lettre e
+LCAT.
+
+2
+
+Si l’émolument calculé selon les articles 71 à 71d du présent règlement est
+plus élevé que celui calculé conformément à la législation sur les
+constructions, c’est lui qui s’applique.
+
+2
+
+L’émolument est calculé selon le temps consacré, aux 80% du tarif
 "honoraires des bureaux d'études" prévu par le service des ponts et chaussées
 pour l'année en cours.
 
@@ -1378,24 +1446,11 @@ Participation
 Art. 72 Les participations du fonds sont octroyées en application de l'article
 41 LCAT par le Conseil d'Etat.
 
-79)
-
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
-80)
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
-81)
-Introduit par A du 20 février 2006 (FO 2006 N° 15)
-
-17
-
-701.02
 Expropriation
 matérielle
 a) principe
 
-Art. 72a82) 1Les dépenses imposées aux communes dans le cadre des
+Art. 72a85) 1Les dépenses imposées aux communes dans le cadre des
 procédures d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre a
 LCAT, peuvent être prises en charge lorsque:
 a) la demande d'indemnité pour expropriation matérielle adressée à la
@@ -1410,11 +1465,33 @@ b) du dimensionnement de la zone à bâtir de la commune;
 c) de la politique cantonale en matière de développement territorial.
 b) procédure
 
-Art. 72b83) 1Les demandes de subvention doivent être adressées au service
+Art. 72b86) 1Les demandes de subvention doivent être adressées au service
 dès réception de la demande d'indemnité.
 2Si
 
+82)
+
 la demande est approuvée par le département, elle est transmise au
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 22 novembre 2017
+er
+(FO 2017 N° 47) avec effet au 1 janvier 2018
+83)
+er
+Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+84)
+er
+Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+85)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+86)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+
+18
+
+701.02
 Conseil d'Etat qui arrête le montant de la subvention et fixe les modalités de
 son versement.
 3
@@ -1427,7 +1504,7 @@ Conditions de
 l'aide
 a) quant à l'objet
 
-Art. 7384) 1Les intérêts peuvent être pris en charge, au sens de l'article 41,
+Art. 7387) 1Les intérêts peuvent être pris en charge, au sens de l'article 41,
 lettre b, LCAT, lorsque:
 a) l'achat de biens-fonds, situés dans le rayon usuel d'exploitation, permet de
 consolider l'entreprise agricole, sans compromettre les objectifs du droit
@@ -1454,24 +1531,7 @@ l'emprunt
 
 Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
-
-82)
-
-er
-
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-84)
-Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
-er
-avec effet au 1 janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
-83)
-
-18
-
-701.02
-loi fédérale sur le droit foncier rural, du 4 octobre 199185), jusqu'à concurrence
+loi fédérale sur le droit foncier rural, du 4 octobre 199188), jusqu'à concurrence
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
 règlement.
 2
@@ -1497,30 +1557,38 @@ peut être dénoncée prématurément et des intérêts aux taux usuels peuvent 
 l'aide.
 Gestion
 
-Art. 7686) Le fonds est géré par le service.
+Art. 7689) Le fonds est géré par le service.
 2
 
 La fortune du fonds est administrée par le service financier.
 
-Subventionnement Art. 7787) Les
+87)
+
+Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
+er
+avec effet au 1 janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
+88)
+RS 211.412.11
+89)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
+er
+50) avec effet au 1 janvier 2011
+
+19
+
+701.02
+Subventionnement Art. 7790) Les
 études relatives aux plans directeurs régionaux,
 des mesures
-intercommunaux
-ou de communes fusionnées peuvent faire l'objet d'une
+intercommunaux ou de communes fusionnées peuvent faire l'objet d'une
 d'aménagement
-subvention
-jusqu'à
-50% des frais engagés par les communes, mais au
+subvention jusqu'à 50% des frais engagés par les communes, mais au
 communales
 a) plans directeurs maximum 50.000 francs par projet.
 b) plans
-Art. 77a88)
-d'aménagement
+Art. 77a91) 1Pour autant qu'elles aient été précédées d'une planification
+d'aménagement directrice régionale, intercommunale ou de communes fusionnées, les études
 
-1
-
-Pour autant qu'elles aient été précédées d'une planification
-directrice régionale, intercommunale ou de communes fusionnées, les études
 relatives aux plans d'aménagement communaux, intercommunaux ou
 régionaux peuvent faire l'objet d'une subvention.
 2
@@ -1534,7 +1602,7 @@ Dans les cas exceptionnels, comme en cas de fusion de communes, l'aide
 peut être portée à 50.000 francs.
 c) procédure
 
-Art. 7889) 1Les demandes de subvention pour les cas visés aux articles 77 et
+Art. 7892) 1Les demandes de subvention pour les cas visés aux articles 77 et
 77a doivent être adressées au service accompagnées d'un budget et d'une
 pré-étude effectuée par un mandataire professionnel qualifié avant le début
 des études proprement dites.
@@ -1546,26 +1614,6 @@ de subvention est transmise au Conseil d'Etat.
 Conseil d'Etat arrête le montant de la subvention en tenant compte,
 notamment:
 a) de la capacité économique des communes et de la péréquation financière;
-85)
-
-RS 211.412.11
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
-er
-50) avec effet au 1 janvier 2011
-87)
-er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-88)
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-89)
-er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-86)
-
-19
-
-701.02
 b) de la superficie et de la population de la collectivité concernée par la
 mesure d'aménagement;
 c) de la politique cantonale en matière de développement territorial.
@@ -1573,7 +1621,7 @@ d) modalités de
 versement de la
 subvention
 
-Art. 78a90) 1Les montants arrêtés par le Conseil d'Etat sont versés
+Art. 78a93) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la sanction du Conseil d'Etat.
 2
@@ -1582,7 +1630,7 @@ Le Conseil d'Etat fixe les autres modalités du versement de la subvention et
 notamment le délai dans lequel la révision du plan d'aménagement doit lui être
 soumise pour sanction. Le non respect du délai fixé par le Conseil d'Etat peut
 entraîner la révocation de la subvention.
-Subventionnement Art. 78b91) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
+Subventionnement Art. 78b94) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
 des concours et
 marchés publics, du 23 mars 1999, ainsi que les mandats d'études parallèles
 des mandats
@@ -1594,9 +1642,30 @@ valorisation de l'espace urbain.
 2Dans des cas exceptionnels, l'aide peut faire l'objet d'un accord et être plus
 
 élevée.
+90)
+
+er
+
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+92)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+93)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+94)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+91)
+
+20
+
+701.02
 b) procédure
 
-Art. 78c92) 1Les montants arrêtés par le Conseil d'Etat sont versés
+Art. 78c95) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la remise du rapport final du jury ou de la commission
 d'experts.
@@ -1617,7 +1686,7 @@ Disposition
 abrogée
 
 Art. 80 Le règlement d'exécution de la loi cantonale sur l'aménagement du
-territoire (RELCAT), du 1er avril 199293), est abrogé.
+territoire (RELCAT), du 1er avril 199296), est abrogé.
 
 Entrée en vigueur
 
@@ -1638,36 +1707,19 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-90)
-
-er
-
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-92)
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-93)
-RLN XVI 314
-91)
-
-20
-
-701.02
-Disposition transitoire à la modification du 30 mars 200994)
+Disposition transitoire à la modification du 30 mars 200997)
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
 
-Dispositions transitoires à la modification du 14 décembre 201695)
+Dispositions transitoires à la modification du 14 décembre 201698)
 1
 
 Les articles 10a à 10i, 51a, 52b à 52g s’appliquent dès l’entrée en
 vigueur de l’adaptation des plans d’affectation cantonaux et communaux,
 découlant de la loi adaptant la législation cantonale à l'accord
 intercantonal harmonisant la terminologie dans le domaine des
-constructions (AIHC), du 6 novembre 201296).
+constructions (AIHC), du 6 novembre 201299).
 2
 
 Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation
@@ -1677,13 +1729,32 @@ domaine des constructions (AIHC), du 6 novembre 2012, les articles 11 à
 37, 39 à 50, 51 et 52 RELCAT reproduits ci-dessous dans leur teneur au
 31 décembre 2016 restent applicables.
 
+95)
+
+er
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+RLN XVI 314
+97)
+FO 2009 N° 13
+98)
+FO 2016 N° 50 et FO 2017 N° 8
+99)
+Teneur selon L du 6 novembre 2012 (FO2012 N° 46) promulguée le 14 décembre 2016 avec
+er
+effet au 1 janvier 2017
+96)
+
+21
+
+701.02
 Section 1: Degré d'utilisation des terrains (art. 59, al. 1, let. b et
 al. 2, let. a LCAT)
 Art. 11
-1
-
 Degré d'utilisation
 des terrains
+
+1
 
 Le degré d'utilisation des terrains s'exprime en principe par le taux
 d'occupation du sol, ainsi que par la densité ou l'indice d'utilisation.
@@ -1692,12 +1763,12 @@ d'occupation du sol, ainsi que par la densité ou l'indice d'utilisation.
 Il peut s'exprimer exceptionnellement au moyen d'autres notions
 reconnues.
 Art. 12
-1
-
 Calcul des
 dimensions des
 constructions
 Terrain naturel
+
+1
 
 Les dimensions des constructions sont calculées à partir du terrain
 naturel, en fonction de la surface constructible de la parcelle.
@@ -1708,10 +1779,11 @@ naturel lorsque la modification a touché une zone étendue et qu'elle a été
 dictée par des motifs d'intérêt public, notamment d'aménagement du
 territoire ou lorsque l'aménagement remonte à de nombreuses années.
 Art.13
-1
 
 Surface
 constructible
+
+1
 
 La surface constructible d'un bien-fonds correspond à sa surface sise en
 zone d'urbanisation.
@@ -1722,19 +1794,6 @@ N'entrent pas en considération:
 a) les surfaces des rues, des accès et des trottoirs destinés au trafic
 public, existantes ou définies par des projets pour lesquels la
 procédure de construction est engagée ou achevée;
-94)
-
-FO 2009 N° 13
-FO 2016 N° 50 et FO 2017 N° 8
-96)
-Teneur selon L du 6 novembre 2012 (FO2012 N° 46) promulguée le 14 décembre 2016 avec
-er
-effet au 1 janvier 2017
-95)
-
-21
-
-701.02
 b) les zones de verdure ou les zones non constructibles prévues par un
 plan d'aménagement, ainsi que les forêts et les cours d'eau;
 c) une surface déjà prise en considération pour le calcul d'une densité,
@@ -1745,6 +1804,9 @@ Les zones non constructibles prévues par un plan spécial ou un plan de
 quartier lors d'un regroupement des constructions au sens des articles
 68 et 80 LCAT peuvent être prises en considération.
 
+22
+
+701.02
 Art. 14
 Taux d'occupation
 du sol
@@ -1777,10 +1839,6 @@ Le volume apparent se mesure par rapport au terrain naturel.
 
 Schéma article 15, alinéa 3
 
-22
-
-701.02
-
 Art.16
 Indice d'utilisation
 du sol
@@ -1809,6 +1867,9 @@ constructible d'un bien-fonds.
 
 Il est exprimé en pour-cent.
 
+23
+
+701.02
 Section 2: Gabarits (art. 59, al. 1, let. c LCAT)
 Art. 18
 Objectif
@@ -1844,11 +1905,8 @@ d’application
 
 Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
 habitables, ainsi qu'aux murs de soutènement.
-
-23
-
-701.02
 Art. 21
+
 Principes
 a) terrains inclinés
 et horizontaux
@@ -1885,6 +1943,8 @@ a) direction
 générale
 d’application
 
+24
+
 1
 
 En l'absence de dispositions communales, les gabarits s'appliquent pour
@@ -1893,6 +1953,7 @@ chaque façade en fonction des points cardinaux.
 
 Les gabarits s'appliquent perpendiculairement aux façades.
 
+701.02
 Art. 26
 b) terrains
 inclinés vers le
@@ -1933,10 +1994,6 @@ convention que concluent les propriétaires voisins (art. 11a LCAT).
 
 Si l'alignement n'existe que du côté où doit être construit le bâtiment, le
 gabarit est attaché à un alignement fictif.
-
-24
-
-701.02
 4
 
 Si le bâtiment est prévu sur une place, l'autorité communale donnera un
@@ -1980,12 +2037,8 @@ rue sont, pour les bâtiments orientés au sud, les suivants:
 Degré
 Hauteur de corniche
 –
-–
-–
 
 jusqu'à 9 mètres
-entre 9 et 20 mètres
-plus de 20 mètres
 
 sud-nord
 
@@ -1996,18 +2049,31 @@ est-ouest
 ouest-est
 
 45
+
+75
+
+75
+
+75
+
+25
+
+701.02
+–
+–
+
+entre 9 et 20 mètres
+plus de 20 mètres
+
+60
+60
+
 60
 60
 
 75
 60
-60
 
-75
-75
-60
-
-75
 75
 60
 
@@ -2058,9 +2124,6 @@ gabarit
 
 Le gabarit est attaché à l'alignement opposé.
 
-25
-
-701.02
 Art. 34
 Réserve en faveur
 des plans
@@ -2083,7 +2146,7 @@ plan spécial ou sur le plan de quartier, sont cotées en degré par rapport
 aux points cardinaux.
 Art. 35
 
-a) degrés
+b) degrés
 
 Pour les bâtiments de moins de 20 mètres de hauteur de corniche, les
 communes peuvent fixer, pour l'ensemble de leur territoire, par zone ou
@@ -2112,6 +2175,9 @@ de l'angle égal au degré des gabarits:
 à 75°, la hauteur divisée par 3.73
 
 donne la distance minimum des façades au point d'attache.
+26
+
+701.02
 2
 
 Pour les bâtiments à pignons, les gabarits doivent envelopper cet
@@ -2123,10 +2189,6 @@ b) en coupe ou en
 En coupe ou en élévation, le gabarit, représenté linéairement, est l'une
 des lignes de plus grande pente du gabarit total.
 Schémas articles 18 à 37
-
-26
-
-701.02
 
 27
 
@@ -2149,6 +2211,10 @@ Schémas articles 18 à 37
 701.02
 
 32
+
+701.02
+
+33
 
 701.02
 Section 3: Ordre des constructions (art. 59, al. 2, let. b LCAT)
@@ -2181,7 +2247,7 @@ Dans les zones d'ordre non contigu, les habitations jumelées et les
 habitations individuelles groupées ainsi que les maisons-terrasses sont
 admises.
 
-33
+34
 
 701.02
 Art. 41
@@ -2258,12 +2324,12 @@ fixées à l'article 12.
 Art. 47
 Hauteur moyenne
 
-34
-
 1La
 
 hauteur de corniche est une hauteur moyenne qui se mesure aux
 angles du bâtiment.
+
+35
 
 701.02
 2La hauteur au faîte correspond à la moyenne des hauteurs mesurées
@@ -2286,7 +2352,7 @@ les cas de toits à la mansarde et de retrait, on prendra
 l'intersection des combles supérieurs avec la façade.
 
 Art. 49
-a) toitures plates
+b) toitures plates
 
 1Pour
 
@@ -2297,7 +2363,7 @@ couverture même si les gabarits s'attachent aux parapets.
 en est de même si les attiques sont admis par la réglementation
 communale.
 
-35
+36
 
 701.02
 Art. 50
@@ -2328,7 +2394,7 @@ apparents.
 
 les niveaux étant comptés sur chaque façade.
 
-36
+37
 
 701.02
 TABLE DES MATIERES
@@ -2421,9 +2487,9 @@ Indice de surfaces vertes (IVer) ...............................................
 Section 2: Distances (art. 59, al. 1, let. c LCAT)
 Objectifs/Principe ...................................................................................
 
-18
+38
 
-37
+18
 
 701.02
 Distances à la limite ...............................................................................
@@ -2515,10 +2581,10 @@ Section 1: Plans d'alignement communaux
 Procédure ..............................................................................................
 Convention de précarité .........................................................................
 
-38
-
 58
 59
+
+39
 
 701.02
 Section 2: Plans d'alignement cantonaux
@@ -2573,19 +2639,23 @@ Largeur des chaussées .........................................................
 70
 
 CHAPITRE 11
-Taxes d'administration
+Émoluments
 Département ..........................................................................................
-Préavis du département
+Préavis du département et de ses services
 a) principe ..............................................................................................
 b) plans de quartier ................................................................................
 c) plans spéciaux ...................................................................................
-d) modification de plans de quartier et de plans spéciaux ......................
+d) modification de plans .........................................................................
+e) plans de quartier valant permis de construire en sanction préalable ...
+f) plans d’affectation cantonaux .............................................................
 
 71
 71a
 71b
 71c
 71d
+71e
+71f
 
 CHAPITRE 12
 Fonds cantonal d'aménagement du territoire
@@ -2598,8 +2668,7 @@ Conditions de l'aide ...........................................................
 a) quant à l'objet ....................................................................................
 b) quant à l'emprunt ...............................................................................
 Fin de l'aide ............................................................................................
-Gestion ..................................................................................................
-Subventionnement des mesures d'aménagement communales .............
+40
 
 72
 72a
@@ -2610,31 +2679,28 @@ Subventionnement des mesures d'aménagement communales .............
 73
 74
 75
-76
-77
-39
 
 701.02
+Gestion ..................................................................................................
+Subventionnement des mesures d'aménagement communales .............
 a) plan directeur .....................................................................................
 b) plans d'aménagement ........................................................................
 c) procédure ..........................................................................................
+d) modalités de versement de la subvention ...........................................
 
+76
+77
 77
 77a
 78
-
-d) modalités de versement de la subvention ...........................................
-
 78a
 
 Subventionnement des concours et des mandats d'études parallèles .....
 a) principe...............................................................................................
-
-78b
-78b
-
 b) procédure ...........................................................................................
 
+78b
+78b
 78c
 
 CHAPITRE 13
@@ -2643,8 +2709,8 @@ Dispositions transitoires ......................................................
 Disposition abrogée ...............................................................................
 Entrée en vigueur ...................................................................................
 
-40
-
 79
 80
 81
+
+41
