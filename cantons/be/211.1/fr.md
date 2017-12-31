@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/122234/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'introduction du Code civil suisse * (LiCCS)
-du 28.05.1911 (état au 01.04.2017)
+du 28.05.1911 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 52 du titre final du Code civil suisse1),
@@ -1396,7 +1396,13 @@ d
 e
 
 f
-g
+g*
+h*
+
+1)
+
+2)
+3)
 
 l’impôt sur la fortune frappant les immeubles et les forces hydrauliques,
 pour l’année où a lieu l’ouverture de la faillite ou la réquisition de vente,
@@ -1412,23 +1418,10 @@ réquisition de vente, ainsi que la redevance de l’année courante;
 le remboursement des subventions accordées pour les améliorations
 structurelles conformément à la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB)2);
 le remboursement de subventions ou de prêts conformément à la loi du 7
-février 1978 sur l’amélioration de l’offre de logements3).
+février 1978 sur l’amélioration de l’offre de logements3);
+les créances qui naissent pour lui en rapport avec l'investigation, la surveillance et l'assainissement d'un site pollué à l'égard des propriétaires de
+l'immeuble concerné.
 
-Art. 109a * 3.2 En faveur des communes
-1
-Il existe une hypothèque légale en faveur des communes, indépendamment
-de toute inscription au registre foncier, pour garantir
-a
-b
-1)
-
-2)
-3)
-
-l’impôt sur la fortune frappant les immeubles et les forces hydrauliques,
-pour l’année où a lieu l’ouverture de la faillite ou la réquisition de vente,
-ainsi que pour les deux années fiscales qui précèdent;
-l’impôt sur le gain immobilier frappant l’immeuble aliéné;
 Abrogée, actuellement L du 7. 2. 1990 sur la Dezennium-Finanz AG (LDFAG); abrogée le 5. 11.
 2003 (ROB 03–108); RSB 951.11
 RSB 910.1
@@ -1438,10 +1431,20 @@ RSB 854.1
 
 26
 
-c
-d
+Art. 109a * 3.2 En faveur des communes
+1
+Il existe une hypothèque légale en faveur des communes, indépendamment
+de toute inscription au registre foncier, pour garantir
+a
 
+l’impôt sur la fortune frappant les immeubles et les forces hydrauliques,
+pour l’année où a lieu l’ouverture de la faillite ou la réquisition de vente,
+ainsi que pour les deux années fiscales qui précèdent;
+b
+l’impôt sur le gain immobilier frappant l’immeuble aliéné;
+c
 la taxe immobilière perçue sur le bien-fonds concerné;
+d
 sur l’immeuble concerné, les contributions des propriétaires fonciers aux
 coûts des installations d’équipement conformément à l’article 115 de la loi
 du 9 juin 1985 sur les constructions (LC)1) et au décret édicté par le Grand
@@ -1463,7 +1466,8 @@ b
 
 c
 
-d
+1)
+2)
 
 de l’Assurance immobilière Berne, sur le bâtiment assuré, afin de garantir
 les créances de primes dues pour ce bâtiment, pour l’année au cours de
@@ -1474,16 +1478,6 @@ de l’article 34, alinéa 1 LASoc, pour assurer le remboursement dû à la
 réalisation de la valeur d’un immeuble ou au moment où une telle réalisation devient possible au sens de l’article 40, alinéa 2 LASoc;
 de l’organisme responsable d’un projet collectif, sur l’immeuble concerné,
 pour garantir les parts aux frais lors d’améliorations foncières et forestières conformément à la loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF)2);
-du syndicat de remaniement, pour garantir ses créances à l’égard des
-propriétaires fonciers participants, conformément au décret édicté par le
-Grand Conseil sur la base de l’article 143, alinéa 1, lettre d LC.
-
-Art. 109c * 3.4 En faveur d’une personne privée
-1
-Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, sur l’immeuble concerné, pour garantir la créance de compensation des charges conformément à l’article 30, alinéa 3 LC.
-
-1)
-2)
 
 RSB 721.1
 RSB 913.1
@@ -1492,6 +1486,15 @@ RSB 913.1
 
 211.1
 
+d
+
+du syndicat de remaniement, pour garantir ses créances à l’égard des
+propriétaires fonciers participants, conformément au décret édicté par le
+Grand Conseil sur la base de l’article 143, alinéa 1, lettre d LC.
+
+Art. 109c * 3.4 En faveur d’une personne privée
+1
+Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, sur l’immeuble concerné, pour garantir la créance de compensation des charges conformément à l’article 30, alinéa 3 LC.
 Art. 109d * 3.5 Effet
 1
 A l’exception du droit de gage immobilier prévu par l’article 109b, lettre a, les
@@ -1527,6 +1530,11 @@ droits de gage. Elles sont, entre elles, de même rang.
 
 Les hypothèques légales au sens de l’article 109b sont privilégiées par rapport à celles prévues par l’article 109c et aux droits de gage privés. Elles sont,
 entre elles, de même rang.
+
+211.1
+
+28
+
 Art. 110
 
 4. Constitution de droits de gages immobiliers
@@ -1540,10 +1548,6 @@ Art. 111 *
 Art. 112 *
 
 …
-
-211.1
-
-28
 
 Art. 113 * 4.4 Estimation officielle *
 1
@@ -1590,6 +1594,10 @@ Art. 120 *
 
 …
 
+29
+
+211.1
+
 Art. 121
 
 Registre foncier
@@ -1600,11 +1608,6 @@ Art. 121a * 1a Traitement électronique des données *
 1
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut, conformément aux prescriptions fédérales, ordonner le recours au
 traitement électronique des données pour la tenue du registre foncier. *
-
-29
-
-211.1
-
 Art. 121b * 1b Opérations électroniques
 1
 Le Conseil-exécutif peut introduire par voie d’ordonnance les opérations électroniques avec les bureaux du registre foncier. Il édicte les dispositions d’exécution nécessaires.
@@ -1628,6 +1631,11 @@ Toute personne titulaire du brevet de notaire bernois ou d’un brevet d’avoca
 peut être nommée conservateur ou conservatrice du registre foncier. *
 Art. 122a * …
 Art. 123 *
+
+211.1
+
+30
+
 Art. 124
 2.4 Autorité de surveillance et protection juridique *
 1
@@ -1645,11 +1653,6 @@ Art. 125
 1
 La responsabilité des agents des bureaux du registre foncier est régie par les
 dispositions de la loi sur le personnel. *
-
-211.1
-
-30
-
 Art. 126
 
 4 Inscription au registre foncier
@@ -1677,6 +1680,11 @@ bureau du registre foncier auquel ressortit la majorité des immeubles concerné
 2
 
 L’épuration est ordonnée par voie de décision. Celle-ci fixe le champ d’application géographique et matériel de l’épuration.
+
+31
+
+211.1
+
 3
 
 La décision est publiée dans les feuilles officielles cantonales et communiquée par écrit aux propriétaires des immeubles situés dans le périmètre
@@ -1695,11 +1703,6 @@ périmètre concerné par l’épuration.
 Le bureau du registre foncier vérifie dans le périmètre concerné par l’épuration les servitudes, annotations et mentions quant à leur importance actuelle en
 fait et en droit. Il établit pour chaque immeuble un répertoire des servitudes,
 annotations et mentions qui subsistent et de celles qui doivent être radiées.
-
-31
-
-211.1
-
 3
 
 Il peut, en particulier dans le cas de servitudes, établir à titre supplémentaire
@@ -1728,6 +1731,11 @@ de conciliation.
 Le bureau du registre foncier inscrit d’office au registre foncier les modifications entrées en force. Il radie la mention de l’épuration lors de l’inscription ou
 de la clôture de la procédure d’épuration menée pour l’immeuble en question,
 si les inscriptions au registre foncier ne subissent aucune modification.
+
+211.1
+
+32
+
 Art. 131a * 5.4 Voies de droit
 1
 La décision sur opposition rendue par le bureau du registre foncier peut, dans
@@ -1743,10 +1751,6 @@ Le canton assume les frais de la décision de la Direction de la justice, des af
 2
 
 Au surplus, les procédures devant le bureau du registre foncier et les autorités de recours sont régies par les dispositions de la loi sur la procédure et la juridiction administratives.
-
-211.1
-
-32
 
 2.6 Des obligations
 Art. 132 *
@@ -1774,6 +1778,11 @@ Art. 133
 2 Autres ventes aux enchères
 1
 Les ventes aux enchères qui n'ont pas lieu dans les formes prescrites par l'article précédent sont régies par les dispositions relatives aux ventes ordinaires.
+
+33
+
+211.1
+
 Art. 134
 3 Abus
 1
@@ -1800,10 +1809,8 @@ Art. 137 *
 
 …
 
-33
 Art. 138 *
 
-211.1
 …
 
 Art. 138a * …
@@ -1829,6 +1836,11 @@ La Direction de la justice, des affaires communales et des affaires ecclésiasti
 
 Les décisions de l’Office du registre du commerce peuvent faire l’objet d’un
 recours auprès de la Cour suprême dans un délai de 30 jours. *
+
+211.1
+
+34
+
 6
 
 Le Conseil-exécutif règle la surveillance et le pilotage par voie d’ordonnance. *
@@ -1858,10 +1870,6 @@ Art. 143 *
 Art. 144 *
 
 …
-
-211.1
-
-34
 
 Art. 145 *
 
@@ -1911,6 +1919,10 @@ Art. 156 *
 
 …
 
+35
+
+211.1
+
 Art. 157
 Biens de famille
 1
@@ -1937,14 +1949,6 @@ Pour remplacer les lettres de rente du droit bernois qui existeront dans l'an ci
 établi dans l'année qui suivra celle-ci, au choix du créancier, de nouvelles
 lettres de rente ou de nouvelles cédules hypothécaires conformes au nouveau
 droit.
-1)
-
-RSB 212.225.1
-
-35
-
-211.1
-
 2
 
 Si ces lettres de rente dépassent la charge maximale prévue en l'article 848
@@ -1973,6 +1977,15 @@ titres de gage au registre foncier fédéral.
 
 Ces titres ne peuvent être garantis qu'au moyen d'une simple annotation (art.
 961 CCS).
+
+1)
+
+RSB 212.225.1
+
+211.1
+
+36
+
 3
 
 Lorsqu'il fera l'annotation, le conservateur ou la conservatrice du registre foncier rendra d'office et par une missive spéciale les intéressés attentifs aux prescriptions qui précèdent. *
@@ -1995,11 +2008,6 @@ l'inscription et la confection des nouveaux titres prévus dans l'article 163; c
 
 Les frais de la réquisition d'inscription seront supportés conjointement par les
 intéressés.
-
-211.1
-
-36
-
 Art. 165
 
 2 Assimilation des droits de gage immobilier de l'ancien droit à
@@ -2023,6 +2031,10 @@ nouvelle partie du canton, les privilèges prévus par l'article 2103, chiffres
 1, 3 et 4 du Code civil français, en faveur du vendeur, des cohéritiers et
 des architectes, entrepreneurs, maçons et autres ouvriers.
 
+37
+
+211.1
+
 Art. 166
 
 3 Droit de profiter de la case libre en cas de paiement par amortissements
@@ -2042,15 +2054,6 @@ Il peut l'être simultanément pour tout le canton ou successivement par distric
 3
 
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques fixe l'époque de cette introduction. *
-
-1)
-
-Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
-
-37
-
-211.1
-
 Art. 168
 
 2 Effets du registre foncier attachés aux formes de publicité de la
@@ -2073,6 +2076,15 @@ qui sera fixé par le Conseil-exécutif.
 
 Ce délai expiré, le conseil municipal requerra d'office l'inscription, aux frais du
 propriétaire.
+
+1)
+
+Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
+
+211.1
+
+38
+
 Art. 169
 3 Droits réels inadmissibles
 1
@@ -2098,10 +2110,6 @@ droits de gage immobilier qui grèvent une partie de l'immeuble seulement ou
 portent sur plusieurs bien-fonds n'appartenant pas au même propriétaire, ou
 bien dont le rang est incertain.
 
-211.1
-
-38
-
 3.3 Dispositions diverses
 Art. 172
 Le Code civil suisse applicable comme droit complémentaire
@@ -2121,8 +2129,20 @@ Art. 175
 
 4)
 
+1)
+2)
+3)
+4)
+
+RS 211.435.1
+Actuellement article 59, 1er alinéa
+Obsolet
+Obsolet
+
+39
 Art. 176 *
 
+211.1
 …
 
 Art. 177
@@ -2148,21 +2168,6 @@ La présente loi entrera en vigueur le 1er janvier 1912.
 Les dispositions de ses articles 2, 3, 9 et 14 relatives au droit des obligations
 n'auront force légale que lorsque la loi fédérale du 30 mars 1911 complétant le
 Code civil suisse (livre cinquième: CO) entrera en vigueur.
-
-1)
-2)
-3)
-4)
-
-RS 211.435.1
-Actuellement article 59, 1er alinéa
-Obsolet
-Obsolet
-
-39
-
-211.1
-
 3
 
 Celles de ses articles 75, 2 e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle aura été acceptée par le peuple.
@@ -2180,7 +2185,6 @@ le président: Morgenthaler
 le chancelier: Kistler
 
 Approuvée par le Conseil fédéral le 4 août 1911.
-
 1)
 
 Les appendices I (Aperçu des dispositions principales du droit public cantonal se rapportant au
@@ -3048,8 +3052,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -3061,8 +3065,8 @@ modifié
 introduit
 modifié
 titre modifié
-modifié
 titre modifié
+modifié
 modifié
 introduit
 modifié
@@ -3500,8 +3504,8 @@ Art. 9
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 titre modifié
 modifié
 abrogé
@@ -3532,8 +3536,8 @@ modifié
 modifié
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 titre modifié
 introduit
@@ -3971,8 +3975,8 @@ introduit
 introduit
 titre modifié
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 introduit
 modifié
@@ -4224,8 +4228,8 @@ abrogé
 abrogé
 modifié
 modifié
-modifié
 titre modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -4242,8 +4246,8 @@ modifié
 abrogé
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 
@@ -4547,6 +4551,8 @@ Décision
 17.03.2014
 17.03.2014
 09.06.2016
+22.03.2017
+22.03.2017
 
 50
 Entrée en vigueur
@@ -4568,6 +4574,8 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.04.2017
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -4593,6 +4601,8 @@ Art. 6 al. 2
 Art. 9 al. 1
 Art. 20a al. 2, a
 Art. 109a al. 1, d1
+Art. 109 al. 1, g
+Art. 109 al. 1, h
 
 abrogé
 abrogé
@@ -4610,6 +4620,8 @@ abrogé
 abrogé
 introduit
 modifié
+modifié
+introduit
 modifié
 introduit
 
@@ -4631,6 +4643,8 @@ introduit
 14-70
 14-70
 17-008
+17-049
+17-049
 
 51
 
@@ -5045,8 +5059,8 @@ introduit
 titre modifié
 introduit
 modifié
-modifié
 titre modifié
+modifié
 
 08-134 | 09-90
 12-47
@@ -6293,6 +6307,8 @@ Décision
 
 Art. 109
 Art. 109
+Art. 109 al. 1, g
+Art. 109 al. 1, h
 Art. 109a
 Art. 109a al. 1, d1
 Art. 109b
@@ -6333,11 +6349,11 @@ Art. 122 al. 5
 Art. 122a
 Art. 122a
 Art. 123
-Art. 123
-Art. 123
 
 16.06.2011
 16.06.2011
+22.03.2017
+22.03.2017
 16.06.2011
 09.06.2016
 16.06.2011
@@ -6378,12 +6394,12 @@ Art. 123
 14.03.1995
 28.03.2006
 14.03.1995
-20.11.2002
-28.03.2006
 
 Entrée en vigueur
 01.01.2012
 01.01.2012
+01.01.2018
+01.01.2018
 01.01.2012
 01.04.2017
 01.01.2012
@@ -6424,8 +6440,6 @@ Entrée en vigueur
 01.01.1997
 01.01.2010
 01.01.1997
-01.08.2003
-01.01.2010
 
 Modification
 
@@ -6433,6 +6447,8 @@ Référence ROB
 
 modifié
 titre modifié
+modifié
+introduit
 introduit
 introduit
 introduit
@@ -6473,11 +6489,11 @@ modifié
 introduit
 abrogé
 modifié
-modifié
-abrogé
 
 11-116
 11-116
+17-049
+17-049
 11-116
 17-008
 11-116
@@ -6518,8 +6534,6 @@ abrogé
 95-64
 08-134 | 09-90
 95-64
-03-44
-08-134 | 09-90
 
 59
 
@@ -6529,6 +6543,8 @@ Elément
 
 Décision
 
+Art. 123
+Art. 123
 Art. 124
 Art. 124
 Art. 124 al. 1
@@ -6571,9 +6587,9 @@ Art. 136 al. 1
 Art. 136 al. 1
 Art. 137
 Art. 137
-Art. 137
-Art. 138
 
+20.11.2002
+28.03.2006
 14.03.1995
 10.04.2008
 14.03.1995
@@ -6616,10 +6632,10 @@ Art. 138
 11.06.2009
 07.06.1970
 06.09.1972
-22.11.1989
-11.06.2009
 
 Entrée en vigueur
+01.08.2003
+01.01.2010
 01.01.1997
 01.01.2009
 01.01.1997
@@ -6662,13 +6678,13 @@ Entrée en vigueur
 01.01.2011
 01.01.1971
 01.01.1973
-01.01.1991
-01.01.2011
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
 titre modifié
 titre modifié
 modifié
@@ -6711,9 +6727,9 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
 
+03-44
+08-134 | 09-90
 95-64
 08-109
 95-64
@@ -6756,8 +6772,6 @@ abrogé
 09-148 | 10-44
 1970 d 222 | f 234
 1972 d 300 | f 301
-1990 d 38 | f 40
-09-148 | 10-44
 
 211.1
 
@@ -6767,6 +6781,8 @@ Elément
 
 Décision
 
+Art. 137
+Art. 138
 Art. 138a
 Art. 138a
 Art. 138a
@@ -6809,9 +6825,9 @@ Art. 146
 Art. 147
 Art. 148
 Art. 149
-Art. 150
-Art. 151
 
+22.11.1989
+11.06.2009
 22.11.1989
 10.11.1993
 14.03.1995
@@ -6854,10 +6870,10 @@ Art. 151
 22.11.1989
 22.11.1989
 22.11.1989
-22.11.1989
-22.11.1989
 
 Entrée en vigueur
+01.01.1991
+01.01.2011
 01.01.1991
 01.01.1994
 01.01.1997
@@ -6900,13 +6916,13 @@ Entrée en vigueur
 01.01.1991
 01.01.1991
 01.01.1991
-01.01.1991
-01.01.1991
 
 Modification
 
 Référence ROB
 
+abrogé
+abrogé
 introduit
 modifié
 abrogé
@@ -6945,13 +6961,13 @@ abrogé
 abrogé
 abrogé
 modifié
-abrogé
-abrogé
 abrogé
 abrogé
 abrogé
 abrogé
 
+1990 d 38 | f 40
+09-148 | 10-44
 1990 d 38 | f 40
 1993 d 696 | f 714
 95-64
@@ -6994,8 +7010,6 @@ abrogé
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
 
 61
 
@@ -7005,6 +7019,8 @@ Elément
 
 Décision
 
+Art. 150
+Art. 151
 Art. 152
 Art. 153
 Art. 154
@@ -7029,6 +7045,8 @@ Art. 177 al. 2
 22.11.1989
 22.11.1989
 22.11.1989
+22.11.1989
+22.11.1989
 14.03.1995
 11.06.2009
 14.03.1995
@@ -7044,6 +7062,8 @@ Art. 177 al. 2
 21.06.1978
 
 Entrée en vigueur
+01.01.1991
+01.01.1991
 01.01.1991
 01.01.1991
 01.01.1991
@@ -7072,6 +7092,8 @@ abrogé
 abrogé
 abrogé
 abrogé
+abrogé
+abrogé
 modifié
 abrogé
 abrogé
@@ -7086,6 +7108,8 @@ modifié
 abrogé
 modifié
 
+1990 d 38 | f 40
+1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
