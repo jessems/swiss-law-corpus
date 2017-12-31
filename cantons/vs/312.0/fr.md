@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/93632/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/93635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application du code de procédure pénale
 suisse
 (LACPP)
-du 11.02.2009 (état 01.01.2013)
+du 11.02.2009 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 vu l'article 445 du code de procédure pénale suisse (CPP);
@@ -527,12 +527,17 @@ sens de l'article 4 de la présente loi.
 Toutefois, seul l'officier de service du commandement de la police cantonale est compétent pour:
 2
 
-a)
+a) * autoriser la prolongation de l'arrestation provisoire, de plus de trois
+heures, consécutive à une contravention de droit fédéral ou cantonal,
+sous réserve de l'alinéa 3;
 b)
-
-autoriser la prolongation de l'arrestation provisoire de plus de trois
-heures consécutive à une contravention;
 ordonner l'observation dans les lieux publics.
+Le chef de la police municipale ou son remplaçant désigné, ou encore, à
+défaut d'organisation hiérarchisée, l'officier de service du commandement
+de la police cantonale, peut autoriser la prolongation de l'arrestation provisoire, de plus de trois heures, consécutive à une contravention de droit
+communal ou encore à une contravention de droit fédéral ou cantonal de la
+compétence matérielle du tribunal de police selon la législation spéciale. *
+3
 
 Art. 28
 
@@ -551,27 +556,35 @@ Art. 29
 Détention
 a) Détention provisoire et détention pour des motifs de sûreté
 
-La direction des établissements de détention du canton du Valais peut
-placer le prévenu en détention dans un hôpital ou une clinique psychiatrique si des raisons médicales l'exigent. Elle en informe, le cas échéant, la
-direction de la procédure.
+Le service dont relève l'application des peines et mesures (ci-après: service) assure la détention provisoire et la détention pour des motifs de sûreté des prévenus en les plaçant dans les établissements de détention avant
+jugement du canton ou dans un établissement approprié d'un autre canton. *
 1
-
-Les droits et les obligations des personnes placées en détention, leurs
-droits de recours, les mesures disciplinaires ainsi que la surveillance des
-établissements de détention sont réglés par la législation spéciale du siège
-de l'institution.
-2
 
 10
 
 312.0
+Il peut placer le prévenu en détention dans un hôpital ou une clinique psychiatrique si des raisons médicales l'exigent. Il en informe, le cas échéant,
+la direction de la procédure. *
+2
+
+Les droits et les obligations des personnes placées en détention, leurs
+droits de recours, les mesures disciplinaires ainsi que la surveillance des
+établissements de détention sont réglés par la législation spéciale du siège
+de l'institution. *
+3
+
+Le Conseil d'Etat arrête dans une ordonnance les dispositions traitant du
+régime juridique de la détention avant jugement dans les établissements du
+canton et des frais de détention. *
+4
+
 Art. 30
 
 b) Exécution anticipée des peines et mesures
 
 Lorsque la direction de la procédure autorise le prévenu à commencer de
-manière anticipée l'exécution d'une peine privative de liberté ou d'une mesure, la direction des établissements de détention établit le plan d'exécution
-dans un délai de 60 jours dès la décision.
+manière anticipée l'exécution d'une peine privative de liberté ou d'une mesure, le service fait établir le plan d'exécution dans un délai de 60 jours dès
+la décision. *
 1
 
 Art. 31
@@ -607,6 +620,9 @@ Les médecins sont tenus d'annoncer sans délai aux autorités pénales les
 cas de morts suspectes.
 1
 
+11
+
+312.0
 Art. 33
 
 Profils d'ADN
@@ -621,15 +637,18 @@ L'autorité judiciaire compétente au sens de l'article 17 de la loi sur les pro
 statué en dernière instance cantonale.
 2
 
-11
-
-312.0
 Art. 34
 
 Mesures de surveillance secrète
 
 Le tribunal des mesures de contrainte dirige le tri des informations recueillies lors de la surveillance secrète des personnes tenues d'observer le
 secret professionnel, dans le but de protéger ce secret.
+1
+
+Art. 34a * Surveillance discrète et contrôle ciblé
+En vue d’une poursuite pénale, la police peut, aux conditions prévues aux
+articles 33 et 34 de l'ordonnance fédérale N-SIS, signaler dans le système
+d'information de Schengen des personnes et des objets aux fins de surveillance discrète ou de contrôle ciblé.
 1
 
 6 Procédure préliminaire
@@ -655,10 +674,12 @@ Les ordonnances de classement, de non-entrée en matière et de suspension doive
 
 a)
 b)
+12
 
 pour l'office central, par le procureur général ou son adjoint;
 pour les offices régionaux, par le premier procureur.
 
+312.0
 La procédure d'approbation est arrêtée dans le règlement interne ou par
 voie de directive.
 2
@@ -681,9 +702,6 @@ La procédure d'approbation est arrêtée dans le règlement interne ou par
 voie de directive.
 2
 
-12
-
-312.0
 Art. 38
 
 Procédure en matière de contraventions
@@ -720,6 +738,9 @@ des peines et mesures;
 le procédure de l'appel lorsque la décision ultérieure a été rendue à
 l'occasion d'un jugement de première instance susceptible d'appel.
 
+13
+
+312.0
 8 Voies de recours
 Art. 40
 
@@ -737,9 +758,6 @@ Le procureur général a toujours qualité, subsidiairement, pour interjeter
 recours.
 3
 
-13
-
-312.0
 9 Frais de procédure et indemnités
 Art. 41
 
@@ -765,6 +783,9 @@ Si une procédure conduite par la Confédération est classée, le procureur
 général est compétent pour demander le remboursement des frais extraordinaires occasionnés par la participation du canton à l'enquête.
 2
 
+14
+
+312.0
 10 Dispositions finales
 Art. 43
 
@@ -787,21 +808,16 @@ Les décisions et mesures que la présente loi n'attribue pas expressément
 a)
 
 b)
+c)
 
-14
+d)
+e)
 
 du ministère public lorsqu'il s'agit d'exercer l'action publique, de
 conduire la procédure préliminaire, de poursuivre les infractions et de
 dresser l'acte d'accusation;
 du tribunal des mesures de contrainte lorsqu'il s'agit de porter atteinte
 aux droits fondamentaux d'une personne;
-
-312.0
-c)
-
-d)
-e)
-
 du président du tribunal de première instance ou de l'autorité compétente en matière de contraventions lorsqu'il s'agit de statuer sur toute
 infraction;
 du président de l'autorité de recours ou de la juridiction d'appel lorsqu'il s'agit de trancher sur une contestation;
@@ -826,6 +842,9 @@ l'appel au sens du code de procédure pénale suisse;
 toute référence au code cantonal de procédure pénale concerne la
 disposition correspondante du code de procédure pénale suisse.
 
+15
+
+312.0
 Art. 46
 
 Droit transitoire
@@ -858,9 +877,6 @@ est modifiée.
 La loi fixant le traitement des autorités judiciaires du 28 mai 1980 est modifiée.
 4
 
-15
-
-312.0
 La loi d'application du code pénal suisse du 14 septembre 2006 est modifiée.
 5
 
@@ -896,11 +912,14 @@ dispositions d'exécution des ordonnances du Conseil fédéral édictées en
 application du code de procédure pénale suisse.
 3
 
-4
-
 16
 
+312.0
+4
+
 Il fixe la date d'entrée en vigueur de la présente loi.
+
+17
 
 312.0
 
@@ -979,6 +998,70 @@ Art. 38 al. 2, b)
 
 modifié
 
+12.05.2016
+
+01.01.2018
+
+Art. 29 al. 1
+
+modifié
+
+12.05.2016
+
+01.01.2018
+
+Art. 29 al. 2
+
+modifié
+
+12.05.2016
+
+01.01.2018
+
+Art. 29 al. 3
+
+introduit
+
+12.05.2016
+
+01.01.2018
+
+Art. 29 al. 4
+
+introduit
+
+12.05.2016
+
+01.01.2018
+
+Art. 30 al. 1
+
+modifié
+
+11.11.2016
+
+01.01.2018
+
+Art. 27 al. 2, a)
+
+modifié
+
+11.11.2016
+
+01.01.2018
+
+Art. 27 al. 3
+
+introduit
+
+11.11.2016
+
+01.01.2018
+
+Art. 34a
+
+introduit
+
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 39/2012,
@@ -995,8 +1078,24 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 49/2016,
+49/2017
 
-17
+18
 
 312.0
 
@@ -1039,14 +1138,78 @@ Art. 11
 
 01.01.2013
 
+Art. 27 al. 2, a)
+
+11.11.2016
+
+01.01.2018
+
+révisé
+totalement
+modifié
+
+Art. 27 al. 3
+
+11.11.2016
+
+01.01.2018
+
+introduit
+
+Art. 29 al. 1
+
+12.05.2016
+
+01.01.2018
+
+modifié
+
+Art. 29 al. 2
+
+12.05.2016
+
+01.01.2018
+
+modifié
+
+Art. 29 al. 3
+
+12.05.2016
+
+01.01.2018
+
+introduit
+
+Art. 29 al. 4
+
+12.05.2016
+
+01.01.2018
+
+introduit
+
+Art. 30 al. 1
+
+12.05.2016
+
+01.01.2018
+
+modifié
+
+Art. 34a
+
+11.11.2016
+
+01.01.2018
+
+introduit
+
 Art. 38 al. 2
 
 13.09.2012
 
 01.01.2013
 
-révisé
-totalement
 modifié
 
 Art. 38 al. 2, a)
@@ -1075,6 +1238,22 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 49/2016,
+49/2017
 BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
@@ -1092,4 +1271,4 @@ Art. 2 al. 2
 
 Titre 2.3
 
-18
+19

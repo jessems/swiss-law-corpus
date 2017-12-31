@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/93632/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/93635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung
 (EGStPO)
-vom 11.02.2009 (Stand 01.01.2013)
+vom 11.02.2009 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 445 der Schweizerischen Strafprozessordnung (StPO);
@@ -511,12 +511,18 @@ Allerdings ist ausschliesslich der Dienstoffizier des Kommandos der
 Kantonspolizei zuständig für:
 2
 
-a)
+a) * die Anordnung einer Verlängerung der Untersuchungshaft von mehr
+als drei Stunden aufgrund einer Übertretung von Bundes- oder kantonalem Recht, unter Vorbehalt von Absatz 3;
 b)
-
-die Anordnung einer Verlängerung der Untersuchungshaft aufgrund
-einer Übertretung von mehr als drei Stunden;
 die Anordnung der Observation an öffentlichen Orten.
+Der Chef der Gemeindepolizei oder dessen bezeichneter Stellvertreter
+oder zudem, bei fehlender hierarchischer Organisation, der Dienstoffizier
+des Kommandos der Kantonspolizei kann im Falle einer Übertretung von
+Gemeinderecht oder auch im Falle einer Übertretung von Bundes- oder
+kantonalem Recht die Verlängerung der vorsorglichen Untersuchungshaft
+von mehr als drei Stunden anordnen, wenn die materielle Zuständigkeit des
+Polizeigerichts laut Spezialgesetzgebung gegeben ist. *
+3
 
 Art. 28
 
@@ -535,20 +541,33 @@ Art. 29
 Haft
 a) Untersuchungshaft und Sicherheitshaft
 
-Wenn es medizinisch notwendig ist, kann die Direktion der Walliser Strafanstalten den inhaftierten Beschuldigten in einem Spital oder in einer psychiatrischen Klinik unterbringen. Gegebenenfalls informiert sie die Verfahrensleitung.
+Die für den Straf- und Massnahmenvollzug zuständige Dienststelle (nachstehend: Dienststelle) stellt die Untersuchungshaft und Sicherheitshaft von
+Beschuldigten sicher, indem sie diese in den Untersuchungsgefängnissen
+des Kantons oder in einer entsprechenden Anstalt ausserhalb des Kantons
+unterbringt. *
 1
+
+Wenn es medizinisch notwendig ist, kann sie den inhaftierten Beschuldigten in einem Spital oder in einer psychiatrischen Klinik unterbringen. Gegebenenfalls informiert sie die Verfahrensleitung. *
+2
 
 Die Rechte und Pflichten der Inhaftierten, ihre Beschwerdemöglichkeiten,
 die Disziplinarmittel sowie die Aufsicht über die Haftanstalten werden durch
-die Spezialgesetzgebung am Ort der Institution geregelt.
-2
+die Spezialgesetzgebung am Ort der Institution geregelt. *
+3
+
+10
+
+312.0
+Der Staatsrat erlässt in einer Verordnung die Bestimmungen zur Rechtsordnung in der Untersuchungshaft in den Anstalten des Kantons und zu
+den Kosten der Untersuchungshaft. *
+4
 
 Art. 30
 
 b) Vorzeitiger Straf- und Massnahmenvollzug
 
-Wenn die Verfahrensleitung dem Beschuldigten den vorzeitigen Strafoder Massnahmenvollzug bewilligt, erstellt die Direktion der Strafanstalten
-den Vollzugsplan innert einer Frist von 60 Tagen seit Bewilligungsentscheid.
+Wenn die Verfahrensleitung dem Beschuldigten den vorzeitigen Strafoder Massnahmenvollzug bewilligt, lässt die Dienststelle den Vollzugsplan
+innert einer Frist von 60 Tagen seit Bewilligungsentscheid erstellen. *
 1
 
 Art. 31
@@ -560,18 +579,14 @@ Wenn das Gericht eine Ersatzmassnahme anstelle der Haft anordnet, bestimmt es:
 
 a)
 
-10
-
-den Polizeiposten des Kreises, in dem der Betroffene wohnt oder sich
-aufhält, wenn der Beschuldigte regelmässig bei einer Amtsstelle zu
-erscheinen hat;
-
-312.0
 b)
 c)
 
 2
 
+den Polizeiposten des Kreises, in dem der Betroffene wohnt oder sich
+aufhält, wenn der Beschuldigte regelmässig bei einer Amtsstelle zu
+erscheinen hat;
 den zuständigen Arzt, nachdem dieser eingewilligt hat, wenn der Beschuldigte sich einer ärztlichen Behandlung zu unterziehen hat;
 den zuständigen Dienst oder die zuständige Institution mittels einer
 mindestens fünf Tage vor der Behandlung erteilten Vorinformation,
@@ -600,11 +615,19 @@ Die für die Zustimmung der Löschung zuständige Gerichtsbehörde im Sinne des 
 welche als letzte kantonale Instanz entschieden hat.
 2
 
+11
+
+312.0
 Art. 34
 
 Geheime Überwachungsmassnahmen
 
 Die durch die geheime Überwachung von Berufsgeheimnisträgern gewonnenen Informationen, werden, um dieses Berufsgeheimnis zu schützen, unter der Leitung des Zwangsmassnahmengerichts aussortiert.
+1
+
+Art. 34a * Verdeckte Überwachung und gezielte Kontrolle
+Im Hinblick auf eine allfällige Strafverfolgung kann die Polizei unter den
+Bedingungen der Artikel 33 und 34 der Bundesverordnung N-SIS im Schengener Informationssystem Personen und Objekte zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle ausschreiben.
 1
 
 6 Vorverfahren
@@ -621,9 +644,7 @@ treffen.
 2
 
 Die Sonderregelungen der Spezialgesetzgebung bleiben vorbehalten.
-11
 
-312.0
 Art. 36
 
 Einstellung, Nichteintreten und Sistierung
@@ -641,6 +662,9 @@ Das Genehmigungsverfahren ist in einem internen Reglement oder durch
 Weisungen geregelt.
 2
 
+12
+
+312.0
 7 Besondere Verfahren
 Art. 37
 1
@@ -673,10 +697,6 @@ Für kantonalrechtliche Übertretungen ist das anwendbare Verfahren geregelt dur
 a) * die Schweizerische Strafprozessordnung vor einer richterlichen Behörde;
 b) * das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vor einer Verwaltungsbehörde; vorbehalten bleibt die
 Schweizerische Strafprozessordnung im Bereich der Zwangsmassnahmen.
-
-12
-
-312.0
 Art. 39
 
 Nachträgliche Entscheide
@@ -699,6 +719,9 @@ das Beschwerdeverfahren gegen Entscheide des Straf- und Massnahmenvollzugsrichte
 das Berufungsverfahren, wenn der nachträgliche Entscheid anlässlich
 eines berufungsfähigen erstinstanzlichen Urteils ergeht.
 
+13
+
+312.0
 8 Rechtsmittel
 Art. 40
 
@@ -729,9 +752,6 @@ Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen
 und ihrer Amtsträger bleibt vorbehalten.
 2
 
-13
-
-312.0
 Art. 42
 
 Rückerstattung der Verfahrenskosten
@@ -746,6 +766,9 @@ Kantons an der Untersuchung entstandenen ausserordentlichen Kosten zu
 verlangen.
 2
 
+14
+
+312.0
 10 Schlussbestimmungen
 Art. 43
 
@@ -772,8 +795,6 @@ c)
 d)
 e)
 
-14
-
 der Staatsanwalt, wenn es um die Durchsetzung des staatlichen
 Strafanspruchs, die Leitung des vorbereitenden Verfahrens, die Verfolgung von Straftaten und die Anklageerhebung geht;
 das Zwangsmassnahmengericht, wenn es um den Eingriff in die
@@ -785,7 +806,6 @@ der Präsident der Beschwerdebehörde oder der Berufungsinstanz,
 wenn es um die Beurteilung einer Anfechtung geht;
 das Straf- und Massnahmenvollzugsgericht, der den Strafbefehl erlassende Oberstaatsanwalt, Staatsanwalt oder Substitut, oder das gemäss den Bestimmungen des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch für den Straf- und Massnahmenvollzug zuständige Departement, wenn es um den Vollzug eines Urteils geht.
 
-312.0
 Art. 45
 1
 
@@ -796,10 +816,14 @@ Das kantonale Recht über den Strafprozess wird wie folgt angepasst:
 a)
 b)
 
-c)
-
 die dem Untersuchungsrichter zugewiesenen Zuständigkeiten obliegen dem Oberstaatsanwalt, dem Staatsanwalt oder dem Substitut;
 die Beschwerde- und Berufungsmittel beziehen sich auf die Beschwerde und die Berufung im Sinne der Schweizerischen Strafprozessordnung;
+
+15
+
+312.0
+c)
+
 jeder Verweis auf die kantonale Strafprozessordnung bezieht sich auf
 die entsprechende Bestimmung der Schweizerischen Strafprozessordnung.
 
@@ -848,9 +872,6 @@ Die Verordnung zum Gesetz über die Kantonspolizei vom 1. Oktober 1986
 wird geändert.
 8
 
-15
-
-312.0
 Art. 48
 
 Schlussbestimmungen
@@ -859,11 +880,16 @@ Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben, name
 1
 
 a)
+
+16
+
+die Strafprozessordnung des Kantons Wallis vom 22. Februar 1962;
+
+312.0
 b)
 
 2
 
-die Strafprozessordnung des Kantons Wallis vom 22. Februar 1962;
 das Gesetz betreffend den Beitritt des Kantons Wallis zum Konkordat
 über die Rechtshilfe und die interkantonale Zusammenarbeit in
 Strafsachen vom 11. November 1993.
@@ -876,9 +902,9 @@ und erlässt die Ausführungsbestimmungen zu den Verordnungen des Bundesrates zu
 
 4
 
-16
-
 Er setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
+
+17
 
 312.0
 
@@ -951,6 +977,72 @@ Art. 38 Abs. 2, b)
 
 geändert
 
+12.05.2016
+
+01.01.2018
+
+Art. 29 Abs. 1
+
+geändert
+
+12.05.2016
+
+01.01.2018
+
+Art. 29 Abs. 2
+
+geändert
+
+12.05.2016
+
+01.01.2018
+
+Art. 29 Abs. 3
+
+eingefügt
+
+12.05.2016
+
+01.01.2018
+
+Art. 29 Abs. 4
+
+eingefügt
+
+12.05.2016
+
+01.01.2018
+
+Art. 30 Abs. 1
+
+geändert
+
+11.11.2016
+
+01.01.2018
+
+Art. 27 Abs. 2, a)
+
+geändert
+
+11.11.2016
+
+01.01.2018
+
+Art. 27 Abs. 3
+
+eingefügt
+
+11.11.2016
+
+01.01.2018
+
+Art. 34a
+
+eingefügt
+
+18
+
 Quelle Publikation
 BO/Abl. 13/2009,
 26/2010
@@ -968,8 +1060,22 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
-
-17
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 49/2016,
+49/2017
 
 312.0
 
@@ -1018,6 +1124,70 @@ Art. 11
 
 totalrevidiert
 
+Art. 27 Abs. 2, a)
+
+11.11.2016
+
+01.01.2018
+
+geändert
+
+Art. 27 Abs. 3
+
+11.11.2016
+
+01.01.2018
+
+eingefügt
+
+Art. 29 Abs. 1
+
+12.05.2016
+
+01.01.2018
+
+geändert
+
+Art. 29 Abs. 2
+
+12.05.2016
+
+01.01.2018
+
+geändert
+
+Art. 29 Abs. 3
+
+12.05.2016
+
+01.01.2018
+
+eingefügt
+
+Art. 29 Abs. 4
+
+12.05.2016
+
+01.01.2018
+
+eingefügt
+
+Art. 30 Abs. 1
+
+12.05.2016
+
+01.01.2018
+
+geändert
+
+Art. 34a
+
+11.11.2016
+
+01.01.2018
+
+eingefügt
+
 Art. 38 Abs. 2
 
 13.09.2012
@@ -1042,8 +1212,6 @@ Art. 38 Abs. 2, b)
 
 geändert
 
-18
-
 Quelle Publikation
 BO/Abl. 13/2009,
 26/2010
@@ -1055,9 +1223,27 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 49/2016,
+49/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 49/2016,
+49/2017
 BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+
+19
