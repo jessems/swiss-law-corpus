@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/59047/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/59048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les constructions (RELConstr.)
 
 Etat au
 er
-1 mai 2017
+1 janvier 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -280,16 +280,14 @@ dans un autre inventaire adopté par la Confédération (ADAB, HOBIM,
 etc.),
 12)
 
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1
+er
+
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et
 modifié par A du 14 décembre 2016 (FO 2016 N° 50)
 13)
 RSN 461.301
 
 4
-
-er
-
-décembre 2014 et
 
 720.1
 c) sur des monuments, ensembles et sites archéologiques d'importance
@@ -2078,75 +2076,87 @@ cantonal.
 
 S'agissant des communes dispensées du préavis des services de l'Etat, le
 service communal agit en lieu et place du service.
-
 Implantation
 
 Art. 89a81)
 
 CHAPITRE 8
-Taxes d'administration
+Émoluments82)
 Département
 
-Art. 9082) Les décisions du département font l'objet d'une taxe
-d'administration d'un montant de 100 à 5.000 francs à charge du requérant.
+Art. 9083) 1Les décisions du département font l'objet d'un émolument d'un
+montant de 100 à 5.000 francs à charge du requérant.
+2
 
+Les démarches effectuées par le département et les services afin d’obtenir du
+requérant le dépôt d’une demande de permis de construire ou l’exécution
+d’une décision de remise en état des lieux ne sont pas soumises au maximum
+de 5.000 francs et font l’objet d’un émolument calculé selon le temps consacré,
+aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
+ponts et chaussées pour l'année en cours.
 Service
 a) préavis de
 synthèse
 
-Art. 9183) 1Le préavis de synthèse du service qu'il soit positif ou négatif fait
-l'objet d'une taxe d'administration à charge de la commune d'un montant
-maximum de 50.000 francs calculée à raison d'une taxe de base de 120 francs
-par dossier plus 2,5‰ du prix de la construction.
+Art. 9184) 1Le préavis de synthèse du service qu'il soit positif ou négatif fait
+l'objet d'un émolument à charge de la commune d'un montant maximum de
+50.000 francs calculé à raison d'une taxe de base de 120 francs par dossier
+plus 2,5‰ du prix de la construction.
 2
 
 En cas de sanction préalable, les préavis de synthèse des sanctions préalable
-et définitive font chacun l'objet d'une taxe d'administration à charge de la
-commune d'un montant maximum de 25.000 francs calculée à raison d'une
-taxe de base de 120 francs par dossier plus 2,5‰ du prix de la construction
-divisé par deux.
+et définitive font chacun l'objet d'un émolument à charge de la commune d'un
+montant maximum de 25.000 francs calculé à raison d'une taxe de base de
+120 francs par dossier plus 2,5‰ du prix de la construction divisé par deux.
 3
 
-La commune peut reporter la taxe d'administration sur le maître de l'ouvrage.
-
-b) préavis de
-préconsultation
-
-Art. 91a84) 1Le préavis du service, sollicité par un requérant, avant une
-demande de sanction préalable ou définitive, fait l'objet d'une taxe
-d'administration, calculée selon le temps consacré, aux 80% du tarif
-"honoraires des bureaux d'études" prévu par le service des ponts et chaussées
-pour l'année en cours.
+Le préavis de synthèse qui intervient sur un deuxième dossier identique après
+la péremption du permis de construire, le retrait du dossier ou un préavis
+négatif, fait l'objet d’un émolument à charge de la commune d'un montant
 
 80)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2014 (FO 2014 N°
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
 er
-46) avec effet au 1 décembre 2014
+avec effet au 1 décembre 2014
 81)
 er
 Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
 82)
-Teneur selon A du 8 février 2006 (FO 2006 N° 12) et A du 24 mai 2006 (FO 2006 N° 39) et A
 er
-du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
 83)
-Teneur selon A du 8 février 2006 (FO 2006 N° 12), A du 16 décembre 2009 (FO 2009 N° 50)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
 er
-et A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+avec effet au 1 décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au
+er
+1 janvier 2018
 84)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 22 décembre 2010 (FO 2010 N° 51)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014
 er
+N° 46) avec effet au 1 décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec
 er
-avec effet au 1 janvier 2011 et A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1
-décembre 2014
+effet au 1 janvier 2018
 
 28
 
 720.1
+maximum de 25.000 francs calculé à raison d'une taxe de base de 120 francs
+par dossier plus 2,5‰ du prix de la construction divisé par deux.
+4
+
+La commune peut reporter l’émolument sur le maître de l'ouvrage.
+
+b) préavis de
+préconsultation
+
+Art. 91a85) 1Le préavis du service, sollicité par un requérant, avant une
+demande de sanction préalable ou définitive, fait l'objet d'un émolument
+calculé selon le temps consacré, aux 80% du tarif "honoraires des bureaux
+d'études" prévu par le service des ponts et chaussées pour l'année en cours.
 2
 
-La taxe d'administration est à charge du requérant.
+L’émolument est à charge du requérant.
 
 3
 
@@ -2156,21 +2166,36 @@ c) retrait de la
 demande et
 préavis négatif
 
-Art. 91b85) 1En cas de retrait de la demande ou de préavis négatif du service
-avant la mise à l'enquête publique et la mise en circulation du dossier, la taxe
-d'administration à charge de la commune est d'un montant maximum de
-50.000 francs calculée à raison d'une taxe de base de 120 francs par dossier
-plus une taxe en fonction du temps consacré, aux 80% du tarif "honoraires des
-bureaux d'études" prévu par le service des ponts et chaussées pour l'année en
-cours.
-2En cas de retrait de la demande ou de préavis négatif
+Art. 91b86) 1En cas de retrait de la demande ou de préavis négatif du service
+avant la mise à l'enquête publique et la mise en circulation du dossier,
+l’émolument à charge de la commune est d'un montant maximum de 50.000
+francs calculé à raison d'une taxe de base de 120 francs par dossier plus une
+taxe en fonction du temps consacré, aux 80% du tarif "honoraires des bureaux
+d'études" prévu par le service des ponts et chaussées pour l'année en cours.
+2
 
-du service après la
-mise à l'enquête publique mais avant le préavis de synthèse, la taxe
-d'administration à charge de la commune est d'un montant maximum de
-50.000 francs calculée à raison d'une taxe de base de 120 francs par dossier
-plus 2,5‰ du prix de la construction divisé par deux.
-3La commune peut reporter la taxe d'administration sur le maître de l'ouvrage.
+En cas de retrait de la demande ou de préavis négatif du service après la
+mise à l'enquête publique mais avant le préavis de synthèse, l’émolument à
+charge de la commune est d'un montant maximum de 50.000 francs calculé à
+raison d'une taxe de base de 120 francs par dossier plus 2,5‰ du prix de la
+construction divisé par deux.
+3
+
+La commune peut reporter l’émolument sur le maître de l'ouvrage.
+
+d) préavis relatifs
+à la prévention
+et la défense
+contre les
+incendies et les
+éléments
+naturels
+
+Art. 91bbis87) 1Les préavis relatifs à la prévention et la défense contre les
+incendies et les éléments naturels établis dans le cadre des cas prévus aux
+articles 91 à 91b du présent règlement font dans tous les cas l’objet d’un
+émolument supplémentaire à charge de la commune selon le tarif arrêté par le
+Conseil d’Etat.
 
 Saisie
 informatique du
@@ -2178,20 +2203,55 @@ dossier par le
 service ou la
 commune
 
-Art. 91c86) 1Sur requête motivée du requérant qui ne dispose pas des moyens
+Art. 91c88) 1Sur requête motivée du requérant qui ne dispose pas des moyens
 informatiques adéquats, le service ou la commune peut saisir le dossier dans
 le SATAC à sa place.
-2La
 
-saisie par le service fait l'objet d'une taxe d'administration à charge du
-requérant qui est calculée conformément à l'article 91a du présent règlement.
-3La saisie par la commune fait l'objet d'une taxe d'administration à charge du
+2
 
-requérant selon le tarif communal.
+La commune peut reporter l’émolument sur le maître de l'ouvrage.
+
+2
+
+La saisie par le service fait l'objet d'un émolument à charge du requérant qui
+est calculé conformément à l'article 91a du présent règlement.
+3
+
+La saisie par la commune fait l'objet d'un émolument à charge du requérant
+selon le tarif communal.
 Voies de droit
 
-Art. 91d87) Toute décision prise en application des articles 91 et suivants du
+Art. 91d89) Toute décision prise en application des articles 91 et suivants du
 présent règlement est susceptible d'un recours auprès du Conseil d'Etat, puis
+85)
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011, A du
+er
+12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et A du 22 novembre
+er
+2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+86)
+er
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et
+er
+modifié par et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+87)
+er
+Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+88)
+er
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et
+er
+modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
+89)
+er
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+
+29
+
+720.1
 au Tribunal cantonal par analogie avec l'article 52 de la loi sur les
 constructions (LConstr.), du 25 mars 1996.
 
@@ -2212,41 +2272,21 @@ antérieur
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) le règlement d'application de la loi sur les constructions, du 12 novembre
-195788);
+195790);
 b) l'arrêté concernant les mesures à prendre en faveur des handicapés
-physiques dans le domaine de la construction, du 5 décembre 198389);
-
-85)
-
-er
-
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-87)
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-88)
-RLN II 672
-89)
-RLN X 33
-86)
-
-29
-
-720.1
+physiques dans le domaine de la construction, du 5 décembre 198391);
 c) l'arrêté concernant l'interdiction des cultures de champignons dans les
-caves des immeubles habités, du 19 juillet 195090).
+caves des immeubles habités, du 19 juillet 195092).
 2
 
 L'article 8, alinéa 2, du règlement d'exécution de la loi sur la protection de la
-nature, du 21 décembre 199491), est abrogé.
+nature, du 21 décembre 199493), est abrogé.
 Disposition
 nouvelle
 
 Art. 94 Le règlement d'exécution de la loi sur la protection de la nature, du 21
-décembre 199492), est complété par la disposition suivante:
-Art. 8a 93)
+décembre 199494), est complété par la disposition suivante:
+Art. 8a 95)
 
 d) coordination
 
@@ -2263,7 +2303,7 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Dispositions transitoires à la modification du 12 novembre 201494)
+Dispositions transitoires à la modification du 12 novembre 201496)
 Pour les communes de La Chaux-de-Fonds, Corcelles-Cormondrèche,
 Hauterive, Milvignes et Les Ponts-de-Martel
 1Le nouveau droit s'applique à toutes les demandes de permis de construire
@@ -2274,6 +2314,26 @@ pendantes au 1er décembre 2014.
 selon la procédure prévues ci-après pour les autres communes:
 a) si elles sont déjà saisies dans un système informatique au 1er décembre
 2014;
+
+90)
+
+RLN II 672
+RLN X 33
+92)
+RLN II 238
+93)
+RSN 461.100
+94)
+RSN 461.100
+95)
+Texte inséré dans ledit R
+96)
+FO 2014 N° 46
+91)
+
+30
+
+720.1
 b) et si elles sont formellement déposées devant l'autorité communale avant le
 1er janvier 2015.
 Pour les autres communes
@@ -2295,22 +2355,6 @@ des articles 33a et 33b, alinéas 1 à 4 LConstr. et 71, alinéa 3 RELConstr.
 
 s'appliquent dès réception du dossier papier jusqu'à l'entrée en vigueur des
 articles 33a et 33b, alinéas 1 à 4 LConstr. et 71, alinéa 3 RELConstr.
-
-90)
-
-RLN II 238
-RSN 461.100
-92)
-RSN 461.100
-93)
-Texte inséré dans ledit R
-94)
-FO 2014 N° 46
-91)
-
-30
-
-720.1
 Art. 42
 1La demande de sanction préalable est adressée au Conseil communal.
 2Le requérant utilise le formulaire officiel, qui doit être signé par le maître de
@@ -2344,24 +2388,19 @@ Art. 66
 qui sera jointe à la demande de sanction préalable ou définitive.
 2Le service peut exiger le dépôt d'un rapport explicatif ou d'une notice d'impact.
 
+31
+
+720.1
 Art. 68
 Si des décisions spéciales négatives doivent être rendues, elles sont notifiées
 dès que possible au requérant par le service.
 
-Dispositions transitoires du 13 mai 201595)
+Dispositions transitoires du 13 mai 201597)
 Pour les communes de Bevaix, Boudry, Brot-Plamboz, Cortaillod,
 Cressier, La Chaux-du-Milieu, La Sagne, Les Brenets, Neuchâtel, SaintAubin-Sauges et Val-de-Travers
 1Le nouveau droit s'applique à toutes les demandes de permis de construire
 
 pendantes au 1er décembre 2014, sous réserve de l'alinéa suivant.
-
-95)
-
-FO 2015 N° 20
-
-31
-
-720.1
 2Les demandes de permis de construire peuvent toutefois encore être traitées
 
 selon la procédure prévue pour les autres communes dans les dispositions
@@ -2370,7 +2409,7 @@ a) si elles sont déjà saisies dans un système informatique au 1er juin 2015;
 b) et si elles sont formellement déposées devant l'autorité communale avant le
 1er juillet 2015.
 
-Dispositions transitoires du 18 novembre 201596)
+Dispositions transitoires du 18 novembre 201598)
 Pour les communes de Brot-Dessous, Cornaux, Enges, Fresens, Gorgier,
 La Brévine, La Côte-aux-Fées, La Tène, Le Cerneux-Péquignot, Le
 Landeron, Le Locle, Les Planchettes, Les Verrières, Lignières,
@@ -2388,13 +2427,25 @@ a) si elles sont déjà saisies dans un système informatique au 1er décembre
 b) et si elles sont formellement déposées devant l'autorité communale avant le
 1er décembre 2015.
 
-Dispositions transitoires du 14 décembre 201697)
+Dispositions transitoires du 14 décembre 201699)
 1
 
 Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation cantonaux
 et communaux, découlant de la loi adaptant la législation cantonale à l'accord
 intercantonal harmonisant la terminologie dans le domaine des constructions
-(AIHC), du 6 novembre 201298), les articles 4b, chiffre 4, lettres a, b, e et g; 4c,
+
+97)
+
+FO 2015 N° 20
+FO 2015 N° 46
+99)
+FO 2016 N° 50 et FO 2017 N° 8
+98)
+
+32
+
+720.1
+(AIHC), du 6 novembre 2012100), les articles 4b, chiffre 4, lettres a, b, e et g; 4c,
 chiffre 2, lettre c; 18, alinéas 1 et 2; 43, alinéa 2, lettres f, i et alinéa 3; 43a,
 alinéa 1; 46, alinéa 1, lettres c, e et alinéa 3 reproduits ci-dessous dans leur
 teneur au 31 décembre 2016 restent applicables.
@@ -2407,20 +2458,6 @@ b) les pergolas et terrasses de jardin non couvertes et ouvertes sur 2
 côtés au moins d'une surface maximale de 12 mètres carrés et d'une
 hauteur maximale de 2,50 mètres à raison d'une installation par
 bâtiment ou unité d'habitations individuelles ou groupées;
-
-96)
-
-FO 2015 N° 46
-FO 2016 N° 50 et FO 2017 N° 8
-98)
-Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016
-er
-avec effet au 1 janvier 2017
-97)
-
-32
-
-720.1
 e) les abris pour deux-roues, fermés ou non, d'une surface maximale de
 6 mètres carrés et d'une hauteur maximale de 2,50 mètres à moins
 qu'ils soient placés sur un trottoir, dans un alignement ou dans une
@@ -2456,6 +2493,15 @@ i) les distances par rapport aux limites cadastrales.
 
 L'ingénieur géomètre inscrit au registre des géomètres authentifie la
 conformité du plan de situation au plan du registre foncier mis à jour et
+100)
+
+Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016
+er
+avec effet au 1 janvier 2017
+
+33
+
+720.1
 les indications qui y figurent, sauf en ce qui concerne les traces au sol
 des gabarits qu'il n'est chargé de valider qu'en cas de contestation ou de
 doutes quant à leur respect.
@@ -2472,10 +2518,6 @@ situation et sur le plan du rez-de-chaussée.
 Art. 46
 c) les plans de toutes les façades avec indication de la cote du plancher
 fini au rez-de-chaussée, de la hauteur de construction selon le
-
-33
-
-720.1
 règlement d'exécution de la loi cantonale sur l'aménagement du
 territoire (LCAT), du 16 octobre 1996, ainsi que l'indication des
 gabarits et de leurs attaches;
@@ -2505,7 +2547,7 @@ Nombre de cases nécessaires
 Habitations
 – habitation individuelle
 
-– 1 case/80 m2 de SBP99) minimum 2 cases
+– 1 case/80 m2 de SBP101) minimum 2 cases
 par habitation
 
 – habitations individuelles
@@ -2541,12 +2583,12 @@ Services
 par établissement
 
 – visiteurs de services
-du groupe 1100)
+du groupe 1102)
 
 – 0,3 – 0,4 case/place de travail
 
 – visiteurs de services
-du groupe 2101)
+du groupe 2103)
 
 – 0,1 – 0,3 case/place de travail
 
@@ -2559,32 +2601,32 @@ surface de vente
 
 – 8 cases/100 m2 de surface de vente
 
-102)
+104)
 
 du groupe 1
 
 – visiteurs de magasins
-du groupe 2103)
+du groupe 2105)
 
 – 3 cases/100 m2 de surface de vente
 
 La surface brute de plancher est calculée conformément à l'article 16 RELCAT
 et la surface de vente conformément à l'article 69 LCAT.
 
-99)
+101)
 
 SBP = surface brute de plancher
 Etablissements recevant un nombreux public: administration publique, banque, poste,
 agence de voyage, cabinet médical, salon de coiffure, etc.
-101)
+103)
 Etablissements ne recevant que peu de visiteurs: études d'avocats, bureaux d'ingénieurs,
 d'architectes, etc.
-102)
+104)
 Magasins recevant une clientèle nombreuse: magasin d'alimentation, grand magasin,
 kiosque, etc.
-103)
+105)
 Autres magasins tels que bijouterie, librairie, articles de ménage.
-100)
+102)
 
 35
 
@@ -3050,35 +3092,29 @@ Abrogé ........................................................................
 
 720.1
 CHAPITRE 8
-Taxes d'administration
+Émoluments
 Département .....................................................................................
-Service ..............................................................................................
-a) préavis de synthèse ......................................................................
-b) préavis de préconsultation .............................................................
-c) retrait de la demande et préavis négatif .........................................
-Saisie informatique du dossier par le service ou la commune ...........
-Voies de droit ....................................................................................
-
 90
+Service ..............................................................................................
 91
+a) préavis de synthèse ......................................................................
 91
+b) préavis de préconsultation .............................................................
 91a
+c) retrait de la demande et préavis négatif .........................................
 91b
+d) préavis relatifs à la prévention et la défense contre les incendies
+et les éléments naturels ................................................................. 91bbis
+Saisie informatique du dossier par le service ou la commune ...........
 91c
+Voies de droit ....................................................................................
 91d
-
 CHAPITRE 9
 Dispositions transitoires et finales
 Disposition transitoire ........................................................................
 Abrogation du droit antérieur .............................................................
 Disposition nouvelle ..........................................................................
 Entrée en vigueur ..............................................................................
-
-92
-93
-94
-95
-
 ANNEXE 1
 Tableau 1: Besoins limites en cases de stationnement
 ANNEXE 2
@@ -3089,3 +3125,8 @@ Tableau 4: Nombre de places de stationnement à réaliser en % des
 besoins limites
 
 40
+
+92
+93
+94
+95
