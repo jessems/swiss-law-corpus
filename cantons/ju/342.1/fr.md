@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "342.1"
 title: "Loi sur les établissements de détention"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/51126/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9682"
 format: "pdf"
 ---
@@ -30,9 +30,8 @@ du Canton.
 
 1 La présente loi régit la détention dans les établissements
 
-2 La réglementation
+2 La réglementation internationale, fédérale, intercantonale et cantonale est
 
-internationale, fédérale, intercantonale et cantonale est
 réservée, en particulier celle relative aux mesures de contrainte au sens de la
 législation sur les étrangers. Sur demande, le Service juridique en donne
 l'accès aux intéressés.
@@ -110,7 +109,7 @@ a) la semi-détention;
 b) le travail externe;
 c) le travail et logement externes, sous la surveillance de l’assistance de
 probation;
-d) l'exécution sous la forme de journées séparées;
+d) …12)
 e) les arrêts en tant que sanction disciplinaire de droit pénal militaire, si
 l'exécution a lieu en dehors du service et sous la forme de la semidétention.
 3. Femmes et
@@ -314,10 +313,9 @@ conservés dix ans, puis réalisés au profit de l'Etat ou détruits.
 
 Art. 23 1 L’agent de détention décide quels effets le détenu peut conserver
 sur lui et dans sa cellule.
-2 Les effets personnels et affectifs (habits, effets de toilette, montre, alliance,
+2 Les effets personnels et affectifs (habits, effets de toilette, alliance, matériel
 
-matériel de correspondance, etc.) sont autorisés sous réserve des alinéas
-suivants.
+de correspondance, etc.) sont autorisés sous réserve des alinéas suivants.13)
 3 La détention d'animaux n'est pas autorisée.
 4
 
@@ -911,11 +909,15 @@ c) le retrait d’allégements accordés;
 17
 
 342.1
-d) la privation de la télévision, de l’ordinateur ou d’autres médias;
-e) la privation de l’usage du téléphone;
-f) la privation de visites au sens de l’article 52, alinéas 1 et 2;
-g) l’amende;
-h) les arrêts disciplinaires jusqu’à 15 jours.
+d)
+la privation de la télévision, de l’ordinateur ou d’autres médias;
+e)
+la privation de l’usage du téléphone;
+f)
+la privation de visites au sens de l’article 52, alinéas 1 et 2;
+g)
+l’amende;
+h)13) les arrêts disciplinaires jusqu’à 14 jours.
 2 La sanction est prononcée en fonction de la gravité de la faute, du caractère
 
 unique ou répété de l’acte, des avertissements qui ont précédé et de la
@@ -1035,47 +1037,15 @@ l'Orangerie
 Champ
 d'application
 
-Art. 73 Les dispositions particulières du présent chapitre s'appliquent au
-détenu en semi-détention, en travail externe et en exécution sous la forme de
-journées séparées.
+Art. 7313) Les dispositions particulières du présent chapitre s'appliquent au
+détenu en semi-détention et en travail externe.
 
 Semi-détention
 et travail externe
 
 Art. 74 Les peines privatives de liberté exécutées sous le régime de la semidétention et de travail externe le sont conformément aux dispositions
 concordataires.
-
-Journées
-séparées
-1. Principes
-
-Art. 75 1 La demande d'exécution sous la forme de journées séparées est
-présentée au Service juridique quinze jours avant la date prévue pour l'entrée
-en détention.
-2
-
-Si la requête est admise, le Service juridique notifie à l'intéressé les
-conditions de l'exécution sous la forme de journées séparées, notamment les
-dates de la détention, les heures d’entrée et de sortie de l’établissement, ainsi
-que la participation financière conformément aux dispositions concordataires.
-3 Le condamné peut en tout temps renoncer à l’exécution sous la forme de
-
-journées séparées. Cas échéant, le solde de la peine est subi sous le régime
-ordinaire, en principe immédiatement.
-2. Modification
-
-Art. 76 1 L'autorité d'écrou peut ordonner, avec effet immédiat, l’exécution du
-solde de la peine en régime ordinaire si le détenu ne respecte pas les
-conditions de l'exécution sous la forme de journées séparées.
-2
-
-L'agent de détention peut suspendre provisoirement l'exécution sous la
-forme de journées séparées pour des motifs graves ou à titre de mesure
-conservatoire. Il en informe sans délai l'autorité d'écrou afin qu'elle statue.
-
-20
-
-342.1
+Art. 75 et 7612)
 
 Incarcération
 1. Fouille
@@ -1099,9 +1069,12 @@ détention.
 détenu
 
 Art. 79 1 En dérogation à l'article 24, un compte n'est pas tenu pour le détenu
-en semi-détention ou en exécution sous la forme de journées séparées. Une
-décision contraire de l'autorité d'écrou est réservée.
+en semi-détention. Une décision contraire de l'autorité d'écrou est réservée.13)
 2 L'article 24 s'applique au détenu en travail externe.
+
+20
+
+342.1
 
 Repas et
 nourriture
@@ -1125,10 +1098,6 @@ plainte écrite, motivée, datée et signée, dans un délai de dix jours dès l
 commission de l’acte.
 2 Le dépôt d'une plainte ne donne pas droit à une décision.
 3 Cependant, le détenu est informé de la suite donnée à sa démarche.
-
-21
-
-342.1
 
 Voies de droit
 
@@ -1154,6 +1123,11 @@ jours.
 
 Pour le surplus, la procédure est régie par le Code de procédure
 administrative8).
+
+21
+
+342.1
+
 CHAPITRE VII : Dispositions d’exécution, finales et transitoire
 Dispositions
 d’exécution
@@ -1183,10 +1157,6 @@ facultatif
 
 Art. 88 La présente loi est soumise au référendum facultatif.
 
-22
-
-342.1
-
 Entrée en
 vigueur
 
@@ -1199,20 +1169,35 @@ Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
 1)
+2)
+3)
+4)
+5)
 
 RS 311.0
 RS 312.0
-3) RS 322.1
-4) RS 210
-5) RSJU 810.01
-6) RSJU 213.32
-7) RS 220
+RS 322.1
+RS 210
+RSJU 810.01
+
+22
+
+342.1
+
+6)
+
+RSJU 213.32
+RS 220
 8) RSJU 175.1
 9) RSJU 321.1
 10) 1er mai 2014
 11) Nouvelle teneur selon le ch. I de la loi du 25 juin 2014, en vigueur depuis le 1 er septembre
 2014
-2)
+12) Abrogé(e)(s) par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1er janvier
+2018
+13) Nouvelle teneur selon le ch. I de la loi du 27 septembre 2017, en vigueur depuis le
+1er janvier 2018
+7)
 
 23
 
