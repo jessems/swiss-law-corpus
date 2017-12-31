@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45653/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45658/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.900
 
 Lescha davart ils servetschs psichiatrics dal Grischun
-dals 23-10-2012 (versiun dals 01-01-2013)
+dals 23-10-2012 (versiun dals 01-01-2018)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 87 da la constituziun chantunala2)
@@ -33,11 +33,11 @@ dal dretg public chantunal cun sedia a Cuira.
 Art. 3
 Incumbensa
 1
-Ils servetschs psichiatrics dal Grischun garanteschan a persunas creschidas e
-subsidiarmain a giuvenils ed ad uffants dal Grischun – en moda staziunara e
-cumplementarmain ambulanta – in provediment psichiatric segir, efficazi, confurm
-al temp ed effizient che sa referescha al pazient e che porscha a tuts las medemas
-schanzas d'access a las prestaziuns.
+Ils servetschs psichiatrics dal Grischun garanteschan a persunas creschidas, a
+giuvenils ed ad uffants dal Grischun – en moda staziunara e cumplementarmain
+ambulanta – in provediment psichiatric segir, efficazi, confurm al temp ed effizient
+che sa referescha al pazient e che porscha a tuts las medemas schanzas d'access a las
+prestaziuns. *
 2
 Per far quai mainan els clinicas psichiatricas, plazzas d'abitar, da lavur e da
 structuras dal di protegidas per umans cun impediments psichics e prestan il
@@ -300,18 +300,22 @@ messa en vigur retroactivamain cun CR dals 11 da favrer 2013 per il 1. da schane
 Tabella da las modificaziuns - tenor conclus
 Conclus
 23-10-2012
+30-08-2017
 
 Entrada en vigur
 01-01-2013
+01-01-2018
 
 Element
 relasch
+Art. 3 al. 1
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2017-050
 
 7
 
@@ -320,17 +324,21 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 1
 
 8
 
 Conclus
 23-10-2012
+30-08-2017
 
 Entrada en vigur
 01-01-2013
+01-01-2018
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2017-050
