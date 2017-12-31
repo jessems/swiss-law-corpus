@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/93571/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/93576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Eingliederung behinderter Menschen
-vom 31.01.1991 (Stand 01.01.2012)
+vom 31.01.1991 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 18 und 20 der Kantonsverfassung;
@@ -379,7 +379,7 @@ Rechnung getragen wird, sofern dadurch nicht offensichtlich unverhältnismässig
 Die Erteilung der Baubewilligung oder der Betriebsbewilligung ist von der
 Einhaltung der vorliegenden Bestimmungen abhängig. Zu diesem Zweck
 erlässt das Departement genaue Richtlinien zuhanden der zuständigen
-Gemeinde- und Kantonsbehörden. Es legt fest, welche durch das behindertengerechte Bauen bedingten Mehrflächen bei der Berechnung der Bruttogeschossfläche in Abzug gebracht werden können.
+Gemeinde- und Kantonsbehörden. *
 4
 
 Für die Anpassung der bestehenden Gebäude und Anlagen an die Bedürfnisse der behinderten Menschen kann eine finanzielle Hilfe gewährt werden.
@@ -763,18 +763,22 @@ eingefügt
 15.09.2011
 15.09.2011
 15.09.2011
+15.12.2016
 
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2018
 
 Art. 28 Abs. 3
 Art. 35 Abs. 1
 Art. 35 Abs. 2
+Art. 22 Abs. 4
 
 eingefügt
 geändert
 aufgehoben
+geändert
 
 14
 
@@ -803,6 +807,8 @@ BO/Abl. 25/2011,
 BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 38/2011
+BO/Abl. 1/2017,
+31/2017
 
 850.6
 
@@ -830,6 +836,14 @@ Art. 4a
 01.01.2012
 
 eingefügt
+
+Art. 22 Abs. 4
+
+15.12.2016
+
+01.01.2018
+
+geändert
 
 Art. 25 Abs. 1, e)
 
@@ -917,6 +931,8 @@ RO/AGS 1996 f 54 | d
 55
 BO/Abl. 25/2011,
 45/2011
+BO/Abl. 1/2017,
+31/2017
 BO/Abl. 28/2010,
 51/2010
 BO/Abl. 28/2010,

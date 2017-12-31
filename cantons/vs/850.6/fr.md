@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/93571/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/93576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Loi
 sur l'intégration des personnes handicapées
-du 31.01.1991 (état 01.01.2012)
+du 31.01.1991 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 vu les articles 18 et 20 de la Constitution cantonale;
@@ -387,10 +387,7 @@ n'entraîne pas de frais manifestement disproportionnés.
 
 L'autorisation de construire ou d'exploiter est subordonnée à l'application
 des présentes dispositions. A cet effet, le département édicte des directives
-précises à l'intention des autorités compétentes communales et cantonales.
-Il détermine dans quelle mesure les surfaces supplémentaires dues à la
-construction adaptée aux personnes handicapées peuvent être déduites
-lors du calcul de la surface de plancher brute.
+précises à l'intention des autorités compétentes communales et cantonales. *
 4
 
 Pour les constructions et installations existantes, une aide financière peut
@@ -780,18 +777,22 @@ introduit
 15.09.2011
 15.09.2011
 15.09.2011
+15.12.2016
 
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2018
 
 Art. 28 al. 3
 Art. 35 al. 1
 Art. 35 al. 2
+Art. 22 al. 4
 
 introduit
 modifié
 abrogé
+modifié
 
 RO/AGS 1996 f 54 | d
 55
@@ -816,6 +817,8 @@ BO/Abl. 25/2011,
 BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 38/2011
+BO/Abl. 1/2017,
+31/2017
 
 13
 
@@ -856,6 +859,14 @@ Art. 4a
 01.01.2012
 
 introduit
+
+Art. 22 al. 4
+
+15.12.2016
+
+01.01.2018
+
+modifié
 
 Art. 25 al. 1, e)
 
@@ -943,6 +954,8 @@ RO/AGS 1996 f 54 | d
 55
 BO/Abl. 25/2011,
 45/2011
+BO/Abl. 1/2017,
+31/2017
 BO/Abl. 28/2010,
 51/2010
 BO/Abl. 28/2010,
