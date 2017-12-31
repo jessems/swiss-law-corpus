@@ -1,335 +1,398 @@
 ---
 jurisdiction: "AI"
 number: "160.010"
-title: "Verordnung über die politischen Rechte"
+title: "Verordnung über die Urnenabstimmungen"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/2301/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/2311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/798"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-1
+Kanton Appenzell Innerrhoden
 
 160.010
 
-Verordnung
-über die politischen Rechte
-vom 11. Juni 19791
-
+Verordnung über die Urnenabstimmungen
+(VUA)
+vom 23. Oktober 2017 (Stand 1. Januar 2018)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf das Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte sowie auf Art. 1 Abs. 3 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf das Bundesgesetz vom 17. Dezember 1976 über die politischen
+Rechte sowie auf Art. 1 Abs. 3 der Kantonsverfassung vom 24. Wintermonat
+1872,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-Art. 13
+Art. 1
+
+Geltung
+
+Diese Verordnung regelt die Urnenabstimmungen und -wahlen des
+Kantons, der Bezirke sowie der Schul- und der Kirchgemeinden.
 1
-
-Diese Verordnung ist, soweit nicht Bundesrecht gilt, anwendbar auf
-
-a)
-
-eidgenössische Abstimmungen und die Nationalratswahlen;
-
-b)
-
-die Urnenabstimmungen in jenen Bezirken und Gemeinden, welche die offene
-Abstimmung an der Gemeindeversammlung durch die geheime Abstimmung
-an der Urne ersetzen.
 
 2
 
-Für die Teilnahme an der Landsgemeinde und den Gemeindeversammlungen sowie für die Wahl des Vertreters* des Kantons im Schweizerischen Ständerat gelten
-die Bestimmungen der Verordnung betreffend die Landsgemeinde und die Gemeindeversammlungen vom 1. Dezember 2014.
+Für eidgenössische Urnengänge gilt sie ergänzend zum Bundesrecht.
+
+Wo nichts anderes steht, umfasst der Begriff der Abstimmung sowohl
+Wahlen als auch Sachabstimmungen.
 3
 
-Das Verfahren betreffend die Ausübung des Finanzreferendums in Angelegenheiten des Kantons und des Innern Landes richtet sich nach Art. 7ter der Kantonsverfassung und der entsprechenden Verordnung des Grossen Rates.
+In der gesamten Durchführung von Abstimmungen ist das Stimmgeheimnis
+zu wahren.
+4
 
-1 Mit Revisionen vom 11. März 1991, 26. April 1992, 25. Oktober 1993, 28. Oktober 1996, 19. Juni
-2000, 11. September 2000, 18. November 2002, 23. Juni 2003, 25. Oktober 2004, 21. März 2005
-und 1. Dezember 2014.
-2 Titel und Ingress abgeändert durch GrRB vom 23. Juni 2003. Ingress abgeändert durch GrRB vom
-1. Dezember 2014.
-3 Abgeändert (Abs. 3) durch GrRB vom 23. Juni 2003. Abgeändert (Abs. 2) durch Verordnung über
-die Landsgemeinde und die Gemeindeversammlungen vom 1. Dezember 2014.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+Art. 2
+1
 
-Geltungsbereich
+Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Die Aufsicht über die Abstimmungen obliegt der Standeskommission.
+
+Für die Durchführung der Abstimmungen in den Bezirken und Gemeinden
+sind die Bezirks- und Gemeindebehörden zuständig.
+2
+
+Für die eidgenössischen Abstimmungen und die Nationalratswahl ist die
+Ratskanzlei das kantonale Zählbüro. Sie trifft die von Bundesrechts wegen
+erforderlichen Massnahmen und ist mit Bezug auf die Auslandschweizer und
+Auslandschweizerinnen für die Durchführung zuständig. Im Übrigen erfolgt
+die Durchführung der eidgenössischen Urnengänge in den Bezirken.
+3
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 160.010
 
-2
+Kanton Appenzell Innerrhoden
 
-Art. 21
-Stimmfähigkeit
-und Stimmberechtigung
+Die Standeskommission legt kantonale Beiträge an die Kosten der Bezirke
+für die Durchführung von eidgenössischen Abstimmungen fest.
+4
 
-1
+Art. 3
 
-Die Stimmfähigkeit für eidgenössische Wahlen und Abstimmungen richtet sich
-nach der Bundesgesetzgebung über die politischen Rechte.
-2
-
-Die Stimmfähigkeit für die Urnenabstimmungen in den Bezirken und Gemeinden
-besitzen die dort wohnhaften Schweizerbürgerinnen und Schweizerbürger mit dem
-vollendeten 18. Altersjahr, sofern keine Ausschliessungsgründe vorliegen.
-3
-
-Die Stimmberechtigung beginnt nach erfolgter Eintragung in das örtliche Stimmregister.
-Art. 32
-Ausschluss vom
 Stimmrecht
 
-Vom Stimmrecht ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter
-umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person
-vertreten wird.
-Art. 43
+Das Stimmrecht für eidgenössische Urnengänge bestimmt sich nach der
+Bundesgesetzgebung, jenes für Bezirks- und Gemeindegeschäfte nach den
+Bestimmungen der Kantonsverfassung für die Landsgemeinde und die
+Gemeindeversammlungen.
+1
+
+In einer Kirchgemeinde wohnende Ausländer und Ausländerinnen mit Niederlassungsbewilligung können gemäss Kirchgemeindereglement für Kirchgemeindegeschäfte als stimmberechtigt erklärt werden.
+2
+
+Die Stimmberechtigung beginnt nach erfolgter Eintragung in das Stimmregister.
+3
+
+In ein durch Volkswahl besetztes Amt gewählt werden und ein solches Amt
+ausüben kann nur, wer in der entsprechenden Körperschaft das Stimmrecht
+hat.
+4
+
+Art. 4
 
 Stimmregister
 
+Die Führung des Stimmregisters für im inneren Landesteil wohnhafte
+Stimmberechtigte, für Auslandschweizer und Auslandschweizerinnen sowie
+für in Kirchgemeinden stimmberechtigte ausländische Personen obliegt der
+Ratskanzlei, für im äusseren Landesteil wohnhafte Schweizer Stimmberechtigte der Bezirkskanzlei Oberegg.
 1
 
-Die Stimmberechtigten sind unter Angabe ihres politischen Wohnsitzes in das
-Stimmregister einzutragen. Eintragungen und Streichungen sind, sofern die Voraussetzungen erfüllt sind, von Amtes wegen vorzunehmen.
 2
-
-Vor einer Urnenwahl oder -Abstimmung sind Eintragungen bis zum fünften Vortag
-des Wahl- oder Abstimmungstages vorzunehmen, wenn feststeht, dass die Voraussetzungen zur Teilnahme am Abstimmungstag erfüllt sind.
-3
-
-Mit der Führung des Stimmregisters des inneren Landesteils wird die kantonale
-Ratskanzlei und mit derjenigen des Bezirkes Oberegg die Bezirkskanzlei betraut.
-Jeder Wechsel des politischen Wohnsitzes ist den mit der Führung des Stimmregisters betrauten Amtsstellen zu melden.
-4
-
-Für Auslandschweizerinnen und Auslandschweizer wird im Kanton nur ein Stimmregister bei der kantonalen Ratskanzlei geführt.
-5
 
 Die Stimmregister stehen den Stimmberechtigten zur Einsicht offen.
 
-6
+Alle massgeblichen Änderungen sind der für die Registerführung zuständigen Stelle zu melden.
+3
 
-Die Stimmausweise werden durch die Ratskanzlei bzw. in Oberegg durch die Bezirkskanzlei anhand der Stimmregister erstellt.
+Eintragungen und Änderungen im Stimmregister werden von Amtes wegen
+vorgenommen. Fünf Tage vor einem Urnengang werden im Stimmregister
+keine Eintragungen oder Änderungen mehr vorgenommen.
+4
+
+Die mit der Führung des Stimmregisters betraute Stelle fertigt die Stimmrechtsausweise aus. Die Zustellung der Ausweise samt allfälligem Abstimmungsmaterial wird durch die Bezirke und Gemeinden vorgenommen, für
+Auslandschweizer und Auslandschweizerinnen durch die Ratskanzlei.
+5
+
+2
+
+Kanton Appenzell Innerrhoden
 Art. 5
-Politischer
-Wohnsitz
-
-1
-
-Als politischer Wohnsitz gilt die Gemeinde, in welcher der Stimmberechtigte wohnt
-und angemeldet ist.
-1 Abgeändert (Abs. 2 und 3), gestrichen (Abs. 4) durch GrRB vom 11. März 1991 und LdsgB vom
-26. April 1992. Abgeändert (Abs. 1) durch GrRB vom 23. Juni 2003.
-2 Abgeändert durch GrRB vom 1. Dezember 2014.
-3 Neue Fassung (Abs. 4) durch GrRB vom 11. März 1991. Abgeändert (Abs. 3) durch GrRB vom
-28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-3
 
 160.010
 
-2
+Stimmbüro
 
-Wer statt des Heimatscheines einen anderen Ausweis (Heimatausweis, Interimsschein usw.) hinterlegt, erwirbt nur politischen Wohnsitz, wenn er nachweist, dass
-er am Ort, an dem der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
-3
-
-Personen mit unselbständigem zivilrechtlichem Wohnsitz können einen eigenen
-politischen Wohnsitz begründen.
-Art. 61
+Jede Bezirks- und Gemeindebehörde bestellt zur Überwachung der Urnen
+und zur Ermittlung des Abstimmungsergebnisses ein Stimmbüro.
 1
 
-Die Stimmabgabe erfolgt, mit Ausnahme an der Landsgemeinde, am politischen
-Wohnsitz.
 2
 
-Wird eine Wahl oder Abstimmung an der Urne durchgeführt, so geschieht dies
-handschriftlich und geheim. Von Amtes wegen ist dafür zu sorgen, dass das
-Stimmgeheimnis gewahrt bleibt. Die Übergabe des Stimmausweises und des
-Stimmzettels hat durch den Stimmenden persönlich zu erfolgen.
+Das Stimmbüro besteht aus
 
-Stimmabgabe
-und Stellvertretung
+a)
+b)
+c)
 
+dem oder der Vorsitzenden der Gemeinde- oder Bezirksbehörde als
+Präsident oder Präsidentin des Stimmbüros,
+den von der Gemeinde- oder Bezirksbehörde ernannten Stimmenzählern und Stimmenzählerinnen,
+einer von der Gemeinde- oder Bezirksbehörde bestellten Person für
+das Sekretariat.
+
+Die Mitglieder des Stimmbüros müssen in der betreffenden Körperschaft
+stimmberechtigt sein. In eigenen Angelegenheiten treten sie in den Ausstand.
 3
 
-Jeder Stimmberechtigte darf sich durch eine am gleichen politischen Wohnsitz
-stimmberechtigte Person bei der Stimmabgabe vertreten lassen. Der Vertreter weist
-sich an der Urne durch den Stimmausweis des Vertretenen und durch seinen eigenen aus. Niemand darf mehr als eine Stellvertretung übernehmen.
+Wird die Gemeinde- oder Bezirksbehörde an der Urne gewählt, darf im
+Stimmbüro ausser dem Präsidenten oder der Präsidentin der Behörde und
+im Verhinderungsfall der Stellvertretung kein anderes Behördenmitglied mitwirken.
+4
+
+Art. 6
+
+Öffentliche Bekanntgabe
+
+Abstimmungen sind spätestens eine Woche vor dem Durchführungstag im
+amtlichen Publikationsorgan öffentlich bekannt zu geben.
+1
+
+Die Bekanntgabe umfasst den Gegenstand der Abstimmung, die Öffnungszeiten und Standorte der Urnen sowie die allfällige Bezeichnung der Amtsstelle, wo Stimmen abgegeben werden können, samt den Öffnungszeiten.
+2
+
 Art. 7
+
+Urnen
+
+Am Abstimmungstag ist in jeder durchführenden Körperschaft mindestens
+eine Urne offen zu halten.
 1
 
-Invalide oder andere Personen, die zur persönlichen und zur brieflichen Stimmabgabe dauernd unfähig sind, können ihr Stimmrecht mit Hilfe einer Amtsperson ausüben. Sie setzen sich zu diesem Zwecke spätestens bis zum drittletzten Tag vor
-dem Abstimmungstag mit der Bezirks- bzw. Gemeindekanzlei ihres politischen
-Wohnsitzes in Verbindung.
-
-Stimmabgabe
-Invalider
-
+An mindestens zwei der vier Vortage vor der Abstimmung sind ebenfalls je
+mindestens eine Urne offen zu halten oder die Möglichkeit zu bieten, dass
+Stimmen während mindestens einer Stunde pro Tag verschlossen auf einer
+Amtsstelle abgegeben werden können.
 2
 
-Die Amtsperson ist dem Invaliden bei der Stimmabgabe an der Urne nötigenfalls
-auch beim Ausfüllen der Stimmzettel behilflich. Sie hat jede Beeinflussung des Invaliden zu unterlassen und ist zur völligen Verschwiegenheit über ihre Wahrnehmungen verpflichtet.
-Art. 82
-1
+Es können Wanderurnen eingesetzt werden, am Abstimmungstag aber nur
+zusätzlich zu einer anderen Urne.
+3
 
-Für die am Abstimmungstag nach den örtlichen Verhältnissen in genügender Zahl
-mehrfach aufgestellten Urnen werden die Urnenstunden durch die Bezirks- bzw.
-Gemeindebehörden festgesetzt. Standort und Öffnungszeiten sind jeweils spätestens eine Woche vor der Durchführung öffentlich anzukündigen.
-2
-
-Am Samstag sind die Urnen während mindestens einer Stunde und am Abstimmungssonntag während mindestens zweier Stunden offen zu halten. Am Abstimmungssonntag müssen die Urnen spätestens um 12.00 Uhr geschlossen werden.
-
-1 Neue Fassung (Abs. 3) durch GrRB vom 25. Oktober 1993.
-2 Abgeändert durch GrRB vom 25. Oktober 2004.
-
-Standort und
-Öffnung der Urnen
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+3
 
 160.010
+Art. 8
+
+Kanton Appenzell Innerrhoden
+Öffnungszeiten
+
+Die Urnen sind mindestens je eine Stunde offen zu halten. Wanderurnen
+können weniger lang offen sein.
+1
+
+Die Urnen sind am Abstimmungstag spätestens um 11.30 Uhr zu schliessen.
+2
+
+Art. 9
+
+Aufbewahrung der Urne
+
+Urnen sind zwischen den Einsätzen für die gleiche Abstimmung und nach
+dem letzten Einsatz so zu verschliessen, dass sie weder geöffnet noch weiter benützt werden können.
+1
+
+Die Urnen sind, solange sie nicht benützt werden, an einem sicheren Ort
+aufzubewahren, zu welchem keine unbefugte Person Zutritt hat.
+2
+
+Art. 10
+
+Stimmabgabe
+
+Das Recht zur Stimmabgabe gilt für die Körperschaft, in welcher der politische Wohnsitz liegt; für den politischen Wohnsitz gelten die Vorgaben gemäss Bundesrecht.
+1
+
+Die Stimmberechtigten sind zur Stimmabgabe verpflichtet, soweit nicht ein
+wichtiger Hinderungsgrund besteht.
+2
+
+3
+
+Das Stimmrecht ist persönlich auszuüben.
+
+Bei der Stimmabgabe darf sich jedoch jeder und jede Stimmberechtigte
+durch eine in der gleichen Körperschaft stimmberechtigte Person vertreten
+lassen, wobei niemand mehr als eine Stellvertretung übernehmen darf. Die
+Vertretung weist sich an der Urne mit dem eigenen Stimmrechtsausweis und
+jenem des oder der Vertretenen aus.
+4
+
+Art. 11
+
+Unterstützung
+
+Stimmberechtigte, die aufgrund eines Gebrechens oder aus anderen Gründen ihr Stimmrecht weder an der Urne noch brieflich ausüben können, dürfen sich durch eine Amtsperson unterstützen lassen, wozu sie sich bis zum
+drittletzten Tag vor dem Urnengang bei der die Abstimmung durchführenden
+Körperschaft melden.
+1
+
+Die fragliche Körperschaft bestimmt eine Amtsperson, die bei der Stimmabgabe und nötigenfalls beim Ausfüllen der Stimmzettel behilflich ist.
+2
 
 4
 
-Art. 91
-Überwachung
-der Stimmabgabe
-
-1
-
-Während der Zeit der Stimmabgabe müssen die Urnen von mindestens zwei
-Stimmenzählern, die selbst stimmberechtigt sind, überwacht werden. Sie haben
-insbesondere darauf zu achten, dass nur stimmberechtigte Personen zur gleichen
-Sache nur einmal ihre Stimme abgeben und dass die Urne bei der erstmaligen Öffnung zu Beginn einer Wahl oder Abstimmung leer ist und dass Art. 10 dieser Verordnung eingehalten wird.
-2
-
-Die Stimmenzähler dürfen weder nach dem Inhalt der Stimmzettel forschen noch
-die Stimmenden in der Stimmabgabe beeinflussen oder ihnen beim Ausfüllen der
-Stimmzettel oder beim Einlegen in die Urne behilflich sein.
-Art. 10
-Aufbewahrung
-der Urne
-
-Nach Ablauf jeder Öffnungszeit sind die Urnen so zu verschliessen, dass sie weder
-geöffnet noch weiter benützt werden können. Die Urnen sind, solange sie nicht benützt werden, an einem sicheren Ort aufzubewahren, zu welchem kein Unbefugter
-Zutritt hat.
-Art. 112
-
-Vorzeitige
-Stimmabgabe
-
-Bei sämtlichen Urnenabstimmungen und -wahlen ist den Stimmberechtigten Gelegenheit zu bieten, ihre Stimme schon am Samstag vor dem Abstimmungssonntag
-abgeben zu können. In jeder Gemeinde oder jedem Bezirk ist zu diesem Zweck
-mindestens eine Urne aufzustellen.
-Art. 123
-
-Briefliche
-Stimmabgabe
-
-1
-
-Jeder Stimmberechtigte kann bei einer eidgenössischen Abstimmung oder den
-Nationalratswahlen sowie bei Urnenabstimmungen oder -Wahlen in den Bezirken
-und Gemeinden seine Stimme von einem beliebigen Ort in der Schweiz aus brieflich
-abgeben, sobald er im Besitz des Stimmausweises ist.
-2
-
-Eine brieflich abgegebene Stimme wird gezählt, wenn sie vor dem Urnenschluss
-beim zuständigen Stimmbüro eintrifft.
-Art. 134
-Verfahren bei
-der brieflichen
-Stimmabgabe
-
-Bei der brieflichen Stimmabgabe ist wie folgt vorzugehen:
-– Der ausgefüllte Stimmzettel ist in ein neutrales Couvert zu legen und zu verschliessen.
-
-1 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004 und 21. März 2005.
-2 Abgeändert durch GrRB vom 25. Oktober 2004.
-3 Abgeändert (Abs. 2) durch GrRB vom 11. September 2000.
-4 Abgeändert durch GrRB vom 19. Juni 2000.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-5
-
-–
-–
-
-–
+Kanton Appenzell Innerrhoden
 
 160.010
 
-Es ist die auf dem Stimmausweis enthaltene Erklärung zu unterzeichnen, das
-die Stimmabgabe dem Willen des/der Stimmenden entspricht.
-Das neutrale Couvert mit den Stimmzetteln und der Stimmausweis mit der unterzeichneten Erklärung sind in das Fenstercouvert zu legen, in welchem das
-Abstimmungsmaterial zugestellt wurde.
-Das Fenstercouvert an das Stimmbüro kann unfrankiert an jedem Ort der
-Schweiz der Post übergeben, in den Briefkasten des Stimmbüros eingeworfen
-oder an der Urne abgegeben werden.
-Art. 141
-
-1
-
-Nach Eingang wird geprüft, ob die brieflichen Stimmen rechtmässig abgegeben
-worden sind.
-2
-
-Die Stimm- und Wahlkuverts werden auf der Bezirks- oder Gemeindekanzlei bis
-zur Auszählung aufbewahrt. Eine vorzeitige Öffnung ist nicht gestattet. Das Stimmgeheimnis muss gewahrt bleiben. Für die korrekte Aufbewahrung der Stimmzettel
-sind der Ratschreiber bzw. die Bezirks- oder Gemeindebehörden verantwortlich.
-
-Prüfung und
-Aufbewahrung
-der brieflich abgegebenen
-Stimmen
-
-Art. 15
-1
-
-Mit der Auszählung der Resultate darf erst nach Urnenschluss am Abstimmungssonntag begonnen werden.
-2
-
-Ist ein Unterbruch der Auszählung unvermeidlich, so ist das Zählbüro derart abzuschliessen, dass kein Unbefugter es betreten kann.
-
-Ermittlung
-der
-Ergebnisse
-
-Art. 162
-1
-
-Ueber das Ergebnis einer Abstimmung oder Wahl wird in jedem Stimmbüro ein
-Protokoll erstellt, das Zweck, Datum und Ort der Verhandlung, die Zahl der Stimmberechtigten, der eingegangenen Stimmausweise und Stimmzettel, der leeren, ungültigen und gültigen Stimmen sowie der für einen Kandidaten oder für bzw. gegen
-eine Vorlage abgegebenen gültigen Stimmen angibt.
-2
-
-Die Richtigkeit des Protokolls ist durch die Unterschrift der Mitglieder des Stimmbüros bzw. vom Ratschreiber zu bestätigen.
+Schreibunfähige Stimmberechtigte können die Stimmzettel durch eine
+stimmberechtigte Person ihrer Wahl ausfüllen lassen.
 3
 
-Für die Ermittlung des Wahl- oder Abstimmungsergebnisses fallen die leeren und
-ungültigen Stimmzettel ausser Betracht. Enthält ein Stimmzettel mehr als einmal
-den gleichen Namen, so wird dieser nur einmal gezählt.
+Die Amtsperson oder die zugezogene Person darf die Zettel nur soweit und
+in der Weise ausfüllen, als sie von der stimmberechtigten Person angewiesen ist, hat sich jeglicher Beeinflussung zu enthalten und ist über gemachte
+Wahrnehmungen zu Verschwiegenheit verpflichtet.
+4
 
-1 Abgeändert (Abs. 2) durch GrRB vom 19. Juni 2000.
-2 Bisheriger Abs. 2 gestrichen durch GrRB vom 19. Juni 2000.
+Art. 12
 
-Abstimmungsergebnis
+Überwachung der Stimmabgabe
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Jede Urne und die Stimmabgabe sind während der Öffnungszeit ständig
+von mindestens einem Mitglied des Stimmbüros zu überwachen.
+1
+
+Die Überwachung beinhaltet insbesondere, dass nur einmal gestimmt wird
+und die Urne zu Beginn leer ist sowie nach der Schliessung korrekt verwahrt
+wird.
+2
+
+Die mit der Überwachung betrauten Personen dürfen weder nach dem Inhalt der Stimmzettel forschen noch bei der Stimmabgabe Einfluss nehmen
+oder beim Ausfüllen der Stimmzettel helfen.
+3
+
+Art. 13
+
+Briefliche Stimmabgabe
+
+Jeder und jede Stimmberechtigte kann brieflich stimmen, sobald die Unterlagen eingegangen sind.
+1
+
+Eine brieflich abgegebene Stimme wird gezählt, wenn sie vor dem Urnenschluss beim zuständigen Stimmbüro eintrifft.
+2
+
+Art. 14
+1
+
+Vorgehen bei brieflicher Stimmabgabe
+
+Bei der brieflichen Stimmabgabe ist wie folgt vorzugehen:
+
+a)
+b)
+c)
+
+Die ausgefüllten Stimmzettel sind in ein neutrales Couvert zu legen
+und zu verschliessen.
+Es ist die auf dem Stimmrechtsausweis enthaltene Erklärung zu unterzeichnen, dass die Stimmabgabe dem Willen des oder der Stimmenden entspricht.
+Das neutrale Couvert mit den Stimmzetteln und der Stimmrechtsausweis mit der unterzeichneten Erklärung sind in das Fenstercouvert zu
+legen, in welchem das Abstimmungsmaterial zugestellt wurde.
+
+5
 
 160.010
+d)
+
+Kanton Appenzell Innerrhoden
+
+Das Fenstercouvert kann postalisch zugesandt, in den Briefkasten
+des Stimmbüros eingeworfen oder an der Urne abgegeben werden.
+Bei einer postalischen Zusendung innerhalb der Schweiz ist keine
+Frankatur nötig.
+
+Art. 15
+
+Behandlung brieflicher Stimmen
+
+Die Stimm- und Wahlcouverts werden auf der Bezirks-, Gemeinde- oder
+Ratskanzlei bis zur Auszählung aufbewahrt. Eine vorzeitige Öffnung ist nicht
+gestattet.
+1
+
+Für die korrekte Aufbewahrung der Stimmzettel sind die Bezirks- oder
+Gemeindebehörden und auf kantonaler Ebene der Ratschreiber oder die
+Ratschreiberin verantwortlich.
+2
+
+Art. 16
+
+Ermittlung der Ergebnisse
+
+Mit der Auszählung der Stimmzettel darf erst am Abstimmungstag begonnen werden.
+1
+
+Frühestens drei Tage vor dem Abstimmungstag dürfen in Anwesenheit von
+mindestens zwei Mitgliedern des Wahlbüros Vorbereitungen für die Auszählung getroffen werden, insbesondere:
+2
+
+a)
+b)
+c)
+
+öffnen der brieflich eingegangen Sendungen;
+überprüfen der Stimmrechtsausweise;
+trennen von Stimmrechtsausweisen und Stimmzettelcouverts.
+
+Das Stimmbüro nimmt die Auszählung aller Stimmzettel einheitlich und
+vollständig in einem zentralen Zählbüro vor.
+3
+
+Ist ein Unterbruch der Auszählung unvermeidlich, ist das Zählbüro sicher
+abzuschliessen.
+4
+
+Art. 17
+
+Abstimmungs-ergebnis
+
+Über das Ergebnis der Abstimmung wird in jedem Stimmbüro ein Protokoll
+mit folgenden Daten erstellt:
+1
+
+a)
+b)
+c)
+d)
 
 6
 
-Art. 171
-Ungültige
-Stimmzettel
+Zweck, Datum und Ort der Abstimmung;
+Zahl der Stimmberechtigten;
+Zahl der eingegangenen Stimmzettel;
+Zahl der leeren und ungültigen Stimmen;
 
+Kanton Appenzell Innerrhoden
+e)
+
+160.010
+
+Zahl der gültigen Stimmzettel, geordnet nach Kandidaten und Kandidatinnen oder nach Zustimmung und Ablehnung einer Vorlage.
+
+Für die Ermittlung des Abstimmungsergebnisses fallen die leeren und ungültigen Stimmzettel ausser Betracht.
+2
+
+Die Richtigkeit des Protokolls ist durch die Unterschrift des Präsidenten
+oder der Präsidentin und des Sekretärs oder der Sekretärin des Stimmbüros
+und im Falle der Auslandschweizer durch den Ratschreiber oder die Ratschreiberin zu bestätigen.
+3
+
+Art. 18
 1
 
 Stimmzettel sind ungültig, wenn sie
@@ -338,248 +401,289 @@ a)
 b)
 c)
 d)
+2
+
+Ungültige Stimmzettel
 
 nicht amtlich sind;
 anders als handschriftlich ausgefüllt sind;
-den Willen des Stimmenden nicht eindeutig erkennen lassen;
-ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten.
-
-2
+den Willen der stimmenden Person nicht eindeutig erkennen lassen;
+zusätzliche Anmerkungen oder Zeichen enthalten.
 
 Brieflich abgegebene Stimmzettel sind zusätzlich ungültig, wenn
-a) das Zustellkuvert dem Stimmbüro nach Urnenschluss übergeben worden ist;
-b) sich Stimmzettel mit anderen, nicht gleichlautenden Stimmzetteln der gleichen
-Abstimmung im gleichen Kuvert befinden; von mehreren gleichlautenden
-Stimmzetteln ist nur einer gültig;
-c) die Erklärung, dass die Stimmabgabe dem Willen des Stimmenden entspricht,
-nicht unterzeichnet ist.
-II. Eidgenössische Abstimmungen und Nationalratswahlen
-Art. 18
-Publikation
 
-Die eidgenössischen Abstimmungen und die Nationalratswahlen sind mindestens
-eine Woche vor dem Abstimmungstag durch Veröffentlichung im amtlichen Publikationsorgan unter Angabe der zeitlichen Öffnung der Wahlurnen bekannt zu geben.
+a)
+b)
+c)
+
+sie nach Urnenschluss beim Stimmbüro eingetroffen sind;
+sich Stimmzettel mit anderen, nicht gleichlautenden Stimmzetteln der
+gleichen Abstimmung im gleichen Couvert befinden;
+die Erklärung, dass die Stimmabgabe dem Willen der stimmenden
+Person entspricht, nicht unterzeichnet ist.
+
 Art. 19
 
-Zählbüro
+Gleichlautende Stimmzettel und Namen
 
+Von mehreren gleichlautenden Stimmzetteln in einem Abstimmungscouvert
+ist nur einer gültig.
 1
 
-Die kantonale Ratskanzlei nimmt die Aufgaben eines kantonalen Zählbüros wahr.
-
+Enthält ein Stimmzettel mehr als einmal den gleichen Namen, wird die
+Stimme nur einmal gezählt.
 2
 
-Das kantonale Zählbüro beaufsichtigt unter der Leitung des Ratschreibers die
-Durchführung der eidgenössischen Abstimmungen sowie der Nationalratswahlen
-und trifft die von Bundesrecht wegen erforderlichen Massnahmen.
+II. Eidgenössische Abstimmungen und Wahlen
 Art. 20
-Zustellung der
-Abstimmungsvorlagen und
-Stimmzettel
 
+Zustellung der Unterlagen
+
+Die Bezirke stellen den Stimmrechtsausweis und die Abstimmungsunterlagen spätestens drei Wochen vor dem Abstimmungstag zu.
 1
 
-Durch das Bezirkshauptmannamt wird vor jeder eidgenössischen Abstimmung oder Nationalratswahl allen Stimmberechtigten des betreffenden Bezirkes mindestens drei Wochen vor dem Abstimmungstag anhand des Stimmregisters nebst dem
-Stimmzettel ein auf den Namen lautendes Stimmkuvert zugestellt, welches der
-Stimmende, ehe und bevor er den Stimmzettel in die Urne legen kann, als Ausweis
-der Stimmberechtigung abzugeben hat.
-2
-
-Im übrigen gelten für die Abgabe der Abstimmungsvorlagen und Stimmzettel sowie
-der Stimmrechtsausweise die Bestimmungen des Bundesrechtes.
-
-1 Abgeändert (Abs. 2 lit. b) und angefügt (Abs. 2 lit. d) durch GrRB vom 19. Juni 2000. Aufgehoben
-(Abs. 2 lit. a) durch GrRB vom 11. September 2000.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
 160.010
 
-Art. 21
-1
+Kanton Appenzell Innerrhoden
 
-Nach Ablauf der zur Abgabe der Stimmzettel anberaumten Zeit, werden die Urnen
-versiegelt und pro Urne ein Protokoll aufgenommen, welches Zweck, Datum und
-Ort der Verhandlung, die Zahl der abgegebenen Stimmrechtsausweise sowie die
-Unterschriften der für die jeweilige Urne zuständigen Stimmenzähler enthalten
-muss.
-
-Übermittlung der
-Resultate
-
+Für die Auslandschweizer und Auslandschweizerinnen besorgt die Ratskanzlei den Versand.
 2
 
-Das regierende Hauptmannamt bezeichnet vor jeder Wahl oder Abstimmung den
-Ort, wohin sofort nach der Abstimmung sämtliche Urnen des betreffenden Bezirkes
-zu bringen sind. Dort sind vom Stimmbüro des Bezirkes, welches vom Bezirksrat
-bestimmt wird, die Stimmkarten und Protokolle der einzelnen Abstimmungslokalitäten entgegenzunehmen und zu prüfen, die Urnen zu öffnen und die Zählung vorzunehmen.
-3
+Art. 21
 
-Die Resultate der eidgenössischen Abstimmungen sowie der Nationalratswahlen
-sind so rasch wie möglich telefonisch oder telegrafisch der kantonalen Ratskanzlei
-zu melden.
-4
+Übermittlung der Resultate
 
-Zusätzlich muss in jedem Bezirk ein Protokoll gemäss Art. 16 dieser Verordnung
-erstellt werden und noch am Abstimmungstag an die kantonale Ratskanzlei zuhanden der Standeskommission gesandt werden.
-5
+Die Resultate der eidgenössischen Abstimmungen sowie der Nationalratswahlen sind unverzüglich der Ratskanzlei zu melden. Die Meldung ist stets
+mit zwei der von der Ratskanzlei im Voraus festgelegten Kommunikationsmittel vorzunehmen.
+1
 
-Oberegg hat nur telefonisch oder telegrafisch das Resultat zur Kenntnis zu bringen. Am folgenden Tag sind sämtliche Stimmzettel (bei Oberegg unter Beischluss
-des Protokolls) an die Ratskanzlei abzuliefern.
-III. Wahl der Eidgenössischen Geschworenen
-Art. 221
+Am Tag nach der Abstimmung sind sämtliche Stimmzettel samt den Protokollen der Ratskanzlei abzuliefern.
+2
 
-IV. Urnenabstimmungen in den Bezirken und Gemeinden
-Art. 23
-Den Bezirken und Gemeinden steht es frei, die Urnenabstimmung für Sachfragen
-und Wahlen einzuführen. Wenn ein Gemeindereglement es vorsieht, kann durch
-Gemeindeversammlungsbeschluss eine einzelne Sachfrage oder Wahl der Urnenabstimmung unterstellt werden. Die Einführung eines solchen Gemeindereglementes sowie der Entscheid über die Einführung der Urnenabstimmung hat geheim und
-nach den Bestimmungen über die «Urnenabstimmungen in den Bezirken und Gemeinden» zu erfolgen.
-
-1 Aufgehoben durch GrRB vom 23. Juni 2003.
+III. Abstimmungen in den Bezirken und Gemeinden
+Art. 22
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Den Bezirken und Gemeinden steht es frei, die Urnenabstimmung für
+Sachfragen und Wahlen einzuführen. Die Einführung der Urnenabstimmung
+ist an der Urne vorzunehmen.
+1
 
-160.010
+Das Gemeindereglement kann vorsehen, dass eine einzelne Sachfrage
+oder Wahl durch einen geheimen Gemeindeversammlungsbeschluss der Urnenabstimmung unterstellt werden kann.
+2
+
+Die Kirch- oder Schulgemeindebehörde kann die Durchführung von Urnengängen im Rahmen einer hierfür abzuschliessenden Vereinbarung einem
+Bezirk übertragen.
+3
+
+Art. 23
+
+Vorbereitung der Abstimmungen
+
+Die Abstimmungsunterlagen und der Stimmrechtsausweis sind spätestens
+drei Wochen vor dem Urnengang zuzustellen. Die Standeskommission kann
+auf begründetes Gesuch eine kürzere Frist bewilligen.
+1
+
+Der amtliche Stimmzettel enthält die Bezeichnung „Stimmzettel“, die Bezeichnung der Körperschaft sowie die notwendigen Angaben über das Geschäft. Bei Wahlen enthält er für jede Einzelwahl eine Linie, bei Sachabstimmungen die Abstimmungsfrage und eine Linie für die Beantwortung.
+2
 
 8
 
+Kanton Appenzell Innerrhoden
 Art. 24
-Vorbereitung der
-Abstimmungen
-und Wahlen
-
-1
-
-Die Urnenabstimmungen sind mindestens eine Woche vor der Durchführung öffentlich anzukündigen.
-2
-
-Jedem Stimmberechtigten werden spätestens drei Wochen vor dem Urnengang
-die Abstimmungsvorlagen und der Stimmausweis sowie die gedruckten Stimmzettel
-von der Gemeinde bzw. dem Bezirk zugestellt. Die Standeskommission kann auf
-begründetes Gesuch eine kürzere Frist bewilligen.
-3
-
-Der amtliche Stimmzettel enthält die Bezeichnung «Stimmzettel», den Gegenstand
-und das Datum der Abstimmung. Bei Wahlen enthält er ausserdem für jede Einzelwahl eine Linie und bei Sachabstimmungen die Abstimmungsfrage und den Raum
-zu deren Beantwortung.
-Art. 25
-Stimmabgabe
-
-Die Stimmberechtigten sind zur Stimmabgabe verpflichtet, sofern sie nicht durch
-wichtige Gründe daran verhindert sind.
-Art. 26
-
-Stimmbüro
-
-Zur Überwachung der Urnen und zur Ermittlung des Abstimmungsergebnisses bestellt die Gemeinde bzw. der Bezirk ein Stimmbüro. Dieses besteht aus den von der
-zuständigen Gemeinde- oder Bezirksbehörde ernannten Stimmenzählern, die selbst
-in Gemeindeangelegenheiten stimmberechtigt sein müssen, dem Vorsitzenden der
-Gemeinde- bzw. Bezirksbehörde als Präsident und einem von den Gemeinde- oder
-Bezirksbehörden bestellten Sekretär. Andere Mitglieder der Gemeinde- oder Bezirksbehörden sind nicht in das Stimmbüro wählbar. In eigenen Angelegenheiten
-dürfen die Angehörigen der Stimmbüros nicht ihres Amtes walten.
-Art. 27
-
-Erforderliches
-Mehr
-
-1
-
-Bei Sachabstimmungen und im ersten Wahlgang gilt das einfache Mehr. Es ist
-erreicht, wenn ein Kandidat oder eine Vorlage von den eingegangenen Stimmzetteln nach Abzug der leeren und ungültigen mehr als die Hälfte auf sich vereinigt.
-2
-
-Für die Feststellung der Ungültigkeit ist Art. 17 dieser Verordnung massgebend.
-Ungültig sind ferner Wahlzettel, die Namen verschiedener Kandidaten enthalten,
-obwohl nur ein Kandidat zu wählen ist.
-Art. 28
-Zweiter Wahlgang – relatives
-Mehr
-
-Wird das einfache Mehr nicht von allen Kandidaten erreicht, so findet frühestens in
-einer Woche ein zweiter Wahlgang statt, bei welchem das relative Mehr gilt und die
-Kandidaten mit den höchsten Stimmenzahlen als gewählt erklärt werden.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-9
 
 160.010
 
-Art. 291
+Erforderliches Mehr
+
+Bei Sachabstimmungen und in ersten Wahlgängen gilt das einfache Mehr.
+Es ist erreicht, wenn ein Kandidat oder eine Kandidatin oder eine Vorlage
+von den eingegangenen Stimmzetteln, abzüglich der leeren, ungültigen und
+nicht mitgezählten Zettel, mehr als die Hälfte auf sich vereint.
 1
 
-Wird jemand in verschiedene Beamtungen gewählt, die sich gegenseitig ausschliessen, so hat sich der Betroffene innert drei Tagen für das eine oder andere
-Amt zu entscheiden.
-
-Nachwahl
-
+In zweiten Wahlgängen gilt das relative Mehr. Gewählt sind die Person
+oder die Personen mit den höchsten Stimmenzahlen. Erreichen mehrere
+Personen das gleiche zur Wahl berechtigende Resultat und können sie nicht
+alle als gewählt bezeichnet werden, entscheidet das vom Präsidenten oder
+von der Präsidentin des Stimmbüros zu ziehende Los.
 2
 
-Eine gewählte, dem Amtszwang nicht mehr unterstehende Person kann innert gleicher Frist die Nichtannahme der Wahl erklären. Im Falle einer Wiederwahl kann
-diese nicht abgelehnt werden, wenn nicht spätestens 60 Tage vor der Wahl der
-Rücktritt schriftlich erklärt worden ist.
+Zweite Wahlgänge sind umgehend öffentlich auszuschreiben und finden
+frühestens eine Woche nach dem ersten Wahlgang statt.
 3
 
-Bleibt eine Beamtung wegen Nichtannahme einer Wahl oder aus anderen Gründen
-unbesetzt, hat eine Nachwahl stattzufinden. Dabei gilt im ersten Wahlgang das einfache, im zweiten das relative Mehr.
-Art. 29a2
-Für die durch Urnenwahl gewählten Exekutivbehörden gelten die Bestimmungen
-von Art. 30 Abs. 10 der Kantonsverfassung sinngemäss.
+Art. 25
 
-Einschränkung
-für Wählbarkeit
+Besonderheiten für Wahlen
 
-Art. 303
-Im Falle einer Wahl entscheidet bei Stimmengleichheit das Los.
-
-Stimmengleichheit
-
-Art. 31
-Die Ergebnisse der Urnenabstimmungen werden von den Gemeinde- bzw. den Bezirksbehörden in angemessener Weise bekannt gegeben. Jedem Gewählten ist von
-der Wahl schriftlich Kenntnis zu geben.
-
-Veröffentlichung
-
-Art. 324
+Enthält ein Gemeindereglement für Behörden, Kommissionen und Abordnungen eine Amtsdauer, die höchstens vier Jahre umfassen darf, werden in
+Zwischenjahren nur allfällige Ersatzwahlen vorgenommen.
 1
 
-An der Urne genehmigte Reglemente unterliegen der Genehmigung der Standeskommission.
+Wird jemand in verschiedene Ämter gewählt, die sich gegenseitig ausschliessen, hat sich der oder die Betroffene innert dreier Tage für ein Amt zu
+entscheiden. Für die durch Urnenwahl gewählten Exekutivbehörden gelten
+die Unvereinbarkeitsregeln für die Standeskommission gemäss Kantonsverfassung sinngemäss.
+2
+
+Eine gewählte, dem Amtszwang nicht mehr unterstehende Person kann innert gleicher Frist die Nichtannahme der Wahl erklären. Im Falle einer Wiederwahl gilt dieses Ablehnungsrecht nur, wenn spätestens 60 Tage vor der
+Wahl der Rücktritt schriftlich erklärt worden ist.
+3
+
+Art. 26
+
+Nach- und Ersatzwahl
+
+Bleibt ein Amt wegen Nichtannahme einer Wahl oder aus anderen Gründen unbesetzt, hat eine Nachwahl stattzufinden.
+1
+
+Wird ein Amt während des Amtsjahres frei, ist so bald als möglich eine
+Ersatzwahl durchzuführen. Aus wichtigen Gründen kann die Ersatzwahl ausnahmsweise mit Bewilligung der Standeskommission aufgeschoben werden,
+höchstens aber bis zur nächsten ordentlichen Wahl.
+2
+
+9
+
+160.010
+Art. 27
+
+Kanton Appenzell Innerrhoden
+Veröffentlichung
+
+Die Ergebnisse der Urnenabstimmungen sind in angemessener Weise bekannt zu geben. Gewählten ist von der Wahl umgehend schriftlich Kenntnis
+zu geben.
+1
+
+Art. 28
+
+Reglemente
+
+An der Urne genehmigte Reglemente unterliegen der Genehmigung der
+Standeskommission.
+1
+
 2
 
 Sie sind der Standeskommission vorgängig zur Vorprüfung vorzulegen.
 
-1 Abgeändert (Abs. 2) und eingefügt (Abs. 3) durch Verordnung über die Landsgemeinde und die
-Gemeindeversammlungen vom 1. Dezember 2014.
-2 Eingefügt durch GrRB vom 18. November 2002.
-3 Abgeändert durch Verordnung über die Landsgemeinde und die Gemeindeversammlungen vom
-1. Dezember 2014.
-4 Aufgehoben durch GrRB vom 25. Oktober 2004. Eingefügt durch Verordnung über die Landsgemeinde und die Gemeindeversammlungen vom 1. Dezember 2014.
+IV. Schlussbestimmungen
+Art. 29
 
-Reglemente
+Änderung bestehenden Rechts
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Die Verordnung über die Landsgemeinde und die Gemeindeversammlung
+vom 1. Dezember 2014 wird geändert:
+1
 
-160.010
+1.
+2.
+
+3.
+
+4.
 
 10
 
-V. Schlussbestimmung
+Der Verordnungstitel erhält die Abkürzung VLGV.
+Art. 3 Abs. 2 lautet neu, Abs. 3 und 4 werden eingefügt:
+2
+In einer Kirchgemeinde wohnende Ausländer mit Niederlassungsbewilligung können gemäss Kirchgemeindereglement
+für Kirchgemeindegeschäfte als stimmberechtigt erklärt werden.
+3
+Die Stimmberechtigung beginnt nach erfolgter Eintragung in
+das örtliche Stimmregister.
+4
+In ein durch Volkswahl besetztes Amt gewählt werden und ein
+solches Amt ausüben kann nur, wer in der entsprechenden
+Körperschaft das Stimmrecht hat.
+Art. 7 Abs. 3 lautet neu:
+3
+Gilt eine bisherige Person als vorgeschlagen, und gibt es keine weiteren Vorschläge, ist sie gewählt; bei der Wahl des regierenden Landammanns und des Ständerates wird immer
+ausgemehrt.
+Art. 11 Abs. 2 lautet neu, Abs. 4 und 5 werden eingefügt:
+2
+Änderungsanträge sind nicht möglich, ausser bei der Festlegung von Steuerfüssen und -sätzen.
 
-Art. 331
-Art. 34
+Kanton Appenzell Innerrhoden
+4
+5
+
+Art. 30
+
+160.010
+
+Rückweisungsanträge sind mit einem Auftrag zu verbinden.
+Über sie kann sofort, im Verlauf der Aussprache oder nach
+dieser abgestimmt werden.
+Wird ein Rückweisungsantrag angenommen, ist die Behandlung des Geschäftes beendet; wird er abgelehnt, ist je nach
+gewähltem Abstimmungszeitpunkt die Aussprache fortzuführen, oder es ist die Sachabstimmung durchzuführen.
+Aufhebung bestehenden Rechts
+
+Die Verordnung über die politischen Rechte vom 11. Juni 1979 wird aufgehoben.
+1
+
+Art. 31
+Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch den
+Bundesrat am 1. Januar 2018 in Kraft.
+1
+
+11
+
+160.010
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
 Inkrafttreten
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem Vorbehalt
-der Genehmigung durch den Bundesrat in Kraft.
-Vom Bundesrat genehmigt:
-am 4. September 1979.
-Revision vom 11. März 1991 am 22. Mai 1991.
-Revision vom 25. Oktober 1993 am 30. November 1993.
-Revisionen vom 19. Juni und 11. September 2000 am 13. Oktober 2000.
-Revisionen vom 25. Oktober 2004 und 21. März 2005 am 30. März 2005.
-Revision vom 1. Dezember 2014 am 6. März 2015.
+Element
 
-1 Aufgehoben durch GrRB vom 23. Juni 2003.
+Änderung
+
+cGS Publikation
+
+23.10.2017
+
+01.01.2018
+
+Erlass
+
+Erstfassung
+
+-
+
+12
+
+160.010
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+23.10.2017
+
+01.01.2018
+
+Erstfassung
+
+-
+
+13
