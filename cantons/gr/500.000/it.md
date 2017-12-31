@@ -1,398 +1,271 @@
 ---
 jurisdiction: "GR"
 number: "500.000"
-title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
+title: "Gesetz zum Schutz der Gesundheit im Kanton Graubünden"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/45932/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45939/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
 
 500.000
 
-Legge sull'igiene pubblica del Cantone dei Grigioni (Legge
-sull'igiene pubblica)
-del 2 dicembre 1984 (stato 1 gennaio 2017)
+Legge sulla tutela della salute nel Cantone dei Grigioni
+(Legge sanitaria)
+del 2 settembre 2016 (stato 1 gennaio 2018)
 
-accettata dal Popolo il 2 dicembre 19841)
+Il Gran Consiglio del Cantone dei Grigioni1),
+visti gli art. 87 e 31 cpv. 1 della Costituzione cantonale2),
+visto il messaggio del Governo del 17 maggio 20163),
+decide:
 
-1. Generalità
+1. Disposizioni generali
 Art. 1
-Sfera di validità e scopo
+Scopo e oggetto
 1
-La presente legge regola l'igiene pubblica e ha per scopo la tutela, il mantenimento
-e la promozione della salute della popolazione.
-Art. 1a *
-Parificazione dei sessi
-1
-Le designazioni di persone, funzioni e professioni contenute nella presente legge si
-riferiscono ad entrambi i sessi, per quanto non risulti altrimenti dal senso della legge.
-Art. 2
-Autoresponsabilità
-1
-L'igiene pubblica non dispensa il singolo cittadino dalla responsabilità per la propria salute.
-Art. 3
-Principi di trattamento
-1
-La visita e il trattamento dei pazienti devono conformarsi ai principi riconosciuti
-della scienza, dell'etica e dell'economicità.
-
-2. Organizzazione e competenza
-Art. 4 *
+La presente legge ha lo scopo di tutelare e di promuovere la salute della popolazione tramite misure di polizia sanitaria e misure di promozione della salute e di pre venzione.
+2
+A tale scopo disciplina segnatamente:
+a)
+le competenze e i compiti del Cantone e dei comuni;
+b)
+le misure di promozione della salute e di prevenzione;
+c)
+le attività e le aziende soggette ad autorizzazione nel settore sanitario;
+d)
+le attività nel settore sanitario non ammesse senza autorizzazione;
+e)
+i diritti e gli obblighi dei professionisti della salute e delle aziende del settore
+sanitario;
+f)
+il servizio di picchetto dei medici e dei dentisti;
+g)
+i diritti e i doveri dei pazienti;
+h)
+la lotta contro le malattie trasmissibili dell'essere umano;
+i)
+le sepolture;
+j)
+le misure di polizia sanitaria e l'amministrazione della giustizia.
 
 1)
+2)
+3)
 
-…
-
-M 12 set. 1983, 143; PGC 1983/84, 368, 1a lettura e PGC 1984/85, 6, 2a lettura
+PGC 2016/2017, 47
+CSC 110.100
+pagina 109
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 500.000
-Art. 5
-
-Cantone
-1. Governo
+Art. 2
+Responsabilità individuale
 1
-Il Governo esercita la vigilanza sull'igiene pubblica. *
-2
-…*
-3
-Il Governo nei limiti delle proprie competenze può concludere con altri Cantoni
-delle convenzioni di diritto amministrativo.
-Art. 6 *
-2. Dipartimento
+Ogni abitante è responsabile per l'assunzione di uno stile di vita che favorisce la salute. Il settore sanitario pubblico non esonera da questa responsabilità.
+Art. 3
+Principi di trattamento
 1
-Il Dipartimento competente attua gli atti normativi nell'ambito dell'igiene pubblica
-e prende i necessari provvedimenti e le necessarie decisioni di polizia sanitaria, per
-quanto questi compiti non siano esplicitamente affidati ad altre autorità o uffici.
-2
-…
-3
-…
-Art. 6a *
-3. Ufficio
+La visita e il trattamento dei pazienti devono conformarsi ai principi riconosciuti
+della scienza, dell'etica, dell'economicità e della parità di trattamento.
+Art. 4
+Definizioni
 1
-L'Ufficio competente:
-a) * vigila sugli ospedali, le case per partorienti e gli stabilimenti termali, le offerte
-di servizi stazionari per la cura e l'assistenza di pazienti lungodegenti e persone anziane, le istituzioni della cura e dell'assistenza a domicilio, gli istituti di
-medicina, i laboratori, nonché sulle persone che esercitano professioni nel settore dell'igiene pubblica;
+I termini utilizzati nella presente legge significano:
+a)
+salute: stato di benessere fisico e psichico;
 b)
-rilascia e ritira le autorizzazioni di polizia sanitaria;
+professionista della salute: persona che fornisce prestazioni mediche, di cura,
+terapeutiche o di prevenzione a diretto contatto con i pazienti e che dispone
+della formazione necessaria;
 c)
-dispone il sequestro e la distruzione di prodotti, oggetti, componenti, piante,
-apparecchiature o sostanze pericolose per la salute;
+titolare dell'autorizzazione: persona in possesso di un'autorizzazione per l'esercizio della professione rispettivamente proprietario o ente responsabile con
+autorizzazione d'esercizio;
 d)
-dispone la chiusura e la liquidazione di studi o esercizi;
+paziente: persona malata, ferita, bisognosa di cure o sana che fa ricorso a pre stazioni di un professionista della salute o di un'azienda del settore sanitario;
 e)
-svolge le procedure penali di polizia sanitaria;
-f) * può comunicare i dati necessari alla protezione della salute pubblica agli uffici
-incaricati della gestione di registri nazionali delle persone che esercitano una
-professione del settore sanitario;
-g) * decide la revoca dell'autorizzazione per la gestione di una farmacia privata rispettivamente il diritto alla consegna di medicamenti conformemente all'articolo 36 capoverso 3.
-Art. 7 *
-4. Commissioni
+ausiliario: persona che nel quadro della propria attività presso un professionista della salute o un'azienda del settore sanitario può venire a conoscenza di
+dati personali;
+f)
+familiari: coniugi, partner, parenti e affini in linea diretta, fidanzati, fratelli o
+sorelle e i rispettivi coniugi o partner, fratelli o sorelle del coniuge o del part ner, genitori adottivi, fratelli adottivi, figli adottivi, genitori affilianti e figli affiliati, nonché persone che vivono nella stessa economia domestica.
+
+2. Competenze
+Art. 5
+Cantone
 1
-Per l'evasione di questioni relative all'igiene pubblica il Governo può istituire delle
-commissioni.
-2
-…
-3
-…
-Art. 8 *
+Il Cantone è competente per:
+a)
+la promozione della salute e la prevenzione, nella misura in cui la presente
+legge lo definisca competente a questo riguardo;
+b)
+la consulenza alle madri e ai padri;
+c)
+la vigilanza sulle aziende e sui professionisti della salute soggetti all'obbligo
+di autorizzazione;
+d)
+il rilascio e la revoca di autorizzazioni di polizia sanitaria;
+e)
+lo svolgimento di procedimenti disciplinari e penali;
+f)
+la disposizione di misure di polizia sanitaria;
 
 2
-
-…
 
 500.000
-Art. 9
-5. Medici delegati *
-1
-I medici delegati e i loro supplenti vengono nominati in servizio parziale per la durata di quattro anni dal Governo. Essi sono gli organi di vigilanza ed esecuzione della polizia sanitaria del Dipartimento e svolgono compiti di medicina legale e altri
-compiti d'ufficio. *
+g)
+
+la comunicazione di dati necessari alla tutela della salute pubblica a servizi ai
+quali è affidata la gestione di registri nazionali di persone che esercitano
+un'attività soggetta all'obbligo di autorizzazione o di registri nazionali di
+aziende;
+h)
+l'esecuzione della legge federale per la lotta contro le malattie trasmissibili
+dell'essere umano (legge sulle epidemie).
 2
-Ogni medico esercitante nel Cantone può essere obbligato ad assumersi compiti
-d'ufficio, se occorrono specifiche conoscenze professionali oppure se il medico delegato o il suo sostituto deve ricusarsi oppure non è disponibile. *
-3
-Il Governo regola mediante un'ordinanza i diritti e i doveri dei medici delegati. *
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12
-Comuni e loro compiti
+Per adempiere ai suoi compiti il Cantone è autorizzato a prendere visione del registro centrale delle persone.
+Art. 6
+Comuni
 1
-I comuni sono competenti per la cura pubblica della salute e per la polizia sanitaria
-locali nonché per i compiti che sono loro affidati dalle leggi federali e cantonali.
+I comuni sono competenti per la tutela della salute della popolazione, per quanto
+questo compito non sia attribuito al Cantone.
 2
-Essi sorvegliano in modo particolare l'igiene dell'ambiente e degli alloggi, adottano
-misure contro pregiudizi che minacciano e danneggiano generalmente la salute, attendono ai cimiteri e alle sepolture e provvedono alle offerte di servizi stazionari per
-la cura e l'assistenza di pazienti lungodegenti e persone anziane, alla cura e all'assistenza a domicilio, al servizio medico e dentistico nelle scuole. *
-3
-I comuni possono affidare questi compiti anche a istituzioni pubbliche o private
-adatte nonché a privati oppure assolverli nell'ambito di corporazioni di comuni.
-
-3. Promozione della salute e prevenzione *
-Art. 13
-
-Competenza
-1. Cantone
-1
-Nell'ambito della promozione della salute e della prevenzione il Cantone è competente per: *
+Sono competenti in particolare per:
 a)
-compiti sovracomunali;
+la promozione della salute e la prevenzione;
 b)
-il sostegno specialistico ai comuni;
-c) * il coordinamento delle attività dei comuni;
-d) * la consulenza gratuita alle madri e ai padri nella cura e nell'assistenza di lat tanti e bambini piccoli.
-2
-Esso può delegare singoli compiti a terzi. *
+la polizia sanitaria locale;
+c)
+lo svolgimento di procedimenti penali;
+d)
+la disposizione di misure contro pregiudizi che mettono a rischio o nuocciono
+alla salute della loro popolazione;
+e)
+la sorveglianza dell'igiene ambientale e degli alloggi;
+f)
+il servizio medico scolastico e il servizio dentistico scolastico;
+g)
+la prevenzione e la lotta contro malattie trasmissibili dell'essere umano;
+h)
+le sepolture.
 3
-Il Cantone può concedere sussidi: *
+In occasione di manifestazioni che presentano un elevato rischio per l'incolumità e
+per la vita dei partecipanti o del pubblico, i comuni devono provvedere affinché venga allestito e attuato un adeguato piano per il servizio sanitario.
+
+3. Promozione della salute e prevenzione
+Art. 7
+Competenza
+1
+Il Cantone è competente per:
+a)
+campagne e programmi di portata cantonale;
+b)
+compiti sovracomunali;
+c)
+il sostegno specialistico ai comuni;
+d)
+la consulenza gratuita alle madri e ai padri oppure alle persone esercitanti
+l'autorità parentale nell'assistenza a lattanti e bambini piccoli;
+e)
+il coordinamento delle attività dei comuni.
+2
+Esso può concedere contributi:
 a)
 a progetti di promozione della salute e di prevenzione;
 b)
 per il rilevamento di basi concernenti lo stato di salute della popolazione;
+c)
+a organizzazioni che offrono un contributo importante alla promozione della
+salute della popolazione o alla prevenzione.
+
 3
 
 500.000
-c)
-
-a istituzioni che offrono un contributo importante alla promozione della salute
-della popolazione o alla prevenzione.
-
-Art. 14 *
-2. Comuni
+Art. 8
+Tabacco
 1
-I comuni sono competenti in particolare per:
-a)
-la promozione della salute della propria popolazione e la prevenzione;
-b)
-l'informazione della popolazione su abitudini e condizioni di vita favorevoli
-alla salute.
-Art. 15
-Alcol e tabacco
-1
-La pubblicità per prodotti alcolici con una gradazione di oltre il 20 percento in volume, nonché per il tabacco e i suoi derivati è vietata: *
+La pubblicità per tabacco e prodotti del tabacco è vietata:
 a)
 su, al di sopra o lungo strade e piazze pubbliche;
 b)
 su fondi privati visibili da strade e piazze pubbliche;
 c)
-presso o dentro edifici pubblici di proprietà di corporazioni di diritto pubblico
-o di istituzioni indipendenti.
+davanti o all'interno di edifici pubblici di proprietà di corporazioni di diritto
+pubblico o di istituzioni indipendenti.
 2
-Il tabacco e i suoi derivati non possono: *
+Il tabacco e i prodotti del tabacco non possono:
 a)
 essere venduti ai minori di 16 anni;
 b)
 essere consegnati a scopi pubblicitari ai minori di 16 anni;
 c)
-essere venduti tramite automatici accessibili a chiunque.
+essere venduti tramite distributori automatici accessibili al pubblico.
 3
-I comuni provvedono al rispetto delle limitazioni alla pubblicità per l'alcol e per i
-derivati del tabacco, nonché delle limitazioni alla consegna e alla vendita di tabacco
-e dei suoi derivati. *
-Art. 15a *
+I comuni provvedono al rispetto delle limitazioni alla pubblicità per i prodotti del
+tabacco, nonché delle limitazioni alla consegna e alla vendita di tabacco e prodotti
+del tabacco.
+Art. 9
 Protezione dei non fumatori
 1
-È vietato fumare:
-a)
-negli spazi chiusi accessibili al pubblico, salvo che ciò avvenga in appositi
-spazi separati per fumatori;
-b)
-all'interno e all'esterno di aree scolastiche e impianti sportivi scolastici, nonché di centri di incontro e assistenza per bambini e adolescenti.
+È vietato fumare all'interno e all'esterno di aree scolastiche e impianti sportivi scolastici, nonché di centri di incontro e assistenza per bambini e adolescenti.
 2
-I comuni possono abrogare il divieto di fumo secondo il capoverso 1 lettera b, in
-luoghi definiti all'aperto, per manifestazioni ed eventi che si rivolgono prevalente mente ad adulti e in scuole con un'offerta di formazione esclusivamente post-obbligatoria. *
-Art. 15b *
-Coltivazione di canapa
-1
-È vietata la coltivazione di varietà di canapa adatte al consumo quale sostanza stupefacente.
-2
-Il Governo può prevedere eccezioni in casi fondati.
-
-4
-
-500.000
-4. Istituzioni della cura della salute
-Art. 16
-Ospedali, case per partorienti e stabilimenti termali *
-1
-Sono considerati ospedali, case per partorienti e stabilimenti termali tutte le istituzioni dirette da medici destinate ad accogliere, visitare, trattare o curare ammalati o
-feriti oppure all'assistenza ai parti. *
-2
-…*
-Art. 17 *
-
-…
-
-Art. 18 *
-
-…
-
-Art. 19 *
-Pronto soccorso
-1
-Gli ospedali sono obbligati ad accogliere 24 ore su 24 malati e feriti anche senza
-ordine del medico.
-Art. 19bis *
-
-…
-
-Art. 20
-Diritti del paziente
-1
-I pazienti hanno diritto all'assistenza da parte del medico e del personale curante. E'
-garantito il diritto alla protezione della loro personalità.
-2
-Essi hanno diritto di essere informati in modo opportuno e adeguato dal medico curante circa lo stato patologico, il significato terapeutico delle misure previste e le
-prospettive di guarigione.
+Limitatamente a luoghi definiti all'aperto, i comuni possono abrogare il divieto di
+fumo secondo il capoverso 1 in occasione di manifestazioni ed eventi che si rivolgono prevalentemente ad adulti nonché in scuole con un'offerta di formazione esclusivamente post-obbligatoria.
 3
-Essi hanno diritto a un'adeguata assistenza spirituale ospedaliera. *
-4
-I malati incurabili e le persone in fin di vita hanno diritto a una cura e un accompagnamento adeguati. *
-Art. 21
-Autopsia
-1
-Su pazienti deceduti in un ospedale o in una clinica può essere praticata un'autop sia. Si rinuncia all'autopsia se il paziente o in sua vece i familiari prossimi vi si sono
-opposti.
-2
-Restano riservate speciali disposizioni del Dipartimento e del medico cantonale in
-caso di sospetto di malattia trasmissibile nonché l'autopsia secondo le norme della
-legge sulla giustizia penale1) e dei suoi atti legislativi accessori.
-Art. 22 *
+Le strutture per fumatori conformemente all'articolo 3 della legge federale concernente la protezione contro il fumo passivo1) non sono ammesse.
 
+4. Autorizzazioni di polizia sanitaria
+4.1. DISPOSIZIONI GENERALI
+Art. 10
+Rilascio dell'autorizzazione
+1
+Le autorizzazioni sono rilasciate dall'ufficio competente (Ufficio).
+2
+Esse possono essere vincolate a limitazioni di natura tecnica, temporale o geografica, oppure a oneri, se ciò è necessario per garantire un'assistenza medica di elevata
+qualità ed equilibrata a livello regionale.
+Art. 11
+Vigilanza
+1
+L'Ufficio vigila sul rispetto delle condizioni d'autorizzazione nonché degli obblighi
+dei professionisti della salute e delle aziende del settore sanitario. Esso effettua controlli e adotta le misure necessarie.
 1)
 
-…
-
-CSC 350.000
-
-5
-
-500.000
-Art. 22a *
-Autorità indipendente per i trapianti
-1
-Il giudice unico presso il tribunale regionale giudica l'ammissibilità del prelievo di
-tessuti e cellule rigenerabili da persone incapaci di discernimento o minorenni. *
-2
-Per la procedura fanno stato le disposizioni Codice di procedura civile 2) concernenti la procedura sommaria. *
-Art. 23 *
-
-Ospedalizzazione di malati psichici
-a) Ricovero volontario
-1
-Il ricovero volontario in un ospedale psichiatrico richiede un certificato medico e il
-consenso scritto del paziente.
-Art. 24
-b) Assegnazione o ritenzione contro la volontà del colpito
-1
-Contro la loro volontà i malati psichici possono essere ricoverati o trattenuti soltanto secondo le disposizioni sul ricovero a scopo di assistenza. *
-2
-Restano riservate le norme del codice penale 3) e la legge sulla giustizia penale nonché i suoi atti legislativi accessori.
-Art. 25
-Obbligo di autorizzazione *
-1
-L'esercizio di ospedali, case per partorienti e stabilimenti termali richiede un'autorizzazione. *
-2
-L'autorizzazione viene rilasciata se la direzione e i collaboratori comprovano di
-possedere le necessarie capacità professionali, se sono disponibili le attrezzature richieste e se esiste la garanzia di un esercizio impeccabile durante l'orario di apertura.
-3
-Se questi presupposti non esistono più, l'autorizzazione viene revocata dopo ammonimento infruttuoso.
-Art. 26 *
-
-…
-
-Art. 27
-Laboratori pubblici
-1
-In caso di necessità il Cantone può costruire e gestire laboratori. *
-2
-Esso può partecipare a simili istituzioni oppure appoggiarne con sussidi la costruzione e l'esercizio.
-Art. 28
-Istituzioni private
-1
-La costruzione e l'esercizio di laboratori privati, nonché di istituti di medicina richiedono un'autorizzazione. *
-
-2)
-3)
-
-6
-
-RS 272
-RS 311.0
-
-500.000
-2
-
-L'autorizzazione viene rilasciata, se la direzione e i collaboratori comprovano di essere in possesso delle necessarie capacità professionali, se sono a disposizione le at trezzature richieste e se è garantita un'impeccabile conduzione dell'esercizio.
-3
-Se questi presupposti vengono meno, l'autorizzazione viene revocata dopo ammonimento infruttuoso.
-
-5. Offerte di servizi stazionari per la cura e l'assistenza di
-pazienti lungodegenti e persone anziane nonché per la cura e
-l'assistenza a domicilio *
-Art. 28a *
-Obbligo di autorizzazione
-1
-Le offerte per la cura e l'assistenza di persone anziane e bisognose di cure necessitano di un'autorizzazione. Il Governo può stabilire deroghe.
-Art. 28b *
-Presupposti per l'autorizzazione, revoca
-1
-L'autorizzazione viene rilasciata se:
-a)
-i presupposti per una cura e un'assistenza sufficienti e professionalmente qualificate sono soddisfatti dal profilo dello spazio, dell'esercizio e del personale;
-b)
-nel settore delle offerte di servizi stazionari la cura e l'assistenza sono garantite anche nel caso aumenti il bisogno di cure;
-c)
-l'offerta di prestazioni corrisponde alle direttive sulla qualità emanate dal Cantone;
-d)
-gli istituti di riposo e di cura per anziani dispongono di un ombudsman;
-e)
-la situazione finanziaria è comprovata ed esaminata da un organo di revisione
-indipendente.
-2
-L'autorizzazione deve avere una scadenza.
-3
-L'autorizzazione è revocata, se i presupposti non sono più soddisfatti o se, nel caso
-di offerte di servizi stazionari, vengono superate le tariffe massime stabilite dal Cantone.
 4
-L'autorità competente per il rilascio dell'autorizzazione può verificare in qualsiasi
-momento l'adempimento dei presupposti per l'autorizzazione.
-Art. 28c *
-Rinnovo dell'autorizzazione
-1
-Il rinnovo dell'autorizzazione può essere vincolato a condizioni.
-Art. 28d *
-Annotazioni
-1
-Per ogni persona bisognosa di cure i responsabili della cura e dell'assistenza devo no fare delle annotazioni, le quali contengano l'essenziale circa la cura e l'assistenza.
-Le annotazioni devono essere conservate per almeno 10 anni.
 
-7
+RS 818.31
 
 500.000
-6. Professioni dell'igiene pubblica *
-6.1. DISPOSIZIONI GENERALI *
-Art. 29 *
-Obbligo di autorizzazione
-1
-Il trattamento secondo la medicina tradizionale di malattie, ferite, handicap o altri
-disturbi della salute a proprio rischio o, assumendosi la responsabilità specialistica,
-per conto di un'altra persona necessita di un'autorizzazione all'esercizio della professione.
 2
-Sono soggette all'obbligo di autorizzazione le attività attribuibili alle professioni
-seguenti:
+
+I controlli ordinari vengono svolti su appuntamento. A tale scopo l'Ufficio o terzi
+da esso incaricati devono poter accedere ai locali, alle attrezzature e alle registrazioni e devono essere fornite loro le informazioni necessarie.
+3
+Se vi è il sospetto che le condizioni d'autorizzazione non siano più soddisfatte,
+come pure in caso di violazione degli obblighi professionali o d'esercizio oppure delle prescrizioni stabilite dalla legislazione della Confederazione o del Cantone in materia, la persona o l'azienda oggetto dei sospetti deve concedere in ogni momento e
+senza preavviso all'Ufficio o a terzi da esso incaricati l'accesso ai locali, alle attrezzature e alle registrazioni. Esso può disporre il sequestro di atti od oggetti.
+Art. 12
+Revoca dell'autorizzazione
+1
+L'autorizzazione è revocata se:
+a)
+le condizioni d'autorizzazione non sono più soddisfatte;
+b)
+a posteriori vengono accertati fatti sulla base dei quali avrebbe dovuto essere
+rifiutata.
+
+4.2. PROFESSIONI DEL SETTORE SANITARIO
+Art. 13
+Attività soggette all'obbligo di autorizzazione
+1
+Le attività esercitate sotto la propria responsabilità professionale che rappresentano
+un rischio tale per la salute pubblica da richiedere un controllo statale necessitano di
+un'autorizzazione.
+2
+Sono soggette all'obbligo di autorizzazione in particolare le attività attribuibili alle
+professioni seguenti:
 a)
 medico;
 b)
@@ -402,1391 +275,886 @@ dentista;
 d)
 chiropratico;
 e)
-ottico;
-f)
 igienista dentale;
-g)
+f)
 droghiere;
+g)
+levatrice/ostetrico;
 h)
-levatrice;
-i)
 ergoterapista;
-k)
+i)
 dietista;
-l)
+j)
 logopedista;
-m) massaggiatore medico;
+k)
+massaggiatore medicale;
+l)
+infermiere;
+m) fisioterapista;
 n)
-infermiera;
-o)
-fisioterapista;
-p)
 podologo;
+o)
+psicoterapeuta;
+p)
+osteopata;
 q)
-psicoterapeuta.
+optometrista;
+r)
+terapeuta naturalista.
+5
+
+500.000
 3
-Per la protezione della salute pubblica il Governo può sottoporre all'obbligo di autorizzazione altre attività di medicina tradizionale o altre attività dell'igiene pubblica
-con campo di attività chiaramente definito e con un proprio profilo professionale.
-Art. 29a *
-Attività di medicina alternativa
+
+I logopedisti sono soggetti all'obbligo di autorizzazione nella misura in cui forniscono prestazioni a carico dell'assicurazione obbligatoria delle cure medico-sanitarie.
+4
+Per la tutela della salute pubblica il Governo può sottoporre all'obbligo di autorizzazione altre attività del settore sanitario con campo di attività chiaramente definito
+e con un proprio profilo professionale.
+Art. 14
+Attività non ammesse senza autorizzazione
 1
-Per l'esercizio dell'omeopatia, della medicina tradizionale cinese e della naturopatia
-tradizionale europea è necessaria un'autorizzazione quale terapeuta naturalista.
-2
-L'autorizzazione all'esercizio della professione viene rilasciata a persone:
+Alle persone che esercitano attività nel settore sanitario non soggette all'obbligo di
+autorizzazione è vietato in particolare:
 a)
-che comprovano di essere registrate presso un servizio designato dal Governo
-e operante a livello nazionale, che conferisce un marchio di qualità per la formazione;
+accertare o trattare malattie, ferite o altri pregiudizi alla salute;
 b)
-che hanno superato l'esame cantonale per terapeuti naturalisti previsto dal diritto cantonale precedente o
+curare persone malate, ferite o la cui salute è altrimenti pregiudicata. Fa eccezione la cura di familiari e persone vicine;
 c)
-che hanno conseguito un diploma di formazione riconosciuto a livello federale.
+procedere a operazioni di ostetricia;
+d)
+effettuare prelievi di sangue e iniezioni o eseguire altre pratiche che comportano lesioni ed emorragie;
+e)
+somministrare, consegnare, prescrivere o raccomandare a persone che si trovano in cura presso di loro medicamenti soggetti all'obbligo di ricetta e medicamenti per i quali è richiesta la consulenza di uno specialista;
+f)
+stilare perizie ufficiali, rilasciare certificati e attestazioni ufficiali;
+g)
+procedere a manipolazioni alla colonna vertebrale;
+h)
+procedere a operazioni ai denti o al cavo orale;
+i)
+svolgere colloqui psicoterapici.
+2
+I professionisti della salute sono tenuti a indirizzare le persone il cui stato richiede
+accertamenti o trattamenti medici a un medico scelto dalla persona trattata.
+3
+Il Governo può escludere singole attività dal divieto di cui al capoverso 1 se ciò è
+conciliabile con la tutela della salute.
+Art. 15
+Condizioni d'autorizzazione
+1
+L'autorizzazione all'esercizio della professione sotto la propria responsabilità professionale viene rilasciata al richiedente se:
+a)
+dispone di un diploma federale o di un diploma riconosciuto in tutta la Svizzera, di un titolo di formazione estero riconosciuto dalla Confederazione, di un
+attestato federale di capacità, di un certificato di capacità riconosciuto in tutta
+la Svizzera o di un attestato professionale federale;
+b)
+è degno di fiducia e offre la garanzia, dal profilo fisico e psichico, di un esercizio ineccepibile della professione;
+c)
+dispone delle necessarie conoscenze di una lingua ufficiale del Cantone.
+2
+Per il rilascio dell'autorizzazione per professioni disciplinate dalla legislazione federale sulle professioni mediche universitarie, sulle professioni psicologiche e sulle
+professioni sanitarie sono determinanti le condizioni d'autorizzazione contenute in
+questi atti normativi.
+
+6
+
+500.000
+Art. 16
+Estinzione dell'autorizzazione
+1
+L'autorizzazione si estingue:
+a)
+in caso di mancato avvio dell'esercizio della professione entro sei mesi dal rilascio dell'autorizzazione;
+b)
+con dichiarazione scritta di rinuncia all'esercizio della professione;
+c)
+con la cessazione dell'esercizio della professione nel Cantone dei Grigioni;
+d)
+con il compimento del 70° anno d'età, se non viene prodotto un certificato del
+medico delegato dal quale risulti che non sussistono motivi di ordine fisico o
+psichico in contrasto con l'esercizio della professione. Il certificato deve essere presentato ogni due anni.
+
+4.3. AZIENDE DEL SETTORE SANITARIO
+Art. 17
+Obbligo di autorizzazione
+1
+Un'autorizzazione d'esercizio è richiesta per le seguenti forme di azienda:
+a)
+ospedali e cliniche con offerta stazionaria;
+b)
+case per partorienti con offerta stazionaria;
+c)
+case di cura, unità di cura, appartamenti protetti, strutture di assistenza per
+malati terminali e altre offerte di cura stazionarie;
+d)
+strutture diurne e notturne per persone bisognose di cura e di assistenza;
+e)
+servizi di cura e assistenza a domicilio;
+f)
+trasporto a scopo professionale di malati e infortunati.
+2
+Il Governo può assoggettare all'obbligo di autorizzazione altre forme di azienda.
+Art. 18
+Durata dell'autorizzazione
+1
+L'autorizzazione è rilasciata dall'Ufficio per un periodo massimo di dieci anni.
+Art. 19
+
+Condizioni d'autorizzazione
+1. Condizioni generali
+1
+L'autorizzazione d'esercizio viene rilasciata al proprietario o all'ente responsabile
+se:
+a)
+è stata designata una persona che dirige l'azienda;
+b)
+l'azienda è attrezzata e gestita in modo corrispondente alle prestazioni offerte
+e alle direttive del Governo;
+c)
+l'azienda soddisfa le direttive del Governo relative al personale (qualità della
+struttura) dal profilo qualitativo e quantitativo;
+d)
+è provata l'esistenza di un sistema di garanzia della qualità riconosciuto
+dall'Ufficio;
+e)
+viene fornita la prova relativa alla stipula di un'assicurazione di responsabilità
+civile aziendale in conformità al tipo e all'entità dei rischi o relativa ad altre
+garanzie equivalenti.
+7
+
+500.000
+2
+
+Sull'autorizzazione deve essere indicato il nome della persona che dirige l'azienda.
+In caso di cambio di questa persona l'autorizzazione d'esercizio deve essere adattata.
+3
+Il Governo può esentare singole forme di azienda dall'adempimento della condizione di cui al capoverso 1 lettera d.
+Art. 20
+2. Condizioni supplementari per ospedali e cliniche
+1
+L'autorizzazione d'esercizio viene rilasciata al proprietario o all'ente responsabile di
+un ospedale o di una clinica se inoltre:
+a)
+sono stati designati i responsabili medici per ciascuna specializzazione e il responsabile delle cure. Queste persone devono disporre della corrispondente
+autorizzazione all'esercizio della professione. Un cambio della persona responsabile deve essere notificato all'Ufficio;
+b)
+l'azienda è allacciata a un sistema anonimo di segnalazione degli errori medici
+definito dal Governo.
+Art. 21
+3. Condizione supplementare per case per partorienti
+1
+L'autorizzazione d'esercizio viene rilasciata al proprietario o all'ente responsabile di
+una casa per partorienti se è stata designata la persona responsabile delle attività di
+ostetricia. Questa persona deve disporre della corrispondente autorizzazione all'esercizio della professione. Un cambio della persona responsabile deve essere notificato
+all'Ufficio.
+Art. 22
+4. Condizioni supplementari per case di cura
+1
+L'autorizzazione d'esercizio viene rilasciata al proprietario o all'ente responsabile di
+una casa di cura se inoltre:
+a)
+è stata designata la persona responsabile delle cure; questa persona deve disporre della corrispondente autorizzazione all'esercizio della professione. Un
+cambio della persona responsabile deve essere notificato all'Ufficio;
+b)
+la cura e l'assistenza degli ospiti sono garantite anche in caso di crescente bisogno di cure.
+Art. 23
+
+5. Condizione supplementare per servizi di cura e assistenza a domicilio
+1
+L'autorizzazione d'esercizio viene rilasciata al proprietario o all'ente responsabile di
+un servizio di cura e assistenza a domicilio se è stata designata la persona responsa bile delle cure. Questa persona deve disporre della corrispondente autorizzazione
+all'esercizio della professione. Un cambio della persona responsabile deve essere notificato all'Ufficio.
+
 8
 
 500.000
-Art. 29b *
-Supplenza
+Art. 24
+
+6. Condizioni supplementari per il trasporto a titolo professionale di
+malati e infortunati
 1
-La supplenza con responsabilità specialistica di una persona in possesso di un'auto rizzazione all'esercizio della professione necessita di un'autorizzazione.
-2
-L'autorizzazione viene rilasciata se la supplenza soddisfa i presupposti per l'autorizzazione secondo l'articolo 30 capoverso 1. L'autorizzazione può essere limitata
-nel tempo.
-Art. 30 *
-Presupposti per l'autorizzazione
-1
-L'autorizzazione all'esercizio della professione viene rilasciata se la persona che
-presenta la domanda:
+L'autorizzazione d'esercizio per il trasporto a titolo professionale di malati e infortunati viene rilasciato al proprietario o all'ente responsabile dell'azienda se inoltre:
 a)
-è in possesso di un corrispondente diploma federale, riconosciuto dalla Confederazione o a livello nazionale oppure di un corrispondente attestato di capacità,
+è stato designato un responsabile medico in possesso di un'autorizzazione
+all'esercizio della professione di medico. Un cambio della persona responsabile deve essere notificato all'Ufficio;
 b)
-ha l'esercizio dei diritti civili,
-c)
-ha stipulato un'assicurazione di responsabilità civile professionale sufficiente,
-qualora l'attività lo richieda,
-d)
-non ha commesso nessuna azione punibile inerente l'esercizio della professione e
-e)
-non soffre di un'infermità psichica o fisica tale da compromettere seriamente
-l'esercizio della professione.
+è garantita la libera scelta del medico e dell'ospedale.
 2
-Per garantire l'assistenza alla popolazione possono eccezionalmente essere ammesse all'esercizio della professione anche persone in possesso di un altro diploma o at testato di capacità equivalenti. Altre ammissioni si conformano alla legislazione federale. Le ammissioni possono essere limitate nel tempo e vincolate ad oneri e condizioni.
-Art. 30a *
+Le aziende che trasportano a scopo professionale malati e infortunati le cui funzio ni vitali non sono pregiudicate sono esentate dall'obbligo di adempiere la condizione
+di cui al capoverso 1 lettera a.
+Art. 25
 Estinzione dell'autorizzazione
 1
-L'autorizzazione all'esercizio della professione si estingue:
+L'autorizzazione si estingue:
 a)
-con la perdita dell'esercizio dei diritti civili;
+in caso di mancato avvio dell'attività entro sei mesi dal rilascio dell'autorizzazione;
 b)
-con la dichiarazione scritta di rinuncia all'esercizio della professione;
-c)
-con il compimento del settantesimo anno d'età.
-2
-L'autorizzazione non si estingue al compimento del settantesimo anno d'età se la
-persona interessata, sulla base di un attestato del medico delegato, fornisce la comprova di essere in grado sia dal punto di vista fisico che da quello psichico di conti nuare a esercitare la professione. La comprova deve poi essere presentata ogni due
-anni. *
-Art. 31
-Rifiuto, revoca
+con la cessazione dell'attività.
+Art. 26
+Blocco delle ammissioni
 1
-L'autorizzazione all'esercizio della professione può essere negata o revocata, se:
-a) * è stata constatata da un tribunale la violazione di una fattispecie penale rile vante per l'esercizio della professione;
+In caso di mancato adempimento delle direttive del Governo relative agli spazi,
+all'esercizio o al personale, nei confronti delle offerte stazionarie l'Ufficio può pronunciare un blocco delle ammissioni invece di una revoca dell'autorizzazione.
+
+5. Obblighi dei professionisti della salute e delle aziende del
+settore sanitario
+5.1. OBBLIGHI GENERALI
+Art. 27
+Salvaguardia dei diritti e degli interessi dei pazienti
+1
+I professionisti della salute e le aziende del settore sanitario sono tenuti a salvaguardare i diritti e gli interessi dei pazienti.
+2
+I titolari dell'autorizzazione devono svolgere attività legate al trattamento indipendentemente da vantaggi finanziari.
 
 9
 
 500.000
-b)
-
-una persona contravviene in modo grave alla presente legge e ai relativi atti
-legislativi;
-c)
-l'autorizzazione ad esercitare la professione è stata revocata in un altro Cantone;
-d)
-una persona è affetta da deficienze intellettuali o fisiche, che sono incompatibili con l'esercizio della professione.
-2
-L'autorizzazione all'esercizio della professione può essere revocata totalmente o
-parzialmente per un tempo determinato o indeterminato.
-3
-Se sussiste un fondato sospetto che vi sia un motivo di revoca dell'autorizzazione
-all'esercizio della professione conformemente al capoverso 1, l'autorizzazione può
-essere revocata a titolo cautelativo per la protezione dell'integrità fisica e della
-vita. *
-Art. 32 *
-Limitazioni delle attività che non necessitano di autorizzazione
+Art. 28
+Informazione ai pazienti
 1
-Alle persone che esercitano un'attività non soggetta all'obbligo di autorizzazione è
-vietato:
-a)
-effettuare prelievi di sangue e iniezioni o eseguire altre pratiche che comportano lesioni ed emorragie;
-b)
-utilizzare sostanze e altri mezzi fisici che minacciano palesemente la salute;
-c)
-eseguire trattamenti di medicina tradizionale, nonché operazioni chirurgiche e
-di ostetricia;
-d)
-trattare malattie trasmissibili, incluse malattie veneree, o favorire la diffusione
-di queste malattie;
-e)
-procedere a manipolazioni alla colonna vertebrale;
-f)
-somministrare medicamenti delle categorie di vendita da A a C a persone che
-sono in cura presso di loro;
-g)
-consegnare medicamenti delle categorie di vendita da A a D;
-h)
-raccomandare medicamenti delle categorie di vendita da A a C;
-i)
-rilasciare ricette;
-k)
-stilare perizie, rilasciare certificati e attestazioni.
+I pazienti e per quanto necessario anche le persone con diritto di rappresentanza
+conformemente alle disposizioni del Codice civile svizzero concernenti la protezione
+degli adulti devono essere informati in modo tempestivo, adeguato e comprensibile
+dalle persone responsabili per il trattamento o da professionisti della salute da esse
+incaricati.
 2
-Esse sono tenute a consultare un medico, qualora lo stato della persona da curare
-richieda un accertamento o un trattamento medico.
+L'informazione comprende in particolare:
+a)
+i diritti e i doveri dei pazienti;
+b)
+lo stato di salute e la diagnosi;
+c)
+i provvedimenti preventivi, diagnostici, terapeutici previsti, nonché i loro rischi, vantaggi, svantaggi e costi;
+d)
+eventuali alternative ai provvedimenti previsti;
+e)
+il decorso e l'esito del trattamento.
 3
-Per la protezione della salute pubblica, in caso di violazione del capoverso 1 o 2 o
-in caso di gravi errori specialistici, l'Ufficio può pronunciare un'interdizione all'eser cizio della professione contro persone che esercitano un'attività che secondo la presente legge non necessita di autorizzazione.
+L'informazione deve avvenire con la dovuta delicatezza, se vi è da temere che possa rappresentare un carico eccessivo per il paziente oppure influire sfavorevolmente
+sul decorso della malattia.
+4
+Se per ragioni di urgenza non è possibile una previa informazione, questa va recuperata appena possibile.
+Art. 29
+Cartella sanitaria
+1
+Per ogni paziente va allestita una cartella sanitaria da tenere costantemente aggiornata. Deve risultare direttamente chi ha disposto o effettuato le iscrizioni.
+2
+La cartella sanitaria può essere tenuta in forma cartacea oppure in forma elettronica.
+3
+La cartella sanitaria deve essere conservata per almeno dieci anni a contare dalla
+conclusione dell'ultimo trattamento, sempre che non venga consegnata al paziente
+prima di questo termine.
+4
+Il titolare dell'autorizzazione fa in modo che la cartella sanitaria rimanga accessibi le al rispettivo paziente nel rispetto del segreto professionale anche dopo il suo decesso o dopo la cessazione dell'esercizio della professione o dell'attività dell'azienda.
+5
+Se il titolare dell'autorizzazione decede o se un'azienda viene chiusa, le cartelle sa nitarie possono essere consegnate per la conservazione all'Ufficio, dietro pagamento
+di un emolumento. L'emolumento va a carico della massa successoria della persona
+defunta o dell'azienda.
+6
+L'emolumento per la conservazione delle cartelle sanitarie ammonta per:
+a)
+professionisti della salute
+ad al massimo 5 000 franchi;
+b)
+aziende
+ad al massimo 50 000 franchi.
+Art. 30
+Informazioni a terzi
+1
+I dati personali possono essere trasmessi a terzi solo con il consenso dei pazienti.
 
 10
 
 500.000
-6.2. DIRITTI E DOVERI *
-Art. 33 *
-Obblighi professionali
+Art. 31
+Trattamento di persone incapaci di discernimento
 1
-Nell'esercizio della loro attività i titolari di un'autorizzazione all'esercizio della professione devono
+La gestione di pazienti incapaci di discernimento si conforma alle disposizioni in
+materia del Codice civile svizzero1).
+Art. 32
+Autopsia
+1
+Un'autopsia può essere effettuata se è dato il consenso del defunto o se in sua vece
+prestano il loro consenso le persone con diritto di rappresentanza conformemente al
+Codice civile svizzero2).
+2
+Sono fatte salve la disposizione da parte dell'autorità in caso di sospetto di malattia
+trasmissibile dell'essere umano nonché l'autopsia secondo le norme del Codice di
+procedura penale3) e dei suoi atti legislativi accessori.
+Art. 33
+Annuncio e pubblicità
+1
+L'annuncio della fornitura di prestazioni da parte di professionisti della salute e
+aziende e la relativa pubblicità devono essere oggettivi e non possono essere né ingannevoli né importuni. Non è consentito formulare promesse di guarigione.
+2
+Si possono utilizzare soltanto le designazioni professionali e i titoli riconosciuti
+dalla Confederazione.
+Art. 34
+Obblighi nei confronti dell'autorità di vigilanza
+1
+Durante lo svolgimento dei controlli ordinari, i titolari dell'autorizzazione e i professionisti della salute devono concedere all'Ufficio o a terzi da esso incaricati
+l'accesso ai locali, alle attrezzature e alle registrazioni e devono fornire loro le informazioni necessarie.
+2
+Se vi è il sospetto che le condizioni d'autorizzazione non siano più soddisfatte,
+come pure in caso di violazione degli obblighi professionali o d'esercizio oppure delle prescrizioni stabilite dalla legislazione della Confederazione o del Cantone in materia, devono concedere in ogni momento e senza preavviso all'Ufficio o a terzi da
+esso incaricati l'accesso ai locali, alle attrezzature e alle registrazioni, nonché fornire
+le informazioni necessarie.
+Art. 35
+Assunzione di collaboratori
+1
+I titolari dell'autorizzazione non possono assumere professionisti della salute che
+esercitano un'attività soggetta all'obbligo di autorizzazione:
 a)
-orientarsi alle regole riconosciute dell'arte ed ai principi della scienza, dell'etica e dell'economicità;
+i quali non soddisfano le condizioni d'autorizzazione di cui all'articolo 15;
 b)
-salvaguardare i diritti dei pazienti;
+ai quali in un Cantone o in un altro Paese è stata revocata l'autorizzazione
+all'esercizio della professione;
 c)
-limitarsi al campo di attività descritto nelle direttive di formazione e nelle relative direttive di perfezionamento professionale;
-d)
-notificare immediatamente al medico cantonale eventi straordinari nell'ambito
-dell'igiene pubblica;
-e)
-notificare immediatamente alla polizia tutti i casi di morte per cause non naturali.
-2
-Essi possono gestire contemporaneamente soltanto uno studio o un esercizio. Con
-l'approvazione dell'Ufficio è lecita la direzione di un secondo studio o di un secondo
-esercizio se è garantita l'apertura contemporanea di un solo studio rispettivamente di
-un solo esercizio per volta oppure se sono soddisfatti i presupposti relativi al personale e specialistici per la gestione del secondo studio.
-3
-I titolari di un'autorizzazione all'esercizio della professione che esercitano la loro
-professione in un rapporto di dipendenza economica, devono assicurarsi di non venire ostacolati nelle loro decisioni relative a questioni specialistiche.
-Art. 33a *
-Delega di compiti a subalterni
-1
-Persone in possesso di un'autorizzazione all'esercizio della professione possono delegare a loro subalterni solo quei compiti che sono essi stessi autorizzati ad eseguire
-e che non richiedono la loro esecuzione personale.
-2
-Esse sono responsabili per la padronanza da parte dei subalterni dei compiti delegati.
-Art. 34 *
-Obbligo di assistenza professionale, servizio di pronto soccorso
-1
-Tutti i medici, farmacisti e dentisti operanti nel Cantone sono tenuti a prestare assistenza professionale in casi urgenti.
-2
-Sono tenuti a collaborare ad un servizio regionale di pronto soccorso e a provvedere per farsi supplire durante una prolungata assenza.
-3
-Gli ospedali pubblici possono venire coinvolti nei servizi di guardia medica regionali. *
+contro i quali è stato pronunciato un divieto di esercitare la professione.
+1)
+2)
+3)
+
+RS 210
+RS 210
+RS 312.0
 
 11
 
 500.000
-Art. 35 *
-Segreto professionale
-1
-Le persone ammesse all'esercizio della professione ed il loro personale ausiliario
-sono vincolate al segreto professionale. Esse non possono rivelare alcun segreto che
-è stato loro confidato per via della loro professione o di cui sono venute a conoscenza nell'esercizio della loro professione.
 2
-Sono per legge liberate dal segreto professionale: *
-a)
-qualora si tratti di imporre pretese derivanti dal rapporti di cura o
-b) * se comunicano alle autorità competenti osservazioni dalle quali si può dedurre
-un crimine o un delitto contro l'integrità fisica o la vita, la salute pubblica o
-l'integrità sessuale oppure se appare indicata una misura di protezione di minori o di adulti.
-3
-I medici sono inoltre per legge liberati dal segreto professionale se redigono per le
-autorità penali un certificato o un rapporto medico tendente a chiarire se sia stato
-commesso un reato. *
-4
-L'Ufficio è competente per la liberazione dal segreto professionale, qualora il paziente stesso non abbia fornito il suo consenso alla liberazione dal segreto professio nale. *
-Art. 36 *
-Farmacie private
+
+Fanno eccezione le assunzioni per la durata del conseguimento di un diploma federale o riconosciuto a livello nazionale, di un titolo di perfezionamento federale o del
+riconoscimento federale del diploma o del titolo di perfezionamento estero.
+Art. 36
+Obblighi di notifica
 1
-Con l'autorizzazione dell'Ufficio i medici possono gestire una farmacia privata. *
-2
-L'autorizzazione viene rilasciata ai medici esercitanti la loro professione in una località dove non esiste una farmacia pubblica che garantisca l'approvvigionamento
-permanente della popolazione e se vi è garanzia dell'immagazzinamento e della consegna dei medicamenti a regola d'arte. La libera vendita oppure la fornitura a riven ditori non è consentita.
-3
-I medici, anche senza essere autorizzati a gestire una farmacia privata, hanno il diritto di:
+Nonostante il segreto professionale, i professionisti della salute e le aziende del settore sanitario sono tenuti a:
 a)
-utilizzare medicamenti durante la consultazione;
+notificare immediatamente al medico cantonale osservazioni che permettano
+di ipotizzare la diffusione di malattie trasmissibili dell'essere umano pericolose;
 b)
-consegnare per ogni diagnosi la confezione originale più piccola di un medicamento dopo la consultazione.
-Art. 37 *
-Pubblicità
-1
-Le persone esercitanti una professione soggetta ad autorizzazione possono fare
-pubblicità, se sono in possesso della necessaria autorizzazione all'esercizio della professione. La pubblicità deve essere a nome del titolare dell'autorizzazione.
+notificare immediatamente alla polizia tutti i casi di decesso per cause non naturali e non chiare.
 2
-La pubblicità deve limitarsi all'ambito professionale specifico, deve essere oggettiva e non deve risultare importuna. Possono essere utilizzate soltanto le denominazioni professionali e i titoli contenuti nelle relative leggi.
+I professionisti della salute attivi quali dipendenti possono effettuare la notifica
+conformemente al capoverso 1 anche rivolgendosi all'azienda.
+
+5.2. PROFESSIONISTI DELLA SALUTE
+Art. 37
+Obblighi professionali
+1
+I titolari dell'autorizzazione sono tenuti a:
+a)
+esercitare la professione in modo accurato e coscienzioso e a rispettare i limiti
+delle competenze acquisite nell'ambito della formazione, del perfezionamento
+e dell'aggiornamento professionale;
+b)
+approfondire, estendere e migliorare le proprie conoscenze, attitudini e capacità professionali grazie all'aggiornamento permanente;
+c)
+fare in modo che le persone loro subordinate professionalmente esercitino la
+loro professione in modo accurato e coscienzioso, rispettino i limiti delle loro
+competenze e padroneggino i compiti loro delegati nonché approfondiscano,
+estendano e migliorino le loro conoscenze, attitudini e capacità professionali
+grazie al corrispondente aggiornamento;
+d)
+stipulare un'assicurazione di responsabilità civile professionale in conformità
+al tipo e all'entità dei rischi.
+2
+I professionisti della salute che esercitano la loro professione sotto la responsabilità
+professionale di terzi sono soggetti agli obblighi professionali conformemente al capoverso 1 lettere a e b.
+3
+Gli obblighi professionali relativi a professioni disciplinate dalla legislazione federale sulle professioni mediche universitarie, sulle professioni psicologiche e sulle
+professioni sanitarie si conformano alle disposizioni contenute in questi atti normativi.
+4
+Il Governo stabilisce la durata e l'entità del perfezionamento professionale specifico.
 
 12
 
 500.000
-Art. 38 *
-Annotazioni
+5
+
+Esso può delegare al rispettivo ordine professionale il controllo dell'adempimento
+del perfezionamento professionale prescritto.
+6
+I medici e i dentisti sono tenuti a trattare pazienti bisognosi di assistenza pubblica.
+Salvo in casi di emergenza, prima dell'inizio del trattamento devono richiedere una
+garanzia di assunzione delle spese al comune competente per l'assistenza. In assenza
+di una garanzia di assunzione delle spese, il comune competente per l'assistenza non
+è tenuto ad assumersi le spese.
+Art. 38
+Servizio di picchetto
 1
-Il titolare dell'autorizzazione e i suoi subalterni devono annotare informazioni relative alla loro attività professionale, che contengano indicazioni relative alla persona
-trattata e i dati essenziali concernenti il periodo ed il tipo di trattamento.
+I medici e i dentisti che soddisfano le condizioni per l'ottenimento dell'autorizzazione all'esercizio della professione e sono attivi nel Cantone sono tenuti a partecipare al servizio di picchetto regionale dell'ordine professionale cantonale in conformità
+alla regolamentazione di quest'ultimo.
 2
-Le annotazioni devono essere conservate per almeno 10 anni.
-Art. 39 *
-Trattamento di pazienti bisognosi di assistenza
+Sono esonerati i medici impiegati a titolo principale in un ospedale pubblico e che
+svolgono servizio di picchetto presso tale ospedale.
+3
+Chi presta servizio di picchetto deve scegliere il luogo in cui si trattiene durante
+questo servizio in modo tale da essere in grado di intervenire in tempi brevi.
+Art. 39
+Segreto professionale
 1
-I medici e i dentisti sono obbligati a trattare pazienti bisognosi di assistenza. Salvo
-in casi di emergenza, prima dell'inizio del trattamento devono richiedere una garan zia di assunzione delle spese al comune competente per l'assistenza. In assenza di
-una garanzia di assunzione delle spese, il comune competente per l'assistenza non è
-tenuto ad assumersi le spese.
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-Art. 44
-Servizio di pronto soccorso
-1
-Nelle località senza medici con facoltà di dispensazione, le farmacie pubbliche
-sono obbligate a tener aperto un servizio di pronto soccorso permanente 24 ore su
-24, onde garantire l'approvvigionamento farmaceutico della popolazione.
+I professionisti della salute e i loro ausiliari sono soggetti al segreto professionale.
+Non possono rivelare alcun segreto che è stato loro confidato per via della loro professione o di cui sono venuti a conoscenza nell'esercizio della loro professione.
 2
-Con il consenso dell'Ufficio, farmacie che si trovano a poca distanza l'una dall'altra
-possono garantire in comune il servizio di pronto soccorso. *
-Art. 45 *
-
-…
-
-Art. 46 *
-
-…
-
-Art. 47 *
-
-…
-
-Art. 48 *
-
-…
-
+Sono per legge liberati dal segreto professionale:
+a)
+qualora si tratti di imporre pretese derivanti dal rapporto di cura;
+b)
+se comunicano alle autorità competenti osservazioni che permettono di ipotizzare la sussistenza di un crimine o di un delitto contro norme penali concer nenti l'integrità fisica e la vita, la salute pubblica, l'integrità sessuale o la falsità in atti rilevanti per la polizia sanitaria oppure se appare indicata una misura
+di protezione di minori o di adulti;
+c)
+se comunicano all'autorità di vigilanza osservazioni che permettono di dedurre
+l'inesistenza delle condizioni d'autorizzazione con riguardo ad altri professionisti della salute o ad altre aziende, violazioni di obblighi professionali rispettivamente aziendali o l'inosservanza dei diritti dei pazienti da parte di altri
+professionisti della salute o di altre aziende;
+d)
+se vengono interrogati dalle autorità d'azione penale quali persone informate
+sui fatti, testimoni o imputati.
+3
+I medici sono inoltre per legge liberati dal segreto professionale se consegnano alle
+autorità penali un certificato medico, un rapporto, una perizia concernente l'imputato
+oppure la cartella anamnestica dell'imputato allo scopo di chiarire se sia stato com messo un reato.
+4
+L'Ufficio è competente per la liberazione dal segreto professionale, nei casi in cui il
+paziente stesso non abbia fornito tale consenso.
 13
 
 500.000
-7. Rimedi giuridici e tasse *
-Art. 49 *
-Disposizioni penali
+5.3. AZIENDE DEL SETTORE SANITARIO
+Art. 40
+Obbligo di custodia e di protezione
 1
-Le contravvenzioni commesse con intenzione o per negligenza contro la presente
-legge o le relative ordinanze e decisioni, vengono punite con una multa fino a
-20 000 franchi, per quanto non siano applicabili speciali disposizioni penali.
-2
-Persone che agiscono a titolo professionale o ripetutamente vengono punite con
-una multa fino a 100 000 franchi.
-3
-Le violazioni dell'articolo 15a vengono punite dal comune con multa fino a 1000
-franchi, in caso di recidiva fino a 5000 franchi. Esse possono essere sanzionate in
-procedura di multa disciplinare secondo il diritto cantonale. *
-4
-Nei casi di lieve entità può essere pronunciato un ammonimento. *
-Art. 50 *
-Sequestro, distruzione, chiusura dell'esercizio *
+Le aziende del settore sanitario sono tenute ad adottare tutte le misure esigibili e
+proporzionate per attuare gli obblighi di custodia e protezione che competono loro
+nei confronti dei pazienti.
+Art. 41
+Obbligo di ammissione e di trattamento
 1
-In caso di pericolo per la salute pubblica, prodotti, oggetti, componenti, piante, apparecchiature o sostanze pericolosi per la salute possono venire sequestrati. La restituzione viene disposta non appena non esiste più alcun pericolo. Se si prevede un pericolo duraturo, viene disposta l'utilizzazione o la distruzione dei prodotti, degli oggetti, delle componenti, delle piante, delle apparecchiature o delle sostanze sequestrati.
+Gli ospedali pubblici sono tenuti ad ammettere e a trattare 24 ore su 24 malati e feriti anche senza ordine del medico.
 2
-In caso di violazioni dell'articolo 15b capoverso 1 viene disposta la distruzione delle piante coltivate. *
+L'ospedale è autorizzato a interrompere il trattamento di pazienti che non collaborano al trattamento nei limiti delle loro possibilità o che non si attengono al regolamento interno dell'ospedale.
 3
-Se la salute pubblica è minacciata dall'esercizio di studi ed esercizi, può venire disposta la loro chiusura. La riapertura di studi rispettivamente esercizi viene disposta
-quando la minaccia è stata eliminata. Se si prevede un pericolo duraturo, viene disposta la liquidazione dello studio rispettivamente dell'esercizio. *
-4
-Le spese per l'utilizzazione, la distruzione o la liquidazione sono a carico del pro prietario. Le spese possono venire dedotte dal ricavato dell'utilizzo o della liquida zione. *
-Art. 50a *
+L'interruzione del trattamento non può avvenire in tempo inopportuno o in caso di
+ricovero disposto a scopo di assistenza.
+Art. 42
+Numero di chiamata del servizio di coordinamento centrale
+1
+Gli ospedali e le cliniche devono pubblicare il numero di chiamata del servizio di
+coordinamento centrale per il trasporto di malati e infortunati in caratteri grandi almeno quanto quelli del proprio numero d'emergenza.
 
-Limitazione della distribuzione autonoma;
-1. Garanzia della presa in visione
+6. Servizio di picchetto
+Art. 43
+Organizzazione
 1
-In caso di fondato sospetto di contravvenzione alla limitazione del diritto di consegnare medicamenti, i medici devono consentire agli organi di polizia sanitaria di
-prendere visione delle fatture dei fornitori di medicamenti, delle fatture per medica menti inviate agli assicuratori e della cartella clinica.
+Gli ordini professionali cantonali dei medici e dei dentisti devono provvedere a
+un'organizzazione del servizio di picchetto che tenga conto della configurazione
+geografica del Cantone e devono disciplinare i diritti e gli obblighi dei medici e dei
+dentisti risultanti dal servizio di picchetto.
+2
+In accordo con il Dipartimento, gli ordini professionali cantonali devono disciplinare l'organizzazione del servizio di picchetto regionale e i diritti e gli obblighi dei
+medici e dei dentisti nel quadro del servizio di picchetto.
+3
+Il Governo può stipulare accordi di prestazioni concernenti il servizio di picchetto
+con gli ordini professionali cantonali.
+4
+Gli ospedali pubblici possono venire coinvolti nei servizi di guardia medica regionali.
 
 14
 
 500.000
-Art. 50b *
-2. Revoca del diritto di consegnare medicamenti
+Art. 44
+Contributo sostitutivo
 1
-In caso di contravvenzione commessa con intenzione o per negligenza alla limitazione di consegna di cui all'articolo 36 capoverso 3 lettera b o in caso di rifiuto di
-concedere la presa in visione della documentazione secondo l'articolo 50a, ai medici
-interessati può essere revocato per un periodo da uno a cinque anni il diritto di consegnare medicamenti.
-Art. 51 *
-Rimedi giuridici
-1
-Nelle cause amministrative, l'impugnazione si conforma alle disposizioni della legge sulla giustizia amministrativa.
+Per motivi validi, gli ordini professionali cantonali possono esonerare del tutto o in
+parte una persona che esercita una professione medica dalla partecipazione al servizio di picchetto medico o dentistico regionale. In questo caso la persona che esercita
+una professione medica deve impegnarsi a versare un contributo sostitutivo annuo
+compreso tra l'1,5 e il 3,0 per cento del reddito soggetto ad AVS, tuttavia al massimo
+10 000 franchi.
 2
-In caso di sequestri e chiusure di esercizi secondo l'articolo 50 il termine d'impugnazione è di dieci giorni. *
+I contributi sostitutivi confluiscono nel fondo per il servizio di picchetto del rispettivo ordine professionale e devono essere utilizzati per finanziare l'organizzazione e
+lo svolgimento del servizio di picchetto e per indennizzare le persone che esercitano
+una professione medica impegnate nel servizio di picchetto.
 3
-Nelle cause penali la procedura si conforma alle disposizioni sulla procedura penale dinanzi ad autorità amministrative.
-Art. 52 *
+Conformemente alla legge sulla giustizia amministrativa, contro decisioni degli ordini professionali concernenti l'esonero dalla partecipazione al servizio di picchetto
+medico o dentistico regionale è data facoltà di ricorso all'Ufficio.
+Art. 45
+Numero d'emergenza
+1
+I medici e i dentisti non possono utilizzare numeri a tariffa maggiorata per i loro
+numeri d'emergenza.
 
-…
+7. Diritti e doveri dei pazienti
+7.1. DIRITTI
+Art. 46
+Autodeterminazione
+1
+I pazienti hanno diritto al rispetto della loro libertà personale e della loro dignità.
+Hanno diritto all'informazione e all'autodeterminazione riguardo ai provvedimenti
+medici, terapeutici e infermieristici.
+Art. 47
+Informazione
+1
+I pazienti hanno il diritto di essere informati conformemente all'articolo 28.
+Art. 48
+Presa in visione ed edizione
+1
+I pazienti hanno il diritto di prendere gratuitamente visione della documentazione
+che li riguarda, di richiederne una copia in forma scritta o elettronica oppure di ricevere l'originale contro una dichiarazione scritta di rinuncia all'obbligo di conservazione conformemente all'articolo 29 capoverso 3.
+2
+Il titolare dell'autorizzazione può limitare per interessi tutelabili preponderanti di
+terzi il diritto di presa in visione e di edizione.
 
-8. Disposizioni finali *
+15
+
+500.000
+Art. 49
+Assistenza spirituale
+1
+I pazienti e gli ospiti di case di cura hanno diritto a un'adeguata assistenza spiritua le da parte delle Chiese riconosciute dal Cantone.
+2
+Su domanda degli assistenti spirituali, gli ospedali, le cliniche e le case di cura
+sono autorizzati a comunicare loro il nome e l'indirizzo degli aderenti alla loro confessione, se dopo essere stati informati in merito i pazienti o gli ospiti non si sono
+opposti a tale comunicazione di dati.
+Art. 50
+Cure palliative
+1
+I malati incurabili e le persone in fin di vita hanno diritto a un'assistenza globale secondo i principi della medicina, della cura e dell'accompagnamento palliativi.
+
+7.2. OBBLIGHI
+Art. 51
+Collaborazione
+1
+Nei limiti delle loro possibilità, i pazienti devono collaborare con i professionisti
+della salute nel trattamento e nella cura.
+2
+Sono tenuti a fornire le informazioni relative al loro stato di salute necessarie per la
+diagnosi e il trattamento ai professionisti della salute competenti e ad attenersi alle
+loro disposizioni.
+3
+Sono tenuti ad avere riguardo nei confronti di altri pazienti e dei professionisti del la salute e a rispettare il regolamento interno dell'azienda.
+
+8. Prevenzione e lotta contro le malattie trasmissibili dell'essere
+umano
+Art. 52
+Campagne di vaccinazione pubbliche
+1
+I comuni devono svolgere campagne di vaccinazione pubbliche contro le malattie
+trasmissibili dell'essere umano definite dal Cantone.
+2
+Il Cantone fornisce e paga il vaccino, se il finanziamento non è a carico della Confederazione o dell'assicurazione obbligatoria delle cure medico-sanitarie.
+3
+Esso può concedere contributi alle spese di campagne di vaccinazione contro malattie trasmissibili dell'essere umano organizzate su base volontaria.
 Art. 53
-Entrata in vigore
+Obbligo di vaccinazione
 1
-Il Governo stabilisce la data dell'entrata in vigore. 1)
-2
-…*
+Il Governo può dichiarare obbligatorie vaccinazioni secondo l'articolo 22 della legge federale sulla lotta contro le malattie trasmissibili dell'essere umano 1).
+1)
+
+16
+
+RS 818.101
+
+500.000
 Art. 54
-Disposizioni transitorie
+Obbligo di collaborazione
 1
-Le disposizioni emanate in base alla legge sull'organizzazione del servizio dell'igie ne pubblica del 6 settembre 1953 prima dell'entrata in vigore della presente legge rimangono valide.
+Il Cantone può obbligare aziende del settore sanitario e professionisti della salute a
+collaborare alla prevenzione e alla lotta contro malattie trasmissibili dell'essere umano.
 2
-…*
+Esso può farsi carico delle spese e delle perdite di guadagno risultanti alle aziende
+del settore e ai professionisti della salute a seguito dell'obbligo di collaborazione.
+
+9. Sepolture
+Art. 55
+Termine di attesa
+1
+Le inumazioni e le cremazioni possono avvenire al più presto dopo l'accertamento
+del decesso da parte di un medico ammesso all'esercizio della professione in Svizzera. Il raffreddamento della salma deve essere garantito fino al momento della sepol tura.
+2
+Il certificato medico di morte vale quale autorizzazione di sepoltura. Sono fatti salvi i casi di sepoltura urgente per motivi di polizia sanitaria.
+Art. 56
+Conservazione delle tombe, esumazione
+1
+Le salme devono essere lasciate nella tomba per almeno 20 anni. Se a seguito della
+conformazione inidonea del terreno la decomposizione dura più a lungo, il termine è
+di almeno 25 anni.
+2
+Su domanda motivata dei familiari, il comune può autorizzare un'esumazione anticipata.
+
+10. Amministrazione della giustizia
+Art. 57
+Procedura disciplinare
+1
+L'Ufficio dispone misure disciplinari nei confronti di professionisti della salute in
+caso di:
+a)
+infrazione alle limitazioni o agli oneri associati all'autorizzazione
+(art. 10 cpv. 2);
+b)
+violazione dei diritti e degli interessi dei pazienti (art. 27);
+c)
+mancata informazione dei pazienti (art. 28);
+d)
+cartella sanitaria mancante o incompleta (art. 29);
+e)
+trasmissione di dati personali a terzi senza il consenso del paziente (art. 30);
+f)
+violazione delle prescrizioni concernenti l'annuncio e la pubblicità (art. 33);
+g)
+violazione degli obblighi professionali (art. 37 cpv. 1 e 2);
+h)
+mancata partecipazione al servizio di picchetto regionale (art. 38);
+i)
+rivelazione di un segreto loro confidato per ragione della loro professione o di
+cui hanno avuto notizia nell'esercizio della medesima (art. 39 cpv. 1).
+17
+
+500.000
+2
+
+Le professioni disciplinate dalla legislazione federale sulle professioni mediche
+universitarie, sulle professioni psicologiche e sulle professioni sanitarie sono soggette alla procedura disciplinare prevista da questi atti normativi.
+Art. 58
+Misure disciplinari
+1
+L'Ufficio può disporre le seguenti misure disciplinari:
+a)
+avvertimento;
+b)
+ammonimento;
+c)
+multa fino a 20 000 franchi;
+d)
+divieto di esercizio della professione per sei anni al massimo (divieto temporaneo);
+e)
+divieto definitivo di esercizio della professione per l'intero campo d'attività o
+per una parte di esso.
+2
+In aggiunta al divieto di esercizio della professione l'Ufficio può infliggere una
+multa.
+Art. 59
+Misure provvisionali
+1
+In presenza di fondato sospetto di minaccia per la salute dei pazienti, nel corso di
+un procedimento disciplinare l'Ufficio può:
+a)
+limitare, associare a oneri o revocare l'autorizzazione all'esercizio della professione;
+b)
+pronunciare un divieto di esercitare attività nel settore sanitario nei confronti
+di persone che esercitano un'attività soggetta all'obbligo di autorizzazione sotto la responsabilità professionale di terzi.
+Art. 60
+Prescrizione
+1
+Il perseguimento disciplinare si prescrive due anni dopo che l'Ufficio è venuto a
+conoscenza dell'episodio contestato.
+2
+Il termine viene interrotto da ogni atto istruttorio o processuale relativo all'episodio
+contestato.
 3
-…*
+Il perseguimento disciplinare si prescrive in ogni caso dieci anni dopo il verificarsi
+dell'episodio contestato.
 4
-…*
-Art. 55 *
+Se la violazione degli obblighi professionali costituisce un'azione passibile di pena,
+fa stato il termine di prescrizione più lungo previsto dal diritto penale.
+5
+Se contro un professionista della salute viene avviato un procedimento disciplinare,
+per valutare la minaccia costituita da questa persona l'Ufficio può tenere in considerazione anche fattispecie il cui perseguimento è prescritto.
+
+18
+
+500.000
+Art. 61
+Divieto di esercitare la professione
+1
+L'Ufficio pronuncia un divieto di esercitare attività nel settore sanitario nei confronti di professionisti della salute che esercitano un'attività soggetta all'obbligo di
+autorizzazione sotto la responsabilità professionale di terzi, nonché nei confronti di
+persone che esercitano un'attività non ammessa senza autorizzazione, se:
+a)
+commettono gravi errori professionali;
+b)
+con la loro attività costituiscono una minaccia per la salute dei loro pazienti;
+c)
+l'autorizzazione a esercitare è stata loro revocata in un Cantone o in un altro
+Paese; oppure
+d)
+se contro di loro è stata pronunciata un'interdizione dall'esercizio della professione in un Cantone o in un altro Paese.
+Art. 62
+Chiusura dello studio o dell'azienda
+1
+Se uno studio o un'azienda costituisce una minaccia per la salute pubblica, l'Ufficio
+può decretarne la chiusura.
+2
+Le spese per la chiusura sono a carico del titolare dell'autorizzazione, in via sussidiaria del proprietario dello studio o dell'azienda.
+Art. 63
+Pubblicazione
+1
+Il rilascio, la limitazione, la revoca e l'estinzione di un'autorizzazione, la chiusura
+di studi e aziende, le interdizioni dell'esercizio della professione, nonché i divieti di
+esercitare qualsiasi attività nel settore sanitario possono essere pubblicati.
+Art. 64
+
+Disposizioni penali
+1. Cantone
+1
+L'Ufficio sanziona contravvenzioni alla legislazione federale sulle professioni mediche universitarie, sulle professioni psicologiche, sulle professioni sanitarie e sulle
+malattie trasmissibili dell'essere umano.
+2
+Esso punisce le persone interessate con una multa fino a 20 000 franchi in caso di
+infrazioni riguardanti:
+a)
+l'esercizio e l'annuncio di un'attività soggetta all'obbligo di autorizzazione senza disporre dell'autorizzazione all'esercizio della professione (art. 13);
+b)
+il divieto di esercitare un'attività non ammessa senza autorizzazione
+(art. 14 cpv. 1).
+3
+Esso punisce i professionisti della salute con una multa fino a 20 000 franchi in
+caso di infrazioni riguardanti:
+a)
+l'obbligo di indirizzare a un medico la persona trattata (art. 14 cpv. 2);
+b)
+la mancata richiesta del consenso per l'autopsia (art. 32);
+c)
+l'obbligo di collaborazione nell'adempimento dei compiti di vigilanza da parte
+dell'Ufficio (art. 34);
+d)
+le prescrizioni concernenti l'assunzione di collaboratori (art. 35);
+e)
+i loro obblighi di notifica (art. 36);
+19
+
+500.000
+f)
+g)
+
+l'obbligo di trattare pazienti bisognosi di assistenza pubblica (art. 37 cpv. 6);
+il divieto di utilizzare numeri a tariffa maggiorata per il loro numero d'emergenza (art. 45);
+h)
+l'obbligo di collaborazione nella prevenzione e nella lotta contro malattie trasmissibili dell'essere umano (art. 54).
+4
+Esso punisce le aziende del settore sanitario con la multa fino a 50 000 franchi in
+caso di infrazioni riguardanti:
+a)
+l'obbligo di richiedere un'autorizzazione d'esercizio (art. 17);
+b)
+l'obbligo di attenersi al blocco delle ammissioni deciso (art. 26);
+c)
+l'obbligo di salvaguardare i diritti e gli interessi dei pazienti (art. 27);
+d)
+l'obbligo di informare i pazienti (art. 28);
+e)
+l'obbligo di tenere una cartella sanitaria (art. 29);
+f)
+l'obbligo di richiedere il consenso dei pazienti prima di trasmettere dati personali a terzi (art. 30);
+g)
+l'obbligo di richiedere il consenso per l'autopsia (art. 32);
+h)
+le prescrizioni concernenti l'annuncio e la pubblicità (art. 33);
+i)
+l'obbligo di collaborazione nell'adempimento dei compiti di vigilanza da parte
+dell'Ufficio (art. 34);
+j)
+l'obbligo di osservare le prescrizioni concernenti l'assunzione di collaboratori
+(art. 35);
+k)
+i loro obblighi di notifica (art. 36);
+l)
+l'obbligo di custodia e di protezione (art. 40);
+m) l'obbligo di ammettere malati e feriti 24 ore su 24 (art. 41);
+n)
+l'obbligo di indicare il numero di chiamata del servizio di coordinamento cen trale (art. 42);
+o)
+l'obbligo di collaborazione nella prevenzione e nella lotta contro malattie trasmissibili dell'essere umano (art. 54).
+5
+Se durante l'esercizio di un'attività che rientra nello scopo dell'azienda, in un'azienda viene commessa un'infrazione contro una disposizione della presente legge e se
+non risulta possibile attribuire questo atto a una determinata persona fisica, questa
+infrazione viene attribuita alla persona che dirige l'azienda.
+Art. 65
+2. Comuni
+1
+I comuni perseguono infrazioni contro le seguenti disposizioni:
+a)
+tabacco (art. 8 cpv. 1 e 2);
+b)
+esercizio di una struttura per fumatori (art. 9 cpv. 3);
+c)
+sepolture (art. 55 e 56).
+2
+Infrazioni contro gli articoli 8 e 9 nonché contro le disposizioni concernenti le sepolture (art. 55 e 56) sono punite con la multa fino a 20 000 franchi.
+Art. 66
+Controversie risultanti dal rapporto terapeutico
+1
+Controversie di diritto patrimoniale risultanti dal rapporto terapeutico tra paziente e
+aziende del settore sanitario sono giudicate dal giudice civile.
+20
+
+500.000
+Art. 67
+Prelievo di tessuti e cellule
+1
+L'ammissibilità del prelievo di tessuti e cellule rigenerabili da persone incapaci di
+discernimento o minorenni è giudicata, quale autorità indipendente, dal presidente
+del tribunale regionale del rispettivo luogo di domicilio.
+2
+Per la procedura di cui al capoverso 1 fanno stato le disposizioni del Codice di diritto processuale civile svizzero1) concernenti la procedura sommaria.
+
+11. Disposizioni finali
+Art. 68
+Autorizzazioni esistenti
+1
+Le autorizzazioni all'esercizio della professione di terapeuta naturalista nei settori
+della naturopatia tradizionale europea, della medicina tradizionale cinese o
+dell'omeopatia rilasciate prima dell'entrata in vigore della presente legge conservano
+la loro validità nei limiti dell'autorizzazione rilasciata.
+2
+Le autorizzazioni rilasciate a ospedali pubblici e cliniche rimangono valide per dieci anni a contare dalla data del rilascio.
+Art. 69
+Procedimenti pendenti
+1
+A procedimenti disciplinari e penali pendenti al momento dell'entrata in vigore del la presente legge si applica il diritto previgente.
 
 1)
 
-…
+RS 272
 
-Il Governo l'ha dichiarata in vigore, ad eccezione del capitolo VI: «Altre professioni
-dell'igiene pubblica», per il 1° gen. 1985; questo capitolo è stato dichiarato in vigore per il
-1° lug. 1986
-
-15
+21
 
 500.000
 
 Tabella modifiche - Secondo decisione
 Decisione
-02.12.1984
-04.03.2001
-04.03.2001
-04.03.2001
-04.03.2001
-04.03.2001
-04.03.2001
-22.09.2002
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
+02.09.2016
 
-16
+22
 
 Entrata in vigore
-01.01.1985
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2003
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
+01.01.2018
 
 Elemento
 atto normativo
-Art. 12 cpv. 2
-Art. 19bis
-Titolo 5.
-Art. 28b
-Art. 28c
-Art. 28d
-Art. 27 cpv. 1
-Art. 1a
-Art. 4
-Art. 5 cpv. 1
-Art. 5 cpv. 2
-Art. 6
-Art. 6a
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Titolo 3.
-Art. 13 cpv. 1
-Art. 13 cpv. 2
-Art. 13 cpv. 3
-Art. 14
-Art. 15 cpv. 1
-Art. 15 cpv. 2
-Art. 15 cpv. 3
-Art. 15a
-Art. 16 cpv. 2
-Art. 28 cpv. 1
-Art. 28a
-Titolo 6.
-Titolo 6.1.
-Art. 29
-Art. 29a
-Art. 29b
-Art. 30
-Art. 30a
-Art. 31 cpv. 1, a)
-Art. 31 cpv. 3
-Art. 32
-Titolo 6.2.
-Art. 33
-Art. 33a
-Art. 34
-Art. 35
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 42
-Art. 43
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Titolo 7.
-Art. 49
-Art. 50
-Art. 52
-Titolo 8.
 
 Cambiamento
 prima versione
-modifica
-abrogazione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-introduzione
-abrogazione
-modifica
-abrogazione
-revisione totale
-introduzione
-revisione totale
-abrogazione
-modifica titolo
-abrogazione
-abrogazione
-modifica
-modifica
-introduzione
-introduzione
-revisione totale
-modifica
-modifica
-introduzione
-introduzione
-abrogazione
-modifica
-revisione totale
-modifica
-introduzione
-revisione totale
-introduzione
-introduzione
-revisione totale
-introduzione
-modifica
-introduzione
-revisione totale
-introduzione
-revisione totale
-introduzione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-revisione totale
-revisione totale
-abrogazione
-modifica
 
 Rimando AGS
--
-
-500.000
-Decisione
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-25.04.2006
-25.04.2006
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-10.06.2010
-10.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-27.08.2010
-27.08.2010
-16.06.2011
-16.06.2011
-16.06.2011
-07.12.2011
-07.12.2011
-07.12.2011
-31.08.2012
-31.08.2012
-31.08.2012
-31.08.2012
-31.08.2012
-31.08.2012
-31.08.2012
-31.08.2012
-31.08.2012
-18.11.2014
-18.11.2014
-18.11.2014
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-20.10.2015
-20.10.2015
-
-Entrata in vigore
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2007
-01.01.2007
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-
-Elemento
-Art. 53 cpv. 2
-Art. 54 cpv. 2
-Art. 54 cpv. 3
-Art. 54 cpv. 4
-Art. 55
-Art. 6a cpv. 1, f)
-Art. 51 cpv. 2
-Art. 6a cpv. 1, g)
-Art. 15b
-Art. 22
-Art. 22a
-Art. 25
-Art. 36
-Art. 44 cpv. 2
-Art. 50
-Art. 50 cpv. 2
-Art. 50 cpv. 3
-Art. 50 cpv. 4
-Art. 50a
-Art. 50b
-Art. 49 cpv. 3
-Art. 49 cpv. 4
-Art. 15a cpv. 2
-Art. 22a cpv. 2
-Art. 35 cpv. 2
-Art. 35 cpv. 3
-Art. 35 cpv. 4
-Art. 51
-Art. 36 cpv. 1
-Art. 41
-Art. 20 cpv. 3
-Art. 20 cpv. 4
-Art. 34 cpv. 3
-Art. 22a cpv. 1
-Art. 24 cpv. 1
-Art. 35 cpv. 2, b)
-Art. 6a cpv. 1, a)
-Art. 16
-Art. 16 cpv. 1
-Art. 17
-Art. 18
-Art. 19
-Art. 23
-Art. 25 cpv. 1
-Art. 26
-Art. 12 cpv. 2
-Art. 13 cpv. 1, c)
-Art. 13 cpv. 1, d)
-Art. 9
-Art. 9 cpv. 1
-Art. 9 cpv. 2
-Art. 30a cpv. 2
-Art. 9 cpv. 3
-Art. 22a cpv. 1
-
-Cambiamento
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-modifica
-introduzione
-introduzione
-abrogazione
-introduzione
-modifica titolo
-revisione totale
-introduzione
-modifica titolo
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-introduzione
-modifica
-modifica
-modifica
-modifica
-introduzione
-revisione totale
-modifica
-abrogazione
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-abrogazione
-abrogazione
-revisione totale
-revisione totale
-modifica
-abrogazione
-modifica
-modifica
-introduzione
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-modifica
-
-Rimando AGS
-2006, 1799
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2491
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
-2014-031
-2014-031
-2014-031
-2015-005
-2015-005
-2015-005
-2015-005
-2016-001
-2016-001
-
-17
+2017-023
 
 500.000
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 1a
-Art. 4
-Art. 5 cpv. 1
-Art. 5 cpv. 2
-Art. 6
-Art. 6a
-Art. 6a cpv. 1, a)
-Art. 6a cpv. 1, f)
-Art. 6a cpv. 1, g)
-Art. 7
-Art. 8
-Art. 9
-Art. 9
-Art. 9 cpv. 1
-Art. 9 cpv. 2
-Art. 9 cpv. 3
-Art. 10
-Art. 11
-Art. 12 cpv. 2
-Art. 12 cpv. 2
-Titolo 3.
-Art. 13 cpv. 1
-Art. 13 cpv. 1, c)
-Art. 13 cpv. 1, d)
-Art. 13 cpv. 2
-Art. 13 cpv. 3
-Art. 14
-Art. 15 cpv. 1
-Art. 15 cpv. 2
-Art. 15 cpv. 3
-Art. 15a
-Art. 15a cpv. 2
-Art. 15b
-Art. 16
-Art. 16 cpv. 1
-Art. 16 cpv. 2
-Art. 17
-Art. 18
-Art. 19
-Art. 19bis
-Art. 20 cpv. 3
-Art. 20 cpv. 4
-Art. 22
-Art. 22a
-Art. 22a cpv. 1
-Art. 22a cpv. 1
-Art. 22a cpv. 2
-Art. 23
-Art. 24 cpv. 1
-Art. 25
-Art. 25 cpv. 1
-Art. 26
-Art. 27 cpv. 1
-Art. 28 cpv. 1
-Titolo 5.
-Art. 28a
-Art. 28b
-Art. 28c
-Art. 28d
-Titolo 6.
-
-18
 
 Decisione
-02.12.1984
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-31.08.2012
-25.04.2006
-19.04.2007
-19.10.2005
-19.10.2005
-19.10.2005
-13.01.2015
-13.01.2015
-13.01.2015
-20.10.2015
-19.10.2005
-19.10.2005
-04.03.2001
-18.11.2014
-19.10.2005
-19.10.2005
-18.11.2014
-18.11.2014
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-16.06.2010
-19.04.2007
-31.08.2012
-31.08.2012
-19.10.2005
-31.08.2012
-31.08.2012
-31.08.2012
-04.03.2001
-16.06.2011
-16.06.2011
-19.04.2007
-19.04.2007
-07.12.2011
-20.10.2015
-16.06.2010
-31.08.2012
-07.12.2011
-19.04.2007
-31.08.2012
-31.08.2012
-22.09.2002
-19.10.2005
-04.03.2001
-19.10.2005
-04.03.2001
-04.03.2001
-04.03.2001
-19.10.2005
+02.09.2016
 
 Entrata in vigore
-01.01.1985
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2013
-01.01.2007
-01.03.2008
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.04.2006
-01.04.2006
-01.01.2002
-01.01.2016
-01.04.2006
-01.04.2006
-01.01.2016
-01.01.2016
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2011
-01.03.2008
-01.01.2013
-01.01.2013
-01.04.2006
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2002
-01.01.2012
-01.01.2012
-01.03.2008
-01.03.2008
-01.01.2013
-01.01.2017
-01.01.2011
-01.01.2013
-01.01.2013
-01.03.2008
-01.01.2013
-01.01.2013
-01.01.2003
-01.04.2006
-01.01.2002
-01.04.2006
-01.01.2002
-01.01.2002
-01.01.2002
-01.04.2006
+01.01.2018
 
 Cambiamento
 prima versione
-introduzione
-abrogazione
-modifica
-abrogazione
-revisione totale
-introduzione
-modifica
-modifica
-introduzione
-revisione totale
-abrogazione
-modifica titolo
-modifica titolo
-modifica
-modifica
-modifica
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-revisione totale
-modifica
-modifica
-introduzione
-introduzione
-modifica
-introduzione
-modifica titolo
-modifica
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-abrogazione
-introduzione
-introduzione
-abrogazione
-introduzione
-modifica
-modifica
-modifica
-revisione totale
-modifica
-modifica titolo
-modifica
-abrogazione
-modifica
-modifica
-introduzione
-revisione totale
-introduzione
-introduzione
-introduzione
-modifica
 
 Rimando AGS
-2006, 1799
-2015-005
-2015-005
-2015-005
-2016-001
-2014-031
-2014-031
-2014-031
-2010, 2405
-2016-001
-2010, 2491
--
+2017-023
 
-500.000
-Elemento
-Titolo 6.1.
-Art. 29
-Art. 29a
-Art. 29b
-Art. 30
-Art. 30a
-Art. 30a cpv. 2
-Art. 31 cpv. 1, a)
-Art. 31 cpv. 3
-Art. 32
-Titolo 6.2.
-Art. 33
-Art. 33a
-Art. 34
-Art. 34 cpv. 3
-Art. 35
-Art. 35 cpv. 2
-Art. 35 cpv. 2, b)
-Art. 35 cpv. 3
-Art. 35 cpv. 4
-Art. 36
-Art. 36 cpv. 1
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44 cpv. 2
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Titolo 7.
-Art. 49
-Art. 49 cpv. 3
-Art. 49 cpv. 4
-Art. 50
-Art. 50
-Art. 50 cpv. 2
-Art. 50 cpv. 3
-Art. 50 cpv. 4
-Art. 50a
-Art. 50b
-Art. 51
-Art. 51 cpv. 2
-Art. 52
-Titolo 8.
-Art. 53 cpv. 2
-Art. 54 cpv. 2
-Art. 54 cpv. 3
-Art. 54 cpv. 4
-Art. 55
-
-Decisione
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-13.01.2015
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-16.06.2011
-19.10.2005
-16.06.2010
-07.12.2011
-16.06.2010
-16.06.2010
-19.04.2007
-27.08.2010
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-27.08.2010
-19.10.2005
-19.10.2005
-19.04.2007
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-10.06.2010
-10.06.2010
-19.10.2005
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-19.04.2007
-16.06.2010
-25.04.2006
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-
-Entrata in vigore
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2016
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2012
-01.04.2006
-01.01.2011
-01.01.2013
-01.01.2011
-01.01.2011
-01.03.2008
-01.01.2011
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2011
-01.04.2006
-01.04.2006
-01.03.2008
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.01.2011
-01.01.2011
-01.04.2006
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.03.2008
-01.01.2011
-01.01.2007
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-
-Cambiamento
-introduzione
-revisione totale
-introduzione
-introduzione
-revisione totale
-introduzione
-modifica
-modifica
-introduzione
-revisione totale
-introduzione
-revisione totale
-introduzione
-revisione totale
-introduzione
-revisione totale
-modifica
-modifica
-modifica
-introduzione
-revisione totale
-modifica
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-introduzione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-revisione totale
-modifica
-introduzione
-revisione totale
-modifica titolo
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-revisione totale
-modifica
-abrogazione
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-
-Rimando AGS
-2015-005
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
--
-
-19
+23
