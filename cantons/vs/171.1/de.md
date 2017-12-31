@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/95064/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/95068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Organisation der Räte und die
 Beziehungen zwischen den Gewalten
 (GORBG)
-vom 28.03.1996 (Stand 01.05.2017)
+vom 28.03.1996 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30 und folgende, 100 bis 102 und 104 der Kantonsverfassung;
@@ -1755,16 +1755,11 @@ kann Massnahmen zur Verhinderung von Missbräuchen vorsehen.
 Wird der Entscheid bestritten, entscheidet der Grosse Rat.
 
 Die finanziellen Auswirkungen der parlamentarischen Vorstösse werden
-vom Staatsrat baldmöglichst, spätestens aber anlässlich der Behandlung
-beurteilt. Zu diesem Zweck wird jeweils eine aktualisierte Übersicht über die
-finanziellen Auswirkungen (Kosten und Finanzierung) sämtlicher vom
-Grossen Rat seit dem 1. Mai 2013 angenommener Motionen und Postulate
-erstellt. *
+vom Staatsrat baldmöglichst, spätestens jedoch anlässlich der Behandlung
+beurteilt. Hierzu wird jeweils eine aktualisierte Übersicht über die finanziellen Auswirkungen (Kosten und Finanzierung) sämtlicher vom Grossen Rat
+angenommenen Motionen und Postulate erstellt. *
 3
 
-33
-
-171.1
 Art. 106
 
 Dringlichkeit
@@ -1772,6 +1767,9 @@ Dringlichkeit
 Die Motionen, Postulate, Interpellationen und Resolutionen können grundsätzlich nur als dringlich erklärt werden, sofern sie am ersten Tag der Session hinterlegt worden sind.
 1
 
+33
+
+171.1
 Das Büro entscheidet nach Anhören des Staatsrates, ob der Vorstoss als
 dringlich zu behandeln ist.
 2
@@ -1819,9 +1817,6 @@ Die Kommission, die mit der Prüfung der vom Grossen Rat erheblich erklärten pa
 Textes beantragen oder ihr einen Gegenentwurf gegenüberstellen.
 1
 
-34
-
-171.1
 4.1.2.3 Motion
 Art. 110
 
@@ -1831,6 +1826,9 @@ Die Motion ist ein Antrag, durch den der Staatsrat verpflichtet wird, einen
 Entwurf zu einem Verfassungsartikel, gesetzgeberischen Erlass oder Beschluss, der in die Zuständigkeit des Grossen Rates fällt, zu unterbreiten. *
 1
 
+34
+
+171.1
 4.1.2.4 Postulat
 Art. 111
 
@@ -1872,9 +1870,6 @@ Die Resolution ist ein schriftliches Gesuch, das darauf ausgeht, dass der
 Grosse Rat seine Meinung über wichtige Ereignisse ausdrückt.
 1
 
-35
-
-171.1
 Ein Antrag, der Gegenstand einer parlamentarischen Initiative, einer Motion und eines Postulates sein kann, darf nicht zu einer Abstimmung über
 eine Resolution führen.
 2
@@ -1884,6 +1879,9 @@ kann der Präsident des Grossen Rates, im Einvernehmen mit dem Büro
 und dem Staatsrat, einen Resolutionsentwurf, der den Charakter einer Botschaft an das Land hat, beantragen. *
 3
 
+35
+
+171.1
 4.1.2.7 Schriftliche Anfrage
 Art. 114
 
@@ -1924,9 +1922,6 @@ Der Grosse Rat befindet über die Gültigkeit der Initiative entweder sofort
 nach Eingang des Berichts der Justizkommission oder anlässlich der materiellen Prüfung der Initiative.
 1
 
-36
-
-171.1
 Der Grosse Rat kann eine Initiative, welche die Einheit der Materie nicht
 beachtet, trennen oder eine Initiative, die teilweise dem Recht offensichtlich
 widerspricht, nur als teilungültig erklären, sofern die verschiedenen Teile an
@@ -1935,8 +1930,11 @@ sich, beziehungsweise die Teile, die übrig bleiben, gültig sind oder nicht.
 
 3
 
+36
+
 Der Beschluss des Grossen Rates wird im Amtsblatt veröffentlicht.
 
+171.1
 Art. 117
 
 Aufgaben des Staatsrates
@@ -1984,14 +1982,14 @@ einer Frist den Staatsrat oder die mit der Prüfung der Initiative beauftragte
 Kommission, die entsprechenden Texte auszuarbeiten.
 2
 
-37
-
-171.1
 Der Grosse Rat nimmt zuerst und in zwei Lesungen die Texte des Gegenentwurfes an. Nachher beschliesst er über die Initiative. Nimmt er sie an,
 fällt der Gegenentwurf dahin. Verwirft er sie, werden die Initiative und der
 Gegenentwurf der Volksabstimmung unterbreitet.
 3
 
+37
+
+171.1
 Art. 120
 
 Verfassungsinitiative in Form der allgemeinen Anregung
@@ -2033,9 +2031,6 @@ Hat die Initiative die Totalrevision zum Gegenstand, wird diese Frist um
 zwei Jahre verlängert.
 2
 
-38
-
-171.1
 4.1.3.2 Ausserordentliches Referendum
 Art. 123
 
@@ -2046,6 +2041,9 @@ einen dem fakultativen Referendum unterstellten gesetzgeberischen Erlass
 vorgesehen wird, muss spätestens am letzten Tag der Session, in der dieser Erlass angenommen worden ist, gefasst werden.
 1
 
+38
+
+171.1
 Der Staatsrat, die Kommission, die mit der Prüfung des dem Referendum
 unterstellten Erlasses beauftragt war, und die Abgeordneten können sowohl
 unmittelbar vor der Schlussabstimmung als auch anlässlich der Eröffnung
@@ -2076,9 +2074,6 @@ Begriff
 Petitionen sind Begehren von Behörden oder Einzelpersonen, die Vorschläge oder Kritiken beinhalten und die nicht in einer besonderen Rechtsform eingereicht werden müssen.
 1
 
-39
-
-171.1
 4.1.3.5 Begnadigungs- und Einbürgerungsgesuche
 Art. 126 * Begnadigungsgesuche und Einbürgerungsbegehren
 Die Begnadigungsgesuche und Einbürgerungsbegehren werden gemäss
@@ -2090,6 +2085,9 @@ die Einbürgerungsbegehren auch anlässlich anderer Sessionen behandelt
 werden. *
 2
 
+39
+
+171.1
 4.2 Beziehungen zwischen dem Grossen Rat und den
 Gerichtsbehörden
 Art. 127
@@ -3335,6 +3333,14 @@ Art. 13b
 
 eingefügt
 
+10.11.2016
+
+01.01.2018
+
+Art. 105 Abs. 3
+
+geändert
+
 Quelle Publikation
 BO/Abl. 40/2014,
 22/2017
@@ -3344,6 +3350,8 @@ BO/Abl. 40/2014,
 22/2017
 BO/Abl. 40/2014,
 22/2017
+BO/Abl. 49/2016,
+34/2017
 
 51
 
@@ -4041,18 +4049,26 @@ geändert
 
 Art. 105
 Art. 105 Abs. 3
-Art. 106 Abs. 3
+Art. 105 Abs. 3
 
 12.03.2014
 12.03.2014
-09.10.2008
+10.11.2016
 
 01.01.2015
 01.01.2015
-01.03.2009
+01.01.2018
 
 Titel geändert
 geändert
+geändert
+
+Art. 106 Abs. 3
+
+09.10.2008
+
+01.03.2009
+
 geändert
 
 Art. 110 Abs. 1
@@ -4121,22 +4137,14 @@ eingefügt
 
 Art. 132 Abs. 1
 Art. 133 Abs. 1, d)
-Art. 133 Abs. 2
-Art. 133 Abs. 2
 
 28.06.2001
 28.06.2001
-28.06.2001
-11.02.2009
 
 01.05.2002
 01.05.2002
-01.05.2002
-01.01.2011
 
 geändert
-geändert
-eingefügt
 geändert
 
 54
@@ -4176,6 +4184,8 @@ BO/Abl. 45/2008,
 8/2009
 BO/Abl. 15/2014
 BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
@@ -4196,11 +4206,11 @@ BO/Abl. 2/2005,
 17/2005
 BO/Abl. 33/2001
 BO/Abl. 33/2001
-BO/Abl. 33/2001
-BO/Abl. 13/2009
 
 171.1
 Element
+Art. 133 Abs. 2
+Art. 133 Abs. 2
 Art. 133 Abs. 3
 Art. 133 Abs. 4
 Art. 133 Abs. 5
@@ -4212,6 +4222,8 @@ Art. 139 Abs. 3
 
 Beschluss
 28.06.2001
+11.02.2009
+28.06.2001
 28.06.2001
 28.06.2001
 28.06.2001
@@ -4221,6 +4233,8 @@ Beschluss
 28.06.2001
 
 Inkrafttreten
+01.05.2002
+01.01.2011
 01.05.2002
 01.05.2002
 01.05.2002
@@ -4232,6 +4246,8 @@ Inkrafttreten
 
 Änderung
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4241,6 +4257,8 @@ geändert
 geändert
 
 Quelle Publikation
+BO/Abl. 33/2001
+BO/Abl. 13/2009
 BO/Abl. 33/2001
 BO/Abl. 33/2001
 BO/Abl. 33/2001
