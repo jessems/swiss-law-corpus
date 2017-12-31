@@ -4,31 +4,29 @@ sr: "412.101.220.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/665"
 title: "Ordonnance du SEFRI du 25 juillet 2007 sur la formation professionnelle initiale de laborantine/laborantin avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/665/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-665-20140101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/665/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-665-20180101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.58
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Laborantine/Laborantin avec <br>certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale de laborantine/laborantin avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 25 juillet 2007 (Etat le 1<sup>er</sup> janvier 2014)
+du 25 juillet 2007 (Etat le 1<sup>er</sup> janvier 2018)
 
-|  | Laborantine CFC/Laborantin CFC |
+|  | Laborantine CFC/Laborantin CFC Laborantin EFZ/Laborant EFZ Laboratorista AFC |
 |---|---|
-|  | Laborantin EFZ/Laborant EFZ |
-|  | Laboratorista AFC |
 | 65324 | Biologie |
 | 65325 | Chimie |
 | 65326 | Textile |
 | 65327 | Peinture et vernis |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l'innovation (SEFRI),<br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],<br>vu l’art. 50 de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)[^4] et vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5]
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, orientations et durée
 
@@ -105,17 +103,21 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. apprentissage tout au long de la vie;
 - g. civilité.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation donnent aux personnes en formation des directives et des recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et ils les leur expliquent.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 47, let. b, OLT 1, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, à des activités qui comportent des risques élevés d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement. Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés au risque élevé d’accidents ou au risque élevé pour la santé que doivent refléter les objectifs évaluateurs en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-# Section 4 Parts assumées par les différents lieux de formation <br>et langue d’enseignement
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 8 Parts assumées par les différents lieux de formation
 
@@ -161,7 +163,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-Pour l’enseignement de la culture générale, l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6] est applicable.
+Pour l’enseignement de la culture générale, l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7] est applicable.
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -233,7 +235,7 @@ L’examen final porte sur les domaines de qualification suivants selon les moda
 
 - a. travail pratique d’une durée de 40 à 80 heures sous la forme d’un travail pratique individuel (TPI) ou d’une durée de 16 à 20 heures sous la forme d’un travail pratique prescrit (TPP) ou d’un travail effectué dans un contexte donné. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 6 à 8 heures. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure et demie au maximum;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 ###### Art. 19 Conditions de réussite, calcul des notes et pondération des notes
 
@@ -284,7 +286,7 @@ Le bulletin de notes mentionne:
 - b. les notes de chaque domaine de qualification de l’examen final ainsi que la note d’expérience;
 - c. l’orientation choisie.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation des laborantins CFC
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation des laborantins CFC
 
 ###### Art. 23
 
@@ -292,8 +294,8 @@ Le bulletin de notes mentionne:
 
 La Commission suisse pour le développement professionnel et la qualité de la formation des laborantins CFC (commission) est composée:
 
-- a. de deux représentants de l’Union spécialisée des professions de laboratoire (USPL)[^8];
-- b. de quatre à cinq représentants de scienceindustries[^9];
+- a. de deux représentants de l’Union spécialisée des professions de laboratoire (USPL)[^9];
+- b. de quatre à cinq représentants de scienceindustries[^10];
 - c. d’un représentant de la Fédération textile Suisse (FTS);
 - d. d’un représentant de l’Union suisse des fabricants de vernis et peintures (USVP);
 - e. de deux à trois représentants du corps des enseignants spécialisés;
@@ -301,13 +303,13 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques et les orientations sont représentées équitablement.
 
-<sup>3</sup> La commission s’auto-constitue[^10].
+<sup>3</sup> La commission s’auto-constitue[^11].
 
 <sup>4</sup>
 
 La commission est chargée des tâches suivantes:
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques, écologiques[^11] et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert l’approbation des représentants de la Confédération et des cantons;
+- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques, écologiques[^12] et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert l’approbation des représentants de la Confédération et des cantons;
 - b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences décrites aux art. 4 à 6.
 
 # Section 11 Dispositions finales
@@ -318,12 +320,12 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 14 mars 1995 concernant l’apprentissage et l’examen de fin d’apprentissage de laborant en biologie[^12];
-- b. le programme d’enseignement professionnel du 14 mars 1995 pour les laborants en biologie[^13];
-- c. le règlement du 8 septembre 1988 concernant l’apprentissage et l’examen de fin d’apprentissage de laborant en chimie[^14];
-- d. le programme d’enseignement professionnel du 18 janvier 2002 pour les laborantins en chimie[^15] et les laborantins en textile[^16];
-- e. le règlement du 28 octobre 1988 concernant l’apprentissage et l’examen de fin d’apprentissage de laborant en textile[^17];
-- f. le programme d’enseignement professionnel du 18 janvier 2002 (partie C, enseignement spécialisé) pour les laborantins en textile[^18].
+- a. le règlement du 14 mars 1995 concernant l’apprentissage et l’examen de fin d’apprentissage de laborant en biologie[^13];
+- b. le programme d’enseignement professionnel du 14 mars 1995 pour les laborants en biologie[^14];
+- c. le règlement du 8 septembre 1988 concernant l’apprentissage et l’examen de fin d’apprentissage de laborant en chimie[^15];
+- d. le programme d’enseignement professionnel du 18 janvier 2002 pour les laborantins en chimie[^16] et les laborantins en textile[^17];
+- e. le règlement du 28 octobre 1988 concernant l’apprentissage et l’examen de fin d’apprentissage de laborant en textile[^18];
+- f. le programme d’enseignement professionnel du 18 janvier 2002 (partie C, enseignement spécialisé) pour les laborantins en textile[^19].
 
 <sup>2</sup>
 
@@ -345,21 +347,22 @@ Sont révoquées:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 17 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.111
-[^5]: Version du 13 août 2013
-[^6]: RS 412.101.241
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 38 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 38 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: RS 412.101.241
-[^8]: Version du 15 décembre 2010
-[^9]: Version du 19 août 2013
-[^10]: Version du 15 décembre 2010
+[^8]: RS 412.101.241
+[^9]: Version du 15 décembre 2010
+[^10]: Version du 19 août 2013
 [^11]: Version du 15 décembre 2010
-[^12]: FF 1995 III 801
+[^12]: Version du 15 décembre 2010
 [^13]: FF 1995 III 801
-[^14]: FF 1988 III 1404
-[^15]: FF 2002 6835
-[^16]: FF 2002 6833
-[^17]: FF 1989 I 539
-[^18]: FF 2002 6833
+[^14]: FF 1995 III 801
+[^15]: FF 1988 III 1404
+[^16]: FF 2002 6835
+[^17]: FF 2002 6833
+[^18]: FF 1989 I 539
+[^19]: FF 2002 6833
