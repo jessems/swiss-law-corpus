@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.371"
 title: "Verordnung über die Organisation des Jugendheims Aarburg"
 lang: "de"
-version: "2017-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.371/versions/2368/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.371/versions/2550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/345"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation des Jugendheims Aarburg
 
-Vom 21.01.2004 (Stand 01.03.2017)
+Vom 21.01.2004 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 16 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^1], § 18 Abs. 1 des Einführungsgesetzes zur Schweizerischen Jugendstrafprozessordnung (EG JStPO) vom 16. März 2010[^2], § 67t<sup>bis</sup> Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^3] und § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4], \*
+gestützt auf § 16 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^1], § 18 Abs. 1 des Einführungsgesetzes zur Schweizerischen Jugendstrafprozessordnung (EG JStPO) vom 16. März 2010[^2], § 63 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^3] und § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4], \*
 
 beschliesst:
 
@@ -188,9 +188,9 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Gegen Disziplinarverfügungen können die Eingewiesenen innert drei Tagen seit Eröffnung schriftlich und begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Heimpersonal übergeben wird. \*
+<sup>2</sup> Gegen Disziplinarverfügungen können die Eingewiesenen innert drei Tagen seit Eröffnung schriftlich und begründet Beschwerde beim Amt für Justizvollzug erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Heimpersonal übergeben wird. \*
 
-<sup>3</sup> Bei Gutheissung der Beschwerde kann das Departement Volkswirtschaft und Inneres eine andere Disziplinarstrafe oder -massnahme gemäss § 13 Abs. 2 anordnen. \*
+<sup>3</sup> Bei Gutheissung der Beschwerde kann das Amt für Justizvollzug eine andere Disziplinarstrafe oder -massnahme gemäss § 13 Abs. 2 anordnen. \*
 
 <sup>4</sup> Beschwerdeentscheide in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
@@ -202,7 +202,7 @@ beschliesst:
 
 <sup>1</sup> Gegen Anordnungen und Verfügungen von Angestellten können die Eingewiesenen Beschwerde bei der Direktorin oder dem Direktor erheben. \*
 
-<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide der Direktorin oder des Direktors kann beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide der Direktorin oder des Direktors kann beim Amt für Justizvollzug Beschwerde erhoben werden. Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
 <sup>3</sup> Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
 
@@ -326,6 +326,10 @@ Pfirter
 | 21.12.2016 | 01.03.2017 | § 14 Abs. 2 | geändert | 2017/1-10 |
 | 21.12.2016 | 01.03.2017 | § 14 Abs. 3 | geändert | 2017/1-10 |
 | 21.12.2016 | 01.03.2017 | § 14 Abs. 4 | geändert | 2017/1-10 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
+| 25.10.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 14 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 15 Abs. 2 | geändert | 2017/9-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -335,6 +339,7 @@ Pfirter
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
 | Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | Ingress | 21.12.2016 | 01.03.2017 | geändert | 2017/1-10 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 1 | 21.12.2016 | 01.03.2017 | Titel geändert | 2017/1-10 |
 | § 1 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 1 Abs. 1 | 21.12.2016 | 01.03.2017 | geändert | 2017/1-10 |
@@ -409,18 +414,21 @@ Pfirter
 | § 14 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
 | § 14 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 14 Abs. 2 | 21.12.2016 | 01.03.2017 | geändert | 2017/1-10 |
+| § 14 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 14 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
 | § 14 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 14 Abs. 3 | 21.12.2016 | 01.03.2017 | geändert | 2017/1-10 |
+| § 14 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 14 Abs. 4 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
 | § 14 Abs. 4 | 21.12.2016 | 01.03.2017 | geändert | 2017/1-10 |
 | § 15 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 15 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
 | § 15 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 15 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 
 [^1]: SAR 251.200
 [^2]: SAR 251.300
-[^3]: SAR 210.100
+[^3]: SAR 210.300
 [^4]: SAR 271.200
 [^5]: Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
 [^6]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0)
