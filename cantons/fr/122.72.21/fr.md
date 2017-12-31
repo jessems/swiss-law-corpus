@@ -3,46 +3,46 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/21007/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/21014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
 
 122.72.21
-Arrêté
-du 19 novembre 1990
+Arrêté concernant la classification des fonctions du
+personnel de l'Etat
+du 19.11.1990 (version entrée en vigueur le 01.01.2018)
 
-concernant la classification des fonctions du personnel de
-l’Etat
-Le Conseil d’Etat du canton de Fribourg
+Le Conseil d'Etat du canton de Fribourg
 Vu les articles 4, 13 et 14 de la loi du 26 février 1987 sur les traitements du
-personnel de l’Etat (ci-après : LTP) ;
-Vu les arrêtés sectoriels de classification ;
-Considérant :
-Il y a lieu, conformément à l’article 13 al. 3 LTP, de publier la
-classification actuelle des fonctions.
+personnel de l'Etat (ci-après: LTP);
+Vu les arrêtés sectoriels de classification;
+Considérant:
+Il y a lieu, conformément à l'article 13 al. 3 LTP, de publier la classification
+actuelle des fonctions.
 Sur la proposition de la Direction des finances,
 
-Arrête :
+Arrête:
 Art. 1
-Champ d’application
-1 Le présent arrêté fixe la classification des fonctions dans l’échelle des
-traitements prévue à l’article 4 LTP.
-2 La classification des fonctions dans l’échelle des traitements hors classe
-fait l’objet d’un arrêté particulier.
+Champ d'application
+1
+Le présent arrêté fixe la classification des fonctions dans l'échelle des trai tements prévue à l'article 4 LTP.
+2
+La classification des fonctions dans l'échelle des traitements hors classe
+fait l'objet d'un arrêté particulier.
 Art. 2
 Tableau de classification
-Les fonctions du personnel de l’Etat sont classées d’après le tableau en
-annexe.
+1
+Les fonctions du personnel de l'Etat sont classées d'après le tableau en an nexe 1.
 Art. 3
 Fonctions de référence
-Les fonctions énumérées dans le tableau de classification sont des fonctions
-de référence.
+1
+Les fonctions énumérées dans le tableau de classification sont des fonctions de référence.
 Art. 4
 Attribution des classes initiales et des classes de sélection
-1 Les classes attribuées par le tableau de classification aux fonctions de
-référence sont des classes de fonction (art. 14 let. b LTP).
+1
+Les classes attribuées par le tableau de classification aux fonctions de référence sont des classes de fonction (art. 14 let. b LTP).
 
 1
 
@@ -50,73 +50,808 @@ Personnel de l'Etat, classification des fonctions – A
 
 122.72.21
 
-Les classes initiales (art. 14 let. a LTP) attribuées aux fonctions de
-référence sont les classes de traitement immédiatement inférieures aux
-classes de fonction fixées par le tableau de classification.
-2bis Pour les collaborateurs engagés après le 1er mars 1994, les classes
-initiales (art. 14 let. a LTP) attribuées aux fonctions de référence sont les
-classes de traitement situées deux classes en dessous des classes de fonction
-fixées par le tableau de classification.
-3 Les classes de sélection (art. 14 let. c LTP) attribuées aux fonctions de
-référence sont les classes de traitement immédiatement supérieures aux
-classes de fonction fixées par le tableau de classification. Toutefois, le
-Conseil d’Etat peut, pour certaines fonctions, attribuer des classes de
-sélection non contiguës aux classes de fonction. La liste de ces fonctions
-fait l’objet d’un arrêté particulier.
 2
 
+Les classes initiales (art. 14 let. a LTP) attribuées aux fonctions de réfé rence sont les classes de traitement immédiatement inférieures aux classes
+de fonction fixées par le tableau de classification.
+2bis
+Pour les collaborateurs engagés après le 1er mars 1994, les classes initiales (art. 14 let. a LTP) attribuées aux fonctions de référence sont les
+classes de traitement situées deux classes en dessous des classes de fonction
+fixées par le tableau de classification.
+3
+Les classes de sélection (art. 14 let. c LTP) attribuées aux fonctions de référence sont les classes de traitement immédiatement supérieures aux
+classes de fonction fixées par le tableau de classification. Toutefois, le
+Conseil d'Etat peut, pour certaines fonctions, attribuer des classes de sélec tion non contiguës aux classes de fonction. La liste de ces fonctions fait
+l'objet d'un arrêté particulier.
 Art. 5
-Classification dans l’éventail des classes de fonction
-1 Lorsque plusieurs classes de fonction sont attribuées à une fonction de
-référence, la classification dans l’éventail des classes est établie par le
-Conseil d’Etat.
-2 Cette classification figure dans des directives adoptées par le Conseil
-d’Etat et distribuées aux autorités d’engagement ainsi qu’au Service du
-personnel et d’organisation.
+Classification dans l'éventail des classes de fonction
+1
+Lorsque plusieurs classes de fonction sont attribuées à une fonction de référence, la classification dans l'éventail des classes est établie par le Conseil
+d'Etat.
+2
+Cette classification figure dans des directives adoptées par le Conseil
+d'Etat et distribuées aux autorités d'engagement ainsi qu'au Service du personnel et d'organisation.
 Art. 6
 Rattachement des postes de travail
+1
 Chaque poste de travail est rattaché à une fonction de référence et à une
-classe de fonction conformément au tableau de classification et aux
-directives adoptées par le Conseil d’Etat en vertu de l’article 5 al. 2.
+classe de fonction conformément au tableau de classification et aux direc tives adoptées par le Conseil d'Etat en vertu de l'article 5 al. 2.
 Art. 7
-
 Information
-
-Lors de l’entrée en vigueur du présent arrêté, le collaborateur reçoit une
-information indiquant son rattachement à une fonction de référence.
+1
+Lors de l'entrée en vigueur du présent arrêté, le collaborateur reçoit une information indiquant son rattachement à une fonction de référence.
 Art. 8
-
 Modification de la classification
-
-Les modifications de la classification telle qu’elle résulte du tableau de
-classification et des directives adoptées par le Conseil d’Etat sont soumises
-à la procédure prévue par le règlement du 11 juin 1991 relatif à la
-procédure d’évaluation et de classification des fonctions du personnel de
-l’Etat.
+1
+Les modifications de la classification telle qu'elle résulte du tableau de
+classification et des directives adoptées par le Conseil d'Etat sont soumises
+à la procédure prévue par le règlement du 11 juin 1991 relatif à la procédure
+d'évaluation et de classification des fonctions du personnel de l'Etat.
 Art. 9
-
 Abrogation
-
+1
 Les arrêtés sectoriels et individuels de classification sont abrogés.
 
 2
 
 Personnel de l'Etat, classification des fonctions – A
 
+122.72.21
+
 Art. 10
+Entrée en vigueur et publication
+1
+Cet arrêté entre en vigueur le 1er janvier 1991.
+2
+Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+
+Classification des fonctions du personnel de l’Etat de Fribourg
+(art. 2)
+
+3
 
 122.72.21
 
-Entrée en vigueur et publication
+Personnel de l'Etat, classification des fonctions – A
 
-1 Cet arrêté entre en vigueur le 1er janvier 1991.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+Tableau des modifications – Par date d'adoption
+Adoption
 
-———————
+Elément touché
 
-Classification des fonctions du personnel de l’Etat de
-Fribourg
+19.11.1990
+11.06.1991
+29.10.1991
+16.11.1992
+03.05.1993
+16.07.1993
+15.03.1994
+14.07.1995
+21.01.1997
+09.06.1998
+09.12.1998
+29.06.1999
+07.02.2000
+20.03.2000
+03.10.2000
+24.04.2001
+01.05.2001
+29.05.2001
+04.02.2002
+14.11.2002
+14.11.2002
+17.12.2002
+18.02.2003
+25.02.2003
+24.03.2003
+23.06.2003
+06.10.2003
+03.11.2003
+16.12.2003
+16.12.2003
+03.05.2004
+06.07.2004
+17.08.2005
+20.12.2005
+20.12.2005
+12.12.2006
+11.06.2007
+14.11.2007
+09.12.2008
+03.02.2009
+07.04.2009
+15.09.2009
+22.12.2009
+04.05.2010
+30.11.2010
+01.03.2011
+03.10.2011
+11.10.2011
+13.12.2011
+
+Acte
+Art. 8
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Art. 4
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Art. 5
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+acte de base
+modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+
+4
+
+Entrée en
+vigueur
+01.01.1991
+01.01.1992
+01.01.1992
+01.01.1993
+03.05.1993
+01.09.1993
+01.03.1994
+14.07.1995
+01.01.1997
+01.07.1998
+01.01.1999
+01.01.1999
+01.03.2000
+01.04.2000
+01.10.2000
+01.07.2001
+01.06.2001
+01.09.2001
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2004
+01.07.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.03.2004
+01.09.2004
+01.09.2005
+01.01.2006
+01.01.2006
+01.01.2007
+01.07.2007
+01.01.2008
+01.08.2009
+01.03.2009
+01.05.2009
+01.10.2009
+01.01.2010
+01.01.2010
+01.01.2011
+01.03.2011
+01.01.2012
+01.09.2011
+01.01.2012
+
+Source (ROF depuis 2002)
+BL/AGS 1990 f 502 / d 510
+BL/AGS 1991 f 302 / d 308
+BL/AGS 1991 f 591 / d 603
+BL/AGS 1992 f 490 / d 492
+BL/AGS 1993 f 242 / d 241
+BL/AGS 1993 f 370 / d 374
+BL/AGS 1994 f 200 / d 204
+BL/AGS 1995 f 377 / d 379
+BL/AGS 1997 f 38 / d 38
+BL/AGS 1998 f 317 / d 319
+BL/AGS 1998 f 630 / d 639
+BL/AGS 1999 f 239 / d 242
+BL/AGS 2000 f 33 / d 36
+BL/AGS 2000 f 89 / d 93
+BL/AGS 2000 f 630 / d 606
+BL/AGS 2001 f 207 / d 212
+BL/AGS 2001 f 223 / d 226
+BL/AGS 2001 f 245 / d 248
+2002_018
+2002_120
+2002_120
+2003_024
+2003_041
+2003_045
+2003_053
+2003_092
+2003_123
+2003_149
+2003_188
+2004_008
+2004_058
+2004_087
+2005_078
+2005_149
+2005_148
+2007_022
+2007_065
+2007_107 + 2008_001
+2008_146
+2009_009
+2009_039
+2009_103
+2009_149
+2010_056
+2010_153
+2011_021
+2011_096
+2011_098 (d)
+2011_144
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Adoption
+
+Elément touché
+
+30.04.2013
+23.06.2014
+23.06.2014
+30.06.2014
+15.12.2014
+15.12.2014
+23.12.2014
+05.05.2015
+16.02.2016
+12.04.2016
+04.07.2016
+02.05.2017
+03.07.2017
+03.07.2017
+29.08.2017
+05.12.2017
+19.12.2017
+
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+
+Entrée en
+vigueur
+01.06.2013
+01.07.2014
+01.07.2014
+01.07.2014
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.01.2016
+01.05.2016
+01.08.2016
+01.01.2017
+01.08.2017
+01.08.2017
+01.07.2017
+01.01.2018
+01.01.2018
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.1991
+01.03.1994
+01.01.2003
+01.01.1992
+01.01.1992
+01.01.1993
+03.05.1993
+01.09.1993
+14.07.1995
+01.01.1997
+01.07.1998
+01.01.1999
+01.01.1999
+01.03.2000
+01.04.2000
+01.10.2000
+01.07.2001
+01.06.2001
+01.09.2001
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2004
+01.07.2003
+
+Source (ROF depuis 2002)
+
+2013_030
+2014_058
+2014_061
+2014_056
+2014_108
+2014_109
+2014_115
+2015_042
+2016_028
+2016_057
+2016_096
+2017_036
+2017_065
+2017_066
+2017_073
+2017_107
+2017_124
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 4
+Art. 5
+Art. 8
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+
+Adoption
+19.11.1990
+15.03.1994
+14.11.2002
+11.06.1991
+29.10.1991
+16.11.1992
+03.05.1993
+16.07.1993
+14.07.1995
+21.01.1997
+09.06.1998
+09.12.1998
+29.06.1999
+07.02.2000
+20.03.2000
+03.10.2000
+24.04.2001
+01.05.2001
+29.05.2001
+04.02.2002
+14.11.2002
+17.12.2002
+18.02.2003
+25.02.2003
+24.03.2003
+23.06.2003
+
+5
+
+BL/AGS 1990 f 502 / d 510
+BL/AGS 1994 f 200 / d 204
+2002_120
+BL/AGS 1991 f 302 / d 308
+BL/AGS 1991 f 591 / d 603
+BL/AGS 1992 f 490 / d 492
+BL/AGS 1993 f 242 / d 241
+BL/AGS 1993 f 370 / d 374
+BL/AGS 1995 f 377 / d 379
+BL/AGS 1997 f 38 / d 38
+BL/AGS 1998 f 317 / d 319
+BL/AGS 1998 f 630 / d 639
+BL/AGS 1999 f 239 / d 242
+BL/AGS 2000 f 33 / d 36
+BL/AGS 2000 f 89 / d 93
+BL/AGS 2000 f 630 / d 606
+BL/AGS 2001 f 207 / d 212
+BL/AGS 2001 f 223 / d 226
+BL/AGS 2001 f 245 / d 248
+2002_018
+2002_120
+2003_024
+2003_041
+2003_045
+2003_053
+2003_092
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Elément touché
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+
+Adoption
+06.10.2003
+03.11.2003
+16.12.2003
+16.12.2003
+03.05.2004
+06.07.2004
+17.08.2005
+20.12.2005
+20.12.2005
+12.12.2006
+11.06.2007
+14.11.2007
+09.12.2008
+03.02.2009
+07.04.2009
+15.09.2009
+22.12.2009
+04.05.2010
+30.11.2010
+01.03.2011
+03.10.2011
+11.10.2011
+13.12.2011
+30.04.2013
+23.06.2014
+23.06.2014
+30.06.2014
+15.12.2014
+15.12.2014
+23.12.2014
+05.05.2015
+16.02.2016
+12.04.2016
+04.07.2016
+02.05.2017
+03.07.2017
+03.07.2017
+29.08.2017
+05.12.2017
+19.12.2017
+
+6
+
+Entrée en
+vigueur
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.03.2004
+01.09.2004
+01.09.2005
+01.01.2006
+01.01.2006
+01.01.2007
+01.07.2007
+01.01.2008
+01.08.2009
+01.03.2009
+01.05.2009
+01.10.2009
+01.01.2010
+01.01.2010
+01.01.2011
+01.03.2011
+01.01.2012
+01.09.2011
+01.01.2012
+01.06.2013
+01.07.2014
+01.07.2014
+01.07.2014
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.01.2016
+01.05.2016
+01.08.2016
+01.01.2017
+01.08.2017
+01.08.2017
+01.07.2017
+01.01.2018
+01.01.2018
+
+Source (ROF depuis 2002)
+2003_123
+2003_149
+2003_188
+2004_008
+2004_058
+2004_087
+2005_078
+2005_149
+2005_148
+2007_022
+2007_065
+2007_107 + 2008_001
+2008_146
+2009_009
+2009_039
+2009_103
+2009_149
+2010_056
+2010_153
+2011_021
+2011_096
+2011_098 (d)
+2011_144
+2013_030
+2014_058
+2014_061
+2014_056
+2014_108
+2014_109
+2014_115
+2015_042
+2016_028
+2016_057
+2016_096
+2017_036
+2017_065
+2017_066
+2017_073
+2017_107
+2017_124
+
+Personnel de l'Etat, classification des fonctions – A
+
+122.72.21
+
+ANNEXE 1
+Classification des fonctions du personnel de l’Etat de Fribourg (art. 2)
+
 TABLE DES MATIERES
 1 00
 1 10
@@ -172,12 +907,9 @@ Services généraux
 
 2 40
 
-Prisons
+Etablissement de détention fribourgeois (EDFR)
 
-2 50
-
-Etablissements de Bellechasse (EB)
-
+…
 3 00
 
 Enseignement
@@ -193,13 +925,8 @@ Ecoles du cycle d’orientation (CO)
 3 30
 
 Enseignement professionnel (selon OFFT)
-3
-
-Personnel de l'Etat, classification des fonctions – A
 
 3 35
-
-122.72.21
 
 Ecoles professionnelles (EPAI, EPAC, EM)
 
@@ -214,8 +941,13 @@ Haute Ecole pédagogique (HEP)
 3 47
 
 Hautes écoles spécialisées HE (HEF-TG, HEP, EPS)
+1
+
+Personnel de l'Etat, classification des fonctions – A
 
 3 50
+
+122.72.21
 
 Ecoles du degré secondaire supérieur (DSS)
 
@@ -280,9 +1012,11 @@ Expertise de véhicules
 Arsenal (ARS)
 
 5 00
-5 10
 
 Technique et scientifique
+
+5 10
+
 Domaine général technique et scientifique
 
 5 20
@@ -316,27 +1050,23 @@ Informatique
 5 50
 
 Institut agricole de l’Etat de Fribourg
-4
-
-Personnel de l'Etat, classification des fonctions – A
-
-122.72.21
 
 5 55
 
 Etablissement cantonal d’assurance des bâtiments (ECAB)
 
 6 00
-
-Médical-paramédical-social
-
 6 10
 
+Médical-paramédical-social
 Personnel extrahospitalier
 
 6 20
 
 Soins dentaires scolaires
+2
+
+Personnel de l'Etat, classification des fonctions – A
 
 6 30
 
@@ -362,8 +1092,13 @@ Personnel médico-technique et thérapeutique
 
 Personnel d’exploitation et d’intendance
 
+122.72.21
+
 Abréviations
-ABS Association des bibliothécaires suisses
+ABS
+
+Association des bibliothécaires suisses
+
 ARS
 
 Arsenal cantonal
@@ -389,9 +1124,9 @@ DSS
 
 Degré secondaire supérieur
 
-EB Etablissements de Bellechasse
 ECAB Etablissement cantonal d’assurance des bâtiments
 ECAS Etablissement cantonal des assurances sociales
+EDFR Etablissement de détention fribourgeois
 EIA
 
 Ecole d’ingénieurs et d’architectes
@@ -403,12 +1138,6 @@ EPF
 Ecole polytechnique fédérale
 
 ET Ecole technique
-5
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-
 ETS
 
 Ecole technique supérieure
@@ -428,6 +1157,11 @@ Hautes écoles spécialisées
 IAG
 
 Institut agricole de l’Etat de Fribourg, à Grangeneuve
+3
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
 
 IEI Installations électriques intérieures
 LTP
@@ -488,14 +1222,6 @@ Aide de bureau
 Employé/e de bureau
 
 06–08
-6
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 050
 
@@ -532,6 +1258,15 @@ Assistant/e de direction
 16–18
 
 c
+
+4
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 150
 
@@ -622,9 +1357,6 @@ Chef de secteur
 18–24
 
 390
-
-18–24
-
 410
 
 Préposé/e d’un office
@@ -669,25 +1401,7 @@ Adjoint/e de l’administrateur *
 
 Chef/fe de service adjoint/e
 
-180
-190
-
-18–20
-
-scientifique 20–24
-
 25–32
-
-m
-
-7
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 590
 
@@ -724,6 +1438,25 @@ Conseiller/ère juridique
 Conseiller/ère économique
 
 26–30
+
+180
+190
+
+18–20
+
+18–24
+scientifique 20–24
+
+5
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 710
 
@@ -856,25 +1589,6 @@ Chef de la comptabilité générale de l’Etat
 
 Taxation – contrôle – révision
 
-m
-
-m
-
-* Pour les établissements selon l’article 2 RPers.
-
-m
-
-m
-
-8
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
 010
 
 Taxateur/trice assurance-chômage
@@ -914,6 +1628,25 @@ Contrôleur/euse fiscal/e principal/e
 Aide-réviseur
 
 14–16
+
+m
+
+m
+
+* Pour les établissements selon l’article 2 RPers.
+
+6
+
+m
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 130
 
@@ -1040,23 +1773,7 @@ sociales (ECAS)
 
 Collaborateur/trice spécialisé/e ECAS
 
-c
-
-du 10–12
-
 10–12
-
-m
-
-m
-9
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 020
 
@@ -1092,6 +1809,25 @@ Justice – police – prison
 2 10
 
 Justice
+
+du 10–12
+
+réadaptation 22
+
+7
+
+c
+
+m
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 010
 
@@ -1202,25 +1938,6 @@ cantonal
 
 Magistrat/e de 1re instance
 
-réadaptation 22
-
-au
-
-15
-
-Tribunal 26–29
-
-33
-
-10
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
 330
 
 ...
@@ -1262,6 +1979,25 @@ m
 Agent/e spécialisé/e
 
 17
+
+au
+
+15
+
+Tribunal 26–29
+
+33
+
+8
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 090
 
@@ -1392,28 +2128,6 @@ Chef/fe de corps
 
 30–32
 
-440
-450
-
-m
-
-m
-
-24–25
-24–25
-m
-
-m
-
-11
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
 2 35
 
 Services généraux
@@ -1460,6 +2174,26 @@ Chef/fe de secteur
 
 24–26
 
+440
+450
+
+9
+
+m
+
+24–25
+24–25
+m
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
+
 490
 
 Chef/fe des services généraux adjoint/e
@@ -1467,48 +2201,40 @@ Chef/fe des services généraux adjoint/e
 27
 
 510
-
-Chef/fe des services généraux
-
-29–31
-
 2 40
 
-Prisons
+Chef/fe des services généraux
+29–31
+Etablissement de détention fribourgeois
+(EDFR)
 
 010
 
 Agent/e de détention
 
-15
-
 030
 
-Surveillant/e-chef/fe remplaçant/e
-
-15
+…
 
 050
 
-Surveillant/e-chef/fe
-
-17
+…
 
 2 50
 
-Etablissements de Bellechasse (EB)
+…
 
 010
 
-Agent/e de détention EB
+…
+
+030
 
 15
 
 m
 
-030
-
-Responsable de secteur EB
+Responsable de secteur
 
 17–19
 
@@ -1516,7 +2242,7 @@ m
 
 050
 
-Chef de brigade EB
+Chef/fe de brigade
 
 16
 
@@ -1560,6 +2286,9 @@ m
 
 070
 110
+
+c
+
 120
 
 Responsable d’établissement
@@ -1579,22 +2308,6 @@ Enseignant/e de branches spéciales CO
 Educateur/trice spécialisé/e
 
 18
-
-m
-
-c
-
-24
-m
-
-12
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 070
 
@@ -1639,7 +2352,18 @@ Maître/sse professionnel/elle
 
 c
 
-3 35
+10
+
+24
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
+
 050
 
 Ecoles professionnelles
@@ -1662,6 +2386,8 @@ Directeur/trice d’une école de formation 30
 professionnelle initiale
 Haute Ecole fribourgeoise de technique et
 de gestion (HEF-TG)
+
+3 35
 
 110
 3 40
@@ -1703,8 +2429,6 @@ indemnité
 
 Doyen/ne HEP
 
-28–29
-
 090
 3 47
 
@@ -1728,15 +2452,6 @@ Professeur/e HE
 25
 
 m
-
-13
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 160
 
@@ -1767,20 +2482,37 @@ Enseignant/e DSS
 Proviseur/e de collège
 Directeur/trice d’une
 secondaire supérieur
-Consultant-e-s
-–
-scolaires
 
 26
 
 120
-3 60
+
+28–29
 
 école
+
+11
 
 du
 
 degré 30
+
+m
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
+
+3 60
+
+Consultant-e-s
+scolaires
+
+010
 
 Collaborateur/trice pédagogique
 
@@ -1826,17 +2558,12 @@ professionnelle
 Directeur/trice école du degré secondaire 28–29
 supérieur
 
+150
 170
 
-m
+–
 
 inspecteurs/trices
-
-010
-
-150
-
-m
 
 3 70
 
@@ -1869,30 +2596,7 @@ Université (Uni)
 
 Maître/sse de sport Uni
 
-artistique
-
-de
-
-m
-
-m
-
-m
-
-branches 25
-
-23–25
-14
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
 030
-
-CL
-
 040
 
 Maître/sse assistant/e Uni
@@ -1935,6 +2639,29 @@ Directeur/trice d’institut Uni
 Professeur associé/e
 
 31
+
+artistique
+
+de
+
+branches 25
+
+23–25
+
+12
+
+m
+
+m
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 140
 
@@ -2065,14 +2792,6 @@ Personnel de nettoyage
 Aide-concierge
 
 04–06
-15
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 050
 
@@ -2133,6 +2852,14 @@ m
 Chef d’exploitation
 
 13–15
+13
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 4 35
 
@@ -2206,15 +2933,15 @@ m
 
 050
 
-Forestier/ière bûcheron/ne spécialisé/e
-Chef/fe d’équipe (forestier/ière
-bûcheron/ne)
-
 11
 
 m
 
 070
+
+Forestier/ière bûcheron/ne spécialisé/e
+Chef/fe d’équipe (forestier/ière
+bûcheron/ne)
 
 12
 
@@ -2262,18 +2989,6 @@ Arsenal (ARS)
 
 Employé/e d’exploitation ARS
 
-m
-
-04–05
-16
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
 030
 
 Employé/e d’exploitation spécialisé/e ARS 06–09
@@ -2309,6 +3024,21 @@ Employé/e technique
 Employé/e technique qualifié/e
 
 08–10
+
+14
+
+04–05
+
+12–15
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 050
 
@@ -2421,26 +3151,17 @@ conduite
 
 Expert/e de la circulation
 
-12–15
-
 12–13
 
 c
-
-17
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 030
 
 Expert/e principal/e de la circulation
 
 14–15
+
+c
 
 050
 
@@ -2482,7 +3203,19 @@ Archéologie (SAEF)
 
 Technicien/ne de fouille
 
+scientifique 18–20
+
 13
+15
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 020
 
@@ -2581,35 +3314,11 @@ Chef de laboratoire EPF/universitaire
 24–28
 
 5 37
+020
 
 Service vétérinaire
 Assistant/e officiel/le au contrôle des 12–14
 viandes
-
-020
-
-c
-
-scientifique 18–20
-
-15–16
-
-m
-m
-
-m
-
-m
-m
-
-18
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 030
 
@@ -2655,7 +3364,29 @@ Informatique
 
 Aide d’exploitation
 
+15–16
+
+14–16
+
 04
+
+16
+
+m
+
+m
+
+m
+m
+
+c
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 030
 
@@ -2773,21 +3504,6 @@ Chef d’un centre de calcul de l’Uni
 
 25–27
 
-14–16
-
-c
-
-c
-
-19
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
 430
 
 …
@@ -2842,6 +3558,21 @@ Directeur/trice école ménagère agricole
 
 ...
 
+c
+
+18–24
+
+17
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
+
 090
 
 Inspecteur/trice de laiterie
@@ -2881,9 +3612,6 @@ IAG
 
 210
 230
-
-18–24
-
 250
 
 Ingénieur ETS, IAG
@@ -2929,29 +3657,10 @@ Adjoint/e à l’inspecteur cantonal ECAB
 20–22
 
 070
-
-Inspecteur/trice des taxes et sinistres
-
-22–24
-
-m
-
-18–22
-scientifique
-
-IAG 25–26
-
-20
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
 090
 
+Inspecteur/trice des taxes et sinistres
+22–24
 Inspecteur/trice technique des sapeurs- 22–24
 pompiers
 
@@ -3005,13 +3714,28 @@ Infirmier/ière diplômé/e CRS
 
 070
 
+Infirmier/ière de santé publique
+
 18
+
+scientifique
+
+18
+
+18–22
+IAG 25–26
 
 m
 
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
+
 090
 
-Infirmier/ière de santé publique
 Conseiller/ère en santé sexuelle
 et reproductive
 
@@ -3132,14 +3856,6 @@ Médecin dentiste
 Médecin orthodontiste
 
 31–33
-21
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
 
 050
 
@@ -3195,15 +3911,21 @@ Personnel soignant
 
 010
 
-Assistant/e technique
-
-05–06
+…
 
 020
 
 Auxiliaire de soins
 
 06
+19
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
 
 030
 
@@ -3302,15 +4024,6 @@ m
 
 m
 
-21
-
-m
-
-210
-230
-
-soins
-
 250
 
 ...
@@ -3318,18 +4031,7 @@ soins
 260
 
 Infirmier/ière enseignant/e
-
-et
-
-22
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
+21
 Infirmier/ière
 responsable
 de 22
@@ -3357,6 +4059,9 @@ Infirmier/ière-chef/fe de site
 25–29
 
 390
+
+27–29
+
 6 34
 
 Infirmier/ière-chef général/e
@@ -3376,11 +4081,57 @@ Aide-moniteur/trice
 
 06–07
 
+040
+
+Agent/e de stérilisation
+
+05–06
+
+210
+230
+
+270
+290
+310
+
+soins
+
+et
+
+20
+
+m
+
+m
+
+m
+
+et
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – A
+Fonctions :
+
+CL
+
 050
 
 Assistant/e en pharmacie
 
 11
+
+m
+
+060
+
+Assistant/e technique en salle d’opération
+
+06–07
+
+m
 
 070
 
@@ -3486,35 +4237,6 @@ Chef/fe d’un secteur médico-technique
 
 m
 
-270
-290
-310
-
-27–29
-
-m
-
-m
-
-et
-
-20–23
-
-m
-
-m
-
-m
-
-23
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
 370
 
 …
@@ -3565,4 +4287,10 @@ Sous-directeur/trice technique
 
 27–29
 
-24
+21
+
+20–23
+
+m
+
+m
