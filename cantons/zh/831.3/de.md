@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.3"
 title: "Zusatzleistungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/125807/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22527"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ in ihrer angepassten Fassung;
 b. das Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation10,
 sein Anhang O und Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 1
 
@@ -131,7 +131,7 @@ A. Ergänzungsleistungen
 nach Art. 14 ELG ist beschränkt auf eine wirtschaftliche und zweck- Behinderungskosten
 mässige Leistungserbringung.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 3
 
@@ -189,6 +189,8 @@ Zusatzleistungsgesetz (ZLG)
 
 831.3
 
+4 Kein Anspruch auf Beihilfen besteht, wenn die Vermögensfreibeträge gemäss Art. 11 Abs. 1 Bst. c und Abs. 1bis ELG8 überschritten werden.34
+
 § 14.16
 § 15.25 Die Vorschriften, die für die jährliche Ergänzungsleistung Anwendbare
 nach Art. 9 ff. ELG gelten, finden entsprechende Anwendung, soweit Bestimmungen
@@ -220,8 +222,7 @@ a. wenn bisherige oder frühere Bezügerinnen und Bezüger in günstige Verhält
 b. aus dem Nachlass einer bisher oder früher Beihilfe beziehenden
 Person. Sind Ehegatten, eingetragene Partnerinnen oder Partner,
 Kinder oder Eltern Erben, ist die Rückerstattung nur von demjenigen Teil des Nachlasses zu leisten, der den Betrag von 25 000 Franken übersteigt.
-
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 5
 
@@ -299,7 +300,7 @@ Sie betreibt auch das Inkasso unrechtmässig ausgerichteter Beiträge.
 kann dazu eine elektronische Abfragemöglichkeit einrichten.
 3 Der Kanton entschädigt der SVA den Verwaltungsaufwand, der
 ihr im Zusammenhang mit der Ausrichtung der jährlichen Pauschalbeträge und dem Inkasso unrechtmässig ausgerichteter Beiträge entsteht. Die für das Sozialwesen zuständige Direktion legt die Höhe fest.
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 7
 
@@ -386,7 +387,7 @@ weiter bezieht, wird, sofern nicht ein mit höherer Strafe bedrohtes
 Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch5
 vorliegt, mit Busse bis zu 500 Franken bestraft.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 9
 
@@ -475,7 +476,7 @@ Obsolet.
 7 SR 831.3.
 2
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 11
 
@@ -546,7 +547,9 @@ seit 1. Januar 2014.
 seit 1. Januar 2014.
 33 Aufgehoben durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In
 Kraft seit 1. Januar 2014.
+34 Eingefügt durch G vom 3. April 2017 (OS 72, 433; ABl 2016-07-08.). In Kraft
+seit 1. Januar 2018.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 13
