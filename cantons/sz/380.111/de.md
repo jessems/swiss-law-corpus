@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.111"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82640/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/82646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16755"
 format: "pdf-layout"
 ---
@@ -60,7 +60,9 @@ beschliesst:
 
 ###### § 5[^8] Art und Mass
 
-Art und Mass der wirtschaftlichen Hilfe richten sich nach den Vorschriften des Gesetzes und dieser Verordnung sowie nach den örtlichen Verhältnissen des Unterstützungswohnsitzes, wobei die zuständige Fürsorgebehörde nach pflichtgemässem Ermessen entscheidet.
+<sup>1</sup> Art und Mass der wirtschaftlichen Hilfe richten sich nach den Vorschriften des Gesetzes und dieser Verordnung sowie nach den örtlichen Verhältnissen des Unterstützungswohnsitzes, wobei die zuständige Fürsorgebehörde nach pflichtgemässem Ermessen entscheidet.
+
+<sup>2</sup> Die Leistungskürzungen als Sanktion nach SKOS-Richtlinien können um zusätzliche zehn Prozent erhöht werden.
 
 ###### § 6 Eigene Mittel
 
@@ -142,7 +144,7 @@ Bestehen erhebliche Ansprüche gegenüber Dritten, so kann die Gewährung wirtsc
 
 ###### § 15[^20] b) Nicht realisierbare Vermögenswerte
 
-<sup>1</sup> Hat eine Hilfe suchende Person Grundeigentum oder andere erhebliche Vermögens-werte, deren Realisierung nicht möglich oder zumutbar ist, kann von ihm eine Rückerstattungsverpflichtung verlangt werden. Darin hat sich die Hilfe suchende Person zu verpflichten, die bezogenen Leistungen ganz oder teilweise zurückzuerstatten, sobald diese Vermögenswerte realisierbar werden.
+<sup>1</sup> Hat eine Hilfe suchende Person Grundeigentum oder andere erhebliche Vermögenswerte, deren Realisierung nicht möglich oder zumutbar ist, kann von ihm eine Rückerstattungsverpflichtung verlangt werden. Darin hat sich die Hilfe suchende Person zu verpflichten, die bezogenen Leistungen ganz oder teilweise zurückzuerstatten, sobald diese Vermögenswerte realisierbar werden.
 
 <sup>2</sup> Bei Grundeigentum ist diese Forderung grundpfandrechtlich sicherzustellen.
 
@@ -215,14 +217,14 @@ Personen, die Hilfe suchende Personen im Rahmen des Gesetzes und dieser Verordnu
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19-191), vom 30. März 1999 (GS 19-393), vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d), vom 23. Juni 2009 (BetreuVO, GS 22-67b) und vom 26. November 2013 (GS 23-85).
+[^1]: GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19-191), vom 30. März 1999 (GS 19-393), vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d), vom 23. Juni 2009 (BetreuVO, GS 22-67b), vom 26. November 2013 (GS 23-85) und vom 12. Dezember 2017 (GS 25-13).
 [^2]: SRSZ 380.100.
 [^3]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 aufgehoben am 23. Juni 2009.
 [^4]: Abs. 1 in der Fassung vom 23. Juni 2009; Abs. 2 in der Fassung vom 26 November 2013.
 [^5]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 26. November 2013.
 [^6]: Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 26. November 2013.
 [^7]: SR 851.1.
-[^8]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 26. November 2013.
+[^8]: Abs. 1 in der Fassung vom 26. November 2013; Abs. 2 neu eingefügt am 12. Dezember 2017.
 [^9]: Abs. 1 in der Fassung vom 26. November 2013.
 [^10]: Abs. 1 in der Fassung vom 26. November 2013.
 [^11]: Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 26. November 2013.
@@ -244,4 +246,4 @@ Personen, die Hilfe suchende Personen im Rahmen des Gesetzes und dieser Verordnu
 [^27]: Abs. 2 und 3 in der Fassung vom 26. November 2013.
 [^28]: Aufgehoben am 23. Juni 2009.
 [^29]: Aufgehoben am 23. Juni 2009.
-[^30]: Änderungen vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30. März 1999 am 1. Januar 1999, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51), vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1463) und vom 26. November 2013 am 1. Januar 2014 (Abl 2013 2788) in Kraft getreten.
+[^30]: Änderungen vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30. März 1999 am 1. Januar 1999, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51), vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1463), vom 26. November 2013 am 1. Januar 2014 (Abl 2013 2788) und vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2854) in Kraft getreten.
