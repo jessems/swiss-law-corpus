@@ -4,16 +4,16 @@ sr: "412.101.221.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/566"
 title: "Ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière/bijoutier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/566/20150201/fr/xml/fedlex-data-admin-ch-eli-cc-2009-566-20150201-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/566/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-566-20180101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.08
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Bijoutière/Bijoutier avec <br>certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale de bijoutière/bijoutier avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 8 juillet 2009 (Etat le 1<sup>er</sup> février 2015)
+du 8 juillet 2009 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 50003 | Bijoutière CFC/Bijoutier CFC Goldschmiedin EFZ/Goldschmied EFZ Orafa AFC/Orafo AFC |
 |---|---|
@@ -21,11 +21,11 @@ du 8 juillet 2009 (Etat le 1<sup>er</sup> février 2015)
 | 50005 | Orfèvrerie |
 | 50006 | Sertissage |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, orientations et durée
 
@@ -98,13 +98,19 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. civilité et présentation;
 - g. résistance au stress.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -114,7 +120,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1440 périodes d’enseignement. Parmi celles-ci, 160 périodes sont consacrées à l’enseignement du sport.
 
-<sup>3</sup> Les cours interentreprises comprennent au total 44[^4] jours de cours au minimum et 72 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+<sup>3</sup> Les cours interentreprises comprennent au total 44[^7] jours de cours au minimum et 72 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
 
 ###### Art. 9 Langue d’enseignement
 
@@ -151,7 +157,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -220,7 +226,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 19 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 19 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -229,7 +235,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 28 à 32 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit des examens écrit et oral. L’examen oral dure 1 heure au maximum;
 - c. travaux de création et dessin professionnel d’une durée de 5 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -305,19 +311,19 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
 
-- a. quatre à six représentants de l’ Ortra de la branche bijouterie[^7];
+- a. quatre à six représentants de l’ Ortra de la branche bijouterie[^10];
 - b. deux représentants du corps des enseignants spécialisés;
 - c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission s’auto-constitue.[^8]
+<sup>3</sup> La commission s’auto-constitue.[^11]
 
 <sup>4</sup>
 
 La commission est chargée des tâches suivantes:
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques, écologiques[^9] et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
+- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques, écologiques[^12] et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
 - b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites aux art. 4 à 6.
 
 # Section 11 Dispositions finales
@@ -328,11 +334,11 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 25 mai 1992 concernant l’apprentissage et l’examen de fin d’apprentissage de bijoutier[^10];
-- b. le programme d’enseignement professionnel du 25 mai 1992 pour les bijoutiers[^11];
-- c. le règlement du 28 octobre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage de sertisseur en joaillerie[^12];
-- d. le programme d’enseignement professionnel du 28 octobre 1994 pour les sertisseurs en joaillerie[^13];
-- e le règlement du 28 octobre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’orfèvre en argenterie[^14].
+- a. le règlement du 25 mai 1992 concernant l’apprentissage et l’examen de fin d’apprentissage de bijoutier[^13];
+- b. le programme d’enseignement professionnel du 25 mai 1992 pour les bijoutiers[^14];
+- c. le règlement du 28 octobre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage de sertisseur en joaillerie[^15];
+- d. le programme d’enseignement professionnel du 28 octobre 1994 pour les sertisseurs en joaillerie[^16];
+- e le règlement du 28 octobre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’orfèvre en argenterie[^17].
 
 <sup>2</sup> L’approbation du règlement du 12 octobre 1987 concernant les cours d’introduction pour les bijoutiers est révoquée.
 
@@ -348,17 +354,20 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 17 à 23) entrent en vigueur le 1<sup>er</sup> janvier 2014.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: Version du 19 décembre 2011
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: Version du 10 décembre 2014, en vigueur depuis le 1er février 2015
-[^8]: Version du 19 décembre 2011
-[^9]: Version du 19 décembre 2011
-[^10]: FF 1992 V 1071
-[^11]: FF 1992 V 1071
-[^12]: FF 1995 I 1298
-[^13]: FF 1995 I 1298
-[^14]: FF 1995 I 1299
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 77 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 77 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Version du 19 décembre 2011
+[^8]: RS 412.101.241
+[^9]: RS 412.101.241
+[^10]: Version du 10 décembre 2014, en vigueur depuis le 1er février 2015
+[^11]: Version du 19 décembre 2011
+[^12]: Version du 19 décembre 2011
+[^13]: FF 1992 V 1071
+[^14]: FF 1992 V 1071
+[^15]: FF 1995 I 1298
+[^16]: FF 1995 I 1298
+[^17]: FF 1995 I 1299
