@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Verordnung des VBS vom 21. Juni 2005 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Funktionen im VBS
 172.220.111.343.1
 
 (Funktionsbewertungsverordnung VBS)
-vom 21. Juni 2005 (Stand am 1. Januar 2017)
+vom 21. Juni 2005 (Stand am 1. Januar 2018)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS),
@@ -168,8 +168,8 @@ sind.
 5
 
 Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015 (AS 2015 5043).
-Bereinigt gemäss Ziff. II der V des VBS vom 8. Juli 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 2835).
+Bereinigt gemäss Ziff. II der V des VBS vom 8. Juli 2016 (AS 2016 2835) und Ziff. II der
+V des VBS vom 30. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7269).
 
 3
 
@@ -636,12 +636,19 @@ LK
 
 Berufsmilitärpilot/in
 
-15
+13
 
 3.1
 
+Berufsmilitärpilotkandidatinnen/-kandidaten während der Abklärung der fliegerischen Eignung in der Pilotenschule der Luftwaffe.
+3.1a
+
+Berufsmilitärpilot/in
+
+15
+
 Berufsmilitärpilotenanwärter/innen während der Grundausbildung
-als Berufsmilitärpilot/in (BMP).
+Berufsmilitärpilot/in (BMP).
 3.2
 
 Berufsmilitärpilot/in
@@ -748,11 +755,11 @@ Funktion, Bewertungskriterien
 
 LK
 
-4.1
-
 Zeitoffizier
 
 13
+
+4.1
 
 Zeitoffiziere mit erfolgreich abgeschlossener Ausbildung zum Zfhr,
 die als Einh Kdt Stv, als Zfhr oder als Subalterner Of in Stäben
