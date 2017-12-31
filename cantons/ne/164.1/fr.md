@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "164.1"
 title: "Décret fixant le tarif des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/61163/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/61165/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11563"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ des dépens en matière civile, pénale et administrative
 
 Etat au
 er
-1 janvier 2016
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités de protection de l'enfant et de l'adulte
@@ -336,33 +336,33 @@ Audition de
 l'enfant (art. 314a
 CC, art. 298 CPC)
 
-Art. 24 1Lorsqu'une audition est confiée à une tierce personne, la
+Art. 249) 1Lorsqu'une audition est confiée à une tierce personne, la
 rémunération est fixée en fonction de l'importance et de la difficulté du mandat,
 sur proposition préalable de sa part.
 2
 
-Lorsqu'une audition est confiée au service en charge de la protection des
-enfants, la rémunération est fixée forfaitairement à 500 francs.
+Abrogé.
+
 Enquête (art. 446
-CC, art.9 DPMin)
+CC, art. 9 DPMin)
 
-Art. 25 1Lorsqu'une enquête est confiée à une tierce personne, la
+Art. 2510) 1Lorsqu'une enquête est confiée à une tierce personne, la
 rémunération est fixée en fonction de l'importance et de la difficulté du mandat,
 sur proposition préalable de sa part.
 2
 
-Lorsqu'une enquête est confiée au service en charge de la protection des
-enfants et des adultes, la rémunération est fixée forfaitairement comme suit:
+Abrogé.
+
+9)
+10)
 
 4
 
-a) enquête concernant un mineur
+er
 
-1.000 francs
-
-b) enquête concernant un adulte
-
-500 francs
+Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 janvier 2018
+er
+Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 janvier 2018
 
 164.1
 CHAPITRE 4
@@ -677,7 +677,7 @@ TITRE 7
 Assistance judiciaire et défenseur d'office: Rémunération
 Tarif horaire
 
-Art. 559) 1La rémunération du défenseur d'office, du conseil juridique gratuit,
+Art. 5511) 1La rémunération du défenseur d'office, du conseil juridique gratuit,
 du conseil juridique commis d'office ou de l'avocat chargé du mandat
 d'assistance (ci-après: défenseur d'office) est calculée à 180 francs de l'heure,
 taxe sur la valeur ajoutée (TVA) non comprise.
@@ -685,7 +685,7 @@ taxe sur la valeur ajoutée (TVA) non comprise.
 
 Lorsque la fonction de défenseur d'office est assumée par une avocatestagiaire ou un avocat-stagiaire, la rémunération est calculée à 110 francs de
 l'heure, taxe sur la valeur ajoutée (TVA) non comprise.
-9)
+11)
 
 8
 
@@ -718,24 +718,7 @@ frais effectifs ou forfaitairement à raison de 10% de la rémunération.
 
 TITRE 8
 Curateur et tuteur: Rémunération
-En général
-
-Art. 58 La rémunération du curateur et du tuteur est fixée en fonction de
-l'importance et de la difficulté du mandat, sur proposition préalable de sa part.
-
-Collaborateurs du
-service
-
-Art. 59 Lorsque le mandat de curatelle ou de tutelle est assumé par un
-collaborateur du service en charge de la protection des enfants et des adultes,
-la rémunération est fixée forfaitairement comme suit:
-a) mandat avec gestion financière
-
-2.000 francs par an
-
-b) mandat sans gestion financière
-
-1.000 francs par an
+Art. 58 et Art. 5912)
 
 TITRE 9
 Dépens
@@ -767,6 +750,11 @@ si la valeur litigieuse est:
 –
 –
 –
+–
+–
+
+3. Droit de la
+famille
 
 inférieure à
 de
@@ -775,6 +763,8 @@ de
 de
 de
 de
+de
+en dessus de
 
 Fr.
 8.000.–
@@ -784,22 +774,27 @@ Fr.
 100.001.– à
 200.001.– à
 500.001.– à
+1.000.001.– à
+2.000.000.–
 
 Fr.
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+
 20.000,–
 50.000.–
 100.000.–
 200.000.–
 500.000.–
 1.000.000.–
-
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
+2.000.000.–
 
 Fr.
 2.500.–
@@ -809,28 +804,22 @@ Fr.
 25.000.–
 35.000.–
 45.000.–
-9
-
-164.1
-– de
-– en dessus de
-3. Droit de la
-famille
-
-1.000.001.– à
-2.000.000.–
-
-2.000.000.–
-
-jusqu'à
-jusqu'à
-
 55.000.–
 3%
 
 Art. 62 Pour les causes relevant du droit de la famille au sens des titres III à
 XII du code civil, les honoraires sont fixés à 15.000 francs au plus, taxe sur la
 valeur ajoutée (TVA) non comprise.
+
+12)
+
+er
+
+Abrogés par L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 janvier 2018
+
+9
+
+164.1
 2
 
 Toutefois, si des intérêts patrimoniaux importants sont en jeu, l'autorité saisie
@@ -900,9 +889,6 @@ Lorsque la partie plaignante fait valoir des conclusions civiles, les
 dispositions du présent décret relatives aux dépens en matière civile sont
 applicables.
 
-10
-
-164.1
 CHAPITRE 3
 En matière administrative
 Droit applicable
@@ -915,6 +901,9 @@ Honoraires
 Art. 70 Si l'indemnité de dépens n'est pas mise à la charge de la personne
 qui a recouru, les honoraires sont fixés à 10.000 francs au plus.
 
+10
+
+164.1
 TITRE 10
 Dispositions transitoire et finales
 Application du
@@ -944,11 +933,11 @@ neuchâteloise.
 
 Décret promulgué par le Conseil d'Etat le 14 novembre 2012.
 
-Disposition transitoire à la modification du 3 décembre 201510)
+Disposition transitoire à la modification du 3 décembre 201513)
 Le présent décret est applicable à toutes les causes pendantes devant les
 autorités dès son entrée en vigueur.
 
-10)
+13)
 
 FO 2015 N° 50
 
