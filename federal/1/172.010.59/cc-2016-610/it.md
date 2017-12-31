@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordinanza del 19 ottobre 2016 sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM)"
 short: "OIAM"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sui sistemi di gestione delle identità e sui servizi di elenchi
 della Confederazione
 (OIAM)
-del 19 ottobre 2016 (Stato 1° gennaio 2017)
+del 19 ottobre 2016 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 21 marzo 19971 sull’organizzazione del Governo e
@@ -316,11 +316,13 @@ Ottenimento di dati personali
 
 1 I sistemi IAM e i servizi di elenchi possono ottenere automaticamente dati delle
 
-persone registrate nel sistema d’informazione concernente il personale dell’Amministrazione federale (BV PLUS) secondo l’articolo 11 dell’ordinanza del 26 ottobre
-20119 sulla protezione dei dati personali del personale federale.
+persone registrate nel sistema d’informazione per la gestione dei dati del personale
+(SIGDP) conformemente all’articolo 34 dell’ordinanza del 22 novembre 20179 sulla
+protezione dei dati personali del personale federale.10
 2 Possono ottenere automaticamente dai rispettivi servizi di cui all’articolo 8 dati di
 
-persone non registrate in BV PLUS, a condizione che il gruppo di persone interessato necessiti di principio l’accesso a sistemi d’informazione o ad altre risorse della
+persone non registrate in SIGDP11, a condizione che il gruppo di persone interessato
+necessiti di principio l’accesso a sistemi d’informazione o ad altre risorse della
 Confederazione.
 3 Possono ottenere automaticamente dai singoli sistemi d’informazione dati di per-
 
@@ -334,9 +336,9 @@ Archivio centralizzato delle identità per la distribuzione di dati
 utenti ai diversi sistemi IAM e ai servizi di elenchi. In questo archivio possono
 essere trattati tutti i dati personali conformemente all’allegato. L’organo federale
 responsabile è l’ODIC.
-2 BV PLUS trasmette regolarmente, se disponibili, i dati conformemente all’allegato
+2 La SIGDP trasmette regolarmente, se disponibili, i dati conformemente all’allegato
 
-all’archivio centralizzato delle identità. Tutti i dati personali ottenuti automaticamente da BV PLUS sono distribuiti mediante questo archivio. Fanno eccezione i dati
+all’archivio centralizzato delle identità. Tutti i dati personali ottenuti automaticamente dalla SIGDP sono distribuiti mediante questo archivio. Fanno eccezione i dati
 personali di base nel sistema SAP standard ottenuti direttamente per i sistemi SAP
 autorizzati.
 3 I dati personali secondo l’articolo 8 capoverso 1 lettera c e capoverso 3 sono messi
@@ -345,32 +347,38 @@ a disposizione dei Servizi del Parlamento affinché possano essere ripresi e arm
 
 dati possono essere messi a disposizione automaticamente di altri sistemi
 d’informazione interni alla Confederazione per essere ripresi e armonizzati a condizione che il sistema interessato:
+a.
 
 9
 10
+11
 
-a.
+12
 
 sia dotato di una base legale e di un regolamento per il trattamento secondo
-l’articolo 21 dell’ordinanza del 14 giugno 199310 relativa alla legge sulla
+l’articolo 21 dell’ordinanza del 14 giugno 199312 relativa alla legge sulla
 protezione dei dati (OLPD); e
 
-b.
-
-sia notificato all’Incaricato federale della protezione dei dati e della trasparenza oppure non sottostia all’obbligo di notifica conformemente all’articolo 18 OLPD.
-
 RS 172.220.111.4
+Nuovo testo giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati
+personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
+Nuova espr. giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati
+personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271). Di detta
+mod. è tenuto conto in tutto il presente testo.
 RS 235.11
 
 5
 
 172.010.59
+b.
 
 Consiglio federale e Amministrazione federale
 
+sia notificato all’Incaricato federale della protezione dei dati e della trasparenza oppure non sottostia all’obbligo di notifica conformemente all’articolo 18 OLPD.
+
 5 I dati necessari per la pubblicazione nell’Annuario federale secondo l’articolo 5
 
-dell’ordinanza del 29 ottobre 200811 sull’organizzazione della Cancelleria federale
+dell’ordinanza del 29 ottobre 200813 sull’organizzazione della Cancelleria federale
 sono trasmessi regolarmente alla Cancelleria federale.
 Art. 14
 
@@ -420,10 +428,7 @@ centralizzato delle identità o da sistemi IAM.
 
 che necessita l’accesso al sistema d’informazione esterno formula una richiesta
 scritta, specificando le persone interessate, e la invia tramite il responsabile per la
-protezione dei dati competente all’organo federale responsabile del sistema
-d’informazione che fornisce i dati richiesti.
-
-11
+13
 
 6
 
@@ -433,6 +438,8 @@ Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
 
 172.010.59
 
+protezione dei dati competente all’organo federale responsabile del sistema
+d’informazione che fornisce i dati richiesti.
 3 Nella
 
 richiesta il servizio responsabile secondo il capoverso 2 si impegna per
@@ -452,7 +459,7 @@ Requisiti in materia di sicurezza delle informazioni
 
 direttive documentate sulla sicurezza delle informazioni e sulla gestione dei rischi.
 In particolare, ogni organo responsabile di un sistema secondo la presente ordinanza
-emana un regolamento per il trattamento secondo l’articolo 21 OLPD12.
+emana un regolamento per il trattamento secondo l’articolo 21 OLPD14.
 2 I sistemi IAM che non sono gestiti da servizi secondo l’articolo 2 o su loro man-
 
 dato, possono essere collegati a sistemi IAM interni alla Confederazione solo se
@@ -480,7 +487,7 @@ firme già memorizzate nel sistema per confrontarle con il documento d’identit
 mento di identificazione. Se i requisiti in materia di sicurezza concernenti lo strumento di identificazione interessato lo esigono, può essere salvata anche una copia
 dei documenti d’identità utilizzati per l’identificazione.
 
-12
+14
 
 RS 235.11
 
@@ -697,10 +704,10 @@ Art. 30
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 dicembre 201313 sui servizi di elenchi della Confederazione è
+L’ordinanza del 6 dicembre 201315 sui servizi di elenchi della Confederazione è
 abrogata.
 
-13
+15
 
 10
 

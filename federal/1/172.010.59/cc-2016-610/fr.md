@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d'identification et les services d'annuaires de la Confédération (OIAM)"
 short: "OIAM"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les systèmes de gestion des données d’identification et
 les services d’annuaires de la Confédération
 (OIAM)
-du 19 octobre 2016 (Etat le 1er janvier 2017)
+du 19 octobre 2016 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration
@@ -337,12 +337,12 @@ Obtention de données personnelles
 
 1 Les systèmes IAM et les services d’annuaires peuvent obtenir automatiquement les
 
-données relatives aux personnes gérées dans le système d’information concernant le
-personnel de l’administration fédérale (BV PLUS) au sens de l’art. 11 de l’ordonnance du 26 octobre 2011 concernant la protection des données personnelles du
-personnel de la Confédération9.
+données relatives aux personnes gérées dans le système d’information pour la gestion des données du personnel (IGDP) au sens de l’art. 34 de l’ordonnance du 22
+novembre 2017 concernant la protection des données personnelles du personnel de
+la Confédération9.10
 2 Ils peuvent obtenir automatiquement auprès des organes concernés au sens de
 
-l’art. 8 les données des personnes ne figurant pas dans BV PLUS, dans la mesure où
+l’art. 8 les données des personnes ne figurant pas dans IGDP11, dans la mesure où
 ces groupes de personnes ont besoin d’accéder à des systèmes d’information ou à
 d’autres ressources de la Confédération.
 3 Ils peuvent obtenir automatiquement auprès des systèmes d’information concernés
@@ -358,19 +358,24 @@ Base centralisée des identités pour la distribution des données
 utilisateurs aux différents systèmes IAM et services d’annuaires. Toutes les données
 personnelles mentionnées dans l’annexe peuvent être traitées dans cette base.
 L’UPIC est l’organe responsable au sein de la Confédération.
-2 BV PLUS transmet régulièrement à la base centralisée des identités les données
+2 IGDP transmet régulièrement à la base centralisée des identités les données men-
 
-mentionnées dans l’annexe, pour autant que ces dernières soient disponibles. Toute
-obtention automatique de données personnelles depuis BV PLUS est réalisée grâce à
-ce distributeur, à l’exception de l’obtention directe des données de base du personnel
+tionnées dans l’annexe, pour autant que ces dernières soient disponibles. Toute
+obtention automatique de données personnelles depuis IGDP est réalisée grâce à ce
+distributeur, à l’exception de l’obtention directe des données de base du personnel
 dans l’environnement SAP pour les systèmes SAP autorisés.
-3 Les données personnelles au sens de l’art. 8, al. 1, let. c, et 3, sont transmises aux
-
-Services du Parlement pour y être reprises et harmonisées.
-
 9
+10
+
+11
 
 RS 172.220.111.4
+Nouvelle teneur selon le ch. II 1 de l’annexe 8 à l’O du 22 nov. 2017 concernant la
+protection des données personnelles du personnel de la Confédération, en vigueur depuis
+le 1er janv. 2018 (RO 2017 7271).
+Nouvelle expression selon le ch. II 1 de l’annexe 8 à l’O du 22 nov. 2017 concernant la
+protection des données personnelles du personnel de la Confédération, en vigueur depuis
+le 1er janv. 2018 (RO 2017 7271). Il a été tenu compte de cette mod. dans tout le texte.
 
 5
 
@@ -378,6 +383,9 @@ RS 172.220.111.4
 
 Conseil fédéral et administration fédérale
 
+3 Les données personnelles au sens de l’art. 8, al. 1, let. c, et 3, sont transmises aux
+
+Services du Parlement pour y être reprises et harmonisées.
 4 Les données peuvent être transmises de manière automatisée à d’autres systèmes
 
 d’information internes à l’administration fédérale, dans lesquels elles sont reprises et
@@ -386,7 +394,7 @@ a.
 
 dispose d’une base légale et d’un règlement de traitement au sens de l’art. 21
 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
-des données (OLPD)10, et
+des données (OLPD)12, et
 
 b.
 
@@ -394,7 +402,7 @@ ait été annoncé au Préposé fédéral à la protection des données et à la
 
 5 Les données nécessaires à la publication de l’Annuaire fédéral au sens de l’art. 5 de
 
-l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale11
+l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale13
 sont transmises régulièrement à cette dernière.
 Art. 14
 
@@ -428,8 +436,8 @@ Communication de données en cas d’accès individuel
 Le système IAM authentifie les personnes, les machines ou les systèmes qui demandent l’accès à un système d’information en aval; il vérifie les données d’identification requises ainsi que d’autres caractéristiques et attestations nécessaires et
 transmet au système en aval le résultat de la vérification, avec les données d’identification, les caractéristiques et les attestations déterminées.
 
-10
-11
+12
+13
 
 6
 
@@ -475,7 +483,7 @@ Exigences concernant la sécurité de l’information
 des instructions clairement documentées sur la sécurité de l’information et la gestion
 des risques. En particulier, chaque organe responsable d’un système au sens de la
 présente ordonnance établit un règlement de traitement conformément à l’art. 21
-OLPD12.
+OLPD14.
 2 Les systèmes IAM qui ne sont pas gérés par des organes au sens de l’art. 2 ou sur
 
 mandat de ces derniers peuvent être raccordés à des systèmes IAM internes à
@@ -487,7 +495,7 @@ et des certifications précises afin d’accorder l’accès à certains systèm
 
 dures à respecter.
 
-12
+14
 
 RS 235.11
 
@@ -745,14 +753,14 @@ Art. 30
 Abrogation d’un autre acte
 
 L’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération
-exploités par l’OFIT13 est abrogée.
+exploités par l’OFIT15 est abrogée.
 Art. 31
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2017
 
-13
+15
 
 [RO 2013 4553]
 
