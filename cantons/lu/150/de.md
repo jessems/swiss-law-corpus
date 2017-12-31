@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/150/versions/2852/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/150/versions/3157/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-vom 04.05.2004 (Stand 01.08.2016)
+vom 04.05.2004 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -27,13 +27,13 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation, der Zusammenarbeit und des Finanzhaushalts der Gemeinden sowie die kantonale Aufsicht über die Gemeinden.
+<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation und der Zusammenarbeit der Gemeinden sowie die kantonale Aufsicht über die Gemeinden. \*
 
 ###### § 2 Geltungsbereich
 
 <sup>1</sup> Das Gesetz ist anwendbar auf die Einwohnergemeinden des Kantons Luzern. \*
 
-<sup>2</sup> Für die römisch-katholischen und die evangelisch-reformierten Kirchgemeinden, die ihren Landeskirchen unterstellt sind, gilt das eigene landeskirchliche Recht. Soweit dieses keine Regelungen zur Organisation, zur Zusammenarbeit und zum Finanzhaushalt enthält, gelten die Bestimmungen dieses Gesetzes sinngemäss.
+<sup>2</sup> Für die römisch-katholischen und die evangelisch-reformierten Kirchgemeinden, die ihren Landeskirchen unterstellt sind, gilt das eigene landeskirchliche Recht. Soweit dieses keine Regelungen zur Organisation und zur Zusammenarbeit enthält, gelten die Bestimmungen dieses Gesetzes sinngemäss. \*
 
 <sup>3</sup> Für die christkatholische Kirchgemeinde gelten die Bestimmungen dieses Gesetzes sinngemäss.
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### § 5 Organisationskompetenz
 
-<sup>1</sup> Die Gemeinde beschliesst über ihre Organisation und ihr Controlling-System in eigener Kompetenz und Verantwortung. Die zwingenden Bestimmungen dieses Gesetzes bleiben vorbehalten.
+<sup>1</sup> Die Gemeinde beschliesst über ihre Organisation und ihr Controlling-System in eigener Kompetenz und Verantwortung. Die zwingenden Bestimmungen dieses Gesetzes und des Gesetzes über den Finanzhaushalt der Gemeinden vom 20. Juni 2016[^2] (FHGG) bleiben vorbehalten. \*
 
 <sup>2</sup> Die Gemeindeorganisation und das Controlling-System haben folgende Mindestanforderungen zu erfüllen:
 
@@ -73,13 +73,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinde regelt die Zuständigkeiten ihrer Organe und Verwaltungseinheiten in einem rechtsetzenden Erlass.
 
-###### § 7 Wirkungsorientierte Verwaltungsführung
-
-<sup>1</sup> Die Stimmberechtigten können die Einführung der wirkungsorientierten Verwaltungsführung (WOV), sinngemäss nach den Grundsätzen des Kantons, für die ganze Verwaltung oder Teile davon beschliessen.
-
-<sup>2</sup> Die Gemeinde hat für jene Teile der Verwaltung, die nach WOV geführt werden, ein Controlling-System anzuwenden, das den Führungsprozess der Planung, Beschlussfassung, Kontrolle und Steuerung in den Bereichen Personal, Leistungen und Finanzen umfasst.
-
-<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+###### § 7 \* …
 
 ## 2.2 Stimmberechtigte
 
@@ -89,7 +83,7 @@ beschliesst:
 
 <sup>1</sup> Die Stimmberechtigten sind das oberste Organ der Gemeinde.
 
-<sup>2</sup> Die Stimmberechtigten wirken bei der politischen Führung der Gemeinde mit. Sie beteiligen sich an der politischen Planung, nehmen Wahlen vor, beschliessen über Sachgeschäfte, üben die Kontrolle über die Geschäftstätigkeit des Gemeinderates aus und nehmen die erforderliche Steuerung der Gemeinde wahr.
+<sup>2</sup> Die Stimmberechtigten wirken bei der politischen Führung der Gemeinde mit. Sie beteiligen sich mit Unterstützung des strategischen Controlling-Organs am strategischen Controlling des politischen Führungskreislaufes gemäss § 18 Absatz 2 FHGG, nehmen Wahlen vor und beschliessen über Sachgeschäfte. \*
 
 <sup>3</sup> Die Stimmberechtigten üben die Befugnisse nach Absatz 2 im Versammlungs- oder im Urnenverfahren aus. Werden diese an der Urne ausgeübt, stellt die Gemeindeordnung sicher, dass die Stimmberechtigten sie wirkungsvoll wahrnehmen können.
 
@@ -101,13 +95,13 @@ beschliesst:
 
 <sup>1</sup> Die Stimmberechtigten haben bei der politischen Planung der Gemeinde mindestens folgende Befugnisse:
 
-- a. Beschluss über den Voranschlag,
-- b. Kenntnisnahme vom Jahresprogramm,
-- c. Kenntnisnahme vom Finanz- und Aufgabenplan,
-- d. Kenntnisnahme von allfälligen Planungsberichten,
-- e. Kenntnisnahme von allfälligen Leitbildern.
+- a. \* Kenntnisnahme von der Gemeindestrategie,
+- b. \* Kenntnisnahme vom Legislaturprogramm,
+- c. \* Kenntnisnahme vom Aufgaben- und Finanzplan,
+- d. \* Anregung einer Planung und Kenntnisnahme von Planungsberichten.
+- e. \* …
 
-<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^2] durchzuführen.
+<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^3] durchzuführen.
 
 ###### § 10 Wahlen und Sachgeschäfte
 
@@ -123,32 +117,35 @@ beschliesst:
   -  Beschluss von Reglementen,
   -  Genehmigung rechtsetzender Verträge sowie der Übertragung von hoheitlichen Befugnissen an Dritte, soweit nicht der Gemeinderat durch einen Rechtssatz als zuständig erklärt wird.
 - c. Finanzgeschäfte:
-  -  Beschluss über den Voranschlag, den Steuerfuss und die für die Deckung des Finanzbedarfs notwendige Mittelaufnahme,
-  -  Beschluss über Nachtrags-, Sonder- und Zusatzkredite,
-  -  Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
-  -  Genehmigung folgender Geschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt (der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage bei der Bestimmung der Zuständigkeitsgrenze):
-  -  Erwerb, Veräusserung und Belastung von Grundstücken,
-  -  Leistung von Eventualverpflichtungen,
+  -  Beschluss über das Budget mit dem Steuerfuss sowie über die Nachtragskredite,
+  -  Genehmigung des Jahresberichts mit der Jahresrechnung,
+  -  Beschluss über die Sonder- und Zusatzkredite,
+  -  Genehmigung der Abrechnung über Sonder- und Zusatzkredite,
+  -  …
+  -  …
+  -  …
+  -  …
   -  Abschluss von Konzessionsverträgen,
-  -  Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften;
+  -  Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt,
+  -  Beschluss über die Zweckänderung von Verwaltungsvermögen, sofern die Stimmberechtigten dessen Zweckbindung begründet haben.
 - d. Veränderungen im Gemeindebestand und im Gemeindegebiet: Beschluss über Veränderungen im Gemeindebestand oder im Gemeindegebiet und Mitwirkung bei der Ausgestaltung der Nebenfolgen.
 
 ###### § 11 Kontrolle und Steuerung
 
 <sup>1</sup> Die Stimmberechtigten haben mindestens folgende Kontroll- und Steuerungsbefugnisse über die Geschäftstätigkeit des Gemeinderates:
 
-- a. Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
-- b. Kenntnisnahme von den Berichten des Rechnungsprüfungsorgans und der allfälligen Controlling-Kommission,
-- c. Kenntnisnahme vom Jahresbericht des Gemeinderates,
-- d. Anregung einer Planung oder einer Änderung der Planung.
+- a. \* Kenntnisnahme von den Berichten des strategischen Controlling-Organs gemäss § 19 Absatz 2 FHGG,
+- b. \* Genehmigung des Jahresberichts des Gemeinderates mit dem Prüfungsbericht des Rechnungsprüfungsorgans,
+- c. \* Genehmigung der Jahresrechnung,
+- d. \* Genehmigung der Abrechnung über Sonder- und Zusatzkredite.
 
-<sup>2</sup> Das Rechnungsprüfungsorgan und die allfällige Controlling-Kommission unterstützen die Stimmberechtigten bei der Kontrolle und Steuerung.
+<sup>2</sup> … \*
 
 ### 2.2.3 Gemeinde mit Gemeindeparlament
 
 ###### § 12 Grundsätzliches
 
-<sup>1</sup> Die Stimmberechtigten können dem Gemeindeparlament in der Gemeindeordnung ihre Befugnisse bei der politischen Planung, bei den Wahlen und Sachgeschäften, bei der Kontrolle über die Geschäftstätigkeit des Gemeinderates und bei der Steuerung der Gemeinde unter Vorbehalt von § 13 übertragen.
+<sup>1</sup> Die Stimmberechtigten können dem Gemeindeparlament in der Gemeindeordnung ihre Befugnisse beim strategischen Controlling des politischen Führungskreislaufs sowie bei den Wahlen und Sachgeschäften unter Vorbehalt von § 13 übertragen. \*
 
 <sup>2</sup> Sie wählen das Gemeindeparlament im Verhältniswahlverfahren nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre, im gleichen Jahr wie den Gemeinderat. Das neu gewählte Gemeindeparlament tritt sein Amt am 1. September nach der Wahl an.
 
@@ -163,13 +160,14 @@ beschliesst:
 <sup>2</sup> Folgende Geschäfte unterstehen mindestens dem fakultativen Referendum:
 
 - a. Beschluss von Reglementen und Genehmigungen gemäss § 10 Unterabsatz b Ziffer 3,
-- b. Beschlüsse über den Voranschlag, den Steuerfuss und die für die Deckung des Finanzbedarfs notwendige Mittelaufnahme,
-- c. Beschlüsse über Nachtrags-, Sonder- und Zusatzkredite, sofern deren Wert die Limiten gemäss den §§ 83–85 oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt,
-- d. Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt:
-  -  Erwerb, Veräusserung und Belastung von Grundstücken,
-  -  Leistung von Eventualverpflichtungen,
-  -  Abschluss von Konzessionsverträgen,
-  -  Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
+- b. \* Beschluss über das Budget mit dem Steuerfuss,
+- c. \* Beschlüsse über Sonder- und Zusatzkredite,
+- d. \* Abschluss von Konzessionsverträgen,
+  -  …
+  -  …
+  -  …
+  -  …
+- e. \* Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt.
 
 ## 2.3 Gemeinderat
 
@@ -207,84 +205,58 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat entwickelt die politische Planung und ist verantwortlich für die Vorbereitung der Wahlen und Sachgeschäfte der Stimmberechtigten, informiert diese periodisch in angemessener Weise über seine Tätigkeit und schlägt die erforderlichen Steuerungsmassnahmen vor. \*
 
+<sup>3</sup> Die Instrumente der politischen Planung umfassen: \*
+
+- a. die Gemeindestrategie gemäss § 17a,
+- b. das Legislaturprogramm gemäss § 17b,
+- c. den Aufgaben- und Finanzplan gemäss den §§ 8 und 9 FHGG,
+- d. das Budget gemäss den §§ 10–13 FHGG.
+
+###### § 17a \* Gemeindestrategie
+
+<sup>1</sup> Der Gemeinderat erstellt spätestens zwei Jahre nach Beginn der Amtsdauer eine Gemeindestrategie mit langfristigen Zielen für die Gemeinde.
+
+###### § 17b \* Legislaturprogramm
+
+<sup>1</sup> Gestützt auf die Gemeindestrategie erstellt der Gemeinderat ein Legislaturprogramm, in dem die Legislaturziele und die wichtigsten Massnahmen festgehalten werden. Der Aufbau des Legislaturprogramms orientiert sich an den Aufgabenbereichen. Über dessen Umsetzung erstattet der Gemeinderat im Jahresbericht gemäss § 17 FHGG Bericht.
+
 ###### § 18 Gesamtverantwortung für die Gemeindeverwaltung
 
 <sup>1</sup> Der Gemeinderat trägt die Gesamtverantwortung für die Gemeindeverwaltung. Er legt im Rahmen der Rechtsordnung die Organisation und das Controlling-System der Gemeinde fest.
 
-###### § 19 Finanz- und Aufgabenplan
+###### § 19 \* …
 
-<sup>1</sup> Der Gemeinderat erstellt jährlich einen Finanz- und Aufgabenplan gemäss § 73 und unterbreitet diesen den Stimmberechtigten zur Kenntnisnahme.
-
-###### § 20 Jahresprogramm und -bericht
-
-<sup>1</sup> Der Gemeinderat erstellt jährlich ein Jahresprogramm und einen Jahresbericht über seine Geschäftstätigkeit. Das Jahresprogramm wird den Stimmberechtigten zusammen mit dem Voranschlag, der Jahresbericht zusammen mit der Rechnung zur Kenntnisnahme vorgelegt.
-
-<sup>2</sup> Das Jahresprogramm gibt Auskunft über die wichtigsten Ziele des Gemeinderates im Planungsjahr.
-
-<sup>3</sup> Der Jahresbericht gibt Auskunft über die Geschäftstätigkeit des Gemeinderates in der Berichtsperiode. Der Gemeinderat informiert, ob und wie weit die gesetzten Ziele erreicht wurden. Er begründet Abweichungen gegenüber der Planung, weist auf veränderte Verhältnisse hin und schlägt die erforderlichen Massnahmen vor.
+###### § 20 \* …
 
 ## 2.4 Bildungskommission \*
 
 ###### § 21 Wahl, Aufgaben, Mitgliederzahl \*
 
-<sup>1</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^3]. \*
+<sup>1</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^4]. \*
 
-<sup>2</sup> Wählen die Stimmberechtigten die Bildungskommission, erfolgt diese Wahl nach den Bestimmungen des Stimmrechtsgesetzes[^4] alle vier Jahre im gleichen Jahr wie die Wahl des Gemeinderates. Die neu gewählte Bildungskommission tritt ihr Amt am 1. August nach der Wahl an. \*
+<sup>2</sup> Wählen die Stimmberechtigten die Bildungskommission, erfolgt diese Wahl nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre im gleichen Jahr wie die Wahl des Gemeinderates. Die neu gewählte Bildungskommission tritt ihr Amt am 1. August nach der Wahl an. \*
 
 <sup>3</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Bildungskommission von Amtes wegen an. \*
 
 ###### § 22 \* …
 
-## 2.5 Kontroll- und Steuerungsinstanzen
+## 2.5 … \*
 
-### 2.5.1 Rechnungsprüfungsorgan
+### 2.5.1 … \*
 
-###### § 23 Grundsätze
+###### § 23 \* …
 
-<sup>1</sup> Die Stimmberechtigten wählen als Rechnungsprüfungsorgan eine Rechnungskommission oder bestimmen ein selbständiges und unabhängiges Fachorgan der Verwaltung oder eine externe Revisionsstelle.
+###### § 24 \* …
 
-<sup>2</sup> Die Rechnungskommission amtet als Kollegialbehörde. Sie kann einzelne Prüfungsaufgaben Ausschüssen oder, gestützt auf einen Beschluss der Stimmberechtigten oder des Gemeinderates, Dritten übertragen.
+###### § 25 \* …
 
-<sup>3</sup> Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts[^5] über die Aktiengesellschaft.
+### 2.5.2 … \*
 
-###### § 24 Aufgaben
+###### § 26 \* …
 
-<sup>1</sup> Das Rechnungsprüfungsorgan prüft die Rechnung sowie die Rechnungsablage über Sonder- und Zusatzkredite hinsichtlich Richtigkeit und Vollständigkeit. Es prüft namentlich
+###### § 27 \* …
 
-- a. die richtige Kreditverwendung,
-- b. die Ordnungsmässigkeit und Rechtmässigkeit der Buchführung,
-- c. die Übereinstimmung der Rechnungsablage, der Bücher und der dazugehörigen Register mit den Belegen,
-- d. das Vorhandensein der Vermögenswerte und die Einhaltung der Bewertungsgrundsätze.
-
-<sup>2</sup> Das Rechnungsprüfungsorgan erstattet zur Rechnung und zu den Abrechnungen über Sonder- und Zusatzkredite einen Prüfungsbericht zuhanden des Gemeinderates und der Stimmberechtigten und gibt diesen eine Empfehlung über die Genehmigung ab.
-
-###### § 25 Akteneinsichtsrecht und Auskunftspflicht
-
-<sup>1</sup> Das Rechnungsprüfungsorgan kann zur Erfüllung seiner Aufgaben Einsicht in Akten der Gemeinde nehmen.
-
-<sup>2</sup> Die Gemeindeorgane sind verpflichtet, dem Rechnungsprüfungsorgan zur Erfüllung seiner Aufgaben Auskunft zu geben.
-
-### 2.5.2 Controlling-Kommission
-
-###### § 26 Aufgaben
-
-<sup>1</sup> Die Stimmberechtigten können zur Begleitung der politischen Planung, zur Vorberatung der Rechtsetzung und der Finanzgeschäfte sowie zur Kontrolle der Geschäftstätigkeit des Gemeinderates und zur Steuerung der Gemeinde eine Controlling-Kommission mit beratender Funktion wählen.
-
-<sup>2</sup> Die Controlling-Kommission erstattet zuhanden des Gemeinderates und der Stimmberechtigten einen Bericht zum Voranschlag und zum Finanz- und Aufgabenplan und gibt diesen eine Empfehlung über die Genehmigung des Voranschlags ab.
-
-<sup>3</sup> Gemeinden, welche die Grundsätze der WOV ganz oder teilweise anwenden, sind verpflichtet, eine Controlling-Kommission zu wählen. Die Controlling-Kommission erstattet zuhanden des Gemeinderates und der Stimmberechtigten für die WOV-Bereiche zusätzlich einen Rechenschaftsbericht über die Erfüllung der Leistungsaufträge gemäss Voranschlag.
-
-###### § 27 Informationsrechte
-
-<sup>1</sup> Der Gemeinderat stellt der Controlling-Kommission die zur Erfüllung ihrer Aufgaben erforderlichen Akten zur Verfügung.
-
-<sup>2</sup> Die Gemeinde kann in einem rechtsetzenden Erlass weitere Regelungen zum Akteneinsichtsrecht treffen und die Auskunftspflicht der Gemeindeorgane regeln.
-
-###### § 28 Gemeinden ohne Controlling-Kommission
-
-<sup>1</sup> In Gemeinden ohne Controlling-Kommission nimmt die Rechnungskommission die Aufgaben gemäss § 26 Absatz 2 wahr. Sie kontrolliert die Geschäftstätigkeit des Gemeinderates.
-
-<sup>2</sup> Diese Aufgaben dürfen weder einem selbständigen und unabhängigen Fachorgan der Verwaltung noch einer externen Revisionsstelle übertragen werden.
+###### § 28 \* …
 
 ## 2.6 Gemeindeverwaltung
 
@@ -324,7 +296,7 @@ beschliesst:
 
 ###### § 33 Sicherung und Benutzung des Archivguts
 
-<sup>1</sup> Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003[^6].
+<sup>1</sup> Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003[^5].
 
 ## 2.7 Gemeinsame Bestimmungen
 
@@ -341,7 +313,7 @@ beschliesst:
 - c. \* in der Bildungskommission mit einem Amt im Gemeinderat unter Vorbehalt von § 21 Absatz 3,
 - d. im Gemeindeparlament mit einem Amt im Gemeinderat.
 
-<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^7] wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
+<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^6] wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
 
 <sup>3</sup> Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe vorsehen.
 
@@ -353,7 +325,7 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinden können das Nähere zur Vereidigung ihrer Behörden- und Kommissionsmitglieder regeln. Sie können insbesondere die Vereidigung der Mitglieder der Controlling-Kommission und der Bildungskommission vorsehen. \*
 
-<sup>4</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. Im Übrigen gelten die Bestimmungen von § 11 Absätze 1, 2 und 4 des Kantonsratsgesetzes vom 28. Juni 1976[^8] sinngemäss.
+<sup>4</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. Im Übrigen gelten die Bestimmungen von § 11 Absätze 1, 2 und 4 des Kantonsratsgesetzes vom 28. Juni 1976[^7] sinngemäss.
 
 ###### § 36 Zeichnungsbefugnis
 
@@ -363,7 +335,7 @@ beschliesst:
 
 ###### § 37 Ausstand
 
-<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^9] auch für
+<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^8] auch für
 
 - a. das Gemeindeparlament,
 - b. das Rechnungsprüfungsorgan, die Controlling-Kommission und weitere Kommissionen,
@@ -382,7 +354,7 @@ beschliesst:
 <sup>2</sup> Die Gemeindeinitiative ist unzulässig für folgende Geschäfte:
 
 - a. Aufnahme in das Gemeindebürgerrecht,
-- b. Beschluss über den Voranschlag und den Steuerfuss,
+- b. \* Beschluss über das Budget und den Steuerfuss,
 - c. Nachtragskredite,
 - d. Genehmigung von Rechnungen und Abrechnungen.
 
@@ -423,7 +395,7 @@ beschliesst:
 
 ###### § 43 Vorgehen in Gemeinden mit Gemeindeparlament
 
-<sup>1</sup> In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Kantonsratsgesetzes vom 28. Juni 1976[^10].
+<sup>1</sup> In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Kantonsratsgesetzes vom 28. Juni 1976[^9].
 
 # 4 Übertragung von Aufgaben, Zusammenarbeit
 
@@ -458,7 +430,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde kann mit andern Gemeinwesen oder mit Privaten öffentlich-rechtliche Verträge abschliessen.
 
-<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts sind als kantonales öffentliches Recht anwendbar.
+<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts[^10] sind als kantonales öffentliches Recht anwendbar. \*
 
 ## 4.3 Gemeindeverband und Zweckverband
 
@@ -484,7 +456,7 @@ beschliesst:
 
 - a. Delegiertenversammlung, bestehend aus mindestens einer delegierten Person pro Mitglied (Gemeindevertretung); die Delegiertenversammlung tagt öffentlich,
 - b. Verbandsleitung, bestehend aus mindestens einer Person; diese darf nicht der Delegiertenversammlung angehören,
-- c. Kontrollstelle mit den in diesem Gesetz umschriebenen Aufgaben des Rechnungsprüfungsorgans.
+- c. \* Kontrollstelle mit den im FHGG umschriebenen Aufgaben des Rechnungsprüfungsorgans.
 
 ###### § 51 Statuten
 
@@ -649,278 +621,91 @@ beschliesst:
 
 <sup>2</sup> Der Beschluss über die Veränderung im Gemeindegebiet unterliegt der Genehmigung des Regierungsrates. Der Regierungsrat genehmigt den Beschluss, sofern keine überwiegenden öffentlichen Interessen des Kantons oder der Nachbargemeinden entgegenstehen.
 
-# 6 Finanzhaushalt
+# 6 … \*
 
-## 6.1 Allgemeines
+## 6.1 … \*
 
-###### § 69 Grundsätze
+###### § 69 \* …
 
-<sup>1</sup> Die Gemeinden führen den Finanzhaushalt nach den Grundsätzen der Gesetzmässigkeit, der Dringlichkeit, der Sparsamkeit und der Wirtschaftlichkeit.
+###### § 70 \* …
 
-<sup>2</sup> Die Rechnungsführung beruht auf den Grundsätzen der doppelten Buchführung, der Vollständigkeit, der Klarheit, der Stetigkeit, der Wahrheit, der Genauigkeit, der Spezifikation, der Sollverbuchung und des Bruttoprinzips.
+## 6.2 … \*
 
-<sup>3</sup> Rechnungsjahr ist das Kalenderjahr. Über Ausnahmen entscheidet der Regierungsrat.
+### 6.2.1 … \*
 
-<sup>4</sup> Den Erfordernissen einer konjunktur- und wachstumsgerechten Finanzpolitik ist nach Möglichkeit Rechnung zu tragen.
+###### § 71 \* …
 
-<sup>5</sup> Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
+###### § 72 \* …
 
-###### § 70 Verbände, Anstalten und Körperschaften
+### 6.2.2 … \*
 
-<sup>1</sup> Die Bestimmungen über den Finanzhaushalt gelten sinngemäss auch für die Gemeinde- und die Zweckverbände sowie für die öffentlich-rechtlichen Anstalten und Körperschaften der Gemeinden.
+###### § 73 \* …
 
-<sup>2</sup> Der Regierungsrat kann einzelne Verbände, Anstalten und Körperschaften von der Verpflichtung gemäss Absatz 1 ausnehmen.
+### 6.2.3 … \*
 
-## 6.2 Finanzordnung
+###### § 74 \* …
 
-### 6.2.1 Gemeindehaushalt
+###### § 75 \* …
 
-###### § 71 Bestandteile der Finanzbuchhaltung
+###### § 76 \* …
 
-<sup>1</sup> Die Finanzbuchhaltung umfasst
+###### § 77 \* …
 
-- a. die Verwaltungsrechnung,
-- b. die Bestandesrechnung.
+###### § 78 \* …
 
-<sup>2</sup> Die Verwaltungsrechnung ist unterteilt in eine Laufende Rechnung und eine Investitionsrechnung.
+###### § 79 \* …
 
-<sup>3</sup> Die Rechnungen von Anstalten und Betrieben ohne Rechtspersönlichkeit sind in die Gemeinderechnung einzugliedern.
+### 6.2.4 … \*
 
-<sup>4</sup> Der Regierungsrat erlässt über die Gestaltung der Finanzbuchhaltung Weisungen. Er entscheidet über Ausnahmen vom Grundsatz gemäss Absatz 3.
+###### § 80 \* …
 
-###### § 72 Finanz- und Verwaltungsvermögen
+###### § 81 \* …
 
-<sup>1</sup> Finanzvermögen sind jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die veräussert werden können, ohne diese zu beeinträchtigen.
+###### § 82 \* …
 
-<sup>2</sup> Verwaltungsvermögen sind jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die nicht veräussert werden können, ohne diese zu beeinträchtigen.
+###### § 83 \* …
 
-### 6.2.2 Finanz- und Aufgabenplan
+###### § 84 \* …
 
-###### § 73 Inhalt
+###### § 85 \* …
 
-<sup>1</sup> Der Finanz- und Aufgabenplan gibt Aufschluss über die voraussichtliche Aufgaben- und Finanzentwicklung der Gemeinde in den nächsten fünf Jahren. Er wird jährlich überarbeitet.
+### 6.2.5 … \*
 
-<sup>2</sup> Die Angaben zum ersten Jahr der Planungsperiode entsprechen dem Voranschlag und dem Jahresprogramm.
+###### § 86 \* …
 
-### 6.2.3 Voranschlag
+###### § 87 \* …
 
-###### § 74 Form des Voranschlags
+###### § 88 \* …
 
-<sup>1</sup> Der Voranschlag umfasst die Laufende Rechnung und die Investitionsrechnung.
+###### § 89 \* …
 
-<sup>2</sup> Die Gemeinden können den Voranschlag wie folgt unterbreiten:
+###### § 90 \* …
 
-- a. in der Form des Harmonisierten Rechnungsmodells (HRM), detailliert auf je drei Stellen der Dezimalklassifikation (Artengliederung und funktionale Gliederung),
-- b. als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell KORE),
-- c. als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV.
+### 6.2.6 … \*
 
-<sup>3</sup> Der Regierungsrat erlässt Weisungen über die Darstellung.
+###### § 91 \* …
 
-###### § 75 Zusätzliche Erfordernisse für den Voranschlag nach dem Modell KORE
+###### § 92 \* …
 
-<sup>1</sup> In Gemeinden, die ihren Voranschlag nach dem Modell KORE erstellen, sind für jede Leistungsgruppe oder Leistung die direkten Kosten, die indirekten Kosten sowie die zurechenbaren Erlöse auszuweisen.
+## 6.3 … \*
 
-###### § 76 Zusätzliche Erfordernisse für den Voranschlag nach WOV
+### 6.3.1 … \*
 
-<sup>1</sup> In Gemeinden, die ihre ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV führen, umfasst der Voranschlag für die betreffenden Verwaltungseinheiten
+###### § 93 \* …
 
-- a. die Globalbudgets je Leistungsgruppe oder Leistung, die Gemeindebeiträge und die Investitionen; die Leistungen sind nach Umfang und Qualität festzulegen,
-- b. den Grundauftrag (politischen Leistungsauftrag) und die übergeordneten Ziele,
-- c. Informationen zu allfälligen gewerblichen Leistungen.
+###### § 94 \* …
 
-<sup>2</sup> Das Globalbudget ist Teil des Leistungsauftrags der betreffenden Verwaltungseinheiten.
+### 6.3.2 … \*
 
-<sup>3</sup> In besondern Fällen können auch bewilligte Investitionen im Sinn eines Globalbudgets behandelt werden.
+###### § 95 \* …
 
-###### § 77 Kosten der Leistungen
+###### § 96 \* …
 
-<sup>1</sup> Alle Gemeinden haben die Brutto- und die Nettokosten für alle Leistungsgruppen und Leistungen im Sinn einer Vollkostenrechnung auszuweisen, auch wenn der Voranschlag in der Form des HRM unterbreitet wird.
+### 6.3.3 … \*
 
-<sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+###### § 97 \* …
 
-###### § 78 Vollständigkeit des Voranschlags
-
-<sup>1</sup> Der Voranschlag hat alle im Rechnungsjahr erwarteten Aufwände und Ausgaben sowie Erträge und Einnahmen zu umfassen. Beträge, die nicht genau feststehen, sind zu schätzen.
-
-<sup>2</sup> Der voraussehbare Aufwand und die voraussehbare Ausgabe eines Sonderkredits sind in den Voranschlag aufzunehmen. Sie sind als solche zu bezeichnen und bleiben bis zur Bewilligung des Sonderkredits gesperrt.
-
-###### § 79 Haushaltgleichgewicht
-
-<sup>1</sup> Der Voranschlag der Laufenden Rechnung ist so zu gestalten, dass sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben.
-
-<sup>2</sup> Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich aus den Folgekosten der Investition, deren Verzinsung und deren Abschreibung für die Laufende Rechnung eine tragbare Belastung ergibt.
-
-### 6.2.4 Kredite
-
-###### § 80 Begriff des Kredits und Grundsätze
-
-<sup>1</sup> Kredit bedeutet die Bewilligung eines Aufwands oder einer Ausgabe. Jeder Aufwand und jede Ausgabe bedürfen eines Kredits.
-
-<sup>2</sup> Alle Kredite erfordern eine Rechtsgrundlage in einem Gesetz oder einem Beschluss der Stimmberechtigten. Die Kredithöhe ist aufgrund des voraussichtlichen Finanzbedarfs sorgfältig zu ermitteln.
-
-<sup>3</sup> Kredite sind für den Zweck zu verwenden, für den sie bewilligt wurden. Nicht beanspruchte Kredite verfallen.
-
-<sup>4</sup> Kredite werden als Voranschlags-, Nachtrags-, Sonder- oder Zusatzkredite gesprochen.
-
-###### § 81 Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
-
-<sup>1</sup> Ein Aufwand oder eine Ausgabe sind freibestimmbar, wenn die entscheidende Behörde bezüglich Umfang des Aufwands oder der Ausgabe, Zeitpunkt oder anderer Modalitäten eine verhältnismässig grosse Handlungsfreiheit hat.
-
-<sup>2</sup> Ein Aufwand oder eine Ausgabe sind gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 sind.
-
-###### § 82 Voranschlagskredite
-
-<sup>1</sup> Voranschlagskredite sind die beschlossenen Aufwand- und Ausgabenposten des Voranschlags. Sie sind für den Gemeinderat verbindlich. Sie verfallen, wenn sie nicht bis zum Jahresende beansprucht werden.
-
-<sup>2</sup> Für Verpflichtungen, die zulasten eines Voranschlagskredits eingegangen wurden, können Kreditübertragungen und Rückstellungen gemacht werden.
-
-<sup>3</sup> In den dafür vorgesehenen Fällen kann der Voranschlagskredit auch als Globalbudget bewilligt werden. Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und Ertrag je Leistungsgruppe oder Leistung und muss verbindlich eingehalten werden.
-
-###### § 83 Nachtragskredite
-
-<sup>1</sup> Reichen die Voranschlagskredite nicht aus, ist unter Vorbehalt von Absatz 3 rechtzeitig ein Nachtragskredit zu beantragen.
-
-<sup>2</sup> Bei Nachtragskrediten zu Globalbudgets ist, wenn notwendig, der Leistungsauftrag pro Leistungsgruppe oder Leistung anzupassen.
-
-<sup>3</sup> Nachtragskredite brauchen nicht verlangt zu werden
-
-- a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben,
-- b. für gebundenen Aufwand und gebundene Ausgaben,
-- c. für freibestimmbaren, nicht voraussehbaren Aufwand und freibestimmbare, nicht voraussehbare Ausgaben im Einzelfall je für einen Betrag bis zu zwei Prozent des Ertrags der Gemeindesteuern; im Maximum darf der Gesamtbetrag dieses zusätzlichen Aufwands und dieser zusätzlichen Ausgaben im Rechnungsjahr fünf Prozent des Ertrags der Gemeindesteuern nicht übersteigen,
-- d. für freibestimmbaren Aufwand und freibestimmbare Ausgaben, denen im Rechnungsjahr für denselben Zweck bestimmte Einnahmen in mindestens gleicher Höhe gegenüberstehen.
-
-<sup>4</sup> Die Gemeinde kann die in Absatz 3 vorgesehenen Prozentsätze in einem rechtsetzenden Erlass ändern.
-
-###### § 84 Sonderkredite
-
-<sup>1</sup> Sonderkredite werden ausserhalb des Voranschlags und der Nachtragskredite erteilt. Sie sind erforderlich für freibestimmbare Aufwände oder freibestimmbare Ausgaben, welche
-
-- a. den Ertrag einer Zehnteleinheit der Gemeindesteuern übersteigen oder
-- b. für mehr als ein Rechnungsjahr verbindlich bewilligt werden sollen.
-
-<sup>2</sup> Die Gemeinde kann den in Absatz 1a vorgesehenen Ansatz in einem rechtsetzenden Erlass ändern.
-
-<sup>3</sup> Der Gemeinderat hat über die Beanspruchung der Sonderkredite eine Kontrolle zu führen, aus welcher der Stand der eingegangenen und der zur Vollendung des Vorhabens voraussichtlich erforderlichen Verpflichtungen sowie die geleisteten Zahlungen jederzeit ersichtlich sind.
-
-###### § 85 Zusatzkredite
-
-<sup>1</sup> Reicht ein Sonderkredit nicht aus, ist den Stimmberechtigten unter Vorbehalt von Absatz 2 rechtzeitig ein Zusatzkredit zu beantragen.
-
-<sup>2</sup> Zusatzkredite brauchen nicht verlangt zu werden
-
-- a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben,
-- b. für gebundenen Aufwand und gebundene Ausgaben,
-- c. für freibestimmbaren, nicht voraussehbaren Aufwand und freibestimmbare, nicht voraussehbare Ausgaben, die den Sonderkredit je bis zu zehn Prozent der bewilligten Kreditsumme, höchstens jedoch 250 000 Franken, überschreiten.
-
-<sup>3</sup> Die Gemeinde kann den in Absatz 2c vorgesehenen Ansatz in einem rechtsetzenden Erlass ändern.
-
-### 6.2.5 Rechnungsablage
-
-###### § 86 Allgemeines
-
-<sup>1</sup> Bei der Rechnungsablage sind die Laufende Rechnung und die Investitionsrechnung gleich darzustellen wie im Voranschlag. Weichen Zahlen in der Rechnung wesentlich vom Voranschlag ab, sind sie zu begründen. Zudem ist bei der Rechnungsablage die Bestandesrechnung vorzulegen.
-
-<sup>2</sup> Es sind zusätzlich darzustellen:
-
-- a. die Rechnungen der Anstalten und Betriebe ohne Rechtspersönlichkeit, soweit sie nicht in die Gemeinderechnung eingegliedert sind,
-- b. die Bestände von Fonds, Stiftungen und Legaten, die durch den Gemeinderat verwaltet werden,
-- c. die Leasing-, Bürgschafts- und andern Eventualverpflichtungen,
-- d. die zugesicherten Gemeindebeiträge,
-- e. die Entwicklung der Finanzkennzahlen.
-
-<sup>3</sup> Die Aktiven und die Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt.
-
-<sup>4</sup> Gemeinden, die den Voranschlag und die Rechnung nach dem HRM führen, haben bei der Rechnungsablage zusätzlich die Angaben aus der Kostenrechnung anzufügen.
-
-###### § 87 Rechnungsablage in Gemeinden mit WOV
-
-<sup>1</sup> In Gemeinden, welche ihre ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV führen, enthält die Rechnung für die betreffenden Verwaltungseinheiten zusätzlich folgende Angaben:
-
-- a. die Globalrechnung je Leistungsgruppe beziehungsweise Leistung, die Gemeindebeiträge und die Investitionen,
-- b. Informationen über die Erfüllung des Grundauftrags der betreffenden Verwaltungseinheiten und die erreichten übergeordneten Ziele,
-- c. Informationen zu allfälligen gewerblichen Leistungen.
-
-###### § 88 Bewertung und Abschreibung der Aktiven
-
-<sup>1</sup> Das Finanzvermögen ist höchstens zum Beschaffungs- oder Herstellungswert zu bilanzieren, zum Verkehrswert dann, wenn dieser tiefer ist. Buchmässige Aufwertungen von Finanzvermögen sind unzulässig. Über Ausnahmen entscheidet der Regierungsrat.
-
-<sup>2</sup> Das Verwaltungsvermögen wird entsprechend seiner Nutzungsdauer abgeschrieben. Für das Verwaltungsvermögen ist eine Anlagebuchhaltung zu führen, aus der die Investitionen, die Abschreibungsdauer und der Restwert ersichtlich sind.
-
-<sup>3</sup> Darlehen und Beteiligungen sind nach den Vorschriften für das Finanzvermögen zu bewerten. Der Regierungsrat regelt das Nähere in einer Verordnung.
-
-<sup>4</sup> Jeder zu aktivierende Aufwandüberschuss ist linear in zehn Jahren zulasten der Laufenden Rechnung abzuschreiben. Der Bilanzfehlbetrag darf insgesamt einen Drittel des ordentlichen Ertrags der Gemeindesteuern nicht übersteigen.
-
-<sup>5</sup> Übersteigt der aktivierte Bilanzfehlbetrag einen Drittel des ordentlichen Ertrags der Gemeindesteuern, ist die Differenz im nächstfolgenden Voranschlag vollumfänglich als zusätzliche Abschreibung zu berücksichtigen.
-
-###### § 89 Rechnungsüberschüsse
-
-<sup>1</sup> Aufwandüberschüsse sind dem Eigenkapital zu belasten. Ist kein solches vorhanden, sind sie als Bilanzfehlbetrag zu aktivieren.
-
-<sup>2</sup> Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrags zu verwenden. Ist kein solcher vorhanden, ist Verwaltungsvermögen zusätzlich abzuschreiben, frei verfügbares Eigenkapital zu bilden oder es sind Vorfinanzierungen zu tätigen.
-
-<sup>3</sup> Der Gemeinderat stellt einen Antrag für die Verwendung des Ertragsüberschusses.
-
-###### § 90 Vermögensanlage und Vermögensverwaltung
-
-<sup>1</sup> Die Vermögensanlage und die Vermögensverwaltung obliegen unter Vorbehalt der Befugnisse der Stimmberechtigten dem Gemeinderat. Die Vermögensanlage umfasst sämtliche Veränderungen in der Zusammensetzung des Finanzvermögens.
-
-### 6.2.6 Finanzkennzahlen und Gemeindefinanzstatistik
-
-###### § 91 Finanzkennzahlen
-
-<sup>1</sup> Der Regierungsrat legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden die für die Gemeinden massgeblichen Finanzkennzahlen fest.
-
-<sup>2</sup> Er legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden für alle Finanzkennzahlen Bandbreiten fest, innerhalb deren eine gesunde Entwicklung des Finanzhaushalts sicherzustellen ist.
-
-###### § 92 Gemeindefinanzstatistik
-
-<sup>1</sup> Die Lustat Statistik Luzern[^13] berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
-
-<sup>2</sup> Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern die dafür notwendigen Daten zu übermitteln.
-
-## 6.3 Verfahren
-
-### 6.3.1 Verfahren beim Voranschlag
-
-###### § 93 Beschluss des Voranschlags und Festsetzung des Steuerfusses
-
-<sup>1</sup> Über den Voranschlag und den Steuerfuss für das kommende Jahr ist jährlich bis spätestens Ende Dezember zu beschliessen.
-
-###### § 94 Ablehnung des Voranschlags oder des beantragten Steuerfusses
-
-<sup>1</sup> Wird der Voranschlag oder der beantragte Steuerfuss abgelehnt, legt der Gemeinderat bis spätestens Ende März des Voranschlagsjahres einen überarbeiteten Voranschlag oder einen neuen Antrag für den Steuerfuss vor.
-
-<sup>2</sup> Auf einen neuen Antrag für den Steuerfuss kann verzichtet werden, wenn ein Steuerfuss beschlossen wurde und der Gemeinderat nachträglich damit einverstanden ist.
-
-<sup>3</sup> Werden Voranschlag oder Steuerfuss bei einer zweiten Abstimmung erneut abgelehnt, unterbreitet der Gemeinderat den Voranschlag oder den Vorschlag für den Steuerfuss dem Regierungsrat zur Festlegung.
-
-### 6.3.2 Verfahren bei der Rechnungsablage
-
-###### § 95 Genehmigung der Rechnung
-
-<sup>1</sup> Der Gemeinderat legt die Rechnung jährlich spätestens im Juni zur Genehmigung vor.
-
-###### § 96 Nichtgenehmigung der Rechnung
-
-<sup>1</sup> Wird die Rechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan erneut geprüfte Rechnung vor.
-
-<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Rechnung dem Regierungsrat zur Genehmigung.
-
-### 6.3.3 Rechnungsablage über Sonder- und Zusatzkredite
-
-###### § 97 Abrechnungspflicht und Genehmigung
-
-<sup>1</sup> Die Abrechnungen über Sonder- und Zusatzkredite sind den Stimmberechtigten in der Regel spätestens zwei Jahre nach Vollendung des Werks zu unterbreiten.
-
-<sup>2</sup> Wird der Kredit bei der Bewilligung in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen.
-
-<sup>3</sup> Auf eine separate Rechnungsablage kann verzichtet werden, wenn die Abwicklung des Kredits in einem Rechnungsjahr erfolgt und sich die Kreditbeanspruchung aus der Rechnung der Gemeinde ergibt.
-
-###### § 98 Nichtgenehmigung der Abrechnung
-
-<sup>1</sup> Wird die Abrechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan geprüfte Abrechnung vor.
-
-<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Abrechnung dem Regierungsrat zur Genehmigung.
+###### § 98 \* …
 
 # 7 Kantonale Aufsicht
 
@@ -948,14 +733,14 @@ beschliesst:
 <sup>1</sup> Die Gemeinde reicht der kantonalen Aufsichtsbehörde jährlich folgende Unterlagen ein: \*
 
 - a. \* …
-- b. Planungsunterlagen: Voranschlag, Jahresprogramm, Finanz- und Aufgabenplan,
+- b. \* Planungsunterlagen: Gemeindestrategie, Legislaturprogramm, Aufgaben- und Finanzplan sowie Budget,
 - c. Kontrollunterlagen: Rechnung samt Verhandlungsprotokoll und Jahresbericht, Berichte des Rechnungsprüfungsorgans mit den Revisionsunterlagen sowie Berichte der allfälligen Controlling-Kommission.
 
 ###### § 102 \* Prüfungsumfang
 
-<sup>1</sup> Die kantonale Aufsichtsbehörde prüft soweit erforderlich, ob die Organisation und die Führungsprozesse der Gemeinde mit den Bestimmungen dieses Gesetzes vereinbar sind und ob die Gemeinde die Mindestanforderungen für die rechtsstaatliche Steuerung erfüllt.
+<sup>1</sup> Die kantonale Aufsichtsbehörde prüft soweit erforderlich, ob die Organisation und die Führungsprozesse der Gemeinde mit den Bestimmungen dieses Gesetzes und denjenigen des FHGG vereinbar sind und ob die Gemeinde die Mindestanforderungen für die rechtsstaatliche Steuerung erfüllt. \*
 
-<sup>2</sup> Sie prüft jährlich, ob der Voranschlag und das Jahresprogramm, der Finanz- und Aufgabenplan sowie die Rechnung und der Jahresbericht mit dem übergeordneten Recht, insbesondere mit den Buchführungsvorschriften und den verlangten Finanzkennzahlen, vereinbar sind und ob die Gemeinde die Mindestanforderungen für eine gesunde Entwicklung des Finanzhaushalts erfüllt.
+<sup>2</sup> Sie prüft jährlich, ob das Budget und das Legislaturprogramm, der Aufgaben- und Finanzplan sowie der Jahresbericht mit dem übergeordneten Recht, insbesondere mit den Buchführungsvorschriften und den verlangten Finanzkennzahlen, vereinbar sind und ob die Gemeinde die Mindestanforderungen für eine gesunde Entwicklung des Finanzhaushalts erfüllt. \*
 
 <sup>3</sup> Der kantonalen Aufsichtsbehörde steht keine Prüfung der Zweckmässigkeit zu.
 
@@ -1009,7 +794,7 @@ beschliesst:
 
 ###### § 109 Gemeindebeschwerde
 
-<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht[^14] mit Gemeindebeschwerde angefochten werden.
+<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht[^13] mit Gemeindebeschwerde angefochten werden.
 
 <sup>2</sup> Zur Einreichung der Gemeindebeschwerde gegen einen Beschluss ist befugt, wer ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 
@@ -1032,13 +817,13 @@ beschliesst:
 
 <sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 
-<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962[^15]. Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962[^14]. Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 ###### § 111 Landeskirchen
 
-<sup>1</sup> Die Landeskirchen haben ihre gesetzlichen Grundlagen spätestens auf den 31. Dezember 2007 an dieses Gesetz anzupassen. Der Regierungsrat kann in begründeten Fällen die Frist erstrecken.
+<sup>1</sup> Die Landeskirchen haben ihre gesetzlichen Grundlagen spätestens auf den 31. Dezember 2007 an dieses Gesetz anzupassen. Der Regierungsrat kann in begründeten Fällen die Frist erstrecken. \*
 
-<sup>2</sup> Solange und soweit die Kirchgemeinden und die kirchlichen Stiftungen der Landeskirchen ihre gesetzlichen Grundlagen noch nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962.
+<sup>2</sup> Solange und soweit die Kirchgemeinden und die kirchlichen Stiftungen der Landeskirchen ihre gesetzlichen Grundlagen noch nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962. \*
 
 ###### § 112 \* …
 
@@ -1054,30 +839,30 @@ beschliesst:
 
 ###### § 115 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003[^16] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003[^15] wird aufgehoben.
 
 ###### § 116 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang 1[^17] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang 1[^16] geändert:
 
-- a. Bürgerrechtsgesetz vom 21. November 1994[^18],
-- b. Stimmrechtsgesetz vom 25. Oktober 1988[^19],
-- c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^20],
-- d. Gemeindegesetz vom 9. Oktober 1962[^21],
-- e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964[^22],
-- f. Beurkundungsgesetz vom 18. September 1973[^23],
-- g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^24],
-- h. Gesetz über die Volksschulbildung vom 22. März 1999[^25],
-- i. Gesetz über die Schulzahnpflege vom 15. Mai 1946[^26],
-- j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^27],
-- k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996[^28],
-- l. Sozialhilfegesetz vom 24. Oktober 1989[^29].
+- a. Bürgerrechtsgesetz vom 21. November 1994[^17],
+- b. Stimmrechtsgesetz vom 25. Oktober 1988[^18],
+- c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^19],
+- d. Gemeindegesetz vom 9. Oktober 1962[^20],
+- e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964[^21],
+- f. Beurkundungsgesetz vom 18. September 1973[^22],
+- g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^23],
+- h. Gesetz über die Volksschulbildung vom 22. März 1999[^24],
+- i. Gesetz über die Schulzahnpflege vom 15. Mai 1946[^25],
+- j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^26],
+- k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996[^27],
+- l. Sozialhilfegesetz vom 24. Oktober 1989[^28].
 
 ###### § 117 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^30]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^29]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^31]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^30]
 
 K 2004 1205 | G 2004 381
 
@@ -1087,38 +872,140 @@ K 2004 1205 | G 2004 381
 |---|---|---|---|---|
 | Erlass | 04.05.2004 | 01.01.2005 | Erstfassung | K 2004 1205 \| G 2004 381 |
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
+| § 1 Abs. 1 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 2 Abs. 1 | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
+| § 2 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 3 Abs. 4 | 28.04.2008 | 08.02.2009 | geändert | G 2009 16 |
+| § 5 Abs. 1 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 7 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 8 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 9 Abs. 1, a. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 9 Abs. 1, b. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 9 Abs. 1, c. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 9 Abs. 1, d. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 9 Abs. 1, e. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
 | § 10 Abs. 1, a., 2. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
+| § 10 Abs. 1, c., 1. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 10 Abs. 1, c., 2. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 10 Abs. 1, c., 3. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 10 Abs. 1, c., 4. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 10 Abs. 1, c., 4.1. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 10 Abs. 1, c., 4.2. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 10 Abs. 1, c., 4.3. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 10 Abs. 1, c., 4.4. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 10 Abs. 1, c., 5. | 20.06.2016 | 01.01.2018 | eingefügt | G 2016 173 |
+| § 10 Abs. 1, c., 6. | 20.06.2016 | 01.01.2018 | eingefügt | G 2016 173 |
+| § 10 Abs. 1, c., 7. | 20.06.2016 | 01.01.2018 | eingefügt | G 2016 173 |
+| § 11 Abs. 1, a. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 11 Abs. 1, b. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 11 Abs. 1, c. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 11 Abs. 1, d. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 11 Abs. 2 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 12 Abs. 1 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 13 Abs. 2, b. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 13 Abs. 2, c. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 13 Abs. 2, d. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 13 Abs. 2, d., 1. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 13 Abs. 2, d., 2. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 13 Abs. 2, d., 3. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 13 Abs. 2, d., 4. | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 13 Abs. 2, e. | 20.06.2016 | 01.01.2018 | eingefügt | G 2016 173 |
 | § 17 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 17 Abs. 3 | 20.06.2016 | 01.01.2018 | eingefügt | G 2016 173 |
+| § 17a | 20.06.2016 | 01.01.2018 | eingefügt | G 2016 173 |
+| § 17b | 20.06.2016 | 01.01.2018 | eingefügt | G 2016 173 |
+| § 19 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 20 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
 | Titel 2.4 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 21 | 14.03.2016 | 01.08.2016 | Titel geändert | G 2016 73 |
 | § 21 Abs. 1 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 21 Abs. 2 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
+| § 21 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 21 Abs. 3 | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 22 | 14.03.2016 | 01.08.2016 | aufgehoben | G 2016 73 |
+| Titel 2.5 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 2.5.1 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 23 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 24 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 25 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 2.5.2 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 26 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 27 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 28 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
 | § 33a | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 16 |
 | § 33a Abs. 1 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 34 Abs. 1, c. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
+| § 34 Abs. 1, c. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 35 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 35 Abs. 3 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 37 Abs. 3 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
+| § 38 Abs. 2, b. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 41 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
+| § 47 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 50 Abs. 1, c. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 61 Abs. 2 | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 16 |
 | § 61 Abs. 3 | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 16 |
 | § 61 Abs. 4 | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 16 |
 | § 63 Abs. 2 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 64a | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 16 |
 | § 66a | 28.04.2008 | 08.02.2009 | eingefügt | G 2009 16 |
+| Titel 6 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.1 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 69 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 70 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.2 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.2.1 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 71 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 72 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.2.2 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 73 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.2.3 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 74 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 75 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 76 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 77 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 78 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 79 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.2.4 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 80 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 81 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 82 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 83 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 84 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 85 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.2.5 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 86 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 87 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 88 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 89 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 90 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.2.6 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 91 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 92 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.3 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.3.1 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 93 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 94 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.3.2 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 95 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 96 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| Titel 6.3.3 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 97 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
+| § 98 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
 | § 99 | 17.06.2013 | 01.07.2014 | Titel geändert | G 2014 41 |
 | § 99 Abs. 1 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 99 Abs. 2 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 101 Abs. 1 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 101 Abs. 1, a. | 17.06.2013 | 01.07.2014 | aufgehoben | G 2014 41 |
+| § 101 Abs. 1, b. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 102 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
+| § 102 Abs. 1 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 102 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 104 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 106 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 107 Abs. 1 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
+| § 111 Abs. 1 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 111 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 112 | 28.04.2008 | 01.08.2008 | aufgehoben | G 2008 294 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -1160,35 +1047,136 @@ K 2004 1205 | G 2004 381
 | 14.03.2016 | 01.08.2016 | § 33a Abs. 1 | geändert | G 2016 73 |
 | 14.03.2016 | 01.08.2016 | § 34 Abs. 1, c. | geändert | G 2016 73 |
 | 14.03.2016 | 01.08.2016 | § 35 Abs. 3 | geändert | G 2016 73 |
+| 20.06.2016 | 01.01.2018 | § 1 Abs. 1 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 2 Abs. 2 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 5 Abs. 1 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 7 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 8 Abs. 2 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 9 Abs. 1, a. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 9 Abs. 1, b. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 9 Abs. 1, c. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 9 Abs. 1, d. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 9 Abs. 1, e. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 1. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 2. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 3. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 4. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 4.1. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 4.2. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 4.3. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 4.4. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 5. | eingefügt | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 6. | eingefügt | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 10 Abs. 1, c., 7. | eingefügt | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 11 Abs. 1, a. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 11 Abs. 1, b. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 11 Abs. 1, c. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 11 Abs. 1, d. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 11 Abs. 2 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 12 Abs. 1 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, b. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, c. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, d. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, d., 1. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, d., 2. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, d., 3. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, d., 4. | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 13 Abs. 2, e. | eingefügt | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 17 Abs. 3 | eingefügt | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 17a | eingefügt | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 17b | eingefügt | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 19 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 20 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 21 Abs. 2 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 2.5 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 2.5.1 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 23 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 24 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 25 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 2.5.2 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 26 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 27 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 28 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 34 Abs. 1, c. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 38 Abs. 2, b. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 47 Abs. 2 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 50 Abs. 1, c. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.1 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 69 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 70 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.2 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.2.1 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 71 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 72 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.2.2 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 73 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.2.3 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 74 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 75 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 76 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 77 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 78 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 79 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.2.4 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 80 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 81 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 82 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 83 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 84 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 85 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.2.5 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 86 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 87 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 88 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 89 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 90 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.2.6 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 91 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 92 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.3 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.3.1 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 93 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 94 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.3.2 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 95 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 96 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | Titel 6.3.3 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 97 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 98 | aufgehoben | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 101 Abs. 1, b. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 102 Abs. 1 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 102 Abs. 2 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 111 Abs. 1 | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 111 Abs. 2 | geändert | G 2016 173 |
 
 [^1]: GR 2004 403
-[^2]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: SRL Nr. 400a
-[^4]: SRL Nr. 10
-[^5]: SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^6]: SRL Nr. 585
-[^7]: § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter (§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
-[^8]: SRL Nr. 30
-[^9]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^10]: SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
+[^2]: SRL Nr. 160. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^3]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 400a
+[^5]: SRL Nr. 585
+[^6]: § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter (§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
+[^7]: SRL Nr. 30
+[^8]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^9]: SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
+[^10]: SR 220
 [^11]: SR 210
 [^12]: SRL Nr. 29
-[^13]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
-[^14]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^15]: G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^16]: G 2003 265 (SRL Nr. 156)
-[^17]: Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^18]: SRL Nr. 2
-[^19]: SRL Nr. 10
-[^20]: SRL Nr. 40
-[^21]: G XVI 273 (SRL Nr. 150)
-[^22]: SRL Nr. 187
-[^23]: SRL Nr. 255
-[^24]: SRL Nr. 260
-[^25]: SRL Nr. 400a
-[^26]: SRL Nr. 546
-[^27]: SRL Nr. 770
-[^28]: SRL Nr. 775
-[^29]: SRL Nr. 892
-[^30]: Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
-[^31]: Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
+[^13]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^14]: G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^15]: G 2003 265 (SRL Nr. 156)
+[^16]: Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^17]: SRL Nr. 2
+[^18]: SRL Nr. 10
+[^19]: SRL Nr. 40
+[^20]: G XVI 273 (SRL Nr. 150)
+[^21]: SRL Nr. 187
+[^22]: SRL Nr. 255
+[^23]: SRL Nr. 260
+[^24]: SRL Nr. 400a
+[^25]: SRL Nr. 546
+[^26]: SRL Nr. 770
+[^27]: SRL Nr. 775
+[^28]: SRL Nr. 892
+[^29]: Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
+[^30]: Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
