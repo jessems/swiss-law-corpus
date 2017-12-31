@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "147.1"
 title: "Gesetz über Aktenführung und Archivierung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/83942/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/83943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16998"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über Aktenführung und Archivierung
-vom 19. April 2011 (Stand 1. Juli 2011)
+vom 19. April 2011 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 10. August 20101 Kenntnis genommen
@@ -239,16 +239,14 @@ Aufbewahrung sowie die dauerhafte Erhaltung und die Vermittlung des Archivguts.
 Es gewährleistet Authentizität und Integrität des Archivguts.
 
 Art. 16
+1
 
 Unveräusserlichkeit und Unersitzbarkeit
 
-1
-
 Archivgut ist unveräusserlich.
 
+Es kann weder ersessen noch gutgläubig erworben werden. Ein Herausgabeanspruch verjährt nicht.*
 2
-
-Dritte können Archivgut auch durch Ersitzung nicht erwerben.
 
 4
 
@@ -449,29 +447,39 @@ Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 16, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 46–68
+2017-059
 
 Erlassdatum Vollzugsbeginn
 19.04.2011
 01.07.2011
+15.08.2017
+01.01.2018
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 19.04.2011
 01.07.2011
+15.08.2017
+01.01.2018
 
 8
 
 Bestimmung
 Erlass
+Art. 16, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 46–68
+2017-059
