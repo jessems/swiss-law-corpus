@@ -4,25 +4,25 @@ sr: "412.101.222.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/103"
 title: "Ordinanza della SEFRI del 4 febbraio 2014 sulla formazione professionale di base Autista di veicoli leggeri con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20150101/it/xml/fedlex-data-admin-ch-eli-cc-2014-103-20150101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2014-103-20180101-it-xml-1.xml"
 format: "akn"
 ---
 
 412.101.222.05
 
-Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Autista di veicoli leggeri <br>con certificato federale di formazione pratica (CFP)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Autista di veicoli leggeri <br>con certificato federale di formazione pratica (CFP)
 
-del 4 febbraio 2014 (Stato 1° gennaio 2015)
+del 4 febbraio 2014 (Stato 1° gennaio 2018)
 
 | 73305 | Autista di veicoli leggeri CFP Strassentransportpraktikerin EBA/ Strassentransportpraktiker EBA Conductrice de véhicules légers AFP/ Conducteur de véhicules légers AFP |
 |---|---|
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla <br>protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto e durata
 
@@ -77,20 +77,17 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup>
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità al loro stato di formazione per le attività qui di seguito elencate:
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-- a. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
-- b. lavori che comportano un notevole pericolo d’incendio, di esplosione, d’infortunio, di malattia o d’intossicazione.
-
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -137,7 +134,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -158,7 +155,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 L’azienda affida tale compito a:
 
-- a. un suo dipendente titolare di un permesso di formazione ai sensi dell’ordinanza del 27 ottobre 1976[^5] sull’ammissione alla circolazione (OAC); o
+- a. un suo dipendente titolare di un permesso di formazione ai sensi dell’ordinanza del 27 ottobre 1976[^7] sull’ammissione alla circolazione (OAC); o
 - b. un maestro conducente.
 
 <sup>3</sup> Le corse di scuola guida sono disciplinate dall’OAC.
@@ -218,7 +215,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-###### Art. 17 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 17 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -226,7 +223,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da sei a otto ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da due a tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -285,7 +282,7 @@ Se il certificato federale di formazione pratica è stato conseguito mediante pr
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 20 capoverso 1, la nota relativa all’insegnamento professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>degli autisti di veicoli leggeri CFP
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità degli autisti di veicoli leggeri CFP
 
 ###### Art. 22
 
@@ -323,6 +320,8 @@ Essa svolge in particolare i seguenti compiti:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: RS 741.51
+[^4]: Nuovo testo giusta il n. I 152 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 152 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
+[^7]: RS 741.51
+[^8]: RS 412.101.241
