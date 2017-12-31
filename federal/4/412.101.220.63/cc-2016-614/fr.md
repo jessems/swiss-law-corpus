@@ -4,19 +4,19 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de gestionnaire en entretien des textiles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-614-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-614-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du SEFRI
-sur la formation professionnelle initiale de
+sur la formation professionnelle initiale
+Gestionnaire en entretien des textiles
+avec certificat fédéral de capacité (CFC)*
 
 412.101.220.63
 
-Gestionnaire en entretien des textiles
-avec certificat fédéral de capacité (CFC)*
-du 18 octobre 2016 (Etat le 1er janvier 2017)
+du 18 octobre 2016 (Etat le 1er janvier 2018)
 
 80607
 
@@ -24,15 +24,13 @@ Gestionnaire en entretien des textiles CFC
 Fachfrau Textilpflege EFZ/Fachmann Textilpflege EFZ
 Gestrice della cura di tessili AFC/Gestore della cura di tessili AFC
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-en accord avec le Secrétariat d’Etat à l’économie,
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle
-(LFPr)1,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
 vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
 (OFPr)2,
 vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
 travailleurs (OLT 5)3,
-arrête:
+arrête:4
 
 Section 1
 
@@ -61,14 +59,15 @@ l’étiquette d’entretien, de la couleur, de la confection et du type de text
 préparent les charges en conséquence;
 
 RO 2016 3653
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 412.10
 2
 RS 412.101
 3
 RS 822.115
+4
+Nouvelle teneur selon le ch. I 42 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 1
 
@@ -149,8 +148,8 @@ Traitement des commandes de clients:
 2. préparer les textiles conformément aux directives de l’entreprise,
 3. réceptionner et traiter les réclamations;
 
-Formation professionnelle initiale Gestionnaire en entretien des textiles
-avec CFC. O du SEFRI
+Formation professionnelle initiale
+Gestionnaire en entretien des textiles avec CFC. O du SEFRI
 
 412.101.220.63
 
@@ -192,9 +191,9 @@ b.
 la compétence opérationnelle c.2 dans le domaine spécifique de la blanchisserie.
 
 Section 3
-Sécurité au travail, protection de la santé et protection de
-l’environnement
-Art. 5
+Sécurité au travail, protection de la santé et protection
+de l’environnement
+Art. 55
 1 Dès le début de la formation, les prestataires de la formation remettent et expli-
 
 quent aux personnes en formation les directives et les recommandations en matière
@@ -205,10 +204,11 @@ pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 tion dispensée dans tous les lieux de formation et elles sont prises en considération
 dans les procédures de qualification.
-3 Les personnes en formation acquièrent, sur tous les lieux de formation, des con-
 
-naissances en matière de développement durable, notamment en ce qui concerne
-l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+5
+
+Nouvelle teneur selon le ch. II 42 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 3
 
@@ -216,76 +216,23 @@ l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
 Formation professionnelle
 
-4 En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-formation, en fonction de leur niveau de connaissance, aux travaux dangereux suivants:
-a.
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+5 La dérogation visée à l’al. 4 présuppose que les personnes en formation soient
 
-les travaux qui exposent les jeunes à des influences physiques dangereuses
-pour la santé, notamment:
-1. les travaux en surpression,
-2. les travaux en cas de chaleur, de froid ou d’humidité extrêmes;
-
-b.
-
-les travaux exposant les jeunes à des agents chimiques dangereux pour la
-santé signalés par une phrase R conformément à l’ordonnance du 18 mai
-2005 sur les produits chimiques4 ou par une phrase H conformément au règlement (CE) no 1272/20085 dans la version mentionnée à l’annexe 2, ch. 1,
-de l’ordonnance du 5 juin 2015 sur les produits chimiques6:
-substances pouvant provoquer le cancer (désignées par «K» dans la liste
-«Valeurs limites d’exposition aux postes de travail»; R40 / H351, R45 /
-H350);
-
-c.
-
-les travaux qui s’effectuent avec des machines, des équipements et des outils
-présentant des risques d’accidents dont on peut supposer que les jeunes, du
-fait de leur conscience insuffisante des risques ou de leur manque
-d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-
-d.
-
-les travaux comportant des risques importants d’incendie, d’explosion,
-d’accident, de maladie ou d’empoisonnement;
-
-e.
-
-le triage de matériaux usagés tels que le papier et le carton, ainsi que de
-linge sale et non désinfecté, de crins, de soies de porc et de peaux;
-
-f.
-
-les travaux qui dépassent objectivement les capacités physiques ou psychiques des jeunes.
-
-5 Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les
-
-personnes en formation soient formées, encadrées et surveillées en fonction des
-risques élevés; ces dispositions particulières sont définies dans le plan de formation
-en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
-
-4
-5
-
-6
-
-4
-
-[[RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
-3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857. RO 2015 1903 art. 91].
-Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
-relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
-modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006.
-RS 813.11
-
-Formation professionnelle initiale Gestionnaire en entretien des textiles
-avec CFC. O du SEFRI
-
-412.101.220.63
+formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces
+dispositions particulières sont définies dans l’annexe du plan de formation à titre de
+mesures d’accompagnement en matière de sécurité au travail et de protection de la
+santé.
 
 Section 4
-Etendue de la formation dans les différents lieux de formation et langue
-d’enseignement
+Etendue de la formation dans les différents lieux de formation et
+langue d’enseignement
 Art. 6
 
 Formation à la pratique professionnelle dans l’entreprise et dans
@@ -377,10 +324,18 @@ Enseignement
 par année d’apprentissage au sein d’un domaine de compétences opérationnelles
 sont possibles, en accord avec les autorités cantonales et les organisations du monde
 du travail compétentes.
+
+4
+
+Formation professionnelle initiale
+Gestionnaire en entretien des textiles avec CFC. O du SEFRI
+
+412.101.220.63
+
 3 L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
 
 27 avril 2006 concernant les conditions minimales relatives à la culture générale
-dans la formation professionnelle initiale7.
+dans la formation professionnelle initiale6.
 4 La langue d’enseignement est en règle générale la langue nationale du lieu d’im-
 
 plantation de l’école. Les cantons peuvent admettre d’autres langues d’enseignement.
@@ -395,16 +350,6 @@ Cours interentreprises
 1 Les cours interentreprises comprennent 13 jours de cours, à raison de 8 heures de
 
 cours par jour.
-7
-
-RS 412.101.241
-
-5
-
-412.101.220.63
-
-Formation professionnelle
-
 2 Les jours et les contenus sont répartis sur 7 cours comme suit:
 Année
 
@@ -457,7 +402,17 @@ Durée
 
 professionnelle initiale.
 
+6
+
+RS 412.101.241
+
+5
+
+412.101.220.63
+
 Section 5
+
+Formation professionnelle
 
 Plan de formation
 
@@ -481,22 +436,9 @@ détaille les contenus de la formation initiale et les dispositions en matière 
 sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et
 acquises dans chaque lieu de formation.
 
-3 Sont annexées au plan de formation:
+3 Le plan de formation est assorti de la liste des instruments servant à promouvoir la
 
-a.
-
-6
-
-la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
-
-Formation professionnelle initiale Gestionnaire en entretien des textiles
-avec CFC. O du SEFRI
-
-b.
-
-412.101.220.63
-
-les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+qualité de la formation professionnelle initiale avec indication des sources.7
 
 Section 6
 Exigences posées aux formateurs et nombre maximal de personnes en
@@ -506,6 +448,11 @@ Art. 10
 Exigences posées aux formateurs
 
 Les exigences posées aux formateurs sont remplies par:
+
+7
+
+6
+
 a.
 
 les gestionnaires en entretien des textiles CFC justifiant d’au moins 2 ans
@@ -525,12 +472,19 @@ d.
 les personnes titulaires d’un CFC dans une profession apparentée et justifiant des connaissances professionnelles requises propres aux gestionnaires
 en entretien des textiles CFC et d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
 
-e.
+Nouvelle teneur selon le ch. III 16 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
-les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
+Formation professionnelle initiale
+Gestionnaire en entretien des textiles avec CFC. O du SEFRI
+
+e.
 
 Art. 11
 
+412.101.220.63
+
+les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
 Nombre maximal de personnes en formation
 
 1 Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux forma-
@@ -551,12 +505,6 @@ année de formation professionnelle initiale.
 
 formé depuis plusieurs années des personnes avec grand succès à dépasser le
 nombre maximal de personnes en formation.
-
-7
-
-412.101.220.63
-
-Formation professionnelle
 
 Section 7
 Dossier de formation, rapport de formation et dossier des prestations
@@ -584,6 +532,13 @@ permettant d’atteindre les objectifs de la formation et fixent des délais en 
 3 A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait
 
 mention de ses conclusions dans le prochain rapport de formation.
+
+7
+
+412.101.220.63
+
+Formation professionnelle
+
 4 Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de
 
 réussite de la personne en formation sont compromises, le formateur le signale par
@@ -596,28 +551,253 @@ Les écoles professionnelles documentent les prestations de la personne en forma
 relatives aux domaines de compétences opérationnelles enseignés et à la culture
 générale, et établissent un bulletin à son intention au terme de chaque semestre.
 
-Section 8
+Section 88
 
 Procédures de qualification
 
-Art. 15 à 208
+Art. 15
+
+Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation
+professionnelle initiale:
+a.
+
+conformément à la présente ordonnance;
+
+b.
+
+dans une institution de formation accréditée par le canton, ou
+
+c.
+
+dans un autre cadre que celui d’une filière de formation réglementée et qui:
+1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
+2. a effectué 3 ans au minimum de cette expérience dans le domaine
+d’activité des gestionnaires en entretien des textiles CFC, et
+3. démontre qu’elle satisfait aux exigences des procédures de qualification.
+
+Art. 16
+
+Objet
+
+Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
+Art. 17
+
+Etendue et organisation de la procédure de qualification avec
+examen final
+
+1 La procédure de qualification avec examen final porte sur les compétences opérati-
+
+onnelles dans les domaines de qualification ci-après selon les modalités suivantes:
+a.
 
 8
 
 8
 
-En vigueur à partir du 1er janv. 2020.
+travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 heures. Les règles suivantes sont applicables:
+1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
+2. la personne en formation doit montrer qu’elle est à même d’exécuter les
+tâches demandées dans les règles de l’art et en fonction des besoins et
+de la situation,
 
-Formation professionnelle initiale Gestionnaire en entretien des textiles
-avec CFC. O du SEFRI
-
-Section 9
+Entre en vigueur le 1er janvier 2020.
 
 412.101.220.63
 
+Formation professionnelle initiale
+Gestionnaire en entretien des textiles avec CFC. O du SEFRI
+
+3.
+4.
+
+le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides,
+ce domaine de qualification porte sur les domaines de compétences
+opérationnelles ci-après assortis des pondérations suivantes:
+
+Point
+Domaine de compétences opérationnelles
+d’appréciation
+
+1
+2
+3
+4
+
+b.
+
+c.
+
+Pondération
+
+Traitement des commandes de clients
+Préparation des charges
+Traitement des textiles
+Finition des textiles
+
+10 %
+10 %
+50 %
+30 %
+
+connaissances professionnelles d’une durée de 3 heures. Les règles suivantes
+sont applicables:
+1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale.
+2. il fait l’objet d’un examen écrit et porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+Point
+Domaine de compétences opérationnelles
+d’appréciation
+
+Durée
+
+1
+2
+3
+4
+
+15 Min.
+15 Min.
+90 Min.
+60 Min.
+
+Traitement des commandes de clients
+Préparation des charges
+Traitement des textiles
+Finition des textiles
+
+Pondération
+
+10 %
+10 %
+50 %
+30 %
+
+culture générale. Ce domaine de qualification est régi par l’ordonnance du
+SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
+culture générale dans la formation professionnelle initiale9.
+
+2 Dans chaque domaine de qualification, les prestations sont évaluées par au moins
+
+deux experts aux examens.
+Art. 18
+
+Conditions de réussite, calcul et pondération des notes
+
+1 La procédure de qualification avec examen final est réussie si:
+
+a.
+
+la note du domaine de qualification «travail pratique» est supérieure ou égale
+à 4, et
+
+b.
+
+la note globale est supérieure ou égale à 4.
+
+2 La note globale correspond à la moyenne, arrondie à la première décimale, des
+
+notes pondérées des domaines de qualification de l’examen final et de la note
+d’expérience pondérée.
+9
+
+RS 412.101.241
+
+9
+
+412.101.220.63
+
+Formation professionnelle
+
+3 La note d’expérience correspond à la moyenne, arrondie à une note entière ou à
+
+une demi-note, des 6 notes semestrielles de l’enseignement des connaissances professionnelles.
+4 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+a.
+
+travail pratique: 40 %;
+
+b.
+
+connaissances professionnelles 20 %;
+
+c.
+
+culture générale: 20 %;
+
+d.
+
+note d’expérience: 20 %.
+
+Art. 19
+
+Répétitions
+
+1 La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
+2 Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+3 Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseigne-
+
+ment des connaissances professionnelles, l’ancienne note d’expérience est prise en
+compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances
+professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont
+prises en compte pour le calcul de la note d’expérience.
+Art. 20
+
+Qualifications acquises hors du cadre d’une filière de formation
+règlementées (cas particulier)
+
+1 Pour les personnes qui ont suivi la formation préalable hors du cadre de la forma-
+
+tion professionnelle initiale réglementée et subi l’examen final régi par la présente
+ordonnance, il n’y a pas de note d’expérience.
+2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+a.
+
+travail pratique: 40 %;
+
+b.
+
+connaissances professionnelles: 40 %;
+
+c.
+
+culture générale: 20 %.
+
+Section 910
+
 Certificat et titre
 
-Art. 219
+Art. 21
+1 La personne qui a réussi une procédure de qualification reçoit le certificat fédéral
+
+de capacité (CFC).
+2 Le CFC autorise ses titulaires à porter le titre légalement protégé de «gestionnaire
+
+en entretien des textiles CFC».
+3 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen
+
+final, le bulletin de notes mentionne:
+10
+
+10
+
+Entre en vigueur le 1er janvier 2020.
+
+Formation professionnelle initiale
+Gestionnaire en entretien des textiles avec CFC. O du SEFRI
+
+412.101.220.63
+
+a.
+
+la note globale;
+
+b.
+
+les notes de chaque domaine de qualification de l’examen final et, sous
+réserve de l’art. 20, al. 1, la note d’expérience.
 
 Section 10
 
@@ -651,8 +831,6 @@ cantons.
 4 La commission s’auto-constitue.
 5 Elle est notamment chargée des tâches suivantes:
 
-9
-
 a.
 
 examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de
@@ -680,20 +858,20 @@ e.
 prendre position sur les instruments servant à promouvoir la qualité de la
 formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.
 
-En vigueur à partir du 1er janv. 2020.
-
-9
-
-412.101.220.63
 Art. 23
-
-Formation professionnelle
 
 Organe responsable et organisation des cours interentreprises
 
 1 L’organe responsable des cours interentreprises est l’Association suisse des entre-
 
 prises d’entretien des textiles (ASET).
+
+11
+
+412.101.220.63
+
+Formation professionnelle
+
 2 Les cantons peuvent, en concertation avec les organisations du monde du travail
 
 compétentes, confier l’organisation des cours interentreprises à une autre institution,
@@ -713,7 +891,7 @@ Abrogation d’un autre acte et révocation d’une approbation
 
 1 L’ordonnance du SEFRI du 11 septembre 2007 sur la formation professionnelle
 
-initiale de nettoyeur de textiles avec certificat fédéral de capacité (CFC)10 est abrogée.
+initiale de nettoyeur de textiles avec certificat fédéral de capacité (CFC)11 est abrogée.
 2 L’approbation du plan de formation de nettoyeur de textiles CFC du 11 septembre
 
 2007 est révoquée.
@@ -739,8 +917,8 @@ l’al. 2 étant réservées.
 
 (art. 15 à 21) entrent en vigueur le 1er janvier 2020.
 
-10
+11
 
-10
+12
 
 [RO 2007 7029]
