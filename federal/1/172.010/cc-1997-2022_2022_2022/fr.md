@@ -5,19 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Loi du 21 mars 1997 sur l'organisation du gouvernement et de l'administration (LOGA)"
 short: "LOGA"
 lang: "fr"
-version: "2017-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20170530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20170530-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi
-sur l’organisation du gouvernement
-et de l’administration
-
 172.010
-
+Loi
+sur l’organisation du gouvernement et de l’administration
 (LOGA)
-du 21 mars 1997 (Etat le 30 mai 2017)
+du 21 mars 1997 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,2
@@ -62,6 +59,7 @@ Principes régissant l’activité du gouvernement et de l’administration
 1 Le Conseil fédéral et l’administration fédérale agissent en se fondant sur la consti-
 
 tution et sur la loi.
+
 RO 1997 2022
 1
 RS 101
@@ -253,8 +251,7 @@ la base légale prévue à l’al. 3 entre en vigueur.
 
 Art. 7d11
 
-Ordonnances visant à préserver la sécurité extérieure
-ou intérieure
+Ordonnances visant à préserver la sécurité extérieure ou intérieure
 
 1 Le Conseil fédéral peut s’appuyer directement sur l’art. 185, al. 3, de la Consti-
 
@@ -276,7 +273,9 @@ a.
 dans un délai de six mois après son entrée en vigueur, le Conseil fédéral n’a
 pas soumis à l’Assemblée fédérale:
 1. un projet établissant la base légale du contenu de l’ordonnance,
-
+2. un projet d’ordonnance de l’Assemblée fédérale fondé sur l’art. 173,
+al. 1, let. c, de la Constitution, destinée à remplacer l’ordonnance du
+Conseil fédéral;
 Introduit par le ch. I 1 de la LF du 26 sept. 2014 sur la compétence de conclure des traités
 internationaux de portée mineure et application provisoire des traités internationaux, en
 vigueur depuis le 1er mai 2015 (RO 2015 969; FF 2012 6959).
@@ -289,13 +288,7 @@ depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
 
 Organisation du gouvernement et de l’administration. L
 
-2.
-
 172.010
-
-un projet d’ordonnance de l’Assemblée fédérale fondé sur l’art. 173,
-al. 1, let. c, de la Constitution, destinée à remplacer l’ordonnance du
-Conseil fédéral;
 
 b.
 
@@ -311,8 +304,8 @@ l’ordonnance caduque entre en vigueur.
 duque au plus tard trois ans après son entrée en vigueur.
 Art. 7e12
 
-Décisions visant à sauvegarder les intérêts du pays
-ou à préserver la sécurité extérieure ou intérieure
+Décisions visant à sauvegarder les intérêts du pays ou à préserver la
+sécurité extérieure ou intérieure
 
 1 Le Conseil fédéral peut s’appuyer directement sur les art. 184, al. 3, ou 185, al. 3,
 
@@ -348,6 +341,7 @@ tâches administratives de la Confédération.
 
 entités devenues autonomes suivantes:
 a.
+
 12
 
 13
@@ -355,6 +349,9 @@ a.
 14
 
 personnes de droit public ou privé:
+1. qui n’appartiennent pas à l’administration fédérale centrale,
+2. qui ont été créées par la législation fédérale ou dont le capital et les voix
+sont détenus à titre majoritaire par la Confédération,
 Introduit par le ch. I 1 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de
 l’Etat de droit et de la capacité d’action dans les situations extraordinaires, en vigueur
 depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
@@ -368,16 +365,11 @@ FF 2001 3657).
 5
 
 172.010
-1.
-2.
 3.
 b.
 
 Conseil fédéral et administration fédérale
 
-qui n’appartiennent pas à l’administration fédérale centrale,
-qui ont été créées par la législation fédérale ou dont le capital et les voix
-sont détenus à titre majoritaire par la Confédération,
 qui sont chargées de tâches administratives;
 
 domaine des EPF.15
@@ -1110,7 +1102,6 @@ membres de l’administration fédérale lorsqu’il leur donne mandat de repré
 Suisse à des négociations internationales au plus haut niveau.
 
 36
-
 37
 38
 39
@@ -1118,8 +1109,7 @@ Suisse à des négociations internationales au plus haut niveau.
 16
 
 Abrogé par le ch. 2 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de gestion de
-l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 1583;
-FF 2014 741).
+l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 1583; FF 2014 741).
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014
 (RO 2013 4549; FF 2002 1979, 2010 7119).
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014
@@ -1247,9 +1237,9 @@ c.
 conférées au département en tant qu’instance de recours.
 
 2 Il peut également déléguer le droit de signer des décisions.46
-3 Les directeurs de groupement et d’office règlent la délégation de signature dans
+3 Les directeurs de groupement et d’office ainsi que les secrétaires généraux règlent
 
-leur domaine de compétence.
+la délégation de signature dans leur domaine de compétence. Les contrats, les déci-
 
 41
 42
@@ -1274,9 +1264,17 @@ FF 2007 5789).
 
 Organisation du gouvernement et de l’administration. L
 
-Art. 50
-
 172.010
+
+sions et les autres engagements formels de la Confédération portant sur un montant
+supérieur à 100 000 francs requièrent une double signature.47
+4 L’ouverture de comptes bancaires ou postaux en Suisse requiert une signature
+
+supplémentaire de l’Administration fédérale des finances.48
+5 Le Conseil fédéral peut, dans certains cas, autoriser des exceptions à l’exigence de
+
+la double signature.49
+Art. 50
 
 Relations avec l’extérieur
 
@@ -1293,7 +1291,7 @@ cantonaux ou communaux, ainsi qu’avec des particuliers.
 
 Chapitre 2
 
-Planification et coordination47
+Planification et coordination50
 
 Art. 51
 
@@ -1319,30 +1317,19 @@ généraux dirige les travaux de coordination au sein de l’administration féd
 
 organe de coordination, notamment dans le cadre de la préparation des affaires du
 Conseil fédéral.
-3 Le Conseil fédéral peut la charger de traiter des affaires interdépartementales et de
-
-les préparer pour lui.
-4 Le secrétaire général de l’Assemblée fédérale peut participer à la Conférence des
-
-secrétaires généraux, avec voix consultative.48
-Art. 54
-
-Conférence des responsables de l’information
-
-1 La Conférence des responsables de l’information réunit le porte-parole du Conseil
-
-fédéral et les responsables de l’information de chaque département. Un représentant
-des Services du Parlement peut y participer, avec voix consultative.49
 47
+
 48
 49
+50
 
+Nouvelle teneur selon le ch. I 1 de la LF du 17 mars 2017 sur le programme de
+stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
+FF 2016 4519).
+Introduit par le ch. I 1 de la LF du 17 mars 2017 sur le programme de stabilisation 20172019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+Introduit par le ch. I 1 de la LF du 17 mars 2017 sur le programme de stabilisation 20172019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
 extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
-Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
-1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
-1er sept. 2000 (RO 2000 2095; FF 1997 III 1401, 1999 2324).
 
 19
 
@@ -1350,15 +1337,29 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
 
 Conseil fédéral et administration fédérale
 
+3 Le Conseil fédéral peut la charger de traiter des affaires interdépartementales et de
+
+les préparer pour lui.
+4 Le secrétaire général de l’Assemblée fédérale peut participer à la Conférence des
+
+secrétaires généraux, avec voix consultative.51
+Art. 54
+
+Conférence des responsables de l’information
+
+1 La Conférence des responsables de l’information réunit le porte-parole du Conseil
+
+fédéral et les responsables de l’information de chaque département. Un représentant
+des Services du Parlement peut y participer, avec voix consultative.52
 2 La Conférence des responsables de l’information traite les problèmes courants des
 
-départements et du Conseil fédéral en matière d’information; elle coordonne et planifie l’information.50
-3 Elle est présidée par le porte-parole du Conseil fédéral.51
+départements et du Conseil fédéral en matière d’information; elle coordonne et planifie l’information.53
+3 Elle est présidée par le porte-parole du Conseil fédéral.54
 
 Art. 55
 
-Autres organes permanents d’état-major, de planification et de
-coordination
+Autres organes permanents d’état-major, de planification
+et de coordination
 
 Le Conseil fédéral et les départements peuvent instituer d’autres conférences ou
 unités administratives indépendantes chargées de tâches d’état-major, de planification et de coordination.
@@ -1368,52 +1369,46 @@ Groupes de travail interdépartementaux
 
 Le Conseil fédéral peut charger des groupes de travail de tâches interdépartementales importantes de durée limitée.
 
-Chapitre 3
-Consultants externes et commissions extraparlementaires52
-Section 1
-Consultants externes53
-Art. 57
-
-…54
-
-1 Le Conseil fédéral et les départements peuvent consulter des organisations et des
-
-personnes extérieures à l’administration fédérale.
-2 …55
-
-50
 51
 52
 53
 54
-55
 
 20
 
+Introduit par le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
+1er sept. 2000 (RO 2000 2095; FF 1997 III 1401, 1999 2324).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
 1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
 1er sept. 2000 (RO 2000 2095; FF 1997 III 1401, 1999 2324).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
-Introduit par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
-Abrogé par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
-extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
-Abrogé par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
-extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
 
 Organisation du gouvernement et de l’administration. L
 
-Section 256
+172.010
+
+Chapitre 3
+Consultants externes et commissions extraparlementaires55
+Section 1
+Consultants externes56
+Art. 57
+
+…57
+
+1 Le Conseil fédéral et les départements peuvent consulter des organisations et des
+
+personnes extérieures à l’administration fédérale.
+2 …58
+
+Section 259
 
 Commissions extraparlementaires
 
 Art. 57a
 
 But
-
-172.010
 
 1 Les commissions extraparlementaires conseillent en permanence le Conseil fédéral
 
@@ -1451,6 +1446,29 @@ on renoncera à instituer une commission.
 2 Le Conseil fédéral institue des commissions extraparlementaires et en nomme les
 
 membres.
+55
+56
+57
+58
+59
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
+Introduit par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
+Abrogé par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
+extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
+Abrogé par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
+extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
+Introduite par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
+
+21
+
+172.010
+
+Conseil fédéral et administration fédérale
+
 3 La durée de fonction est de quatre ans.
 4 En cas de vacance, un remplaçant est nommé.
 
@@ -1474,17 +1492,7 @@ tâches à accomplir.
 3 Les membres de l’administration fédérale ne peuvent être nommés membres d’une
 
 commission que dans des cas dûment motivés.
-56
-
-Introduite par le ch. I de la LF du 20 mars 2008 (Réorganisation des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
-
-21
-
-172.010
 Art. 57f
-
-Conseil fédéral et administration fédérale
 
 Obligation de signaler ses intérêts
 
@@ -1493,7 +1501,7 @@ Obligation de signaler ses intérêts
 tion. Le Conseil fédéral édicte les dispositions d’exécution.
 2 Quiconque refuse de signaler ses intérêts ne peut être membre d’une commission.
 
-Art. 57g57
+Art. 57g60
 
 Indemnisation
 
@@ -1502,13 +1510,35 @@ Indemnisation
 des commissions.
 2 Le montant des indemnités est rendu public.
 
-Chapitre 458 Traitement des données
+Chapitre 461 Traitement des données
 Section 1
-Gestion de la correspondance et des dossiers59
-Art. 57h60
+Gestion de la correspondance et des dossiers62
+Art. 57h63
 1 Tout organe fédéral au sens de loi fédérale du 19 juin 1992 sur la protection des
 
-données61 peut gérer un système d’information et de documentation à des fins
+données64 peut gérer un système d’information et de documentation à des fins
+60
+61
+
+62
+
+63
+
+22
+
+En vigueur depuis le 1er janv. 2010 (RO 2009 6135).
+Anciennement chap. 3. Introduit par le ch. I de la LF du 24 mars 2000 sur la création et
+l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur
+depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+Tit. introduit par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de
+l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012
+(RO 2012 941; FF 2009 7693).
+Anciennement art. 57a.
+
+Organisation du gouvernement et de l’administration. L
+
+172.010
+
 d’enregistrement, de gestion, d’indexation et de contrôle de la correspondance et des
 dossiers. Ce système peut contenir des données sensibles et des profils de la personnalité lorsqu’ils ressortent de la correspondance ou découlent de la nature de
 l’affaire. Un tel organe ne peut enregistrer des données personnelles que dans le but:
@@ -1538,31 +1568,7 @@ Conseil fédéral édicte des dispositions d’exécution sur l’organisation e
 l’exploitation de ces systèmes d’information et de documentation ainsi que sur la
 protection des données personnelles qui y sont enregistrées.
 
-57
-58
-
-59
-
-60
-61
-
-22
-
-En vigueur depuis le 1er janv. 2010 (RO 2009 6135).
-Anciennement chap. 3. Introduit par le ch. I de la LF du 24 mars 2000 sur la création et
-l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur
-depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
-Tit. introduit par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de
-l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012
-(RO 2012 941; FF 2009 7693).
-Anciennement art. 57a.
-RS 235.1
-
-Organisation du gouvernement et de l’administration. L
-
-172.010
-
-Section 262
+Section 265
 Traitement des données personnelles liées à l’utilisation
 de l’infrastructure électronique
 Art. 57i
@@ -1577,7 +1583,7 @@ Principes
 
 1 Les organes fédéraux au sens de la loi fédérale du 19 juin 1992 sur la protection
 
-des données63 ne sont pas autorisés à enregistrer et analyser les données personnelles
+des données66 ne sont pas autorisés à enregistrer et analyser les données personnelles
 liées à l’utilisation de leur infrastructure électronique ou de l’infrastructure électronique dont ils ont délégué l’exploitation, sauf si la poursuite des buts prévus aux
 art. 57l à 57o l’exige.
 2 Le traitement de données au sens de la présente section peut également porter sur
@@ -1588,6 +1594,23 @@ Art. 57k
 Infrastructure électronique
 
 L’infrastructure électronique comprend l’ensemble des équipements fixes ou mobiles qui peuvent enregistrer des données personnelles, en particulier:
+64
+65
+
+66
+
+RS 235.1
+Introduite par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de
+l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012
+(RO 2012 941; FF 2009 7693)
+RS 235.1
+
+23
+
+172.010
+
+Conseil fédéral et administration fédérale
+
 a.
 
 les ordinateurs, les composants de réseau et les logiciels;
@@ -1621,11 +1644,6 @@ Art. 57l
 Enregistrement de données personnelles
 
 Les organes fédéraux peuvent enregistrer les données personnelles liées à l’utilisation de leur infrastructure électronique dans les buts suivants:
-
-62
-
-63
-
 a.
 
 toutes les données personnelles, y compris celles se rapportant au contenu de
@@ -1634,28 +1652,11 @@ la messagerie électronique, pour garantir leur sécurité (copies de sauvegarde
 b.
 
 les données résultant de l’utilisation de l’infrastructure électronique:
-
-Introduite par le ch. I de la LF du 1er oct. 2010 (Protection des données lors de
-l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012
-(RO 2012 941; FF 2009 7693)
-RS 235.1
-
-23
-
-172.010
-1.
-2.
-3.
-4.
-5.
-
-Conseil fédéral et administration fédérale
-
-pour maintenir la sécurité de l’information et des services,
-pour assurer l’entretien technique de l’infrastructure électronique,
-pour contrôler le respect des règlements d’utilisation,
-pour retracer l’accès aux fichiers,
-pour facturer les coûts à chaque unité d’imputation;
+1. pour maintenir la sécurité de l’information et des services,
+2. pour assurer l’entretien technique de l’infrastructure électronique,
+3. pour contrôler le respect des règlements d’utilisation,
+4. pour retracer l’accès aux fichiers,
+5. pour facturer les coûts à chaque unité d’imputation;
 
 c.
 
@@ -1679,6 +1680,9 @@ Analyse non nominale se rapportant aux personnes
 Les données enregistrées peuvent être analysées en rapport avec des personnes mais
 de manière non nominale, lorsque l’analyse a lieu par sondage et dans les buts
 suivants:
+
+24
+
 a.
 
 contrôler l’utilisation de l’infrastructure électronique;
@@ -1687,7 +1691,11 @@ b.
 
 contrôler le temps de travail du personnel.
 
+Organisation du gouvernement et de l’administration. L
+
 Art. 57o
+
+172.010
 
 Analyse nominale se rapportant aux personnes
 
@@ -1732,14 +1740,7 @@ Prévention des abus
 
 L’organe fédéral prend les mesures techniques et organisationnelles nécessaires pour
 prévenir les abus.
-
-24
-
-Organisation du gouvernement et de l’administration. L
-
 Art. 57q
-
-172.010
 
 Dispositions d’exécution
 
@@ -1781,7 +1782,12 @@ Art. 58
 Siège
 
 La ville de Berne est le siège du Conseil fédéral, des départements et de la Chancellerie fédérale.
+25
+
+172.010
 Art. 59
+
+Conseil fédéral et administration fédérale
 
 Résidence des membres du Conseil fédéral et du chancelier
 de la Confédération
@@ -1803,19 +1809,8 @@ d’une organisation ayant une activité économique.
 3 Il est interdit aux membres du Conseil fédéral, de même qu’au chancelier de la
 
 Confédération, d’exercer une fonction officielle pour un Etat étranger, ainsi que
-d’accepter des titres ou des décorations octroyés par des autorités étrangères.64
-64
-
-Introduit par le ch. I 2 de la LF du 23 juin 2000 sur les titres et les décorations octroyés
-par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114;
-FF 1999 7145).
-
-25
-
-172.010
-Art. 6165
-
-Conseil fédéral et administration fédérale
+d’accepter des titres ou des décorations octroyés par des autorités étrangères.67
+Art. 6168
 
 Incompatibilité à raison de la personne
 
@@ -1839,13 +1834,34 @@ sœurs.
 2 Le chancelier de la Confédération ne peut avoir un lien au sens de l’al. 1 avec l’un
 
 des membres du Conseil fédéral.
-Art. 61a66
+Art. 61a69
+
+67
+
+68
+69
+
+26
+
+Introduit par le ch. I 2 de la LF du 23 juin 2000 sur les titres et les décorations octroyés
+par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114;
+FF 1999 7145).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en
+vigueur le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur le Parlement
+(RO 2003 3543; FF 2001 3298 5181). Abrogé par le ch. 2 de l’annexe à la LF du
+17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011
+(RO 2011 4627; FF 2010 6719 6759).
+
+Organisation du gouvernement et de l’administration. L
 
 Chapitre 2
 
-Approbation des actes législatifs cantonaux67
+172.010
 
-Art. 61b68
+Approbation des actes législatifs cantonaux70
+
+Art. 61b71
 1 Si une loi fédérale le prévoit, les cantons soumettent leurs lois et leurs ordonnances
 
 à l’approbation de la Confédération; l’approbation est une condition de validité.
@@ -1854,33 +1870,10 @@ Art. 61b68
 
 assortie d’une réserve.
 
-65
-66
-
-67
-68
-
-26
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en
-vigueur le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur le Parlement
-(RO 2003 3543; FF 2001 3298 5181). Abrogé par le ch. 2 de l’annexe à la LF du
-17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011
-(RO 2011 4627; FF 2010 6719 6759).
-Anciennement avant l’art. 62. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en
-vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-Anciennement art. 62, puis art. 61a. Nouvelle teneur selon le ch. I de la LF du
-7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-
-Organisation du gouvernement et de l’administration. L
-
-172.010
-
 Chapitre 3
-Information sur les conventions passées par des cantons entre eux ou
-avec l’étranger69
-Art. 61c70
+Information sur les conventions passées par des cantons entre eux
+ou avec l’étranger72
+Art. 61c73
 
 Devoir d’information
 
@@ -1899,7 +1892,7 @@ b.
 
 qui s’adressent en priorité aux autorités ou qui règlent des questions techniques ou administratives.
 
-Art. 6271
+Art. 6274
 
 Procédure
 
@@ -1911,18 +1904,16 @@ ont été portées à sa connaissance.
 et aux intérêts de la Confédération. Il communique les conclusions de son examen
 aux cantons contractants dans les deux mois qui suivent la publication de l’information visée à l’al. 1. Les cantons qui ne sont pas partie à la convention signalent
 leurs éventuelles objections aux cantons contractants dans le même délai.
-3 En cas d’objection, le département ou les cantons tiers s’efforcent de trouver un
-
-accord à l’amiable avec les cantons contractants.
-4 Si aucun accord ne peut être trouvé, le Conseil fédéral et les cantons tiers peuvent
-
-déposer une réclamation devant l’Assemblée fédérale dans les six mois suivant la
-publication de l’information visée à l’al. 1.
-
-69
 70
 71
+72
+73
+74
 
+Anciennement avant l’art. 62. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en
+vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+Anciennement art. 62, puis art. 61a. Nouvelle teneur selon le ch. I de la LF du
+7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
 Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006
 (RO 2006 1265; FF 2004 6663).
 Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006
@@ -1937,7 +1928,15 @@ teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 200
 
 Conseil fédéral et administration fédérale
 
-Chapitre 472 Concentration des procédures d’élaboration des décisions
+3 En cas d’objection, le département ou les cantons tiers s’efforcent de trouver un
+
+accord à l’amiable avec les cantons contractants.
+4 Si aucun accord ne peut être trouvé, le Conseil fédéral et les cantons tiers peuvent
+
+déposer une réclamation devant l’Assemblée fédérale dans les six mois suivant la
+publication de l’information visée à l’al. 1.
+
+Chapitre 475 Concentration des procédures d’élaboration des décisions
 Art. 62a
 
 Consultation
@@ -1976,7 +1975,19 @@ compte des avis divergents.
 
 autorité de recours, même après avoir été partie à une procédure d’élimination des
 divergences.
+
+75
+
+28
+
+Anciennement chap. 2bis. Introduit par le ch. I 1 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071; FF 1998 2221).
+
+Organisation du gouvernement et de l’administration. L
+
 Art. 62c
+
+172.010
 
 Délais
 
@@ -1987,18 +1998,7 @@ des plans des constructions et des installations.
 
 indique les raisons ainsi que le délai dans lequel la décision interviendra.
 
-72
-
-28
-
-Anciennement chap. 2bis. Introduit par le ch. I 1 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071; FF 1998 2221).
-
-Organisation du gouvernement et de l’administration. L
-
-172.010
-
-Chapitre 573
+Chapitre 576
 Exonération fiscale et protection des biens de la Confédération
 Art. 62d
 
@@ -2016,33 +2016,17 @@ en raison de troubles de l’ordre public.
 
 d’assurance ne s’appliquent pas à la Confédération.
 
-Chapitre 674 Droit de domicile
+Chapitre 677 Droit de domicile
 Art. 62f
 La Confédération exerce son droit de domicile dans les bâtiments qui lui appartiennent.
 
-Chapitre 775 Dispositions finales
-Art. 63
-
-Abrogation de la loi fédérale sur l’organisation et la gestion du
-Conseil fédéral et de l’administration fédérale
-
-La loi fédérale du 19 septembre 1978 sur l’organisation et la gestion du Conseil
-fédéral et de l’administration fédérale76 est abrogée.
-
-73
-74
-75
 76
+77
 
 Anciennement chap. 2ter. Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur
 le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
 Anciennement chap. 2quater. Introduit par le ch. II 3 de l’annexe à la LF du 13 déc. 2002
 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-Anciennement chap. 3.
-[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2
-510 581 annexe ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
 
 29
 
@@ -2050,8 +2034,16 @@ ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
 
 Conseil fédéral et administration fédérale
 
-Art. 6477
-Art. 6578
+Chapitre 778 Dispositions finales
+Art. 63
+
+Abrogation de la loi fédérale sur l’organisation et la gestion du
+Conseil fédéral et de l’administration fédérale
+
+La loi fédérale du 19 septembre 1978 sur l’organisation et la gestion du Conseil
+fédéral et de l’administration fédérale79 est abrogée.
+Art. 6480
+Art. 6581
 Art. 66
 
 Référendum et entrée en vigueur
@@ -2059,14 +2051,22 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199779
+Date de l’entrée en vigueur: 1er octobre 199782
 
-77
 78
 79
 
+80
+81
+82
+
 30
 
+Anciennement chap. 3.
+[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
+1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581
+annexe ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1,
+1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
 Abrogé par le ch. I de la LF du 22 mars 2002 sur l’adaptation de disp. du droit fédéral en
 matière d’organisation, avec effet au 1er fév. 2003 (RO 2003 187; FF 2001 3657).
 Abrogé par l’art. 65 ch. 2 de la loi du 7 oct. 2005 sur les finances, avec effet au
@@ -2079,9 +2079,9 @@ Organisation du gouvernement et de l’administration. L
 Annexe
 
 Modification d’autres lois fédérales
-…80
+…83
 
-80
+83
 
 Les mod. peuvent être consultées au RO 1997 2022.
 
