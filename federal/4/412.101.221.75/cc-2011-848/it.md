@@ -4,291 +4,587 @@ sr: "412.101.221.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/848"
 title: "Ordinanza della SEFRI del 4 novembre 2011 sulla formazione professionale di base Addetta installatrice di sistemi di refrigerazione/Addetto installatore di sistemi di refrigerazione con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/848/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-848-20130101-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/848/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-848-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.75
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Addetta installatrice di sistemi di refrigerazione/
+Addetto installatore di sistemi di refrigerazione
+con certificato federale di formazione pratica (CFP)
+del 4 novembre 2011 (Stato 1° gennaio 2018)
 
-Ordinanza della SEFRI**[^1]**<br>sulla formazione professionale di base <br>Addetta installatrice di sistemi di refrigerazione/<br>Addetto installatore di sistemi di refrigerazione <br>con certificato federale di formazione pratica (CFP)
+47805
 
-del 4 novembre 2011 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+Addetta installatrice di sistemi di refrigerazione CFP/
+Addetto installatore di sistemi di refrigerazione CFP
+Kältemontage-Praktikerin EBA/Kältemontage-Praktiker EBA
+Aide-monteuse frigoriste AFP/Aide-monteur frigoriste AFP
 
-| 47805 | Addetta installatrice di sistemi di refrigerazione CFP/ Addetto installatore di sistemi di refrigerazione CFP Kältemontage-Praktikerin EBA/Kältemontage-Praktiker EBA Aide-monteuse frigoriste AFP/Aide-monteur frigoriste AFP |
-|---|---|
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+Sezione 1: Oggetto e durata
+Art. 1
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007<sup>[^4]</sup> sulla <br>protezione dei giovani lavoratori (OLL 5),
-
-ordina:
-
-# Sezione 1: Oggetto e durata
-
-###### Art. 1 Profilo professionale
+Profilo professionale
 
 Gli addetti installatori di sistemi di refrigerazione di livello CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+a.
 
-- a. Organizzano il loro lavoro in funzione dell’obiettivo e in modo efficiente dal punto di vista energetico, secondo le disposizioni.
-- b. Installano e montano condotte e componenti.
-- c. Si distinguono per la loro comprensione tecnica. Lavorano con scrupolosità, garantendo così un lavoro di alta qualità.
-- d. Nel lavoro applicano le direttive concernenti la protezione dell’ambiente e della salute nonché della sicurezza sul lavoro e dell’impiego efficiente dell’energia, adottando coscienziosamente le misure adeguate.
+Organizzano il loro lavoro in funzione dell’obiettivo e in modo efficiente dal
+punto di vista energetico, secondo le disposizioni.
 
-###### Art. 2 Durata e inizio
+b.
 
-<sup>1</sup> La formazione professionale di base dura due anni.
+Installano e montano condotte e componenti.
 
-<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+c.
 
-# Sezione 2: Obiettivi ed esigenze
+Si distinguono per la loro comprensione tecnica. Lavorano con scrupolosità,
+garantendo così un lavoro di alta qualità.
 
-###### Art. 3 Contenuti formativi
+RU 2011 6115
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 125 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative all’articolo 4.
+1
 
-<sup>2</sup> Le competenze operative comprendono competenze professionali, metodologiche, sociali e personali.
+412.101.221.75
+d.
 
-<sup>3</sup> Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti i luoghi di formazione coordinando i loro apporti.
+Art. 2
 
-###### Art. 4 Competenze operative
+Istruzione professionale
 
-La formazione prevede, nei seguenti campi di competenze operative, le competenze operative qui elencate:
+Nel lavoro applicano le direttive concernenti la protezione dell’ambiente e
+della salute nonché della sicurezza sul lavoro e dell’impiego efficiente
+dell’energia, adottando coscienziosamente le misure adeguate.
+Durata e inizio
 
-- a.
-  preparazione di condotte e montaggio di componenti:
-  - [tab] 1. pianificare i processi di lavoro personali e l’organizzazione del lavoro,
-  - [tab] 2. adottare le tecniche di fabbricazione e di lavoro,
-  - [tab] 3. montare le condotte e le componenti;
-- b.
-  sicurezza sul lavoro, protezione della salute, tutela dell’ambiente, preservazione del valore e manutenzione:
-  - [tab] 1. garantire la sicurezza sul lavoro e la protezione della salute,
-  - [tab] 2. assicurare la tutela dell’ambiente,
-  - [tab] 3. assicurare la preservazione del valore e manutenzione.
+1 La formazione professionale di base dura due anni.
+2 L’inizio della formazione professionale di base segue il calendario scolastico della
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+relativa scuola professionale.
 
-###### Art. 5
+Sezione 2: Obiettivi ed esigenze
+Art. 3
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+Contenuti formativi
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
 
-<sup>3</sup>
+sotto forma di competenze operative all’articolo 4.
+2 Le competenze operative comprendono competenze professionali, metodologiche,
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità al loro stato di formazione per:
+sociali e personali.
+3 Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti
 
-- – lavori che comportano un notevole pericolo di incendio, di esplosione, di infortunio, di malattia o di intossicazione.
+i luoghi di formazione coordinando i loro apporti.
+Art. 4
 
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+Competenze operative
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+La formazione prevede, nei seguenti campi di competenze operative, le competenze
+operative qui elencate:
 
-###### Art. 6 Parti svolte dai luoghi di formazione
+2
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+a.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 720 lezioni. Di queste, 80 sono dedicate all’insegnamento dello sport.
+preparazione di condotte e montaggio di componenti:
+1. pianificare i processi di lavoro personali e l’organizzazione del lavoro,
+2. adottare le tecniche di fabbricazione e di lavoro,
+3. montare le condotte e le componenti;
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 16 e massima di 18 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+b.
 
-###### Art. 7 Lingua d’insegnamento
+sicurezza sul lavoro, protezione della salute, tutela dell’ambiente, preservazione del valore e manutenzione:
+1. garantire la sicurezza sul lavoro e la protezione della salute,
+2. assicurare la tutela dell’ambiente,
+3. assicurare la preservazione del valore e manutenzione.
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+Formazione professionale di base Addetta/Addetto installatore
+di sistemi di refrigerazione con CFP. O della SEFRI
 
-<sup>2</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+412.101.221.75
 
-# Sezione 5: Piano di formazione e cultura generale
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 55
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-###### Art. 8 Piano di formazione
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-<sup>2</sup>
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-Il piano di formazione specifica le competenze operative di cui all’articolo 4 come segue:
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
-<sup>3</sup>
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 6
 
-Il piano di formazione stabilisce inoltre:
+Parti svolte dai luoghi di formazione
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
-- c. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+mana per tutta la durata della formazione professionale di base.
+2 L’insegnamento scolastico obbligatorio comprende 720 lezioni. Di queste, 80 sono
 
-###### Art. 9 Cultura generale
+dedicate all’insegnamento dello sport.
+3 I corsi interaziendali hanno una durata complessiva minima di 16 e massima di
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+18 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
+non si svolgono corsi interaziendali.
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
+5
 
-###### Art. 10 Requisiti professionali minimi richiesti ai formatori
+Nuovo testo giusta il n. II 125 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+3
 
-- a. attestato federale di capacità di installatore di sistemi di refrigerazione AFC con almeno tre anni di esperienza professionale nel campo d’insegnamento;
-- b. attestato federale di capacità di montatore di impianti di refrigerazione qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento;
-- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’installatore di sistemi di refrigerazione AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
-- d. titolo della formazione professionale superiore in ambito pertinente;
-- e. titolo di una scuola universitaria professionale in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento;
-- f. titolo accademico in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
+412.101.221.75
+Art. 7
 
-###### Art. 11 Numero massimo di persone in formazione
+Istruzione professionale
 
-<sup>1</sup>
+Lingua d’insegnamento
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-- a. vi è occupato al 100 per cento un formatore adeguatamente qualificato; oppure
-- b. vi sono occupati due formatori adeguatamente qualificati, ciascuno almeno al 60 per cento.
+la scuola professionale.
+2 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+Sezione 5: Piano di formazione e cultura generale
+Art. 8
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+Piano di formazione
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità, oppure di un certificato federale di formazione pratica nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+di formazione redatto dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione specifica le competenze operative di cui all’articolo 4 come
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+segue:
+a.
 
-###### Art. 12 Formazione in azienda
+spiega la loro rilevanza per la formazione professionale di base;
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+b.
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+definisce il tipo di comportamento atteso in determinate situazioni operative
+sul posto di lavoro;
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+c.
 
-###### Art. 13 Formazione scolastica e formazione di base organizzata dalla scuola
+precisa le competenze operative mediante obiettivi di valutazione concreti;
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+d.
 
-# Sezione 8: Procedure di qualificazione
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-###### Art. 14 Ammissione
+3 Il piano di formazione stabilisce inoltre:
+
+a.
+
+la struttura curricolare della formazione professionale di base;
+
+b.
+
+l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
+della formazione di base;
+
+c.
+
+le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
+protezione della salute e dell’ambiente.
+
+4 Al
+
+piano di formazione è allegato l’elenco della documentazione concernente
+l’attuazione della formazione professionale di base con indicazione di titolo, data e
+centro di distribuzione.
+Art. 9
+
+Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+6
+
+4
+
+RS 412.101.241
+
+Formazione professionale di base Addetta/Addetto installatore
+di sistemi di refrigerazione con CFP. O della SEFRI
+
+412.101.221.75
+
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 10
+
+Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+a.
+
+attestato federale di capacità di installatore di sistemi di refrigerazione AFC
+con almeno tre anni di esperienza professionale nel campo d’insegnamento;
+
+b.
+
+attestato federale di capacità di montatore di impianti di refrigerazione qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento;
+
+c.
+
+attestato federale di capacità di una professione affine con le necessarie
+conoscenze professionali nel campo di attività dell’installatore di sistemi di
+refrigerazione AFC e almeno tre anni di esperienza professionale nel campo
+d’insegnamento;
+
+d.
+
+titolo della formazione professionale superiore in ambito pertinente;
+
+e.
+
+titolo di una scuola universitaria professionale in ambito pertinente e almeno
+due anni di esperienza professionale nel campo d’insegnamento;
+
+f.
+
+titolo accademico in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
+
+Art. 11
+
+Numero massimo di persone in formazione
+
+1 Una persona in formazione può svolgere il tirocinio in un’azienda se:
+
+a.
+
+vi è occupato al 100 per cento un formatore adeguatamente qualificato;
+oppure
+
+b.
+
+vi sono occupati due formatori adeguatamente qualificati, ciascuno almeno
+al 60 per cento.
+
+2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
+
+un’altra persona in formazione può iniziare il tirocinio.
+3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+4 È considerato specialista il titolare di un attestato federale di capacità, oppure di un
+
+certificato federale di formazione pratica nel campo della persona in formazione o
+chi dispone di una qualifica equivalente.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+5
+
+412.101.221.75
+
+Istruzione professionale
+
+Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Art. 12
+
+Formazione in azienda
+
+1 La persona in formazione tiene una documentazione dell’apprendimento in cui
+
+annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
+fatte in azienda.
+2 Il formatore controlla e firma tale documentazione una volta al semestre. La dis-
+
+cute con la persona in formazione almeno una volta al semestre.
+3 Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto
+
+dalla persona in formazione.
+Art. 13
+
+Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+
+Sezione 8: Procedure di qualificazione
+Art. 14
+
+Ammissione
 
 È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+a.
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno due anni nel campo dell’addetto installatore di sistemi di refrigerazione CFP;
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 16).
+secondo le disposizioni della presente ordinanza;
 
-###### Art. 15 Oggetto
+b.
 
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
+in un istituto di formazione autorizzato dal Cantone; o
 
-###### Art. 16 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+c.
 
-<sup>1</sup>
+al di fuori di un ciclo di formazione regolamentato, se
+1. ha maturato l’esperienza di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno due anni nel campo
+dell’addetto installatore di sistemi di refrigerazione CFP;
+3. rende verosimile il possesso dei requisiti per l’esame finale (art. 16).
 
-Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+Art. 15
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da sette a otto ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Oggetto
 
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze
+operative di cui all’articolo 4.
+Art. 16
 
-###### Art. 17 Superamento dell’esame finale, calcolo e ponderazione delle note
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
-<sup>1</sup>
+1 Nella procedura di qualificazione con esame finale vengono esaminati i campi di
 
-La procedura di qualificazione con esame finale è superata se:
+qualificazione sotto elencati nel modo seguente:
+a.
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
-- b. la nota complessiva raggiunge o supera il 4.
+6
 
-<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da
+sette a otto ore. L’esame ha luogo verso la fine della formazione professio-
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali relative all’insegnamento professionale.
+Formazione professionale di base Addetta/Addetto installatore
+di sistemi di refrigerazione con CFP. O della SEFRI
 
-<sup>4</sup>
+412.101.221.75
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+nale di base. La persona in formazione deve dimostrare di essere in grado di
+svolgere le attività richieste in modo professionalmente corretto e adeguato
+alle necessità e alla situazione. È ammessa come ausilio la consultazione
+della documentazione dell’apprendimento e dei corsi interaziendali;
+b.
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 15 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota relativa all’insegnamento professionale: 15 per cento.
+«conoscenze professionali», della durata di due ore. L’esame ha luogo verso
+la fine della formazione professionale di base. L’esame è scritto oppure sia
+scritto sia orale. Se si svolge un esame orale, la durata massima è di
+mezz’ora;
 
-###### Art. 18 Ripetizioni
+c.
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-<sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota relativa all’insegnamento professionale fanno stato solo le nuove note.
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
-###### Art. 19 Caso particolare
+d’esame.
+Art. 17
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota relativa all’insegnamento professionale.
+Superamento dell’esame finale, calcolo e ponderazione delle note
 
-<sup>2</sup>
+1 La procedura di qualificazione con esame finale è superata se:
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+a.
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 30 per cento;
-- c. cultura generale: 20 per cento.
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore; e
 
-# Sezione 9: Attestazioni e titolo
+b.
 
-###### Art. 20
+la nota complessiva raggiunge o supera il 4.
 
-<sup>1</sup> Chi ha superato una procedura di qualificazione consegue il certificato federale di formazione pratica (CFP).
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
 
-<sup>2</sup> Il certificato federale di formazione pratica conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «addetta installatrice di sistemi di refrigerazione CFP» o di «addetto installatore di sistemi di refrigerazione CFP».
+ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
+3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
 
-<sup>3</sup>
+punto o al mezzo punto di tutte le note semestrali relative all’insegnamento professionale.
+4 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
 
-Se il certificato federale di formazione pratica è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
+a.
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 19 capoverso 1, la nota relativa all’insegnamento professionale.
+lavoro pratico: 50 per cento;
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>delle professioni del freddo
+b.
 
-###### Art. 21
+conoscenze professionali: 15 per cento;
 
-<sup>1</sup>
+c.
 
-La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
+cultura generale: 20 per cento;
 
-- a. da tre a sei rappresentanti dell’Associazione svizzera del freddo (ASF);
-- b. da uno a due rappresentanti dei docenti di materie professionali;
-- c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+d.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+nota relativa all’insegnamento professionale: 15 per cento.
 
-<sup>3</sup> La Commissione si autocostituisce.
+Art. 18
 
-<sup>4</sup>
+Ripetizioni
 
-La Commissione ha i seguenti compiti:
+1 La
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 8 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui all’articolo 4.
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
+interamente.
 
-# Sezione 11: Disposizioni finali
+2 Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professio-
 
-###### Art. 22 Entrata in vigore
+nale, resta valida la nota relativa all’insegnamento professionale conseguita in pre7
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2012.
+RS 412.101.241
 
-<sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 14–20) entrano in vigore il 1° gennaio 2014.
+7
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
+412.101.221.75
+
+Istruzione professionale
+
+cedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il
+calcolo della nota relativa all’insegnamento professionale fanno stato solo le nuove
+note.
+Art. 19
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
+viene meno la nota relativa all’insegnamento professionale.
+2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
+
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 30 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Sezione 9: Attestazioni e titolo
+Art. 20
+1 Chi ha superato una procedura di qualificazione consegue il certificato federale di
+
+formazione pratica (CFP).
+2 Il certificato federale di formazione pratica conferisce al titolare il diritto di avva-
+
+lersi del titolo legalmente protetto di «addetta installatrice di sistemi di refrigerazione CFP» o di «addetto installatore di sistemi di refrigerazione CFP».
+3 Se il certificato federale di formazione pratica è stato conseguito mediante proce-
+
+dura di qualificazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 19 capoverso 1, la nota relativa all’insegnamento professionale.
+
+Sezione 10:
+Commissione svizzera per lo sviluppo professionale e la qualità delle
+professioni del freddo
+Art. 21
+1 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente
+
+composizione:
+
+8
+
+a.
+
+da tre a sei rappresentanti dell’Associazione svizzera del freddo (ASF);
+
+b.
+
+da uno a due rappresentanti dei docenti di materie professionali;
+
+Formazione professionale di base Addetta/Addetto installatore
+di sistemi di refrigerazione con CFP. O della SEFRI
+
+c.
+
+412.101.221.75
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei
+Cantoni.
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione si autocostituisce.
+4 La Commissione ha i seguenti compiti:
+
+a.
+
+adegua costantemente, ma almeno ogni cinque anni, il piano di formazione
+di cui all’articolo 8 agli sviluppi economici, tecnologici, ecologici e didattici.
+A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai
+rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
+
+b.
+
+richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi
+osservati interessino disposizioni della stessa, segnatamente le competenze
+operative di cui all’articolo 4.
+
+Sezione 11: Disposizioni finali
+Art. 22
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° gennaio 2012.
+2 Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo
+
+(art. 14–20) entrano in vigore il 1° gennaio 2014.
+
+9
+
+412.101.221.75
+
+10
+
+Istruzione professionale

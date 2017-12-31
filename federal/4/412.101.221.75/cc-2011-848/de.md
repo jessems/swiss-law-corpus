@@ -4,292 +4,585 @@ sr: "412.101.221.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/848"
 title: "Verordnung des SBFI vom 4. November 2011 über die berufliche Grundbildung Kältemontage-Praktikerin/Kältemontage-Praktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/848/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2011-848-20130101-de-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/848/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-848-20180101-de-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.75
+Verordnung des SBFI
+über die berufliche Grundbildung
+Kältemontage-Praktikerin/Kältemontage-Praktiker
+mit eidgenössischem Berufsattest (EBA)
+vom 4. November 2011 (Stand am 1. Januar 2018)
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Kältemontage-Praktikerin/Kältemontage-Praktiker <br>mit eidgenössischem Berufsattest (EBA)
+47805
 
-vom 4. November 2011 (Stand am 1. Januar 2013)
+Kältemontage-Praktikerin EBA/Kältemontage-Praktiker EBA
+Aide-monteuse frigoriste AFP/Aide-monteur frigoriste AFP
+Addetta installatrice di sistemi di refrigerazione CFP/
+Addetto installatore di sistemi di refrigerazione CFP
 
-| 47805 | Kältemontage-Praktikerin EBA/Kältemontage-Praktiker EBA Aide-monteuse frigoriste AFP/Aide-monteur frigoriste AFP Addetta installatrice di sistemi di refrigerazione CFP/ Addetto installatore di sistemi di refrigerazione CFP |
-|---|---|
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+1. Abschnitt: Gegenstand und Dauer
+Art. 1
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007<sup>[^4]</sup> (ArGV 5),
+Berufsbild
 
-verordnet:
+Kältemontage-Praktikerinnen und Kältemontage-Praktiker auf Stufe EBA beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen
+aus:
+a.
 
-# 1. Abschnitt: Gegenstand und Dauer
+Sie organisieren ihre Arbeiten zielorientiert und ressourceneffizient nach
+Vorgaben.
 
-###### Art. 1 Berufsbild
+b.
 
-Kältemontage-Praktikerinnen und Kältemontage-Praktiker auf Stufe EBA beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+Sie erstellen Rohrleitungen und montieren diese wie auch Komponenten.
 
-- a. Sie organisieren ihre Arbeiten zielorientiert und ressourceneffizient nach Vorgaben.
-- b. Sie erstellen Rohrleitungen und montieren diese wie auch Komponenten.
-- c. Sie zeichnen sich aus durch technisches Verständnis. Sie arbeiten sorgfältig und stellen damit eine hohe Qualität ihrer Arbeiten sicher.
-- d. Sie setzen bei ihren Arbeiten die Vorschriften des Umweltschutzes, des Gesundheitsschutzes, der Arbeitssicherheit und der effizienten Energienutzung mit den geeigneten Massnahmen pflichtbewusst um.
+c.
 
-###### Art. 2 Dauer und Beginn
+Sie zeichnen sich aus durch technisches Verständnis. Sie arbeiten sorgfältig
+und stellen damit eine hohe Qualität ihrer Arbeiten sicher.
 
-<sup>1</sup> Die berufliche Grundbildung dauert 2 Jahre.
+d.
 
-<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+Sie setzen bei ihren Arbeiten die Vorschriften des Umweltschutzes, des
+Gesundheitsschutzes, der Arbeitssicherheit und der effizienten Energienutzung mit den geeigneten Massnahmen pflichtbewusst um.
 
-# 2. Abschnitt: Ziele und Anforderungen
+AS 2011 6115
+1
+SR 412.10
+2
+SR 412.101
+3
+SR 822.115
+4
+Fassung gemäss Ziff. I 125 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-###### Art. 3 Bildungsinhalte
+1
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach Artikel 4 beschrieben.
+412.101.221.75
+Art. 2
 
-<sup>2</sup> Die Handlungskompetenzen beinhalten Fachkompetenzen, Methodenkompetenzen, Sozial- und Selbstkompetenzen.
+Berufsbildung
 
-<sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen und koordinieren ihre Beiträge.
+Dauer und Beginn
 
-###### Art. 4 Handlungskompetenzen
+1 Die berufliche Grundbildung dauert 2 Jahre.
+2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
+
+zuständigen Berufsfachschule.
+
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
+
+Bildungsinhalte
+
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+
+Handlungskompetenzen nach Artikel 4 beschrieben.
+2 Die
+
+Handlungskompetenzen beinhalten Fachkompetenzen, Methodenkompetenzen, Sozial- und Selbstkompetenzen.
+
+3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen
+und koordinieren ihre Beiträge.
+
+Art. 4
+
+Handlungskompetenzen
 
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
+a.
 
-- a.
-  Fertigen von Rohrleitungen und Montieren von Komponenten:
-  - 1. persönliche Arbeitsprozesse und -organisation planen,
-  - 2. Fertigungs- und Arbeitstechniken anwenden,
-  - 3. Rohrleitungen und Komponenten montieren;
-- b.
-  Sicherstellen der Arbeitssicherheit, des Gesundheitsschutzes, des Umweltschutzes, der Werterhaltung und der Instandhaltung:
-  - 1. Arbeitssicherheit und Gesundheitsschutz sicherstellen,
-  - 2. Umweltschutz sicherstellen,
-  - 3. Werterhaltung und Instandhaltung sicherstellen.
+Fertigen von Rohrleitungen und Montieren von Komponenten:
+1. persönliche Arbeitsprozesse und -organisation planen,
+2. Fertigungs- und Arbeitstechniken anwenden,
+3. Rohrleitungen und Komponenten montieren;
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+b.
 
-###### Art. 5
+Sicherstellen der Arbeitssicherheit, des Gesundheitsschutzes, des Umweltschutzes, der Werterhaltung und der Instandhaltung:
+1. Arbeitssicherheit und Gesundheitsschutz sicherstellen,
+2. Umweltschutz sicherstellen,
+3. Werterhaltung und Instandhaltung sicherstellen.
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Art. 55
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensym-
 
-<sup>3</sup>
+5
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+2
 
-- – Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht.
+Fassung gemäss Ziff. II 125 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+Berufliche Grundbildung Kältemontage-Praktikerin/
+Kältemontage-Praktiker mit EBA. V des SBFI
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+412.101.221.75
 
-###### Art. 6 Anteile der Lernorte
+bole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+den Qualifikationsverfahren berücksichtigt.
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen. Davon entfallen auf den Sportunterricht 80 Lektionen.
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 16 und höchstens 18 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-###### Art. 7 Unterrichtssprache
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 6
 
-<sup>2</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+Anteile der Lernorte
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
-###### Art. 8 Bildungsplan
+Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen.
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+Davon entfallen auf den Sportunterricht 80 Lektionen.
+3 Die
 
-<sup>2</sup>
+überbetrieblichen Kurse umfassen insgesamt mindestens 16 und höchstens
+18 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
+keine überbetrieblichen Kurse mehr statt.
+Art. 7
 
-Der Bildungsplan führt die Handlungskompetenzen nach Artikel 4 wie folgt näher aus:
+Unterrichtssprache
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Die Kantone können andere Unterrichtssprachen zulassen.
 
-<sup>3</sup>
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 8
 
-Der Bildungsplan legt überdies fest:
+Bildungsplan
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
+ist.
+2 Der Bildungsplan führt die Handlungskompetenzen nach Artikel 4 wie folgt näher
 
-###### Art. 9 Allgemeinbildung
+aus:
+3
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+412.101.221.75
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
+Berufsbildung
 
-###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+a.
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
 
-- a. Kältesystem-Monteurin EFZ/Kältesystem-Monteur EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- b. gelernte Kältemonteurin/gelernter Kältemonteur mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Kältesystem-Monteurin EFZ/ des Kältesystem-Monteurs EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- d. einschlägiger Abschluss der höheren Berufsbildung;
-- e. einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- f. einschlägiger Abschluss einer universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
+b.
 
-###### Art. 11 Höchstzahl der Lernenden
+Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
+Arbeitsplatz erwartet wird.
 
-<sup>1</sup>
+c.
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+Er differenziert sie in konkrete Leistungsziele aus.
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+d.
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt
+deren System.
 
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+3 Der Bildungsplan legt überdies fest:
 
-<sup>4</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder eine gleichwertige Qualifikation verfügt.
+a.
 
-<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+die curriculare Gliederung der beruflichen Grundbildung;
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+b.
 
-###### Art. 12 Im Betrieb
+die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
+und ihre Organisation;
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+c.
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
 
-###### Art. 13 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+lichen Grundbildung mit Titel, Datum und Bezugsquelle.
+Art. 9
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Allgemeinbildung
 
-# 8. Abschnitt: Qualifikationsverfahren
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
 
-###### Art. 14 Zulassung
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 10
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+Fachliche Mindestanforderungen an Berufsbildnerinnen
+und Berufsbildner
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c.
-  ausserhalb eines geregelten Bildungsganges und:
-  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 2 Jahre im Bereich der Kältemontage-Praktikerin EBA/des Kältemontage-Praktikers EBA erworben hat,
-  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 16) gewachsen zu sein.
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
+eine der folgenden Qualifikationen verfügt:
 
-###### Art. 15 Gegenstand der Qualifikationsverfahren
+6
 
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
+4
 
-###### Art. 16 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
+a.
 
-<sup>1</sup>
+Kältesystem-Monteurin EFZ/Kältesystem-Monteur EFZ mit mindestens
+3 Jahren beruflicher Praxis im Lehrgebiet;
 
-Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+b.
 
-- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 7–8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 0.5 Stunden.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+gelernte Kältemonteurin/gelernter Kältemonteur mit mindestens 3 Jahren
+beruflicher Praxis im Lehrgebiet;
 
-<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
+c.
 
-###### Art. 17 Bestehen, Notenberechnung, Notengewichtung
+eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Kältesystem-Monteurin EFZ/
+des Kältesystem-Monteurs EFZ und mit mindestens 3 Jahren beruflicher
+Praxis im Lehrgebiet;
 
-<sup>1</sup>
+d.
 
-Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+einschlägiger Abschluss der höheren Berufsbildung;
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b. die Gesamtnote 4 oder höher erreicht wird.
+SR 412.101.241
 
-<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
+Berufliche Grundbildung Kältemontage-Praktikerin/
+Kältemontage-Praktiker mit EBA. V des SBFI
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+412.101.221.75
 
-<sup>4</sup>
+e.
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren
+beruflicher Praxis im Lehrgebiet;
 
-- a. praktische Arbeit: 50 %;
-- b. Berufskenntnisse: 15 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 15 %.
+f.
 
-###### Art. 18 Wiederholungen
+einschlägiger Abschluss einer universitären Hochschule mit mindestens
+2 Jahren beruflicher Praxis im Lehrgebiet.
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+Art. 11
 
-<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Höchstzahl der Lernenden
 
-###### Art. 19 Spezialfall
+1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+a.
 
-<sup>2</sup>
+eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+b.
 
-- a. praktische Arbeit: 50 %
-- b. Berufskenntnisse: 30 %;
-- c. Allgemeinbildung: 20 %.
+zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
-# 9. Abschnitt: Ausweise und Titel
+2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
 
-###### Art. 20
+kann eine weitere lernende Person ihre Bildung beginnen.
+3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
 
-<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest EBA.
+2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
+Betrieb ausgebildet werden.
+4 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
 
-<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Kältemontage-Praktikerin EBA» oder «Kältemontage-Praktiker EBA» zu führen.
+sches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder eine gleichwertige
+Qualifikation verfügt.
+5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
-<sup>3</sup>
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so wird im Notenausweis aufgeführt:
+7. Abschnitt: Lern- und Leistungsdokumentation
+Art. 12
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 19 Absatz 1, die Erfahrungsnote.
+Im Betrieb
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
+1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
 
-###### Art. 21
+lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+2 Die
 
-<sup>1</sup>
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
 
-- a. 3–6 Vertreterinnen oder Vertretern des Schweizerischen Vereins für Kältetechnik SVK;
-- b. 1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+in einem Bildungsbericht fest.
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+5
 
-<sup>3</sup> Die Kommission konstituiert sich selbst.
+412.101.221.75
+Art. 13
 
-<sup>4</sup>
+Berufsbildung
 
-Die Kommission hat folgende Aufgaben:
+In der schulischen Bildung und in der schulisch organisierten
+Grundbildung
 
-- a. Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach Artikel 4 betreffen.
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-# 11. Abschnitt: Schlussbestimmungen
+8. Abschnitt: Qualifikationsverfahren
+Art. 14
 
-###### Art. 22 Inkrafttreten
+Zulassung
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+erworben hat:
+a.
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–20) treten am 1. Januar 2014 in Kraft.
+nach den Bestimmungen dieser Verordnung;
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: SR 412.101.241
-[^6]: SR 412.101.241
+b.
+
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens 2 Jahre im Bereich der
+Kältemontage-Praktikerin EBA/des Kältemontage-Praktikers EBA
+erworben hat,
+3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 16)
+gewachsen zu sein.
+
+Art. 15
+
+Gegenstand der Qualifikationsverfahren
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 16
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im
+
+Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
+Qualifikationsbereiche wie folgt geprüft:
+
+6
+
+a.
+
+Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
+7–8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
+Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist,
+die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+
+b.
+
+Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich
+wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person
+wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine
+mündliche Prüfung durchgeführt, so dauert diese höchstens 0.5 Stunden.
+
+Berufliche Grundbildung Kältemontage-Praktikerin/
+Kältemontage-Praktiker mit EBA. V des SBFI
+
+c.
+
+412.101.221.75
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20067 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 17
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird; und
+
+b.
+
+die Gesamtnote 4 oder höher erreicht wird.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
+
+Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der
+gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+4 Für
+
+die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
+gewichtet:
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Berufskenntnisse: 15 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote: 15 %.
+
+Art. 18
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
+
+holt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche
+Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 19
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+
+7
+
+SR 412.101.241
+
+7
+
+412.101.221.75
+
+Berufsbildung
+
+2 Für
+
+die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
+gewichtet:
+a.
+
+praktische Arbeit: 50 %
+
+b.
+
+Berufskenntnisse: 30 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt: Ausweise und Titel
+Art. 20
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest EBA.
+2 Das
+
+Berufsattest berechtigt, den gesetzlich geschützten Titel «KältemontagePraktikerin EBA» oder «Kältemontage-Praktiker EBA» zu führen.
+
+3 Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erwor-
+
+ben worden, so wird im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 19 Absatz 1, die Erfahrungsnote.
+
+10. Abschnitt:
+Schweizerische Kommission für Berufsentwicklung und Qualität
+Art. 21
+1 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich
+
+zusammen aus:
+a.
+
+3–6 Vertreterinnen oder Vertretern des Schweizerischen Vereins für Kältetechnik SVK;
+
+b.
+
+1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+
+c.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+3 Die Kommission konstituiert sich selbst.
+4 Die Kommission hat folgende Aufgaben:
+
+a.
+
+8
+
+Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
+aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen
+Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der
+Kantone sowie der Genehmigung durch das SBFI.
+
+Berufliche Grundbildung Kältemontage-Praktikerin/
+Kältemontage-Praktiker mit EBA. V des SBFI
+
+b.
+
+412.101.221.75
+
+Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
+Handlungskompetenzen nach Artikel 4 betreffen.
+
+11. Abschnitt: Schlussbestimmungen
+Art. 22
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–20)
+
+treten am 1. Januar 2014 in Kraft.
+
+9
+
+412.101.221.75
+
+10
+
+Berufsbildung
