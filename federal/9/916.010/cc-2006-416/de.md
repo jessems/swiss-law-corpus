@@ -5,814 +5,411 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/416"
 title: "Verordnung vom 9. Juni 2006 über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte (Landwirtschaftliche Absatzförderungsverordnung, LAfV)"
 short: "LAfV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2006-416-20180101-de-xml-9.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Unterstützung der Absatzförderung
-für Landwirtschaftsprodukte
-
 916.010
+
+Verordnung <br>über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte
 
 (Landwirtschaftliche Absatzförderungsverordnung, LAfV)
-vom 9. Juni 2006 (Stand am 1. Januar 2014)
+
+vom 9. Juni 2006 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 12 Absatz 4 und 177 Absatz 1 des Landwirtschaftsgesetzes
-vom 29. April 19981 (LwG),
+
+gestützt auf die Artikel 12 Absatz 4 und 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Unterstützte Vorhaben
+###### Art. 1[^2] Zweck
 
-1 Finanzhilfen zur Unterstützung der Absatzförderung für schweizerische Landwirt-
+Diese Verordnung bezweckt, mit der Ausrichtung von Finanzhilfen die Markterlöse der schweizerischen Landwirtschaft zu steigern; insbesondere bezweckt sie:
 
-schaftprodukte können gewährt werden für:
-a.
+- a. die Erhöhung des Konsums von schweizerischen Landwirtschaftsprodukten gegenüber ausländischen Konkurrenz- und Substitutionsprodukten;
+- b. die Verschiebung der Konsumpräferenzen zugunsten von möglichst wertschöpfungsstarken schweizerischen Landwirtschaftsprodukten;
+- c. den Erhalt und den Ausbau der Exporte von schweizerischen Landwirtschaftsprodukten;
+- d. die Erschliessung neuer Märkte im Ausland und die Diversifizierung der Exporte von schweizerischen Landwirtschaftsprodukten;
+- e. die Bekanntmachung der von der schweizerischen Landwirtschaft erbrachten gemeinwirtschaftlichen Leistungen.
 
-national organisierte Vorhaben mit Zielmärkten im In- oder Ausland;
+###### Art. 1a[^3] Unterstützte Massnahmen
 
-b.
+<sup>1</sup>
 
-überregional organisierte Vorhaben mit Zielmärkten im Inland und im
-grenznahen Ausland;
+Unterstützt werden Projekte, die insbesondere folgende Massnahmen beinhalten:
 
-c.2 Exportinitiativen im Bereich der Marktabklärung oder Marktbearbeitung.
-2 Finanzhilfen werden gewährt für die Kommunikation der von der schweizerischen
+- a. Konzeption, Produktion und Streuung von Basiswerbung, von Direktmarketing-Massnahmen und von E-Kommunikation;
+- b. Massnahmen im Bereich der Öffentlichkeitsarbeit;
+- c. Teilnahme an Messen, Ausstellungen, Events und Sponsoringaktivitäten;
+- d. Verkaufsförderungsaktivitäten am Verkaufspunkt;
+- e. Layout und Design gemeinsamer Verpackungsgestaltungen, wenn sie die Wiedererkennbarkeit der Schweizer Herkunft sicherstellen;
+- f. Marktforschungsprojekte und Marketing-Controlling.
 
-Landwirtschaft erbrachten gemeinwirtschaftlichen Leistungen.3
-2bis Unterstützt werden insbesondere:
+<sup>2</sup> Unterstützt werden gemeinsame Projekte mehrerer juristischer oder natürlicher Personen. Projekte Einzelner werden nicht unterstützt.
 
-a.
-
-Konzeption, Produktion und Mediakosten von Basiswerbung, Direkt-Marketing-Massnahmen sowie E-Kommunikation;
-
-b.
-
-Massnahmen im Bereich der Öffentlichkeitsarbeit;
-
-c.
-
-die Teilnahme an Messen, Ausstellungen, Events sowie Sponsoringaktivitäten;
-
-d.
-
-Verkaufsförderungsaktivitäten am Verkaufspunkt;
-
-e.
-
-Layout und Design gemeinsamer Verpackungsgestaltungen, wenn sie die
-Wiedererkennbarkeit der Schweizer Herkunft sicherstellen;
-
-f.
-
-Marktforschungsprojekte und Marketing-Controlling.4
-
-AS 2006 2695
-1
-SR 910.1
-2
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-3
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-
-1
-
-916.010
-
-Landwirtschaftliche Produktion
-
-3 Unterstützt werden gemeinsame Vorhaben mehrerer juristischer oder natürlicher
-
-Personen. Vorhaben Einzelner werden nicht unterstützt.
-Art. 2
-
-Nicht unterstützte Massnahmen
+###### Art. 2 Nicht unterstützte Massnahmen
 
 Nicht unterstützt werden:
-a.5 Massnahmen in den Bereichen Preisgestaltung, Distribution oder Produktentwicklung;
-b.
 
-Massnahmen im Bereich der politischen Kommunikation;
+- a.[^4] Massnahmen in den Bereichen Preisgestaltung, Distribution oder Produktentwicklung;
+- b. Massnahmen im Bereich der politischen Kommunikation;
+- c.[^5] Öffentlichkeitsarbeit oder Imagewerbung zugunsten von Organisationen oder Firmen sowie interne Kommunikation;
+- d. Firmen-, Sorten- und Markenwerbung im Inland oder anderweitige Massnahmen, die wettbewerbsverzerrend wirken könnten;
+- e. Massnahmen, die auch selbsttragend finanziert werden könnten;
+- f. Massnahmen, die sich vorwiegend an ein landwirtschaftliches Zielpublikum im Inland richten;
+- g. mehrere gleichartige Massnahmen verschiedener Organisationen, die auch gemeinsam realisiert werden könnten;
+- h. Massnahmen zugunsten von Tabak, Spirituosen und Betäubungsmitteln nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^6].
 
-c.6
+###### Art. 3 Landwirtschaftsprodukte
 
-Öffentlichkeitsarbeit oder Imagewerbung zugunsten von Organisationen
-oder Firmen sowie interne Kommunikation;
+<sup>1</sup>
 
-d.
+Als Landwirtschaftsprodukte im Sinne dieser Verordnung gelten:
 
-Firmen-, Sorten- und Markenwerbung im Inland oder anderweitige Massnahmen, die wettbewerbsverzerrend wirken könnten;
+- a.[^7] verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
+- b. Erzeugnisse des produzierenden Gartenbaus;
+- c. Erzeugnisse der Berufsfischerei und der Fischzucht;
+- d. Zucht- und Nutztiere.
 
-e.
+<sup>2</sup> Die Produkte müssen die Anforderungen an schweizerische Herkunftsangaben nach den Artikeln 48, 48*a* und 48*b* des Markenschutzgesetzes vom 28. August 1992[^8] und nach der Verordnung vom 2. September 2015[^9] über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel erfüllen.[^10]
 
-Massnahmen, die auch selbsttragend finanziert werden könnten;
+###### Art. 4[^11] Anrechenbare Kosten
 
-f.
+<sup>1</sup> Als anrechenbare Kosten gelten Aufwendungen im Rahmen von Artikel 1*a*Absatz 1, die tatsächlich entstanden und für die zweckmässige Realisierung der Absatzförderungsmassnahmen erforderlich sind.
 
-Massnahmen, die sich vorwiegend an ein landwirtschaftliches Zielpublikum
-im Inland richten;
+<sup>2</sup> Anrechenbar sind die Personalkosten, einschliesslich Arbeitsplatzkosten, die dem Projekt direkt zurechenbar sind. Die Höhe der Anrechenbarkeit kann begrenzt werden.
 
-g.
+<sup>3</sup> Es sind nur Kosten anrechenbar, die unmittelbar für die Realisierung der Projekte anfallen und für die Umsetzung der Massnahmen nach Artikel 1*a* Absatz 1 erforderlich sind.
 
-mehrere gleichartige Massnahmen verschiedener Organisationen, die auch
-gemeinsam realisiert werden könnten;
+<sup>4</sup>
 
-h.
+Nicht anrechenbar sind insbesondere folgende Aufwendungen:
 
-Massnahmen zugunsten von Tabak, Spirituosen und Betäubungsmitteln nach
-Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 19517.
+- a. Reserven, Rückstellungen und Amortisationen;
+- b. nicht unmittelbar für die Umsetzung der Massnahmen nach Artikel 1*a* Absatz 1 erforderliche Spesen und Sitzungsgelder der Trägerschaften;
+- c. Kosten für Personalbeschaffungen, für interne Aus- und Weiterbildung sowie für Personalanlässe;
+- d. Mitgliederbeiträge.
 
-Art. 3
+###### Art. 5 Eigene finanzielle Mittel
 
-Landwirtschaftsprodukte
+<sup>1</sup> Die Projekte[^12] sind zu einem ausreichenden Anteil durch eigene finanzielle Mittel zu finanzieren.
 
-1 Als Landwirtschaftsprodukte im Sinne dieser Verordnung gelten:
+<sup>2</sup>
 
-a.
+Nicht als eigene finanzielle Mittel gelten insbesondere:
 
-Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
+- a. Einnahmen aus kommerziellen Aktivitäten im Rahmen des unterstützten Projekts;
+- b. Sach- und Dienstleistungssponsoring;
+- c. Arbeitsleistungen, die durch Dritte entschädigt werden;
+- d. Finanzhilfen und Abgeltungen des Bundes.
 
-b.
+###### Art. 6[^13]
 
-Erzeugnisse des produzierenden Gartenbaus;
+###### Art. 7 Gemeinsames Erscheinungsbild
 
-c.
+<sup>1</sup> Projekte werden nur unterstützt, wenn die Massnahmen eindeutig Bezug auf die schweizerische Herkunft der Erzeugnisse nehmen.[^14]
 
-Erzeugnisse der Berufsfischerei und der Fischzucht;
+<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^15] bestimmt, welche Anforderungen die unterstützten Kommunikationsmassnahmen in Bezug auf ein gemeinsames Erscheinungsbild erfüllen müssen.
 
-d.
+###### Art. 8[^16] Höhe der Finanzhilfen
 
-Zucht- und Nutztiere.
+<sup>1</sup> Die Finanzhilfe beträgt höchstens 50 Prozent der anrechenbaren Kosten.
 
-2 Die Produkte müssen grundsätzlich im Sinne der Lebensmittelgesetzgebung voll-
+<sup>2</sup> Das BLW legt die Höhe der Finanzhilfe auf der Grundlage der Zuteilung der Mittel nach den Artikeln 13 und 13*a* und der Beurteilung der Gesuche nach Artikel 13*b* fest.
 
-ständig in der Schweiz erzeugt worden sein.
+<sup>3</sup> Es kann für imagebildende Massnahmen an internationalen Grossanlässen von nationaler Bedeutung vom Höchstsatz nach Absatz 1 abweichen.
 
-4
-5
-6
-7
+###### Art. 9[^17] Anforderungen an die unterstützten Projekte
 
-2
+<sup>1</sup>
 
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-SR 812.121
+Die Massnahmen müssen die folgenden Anforderungen erfüllen:
 
-Landwirtschaftliche Absatzförderungsverordnung
+- a. Sie müssen einem der Zwecke nach Artikel 1 Absatz 1 dienen.
+- b. Sie müssen auf die spezifischen Marktverhältnisse und Kommunikationsziele abgestimmt sein.
+- c. Sie müssen der Vermittlung der besonderen Vorzüge von schweizerischen Landwirtschaftsprodukten oder von deren Herstellungsmethoden dienen.
+- d. Die eingesetzten Mittel müssen in einem angemessenen Verhältnis zur erzielten Wertschöpfung und zu den Wirkungszielen stehen.
+- e. Die erforderlichen eigenen finanziellen Mittel müssen vorhanden sein.
+- f. Die Massnahmen dürfen nicht auf vergleichender Werbung gegenüber anderen schweizerischen Landwirtschaftsprodukten beruhen.
+- g. Sie müssen sich auf die Ziele der Qualitätsstrategie der schweizerischen Land- und Ernährungswirtschaft nach Artikel 2 Absatz 3 LwG beziehen.
+- h. Die Massnahmen und die regionalen Teilprojekte müssen Bestandteil eines einheitlichen Kommunikationskonzeptes der nationalen oder überregionalen Trägerschaft sein und durch diese koordiniert werden.
 
-Art. 4
+<sup>2</sup> Die Gesuchstellenden müssen für das Projekt über eine mittel- bis langfristige Strategie verfügen. Diese ist mindestens alle vier Jahre zu aktualisieren.
 
-916.010
+<sup>3</sup> Die Gesuchstellenden müssen für jedes Realisierungsjahr qualitative und quantitative Ziele für das Projekt und die Teilprojekte festlegen und über ein entsprechendes Konzept für das Marketing-Controlling verfügen.
 
-Anrechenbare Kosten
+<sup>4</sup> Sie müssen Ziele festlegen, was die Wirkung des Projekts auf die Zielgruppen und auf den Absatz schweizerischer Landwirtschaftsprodukte betrifft. Diese Wirkungsziele sind mindestens alle vier Jahre zu aktualisieren.
 
-1 Als anrechenbare Kosten gelten Aufwendungen im Rahmen von Artikel 1 Ab-
+<sup>5</sup> Die Gesuchstellenden müssen eine unabhängige Revisionsstelle mit der Prüfung der Buchhaltung beauftragen.
 
-satz 2bis, die tatsächlich entstanden und für die zweckmässige Realisierung der
-Absatzförderungsmassnahmen erforderlich sind.8
-2 Anrechenbar sind die Personalkosten, einschliesslich Arbeitsplatzkosten, die dem
+# 2. Abschnitt: Projekte zur Absatzförderung[^18]
 
-Vorhaben direkt zurechenbar sind. Das Bundesamt für Landwirtschaft (BLW9) kann
-Höchstsätze oder Obergrenzen festlegen.
-3 Es sind nur Kosten anrechenbar, die unmittelbar für die Realisierung des Vor-
+###### Art. 9a[^19] National organisierte Projekte zur Absatzförderung
 
-habens anfallen.
-Art. 5
+<sup>1</sup>
 
-Eigene finanzielle Mittel
+Unterstützt werden können national organisierte Projekte:
 
-1 Die Vorhaben sind zu einem ausreichenden Anteil durch eigene finanzielle Mittel
+- a. zu Landwirtschaftsprodukten;
+- b.
+  zu folgenden Themenbereichen:
+  - 1. Berg- und Alpprodukte nach Artikel 14 LwG,
+  - 2. Bio-Produkte nach Artikel 15 LwG,
+  - 3. Erzeugnisse mit geschützter Ursprungsbezeichnung (GUB) oder geschützter geografischer Angabe (GGA) nach Artikel 16 LwG,
+  - 4. Regionalprodukte,
+  - 5. Produkte aus integrierter Produktion,
+  - 6. gemeinsames Herkunftszeichen für schweizerische Landwirtschaftsprodukte,
+  - 7. landwirtschaftliche Dienstleistungen im Bereich des Agrotourismus.
 
-zu finanzieren.
-2 Nicht als eigene finanzielle Mittel gelten insbesondere:
+<sup>2</sup> Pro Landwirtschaftsprodukt und pro Themenbereich wird jeweils nur ein national organisiertes Projekt unterstützt.
 
-a.
+###### Art. 9b[^20] National organisierte Projekte zur Bekanntmachung gemeinwirtschaftlicher Leistungen
 
-Einnahmen aus kommerziellen Aktivitäten im Rahmen des unterstützten
-Projekts;
+Unterstützt werden können national organisierte Projekte zur Bekanntmachung der von der schweizerischen Landwirtschaft erbrachten gemeinwirtschaftlichen Leistungen.
 
-b.
+###### Art. 9c[^21] Überregional organisierte Projekte zur Absatzförderung
 
-Sach- und Dienstleistungssponsoring;
+<sup>1</sup>
 
-c.
+Unterstützt werden können überregional organisierte Projekte:
 
-Arbeitsleistungen, die durch Dritte entschädigt werden;
+- a. für gemeinsam realisierte Marketingkommunikation;
+- b. für die Erbringung von Dienstleistungen zugunsten von regional organisierten Projekten.
 
-d.
+<sup>2</sup> Überregional organisierte Projekte werden nur unterstützt, wenn die eigenen finanziellen Mittel, ohne Beiträge der Kantone, mindestens 25 Prozent der anrechenbaren Kosten betragen.
 
-Finanzhilfen und Abgeltungen des Bundes.
+###### Art. 9d[^22] Ergänzende Kommunikationsprojekte
 
-Art. 610
-Art. 7
+<sup>1</sup>
 
-Gemeinsames Erscheinungsbild
+Für Projekte nach den Artikeln 9*a* und 9*b* sowie für produkt- oder themenübergreifende Projekte können ergänzende Kommunikationsprojekte unterstützt werden, wenn sie die folgenden Voraussetzungen erfüllen:
 
-1 Vorhaben werden nur unterstützt, wenn die Massnahmen eindeutig Bezug auf die
+- a. Sie werden von Zusammenschlüssen von Produzentinnen und Produzenten mit Verarbeiterinnen und Verarbeitern oder Händlerinnen und Händlern sowie gegebenenfalls mit Konsumentinnen und Konsumenten getragen.
+- b. Sie sind gesamtschweizerisch organisiert.
+- c. Sie wenden sich an besondere Zielgruppen, erschliessen neue Absatzkanäle, beruhen auf neuen Kooperationsformen und Partnerschaften, bewirtschaften neue Kommunikationsthemen oder zeichnen sich durch einen anderen innovativen Ansatz in der Kommunikation aus.
 
-schweizerische Herkunft der Erzeugnisse nehmen.11
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)12
+<sup>2</sup> Ergänzende Kommunikationsprojekte werden während höchstens vier Jahren unterstützt.
 
-bestimmt, welche Anforderungen die unterstützten Kommunikationsmassnahmen in
-Bezug auf ein gemeinsames Erscheinungsbild erfüllen müssen.
+###### Art. 9e[^23] Ausschreibungen für Kommunikationsprojekte zu spezifischen Themen
 
-8
-9
-10
-11
-12
+Das BLW kann die Umsetzung von Kommunikationsmassnahmen zu spezifischen Themen in besonderen Fällen ausschreiben. Es kann dabei von den Höchstsätzen der Finanzhilfe nach Artikel 8 Absätze 1 und 2 und von den Anforderungen nach Artikel 9*d* abweichen.
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951). Die Änd. wurde im ganzen Text vorgenommen.
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+###### Art. 10 Besondere Voraussetzungen und Auflagen für Massnahmen mit Zielmarkt im Inland
 
-3
+<sup>1</sup> Massnahmen mit Zielmarkt im Inland dürfen nicht primär Inlandprodukte konkurrenzieren.[^24]
 
-916.010
-Art. 813
+<sup>2</sup>
 
-Landwirtschaftliche Produktion
+Massnahmen zur Absatzförderung für Wein im Inland werden nur unterstützt, wenn diese:
 
-Höhe und Art der Finanzhilfen
+- a. keine Trinkszenen enthalten;
+- b. sich nicht an Jugendliche richten;
+- c. einen Hinweis auf eine der Botschaften des Präventivprogramms «Alles im Griff?» des Bundes enthalten.
 
-1 Die Finanzhilfe kann höchstens 50 Prozent der anrechenbaren Kosten betragen.
-2 Die Finanzhilfe für regionale Teilprojekte von national oder überregional orga-
+<sup>3</sup> Landwirtschaftsnahe Dienstleistungen im Bereich Agrotourismus werden nur im Rahmen eines einzigen national koordinierten Projekts[^25] unterstützt.
 
-nisierten Vorhaben beträgt höchstens 25 Prozent der anrechenbaren Kosten. Sie
-beträgt bis zu 50 Prozent der anrechenbaren Kosten, wenn:
-a.
+# 3. Abschnitt: …
 
-die Koordination national oder überregional erfolgt;
+###### Art. 11[^26]
 
-b.
+# 4. Abschnitt:[^27] Exportinitiativen
 
-dem Projekt eine gemeinsame nationale oder überregionale Botschaft
-zugrunde liegt und das Projekt als Teil eines nationalen oder überregionalen
-Konzepts realisiert wird;
+###### Art. 12 Allgemeine Anforderungen
 
-c.
+<sup>1</sup> Bei Initiativen für eine Marktabklärung werden Massnahmen zur Evaluation der strategischen Erfolgsaussichten in neuen Märkten unterstützt, insbesondere die Beschaffung von Daten bezüglich Konsumentenerwartungen, Marktrahmenbedingungen, Marktgrössen, Vertriebsstrukturen und Mitbewerbern.
 
-die Mehrheit der in den Vorhaben tätigen Regionen massgeblich daran beteiligt ist.
+<sup>2</sup> Bei Initiativen für eine Marktbearbeitung in neuen Märkten werden die Umsetzung von Dachmarkenstrategien von Branchen sowie Einzelfirmenstrategien unterstützt. Einzelfirmenstrategien werden nur unterstützt, wenn sie sich den strategischen und marktspezifischen Zielen der betreffenden Branche nach Artikel 12*a* unterordnen.
 
-3 Das BLW kann für imagebildende Massnahmen an internationalen Grossanlässen
+<sup>3</sup> Gesuche um Finanzhilfen sind durch die für die Massnahmen nach Artikel 9*a* repräsentativen und verantwortlichen Organisationen der jeweiligen Branche einzureichen.
 
-von nationaler Bedeutung vom Höchstsatz nach Absatz 1 abweichen.
-4 Das BLW entscheidet mit Verfügung über die Gewährung der Finanzhilfen.
+<sup>4</sup> Die Finanzhilfe wird während maximal fünf Jahren pro Projekt[^28] gewährt.
 
-Art. 9
+###### Art. 12a Spezifische Anforderungen an die unterstützten Initiativen für eine Marktbearbeitung in neuen Märkten
 
-Anforderungen an die unterstützten Massnahmen
+<sup>1</sup> Zur Beurteilung der Attraktivität von Exportmärkten in Bezug auf Marketinginvestitionen haben die Gesuchstellenden eine Länder-Portfolio-Analyse zu erstellen.
 
-1 Vorhaben müssen die folgenden Anforderungen erfüllen:
+<sup>2</sup>
 
-a.
+Grundlagen der Portfolio-Analyse bilden:
 
-Die Massnahmen müssen eine positive Wirkung auf den Absatz landwirtschaftlicher Erzeugnisse oder auf den Produzentenpreis ausüben.
+- a. die Beurteilung der Attraktivität der Zielmärkte für Absatzförderungsmassnahmen;
+- b. die Beurteilung der Wettbewerbsposition der einzelnen Landwirtschaftsprodukte.
 
-b.
+<sup>3</sup> Die Gesuchstellenden erstellen für jeden Zielmarkt eine spezifische Länderstrategie mit entsprechenden Zielen.
 
-Die eingesetzten Mittel müssen in einem angemessenen Verhältnis zur
-erzielten Wertschöpfung und zu den Wirkungszielen stehen.
+###### Art. 12b Vorabklärungen
 
-c.14 …
-d.
+Für Vorabklärungen kann das BLW[^29] einmalige Finanzhilfen von höchstens 50 Prozent der anrechenbaren Kosten, und höchstens 20 000 Franken pro Projekt gewähren.
 
-Die erforderlichen eigenen finanziellen Mittel müssen vorhanden sein.
+###### Art. 12c Abbau technischer Handelshemmnisse
 
-e.
+Für Massnahmen zum Abbau technischer Handelshemmnisse, welche zur Erreichung der strategischen und marktspezifischen Ziele der betreffenden Branche nach Artikel 12*a* erforderlich sind, kann das BLW einmalige Finanzhilfen von höchstens 50 Prozent der anrechenbaren Kosten gewähren.
 
-Die Massnahmen dürfen nicht auf vergleichender Werbung gegenüber anderen schweizerischen Landwirtschaftsprodukten beruhen.
+# 5. Abschnitt:[^30] Umsetzung
 
-f.15 Die Massnahmen müssen sich auf die Ziele der Qualitätsstrategie der
-schweizerischen Land- und Ernährungswirtschaft nach Artikel 2 Absatz 3
-LwG beziehen.
-2 Die Gesuchstellenden müssen über eine mittel- bis langfristige Strategie verfügen.
+###### Art. 13 Förderschwerpunkte und Förderbereiche
 
-Diese ist mindestens alle fünf Jahre zu aktualisieren.16
+<sup>1</sup>
 
-13
-14
-15
-16
+Das BLW teilt die zur Verfügung stehenden Mittel auf der Grundlage von Förderschwerpunkten den folgenden Förderbereichen zu:
 
-4
+- a. national organisierte Projekte zu Landwirtschaftsprodukten;
+- b. national organisierte Projekte zu Themenbereichen nach Artikel 9*a* Absatz 1 Buchstabe b sowie überregional organisierte Projekte zu Regionalprodukten nach Artikel 9*c*;
+- c. national organisierte Projekte zur Bekanntmachung der von der schweizerischen Landwirtschaft erbrachten gemeinwirtschaftlichen Leistungen;
+- d. Exportinitiativen nach dem 4. Abschnitt;
+- e. ergänzende Kommunikationsprojekte nach Artikel 9*d*.
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
+<sup>2</sup> Die Förderschwerpunkte und die Zuteilung der Mittel auf die Förderbereiche werden vom BLW periodisch überprüft und angepasst.
 
-Landwirtschaftliche Absatzförderungsverordnung
+###### Art. 13a Zuteilung der Mittel
 
-916.010
+<sup>1</sup> Die Mittel, die für die Projekte nach Artikel 9*a*zur Verfügung stehen, werden aufgrund von deren Investitionsattraktivität zugeteilt.
 
-3 Die Gesuchstellenden müssen für jedes Realisierungsjahr qualitative und quantita-
+<sup>2</sup> Das BLW orientiert sich bei der Zuteilung der Mittel an die einzelnen Projekte an Mindest- und Höchstbeträgen.
 
-tive Ziele festlegen und über ein entsprechendes Konzept für das Marketing-Controlling verfügen.17
-4 Sie müssen eine unabhängige Revisionsstelle mit der Prüfung der Buchhaltung
+# 6. Abschnitt: Verfahren
 
-beauftragen.18
+###### Art. 14[^31] Gesuche um Unterstützung nach den Artikeln 9a–9d
 
-2. Abschnitt: National organisierte Vorhaben19
-Art. 9a20
+<sup>1</sup> Gesuche um Unterstützung nach den Artikeln 9*a*–9*d* sind bis zum 31. Mai des Vorjahres einzureichen.
 
-Grundsatz
+<sup>2</sup>
 
-1 Nationale Vorhaben zu Produkten oder Produktegruppen nach dem Anhang sowie
+Sie müssen folgende Angaben und Unterlagen enthalten:
 
-Vorhaben zu folgenden Themenbereichen können unterstützt werden:
-a.
+- a. Beschreibung des Projekts;
+- b. Marketing-Konzept;
+- c. Budget;
+- d. Finanzierungsplan;
+- e. Konzept für das Marketing-Controlling zu den einzelnen Massnahmen und für die Kontrolle des Erreichens der definierten Wirkungsziele.
 
-Berg- und Alpprodukte nach Artikel 14 LwG;
+<sup>3</sup> Gesuche um Unterstützung nach Artikel 9*d* müssen eine Stellungnahme der Trägerschaft, die bereits Finanzhilfen für ein Projekt im gleichen Bereich erhält, enthalten.
 
-b.
+###### Art. 15[^32] Gesuche für Exportinitiativen
 
-Bio-Produkte nach Artikel 15 LwG;
+<sup>1</sup> Gesuche um Unterstützung für Exportinitiativen sind bis zum 30. September des Vorjahres einzureichen.[^33]
 
-c.
+<sup>2</sup>
 
-Erzeugnisse mit geschützter Ursprungsbezeichnung (GUB) oder geschützter
-geografischer Angabe (GGA) nach Artikel 16 LwG;
+Gesuche für Initiativen für Marktabklärungen müssen folgende Angaben und Unterlagen enthalten:
 
-d.
+- a. erste strategische Überlegungen in Bezug auf die Markterschliessung in neuen Märkten;
+- b. eine Beschreibung des Projekts;
+- c. ein Budget;
+- d. einen Finanzierungsplan.
 
-Produkte aus integrierter Produktion;
+<sup>3</sup>
 
-e.
+Gesuche für Initiativen für eine Marktbearbeitung müssen folgende Angaben und Unterlagen enthalten:
 
-landwirtschaftliche Dienstleistungen im Bereich des Agrotourismus.
+- a. eine Länder-Portfolio-Analyse;
+- b. eine Beschreibung des Projekts;
+- c. einen Business-Plan mit einem Planungshorizont von fünf Jahren;
+- d. eine Break-Even-Berechnung;
+- e. ein Budget;
+- f. einen Finanzierungsplan;
+- g.[^34] ein Konzept für das Marketing-Controlling zu den einzelnen Massnahmen und für die Kontrolle des Erreichens der definierten Wirkungsziele.
 
-2 Je Produkt oder Produktegruppe sowie je Themenbereich nach Absatz 1 wird
+<sup>4</sup> Gesuche für Vorabklärungen müssen eine Beschreibung des Projekts, ein Budget und einen Finanzierungsplan enthalten.
 
-jeweils nur ein national organisiertes Vorhaben unterstützt.
-Art. 10
+###### Art. 15a[^35] Beurteilung der Gesuche
 
-Besondere Voraussetzungen und Auflagen für Massnahmen
-mit Zielmarkt im Inland
+Die Gesuche werden namentlich aufgrund der folgenden Kriterien beurteilt:
 
-1 Massnahmen mit Zielmarkt im Inland dürfen nicht primär Inlandprodukte konkur-
+- a. Erfüllung der Anforderungen nach Artikel 9 und gegebenenfalls nach Artikel 9*d*;
+- b. Übereinstimmung mit einem Zweck nach Artikel 1 und dem betreffenden Förderschwerpunkt nach Artikel 13 Absatz 1;
+- c. Kosteneffizienz und Wirtschaftlichkeit;
+- d. Qualität von Konzeption, Umsetzung und Wirkungskontrolle des Projekts;
+- e. den in den Vorjahren erreichten Ergebnissen.
 
-renzieren.21
-2 Massnahmen zur Absatzförderung für Wein im Inland werden nur unterstützt,
+###### Art. 16 Entscheid über die Finanzhilfe und Festlegung des endgültigen Betrages
 
-wenn diese:
+<sup>1</sup> Das BLW entscheidet mittels Verfügung über die Gewährung der Finanzhilfen.[^36]
 
-17
-18
-19
-20
-21
+<sup>2</sup> Es legt die Zahlungsmodalitäten im Einzelfall fest.
 
-a.
+<sup>3</sup> Die Festlegung des endgültigen Betrages erfolgt jeweils aufgrund der Prüfung der definitiven Abrechnung der Gesuchstellenden.
 
-keine Trinkszenen enthalten;
+<sup>4</sup> Die Stellungnahmen nach Artikel 14 Absatz 3 sind für den Entscheid des BLW nicht verbindlich.[^37]
 
-b.
+###### Art. 17[^38] Marketing-Controlling, Wirkungskontrolle und Berichterstattung
 
-sich nicht an Jugendliche richten;
+<sup>1</sup> Die Finanzhilfeempfänger müssen ein Marketing-Controlling zu den einzelnen Massnahmen realisieren. Sie unterbreiten die Ergebnisse dem BLW im Rahmen einer jährlichen Berichterstattung, spätestens vor der Schlusszahlung.
 
-c.
+<sup>2</sup> Sie müssen das Erreichen der definierten Wirkungsziele kontrollieren. Über die Wirkung des Projekts müssen sie mindestens alle vier Jahre Bericht erstatten.
 
-einen Hinweis auf eine der Botschaften des Präventivprogramms «Alles im
-Griff?» des Bundes enthalten.
+# 7. Abschnitt: Schlussbestimmungen
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Ursprünglich vor Art. 6.
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-
-5
-
-916.010
-
-Landwirtschaftliche Produktion
-
-3 Landwirtschaftsnahe Dienstleistungen im Bereich Agrotourismus werden nur im
-
-Rahmen eines einzigen national koordinierten Vorhabens unterstützt.
-
-3. Abschnitt: Überregional organisierte Vorhaben
-Art. 11
-1 Überregional
-
-organisierte Vorhaben können für die Bereiche der gemeinsam
-realisierten Marketingkommunikation, der Koordination sowie für die Erbringung
-von Dienstleistungen an regional organisierte Vorhaben unterstützt werden.
-
-2 und 3 …22
-4 Die eigenen finanziellen Mittel, ohne Beiträge der Kantone, müssen mindestens
-
-25 Prozent der anrechenbaren Kosten betragen.
-5 …23
-
-4. Abschnitt:24 Exportinitiativen
-Art. 12
-
-Allgemeine Anforderungen
-
-1 Bei Initiativen für eine Marktabklärung werden Massnahmen zur Evaluation der
-
-strategischen Erfolgsaussichten in neuen Märkten unterstützt, insbesondere die
-Beschaffung von Daten bezüglich Konsumentenerwartungen, Marktrahmenbedingungen, Marktgrössen, Vertriebsstrukturen und Mitbewerbern.
-2 Bei Initiativen für eine Marktbearbeitung in neuen Märkten werden die Umsetzung
-
-von Dachmarkenstrategien von Branchen sowie Einzelfirmenstrategien unterstützt.
-Einzelfirmenstrategien werden nur unterstützt, wenn sie sich den strategischen und
-marktspezifischen Zielen der betreffenden Branche nach Artikel 12a unterordnen.
-3 Gesuche um Finanzhilfen sind durch die für die Massnahmen nach Artikel 9a
-
-repräsentativen und verantwortlichen Organisationen der jeweiligen Branche einzureichen.
-4 Die Finanzhilfe wird während maximal fünf Jahren pro Vorhaben gewährt.
-
-Art. 12a
-
-Spezifische Anforderungen an die unterstützten Initiativen
-für eine Marktbearbeitung in neuen Märkten
-
-1 Zur Beurteilung der Attraktivität von Exportmärkten in Bezug auf Marketinginves-
-
-titionen haben die Gesuchstellenden eine Länder-Portfolio-Analyse zu erstellen.
-22
-23
-24
-
-6
-
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3951).
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-
-Landwirtschaftliche Absatzförderungsverordnung
-
-916.010
-
-2 Grundlagen der Portfolio-Analyse bilden:
-
-a.
-
-die Beurteilung der Attraktivität der Zielmärkte für Absatzförderungsmassnahmen;
-
-b.
-
-die Beurteilung der Wettbewerbsposition der einzelnen Landwirtschaftsprodukte.
-
-3 Die Gesuchstellenden erstellen für jeden Zielmarkt eine spezifische Länderstrate-
-
-gie mit entsprechenden Zielen.
-Art. 12b
-
-Vorabklärungen
-
-Für Vorabklärungen kann das BLW einmalige Finanzhilfen von höchstens 50 Prozent der anrechenbaren Kosten, und höchstens 20 000 Franken pro Vorhaben
-gewähren.
-Art. 12c
-
-Abbau technischer Handelshemmnisse
-
-Für Massnahmen zum Abbau technischer Handelshemmnisse, welche zur Erreichung der strategischen und marktspezifischen Ziele der betreffenden Branche nach
-Artikel 12a erforderlich sind, kann das BLW einmalige Finanzhilfen von höchstens
-50 Prozent der anrechenbaren Kosten gewähren.
-
-5. Abschnitt: Grundsätze der Mittelzuteilung
-Art. 1325
-
-Zuteilung der Mittel
-
-1 Von den Mitteln, die für die Vorhaben nach Artikel 1 Absatz 1 Buchstaben a und b
-
-zur Verfügung stehen, werden eingesetzt:
-a.
-
-15 Prozent für Massnahmen nach Artikel 9a Buchstaben a–e sowie für überregional organisierte Projekte nach Artikel 1 Absatz 1 Buchstabe b.
-
-b.
-
-5 Prozent für Informationsmassnahmen über die von der schweizerischen
-Landwirtschaft erbrachten gemeinwirtschaftlichen Leistungen.
-
-2 Übersteigen die Gesuche für Massnahmen nach Absatz 1 die verfügbaren Mittel,
-
-so priorisiert das BLW insbesondere diejenigen Massnahmen, die am Markt eine
-hohe Wertschöpfung für die Landwirtschaft generieren.
-3 Die Mittel, die für die Produkte und Produktegruppen nach dem Anhang zur Ver-
-
-fügung stehen, werden vom BLW diesen Produkten und Produktegruppen aufgrund
-von deren Investitionsattraktivität zugeteilt.
-4 Führen die verschiedenen Branchen gemeinsame sektorübergreifende Massnahmen
-
-durch, so werden diese aus den für die einzelnen Produkte- oder Produktegruppen
-gemäss Anhang bereitgestellten Mitteln finanziert.
-
-25
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-
-7
-
-916.010
-
-Landwirtschaftliche Produktion
-
-5 Das BLW kann nicht ausgeschöpfte Mittel abweichend von den Absätzen 1 und 3
-
-zuteilen.
-Art. 13a26
-
-Portfolio-Analyse
-
-1 Zur Beurteilung der Investitionsattraktivität der einzelnen Produkte und Produk-
-
-tegruppen erstellt das BLW mindestens alle vier Jahre eine Portfolio-Analyse.
-2 Grundlagen der Portfolio-Analyse bilden:
-
-a.
-
-die Beurteilung der Attraktivität der Zielmärkte für Absatzförderungsmassnahmen;
-
-b.
-
-die Beurteilung der Wettbewerbsposition der einzelnen Landwirtschaftsprodukte.
-
-6. Abschnitt: Verfahren
-Art. 1427
-
-Gesuche für national und überregional organisierte Vorhaben
-
-Die Gesuche für national und überregional organisierte Vorhaben sind jeweils im
-Vorjahr bis zum 31. Mai einzureichen. Sie müssen folgende Angaben und Unterlagen enthalten:
-a.
-
-eine Beschreibung des Vorhabens;
-
-b.
-
-einen Businessplan;
-
-c.
-
-ein Budget;
-
-d.
-
-einen Finanzierungsplan;
-
-e.
-
-ein Konzept für das Marketing-Controlling.
-
-Art. 1528
-
-Gesuche für Exportinitiativen
-
-1 Gesuche
-
-für Exportinitiativen sind jeweils im Vorjahr bis zum 30. September
-einzureichen.
-
-2 Gesuche
-
-für Initiativen für Marktabklärungen müssen folgende Angaben und
-Unterlagen enthalten:
-
-26
-27
-28
-
-8
-
-a.
-
-erste strategische Überlegungen in Bezug auf die Markterschliessung in neuen Märkten;
-
-b.
-
-eine Beschreibung des Vorhabens;
-
-c.
-
-ein Budget;
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-
-Landwirtschaftliche Absatzförderungsverordnung
-
-d.
-
-916.010
-
-einen Finanzierungsplan.
-
-3 Gesuche für Initiativen für eine Marktbearbeitung müssen folgende Angaben und
-
-Unterlagen enthalten:
-a.
-
-eine Länder-Portfolio-Analyse;
-
-b.
-
-eine Beschreibung des Vorhabens;
-
-c.
-
-einen Business-Plan mit einem Planungshorizont von fünf Jahren;
-
-d.
-
-eine Break-Even-Berechnung;
-
-e.
-
-ein Budget;
-
-f.
-
-einen Finanzierungsplan;
-
-g.
-
-ein Konzept für das Marketing-Controlling.
-
-4 Gesuche für Vorabklärungen müssen eine Beschreibung des Vorhabens, ein Bud-
-
-get und einen Finanzierungsplan enthalten.
-Art. 16
-
-Entscheid über die Finanzhilfe und Festlegung des endgültigen
-Betrages
-
-1 Auf Grund der Beurteilung entscheidet das BLW über die Gewährung der Finanz-
-
-hilfen mittels Verfügung. Der Entscheid für national organisierte Vorhaben erfolgt
-jährlich bis zum 30. November.
-2 Es legt die Zahlungsmodalitäten im Einzelfall fest.
-3 Die Festlegung des endgültigen Betrages erfolgt jeweils aufgrund der Prüfung der
-
-definitiven Abrechnung der Gesuchstellenden.
-Art. 1729
-
-Marketing-Controlling und Berichterstattung
-
-Die Finanzhilfeempfänger sind verpflichtet, ein Marketing-Controlling zu realisieren. Die Ergebnisse der Massnahmen sind im Rahmen einer jährlichen Berichterstattung dem BLW zu unterbreiten, spätestens vor der Schlusszahlung.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Vollzug
+###### Art. 18 Vollzug
 
 Das BLW vollzieht diese Verordnung.
-Art. 19
 
-Aufhebung bisherigen Rechts
+###### Art. 19 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199830 über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte wird aufgehoben.
-29
-30
+Die Verordnung vom 7. Dezember 1998[^39] über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte wird aufgehoben.
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-[AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415]
+###### Art. 20[^40] Übergangsbestimmungen
 
-9
+<sup>1</sup> Für Gesuche national und überregional organisierter Projekte mit Realisierungsjahr 2014 gilt altes Recht.
 
-916.010
-Art. 2031
+<sup>2</sup> Gesuche für Exportinitiativen, mit denen eine Finanzhilfe ab dem Jahr 2014 beantragt wird, sind bis zum 31. März 2014 beim BLW einzureichen.
 
-Landwirtschaftliche Produktion
+<sup>3</sup> Gesuche überregional organisierter Projekte, die im Jahr 2015 realisiert werden, sind bis zum 30. September 2014 beim BLW einzureichen.
 
-Übergangsbestimmungen
+###### Art. 20a[^41] Übergangsbestimmung zur Änderung vom 18. Oktober 2017
 
-1 Für Gesuche national und überregional organisierter Vorhaben mit Realisierungs-
+Für Gesuche für Projekte, die 2018 umgesetzt werden, gilt das bisherige Recht.
 
-jahr 2014 gilt altes Recht.
-2 Gesuche für Exportinitiativen, mit denen eine Finanzhilfe ab dem Jahr 2014 bean-
-
-tragt wird, sind bis zum 31. März 2014 beim BLW einzureichen.
-3 Gesuche überregional organisierter Vorhaben, die im Jahr 2015 realisiert werden,
-
-sind bis zum 30. September 2014 beim BLW einzureichen.
-Art. 21
-
-Inkrafttreten
+###### Art. 21 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-31
-
-10
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3951).
-
-Landwirtschaftliche Absatzförderungsverordnung
-
-916.010
 Anhang
+
 (Art. 6 und 13)
 
-Produkte und Produktegruppen im Sinne dieser Verordnung
-a.
-
-Milch und Milchprodukte;
-
-b.
-
-Käse (Inland, Ausland);
-
-c.
-
-Fleisch;
-
-d.
-
-Kartoffeln;
-
-e.
-
-Getreide;
-
-f.
-
-Ölsaaten;
-
-g.
-
-Gemüse;
-
-h.
-
-Obst;
-
-i.
-
-Obstsaft;
-
-j.
-
-Erzeugnisse des produzierenden Gartenbaus (Schnittblumen, Topf- und
-Zierpflanzen);
-
-k.
-
-Wein;
-
-l.
-
-Eier;
-
-m. Zucht- und Nutztiere;
-n.
-
-Fische;
-
-o.
-
-Honig;
-
-p.
-
-Pilze.
-
-11
-
-916.010
-
-12
-
-Landwirtschaftliche Produktion
+[^1]: SR 910.1
+[^2]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^3]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^4]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951).
+[^5]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951).
+[^6]: SR 812.121
+[^7]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^8]: SR 232.11
+[^9]: SR 232.112.1
+[^10]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^11]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^12]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^13]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3951).
+[^14]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951).
+[^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^16]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^17]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^18]: Ursprünglich: vor Art. 6. Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^19]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3951). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^20]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^21]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^22]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^23]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^24]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951).
+[^25]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^26]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6115).
+[^27]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951).
+[^28]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^29]: Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951). Die Änd. wurde im ganzen Text vorgenommen.
+[^30]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^31]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^32]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951).
+[^33]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^34]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^35]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^36]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^37]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^38]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
+[^39]: [AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415]
+[^40]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3951).
+[^41]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6115).
