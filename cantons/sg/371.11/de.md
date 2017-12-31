@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "371.11"
-title: "Kinderzulagenverordnung"
+title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/73551/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/185121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14554"
 format: "pdf"
 ---
@@ -13,187 +13,150 @@ Gesetzessammlung des Kantons St.Gallen
 
 371.11
 
-Kinderzulagenverordnung
-vom 12. November 1996 (Stand 1. Januar 2013)
+Verordnung
+zum Einführungsgesetz zur Bundesgesetzgebung über die
+Familienzulagen
+vom 5. Dezember 2017 (Stand 1. Januar 2018)
 
-Landammann und Regierung des Kantons St.Gallen
-erlassen
-in Anwendung von Art. 49 des Kinderzulagengesetzes vom 11. April 19961 (im folgenden: KZG)
+Die Regierung des Kantons St.Gallen
+erlässt
+in Ausführung des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni 20171
 als Verordnung:2
 
-I. Allgemeine Bestimmungen
-Art. 1*
-
-…
-
-Art. 2*
-
-…
-
-Art. 3*
-
-…
-
-II. Zulagenordnungen
-1. Arbeitnehmer
-Art. 4*
-
-Art. 5*
-
-…
-
-Art. 6*
-
-…
-
-Art. 6a*
-
-…
-
-sGS 371.1.
-Abgekürzt KZV.
-
-nGS 31–124
-
-(2.)
-(2.1.)
-
-…
-
-2. Selbständigerwerbende ausserhalb der Landwirtschaf
-
-1
-2
+I. Durchführungsorgane
+Art. 1
 
 (1.)
 
-(2.2.)
+Berufliche und zwischenberufliche Familienausgleichskassen
+
+Das Departement des Innern anerkennt berufliche und zwischenberufliche Familienausgleichskassen als Durchführungsorgane. 3 Die Anerkennung wird jeweils
+auf 1. Januar wirksam.
+1
+
+Die Familienausgleichskasse reicht das Gesuch um Anerkennung bis 31. August
+des Vorjahres der Geschäftsaufnahme im Kanton ein.
+2
+
+Sie legt dem Gesuch bei:
+a) Statuten, Reglemente oder andere Erlasse mit Bestimmungen insbesondere
+über:
+1. Rechtsnatur und Sitz;
+2. Organisation und Zuständigkeit der Kassenorgane;
+3. die zuständige Revisionsstelle;
+b) ein Verzeichnis der angeschlossenen Arbeitgeberinnen und Arbeitgeber mit
+Angabe der Zahl der von ihnen beschäftigten Arbeitnehmerinnen und Arbeitnehmer sowie der Selbständigerwerbenden;
+3
+
+1
+2
+3
+
+sGS 371.1.; abgekürzt EG-FamZG.
+Im Amtsblatt veröffentlicht am 18. Dezember 2017, ABl 2017, 3711 ff.; in Vollzug ab 1. Januar 2018.
+Art. 3 Abs. 1 EG-FamZG.
+
+nGS 2018-011
 
 371.11
-Art. 6b*
+c)
 
-…
+die unterzeichnete schriftliche Erklärung, den ordnungsgemässen Vollzug der
+Familienzulagengesetzgebung sicherzustellen.
 
-Art. 6c*
+Art. 2
 
-…
+AHV-Ausgleichskassen
 
-3. Landwirte und landwirtschafliche Arbeitnehmer
-Art. 7*
-
-(2.3.)
-
-…
-
-4. Nichterwerbstätige Personen*
-Art. 7a*
-
-…
-
-Art. 7b*
-
-…
-
-Art. 7c*
-
-…
-
-(2.4.)
-
-III. Organisation
-
-(3.)
-
-1. Zulagenordnung für Erwerbstätige in nicht landwirtschaflichen Berufen*
-
-(3.1.)
-
-Art. 8*
-
-Anerkennung von Familienausgleichskassen
-a) Verbände
-
-Als Verbände, die Familienausgleichskassen gründen können, gelten Organisationen, die in erster Linie die beruflichen und wirtschaftlichen Interessen ihrer Mitglieder wahren.
+AHV-Ausgleichskassen nehmen ihre Tätigkeit als Durchführungsorgan jeweils
+mit Wirkung ab 1. Januar auf.
 1
 
-Familienausgleichskassen von Organisationen, die ausschliesslich in der Absicht
-gebildet worden sind, eine Familienausgleichskasse zu führen, werden nicht anerkannt.
+Sie erstatten dem Departement des Innern bis 31. August des Vorjahres Meldung.4
 2
 
-Art. 9*
-
-b) Gesuch
-
-Berufliche und zwischenberufliche Familienausgleichskassen reichen das Gesuch
-um Anerkennung als Durchführungsstelle mit Wirkung ab 1. Januar bis spätestens
-31. August des Vorjahres ein.
-1
-
-Sie legen dem Gesuch bei:
-a) Gründungsdokument der Familienausgleichskasse;
-b) Kassenstatuten;
-c) Verbandsstatuten bei Verbandsfamilienausgleichskassen;
-d) Verzeichnis der Mitglieder des Gründerverbandes;
-2
-
-2
-
-371.11
-e)
-f)
-
-Verzeichnis der Kassenmitglieder mit Angabe der Zahl der von diesen beschäftigten Arbeitnehmern;
-schriftliche Erklärung, für einen ordnungsgemäss Vollzug der Kinderzulagengesetzgebung zur sorgen.
-
-Art. 9a*
-
-c) Meldung von Familienausgleichskassen
-
-AHV-Ausgleichskassen melden dem Departement des Innern die Führung von
-Familienausgleichskassen. Die Meldung erfolgt bis am 31. August des Jahres, in
-welchem die Tätigkeit im Kanton aufgenommen wurde.
-1
-
-Art. 10*
+Art. 3
 
 Familienausgleichskasse für das Staatspersonal
 
-Für das Personal der Staatsverwaltung besteht eine Familienausgleichskasse als
-unselbständige öffentlich-rechtliche Anstalt des Staates.
+Der Kanton führt als Familienausgleichskasse nach Art. 3 Abs. 1 Bst. c des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni
+20175 die Familienausgleichskasse für das Staatspersonal.
 1
 
+Die Familienausgleichskasse für das Staatspersonal ist eine dem Finanzdepartement zugeordnete unselbständige öffentlich-rechtliche Anstalt. Sie wird durch das
+Personalamt geführt.
 2
 
-Der Staat deckt den Mittelbedarf der Familienausgleichskasse.
-
+Der Familienausgleichskasse für das Staatspersonal gehören an:
+a) der Kanton als Arbeitgeber der Mitarbeiterinnen und Mitarbeiter von Departementen und Staatskanzlei sowie von Gerichten und anderen Justizbehörden;
+b) Arbeitgeberinnen und Arbeitgeber, soweit diese am 27. Juni 2017 die Lohnverwaltung und die Lohnauszahlung dem Kanton übertragen haben. Wird die
+Lohnverwaltung und die Lohnauszahlung nicht mehr durch den Kanton
+wahrgenommen, richtet sich die Kassenzugehörigkeit nach Art. 8 des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni
+20176.
 3
 
-Das Personalamt ist Durchführungsstelle.
+Art. 4
 
-Art. 10a*
+Auflösung und Zusammenschluss von Familienausgleichskassen
 
-Auflösung
-
-Bei Auflösung einer Familienausgleichskasse fällt deren Vermögen anteilmässig
-an die Familienausgleichskassen, welche die Mitglieder übernehmen.
+Das zuständige Kassenorgan meldet dem Departement des Innern ohne Verzug
+die Auflösung der Familienausgleichskasse oder den Zusammenschluss mit einer
+anderen Familienausgleichskasse.
 1
 
-Art. 11*
-
-Kassenzugehörigkeit
-a) Grundsatz
-
-Wer einer zugelassenen Familienausgleichskasse beitritt, meldet den Beitritt unverzüglich der kantonalen Familienausgleichskasse.
-1
-
-Wer nicht innert dreier Monate seit Beginn der Unterstellung unter die Zulagenordnung für Erwerbstätige in nicht landwirtschaftlichen Berufen seine Zugehörigkeit zu einer zugelassenen Familienausgleichskasse nachweist, wird der kantonalen
-Familienausgleichskasse angeschlossen.
+Der Liquidationsüberschuss wird anteilmässig an die Familienausgleichskassen,
+welche die betroffenen Arbeitnehmerinnen und Arbeitnehmer übernehmen, übertragen. Er wird für Familienzulagen verwendet. 7
 2
 
-Art. 12
+4
+5
+6
+7
+
+2
+
+Art. 4 EG-FamZG.
+sGS 371.1.
+sGS 371.1.
+Art. 14 der eidgV über die Familienzulagen vom 31. Oktober 2007, SR 836.21.
+
+371.11
+Das zuständige Kassenorgan informiert das Departement des Innern über:
+a) die Höhe des Liquidationsüberschusses;
+b) die den übernehmenden Familienausgleichskassen zukommenden Liquidationsanteile.
+3
+
+Art. 5
+
+Rechnungslegung
+
+Die Durchführungsorgane weisen Aufwand und Ertrag der Zulagenordnungen
+für Arbeitnehmende und für Selbständigerwerbende getrennt aus.
 1
 
-b) Wechsel
+II. Kassenzugehörigkeit
+Art. 6
+
+(2.)
+
+Anschluss
+
+Wer sich nach Art. 8 Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung
+über die Familienzulagen vom 27. Juni 20178 einer Familienausgleichskasse anschliesst, meldet den Anschluss ohne Verzug der kantonalen Familienausgleichskasse.
+1
+
+Stellt die kantonale Familienausgleichskasse fest, dass ein nach Art. 11 und 12 des
+Bundesgesetzes über die Familienzulagen vom 24. März 20069 vorgeschriebener
+Anschluss unterblieben ist, fordert sie die betreffende Person zum Beitritt auf.
+2
+
+Wird nicht innert drei Monaten seit Aufforderung die Zugehörigkeit zu einer anerkannten Familienausgleichskasse nachgewiesen, stellt die kantonale Familienausgleichskasse die Zugehörigkeit zur zuständigen Familienausgleichskasse fest.
+3
+
+Art. 7
+1
+
+Wechsel
 
 Die Kassenzugehörigkeit kann auf 1. Januar gewechselt werden.
 
@@ -201,336 +164,114 @@ Wer zu einer anderen Kasse wechselt, meldet der bisherigen Kasse den Austritt
 bis 31. August des Vorjahres.
 2
 
-Die bisherige Kasse meldet den Austritt der neuen Kasse und der kantonalen Familienausgleichskasse.
+Die bisherige Familienausgleichskasse meldet den Austritt der neu zuständigen
+Familienausgleichskasse und der kantonalen Familienausgleichskasse.
 3
+
+8
+9
+
+sGS 371.1.
+SR 836.2.
 
 3
 
 371.11
-Art. 13
+Art. 8
 
-Ausscheidung von Zulagen
+Abrechnungsstelle
 
-Richtet der Arbeitgeber die Zulagen zusammen mit dem Lohn aus, scheidet er sie
-betragsmässig3 aus.
+Führt eine AHV-Ausgleichskasse keine Familienausgleichskasse im Kanton und
+stellt sie das Gesuch, ihr als Abrechnungsstelle die Erhebung der Beiträge sowie
+die Festsetzung und die Auszahlung der Familienzulagen zu übertragen, legen sie
+und die kantonale Familienausgleichskasse die Modalitäten durch Leistungsvereinbarung fest.
 1
 
-Art. 13a*
+Die Leistungsvereinbarung enthält insbesondere:
+a) das Verfahren der Abrechnung über die erhobenen Beiträge und die ausbezahlten Zulagen;
+b) die Bemessung des zu leistenden Beitrags der kantonalen Familienausgleichskasse an die ausgewiesenen Verwaltungskosten der Abrechnungsstelle.
+2
 
-Rechnungslegung
+Kommt keine Leistungsvereinbarung zustande, erlässt die kantonale Familienausgleichskasse eine Verfügung.
+3
 
-Die Durchführungsstellen weisen Aufwendungen und Erträge sowie die Reservefonds der Zulagenordnungen für Arbeitnehmende und Selbständigerwerbende getrennt aus.
+III. Zulagenzahlungen und Lastenausgleich
+Art. 9
+
+(3.)
+
+Ausscheidung der Zulagen
+
+Die Arbeitgeberin oder der Arbeitgeber scheidet die Familienzulagen betragsmässig aus, wenn sie oder er die Zulagen zusammen mit dem Lohn ausbezahlt.
 1
 
-2. Zulagenordnung für Selbständigerwerbende ausserhalb der Landwirtschaf
+Art. 10
 
-(3.2.)
+Lastenausgleich10
 
-Art. 14*
+Die Familienausgleichskassen melden der zuständigen Stelle des Departementes
+des Innern jährlich bis 15. Juni:
+a) für den Lastenausgleich für Zulagen an Arbeitnehmerinnen und Arbeitnehmer die im Vorjahr auf der Grundlage des AHV-pflichtigen Einkommens abgerechnete Lohnsumme;
+b) für den Lastenausgleich für Zulagen an Selbständigerwerbende das steuerbare
+Einkommen des Vorjahres;
+c) den Betrag der im Vorjahr nach den gesetzlichen Mindestansätzen ausbezahlten Kinder- und Ausbildungszulagen;
+d) das Vermögen der Familienausgleichskasse.
+1
 
-…
+Die Angaben nach Abs. 1 dieser Bestimmung sind von der Revisionsstelle zu bestätigen.
+2
 
-IV. Schlussbestimmungen
-Art. 15
+10
+
+4
+
+Art. 13 EG-FamZG.
+
+371.11
+
+IV. Übergangsbestimmung
+Art. 11
 
 (4.)
 
-Aufhebung bisherigen Rechts
+Kassenwechsel
 
-Die Vollzugsverordnung zum Kinderzulagengesetz vom 9. September 19754 wird
-aufgehoben.
+Arbeitgebende und Selbständigerwerbende, deren Kassenzugehörigkeit am 1. Januar 2018 nicht Art. 8 des Einführungsgesetzes zur Bundesgesetzgebung über die
+Familienzulagen vom 27. Juni 201711 entspricht, nehmen den Wechsel der Kassenzugehörigkeit nach Art. 7 dieses Erlasses spätestens auf 1. Januar 2021 vor.
 1
 
-Art. 16
-1
+11
 
-3
-4
+sGS 371.1.
 
-4
-
-Vollzugsbeginn
-
-Diese Verordnung wird ab 1. Januar 1997 angewendet.
-
-Art. 32 lit. a Ziff. 1 KZG, sGS 371.1.
-nGS 25–27 (sGS 371.11).
+5
 
 371.11
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 6a
-Art. 6b
-Art. 6c
-Art. 7
-Gliederungstitel 2.4.
-Art. 7a
-Art. 7b
-Art. 7c
-Gliederungstitel 3.1.
-Art. 8
-Art. 9
-Art. 9a
-Art. 10
-Art. 10a
-Art. 11
-Art. 13a
-Art. 14
 
 Änderungstyp
 Grunderlass
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
-31–124
-44–48
-44–48
-44–48
-44–48
-48–36
-48–36
-48–36
-48–36
-48–36
-44–48
-44–48
-48–36
-48–36
-48–36
-48–36
-44–48
-44–48
-48–36
-48–36
-44–48
-48–36
-48–36
-48–36
+2018-011
 
-Erlassdatum
-12.11.1996
-03.02.2009
-03.02.2009
-03.02.2009
-03.02.2009
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-03.02.2009
-03.02.2009
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-03.02.2009
-03.02.2009
-11.12.2012
-11.12.2012
-03.02.2009
-11.12.2012
-11.12.2012
-11.12.2012
-
-Vollzugsbeginn
-01.01.1997
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-keine Angabe
-01.01.2013
-01.01.2013
-keine Angabe
-
-Änderungstyp
-Grunderlass
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-31–124
-44–48
-44–48
-44–48
-44–48
-44–48
-44–48
-44–48
-44–48
-44–48
+Erlassdatum Vollzugsbeginn
+05.12.2017
+01.01.2018
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-12.11.1996
-03.02.2009
-03.02.2009
-03.02.2009
-03.02.2009
-03.02.2009
-03.02.2009
-03.02.2009
-03.02.2009
-03.02.2009
-
-Vollzugsbeginn
-01.01.1997
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
+Erlassdatum Vollzugsbeginn Bestimmung
+05.12.2017
+01.01.2018
 Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 7
-Gliederungstitel 2.4.
-Art. 8
-Art. 9
-Art. 10a
-
-5
-
-371.11
-Erlassdatum
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
 
 6
 
-Vollzugsbeginn
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
-
-Bestimmung
-Art. 5
-Art. 6
-Art. 6a
-Art. 6b
-Art. 6c
-Art. 7a
-Art. 7b
-Art. 7c
-Gliederungstitel 3.1.
-Art. 9a
-Art. 10
-Art. 11
-Art. 13a
-Art. 14
-
 Änderungstyp
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
+Grunderlass
 
 nGS-Fundstelle
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
-48–36
+2018-011
