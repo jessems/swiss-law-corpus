@@ -5,19 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/107"
 title: "Loi fédérale du 21 juin 2013 sur le fonds de financement de l'infrastructure ferroviaire (Loi sur le fonds d'infrastructure ferroviaire, LFIF)"
 short: "LFIF"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-107-20160101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-107-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi fédérale
-sur le fonds de financement
-de l’infrastructure ferroviaire1
-
 742.140
-
+Loi fédérale
+sur le fonds de financement de l’infrastructure ferroviaire1
 (Loi sur le fonds d’infrastructure ferroviaire, LFIF)
-du 21 juin 2013 (Etat le 1er janvier 2016)
+du 21 juin 2013 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87a de la Constitution (Cst.)2,
@@ -57,6 +54,9 @@ au titre des charges:
 2. les intérêts passifs des engagements du fonds,
 3. les amortissements d’actifs.
 
+3 Le bilan comprend tous les actifs et tous les engagements ainsi que le capital
+
+propre.
 RO 2015 661
 1
 Annexe de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure
@@ -78,9 +78,6 @@ nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv.
 
 Chemins de fer
 
-3 Le bilan comprend tous les actifs et tous les engagements ainsi que le capital
-
-propre.
 4 Le compte des investissements présente au moins l’octroi de prêts et les investis-
 
 sements liés à la maintenance et à l’aménagement de l’infrastructure ferroviaire ainsi
@@ -142,6 +139,7 @@ Crédits d’engagement
 
 Les crédits d’engagement destinés aux étapes d’aménagement sont régis par l’art. 58
 de la loi fédérale du 20 décembre 1957 sur les chemins de fer6.
+
 6
 
 2
@@ -157,7 +155,7 @@ Art. 7
 Endettement, réserve et rémunération
 
 1 Le fonds ne doit pas s’endetter plus que jusqu’à concurrence des avances versées.
-2 Il constitue une réserve appropriée.
+2 Il constitue, à partir du 1er janvier 2020, une réserve appropriée.7
 3 Les avoirs ne sont pas rémunérés.
 
 Art. 8
@@ -176,14 +174,14 @@ Art. 9
 Abrogation du droit en vigueur
 
 L’ordonnance de l’Assemblée fédérale du 9 octobre 1998 portant règlement du
-fonds pour les grands projets ferroviaires7 est abrogée.
+fonds pour les grands projets ferroviaires8 est abrogée.
 Art. 10
 
 Dissolution du fonds pour les grands projets ferroviaires
 
 1 Lors de l’entrée en vigueur de l’arrêté fédéral du 20 juin 2013 portant règlement du
 
-financement et de l’aménagement de l’infrastructure ferroviaire8, le fonds reprend
+financement et de l’aménagement de l’infrastructure ferroviaire9, le fonds reprend
 l’ensemble des actifs et des passifs du fonds pour les grands projets ferroviaires.
 2 Le fonds reprend simultanément les prêts accordés au débit des finances fédérales
 
@@ -201,20 +199,41 @@ remboursement intégral de celles-ci.
 2 Les avances sont rémunérées aux taux du marché. L’Administration fédérale des
 
 finances règle les modalités.
-Date de l’entrée en vigueur: 1er janvier 20169
 
 7
+
 8
 9
 
+Nouvelle teneur selon le ch. I 7 de la LF du 17 mars 2017 sur le programme de
+stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
+FF 2016 4519).
 [RO 1999 775, 2005 2517, 2009 1169, 2010 5017]
 RO 2015 645
-ACF du 2 juin 2014 (FF 2014 3953).
 
 3
 
 742.140
+Art. 1210
+
+Chemins de fer
+
+Disposition transitoire relative à la modification du 17 mars 2017
+
+1 En dérogation à l’art. 7, al. 1, des avances imputées au bilan de la Confédération
+
+atteignant au plus 150 millions de francs au total peuvent être accordées au fonds
+jusqu’à fin 2020.
+2 Les avances sont rémunérées aux taux du marché. L’Administration fédérale des
+
+finances règle les modalités.
+Date de l’entrée en vigueur: 1er janvier 201611
+
+10
+11
 
 4
 
-Chemins de fer
+Introduit par le ch. I 7 de la LF du 17 mars 2017 sur le programme de stabilisation
+2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+ACF du 2 juin 2014 (FF 2014 3953).
