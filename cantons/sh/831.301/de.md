@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.301"
 title: "Verordnung über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/72982/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/72985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14435"
 format: "pdf"
 ---
@@ -25,12 +25,12 @@ I.
 Leistungen
 
 § 1 11)
-1 Für Heimbewohnerinnen und –bewohner, die nicht unter die BestBegrenzung der
-immungen von Abs. 2 fallen, werden die anrechenbaren Tagesta- Heim- und 15)
-Spitaltaxen
-xen auf maximal Fr. 126.-- pro Tag festgelegt. 16)
-2
-Bei Personen, die in anerkannten Pflegeheimen nach KVG wohnen, gelten unter Einschluss allfälliger Zuschläge für Hauswirtschafts- und Betreuungsleistungen folgende Obergrenzen: 17)
+1 Für Bewohnerinnen und Bewohner von Heimen, die kantonale
+Begrenzung der
+Betriebsbeiträge im Sinne von Art. 49 des Gesetzes über die öf- Heim- und 15)
+fentliche Sozialhilfe und soziale Einrichtungen (SHEG, SHR Spitaltaxen
+850.100) erhalten, werden die anrechenbaren Tagestaxen auf maximal Fr. 126.- pro Tag festgelegt. 18)
+2 Bei Personen, die in anerkannten Pflegeheimen nach KVG wohnen, gelten unter Einschluss allfälliger Zuschläge für Hauswirtschafts- und Betreuungsleistungen folgende Obergrenzen: 17)
 a) bis Fr. 110.-- pro Tag bei Personen ohne Pflegebedarf im Sinne
 des KVG;
 b) bis Fr. 125.-- pro Tag bei Personen mit einem Pflegebedarf bis
@@ -43,13 +43,11 @@ d) bis Fr. 155.-- pro Tag bei Personen mit einem Pflegebedarf von
 mehr als 80 Minuten pro Tag.
 3 Die nach den Bestimmungen von Art. 25a KVG zulässigen Patientenbeiträge an die Pflegekosten (maximal Fr. 21.60 pro Tag)
 sind zusätzlich anrechenbar.
-4 An IV-Rentnerinnen und IV-Rentner, die wegen der Begrenzung
-der Heimtaxen Leistungen der Sozialhilfe beanspruchen müssten,
 
 Amtsblatt 2007, S. 1773
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2018
 
 1
 
@@ -57,8 +55,12 @@ Schaffhauser Rechtsbuch 1997
 
 V über Ergänzungsleistungen zur AHV und IV
 
-können im Einzelfall und auf begründetes Gesuch hin zusätzliche
-Ergänzungsleistungen vergütet werden.
+4 Für Heime, die nicht als Pflegeheime im Sinne des KVG anerkannt sind und keine Beiträge gemäss SHEG beziehen, gilt die
+maximale Tagestaxe gemäss Abs. 1. Bei nachgewiesenen höheren
+Kosten kann das kantonale Sozialamt auf begründetes Gesuch des
+betroffenen Heims höhere anrechenbare Taxen bis maximal
+Fr. 136.- pro Tag festlegen. 18)
+
 § 2 16)
 Persönliche
 Auslagen
@@ -80,8 +82,7 @@ werden nur für das Kalenderjahr vergütet, in dem die Behandlung
 vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt
 sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
 2 Die AHV-Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen.
-3
-Fällt die jährliche Ergänzungsleistung für den Berechtigten oder
+3 Fällt die jährliche Ergänzungsleistung für den Berechtigten oder
 für einzelne Familienangehörige dahin, so hat die Ermittlung der zu
 vergütenden Kosten nach Absatz 1 zu erfolgen.
 
@@ -103,7 +104,6 @@ von den ausgewiesenen Pflege- und Betreuungskosten nach den §
 14 – 16 abgezogen. Der Ansatz nach Artikel 14 Absatz 3 des Bundesgesetzes darf jedoch nicht unterschritten werden.
 3 Hat die Krankenversicherung für ihre Vergütung von Pflege- und
 Betreuungskosten zu Hause die Hilflosenentschädigung der IV
-oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -111,8 +111,8 @@ V über Ergänzungsleistungen zur AHV und IV
 
 831.301
 
+oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 4 Bei Anwendung von Artikel 14 Absatz 5 des Bundesgesetzes gelten die Absätze 2 und 3 sinngemäss.
-
 §5
 Ist eine versicherte Person gestorben, welche in die Berechnung Vergütung nach
 der jährlichen Ergänzungsleistungen einbezogen war, so werden dem Tod der
@@ -122,16 +122,17 @@ Versicherten
 wie Kosten für Hilfsmittel vergütet, wenn ihre Rechtsnachfolger dies
 innert zwölf Monaten nach ihrem Tod verlangen.
 §6
-In der Schweiz entstandene Krankheits-, Behinderungs- und Im Ausland
+1 In der Schweiz entstandene Krankheits-, Behinderungs- und
+Im Ausland
 entstandene
 Hilfsmittelkosten werden vergütet.
 Krankheits- und
 2 Im Ausland entstandene Kosten werden ausnahmsweise vergüHilfsmittelkosten
 tet, wenn sie während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im
 Ausland durchgeführt werden können.
-3 Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
+3
+Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
 4 Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so ist der in der Schweiz hierfür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
-1
 
 §7
 Die Beteiligung nach Artikel 64 des Bundesgesetzes über die KostenKrankenversicherung (KVG) 4) an Kosten für Leistungen, welche beteiligung
@@ -144,15 +145,12 @@ wird eine Kostenbeteiligung von höchstens 1'000.-- Franken pro Franchisen
 Jahr vergütet.
 §9
 Kosten für einfache, wirtschaftliche und zweckmässige Zahnbe- Zahnhandlungen werden vergütet. Absatz 3 und 4 bleiben vorbehalten. behandlungskosten
-2
-Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher
-Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten
-massgebend.
+2 Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2018
 
 3
 
@@ -160,13 +158,14 @@ Schaffhauser Rechtsbuch 1997
 
 V über Ergänzungsleistungen zur AHV und IV
 
+Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten
+massgebend.
 3 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 3'000.-- Franken, so ist der AHV-Ausgleichskasse vor der Behandlung ein Kostenvoranschlag einzureichen.
 Sind die Voraussetzungen nach Absatz 1 nicht erfüllt, kann eine
 Kostenübernahme verweigert werden.
 4 … 10)
 5 Die Kostenvoranschläge und Rechnungen sind entsprechend den
 Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
-
 § 10 8)
 Diätkosten
 
@@ -185,8 +184,7 @@ Kosten von
 Erholungskuren
 
 Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder Spital durchgeführt wurde.
-2
-Die Begrenzung der Heim- und Spitaltaxen nach § 1 gilt sinngemäss auch für Erholungskuren.
+2 Die Begrenzung der Heim- und Spitaltaxen nach § 1 gilt sinngemäss auch für Erholungskuren.
 
 § 12
 1
@@ -207,13 +205,11 @@ Hause
 
 4
 
-Kosten für Hilfe, Pflege und Betreuung zu Hause, die infolge Alter,
+1 Kosten für Hilfe, Pflege und Betreuung zu Hause, die infolge Alter,
 Invalidität, Unfall oder Krankheit notwendig ist und von öffentlichen
 oder gemeinnützigen Trägern erbracht wird, werden vergütet.
 2 Bei einem nach den Einkommens- oder Vermögensverhältnissen
 abgestuften Tarif wird nur der tiefste Tarif angerechnet.
-3 Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls vergütet.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -221,6 +217,7 @@ V über Ergänzungsleistungen zur AHV und IV
 
 831.301
 
+3 Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls vergütet.
 4 Kosten für Leistungen privater Träger werden vergütet, soweit sie
 den Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
 5 Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im
@@ -246,20 +243,21 @@ die Kosten nicht vergütet.
 1
 
 § 16
-1 Kosten für Pflege und Betreuung, die durch Familienangehörige
-Kosten für
+Kosten für Pflege und Betreuung, die durch Familienangehörige Kosten für
 erbracht wird, werden nur vergütet, wenn die betreffenden Fami- Pflege und
 Betreuung
 lienangehörigen:
 durch Familienangehörige
 a) nicht in der EL-Berechnung eingeschlossen sind und
 b) durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
-2 Die Kosten werden höchstens im Umfang des Erwerbsausfalls
+2
+Die Kosten werden höchstens im Umfang des Erwerbsausfalls
 vergütet.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2018
 
 5
 
@@ -436,6 +434,8 @@ Fussnoten:
 
 17)
 
+18)
+
 SHR 831.300.
 SR 831.30.
 SR 831.301.
@@ -460,9 +460,11 @@ Fassung gemäss RRB vom 4. November 2014, in Kraft getreten am
 1. Januar 2015 (Amtsblatt 2014, S. 1613); genehmigt vom Eidgenössischen Departement des Innern am 13. November 2014.
 Fassung gemäss RRB vom 13. Oktober 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1433); genehmigt vom Eidgenössischen Departement des Innern am 2. November 2015.
+Fassung gemäss RRB vom 5. September 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, 1421); genehmigt vom Eidgenössischen Departement des Innern am 20. Dezember 2017.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2018
 
 9
