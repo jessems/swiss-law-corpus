@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/57989/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/57990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 890a
 Verordnung
 über die Arbeitslosenversicherung
 und den Arbeitslosenhilfsfonds
-vom 5. November 2002 (Stand 1. Januar 2015)
+vom 5. November 2002 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 2, 3 Absatz 4, 12 Absatz 2 und 14 Absätze 3 und 5 des Gesetzes
@@ -158,8 +158,8 @@ Der Regierungsrat wählt die tripartite Kommission und ihre Präsidentin oder ih
 § 6*
 
 Arbeitgeberbeitrag
-Der jährlich zu entrichtende Arbeitgeberbeitrag beträgt 0,07 Promille der jährlichen
-AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist.
+Der jährlich zu entrichtende Arbeitgeberbeitrag beträgt 0,05 Promille der jährlichen
+AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist. *
 1
 
 6
@@ -228,6 +228,7 @@ Ingress
 § 3 Abs. 2, d.
 Titel 2
 §6
+§ 6 Abs. 1
 § 6a
 § 6b
 
@@ -247,6 +248,7 @@ Beschlussdatum
 23.03.2004
 23.09.2014
 23.09.2014
+14.11.2017
 23.09.2014
 23.09.2014
 
@@ -266,6 +268,7 @@ Inkrafttreten
 01.04.2004
 01.01.2015
 01.01.2015
+01.01.2018
 01.01.2015
 01.01.2015
 
@@ -285,6 +288,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -304,6 +308,7 @@ G 2004 250
 G 2004 250
 G 2014 354
 G 2014 354
+G 2017-102
 G 2014 354
 G 2014 354
 
@@ -330,6 +335,7 @@ Beschlussdatum
 23.09.2014
 23.09.2014
 23.09.2014
+14.11.2017
 
 Inkrafttreten
 01.12.2002
@@ -349,6 +355,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
 
 Element
 Erlass
@@ -368,6 +375,7 @@ Titel 2
 §6
 § 6a
 § 6b
+§ 6 Abs. 1
 
 Änderung
 Erstfassung
@@ -387,6 +395,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2002 548
@@ -406,3 +415,4 @@ G 2014 354
 G 2014 354
 G 2014 354
 G 2014 354
+G 2017-102
