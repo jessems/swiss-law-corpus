@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/855"
 title: "Legge federale del 23 dicembre 2011 sulla riduzione delle emissioni di CO<sub>2</sub> (Legge sul CO<sub>2</sub>)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-855-20130101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-855-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.71
 
 (Legge sul CO2)
-del 23 dicembre 2011 (Stato 1° gennaio 2013)
+del 23 dicembre 2011 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 e 89 della Costituzione federale1;
@@ -40,7 +40,7 @@ Definizioni
 
 1 I combustibili sono agenti energetici fossili impiegati per la produzione di calore e
 
-di luce, per la produzione di energia elettrica in impianti termici o per il funzionamento di impianti di cogenerazione forza-calore.
+di luce, per la produzione di energia elettrica in impianti termici o per il funzionamento di impianti di cogenerazione forza-calore (impianti di cogenerazione).4
 2 I carburanti sono agenti energetici fossili impiegati nei motori a combustione per la
 
 produzione di energia.
@@ -59,6 +59,9 @@ RS 101
 FF 2009 6467
 3
 FF 2010 855
+4
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 
 1
 
@@ -126,7 +129,7 @@ all’estero volti a ridurre le emissioni di gas serra. I provvedimenti che non 
 
 641.71
 
-Legge sul CO2
+L sul CO2
 
 2 I requisiti di qualità devono in particolare soddisfare i seguenti criteri di qualità:
 
@@ -173,18 +176,19 @@ attuale della tecnica.
 
 2 I Cantoni riferiscono ogni anno alla Confederazione sui provvedimenti presi.
 
-Sezione 2: Per le autovetture
+Sezione 2:5 Per le automobili, gli autofurgoni e i trattori a sella leggeri
 Art. 10
 
 Principio
 
-1 Le emissioni di CO2 delle automobili immatricolate per la prima volta (automobili)
+1 Le emissioni di CO2 delle automobili messe in circolazione per la prima volta
 
-devono essere ridotte a una media di 130 g di CO2/km entro la fine del 2015.
+devono essere ridotte a una media di 130 g di CO2/km entro la fine del 2015 e a una
+media di 95 g di CO2/km entro la fine del 2020.
+5
 
-2 Il Consiglio federale presenta all’Assemblea federale un rapporto sul grado di
-
-raggiungimento dell’obiettivo di cui al capoverso 1, la prima volta nel 2016 e successivamente ogni tre anni.
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 
 3
 
@@ -192,131 +196,157 @@ raggiungimento dell’obiettivo di cui al capoverso 1, la prima volta nel 2016 e
 
 Imposte
 
-3 Sottopone per tempo all’Assemblea federale proposte per un’ulteriore riduzione
+2 Le emissioni di CO2 degli autofurgoni e dei trattori a sella con un peso totale
+massimo di 3,50 t (trattori a sella leggeri) messi in circolazione per la prima volta
+devono essere ridotte a una media di 147 g di CO2/km entro la fine del 2020.
+3 A tal fine ogni importatore o costruttore di veicoli di cui ai capoversi 1 e 2 (veicoli)
 
-delle emissioni di CO2 delle automobili da attuare dopo il 2015. Al riguardo tiene
-conto delle norme dell’Unione europea.
+deve ridurre conformemente a un obiettivo individuale (art. 11) le emissioni medie
+di CO2 dei veicoli che ha importato o fabbricato in Svizzera e messi in circolazione
+per la prima volta durante l’anno corrispondente.
+Art. 10a
+
+Obiettivi intermedi, agevolazioni e deroghe
+
+1 In aggiunta agli obiettivi di cui all’articolo 10, il Consiglio federale può prevedere
+
+obiettivi intermedi vincolanti.
+2 Con il passaggio a nuovi obiettivi, il Consiglio federale può prevedere disposizioni
+
+speciali atte ad agevolare il raggiungimento degli obiettivi durante un periodo limitato.
+3 Può
+
+escludere determinati veicoli dal campo d’applicazione delle prescrizioni
+relative alla riduzione delle emissioni di CO2.
+
+4 Al riguardo, il Consiglio federale tiene conto delle norme dell’Unione europea.
+
+Art. 10b
+
+Rapporto e proposte per un’ulteriore riduzione delle emissioni
+di CO2
+
+1 Il Consiglio federale presenta all’Assemblea federale un rapporto sul grado di
+
+raggiungimento degli obiettivi di cui all’articolo 10 e degli obiettivi intermedi di cui
+all’articolo 10a capoverso 1, la prima volta nel 2016 e successivamente ogni tre
+anni.
+2 Sottopone per tempo all’Assemblea federale proposte per un’ulteriore riduzione
+
+delle emissioni di CO2 dei veicoli da attuare dopo il 2020. Al riguardo, tiene conto
+delle norme dell’Unione europea.
 Art. 11
 
 Obiettivo individuale
 
-1 Il Consiglio federale stabilisce un metodo di calcolo che consente di attribuire a
+1 Il Consiglio federale stabilisce un metodo di calcolo che permette di calcolare
 
-ogni importatore e a ogni costruttore un obiettivo individuale relativo alle emissioni
-medie di CO2 delle automobili importate o fabbricate in Svizzera. Il calcolo si basa
-sulle automobili dell’importatore o del costruttore immatricolate per la prima volta
-durante l’anno corrispondente (parco auto).
-2 Per stabilire il metodo di calcolo, il Consiglio federale considera in particolare:
+l’obiettivo individuale per ogni importatore e ogni costruttore di veicoli. Il calcolo si
+basa sui veicoli dell’importatore o del costruttore messi in circolazione per la prima
+volta durante l’anno corrispondente (parco veicoli nuovi). Al riguardo le automobili,
+da un lato, e gli autofurgoni e i trattori a sella leggeri, dall’altro, formano due parchi
+veicoli nuovi distinti.
+2 Per stabilire il metodo di calcolo, il Consiglio federale tiene conto in particolare:
 
 a.
 
-le caratteristiche delle automobili importate o fabbricate in Svizzera, quali il
+delle caratteristiche dei veicoli importati o fabbricati in Svizzera, quali il
 peso a vuoto, il piano di appoggio o le innovazioni ecologiche;
 
 b.
 
-le norme dell’Unione europea.
+delle norme dell’Unione europea.
 
-3 Gli importatori e i costruttori possono costituirsi in raggruppamenti di emissioni. In
+3 Gli importatori e i costruttori possono costituirsi in raggruppamenti di emissioni. Il
 
-tal caso è calcolato l’obiettivo individuale per il parco auto del raggruppamento.
-4 Per gli importatori e i costruttori che importano o fabbricano meno di 50 auto-
+raggruppamento ha gli stessi diritti e obblighi del singolo importatore o costruttore.
+4
 
-mobili all’anno, l’obiettivo individuale è stabilito per ogni singola automobile in
-base al metodo di calcolo di cui al capoverso 1.
+641.71
+
+L sul CO2
+
+4 Se, dei veicoli che un importatore o un costruttore ha importato o fabbricato in
+
+Svizzera, sono messi in circolazione per la prima volta al massimo 49 automobili,
+rispettivamente al massimo cinque autofurgoni o trattori a sella leggeri, all’anno,
+l’obiettivo individuale è stabilito per ogni singolo veicolo in base al metodo di
+calcolo di cui al capoverso 1.
 Art. 12
 
 Calcolo dell’obiettivo individuale e delle emissioni medie di CO2
 
-1 Alla fine di ogni anno, l’Ufficio federale dell’energia calcola per ogni importatore,
+1 Alla fine di ogni anno, l’Ufficio federale dell’energia calcola per ogni importatore
 
-costruttore o raggruppamento di emissioni:
+o costruttore:
 a.
 
-l’obiettivo individuale di cui all’articolo 11 capoverso 1;
+l’obiettivo individuale;
 
 b.
 
-le emissioni medie di CO2 del parco auto corrispondente.
+le emissioni medie di CO2 del parco veicoli nuovi corrispondente.
 
 2 Il Consiglio federale stabilisce le informazioni che gli importatori o i costruttori di
 
-automobili che non dispongono dell’approvazione del tipo devono fornire per i
-calcoli di cui al capoverso 1. Se le informazioni non sono fornite entro il termine
-fissato, può stabilire che il calcolo di cui al capoverso 1 lettera b si basi su un livello
-di emissioni forfettario.
-3 Per gli anni 2013 e 2014, il calcolo delle emissioni medie di CO2 si basa sulle
+veicoli privi dell’approvazione del tipo devono fornire per i calcoli di cui al capoverso 1. Esso può stabilire che il calcolo di cui al capoverso 1 lettera b si basi su un
+livello di emissioni forfettario, nel caso in cui le informazioni non siano fornite entro
+il termine fissato.
+3 Il Consiglio federale può stabilire in quale misura nel calcolo di cui al capoverso 1
 
-seguenti quote del parco auto con le emissioni di CO2 più basse:
-a.
-
-per il 2013: 75 per cento;
-
-b.
-
-per il 2014: 80 per cento.
-
-4 Il Consiglio federale può stabilire in che misura le automobili con emissioni di
-
-CO2 molto basse siano da considerare in modo particolare nel calcolo di cui al
-capoverso 1 lettera b.
-
-4
-
-641.71
-
-Legge sul CO2
-
+lettera b si debba tenere conto in modo particolare delle automobili con emissioni di
+CO2 molto basse.
 Art. 13
 
 Sanzione in caso di superamento dell’obiettivo individuale
 
-1 Se le emissioni medie di CO2 del parco auto di un importatore, di un costruttore o
+1 Se le emissioni medie di CO2 del parco veicoli nuovi di un importatore o di un
 
-di un raggruppamento di emissioni superano l’obiettivo individuale, l’importatore, il
-costruttore o il raggruppamento versa alla Confederazione i seguenti importi per
-ogni automobile immatricolata per la prima volta durante l’anno civile corrispondente:
+costruttore superano l’obiettivo individuale, l’importatore o il costruttore versa alla
+Confederazione i seguenti importi per ogni veicolo messo in circolazione per la
+prima volta durante l’anno civile corrispondente:
 a.
 
-per gli anni 2013–2018:
-1. per il primo grammo di CO2/km in eccesso: 7.50 franchi,
-2. per il secondo grammo di CO2/km in eccesso: 22.50 franchi,
-3. per il terzo grammo di CO2/km in eccesso: 37.50 franchi,
-4. per il quarto e ogni ulteriore grammo di CO2/km in eccesso:
-142.50 franchi;
+per gli anni 2017–2018:
+1. per il primo grammo di CO2/km in eccesso: tra 5.00 e 8.00 franchi,
+2. per il secondo grammo di CO2/km in eccesso: tra 15.00 e 24.00 franchi,
+3. per il terzo grammo di CO2/km in eccesso: tra 25.00 e 40.00 franchi,
+4. per il quarto e ogni ulteriore grammo di CO2/km in eccesso: tra 95.00 e
+152.00 franchi;
 
 b.
 
-a partire dal 1° gennaio 2019, per ogni grammo di CO2/km in eccesso:
-142.50 franchi.
+a partire dal 1° gennaio 2019, per ogni grammo di CO2/km in eccesso: tra
+95.00 e 152.00 franchi.
 
-2 Per gli importatori e i costruttori che importano o fabbricano meno di 50 auto-
+2 Gli importi secondo il capoverso 1 sono definiti ogni anno. Il Consiglio federale
 
-mobili all’anno, gli importi di cui al capoverso 1 sono applicabili a ogni singola
-automobile. Per gli anni 2013 e 2014, gli importi sono moltiplicati per le percentuali
-di cui all’articolo 12 capoverso 3.
-3 I membri dei raggruppamenti di emissioni rispondono in solido.
-4 Per il rimanente, gli articoli 10 e 11 della legge federale del 21 giugno 19964
+disciplina il metodo per definirli. Al riguardo si fonda sugli importi vigenti nell’Unione europea e sul tasso di cambio. Gli importi sono calcolati e pubblicati dal
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni prima dell’inizio del corrispondente anno.
+3 Per gli importatori e i costruttori di cui all’articolo 11 capoverso 4 gli importi di cui
 
-sull’imposizione degli oli minerali si applicano per analogia.
-5 Nel caso in cui la sanzione fosse stabilita in base alle emissioni di CO2 della singo-
-
-la automobile, il Consiglio federale può prevedere l’obbligo di indicare nella documentazione di vendita delle automobili l’importo da pagare conformemente ai
-capoversi 1 e 2.
-
-Capitolo 3: Pozzi di carbonio
-Art. 14
-Il legno utilizzato come materiale edile può essere computato quale pozzo di carbonio.
-
-4
-
-RS 641.61
-
-5
+ai capoversi 1 e 2 si applicano a ogni singolo veicolo le cui emissioni di CO2 superano l’obiettivo individuale. Qualora, per effetto di determinate disposizioni emanate
+secondo l’articolo 10a, gli importatori e i costruttori di cui all’articolo 11 capo5
 
 641.71
 
 Imposte
+
+verso 4 risultino penalizzati rispetto agli altri importatori e costruttori a causa delle
+norme speciali per la definizione dell’obiettivo ad essi applicabili, il Consiglio
+federale può attenuare la sanzione.
+4 I membri dei raggruppamenti di emissioni rispondono in solido.
+5 Per il rimanente, gli articoli 10 e 11 della legge federale del 21 giugno 19966
+
+sull’imposizione degli oli minerali si applicano per analogia.
+6 Il Consiglio federale può prevedere l’obbligo di indicare nella documentazione di
+
+vendita dei veicoli l’importo da pagare conformemente ai capoversi 1–3 nel caso in
+cui la sanzione fosse stabilita in base alle emissioni di CO2 del singolo veicolo.
+
+Capitolo 3: Pozzi di carbonio
+Art. 14
+Il legno utilizzato come materiale edile può essere computato quale pozzo di carbonio.
 
 Capitolo 4: Scambio di quote di emissioni e compensazione
 Sezione 1: Sistema di scambio di quote di emissioni
@@ -337,6 +367,10 @@ delle normative internazionali paragonabili.
 
 3 Il Consiglio federale designa i settori economici e al riguardo considera:
 
+6
+
+6
+
 a.
 
 come interagiscono l’aggravio dovuto alla tassa sul CO2 e il valore aggiunto
@@ -346,6 +380,12 @@ b.
 
 in che misura la tassa sul CO2 pregiudica la competitività internazionale del
 settore economico in questione.
+
+RS 641.61
+
+641.71
+
+L sul CO2
 
 Art. 16
 
@@ -379,13 +419,6 @@ disponibili ogni anno fino al 2020. Al riguardo tiene conto dell’obiettivo di 
 2 Il Consiglio federale riserva ogni anno una quantità adeguata di diritti di emissione
 
 ai nuovi operatori del mercato.
-
-6
-
-641.71
-
-Legge sul CO2
-
 Art. 19
 
 Assegnazione di diritti di emissione
@@ -415,6 +448,12 @@ delle emissioni.
 2 I diritti di emissione o i certificati di riduzione delle emissioni mancanti devono
 
 essere consegnati alla Confederazione l’anno successivo.
+
+7
+
+641.71
+
+Imposte
 
 Sezione 2: Compensazione per le centrali termiche a combustibili fossili
 Art. 22
@@ -447,16 +486,11 @@ a.
 
 sono concepiti essenzialmente per produrre corrente elettrica; o
 
-b.
+b.7
 
-sono concepiti essenzialmente per produrre calore e hanno una potenza
-complessiva superiore a 100 megawatt.
-7
+sono concepiti essenzialmente per produrre calore e hanno una potenza termica superiore a 125 megawatt.
 
-641.71
 Art. 23
-
-Imposte
 
 Contratto di compensazione
 
@@ -482,6 +516,17 @@ Esenzione dalla tassa sul CO2
 
 Alle centrali viene restituita la tassa sul CO2 applicata ai combustibili.
 
+7
+
+8
+
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+
+641.71
+
+L sul CO2
+
 Sezione 3: Compensazione per i carburanti
 Art. 26
 
@@ -489,7 +534,7 @@ Principio
 
 1 Chiunque immette carburanti in consumo conformemente alla legge federale del
 
-21 giugno 19965 sull’imposizione degli oli minerali deve compensare una parte delle
+21 giugno 19968 sull’imposizione degli oli minerali deve compensare una parte delle
 emissioni di CO2 derivanti dall’utilizzazione energetica dei carburanti.
 2 Dopo aver sentito il settore interessato, il Consiglio federale fissa l’aliquota di
 
@@ -505,20 +550,8 @@ Art. 27
 Obbligo di compensazione
 
 Sottostanno all’obbligo di compensazione le persone assoggettate all’obbligo di
-pagare l’imposta secondo la legge federale del 21 giugno 19966 sull’imposizione
+pagare l’imposta secondo la legge federale del 21 giugno 19969 sull’imposizione
 degli oli minerali. Tali persone possono costituirsi in raggruppamenti di compensazione.
-
-5
-6
-
-8
-
-RS 641.61
-RS 641.61
-
-641.71
-
-Legge sul CO2
 
 Art. 28
 
@@ -532,6 +565,7 @@ Confederazione un importo di 160 franchi per tonnellata di CO2 non compensata.
 Confederazione l’anno successivo.
 
 Capitolo 5: Tassa sul CO2
+Sezione 1: Riscossione della tassa10
 Art. 29
 
 Tassa sul CO2 applicata ai combustibili
@@ -539,6 +573,21 @@ Tassa sul CO2 applicata ai combustibili
 1 La Confederazione riscuote una tassa sul CO2 sulla produzione, l’estrazione e l’im-
 
 portazione di combustibili.
+
+8
+9
+10
+
+RS 641.61
+RS 641.61
+Introdotto dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+
+9
+
+641.71
+
+Imposte
 
 2 L’aliquota della tassa ammonta a 36 franchi per tonnellata di CO2. Il Consiglio
 
@@ -553,33 +602,25 @@ a.
 
 alla tassa sul carbone: le persone assoggettate all’obbligo di dichiarazione
 all’atto dell’importazione conformemente alla legge federale del 18 marzo
-20057 sulle dogane, nonché gli estrattori e i produttori in Svizzera;
+200511 sulle dogane, nonché gli estrattori e i produttori in Svizzera;
 
 b.
 
 alla tassa sugli altri agenti energetici fossili: le persone assoggettate all’obbligo di pagare l’imposta conformemente alla legge federale del 21 giugno
-19968 sull’imposizione degli oli minerali.
+199612 sull’imposizione degli oli minerali.
 
+Sezione 2:
+Restituzione della tassa sul CO2 alle imprese che si impegnano a
+ridurre le emissioni di gas serra13
 Art. 31
 
-Restituzione della tassa sul CO2
+Impegno a ridurre le emissioni di gas serra14
 
-1 Viene restituita su richiesta:
+1 Alle imprese di determinati settori economici la tassa sul CO2 è restituita, su richie-
 
-a.
-
-la tassa sul CO2 applicata ai combustibili e ai carburanti, a chi può dimostrare di non aver utilizzato i combustibili o i carburanti a scopo energetico;
-
-b.
-
-la tassa sul CO2 applicata ai combustibili, alle imprese di determinati settori
-economici, a condizione che si impegnino nei confronti della Confederazione a ridurre le emissioni di gas serra in una determinata misura entro il
-2020, presentando ogni anno un rapporto in materia.
-
+sta, a condizione che si impegnino nei confronti della Confederazione a ridurre le
+emissioni di gas serra in una determinata misura entro il 2020 (impegno di riduzione) e a presentare ogni anno un rapporto in merito.15
 2 Il Consiglio federale designa i settori economici e al riguardo considera:
-
-7
-8
 
 a.
 
@@ -591,18 +632,17 @@ b.
 in che misura la tassa sul CO2 pregiudica la competitività internazionale del
 settore economico in questione.
 
-RS 631.0
-RS 641.61
+3 La portata dell’impegno di riduzione si basa in particolare:16
 
-9
+11
+12
+13
+14
+15
+16
 
-641.71
+10
 
-Imposte
-
-3 La portata dell’impegno di riduzione delle emissioni di gas serra si basa in parti-
-
-colare:
 a.
 
 sulla media delle emissioni di gas serra ammesse nel periodo 2008–2012;
@@ -611,9 +651,24 @@ b.
 
 sull’obiettivo di riduzione di cui all’articolo 3.
 
+RS 631.0
+RS 641.61
+Introdotto dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+
+641.71
+
+L sul CO2
+
 4 Il Consiglio federale stabilisce in che misura le imprese possono adempiere il loro
 
-impegno mediante la consegna di certificati di riduzione delle emissioni.
+impegno di riduzione mediante la consegna di certificati di riduzione delle emissioni.17
 5 Su domanda di un’impresa, la Confederazione può tenere conto anche delle riduzi-
 
 oni di emissioni realizzate al di fuori dei propri impianti di produzione grazie a
@@ -621,68 +676,198 @@ miglioramenti dei prodotti.
 6 Il Consiglio federale può escludere la restituzione se essa comporta un onere
 
 sproporzionato rispetto al suo importo.
+Art. 31a18
+
+Imprese che gestiscono impianti di cogenerazione e hanno preso
+un impegno di riduzione
+
+1 L’impegno di riduzione viene adeguato, su richiesta, per le imprese che:
+
+a.
+
+gestiscono un impianto di cogenerazione che adempie le esigenze di cui
+all’articolo 32a; e
+
+b.
+
+rispetto all’anno di riferimento 2012 producono una quantità supplementare
+di elettricità definita dal Consiglio federale, che viene impiegata al di fuori
+dell’impresa.
+
+2 Il 40 per cento della tassa sul CO2 applicata ai combustibili impiegati comprovata-
+
+mente per la produzione dell’elettricità di cui al capoverso 1 è restituito soltanto se
+l’impresa prova alla Confederazione di aver utilizzato una somma corrispondente
+per misure volte ad aumentare la propria efficienza energetica o l’efficienza energetica di imprese o impianti che prelevano elettricità o calore dall’impianto di cogenerazione.
+
+3 Il Consiglio federale disciplina i dettagli, in particolare:
+
+a.
+
+le misure di efficienza energetica che danno diritto alla restituzione;
+
+b.
+
+il periodo nel quale le misure di efficienza energetica devono essere prese; e
+
+c.
+
+la presentazione dei rapporti.
+
+4 I proventi della tassa che non possono essere restituiti per mancato adempimento
+
+delle condizioni di cui al capoverso 2 sono distribuiti alla popolazione e all’economia conformemente all’articolo 36.
 Art. 32
 
 Sanzione in caso di non rispetto dell’impegno assunto
 
-1 Le imprese di cui all’articolo 31 capoverso 1 lettera b che non rispettano l’impegno
+1 Le imprese di cui all’articolo 31 che non rispettano l’impegno preso nei confronti
 
-assunto nei confronti della Confederazione versano a quest’ultima un importo di
-125 franchi per tonnellata di CO2eq emessa in eccesso.
+della Confederazione versano a quest’ultima un importo di 125 franchi per tonnellata di CO2eq emessa in eccesso.19
+
+17
+18
+19
+
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Introdotto dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+
+11
+
+641.71
+
+Imposte
+
 2 Per le tonnellate di CO2eq emesse in eccesso i corrispondenti certificati di riduzione delle emissioni devono essere consegnati alla Confederazione l’anno successivo.
 
+Sezione 3:20
+Restituzione della tassa sul CO2 ai gestori di impianti di cogenerazione
+che non partecipano al SSQE né hanno preso un impegno di riduzione
+Art. 32a
+
+Gestori di impianti di cogenerazione aventi diritto alla restituzione
+
+1 Ai gestori di impianti di cogenerazione che non partecipano al SSQE né hanno
+
+preso un impegno di riduzione, la tassa sul CO2 è in parte restituita conformemente
+all’articolo 32b se l’impianto:
+a.
+
+è concepito essenzialmente per produrre calore;
+
+b.
+
+adempie le esigenze minime di carattere energetico, ecologico o di altro tipo.
+
+2 Il Consiglio federale stabilisce i limiti di potenza e definisce le esigenze minime.
+
+Art. 32b
+
+Entità e condizioni della restituzione parziale
+
+1 Su richiesta è restituito in ogni caso il 60 per cento della tassa sul CO2 applicata ai
+
+combustibili impiegati comprovatamente per la produzione di elettricità.
+
+2 Il restante 40 per cento è restituito soltanto se il gestore prova alla Confederazione
+
+di aver utilizzato una somma corrispondente per misure volte ad aumentare la propria efficienza energetica o l’efficienza energetica di imprese o impianti che prelevano elettricità o calore dall’impianto di cogenerazione.
+3 Il Consiglio federale disciplina i dettagli analogamente a quanto previsto dall’arti-
+
+colo 31a capoverso 3. Per i proventi della tassa che non possono essere restituiti si
+applica l’articolo 31a capoverso 4.
+
+Sezione 4:21
+Restituzione della tassa sul CO2 in caso di utilizzo a scopo non
+energetico
+Art. 32c
+A chi può provare di aver utilizzato i combustibili a scopo non energetico la tassa sul
+CO2 applicata a detti combustibili è restituita su richiesta.
+
+20
+21
+
+12
+
+Introdotta dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Introdotta dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+
+641.71
+
+L sul CO2
+
+Sezione 5: Procedura22
 Art. 33
 
-Procedura
+...23
 
 1 Alla riscossione e alla restituzione della tassa sul CO2 si applicano le disposizioni
-
 procedurali della legislazione sull’imposizione degli oli minerali. È fatto salvo il
 capoverso 2.
 2 All’importazione e all’esportazione di carbone si applicano le disposizioni procedurali della legislazione doganale.
 
 Capitolo 6: Utilizzazione dei proventi
-Art. 34
+Art. 3424
 
 Riduzione delle emissioni di CO2 degli edifici
 
-1 Un terzo dei proventi della tassa sul CO2, ma al massimo 300 milioni di franchi
+1 Un terzo dei proventi della tassa sul CO2, ma al massimo 450 milioni di franchi
 
-all’anno, sono utilizzati per provvedimenti di riduzione delle emissioni di CO2 degli
-edifici. Entro tale limite la Confederazione accorda ai Cantoni aiuti finanziari globali
-per:
+all’anno, sono utilizzati per provvedimenti di riduzione a lungo termine delle emissioni di CO2 degli edifici, compresa la diminuzione del consumo di elettricità nei sei
+mesi invernali. A tal fine, la Confederazione accorda ai Cantoni contributi globali
+per i provvedimenti di cui agli articoli 47, 48 e 50 della legge federale del 30 settembre 201625 sull’energia (LEne).
+2 Per ridurre a lungo termine le emissioni di CO2 degli edifici, la Confederazione
 
-10
+sostiene i progetti per l’impiego diretto della geotermia per la produzione di calore.
+Vi destina una piccola parte delle risorse di cui al capoverso 1, ma al massimo
+30 milioni di franchi. Il Consiglio federale stabilisce i criteri e le modalità del sostegno nonché l’importo annuo massimo degli aiuti finanziari.
+
+3 I contributi globali sono versati conformemente all’articolo 52 LEne tenuto conto
+
+delle seguenti particolarità:
+
+22
+23
+24
+25
 
 a.
 
-il risanamento energetico di edifici riscaldati esistenti;
+a complemento delle condizioni di cui all’articolo 52 LEne i contributi globali sono versati unicamente ai Cantoni che hanno adottato programmi per
+incentivare il risanamento energetico dell’involucro degli edifici e delle loro
+installazioni tecniche nonché la sostituzione di riscaldamenti elettrici a resistenza o di riscaldamenti a nafta esistenti e ne garantiscono un’attuazione
+armonizzata;
 
 b.
 
-la promozione delle energie rinnovabili, del recupero del calore residuo e
-della tecnica degli edifici per un importo massimo pari a un terzo dei proventi annuali a destinazione vincolata della tassa.
+in deroga all’articolo 52 capoverso 1 LEne i contributi globali sono suddivisi
+in un contributo di base pro capite e in un contributo complementare. Il contributo di base pro capite ammonta al massimo al 30 per cento delle risorse
+disponibili. Il contributo complementare non può essere superiore al doppio
+
+Introdotto dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen.
+2018 (RU 2017 6839; FF 2013 6489).
+Abrogata dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, con effetto dal 1° gen.
+2018 (RU 2017 6839; FF 2013 6489).
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+RS 730.0
+
+13
 
 641.71
 
-Legge sul CO2
+Imposte
 
-2 La Confederazione accorda aiuti finanziari:
+del credito annuo autorizzato dal Cantone per la realizzazione del suo programma.
+4 Se non sono impiegate, le risorse a disposizione di cui al capoverso 1 sono distri-
 
-a.
-
-per i provvedimenti di cui al capoverso 1 lettera a: sulla base di un accordo
-programmatico con i Cantoni che garantiscono un’attuazione armonizzata;
-
-b.
-
-per i provvedimenti di cui al capoverso 1 lettera b: nell’ambito di contributi
-globali secondo l’articolo 15 della legge del 26 giugno 19989 sull’energia.
-
-3 L’importo degli aiuti finanziari dipende dall’efficacia dei provvedimenti.
-4 Gli aiuti finanziari sono accordati ai Cantoni sino alla fine del 2019. Nel 2015 il
-
-Consiglio federale riferisce all’Assemblea federale sull’efficacia degli aiuti finanziari.
+buite alla popolazione e all’economia conformemente all’articolo 36.
 Art. 35
 
 Promozione delle tecnologie atte a ridurre i gas serra
@@ -690,9 +875,9 @@ Promozione delle tecnologie atte a ridurre i gas serra
 1 Un importo annuo massimo di 25 milioni di franchi dei proventi della tassa sul
 
 CO2 è versato al fondo di tecnologia per il finanziamento di fideiussioni.
-2 Il fondo di tecnologia di cui al capoverso 1 è amministrato dal Dipartimento fede-
+2 Il fondo di tecnologia di cui al capoverso 1 è amministrato dal Dipartimento feder-
 
-rale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni.
+ale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni.
 3 Con i mezzi del fondo di tecnologia la Confederazione fornisce la garanzia per
 
 mutui alle imprese se queste ultime li utilizzano per sviluppare e commercializzare
@@ -725,24 +910,28 @@ sone fisiche. Il Consiglio federale disciplina le modalità e la procedura di di
 contro adeguato indennizzo.
 3 La quota spettante all’economia è versata ai datori di lavoro in funzione della
 
-massa salariale determinante dei dipendenti (art. 5 della LF del 20 dic. 194610 sull’assicurazione per la vecchiaia e per i superstiti) per il tramite delle casse di compensazione AVS. Queste ultime vengono adeguatamente indennizzate.
-
-9
-10
-
-RS 730.0
-RS 831.10
-
-11
-
-641.71
-Art. 37
-
-Imposte
+massa salariale determinante dei dipendenti (art. 5 della LF del 20 dic. 194626 sull’assicurazione per la vecchiaia e per i superstiti) per il tramite delle casse di compensazione AVS. Queste ultime vengono adeguatamente indennizzate.
+Art. 3727
 
 Versamento dei proventi della sanzione
 
-I proventi della sanzione di cui all’articolo 13 sono versati al fondo infrastrutturale.
+I proventi della sanzione di cui all’articolo 13 sono versati al fondo per le strade
+nazionali e il traffico d’agglomerato.
+
+26
+27
+
+14
+
+RS 831.10
+Nuovo testo giusta il n. II 2 dell’all alla LF del 30 set. 2016 concernente il Fondo per le
+strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+
+641.71
+
+L sul CO2
+
 Art. 38
 
 Calcolo dei proventi
@@ -794,12 +983,6 @@ perfezionamento delle persone incaricate di compiti previsti dalla presente legg
 
 della protezione del clima e prestano consulenza ai Comuni, alle imprese e ai consumatori sui provvedimenti atti a ridurre le emissioni di CO2.
 
-12
-
-641.71
-
-Legge sul CO2
-
 Capitolo 8: Disposizioni penali
 Art. 42
 
@@ -810,6 +993,13 @@ Sottrazione della tassa sul CO2
 segnatamente sottrae la tassa o ottiene illecitamente un’esenzione, un abbuono o una
 restituzione della tassa, è punito con la multa sino al triplo del valore del profitto
 illecito.
+
+15
+
+641.71
+
+Imposte
+
 2 Il tentativo e la complicità sono punibili.
 3 Chiunque, per negligenza, ottiene per sé stesso o per terzi un profitto fiscale ille-
 
@@ -855,31 +1045,39 @@ chi o sino al valore della tassa messa in pericolo, per quanto tale importo sia 
 elevato.
 Art. 44
 
-False dichiarazioni sulle automobili
+False dichiarazioni sui veicoli 28
 
 1 Chi fornisce intenzionalmente false dichiarazioni per i calcoli di cui all’articolo 12
 
 è punito con una multa fino a 30 000 franchi.
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
-13
-
-641.71
 Art. 45
-
-Imposte
 
 Rapporto con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del
 
-22 marzo 197411 sul diritto penale amministrativo.
+22 marzo 197429 sul diritto penale amministrativo.
 2 L’Amministrazione federale delle dogane è l’autorità competente per il perse-
 
 guimento e il giudizio delle infrazioni.
 3 Se il fatto costituisce contemporaneamente un’infrazione secondo gli articoli 42 o
 
 43 e un’infrazione alla legislazione doganale o ad altri atti normativi federali in
+28
+29
+
+16
+
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+RS 313.0
+
+641.71
+
+L sul CO2
+
 materia di tasse il cui perseguimento spetta all’Amministrazione federale delle
 dogane, è inflitta la pena prevista per l’infrazione più grave, aumentata in misura
 adeguata.
@@ -889,12 +1087,12 @@ Art. 46
 
 Diritto previgente: abrogazione
 
-La legge dell’8 ottobre 199912 sul CO2 è abrogata.
+La legge dell’8 ottobre 199930 sul CO2 è abrogata.
 Art. 47
 
 Modifica del diritto vigente
 
-…13
+…31
 Art. 48
 
 Trasferimento dei diritti di emissione e dei certificati di riduzione
@@ -914,29 +1112,47 @@ Disposizione transitoria per la riscossione e la restituzione della tassa
 sul CO2 e per la distribuzione dei proventi
 
 1 La tassa sul CO2 sugli agenti energetici fossili immessi in libera pratica e in libero
-
 consumo prima dell’entrata in vigore della presente legge viene riscossa o restituita
 secondo il diritto anteriore.
-
 2 I proventi della tassa sul CO2 riscossi prima dell’entrata in vigore della presente
 
 legge vengono distribuiti alla popolazione e all’economia secondo il diritto anteriore.
+Art. 49a32
 
-11
-12
-13
+Disposizioni transitorie della modifica del 30 settembre 2016
 
-14
+1 Per quanto riguarda gli autofurgoni e i trattori a sella leggeri, l’obbligo di presen-
 
-RS 313.0
+tare rapporto secondo l’articolo 10b capoverso 1 decorre dal 2019.
+2I
+
+proventi vincolati della tassa sul CO2 di cui all’articolo 34 nel tenore del
+23 dicembre 201133 riscossa, ma non impiegata, fino all’entrata in vigore della
+modifica del 30 settembre 2016, sono impiegati conformemente al nuovo diritto.
+
+30
+31
+32
+33
+
 [RU 2000 979, 2007 1411 all. n. 10, 2009 5043 art. 10, 2010 951, 2011 13,
 2012 351]
 La mod. può essere consultata alla RU 2012 6989.
+Introdotto dal n. II 2 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+RU 2012 6989
+
+17
 
 641.71
 
-Legge sul CO2
+Imposte
 
+3 I proventi vincolati di cui all’articolo 34 realizzati nel 2017 possono essere impie-
+
+gati, fino a un importo di 100 milioni di franchi, nell’ambito dell’articolo 34 capoverso 3 lettera a nel tenore del 23 dicembre 2011. Ai Cantoni possono inoltre essere
+rimborsati i costi di esecuzione che essi devono sostenere a causa della sostituzione
+anticipata degli accordi programmatici per mezzo di contributi globali.
 Art. 50
 
 Referendum ed entrata in vigore
@@ -944,16 +1160,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 201314
+Data dell’entrata in vigore: 1° gennaio 201334
 
-14
+34
+
+18
 
 DCF del 30 nov. 2012.
-
-15
-
-641.71
-
-16
-
-Imposte
