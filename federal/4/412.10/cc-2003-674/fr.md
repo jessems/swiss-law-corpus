@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.10
 
 (LFPr)
-du 13 décembre 2002 (Etat le 1er janvier 2017)
+du 13 décembre 2002 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 63 de la Constitution1,
@@ -1189,16 +1189,18 @@ public (art. 55);
 
 c.
 
-à des tiers pour la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs et pour soutenir des filières de formation dans les écoles supérieures (art. 56).
+à des tiers pour la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs et pour soutenir des filières de formation dans les écoles supérieures (art. 56);
 
 RS 837.0
 
 17
 
 412.10
-Art. 53
 
 Formation professionnelle
+
+d.17 aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 56a).
+Art. 53
 
 Forfaits versés aux cantons
 
@@ -1207,14 +1209,14 @@ Forfaits versés aux cantons
 de personnes effectuant une formation professionnelle initiale. Ils tiennent compte
 en outre, de manière appropriée, du volume et du genre de l’offre de formation
 initiale et de formation professionnelle supérieure. Le Conseil fédéral peut retenir
-des critères supplémentaires.17
+des critères supplémentaires.18
 2 Les forfaits sont versés aux cantons pour:
 
 a.
 
 l’offre:
 1. d’encadrement individuel spécialisé destiné aux personnes engagées
-dans une formation professionnelle initiale18 de deux ans (art. 18, al. 2),
+dans une formation professionnelle initiale19 de deux ans (art. 18, al. 2),
 2. de mesures préparant à la formation professionnelle initiale (art. 12),
 3. d’écoles professionnelles (art. 21),
 4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
@@ -1239,16 +1241,28 @@ professionnelle et de développement de la qualité
 Les subventions visées à l’art. 4, al. 1, en faveur des projets de développement de la
 formation professionnelle et à l’art. 8, al. 2, en faveur des projets de développement
 de la qualité sont limitées dans le temps.
+
+17
+18
+19
+
+18
+
+Introduite par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018
+(RO 2017 5143; FF 2016 2917).
+Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
+
+Formation professionnelle. LF
+
 Art. 55
+
+412.10
 
 Subventions en faveur de prestations particulières d’intérêt public
 
 1 Par prestations particulières d’intérêt public, on entend notamment:
-
-17
-18
-
-18
 
 a.
 
@@ -1259,14 +1273,6 @@ des fins professionnelles des personnes handicapées (art. 3, let. c);
 b.
 
 l’information et la documentation (art. 5, let. a);
-
-Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
-
-Formation professionnelle. LF
-
-412.10
 
 c.
 
@@ -1318,7 +1324,92 @@ supérieures
 
 La Confédération peut soutenir par des subventions la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs; elle peut également soutenir des filières de formation dans les écoles supérieures, offertes par des
 organisations du monde du travail.
+
+19
+
+412.10
+
+Formation professionnelle
+
+Art. 56a20
+
+Subventions aux personnes ayant suivi des cours préparatoires
+
+1 La Confédération peut verser des subventions aux personnes ayant suivi des cours
+
+préparatoires aux examens professionnels fédéraux et aux examens professionnels
+fédéraux supérieurs (art. 28).
+2 Ces subventions couvrent 50 % au plus des frais de cours pris en considération.
+3 Le Conseil fédéral détermine les conditions du droit aux subventions, le taux des
+subventions et les frais de cours pris en considération.
+4 Suite à une demande, la Confédération peut verser des subventions partielles aux
+
+personnes qui suivent des cours préparatoires aux examens professionnels fédéraux
+ou aux examens professionnels fédéraux supérieurs. Le Conseil fédéral règle les
+détails.
+Art. 56b21
+
+Système d’information
+
+1 Le SEFRI gère un système d’information afin de contrôler le versement des sub-
+
+ventions visées à l’art. 56a et d’établir et d’analyser des statistiques à ce sujet.
+2 Il traite les données suivantes dans le système d’information:
+
+a.
+
+les données permettant d’identifier les bénéficiaires des subventions visés à
+l’art. 56a, al. 1 et 4;
+
+b.
+
+les données permettant d’identifier les personnes ayant passé des examens
+professionnels fédéraux et des examens professionnels fédéraux supérieurs
+au sens de l’art. 28;
+
+c.
+
+le numéro AVS des personnes visées aux let. a et b, conformément à
+l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
+survivants22;
+
+d.
+
+les données relatives à la subvention reçue en vertu de l’art. 56a, al. 1 et 4;
+
+e.
+
+les données relatives aux cours préparatoires qui ont été suivis;
+
+f.
+
+les données relatives aux examens professionnels fédéraux et aux examens
+professionnels fédéraux supérieurs qui ont été passés.
+
+3 Le Conseil fédéral édicte des dispositions sur l’organisation et l’exploitation du
+
+système d’information ainsi que sur la sécurité, la durée de conservation et l’effacement des données.
+4 Il peut confier à des tiers la gestion du système d’information et le traitement des
+
+données.
+
+20
+21
+22
+
+20
+
+Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018
+(RO 2017 5143; FF 2016 2917).
+Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018
+(RO 2017 5143; FF 2016 2917).
+RS 831.10
+
+Formation professionnelle. LF
+
 Art. 57
+
+412.10
 
 Conditions et charges
 
@@ -1339,13 +1430,6 @@ inclut des mesures permettant d’assurer le développement de la qualité.
 2 Le Conseil fédéral peut prévoir d’autres conditions et charges. Il règle le calcul des
 
 subventions.
-
-19
-
-412.10
-
-Formation professionnelle
-
 Art. 58
 
 Réduction et refus de subventions
@@ -1353,30 +1437,43 @@ Réduction et refus de subventions
 La Confédération réduit le montant des subventions allouées ou refuse d’en allouer
 de nouvelles si le bénéficiaire néglige gravement de s’acquitter des tâches qui lui
 incombent en vertu de la présente loi ou enfreint gravement ses obligations.
-Art. 59
+Art. 5923
 
 Financement et participation de la Confédération
 
-1 L’Assemblée fédérale approuve pour chaque période de subventionnement pluri-
+1 L’Assemblée fédérale approuve pour chaque période de subventionnement plu-
 
-annuelle, par un arrêté simple:
+riannuelle, par voie d’arrêté fédéral simple:
 a.
 
-le plafond des dépenses accordées pour les forfaits versés aux cantons en
-vertu de l’art. 53;
+le plafond des dépenses pour:
+1. les forfaits versés aux cantons en vertu de l’art. 53,
+2. les subventions destinées à la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs ainsi qu’aux
+filières de formation des écoles supérieures en vertu de l’art. 56,
+3. les subventions versées en vertu de l’art. 56a aux personnes ayant suivi
+des cours préparatoires;
 
 b.
 
-le crédit d’engagement des subventions destinées aux projets visés à
-l’art. 54, aux prestations particulières d’intérêt public visées à l’art. 55, à la
-tenue des examens professionnels fédéraux et des examens professionnels
-fédéraux supérieurs ainsi qu’aux filières de formation des écoles supérieures,
-visés à l’art. 56.
+le crédit d’engagement pour:
+1. les subventions visées à l’art. 54 en faveur de projets de développement
+de la formation professionnelle et de développement de la qualité,
+2. les subventions visées à l’art. 55 en faveur de prestations particulières
+d’intérêt public.
 
-2 La participation de la Confédération équivaut environ au quart du montant des
+2 La participation de la Confédération équivaut à une valeur indicative correspondant au quart du montant des dépenses affectées par les pouvoirs publics à la formation professionnelle en vertu de la présente loi. La Confédération attribue un montant correspondant à 10 % au plus de cette participation à des projets et prestations
+conformément aux art. 54 et 55.
 
-dépenses affectées par les pouvoirs publics à la formation professionnelle en application de la présente loi. La Confédération attribue un montant correspondant à
-10 % de cette participation à des projets et prestations prévus aux art. 54 et 55.
+23
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2016, en vigueur depuis le
+1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+
+21
+
+412.10
+
+Formation professionnelle
 
 Section 2
 
@@ -1389,25 +1486,12 @@ créer et alimenter leurs propres fonds pour encourager la formation professionn
 2 Elles définissent les buts de leur fonds en faveur de la formation professionnelle.
 
 Elles doivent notamment soutenir les entreprises de leur branche pour développer la
-formation spécifique à leur domaine.19
+formation spécifique à leur domaine.24
 3 Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la par-
 
 ticipation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le
-champ d’application de la convention collective de travail20 est applicable par analogie.
+champ d’application de la convention collective de travail25 est applicable par analogie.
 4 Le Conseil fédéral peut prendre la mesure prévue à l’al. 3 à condition:
-
-19
-20
-
-20
-
-Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 20 juin 2014 sur la
-formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-RS 221.215.311
-
-Formation professionnelle. LF
-
-412.10
 
 a.
 
@@ -1441,8 +1525,21 @@ la formation professionnelle qui a été déclaré obligatoire.
 SEFRI exerce la surveillance des fonds qui ont été déclarés obligatoires.
 L’ordonnance règle les modalités de la comptabilité et de la révision.
 
+24
+25
+
+22
+
+Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 20 juin 2014 sur la
+formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+RS 221.215.311
+
+Formation professionnelle. LF
+
 Chapitre 9
 Section 1
+
+412.10
 
 Voies de droit, dispositions pénales, exécution
 Voies de droit
@@ -1455,25 +1552,12 @@ a.
 une autorité cantonale désignée par le canton, pour les décisions prises par
 les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
 
-b.21 le SEFRI, pour les autres décisions prises par des organisations extérieures à
+b.26 le SEFRI, pour les autres décisions prises par des organisations extérieures à
 l’administration fédérale.
-c. et d. …22
+c. et d. …27
 2 Au surplus la procédure est régie par les dispositions générales du droit de la pro-
 
 cédure administrative fédérale.
-
-21
-22
-
-Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-
-21
-
-412.10
-
-Formation professionnelle
 
 Section 2
 
@@ -1513,12 +1597,26 @@ suivi avec succès une procédure de qualification équivalente.
 
 2 Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concur-
 
-rence déloyale23 sont réservées.
+rence déloyale28 sont réservées.
 Art. 64
 
 Poursuite pénale
 
 La poursuite pénale incombe aux cantons.
+26
+27
+28
+
+Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+RS 241
+
+23
+
+412.10
+
+Formation professionnelle
 
 Section 3
 
@@ -1551,22 +1649,12 @@ Art. 66
 Cantons
 
 Dans la mesure où elle n’appartient pas à la Confédération, l’exécution de la présente loi incombe aux cantons.
-23
-
-22
-
-RS 241
-
-Formation professionnelle. LF
-
 Art. 67
-
-412.10
 
 Tâches confiées à des tiers
 
 La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des
-émoluments pour les décisions et services rendus.24
+émoluments pour les décisions et services rendus.29
 Art. 68
 
 Reconnaissance des diplômes et des certificats étrangers;
@@ -1589,9 +1677,21 @@ nelle.
 
 tion, les cantons, les organisations du monde du travail et les milieux scientifiques.
 Les cantons peuvent proposer trois membres.
+
+29
+
+24
+
+Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
+(RO 2005 4635; FF 2004 117).
+
+Formation professionnelle. LF
+
+412.10
+
 3 La commission est dirigée par le secrétaire d’Etat à la formation, à la recherche et à
 
-l’innovation25.
+l’innovation30.
 4 Le SEFRI assure le secrétariat de la commission.
 
 Art. 70
@@ -1601,10 +1701,6 @@ Tâches de la Commission fédérale de la formation professionnelle
 1 La Commission fédérale de la formation professionnelle est chargée des tâches
 
 suivantes:
-
-24
-25
-
 a.
 
 elle conseille les autorités fédérales sur les questions générales relevant de la
@@ -1619,16 +1715,6 @@ domaine de la formation professionnelle visées à l’art. 56 ainsi que les pro
 dans le domaine de la formation professionnelle et de la formation continue
 à des fins professionnelles visées à l’art. 48, al. 2, let. b.
 
-Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
-(RO 2005 4635; FF 2004 117).
-Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-
-23
-
-412.10
-
-Formation professionnelle
-
 2 Elle peut émettre des propositions de sa propre initiative et fournir des recomman-
 
 dations à l’intention des autorités octroyant des subventions au sujet des projets à
@@ -1637,7 +1723,7 @@ Art. 71
 
 Commission fédérale de la maturité professionnelle
 
-Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.26 Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
+Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.31 Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
 
 Chapitre 10 Dispositions finales
 Art. 72
@@ -1654,6 +1740,19 @@ Dispositions transitoires
 professionnelle doivent être remplacées ou adaptées dans le délai de cinq ans à
 compter de la date d’entrée en vigueur de la présente loi.
 2 Les titres protégés acquis selon l’ancien droit restent protégés.
+30
+31
+
+Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5227).
+
+25
+
+412.10
+
+Formation professionnelle
+
 3 Le passage à un subventionnement basé sur des forfaits au sens de l’art. 53, al. 2,
 
 se fera progressivement dans un délai de quatre ans.
@@ -1667,15 +1766,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200427
+Date de l’entrée en vigueur: 1er janvier 200432
+
+32
 
 26
-27
 
-24
-
-Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5227).
 ACF du 19 nov. 2003
 
 Formation professionnelle. LF
@@ -1689,20 +1785,20 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 19 avril 1978 sur la formation professionnelle28
+la loi fédérale du 19 avril 1978 sur la formation professionnelle33
 
 2.
 
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social29
+la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social34
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-...30
+...35
 
-28
+33
 
-29
-30
+34
+35
 
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 app. ch. 4, 1992 288
 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2,
@@ -1710,10 +1806,10 @@ annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 18
 [RO 1992 1973]
 Les mod. peuvent être consultées au RO 2003 4557.
 
-25
+27
 
 412.10
 
-26
+28
 
 Formation professionnelle

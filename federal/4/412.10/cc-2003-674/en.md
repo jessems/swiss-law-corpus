@@ -4,8 +4,8 @@ sr: "412.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Vocational and Professional Education and Training
 (Vocational and Professional Education and Training Act, VPETA)
-of 13 December 2002 (Status as of 1 January 2017)
+of 13 December 2002 (Status as of 1 January 2018)
 
 The Federal Assembly of the Swiss Confederation,
 based on Art. 63 of the Federal Constitution1,
@@ -64,7 +64,7 @@ BBl 2000 5686
 412.10
 Art. 2
 
-Specialised Training
+Vocational Education and Training
 
 Object and scope
 
@@ -229,7 +229,7 @@ education system.
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
 2 Technical or general skills, knowledge and know-how gained outside usual formal
 
@@ -360,14 +360,14 @@ a.
 
 workplace training segment (apprenticeship);
 SR 415.0
-Amended by Art. 34 No. 3 of the Sport Promotion Act of 17 June 2017, in force since
+Amended by Art. 34 No. 3 of the Sport Promotion Act of 17 June 2011, in force since
 1 Oct. 2012 (AS 2012 3953; BBl 2009 8189).
 
 5
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
 b.
 
@@ -422,9 +422,9 @@ to take the specific needs of learners into account.
 3 On completion of a three-year or four-year VET programme, learners shall take a
 
 final examination to obtain the Federal VET Diploma.
-4 VET programmes leading up to the Federal VET Diploma also include general
+4 Holders of the Federal VET Diploma who pass the FVB Examination on general
 
-education subjects taught in an optional preparatory course for the FVB Examination.
+education subjects are issued with the Federal Vocational Baccalaureate.
 5 Competences acquired through non-formal or informal learning may be validated
 
 through specific qualification procedures leading to issuance of a Federal VET
@@ -504,17 +504,17 @@ may be charged for the issuance of such permits.
 
 7
 
-Term in accordance with No I 8 of the Ordinance of 15 June 2012 (Reorganisation of the
-Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been
-made throughout the text.
+Term in accordance with No I 8 of the O of 15 June 2012 (Reorganisation of the Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been made
+throughout the text.
 Inserted by Art. 21 No 2 of the Publications Act of 18 June 2004 (AS 2004 4929;
-BBl 2003 7711). Repealed by Annex No 4 of the Federal Act of 26 Sept. 2014, with effect from 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+BBl 2003 7711). Repealed by Annex No 4 of the FA of 26 Sept. 2014, with effect from
+1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 
 7
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
 Art. 21
 
@@ -652,7 +652,7 @@ cases referred to in Article 18 paragraph 1.
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
 5 Within the framework of their supervisory activities, the Cantons may:
 
@@ -672,9 +672,9 @@ Art. 25
 1 The FVB certifies that the holder has the prerequisite knowledge and skills needed
 
 to attend a university of applied sciences.
-2 The general education subjects referred to in Art. 17 para. 4 may also be attended
+2 The general education subjects referred to in Article 17 paragraph 4 may also be
 
-after a learner obtains the Federal VET Diploma.
+attended after a learner obtains the Federal VET Diploma.
 3 The Cantons shall ensure that there is an adequate supply of preparatory courses
 
 for the FVB Examination.
@@ -686,7 +686,7 @@ general education subjects may qualify for federal and/or cantonal funding.
 
 Chapter 3
 
-Professional education
+Professional Education
 
 Art. 26
 
@@ -787,15 +787,14 @@ remain professionally flexible.
 SR 170.512
 Fourth sentence inserted by Art. 21 No 2 of the Publications Act of 18 June 2004, in force
 since 1 Jan. 2005 (AS 2004 4929; BBl 2003 7711).
-Term in accordance with No I 8 of the Ordinance of 15 June 2012 (Reorganisation of the
-Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been
-made throughout the text.
+Term in accordance with No I 8 of the O of 15 June 2012 (Reorganisation of the Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been made
+throughout the text.
 
 11
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
 Art. 31
 
@@ -935,7 +934,7 @@ from 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
 Section 3
 
@@ -978,7 +977,7 @@ the minimum requirements established in Article 29 paragraph 3.
 
 Chapter 6
 
-Training of professionals working within VPET system
+Training of Professionals working within VPET system
 
 Art. 45
 
@@ -1058,7 +1057,7 @@ the Cantons to devise new courses or recognise existing ones.
 13
 14
 
-Amended by Annex No 1 of the Federal Act of 18 June 2010, in force since 1 Jan. 2011
+Amended by Annex No 1 of the FA of 18 June 2010, in force since 1 Jan. 2011
 (AS 2010 5003; BBl 2009 7207).
 [AS 1990 985, 1995 836 No II, 1996 3042, 1997 2022 Annex No 2 2465 Annex No 11,
 1998 1202 Art. 7 No 3, 2847 Annex No 5, 1999 3131, 2000 273 Annex No 7, 2001 707
@@ -1070,7 +1069,7 @@ Budget Act of 7 October 2005 (SR 611.0).
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
 Art. 48a15
 
@@ -1135,7 +1134,7 @@ Insurance Act of 25 June 198216.
 
 16
 
-Inserted by Annex No 1 of the Federal Act of 18 June 2010, in force since 1 Jan. 2011
+Inserted by Annex No 1 of the FA of 18 June 2010, in force since 1 Jan. 2011
 (AS 2010 5003; BBl 2009 7207).
 SR 837.0
 
@@ -1178,8 +1177,10 @@ that serve the public interest (Art. 55);
 c.
 
 third parties so that they may organise federal professional examinations and
-offer federally recognised study programmes at professional education institutions (Art. 56).
+offer federally recognised study programmes at professional education institutions (Art. 56);
 
+d.17 persons who have completed a preparatory course for a federal professional
+examination. (Art. 56a).
 Art. 53
 
 Lump-sum funding for the Cantons
@@ -1188,12 +1189,13 @@ Lump-sum funding for the Cantons
 
 calculated on the basis of the number of learners enrolled in VET programmes.
 Adequate consideration shall also be given to the range and type of VET programmes as well as the availability of professional education. The Federal Council
-may also take other criteria into account.17
+may also take other criteria into account.18
 2 Lump-sum funding shall be used for the following purpose:
 
 a.
 
 17
+18
 
 education and training:
 1. individual tutoring of learners enrolled in two-year VET programmes
@@ -1201,35 +1203,36 @@ education and training:
 2. measures to prepare learners for upper-secondary level VET programmes
 (Art. 12),
 3. VET schools (Art. 21),
-4. branch courses or similar third-party training courses (Art. 23),
-5. general education subjects taught in the preparatory course for the FVB
-Examination (Art. 25),
-
-Amended by No II 4 of the Federal Act of 6 Oct. 2006 on New System of Fiscal Equalisation and Division of Tasks between the Confederation and Cantons, in force since
-1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Inserted by No. I of FA of 16 Dec. 2016, in force since 1. Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
+Amended by No II 4 of the FA of 6 Oct. 2006 on New System of Fiscal Equalisation and
+Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS
+2007 5779; BBl 2005 6029).
 
 17
 
 412.10
 
-Specialised Training
+Vocational Education and Training
 
-6.
-7.
+4.
+5.
 
-preparatory courses for federal professional examinations (Art. 28),
-federally recognised study programmes at professional education institutions (Art. 29),
+branch courses or similar third-party training courses (Art. 23),
+general education subjects taught in the preparatory course for the FVB
+Examination (Art. 25),
+6. preparatory courses for federal professional examinations (Art. 28),
+7. federally recognised study programmes at professional education institutions (Art. 29),
 8. job-related CET (Art. 30–32),
 9. training events for workplace trainers (Art. 45),
 10. qualification of vocational, educational and career guidance counsellors
 (Art. 50);
 b.
 
-examination and other qualification procedures (Art. 40 para. 1) are subject
-to the provisions of Article 52 paragraph 3 letter c.
-
 Art. 54
 
+examination and other qualification procedures (Art. 40 para. 1) are subject
+to the provisions of Article 52 paragraph 3 letter c.
 Subsidies for projects that seek to develop and improve the quality
 of the VPET system
 
@@ -1289,18 +1292,18 @@ measures designed to maintain and expand apprenticeship programmes
 2 Subsidies for public-interest services shall only be paid if the services are planned
 
 for the long-term, and can only be provided if subsidised.
-3 The Federal Council may decide that specific services in the public interest qualify
-
-for subsidies.
-4 The Federal Council shall establish the criteria for the granting of subsidies.
 
 18
 
 Vocational and Professional Education and Training Act
 
-Art. 56
-
 412.10
+
+3 The Federal Council may decide that specific services in the public interest qualify
+for subsidies.
+4 The Federal Council shall establish the criteria for the granting of subsidies.
+
+Art. 56
 
 Subsidies for federal professional examinations and federally
 recognised study programmes at professional education institutions
@@ -1308,6 +1311,83 @@ recognised study programmes at professional education institutions
 The Confederation may provide subsidies to professional organisations wishing to
 create federal professional examinations and federally recognised study programmes
 at professional education institutions.
+Art. 56a19
+
+Subsidies to persons completing preparatory courses for federal
+professional examinations
+
+1 The Confederation may pay persons who complete a preparatory course for a
+
+federal professional examination (Art. 28).
+2 These subsidies may not exceed 50 per cent of eligible course fees.
+3 The Federal Council shall establish the prerequisites for entitlement to a subsidy,
+the subsidy rate and eligible course fees.
+4 The Confederation may, at the request of persons attending preparatory courses for
+federal professional examinations, make an advance payment of part of the subsidy
+amount. The Federal Council shall decide on the specific details.
+
+Art. 56b20
+
+Information system
+
+1 SERI shall maintain an information system enabling it to check payment of subsi-
+
+dies within the meaning of Article 56a and generate and analyse corresponding
+statistics.
+2 It shall process the following data in the information system:
+
+19
+20
+21
+
+a.
+
+information for identification of recipients of subsidies under Article 56a
+paragraphs 1 and 4;
+
+b.
+
+information for identification of persons completing preparatory courses for
+federal professional examinations under Article 28;
+
+c.
+
+the national insurance number under Article 50c of the Federal Act of 20
+December 194621 on Old-Age and Survivors Insurance of the persons referred to in letters a and b;
+
+d.
+
+information about the subsidy amounts received in the cases referred to in
+Article 56a paragraphs 1 and 4;
+
+Inserted by No. I of FA of 16 Dec. 2016, in force since 1 Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
+Inserted by No. I of FA of 16 Dec 2016, in force since 1 Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
+SR 831.10
+
+19
+
+412.10
+
+Vocational Education and Training
+
+e.
+
+information about persons who complete a preparatory course for a federal
+professional examination;
+
+f.
+
+information about the completed preparatory course for a federal professional examination.
+
+3 The Federal Council shall enact provisions on the structure and operation of the
+
+information system and on data security, the duration of data storage and deletion of
+data.
+4 It may commission third parties to manage the information system and process
+
+data.
 Art. 57
 
 Conditions and requirements
@@ -1336,27 +1416,43 @@ Reduction and withholding of subsidies
 
 The Confederation shall reduce approved subsidies or withhold new subsidies if the
 funding recipient seriously neglects or fails to fulfil his obligations under this Act.
-Art. 59
+Art. 5922
 
 Budgets, allocation of federal funding
 
 1 For each multi-year subsidy period, the Federal Assembly shall issue a simple
 
 Federal Decree to approve the following:
+
+22
+
+20
+
 a.
 
-the expenditure limits for fixed subsidies paid to the Cantons referred to in Article 53;
+the expenditure limits for:
+1. the fixed subsidies paid to the Cantons referred to in Article 53,
+2. the subsidies referred to in Article 56 for organising federal professional examinations and study programmes at professional education institutions,
+3. the subsidies referred to in Article 56a to persons who complete a preparatory course for a federal professional examination;
 
 b.
 
-the guaranteed budget for subsidies for the projects referred to in Article 54,
-for the specific services in the public interest referred to in Article 55, for
-federal professional examinations and federally recognised study programmes at professional education institutions under Article 56.
+the guaranteed budget for:
+1. subsidies referred to in Article 54 for VET development and quality
+improvement projects,
+2. subsidies referred to in Article 54 for specific services in the public interest.
+
+Amended by No. I of FA of 16 Dec. 2016, in force since 1 Jan. 2018
+(AS 2017 5143; BBl 2016 3089).
+
+Vocational and Professional Education and Training Act
+
+412.10
 
 2 As a guideline, the Confederation’s share of education funding should be one
-quarter of public expenditure on the VPET system under this Act. Ten per cent of
-that amount shall be allocated by the Confederation as a subsidy for the projects and
-activities referred to in Articles 54 and 55.
+quarter of public expenditure on the VPET system under this Act. No more than ten
+per cent of the Confederation’s share of the costs shall be allocated as a subsidy
+under Articles 54 and 55 for projects and activities.
 
 Section 2
 
@@ -1366,22 +1462,15 @@ Art. 60
 1 In order to promote the VPET system, professional organisations responsible for
 
 organising VET, professional education, job-related CET and corresponding examinations may create and maintain their own VPET funds.
-
-19
-
-412.10
-
-Specialised Training
-
 2 The professional organisations shall describe the purpose of their VPET fund.
 
 Specifically, the fund should be used to fund the activities of companies in their
-branch that carry out training activities for specific fields of activity.18
+branch that carry out training activities for specific fields of activity.23
 3 At the request of corresponding professional organisation, the Federal Council may
 
 declare the professional organisation’s VPET fund mandatory for all companies
 within the given economic branch and require that each company contribute to the
-fund. By analogy, the provisions of the Federal Act of 28 September 195619 on the
+fund. By analogy, the provisions of the Federal Act of 28 September 195624 on the
 Declaration of General Application of Collective Employment Agreements also
 apply.
 4 In order for a fund to qualify as mandatory, the following conditions must be met:
@@ -1413,6 +1502,20 @@ branch to another.
 
 ship fees to the professional organisation or companies that are able to demonstrate
 that they already provide commensurate VET, professional education and/or jobrelated CET courses, shall not be required to make payments into the VPET fund
+
+23
+24
+
+Second sentence amended by Annex No 13 of the FA of 20 June 2014 on Continuing
+Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
+SR 221.215.311
+
+21
+
+412.10
+
+Vocational Education and Training
+
 that has been declared mandatory for all other companies within the given economic
 branch.
 7 SERI shall be responsible for overall supervision of mandatory VPET funds. SERI
@@ -1428,28 +1531,15 @@ Appeals
 
 Art. 61
 1 The appeal authorities are:
-18
-
-19
-
-20
-
-Second sentence amended by Annex No 13 of the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013
-3729).
-SR 221.215.311
-
-Vocational and Professional Education and Training Act
 
 a.
-
-412.10
 
 a local cantonal authority selected by the Canton, for decisions reached by
 the Cantons or by VET or professional education providers working under a
 contract signed with the Canton;
 
-b.20 SERI, for decisions reached by professional organisations outside the Confederation.
-c. and d.21 …
+b.25 SERI, for decisions reached by professional organisations outside the Confederation.
+c. and d.26 …
 2 All other cases shall be governed by the general provisions on federal administra-
 
 tive procedure.
@@ -1481,6 +1571,20 @@ Abuse of title
 
 1 Any person who:
 
+25
+26
+
+22
+
+Amended by Annex No 35 of the Administrative Court Act of 17 June 2005, in force
+since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Repealed by Annex No 35 of the Administrative Court Act of 17 June 2005, with effect
+from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Vocational and Professional Education and Training Act
+
+412.10
+
 a.
 
 claims to hold a protected title without having obtained passing scores on the
@@ -1494,7 +1598,7 @@ scores on the required examinations or has been certified through equivalent
 qualification procedures;
 
 shall be liable to a fine.
-2 The criminal provisions of the Federal Act of 19 December 198622 on Unfair
+2 The criminal provisions of the Federal Act of 19 December 198627 on Unfair
 
 Competition are reserved.
 Art. 64
@@ -1502,22 +1606,6 @@ Art. 64
 Prosecution
 
 The Cantons shall be responsible for prosecution.
-
-20
-21
-22
-
-Amended by Annex No 35 of the Administrative Court Act of 17 June 2005, in force
-since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Repealed by Annex No 35 of the Administrative Court Act of 17 June 2005, with effect
-from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-SR 241
-
-21
-
-412.10
-
-Specialised Training
 
 Section 3
 
@@ -1557,8 +1645,21 @@ Art. 67
 Delegation of tasks to third parties
 
 The Confederation and the Cantons may delegate implementation to professional
-organisations may charge fees for consultation and services rendered.23
+organisations may charge fees for consultation and services rendered.28
+
+27
+28
+
+SR 241
+Second part of sentence inserted by No II of the FA of 17 Dec. 2004, in force since 5 Oct.
+2005 (AS 2005 4635; BBl 2004 145).
+
+23
+
+412.10
 Art. 68
+
+Vocational Education and Training
 
 Recognition of foreign qualifications;
 International cooperation and mobility
@@ -1581,18 +1682,6 @@ sional Education and Training (EBBK).
 2 The EBBK shall be composed of no more than 15 representatives chosen from
 
 federal and cantonal levels, from professional organisations as well as from academic circles. The Cantons shall have the right to nominate three members.
-
-23
-
-22
-
-Second part of sentence inserted by No II of the Federal Act of 17 Dec. 2004, in force
-since 5 Oct. 2005 (AS 2005 4635; BBl 2004 145).
-
-Vocational and Professional Education and Training Act
-
-412.10
-
 3 The EBBK shall be run by the State Secretary of SERI.
 4 SERI shall act as the EBBK Secretariat.
 
@@ -1623,8 +1712,17 @@ Art. 71
 Federal Vocational Baccalaureate Commission (FVBC)
 
 The Federal Council shall appoint a Federal Vocational Baccalaureate Commission
-(FVBC).24 The FVBC shall act as an advisory body for all matters relating to the
+(FVBC).29 The FVBC shall act as an advisory body for all matters relating to the
 FVB, particularly the recognition of qualification procedures.
+29
+
+24
+
+Amended by No I 6.2 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
+
+Vocational and Professional Education and Training Act
+
+412.10
 
 Chapter 10 Final Provisions
 Art. 72
@@ -1646,35 +1744,25 @@ shall be phased in over a period of four years.
 4 The Confederation shall gradually increase its subsidy over a period of four years
 
 until this subsidy reaches the level established in Article 59 paragraph 2.
-
-24
-
-Amended by No I 6.2 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
-Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-
-23
-
-412.10
 Art. 74
-
-Specialised Training
 
 Referendum and commencement
 
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the date when this Act comes into force.
 
-Commencement Date: 1 January 200425
+Commencement Date: 1 January 200430
 
-25
-
-24
+30
 
 Federal Council Decree of 19 Nov. 2003.
 
-Vocational and Professional Education and Training Act
+25
 
 412.10
+
+Vocational Education and Training
+
 Annex
 (Art. 72)
 
@@ -1683,32 +1771,26 @@ I
 The following enactments are repealed:
 1.
 
-Federal Act of 19 April 197826 on Vocational Education and Training;
+Federal Act of 19 April 197831 on Vocational Education and Training;
 
 2.
 
-Federal Act of 19 June 199227 on Financial Aid to Professional Education
+Federal Act of 19 June 199232 on Financial Aid to Professional Education
 Institutions Specialised in Social Care.
 
 II
 The following enactments are amended as follows:
-…28
+…33
+
+31
+
+32
+33
 
 26
-
-27
-28
 
 [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4,
 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1,
 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2]
 [AS 1992 1973]
-The amendments may be consulted under AS 2003 4557.
-
-25
-
-412.10
-
-26
-
-Specialised Training
+The amendments may be consulted under AS 2003 4557..

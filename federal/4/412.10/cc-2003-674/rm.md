@@ -4,8 +4,8 @@ sr: "412.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-rm-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20180101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,12 @@ dentant nagina validitad legala.
 Lescha federala
 davart la furmaziun professiunala
 (LFPr)
-dals 13 da december 2002 (versiun dal 1. da schaner 2017)
+dals 13 da december 2002 (versiun dal 1. da schaner 2018)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 63 da la Constituziun federala1,
-suenter avair gì invista da la missiva dal Cussegl federal dals 6 da settember
-20002,
+suenter avair gì invista da la missiva dal Cussegl federal dals
+6 da settember 20002,
 concluda:
 
 1. chapitel
@@ -247,7 +247,7 @@ zialisada u generala ch’èn vegnidas acquiridas ordaifer las scolaziuns usitad
 vegnan messas a quint adequatamain.
 Art. 10
 
-Dretgs da cogestiun da las emprendistas e dals emprendists
+Dretgs da cogestiun dals emprendists
 
 Ils purschiders da la furmaziun pratica professiunala e da la furmaziun da scola
 dattan dretgs da cogestiun commensurads a las emprendistas ed als emprendists.
@@ -288,10 +288,10 @@ Art. 14
 
 Contract d’emprendissadi
 
-1 Las emprendistas ed ils emprendists ed ils purschiders da la furmaziun pratica
+1 Ils emprendists ed ils purschiders da la furmaziun pratica professiunala fan in
 
-professiunala fan in contract d’emprendissadi. El sa drizza tenor las disposiziuns
-dal Dretg d’obligaziuns3 concernent il contract d’emprendissadi (art. 344–346a),
+contract d’emprendissadi. El sa drizza tenor las disposiziuns dal Dretg
+d’obligaziuns3 concernent il contract d’emprendissadi (art. 344–346a),
 uschenavant che questa lescha na cuntegna naginas regulaziuns divergentas.
 3
 
@@ -311,10 +311,10 @@ fatg mintgamai per la part respectiva da l’emprendissadi.
 3 Il contract d’emprendissadi sto vegnir approvà da l’autoritad chantunala cum-
 
 petenta. Per l’approvaziun na dastgan vegnir adossadas naginas taxas.
-4 Sch’il contract d’emprendissadi vegn schlià, sto la purschidra u il purschider da
+4 Sch’il contract d’emprendissadi vegn schlià, sto il purschider da la furmaziun
 
-la furmaziun infurmar immediatamain l’autoritad chantunala ed eventualmain la
-scola professiunala spezialisada.
+infurmar immediatamain l’autoritad chantunala ed eventualmain la scola
+professiunala spezialisada.
 5 Sch’in manaschi vegn serrà u sch’el na garantescha betg pli la furmaziun fundamentala professiunala tenor las prescripziuns legalas, procuran las autoritads
 chantunalas ch’ina furmaziun fundamentala professiunala cumenzada possia –
 sche pussaivel – vegnir terminada en urden.
@@ -443,14 +443,14 @@ che autorisescha per l’attestat federal da furmaziun professiunala. Ella è
 
 SR 415.0
 Versiun tenor la cifra 3 da l’artitgel 34 da la LF davart la promoziun dal sport dals
-17 da zer. 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3953; BBl 2009 8189).
+17 da zer. 2011, en vigur dapi il 1. d’oct. 2012 (AS 2012 3953; BBl 2009 8189).
 
 Furmaziun professiunala. LF
 
 412.10
 
 concepida uschia che las purschidas tegnan quint spezialmain da las differentas
-premissas da las emprendistas e dals emprendists.
+premissas dals emprendists.
 3 La furmaziun fundamentala da trais fin quatter onns terminescha per regla cun
 
 in examen final d’emprendissadi che autorisescha per l’attestat federal da
@@ -488,6 +488,8 @@ professiunala. El decretescha quellas sin proposta da las organisaziuns dal mund
 da lavur u, en cas da basegn, da sai anor.
 2 Las ordinaziuns da furmaziun reglan spezialmain:
 
+6
+
 a.
 
 l’object e la durada da la furmaziun fundamentala;
@@ -508,12 +510,6 @@ e.
 
 las proceduras da qualificaziun, ils attestats ed ils titels.
 
-3 Las proceduras da qualificaziun per las furmaziuns betg formalas sa basan sin
-
-las ordinaziuns da furmaziun correspundentas.
-
-6
-
 Designaziun tenor la cifra I 8 da l’O dals 15 da zer. 2012 (reorganisaziun dals
 departaments), en vigur dapi il 1. da schan. 2013 (AS 2012 3655). Questa midada
 è vegnida resguardada en l’entira lescha.
@@ -524,6 +520,9 @@ departaments), en vigur dapi il 1. da schan. 2013 (AS 2012 3655). Questa midada
 
 Furmaziun professiunala
 
+3 Las proceduras da qualificaziun per las furmaziuns betg formalas sa basan sin
+
+las ordinaziuns da furmaziun correspundentas.
 4 …7
 
 3. part
@@ -534,9 +533,10 @@ Art. 20
 
 Purschiders da la furmaziun pratica professiunala
 
-1 Ils purschiders da la furmaziun pratica professiunala s’engaschan per che las
+1 Ils purschiders da la furmaziun pratica professiunala s’engaschan per ch’ils
 
-emprendistas ed ils emprendists hajan il meglier success pussaivel en lur emprendissadi ed els surveglian periodicamain quest success.
+emprendists hajan il meglier success pussaivel en lur emprendissadi ed els
+surveglian periodicamain quest success.
 2 Els basegnan ina permissiun chantunala per la furmaziun d’emprendistas e
 
 d’emprendists; il chantun na dastga adossar naginas taxas per quella.
@@ -553,14 +553,12 @@ Questa ultima cumpiglia l’instrucziun professiunala e l’instrucziun da la fu
 
 a.
 
-promova il svilup da la persunalitad e la cumpetenza sociala da las emprendistas e dals emprendists cun als intermediar la basa teoretica per
-exercitar la professiun, sco er la furmaziun generala;
+promova il svilup da la persunalitad e la cumpetenza sociala dals emprendists cun als intermediar la basa teoretica per exercitar la professiun,
+sco er la furmaziun generala;
 
 b.
 
-resguarda ils differents talents da las emprendistas e dals emprendists e
-tegna quint – tras purschidas spezialas – dals basegns da las persunas
-spezialmain qualifitgadas e da las persunas cun difficultads d’emprender;
+resguarda ils differents talents dals emprendists e tegna quint – tras purschidas spezialas – dals basegns da las persunas spezialmain qualifitgadas e da las persunas cun difficultads d’emprender;
 
 c.
 
@@ -579,14 +577,13 @@ ad ulteriurs auters lieus da furmaziun cumparegliabels.
 6 Ella po surpigliar incumbensas da coordinaziun per promover la collavuraziun
 
 da dals acturs participads a la furmaziun professiunala.
-
 7
 
 8
 
 Integrà tras l’art. 21 cifra 2 da la LF dals 18 da zer. 2004 davart las publicaziuns
 uffizialas (AS 2004 4929; BBl 2003 7711). Abolì tras la cifra 4 da l’agiunta da
-la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977;
+la LF dals 26 da sett. 2014, cun effect dapi il 1. da schan. 2016 (AS 2015 3977;
 BBl 2013 7057).
 
 Furmaziun professiunala. LF
@@ -633,11 +630,10 @@ professiunala che vegn emprendida pretenda quai.
 
 lavur – per ina purschida suffizienta da curs intermanaschials e d’auters lieus da
 furmaziun cumparegliabels.
-La frequentaziun dals curs è obligatorica. Sin dumonda dals purschiders da la
+3 La frequentaziun dals curs è obligatorica. Sin dumonda dals purschiders da la
+
 furmaziun pratica professiunala pon ils chantuns deliberar emprendistas ed emprendists dals curs, sch’ils cuntegns da tals vegnan intermediads en in center da
 furmaziun manaschial u en in lavuratori d’emprendissadi.
-3
-
 4 Tgi che organisescha curs intermanaschials u purschidas cumparegliablas, po
 
 pretender dals manaschis d’emprendissadi u da las instituziuns da furmaziun ina
@@ -690,7 +686,7 @@ l’observaziun dal contract d’emprendissadi tras las partidas.
 
 4 Sin ina proposta communabla dals purschiders da la furmaziun professiunala
 
-sco er da las emprendistas e dals emprendists decida il chantun davart:
+sco er dals emprendists decida il chantun davart:
 a.
 
 l’equivalenza da las furmaziuns professiunalas betg formalas tenor
@@ -763,7 +759,7 @@ in examen professiunal federal u in examen professiunal federal superiur;
 b.
 
 ina furmaziun che vegn renconuschida da la Confederaziun e che vegn
-dada en ina scola professiunala superiura.
+dada en ina scola spezialisada superiura.
 
 Art. 28
 
@@ -787,14 +783,15 @@ e 3 da la Lescha dals 18 da zercladur 20048 davart las publicaziuns uffizialas.9
 
 Art. 29
 
-Scolas professiunalas superiuras
+Scolas spezialisadas superiuras
 
 1 L’admissiun ad ina furmaziun che vegn renconuschida da la Confederaziun e
 
-che vegn dada en ina scola professiunala superiura premetta ina pratica professiunala respectiva, sche questa pratica n’è betg integrada en la furmaziun.
+che vegn dada en ina scola spezialisada superiura premetta ina pratica professiunala respectiva, sche questa pratica n’è betg integrada en la furmaziun.
 2 La furmaziun a temp cumplain dura, inclusiv ils praticums, almain dus onns, la
 
 furmaziun cumplementara a la professiun almain trais onns.
+
 8
 9
 
@@ -812,11 +809,11 @@ Furmaziun professiunala
 3 En collavuraziun cun las organisaziuns responsablas fa il Departament federal
 
 d’economia, furmaziun e retschertga (DEFR)10 prescripziuns minimalas per la
-renconuschientscha federala da las furmaziuns e dals studis da diplom supplementar a las scolas professiunalas superiuras. Las prescripziuns pertutgan las
+renconuschientscha federala da las furmaziuns e dals studis da diplom supplementar a las scolas spezialisadas superiuras. Las prescripziuns pertutgan las
 cundiziuns d’admissiun, ils cuntegns didactics, la procedura da qualificaziun, ils
 attestats ed ils titels.
 4 Ils chantuns pon porscher sezs furmaziuns.
-5 Ils chantuns han la surveglianza da las scolas professiunalas superiuras, sch’els
+5 Ils chantuns han la surveglianza da las scolas spezialisadas superiuras, sch’els
 
 porschan furmaziuns che vegnan renconuschidas da la Confederaziun.
 
@@ -1017,7 +1014,7 @@ tenor las prescripziuns respectivas (art. 28 al. 2).
 14
 
 Abolì tras la cifra II 2 da l’agiunta da la LF dals 30 da sett. 2011 davart l’agid a las
-scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur
+scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, cun effect
 dapi il 1. da schan. 2015 (AS 2014 4103; BBl 2009 4561).
 
 Furmaziun professiunala. LF
@@ -1032,14 +1029,14 @@ Attestat professiunal e diplom; inscripziun en il register
 
 nal. Tgi che ha reussì l’examen professiunal federal superiur, survegn in diplom.
 2 L’attestat professiunal ed il diplom vegnan emess dal SEFRI.
-3 Il SEFRI maina in register public cun ils nums da las titularas e dals titulars
+3 Il SEFRI maina in register public cun ils nums dals titulars dals attestats profes-
 
-dals attestats professiunals e dals diploms.
+siunals e dals diploms.
 Art. 44
 
-Scola professiunala superiura
+Scola spezialisada superiura
 
-1 Tgi che reussescha l’examen d’ina scola professiunala superiura u tgi che passa
+1 Tgi che reussescha l’examen d’ina scola spezialisada superiura u tgi che passa
 
 cun success ina procedura da qualificaziun equivalenta, survegn in diplom da la
 scola.
@@ -1061,13 +1058,11 @@ professiunala en il rom da la furmaziun fundamentala professiunala.
 
 spezialitad professiunala sco er abilitads pedagogicas e metodic-didacticas
 adequatas.
-3 Il Cussegl federal fixescha las pretensiuns minimalas a la scolaziun da las
+3 Il Cussegl federal fixescha las pretensiuns minimalas a la scolaziun dals furma-
 
-furmaturas e dals furmaturs professiunals.
-4 Ils
+turs professiunals.
+4 Ils chantuns procuran per la scolaziun dals furmaturs professiunals.
 
-chantuns procuran per la scolaziun da las furmaturas e dals furmaturs
-professiunals.
 Art. 46
 
 Pretensiuns a las persunas d’instrucziun
@@ -1079,18 +1074,18 @@ spezialitad professiunala, ina furmaziun pedagogica ed ina furmaziun metodicdida
 2 Il Cussegl federal fixescha las pretensiuns minimalas a la furmaziun da las per-
 
 sunas d’instrucziun.
-
-15
-
-412.10
 Art. 47
-
-Furmaziun professiunala
 
 Autras persunas responsablas per la furmaziun professiunala
 
 La Confederaziun po metter a disposiziun purschidas per la furmaziun d’autras
 persunas responsablas per la furmaziun professiunala sco per las expertas e per
+15
+
+412.10
+
+Furmaziun professiunala
+
 ils experts d’examen u per autras persunas ch’èn activas en la furmaziun professiunala.
 Art. 48
 
@@ -1134,10 +1129,22 @@ ina taxa. Il Cussegl federal decretescha las disposiziuns executivas.
 remplazza u che cumplettescha l’institut u renconuscher instituziuns existentas.
 8 L’institut collavura cun instituziuns da furmaziun adattadas.
 
+Art. 48a15
+
+Prestaziun pajadas
+
+1 L’institut po far prestaziuns pajadas per terzs, sche questas prestaziuns:
+
+a.
+
 13
 14
 
+15
+
 16
+
+han in stretg connex cun las incumbensas principalas da l’institut;
 
 Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il
 1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
@@ -1146,20 +1153,12 @@ cifra 11, 1998 1202 art. 7 cifra 3, 2847 agiunta cifra 5, 1999 3131, 2000 273 ag
 cifra 7, 2001 707 art. 31 cifra 2, 2002 2471, 2003 535, 3543 agiunta cifra II 7 4265
 5191, 2004 1633 cifra I 6 1985 agiunta cifra II 3 2143. AS 2006 1275 art. 64]. Vesair
 ussa la LF dals 7 d’oct. 2005 davart las finanzas da la Confederaziun (SR 611.0).
+Integrà tras la cifra 1 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il
+1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
 
 Furmaziun professiunala. LF
 
-Art. 48a15
-
 412.10
-
-Prestaziun pajadas
-
-1 L’institut po far prestaziuns pajadas per terzs, sche questas prestaziuns:
-
-a.
-
-han in stretg connex cun las incumbensas principalas da l’institut;
 
 b.
 
@@ -1189,12 +1188,11 @@ a tscherner la professiun ed il studi sco er a planisar la carriera professiunal
 
 Art. 50
 
-Qualificaziun da las cussegliadras e dals cussegliaders
+Qualificaziun dals cussegliaders
 
-1 Las cussegliadras ed ils cussegliaders da professiun, da studi e da carriera ston
+1 Ils cussegliaders da professiun, da studi e da carriera ston avair terminà cun
 
-avair terminà cun success ina furmaziun spezialisada che vegn renconuschida da
-la Confederaziun.
+success ina furmaziun spezialisada che vegn renconuschida da la Confederaziun.
 2 Il
 
 Cussegl federal decretescha prescripziuns minimalas per la renconuschientscha da las furmaziuns.
@@ -1207,19 +1205,6 @@ Incumbensa dals chantuns
 
 accordada cun las mesiras per il martgà da lavur tenor la Lescha dals 25 da
 zercladur 198216 davart l’assicuranza cunter la dischoccupaziun.
-
-15
-16
-
-Agiuntà tras la cifra 1 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il
-1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
-SR 837.0
-
-17
-
-412.10
-
-Furmaziun professiunala
 
 8. chapitel
 Participaziun da la Confederaziun als custs da la
@@ -1234,6 +1219,16 @@ Princip
 1 La Confederaziun sa participescha, en il rom dals credits permess, adequata-
 
 main als custs da la furmaziun professiunala tenor questa lescha.
+16
+
+SR 837.0
+
+17
+
+412.10
+
+Furmaziun professiunala
+
 2 Ella paja principalmain contribuziuns pauschalas als chantuns per finanziar las
 
 incumbensas tenor l’artitgel 53. Ils chantuns transmettan questas contribuziuns a
@@ -1254,8 +1249,11 @@ c.
 
 terzas persunas per la realisaziun dals examens professiunals federals e
 dals examens professiunals federals superiurs sco er per las furmaziuns
-da scolas professiunalas superiuras (art. 56).
+da scolas spezialisadas superiuras (art. 56);
 
+d.17 persunas che han absolvì curs preparatorics (absolvents) per examens
+professiunals federals u per examens professiunals federals superiurs
+(art. 56a).
 Art. 53
 
 Contribuziuns pauschalas als chantuns
@@ -1267,13 +1265,14 @@ calculadas principalmain sin basa dal dumber da persunas che absolvan ina
 furmaziun fundamentala professiunala. Plinavant tegnan las contribuziuns quint
 adequatamain da la dimensiun e dal gener da la furmaziun fundamentala sco er
 da la purschida da furmaziun professiunala superiura. Il Cussegl federal po
-resguardar ulteriurs criteris.17
+resguardar ulteriurs criteris.18
 
 2 Las contribuziuns pauschalas vegnan pajadas per las suandantas incumbensas:
 
 a.
 
 17
+18
 
 18
 
@@ -1283,7 +1282,15 @@ onns (art. 18 al. 2),
 2. mesiras per preparar per la furmaziun fundamentala professiunala
 (art. 12),
 3. scolas professiunalas spezialisadas (art. 21),
-
+4. curs intermanaschials e curs a lieus da furmaziun cumparegliabels (art.
+23),
+5. instrucziun da furmaziun generala per sa preparar per la maturitad
+professiunala (art. 25),
+6. curs preparatorics per ils examens professiunals federals e per ils
+examens professiunals federals superiurs (art. 28),
+7. furmaziuns en scolas spezialisadas superiuras (art. 29),
+Integrà tras la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018
+(AS 2017 5143; BBl 2016 3089).
 Versiun tenor la cifra II 4 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils
 chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 
@@ -1291,21 +1298,14 @@ Furmaziun professiunala. LF
 
 412.10
 
-4.
+8.
+9.
 
-curs intermanaschials e curs a lieus da furmaziun cumparegliabels (art.
-23),
-5. instrucziun da furmaziun generala per sa preparar per la maturitad
-professiunala (art. 25),
-6. curs preparatorics per ils examens professiunals federals e per ils
-examens professiunals federals superiurs (art. 28),
-7. furmaziuns en scolas professiunalas superiuras (art. 29),
-8. furmaziun supplementara orientada a la professiun (art. 30–32),
-9. occurrenzas da furmaziun per furmaturas e per furmaturs da la
+furmaziun supplementara orientada a la professiun (art. 30–32),
+occurrenzas da furmaziun per furmaturas e per furmaturs da la
 professiun (art. 45),
-10. qualificaziun da las cussegliadras e dals cussegliaders da professiun,
-da studi e da carriera (art. 50);
-
+10. qualificaziun dals cussegliaders da professiun, da studi e da carriera
+(art. 50);
 b.
 
 Art. 54
@@ -1364,11 +1364,6 @@ h.
 
 mesiras per promover la coordinaziun, la transparenza e la qualitad da la
 purschida da furmaziun supplementara (art. 32 al. 3);
-19
-
-412.10
-
-Furmaziun professiunala
 
 i.
 
@@ -1383,6 +1378,13 @@ d’emprendissadi (art. 1 al. 1).
 
 sche las prestaziuns èn vegnidas concepidas a pli lunga vista e sch’ellas basegnan
 ina promoziun speziala per ch’ellas possian vegnir furnidas.
+
+19
+
+412.10
+
+Furmaziun professiunala
+
 3 Il Cussegl federal po fixar ulteriuras prestaziuns d’in interess public che pon
 
 survegnir contribuziuns.
@@ -1391,12 +1393,90 @@ survegnir contribuziuns.
 Art. 56
 
 Contribuziuns per examens professiunals federals e per examens
-professiunals federals superiurs; furmaziuns da scolas professiunalas superiuras
+professiunals federals superiurs; furmaziuns da scolas
+spezialisadas superiuras
 
 La Confederaziun po subvenziunar la realisaziun dals examens professiunals
 federals e dals examens professiunals federals superiurs sco er las furmaziuns da
-scolas professiunalas superiuras che vegnan purschidas d’organisaziuns dal
-mund da lavur.
+scolas spezialisadas superiuras che vegnan purschidas d’organisaziuns dal mund
+da lavur.
+Art. 56a19
+
+Contribuziuns ad absolvents da curs preparatorics
+
+1 La Confederaziun po pajar contribuziuns ad absolvents da curs preparatorics
+
+per examens professiunals federals u per examens professiunals federals superiurs (art. 28).
+2 Las contribuziuns cuvran maximalmain 50 pertschient da las taxas da curs
+
+imputablas.
+3 Il Cussegl federal fixescha las premissas per il dretg da contribuziun, la tariffa
+
+da contribuziun sco er las taxas da curs imputablas.
+4 Sin dumonda po la Confederaziun pajar contribuziuns parzialas a persunas
+
+ch’èn sa participadas a curs preparatorics per examens professiunals federals u
+per examens professiunals federals superiurs. Il Cussegl federal regla ils detagls.
+Art. 56b20
+
+Sistem d’infurmaziun
+
+1 Il SEFRI maina in sistem d’infurmaziun per controllar il pajament da contribu-
+
+ziuns tenor l’artitgel 56a sco er per far ed evaluar statisticas respectivas.
+2 En il sistem d’infurmaziun elavura el las suandantas datas:
+
+19
+20
+21
+
+20
+
+a.
+
+indicaziuns per identifitgar persunas che han survegnì contribuziuns tenor l’artitgel 56a alineas 1 e 4;
+
+b.
+
+indicaziuns per identifitgar absolvents d’examens professiunals federals
+e d’examens professiunals federals superiurs tenor l’artitgel 28;
+
+c.
+
+il numer d’assicuranza da las persunas tenor las literas a e b tenor l’artitgel
+50c da la Lescha federala dals 20 da december 194621 davart l’assicuranza
+per vegls e survivents;
+
+Integrà tras la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018
+(AS 2017 5143; BBl 2016 3089).
+Integrà tras la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018
+(AS 2017 5143; BBl 2016 3089).
+SR 831.10
+
+Furmaziun professiunala. LF
+
+d.
+
+412.10
+
+indicaziuns davart la contribuziun survegnida tenor l’artitgel 56a alineas
+1 e 4;
+
+e.
+
+indicaziuns davart ils curs preparatorics absolvids;
+
+f.
+
+indicaziuns davart ils examens professiunals federals ed ils examens professiunals federals superiurs absolvids.
+
+3 Il Cussegl federal decretescha disposiziuns davart l’organisaziun e davart la
+
+gestiun dal sistem d’infurmaziun sco er davart la segirezza, davart la durada da la
+conservaziun e davart la stizzada da las datas.
+4 El po incumbensar terzas persunas cun la gestiun dal sistem d’infurmaziun e
+
+cun l’elavuraziun da las datas.
 Art. 57
 
 Cundiziuns e pretensiuns
@@ -1424,40 +1504,48 @@ Art. 58
 Reducziun e refusa da contribuziuns
 
 La Confederaziun reducescha contribuziuns permessas u refusa novas
-contribuziuns, sche las persunas che survegnan contribuziuns negligeschan u
+contribuziuns, sche las persunas che han survegnì contribuziuns negligeschan u
 violeschan considerablamain las incumbensas e las obligaziuns ch’ellas han
 tenor questa lescha.
-Art. 59
+Art. 5922
 
 Finanziaziun e participaziun da la Confederaziun
 
 1 L’Assamblea federala permetta per ina perioda da contribuziun da plirs onns,
 
 mintgamai tras in simpel conclus federal:
-
-20
-
 a.
 
-la limita d’expensas per las contribuziuns pauschalas che vegnan pajadas
-als chantuns tenor l’artitgel 53;
+22
 
-b.
+il rom da pajaments per:
+1. las contribuziuns pauschalas pajadas als chantuns tenor l’artitgel 53,
+2. las contribuziuns tenor l’artitgel 56 per la realisaziun dals examens
+professiunals federals e dals examens professiunals federals superiurs sco er per scolaziuns da scolas spezialisadas superiuras,
+3. las contribuziuns tenor l’artitgel 56a ad absolvents da curs preparatorics;
 
-il credit d’impegn per las contribuziuns a projects tenor l’artitgel 54, a
-prestaziuns spezialas ch’èn d’in interess public tenor l’artitgel 55, a la
+Versiun tenor la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il
+1. da schan. 2018 (AS 2017 5143; BBl 2016 3089).
 
-Furmaziun professiunala. LF
+21
 
 412.10
+b.
 
-realisaziun dals examens professiunals federals e dals examens professiunals federals superiurs sco er a furmaziuns da scolas professiunalas
-superiuras tenor l’artitgel 56.
+Furmaziun professiunala
+
+il credit d’impegn per:
+1. las contribuziuns tenor l’artitgel 54 per projects per sviluppar la
+furmaziun professiunala e per sviluppar la qualitad,
+2. las contribuziuns tenor l’artitgel 55 per prestaziuns spezialas en
+l’interess public.
+
 2 La participaziun da la Confederaziun als custs correspunda a circa in quart da
 
 l’import che vegn pajà dal maun public per la furmaziun professiunala tenor
-questa lescha. Da questa participaziun paja la Confederaziun in import da 10
-pertschient sco contribuziun a projects ed a prestaziuns tenor ils artitgels 54 e 55.
+questa lescha. Da sia participaziun als custs paja la Confederaziun maximalmain
+10 pertschient sco contribuziun per projects e per prestaziuns tenor ils artitgels
+54 e 55.
 
 2. part
 
@@ -1471,22 +1559,27 @@ er per ils examens crear ed accumular agens fonds per la furmaziun professiunala
 2 Las organisaziuns defineschan l’intent da promoziun da lur fond per la furma-
 
 ziun professiunala. Cunzunt duain ellas sustegnair ils manaschis da lur branscha
-a sviluppar la furmaziun specifica per la professiun.18
+a sviluppar la furmaziun specifica per la professiun.23
 3 Sin dumonda da l’organisaziun cumpetenta po il Cussegl federal declerar il
 
 fond per la furmaziun professiunala da questa organisaziun sco liant per tut ils
 manaschis da la branscha ed obligar quests ultims da pajar contribuziuns da
 furmaziun. Qua valan confurm al senn las disposiziuns da la Lescha federala dals
-28 da settember 195619 davart la decleranza impegnativa da contracts collectivs
+28 da settember 195624 davart la decleranza impegnativa da contracts collectivs
 da lavur.
 4 La premissa per declerar las disposiziuns sco liantas è, che:
 
+23
+
+24
+
+22
+
 a.
 
-almain 30 pertschient dals manaschis cun almain 30 pertschient da las
-lavurantas e dals lavurants sco er da las emprendistas e dals emprendists
-da questa branscha sajan gia participads finanzialmain al fond per la
-furmaziun;
+almain 30 pertschient dals manaschis cun almain 30 pertschient dals
+lavurants sco er dals emprendists da questa branscha sajan gia participads
+finanzialmain al fond per la furmaziun;
 
 b.
 
@@ -1501,30 +1594,26 @@ d.
 
 las contribuziuns vegnian investidas en mesiras da la furmaziun professiunala che van a favur da tut ils manaschis.
 
-5 Il gener e l’import da las contribuziuns da furmaziun sa drizzan tenor la contri-
-
-buziun da las commembras e dals commembers da l’organisaziun respectiva;
-questas contribuziuns èn destinadas als custs da la furmaziun professiunala. Il
-18
-
-19
-
 Versiun da la segunda frasa tenor la cifra 13 da l’agiunta da la LF dals 20 da zer. 2014
 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689;
 BBl 2013 3729).
 SR 221.215.311
 
-21
+Furmaziun professiunala. LF
 
 412.10
 
-Furmaziun professiunala
+5 Il gener e l’import da las contribuziuns da furmaziun sa drizzan tenor la contri-
 
-Cussegl federal fixescha l’import maximal; el po differenziar ils imports maximals tenor branschas.
-6 Manaschis che pajan la contribuziun a la furmaziun professiunala tras la federaziun, che la pajan en in fond da furmaziun professiunala u che pon cumprovar
-ch’els furneschan autras prestaziuns adequatas da furmaziun u da furmaziun
-supplementara, na dastgan betg vegnir obligads da far ulteriurs pajaments en
-fonds da furmaziun ch’èn vegnids declerads sco generalmain liants.
+buziun dals commembers da l’organisaziun respectiva; questas contribuziuns èn
+destinadas als custs da la furmaziun professiunala. Il Cussegl federal fixescha
+l’import maximal; el po differenziar ils imports maximals tenor branschas.
+6 Manaschis che pajan la contribuziun per la furmaziun professiunala tras la
+
+federaziun, che la pajan en in fond da furmaziun professiunala u che pon
+cumprovar ch’els furneschan autras prestaziuns adequatas da furmaziun u da
+furmaziun supplementara, na dastgan betg vegnir obligads da far ulteriurs
+pajaments en fonds da furmaziun ch’èn vegnids declerads sco generalmain liants.
 7 Il SEFRI ha la surveglianza dals fonds ch’èn vegnids declerads sco general-
 
 main liants. L’ordinaziun regla ils detagls da la contabilitad e da la revisiun.
@@ -1542,8 +1631,8 @@ a.
 
 in’autoritad chantunala designada dal chantun per disposiziuns d’autoritads chantunalas e da purschiders che han ina incumbensa chantunala;
 
-b.20 il SEFRI per autras disposiziuns d’organisaziuns ordaifer l’administraziun federala;
-c. e d.21 …
+b.25 il SEFRI per autras disposiziuns d’organisaziuns ordaifer l’administraziun federala;
+c. e d.26 …
 2 Dal rest sa drizza la procedura tenor las disposiziuns generalas da la giuris-
 
 dicziun administrativa federala.
@@ -1568,26 +1657,24 @@ senza concluder il contract d’emprendissadi (art. 14).
 
 2 En cas d’ina leva culpa poi vegnir pronunzià in avertiment empè d’ina multa.
 
-Art. 63
-1
-
-Abus da titels
-
-Cun ina multa vegn chastià, tgi che:
-
-20
-21
-
-22
+25
+26
 
 Versiun tenor la cifra 35 da l’agiuntada la L dals 17 da zer. 2005 davart il TAF, en
 vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Abolì tras la cifra 35 da l’agiunta da la L dals 17 da zer. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Abolì tras la cifra 35 da l’agiunta da la L dals 17 da zer. 2005 davart il TAF, cun
+effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-Furmaziun professiunala. LF
+23
 
 412.10
+Art. 63
+
+Furmaziun professiunala
+
+Abus da titels
+
+1 Cun ina multa vegn chastià, tgi che:
 
 a.
 
@@ -1597,7 +1684,7 @@ b.
 
 utilisescha in titel che dat l’impressiun ch’el haja reussì l’examen correspundent u haja passà ina procedura da qualificaziun equivalenta.
 
-2 Las disposiziuns penalas da la Lescha federala dals 19 da december 198622
+2 Las disposiziuns penalas da la Lescha federala dals 19 da december 198627
 davart la concurrenza illoiala restan resalvadas.
 
 Art. 64
@@ -1641,8 +1728,22 @@ Art. 67
 
 Transferiment d’incumbensas a terzas persunas
 
-La Confederaziun ed ils chantuns pon surdar incumbensas executivas ad organisaziuns dal mund da lavur. Questas organisaziuns pon incassar taxas per disposiziuns e per servetschs.23
+La Confederaziun ed ils chantuns pon surdar incumbensas executivas ad organisaziuns dal mund da lavur. Questas organisaziuns pon incassar taxas per disposiziuns e per servetschs.28
+
+27
+28
+
+24
+
+SR 241
+Frasa integrada tras la cifra II da la LF dals 17 da dec. 2004, en vigur dapi ils
+5 d’oct. 2005 (AS 2005 4635; BBl 2004 145).
+
+Furmaziun professiunala. LF
+
 Art. 68
+
+412.10
 
 Renconuschientscha da diploms e d’attestats esters;
 collavuraziun e mobilitad internaziunala
@@ -1650,20 +1751,6 @@ collavuraziun e mobilitad internaziunala
 1 Il Cussegl federal regla la renconuschientscha da diploms e d’attestats esters da
 
 la furmaziun professiunala en il champ d’applicaziun da questa lescha.
-
-22
-23
-
-SR 241
-Frasa integrada tras la cifra II da la LF dals 17 da dec. 2004, en vigur dapi ils
-5 d’oct. 2005 (AS 2005 4635; BBl 2004 145).
-
-23
-
-412.10
-
-Furmaziun professiunala
-
 2 Il Cussegl federal po concluder en atgna cumpetenza cunvegnas internaziunalas
 
 per promover la collavuraziun e la mobilitad internaziunala en il champ da la
@@ -1683,12 +1770,12 @@ la scienza. Ils chantuns han il dretg da proponer trais commembras u commembers.
 4 Il SEFRI maina il secretariat.
 
 Art. 70
-1
 
 Incumbensas da la cumissiun federala per la furmaziun
 professiunala
 
-La cumissiun per la furmaziun professiunala ha las suandantas incumbensas:
+1 La cumissiun per la furmaziun professiunala ha las suandantas incumbensas:
+
 a.
 
 ella cusseglia las autoritads federalas en dumondas generalas da la furmaziun professiunala, en dumondas dal svilup e da la coordinaziun sco er
@@ -1710,19 +1797,18 @@ Art. 71
 
 Cumissiun federala per la maturitad professiunala
 
-Il Cussegl federal nominescha ina cumissiun federala per la maturitad professiunala.24 La cumissiun è l’organ consultativ per dumondas da la maturitad professiunala, en spezial per dumondas davart la renconuschientscha da proceduras da
+Il Cussegl federal nominescha ina cumissiun federala per la maturitad professiunala.29 La cumissiun è l’organ consultativ per dumondas da la maturitad professiunala, en spezial per dumondas davart la renconuschientscha da proceduras da
 qualificaziun.
-
-24
-
-24
+29
 
 Versiun tenor la cifra I 6.2 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns
 extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
 
-Furmaziun professiunala. LF
+25
 
 412.10
+
+Furmaziun professiunala
 
 10. chapitel Disposiziuns finalas
 Art. 72
@@ -1753,18 +1839,17 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2004 25
+Data da l’entrada en vigur: 1. da schaner 200430
 
-25
+30
+
+26
 
 COCF dals 19 da nov. 2003.
 
-25
+Furmaziun professiunala. LF
 
 412.10
-
-Furmaziun professiunala
-
 Agiunta
 (art. 72)
 
@@ -1773,26 +1858,32 @@ I
 Ils suandants decrets vegnan abolids:
 1.
 
-Lescha federala dals 19 d’avrigl 197826 davart la furmaziun professiunala;
+Lescha federala dals 19 d’avrigl 197831 davart la furmaziun professiunala;
 
 2.
 
-Lescha federala dals 19 da zercladur 199227 davart ils agids finanzials a
-las scolas professiunalas superiuras da lavur sociala.
+Lescha federala dals 19 da zercladur 199232 davart ils agids finanzials a
+las scolas spezialisadas superiuras da lavur sociala.
 
 II
 Ils decrets qua sutvart vegnan midads sco suonda:
-…28
+…33
 
-26
+31
 
-27
-28
-
-26
+32
+33
 
 [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra
 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta
 cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2].
 [AS 1992 1973]
 Las midadas pon vegnir consultadas en il AS 2003 4557.
+
+27
+
+412.10
+
+28
+
+Furmaziun professiunala
