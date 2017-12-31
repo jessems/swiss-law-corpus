@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.200"
 title: "Gesetz über die Einwohnerregister und weitere Personen- und Objektregister"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/52031/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9817"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 171.200
 
 Gesetz über die Einwohnerregister und weitere Personenund Objektregister * (Einwohnerregistergesetz, ERG)
-Vom 15. Juni 2010 (Stand 1. März 2015)
+Vom 15. Juni 2010 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 2. März 2010 3),
+nach Einsicht in die Botschaft der Regierung vom 2. März 20103),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -130,8 +130,7 @@ GWR fortlaufend zu bereinigen und aktuell zu halten.
 Für die Führung des Objektregisters, die Bereinigung und Aktualisierung des GWR
 sowie die Bestimmung und Nachführung des EWID darf die Gemeinde die Daten
 folgender Behörden und Institutionen verwenden:
-a)
-Amt für Schätzungswesen;
+a) * Amt für Immobilienbewertung;
 b)
 Grundbuchämter;
 c)
@@ -142,7 +141,7 @@ durch ein Abrufverfahren erfolgen.
 Art. 11
 Angaben von Privaten
 1
-Die Gemeinde kann in Einzelfällen zur Sicherstellung der Aktualität des Objektre gisters und des GWR sowie zur sicheren Zuweisung des EWID von den Eigentüme rinnen beziehungsweise Eigentümern und Liegenschaftsverwaltungen Angaben über
+Die Gemeinde kann in Einzelfällen zur Sicherstellung der Aktualität des Objektregisters und des GWR sowie zur sicheren Zuweisung des EWID von den Eigentümerinnen beziehungsweise Eigentümern und Liegenschaftsverwaltungen Angaben über
 die Wohnungen, Bewohnenden und Nutzenden verlangen.
 3
 
@@ -183,8 +182,8 @@ Art. 15
 2. Vermietende und Arbeitgebende
 1
 Liegenschaftsverwaltungen, Vermietende und andere Logisgebende haben der
-Gemeinde die Mietenden und Logisnehmenden, welche sich niederlassen oder mindestens während 90 aufeinanderfolgender Tage oder 90 Tagen innerhalb eines Jahres
-aufhalten werden, innert 14 Tagen ab deren Zuzug zu melden.
+Gemeinde die Mietenden und Logisnehmenden, welche sich niederlassen oder mindestens während 90 aufeinanderfolgender Tage oder 90 Tagen innerhalb eines
+Jahres aufhalten werden, innert 14 Tagen ab deren Zuzug zu melden.
 2
 Ebenso sind Weg- und Umzüge zu melden. Dies gilt auch für Umzüge innerhalb
 derselben Liegenschaft.
@@ -231,8 +230,7 @@ Datenquellen
 1
 Für die Erstvergabe, Pflege und Nachführung der amtlichen Wohnungsnummer
 darf die Gemeinde die Daten folgender Behörden und Institutionen verwenden:
-a)
-Amt für Schätzungswesen;
+a) * Amt für Immobilienbewertung;
 b)
 Grundbuchämter;
 c)
@@ -270,8 +268,7 @@ a)
 den Eigentümerinnen und Eigentümern;
 b)
 den Liegenschaftsverwaltungen;
-c)
-dem Amt für Schätzungswesen;
+c) * dem Amt für Immobilienbewertung;
 d)
 den Grundbuchämtern;
 e)
@@ -320,7 +317,7 @@ Art. 27
 Datenaustausch
 1. mit dem Bund
 1
-Die Datenlieferung an den und der Datenaustausch mit dem Bund gemäss überge ordnetem Recht erfolgen elektronisch über die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex).
+Die Datenlieferung an den und der Datenaustausch mit dem Bund gemäss übergeordnetem Recht erfolgen elektronisch über die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex).
 Art. 28
 2. zwischen den Gemeinden
 1
@@ -330,7 +327,7 @@ Art. 29
 3. mit dem Kanton
 1
 Die Gemeinde liefert dem Kanton die Daten ihrer Personen- und Objektregister.
-Die Regierung regelt die Form und die Periodizität sowie die Entschädigung für Da tenlieferungen, welche diejenigen an den Bund übertreffen. *
+Die Regierung regelt die Form und die Periodizität sowie die Entschädigung für Datenlieferungen, welche diejenigen an den Bund übertreffen. *
 2
 …*
 3
@@ -367,11 +364,10 @@ Art. 30b *
 Die Daten des zentralen Personen- und Objektregisters dienen dem Kanton und den
 Gemeinden zur Erfüllung ihrer gesetzlichen Aufgaben und zu statistischen Auswertungen.
 2
-Die Dienststellen des Kantons erhalten Zugriff auf die Daten, welche sie zur Erfül lung ihrer gesetzlichen Aufgaben benötigen.
+Die Dienststellen des Kantons erhalten Zugriff auf die Daten, welche sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 3
 Die Regierung bezeichnet die öffentlich-rechtlichen Anstalten des Kantons, welche
-Zugriff auf die Daten erhalten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben
-benötigen.
+Zugriff auf die Daten erhalten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 4
 Die Regierung gewährt Gemeindebehörden Zugriff auf die Daten, die ihr Gebiet
 betreffen und die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
@@ -386,8 +382,7 @@ Die Daten sind zu anonymisieren, sobald es der Zweck des Bearbeitens erlaubt.
 2
 Die Zugriffe auf Personendaten sind zu protokollieren und zu überprüfen.
 3
-Die Regierung regelt die Details über technische Standards, organisatorische Mindestvorgaben und die Mitwirkungspflichten der zugriffsberechtigten Stellen und
-Behörden.
+Die Regierung regelt die Details über technische Standards, organisatorische Mindestvorgaben und die Mitwirkungspflichten der zugriffsberechtigten Stellen und Behörden.
 Art. 31
 Zusätzliche und eigene Datenerhebungen
 1
@@ -440,7 +435,8 @@ Aufenthalt.
 Art. 35
 Erfassung
 1
-Die Regierung regelt die Erfassung des statistischen Aufenthalts durch die Gemein de in Berücksichtigung der Mindestanforderungen des BFS.
+Die Regierung regelt die Erfassung des statistischen Aufenthalts durch die
+Gemeinde in Berücksichtigung der Mindestanforderungen des BFS.
 Art. 36
 Meldepflicht für Leitende von Kollektivhaushalten
 1
@@ -459,29 +455,29 @@ Lieferung der Daten betreffend Personen mit statistischem Aufenthalt.
 Art. 38
 Strafe
 1
-Wer Vorschriften dieses Gesetzes verletzt, wird von der Gemeinde mit Busse bis zu
-2000 Franken bestraft.
+Wer Vorschriften dieses Gesetzes verletzt, wird von der Gemeinde mit Busse bis
+zu 2000 Franken bestraft.
 2
 In leichten Fällen kann eine Verwarnung ausgesprochen oder von einer Strafverfolgung abgesehen werden.
 Art. 39
 Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Niederlassung der
-Schweizer vom 20. Mai 19841) aufgehoben.
+Schweizer vom 20. Mai 19844) aufgehoben.
 Art. 40
 
-Änderung bisherigen Rechts2)
+Änderung bisherigen Rechts5)
 
 Art. 41
 Referendum und Inkrafttreten
 1
 Dieses Gesetz unterliegt dem fakultativen Referendum.
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 3).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes6).
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 10
 
@@ -503,6 +499,9 @@ Beschluss
 17.02.2015
 17.02.2015
 17.02.2015
+07.12.2016
+07.12.2016
+07.12.2016
 
 Inkrafttreten
 01.12.2010
@@ -515,6 +514,9 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -527,6 +529,9 @@ Art. 29 Abs. 3
 Art. 30a
 Art. 30b
 Art. 30c
+Art. 10 Abs. 2, a)
+Art. 20 Abs. 1, a)
+Art. 23 Abs. 1, c)
 
 Änderung
 Erstfassung
@@ -539,6 +544,9 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2015-012
@@ -550,6 +558,9 @@ AGS Fundstelle
 2015-012
 2015-012
 2015-012
+2017-034
+2017-034
+2017-034
 
 11
 
@@ -561,6 +572,9 @@ Erlass
 Erlasstitel
 Art. 1 Abs. 1
 Art. 1 Abs. 2
+Art. 10 Abs. 2, a)
+Art. 20 Abs. 1, a)
+Art. 23 Abs. 1, c)
 Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 29 Abs. 3
@@ -575,6 +589,9 @@ Beschluss
 17.02.2015
 17.02.2015
 17.02.2015
+07.12.2016
+07.12.2016
+07.12.2016
 17.02.2015
 17.02.2015
 17.02.2015
@@ -587,6 +604,9 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+01.01.2018
+01.01.2018
+01.01.2018
 01.03.2015
 01.03.2015
 01.03.2015
@@ -600,6 +620,9 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -610,6 +633,9 @@ AGS Fundstelle
 2015-012
 2015-012
 2015-012
+2017-034
+2017-034
+2017-034
 2015-012
 2015-012
 2015-012
