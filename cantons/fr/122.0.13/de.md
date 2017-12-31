@@ -3,102 +3,108 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/29510/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/29519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
 
 122.0.13
-Verordnung
-vom 9. Juli 2002
-
-zur Bezeichnung der Verwaltungseinheiten der Direktionen
-des Staatsrats und der Staatskanzlei
+Verordnung zur Bezeichnung der Verwaltungseinheiten der
+Direktionen des Staatsrats und der Staatskanzlei
+vom 09.07.2002 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
-vom 16. Oktober 2001 über die Organisation des Staatsrates und der
-Verwaltung (SVOG),
+vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung (SVOG),
 
 beschliesst:
 Art. 1
-
 Direktion für Erziehung, Kultur und Sport (EKSD)
-
 1
-
-Der Direktion für Erziehung, Kultur und Sport sind folgende
-Verwaltungseinheiten unterstellt:
+Der Direktion für Erziehung, Kultur und Sport sind folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-EKSD);
 b) das Amt für französischsprachigen obligatorischen Unterricht (FOA);
 c) das Amt für deutschsprachigen obligatorischen Unterricht (DOA);
 d) das Amt für Sonderpädagogik (SoA);
 e) das Amt für Unterricht der Sekundarstufe 2 (S2);
-f) das Amt für Universitätsfragen (UFA);
+f)
+das Amt für Universitätsfragen (UFA);
 g) das Amt für Berufsberatung und Erwachsenenbildung (BEA);
 h) das Amt für Ausbildungsbeiträge (ABBA);
-i) das Amt für Sport (SpA);
-j) das Amt für Kultur (KA);
+i)
+das Amt für Sport (SpA);
+j)
+das Amt für Kultur (KA);
 k) das Amt für Archäologie (AAFR);
-l) das Amt für Kulturgüter (KGA);
+l)
+das Amt für Kulturgüter (KGA);
 m) das Amt für Ressourcen (RA).
-2 Folgende Einheiten sind ihr administrativ zugewiesen:
+2
+Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Universität (Uni);
 b) die Pädagogische Hochschule (PH);
+c) …
 1
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+d)
+e)
+
 122.0.13
 
-c) …
-d) …
-e) die Kantonale Lehrmittelverwaltung (KLV).
+…
+die Kantonale Lehrmittelverwaltung (KLV).
+
 Art. 2
 Sicherheits- und Justizdirektion (SJD)
-1 Der Sicherheits- und Justizdirektion sind folgende Verwaltungseinheiten
+1
+Der Sicherheits- und Justizdirektion sind folgende Verwaltungseinheiten
 unterstellt:
 a) das Generalsekretariat (GS-SJD);
 b) die Kantonspolizei (Pol);
 c) das Amt für Bevölkerungsschutz und Militär (BSMA);
 d) das Amt für Bevölkerung und Migration (BMA);
 e) das Amt für Gewerbepolizei (GePoA);
-f) das Amt für Justiz (AJ);
-g) das Amt für Straf- und Massnahmenvollzug und Gefängnisse
-(ASMVG);
-gbis)das Amt für Bewährungshilfe (BHA);
+f)
+das Amt für Justiz (AJ);
+g) das Amt für Justizvollzug und Bewährungshilfe (JVBHA);
+gbis) ...
 h) …
-i) …
-j) …
-2 Folgende Einheiten sind ihr administrativ zugewiesen:
+i)
+…
+j)
+…
+2
+Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Amt für Strassenverkehr und Schifffahrt (ASS);
 b) die Kantonale Gebäudeversicherung (KGV);
 c) …
-d) die Anstalten von Bellechasse (AB);
+d) die Freiburger Strafanstalt (FRSA);
 e) …
 Art. 3
 
 Direktion der Institutionen und der Land- und Forstwirtschaft
 (ILFD)
-1 Der Direktion der Institutionen und der Land- und Forstwirtschaft sind
-folgende Verwaltungseinheiten unterstellt:
+1
+Der Direktion der Institutionen und der Land- und Forstwirtschaft sind folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-ILFD);
-b) das Amt für institutionelle Angelegenheiten, Einbürgerungen und
-Zivilstandswesen (IAEZA);
+b) das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (IAEZA);
 c) das Amt für Gemeinden (GemA);
-
+d) das Amt für Landwirtschaft (LwA);
+e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
 2
-
-122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-d) das Amt für Landwirtschaft (LwA);
-e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
-f) …
+122.0.13
+
+f)
+…
 g) das Amt für Wald, Wild und Fischerei (WaldA).
-2 Folgende Einheiten sind ihr administrativ zugewiesen:
+2
+Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Oberämter;
 b) …
 c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
@@ -106,123 +112,108 @@ d) die Nutztierversicherungsanstalt (Sanima);
 e) …
 Art. 4
 Volkswirtschaftsdirektion (VWD)
-1 Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten
-unterstellt:
+1
+Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-VWD);
 b) die Wirtschaftsförderung Kanton Freiburg (WIF);
 c) das Amt für den Arbeitsmarkt (AMA);
 d) das Handelsregisteramt (HRA);
 e) das Amt für Berufsbildung (BBA);
-f) das Amt für Energie (AfE);
+f)
+das Amt für Energie (AfE);
 g) das Amt für Statistik (StatA);
 h) das Wohnungsamt (WA).
-2 Folgende Einheiten sind ihr administrativ zugewiesen:
+2
+Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Öffentliche Arbeitslosenkasse (ÖALK);
 b) die Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
 Art. 5
 Direktion für Gesundheit und Soziales (GSD)
 1
-Der Direktion für Gesundheit und Soziales
-Verwaltungseinheiten unterstellt:
+Der Direktion für Gesundheit und Soziales sind folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-GSD);
 b) das Amt für Gesundheit (GesA);
 c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
 e) …
-
-sind
-
-folgende
-
+f)
+…
+g) …
 3
-
-122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-f) …
-g) …
+122.0.13
+
 h) …
-i) das Sozialvorsorgeamt (SVA);
-j) das Kantonale Sozialamt (KSA);
+i)
+das Sozialvorsorgeamt (SVA);
+j)
+das Kantonale Sozialamt (KSA);
 k) das Jugendamt (JA);
-l) …
-2 Folgende Einheiten sind ihr administrativ zugewiesen:
+l)
+…
+2
+Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das freiburger spital (HFR);
 b) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit
 (FPN);
 c) die Kantonale Sozialversicherungsanstalt (KSVA);
-d) das Büro für die Gleichstellung von Frau und Mann und für
-Familienfragen (GFB).
+d) das Büro für die Gleichstellung von Frau und Mann und für Familien fragen (GFB).
 Art. 6
-
 Finanzdirektion (FIND)
-
-1 Der Finanzdirektion sind folgende Verwaltungseinheiten unterstellt:
-
-a)
-b)
-c)
-d)
-e)
+1
+Der Finanzdirektion sind folgende Verwaltungseinheiten unterstellt:
+a) das Generalsekretariat (GS-FIND);
+b) die Finanzverwaltung (FinV);
+c) die Kantonale Steuerverwaltung (KSTV);
+d) …
+e) das Amt für Personal und Organisation (POA);
 f)
-g)
-h)
-
-das Generalsekretariat (GS-FIND);
-die Finanzverwaltung (FinV);
-die Kantonale Steuerverwaltung (KSTV);
-…
-das Amt für Personal und Organisation (POA);
 das Amt für Informatik und Telekommunikation (ITA);
-das Amt für Vermessung und Geomatik (VGA);
-die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
+g) das Amt für Vermessung und Geomatik (VGA);
+h) die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
 GBGl, GBBr, GBVi).
-2 Folgende Einheiten sind ihr administrativ zugewiesen:
+2
+Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Finanzinspektorat (FI);
 b) die Pensionskasse des Staatspersonals (PKSPF).
 Art. 7
-
 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
-
-Der Raumplanungs-, Umwelt und
-Verwaltungseinheiten unterstellt:
+1
+Der Raumplanungs-, Umwelt und Baudirektion sind folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-RUBD);
-
-Baudirektion
-
-sind
-
-folgende
-
+b) das Bau- und Raumplanungsamt (BRPA);
+c) das Amt für Umwelt (AfU);
 4
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+cbis)
+d)
+e)
+f)
+
 122.0.13
 
-b) das Bau- und Raumplanungsamt (BRPA);
-c) das Amt für Umwelt (AfU);
-cbis)das Amt für Mobilität (MobA);
-d) das Tiefbauamt (TBA);
-e) das Amt für Natur und Landschaft (ANL);
-f) das Hochbauamt (HBA).
+das Amt für Mobilität (MobA);
+das Tiefbauamt (TBA);
+das Amt für Natur und Landschaft (ANL);
+das Hochbauamt (HBA).
+
 Art. 8
-
 Staatskanzlei (SK)
-
-1 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
-
+1
+Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
 a) das Amt für Gesetzgebung (GeGA);
 b) das Amt für Drucksachen und Material (DMA);
 c) das Staatsarchiv (StAF).
-2 Ihr sind ausserdem die kantonale Behörde für Öffentlichkeit und
-Datenschutz (ÖDSB) sowie die kantonale Mediatorin oder der kantonale
-Mediator administrativ zugewiesen.
+2
+Ihr sind ausserdem die kantonale Behörde für Öffentlichkeit und Datenschutz (ÖDSB) sowie die kantonale Mediatorin oder der kantonale Mediator
+administrativ zugewiesen.
 Art. 9
-
 Zentrale Dienste
-
+1
 Folgende Verwaltungseinheiten sind zentrale Dienste im Sinne von Artikel
 51 SVOG:
 a) das Amt für Gesetzgebung;
@@ -230,39 +221,41 @@ b) die Finanzverwaltung;
 c) das Amt für Personal und Organisation;
 d) das Amt für Informatik und Telekommunikation;
 e) das Hochbauamt;
-f) das Amt für Drucksachen und Material;
+f)
+das Amt für Drucksachen und Material;
 g) das Staatsarchiv.
 Art. 10
-
 Organigramme
-
 1
-
-Die offiziellen Organigramme der Direktionen und der Staatskanzlei
-werden im Anhang zu dieser Verordnung aufgeführt.
-2 Das Amt für Personal und Organisation erlässt Richtlinien zu diesen
-Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf
-folgende Punkte beziehen:
-a) weitere Aspekte der grafischen Darstellung der Organigramme der
-Direktionen, die nötig sind, damit diese im Internet und in anderen
-Publikationen verbreitet werden können;
+Die offiziellen Organigramme der Direktionen und der Staatskanzlei werden im Anhang 1 zu dieser Verordnung aufgeführt.
+2
+Das Amt für Personal und Organisation erlässt Richtlinien zu diesen Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf folgende Punkte beziehen:
+a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
+b) Darstellung der Organigramme der Verwaltungseinheiten nach den
+Regeln des Corporate Design des Staates;
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+c)
+d)
+
 122.0.13
 
-b) Darstellung der Organigramme der Verwaltungseinheiten nach den
-Regeln des Corporate Design des Staates;
-c) Erstellungs- und Nachführungsprozess der Organigramme;
-d) Grundsätze der Veröffentlichung der Organigramme auf den Websites
+Erstellungs- und Nachführungsprozess der Organigramme;
+Grundsätze der Veröffentlichung der Organigramme auf den Websites
 des Staates und in anderen Publikationen.
+
 Art. 11
-
 Vollzug und Inkrafttreten
-
+1
 Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
 die am 1. Januar 2003 in Kraft tritt.
+
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
+
+Organigramme (Art. 10)
 
 6
 
@@ -270,70 +263,766 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
-Direktion für Erziehung, Kultur und Sport (EKSD)
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+09.07.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+03.12.2002
+21.12.2004
+21.12.2004
+18.05.2005
+28.06.2005
+12.12.2006
+12.12.2006
+27.03.2007
+27.03.2007
+03.07.2007
+03.07.2007
+04.09.2007
+04.09.2007
+10.12.2007
+10.12.2007
+10.12.2007
+11.02.2008
+11.02.2008
+19.05.2009
+19.05.2009
+15.09.2009
+15.09.2009
+15.09.2009
+29.06.2010
+29.06.2010
+30.11.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+06.12.2011
+06.12.2011
+06.12.2011
+20.12.2011
+28.02.2012
+28.02.2012
+13.03.2012
+
+Berührtes Element
+Erlass
+Erlasstitel
+Art. 1
+Art. 1
+Art. 2
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 2
+Art. 5
+Art. 8
+Art. 2
+Art. 2
+Anhang 1
+Art. 3
+Anhang 1
+Art. 2
+Anhang 1
+Art. 1
+Anhang 1
+Art. 3
+Art. 5
+Anhang 1
+Art. 5
+Anhang 1
+Art. 5
+Anhang 1
+Art. 3
+Art. 5
+Anhang 1
+Art. 2
+Anhang 1
+Art. 2
+Art. 2
+Art. 2
+Art. 8
+Art. 8
+Anhang 1
+Anhang 1
+Art. 4
+Art. 7
+Anhang 1
+Art. 2
+Art. 5
+Anhang 1
+Art. 10
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
 
 7
 
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2005
+01.01.2005
+01.06.2005
+01.07.2005
+01.01.2007
+01.01.2007
+01.03.2007
+01.03.2007
+01.07.2007
+01.07.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.06.2009
+01.06.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.07.2010
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+15.03.2012
+
+Quelle (ASF seit 2002)
+2002_078
+2002_132 (d)
+2002_132
+2002_131
+2002_131
+2002_132 (d)
+2002_131
+2002_131
+2002_131
+2002_131
+2002_131
+2002_131
+2004_166
+2004_166
+2005_049
+2005_070
+2006_161
+2006_161
+2007_044
+2007_044
+2007_072
+2007_072
+2007_082
+2007_082
+2007_126
+2007_126
+2007_126
+2008_016
+2008_016
+2009_057
+2009_057
+2009_102
+2009_102
+2009_102
+2010_075
+2010_075
+2010_153
+2010_144
+2010_138
+2010_138
+2010_144
+2010_144
+2010_138
+2011_135
+2011_135
+2011_135
+2011_148
+2012_017
+2012_017
+2012_023
+
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+Beschluss
+13.03.2012
+03.12.2012
+27.05.2014
+27.05.2014
+04.11.2014
+16.03.2015
+16.03.2015
+16.06.2015
+16.06.2015
+07.12.2015
+07.12.2015
+07.12.2015
+14.12.2015
+14.12.2015
+14.12.2015
+08.11.2016
+08.11.2016
+05.12.2017
+05.12.2017
+
+Berührtes Element
+Anhang 1
+Art. 3
+Art. 7
+Anhang 1
+Art. 5
+Art. 3
+Anhang 1
+Art. 6
+Anhang 1
+Art. 8
+Art. 9
+Anhang 1
+Art. 1
+Art. 4
+Anhang 1
+Art. 8
+Anhang 1
+Art. 2
+Anhang 1
+
+Änderungstyp
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
 
 122.0.13
 
-Sicherheits- und Justizdirektion (SJD)
+Inkrafttreten
+15.03.2012
+01.01.2013
+01.07.2014
+01.07.2014
+01.01.2015
+01.04.2015
+01.04.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
 
-Direktion
+Quelle (ASF seit 2002)
+2012_023
+2012_115
+2014_052
+2014_052
+2014_080
+2015_025
+2015_025
+2015_054
+2015_054
+2015_134
+2015_134
+2015_134
+2015_137
+2015_137
+2015_137
+2016_149
+2016_149
+2017_107
+2017_107
 
-Sicherheits- und Justizdirektion
-(SJD)
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2008
+01.01.2015
+01.01.2003
+01.01.2003
+01.01.2005
+01.07.2005
+01.01.2007
+01.07.2007
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2018
+01.01.2003
+01.03.2007
+01.01.2008
+01.01.2010
+01.01.2013
+01.04.2015
+01.01.2003
+01.01.2012
 
-Generalsekretariat
+Quelle (ASF seit 2002)
+2002_078
+2002_132 (d)
+2002_132
+2002_131
+2007_082
+2015_137
+2002_132 (d)
+2002_131
+2004_166
+2005_070
+2006_161
+2007_072
+2010_075
+2010_153
+2010_144
+2010_138
+2011_148
+2017_107
+2002_131
+2007_044
+2007_126
+2009_102
+2012_115
+2015_025
+2002_131
+2011_135
 
-Generalsekretariat
-(GS-SJD)
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Erlasstitel
+Art. 1
+Art. 1
+Art. 1
+Art. 1
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 4
+Art. 4
 
-Unterstellte
-Verwaltungseinheit
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-Kantonspolizei
-(Pol)
-
-Amt für
-Bevölkerungsschutz
-und Militär
-(BSMA)
-
-Amt für Bevölkerung
-und Migration
-(BMA)
-
-Amt für Gewerbepolizei
-(GePoA)
-
-Amt für Justiz
-(AJ)
-
-Amt für Straf- und
-Massnahmenvollzug
-und Gefängnisse
-(ASMVG)
-
-Kantonale
-Gebäudeversicherung
-(KGV)
-
-Anstalten von Bellechasse
-(AB)
-
-Amt für Bewährungshilfe
-(BHA)
-
-Administrativ
-zugewiesene Einheit
-
-Amt für Strassenverkehr
-und Schifffahrt
-(ASS)
+Beschluss
+09.07.2002
+03.12.2002
+03.12.2002
+03.12.2002
+04.09.2007
+14.12.2015
+03.12.2002
+03.12.2002
+21.12.2004
+28.06.2005
+12.12.2006
+03.07.2007
+29.06.2010
+30.11.2010
+14.12.2010
+14.12.2010
+20.12.2011
+05.12.2017
+03.12.2002
+27.03.2007
+10.12.2007
+15.09.2009
+03.12.2012
+16.03.2015
+03.12.2002
+06.12.2011
 
 8
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+Berührtes Element
+Art. 4
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 6
+Art. 6
+Art. 7
+Art. 7
+Art. 7
+Art. 8
+Art. 8
+Art. 8
+Art. 8
+Art. 8
+Art. 8
+Art. 9
+Art. 10
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Beschluss
+14.12.2015
+03.12.2002
+21.12.2004
+10.12.2007
+11.02.2008
+19.05.2009
+15.09.2009
+28.02.2012
+04.11.2014
+03.12.2002
+16.06.2015
+03.12.2002
+06.12.2011
+27.05.2014
+03.12.2002
+18.05.2005
+14.12.2010
+14.12.2010
+07.12.2015
+08.11.2016
+07.12.2015
+13.03.2012
+12.12.2006
+27.03.2007
+03.07.2007
+04.09.2007
+10.12.2007
+11.02.2008
+19.05.2009
+15.09.2009
+29.06.2010
+14.12.2010
+14.12.2010
+06.12.2011
+28.02.2012
+13.03.2012
+27.05.2014
+16.03.2015
+16.06.2015
+07.12.2015
+14.12.2015
+08.11.2016
+05.12.2017
+
+9
+
+Inkrafttreten
+01.01.2015
+01.01.2003
+01.01.2005
+01.01.2008
+01.01.2008
+01.06.2009
+01.01.2010
+01.01.2012
+01.01.2015
+01.01.2003
+01.01.2016
+01.01.2003
+01.01.2012
+01.07.2014
+01.01.2003
+01.06.2005
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2017
+01.01.2016
+15.03.2012
+01.01.2007
+01.03.2007
+01.07.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.06.2009
+01.01.2010
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2012
+15.03.2012
+01.07.2014
+01.04.2015
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2017
+01.01.2018
+
+122.0.13
+Quelle (ASF seit 2002)
+2015_137
+2002_131
+2004_166
+2007_126
+2008_016
+2009_057
+2009_102
+2012_017
+2014_080
+2002_131
+2015_054
+2002_131
+2011_135
+2014_052
+2002_131
+2005_049
+2010_138
+2010_144
+2015_134
+2016_149
+2015_134
+2012_023
+2006_161
+2007_044
+2007_072
+2007_082
+2007_126
+2008_016
+2009_057
+2009_102
+2010_075
+2010_144
+2010_138
+2011_135
+2012_017
+2012_023
+2014_052
+2015_025
+2015_054
+2015_134
+2015_137
+2016_149
+2017_107
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+ANHANG 1
+Organigramme (Art. 10)
+Direktion für Erziehung, Kultur und Sport (EKSD)
+
+1
+
+122.0.13
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+Sicherheits- und Justizdirektion (SJD)
+
+2
+
+122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
@@ -341,15 +1030,15 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD)
 
-9
+3
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-122.0.13
-
 Volkswirtschaftsdirektion (VWD)
 
-10
+4
+
+122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
@@ -408,28 +1097,28 @@ von Frau und Mann
 und für Familienfragen
 (GFB)
 
-11
+5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-122.0.13
 
 Finanzdirektion (FIND)
 
-12
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+6
 
 122.0.13
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
 
-13
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+7
 
 122.0.13
 
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
 Staatskanzlei (SK)
 
-14
+8
+
+122.0.13
