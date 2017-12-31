@@ -1,734 +1,458 @@
 ---
 jurisdiction: "UR"
 number: "3.9321"
-title: "VERORDNUNG über den Straf- und Massnahmenvollzug"
+title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/88460/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.9321/versions/910/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17910"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.9321
-VERORDNUNG
-über den Straf- und Massnahmenvollzug (VSMV)
-(vom 20. Dezember 2006 1 ; Stand am 1. Januar 2011)
+
+Verordnung<br>über den Straf- und Massnahmenvollzug
+
+(VSMV)
+
+Vom 20.12.2006 (Stand 01.01.2018)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 und auf Artikel
-372 ff. des Schweizerischen Strafgesetzbuches (StGB) 3 ,
+
+gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101) und auf Artikel 372 ff. des Schweizerischen Strafgesetzbuches (StGB, SR 311.0),
+
 beschliesst:
-1. Abschnitt:
-
-Allgemeines
 
-Artikel 1
+# 1 Allgemeines
 
-Zweck und Geltungsbereich
+###### Artikel 1 Zweck und Geltungsbereich
 
-1 Diese Verordnung regelt den Vollzug von Strafen und Massnahmen an
+<sup>1</sup> Diese Verordnung regelt den Vollzug von Strafen und Massnahmen an Erwachsenen.
 
-Erwachsenen.
-2 Sie gilt sinngemäss für Personen in Untersuchungs- und Sicherheitshaft,
+<sup>2</sup> Sie gilt sinngemäss für Personen in Untersuchungs- und Sicherheitshaft, soweit dies mit dem Haftzweck vereinbart ist und die Schweizerische Strafprozessordnung (SR 312.0) keine abweichenden Vorschriften enthält. \*
 
-soweit dies mit dem Haftzweck vereinbart ist und die Schweizerische Strafprozessordnung 4 keine abweichenden Vorschriften enthält. 5
-Artikel 2
+###### Artikel 2 Übergeordnetes Recht
 
-Übergeordnetes Recht
-
-Die Bestimmungen des Bundesrechts über den Straf- und Massnahmenvollzug sowie die Vorschriften des Konkordats über den Vollzug von Strafen
-und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem
-Recht der Kantone der Nordwest- und Innerschweiz 6 bleiben vorbehalten.
-2. Abschnitt:
+<sup>1</sup> Die Bestimmungen des Bundesrechts über den Straf- und Massnahmenvollzug sowie die Vorschriften des Konkordats über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz (RB 3.9324) bleiben vorbehalten.
 
-Zuständigkeiten
+# 2 Zuständigkeiten
 
-Artikel 3
+###### Artikel 3 Regierungsrat
 
-Regierungsrat
+<sup>1</sup> Der Regierungsrat:
 
-Der Regierungsrat:
-a) übt die Aufsicht über den Straf- und Massnahmenvollzug aus;
-___________
-1
+- a) übt die Aufsicht über den Straf- und Massnahmenvollzug aus
+- b) beurteilt Beschwerden gegen Verfügungen und Entscheide im Straf- und Massnahmenvollzug, soweit nicht ausdrücklich eine andere Behörde als Beschwerdeinstanz bezeichnet ist
 
-AB vom 5. Januar 2007
-RB 1.1101
-SR 311.0
-4
-SR 312.0
-5
-Fassung gemäss LRB vom 30. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-6
-RB 3.9324
-2
-3
-
-1
+###### Artikel 4 Zuständige Direktion
 
-3.9321
-b) beurteilt Beschwerden gegen Verfügungen und Entscheide im Straf- und
-Massnahmenvollzug, soweit nicht ausdrücklich eine andere Behörde als
-Beschwerdeinstanz bezeichnet ist.
-Artikel 4
-
-Zuständige Direktion
-
-1 Der zuständigen Direktion 7 obliegt der Straf- und Massnahmenvollzug. Sie
-
-erfüllt alle Aufgaben, die das StGB und die Schweizerische Strafprozessordnung 8 der Vollzugsbehörde oder der zuständigen Behörde überträgt
-und die das kantonale Recht nicht ausdrücklich einer anderen Stelle zuweist. Sie prüft die gesetzlichen Voraussetzungen zum Vollzug von Amtes
-wegen und beurteilt Einreden der Vollstreckungsverjährung.
-2 Sie hat insbesondere:
-a) die endgültige Entlassung nach Artikel 62b Absatz 2 StGB zu verfügen;
-b) Massnahmen nach Artikel 62c Absatz 1 StGB aufzuheben;
-c) dem Gericht zum Entscheid über den Vollzug der Reststrafe Mitteilung
-zu machen (Art. 62c Abs. 2 StGB);
-d) der Vormundschaftsbehörde gemäss Artikel 62c Absatz 5 StGB Mitteilung zu machen, wenn sie bei Aufhebung der Massnahme eine vormundschaftliche Massnahme für angezeigt hält;
-e) dem Gericht gemäss Artikel 62c Absatz 6 StGB zu beantragen, eine stationäre therapeutische Massnahme vor oder während des Vollzugs aufzuheben und durch eine andere zu ersetzen;
-f) die Prüfung der Entlassung aus dem Vollzug oder der Aufhebung der
-Massnahme gemäss Artikel 62d StGB vorzunehmen und den unabhängigen Sachverständigen nach Artikel 62d Absatz 2 StGB zu bestellen;
-g) gemäss Artikel 63 Absatz 3 StGB zu verfügen, dass der Täter vorübergehend stationär behandelt wird, wenn dies zur Einleitung der ambulanten Behandlung geboten ist. Die Bestimmungen über die notwendige
-Rechtsverbeiständung (Art. 201a StPO) sind vorbehalten;
-h) mindestens einmal jährlich zu prüfen, ob die ambulante Behandlung fortzusetzen oder aufzuheben ist (Art. 63a Abs. 1 StGB);
-i) nach Artikel 64b Absatz 1 StGB von Amtes wegen zu prüfen, ob und
-wann der Täter aus der Verwahrung bedingt entlassen werden kann und
-ob die Voraussetzungen für eine stationäre therapeutische Behandlung
-gegeben sind;
-j) dem Gericht die Änderung der Sanktion im Sinne von Artikel 65 StGB zu
-beantragen;
-k) die bedingte Entlassung, vorbehältlich der bedingten Entlassung Jugendlicher, zu verfügen (Art. 86 StGB).
-___________
-7
-8
-
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-SR 312.0
-
-2
-
-3.9321
-3 Sie kann den Straf- und Massnahmenvollzug der zuständigen Amtsstelle 9
+<sup>1</sup> Der zuständigen Direktion[^1] obliegt der Straf- und Massnahmenvollzug. Sie erfüllt alle Aufgaben, die das StGB und die Schweizerische Strafprozessordnung (SR 312.0) der Vollzugsbehörde oder der zuständigen Behörde überträgt und die das kantonale Recht nicht ausdrücklich einer anderen Stelle zuweist. Sie prüft die gesetzlichen Voraussetzungen zum Vollzug von Amtes wegen und beurteilt Einreden der Vollstreckungsverjährung.
 
-übertragen.
-4 … 10
+<sup>2</sup> Sie hat insbesondere:
 
-Artikel 5
-
-Zuständige Amtsstelle
+- a) die endgültige Entlassung nach Artikel 62b Absatz 2 StGB zu verfügen
+- b) Massnahmen nach Artikel 62c Absatz 1 StGB aufzuheben
+- c) dem Gericht zum Entscheid über den Vollzug der Reststrafe Mitteilung zu machen (Art. 62c Abs. 2 StGB)
+- d) \* der Erwachsenenschutzbehörde Mitteilung zu machen, wenn sie bei Aufhebung der strafrechtlichen Massnahme eine Massnahme des Erwachsenenschutzes für angezeigt hält (Art. 62c Abs. 5 StGB)
+- e) dem Gericht gemäss Artikel 62c Absatz 6 StGB zu beantragen, eine stationäre therapeutische Massnahme vor oder während des Vollzugs aufzuheben und durch eine andere zu ersetzen
+- f) die Prüfung der Entlassung aus dem Vollzug oder der Aufhebung der Massnahme gemäss Artikel 62d StGB vorzunehmen und den unabhängigen Sachverständigen nach Artikel 62d Absatz 2 StGB zu bestellen
+- g) \* gemäss Artikel 63 Absatz 3 StGB zu verfügen, dass der Täter vorübergehend stationär behandelt wird, wenn dies zur Einleitung der ambulanten Behandlung geboten ist. Die Bestimmungen über die notwendige Verteidigung (Art. 130 StPO) sind vorbehalten
+- h) mindestens einmal jährlich zu prüfen, ob die ambulante Behandlung fortzusetzen oder aufzuheben ist (Art. 63a Abs. 1 StGB)
+- i) \* nach Artikel 64b Absatz 1 StGB auf Gesuch hin oder von Amtes wegen zu prüfen, ob und wann der Täter aus der Verwahrung bedingt entlassen werden kann und ob die Voraussetzungen für eine stationäre therapeutische Behandlung gegeben sind
+- j) dem Gericht die Änderung der Sanktion im Sinne von Artikel 65 StGB zu beantragen
+- k) \* die Vollzugsform der gemeinnützigen Arbeit zu gewähren (Art. 79a StGB)
+- l) \* die elektronische Überwachung anzuordnen (Art. 79b StGB)
+- m) \* die bedingte Entlassung zu verfügen (Art. 86 StGB)
+- n) \* weitere Aufgaben der Strafbehörden zu vollziehen
 
-Die zuständige Amtsstelle 11 zieht Bussen und Geldstrafen ein.
-3. Abschnitt:
+<sup>3</sup> Sie kann den Straf- und Massnahmenvollzug der zuständigen Amtsstelle[^2] übertragen.
 
-Strafvollzug
+<sup>4</sup> … \*
 
-1. Unterabschnitt: G e m e i n n ü t z i g e A r b e i t
-Artikel 6
+###### Artikel 5 Zuständige Amtsstelle
 
-Zuständigkeit
-
-zuständige Direktion 12 ist für die Durchführung der gemeinnützigen
-Arbeit zuständig (Art. 37 StGB).
-2 Sie bestimmt, welche Einrichtungen für den Vollzug der gemeinnützigen
-Arbeit zugelassen werden.
-3 Sie schliesst mit dem Einsatzbetrieb eine Vereinbarung ab. Diese bezeichnet eine Person, die innerhalb des Einsatzbetriebes für die Leitung und
-Überwachung der Arbeit verantwortlich ist.
-4 Der Einsatzbetrieb meldet Unregelmässigkeiten bei der Ausführung der
-gemeinnützigen Arbeit unverzüglich der zuständigen Direktion 13 und bescheinigt die ordentliche Beendigung der gemeinnützigen Arbeit.
-1 Die
+<sup>1</sup> Die zuständige Amtsstelle[^3] zieht Bussen und Geldstrafen ein.
 
-Artikel 7
-
-Kosten und Haftung
+# 3 Strafvollzug
 
-1 Die verurteilte Person trägt die persönlichen Aufwendungen zur Leistung
+## 3.1 Gemeinnützige Arbeit
 
-der gemeinnützigen Arbeit, namentlich die Auslagen für die Arbeitskleidung,
-den Arbeitsweg und die Verpflegung.
-2 Für Schäden, die die verurteilte Person im Rahmen der gemeinnützigen
-Arbeit schuldhaft verursacht, haftet der Kanton vorbehältlich der bestehenden Versicherungen. Er kann auf die verurteilte Person zurückgreifen.
-3 Der Kanton versichert die verurteilte Person gegen die Folgen von Unfällen, soweit sie nicht bereits über eine ausreichende Versicherung verfügt.
+###### Artikel 6 Zuständigkeit
 
-___________
-9
+<sup>1</sup> Die zuständige Direktion[^4] ist für die Gewährung der Vollzugsform der gemeinnützigen Arbeit zuständig (Art. 79a StGB). \*
 
-Abteilung Strafvollzug und Schutzaufsicht; siehe Organisationsreglement (RB 2.3322).
-Aufgehoben durch LRB vom 30. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-11
-Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
-12
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-13
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-10
-
-3
+<sup>2</sup> Sie bestimmt, welche Einrichtungen für den Vollzug der gemeinnützigen Arbeit zugelassen werden.
 
-3.9321
-2. Unterabschnitt: N o r m a l v o l l z u g v o n
-Freiheitsstrafen
-Artikel 8
-1 Wenn keine besondere Vollzugsform möglich ist, verbüsst die verurteilte
+<sup>3</sup> Sie schliesst mit dem Einsatzbetrieb eine Vereinbarung ab. Diese bezeichnet eine Person, die innerhalb des Einsatzbetriebes für die Leitung und Überwachung der Arbeit verantwortlich ist.
 
-Person die Freiheitsstrafe im Normalvollzug (Art. 77 StGB).
-2 Der Normalvollzug findet in einer offenen Vollzugsanstalt statt, wenn die
+<sup>4</sup> Der Einsatzbetrieb meldet Unregelmässigkeiten bei der Ausführung der gemeinnützigen Arbeit unverzüglich der zuständigen Direktion[^5] und bescheinigt die ordentliche Beendigung der gemeinnützigen Arbeit.
 
-beschränkte Aufsichts- und Kontrollmöglichkeit zur Vermeidung einer
-Flucht, zur Verhinderung neuer Straftaten und zum Schutz der Öffentlichkeit
-ausreicht. In den übrigen Fällen wird die verurteilte Person in eine geschlossene Vollzugsanstalt oder eine geschlossene Abteilung einer offenen Anstalt eingewiesen.
-3. Unterabschnitt: H a l b g e f a n g e n s c h a f t
-Artikel 9
+###### Artikel 7 Kosten und Haftung
 
-Zuständigkeit
+<sup>1</sup> Die verurteilte Person trägt die persönlichen Aufwendungen zur Leistung der gemeinnützigen Arbeit, namentlich die Auslagen für die Arbeitskleidung, den Arbeitsweg und die Verpflegung.
 
-1 Die zuständige Direktion 14 prüft nach Eingang des Strafurteils die Voraus-
+<sup>2</sup> Für Schäden, die die verurteilte Person im Rahmen der gemeinnützigen Arbeit schuldhaft verursacht, haftet der Kanton vorbehältlich der bestehenden Versicherungen. Er kann auf die verurteilte Person zurückgreifen.
 
-setzungen zur Halbgefangenschaft (Art. 77b StGB).
-2 Sie legt in ihrer Verfügung über den Vollzug in der Form der Halbgefangenschaft die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenanteil und den Vollzugskostenvorschuss fest.
-3 Sind die Voraussetzungen zur Halbgefangenschaft nicht erfüllt, ordnet die
-zuständige Direktion 15 den Normalvollzug an.
-Artikel 10
+<sup>3</sup> Der Kanton versichert die verurteilte Person gegen die Folgen von Unfällen, soweit sie nicht bereits über eine ausreichende Versicherung verfügt.
 
-Kosten
+## 3.2 Normalvollzug von Freiheitsstrafen
 
-1 Die verurteilte Person, die ihre Strafe in der Form der Halbgefangenschaft
+###### Artikel 8
 
-verbüsst, hat für die vermehrten Umtriebe einen Beitrag zu leisten. Der in
-der Vollzugsverfügung festgelegte Vollzugskostenvorschuss ist vor dem
-Strafantritt zu leisten, der Restbetrag wird am Vollzugsende in Rechnung
-gestellt.
-2 Die Versicherung gegen Unfälle auf dem Arbeitsweg und am Arbeitsort ist
-Sache der verurteilten Person.
-3 An den Arbeitstagen ist die Verpflegung in der Regel Sache der verurteilten Person. An den Ruhetagen wird die Verpflegung in der Vollzugsanstalt
-abgegeben.
+<sup>1</sup> Wenn keine besondere Vollzugsform möglich ist, verbüsst die verurteilte Person die Freiheitsstrafe im Normalvollzug (Art. 77 StGB).
 
-___________
-14
-15
+<sup>2</sup> Der Normalvollzug findet in einer offenen Vollzugsanstalt statt, wenn die beschränkte Aufsichts- und Kontrollmöglichkeit zur Vermeidung einer Flucht, zur Verhinderung neuer Straftaten und zum Schutz der Öffentlichkeit ausreicht. In den übrigen Fällen wird die verurteilte Person in eine geschlossene Vollzugsanstalt oder eine geschlossene Abteilung einer offenen Anstalt eingewiesen.
 
-4
+## 3.3 Halbgefangenschaft
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+###### Artikel 9 Zuständigkeit
 
-3.9321
-Artikel 11
+<sup>1</sup> Die zuständige Direktion[^6] prüft auf Gesuch der verurteilten Person die Voraussetzungen zur Halbgefangenschaft (Art. 77b StGB). \*
 
-Widerruf und Vollzug der Reststrafe
+<sup>2</sup> Sie legt in ihrer Verfügung über den Vollzug in der Form der Halbgefangenschaft die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenanteil und den Vollzugskostenvorschuss fest.
 
-1 Die zuständige Direktion 16 widerruft die Bewilligung für den Vollzug in der
+<sup>3</sup> Sind die Voraussetzungen zur Halbgefangenschaft nicht erfüllt, ordnet die zuständige Direktion[^7] den Normalvollzug an.
 
-Form der Halbgefangenschaft, wenn:
-a) die Voraussetzungen für die Halbgefangenschaft weggefallen sind;
-b) die verurteilte Person die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder unter Einfluss von Alkohol oder
-Betäubungsmitteln einrückt;
-c) die inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält.
-2 Im Falle des Widerrufs ordnet die zuständige Direktion 17 die Verbüssung
-der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an.
-4. Unterabschnitt: T a g e w e i s e r V o l l z u g
-Artikel 12
+###### Artikel 10 Kosten
 
-Gesuch und Entscheid
+<sup>1</sup> Die verurteilte Person, die ihre Strafe in der Form der Halbgefangenschaft verbüsst, hat für die vermehrten Umtriebe einen Beitrag zu leisten. Der in der Vollzugsverfügung festgelegte Vollzugskostenvorschuss ist vor dem Strafantritt zu leisten, der Restbetrag wird am Vollzugsende in Rechnung gestellt.
 
-1 Das Gesuch, die Strafe im tageweisen Vollzug zu verbüssen, ist innerhalb
+<sup>2</sup> Die Versicherung gegen Unfälle auf dem Arbeitsweg und am Arbeitsort ist Sache der verurteilten Person.
 
-von 20 Tagen nach der Ankündigung des Strafvollzugs beziehungsweise
-der Vorladung zum Strafantritt schriftlich bei der zuständigen Direktion 18
-einzureichen (Art. 79 Abs. 2 StGB).
-2 Entspricht die zuständige Direktion 19 dem Gesuch, legt sie in ihrer Verfügung die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenvorschuss und den Vollzugskostenanteil fest.
-3 Wird das Gesuch abgelehnt, ordnet sie die Strafverbüssung im Normalvollzug an.
-Artikel 13
+<sup>3</sup> An den Arbeitstagen ist die Verpflegung in der Regel Sache der verurteilten Person. An den Ruhetagen wird die Verpflegung in der Vollzugsanstalt abgegeben.
 
-Kosten
+###### Artikel 11 Widerruf und Vollzug der Reststrafe
 
-1 Die verurteilte Person, die ihre Strafe in der Form des tageweisen Vollzugs
+<sup>1</sup> Die zuständige Direktion[^8] widerruft die Bewilligung für den Vollzug in der Form der Halbgefangenschaft, wenn:
 
-verbüsst, hat für die vermehrten Umtriebe einen Beitrag zu leisten. Der in
-der Vollzugsverfügung festgelegte Vollzugskostenvorschuss ist vor dem
-Strafantritt zu leisten. Der Restbetrag wird am Vollzugsende in Rechnung
-gestellt.
-2 Die Versicherung gegen Unfälle ist Sache der verurteilten Person.
+- a) die Voraussetzungen für die Halbgefangenschaft weggefallen sind
+- b) die verurteilte Person die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder unter Einfluss von Alkohol oder Betäubungsmitteln einrückt
+- c) die inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält
 
-___________
-16
+<sup>2</sup> Im Falle des Widerrufs ordnet die zuständige Direktion[^9] die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an.
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-18
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-19
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-17
+## 3.4 Elektronische Überwachung \*
 
-5
+###### Artikel 12 \* Gesuch und Entscheid
 
-3.9321
-Artikel 14
+<sup>1</sup> Die zuständige Direktion[^10] prüft auf Gesuch der verurteilten Person hin die Voraussetzungen der elektronischen Überwachung (Art. 79b StGB).
 
-Widerruf und Vollzug der Reststrafe
+<sup>2</sup> Sie legt in ihrer Verfügung über die Gewährung der elektronischen Über wachung die Vollzugsmodalitäten sowie den zu bezahlenden Vollzugskostenanteil fest.
 
-1 Die zuständige Direktion 20 widerruft die Bewilligung des tageweisen Voll-
+###### Artikel 13–14 \* …
 
-zugs, wenn:
-a) die verurteilte Person die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder unter Einfluss von Alkohol oder
-Betäubungsmitteln einrückt, oder
-b) die inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält.
-2 Sie ordnet im Falle des Widerrufs die Verbüssung der Freiheitsstrafe oder
-der Restfreiheitsstrafe im Normalvollzug an.
-5. Unterabschnitt: A r b e i t s - u n d W o h n e x t e r n a t
-Artikel 15
+## 3.5 Arbeits- und Wohnexternat
 
-Zuständigkeit
+###### Artikel 15 Zuständigkeit
 
-1 Die zuständige Direktion 21 entscheidet über die Zulassung zum Arbeits-
+<sup>1</sup> Die zuständige Direktion[^11] entscheidet über die Zulassung zum Arbeits- und Wohnexternat (Art. 77a StGB).
 
-und Wohnexternat (Art. 77a StGB).
-2 Sie regelt, wer die verurteilte Person im Wohnexternat betreut und überwacht.
-3 Die Dauer des Arbeitsexternats ist im Vollzugsplan im Rahmen der Anstaltsordnung nach den individuellen Verhältnissen festzulegen (Art. 75 Abs.
-3 StGB).
-Artikel 16
+<sup>2</sup> Sie regelt, wer die verurteilte Person im Wohnexternat betreut und überwacht.
 
-Kosten
+<sup>3</sup> Die Dauer des Arbeitsexternats ist im Vollzugsplan im Rahmen der Anstaltsordnung nach den individuellen Verhältnissen festzulegen (Art. 75 Abs. 3 StGB).
 
-Im Arbeitsexternat wird der verurteilten Person der Arbeitslohn gutgeschrieben. Daraus hat sie sich an den Vollzugskosten zu beteiligen (Art. 380 Abs.
-2 StGB).
-Artikel 17
+###### Artikel 16 Kosten
 
-Widerruf
+<sup>1</sup> Im Arbeitsexternat wird der verurteilten Person der Arbeitslohn gutgeschrieben. Daraus hat sie sich an den Vollzugskosten zu beteiligen (Art. 380 Abs. 2 StGB).
 
-1 Die zuständige Direktion 22 widerruft die Bewilligung der Versetzung in das
+###### Artikel 17 Widerruf
 
-Arbeits- und Wohnexternat, wenn:
-a) die Voraussetzungen nicht mehr erfüllt sind, oder
-b) die verurteilte Person die Anstaltsordnung verletzt.
-2 Die Vollzugsanstalt meldet der zuständigen Direktion 23 , wenn Widerrufsgründe vorliegen.
+<sup>1</sup> Die zuständige Direktion[^12] widerruft die Bewilligung der Versetzung in das Arbeits- und Wohnexternat, wenn:
 
-___________
-20
+- a) die Voraussetzungen nicht mehr erfüllt sind oder
+- b) die verurteilte Person die Anstaltsordnung verletzt
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-22
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-23
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-21
+<sup>2</sup> Die Vollzugsanstalt meldet der zuständigen Direktion[^13], wenn Widerrufsgründe vorliegen.
 
-6
+## 3.6 Bussen und Geldstrafen
 
-3.9321
-6. Unterabschnitt: B u s s e n u n d G e l d s t r a f e n
-Artikel 18
+###### Artikel 18 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Die zuständige Amtsstelle[^14] bestimmt bei Bussen und Geldstrafen die Zahlungsfrist und gestattet Ratenzahlungen.
 
-zuständige Amtsstelle 24 bestimmt bei Bussen und Geldstrafen die
-Zahlungsfrist und gestattet Ratenzahlungen.
-2 Sie kann die sofortige Bezahlung oder eine Sicherheitsleistung verlangen
-und leitet die Betreibung ein.
-3 Sie stellt Antrag auf Haftumwandlung.
-4 Die Gerichtskanzleien und die Staatsanwaltschaft haben der zuständigen
-Amtsstelle 25 von jedem rechtskräftigen Strafurteil und Strafbefehl Mitteilung
-zu machen.
-1 Die
+<sup>2</sup> Sie kann die sofortige Bezahlung oder eine Sicherheitsleistung verlangen und leitet die Betreibung ein.
 
-Artikel 19
+<sup>3</sup> Sie stellt Antrag auf Haftumwandlung.
 
-Umwandlung
+<sup>4</sup> Die Gerichtskanzleien und die Staatsanwaltschaft haben der zuständigen Amtsstelle[^15] von jedem rechtskräftigen Strafurteil und Strafbefehl Mitteilung zu machen.
 
-Die Umwandlung einer von einer Verwaltungsbehörde verhängten Busse in
-eine Ersatzfreiheitsstrafe oder gemeinnützige Arbeit erfolgt durch richterliche Anordnung gemäss Artikel 201 bis 203 der Strafprozessordnung.
-4. Abschnitt:
+###### Artikel 19 \* …
 
-Massnahmenvollzug
+# 4 Massnahmenvollzug
 
-1. Unterabschnitt: V e r w a h r u n g
-Artikel 20
+## 4.1 Verwahrung
 
-Zuständigkeiten
+###### Artikel 20 Zuständigkeiten
 
-1 Die zuständige Direktion 26 vollzieht die vom Gericht angeordnete Verwah-
+<sup>1</sup> Die zuständige Direktion[^16] vollzieht die vom Gericht angeordnete Verwahrung (Art. 64 StGB).
 
-rung (Art. 64 StGB).
-2 Sie prüft die Voraussetzungen der bedingten Entlassung aus der Verwah-
+<sup>2</sup> Sie prüft die Voraussetzungen der bedingten Entlassung aus der Verwahrung und trifft den entsprechenden Entscheid (Art. 64a Abs. 1 StGB).
 
-rung und trifft den entsprechenden Entscheid (Art. 64a Abs. 1 StGB).
-3 Sind die Voraussetzungen gemäss Artikel 64a Absatz 3 StGB erfüllt, stellt
+<sup>3</sup> Sind die Voraussetzungen gemäss Artikel 64a Absatz 3 StGB erfüllt, stellt sie dem Gericht Antrag auf Rückversetzung in den Verwahrungsvollzug.
 
-sie dem Gericht Antrag auf Rückversetzung in den Verwahrungsvollzug.
-Artikel 21
+###### Artikel 21 Fachkommissionen
 
-Fachkommissionen
+<sup>1</sup> Die Fachkommission des Strafvollzugskonkordats (RB 3.9324) beurteilt auf Antrag der zuständigen Direktion[^17] die Gefährlichkeit von Straftätern und Straftäterinnen und gibt Empfehlungen ab:
 
-Die Fachkommission des Strafvollzugskonkordats 27 beurteilt auf Antrag der
-zuständigen Direktion 28 die Gefährlichkeit von Straftätern und Straftäterinnen und gibt Empfehlungen ab:
-a) in den vom Bundesrecht vorgesehenen Fällen;
-___________
-24
+- a) in den vom Bundesrecht vorgesehenen Fällen
+- b) falls die Gemeingefährlichkeit eines Straftäters oder einer Straftäterin von der Vollzugsbehörde nicht eindeutig beantwortet werden kann, wenn Zweifel hinsichtlich der zu treffenden Massnahme bestehen oder trotz Bejahung der Gemeingefährlichkeit eine Vollzugslockerung in Erwägung gezogen wird
+- c) in Bezug auf die Vollzugsplanung, die Wahl des Vollzugsortes, die Therapien oder die Urlaube
 
-Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
-Abteilung Strafvollzug und Schutzaufsicht; siehe Organisationsreglement (RB 2.3322).
-26
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-27
-RB 3.9324
-28
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-25
+## 4.2 Stationäre therapeutische Massnahmen
 
-7
+###### Artikel 22 Zuständigkeit
 
-3.9321
-b) falls die Gemeingefährlichkeit eines Straftäters oder einer Straftäterin
-von der Vollzugsbehörde nicht eindeutig beantwortet werden kann, wenn
-Zweifel hinsichtlich der zu treffenden Massnahme bestehen oder trotz
-Bejahung der Gemeingefährlichkeit eine Vollzugslockerung in Erwägung
-gezogen wird;
-c) in Bezug auf die Vollzugsplanung, die Wahl des Vollzugsortes, die Therapien oder die Urlaube.
-2. Unterabschnitt: S t a t i o n ä r e t h e r a p e u t i s c h e
-Massnahmen
-Artikel 22
+<sup>1</sup> Die zuständige Direktion[^18] vollzieht stationäre therapeutische Massnahmen (Art. 59 StGB).
 
-Zuständigkeit
+<sup>2</sup> Sie erlässt sämtliche Anordnungen und Verfügungen im Zusammenhang mit der Massnahme, soweit sie nicht den Gerichten vorbehalten sind.
 
-zuständige Direktion 29 vollzieht stationäre therapeutische Massnahmen (Art. 59 StGB).
-2 Sie erlässt sämtliche Anordnungen und Verfügungen im Zusammenhang
-mit der Massnahme, soweit sie nicht den Gerichten vorbehalten sind.
-3 Wenn die entsprechenden Voraussetzungen erfüllt sind, entlässt die zuständige Direktion 30 die verurteilte Person bedingt aus dem Massnahmenvollzug und setzt die Probezeit gemäss Artikel 62 StGB an.
-4 Ist aufgrund des Verhaltens der bedingt entlassenen Person während der
-Probezeit ernsthaft zu erwarten, dass sie eine Tat im Sinne von Artikel 64
-Absatz 1 StGB begehen könnte, beantragt die zuständige Direktion 31 dem
-Gericht die Rückversetzung in den Massnahmenvollzug.
-1 Die
+<sup>3</sup> Wenn die entsprechenden Voraussetzungen erfüllt sind, entlässt die zuständige Direktion[^19] die verurteilte Person bedingt aus dem Massnahmenvollzug und setzt die Probezeit gemäss Artikel 62 StGB an.
 
-Artikel 23
+<sup>4</sup> Ist aufgrund des Verhaltens der bedingt entlassenen Person während der Probezeit ernsthaft zu erwarten, dass sie eine Tat im Sinne von Artikel 64 Absatz 1 StGB begehen könnte, beantragt die zuständige Direktion[^20] dem Gericht die Rückversetzung in den Massnahmenvollzug.
 
-Mitwirkungspflicht
+###### Artikel 23 Mitwirkungspflicht
 
-Die verurteilte Person hat beim Massnahmenvollzug mitzuwirken.
-3. Unterabschnitt: A m b u l a n t e M a s s n a h m e n
-Artikel 24
+<sup>1</sup> Die verurteilte Person hat beim Massnahmenvollzug mitzuwirken.
 
-Zuständigkeit
+## 4.3 Ambulante Massnahmen
 
-1 Die zuständige Direktion 32 vollzieht ambulante Massnahmen mit Strafauf-
+###### Artikel 24 Zuständigkeit
 
-schub (Art. 63 StGB).
-2 Ambulante Massnahmen während des Freiheitsentzugs vollzieht die zu-
+<sup>1</sup> Die zuständige Direktion[^21] vollzieht ambulante Massnahmen mit Strafaufschub (Art. 63 StGB).
 
-ständige Direktion 33 in Zusammenarbeit mit der Vollzugsanstalt.
+<sup>2</sup> Ambulante Massnahmen während des Freiheitsentzugs vollzieht die zuständige Direktion[^22] in Zusammenarbeit mit der Vollzugsanstalt.
 
-___________
-29
+<sup>3</sup> Die zuständige Direktion[^23] legt gestützt auf das zu vollziehende Urteil das zu erreichende Massnahmenziel und die Vollzugsinstitution fest. Sie holt bei der therapeutischen Fachperson die Berichte ein.
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-31
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-32
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-33
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-30
+<sup>4</sup> Verfügt die zuständige Direktion[^24] zur Einleitung der ambulanten Behandlung eine stationäre Massnahme nach Artikel 63 Absatz 3 StGB, sind die Bestimmungen über die notwendige Rechtsverbeiständung gemäss Artikel 201a der Strafprozessordnung vorbehalten.
 
-8
+###### Artikel 25 Therapeutische Fachperson und Mitwirkungspflicht
 
-3.9321
-3 Die zuständige Direktion 34 legt gestützt auf das zu vollziehende Urteil das
-zu erreichende Massnahmenziel und die Vollzugsinstitution fest. Sie holt bei
-der therapeutischen Fachperson die Berichte ein.
-4 Verfügt die zuständige Direktion 35 zur Einleitung der ambulanten Behandlung eine stationäre Massnahme nach Artikel 63 Absatz 3 StGB, sind die
-Bestimmungen über die notwendige Rechtsverbeiständung gemäss Artikel
-201a der Strafprozessordnung vorbehalten.
+<sup>1</sup> Wurde der verurteilten Person Strafaufschub gewährt, bestimmt die zuständige Direktion[^25] die geeignete therapeutische Fachperson. Die verurteilte Person hat bei der Bestimmung der Fachperson mitzuwirken, namentlich indem sie der Vollzugsbehörde entsprechende Vorschläge unterbreitet.
 
-Artikel 25
+<sup>2</sup> Die verurteilte Person hat während des Vollzugs erreichbar zu sein. Sie teilt der zuständigen Direktion[^26] den Wechsel des Wohnsitzes oder Arbeitsplatzes unaufgefordert und ohne Verzug mit.
 
-Therapeutische Fachperson und Mitwirkungspflicht
+<sup>3</sup> Wird die ambulante Massnahme während des Freiheitsentzugs vollzogen, ist in der Regel das bestehende Angebot der Vollzugsanstalt zu nutzen. Ausnahmen können von der zuständigen Direktion[^27] in Absprache mit der Vollzugsanstalt bewilligt werden.
 
-1 Wurde der
+## 4.4 Andere Massnahmen
 
-verurteilten Person Strafaufschub gewährt, bestimmt die zuständige Direktion 36 die geeignete therapeutische Fachperson. Die verurteilte Person hat bei der Bestimmung der Fachperson mitzuwirken, namentlich
-indem sie der Vollzugsbehörde entsprechende Vorschläge unterbreitet.
-2 Die verurteilte Person hat während des Vollzugs erreichbar zu sein. Sie
-teilt der zuständigen Direktion 37 den Wechsel des Wohnsitzes oder Arbeitsplatzes unaufgefordert und ohne Verzug mit.
-3 Wird die ambulante Massnahme während des Freiheitsentzugs vollzogen,
-ist in der Regel das bestehende Angebot der Vollzugsanstalt zu nutzen.
-Ausnahmen können von der zuständigen Direktion 38 in Absprache mit der
-Vollzugsanstalt bewilligt werden.
-4. Unterabschnitt: A n d e r e M a s s n a h m e n
-Artikel 26
+###### Artikel 26 \* Berufsverbot
 
-Berufsverbot
+<sup>1</sup> Die zuständige Direktion5 vollzieht das Tätigkeits-, Kontakt- und Rayonverbot (Art. 67, 67a, 67b, 67c, 67d StGB).
 
-1 Die zuständige Direktion 39 vollzieht das Berufsverbot (Art. 67 StGB).
-2 Sie versorgt die betroffenen Behörden mit den notwendigen Mitteilungen
+<sup>2</sup> Sie versorgt die betroffenen Behörden mit den notwendigen Mitteilungen und Vollzugsaufträgen.
 
-und Vollzugsaufträgen.
-Artikel 27
+<sup>3</sup> Sie kann für die Überwachung des Verbots gemäss Artikel 67b StGB die elektronische Überwachung anordnen.
 
-Fahrverbot
+###### Artikel 27 Fahrverbot
 
-zuständige Direktion 40 vollzieht das vom Gericht ausgesprochene
-Fahrverbot (Art. 67b StGB).
-1 Die
+<sup>1</sup> Die zuständige Direktion[^28] vollzieht das vom Gericht ausgesprochene Fahrverbot (Art. 67e StGB). \*
 
-___________
-34
+<sup>2</sup> Sie meldet den Entzug des Lernfahr- oder des Führerausweises der zuständigen Amtsstelle[^29], welche die Eintragung im Fahrberechtigungsregister vornimmt.
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-37
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-38
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-39
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-40
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-35
-36
+# 5 Allgemeine Regeln des Vollzugs von Freiheitsstrafen und freiheitsentziehenden Massnahmen
 
-9
+###### Artikel 28 Übermittlung der Urteile und Strafakten
 
-3.9321
-2 Sie meldet den Entzug des Lernfahr- oder des Führerausweises der zu-
+<sup>1</sup> Die Gerichtskanzleien und die Staatsanwaltschaft haben der zuständigen Amtsstelle[^30] von jedem rechtskräftigen Strafurteil und Strafbefehl unverzüglich schriftlich Mitteilung zu machen, ebenso von der Umwandlung von Strafen.
 
-ständigen Amtsstelle 41 , welche die Eintragung im Fahrberechtigungsregister
-vornimmt.
+<sup>2</sup> Sie stellen der zuständigen Amtsstelle[^31] die Strafakten auf Anfrage hin zur Verfügung.
 
-5. Abschnitt:
+###### Artikel 29 Einweisung
 
-Allgemeine Regeln des Vollzugs von Freiheitsstrafen
-und freiheitsentziehenden Massnahmen
+<sup>1</sup> Bei Freiheitsstrafen von mehr als einem Jahr sowie bei Massnahmen ist der Vollzug nach Eintritt der Rechtskraft sofort, im Übrigen in der Regel binnen drei Monaten anzuordnen.
 
-Artikel 28
+<sup>2</sup> Die zuständige Direktion[^32] bestimmt die Vollzugsanstalt und weist die verurteilte Person zum Vollzug einer unbedingten Freiheitsstrafe oder einer freiheitsentziehenden Massnahme ein. Sie erlässt eine Einweisungsverfügung und legt darin die erforderlichen Anordnungen, Bedingungen und Auflagen fest.
 
-Übermittlung der Urteile und Strafakten
+<sup>3</sup> Die Einweisungsverfügung enthält unter anderem das Urteil, die Vollzugseinrichtung, die Vollzugsdaten, besondere Anordnungen und die Rechtsmittelbelehrung.
 
-1 Die Gerichtskanzleien und die Staatsanwaltschaft haben der zuständigen
+<sup>4</sup> … \*
 
-Amtsstelle 42 von jedem rechtskräftigen Strafurteil und Strafbefehl unverzüglich schriftlich Mitteilung zu machen, ebenso von der Umwandlung von Strafen.
-2 Sie stellen der zuständigen Amtsstelle 43 die Strafakten auf Anfrage hin zur
-Verfügung.
-Artikel 29
+###### Artikel 30 Unterbruch des Vollzugs
 
-Einweisung
+<sup>1</sup> Aus wichtigen Gründen kann die zuständige Direktion[^33] auf schriftliches Gesuch hin den Vollzug unterbrechen (Art. 92 StGB).
 
-1 Bei Freiheitsstrafen von mehr als einem Jahr sowie bei Massnahmen ist
+<sup>2</sup> Mit dem Aufschub des Vollzugs können Auflagen verbunden werden.
 
-der Vollzug nach Eintritt der Rechtskraft sofort, im Übrigen in der Regel binnen drei Monaten anzuordnen.
-2 Die zuständige Direktion 44 bestimmt die Vollzugsanstalt und weist die verurteilte Person zum Vollzug einer unbedingten Freiheitsstrafe oder einer
-freiheitsentziehenden Massnahme ein. Sie erlässt eine Einweisungsverfügung und legt darin die erforderlichen Anordnungen, Bedingungen und Auflagen fest.
-3 Die Einweisungsverfügung enthält unter anderem das Urteil, die Vollzugseinrichtung, die Vollzugsdaten, besondere Anordnungen und die
-Rechtsmittelbelehrung.
-4-6 45
+###### Artikel 31 Vollzugsplan
 
-Artikel 30
+<sup>1</sup> Die zuständige Direktion[^34] sorgt dafür, dass zusammen mit den Gefangenen ein Vollzugsplan erstellt wird (Art. 75 Abs. 3 StGB).
 
-Unterbruch des Vollzugs
+<sup>2</sup> Der Vollzugsplan ist periodisch zu überprüfen und bei Bedarf anzupassen.
 
-1 Aus wichtigen Gründen kann die zuständige Direktion 46 auf schriftliches
+###### Artikel 32 Anstaltsordnung
 
-Gesuch hin den Vollzug unterbrechen (Art. 92 StGB).
-2 Mit dem Aufschub des Vollzugs können Auflagen verbunden werden.
+<sup>1</sup> Die Gefangenen sind der Anstaltsordnung der Vollzugseinrichtung und den Richtlinien des Strafvollzugskonkordats (RB 3.9324) unterstellt.
 
-___________
-41
+###### Artikel 33 Verlegung
 
-Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
-Abteilung Strafvollzug und Schutzaufsicht; siehe Organisationsreglement (RB 2.3322).
-Abteilung Strafvollzug und Schutzaufsicht; siehe Organisationsreglement (RB 2.3322).
-44
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-45
-Aufgehoben durch LRB vom 30. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-46
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-42
-43
+<sup>1</sup> Die zuständige Direktion[^35] kann die verurteilte Person zur Fortsetzung des Vollzugs in eine andere Vollzugseinrichtung, in eine psychiatrische Klinik oder in eine anerkannte private Institution verlegen, wenn ihr Zustand, ihr Verhalten oder die Sicherheit dies notwendig macht, ihre Behandlung dies erfordert oder ihre Eingliederung dadurch eher erreicht wird.
 
-10
+###### Artikel 34 Urlaub
 
-3.9321
-Artikel 31
+<sup>1</sup> Die zuständige Direktion[^36] kann der verurteilten Person begleiteten oder unbegleiteten Urlaub gewähren (Art. 84 Abs. 6 StGB).
 
-Vollzugsplan
+<sup>2</sup> Sie kann die Befugnis zur Gewährung von Urlaub an die Leitung der Vollzugseinrichtung delegieren.
 
-1 Die zuständige Direktion 47 sorgt dafür, dass zusammen mit den Gefange-
+###### Artikel 35 Arbeit
 
-nen ein Vollzugsplan erstellt wird (Art. 75 Abs. 3 StGB).
-2 Der Vollzugsplan ist periodisch zu überprüfen und bei Bedarf anzupassen.
+<sup>1</sup> Die verurteilte Person im Normalvollzug ist zur Arbeit verpflichtet, soweit die Vollzugsanstalt über ein entsprechendes Angebot verfügt. Der Arbeitseinsatz kann ausserhalb der Vollzugsanstalt geleistet werden, wenn die Voraussetzungen des Arbeitsexternats erfüllt sind (Art. 81 StGB).
 
-Artikel 32
+<sup>2</sup> Für die geleistete Arbeit erhält die verurteilte Person ein angemessenes Entgelt oder eine angemessene Vergütung. Die Vollzugsanstalt bestimmt die Höhe des Entgelts oder der Vergütung anhand der erbrachten Leistung und unter Berücksichtigung der Richtlinien des Strafvollzugskonkordats (RB 3.9324) über den Verdienstanteil (Pekulium). Sie legt die Art der Auszahlung oder der Gutschrift fest.
 
-Anstaltsordnung
+<sup>3</sup> Die Vollzugsanstalt kann Vorschriften über die Verwendung des Entgelts oder der Vergütung erlassen.
 
-Die Gefangenen sind der Anstaltsordnung der Vollzugseinrichtung und den
-Richtlinien des Strafvollzugskonkordats 48 unterstellt.
-Artikel 33
+###### Artikel 36 Strafunterbruch und Entlassung
 
-Verlegung
+<sup>1</sup> Strafunterbruch, bedingte Entlassung und Entlassung aus Massnahmen auf unbestimmte Dauer erfolgen gestützt auf eine Verfügung der zuständigen Direktion[^37].
 
-Die zuständige Direktion 49 kann die verurteilte Person zur Fortsetzung des
-Vollzugs in eine andere Vollzugseinrichtung, in eine psychiatrische Klinik
-oder in eine anerkannte private Institution verlegen, wenn ihr Zustand, ihr
-Verhalten oder die Sicherheit dies notwendig macht, ihre Behandlung dies
-erfordert oder ihre Eingliederung dadurch eher erreicht wird.
-Artikel 34
+<sup>2</sup> Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung und den neuen Aufenthaltsort der entlassenen Person schriftlich mit.
 
-Urlaub
+# 6 Bewährungshilfe und durchgehende soziale Betreuung
 
-1 Die zuständige Direktion 50 kann der verurteilten Person begleiteten oder
+###### Artikel 37 Bewährungshilfe
 
-unbegleiteten Urlaub gewähren (Art. 84 Abs. 6 StGB).
-2 Sie kann die Befugnis zur Gewährung von Urlaub an die Leitung der Voll-
+<sup>1</sup> Die zuständige Amtsstelle[^38] nimmt die Aufgabe der Bewährungshilfe wahr (Art. 93 StGB).
 
-zugseinrichtung delegieren.
-Artikel 35
+<sup>2</sup> Die in der Bewährungshilfe tätigen Personen können die Akten der Straf- und Erwachsenenschutzbehörden einsehen. \*
 
-Arbeit
+###### Artikel 38 Soziale Betreuung
 
-1 Die verurteilte Person im Normalvollzug ist zur Arbeit verpflichtet, soweit
+<sup>1</sup> Die zuständige Direktion[^39] stellt für die Dauer des Strafverfahrens und des Strafvollzugs eine soziale Betreuung sicher, die freiwillig in Anspruch genommen werden kann (Art. 96 StGB).
 
-die Vollzugsanstalt über ein entsprechendes Angebot verfügt. Der Arbeitseinsatz kann ausserhalb der Vollzugsanstalt geleistet werden, wenn die
-Voraussetzungen des Arbeitsexternats erfüllt sind (Art. 81 StGB).
-2 Für die geleistete Arbeit erhält die verurteilte Person ein angemessenes
-Entgelt oder eine angemessene Vergütung. Die Vollzugsanstalt bestimmt
-die Höhe des Entgelts oder der Vergütung anhand der erbrachten Leistung
-und unter Berücksichtigung der Richtlinien des Strafvollzugskonkordats 51
-über den Verdienstanteil (Pekulium). Sie legt die Art der Auszahlung oder
-der Gutschrift fest.
-3 Die Vollzugsanstalt kann Vorschriften über die Verwendung des Entgelts
-oder der Vergütung erlassen.
-___________
-47
+# 7 Vollzugskosten
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-RB 3.9324
-49
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-50
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-51
-RB 3.9324
-48
+###### Artikel 39
 
-11
+<sup>1</sup> Die Kosten des Straf- und Massnahmenvollzugs trägt der Kanton. Zu diesen Kosten zählen auch die Nebenauslagen, wie jene für ärztliche und dringende zahnärztliche Behandlungen sowie Leistungen in einer Anstalt, die nicht im Pflegegeld inbegriffen sind.
 
-3.9321
-Artikel 36
+<sup>2</sup> Die verurteilte Person hat sich in angemessener Weise an den Kosten des Straf- und Massnahmenvollzugs zu beteiligen (Art. 380 Abs. 2 StGB).
 
-Strafunterbruch und Entlassung
+<sup>3</sup> Vorbehalten bleiben Vereinbarungen über die Aufteilung der Kosten unter verschiedenen Kantonen.
 
-1 Strafunterbruch,
+<sup>4</sup> Bei der Ermittlung der finanziellen Verhältnisse zur Festlegung der von der verurteilten Person zu tragenden Kostenanteile haben die verurteilte Person, die Steuerbehörden und die Wohnsitzgemeinde kostenlos mitzuwirken.
 
-bedingte Entlassung und Entlassung aus Massnahmen
-auf unbestimmte Dauer erfolgen gestützt auf eine Verfügung der zuständigen Direktion 52 .
-1 Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung und den neuen Aufenthaltsort der entlassenen Person schriftlich mit.
-6. Abschnitt:
+# 8 Rechtsmittel
 
-Bewährungshilfe und durchgehende soziale Betreuung
+###### Artikel 40
 
-Artikel 37
+<sup>1</sup> Verfügungen der zuständigen Direktion[^40] nach dieser Verordnung können mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 
-Bewährungshilfe
+<sup>2</sup> Verwaltungsbeschwerden gegen die Anordnung von Sicherheitsmassnahmen haben keine aufschiebende Wirkung.
 
-1 Die zuständige Amtsstelle 53 nimmt die Aufgabe der Bewährungshilfe wahr
+<sup>3</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-(Art. 93 StGB).
-2 Die in der Bewährungshilfe tätigen Personen können die Akten der Strafund Vormundschaftsbehörden einsehen.
-Artikel 38
+# 9 Schlussbestimmungen
 
-Soziale Betreuung
+###### Artikel 41 Aufhebung bisherigen Rechts
 
-Die zuständige Direktion 54 stellt für die Dauer des Strafverfahrens und des
-Strafvollzugs eine soziale Betreuung sicher, die freiwillig in Anspruch genommen werden kann (Art. 96 StGB).
-7. Abschnitt:
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Vollzugskosten
+- 1. Verordnung vom 12. Dezember 1979 über die Halbgefangenschaft und den tageweisen Strafvollzug
+- 2. Verordnung vom 7. April 1927 über das Schutzaufsichtsamt
+- 3. Verordnung vom 13. Dezember 2000 über die Strafvollzugsform der gemeinnützigen Arbeit
 
-Artikel 39
-1 Die Kosten des Straf- und Massnahmenvollzugs trägt der Kanton. Zu die-
+###### Artikel 42 Änderung bisherigen Rechts[^41]
 
-sen Kosten zählen auch die Nebenauslagen, wie jene für ärztliche und dringende zahnärztliche Behandlungen sowie Leistungen in einer Anstalt, die
-nicht im Pflegegeld inbegriffen sind.
-2 Die verurteilte Person hat sich in angemessener Weise an den Kosten des
-Straf- und Massnahmenvollzugs zu beteiligen (Art. 380 Abs. 2 StGB).
-3 Vorbehalten bleiben Vereinbarungen über die Aufteilung der Kosten unter
-verschiedenen Kantonen.
-4 Bei der Ermittlung der finanziellen Verhältnisse zur Festlegung der von der
-verurteilten Person zu tragenden Kostenanteile haben die verurteilte Person, die Steuerbehörden und die Wohnsitzgemeinde kostenlos mitzuwirken.
+###### Artikel 43 Inkrafttreten
 
-___________
-52
-53
-54
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Abteilung Strafvollzug und Schutzaufsicht; siehe Organisationsreglement (RB 2.3322).
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^42].
 
-12
+AB 05.01.2007
 
-3.9321
-8. Abschnitt:
+# Änderungstabelle - Nach Beschluss
 
-Rechtsmittel
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 20.12.2006 | 01.05.2007 | Erlass | Erstfassung | AB 05.01.2007 |
+| 30.06.2010 | 01.01.2011 | Artikel 1 Abs. 2 | geändert | AB 16.07.2010 |
+| 30.06.2010 | 01.01.2011 | Artikel 4 Abs. 4 | aufgehoben | AB 16.07.2010 |
+| 30.06.2010 | 01.01.2011 | Artikel 29 Abs. 4 | aufgehoben | AB 16.07.2010 |
+| 06.09.2017 | 01.01.2018 | Artikel 4 Abs. 2, d) | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 4 Abs. 2, g) | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 4 Abs. 2, i) | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 4 Abs. 2, k) | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 4 Abs. 2, l) | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 4 Abs. 2, m) | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 4 Abs. 2, n) | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 6 Abs. 1 | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 9 Abs. 1 | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Titel 3.4 | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 12 | totalrevidiert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 13 | aufgehoben | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 14 | aufgehoben | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 19 | aufgehoben | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 26 | totalrevidiert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 27 Abs. 1 | geändert | AB 15.09.2017 |
+| 06.09.2017 | 01.01.2018 | Artikel 37 Abs. 2 | geändert | AB 15.09.2017 |
 
-Artikel 40
-1 Verfügungen der zuständigen Direktion 55 nach dieser Verordnung können
+# Änderungstabelle - Nach Artikel
 
-mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
-gegen die Anordnung von Sicherheitsmassnahmen haben keine aufschiebende Wirkung.
-3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 56 .
-2 Verwaltungsbeschwerden
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.12.2006 | 01.05.2007 | Erstfassung | AB 05.01.2007 |
+| Artikel 1 Abs. 2 | 30.06.2010 | 01.01.2011 | geändert | AB 16.07.2010 |
+| Artikel 4 Abs. 2, d) | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 4 Abs. 2, g) | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 4 Abs. 2, i) | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 4 Abs. 2, k) | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 4 Abs. 2, l) | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 4 Abs. 2, m) | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 4 Abs. 2, n) | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 4 Abs. 4 | 30.06.2010 | 01.01.2011 | aufgehoben | AB 16.07.2010 |
+| Artikel 6 Abs. 1 | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 9 Abs. 1 | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Titel 3.4 | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 12 | 06.09.2017 | 01.01.2018 | totalrevidiert | AB 15.09.2017 |
+| Artikel 13 | 06.09.2017 | 01.01.2018 | aufgehoben | AB 15.09.2017 |
+| Artikel 14 | 06.09.2017 | 01.01.2018 | aufgehoben | AB 15.09.2017 |
+| Artikel 19 | 06.09.2017 | 01.01.2018 | aufgehoben | AB 15.09.2017 |
+| Artikel 26 | 06.09.2017 | 01.01.2018 | totalrevidiert | AB 15.09.2017 |
+| Artikel 27 Abs. 1 | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
+| Artikel 29 Abs. 4 | 30.06.2010 | 01.01.2011 | aufgehoben | AB 16.07.2010 |
+| Artikel 37 Abs. 2 | 06.09.2017 | 01.01.2018 | geändert | AB 15.09.2017 |
 
-9. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 41
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1. Verordnung vom 12. Dezember 1979 über die Halbgefangenschaft und
-den tageweisen Strafvollzug 57 ,
-2. Verordnung vom 7. April 1927 über das Schutzaufsichtsamt,
-3. Verordnung vom 13. Dezember 2000 über die Strafvollzugsform der gemeinnützigen Arbeit.
-Artikel 42
-…
-
-Änderung bisherigen Rechts
-
-58
-
-Artikel 43
-
-Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 59 .
-
-Im Namen des Landrats
-Der Präsident: Arthur Zwyssig
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-55
-
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-RB 2.2345
-57
-RB 3.9321
-58
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-59
-Vom Regierungsrat in Kraft gesetzt auf den 1. Mai 2007 (AB vom 27. April 2007).
-56
-
-13
+[^1]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Justizvollzug; siehe Organisationsreglement (RB 2.3322).
+[^3]: Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
+[^4]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^6]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^7]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^8]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^9]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^10]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^11]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^12]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^13]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^14]: Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
+[^15]: Amt für Justizvollzug; siehe Organisationsreglement (RB 2.3322).
+[^16]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^17]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^18]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^19]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^20]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^21]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^22]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^23]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^24]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^25]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^26]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^27]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^28]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^29]: Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
+[^30]: Amt für Justizvollzug; siehe Organisationsreglement (RB 2.3322).
+[^31]: Amt für Justizvollzug; siehe Organisationsreglement (RB 2.3322).
+[^32]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^33]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^34]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^35]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^36]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^37]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^38]: Amt für Justizvollzug; siehe Organisationsreglement (RB 2.3322).
+[^39]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^40]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^41]: Die Änderungen wurden in den entsprechenden Erlass eingefügt.
+[^42]: Vom Regierungsrat in Kraft gesetzt auf den 1. Mai 2007 (AB vom 27. April 2007).
