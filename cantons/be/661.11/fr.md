@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/110256/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/110265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les impôts (LI)
-du 21.05.2000 (état au 01.04.2017)
+du 21.05.2000 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 103, 1 er alinéa et de l'article 113, 1 er et 2e alinéas de la
@@ -2866,6 +2866,11 @@ revenus extraordinaires pour de futures dépenses à des fins non économiques.
 
 Les placements collectifs qui possèdent des immeubles en propriété directe
 sont soumis à l’impôt sur le bénéfice pour le rendement de ces immeubles. *
+Art. 94a * Buts idéaux
+1
+Les bénéfices des personnes morales qui poursuivent des buts idéaux sont
+exonérés de l’impôt, pour autant qu’ils n’excèdent pas 20'000 francs et qu’ils
+soient affectés exclusivement et irrévocablement à ces buts.
 
 3.2.2 Calcul de l'impôt
 Art. 95
@@ -8571,6 +8576,7 @@ Entrée en vigueur
 09.09.2015
 09.09.2015
 09.09.2015
+09.09.2015
 
 01.01.2017
 01.01.2017
@@ -8596,6 +8602,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -8608,10 +8615,6 @@ Entrée en vigueur
 09.09.2015
 
 01.01.2017
-
-09.09.2015
-
-01.01.2016
 
 Elément
 
@@ -8651,6 +8654,7 @@ Art. 50 al. 1
 Art. 66 al. 1
 Art. 90 al. 1
 Art. 90 al. 1, e
+Art. 94a
 Art. 100 al. 2
 Art. 124 al. 1
 Art. 164 al. 2
@@ -8662,7 +8666,6 @@ Art. 229 al. 1, c,
 1.
 Art. 229 al. 1, c,
 2.
-Art. 241 al. 1, b
 
 modifié
 modifié
@@ -8703,6 +8706,7 @@ abrogé
 modifié
 modifié
 modifié
+introduit
 introduit
 modifié
 modifié
@@ -8745,9 +8749,6 @@ modifié
 16-012
 16-012
 16-012
-
-modifié
-
 16-012
 
 modifié
@@ -8756,6 +8757,7 @@ modifié
 
 661.11
 Décision
+09.09.2015
 09.06.2016
 09.06.2016
 09.06.2016
@@ -8765,6 +8767,7 @@ Décision
 
 146
 Entrée en vigueur
+01.01.2016
 01.04.2017
 01.04.2017
 01.04.2017
@@ -8778,6 +8781,7 @@ Modification
 
 Référence ROB
 
+Art. 241 al. 1, b
 Art. 142 al. 2, e
 Art. 148
 Art. 257 al. 1
@@ -8786,12 +8790,14 @@ Titre T6
 Art. T6-1
 
 modifié
+modifié
 abrogé
 modifié
 introduit
 introduit
 introduit
 
+16-012
 17-008
 17-008
 17-008
@@ -9483,6 +9489,7 @@ Art. 90 al. 1, e
 Art. 91 al. 4
 Art. 94
 Art. 94 al. 4
+Art. 94a
 Art. 96
 Art. 97 al. 1
 Art. 97 al. 4
@@ -9506,7 +9513,6 @@ Art. 114 al. 1
 Art. 115a
 Art. 116
 Art. 117 al. 2
-Art. 118 al. 1
 
 05.06.2002
 24.02.2008
@@ -9528,6 +9534,7 @@ Art. 118 al. 1
 23.03.2010
 24.02.2008
 24.02.2008
+09.09.2015
 23.03.2010
 24.02.2008
 24.02.2008
@@ -9551,7 +9558,6 @@ Art. 118 al. 1
 24.02.2008
 23.03.2010
 24.02.2008
-26.03.2013
 
 Entrée en vigueur
 01.01.2003
@@ -9574,6 +9580,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2008
 01.01.2008
+01.01.2018
 01.01.2011
 01.01.2008
 01.01.2008
@@ -9597,7 +9604,6 @@ Entrée en vigueur
 01.01.2008
 01.01.2011
 01.01.2008
-01.01.2014
 
 Modification
 
@@ -9623,6 +9629,7 @@ introduit
 modifié
 titre modifié
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -9646,7 +9653,6 @@ modifié
 introduit
 modifié
 modifié
-modifié
 
 02-69
 08-28
@@ -9668,6 +9674,7 @@ modifié
 10-113
 08-28
 08-28
+16-012
 10-113
 08-28
 08-28
@@ -9691,7 +9698,6 @@ modifié
 08-28
 10-113
 08-28
-13-77
 
 151
 
@@ -9701,6 +9707,7 @@ Elément
 
 Décision
 
+Art. 118 al. 1
 Art. 118 al. 2
 Art. 122a
 Art. 123 al. 1
@@ -9744,8 +9751,8 @@ Art. 178 al. 3
 Art. 178 al. 3, e
 Art. 186 al. 1, c
 Art. 186 al. 1, e
-Art. 186 al. 3
 
+26.03.2013
 26.03.2013
 26.03.2013
 26.03.2013
@@ -9789,9 +9796,9 @@ Art. 186 al. 3
 24.02.2008
 23.03.2010
 26.03.2013
-24.02.2008
 
 Entrée en vigueur
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -9835,12 +9842,12 @@ Entrée en vigueur
 01.01.2008
 01.01.2011
 01.01.2014
-01.01.2008
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 introduit
 modifié
@@ -9884,8 +9891,8 @@ modifié
 introduit
 modifié
 modifié
-modifié
 
+13-77
 13-77
 13-77
 13-77
@@ -9929,7 +9936,6 @@ modifié
 08-28
 10-113
 13-77
-08-28
 
 661.11
 
@@ -9943,6 +9949,7 @@ Modification
 
 Référence ROB
 
+24.02.2008
 24.02.2008
 23.03.2010
 23.03.2010
@@ -9976,6 +9983,7 @@ Référence ROB
 
 Entrée en vigueur
 01.01.2008
+01.01.2008
 01.01.2011
 01.01.2011
 01.01.2011
@@ -10006,6 +10014,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
+Art. 186 al. 3
 Art. 186a
 Art. 206
 Art. 208 al. 1
@@ -10049,8 +10058,8 @@ Art. 229 al. 3
 Art. 233 al. 3
 Art. 233 al. 4
 Art. 233 al. 5
-Art. 233 al. 6
 
+modifié
 introduit
 titre modifié
 modifié
@@ -10082,6 +10091,7 @@ modifié
 modifié
 introduit
 
+08-28
 08-28
 10-113
 10-113
@@ -10143,14 +10153,12 @@ modifié
 24.02.2008
 24.02.2008
 23.03.2010
-23.03.2010
 
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2008
 01.01.2008
-01.01.2011
 01.01.2011
 
 introduit
@@ -10159,14 +10167,12 @@ abrogé
 introduit
 introduit
 modifié
-introduit
 
 13-77
 13-77
 13-77
 08-28
 08-28
-10-113
 10-113
 
 153
@@ -10177,6 +10183,7 @@ Elément
 
 Décision
 
+Art. 233 al. 6
 Art. 235
 Art. 237 al. 1
 Art. 237 al. 3
@@ -10220,8 +10227,8 @@ Art. T2-1
 Titre T3
 Art. T3-1
 Titre T4
-Art. T4-1
 
+23.03.2010
 23.03.2010
 23.03.2010
 24.02.2008
@@ -10265,9 +10272,9 @@ Art. T4-1
 23.03.2010
 23.03.2010
 23.09.2012
-23.09.2012
 
 Entrée en vigueur
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2008
@@ -10311,12 +10318,12 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2016
-01.01.2016
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
 modifié
 introduit
@@ -10353,7 +10360,6 @@ abrogé
 introduit
 modifié
 modifié
-introduit
 introduit
 introduit
 introduit
@@ -10362,6 +10368,7 @@ introduit
 introduit
 introduit
 
+10-113
 10-113
 10-113
 08-28
@@ -10405,7 +10412,6 @@ introduit
 10-113
 10-113
 12-84
-12-84
 
 661.11
 
@@ -10415,6 +10421,7 @@ Elément
 
 Décision
 
+Art. T4-1
 Art. T4-2
 Titre T5
 Art. T5-1
@@ -10422,12 +10429,14 @@ Titre T6
 Art. T6-1
 
 23.09.2012
+23.09.2012
 26.03.2013
 26.03.2013
 24.05.2017
 24.05.2017
 
 Entrée en vigueur
+01.01.2016
 01.01.2016
 01.01.2014
 01.01.2014
@@ -10443,7 +10452,9 @@ introduit
 introduit
 introduit
 introduit
+introduit
 
+12-84
 12-84
 13-77
 13-77
