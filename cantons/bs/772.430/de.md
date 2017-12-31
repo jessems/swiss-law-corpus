@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.430"
 title: "Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/14651/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/14654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
 format: "pdf"
 ---
@@ -15,21 +15,21 @@ Elektrische Energie: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel für die
 elektrische Energie 1)
-Vom 4. Juli 2011 (Stand 1. Januar 2017)
+Vom 4. Juli 2011 (Stand 1. Januar 2018)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über
 die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 2),
 beschliesst:
 
 I. Allgemeines
-§ 1.
+§ 1
 
 Geltungsbereich
 
 Dieser Gebührentarif regelt die Belieferung der Endverbraucherinnen und Endverbraucher durch die IWB mit elektrischer Energie.
 1
 
-§ 2.
+§ 2
 
 Grundsätze der Tarifgestaltung
 
@@ -40,7 +40,7 @@ Die Tarife für den Bezug elektrischer Energie bestehen entweder aus
 Einfachtarifen in Rp./kWh oder aus nach Zeiten differenzierten Doppeltarifen (Normal- und Spartarif) in Rp./kWh.
 1
 
-§ 3.
+§ 3
 
 Normal- und Spartarife
 
@@ -48,7 +48,7 @@ Der Normaltarif wird von Montag bis Freitag von 06.00 Uhr bis
 20.00 Uhr angewendet, der Spartarif während der restlichen Zeit.
 1
 
-§ 4.
+§ 4
 
 Steuern und Abgaben
 
@@ -72,7 +72,7 @@ Energie- und Wasserversorgung
 
 II. Tarife der elektrischen Energie
 A. Grundversorgung
-§ 5.
+§ 5
 
 Anwendung
 
@@ -82,7 +82,7 @@ Stromversorgung keinen Gebrauch von ihrem Netzzugang machen,
 mit elektrischer Energie versorgt.
 1
 
-§ 6.
+§ 6
 
 Produkte und Segmentzuteilung
 
@@ -135,23 +135,21 @@ Siehe diesbezüglich Anhang.
 Aufgehoben am 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016;
 Übergangsbestimmung siehe Anhang.)
 5)
-§ 6 Abs. 4 in der Fassung des VR-Beschlusses vom 24. 6. 2016 (wirksam seit 1.
-1. 2017). Abschn. IV. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Übergangsbestimmung siehe Anhang.)
 3)
 
 2
 
-Elektrische Energie: Gebührentarif
-
 772.430
+
+Elektrische Energie: Gebührentarif
 
 Segmentnamen Kriterium
 switch
 
-Elektrischer Energietarif für unterbrechbare, fest
-angeschlossene Verbraucher Jahresverbrauch pro
-Verbrauchsstätte: 0 MWh bis <100 MWh
+Elektrischer Energietarif für unterbrechbare
+Stromlieferungen für fest angeschlossene Verbraucher Jahresverbrauch pro Verbrauchsstätte: 0 MWh
+bis <100 MWh 6)
 
 Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
 5bis
@@ -169,21 +167,22 @@ Verbrauchsstätten von Baustellen und temporären Anlagen werden
 dem Segment small zugewiesen.
 8
 Beansprucht eine Verbrauchsstätte den Tarif „IWB Strom switch“, so
-kann dies nur in Kombination mit dem Netznutzungstarif „unterbrechbare Verbraucher“ und unter Einhaltung der technischen Werkvorschriften TAB bewilligt werden. Ebenfalls darf in diesem Fall die
-Kundin oder der Kunde mit ihren oder seinen unterbrechbaren Verbrauchern (z.B. Wärmepumpen, Grossboiler usw.) weder direkt noch
-durch Vermittlung einer Drittperson am Regelleistungs- bzw. am Regelenergiemarkt teilnehmen. 6)
+kann dies nur in Kombination mit dem Tarif für unterbrechbare
+Stromlieferungen gemäss §10a des Gebührentarifs der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische
+Energie, sowie unter Einhaltung der technischen Werkvorschriften
+TAB (technische Anschlussbedingungen für den Anschluss an das
+Niederspannungsverteilnetz) bewilligt werden. Ebenfalls darf in diesem Fall die Kundin oder der Kunde mit ihren beziehungsweise seinen
+unterbrechbaren Verbrauchern (z.B. Wärmepumpen, Grossboiler,
+Elektromobile usw.) weder direkt noch durch Vermittlung einer Drittperson am Regelleistungs- bzw. am Regelenergiemarkt teilnehmen. 7)
 9
-Beim Tarif für unterbrechbare Verbraucher wird der Netzzugang bis
-zu dreimal täglich für bis zu zwei Stunden durch IWB unterbrochen.
-Der Zeitpunkt und die Dauer der Unterbrechungen werden durch
-IWB bestimmt. 7)
+… 8)
 5
 
-§ 7.
+§ 7
 
 Tarife
 
-Der Einfachtarif beträgt: 8)
+Der Einfachtarif beträgt: 9)
 
 1
 
@@ -196,21 +195,17 @@ small plus
 
 6.75 Rp./kWh
 
-medium
-
-6.70 Rp./kWh
-
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-§ 6 Abs. 9 beigefügt durch VR-Beschluss vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Übergangsbestimmung siehe Anhang.)
+7)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Übergangsbestimmung siehe Anhang.)
 8)
+Aufgehoben am 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017;
+Übergangsbestimmung siehe Anhang.)
+9)
 § 7 in der Fassung des VR-Beschlusses vom 24. 6. 2016 (wirksam seit 1. 1.
 2017). Abschn. IV. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 6)
-
-7)
 
 3
 
@@ -219,6 +214,10 @@ Siehe diesbezüglich Anhang.
 Energie- und Wasserversorgung
 
 Einfachtarif
+medium
+
+6.70 Rp./kWh
+
 medium plus
 
 6.40 Rp./kWh
@@ -235,11 +234,10 @@ switch
 
 6.60 Rp./kWh
 
-§ 8.
-Der Doppeltarif beträgt: 9)
-
+§ 8
 1
 
+Der Doppeltarif beträgt: 10)
 Normaltarif
 
 Spartarif
@@ -280,7 +278,7 @@ big plus
 
 5.40 Rp./kWh
 
-§ 9.
+§ 9
 
 Pauschale
 
@@ -289,7 +287,7 @@ IWB Industrielle Werke Basel betreffend Netznutzungsentgelte), können die IWB m
 eine Pauschale vereinbaren.
 1
 
-§ 10.
+§ 10
 
 Verträge
 
@@ -300,7 +298,7 @@ einer stark von der Norm abweichenden Bezugscharakteristik Energielieferverträg
 Die IWB verkaufen ihre Ökostromzertifikate auf vertraglicher Basis.
 1
 
-9)
+10)
 
 4
 
@@ -313,7 +311,7 @@ Elektrische Energie: Gebührentarif
 772.430
 
 B. Kunden mit eingefordertem Netzzugang
-§ 11.
+§ 11
 
 Anwendung
 
@@ -325,7 +323,7 @@ Die IWB können mit diesen Endverbraucherinnen und Endverbrauchern individuelle 
 1
 
 C. Ersatzbelieferung
-§ 12.
+§ 12
 
 Anwendung
 
@@ -335,7 +333,7 @@ nachkommt.
 Die IWB können dieser Endverbraucherin, resp. diesem Endverbraucher eine vertragliche Belieferung anbieten.
 1
 
-§ 13.
+§ 13
 
 Tarif
 
@@ -344,7 +342,7 @@ Deckung der Bearbeitungskosten.
 1
 
 III. Übergangs- und Schlussbestimmungen
-§ 14.
+§ 14
 
 Abgrenzung der Abrechnungs-Perioden
 
@@ -403,5 +401,12 @@ Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt
 in einen Anteil vor dem 1. Januar 2017, der zu den damals gültigen Tarifen
 in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2017,
 welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+
+Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 21. 6.
+2017 (wirksam seit 1. 1. 2018) betreffend § 6 Abs. 4, 8 und 9:
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in
+einen Anteil vor dem 1. Januar 2018, der zu den damals gültigen Tarifen in
+Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2018, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt
+wird.
 
 1
