@@ -3,60 +3,70 @@ jurisdiction: "FR"
 number: "631.16"
 title: "Tarif der Gebühren der Kantonalen Steuerverwaltung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/31865/de"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.16/versions/5293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6544"
-format: "pdf"
+format: "lexwork"
 ---
 
 631.16
-Tarif
-vom 11. November 2013
 
-der Gebühren der Kantonalen Steuerverwaltung
+Tarif der Gebühren der Kantonalen Steuerverwaltung
+
+vom 11.11.2013 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 155 Abs. 3 und 210 Abs. 4 des Gesetzes vom 6.
-Juni 2000 über die direkten Kantonssteuern (DStG);
-gestützt auf Artikel 9 des Gesetzes vom 25. November 1994 über den
-Finanzhaushalt des Staates (FHG);
+
+gestützt auf die Artikel 210 Abs. 4 und 218a des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern;
+
+gestützt auf Artikel 9 des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates (FHG);
+
 auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Die Kantonale Steuerverwaltung erhebt Gebühren nach folgendem Tarif:
-Fr.
 
-a) Bereich Steuerveranlagung
-– Fristerstreckung
-für
-das
-Einreichen
-Steuererklärung: pro Fristverlängerung
-– Steuerbefreiungsentscheide
-b) Bereich Steuerbezug
-– Mahnung
-– Inkassokosten
+###### Art. 1
 
-der
+<sup>1</sup> Die Kantonale Steuerverwaltung erhebt Gebühren nach folgendem Tarif:
 
-20.–
-100.– bis 5 000.–
-30.–
-30.–
+- a) Bereich Steuerveranlagung
+  -  Fristerstreckung für das Einreichen der Steuererklärung: pro Fristverlängerung, Fr. 20
+  -  Steuerbefreiungsentscheide: Fr. 100 bis 5000
+- b) Bereich Steuerbezug
+  -  Mahnung: Fr. 30
+  -  Inkassokosten: Fr. 30
+  -  Bearbeitung von Einzahlungen mit fehlender oder falscher Referenz- oder Kontonummer, ausser bei leichter Fahrlässigkeit: Fr. 20
+- c) Sonstiges
+  -  Bearbeitung mutwillig, missbräuchlich oder leichtfertig eingeleiteter Verfahren oder sonstiger missbräuchlicher Vorgehen: pro Stunde (ab einer Viertelstunde, aufgerundet auf die nächste Viertelstunde): Fr. 80 bis 160
 
-Art. 2
-Von Dritten fakturierte Kosten können der steuerpflichtigen Person, die
-diese verursacht hat, in Rechnung gestellt werden.
-Art. 3
-Der Betrag wird gegebenenfalls nach Massgabe insbesondere der
-Komplexität des Falls, des Zeitaufwands oder des Interesses der
-betroffenen Person an der Leistung festgesetzt.
+###### Art. 2
 
-1
+<sup>1</sup> Von Dritten fakturierte Kosten können der steuerpflichtigen Person, die diese verursacht hat, in Rechnung gestellt werden.
 
-631.16
-Art. 4
-Dieser Tarif tritt am 1. Januar 2014 in Kraft.
+###### Art. 3
 
-2
+<sup>1</sup> Der Betrag wird gegebenenfalls nach Massgabe insbesondere der Komplexität des Falls, des Zeitaufwands oder des Interesses der betroffenen Person an der Leistung festgesetzt.
+
+###### Art. 4
+
+<sup>1</sup> Dieser Tarif tritt am 1. Januar 2014 in Kraft.
+
+2013_105
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 11.11.2013 | Erlass | Grunderlass | 01.01.2014 | 2013_105 |
+| 02.12.2014 | Art. 1 | geändert | 01.01.2015 | 2014_093 |
+| 11.12.2017 | Ingress | geändert | 01.01.2018 | 2017_113 |
+| 11.12.2017 | Art. 1 | geändert | 01.01.2018 | 2017_113 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 11.11.2013 | 01.01.2014 | 2013_105 |
+| Ingress | geändert | 11.12.2017 | 01.01.2018 | 2017_113 |
+| Art. 1 | geändert | 02.12.2014 | 01.01.2015 | 2014_093 |
+| Art. 1 | geändert | 11.12.2017 | 01.01.2018 | 2017_113 |
