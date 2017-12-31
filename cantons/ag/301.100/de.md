@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2165/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 01.01.2016)
+Vom 20.01.2009 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -336,7 +336,7 @@ beschliesst:
 
 <sup>1</sup> Ausnahmsweise kann in Spitälern die Bewegungsfreiheit von Patientinnen und Patienten eingeschränkt werden, wenn dies zur Abwendung einer ernsthaften Gefahr für das Leben oder die körperliche Integrität der betroffenen Person oder Dritter oder zur Beseitigung einer schwerwiegenden Störung des Gemeinschaftslebens erforderlich ist. \*
 
-<sup>2</sup> Für die Zuständigkeit und das Vorgehen bei Anordnung dieser Massnahme, ihre Protokollierung und die Information gelten die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen (Art. 383–384 des Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907[^4], § 67t Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz [EG ZGB] vom 27. März 1911[^5]) sinngemäss. § 67t Abs. 2 EG ZGB gilt auch für Spitäler. \*
+<sup>2</sup> Für die Zuständigkeit und das Vorgehen bei Anordnung dieser Massnahme, ihre Protokollierung und die Information gelten die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen (Art. 383–384 des Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907[^4], § 62 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. Juni 2017[^5]) sinngemäss. § 62 Abs. 2 EG ZGB gilt auch für Spitäler. \*
 
 <sup>3</sup> Die betroffene oder eine ihr nahe stehende Person kann gegen eine Massnahme zur Einschränkung der Bewegungsfreiheit jederzeit schriftlich die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen. Art. 385 Abs. 2 und 3 ZGB sind sinngemäss anwendbar. \*
 
@@ -355,7 +355,7 @@ beschliesst:
 
 <sup>4</sup> Vorbehalten bleibt die Gesetzgebung über die Strafrechtspflege.
 
-<sup>4<sup>bis</sup></sup> Die Staatsanwaltschaft ist berechtigt, Amtsärztinnen und Amtsärzten Einsicht in die Obduktionsgutachten der von diesen durchgeführten Leichenschauen zu geben. \*
+<sup>4<sup>bis</sup></sup> … \*
 
 <sup>5</sup> Absatz 1 und 2 gelten auch für die Entnahme von Organen, Geweben und Zellen nach dem Tod zu Forschungszwecken.
 
@@ -782,6 +782,8 @@ Schmid
 | 23.06.2015 | 01.01.2016 | § 40i | eingefügt | 2015/6-06 |
 | 23.06.2015 | 01.01.2016 | § 56b | eingefügt | 2015/6-06 |
 | 23.06.2015 | 01.01.2016 | § 56a | eingefügt | 2015/6-04 |
+| 27.06.2017 | 01.01.2018 | § 29 Abs. 2 | geändert | 2017/9-09 |
+| 27.06.2017 | 01.01.2018 | § 31 Abs. 4<sup>bis</sup> | aufgehoben | 2017/9-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -792,6 +794,7 @@ Schmid
 | § 28a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-05 |
 | § 29 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 29 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 29 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 29 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 30 | 23.06.2015 | 01.01.2016 | aufgehoben | 2015/6-08 |
 | § 30 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
@@ -799,6 +802,7 @@ Schmid
 | § 30 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 31 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 31 Abs. 4<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-07 |
+| § 31 Abs. 4<sup>bis</sup> | 27.06.2017 | 01.01.2018 | aufgehoben | 2017/9-09 |
 | § 38 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | 2015/6-04 |
 | § 38 Abs. 2, lit. b) | 23.06.2015 | 01.01.2016 | geändert | 2015/6-04 |
 | § 38 Abs. 2<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
@@ -819,7 +823,7 @@ Schmid
 [^2]: SR 0.142.112.681
 [^3]: SR 832.10
 [^4]: SR 210
-[^5]: SAR 210.100
+[^5]: SAR 210.300
 [^6]: SAR 970.100
 [^7]: SAR 612.300
 [^8]: SAR 271.200
