@@ -4,32 +4,26 @@ sr: "412.101.220.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/1"
 title: "Verordnung des SBFI vom 5. Dezember 2007 über die berufliche Grundbildung Kunststofftechnologin/Kunststofftechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/1/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2008-1-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/1/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2008-1-20180101-de-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.71
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Kunststofftechnologin/Kunststofftechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kunststofftechnologin/Kunststofftechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. Dezember 2007 (Stand am 1. Januar 2013)
+vom 5. Dezember 2007 (Stand am 1. Januar 2018)
 
-| 38321 | Kunststofftechnologin EFZ/Kunststofftechnologe EFZ |
+| 38321 | Kunststofftechnologin EFZ/Kunststofftechnologe EFZ Agente technique des matières synthétiques CFC/ Agent technique des matières synthétiques CFC Agente tecnica di materie sintetiche AFC/ Agente tecnico di materie sintetiche AFC |
 |---|---|
-|  | Agente technique des matières synthétiques CFC/ Agent technique des matières synthétiques CFC |
-|  | Agente tecnica di materie sintetiche AFC/ Agente tecnico di materie sintetiche AFC |
-| 38322 | Spritzgiessen/Pressen |
-| 38323 | Extrudieren |
-| 38324 | Herstellen von Flächengebilden |
-| 38325 | Herstellen von Verbundteilen |
-| 38326 | Bearbeiten von Halbzeug/Thermoformen |
+| 38322 38323 38324 38325 38326 | Spritzgiessen/Pressen Extrudieren Herstellen von Flächengebilden Herstellen von Verbundteilen Bearbeiten von Halbzeug/Thermoformen |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG),<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 50 der Verordnung 1 vom 10. Mai 2000[^4] zum Arbeitsgesetz <br>(ArGV 1),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 
@@ -117,13 +111,17 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> In Abweichung von Artikel 47 Buchstabe a und b ArGV 1 können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für die Bedienung und den Unterhalt von Betriebseinrichtungen und die Handhabung von Werkzeugen, die mit einer erheblichen Unfallgefahr verbunden sind sowie für Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht. Voraussetzung dafür sind eine der erhöhten Unfallgefahr angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese muss sich in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz niederschlagen.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -171,7 +169,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -241,7 +239,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 - a. Praktische Arbeit im Umfang von 24–120 Stunden als individuelle praktische Arbeit (IPA). Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 4 Stunden. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
 
@@ -305,7 +303,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Kunststo
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^7]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^8]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -322,8 +320,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 14. April 2003[^8] über die Ausbildung und die Lehrabschlussprüfung für Kunststofftechnologe/Kunststofftechnologin;
-- b. der Lehrplan vom 14. April 2003[^9] für den beruflichen Unterricht für Kunststofftechnologe/Kunststofftechnologin.
+- a. das Reglement vom 14. April 2003[^9] über die Ausbildung und die Lehrabschlussprüfung für Kunststofftechnologe/Kunststofftechnologin;
+- b. der Lehrplan vom 14. April 2003[^10] für den beruflichen Unterricht für Kunststofftechnologe/Kunststofftechnologin.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 27. August 2001 über die Einführungskurse für Kunststofftechnologen wird widerrufen.
 
@@ -341,12 +339,13 @@ Es werden aufgehoben:
 
 <sup>3</sup> Die Teilprüfung tritt am 1. Januar 2010 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.111
-[^5]: SR 412.101.241
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 47 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 47 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: SR 172.31
-[^8]: BBl 2003 5400 (fr. FF 2003 4875; it FF 2004 4165)
+[^7]: SR 412.101.241
+[^8]: SR 172.31
 [^9]: BBl 2003 5400 (fr. FF 2003 4875; it FF 2004 4165)
+[^10]: BBl 2003 5400 (fr. FF 2003 4875; it FF 2004 4165)
