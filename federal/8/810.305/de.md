@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 short: "KlinV"
 lang: "de"
-version: "2017-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20171126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20171126-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 810.305
 
 (Verordnung über klinische Versuche; KlinV)
-vom 20. September 2013 (Stand am 26. November 2017)
+vom 20. September 2013 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Humanforschungsgesetz vom 30. September 20111 (HFG),
@@ -827,7 +827,7 @@ der Strahlenschutzgesetzgebung sowie die Dosisabschätzung;
 
 k.
 
-bei Untersuchungen mit Strahlenquellen: zusätzlich die Einhaltung der
+bei Untersuchungen mit Strahlungsquellen10: zusätzlich die Einhaltung der
 Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des BAG gemäss Artikel 28 einzuholen ist;
 
 l.
@@ -859,17 +859,22 @@ Multizentrische klinische Versuche
 Versuche nach Artikel 47 Absatz 2 HFG bei der Leitkommission ein. Anstelle der
 koordinierenden Prüfperson kann der Sponsor das Gesuch einreichen; Artikel 24
 Absatz 3 ist sinngemäss anwendbar.
-2 Als koordinierende Prüfperson gilt diejenige Person, die in der Schweiz für die
 
-Koordination der für die einzelnen Durchführungsorte zuständigen Prüfpersonen
-verantwortlich ist.
+10
 
 12
+
+Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017,
+in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 V über klinische Versuche
 
 810.305
 
+2 Als koordinierende Prüfperson gilt diejenige Person, die in der Schweiz für die
+
+Koordination der für die einzelnen Durchführungsorte zuständigen Prüfpersonen
+verantwortlich ist.
 3 Die Leitkommission bestätigt der koordinierenden Prüfperson den Eingang des
 
 Gesuchs innerhalb von 7 Tagen und teilt ihr gleichzeitig mit, ob die Gesuchsunterlagen formal korrekt sind.
@@ -884,9 +889,9 @@ Ethikkommissionen und bei klinischen Versuchen der Kategorien B und C dem
 Institut mit.
 Art. 28
 
-Verfahren bei Untersuchungen mit Strahlenquellen
+Verfahren bei Untersuchungen mit Strahlungsquellen
 
-1 Bei Untersuchungen mit Strahlenquellen reicht die Prüfperson der zuständigen
+1 Bei Untersuchungen mit Strahlungsquellen reicht die Prüfperson der zuständigen
 
 Ethikkommission zusätzlich die Dokumente nach Anhang 3 Ziffer 5 ein. Das Bewilligungsverfahren richtet sich unter Vorbehalt der folgenden Absätze nach den Artikeln 24–27 und 29.
 2 Die Prüfperson reicht zusätzlich dem BAG die Gesuchsunterlagen nach Anhang 3
@@ -904,7 +909,7 @@ ein Radiopharmazeutikum zur Anwendung kommt, das in der Schweiz zugelassen ist, 
 
 c.
 
-eine andere offene oder geschlossene radioaktive Strahlenquelle zur Anwendung kommt.
+eine andere radioaktive Quelle11 zur Anwendung kommt.
 
 3 Das
 
@@ -924,7 +929,18 @@ das BAG keine Einwände gegen den klinischen Versuch vorgebracht hat.
 5 Sie entscheidet innerhalb von 45 Tagen nach der Bestätigung des Eingangs der
 
 formal korrekten Gesuchsunterlagen. Sie teilt ihren Entscheid dem BAG mit.
+
+11
+
+Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017,
+in Kraft seit 1. Jan. 2018 (AS 2017 4261).
+
+13
+
+810.305
 Art. 29
+
+Medizin und Menschenwürde
 
 Änderungen
 
@@ -932,11 +948,6 @@ Art. 29
 
 Änderungen am bewilligten klinischen Versuch müssen vor ihrer
 Durchführung von der Ethikkommission bewilligt werden. Von dieser Pflicht ausgenommen sind Massnahmen, die zum Schutz der teilnehmenden Personen unverzüglich getroffen werden müssen.
-13
-
-810.305
-
-Medizin und Menschenwürde
 
 2 Die Prüfperson reicht der Ethikkommission die Gesuchsunterlagen gemäss Anhang 3 ein, die von der Änderung betroffen sind. Sie informiert gleichzeitig über die
 Gründe der Änderung.
@@ -970,6 +981,7 @@ Ethikkommission entscheidet über wesentliche Änderungen innerhalb von
 
 werden soll, ausserhalb der Zuständigkeit der Ethikkommission, die die Bewilligung
 erteilt hat, so richtet sich das Verfahren sinngemäss nach Artikel 27.
+
 6 Übrige Änderungen müssen der Ethikkommission mit dem jährlichen Sicherheits-
 
 bericht nach Artikel 43 gemeldet werden.
@@ -999,6 +1011,10 @@ Prüfbereiche
 
 14
 
+V über klinische Versuche
+
+810.305
+
 a.
 
 die Vollständigkeit des Gesuchs;
@@ -1008,10 +1024,6 @@ b.
 die Sicherheit des Arzneimittels, namentlich die präklinische und klinische
 Pharmakologie, die Toxikologie, die Galenik, die Pharmakokinetik sowie
 die vorgesehene Dosierung und Indikation;
-
-V über klinische Versuche
-
-810.305
 
 c.
 
@@ -1079,6 +1091,12 @@ der Änderung betroffen sind, einreichen. Er informiert gleichzeitig über die G
 der Änderung.
 3 Als wesentliche Änderungen gelten:
 
+15
+
+810.305
+
+Medizin und Menschenwürde
+
 a.
 
 Änderungen am Heilmittel oder an dessen Verabreichung beziehungsweise
@@ -1089,12 +1107,7 @@ b.
 Änderungen aufgrund neuer präklinischer und klinischer Daten, die sich auf
 die Produktesicherheit auswirken können; oder
 
-15
-
-810.305
 c.
-
-Medizin und Menschenwürde
 
 Änderungen betreffend die Herstellung des Heilmittels, die sich auf die Produktesicherheit auswirken können.
 
@@ -1149,17 +1162,16 @@ Entscheid den zuständigen Behörden des Bundes und der Kantone mit.
 6 Die Bewilligung bleibt für die Dauer des klinischen Versuchs, höchstens jedoch
 
 während fünf Jahren nach Erteilung, gültig.
-7 Das Institut, das BAG und das BAFU erlassen gemeinsam Richtlinien zur Beurtei-
-
-lung des Risikos für Mensch und Umwelt.
-
 16
 
 V über klinische Versuche
 
-Art. 36
-
 810.305
+
+7 Das Institut, das BAG und das BAFU erlassen gemeinsam Richtlinien zur Beurtei-
+
+lung des Risikos für Mensch und Umwelt.
+Art. 36
 
 Klinische Versuche mit Heilmitteln, die ionisierende Strahlen
 aussenden können
@@ -1218,8 +1230,7 @@ oder Unterbruch des klinischen Versuchs
 
 1 Die Prüfperson meldet der Ethikkommission den Abschluss des klinischen Ver-
 
-suchs in der Schweiz innerhalb von 90 Tagen. Als Abschluss des klinischen Versuchs gilt der letzte Folgebesuch der letzten teilnehmenden Person (Follow up visit),
-sofern im Prüfplan nichts anderes bestimmt ist.
+suchs in der Schweiz innerhalb von 90 Tagen. Als Abschluss des klinischen Ver-
 
 17
 
@@ -1227,6 +1238,8 @@ sofern im Prüfplan nichts anderes bestimmt ist.
 
 Medizin und Menschenwürde
 
+suchs gilt der letzte Folgebesuch der letzten teilnehmenden Person (Follow up visit),
+sofern im Prüfplan nichts anderes bestimmt ist.
 2 Sie meldet der Ethikkommission den Abbruch oder Unterbruch des klinischen
 
 Versuchs innerhalb von 15 Tagen. In der Meldung sind die Gründe für den Abbruch
@@ -1278,17 +1291,16 @@ nicht meldepflichtig sind.
 zuständigen Ethikkommission ein an einem Durchführungsort in der Schweiz aufgetretenes schwerwiegendes unerwünschtes Ereignis mit Todesfolge innerhalb von
 7 Tagen.
 
-3 Die
-
-koordinierende Prüfperson meldet bei einem multizentrischen klinischen
-Versuch Ereignisse nach Absatz 2 innert gleicher Frist auch der zuständigen beteiligten Ethikkommission.
-
 18
 
 V über klinische Versuche
 
 810.305
 
+3 Die
+
+koordinierende Prüfperson meldet bei einem multizentrischen klinischen
+Versuch Ereignisse nach Absatz 2 innert gleicher Frist auch der zuständigen beteiligten Ethikkommission.
 4 Die Definition schwerwiegender unerwünschter Ereignisse richtet sich nach den
 
 Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.
@@ -1313,7 +1325,6 @@ innerhalb von 7 Tagen, einen Verdacht auf eine sonstige unerwartete schwerwiegen
 wartete schwerwiegende Arzneimittelwirkung an einem der Durchführungsorte auf,
 so erstattet die koordinierende Prüfperson die Meldung nach Absatz 2 innert gleicher
 Frist auch der zuständigen beteiligten Ethikkommission.
-
 4 Für klinische Versuche der Kategorien B und C sind die Meldungen nach Absatz 2
 
 auch dem Institut zu erstatten. Diese Pflicht obliegt dem Sponsor. Für klinische
@@ -1324,7 +1335,7 @@ Absätze 1 und 2 HMG.
 
 wirkung richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1
 Ziffer 2.
-Art. 4210
+Art. 4212
 
 Schwerwiegende unerwünschte Ereignisse (Serious Adverse
 Events, SAE) und Produktemängel bei klinischen Versuchen
@@ -1332,9 +1343,9 @@ mit Medizinprodukten
 
 1 Die Prüfperson meldet der zuständigen Ethikkommission innerhalb von 7 Tagen:
 
-10
-
 a.
+
+12
 
 schwerwiegende unerwünschte Ereignisse, die bei der Durchführung eines
 klinischen Versuchs der Kategorie C mit Medizinprodukten bei teilnehmenden Personen in der Schweiz auftreten und bei denen nicht ausgeschlossen
@@ -1342,19 +1353,18 @@ ist, dass sie zurückgeführt werden können:
 1. auf das Prüfprodukt, oder
 2. auf einen im klinischen Versuch erfolgten Eingriff;
 
-b.
-
-Produktemängel, die ohne angemessene Massnahmen, ohne einen Eingriff
-oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätten führen können.
-
 Fassung gemäss Anhang Ziff. 1 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017
 (AS 2017 5935).
 
 19
 
 810.305
+b.
 
 Medizin und Menschenwürde
+
+Produktemängel, die ohne angemessene Massnahmen, ohne einen Eingriff
+oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätten führen können.
 
 2 Treten
 
@@ -1363,7 +1373,7 @@ erstattet die koordinierende Prüfperson die Meldung auch der zuständigen betei
 3 Für einen klinischen Versuch der Kategorie C sind die Meldungen nach Absatz 1
 auch dem Institut zu erstatten. Diese Pflicht obliegt dem Sponsor. Er meldet dem
 Institut zudem im Ausland aufgetretene Ereignisse und beobachtete Produktemängel. Bei einem klinischen Versuch der Kategorie A obliegt dem Sponsor die Meldepflicht nach Artikel 15 Absatz 1 der Medizinprodukteverordnung vom 17. Oktober
-200111.
+200113.
 4 Die Definition schwerwiegender unerwünschter Ereignisse und Produktemängel
 
 richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2
@@ -1376,31 +1386,29 @@ Berichterstattung über die Sicherheit der teilnehmenden Personen
 
 der Ereignisse und Produktemängel beziehungsweise Arzneimittelwirkungen nach
 den Artikeln 40–42 vor und erstattet ihr daraus abgeleitet einen Bericht über deren
-Schweregrad, deren Kausalität zur Intervention sowie über die Sicherheit der teilnehmenden Personen (Annual Safety Report, ASR).12
+Schweregrad, deren Kausalität zur Intervention sowie über die Sicherheit der teilnehmenden Personen (Annual Safety Report, ASR).14
 2 Bei klinischen Versuchen, die nach gleichem Prüfplan auch im Ausland durchge-
 
 führt werden, sind zusätzlich die Ereignisse und Produktemängel beziehungsweise
-die Arzneimittelwirkungen im Ausland in die Liste und den Bericht aufzunehmen.13
+die Arzneimittelwirkungen im Ausland in die Liste und den Bericht aufzunehmen.15
+
 3 Für klinische Versuche der Kategorien B und C ist auch dem Institut Bericht nach
 
 den Absätzen 1 und 2 zu erstatten. Diese Pflicht obliegt dem Sponsor.
-Art. 44
+Art. 4416
 
-Berichterstattung bei Untersuchungen mit Strahlenquellen
+Überprüfung, Meldung und Berichterstattung bei der Anwendung
+von Strahlungsquellen
 
-1 Die Prüfperson übermittelt dem BAG innerhalb eines Jahres nach Abschluss oder
+1 Die Prüfperson überprüft bei klinischen Versuchen mit Heilmitteln, die ionisierende Strahlen aussenden können, sowie bei Untersuchungen mit Strahlungsquellen die
+Einhaltung des Dosisrichtwerts nach Artikel 45 der Strahlenschutzverordnung vom
+26. April 201717.
 
-Abbruch eines klinischen Versuchs, der Untersuchungen mit offenen oder geschlossenen radioaktiven Strahlenquellen beinhaltete, einen Schlussbericht mit allen für
-den Strahlenschutz relevanten Angaben, insbesondere einer retrospektiven Dosisabschätzung der teilnehmenden Personen.
-
-2 Keine Berichterstattungspflicht besteht bei nuklearmedizinischen Routineuntersuchungen mit zugelassenen Radiopharmazeutika.
-3 Das BAG kann im Rahmen der Stellungnahme nach Artikel 28 oder auf Gesuch
-
-hin weitere Ausnahmen von der Berichterstattungspflicht vorsehen.
-
-11
-12
 13
+14
+15
+16
+17
 
 20
 
@@ -1409,12 +1417,35 @@ Fassung gemäss Anhang Ziff. 1 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2
 (AS 2017 5935).
 Fassung gemäss Anhang Ziff. 1 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017
 (AS 2017 5935).
+Fassung gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in
+Kraft seit 1. Jan. 2018 (AS 2017 4261).
+SR 814.501
 
 V über klinische Versuche
 
-Art. 45
-
 810.305
+
+2 Sie
+
+meldet eine Überschreitung des zulässigen Dosisrichtwertes innerhalb von
+sieben Arbeitstagen nach Bekanntwerden der zuständigen Ethikkommission.
+3 Für klinische Versuche der Kategorien B und C mit Heilmitteln, die ionisierende
+Strahlen aussenden, ist die Meldung nach Absatz 2 auch dem Institut zu erstatten.
+Diese Pflicht obliegt dem Sponsor.
+4 Die
+
+zuständige Ethikkommission und das Institut können zur Beurteilung der
+Dosisberechnung oder der Dosisabschätzung sowie zur Bestimmung der weiteren
+Massnahmen die fachliche Beratung des BAG einholen.
+5 Die Prüfperson übermittelt dem BAG innerhalb eines Jahres nach Abschluss oder
+Abbruch eines klinischen Versuchs, der Untersuchungen mit radioaktiven Quellen
+beinhaltete, einen Schlussbericht mit allen für den Strahlenschutz relevanten Angaben, insbesondere einer retrospektiven Dosisabschätzung der teilnehmenden Personen.
+6 Keine Berichterstattungspflicht nach Absatz 5 besteht bei nuklearmedizinischen
+Routineuntersuchungen mit zugelassenen Radiopharmazeutika.
+7 Das BAG kann im Rahmen der Stellungnahme nach Artikel 28 oder auf Gesuch
+
+hin weitere Ausnahmen von der Berichterstattungspflicht nach Absatz 5 vorsehen.
+Art. 45
 
 Aufbewahrungspflicht
 
@@ -1446,9 +1477,15 @@ Transplantatprodukten berechtigt.
 Ethikkommission sowie weitere zuständige Behörden des Kantons und des Bundes.
 Diese können an der Inspektion teilnehmen.
 
+21
+
+810.305
+
+Medizin und Menschenwürde
+
 3 Die
 
-Befugnisse des Instituts richten sich nach Artikel 43 der ArzneimittelBewilligungsverordnung vom 17. Oktober 200114.
+Befugnisse des Instituts richten sich nach Artikel 43 der ArzneimittelBewilligungsverordnung vom 17. Oktober 200118.
 4 Das Institut kann zudem im Ausland Inspektionen zulasten des Sponsors durchfüh-
 
 ren, wenn dies zur Überprüfung des in der Schweiz durchgeführten klinischen
@@ -1461,9 +1498,6 @@ Art. 47
 Verwaltungsmassnahmen des Instituts
 
 Das Institut kann die erteilte Bewilligung widerrufen, sistieren oder die Weiterführung des klinischen Versuchs von zusätzlichen Auflagen abhängig machen, namentlich wenn:
-
-14
-
 a.
 
 die Sicherheit oder die Gesundheit der teilnehmenden Personen gefährdet
@@ -1472,14 +1506,6 @@ ist, namentlich durch mangelnde Produktesicherheit oder Herstellungsmängel;
 b.
 
 die Qualität der erhobenen Daten mangelhaft ist;
-
-SR 812.212.1
-
-21
-
-810.305
-
-Medizin und Menschenwürde
 
 c.
 
@@ -1514,6 +1540,16 @@ Kategorisierung
 
 Zellen entspricht der Kategorie A, wenn die zu untersuchende Transplantation in
 einer nach international anerkannten Qualitätskriterien verfassten Leitlinie als Standard ausgewiesen ist.
+18
+
+22
+
+SR 812.212.1
+
+V über klinische Versuche
+
+810.305
+
 2 Ein klinischer Versuch der Transplantation menschlicher Organe, Gewebe und
 Zellen entspricht der Kategorie C, wenn die zu untersuchende Transplantation nicht
 als Standard nach Absatz 1 ausgewiesen ist.
@@ -1528,17 +1564,10 @@ Information und Koordination bei Bewilligungsverfahren
 1 Die Prüfperson und der Sponsor können die Gesuche bei der zuständigen Ethik-
 
 kommission und beim BAG gleichzeitig einreichen.
-
 2 Die zuständige Ethikkommission und das BAG informieren sich gegenseitig über
 
 Aspekte, welche die Prüfbereiche sowohl nach Artikel 25 als auch nach Artikel 53
 betreffen, und koordinieren ihre Beurteilungen.
-
-22
-
-V über klinische Versuche
-
-810.305
 
 2. Abschnitt: Verfahren bei der zuständigen Ethikkommission
 Art. 51
@@ -1580,7 +1609,12 @@ e.
 weitere Bereiche, sofern dies zur Beurteilung der Sicherheit und Qualität der
 verwendeten Organe, Gewebe und Zellen erforderlich ist.
 
+23
+
+810.305
 Art. 54
+
+Medizin und Menschenwürde
 
 Bewilligungsverfahren
 
@@ -1601,15 +1635,11 @@ Art. 55
 Durchführung vom BAG bewilligt werden. Von dieser Pflicht ausgenommen sind
 Massnahmen, die zum Schutz der teilnehmenden Personen unverzüglich getroffen
 werden müssen.
+
 2 Der Sponsor muss dem BAG die Gesuchsunterlagen gemäss Anhang 4, die von der
 
 Änderung betroffen sind, einreichen. Er informiert gleichzeitig über die Gründe der
 Änderung.
-23
-
-810.305
-
-Medizin und Menschenwürde
 
 3 Als wesentliche Änderungen gelten:
 
@@ -1639,7 +1669,7 @@ Art. 56
 Besondere Bestimmungen für klinische Versuche
 der Transplantation embryonaler oder fötaler Gewebe und Zellen
 
-1 Das BAG erteilt die Bewilligung, wenn zusätzlich zu Artikel 53 die Voraussetzungen nach Artikel 34 der Transplantationsverordnung vom 16. März 200715 erfüllt
+1 Das BAG erteilt die Bewilligung, wenn zusätzlich zu Artikel 53 die Voraussetzungen nach Artikel 34 der Transplantationsverordnung vom 16. März 200719 erfüllt
 sind.
 2 Es erteilt die Bewilligung innert 60 Tagen, bei wesentlichen Änderungen innert
 
@@ -1649,33 +1679,29 @@ sind.
 Zellen sind zusätzlich die Artikel 35, 36 und 38 der Transplantationsverordnung
 anwendbar.
 
-4. Abschnitt: Meldungen und Berichterstattung
-Art. 57
-1 Für die Meldungen und die Berichterstattung für klinische Versuche der Trans-
-
-plantation sind die Artikel 37–41, 43 und 44 sinngemäss anwendbar.16
-
-2 Die Pflichten, die nach diesen Bestimmungen gegenüber dem Institut wahrge-
-
-nommen werden müssen, sind für klinische Versuche der Transplantation gegenüber
-dem BAG wahrzunehmen.
-
-3 Für klinische Versuche der Transplantation richten sich die Aufzeichnungspflicht,
-
-die Rückverfolgbarkeit und die Aufbewahrungspflichten des Sponsors und des
-Prüfers nach den Artikeln 34 und 35 des Transplantationsgesetzes.
-
-15
-16
+19
 
 24
 
 SR 810.211
-Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
 
 V über klinische Versuche
 
 810.305
+
+4. Abschnitt: Meldungen und Berichterstattung
+Art. 57
+1 Für die Meldungen und die Berichterstattung für klinische Versuche der Trans-
+
+plantation sind die Artikel 37–41, 43 und 44 sinngemäss anwendbar.20
+2 Die Pflichten, die nach diesen Bestimmungen gegenüber dem Institut wahrge-
+
+nommen werden müssen, sind für klinische Versuche der Transplantation gegenüber
+dem BAG wahrzunehmen.
+3 Für klinische Versuche der Transplantation richten sich die Aufzeichnungspflicht,
+
+die Rückverfolgbarkeit und die Aufbewahrungspflichten des Sponsors und des
+Prüfers nach den Artikeln 34 und 35 des Transplantationsgesetzes.
 
 5. Abschnitt: Inspektionen und Verwaltungsmassnahmen
 Art. 58
@@ -1711,6 +1737,16 @@ neue Informationen hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen
 zuständigen Ethikkommission sowie weiterer zuständiger Behörden der Kantone ist
 Artikel 48 sinngemäss anwendbar.
 
+20
+
+Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
+
+25
+
+810.305
+
+Medizin und Menschenwürde
+
 4. Kapitel: Übrige klinische Versuche
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 60
@@ -1744,11 +1780,6 @@ mit mehr als minimalen Risiken und Belastungen verbunden ist; und
 b.
 
 nicht als Standard nach Absatz 1 Buchstabe b ausgewiesen ist.
-25
-
-810.305
-
-Medizin und Menschenwürde
 
 2. Abschnitt:
 Bewilligungs- und Meldeverfahren bei der zuständigen
@@ -1786,7 +1817,15 @@ unerwünschter Ereignisse
 1 Treten bei der Durchführung eines klinischen Versuchs bei teilnehmenden Perso-
 
 nen in der Schweiz schwerwiegende unerwünschte Ereignisse auf, bei denen nicht
-ausgeschlossen werden kann, dass diese auf die untersuchte Intervention zurückzuführen sind, so muss die Prüfperson diese in standardisierter Weise dokumentieren.
+ausgeschlossen werden kann, dass diese auf die untersuchte Intervention zurückzu-
+
+26
+
+V über klinische Versuche
+
+810.305
+
+führen sind, so muss die Prüfperson diese in standardisierter Weise dokumentieren.
 Sie meldet diese Ereignisse zudem:
 a.
 
@@ -1821,19 +1860,10 @@ eine angeborene Anomalie oder einen Geburtsfehler zur Folge hat.
 Personen erforderlich, so sind im Prüfplan oder auf Verlangen der zuständigen
 Ethikkommission weitere unerwünschte Ereignisse zu bezeichnen, die dokumentiert
 oder gemeldet werden müssen.
-
 4 Treten
 
-bei einem multizentrischen klinischen Versuch schwerwiegende unerwünschte Ereignisse an einem der Durchführungsorte auf, so erstattet die koordinie-
-
-26
-
-V über klinische Versuche
-
-810.305
-
-rende Prüfperson die Meldung nach den Absätzen 1 und 3 innert gleicher Frist auch
-der zuständigen beteiligten Ethikkommission.17
+bei einem multizentrischen klinischen Versuch schwerwiegende unerwünschte Ereignisse an einem der Durchführungsorte auf, so erstattet die koordinierende Prüfperson die Meldung nach den Absätzen 1 und 3 innert gleicher Frist auch
+der zuständigen beteiligten Ethikkommission.21
 
 5. Kapitel: Registrierung
 Art. 64
@@ -1845,21 +1875,35 @@ Zulässige Register und einzutragende Daten
 hang 5 Ziffer 1 registrieren:
 a.
 
-in einem von der Weltgesundheitsorganisation (WHO) anerkannten PrimärRegister18; oder
+in einem von der Weltgesundheitsorganisation (WHO) anerkannten PrimärRegister22; oder
 
 b.
 
 im Register der Nationalen Medizinbibliothek der Vereinigten Staaten von
-Amerika19.
+Amerika23.
 
 2 Er trägt die Daten nach Anhang 5 Ziffer 2 in einer Landessprache der Schweiz
 
 zusätzlich in der ergänzenden Datenbank des Bundes ein.
-
 3 Die Daten sind in der von der zuständigen Ethikkommission bewilligten Fassung
 
 einzutragen.
+
+21
+22
+23
+
+Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
+Die Register sind einsehbar unter www.who.int > Programmes and projects > Clinical
+Trials International Registry Platform.
+Das Register ist einsehbar unter www.clinicaltrials.gov.
+
+27
+
+810.305
 Art. 65
+
+Medizin und Menschenwürde
 
 Zeitpunkt der Registrierung
 
@@ -1889,22 +1933,8 @@ Portal
 öffentliche Zugang zu Informationen über in der Schweiz durchgeführte
 klinische Versuche wird durch einen informatikbasierten Zugang zu einem Register
 oder mehreren Registern (Portal) sichergestellt.
+
 2 Das Portal ermöglicht namentlich:
-
-17
-18
-19
-
-Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
-Die Register sind einsehbar unter www.who.int > Programmes and projects > Clinical
-Trials International Registry Platform.
-Das Register ist einsehbar unter www.clinicaltrials.gov.
-
-27
-
-810.305
-
-Medizin und Menschenwürde
 
 a.
 
@@ -1917,7 +1947,7 @@ die stichwortorientierte Suche nach klinischen Versuchen.
 3 Der Betrieb des Portals sowie der ergänzenden Datenbank des Bundes wird durch
 
 die Koordinationsstelle nach Artikel 10 der Organisationsverordnung HFG vom
-20. September 201320 sichergestellt.
+20. September 201324 sichergestellt.
 
 6. Kapitel: Schlussbestimmungen
 Art. 68
@@ -1934,15 +1964,25 @@ Aufhebung anderer Erlasse
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 14. Juni 199321 über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung,
+24
+
+28
+
+Verordnung vom 14. Juni 199325 über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung,
+
+SR 810.308
+
+V über klinische Versuche
+
+810.305
 
 2.
 
-Verordnung vom 17. Oktober 200122 über klinische Versuche mit Heilmitteln,
+Verordnung vom 17. Oktober 200126 über klinische Versuche mit Heilmitteln,
 
 3.
 
-HIV-Studienverordnung vom 30. Juni 199323.
+HIV-Studienverordnung vom 30. Juni 199327.
 
 Art. 70
 
@@ -1961,23 +2001,6 @@ der Transplantation, die vor dem 1. Januar 2014 bewilligt wurden, gelten als kli
 
 rie B.
 
-20
-21
-22
-23
-
-28
-
-SR 810.308
-[AS 1993 1983]
-[AS 2001 3511, 2004 4037 Ziff. I 6, 2007 5651 Ziff. II 3, 2010 1215 Anhang 7 4043,
-2012 2777 Anhang 5 Ziff. 4]
-[AS 1993 2294]
-
-V über klinische Versuche
-
-810.305
-
 3 Auf Gesuch hin kann die Behörde, die den klinischen Versuch vor dem 1. Januar
 
 2014 bewilligt hat, den klinischen Versuch in eine andere Kategorie einteilen. Diesfalls richten sich die Haftungs-, Sicherstellungs-, Melde-, Berichterstattungs- und
@@ -1985,7 +2008,7 @@ Dokumentationspflichten nach neuem Recht.
 4 Die zuständige Ethikkommission trifft den Entscheid nach Absatz 3 im vereinfach-
 
 ten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September
-201324.
+201328.
 5 Die Überprüfung von wesentlichen Änderungen richtet sich nach neuem Recht.
 
 Art. 72
@@ -2005,70 +2028,80 @@ Der Sponsor eines bewilligten klinischen Versuchs, der nicht innerhalb eines Jah
 nach Inkrafttreten des HFG abgeschlossen wird, muss die Daten nach Anhang 5
 Ziffer 1 innerhalb von sechs Monaten in ein Register nach Artikel 64 Absatz 1
 eintragen.
-Art. 74
 
-Inkrafttreten
+25
+26
+27
+28
 
-Diese Verordnung tritt am 1. Januar 2014 in Kraft.
-
-24
-
+[AS 1993 1983]
+[AS 2001 3511, 2004 4037 Ziff. I 6, 2007 5651 Ziff. II 3, 2010 1215 Anhang 7 4043,
+2012 2777 Anhang 5 Ziff. 4]
+[AS 1993 2294]
 SR 810.308
 
 29
 
 810.305
+Art. 74
 
 Medizin und Menschenwürde
 
-Anhang 125
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+
+30
+
+V über klinische Versuche
+
+810.305
+Anhang 129
 (Art. 3, 5, 19, 39–42)
 
 Regeln und Klassifizierungen
 1. Regeln über die wissenschaftliche Integrität
 Anwendbar sind die Grundsätze und Verfahrensregeln über die wissenschaftliche
 Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom
-28. Februar 200826.
+28. Februar 200830.
 
 2. Regeln über die Gute Klinische Praxis
 Als Regeln der Guten Klinischen Praxis sind anwendbar:
 
-25
-26
-
-27
-
-28
-
 29
-
 30
 
 31
 
-30
+32
+
+33
+
+34
+
+35
 
 1.
 
 bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die
-Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 201627 (ICH-Leitlinie);
+Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 201631 (ICH-Leitlinie);
 
 2.
 
 bei klinischen Versuchen mit Medizinprodukten: die Anhänge VIII und X
-der Richtlinie 93/42/EWG28 sowie die Anhänge 6 und 7 der Richtlinie
-90/385/EWG29 und die Konkretisierung durch die Norm EN ISO 14155:
-201130. Die Definition des Serious Adverse Event nach Artikel 42 richtet
+der Richtlinie 93/42/EWG32 sowie die Anhänge 6 und 7 der Richtlinie
+90/385/EWG33 und die Konkretisierung durch die Norm EN ISO 14155:
+201134. Die Definition des Serious Adverse Event nach Artikel 42 richtet
 sich nach den Guidelines on Medical Devices (MEDDEV 2.7/3) vom Mai
-201531;
+201535;
 
 3.
 
 bei klinischen Versuchen nach dem 3. und 4. Kapitel dieser Verordnung
 sinngemäss die ICH-Leitlinie.
 
-Bereinigt gemäss Ziff. I der V des EDI vom 24. März 2017 (AS 2017 2439) und Anhang
-Ziff. 1 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017 (AS 2017 5935).
+Bereinigt gemäss Ziff. I der V des EDI vom 24. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2439).
 Der Text der Richtlinie kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch >
 Themen > Krankheiten und Medizin > Forschung am Menschen, sowie unter
 www.akademien-schweiz.ch > Publikationen > Richtlinien und Empfehlungen.
@@ -2085,13 +2118,17 @@ Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.
 bezogen werden.
 Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
 
-V über klinische Versuche
+31
 
 810.305
 
+Medizin und Menschenwürde
+
 3. Internationale Klassifizierung von Krankheiten
 Anwendbar ist die International Classification of Diseases der WHO in der Fassung
-von 2010 (ICD-10)32; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
+von 2010 (ICD-10)36; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
+
+36
 
 32
 
@@ -2100,12 +2137,9 @@ Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter:
 www.bag.admin.ch > Themen > Krankheiten und Medizin > Forschung am Menschen,
 sowie unter www.who.int > Health topics > Classifications of disease.
 
-31
+V über klinische Versuche
 
 810.305
-
-Medizin und Menschenwürde
-
 Anhang 2
 (Art. 13)
 
@@ -2126,11 +2160,11 @@ a. pro Person: 1 Million Franken;
 b. für Sachschäden: 50 000 Franken;
 c. für den gesamten klinischen Versuch: 10 Millionen Franken.
 
-32
+33
 
 810.305
 
-V über klinische Versuche
+Medizin und Menschenwürde
 
 Anhang 3
 (Art. 24, 27–29)
@@ -2138,10 +2172,8 @@ Anhang 3
 Gesuchsunterlagen für das Verfahren bei der zuständigen
 Ethikkommission für klinische Versuche
 1
-
-Gesuchsunterlagen für klinische Versuche der Kategorie A mit
-Heilmitteln und Transplantatprodukten
-
+Gesuchsunterlagen für klinische Versuche der
+Kategorie A mit Heilmitteln und Transplantatprodukten
 1.1
 
 Basisformular, einschliesslich der Zusammenfassung des Prüfplans in der
@@ -2208,11 +2240,11 @@ Dritten und der Prüfperson, namentlich bezüglich der Finanzierung des klinisch
 Versicherungsnachweis oder anderer Nachweis der Sicherstellung für allfällige Schäden einschliesslich der diesbezüglichen Vereinbarungen zwischen
 Sponsor beziehungsweise von ihm beauftragter Dritter und der Prüfperson;
 
-33
+34
+
+V über klinische Versuche
 
 810.305
-
-Medizin und Menschenwürde
 
 1.15
 
@@ -2252,7 +2284,7 @@ weitere Unterlagen, die der teilnehmenden Person abgegeben werden;
 Angaben über Art und Ausmass der Entschädigung der teilnehmenden
 Personen;
 
-2.733
+2.737
 
 bei klinischen Versuchen mit Arzneimitteln der Kategorie B: die Fachinformation sowie die die Abweichungen der Verabreichung betreffende Prüferinformation (Investigator’s Brochure, IB);
 
@@ -2289,15 +2321,15 @@ Angaben über den sicheren Umgang mit Personendaten;
 Vereinbarungen zwischen Sponsor beziehungsweise von ihm beauftragten
 Dritten und der Prüfperson, namentlich bezüglich der Finanzierung des klinischen Versuchs, der Vergütung der Prüfperson sowie bezüglich der Publikation;
 
-33
-
-34
+37
 
 Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
 
-V über klinische Versuche
+35
 
 810.305
+
+Medizin und Menschenwürde
 
 2.15
 
@@ -2374,11 +2406,12 @@ Durchführungsort;
 3.11
 
 Angaben über den sicheren Umgang mit Personendaten;
-35
+
+36
+
+V über klinische Versuche
 
 810.305
-
-Medizin und Menschenwürde
 
 3.12
 
@@ -2443,17 +2476,17 @@ Prüfperson am jeweiligen Durchführungsort;
 
 Versicherungsnachweis oder anderer Nachweis der Sicherstellung für allfällige Schäden am jeweiligen Durchführungsort einschliesslich der diesbezüglichen Vereinbarungen zwischen Sponsor beziehungsweise von ihm beauftragter Dritter und der Prüfperson.
 
-36
-
-V über klinische Versuche
+37
 
 810.305
+
+Medizin und Menschenwürde
 
 5
 
 Zusätzliche Gesuchsunterlagen für klinische Versuche der
 Kategorie A mit Heilmitteln, die ionisierende Strahlen aussenden
-können, sowie für Untersuchungen mit Strahlenquellen
+können, sowie für Untersuchungen mit Strahlungsquellen
 
 5.1
 
@@ -2462,12 +2495,12 @@ Organdosen und allfälliger Tumordosen;
 
 5.2
 
-die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199134.
+die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199138.
 
 6
 
 Zusätzliche Gesuchsunterlagen für klinische Versuche, welche
-Untersuchungen mit Strahlenquellen umfassen und eine
+Untersuchungen mit Strahlungsquellen umfassen und eine
 Stellungnahme des BAG nach Artikel 28 Absatz 2 erfordern
 
 6.1
@@ -2491,30 +2524,30 @@ die Namen der für die Anwendung des Radiopharmazeutikums am Menschen verantwort
 
 6.5
 
-Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen35.
+Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen39.
 
-34
-35
+38
+39
+
+38
 
 SR 814.50
 Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz,
 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall abgerufen werden.
 
-37
-
 810.305
 
-Medizin und Menschenwürde
+V über klinische Versuche
 
 Anhang 4
 (Art. 31, 34–36, 54, 55)
 
 Gesuchsunterlagen für das Verfahren beim Schweizerischen
 Heilmittelinstitut beziehungsweise beim BAG für klinische
-Versuche mit Heilmitteln und Transplantatprodukten, für
-klinische Versuche der Gentherapie und mit gentechnisch
-veränderten oder mit pathogenen Organismen sowie für
-klinische Versuche der Transplantation
+Versuche mit Heilmitteln und Transplantatprodukten,
+für klinische Versuche der Gentherapie und mit gentechnisch
+veränderten oder mit pathogenen Organismen
+sowie für klinische Versuche der Transplantation
 1
 
 Gesuchsunterlagen für klinische Versuche der Kategorie B mit
@@ -2583,12 +2616,11 @@ Prüferinformation (Investigator’s Brochure, IB), einschliesslich Angaben
 zur Risikobewertung; ist das untersuchte Arzneimittel in einem Land mit
 vergleichbarer Arzneimittelkontrolle in der vorgesehenen Anwendung zugelassen, so kann die entsprechende Fachinformation eingereicht werden; bei
 klinischen Versuchen, in denen das untersuchte Arzneimittel beziehungsweise Transplantatprodukt erstmals an Personen angewendet wird: zusätzlich die in der Prüferinformation erwähnten Studienberichte;
-
-38
-
-V über klinische Versuche
+39
 
 810.305
+
+Medizin und Menschenwürde
 
 2.5
 
@@ -2640,15 +2672,17 @@ b. Liste der anwendbaren Normen für Medizinprodukte und Beschreibung
 sämtlicher Abweichungen,
 c. Dokumentation und Begründung allfälliger Abweichungen von der
 Norm ISO 14155,
-d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG36 oder Anhang 6 der Richtlinie
-90/385/EWG37,
+d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG40 oder Anhang 6 der Richtlinie
+90/385/EWG41,
 e. Bestätigung der Bereithaltung der Unterlagen gemäss Anhang VIII der
 Richtlinie 93/42/EWG oder Anhang 6 der Richtlinie 90/385/EWG,
 f. sofern der Sponsor des klinischen Versuchs und der Hersteller des Produkts nicht identisch sind: Vertrag zwischen Sponsor und Hersteller bezüglich Risikomanagement;
 
-36
+40
 
-37
+41
+
+40
 
 Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169
 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom
@@ -2657,11 +2691,9 @@ Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvors
 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom
 21.9.2007, S. 21.
 
-39
+V über klinische Versuche
 
 810.305
-
-Medizin und Menschenwürde
 
 3.5
 
@@ -2725,39 +2757,31 @@ Organdosen und allfälliger Tumordosen;
 
 5.2
 
-die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199138;
+die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199142;
 
-5.3
-
-bei Heilmitteln, die radioaktive Strahlenquellen enthalten:
-
-38
-
-40
+42
 
 SR 814.50
 
-V über klinische Versuche
-
-a.
-b.
-c.
-
-d.
-e.
+41
 
 810.305
 
-Angaben zu den Eigenschaften des Radiopharmazeutikums, namentlich
+Medizin und Menschenwürde
+
+5.3
+
+bei Heilmitteln, die radioaktive Quellen43 enthalten:
+a. Angaben zu den Eigenschaften des Radiopharmazeutikums, namentlich
 zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und
 Radionuklidreinheit,
-bei zugelassenen Radiopharmazeutika: die Fachinformation,
-bei nicht zugelassenen Radiopharmazeutika: die Angaben zum Herstellungsverfahren und zur Qualitätskontrolle des Radiopharmazeutikums,
+b. bei zugelassenen Radiopharmazeutika: die Fachinformation,
+c. bei nicht zugelassenen Radiopharmazeutika: die Angaben zum Herstellungsverfahren und zur Qualitätskontrolle des Radiopharmazeutikums,
 die Namen der hierfür verantwortlichen Personen sowie Angaben zu
 deren fachlicher Qualifikation,
-die Namen der für die Anwendung des Radiopharmazeutikums am
+d. die Namen der für die Anwendung des Radiopharmazeutikums am
 Menschen verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation,
-Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen39.
+e. Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen44.
 
 6
 
@@ -2807,32 +2831,32 @@ Information über allfällige Gesuche, die bei einer Ethikkommission in der
 Schweiz hängig sind, und über allfällige Entscheide von Ethikkommissionen
 in der Schweiz.
 
-39
+43
+44
 
+42
+
+Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017,
+in Kraft seit 1. Jan. 2018 (AS 2017 4261).
 Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz,
 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall abgerufen werden.
 
-41
+V über klinische Versuche
 
 810.305
-
-Medizin und Menschenwürde
-
 Anhang 5
 (Art. 64)
 
 Inhalte der Registrierung
 1. In einem Register einzutragende Daten
 In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO
-festgelegten Minimaldatensatz der Version 1.2.140 einzutragen.
+festgelegten Minimaldatensatz der Version 1.2.145 einzutragen.
 
 2. In der ergänzenden Datenbank einzutragende Daten
 In der ergänzenden Datenbank nach Artikel 64 Absatz 2 sind folgende Daten in
 einer Schweizer Landessprache einzutragen:
 
-40
-
-42
+45
 
 a.
 
@@ -2863,24 +2887,21 @@ eingesehen oder unter folgenden Internetadressen abgerufen werden: www.bag.admin
 > Themen > Krankheiten und Medizin > Forschung am Menschen, sowie unter
 www.who.int > Programmes and projects > Clinical Trials International Registry Platform > Registry network.
 
-V über klinische Versuche
+43
 
 810.305
+
+Medizin und Menschenwürde
+
 Anhang 6
 (Art. 70)
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…41
+…46
 
-41
-
-Die Änd. können unter AS 2013 3407 konsultiert werden.
-
-43
-
-810.305
+46
 
 44
 
-Medizin und Menschenwürde
+Die Änd. können unter AS 2013 3407 konsultiert werden.
