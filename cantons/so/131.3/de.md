@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/76515/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/76518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-Vom 28. Oktober 1997 (Stand 1. Januar 2017)
+Vom 28. Oktober 1997 (Stand 1. Januar 2018)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -381,8 +381,8 @@ Fehren
 Grindel
 8.
 Himmelried
-9.
-Kleinlützel (Kleinlützel, Huggerwald)
+9.*
+Kleinlützel
 10.
 Nunningen
 11.
@@ -665,8 +665,8 @@ Fehren
 Grindel
 8.
 Himmelried
-9.
-Kleinlützel (Kleinlützel, Huggerwald)
+9.*
+Kleinlützel
 10.
 Nunningen
 11.
@@ -679,28 +679,26 @@ Zullwil
 Im Kanton Solothurn bestehen folgende römisch-katholische Kirchgemeinden:
 a)
 Bezirke Solothurn und Lebern
-1.
-Solothurn (Solothurn exkl. Steingrubenquartier)
+1.*
+Solothurn (Solothurn: exkl. Ortsteil Steingrubenquartier)
 2.
 Bellach (Bellach)
 3.
 Bettlach (Bettlach)
-4.
-Flumenthal (Flumenthal, Hubersdorf, Kammersrohr)
+4.*
+Flumenthal (Flumenthal, Hubersdorf, Kammersrohr: exkl.
+Ortsteile vorderer und hinterer Mattenhof)
 5.
 Grenchen (Grenchen)
-6.
-Günsberg (Balm, Günsberg, Niederwil, vorderer und hinterer
-Mattenhof)
+6.*
+Günsberg (Balm b. Günsberg, Günsberg, Kammersrohr: Ortsteile vorderer und hinterer Mattenhof, Riedholz: Ortsteil Niederwil)
 7.
 Oberdorf (Langendorf, Lommiswil, Oberdorf)
-8.
-Selzach (Selzach)
-
 8
 
 131.3
-9.
+8.
+9.*
 b)
 
 c)
@@ -709,22 +707,23 @@ d)
 
 e)
 
-St. Niklaus (Feldbrunnen, St. Niklaus, Steingrubenquartier der
-Stadt Solothurn, Riedholz, Rüttenen)
+Selzach (Selzach)
+St. Niklaus (Feldbrunnen-St. Niklaus, Riedholz: exkl. Ortsteil
+Niederwil, Rüttenen, Solothurn: Ortsteil Steingrubenquartier)
 Bezirke Wasseramt und Bucheggberg
-1.
-Aeschi (Aeschi, Bolken, Etziken, Hüniken, Steinhof, Ortsteil
-Winistorf)
-2.
-Biberist (Ammannsegg, Biberist, Lohn, Aetigkofen, Aetingen,
-Balm b. Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen,
-Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil, Tscheppach, Unterramsern)
+1.*
+Aeschi (Aeschi, Bolken, Drei Höfe: Ortsteil Winistorf, Etziken,
+Hüniken)
+2.*
+Biberist (Biberist, Biezwil, Buchegg, Lohn-Ammannsegg, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Schnottwil, Unterramsern)
 3.
 Deitingen (Deitingen)
 4.
 Derendingen (Derendingen)
-5.
-Kriegstetten-Gerlafingen (Halten, Ortsteil Heinrichswil, Hersiwil, Horriwil, Kriegstetten, Gerlafingen, Obergerlafingen, Oekingen, Recherswil)
+5.*
+Kriegstetten-Gerlafingen (Drei Höfe: Ortsteile Heinrichswil
+und Hersiwil, Gerlafingen, Halten, Horriwil, Kriegstetten,
+Obergerlafingen, Oekingen, Recherswil)
 6.
 Luterbach (Luterbach)
 7.
@@ -746,11 +745,11 @@ Holderbank (Holderbank)
 Laupersdorf (Laupersdorf)
 7.
 Matzendorf (Matzendorf)
-8.
-Mümliswil (Ortsteil Mümliswil)
-9.
-Ramiswil (Ortsteil Ramiswil)
-10.* Welschenrohr-Gänsbrunnen (Welschenrohr-Gänsbrunnen)
+8.*
+Mümliswil (Mümliswil-Ramiswil: Ortsteil Mümliswil)
+9.*
+Ramiswil (Mümliswil-Ramiswil: Ortsteil Ramiswil)
+10.* Welschenrohr-Gänsbrunnen (Gänsbrunnen, Welschenrohr)
 Bezirk Gäu
 1.
 Egerkingen (Egerkingen)
@@ -774,19 +773,20 @@ Dulliken (Dulliken)
 2.
 Fulenbach (Fulenbach)
 3.
-Gretzenbach (Gretzenbach)
+Gretzenbach (Däniken, Gretzenbach)
 4.
 Gunzgen (Gunzgen)
-5.
-Hägendorf-Rickenbach (Hägendorf-Rickenbach)
+5.*
+Hägendorf-Rickenbach (Hägendorf, Rickenbach)
 6.
 Kappel (Boningen, Kappel)
-7.
-Olten(Olten, Starrkirch-Wil)
+7.*
+Olten (Olten, Starrkirch-Wil)
+8.
+Schönenwerd (Eppenberg-Wöschnau, Schönenwerd)
 9
 
 131.3
-
 f)
 
 g)
@@ -795,15 +795,13 @@ h)
 
 10
 
-8.
-Schönenwerd (Eppenberg-Wöschnau, Schönenwerd)
-9.
-Walterswil-Rothacker (Walterswil-Rothacker)
+9.*
+Walterswil-Rothacker (Walterswil)
 10.
 Wangen (Wangen)
 Bezirk Gösgen
-1.
-Erlinsbach (Niedererlinsbach, Obererlinsbach)
+1.*
+Erlinsbach (Erlinsbach)
 2.
 Ifenthal (Hauenstein-Ifenthal)
 3.
@@ -816,12 +814,11 @@ Niedergösgen (Niedergösgen)
 Obergösgen (Obergösgen)
 7.
 Stüsslingen (Rohr, Stüsslingen)
-8.
-Trimbach (Trimbach)
+8.*
+Trimbach-Wisen (Trimbach, Wisen)
 9.
 Winznau (Winznau)
-10.
-Wisen (Wisen)
+10.* …
 Bezirk Dorneck
 1.
 Büren (Büren)
@@ -833,8 +830,8 @@ Gempen (Gempen)
 Hochwald (Hochwald)
 5.
 Hofstetten-Flüh (Hofstetten-Flüh)
-6.
-Metzerlen (Metzerlen)
+6.*
+Metzerlen (Metzerlen-Mariastein)
 7.
 Rodersdorf (Rodersdorf)
 8.
@@ -848,16 +845,16 @@ Bezirk Thierstein
 Bärschwil (Bärschwil)
 2.
 Beinwil (Beinwil)
-3.
-Breitenbach (Breitenbach, Fehren, von Himmelried: Schindelboden)
+3.*
+Breitenbach (Breitenbach, Fehren, Himmelried: Ortsteil Schindelboden)
 4.
 Büsserach (Büsserach)
 5.
 Erschwil (Erschwil)
 6.
 Grindel (Grindel)
-7.
-Himmelried (Himmelried ohne Schindelboden)
+7.*
+Himmelried (Himmelried: exkl. Ortsteil Schindelboden)
 8.
 Kleinlützel (Kleinlützel)
 9.
@@ -872,28 +869,27 @@ Oberkirch (Nunningen, Zullwil)
 § 5
 1
 Im Kanton Solothurn bestehen folgende christkatholische Kirchgemeinden:
-a)
-Bezirke Solothurn, Lebern, Bucheggberg und Kriegstetten
-1.
-Solothurn (Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz,
-Rüttenen, Aetigkofen, Aetingen, Balm b. Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil, Tscheppach, Unterramsern, Aeschi, Biberist,
-Bolken, Deitingen, Derendingen, Etziken, Gerlafingen, Halten,
-Heinrichswil-Winstorf, Hersiwil, Horriwil, Hüniken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil)
+a)*
+Bezirke Solothurn, Lebern, Bucheggberg und Wasseramt
+1.*
+Solothurn (Aeschi, Balm b. Günsberg, Bellach, Biberist, Biezwil, Bolken, Buchegg, Deitingen, Derendingen, Drei Höfe, Etziken, Feldbrunnen-St. Niklaus, Flumenthal, Gerlafingen,
+Günsberg, Halten, Horriwil, Hubersdorf, Hüniken, Kammersrohr, Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Lüterkofen-Ichertswil, Lüterswil-Gächliwil,
+Lüsslingen-Nennigkofen, Messen, Oberdorf, Obergerlafingen,
+Oekingen, Recherswil, Riedholz, Rüttenen, Schnottwil, Solothurn, Subingen, Unterramsern, Zuchwil)
 2.
 Grenchen (Grenchen, Bettlach, Selzach)
 b)
 Bezirke Thal, Gäu, Olten und Gösgen
 1.*
-Region Olten (Olten, Wangen b. Olten, Starrkirch-Wil, Dulliken, Trimbach, Hauenstein-Ifenthal, Winznau, Wisen, Hägendorf, Rickenbach, Kappel, Boningen, Gunzgen, Fulenbach,
-Egerkingen, Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Wolfwil, Aedermannsdorf,
-Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf,
-Matzendorf, Mümliswil-Ramiswil, Welschenrohr)
+Region Olten (Aedermannsdorf, Balsthal, Boningen, Dulliken,
+Egerkingen, Fulenbach, Gänsbrunnen, Gunzgen, HauensteinIfenthal, Hägendorf, Härkingen, Herbetswil, Holderbank, Kappel, Kestenholz, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen,
+Olten, Rickenbach, Starrkirch-Wil, Trimbach, Wangen, Welschenrohr, Winznau, Wisen, Wolfwil)
 2.*
 …
-3.
-Schönenwerd-Niedergösgen
-(Schönenwerd,
-EppenbergWöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach)
+3.*
+Schönenwerd-Niedergösgen (Däniken, Eppenberg-Wöschnau,
+Erlinsbach, Gretzenbach, Lostorf, Niedergösgen, Obergösgen,
+Rohr, Schönenwerd, Stüsslingen, Walterswil)
 4.*
 …
 5.*
@@ -905,16 +901,24 @@ EppenbergWöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, 
 Im Kanton Solothurn bestehen folgende evangelisch-reformierte Kirchgemeinden:
 a)
 Bezirke Solothurn und Lebern
-1.
-Grenchen-Bettlach (Grenchen, Bettlach)
-2.
-Solothurn (Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz,
-Rüttenen, Selzach)
+1.*
+Grenchen-Bettlach (Bettlach, Grenchen)
+2.*
+Solothurn (Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr,
+Langendorf, Lommiswil, Oberdorf, Riedholz, Rüttenen,
+Selzach, Solothurn)
+b)
+Bezirk Bucheggberg
+1.*
+Aetingen-Mühledorf (Buchegg: Ortsteile Aetigkofen, Aetingen, Brügglen, Hessigkofen, Küttigkofen, Kyburg-Buchegg,
+Mühledorf und Tscheppach, Unterramsern)
+2.*
+Lüsslingen (Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil)
 
 11
 
 131.3
-b)
+3.*
 
 c)
 
@@ -928,56 +932,45 @@ g)
 
 12
 
-Bezirk Bucheggberg
-1.
-Aetingen-Mühledorf (Aetigkofen, Aetingen, Brügglen, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Mühledorf, Tscheppach,
-Unterramsern)
-2.
-Lüsslingen (Lüsslingen, Nennigkofen, Lüterkofen-Ichertswil)
-3.
-Messen (Bernische Gemeinden Etzelkofen, Mülchi, Ruppoldsried, Messen-Scheunen; solothurnische Gemeinden Balm,
-Brunnenthal, Ortsteil Gächliwil, Messen, Oberramsern)
-4.
-Oberwil (Bernische Gemeinde Oberwil; solothurnische
-Gemeinden Bibern, Biezwil, Gossliwil, Ortsteil Lüterswil,
-Schnottwil)
+Messen (Bernische Gemeinden Fraubrunnen: Ortsteile Etzelkofen und Mülchi, Jegenstorf: Ortsteil Scheunen exkl. Oberscheunen, Rapperswil: Ortsteil Ruppoldsried; solothurnische
+Gemeinden Lüterswil-Gächliwil: Ortsteil Gächliwil, Messen)
+4.*
+Oberwil (Bernische Gemeinde Oberwil bei Büren; solothurnische Gemeinden Biezwil, Buchegg: Ortsteile Bibern und Gossliwil, Lüterswil-Gächliwil: Ortsteil Lüterswil, Schnottwil)
 Bezirk Wasseramt
-1.
-Biberist-Gerlafingen (Biberist, Ammannsegg, Lohn, Gerlafingen, Obergerlafingen)
+1.*
+Biberist-Gerlafingen (Biberist, Gerlafingen, Lohn-Ammannsegg, Obergerlafingen)
 2.*
-Wasseramt (Derendingen, Aeschi, Bolken, Deitingen, Etziken,
-Halten, Heinrichswil-Winistorf, Hersiwil, Horriwil, Hüniken,
-Kriegstetten, Luterbach, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil)
+Wasseramt (Aeschi, Bolken, Deitingen, Derendingen, Drei
+Höfe, Etziken, Halten, Horriwil, Hüniken, Kriegstetten, Luterbach, Oekingen, Recherswil, Subingen, Zuchwil)
 Bezirk Thal
 1.*
-Thal (Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr,
-Gänsbrunnen)
+Thal (Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil,
+Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil,
+Welschenrohr)
 2.*
 …
 Bezirk Gäu, Olten und Gösgen
-1.
-Erlinsbach (Obererlinsbach, Niedererlinsbach)
+1.*
+Erlinsbach (Erlinsbach)
 2.
 Fulenbach (Fulenbach)
-3.
-Gäu (Egerkingen, Härkingen, Neuendorf, Niederbuchsiten,
-Oberbuchsiten, Gunzgen, Wolfwil)
+3.*
+Gäu (Egerkingen, Gunzgen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten, Wolfwil)
 4.
 Oensingen (Oensingen, Kestenholz)
-5.
-Olten (Olten, Boningen, Dulliken, Hägendorf, Kappel, Rickenbach, Starrkirch-Wil, Walterswil, Wangen, Hauenstein-Ifenthal, Trimbach, Winznau, Wisen)
+5.*
+Olten (Boningen, Dulliken, Hauenstein-Ifenthal, Hägendorf,
+Kappel, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Walterswil, Wangen, Winznau, Wisen)
 6.*
-Niederamt (Schönenwerd, Däniken, Eppenberg-Wöschnau,
-Gretzenbach, Niedergösgen, Lostorf-Mahren, Obergösgen,
-Rohr, Stüsslingen)
+Niederamt (Däniken, Eppenberg-Wöschnau, Gretzenbach, Lostorf, Niedergösgen, Obergösgen, Rohr, Schönenwerd, Stüsslingen)
 7.*
 Kienberg (Kienberg)
 Bezirk Dorneck
 1.
 Dornach-Gempen-Hochwald (Dornach, Gempen, Hochwald)
-2.
-Leimental (Bättwil, Hofstetten-Flüh, Metzerlen, Rodersdorf,
-Witterswil)
+2.*
+Leimental (Bättwil, Hofstetten-Flüh, Metzerlen-Mariastein,
+Rodersdorf, Witterswil)
 3.
 Oristal (Büren, Nuglar-St. Pantaleon)
 4.
@@ -1838,6 +1831,54 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+12.12.2017
+12.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
 Element
 § 1 Abs. 1, g),
 3.
@@ -1869,6 +1910,30 @@ Element
 § 4 Abs. 1, c), 3.
 § 4 Abs. 1, c),
 10.
+§ 2 Abs. 1, k),
+9.
+§ 3 Abs. 1, k),
+9.
+§ 4 Abs. 1, a),
+1.
+§ 4 Abs. 1, a),
+4.
+§ 4 Abs. 1, a),
+6.
+§ 4 Abs. 1, a),
+9.
+§ 4 Abs. 1, b),
+1.
+§ 4 Abs. 1, b),
+2.
+§ 4 Abs. 1, b),
+5.
+§ 4 Abs. 1, c), 8.
+§ 4 Abs. 1, c), 9.
+§ 4 Abs. 1, c),
+10.
+§ 4 Abs. 1, e),
+5.
 
 Änderung
 aufgehoben
@@ -1932,7 +1997,298 @@ geändert
 GS 2016, 37
 GS 2016, 37
 
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+geändert
+geändert
+
+GS 2017, 57
+GS 2017, 57
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
 17
+
+131.3
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+12.12.2017
+12.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+12.12.2017
+
+01.01.2018
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+12.12.2017
+12.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+12.12.2017
+
+01.01.2018
+
+18
+
+Element
+§ 4 Abs. 1, e),
+7.
+§ 4 Abs. 1, e),
+9.
+§ 4 Abs. 1, f), 1.
+§ 4 Abs. 1, f), 8.
+§ 4 Abs. 1, f),
+10.
+§ 4 Abs. 1, g),
+6.
+§ 4 Abs. 1, h),
+3.
+§ 4 Abs. 1, h),
+7.
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, a),
+1.
+§ 5 Abs. 1, b),
+1.
+§ 5 Abs. 1, b),
+3.
+§ 6 Abs. 1, a),
+1.
+§ 6 Abs. 1, a),
+2.
+§ 6 Abs. 1, b),
+1.
+§ 6 Abs. 1, b),
+2.
+§ 6 Abs. 1, b),
+3.
+§ 6 Abs. 1, b),
+4.
+§ 6 Abs. 1, c), 1.
+§ 6 Abs. 1, c), 2.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, e),
+1.
+§ 6 Abs. 1, e),
+3.
+§ 6 Abs. 1, e),
+5.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, f), 2.
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+geändert
+aufgehoben
+
+GS 2017, 57
+GS 2017, 57
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+geändert
+
+GS 2017, 57
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+geändert
+geändert
+
+GS 2017, 57
+GS 2017, 57
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
+
+geändert
+
+GS 2017, 57
 
 131.3
 * Änderungstabelle - Nach Artikel
@@ -1986,8 +2342,7 @@ Element
 § 1 Abs. 1, h),
 1.
 § 1 Abs. 1, i)
-
-18
+§ 1 Abs. 1, i), 1.
 
 Beschluss
 08.05.2001
@@ -2174,16 +2529,20 @@ eingefügt
 -
 
 24.06.2009
+24.06.2009
 
 01.01.2010
+01.01.2010
 
+eingefügt
 eingefügt
 
 -
 
+19
+
 131.3
 Element
-§ 1 Abs. 1, i), 1.
 § 1 Abs. 1, i), 2.
 § 2 Abs. 1, b),
 3.
@@ -2237,18 +2596,17 @@ Element
 § 2 Abs. 1, h),
 4.
 
+20
+
 Beschluss
-24.06.2009
 04.09.2012
 08.05.2001
 
 Inkrafttreten
-01.01.2010
 01.01.2013
 01.01.2001
 
 Änderung
-eingefügt
 eingefügt
 aufgehoben
 
@@ -2449,8 +2807,6 @@ aufgehoben
 
 -
 
-19
-
 131.3
 Element
 § 2 Abs. 1, h),
@@ -2468,6 +2824,8 @@ Element
 10.
 § 2 Abs. 1, k),
 2.
+§ 2 Abs. 1, k),
+9.
 § 3 Abs. 1, b),
 3.
 § 3 Abs. 1, b),
@@ -2505,8 +2863,6 @@ Element
 4.
 § 3 Abs. 1, h),
 8.
-
-20
 
 Beschluss
 24.01.2006
@@ -2566,6 +2922,14 @@ aufgehoben
 aufgehoben
 
 -
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
 
 29.01.2003
 
@@ -2714,6 +3078,8 @@ aufgehoben
 
 -
 
+21
+
 131.3
 Element
 § 3 Abs. 1, h),
@@ -2727,26 +3093,50 @@ Element
 10.
 § 3 Abs. 1, k),
 2.
+§ 3 Abs. 1, k),
+9.
+§ 4 Abs. 1, a),
+1.
+§ 4 Abs. 1, a),
+4.
+§ 4 Abs. 1, a),
+6.
+§ 4 Abs. 1, a),
+9.
+§ 4 Abs. 1, b),
+1.
+§ 4 Abs. 1, b),
+2.
+§ 4 Abs. 1, b),
+5.
 § 4 Abs. 1, c), 3.
+§ 4 Abs. 1, c), 8.
+§ 4 Abs. 1, c), 9.
 § 4 Abs. 1, c),
 10.
-§ 5 Abs. 1, b),
-1.
-§ 5 Abs. 1, b),
-2.
-§ 5 Abs. 1, b),
-4.
-§ 5 Abs. 1, b),
+§ 4 Abs. 1, c),
+10.
+§ 4 Abs. 1, e),
 5.
-§ 6 Abs. 1, c), 2.
-§ 6 Abs. 1, d),
-1.
-§ 6 Abs. 1, d),
-2.
-§ 6 Abs. 1, e),
-6.
-§ 6 Abs. 1, e),
+§ 4 Abs. 1, e),
 7.
+§ 4 Abs. 1, e),
+9.
+§ 4 Abs. 1, f), 1.
+§ 4 Abs. 1, f), 8.
+§ 4 Abs. 1, f),
+10.
+§ 4 Abs. 1, g),
+6.
+§ 4 Abs. 1, h),
+3.
+§ 4 Abs. 1, h),
+7.
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, a),
+1.
+
+22
 
 Beschluss
 11.11.1998
@@ -2791,33 +3181,258 @@ aufgehoben
 
 -
 
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
 09.11.2016
+12.12.2017
+12.12.2017
 09.11.2016
 
 01.01.2017
+01.01.2018
+01.01.2018
 01.01.2017
 
 aufgehoben
 geändert
+geändert
+geändert
 
 GS 2016, 37
+GS 2017, 57
+GS 2017, 57
 GS 2016, 37
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+12.12.2017
+12.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+geändert
+geändert
+aufgehoben
+
+GS 2017, 57
+GS 2017, 57
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+12.12.2017
+
+01.01.2018
+01.01.2018
+
+geändert
+geändert
+
+GS 2017, 57
+GS 2017, 57
+
+131.3
+Element
+§ 5 Abs. 1, b),
+1.
+§ 5 Abs. 1, b),
+1.
+§ 5 Abs. 1, b),
+2.
+§ 5 Abs. 1, b),
+3.
+§ 5 Abs. 1, b),
+4.
+§ 5 Abs. 1, b),
+5.
+§ 6 Abs. 1, a),
+1.
+§ 6 Abs. 1, a),
+2.
+§ 6 Abs. 1, b),
+1.
+§ 6 Abs. 1, b),
+2.
+§ 6 Abs. 1, b),
+3.
+§ 6 Abs. 1, b),
+4.
+§ 6 Abs. 1, c), 1.
+§ 6 Abs. 1, c), 2.
+§ 6 Abs. 1, c), 2.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+2.
+§ 6 Abs. 1, e),
+1.
+§ 6 Abs. 1, e),
+3.
+§ 6 Abs. 1, e),
+5.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, e),
+7.
+§ 6 Abs. 1, f), 2.
+
+Beschluss
+24.06.2009
+
+Inkrafttreten
+01.01.2009
+
+Änderung
+geändert
+
+GS Fundstelle
+-
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
 
 24.06.2009
 
 01.01.2009
 
-geändert
-
--
-
-24.06.2009
-
-01.01.2009
-
 aufgehoben
 
 -
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
 
 08.09.1999
 
@@ -2835,16 +3450,80 @@ aufgehoben
 
 -
 
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
 11.03.2008
+12.12.2017
 24.01.2006
 
+01.01.2018
 01.01.2008
+01.01.2018
 01.01.2006
 
 geändert
 geändert
+geändert
+geändert
 
+GS 2017, 57
+GS 2017, 57
 -
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
 
 24.01.2006
 
@@ -2854,6 +3533,30 @@ aufgehoben
 
 -
 
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
 08.05.2001
 
 01.01.2001
@@ -2861,6 +3564,14 @@ aufgehoben
 geändert
 
 -
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
 
 25.01.2005
 
@@ -2870,4 +3581,12 @@ eingefügt
 
 -
 
-21
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+23
