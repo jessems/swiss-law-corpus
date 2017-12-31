@@ -4,23 +4,23 @@ sr: "412.101.221.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/783"
 title: "Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Schuhreparateurin/Schuhreparateur mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/783/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-783-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/783/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2010-783-20180101-de-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.46
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Schuhreparateurin/Schuhreparateur <br>mit eidgenössischem Berufsattest (EBA)
+Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Schuhreparateurin/Schuhreparateur <br>mit eidgenössischem Berufsattest (EBA)**[^2]**
 
-vom 1. Oktober 2010 (Stand am 1. Januar 2013)
+vom 1. Oktober 2010 (Stand am 1. Januar 2018)
 
 | 36106 | Schuhreparateurin EBA/Schuhreparateur EBA Réparatrice de chaussures AFP/Réparateur de chaussures AFP Riparatrice di calzature CFP/Riparatore di calzature CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^3] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^4] (BBV),
 
 verordnet:
 
@@ -130,7 +130,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -208,7 +208,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -307,8 +307,16 @@ Die Kommission hat folgende Aufgaben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17 bis 23) treten am 1. Januar 2013 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 412.101.241
+# Übergangsbestimmungen zur Aufhebung vom 14. August 2017<sup>[^7]</sup>
+
+<sup>1</sup> Lernende, die ihre Bildung als Schuhreparateurin/Schuhreparateur nach bisherigem Recht begonnen haben, schliessen sie nach bisherigem Recht ab.
+
+<sup>2</sup> Das Qualifikationsverfahren kann längstens bis zum 31. Dezember 2021 nach bisherigem Recht wiederholt werden.
+
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^2]: Aufgehoben durch Ziff. I der V des SBFI vom 14. Aug. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 4875).
+[^3]: SR 412.10
+[^4]: SR 412.101
 [^5]: SR 412.101.241
+[^6]: SR 412.101.241
+[^7]: AS 2017 4875
