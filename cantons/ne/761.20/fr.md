@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/56081/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/56086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des bateaux (LTVRB)1)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -150,10 +150,7 @@ b) En général
 Art. 56) 1Pour tous les genres de véhicules automobiles et remorques, la taxe
 est calculée avec une formule de ce type:
 Taxe = part fixe + part variable avec critère environnemental et d'usure.
-1bis
 
-Pour chaque genre de véhicule, on choisit un seul critère environnemental
-et d'usure des routes. Le tableau de taxation par genre de véhicule figure à
 3)
 
 4)
@@ -169,11 +166,17 @@ er
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 er
-Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 1 octobre 2013 (FO 2013 N°
+Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 1 octobre 2013 (FO 2013 N°
 er
-42) avec effet au 1 janvier 2014
+er
+42) avec effet au 1 janvier 2014 et L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1
+janvier 2018
 
 761.20
+1bis
+
+Pour chaque genre de véhicule, on choisit un seul critère environnemental
+et d'usure des routes. Le tableau de taxation par genre de véhicule figure à
 l'annexe 1. Si le critère choisi n'est pas disponible pour le 100% du parc, le
 Conseil d'Etat peut déterminer des principes ou des formules pour estimer les
 valeurs manquantes.
@@ -185,10 +188,10 @@ payé plus de 50.000 francs de taxe l'année précédente.
 
 Le Conseil d'Etat peut adapter annuellement les chiffres qui figurent en
 italique à l'annexe 1 de la présente loi. Ces adaptations doivent pouvoir
-compenser les baisses de recettes liées à la réduction des émissions de CO2
-et à l'inflation. En aucun cas ces adaptations ne devront induire une
-augmentation de l'encaissement moyen de taxe par véhicule immatriculé plus
-élevé que la moyenne suisse.
+compenser les baisses de recettes liées à la réduction des émissions de CO2,
+au vieillissement du parc automobile et à l’inflation. Le montant total encaissé
+peut dépasser la moyenne suisse de 7% au maximum. La comparaison
+s’effectue sur l’encaissement moyen de la taxe par véhicule immatriculé.
 1quinquies
 
 Le Conseil d'Etat peut décider d'octroyer un rabais de maximum 15%
@@ -242,7 +245,6 @@ vétérans
 Art. 9a11) Pour les remorques et les véhicules vétérans, on peut immatriculer
 de 2 à 99 véhicules sous le même numéro de plaques.
 Art. 10 12)
-
 7)
 
 er
@@ -265,8 +267,6 @@ Teneur selon L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
 er
 er
 Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-12)
-Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
 8)
 
 3
@@ -340,9 +340,11 @@ d) abrogée.
 Une somme qui couvre les frais d'élimination des véhicules automobiles,
 des remorques et des bateaux est attribuée à l'entité qui gère ces tâches.
 
-13)
+12)
 
+Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
+14)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
 er
 45) avec effet au 1 janvier 2011
@@ -353,7 +355,7 @@ er
 2009 au 31 décembre 2011, L du 2 décembre 2009 (FO 2009 N° 49) et L du 1 octobre
 er
 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-14)
+13)
 
 4
 
@@ -659,7 +661,7 @@ CO2 (g/km)
 
 01. Voiture de tourisme
 
-173.00 Valeur négative = 0
+205.00 Valeur négative = 0
 
 Age du
 véhicule
@@ -674,8 +676,8 @@ Poids total * 0.07
 Poids total
 (kg)
 
-CO2 * 4 – Age * 8 –
-352
+CO2 * 4 – Age * 15 –
+312
 
 10. Voiture automobile légère
 
@@ -784,15 +786,6 @@ Aucune
 
 Aucun
 
-50. Machine de travail
-
-173.00
-
-Poids total * 0.01
-
-Poids total
-(kg)
-
 33)
 
 8
@@ -801,9 +794,21 @@ er
 
 er
 
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014, modifié
+er
+par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 janvier 2018 et A du 22
+er
+décembre 2017 (FO 2017 N° 52) avec effet au 1 janvier 2018
 
 761.20
+50. Machine de travail
+
+173.00
+
+Poids total * 0.01
+
+Poids total
+(kg)
 
 51. Chariot de travail
 
@@ -949,17 +954,18 @@ Aucune
 
 Aucun
 
-86. Remorque motocycle
-
 30.00
 
 Aucune
 
 Aucun
 
+Remorque motocycle
+
 9
 
 761.20
+86.
 
 87. Remorque de travail agricole
 
@@ -1001,6 +1007,13 @@ Poids total * 0.01
 Poids total
 (kg)
 
+138.00
+
+Poids total * 0.01
+
+Poids total
+(kg)
+
 90. Remorque
 chose
 
@@ -1009,16 +1022,11 @@ transport
 91. Remorque
 personne
 
+de
+
 transport
 
 92. Caravane
-
-138.00
-
-Poids total * 0.01
-
-Poids total
-(kg)
 
 93. Remorque engins de sport
 
@@ -1068,8 +1076,6 @@ Aucune
 
 Aucun
 
-99. Remorque
-
 138.00
 
 Poids total * 0.01
@@ -1093,11 +1099,10 @@ de personnes
 
 transports
 
+99. Remorque
 Cyclomoteurs
 
 10
-
-de
 
 761.20
 Les plaques professionnelles sont taxées avec les forfaits suivants:
