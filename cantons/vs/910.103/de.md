@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.103"
 title: "Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/100902/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/206447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19674"
 format: "pdf"
 ---
@@ -13,16 +13,19 @@ format: "pdf"
 
 Reglement
 zur Festlegung des Tarifs der kantonalen
-Leistungen in Sachen Landwirtschaft
-vom 11.01.2017 (Stand 01.02.2017)
+Leistungen in Sachen Landwirtschaft *
+(RTLSL)
+vom 11.01.2017 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz über die Landwirtschaft und die Entwicklung des
-ländlichen Raumes vom 8. Februar 2007 (kLwG);
-eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
-eingesehen die Verordnung zum Inkasso- und Eintreibungsverfahren vom
-28. Juni 2006;
-auf Antrag des Departements für Volkswirtschaft, Energie und Rau-mentwicklung,
+eingesehen das kantonale Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes vom 8. Februar 2007 (kLwG);
+eingesehen das kantonale Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar
+2009 (GTar);
+eingesehen die kantonale Verordnung zum Inkasso- und Eintreibungsverfahren vom 28. Juni 2006 (VIEV);
+eingesehen die kantonale Weisung über die Erhebung der Kosten in Verwaltungs-angelegenheiten vom 17. Dezember 2015 (WEK);
+eingesehen den kantonalen Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten
+vom 2. November 2016 (BSGGF);
+auf Antrag des Departements für Volkswirtschaft und Bildung, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -39,6 +42,11 @@ nötig, die Verordnung zum Inkasso- und Eintreibungsverfahren vom 28.
 Juni 2006 gelten ergänzend.
 2
 
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+910.103
 Art. 2
 
 Kosten
@@ -48,11 +56,6 @@ der Mitarbeiter (Sitzungen, Rechtsgutachten, Korrespondenz ausserhalb
 der ordentlichen Verfahren, Kontrolle, usw.).
 1
 
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-910.103
 Sie enthalten bereits die Mehrwertsteuer (MwSt), sofern die Leistung
 steuerpflichtig ist.
 2
@@ -98,6 +101,8 @@ e)
 f)
 g)
 
+2
+
 für die Anerkennung einer Betriebszweiggemeinschaft
 für einen Ablehnungsentscheid
 für eine Verfahrenseinstellung nach Unterzeichnung des offiziellen Gesuchs
@@ -106,6 +111,7 @@ Fr. 1'000
 Fr. 400
 Fr. 400
 
+910.103
 Beantragt der Gesuchsteller innert drei Jahren nach der Bekanntgabe
 eine Änderung der Anerkennung für denselben Betrieb oder für denselben
 Inhaber, werden die Gebühren mit dem Koeffizienten 1.5 multipliziert.
@@ -116,9 +122,6 @@ nicht auf Antrag des Gesuchstellers revidiert werden, werden die Gebühren
 verdoppelt.
 3
 
-2
-
-910.103
 Führt der Kanton eine Kontrolle der Anerkennung durch und die frühere
 Anerkennung wird infolge vollumfänglich bestätigt, werden keine Gebühren
 erhoben.
@@ -143,9 +146,6 @@ c)
 d)
 
 e)
-
-f)
-g)
 
 für das Bewilligungsverfahren neu angebauter
 Reben
@@ -187,20 +187,20 @@ für einen zusätzlichen Auszug aus dem Rebbergregister:
 1.
 Per Post
 Fr. 10
-2.
-Per E-Mail
-gratis
-für ein Duplikat der Bescheinigung
-Fr. 10
-für eine schriftliche Antwort auf ein Auskunftsgesuch, das spezifische Nachforschungen erfordert
-oder alle anderen Entscheide
-Fr. 200
-
 3
 
 910.103
+
+f)
+g)
+
 h)
 
+2.
+Per E-Mail
+für ein Duplikat der Bescheinigung
+für eine schriftliche Antwort auf ein Auskunftsgesuch, das spezifische Nachforschungen erfordert
+oder alle anderen Entscheide
 für das Verfahren der Weinlesekontrolle:
 1.
 administrative Unkosten für die Eröffnung
@@ -211,6 +211,11 @@ pro Traubenlieferung
 3.
 Bearbeitung von Unstimmigkeiten, pro
 Stunde
+
+gratis
+Fr. 10
+
+Fr. 200
 
 Fr. 250
 Fr. 3
@@ -224,8 +229,6 @@ Kosten zu decken.
 
 Art. 6
 1
-
-Gebühren für die Önologie
 
 Das Laboratorium für Önologie fakturiert seine Gebühren wie folgt:
 
@@ -244,6 +247,10 @@ l)
 m)
 n)
 
+4
+
+Gebühren für die Önologie
+
 Chromatographie
 Gesamtsäuregehalt
 freie Schwefelsäure
@@ -260,18 +267,6 @@ Degustationsbericht (pro Wein)
 Verschnittversuche
 (pro
 
-o)
-p)
-q)
-r)
-
-Test einer Eiweisstrübung
-Apfelsäure
-Milchsäure
-Weinsäure
-
-4
-
 Fr. 6
 Fr. 6
 Fr. 6
@@ -287,18 +282,26 @@ Fr. 15
 Fr. 20
 Versuch)
 Fr. 12 oder Fr. 120/Stunde
+
+910.103
+o)
+p)
+q)
+r)
+s)
+t)
+
+Test einer Eiweisstrübung
+Apfelsäure
+Milchsäure
+Weinsäure
+Formolzahl
+Dichte
+
 Fr. 35
 Fr. 18
 Fr. 18
 Fr. 18
-
-910.103
-s)
-t)
-
-Formolzahl
-Dichte
-
 Fr. 18
 Fr. 18
 
@@ -332,6 +335,24 @@ oder Änderungen des Anfangsprojekts weitere administrative Schritte nach
 sich ziehen, wird eine Sondergebühr von 50 Franken bis 500 Franken erhoben, um diese zusätzlichen administrativen Kosten zu decken.
 2
 
+Für das Verfahren von brachliegenden, vernachlässigten oder aufgegebenen Obstkulturen, die ein Pflanzenschutzrisiko für andere Kulturen darstellen, werden folgende Gebühren erhoben: *
+3
+
+a)
+b)
+c)
+
+Eigentumsfläche bis 1'000m²
+Eigentumsfläche von 1'001m² bis 5'000m²
+Eigentumsfläche über 5'000m²
+
+Fr. 200
+Fr. 400
+Fr. 500
+
+5
+
+910.103
 Art. 8
 
 Gebühren für Schätzungen und Gutachten BGBB
@@ -350,37 +371,33 @@ Fall - nur
 landwirtschaftliche
 Parzellen)
 
-Fr. 7 pro Ent- Fr. 10 pro
-scheid
-Seite
-
 Fr. 120 pro
 Seite
 
-Auslagen
+Fr. 8 pro Ent- Fr. 10 pro
+scheid *
+Seite
 
-Kosten für
-Gutachten
 Fr. 200 für
 die 1. Parzelle, danach Fr.
 30 zusätzlich
 pro Registerblattnummer
 für alle weiteren Parzellen
-5
-
-910.103
-a) Kategorie Festtarif
-
-Stempelgebühr
 
 B (Komplexer Fr. 120 pro
 Fall - landSeite
 wirtschaftliche Parzellen
 mit Gebäuden)
 
-Fr. 7 pro Ent- Fr. 20 pro
-scheid
+Fr. 8 pro Ent- Fr. 20 pro
+scheid *
 Seite
+
+Fr. 400 für
+die 1. Parzelle, danach Fr.
+30 zusätzlich
+pro Registerblattnummer
+für alle weiteren Parzellen
 
 Art. 9
 
@@ -388,11 +405,6 @@ Auslagen
 
 Kosten für
 Gutachten
-Fr. 400 für
-die 1. Parzelle, danach Fr.
-30 zusätzlich
-pro Registerblattnummer
-für alle weiteren Parzellen
 
 Gebühren für Direktzahlungen
 
@@ -414,6 +426,9 @@ einmal in Höhe von 100 Franken pro Hektare fakturiert, aber mindesten
 100 Franken pro Betrieb.
 4
 
+6
+
+910.103
 Verlangt ein Besitzer oder ein Bewirtschafter ein Gegengutachten, um die
 von der administrativen Behörde veranlasste Schätzung anzufechten, wird
 eine Gebühr erhoben, falls diese Gegenexpertise die Eingangsresultate bestätigt. Diese wird wie folgt berechnet:
@@ -422,8 +437,6 @@ eine Gebühr erhoben, falls diese Gegenexpertise die Eingangsresultate bestätig
 a)
 
 b)
-
-6
 
 Kategorie A (zusätzliches Gutachten der Biodiversitätsqualität):
 1.
@@ -434,7 +447,60 @@ Betreffend Sömmerungen: Fr. 20 pro Hektare, mindestens jedoch Fr. 300 und höch
 Kategorie B (andere zusätzliche Gutachten): bis zu 500 Franken pro
 Betrieb.
 
+Die elektronische Erfassung der Flächendeklaration zum Erhalt von Direktzahlungen ist für alle Bewirtschafter obligatorisch. Die Erfassung der
+Flächen auf dem alten Papierformular ist nicht mehr gültig. Das Amt kann
+auf Anfrage des Bewirtschafters gegen eine Gebühr von 150 Franken pro
+Stunde die Daten elektronisch erfassen. *
+6
+
+Art. 9a *
+
+Gebühren für Strukturverbesserungen
+
+Folgende Gebühren werden bei der Zustellung eines Entscheids betreffend eine Baubewilligung erhoben:
+1
+
+a)
+
+b)
+
+c)
+
+Bau, Umwandlung, Renovation oder Umnutzung eines Gebäudes gemäss Baukosten (BKP2):
+1.
+bis zu einer Million Franken (inkl.)
+1‰ (mindestens 100 Franken)
+2.
+mehr als eine Million Franken
+1'500 bis 2'000 Franken
+Kulturtechnische Arbeiten gemäss effektiven Kosten:
+1.
+bis zu einer Million Franken (inkl.)
+1‰ (mindestens 100 Franken)
+2.
+mehr als eine Million Franken
+1'500 bis 2'000 Franken
+kleinere Bauarbeiten gemäss effektiven Kosten
+50 bis 250 Franken
+
+Für Entscheide betreffend Baubewilligungen, die im Sinne von Artikel 53
+Absatz 3 GLER nicht öffentlich aufgelegt werden müssen, namentlich periodische Instandsetzungen, werden keine Gebühren erhoben.
+2
+
+7
+
 910.103
+Entscheide betreffend Rückerstattung von Beiträgen wegen Umnutzung,
+profitbringender Übertragung oder Aufteilung einer Liegenschaft mit dem
+Vermerk "Bodenverbesserung" werden in Höhe von 120 Franken in Rechnung gestellt.
+3
+
+Die Gebühren für Sonderinterventionen von staatlichen Ingenieuren, die
+vom Bauherrn verlangt werden, hängen von der Schwierigkeit des Mandats
+und den Grundsätzen der Kostendeckung und des Leistungsausgleichs ab.
+Sie werden zum Stundentarif von 150 bis 300 Franken berechnet.
+4
+
 Art. 10
 
 Gebühren für die Weiterbildung
@@ -495,36 +561,51 @@ verordnung" (Pauschale)
 
 -
 
-Diplom und Meisterprü- Fr. 20
+Diplom und Meisterprü- …
 fung halbtags ohne
-spezifisches Material
+spezifisches Material *
 
--
+…
 
-Diplom und Meisterprü- Fr. 40
+Diplom und Meisterprü- …
 fung ganztags ohne
-spezifisches Material
+spezifisches Material *
 
--
+…
 
-Diplom und Meisterprü- Fr. 45
-fung halbtags mit
-spezifischem Material
-oder spezifischem Modul
-
--
-
-Diplom und Meisterprü- Fr. 90
-fung ganztags mit
-spezifischem Material
-oder spezifischem Modul
-
--
-
-7
+8
 
 910.103
+Beschreibung
+
+Ohne Pause und
+Mahlzeiten Pro Tag
+oder Einheit
+
+Mit Pausen und Mahlzeiten Pro Tag oder
+Einheit
+
+Diplom und Meisterprü- …
+fung halbtags mit
+spezifischem Material
+oder spezifischem Modul *
+
+…
+
+Diplom und Meisterprü- …
+fung ganztags mit
+spezifischem Material
+oder spezifischem Modul *
+
+…
+
 Ein- oder mehrtägige Weiterbildungskurse enthalten das Mittagessen. Können die Mahlzeiten aus organisatorischen Gründen nicht von der Einrichtung organisiert werden, wird der Preis um 20 Franken pro Tag herabgesetzt.
+Beträge im Zusammenhang mit der Ausbildung für den Fachausweis und
+die Meisterprüfung werden von der Schulleitungskonferenz Landwirtschaft
+der Westschweiz und des Tessins festgelegt und von der "Conférence des
+chefs de service de l’agriculture romande" (Konferenz der Chefs der Westschweizer Dienststellen für Landwirtschaft) validiert. *
+2
+
 Art. 11
 
 Gebühren für Rechtsgutachten und technische Expertisen
@@ -546,6 +627,9 @@ direkt aus den Direktzahlungen entnommen.
 Sie sind innerhalb von 30 Tagen zu bezahlen und zu 5 Prozent verzugszinspflichtig ab dem 1. Tag der Fälligkeit.
 2
 
+9
+
+910.103
 Die Entscheide zur Kostenerhebung in Anwendung dieses Reglements
 gelten als vollstreckbar im Sinne von Artikel 80 des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 11. April 1889 (SchKG).
@@ -559,44 +643,280 @@ Art. T1-1
 Das vorliegende Reglement findet Anwendung auf die laufenden Verfahren und auf die Entscheide, die nach seinem Inkrafttreten gefällt werden.
 1
 
-8
+10
 
 910.103
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.01.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.02.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+06.12.2017
+
+01.01.2018
+
+06.12.2017
+06.12.2017
+06.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+06.12.2017
+
+01.01.2018
+
+06.12.2017
+
+01.01.2018
+
+06.12.2017
+
+01.01.2018
+
+06.12.2017
+
+01.01.2018
 
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 7 Abs. 3
+Art. 8 Abs. 1,
+Tabelle, "A
+(Einfacher Fall nur
+landwirtschaftliche
+Parzellen)" /
+"Stempelgebühr"
+Art. 8 Abs. 1,
+Tabelle, "B
+(Komplexer Fall landwirtschaftliche
+Parzellen mit
+Gebäuden)" /
+"Stempelgebühr"
+Art. 9 Abs. 6
+Art. 9a
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+halbtags ohne
+spezifisches
+Material"
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+ganztags ohne
+spezifisches
+Material"
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+halbtags mit
+spezifischem
+Material oder
+spezifischem
+Modul"
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+ganztags mit
+spezifischem
+Material oder
+spezifischem
+Modul"
+Art. 10 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 3/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
 
-9
+geändert
+
+BO/Abl. 50/2017
+
+eingefügt
+eingefügt
+aufgehoben
+
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+
+aufgehoben
+
+BO/Abl. 50/2017
+
+aufgehoben
+
+BO/Abl. 50/2017
+
+aufgehoben
+
+BO/Abl. 50/2017
+
+eingefügt
+
+BO/Abl. 50/2017
+
+11
 
 910.103
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 7 Abs. 3
+Art. 8 Abs. 1,
+Tabelle, "A
+(Einfacher Fall nur
+landwirtschaftliche
+Parzellen)" /
+"Stempelgebühr"
+Art. 8 Abs. 1,
+Tabelle, "B
+(Komplexer Fall landwirtschaftliche
+Parzellen mit
+Gebäuden)" /
+"Stempelgebühr"
+Art. 9 Abs. 6
+Art. 9a
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+halbtags ohne
+spezifisches
+Material"
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+ganztags ohne
+spezifisches
+Material"
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+halbtags mit
+spezifischem
+Material oder
+spezifischem
+Modul"
+Art. 10 Abs. 1,
+Tabelle, "Diplom
+und Meisterprüfung
+ganztags mit
+spezifischem
+Material oder
+spezifischem
+Modul"
+Art. 10 Abs. 2
 
-10
+12
 
 Beschluss
 11.01.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.02.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 3/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+
+06.12.2017
+
+01.01.2018
+
+geändert
+
+BO/Abl. 50/2017
+
+06.12.2017
+06.12.2017
+06.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+eingefügt
+eingefügt
+aufgehoben
+
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+BO/Abl. 50/2017
+
+06.12.2017
+
+01.01.2018
+
+aufgehoben
+
+BO/Abl. 50/2017
+
+06.12.2017
+
+01.01.2018
+
+aufgehoben
+
+BO/Abl. 50/2017
+
+06.12.2017
+
+01.01.2018
+
+aufgehoben
+
+BO/Abl. 50/2017
+
+06.12.2017
+
+01.01.2018
+
+eingefügt
+
+BO/Abl. 50/2017
