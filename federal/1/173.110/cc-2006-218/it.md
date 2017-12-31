@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Legge del 17 giugno 2005 sul Tribunale federale (LTF)"
 short: "LTF"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20170601-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale federale
 173.110
 
 (LTF)
-del 17 giugno 2005 (Stato 1° giugno 2017)
+del 17 giugno 2005 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 188–191c della Costituzione federale1;
@@ -482,8 +482,8 @@ finanze. In singoli punti possono pattuire una ripartizione delle competenze div
 da quanto stabilito nei capoversi precedenti.
 Art. 25b8
 
-Protezione dei dati derivanti dall’utilizzazione
-dell’infrastruttura elettronica
+Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura
+elettronica
 
 1 Per l’utilizzazione dell’infrastruttura elettronica del Tribunale federale, nell’ambito
 
@@ -1872,14 +1872,17 @@ t.71 le decisioni concernenti l’esito di esami e di altre valutazioni della ca
 segnatamente nei settori della scuola, della formazione continua e dell’esercizio della professione;
 u.72 le decisioni in materia di offerte pubbliche di acquisto (art. 125–141 della L
 del 19 giu. 201573 sull’infrastruttura finanziaria);
-v. 74 le decisioni del Tribunale amministrativo federale concernenti divergenze
+v.74 le decisioni del Tribunale amministrativo federale concernenti divergenze
 d’opinione tra autorità in materia di assistenza amministrativa o giudiziaria a
 livello nazionale;
-w. 75 ...
+w.75 le decisioni in materia di diritto dell’elettricità concernenti l’approvazione
+dei piani di impianti elettrici a corrente forte e di impianti elettrici a corrente
+debole e l’espropriazione dei diritti necessari per la costruzione o l’esercizio
+di siffatti impianti, se non si pone alcuna questione di diritto d’importanza
+fondamentale;
 x.76 le decisioni concernenti la concessione di contributi di solidarietà ai sensi
 della legge federale del 30 settembre 201677 sulle misure coercitive a scopo
 assistenziale e i collocamenti extrafamiliari prima del 1981, tranne se si pone
-una questione di diritto di importanza fondamentale o si tratta di un caso particolarmente importante per altri motivi.
 
 68
 69
@@ -1910,7 +1913,8 @@ RS 958.1
 Introdotta dal n. 3 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
 di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
 FF 2006 2625).
-Non ancora in vigore.
+Introdotta dal II 1 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 Introdotta dall’art. 21 cpv. 2 della LF del 30 set. 2016 sulle misure coercitive a scopo
 assistenziale e i collocamenti extrafamiliari prima del 1981, in vigore dal 1° apr. 2017
 (RU 2017 753; FF 2016 73).
@@ -1919,9 +1923,11 @@ RS 211.223.13
 27
 
 173.110
-Art. 84
 
 Autorità giudiziarie federali
+
+una questione di diritto di importanza fondamentale o si tratta di un caso particolarmente importante per altri motivi.
+Art. 84
 
 Assistenza internazionale in materia penale
 
@@ -1988,8 +1994,6 @@ ricorso al Tribunale amministrativo federale.
 2 I Cantoni istituiscono tribunali superiori che giudicano quali autorità di grado
 
 immediatamente inferiore al Tribunale federale, in quanto un’altra legge federale
-non preveda che le decisioni di altre autorità giudiziarie sono impugnabili mediante
-ricorso al Tribunale federale.
 
 78
 
@@ -2001,6 +2005,8 @@ Tribunale federale. L
 
 173.110
 
+non preveda che le decisioni di altre autorità giudiziarie sono impugnabili mediante
+ricorso al Tribunale federale.
 3 Per le decisioni di carattere prevalentemente politico i Cantoni possono istituire
 
 quale autorità di grado immediatamente inferiore al Tribunale federale un’autorità
@@ -2074,15 +2080,15 @@ d.
 
 le persone, le organizzazioni e le autorità legittimate al ricorso in virtù di
 un’altra legge federale.
-
-3 In materia di diritti politici (art. 82 lett. c), il diritto di ricorrere spetta inoltre a
-
-chiunque abbia diritto di voto nell’affare in causa.
 29
 
 173.110
 
 Autorità giudiziarie federali
+
+3 In materia di diritti politici (art. 82 lett. c), il diritto di ricorrere spetta inoltre a
+
+chiunque abbia diritto di voto nell’affare in causa.
 
 Capitolo 4: Procedura di ricorso
 Sezione 1: Decisioni impugnabili
@@ -2107,8 +2113,8 @@ pone fine al procedimento soltanto per una parte dei litisconsorti.
 
 Art. 92
 
-Decisioni pregiudiziali e incidentali sulla competenza
-e la ricusazione
+Decisioni pregiudiziali e incidentali sulla competenza e la
+ricusazione
 
 1 Il ricorso è ammissibile contro le decisioni pregiudiziali e incidentali notificate
 separatamente e concernenti la competenza o domande di ricusazione.
