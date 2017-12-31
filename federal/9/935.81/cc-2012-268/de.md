@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Bundesgesetz vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)"
 short: "PsyG"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20160801-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 935.81
 
 (Psychologieberufegesetz, PsyG)
-vom 18. März 2011 (Stand am 1. August 2016)
+vom 18. März 2011 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 97 Absatz 1 der Bundesverfassung1,
@@ -130,6 +130,17 @@ Berufsbezeichnung als Psychologin oder Psychologe
 Wer einen nach diesem Gesetz anerkannten Ausbildungsabschluss in Psychologie
 erworben hat, darf sich Psychologin oder Psychologe nennen.
 
+3. Kapitel:
+Weiterbildung zur Erlangung eines eidgenössischen
+Weiterbildungstitels
+1. Abschnitt: Ziele und Dauer
+Art. 5
+
+Ziele
+
+1 Die Weiterbildung erweitert und vertieft die in der Hochschulausbildung erworbe-
+
+nen Kenntnisse, Fähigkeiten und die soziale Kompetenz so, dass die Absolventinnen
 4
 5
 
@@ -142,17 +153,6 @@ Psychologieberufegesetz
 
 935.81
 
-3. Kapitel:
-Weiterbildung zur Erlangung eines eidgenössischen
-Weiterbildungstitels
-1. Abschnitt: Ziele und Dauer
-Art. 5
-
-Ziele
-
-1 Die Weiterbildung erweitert und vertieft die in der Hochschulausbildung erworbe-
-
-nen Kenntnisse, Fähigkeiten und die soziale Kompetenz so, dass die Absolventinnen
 und Absolventen in den entsprechenden Fachgebieten der Psychologie eigenverantwortlich tätig werden können. Sie berücksichtigt fach- und tätigkeitsspezifische
 Aspekte und basiert auf den aktuellen wissenschaftlichen Erkenntnissen im Fachgebiet.
 2 Sie befähigt die Absolventinnen und Absolventen namentlich dazu, im entspre-
@@ -206,12 +206,6 @@ Dauer
 dungstitel. Er kann statt der zeitlichen Dauer den Umfang der zu erbringenden
 Weiterbildungsleistung festlegen, namentlich die Anzahl Weiterbildungskreditpunkte.
 
-3
-
-935.81
-
-Dienstleistungsgewerbe
-
 2. Abschnitt: Zulassung, Anerkennung und Berufsbezeichnung
 Art. 7
 
@@ -220,6 +214,13 @@ Zulassung
 1 Zu akkreditierten Weiterbildungsgängen wird zugelassen, wer einen nach diesem
 
 Gesetz anerkannten Ausbildungsabschluss in Psychologie besitzt.
+
+3
+
+935.81
+
+Dienstleistungsgewerbe
+
 2 Wer einen akkreditierten Weiterbildungsgang in Psychotherapie absolvieren will,
 
 muss zudem während der Ausbildung eine genügende Studienleistung in klinischer
@@ -286,17 +287,17 @@ im Einzelfall nachgewiesen wird.
 
 Wirkungen wie der entsprechende eidgenössische Weiterbildungstitel.
 3 Für die Anerkennung zuständig ist die Psychologieberufekommission.
+4 Anerkennt
+
+die Psychologieberufekommission einen ausländischen Weiterbildungstitel nicht, so entscheidet sie, unter welchen Voraussetzungen der entsprechende eidgenössische Weiterbildungstitel erworben werden kann.
 
 4
 
 Psychologieberufegesetz
 
-935.81
-
-4 Anerkennt
-
-die Psychologieberufekommission einen ausländischen Weiterbildungstitel nicht, so entscheidet sie, unter welchen Voraussetzungen der entsprechende eidgenössische Weiterbildungstitel erworben werden kann.
 Art. 10
+
+935.81
 
 Verwendung der Weiterbildungstitel in der Berufsbezeichnung
 
@@ -352,16 +353,17 @@ f.
 er von den Personen in Weiterbildung die persönliche Mitarbeit und die
 Übernahme von Verantwortung verlangt;
 
-5
-
-935.81
 g.
-
-Dienstleistungsgewerbe
 
 die verantwortliche Organisation über eine unabhängige und unparteiische
 Instanz verfügt, welche über Beschwerden der Personen in Weiterbildung in
 einem fairen Verfahren entscheidet.
+
+5
+
+935.81
+
+Dienstleistungsgewerbe
 
 2 Der Bundesrat kann nach Anhörung der verantwortlichen Organisationen Bestim-
 
@@ -419,14 +421,7 @@ Art. 17
 Geltungsdauer
 
 Die Akkreditierung gilt für höchstens sieben Jahre.
-
-6
-
-Psychologieberufegesetz
-
 Art. 18
-
-935.81
 
 Auflagen und Entzug
 
@@ -437,6 +432,12 @@ festgelegten Fristen die Erfüllung der Auflagen nachweisen.
 2 Bei unvollständiger Erfüllung der Auflagen kann die Akkreditierungsinstanz neue
 
 Auflagen festlegen.
+6
+
+Psychologieberufegesetz
+
+935.81
+
 3 Werden die Auflagen nicht erfüllt und wird dadurch die Einhaltung der Akkreditie-
 
 rungskriterien in schwerwiegendem Mass in Frage gestellt, so kann die Akkreditierungsinstanz auf Antrag des Akkreditierungsorgans die Akkreditierung entziehen.
@@ -483,13 +484,6 @@ Beruf ausgeübt wird.
 
 als privatwirtschaftlich gilt die Berufsausübung der Psychotherapie im
 öffentlichen Dienst von Kantonen und Gemeinden.
-
-7
-
-935.81
-
-Dienstleistungsgewerbe
-
 Art. 236
 
 Meldepflicht
@@ -498,6 +492,18 @@ Meldepflicht
 
 während längstens 90 Tagen pro Kalenderjahr in einem anderen Kanton privatwirtschaftlich in eigener fachlicher Verantwortung ausüben, ohne eine Bewilligung
 dieses Kantons einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten
+6
+
+Fassung gemäss Art. 8 Ziff. 2 des BG vom 14. Dez. 2012 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und-erbringern
+in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2417; BBl 2012 4401).
+
+7
+
+935.81
+
+Dienstleistungsgewerbe
+
 auch für diese Tätigkeit. Diese Personen müssen sich bei der zuständigen kantonalen
 Stelle melden. Diese trägt die Meldung ins Register ein.
 2 Personen mit im Ausland erworbenen Berufsqualifikationen, die sich auf Anhang
@@ -537,8 +543,13 @@ Einschränkung der Bewilligung und Auflagen
 
 Der Kanton kann vorsehen, dass die Bewilligung zur Berufsausübung mit bestimmten Einschränkungen fachlicher, zeitlicher und räumlicher Art oder mit Auflagen
 verbunden wird, soweit dies für die Sicherung einer qualitativ hochstehenden psychotherapeutischen Versorgung erforderlich ist.
+Art. 26
 
-6
+Entzug der Bewilligung
+
+Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht mehr erfüllt sind
+oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte verweigert
+werden müssen.
 
 7
 8
@@ -546,25 +557,15 @@ verbunden wird, soweit dies für die Sicherung einer qualitativ hochstehenden ps
 
 8
 
-Fassung gemäss Art. 8 Ziff. 2 des BG vom 14. Dez. 2012 über die Meldepflicht und die
-Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und-erbringern
-in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2417; BBl 2012 4401).
 SR 0.142.112.681
 SR 0.632.31
 SR 935.01
 
 Psychologieberufegesetz
 
-Art. 26
+Art. 27
 
 935.81
-
-Entzug der Bewilligung
-
-Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht mehr erfüllt sind
-oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte verweigert
-werden müssen.
-Art. 27
 
 Berufspflichten
 
@@ -627,12 +628,6 @@ a.
 
 eine Verwarnung aussprechen;
 
-9
-
-935.81
-
-Dienstleistungsgewerbe
-
 b.
 
 einen Verweis erteilen;
@@ -645,7 +640,12 @@ d.
 
 die privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung befristet verbieten, längstens für sechs Jahre;
 
+9
+
+935.81
 e.
+
+Dienstleistungsgewerbe
 
 die privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung definitiv verbieten.
 
@@ -697,17 +697,16 @@ beanstandenden Vorfall.
 4 Stellt die Verletzung der Berufspflichten eine strafbare Handlung dar, so gilt die
 
 vom Strafrecht vorgesehene längere Verjährungsfrist.
+5 Wird gegen eine Person ein Disziplinarverfahren durchgeführt, so kann die Auf-
+
+sichtsbehörde zur Beurteilung der von dieser Person ausgehenden Gefährdung der
+öffentlichen Gesundheit auch Sachverhalte berücksichtigen, die verjährt sind.
 
 10
 
 Psychologieberufegesetz
 
 935.81
-
-5 Wird gegen eine Person ein Disziplinarverfahren durchgeführt, so kann die Auf-
-
-sichtsbehörde zur Beurteilung der von dieser Person ausgehenden Gefährdung der
-öffentlichen Gesundheit auch Sachverhalte berücksichtigen, die verjährt sind.
 
 6. Kapitel: Organisation
 1. Abschnitt: Akkreditierung
@@ -769,12 +768,8 @@ Sie nimmt Stellung zu Akkreditierungsanträgen.
 e.
 
 Sie nimmt Stellung zu den Berufsbezeichnungen der Inhaberinnen und Inhaber von eidgenössischen Weiterbildungstiteln.
-11
 
-935.81
 f.
-
-Dienstleistungsgewerbe
 
 Sie erstattet dem EDI regelmässig Bericht.
 
@@ -782,6 +777,11 @@ Sie erstattet dem EDI regelmässig Bericht.
 3 Die Psychologieberufekommission kann Personendaten bearbeiten, soweit dies zur
 
 Erfüllung ihrer Aufgaben erforderlich ist.
+11
+
+935.81
+
+Dienstleistungsgewerbe
 
 3. Abschnitt: Register
 Art. 38
@@ -848,6 +848,10 @@ Meldepflicht
 
 die Verweigerung und jede Änderung der Bewilligung zur privatwirtschaftlichen
 Berufsausübung der Psychotherapie, namentlich jede Einschränkung der Berufsausübung sowie jede Disziplinarmassnahme.
+2 Die für einen Weiterbildungsgang verantwortlichen Organisationen melden jede
+
+Erteilung eines eidgenössischen Weiterbildungstitels.
+
 10
 
 12
@@ -856,12 +860,9 @@ SR 235.1
 
 Psychologieberufegesetz
 
-935.81
-
-2 Die für einen Weiterbildungsgang verantwortlichen Organisationen melden jede
-
-Erteilung eines eidgenössischen Weiterbildungstitels.
 Art. 42
+
+935.81
 
 Datenbekanntgabe
 
@@ -885,11 +886,10 @@ Anordnung aus dem Register entfernt.
 3 Bei einem befristeten Berufsausübungsverbot wird zehn Jahre nach seiner Aufhe-
 
 bung im Register der Vermerk «gelöscht» angebracht.
-4 Alle Einträge zu einer Person werden aus dem Register entfernt, sobald diese das
+4 Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Be-
 
-80. Lebensjahr vollendet hat oder wenn eine Behörde deren Ableben meldet. Die
-Daten können danach in anonymisierter Form für statistische Zwecke verwendet
-werden.
+hörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für
+statistische Zwecke verwendet werden.11
 
 7. Kapitel: Rechtsschutz und Strafbestimmungen
 Art. 44
@@ -898,7 +898,7 @@ Rechtsschutz
 
 1 Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlas-
 
-sen, sofern sie nicht kantonale Behörden sind, Verfügungen nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196811 über:
+sen, sofern sie nicht kantonale Behörden sind, Verfügungen nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196812 über:
 a.
 
 die Anrechenbarkeit von Bildungsleistungen und Weiterbildungsperioden;
@@ -917,22 +917,27 @@ die Erteilung von Weiterbildungstiteln.
 
 2 Im Übrigen gelten die allgemeinen Bestimmungen der Bundesrechtspflege.
 
-11
-
-SR 172.021
-
-13
-
-935.81
 Art. 45
-
-Dienstleistungsgewerbe
 
 Anmassung von Titeln und Berufsbezeichnungen
 
 1 Mit Busse wird bestraft, wer in seinen Geschäftspapieren, Anzeigen aller Art oder
 
 anderen für den geschäftlichen Verkehr bestimmten Unterlagen:
+
+11
+12
+
+Fassung gemäss Ziff. II 2 des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018
+(AS 2015 5081, 2017 2703; BBl 2013 6205).
+SR 172.021
+
+13
+
+935.81
+
+Dienstleistungsgewerbe
+
 a.
 
 sich Psychologin oder Psychologe nennt oder mit einer anderen Berufsbezeichnung vorgibt, einen nach diesem Gesetz anerkannten Ausbildungsabschluss in Psychologie (Art. 2 und 3) erworben zu haben, ohne einen solchen
@@ -967,7 +972,7 @@ Art. 48
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…12
+…13
 Art. 49
 
 Übergangsbestimmungen
@@ -982,8 +987,12 @@ diesen Weiterbildungsgängen erworbenen Titel gelten als eidgenössische.
 2 Weiterbildungstitel, die vor Inkrafttreten dieses Gesetzes aufgrund von Weiterbil-
 
 dungen erworben wurden, die in der Liste des Bundesrates gemäss Absatz 1 enthalten sind, gelten als eidgenössische.
+3 Die in Übereinstimmung mit dem kantonalen Recht vor dem Inkrafttreten dieses
 
-12
+Gesetzes erteilten Bewilligungen für die selbstständige beziehungsweise privatwirtschaftliche Berufsausübung der Psychotherapie in eigener fachlicher Verantwortung
+behalten ihre Gültigkeit im entsprechenden Kanton.
+
+13
 
 14
 
@@ -993,10 +1002,6 @@ Psychologieberufegesetz
 
 935.81
 
-3 Die in Übereinstimmung mit dem kantonalen Recht vor dem Inkrafttreten dieses
-
-Gesetzes erteilten Bewilligungen für die selbstständige beziehungsweise privatwirtschaftliche Berufsausübung der Psychotherapie in eigener fachlicher Verantwortung
-behalten ihre Gültigkeit im entsprechenden Kanton.
 4 Personen, die vor Inkrafttreten des Gesetzes für die privatwirtschaftliche
 Berufsausübung in eigener fachlicher Verantwortung nach kantonalem Recht keine
 Bewilligung brauchten, müssen spätestens fünf Jahre nach Inkrafttreten dieses
@@ -1009,12 +1014,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:13 1. April 2013
+Inkrafttreten:14 1. April 2013
 Artikel 36 und 37: 1. Mai 2012,
-Art. 38-43:14 1. August 2016.
+Art. 38-43:15 1. August 2016.
 
-13
 14
+15
 
 V vom 15. März 2013 (AS 2013 915).
 V vom 6. Juli 2016 (AS 2016 2601).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Legge federale del 18 marzo 2011 sulle professioni psicologiche (LPPsi)"
 short: "LPPsi"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20160801-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle professioni psicologiche
 935.81
 
 (LPPsi)
-del 18 marzo 2011 (Stato 1° agosto 2016)
+del 18 marzo 2011 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 97 capoverso 1 della Costituzione federale1;
@@ -895,8 +895,8 @@ anni dopo la pronuncia della misura.
 menzione «cancellato» dieci anni dopo la sua soppressione.
 4 Tutte le iscrizioni relative a una persona sono eliminate dal registro non appena
 
-quest’ultima ha compiuto l’80° anno di età o un’autorità ne annuncia il decesso. I
-dati, anonimizzati, possono in seguito essere utilizzati a fini statistici.
+un’autorità ne annuncia il decesso. I dati, anonimizzati, possono in seguito essere
+utilizzati a fini statistici.12
 
 Capitolo 7: Tutela giurisdizionale e disposizioni penali
 Art. 44
@@ -906,7 +906,7 @@ Tutela giurisdizionale
 1 Se non sono autorità cantonali, le organizzazioni responsabili di cicli di perfezio-
 
 namento accreditati prendono decisioni ai sensi della legge federale del 20 dicembre
-196812 sulla procedura amministrativa su:
+196813 sulla procedura amministrativa su:
 a.
 
 la computabilità delle prestazioni di formazione e dei periodi di perfezionamento;
@@ -933,11 +933,13 @@ Abuso di titoli e di denominazioni professionali
 1 È punito con la multa chi nei suoi documenti commerciali, nelle sue comunicazioni
 
 di ogni genere o in altri documenti destinati ai rapporti d’affari:
-a.
 
 12
+13
 
-si definisce psicologo o psicologa oppure utilizza una denominazione professionale che può essere confusa con quella di psicologo, senza essere titoRS 172.021
+Nuovo testo giusta il n. II 2 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018
+(RU 2015 5081, 2017 2703; FF 2013 5363).
+RS 172.021
 
 13
 
@@ -945,8 +947,11 @@ si definisce psicologo o psicologa oppure utilizza una denominazione professiona
 
 Servizi
 
-lare di un diploma in psicologia riconosciuto conformemente alla presente
+a.
+
+si definisce psicologo o psicologa oppure utilizza una denominazione professionale che può essere confusa con quella di psicologo, senza essere titolare di un diploma in psicologia riconosciuto conformemente alla presente
 legge (art. 2 e 3);
+
 b.
 
 pretende di possedere, senza averlo legittimamente acquisito, un titolo federale di perfezionamento o un titolo estero di perfezionamento riconosciuto
@@ -974,7 +979,7 @@ Art. 48
 
 Modifica del diritto vigente
 
-…13
+…14
 Art. 49
 
 Disposizioni transitorie
@@ -996,9 +1001,7 @@ relativo Cantone.
 
 cantonale non necessitavano di un’autorizzazione per esercitare la psicoterapia nel
 settore privato sotto la propria responsabilità professionale sono tenute a disporre di
-un’autorizzazione valida entro cinque anni dall’entrata in vigore della presente
-legge.
-13
+14
 
 14
 
@@ -1006,21 +1009,23 @@ Le mod. possono essere consultate alla RU 2012 1929.
 
 Professioni psicologiche. LF
 
-Art. 50
-
 935.81
+
+un’autorizzazione valida entro cinque anni dall’entrata in vigore della presente
+legge.
+Art. 50
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:14 1° aprile 2013
+Data dell’entrata in vigore:15 1° aprile 2013
 art. 36 e 37: 1° maggio 2012
-art. 38 a 43:15 1° agosto 2016
+art. 38 a 43:16 1° agosto 2016
 
-14
 15
+16
 
 O del 15 mar. 2013 (RU 2013 915).
 O del 6 lug. 2016 (RU 2016 2601).

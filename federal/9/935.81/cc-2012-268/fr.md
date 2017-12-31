@@ -5,19 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Loi fédérale du 18 mars 2011 sur les professions relevant du domaine de la psychologie (Loi sur les professions de la psychologie, LPsy)"
 short: "LPsy"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20160801-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi fédérale
-sur les professions relevant du domaine
-de la psychologie*
-
 935.81
-
+Loi fédérale
+sur les professions relevant du domaine de la psychologie*
 (Loi sur les professions de la psychologie, LPsy)
-du 18 mars 2011 (Etat le 1er août 2016)
+du 18 mars 2011 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 97, al. 1, de la Constitution1,
@@ -138,18 +135,6 @@ Dénomination professionnelle de psychologue
 La personne qui a obtenu un diplôme en psychologie reconnu conformément à la
 présente loi peut faire usage de la dénomination de psychologue.
 
-4
-5
-
-2
-
-RS 414.20
-RS 414.71
-
-L sur les professions de la psychologie
-
-935.81
-
 Chapitre 3
 Formation postgrade permettant d’obtenir un titre postgrade fédéral
 Section 1
@@ -162,6 +147,18 @@ Objectifs
 
 et les compétences sociales acquises lors de la formation dispensée par une haute
 école de telle sorte que les personnes qui l’ont suivie soient à même d’exercer leur
+4
+5
+
+2
+
+RS 414.20
+RS 414.71
+
+L sur les professions de la psychologie
+
+935.81
+
 activité dans un domaine spécialisé de la psychologie sous leur propre responsabilité. Elle doit tenir compte des aspects spécifiques à la spécialité et à l’activité considérées et se baser sur les dernières connaissances scientifiques existant dans le
 domaine.
 2 La formation postgrade permet aux personnes qui l’ont suivie d’acquérir dans le
@@ -219,12 +216,6 @@ quence.
 postgrades. Au lieu d’en fixer la durée, il peut déterminer l’étendue de la formation à
 suivre, notamment en fixant le nombre de crédits de formation postgrade requis.
 
-3
-
-935.81
-
-Services
-
 Section 2
 Admission, reconnaissance et dénomination professionnelle
 Art. 7
@@ -238,6 +229,12 @@ peuvent suivre une formation postgrade accréditée.
 
 rapie doit en outre avoir suivi une formation de base comportant une prestation
 d’études suffisante en psychologie clinique et en psychopathologie.
+3
+
+935.81
+
+Services
+
 3 L’admission à une formation postgrade ne peut être subordonnée à l’appartenance
 
 à une association professionnelle.
@@ -301,13 +298,6 @@ elle est prouvée dans le cas d’espèce.
 
 postgrade fédéral correspondant.
 3 La reconnaissance relève de la compétence de la commission.
-
-4
-
-L sur les professions de la psychologie
-
-935.81
-
 4 Si la commission ne reconnaît pas un titre postgrade étranger, elle fixe les condi-
 
 tions auxquelles doit satisfaire le requérant pour obtenir le titre postgrade fédéral
@@ -319,6 +309,10 @@ Utilisation du titre postgrade dans la dénomination professionnelle
 Le Conseil fédéral règle la manière dont les titres postgrades fédéraux peuvent être
 utilisés dans la dénomination professionnelle. Il consulte au préalable la commission.
 
+4
+
+L sur les professions de la psychologie
+
 Chapitre 4
 Section 1
 
@@ -328,6 +322,8 @@ Principe
 Art. 11
 
 But de l’accréditation
+
+935.81
 
 1 L’accréditation a pour but de vérifier si les filières de formation postgrade permet-
 
@@ -375,12 +371,7 @@ f.
 
 elle requiert des personnes en formation qu’elles fournissent une contribution personnelle et qu’elles assument des responsabilités;
 
-5
-
-935.81
 g.
-
-Services
 
 l’organisation responsable dispose d’une instance indépendante et impartiale
 chargée de statuer, selon une procédure équitable, sur les recours des personnes en formation.
@@ -388,6 +379,12 @@ chargée de statuer, selon une procédure équitable, sur les recours des person
 2 Le Conseil fédéral peut édicter, après avoir consulté les organisations responsables,
 
 des dispositions qui concrétisent le critère d’accréditation visé à l’al. 1, let. b.
+
+5
+
+935.81
+
+Services
 
 Section 3
 
@@ -439,14 +436,7 @@ Art. 17
 Durée de validité
 
 La durée de validité de l’accréditation est de sept ans au plus.
-
-6
-
-L sur les professions de la psychologie
-
 Art. 18
-
-935.81
 
 Charges et révocation
 
@@ -461,7 +451,14 @@ en imposer de nouvelles.
 
 d’accréditation, l’instance d’accréditation, à la requête de l’organe d’accréditation,
 peut révoquer l’accréditation.
+
+6
+
+L sur les professions de la psychologie
+
 Art. 19
+
+935.81
 
 Modification d’une filière de formation postgrade accréditée
 
@@ -506,13 +503,6 @@ responsabilité professionnelle, le psychothérapeute doit avoir obtenu une auto
 2 L’exercice de la profession de psychothérapeute dans une administration cantonale
 
 ou communale n’est pas considéré comme une activité économique privée.
-
-7
-
-935.81
-
-Services
-
 Art. 236
 
 Obligation de déclarer
@@ -524,6 +514,19 @@ dans un autre canton pendant 90 jours au plus par année civile sans devoir requ
 une autorisation de ce canton. Les restrictions et les charges liées à leur autorisation
 s’appliquent aussi à cette activité. Ces personnes doivent déclarer leur activité à
 l’autorité cantonale compétente. Celle-ci inscrit l’annonce au registre.
+6
+
+Nouvelle teneur selon l’art. 8 ch. 2 de la LF du 14 déc. 2012 portant sur l’obligation des
+prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
+professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
+1er sept. 2013 (RO 2013 2417; FF 2012 4103).
+
+7
+
+935.81
+
+Services
+
 2 Les titulaires de qualifications professionnelles étrangères qui peuvent se prévaloir
 
 de l’annexe III de l’accord du 21 juin 1999 entre la Confédération suisse d’une part,
@@ -565,27 +568,7 @@ Restrictions à l’autorisation et charges
 Le canton peut prévoir que l’autorisation de pratiquer est soumise à des restrictions
 professionnelles, temporelles ou géographiques ainsi qu’à des charges pour autant
 que ces restrictions et ces charges soient nécessaires pour garantir des soins psychothérapeutiques de qualité.
-6
-
-7
-8
-9
-
-8
-
-Nouvelle teneur selon l’art. 8 ch. 2 de la LF du 14 déc. 2012 portant sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2417; FF 2012 4103).
-RS 0.142.112.681
-RS 0.632.31
-RS 935.01
-
-L sur les professions de la psychologie
-
 Art. 26
-
-935.81
 
 Retrait de l’autorisation
 
@@ -598,6 +581,20 @@ Devoirs professionnels
 
 Les personnes exerçant la psychothérapie à titre d’activité économique privée sous
 leur propre responsabilité professionnelle doivent observer les devoirs professionnels suivants:
+7
+8
+9
+
+8
+
+RS 0.142.112.681
+RS 0.632.31
+RS 935.01
+
+L sur les professions de la psychologie
+
+935.81
+
 a.
 
 exercer leur activité avec soin et conscience professionnelle et respecter les
@@ -661,11 +658,6 @@ un avertissement;
 b.
 
 un blâme;
-9
-
-935.81
-
-Services
 
 c.
 
@@ -684,8 +676,13 @@ une interdiction définitive pour le psychothérapeute d’exercer la psychothé
 2 En cas de violation du devoir professionnel énoncé à l’art. 27, let. b, seules peuvent
 
 être prononcées les mesures disciplinaires visées à l’al. 1, let. a à c.
-3 L’amende peut être prononcée en plus de l’interdiction d’exercer la psychothérapie
+9
 
+935.81
+
+Services
+
+3 L’amende peut être prononcée en plus de l’interdiction d’exercer la psychothérapie
 à titre d’activité économique privée, sous sa propre responsabilité professionnelle.
 4 Pendant
 
@@ -731,13 +728,6 @@ commission del’acte.
 4 Si la violation des devoirs professionnels constitue un acte réprimé par le droit
 
 pénal, le délai de prescription plus long prévu par le droit pénal est applicable.
-
-10
-
-L sur les professions de la psychologie
-
-935.81
-
 5 L’autorité de surveillance peut tenir compte de faits prescrits pour évaluer les
 
 risques auxquels la santé publique est exposée en raison du comportement d’une
@@ -756,6 +746,12 @@ Instance d’accréditation
 1 L’accréditation des filières de formation postgrade menant à l’obtention d’un titre
 
 fédéral relève de la compétence du Département fédéral de l’intérieur (DFI).
+10
+
+L sur les professions de la psychologie
+
+935.81
+
 2 Le DFI tient la liste des filières de formation postgrade accréditées.
 
 Art. 35
@@ -815,11 +811,6 @@ postgrades fédéraux;
 f.
 
 rédiger régulièrement des rapports destinés au DFI.
-11
-
-935.81
-
-Services
 
 2 Le Conseil fédéral peut confier d’autres tâches à la commission.
 3 La commission peut traiter des données personnelles pour autant que l’accomplis-
@@ -839,6 +830,11 @@ a.
 
 les titulaires d’un titre postgrade fédéral ou d’un titre postgrade étranger
 reconnu;
+11
+
+935.81
+
+Services
 
 b.
 
@@ -897,17 +893,7 @@ l’exercice de la profession et toute mesure disciplinaire.
 2 Les organisations responsables d’une filière de formation postgrade annoncent tout
 
 octroi d’un titre postgrade fédéral.
-10
-
-12
-
-RS 235.1
-
-L sur les professions de la psychologie
-
 Art. 42
-
-935.81
 
 Communication de données
 
@@ -922,6 +908,17 @@ Art. 43
 Radiation et élimination d’inscriptions
 
 1 Les restrictions sont éliminées du registre cinq ans après leur levée.
+
+10
+
+12
+
+RS 235.1
+
+L sur les professions de la psychologie
+
+935.81
+
 2 Les avertissements, blâmes et amendes sont éliminées du registre cinq ans après le
 
 prononcé de la mesure disciplinaire concernée.
@@ -929,10 +926,10 @@ prononcé de la mesure disciplinaire concernée.
 
 plétée, dix ans après la levée de la mesure disciplinaire en question, par la mention
 «radié».
-4 Toutes les inscriptions relatives à une personne sont éliminées du registre dès que
+4 Toutes les inscriptions relatives à une personne sont éliminées du registre dès
 
-celle-ci atteint l’âge de 80 ans ou qu’une autorité annonce son décès. Les données
-peuvent ensuite être utilisées à des fins statistiques sous une forme anonyme.
+qu’une autorité annonce son décès. Les données peuvent être ensuite utilisées à des
+fins statistiques sous une forme anonymisée.11
 
 Chapitre 7
 
@@ -945,7 +942,7 @@ Voies de droit
 1 Pour autant qu’elles ne soient pas des autorités cantonales, les organisations res-
 
 ponsables des filières de formation postgrade accréditées, se conformant à la loi
-fédérale du 20 décembre 1968 sur la procédure administrative11, prennent des décisions portant sur les points suivants:
+fédérale du 20 décembre 1968 sur la procédure administrative12, prennent des décisions portant sur les points suivants:
 a.
 
 la validation d’acquis et de périodes de formation postgrade;
@@ -974,17 +971,8 @@ dans des annonces de quelque nature que ce soit ou dans tout autre document dest
 à ses relations d’affaires usurpe un titre ou une dénomination comme suit:
 a.
 
-11
-
 se dit psychologue ou utilise une autre dénomination faisant croire à tort
 qu’elle a obtenu un diplôme reconnu en vertu de la présente loi (art. 2 et 3);
-RS 172.021
-
-13
-
-935.81
-
-Services
 
 b.
 
@@ -997,6 +985,19 @@ utilise un titre ou une dénomination faisant croire à tort qu’elle a termin�
 formation postgrade accréditée régie par la présente loi.
 
 2 La poursuite pénale incombe aux cantons.
+
+11
+12
+
+Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+RS 172.021
+
+13
+
+935.81
+
+Services
 
 Chapitre 8
 
@@ -1017,7 +1018,7 @@ Art. 48
 Modification du droit en vigueur
 
 Les actes mentionnés ci-après sont modifiés comme suit:
-…12
+…13
 Art. 49
 
 Dispositions transitoires
@@ -1040,41 +1041,25 @@ présente loi conservent leur validité dans le canton en question.
 4 Les personnes qui, avant l’entrée en vigueur de la présente loi, n’avaient pas besoin
 
 d’autorisation, en vertu du droit cantonal, pour exercer la psychothérapie à titre
-d’activité économique privée sous leur propre responsabilité professionelle devront
+d’activité économique privée sous leur propre responsabilité professionnelle devront
 être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en
 vigueur de la présente loi.
-
-12
-
-14
-
-Les mod. peuvent être consultées au RO 2012 1929.
-
-L sur les professions de la psychologie
-
 Art. 50
-
-935.81
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:13 1er avril 2013
+Date de l’entrée en vigueur:14 1er avril 2013
 Art. 36 et 37: 1er mai 2012.
-Art. 38 à 43:14 1er août 2016.
-
+Art. 38 à 43:15 1er août 2016.
 13
 14
-
-O du 15 mars 2013 (RO 2013 915)
-O du 6 juil. 2016 (RO 2016 2601)
-
 15
 
-935.81
+14
 
-16
-
-Services
+Les mod. peuvent être consultées au RO 2012 1929.
+O du 15 mars 2013 (RO 2013 915)
+O du 6 juil. 2016 (RO 2016 2601)
