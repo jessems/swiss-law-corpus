@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.21"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/113.21/versions/1010/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/113.21/versions/1595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12827"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Bundesgesetz über die Ausländerinnen und Auslän
 
 (Verordnung zum Ausländerrecht)
 
-vom 30.11.2007 (Stand 01.01.2016)
+vom 30.11.2007 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -210,11 +210,11 @@ beschliesst:
 - c. erlässt Ausführungsbestimmungen über die wirtschaftliche Sozialhilfe gemäss Art. 4 Abs. 2 dieser Verordnung;
 - d. kann zur Unterbringung und Betreuung der in Abs. 1 genannten Personen Verträge mit Dritten abschliessen.
 
-###### Art. 23 Sicherheits- und Justizdepartement[^10]
+###### Art. 23 Sicherheits- und Sozialdepartement[^10]
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement ist zuständig für die Sozialhilfe an Asylsuchende und vorläufig aufgenommene Personen gemäss Art. 22 Abs. 1 Bst. a und b dieser Verordnung.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement ist zuständig für die Sozialhilfe an Asylsuchende und vorläufig aufgenommene Personen gemäss Art. 22 Abs. 1 Bst. a und b dieser Verordnung.
 
-<sup>2</sup> Das Sicherheits- und Justizdepartement sorgt für die Bereitstellung bzw. Beschaffung der notwendigen Einrichtungen zum Vollzug der Zwangsmassnahmen nach Art. 15 ff. dieser Verordnung (Art. 81 Abs. 2 AuG).
+<sup>2</sup> Das Sicherheits- und Sozialdepartement sorgt für die Bereitstellung bzw. Beschaffung der notwendigen Einrichtungen zum Vollzug der Zwangsmassnahmen nach Art. 15 ff. dieser Verordnung (Art. 81 Abs. 2 AuG).
 
 ###### Art. 24 Sozialamt
 
@@ -255,6 +255,8 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Migration kann im Einzelfall Dritten auf Verlangen jene Personendaten bekanntgeben, welche sie zur Erfüllung von gesetzlichen Aufgaben benötigen.
 
+<sup>2</sup> Das Sozialamt hat im Einzelfall der Abteilung Migration auf Verlangen jene Personendaten bekanntzugeben, die es im Rahmen des Vollzugs seiner Integrationsaufgabe bearbeitet hat. \*
+
 ###### Art. 30 Kantonsgerichtspräsidium
 
 <sup>1</sup> Das Kantonsgerichtspräsidium ist die richterliche Behörde gemäss Art. 80 Abs. 2 ff. AuG.
@@ -272,6 +274,10 @@ beschliesst:
 <sup>3</sup> Sie leisten gemäss Art. 53 ff. AuG zusammen mit dem Bund, dem Kanton und/oder Dritten ihren Beitrag zur Förderung der Integration von ausländischen Personen.
 
 <sup>4</sup> Sie sind im Rahmen der Nothilfe Ansprechstelle für rechtskräftig abgewiesene Asylsuchende sowie im Rahmen der Sozialhilfe für jene vorläufig aufgenommenen Personen und Flüchtlinge, die nicht mehr in die Bundeszuständigkeit fallen.
+
+###### Art. 32a \* Datenbearbeitung
+
+<sup>1</sup> Die kantonalen und kommunalen Behörden können Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile von Ausländerinnen und Ausländern sowie von an Verfahren nach diesem Gesetz beteiligten Dritten, bearbeiten oder bearbeiten lassen, soweit sie diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -293,7 +299,7 @@ beschliesst:
 
 <sup>1</sup> Gegen Verfügungen und Entscheide der Abteilung Migration kann innert 20 Tagen beim Regierungsrat Beschwerde erhoben werden, soweit nicht die Beschwerde an das Obergericht gemäss Art. 19 Abs. 1 dieser Verordnung zulässig ist. Die Beschwerde hat schriftlich zu erfolgen und muss einen Antrag und eine Begründung enthalten. \*
 
-<sup>2</sup> Beschwerden gegen Anordnungen vertraglich beauftragter Dritter sind innert 20 Tagen seit Eröffnung schriftlich und begründet an das Sicherheits- und Justizdepartement zu richten, Beschwerden gegen Anordnungen des Sozialamtes innert 20 Tagen schriftlich und begründet an den Regierungsrat.
+<sup>2</sup> Beschwerden gegen Anordnungen vertraglich beauftragter Dritter sind innert 20 Tagen seit Eröffnung schriftlich und begründet an das Sicherheits- und Sozialdepartement zu richten, Beschwerden gegen Anordnungen des Sozialamtes innert 20 Tagen schriftlich und begründet an den Regierungsrat.
 
 <sup>3</sup> Beschwerden kommt keine aufschiebende Wirkung zu. Die Beschwerdeinstanz kann eine gegenteilige Verfügung treffen.
 
@@ -317,7 +323,8 @@ geändert durch
 - die Verordnung über das Einwohnerregister (Einwohnerregisterverordnung) vom 4. Dezember 2008, in Kraft seit 15. Januar 2009 (OGS 2008, 110),
 - die Verordnung über eine Fachstelle für Gesellschaftsfragen vom 11. März 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 17),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 1., OGS 2010, 41),
-- Nachtrag vom 22. Oktober 2015, Botschaft und Antrag des Regierungsrats vom 11. August 2015, Kantonsratssitzung vom 22. Oktober 2015 (23.15.05), in Kraft seit 1. Januar 2016 (OGS 2015, 54)
+- Nachtrag vom 22. Oktober 2015, Botschaft und Antrag des Regierungsrats vom 11. August 2015, Kantonsratssitzung vom 22. Oktober 2015 (23.15.05), in Kraft seit 1. Januar 2016 (OGS 2015, 54),
+- Nachtrag zum Bürgerrechtsgesetz vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018
 
 OGS 2007, 81
 
@@ -338,6 +345,8 @@ OGS 2007, 81
 | 21.05.2010 | 01.01.2011 | Art. 35 Abs. 1 | geändert | OGS 2010, 33 |
 | 22.10.2015 | 01.01.2016 | Art. 5 Abs. 3 | geändert | OGS 2015, 54 |
 | 22.10.2015 | 01.01.2016 | Art. 5 Abs. 4 | geändert | OGS 2015, 54 |
+| 31.05.2017 | 01.01.2018 | Art. 29 Abs. 2 | eingefügt | OGS 2017, 32 |
+| 31.05.2017 | 01.01.2018 | Art. 32a | eingefügt | OGS 2017, 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -354,10 +363,12 @@ OGS 2007, 81
 | Art. 25 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 26 | 21.05.2010 | 01.01.2010 | totalrevidiert | OGS 2010, 33 |
 | Art. 27 Abs. 2 | 11.03.2010 | 01.01.2011 | aufgehoben | OGS 2010, 17 |
+| Art. 29 Abs. 2 | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
 | Art. 32 Abs. 1 | 04.12.2008 | 15.01.2009 | geändert | OGS 2008, 110 |
+| Art. 32a | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
 | Art. 35 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 
-[^1]: SR 142.20
+[^1]: Seit 1. Januar 2019: Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG), SR 142.20
 [^2]: SR 142.31
 [^3]: GDB 101.0
 [^4]: GDB 113.11
@@ -366,7 +377,7 @@ OGS 2007, 81
 [^7]: Art. 73, 74, 75, 76, 77, 78 AuG
 [^8]: SR 312.0
 [^9]: SR 312.0
-[^10]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^10]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2008 (OGS 2008, 49) und den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 [^11]: GDB 310.1
 [^12]: OGS 1997, 37, OGS 2005, 61, OGS 2006, 92
 [^13]: OGS 1989, 56
