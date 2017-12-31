@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Ordinanza del 28 ottobre 2015 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti per il traffico di animali
 916.404.2
 
 (OEm-BDTA)
-del 28 ottobre 2015 (Stato 1° gennaio 2016)
+del 28 ottobre 2015 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione
@@ -85,6 +85,7 @@ Abrogazione e modifica di altri atti normativi
 1 L’ordinanza del 16 giugno 20065 sugli emolumenti per il traffico di animali è
 
 abrogata.
+
 2 …6
 
 Art. 8
@@ -106,7 +107,7 @@ La mod. può essere consultata alla RU 2015 4577.
 
 Emolumenti per il traffico di animali. O
 
-Allegato
+Allegato7
 (art. 3 e 4 cpv. 1)
 
 Emolumenti
@@ -123,35 +124,36 @@ per esemplare:
 
 1.1.1
 
-per animali della specie bovina, compresi i bufali e i bisonti
+per animali della specie bovina, bufali e bisonti
 (marca auricolare doppia)
 
-5.—
+4.75
 
 1.1.2
 
 per animali delle specie ovina e caprina
 
-–.60
+–.57
 
 1.1.3
 
 per animali della specie suina
 
-–.35
+–.33
 
 1.1.4
 
 per la selvaggina dell’ordine degli artiodattili tenuta in parchi
 
-–.35
+–.33
 
 1.2
 
 Sostituzione di marche auricolari per animali delle specie
-bovina, ovina e caprina, compresi i bufali e i bisonti, con un termine di consegna di cinque giorni feriali, per esemplare
+bovina, ovina e caprina, bufali e bisonti, con un termine
+di consegna di cinque giorni feriali, per esemplare
 
-2.50
+2.40
 
 1.3
 
@@ -169,36 +171,39 @@ spese di spedizione
 
 supplemento per la spedizione entro 24 ore
 
+1.50
+secondo
+la tariffa
+postale
+7.50
+
 2
 
 Registrazione di equidi
 
 2.1
 
-Registrazione di un equide alla notifica della nascita o
-della prima importazione
+Registrazione di un equide alla notifica della nascita
+o della prima importazione
 
-40.—
+38.—
 
 2.2
 
 Registrazione a posteriori di un equide nato o importato
 per la prima volta prima del 1° gennaio 2011
 
-60.—
+57.—
 
 3
 
-1.50
-secondo la tariffa postale
-7.50
-
 Notifica di animali macellati
-Notifica della macellazione di un animale:
 
 3.1
 
-animali della specie bovina
+animali della specie bovina, bufali e bisonti
+
+4.75
 
 3.2
 
@@ -210,28 +215,14 @@ animali della specie suina
 
 equidi
 
-5.—
+4.75
 
-4
-
-Mancate notifiche o indicazioni mancanti o lacunose
-
-4.1
-
-Animali della specie bovina:
-
-4.1.1
-
-notifica mancante secondo l’articolo 5 capoverso 2
-dell’ordinanza BDTA del 26 ottobre 20117
+Notifica della macellazione di un animale:
 
 7
 
-5.—
-
-5.—
-
-RS 916.404.1
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6153).
 
 3
 
@@ -240,6 +231,21 @@ RS 916.404.1
 Produzione agricola
 
 Franchi
+
+4
+
+Mancate notifiche o indicazioni mancanti o lacunose
+
+4.1
+
+Animali della specie bovina, bufali e bisonti
+
+4.1.1
+
+notifica mancante secondo l’articolo 5 capoversi 2 e 4
+dell’ordinanza BDTA del 26 ottobre 20118
+
+5.—
 
 4.1.2
 
@@ -252,9 +258,9 @@ sesso dell’animale, del numero BDTA dell’azienda di provenienza dell’anima
 
 indicazioni mancanti o lacunose del numero BDTA dell’azienda
 detentrice dell’animale, del numero d’identificazione
-dell’animale, del numero d’identificazione della madre e del
-padre, della data di nascita, d’entrata, d’uscita, di decesso o di
-macellazione dell’animale, per cartolina di notifica
+dell’animale, del numero d’identificazione della madre
+e del padre, della data di nascita, d’entrata, d’uscita, di decesso
+o di macellazione dell’animale, per cartolina di notifica
 
 5.—
 
@@ -264,12 +270,13 @@ Animali della specie suina:
 
 4.2.1
 
-notifica mancante secondo l’articolo 6 capoverso 2
-dell’ordinanza BDTA del 26 ottobre 2011
+notifica mancante secondo l’articolo 6 capoversi 2 e 3
+dell’ordinanza BDTA
 
 5.—
 
-indicazioni mancanti o lacunose della data d’entrata, di macellazione o del numero di animali, per cartolina di notifica
+indicazioni mancanti o lacunose della data d’entrata, di
+macellazione o del numero di animali, per cartolina di notifica
 
 5.—
 
@@ -281,7 +288,7 @@ Equidi:
 4.3.1
 
 notifica mancante secondo l’articolo 8 capoversi 2–5
-dell’ordinanza BDTA del 26 ottobre 2011
+dell’ordinanza BDTA
 
 5.—
 
@@ -299,31 +306,51 @@ Consegna di dati
 
 5.1
 
-Elenco dei numeri d’identificazione degli animali di un effettivo
-all’attenzione delle organizzazioni di allevamento, di produttori e
-di produzione con label, nonché dei servizi d’igiene veterinaria
-di cui all’articolo 14 dell’ordinanza BDTA del 26 ottobre 2011;
-costi forfettari per anno civile, azienda detentrice di animali e
-specie animale; non vengono fatturati emolumenti se l’importo
-complessivo è inferiore a 20 franchi per anno civile
+Elenco dei numeri d’identificazione degli animali di
+un effettivo all’attenzione delle organizzazioni di allevamento,
+di produttori e di produzione con label, nonché dei servizi
+d’igiene veterinaria di cui all’articolo 14 dell’ordinanza BDTA;
+costi forfettari per anno civile, azienda detentrice di animali
+e specie animale; non vengono fatturati emolumenti se
+l’importo complessivo è inferiore a 20 franchi per anno civile
+
+8
+
+4
+
+RS 916.404.1
 
 2.—
 
+Emolumenti per il traffico di animali. O
+
+916.404.2
+
+Franchi
+
 5.2
 
-Estratti specifici o valutazioni di dati che devono essere allestiti
-dal gestore: ai servizi e alle ditte e organizzazioni da essi coinvolte viene detratto dall’importo complessivo un importo di
-500 franchi per estratto specifico o valutazione di dati
+6
+
+Estratti specifici o valutazioni di dati che devono essere
+allestiti dal gestore; ai servizi e alle ditte, organizzazioni
+e organi di controllo da essi coinvolti viene detratto dall’importo
+complessivo un importo di 500 franchi per estratto specifico o
+valutazione di dati
 
 In funzione del
 dispendio
 di tempo
 
-6
-
 Emolumenti per solleciti
 Sollecito per ogni mancato pagamento
 
-4
-
 20.—
+
+5
+
+916.404.2
+
+6
+
+Produzione agricola

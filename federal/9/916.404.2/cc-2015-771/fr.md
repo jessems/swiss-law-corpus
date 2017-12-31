@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20160101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordonnance
 relative aux émoluments liés au trafic des animaux
 (OEmol-TA)
-du 28 octobre 2015 (Etat le 1er janvier 2016)
+du 28 octobre 2015 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration1
+vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration1
 et 15b de la loi du 1er juillet 1966 sur les épizooties2,
 arrête:
 
@@ -105,7 +105,7 @@ La mod. peut être consultée au RO 2015 4577.
 
 Emoluments liés au trafic des animaux. O
 
-Annexe
+Annexe7
 (art. 3 et 4, al. 1)
 
 Emoluments
@@ -122,41 +122,40 @@ semaines, par pièce:
 
 1.1.1
 
-pour les animaux de l’espèce bovine, y compris les buffles et
-les bisons (double marque auriculaire)
+pour les animaux de l’espèce bovine, les buffles et les bisons
+(double marque auriculaire)
 
-5.—
+4.75
 
 1.1.2
 
 pour les animaux des espèces ovine et caprine
 
-–.60
+–.57
 
 1.1.3
 
 pour les animaux de l’espèce porcine
 
-–.35
+–.33
 
 1.1.4
 
 pour le gibier de l’ordre des artiodactyles, détenu en enclos
 
-–.35
+–.33
 
 1.2
 
 Remplacement de marques auriculaires pour les animaux
-des espèces bovine, ovine et caprine, y compris les buffles et
-les bisons, le délai de livraison étant de cinq jours ouvrables,
-par pièce
+des espèces bovine, ovine et caprine, les buffles et les bisons,
+le délai de livraison étant de cinq jours ouvrables, par pièce
 
-2.50
+2.40
 
 1.3
 
-Frais de port, par l’expédition:
+Frais de port, par envoi:
 
 1.3.1
 
@@ -179,27 +178,30 @@ Enregistrement d’équidés
 Enregistrement d’un équidé lors de la notification de la naissance
 ou lors de la première importation
 
-40.—
-
-2.2
+38.—
 
 Enregistrement ultérieur d’un équidé né ou importé une première
 fois avant le 1er janvier 2011
 
-60.—
+57.—
+
+2.2
+
+3
 
 1.50
 selon le
 tarif postal
 7.50
 
-3
-
 Notification d’animaux abattus
+Notification d’un animal abattu:
 
 3.1
 
-de l’espèce bovine
+de l’espèce bovine, buffles et bisons
+
+4.75
 
 3.2
 
@@ -211,10 +213,12 @@ de l’espèce porcine
 
 appartenant aux équidés
 
-5.—
+4.75
 
-Notification d’un animal abattu:
-5.—
+7
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6153).
 
 3
 
@@ -231,28 +235,32 @@ ou insuffisantes
 
 4.1
 
-Concernant les animaux de l’espèce bovine:
+Concernant les animaux de l’espèce bovine, les buffles et
+les bisons:
 
 4.1.1
 
-notification manquante selon l’art. 5, al. 2, de l’ordonnance du
-26 octobre 2011 sur la BDTA7
+notification manquante selon l’art. 5, al. 2 et 4, de l’ordonnance
+du 26 octobre 2011 sur la BDTA8
 
 5.—
 
-indications manquantes ou insuffisantes quant à la race, à la
-couleur, au sexe de l’animal, au numéro BDTA de l’unité
-d’élevage d’où provient l’animal ou au type de sortie de
-l’animal, par carte de notification
+4.1.2
+
+indications manquantes ou insuffisantes quant à la race,
+à la couleur, au sexe de l’animal, au numéro BDTA de l’unité
+d’élevage d’où provient l’animal ou au type de sortie
+de l’animal, par carte de notification
 
 2.—
 
 4.1.3
 
 indications manquantes ou insuffisantes quant au numéro BDTA
-de l’unité d’élevage, au numéro d’identification de l’animal, au
-numéro d’identification de la mère ou du père, à la date de naissance, d’entrée ou de sortie, de mort ou d’abattage de l’animal,
-par carte de notification
+de l’unité d’élevage, au numéro d’identification de l’animal,
+au numéro d’identification de la mère ou du père, à la date
+de naissance, d’entrée ou de sortie, de mort ou d’abattage
+de l’animal, par carte de notification
 
 5.—
 
@@ -262,15 +270,16 @@ Concernant les animaux de l’espèce porcine:
 
 4.2.1
 
-notification manquante selon l’art. 6, al. 2, de l’ordonnance du
-26 octobre 2011 sur la BDTA
+notification manquante selon l’art. 6, al. 2 et 3, de l’ordonnance
+sur la BDTA
 
 5.—
 
 4.2.2
 
 indications manquantes ou insuffisantes quant à la date d’entrée
-ou d’abattage ou quant au nombre d’animaux, par carte de notification
+ou d’abattage ou quant au nombre d’animaux, par carte
+de notification
 
 5.—
 
@@ -281,19 +290,17 @@ Concernant les équidés:
 4.3.1
 
 par notification manquante selon l’art. 8, al. 2 à 5, de
-l’ordonnance du 26 octobre 2011 sur la BDTA
+l’ordonnance sur la BDTA
 
 5.—
 
-par notification manquante au sujet de la naissance ou de la
-première importation d’équidés nés ou importés pour la première
-fois après le 1er janvier 2011
+4.3.2
+
+par notification manquante au sujet de la naissance ou
+de la première importation d’équidés nés ou importés pour
+la première fois à partir du 1er janvier 2011
 
 10.—
-
-4.1.2
-
-4.3.2
 
 5
 
@@ -302,28 +309,18 @@ Remise de données
 5.1
 
 Liste des numéros d’identification des animaux d’une unité
-d’élevage à l’intention de tiers mandatés conformément à
-l’art. 17 de l’ordonnance du 26 octobre 2011 sur la BDTA: forfait par année civile, unité d’élevage et genre animal; les émoluments inférieurs à 20 francs par année civile ne sont pas facturés
+d’élevage à l’intention des organisations d’élevage, de producteurs et de production sous label ainsi que des services sanitaires
+visés à l’art. 14 de l’ordonnance sur la BDTA: forfait par année
+civile, unité d’élevage et genre animal; les émoluments inférieurs
+à 20 francs par année civile ne sont pas facturés
 
-2.—
-
-5.2
-
-Extraits ou évaluations spéciales de données, qui doivent être
-effectués par l’exploitant de la banque: concernant les services
-officiels ou les entreprises et organisations mandatées, un montant de 500 francs est déduit du montant total facturé par extrait
-ou évaluation de données
-
-selon
-le temps
-de travail
-généré
-
-7
+8
 
 4
 
 RS 916.404.1
+
+2.—
 
 Emoluments liés au trafic des animaux. O
 
@@ -331,7 +328,21 @@ Emoluments liés au trafic des animaux. O
 
 Francs
 
+5.2
+
 6
+
+Extraits ou évaluations spéciales de données, qui doivent être
+effectués par l’exploitant de la banque: concernant les services
+administratifs ainsi que les entreprises, les organisations et les
+organes de contrôle mandatés, un montant de 500 francs est
+déduit du montant total facturé par extrait ou évaluation de
+données
+
+selon
+le temps
+de travail
+généré
 
 Frais de rappel
 Frais de rappel par paiement dû
