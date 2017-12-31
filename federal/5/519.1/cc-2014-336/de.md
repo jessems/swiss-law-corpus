@@ -5,353 +5,204 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/336"
 title: "Verordnung vom 6. Juni 2014 über das Personal für den Truppeneinsatz zum Schutz von Personen und Sachen im Ausland (PVSPA)"
 short: "PVSPA"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/336/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-336-20140801-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/336/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2014-336-20180101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über das Personal für den Truppeneinsatz zum Schutz
-von Personen und Sachen im Ausland
-
 519.1
+
+Verordnung<br>über das Personal für den Truppeneinsatz zum Schutz <br>von Personen und Sachen im Ausland
 
 (PVSPA)
-vom 6. Juni 2014 (Stand am 1. August 2014)
+
+vom 6. Juni 2014 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 37 Absatz 1 des Bundespersonalgesetzes vom 24. März 20001
-(BPG)
-und auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19952 (MG),
+
+gestützt auf Artikel 37 Absatz 1 des Bundespersonalgesetzes vom 24. März 2000[^1] (BPG) <br>und auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^2] (MG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-das Arbeitsverhältnis des Personals, das im Rahmen eines Assistenzdienstes
-zum Schutz von Personen und besonders schutzwürdigen Sachen im Ausland nach Artikel 69 Absatz 2 MG eingesetzt wird;
+- a. das Arbeitsverhältnis des Personals, das im Rahmen eines Assistenzdienstes zum Schutz von Personen und besonders schutzwürdigen Sachen im Ausland nach Artikel 69 Absatz 2 MG eingesetzt wird;
+- b. die Vorbereitung der Einsätze;
+- c. die Zuständigkeiten und Verantwortlichkeiten.
 
-b.
+###### Art. 2 Anwendbares Recht
 
-die Vorbereitung der Einsätze;
+Soweit diese Verordnung nichts anderes bestimmt, gelten für das Arbeitsverhältnis die Bestimmungen der Bundespersonalverordnung vom 3. Juli 2001[^3] (BPV) und der Verordnung des VBS vom 9. Dezember 2003[^4] über das militärische Personal.
 
-c.
+###### Art. 3 Einsätze
 
-die Zuständigkeiten und Verantwortlichkeiten.
+<sup>1</sup> Die Einsätze erfolgen zur Wahrung schweizerischer Interessen im Ausland.
 
-Art. 2
+<sup>2</sup> Sie erfolgen uniformiert. Der Bundesrat kann einen Einsatz in Zivil anordnen.
 
-Anwendbares Recht
+<sup>3</sup> Das Personal kann während des Einsatzes nicht von Familienangehörigen begleitet werden. Der Familiennachzug ist nicht möglich.
 
-Soweit diese Verordnung nichts anderes bestimmt, gelten für das Arbeitsverhältnis
-die Bestimmungen der Bundespersonalverordnung vom 3. Juli 20013 (BPV) und der
-Verordnung des VBS vom 9. Dezember 20034 über das militärische Personal.
-Art. 3
+###### Art. 4 Zuständigkeiten
 
-Einsätze
+<sup>1</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) ist die zuständige Stelle für die Arbeitgeberentscheide sowie für die Betreuung der Truppe.
 
-1 Die Einsätze erfolgen zur Wahrung schweizerischer Interessen im Ausland.
-2 Sie erfolgen uniformiert. Der Bundesrat kann einen Einsatz in Zivil anordnen.
-3 Das Personal kann während des Einsatzes nicht von Familienangehörigen begleitet
+<sup>2</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) koordiniert die aussenpolitischen Belange sämtlicher Einsätze und wirkt bei der Behandlung der Fragen des Völkerrechts und der internationalen Rahmenbedingungen mit.
 
-werden. Der Familiennachzug ist nicht möglich.
+# 2. Abschnitt: Vorbereitung der Einsätze
 
-AS 2014 1877
-1
-SR 172.220.1
-2
-SR 510.10
-3
-SR 172.220.111.3
-4
-SR 172.220.111.310.2
-
-1
-
-519.1
-Art. 4
-
-Einsatz der Armee
-
-Zuständigkeiten
-
-1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-(VBS) ist die zuständige Stelle für die Arbeitgeberentscheide sowie für die Betreuung der Truppe.
-2 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) koordi-
-
-niert die aussenpolitischen Belange sämtlicher Einsätze und wirkt bei der Behandlung der Fragen des Völkerrechts und der internationalen Rahmenbedingungen mit.
-
-2. Abschnitt: Vorbereitung der Einsätze
-Art. 5
-
-Reise- und Ausweispapiere
+###### Art. 5 Reise- und Ausweispapiere
 
 Das VBS ist in Zusammenarbeit mit dem EDA für die Beschaffung der einsatzspezifischen Reise- und Ausweispapiere besorgt.
-Art. 6
 
-Befristete Verleihung eines Grades
+###### Art. 6[^5] Befristete Gradverleihung
 
-Die Chefin oder der Chef der Armee kann im Rahmen ihrer oder seiner Zuständigkeit Personen für die Dauer des Einsatzes einen bestimmten Grad verleihen, wenn er
-für die Ausübung der Funktion nötig ist.
-Art. 7
+Die befristete Verleihung eines Grades für die Dauer des Einsatzes richtet sich nach Artikel 75 der Verordnung vom 22. November 2017[^6] über die Militärdienstpflicht.
 
-Ärztliche Untersuchung
+###### Art. 7 Ärztliche Untersuchung
 
-1 Vor dem Einsatz muss die Person ein medizinisches Frageblatt ausfüllen. Sie muss
+<sup>1</sup> Vor dem Einsatz muss die Person ein medizinisches Frageblatt ausfüllen. Sie muss sich ärztlich untersuchen lassen sowie Vorsorge- oder Behandlungsmassnahmen vornehmen.
 
-sich ärztlich untersuchen lassen sowie Vorsorge- oder Behandlungsmassnahmen
-vornehmen.
-2 Die für die Führung des Einsatzes zuständige Stelle im VBS entscheidet, ob eine
+<sup>2</sup> Die für die Führung des Einsatzes zuständige Stelle im VBS entscheidet, ob eine Person, die bereits untersucht oder behandelt worden ist, sich erneut untersuchen lassen muss.
 
-Person, die bereits untersucht oder behandelt worden ist, sich erneut untersuchen
-lassen muss.
+# 3. Abschnitt: Entstehung des Arbeitsverhältnisses
 
-3. Abschnitt: Entstehung des Arbeitsverhältnisses
-Art. 8
-1 Das
+###### Art. 8
 
-Personal wird mit einem befristeten öffentlich-rechtlichen Arbeitsvertrag
-angestellt.
+<sup>1</sup> Das Personal wird mit einem befristeten öffentlich-rechtlichen Arbeitsvertrag angestellt.
 
-2 Das Arbeitsverhältnis von Angestellten des Bundes bleibt während der Einsatz-
+<sup>2</sup> Das Arbeitsverhältnis von Angestellten des Bundes bleibt während der Einsatzdauer bestehen. Die einsatzbezogenen Vereinbarungen werden in einem Zusatz zum Arbeitsvertrag geregelt.
 
-dauer bestehen. Die einsatzbezogenen Vereinbarungen werden in einem Zusatz zum
-Arbeitsvertrag geregelt.
+# 4. Abschnitt: Lohn und Zulagen zum Lohn
 
-2
+###### Art. 9 Lohn
 
-Personal für den Truppeneinsatz zum Schutz von Personen und Sachen im Ausland. V
+<sup>1</sup> Angestellte des Bundes behalten ihren arbeitsvertraglich vereinbarten Lohn.
 
-519.1
+<sup>2</sup> Bei Neuanstellungen werden für die Lohnfestsetzung die zu übernehmende Funktion, die Ausbildung, die Berufs- und Lebenserfahrung der anzustellenden Person sowie die Lage auf dem Arbeitsmarkt berücksichtigt.
 
-4. Abschnitt: Lohn und Zulagen zum Lohn
-Art. 9
+###### Art. 10 Funktionszulage
 
-Lohn
+<sup>1</sup> Eine Funktionszulage kann ausgerichtet werden, wenn eine Person Aufgaben mit besonderen Anforderungen und Beanspruchungen erfüllt, ohne dass eine dauerhafte Höhereinreihung gerechtfertigt ist.
 
-1 Angestellte des Bundes behalten ihren arbeitsvertraglich vereinbarten Lohn.
-2 Bei Neuanstellungen werden für die Lohnfestsetzung die zu übernehmende Funk-
+<sup>2</sup> Die Funktionszulage entspricht höchstens dem Unterschied zwischen dem Höchstbetrag der Lohnklasse nach Arbeitsvertrag oder dem individuellen Lohn und dem Höchstbetrag der höher bewerteten Funktion.
 
-tion, die Ausbildung, die Berufs- und Lebenserfahrung der anzustellenden Person
-sowie die Lage auf dem Arbeitsmarkt berücksichtigt.
-Art. 10
+###### Art. 11 Einsatzzulage
 
-Funktionszulage
+<sup>1</sup> Für jeden Einsatz wird eine Einsatzzulage von höchstens 110 Franken pro Tag gewährt.
 
-1 Eine Funktionszulage kann ausgerichtet werden, wenn eine Person Aufgaben mit
+<sup>2</sup> Sie dient der Abgeltung besonderer Einsatzbedingungen, wie permanenter Verfügbarkeit, Isolation, Klima und Entbehrungen, dem Ausgleich erhöhter Risiken für Leib und Leben sowie dem materiellen Ausgleich für die mit dem Einsatz verbundenen Mehrkosten.
 
-besonderen Anforderungen und Beanspruchungen erfüllt, ohne dass eine dauerhafte
-Höhereinreihung gerechtfertigt ist.
-2 Die Funktionszulage entspricht höchstens dem Unterschied zwischen dem Höchst-
+<sup>3</sup> Mit der Einsatzzulage gelten die Ansprüche aus Sonntags-, Nacht- und Schichtarbeit sowie dem Pikettdienst als abgegolten.
 
-betrag der Lohnklasse nach Arbeitsvertrag oder dem individuellen Lohn und dem
-Höchstbetrag der höher bewerteten Funktion.
-Art. 11
+<sup>4</sup> Das VBS setzt nach Konsultation des EDA die Höhe der Einsatzzulage fest.
 
-Einsatzzulage
+# 5. Abschnitt: Sozialleistungen
 
-1 Für jeden Einsatz wird eine Einsatzzulage von höchstens 110 Franken pro Tag
+###### Art. 12 Pensionskasse
 
-gewährt.
-2 Sie dient der Abgeltung besonderer Einsatzbedingungen, wie permanenter Verfüg-
+<sup>1</sup> Das Personal ist während des Arbeitsverhältnisses bei der Pensionskasse des Bundes nach den Bestimmungen des Vorsorgereglements vom 15. Juni 2007[^7] für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund versichert.
 
-barkeit, Isolation, Klima und Entbehrungen, dem Ausgleich erhöhter Risiken für
-Leib und Leben sowie dem materiellen Ausgleich für die mit dem Einsatz verbundenen Mehrkosten.
-3 Mit der Einsatzzulage gelten die Ansprüche aus Sonntags-, Nacht- und Schicht-
+<sup>2</sup> Ändert sich wegen eines Einsatzes einer beim Bund angestellten Person der massgebende Jahreslohn, so wird unabhängig von der Einsatzdauer der versicherte Verdienst neu festgelegt.
 
-arbeit sowie dem Pikettdienst als abgegolten.
-4 Das VBS setzt nach Konsultation des EDA die Höhe der Einsatzzulage fest.
+###### Art. 13 Versicherung
 
-5. Abschnitt: Sozialleistungen
-Art. 12
+<sup>1</sup> Das Personal ist nach dem Bundesgesetz vom 19. Juni 1992[^8] über die Militärversicherung gegen Krankheit und Unfall versichert.
 
-Pensionskasse
+<sup>2</sup> Das VBS koordiniert im Einvernehmen mit dem EFD den Abschluss allfälliger angemessener Zusatzversicherungen, deren Leistungen für die Risiken Heilungskosten, Invalidität und Tod über diejenigen der Militärversicherung hinausgehen.
 
-1 Das
+# 6. Abschnitt: Arbeitszeit, Ferien, Urlaub
 
-Personal ist während des Arbeitsverhältnisses bei der Pensionskasse des
-Bundes nach den Bestimmungen des Vorsorgereglements vom 15. Juni 20075 für die
-Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund versichert.
+###### Art. 14 Arbeitszeit
 
-2 Ändert sich wegen eines Einsatzes einer beim Bund angestellten Person der mass-
+Arbeitszeit und Dienstplan richten sich nach den Bedürfnissen des Einsatzes. Der Dienstplan wird am Einsatzort durch die Einsatzleitung festgelegt.
 
-gebende Jahreslohn, so wird unabhängig von der Einsatzdauer der versicherte Verdienst neu festgelegt.
+###### Art. 15 Ferien
 
-5
+<sup>1</sup> Das Personal hat für die Zeit des Einsatzes Anspruch auf sechs Wochen Ferien pro Jahr. Wenn es die Umstände gebieten, kann das VBS ausnahmsweise ab dem vollendeten 50. Altersjahr eine zusätzliche Ferienwoche gewähren.
 
-SR 172.220.141.1
+<sup>2</sup> Mit diesem Anspruch sind die Feiertage am Einsatzort abgegolten. Die offiziellen Schweizer Feiertage, die auf einen Werktag fallen, können durch bezahlten Urlaub kompensiert werden, sofern die dienstlichen Bedürfnisse es erlauben.
 
-3
+<sup>3</sup>
 
-519.1
+Ferien sind während des Einsatzes zu beziehen. Ist dies aus betrieblichen Gründen nicht möglich, so werden sie:
 
-Einsatz der Armee
+- a. bei Angestellten des Bundes an deren bestehendes Ferienguthaben angerechnet;
+- b. beim anderen Personal am Ende des Einsatzes ausbezahlt.
 
-Art. 13
+<sup>4</sup> Angestellten des Bundes wird der Ferienanspruch aus ihrem ursprünglichen Arbeitsverhältnis im Verhältnis zur Einsatzdauer anteilmässig gekürzt.
 
-Versicherung
+###### Art. 16 Urlaub
 
-1 Das Personal ist nach dem Bundesgesetz vom 19. Juni 19926 über die Militär-
+Zusätzlich zum Anspruch aus dem BPG und der BPV[^9] hat das Personal Anspruch auf höchstens je einen Tag bezahlten Urlaubs vor Beginn und am Ende des Einsatzes.
 
-versicherung gegen Krankheit und Unfall versichert.
-2 Das VBS koordiniert im Einvernehmen mit dem EFD den Abschluss allfälliger
+# 7. Abschnitt: Weitere Leistungen des Arbeitgebers
 
-angemessener Zusatzversicherungen, deren Leistungen für die Risiken Heilungskosten, Invalidität und Tod über diejenigen der Militärversicherung hinausgehen.
+###### Art. 17 Persönliche Ausrüstung
 
-6. Abschnitt: Arbeitszeit, Ferien, Urlaub
-Art. 14
+<sup>1</sup> Die Einsatzleitung bestimmt die Ausrüstung, die der Bund der Person zur Verfügung stellt.
 
-Arbeitszeit
+<sup>2</sup> Sie organisiert den Transport und übernimmt die Kosten.
 
-Arbeitszeit und Dienstplan richten sich nach den Bedürfnissen des Einsatzes. Der
-Dienstplan wird am Einsatzort durch die Einsatzleitung festgelegt.
-Art. 15
+###### Art. 18 Reisekosten
 
-Ferien
+<sup>1</sup> Das VBS übernimmt die Reisekosten. Diese werden nach den Artikeln 45, 46 und 47 Absatz 1 der Verordnung des EFD vom 6. Dezember 2001[^10] zur Bundespersonalverordnung berechnet.
 
-1 Das Personal hat für die Zeit des Einsatzes Anspruch auf sechs Wochen Ferien pro
+<sup>2</sup> Das VBS übernimmt keine Reisekosten, wenn eine kostenlose Transportmöglichkeit zur Verfügung steht.
 
-Jahr. Wenn es die Umstände gebieten, kann das VBS ausnahmsweise ab dem vollendeten 50. Altersjahr eine zusätzliche Ferienwoche gewähren.
-2 Mit diesem Anspruch sind die Feiertage am Einsatzort abgegolten. Die offiziellen
-Schweizer Feiertage, die auf einen Werktag fallen, können durch bezahlten Urlaub
-kompensiert werden, sofern die dienstlichen Bedürfnisse es erlauben.
-3 Ferien sind während des Einsatzes zu beziehen. Ist dies aus betrieblichen Gründen
+###### Art. 19 Transport persönlicher Effekten
 
-nicht möglich, so werden sie:
-a.
+<sup>1</sup> Persönliche Effekten können je nach Einsatzdauer und örtlichen Verhältnissen als begleitetes Gepäck, Übergepäck oder Fracht transportiert werden.
 
-bei Angestellten des Bundes an deren bestehendes Ferienguthaben angerechnet;
+<sup>2</sup> Das VBS organisiert den Transport und übernimmt die Kosten.
 
-b.
+<sup>3</sup> Es bestimmt das maximale Gewicht der persönlichen Effekten.
 
-beim anderen Personal am Ende des Einsatzes ausbezahlt.
+###### Art. 20 Unterkunft und Mahlzeiten
 
-4 Angestellten
+<sup>1</sup> Die Einsatzleitung stellt Unterkunft und Verpflegung sicher.
 
-des Bundes wird der Ferienanspruch aus ihrem ursprünglichen
-Arbeitsverhältnis im Verhältnis zur Einsatzdauer anteilmässig gekürzt.
-Art. 16
+<sup>2</sup> Sie übernimmt die Kosten.
 
-Urlaub
+###### Art. 21 Andere Entschädigungen
 
-Zusätzlich zum Anspruch aus dem BPG und der BPV7 hat das Personal Anspruch
-auf höchstens je einen Tag bezahlten Urlaubs vor Beginn und am Ende des Einsatzes.
+Wird im Einsatz persönliches Eigentum einer Person ohne ihr Verschulden beschädigt, gestohlen oder geht es verloren, so kann das VBS eine Entschädigung bis zu 5000 Franken ausrichten, sofern nicht die Militärversicherung, eine private Versicherung oder eine haftpflichtige Drittperson für den Schaden aufkommt.
 
-6
-7
+# 8. Abschnitt: Pflichten des Personals
 
-4
+###### Art. 22 Verantwortlichkeit
 
-SR 833.1
-SR 172.220.111.3
+Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sich für Personen in militärischen Einsätzen nach dem MG und dem Militärstrafgesetz vom 13. Juni 1927[^11].
 
-Personal für den Truppeneinsatz zum Schutz von Personen und Sachen im Ausland. V
+###### Art. 23 Amtsgeheimnis
 
-519.1
+<sup>1</sup> Dem im Einsatz stehenden Personal ist es untersagt, über dienstliche Erfahrungen in der Öffentlichkeit zu berichten.
 
-7. Abschnitt: Weitere Leistungen des Arbeitgebers
-Art. 17
+<sup>2</sup> Das VBS kann im Einvernehmen mit dem EDA im Einsatz stehendes oder ehemaliges Personal ermächtigen, über dienstliche Erfahrungen in der Öffentlichkeit zu berichten. Die Interessen des Bundes sowie anderer am Einsatz beteiligter Staaten und Organisationen sind bei der Ermächtigung und bei der Berichterstattung zu wahren.
 
-Persönliche Ausrüstung
+<sup>3</sup> Die angestellte Person ist im Arbeitsvertrag auf die straf- und disziplinarrechtlichen Folgen von Verletzungen der Verschwiegenheitspflicht aufmerksam zu machen.
 
-1 Die Einsatzleitung bestimmt die Ausrüstung, die der Bund der Person zur Verfü-
+# 9. Abschnitt: Schlussbestimmungen
 
-gung stellt.
-2 Sie organisiert den Transport und übernimmt die Kosten.
+###### Art. 24 Übergangsbestimmungen
 
-Art. 18
+Bestehende Arbeitsverhältnisse, die einen Assistenzdienst zum Schutz von Personen und besonders schutzwürdigen Sachen im Ausland zum Inhalt haben, gelten nach Inkrafttreten dieser Verordnung bis zu ihrem Ende unverändert fort. Werden solche Verträge verlängert, so richtet sich ihr Inhalt nach dieser Verordnung.
 
-Reisekosten
-
-1 Das VBS übernimmt die Reisekosten. Diese werden nach den Artikeln 45, 46 und
-
-47 Absatz 1 der Verordnung des EFD vom 6. Dezember 20018 zur Bundespersonalverordnung berechnet.
-2 Das VBS übernimmt keine Reisekosten, wenn eine kostenlose Transportmöglich-
-
-keit zur Verfügung steht.
-Art. 19
-
-Transport persönlicher Effekten
-
-1 Persönliche Effekten können je nach Einsatzdauer und örtlichen Verhältnissen als
-
-begleitetes Gepäck, Übergepäck oder Fracht transportiert werden.
-2 Das VBS organisiert den Transport und übernimmt die Kosten.
-3 Es bestimmt das maximale Gewicht der persönlichen Effekten.
-
-Art. 20
-
-Unterkunft und Mahlzeiten
-
-1 Die Einsatzleitung stellt Unterkunft und Verpflegung sicher.
-2 Sie übernimmt die Kosten.
-
-Art. 21
-
-Andere Entschädigungen
-
-Wird im Einsatz persönliches Eigentum einer Person ohne ihr Verschulden beschädigt, gestohlen oder geht es verloren, so kann das VBS eine Entschädigung bis zu
-5000 Franken ausrichten, sofern nicht die Militärversicherung, eine private Versicherung oder eine haftpflichtige Drittperson für den Schaden aufkommt.
-
-8
-
-SR 172.220.111.31
-
-5
-
-519.1
-
-Einsatz der Armee
-
-8. Abschnitt: Pflichten des Personals
-Art. 22
-
-Verantwortlichkeit
-
-Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sich für
-Personen in militärischen Einsätzen nach dem MG und dem Militärstrafgesetz vom
-13. Juni 19279.
-Art. 23
-
-Amtsgeheimnis
-
-1 Dem im Einsatz stehenden Personal ist es untersagt, über dienstliche Erfahrungen
-
-in der Öffentlichkeit zu berichten.
-2 Das VBS kann im Einvernehmen mit dem EDA im Einsatz stehendes oder ehema-
-
-liges Personal ermächtigen, über dienstliche Erfahrungen in der Öffentlichkeit zu
-berichten. Die Interessen des Bundes sowie anderer am Einsatz beteiligter Staaten
-und Organisationen sind bei der Ermächtigung und bei der Berichterstattung zu
-wahren.
-3 Die angestellte Person ist im Arbeitsvertrag auf die straf- und disziplinarrecht-
-
-lichen Folgen von Verletzungen der Verschwiegenheitspflicht aufmerksam zu
-machen.
-
-9. Abschnitt: Schlussbestimmungen
-Art. 24
-
-Übergangsbestimmungen
-
-Bestehende Arbeitsverhältnisse, die einen Assistenzdienst zum Schutz von Personen
-und besonders schutzwürdigen Sachen im Ausland zum Inhalt haben, gelten nach
-Inkrafttreten dieser Verordnung bis zu ihrem Ende unverändert fort. Werden solche
-Verträge verlängert, so richtet sich ihr Inhalt nach dieser Verordnung.
-Art. 25
-
-Inkrafttreten
+###### Art. 25 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2014 in Kraft.
 
-9
-
-6
-
-SR 321.0
+[^1]: SR 172.220.1
+[^2]: SR 510.10
+[^3]: SR 172.220.111.3
+[^4]: SR 172.220.111.310.2
+[^5]: Fassung gemäss Anhang 7 Ziff. II 6 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^6]: SR 512.21
+[^7]: SR 172.220.141.1
+[^8]: SR 833.1
+[^9]: SR 172.220.111.3
+[^10]: SR 172.220.111.31
+[^11]: SR 321.0
