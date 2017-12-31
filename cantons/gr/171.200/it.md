@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.200"
 title: "Gesetz über die Einwohnerregister und weitere Personen- und Objektregister"
 lang: "it"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/52031/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245129/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9817"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Legge sui registri degli abitanti e su altri registri delle
 persone e degli oggetti * (legge sui registri degli abitanti,
 LRAb)
-del 15 giugno 2010 (stato 1 marzo 2015)
+del 15 giugno 2010 (stato 1 gennaio 2018)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2); visto il messaggio del Governo
 del 2 marzo 20103)
 decide:
@@ -112,11 +112,11 @@ Il Governo può limitare la scelta delle caratteristiche facoltative.
 Art. 9
 Registrazione delle caratteristiche
 1
-Quale base per la registrazione delle caratteristiche fungono in primo luogo le iscri zioni nel registro dello stato civile (Infostar), in secondo luogo quelle del Sistema
+Quale base per la registrazione delle caratteristiche fungono in primo luogo le iscrizioni nel registro dello stato civile (Infostar), in secondo luogo quelle del Sistema
 d'informazione centrale sulla migrazione (SIMIC).
 2
 Per la corretta registrazione delle caratteristiche, il comune può richiedere che la
-persona in questione presenti i propri documenti ufficiali e non ufficiali e che fornisca informazioni.
+persona in questione presenti i propri documenti ufficiali e non ufficiali e che forni sca informazioni.
 3
 Se le indicazioni di Infostar e SIMIC, nonché quelle fornite dalla persona in questione non sono sufficienti, il comune può richiedere informazioni sulle caratteristiche al datore di lavoro.
 4
@@ -133,8 +133,7 @@ Per la tenuta del registro degli oggetti, il comune deve sempre correggere e man
 Per la tenuta del registro degli oggetti, per la correzione e l'aggiornamento del
 REA, nonché per la determinazione e la tenuta a giorno dell'EWID, il comune può
 utilizzare i dati delle autorità e delle istituzioni seguenti:
-a)
-Ufficio delle stime;
+a) * Ufficio per le valutazioni immobiliari;
 b)
 uffici del registro fondiario;
 c)
@@ -210,7 +209,7 @@ Documenti
 1
 Chi si annuncia in un comune a scopo di residenza deve depositare l'atto di origine.
 2
-Chi si annuncia in un comune a scopo di soggiorno deve depositare l'autorizzazio ne di soggiorno.
+Chi si annuncia in un comune a scopo di soggiorno deve depositare l'autorizzazione di soggiorno.
 3
 Chi parte da un comune ha diritto alla restituzione dei documenti depositati, fatte
 salve disposizioni di procedura penale.
@@ -237,8 +236,7 @@ Fonti di dati
 1
 Per la prima attribuzione, la gestione e l'aggiornamento del numero ufficiale
 dell'abitazione, il comune può utilizzare i dati delle autorità e delle istituzioni se guenti:
-a)
-Ufficio delle stime;
+a) * Ufficio per le valutazioni immobiliari;
 b)
 uffici del registro fondiario;
 c)
@@ -275,8 +273,7 @@ a)
 ai proprietari;
 b)
 alle amministrazioni immobiliari;
-c)
-all'Ufficio delle stime;
+c) * all'Ufficio per le valutazioni immobiliari;
 d)
 agli uffici del registro fondiario;
 e)
@@ -303,7 +300,7 @@ c)
 in caso di divisione o unione di abitazioni, ad assegnare a tutte le abitazioni
 interessate nuovi numeri ufficiali dell'abitazione e a notificare tali numeri.
 2
-Se il comune prescrive una numerazione fisica, in caso di nuove costruzioni e tra sformazioni, non appena le abitazioni sono agibili il committente deve apporre alle
+Se il comune prescrive una numerazione fisica, in caso di nuove costruzioni e trasformazioni, non appena le abitazioni sono agibili il committente deve apporre alle
 unità abitative dell'immobile, a proprie spese, in modo ben visibile e secondo il sistema prescritto, le targhette messe a disposizione gratuitamente dal comune.
 6
 
@@ -323,7 +320,7 @@ La trasmissione di dati alla Confederazione e lo scambio di dati con essa confor
 Art. 28
 2. tra i comuni
 1
-In caso di partenza, trasloco e arrivo di persone con residenza o soggiorno, i comu ni scambiano i relativi dati fra i propri registri degli abitanti direttamente tramite Se dex.
+In caso di partenza, trasloco e arrivo di persone con residenza o soggiorno, i comuni scambiano i relativi dati fra i propri registri degli abitanti direttamente tramite Sedex.
 Art. 29
 3. con il Cantone
 1
@@ -427,8 +424,7 @@ Il comune può riscuotere una tassa per informazioni dal registro degli abitanti
 Art. 33
 Definizione e regolamentazione speciale
 1
-Il Governo stabilisce quali collettività costituiscono un soggiorno statistico per i
-loro ospiti.
+Il Governo stabilisce quali collettività costituiscono un soggiorno statistico per i loro ospiti.
 2
 Per quanto riguarda il soggiorno statistico valgono le disposizioni contenute nella
 presente sezione.
@@ -457,7 +453,7 @@ statistico, in considerazione dei requisiti minimi dell'UST.
 Art. 38
 Pena
 1
-Chi infrange prescrizioni della presente legge viene punito dal comune con la mul ta fino a 2000 franchi.
+Chi infrange prescrizioni della presente legge viene punito dal comune con la multa fino a 2000 franchi.
 
 9
 
@@ -470,21 +466,21 @@ Art. 39
 Abrogazione del diritto previgente
 1
 Con l'entrata in vigore della presente legge è abrogata la legge sul domicilio degli
-Svizzeri del 20 maggio 19841).
+Svizzeri del 20 maggio 19845).
 Art. 40
 
-Modifica del diritto previgente2)
+Modifica del diritto previgente6)
 
 Art. 41
 Referendum ed entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 3).
+Il Governo stabilisce la data dell'entrata in vigore della presente legge7).
 
-1)
-2)
-3)
+5)
+6)
+7)
 
 10
 
@@ -506,6 +502,9 @@ Decisione
 17.02.2015
 17.02.2015
 17.02.2015
+07.12.2016
+07.12.2016
+07.12.2016
 
 Entrata in vigore
 01.12.2010
@@ -518,6 +517,9 @@ Entrata in vigore
 01.03.2015
 01.03.2015
 01.03.2015
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
@@ -530,6 +532,9 @@ Art. 29 cpv. 3
 Art. 30a
 Art. 30b
 Art. 30c
+Art. 10 cpv. 2, a)
+Art. 20 cpv. 1, a)
+Art. 23 cpv. 1, c)
 
 Cambiamento
 prima versione
@@ -542,6 +547,9 @@ abrogazione
 introduzione
 introduzione
 introduzione
+modifica
+modifica
+modifica
 
 Rimando AGS
 2015-012
@@ -553,6 +561,9 @@ Rimando AGS
 2015-012
 2015-012
 2015-012
+2017-034
+2017-034
+2017-034
 
 11
 
@@ -564,6 +575,9 @@ atto normativo
 titolo dell'atto normativo
 Art. 1 cpv. 1
 Art. 1 cpv. 2
+Art. 10 cpv. 2, a)
+Art. 20 cpv. 1, a)
+Art. 23 cpv. 1, c)
 Art. 29 cpv. 1
 Art. 29 cpv. 2
 Art. 29 cpv. 3
@@ -578,6 +592,9 @@ Decisione
 17.02.2015
 17.02.2015
 17.02.2015
+07.12.2016
+07.12.2016
+07.12.2016
 17.02.2015
 17.02.2015
 17.02.2015
@@ -590,6 +607,9 @@ Entrata in vigore
 01.03.2015
 01.03.2015
 01.03.2015
+01.01.2018
+01.01.2018
+01.01.2018
 01.03.2015
 01.03.2015
 01.03.2015
@@ -603,6 +623,9 @@ modifica
 modifica
 introduzione
 modifica
+modifica
+modifica
+modifica
 abrogazione
 abrogazione
 introduzione
@@ -613,6 +636,9 @@ Rimando AGS
 2015-012
 2015-012
 2015-012
+2017-034
+2017-034
+2017-034
 2015-012
 2015-012
 2015-012

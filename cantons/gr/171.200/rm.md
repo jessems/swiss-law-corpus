@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.200"
 title: "Gesetz über die Einwohnerregister und weitere Personen- und Objektregister"
 lang: "rm"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/52031/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245129/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9817"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Lescha davart ils registers d'abitantas e d'abitants e davart
 ulteriurs registers da persunas e d'objects * (lescha da
 registers, LRAb)
-dals 15-06-2010 (versiun dals 01-03-2015)
+dals 15-06-2010 (versiun dals 01-01-2018)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 2 da mars 2010 3),
+suenter avair gì invista da la missiva da la regenza dals 2 da mars 20103),
 concluda:
 
 1. Disposiziuns generalas
@@ -27,7 +27,7 @@ Intent
 1
 Questa lescha regla l'execuziun da la lescha federala davart l'armonisaziun dals
 registers d'abitants e d'auters registers uffizials da persunas (lescha davart
-l'armonisaziun dals registers) 4). Ella regla en spezial la gestiun dals registers
+l'armonisaziun dals registers)4). Ella regla en spezial la gestiun dals registers
 communals d'abitantas e d'abitants sco er il domicil e la dimora. *
 2
 Plinavant regla ella la communicaziun da datas dals registers communals da
@@ -151,8 +151,7 @@ cuntinuadamain las datas correspundentas dal REA.
 Per manar il register dals objects, per rectifitgar e per actualisar il REA sco er per
 determinar e per actualisar il EWID dastga la vischnanca utilisar las datas da las
 suandantas autoritads ed instituziuns:
-a)
-uffizi da stimaziun;
+a) * uffizi per la valitaziun d'immobiglias;
 b)
 uffizis dal register funsil;
 c)
@@ -272,8 +271,7 @@ Funtaunas da datas
 Per l'emprima surdada, per la tgira e per l'actualisaziun dal numer uffizial da
 l'abitaziun dastga la vischnanca utilisar las datas da las suandantas autoritads ed
 instituziuns:
-a)
-uffizi da stimaziun;
+a) * uffizi per la valitaziun d'immobiglias;
 b)
 uffizis dal register funsil;
 c)
@@ -314,8 +312,7 @@ a)
 a las proprietarias ed als proprietaris;
 b)
 a las administraziuns d'immobiglias;
-c)
-a l'uffizi da stimaziun;
+c) * a l'uffizi per la valitaziun d'immobiglias;
 d)
 als uffizis dal register funsil;
 e)
@@ -519,8 +516,8 @@ collectivas che stabileschan ina dimora statistica per lur abitantas e per lur a
 Art. 37
 Furniziun da datas a la confederaziun
 1
-Resguardond las pretensiuns minimalas dal UST regla la regenza la furniziun da las
-datas davart persunas cun ina dimora statistica.
+Resguardond las pretensiuns minimalas dal UST regla la regenza la furniziun da
+las datas davart persunas cun ina dimora statistica.
 
 7. Disposiziuns finalas
 Art. 38
@@ -535,30 +532,28 @@ Art. 39
 Aboliziun dal dretg vertent
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart il domicil dals
-Svizzers dals 20 da matg 19841).
-
-1)
+Svizzers dals 20 da matg 19845).
+Art. 40
+5)
+6)
 
 10
 
+Midada dal dretg vertent6)
+
 CUL 1984, 1289
+Las midadas dal dretg vertent na vegnan betg inditgadas.
 
 171.200
-Art. 40
-
-Midada dal dretg vertent1)
-
 Art. 41
 Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 2).
+La regenza fixescha il termin da l'entrada en vigur da questa lescha7).
 
-1)
-2)
+7)
 
-Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 26 d'october 2010 per il 1. december 2010
 
 11
@@ -577,6 +572,9 @@ Conclus
 17-02-2015
 17-02-2015
 17-02-2015
+07-12-2016
+07-12-2016
+07-12-2016
 
 12
 
@@ -591,6 +589,9 @@ Entrada en vigur
 01-03-2015
 01-03-2015
 01-03-2015
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
@@ -603,6 +604,9 @@ Art. 29 al. 3
 Art. 30a
 Art. 30b
 Art. 30c
+Art. 10 al. 2, a)
+Art. 20 al. 1, a)
+Art. 23 al. 1, c)
 
 Modificaziun
 emprima versiun
@@ -615,6 +619,9 @@ aboliziun
 integraziun
 integraziun
 integraziun
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2015-012
@@ -626,6 +633,9 @@ Publicaziun en la CUL
 2015-012
 2015-012
 2015-012
+2017-034
+2017-034
+2017-034
 
 171.200
 
@@ -635,6 +645,9 @@ relasch
 titel dal relasch
 Art. 1 al. 1
 Art. 1 al. 2
+Art. 10 al. 2, a)
+Art. 20 al. 1, a)
+Art. 23 al. 1, c)
 Art. 29 al. 1
 Art. 29 al. 2
 Art. 29 al. 3
@@ -647,6 +660,9 @@ Conclus
 17-02-2015
 17-02-2015
 17-02-2015
+07-12-2016
+07-12-2016
+07-12-2016
 17-02-2015
 17-02-2015
 17-02-2015
@@ -659,6 +675,9 @@ Entrada en vigur
 01-03-2015
 01-03-2015
 01-03-2015
+01-01-2018
+01-01-2018
+01-01-2018
 01-03-2015
 01-03-2015
 01-03-2015
@@ -672,6 +691,9 @@ midada
 midada
 integraziun
 midada
+midada
+midada
+midada
 aboliziun
 aboliziun
 integraziun
@@ -682,6 +704,9 @@ Publicaziun en la CUL
 2015-012
 2015-012
 2015-012
+2017-034
+2017-034
+2017-034
 2015-012
 2015-012
 2015-012
