@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.332"
 title: "Verordnung zum Schutze des Landschaftsbildes am Albispass"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128193/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22863"
 format: "pdf"
 ---
@@ -37,9 +37,9 @@ Feld und Garten nötigen Vorkehrungen ausgenommen.
 Natur- und Heimatschutzes erhaltungswürdigen Objektes zu befürchten ist.
 § 4. Das Bewilligungsgesuch ist mit den nötigen Unterlagen (bei
 Bauten unter Beilage eines Situationsplanes, der Grundriss- und Fassadenpläne sowie eines Beschriebes der für die äussere Gestaltung zur
-Verwendung kommenden Materialien und Farben) dem Gemeinderat
+Verwendung kommenden Materialien und Farben) dem Gemeinde-
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 1
 
@@ -47,8 +47,9 @@ Verwendung kommenden Materialien und Farben) dem Gemeinderat
 
 V zum Schutze des Landschaftsbildes am Albispass
 
-der Gemeinde, in deren Gebiet das fragliche Grundstück liegt, einzureichen, der es mit seinem Gutachten an die Direktion der öffentlichen
-Bauten weiterleitet.
+vorstand6 der Gemeinde, in deren Gebiet das fragliche Grundstück
+liegt, einzureichen, der es mit seinem Gutachten an die Direktion der
+öffentlichen Bauten weiterleitet.
 § 5. Die geplanten Massnahmen dürfen erst in Angriff genommen werden, wenn die schriftliche Zustimmung der Direktion der
 öffentlichen Bauten vorliegt.
 § 6. Gesetze oder Verordnungen des Bundes, des Kantons oder
@@ -106,9 +107,11 @@ LS 230.
 1998.
 5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 807; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
+6 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 2
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 3
 
