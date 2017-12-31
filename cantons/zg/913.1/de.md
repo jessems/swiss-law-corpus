@@ -3,80 +3,51 @@ jurisdiction: "ZG"
 number: "913.1"
 title: "Kantonsratsbeschluss betreffend Vergabe von Innovationspreisen im Wirtschaftsbereich"
 lang: "de"
-version: "2000-05-01"
-source: "https://www.lexfind.ch/tolv/108513/de"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/913.1/versions/1749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20441"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 913.1
 
-Kantonsratsbeschluss betreffend Vergabe von
-Innovationspreisen im Wirtschaftsbereich
-Vom 23. März 2000 (Stand 1. Mai 2000)
+Kantonsratsbeschluss betreffend Vergabe von Innovationspreisen im Wirtschaftsbereich
+
+Vom 23. März 2000 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1),
+
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
+
 beschliesst:
-§ 1
-Innovationspreise
-1
-Der Regierungsrat kann an Unternehmen, Einzelpersonen und Organisationen Innovationspreise bis maximal Fr. 50 000.– pro Jahr vergeben für
-volkswirtschaftlich, sozial oder ökologisch sinnvolle Modelle zur Schaffung
-neuer oder Erhaltung bestehender Arbeitsplätze im Kanton Zug
-2
-Der Regierungsrat setzt geeignete Fachjurien unter dem Vorsitz des Volkswirtschaftsdirektors ein und legt die Preissummen fest.
-§ 2
-Inkrafttreten
-1
-Dieser Beschluss tritt am 1. Mai 2000 in Kraft.
 
-1)
+###### § 1 Innovationspreise
 
-BGS 111.1
+<sup>1</sup> Der Regierungsrat kann an Unternehmen, Einzelpersonen und Organisationen Innovationspreise bis maximal Fr. 50 000.– pro Jahr vergeben für volkswirtschaftlich, sozial oder ökologisch sinnvolle Modelle zur Schaffung neuer oder Erhaltung bestehender Arbeitsplätze im Kanton Zug
+
+<sup>2</sup> Der Regierungsrat setzt geeignete Fachjurien unter dem Vorsitz des Volkswirtschaftsdirektors ein und legt die Preissummen fest.[^2] \*
+
+###### § 2 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Mai 2000 in Kraft.
 
 GS 26, 587
 
-1
+# Änderungstabelle - Nach Beschluss
 
-913.1
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 23.03.2000 | 01.05.2000 | Erlass | Erstfassung | GS 26, 587 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 1 Abs. 2 | geändert | GS 2017/075 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-23.03.2000
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.03.2000 | 01.05.2000 | Erstfassung | GS 26, 587 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 1 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
-Inkrafttreten
-01.05.2000
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 26, 587
-
-913.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-23.03.2000
-
-Inkrafttreten
-01.05.2000
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 26, 587
-
-3
+[^1]: BGS 111.1
+[^2]: Delegation an die Volkswirtschaftsdirektion für die Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 6 Abs. 1 Ziff. 21 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
