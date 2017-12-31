@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20171201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesverwaltungsgericht
 173.320.1
 
 (VGR)
-Vom 17. April 2008 (Stand am 1. Dezember 2017)
+Vom 17. April 2008 (Stand am 1. Januar 2018)
 
 Das Bundesverwaltungsgericht (BVGer),
 gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom
@@ -602,10 +602,7 @@ Art. 17
 1 Bei Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Verwal-
 
 tungskommission fallen, unterzeichnen der Präsident oder die Präsidentin des Bundesverwaltungsgerichts und der Generalsekretär oder die Generalsekretärin gemeinsam.
-2 Bei Geschäften, die in die Zuständigkeit der Präsidentenkonferenz fallen, unter-
 
-zeichnen der oder die Vorsitzende und der Generalsekretär oder die Generalsekretärin gemeinsam, bei Vernehmlassungen der oder die Vorsitzende und der Präsident
-oder die Präsidentin des Bundesverwaltungsgerichts gemeinsam.
 8
 9
 10
@@ -621,6 +618,9 @@ SR 172.327.1
 
 Eidgenössische richterliche Behörden
 
+2 Bei Geschäften, die in die Zuständigkeit der Präsidentenkonferenz fallen, unter-
+
+zeichnen der oder die Vorsitzende und der Generalsekretär oder die Generalsekretärin gemeinsam.11
 3 Bei Geschäften, die in die alleinige Zuständigkeit des Präsidenten oder der Präsi-
 
 dentin des Bundesverwaltungsgerichts fallen, unterzeichnet dieser oder diese allein.
@@ -635,7 +635,7 @@ Art. 18
 
 Zahl und Zusammensetzung
 
-1 Das Bundesverwaltungsgericht besteht aus sechs Abteilungen.11
+1 Das Bundesverwaltungsgericht besteht aus sechs Abteilungen.12
 2 Die Abteilungen setzen sich aus den ihnen vom Gesamtgericht zugeteilten Rich-
 
 tern und Richterinnen zusammen.
@@ -664,24 +664,27 @@ Vakanzen
 Bei Vakanzen entscheidet das Bundesverwaltungsgericht vor der Ausschreibung
 durch die Gerichtskommission, ob die frei gewordene Richterstelle durch eine
 interne Umteilung besetzt wird. Das Verfahren richtet sich nach Artikel 19.
-Art. 21
-
-Organisation
-
-Soweit die Aufgaben und die Organisation nicht durch das VGG oder dieses Geschäftsreglement festgelegt sind, organisieren sich die Abteilungen selbst.
 
 11
+12
 
 10
 
+Fassung gemäss Ziff. I des Beschlusses des BVGer vom 12. Dez. 2017, in Kraft seit
+1. Jan. 2018 (AS 2018 3).
 Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
 1. Juli 2016 (AS 2016 1373).
 
 Geschäftsreglement für das BVGer
 
-Art. 2212
+Art. 21
 
 173.320.1
+
+Organisation
+
+Soweit die Aufgaben und die Organisation nicht durch das VGG oder dieses Geschäftsreglement festgelegt sind, organisieren sich die Abteilungen selbst.
+Art. 2213
 
 Vereinigte Abteilungen
 
@@ -707,7 +710,7 @@ einer Richtlinie.
 
 6 Die Abteilungen IV, V und VI regeln das Verfahren der vereinigten Abteilungen
 
-IV, V und VI. In diesem Verfahren findet Absatz 1 keine Anwendung.13
+IV, V und VI. In diesem Verfahren findet Absatz 1 keine Anwendung.14
 Art. 23
 
 Zuständigkeiten
@@ -715,25 +718,25 @@ Zuständigkeiten
 1 Die erste Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen
 
 Infrastruktur, Umwelt, Abgaben und Personal haben, sowie Verfahren aufgrund des
-Nachrichtendienstgesetzes vom 25. September 201514. Sie übt zudem die Aufsicht
+Nachrichtendienstgesetzes vom 25. September 201515. Sie übt zudem die Aufsicht
 über die Geschäftsführung der Schätzungskommissionen und ihrer Präsidenten oder
-Präsidentinnen aus.15
+Präsidentinnen aus.16
 2 Die zweite Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Berei-
 
 chen Wirtschaft, Wettbewerb und Bildung haben.
 3 Die dritte Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen
 
-Sozialversicherungen und Gesundheit haben.16
+Sozialversicherungen und Gesundheit haben.17
 4 Die vierte und die fünfte Abteilung behandeln Geschäfte, die ihren Schwerpunkt
 
-im Bereich des Asylrechts haben.17
+im Bereich des Asylrechts haben.18
 
-12
 13
 14
 15
 16
 17
+18
 
 Fassung gemäss Ziff. I des Beschlusses des BVGer vom 18. März 2014, in Kraft seit
 1. April 2014 (AS 2014 695).
@@ -755,8 +758,8 @@ Eidgenössische richterliche Behörden
 
 5 Die sechste Abteilung behandelt Geschäfte, die ihren Schwerpunkt im Bereich des
 
-Ausländer- und Bürgerrechts haben.18
-6 Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.19
+Ausländer- und Bürgerrechts haben.19
+6 Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.20
 
 Art. 24
 
@@ -799,8 +802,8 @@ stellvertretende Kammerpräsidentin bestimmen.
 4 Für den Kammervorsitz gilt die gleiche Amtszeitbeschränkung wie für das Abtei-
 
 lungspräsidium (Art. 20 Abs. 3 VGG). Bei einer Wahl vom Kammer- ins Abteilungspräsidium wird die bisherige Amtsdauer als Kammerpräsident oder Kammerpräsidentin nicht angerechnet.
-18
 19
+20
 
 12
 
@@ -979,7 +982,7 @@ c.
 soweit notwendig einem oder zwei weiteren Mitgliedern der Abteilung. Diese sind gemäss Artikel 31 Absatz 3 zu bestimmen, sofern nicht der Abteilungspräsident oder die Abteilungspräsidentin gemäss Abteilungsreglement
 als weiteres Mitglied mitwirkt.
 
-3bis Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.20
+3bis Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.21
 4 Die Abteilungen regeln, ob und in welcher Form den Parteien die Zusammen-
 
 setzung des Spruchkörpers bekannt gegeben wird.
@@ -1002,7 +1005,7 @@ sie zum Spruchkörper gehört. In den übrigen Fällen liegt die Leitung beim In
 
 den Parteien sofort mit.
 
-20
+21
 
 Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit
 1. Dez. 2017 (AS 2017 5767).
@@ -1069,17 +1072,17 @@ Art. 38
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Geschäftsreglement vom 11. Dezember 200621 für das Bundesverwaltungs-
+1 Das Geschäftsreglement vom 11. Dezember 200622 für das Bundesverwaltungs-
 
 gericht wird aufgehoben.
-2 …22
+2 …23
 
 Art. 39
 
 Übergangsbestimmung zu Artikel 19
 
 Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember
-200223 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
+200224 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
 Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
 Art. 40
 
@@ -1094,17 +1097,17 @@ Art. 41
 1 Auf hängige Verfahren ist das neue Recht anwendbar.
 2 Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 13
 
-des Geschäftsreglements vom 11. Dezember 200624 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+des Geschäftsreglements vom 11. Dezember 200625 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
 Art. 42
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 
-21
 22
 23
 24
+25
 
 [AS 2006 5287]
 Die Änderung kann unter AS 2008 2189 konsultiert werden.
@@ -1117,7 +1120,7 @@ SR 171.10
 
 Eidgenössische richterliche Behörden
 
-Anhang25
+Anhang26
 (Art. 23 Abs. 6)
 
 Geschäftsverteilung
@@ -1127,7 +1130,7 @@ Erste Abteilung
 
 Der ersten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 
-25
+26
 
 18
 
@@ -1529,7 +1532,7 @@ finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehör
 
 –
 
-Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 201426;
+Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 201427;
 
 –
 
@@ -1538,7 +1541,7 @@ am Flughafen (Ausländerrecht);
 
 –
 
-Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 199727 über
+Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 199728 über
 Massnahmen zur Wahrung der inneren Sicherheit;
 
 –
@@ -1555,8 +1558,8 @@ Amts- oder Rechtshilfe, soweit sie Geschäfte der sechsten Abteilung betrifft.
 
 3 Der sechsten Abteilung können weitere asylrechtliche Geschäfte zugeteilt werden.
 
-26
 27
+28
 
 SR 195.1
 SR 120

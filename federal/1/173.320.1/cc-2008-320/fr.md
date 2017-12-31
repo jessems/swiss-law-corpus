@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20171201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal administratif fédéral
 173.320.1
 
 (RTAF)
-du 17 avril 2008 (Etat le 1er décembre 2017)
+du 17 avril 2008 (Etat le 1er janvier 2018)
 
 Le Tribunal administratif fédéral,
 vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral
@@ -626,8 +626,7 @@ Art. 17
 ve, le président du tribunal et le secrétaire général signent collectivement.
 2 Pour les affaires ressortissant à la Conférence des présidents, celui qui la préside et
 
-le secrétaire général signent collectivement. Les avis sur les projets d’actes normatifs sont signés par le président de la Conférence des présidents et le président du
-tribunal.
+le secrétaire général signent collectivement.11
 3 Pour les affaires ressortissant exclusivement au président du tribunal, le président
 
 signe seul.
@@ -645,7 +644,7 @@ Art. 18
 
 Nombre et composition
 
-1 Le tribunal se compose de six cours.11
+1 Le tribunal se compose de six cours.12
 2 Les cours se composent des juges qui leur ont été attribués par la Cour plénière.
 3 Les juges sont tenus de décharger d’autres cours, lorsque la Commission admi-
 
@@ -666,8 +665,11 @@ deux ans qu’en cas de vacance ou pour de justes motifs.
 
 10
 11
+12
 
 RS 172.327.1
+Nouvelle teneur selon le ch. I de la D du TAF du 12 déc. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2018 3).
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1373).
 
@@ -689,7 +691,7 @@ Organisation
 
 Les cours s’organisent elles-mêmes, dans la mesure où les tâches et l’organisation ne
 sont pas définies par la LTAF ou le présent règlement.
-Art. 2212
+Art. 2213
 
 Cours réunies
 
@@ -710,7 +712,7 @@ n’est pas le cas, il lui appartient de trancher.
 réunies.
 6 Les Cours IV, V et VI règlent la procédure de leurs cours réunies. L’al. 1 ne
 
-s’applique pas à cette procédure.13
+s’applique pas à cette procédure.14
 Art. 23
 
 Compétences
@@ -718,21 +720,21 @@ Compétences
 1 La première cour traite les affaires concernant principalement les infrastructures,
 
 l’environnement, les redevances et le personnel, ainsi que les procédures selon la loi
-fédérale du 25 septembre 2015 sur le renseignement14. Elle exerce la surveillance de
-l’activité des commissions d’estimation et de leurs présidents.15
+fédérale du 25 septembre 2015 sur le renseignement15. Elle exerce la surveillance de
+l’activité des commissions d’estimation et de leurs présidents.16
 2 La
 
 deuxième cour traite les affaires concernant principalement l’économie, la
 concurrence et la formation.
 
 3 La troisième cour traite les affaires concernant principalement les assurances
-sociales et la santé.16
+sociales et la santé.17
 
-12
 13
 14
 15
 16
+17
 
 10
 
@@ -752,11 +754,11 @@ Tribunal administratif fédéral. R
 
 4 Les quatrième et cinquième cours traitent les affaires relevant principalement de
 
-l’asile.17
+l’asile.18
 5 La sixième cour traite les affaires concernant principalement le droit des étrangers
 
-et le droit de cité.18
-6 La répartition des affaires est détaillée dans l’annexe.19
+et le droit de cité.19
+6 La répartition des affaires est détaillée dans l’annexe.20
 
 Art. 24
 
@@ -800,9 +802,9 @@ en outre désigner un remplaçant à leur président.
 s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président
 de cour, la durée de sa précédente fonction n’est pas prise en compte.
 5 Les présidents de chambre sont compétents pour:
-17
 18
 19
+20
 
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1373).
@@ -989,7 +991,7 @@ désignés conformément à l’art. 31 al. 3, pour autant que la participation 
 président de la cour ne résulte pas du règlement de la cour.
 
 3bis Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il
-s’agit de statuer sur une question qui concerne des domaines juridiques communs.20
+s’agit de statuer sur une question qui concerne des domaines juridiques communs.21
 4 Les cours règlent si et de quelle manière s’effectue la communication aux parties
 
 de la composition du collège.
@@ -1031,7 +1033,7 @@ d’empêchement, un autre membre du collège signe.
 statué et par le greffier. En cas d’empêchement, l’arrêt est signé par un membre du
 tribunal désigné par le juge qui a statué.
 
-20
+21
 
 14
 
@@ -1072,15 +1074,15 @@ Art. 38
 
 Abrogation et modification du droit en vigueur
 
-1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral21 est abrogé.
-2 …22
+1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral22 est abrogé.
+2 …23
 
 Art. 39
 
 Disposition transitoire concernant l’art. 19
 
 L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173,
-ch. 5, de la loi du 13 décembre 2002 sur le Parlement23 (disposition transitoire
+ch. 5, de la loi du 13 décembre 2002 sur le Parlement24 (disposition transitoire
 concernant l’art. 40a) est valable jusqu’au 31 décembre 2008. Sont réservés les
 transferts au sens de l’art. 19, al. 3.
 Art. 40
@@ -1095,9 +1097,9 @@ Disposition transitoire concernant les art. 32 et 35
 
 1 Le nouveau droit est applicable aux affaires pendantes.
 
-21
 22
 23
+24
 
 [RO 2006 5287]
 La mod. peut être consultée au RO 2008 2189.
@@ -1111,7 +1113,7 @@ Autorités judiciaires fédérales
 
 2 La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règle-
 
-ment du 11 décembre 2006 du Tribunal administratif fédéral24 avant l’entrée en
+ment du 11 décembre 2006 du Tribunal administratif fédéral25 avant l’entrée en
 vigueur du présent règlement n’est pas modifiée.
 Art. 42
 
@@ -1119,7 +1121,7 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juin 2008.
 
-24
+25
 
 16
 
@@ -1128,7 +1130,7 @@ Le présent règlement entre en vigueur le 1er juin 2008.
 Tribunal administratif fédéral. R
 
 173.320.1
-Annexe25
+Annexe26
 (art. 23, al. 6)
 
 Répartition des affaires
@@ -1139,7 +1141,7 @@ Première cour
 Sont attribuées à la première cour les affaires concernant les domaines juridiques
 suivants:
 
-25
+26
 
 –
 
@@ -1522,8 +1524,8 @@ soit pas compétente.
 
 suivants:
 
-26
 27
+28
 
 20
 
@@ -1563,7 +1565,7 @@ l’étranger;
 –
 
 aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les
-Suisses de l’étranger26;
+Suisses de l’étranger27;
 
 –
 
@@ -1574,7 +1576,7 @@ l’aéroport (droit des étrangers);
 
 interdiction de se rendre dans un pays donné conformément à la loi fédérale
 du 21 mars 1997 instituant des mesures visant au maintien de la sûreté
-intérieure27;
+intérieure28;
 RS 195.1
 RS 120
 
