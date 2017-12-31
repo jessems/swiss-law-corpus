@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.230"
 title: "Verordnung zur Anerkennung der Diensttreue, Grundausbildung und Pensionierung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/99747/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant la reconnaissance de la fidélité, de
 la formation de base et les départs à la retraite
-du 08.02.2012 (état 01.01.2012)
+du 08.02.2012 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 alinéa 2 de la Constitution cantonale;
@@ -60,40 +60,32 @@ vise indifféremment l'homme ou la femme.
 1
 
 172.230
-
-b)
-c)
-
-d)
-
-e)
-
 3.
 corps de la police cantonale;
 bénéficiaires B: personnel rémunéré au mois:
-1.
-personnel enseignant des écoles cantonales;
+1. * personnel enseignant cantonal;
+c)
 bénéficiaires C:
 1.
 personnes exerçant une activité accessoire officielle, nommées
 par le Conseil d'Etat, ne consacrant pas tout leur temps de travail à cette activité;
+d)
 bénéficiaires D:
 1.
 présidents de commissions cantonales nommés par le Conseil
 d'Etat;
-bénéficiaires E:
-1.
-apprentis de l'administration cantonale, stagiaires de l'école des
-métiers (EMVS) et stagiaires de maturité professionnelle commerciale (MPC) ayant réussi leur formation.
+e) * bénéficiaires E:
+1. * apprentis de l'administration cantonale, stagiaires de l'école des
+métiers (EMVS) et stagiaires de maturité professionnelle économie (MP-E) ayant réussi leur formation.
+b)
 
 2 Bénéficiaires A
 Art. 3
 
 Détermination des jubilés
 
-A l’occasion de la 5ème, 10ème, 15ème, 20ème, 25ème 30ème, 35ème
-et 40ème année de service, les jubilaires reçoivent une reconnaissance de
-fidélité pour les années de service accomplies à l’Etat du Valais.
+A l’occasion de la 5e, 10e, 15e, 20e, 25e 30e, 35e, 40e et 45e année de service, les jubilaires reçoivent une reconnaissance de fidélité pour les années
+de service accomplies à l’Etat du Valais. *
 1
 
 Est considérée comme année de jubilé donnant droit à une reconnaissance de fidélité, l’année civile durant laquelle la personne atteint les années de service indiquées.
@@ -118,7 +110,9 @@ de l’Etat du Valais.
 172.230
 Comptent également comme années de service reconnues les années
 passées au service de la Castalie, des Institutions psychiatriques du Valais
-romand (IPVR) et du centre valaisan de pneumologie (CVP), pour la période où ces établissements faisaient partie de l’Etat du Valais.
+romand (IPVR), du centre valaisan de pneumologie (CVP) et de la HES-SO
+Valais/Wallis, pour la période où ces établissements faisaient partie de
+l’Etat du Valais. *
 2
 
 Le calcul des années de service débute le premier jour d’activité, indépendamment du taux d’activité.
@@ -173,6 +167,10 @@ Reconnaissance de la fidélité
 
 5 jours
 
+45 ans *
+
+5 jours
+
 Les jours de congés supplémentaires sont accordés en fonction du taux
 d’activité au moment du jubilé.
 2
@@ -182,18 +180,19 @@ doivent être pris avant le prochain jubilé.
 3
 
 Au mode de reconnaissance mentionné ci-dessus s’ajoute la possibilité,
-pour 10 ans, 20 ans et 30 ans de service, de choisir entre les jours de
-congés supplémentaires ou un bon d’une valeur de 800 francs. Ce bon devra être lié à une mesure de formation ou de santé en Suisse. Les termes
-"formation et santé" s’entendent au sens large.
+pour 10 ans, 20 ans, 30 ans et 40 ans de service, de choisir entre les jours
+de congés supplémentaires ou un bon d’une valeur de 800 francs. Ce bon
+devra être lié à une mesure de formation ou de santé en Suisse. Les
+termes "formation et santé" s’entendent au sens large. *
 4
-
-Le montant de 800 francs pourra être réparti et utilisé sur les deux années
-qui suivent l’ouverture du droit à la reconnaissance de la fidélité.
-5
 
 3
 
 172.230
+Le montant de 800 francs pourra être réparti et utilisé sur les deux années
+qui suivent l’ouverture du droit à la reconnaissance de la fidélité.
+5
+
 Art. 6
 
 Mode de reconnaissance lors des 25 ans de service
@@ -201,22 +200,16 @@ Mode de reconnaissance lors des 25 ans de service
 Un accent particulier est mis sur la 25ème année de service qui est considérée comme un événement marquant dans la carrière professionnelle.
 1
 
-Une cérémonie officielle en présence du Conseil d’Etat et un repas en
-commun sont organisés à cette occasion. Lors de la cérémonie, un diplôme
-est remis aux jubilaires. En plus, les jubilaires bénéficient des prestations
-suivantes:
+Les jubilaires bénéficient de 20 jours de congés supplémentaires accordés en fonction du taux d'activité au moment du jubilé. Ils sont gérés de
+manière indépendante du droit aux vacances annuel et doivent être pris
+avant le prochain jubilé. *
 2
 
-a)
-b)
-
-un jour de congé pour le jour de la cérémonie officielle (pas comptabilisé comme jour de vacances);
-20 jours de congés supplémentaires.
-
-Les jours de congé supplémentaires sont accordés en fonction du taux
-d’activité au moment du jubilé. Ils sont gérés de manière indépendante du
-droit aux vacances annuel et doivent être pris avant le prochain jubilé.
+a) * …
+b) * …
 3
+
+…*
 
 Afin de satisfaire au mieux les besoins individuels des jubilaires, une combinaison d’argent et de vacances est possible. Cependant, seules des
 tranches de cinq jours peuvent être accordées; des jours individuels sont
@@ -226,6 +219,8 @@ exclus. Les variantes suivantes sont admises:
 a)
 
 b)
+
+4
 
 si le taux d'activité est supérieur à 50 pour cent, les jubilaires peuvent
 choisir entre:
@@ -252,27 +247,38 @@ cent, les jubilaires peuvent choisir entre:
 5.
 1'500 francs.
 
-Art. 7
+172.230
+Art. 6a *
 
-Départs à la retraite
+Cérémonie officielle
 
-Lors de leur départ à la retraite, les collaborateurs bénéficient d’une reconnaissance pour les services rendus.
+Une cérémonie officielle en présence du Gouvernement est organisée
+pour les jubilaires définis dans le guide protocolaire du Conseil d'Etat et une
+collation est offerte à cette occasion.
 1
 
-4
+Art. 7
 
-172.230
-Ils reçoivent un bon de reconnaissance à choix d’une valeur de 500
-francs.
+Départs à la retraite pour raison d'âge ou de santé *
+
+Lors de leur départ à la retraite pour raison d'âge ou de santé, les collaborateurs bénéficient d’une reconnaissance pour les services rendus. *
+1
+
 2
 
-Le chef de service qui prend sa retraite reçoit une reconnaissance supplémentaire de son choix d’une valeur de 1'000 francs.
+Ils reçoivent un bon de reconnaissance d'une valeur de 500 francs. *
+
+Le chef de service qui prend sa retraite reçoit une reconnaissance supplémentaire d'une valeur de 1'000 francs. *
 3
 
 Pour la remise de la reconnaissance de fidélité, le département concerné
 organise une petite cérémonie durant laquelle les collaborateurs sont remerciés. Un repas est pris en commun. L’invitation à cette cérémonie
 émane du chef du département concerné.
 4
+
+En cas de reprise d'activité, il est tenu compte du fait que la personne a
+déjà été mise au bénéfice des prestations prévues dans le présent article. *
+5
 
 Art. 8
 
@@ -290,31 +296,36 @@ Art. 9
 
 Détermination des jubilés
 
-A l’occasion de la 5ème, 10ème, 15ème, 20ème, 25ème 30ème, 35ème
-et 40ème année de service, les jubilaires reçoivent une reconnaissance de
-fidélité pour les années de service accomplies à l’Etat du Valais.
+A l’occasion de la 5e, 10e, 15e, 20e, 25e, 30e, 35e, 40e et 45e année de service, les jubilaires reçoivent une reconnaissance de fidélité pour les années
+de service accomplies à l’Etat du Valais. *
 1
 
 Est considérée comme année de jubilé donnant droit à une reconnaissance de fidélité, l’année civile durant laquelle la personne atteint les années de service indiquées.
 2
 
+5
+
+172.230
 La reconnaissance de fidélité est accordée, en règle générale, le mois du
 jubilé.
 3
+
+Les enseignants prenant leur retraite au terme de l'année administrative
+ont droit à la reconnaissance de fidélité pour les 5, 10, 15, 20, 25, 30, 35,
+40 et 45 ans de service pour autant que la date du jubilé soit le 1 er septembre de la même année. *
+4
 
 Art. 10
 
 Calcul des années de service
 
-Sont prises en considération uniquement les années de service effectuées au sein des établissements reconnus par le département de l’éducation, de la culture et du sport.
+Sont prises en considération uniquement les années de service effectuées au sein des établissements reconnus par le département en charge
+de la formation. *
 1
 
 Le calcul des années de service débute le premier jour d’activité, indépendamment du taux d’activité.
 2
 
-5
-
-172.230
 Si les rapports de service ont été résiliés pendant une certaine période,
 les années d’interruption ne sont pas prises en considération.
 3
@@ -363,6 +374,13 @@ Reconnaissance de la fidélité
 
 500 francs
 
+45 ans *
+
+500 francs
+
+6
+
+172.230
 Le montant est accordé en fonction du taux d’activité au moment du jubilé. Si celui-ci est supérieur à 50 pour cent, le montant de la reconnaissance
 de fidélité est dû entièrement. Si la taux d’activité au moment du jubilé est
 inférieur ou égal à 50 pour cent, le montant de la reconnaissance de fidélité
@@ -376,10 +394,9 @@ Mode de reconnaissance lors des 25 ans de service.
 Un accent particulier est mis sur la 25ème année de service qui est considérée comme un événement marquant dans la carrière professionnelle.
 1
 
-Une cérémonie officielle en présence du Conseil d’Etat et un repas en
-commun sont organisés à cette occasion. Lors de la cérémonie, un diplôme
-est remis aux jubilaires.
 2
+
+…*
 
 Les jubilaires reçoivent un montant de 3'000 francs. Ce montant est accordé en fonction du taux d’activité au moment du jubilé. Si celui-ci est su périeur à 50 pour cent, le montant de la reconnaissance de fidélité est dû
 entièrement, soit 3'000 francs. Si le taux d’activité au moment du jubilé est
@@ -387,23 +404,35 @@ entièrement, soit 3'000 francs. Si le taux d’activité au moment du jubilé e
 est dû à moitié, soit 1'500 francs.
 3
 
-6
-
-172.230
-Art. 13
-
-Départ à la retraite
-
-Lors de leur départ à la retraite, les enseignants bénéficient d’une reconnaissance pour les services rendus.
+Art. 12a * Cérémonie officielle
+Une cérémonie officielle en présence du Gouvernement est organisée
+pour les jubilaires définis dans le guide protocolaire du Conseil d'Etat et une
+collation est offerte à cette occasion.
 1
 
-Ils reçoivent un bon de reconnaissance à choix d’une valeur de 500
-francs.
+Art. 13
+
+Départ à la retraite pour raison d'âge ou de santé *
+
+Lors de leur départ à la retraite pour raison d'âge ou de santé, les enseignants bénéficient d’une reconnaissance pour les services rendus. *
+1
+
 2
 
-Pour la remise de la reconnaissance de fidélité, le département de l’éducation, de la culture et du sport organise une petite cérémonie durant laquelle les enseignants sont remerciés. Un repas est pris en commun. L’invitation à cette cérémonie émane du chef de département.
+Ils reçoivent un bon de reconnaissance d'une valeur de 500 francs. *
+
+Pour la remise de la reconnaissance de fidélité, le département en charge
+de la formation organise une petite cérémonie durant laquelle les enseignants sont remerciés. Un repas est pris en commun. L'invitation à cette
+cérémonie émane du chef de département. *
 3
 
+En cas de reprise d'activité, il est tenu compte du fait que la personne a
+déjà été mise au bénéfice des prestations prévues dans le présent article. *
+4
+
+7
+
+172.230
 4 Bénéficiaires C
 Art. 14
 
@@ -439,15 +468,12 @@ l’année de service puisse être prise en compte.
 Lorsque l’activité a été interrompue, est considéré comme début de l’activité le jour de la reprise de celle-ci.
 3
 
-7
-
-172.230
 Art. 17
 
 Mode de reconnaissance
 
-Les jubilaires reçoivent un bon de reconnaissance à choix d’une valeur de
-400 francs.
+Les jubilaires reçoivent un bon de reconnaissance d'une valeur de 400
+francs. *
 1
 
 La reconnaissance de fidélité est octroyée indépendamment du taux d’activité du bénéficiaire C.
@@ -458,12 +484,14 @@ Art. 18
 Cessation d'activité
 
 Lors de la cessation de leur activité, les bénéficiaires C reçoivent un bon
-de reconnaissance à choix d’une valeur de 400 francs pour les services
-rendus à l’Etat du Valais s’ils ont exercé leurs activités au moins durant
-douze années et s’ils n’ont pas déjà reçu une reconnaissance de fidélité
-pour les 30 années de service.
+de reconnaissance d’une valeur de 400 francs pour les services rendus à
+l’Etat du Valais s’ils ont exercé leurs activités au moins durant douze années et s’ils n’ont pas déjà reçu une reconnaissance de fidélité pour les 30
+années de service. *
 1
 
+8
+
+172.230
 5 Bénéficiaires D
 Art. 19
 
@@ -478,8 +506,8 @@ Art. 20
 Cessation d'activité
 
 Lors de la cessation de leur activité, les bénéficiaires D reçoivent un bon
-de reconnaissance à choix d’une valeur de 200 francs en remerciement
-pour les services rendus à l’Etat du Valais.
+de reconnaissance d’une valeur de 200 francs en remerciement pour les
+services rendus à l’Etat du Valais. *
 1
 
 6 Bénéficiaires E
@@ -487,41 +515,41 @@ Art. 21
 
 Mode de reconnaissance
 
-Les bénéficiaires E reçoivent un bon de reconnaissance à choix d’une valeur de 200 francs lorsqu’ils ont réussi leur formation.
+Les bénéficiaires E reçoivent un bon de reconnaissance d’une valeur de
+200 francs lorsqu’ils ont réussi leur formation. *
 1
 
-8
-
-172.230
 Art. 22
 
 Prix spécial
 
 Un prix spécial de l’ordre de 400 francs est octroyé au meilleur apprenti,
-au meilleur stagiaire EMVS et au meilleur stagiaire MPC. La personne détenant la meilleure moyenne générale en dernière année est considérée
-comme meilleur apprenti ou meilleur stagiaire.
+au meilleur stagiaire EMVS et au meilleur stagiaire MP-E. La personne détenant la meilleure moyenne générale est considérée comme meilleur apprenti ou meilleur stagiaire. *
 1
 
 Art. 23
 
 Cérémonie officielle
 
-Une cérémonie officielle et un repas en commun sont organisés à la fin de
-chaque année scolaire en présence des membres du Conseil d’Etat. A
-cette occasion est remis le bon de reconnaissance aux bénéficiaires E.
+Une cérémonie officielle et une collation peuvent être organisées à la fin
+de chaque année scolaire en présence d'un membre du Conseil d’Etat. *
 1
 
-Le département des finances, des institutions et de la santé, par le service des ressources humaines, organise la cérémonie et prend en charge
-la totalité des frais y relatifs (notamment repas, bons).
+Le cas échéant, le département concerné, par le service des ressources
+humaines, organise la cérémonie et prend en charge la totalité des frais y
+relatifs (notamment repas, bons). *
 2
 
+9
+
+172.230
 Art. 24
 
 Reconnaissance du chef de service
 
 Chaque chef de service peut offrir à ses apprentis et stagiaires EMVS et
-MPC ayant achevé leur formation un signe de reconnaissance supplémentaire d’un montant maximal de 100 francs par personne, dans les limites du
-budget du service.
+MP-E ayant achevé leur formation un signe de reconnaissance supplémentaire d’un montant maximal de 100 francs par personne, dans les limites du
+budget du service. *
 1
 
 7 Répartition des tâches
@@ -529,7 +557,7 @@ Art. 25
 
 Chefs de service
 
-Les chefs de service sont chargés de vérifier la liste des jubilaires. Ils informent le service des ressources humaines au sujet d’éventuelles nonconcordances.
+Les chefs de service sont chargés de vérifier la liste des jubilaires. Ils informent le service des ressources humaines au sujet d’éventuelles nonconcordances. *
 1
 
 Art. 26
@@ -540,9 +568,6 @@ A la demande de leur supérieur, les personnes concernées par un jubilé
 ou un départ à la retraite fournissent les documents complémentaires nécessaires.
 1
 
-9
-
-172.230
 Art. 27
 
 Service des ressources humaines
@@ -567,12 +592,15 @@ liées à l’organisation des cérémonies relatives aux départs à la retrait
 collaboration avec le service des ressources humaines.
 1
 
+10
+
+172.230
 Art. 29
 
-Département de l'éducation, de la culture et du sport
+Département en charge de la formation *
 
-Le département de l’éducation, de la culture et du sport établit la liste des
-écoles pouvant bénéficier de la reconnaissance de fidélité. Il assure la gestion des années de service du personnel enseignant et détermine les jubilaires. Il transmet ces données au service des ressources humaines.
+Le département en charge de la formation établit la liste des écoles pouvant bénéficier de la reconnaissance de fidélité. Il assure la gestion des années de service du personnel enseignant et détermine les jubilaires. Il
+transmet ces données au service des ressources humaines. *
 1
 
 Art. 30
@@ -587,13 +615,9 @@ Art. 31
 
 Chancellerie d'Etat
 
-La chancellerie d’Etat est responsable de toutes les activités liées à l’organisation de la cérémonie relative au jubilaire marquant la 25ème année
-de service.
+La chancellerie d’Etat est responsable de toutes les activités liées à l’organisation de la cérémonie pour les jubilaires définis dans le guide protocolaire du Conseil d'Etat. *
 1
 
-10
-
-172.230
 8 Dispositions diverses et finales
 Art. 32
 
@@ -620,13 +644,6 @@ qui lui sont contraires, notamment les directives concernant la reconnaissance d
 
 Tableau des modifications par date de décision
 Décision
-08.02.2012
-
-12
-
-Entrée en
-vigueur
-01.01.2012
 
 Elément
 
@@ -634,12 +651,234 @@ Modification
 
 Source publication
 
+08.02.2012
+
+Entrée en
+vigueur
+01.01.2012
+
 Acte législatif
+
+BO/Abl. 7/2012
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Art. 2 al. 1, b), 1.
+Art. 2 al. 1, e)
+Art. 2 al. 1, e), 1.
+Art. 3 al. 1
+Art. 4 al. 2
+Art. 5 al. 1,
+Tableau, "45 ans"
+Art. 5 al. 4
+Art. 6 al. 2
+Art. 6 al. 2, a)
+Art. 6 al. 2, b)
+Art. 6 al. 3
+Art. 6a
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 5
+Art. 9 al. 1
+Art. 9 al. 4
+Art. 10 al. 1
+Art. 11 al. 1,
+Tableau, "45 ans"
+Art. 12 al. 2
+Art. 12a
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
+Art. 13 al. 4
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 29
+Art. 29 al. 1
+Art. 31 al. 1
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
-BO/Abl. 7/2012
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+12
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 
 172.230
 
@@ -659,10 +898,222 @@ vigueur
 Modification
 
 Source publication
+BO/Abl. 7/2012
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
-BO/Abl. 7/2012
+Art. 2 al. 1, b), 1.
+Art. 2 al. 1, e)
+Art. 2 al. 1, e), 1.
+Art. 3 al. 1
+Art. 4 al. 2
+Art. 5 al. 1,
+Tableau, "45 ans"
+Art. 5 al. 4
+Art. 6 al. 2
+Art. 6 al. 2, a)
+Art. 6 al. 2, b)
+Art. 6 al. 3
+Art. 6a
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 5
+Art. 9 al. 1
+Art. 9 al. 4
+Art. 10 al. 1
+Art. 11 al. 1,
+Tableau, "45 ans"
+Art. 12 al. 2
+Art. 12a
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
+Art. 13 al. 4
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 29
+Art. 29 al. 1
+Art. 31 al. 1
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 
 13

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.230"
 title: "Verordnung zur Anerkennung der Diensttreue, Grundausbildung und Pensionierung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/99747/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zur Anerkennung der Diensttreue,
 Grundausbildung und Pensionierung
-vom 08.02.2012 (Stand 01.01.2012)
+vom 08.02.2012 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -54,38 +54,33 @@ Jede Bezeichnung der Person, des Statuts oder der Funktion in der vorliegenden V
 1
 
 172.230
-
-b)
-c)
-
-d)
-
-e)
-
 2.
 Verwaltungspersonal der Gerichte und der Staatsanwaltschaft,
 3.
 Kantonales Polizeikorps;
+b)
 Begünstigte B: Angestellte im Monatslohn:
-1.
-Lehrpersonal der kantonalen Schulen;
+1. * Lehrpersonal der kantonalen Schulen;
+c)
 Begünstigte C:
 1.
 Personen, welche vom Staatsrat für eine offizielle nebenamtlich
 ausgeübte Funktion ernannt sind und nicht ihre ganze Arbeitszeit dieser Tätigkeit widmen;
+d)
 Begünstigte D:
 1.
 Vom Staatsrat ernannte Präsidenten von kantonalen Kommissionen;
-Begünstigte :
-1.
-Lernende der Kantonsverwaltung, Praktikanten der Berufsfachschule (EMVS) und Praktikanten der kaufmännischen Berufsmatura (KBM), welche ihre Grundausbildung erfolgreich abgeschlossen haben.
+e) * Begünstigte E :
+1. * Lernende der Kantonsverwaltung, Praktikanten der Berufsfachschule (EMVS) und Praktikanten Berufsmaturität Wirtschaft
+(BM-W), welche ihre Grundausbildung erfolgreich abgeschlossen haben.
 
 2 Begünstigte A
 Art. 3
 
 Festlegung der Dienstjubiläen
 
-Anlässlich des 5., 10., 15., 20., 25., 30., 35., und 40. Dienstjubiläums erhält die betroffene Person eine Anerkennung für die beim Staat Wallis geleisteten Dienstjahre.
+Anlässlich des 5., 10., 15., 20., 25., 30., 35., 40., und 45. Dienstjubiläums
+erhält die betroffene Person eine Anerkennung für die beim Staat Wallis geleisteten Dienstjahre. *
 1
 
 Als Jubiläumsjahr, welches Anspruch auf eine Anerkennung der Diensttreue gibt, wird jenes Ziviljahr betrachtet, in welchem die Person die bezeichnete Anzahl Dienstjahre erreicht.
@@ -105,9 +100,7 @@ Teil des Staates Wallis waren.
 2
 
 172.230
-Es zählen auch die Dienstjahre, welche bei der Castalie, der Psychiatrischen Strukturen des Mittel- und Unterwallis (IPVR) sowie bei der Walliser
-Lungenklinik (CVP) für den Zeitraum als diese Institutionen noch Teil des
-Staates Wallis waren, geleistet wurden.
+Es zählen auch die Dienstjahre, welche bei der Castalie, der Psychiatrischen Strukturen des Mittel- und Unterwallis (IPVR), der Walliser Lungenklinik (CVP) sowie bei der HES-SO Wallis für den Zeitraum als diese Institutionen noch Teil des Staates Wallis waren, geleistet wurden. *
 2
 
 Die Berechnung der Dienstjahre beginnt am ersten Tag der Aufnahme der
@@ -160,6 +153,10 @@ Anerkennung der Diensttreue
 
 5 Tage
 
+45 Jahre *
+
+5 Tage
+
 Die zusätzlichen arbeitsfreien Tage werden im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Jubiläums gewährt.
 2
 
@@ -167,11 +164,10 @@ Sie werden unabhängig vom jährlichen Ferienanspruch verwaltet und
 müssen vor dem nächsten Jubiläum bezogen werden.
 3
 
-Es besteht die Möglichkeit, beim 10, 20 und 30 jährigen Dienstjubiläum
-anstelle der zusätzlichen arbeitsfreien Tage, einen Gutschein im Wert von
-800 Franken ausstellen zu lassen. Dieser Gutschein muss im Zusammenhang mit einer Massnahme im Bereich Ausbildung oder Gesundheit
+Es besteht die Möglichkeit, beim 10, 20, 30 und 40 jährigen Dienstjubiläum anstelle der zusätzlichen arbeitsfreien Tage, einen Gutschein im Wert
+von 800 Franken ausstellen zu lassen. Dieser Gutschein muss im Zusammenhang mit einer Massnahme im Bereich Ausbildung oder Gesundheit
 stehen. Die Begriffe "Ausbildung und Gesundheit" verstehen sich in einem
-erweiterten Sinne.
+erweiterten Sinne. *
 4
 
 3
@@ -187,20 +183,16 @@ Form der Anerkennung bei 25 Dienstjahren
 Ein besonderes Augenmerk wird auf das 25-jährige Dienstjubiläum gerichtet, welches als besonderes Ereignis in einer beruflichen Laufbahn angesehen wird.
 1
 
-Zu diesem Anlass werden eine offizielle Feier in Anwesenheit des Staatsrates und ein gemeinsames Essen organisiert. Bei dieser Feier wird den
-Jubilaren eine Urkunde überreicht. Zudem erhält der Jubilar folgende Leistungen:
+Die Jubilare erhalten 20 zusätzliche arbeitsfreie Tage, die im Verhältnis
+zum Beschäftigungsgrad zum Zeitpunkt des Jubiläums gewährt werden.
+Sie werden unabhängig vom jährlichen Ferienanspruch verwaltet und müssen vor dem nächsten Dienstjubiläum bezogen werden. *
 2
 
-a)
-b)
-
-einen arbeitsfreien Tag für den Tag der offiziellen Feier (nicht als Urlaubstage gezählt);
-20 zusätzliche arbeitsfreie Tage.
-
-Die zusätzlichen arbeitsfreien Tage werden im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Jubiläums gewährt. Sie werden unabhängig
-vom jährlichen Ferienanspruch verwaltet und müssen vor dem nächsten
-Dienstjubiläum bezogen werden.
+a) * …
+b) * …
 3
+
+…*
 
 Um den Bedürfnissen der begünstigten Personen besser gerecht werden
 zu können, bestehen die Wahlmöglichkeiten zwischen einem Geldbetrag
@@ -236,25 +228,29 @@ Begünstigten wählen zwischen:
 10 zusätzliche arbeitsfreie Tage und 750 Franken, oder
 4.
 5 zusätzliche arbeitsfreie Tage und 1'125 Franken, oder
+5.
+1'500 Franken.
 
 172.230
-5.
+Art. 6a *
 
-1'500 Franken.
+Offizielle Feier
+
+Eine offizielle Feier in Anwesenheit des Staatsrates und eine kleine Zwischenmahlzeit werden für die gemäss im protokollarischen Leitfaden aufgeführten Jubilare organisiert.
+1
 
 Art. 7
 
-Pensionierung
+Alters- und gesundheitsbezogene Pensionierung *
 
-Bei ihrer Pensionierung kommen die Mitarbeitenden in den Genuss einer
-Anerkennung für die geleisteten Dienste.
+Bei ihrer Pensionierung infolge Alter oder Gesundheit kommen die Mitarbeitenden in den Genuss einer Anerkennung für die geleisteten Dienste. *
 1
 
 2
 
-Sie erhalten einen Gutschein nach Wahl im Wert von 500 Franken.
+Sie erhalten einen Gutschein im Wert von 500 Franken. *
 
-Der Dienstchef der in den Ruhestand tritt, erhält eine zusätzliche Anerkennung seiner Wahl im Wert von 1'000 Franken.
+Der Dienstchef der in den Ruhestand tritt, erhält eine zusätzliche Anerkennung im Wert von 1'000 Franken. *
 3
 
 Für die Übergabe der gewählten Anerkennung organisiert das betroffene
@@ -262,6 +258,10 @@ Departement eine kleine Feier, anlässlich derer ein gemeinsames Essen
 eingenommen wird und die in den Ruhestand tretenden Mitarbeitenden
 gewürdigt werden. Die Einladung zu dieser Feier wird durch den entsprechenden Departementsvorsteher vorgenommen.
 4
+
+Bei Wiederaufnahme der Tätigkeit wird der Tatsache Rechnung getragen,
+dass dem Mitarbeitenden bereits die in diesem Artikel vorgesehenen Leistungen gewährt wurden. *
+5
 
 Art. 8
 
@@ -278,25 +278,30 @@ Art. 9
 
 Festlegung der Dienstjubiläen
 
-Anlässlich des 5., 10., 15., 20., 25., 30., 35., und 40. Dienstjubiläums erhält die betroffene Person eine Anerkennung der Diensttreue für die beim
-Staat Wallis geleisteten Dienstjahre.
+Anlässlich des 5., 10., 15., 20., 25., 30., 35., 40. und 45. Dienstjubiläums
+erhält die betroffene Person eine Anerkennung der Diensttreue für die beim
+Staat Wallis geleisteten Dienstjahre. *
 1
 
+5
+
+172.230
 Als Jubiläumsjahr, welches Anspruch auf eine Anerkennung der Diensttreue gibt, wird jenes Ziviljahr betrachtet, in welchem die Person die bezeichnete Anzahl Dienstjahre erreicht.
 2
 
 Die Anerkennung der Diensttreue wird in der Regel im Monat des Dienstjubiläums gewährt.
 3
 
-5
+Das Lehrpersonal, das am Ende des Verwaltungsjahres in den Ruhestand
+tritt, hat Anspruch auf Anerkennung für das 5., 10., 15., 20., 25., 30., 35.,
+40., 45. Dienstjahr, insofern das Jubiläumsdatum der 1. September desselben Jahres ist. *
+4
 
-172.230
 Art. 10
 
 Berechnung der Dienstjahre
 
-Angerechnet werden ausschliesslich die Dienstjahre, welche in einer Anstalt, anerkennt durch das Departement für Erziehung, Kultur und Sport,
-geleistet wurden.
+Angerechnet werden ausschliesslich die Dienstjahre, welche in einer Anstalt, anerkennt durch das Bildungsdepartement geleistet wurden. *
 1
 
 Die Berechnung der Dienstjahre beginnt mit dem ersten Tag der Aufnahme der Tätigkeit beim Staat Wallis, unabhängig vom Beschäftigungsgrad.
@@ -349,6 +354,13 @@ Fr. 500
 
 Fr. 500
 
+45 Jahre *
+
+Fr. 500
+
+6
+
+172.230
 Der Betrag wird im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des
 Dienstjubiläums gewährt. Wenn dieser höher als 50 Prozent ist, wird der
 gesamte Betrag der Anerkennung der Diensttreue zugesprochen. Wenn
@@ -363,12 +375,9 @@ Form der Anerkennung bei 25 Dienstjahren
 Ein besonderes Augenmerk wird auf das 25-jährige Dienstjubiläum gerichtet, welches als besonderes Ereignis in einer beruflichen Laufbahn angesehen wird.
 1
 
-6
-
-172.230
-Zu diesem Anlass werden eine offizielle Feier in Anwesenheit des Staatsrates und ein gemeinsames Essen organisiert. Bei dieser Feier wird den
-Jubilaren eine Urkunde überreicht.
 2
+
+…*
 
 Die Jubilaren erhalten einen Betrag von 3'000 Franken. Der Betrag wird
 im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Dienstjubiläums
@@ -378,22 +387,33 @@ dieser 50 Prozent oder tiefer ist, so wird der Betrag der Anerkennung der
 Diensttreue zur Hälfte zugesprochen, d.h. 1'500 Franken.
 3
 
+Art. 12a * Offizielle Feier
+Eine offizielle Feier in Anwesenheit des Staatsrates und eine kleine Zwischenmahlzeit werden für die gemäss im protokollarischen Leitfaden aufgeführten Jubilare organisiert.
+1
+
 Art. 13
 
-Pensionierung
+Alters- und gesundheitsbezogene Pensionierung *
 
-Bei ihrer Pensionierung kommen die betroffenen Lehrpersonen in den Genuss einer Anerkennung für die geleisteten Dienste.
+Bei ihrer Pensionierung infolge Alter oder Gesundheit kommen die betroffenen Lehrpersonen in den Genuss einer Anerkennung für die geleisteten
+Dienste. *
 1
 
 2
 
-Sie erhalten einen Gutschein nach Wahl im Wert von 500 Franken.
+Sie erhalten einen Gutschein im Wert von 500 Franken. *
 
-Für die Übergabe der gewählten Anerkennung organisiert das Departement für Erziehung, Kultur und Sport eine kleine Feier, anlässlich derer ein
-gemeinsames Essen eingenommen wird und die Lehrpersonen gewürdigt
-werden. Die Einladung zu dieser Feier wird durch den Departementsvorsteher vorgenommen.
+Für die Übergabe der gewählten Anerkennung organisiert das Bildungsdepartement eine kleine Feier, anlässlich derer ein gemeinsames Essen eingenommen wird und die Lehrpersonen gewürdigt werden. Die Einladung zu
+dieser Feier wird durch den Departementsvorsteher vorgenommen. *
 3
 
+Bei Wiederaufnahme der Tätigkeit wird der Tatsache Rechnung getragen,
+dass dem Mitarbeitenden bereits die in diesem Artikel vorgesehenen Leistungen gewährt wurden. *
+4
+
+7
+
+172.230
 4 Begünstigte C
 Art. 14
 
@@ -416,9 +436,6 @@ der Diensttreue gibt, wird jenes Ziviljahr betrachtet, in welchem die Person
 die bezeichnete Anzahl Dienstjahre erreicht.
 2
 
-7
-
-172.230
 Art. 16
 
 Berechnung der Dienstjahre
@@ -434,11 +451,11 @@ Falls die Beschäftigung unterbrochen wurde, gilt der Tag der Wiederaufnahme der
 3
 
 Art. 17
+1
 
 Form der Anerkennung
 
-Die Jubilaren erhalten einen Gutschein nach Wahl im Wert von 400 Franken.
-1
+Die Jubilaren erhalten einen Gutschein im Wert von 400 Franken. *
 
 Die erwähnte Anerkennung der Diensttreue wird unabhängig vom Beschäftigungsgrad gewährt.
 2
@@ -447,10 +464,15 @@ Art. 18
 
 Austritt
 
-Nach Beendigung ihrer Tätigkeit erhalten die Begünstigten C einen Gutschein nach Wahl im Wert von 400 Franken für die dem Staat Wallis erwiesenen Dienste, falls sie ihre Tätigkeit während mindestens 12 Jahren ausgeübt haben und falls sie nicht bereits eine Anerkennung der Diensttreue
-für 30 Dienstjahre erhalten haben.
+Nach Beendigung ihrer Tätigkeit erhalten die Begünstigten C einen Gutschein im Wert von 400 Franken für die dem Staat Wallis erwiesenen
+Dienste, falls sie ihre Tätigkeit während mindestens 12 Jahren ausgeübt
+haben und falls sie nicht bereits eine Anerkennung der Diensttreue für 30
+Dienstjahre erhalten haben. *
 1
 
+8
+
+172.230
 5 Begünstigte D
 Art. 19
 
@@ -465,21 +487,17 @@ Art. 20
 
 Austritt
 
-Bei ihrem Austritt erhalten die Begünstigten D einen Gutschein nach Wahl
-im Wert von 200 Franken als Zeichen der Anerkennung für die dem Staat
-Wallis erwiesenen Dienste.
+Bei ihrem Austritt erhalten die Begünstigten D einen Gutschein im Wert
+von 200 Franken als Zeichen der Anerkennung für die dem Staat Wallis erwiesenen Dienste. *
 1
 
-8
-
-172.230
 6 Begünstigte E
 Art. 21
 
 Form der Anerkennung
 
-Die Begünstigten E erhalten einen Gutschein nach Wahl im Wert von 200
-Franken wenn sie ihre Ausbildung erfolgreich abgeschlossen haben.
+Die Begünstigten E erhalten einen Gutschein im Wert von 200 Franken
+wenn sie ihre Ausbildung erfolgreich abgeschlossen haben. *
 1
 
 Art. 22
@@ -488,31 +506,29 @@ Ausserordentliche Anerkennung
 
 Eine ausserordentliche Anerkennung in der Höhe von 400 Franken wird
 an den besten Lernenden, den besten EMVS-Praktikanten sowie an den
-besten KBM-Praktikanten verliehen. Die Person mit dem besten Gesamtdurchschnitt im letzten Ausbildungsjahr gilt als bester Lernender oder Praktikant.
+besten BM-W Praktikanten verliehen. Die Person mit dem besten Gesamtdurchschnitt gilt als bester Lernender oder Praktikant. *
 1
 
 Art. 23
 
 Offizielle Feier
 
-Eine offizielle Feier und ein gemeinsames Essen in Anwesenheit des
-Staatsrates werden zum Abschluss jedes Schuljahres organisiert. Anlässlich dieser Feier wird den Begünstigten E, welche die Ausbildung erfolgreich
-abgeschlossen haben, ihre gewählte Anerkennung übergeben.
+Am Ende eines Schuljahres kann in Anwesenheit eines Staatsratsmitgliedes eine offizielle Feier und eine kleine Zwischenmahlzeit organisiert werden. *
 1
 
-Das Departement für Finanzen, Institutionen und Gesundheit, durch die
-Dienststelle für Personalmanagement, organisiert die Feier und übernimmt
-sämtliche anfallenden Kosten (insbesondere Mahlzeiten, Gutscheine).
+Gegebenfalls organisiert das zuständige Departement, durch die Dienststelle für Personalmanagement, die Feier und übernimmt sämtliche anfallenden Kosten (insbesondere Mahlzeiten, Gutscheine). *
 2
 
+9
+
+172.230
 Art. 24
 
 Anerkennung vom Dienstchef
 
-Jeder Dienstchef kann seinen Lernenden und Praktikanten (EMVS /
-KBM), welche ihre Ausbildung erfolgreich absolviert haben ein zusätzliches
+Jeder Dienstchef kann seinen Lernenden und Praktikanten (EMVS / BMW), welche ihre Ausbildung erfolgreich absolviert haben ein zusätzliches
 Geschenk überreichen, welches den Wert von 100 Franken/Person nicht
-übersteigen darf, im Rahmen des Budgets der Dienststelle.
+übersteigen darf, im Rahmen des Budgets der Dienststelle. *
 1
 
 7 Aufgabenaufteilung
@@ -520,13 +536,10 @@ Art. 25
 
 Dienstchefs
 
-Die Dienstchefs sind verantwortlich die Liste der Jubilaren zu kontrollieren
-und die Dienststelle für Personalmanagement bei Unstimmigkeiten zu informieren.
+Die Dienstchefs sind verantwortlich die Liste der Jubilare zu kontrollieren
+und die Dienststelle für Personalmanagement bei Unstimmigkeiten zu informieren. *
 1
 
-9
-
-172.230
 Art. 26
 
 Berechtigte
@@ -557,14 +570,16 @@ Die Departemente sind für alle Tätigkeiten im Zusammenhang mit der Organisatio
 Dienststelle für Personalmanagement.
 1
 
+10
+
+172.230
 Art. 29
 
-Departement für Erziehung, Kultur und Sport
+Bildungsdepartement *
 
-Das Departement für Erziehung, Kultur und Sport erstellt die Liste der
-Schulen, die in den Genuss der Anerkennung der Diensttreue gelangen. Es
-stellt die Verwaltung der Dienstjahre des Lehrkörpers sicher und bestimmt
-die Jubilare. Es leitet diese Angaben an die Dienststelle für Personalmana gement weiter.
+Das Bildungsdepartement erstellt die Liste der Schulen, die in den Ge nuss der Anerkennung der Diensttreue gelangen. Es stellt die Verwaltung
+der Dienstjahre des Lehrkörpers sicher und bestimmt die Jubilare. Es leitet
+diese Angaben an die Dienststelle für Personalmanagement weiter. *
 1
 
 Art. 30
@@ -580,12 +595,10 @@ Art. 31
 
 Staatskanzlei
 
-Die Staatskanzlei ist für alle Tätigkeiten im Zusammenhang mit der Organisation der Feierlichkeiten zum 25. Dienstjubiläum zuständig.
+Die Staatskanzlei ist zuständig für alle Tätigkeiten im Zusammenhang mit
+der Organisation der Feierlichkeiten für die Jubilare, die im protokollarischen Leitfaden des Staatsrates festgelegt sind. *
 1
 
-10
-
-172.230
 8 Verschiedene Bestimmungen und Schlussbestimmungen
 Art. 32
 
@@ -614,37 +627,457 @@ August 2009.
 Änderungstabelle - Nach Beschluss
 Beschluss
 08.02.2012
-
-12
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
 
 Inkrafttreten
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+12
 
 Element
 Erlass
+Art. 2 Abs. 1, b), 1.
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, e), 1.
+Art. 3 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 1,
+Tabelle, "45 Jahre"
+Art. 5 Abs. 4
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a)
+Art. 6 Abs. 2, b)
+Art. 6 Abs. 3
+Art. 6a
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 5
+Art. 9 Abs. 1
+Art. 9 Abs. 4
+Art. 10 Abs. 1
+Art. 11 Abs. 1,
+Tabelle, "45 Jahre"
+Art. 12 Abs. 2
+Art. 12a
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 24 Abs. 1
+Art. 25 Abs. 1
+Art. 29
+Art. 29 Abs. 1
+Art. 31 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 7/2012
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 
 172.230
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, b), 1.
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, e), 1.
+Art. 3 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 1,
+Tabelle, "45 Jahre"
+Art. 5 Abs. 4
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a)
+Art. 6 Abs. 2, b)
+Art. 6 Abs. 3
+Art. 6a
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 5
+Art. 9 Abs. 1
+Art. 9 Abs. 4
+Art. 10 Abs. 1
+Art. 11 Abs. 1,
+Tabelle, "45 Jahre"
+Art. 12 Abs. 2
+Art. 12a
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 24 Abs. 1
+Art. 25 Abs. 1
+Art. 29
+Art. 29 Abs. 1
+Art. 31 Abs. 1
 
 Beschluss
 08.02.2012
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
 
 Inkrafttreten
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 7/2012
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 
 13
