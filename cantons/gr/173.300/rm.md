@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "rm"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/50912/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50917/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la dretgira
 administrativa (ODA)
-dals 05-12-2008 (versiun dals 01-05-2013)
+dals 05-12-2008 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 14 LOG1)
 relaschada da la dretgira administrativa ils 5 da december 2008
@@ -182,8 +182,7 @@ g)
 taxas da cura e taxas per promover il turissem;
 h)
 expropriaziun;
-i)
-stimaziun uffiziala;
+i) * valitaziun uffiziala;
 j)
 agid en cas da catastrofas, pumpiers, protecziun civila.
 Art. 7
@@ -476,15 +475,15 @@ En enclegientscha cun il departament cumpetent po la dretgira administrativa
 incumbensar tscherts posts da servetsch da l'administraziun chantunala cun
 activitads che na tutgan betg a ses sectur central, sco:
 a)
-l'incasso da las taxas da dretgira 3);
+l'incasso da las taxas da dretgira 1);
 b)
-las dumondas dal dretg dal persunal ed ils fatgs da salari 4);
+las dumondas dal dretg dal persunal ed ils fatgs da salari 2);
 c)
-la delegaziun da la responsabladad per la EED5);
+la delegaziun da la responsabladad per la EED3);
 d)
-il quità da las localitads da dretgira (mantegniment, nettegiament) 6);
+il quità da las localitads da dretgira (mantegniment, nettegiament) 4);
 e) * l'incasso da pretensiuns da restituziun nunpajadas concernent la giurisdicziun
-gratuita7).
+gratuita5).
 2
 Ensemen cun ils posts da servetsch regla la dretgira administrativa l'indemnisaziun
 da lur custs.
@@ -512,11 +511,11 @@ Per secturs spezials po la presidenta u il president er surdar ad in'actuara u a
 actuar l'autorisaziun da suttascriver ensemen cun ina collavuratura u cun in
 collavuratur da la chanzlia.
 
+1)
+2)
 3)
 4)
 5)
-6)
-7)
 
 8
 
@@ -561,6 +560,7 @@ Conclus
 09-04-2013
 09-04-2013
 09-04-2013
+26-09-2017
 
 10
 
@@ -574,6 +574,7 @@ Entrada en vigur
 01-05-2013
 01-05-2013
 01-05-2013
+01-01-2018
 
 Element
 relasch
@@ -585,6 +586,7 @@ Art. 17 al. 1, j)
 Art. 17 al. 2
 Art. 20 al. 1
 Art. 26 al. 1, e)
+Art. 6 al. 1, i)
 
 Modificaziun
 emprima versiun
@@ -596,15 +598,17 @@ midada
 integraziun
 midada
 integraziun
+midada
 
 Publicaziun en la CUL
--
+2017-035
 
 173.300
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 6 al. 1, i)
 Art. 12 al. 1, a)
 Art. 13
 Art. 14
@@ -616,6 +620,7 @@ Art. 26 al. 1, e)
 
 Conclus
 05-12-2008
+26-09-2017
 09-04-2013
 09-04-2013
 09-04-2013
@@ -627,6 +632,7 @@ Conclus
 
 Entrada en vigur
 01-01-2009
+01-01-2018
 01-05-2013
 01-05-2013
 01-05-2013
@@ -638,6 +644,7 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+midada
 aboliziun
 aboliziun
 aboliziun
@@ -648,6 +655,7 @@ midada
 integraziun
 
 Publicaziun en la CUL
+2017-035
 -
 
 11
