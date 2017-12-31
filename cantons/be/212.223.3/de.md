@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.3"
 title: "Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/133281/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23744"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht (GebR
 BBSA)
-vom 20.08.2014 (Stand 01.01.2017)
+vom 20.08.2014 (Stand 01.01.2018)
 
 Der Aufsichtsrat der Bernischen BVG- und Stiftungsaufsicht,
 gestützt auf Artikel 7 Absatz 2 Buchstabe c des Gesetzes vom 17. März 2014
@@ -270,6 +270,24 @@ Franken. *
 
 212.223.3
 
+3.5 Vergütung eines Gebührenüberschusses *
+Art. 11a *
+1
+Übersteigt der Gebührenertrag den Gesamtaufwand der BBSA in einem Geschäftsjahr nach der allfälligen Äufnung bzw. teilweisen Auflösung des Reservefonds nach Artikel 17 BBSAG um mehr als fünf Prozent, vergütet die BBSA
+den Beaufsichtigten mindestens den fünf Prozent übersteigenden Prozentanteil
+des Gebührenüberschusses.
+2
+
+Beträgt der Gebührenüberschuss nach Absatz 1 fünf Prozent oder weniger,
+kann die BBSA ihn den Beaufsichtigten ganz oder teilweise vergüten.
+3
+
+Der zu verteilende Gebührenüberschuss wird den Beaufsichtigten proportional zu den erhobenen Grundgebühren vergütet.
+4
+
+Die BBSA bringt die Vergütung des Gebührenüberschusses in der nächsten
+Rechnung der jährlichen Grundgebühr in Abzug.
+
 4 Oberaufsichtsabgabe
 Art. 12
 1
@@ -294,6 +312,11 @@ Aufhebung eines Erlasses
 1
 Das Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht vom 21.
 Oktober 2011 (BSG 212.223.3) wird aufgehoben.
+
+212.223.3
+
+6
+
 Art. 15
 Inkrafttreten
 1
@@ -308,20 +331,13 @@ Art. A1-1
 
 1.
 
-Tarife für alle beaufsichtigten Institutionen
-1.1 1. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente): CHF
-100
-
-212.223.3
-
 2.
 
 3.
 
-4.
-
-6
-
+Tarife für alle beaufsichtigten Institutionen
+1.1 1. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente): CHF
+100
 1.2 2. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente) mit
 Androhung von aufsichtsrechtlichen Massnahmen: CHF 150
 Rahmentarife für Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen
@@ -341,6 +357,12 @@ CHF 200–3000
 3.4 Fusion, Aufhebung oder Gesamtliquidation: CHF 900–5000
 3.5 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
 CHF 450–3000
+
+7
+
+4.
+
+212.223.3
 3.6 Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle:
 CHF 200–1000
 Rahmentarife für Familienausgleichskassen
@@ -350,10 +372,6 @@ Rahmentarife für Familienausgleichskassen
 4.4 Fusion oder Auflösung: CHF 540–3000
 4.5 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
 CHF 450–3000
-
-7
-
-212.223.3
 
 T1 Übergangsbestimmungen der Änderung vom 15.11.2016 *
 Art. T1-1 *
@@ -376,10 +394,14 @@ Der Präsident: Gerber
 Änderungstabelle - nach Beschluss
 Beschluss
 20.08.2014
+23.08.2016
+23.08.2016
 15.11.2016
 
 Inkrafttreten
 01.01.2015
+01.01.2018
+01.01.2018
 01.01.2017
 
 15.11.2016
@@ -420,6 +442,8 @@ Inkrafttreten
 
 Element
 Erlass
+Titel 3.5
+Art. 11a
 Art. 8 Abs. 1, Tabelle, "bis
 100'000" / "CHF"
 Art. 8 Abs. 1, Tabelle, "100'001
@@ -453,10 +477,14 @@ Art. 8 Abs. 1, Tabelle,
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
 14-91
+17-052
+17-052
 16-087
 
 geändert
@@ -1213,6 +1241,8 @@ Art. 10 Abs. 1, Tabelle, "ab
 500'000'001" /
 "CHF"
 Art. 11 Abs. 1
+Titel 3.5
+Art. 11a
 Titel T1
 Art. T1-1
 
@@ -1254,17 +1284,25 @@ geändert
 16-087
 
 15.11.2016
+23.08.2016
+23.08.2016
 15.11.2016
 15.11.2016
 
 01.01.2017
+01.01.2018
+01.01.2018
 01.01.2017
 01.01.2017
 
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 16-087
+17-052
+17-052
 16-087
 16-087
