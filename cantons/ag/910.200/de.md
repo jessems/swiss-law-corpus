@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/1761/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/2504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz des Kantons Aargau
 
 (LwG AG)
 
-Vom 13.12.2011 (Stand 01.08.2013)
+Vom 13.12.2011 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -398,6 +398,10 @@ beschliesst:
 
 <sup>2</sup> Für landwirtschaftliche Grundstücke gilt der Erwerbspreis als übersetzt, wenn er die Preise für vergleichbare Objekte in der betreffenden Gegend im Mittel der letzten fünf Jahre um mehr als 5 % übersteigt. Im Fall einer mit dem Erwerb erzielbaren Nutzungsverbesserung, namentlich hinsichtlich Arrondierung des Betriebs oder von Grundstücken, kann sich dieser Prozentsatz auf maximal 15 % erhöhen.
 
+###### § 47a \* Zerstückelung
+
+<sup>1</sup> Landwirtschaftliche Grundstücke mit Ausnahme von Rebgrundstücken dürfen nicht in Teilstücke unter 36 Aren aufgeteilt werden.
+
 ###### § 48 Ausführungsbestimmungen
 
 <sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen zu den Bundesgesetzen über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^7] sowie über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985[^8] durch Verordnung.
@@ -515,6 +519,7 @@ Schmid
 | 05.06.2012 | 01.08.2013 | § 33 Abs. 4 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 33 Abs. 5 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 33 Abs. 6 | eingefügt | 2013/1-09 |
+| 27.06.2017 | 01.01.2018 | § 47a | eingefügt | 2017/9-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -528,6 +533,7 @@ Schmid
 | § 33 Abs. 4 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 33 Abs. 5 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 33 Abs. 6 | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 47a | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-09 |
 | § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 59 Abs. 1<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 60 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
