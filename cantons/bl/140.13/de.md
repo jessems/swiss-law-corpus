@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.13"
 title: "Verordnung über die Aktenführung"
 lang: "de"
-version: "2003-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.13/versions/314/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.13/versions/2087/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3194"
 format: "lexwork"
 ---
@@ -13,9 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Aktenführung
 
-Vom 17.12.2002 (Stand 01.01.2003)
+Vom 17.12.2002 (Stand 01.01.2018)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 34 Absatz 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) vom 6. Juni 1983[^1] beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
+
+beschliesst:
 
 ###### § 1 Geltungsbereich
 
@@ -101,11 +105,13 @@ GS 34.0778
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 17.12.2002 | 01.01.2003 | Erlass | Erstfassung | GS 34.0778 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.12.2002 | 01.01.2003 | Erstfassung | GS 34.0778 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 
-[^1]: GS 28.436, SGS 140
+[^1]: GS 2017.083, SGS 140
