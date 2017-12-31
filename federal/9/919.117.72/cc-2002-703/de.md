@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. Januar 2016)
+vom 30. Oktober 2002 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -397,7 +397,7 @@ wendet werden.
 6
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5581).
 Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft vom 1. Jan. 2012
@@ -436,318 +436,18 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 Vollzug des Landwirtschaftsgesetzes
 
 Anhang 111
-(Art. 10)
-
-A.
-
-…
-
-B.
-1.
-
-Branchenorganisation Milch
-Geltungsbereich
-
-1.1
-
-Die Bestimmungen über die Standardverträge (Milchkaufverträge) in den
-Ziffern 3–6 gelten für Milchproduzentinnen, Milchproduzenten, Milchhändler und Milchverwerter, die Nichtmitglieder der Branchenorganisation Milch
-(BO Milch) sind.
-
-1.2
-
-Die Bestimmungen über die Segmentierung des Milchmarktes in den Ziffern
-7–10 und 12 gelten für Milchhändler und Milchverwerter, die Nichtmitglieder der BO Milch sind.
-
-1.3
-
-Die Bestimmungen über Milchkaufverträge und die Segmentierung des
-Milchmarktes gelten für die Nichtmitglieder nur soweit, wie sie von der BO
-Milch für ihre Mitglieder umgesetzt werden.
-
-2.
-
-Begriffe
-a.
-
-Milchhändler: natürliche oder juristische Personen sowie Personengesellschaften, die Milch zukaufen und wieder verkaufen;
-
-b.
-
-Milchverwerter: Milchverwerter nach Artikel 4 der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199812.
-
-3.
-
-Milchkaufverträge
-
-3.1
-
-Milchproduzentinnen und Milchproduzenten sowie Milchverwerter und
-Milchhändler müssen beim Kauf und Verkauf von Milch einen schriftlichen
-Milchkaufvertrag für die Dauer von mindestens einem Jahr abschliessen. Es
-kann vereinbart werden, dass sich der Vertrag nach Ablauf der Vertragsdauer automatisch ein- oder mehrmals um ein Jahr verlängert. Der Vertrag
-muss:
-a. eine Vereinbarung über Milchmenge und Milchpreise enthalten;
-b. festlegen, an welchem Tag des auf die Milcheinlieferung folgenden
-Monats das Milchgeld spätestens zu bezahlen ist; und
-c. die Milchmenge nach ihrem Verwendungszweck in die folgenden Segmente unterteilen:
 
 11
-
-12
 
 8
 
-Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
-23. Mai 2012 (AS 2012 3471), vom 7. Juni 2013 (AS 2013 1759), vom 23. Okt. 2013
-(AS 2013 4025), Ziff. I der V des WBF vom 21. Mai 2014 (AS 2014 1713) und Ziff. I der
-V vom 11. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5819).
-SR 910.91
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 7179).
 
 V über die Branchen- und Produzentenorganisationen
 
-3.2
-
 919.117.72
-
-Segment
-
-Milch zur Verwendung für:
-
-A
-
-– Milchprodukte mit hoher Wertschöpfung (geschützt oder gestützt)
-
-B
-
-– Milchprodukte mit eingeschränkter Wertschöpfung bzw. höherem Konkurrenzdruck (ungeschützt und ungestützt, einschliesslich verkäste Industriemilch für den Export)
-
-C
-
-– Regulierprodukte bzw. Abräumprodukte ohne Beihilfe
-
-Die Einteilung der einzelnen Milchprodukte in das A-, B- oder C-Segment
-erfolgt gemäss der nachfolgenden Tabelle:
-Segment
-
-Milch zur Verwendung für:
-
-A
-
-Milchprodukte mit hoher Wertschöpfung (geschützt oder gestützt)
-– Konsummilch, Konsumrahm
-– Butter für Detailhandel Inland und Lebensmittelindustrie
-– Milchpulver und Konzentrat für Lebensmittelindustrie
-– verkäste silofreie Milch
-– verkäste Industriemilch Inland
-– Joghurt Inland
-– andere Frischprodukte Inland und Export mit Rohstoffpreisausgleich
-
-B
-
-Milchprodukte mit eingeschränkter Wertschöpfung bzw. höherem
-Konkurrenzdruck (ungeschützt und ungestützt)
-– Quark
-– Joghurt Export
-– Milchmischgetränke Inland
-– Magermilchpulver Export
-– Milchproteine
-– andere Frischmilchprodukte Export ohne Rohstoffpreisausgleich
-– verkäste Industriemilch Export
-
-9
-
-919.117.72
-
-Vollzug des Landwirtschaftsgesetzes
-
-Segment
-
-Milch zur Verwendung für:
-
-C
-
-Regulierprodukte bzw. Abräumprodukte ohne Beihilfe
-– Butter und Magermilchpulver Export
-– Vollmilchpulver Export
-– Rahm Export
-– Milch (mehr als 3,0 Prozent Fett) Export
-– Rahm für Butterexport
-
-4.
-
-Statuten oder Reglemente
-
-4.1
-
-Auf den Abschluss eines schriftlichen Vertrags kann verzichtet werden,
-wenn sich die übrigen Anforderungen nach Ziffer 3.1 aus Statuten oder Reglementen einer Vertragspartei ergeben.
-
-4.2
-
-Die Statuten oder Reglemente müssen betreffend die Ziffer 3.1 die minimale
-einjährige Milchliefer- bzw. Milchabnahmepflicht auch bei einem Austritt
-oder Ausschluss aus der Organisation garantieren, sofern beiden Parteien die
-Einhaltung der Pflichten auch nach dem Austritt oder Ausschluss weiterhin
-zugemutet werden kann.
-
-5.
-
-Informationspflichten
-
-5.1
-
-Der Milchverwerter muss den Milchverkäufer auf Anfrage darüber informieren, in welchen Segmenten und zu welchen Produkten seine gelieferte Milch
-verarbeitet wurde.
-
-5.2
-
-Er muss seine Milchverkäufer auf Anfrage darüber informieren, in welchen
-Segmenten und zu welchen Produkten die gesamte von ihnen allen gelieferte
-Milch verarbeitet wurde.
-
-5.3
-
-Der Milchverkäufer muss den Milchkäufer auf Anfrage darüber informieren,
-wie viel Milch er je Segment an die verschiedenen Milchkäufer geliefert hat.
-
-6.
-
-Umsetzung
-Die Bestimmungen über Milchkaufverträge müssen bei neuen Verträgen
-umgehend und bei bestehenden Verträgen auf den nächstmöglichen Kündigungstermin umgesetzt werden.
-
-7.
-
-Milchgeldabrechnungen
-In den Milchgeldabrechnungen müssen die Milchmengen und die Preise
-einzeln je Segment ausgewiesen werden.
-
-8.
-
-Meldepflicht betreffend Segmentierung
-
-8.1
-
-Der TSM Treuhand GmbH (TSM) sind monatlich die nachfolgenden Daten
-zu melden:
-a. die Milcheinkäufe in den einzelnen Segmenten je Milchverkäufer;
-
-10
-
-V über die Branchen- und Produzentenorganisationen
-
-b.
-c.
-
-919.117.72
-
-die Milchverkäufe in den einzelnen Segmenten je Milchkäufer; und
-die mit Milch aus dem B- und dem C-Segment hergestellten und exportierten Milchprodukte nach der von der BO Milch vorgegebenen Struktur.
-
-8.2
-
-Die gestützt auf Artikel 43 Absatz 1 LwG erhobenen Daten können von der
-TSM für die Plausibilisierung der Meldungen nach Ziffer 8.1 und für die Berechnung der Milchfett- und Milchproteinbilanz nach Ziffer 9.3 verwendet
-werden.
-
-8.3
-
-Der TSM sind, auf deren Verlangen hin, zu Kontrollzwecken die Verkaufsund Exportbelege für die im B- und C-Segment hergestellten und exportierten Milchprodukte zuzustellen.
-
-9.
-
-Kontrolle Mengenkongruenz
-
-9.1
-
-Die TSM überprüft unmittelbar nach Abschluss der Periode vom 1. Januar
-bis 31. Dezember für jeden Milchhändler und Milchverwerter, ob die im Bund C-Segment zugekauften Milchmengen mit den im B- und C-Segment
-verkauften Milchmengen respektive mit den im B- und C-Segment hergestellten und exportierten Milchprodukten übereineinstimmen.
-
-9.2
-
-Über die Periode vom 1. Januar bis 31. Dezember darf die Abweichung
-zwischen eingekaufter und verkaufter respektive verarbeiteter und exportierter B- und C-Milch je Segment maximal 5 Prozent der im jeweiligen Segment eingekauften Milchmenge betragen.
-
-9.3
-
-Die Kontrolle erfolgt, falls keine Milchprodukte hergestellt wurden, auf
-Basis eines Milchmengenvergleiches. Bei der Herstellung von Milchprodukten im B-Segment wird zur Kontrolle eine Milchproteinbilanz (in Kilogramm) und bei der Herstellung von Milchprodukten im C-Segment eine
-Milchfett- und Milchproteinbilanz (in Kilogramm) berechnet.
-
-9.4
-
-Die TSM orientiert die BO Milch, wenn über die Periode vom 1. Januar bis
-31. Dezember Abweichungen von mehr als 5 Prozent je Segment vorliegen
-oder berechtigte Zweifel bezüglich der Korrektheit der Datenmeldungen bestehen. Sie übermittelt der BO Milch die entsprechenden Daten.
-
-10.
-
-Kontrolle Milchkaufverträge und Milchgeldabrechnungen
-Der BO Milch sind, auf deren Verlangen hin, folgende Unterlagen zu Kontrollzwecken zuzustellen:
-a. die abgeschlossenen Milchkaufverträge;
-b. die Milchgeldabrechnungen.
-
-11.
-
-Weitergabe von aggregierten Daten
-Die TSM übermittelt der BO Milch monatlich die nachfolgenden, aggregierte Daten, die nach Ziffer 8.1 gemeldet werden müssen:
-a. die Summe der Milcheinkäufe je Segment;
-b. die Summe der Milchverkäufe je Segment;
-
-11
-
-919.117.72
-c.
-
-Vollzug des Landwirtschaftsgesetzes
-
-die Summe der mit Milch aus dem B- und C-Segment hergestellten und
-exportierten Milchprodukte.
-
-12.
-
-Sanktionssystem
-
-12.1
-
-Werden Mängel in der Umsetzung der Bestimmungen in den Ziffern 7–9
-festgestellt, müssen die Mängel innerhalb von 30 Tagen behoben werden.
-Liegt ein Verschulden des Milchhändlers oder Milchverwerters vor, ist ein
-Betrag von 2000 Franken geschuldet.
-
-12.2
-
-Sofern die Mängel innert der gesetzten Frist nicht oder ungenügend behoben
-werden, wird erneut eine Frist von maximal 30 Tagen zur Behebung gewährt. Zudem kann zum Betrag nach Ziffer 12.1 ein Betrag von maximal
-10 000 Franken erhoben werden.
-
-12.3
-
-Werden die Mängel auch in der Nachfrist nicht behoben, kann je Kilogramm
-zu viel eingekaufte oder zu wenig verkaufte Milch im B- oder C-Segment
-ein Betrag erhoben werden, der höchstens der Differenz zwischen dem Einkaufspreis und dem Richtpreis der BO Milch für das A-Segment plus
-10 Rappen entspricht.
-
-13.
-
-Vollzug
-Die BO Milch vollzieht die Bestimmungen dieses Anhangs. Sie überweist
-die eingeforderten Beträge dem Bund.
-
-14.
-
-Geltungsdauer
-Die Pflicht zur Einhaltung der Bestimmungen für Nichtmitglieder gilt bis
-zum 31. Dezember 2017.
-
-12
-
-V über die Branchen- und Produzentenorganisationen
-
-919.117.72
-Anhang 213
+Anhang 212
 (Art. 11)
 
 A. Produzentenorganisation Schweizer Milchproduzenten
@@ -785,7 +485,8 @@ Marketing der Switzerland Cheese Marketing (SCM) zugunsten von
 Schweizer Käse.
 
 3. Weitergabe von Daten
-Die TSM Treuhand GmbH übermittelt dem SMP auf Anfrage folgende Daten:
+Die Administrationsstelle nach Artikel 12 der Milchpreisstützungsverordnung vom
+25. Juni 200813 (MSV) übermittelt dem SMP auf Anfrage folgende Daten:
 a.
 
 die Adressen der Milchverwerter und der Direktvermarkter;
@@ -800,17 +501,21 @@ die Milchmengen, die die einzelnen Produzentinnen und Produzenten den
 einzelnen Milchverwertern pro Monat geliefert haben.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2017.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
+
+12
 
 13
 
 Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
 25. Febr. 2009 (AS 2009 883), vom 18. Nov. 2009 (AS 2009 5883), vom 25. Mai 2011
-(AS 2011 2417), Ziff. II der V vom 26. Okt. 2011 (AS 2011 5481), Ziff. I der V vom 23.
-Mai 2012 (AS 2012 3471), vom 23. Okt. 2013 (AS 2013 4025) und vom 11. Dez. 2015,
-in Kraft seit 1. Jan. 2016 (AS 2015 5819).
+(AS 2011 2417), Ziff. II der V vom 26. Okt. 2011 (AS 2011 5481), Ziff. I der V vom
+23. Mai 2012 (AS 2012 3471), vom 23. Okt. 2013 (AS 2013 4025), vom 11. Dez. 2015
+(AS 2015 5819) und Ziff. II vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7179).
+SR 916.350.2
 
-13
+9
 
 919.117.72
 
@@ -845,7 +550,7 @@ Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 deren Tierbestände.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2017.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2019.
 
 C. Produzentenorganisation GalloSuisse
 1. Höhe der Beiträge
@@ -870,7 +575,7 @@ Das Bundesamt übermittelt dem GalloSuisse auf Anfrage folgende Daten:
 
 14
 
-14
+10
 
 [AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
 Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
@@ -889,7 +594,7 @@ die Adressen der Importeure von Bruteiern, Küken und Junghennen sowie
 die von ihnen eingeführten Mengen.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2017.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
 
 D. Branchenorganisation Emmentaler Switzerland
 1. Höhe der Beiträge
@@ -915,8 +620,9 @@ c.
 Messen und Ausstellungen.
 
 3. Weitergabe von Daten
-Die TSM Treuhand GmbH übermittelt der ES auf Anfrage folgende Daten von
-jedem Betrieb, der Emmentaler oder «übrige Hartkäse vollfett» gemäss Produkteliste ASMB nach Buchstabe d herstellt:
+Die Administrationsstelle nach Artikel 12 MSV übermittelt der ES auf Anfrage
+folgende Daten von jedem Betrieb, der Emmentaler oder der «übrige Hartkäse
+vollfett» mit einem Laibgewicht von mehr als 70 Kilogramm herstellt:
 a.
 
 die Adressen der Hersteller und, falls vorhanden, der Affineure;
@@ -948,13 +654,112 @@ g.
 die zu «Hartkäse Schmelzrohware vollfett» mit einem Laibgewicht von
 mehr als 70 Kilogramm verarbeitete Milchmenge.
 
-15
+11
 
 919.117.72
 
 Vollzug des Landwirtschaftsgesetzes
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2017.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
 
-16
+E. Branchenorganisation Interprofession du Vacherin Fribourgeois
+1. Höhe der Beiträge
+1.1. Käsehersteller, die Nichtmitglieder sind, müssen einen Beitrag von 80 Rappen
+je Kilogramm produzierten Vacherin Fribourgeois an die «Interprofession du Vacherin Fribourgeois» (IPVF) als Branchenorganisation nach Artikel 2 Absatz 1 leisten.
+1.2. Wird der Beitrag aufgrund der zu Vacherin Fribourgeois verarbeiteten Milchmenge berechnet, so ist ein Ausbeutefaktor von 11,026 anzuwenden.
+
+2. Verwendung der Beiträge
+Der gemäss Ziffer 1 geleistete Beitrag muss für folgende Massnahmen eingesetzt
+werden:
+a.
+
+Werbung;
+
+b.
+
+Public Relations;
+
+c.
+
+Messen und Ausstellungen.
+
+3. Weitergabe von Daten
+Die Administrationsstelle nach Artikel 12 MSV übermittelt der IPVF auf Anfrage
+folgende Daten von jedem Betrieb, der Vacherin Fribourgeois oder der «übrige
+Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis 12 Kilogramm herstellt:
+a.
+
+die Adressen der Hersteller und, falls vorhanden, der Affineure;
+
+b.
+
+die hergestellte Menge Vacherin Fribourgeois (Grüngewicht) und die Anzahl Laibe;
+
+c.
+
+die zu Vacherin Fribourgeois verarbeitete Milchmenge;
+
+d.
+
+die hergestellte Menge «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis 12 Kilogramm (Grüngewicht) und die Anzahl Laibe;
+
+e.
+
+die zu «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis
+12 Kilogramm verarbeitete Milchmenge.
+
+4. Geltungsdauer
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
+
+F. Branchenverband Schweizer Reben und Weine
+1. Höhe der Beiträge
+1.1 Produzenten, die Nichtmitglieder sind, müssen pro Quadratmeter im Rebbaukataster eingetragener Fläche einen Jahresbeitrag von 0,455 Rappen an den Branchenverband Schweizer Reben und Weine (BSRW) als Branchenorganisation nach
+12
+
+V über die Branchen- und Produzentenorganisationen
+
+919.117.72
+
+Artikel 2 Absatz 1 leisten. Der Einzug des Jahresbeitrags basiert auf der im Rebbaukataster eingetragenen Fläche des dem Einzug vorangehenden Jahres.
+1.2 Einkellerer, die Nichtmitglieder sind, müssen pro Kilogramm eingekellerter
+Trauben einen Jahresbeitrag von 0,55 Rappen an den BSRW als Branchenorganisation nach Artikel 2 Absatz 1 leisten. Der Einzug des Jahresbeitrags basiert auf der
+nach Artikel 29 Absatz 6 der Weinverordnung vom 14. November 200715 eingereichten Einkellerungsmeldung des dem Einzug vorangehenden Jahres.
+1.3 Die Nichtmitglieder sind von der Beitragspflicht befreit, wenn der Kanton, eine
+Branchenorganisation oder eine kantonale Organisation bei allen Akteuren Förderbeiträge gemäss seinen eigenen Bestimmungen erhebt und die Beiträge der Nichtmitglieder selber leistet.
+1.4 Der BSRW kann die Beitragserhebung an die kantonalen oder überkantonalen
+Branchenorganisationen, die dem BSRW angeschlossen sind, delegieren. Diese
+können eine Organisation oder einen Treuhänder mit der Beitragserhebung beauftragen.
+1.5 Sofern der Jahresbeitrag nach den Ziffern 1.1 und 1.2 weniger als 10 Franken
+beträgt, wird auf die Beitragserhebung bei Nichtmitgliedern verzichtet.
+
+2. Verwendung der Beiträge
+Der gemäss Ziffer 1 geleistete Beitrag darf nur für die jährlichen Werbekampagnen
+der Jahre 2018 und 2019 zur Förderung von Schweizer Wein eingesetzt werden. Die
+nach Ablauf eines Jahres nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf die neue Rechnung vorgetragen werden.
+
+3. Weitergabe von Daten
+Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen Stellen übermitteln dem BSRW oder den kantonalen oder überkantonalen Branchenverbänden, die dem BSRW angeschlossen sind, auf Anfrage folgende Daten:
+a.
+
+die Adressen der Produzenten und Einkellerer;
+
+b.
+
+die Daten zu den Flächen und den eingekellerten Mengen pro Produzent
+bzw. pro Einkellerer.
+
+4. Geltungsdauer
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2019.
+
+15
+
+SR 916.140
+
+13
+
+919.117.72
+
+14
+
+Vollzug des Landwirtschaftsgesetzes
