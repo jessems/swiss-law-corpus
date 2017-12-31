@@ -4,8 +4,8 @@ sr: "811.113.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/832"
 title: "Ordinanza del 26 novembre 2008 concernente gli esami federali per le professioni mediche (Ordinanza sugli esami LPMed)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-832-20110101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-832-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ mediche
 811.113.3
 
 (Ordinanza sugli esami LPMed)
-del 26 novembre 2008 (Stato 1° gennaio 2011)
+del 26 novembre 2008 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 12 capoverso 3, 13 e 60 della legge del 23 giugno 20061
-sulle professioni mediche (LPMed),
+visti gli articoli 12 capoverso 3, 13, 13a e 60 della legge del 23 giugno 20061
+sulle professioni mediche (LPMed),2
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -66,37 +66,54 @@ internazionali.
 RU 2008 6007
 1
 RS 811.11
+2
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
 
 1
 
 811.113.3
-Art. 3
+Art. 33
 
-Professioni sanitarie
+Professioni mediche
 
-Contenuto dell’esame federale
+Contenuto e forma dell’esame federale
 
 1 Il contenuto dell’esame federale si fonda sugli obiettivi formativi generali e speci-
 
-fici di ogni professione secondo la LPMed e sui cataloghi svizzeri degli obiettivi
-didattici per i cicli di studio accreditati relativi alle professioni mediche universitarie2.
-2 La Commissione delle professioni mediche (MEBEKO), sezione «Formazione»,
+fici di ogni professione secondo la LPMed e sui seguenti cataloghi svizzeri degli
+obiettivi didattici per i cicli di studio accreditati relativi alle professioni mediche
+universitarie:
+a.
 
-stabilisce, su proposta delle commissioni d’esame, il contenuto dell’esame federale
-per ogni professione medica universitaria.
-Art. 4
+medicina umana: Catalogo svizzero degli obiettivi di apprendimento
+(PROFILES) del 15 marzo 20174;
 
-Forma dell’esame federale
+b.
 
-1 Il
+farmacia: Catalogo svizzero degli obiettivi di apprendimento del 23 novembre 20165;
 
-Dipartimento federale dell’interno (DFI) disciplina, dopo aver consultato la
-MEBEKO, sezione «Formazione», i principi e i dettagli delle diverse forme di
-esame.
+c.
 
-2 La MEBEKO, sezione «Formazione», stabilisce, su proposta delle commissioni
+odontoiatria: Catalogo svizzero degli obiettivi di apprendimento del
+29 aprile 20086;
 
-d’esame, le forme d’esame per ogni professione medica universitaria.
+d.
+
+chiropratica: Catalogo svizzero degli obiettivi di apprendimento del
+26 giugno 20087;
+
+e.
+
+veterinaria: Catalogo svizzero degli obiettivi di apprendimento del
+29 maggio 20088.
+
+2 Il
+
+Dipartimento federale dell’interno (DFI) stabilisce, dopo aver consultato la
+Commissione delle professioni mediche (MEBEKO), sezione «Formazione», i
+principi e i dettagli delle diverse forme di esame.
+Art. 49
 Art. 5
 
 Struttura e valutazione
@@ -108,13 +125,64 @@ includere prove parziali.
 3 L’esame federale è superato se ogni prova è stata valutata con la menzione «supe-
 
 rato».
-4 Nell’ambito di una prova, le prestazioni fornite nelle prove parziali possono com-
+3
+4
 
-pensarsi reciprocamente. La MEBEKO, sezione «Formazione», stabilisce le modalità di compensazione.
-5 La MEBEKO, sezione «Formazione», stabilisce per ogni prova e su proposta della
-commissione d’esame le condizioni che i candidati devono soddisfare affinché le
-prove siano considerate superate. A tale scopo tiene conto degli obiettivi e dei contenuti didattici. Le condizioni saranno mantenute costanti mediante un’adeguata
-procedura.
+5
+
+6
+
+7
+
+8
+
+9
+
+2
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe >
+Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung
+in Humanmedizin (solo in ted. e franc.)
+www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe >
+Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung
+in Pharmazie (solo in ted. e franc.)
+www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe >
+Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung
+in Zahnmedizin (solo in ted. e franc.)
+www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe >
+Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung
+in Chiropraktik (solo in ted. e franc.
+www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe >
+Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung
+in Veterinärmedizin (solo in ted. e franc.)
+Abrogato dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+
+O sugli esami LPMed
+
+811.113.3
+
+4 Nell’ambito di una singola prova, le prestazioni fornite nelle prove parziali posso-
+
+no compensarsi reciprocamente.10
+5 ...11
+
+Art. 5a12
+
+Disposizioni e direttive della Commissione delle professioni
+mediche
+
+Per ciascuna professione medica universitaria la MEBEKO, sezione «Formazione»,
+emana su proposta della corrispondente commissione d’esame:
+a.
+
+disposizioni concernenti il contenuto, la forma, la data nonché la correzione
+e la valutazione dell’esame federale; e
+
+b.
+
+direttive sui dettagli per lo svolgimento dell’esame federale.
 
 Art. 6
 
@@ -123,11 +191,6 @@ Esame federale per i titolari di diplomi conseguiti all’estero
 1 Se non riconosce un diploma conseguito all’estero ed esige dal titolare di superare
 
 l’esame federale, la MEBEKO, sezione «Formazione», stabilisce:
-
-2
-
-2
-
 a.
 
 le condizioni d’ammissione all’esame federale; e
@@ -135,16 +198,6 @@ le condizioni d’ammissione all’esame federale; e
 b.
 
 se il titolare deve sostenere l’esame federale completo o parti di esso.
-
-Catalogo degli obiettivi didattici in medicina umana del 18 giu. 2008.
-Catalogo degli obiettivi didattici in farmacia del 25 giu. 2008.
-Catalogo degli obiettivi didattici in odontoiatria del 29 apr. 2008.
-Catalogo degli obiettivi didattici in chiropratica del 26 giu. 2008.
-Catalogo degli obiettivi didattici in veterinaria del 29 mag. 2008.
-
-Ordinanza sugli esami LPMed
-
-811.113.3
 
 2 A tale scopo essa tiene conto della carriera e dell’esperienza professionale del
 
@@ -170,6 +223,21 @@ federale in collaborazione con le istituzioni di formazione delle professioni me
 universitarie. In tal modo esse rappresentano gli interessi della Confederazione.
 4 Le commissioni d’esame hanno i seguenti compiti:
 
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+Abrogato dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+
+3
+
+811.113.3
+
+Professioni mediche
+
 a.
 
 elaborano, all’indirizzo della MEBEKO, sezione «Formazione», una proposta riguardante il contenuto, la forma, la data e la valutazione dell’esame
@@ -180,13 +248,10 @@ b.
 preparano l’esame federale in collaborazione con la MEBEKO, sezione
 «Formazione»;
 
-c.3 designano le persone che garantiscono lo svolgimento dell’esame federale
+c.13 designano le persone che garantiscono lo svolgimento dell’esame federale
 nelle sedi d’esame (responsabili di sede);
-d.
-
-designano i membri che consigliano i candidati nelle questioni relative
-all’esame federale;
-
+d.14 propongono alla MEBEKO, sezione «Formazione», misure di adeguamento
+secondo l’articolo 12a capoverso 2;
 e.
 
 propongono alla MEBEKO, sezione «Formazione», direttive per lo svolgimento dell’esame federale;
@@ -196,10 +261,7 @@ f.
 propongono alla MEBEKO, sezione «Formazione», i nomi di esaminatori
 per la nomina;
 
-g.
-
-formulano i principi per la consulenza dei candidati agli esami federali.
-
+g.15 ...
 Art. 8
 
 Presidenti delle commissioni d’esame
@@ -208,19 +270,8 @@ Presidenti delle commissioni d’esame
 
 a.
 
-3
-
 coordinano la preparazione, lo svolgimento e la valutazione degli esami
 federali con la MEBEKO, sezione «Formazione», e le istituzioni di formazione;
-
-Nuovo testo giusa il n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5425).
-
-3
-
-811.113.3
-
-Professioni sanitarie
 
 b.
 
@@ -236,16 +287,7 @@ d.
 
 istruiscono i responsabili di sede in merito ai loro compiti;
 
-e.
-
-istruiscono i membri che consigliano i candidati nelle questioni relative
-all’esame federale;
-
-f.
-
-determinano, d’intesa con la MEBEKO, sezione «Formazione», i mezzi
-ausiliari ammessi durante l’esame;
-
+e. e f.16...
 g.
 
 comunicano i risultati degli esami federali.
@@ -258,11 +300,27 @@ Responsabili di sede
 
 1 I responsabili di sede hanno i seguenti compiti:
 
-a.
+13
+14
+15
+16
 
-organizzano, d’intesa con le istituzioni di formazione e il segretariato della
-MEBEKO, sezione «Formazione», gli esami federali nella sede d’esame;
+4
 
+Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5425).
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+Abrogata dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+Abrogate dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+
+O sugli esami LPMed
+
+811.113.3
+
+a.17 organizzano, d’intesa con le istituzioni di formazione, la commissione
+d’esame e il segretariato della MEBEKO, sezione «Formazione», gli esami
+federali nella sede d’esame;
 b.
 
 compilano, sulla base della lista dei candidati ammessi, la convocazione
@@ -303,13 +361,8 @@ b.
 i liberi professionisti.
 
 4 Gli esaminatori possono esercitare la loro funzione sino alla fine dell’anno in cui
+
 compiono 70 anni. In seguito sono stralciati dall’elenco degli esaminatori autorizzati.
-
-4
-
-Ordinanza sugli esami LPMed
-
-811.113.3
 
 Sezione 2: Ordinamento dell’esame
 Art. 11
@@ -330,10 +383,88 @@ Iscrizione
 
 sezione «Formazione» della MEBEKO entro la data ufficiale di chiusura delle
 iscrizioni.
+17
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+
+5
+
+811.113.3
+
+Professioni mediche
+
 2 Prima dell’inizio di ogni anno accademico, la MEBEKO, sezione «Formazione»,
 
-pubblica la data ufficiale di chiusura delle iscrizioni nella tabella delle scadenze.
+pubblica la data di chiusura delle iscrizioni in Internet.18
+Art. 12a19
+
+Compensazione degli svantaggi subiti da disabili
+
+1 Le persone disabili possono presentare alla MEBEKO, sezione «Formazione», una
+
+domanda per la compensazione degli svantaggi. Nelle proprie direttive di cui
+all’articolo 5a lettera b, la MEBEKO definisce i dettagli della procedura di presentazione della domanda.
+2 Su proposta della commissione d’esame, la MEBEKO, sezione «Formazione»,
+
+definisce le misure di adeguamento idonee per compensare gli svantaggi derivanti
+dalla disabilità. Le misure di adeguamento non possono costituire una riduzione dei
+requisiti d’esame e devono poter essere realizzate con un onere proporzionato.
+Art. 12b20
+
+Sede d’esame
+
+1 In linea di principio il candidato deve sostenere l’esame federale presso la sede in
+
+cui ha concluso gli studi.
+2 Se, per motivi organizzativi, non tutti i candidati possono sostenere l’esame presso
+
+tale sede, la commissione d’esame, previa intesa con il segretariato della MEBEKO,
+sezione «Formazione», può ordinare che l’esame sia sostenuto in un’altra sede con
+la stessa lingua d’esame.
+3 Nelle sue disposizioni di cui all’articolo 5a lettera a, la MEBEKO stabilisce:
+
+a.
+
+i criteri secondo i quali è modificata la sede d’esame;
+
+b.
+
+la procedura secondo la quale sono decisi i candidati interessati dalla modifica; e
+
+c.
+
+il termine entro il quale i candidati interessati devono essere informati sul
+cambio di sede.
+
+Art. 12c21
+
+Lingua d’esame
+
+1 La lingua d’esame è per principio la lingua ufficiale della sede d’esame scelta.
+2 Sono concesse eccezioni, su richiesta tempestiva del candidato, se sono utilizzati
+
+questionari identici.
+3 Se le sedi d’esame sono bilingue è possibile scegliere la lingua d’esame.
+
+18
+19
+20
+21
+
+6
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+
+O sugli esami LPMed
+
 Art. 13
+
+811.113.3
 
 Ammissione
 
@@ -343,8 +474,8 @@ mazione», i nominativi delle persone che hanno concluso il corrispondente ciclo
 studio accreditato.
 2 I candidati che, conformemente all’articolo 12 capoverso 2 LPMed, intendono
 
-presentarsi all’esame federale di chiropratici devono dimostrare alla MEBEKO, al
-più tardi un mese prima dell’inizio dell’esame:
+presentarsi all’esame federale di chiropratici devono dimostrare, contestualmente
+all’iscrizione di cui all’articolo 12 capoverso 2 della presente ordinanza:22
 a.
 
 di aver ottenuto 60 punti di credito formativo frequentando un ciclo di studio
@@ -359,7 +490,7 @@ di aver concluso un ciclo di studio secondo l’articolo 12 capoverso 2 lettera 
 federale.
 4 Chi si iscrive oltre il termine ufficiale non è ammesso all’esame federale, salvo se
 
-può far valere motivi seri quali una malattia o un infortunio.4
+può far valere motivi seri quali una malattia o un infortunio.23
 Art. 14
 
 Elenco dei candidati ammessi all’esame
@@ -373,16 +504,6 @@ Ritiro dell’iscrizione
 1 Un candidato iscritto può ritirare la propria iscrizione prima dell’inizio dell’esame
 
 mediante comunicazione scritta alla MEBEKO, sezione «Formazione».
-4
-
-Introdotto dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-
-5
-
-811.113.3
-
-Professioni sanitarie
-
 2 Chi ritira la propria iscrizione è tenuto a versare la tassa d’iscrizione.
 3 Chi ritira la propria iscrizione dopo aver ricevuto la decisione d’ammissione è
 
@@ -401,6 +522,19 @@ infortunio.
 2 Il candidato comunica senza indugio al responsabile di sede la rinuncia a presen-
 
 tarsi all’esame o l’interruzione di una prova. Deve presentare o inviare spontaneamente i giustificativi, quali un certificato medico.
+22
+23
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+
+7
+
+811.113.3
+
+Professioni mediche
+
 3 I responsabili di sede decidono se i motivi addotti sono validi e lo notificano al
 segretariato della sezione «Formazione» della MEBEKO.
 4 Se i motivi addotti per la rinuncia o l’interruzione sono validi, il candidato può
@@ -434,13 +568,7 @@ successiva.
 2 Vanno ripetute unicamente le prove valutate come «non superate».
 3 In caso d’insuccesso, l’esame federale può essere ripetuto due volte.
 
-6
-
-Ordinanza sugli esami LPMed
-
 Art. 19
-
-811.113.3
 
 Esclusione definitiva
 
@@ -455,10 +583,9 @@ Comunicazione dei risultati dell’esame
 presidente della commissione d’esame comunica al candidato il risultato
 dell’esame mediante una decisione formale.
 
-2I
+2 I nomi dei candidati che hanno superato l’esame federale sono pubblicati in Inter-
 
-nomi dei candidati che hanno superato l’esame federale sono pubblicati in
-Internet e in un’altra forma appropriata.
+net e in un’altra forma appropriata.
 Art. 21
 
 Conservazione dei documenti d’esame
@@ -470,12 +597,18 @@ risultati.
 2 In caso di ricorso, i documenti sono conservati finché la decisione su ricorso è
 
 passata in giudicato.
+8
+
+O sugli esami LPMed
+
 Art. 22
+
+811.113.3
 
 Diplomi
 
 Il candidato che ha superato l’esame federale riceve un diploma federale un corrispondente attestato (tessera plastificata).
-Art. 23
+Art. 2324
 
 Sanzioni
 
@@ -484,14 +617,17 @@ Sanzioni
 risulta che il candidato ha ottenuto indebitamente l’ammissione fornendo indicazioni
 false o incomplete. Può dichiarare che l’esame federale non è stato superato se il
 candidato ha influenzato l’esito dell’esame con mezzi illeciti.
-2 I responsabili di sede possono escludere dall’esame federale un candidato che,
+2 I responsabili di sede possono allontanare dalla singola prova interessata un candi-
 
-durante il medesimo, si comporta in modo sconveniente o cerca di influenzare l’esito
-con mezzi illeciti; essi ne informano il presidente della commissione d’esame e la
-MEBEKO, sezione «Formazione».
-3 Secondo la gravità della colpa del candidato, la MEBEKO, sezione «Formazione»,
+dato che, durante l’esame federale, si comporta in modo sconveniente o cerca di
+influenzare l’esito con mezzi illeciti.
+3 I responsabili di sede comunicano alla MEBEKO, sezione «Formazione», tutti gli
 
-dichiara l’esame federale «non superato».
+eventi di cui al capoverso 2, indipendentemente dal fatto che abbiano allontanato il
+candidato in questione dalla singola prova interessata.
+4 Secondo la gravità della colpa del candidato, la MEBEKO, sezione «Formazione»,
+
+può dichiarare l’esame federale «non superato».
 
 Capitolo 3: Trattamento dei dati
 Art. 24
@@ -505,11 +641,6 @@ dati concernenti i candidati:
 a.
 
 il cognome, il nome o i nomi, il cognome precedente o i cognomi precedenti;
-7
-
-811.113.3
-
-Professioni sanitarie
 
 b.
 
@@ -530,7 +661,7 @@ il numero di assicurato AVS;
 f.
 
 un numero d’identificazione per le persone appartenenti alle professioni
-mediche (GLN5);
+mediche (GLN25);
 
 g.
 
@@ -541,6 +672,19 @@ h.
 i risultati dell’esame.
 
 2 La banca dati contiene inoltre:
+
+24
+25
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+GLN è l’acronimo di Global Location Number.
+
+9
+
+811.113.3
+
+Professioni mediche
 
 a.
 
@@ -555,7 +699,7 @@ c.
 
 una statistica relativa all’esame federale.
 
-Art. 25
+Art. 2526
 
 Comunicazione dei dati
 
@@ -564,15 +708,15 @@ Comunicazione dei dati
 della sanità pubblica (UFSP) tutti i dati riguardanti i candidati che hanno superato
 l’esame federale conformemente all’articolo 24 capoverso 1 lettere a–g, affinché
 siano riportati nel registro delle professioni mediche.
-2 Essa comunica al segretariato dell’incaricato del Consiglio federale per il Servizio
+2 Su richiesta, essa comunica al segretariato dell’incaricato del Consiglio federale
 
-sanitario coordinato il cognome, il nome, l’indirizzo e la data di nascita dei candidati
-che hanno superato l’esame federale di medicina umana, odontoiatria, chiropratica o
-farmacia.
-3 Essa comunica all’Ufficio federale di veterinaria, all’attenzione del Servizio vete-
+per il Servizio sanitario coordinato il cognome, il nome, l’indirizzo e la data di
+nascita dei candidati che hanno superato l’esame federale di medicina umana, odontoiatria, chiropratica o farmacia.
+3 Su richiesta, essa comunica all’Ufficio federale della sicurezza alimentare e di
 
-rinario coordinato, il cognome, il nome, l’indirizzo e la data di nascita dei candidati
-che hanno superato l’esame federale di medicina veterinaria.
+veterinaria, all’attenzione del Servizio veterinario coordinato, il cognome, il nome,
+l’indirizzo e la data di nascita dei candidati che hanno superato l’esame federale di
+medicina veterinaria.
 Art. 26
 
 Diritto d’informazione
@@ -585,16 +729,6 @@ tale scopo devono presentare una domanda scritta alla MEBEKO, sezione
 
 3 Le informazioni sono fornite entro 30 giorni, per scritto e gratuitamente.
 
-5
-
-8
-
-GLN è l’acronimo di Global Location Number.
-
-Ordinanza sugli esami LPMed
-
-811.113.3
-
 Capitolo 4: Tasse, indennità e costi
 Art. 27
 
@@ -602,6 +736,11 @@ Tasse
 
 1 La tassa d’iscrizione ammonta ogni volta a 200 franchi.
 2 La tassa per i diversi esami federali è stabilita come segue:
+
+26
+27
+
+10
 
 a.
 
@@ -625,21 +764,31 @@ d.
 
 esame federale di farmacia:
 
+1300 franchi
+
 e.
 
 esame federale di medicina veterinaria:
 
-1300 franchi
-1000 franchi. 6
+1000 franchi. 27
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5425).
+
+O sugli esami LPMed
+
+811.113.3
 
 3 Se il candidato deve superare o ripetere unicamente parti dell’esame federale, le
 
 tasse vengono calcolate proporzionalmente.
 4 Gli emolumenti per il rilascio dei diplomi sono indicati nell’allegato 5 dell’ordi-
 
-nanza del 27 giugno 20077 sui diplomi, la formazione, il perfezionamento e
+nanza del 27 giugno 200728 sui diplomi, la formazione, il perfezionamento e
 l’esercizio della professione nelle professioni mediche universitarie.
-Art. 288
+Art. 2829
 Art. 29
 
 Indennità per i responsabili di sede
@@ -647,21 +796,34 @@ Indennità per i responsabili di sede
 1 I responsabili di sede ricevono un forfait annuo di 8000 franchi e un’indennità
 
 stabilita in funzione del numero dei candidati che la MEBEKO, sezione «Formazione», ha notificato loro per l’anno corrispondente.
-2 L’importo dell’indennità in funzione del numero di candidati è di 30 franchi per
+2 L’importo dell’indennità in funzione del numero di candidati è fissato, per candi-
 
-candidato.
-Art. 309
+dato all’esame federale per singola prova, a:
+a.
+
+30 franchi per gli esami scritti secondo il procedimento della scelta fra più
+risposte o secondo il procedimento che prevede domande e risposte brevi;
+
+b.
+
+40 franchi per gli esami pratici strutturati e per gli esami pratici;
+
+c.
+
+35 franchi per gli esami orali.30
+
+Art. 3031
 Art. 31
 
 Indennità per gli esaminatori
 
-Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:10
+Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:32
 
-6
-7
-8
-9
-10
+28
+29
+30
+31
+32
 
 a.
 
@@ -672,20 +834,6 @@ b.
 
 i lavori di segretariato di cui è comprovata l’esecuzione in rapporto agli
 esami federali: 30 franchi l’ora;
-
-Nuovo testo giusa il n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5425).
-RS 811.112.0
-Abrogato dal n. I dell'O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
-Abrogato dal n. I dell'O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
-Nuovo testo giusa il n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5425).
-
-9
-
-811.113.3
-
-Professioni sanitarie
 
 c.
 
@@ -698,7 +846,20 @@ d.
 ogni pasto principale, il pernottamento e la colazione: un’indennità calcolata
 secondo le modalità applicabili per il personale federale.
 
-Art. 31a11
+RS 811.112.0
+Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2717).
+Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
+Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5425).
+
+11
+
+811.113.3
+Art. 31a33
+
+Professioni mediche
 
 Indennità per i pazienti standardizzati
 
@@ -709,7 +870,7 @@ standardizzato) riceve un'indennità di 50 franchi l’ora per la preparazione e
 
 federali è disciplinato dalle corrispondenti disposizioni applicabili al personale
 federale.
-Art. 3212
+Art. 3234
 
 Altre indennità
 
@@ -732,26 +893,10 @@ d’intesa con il segretariato della sezione «Formazione» della MEBEKO e l’U
 e pagati dall’UFSP.
 3 La Confederazione assume i costi per la stampa e la traduzione delle domande di
 
-tutti gli esami federali.13
+tutti gli esami federali.35
 4 La Confederazione assume i costi per il materiale ausiliario consegnato ai candidati
 
 se questo materiale proviene dalla Confederazione.
-
-11
-12
-13
-
-10
-
-Introdotto dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-Nuovo testo giusa il n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5425).
-Nuovo testo giusa il n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5425).
-
-Ordinanza sugli esami LPMed
-
-811.113.3
 
 Capitolo 5: Disposizioni finali
 Art. 34
@@ -764,7 +909,24 @@ Art. 35
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 2.
+
+33
+34
+35
+
+12
+
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5425).
+Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5425).
+
+O sugli esami LPMed
+
 Art. 36
+
+811.113.3
 
 Disposizioni transitorie
 
@@ -781,7 +943,7 @@ b.
 di imputare interamente o in parte gli esami secondo il diritto anteriore
 all’esame federale secondo il nuovo diritto.
 
-Art. 36a14
+Art. 36a36
 
 Disposizioni transitorie della modifica del 17 novembre 2010
 
@@ -823,15 +985,15 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2009.
 2 L’articolo 34 entra in vigore il 31 dicembre 2010.
 
-14
+36
 
-Introdotto dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
 
-11
+13
 
 811.113.3
 
-Professioni sanitarie
+Professioni mediche
 
 Allegato 1
 (art. 34)
@@ -840,65 +1002,65 @@ Diritto vigente: abrogazione
 I seguenti atti normativi sono abrogati:
 1.
 
-Ordinanza generale del 19 novembre 198015 sugli esami federali per le professioni mediche;
+Ordinanza generale del 19 novembre 198037 sugli esami federali per le professioni mediche;
 
 2.
 
-Ordinanza del 19 dicembre 197516 concernente deroghe sperimentali al regolamento degli esami federali per le arti sanitarie;
+Ordinanza del 19 dicembre 197538 concernente deroghe sperimentali al regolamento degli esami federali per le arti sanitarie;
 
 3.
 
-Ordinanza del 12 novembre 198417 che stabilisce le tasse e le indennità
+Ordinanza del 12 novembre 198439 che stabilisce le tasse e le indennità
 riguardanti gli esami federali per le professioni mediche;
 
 4.
 
-Ordinanza del DFI del 15 luglio 197018 che stabilisce le indennità per esami
+Ordinanza del DFI del 15 luglio 197040 che stabilisce le indennità per esami
 scritti sostitutivi di quelli orali secondo il regolamento degli esami federali
 per le arti sanitarie;
 
 5.
 
-Ordinanza del 29 aprile 194319 sugli esami federali professionali di medicina
+Ordinanza del 29 aprile 194341 sugli esami federali professionali di medicina
 per gli Svizzeri in possesso di diplomi italiani;
 
 6.
 
-Decreto del Consiglio federale del 28 settembre 194520 che autorizza il conferimento del diploma federale ai medici, farmacisti e veterinari ticinesi che
+Decreto del Consiglio federale del 28 settembre 194542 che autorizza il conferimento del diploma federale ai medici, farmacisti e veterinari ticinesi che
 hanno compiuto i loro studi nelle università italiane;
 
 7.
 
-Ordinanza del 18 novembre 197521 concernente gli esami professionali particolari per Svizzeri dell’estero e Svizzeri naturalizzati;
+Ordinanza del 18 novembre 197543 concernente gli esami professionali particolari per Svizzeri dell’estero e Svizzeri naturalizzati;
 
 8.
 
-Decreto del Consiglio federale del 28 gennaio 194422 concernente
+Decreto del Consiglio federale del 28 gennaio 194444 concernente
 l’ammissione dei cittadini del Liechtenstein agli esami federali per le arti
 sanitarie;
 
 9.
 
-Ordinanza del 21 febbraio 197923 riguardante l’ammissione di rifugiati agli
+Ordinanza del 21 febbraio 197945 riguardante l’ammissione di rifugiati agli
 esami federali per le arti sanitarie;
 
-10. Ordinanza del 30 giugno 198324 che riguarda le particolarità della procedura
+10. Ordinanza del 30 giugno 198346 che riguarda le particolarità della procedura
 degli esami federali per le professioni mediche;
-11. Regolamento del 16 ottobre 198425 per la Giunta direttiva, le commissioni
+11. Regolamento del 16 ottobre 198447 per la Giunta direttiva, le commissioni
 d’esame, i presidenti locali e gli esaminatori agli esami federali per le professioni mediche;
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
 
-12
+14
 
 [RU 1982 563, 1995 4367, 1996 208 art. 2 lett. k, 1999 2643]
 [RU 1976 51]
@@ -912,53 +1074,53 @@ d’esame, i presidenti locali e gli esaminatori agli esami federali per le prof
 [RU 1983 1313]
 [RU 1984 1302]
 
-Ordinanza sugli esami LPMed
+O sugli esami LPMed
 
 811.113.3
 
-12. Ordinanza del 19 novembre 198026 sugli esami dei medici;
-13. Ordinanza del 18 febbraio 198327 concernente le disposizioni transitorie per
+12. Ordinanza del 19 novembre 198048 sugli esami dei medici;
+13. Ordinanza del 18 febbraio 198349 concernente le disposizioni transitorie per
 gli esami dei medici;
-14. Ordinanza del 29 maggio 198528 concernente l’esame delle tecniche mediche;
-15. Ordinanza del 1° novembre 199929 concernente la sperimentazione di un
+14. Ordinanza del 29 maggio 198550 concernente l’esame delle tecniche mediche;
+15. Ordinanza del 1° novembre 199951 concernente la sperimentazione di un
 modulo speciale di insegnamento e di esame presso la Facoltà di medicina
 dell’Università di Berna;
-16. Ordinanza del DFI del 30 agosto 200730 concernente la sperimentazione di
+16. Ordinanza del DFI del 30 agosto 200752 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame per i primi quattro anni di
 studio presso la facoltà di biologia e di medicina dell’Università di Losanna;
-17. Ordinanza del DFI del 17 ottobre 200531 concernente la sperimentazione di
+17. Ordinanza del DFI del 17 ottobre 200553 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame per i primi quattro anni di
 studio presso la facoltà di medicina dell’Università di Zurigo;
-18. Ordinanza del DFI del 21 ottobre 200432 concernente la sperimentazione di
+18. Ordinanza del DFI del 21 ottobre 200454 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame presso la facoltà di medicina
 dell’Università di Ginevra;
-19. Ordinanza del DFI del 21 ottobre 200433 concernente la sperimentazione di
+19. Ordinanza del DFI del 21 ottobre 200455 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame per i primi due anni di studio
 presso il Dipartimento di medicina della facoltà di scienze dell’Università di
 Friburgo;
-20. Ordinanza del DFI del 17 ottobre 200534 concernente la sperimentazione di
+20. Ordinanza del DFI del 17 ottobre 200556 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame per i primi quattro anni di
 studio presso la facoltà di medicina dell’Università di Basilea;
-21. Ordinanza del 19 novembre 198035 sugli esami dei medici dentisti;
-22. Ordinanza del DFI del 30 agosto 200736 concernente la sperimentazione di
+21. Ordinanza del 19 novembre 198057 sugli esami dei medici dentisti;
+22. Ordinanza del DFI del 30 agosto 200758 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame presso l’istituto di medicina
 dentaria della facoltà di medicina dell’Università di Ginevra;
-23. Ordinanza del 19 novembre 198037 sugli esami dei veterinari;
-24. Ordinanza del DFI del 21 ottobre 200438 concernente la sperimentazione di
+23. Ordinanza del 19 novembre 198059 sugli esami dei veterinari;
+24. Ordinanza del DFI del 21 ottobre 200460 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame in veterinaria;
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
 
 [RU 1982 575, 1999 2643 n. II]
 [RU 1983 228]
@@ -974,39 +1136,39 @@ un modulo speciale d’insegnamento e d’esame in veterinaria;
 [RU 1982 591]
 [RU 2004 4505, 2007 4337]
 
-13
+15
 
 811.113.3
 
-Professioni sanitarie
+Professioni mediche
 
-25. Ordinanza del 16 aprile 198039 concernente gli esami dei farmacisti;
-26. Ordinanza del 4 marzo 198240 concernente le disposizioni transitorie per gli
+25. Ordinanza del 16 aprile 198061 concernente gli esami dei farmacisti;
+26. Ordinanza del 4 marzo 198262 concernente le disposizioni transitorie per gli
 esami dei farmacisti;
-27. Ordinanza del DFI del 21 ottobre 200441 concernente la sperimentazione di
+27. Ordinanza del DFI del 21 ottobre 200463 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame per il ciclo di studi che permette il conseguimento del diploma federale di farmacista presso
 l’Università di Basilea, la scuola di farmacia di Ginevra-Losanna e il Politecnico federale di Zurigo;
-28. Ordinanza del DFI del 3 settembre 200342 concernente la sperimentazione di
+28. Ordinanza del DFI del 3 settembre 200364 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame per il corso di studi in scienze farmaceutiche presso la Facoltà di biologia e medicina dell’Università di
 Losanna;
-29. Ordinanza del 4 ottobre 200143 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Berna;
-30. Ordinanza del 4 ottobre 200144 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Friburgo;
-31. Ordinanza del DFI del 3 settembre 200345 concernente la sperimentazione di
+29. Ordinanza del 4 ottobre 200165 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Berna;
+30. Ordinanza del 4 ottobre 200166 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Friburgo;
+31. Ordinanza del DFI del 3 settembre 200367 concernente la sperimentazione di
 un modulo speciale d’insegnamento e d’esame per il primo ciclo di studi in
 scienze farmaceutiche all’Università di Neuchâtel;
-32. Regolamento del 26 marzo 200246 per il Comitato di perfezionamento per le
+32. Regolamento del 26 marzo 200268 per il Comitato di perfezionamento per le
 professioni mediche.
 
-39
-40
-41
-42
-43
-44
-45
-46
+61
+62
+63
+64
+65
+66
+67
+68
 
-14
+16
 
 [RU 1980 781]
 [RU 1982 321]
@@ -1017,7 +1179,7 @@ professioni mediche.
 [RU 2003 3413]
 [RU 2002 3892, 2003 4791]
 
-Ordinanza sugli esami LPMed
+O sugli esami LPMed
 
 811.113.3
 Allegato 2
@@ -1025,16 +1187,16 @@ Allegato 2
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-...47
+...69
 
-47
+69
 
-Le modifiche possono essere consultate alla RU 2008 6007.
+Le mod. possono essere consultate alla RU 2008 6007.
 
-15
+17
 
 811.113.3
 
-16
+18
 
-Professioni sanitarie
+Professioni mediche
