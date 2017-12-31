@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "147.11"
 title: "Dienstordnung der Landeskanzlei"
 lang: "de"
-version: "2015-03-03"
-source: "https://www.lexfind.ch/tolv/12233/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3074"
 format: "pdf"
 ---
@@ -15,9 +15,11 @@ format: "pdf"
 
 Dienstordnung
 der Landeskanzlei
-Vom 3. März 2015 (Stand 3. März 2015)
+Vom 3. März 2015 (Stand 1. Januar 2018)
 Der Landschreiber des Kantons Basel-Landschaft,
-gestützt auf § 10 Absatz 1 des Dekrets vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz,
+gestützt auf § 15 Absatz 1 des Gesetzes vom 28. September 2017 1) über die
+Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft,
+RVOG BL), *
 erlässt folgende Dienstordnung der Landeskanzlei:
 § 1
 Gliederung
@@ -54,8 +56,7 @@ die Führung einer Kontrolle über die hängigen Geschäfte, Eingaben und
 Aufträge,
 d.
 Informations- und Dokumentationsdienste,
-
-1) SGS 140.1, GS 28.448
+1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -177,6 +178,16 @@ Erstfassung
 
 GS 2015.012
 
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.012
@@ -205,6 +216,16 @@ Erlass
 Erstfassung
 
 GS 2015.012
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
