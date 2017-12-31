@@ -4,354 +4,717 @@ sr: "412.101.221.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/40"
 title: "Ordinanza della SEFRI del 15 dicembre 2010 sulla formazione professionale di base Politrice/Politore con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/40/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-40-20130101-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/40/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-40-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.55
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Politrice/Politore
+con certificato federale di formazione pratica (CFP)
+del 15 dicembre 2010 (Stato 1° gennaio 2018)
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Politrice/Politore <br>con certificato federale di formazione pratica (CFP)
+50304
 
-del 15 dicembre 2010 (Stato 1° gennaio 2013)
-
-| 50304 | Politrice CFP/Politore CFP Polisseuse EBA/Polisseur EBA Polisseuse AFP/Polisseur AFP |
-|---|---|
+Politrice CFP/Politore CFP
+Polisseuse EBA/Polisseur EBA
+Polisseuse AFP/Polisseur AFP
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr),<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr),
+Sezione 1: Oggetto e durata
+Art. 1
 
-ordina:
-
-# Sezione 1: Oggetto e durata
-
-###### Art. 1 Profilo professionale
+Profilo professionale
 
 I politori di livello CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+a.
 
-- a. lavorano nei laboratori di lucidatura di pezzi di prodotti d’orologeria e gioielleria nell’ambito della preparazione e della rifinitura delle superfici;
-- b. effettuano le operazioni relative alla loro professione in modo affidabile, rispettando le direttive dei responsabili di laboratorio, le procedure e le serie operative delle aziende;
-- c. eseguono i loro compiti in maniera autonoma e sono abituati a lavorare in gruppo o in isole di produzione. Controllano regolarmente il risultato del loro lavoro sotto il profilo estetico e dimensionale;
-- d. nell’esecuzione dei loro compiti applicano in maniera ottimale le norme in materia di salute, sicurezza sul posto di lavoro ed ecologia.
+lavorano nei laboratori di lucidatura di pezzi di prodotti d’orologeria e
+gioielleria nell’ambito della preparazione e della rifinitura delle superfici;
 
-###### Art. 2 Durata e inizio
+b.
 
-<sup>1</sup> La formazione professionale di base dura due anni.
+effettuano le operazioni relative alla loro professione in modo affidabile,
+rispettando le direttive dei responsabili di laboratorio, le procedure e le serie
+operative delle aziende;
 
-<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+c.
 
-###### Art. 3 Formazione modulare
+eseguono i loro compiti in maniera autonoma e sono abituati a lavorare in
+gruppo o in isole di produzione. Controllano regolarmente il risultato del
+loro lavoro sotto il profilo estetico e dimensionale;
 
-<sup>1</sup> La formazione professionale di base di politore può anche essere offerta sotto forma di moduli per adulti che esercitano un’attività lavorativa.
+d.
 
-<sup>2</sup> È ammesso alla formazione modulare chiunque abbia compiuto 20 anni prima dell’inizio della formazione.
+nell’esecuzione dei loro compiti applicano in maniera ottimale le norme in
+materia di salute, sicurezza sul posto di lavoro ed ecologia.
 
-# Sezione 2: Obiettivi ed esigenze
+RU 2011 285
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 109 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-###### Art. 4 Contenuti formativi
+1
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative all’articolo 5.
+412.101.221.55
+Art. 2
 
-<sup>2</sup> Le competenze operative comprendono le competenze professionali, metodologiche, sociali e personali.
+Istruzione professionale
 
-<sup>3</sup> Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti i luoghi di formazione coordinando i propri apporti.
+Durata e inizio
 
-###### Art. 5 Competenze operative
+1 La formazione professionale di base dura due anni.
+2 L’inizio della formazione professionale di base segue il calendario scolastico della
 
-La formazione comprende le seguenti competenze operative relative a ciascun campo di competenza:
+relativa scuola professionale.
+Art. 3
 
-- a.
-  organizzazione, preparazione del lavoro, ambiente, salute e sicurezza sul posto di lavoro:
-  - 1. organizzare la postazione di lavoro;
-  - 2. preparare il lavoro;
-  - 3. applicare le direttive concernenti la salute, la sicurezza sul lavoro e l’ambiente;
-- b.
-  preparazione delle superfici e lavorazione manuale:
-  - 1. effettuare operazioni di preparazione delle superfici con l’ausilio di macchinari convenzionali
-  - 2. lavorare le superfici mediante operazioni manuali;
-- c.
-  rifinitura delle superfici:
-  - 1. effettuare operazioni di rifinitura delle superfici con l’ausilio di macchinari.
+Formazione modulare
 
-###### Art. 6 Moduli
+1 La formazione professionale di base di politore può anche essere offerta sotto
 
-Nell’ambito della formazione modulare le competenze operative sono ripartite per moduli secondo lo schema seguente:
+forma di moduli per adulti che esercitano un’attività lavorativa.
+2 È ammesso alla formazione modulare chiunque abbia compiuto 20 anni prima
 
-- a. preparazione e rifinitura di superfici piane (110 lezioni);
-- b. preparazione e rifinitura di superfici convesse (130 lezioni);
-- c. conoscenze professionali di base (120 lezioni);
-- d. preparazione delle superfici 1 (220 lezioni);
-- e. rifinitura delle superfici 1 (190 lezioni);
-- f. micromeccanica manuale (60 lezioni);
-- g. conoscenze professionali 1 (290 lezioni);
-- h. cultura generale 1 (60 lezioni).
+dell’inizio della formazione.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Sezione 2: Obiettivi ed esigenze
+Art. 4
 
-###### Art. 7
+Contenuti formativi
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+sotto forma di competenze operative all’articolo 5.
+2 Le competenze operative comprendono le competenze professionali, metodologi-
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+che, sociali e personali.
+3 Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+i luoghi di formazione coordinando i propri apporti.
+Art. 5
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+Competenze operative
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 720 lezioni. Di queste, 80 sono dedicate all’insegnamento dello sport.
+La formazione comprende le seguenti competenze operative relative a ciascun
+campo di competenza:
 
-<sup>3</sup> I corsi interaziendali hanno una durata minima di 8 e massima di 12 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+2
 
-###### Art. 9 Lingua d’insegnamento
+a.
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+organizzazione, preparazione del lavoro, ambiente, salute e sicurezza sul
+posto di lavoro:
+1. organizzare la postazione di lavoro;
+2. preparare il lavoro;
+3. applicare le direttive concernenti la salute, la sicurezza sul lavoro e
+l’ambiente;
 
-<sup>2</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+b.
 
-# Sezione 5: Piano di formazione e cultura generale
+preparazione delle superfici e lavorazione manuale:
+1. effettuare operazioni di preparazione delle superfici con l’ausilio di
+macchinari convenzionali
+2. lavorare le superfici mediante operazioni manuali;
 
-###### Art. 10 Piano di formazione
+c.
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+rifinitura delle superfici:
+1. effettuare operazioni di rifinitura delle superfici con l’ausilio di macchinari.
 
-<sup>2</sup>
+Formazione professionale di base Politrice/Politore con CFP.
+O della SEFRI
 
-Il piano di formazione specifica le competenze operative di cui all’articolo 5 come segue:
+Art. 6
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+412.101.221.55
 
-<sup>3</sup>
+Moduli
 
-Il piano di formazione stabilisce inoltre:
+Nell’ambito della formazione modulare le competenze operative sono ripartite per
+moduli secondo lo schema seguente:
+a.
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
-- c. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+preparazione e rifinitura di superfici piane (110 lezioni);
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+b.
 
-###### Art. 11 Cultura generale
+preparazione e rifinitura di superfici convesse (130 lezioni);
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+c.
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
+conoscenze professionali di base (120 lezioni);
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+d.
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+preparazione delle superfici 1 (220 lezioni);
 
-- a. attestato federale di capacità di rifinitore di prodotti d’orologeria con almeno due anni di esperienza professionale nel campo d’insegnamento;
-- b. attestato federale di capacità di rifinitore di prodotti d’orologeria qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
-- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo d’attività del politore CFP e almeno quattro anni di esperienza professionale nel campo d’insegnamento;
-- d. titolo della formazione professionale superiore in ambito pertinente.
+e.
 
-###### Art. 13 Numero massimo di persone in formazione
+rifinitura delle superfici 1 (190 lezioni);
 
-<sup>1</sup>
+f.
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+micromeccanica manuale (60 lezioni);
 
-- a. vi è occupato al 100 per cento un formatore qualificato; oppure
-- b. vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+g.
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+conoscenze professionali 1 (290 lezioni);
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+h.
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o chi dispone di una qualifica equivalente nel campo della persona in formazione.
+cultura generale 1 (60 lezioni).
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 75
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-###### Art. 14 Formazione in azienda
+considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in formazione.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
-###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+5
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+Nuovo testo giusta il n. II 109 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-###### Art. 16 Formazione nei corsi interaziendali
+3
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
+412.101.221.55
 
-<sup>2</sup> Gli esiti dei controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+Istruzione professionale
 
-# Sezione 8: Procedure di qualificazione
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 8
 
-###### Art. 17 Ammissione
+Parti svolte dai luoghi di formazione
+
+1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
+
+mana per tutta la durata della formazione professionale di base.
+2 L’insegnamento scolastico obbligatorio comprende 720 lezioni. Di queste, 80 sono
+
+dedicate all’insegnamento dello sport.
+3 I corsi interaziendali hanno una durata minima di 8 e massima di 12 giornate di
+
+otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+Art. 9
+
+Lingua d’insegnamento
+
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
+
+la scuola professionale.
+2 I Cantoni possono autorizzare altre lingue d’insegnamento.
+
+Sezione 5: Piano di formazione e cultura generale
+Art. 10
+
+Piano di formazione
+
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
+
+di formazione redatto dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione specifica le competenze operative di cui all’articolo 5 come
+
+segue:
+a.
+
+spiega la loro rilevanza per la formazione professionale di base;
+
+b.
+
+definisce il tipo di comportamento atteso in determinate situazioni operative
+sul posto di lavoro;
+
+c.
+
+precisa le competenze operative mediante obiettivi di valutazione concreti;
+
+d.
+
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+3 Il piano di formazione stabilisce inoltre:
+
+4
+
+a.
+
+la struttura curricolare della formazione professionale di base;
+
+b.
+
+l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
+della formazione di base;
+
+c.
+
+le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
+protezione della salute e dell’ambiente.
+
+Formazione professionale di base Politrice/Politore con CFP.
+O della SEFRI
+
+412.101.221.55
+
+4 Al
+
+piano di formazione è allegato l’elenco della documentazione concernente
+l’attuazione della formazione professionale di base con indicazione di titolo, data e
+centro di distribuzione.
+Art. 11
+
+Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 12
+
+Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+a.
+
+attestato federale di capacità di rifinitore di prodotti d’orologeria con almeno
+due anni di esperienza professionale nel campo d’insegnamento;
+
+b.
+
+attestato federale di capacità di rifinitore di prodotti d’orologeria qualificato
+con almeno due anni di esperienza professionale nel campo d’insegnamento;
+
+c.
+
+attestato federale di capacità di una professione affine con le necessarie
+conoscenze professionali nel campo d’attività del politore CFP e almeno
+quattro anni di esperienza professionale nel campo d’insegnamento;
+
+d.
+
+titolo della formazione professionale superiore in ambito pertinente.
+
+Art. 13
+
+Numero massimo di persone in formazione
+
+1 Una persona in formazione può svolgere il tirocinio in un’azienda se:
+
+a.
+
+vi è occupato al 100 per cento un formatore qualificato; oppure
+
+b.
+
+vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+
+2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
+
+un’altra persona in formazione può iniziare il tirocinio.
+3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+4 È considerato specialista il titolare di un attestato federale di capacità, di un certifi-
+
+cato federale di formazione pratica o chi dispone di una qualifica equivalente nel
+campo della persona in formazione.
+6
+
+RS 412.101.241
+
+5
+
+412.101.221.55
+
+Istruzione professionale
+
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Art. 14
+
+Formazione in azienda
+
+1 La persona in formazione tiene una documentazione dell’apprendimento in cui
+
+annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
+fatte in azienda.
+2 Il formatore controlla e firma tale documentazione una volta al semestre. La dis-
+
+cute con la persona in formazione almeno una volta al semestre.
+3 Alla fine di ogni semestre, il formatore rileva in un rapporto scritto il livello rag-
+
+giunto dalla persona in formazione.
+Art. 15
+
+Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+Art. 16
+
+Formazione nei corsi interaziendali
+
+1 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
+
+formazione mediante controlli delle competenze secondo le disposizioni del piano di
+formazione.
+2 Gli esiti dei controlli delle competenze vengono espressi in note e confluiscono nel
+
+calcolo della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+
+Sezione 8: Procedure di qualificazione
+Art. 17
+
+Ammissione
 
 È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
 
-- a secondo le disposizioni della presente ordinanza;
-- b in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno due anni nel campo del politore CFP;
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
+6
 
-###### Art. 18 Oggetto
+a
 
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 5.
+secondo le disposizioni della presente ordinanza;
 
-###### Art. 19 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+b
 
-<sup>1</sup>
+in un istituto di formazione autorizzato dal Cantone; o
 
-Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+c.
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 12 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+al di fuori di un ciclo di formazione regolamentato, se
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno due anni nel campo
+del politore CFP;
+3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
 
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+Formazione professionale di base Politrice/Politore con CFP.
+O della SEFRI
 
-<sup>3</sup> Se la formazione professionale di base è organizzata secondo il sistema modulare per adulti, ogni modulo costituisce un campo di qualificazione ed è soggetto a un esame di fine modulo. La durata e le modalità degli esami sono disciplinate nel piano di formazione.
+Art. 18
 
-###### Art. 20 Superamento dell’esame finale, calcolo e ponderazione delle note
+412.101.221.55
 
-<sup>1</sup>
+Oggetto
 
-La procedura di qualificazione con esame finale è superata se:
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze
+operative di cui all’articolo 5.
+Art. 19
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
-- b. la nota complessiva raggiunge o supera il 4.
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
-<sup>2</sup>
+1 Nella procedura di qualificazione con esame finale vengono esaminati i campi di
+qualificazione sotto elencati nel modo seguente:
 
-La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
+a.
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 15 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota dei luoghi di formazione: 15 per cento.
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di
+12 ore. L’esame ha luogo verso la fine della formazione professionale di
+base. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle
+necessità e alla situazione. È ammessa come ausilio la consultazione della
+documentazione dell’apprendimento e dei corsi interaziendali;
 
-<sup>3</sup>
+b.
 
-Per nota dei luoghi di formazione si intende la media, arrotondata a un decimale, delle note relative a:
+«conoscenze professionali», della durata di due ore. L’esame ha luogo verso
+la fine della formazione professionale di base. L’esame è scritto oppure sia
+scritto sia orale. Se si svolge un esame orale, la durata massima è di
+mezz’ora;
 
-- a. insegnamento professionale;
-- b. corsi interaziendali.
+c.
 
-<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media, arrotondata al punto o al mezzo punto, di tutte le note semestrali relative all’insegnamento professionale.
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-<sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
-<sup>6</sup> Nell’ambito della formazione modulare per adulti, una nota indica il risultato di fine modulo.
+d’esame.
+3 Se la formazione professionale di base è organizzata secondo il sistema modulare
 
-<sup>7</sup>
+per adulti, ogni modulo costituisce un campo di qualificazione ed è soggetto a un
+esame di fine modulo. La durata e le modalità degli esami sono disciplinate nel
+piano di formazione.
+Art. 20
 
-Se la formazione di base è organizzata secondo il sistema modulare per adulti, la procedura di qualificazione è considerata superata se:
+Superamento dell’esame finale, calcolo e ponderazione delle note
 
-- a. la nota di ogni modulo raggiunge o supera il 4, fatti salvi i moduli «conoscenze professionali di base», «conoscenze professionali 1» e «cultura generale»; e
-- b la nota complessiva raggiunge o supera il 4.
+1 La procedura di qualificazione con esame finale è superata se:
 
-###### Art. 21 Ripetizioni
+a.
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione o un modulo, esso va ripetuto interamente.
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore; e
 
-<sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+b.
 
-- [tab] <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono i corsi interaziendali, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+la nota complessiva raggiunge o supera il 4.
 
-###### Art. 22 Caso particolare
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota dei luoghi di formazione.
+ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
 
-<sup>2</sup>
+7
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+a.
 
-- a. lavoro pratico: 60 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento.
+lavoro pratico: 50 per cento;
 
-# Sezione 9: Attestazioni e titolo
+b.
 
-###### Art. 23
+conoscenze professionali: 15 per cento;
 
-<sup>1</sup> Chi ha superato la procedura di qualificazione consegue il certificato federale di formazione pratica (CFP).
+RS 412.101.241
 
-<sup>2</sup> Il certificato federale di formazione pratica conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «politrice CFP»/«politore CFP».
+7
 
-<sup>3</sup>
+412.101.221.55
 
-Se il certificato federale di formazione pratica è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
+Istruzione professionale
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
+c.
 
-<sup>4</sup>
+cultura generale: 20 per cento;
 
-Se il certificato federale di formazione pratica è stato conseguito al termine della formazione modulare per adulti, nel certificato delle note sono riportate:
+d.
 
-- a. la nota complessiva;
-- b. la nota di ogni modulo.
+nota dei luoghi di formazione: 15 per cento.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
+3 Per nota dei luoghi di formazione si intende la media, arrotondata a un decimale,
 
-###### Art. 24
+delle note relative a:
+a.
 
-<sup>1</sup>
+insegnamento professionale;
 
-La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
+b.
 
-- a. da 5 a 7 rappresentanti dell’associazione *Convention patronale de l’industrie horlogère suisse*(CP);
-- b. da uno a due rappresentanti dei docenti di materie professionali;
-- c. da uno a due rappresentati dei sindacati;
-- d. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+corsi interaziendali.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+4 Per nota relativa all’insegnamento professionale si intende la media, arrotondata al
 
-<sup>3</sup> La Commissione si autocostituisce.
+punto o al mezzo punto, di tutte le note semestrali relative all’insegnamento professionale.
+5 Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al
 
-<sup>4</sup>
+mezzo punto delle note conseguite nei controlli delle competenze.
+6 Nell’ambito della formazione modulare per adulti, una nota indica il risultato di
 
-La Commissione ha i seguenti compiti:
+fine modulo.
+7 Se la formazione di base è organizzata secondo il sistema modulare per adulti, la
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui all’articolo 5.
+procedura di qualificazione è considerata superata se:
+a. la nota di ogni modulo raggiunge o supera il 4, fatti salvi i moduli «conoscenze professionali di base», «conoscenze professionali 1» e «cultura generale»; e
+b
+Art. 21
 
-# Sezione 11: Disposizioni finali
+la nota complessiva raggiunge o supera il 4.
+Ripetizioni
 
-###### Art. 25 Diritto previgente: abrogazione
+1 La
 
-<sup>1</sup>
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione o un modulo, esso
+va ripetuto interamente.
 
-Sono abrogati:
+2 Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professio-
 
-- a. il regolamento del 18 dicembre 1998[^6] concernente il tirocinio e l’esame finale di tirocinio – Politore/Politrice;
-- b. il programma del 18 dicembre 1998[^7] d’insegnamento professionale – Politore/Politrice.
+nale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione
+fanno stato solo le nuove note.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazienda-
 
-<sup>2</sup> È revocata l’approvazione del regolamento del 18 dicembre 2000 concernente i corsi d’introduzione per politori.
+li, resta valida la nota conseguita in precedenza. Se si ripetono i corsi interaziendali,
+per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+Art. 22
 
-###### Art. 26 Disposizioni transitorie
+Caso particolare
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di politori prima del 1° gennaio 2011 la portano a termine in base al diritto anteriore.
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
 
-<sup>2</sup> Chi ripete l’esame finale di tirocinio per politori entro il 31 dicembre 2014, viene valutato, su richiesta, in base al diritto anteriore.
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
+viene meno la nota dei luoghi di formazione.
+2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
 
-###### Art. 27 Entrata in vigore
+8
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° febbraio 2011.
+Formazione professionale di base Politrice/Politore con CFP.
+O della SEFRI
 
-<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 17–23) entrano in vigore il 1° gennaio 2013.
+a.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: FF 1999 3194
-[^7]: FF 1999 3194
+lavoro pratico: 60 per cento;
+
+b.
+
+conoscenze professionali: 20 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+412.101.221.55
+
+Sezione 9: Attestazioni e titolo
+Art. 23
+1 Chi ha superato la procedura di qualificazione consegue il certificato federale di
+
+formazione pratica (CFP).
+2 Il certificato federale di formazione pratica conferisce al titolare il diritto di avva-
+
+lersi del titolo legalmente protetto di «politrice CFP»/«politore CFP».
+3 Se il certificato federale di formazione pratica è stato conseguito mediante proce-
+
+dura di qualificazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
+
+4 Se il certificato federale di formazione pratica è stato conseguito al termine della
+
+formazione modulare per adulti, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+la nota di ogni modulo.
+
+Sezione 10:
+Commissione svizzera per lo sviluppo professionale e la qualità
+Art. 24
+1 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente
+
+composizione:
+a.
+
+da 5 a 7 rappresentanti dell’associazione Convention patronale de l’industrie
+horlogère suisse (CP);
+
+b.
+
+da uno a due rappresentanti dei docenti di materie professionali;
+
+c.
+
+da uno a due rappresentati dei sindacati;
+
+d.
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei
+Cantoni.
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione si autocostituisce.
+4 La Commissione ha i seguenti compiti:
+
+9
+
+412.101.221.55
+
+Istruzione professionale
+
+a.
+
+adegua costantemente, ma almeno ogni cinque anni, il piano di formazione
+di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai
+rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
+
+b.
+
+richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi
+osservati interessino disposizioni della stessa, segnatamente le competenze
+di cui all’articolo 5.
+
+Sezione 11: Disposizioni finali
+Art. 25
+
+Diritto previgente: abrogazione
+
+1 Sono abrogati:
+
+a.
+
+il regolamento del 18 dicembre 19988 concernente il tirocinio e l’esame finale di tirocinio – Politore/Politrice;
+
+b.
+
+il programma del 18 dicembre 19989 d’insegnamento professionale – Politore/Politrice.
+
+2 È revocata l’approvazione del regolamento del 18 dicembre 2000 concernente i
+
+corsi d’introduzione per politori.
+Art. 26
+
+Disposizioni transitorie
+
+1 Le persone che hanno iniziato la formazione di politori prima del 1° gennaio 2011
+
+la portano a termine in base al diritto anteriore.
+2 Chi ripete l’esame finale di tirocinio per politori entro il 31 dicembre 2014, viene
+
+valutato, su richiesta, in base al diritto anteriore.
+Art. 27
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° febbraio 2011.
+2 Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo
+
+(art. 17–23) entrano in vigore il 1° gennaio 2013.
+
+8
+9
+
+10
+
+FF 1999 3194
+FF 1999 3194
