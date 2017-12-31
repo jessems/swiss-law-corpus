@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Ordonnance du 21 novembre 2012 sur l'Institut fédéral de métrologie (OIFM)"
 short: "OIFM"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sur l’Institut fédéral de métrologie
 941.272
 
 (OIFM)
-du 21 novembre 2012 (Etat le 1er juillet 2013)
+du 21 novembre 2012 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 1, al. 3, 3, al. 4 et 5, 4, al. 2, 7, 9, al. 2, et 12, al. 1, de la loi
-du 17 juin 2011 sur l’Institut fédéral de métrologie (LIFM)1,
+vu les art. 1, al. 3, 3, al. 4 et 5, 4, al. 2, 7, 9, al. 2, et 12, al. 1, de la loi du
+17 juin 2011 sur l’Institut fédéral de métrologie (LIFM)1,
 arrête:
+
 Art. 1
 
 Raison sociale et siège
@@ -42,11 +43,12 @@ Représentation dans les organisations et associations internationales
 1 Conformément à la Convention du 20 mai 1875 relative à l’établissement d’un
 
 bureau international des poids et mesures (Convention du mètre)2, METAS représente la Suisse à la Conférence générale des poids et mesures.
+
 2 Conformément à la Convention du 12 octobre 1955 instituant une Organisation
 
 internationale de Métrologie légale3, il représente la Suisse au sein du comité de
 l’Organisation internationale de Métrologie légale.
-Art. 3
+Art. 34
 
 Tâches attribuées contre indemnité
 
@@ -57,13 +59,6 @@ a.
 il entretient le réseau d’observation hydrologique de la Suisse pour l’Office
 fédéral de l’environnement;
 
-b.
-
-il exploite un laboratoire d’analyse des alcools pour la Régie fédérale des
-alcools.
-
-2 La collaboration est réglée par un contrat de droit public.
-
 RO 2012 6887
 1
 RS 941.27
@@ -71,13 +66,37 @@ RS 941.27
 RS 0.941.291
 3
 RS 0.941.290
+4
+Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5877).
 
 1
 
 941.272
-Art. 4
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+b.
+
+il fournit des prestations scientifiques et techniques à l’Administration fédérale des douanes; il réalise en particulier des analyses chimiques;
+
+c.
+
+il fournit des prestations scientifiques et techniques à l’Office fédéral de la
+sécurité alimentaire et des affaires vétérinaires; il fait office en particulier,
+sous réserve des art. 56 et 57, al. 4, de l’ordonnance du 16 décembre 2016
+sur l’exécution de la législation sur les denrées alimentaires5, de laboratoire
+national de référence au sens de l’art. 43 de la loi du 20 juin 2014 sur les
+denrées alimentaires6;
+
+d.
+
+il fournit des prestations scientifiques et techniques à l’Office fédéral de la
+santé publique; il réalise en particulier des analyses chimiques.
+
+2 La collaboration est réglée par des contrats de droit public.
+
+Art. 4
 
 Instituts désignés
 
@@ -85,12 +104,13 @@ Instituts désignés
 
 prévues à l’art. 3, al. 2, let. a à d, LIFM, à des personnes de droit public ou de droit
 privé (instituts désignés).
+
 2 L’institut désigné doit garantir le parfait accomplissement de ses tâches. S’agissant
 
 des tâches prévues à l’art. 3, al. 2, let. a et b, LIFM, il doit notamment satisfaire aux
 exigences de l’« Arrangement de reconnaissance mutuelle des étalons nationaux de
 mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires
-nationaux de métrologie » du 14 octobre 1999, révisé en octobre 20034.
+nationaux de métrologie » du 14 octobre 1999, révisé en octobre 20037.
 3 METAS conclut avec l’institut désigné un contrat de droit public qui règle notam-
 
 ment les points suivants:
@@ -120,6 +140,12 @@ Indemnités des membres du Conseil de l’Institut
 
 1 Les membres du Conseil de l’Institut sont indemnisés comme suit:
 
+5
+6
+7
+
+2
+
 a.
 
 indemnité journalière pour une séance pour le président: 2750 francs;
@@ -128,12 +154,22 @@ b.
 
 indemnité journalière pour une séance pour les autres membres: 2200 francs.
 
+RS 817.042
+RS 817.0
+Le texte de l’Ac. peut être consulté en français et en anglais auprès de l’Institut fédéral de métrologie, Lindenweg 50, 3003 Berne-Wabern ou sur le site
+www.bipm.org/fr/cipm-mra.
+
+Institut fédéral de métrologie. O
+
+941.272
+
 2 L’indemnité journalière pour une séance inclut le travail de préparation de la
 
 séance.
-3 Le remboursement des frais est régi par les dispositions pertinentes applicables au
 
+3 Le remboursement des frais est régi par les dispositions pertinentes applicables au
 personnel de la Confédération.
+
 Art. 6
 
 Rapports de travail du directeur
@@ -143,26 +179,8 @@ Rapports de travail du directeur
 de toute collaboration fructueuse avec le chef du département fédéral de justice et
 police constitue un motif de résiliation ordinaire pour cause de disparition de l’une
 des conditions d’engagement fixées dans la loi ou dans le contrat de travail au sens
-de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)5.
-2 En cas de résiliation selon l’al. 1, le directeur a droit à une indemnité correspon-
-
-dant à un an de salaire.
-
-4
-
-5
-
-2
-
-Le texte de l’Ac. peut être consulté en français et en anglais auprès de l’Institut
-fédéral de métrologie, Lindenweg 50, 3003 Berne-Wabern ou sur le site
-www.bipm.org/fr/cipm-mra/.
-RS 172.220.1
-
-Ordonnance sur l’Institut fédéral de métrologie
-
-941.272
-
+de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)8.
+2 En cas de résiliation selon l’al. 1, le directeur a droit à une indemnité correspondant à un an de salaire.
 3 Aucune indemnité n’est versée au directeur:
 
 a.
@@ -183,7 +201,7 @@ s’il perçoit une rente de vieillesse de la prévoyance professionnelle.
 l’année qui suit la résiliation des rapports de travail avec METAS doit rembourser à
 METAS l’indemnité qu’il a perçue au prorata du nombre de mois de travail déjà
 effectués au cours de cette année auprès du nouvel employeur.
-Art. 6a6
+Art. 6a9
 
 Contrat de travail de durée déterminée
 
@@ -205,9 +223,10 @@ Art. 9
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
+8
+9
 
-6
-
+RS 172.220.1
 Introduit par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 2143).
 
@@ -221,9 +240,9 @@ Annexe
 (art. 7)
 
 Modification du droit en vigueur
-…7
+…10
 
-7
+10
 
 4
 
