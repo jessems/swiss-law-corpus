@@ -4,25 +4,25 @@ sr: "412.101.222.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/658"
 title: "Ordonnance du SEFRI du 7 septembre 2015 sur la formation professionnelle initiale d'acousticienne/acousticien en systèmes auditifs avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/658/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-658-20160101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/658/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-658-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.222.22
 
-**Ordonnance****du SEFRI****<br>sur la formation professionnelle initiale <br>****d’acousticienne/acousticien en systèmes auditifs<br>avec certificat fédéral de capacité (CFC)**
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’acousticienne/acousticien en systèmes auditifs avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 7 septembre 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 7 septembre 2015 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 85505 | Acousticienne en systèmes auditifs CFC/ Acousticien en systèmes auditifs CFC Hörsystemakustikerin EFZ/ Hörsystemakustiker EFZ Tecnologa per sistemi uditivi AFC/ Tecnologo per sistemi uditivi AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -75,25 +75,15 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup>
-
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-
-- a.
-  les travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^4] ou par une phrase H selon le règlement (CE) n<sup>o</sup> 1272/2008[^5], dans sa version citée dans l’ordonnance du 5 juin 2015 sur les produits chimiques[^6]:
-  - 1. substances pouvant entraîner une sensibilisation par inhalation (désignées par «S» dans la liste «Valeurs limites d’exposition aux postes de travail»; R42 / H334),
-  - 2. substances pouvant entraîner une sensibilisation par contact avec la peau (désignées par «S» dans la liste «Valeurs limites d’exposition aux postes de travail»; R43 / H317);
-- b. les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir.
-
-<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 # Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
 
@@ -157,12 +147,7 @@ Le plan de formation:
   - 3. le niveau d’exigence de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup>
-
-Sont annexés au plan de formation:
-
-- a. la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
-- b. les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -248,7 +233,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1. | Identification des besoins des clients et vente de systèmes auditifs Adaptation des systèmes auditifs | 150 min. |  | 50 % |
 | 2. | Identification des besoins des clients et vente de systèmes auditifs Adaptation des systèmes auditifs |  | 30 min. | 50 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -353,11 +338,12 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2019.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RO 2005 2721, 2007 821,2009 401 805, 2010 5223, 2011 5227,2012 6103,2013 2013041, 2014 2073 3857
-[^5]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006.
-[^6]: RS 813.11
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 165 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 165 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: RS 412.101.241
-[^8]: RS 412.101.241
+[^8]: Nouvelle teneur selon le ch. III 36 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: RS 412.101.241
