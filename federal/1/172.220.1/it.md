@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Legge del 24 marzo 2000 sul personale federale (LPers)"
 short: "LPers"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sul personale federale
 172.220.1
 
 (LPers)
-del 24 marzo 2000 (Stato 1° gennaio 2017)
+del 24 marzo 2000 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1,
@@ -914,27 +914,35 @@ articoli 34 e 36.
 Art. 2665
 
 Sezione 3a: Trattamento dei dati66
-Art. 27
+Art. 2767
 
-Principi67
+Gestione del personale
 
-1 Il datore di lavoro tratta i dati personali necessari alla gestione del personale e dei
+1 Il datore di lavoro tratta in forma cartacea e in uno o più sistemi d’informazione i
 
-salari.
-2 Le
-
-disposizioni d’esecuzione disciplinano nel quadro della legge federale del
-19 giugno 199268 sulla protezione dei dati:
-a.
+dati dei suoi impiegati necessari per l’adempimento dei compiti previsti dalla presente legge, in particolare per:
 
 64
 65
 66
 67
-68
 
-le condizioni e le competenze per il trattamento di dati personali degni di
-particolare protezione relativi a misure sociali, nonché a procedimenti esecutivi, amministrativi e penali;
+a.
+
+determinare il fabbisogno di personale;
+
+b.
+
+garantire l’organico necessario mediante il reclutamento di collaboratori;
+
+c.
+
+conteggiare i salari e gli stipendi, tenere fascicoli personali ed effettuare
+comunicazioni alle assicurazioni sociali;
+
+d.
+
+promuovere lo sviluppo dei collaboratori e fidelizzarli;
 
 Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
 (RU 2013 1493; FF 2011 5959).
@@ -942,9 +950,8 @@ Abrogato dal n. I della L del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 20
 FF 2011 5959).
 Introdotto dal n. I 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5583;
 FF 2010 6213).
-Nuovo testo giusta il n. I 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5583; FF 2010 6213).
-RS 235.1
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione,
+in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
 
 13
 
@@ -952,318 +959,94 @@ RS 235.1
 
 Consiglio federale e Amministrazione federale
 
-b.
-
-le condizioni e le competenze per il trattamento di dati personali degni di
-particolare protezione e profili della personalità ai sensi dell’articolo 3 lettere c e d della legge federale del 19 giugno 1992 sulla protezione dei dati,
-per quanto necessario per lo sviluppo del personale e previo accordo scritto
-della persona interessata;
-
-c.
-
-i termini di conservazione dei dati, l’organizzazione dei sistemi automatizzati nonché la sicurezza dei dati; possono prevedere l’accesso ai dati
-mediante procedure di richiamo.
-
-3 I servizi competenti possono trasmettere dati personali a terzi soltanto se vi è una
-
-corrispondente base legale oppure se la persona interessata vi acconsente per scritto.
-Art. 27a69
-
-Sistema d’informazione concernente il personale
-
-1 Il Dipartimento federale delle finanze (DFF) gestisce per conto dell’Amministra-
-
-zione federale un sistema d’informazione concernente il personale. Tale sistema
-serve all’adempimento dei compiti previsti dalla presente legge, in particolare:
-a.
-
-la gestione centralizzata dei dati personali degli impiegati dell’Amministrazione federale e la loro utilizzazione da parte delle unità amministrative;
-
-b.
-
-il trattamento dei dati concernenti il salario e l’esecuzione di valutazioni,
-simulazioni di budget e pianificazioni delle spese di personale;
-
-c.
-
-l’integrazione della gestione dei dati nel sistema di gestione finanziaria e di
-contabilità;
-
-d.
-
-la gestione dei dati utili al promovimento dei quadri e allo sviluppo delle
-capacità gestionali.
-
-2 I dati di cui al capoverso 1 lettera d sono gestiti con l’accordo dell’impiegato.
-3 Nel
-
-sistema d’informazione concernente il personale possono essere trattati i
-seguenti dati personali degni di particolare protezione:
-
-69
-
-14
-
-a.
-
-nazionalità;
-
-b.
-
-pensionamento per ragioni mediche;
-
-c.
-
-congedo parentale;
-
-d.
-
-riduzione della capacità al guadagno;
-
 e.
 
-livello di valutazione assegnato sulla base della valutazione delle prestazioni;
+mantenere e migliorare le qualifiche dei collaboratori;
 
 f.
 
-competenze sociali e professionali;
+provvedere alla pianificazione, alla gestione strategica e al controllo mediante analisi di dati, confronti, rendiconti e la pianificazione di misure.
 
-g.
+2 Può trattare, in quanto necessari all’adempimento dei compiti di cui al capoverso 1,
 
-dati concernenti lo sviluppo del personale, in particolare il promovimento
-dei quadri, lo sviluppo delle capacità gestionali e la valutazione delle potenzialità;
-
-h.
-
-pignoramento del salario.
-
-Introdotto dal n. I 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5583;
-FF 2010 6213).
-
-Personale federale. L
-
-172.220.1
-
-4 Ciascuna unità amministrativa rileva i dati dei propri impiegati. È responsabile
-della protezione di tali dati.
-5 I servizi del personale, i centri di prestazione di servizi in materia di personale, i
-servizi finanziari e i servizi responsabili del supporto tecnico hanno accesso al
-sistema d’informazione concernente il personale per quanto sia necessario all’adempimento dei loro compiti.
-6 Il Consiglio federale emana disposizioni d’esecuzione concernenti:
-
+i seguenti dati del personale, inclusi i dati particolarmente degni di protezione e i
+profili della personalità:
 a.
 
-l’organizzazione e la gestione del sistema d’informazione concernente il personale;
+dati relativi alla persona;
 
 b.
 
-il trattamento dei dati, in particolare la raccolta, la conservazione, la comunicazione, l’archiviazione e la distruzione degli stessi;
+dati sullo stato di salute con riferimento alla capacità al lavoro;
 
 c.
 
-i diritti di trattamento dei dati;
+dati sulle prestazioni, sulle potenzialità e sullo sviluppo personale e professionale;
 
 d.
 
-i cataloghi di dati;
+dati necessari nell’ambito della collaborazione all’applicazione del diritto
+delle assicurazioni sociali;
 
 e.
 
-la sicurezza e la protezione dei dati;
+atti procedurali e decisioni di autorità attinenti al lavoro.
 
-f.
+3 È responsabile della protezione e della sicurezza dei dati.
+4 Può comunicare dati a terzi soltanto se una base legale lo prevede oppure se la
 
-la comunicazione, mediante procedura di richiamo, di dati non degni di particolare protezione del sistema d’informazione concernente il personale a organizzazioni e persone esterne all’Amministrazione federale.
-
-Art. 27b70
-
-Dossier di candidatura
-
-1 I candidati a un impiego possono presentare il dossier di candidatura in forma
-
-cartacea o in forma elettronica.
-2 Il datore di lavoro può digitalizzare i dossier di candidatura presentati in forma
-
-cartacea.
-3 Il consenso esplicito dei candidati è necessario per:
+persona interessata vi acconsente per scritto.
+5 Emana disposizioni di esecuzione concernenti:
 
 a.
 
-eseguire test della personalità;
+l’architettura, l’organizzazione e la gestione del sistema o dei sistemi
+d’informazione;
 
 b.
 
-chiedere referenze;
+il trattamento dei dati, in particolare la raccolta, la conservazione, l’archiviazione e la distruzione degli stessi;
 
 c.
 
-chiedere perizie grafologiche.
-
-4 Soltanto i servizi del personale, i centri di prestazione di servizi in materia di
-
-personale e le persone responsabili della scelta finale hanno accesso ai dossier di
-candidatura. Possono trattare tali dossier in un sistema d’informazione se questi sono
-protetti dall’accesso di terzi non autorizzati.
-5 Il datore di lavoro o l’unità amministrativa competente è responsabile della prote-
-
-zione dei dati e della sicurezza del sistema d’informazione; è fatta salva la responsabilità dei dipartimenti i cui centri di prestazione di servizi in materia di personale
-hanno accesso ai dossier di candidatura.
-6 Al termine della procedura di candidatura, i dati dei candidati assunti sono trasferiti
-
-nel sistema d’informazione concernente il personale di cui all’articolo 27a.
-70
-
-Introdotto dal n. I 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5583;
-FF 2010 6213).
-
-15
-
-172.220.1
-
-Consiglio federale e Amministrazione federale
-
-7 I dossier di candidatura cartacei sono restituiti ai candidati non assunti. Eccezion
-fatta per la lettera di candidatura, gli altri dati sono distrutti entro tre mesi. Sono fatti
-salvi accordi particolari con i candidati. La durata di conservazione di un dossier può
-essere prorogata se ciò è necessario per il trattamento di un ricorso secondo
-l’articolo 13 capoverso 2 della legge federale del 24 marzo 199571 sulla parità dei
-sessi.
-
-Art. 27c72
-
-Atti del personale
-
-1 Gli atti del personale possono contenere i seguenti dati personali degni di partico-
-
-lare protezione:
-a.
-
-i dati di cui all’articolo 27b;
-
-b.
-
-i certificati medici;
-
-c.
-
-le conclusioni tratte da constatazioni mediche del servizio medico;
+le autorizzazioni al trattamento dei dati;
 
 d.
 
-la durata delle assenze dovute a malattia o infortunio;
+le categorie di dati di cui al capoverso 2;
 
 e.
 
-le valutazioni delle prestazioni e le concertazioni degli obiettivi, nonché le
-decisioni basate su una valutazione;
+la protezione e la sicurezza dei dati.
 
-f.
+6 Può prevedere la comunicazione di dati non degni di particolare protezione me-
 
-le competenze sociali e professionali;
-
-g.
-
-i risultati dei test della personalità e dei test di valutazione delle potenzialità;
-
-h.
-
-le cariche pubbliche e le occupazioni accessorie;
-
-i.
-
-gli atti procedurali e le decisioni concernenti inchieste disciplinari;
-
-j.
-
-le decisioni di pignoramento del salario;
-
-k.
-
-gli annunci all’AI e le notifiche di infortuni;
-
-l.
-
-le decisioni dell’Ufficio AI, dell’INSAI e dell’assicurazione militare;
-
-m. i dati di cui all’articolo 3 della legge federale del 24 marzo 200073 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri;
-n.
-
-l’appartenenza religiosa degli impiegati del Dipartimento federale degli affari esteri soggetti all’obbligo di trasferimento;
-
-o.
-
-le decisioni del servizio preposto al controllo di sicurezza relativo alle persone;
-
-p.
-
-gli estratti di sentenze giudiziarie per determinare il diritto agli assegni familiari;
-
-q.
-
-gli attestati di lavoro.
-
-2 Il datore di lavoro può digitalizzare i dossier di candidatura presentati in forma
-
-cartacea.
-
-71
-72
-73
-
-16
-
-RS 151.1
-Introdotto dal n. I 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5583;
-FF 2010 6213).
-RS 235.2
-
-Personale federale. L
-
-172.220.1
-
-3 Hanno accesso agli atti del personale soltanto i servizi del personale, i centri di
-
-prestazione di servizi in materia di personale e i superiori responsabili per quanto sia
-necessario all’adempimento dei loro compiti. Possono trattare tali atti in un sistema
-d’informazione se questi sono protetti dall’accesso di terzi non autorizzati.
-4 Il datore di lavoro o l’unità amministrativa competente è responsabile della prote-
-
-zione dei dati e della sicurezza del sistema d’informazione; è fatta salva la responsabilità dei dipartimenti i cui centri di prestazione di servizi in materia di personale
-hanno accesso agli atti del personale.
-5 Le valutazioni delle prestazioni e le decisioni prese sulla base di tali valutazioni
-possono essere conservate per dieci anni al massimo. Allo scadere del termine tali
-documenti sono distrutti.
-6 In via eccezionale, tali documenti possono essere conservati più a lungo se una
-
-controversia concernente il rapporto di lavoro lo giustifica. In tal caso i documenti
-sono distrutti al più tardi al termine del procedimento.
-7 Le disposizioni d’esecuzione disciplinano:
-
-a.
-
-l’organizzazione e la gestione del sistema d’informazione;
-
-b.
-
-i cataloghi di dati;
-
-c.
-
-le misure di protezione di natura tecnica e organizzativa volte a impedire il
-trattamento di dati personali da parte di terzi non autorizzati;
-
-d.
-
-la conservazione e la distruzione dei dati, eccezion fatta per le valutazioni
-delle prestazioni.
-
-Art. 27d74
+diante procedura di richiamo. Emana le disposizioni di esecuzione.
+Art. 27a a 27c68
+Art. 27d69
 
 Fascicoli della Consulenza sociale del personale
 
 1 La Consulenza sociale del personale dell’Amministrazione federale (CSPers) tratta
 
 in forma cartacea e in un sistema d’informazione i dati delle persone che le si rivolgono (clienti) e necessari per:
+
+68
+
+69
+
+14
+
+Introdotti dal n. I 1 della LF del 17 giu. 2011 (RU 2011 5583; FF 2010 6213). Abrogati
+dal n. II 2 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione, con effetto dal 1°
+gen. 2018 (RU 2017 7563; FF 2016 255).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+
+Personale federale. L
+
+172.220.1
+
 a.
 
 consigliare e sostenere i clienti nell’ambito lavorativo, sociale, della salute e
@@ -1272,7 +1055,7 @@ delle finanze;
 b.
 
 decidere in merito alle domande di prestazioni previste dall’ordinanza del
-18 dicembre 200275 concernente il fondo di soccorso del personale federale;
+18 dicembre 200270 concernente il fondo di soccorso del personale federale;
 
 c.
 
@@ -1285,20 +1068,6 @@ la gestione dei casi.
 2 La CSPers può trattare i dati personali degni di particolare protezione e i profili
 
 della personalità dei clienti, necessari all’adempimento dei propri compiti e riguardanti:
-
-74
-75
-
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-RS 172.222.023
-
-17
-
-172.220.1
-
-Consiglio federale e Amministrazione federale
-
 a.
 
 la situazione privata;
@@ -1353,6 +1122,8 @@ ai membri del consiglio del fondo di soccorso del personale federale.
 d’informazione.
 6 Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 
+70
+
 a.
 
 l’organizzazione e la gestione del sistema d’informazione;
@@ -1369,7 +1140,15 @@ d.
 
 i cataloghi di dati.
 
-Art. 27e76
+RS 172.222.023
+
+15
+
+172.220.1
+
+Consiglio federale e Amministrazione federale
+
+Art. 27e71
 Art. 28
 
 Dati relativi alla salute
@@ -1377,11 +1156,6 @@ Dati relativi alla salute
 1 Il servizio medico competente tratta i dati personali degni di particolare protezione
 
 riguardanti la salute e necessari per:
-
-76
-
-18
-
 a.
 
 valutare l’idoneità dei candidati al momento dell’assunzione;
@@ -1391,22 +1165,14 @@ b.
 valutare l’idoneità degli impiegati nel corso della durata del rapporto di
 lavoro;
 
-Introdotto dal n. I della L del 14 dic. 2012 (RU 2013 1493; FF 2011 5959). Abrogato dal
-n. 1 dell’all. alla LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con
-effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-
-Personale federale. L
-
 c.
 
-172.220.1
+valutare i rischi di invalidità e morbilità dei candidati al momento dell’assunzione per funzioni rilevanti per la sicurezza.72
 
-valutare i rischi di invalidità e morbilità dei candidati al momento dell’assunzione per funzioni rilevanti per la sicurezza.77
-
-1bis Può trattare questi dati in un sistema d’informazione.78
+1bis Può trattare questi dati in un sistema d’informazione.73
 1ter Gli impiegati del servizio medico e i servizi responsabili del supporto tecnico
 
-hanno accesso al sistema d’informazione, per quanto sia necessario per l’adempimento dei loro compiti.79
+hanno accesso al sistema d’informazione, per quanto sia necessario per l’adempimento dei loro compiti.74
 1quater Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 
 a.
@@ -1423,7 +1189,7 @@ i cataloghi di dati;
 
 d.
 
-le misure di protezione tecniche e organizzative volte a impedire il trattamento di dati personali da parte di terzi non autorizzati.80
+le misure di protezione tecniche e organizzative volte a impedire il trattamento di dati personali da parte di terzi non autorizzati.75
 
 2 Può comunicare ai servizi interessati informazioni circa le conclusioni tratte da
 constatazioni mediche soltanto nella misura in cui ciò sia necessario per valutare se
@@ -1434,6 +1200,31 @@ per pronunciarsi in merito a pretese desunte dal rapporto di lavoro.
 col consenso scritto della persona interessata; se il consenso è negato, i dati possono
 essere trasmessi soltanto con l’autorizzazione del servizio designato nelle disposizioni d’esecuzione.
 4 L’autorizzazione di cui al capoverso 3 è negata se:
+
+71
+
+72
+73
+74
+75
+
+16
+
+Introdotto dal n. I della L del 14 dic. 2012 (RU 2013 1493; FF 2011 5959). Abrogato dal
+n. 1 dell’all. alla LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con
+effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+
+Personale federale. L
+
+172.220.1
 
 a.
 
@@ -1456,26 +1247,6 @@ Impedimento al lavoro e decesso
 1 Le disposizioni d’esecuzione disciplinano le prestazioni che il datore di lavoro
 
 versa all’impiegato in caso d’impedimento al lavoro dovuto a malattia, infortunio,
-77
-78
-79
-80
-
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-
-19
-
-172.220.1
-
-Consiglio federale e Amministrazione federale
-
 invalidità, servizio militare, servizio di protezione civile e servizio civile nonché a
 maternità.
 2 Determinano le prestazioni ai superstiti in caso di decesso dell’impiegato.
@@ -1494,18 +1265,33 @@ tale impiegato.
 
 del partner registrato dell’impiegato, dei suoi parenti in linea ascendente e discendente o di persone che vivono con lui nella stessa economia domestica, soltanto se
 hanno provocato intenzionalmente o per grave negligenza l’impedimento al
-lavoro.81
+lavoro.76
 Art. 31
 
 Misure e prestazioni sociali
 
 1 Il Consiglio federale disciplina le prestazioni versate agli impiegati per il manteni-
 
-mento dei figli a complemento degli assegni familiari versati secondo gli ordinamenti cantonali sugli assegni familiari.82
+mento dei figli a complemento degli assegni familiari versati secondo gli ordinamenti cantonali sugli assegni familiari.77
 2 Le disposizioni d’esecuzione possono prevedere misure per agevolare la custodia
 
 dei figli. Possono prevedere il versamento di prestazioni a favore degli impiegati che
 assistono o provvedono al mantenimento di persone inabili all’esercizio di un’attività lucrativa, nonché misure per agevolare tale assistenza.
+
+76
+77
+
+Nuovo testo giusta il n. 6 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Nuovo testo giusta il n. 1 dell’all. alla L del 21 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
+
+17
+
+172.220.1
+
+Consiglio federale e Amministrazione federale
+
 3 Le disposizioni d’esecuzione possono prevedere misure e prestazioni per alleviare
 
 le conseguenze di situazioni sociali difficili.
@@ -1520,22 +1306,7 @@ un’intesa, è il tribunale arbitrale (art. 38 cpv. 3) a definire il piano soci
 
 la protezione sociale del personale, in particolare il sostegno degli interessati in caso
 di riorientamento professionale o prestazioni per il pensionamento anticipato.
-
-81
-82
-
-20
-
-Nuovo testo giusta il n. 6 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Nuovo testo giusta il n. 1 dell’all. alla L del 21 mar. 2006 sugli assegni familiari, in vigore
-dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
-
-Personale federale. L
-
 Art. 32
-
-172.220.1
 
 Altre misure e prestazioni
 
@@ -1570,8 +1341,8 @@ g.
 
 riduzioni di prezzo su prestazioni e prodotti della Confederazione.
 
-Sezione 4b:83 Previdenza professionale
-Art. 32a84
+Sezione 4b:78 Previdenza professionale
+Art. 32a79
 
 Personale assicurato
 
@@ -1582,7 +1353,25 @@ invalidità e morte.
 2 Le unità amministrative federali decentralizzate dotate di personalità giuridica e di
 
 contabilità proprie, il cui personale dispone di uno statuto che deroga alla presente
-legge in base a una legge speciale o che in materia di diritto del personale dispongono delle competenze del datore di lavoro in virtù degli articoli 3 capoverso 2 e 37
+legge in base a una legge speciale o che in materia di diritto del personale dispon-
+
+78
+
+79
+
+18
+
+Introdotta dall’all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007
+per l’art. 32e cpv. 3 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per le altre
+disposizioni (RU 2008 577).
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+
+Personale federale. L
+
+172.220.1
+
+gono delle competenze del datore di lavoro in virtù degli articoli 3 capoverso 2 e 37
 capoverso 3, assicurano parimenti i loro impiegati presso PUBLICA.
 Art. 32b
 
@@ -1591,7 +1380,7 @@ Datore di lavoro
 1 Il
 
 Consiglio federale è considerato datore di lavoro ai sensi della legge del
-20 dicembre 200685 su PUBLICA per gli impiegati di cui all’articolo 32a; è fatto
+20 dicembre 200680 su PUBLICA per gli impiegati di cui all’articolo 32a; è fatto
 salvo il capoverso 2.
 2 Le unità amministrative federali decentralizzate dotate di personalità giuridica e di
 
@@ -1599,31 +1388,14 @@ contabilità proprie sono considerate datori di lavoro dei loro impiegati.
 3 Il Consiglio federale designa i rappresentanti dei datori di lavoro della cassa di pre-
 
 videnza della Confederazione (art. 32d cpv. 2) nella Commissione della cassa.
-83
-
-84
-85
-
-Introdotta dall’all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007
-per l’art. 32e cpv. 3 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per le altre
-disposizioni (RU 2008 577).
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-RS 172.222.1
-
-21
-
-172.220.1
 Art. 32c
-
-Consiglio federale e Amministrazione federale
 
 Affiliazione a PUBLICA
 
 1 L’affiliazione dei datori di lavoro a PUBLICA ai sensi dell’articolo 4 capoverso 1
 
-della legge del 20 dicembre 200686 su PUBLICA è conclusa con un contratto di
-diritto pubblico. Il DFF firma il contratto a nome del Consiglio federale.87
+della legge del 20 dicembre 200681 su PUBLICA è conclusa con un contratto di
+diritto pubblico. Il DFF firma il contratto a nome del Consiglio federale.82
 2 I regolamenti della previdenza costituiscono parte integrante del contratto d’affilia-
 
 zione.
@@ -1634,7 +1406,7 @@ lavoro che non siano il Consiglio federale devono inoltre essere approvati dal C
 4 La modifica del contratto di affiliazione richiede l’approvazione del Consiglio
 
 federale se ha conseguenze finanziarie per il datore di lavoro, gli impiegati, gli
-aventi diritto alle rendite o la cassa di previdenza.88
+aventi diritto alle rendite o la cassa di previdenza.83
 Art. 32d
 
 Casse di previdenza
@@ -1642,14 +1414,45 @@ Casse di previdenza
 1 I datori di lavoro con i loro impiegati e con gli aventi diritto alle rendite che da loro
 
 dipendono costituiscono ciascuno una cassa di previdenza. Più datori di lavoro possono costituire con il consenso del Consiglio federale una cassa di previdenza
-comune.
+comune. Il Consiglio federale può prescrivere l’affiliazione di più datori di lavoro a
+una cassa di previdenza comune.84
 2 Le unità amministrative federali decentralizzate dotate di personalità giuridica e di
 
 contabilità proprie, che sottostanno alla presente legge senza deroghe previste da
-leggi speciali e senza disporre di proprie competenze in materia di diritto del personale ai sensi dell’articolo 3 capoverso 2 e dell’articolo 37 capoverso 3, costituiscono
+leggi speciali e senza disporre di proprie competenze in materia di diritto del perso80
+81
+82
+83
+84
+
+RS 172.222.1
+RS 172.222.1
+Nuovo testo del per. giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+Per. introdotto dal n. II 2 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione, in
+vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+
+19
+
+172.220.1
+
+Consiglio federale e Amministrazione federale
+
+nale ai sensi dell’articolo 3 capoverso 2 e dell’articolo 37 capoverso 3, costituiscono
 una cassa di previdenza comune con il datore di lavoro Consiglio federale (cassa di
 previdenza della Confederazione), nella misura in cui le prescrizioni di leggi speciali
-non prevedano altrimenti. Ogni datore di lavoro della cassa di previdenza della Confederazione è parte contraente nel contratto comune di affiliazione.
+non prevedano altrimenti. Con il consenso del Consiglio federale possono affiliarsi
+alla cassa di previdenza della Confederazione anche le unità amministrative federali
+decentralizzate di cui all’articolo 32a capoverso 2.85 Ogni datore di lavoro della
+cassa di previdenza della Confederazione è parte contraente nel contratto comune di
+affiliazione.86
+2bis Se risulta opportuno per motivi di natura attuariale o di tecnica previdenziale, in
+particolare a causa delle dimensioni, della struttura o dei compiti di un datore di
+lavoro, il Consiglio federale può ordinare l’affiliazione a una cassa comune secondo
+il capoverso 1 o accogliere una richiesta di affiliazione alla cassa di previdenza della
+Confederazione.87
 3 Le casse di previdenza stesse assumono i propri costi. Per le casse di previdenza
 
 comuni, PUBLICA tiene una contabilità separata per datore di lavoro.
@@ -1665,23 +1468,6 @@ sentanti dei datori di lavoro e degli impiegati.
 tanza dei datori di lavoro e degli impiegati nell’organo paritetico è proporzionale
 alla quota dei singoli datori di lavoro nel capitale di copertura totale della cassa di
 previdenza.
-
-86
-87
-88
-
-22
-
-RS 172.222.1
-Nuovo testo del per. giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-
-Personale federale. L
-
-172.220.1
-
 3 Il Consiglio federale disciplina in un’ordinanza la designazione degli organi parite-
 
 tici delle singole casse di previdenza. Può delegare questa competenza ai datori di
@@ -1699,6 +1485,23 @@ gli aventi diritto alle rendite che dipendono dal datore di lavoro o dall’unit
 
 precedente cassa di previdenza se lo richiedono gli interessi della Confederazione
 allo scorporo o alla modifica dello statuto.
+
+85
+86
+87
+
+20
+
+Frase introdotta dal n. II 2 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione, in
+vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+Originario: secondo per.
+Introdotto dal n. II 2 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione, in
+vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+
+Personale federale. L
+
+172.220.1
+
 3 Il datore di lavoro competente per gli assicurati attivi dopo lo scorporo o la modifi-
 
 ca dello statuto è competente anche per il finanziamento degli obblighi del datore di
@@ -1725,26 +1528,10 @@ tico della cassa di previdenza.
 3 I contributi dei datori di lavoro e dei lavoratori sono graduati secondo l’età degli
 
 assicurati.
-4 Entro i limiti dell’articolo 66 capoverso 1 della legge federale del 25 giugno 198289
+4 Entro i limiti dell’articolo 66 capoverso 1 della legge federale del 25 giugno 198288
 
 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e
-dell’articolo 331 capoverso 3 CO90, i regolamenti della previdenza possono prevedere deroghe al finanziamento paritetico delle prestazioni per i rischi e delle prestazioni di vecchiaia.91
-
-89
-90
-91
-
-RS 831.40
-RS 220
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-
-23
-
-172.220.1
-
-Consiglio federale e Amministrazione federale
-
+dell’articolo 331 capoverso 3 CO89, i regolamenti della previdenza possono prevedere deroghe al finanziamento paritetico delle prestazioni per i rischi e delle prestazioni di vecchiaia.90
 5 È considerato salario assicurabile il salario sottoposto all’AVS inclusi i supplemen-
 
 ti di cui all’articolo 15. Non sono considerati salario assicurabile i rimborsi di spese
@@ -1764,14 +1551,28 @@ I datori di lavoro riscuotono i contributi dovuti a PUBLICA presso le loro unit�
 amministrative sotto forma di un contributo indipendente dall’età delle persone
 impiegate calcolato sulla somma del guadagno assicurato. Questa disposizione non
 si applica ai datori di lavoro di cui all’articolo 32a capoverso 2.
+88
+89
+90
+
+RS 831.40
+RS 220
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+
+21
+
+172.220.1
 Art. 32i
+
+Consiglio federale e Amministrazione federale
 
 Previdenza per la vecchiaia
 
 1 L’obbligo contributivo per la previdenza per la vecchiaia nel sistema del primato
 
 dei contributi inizia il 1° gennaio dopo il compimento del 21° anno d’età e dura sino
-alla fine dell’obbligo contributivo conformemente alla LAVS92.
+alla fine dell’obbligo contributivo conformemente alla LAVS91.
 2 I regolamenti della previdenza possono prevedere che dopo la fine dell’obbligo
 
 contributivo i contributi della previdenza per la vecchiaia sono costitutivi di rendita
@@ -1793,53 +1594,61 @@ Previdenza in caso d’invalidità e morte
 compimento del 17° anno di età.
 2 Le prestazioni per l’invalidità sono versate quando l’assicurato ne acquisisce il
 
-diritto conformemente all’articolo 23 LPP93 e quando cessa il versamento del salario
-
-92
-93
-
-24
-
-RS 831.10
-RS 831.40
-
-Personale federale. L
-
-172.220.1
-
+diritto conformemente all’articolo 23 LPP92 e quando cessa il versamento del salario
 da parte del datore di lavoro per conclusione del rapporto d’impiego oppure quando
-cessano le prestazioni assicurative sostitutive.94
+cessano le prestazioni assicurative sostitutive.93
 2bis Se non vi è invalidità secondo il capoverso 2 e un esame medico effettuato dal
 servizio medico competente attesta che vi è soltanto invalidità professionale,
 PUBLICA può versare prestazioni d’invalidità, su richiesta del datore di lavoro, nel
 caso in cui i provvedimenti d’integrazione siano stati infruttuosi. Il datore di lavoro
-rimborsa a PUBLICA il capitale di copertura necessario.95
+rimborsa a PUBLICA il capitale di copertura necessario.94
 3 Le prestazioni in caso d’invalidità e morte si basano sull’avere di vecchiaia che
 
 può essere acquisito fino alla fine dell’obbligo contributivo conformemente alla
-LAVS96. Per la determinazione di tale avere i regolamenti della previdenza possono
-prevedere un interesse di proiezione.97
-Art. 32k
+LAVS95. Per la determinazione di tale avere i regolamenti della previdenza possono
+prevedere un interesse di proiezione.96
 
-Rendita transitoria e prestazioni complementari del datore di lavoro
+91
+92
+93
+94
+95
+96
 
-1 In caso di pensionamento prima della fine dell’obbligo contributivo conformemen-
+22
 
-te alla LAVS98, i regolamenti della previdenza prevedono, fino alla rendita di vecchiaia, una rendita transitoria.
-2 La rendita transitoria è finanziata dal datore di lavoro e dall’assicurato nell’ambito
+RS 831.10
+RS 831.40
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+Introdotta dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+RS 831.10
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
 
-di una procedura di copertura del capitale. Il datore di lavoro partecipa al finanziamento in ragione del 50 per cento al massimo. La quota del datore di lavoro può
-essere aumentata a favore degli assicurati di determinate categorie di personale
-oppure per motivi sociali.
-3 In aggiunta alle prestazioni di PUBLICA, il Consiglio federale può prevedere, per
+Personale federale. L
 
-determinate categorie di personale che non possono restare in servizio fino all’età di
-pensionamento ordinaria, una prestazione supplementare di durata determinata
-finanziata e versata dal datore di lavoro.
+Art. 32k97
+
+172.220.1
+
+Rendite transitorie
+
+1 Le disposizioni d’esecuzione possono prevedere una rendita transitoria nei casi in
+
+cui il pensionamento avvenga prima di raggiungere l’età di pensionamento di cui
+all’articolo 21 LAVS98. La rendita transitoria è di regola finanziata dagli impiegati.
+In singoli casi i datori di lavoro possono partecipare al finanziamento della rendita
+transitoria in ragione del 50 per cento al massimo.
+2 La partecipazione del datore di lavoro al finanziamento della rendita transitoria può
+
+essere superiore al 50 per cento per determinate categorie di personale o per motivi
+di ordine sociale.
 Art. 32l
 
-Adeguamento delle rendite al rincaro mediante i redditi
-patrimoniali di PUBLICA
+Adeguamento delle rendite al rincaro mediante i redditi patrimoniali
+di PUBLICA
 
 1 L’organo
 
@@ -1853,27 +1662,6 @@ una riserva di fluttuazione di almeno il 15 per cento.
 vale per tutti i datori di lavoro. Non ha conseguenze per gli ex impiegati federali che
 al momento dell’adeguamento ricevono le loro rendite da un istituto di previdenza
 che non sia PUBLICA oppure da un’altra cassa previdenziale che fa parte di
-94
-95
-96
-97
-98
-
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-Introdotta dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-RS 831.10
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-RS 831.10
-
-25
-
-172.220.1
-
-Consiglio federale e Amministrazione federale
-
 PUBLICA. La decisione non incide nemmeno sugli aventi diritto alle rendite che
 fanno parte di un effettivo chiuso (art. 23 cpv. 2, secondo per. della L del 20 dic.
 200699 su PUBLICA) fintanto ch’essi non siano trasferiti nella Cassa di previdenza
@@ -1881,8 +1669,8 @@ della Confederazione secondo l’articolo 24 capoverso 4 della legge del 20 dice
 2006 su PUBLICA.
 Art. 32m100
 
-Adeguamento straordinario delle rendite al rincaro e versamento
-di assegni unici da parte dei datori di lavoro
+Adeguamento straordinario delle rendite al rincaro e versamento di
+assegni unici da parte dei datori di lavoro
 
 1 Se i redditi patrimoniali della cassa di previdenza non consentono alcun adegua-
 
@@ -1898,9 +1686,26 @@ a.
 gli ex impiegati che al momento dell’entrata in vigore di una misura di cui al
 capoverso 1 ricevono la loro rendita da un istituto di previdenza che non sia
 PUBLICA oppure da un’altra cassa di previdenza che fa parte di PUBLICA,
+
+97
+
+Nuovo testo giusta il n. I 2 della LF del 17 mar. 2017 sul programma di stabilizzazione
+2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+98
+RS 831.10
+99
+RS 172.222.1
+100 Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+
+23
+
+172.220.1
+
+Consiglio federale e Amministrazione federale
+
 o dipendono da un altro datore di lavoro affiliato a PUBLICA nel quadro di
 una cassa di previdenza comune ai sensi dell’articolo 32d capoversi 1 e 2; e
-
 b.
 
 gli aventi diritto alle rendite che fanno parte di un effettivo chiuso (art. 23
@@ -1916,9 +1721,6 @@ Art. 33
 
 sue organizzazioni in merito a tutte le questioni importanti in materia di personale.
 2 Consultano il personale e le sue organizzazioni:
-
-99
-100
 
 a.
 
@@ -1938,18 +1740,7 @@ d.
 prima del trasferimento a terzi di parti dell’amministrazione o di un’azienda
 o parte di un’azienda;
 
-RS 172.222.1
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-101 RS 172.222.1
-
-26
-
-Personale federale. L
-
 e.
-
-172.220.1
 
 per questioni legate alla sicurezza sul lavoro o ai provvedimenti sull’igiene
 del lavoro in virtù dell’articolo 6 capoverso 3 della legge sul lavoro del
@@ -1973,6 +1764,21 @@ il datore di lavoro pronuncia una decisione.
 
 personale sottoposto a un obbligo di trasferimento secondo l’articolo 21 capoverso 1
 lettere a e cbis non è ammesso il ricorso.103
+101
+102
+103
+
+24
+
+RS 172.222.1
+RS 822.11
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+
+Personale federale. L
+
+172.220.1
+
 2 La procedura di prima istanza nonché la procedura di ricorso di cui all’articolo 36
 
 sono gratuite, tranne nei casi di temerarietà.104
@@ -1993,32 +1799,6 @@ Decisione su ricorso in caso di disdetta
 
 parte del datore di lavoro e non deferisce l’affare in via eccezionale all’autorità
 inferiore, l’autorità di ricorso è tenuta:
-
-102
-103
-104
-105
-106
-107
-
-RS 822.11
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-
-27
-
-172.220.1
-
-Consiglio federale e Amministrazione federale
-
 a.
 
 ad attribuire un’indennità al ricorrente, se mancano motivi oggettivi sufficienti per la disdetta ordinaria o motivi gravi per la disdetta immediata,
@@ -2048,9 +1828,31 @@ denza oppure, se ciò non è possibile, gli propone un altro lavoro ragionevolme
 esigibile, se l’autorità di ricorso ha accolto il ricorso contro una decisione concernente la disdetta del rapporto di lavoro per uno dei seguenti motivi:
 a.
 
+104
+105
+106
+107
+108
+
 la disdetta è stata pronunciata poiché l’impiegato, in buona fede, ha sporto
 denuncia ai sensi dell’articolo 22a capoverso 1 o ha segnalato un’irregolarità
 ai sensi dell’articolo 22a capoverso 4, oppure ha deposto come testimone;
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+
+25
+
+172.220.1
+
+Consiglio federale e Amministrazione federale
 
 b.
 
@@ -2070,23 +1872,7 @@ la disdetta è discriminatoria ai sensi degli articoli 3 o 4 della legge del
 un’indennità corrispondente di regola almeno a sei stipendi mensili e al massimo a
 uno stipendio annuo invece del mantenimento dell’impiego secondo il capoverso 1.
 Art. 35111
-
-108
-
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-109 RS 220
-110 RS 151.1
-111 Abrogato dal n. I della L del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-
-28
-
-Personale federale. L
-
 Art. 36112
-
-172.220.1
 
 Autorità giudiziarie di ricorso
 
@@ -2115,6 +1901,32 @@ Controversie su componenti salariali al merito
 Nelle controversie concernenti componenti salariali al merito il ricorso a un’autorità
 giudiziaria (art. 36) è ammissibile soltanto per violazione della parità dei sessi.
 
+109
+110
+111
+112
+113
+114
+115
+
+26
+
+RS 220
+RS 151.1
+Abrogato dal n. I della L del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+Nuovo testo giusta il n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+RS 173.32
+Introdotto dal n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+
+Personale federale. L
+
+172.220.1
+
 Sezione 7: Disposizioni d’esecuzione
 Art. 37
 
@@ -2129,34 +1941,13 @@ federale o il Tribunale federale non emanino per il loro personale disposizioni 
 3 Gli altri datori di lavoro emanano le disposizioni d’esecuzione, per quanto la
 
 presente legge non attribuisca tale competenza unicamente al Consiglio federale.116
+3bis Le unità amministrative alle quali il Consiglio federale ha delegato le compe-
 
-112
-113
-114
-115
-116
-
-Nuovo testo giusta il n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-RS 173.32
-Introdotto dal n. 12 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-
-29
-
-172.220.1
-
-Consiglio federale e Amministrazione federale
-
-3bis Le unità amministrative alle quali il Consiglio federale ha delegato le competenze del datore di lavoro secondo l’articolo 3 capoverso 2 emanano disposizioni
+tenze del datore di lavoro secondo l’articolo 3 capoverso 2 emanano disposizioni
 d’esecuzione, fatta salva l’approvazione del Consiglio federale.117
 4 Se il CO118 si applica per analogia conformemente all’articolo 6 capoverso 2, nelle
-
 loro disposizioni d’esecuzione i datori di lavoro possono derogare:
+
 a.
 
 alle disposizioni non imperative del CO;
@@ -2182,9 +1973,30 @@ piano sociale nel quadro del contratto collettivo. Le parti possono conferire al
 
 a.
 
-organi che decidono, invece degli organi statali ordinari, sulle controversie
-tra le parti del CCL; per quanto il CCL non preveda nessun organo contrattuale per la composizione di controversie, il Tribunale amministrativo federale decide in ultima istanza sulle controversie tra le parti del CCL;121
+116
+117
+118
+119
+120
 
+organi che decidono, invece degli organi statali ordinari, sulle controversie
+tra le parti del CCL; per quanto il CCL non preveda nessun organo contratNuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
+FF 2011 5959).
+RS 220
+Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
+Nuovo testo giusta il n. II 1 dell’all. alla L del 17 dic. 2010 sull’organizzazione della
+Posta, in vigore dal 1° ott. 2012 (RU 2012 5043; FF 2009 4573).
+
+27
+
+172.220.1
+
+Consiglio federale e Amministrazione federale
+
+tuale per la composizione di controversie, il Tribunale amministrativo federale decide in ultima istanza sulle controversie tra le parti del CCL;121
 b.
 
 la riscossione di contributi per l’esecuzione del CCL.
@@ -2193,29 +2005,6 @@ la riscossione di contributi per l’esecuzione del CCL.
 
 controverse adiscono una commissione di conciliazione. Quest’ultima sottopone loro
 proposte di soluzione.
-
-117
-118
-119
-120
-121
-
-30
-
-Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493;
-FF 2011 5959).
-RS 220
-Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1493; FF 2011 5959).
-Nuovo testo giusta il n. II 1 dell’all. alla L del 17 dic. 2010 sull’organizzazione della
-Posta, in vigore dal 1° ott. 2012 (RU 2012 5043; FF 2009 4573).
-Nuovo testo del secondo membro del per. giusta il n. 12 dell’all. alla L del 17 giu. 2005
-sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197;
-FF 2001 3764).
-
-Personale federale. L
-
-172.220.1
 
 Sezione 8: Disposizioni finali
 Art. 39
@@ -2242,6 +2031,18 @@ Disposizioni transitorie
 
 dell’articolo 38 necessari all’applicazione della presente legge non sono in vigore, i
 rapporti di lavoro sono retti:
+
+121
+
+122
+123
+124
+
+125
+126
+
+28
+
 a.
 
 nei dipartimenti, nella Cancelleria federale, nelle Commissioni federali di
@@ -2256,6 +2057,25 @@ c.
 
 presso la Posta svizzera, dal regolamento degli impiegati PTT126;
 
+Nuovo testo del secondo membro del per. giusta il n. 12 dell’all. alla L del 17 giu. 2005
+sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197;
+FF 2001 3764).
+[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853,
+2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
+Le mod. possono essere consultate alla RU 2001 894.
+[RU 1959 1217, 1962 300 1288, 1968 136 1639, 1971 105, 1972 196, 1973 157,
+1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
+1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1148 1397 1642, 1992 6,
+1993 820 all. n. 2 1565 art. 13 cpv. 3 2819 2936, 1994 6 279 366, 1995 9 3867
+all. n. 10 5099, 1997 237 305 804, 1998 732, 1999 584, 2000 457 all. 2958.
+RU 2001 2197 all. n. I 4]
+[RU 1993 2915. RU 2003 4209]
+[RU 1996 2127. RU 2007 4477 n. III 6-22]
+
+Personale federale. L
+
+172.220.1
+
 2 Il Consiglio federale può dichiarare applicabili, per una durata limitata, altri atti
 
 legislativi basati sull’ordinamento dei funzionari del 30 giugno 1927127.
@@ -2268,37 +2088,10 @@ retta dalla precedente legislazione.
 dall’ordinamento dei funzionari del 30 giugno 1927, sono automaticamente valevoli
 secondo il nuovo diritto, a meno che siano stati sciolti mediante disdetta ordinaria o
 non rielezione secondo il diritto previgente.
-122
-123
-124
-
-125
-126
-127
-
-[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853,
-2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
-Le mod. possono essere consultate alla RU 2001 894.
-[RU 1959 1217, 1962 300 1288, 1968 136 1639, 1971 105, 1972 196, 1973 157,
-1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
-1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1148 1397 1642, 1992 6,
-1993 820 all. n. 2 1565 art. 13 cpv. 3 2819 2936, 1994 6 279 366, 1995 9 3867
-all. n. 10 5099, 1997 237 305 804, 1998 732, 1999 584, 2000 457 all. 2958.
-RU 2001 2197 all. n. I 4]
-[RU 1993 2915. RU 2003 4209]
-[RU 1996 2127. RU 2007 4477 n. III 6-22]
-[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853,
-2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
-
-31
-
-172.220.1
 Art. 41a128
 
-Consiglio federale e Amministrazione federale
-
-Disposizioni transitorie concernenti la modifica
-del 20 dicembre 2006
+Disposizioni transitorie concernenti la modifica del 20 dicembre
+2006
 
 1 La preparazione del passaggio al primato dei contributi è retta dall’articolo 26 della
 
@@ -2319,13 +2112,25 @@ b.
 basare le prestazioni versate in caso di invalidità o di morte per gli uomini e
 le donne sulla proiezione dell’avere di vecchiaia accumulabile sino al compimento del 65° anno di età.
 
-3 I regolamenti previdenziali prevedono che durante un periodo compreso tra i cin-
+3 ...130
 
-que e i dieci anni i datori di lavoro sgravano dall’uno al due per cento dei contributi,
-a seconda delle classi d’età, gli assicurati attivi che all’entrata in vigore delle presenti disposizioni transitorie hanno già compiuto i 45 anni di età ma non ancora i 55. I
-limiti di cui all’articolo 32g capoverso 1 e la somma totale degli averi di vecchiaia
-regolamentari non vanno comunque superati.
+127
+
+[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853,
+2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
+128 Introdotto dall’all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per il
+cpv. 1 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per i rimanenti cpv.
+(RU 2008 577).
+129 RS 172.222.1
+130 Abrogato dal n. I 2 della LF del 17 mar. 2017 sul sul programma di stabilizzazione 2017–
+2019, con effetto dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+
+29
+
+172.220.1
 Art. 42
+
+Consiglio federale e Amministrazione federale
 
 Entrata in vigore
 
@@ -2333,24 +2138,17 @@ Entrata in vigore
 2 Il Consiglio federale ne stabilisce l’entrata in vigore; può mettere in vigore la legge
 
 in diverse fasi temporali e gradualmente in funzione delle categorie di personale.
-Data dell’entrata in vigore per le FFS: 1° gennaio 2001130
+Data dell’entrata in vigore per le FFS: 1° gennaio 2001131
 per l’Amministrazione federale, le unità amministrative decentralizzate, le commissioni
-federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento131
-e la Posta132: 1° gennaio 2002
+federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento132
+e la Posta133: 1° gennaio 2002
 
-128
-
-129
-130
 131
 132
+133
 
-32
+30
 
-Introdotto dall’all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per il
-cpv. 1 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per i rimanenti cpv.
-(RU 2008 577).
-RS 172.222.1
 Art. 1 cpv. 1 dell’O del 20 dic. 2000 (RU 2001 917).
 Art. 1 cpv. 1 dell’O del 3 lug. 2001 (RU 2001 2197).
 Art. 1 cpv. 1 dell’O del 21 nov. 2001 (RU 2001 3292).
