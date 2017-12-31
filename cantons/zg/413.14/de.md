@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.14"
 title: "Reglement über die Höhere Fachschule für Wirtschaft"
 lang: "de"
-version: "2014-04-18"
-source: "https://www.lexfind.ch/tolv/104798/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/243378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20076"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ Kanton Zug
 Reglement
 über die Höhere Fachschule für Wirtschaft
 (Reglement HFW)
-Vom 7. Oktober 2011 (Stand 18. April 2014)
+Vom 7. Oktober 2011 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
-vom 30. August 20011) und § 6 Bst. c der Delegationsverordnung vom
-23. November 19992),
+vom 30. August 20011) und § 6 Abs. 1 Ziff. 3 der Delegationsverordnung
+(DelV) vom 28. November 20172), *
 erlässt folgendes Reglement:
 
 1. Allgemeines
@@ -61,8 +61,9 @@ ausschlaggebend.
 Aufnahmebedingungen
 1
 Für die Aufnahme in die HFW gelten kumulativ folgende Bedingungen:
-a) mindestens zwei Jahre praktische Erfahrung im kaufmännischen Berufsfeld zwischen dem Abschluss der beruflichen Grundbildung und
-dem Studienbeginn;
+a) mindestens zwei Jahre praktische Erfahrung im kaufmännischen
+Berufsfeld zwischen dem Abschluss der beruflichen Grundbildung
+und dem Studienbeginn;
 b) Berufstätigkeit von mindestens siebzig Prozent, wovon zwanzig Prozent in Form von Familien- oder Freiwilligenarbeit geleistet werden
 kann.
 § 5
@@ -110,8 +111,7 @@ vorhanden ist. Sie erhalten eine Bestätigung für den besuchten Unterricht.
 Sie sind nicht zu Promotionsprüfungen zugelassen.
 2
 Auf Antrag der Bewerberinnen und Bewerber entscheidet die Leitung
-HFW über die Zulassung für jeweils ein Semester. Eintritte können jederzeit
-erfolgen. Austritte erfolgen jeweils auf das Semesterende.
+HFW über die Zulassung für jeweils ein Semester. Eintritte können jederzeit erfolgen. Austritte erfolgen jeweils auf das Semesterende.
 3
 Die Leitung HFW bestimmt die Semestergebühren für Gasthörerinnen und
 Gasthörer.
@@ -167,7 +167,6 @@ f)
 unterstützt die Leitung HFW im Qualifikationsverfahren sowie in weiteren Belangen.
 3
 Die Kommission HFW kann Ausschüsse bilden und Fachleute sowie Gutachterinnen bzw. Gutachter beiziehen.
-
 4
 
 413.14
@@ -278,7 +277,8 @@ Studentinnen und Studenten, die wegen Krankheit, Unfall, Todesfall oder
 anderen zwingenden Gründen zu Einzelprüfungen nicht antreten können,
 haben dies der Prüfungsleitung vor dem betreffenden Termin mitzuteilen.
 2
-Die Studentin bzw. der Student hat bis spätestens zehn Tage nach dem Prüfungstermin nachzuweisen, dass sie/er nicht prüfungsfähig war.
+Die Studentin bzw. der Student hat bis spätestens zehn Tage nach dem
+Prüfungstermin nachzuweisen, dass sie/er nicht prüfungsfähig war.
 3
 Wird der Nachweis nicht erbracht, bewertet die Prüfungsleitung die betreffende Einzelprüfung mit der Note 1.
 § 20
@@ -328,8 +328,7 @@ wiederholt werden.
 5
 Auf Antrag der Studentin bzw. des Studenten entscheidet die Leitung
 HFW, ob das Studium ohne Wiederholung des Studienjahres weitergeführt
-werden kann, ob also ungenügende oder verpasste Einzelprüfungen zusätzlich am nächsten Prüfungstermin abgelegt werden können. Es gilt dafür folgende Voraussetzung: Der Notenschnitt der absolvierten Promotionsprüfung
-ist 4.0 oder höher.
+werden kann, ob also ungenügende oder verpasste Einzelprüfungen zusätzlich am nächsten Prüfungstermin abgelegt werden können. Es gilt dafür folgende Voraussetzung: Der Notenschnitt der absolvierten Promotionsprüfung ist 4.0 oder höher.
 
 5. Diplomarbeit
 § 25
@@ -367,7 +366,8 @@ wird.
 § 28
 Eröffnung der Prüfungsergebnisse
 1
-Ergebnisse der Prüfungen werden schriftlich mit Rechtsmittelbelehrung eröffnet.
+Ergebnisse der Prüfungen werden schriftlich mit Rechtsmittelbelehrung
+eröffnet.
 2
 Der Notenausweis mit den Resultaten aus den jeweiligen Promotionsprüfungen wird von der Leitung HFW unterschrieben.
 § 29
@@ -413,7 +413,7 @@ Die Kosten für die Lehrmittel gehen zulasten der Studentinnen und Studenten.
 § 33
 Rechtspflege
 1
-Die Rechtspflege richtet sich nach §§ 7 und 8 des EG Berufsbildung1).
+Die Rechtspflege richtet sich nach §§ 7 und 8 des EG Berufsbildung3).
 
 9. Übergangs- und Schlussbestimmungen
 § 34
@@ -426,7 +426,7 @@ In allen anderen Belangen, die in diesem Reglement nicht abschliessend
 geregelt sind, entscheidet die Leitung HFW im Rahmen ihres Pflichtenhefts
 und nach Absprache mit der Vorgesetzten bzw. dem Vorgesetzten.
 
-1)
+3)
 
 10
 
@@ -438,25 +438,24 @@ Weitergeltung bisherigen Rechts
 1
 Für Studentinnen und Studenten, die bis und mit Herbst 2013 diplomiert
 werden, gelten §§ 11 bis 18 des Reglements über die Höhere Fachschule für
-Wirtschaft (Reglement HFW) vom 18. Dezember 20011) sowie §§ 1, 7, 8, 11
-bis 19 des Reglements über die Diplomprüfung an der Höheren Fachschule
-für Wirtschaft (Prüfungsreglement HFW) vom 21. Dezember 20022).
+Wirtschaft (Reglement HFW) vom 18. Dezember 20014) sowie §§ 1, 7, 8,
+11 bis 19 des Reglements über die Diplomprüfung an der Höheren Fachschule für Wirtschaft (Prüfungsreglement HFW) vom 21. Dezember 20025).
 § 36
 Aufhebung bisherigen Rechts
 1
 Das Reglement über die Höhere Fachschule für Wirtschaft (Reglement
-HFW) vom 18. Dezember 20013) sowie das Reglement über die Diplomprüfung an der Höheren Fachschule für Wirtschaft (Prüfungsreglement HFW)
-vom 21. Dezember 20024) werden mit Abschluss des Bildungsganges am
+HFW) vom 18. Dezember 20016) sowie das Reglement über die Diplomprüfung an der Höheren Fachschule für Wirtschaft (Prüfungsreglement HFW)
+vom 21. Dezember 20027) werden mit Abschluss des Bildungsganges am
 30. September 2013 aufgehoben.
 § 37
 In-Kraft-Treten
 1
 Das vorliegende Reglement tritt am 15. Oktober 2011 in Kraft.
 
-1)
-2)
-3)
 4)
+5)
+6)
+7)
 
 BGS 413.14-A1
 BGS 413.142-A1
@@ -471,46 +470,56 @@ GS 27, 485
 Beschluss
 07.10.2011
 14.04.2014
+28.11.2017
 
 12
 
 Inkrafttreten
 15.10.2011
 18.04.2014
+01.01.2018
 
 Element
 Erlass
 § 30 Abs. 1
+Ingress
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 GS Fundstelle
 GS 31, 259
 GS 2014/012
+GS 2017/076
 
 413.14
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 30 Abs. 1
 
 Beschluss
 07.10.2011
+28.11.2017
 14.04.2014
 
 Inkrafttreten
 15.10.2011
+01.01.2018
 18.04.2014
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 GS Fundstelle
 GS 31, 259
+GS 2017/076
 GS 2014/012
 
 13
