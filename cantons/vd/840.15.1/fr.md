@@ -1,494 +1,732 @@
 ---
 jurisdiction: "VD"
 number: "840.15.1"
-title: "RÈGLEMENT appliquant la loi du 4 mars 1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation"
+title: "RÈGLEMENT d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif"
 lang: "fr"
-version: "1998-12-16"
-source: "https://www.lexfind.ch/tolv/105143/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/105155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20109"
 format: "pdf"
 ---
 
-Adopté le 06.05.1988, entrée en vigueur le 06.05.1988 - Etat au 01.04.2004 (en vigueur)
+Entrée en vigueur dès le 01.01.2018 jusqu'au 31.12.2019 (Actuelle)
+Document généré le : 15.11.2019
 
 RÈGLEMENT
 840.15.1
-appliquant la loi du 4 mars 1985 concernant la démolition, la transformation et la
-rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins
-que l'habitation
-(RLDTR)
-du 6 mai 1988
-
+d'application de la loi du 10 mai 2016 sur la préservation et la
+promotion du parc locatif
+(RLPPPL)
+du 25 octobre 2017
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+vu la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (LPPPL)[A]
+vu le préavis du Département des institutions et de la sécurité
 
-vu la loi du 4 mars 1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation A, ainsi que
-l'utilisation de logements à d'autres fins que l'habitation (ci-après : la loi)
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce B
 arrête
-
-Chapitre I
-
-Définitions
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 1
-Travaux de rénovation (art. 1er de la loi) 1
-1
-En règle générale, les travaux de rénovation qui ne s'inscrivent pas dans le cadre de l'entretien courant du bâtiment sont
-soumis à autorisation.
-2
 
-Le Département de l'agriculture, de l'industrie et du commerce A (ci-après : le département) peut toutefois dispenser le
-propriétaire de présenter une demande lorsque les travaux envisagés représentent un coût inférieur aux 20 % de la valeur à
-neuf de l'assurance-incendie de l'immeuble B. Si le bâtiment n'est pas taxé en valeur à neuf, la valeur de référence est
-déterminée par le volume du bâtiment retenu par l'ECA, multiplié par un prix au m3 de 525.-, correspondant à 105 points à
-l'indice ECA (100,0 en janvier 1990).
-3
+Autorité compétente
 
-Lorsque les travaux ne concernent qu'une partie du bâtiment, le calcul de la valeur de référence est établi selon les
-directives du département.
+1 Le département en charge du logement (ci-après : le département) exerce les compétences que lui
+
+attribue la LPPPL par l'intermédiaire de son service en charge du logement (ci-après : le service).
+
+Chapitre I
 Art. 2
-Logements occupés par le propriétaire (art. 1er de la loi)
-1
-Sont assimilés aux logements occupés par le propriétaire, et par là même ne sont pas soumis à la loi A, les logements
-vacants occupés en dernier lieu par leur propriétaire.
-Art. 3
-Communes soumises à la loi (art. 2 de la loi)
-1
-A
-La loi est applicable dans l'ensemble des communes du canton.
-2
 
-Sur proposition de la Municipalité, le Conseil d'Etat peut soustraire une commune à l'application de la loi.
+Préservation du parc locatif
+Champ d'application territorial
+
+1 Le Conseil d'Etat publie la liste des districts concernés par la pénurie au sens de l'article 2 LPPPL en
+
+principe en janvier de chaque année ; elle vaut pour l'année en cours.
+
+2 La commune ou le groupe de communes se trouvant dans une même situation en termes de
+
+logement qui souhaite faire valoir sa situation particulière pour être inscrit sur la liste prévue à
+l'article 2, alinéa 2 de la LPPPL ou en être retiré, adresse sa requête motivée au Conseil d'Etat.
+3 La commune ou le groupe de communes indique en particulier quel est le parc de logements vacants
+
+à louer et à vendre sur leur territoire.
+
+4 La municipalité ou les municipalités donnent toute indication utile au Conseil d'Etat, notamment en
+
+termes des besoins de la population, de taux de logements vacants sur le territoire, de planification
+(plans de quartier récemment adoptés ou en cours d'élaboration, etc.) ou de permis de construire
+récemment délivrés pour la construction de logements en location.
+
+Art. 3
+
+Calcul de la valeur à neuf assurance incendie
+
+1 Pour les immeubles à affectation mixte, la valeur à neuf assurance incendie (ECA) de référence
+
+correspond au ratio de la partie logement, y compris les parties communes, caves ou galetas.
+
+1
+
+2 L'indice ECA de référence (base 100 = 1990) est celui valable au jour où le propriétaire dépose sa
+
+demande de démolition, de rénovation, de transformation, de changement d'affectation ou d'aliénation
+aux autorités compétentes ou accomplit l'acte qui, sans exclusion au sens de l'article 3, alinéa 1, lettre
+c LPPPL, serait soumis à cette loi.
+3 Le propriétaire produit les documents justificatifs en particulier la police ECA complète, avec le détail
+
+des volumes et valeurs, aux autorités concernées, notamment la commune et le département en
+charge du logement.
+
+4 Durant la période de contrôle des loyers instaurée en vertu de l'article 14 LPPPL sur un immeuble
+
+rénové, transformé ou reconstruit après démolition, le propriétaire ne peut pas faire valoir que la valeur
+de cet immeuble rénové, transformé ou reconstruit serait supérieure à la valeur à neuf assurance
+incendie de référence pour échapper au contrôle des loyers ; il ne pourra pas non plus se prévaloir de
+cette valeur de référence pour vendre un appartement loué soumis à un tel contrôle du loyer.
 
 Art. 4
-Catégories de logements touchées par la pénurie (art. 3 de la loi)
-1
-Seuls les logements correspondant par le prix, le nombre de pièces et, de manière générale, les caractéristiques, à un
-besoin de la population peuvent entrer dans une catégorie touchée par la pénurie.
 
-Chapitre II
+Calcul de la surface nette
 
-Procédure
+1 La surface nette intra-muros ou surface utile principale (ci-après : SUP) est calculée selon la
+
+norme SIA 416, édition 2003. Dans les sous-pentes, la surface est mesurée à compter d'une hauteur
+libre de 1,3 m. Le propriétaire fournit un jeu de plans à l'échelle 1 : 100, ou tous documents probants,
+aux autorités compétentes.
 
 Art. 5
-Principe de l'assujettissement 1
-1
-Lorsqu'il existe un doute sur le principe de l'assujettissement des travaux ou du changement d'affectation à la loi A, le
-propriétaire peut demander au département de prendre une décision formelle sur ce point. Cette décision est susceptible de
-recours.
+
+Achat en bloc à titre d'investissement
+
+1 L'acheteur qui acquiert un immeuble à titre d'investissement sans intention d'en soustraire la majorité
+
+de la substance du marché locatif doit attester vouloir maintenir durablement cette vocation locative
+principale dans une clause spécifique de l'acte de vente. Il en produit une copie au registre foncier qui
+contrôle que cette attestation y figure.
+
 Art. 6
-Présentation de la demande
-1
-Lorsqu'une autorisation est nécessaire, la demande est présentée par le propriétaire au moyen de la formule ad hoc établie
-par le département.
 
-840.15.1
-2
+Principe de l'assujettissement
 
-R. d'applic. LDTR
+1 Lorsqu'il existe un doute sur le principe de l'assujettissement à la loi en cas de démolition, de
 
-La demande d'autorisation est adressée:
-– à la Municipalité, jointe au questionnaire général pour demande de permis de construire, lorsque l'opération
-envisagée nécessite l'octroi d'un tel permis;
-– à l'Office communal du logement ou à la Municipalité dans les autres cas.
+transformation, de rénovation, de changement d'affectation ou d'aliénation, le propriétaire peut
+demander au département de statuer.
 
-3
-
-Lorsque les travaux ou le changement d'affectation portent sur des logements n'appartenant pas à une catégorie où sévit la
-pénurie, le propriétaire peut se borner à indiquer ce motif dans sa demande d'autorisation, sous la rubrique «observations»
-de la formule officielle. En cas de doute sur l'appartenance des logements à une catégorie où sévit la pénurie, le propriétaire
-s'informe sur ce point auprès de la commune du lieu de situation de l'immeuble (ci-après: la commune).
 Art. 7
 
-Examen du dossier par l'autorité communale
-a) Examen préliminaire
+Présentation de la demande de démolition, de rénovation ou de transformation
 
-1
+1 La demande est adressée à la commune du lieu de situation de l'immeuble avec au minimum :
 
-A réception de la demande, la commune s'assure que le questionnaire de demande d'autorisation est dûment rempli, signé,
-et accompagné de toutes les pièces requises.
+a.
+
+l'état locatif avant travaux et celui prévu après travaux (avec les surfaces) ;
+
+b.
+
+une copie récente de la police assurance incendie (ECA) complète, avec le détail des volumes et
+valeurs ;
+
+c.
+
+un rapport technique ou une expertise sur l'état de l'immeuble ;
+
+d.
+
+un descriptif des travaux et des coûts ;
+
+e.
+
+un jeu de plans au 1 : 100 avec l'état ancien en teinte grise, les parties démolies en teinte jaune
+et les modifications projetées en teinte rouge.
+
 2
-
-Les envois incomplets peuvent être refusés et retournés au requérant.
 
 Art. 8
 
-b) Emission du préavis
+Présentation de la demande de changement d'affectation
 
-1
+1 La demande est adressée à la commune du lieu de situation de l'immeuble avec au minimum :
 
-La commune examine le dossier et donne son préavis. Elle apporte toutes précisions utiles au département, notamment en
-ce qui concerne les catégories de logements touchées par la pénurie; ou encore, lorsque son appréciation découle du critère
-de l'intérêt général, au sens de l'article 4, alinéa 1, de la loi A.
-c) Transmission du dossier au canton 1
+a.
+
+les baux des logements concernés ;
+
+b.
+
+les motifs et le bénéficiaire de la demande ;
+
+c.
+
+en cas de travaux, le descriptif et le coût de ces derniers et un jeu de plans au 1 : 100, avec l'état
+ancien en teinte grise, les parties démolies en teinte jaune et les modifications projetées en
+teinte rouge.
 
 Art. 9
-1
 
-Le dossier est adressé par la commune :
-–
+Présentation de la demande en cas de rénovation de logements isolés
 
-–
+1 La demande de rénovation de logements isolés est adressée au département avec :
+
+a.
+
+l'état locatif de l'immeuble (avec les surfaces) ;
+
+b.
+
+le loyer prévu après travaux ;
+
+c.
+
+une copie récente de la police assurance incendie (ECA) complète, avec le détail des volumes et
+valeurs ;
+
+d.
+
+un rapport sur l'état du logement (photos, etc.) ;
+
+e.
+
+un descriptif des travaux et des coûts ;
+
+f.
+
+en cas de restructuration ou de transformation, un jeu de plans au 1 : 100, avec l'état ancien en
+teinte grise, les parties démolies en teinte jaune et les modifications projetées en teinte rouge.
+
 Art. 10
 
-au Département des travaux publics, de l'aménagement et des transports A, conformément à la procédure de
-transmission des dossiers définie en matière de permis de construire, lorsque l'opération envisagée est
-subordonnée à l'octroi d'un tel permis ;
-au département dans les autres cas.
-Examen du dossier par le département 2
-a) Mesures d'instruction
-aa) Expertise du bâtiment
+Information aux locataires
 
-1
+1 Le propriétaire informe les locataires au plus tard quarante jours avant le dépôt du dossier d'enquête
 
-Le département décide si une expertise technique du bâtiment se justifie. Celle-ci est effectuée par le département,
-conjointement avec la commune si elle le désire.
-2
+publique ou du dossier d'enquête administrative lorsqu'une enquête publique n'est pas requise par
+l'autorité communale, sur la nature des travaux envisagés et leur coût, leur calendrier et la répercussion
+probable qu'il prévoit sur le revenu locatif annuel net des logements de l'immeuble (sans les frais
+accessoires de chauffage et d'eau chaude ni les taxes d'épuration et d'évacuation des déchets). Il leur
+rappelle le délai de trente jours dont ils disposent pour présenter leurs observations ou suggestions.
+2 Le département et la commune peuvent demander au propriétaire qu'il leur communique les
 
-L'expertise est conduite en suivant la méthode MERIP ("Méthode de diagnostic sommaire d'évaluation des dégradations
-et estimation du coût de remise en état des immeubles") ou ses extensions, complétée par des directives du département
-définissant un standard de référence et tenant compte de l'évolution de l'habitat.
+démarches entreprises auprès des locataires, notamment une copie des informations ou du courrier
+type adressés à ces derniers. Lorsque cela s'avère indispensable à l'analyse d'un dossier, notamment
+sous l'angle de l'appréciation technique des travaux, le département peut requérir du propriétaire qu'il
+lui communique les réponses reçues des locataires.
+3 L'information chiffrée du propriétaire relative à la répercussion probable sur le revenu locatif annuel
+
+net des logements de l'immeuble peut s'exprimer en CHF ou en CHF m²/an, et dans tous les cas, en
+pourcentage.
+
 Art. 11
 
-ab) Consultation d'un représentant des locataires et du propriétaire
+Préavis communal
 
-1
+1 La commune motive son préavis lorsque son appréciation découle du critère de l'intérêt général, au
 
-Une consultation d'un représentant des locataires et du propriétaire est effectuée lorsqu'une expertise du bâtiment, au sens
-de l'article 10 du présent règlement, est nécessaire; les représentants sont entendus à cette occasion.
-2
-
-Lorsqu'une expertise ne paraît pas indispensable, le département décide de cas en cas si une consultation se justifie.
+sens de l'article 13, alinéa 1, lettre b de la loi.
 
 3
 
-Tant les locataires que le propriétaire peuvent se faire représenter par la personne de leur choix.
+2 La commune requiert du propriétaire tout complément d'information qu'elle juge utile à
 
-4
+l'établissement de son préavis.
 
-Le département communique par écrit la date de la consultation au propriétaire. Il joint à sa correspondance un avis
-destiné aux locataires. Lorsque l'immeuble est inoccupé, le département adresse l'avis à une association de locataires.
 Art. 12
 
-b) Principe régissant l'octroi d'une autorisation (art. 4 al. 1 de la loi)
+Inspection locale
 
-1
+1 Lorsqu'il souhaite procéder à une inspection locale, le département communique par écrit sa date au
 
-L'autorisation de démolir, transformer, rénover, ou changer l'affectation d'un logement est notamment accordée lorsque
-l'opération envisagée apparaît indispensable ou opportune sur le plan technique.
-2
+propriétaire et à la commune. Il joint à sa correspondance un avis destiné aux locataires, charge au
+propriétaire de l'afficher dès réception dans l'immeuble, à l'endroit adapté à cet effet (panneau
+d'affichage, entrée, etc.).
+2 Les locataires, les propriétaires ou leurs représentants peuvent se faire entendre à l'occasion de
 
-L'analyse financière d'un dossier de démolition-reconstruction, transformation ou rénovation, peut toutefois amener le
-département à fixer certaines limites concernant la répercussion des coûts de l'opération sur les loyers. Ce sera le cas,
-notamment, lorsqu'un immeuble aura été acquis à un prix manifestement surfait.
+l'inspection locale.
+
+3 Lorsque l'immeuble est inoccupé, le département adresse l'avis à une association représentative des
+
+locataires.
+
 Art. 13
-1
 
-c) Autorisations subordonnées à certaines conditions (art. 4 al. 2 de la loi)
-ca) Principe
+Expertise technique
 
-Lorsque la situation du marché apparaît particulièrement tendue dans une commune pour la ou les catégories de
-logements concernées, notamment, le département peut subordonner l'octroi de l'autorisation aux conditions définies à
-l'article 4 de la loi A.
+1 Lorsqu'il procède à une expertise technique, le département applique la méthode MERIP ("Méthode de
 
-840.15.1
+diagnostic sommaire d'évaluation des dégradations et estimation du coût de remise en état des
+immeubles") ou une méthode analogue.
 
-Logement
+Art. 14
 
-Art. 14 1
+Exécution de travaux partiels
 
-…
+1 Lorsque les travaux ne concernent qu'une partie de l'immeuble, le volume à prendre en considération
+
+pour le calcul de la valeur à neuf assurance incendie de référence est déterminé par la surface nette de
+la partie concernée multipliée par le rapport entre le volume du bâtiment et la surface totale nette
+habitable.
+2 Pour les immeubles à affectation mixte, cette valeur correspond au ratio de la partie logement, y
+
+compris les parties communes, caves ou galetas.
 
 Art. 15
 
-cc) Contrôle des loyers (art. 4 al. 3 de la loi) 1
+Changement d'affectation
 
-1
+1 Un logement ou une partie de logement fait l'objet d'un changement d'affectation lorsqu'il est
 
-Le contrôle des loyers est, en règle générale, limité à la première mise en location après travaux. Il peut toutefois porter
-sur 10 ans lorsque les dispositions du droit du bail concernant la protection contre les loyers abusifs ou d'autres prétentions
-abusives du bailleur en matière de baux d'habitations et de locaux commerciaux ne peuvent empêcher des hausses
-contraires aux buts poursuivis par la loi.
+soustrait du marché de la location d'habitation ordinaire.
+
+2 Constitue notamment un tel changement d'affectation la soustraction totale ou partielle de
+
+logements du parc standard de la location par leur mise à disposition sous forme de location meublée
+avec services ou sur des plateformes d'économie collaborative. Une offre occasionnelle ou de brève
+durée est tolérée.
+
 Art. 16
 
-cd) Soumission à autorisation pour la vente de l'immeuble en cours de travaux (art. 4 al. 5 de la loi)
+Affectation temporaire en logement – rôle des communes
 
-1
+1 En tant qu'autorité compétente pour délivrer les permis de construire, d'habiter ou d'utiliser, la
 
-La vente de l'immeuble en cours de travaux est autorisée, pour autant que l'acquéreur reprenne les obligations du vendeur
-découlant de l'application de la loi.
-Art. 17
+commune du lieu de situation de l'immeuble est responsable de l'application de l'article 12,
+alinéa 2 LPPPL.
 
-d) Contenu de la décision et notification 1
+2 Le propriétaire a l'obligation d'annoncer à la commune tout nouveau changement d'affectation dont il
 
-1
-
-Les décisions du département refusant l'octroi d'une autorisation ou l'accordant sous conditions, de même que celles
-fondées sur les articles 8 et 15 de la loi A, doivent être motivées.
-2
-
-Le département notifie sa décision:
-– par envoi sous pli recommandé lorsque l'alinéa 1er est applicable;
-– par envoi sous pli simple dans les autres cas.
-
-3
-
-Il en communique un double à la commune.
+aurait connaissance, avec ou sans travaux, les procédures liées à la législation sur l'aménagement du
+territoire et les constructions étant réservées.
 
 4
 
-La notification peut également se faire par l'intermédiaire de la commune.
+Art. 17
+
+Motivation de la requête – justificatifs techniques
+
+1 Le propriétaire apporte toute précision sur les motifs de sécurité, de salubrité ou d'intérêt général
+
+justifiant la délivrance d'une autorisation (constat de dégâts, injonction de mise en conformité, etc.). Il
+apporte notamment toute précision sur la notion d'intérêt général, par exemple en
+termes d'accroissement de l'offre de logement en location, d'adaptation de l'immeuble aux personnes à
+mobilité réduite ou sur le caractère d'utilité publique de l'affectation requise.
+2 Lorsqu'il entend procéder à des travaux permettant de favoriser les économies d'énergie ou
+
+l'utilisation d'énergies renouvelables, le propriétaire joint à sa demande le bilan thermique de
+l'immeuble ou produit une copie du certificat énergétique du bâtiment. Il donne toute précision utile sur
+les options techniques prévues.
 
 Art. 18
-Modifications de projet et imprévus
-1
-Toute modification apportée à un projet agréé par le département, tout imprévu rencontré en cours de travaux, susceptible
-de modifier sensiblement les coûts de constructions, doit être annoncé au département avant exécution. Les interventions
-urgentes sont toutefois réservées; leur réalisation sera communiquée au département dans les meilleurs délais.
-2
 
-Seuls les modifications de projet et les imprévus justifiés sont pris en considération.
+Répercussion des travaux sur les loyers – conditions particulières
 
-3
+1 Les travaux d'assainissement énergétique ou favorisant l'utilisation d'énergies renouvelables (apport
 
-Les dispositions de la LATC Aapplicables aux modifications apportées à un projet ayant fait l'objet d'un permis de
-construire sont en outre expressément réservées.
+de matériaux d'isolation, pose de panneaux solaires ou de panneaux photovoltaïques, remplacement
+d'une énergie fossile par une énergie renouvelable par exemple) sont répercutés à 100%, au taux
+technique appliqué par le département.
 
-Chapitre III
+2 Le solde des travaux est répercuté selon un pourcentage résultant de l'application de la méthode de la
 
-Rôle des communes
+valeur objective. Cette méthode tient compte notamment de la valeur à neuf assurance incendie de
+l'immeuble, de sa situation, de son environnement et de sa vétusté. Elle tient compte aussi du niveau
+de l'état locatif pratiqué avant travaux.
+3 Le département peut limiter la répercussion des coûts de l'opération sur le revenu locatif net de
+
+l'immeuble (sans les frais accessoires de chauffage et d'eau chaude, ni les taxes d'épuration et
+d'évacuation des déchets). Ce sera le cas, notamment, lorsqu'un immeuble aura été acquis à un prix
+manifestement surfait ou que les loyers avant travaux sont excessifs en regard de la valeur objective
+de l'immeuble.
 
 Art. 19
-En général
-1
-Outre leurs attributions découlant de leur rôle d'autorité de préavis, les communes veillent, en collaboration avec le
-canton, à ce que les buts poursuivis par la loi soient atteints. Elles signalent notamment au département les interventions
-entreprises sans autorisation, se prononcent sur l'opportunité d'exiger la suspension des travaux, et contrôlent l'exécution
-des travaux ayant fait l'objet d'une autorisation.
+
+Modification du projet et imprévus en cours d'exécution
+
+1 Toute modification apportée à un projet agréé par le département, tout imprévu rencontré en cours de
+
+travaux, susceptible d'en modifier sensiblement les coûts, doit être annoncé au département avant
+exécution. Les interventions urgentes sont réservées ; leur réalisation sera communiquée au
+département immédiatement.
+
+2 Seules les modifications de projet approuvées par le département et les interventions urgentes et
+
+justifiées qui lui ont été annoncées à temps seront admises comme surcoûts dans le cadre de
+l'examen du décompte final et de la répercussion admissible des travaux sur l'état locatif.
+
 Art. 20
-Rôle spécifique lié à l'application de l'art. 8 de la loi
-1
-L'application de l'article 8 de la loi Aincombe en priorité à la commune. Elle définit, après avoir entendu le propriétaire, la
-liste des travaux à exécuter.
-2
 
-La commune a également la faculté de signaler les cas d'application au département lorsqu'elle ne s'estime pas en mesure
-d'agir.
+Conditions en matière de changement d'affectation
 
-Chapitre IV
+1 L'autorisation de changement d'affectation peut être limitée à un bénéficiaire précis, pour ses besoins
 
-Dispositions transitoires et finales
+propres et exclusifs.
 
-Art. 21
-1
+2 Si le bénéficiaire n'a plus besoin des locaux, le propriétaire en informe le département et les réaffecte
 
-Dans les communes nouvellement assujetties à la loi A, les interventions engagées sur des immeubles avant
-l'assujettissement desdites communes et qui se prolongent après ne sont pas soumises à autorisation, pour autant qu'elles
-soient réalisées de façon régulière.
-2
-
-Les critères applicables à la révocation des permis de construire sont applicables par analogie.
-
-Art. 22
-1
-
-Le Département de l'agriculture, de l'industrie et du commerce A est chargé de l'exécution du présent règlement qui entre
-immédiatement en vigueur.
-
-en vigueur
-Etat au 01.04.2004
-
-Tableau des modifications ( RLDTR )
-
-840.15.1
-
-Règlement appliquant la loi du 4 mars 1985 concernant la
-démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que
-l'habitation (RLDTR)
-
-840.15.1-01
-
-du 06.05.1988
-
-(RA/FAO 1988 129)
-
-ev le 06.05.1988
-
-(RA/FAO 1988 129)
-
-modif. en
-
-(RA/FAO 1991 271)
-
-ev le 01.07.1991
-
-(RA/FAO 1991 271)
-
-bloc le 21.06.1991
-Art.
-1
-
-Alinéa(s)
-2
-
-Etat
-Modification
-
-historique
+immédiatement à leur vocation initiale de logement loué. L'appartement ainsi remis sur le marché fait
+l'objet d'un contrôle de son loyer conformément à l'article 14 LPPPL.
 
 5
 
-Modification
-
-historique
-
-9
-
-Modification
-
-historique
-
-14
-
-Abrogation
-
-historique
-
-15
-
-Modification
-
-historique
-
-17
-
-Modification
-
-historique
-
-840.15.1-02
-
-En vigueur le
-
-modif. en
-
-(RA/FAO 1998 583)
-
-ev le 16.12.1998
-
-(RA/FAO 1998 583)
-
-bloc le 16.12.1998
-Art.
-10
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-840.15.1
-
-Tableau des commentaires (RLDTR)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement appliquant la loi du 4 mars 1985 concernant la démolition, la
-transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation
-de logements à d'autres fins que l'habitation (RLDTR)
-du 06.05.1988
-
-Préambule
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-Comm. B : Actuellement Département des institutions et de la sécurité
-
-Art. 1
-
-lien vers article
-
-Comm. A : Actuellement Département des institutions et de la sécurité
-Comm. B : Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les
-éléments naturels (RSV 963.41)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Actuellement Département des institutions et de la sécurité
-
-Art. 13
-
-lien vers article
-
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-
-Art. 17
-
-lien vers article
-
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-
-Art. 18
-
-lien vers article
-
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
-
-Art. 20
-
-lien vers article
-
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
-
 Art. 21
 
-lien vers article
+Vente de l'immeuble durant la période de contrôle
 
-Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
+1 La vente de l'immeuble en cours de travaux ou durant la période de contrôle instaurée par le
+
+département ne peut être admise que pour autant que l'acquéreur reprenne expressément, dans une
+clause de l'acte de vente, les obligations du vendeur découlant de l'application de la loi.
 
 Art. 22
 
-lien vers article
+Examen des motifs d'autorisation
 
-Comm. A : Actuellement Département des institutions et de la sécurité
+1 En cas de doute sur le fait que l'immeuble soit soumis au régime de la PPE dès sa construction,
+
+notamment lorsque le feuillet RF n'est pas ou plus grevé d'une mention de "PPE avant construction", le
+propriétaire fournit au service tout justificatif démontrant que tel a bien été le cas dès la construction
+(permis de construire, d'habiter, acte constitutif de propriété par étages, premiers baux à loyers, etc.).
+
+Art. 23
+
+Conditions
+
+1 Le département peut fixer un prix de vente et un niveau de loyer net (sans les frais accessoires de
+
+chauffage et d'eau chaude, ni les taxes d'épuration et d'évacuation des déchets) maximum sur la base
+de son appréciation de la valeur objective du logement. Il applique les mêmes critères que ceux pris en
+compte en cas de travaux de rénovation, de transformation ou de démolition soumis à la LPPPL.
+
+Art. 24
+
+Interventions entreprises sans autorisation – rôle des communes
+
+1 La commune signale sans délai au département les interventions entreprises sans autorisation et
+
+contrôle l'exécution des travaux ayant fait l'objet d'une autorisation.
+
+Chapitre II
+Art. 25
+
+Promotion du parc locatif
+
+Logements à loyers abordables (LLA)
+
+1 Un logement conserve le statut de LLA et est soumis aux obligations qui en découlent :
+
+a.
+
+aussi longtemps que l'imposent les plans et règlements d'affectation fixant des quotas de LUP,
+au sens de l'article 28, alinéa 1, lettre b LPPPL ;
+
+b.
+
+à défaut de tels quotas, durant 25 ans à compter de sa première location après que la
+reconnaissance d'utilité publique lui a été octroyée.
+
+2 Les logements construits ou rénovés grâce à une aide financière au sens de la loi
+
+du 9 septembre 1975 sur le logement (LL), à la fin de la période de contrôle du loyer fondée sur cette loi,
+acquièrent d'office le statut de LLA s'ils sont inclus dans des quotas de LUP au sens de l'article 28,
+alinéa 1, lettre b LPPPL ou s'ils ont bénéficié d'un bonus de surface brute de plancher, au sens des
+articles 28, alinéa 1, lettre a et 29, alinéa 1 LPPPL.
+3 Les logements visés à l'article 27, alinéa 1, lettres b et c LPPPL qui ne bénéficient d'aucune aide
+
+financière de l'Etat peuvent obtenir le statut de LUP pour autant qu'ils répondent aux critères prévus
+dans le présent règlement en matière de LLA.
+4 Lorsqu'ils ne sont pas inclus dans des quotas de LUP, les logements désignés à l'alinéa 2 conservent
+
+le statut de LLA jusqu'à ce que 25 ans se soient écoulés depuis la première mise en location à un loyer
+contrôlé sur la base de la LL.
+6
+
+5 Le contrôle du respect des obligations découlant du statut de LLA visés à l'alinéa 1a, est réalisé par le
+
+département durant les 25 premières années. Il incombe ensuite à la commune du lieu de situation des
+logements.
+
+Art. 26
+
+Reconnaissance d'utilité publique
+
+1 Les LLA faisant l'objet d'une enquête publique sont reconnus d'utilité publique lors de l'octroi du
+
+permis de construire. Le département intègre sa décision de reconnaissance dans la synthèse CAMAC.
+2 Dans les cas non soumis à l'enquête publique, le propriétaire soumet le dossier au département qui
+
+rend une décision dans les 20 jours.
+
+3 Une restriction du droit d'aliéner est inscrite au registre foncier au moment de la reconnaissance.
+
+Art. 27
+
+Limites des surfaces
+
+1 Les LLA doivent respecter les limites de SUP suivantes, définies conformément à la norme SIA 416,
+
+édition 2003 :
+
+1 pièce2 pièces3 pièces4 pièces5 pièces
+Min. 30 m2 50 m2
+
+60 m2
+
+80 m2 100 m2
+
+Max. 40 m2 55 m2
+
+77 m2
+
+99 m2 121 m2
+
+2 Le département peut prévoir, par directive, des dérogations aux limites de surfaces fixées à
+
+l'alinéa 1 concernant les logements protégés ou pour étudiants.
+
+3 Il peut prévoir, par directive, des dérogations aux limites de surfaces fixées à l'alinéa 1:
+
+a.
+
+pour des motifs d'optimisation de l'espace en cas de construction de nouveaux logements ou
+
+b.
+
+lorsque des travaux de transformation de logements existants seraient disproportionnés.
+
+4 Les dérogations prévues aux alinéas 2 et 3 sont accordées par logement.
+5 Les dérogations prévues à l'alinéa 3 ne peuvent s'écarter de plus de 10% des limites de surfaces
+
+fixées à l'alinéa 1, la référence étant la limite basse en cas de dérogation à la baisse et la limite haute
+en cas de dérogation à la hausse.
+6 Le service en charge des assurances sociales et de l'hébergement doit valider les plans des
+
+logements protégés répondant aux critères LLA.
+
+Art. 28
+
+Limites des loyers
+
+1 Les loyers des LLA ne sont pas soumis au contrôle de l'Etat. Cependant, le revenu locatif annuel des
+
+LLA de l'immeuble doit respecter les plafonds fixés à l'alinéa 2.
+
+2 Les loyers des LLA, quels que soient les critères employés pour leur fixation, tous frais accessoires
+
+compris à l'exception des frais de chauffage et d'eau chaude et des taxes d'épuration et d'évacuation
+des déchets, ne peuvent pas dépasser les limites définies par le tableau ci-dessous, en fonction de la
+taille et de la situation géographique du LLA (CHF m²/an) :
+7
+
+Zone géographique / Collocation de la commune
+VI
+
+V
+
+IV
+
+III
+
+II
+
+I
+
+Type CHF m2/anCHF m2/anCHF m2/anCHF m2/anCHF m2/anCHF m2/an
+1 pièce
+
+250
+
+244
+
+238
+
+232
+
+226
+
+220
+
+2 pièces
+
+243
+
+237
+
+231
+
+225
+
+219
+
+213
+
+3 pièces
+
+240
+
+234
+
+228
+
+222
+
+216
+
+210
+
+4 pièces
+
+237
+
+231
+
+225
+
+219
+
+213
+
+207
+
+5 pièces
+
+234
+
+228
+
+222
+
+216
+
+210
+
+204
+
+3 Les limites de l'alinéa 2 sont fondées sur les indices suivants:
+
+-
+
+Indice suisse des prix à la consommation (ISPC) mars 2017 = 100.7 (indice de base 100.0 =
+décembre 2015)
+
+-
+
+Indice zurichois (indice ZH) des coûts de la construction : avril 2016 = 99.2 (indice de
+base 100.0 = avril 2010)
+
+4 Les zones géographiques sont celles établies par l'office fédéral en charge du logement dans le cadre
+
+de la fixation des limites de coûts et des montants des prêts en faveur des immeubles locatifs.
+5 Le service peut, sur production d'une analyse spécifique, augmenter les valeurs plafond de
+
+l'alinéa 2 d'au maximum 5 %, en fonction de performances énergétiques accrues.
+
+6 Le service peut, sur production d'une analyse spécifique, augmenter les valeurs plafond de
+
+l'alinéa 2 d'au maximum 5% pour tenir compte des caractéristiques des logements protégés ainsi que
+des logements pour étudiants.
+7 Les valeurs plafond de l'alinéa 2 sont augmentées de 5% pour les LLA non soumis à quotas qui ne
+
+sont pas des logements protégés ni pour étudiants.
+
+8 Les surfaces, en m² SUP SIA 416 édition 2003, des espaces communautaires exigées ou autorisées
+
+par le département pour les logements étudiants et protégés sont admises au coût correspondant
+aux 3 pièces.
+
+Art. 29
+
+Publication annuelle des loyers maximum par typologie de logement
+
+1 Les montants des limites initiales de loyers prévues par l'article 28 sont adaptés annuellement par le
+
+département, au 1er septembre de chaque année, en tenant compte de 80% de l'évolution de l'ISPC.
+2 En sus, si l'évolution du taux hypothécaire de référence ou celle de l'indice ZH le commande,
+
+notamment en cas de variation rapide, de revalorisation ou de dévalorisation persistante par rapport à
+celui pris en compte en dernier lieu, le Conseil d'Etat peut, après consultation de la CCCL, ordonner une
+adaptation des limites de loyers au nouvel état de fait.
+
+8
+
+Art. 30
+
+Plafonnement du revenu locatif initial
+
+1 Le département fixe le plafond du revenu locatif initial au moment de la première mise en location, à
+
+savoir l'entrée en vigueur du premier bail de l'immeuble reconnu d'utilité publique.
+
+2 Le revenu locatif annuel plafonné se compose de l'ensemble des loyers des LLA de l'immeuble, y
+
+compris les vacants, multiplié par 12, sans les frais de chauffage et d'eau chaude, ni les taxes
+d'épuration et d'évacuation des déchets.
+
+Art. 31
+
+Variation du plafond du revenu locatif des LLA
+
+1 En cours de la vie de l'immeuble, le plafond du revenu locatif est indexé selon l'évolution de l'ISPC
+
+compté à 80%.
+
+2 En sus, si l'évolution du taux hypothécaire de référence le commande, notamment en cas de variation
+
+rapide, de revalorisation ou de dévalorisation persistante de ce taux par rapport à celui pris en compte
+en dernier lieu, le département peut adapter ce plafond au nouvel état de fait.
+3 La variation est calculée annuellement par le département et communiquée au propriétaire ou à son
+
+mandataire jusqu'au 30 juin de l'année considérée.
+
+Art. 32
+
+LLA destinés spécifiquement aux logements protégés
+
+1 Lorsque des LLA sont destinés spécifiquement aux logements protégés, l'obtention de la
+
+reconnaissance d'utilité publique au sens du présent règlement implique la conclusion préalable d'une
+convention réglant le remboursement, par les régimes sociaux, des prestations fournies dans les
+logements protégés, avec le service en charge des assurances sociales et de l'hébergement.
+
+Art. 33
+
+Bonus dans les plans d'affectation communaux
+
+1 Les plans et règlements d'affectation peuvent prévoir l'octroi d'un bonus d'au maximum 10 % de la
+
+surface brute de plancher habitable si au moins 15 % de la surface totale brute de plancher habitable
+est destinée à des LUP.
+2 Les surfaces de plancher habitable de LUP imposées par un quota de LUP ne sont pas prises en
+
+considération dans les composantes du calcul de l'alinéa 1.
+
+Art. 34
+
+Droit de préemption exercé par la commune
+
+1 Au moins 70 % des SUP selon la norme SIA 416 édition 2003, existantes sur un bien-fonds acquis au
+
+moyen du droit de préemption prévu par les articles 31 et suivants de la loi doivent être vouées aux
+LUP. Ce ratio est ramené à 65 % dans le cas où une part de ces surfaces de plancher est affectée à
+d'autres fonctions que l'habitation.
+2 Les nouvelles SUP selon la norme SIA 416 édition 2003 construites sur un bien-fonds acquis au
+
+moyen du droit de préemption prévu par les articles 31 et suivants de la loi doivent être vouées aux
+LUP au moins à 75%, sous réserve du cas d'application de l'article 35, alinéa 2 de la loi.
+3 La commune ayant préempté des logements existants dispose d'un délai de 3 ans pour en faire
+
+reconnaitre le caractère d'utilité publique. Sur demande motivée, le département peut prolonger ce
+délai de 2 ans au maximum.
+9
+
+Chapitre III
+Art. 35
+
+Dispositions finales
+
+Exécution et entrée en vigueur
+
+1 Le Département des institutions et de la sécurité est chargé de l'exécution du présent règlement qui
+
+entre en vigueur le 1er janvier 2018.
+
+10
