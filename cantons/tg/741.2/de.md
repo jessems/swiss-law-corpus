@@ -3,148 +3,91 @@ jurisdiction: "TG"
 number: "741.2"
 title: "Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/89223/de"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/741.2/versions/2664/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18024"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.2
 
-Verordnung des Regierungsrates zum
-Strassenverkehrsgesetz und den Nebenerlassen
-vom 25. Februar 1997 (Stand 1. Januar 2015)
+Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen
 
-§ 1
-Zuständige Behörden
-1 Das Departement für Justiz und Sicherheit übt die Aufsicht über den Strassenverkehr aus und sorgt für den Vollzug der Vorschriften des Bundes und des Kantons, soweit nichts anderes bestimmt ist.
-2 Das Departement für Bau und Umwelt ist zuständig für Erlass, Änderung oder Aufhebung der dauernden Verkehrsanordnungen auf den Staats-, Gemeinde- und Flurstrassen sowie öffentlichen Verkehrsflächen privater Eigentümer.
-3 Das Tiefbauamt und die Verkehrspolizei begutachten Verkehrsanordnungen im
-Auftrag des Departementes für Bau und Umwelt.
-4 Das Strassenverkehrsamt vollzieht die Vorschriften des Bundes und des Kantons
-auf dem Gebiete des Strassenverkehrs, soweit nichts anderes bestimmt ist. Es kann
-Gehbehinderten, die zu ihrer Fortbewegung auf ein Motorfahrzeug angewiesen sind
-und zu Fuss nur kleine Strecken zurücklegen können, Parkierungserleichterungen
-gewähren. *
-5 Die Kantonspolizei überwacht den Verkehr auf den öffentlichen Strassen, vollzieht
-die Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen 1), führt die Verkehrsunfallstatistik und bewilligt den Betrieb
-von Lautsprechern an Fahrzeugen.
-6 … *
-§ 1a *
-Einwendungsverfahren
-1 Vor dem Erlass von Verkehrsanordnungen nach § 1 Absatz 2 führt das Departement
-für Bau und Umwelt in der Regel ein Einwendungsverfahren durch.
-2 Zu diesem Zweck werden die Entwürfe der vorgesehenen Verkehrsanordnungen
-mit dem Hinweis publiziert, dass dazu innert 20 Tagen ab Publikation beim Departement für Bau und Umwelt schriftliche Einwendungen eingereicht werden können.
-3 Für die Publikation gilt § 2.
+vom 25.02.1997 (Stand 01.01.2018)
 
-1)
+###### § 1 Zuständige Behörden
 
-SR 822.221
+<sup>1</sup> Das Departement für Justiz und Sicherheit übt die Aufsicht über den Strassenverkehr aus und sorgt für den Vollzug der Vorschriften des Bundes und des Kantons, soweit nichts anderes bestimmt ist.
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>2</sup> … \*
 
-1
+<sup>3</sup> Das Tiefbauamt und die Verkehrspolizei begutachten im Auftrag des Departementes für Bau und Umwelt Verkehrsanordnungen nach § 33 Abs. 2 des Gesetzes über Strassen und Wege (StrWG)[^1]. \*
 
-741.2
+<sup>4</sup> Das Strassenverkehrsamt vollzieht die Vorschriften des Bundes und des Kantons auf dem Gebiete des Strassenverkehrs, soweit nichts anderes bestimmt ist. Es kann Gehbehinderten, die zu ihrer Fortbewegung auf ein Motorfahrzeug angewiesen sind und zu Fuss nur kleine Strecken zurücklegen können, Parkierungserleichterungen gewähren. \*
 
-RRV zum SVG und den Nebenerlassen
+<sup>5</sup> Die Kantonspolizei überwacht den Verkehr auf den öffentlichen Strassen, vollzieht die Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^2], führt die Verkehrsunfallstatistik und bewilligt den Betrieb von Lautsprechern an Fahrzeugen.
 
-§ 2
-Publikation von Verkehrsanordnungen
-1 Die Veröffentlichung von Verkehrsanordnungen erfolgt für:
-1.
-Staatsstrassen:
-durch das Departement für Bau und Umwelt im Amtsblatt;
-2.
-Gemeinde- und Flurstrassen:
-durch die Gemeindebehörde in ortsüblicher
-Form;
-3.
-öffentliche Verkehrsflächen privater Eigentümer: durch das Departement für
-Bau und Umwelt im Amtsblatt; auf Kosten des Eigentümers.
-§ 3
-Ausnahme-/ Sonderbewilligungen
-1 Das Befahren von ganz oder teilweise gesperrten Strassen sowie Ausnahmen von
-anderen örtlichen Beschränkungen können in Einzelfällen bei Vorliegen wichtiger
-Gründe bewilligt werden.
-2 Der Strasseneigentümer ist in der Regel anzuhören. Ausnahmebewilligungen für
-Waldstrassen werden im Einvernehmen mit dem Kantonsforstamt erteilt.
-3 Für Sonderbewilligungen (Ausnahmetransporte, Nacht- und Sonntagsfahrverbote)
-ist das Strassenverkehrsamt und für die übrigen Bewilligungen die Kantonspolizei
-zuständig.
-§ 4
-Motor- und Radsport
-1 Motor- und radsportliche Veranstaltungen bedürfen der Bewilligung des Departementes für Justiz und Sicherheit. Vorgängig sind die betroffenen Behörden und
-Eigentümer anzuhören.
-§ 5
-Wegschaffen von Fahrzeugen
-1 Die Kantonspolizei kann verkehrsbehindernd oder verkehrsgefährdend aufgestellte
-Fahrzeuge wegschaffen, sofern der Halter beziehungsweise Führer nicht auffindbar
-ist oder der polizeilichen Aufforderung zur Wegschaffung nicht nachkommt.
-2 Die Wegschaffung ist dem Halter so bald als möglich mitzuteilen.
-3 Die Kosten für die Wegschaffung und Unterbringung sind vom Halter zu tragen.
-4 Nach sechs Monaten kann das Polizeikommando nicht abgeholte Fahrzeuge
-freihändig verwerten. Der Erlös wird mit den Kosten und Gebühren verrechnet.
-§ 6
+<sup>6</sup> … \*
 
-...1)
+###### § 1a \* …
 
-§ 7
+###### § 2 Publikation \*
 
-...2)
+<sup>1</sup> Publikationen für Verkehrsanordnungen nach § 33 Abs. 2 StrWG sowie für das Einwendungsverfahren nach § 33 Abs. 3 und Abs. 4 StrWG erfolgen für: \*
 
-1)
-2)
+- 1. \* Kantonsstrassen und -wege: durch das Departement für Bau und Umwelt im Amtsblatt;
+- 2. \* Gemeindestrassen und -wege sowie Flurstrassen: durch die Gemeindebehörde in ortsüblicher Form;
+- 3. öffentliche Verkehrsflächen privater Eigentümer: durch das Departement für Bau und Umwelt im Amtsblatt; auf Kosten des Eigentümers.
 
-2
+###### § 3 Ausnahme-/ Sonderbewilligungen
 
-Änderung und Aufhebung bisherigen Rechtes, ABl. 1997, Seite 436.
-Änderung und Aufhebung bisherigen Rechtes, ABl. 1997, Seite 436.
+<sup>1</sup> Das Befahren von ganz oder teilweise gesperrten Strassen sowie Ausnahmen von anderen örtlichen Beschränkungen können in Einzelfällen bei Vorliegen wichtiger Gründe bewilligt werden.
 
-RRV zum SVG und den Nebenerlassen
+<sup>2</sup> Der Strasseneigentümer ist in der Regel anzuhören. Ausnahmebewilligungen für Waldstrassen werden im Einvernehmen mit dem Kantonsforstamt erteilt.
 
-741.2
+<sup>3</sup> Für Sonderbewilligungen (Ausnahmetransporte, Nacht- und Sonntagsfahrverbote) ist das Strassenverkehrsamt und für die übrigen Bewilligungen die Kantonspolizei zuständig.
 
-§ 8
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. April 1997 in Kraft.
+###### § 4 Motor- und Radsport
 
-3
+<sup>1</sup> Motor- und radsportliche Veranstaltungen bedürfen der Bewilligung des Departementes für Justiz und Sicherheit. Vorgängig sind die betroffenen Behörden und Eigentümer anzuhören.
 
-741.2
+###### § 5 Wegschaffen von Fahrzeugen
 
-RRV zum SVG und den Nebenerlassen
+<sup>1</sup> Die Kantonspolizei kann verkehrsbehindernd oder verkehrsgefährdend aufgestellte Fahrzeuge wegschaffen, sofern der Halter beziehungsweise Führer nicht auffindbar ist oder der polizeilichen Aufforderung zur Wegschaffung nicht nachkommt.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 1 Abs. 4
-§ 1 Abs. 6
-§ 1a
+<sup>2</sup> Die Wegschaffung ist dem Halter so bald als möglich mitzuteilen.
 
-4
+<sup>3</sup> Die Kosten für die Wegschaffung und Unterbringung sind vom Halter zu tragen.
 
-Beschluss
-25.02.1997
-21.09.2010
-21.09.2010
-18.11.2014
+<sup>4</sup> Nach sechs Monaten kann das Polizeikommando nicht abgeholte Fahrzeuge freihändig verwerten. Der Erlös wird mit den Kosten und Gebühren verrechnet.
 
-Inkrafttreten
-01.04.1997
-01.01.2011
-01.01.2011
-01.01.2015
+###### § 6 ...[^3]
 
-Änderung
-Erstfassung
-geändert
-aufgehoben
-eingefügt
+###### § 7 ...[^4]
 
-Amtsblatt
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. April 1997 in Kraft.
+
 keine Angabe
-ABl. 38/2010
-ABl. 38/2010
-ABl. 47/2014
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 25.02.1997 | 01.04.1997 | Erstfassung | keine Angabe |
+| § 1 Abs. 2 | 12.12.2017 | 01.01.2018 | aufgehoben | ABl. 50/2017 |
+| § 1 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 1 Abs. 4 | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 1 Abs. 6 | 21.09.2010 | 01.01.2011 | aufgehoben | ABl. 38/2010 |
+| § 1a | 18.11.2014 | 01.01.2015 | eingefügt | ABl. 47/2014 |
+| § 1a | 12.12.2017 | 01.01.2018 | aufgehoben | ABl. 50/2017 |
+| § 2 | 12.12.2017 | 01.01.2018 | Titel geändert | ABl. 50/2017 |
+| § 2 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 2 Abs. 1, 1. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 2 Abs. 1, 2. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+
+[^1]: RB 725.1
+[^2]: SR 822.221
+[^3]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1997, Seite 436.
+[^4]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1997, Seite 436.
