@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.245"
 title: "Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/133359/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23767"
 format: "pdf"
 ---
@@ -28,9 +28,9 @@ ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in Pflege
 des Departements Gesundheit.
 2 Der Masterstudiengang wird in Kooperation mit der Berner Fachhochschule (BFH) und der Fachhochschule St. Gallen (FHS) durchgeführt.
 § 2. Einzelheiten zum Studiengang, insbesondere zum Zulassungs- Anhang
-verfahren, zur Eignungsabklärung, zu den zu belegenden Modulen
-und den zu erreichenden Credits sowie zur Master Thesis werden in
-einem Anhang geregelt.
+verfahren, zur Eignungsabklärung, zu den zu belegenden Modulen und
+den zu erreichenden Credits sowie zur Master Thesis werden in einem
+Anhang geregelt.
 § 3. 1 Der Masterstudiengang in Pflege wird als Vollzeit- und als Studienform
 und
 Teilzeitstudium geführt.
@@ -44,7 +44,7 @@ det über die Anerkennung.
 2 An der ZHAW oder andernorts erworbene Credits werden während sieben Jahren ab dem Semester ihres Erwerbs angerechnet. Die
 Studiengangleitung entscheidet über Ausnahmen.
 
-1. 7. 10 - 69
+1. 4. 18 - 100
 
 1
 
@@ -56,45 +56,36 @@ B. Zulassung zum Studium
 Zulassungsbedingungen
 a. Allgemein
 
-§ 5. Zugelassen werden können Bewerberinnen und Bewerber
-mit einem Abschluss Bachelor in Pflege mit einer Note von mindestens
-5 gemäss Schweizer Notensystem (6–1).
+§ 5.5 Zum Masterstudium wird zugelassen, wer über einen Schweizer Bachelorabschluss in Pflege verfügt.
 
 b. Äquivalenzprüfung
 
-§ 6. 1 Aufnahmen von Bewerberinnen und Bewerbern ohne Bachelorabschluss in Pflege gemäss § 5 können in einem Äquivalenzverfahren geprüft werden.
+§ 6.5 1 Aufnahmen von Bewerberinnen und Bewerbern ohne
+Schweizer Bachelorabschluss in Pflege gemäss § 5 und aller Bewerberinnen und Bewerber mit einem ausländischen Bachelorabschluss in
+Pflege können in einem Äquivalenzverfahren geprüft werden.
 2 Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren
-geprüft werden, müssen im Besitz eines anerkannten berufsbefähigenden Abschlusses als dipl. Pflegefachperson sein und zusätzlich eine im
-Umfang und Inhalt dem Bachelor in Pflege äquivalente Fortbildung
-auf Hochschulniveau erfolgreich abgeschlossen haben. Diese schliesst
-insbesondere wissenschaftliches Arbeiten, klinisches Assessment und
-Englischkenntnisse ein.
+geprüft werden, müssen die Bewilligung zum Tragen des Fachhochschultitels gemäss Art. 7 der Verordnung des WBF über den nachträglichen Erwerb des Fachhochschultitels3 (NTE) vorlegen oder im Besitz
+eines vom Schweizerischen Roten Kreuz (SRK) anerkannten berufsbefähigenden Abschlusses als dipl. Pflegefachperson sein und zusätzlich eine im Umfang und Inhalt dem Bachelor in Pflege äquivalente
+Fortbildung auf Hochschulniveau erfolgreich abgeschlossen haben.
+Diese schliesst insbesondere wissenschaftliches Arbeiten, klinisches
+Assessment und Englischkenntnisse ein.
 
-c. Fachliche Aufnahmeprüfung
+c. Aufnahmeprüfung fachliche Eignung
 
-§ 7. 1 Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung zur fachlichen Eignung durchlaufen.
-2 Die Aufnahmeprüfung zur fachlichen Eignung besteht aus der Prüfung des Aufnahmedossiers und einem individuellen Eignungsgespräch.
+§ 7.5 1 Alle Bewerberinnen und Bewerber mit einem Schweizer
+Bachelorabschluss in Pflege, deren Abschlussnote weniger als 5,0 gemäss Schweizer Notensystem (6–1) beträgt, sowie alle Bewerberinnen
+und Bewerber gemäss § 6 müssen eine Aufnahmeprüfung fachliche
+Eignung bestehen.
+2 Die Aufnahmeprüfung fachliche Eignung besteht aus der Prüfung
+des Aufnahmedossiers und einem individuellen Eignungsgespräch.
 3 Es werden die folgenden Fähigkeiten überprüft:
 a. Fach- und Methodenkompetenzen,
 b. Vertiefungsrelevante Kompetenzen.
-4 Die Kompetenzen werden bewertet.
+4 Die Kompetenzen werden bewertet. Bewerberinnen und Bewerber haben die Aufnahmeprüfung fachliche Eignung bestanden, wenn
+die Kriterien gemäss Abs. 3 lit. a und b erfüllt werden.
 5 Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung
 zur fachlichen Eignung werden im Anhang festgelegt.
-
-d. Zulassung
-zum Studium
-
-§ 8. 1 Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung zur fachlichen Eignung voraus.
-2 Bewerberinnen und Bewerber haben die Aufnahmeprüfung zur
-fachlichen Eignung bestanden, wenn die Kriterien gemäss § 7 Abs. 3
-lit. a und b erfüllt werden.
-3 Die Nichtzulassung aufgrund beschränkter Studienplätze bleibt
-vorbehalten.
-
-C. Studium
-Module
-
-§ 9. Die zu besuchenden Module für den Masterstudiengang werden im Anhang geregelt.
+§ 8.6
 
 2
 
@@ -102,9 +93,12 @@ Masterstudiengang in Pflege – ZHAW
 
 414.253.245
 
-§ 10. 1 Überzählige Module bzw. Credits werden nicht berück- Überzählige
+C. Studium
+§ 9. Die zu besuchenden Module für den Masterstudiengang wer- Module
+den im Anhang geregelt.
+§ 10. 1 Überzählige Module bzw. Credits werden nicht berücksich- Überzählige
 Credits aus
-sichtigt. Massgebend sind die zuerst absolvierten Module.
+tigt. Massgebend sind die zuerst absolvierten Module.
 Wahl- oder
 2 Bei Modulen, die im gleichen Semester abgelegt wurden, fallen
 Wahlpflichtmodulen
@@ -116,9 +110,9 @@ und Nachmester Nachprüfungen oder Nachbesserungen angeboten werden.
 besserungen
 2 Die Studiengangleitung entscheidet über Art und Zeitpunkt der
 Nachprüfung oder Nachbesserung.
-§ 12. 1 Mündliche und praktische Nachprüfungen finden unter Expertinnen
+§ 12. 1 Mündliche und praktische Nachprüfungen finden unter Bei- Expertinnen
 und Experten
-Beizug von Expertinnen und Experten statt.
+zug von Expertinnen und Experten statt.
 2 Die Expertinnen und Experten führen Protokoll. Die Benotung
 erfolgt einvernehmlich mit den prüfenden Dozierenden.
 3 Kommt keine Einigung zustande, steht der Stichentscheid der
@@ -134,23 +128,27 @@ Ausnahmen entscheidet die Studiengangleitung.
 3 Kriterien für die Zulassung zur Master Thesis werden von der
 Studiengangleitung im Anhang geregelt.
 
-F. Studienabschluss und Masterdiplom
-§ 15. Das Studium gilt als bestanden, wenn
-a. alle im Anhang vorgeschriebenen Module bestanden sind,
-b. 90 Credits erreicht sind.
-
-Abschluss
-
-§ 16. Der Masterstudiengang wird mit dem Titel «Master of Science Titel
-ZFH in Pflege» abgeschlossen.
-1. 7. 10 - 69
+1. 4. 18 - 100
 
 3
 
 414.253.245
-Abschlussnote
 
 Masterstudiengang in Pflege – ZHAW
+
+F. Studienabschluss und Masterdiplom
+Abschluss
+
+§ 15. Das Studium gilt als bestanden, wenn
+a. alle im Anhang vorgeschriebenen Module bestanden sind,
+b. 90 Credits erreicht sind.
+
+Titel
+
+§ 16. Der Masterstudiengang wird mit dem Titel «Master of Science
+ZFH in Pflege» abgeschlossen.
+
+Abschlussnote
 
 § 17. 1 Die Abschlussnote setzt sich aus den Bewertungen aller
 Module zusammen.
@@ -166,9 +164,37 @@ Inkrafttreten
 den Fachhochschulrat am 1. Juni 2010 in Kraft.
 
 1
+
+OS 65, 242. Vom Fachhochschulrat genehmigt am 20. April 2010.
+LS 414.252.3.
+3 SR 414.711.5.
+4 Eingefügt durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft
+seit 1. Januar 2018.
+5 Fassung gemäss B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft
+seit 1. Januar 2018.
+6 Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In
+Kraft seit 1. Januar 2018.
 2
 
 4
 
-OS 65, 242. Vom Fachhochschulrat genehmigt am 20. April 2010.
-LS 414.252.3.
+Masterstudiengang in Pflege – ZHAW
+
+414.253.245
+
+Anhang4
+zur Studienordnung für den Masterstudiengang in Pflege
+an der Zürcher Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang in Pflege
+an der Zürcher Hochschule für Angewandte Wissenschaften wird weder
+in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter (www.zhaw.ch) eingesehen werden.
+
+1. 4. 18 - 100
+
+5
