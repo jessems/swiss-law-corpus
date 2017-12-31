@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3111/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3192/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Volksschulbildung
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2017)
+vom 16.12.2008 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -362,7 +362,15 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 ###### § 26 \* Berechnungsgrundlagen der Kantonsbeiträge
 
-<sup>1</sup> Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten der drei letzten verfügbaren Jahre von der Dienststelle Volksschulbildung jährlich neu berechnet.
+<sup>1</sup> Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten des vorletzten Jahres von der Dienststelle Volksschulbildung jährlich neu berechnet. \*
+
+<sup>1<sup>bis</sup></sup> Die Gemeinden ermitteln ihre Betriebskosten nach den folgenden Vorgaben: \*
+
+- a. Bei den Besoldungen der Lehrpersonen dürfen nur die Kosten berücksichtigt werden, die für kantonal vorgegebene Aufgaben anfallen.
+- b. Für Bereiche mit kantonalen Vorgaben, namentlich die Schulleitungspensen, dürfen nur die Kosten für Aufwände im vorgegebenen Umfang berücksichtigt werden.
+- c. Für Bereiche mit kantonalen Mindestvorgaben, namentlich die Integrative Förderung, dürfen nur die Kosten für Aufwände bis maximal fünf Prozent über der Mindestvorgabe berücksichtigt werden.
+- d. Bei den Kosten für Schulbauten ist ein pauschaler Abzug von zehn Prozent für nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage auf andere Aufgabenbereiche ausweist.
+- e. Von den Kosten der allgemeinen Verwaltung, die Leistungen für die Schule erbringt, dürfen fünf Prozent eingerechnet werden, sofern die Gemeinde keine entsprechende Zeit- und Leistungserfassung führt.
 
 <sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
 
@@ -489,6 +497,8 @@ G 2008 478
 | § 25 Abs. 3 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 25 Abs. 4 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 26 | 05.03.2013 | 01.04.2013 | geändert | G 2013 59 |
+| § 26 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | G 2017-112 |
+| § 26 Abs. 1<sup>bis</sup> | 12.12.2017 | 01.01.2018 | eingefügt | G 2017-112 |
 | § 27 Abs. 2 | 24.05.2011 | 01.08.2011 | eingefügt | G 2011 162 |
 | § 28a | 24.05.2016 | 01.08.2016 | eingefügt | G 2016 83 |
 | § 29 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
@@ -556,6 +566,8 @@ G 2008 478
 | 14.02.2017 | 01.08.2017 | § 22a | eingefügt | G 2017-037 |
 | 14.02.2017 | 01.08.2017 | § 22b | eingefügt | G 2017-037 |
 | 14.02.2017 | 01.08.2017 | § 22c | eingefügt | G 2017-037 |
+| 12.12.2017 | 01.01.2018 | § 26 Abs. 1 | geändert | G 2017-112 |
+| 12.12.2017 | 01.01.2018 | § 26 Abs. 1<sup>bis</sup> | eingefügt | G 2017-112 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
