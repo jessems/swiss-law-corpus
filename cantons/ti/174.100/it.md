@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "174.100"
 title: "Legge sull’Istituto di previdenza del Cantone Ticino"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/110325/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/110329/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20627"
 format: "pdf"
 ---
 
-2.5.5.1
+174.100
+
 Legge
 sull’Istituto di previdenza del Cantone Ticino
 (del 6 novembre 2012)
@@ -69,7 +70,9 @@ invalidità o è sciolto il rapporto d’impiego.
 l’invalidità e il decesso.
 4L’Istituto di previdenza disciplina le particolarità relative all’inizio e alla fine dell’assicurazione.
 Capitolo secondo
+1
 
+174.100
 Prestazioni dell’Istituto di previdenza
 Prestazioni
 Art. 6
@@ -121,8 +124,8 @@ Art. 10
 detto quota di coordinamento, pari ai 7/8 della rendita massima AVS/AI. In caso di attività parziale,
 lo stipendio e la quota di coordinamento sono ridotti in misura proporzionale.
 2Lo stipendio minimo assicurato è pari a 1/8 della rendita massima dell’AVS/AI.
-3Lo stipendio massimo assicurato è stabilito in base al massimo della classe B della legge
-stipendi.
+3Lo stipendio massimo assicurato è stabilito in base agli stipendi massimi previsti dalla legge sugli
+stipendi degli impiegati dello Stato e dei docenti (LStip) e dalla Legge sugli onorari dei magistrati.1
 4L’Istituto di previdenza definisce le modalità relative alla determinazione dello stipendio
 assicurato.
 Contributi ordinari, straordinari,
@@ -131,12 +134,18 @@ contributi di risanamento, ammontare e ripartizione
 Art. 11
 necessari a finanziare le pensioni e le prestazioni previste dalla presente legge, le spese
 amministrative e il fondo di garanzia LPP.
-2Il contributo ordinario totale è pari al 22.1%, dello stipendio assicurato, di cui l’11.6% a carico dei
-datori di lavoro e il 10.5% a carico degli assicurati.
+1
 
+2
+
+Cpv. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 90.
+
+174.100
+2Il contributo ordinario totale è pari al 22.1%, dello stipendio assicurato, di cui l’11.6% a carico dei
+
+datori di lavoro e il 10.5% a carico degli assicurati.
 3Il contributo straordinario è del 4% dello stipendio assicurato ed è a carico dei datori di lavoro.
 4Per gli assicurati con meno di 20 anni sono prelevati solo i premi per l’assicurazione contro i
-
 rischi di invalidità e decesso, pari allo 0.9% dello stipendio assicurato per gli assicurati e allo 1.3%
 per i datori di lavoro.
 5Il contributo di risanamento sullo stipendio assicurato a carico dei datori di lavoro corrisponde al
@@ -193,7 +202,9 @@ Consiglio di Stato.
 3Il Cantone iscrive al passivo del bilancio al 1.1.2013 il riconoscimento di debito nei confronti
 dell’Istituto di previdenza per l’importo di fr. 454’500’000.00. Pari importo è registrato all’attivo del
 bilancio del Cantone, con termine di ammortamento entro il 31.12.2051.
+3
 
+174.100
 4Il Cantone può procedere alla ricapitalizzazione dell’Istituto di previdenza anche mediante la
 
 cessione di beni immobili sulla base di una convenzione da stipulare tra l’Organo supremo e il
@@ -238,8 +249,7 @@ istanza unica.
 3Contro le decisioni di diritto amministrativo dell’Istituto di previdenza è dato ricorso al Tribunale
 cantonale amministrativo entro 30 giorni dall’intimazione.
 4Sono applicabili la legge sulla procedura amministrativa del 24 settembre 2013 e la legge di
-1
-procedura per le cause davanti al Tribunale cantonale delle assicurazioni del 23 giugno 2008.
+procedura per le cause davanti al Tribunale cantonale delle assicurazioni del 23 giugno 2008.2
 Responsabilità
 Art. 21
 Le responsabilità degli organi direttivi dell’Istituto di previdenza sono definite dall’art. 52
@@ -252,10 +262,13 @@ La legge sulla Cassa pensioni dei dipendenti dello Stato del 14 settembre 1976 �
 abrogata. Rimangono in vigore a tempo indeterminato le disposizioni transitorie di suddetta legge
 riportate nell’Allegato.
 
-1
+2
+
+4
 
 Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
 
+174.100
 Ripresa dell’attività della Cassa pensioni
 dei dipendenti dello Stato
 1Con la sua costituzione l’Istituto di previdenza dei dipendenti dello Stato prosegue
@@ -284,7 +297,6 @@ sostitutivo AVS/AI a partire dal 1° gennaio 2013 sono i seguenti:
 a) finanziamento dei datori di lavoro
 Età di
 pensionamento
-
 58
 59
 60
@@ -366,7 +378,9 @@ Vecchiaia
 
 Vedovile
 0.142
+5
 
+174.100
 61
 62
 63
@@ -493,8 +507,10 @@ Trascorsi i termini per l’esercizio del diritto di referendum, la presente leg
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi, ed entra in vigore al 1° gennaio
 2013.
 
-Allegato
+6
 
+174.100
+Allegato
 Disposizioni transitorie della legge sulla Cassa pensioni dei dipendenti dello Stato del 14
 settembre 1976.
 Disposizioni in vigore dal 1° gennaio 1976 e dal 1° novembre 1976
@@ -520,10 +536,10 @@ membri assicurati all’entrata in vigore della legge, non possono essere inferi
 massimo 30%.
 6Per le pensioni iniziate prima del 1° gennaio 1973, rivalutate della tredicesima mensilità secondo
 l’art. 17 della presente legge, i minimi annui sono fissati in:
-CHF 900.– per pensionati d’invalidità e vecchiaia;
-CHF 160.– per ogni orfano;
-CHF 600.– per la vedova;
-CHF 320.– per orfani di padre e madre o parenti bisognosi.
+CHF 900.–per pensionati d’invalidità e vecchiaia;
+CHF 160.–per ogni orfano;
+CHF 600.–per la vedova;
+CHF 320.–per orfani di padre e madre o parenti bisognosi.
 7Le pensioni pagate all’entrata in vigore della legge ma iniziate prima del 1° settembre 1964 sono
 rivalutate come segue:
 pensionati sino al 1° gennaio 1955
@@ -555,7 +571,12 @@ a) per le pensioni maturate prima del 1° gennaio 1973 rivalutando la pensione e
 dicembre 1990 del 3%;
 b) per le pensioni maturate dopo il 1° gennaio 1973 con l’adeguamento dello stipendio annuo
 determinante per il calcolo della pensione in modo uguale a quello del personale in servizio;
-c) per le pensioni degli assicurati in base all’art. 4 cpv. 2 e all’art. 11 LCP, iniziate dopo il 1°
+7
+
+174.100
+c)
+
+per le pensioni degli assicurati in base all’art. 4 cpv. 2 e all’art. 11 LCP, iniziate dopo il 1°
 gennaio 1984, con l’identico adeguamento a quello dei pensionati statali secondo la lettera b).
 
 Disposizioni in vigore dal 1° novembre 1976
@@ -607,15 +628,17 @@ C1.
 presenti modifiche.
 3Tutti gli eventi coperti dalla Cassa che si verificano dopo l’entrata in vigore delle presenti
 modifiche sono regolati secondo le nuove disposizioni di legge.
+
+8
+
+174.100
 C2.
 1Per gli attuali assicurati con una età superiore ai venti anni compiuti, le pensioni di vecchiaia e i
 supplementi sostitutivi sono calcolati aumentando di 1/3 il periodo di assicurazione conseguito al
 momento del pensionamento per anzianità; tale periodo non può superare i 40 anni.
 2Le pensioni di invalidità e decesso e i relativi supplementi sostitutivi sono calcolati aumentando di
 1/3 il periodo di assicurazione possibile a 65 anni; tale periodo non può superare i 40 anni.
-
 3In caso di pensionamento anticipato, per ogni mese di anticipo rispetto al compimento dei 60
-
 anni, il tasso di rendita della pensione di vecchiaia è diminuito di 0,125 punti (1,5% all’anno). La
 rendita risultante viene inoltre ridotta dello 0,4% per ogni mese di anticipo. Il supplemento
 sostitutivo delle rendite AVS/AI è ridotto dello 0,20833% per ogni mese di anticipo (1/40 per ogni
@@ -667,6 +690,10 @@ nel 2002 60 anni o più;
 –
 nel 2003 61 anni o più.
 Il mese successivo al compimento dei 62 anni il supplemento viene soppresso.
+
+9
+
+174.100
 BU 2004, 488 (9 novembre 2004) - disposizioni in vigore dal 1° gennaio 2005
 1I diritti acquisiti con le precedenti disposizioni sono mantenuti.
 2Gli eventi coperti dalla Cassa che si verificano dopo l’entrata in vigore della legge sono regolati
@@ -674,9 +701,7 @@ secondo le nuove disposizioni.
 3A chi ha già compiuto 58 anni al momento dell’entrata in vigore della legge non si applicano le
 nuove disposizioni concernenti il finanziamento del supplemento sostitutivo della rendita AVS/AI. Il
 finanziamento del supplemento sostitutivo rimane interamente a carico della Cassa.
-
 4Il nuovo articolo 15a concernente l’adeguamento delle pensioni al rincaro si applica anche ai
-
 beneficiari di rendita alla data d’entrata in vigore della legge.
 5Il supplemento sostitutivo di chi è al beneficio di una rendita alla data d’entrata in vigore della
 legge ammonta all’85% della rendita massima AVS/AI. Il supplemento sostitutivo è ridotto
@@ -688,3 +713,5 @@ assicurati acquisiti dopo l’entrata in vigore della legge e lo stipendio assic
 moltiplicato per il numero di anni mancanti al limite di 10.
 
 Pubblicata nel BU 2012, 623.
+
+10
