@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 1° gennaio 2017)
+del 19 novembre 2003 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021
@@ -242,8 +242,7 @@ dell’azienda o organizzazione di riferimento.
 spetta alla SEFRI.
 Art. 10
 
-Esigenze particolari per la formazione professionale di base
-biennale
+Esigenze particolari per la formazione professionale di base biennale
 (art. 17 cpv. 2, 18 cpv. 2 LFPr)
 
 1 Rispetto alle formazioni professionali di base triennali e quadriennali, la formazio-
@@ -347,25 +346,27 @@ Istruzione professionale
 
 le regioni linguistiche siano equamente rappresentate.3
 
-1ter Le commissioni di cui al capoverso 1bis non sono commissioni extraparlamentari
-ai sensi dell’articolo 57a LOGA. Esse sono nominate dalle organizzazioni del
-mondo del lavoro. I loro membri sono indennizzati da tali organizzazioni.4
+1ter Le commissioni di cui al capoverso 1bis non sono commissioni extraparlamenta-
+
+ri ai sensi dell’articolo 57a della legge del 21 marzo 19974 sull’organizzazione del
+Governo e dell’Amministrazione. Esse sono nominate dalle organizzazioni del
+mondo del lavoro. I loro membri sono indennizzati da tali organizzazioni.5
 2 Di regola è prevista una seconda lingua. Essa è disciplinata in base alle necessità
 
 della rispettiva formazione di base.
 3 Le prescrizioni sulla formazione che derogano agli articoli 47, 48 lettera b e 49
 
-della legge del 13 marzo 19645 sul lavoro necessitano del consenso della Segreteria
-di Stato dell’economia (SECO)6.
+della legge del 13 marzo 19646 sul lavoro necessitano del consenso della Segreteria
+di Stato dell’economia7.
 4 Le ordinanze in materia di formazione possono prevedere norme di promozione.
 
 Queste tengono conto della formazione professionale pratica e della formazione
 scolastica.
-5 …7
-6 Le prescrizioni concernenti le formazioni in radioprotezione volte ad acquisire la
+5 …8
+6 Le prescrizioni concernenti le formazioni in radioprotezione riconosciute ai sensi
 
-competenza o la perizia giusta l’ordinanza del 22 giugno 19948 sulla radioprotezione
-necessitano del consenso dell’Ufficio federale della sanità pubblica (UFSP).9
+dell’ordinanza del 26 aprile 20179 sulla radioprotezione necessitano del consenso
+dell’Ufficio federale della sanità pubblica.10
 Art. 13
 
 Richiesta ed emanazione
@@ -387,14 +388,16 @@ formazione professionale e di eventuali disciplinamenti delle parti sociali.
 4
 5
 6
-
 7
+
 8
 9
+10
 
 6
 
 Introdotto dal n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+RS 172.010
 Introdotto dal n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 RS 822.11
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
@@ -403,7 +406,9 @@ mod. è tenuto conto in tutto il presente testo.
 Abrogato dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, con
 effetto dal 1° ott. 2012 (RU 2012 3967).
 RS 814.501
-Introdotto dal n. II 1 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+Introdotto dal n. II 1 dell’O del 24 ott. 2007 (RU 2007 5651). Nuovo testo giusta il n. 1
+dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018
+(RU 2017 4261).
 
 Formazione professionale. O
 
@@ -467,7 +472,6 @@ Scuola professionale di base
 dopo aver sentito le organizzazioni competenti del mondo del lavoro. Essa tiene
 conto in tale contesto del legame fra i contenuti delle attività professionali come
 anche delle peculiarità delle persone in formazione.
-
 7
 
 412.101
@@ -553,8 +557,8 @@ formazione equivalenti non può superare i costi integrali.
 persone in formazione ai corsi interaziendali e ad altri luoghi di formazione equivalenti.
 
 Sezione 6: Maturità professionale federale
-Art. 2210
-La maturità professionale federale è disciplinata dall’ordinanza del 24 giugno 200911
+Art. 2211
+La maturità professionale federale è disciplinata dall’ordinanza del 24 giugno 200912
 sulla maturità professionale.
 
 Capitolo 3: Formazione professionale superiore
@@ -583,8 +587,8 @@ professionale superiore federale.
 
 federale di professione e dell’esame professionale federale superiore.
 
-10
 11
+12
 
 Nuovo testo giusta l’art. 35 cpv. 2 dell’O del 24 giu. 2009 sulla maturità professionale,
 in vigore dal 1° ago. 2009 (RU 2009 3447).
@@ -606,8 +610,8 @@ possibilità di far parte dell’organo responsabile.
 rappresentate tenendo conto della loro grandezza e del loro potenziale economico.
 Art. 25
 
-Condizioni per l’approvazione di esami federali di professione
-ed esami professionali federali superiori
+Condizioni per l’approvazione di esami federali di professione ed
+esami professionali federali superiori
 (art. 28 cpv. 3 LFPr)
 
 1 La SEFRI approva soltanto un esame federale di professione e un esame professio-
@@ -678,8 +682,20 @@ Scuole specializzate superiori
 (art. 29 cpv. 3 LFPr)
 
 Le scuole specializzate superiori sono disciplinate da un’ordinanza del Dipartimento
-federale dell’economia, della formazione e della ricerca (DEFR)12 concernente i
+federale dell’economia, della formazione e della ricerca (DEFR)13 concernente i
 cicli di formazione nelle scuole specializzate superiori.
+Art. 28a14
+
+Commissione federale per le scuole specializzate superiori
+
+1 Viene istituita la Commissione federale per le scuole specializzate superiori.
+2 Nella Commissione sono rappresentati le organizzazioni di settore, gli operatori
+
+della formazione, i Cantoni e la Confederazione.
+3 La SEFRI assume la segreteria della Commissione.
+4 La Commissione fornisce consulenza alla SEFRI in materia di riconoscimento dei
+
+cicli di formazione e degli studi postdiploma delle scuole specializzate superiori.
 
 Capitolo 4: Formazione professionale continua
 (art. 32 LFPr)
@@ -692,8 +708,8 @@ formazione continua utile a fini professionali.
 2 Le strutture e le offerte di formazione professionale finanziate dall’ente pubblico
 
 sono disponibili, per quanto possibile, per provvedimenti inerenti al mercato del
-lavoro conformemente alla legge federale del 25 giugno 198213 sull’assicurazione
-obbligatoria contro la disoccupazione e l’indennità per insolvenza (LADI).
+lavoro conformemente alla legge federale del 25 giugno 198215 sull’assicurazione
+obbligatoria contro la disoccupazione e l’indennità per insolvenza.
 
 Capitolo 5: Procedure di qualificazione, certificati e titoli
 Art. 30
@@ -705,7 +721,24 @@ Esigenze relative alle procedure di qualificazione
 
 a.
 
+13
+
+14
+15
+
 si conformano agli obiettivi di qualificazione degli atti normativi determinanti in materia di formazione;
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+RS 837.0
+
+11
+
+412.101
+
+Istruzione professionale
 
 b.
 
@@ -721,22 +754,7 @@ qualifiche da valutare.
 
 sulla base di procedure d’esame esaurienti e interdisciplinari oppure di procedure
 equivalenti.
-
-12
-
-13
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
-dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-RS 837.0
-
-11
-
-412.101
 Art. 31
-
-Istruzione professionale
 
 Altre procedure di qualificazione
 (art. 33 LFPr)
@@ -780,6 +798,13 @@ indicano prestazioni insufficienti.
 2 Note diverse dalle note intere o dalle mezze note sono ammesse soltanto per medie
 basate sulle valutazioni che derivano dalle singole voci dei corrispondenti atti normativi in materia di formazione. Le medie sono arrotondate al massimo a una cifra
 decimale.
+
+12
+
+Formazione professionale. O
+
+412.101
+
 3 Gli atti normativi in materia di formazione possono prevedere altri sistemi di
 
 valutazione.
@@ -797,12 +822,6 @@ lavoro hanno un diritto di proposta.
 2 I periti d’esame mettono per scritto i risultati e le loro osservazioni durante la
 
 procedura di qualificazione, comprese le obiezioni dei candidati.
-12
-
-Formazione professionale. O
-
-412.101
-
 3 Se, a causa di un handicap, un candidato necessita di mezzi ausiliari particolari o di
 
 più tempo, questi gli vengono adeguatamente concessi.
@@ -815,8 +834,8 @@ sione formale sul conferimento degli attestati federali di capacità o dei certi
 federali di formazione pratica.
 Art. 36
 
-Esami federali di professione ed esami professionali
-federali superiori
+Esami federali di professione ed esami professionali federali
+superiori
 (art. 43 cpv. 1 e 2 LFPr)
 
 1 L’organo competente per l’esame federale di professione o l’esame professionale
@@ -829,14 +848,19 @@ sono scegliere la lingua ufficiale nella quale farsi rilasciare il proprio attes
 3 Gli
 
 attestati professionali e i diplomi sono firmati dal presidente dell’organo
-responsabile della procedura di qualificazione e dal direttore della SEFRI.
+responsabile della procedura di qualificazione e da un membro della Direzione della
+SEFRI.16
+
 Art. 37
 
 Registri
 (art. 43 cpv. 3 LFPr)
 
 1 Il registro degli attestati professionali e dei diplomi federali, tenuto dalla SEFRI,
+
 contiene i seguenti dati:
+
+16
 
 a.
 
@@ -854,7 +878,15 @@ d.
 
 luogo di residenza al momento dell’esame;
 
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+
+13
+
+412.101
 e.
+
+Istruzione professionale
 
 anno dell’esame.
 
@@ -867,21 +899,26 @@ della persona interessata. Essa può negare o revocare successivamente il consen
 senza indicarne i motivi.
 Art. 38
 
-Titoli
-(art. 19 cpv. 2 lett. e, art. 28 cpv. 2 e 29 cpv. 3 LFPr)
+Elenco dei titoli e delle professioni
 
-1 La SEFRI tiene un elenco dei titoli protetti nelle lingue nazionali. Esso può anche
-aggiungere una denominazione inglese se questa è univoca a livello internazionale.
+(art. 19 cpv. 2 lett. e, art. 28 cpv. 2 e 29 cpv. 3 LFPr)17
 
-13
+1 La SEFRI pubblica un elenco in forma elettronica18:
 
-412.101
+a.
 
-Istruzione professionale
+dei titoli protetti della formazione professionale di base e della formazione
+professionale superiore nelle tre lingue ufficiali della Confederazione; può
+anche aggiungere una denominazione inglese se questa è univoca a livello
+internazionale;
+
+b.
+
+dei partner della formazione professionale associati ai rispettivi titoli protetti.19
 
 2 Su richiesta del titolare, la SEFRI rilascia un documento contenente la descrizione
 
-in inglese del contenuto della formazione o della qualifica specifica. …14
+in inglese del contenuto della formazione o della qualifica specifica. …20
 Art. 39
 
 Partecipazione ai costi
@@ -903,6 +940,25 @@ della SEFRI se le procedure di qualificazione non sono svolte a livello cantonal
 
 esami professionali federali superiori non possono superare il totale dei costi sopportati dagli organi responsabili, calcolati su una media di sei anni tenendo conto della
 costituzione di un’adeguata riserva.
+
+17
+18
+19
+20
+
+14
+
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+www.bvz.admin.ch
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+Per. abrogato dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti della SEFRI,
+con effetto dal 1° ago. 2006 (RU 2006 2639).
+
+Formazione professionale. O
+
+412.101
 
 Capitolo 6: Responsabili della formazione professionale
 Sezione 1: Disposizioni generali
@@ -935,19 +991,7 @@ formazione corrispondente.
 la formazione dispensata in determinate professioni possono essere fissati
 requisiti più elevati rispetto a quelli minimi previsti dalla presente ordinanza. Tali
 requisiti sono definiti nelle corrispondenti ordinanze in materia di formazione.
-
-14
-
-14
-
-Per. abrogato dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti della SEFRI,
-con effetto dal 1° ago. 2006 (RU 2006 2639).
-
-Formazione professionale. O
-
 Art. 41
-
-412.101
 
 Docenti attivi nella formazione professionale superiore
 (art. 29 cpv. 3 e art. 46 cpv. 2 LFPr)
@@ -973,6 +1017,12 @@ Perfezionamento
 
 Il perfezionamento dei responsabili della formazione professionale è oggetto dei
 provvedimenti di sviluppo della qualità ai sensi dell’articolo 8 LFPr.
+
+15
+
+412.101
+
+Istruzione professionale
 
 Sezione 2:
 Requisiti minimi richiesti per l’insegnamento pratico e scolastico
@@ -1014,12 +1064,8 @@ un diploma della formazione professionale superiore o di una qualifica equivalen
 b.
 
 due anni di pratica professionale nel settore in cui dispensano la formazione;
-15
 
-412.101
 c.
-
-Istruzione professionale
 
 una formazione pedagogico-professionale di:
 1. 600 ore di studio se operano a titolo principale,
@@ -1027,8 +1073,8 @@ una formazione pedagogico-professionale di:
 
 Art. 46
 
-Docenti attivi nella formazione scolastica di base e
-nella preparazione alla maturità professionale
+Docenti attivi nella formazione scolastica di base e nella
+preparazione alla maturità professionale
 (art. 46 LFPr)
 
 1 I docenti attivi nella formazione scolastica di base e nella preparazione alla matu-
@@ -1049,6 +1095,8 @@ esperienza aziendale di sei mesi.
 
 2 L’abilitazione all’insegnamento di materie professionali specifiche presuppone:
 
+16
+
 a.
 
 un diploma corrispondente di formazione professionale superiore o di una
@@ -1058,7 +1106,14 @@ b.
 
 una formazione pedagogico-professionale di:
 1. 1800 ore di studio in caso di attività principale,
-2. 300 ore di studio in caso di attività accessoria.
+
+Formazione professionale. O
+
+2.
+
+412.101
+
+300 ore di studio in caso di attività accessoria.
 
 3 Per insegnare la cultura generale, l’educazione fisica o materie che richiedono
 
@@ -1078,7 +1133,7 @@ formazione pedagogico-professionale di 300 ore di studio; oppure
 c.
 
 studi corrispondenti di livello universitario completati da una formazione
-pedagogico-professionale di 1800 ore di studio.15
+pedagogico-professionale di 1800 ore di studio.21
 
 Art. 47
 
@@ -1091,18 +1146,6 @@ aggiunta alla loro attività professionale nel rispettivo settore d’attività.
 2 L’attività professionale principale occupa almeno la metà dell’orario di lavoro
 
 settimanale.
-
-15
-
-16
-
-Nuovo testo giusta l’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in
-vigore dal 1° ott. 2012 (RU 2012 3967).
-
-Formazione professionale. O
-
-412.101
-
 3 Chi insegna mediamente meno di quattro ore settimanali non è soggetto alle pre-
 
 scrizioni di cui agli articoli 45 lettera c e 46 capoverso 2 lettera b numero 2.
@@ -1115,6 +1158,9 @@ Contenuti
 
 La formazione pedagogico-professionale dei responsabili della formazione professionale si basa sulla situazione del posto di studio e di lavoro. Essa comprende i
 seguenti aspetti:
+
+21
+
 a.
 
 formazione professionale e relativo contesto: sistema di formazione professionale, basi legali, offerte di consulenza;
@@ -1129,6 +1175,15 @@ c.
 insegnamento e apprendimento: pianificazione, svolgimento e valutazione di
 attività didattiche, supporto e accompagnamento delle persone in formazione
 nel processo concreto di formazione e apprendimento, valutazione e selezione sulla base dell’insieme delle doti;
+
+Nuovo testo giusta l’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in
+vigore dal 1° ott. 2012 (RU 2012 3967).
+
+17
+
+412.101
+
+Istruzione professionale
 
 d.
 
@@ -1164,12 +1219,6 @@ responsabili della formazione professionale.
 
 zione la competenza specifica con la competenza operativa pedagogico-professionale.
 
-17
-
-412.101
-
-Istruzione professionale
-
 Sezione 4: Corsi per periti d’esame
 (art. 47 LFPr)
 
@@ -1189,6 +1238,9 @@ Competenze e domanda
 
 relativi a cicli di formazione per responsabili della formazione professionale di base
 decidono:
+
+18
+
 a.
 
 i Cantoni, se si tratta di cicli di formazione per formatori in aziende di tirocinio, ad eccezione dei cicli di formazione su scala nazionale;
@@ -1197,6 +1249,10 @@ b.
 
 la SEFRI, se si tratta di cicli di formazione su scala nazionale per formatori
 in aziende di tirocinio o di altri cicli di formazione.
+
+Formazione professionale. O
+
+412.101
 
 2 La domanda di riconoscimento deve essere accompagnata da una documentazione
 
@@ -1224,9 +1280,6 @@ frequentazione dei corsi
 (art. 45 e 46 LFPr)
 
 I diplomi e gli attestati di frequentazione dei corsi sono riconosciuti se:
-
-18
-
 a.
 
 il programma di formazione previsto concorda con i programmi quadro
@@ -1235,10 +1288,6 @@ d’insegnamento conformemente all’articolo 49;
 b.
 
 ne è garantito lo svolgimento ineccepibile.
-
-Formazione professionale. O
-
-412.101
 
 Sezione 6:
 Commissione federale per i responsabili della formazione professionale
@@ -1249,7 +1298,7 @@ Composizione e organizzazione
 
 1 Il Consiglio federale istituisce una Commissione federale per i responsabili della
 
-formazione professionale.16
+formazione professionale.22
 2 La Commissione è composta di nove a undici membri. Essi rappresentano la Con-
 
 federazione, i Cantoni, le organizzazioni del mondo del lavoro e le istituzioni di
@@ -1266,6 +1315,9 @@ Compiti
 1 La Commissione federale per i responsabili della formazione professionale consi-
 
 glia la SEFRI e gli presenta proposte nei seguenti ambiti:
+
+22
+
 a.
 
 coordinamento e riconoscimento federale dei diplomi per i responsabili della
@@ -1274,6 +1326,15 @@ formazione professionale;
 b.
 
 denominazione e controllo delle istituzioni che rilasciano diplomi riconosciuti a livello federale.
+
+Nuovo testo giusta il n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+19
+
+412.101
+
+Istruzione professionale
 
 2 La
 
@@ -1297,18 +1358,6 @@ offerte di formazione e mediante comunicazioni e consulenza individuali.
 3 Nell’ambito della consulenza individuale sono elaborate le basi che consentono a
 
 chi chiede consulenza di prendere decisioni nell’ambito della professione, degli studi
-
-16
-
-Nuovo testo giusta il n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni
-extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-
-19
-
-412.101
-
-Istruzione professionale
-
 e della carriera in base alle proprie attitudini e predisposizioni e tenendo conto delle
 esigenze del mondo del lavoro.
 Art. 56
@@ -1345,6 +1394,9 @@ Contenuti della formazione
 1 La formazione specifica per l’orientamento professionale, negli studi e nella carrie-
 
 ra comprende i seguenti aspetti:
+
+20
+
 a.
 
 l’essere umano come individuo: psicologia dello sviluppo, dell’apprendimento e della personalità;
@@ -1352,6 +1404,10 @@ l’essere umano come individuo: psicologia dello sviluppo, dell’apprendimento
 b.
 
 essere umano e società: basi sociologiche, giuridiche ed economiche;
+
+Formazione professionale. O
+
+412.101
 
 c.
 
@@ -1379,12 +1435,6 @@ Ammissione alla procedura di qualificazione e diplomi
 
 formazione. Essa tiene conto a tale scopo anche di qualifiche acquisite al di fuori
 della propria offerta di formazione.
-20
-
-Formazione professionale. O
-
-412.101
-
 2 Chi ha superato la procedura di qualificazione acquisisce un diploma dell’istitu-
 
 zione di formazione ed è autorizzato a portare il titolo di «orientatore professionale,
@@ -1396,8 +1446,7 @@ professionale; fondi per la formazione professionale
 Sezione 1: Disposizioni comuni
 Art. 59
 
-Base di calcolo per la partecipazione alle spese
-della Confederazione
+Base di calcolo per la partecipazione alle spese della Confederazione
 (art. 52 cpv. 1 e 59 cpv. 2 LFPr)
 
 1 La partecipazione della Confederazione alle spese della formazione professionale
@@ -1424,6 +1473,12 @@ Rilevamento dei costi dei Cantoni
 1 Entro il 1° luglio di ogni anno i Cantoni comunicano la SEFRI i costi netti che essi
 
 stessi e i Comuni hanno sostenuto per la formazione professionale nell’anno precedente.
+21
+
+412.101
+
+Istruzione professionale
+
 2 I costi sono articolati secondo le spese sostenute per lo svolgimento dei compiti di
 
 cui all’articolo 53 capoverso 2 LFPr. I costi delle formazioni di base ad impostazione scolastica devono essere presentati separatamente.
@@ -1432,7 +1487,8 @@ cui all’articolo 53 capoverso 2 LFPr. I costi delle formazioni di base ad impo
 Art. 61
 
 Ripartizione della quota della Confederazione
-(art. 52 cpv. 2 LFPr)
+
+(art. 52 LFPr)23
 
 La quota della Confederazione è suddivisa nel modo seguente:
 a.
@@ -1444,19 +1500,13 @@ b.
 
 contributi ai sensi degli articoli 54 e 55 LFPr;
 
-c.
+c.24
 
-contributi ai sensi dell’articolo 56 LFPr;
+contributi ai sensi degli articoli 56 e 56a LFPr;
 
 d.
 
 contributi forfettari ai sensi dell’articolo 53 LFPr.
-
-21
-
-412.101
-
-Istruzione professionale
 
 Sezione 2: Contributi forfettari
 (art. 53 LFPr)
@@ -1482,14 +1532,35 @@ anni precedenti.
 3 A un Cantone che non assume compiti nel settore della formazione professionale
 
 superiore e della formazione professionale continua è versato un contributo forfettario conseguentemente inferiore.
-4 …17
+4 …25
 5 La SEFRI versa i contributi annualmente in due rate.
 
-Sezione 3: Altri contributi federali
+23
+24
+25
+
+22
+
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+Abrogato dal n. I 1 dell’O del 7 nov. 2007 (nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5823).
+
+Formazione professionale. O
+
+412.101
+
+Sezione 3:
+Contributi per progetti di sviluppo della formazione professionale e
+della qualità nonché per prestazioni particolari di interesse pubblico26
 Art. 63
 
-Contributi per lo sviluppo della formazione professionale
-(art. 4 e 54 LFPr)
+Contributi per progetti di sviluppo della formazione professionale e
+della qualità
+(art. 4 e 54 LFPr) 27
 
 1 I contributi federali per progetti di sviluppo della formazione professionale ai sensi
 
@@ -1510,20 +1581,7 @@ formazione professionale.
 3 I progetti non sono sostenuti per più di quattro anni. Il sostegno è prorogato al
 
 massimo di un anno.
-
-17
-
-22
-
-Abrogato dal n. I 1 dell’O del 7 nov. 2007 (nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-
-Formazione professionale. O
-
 Art. 64
-
-412.101
 
 Contributi per prestazioni particolari di interesse pubblico
 (art. 55 LFPr)
@@ -1534,7 +1592,7 @@ contributi federali per prestazioni particolari di interesse pubblico ai sensi
 dell’articolo 55 LFPr coprono al massimo il 60 per cento dei costi. In caso di eccezioni motivate possono raggiungere l’80 per cento.
 
 1bis Sono considerate prestazioni particolari di interesse pubblico anche i provvedimenti e i progetti della cooperazione internazionale in materia di formazione professionale che contribuiscono al rafforzamento del sistema svizzero della formazione
-professionale.18
+professionale.28
 2 I contributi sono commisurati:
 
 a.
@@ -1551,8 +1609,29 @@ all’urgenza del provvedimento.
 
 3 I contributi sono concessi per al massimo cinque anni. È possibile una proroga.
 
-Art. 6519
+26
+27
+28
 
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+Introdotto dal n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3807).
+
+23
+
+412.101
+
+Istruzione professionale
+
+Sezione 4:
+Contributi per lo svolgimento degli esami federali di professione e degli
+esami professionali federali superiori, nonché per i cicli di formazione
+delle scuole specializzate superiori29
+Art. 6530
+
+Contributi per lo svolgimento di esami federali di professione
 ed esami professionali federali superiori
 (art. 56 LFPr)
 
@@ -1564,7 +1643,7 @@ il 60 per cento dei costi.
 
 può essere concesso un contributo pari al massimo all’80 per cento dei costi. Le
 domande di contributo devono essere specialmente motivate.
-Art. 65a20
+Art. 65a31
 
 Contributi per i cicli di formazione delle scuole specializzate
 superiori
@@ -1576,11 +1655,6 @@ scuole specializzate superiori coprono al massimo il 25 per cento dei costi.
 2 I contributi a favore di cicli di formazione delle scuole specializzate superiori sono
 
 concessi soltanto se:
-
-18
-19
-20
-
 a.
 
 i cicli di formazione sono offerti da organizzazioni del mondo del lavoro
@@ -1590,20 +1664,12 @@ b.
 
 per i cicli di formazione non vengono pagati contributi cantonali.
 
-Introdotto dal n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3807).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6473).
-Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
+Sezione 5: Procedura di concessione dei contributi
+(art. 57 LFPr) 32
 
-23
-
-412.101
 Art. 66
 
-Istruzione professionale
-
-Procedura di concessione dei contributi
-(art. 57 LFPr)
+... 33
 
 1 La SEFRI emana direttive sulla presentazione della richiesta, sul preventivo e sul
 
@@ -1613,6 +1679,25 @@ rendiconto di progetti ai sensi degli articoli 54–56 LFPr.
 sottopone le richieste alla valutazione della Commissione federale della
 formazione professionale. I progetti di cui all’articolo 54 LFPr sono sottoposti alla
 Commissione se i loro costi superano i 250 000 franchi.
+
+29
+30
+31
+32
+33
+
+24
+
+Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6473).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
+Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+Abrogata dal n. I dell’O del 15 set. 2017, con effetto dal 1° gen. 2018 (RU 2017 5147).
+
+Formazione professionale. O
+
+412.101
 
 3 Nella decisione relativa alla concessione di un contributo a un progetto ai sensi
 
@@ -1648,28 +1733,368 @@ c.
 
 l’informazione sui risultati e la loro divulgazione.
 
-Sezione 4: Riduzione o rifiuto dei contributi federali
-(art. 58 LFPr)
+Sezione 6:34
+Contributi alle persone che hanno seguito i corsi di preparazione
+(art. 56a e 56b LFPr)
+
+Art. 66a
+
+Domande di contributi e momento di presentazione
+
+1 Le persone che hanno seguito i corsi di preparazione agli esami federali di profes-
+
+sione o agli esami professionali federali superiori possono presentare una domanda
+di contributi federali alla SEFRI.
+2 Di norma la domanda viene presentata dopo il sostenimento dell’esame federale di
+
+professione o dell’esame professionale federale superiore.
+3 Se le condizioni di cui all’articolo 66e sono soddisfatte, può essere presentata una
+
+domanda di pagamento di contributi parziali prima che venga sostenuto l’esame
+federale di professione o l’esame professionale federale superiore.
+Art. 66b
+
+Domanda presentata dopo il sostenimento dell’esame federale
+di professione o dell’esame professionale federale superiore
+
+La domanda di contributi presentata dopo il sostenimento dell’esame federale di
+professione o dell’esame professionale federale superiore comprende:
+
+34
+
+a.
+
+i dati relativi al richiedente;
+
+b.
+
+le fatture, rilasciate dall’operatore del corso di preparazione, che attestano i
+costi del corso che devono essere pagati dal richiedente;
+
+c.
+
+la ricevuta, rilasciata dall’operatore del corso di preparazione, che attesta i
+costi computabili del corso pagati dal richiedente;
+
+Introdotta dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+
+25
+
+412.101
+d.
+
+Istruzione professionale
+
+la decisione concernente il superamento o il mancato superamento
+dell’esame federale di professione o dell’esame professionale federale superiore.
+
+Art. 66c
+
+Requisiti per l’accesso ai contributi dopo il sostenimento dell’esame
+federale di professione o dell’esame professionale federale superiore
+
+1 La SEFRI versa contributi se:
+
+a.
+
+al momento della notifica della decisione concernente il superamento o il
+mancato superamento dell’esame federale di professione o dell’esame professionale federale superiore il richiedente è fiscalmente domiciliato in Svizzera;
+
+b.
+
+il corso di preparazione seguito:
+1. era iscritto nella lista dei corsi di preparazione di cui all’articolo 66g
+nell’anno in cui è iniziato, e
+2. è iniziato al massimo sette anni prima della notifica della decisione
+concernente il superamento o il mancato superamento dell’esame federale di professione o dell’esame professionale federale superiore;
+
+c.
+
+i costi computabili del corso superano i 1000 franchi;
+
+d.
+
+il richiedente è in possesso di una ricevuta rilasciata dall’operatore del corso
+di preparazione che attesta il pagamento da parte dello stesso richiedente dei
+costi computabili del corso e tale ricevuta non è già stata presentata in occasione di un’altra domanda;
+
+e.
+
+è stato sostenuto un esame federale di professione o un esame professionale
+federale superiore;
+
+f.
+
+la domanda viene presentata entro due anni dalla notifica della decisione
+concernente il superamento o il mancato superamento dell’esame federale di
+professione o dell’esame professionale federale superiore.
+
+2 La SEFRI versa i contributi esclusivamente alle persone che hanno seguito i corsi.
+
+Art. 66d
+
+Domanda di contributi parziali prima del sostenimento dell’esame
+federale di professione o dell’esame professionale federale superiore
+
+1 La domanda di contributi parziali prima del sostenimento dell’esame federale di
+
+professione o dell’esame professionale federale superiore comprende:
+
+26
+
+a.
+
+i dati relativi al richiedente;
+
+b.
+
+un impegno scritto nei confronti della SEFRI a:
+1. sostenere l’esame federale di professione o l’esame professionale federale superiore in questione, e
+2. presentare al massimo entro cinque anni dalla prima domanda la decisione concernente il superamento o il mancato superamento dell’esame
+federale di professione o dell’esame professionale federale superiore;
+
+Formazione professionale. O
+
+412.101
+
+c.
+
+le fatture, rilasciate dall’operatore del corso di preparazione, che attestano i
+costi del corso che devono essere pagati dal richiedente;
+
+d.
+
+la ricevuta, rilasciata dall’operatore del corso di preparazione, che attesta i
+costi computabili del corso pagati dal richiedente;
+
+e.
+
+la prova che secondo l’ultima tassazione definitiva il richiedente ha versato
+un’imposta federale diretta inferiore a 88 franchi.
+
+2 È possibile presentare diverse domande di contributi parziali. Eventuali contributi
+residui possono essere richiesti dopo il ricevimento della decisione concernente il
+superamento o il mancato superamento dell’esame federale di professione o
+dell’esame professionale federale superiore.
+
+Art. 66e
+
+Requisiti per i contributi parziali, conteggio e rimborso
+
+1 La SEFRI versa contributi parziali se:
+
+a.
+
+al momento della presentazione della domanda il richiedente è fiscalmente
+domiciliato in Svizzera;
+
+b.
+
+è stato presentato un impegno scritto ai sensi dell’articolo 66d capoverso 1
+lettera b;
+
+c.
+
+il corso di preparazione seguito:
+1. era riportato nella lista dei corsi di preparazione di cui all’articolo 66g
+nell’anno in cui è iniziato, e
+2. è iniziato al massimo due anni prima della presentazione della domanda;
+
+d.
+
+per ogni domanda i costi computabili del corso superano i 3500 franchi;
+
+e.
+
+il richiedente è in possesso di una ricevuta rilasciata dall’operatore del corso
+di preparazione che attesta il pagamento da parte sua dei costi computabili
+del corso e tale ricevuta non è già stata presentata in occasione di un’altra
+domanda;
+
+f.
+
+secondo l’ultima tassazione definitiva il richiedente ha versato un’imposta
+federale diretta inferiore a 88 franchi.
+
+2 Dopo aver ricevuto la decisione concernente il superamento o il mancato supera-
+
+mento dell’esame federale di professione o dell’esame professionale federale superiore e altre eventuali ricevute, la SEFRI elabora un conteggio finale e versa, su
+richiesta, eventuali contributi residui fino al raggiungimento del tetto massimo.
+3 La SEFRI versa i contributi esclusivamente alle persone che hanno seguito i corsi.
+4 Se entro il termine stabilito nell’articolo 66d capoverso 1 lettera b numero 2 non
+perviene alcuna decisione concernente il superamento o il mancato superamento
+dell’esame federale di professione o dell’esame professionale federale superiore, il
+contributo versato diventa esigibile. Si applicano le disposizioni della legge del
+5 ottobre 199035 sui sussidi.
+
+35
+
+RS 616.1
+
+27
+
+412.101
+Art. 66f
+
+Istruzione professionale
+
+Tasso di contribuzione, tetto massimo e costi computabili dei corsi
+
+1 Per le domande di cui all’articolo 66b e all’articolo 66d il tasso di contribuzione
+
+ammonta al 50 per cento dei costi computabili dei corsi.
+2 Il tetto massimo dei costi computabili dei corsi per ogni persona avente diritto ai
+
+contributi e per ogni titolo ammonta a:
+a.
+
+19 000 franchi per gli esami federali di professione;
+
+b.
+
+21 000 franchi per gli esami professionali federali superiori.
+
+3 È considerata computabile soltanto la parte dei costi del corso finalizzata diretta-
+
+mente alla trasmissione di conoscenze utili per l’esame federale di professione o
+l’esame professionale federale superiore. In particolare, non sono considerate computabili le spese per i viaggi, il vitto e il pernottamento.
+4 Non
+
+sono computabili i costi dei corsi che ricevono contributi nell’ambito
+dell’Accordo intercantonale del 22 marzo 201236 sui contributi per i cicli di formazione delle scuole specializzate superiori (ASSS).
+Art. 66g
+
+Lista dei corsi di preparazione
+
+1 La SEFRI gestisce una lista dei corsi di preparazione. La lista è parte integrante
+
+dell’ordinanza e viene pubblicata sotto forma di rinvio (art. 5 cpv. 1 lett. c della
+legge sulle pubblicazioni ufficiali del 18 giugno 200437). La lista è accessibile in
+forma elettronica38. La SEFRI aggiorna la lista annualmente.
+2 Gli operatori che vogliono inserire i propri corsi nella lista dei corsi di preparazione devono:
+
+a.
+
+avere la loro sede in Svizzera;
+
+b.
+
+garantire il rispetto degli obblighi loro imposti (art. 66i);
+
+3 Gli operatori presentano un’apposita richiesta alla SEFRI fornendo i dati e i docu-
+
+menti necessari.
+4 La SEFRI inserisce un corso nella lista se sono soddisfatte le seguenti condizioni:
+
+a.
+
+il corso si svolge in Svizzera; e
+
+b.
+
+i contenuti del corso offrono una preparazione diretta a un esame federale di
+professione o a un esame professionale federale superiore. Inoltre, il corso
+copre interamente o parzialmente le competenze richieste per l’esame.
+
+5 In casi eccezionali e motivati, in particolare se in Svizzera non viene offerto il
+
+corso corrispondente, può essere inserito nella lista anche un corso che non si svolge
+in Svizzera o che viene offerto da un operatore la cui sede non si trova in Svizzera.
+
+36
+
+37
+38
+
+28
+
+Consultabile sul sito della Conferenza dei direttori cantonali della pubblica educazione
+(CDPE) www.edk.ch > Attività > Accordi sui finanziamenti > Scuole specializzate
+superiori
+RS 170.512
+www.sbfi.admin.ch/fps-finanziamento
+
+Formazione professionale. O
+
+412.101
+
+6 L’operatore deve confermare il corso inserito nella lista ogni anno affinché com-
+
+paia nella lista l’anno seguente.
+Art. 66h
+
+Controlli a campione
+
+1 La SEFRI verifica i dati dell’operatore del corso di cui agli articoli 66g capoversi 2
+
+e 4 e 66i capoverso 1 tramite controlli a campione.
+Art. 66i
+
+Obblighi dell’operatore del corso e sanzioni
+
+1 L’operatore del corso rilascia alle persone che hanno seguito il corso una ricevuta
+
+basata sul modello della SEFRI. La ricevuta riporta in maniera corretta:
+a.
+
+l’importo complessivo dei costi del corso;
+
+b.
+
+i costi computabili;
+
+c.
+
+i costi computabili pagati dalla persona che ha seguito il corso.
+
+2 L’operatore collabora allo svolgimento di controlli a campione.
+3 Se un operatore fornisce informazioni false, non utilizza il modello di cui al capo-
+
+verso 1, non si attiene alle direttive o non fornisce i documenti richiesti nell’ambito
+dei controlli a campione entro i termini stabiliti, la SEFRI può cancellare il corso o i
+corsi dell’operatore dalla lista.
+4 Inoltre,
+
+se un operatore fornisce deliberatamente informazioni non veritiere la
+SEFRI può bloccare l’iscrizione alla lista per un anno.
+Art. 66j
+
+Delega di compiti
+(art. 56b e 67 LFPr)
+
+1 La SEFRI può delegare compiti definiti nella sezione 6 a organizzazioni del mondo
+
+del lavoro.
+2 La delega è fatta tramite una convenzione sulle prestazioni.
+
+Sezione 7: Riduzione o rifiuto dei contributi federali
+(art. 58 LFPr)39
 
 Art. 67
 La riduzione o il rifiuto dei contributi federali secondo l’articolo 58 LFPr sono
 determinati in base alla gravità della violazione dei doveri da parte del beneficiario.
 La riduzione è di al massimo un terzo.
 
-Sezione 5: Fondo per la formazione professionale
+39
+
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+
+29
+
+412.101
+
+Istruzione professionale
+
+Sezione 8: Fondo per la formazione professionale40
 Art. 68
 
-Richiesta di dichiarazione di obbligatorietà21
+Richiesta di dichiarazione di obbligatorietà41
 (art. 60 LFPr)
 
 1 Le richieste di dichiarazione di obbligatorietà della partecipazione a un fondo per
 
 la formazione professionale sono presentate da:
-
-21
-
-24
-
 a.
 
 organizzazioni del mondo del lavoro d’importanza nazionale e attive su tutto
@@ -1679,12 +2104,6 @@ b.
 
 organizzazioni del mondo del lavoro attive a livello regionale, per le aziende
 del ramo della loro regione.
-
-Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-
-Formazione professionale. O
-
-412.101
 
 2 La domanda è presentata per scritto alla SEFRI e contiene segnatamente le seguen-
 
@@ -1717,9 +2136,9 @@ dell’articolo 60 capoverso 4 lettera b LFPr, se propone direttamente un’offe
 occupa prevalentemente di formazione e di formazione continua nel ramo o se
 partecipa a una simile offerta.
 
-4 a 7 …22
+4 a 7 …42
 
-Art. 68a23
+Art. 68a43
 
 Riscossione dei contributi
 (art. 60 LFPr)
@@ -1735,46 +2154,44 @@ differenza è calcolata proporzionalmente ai contributi per la stessa prestazion
 3 L’organizzazione del mondo del lavoro dispone in merito ai contributi mediante
 
 decisione se l’azienda lo richiede o è inadempiente.
+
+40
+41
+42
+43
+
+30
+
+Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5147).
+Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+Abrogati dal n. I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
+Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+
+Formazione professionale. O
+
+412.101
+
 4 Le decisioni sui contributi passate in giudicato sono parificate alle decisioni giudi-
 
-ziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 188924 sulla esecuzione e sul fallimento.
-Art. 68b25
+ziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 188944 sulla esecuzione e sul fallimento.
+Art. 68b45
 
-Verifica dell’utilizzazione delle risorse del fondo,
-tenuta dei conti e revisione
+Verifica dell’utilizzazione delle risorse del fondo, tenuta dei conti e
+revisione
 (art. 60 LFPr)
 
 1 L’utilizzazione delle risorse del fondo è verificata periodicamente.
 2 Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbliga-
 
 tori dal Consiglio federale si applicano le disposizioni di cui agli articoli 957–964
-del Codice delle obbligazioni26.
-
-22
-23
-24
-25
-26
-
-Abrogati dal n. I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
-Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-RS 281.1
-Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell’art. 68b.
-RS 220
-
-25
-
-412.101
-
-Istruzione professionale
-
+del Codice delle obbligazioni46.
 3 I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti
 annualmente a revisione da parte di servizi indipendenti. I rapporti di revisione sono
 trasmessi per conoscenza alla SEFRI.
 
-Capitolo 9: Riconoscimento di titoli esteri27
-Art. 6928
+Capitolo 9: Riconoscimento di titoli esteri47
+Art. 6948
 
 Entrata nel merito
 (art. 68 LFPr)
@@ -1782,6 +2199,14 @@ Entrata nel merito
 La SEFRI o terzi (conformemente all’art. 67 LFPr) confrontano, su richiesta, un
 titolo estero con il corrispondente diploma svizzero della formazione professionale
 se:
+
+44
+45
+46
+47
+
+48
+
 a.
 
 il titolo estero si basa su disposizioni legislative, regolamentari o amministrative statali ed è stato rilasciato dall’autorità o dall’istituzione competente
@@ -1793,7 +2218,23 @@ il detentore del titolo estero dimostra di possedere le necessarie conoscenze
 linguistiche in una lingua ufficiale della Confederazione per l’esercizio della
 professione in Svizzera.
 
-Art. 69a29
+RS 281.1
+Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell’art. 68b.
+RS 220
+Nuovo testo giusta il n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla
+promozione e sul coordinamento del settore universitario svizzero, in vigore dal
+1° gen. 2015 (RU 2014 4137).
+Nuovo testo giusta il n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla
+promozione e sul coordinamento del settore universitario svizzero, in vigore dal
+1° gen. 2015 (RU 2014 4137).
+
+31
+
+412.101
+Art. 69a49
+
+Istruzione professionale
 
 Professioni regolamentate
 (art. 68 LFPr)
@@ -1824,33 +2265,11 @@ SEFRI o terzi adottano, se necessario in collaborazione con esperti, provvedimen
 atti a compensare le differenze tra il titolo estero e il titolo svizzero (provvedimenti
 di compensazione), in particolare sotto forma di esame di idoneità o di ciclo di
 formazione di adeguamento. Qualora la compensazione dovesse comportare lo
-27
-
-28
-
-29
-
-26
-
-Nuovo testo giusta il n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla
-promozione e sul coordinamento del settore universitario svizzero, in vigore dal
-1° gen. 2015 (RU 2014 4137).
-Nuovo testo giusta il n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla
-promozione e sul coordinamento del settore universitario svizzero, in vigore dal
-1° gen. 2015 (RU 2014 4137).
-Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4137).
-
-Formazione professionale. O
-
-412.101
-
 svolgimento di gran parte della formazione svizzera il ricorso ai provvedimenti di
 compensazione è escluso.
 3 I costi dei provvedimenti di compensazione sono addebitati ai candidati.
 
-Art. 69b30
+Art. 69b50
 
 Professioni non regolamentate
 (art. 68 LFPr)
@@ -1862,8 +2281,26 @@ SEFRI o terzi classificano il titolo in base al sistema di formazione svizzero m
 2 Se sono soddisfatte tutte le condizioni di cui all’articolo 69a capoverso 1, la SEFRI
 
 o terzi riconoscono il titolo estero.
-Art. 69c31
-Art. 7032
+
+49
+
+50
+
+32
+
+Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4137).
+Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4137).
+
+Formazione professionale. O
+
+412.101
+
+Art. 69c51
+Art. 7052
 
 Capitolo 10: Disposizioni finali
 Sezione 1: Esecuzione
@@ -1879,48 +2316,23 @@ ti disciplinata.
 
 SEFRI è l’organo di contatto per il mutuo riconoscimento dei diplomi
 nell’ambito dell’esecuzione dei seguenti accordi internazionali:
-
-30
-
-31
-32
-
-33
-34
-
 a.
 
-Accordo del 21 giugno 199933 tra la Confederazione Svizzera, da una parte,
+Accordo del 21 giugno 199953 tra la Confederazione Svizzera, da una parte,
 e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
 
 b.
 
-Convenzione del 4 gennaio 196034 istitutiva dell’Associazione europea di
-libero scambio (AELS).
+Convenzione del 4 gennaio 196054 istitutiva dell’Associazione europea di
+libero scambio.
 
-Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4137).
-Originario art. 69a. Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato
-dal n. 2 dell’all. all’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
-Abrogato dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
-(RU 2014 4137).
-RS 0.142.112.681
-RS 0.632.31
-
-27
-
-412.101
-Art. 71a35
-
-Istruzione professionale
+Art. 71a55
 
 Emolumenti della SEFRI
 
 Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo
 d’attività della SEFRI sono disciplinati nell’ordinanza sugli emolumenti SEFRI del
-16 giugno 200636.
+16 giugno 200656.
 Art. 72
 
 Diritto d’accesso e obbligo d’informazione
@@ -1932,7 +2344,32 @@ professionale. Possono chiedere informazioni e prendere visione della documentaz
 2 La SEFRI può chiedere informazioni e delucidazioni ai Cantoni e a terzi diretta-
 
 mente incaricati dello svolgimento di compiti esecutivi.
+
+51
+52
+
+53
+54
+55
+56
+
+Originario art. 69a. Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato
+dal n. 2 dell’all. all’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
+Abrogato dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
+e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
+(RU 2014 4137).
+RS 0.142.112.681
+RS 0.632.31
+Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore
+dal 1° ago. 2006 (RU 2006 2639).
+RS 412.109.3
+
+33
+
+412.101
 Art. 73
+
+Istruzione professionale
 
 Ritiro di certificati e titoli
 (art. 63 LFPr)
@@ -1949,7 +2386,7 @@ Art. 74
 1 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 2 La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal
 
-DEFR in base all’articolo 12 della legge federale del 19 aprile 197837 sulla formazione professionale.
+DEFR in base all’articolo 12 della legge federale del 19 aprile 197857 sulla formazione professionale.
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -1961,23 +2398,6 @@ Titoli di formazione professionale secondo il diritto cantonale
 
 professionali di diritto cantonale sono considerati titoli federali se sino a tale data
 erano disciplinati da accordi intercantonali.
-35
-36
-37
-
-28
-
-Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore
-dal 1° ago. 2006 (RU 2006 2639).
-RS 412.109.3
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
-n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
-2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
-
-Formazione professionale. O
-
-412.101
-
 2 L’equipollenza di titoli ai sensi del capoverso 1 con i titoli secondo i nuovi disci-
 
 plinamenti federali nonché le condizioni per eventuali conversioni di titoli sono
@@ -1989,9 +2409,22 @@ diritto intercantonale anteriore.
 4 Nel settore delle professioni sanitarie, la competenza per il riconoscimento dei cicli
 
 di formazione e per le conversioni di titoli nonché per il riconoscimento di diplomi e
-certificati esteri è della Croce Rossa Svizzera (CRS) fino all’entrata in vigore degli
-atti normativi federali determinanti in materia di formazione.
+certificati esteri è della Croce Rossa Svizzera fino all’entrata in vigore degli atti
+normativi federali determinanti in materia di formazione.
+
+57
+
+34
+
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
+n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
+2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+
+Formazione professionale. O
+
 Art. 76
+
+412.101
 
 Responsabili della formazione professionale non soggetti al campo
 di applicazione del diritto anteriore
@@ -1999,7 +2432,7 @@ di applicazione del diritto anteriore
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197838 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197858 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
 2 La Commissione federale per i responsabili della formazione professionale verifica
@@ -2020,27 +2453,14 @@ eventuali qualificazioni complementari.
 4 Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla
 
 decisione della SEFRI.
-Art 76a39
+Art 76a59
 
 Abilitazione all’insegnamento dell’educazione fisica
 
 Il diploma di maestro di ginnastica e sport I o II ottenuto secondo il diritto anteriore,
 il diploma di «maestro di sport SUP» e il titolo di bachelor in sport della Scuola
 universitaria federale dello sport Macolin sono considerati abilitazioni all’insegnamento ai sensi dell’articolo 46 capoverso 3.
-
-38
-39
-
-[RU 1979 1687]
-Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
-dal 1° ott. 2012 (RU 2012 3967).
-
-29
-
-412.101
 Art. 77
-
-Istruzione professionale
 
 Contributi forfettari
 (art. 73 cpv. 3 e 4 LFPr)
@@ -2053,14 +2473,31 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 disciplinamento:
 a.
 
-i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197840 sulla formazione professionale,
-2. legge del 29 aprile 199841 sull’agricoltura,
-3. legge forestale del 4 ottobre 199142,
-4. legge federale del 19 giugno 199243 sugli aiuti finanziari alle scuole
-superiori di lavoro sociale;
+58
+59
+60
 
+i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
+1. legge federale del 19 aprile 197860 sulla formazione professionale,
+[RU 1979 1687]
+Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
+dal 1° ott. 2012 (RU 2012 3967).
+[RU 1979 1687]
+
+35
+
+412.101
+2.
+3.
+4.
 b.
+
+Istruzione professionale
+
+legge del 29 aprile 199861 sull’agricoltura,
+legge forestale del 4 ottobre 199162,
+legge federale del 19 giugno 199263 sugli aiuti finanziari alle scuole
+superiori di lavoro sociale;
 
 gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
 Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
@@ -2091,31 +2528,43 @@ locali che, prima dell’entrata in vigore della LFPr, sono presentate con una t
 dei locali, un contratto di locazione o un contratto preliminare di locazione e un
 piano d’occupazione. I sussidi sono concessi per al massimo quattro anni
 dall’entrata in vigore della LFPr.
-40
-41
-42
-43
+5 Il credito di pagamento per costruzioni e locazioni è a carico del limite di spesa
 
-30
+conformemente all’articolo 59 capoverso 1 lettera a LFPr.
+Art. 78a64
 
-[RU 1979 1687]
+Disposizioni transitorie della modifica del 15 settembre 2017
+
+1 È possibile richiedere i contributi di cui agli articoli 66c e 66e per i corsi di prepa-
+
+razione agli esami federali di professione e agli esami professionali federali superiori
+se tali corsi sono iniziati dopo il 1° gennaio 2017.
+2 La SEFRI provvede affinché l’efficacia delle disposizioni della sezione 6 del
+capitolo 8 (art. 66a-66j) venga verificata tre anni dopo l’entrata in vigore della
+modifica del 15 settembre 2017 e affinché venga presentato un rapporto al Consiglio
+federale.
+
+61
+62
+63
+64
+
+36
+
 RS 910.1
 RS 921.0
 [RU 1992 1973. RU 2003 4557 all. I 2]
+Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 
 Formazione professionale. O
 
 412.101
 
-5 Il credito di pagamento per costruzioni e locazioni è a carico del limite di spesa
-
-conformemente all’articolo 59 capoverso 1 lettera a LFPr.
-
 Sezione 4: Entrata in vigore
 Art. 79
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-31
+37
 
 412.101
 
@@ -2126,16 +2575,16 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197944 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197965 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…45
+…66
 
-44
-45
+65
+66
 
-32
+38
 
 [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26,
 2001 979 n. II].

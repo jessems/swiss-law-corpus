@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 short: "BBV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.101
 
 (Berufsbildungsverordnung, BBV)
-vom 19. November 2003 (Stand am 1. Januar 2017)
+vom 19. November 2003 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 65 Absatz 1 des Berufsbildungsgesetzes
@@ -338,22 +338,20 @@ die Sprachregionen angemessen vertreten sind.3
 
 1ter Die Kommissionen nach Absatz 1bis sind keine ausserparlamentarischen Kom-
 
-missionen im Sinne von Artikel 57a RVOG. Sie werden von den Organisationen der
-Arbeitswelt eingesetzt. Ihre Mitglieder werden von diesen Organisationen entschädigt.4
+missionen im Sinne von Artikel 57a des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19974. Sie werden von den Organisationen der Arbeitswelt eingesetzt. Ihre Mitglieder werden von diesen Organisationen entschädigt.5
 2 In der Regel ist eine zweite Sprache vorzusehen. Diese wird nach den Bedürfnissen
 
 der jeweiligen Grundbildung geregelt.
 3 Bildungsvorschriften, die von den Artikeln 47, 48 Buchstabe b und 49 des Arbeits-
 
-gesetzes vom 13. März 19645 abweichen, bedürfen der Zustimmung des Staatssekretariats für Wirtschaft.
+gesetzes vom 13. März 19646 abweichen, bedürfen der Zustimmung des Staatssekretariats für Wirtschaft.
 4 Die Bildungsverordnungen können Promotionen vorsehen. Diese berücksichtigen
 
 die Bildung in beruflicher Praxis und die schulische Bildung.
-5 …6
-6 Bildungsvorschriften über Strahlenschutzausbildungen zur Erlangung der Sach-
+5 …7
+6 Bildungsvorschriften über anerkannte Strahlenschutzausbildungen nach der Strah-
 
-kunde oder des Sachverstands nach der Strahlenschutzverordnung vom 22. Juni
-19947 bedürfen der Zustimmung des Bundesamtes für Gesundheit.8
+lenschutzverordnung vom 26. April 20178 bedürfen der Zustimmung des Bundesamtes für Gesundheit.9
 Art. 13
 
 Antrag und Erlass
@@ -377,17 +375,20 @@ sozialpartnerschaftlicher Regelungen.
 6
 7
 8
+9
 
 6
 
 Eingefügt durch Ziff. I 6.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+SR 172.010
 Eingefügt durch Ziff. I 6.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 SR 822.11
 Aufgehoben durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, mit
 Wirkung seit 1. Okt. 2012 (AS 2012 3967).
 SR 814.501
-Eingefügt durch Ziff. II 1 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
+Eingefügt durch Ziff. II 1 der V vom 24. Okt. 2007 (AS 2007 5651). Fassung gemäss
+Anhang 11 Ziff. 1 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 4261).
 
 Berufsbildungsverordnung
 
@@ -532,8 +533,8 @@ gleichbare dritte Lernorte darf die Vollkosten nicht übersteigen.
 6. Abschnitt: Eidgenössische Berufsmaturität
 (Art. 25 BBG)
 
-Art. 229
-Die eidgenössische Berufsmaturität richtet sich nach der Berufsmaturitätsverordnung vom 24. Juni 200910.
+Art. 2210
+Die eidgenössische Berufsmaturität richtet sich nach der Berufsmaturitätsverordnung vom 24. Juni 200911.
 
 3. Kapitel:
 
@@ -564,8 +565,8 @@ von Artikel 1 Absatz 2 stellen.
 
 einer eidgenössischen höheren Fachprüfung bilden sie eine Trägerschaft.
 
-9
 10
+11
 
 Fassung gemäss Art. 35 Abs. 2 der Berufsmaturitätsverordnung vom 24. Juni 2009, in
 Kraft seit 1. Aug. 2009 (AS 2009 3447).
@@ -656,7 +657,19 @@ Art. 28
 Höhere Fachschulen
 (Art. 29 Abs. 3 BBG)
 
-Die höheren Fachschulen werden in einer Verordnung des Departements für Wirtschaft, Bildung und Forschung (WBF)11 über die Bildungsgänge der höheren Fachschulen geregelt.
+Die höheren Fachschulen werden in einer Verordnung des Departements für Wirtschaft, Bildung und Forschung (WBF)12 über die Bildungsgänge der höheren Fachschulen geregelt.
+Art. 28a13
+
+Eidgenössische Kommission für höhere Fachschulen
+
+1 Es wird die Eidgenössische Kommission für höhere Fachschulen eingesetzt.
+2 In der Kommission sind die Branchenorganisationen, die Bildungsanbieter, die
+
+Kantone und der Bund vertreten.
+3 Das SBFI führt das Sekretariat der Kommission.
+4 Die Kommission berät das SBFI bei der Anerkennung von Bildungsgängen und
+
+Nachdiplomstudien an den höheren Fachschulen.
 
 4. Kapitel: Berufsorientierte Weiterbildung
 (Art. 32 BBG)
@@ -669,7 +682,7 @@ auf nationaler oder sprachregionaler Ebene zum Ziel haben.
 2 Die von der öffentlichen Hand getragenen Strukturen und Angebote der beruf-
 
 lichen Bildung stehen soweit möglich für arbeitsmarktliche Massnahmen nach dem
-Arbeitslosenversicherungsgesetz vom 25. Juni 198212 zur Verfügung.
+Arbeitslosenversicherungsgesetz vom 25. Juni 198214 zur Verfügung.
 
 5. Kapitel: Qualifikationsverfahren, Ausweise und Titel
 Art. 30
@@ -681,7 +694,24 @@ Anforderungen an Qualifikationsverfahren
 
 a.
 
+12
+
+13
+14
+
 Sie richten sich an den Qualifikationszielen der massgebenden Bildungserlasse aus.
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+SR 837.0
+
+11
+
+412.101
+
+Berufsbildung
 
 b.
 
@@ -699,21 +729,7 @@ der zu beurteilenden Qualifikationen.
 
 erfolgt auf Grund von abschliessenden fachübergreifenden Prüfungsverfahren oder
 durch äquivalente Verfahren.
-
-11
-
-12
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-SR 837.0
-
-11
-
-412.101
 Art. 31
-
-Berufsbildung
 
 Andere Qualifikationsverfahren
 (Art. 33 BBG)
@@ -762,7 +778,13 @@ die sich aus einzelnen Positionen der entsprechenden Bildungserlasse ergeben. Di
 Durchschnitte werden auf höchstens eine Dezimalstelle gerundet.
 3 Die Bildungserlasse können andere Bewertungssysteme vorsehen.
 
+12
+
+Berufsbildungsverordnung
+
 Art. 35
+
+412.101
 
 Abschlussprüfungen der beruflichen Grundbildung
 (Art. 17 BBG)
@@ -774,13 +796,6 @@ Organisationen der Arbeitswelt haben ein Vorschlagsrecht.
 2 Die Prüfungsexpertinnen und -experten halten die Resultate sowie ihre Beobach-
 
 tungen während des Qualifikationsverfahrens schriftlich fest, einschliesslich Einwände der Kandidatinnen und Kandidaten.
-
-12
-
-Berufsbildungsverordnung
-
-412.101
-
 3 Benötigt eine Kandidatin oder ein Kandidat auf Grund einer Behinderung beson-
 
 dere Hilfsmittel oder mehr Zeit, so wird dies angemessen gewährt.
@@ -805,8 +820,8 @@ fung zuständige Organ entscheidet durch Verfügung über die Zulassung zum Qual
 tinnen und Absolventen können wählen, in welcher Amtssprache ihr Ausweis ausgestellt wird.
 3 Die Fachausweise und die Diplome werden von der oder dem Vorsitzenden des für
 
-das Qualifikationsverfahren zuständigen Organs und von der Direktorin oder dem
-Direktor des SBFI unterzeichnet.
+das Qualifikationsverfahren zuständigen Organs und von einem Direktionsmitglied
+des SBFI unterzeichnet.15
 Art. 37
 
 Register
@@ -816,6 +831,9 @@ Register
 
 Register des SBFI über die eidgenössischen Fachausweise und Diplome
 enthält folgende Daten:
+
+15
+
 a.
 
 Name und Vorname;
@@ -836,6 +854,14 @@ Wohnort zur Zeit der Prüfung;
 e.
 
 Jahr der Prüfung.
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+
+13
+
+412.101
+
+Berufsbildung
 
 2 Das SBFI kann die Daten nach Absatz 1 Buchstaben a, d und e sowie den Jahrgang
 
@@ -846,21 +872,22 @@ betroffenen Person ein. Diese kann ihre Zustimmung ohne Angabe von Gründen
 verweigern oder nachträglich rückgängig machen.
 Art. 38
 
-Titel
-(Art. 19 Abs. 2 Bst. e, 28 Abs. 2 und 29 Abs. 3 BBG)
+Titel- und Berufsverzeichnis
+(Art. 19 Abs. 2 Bst. e, 28 Abs. 2 und 29 Abs. 3 BBG)16
 
-1 Das SBFI führt ein Verzeichnis der geschützten Titel in den Landessprachen. Es
+1 Das SBFI veröffentlicht in elektronischer Form ein Verzeichnis17:
 
-kann zusätzlich englische Titel benennen, wenn diese international eindeutig sind.
-13
+a.
 
-412.101
+der geschützten Titel der beruflichen Grundbildungen und der höheren Berufsbildungen in den drei Amtssprachen des Bundes; es kann zusätzlich englische Titel benennen, wenn diese international eindeutig sind;
 
-Berufsbildung
+b.
+
+der den jeweiligen geschützten Titeln zugeordneten Partner der Berufsbildung.18
 
 2 Auf Antrag der Inhaberin oder des Inhabers des Titels stellt das SBFI ein Doku-
 
-ment mit einer Beschreibung des Inhalts der Bildung oder der fachlichen Qualifikation in Englisch aus. …13
+ment mit einer Beschreibung des Inhalts der Bildung oder der fachlichen Qualifikation in Englisch aus. …19
 Art. 39
 
 Kostenbeteiligung
@@ -882,6 +909,25 @@ nicht kantonal durchgeführt werden.
 4 Die Einkünfte aus Entgelten für eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen dürfen die Vollkosten der Trägerschaft im sechsjährigen
 Durchschnitt unter Berücksichtigung einer angemessenen Reservebildung nicht
 übersteigen.
+
+16
+17
+18
+19
+
+14
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Das Verzeichnis ist abrufbar unter: www.bvz.admin.ch
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Satz aufgehoben durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006,
+mit Wirkung seit 1. Aug. 2006 (AS 2006 2639).
+
+Berufsbildungsverordnung
+
+412.101
 
 6. Kapitel: Berufsbildungsverantwortliche
 1. Abschnitt: Allgemeine Bestimmungen
@@ -907,18 +953,6 @@ hat die entsprechenden Qualifikationen innerhalb von fünf Jahren nachzuholen.
 3 Über fachliche Gleichwertigkeiten einzelner Berufsbildungsverantwortlicher ent-
 
 scheidet die kantonale Behörde nach Rücksprache mit den Anbietern der entsprechenden Bildung.
-
-13
-
-14
-
-Satz aufgehoben durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006,
-mit Wirkung seit 1. Aug. 2006 (AS 2006 2639).
-
-Berufsbildungsverordnung
-
-412.101
-
 4 Für die Bildung in bestimmten Berufen können über die Mindestanforderungen
 
 nach dieser Verordnung hinausgehende Anforderungen aufgestellt werden. Diese
@@ -947,6 +981,12 @@ Weiterbildung
 (Art. 45 BBG)
 
 Die Weiterbildung von Berufsbildungsverantwortlichen ist Gegenstand der Massnahmen zur Qualitätsentwicklung nach Artikel 8 BBG.
+
+15
+
+412.101
+
+Berufsbildung
 
 2. Abschnitt:
 Mindestanforderungen für die praktische
@@ -981,12 +1021,6 @@ Andere Berufsbildnerinnen und Berufsbildner
 
 Berufsbildnerinnen und Berufsbildner in überbetrieblichen Kursen und vergleichbaren dritten Lernorten sowie in Lehrwerkstätten und anderen für die Bildung in
 beruflicher Praxis anerkannten Institutionen verfügen über:
-15
-
-412.101
-
-Berufsbildung
-
 a.
 
 einen Abschluss der höheren Berufsbildung oder eine gleichwertige Qualifikation auf dem Gebiet, in dem sie unterrichten;
@@ -1023,6 +1057,8 @@ betriebliche Erfahrung von sechs Monaten.
 
 2 Die Lehrbefähigung für berufskundliche Bildung setzt voraus:
 
+16
+
 a.
 
 einen entsprechenden Abschluss der höheren Berufsbildung oder einer
@@ -1033,6 +1069,10 @@ b.
 eine berufspädagogische Bildung von:
 1. 1800 Lernstunden bei hauptamtlicher Tätigkeit,
 2. 300 Lernstunden bei nebenamtlicher Tätigkeit.
+
+Berufsbildungsverordnung
+
+412.101
 
 3 Für das Erteilen von allgemeinbildendem Unterricht, von Sportunterricht oder von
 
@@ -1048,7 +1088,7 @@ eine entsprechende gymnasiale Lehrbefähigung, ergänzt durch eine berufspädago
 
 c.
 
-ein entsprechendes Hochschulstudium, ergänzt durch eine berufspädagogische Bildung von 1800 Lernstunden.14
+ein entsprechendes Hochschulstudium, ergänzt durch eine berufspädagogische Bildung von 1800 Lernstunden.20
 
 Art. 47
 
@@ -1063,17 +1103,6 @@ Berufstätigkeit auf dem entsprechenden Gebiet aus.
 2 Die Tätigkeit im Hauptberuf umfasst mindestens die Hälfte der wöchentlichen
 
 Arbeitszeit.
-14
-
-16
-
-Fassung gemäss Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
-Kraft seit 1. Okt. 2012 (AS 2012 3967).
-
-Berufsbildungsverordnung
-
-412.101
-
 3 Wer weniger als durchschnittlich vier Wochenstunden unterrichtet, unterliegt nicht
 
 den Vorschriften nach den Artikeln 45 Buchstabe c und 46 Absatz 2 Buchstabe b
@@ -1087,6 +1116,9 @@ Inhalte
 
 Die berufspädagogische Bildung der Berufsbildungsverantwortlichen geht von der
 Situation am Lern- und Arbeitsplatz aus. Sie umfasst folgende Aspekte:
+
+20
+
 a.
 
 Berufsbildung und ihr Umfeld: Berufsbildungssystem, gesetzliche Grundlagen, Beratungsangebote;
@@ -1103,6 +1135,15 @@ Spektrum der Begabungen;
 d.
 
 Umsetzung des Gelernten in betriebliche Ausbildungsprogramme und schulische Angebote;
+
+Fassung gemäss Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
+Kraft seit 1. Okt. 2012 (AS 2012 3967).
+
+17
+
+412.101
+
+Berufsbildung
 
 e.
 
@@ -1131,12 +1172,6 @@ und die vertiefende Praxis nach den jeweiligen Anforderungen an die Berufsbildun
 
 kompetenz mit berufspädagogischer Handlungskompetenz.
 
-17
-
-412.101
-
-Berufsbildung
-
 4. Abschnitt: Kurse für Prüfungsexpertinnen und -experten
 (Art. 47 BBG)
 
@@ -1156,6 +1191,9 @@ Zuständigkeiten und Gesuch
 die eidgenössische Anerkennung von Diplomen und Kursausweisen von
 Bildungsgängen für Berufsbildungsverantwortliche in der beruflichen Grundbildung
 entscheiden:
+
+18
+
 a.
 
 die Kantone, sofern es sich um Bildungsgänge für Berufsbildnerinnen und
@@ -1164,6 +1202,10 @@ Berufsbildner in Lehrbetrieben handelt, mit Ausnahme von gesamtschweizerischen B
 b.
 
 das SBFI bei gesamtschweizerischen Bildungsgängen für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben und bei allen andern Bildungsgängen.
+
+Berufsbildungsverordnung
+
+412.101
 
 2 Dem Gesuch um Anerkennung sind Unterlagen beizulegen, die Angaben machen
 
@@ -1191,9 +1233,6 @@ und Kursausweisen
 (Art. 45 und 46 BBG)
 
 Die Diplome und Kursausweise werden anerkannt, wenn:
-
-18
-
 a.
 
 das vorgesehene Bildungsprogramm mit den Rahmenlehrplänen nach Artikel 49 übereinstimmt;
@@ -1201,10 +1240,6 @@ das vorgesehene Bildungsprogramm mit den Rahmenlehrplänen nach Artikel 49 über
 b.
 
 die einwandfreie Durchführung gewährleistet ist.
-
-Berufsbildungsverordnung
-
-412.101
 
 6. Abschnitt:
 Eidgenössische Kommission für Berufsbildungsverantwortliche
@@ -1215,7 +1250,7 @@ Zusammensetzung und Organisation
 
 1 Der Bundesrat setzt eine eidgenössische Kommission für Berufsbildungsverant-
 
-wortliche ein.15
+wortliche ein.21
 2 Die Kommission setzt sich aus neun bis elf Mitgliedern zusammen. Diese vertreten
 
 Bund, Kantone, Organisationen der Arbeitswelt und Bildungsinstitutionen. Die
@@ -1232,6 +1267,9 @@ Aufgaben
 1 Die eidgenössische Kommission für Berufsbildungsverantwortliche berät das SBFI
 
 und stellt ihm Antrag in folgenden Bereichen:
+
+21
+
 a.
 
 Koordination und Anerkennung der Diplome für Berufsbildungsverantwortliche;
@@ -1240,6 +1278,14 @@ b.
 
 Benennung und Aufsicht der Institutionen, die eidgenössisch anerkannte
 Diplome abgeben.
+
+Fassung gemäss Ziff. I 6.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+19
+
+412.101
+
+Berufsbildung
 
 2 Die Kommission kann von sich aus zu Fragen der Berufsbildungsverantwortlichen
 
@@ -1261,17 +1307,7 @@ angebote und durch persönliche Auskünfte und Beratung.
 
 ermöglichen, nach ihren Fähigkeiten und Neigungen und unter Berücksichtigung der
 Anforderungen der Arbeitswelt Berufs-, Studien- und Laufbahnentscheide zu fällen.
-
-15
-
-Fassung gemäss Ziff. I 6.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-
-19
-
-412.101
 Art. 56
-
-Berufsbildung
 
 Mindestanforderungen an Bildungsgänge für Beraterinnen
 und Berater
@@ -1305,6 +1341,9 @@ Bildungsinhalte
 1 Die Fachbildung für Berufs-, Studien- und Laufbahnberatung umfasst folgende
 
 Aspekte:
+
+20
+
 a.
 
 der Mensch als Individuum: Entwicklungs-, Lern- und Persönlichkeitspsychologie;
@@ -1317,6 +1356,10 @@ Grundlagen;
 c.
 
 Mensch und Arbeit: Bildungssystem, Berufs- und Studienwahl, Berufskunde, Arbeitspsychologie und Arbeitsmarkt;
+
+Berufsbildungsverordnung
+
+412.101
 
 d.
 
@@ -1341,12 +1384,6 @@ Rechnung.
 2 Wer das Qualifikationsverfahren bestanden hat, erwirbt ein Diplom der Bildungs-
 
 institution und ist berechtigt, den Titel «diplomierte Berufs-, Studien- und Laufbahnberaterin» beziehungsweise «diplomierter Berufs-, Studien- und Laufbahnberater» zu führen.
-
-20
-
-Berufsbildungsverordnung
-
-412.101
 
 8. Kapitel:
 Beteiligung des Bundes an den Kosten der Berufsbildung;
@@ -1383,6 +1420,13 @@ Erhebung der Kosten der Kantone
 1 Die Kantone geben dem SBFI jährlich bis zum 1. Juli die Nettokosten bekannt, die
 
 ihnen und den Gemeinden im vorangegangenen Jahr für die Berufsbildung entstanden sind.
+
+21
+
+412.101
+
+Berufsbildung
+
 2 Die Kosten sind nach den Ausgaben für die Aufgaben nach Artikel 53 Absatz 2
 
 BBG aufzuteilen. Die Kosten der schulisch organisierten Grundbildungen sind
@@ -1392,7 +1436,7 @@ gesondert auszuweisen.
 Art. 61
 
 Aufteilung des Bundesanteils
-(Art. 52 Abs. 2 BBG)
+(Art. 52 BBG)22
 
 Der Bundesanteil wird wie folgt aufgeteilt:
 a.
@@ -1403,19 +1447,10 @@ b.
 
 Beiträge nach den Artikeln 54 und 55 BBG;
 
-c.
-
-Beiträge nach Artikel 56 BBG;
-
+c.23 Beiträge nach den Artikeln 56 und 56a BBG;
 d.
 
 Pauschalbeiträge nach Artikel 53 BBG.
-
-21
-
-412.101
-
-Berufsbildung
 
 2. Abschnitt: Pauschalbeiträge
 (Art. 53 BBG)
@@ -1441,14 +1476,35 @@ vorangegangenen vier Jahre.
 
 rufsorientierten Weiterbildung nicht wahr, so wird ihm ein entsprechend kleinerer
 Pauschalbeitrag ausbezahlt.
-4 …16
+4 …24
 5 Das SBFI richtet die Beiträge jährlich in zwei Tranchen aus.
 
-3. Abschnitt: Übrige Bundesbeiträge
+22
+23
+24
+
+22
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Aufgehoben durch Ziff. I 1 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
+1. Jan. 2008 (AS 2007 5823).
+
+Berufsbildungsverordnung
+
+412.101
+
+3. Abschnitt:
+Beiträge für Projekte zur Entwicklung der Berufsbildung und
+zur Qualitätsentwicklung sowie für besondere Leistungen im
+öffentlichen Interesse25
 Art. 63
 
-Beiträge zur Entwicklung der Berufsbildung
-(Art. 4 und 54 BBG)
+Beiträge für Projekte zur Entwicklung der Berufsbildung und
+zur Qualitätsentwicklung
+(Art. 4 und 54 BBG)26
 
 1 Die Bundesbeiträge für Projekte zur Entwicklung der Berufsbildung nach Arti-
 
@@ -1467,19 +1523,7 @@ unterschiedliche Partner zu einer eigenständigen Trägerschaft für neue Berufs
 3 Projekte werden nicht länger als vier Jahre unterstützt. Die Unterstützung wird um
 
 höchstens ein Jahr verlängert.
-
-16
-
-22
-
-Aufgehoben durch Ziff. I 1 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
-1. Jan. 2008 (AS 2007 5823).
-
-Berufsbildungsverordnung
-
 Art. 64
-
-412.101
 
 Beiträge für besondere Leistungen im öffentlichen Interesse
 (Art. 55 BBG)
@@ -1491,7 +1535,7 @@ Artikel 55 BBG decken höchstens 60 Prozent des Aufwandes. In begründeten Ausna
 
 1bis Als besondere Leistungen im öffentlichen Interesse gelten auch Massnahmen
 und Vorhaben der internationalen Berufsbildungszusammenarbeit, die zur Stärkung
-des schweizerischen Berufsbildungssystems beitragen.17
+des schweizerischen Berufsbildungssystems beitragen.27
 2 Die Beiträge bemessen sich:
 
 a.
@@ -1509,7 +1553,29 @@ nach der Dringlichkeit der Massnahme.
 3 Die Beiträge werden für höchstens fünf Jahre gewährt. Eine Verlängerung ist
 
 möglich.
-Art. 6518
+
+25
+26
+27
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Eingefügt durch Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3807).
+
+23
+
+412.101
+
+Berufsbildung
+
+4. Abschnitt:
+Beiträge für die Durchführung eidgenössischer Berufsprüfungen
+und eidgenössischer höherer Fachprüfungen sowie für Bildungsgänge
+höherer Fachschulen28
+Art. 6529
 
 Beiträge für die Durchführung eidgenössischer Berufsprüfungen
 und eidgenössischer höherer Fachprüfungen
@@ -1523,7 +1589,7 @@ Berufsprüfungen und eidgenössischer höherer Fachprüfungen decken höchstens
 
 Beitrag gewährt werden, der bis zu 80 Prozent des Aufwandes deckt. Entsprechende
 Gesuche sind besonders zu begründen.
-Art. 65a19
+Art. 65a30
 
 Beiträge für Bildungsgänge höherer Fachschulen
 (Art. 56 BBG)
@@ -1533,10 +1599,6 @@ Beiträge für Bildungsgänge höherer Fachschulen
 decken höchstens 25 Prozent des Aufwandes.
 2 Beiträge für Bildungsgänge höherer Fachschulen werden nur gewährt, wenn:
 
-17
-18
-19
-
 a.
 
 die Bildungsgänge von gesamtschweizerischen, landesweit tätigen Organisationen der Arbeitswelt angeboten werden; und
@@ -1545,26 +1607,40 @@ b.
 
 für die Bildungsgänge keine kantonalen Beiträge bezahlt werden.
 
-Eingefügt durch Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 3807).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6473).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6473).
+5. Abschnitt: Verfahren der Beitragsgewährung
+(Art. 57 BBG)31
 
-23
-
-412.101
 Art. 66
 
-Berufsbildung
-
-Verfahren der Beitragsgewährung
-(Art. 57 BBG)
+…32
 
 1 Das SBFI erlässt Richtlinien über die Gesuchstellung, die Budgetierung und die
 
 Abrechnung von Vorhaben nach den Artikeln 54–56 BBG.
+
+28
+29
+30
+31
+32
+
+24
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6473).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6473).
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 5147).
+
+Berufsbildungsverordnung
+
+412.101
+
 2 Es unterbreitet die Gesuche der eidgenössischen Berufsbildungskommission zur
 
 Beurteilung. Bei Projekten nach Artikel 54 BBG gilt für die Unterbreitung eine
@@ -1603,39 +1679,363 @@ c.
 
 die Information über die Ergebnisse und deren Verbreitung.
 
-4. Abschnitt: Kürzung oder Verweigerung von Bundesbeiträgen
-(Art. 58 BBG)
+6. Abschnitt:33
+Beiträge an Absolventinnen und Absolventen von vorbereitenden
+Kursen
+(Art. 56a und 56b BBG)
 
-Art. 67
-Die Kürzung oder Verweigerung von Bundesbeiträgen nach Artikel 58 BBG bemisst
-sich nach der Schwere der Pflichtverletzung des Beitragsempfängers. Die Kürzung
-beträgt höchstens ein Drittel.
+Art. 66a
 
-5. Abschnitt: Berufsbildungsfonds
-Art. 68
+Beitragsgesuche und Zeitpunkte
 
-Antrag auf Verbindlichkeit
-(Art. 60 BBG)20
+1 Absolventinnen und Absolventen von Kursen, die auf eidgenössische Berufsprü-
 
-1 Anträge auf Verbindlichkeit eines Berufsbildungsfonds werden gestellt von:
+fungen oder eidgenössische höhere Fachprüfungen vorbereiten, können beim SBFI
+ein Gesuch um Bundesbeiträge stellen.
+2 Das Gesuch wird in der Regel nach Absolvieren der eidgenössischen Berufsprü-
+
+fung oder der eidgenössischen höheren Fachprüfung gestellt.
+3 Sind die Voraussetzungen nach Artikel 66e erfüllt, so kann schon vor Absolvieren
+
+der eidgenössischen Berufsprüfung oder der eidgenössischen höheren Fachprüfung
+ein Antrag auf Auszahlung von Teilbeiträgen gestellt werden.
+Art. 66b
+
+Gesuch nach Absolvieren der eidgenössischen Berufsprüfung
+oder der eidgenössischen höheren Fachprüfung
+
+Das Gesuch um Beiträge nach Absolvieren der eidgenössischen Berufsprüfung oder
+der eidgenössischen höheren Fachprüfung umfasst:
+a.
+
+33
+
+Angaben zur gesuchstellenden Person;
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+
+25
+
+412.101
+
+Berufsbildung
+
+b.
+
+die vom Anbieter des vorbereitenden Kurses ausgestellten Rechnungen über
+die von der Absolventin oder dem Absolventen zu bezahlenden Kursgebühren;
+
+c.
+
+die vom Anbieter des vorbereitenden Kurses ausgestellte Bestätigung über
+die von der Absolventin oder dem Absolventen bezahlten, anrechenbaren
+Kursgebühren;
+
+d.
+
+die Verfügung über Bestehen oder Nichtbestehen der absolvierten eidgenössischen Berufsprüfung oder eidgenössischen höheren Fachprüfung.
+
+Art. 66c
+
+Voraussetzungen für Beiträge nach Absolvieren der eidgenössischen
+Berufsprüfung oder der eidgenössischen höheren Fachprüfung
+
+1 Das SBFI richtet Beiträge aus, wenn:
 
 a.
 
-20
+die Absolventin oder der Absolvent zum Zeitpunkt der Eröffnung der Verfügung über das Bestehen oder Nichtbestehen der eidgenössischen Berufsprüfung oder der eidgenössischen höheren Fachprüfung den steuerlichen
+Wohnsitz in der Schweiz hat;
 
-24
+b.
 
-gesamtschweizerischen, landesweit tätigen Organisationen der Arbeitswelt
-für alle Betriebe der Branche; oder
+der absolvierte vorbereitende Kurs:
+1. im Jahr des Kursbeginns auf der Liste der vorbereitenden Kurse nach
+Artikel 66g verzeichnet war, und
+2. nicht länger als sieben Jahre vor Eröffnung der Verfügung über das Bestehen oder Nichtbestehen der eidgenössischen Berufsprüfung oder der
+eidgenössischen höheren Fachprüfung begonnen hat;
 
-Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6005).
+c.
+
+die anrechenbaren Kursgebühren insgesamt 1000 Franken übersteigen;
+
+d.
+
+eine vom Anbieter des vorbereitenden Kurses ausgestellte Bestätigung über
+die von der Absolventin oder dem Absolventen bezahlten, anrechenbaren
+Kursgebühren vorliegt und diese nicht bereits im Rahmen eines anderen Gesuchs oder Antrags eingereicht wurde;
+
+e.
+
+eine eidgenössische Berufsprüfung oder eine eidgenössische höhere Fachprüfung absolviert wurde;
+
+f.
+
+das Gesuch innerhalb von 2 Jahren nach Eröffnung der Verfügung über das
+Bestehen oder Nichtbestehen der eidgenössischen Berufsprüfung oder der
+eidgenössischen höheren Fachprüfung eingereicht wird.
+
+2 Das SBFI richtet Beiträge ausschliesslich an Absolventinnen und Absolventen aus.
+
+Art. 66d
+
+Antrag auf Teilbeiträge vor Absolvieren der eidgenössischen
+Berufsprüfung oder der eidgenössischen höheren Fachprüfung
+
+1 Der Antrag auf Teilbeiträge vor Absolvieren der eidgenössischen Berufsprüfung
+
+oder der eidgenössischen höheren Fachprüfung umfasst:
+
+26
+
+a.
+
+Angaben zur antragstellenden Person;
+
+b.
+
+eine schriftliche Verpflichtung gegenüber dem SBFI:
+
+Berufsbildungsverordnung
+
+1.
+2.
+
+412.101
+
+die angestrebte eidgenössische Berufsprüfung oder eidgenössische höhere Fachprüfung zu absolvieren, und
+innerhalb von längstens fünf Jahren nach dem ersten Antrag die Verfügung über Bestehen oder Nichtbestehen der absolvierten eidgenössischen Berufsprüfung oder eidgenössischen höheren Fachprüfung beizubringen;
+
+c.
+
+die vom Anbieter des vorbereitenden Kurses ausgestellten Rechnungen der
+von der Teilnehmerin oder dem Teilnehmer zu bezahlenden Kursgebühren;
+
+d.
+
+die vom Anbieter des vorbereitenden Kurses ausgestellte Bestätigung über
+die von der Teilnehmerin oder dem Teilnehmer bezahlten, anrechenbaren
+Kursgebühren;
+
+e.
+
+den Nachweis, dass die Antragstellerin oder der Antragsteller gemäss letzter
+rechtskräftiger Steuerveranlagung weniger als 88 Franken direkte Bundessteuer leisten musste.
+
+2 Es können mehrere Anträge auf Teilbeiträge gestellt werden. Allfällige Restbeiträge können nach Erhalt der Verfügung über Bestehen oder Nichtbestehen der absolvierten eidgenössischen Berufsprüfung oder eidgenössischen höheren Fachprüfung
+beantragt werden.
+
+Art. 66e
+
+Voraussetzungen für Teilbeiträge, Abrechnung und Rückforderung
+
+1 Das SBFI richtet Teilbeiträge aus, wenn:
+
+a.
+
+die Antragstellerin oder der Antragsteller den steuerlichen Wohnsitz zum
+Zeitpunkt der Antragstellung in der Schweiz hat;
+
+b.
+
+eine Verpflichtung gemäss Artikel 66d Absatz 1 Buchstabe b vorliegt;
+
+c.
+
+der absolvierte vorbereitende Kurs:
+1. im Jahr des Kursbeginns auf der Liste der vorbereitenden Kurse nach
+Artikel 66g verzeichnet war, und
+2. nicht länger als zwei Jahre vor Antragstellung begonnen hat;
+
+d.
+
+die anrechenbaren Kursgebühren pro Antrag 3500 Franken übersteigen;
+
+e.
+
+eine vom Anbieter des vorbereitenden Kurses ausgestellte Bestätigung über
+die von der Teilnehmerin oder dem Teilnehmer bezahlten, anrechenbaren
+Kursgebühren vorliegt und diese nicht bereits im Rahmen eines anderen Gesuchs oder Antrags eingereicht wurde;
+
+f.
+
+die Antragstellerin oder der Antragsteller gemäss letzter rechtskräftiger
+Steuerveranlagung weniger als 88 Franken direkte Bundessteuer leisten
+musste.
+
+2 Das SBFI erstellt nach Erhalt der Verfügung über Bestehen oder Nichtbestehen der
+
+absolvierten eidgenössischen Berufsprüfung oder eidgenössischen höheren Fachprüfung sowie allfälliger weiterer Bestätigungen eine Schlussabrechnung und richtet auf
+Antrag allfällige Restbeiträge bis zur Obergrenze aus.
+3 Es richtet Beiträge ausschliesslich an Teilnehmerinnen und Teilnehmer aus.
+
+27
+
+412.101
+
+Berufsbildung
+
+4 Trifft innerhalb der Frist gemäss Artikel 66d Absatz 1 Buchstabe b Ziffer 2 keine
+Verfügung über Bestehen oder Nichtbestehen der absolvierten eidgenössischen
+Berufsprüfung oder eidgenössischen höheren Fachprüfung ein, so wird der ausbezahlte Betrag zur Rückzahlung fällig. Es gelten die Bestimmungen des Subventionsgesetzes vom 5. Oktober 199034.
+
+Art. 66f
+
+Beitragssatz, Obergrenze und anrechenbare Kursgebühren
+
+1 Der Beitragssatz beträgt für Gesuche nach Artikel 66b und für Anträge nach Arti-
+
+kel 66d 50 Prozent der anrechenbaren Kursgebühren.
+2 Die Obergrenze der anrechenbaren Kursgebühren beträgt pro beitragsberechtigte
+
+Person und Abschluss:
+a.
+
+für eidgenössische Berufsprüfungen: 19 000 Franken;
+
+b.
+
+für eidgenössische höhere Fachprüfungen: 21 000 Franken.
+
+3 Als anrechenbar gilt nur der Anteil der Kursgebühren, der unmittelbar der Wis-
+
+sensvermittlung für die eidgenössische Berufsprüfung oder die eidgenössische
+höhere Fachprüfung dient. Nicht als anrechenbar gelten namentlich Spesen für
+Reisen, Verpflegung und Übernachtung.
+4 Kursgebühren, die über Beiträge im Rahmen der Interkantonalen Vereinbarung
+
+vom 22. März 201235 über Beiträge an die Bildungsgänge der höheren Fachschulen
+(HFSV) verbilligt wurden, sind nicht anrechenbar.
+Art. 66g
+
+Liste der vorbereitenden Kurse
+
+1 Das SBFI führt eine Liste der vorbereitenden Kurse. Die Liste ist Bestandteil der
+
+Verordnung und wird durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 200436). Sie ist in elektronischer Form zugänglich37. Das
+SBFI führt die Liste jährlich nach.
+2 Anbieter, die ihre Kurse auf der Liste der vorbereitenden Kurse verzeichnet finden
+
+möchten, müssen:
+a.
+
+ihren Sitz in der Schweiz haben; und
+
+b.
+
+Gewähr dafür bieten, die auferlegten Pflichten (Art. 66i) zu erfüllen.
+
+3 Sie melden sich beim SBFI mit den nötigen Angaben und Nachweisen an.
+4 Das SBFI nimmt einen Kurs in die Liste auf, wenn der Kurs die folgenden Voraus-
+
+setzungen erfüllt:
+a.
+
+34
+35
+36
+37
+
+28
+
+Er findet in der Schweiz statt.
+
+SR 616.1
+Zu finden auf der Website der Konferenz der kantonalen Erziehungsdirektoren (EDK)
+unter www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
+SR 170.512
+Die Liste ist abrufbar unter: www.sbfi.admin.ch/hbb-finanzierung >
 
 Berufsbildungsverordnung
 
 b.
 
 412.101
+
+Er bereitet inhaltlich unmittelbar auf eine eidgenössische Berufsprüfung oder eine eidgenössische höhere Fachprüfung vor. Dazu deckt er die erforderlichen Kompetenzen vollständig oder teilweise ab.
+
+5 In begründeten Ausnahmefällen, insbesondere wenn in der Schweiz kein entspre-
+
+chender Kurs angeboten wird, kann auf der Liste auch ein Kurs verzeichnet werden,
+der nicht in der Schweiz stattfindet oder von einem Anbieter angeboten wird, der
+seinen Sitz nicht in der Schweiz hat.
+6 Ein auf der Liste verzeichneter Kurs muss jährlich vom Kursanbieter bestätigt
+
+werden, um im Folgejahr auf der Liste zu erscheinen.
+Art. 66h
+
+Stichproben
+
+Das SBFI überprüft die Angaben der Kursanbieter gemäss Artikel 66g Absätze 2
+und 4 sowie Artikel 66i Absatz 1 mittels Stichproben.
+Art. 66i
+
+Pflichten der Kursanbieter und Sanktionen
+
+1 Der Kursanbieter stellt zuhanden der Teilnehmerin oder des Teilnehmers eine
+
+Bestätigung gemäss der Vorlage des SBFI aus. Diese enthält eine korrekte Darstellung über:
+a.
+
+die gesamten Kursgebühren;
+
+b.
+
+die anrechenbaren Kursgebühren;
+
+c.
+
+die von der Teilnehmerin oder dem Teilnehmer bezahlten, anrechenbaren
+Kursgebühren.
+
+2 Er kooperiert bei der Durchführung von Stichproben.
+3 Macht ein Kursanbieter falsche Angaben, verwendet er die Vorlage gemäss Absatz
+
+1 nicht, befolgt er Weisungen nicht oder liefert er die im Rahmen von Stichproben
+geforderten Nachweise nicht innerhalb der gesetzten Frist, so kann das SBFI den
+betreffenden Kurs oder das gesamte Kursangebot des Anbieters von der Liste streichen.
+4 Macht ein Kursanbieter vorsätzlich nicht wahrheitsgetreue Angaben, so kann das
+
+SBFI den Anbieter zusätzlich für ein Jahr von der Aufnahme in die Liste sperren.
+Art. 66j
+
+Aufgabenübertragung
+(Art. 56b und 67 BBG)
+
+1 Das SBFI kann Aufgaben nach diesem Abschnitt an Organisationen der Arbeits-
+
+welt übertragen.
+2 Die Aufgabenübertragung geschieht mittels Leistungsvereinbarung.
+
+29
+
+412.101
+
+Berufsbildung
+
+7. Abschnitt: Kürzung oder Verweigerung von Bundesbeiträgen
+(Art. 58 BBG)38
+
+Art. 67
+Die Kürzung oder Verweigerung von Bundesbeiträgen nach Artikel 58 BBG bemisst
+sich nach der Schwere der Pflichtverletzung des Beitragsempfängers. Die Kürzung
+beträgt höchstens ein Drittel.
+
+8. Abschnitt: Berufsbildungsfonds39
+Art. 68
+
+Antrag auf Verbindlichkeit
+(Art. 60 BBG)40
+
+1 Anträge auf Verbindlichkeit eines Berufsbildungsfonds werden gestellt von:
+
+a.
+
+gesamtschweizerischen, landesweit tätigen Organisationen der Arbeitswelt
+für alle Betriebe der Branche; oder
+
+b.
 
 regional tätigen Organisationen der Arbeitswelt für die Betriebe der Branche
 in ihrer Region.
@@ -1668,9 +2068,29 @@ Leistungsabgrenzung gegenüber anderen Berufsbildungsfonds.
 eine eigene Bildungsinstitution, wenn sie ein Angebot, das sich hauptsächlich mit
 der Aus- und Weiterbildung in der Branche beschäftigt, selber bereitstellt oder an
 einem solchen Angebot beteiligt ist.
-4–7 …21
+4–7 …41
 
-Art. 68a22
+38
+39
+40
+41
+
+30
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6005).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 6005).
+
+Berufsbildungsverordnung
+
+Art. 68a42
+
+412.101
 
 Beitragserhebung
 (Art. 60 BBG)
@@ -1688,44 +2108,24 @@ berechnet sich aufgrund der anteilsmässigen Beiträge für die gleiche Leistung
 langt oder nicht zahlt.
 4 Eine rechtskräftige Beitragsverfügung ist im Sinne von Artikel 80 des Bundes-
 
-gesetzes vom 11. April 188923 über Schuldbetreibung und Konkurs einem vollstreckbaren gerichtlichen Entscheid gleichgestellt.
-Art. 68b24
+gesetzes vom 11. April 188943 über Schuldbetreibung und Konkurs einem vollstreckbaren gerichtlichen Entscheid gleichgestellt.
+Art. 68b44
 
 Überprüfung der Verwendung der Gelder, Buchführung und
 Revision
 (Art. 60 BBG)
 
 1 Die Verwendung der Gelder aus dem Fonds wird periodisch überprüft.
-
-21
-22
-23
-24
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 6005).
-Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6005).
-SR 281.1
-Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6005). Die bisherigen Abs. 5–7 von Art. 68 wurden zu Abs. 1–3 dieses Artikels.
-
-25
-
-412.101
-
-Berufsbildung
-
 2 Für die Buchführung der vom Bundesrat für verbindlich erklärten Berufsbildungs-
 
-fonds gelten die Bestimmungen nach den Artikeln 957–964 des Obligationenrechts25.
+fonds gelten die Bestimmungen nach den Artikeln 957–964 des Obligationenrechts45.
 3 Die Rechnungen der vom Bundesrat für verbindlich erklärten Fonds werden jähr-
 
 lich durch unabhängige Stellen revidiert. Die Revisionsberichte werden dem SBFI
 zur Kenntnisnahme eingereicht.
 
-9. Kapitel: Anerkennung ausländischer Abschlüsse26
-Art. 6927
+9. Kapitel: Anerkennung ausländischer Abschlüsse46
+Art. 6947
 
 Eintreten
 (Art. 68 BBG)
@@ -1733,6 +2133,31 @@ Eintreten
 Das SBFI oder Dritte (gemäss Art. 67 BBG) vergleichen auf Gesuch hin einen
 ausländischen Abschluss mit einem entsprechenden schweizerischen Abschluss der
 Berufsbildung, wenn:
+42
+43
+44
+
+45
+46
+47
+
+Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6005).
+SR 281.1
+Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6005). Die bisherigen Abs. 5–7 von Art. 68 wurden zu Abs. 1–3 dieses Artikels.
+SR 220
+Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+
+31
+
+412.101
+
+Berufsbildung
+
 a.
 
 der ausländische Abschluss auf staatlichen Rechts- oder Verwaltungsvorschriften beruht und von der zuständigen Behörde oder Institution im Herkunftsstaat verliehen worden ist; und
@@ -1741,7 +2166,7 @@ b.
 
 die Inhaberin oder der Inhaber des ausländischen Abschlusses Sprachkenntnisse in einer Amtssprache des Bundes nachweist, die für die Berufsausübung in der Schweiz erforderlich sind.
 
-Art. 69a28
+Art. 69a48
 
 Reglementierte Berufe
 (Art. 68 BBG)
@@ -1771,31 +2196,12 @@ Qualifikationen oder es ist eine einschlägige Berufserfahrung vorhanden.
 2 Berechtigt der ausländische Abschluss zwar zur Ausübung des entsprechenden
 
 Berufs im Herkunftsstaat, sind jedoch die Voraussetzungen nach Absatz 1 nicht alle
-erfüllt, so sorgen das SBFI oder Dritte, bei Bedarf in Zusammenarbeit mit Expertin25
-26
-27
-28
-
-26
-
-SR 220
-Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
--koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
--koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
--koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-
-Berufsbildungsverordnung
-
-412.101
-
-nen und Experten, für Massnahmen zum Ausgleich der Unterschiede zwischen dem
+erfüllt, so sorgen das SBFI oder Dritte, bei Bedarf in Zusammenarbeit mit Expertinnen und Experten, für Massnahmen zum Ausgleich der Unterschiede zwischen dem
 ausländischen und dem entsprechenden schweizerischen Abschluss (Ausgleichsmassnahmen) namentlich in Form einer Eignungsprüfung oder eines Anpassungslehrgangs. Käme der Ausgleich der Absolvierung eines bedeutenden Teils der schweizerischen Ausbildung gleich, so kommen Ausgleichsmassnahmen nicht in Betracht.
 3 Die Kosten für die Ausgleichsmassnahmen werden den Absolventinnen und Ab-
 
 solventen in Rechnung gestellt.
-Art. 69b29
+Art. 69b49
 
 Nicht reglementierte Berufe
 (Art. 68 BBG)
@@ -1808,8 +2214,23 @@ dem schweizerischen Bildungssystem zu.
 2 Sind sämtliche Voraussetzungen nach Artikel 69a Absatz 1 erfüllt, so anerkennen
 
 das SBFI oder Dritte den ausländischen Abschluss.
-Art. 69c30
-Art. 7031
+
+48
+49
+
+32
+
+Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+
+Berufsbildungsverordnung
+
+412.101
+
+Art. 69c50
+Art. 7051
 
 10. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
@@ -1827,38 +2248,19 @@ ist Kontaktstelle für die gegenseitige Diplomanerkennung im Rahmen des
 Vollzugs folgender internationaler Verträge:
 a.
 
-29
-30
+Abkommen vom 21. Juni 199952 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
 
-31
-32
-
-Abkommen vom 21. Juni 199932 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
-
-Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
--koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-Ursprünglich: Art. 69a. Eingefügt durch Ziff. II der V vom 14. Sept. 2005
-(AS 2005 4645). Aufgehoben durch Anhang Ziff. 2 der V vom 21. Dez. 2016, mit
-Wirkung seit 1. Jan. 2017 (AS 2016 5113).
-Aufgehoben durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungsund -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
-SR 0.142.112.681
-
-27
-
-412.101
 b.
 
-Berufsbildung
+Übereinkommen vom 4. Januar 196053 zur Errichtung einer Europäischen
+Freihandelsassoziation.
 
-Übereinkommen vom 4. Januar 196033 zur Errichtung einer Europäischen
-Freihandelsassoziation (EFTA).
-
-Art. 71a34
+Art. 71a54
 
 Gebühren des SBFI
 
-Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Aufgabenbereich des SBFI richten sich nach der Gebührenverordnung SBFI vom 16.
-Juni 200635.
+Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Aufgabenbereich des SBFI richten sich nach der Gebührenverordnung SBFI vom
+16. Juni 200655.
 Art. 72
 
 Zutrittsrecht und Auskunftspflicht
@@ -1871,7 +2273,31 @@ Berufsbildung betreffen.
 2 Das SBFI kann bei den Kantonen und den direkt mit Vollzugsaufgaben betrauten
 
 Dritten Informationen und Auskünfte einholen.
+
+50
+
+51
+52
+53
+54
+55
+
+Ursprünglich: Art. 69a. Eingefügt durch Ziff. II der V vom 14. Sept. 2005
+(AS 2005 4645). Aufgehoben durch Anhang Ziff. 2 der V vom 21. Dez. 2016, mit
+Wirkung seit 1. Jan. 2017 (AS 2016 5113).
+Aufgehoben durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungsund -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
+SR 0.142.112.681
+SR 0.632.31
+Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006,
+in Kraft seit 1. Aug. 2006 (AS 2006 2639).
+SR 412.109.3
+
+33
+
+412.101
 Art. 73
+
+Berufsbildung
 
 Entzug von Ausweisen und Titeln
 (Art. 63 BBG)
@@ -1889,28 +2315,8 @@ Art. 74
 1 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 2 Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des
 
-Bundesgesetzes vom 19. April 197836 über die Berufsbildung vom WBF erlassen
+Bundesgesetzes vom 19. April 197856 über die Berufsbildung vom WBF erlassen
 wurden, ist das SBFI zuständig.
-
-33
-34
-35
-36
-
-28
-
-SR 0.632.31
-Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006,
-in Kraft seit 1. Aug. 2006 (AS 2006 2639).
-SR 412.109.3
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-
-Berufsbildungsverordnung
-
-412.101
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 75
@@ -1936,7 +2342,21 @@ interkantonalen Rechts an.
 die Titelumwandlungen sowie für die Anerkennung ausländischer Diplome und
 Ausweise bis zum Inkrafttreten der massgebenden eidgenössischen Bildungserlasse
 das Schweizerische Rote Kreuz zuständig.
+
+56
+
+34
+
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+
+Berufsbildungsverordnung
+
 Art. 76
+
+412.101
 
 Berufsbildungsverantwortliche ausserhalb des altrechtlichen
 Geltungsbereichs
@@ -1944,7 +2364,7 @@ Geltungsbereichs
 
 1 Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bun-
 
-desgesetzes vom 19. April 197837 über die Berufsbildung, die während mindestens
+desgesetzes vom 19. April 197857 über die Berufsbildung, die während mindestens
 fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44
 und 45.
 2 Die eidgenössische Kommission für Berufsbildungsverantwortliche überprüft die
@@ -1965,20 +2385,7 @@ und über allfällige Nachqualifikationen.
 4 Allfällige Nachqualifikationen haben innerhalb von fünf Jahren nach dem Ent-
 
 scheid des SBFI zu erfolgen.
-
-37
-
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-
-29
-
-412.101
-Art. 76a38
-
-Berufsbildung
+Art. 76a58
 
 Lehrbefähigung für das Erteilen von Sportunterricht
 
@@ -1998,15 +2405,37 @@ gemäss dem BBG und dieser Verordnung mitfinanziert.
 
 a.
 
+57
+
+58
+59
+
 Aufgaben nach Artikel 53 Absatz 2 BBG, für die der Bund bisher gestützt
 auf eines der folgenden Gesetze Beiträge gewährt hat, unterstützt er weiterhin nach diesen Gesetzen:
-1. Bundesgesetz vom 19. April 197839 über die Berufsbildung,
-2. Landwirtschaftsgesetz vom 29. April 199840,
-3. Waldgesetz vom 4. Oktober 199141,
-4. Bundesgesetz vom 19. Juni 199242 über Finanzhilfen an die Höheren
-Fachschulen im Sozialbereich.
+1. Bundesgesetz vom 19. April 197859 über die Berufsbildung,
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
+Kraft seit 1. Okt. 2012 (AS 2012 3967).
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
 
+35
+
+412.101
+2.
+3.
+4.
 b.
+
+Berufsbildung
+
+Landwirtschaftsgesetz vom 29. April 199860,
+Waldgesetz vom 4. Oktober 199161,
+Bundesgesetz vom 19. Juni 199262 über Finanzhilfen an die Höheren
+Fachschulen im Sozialbereich.
 
 Die übrigen Aufgaben nach Artikel 53 Absatz 2 BBG unterstützt der Bund
 im Rahmen der verfügbaren Mittel nach Artikel 53 Absatz 1 BBG.
@@ -2027,30 +2456,6 @@ Jahre nach Inkrafttreten des BBG ein Bauprojekt vorgelegt wird.
 3 Wurde für ein Bauvorhaben eine Subvention zugesichert, so ist die Schlussabrech-
 
 nung für das realisierte Vorhaben bis spätestens zehn Jahre nach dem Inkrafttreten
-
-38
-39
-
-40
-41
-42
-
-30
-
-Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
-Kraft seit 1. Okt. 2012 (AS 2012 3967).
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-SR 910.1
-SR 921.0
-[AS 1992 1973. AS 2003 4557 Anhang I 2]
-
-Berufsbildungsverordnung
-
-412.101
-
 des BBG einzureichen. Wird die Schlussabrechnung nach diesem Zeitpunkt eingereicht, so sind keine Subventionen mehr geschuldet.
 4 Subventionsgesuche für die Miete von Räumlichkeiten, die bis zum Inkrafttreten
 
@@ -2061,12 +2466,43 @@ gewährt.
 5 Der Zahlungskredit für Bauten und Mieten geht zu Lasten des Zahlungsrahmens
 
 nach Artikel 59 Absatz 1 Buchstabe a BBG.
+Art. 78a63
+
+Übergangsbestimmungen zur Änderung vom 15. September 2017
+
+1 Für Kurse, die auf eidgenössische Berufsprüfungen oder eidgenössische höhere
+
+Fachprüfungen vorbereiten, können Beiträge nach den Artikeln 66c und 66e beantragt werden, wenn die Kurse nach dem 1. Januar 2017 begonnen haben.
+2 Das SBFI sorgt dafür, dass die Bestimmungen des 6. Abschnitts des 8. Kapitels
+
+(Art. 66a–66j) drei Jahre nach Inkrafttreten der Änderung vom 15. September 2017
+auf ihre Wirksamkeit hin überprüft werden und dem Bundesrat Bericht erstattet
+wird.
+
+60
+61
+62
+63
+
+36
+
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+SR 910.1
+SR 921.0
+[AS 1992 1973. AS 2003 4557 Anhang I 2]
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5147).
+
+Berufsbildungsverordnung
+
+412.101
 
 4. Abschnitt: Inkrafttreten
 Art. 79
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-31
+37
 
 412.101
 
@@ -2077,16 +2513,16 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 7. November 197943 über die Berufsbildung (BBV) wird
+Die Verordnung vom 7. November 197964 über die Berufsbildung (BBV) wird
 aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…44
+…65
 
-43
-44
+64
+65
 
-32
+38
 
 [AS 1979 1712, 1985 670 Ziff. I 1, 1993 7, 1998 1822 Art. 26, 2001 979 Ziff. II]
 Die Änderungen können unter AS 2003 5047 konsultiert werden.
