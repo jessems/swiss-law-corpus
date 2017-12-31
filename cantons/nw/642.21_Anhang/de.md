@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "642.21_Anhang"
 title: "Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang)"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/181386/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/181387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32148"
 format: "pdf"
 ---
@@ -15,15 +15,14 @@ Konditionen EWN
 
 ANHANG1
 PREISKONDITIONEN - EINSPEISUNG
-Vergütungstarif - Tarif R 2017
+Vergütungstarif - Tarif R 2018
 
 Vergütungshöhe Wirkenergie
 exkl. MWST
 
 Tarif Rückspeiser R1
 Tarif Rückspeiser R2
-2
-Tarif Erzeuger R3
+Tarif Erzeuger R32
 
 Einfachtarif (Rp./kWh)
 Einfachtarif (Rp./kWh)
@@ -33,9 +32,7 @@ Einfachtarif (Rp./kWh)
 16.0
 BFE
 
-PREISKONDITIONEN 2017 - ENERGIE
-Energie
-
+PREISKONDITIONEN 2018 - ENERGIE
 Tarif N
 
 Tarif L
@@ -66,6 +63,11 @@ Niedertarif (Rp./kWh)
 7.70
 6.50
 
+Energie
+
+6.90
+6.90
+
 Abgabe in Mittelspannung 30 kV
 Doppeltarif
 Hochtarif (Rp./kWh)
@@ -74,19 +76,14 @@ Niedertarif (Rp./kWh)
 6.90
 6.90
 
-6.90
-6.90
-
-3
-
-Ersatzenergie
+Ersatzenergie3
 Hochtarif (Rp./kWh)
 Niedertarif (Rp./kWh)
 
-8.00
-8.00
+7.50
+7.50
 
-KONDITIONEN 2017 - NETZNUTZUNG
+KONDITIONEN 2018 - NETZNUTZUNG
 Netznutzung
 Abgabe in Niederspannung 0.4 kV
 Einfach- /Doppeltarif und Leistung
@@ -95,7 +92,7 @@ Arbeitspreis Hochtarif (Rp./kWh)
 Arbeitspreis Niedertarif (Rp./kWh)
 Leistungspreis (CHF/kW/Monat)
 Grundpreis Einfachtarif (CHF/Monat)
-Grundpreis (CHF 48.10 Lastgangmessung) (CHF/Monat)
+Grundpreis Doppeltarif (CHF/Monat)
 
 Tarif N
 
@@ -113,23 +110,24 @@ exkl. MWST
 6.90
 5.00
 
+8.90
 6.90
 5.00
+
+7.50
+10.50
+
+7.50
+10.50
 
 3.60
 3.00
 4.80
-
-8.00
-10.50
-
-8.00
-10.50
-
 *69.00
 
+*davon CHF 48.10 Lastgangmessung
 *Telefonleitung vorausgesetzt
-Stand: 1. Januar 2017
+Stand: 1. Januar 2018
 
 9
 
@@ -142,53 +140,51 @@ Doppeltarif und Leistung
 Arbeitspreis Hochtarif (Rp./kWh)
 Arbeitspreis Niedertarif (Rp./kWh)
 Leistungspreis (CHF/kW/Monat)
-Grundpreis*(CHF 48.10 Lastgangmessung) (CHF/Monat)
+Grundpreis (CHF/Monat)
 
 2.70
 2.20
 4.80
 *126.00
 
+*davon CHF 48.10 Lastgangmessung
 *Telefonleitung vorausgesetzt
 
 Abgabe in Hochspannung 50 kV
 Arbeitspreis Hochtarif (Rp./kWh)
 Arbeitspreis Niedertarif (Rp./kWh)
 Leistungspreis (CHF/kW/Monat)
-Grundpreis*(CHF 48.10 Lastgangmessung) (CHF/Monat)
+Grundpreis (CHF/Monat)
 
-3.00
-3.00
-3.30
+4.20
+4.20
+3.50
 *882.00
 
+*davon CHF 48.10 Lastgangmessung
 *Telefonleitung vorausgesetzt
 
 Zuzügliche Abgaben
 Abgaben an Kanton Nidwalden (Rp./kWh)
 Systemdienstleistungen SDL (Rp./kWh)
-Förderabgaben erneuerbare Energien
-(Rp./kWh)
-Bundesabgabe zum Schutz der Gewässer
-und Fische (Rp./kWh)
+Netzzuschlag (Rp./kWh)
+Zuschlag ökologische Sanierungen
+Wasserkraft (Rp./kWh)
 Blindenergie (Rp./kVarh)
 
 1.00
-0.40
-1.40
-
-1.00
-0.40
-1.40
-
-1.00
-0.40
-1.40
-
+0.32
+2.20
 0.10
 
+1.00
+0.32
+2.20
 0.10
 
+1.00
+0.32
+2.20
 0.10
 
 4.50
@@ -200,8 +196,8 @@ Blindenergie (Rp./kVarh)
 ________________________
 1
 
-Fassung gemäss Verwaltungsratsbeschluss vom 18. August 2016, A 201615, 2013, in Kraft seit
-1. Januar 2017 bzw. ab der Dezemberablesung 2016
+Fassung gemäss Verwaltungsratsbeschluss vom 17. August 2017, A 2017, 2053, in Kraft seit
+1. Januar 2018 bzw. ab der Dezemberablesung 2017
 2
 BFE, Bundesamt für Energie, quartalsweise Veröffentlichung der Marktpreise
 3
