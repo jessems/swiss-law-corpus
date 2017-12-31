@@ -3,273 +3,4980 @@ jurisdiction: "OW"
 number: "870.711"
 title: "Ausführungsbestimmungen über die Beiträge in der familienergänzenden Kinderbetreuung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/870.711/versions/1140/show_as_json"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/227916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13671"
-format: "lexwork"
+format: "pdf"
 ---
 
 870.711
-
-Ausführungsbestimmungen<br>über die Beiträge in der familienergänzenden Kinderbetreuung
-
-vom 09.11.2010 (Stand 01.01.2017)
-
+Ausführungsbestimmungen
+über die Beiträge in der familienergänzenden
+Kinderbetreuung
+vom 9. November 2010 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Obwalden,
-
-gestützt auf Artikel 4 Absatz 1 des Gesetzes über die familienergänzende Kinderbetreuung vom 29. November 2007[^1],
-
+gestützt auf Artikel 4 Absatz 1 des Gesetzes über die familienergänzende
+Kinderbetreuung vom 29. November 20071),
 beschliesst:
+Art. 1
 
-###### Art. 1 Geltungsbereich
+Geltungsbereich
 
-<sup>1</sup> Diese Ausführungsbestimmungen regeln die Beiträge an die anerkannten Betreuungseinrichtungen der familienergänzenden Kinderbetreuung.
+Diese Ausführungsbestimmungen regeln die Beiträge an die anerkannten Betreuungseinrichtungen der familienergänzenden Kinderbetreuung.
+1
 
-###### Art. 2 Normkosten a. Kindertagesstätte
+Art. 2
 
-<sup>1</sup> Der Kindertagesstätte wird für ihren Aufwand je Kind und Tag (elf Stunden) ein Betrag von Fr. 128.– angerechnet.
+Normkosten
+a. Kindertagesstätte
 
-<sup>2</sup> Die Gemeinden können diese Normkosten tiefer ansetzen. Der Elternbeitrag gemäss Art. 4 dieser Ausführungsbestimmungen bleibt unverändert.
+Der Kindertagesstätte wird für ihren Aufwand je Kind und Tag (elf Stunden) ein Betrag von Fr. 128.– angerechnet.
+1
 
-###### Art. 3 b. Tagesfamilie
+Die Gemeinden können diese Normkosten tiefer ansetzen. Der Elternbeitrag gemäss Art. 4 dieser Ausführungsbestimmungen bleibt unverändert.
+2
 
-<sup>1</sup> Der Norm-Stundenansatz für die Entschädigung der Tagesfamilie beträgt Fr. 12.50 je Kind.
+Art. 3
 
-###### Art. 4 Beiträge a. an Kindertagesstätten
+b. Tagesfamilie
 
-<sup>1</sup> Die Beiträge an die Kosten der Kindertagesstätten berechnen sich je Kind und Tag wie folgt (Beträge in Fr.):
+Der Norm-Stundenansatz für die Entschädigung der Tagesfamilie beträgt Fr. 12.50 je Kind.
+1
 
-| Tarifstufen | Definitives steuerbares Einkommen +10 % steuerbares Vermögen | Elternbeitrag | Gemeindebeitrag | Kantonsbeitrag |
-|---|---|---|---|---|
-| Stufe 1 | bis 24 000 | 12.80 | 69.10 \* | 46.10 \* |
-| Stufe 2 | 24 001 - 27 000 | 18.00 | 66.00 \* | 44.00 \* |
-| Stufe 3 | 27 001 - 30 000 | 23.30 | 62.80 \* | 41.90 \* |
-| Stufe 4 | 30 001 - 33 000 | 28.50 | 59.70 \* | 39.80 \* |
-| Stufe 5 | 33 001 - 36 000 | 33.70 | 56.60 \* | 37.70 \* |
-| Stufe 6 | 36 001 - 39 000 | 39.00 | 53.40 \* | 35.60 \* |
-| Stufe 7 | 39 001 - 42 000 | 44.20 | 50.30 \* | 33.50 \* |
-| Stufe 8 | 42 001 - 45 000 | 49.40 | 47.15 \* | 31.45 \* |
-| Stufe 9 | 45 001 - 48 000 | 54.70 | 44.00 \* | 29.30 \* |
-| Stufe 10 | 48 001 - 50 000 | 59.90 | 40.85 \* | 27.25 \* |
-| Stufe 11 | 50 001 - 52 000 | 65.20 | 37.70 \* | 25.10 \* |
-| Stufe 12 | 52 001 - 54 000 | 70.40 | 34.55 \* | 23.05 \* |
-| Stufe 13 | 54 001 - 56 000 | 75.60 | 31.45 \* | 20.95 \* |
-| Stufe 14 | 56 001 - 59 000 | 80.90 | 28.25 \* | 18.85 \* |
-| Stufe 15 | 59 001 - 62 000 | 86.10 | 25.15 \* | 16.75 \* |
-| Stufe 16 | 62 001 - 65 000 | 91.30 | 22.00 \* | 14.70 \* |
-| Stufe 17 | 65 001 - 68 000 | 96.60 | 18.85 \* | 12.55 \* |
-| Stufe 18 | 68 001 - 71 000 | 101.80 | 15.70 \* | 10.50 \* |
-| Stufe 19 | ab 71 001 | 128.00 | 0 | 0 |
+Art. 4
 
-###### Art. 5 b. an Tagesfamilien
+Beiträge
+a. an Kindertagesstätten
 
-<sup>1</sup> Die Beiträge an die Kosten der Tagesfamilien berechnen sich je Kind und je Stunde wie folgt (Beträge in Fr.):
+Die Beiträge an die Kosten der Kindertagesstätten berechnen sich je
+Kind und Tag wie folgt (Beträge in Fr.):
+1
 
-| Tarifstufen | Definitives steuerbares Einkommen +10 % steuerbares Vermögen | Elternbeitrag | Gemeindebeitrag | Kantonsbeitrag |
-|---|---|---|---|---|
-| Stufe 1 | bis 24 000 | 1.30 | 6.70 \* | 4.50 \* |
-| Stufe 2 | 24 001 - 27 000 | 1.80 | 6.40 \* | 4.30 \* |
-| Stufe 3 | 27 001 - 30 000 | 2.30 | 6.10 \* | 4.10 \* |
-| Stufe 4 | 30 001 - 33 000 | 2.80 | 5.80 \* | 3.90 \* |
-| Stufe 5 | 33 001 - 36 000 | 3.30 | 5.50 \* | 3.70 \* |
-| Stufe 6 | 36 001 - 39 000 | 3.80 | 5.20 \* | 3.50 \* |
-| Stufe 7 | 39 001 - 42 000 | 4.30 | 4.90 \* | 3.30 \* |
-| Stufe 8 | 42 001 - 45 000 | 4.80 | 4.60 \* | 3.10 \* |
-| Stufe 9 | 45 001 - 48 000 | 5.30 | 4.30 \* | 2.90 \* |
-| Stufe 10 | 48 001 - 50 000 | 5.90 | 3.95 \* | 2.65 \* |
-| Stufe 11 | 50 001 - 52 000 | 6.40 | 3.65 \* | 2.45 \* |
-| Stufe 12 | 52 001 - 54 000 | 6.90 | 3.35 \* | 2.25 \* |
-| Stufe 13 | 54 001 - 56 000 | 7.40 | 3.05 \* | 2.05 \* |
-| Stufe 14 | 56 001 - 59 000 | 7.90 | 2.75 \* | 1.85 \* |
-| Stufe 15 | 59 001 - 62 000 | 8.40 | 2.45 \* | 1.65 \* |
-| Stufe 16 | 62 001 - 65 000 | 8.90 | 2.15 \* | 1.45 \* |
-| Stufe 17 | 65 001 - 68 000 | 9.40 | 1.85 \* | 1.25 \* |
-| Stufe 18 | 68 001 - 71 000 | 9.90 | 1.55 \* | 1.05 \* |
-| Stufe 19 | ab 71 001 | 12.50 | 0 | 0 |
+1)
 
-###### Art. 6 Herabgesetzter Tarif
-
-<sup>1</sup> Wird aus einer Familie mehr als ein Kind in einer Kindertagesstätte oder Tagesfamilie betreut, so vermindert sich der Elternbeitrag je zusätzlich betreutes Kind um je eine Tarifstufe.
-
-###### Art. 7 Berechnung und Überprüfung
-
-<sup>1</sup> Das definitiv veranlagte steuerbare Einkommen basiert auf einer Veranlagung, die in der Regel nicht älter als zwei Jahre ist. Das steuerbare Einkommen der Eltern und die Tarifstufe werden von den Institutionen jährlich überprüft.
-
-###### Art. 8 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Die Ausführungsbestimmungen über die Beiträge in der familienergänzenden Kinderbetreuung vom 8. Januar 2008[^2] werden aufgehoben.
-
-###### Art. 9 Inkrafttreten
-
-<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
-
-**Informationen zum Erlass**
-
-Ursprüngliche Fundstelle: OGS 2010, 71
-
-Ursprüngliches Inkrafttreten: 1. Januar 2011
-
-Geändert durch:
-
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+GDB 870.7
 
 OGS 2010, 71
 
-# Änderungstabelle - Nach Beschluss
+870.711
+Tarifstufen
 
-| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
-|---|---|---|---|---|
-| 09.11.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 71 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 1" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 1" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 2" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 2" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 3" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 3" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 4" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 4" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 5" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 5" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 6" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 6" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 7" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 7" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 8" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 8" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 9" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 9" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 10" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 10" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 11" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 11" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 12" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 12" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 13" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 13" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 14" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 14" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 15" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 15" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 16" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 16" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 17" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 17" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 18" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 4 Abs. 1, Tabelle, "Stufe 18" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 1" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 1" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 2" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 2" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 3" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 3" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 4" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 4" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 5" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 5" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 6" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 6" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 7" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 7" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 8" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 8" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 9" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 9" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 10" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 10" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 11" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 11" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 12" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 12" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 13" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 13" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 14" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 14" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 15" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 15" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 16" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 16" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 17" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 17" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 18" / "Gemeindebeitrag" | geändert | OGS 2016, 64 |
-| 08.11.2016 | 01.01.2017 | Art. 5 Abs. 1, Tabelle, "Stufe 18" / "Kantonsbeitrag" | geändert | OGS 2016, 64 |
+Stufe 1
+Stufe 2
+Stufe 3
+Stufe 4
+Stufe 5
+Stufe 6
+Stufe 7
+Stufe 8
+Stufe 9
+Stufe 10
+Stufe 11
+Stufe 12
+Stufe 13
+Stufe 14
+Stufe 15
+Stufe 16
+Stufe 17
+Stufe 18
+Stufe 19
 
-# Änderungstabelle - Nach Artikel
+2
 
-| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
-|---|---|---|---|---|
-| Erlass | 09.11.2010 | 01.01.2011 | Erstfassung | OGS 2010, 71 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 1" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 1" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 2" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 2" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 3" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 3" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 4" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 4" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 5" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 5" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 6" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 6" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 7" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 7" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 8" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 8" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 9" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 9" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 10" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 10" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 11" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 11" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 12" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 12" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 13" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 13" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 14" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 14" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 15" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 15" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 16" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 16" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 17" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 17" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 18" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 4 Abs. 1, Tabelle, "Stufe 18" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 1" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 1" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 2" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 2" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 3" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 3" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 4" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 4" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 5" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 5" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 6" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 6" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 7" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 7" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 8" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 8" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 9" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 9" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 10" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 10" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 11" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 11" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 12" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 12" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 13" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 13" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 14" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 14" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 15" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 15" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 16" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 16" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 17" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 17" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 18" / "Gemeindebeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
-| Art. 5 Abs. 1, Tabelle, "Stufe 18" / "Kantonsbeitrag" | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
+Definitives
+steuerbares
+Einkommen
++10 % steuerbares Vermögen
+bis 24 000
+24 001 27 000
+27 001 30 000
+30 001 33 000
+33 001 36 000
+36 001 39 000
+39 001 42 000
+42 001 45 000
+45 001 48 000
+48 001 50 000
+50 001 52 000
+52 001 54 000
+54 001 56 000
+56 001 59 000
+59 001 62 000
+62 001 65 000
+65 001 68 000
+68 001 71 000
+ab 71 001
 
-[^1]: GDB 870.7
-[^2]: OGS 2008, 8, OGS 2009, 56 und 64
+Elternbeitrag Gemeindebeitrag
+
+Kantonsbeitrag
+
+14.70 *
+20.70 *
+
+68.00 *
+64.40 *
+
+45.30 *
+42.90 *
+
+26.80 *
+
+60.70 *
+
+40.50 *
+
+32.80 *
+
+57.10 *
+
+38.10 *
+
+38.75 *
+
+53.55 *
+
+35.70 *
+
+44.85 *
+
+49.90 *
+
+33.25 *
+
+50.85 *
+
+46.30 *
+
+30.85 *
+
+56.80 *
+
+42.70 *
+
+28.50 *
+
+62.90 *
+
+39.05 *
+
+26.05 *
+
+68.90 *
+
+35.45 *
+
+23.65 *
+
+75.00 *
+
+31.80 *
+
+21.20 *
+
+80.95 *
+
+28.25 *
+
+18.80 *
+
+86.95 *
+
+24.65 *
+
+16.40 *
+
+93.05 *
+
+20.95 *
+
+14.00 *
+
+99.00 *
+
+17.40 *
+
+11.60 *
+
+105.00 *
+
+13.80 *
+
+9.20 *
+
+111.10 *
+
+10.15 *
+
+6.75 *
+
+117.05 *
+
+6.55 *
+
+4.40 *
+
+128.00
+
+0
+
+0
+
+870.711
+Art. 5
+
+b. an Tagesfamilien
+
+Die Beiträge an die Kosten der Tagesfamilien berechnen sich je Kind
+und je Stunde wie folgt (Beträge in Fr.):
+1
+
+Tarifstufen
+
+Stufe 1
+Stufe 2
+Stufe 3
+Stufe 4
+Stufe 5
+Stufe 6
+Stufe 7
+Stufe 8
+Stufe 9
+Stufe 10
+Stufe 11
+Stufe 12
+Stufe 13
+Stufe 14
+Stufe 15
+Stufe 16
+Stufe 17
+
+Definitives
+steuerbares
+Einkommen
++10 % steuerbares Vermögen
+bis 24 000
+24 001 27 000
+27 001 30 000
+30 001 33 000
+33 001 36 000
+36 001 39 000
+39 001 42 000
+42 001 45 000
+45 001 48 000
+48 001 50 000
+50 001 52 000
+52 001 54 000
+54 001 56 000
+56 001 59 000
+59 001 62 000
+62 001 65 000
+65 001 68 000
+
+Elternbeitrag Gemeindebeitrag
+
+Kantonsbeitrag
+
+1.50 *
+2.05 *
+
+6.60 *
+6.25 *
+
+4.40 *
+4.20 *
+
+2.65 *
+
+5.90 *
+
+3.95 *
+
+3.20 *
+
+5.60 *
+
+3.70 *
+
+3.80 *
+
+5.20 *
+
+3.50 *
+
+4.35 *
+
+4.90 *
+
+3.25 *
+
+4.95 *
+
+4.55 *
+
+3.00 *
+
+5.50 *
+
+4.20 *
+
+2.80 *
+
+6.10 *
+
+3.85 *
+
+2.55 *
+
+6.80 *
+
+3.40 *
+
+2.30 *
+
+7.35 *
+
+3.10 *
+
+2.05 *
+
+7.95 *
+
+2.75 *
+
+1.80 *
+
+8.50 *
+
+2.40 *
+
+1.60 *
+
+9.10 *
+
+2.05 *
+
+1.35 *
+
+9.65 *
+
+1.70 *
+
+1.15 *
+
+10.25 *
+
+1.35 *
+
+0.90 *
+
+10.80 *
+
+1.00 *
+
+0.70 *
+
+3
+
+870.711
+Tarifstufen
+
+Stufe 18
+Stufe 19
+
+Art. 6
+
+Definitives
+steuerbares
+Einkommen
++10 % steuerbares Vermögen
+68 001 71 000
+ab 71 001
+
+Elternbeitrag Gemeindebeitrag
+
+Kantonsbeitrag
+
+11.40 *
+
+0.65 *
+
+0.45 *
+
+12.50
+
+0
+
+0
+
+Herabgesetzter Tarif
+
+Wird aus einer Familie mehr als ein Kind in einer Kindertagesstätte oder
+Tagesfamilie betreut, so vermindert sich der Elternbeitrag je zusätzlich
+betreutes Kind um je eine Tarifstufe.
+1
+
+Die Herabsetzung des Tarifs gemäss Abs. 1 wird bei der höchsten Tarifstufe 19 nicht gewährt. *
+2
+
+Art. 7
+
+Berechnung und Überprüfung
+
+Das definitiv veranlagte steuerbare Einkommen basiert auf einer Veranlagung, die in der Regel nicht älter als zwei Jahre ist. Das steuerbare Einkommen der Eltern und die Tarifstufe werden von den Institutionen jährlich überprüft.
+1
+
+Art. 8
+
+Aufhebung bisherigen Rechts
+
+Die Ausführungsbestimmungen über die Beiträge in der familienergänzenden Kinderbetreuung vom 8. Januar 20082) werden aufgehoben.
+1
+
+Art. 9
+1
+
+2)
+
+4
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
+
+OGS 2008, 8, OGS 2009, 56 und 64
+
+870.711
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2010, 71
+Ursprüngliches Inkrafttreten: 1. Januar 2011
+Geändert durch:
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- Nachtrag vom 14. August 2017, in Kraft seit 1. Januar 2018 (OGS 2017,
+45)
+
+5
+
+870.711
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+09.11.2010
+08.11.2016
+
+01.01.2011
+01.01.2017
+
+Erstfassung
+geändert
+
+OGS 2010, 71
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+Erlass
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2016, 64
+
+6
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2016, 64
+
+7
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2016, 64
+
+8
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2016, 64
+
+9
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2016, 64
+
+10
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2016, 64
+
+11
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2016, 64
+
+12
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Elternbeitrag"
+
+geändert
+
+OGS 2017, 45
+
+13
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2017, 45
+
+14
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+
+geändert
+
+OGS 2017, 45
+
+15
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Elternbeitrag"
+
+geändert
+
+OGS 2017, 45
+
+16
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2017, 45
+
+17
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+
+geändert
+
+OGS 2017, 45
+
+18
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Elternbeitrag"
+
+geändert
+
+OGS 2017, 45
+
+19
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2017, 45
+
+20
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+
+geändert
+
+OGS 2017, 45
+
+21
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Elternbeitrag"
+
+geändert
+
+OGS 2017, 45
+
+22
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+
+geändert
+
+OGS 2017, 45
+
+23
+
+870.711
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+Art. 6 Abs. 2
+
+eingefügt
+
+OGS 2017, 45
+
+24
+
+870.711
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+
+09.11.2010
+14.08.2017
+
+01.01.2011
+01.01.2018
+
+Erstfassung
+geändert
+
+OGS 2010, 71
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+25
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+26
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+27
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+28
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+29
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+30
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+31
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+32
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Elternbeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+33
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 4 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+1" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+34
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+2" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+3" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+35
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+4" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+5" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+36
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+6" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+7" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+37
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+8" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+9" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+38
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+10" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+11" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+39
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+12" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+13" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+40
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+14" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+15" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+41
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+16" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+17" / "Kantonsbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Elternbeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Gemeindebeitrag"
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
+
+42
+
+870.711
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1,
+Tabelle, "Stufe
+18" / "Kantonsbeitrag"
+Art. 6 Abs. 2
+
+14.08.2017
+
+01.01.2018
+
+geändert
+
+OGS 2017, 45
+
+14.08.2017
+
+01.01.2018
+
+eingefügt
+
+OGS 2017, 45
+
+43
