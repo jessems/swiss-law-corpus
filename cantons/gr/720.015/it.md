@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/43131/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/43141/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,15 +13,9 @@ format: "pdf"
 
 Disposizioni esecutive della legislazione sulle imposte
 (DELIG)
-del 27 novembre 2007 (stato 1 luglio 2016)
+del 27 novembre 2007 (stato 1 gennaio 2018)
 
 emanate dal Governo il 27 novembre 2007
-
-* Tabelle con le modifiche in fondo all'atto normativo
-
-1
-
-720.015
 visti l'art. 182 cpv. 4 della legge federale del 14 dicembre 1990 sull'imposta federale
 diretta (LIFD)1), nonché l'art. 72 cpv. 3 della legge federale del 14 dicembre 1990
 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID) 2), nonché l'art. 73 cpv. 1 della legge federale del 13 ottobre 1965 sull'imposta preventiva
@@ -37,15 +31,6 @@ Art. 1
 1
 In caso di contribuenti tassati separatamente con autorità parentale congiunta, i fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 LIG7) vengono assegnati al
 titolare dell'autorità parentale a cui viene concesso lo sgravio conformemente all'articolo 39 capoverso 3 LIG.
-Art. 2
-2. Unioni di persone
-1
-Le unioni di persone senza personalità giuridica che secondo l'articolo 11 capoverso 2 LIG8) vengono tassate come un tutto sono assoggettate all'obbligo fiscale nel
-luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del testatore.
-Art. 2a *
-Imposizione secondo il dispendio (art. 15 cpv. 1 lett. a LIG)
-1
-L'importo minimo conformemente all'articolo 15 capoverso 1 lettera a LIG corrisponde a quello dell'articolo 14 capoverso 3 lettera a LIFD9).
 
 1)
 2)
@@ -54,10 +39,6 @@ L'importo minimo conformemente all'articolo 15 capoverso 1 lettera a LIG corrisp
 5)
 6)
 7)
-8)
-9)
-
-2
 
 RS 642.11
 RS 642.14
@@ -66,11 +47,22 @@ RS 672.201
 RS 672.933.61
 CSC 110.100
 CSC 720.000
-CSC 720.000
-RS 642.11 La disposizione dell'art. 14 LIFD entra in vigore con effetto al 1° gennaio 2016;
-cfr. FF 2012 7295
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
 
 720.015
+Art. 2
+2. Unioni di persone
+1
+Le unioni di persone senza personalità giuridica che secondo l'articolo 11 capoverso 2 LIG1) vengono tassate come un tutto sono assoggettate all'obbligo fiscale nel
+luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del testatore.
+Art. 2a *
+Imposizione secondo il dispendio (art. 15 cpv. 1 lett. a LIG)
+1
+L'importo minimo conformemente all'articolo 15 capoverso 1 lettera a LIG corrisponde a quello dell'articolo 14 capoverso 3 lettera a LIFD2).
+
 1.2. IMPOSTA SUL REDDITO
 Art. 3
 
@@ -106,7 +98,18 @@ Art. 6
 b) Persone aventi diritto
 1
 La deduzione per sottoutilizzazione può essere concessa unicamente a quei contribuenti che dispongono involontariamente di un immobile troppo grande.
+1)
+2)
+
 2
+
+CSC 720.000
+RS 642.11 La disposizione dell'art. 14 LIFD entra in vigore con effetto al 1° gennaio 2016;
+cfr. FF 2012 7295
+
+720.015
+2
+
 Chiunque acquista un immobile con una pluralità di locali e lo abita da solo o con
 il suo partner, non può far valere la pretesa di una deduzione per sottoutilizzazione.
 3
@@ -118,10 +121,6 @@ c) Spese di conseguimento
 La deduzione per sottoutilizzazione non porta a una riduzione degli interessi passi vi detraibili.
 2
 Le spese effettive per la manutenzione dell'immobile vengono ridotte proporzionalmente. Per il calcolo delle spese forfettarie per la manutenzione si parte dal rimanente valore locativo proprio.
-
-3
-
-720.015
 Art. 8
 d) Calcolo
 1
@@ -149,6 +148,10 @@ Art. 10 *
 1
 In caso di una sostanza imponibile inferiore a 600 000 franchi il valore locativo
 proprio imponibile può ammontare al massimo al 30 per cento delle entrate in contanti.
+
+3
+
+720.015
 Art. 10a *
 
 4. Spese supplementari necessarie per il vitto e l'alloggio
@@ -163,12 +166,7 @@ b)
 1600 franchi all'anno, se per ridurre il prezzo del vitto il datore di lavoro fornisce facilitazioni.
 2
 Le deduzioni indicate nel capoverso 1 valgono anche per il lavoro a turni o notturno.
-
-4
-
-720.015
 3
-
 Per le spese supplementari legate al vitto fuori casa, in caso di soggiorno fuori domicilio possono essere effettuate le seguenti deduzioni:
 a)
 15 franchi per pasto principale o 30 franchi per ogni giorno lavorativo, in caso
@@ -198,6 +196,10 @@ Art. 11a *
 Gli ammortamenti di cui all'articolo 32 capoverso 1 lettera a e all'articolo 81 capoverso 1 lettera b LIG, nonché gli accantonamenti di cui all'articolo 32 capoverso 1
 lettera b e all'articolo 81 capoverso 1 lettera c LIG vengono disciplinati negli allegati
 al presente atto normativo.
+
+4
+
+720.015
 Art. 12
 
 7. Riserve per spese di ricerca e di sviluppo
@@ -212,18 +214,8 @@ Le riserve non devono superare annualmente il 10 per cento dell'utile imponibile
 (prima della deduzione della riserva) e nel complesso l'importo di un milione di
 franchi.
 Art. 14
-
-1)
-
 c) Scioglimento
-
-CSC 720.000
-
-5
-
-720.015
 1
-
 Le riserve devono essere sciolte con ripercussioni sul conto economico, se entro il
 citato periodo di tempo non vengono sostenute spese per la ricerca e lo sviluppo.
 2
@@ -234,7 +226,7 @@ Art. 15
 8. Sostituzioni di beni *
 1
 Su domanda motivata, il periodo di due anni per l'ammortamento del bene sostituito ai sensi dell'articolo 33 capoverso 3, rispettivamente dell'articolo 84 capoverso 3
-LIG1) può essere esteso per un ulteriore anno. L'autorità di tassazione deve decidere
+LIG2) può essere esteso per un ulteriore anno. L'autorità di tassazione deve decidere
 in merito entro 60 giorni. Il risultato deve essere comunicato con una decisione, contro la quale si può presentare reclamo e ricorso.
 2
 Le domande a cui non si può dare seguito non sospendono il decorso del periodo di
@@ -253,6 +245,16 @@ proprio, se l'edificio risale al massimo a dieci anni prima oppure
 b)
 al 20 per cento del reddito locativo lordo, rispettivamente del valore locativo
 proprio, se l'edificio ha più di dieci anni.
+
+1)
+2)
+
+CSC 720.000
+CSC 720.000
+
+5
+
+720.015
 Art. 17
 b) Sottoutilizzazione
 1
@@ -268,17 +270,8 @@ Art. 19
 1
 Se il figlio vive alternamente nell'economia domestica della madre, rispettivamente
 del padre e nessun genitore può dedurre gli alimenti per figli, lo sgravio ai sensi
-dell'articolo 39 capoverso 3 LIG2) viene di regola concesso al genitore con il reddito
+dell'articolo 39 capoverso 3 LIG1) viene di regola concesso al genitore con il reddito
 netto superiore. *
-1)
-2)
-
-6
-
-CSC 720.000
-CSC 720.000
-
-720.015
 Art. 20 *
 
 …
@@ -290,11 +283,20 @@ Negozi giuridici misti (art. 43 lett. a LIG)
 In caso di negozi giuridici parzialmente rimunerati la tassazione viene dilazionata
 soltanto se il compenso non supera il valore d'investimento del proprietario prece dente.
 2
-Nel caso di dilazione fiscale, per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG1). In caso contrario fa stato il compenso quale prezzo d'acquisto.
+Nel caso di dilazione fiscale, per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG2). In caso contrario fa stato il compenso quale prezzo d'acquisto.
 3
 La deduzione per durata di possesso è commisurata alla durata media del possesso
 in considerazione dei valori d'investimento.
 
+1)
+2)
+
+6
+
+CSC 720.000
+CSC 720.000
+
+720.015
 1.4. COMPUTO TEMPORALE
 Art. 22
 
@@ -315,18 +317,8 @@ La data della chiusura dei conti non deve essere spostata per motivi prevalentem
 
 2. Le imposte delle persone giuridiche
 Art. 24
-
-1)
-
 1. Società con entrate passive *
-
-CSC 720.000
-
-7
-
-720.015
 1
-
 Per entrate passive ai sensi dell'articolo 87 capoverso 3 LIG1) si intendono in particolare i redditi di capitale, le tasse di licenze e di patenti, i canoni d'affitto, nonché i
 premi di riassicurazione.
 2
@@ -334,8 +326,15 @@ La quota dei redditi esteri viene determinata dall'Amministrazione delle imposte
 secondo l'entità e l'importanza dell'attività amministrativa in Svizzera.
 Art. 24a *
 
+1)
+
 …
 
+CSC 720.000
+
+7
+
+720.015
 3. Imposte alla fonte (art. 105e LIG)
 3.1. LAVORATORI *
 Art. 25
@@ -361,7 +360,7 @@ persone che percepiscono proventi compensativi dall'assicuratore conformemente a
 e)
 tariffario E: persone con imposizione secondo la procedura di conteggio semplificata di cui all'articolo 39a LIG;
 f)
-tariffario F: lavoratori frontalieri secondo l'Accordo del 3 ottobre 19742) tra la
+tariffario F: lavoratori frontalieri secondo l'Accordo del 3 ottobre 19741) tra la
 Svizzera e l'Italia relativo all'imposizione dei lavoratori frontalieri ed alla
 compensazione finanziaria a favore dei Comuni italiani di confine che risiedono in un Comune italiano di confine e il cui coniuge esercita un'attività lucrativa al di fuori della Svizzera. Per questo tariffario viene inserito il tariffario C;
 è fatta salva la prova che il coniuge domiciliato all'estero non consegue alcun
@@ -370,16 +369,8 @@ g)
 tariffario H: persone celibi o nubili, divorziate, separate legalmente o di fatto o
 vedove, che vivono in comunione domestica con figli o persone bisognose al
 cui sostentamento provvedono in modo essenziale;
-1)
-2)
-
-8
-
-CSC 720.000
-RS 0.642.045.43
-
-720.015
-tariffario L: frontalieri secondo la Convenzione dell'11 agosto 19711) tra la
+h)
+tariffario L: frontalieri secondo la Convenzione dell'11 agosto 19712) tra la
 Confederazione Svizzera e la Repubblica federale di Germania per evitare la
 doppia imposizione in materia di imposte sul reddito e sulla sostanza (CDI-D)
 che adempiono le condizioni richieste per il tariffario A;
@@ -389,7 +380,17 @@ j)
 tariffario N: frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario C;
 k)
 tariffario O: frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario D;
+1)
+2)
+
+8
+
+RS 0.642.045.43
+RS 0.672.913.62
+
+720.015
 l)
+
 tariffario P: frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario H;
 2
 L'Amministrazione cantonale delle imposte calcola le tariffe mensili secondo il capoverso 1 lettere a - d nonché f - l considerando o meno l'imposta di culto, conformemente alle deduzioni e alle tariffe vigenti per la tassazione ordinaria. *
@@ -403,8 +404,6 @@ Su richiesta dei contribuenti che rientrano nel tariffario A, B, C, F o H e che 
 può concedere al debitore della prestazione imponibile deduzioni per i figli fino
 all'ammontare degli alimenti, al fine di attenuare i casi di rigore. Nell'anno successi vo il debito fiscale effettivo viene determinato d'ufficio nel quadro di una correzione
 della tariffa. *
-h)
-
 Art. 26
 2. Accertamento della deduzione fiscale
 1
@@ -418,16 +417,7 @@ o compensate durante il relativo periodo di salario. Periodi di salario incomple
 In caso di stipendio a ore, per il calcolo dell'aliquota d'imposta sono in linea di
 massima determinanti le ore effettivamente prestate in un mese. Se non viene raggiunto un numero mensile di ore pari a 180 per i singoli periodi di salario, segnatamente per i mesi di entrata o di uscita, la paga oraria per i rispettivi periodi di salario
 va di regola moltiplicata per 180.
-
-1)
-
-RS 0.672.913.62
-
-9
-
-720.015
 4
-
 In caso di salario a cottimo, l'aliquota d'imposta viene di regola determinata sulla
 base del guadagno medio del contribuente oppure secondo la 180esima aliquota della paga oraria usuale nel settore.
 5
@@ -439,7 +429,11 @@ Art. 27
 La tariffa per attività lucrativa accessoria è applicata: *
 a) * ad attività lucrative accessorie. Un'attività lucrativa accessoria presuppone la
 sussistenza di un reddito da attività lucrativa principale;
+9
+
+720.015
 b)
+
 a prestazioni che l'assicuratore non versa in ragione del guadagno assicurato
 oppure che vengono ad aggiungersi a un eventuale reddito da attività lucrativa.
 2
@@ -469,15 +463,15 @@ Il divorzio, nonché la separazione di fatto o di diritto dal coniuge di cittadi
 svizzera o titolare di un permesso di domicilio comporta, per un lavoratore straniero
 sprovvisto di permesso di domicilio, il ritorno all'imposizione alla fonte dall'inizio
 del mese successivo.
-
-10
-
-720.015
 Art. 30
 3. Tassazione ordinaria in caso di prestazioni dall'estero *
 1
 Se il contribuente riceve prestazioni da un debitore all'estero e queste non sono pre se a carico da uno stabilimento d'impresa o da un istituto con sede fissa in Svizzera,
 è tassato secondo la procedura ordinaria.
+
+10
+
+720.015
 Art. 31
 4. Correzione della tariffa *
 1
@@ -512,16 +506,15 @@ medio pro capite.
 2
 Per la deduzione delle spese di conseguimento è ammesso un importo forfettario
 del 20 per cento dei proventi lordi. È fatta salva la comprova di spese più elevate.
-
-11
-
-720.015
 Art. 35
 4. Rendite
 1
 Se l'imposta alla fonte non viene riscossa perché l'imposizione spetta all'altro Stato
 contraente, il debitore della prestazione imponibile deve farsi confermare per iscritto
 che il domicilio del beneficiario è all'estero e verificare periodicamente questa situazione.
+11
+
+720.015
 Art. 36
 5. Beneficiari di prestazioni in capitale
 1
@@ -560,6 +553,7 @@ Art. 39
 2. Prestazioni a terzi
 1
 All'imposta alla fonte soggiacciono anche prestazioni che non spettano al contribuente, bensì a terzi (articolo 8 capoverso 2 LIG)2).
+
 1)
 2)
 
@@ -753,8 +747,7 @@ Per i beneficiari di prestazioni complementari ai sensi della legge federale sul
 prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità1), nonché per i beneficiari di prestazioni ai sensi dell'articolo 1 della legge cantonale sull'assistenza alle persone nel bisogno 2) può essere emanata su richiesta una
 tassazione zero, se la sostanza determinante ammonta a meno di 25 000 franchi (persone sole), rispettivamente 40 000 franchi (coniugati). *
 2
-La sostanza determinante si compone dalla sostanza netta più la differenza tra il va lore fiscale degli immobili e del loro valore venale secondo l'ultima stima ufficiale.
-
+La sostanza determinante si compone dalla sostanza netta più la differenza tra il va lore fiscale degli immobili e il loro valore venale secondo l'ultima valutazione ufficiale. *
 1)
 2)
 
@@ -1333,6 +1326,7 @@ Decisione
 15.02.2016
 15.02.2016
 15.02.2016
+26.09.2017
 
 24
 
@@ -1369,6 +1363,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 
 Elemento
 Art. 61a
@@ -1403,6 +1398,7 @@ Art. 60 cpv. 3
 Art. 61b
 Allegato 1
 Allegato 2
+Art. 51 cpv. 2
 
 Cambiamento
 introduzione
@@ -1437,6 +1433,7 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2014-019
@@ -1470,6 +1467,7 @@ Rimando AGS
 2016-002
 2016-002
 2016-002
+2017-035
 
 720.015
 
@@ -1755,6 +1753,7 @@ Art. 50
 Art. 50 cpv. 2
 Art. 51
 Art. 51 cpv. 1
+Art. 51 cpv. 2
 Art. 52
 Art. 52 cpv. 1, a)
 Art. 52 cpv. 1, b)
@@ -1791,6 +1790,7 @@ Decisione
 15.02.2016
 18.12.2012
 22.12.2009
+26.09.2017
 15.10.2013
 15.10.2013
 22.12.2009
@@ -1825,6 +1825,7 @@ Entrata in vigore
 01.07.2016
 01.01.2013
 01.01.2010
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2010
@@ -1859,6 +1860,7 @@ modifica titolo
 modifica
 modifica titolo
 modifica
+modifica
 modifica titolo
 modifica
 abrogazione
@@ -1890,6 +1892,7 @@ introduzione
 
 Rimando AGS
 2016-002
+2017-035
 2016-002
 2016-002
 2016-002

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "rm"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/43131/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/43141/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la legislaziun da taglia
 (DERtLT)
-dals 27-11-2007 (versiun dals 01-07-2016)
+dals 27-11-2007 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 182 al. 4 da la lescha federala dals 14 da december 1990 davart la
 taglia federala directa (LTFD) 1), sin l'art. 72 al. 3 da la lescha federala dals 14 da
@@ -26,25 +26,6 @@ l'imposiziun dubla da taglia 5) sco er sin l'art. 45 al. 1 da la constituziun da
 Grischun dals 18 da matg 2003 / 14 da settember 20036)
 relaschada da la regenza ils 27 da november 2007
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-CS 642.11
-CS 642.14
-CS 642.21
-CS 672.201
-CS 672.933.61
-DG 110.100
-
-* tabellas da las modificaziuns a la fin dal relasch
-
-1
-
-720.015
 1. Las taglias da las persunas natiralas
 1.1. OBLIGAZIUN DA PAJAR TAGLIA
 Art. 1
@@ -52,19 +33,41 @@ Art. 1
 1
 Tar pajataglias ch'èn suttamess separadamain a la taglia e che han ina tgira
 genituriala communabla vegnan ils facturs da taglia da l'uffant attribuids – en il senn
-da l'artitgel 10 alinea 5 LT1) – a quel genitur, al qual vegn concedida la distgargia
+da l'artitgel 10 alinea 5 LT7) – a quel genitur, al qual vegn concedida la distgargia
 tenor l'artitgel 39 alinea 3 LT.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+CS 642.11
+CS 642.14
+CS 642.21
+CS 672.201
+CS 672.933.61
+DG 110.100
+DG 720.000
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+720.015
 Art. 2
 2. Cuminanzas da persunas
 1
 Cuminanzas da persunas senza persunalitad giuridica che vegnan suttamessas a la
-taglia sco totalitad tenor l'artitgel 11 alinea 2 LT2) èn obligadas da pajar la taglia al
+taglia sco totalitad tenor l'artitgel 11 alinea 2 LT1) èn obligadas da pajar la taglia al
 lieu dal domicil, da l'administraziun effectiva u da l'ultim domicil dal testader.
 Art. 2a *
 Imposiziun da taglia tenor las expensas (art. 15 al. 1 lit. a LT)
 1
 L'import minimal tenor l'artigel 15 alinea 1 litera a LT correspunda a quel da
-l'artitgel 14 alinea 3 litera a LTFD 3)
+l'artitgel 14 alinea 3 litera a LTFD 2)
 
 1.2. TAGLIA SIN LAS ENTRADAS
 Art. 3
@@ -82,20 +85,8 @@ chapital en quella dimensiun che l'anteriura perdita da sanaziun è vegnida
 surpigliada dal pajataglia.
 Art. 4 *
 
-1)
-2)
-3)
-
-2
-
 …
 
-DG 720.000
-DG 720.000
-CS 642.11. La disposiziun da l'art. 14 LTFD entra en vigur per il 1. da schaner 2016; cf.
-Fegl uffizial federal 2012 8251.
-
-720.015
 Art. 5
 
 2. Deducziun per sututilisaziun (art. 22 al. 3 LT)
@@ -113,6 +104,17 @@ zambregiar ni sco chombra da visitas u en in'autra moda.
 4
 Cun la deducziun per sututilisaziun vegni mo tegnì quint d'ina sututilisaziun locala,
 dentant betg d'ina sututilisaziun temporala.
+
+1)
+2)
+
+2
+
+DG 720.000
+CS 642.11. La disposiziun da l'art. 14 LTFD entra en vigur per il 1. da schaner 2016; cf.
+Fegl uffizial federal 2012 8251.
+
+720.015
 Art. 6
 b) persunas autorisadas
 1
@@ -148,12 +150,7 @@ La deducziun per sututilisaziun po vegnir concedida mo, sche la valur da l'atgna
 locaziun vegn suttamessa effectivamain a la taglia. Sche la valur da l'atgna locaziun
 vegn neutralisada tras la deducziun da tschains da debit e da custs da mantegniment,
 na po betg vegnir fatga valair ina deducziun da sututilisaziun.
-
-3
-
-720.015
 4
-
 La deducziun per sututilisaziun duai per regla vegnir calculada tenor la suandanta
 furmla: deducziun = (valur da locaziun senza garascha x dumber da locals betg
 utilisads) / (valur da locaziun senza garascha x dumber da locals betg
@@ -167,6 +164,10 @@ sto vegnir cumprovà dal pajataglia.
 2
 Sche l'autoritad da taxaziun vegn impedida da confermar la sututilisaziun, na po
 betg vegnir concedida ina deducziun per sututilisaziun.
+
+3
+
+720.015
 Art. 10 *
 3. Reducziun da la valur da l'atgna locaziun (art. 22 al. 4 LT)
 1
@@ -209,15 +210,10 @@ fiscala 2008 la suandanta regulaziun:
 a)
 daners da sesidas ed entradas sumegliantas da totalmain 1000 francs per onn
 chalendar èn libers da taglia;
-4
-
-720.015
 b)
-
 per imports che surpassan questa summa valan 50 pertschient, dentant
 maximalmain 1000 francs sco custs pauschals per realisar il gudogn. Custs
 effectivs per realisar il gudogn pli auts ston vegnir cumprovads en total.
-
 Art. 11a *
 6. Amortisaziuns e retenziuns
 1
@@ -225,6 +221,10 @@ Las amortisaziuns tenor l'artitgel 32 alinea 1 litera a respectivamain tenor
 l'artitgel 81 alinea 1 litera b LT e las retenziuns tenor l'artitgel 32 alinea 1 litera b
 respectivamain tenor l'artitgel 81 alinea 1 litera c LT vegnan regladas en las agiuntas
 da quest relasch.
+
+4
+
+720.015
 Art. 12
 
 7. Reservas per ils custs da perscrutaziun e da svilup
@@ -261,16 +261,6 @@ disposiziun, cunter la quala i po vegnir fatg protesta e recurs.
 2
 Las dumondas che na vegnan betg acceptadas, na suspendan betg il termin da dus
 onns tenor l'artitgel 33 alinea 3 respectivamain tenor l'artitgel 84 alinea 3 LT.
-
-1)
-2)
-
-DG 720.000
-DG 720.000
-
-5
-
-720.015
 Art. 16
 
 9. Mantegniment d'immobiglias (art. 35 al. 2 LT)
@@ -284,6 +274,16 @@ l'atgna locaziun, sche l'edifizi è fin 10 onns vegl; u
 b)
 20 pertschient da la rendita brutta da locaziun respectivamain da la valur da
 l'atgna locaziun per edifizis pli vegls.
+
+1)
+2)
+
+DG 720.000
+DG 720.000
+
+5
+
+720.015
 Art. 17
 b) sututilisaziun
 1
@@ -320,6 +320,7 @@ fiscala. Autramain vala l'indemnisaziun sco pretsch d'acquist.
 3
 La deducziun per la durada dal possess vegn calculada tenor la durada media da la
 proprietad resguardond las valurs d'investiziun.
+
 1)
 2)
 
@@ -879,8 +880,8 @@ DG 546.250
 2
 
 La facultad decisiva sa cumpona da la facultad netta plus la differenza tranter la
-valur fiscala da las immobiglias e lur valur commerziala tenor l'ultima stimaziun
-uffiziala.
+valur fiscala da las immobiglias e lur valur commerziala tenor l'ultima valitaziun
+uffiziala. *
 3
 Cun la dumonda tenor l'alinea 1 desista la pajataglia u il pajataglia da far valair ses
 dretg da survegnir enavos la taglia anticipada.
@@ -1482,6 +1483,7 @@ Conclus
 15-02-2016
 15-02-2016
 15-02-2016
+26-09-2017
 
 24
 
@@ -1518,6 +1520,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2018
 
 Element
 Art. 61a
@@ -1552,6 +1555,7 @@ Art. 60 al. 3
 Art. 61b
 Agiunta 1
 Agiunta 2
+Art. 51 al. 2
 
 Modificaziun
 integraziun
@@ -1586,6 +1590,7 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2014-019
@@ -1619,6 +1624,7 @@ Publicaziun en la CUL
 2016-002
 2016-002
 2016-002
+2017-035
 
 720.015
 
@@ -1904,6 +1910,7 @@ Art. 50
 Art. 50 al. 2
 Art. 51
 Art. 51 al. 1
+Art. 51 al. 2
 Art. 52
 Art. 52 al. 1, a)
 Art. 52 al. 1, b)
@@ -1940,6 +1947,7 @@ Conclus
 15-02-2016
 18-12-2012
 22-12-2009
+26-09-2017
 15-10-2013
 15-10-2013
 22-12-2009
@@ -1974,6 +1982,7 @@ Entrada en vigur
 01-07-2016
 01-01-2013
 01-01-2010
+01-01-2018
 01-01-2014
 01-01-2014
 01-01-2010
@@ -2008,6 +2017,7 @@ midada dal titel
 midada
 midada dal titel
 midada
+midada
 midada dal titel
 midada
 aboliziun
@@ -2039,6 +2049,7 @@ integraziun
 
 Publicaziun en la CUL
 2016-002
+2017-035
 2016-002
 2016-002
 2016-002
