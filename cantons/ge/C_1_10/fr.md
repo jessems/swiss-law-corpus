@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2017-11-15"
-source: "https://www.lexfind.ch/tolv/174475/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/174476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -778,9 +778,10 @@ c) licenciement pour justes motifs et pour prestations insuffisantes;
 d) résiliation des rapports de service pour suppression d’emploi et pour invalidité.
 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le
 droit d’être entendu avant toute décision.
-4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement.
-Art. 113 (2) Financement
+4 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
+personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.(3)
 
+Art. 113 (2) Financement
 1 Le budget du groupement comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des
 activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante.
 2 Les contributions des communes couvrent les dépenses du groupement, après déduction des différentes recettes. Ces contributions sont réparties entre les communes selon un
@@ -868,7 +869,6 @@ Art. 121 Recours hiérarchique
 2 La même compétence appartient à l’organe supérieur des établissements visés par l’article 106 en ce qui concerne les décisions affectant les élèves de ces établissements.
 
 Chapitre XVIII Personnel enseignant de l’instruction publique
-
 Art. 122 Composition et statut du corps enseignant
 Le Conseil d’Etat fixe la composition, les droits et devoirs ainsi que les caractéristiques de chaque catégorie des membres du personnel enseignant par voie réglementaire.
 Art. 123 Attitude générale
@@ -963,13 +963,13 @@ le bon fonctionnement de l’institution, soit notamment en raison de :
 a) l’insuffisance des prestations;
 b) l’inaptitude à remplir les exigences de la mission;
 c) le non-respect des devoirs généraux de la fonction;
-d) la disparition durable d’un motif de la mission.
 
+d) la disparition durable d’un motif de la mission.
 7 En cas de résiliation des rapports de service du membre du corps enseignant, la mission complémentaire qui lui est confiée est automatiquement résiliée par le même acte.
 Art. 131 Engagement
 1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations
 alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire B (3), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales.
+enseignant primaire, secondaire et tertiaire B (4), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales.
 2 Le Conseil d’Etat fixe les conditions d’engagement.
 Art. 132 Stages dans l’enseignement primaire et dans l’enseignement spécialisé
 1 Le nombre de places de stage et leur attribution sont déterminés par le département.
@@ -1049,8 +1049,8 @@ personnelles requises pour occuper le nouveau poste,
 2 Lorsqu’il prononce la révocation, le Conseil d’Etat peut stipuler que celle-ci déploie un effet immédiat si l’intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 3 mois pour la fin d’un mois.
 Art. 143 Procédure pour sanctions disciplinaires
-1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (article 18 et suivants).
 
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (article 18 et suivants).
 2 Le Conseil d’Etat peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
 visées à l’article 142, alinéa 1, lettre c.
 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix.
@@ -1117,13 +1117,16 @@ Entrée en vigueur
 
 16.10.2015
 18.03.2016
+03.06.2016
 15.11.2017
 
 19.12.2015
 01.01.2017
+01.01.2018
 15.11.2017
 
 Modifications :
 1. n.t. : 147
 2. n. : 111/4; n.t. : 111/1, 113
-3. n.t. : rectification selon 7C/1, B 2 05 (131/1)
+3. n.t. : 112/4
+4. n.t. : rectification selon 7C/1, B 2 05 (131/1)
