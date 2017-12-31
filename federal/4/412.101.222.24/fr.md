@@ -4,19 +4,19 @@ sr: "412.101.222.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/630"
 title: "Ordonnance du SEFRI du 25 octobre 2016 sur la formation professionnelle initiale de luthière/luthier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-630-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-630-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du SEFRI
-sur la formation professionnelle initiale de
+sur la formation professionnelle initiale
+Luthière/Luthier
+avec certificat fédéral de capacité (CFC)*
 
 412.101.222.24
 
-luthière/luthier
-avec certificat fédéral de capacité (CFC)*
-du 25 octobre 2016 (Etat le 1er janvier 2017)
+du 25 octobre 2016 (Etat le 1er janvier 2018)
 
 54213
 
@@ -24,15 +24,13 @@ Luthière CFC/Luthier CFC
 Geigenbauerin EFZ/Geigenbauer EFZ
 Liutaia AFC/Liutaio AFC
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-en accord avec le Secrétariat d’Etat à l’économie,
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle
-(LFPr)1,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
 vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
 (OFPr)2,
 vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
 travailleurs (OLT 5)3,
-arrête:
+arrête:4
 
 Section 1
 
@@ -68,6 +66,9 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nouvelle teneur selon le ch. I 167 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 1
 
@@ -143,7 +144,8 @@ b.
 
 fabrication d’instruments à cordes:
 
-Formation professionnelle initiale Luthière/Luthier avec CFC. O du SEFRI
+Formation professionnelle initiale
+Luthière/Luthier avec CFC. O du SEFRI
 
 1.
 2.
@@ -182,9 +184,9 @@ travaux sur l’archet:
 2. effectuer des travaux de réparation simples.
 
 Section 3
-Sécurité au travail, protection de la santé et protection
-de l’environnement
-Art. 5
+Sécurité au travail, protection de la santé et
+protection de l’environnement
+Art. 55
 1 Dès le début de la formation, les prestataires de la formation remettent et expli-
 
 quent aux personnes en formation les directives et les recommandations en matière
@@ -195,17 +197,14 @@ pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 tion dispensée dans tous les lieux de formation et elles sont prises en considération
 dans les procédures de qualification.
-3 Les personnes en formation acquièrent, sur tous les lieux de formation, des con-
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-naissances en matière de développement durable, notamment en ce qui concerne
-l’équilibre entre les intérêts sociétaux, écologiques et économiques.
-4 En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en
+5
 
-formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-a.
-
-les travaux exposant les jeunes à des agents chimiques dangereux pour la
-santé signalés par une phrase R conformément à l’ordonnance du 18 mai
+Nouvelle teneur selon le ch. II 167 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 3
 
@@ -213,34 +212,14 @@ santé signalés par une phrase R conformément à l’ordonnance du 18 mai
 
 Formation professionnelle
 
-2005 sur les produits chimiques4 ou par une phrase H conformément au
-règlement (CE) no 1272/20085 dans sa version citée à l’annexe 2, ch. 1, de
-l’ordonnance du 5 juin 2015 sur les produits chimiques6:
-1. substances pouvant entraîner une sensibilisation par inhalation (désignées par «S» dans la liste «Valeurs limites d’exposition aux postes de
-travail»; R42 / H334),
-2. substances pouvant entraîner une sensibilisation par contact avec la
-peau (désignées par «S» dans la liste «Valeurs limites d’exposition aux
-postes de travail»; R43 / H317);
-b.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-les travaux qui s’effectuent avec des machines, des équipements et des outils
-présentant des risques d’accidents dont on peut supposer que les jeunes, du
-fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-
-c.
-
-les travaux comportant des risques importants d’incendie, d’explosion ou de
-maladie.
-
-5 Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les
-
-personnes en formation soient formées, encadrées et surveillées en fonction des
-risques élevés; ces dispositions particulières sont définies dans le plan de formation
-en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 Section 4
-Etendue de la formation dans les différents lieux de formation et langue
-d’enseignement
+Etendue de la formation dans les différents lieux de formation et
+langue d’enseignement
 Art. 6
 
 Formation à la pratique professionnelle dans l’entreprise et
@@ -257,25 +236,14 @@ Ecole professionnelle
 obligatoire dispensé à l’école professionnelle comprend 1840
 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
-4
-5
-6
-
-4
-
-[RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
-3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857. RO 2015 1903 art. 91].
-RS 813.11
-Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
-relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
-modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006.
-
-Formation professionnelle initiale Luthière/Luthier avec CFC. O du SEFRI
-
-412.101.222.24
-
 Enseignement
+
+a. Connaissances professionnelles
+– Préparation et planification des travaux
+– Fabrication d’instruments à cordes
+Réalisation de travaux d’entretien et
+de réparation d’instruments à cordes
+Travaux sur l’archet
 
 1re année
 
@@ -344,13 +312,6 @@ Total des périodes d’enseignement
 
 1840
 
-a. Connaissances professionnelles
-– Préparation et planification des travaux
-– Fabrication d’instruments à cordes
-Réalisation de travaux d’entretien et
-de réparation d’instruments à cordes
-Travaux sur l’archet
-
 2 De légères divergences par rapport au nombre prescrit de périodes d’enseignement
 
 par année d’apprentissage au sein d’un domaine de compétences opérationnelles
@@ -360,11 +321,22 @@ garantie dans tous les cas.
 3 L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
 
 27 avril 2006 concernant les conditions minimales relatives à la culture générale
-dans la formation professionnelle initiale7.
+dans la formation professionnelle initiale6.
 4 La
 
 langue d’enseignement est en règle générale la langue nationale du lieu
 d’implantation de l’école. Les cantons peuvent admettre d’autres langues d’enseignement en plus de la langue nationale du lieu d’implantation de l’école.
+
+6
+
+4
+
+RS 412.101.241
+
+Formation professionnelle initiale
+Luthière/Luthier avec CFC. O du SEFRI
+
+412.101.222.24
 
 5 L’enseignement
 
@@ -398,10 +370,6 @@ de protection de l’environnement
 
 2 jours
 
-1
-
-Cours 2
-
 Machines
 – installer la place de travail
 – préparer le bois
@@ -410,23 +378,9 @@ de protection de l’environnement
 
 4 jours
 
-7
+1
 
-RS 412.101.241
-
-5
-
-412.101.222.24
-
-Formation professionnelle
-
-Année
-
-Cours
-
-Domaines de compétences opérationnelles/Compétences opérationnelles
-
-Durée
+Cours 2
 
 2à4
 
@@ -471,7 +425,13 @@ formation professionnelle initiale.
 
 des luthiers et archetiers (ASLA).
 
+5
+
+412.101.222.24
+
 Section 5
+
+Formation professionnelle
 
 Plan de formation
 
@@ -495,20 +455,10 @@ détaille les contenus de la formation initiale et les dispositions en matière 
 sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et
 acquises dans chaque lieu de formation;
 
-c.
-
-détaille les mesures d’accompagnement en matière de sécurité au travail et
-de protection de la santé dans une annexe.
-
+c.7 …
 3 Le plan de formation est assorti de la liste des instruments servant à promouvoir la
 
 qualité de la formation professionnelle initiale avec indication des sources.
-
-6
-
-Formation professionnelle initiale Luthière/Luthier avec CFC. O du SEFRI
-
-412.101.222.24
 
 Section 6
 Exigences posées aux formateurs et nombre maximal de personnes
@@ -518,6 +468,11 @@ Art. 10
 Exigences posées aux formateurs
 
 Les exigences posées aux formateurs sont remplies par:
+
+7
+
+6
+
 a.
 
 les luthiers CFC justifiant d’au moins 5 ans d’expérience professionnelle
@@ -537,7 +492,16 @@ d.
 les personnes titulaires d’un diplôme correspondant d’une haute école et justifiant d’au moins 5 ans d’expérience professionnelle dans le domaine de la
 formation qu’elles dispensent.
 
+Abrogé par le ch. III 5 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la
+formation relative à l’interdiction d’effectuer des travaux dan-gereux, avec effet le
+1er janv. 2018 (RO 2017 7331).
+
+Formation professionnelle initiale
+Luthière/Luthier avec CFC. O du SEFRI
+
 Art. 11
+
+412.101.222.24
 
 Nombre maximal de personnes en formation
 
@@ -572,12 +536,7 @@ un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux
 2 Au moins une fois par semestre, le formateur contrôle et signe le dossier de forma-
 
 tion. Il en discute avec la personne en formation au moins une fois par semestre.
-7
-
-412.101.222.24
 Art. 13
-
-Formation professionnelle
 
 Rapport de formation
 
@@ -595,7 +554,13 @@ mention de ses conclusions dans le prochain rapport de formation.
 
 réussite de la personne en formation sont compromises, le formateur le signale par
 écrit aux parties contractantes et à l’autorité cantonale.
+
+7
+
+412.101.222.24
 Art. 14
+
+Formation professionnelle
 
 Dossier des prestations fournies à l’école professionnelle
 
@@ -624,9 +589,6 @@ Admission
 
 Est admise aux procédures de qualification la personne qui a suivi la formation
 professionnelle initiale:
-
-8
-
 a.
 
 conformément à la présente ordonnance;
@@ -643,11 +605,7 @@ dans un autre cadre que celui d’une filière de formation réglementée et qui
 d’activité des luthiers CFC, et
 3. démontre qu’elle satisfait aux exigences des procédures de qualification.
 
-Formation professionnelle initiale Luthière/Luthier avec CFC. O du SEFRI
-
 Art. 17
-
-412.101.222.24
 
 Objet
 
@@ -662,15 +620,26 @@ avec examen final
 tionnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 a.
 
+8
+
 travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une
 durée de 20 heures. Les règles suivantes sont applicables:
 1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
-2. la personne en formation doit montrer qu’elle est à même d’exécuter les
+
+Formation professionnelle initiale
+Luthière/Luthier avec CFC. O du SEFRI
+
+2.
+3.
+4.
+
+la personne en formation doit montrer qu’elle est à même d’exécuter les
 tâches demandées dans les règles de l’art et en fonction des besoins et
 de la situation,
-3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides,
-4. ce domaine de qualification porte sur les domaines de compétences
+le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides,
+ce domaine de qualification porte sur les domaines de compétences
 opérationnelles ci-après assortis des pondérations suivantes:
+
 Point d’appré- Domaine de compétences opérationnelles
 ciation
 
@@ -695,6 +664,8 @@ Entretien professionnel
 
 b.
 
+412.101.222.24
+
 10 %
 
 culture générale. Ce domaine de qualification est régi par l’ordonnance du
@@ -710,8 +681,6 @@ Conditions de réussite, calcul et pondération des notes
 
 1 La procédure de qualification avec examen final est réussie si:
 
-8
-
 a.
 
 la note du domaine de qualification «travail pratique» est supérieure ou égale
@@ -720,14 +689,6 @@ la note du domaine de qualification «travail pratique» est supérieure ou éga
 b.
 
 la note globale est supérieure ou égale à 4.
-
-RS 412.101.241
-
-9
-
-412.101.222.24
-
-Formation professionnelle
 
 2 La note globale correspond à la moyenne, arrondie à la première décimale, des
 
@@ -750,6 +711,17 @@ moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestri
 5 La note des cours interentreprises correspond à la moyenne, arrondie à une note
 
 entière ou à une demi-note, des 4 notes des contrôles de compétence.
+
+8
+
+RS 412.101.241
+
+9
+
+412.101.222.24
+
+Formation professionnelle
+
 6 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
 a.
@@ -791,8 +763,6 @@ cadre de la formation professionnelle initiale réglementée et subi l’examen 
 par la présente ordonnance, il n’y a pas de note d’expérience.
 2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-10
-
 a.
 
 travail pratique: 80 %;
@@ -801,11 +771,7 @@ b.
 
 culture générale: 20 %.
 
-Formation professionnelle initiale Luthière/Luthier avec CFC. O du SEFRI
-
 Section 9
-
-412.101.222.24
 
 Certificat et titre
 
@@ -819,6 +785,9 @@ CFC»/«luthier CFC».
 3 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen
 
 final, le bulletin de notes mentionne:
+
+10
+
 a.
 
 la note globale;
@@ -827,6 +796,11 @@ b.
 
 les notes de chaque domaine de qualification de l’examen final et, sous
 réserve de l’art. 21, al. 1, la note d’expérience.
+
+Formation professionnelle initiale
+Luthière/Luthier avec CFC. O du SEFRI
+
+412.101.222.24
 
 Section 10
 
@@ -880,12 +854,6 @@ d.
 
 prendre position sur les instruments de validation des acquis de l’expérience;
 
-11
-
-412.101.222.24
-
-Formation professionnelle
-
 e.
 
 prendre position sur les instruments servant à promouvoir la qualité de la
@@ -908,6 +876,12 @@ notamment si la qualité ou l’organisation de ces cours ne peuvent plus être 
 
 avec l’organe responsable.
 4 Les autorités cantonales compétentes ont accès aux cours en tout temps.
+
+11
+
+412.101.222.24
+
+Formation professionnelle
 
 Section 11
 
