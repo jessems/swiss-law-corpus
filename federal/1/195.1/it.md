@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/653"
 title: "Legge federale del 26 settembre 2014 concernente persone e istituzioni svizzere all'estero (Legge sugli Svizzeri all'estero, LSEst)"
 short: "LSEst"
 lang: "it"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/653/20151101/it/xml/fedlex-data-admin-ch-eli-cc-2015-653-20151101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/653/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2015-653-20180101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>concernente persone e istituzioni svizzere all’estero
 
 (Legge sugli Svizzeri all’estero, LSEst)
 
-del 26 settembre 2014 (Stato 1° novembre 2015)
+del 26 settembre 2014 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 40, 54 capoverso 1 e 69 capoverso 2 della Costituzione federale (Cost.)[^1]; <br>visto il rapporto della Commissione delle istituzioni politiche del Consiglio<br>degli Stati del 27 gennaio 2014[^2];<br>visto il parere del Consiglio federale del 7 marzo 2014[^3],
+visti gli articoli 40, 54 capoverso 1 e 69 capoverso 2 della Costituzione federale (Cost.)[^1]; <br>visto il rapporto della Commissione delle istituzioni politiche del Consiglio <br>degli Stati del 27 gennaio 2014[^2]; <br>visto il parere del Consiglio federale del 7 marzo 2014[^3],
 
 decreta:
 
@@ -53,7 +53,7 @@ Con la presente legge la Confederazione intende:
 Ai sensi della presente legge s’intende per:
 
 - a. *Svizzeri all’estero:* i cittadini svizzeri non domiciliati in Svizzera e iscritti al registro degli Svizzeri all’estero;
-- b. *registro degli Svizzeri all’estero:* il sistema d’informazione «Gestione in rete dei dati relativi agli Svizzeri all’estero (VERA)» del Dipartimento federale degli affari esteri (DFAE) e i documenti cartacei;
+- b. *registro degli Svizzeri all’estero:* il sistema d’informazione «Gestione in rete dei dati relativi agli Svizzeri all’estero (E-VERA[^4])» del Dipartimento federale degli affari esteri (DFAE) e i documenti cartacei;
 - c. *Stato ospite:* Stato estero nel quale è stabilita o riconosciuta una rappresentanza oppure nel quale soggiorna la persona in questione;
 - d. *rappresentanza:* una missione diplomatica, un posto consolare o qualunque altra rappresentanza della Svizzera all’estero che può svolgere compiti consolari.
 
@@ -169,7 +169,7 @@ Per persone interdette escluse dal diritto di voto ai sensi dell’articolo 136 
 
 <sup>3</sup> Il voto può essere espresso deponendo personalmente la scheda nell’urna o per corrispondenza o, purché siano soddisfatte le condizioni previste, per via elettronica.
 
-<sup>4</sup> D’intesa con i Cantoni e i Comuni interessati, il Consiglio federale promuove la sperimentazione del voto elettronico per gli Svizzeri all’estero, conformemente all’articolo 8*a* della legge federale del 17 dicembre 1976[^4] sui diritti politici.
+<sup>4</sup> D’intesa con i Cantoni e i Comuni interessati, il Consiglio federale promuove la sperimentazione del voto elettronico per gli Svizzeri all’estero, conformemente all’articolo 8*a* della legge federale del 17 dicembre 1976[^5] sui diritti politici.
 
 ###### Art. 19 Iscrizione nel catalogo elettorale e radiazione
 
@@ -315,7 +315,7 @@ Le rappresentanze possono chiedere la collaborazione delle società svizzere di 
 
 <sup>3</sup> Il DFAE può stipulare convenzioni di prestazioni con le istituzioni di cui al capoverso 1; vi definisce i diritti e gli obblighi di tali istituzioni e il sostegno finanziario della Confederazione.
 
-# Titolo terzo: Protezione consolare e altri servizi consolari a favore<br>delle persone all’estero
+# Titolo terzo: Protezione consolare e altri servizi consolari a favore delle persone all’estero
 
 ## Capitolo 1: Protezione consolare
 
@@ -377,11 +377,12 @@ La Confederazione può rifiutare o limitare un aiuto segnatamente se:
 - b. tale aiuto mette in pericolo altre persone;
 - c. la persona che richiede l’aiuto non osserva le raccomandazioni della Confederazione oppure ha in altro modo dato prova di negligenza;
 - d. la persona che richiede l’aiuto ha abusato di precedenti aiuti.
-- [tab] <sup>3</sup> Sono fatti salvi i casi in cui sia minacciata la vita o l’incolumità della persona che richiede l’aiuto.
+
+<sup>3</sup> Sono fatti salvi i casi in cui sia minacciata la vita o l’incolumità della persona che richiede l’aiuto.
 
 ###### Art. 44 Responsabilità della Confederazione
 
-<sup>1</sup> Fatto salvo il capoverso 2, la responsabilità della Confederazione è disciplinata dalla legge del 14 marzo 1958[^5] sulla responsabilità.
+<sup>1</sup> Fatto salvo il capoverso 2, la responsabilità della Confederazione è disciplinata dalla legge del 14 marzo 1958[^6] sulla responsabilità.
 
 <sup>2</sup>
 
@@ -455,13 +456,13 @@ La Confederazione può concedere prestiti senza interessi, con obbligo di rimbor
 
 ###### Art. 51 Consulenza in materia di emigrazione e rimpatrio
 
-<sup>1</sup> Il DFAE offre un servizio d’informazione e di consulenza in materia di emigrazione e rimpatrio in particolare ai sensi dell’articolo 25 capoverso 1 della legge del 6 ottobre 1989[^6] sul collocamento.
+<sup>1</sup> Il DFAE offre un servizio d’informazione e di consulenza in materia di emigrazione e rimpatrio in particolare ai sensi dell’articolo 25 capoverso 1 della legge del 6 ottobre 1989[^7] sul collocamento.
 
 <sup>2</sup> Il servizio di consulenza informa gli Svizzeri rimpatriati sulle prescrizioni d’entrata e sulle condizioni di vita in Svizzera.
 
 ###### Art. 52 Navigazione marittima
 
-Le rappresentanze forniscono servizi consolari nelle questioni concernenti la navigazione marittima ai sensi degli articoli 43, 56, 57, 59, 65, 82, 119 e 120 della legge federale del 23 settembre 1953[^7] sulla navigazione marittima sotto bandiera svizzera.
+Le rappresentanze forniscono servizi consolari nelle questioni concernenti la navigazione marittima ai sensi degli articoli 43, 56, 57, 59, 65, 82, 119 e 120 della legge federale del 23 settembre 1953[^8] sulla navigazione marittima sotto bandiera svizzera.
 
 ### Sezione 2: Servizi consolari di competenza di altri dipartimenti
 
@@ -473,17 +474,17 @@ Le rappresentanze forniscono servizi consolari nelle questioni concernenti la na
 
 ###### Art. 54 Cittadinanza
 
-<sup>1</sup> Il DFAE coadiuva l’Ufficio federale della migrazione (UFM) nelle questioni relative alla cittadinanza.
+<sup>1</sup> Il DFAE coadiuva la Segreteria di Stato della migrazione[^9] nelle questioni relative alla cittadinanza.
 
-<sup>2</sup> Le rappresentanze cooperano in particolare agli accertamenti che devono essere condotti all’estero in virtù degli articoli 10, 21, 23 e 28 della legge del 29 settembre 1952[^8] sulla cittadinanza.
+<sup>2</sup> Le rappresentanze cooperano in particolare agli accertamenti che devono essere condotti all’estero in virtù degli articoli 7, 21 capoversi 2 e 4, 26 e 27 della legge del 20 giugno 2014[^10] sulla cittadinanza.[^11]
 
 ###### Art. 55 Documenti d’identità
 
-Il DFAE coadiuva l’Ufficio federale di polizia per il rilascio, il ritiro e la perdita di documenti d’identità all’estero secondo gli articoli 4–6, 7 e 8 della legge del 22 giugno 2001[^9] sui documenti d’identità.
+Il DFAE coadiuva l’Ufficio federale di polizia per il rilascio, il ritiro e la perdita di documenti d’identità all’estero secondo gli articoli 4–6, 7 e 8 della legge del 22 giugno 2001[^12] sui documenti d’identità.
 
 ###### Art. 56 Notificazioni in materia militare
 
-<sup>1</sup> Il servizio militare degli Svizzeri all’estero e degli Svizzeri che possiedono più nazionalità è disciplinato dagli articoli 4, 5 e 27 capoverso 2 della legge militare del 3 febbraio 1995[^10].
+<sup>1</sup> Il servizio militare degli Svizzeri all’estero e degli Svizzeri che possiedono più nazionalità è disciplinato dagli articoli 4, 5 e 27 capoverso 2 della legge militare del 3 febbraio 1995[^13].
 
 <sup>2</sup>
 
@@ -498,8 +499,8 @@ Negli affari militari le rappresentanze forniscono segnatamente i seguenti servi
 
 Il DFAE coadiuva la Cassa svizzera di compensazione e l’ufficio AI per gli assicurati all’estero per l’esecuzione dell’assicurazione facoltativa all’estero conformemente:
 
-- a. all’articolo 2 (Assicurazione facoltativa) della legge federale del 20 dicembre 1946[^11] sull’assicurazione per la vecchiaia e per i superstiti;
-- b. all’articolo 1*b* (Persone assicurate) della legge federale del 19 giugno 1959[^12] su l’assicurazione per l’invalidità.
+- a. all’articolo 2 (Assicurazione facoltativa) della legge federale del 20 dicembre 1946[^14] sull’assicurazione per la vecchiaia e per i superstiti;
+- b. all’articolo 1*b* (Persone assicurate) della legge federale del 19 giugno 1959[^15] su l’assicurazione per l’invalidità.
 
 # Titolo quarto: Finanziamento, emolumenti e rimborso delle spese
 
@@ -514,7 +515,7 @@ Mediante decreto federale semplice l’Assemblea federale stanzia il limite di s
 
 ###### Art. 59 Emolumenti
 
-Il Consiglio federale emana disposizioni sulla riscossione di adeguati emolumenti, ai sensi dell’articolo 46*a* capoversi 2–4 della legge del 21 marzo 1997[^13] sull’organizzazione del Governo e dell’Amministrazione, per le decisioni, le prestazioni e altri atti ufficiali ai sensi della presente legge.
+Il Consiglio federale emana disposizioni sulla riscossione di adeguati emolumenti, ai sensi dell’articolo 46*a* capoversi 2–4 della legge del 21 marzo 1997[^16] sull’organizzazione del Governo e dell’Amministrazione, per le decisioni, le prestazioni e altri atti ufficiali ai sensi della presente legge.
 
 ###### Art. 60 Rimborso delle spese
 
@@ -554,7 +555,7 @@ La procedura di ricorso è retta dalle disposizioni generali sull’amministrazi
 
 ###### Art. 65 Statistiche
 
-Il Consiglio federale può ordinare i rilevamenti statistici necessari ai fini della presente legge e affidare l’analisi dei dati raccolti all’Ufficio federale di statistica o al DFAE conformemente all’articolo 4 della legge federale del 24 marzo 2000[^14] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri, alla legge del 9 ottobre 1992[^15] sulla statistica federale e all’articolo 15 capoverso 1 della legge del 23 giugno 2006[^16] sull’armonizzazione dei registri .
+Il Consiglio federale può ordinare i rilevamenti statistici necessari ai fini della presente legge e affidare l’analisi dei dati raccolti all’Ufficio federale di statistica o al DFAE conformemente all’articolo 4 della legge federale del 24 marzo 2000[^17] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri, alla legge del 9 ottobre 1992[^18] sulla statistica federale e all’articolo 15 capoverso 1 della legge del 23 giugno 2006[^19] sull’armonizzazione dei registri .
 
 ###### Art. 66 Abrogazione e modifica di altri atti normativi
 
@@ -566,11 +567,9 @@ Le prestazioni concesse dalla Confederazione in virtù del diritto anteriore con
 
 ###### Art. 68 Coordinamento con la legge del 20 giugno 2014 sulla cittadinanza
 
-Indipendentemente dal fatto che entri prima in vigore la legge del 20 giugno 2014[^17] sulla cittadinanza o la presente legge, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi l’articolo 54 capoverso 2 della presente legge riceve il seguente tenore:
+Indipendentemente dal fatto che entri prima in vigore la legge del 20 giugno 2014[^20] sulla cittadinanza o la presente legge, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi l’articolo 54 capoverso 2 della presente legge riceve il seguente tenore:
 
-Art. 54 cpv. 2
-
-<sup>2</sup> Le rappresentanze cooperano in particolare agli accertamenti che devono essere condotti all’estero in virtù degli articoli 7, 21 capoversi 2 e 4, 26 e 27 della legge del 20 giugno 2014[^18] sulla cittadinanza.
+...[^21]
 
 ###### Art. 69 Referendum ed entrata in vigore
 
@@ -578,7 +577,7 @@ Art. 54 cpv. 2
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° novembre 2015[^19]
+Data dell’entrata in vigore: 1° novembre 2015[^22]
 
 Allegato
 
@@ -590,42 +589,45 @@ I
 
 Sono abrogati:
 
-- a. la legge federale del 19 dicembre 1975[^20] sui diritti politici degli Svizzeri all’estero;
-- b. la legge federale del 21 marzo 1973[^21] sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero;
-- c. il decreto federale del 22 giugno 1962[^22] concernente la concessione di una garanzia sussidiaria alla Società cooperativa «Fondo di solidarietà degli Svizzeri all’estero».
+- a. la legge federale del 19 dicembre 1975[^23] sui diritti politici degli Svizzeri all’estero;
+- b. la legge federale del 21 marzo 1973[^24] sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero;
+- c. il decreto federale del 22 giugno 1962[^25] concernente la concessione di una garanzia sussidiaria alla Società cooperativa «Fondo di solidarietà degli Svizzeri all’estero».
 
 II
 
-La modifica del 17 giugno 2011[^23] della legge federale del 19 dicembre 1975[^24] sui diritti politici degli Svizzeri all’estero (Semplificazione del rinnovo dell’iscrizione nel catalogo elettorale) è priva di oggetto.
+La modifica del 17 giugno 2011[^26] della legge federale del 19 dicembre 1975[^27] sui diritti politici degli Svizzeri all’estero (Semplificazione del rinnovo dell’iscrizione nel catalogo elettorale) è priva di oggetto.
 
 III
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^25]
+...[^28]
 
 [^1]: RS 101
 [^2]: FF 2014 1723
 [^3]: FF 2014 2379
-[^4]: RS 161.1
-[^5]: RS 170.32
-[^6]: RS 823.11
-[^7]: RS 747.30
-[^8]: RS 141.0
-[^9]: RS 143.1
-[^10]: RS 510.10
-[^11]: RS 831.10
-[^12]: RS 831.20
-[^13]: RS 172.010
-[^14]: RS 235.2
-[^15]: RS 431.01
-[^16]: RS 431.02
-[^17]: RS 141.0; FF 2014 4461
-[^18]: RS 141.0; FF 2014 4461
-[^19]: DCF del 7 ott. 2015.
-[^20]: [RU 1976 1805, 1991 2388, 2002 3193, 2007 4637 n. I 2, 2009 5685 n. I 1, 2011 725 all. n. 4]
-[^21]: [RU 1973 1976, 1995 1126 n. II 7, 2000 1915 all. n. 2, 2008 3437 n. II 48, 2009 5685 n. I 2, 2014 3789 n. I 5]
-[^22]: [RU 1962 1235]
-[^23]: FF 2011 4331
-[^24]: RU 1976 180
-[^25]: Le mod. possono essere consultate alla RU 2015 3857.
+[^4]: La designazione è stata adattata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), in vigore dal 1° set. 2016.
+[^5]: RS 161.1
+[^6]: RS 170.32
+[^7]: RS 823.11
+[^8]: RS 747.30
+[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2015.
+[^10]: RS 141.0
+[^11]: Vedi art. 68 qui avanti.
+[^12]: RS 143.1
+[^13]: RS 510.10
+[^14]: RS 831.10
+[^15]: RS 831.20
+[^16]: RS 172.010
+[^17]: RS 235.2
+[^18]: RS 431.01
+[^19]: RS 431.02
+[^20]: RS 141.0. In vigore dal 1° gen. 2018 (RU 2016 2561).
+[^21]: Testo introdotto qui avanti.
+[^22]: DCF del 7 ott. 2015.
+[^23]: [RU 1976 1805, 1991 2388, 2002 3193, 2007 4637 n. I 2, 2009 5685 n. I 1, 2011 725 all. n. 4]
+[^24]: [RU 1973 1976, 1995 1126 n. II 7, 2000 1915 all. n. 2, 2008 3437 n. II 48, 2009 5685 n. I 2, 2014 3789 n. I 5]
+[^25]: [RU 1962 1235]
+[^26]: FF 2011 4331
+[^27]: RU 1976 180
+[^28]: Le mod. possono essere consultate alla RU 2015 3857.
