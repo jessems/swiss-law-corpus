@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "631.33"
-title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2016)"
+title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2018)"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/631.33-091.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/631.33-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22069"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2016)
+Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2018)
 
-(vom 19. März 2015)[^1][^2]
+(vom 19. April 2018)[^1][^2]
 
 Die Finanzdirektion verfügt:
 
@@ -26,10 +26,18 @@ Die Finanzdirektion verfügt:
 
 Die Kosten für das private Motorfahrzeug können nur ausnahmsweise geltend gemacht werden:
 
-- wenn ein öffentliches Verkehrsmittel fehlt, d.h., wenn die Wohn- oder Arbeitsstätte von der nächsten Haltestelle mindestens 1 km entfernt ist oder bei Arbeitsbeginn oder -ende kein öffentliches Verkehrsmittel fährt,
+- wenn ein öffentliches Verkehrsmittel fehlt, d. h., wenn die Wohn- oder Arbeitsstätte von der nächsten Haltestelle mindestens 1 km entfernt ist oder bei Arbeitsbeginn oder -ende kein öffentliches Verkehrsmittel fährt,
 - wenn sich mit dem privaten Motorfahrzeug eine Zeitersparnis von über einer Stunde (gemessen von der Haustüre zum Arbeitsplatz und zurück) ergibt,
 - soweit der Steuerpflichtige auf Verlangen und gegen Entschädigung des Arbeitgebers das private Motorfahrzeug ständig während der Arbeitszeit benützt und für die Fahrten zwischen der Wohn- und Arbeitsstätte keine Entschädigung erhält,
-- wenn der Steuerpflichtige zufolge Krankheit oder Gebrechlichkeit ausserstande ist, ein öffentliches Verkehrsmittel zu benützen. In diesen Fällen können zum Abzug geltend gemacht werden: für Motorrad mit weissem Kontrollschild . . . . . . . . . . . . . . . . . . . . . 40 Rp. pro Fahrkilometer für Auto . . . . . . . . . . . . . . . . . . . . 70 Rp. pro Fahrkilometer Für Hin- und Rückfahrt über Mittag sind in diesen Fällen höchstens Fr. 3200 im Jahr (Abzug für auswärtige Verpflegung gemäss Ziff. 2 unten) als Arbeitswegkosten abziehbar.
+- wenn der Steuerpflichtige zufolge Krankheit oder Gebrechlichkeit ausserstande ist, ein öffentliches Verkehrsmittel zu benützen. In diesen Fällen können zum Abzug geltend gemacht werden: für Motorrad mit weissem Kontrollschild . . . . . . . . . . . . . . . . . . .
+
+<sup>40</sup> Rp. pro Fahrkilometer<sup>70</sup>
+
+Rp. pro Fahrkilometer
+
+Für Hin- und Rückfahrt über Mittag sind in diesen Fällen höchstens Fr. 3200 im Jahr (Abzug für auswärtige Verpflegung gemäss Ziff. 2 unten) als Arbeitswegkosten abziehbar.
+
+Für Fahrten zwischen Wohn- und Arbeitsstätte, unter Einbezug der Fahrkosten bei auswärtigem Wochenaufenthalt, können höchstens Fr. 5000 im Jahr abgezogen werden.
 
 | 2. Für Mehrkosten der Verpflegung: a. bei auswärtiger Verpflegung, sofern die Dauer der Arbeitspause die Heimkehr nicht ermöglicht, wenn die Verpflegung durch den Arbeitgeber verbilligt wird (Kantine, Personalrestaurant, Barbeitrag, Essensgutscheine usw.) und dem Arbeitnehmer trotzdem Mehrkosten entstehen . | pro Arbeitstag Fr. 7.50 |
 |---|---|
@@ -50,8 +58,8 @@ Die vorstehenden Abzüge dürfen nicht kumuliert werden.
 - IV. Macht ein Steuerpflichtiger geltend, dass die tatsächlichen Auslagen die festgesetzten Pauschalen gemäss Ziff. I/3 und 4 übersteigen, so sind die Berufsauslagen in vollem Umfang nachzuweisen.
 - V. Steuerpflichtige haben der Steuererklärung ein vollständig und genau ausgefülltes Formular «Berufsauslagen» beizulegen.
 - VI. Unselbstständigerwerbende können zudem im Formular «Berufsauslagen» für Kosten der berufsorientierten Aus- und Weiterbildung im Sinne von § 31 Abs. 1 lit. k StG[^3] ohne besonderen Nachweis Fr. 500 geltend machen. Die Summe aus diesem Betrag und den Berufsauslagen ist in Ziff. 11 der Steuererklärung geltend zu machen. Machen Unselbstständigerwerbende jedoch höhere Kosten der berufsorientierten Aus- und Weiterbildung als Fr. 500 geltend, so sind diese in vollem Umfang nachzuweisen. In diesem Falle sind die Kosten im Formular «Aus- und Weiterbildung» auszuweisen und ist der Abzug in Ziff. 16.2 der Steuererklärung geltend zu machen; im Formular «Berufsauslagen» bzw. in Ziff. 11 der Steuererklärung kann diesfalls kein Abzug von Fr. 500 geltend gemacht werden.
-- VII. Diese Verfügung gilt ab der Steuerperiode 2016. Sie ersetzt auf diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung vom 27. Oktober 2008 (ZStB I Nr. 17/203).
+- VII. Diese Verfügung gilt ab der Steuerperiode 2018. Sie ersetzt auf diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2016) vom 19. März 2015.
 
-[^1]: OS 70, 253; Begründung siehe ABl 2015-05-22.
-[^2]: Inkrafttreten: 1. Januar 2016.
+[^1]: OS 73, 179; Begründung siehe ABl 2018-04-27.
+[^2]: Inkrafttreten: 1. Januar 2018.
 [^3]: LS 631.1.
