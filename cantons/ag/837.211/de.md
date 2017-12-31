@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.211"
 title: "Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2017-03-15"
-source: "https://www.lexfind.ch/tolv/6458/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/6459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1733"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 zum Gesetz zum Bundesgesetz über die
 Krankenversicherung (V KVGG)
-Vom 16. März 2016 (Stand 15. März 2017)
+Vom 16. März 2016 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 5 Abs. 1, 6 Abs. 5, 9 Abs. 3 lit. a, 10 Abs. 5, 13 Abs. 3, 17 Abs.
-5, 18 Abs. 8, 19 Abs. 3, 24 Abs. 2, 26 Abs. 4, 27 Abs. 5, 30 Abs. 2, 31 Abs. 2
+gestützt auf die §§ 5 Abs. 1, 6 Abs. 5, 9 Abs. 3 lit. a, 10 Abs. 5, 13 Abs. 3, 17
+Abs. 5, 18 Abs. 8, 19 Abs. 3, 24 Abs. 2, 26 Abs. 4, 27 Abs. 5, 30 Abs. 2, 31 Abs. 2
 und 44 des Gesetzes zum Bundesgesetz über die Krankenversicherung (KVGG)
 vom 15. Dezember 2015 1),
 beschliesst:
@@ -221,24 +221,24 @@ d)
 nachweisen kann, dass die Betreibung ungerechtfertigt war.
 § 13
 Verlustscheine: Finanzierung und Zahlungsverkehr
-Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden innert zwei Monaten nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen diese Rechnung innert 30 Tagen. 2)
+Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden innert zwei Monaten nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen diese Rechnung innert 30 Tagen. 2) *
 1
 
 § 14
 Datenaustausch zwischen der SVA Aargau und den Gemeinden
+1
 Die Daten gemäss § 31 Abs. 1 KVGG sind der SVA Aargau von den Gemeinden
 durch die Anwendung eines Webportals zu übermitteln.
 2
 Der Zugriff auf das Webportal erfolgt durch ein mehrstufiges Login gemäss den
 Vorgaben der SVA Aargau.
-1
 
 1)
 2)
 
 Berichtigung AGS 2017/4-13
 Tritt am 1. Januar des Folgejahres des Inkrafttretens des Gesetzes über den Ausgleich der
-Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft.
+Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft. Inkrafttreten AVBiG: 31. Dezember 2017.
 
 5
 
@@ -285,6 +285,7 @@ Inkrafttreten: 1. Juli 2016 (mit Ausnahme von § 13)
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+16.03.2016
 15.02.2017
 15.02.2017
 15.02.2017
@@ -298,6 +299,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2018
 15.03.2017
 15.03.2017
 15.03.2017
@@ -311,6 +313,7 @@ Inkrafttreten
 15.03.2017
 
 Element
+§ 13 Abs. 1
 § 4 Abs. 1
 § 5 Abs. 3
 § 5 Abs. 3, lit. a)
@@ -326,6 +329,7 @@ Anhang 01
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -337,6 +341,7 @@ eingefügt
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2016/3-21
 AGS 2017/2-1
 AGS 2017/2-1
 AGS 2017/2-1
@@ -364,6 +369,7 @@ Element
 § 9 Abs. 1
 § 11a
 § 11a Abs. 1
+§ 13 Abs. 1
 § 14a
 Anhang 01
 
@@ -379,6 +385,7 @@ Beschluss
 15.02.2017
 15.02.2017
 15.02.2017
+16.03.2016
 15.02.2017
 15.02.2017
 
@@ -392,6 +399,7 @@ Inkrafttreten
 15.03.2017
 15.03.2017
 15.03.2017
+01.01.2018
 15.03.2017
 15.03.2017
 
@@ -404,6 +412,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 Inhalt geändert
@@ -418,6 +427,7 @@ AGS 2017/2-1
 AGS 2017/2-1
 AGS 2017/2-1
 AGS 2017/4-13
+AGS 2016/3-21
 AGS 2017/2-1
 AGS 2017/2-1
 
