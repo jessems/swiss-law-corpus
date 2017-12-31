@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "351.115"
 title: "Heilmittel- und Betäubungsmittelverordnung"
 lang: "de"
-version: "2010-05-25"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/1308/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/2558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1429"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Heilmittel- und Betäubungsmittelverordnung
 
 (HBV)
 
-Vom 11.11.2009 (Stand 25.05.2010)
+Vom 11.11.2009 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 40 Abs. 3, 42 Abs. 3, 43 Abs. 2 lit. a und c sowie 57 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^1],
+gestützt auf die §§ 40 Abs. 3, 42 Abs. 3, 43 Abs. 2 sowie 57 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^1], \*
 
 beschliesst:
 
@@ -210,6 +210,8 @@ beschliesst:
 
 <sup>1</sup> Personen gemäss Art. 27a Abs. 2 lit. a–d der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 17. Oktober 2001[^5] sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
 
+<sup>2</sup> Naturheilpraktikerinnen und Naturheilpraktiker unter eidgenössisch anerkanntem Diplom sind zur Anwendung von Arzneimitteln der Abgabekategorien C und D berechtigt. \*
+
 ###### § 24 Privatapotheke von Ärztinnen und Ärzten
 
 <sup>1</sup> Ein Notfall gemäss § 44 Abs. 1 GesG liegt vor, wenn aus medizinischer Sicht mit der Abgabe des Arzneimittels nicht so lange zugewartet werden kann, wie im konkreten Fall die Medikamentenbeschaffung in der nächstgelegenen Apotheke dauern würde.
@@ -308,12 +310,16 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 454 |
 | 25.05.2010 | 25.05.2010 | § 24 Abs. 3 | aufgehoben | 2010 S. 201 |
+| 08.11.2017 | 01.01.2018 | Ingress | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 23 Abs. 2 | eingefügt | 2017/9-25 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 454 |
+| Ingress | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 23 Abs. 2 | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 24 Abs. 3 | 25.05.2010 | 25.05.2010 | aufgehoben | 2010 S. 201 |
 
 [^1]: SAR 301.100
