@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/97265/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/97267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Rechtspflege
 (RPflG)
-vom 11.02.2009 (Stand 01.06.2017)
+vom 11.02.2009 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 122 Absatz 2 und 123 Absatz 2 der Bundesverfassung;
@@ -323,8 +323,8 @@ Das Zwangsmassnahmengericht ist ein zentrales erstinstanzliches Gericht, welches
 Es entscheidet als Einzelrichter. Der Zwangsmassnahmenrichter kann jederzeit angerufen werden. Er kann Verhandlungen an ihm geeignet erscheinenden Orten durchführen.
 1
 
-Das Straf- und Massnahmenvollzugsgericht ist ein zentrales erstinstanzliches Gericht, welches aus mehreren Richtern besteht und seinen Sitz in
-Sitten hat. Es entscheidet als Einzelrichter.
+Das Straf- und Massnahmenvollzugsgericht ist ein zentrales erstinstanzliches Gericht, das aus mehreren Richtern besteht und seinen Sitz in Sitten
+hat. Bestimmt es das Gesetz nicht anders, so entscheidet es als Einzelrichter. *
 2
 
 Der Zwangsmassnahmenrichter und der Straf- und Massnahmenvollzugsrichter können einem anderen Gericht zugeteilt oder für die Behandlung
@@ -1156,24 +1156,32 @@ geändert
 13.09.2012
 13.09.2012
 13.09.2012
-16.02.2017
+12.05.2016
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.06.2017
+01.01.2018
 
 Art. 6 Abs. 1, a)
 Art. 6 Abs. 2
 Art. 6a
 Art. 9
-Art. 23 Abs. 4
+Art. 12 Abs. 2
 
 aufgehoben
 geändert
 eingefügt
 aufgehoben
+geändert
+
+16.02.2017
+
+01.06.2017
+
+Art. 23 Abs. 4
+
 geändert
 
 16.02.2017
@@ -1301,6 +1309,8 @@ BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
@@ -1349,24 +1359,32 @@ Art. 6 Abs. 1, a)
 Art. 6 Abs. 2
 Art. 6a
 Art. 9
-Art. 13 Abs. 4
+Art. 12 Abs. 2
 
 13.09.2012
 13.09.2012
 13.09.2012
 13.09.2012
-12.11.2009
+12.05.2016
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2011
+01.01.2018
 
 aufgehoben
 geändert
 eingefügt
 aufgehoben
+geändert
+
+Art. 13 Abs. 4
+
+12.11.2009
+
+01.01.2011
+
 geändert
 
 Art. 13 Abs. 5
@@ -1528,6 +1546,8 @@ BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 49/2009,
 26/2010
 BO/Abl. 49/2009,

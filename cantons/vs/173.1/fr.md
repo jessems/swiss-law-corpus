@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/97265/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/97267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur l'organisation de la Justice
 (LOJ)
-du 11.02.2009 (état 01.06.2017)
+du 11.02.2009 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 vu les articles 122 alinéa 2 et 123 alinéa 2 de la Constitution fédérale;
@@ -323,7 +323,8 @@ qui lui paraît opportun.
 1
 
 Le tribunal de l'application des peines et mesures est un tribunal centralisé de première instance, composé de plusieurs juges, et dont le siège est à
-Sion. Il statue dans la composition du juge unique.
+Sion. Il statue dans la composition du juge unique, sauf disposition
+contraire de la loi. *
 2
 
 Le juge des mesures de contrainte et le juge de l'application des peines et
@@ -1189,24 +1190,32 @@ modifié
 13.09.2012
 13.09.2012
 13.09.2012
-16.02.2017
+12.05.2016
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.06.2017
+01.01.2018
 
 Art. 6 al. 1, a)
 Art. 6 al. 2
 Art. 6a
 Art. 9
-Art. 23 al. 4
+Art. 12 al. 2
 
 abrogé
 modifié
 introduit
 abrogé
+modifié
+
+16.02.2017
+
+01.06.2017
+
+Art. 23 al. 4
+
 modifié
 
 16.02.2017
@@ -1331,6 +1340,8 @@ BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
@@ -1385,7 +1396,7 @@ Source publication
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2011
+01.01.2018
 
 première
 version
@@ -1394,6 +1405,14 @@ modifié
 introduit
 abrogé
 modifié
+
+12.11.2009
+
+01.01.2011
+
+modifié
+
+Art. 13 al. 5
 
 12.11.2009
 
@@ -1551,6 +1570,8 @@ BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 49/2009,
 26/2010
 BO/Abl. 49/2009,
@@ -1596,14 +1617,14 @@ Art. 6 al. 1, a)
 Art. 6 al. 2
 Art. 6a
 Art. 9
+Art. 12 al. 2
+
+13.09.2012
+13.09.2012
+13.09.2012
+13.09.2012
+12.05.2016
+
 Art. 13 al. 4
-
-13.09.2012
-13.09.2012
-13.09.2012
-13.09.2012
-12.11.2009
-
-Art. 13 al. 5
 
 22
