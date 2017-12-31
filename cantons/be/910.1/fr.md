@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/101335/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/101343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -15,18 +15,16 @@ format: "pdf"
 
 Loi
 cantonale sur l'agriculture (LCAB)
-du 16.06.1997 (état au 01.01.2013)
+du 16.06.1997 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
-vu l'article 118 de la loi fédérale du 3 octobre 1951 sur l'amélioration de
-l'agriculture et le maintien de la population paysanne 1), l'article 56 de la loi
-fédérale du 23 mars 1962 sur les crédits d'investissements dans l'agriculture et
-l'aide aux exploitations paysannes2), l'article 59 de la loi fédérale du 1er juillet
-1966 sur les épizooties3), l'article 36 de la loi fédérale du 9 mars 1978 sur la
-protection des animaux4), l'article 18 de l'arrêté fédéral du 16 décembre 1988
-sur l'économie laitière 19885), les articles 35 et 65 de la loi fédérale du 7
-octobre 1983 sur la protection de l'environnement 6), et en application de l'article
-51 de la Constitution cantonale7),
+vu l'article 118 de la loi fédérale du 3 octobre 1951 sur l'amélioration de l'agri culture et le maintien de la population paysanne 1), l'article 56 de la loi fédérale
+du 23 mars 1962 sur les crédits d'investissements dans l'agriculture et l'aide
+aux exploitations paysannes2), l'article 59 de la loi fédérale du 1er juillet 1966
+sur les épizooties3), l'article 36 de la loi fédérale du 9 mars 1978 sur la protection des animaux4), l'article 18 de l'arrêté fédéral du 16 décembre 1988 sur
+l'économie laitière 19885), les articles 35 et 65 de la loi fédérale du 7 octobre
+1983 sur la protection de l'environnement6), et en application de l'article 51 de
+la Constitution cantonale7),
 sur proposition du Conseil-exécutif,
 arrête:
 
@@ -34,9 +32,8 @@ arrête:
 Art. 1
 But
 1
-La présente loi a pour but de maintenir ou de promouvoir une production
-agricole performante, respectueuse de l'environnement et répondant aux
-besoins du marché.
+La présente loi a pour but de maintenir ou de promouvoir une production agricole performante, respectueuse de l'environnement et répondant aux besoins
+du marché.
 2
 
 a
@@ -76,9 +73,8 @@ d
 les méthodes d'exploitation proches des processus naturels, destinées à
 la préservation durable des bases naturelles de la vie.
 3
-Elle a pour but en outre de favoriser notamment la coopération avec
-l'artisanat, le tourisme et la sylviculture afin de maintenir l'occupation
-décentralisée du territoire et de garantir la préservation des paysages.
+Elle a pour but en outre de favoriser notamment la coopération avec l'artisanat, le tourisme et la sylviculture afin de maintenir l'occupation décentralisée du
+territoire et de garantir la préservation des paysages.
 Art. 2
 
 Politique agricole du canton de Berne
@@ -96,17 +92,14 @@ maintenir les paysages, les biocénoses et les bases naturelles de la vie,
 et
 d
 mettre la population paysanne en situation de relever avec flexibilité les
-nouveaux défis découlant de la politique agricole, des principes de la
-gestion d'entreprise, de l'écologie et des contraintes socio-économiques.
+nouveaux défis découlant de la politique agricole, des principes de la gestion d'entreprise, de l'écologie et des contraintes socio-économiques.
 2
 Les subventions sont attribuées pour la réalisation de ces buts selon un ordre
 des priorités et affectées aux projets essentiels.
 Art. 3
 2. Mise en uvre
 1
-Dans la mise en œuvre de la politique agricole, l'enchaînement des
-opérations est optimisé de manière à réduire au strict nécessaire l'appareil
-administratif mis en place à cet effet.
+Dans la mise en œuvre de la politique agricole, l'enchaînement des opérations est optimisé de manière à réduire au strict nécessaire l'appareil administratif mis en place à cet effet.
 2
 
 Dans le cadre des activités déployées pour la mise en œuvre de la politique
@@ -115,9 +108,7 @@ organisations paysannes et les communes.
 Art. 4
 Définition
 1
-Outre la vulgarisation et l’octroi de subventions cantonales, les mesures
-d’encouragement au sens de la présente loi peuvent consister à ce que le
-canton *
+Outre la vulgarisation et l’octroi de subventions cantonales, les mesures d’encouragement au sens de la présente loi peuvent consister à ce que le canton *
 a
 b
 c
@@ -146,15 +137,13 @@ de l'économie.
 3
 
 Il tient compte des conditions particulières prévalant dans chaque région et
-s'efforce notamment de créer les conditions générales qui permettent aux
-régions de montagne et à la zone préalpine des collines de garder leur part de
-la production agricole totale.
+s'efforce notamment de créer les conditions générales qui permettent aux régions de montagne et à la zone préalpine des collines de garder leur part de la
+production agricole totale.
 Art. 6
 Projets innovateurs
 1
 Le canton encourage le lancement de projets importants sur le plan régional
-qui ont pour but la culture, la fabrication ou la commercialisation de produits
-innovants.
+qui ont pour but la culture, la fabrication ou la commercialisation de produits in novants.
 2
 
 Il peut encourager la prestation de services innovants en rapport étroit avec
@@ -170,18 +159,15 @@ Le canton encourage en premier lieu la production de qualité comportant une
 importante valeur ajoutée.
 2
 
-Il peut offrir son soutien aux institutions ayant pour but de promouvoir la
-qualité et la vente de la production.
+Il peut offrir son soutien aux institutions ayant pour but de promouvoir la qualité et la vente de la production.
 Art. 8
 Allégement du marché
 1
-Le canton peut participer aux mesures de durée limitée prises par la
-Confédération pour alléger le marché.
+Le canton peut participer aux mesures de durée limitée prises par la Confédération pour alléger le marché.
 Art. 9
 Coopération entre exploitations
 1
-Le canton peut encourager différentes formes de coopération entre
-exploitations.
+Le canton peut encourager différentes formes de coopération entre exploitations.
 
 910.1
 
@@ -204,8 +190,7 @@ soutenir les formes de production servant les intérêts de la vente du bétail
 et conçues pour le partage du travail entre la montagne et la plaine ainsi
 que les organisations de commercialisation.
 2
-Le commerce de bétail de rente est régi par les dispositions des traités
-intercantonaux.
+Le commerce de bétail de rente est régi par les dispositions des traités inter cantonaux.
 Art. 11
 
 Santé des animaux
@@ -216,40 +201,39 @@ rente en bonne santé.
 2
 
 Dans la limite de ses compétences en matière d'autorisation de dépenses, le
-Conseil-exécutif peut conclure avec d'autres cantons, institutions et
-organisations des accords portant sur
+Conseil-exécutif peut conclure avec d'autres cantons, institutions et organisations des accords portant sur
 a
-b
+b*
 
 l'organisation et la gestion de services régionaux chargés de garantir la
 qualité irréprochable de la production animale, ainsi que sur
-l'élimination des déchets animaux dangereux dans le respect des règles
-de la lutte contre les épizooties.
+l'élimination des sous-produits animaux de catégorie 1 au sens de l'ordonnance fédérale du 25 mai 2011 concernant l'élimination des sous-produits
+animaux (OESPA)1), dans le respect des règles de la lutte contre les épizooties.
 
 Art. 12
 2. Caisse des épizooties
 1
-Pour financer la mise en œœuvre de la législation sur la lutte contre les
-épizooties, le canton gère à titre de financement spécial la Caisse des
-épizooties dont les moyens peuvent être utilisés notamment pour
+Pour financer la mise en œuvre de la législation sur la lutte contre les épizooties, le canton gère à titre de financement spécial la Caisse des épizooties dont
+les moyens peuvent être utilisés notamment pour
 a
 
 b*
-c
+1)
 
-le versement de subventions à la réparation des dégâts dus aux
-épizooties devant obligatoirement être déclarées et aux mesures
-ordonnées par les autorités pour les combattre (pertes d'animaux et frais
-d'assainissement);
+le versement de subventions à la réparation des dégâts dus aux épizooties devant obligatoirement être déclarées et aux mesures ordonnées par
+les autorités pour les combattre (pertes d'animaux et frais d'assainissement);
 les dépenses liées à l'obtention de documents d'accompagnement;
-les frais liés à l'exercice de la police des épizooties;
+
+RS 916.441.22
 
 5
 
 910.1
 
+c
 d
 
+les frais liés à l'exercice de la police des épizooties;
 les frais des vaccins, de la vaccination préventive, des médicaments, des
 analyses en laboratoire, du suivi des troupeaux par un ou une vétérinaire,
 de l'examen de l'environnement et du service sanitaire des animaux;
@@ -290,20 +274,14 @@ a qualité pour former recours contre les décisions et décisions sur recours
 concernant la protection des animaux.
 3
 
-Le Conseil-exécutif désigne une organisation ou une personne en tant
-qu’autorité au sens de l’article 104, alinéa 2 du code de procédure pénale
-suisse du 5 octobre 2007 (CPP)2), à laquelle est reconnue la qualité de partie,
-avec tous les droits, dans les procédures pénales concernant des infractions
-aux prescriptions relatives à la protection des animaux. *
+Le Conseil-exécutif désigne une organisation ou une personne en tant qu’autorité au sens de l’article 104, alinéa 2 du code de procédure pénale suisse du
+5 octobre 2007 (CPP)2), à laquelle est reconnue la qualité de partie, avec tous
+les droits, dans les procédures pénales concernant des infractions aux prescriptions relatives à la protection des animaux. *
 4
 
 Elle ne peut exercer les droits définis au 2e et 3e alinéa lorsqu'il est question
 d'expérimentation animale.
-5
 
-Le Conseil-exécutif désigne une commission de la protection des animaux et
-une commission de l'expérimentation animale. Il en définit les tâches et
-l'organisation par voie d'ordonnance.
 1)
 2)
 
@@ -314,6 +292,10 @@ RS 312.0; FF2007 6583
 
 6
 
+5
+
+Le Conseil-exécutif désigne une commission de la protection des animaux et
+une commission de l'expérimentation animale. Il en définit les tâches et l'organisation par voie d'ordonnance.
 Art. 14 *
 Promotion de la qualité du lait
 1
@@ -334,8 +316,7 @@ proche de la nature et respectueuse de l'écologie spécifique du lieu.
 Art. 17
 Viticulture
 1
-Le canton encourage la viticulture, en particulier la production de vins de
-qualité.
+Le canton encourage la viticulture, en particulier la production de vins de qualité.
 2
 
 La viticulture est régie par la législation spéciale.
@@ -360,20 +341,19 @@ Protection de l'air et des eaux
 1
 Le canton peut prendre ou soutenir des mesures propres à réduire la pollution
 de l'air et des eaux due aux émissions de l'agriculture.
-2
-
-Il peut prendre des mesures propres à favoriser l'entreposage et l'emploi des
-engrais de ferme selon des méthodes respectueuses de l'environnement.
 
 7
 
 910.1
 
+2
+
+Il peut prendre des mesures propres à favoriser l'entreposage et l'emploi des
+engrais de ferme selon des méthodes respectueuses de l'environnement.
 Art. 20
 Méthodes d'exploitation proches des processus naturels
 1
-Le canton encourage les méthodes d'exploitation proches des processus
-naturels, telles que la production intégrée et la culture biologique.
+Le canton encourage les méthodes d'exploitation proches des processus naturels, telles que la production intégrée et la culture biologique.
 Art. 21
 Compensation écologique
 1
@@ -398,40 +378,34 @@ l'environnement.
 Art. 23
 Abandon à la friche
 1
-Le canton peut encourager les mesures propres à combattre les
-conséquences indésirables d'un abandon des terrains agricoles à la friche et
-l'envahissement des terrains par la forêt.
+Le canton peut encourager les mesures propres à combattre les conséquences indésirables d'un abandon des terrains agricoles à la friche et l'envahissement des terrains par la forêt.
 2
 
-Dans les régions de montagne et les zones préalpines des collines, il peut
-notamment encourager l'exploitation des prairies en pente et en forte pente et
+Dans les régions de montagne et les zones préalpines des collines, il peut notamment encourager l'exploitation des prairies en pente et en forte pente et
 l'estivage de gros et de petit bétail conformément aux bases de la production.
 Art. 24
 Combinaison des sources de revenu
 1
-Dans les régions de montagne et dans la zone préalpine des collines, le
-canton encourage les combinaisons d'activités lucratives.
+Dans les régions de montagne et dans la zone préalpine des collines, le canton encourage les combinaisons d'activités lucratives.
 2
 
 Il encourage notamment la formation agricole des personnes qui exercent
 une activité agricole à titre accessoire.
-Art. 25
-Dommages dus à des événements naturels
-1
-Le canton peut soutenir les mesures prises après un phénomène naturel
-destructeur pour réparer les dommages qui ne peuvent être couverts par une
-assurance des dommages dus à des événements naturels.
 
 910.1
 
 8
 
+Art. 25
+Dommages dus à des événements naturels
+1
+Le canton peut soutenir les mesures prises après un phénomène naturel destructeur pour réparer les dommages qui ne peuvent être couverts par une assurance des dommages dus à des événements naturels.
+
 4 Vulgarisation *
 Art. 26
 Principe
 1
-Le canton assure la vulgarisation dans l’agriculture et l’économie familiale
-rurale. *
+Le canton assure la vulgarisation dans l’agriculture et l’économie familiale rurale. *
 2
 
 …*
@@ -442,8 +416,7 @@ Il entretient à cet effet des centres de formation appropriés.
 
 4
 
-Le Conseil-exécutif a la compétence de décider la fermeture de centres
-existants.
+Le Conseil-exécutif a la compétence de décider la fermeture de centres existants.
 Art. 27 *
 Mandat des centres
 1
@@ -464,33 +437,28 @@ Art. 29
 Coopération
 1
 Le Conseil-exécutif est habilité à conclure avec d’autres cantons, institutions
-ou organisations des accords pour la vulgarisation dans le domaine de
-l’agriculture, et à contracter les obligations de subventionnement qui
-s’ensuivent. *
+ou organisations des accords pour la vulgarisation dans le domaine de l’agriculture, et à contracter les obligations de subventionnement qui s’ensuivent. *
 2
 
 Il peut déléguer cette compétence à la Direction de l'économie publique par
 voie d'ordonnance.
 3
 
-Les compétences ordinaires en matière d'autorisation de dépenses sont
-réservées en ce qui concerne la participation à des projets de construction.
-
-4a … *
-Art. 29a * Taxes *
-1
-Les centres gérés par le canton prélèvent des taxes pour la vulgarisation
-qu’ils assurent dans le domaine de l’agriculture et de l’économie familiale
-rurale.
-2
-
-Les coûts de la documentation de cours et du matériel sont à la charge des
-participants et des participantes.
+Les compétences ordinaires en matière d'autorisation de dépenses sont réservées en ce qui concerne la participation à des projets de construction.
 
 9
 
 910.1
 
+4a … *
+Art. 29a * Taxes *
+1
+Les centres gérés par le canton prélèvent des taxes pour la vulgarisation
+qu’ils assurent dans le domaine de l’agriculture et de l’économie familiale rurale.
+2
+
+Les coûts de la documentation de cours et du matériel sont à la charge des
+participants et des participantes.
 Art. 29b *
 
 …*
@@ -510,33 +478,30 @@ Encouragement
 Le canton encourage les améliorations structurelles.
 2
 
-Dans le cadre de mesures d'encouragement ciblées, il soutient les
-exploitations procurant un revenu complet ou un revenu d'appoint. Dans les
-zones de montagne et la zone préalpine des collines, il peut soutenir
-également les exploitations procurant un revenu accessoire.
+Dans le cadre de mesures d'encouragement ciblées, il soutient les exploitations procurant un revenu complet ou un revenu d'appoint. Dans les zones de
+montagne et la zone préalpine des collines, il peut soutenir également les exploitations procurant un revenu accessoire.
 3
 
-L'encouragement peut prendre la forme de subventions ou de prêts sans
-intérêts ou consentis à des taux favorables.
+L'encouragement peut prendre la forme de subventions ou de prêts sans intérêts ou consentis à des taux favorables.
 Art. 31
 Conditions
 1
-Les mesures prises pour l'amélioration des structures doivent servir les
-intérêts généraux de l'économie.
+Les mesures prises pour l'amélioration des structures doivent servir les intérêts généraux de l'économie.
 2
 
 Elles doivent tenir compte dans une mesure appropriée des impératifs de la
-protection de la nature, des eaux, des animaux, de l'environnement, du
-paysage et des sites.
+protection de la nature, des eaux, des animaux, de l'environnement, du paysage et des sites.
 3
 
-Elles doivent être ajustées à la planification générale, en particulier à
-l'aménagement du territoire.
+Elles doivent être ajustées à la planification générale, en particulier à l'aménagement du territoire.
 4
 
-Toute décision sur l'encouragement de projets d'amélioration foncière doit
-tenir compte de la disponibilité de crédits suffisants permettant de réaliser le
-projet en temps utile.
+Toute décision sur l'encouragement de projets d'amélioration foncière doit tenir compte de la disponibilité de crédits suffisants permettant de réaliser le projet en temps utile.
+
+910.1
+
+10
+
 Art. 32
 
 Définitions
@@ -546,27 +511,19 @@ Sont réputés améliorations structurelles
 a
 b
 c
-
-les améliorations foncières,
-les autres mesures prises en collectivité pour réduire les coûts de
-production,
-les travaux entrepris pour construire ou améliorer les bâtiments agricoles
-non industriels et
-
-910.1
 d
 
-10
-
+les améliorations foncières,
+les autres mesures prises en collectivité pour réduire les coûts de production,
+les travaux entrepris pour construire ou améliorer les bâtiments agricoles
+non industriels et
 les mesures permettant de faciliter l'acquisition d'une exploitation agricole
-après un affermage de longue durée ou de débuter une activité
-professionnelle dans l'agriculture.
+après un affermage de longue durée ou de débuter une activité professionnelle dans l'agriculture.
 
 Art. 33
 2. Améliorations foncières
 1
-Les améliorations foncières agricoles sont des mesures ou des ouvrages
-destinés à
+Les améliorations foncières agricoles sont des mesures ou des ouvrages destinés à
 a
 b
 c
@@ -581,26 +538,24 @@ augmenter la valeur écologique des paysages,
 permettre l'utilisation économique de terres affermées ou
 maintenir l'occupation décentralisée du territoire.
 2
-Sont réputées améliorations foncières également les mesures devant
-permettre d'effectuer en commun des travaux d'entretien ou des travaux
-similaires.
+Sont réputées améliorations foncières également les mesures devant permettre d'effectuer en commun des travaux d'entretien ou des travaux similaires.
 3
 
-La procédure à suivre lors d'une amélioration foncière est régie par la
-législation spéciale.
+La procédure à suivre lors d'une amélioration foncière est régie par la législation spéciale.
 
 6 Mesures sociales
 Art. 34
 Aides aux exploitations paysannes
 1
-Le canton peut prendre ses propres mesures d'aides aux exploitations
-paysannes pour compléter la mesure d'accompagnement sociale de la
-Confédération.
+Le canton peut prendre ses propres mesures d'aides aux exploitations paysannes pour compléter la mesure d'accompagnement sociale de la Confédération.
 Art. 35
 Sécurité sociale
 1
-Le canton peut prendre des mesures pour garantir la sécurité sociale des
-personnes travaillant dans l'agriculture.
+Le canton peut prendre des mesures pour garantir la sécurité sociale des personnes travaillant dans l'agriculture.
+
+11
+
+910.1
 
 7 Subventions cantonales
 Art. 36
@@ -610,49 +565,37 @@ Le canton peut fournir des aides financières dans tous les domaines désignés
 par la présente loi comme étant dignes d'encouragement ou de soutien, ou
 dans lesquels la loi confère au canton le droit ou l'obligation de prendre des
 mesures.
-
-11
-
-910.1
-
 2
 
-Les aides financières sont versées aux exploitants et exploitantes, aux
-détenteurs et détentrices d'animaux, aux communes ou aux organes
-responsables de projets innovateurs et de projets d'améliorations foncières.
+Les aides financières sont versées aux exploitants et exploitantes, aux détenteurs et détentrices d'animaux, aux communes ou aux organes responsables
+de projets innovateurs et de projets d'améliorations foncières.
 3
 
 Elles peuvent également être allouées par contrat de droit public. En cas de
-différends découlant du contrat, le service compétent de la Direction de
-l’économie publique rend une décision susceptible de recours. *
+différends découlant du contrat, le service compétent de la Direction de l’économie publique rend une décision susceptible de recours. *
 Art. 37
 Indemnités
 1
 Le canton peut par le versement d'indemnités compenser totalement ou en
-partie les dépenses des tiers dont les services ont été requis en vertu des
-dispositions d'une ordonnance ou d'un contrat de prestation.
+partie les dépenses des tiers dont les services ont été requis en vertu des dispositions d'une ordonnance ou d'un contrat de prestation.
 Art. 38
 
 Cadre
 1. Aides financières
 1
-Sous réserve des alinéas 3 et 4, les aides financières sont calculées en
-proportion de la surface exploitée, de l'importance de l'objet en soi, du nombre
-de têtes de bétail par exploitation agricole ou par membre de la famille.
+Sous réserve des alinéas 3 et 4, les aides financières sont calculées en proportion de la surface exploitée, de l'importance de l'objet en soi, du nombre de
+têtes de bétail par exploitation agricole ou par membre de la famille.
 2
 
 Sous réserve des alinéas 3 et 4, ces aides ajoutées à d'autres subventions ne
-doivent pas dépasser le montant équivalant aux pertes économiques, aux
-difficultés, aux travaux ou aux frais supplémentaires encourus en rapport avec
-la mise en œuvre de mesures susceptibles d'être subventionnées.
+doivent pas dépasser le montant équivalant aux pertes économiques, aux difficultés, aux travaux ou aux frais supplémentaires encourus en rapport avec la
+mise en œuvre de mesures susceptibles d'être subventionnées.
 3
 
 La subvention ordinaire versée pour l’amélioration des structures ne dépasse
 pas 40 pour cent des frais liés à la réalisation ou 80 pour cent de ces frais dans
 le cadre de la mise en œuvre de conventions-programmes passées avec la
-Confédération. Des subventions plus élevées peuvent être versées si la
-Confédération verse des contributions supplémentaires ainsi que dans les cas
-de rigueur. *
+Confédération. Des subventions plus élevées peuvent être versées si la Confédération verse des contributions supplémentaires ainsi que dans les cas de rigueur. *
 4
 
 Les subventions destinées au lancement de produits innovants ne dépassent
@@ -661,20 +604,17 @@ pas 50 pour cent des frais déterminants.
 
 Le délai de remboursement d'un emprunt est de 20 ans au maximum.
 
-Art. 39
-2. Indemnités
-1
-Le montant de l'indemnité est calculé en fonction des frais résultant d'une
-réalisation réglementaire et efficace de la prestation.
-2
-
-Les avantages liés à une délégation des tâches sont déduits selon des
-critères appropriés.
-
 910.1
 
 12
 
+Art. 39
+2. Indemnités
+1
+Le montant de l'indemnité est calculé en fonction des frais résultant d'une réalisation réglementaire et efficace de la prestation.
+2
+
+Les avantages liés à une délégation des tâches sont déduits selon des critères appropriés.
 Art. 40
 Dispositions particulières relatives aux prêts
 1
@@ -686,8 +626,7 @@ aux exploitations paysannes.
 
 Le montant de ces prêts ne doit pas dépasser par année dix pour cent des
 subventions accordées par l'Office de l'agriculture et au total 60 pour cent de la
-moyenne des sommes budgétées les dix dernières années à compter du
-premier versement.
+moyenne des sommes budgétées les dix dernières années à compter du premier versement.
 3
 
 Le canton prend en charge les pertes encourues sur ces prêts.
@@ -706,8 +645,7 @@ proches des processus naturels.
 Art. 42
 Obligation de rembourser
 1
-Les dispositions de la loi sur les subventions cantonales s'appliquent à
-l'obligation de rembourser.
+Les dispositions de la loi sur les subventions cantonales s'appliquent à l'obligation de rembourser.
 2
 
 Si la législation fédérale prévoit une obligation de rembourser plus étendue,
@@ -715,14 +653,7 @@ elle est appliquée par analogie aux subventions du canton.
 3
 
 Il existe, en faveur du canton et de la commune, une hypothèque légale au
-sens des articles 109, lettre f et 109a, lettre f de la loi du 28 mai 1911 sur
-l’introduction du Code civil suisse (LiCCS) 1) pour garantir le remboursement
-des subventions versées pour les améliorations structurelles. *
-4
-
-Si le fait entraînant l'obligation de rembourser se produit dans le cours d'un
-processus d'amélioration structurelle, il est possible de renoncer totalement ou
-en partie au remboursement.
+sens des articles 109, lettre f et 109a, lettre f de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)1) pour garantir le remboursement des subventions versées pour les améliorations structurelles. *
 
 1)
 
@@ -731,6 +662,12 @@ RSB 211.1
 13
 
 910.1
+
+4
+
+Si le fait entraînant l'obligation de rembourser se produit dans le cours d'un
+processus d'amélioration structurelle, il est possible de renoncer totalement ou
+en partie au remboursement.
 
 8 Exécution
 Art. 43
@@ -747,9 +684,7 @@ prendre part à la saisie et au contrôle des données nécessaires au versement
 des paiements directs.
 2
 
-Il peut par voie d'ordonnance obliger les autorités du canton et des
-communes à fournir gratuitement les informations et données nécessaires à
-l'exécution.
+Il peut par voie d'ordonnance obliger les autorités du canton et des communes à fournir gratuitement les informations et données nécessaires à l'exé cution.
 Art. 45
 Concours de tiers
 1
@@ -758,8 +693,7 @@ des tâches d'exécution du domaine de la législation agricole.
 2
 
 Il peut confier à la Fondation bernoise de crédit agricole (CAB) la mise en
-œuvre des mesures d'améliorations structurelles et de la mesure
-d'accompagnement sociale.
+œuvre des mesures d'améliorations structurelles et de la mesure d'accompagnement sociale.
 3
 
 La Direction de l'économie publique peut, dans le cadre de l'exécution de la
@@ -776,27 +710,24 @@ Art. 47
 Recours
 1
 Les décisions et décisions sur opposition fondées sur la législation agricole
-peuvent être contestées par voie de recours auprès de la Direction de
-l'économie publique.
-2
-
-L'exclusion des voies de droit au sens de l'article 48 et les compétences
-d'autres instances de la législation spéciale sont réservées.
+peuvent être contestées par voie de recours auprès de la Direction de l'économie publique.
 
 910.1
 
 14
 
+2
+
+L'exclusion des voies de droit au sens de l'article 48 et les compétences
+d'autres instances de la législation spéciale sont réservées.
 3
 
-Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction
-administratives (LPJA)1) est applicable. *
+Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1) est applicable. *
 Art. 48
 Exceptions
 1
 L'organe compétent en matière financière statue en dernier ressort sur l'octroi
-et le montant des subventions non remboursables versées aux projets
-d'améliorations foncières.
+et le montant des subventions non remboursables versées aux projets d'amé liorations foncières.
 
 10 Dispositions pénales
 Art. 49 *
@@ -816,14 +747,11 @@ l'obligation de verser les redevances prescrites.
 La tentative et la complicité sont punissables.
 3
 
-Les dispositions du présent article s'appliquent uniquement si la poursuite
-pénale de l'acte punissable n'est pas prévue dans d'autres dispositions légales.
+Les dispositions du présent article s'appliquent uniquement si la poursuite pénale de l'acte punissable n'est pas prévue dans d'autres dispositions légales.
 Art. 50
 Responsabilité des sociétés commerciales
 1
-Si l'infraction a été commise dans la gestion d'une personne morale, d'une
-société en nom collectif ou d'une société en commandite, celle-ci répond
-solidairement de l'amende, des gains à confisquer et des frais.
+Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou d'une société en commandite, celle-ci répond solidairement de l'amende, des gains à confisquer et des frais.
 2
 
 Elle peut exercer les droits de partie en procédure pénale.
@@ -832,8 +760,7 @@ Elle peut exercer les droits de partie en procédure pénale.
 Art. 51
 Dispositions d'exécution et droit complémentaire
 1
-Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la
-présente loi.
+Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
 
 1)
 
@@ -868,8 +795,7 @@ Les avoirs restants du Fonds des améliorations foncières sont affectés aux
 mesures prévues par l'article 32.
 2
 
-Les avoirs restants du Fonds des dommages causés par les éléments
-naturels sont affectés aux mesures prévues par l'article 25.
+Les avoirs restants du Fonds des dommages causés par les éléments naturels sont affectés aux mesures prévues par l'article 25.
 3
 
 Le Conseil-exécutif peut décider la dissolution des fonds.
@@ -883,9 +809,7 @@ plus soumise au régime de l'approbation obligatoire, sous réserve du 2e aliné
 2
 
 Les caisses existantes peuvent reprendre d'autres caisses ou fusionner avec
-elles. Les caisses ainsi modifiées sont également considérées comme des
-corporations de droit public. L'approbation des statuts par la Direction de
-l'économie publique leur confère la qualité de personne morale.
+elles. Les caisses ainsi modifiées sont également considérées comme des corporations de droit public. L'approbation des statuts par la Direction de l'économie publique leur confère la qualité de personne morale.
 3
 
 Le Conseil-exécutif règle par voie d'ordonnance les détails de droit transitoire,
@@ -907,10 +831,8 @@ après la décision de dissolution, sous réserve du 3e alinéa.
 
 3
 
-La Direction de l'économie publique peut dans les dix ans qui suivent la
-décision de dissolution d'une caisse d'assurance du bétail en attribuer les
-avoirs à une organisation d'entraide des paysans qui se charge des activités
-qui recouvrent les tâches de la caisse dissoute.
+La Direction de l'économie publique peut dans les dix ans qui suivent la décision de dissolution d'une caisse d'assurance du bétail en attribuer les avoirs à
+une organisation d'entraide des paysans qui se charge des activités qui recouvrent les tâches de la caisse dissoute.
 Art. 55
 Modification d'actes législatifs
 1
@@ -937,9 +859,7 @@ Les actes législatifs suivants sont abrogés:
 
 loi du 25 septembre 1960 portant introduction de la loi sur l'agriculture,
 loi du 27 août 1981 instituant des contributions à l'exploitation,
-loi du 8 décembre 1963 portant introduction de la loi fédérale sur les
-crédits d'investissements dans l'agriculture et l'aide aux exploitations
-paysannes,
+loi du 8 décembre 1963 portant introduction de la loi fédérale sur les cré dits d'investissements dans l'agriculture et l'aide aux exploitations paysannes,
 loi du 20 janvier 1994 sur la Caisse des épizooties,
 loi du 5 février 1974 sur l'assurance du bétail,
 décret du 7 novembre 1974 concernant le Fonds des dommages causés
@@ -947,10 +867,8 @@ par les éléments,
 décret du 14 septembre 1989 sur l'octroi de contributions en faveur de la
 conversion d'exploitations agricoles à l'agriculture biologique,
 décret du 8 février 1982 concernant les subventions cantonales destinées
-à la propagation des races reconnues de chevaux, bovins et de menu
-bétail,
-arrêté du Grand Conseil du 14 septembre 1942 portant création d'une
-fondation «Aide aux paysans bernois».
+à la propagation des races reconnues de chevaux, bovins et de menu bétail,
+arrêté du Grand Conseil du 14 septembre 1942 portant création d'une fondation «Aide aux paysans bernois».
 
 Art. 57
 Entrée en vigueur
@@ -1015,9 +933,9 @@ Décision
 23.11.2011
 23.11.2011
 23.11.2011
+22.03.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.08.2001
 01.08.2001
@@ -1050,6 +968,7 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2018
 
 Elément
 
@@ -1089,6 +1008,7 @@ Art. 12 al. 3
 Art. 14
 Art. 36 al. 3
 Art. 38 al. 3
+Art. 11 al. 2, b
 
 première version
 titre modifié
@@ -1121,6 +1041,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 
 97-126
@@ -1155,6 +1076,7 @@ modifié
 12-29
 12-29
 12-29
+17-049
 
 19
 
@@ -1167,6 +1089,7 @@ Décision
 
 Texte législatif
 Art. 4 al. 1
+Art. 11 al. 2, b
 Art. 12 al. 1, b
 Art. 12 al. 2, b
 Art. 12 al. 2, c
@@ -1200,6 +1123,7 @@ Art. 51 al. 2, c
 
 16.06.1997
 14.06.2005
+22.03.2017
 23.11.2011
 23.11.2011
 23.11.2011
@@ -1231,10 +1155,10 @@ Art. 51 al. 2, c
 14.06.2005
 14.06.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.01.2006
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1273,6 +1197,7 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1305,6 +1230,7 @@ abrogé
 
 97-126
 05-142
+17-049
 12-29
 12-29
 12-29
