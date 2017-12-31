@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "211.1"
 title: "Loi concernant l'introduction du code civil suisse"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/62042/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/62045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11724"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'introduction du code civil suisse (LI-CC)1)
 
 Etat au
 er
-1 janvier 2017
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -274,7 +274,7 @@ cas de crise et la procédure sont régis par la loi sur la police neuchâtelois
 (art. 28b al. 4 CC)
 26)
 
-(LPol), du 20 février 2007 .
+(LPol), du 4 novembre 2014 .
 
 Art. 1427) La Banque cantonale neuchâteloise est l'autorité compétente pour
 recevoir les consignations (art. 851 CC).
@@ -308,7 +308,7 @@ par insertion dans la Feuille officielle du canton.
 Sont exceptées les publications relatives au pouvoir de représentation de
 l'union conjugale (art. 174) et les sommations faites par les prêteurs sur gages
 à leurs débiteurs (art. 910), pour lesquelles l'insertion dans une feuille publique
-de la localité ou du district est suffisante.
+de la localité est suffisante.
 24)
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
@@ -326,8 +326,10 @@ Teneur selon L du 29 octobre 1951 et L du 13 mars 1978 (RLN VI 870)
 30)
 Teneur selon du 27 février 1973 (RLN V 303)
 31)
-Teneur selon L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205) et L du 17
-novembre 1999 (FO 1999 N° 92)
+Teneur selon L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205), L du 17
+er
+novembre 1999 (FO 1999 N° 92) et L du 21 février 2017 (FO 2017 N° 16) avec effet au 1
+janvier 2018
 25)
 
 4
