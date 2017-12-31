@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/503"
 title: "Verordnung vom 12. September 2014 über die Massnahmen für die Beteiligung der Schweiz an den Rahmenprogrammen der Europäischen Union im Bereich Forschung und Innovation (FRPBV)"
 short: "FRPBV"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/503/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-503-20171201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/503/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-503-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 an den Rahmenprogrammen der Europäischen Union
 im Bereich Forschung und Innovation
 (FRPBV)
-vom 12. September 2014 (Stand am 1. Dezember 2017)
+vom 12. September 2014 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29 Absatz 2 und 56 des Bundesgesetzes vom
@@ -33,8 +33,7 @@ Gegenstand und Geltungsbereich
 a.
 
 den Forschungsrahmenprogrammen der Europäischen Union (EU); die Forschungsrahmenprogramme umfassen:
-1. das Rahmenprogramm der Europäischen Union für Forschung und
-Innovation,
+1. das Rahmenprogramm der Europäischen Union für Forschung und Innovation,
 2. das Rahmenprogramm der Europäischen Atomgemeinschaft für Forschungs- und Ausbildungsmassnahmen (Euratom-Programm);
 
 b.
@@ -61,6 +60,7 @@ als Drittstaat oder nicht vollständig assoziierter Staat.
 
 die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite.
 4 Für die Beteiligung der Schweiz an Aktivitäten ausserhalb des Geltungsbereichs
+
 dieser Verordnung, die jedoch Mittel zur Deckung der Koordinations- und Admi-
 
 AS 2014 2979
@@ -122,7 +122,6 @@ Informations- und Beratungstätigkeiten nicht selbst ausübt.
 jährlichen Höchstbetrag im Rahmen der verfügbaren Mittel fest. Dabei berücksichtigt es die in Zusammenhang mit der Informations- und Beratungstätigkeit stehenden
 Personal-, Infrastruktur- und Sachkosten, einschliesslich Spesen, sowie andere
 Mittelzuflüsse der öffentlichen Hand oder Dritter.
-
 3 Beiträge
 
 werden jeweils für höchstens vier Jahre gewährt. Eine oder mehrere
@@ -154,9 +153,8 @@ in Gremien und Institutionen der Europäischen Union oder von deren Mitgliedstaa
 b.
 
 bei geplanten oder bestehenden Schweizer Beteiligungen in Programmen,
-Initiativen, Projekten sowie weiteren Strukturen, namentlich in gemeinsamen Unternehmungen gemäss Artikel 185 oder 187 des Vertrags zur
-Arbeitsweise der Europäischen Union in der Fassung vom 1. Dezember
-20093 oder im Rahmen des Euratom-Programms.
+Initiativen, Projekten sowie weiteren Strukturen, namentlich in gemeinsamen Unternehmungen gemäss Artikel 185 oder 187 des Vertrags zur Arbeitsweise der Europäischen Union in der Fassung vom 1. Dezember 20093
+oder im Rahmen des Euratom-Programms.
 
 Art. 5
 
@@ -189,6 +187,7 @@ Unternehmen sind Unternehmen, die nicht oder zu weniger als
 25 Prozent des Kapitals oder der Stimmrechte direkt oder indirekt von anderen
 Unternehmen oder öffentlichen Stellen oder Körperschaften des öffentlichen Rechts
 einzeln oder gemeinsam kontrolliert werden.
+
 3 KMU sind Unternehmen mit höchstens 249 Vollzeitstellen und einem Jahresum-
 
 satz von höchstens 77,5 Millionen Franken oder einer Jahresbilanzsumme von
@@ -210,9 +209,12 @@ Förderung der Forschung und Innovation
 
 Beiträge zur Beteiligung an Initiativen, Programmen und Projekten
 
-1 Das SBFI kann zur Beteiligung an Initiativen, Programmen und Projekten gemäss
+1 Das SBFI und im Rahmen von Artikel 3 Absatz 3 des Innosuisse-Gesetzes vom
 
-Artikel 1 Absatz 1 Buchstaben b und c oder zu deren Vorbereitung Beiträge entrichten an:
+17. Juni 20164 (SAFIG) die Schweizerische Agentur für Innovationsförderung
+(Innosuisse) können zur Beteiligung an Initiativen, Programmen und Projekten
+gemäss Artikel 1 Absatz 1 Buchstaben b und c oder zu deren Vorbereitung Beiträge
+entrichten an:5
 a.
 
 Hochschulforschungsstätten, nichtkommerzielle Forschungsstätten ausserhalb des Hochschulbereichs und weitere nichtkommerzielle Institutionen;
@@ -235,11 +237,8 @@ staatliche Beiträge an die Teilnehmerinnen und Teilnehmer voraussetzen.
 
 3 Die Beiträge werden für die folgenden Kosten ausgerichtet:
 
-a.
-
-Personalkosten unter Verwendung der effektiven Lohnansätze bis zu den
-Maximalansätzen der Kommission für Technologie und Innovation (KTI);
-
+a.6 Personalkosten unter Verwendung der effektiven Lohnansätze bis zu den
+Höchstbeträgen der Innosuisse;
 b.
 
 weitere Kosten, die nachweislich für die Vorbereitung oder Durchführung der
@@ -247,38 +246,56 @@ Forschung und Innovation im Rahmen der Schweizer Teilnahme entstehen.
 
 4 Die Beiträge werden durch Verfügungen oder im Rahmen von Verträgen gewährt.
 
-Art. 7
+Art. 77
 
 Überprüfung, Evaluation und Berichterstattung
 
-1 Das SBFI überprüft die Verwendung der von ihm gewährten Beiträge.
-2 Es sorgt dafür, dass die Schweizer Beteiligung an den Aktivitäten nach Artikel 1
+1 Das SBFI und die Innosuisse überprüfen die Verwendung der von ihnen gewährten
+
+Beiträge.
+2 Sie sorgen dafür, dass die Schweizer Beteiligung an den Aktivitäten nach Artikel 1
 
 Absatz 1 evaluiert wird.
-3 Es erstattet dem Bundesrat periodisch Bericht.
+3 Sie erstatten dem Bundesrat periodisch Bericht.
+
+4
+5
+6
+7
+
+4
+
+SR 420.2
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+
+Massnahmen für die Beteiligung der Schweiz
+an den Rahmenprogrammen der EU im Bereich Forschung und Innovation. V
+
+420.126
 
 3. Kapitel:
 Massnahmen im Rahmen der Beteiligung der Schweiz als Drittstaat
 oder als nicht vollständig assoziierter Staat
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 8
+Art. 88
 
 Beiträge zur projektweisen Beteiligung
 
-Das SBFI kann Beiträge zur projektweisen Beteiligung an den Aktivitäten nach
-Artikel 1 Absatz 1 gewähren, soweit die Schweiz als Drittstaat oder als nicht vollständig assoziierter Staat von der EU zur Teilnahme zugelassen ist.
+Das SBFI und im Rahmen von Artikel 3 Absatz 3 SAFIG9 die Innosuisse können
+Beiträge zur projektweisen Beteiligung an den Aktivitäten nach Artikel 1 Absatz 1
+gewähren, soweit die Schweiz als Drittstaat oder als nicht vollständig assoziierter
+Staat von der EU zur Teilnahme zugelassen ist.
 Art. 9
 
 Übrige Massnahmen
 
 Für die Massnahmen nach Artikel 2 Buchstaben a, b und e gelten die Artikel 3, 4
 und 7.
-4
-
-Massnahmen für die Beteiligung der Schweiz
-an den Rahmenprogrammen der EU im Bereich Forschung und Innovation. V
-
-420.126
 
 2. Abschnitt:
 Beiträge zur Teilnahme der Schweiz an Projekten im Rahmen
@@ -287,24 +304,25 @@ Art. 10
 
 Beitragsarten und Beitragsvoraussetzungen
 
-1 Das SBFI kann auf Gesuch hin Hochschulforschungsstätten, nichtkommerziellen
+1 Das SBFI und im Rahmen von Artikel 3 Absatz 3 SAFIG10 die Innosuisse können
 
-Forschungsstätten ausserhalb des Hochschulbereichs, weiteren nichtkommerziellen
-Institutionen und Unternehmen mit Sitz in der Schweiz Beiträge gewähren:
-a.
-
-zur Ausarbeitung von Projektvorschlägen;
-
-b.
-
-zur Unterstützung von Projekten.
-
+auf Gesuch hin Hochschulforschungsstätten, nichtkommerziellen Forschungsstätten
+ausserhalb des Hochschulbereichs, weiteren nichtkommerziellen Institutionen und
+Unternehmen mit Sitz in der Schweiz Beiträge gewähren zur Unterstützung von
+Projekten. Das SBFI kann auch Beiträge zur Ausarbeitung von Projektvorschlägen
+gewähren.11
 2 Beiträge zur Ausarbeitung von Projektvorschlägen richten sich nach Artikel 5.
 3 Beiträge
 
 zur Unterstützung von Projekten können gewährt werden, wenn die
 
 Projekte:
+
+8
+9
+10
+11
+
 a.
 
 im Rahmen von Verträgen zwischen den Gesuchstellerinnen und Gesuchstellern und der Europäischen Kommission oder der von der Europäischen
@@ -314,11 +332,23 @@ b.
 
 nicht ausnahmsweise aus den Forschungsrahmenprogrammen der EU finanziert werden.
 
-3bis Für Projekte, die von der Europäischen Kommission oder einer von der Europäi-
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+SR 420.2
+SR 420.2
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
 
-schen Kommission dafür beauftragten Fördereinrichtung positiv beurteilt wurden,
+5
+
+420.126
+
+Förderung der Forschung und Innovation
+
+3bis Für Projekte, die von der Europäischen Kommission oder einer von der Europäischen Kommission dafür beauftragten Fördereinrichtung positiv beurteilt wurden,
 können Beiträge auch ohne Vertrag nach Absatz 3 Buchstabe a gewährt werden,
 wenn:
+
 a.
 
 nach der positiven Beurteilung der Status der Schweiz von assoziiertem oder
@@ -328,14 +358,11 @@ kommt; oder
 
 b.
 
-der Vertrag nach Absatz 3 Buchstabe a seine Gültigkeit verliert, weil während der Teilnahme der Schweiz als Drittstaat ein laufendes Projekt aus einem EU-Mitgliedstaat oder einem assoziierten Staat an eine Schweizer Institution transferiert wird.4
+der Vertrag nach Absatz 3 Buchstabe a seine Gültigkeit verliert, weil während der Teilnahme der Schweiz als Drittstaat ein laufendes Projekt aus einem EU-Mitgliedstaat oder einem assoziierten Staat an eine Schweizer Institution transferiert wird.12
 
 4 Beiträge an Schweizer Projektpartner zur Unterstützung von Projekten können nur
 
 dann gewährt werden, wenn die effektiven Forschungskosten in der Schweiz anfallen. Vorbehalten bleiben Beiträge an Schweizer Projektpartner für Kosten:
-
-4
-
 a.
 
 im Rahmen von Unterverträgen für Arbeiten, die nicht in der Schweiz ausgeführt werden können; und
@@ -344,31 +371,19 @@ b.
 
 aus der Nutzung von Forschungsinfrastrukturen ausserhalb der Schweiz.
 
-Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Dez. 2017
-(AS 2017 6029).
-
-5
-
-420.126
 Art. 11
-
-Förderung der Forschung und Innovation
 
 Beitragsbemessung
 
 1 Die Höhe der Beiträge zur Ausarbeitung von Projektvorschlägen richtet sich nach
 
 Artikel 5 Absatz 4.
-
 2 Beiträge zur Unterstützung von Projekten können ausgerichtet werden für:
 
-a.
-
-Personalkosten unter Verwendung der üblichen Lohnansätze der Hochschulforschungsstätten und der nichtkommerziellen Forschungsstätten ausserhalb
+a.13 Personalkosten unter Verwendung der üblichen Lohnansätze der Hochschulforschungsstätten und der nichtkommerziellen Forschungsstätten ausserhalb
 des Hochschulbereichs; Letztere gelten auch für weitere nichtkommerzielle
 Institutionen; für Unternehmen gelten die üblichen Saläransätze bis zu den
-Maximalsätzen der KTI;
-
+Höchstbeträgen der Innosuisse;
 b.
 
 weitere Kosten, die nachweislich für die Durchführung der Forschung und
@@ -386,9 +401,24 @@ Fördereinrichtung vorgesehenen Förderkosten für die Schweizer Projektteilnehm
 oder den Schweizer Projektteilnehmer unter Berücksichtigung namentlich:
 a.
 
+12
+13
+
+6
+
 des im Vertrag festgelegten Erstattungssatzes;
 
+Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Dez. 2017
+(AS 2017 6029).
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+
+Massnahmen für die Beteiligung der Schweiz
+an den Rahmenprogrammen der EU im Bereich Forschung und Innovation. V
+
 b.
+
+420.126
 
 einer allfälligen Kürzung des bei der Projekteingabe beantragten Beitrags
 aller Projektpartner durch die Europäische Kommission oder die von der Europäischen Kommission dafür beauftragte Fördereinrichtung.
@@ -412,31 +442,19 @@ d.
 
 Bevorzugung von Gesuchen von KMU gegenüber Gesuchen anderer Unternehmen.
 
-Art. 12
+Art. 1214
 
 Gesuchseingaben und Entscheid
 
 1 Jede Institution reicht über eine interne zentrale Stelle alle Gesuche für Projekte in
 
-ihrem Bereich beim SBFI ein.
+ihrem Bereich beim SBFI oder, wenn die Gesuche im Rahmen von Artikel 3 Absatz 3 SAFIG15 von der Innosuisse behandelt werden, bei der Innosuisse ein.
+2 Sie informiert das SBFI oder die Innosuisse laufend über alle bei der Europäischen
 
-2 Sie informiert das SBFI laufend über alle bei der Europäischen Kommission oder
-der zuständigen Fördereinrichtung eingereichten Projektvorschläge.
-3 Das SBFI kann Eingabefristen vorsehen. Es veröffentlicht diese auf seiner Web-
+Kommission oder der zuständigen Fördereinrichtung eingereichten Projektvorschläge.
+3 Das SBFI und die Innosuisse können Eingabefristen vorsehen. Sie veröffentlichen
 
-site5.
-
-5
-
-6
-
-www.sbfi.admin.ch
-
-Massnahmen für die Beteiligung der Schweiz
-an den Rahmenprogrammen der EU im Bereich Forschung und Innovation. V
-
-420.126
-
+diese auf ihren Websites16.
 4 Die Beiträge werden durch Verfügung oder im Rahmen von Verträgen gewährt.
 
 3. Abschnitt:
@@ -453,6 +471,21 @@ Forschungsstätten ausserhalb des Hochschulbereichs, weiteren nichtkommerziellen
 Institutionen und Unternehmen mit Sitz in der Schweiz gewährt werden, wenn ein
 Vertrag zwischen der gesuchstellenden Institution und der Trägerschaft der Aktivität
 vorliegt.
+14
+15
+16
+
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+SR 420.2
+www.sbfi.admin.ch; www.innosuisse.ch
+
+7
+
+420.126
+
+Förderung der Forschung und Innovation
+
 2 Beiträge zur Teilnahme an Aktivitäten, die keine Verträge nach Absatz 1 vorsehen,
 
 können auf Gesuch hin Hochschulforschungsstätten, nichtkommerziellen Forschungsstätten ausserhalb des Hochschulbereichs, weiteren nichtkommerziellen
@@ -476,20 +509,14 @@ a.
 
 dem Anteil, der bei einer Assoziierung der Schweiz an die Forschungsrahmenprogramme von der EU gewährt wird;
 
-b.
-
-dem Anteil, der bei einer Assoziierung der Schweiz an die Forschungsrahmenprogramme vom SBFI als Begleitmassnahme nach Artikel 6 gewährt
-wird.
-
+b.17 dem Anteil, der bei einer Assoziierung der Schweiz an die Forschungsrahmenprogramme vom SBFI oder von der Innosuisse als Begleitmassnahme
+nach Artikel 6 gewährt wird.
 2 Die Beitragsberechtigung für die Anteile nach Absatz 1 richtet sich nach Artikel 6
 
 Absatz 2.
+3 Beiträge für Aktivitäten, bei denen das SBFI oder die Innosuisse bei einer Asso-
 
-3 Beiträge für Aktivitäten, bei denen das SBFI bei einer Assoziierung Beiträge als
-
-Begleitmassnahmen gewährt, richten sich nach Artikel 6 Absatz 3. Beiträge für die
-übrigen Aktivitäten richten sich nach Artikel 11 Absatz 2.
-
+ziierung Beiträge als Begleitmassnahmen gewährt, richten sich nach Artikel 6 Absatz 3. Beiträge für die übrigen Aktivitäten richten sich nach Artikel 11 Absatz 2.18
 4 Der Anteil des Beitrags nach Absatz 1 Buchstabe a entspricht bei Aktivitäten, bei
 
 denen ein Vertrag zwischen der Trägerschaft einer Aktivität und der Schweiz vorliegt, höchstens dem Kostenanteil, der vertraglich festgelegt wurde. Bei den übrigen
@@ -497,13 +524,6 @@ Aktivitäten richtet sich der Anteil nach Artikel 11 Absatz 3.
 5 Übersteigen die eingereichten oder zu erwartenden Gesuche die verfügbaren Mit-
 
 tel, so gilt Artikel 11 Absatz 4.
-
-7
-
-420.126
-
-Förderung der Forschung und Innovation
-
 6 Die Beiträge werden durch Verfügung oder im Rahmen von Verträgen gewährt.
 
 Art. 15
@@ -512,6 +532,21 @@ Beiträge an Trägerschaften
 
 Das SBFI kann Trägerschaften von Aktivitäten nach Artikel 1 Absatz 1 Beiträge
 gewähren zur Deckung des Anteils der Schweiz an den Koordinations- und Administrativkosten, die bei einer Assoziierung der Schweiz an die Forschungsrahmenprogramme von der EU vergütet werden.
+
+17
+18
+
+8
+
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+Fassung gemäss Anhang Ziff. 4 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+
+Massnahmen für die Beteiligung der Schweiz
+an den Rahmenprogrammen der EU im Bereich Forschung und Innovation. V
+
+420.126
 
 4. Kapitel: Anwendbares Recht
 Art. 16
@@ -527,7 +562,7 @@ Art. 17
 in der Sache zuständige Departement ist befugt, für die Beteiligung der
 Schweiz in den Bereichen nach Artikel 1 Absatz 1 völkerrechtliche Verträge von
 beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19976 abzuschliessen.
+Verwaltungsorganisationsgesetzes vom 21. März 199719 abzuschliessen.
 
 2 Es kann diese Kompetenz einem Bundesamt übertragen.
 
@@ -536,7 +571,7 @@ Art. 18
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 29. November 20137 über die Begleitmassnahmen für die
+Die Verordnung vom 29. November 201320 über die Begleitmassnahmen für die
 Beteiligung der Schweiz an den Rahmenprogrammen der Europäischen Union im
 Bereich Forschung und Innovation wird aufgehoben.
 Art. 19
@@ -545,10 +580,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2014 in Kraft.
 
-6
-7
-
-8
+19
+20
 
 SR 172.010
 [AS 2013 4639, 2014 465]
+
+9
+
+420.126
+
+10
+
+Förderung der Forschung und Innovation
