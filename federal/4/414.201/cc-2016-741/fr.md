@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordonnance du 23 novembre 2016 relative à la loi sur l'encouragement et la coordination des hautes écoles (O-LEHE)"
 short: "O-LEHE"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et la coordination des hautes écoles
 414.201
 
 (O-LEHE)
-du 23 novembre 2016 (Etat le 1er janvier 2017)
+du 23 novembre 2016 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes
@@ -48,7 +48,7 @@ Art. 2
 Office compétent
 (art. 14, al. 4, LEHE)
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI) gère les
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) gère les
 affaires de la Conférence suisse des hautes écoles.
 
 Chapitre 2
@@ -80,7 +80,7 @@ Haute école
 proposition du DEFR.
 Art. 4
 
-Eléments de la demande
+Éléments de la demande
 (art. 45 LEHE)
 
 1 La demande doit renseigner sur:
@@ -100,8 +100,7 @@ les activités d’enseignement et de recherche de la haute école ou autre inst
 d.
 
 le besoin public auquel répondent les filières d’études proposées ainsi que la
-cohérence de leurs contenus ou des diplômes délivrés avec la politique
-publique de la formation.
+cohérence de leurs contenus ou des diplômes délivrés avec la politique publique de la formation.
 
 2 Les demandes des hautes écoles doivent montrer de plus qu’elles représentent un
 
@@ -166,8 +165,7 @@ Répartition de l’enveloppe financière annuelle
 (art. 51 LEHE)
 1 Les contributions fixes allouées aux institutions du domaine des hautes écoles
 
-visées à l’art. 53 LEHE et les fonds de cohésion prévus à l’art. 74 LEHE sont
-déduits de l’enveloppe financière annuelle destinée aux universités cantonales et aux
+visées à l’art. 53 LEHE et les fonds de cohésion prévus à l’art. 74 LEHE sont déduits de l’enveloppe financière annuelle destinée aux universités cantonales et aux
 hautes écoles spécialisées.
 2 Pour les universités, le solde est réparti comme suit:
 
@@ -271,8 +269,8 @@ répartition entre les universités
 1 Les contributions versées pour la recherche sont réparties entre les universités en
 
 fonction des fonds de projet que celles-ci obtiennent du Fonds national suisse (FNS),
-de l’Union européenne (UE), de la Commission pour la technologie et l’innovation
-(CTI) et d’autres fonds de tiers publics ou privés.
+de l’Union européenne (UE), de l’Agence suisse pour l’encouragement de
+l’innovation (Innosuisse)2 et d’autres fonds de tiers publics ou privés.
 2 La part de 30 % destinée à la recherche selon l’art. 7, al. 2, let. b, est répartie entre
 
 les universités comme suit:
@@ -282,7 +280,8 @@ a.
 
 b.
 
-8 % en fonction des fonds de projet de la CTI ou d’autres fonds de tiers publics ou privés.
+8 % en fonction des fonds de projet d’Innosuisse3 ou d’autres fonds de tiers
+publics ou privés.
 
 3 La part de 22 % allouée aux universités sur la base de l’acquisition de fonds de
 projet du FNS et de l’UE est répartie comme suit:
@@ -304,21 +303,31 @@ c.
 5,5 % selon l’activité de recherche: tous les projets développés par une université sont exprimés en mois-projet par unité de personnel scientifique
 (équivalent plein-temps), l’enveloppe à allouer étant répartie proportionnellement entre les universités; le calcul est effectué sur la base de la durée contractuelle de chaque projet.
 
-4 La part allouée aux universités sur la base de l’acquisition de fonds de projet de la
+4 La part allouée aux universités sur la base de l’acquisition de fonds de projet
 
-CTI et d’autres fonds de tiers publics ou privés est calculée sur la base de la somme
-des fonds de projet de la CTI et des fonds de tiers publics ou privés obtenus par une
-université. Cette somme est divisée par la somme des fonds de projets de la CTI et
-des fonds de tiers publics et privés obtenus par toutes les universités, l’enveloppe à
-allouer étant répartie proportionnellement entre les universités.
+d’Innosuisse et d’autres fonds de tiers publics ou privés est calculée sur la base de la
+2
+
+3
 
 4
 
+Nouvelle expression selon l’annexe ch. 3 de l’O du 15 nov. 2017 sur l’encouragement de
+la recherche et de l’innovation, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle expression selon l’annexe ch. 3 de l’O du 15 nov. 2017 sur l’encouragement de
+la recherche et de l’innovation, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a
+été tenu compte de cette mod. dans tout le texte.
+
 L sur l’encouragement et la coordination des hautes écoles. O
 
-Art. 11
-
 414.201
+
+somme des fonds de projet d’Innosuisse et des fonds de tiers publics ou privés
+obtenus par une université. Cette somme est divisée par la somme des fonds de
+projets d’Innosuisse et des fonds de tiers publics et privés obtenus par toutes les
+universités, l’enveloppe à allouer étant répartie proportionnellement entre les universités.
+Art. 11
 
 Contributions versées pour la recherche:
 répartition entre les hautes écoles spécialisées
@@ -328,16 +337,15 @@ les hautes écoles spécialisées comme suit:
 a.
 
 7,5 % selon les fonds de recherche: sont pris en compte les fonds de projet
-que les hautes écoles spécialisées obtiennent du FNS, de la CTI, de l’UE et
-d’autres fonds de tiers publics ou privés, les contributions étant allouées à
+que les hautes écoles spécialisées obtiennent du FNS, d’Innosuisse, de l’UE
+et d’autres fonds de tiers publics ou privés, les contributions étant allouées à
 chaque haute école spécialisée en fonction de sa part dans l’ensemble des
 fonds de tiers;
 
 b.
 
 7,5 % selon l’activité d’enseignement et de recherche appliquée et développement: seules les personnes dont l’activité dans ces domaines équivaut à un
-poste d’au moins 50 % sont prises en considération dans le calcul, pour
-autant qu’elles consacrent l’équivalent d’un poste d’au moins 20 % à l’enseignement et d’un poste d’au moins 20 % à la recherche appliquée et au développement.
+poste d’au moins 50 % sont prises en considération dans le calcul, pour autant qu’elles consacrent l’équivalent d’un poste d’au moins 20 % à l’enseignement et d’un poste d’au moins 20 % à la recherche appliquée et au développement.
 
 Section 2
 Contributions pour les autres institutions du domaine des hautes écoles
@@ -365,21 +373,18 @@ Détermination des contributions fixes
 
 ment effectives occasionnées par les tâches pour lesquelles le Conseil fédéral a
 reconnu l’institution comme ayant droit aux contributions.
-2 Pour le reste, les contributions fixes sont déterminées selon l’ordonnance du Con-
-
-seil des hautes écoles du 25 février 2016 relative à l’allocation de contributions fixes
-aux institutions du domaine des hautes écoles2.
-
-2
-
-RS 414.205.5
 
 5
 
 414.201
-Art. 14
 
 Haute école
+
+2 Pour le reste, les contributions fixes sont déterminées selon l’ordonnance du Con-
+
+seil des hautes écoles du 25 février 2016 relative à l’allocation de contributions fixes
+aux institutions du domaine des hautes écoles4.
+Art. 14
 
 Convention de prestations
 
@@ -404,7 +409,7 @@ Données à la base du calcul
 l’art. 7 se fonde sur des valeurs moyennes des deux années précédentes.
 2 Les hautes écoles et autres institutions du domaine des hautes écoles, l’Office
 
-fédéral de la statistique, le FNS et la CTI communiquent au SEFRI les données
+fédéral de la statistique, le FNS et Innosuisse communiquent au SEFRI les données
 requises pour le calcul des contributions de base.
 3 Le SEFRI convient avec les organismes mentionnés à l’al. 2 de la forme et de
 
@@ -425,6 +430,10 @@ Versement
 1 Les contributions de base sont versées pour l’année de contribution en cours.
 2 Elles sont versées en trois tranches:
 
+4
+
+6
+
 a.
 
 40 % du montant annuel calculé sur la base de la contribution de base de
@@ -435,7 +444,13 @@ b.
 40 % du montant annuel calculé sur la base de la contribution de base de
 l’année précédente est versé en milieu d’année;
 
+RS 414.205.5
+
+L sur l’encouragement et la coordination des hautes écoles. O
+
 c.
+
+414.201
 
 le reste est versé après entrée en force de la décision relative à la répartition
 des contributions de base, calculée sur la base des contributions de base de
@@ -443,15 +458,20 @@ l’année en cours.
 
 3 En cas de cessation de l’allocation de contributions de base, le canton qui aura été
 privé d’une contribution annuelle au sens de l’art. 14 de la loi du 8 octobre 1999 sur
-
-6
-
-L sur l’encouragement et la coordination des hautes écoles. O
-
-414.201
-
-l’aide aux universités3 et des dispositions d’exécution y relatives se verra verser une
+l’aide aux universités5 et des dispositions d’exécution y relatives se verra verser une
 dernière contribution selon lesdites dispositions, indexée sur le renchérissement.
+
+Section 46
+Adaptation des contributions de base en cas d’écart par rapport
+aux prévisions de renchérissement
+Art. 17a
+1 Si le renchérissement effectif s’écarte des prévisions de renchérissement faites par
+
+le Conseil des hautes écoles pour déterminer le montant total des coûts de référence,
+les contributions de base peuvent être adaptées lors de l’élaboration du budget.
+2 Les écarts des années précédentes de la période de financement en cours peuvent
+
+être pris en compte.
 
 Chapitre 4
 Section 1
@@ -472,6 +492,10 @@ Investissements donnant droit à une contribution
 1 Donnent droit à une contribution les dépenses consacrées à l’acquisition, la cons-
 
 truction ou la transformation de bâtiments, y compris leur équipement, qui bénéficient:
+
+5
+6
+
 a.
 
 à l’enseignement;
@@ -485,7 +509,16 @@ c.
 à l’administration des hautes écoles, dans la mesure où les constructions servent directement aux activités administratives des services généraux d’une
 haute école ou autre institution du domaine des hautes écoles;
 
+RO 2000 948
+Introduite par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2020
+(RO 2018 4913).
+
+7
+
+414.201
 d.
+
+Haute école
 
 directement aux services des hautes écoles destinés à la communication avec
 le public et au transfert du savoir, au séjour, à la prise de repas et de consommations ou à la vie sociale et aux activités sportives des membres des
@@ -510,16 +543,6 @@ figurent au budget de la collectivité responsable de la haute école, à celui 
 école ayant droit à une contribution ou à celui de l’autre institution du domaine des
 hautes écoles ayant droit à une contribution.
 3 Doivent être déduites des dépenses propres:
-
-3
-
-RO 2000 948
-
-7
-
-414.201
-
-Haute école
 
 a.
 
@@ -558,12 +581,15 @@ Art. 23
 Dépenses ne donnant pas droit à une contribution
 
 Ne donnent pas droit à une contribution:
+a.
 
 8
 
-a.
-
 les dépenses occasionnées par des coopérations public-privé avec la participation d’un partenaire commercial;
+
+L sur l’encouragement et la coordination des hautes écoles. O
+
+414.201
 
 b.
 
@@ -597,8 +623,6 @@ h.
 
 les frais secondaires de construction, notamment les autorisations et les émoluments, les primes d’assurance, les taxes publiques, les intérêts sur le financement dès le début de la construction et les prestations du maître d’ouvrage.
 
-L sur l’encouragement et la coordination des hautes écoles. O
-
 Section 2
 
 Calcul
@@ -606,9 +630,6 @@ Calcul
 Art. 24
 
 Estimation de la valeur de l’immeuble
-
-414.201
-
 (art. 57 LEHE)
 
 En cas d’acquisition d’un immeuble, les dépenses donnant droit à une contribution
@@ -642,16 +663,21 @@ b.
 
 de l’examen du décompte final.
 
+9
+
+414.201
 Art. 27
 
-Etat des coûts déterminant
+Haute école
+
+État des coûts déterminant
 
 1 Est déterminant pour les dépenses donnant droit à une contribution l’état des coûts
 
 au moment de l’allocation de la contribution.
 2 L’état des coûts est déterminé sur la base de l’indice suisse des prix de la construc-
 
-tion4 au moment de l’allocation de la contribution.
+tion7 au moment de l’allocation de la contribution.
 Art. 28
 
 Taux de contribution
@@ -659,18 +685,6 @@ Taux de contribution
 
 Le taux de contribution maximal est fixé à 30 % des dépenses donnant droit à une
 contribution.
-
-4
-
-L’indice actuel des prix de la construction, TVA comprise, est publié sur le site de
-l’Office fédéral de la statistique: www.bfs.admin.ch > Trouver des statistiques > 05 Prix >
-Prix de la construction > L’indice des prix de la construction.
-
-9
-
-414.201
-
-Haute école
 
 Section 3
 
@@ -704,6 +718,11 @@ Art. 31
 Avis du Conseil des hautes écoles
 
 Le SEFRI soumet à l’avis du Conseil des hautes écoles:
+
+7
+
+10
+
 a.
 
 les projets de construction d’un montant total égal ou supérieur à 10 millions
@@ -715,7 +734,15 @@ b.
 les projets qui peuvent soulever des problèmes de coordination à l’échelle
 nationale ou régionale.
 
+L’indice actuel des prix de la construction, TVA comprise, est publié sur le site de
+l’Office fédéral de la statistique: www.bfs.admin.ch > Trouver des statistiques > 05 Prix >
+Prix de la construction > L’indice des prix de la construction.
+
+L sur l’encouragement et la coordination des hautes écoles. O
+
 Art. 32
+
+414.201
 
 Décision d’allocation
 (art. 58 LEHE)
@@ -724,8 +751,6 @@ Décision d’allocation
 
 sion d’allocation).
 2 La décision d’allocation fixe:
-
-10
 
 a.
 
@@ -752,13 +777,9 @@ f.
 
 d’éventuelles conditions et obligations.
 
-L sur l’encouragement et la coordination des hautes écoles. O
-
-414.201
-
 3 La décision d’allocation est rendue après que l’ayant droit a pris la ferme décision
-de réaliser le projet, mais en règle générale avant que les travaux ne débutent.
 
+de réaliser le projet, mais en règle générale avant que les travaux ne débutent.
 Art. 33
 
 Mise en chantier
@@ -775,9 +796,8 @@ inconvénients. Cette autorisation n’ouvre aucun droit à la contribution.
 
 sans que le demandeur soit en possession d’une décision d’allocation ou d’une
 autorisation.
-4 On entend par mise en chantier la pose des matériaux
+4 On entend par mise en chantier la pose des matériaux dans le cas des constructions
 
-dans le cas des constructions
 nouvelles et le démontage ou l’adaptation d’éléments de construction existants dans
 le cas de transformations.
 Art. 34
@@ -800,6 +820,13 @@ autres constructions: 25 ans.
 
 moins.
 3 En cas d’aliénation de l’objet, le SEFRI doit être immédiatement informé par écrit.
+
+11
+
+414.201
+
+Haute école
+
 4 En cas de non-respect des délais fixés ou d’aliénation de l’objet pendant la durée
 
 d’affectation, les contributions sont réduites proportionnellement et doivent être
@@ -820,12 +847,7 @@ la base du contrôle de l’exécution des travaux et de l’utilisation des loc
 2 Dans les autres cas, elles sont versées de plus sur la base de l’indexation du devis
 ou du contrôle du décompte final.
 
-11
-
-414.201
 Art. 36
-
-Haute école
 
 Paiements partiels
 
@@ -866,19 +888,21 @@ projet.
 3 En cas d’allocation fondée sur le décompte final, le SEFRI vérifie le décompte
 
 final.
+12
+
+L sur l’encouragement et la coordination des hautes écoles. O
+
 Art. 39
 
-Echéance et versement des contributions
+414.201
 
-1 A moins que la décision d’allocation n’en dispose autrement, les contributions sont
+Échéance et versement des contributions
+
+1 À moins que la décision d’allocation n’en dispose autrement, les contributions sont
 
 versées dans les douze mois à compter du jour où l’ayant droit a déposé au SEFRI
 une demande de paiement final accompagnée des pièces justificatives complètes.
 2 Le versement est adressé au demandeur.
-
-12
-
-L sur l’encouragement et la coordination des hautes écoles. O
 
 Chapitre 5
 Section 1
@@ -889,10 +913,8 @@ Droit aux contributions
 Art. 40
 
 Principe et frais locatifs donnant droit à une participation
-
-414.201
-
 (art. 54, al. 1, et 55, al. 2, LEHE)
+
 1 Les participations aux frais locatifs sont octroyées dans la limite des crédits autori-
 
 sés pour les loyers nets sans les charges, par volume d’espaces contigus délimités.
@@ -941,8 +963,7 @@ Début du droit à la contribution
 
 a.
 
-au moment du dépôt du dossier complet, lorsque le bail existe déjà au
-moment du dépôt de la demande;
+au moment du dépôt du dossier complet, lorsque le bail existe déjà au moment du dépôt de la demande;
 
 b.
 
@@ -977,7 +998,7 @@ la compensation du renchérissement. La méthode repose sur des montants fixes p
 mètre carré qui sont multipliés par les surfaces donnant droit à la contribution.
 2 L’évolution des taux d’intérêt est déterminée sur la base du taux d’intérêt de réfé-
 
-rence de l’Office fédéral du logement5.
+rence de l’Office fédéral du logement8.
 Art. 45
 
 Taux de contribution
@@ -1027,7 +1048,7 @@ Dépôt du décompte des frais locatifs et versement
 du mois de juin de l’année courante.
 2 Il présente séparément les variations par rapport à l’année précédente.
 
-5
+8
 
 14
 
@@ -1070,11 +1091,9 @@ montant correspondant.
 financière ou d’une contribution en nature. La moitié au moins de la prestation
 propre pour l’ensemble du projet doit être fournie sous la forme d’une contribution
 financière.
-Par contribution financière, on entend le financement de coûts de projet au sens de
+4 Par contribution financière, on entend le financement de coûts de projet au sens de
+
 l’art. 50.
-
-4
-
 5 Peuvent être pris en compte comme contributions en nature les dépenses pour des
 
 ressources humaines, des appareils et installations ainsi que des moyens d’exploitation déjà en place; ils sont pris en compte dans la mesure où ils peuvent être clairement rattachés au projet, justificatifs à l’appui.
@@ -1083,11 +1102,9 @@ Art. 50
 Coûts de projet
 (art. 60, al. 1, LEHE)
 
-1 Les coûts de projet sont les coûts occasionnés pour le partenaire au projet
+1 Les coûts de projet sont les coûts occasionnés pour le partenaire au projet du fait de
 
-du fait
-de sa participation au projet qui s’ajoutent à ses dépenses courantes ordinaires.
-
+sa participation au projet qui s’ajoutent à ses dépenses courantes ordinaires.
 2 Les coûts de projet comprennent:
 
 a.
@@ -1097,8 +1114,7 @@ les frais de personnel (prestations sociales comprises);
 b.
 
 les frais de biens et d’équipements (appareils et installations, moyens
-d’exploitation, coûts de locaux loués spécialement pour le projet, frais de
-réunion et de voyage).
+d’exploitation, coûts de locaux loués spécialement pour le projet, frais de réunion et de voyage).
 
 15
 
@@ -1296,7 +1312,7 @@ Sur demande, le SEFRI ou des tiers comparent un diplôme étranger avec le dipl�
 d’une haute école suisse correspondant si les conditions suivantes sont réunies:
 a.
 
-le diplôme étranger repose sur des dispositions de droit public ou des dispositions administratives et a été délivré par l’autorité ou institution compétente de l’Etat d’origine;
+le diplôme étranger repose sur des dispositions de droit public ou des dispositions administratives et a été délivré par l’autorité ou institution compétente de l’État d’origine;
 
 b.
 
@@ -1331,8 +1347,7 @@ les contenus de la formation sont comparables;
 
 d.
 
-dans le domaine des hautes écoles spécialisées, la filière étrangère et la formation préalable ont permis au titulaire d’acquérir des qualifications pratiques ou celui-ci peut justifier d’une expérience professionnelle dans le
-domaine correspondant.
+dans le domaine des hautes écoles spécialisées, la filière étrangère et la formation préalable ont permis au titulaire d’acquérir des qualifications pratiques ou celui-ci peut justifier d’une expérience professionnelle dans le domaine correspondant.
 
 2 Lorsque les conditions visées à l’al. 1 ne sont pas toutes remplies, le SEFRI ou les
 
@@ -1352,26 +1367,16 @@ L sur l’encouragement et la coordination des hautes écoles. O
 
 414.201
 
-nelle6, même si cela a pour effet de restreindre les activités professionnelles que le
+nelle9, même si cela a pour effet de restreindre les activités professionnelles que le
 demandeur peut exercer en Suisse.
 4 Les frais des mesures de compensation sont pris en charge par les participants.
 
-Art. 577
+Art. 5710
 
 Chapitre 9
 Dispositions spéciales pour le domaine des hautes écoles spécialisées
-Section 1
-Expériences pilotes avec des conditions d’admission spéciales
-aux études dans les hautes écoles spécialisées
+Section 1 ...
 Art. 58
-(art. 73, al. 2, let. b, LEHE)
-1 Pour combattre la pénurie de personnel qualifié en mathématiques, en informa-
-
-tique, en sciences naturelles et en technique (domaine MINT), le DEFR peut, à titre
-d’expérience pilote, autoriser les hautes écoles spécialisées à admettre des candidats
-à certaines filières d’études intégrant une partie pratique sans exiger une expérience
-préalable d’une année du monde du travail.
-2 Ces expériences pilotes doivent être limitées dans le temps.
 
 Section 2
 
@@ -1396,24 +1401,15 @@ conclues au plus tard six ans après l’entrée en vigueur de la LEHE.
 2 Pour les diplômes visés à l’al. 1, les hautes écoles spécialisées peuvent octroyer les
 
 titres protégés ci-après:
-a.
 
-6
-7
+9
+10
+
+a.
 
 «Bachelor of Science [nom de la HES] en [désignation de la filière d’études]
 avec orientation en [désignation de l’orientation]» (abréviation: BSc [nom de
 la HES]);
-
-RS 412.10
-Abrogé par le ch. 3 de l’annexe à l’O du 21 déc. 2016, avec effet au 1er janv. 2017
-(RO 2016 5113).
-
-19
-
-414.201
-
-Haute école
 
 b.
 
@@ -1437,6 +1433,15 @@ e.
 
 «Master of Advanced Studies [nom de la HES] en [désignation de
 l’orientation]» (abréviation: MAS [nom de la HES]);
+RS 412.10
+Abrogé par l’annexe ch. 3 de l’O du 21 déc. 2016, avec effet au 1er janv. 2017
+(RO 2016 5113).
+
+19
+
+414.201
+
+Haute école
 
 f.
 
@@ -1462,12 +1467,9 @@ Port de titres HES décernés selon l’ancien droit
 1 Les personnes qui ont obtenu dans les domaines d’études Technique et technolo-
 
 gies de l’information, Architecture, construction et planification, Chimie et sciences
-de la vie, Agriculture et économie forestière, Economie et services, Design et Santé
+de la vie, Agriculture et économie forestière, Économie et services, Design et Santé
 un diplôme d’une haute école spécialisée selon l’ancien droit au sens de l’al. 3 sont
 autorisées, suivant le domaine, à porter les titres protégés ci-après:
-
-20
-
 a.
 
 ingénieur HES/ingénieure HES;
@@ -1508,10 +1510,6 @@ j.
 
 infirmier diplômé HES/infirmière diplômée HES;
 
-L sur l’encouragement et la coordination des hautes écoles. O
-
-414.201
-
 k.
 
 expert diplômé HES en santé et en soins/experte diplômée HES en santé et
@@ -1539,20 +1537,26 @@ médicale diplômée HES.
 
 scène et autres arts, Psychologie appliquée et Linguistique appliquée un diplôme
 d’une haute école spécialisée selon l’ancien droit au sens de l’al. 3 sont autorisées,
+20
+
+L sur l’encouragement et la coordination des hautes écoles. O
+
+414.201
+
 suivant le domaine, à porter un titre protégé en vertu de la décision du Conseil des
-hautes écoles spécialisées du 25 octobre 20018 (annexe du règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique du 10 juin 1999
+hautes écoles spécialisées du 25 octobre 200111 (annexe du règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique du 10 juin 1999
 concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées).
 3 Sont considérés comme diplômes HES délivrés sous l’ancien droit au sens du
 
 présent article les diplômes délivrés selon le droit respectif en vigueur, à savoir:
 a.
 
-avant l’entrée en vigueur de la modification du 14 septembre 20059 de
+avant l’entrée en vigueur de la modification du 14 septembre 200512 de
 l’ordonnance du 11 septembre 1996 sur les hautes écoles spécialisées, ou
 
 b.
 
-conformément à la disposition transitoire A de la modification du 17 décembre 2004 de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées10.
+conformément à la disposition transitoire A de la modification du 17 décembre 2004 de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées13.
 
 4 Le titre protégé peut être assorti de la mention «diplômé»/«diplômée». Il peut
 
@@ -1571,22 +1575,6 @@ Port supplémentaire d’un titre de bachelor
 
 spécialisée selon l’art. 61, al. 3, sont autorisées à porter, en plus des titres décernés
 sous l’ancien droit, les titres protégés ci-dessous:
-
-8
-9
-10
-
-www.sefri.admin.ch > Thèmes > Hautes écoles > Hautes écoles spécialisées > Etudes >
-Etudes bachelor
-RO 2005 4645
-RO 2005 4635
-
-21
-
-414.201
-
-Haute école
-
 a.
 
 «Bachelor of Science [nom de la HES] en [désignation de la filière d’études]
@@ -1603,11 +1591,26 @@ la HES]).
 
 diplômes HES obtenus en vertu de l’ancien droit.
 
-Chapitre 10 Emoluments
+11
+12
+13
+
+www.sefri.admin.ch > Thèmes > Hautes écoles > Hautes écoles spécialisées > Etudes >
+Etudes bachelor
+RO 2005 4645
+RO 2005 4635
+
+21
+
+414.201
+
+Haute école
+
+Chapitre 10 Émoluments
 Art. 63
 Le SEFRI perçoit des émoluments pour les décisions et les services selon la LEHE
 et la présente ordonnance conformément à l’ordonnance du 16 juin 2006 sur les
-émoluments du SEFRI11.
+émoluments du SEFRI14.
 
 Chapitre 11 Dispositions finales
 Section 1
@@ -1624,22 +1627,8 @@ Abrogation et modification d’autres actes
 Art. 65
 1 L’ordonnance du 12 novembre 2014 relative à la loi sur l’encouragement et la
 
-coordination des hautes écoles12 est abrogée.
-…13
-
-11
-12
-13
-
-22
-
-RS 412.109.3
-[RO 2014 4137]
-La mod. peut être consultée au RO 2016 4569.
-
-L sur l’encouragement et la coordination des hautes écoles. O
-
-414.201
+coordination des hautes écoles15 est abrogée.
+2 …16
 
 Section 3
 
@@ -1654,19 +1643,37 @@ du domaine des hautes écoles existantes
 1 Les demandes de reconnaissance du droit aux contributions des hautes écoles et
 
 autres institutions du domaine des hautes écoles auxquelles ce droit avait déjà été
-reconnu en vertu de la loi du 8 octobre 1999 sur l’aide aux universités14 ou de la loi
-fédérale du 6 octobre 1995 sur les hautes écoles spécialisées15 font l’objet d’une
+reconnu en vertu de la loi du 8 octobre 1999 sur l’aide aux universités17 ou de la loi
+fédérale du 6 octobre 1995 sur les hautes écoles spécialisées18 font l’objet d’une
 procédure simplifiée. Ces demandes doivent renseigner sur les objets visés à l’art. 4,
 al. 1, let. a et b.
+14
+15
+16
+17
+18
+
+22
+
+RS 412.109.3
+[RO 2014 4137]
+La mod. peut être consultée au RO 2016 4569.
+RO 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
+RO 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
+
+L sur l’encouragement et la coordination des hautes écoles. O
+
+414.201
+
 2 L’art. 75, al. 2, LEHE est également applicable lorsque la haute école ou autre
 
 institution du domaine des hautes écoles obtient l’accréditation d’institution sous
 une forme d’organisation modifiée.
+Calcul des fonds de cohésion
+
 Art. 67
 
-Calcul des fonds de cohésion
 (art. 74 LEHE)
-
 1 Les hautes écoles qui subissent pour au moins une des années 2017 à 2019 une
 
 baisse des contributions de base de plus de 5 % par rapport à l’année de référence
@@ -1684,10 +1691,6 @@ subie par chaque haute école.
 5 Dans l’enveloppe disponible pour les contributions de base, les fonds de cohésion
 
 représentent:
-
-14
-15
-
 a.
 
 9 % au maximum en 2017;
@@ -1716,15 +1719,7 @@ g.
 
 3 % au maximum en 2023;
 
-RO 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
-RO 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
-
-23
-
-414.201
 h.
-
-Haute école
 
 2 % au maximum en 2024.
 
@@ -1739,12 +1734,22 @@ selon l’ancien droit
 l’accréditation institutionnelle au sens de la LEHE, les hautes écoles
 spécialisées privées dont les prestataires ont obtenu l’autorisation de gérer une haute
 école spécialisée en vertu de la loi fédérale du 6 octobre 1995 sur les hautes écoles
-spécialisées16 restent placées sous la surveillance du Conseil fédéral.
+spécialisées19 restent placées sous la surveillance du Conseil fédéral.
 
 2 Le SEFRI examine les rapports que les hautes écoles spécialisées privées sont
 
 tenues de produire tous les ans à l’intention du Conseil fédéral et prend les mesures
 nécessaires pour garantir le bon fonctionnement de l’enseignement.
+19
+
+RO 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655.
+
+23
+
+414.201
+
+Haute école
+
 3 Si les conditions pour une autorisation ne sont plus remplies, le Conseil fédéral
 peut limiter sa durée de validité, la soumettre à des charges ou la révoquer.
 
@@ -1756,8 +1761,4 @@ Art. 69
 1 La présente ordonnance entre en vigueur le 1er janvier 2017.
 2 L’art. 58 a effet jusqu’au 31 décembre 2019.
 
-16
-
 24
-
-RO 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655.

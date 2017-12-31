@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Verordnung vom 23. November 2016 zum Hochschulförderungs- und -koordinationsgesetz (V-HFKG)"
 short: "V-HFKG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Hochschulförderungs- und -koordinationsgesetz
 (V-HFKG)
-vom 23. November 2016 (Stand am 1. Januar 2017)
+vom 23. November 2016 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Hochschulförderungs- und -koordinationsgesetz
@@ -50,7 +50,7 @@ Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI) führt die G
 Art. 3
 
 Einreichung des Gesuchs und Entscheid
-(Art. 46 HFKG )
+(Art. 46 HFKG)
 
 1 Die Träger von Hochschulen oder anderen Institutionen des Hochschulbereichs
 
@@ -70,7 +70,7 @@ Art. 4
 Hochschule
 
 Inhalt des Gesuchs
-(Art. 45 HFKG )
+(Art. 45 HFKG)
 
 1 Das Gesuch muss Auskunft geben über:
 
@@ -251,8 +251,7 @@ Aufteilung des Anteils Forschung bei den Universitäten
 1 Massgeblich für die Aufteilung des Anteils Forschung bei den Universitäten sind
 
 die Mittel, welche die Universitäten vom Schweizerischen Nationalfonds (SNF), aus
-EU-Projekten, von der Kommission für Technologie und Innovation (KTI) und aus
-weiteren öffentlichen oder privaten Drittmitteln erhalten.
+EU-Projekten, von der Schweizerischen Agentur für Innovationsförderung (Innosuisse)2 und aus weiteren öffentlichen oder privaten Drittmitteln erhalten.
 2 Die für die Forschung bestimmten 30 Prozent nach Artikel 7 Absatz 2 Buchstabe b
 
 werden wie folgt auf die Universitäten aufgeteilt:
@@ -262,7 +261,8 @@ a.
 
 b.
 
-8 Prozent proportional zu den Mitteln aus Projekten der KTI und aus weiteren öffentlichen oder privaten Drittmitteln.
+8 Prozent proportional zu den Mitteln aus Projekten der Innosuisse3 und aus
+weiteren öffentlichen oder privaten Drittmitteln.
 
 3 Die 22 Prozent, die den Universitäten aufgrund der Akquisition von Mitteln des
 
@@ -285,19 +285,28 @@ werden auf Projektmonate pro wissenschaftliches Personal (Vollzeitäquivalente) 
 
 4 Der Anteil, der den Universitäten aufgrund der Akquisition von Mitteln aus Pro-
 
-jekten der KTI sowie von weiteren öffentlichen oder privaten Drittmitteln gewährt
-wird, berechnet sich aus der Summe der Mittel aus Projekten der KTI und der weiteren öffentlichen oder privaten Drittmittel einer Universität. Diese Summe wird durch
-die Summe der Mittel aus Projekten der KTI und der weiteren öffentlichen und
-privaten Drittmittel aller Universitäten dividiert. Der zu verteilende Betrag wird,
-basierend auf den errechneten Werten, auf die Universitäten verteilt.
+jekten der Innosuisse sowie von weiteren öffentlichen oder privaten Drittmitteln
+gewährt wird, berechnet sich aus der Summe der Mittel aus Projekten der Innosuisse
+und der weiteren öffentlichen oder privaten Drittmittel einer Universität. Diese
+2
+3
 
 4
 
+Ausdruck gemäss Anhang Ziff. 3 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
+Ausdruck gemäss Anhang Ziff. 3 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
 Hochschulförderungs- und -koordinationsgesetz. V
 
-Art. 11
-
 414.201
+
+Summe wird durch die Summe der Mittel aus Projekten der Innosuisse und der
+weiteren öffentlichen und privaten Drittmittel aller Universitäten dividiert. Der zu
+verteilende Betrag wird, basierend auf den errechneten Werten, auf die Universitäten
+verteilt.
+Art. 11
 
 Aufteilung des Anteils Forschung bei den Fachhochschulen
 
@@ -305,8 +314,9 @@ Die für die Forschung bestimmten 15 Prozent nach Artikel 7 Absatz 3 Buchstabe b
 werden wie folgt auf die Fachhochschulen aufgeteilt:
 a.
 
-7,5 Prozent nach den Forschungsmitteln: massgeblich sind die Mittel, welche die Fachhochschulen vom SNF, von der KTI, aus EU-Projekten und aus
-weiteren öffentlichen oder privaten Drittmitteln erhalten; die Beiträge werden den einzelnen Fachhochschulen entsprechend ihrem Anteil an der Gesamtsumme der Drittmittel ausgerichtet;
+7,5 Prozent nach den Forschungsmitteln: massgeblich sind die Mittel, welche die Fachhochschulen vom SNF, von der Innosuisse, aus EU-Projekten
+und aus weiteren öffentlichen oder privaten Drittmitteln erhalten; die Beiträge werden den einzelnen Fachhochschulen entsprechend ihrem Anteil an der
+Gesamtsumme der Drittmittel ausgerichtet;
 
 b.
 
@@ -343,8 +353,17 @@ aufwendungen für diejenigen Aufgaben, für die der Bundesrat die Institution al
 beitragsrechtlich anerkannt hat.
 2 Im Übrigen richtet sich die Festlegung der festen Beiträge nach der Verordnung
 
-des Hochschulrates vom 25. Februar 20162 über die Gewährung von festen Beiträgen an Hochschulinstitutionen.
+des Hochschulrates vom 25. Februar 20164 über die Gewährung von festen Beiträgen an Hochschulinstitutionen.
+4
+
+SR 414.205.5
+
+5
+
+414.201
 Art. 14
+
+Hochschule
 
 Leistungsvereinbarung
 
@@ -352,16 +371,6 @@ Leistungsvereinbarung
 
 der Bundesrat festgelegt, dass einer Institution feste Beiträge ausgerichtet
 werden, so schliesst das SBFI mit der Institution eine Leistungsvereinbarung ab.
-
-2
-
-SR 414.205.5
-
-5
-
-414.201
-
-Hochschule
 
 2 In der Leistungsvereinbarung werden insbesondere die Bundesbeiträge, die Bei-
 
@@ -379,8 +388,7 @@ Daten für die Berechnung
 Forschung basiert auf Durchschnittswerten der letzten zwei Jahre.
 2 Die einzelnen Hochschulen und anderen Institutionen des Hochschulbereichs, das
 
-Bundesamt für Statistik, der SNF und die KTI reichen dem SBFI die erforderlichen
-Daten für die Berechnung der Grundbeiträge ein.
+Bundesamt für Statistik, der SNF und die Innosuisse reichen dem SBFI die erforderlichen Daten für die Berechnung der Grundbeiträge ein.
 3 Das SBFI vereinbart mit den in Absatz 2 genannten Instanzen, in welcher Form
 
 und bis zu welchem Termin die Daten einzureichen sind.
@@ -416,10 +424,9 @@ der Restbetrag nach Eintritt der Rechtskraft der Verfügung über die Verteilung
 
 3 Werden keine Grundbeiträge mehr gewährt und ist einem Kanton ein Beitrag nach
 
-Artikel 14 des Universitätsförderungsgesetzes vom 8. Oktober 19993 und den zugehörigen Ausführungsvorschriften entgangen, so wird ihm ein letzter Beitrag nach
+Artikel 14 des Universitätsförderungsgesetzes vom 8. Oktober 19995 und den zugehörigen Ausführungsvorschriften entgangen, so wird ihm ein letzter Beitrag nach
 den genannten Vorschriften teuerungsbereinigt ausgerichtet.
-
-3
+5
 
 6
 
@@ -428,6 +435,18 @@ den genannten Vorschriften teuerungsbereinigt ausgerichtet.
 Hochschulförderungs- und -koordinationsgesetz. V
 
 414.201
+
+4. Abschnitt:6
+Anpassung der Grundbeiträge bei einer Abweichung
+von den Teuerungsprognosen
+Art. 17a
+1 Weicht die effektive Teuerung von der vom Hochschulrat für die Berechnung des
+
+Gesamtbetrags der Referenzkosten prognostizierten Teuerung ab, so können die
+Grundbeiträge bei der Erarbeitung des Voranschlages angepasst werden.
+2 Dabei können Abweichungen aus vergangenen Jahren der laufenden Finanzie-
+
+rungsperiode berücksichtigt werden.
 
 4. Kapitel: Bauinvestitionsbeiträge
 1. Abschnitt: Beitragsberechtigung
@@ -464,7 +483,18 @@ oder Sporteinrichtungen der Hochschulangehörigen oder sozialen Einrichtungen f�
 2 Als Umbauten gelten wesentliche Eingriffe in die bauliche Substanz eines Gebäu-
 
 des.
+
+6
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2020
+(AS 2018 4913).
+
+7
+
+414.201
 Art. 20
+
+Hochschule
 
 Eigenaufwendungen
 (Art. 54 HFKG)
@@ -492,12 +522,7 @@ c.
 
 die zu kapitalisierenden regelmässigen Nettoeinnahmen oder die kommerziellen Erträge aus der Nutzung des Investitionsgegenstands.
 
-7
-
-414.201
 Art. 21
-
-Hochschule
 
 Universitätskliniken
 (Art. 54 Abs. 3 HFKG)
@@ -521,6 +546,9 @@ Art. 23
 Nicht beitragsberechtigte Aufwendungen
 
 Nicht beitragsberechtigt sind:
+
+8
+
 a.
 
 Aufwendungen aus öffentlich-privaten Kooperationen mit der Beteiligung
@@ -547,6 +575,10 @@ f.
 
 Unterhaltsarbeiten; diese schliessen Massnahmen für Restaurierung, Instandhaltung, Instandsetzung, Erneuerung und Anpassung ein;
 
+Hochschulförderungs- und -koordinationsgesetz. V
+
+414.201
+
 g.
 
 Aufwendungen für den Rückbau eines Gebäudes sowie für die Sanierung
@@ -565,14 +597,7 @@ Gebäudeschätzung
 (Art. 57 HFKG)
 
 Beim Kauf werden die beitragsberechtigten Aufwendungen aufgrund einer unabhängigen Gebäudeschätzung berechnet.
-
-8
-
-Hochschulförderungs- und -koordinationsgesetz. V
-
 Art. 25
-
-414.201
 
 Flächenkostenpauschale
 (Art. 57 Abs. 2 HFKG)
@@ -608,8 +633,20 @@ Massgebender Kostenstand
 Zeitpunkt der Beitragszusicherung.
 2 Für die Ermittlung des Kostenstands gilt der im Zeitpunkt der Beitragszusicherung
 
-veröffentlichte Stand des Schweizerischen Baupreisindexes4.
+veröffentlichte Stand des Schweizerischen Baupreisindexes7.
+
+7
+
+Der aktuelle Baupreisindex einschliesslich Mehrwertsteuer kann eingesehen werden
+beim Bundesamt für Statistik unter www.bfs.admin.ch > Statistiken finden > 05 Preise >
+Baupreise > Baupreisindex.
+
+9
+
+414.201
 Art. 28
+
+Hochschule
 
 Beitragssatz
 (Art. 56 HFKG)
@@ -628,19 +665,7 @@ reicht das Gesuch beim SBFI ein.
 2 Bei Hochschulen mit mehreren Trägern bestimmen die Träger eine Koordinations-
 
 stelle, die das Gesuch einreicht und im Verfahren die Koordination unter den Trägern wahrnimmt. Die Koordinationsstelle ist gegenüber dem SBFI zu benennen.
-
-4
-
-Der aktuelle Baupreisindex einschliesslich Mehrwertsteuer kann eingesehen werden
-beim Bundesamt für Statistik unter www.bfs.admin.ch > Statistiken finden > 05 Preise >
-Baupreise > Baupreisindex.
-
-9
-
-414.201
 Art. 30
-
-Hochschule
 
 Voranmeldung und Vorprojekt
 
@@ -675,6 +700,8 @@ Beitragszusicherung
 einer Verfügung.
 2 Die Beitragszusicherung enthält:
 
+10
+
 a.
 
 das Investitionsvorhaben;
@@ -687,6 +714,8 @@ c.
 
 den massgeblichen Beitragssatz;
 
+Hochschulförderungs- und -koordinationsgesetz. V
+
 d.
 
 den zugesicherten Beitrag;
@@ -698,6 +727,8 @@ die für die Auszahlung des Beitrags geltenden Voraussetzungen;
 f.
 
 allfällige Bedingungen und Auflagen.
+
+414.201
 
 3 Die
 
@@ -715,13 +746,6 @@ beitrag endgültig zugesichert worden ist oder wenn ihm das SBFI dafür eine Bew
 wenn es für den Gesuchsteller mit schwerwiegenden Nachteilen verbunden wäre,
 das Ergebnis der Prüfung der Gesuchsunterlagen abzuwarten. Die Bewilligung gibt
 keinen Anspruch auf Beiträge.
-
-10
-
-Hochschulförderungs- und -koordinationsgesetz. V
-
-414.201
-
 3 Beginnt der Gesuchsteller mit dem Bau, ohne dass dafür eine Beitragszusicherung
 
 oder eine Bewilligung vorliegt, so werden ihm keine Beiträge gewährt.
@@ -763,6 +787,13 @@ Grundsatz
 
 Bauinvestitionsbeiträge aufgrund der Kontrolle der Bauausführung und der Nutzung
 ausbezahlt.
+
+11
+
+414.201
+
+Hochschule
+
 2 Bei den übrigen Beitragszusicherungen erfolgt die Zahlung zusätzlich entweder
 
 aufgrund der Indexierung des Kostenvoranschlags oder der Prüfung der Schlussabrechnung.
@@ -785,12 +816,6 @@ Schlusszahlungen bei Flächenkostenpauschalen
 1 Der Gesuchsteller beantragt beim SBFI die Schlusszahlung durch Meldung der
 
 Inbetriebnahme des Neubaus oder des Umbaus. Mit diesem Antrag sind die zur
-11
-
-414.201
-
-Hochschule
-
 Kontrolle benötigten Unterlagen einzureichen. Als Inbetriebnahme gilt der Zeitpunkt, ab dem der Neubau oder der Umbau vollständig für die im Beitragsgesuch
 genannten Zwecke genutzt wird.
 2 Das SBFI prüft, ob der Neubau oder der Umbau dem Projekt und allfälligen ge-
@@ -823,6 +848,12 @@ seinen Antrag auf Schlusszahlung und die vollständigen Prüfungsunterlagen beim
 SBFI eingereicht hat.
 2 Die Auszahlung erfolgt an den Gesuchsteller.
 
+12
+
+Hochschulförderungs- und -koordinationsgesetz. V
+
+414.201
+
 5. Kapitel: Baunutzungsbeiträge
 1. Abschnitt: Beitragsberechtigung
 Art. 40
@@ -846,16 +877,10 @@ Beitragsberechtigte Aufwendungen
 
 a.
 
-12
-
 jährlich wiederkehrende Aufwendungen von mindestens 300 000 Franken
 bedingen; und
 
-Hochschulförderungs- und -koordinationsgesetz. V
-
 b.
-
-414.201
 
 für eine Nutzung anfallen, die für mindestens fünf Jahre fest vereinbart ist.
 
@@ -899,6 +924,12 @@ gung ab dem nachfolgenden Kalenderjahr.
 
 festgelegt.
 
+13
+
+414.201
+
+Hochschule
+
 2. Abschnitt: Berechnung
 Art. 44
 
@@ -911,24 +942,13 @@ ausgleichs abschliessend basierend auf Flächenkostenpauschalen berechnet. Diese
 berechnen sich anhand fester Beträge pro Quadratmeter multipliziert mit den beitragsberechtigten Flächen.
 2 Für die Zinsentwicklung wird der Referenzzinssatz des Bundesamtes für Woh-
 
-nungswesen5 angewendet.
+nungswesen8 angewendet.
 Art. 45
 
 Beitragssatz
 (Art. 56 HFKG)
 
 Der Beitragssatz beträgt höchstens 30 Prozent der beitragsberechtigten Aufwendungen.
-
-5
-
-Der aktuelle Referenzzinssatz kann eingesehen werden unter www.bwo.admin.ch >
-Mietrecht > Referenzzinssatz.
-
-13
-
-414.201
-
-Hochschule
 
 3. Abschnitt: Verfahren und Zahlungen
 Art. 46
@@ -969,6 +989,18 @@ Eingabe der Mietkostenabrechnung und Auszahlung
 
 laufenden Jahres beim SBFI ein.
 2 Er weist Veränderungen gegenüber dem Vorjahr separat aus.
+
+8
+
+14
+
+Der aktuelle Referenzzinssatz kann eingesehen werden unter www.bwo.admin.ch >
+Mietrecht > Referenzzinssatz.
+
+Hochschulförderungs- und -koordinationsgesetz. V
+
+414.201
+
 3 Die Zahlung erfolgt jährlich an den Gesuchsteller, wenn die Frist gemäss Absatz 1
 
 eingehalten wurde.
@@ -989,13 +1021,6 @@ die Höhe ihrer einzelnen Beiträge und teilen dies dem SBFI mit.
 diesem Projektteilnehmer zu erbringende Eigenleistung reduzieren oder erlassen. In
 diesem Fall vermindert sich die Eigenleistung des Gesamtprojekts nach Absatz 1 um
 den entsprechenden Betrag.
-
-14
-
-Hochschulförderungs- und -koordinationsgesetz. V
-
-414.201
-
 3 Eigenleistungen können als Geld- oder Sachleistungen erbracht werden. Mindes-
 
 tens die Hälfte der Eigenleistung im Gesamtprojekt ist als Geldleistung zu erbringen.
@@ -1035,6 +1060,12 @@ nehmern eine Leistungsvereinbarung ab.
 2 Die Leistungsvereinbarung bestimmt neben den Gegenständen gemäss Artikel 61
 
 Absatz 2 HFKG insbesondere:
+15
+
+414.201
+
+Hochschule
+
 a.
 
 das Projektvorhaben;
@@ -1081,12 +1112,6 @@ Controlling und die Revision.
 das SBFI eine Schlussevaluation über die Wirkung der eingesetzten Bundesgelder
 durch. Die Evaluationsberichte werden publiziert.
 
-15
-
-414.201
-
-Hochschule
-
 7. Kapitel: Beiträge an gemeinsame Infrastruktureinrichtungen
 Art. 52
 
@@ -1125,6 +1150,12 @@ Hochschulen und der anderen Institutionen des Hochschulbereichs das Gesuch beim
 SBFI ein.
 2 Das Gesuch muss Auskunft geben über:
 
+16
+
+Hochschulförderungs- und -koordinationsgesetz. V
+
+414.201
+
 a.
 
 die Einfügung in die vom Hochschulrat beschlossene gesamtschweizerische
@@ -1162,12 +1193,6 @@ Periode der Kredite für Bildung, Forschung und Innovation (BFI-Periode).
 
 eine Leistungsvereinbarung ab.
 3 Die Leistungsvereinbarung beinhaltet insbesondere:
-
-16
-
-Hochschulförderungs- und -koordinationsgesetz. V
-
-414.201
 
 a.
 
@@ -1208,6 +1233,13 @@ Eintreten
 Das SBFI oder Dritte vergleichen auf Gesuch hin einen ausländischen Abschluss mit
 einem entsprechenden schweizerischen Hochschuldiplom, wenn die folgenden
 Voraussetzungen erfüllt sind:
+
+17
+
+414.201
+
+Hochschule
+
 a.
 
 Der ausländische Abschluss beruht auf staatlichen Rechts- oder Verwaltungsvorschriften und ist von der zuständigen Behörde oder Institution im
@@ -1247,11 +1279,6 @@ d.
 
 Im Fachhochschulbereich umfassen der ausländische Bildungsgang und die
 entsprechende Vorbildung praktische Qualifikationen, oder es ist eine einschlägige Berufserfahrung vorhanden.
-17
-
-414.201
-
-Hochschule
 
 2 Sind die Voraussetzungen nach Absatz 1 nicht alle erfüllt, so sorgen das SBFI oder
 
@@ -1263,24 +1290,28 @@ so kommen Ausgleichsmassnahmen nicht in Betracht.
 3 Sind die Voraussetzungen nach Absatz 1 Buchstabe a oder b nicht erfüllt, so kön-
 
 nen das SBFI oder die Dritten den ausländischen Abschluss einem schweizerischen
-Abschluss gemäss dem Berufsbildungsgesetz vom 13. Dezember 20026 gleichsetzen, selbst wenn die Berufsausübung in der Schweiz dadurch eingeschränkt wird.
+Abschluss gemäss dem Berufsbildungsgesetz vom 13. Dezember 20029 gleichsetzen, selbst wenn die Berufsausübung in der Schweiz dadurch eingeschränkt wird.
 4 Die Kosten für die Ausgleichsmassnahmen tragen die Absolventinnen und Absol-
 
 venten.
-Art. 577
+Art. 5710
+
+9
+10
+
+18
+
+SR 412.10
+Aufgehoben durch Anhang Ziff. 3 der V vom 21. Dez. 2016, mit Wirkung seit
+1. Jan. 2017 (AS 2016 5113).
+
+Hochschulförderungs- und -koordinationsgesetz. V
+
+414.201
 
 9. Kapitel: Besondere Bestimmungen für den Fachhochschulbereich
-1. Abschnitt:
-Versuche mit besonderen Voraussetzungen für die Zulassung zum
-Fachhochschulstudium
+1. Abschnitt: ...
 Art. 58
-(Art. 73 Abs. 2 Bst. b HFKG)
-1 Das WBF kann zur Bekämpfung des Fachkräftemangels in den Bereichen Mathe-
-
-matik, Informatik, Naturwissenschaften und Technik (MINT-Bereich) den Zugang
-zu bestimmten Fachhochschulstudiengängen mit integrierter Praxis versuchsweise
-auch ohne einjährige Arbeitswelterfahrung zulassen.
-2 Solche Versuche sind zu befristen.
 
 2. Abschnitt: Altrechtliche Fachhochschultitel
 Art. 59
@@ -1290,12 +1321,6 @@ Eidgenössische Anerkennung von Fachhochschuldiplomen
 1 Der Bund anerkennt Bachelor-, Master- und Weiterbildungsmaster-Diplome von
 
 Fachhochschulen, wenn das entsprechende Studium:
-
-6
-7
-
-18
-
 a.
 
 vor Inkrafttreten des HFKG aufgenommen wurde; und
@@ -1303,14 +1328,6 @@ vor Inkrafttreten des HFKG aufgenommen wurde; und
 b.
 
 spätestens sechs Jahre nach Inkrafttreten des HFKG abgeschlossen wurde.
-
-SR 412.10
-Aufgehoben durch Anhang Ziff. 3 der V vom 21. Dez. 2016, mit Wirkung seit
-1. Jan. 2017 (AS 2016 5113).
-
-Hochschulförderungs- und -koordinationsgesetz. V
-
-414.201
 
 2 Die Fachhochschulen können für die Diplome nach Absatz 1 folgende geschützte
 
@@ -1361,7 +1378,13 @@ in Fachhochschulen.
 
 höheren Fachschulen nach Absatz 1. Insbesondere bestimmt es die Voraussetzungen
 und das Verfahren zum nachträglichen Erwerb des Fachhochschultitels.
+
+19
+
+414.201
 Art. 61
+
+Hochschule
 
 Führung altrechtlicher Fachhochschultitel
 
@@ -1394,9 +1417,7 @@ Informations- und Dokumentationsspezialistin FH / Informations- und Dokumentatio
 f.
 
 Wirtschaftsinformatikerin FH / Wirtschaftsinformatiker FH;
-19
 
-414.201
 g.
 
 Wirtschaftsjuristin FH / Wirtschaftsjurist FH;
@@ -1404,8 +1425,6 @@ Wirtschaftsjuristin FH / Wirtschaftsjurist FH;
 h.
 
 Designerin FH / Designer FH;
-
-Hochschule
 
 i.
 
@@ -1441,18 +1460,30 @@ für medizinisch-technische Radiologie FH.
 
 angewandte Psychologie sowie angewandte Linguistik ein altrechtliches Fachhochschuldiplom im Sinne von Absatz 3 erworben hat, darf je nach Fachbereich einen
 geschützten Titel gemäss dem Beschluss des Fachhochschulrates vom 25. Oktober
-20018 (Anhang des Reglements der Erziehungsdirektorenkonferenz vom 10. Juni
+200111 (Anhang des Reglements der Erziehungsdirektorenkonferenz vom 10. Juni
 1999 über die Anerkennung kantonaler Fachhochschuldiplome) führen.
 3 Als altrechtliche Fachhochschuldiplome im Sinne dieses Artikels gelten Diplome,
 
 die nach jeweils geltendem Recht erworben wurden:
 a.
 
-vor dem Inkrafttreten der Änderung vom 14. September 20059 der Fachhochschulverordnung vom 11. September 1996; oder
+11
+12
+
+20
+
+vor dem Inkrafttreten der Änderung vom 14. September 200512 der Fachhochschulverordnung vom 11. September 1996; oder
+
+www.sbfi.admin.ch > Themen > Hochschulen > Fachhochschulen > Studium > Bachelorstudiengänge
+AS 2005 4645
+
+Hochschulförderungs- und -koordinationsgesetz. V
 
 b.
 
-gemäss Übergangsbestimmung A der Änderung vom 17. Dezember 200410
+414.201
+
+gemäss Übergangsbestimmung A der Änderung vom 17. Dezember 200413
 des Fachhochschulgesetzes vom 6. Oktober 1995.
 
 4 Dem geschützten Titel kann der Zusatz «diplomierte» / «diplomierter» vorange-
@@ -1467,22 +1498,7 @@ tragen.
 
 vierung und Restaurierung erhalten haben, sind berechtigt, den geschützten Titel
 «Konservatorin-Restauratorin FH» / «Konservator-Restaurator FH» zu tragen.
-
-8
-9
-10
-
-20
-
-www.sbfi.admin.ch > Themen > Hochschulen > Fachhochschulen > Studium > Bachelorstudiengänge
-AS 2005 4645
-AS 2005 4635
-
-Hochschulförderungs- und -koordinationsgesetz. V
-
 Art. 62
-
-414.201
 
 Zusätzliche Führung des Bachelortitels
 
@@ -1509,7 +1525,19 @@ den altrechtlich erworbenen Fachhochschuldiplomen.
 Art. 63
 Das SBFI erhebt für Verfügungen und für Dienstleistungen nach dem HFKG und
 nach dieser Verordnung Gebühren gemäss der Gebührenverordnung SBFI vom
-16. Juni 200611.
+16. Juni 200614.
+
+13
+14
+
+AS 2005 4635
+SR 412.109.3
+
+21
+
+414.201
+
+Hochschule
 
 11. Kapitel: Schlussbestimmungen
 1. Abschnitt:
@@ -1519,24 +1547,14 @@ Art. 64
 Das WBF regelt die Einzelheiten zur Beitragsberechtigung, zur Bemessung der
 beitragsberechtigten Aufwendungen und zum Gesuchsverfahren für Bauinvestitionsund Baunutzungsbeiträge.
 
-11
-
-SR 412.109.3
-
-21
-
-414.201
-
-Hochschule
-
 2. Abschnitt: Aufhebung und Änderung anderer Erlasse
 Art. 65
 1 Die
 
-Verordnung vom 12. November 201412 zum Hochschulförderungs- und
+Verordnung vom 12. November 201415 zum Hochschulförderungs- und
 -koordinationsgesetz wird aufgehoben.
 
-2 …13
+2 …16
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 66
@@ -1548,14 +1566,31 @@ Institutionen des Hochschulbereichs
 1 Die Gesuche um Beitragsberechtigung von Hochschulen und anderen Institutionen
 
 des Hochschulbereichs, die bereits über eine Beitragsberechtigung aufgrund des
-Universitätsförderungsgesetzes vom 8. Oktober 199914 oder des Fachhochschulgesetzes vom 6. Oktober 199515 verfügen, werden in einem vereinfachten Verfahren
+Universitätsförderungsgesetzes vom 8. Oktober 199917 oder des Fachhochschulgesetzes vom 6. Oktober 199518 verfügen, werden in einem vereinfachten Verfahren
 geprüft. Für sie müssen die Angaben nach Artikel 4 Absatz 1 Buchstaben a und b
 eingereicht werden.
 2 Artikel 75 Absatz 2 HFKG gilt auch für eine Hochschule oder eine andere Institu-
 
 tion des Hochschulbereichs, die in veränderter Organisationsform institutionell
 akkreditiert wird.
+
+15
+16
+17
+18
+
+22
+
+[AS 2014 4137]
+Die Änd. kann unter AS 2016 4569 konsultiert werden.
+AS 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
+AS 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
+
+Hochschulförderungs- und -koordinationsgesetz. V
+
 Art. 67
+
+414.201
 
 Bemessung der Kohäsionsbeiträge
 (Art. 74 HFKG)
@@ -1577,21 +1612,6 @@ aufgrund der errechneten Einbussen der einzelnen Hochschulen festgesetzt.
 
 Kohäsionsbeiträge betragen von den Mitteln, die für die Ausrichtung der
 Grundbeiträge zur Verfügung stehen:
-
-12
-13
-14
-15
-
-22
-
-[AS 2014 4137]
-Die Änd. kann unter AS 2016 4569 konsultiert werden.
-AS 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
-AS 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
-
-Hochschulförderungs- und -koordinationsgesetz. V
-
 a.
 
 im Jahr 2017: höchstens 9 Prozent;
@@ -1626,15 +1646,13 @@ im Jahr 2024: höchstens 2 Prozent.
 
 Art. 68
 
-414.201
-
 Aufsicht über nach bisherigem Recht genehmigte private
 Fachhochschulen
 (Art. 77 HFKG)
 
 1 Bis zur institutionellen Akkreditierung nach HFKG bleiben private Fachhochschu-
 
-len, die unter dem Fachhochschulgesetz vom 6. Oktober 199516 eine Genehmigung
+len, die unter dem Fachhochschulgesetz vom 6. Oktober 199519 eine Genehmigung
 zur Führung einer Fachhochschule erhalten haben, unter der Aufsicht des Bundesrates.
 2 Das SBFI prüft die vom Bundesrat verlangten jährlichen Berichte der privaten
 
@@ -1644,18 +1662,18 @@ geregelten Studienbetriebs.
 
 die Genehmigung befristen, mit Auflagen versehen oder entziehen.
 
-4. Abschnitt: Inkrafttreten und Geltungsdauer
-Art. 69
-1 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
-2 Artikel 58 gilt bis zum 31. Dezember 2019.
-
-16
+19
 
 AS 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
 
 23
 
 414.201
+
+4. Abschnitt: Inkrafttreten und Geltungsdauer
+Art. 69
+1 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+2 Artikel 58 gilt bis zum 31. Dezember 2019.
 
 24
 
