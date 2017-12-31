@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/62132/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/62134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27 et 34 de la Constitution de la République et
@@ -1163,15 +1163,7 @@ l'Etat et les
 communes
 b) part de l'Etat
 
-Art. 64 1Pour couvrir la part des dépenses incombant à l’Etat en vertu de
-l'article 63, il est créé un fonds pour l'intégration professionnelle.
-2
-
-La surveillance du fonds est confiée au Conseil d’Etat qui détermine les
-dispositions d’exécution.
-3
-
-Le fonds est alimenté par des annuités budgétaires.
+Art. 6432)
 
 c) part des
 communes
@@ -1198,6 +1190,14 @@ Art. 67 Sous réserve de dispositions fédérales contraignantes, le Conseil
 d'Etat détermine le financement des commissions qu'il a nommées en
 application de la présente loi ainsi que le mode d'indemnisation de leurs
 membres.
+
+Commissions
+paritaires
+
+Art. 68 1Les commissions paritaires formées en application de conventions
+collectives reçoivent les indemnités prévues par la législation fédérale. Le
+Conseil d'Etat en fixe le montant et les modalités.
+
 31)
 
 er
@@ -1205,16 +1205,13 @@ er
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
 er
 L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+32)
+er
+Abrogé par L du 19 décembre 2017 (FO 2017 N° 52) avec effet au 1 janvier 2018
 
 15
 
 813.10
-Commissions
-paritaires
-
-Art. 68 1Les commissions paritaires formées en application de conventions
-collectives reçoivent les indemnités prévues par la législation fédérale. Le
-Conseil d'Etat en fixe le montant et les modalités.
 2
 
 L'Etat peut également leur accorder une contribution financière lorsqu'elles
@@ -1267,7 +1264,7 @@ Voies de droit en
 matière
 d'assurancechômage
 
-Art. 7332) 1Sous réserve des dérogations prévues par la LACI, les décisions
+Art. 7333) 1Sous réserve des dérogations prévues par la LACI, les décisions
 en matière d'assurance-chômage rendues par le service de l'emploi, la
 CCNAC et les autres caisses de chômage peuvent faire l'objet d'une
 opposition écrite dans les 30 jours dès leur notification.
@@ -1280,25 +1277,27 @@ jours dès leur notification auprès du Tribunal cantonal.
 Les décisions contre lesquelles la voie de l'opposition n'est pas ouverte
 peuvent faire l'objet d'un recours dans les 30 jours dès leur notification auprès
 du Tribunal cantonal; il en est de même pour les décisions incidentes.
+4
 
-32)
+La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du
+27 juin 197934), s'appliquent pour le surplus.
 
-16
+33)
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 28 mai 2008 (FO 2008 N° 29) et
 er
 L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+34)
+RSN 152.130
+
+16
 
 813.10
-4
-
-La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du
-27 juin 197933), s'appliquent pour le surplus.
 Voies de droit
 dans les autres
 domaines
 
-Art. 7434) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
+Art. 7435) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
 que les décisions du service des migrations, peuvent faire l'objet d'un recours
 auprès du département, puis auprès du Tribunal cantonal.
 2
@@ -1315,7 +1314,7 @@ Dispositions pénales
 Dispositions
 pénales
 
-Art. 7535) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
+Art. 7536) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
 violation des dispositions de la présente loi,
 a) étant astreint à donner des renseignements ou à produire des documents,
 en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
@@ -1346,39 +1345,40 @@ représentant de ses obligations envers les personnes chargées du contrôle du
 marché de l'emploi ou pour faire cesser l'empêchement répond
 personnellement de cette infraction.
 
-33)
-
-RSN 152.130
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-35)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-34)
-
-17
-
-813.10
 CHAPITRE 8
 Dispositions finales
 Dispositions
-Art. 7636) 1Les partenaires sociaux disposent d'un délai échéant le 31
+Art. 7637) 1Les partenaires sociaux disposent d'un délai échéant le 31
 transitoires
 décembre 2014 pour modifier les conventions collectives de travail existantes
 relatives au salaire
 de manière à fixer des salaires satisfaisant aux exigences de l'article 32d.
 minimum
 a) délai de mise
-2
-A défaut d'accord dans le délai susmentionné, ou si le salaire minimum
 en œuvre
 
+35)
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+36)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+37)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 octobre 2014
+
+17
+
+813.10
+2
+
+A défaut d'accord dans le délai susmentionné, ou si le salaire minimum
 convenu est inférieur à celui fixé à l'article 32d, c'est ce dernier qui s'applique à
 partir du 1er janvier 2015.
-
 b) exceptions
 
-Art. 76a37) Sur préavis favorable de la commission tripartite "salaire
+Art. 76a38) Sur préavis favorable de la commission tripartite "salaire
 minimum", au sens de l'article 77, prise à la majorité qualifiée des trois quarts
 de ses membres, le Conseil d'Etat peut exceptionnellement prolonger, au
 maximum jusqu'au 31 décembre 2016, le délai fixé à l'article qui précède
@@ -1387,13 +1387,13 @@ lorsque la situation particulière d'une catégorie de travailleurs ou d'un sect
 
 c) commission
 
-Art. 7738) Le Conseil d'Etat désigne une commission tripartite "salaire
+Art. 7739) Le Conseil d'Etat désigne une commission tripartite "salaire
 minimum" chargée d'appuyer le Conseil d'Etat dans la mise en œuvre de
 l'article 34a de la Constitution.
 
 d) surveillance
 
-Art. 77a39) Pendant une période de huit années, la commission "salaire
+Art. 77a40) Pendant une période de huit années, la commission "salaire
 minimum" observe l'application des dispositions relatives au salaire minimum.
 Elle fait parvenir annuellement un rapport au Conseil d'Etat sur le résultat de
 ses observations. Elle peut faire des propositions.
@@ -1401,52 +1401,26 @@ ses observations. Elle peut faire des propositions.
 Abrogation
 
 Art. 78 Sont abrogés:
-a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199640);
+a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199641);
 b) le décret concernant le contrôle du marché cantonal de l'emploi, du
-24 octobre 200041);
-c) la loi concernant les contrats collectifs de travail, du 17 mai 193942);
+24 octobre 200042);
+c) la loi concernant les contrats collectifs de travail, du 17 mai 193943);
 d) le décret concernant le financement des mesures de crise destinées à lutter
 contre le chômage et à apporter un soutien aux personnes physiques
-victimes du chômage, du 25 mars 199243);
+victimes du chômage, du 25 mars 199244);
 e) le décret chargeant le Conseil d'Etat d'exécuter les dispositions de la loi
 fédérale permettant d'étendre le champ d'application de la convention
-collective de travail du 28 septembre 1956, du 15 avril 196944).
+collective de travail du 28 septembre 1956, du 15 avril 196945).
 
 Référendum et
 entrée en vigueur
 
 Art. 79
-36)
 
 1
 
 La présente loi est soumise au référendum facultatif.
-er
 
-Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 octobre 2014
-er
-Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
-38)
-er
-Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 octobre 2014
-39)
-er
-Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
-40)
-FO 1996 N° 75
-41)
-FO 2000 N° 84
-42)
-RLN I 734
-43)
-RLN XVI 394
-44)
-RLN IV 251
-37)
-
-18
-
-813.10
 2
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
@@ -1458,11 +1432,33 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 août 2004.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2004.
 
-19
+38)
+
+er
+
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 octobre 2014
+40)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+41)
+FO 1996 N° 75
+42)
+FO 2000 N° 84
+43)
+RLN I 734
+44)
+RLN XVI 394
+45)
+RLN IV 251
+39)
+
+18
 
 813.10
-
 Loi sur l'emploi et l'assurance chômage (LEmpl)
+
 TABLE DES MATIERES
 Articles
 CHAPITRE 1
@@ -1476,8 +1472,6 @@ Section 1
 Section 2
 
 Section 3:
-
-20
 
 But
 But ......................................................................
@@ -1559,6 +1553,8 @@ Répertoire des conventions collectives et des
 30
 31
 
+19
+
 813.10
 
 Section 4
@@ -1574,6 +1570,8 @@ Section 8:
 Section 9
 
 Section 10
+
+20
 
 contrats-types .....................................................
 
@@ -1674,7 +1672,6 @@ Ressortissants de pays tiers ...............................
 58
 59
 60
-21
 
 813.10
 
@@ -1684,8 +1681,6 @@ CHAPITRE 6
 
 CHAPITRE 7
 CHAPITRE 8
-
-22
 
 Procédure ...........................................................
 
@@ -1700,7 +1695,7 @@ d'intégration professionnelle
 
 a) répartition des dépenses entre l'Etat et les
 communes ......................................................
-b) part de l'Etat ....................................................
+b) Abrogé ............................................................
 c) part des communes .........................................
 Communes .........................................................
 Commissions nommées par le Conseil d'Etat .....
@@ -1749,3 +1744,5 @@ Référendum et entrée en vigueur ........................
 77a
 78
 79
+
+21
