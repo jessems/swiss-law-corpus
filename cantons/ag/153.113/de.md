@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2017-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2440/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.07.2017)
+Vom 10.04.2013 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ beschliesst:
 - b) die Genehmigung der Satzungen und der Auflösung von Gemeindeverbänden mit Zustimmung des Fachdepartements sowie die Kenntnisnahme des nachträglichen oder teilweisen Beitritts einer Gemeinde zu einem Gemeindeverband,
 - c) die Genehmigung und die Inkraftsetzung der Grundbücher,
 - d) die Herabsetzung und den Erlass von Grundbuchabgaben,
-- e) den Entscheid über Namensänderungsgesuche,
+- e) \* …
 - f) die Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke, in Absprache mit der Staatskanzlei,
 - g) die Aufsicht über die Grundbuchämter,
 - h) die Anstellung und die Entlassung von Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für die Bezirke und der kantonalen Staatsanwaltschaft, sowie von Jugendanwältinnen und -anwälten,
@@ -55,7 +55,7 @@ beschliesst:
 - d) die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
 - e) den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz (VKG) vom 4. November 2009[^3] sowie den Entscheid über die Anfertigung von Repliken einzelner Teile des Silberschatzes zu Verkaufszwecken,
 - f) die Erteilung von Ausnahmebewilligungen gemäss § 22 Abs. 2 des Schulgesetzes vom 17. März 1981[^4],
-- g) \* die Entgegennahme von Meldungen und die Aufsicht für Dienstleistungsangebote in der Familienpflege gemäss Art. 20a ff. der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^5].
+- g) \* …
 
 ###### § 3 Zuständigkeit des Departements Finanzen und Ressourcen
 
@@ -69,19 +69,19 @@ beschliesst:
 <sup>1</sup> Das Departement Gesundheit und Soziales ist zuständig für
 
 - a) die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG und der Psychiatrischen Dienste Aargau AG,
-- b) die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^6]; dagegen kann Beschwerde beim Bundesverwaltungsgericht geführt werden (Art. 53 KVG). Vorbehalten bleibt die Zuständigkeit des Regierungsrats für die übrigen, vom KVG der Genehmigungsbehörde übertragenen Aufgaben.
+- b) die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^5]; dagegen kann Beschwerde beim Bundesverwaltungsgericht geführt werden (Art. 53 KVG). Vorbehalten bleibt die Zuständigkeit des Regierungsrats für die übrigen, vom KVG der Genehmigungsbehörde übertragenen Aufgaben.
 
 ###### § 5 Zuständigkeit des Departements Bau, Verkehr und Umwelt
 
 <sup>1</sup> Das Departement Bau, Verkehr und Umwelt ist zuständig für
 
 - a) die Genehmigung von Abrechnungen über die Verkehrsinfrastruktur des Aufgabenbereichs 640 (Spezialfinanzierung Strassenrechnung),
-- b) Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässerung und die Bodenverbesserungen im Gebiet der Reussebene (Reusstalgesetz) vom 15. Oktober 1969[^7],
-- c) Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und Landschaftsschutz (NLD) vom 26. Februar 1985[^8],
-- d) die Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977[^9], § 10 des Dekrets über den Schutz der Reuss und ihrer Ufer unterhalb Bremgarten (Reussuferschutzdekret, RUD) vom 17. März 1966[^10], § 11 des Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986[^11] und § 13 des Dekrets über den Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989[^12] bis zu einer Höhe von Fr. 10'000.–,
+- b) Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässerung und die Bodenverbesserungen im Gebiet der Reussebene (Reusstalgesetz) vom 15. Oktober 1969[^6],
+- c) Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und Landschaftsschutz (NLD) vom 26. Februar 1985[^7],
+- d) die Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977[^8], § 10 des Dekrets über den Schutz der Reuss und ihrer Ufer unterhalb Bremgarten (Reussuferschutzdekret, RUD) vom 17. März 1966[^9], § 11 des Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986[^10] und § 13 des Dekrets über den Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989[^11] bis zu einer Höhe von Fr. 10'000.–,
 - e) den Beschluss über Ausgaben für Einzelmassnahmen technischer Natur zu Gunsten des öffentlichen Verkehrs bis zum Betrag von Fr. 500'000.–,
 - f) die Bestimmung der Präsidentin oder des Präsidenten der Kommission für Landschafts- und Ortsbildschutz,
-- g) die Bewilligung von Verpflichtungskrediten bis Fr. 3 Mio. für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969[^13],
+- g) die Bewilligung von Verpflichtungskrediten bis Fr. 3 Mio. für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969[^12],
 - h) die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG, der Axpo Holding AG und der BDWM Transport AG,
 - i) die Vertretung des Kantons im A-Welle-Rat des Tarifverbunds A-Welle, bezüglich der Abnahme der Jahresrechnung des Tarifverbunds A-Welle im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 - j) die Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen.
@@ -92,7 +92,7 @@ beschliesst:
 
 <sup>2</sup> Das sachzuständige Departement kann mit Zustimmung der Staatskanzlei Beiträge zulasten der Kompetenzsumme des Regierungsrats bis zum Betrag von Fr. 20'000.– gewähren.
 
-<sup>3</sup> Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^14].
+<sup>3</sup> Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^13].
 
 <sup>4</sup> Der Kantonale Führungsstab (KFS) ist zuständig für das Stellen von Hilfsbegehren für militärische Katastrophenhilfe an die Armee.
 
@@ -118,13 +118,13 @@ beschliesst:
 
 <sup>1</sup> Das Departement Volkswirtschaft und Inneres ist zuständig für
 
-- a) Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^15],
-- b) Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^16],
+- a) Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^14],
+- b) Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^15],
 - c) Beschwerden gegen Verfügungen der Grundbuchämter,
 - d) Beschwerden gegen Verfügungen des Strassenverkehrsamts,
 - e) Beschwerden gegen Verfügungen des Gemeinderats betreffend die Verlängerung der Öffnungszeiten eines Gastgewerbebetriebs für einen bestimmten Anlass,
 - f) Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
-- g) Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss § 102 Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 9. Juli 2003[^17],
+- g) Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss § 102 Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 9. Juli 2003[^16],
 - h) Beschwerden gegen Verfügungen des Amts für Wirtschaft und Arbeit (AWA) im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallversicherungsgesetzgebung ergangen sind.
 
 ###### § 11 Zuständigkeit des Departements Bildung, Kultur und Sport
@@ -132,7 +132,8 @@ beschliesst:
 <sup>1</sup> Das Departement Bildung, Kultur und Sport ist zuständig für \*
 
 - a) \* Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen respektive der Rektorin oder des Rektors der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
-- b) \* Beschwerden gegen Entscheide des Gemeinderats im Bereich Bewilligung und Aufsicht in der Familienpflege gemäss § 55e Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911.
+- b) \* …
+- c) \* Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai 2017[^17].
 
 ###### § 12 Zuständigkeit des Departements Gesundheit und Soziales
 
@@ -140,8 +141,8 @@ beschliesst:
 
 - a) Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung,
 - b) Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
-- c) \* Beschwerden gegen Entscheide des Gemeinderats im Bereich Meldepflicht und Aufsicht in der Tagespflege sowie im Bereich Bewilligung und Aufsicht in der Tagesbetreuung gemäss § 55e Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^18],
-- d) Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^19],
+- c) \* …
+- d) Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^18],
 - e) Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
 - f) \* Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
 - g) \* Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete.
@@ -153,7 +154,7 @@ beschliesst:
 - a) Beschwerden gegen Entscheide der Gemeinderäte
   -  in Anwendung der Bau- und Umweltschutzgesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung,
   -  in Anwendung der Gewässerschutzgesetzgebung,
-  -  über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^20],
+  -  über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^19],
   -  über Verkehrsbeschränkungen und -anordnungen,
 - b) den Entscheid über Einwendungen und bereinigte Strassenbauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 1 Mio. sowie den Entscheid über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1 Mio.; der Regierungsrat bleibt zuständig, sofern in Fällen der gleichzeitigen Erteilung des Enteignungsrechts die betroffenen Grundeigentümerinnen und Grundeigentümer Einwendungen gegen die Enteignung vorgebracht haben,
 - c) Beschwerden gegen Verfügungen der Kreisforstämter im Vollzugsbereich der Waldgesetzgebung über
@@ -227,20 +228,32 @@ Grünenfelder
 | 10.04.2013 | 01.01.2014 | § 12 Abs. 1, lit. c) | geändert | 2013/7-06 |
 | 29.04.2015 | 01.07.2015 | § 1 Abs. 1, lit. o) | geändert | 2015/3-12 |
 | 15.03.2017 | 01.05.2017 | § 16a | eingefügt | 2017/4-09 |
+| 03.05.2017 | 01.01.2018 | § 11 Abs. 1, lit. b) | geändert | 2017/8-03 |
+| 03.05.2017 | 01.01.2018 | § 11 Abs. 1, lit. c) | eingefügt | 2017/8-03 |
 | 17.05.2017 | 01.07.2017 | § 12 Abs. 1, lit. f) | geändert | 2017/5-29 |
 | 17.05.2017 | 01.07.2017 | § 12 Abs. 1, lit. g) | eingefügt | 2017/5-29 |
+| 27.09.2017 | 01.01.2018 | § 1 Abs. 1, lit. e) | aufgehoben | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 2 Abs. 1, lit. g) | aufgehoben | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 11 Abs. 1, lit. b) | aufgehoben | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 12 Abs. 1, lit. c) | aufgehoben | 2017/9-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.04.2013 | 01.08.2013 | Erstfassung | 2013/3-19 |
+| § 1 Abs. 1, lit. e) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 1 Abs. 1, lit. o) | 29.04.2015 | 01.07.2015 | geändert | 2015/3-12 |
 | § 2 Abs. 1, lit. g) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
+| § 2 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 11 Abs. 1 | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 11 Abs. 1, lit. b) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
+| § 11 Abs. 1, lit. b) | 03.05.2017 | 01.01.2018 | geändert | 2017/8-03 |
+| § 11 Abs. 1, lit. b) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
+| § 11 Abs. 1, lit. c) | 03.05.2017 | 01.01.2018 | eingefügt | 2017/8-03 |
 | § 12 Abs. 1, lit. c) | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
+| § 12 Abs. 1, lit. c) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 12 Abs. 1, lit. f) | 17.05.2017 | 01.07.2017 | geändert | 2017/5-29 |
 | § 12 Abs. 1, lit. g) | 17.05.2017 | 01.07.2017 | eingefügt | 2017/5-29 |
 | § 16a | 15.03.2017 | 01.05.2017 | eingefügt | 2017/4-09 |
@@ -249,19 +262,18 @@ Grünenfelder
 [^2]: SAR 271.200
 [^3]: SAR 495.211
 [^4]: SAR 401.100
-[^5]: SR 211.222.338
-[^6]: SR 832.10
-[^7]: SAR 761.600
-[^8]: SAR 785.110
-[^9]: SAR 787.320
-[^10]: SAR 761.520
-[^11]: SAR 787.350
-[^12]: SAR 761.530
-[^13]: SAR 751.100
-[^14]: SAR 131.100
-[^15]: SAR 171.100
-[^16]: SAR 661.710
-[^17]: SAR 253.111
-[^18]: SAR 210.100
-[^19]: SAR 851.211
-[^20]: SAR 991.100
+[^5]: SR 832.10
+[^6]: SAR 761.600
+[^7]: SAR 785.110
+[^8]: SAR 787.320
+[^9]: SAR 761.520
+[^10]: SAR 787.350
+[^11]: SAR 761.530
+[^12]: SAR 751.100
+[^13]: SAR 131.100
+[^14]: SAR 171.100
+[^15]: SAR 661.710
+[^16]: SAR 253.111
+[^17]: SAR 405.112
+[^18]: SAR 851.211
+[^19]: SAR 991.100
