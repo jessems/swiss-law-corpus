@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.12"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-11-01"
-source: "https://zh.odat.ch/cc/704.12-078.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/704.12-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23906"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,15 +24,15 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Kantonale Vermessungsaufsicht im Sinne von Art. 42 der Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)[^4] ist die kantonale Fachstelle für das Vermessungswesen. Diese vollzieht die Aufgaben der amtlichen Vermessung gemäss § 21 KGeoIG[^3].
+<sup>1</sup> Kantonale Vermessungsaufsicht im Sinne von Art. 42 der Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)[^4] ist die kantonale Fachstelle für das Katasterwesen. Diese vollzieht die Aufgaben der amtlichen Vermessung gemäss § 21 KGeoIG[^3].[^5]
 
 <sup>2</sup> Die Fachstelle
 
 - a. genehmigt die Vermessungsverträge und Dienstanweisungen,
 - b. regelt die Datenbeschreibung, die Anforderungen an die Genauigkeit und Zuverlässigkeit der Daten sowie den Detaillierungsgrad,
-- c. erstellt die Umsetzungspläne gemäss Art. 3 Abs. 2 VAV[^4] und Art. 2 der Technischen Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung (TVAV)[^5] und bestimmt den Nachführungszyklus der periodischen Nachführung gemäss Art. 24 Abs. 3 VAV[^4],
+- c. erstellt die Umsetzungspläne gemäss Art. 3 Abs. 2 VAV[^4] und Art. 2 der Technischen Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung (TVAV)[^6] und bestimmt den Nachführungszyklus der periodischen Nachführung gemäss Art. 24 Abs. 3 VAV[^4],
 - d. bezeichnet die Stelle gemäss Art. 43 Abs. 2 VAV[^4], die für den originalen und massgeblichen Bestand der amtlichen Vermessung zuständig ist,
-- e. meldet dem Bundesamt für Landestopografie die Flüge zur Erfassung von Geobasisdaten gemäss Art. 27 der Verordnung vom 21. Mai 2008 über die Landesvermessung (LVV)[^6] und koordiniert die Flüge zur Erfassung von Geodaten nach § 3 Abs. 1 KGeoIG[^3].
+- e. meldet dem Bundesamt für Landestopografie die Flüge zur Erfassung von Geobasisdaten gemäss Art. 27 der Verordnung vom 21. Mai 2008 über die Landesvermessung (LVV)[^7] und koordiniert die Flüge zur Erfassung von Geodaten nach § 3 Abs. 1 KGeoIG[^3].
 
 # 2. Abschnitt: Inhalt der amtlichen Vermessung
 
@@ -46,7 +46,7 @@ beschliesst:
 - d. Durchleitungs- und Wegrechte, die in das Grundbuch aufgenommen werden,
 - e. Textpositionen für die Übersichtsplanproduktion.
 
-<sup>2</sup> Die Gemeinden können im Rahmen des kantonalen Objektkatalogs den Inhalt der amtlichen Vermessung erweitern.
+<sup>2</sup> Die Gemeinden können ergänzend zum kantonalen Objektkatalog den Inhalt der amtlichen Vermessung erweitern.[^5]
 
 # 3. Abschnitt: Vermarkung
 
@@ -58,13 +58,13 @@ Bei der Ersterhebung und der Erneuerung bei Güterzusammenlegungen sind die Grun
 
 ###### § 4 Grenzbereinigungen
 
-Grenzbereinigungen im Sinne von Art. 14 Abs. 2 VAV[^4] können als vereinfachte Landumlegung gemäss § 78 des Landwirtschaftsgesetzes vom 2. September 1979[^7]
+Grenzbereinigungen im Sinne von Art. 14 Abs. 2 VAV[^4] können als vereinfachte Landumlegung gemäss § 78 des Landwirtschaftsgesetzes vom 2. September 1979[^8]
 
 durchgeführt werden.
 
-###### § 5 Zusammengebaute Gebäude
+###### § 5[^5] Zusammengebaute Gebäude
 
-Bei zusammengebauten Gebäuden gilt in der Regel die Mitte der Brand- oder Grenzmauer im Erdgeschoss als Grenze.
+Bei zusammengebauten Gebäuden gilt in der Regel die Mitte der Trenn- oder Grenzmauer im Erdgeschoss als Grenze.
 
 ###### § 6 Hoheitsgrenzen
 
@@ -74,9 +74,9 @@ Hoheitsgrenzen dürfen Grundstücke nicht durchschneiden.
 
 <sup>1</sup> Die Pläne, in denen die Lage der provisorischen oder definitiven Grenzzeichen eingetragen worden sind, werden während 30 Tagen öffentlich aufgelegt.
 
-<sup>2</sup> Während der Auflagefrist kann jede Person, die in ihren Interessen betroffen ist, gegen die Pläne beim Gemeinderat schriftlich und begründet Einsprache erheben. Der Gemeinderat erledigt die Einsprachen soweit möglich auf dem Weg der Verständigung.
+<sup>2</sup> Während der Auflagefrist kann jede Person, die in ihren Interessen betroffen ist, gegen die Pläne beim Gemeindevorstand[^9] schriftlich und begründet Einsprache erheben. Der Gemeindevorstand[^9] erledigt die Einsprachen soweit möglich auf dem Weg der Verständigung.
 
-<sup>3</sup> Kann eine Einsprache nicht einvernehmlich erledigt werden, überweist sie der Gemeinderat an das Grundbuchamt. Dieses verfährt nach § 271 EG ZGB[^8].
+<sup>3</sup> Kann eine Einsprache nicht einvernehmlich erledigt werden, überweist sie der Gemeindevorstand[^9] an das Grundbuchamt. Dieses verfährt nach § 271 EG ZGB[^10].
 
 ## B. Anbringen der Vermessungszeichen
 
@@ -109,15 +109,15 @@ Auf das Anbringen von Grenzzeichen kann nach Weisung der Vermessungsaufsicht ver
 
 ###### § 12 Rechtsmittel
 
-<sup>1</sup> Während der Auflagefrist kann jede Person, die in ihren Interessen betroffen ist, gegen die aufgelegten Unterlagen gemäss Art. 28 Abs. 2 VAV[^4] und den Güterzettel beim Gemeinderat schriftlich und begründet Einsprache erheben. Der Gemeinderat erledigt die Einsprachen soweit möglich auf dem Weg der Verständigung.
+<sup>1</sup> Während der Auflagefrist kann jede Person, die in ihren Interessen betroffen ist, gegen die aufgelegten Unterlagen gemäss Art. 28 Abs. 2 VAV[^4] und den Güterzettel beim Gemeindevorstand[^9] schriftlich und begründet Einsprache erheben. Der Gemeindevorstand[^9] erledigt die Einsprachen soweit möglich auf dem Weg der Verständigung.
 
 <sup>2</sup> Gehen keine Einsprachen ein oder können diese gütlich erledigt werden, gilt die Vermessung als anerkannt. Die Kosten für nachträgliche Berichtigungen hat die Grundeigentümerin oder der Grundeigentümer zu tragen.
 
-<sup>3</sup> Gegen den Entscheid des Gemeinderats kann Rekurs an die Baudirektion erhoben werden.
+<sup>3</sup> Gegen den Entscheid des Gemeindevorstands[^9] kann Rekurs an die Baudirektion erhoben werden.
 
 ###### § 13 Genehmigung
 
-Die Baudirektion genehmigt die Ersterhebung oder die Erneuerung bei Güterzusammenlegungen. Sie stützt sich dabei auf den Verifikationsbericht der Vermessungsaufsicht und auf den Bericht des Gemeinderates über die Planauflage und die erstinstanzliche Erledigung von Einsprachen.
+Die Baudirektion genehmigt die Ersterhebung oder die Erneuerung bei Güterzusammenlegungen. Sie stützt sich dabei auf den Verifikationsbericht der Vermessungsaufsicht und auf den Bericht des Gemeindevorstands[^9] über die Planauflage und die erstinstanzliche Erledigung von Einsprachen.
 
 ###### § 14 Flächendifferenz bei Erneuerungen
 
@@ -127,9 +127,9 @@ Nach einer Erneuerung, welche die Informationsebene Liegenschaften einschliesst,
 
 ###### § 15 Nachführungsstelle
 
-<sup>1</sup> Die Gemeinden sind zuständig für die laufende Nachführung gemäss Art. 23 VAV[^4]. Auf dem Gebiet des Flughafens Zürich ist die Flughafenbetreiberin für die laufende Nachführung zuständig.
+<sup>1</sup> Die Gemeinden sind zuständig für die laufende Nachführung gemäss Art. 23 VAV[^4]. Für besondere Gebiete kann der Regierungsrat die Zuständigkeit abweichend regeln.[^5]
 
-<sup>2</sup> Die Arbeiten der laufenden Nachführung sind durch Personen auszuführen, die im Geometer-Register gemäss Art. 17 ff. der Geometerverordnung vom 21. Mai 2008[^9] eingetragen sind (Nachführungsstellen).
+<sup>2</sup> Die Arbeiten der laufenden Nachführung sind durch Personen auszuführen, die im Geometer-Register gemäss Art. 17 ff. der Geometerverordnung vom 21. Mai 2008[^11] eingetragen sind (Nachführungsstellen).
 
 <sup>3</sup> Die Nachführungsstellen erhalten von allen staatlichen Organisationen, Behörden und Amtsstellen unentgeltlich diejenigen Eigentums-, Grundstücks- und Gebäudedaten, die sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
@@ -139,7 +139,7 @@ Nach einer Erneuerung, welche die Informationsebene Liegenschaften einschliesst,
 
 <sup>2</sup> Während einer Erneuerung, bei der die Informationsebenen Fixpunkte und Liegenschaften nicht betroffen sind, bleibt die Nachführungsgeometerin oder der Nachführungsgeometer verantwortlich für die Nachführung.
 
-<sup>3</sup> Aus wichtigen Gründen kann der Gemeinderat im Einvernehmen mit der Vermessungsaufsicht eine andere Regelung treffen.
+<sup>3</sup> Aus wichtigen Gründen kann der Gemeindevorstand[^9] im Einvernehmen mit der Vermessungsaufsicht eine andere Regelung treffen.
 
 <sup>4</sup> Die Vermessungsaufsicht bestimmt die Einzelheiten der Daten- und Aktenübergabe.
 
@@ -167,8 +167,10 @@ Die Baudirektion setzt den Gebührentarif für die laufende Nachführung fest.
   - 8. Änderungen von Kantons- und Gemeindegrenzen;
 - e. von den Werkeigentümerinnen und Werkeigentümern:
   - 1. Erstellung, Abbruch und Veränderungen von oberirdischen Hoch- und Höchstspannungsleitungen,
-  - 2. Erstellung, Abbruch, Veränderungen und Druckverminderung von Rohrleitungen (einschliesslich der Signalpunkte zur Kennzeichnung der Lage) gemäss Rohrleitungsgesetz vom 4. Oktober 1963[^10];
-- f. von der Gebäudeversicherung Kanton Zürich: Gebäudedaten (Gebäudeversicherungsnummer, Gebäudeadresse, -art, -volumen und -status, Erstellungsjahr, Nutzungscode und -beschrieb, Schätzdatum und -grund, Meldegründe, Gebäudereferenz, Bauzeitversicherung).
+  - 2. Erstellung, Abbruch, Veränderungen und Druckverminderung von Rohrleitungen (einschliesslich der Signalpunkte zur Kennzeichnung der Lage) gemäss Rohrleitungsgesetz vom 4. Oktober 1963[^12];
+- f. [^5] von der Gebäudeversicherung Kanton Zürich:
+  - 1. Gebäudedaten (Gebäudeversicherungsnummer, Gebäudeadresse, -art, -volumen und -status, Erstellungsjahr, Nutzungscode und -beschrieb),
+  - 2. weitere Informationen (Schätzdatum und -grund, Meldegründe, Gebäudereferenz, Bauzeitversicherung).
 
 <sup>2</sup> Wird ein Lagefixpunkt 1 oder 2 oder ein Höhenfixpunkt 1 oder 2 gefährdet oder zerstört, melden die Verursacherin oder der Verursacher, die Grundeigentümerin oder der Grundeigentümer, die Nachführungsstelle sowie kommunale und kantonale Amtsstellen dies unverzüglich der Vermessungsaufsicht.
 
@@ -176,13 +178,13 @@ Die Baudirektion setzt den Gebührentarif für die laufende Nachführung fest.
 
 ###### § 19 Nachführungsfrist
 
-<sup>1</sup> Bewilligte Bauten und Anlagen sind in der Regel spätestens auf den Zeitpunkt der Baufreigabe nach § 326 des Planungs- und Baugesetzes (PBG) vom 7. September 1975[^11], ausgeführte Bauten und Anlagen innert eines Jahres seit der Bauvollendung in die amtliche Vermessung aufzunehmen.
+<sup>1</sup> Bewilligte Bauten und Anlagen sind in der Regel spätestens auf den Zeitpunkt der Baufreigabe nach § 326 des Planungs- und Baugesetzes (PBG) vom 7. September 1975[^13], ausgeführte Bauten und Anlagen innert eines Jahres seit der Bauvollendung in die amtliche Vermessung aufzunehmen.
 
 <sup>2</sup> Die Vermessungsaufsicht regelt die Einzelheiten über die aufzunehmenden Objekte.
 
 ###### § 20 Mutationen
 
-<sup>1</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer erstellt zuhanden des Grundbuchamtes einen Mutationsplan und eine Mutationstabelle gemäss Art. 66 TVAV[^5] (Mutationsurkunde) mit Grundstücksbeschreibung für:
+<sup>1</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer erstellt zuhanden des Grundbuchamtes einen Mutationsplan und eine Mutationstabelle gemäss Art. 66 TVAV[^6] (Mutationsurkunde) mit Grundstücksbeschreibung für:
 
 - a. Grenzänderungen,
 - b. die Errichtung, Änderung und Löschung von flächenmässig ausgeschiedenen selbstständigen und dauernden Rechten.
@@ -216,12 +218,11 @@ Die Vermessungsaufsicht erlässt Weisungen über die Verwaltung, Archivierung un
 - c. wie der Datenaustausch zu gewährleisten ist,
 - d. die Auflagen und Bedingungen für die Datennutzung.
 
-<sup>2</sup> Die Vermessungsaufsicht ist zuständig für
+<sup>2</sup> Die Vermessungsaufsicht ist zuständig für[^5]
 
 - a. die Erstellung und Abgabe des Basisplans der amtlichen Vermessung,
-- b. den Betrieb des zentralen Datenportals für die Abgabe der Daten,
-- c. den Datenaustausch zwischen den Behörden und Amtsstellen des Bundes, des Kantons und der Gemeinden,
-- d. die Bewilligung der gewerblichen Nutzung von Auszügen und Auswertungen der amtlichen Vermessung.
+- b. die Bereitstellung der zentralen Download-Dienste für Daten der amtlichen Vermessung,
+- c. den Datenaustausch zwischen den Behörden und Amtsstellen des Bundes, des Kantons und der Gemeinden.
 
 # 7. Abschnitt: Kostentragung und Beiträge
 
@@ -248,7 +249,7 @@ Zur Zahlung der Vermessungskosten verpflichtet ist die Person, die im Zeitpunkt 
 
 ###### § 28 Rechtsmittel
 
-Gegen die beabsichtigte Kostenverlegung bei der Ersterhebung kann Einsprache beim Gemeinderat erhoben werden. Der Gemeinderat erledigt Einsprachen soweit möglich auf dem Weg der Verständigung.
+Gegen die beabsichtigte Kostenverlegung bei der Ersterhebung kann Einsprache beim Gemeindevorstand[^9] erhoben werden. Der Gemeindevorstand[^9] erledigt Einsprachen soweit möglich auf dem Weg der Verständigung.
 
 ## B. Beiträge
 
@@ -277,15 +278,15 @@ Gegen die beabsichtigte Kostenverlegung bei der Ersterhebung kann Einsprache bei
 
 ###### § 31 Geografische Namen der amtlichen Vermessung
 
-<sup>1</sup> Die Vermessungsaufsicht ist in Zusammenarbeit mit den Gemeinden für die Festlegung der geografischen Namen der amtlichen Vermessung gemäss Art. 8 der Verordnung vom 21. Mai 2008 über die geografischen Namen (GeoNV)[^12] und für die Gebietszuordnung zuständig.
+<sup>1</sup> Die Vermessungsaufsicht ist in Zusammenarbeit mit den Gemeinden für die Festlegung der geografischen Namen der amtlichen Vermessung gemäss Art. 8 der Verordnung vom 21. Mai 2008 über die geografischen Namen (GeoNV)[^14] und für die Gebietszuordnung zuständig.
 
 <sup>2</sup> Sie regelt das Verfahren für das Erheben, Nachführen und Verwalten dieser Namen.
 
-<sup>3</sup> Sie setzt eine Nomenklaturkommission gemäss Art. 9 GeoNV[^12] ein.
+<sup>3</sup> Der Regierungsrat setzt eine Nomenklaturkommission gemäss Art. 9 GeoNV[^14] ein.[^5]
 
 ###### § 32 Postalische Ortschaften
 
-<sup>1</sup> Die Vermessungsaufsicht ist die zuständige kantonale Stelle gemäss Art. 21 GeoNV[^12].
+<sup>1</sup> Die Vermessungsaufsicht ist die zuständige kantonale Stelle gemäss Art. 21 GeoNV[^14].
 
 <sup>2</sup> Sie arbeitet mit den Gemeinden, der Schweizerischen Post und dem Zürcher Verkehrsverbund zusammen.
 
@@ -301,15 +302,13 @@ Gegen die beabsichtigte Kostenverlegung bei der Ersterhebung kann Einsprache bei
 
 # 9. Abschnitt: Gebäudeadressen
 
-###### § 34
+###### § 34[^5]
 
-<sup>1</sup> Die Gemeinden teilen den Bauten gemäss § 2 lit. a und b eine Gebäudeadresse zu. Sie können bei Kleinbauten bis 10 m² davon absehen.
+<sup>1</sup> Die Gemeinden teilen den Bauten gemäss § 2 Abs. 1 lit. a und b eine Gebäudeadresse zu.
 
 <sup>2</sup> Die Gebäudeadresse setzt sich aus der Ortschaft, der Postleitzahl, der Lokalisation und der Hausnummer zusammen.
 
-<sup>3</sup> Die Gemeinden erstellen ein Verzeichnis der Gebäudeadressen und machen es öffentlich zugänglich.
-
-<sup>4</sup> Die Vermessungsaufsicht regelt das Verfahren für das Festsetzen, Erheben und Nachführen der Gebäudeadressen und erlässt Weisungen zur Gebäudeadressierung.
+<sup>3</sup> Die Vermessungsaufsicht regelt das Verfahren für das Festsetzen, Erheben und Nachführen der Gebäudeadressen und erlässt Weisungen zur Gebäudeadressierung.
 
 # 10. Abschnitt: Schlussbestimmungen
 
@@ -321,23 +320,25 @@ Die Vermessungsaufsicht legt das Lagebezugssystem gemäss Art. 57 Abs. 2 VAV[^4]
 
 Bis zur Einführung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen entrichtet der Kanton Kostenanteile von 20% der beitragsberechtigten Kosten für die Erhebung
 
-- a. der Nutzungszonen gemäss §§ 36, 39 und 46 Abs. 2 und 3 PBG[^11] und der Gestaltungspläne ausserhalb dieser Zonen,
+- a. der Nutzungszonen gemäss §§ 36, 39 und 46 Abs. 2 und 3 PBG[^13] und der Gestaltungspläne ausserhalb dieser Zonen,
 - b. der Grundwasserschutzzonen,
-- c. der Baulinien gemäss § 96 PBG[^11],
-- d. der Gewässerabstandslinien gemäss § 67 PBG[^11],
-- e. der Waldabstandslinien gemäss § 66 PBG[^11],
-- f. der Waldgrenzen gemäss Art. 13 des Bundesgesetzes vom 4. Oktober 1991 über den Wald[^13].
+- c. der Baulinien gemäss § 96 PBG[^13],
+- d. der Gewässerabstandslinien gemäss § 67 PBG[^13],
+- e. der Waldabstandslinien gemäss § 66 PBG[^13],
+- f. der Waldgrenzen gemäss Art. 13 des Bundesgesetzes vom 4. Oktober 1991 über den Wald[^15].
 
 [^1]: OS 67, 369; Begründung siehe ABl 2012-07-13.
 [^2]: Inkrafttreten: 1. November 2012.
 [^3]: LS 704.1.
 [^4]: SR 211.432.2.
-[^5]: SR 211.432.21.
-[^6]: SR 510.626.
-[^7]: LS 910.1.
-[^8]: LS 230.
-[^9]: SR 211.432.261.
-[^10]: SR 746.1.
-[^11]: LS 700.1.
-[^12]: SR 510.625.
-[^13]: SR 921.0.
+[^5]: Fassung gemäss RRB vom 30. August 2017 (OS 72, 510; ABl 2017-09-15). In Kraft seit 1. Januar 2018.
+[^6]: SR 211.432.21.
+[^7]: SR 510.626.
+[^8]: LS 910.1.
+[^9]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^10]: LS 230.
+[^11]: SR 211.432.261.
+[^12]: SR 746.1.
+[^13]: LS 700.1.
+[^14]: SR 510.625.
+[^15]: SR 921.0.
