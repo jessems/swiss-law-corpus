@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.41"
 title: "Verordnung über die Information und den Datenschutz"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/170.41-062.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/170.41-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23589"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -65,7 +65,7 @@ Das öffentliche Organ veröffentlicht wichtige Informationen aus seinem Zustän
 
 ###### § 6 Verzeichnis von Informationsbeständen
 
-Das Verzeichnis der Informationsbestände nach § 14 Abs. 4 IDG enthält insbesondere Angaben über das Ordnungssystem, das eine Übersicht über den Aufgabenbereiche des öffentlichen Organs vermittelt (Registraturplan), und über alle systematisch erschliessbaren Datensammlungen.
+Das Verzeichnis der Informationsbestände nach § 14 Abs. 4 IDG enthält insbesondere Angaben über das Ordnungssystem, das eine Übersicht über die Aufgabenbereiche des öffentlichen Organs vermittelt (Registraturplan), und über alle systematisch erschliessbaren Datensammlungen.
 
 # 3. Abschnitt: Informationszugang auf Gesuch
 
@@ -314,7 +314,7 @@ In verwaltungsinternen Rechtsmittelverfahren gegen kantonale Anordnungen, die si
 
 ###### § 35 Gebühren
 
-<sup>1</sup> Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^6] und die Verordnung über die Gebühren der Gemeindebehörden vom 8. Dezember 1966[^7].
+<sup>1</sup> Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^6] und der Gebührenordnung der Gemeinden.[^7]
 
 <sup>2</sup> Die Gebühren für die Gewährung des Informationszugangs richten sich nach dem Anhang zu dieser Verordnung.
 
@@ -358,8 +358,11 @@ Franken
 
 Arbeitsaufwand für die Prüfung und die Vorbereitung von amtlichen Dokumenten
 
-- pro Stunde 100.— Teilnahme am Informationszugang
-- pro Stunde 100.—
+- pro Stunde
+  - 100. — Teilnahme am Informationszugang
+- pro Stunde
+  - 100.
+- —
 
 [^1]: OS 63, 319; Begründung siehe ABl 2008, 916.
 [^2]: LS 170.4.
@@ -367,4 +370,4 @@ Arbeitsaufwand für die Prüfung und die Vorbereitung von amtlichen Dokumenten
 [^4]: SR 235.11.
 [^5]: SR 235.13.
 [^6]: LS 682.
-[^7]: LS 681.
+[^7]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 311; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
