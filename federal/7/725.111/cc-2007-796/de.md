@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Nationalstrassenverordnung vom 7. November 2007 (NSV)"
 short: "NSV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Nationalstrassenverordnung
 725.111
 
 (NSV)
-vom 7. November 2007 (Stand am 1. Januar 2016)
+vom 7. November 2007 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 7 Absatz 2, 21 Absatz 3, 41 Absatz 2, 44 Absatz 2, 49a
+gestützt auf die Artikel 7 Absatz 2, 7a Absatz 3, 21 Absatz 3, 41 Absatz 2, 49a
 Absatz 3, 60 und 62a Absätze 3, 5 und 7 des Bundesgesetzes vom 8. März 19601
-über die Nationalstrassen (NSG),
-sowie die Artikel 3 und 106 Absatz 1 des Strassenverkehrsgesetzes vom
-19. Dezember 19582 (SVG),
+über die Nationalstrassen (NSG)
+und auf die Artikel 3 und 106 Absatz 1 des Strassenverkehrsgesetzes
+vom 19. Dezember 19582 (SVG),3
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -63,14 +63,16 @@ und Anlagen;
 
 f.
 
-Einrichtungen für den Unterhalt und den Betrieb der Strassen wie Stützpunkte, Werkhöfe, Schadenwehren, Materialdepots, Fernmeldeanlagen, Vorrichtungen für Gewichts- und andere Verkehrskontrollen sowie Einrichtungen für die Verkehrsüberwachung, Strassenzustands- und Wettererfassung,
-einschliesslich der erforderlichen Datenbanken;
+Einrichtungen für den Unterhalt und den Betrieb der Strassen wie Stützpunkte, Werkhöfe, Schadenwehren, Materialdepots, Fernmeldeanlagen, Vorrichtungen für Gewichts- und andere Verkehrskontrollen sowie Einrichtun-
 
 AS 2007 5957
 1
 SR 725.11
 2
 SR 741.01
+3
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
 
 1
 
@@ -78,6 +80,8 @@ SR 741.01
 
 Verkehrswege
 
+gen für die Verkehrsüberwachung, Strassenzustands- und Wettererfassung,
+einschliesslich der erforderlichen Datenbanken;
 g.
 
 Bauten und Anlagen zur Entwässerung, Beleuchtung und Lüftung sowie Sicherheitseinrichtungen und Werkleitungen;
@@ -86,10 +90,10 @@ h.
 
 Verkehrseinrichtungen wie Signale, Signalanlagen, Markierungen, Einfriedungen und Blendschutz;
 
-i.
+i.4
 
 Einrichtungen für die Führung, Erfassung und Beeinflussung des Verkehrs
-und für das Verkehrsmanagement, wie Verkehrsmanagementzentralen, Verkehrsleitsysteme und Verkehrserfassungssysteme, einschliesslich der erforderlichen Datenbanken;
+und für das Verkehrsmanagement, wie Verkehrsmanagementzentralen, Warteräume, Abstellplätze, Verkehrsleitsysteme und Verkehrserfassungssysteme, einschliesslich der erforderlichen Datenbanken;
 
 j.
 
@@ -110,12 +114,51 @@ n.
 Abstellspuren und -flächen im Bereich der Nationalstrassen, einschliesslich
 Zu- und Wegfahrten;
 
-o.3 Grenzzollanlagen, mit Ausnahme der Infrastrukturen, die der Zollabfertigung dienen.
+o.5 Grenzzollanlagen, mit Ausnahme der Infrastrukturen, die der Zollabfertigung dienen.
 Art. 3
 
 Eintrag ins Grundbuch
 
 Die Nationalstrassengrundstücke sind im Grundbuch als solche anzumerken.
+Art. 3a6
+
+Bericht zum strategischen Entwicklungsprogramm
+
+Der Bericht nach Artikel 11a Absatz 2 NSG enthält insbesondere:
+
+4
+5
+6
+
+2
+
+a.
+
+das Gesamtkonzept der geplanten langfristigen Weiterentwicklung des Nationalstrassennetzes, einschliesslich einer grafischen Darstellung;
+
+b.
+
+Angaben zu den verkehrlichen Rahmenbedingungen, insbesondere Bevölkerungsszenarien, Verkehrsprognosen und Bewertungskriterien;
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
+Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4281).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
+
+Nationalstrassenverordnung
+
+725.111
+
+c.
+
+Angaben zur Entwicklung des Verkehrs und der Engpässe im Nationalstrassennetz sowie zum Stand der Umsetzung der bereits beschlossenen Ausbaumassnahmen und der grösseren Vorhaben im Nationalstrassennetz;
+
+d.
+
+eine Liste der Ausbaumassnahmen und der grösseren Vorhaben im Nationalstrassennetz, mit Angaben zu Kosten und Nutzen.
+
 Art. 4
 
 Jährliches Bauprogramm
@@ -127,24 +170,10 @@ Vorbereitende Handlungen
 
 Die für die Planung, die Projektierung, den Bau, den Ausbau und den Unterhalt
 sowie den Betrieb der Nationalstrassen zuständigen Organe sind befugt, im Rahmen
-von Artikel 15 des Bundesgesetzes vom 20. Juni 19304 über die Enteignung (EntG)
+von Artikel 15 des Bundesgesetzes vom 20. Juni 19307 über die Enteignung (EntG)
 die notwendigen Handlungen wie Begehungen, Geländeaufnahmen, Sondierungen,
 Aussteckungen und Vermessungen im Gelände vorzunehmen.
-
-3
-4
-
-2
-
-Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4281).
-SR 711
-
-Nationalstrassenverordnung
-
 Art. 6
-
-725.111
 
 Nebenanlagen
 
@@ -172,49 +201,86 @@ Zeitpunkt der Ausführung der Nebenanlagen auf dem Nationalstrassennetz.
 5 Verträge zwischen dem Kanton und dem Betreiber der Nebenanlage sind dem
 
 Bundesamt für Strassen (ASTRA) zur Genehmigung zu unterbreiten.
-Art. 7
 
-Rastplätze
+7
 
-1 Rastplätze dienen der kurzzeitigen Erholung der Strassenbenützer und -benütze-
-
-rinnen.
-2 Das ASTRA kann auf Rastplätzen gegen Entgelt Versorgungs- und Verpflegungs-
-
-einrichtungen wie Kioske, Verkaufswagen oder Verkaufsstände bewilligen. Die
-Bewilligungen werden jeweils für höchstens fünf Jahre erteilt.
-3 Vor Erteilung oder Erneuerung einer Bewilligung sind der Standortkanton und der
-
-Nachbarkanton anzuhören, sofern sich auf dessen Gebiet eine Raststätte zehn Kilometer vor oder nach dem betreffenden Rastplatz befindet.
-4 Die Einrichtungen haben in Ausgestaltung und Angebot den Bedürfnissen der
-
-Strassenbenützer und -benützerinnen zu entsprechen. Alkohol darf nicht ausgeschenkt oder verkauft werden.
-5 Die Einrichtungen dürfen nicht fest mit dem Boden verbunden sein. Sie müssen
-
-jeden Abend vom Rastplatz entfernt werden; das ASTRA kann in begründeten
-Fällen Ausnahmen gewähren.
-6 Es darf an der durchgehenden Fahrbahn keine Signalisation angebracht werden, die
-
-auf die Verpflegungsmöglichkeit hinweist.
+SR 711
 
 3
 
 725.111
-Art. 7a5
+Art. 78
 
 Verkehrswege
+
+Rastplätze
+
+1 Wer auf Rastplätzen Anlagen zur Abgabe von alternativen Antriebsmitteln, wie
+
+Schnellladestationen, oder Versorgungs- und Verpflegungseinrichtungen, wie Kioske, Verkaufswagen oder Verkaufsstände, betreiben will, braucht eine Bewilligung
+des ASTRA. Die Bewilligungen werden erteilt:
+a.
+
+für höchstens 30 Jahre für Anlagen zur Abgabe von alternativen Antriebsmitteln;
+
+b.
+
+für höchstens 5 Jahre für Versorgungs- und Verpflegungseinrichtungen.
+
+2 Die Nutzung der Nationalstrasseninfrastruktur für den Betrieb von Anlagen zur
+
+Abgabe von alternativen Antriebsmitteln und von Versorgungs- und Verpflegungseinrichtungen ist zu entgelten. Bei der Festlegung der Höhe des Entgelts sind insbesondere allfällige Vorfinanzierungen des Bundes für das Bereitstellen von Zuleitungen bis zu den Bezugspunkten auf den Rastplätzen zu berücksichtigen.
+3 Vor
+
+Erteilung oder Erneuerung einer Bewilligung für eine Versorgungs- und
+Verpflegungseinrichtung sind der Standortkanton und der Nachbarkanton anzuhören, sofern sich auf dessen Gebiet eine Raststätte zehn Kilometer vor oder nach dem
+betreffenden Rastplatz befindet.
+
+4 Die
+
+Versorgungs- und Verpflegungseinrichtungen haben in Ausgestaltung und
+Angebot den Bedürfnissen der Strassenbenützer und -benützerinnen zu entsprechen.
+Alkohol darf nicht ausgeschenkt oder verkauft werden.
+
+5 Die Versorgungs- und Verpflegungseinrichtungen dürfen nicht fest mit dem Boden
+
+verbunden sein.
+6 An der durchgehenden Fahrbahn darf keine Signalisation angebracht werden, die
+
+auf die Versorgungs- und Verpflegungseinrichtungen hinweist.
+7 Das ASTRA schafft die für den Bau und den Betrieb von Anlagen zur Abgabe von
+
+alternativen Antriebsmitteln notwendigen technischen Voraussetzungen.
+Art. 7a9
 
 Interessen des Natur- und Heimatschutzes
 
 1 Der Bund klärt im Rahmen der Planung und Projektierung ab, ob Massnahmen
 
 zum Schutz von Interessen nach Artikel 3 Absatz 1 des Bundesgesetzes vom 1. Juli
-19666 über den Natur- und Heimatschutz notwendig sind. Bei Massnahmen im
+196610 über den Natur- und Heimatschutz notwendig sind. Bei Massnahmen im
 Zuständigkeitsbereich der Kantone beteiligt er sich an den Kosten der Arbeiten zu
 deren Umsetzung.
 2 Die Massnahmen und die Kostenbeteiligung werden im Rahmen des Ausführungs-
 
 projekts bestimmt.
+
+8
+9
+10
+
+4
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
+Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4603).
+SR 451
+
+Nationalstrassenverordnung
+
+725.111
+
 3 Die Ausführung der Massnahmen und die definitive Kostenbeteiligung des Bundes
 
 werden in einer Leistungsvereinbarung zwischen dem zuständigen Kanton und dem
@@ -231,7 +297,7 @@ zustande, so entscheidet das UVEK über die Kostenbeteiligung des Bundes.
 
 dem Gebiet, das für den Nationalstrassenbau dauernd oder vorübergehend benötigt
 wird.
-Art. 7b7
+Art. 7b11
 
 Übergang des Eigentums
 
@@ -253,20 +319,6 @@ Umfang der Planung
 
 1 Die Planungsunterlagen müssen umfassen:
 
-5
-6
-7
-
-4
-
-Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4603).
-SR 451
-Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2263).
-
-Nationalstrassenverordnung
-
 a.
 
 den Situationsplan, in der Regel im Massstab 1:25 000;
@@ -287,12 +339,21 @@ e.
 
 die Kostenschätzung.
 
-725.111
-
 2 Bei der Planung sind die Auswirkungen auf Wirtschaft, Umwelt und Gesellschaft
 
 zu prüfen. Die vorgeschlagenen Massnahmen sind räumlich und verkehrsträgerübergreifend abzustimmen.
+
+11
+
+Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2263).
+
+5
+
+725.111
 Art. 9
+
+Verkehrswege
 
 Projektierungszonen
 
@@ -357,22 +418,30 @@ g.
 
 Vorschläge des Kantons und Stellungnahmen der Gemeinden;
 
-5
+h.12
 
-725.111
-
-Verkehrswege
-
-h.8 Mitbericht folgender Stelle:
+Mitbericht folgender Stelle:
 1. der kantonalen Umweltschutz- und Raumplanungsfachstelle,
 2. der kantonalen Stelle für Natur- und Heimatschutz,
 3. der kantonalen Stelle für Archäologie, und
 4. der kantonalen Stelle für Langsamverkehr.
+
 2 Das UVEK unterbreitet das generelle Projekt innert neun Monaten nach Bereini-
 
 gung der erhaltenen Unterlagen mit den betroffenen Kantonen dem Bundesrat zum
 Entscheid.
 3 Der Bundesrat entscheidet über strittige Fragen im Rahmen der Genehmigung.
+12
+
+6
+
+Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2263).
+
+Nationalstrassenverordnung
+
+725.111
+
 4 Wird bei der Erarbeitung des Ausführungsprojekts festgestellt, dass dessen Kosten
 
 jene des generellen Projekts um mehr als 10 Prozent ohne Berücksichtigung der
@@ -412,7 +481,7 @@ g.
 
 technischer Bericht einschliesslich flankierender Massnahmen;
 
-gbis.9 kurzer Bericht zum Langsamverkehr, soweit dieser betroffen ist;
+gbis.13 kurzer Bericht zum Langsamverkehr, soweit dieser betroffen ist;
 h.
 
 Entwässerungskonzept;
@@ -434,22 +503,7 @@ l.
 Grunderwerbstabelle;
 
 m. Unterlagen für weitere Bewilligungen, für die der Bund zuständig ist;
-
-8
-9
-
-6
-
-Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2263).
-Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2263).
-
-Nationalstrassenverordnung
-
-725.111
-
-n.10 allfälliges Schutz- und Grabungskonzept für archäologische und paläontologische Fundstellen.
+n.14 allfälliges Schutz- und Grabungskonzept für archäologische und paläontologische Fundstellen.
 2 Das UVEK prüft die Unterlagen innert zehn Tagen auf Vollständigkeit und übermit-
 
 telt sie anschliessend dem Kanton zur Stellungnahme und zur öffentlichen Auflage.
@@ -462,32 +516,45 @@ Baulinienabstände
 
 1 Die Abstände der Baulinien von der Strassenachse betragen bei:
 
+13
+14
+
+Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2263).
+Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4603).
+
+7
+
+725.111
+
+Verkehrswege
+
 a.
 
 Nationalstrassen erster Klasse
+
+25 m
 
 b.
 
 Nationalstrassen zweiter Klasse, deren späterer Ausbau
 – zu Nationalstrassen erster Klasse vorgesehen ist
-– zu Nationalstrassen erster Klasse nicht vorgesehen ist,
-je nach Strassenquerschnitt
+– zu Nationalstrassen erster Klasse nicht
+vorgesehen ist, je nach Strassenquerschnitt
 
-25 m
 25 m
 20–25 m
 
-c.
+c.15 Nationalstrassen dritter Klasse, je nach Strassenquerschnitt
 
-Nationalstrassen dritter Klasse, je nach Strassenquerschnitt
-
-15–25 m
+10–25 m
 
 d.
 
-Nationalstrassen im Gebiet von Städten
-
 20–25 m
+
+Nationalstrassen im Gebiet von Städten
 
 2 Bei Anschlüssen und Verzweigungen sind die Baulinien so zu ziehen, dass deren
 
@@ -495,22 +562,31 @@ Abstände vom Strassenkörper den Abständen nach Absatz 1 entsprechen.
 3 Wo es die Verhältnisse erfordern, können abweichende Baulinienabstände fest-
 
 gesetzt oder die Baulinien vertikal begrenzt werden.
-Art. 13a11
+4 Werden
+
+bestehende Strecken neu ins Nationalstrassennetz aufgenommenen, so
+gelten bis zur rechtsgültigen Festlegung der Nationalstrassenbaulinien die nach
+kantonalem Recht festgelegten Baulinien und Strassenabstände.16
+
+Art. 13a17
 
 Aufnahme der Baulinien in das Kataster der öffentlich-rechtlichen
 Eigentumsbeschränkungen
 
 Die Aufnahme der Baulinien in das Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Artikel 16 des Geoinformationsgesetzes vom 5. Oktober
-200712 gilt als Veröffentlichung im Sinne von Artikel 29 NSG.
+200718 gilt als Veröffentlichung im Sinne von Artikel 29 NSG.
 Art. 14
 
 Aussteckung
 
 Für die Aussteckung nach Artikel 27a NSG gelten folgende Vorschriften:
 
-10
-11
-12
+15
+16
+17
+18
+
+8
 
 a.
 
@@ -521,23 +597,24 @@ b.
 Die Strassenanlagen und die äusseren Kanten von zur Anlage gehörenden
 Hochbauten sind durch Profile zu kennzeichnen.
 
-Eingefügt durch Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4603).
-Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2263).
-SR 510.62
-
-7
-
-725.111
 c.
-
-Verkehrswege
 
 Muss gerodet werden, so sind die zu rodende Fläche oder die Bäume, die
 entfernt werden müssen, zu bezeichnen.
 
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
+Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2263).
+SR 510.62
+
+Nationalstrassenverordnung
+
 Art. 15
+
+725.111
 
 Vorgehen bei wesentlichen Änderungen
 
@@ -550,7 +627,7 @@ Umweltverträglichkeitsprüfung und ökologische Bauabnahme
 
 1 Bei der Planung und Projektierung der Nationalstrassen ist die Umweltverträglich-
 
-keit nach Ziffer 11.1 des Anhangs der Verordnung vom 19. Oktober 198813 über die
+keit nach Ziffer 11.1 des Anhangs der Verordnung vom 19. Oktober 198819 über die
 Umweltverträglichkeitsprüfung mehrstufig zu prüfen.
 2 In
 
@@ -587,24 +664,23 @@ Begutachtung von Detailprojekten
 Zur Begutachtung von Detailprojekten können Prüfingenieure und Prüfingenieurinnen beigezogen werden. Diese Begutachtung stellt keine Werkabnahme dar und
 entbindet den projektierenden Ingenieur oder die projektierende Ingenieurin nicht
 von seiner oder ihrer Haftung.
-
-13
-
-8
-
-SR 814.011
-
-Nationalstrassenverordnung
-
 Art. 19
-
-725.111
 
 Meldung an die Aufsicht über die amtliche Vermessung
 
 Die zuständigen Behörden orientieren die für die Aufsicht über die amtliche
 Vermessung zuständige kantonale Stelle innert 30 Tagen über Veränderungen, die
 eine Nachführung der amtlichen Vermessung notwendig machen.
+
+19
+
+SR 814.011
+
+9
+
+725.111
+
+Verkehrswege
 
 2. Abschnitt: Landerwerb
 Art. 20
@@ -632,40 +708,41 @@ Art. 23
 Schätzung von Verkehrswerten und Entschädigungen
 
 Die Kantone können in ihren Ausführungsbestimmungen für die Schätzung des
-Verkehrswertes von Land, das im Landumlegungsverfahren dem Strassenbau abzutreten ist, oder die Schätzung von Inkonvenienzen, die sich nicht bei der Neuzuteilung abgelten lassen, die Anwendung des EntG14 vorschreiben.
+Verkehrswertes von Land, das im Landumlegungsverfahren dem Strassenbau abzutreten ist, oder die Schätzung von Inkonvenienzen, die sich nicht bei der Neuzuteilung abgelten lassen, die Anwendung des EntG20 vorschreiben.
 Art. 24
 
 Ausnahmen vom Zweckentfremdungsverbot und
 von der Rückerstattungspflicht
 
 Für Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot und von der
-Rückerstattungspflicht gelten die Artikel 36 Buchstabe d und 37 Absatz 3 der Strukturverbesserungsverordnung vom 7. Dezember 199815.
-
-14
-15
-
-SR 711
-SR 913.1
-
-9
-
-725.111
+Rückerstattungspflicht gelten die Artikel 36 Buchstabe d und 37 Absatz 3 der Strukturverbesserungsverordnung vom 7. Dezember 199821.
 Art. 25
-
-Verkehrswege
 
 Ausnahmen vom Landumlegungsverfahren
 
 Vermag das Landumlegungsverfahren berechtigten Ersatzansprüchen eines Grundeigentümers oder einer Grundeigentümerin für ein bestimmtes Grundstück offensichtlich nicht zu genügen, so ist auf Gesuch des Eigentümers oder der Eigentümerin
 oder von Amtes wegen das Enteignungsverfahren einzuleiten.
+
+20
+21
+
+10
+
+SR 711
+SR 913.1
+
+Nationalstrassenverordnung
+
 Art. 26
+
+725.111
 
 Enteignung
 
 1 Wird der Landerwerb auf dem Enteignungsweg durchgeführt, so übermittelt das
 
 UVEK dem Präsidenten oder der Präsidentin der zuständigen Schätzungskommission die genehmigten Planvorlagen. Diese Vorlagen gelten als Werkplan im Sinn
-von Artikel 27 Absatz 1 EntG16. Zudem sind dem Präsidenten oder der Präsidentin
+von Artikel 27 Absatz 1 EntG22. Zudem sind dem Präsidenten oder der Präsidentin
 der Schätzungskommission der in Artikel 27 Absatz 2 EntG vorgeschriebene Enteignungsplan und die Grunderwerbstabelle einzureichen.
 2 Das enteignungsrechtliche Planauflageverfahren dient lediglich zur Anmeldung der
 
@@ -684,7 +761,7 @@ Gebühren
 und Bereinigung der dinglichen Rechte dürfen Gebühren nach den entsprechenden
 Ansätzen der kantonalen Tarife in Grundbuchsachen erhoben werden. Dagegen
 dürfen für die Eintragungen in das Grundbuch keine Gebühren erhoben werden
-(Art. 954 Zivilgesetzbuch17), es sei denn, die Eintragungen sind einzig durch den
+(Art. 954 Zivilgesetzbuch23), es sei denn, die Eintragungen sind einzig durch den
 Strassenbau bedingt oder betreffen nicht landwirtschaftliche Betriebe.
 2 Die
 
@@ -700,33 +777,35 @@ Ausbau von Nationalstrassen
 
 Für den Ausbau von Nationalstrassen gelten die Bestimmungen über die Ausarbeitung und die Genehmigung der generellen Projekte und der Ausführungsprojekte
 sowie die Bestimmungen über den Bau der Nationalstrassen.
-16
-17
-
-10
-
-SR 711
-SR 210
-
-Nationalstrassenverordnung
-
 Art. 29
-
-725.111
 
 Nutzungen des Areals im Eigentum der Nationalstrasse durch Dritte
 
 1 Nutzungen des Areals im Eigentum der Nationalstrasse durch Dritte bedürfen der
 
 Bewilligung des ASTRA.
+
+22
+23
+
+SR 711
+SR 210
+
+11
+
+725.111
+
+Verkehrswege
+
 2 Die Nutzungen sind zu entgelten. Das Entgelt hat in der Regel dem Marktpreis zu
-entsprechen. Nutzungen durch die Kantone für ihre eigenen Bedürfnisse sind unentgeltlich, soweit sie Gegenrecht halten.18
+
+entsprechen. Nutzungen durch die Kantone für ihre eigenen Bedürfnisse sind unentgeltlich, soweit sie Gegenrecht halten.24
 3 Erhöhte Unterhalts- und Betriebskosten der Strassenanlage infolge Mehrfachnut-
 
 zung sind durch den Dritten zu tragen.
 4 Unabhängig von der Einleitung oder dem Ausgang eines Strafverfahrens kann das
 
-ASTRA auf Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtmässigen Zustandes treffen.19
+ASTRA auf Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtmässigen Zustandes treffen.25
 Art. 30
 
 Bauvorhaben Dritter im Bereich der Nationalstrassen
@@ -764,27 +843,28 @@ Grundsatz
 
 Soweit die Bestimmungen dieses Kapitels nichts anderes bestimmen, ist das
 2. Kapitel anwendbar.
+Art. 32
 
-18
-19
+Fertigstellung
+
+In Anhang 1 sind die Strecken bezeichnet, die im Rahmen der Fertigstellung des
+beschlossenen Nationalstrassennetzes durch die Kantone erstellt werden.
+
+24
+25
+
+12
 
 Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 2263).
 Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 2263).
 
-11
+Nationalstrassenverordnung
+
+Art. 33
 
 725.111
-Art. 32
-
-Verkehrswege
-
-Fertigstellung
-
-In Anhang 1 sind die Strecken bezeichnet, die im Rahmen der Fertigstellung des
-beschlossenen Nationalstrassennetzes durch die Kantone erstellt werden.
-Art. 33
 
 Landerwerb bei der Fertigstellung des beschlossenen
 Nationalstrassennetzes
@@ -839,11 +919,12 @@ nehmigung einzureichen sind.
 2 Das ASTRA entscheidet über die Detailprojekte innert zwei Monaten nach Über-
 
 mittlung sämtlicher Unterlagen durch den Kanton.
-12
 
-Nationalstrassenverordnung
+13
 
 725.111
+
+Verkehrswege
 
 3. Abschnitt: Beschaffungswesen
 Art. 38
@@ -857,7 +938,7 @@ a.
 
 Bauaufträge ab 2 Millionen Franken;
 
-b.20
+b.26
 
 Liefer- und Dienstleistungsaufträge ab 350 000 Franken.
 
@@ -868,16 +949,16 @@ a.
 
 Bauaufträge ab 500 000 Franken;
 
-b.21
+b.27
 
 Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
 
 3 Die andern Aufträge können freihändig vergeben werden.
 4 Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
 5 Das UVEK passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen
-Departement für Wirtschaft, Bildung und Forschung22 und dem Eidgenössischen
-Finanzdepartement den Vorgaben des Übereinkommens vom 15. April 199423 über
-das öffentliche Beschaffungswesen (GATT-Übereinkommen) an.24
+Departement für Wirtschaft, Bildung und Forschung28 und dem Eidgenössischen
+Finanzdepartement den Vorgaben des Übereinkommens vom 15. April 199429 über
+das öffentliche Beschaffungswesen (GATT-Übereinkommen) an.30
 
 Art. 39
 
@@ -895,40 +976,40 @@ a.
 
 Bauaufträge ab 2 Millionen Franken;
 
-b.25 Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
+b.31 Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
 2 Das ASTRA entscheidet über die Genehmigung innert einem Monat.
 3 Die anderen Aufträge sind dem ASTRA vor Beginn der Bauarbeiten bzw. der
 
 Lieferung oder Dienstleistungserbringung zur Kenntnis zu bringen.
-20
-21
-22
+26
+27
+28
 
-23
-24
-25
+29
+30
+31
+
+14
 
 Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
 Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 SR 0.632.231.422
 Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
 Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
 
-13
+Nationalstrassenverordnung
 
 725.111
 
-Verkehrswege
-
 4 Das UVEK passt die Werte in Absatz 1 den Vorgaben des GATT-Übereinkom-
 
-mens26 an.27
+mens32 an.33
 
 4. Abschnitt: Ausführung
 Art. 41
@@ -971,18 +1052,18 @@ Für alle Objekte und technischen Einrichtungen müssen bei der Abnahme die für
 Betrieb, Überwachung und Unterhalt erforderlichen Dokumente vorliegen. Diese
 sind dem ASTRA zu übergeben.
 
-26
-27
-
-14
+32
+33
 
 SR 0.632.231.422
 Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
 
-Nationalstrassenverordnung
+15
 
 725.111
+
+Verkehrswege
 
 5. Abschnitt: Eigentumsübertragung
 Art. 45
@@ -1026,11 +1107,11 @@ Leistungsvereinbarungen
 Ausführung des betrieblichen und des projektfreien baulichen Unterhalts mit den
 Betreibern ab und sorgt für deren Einhaltung.
 
-15
+16
+
+Nationalstrassenverordnung
 
 725.111
-
-Verkehrswege
 
 2 Das ASTRA kann in der Leistungsvereinbarung von den Grenzen der Gebietsein-
 
@@ -1054,7 +1135,7 @@ baulichen Unterhalts zuständig.
 
 2. Abschnitt: Tunnelsicherheit
 Art. 50
-Das UVEK erlässt zur Tunnelsicherheit Weisungen. Dabei hält es sich an die Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April 200428
+Das UVEK erlässt zur Tunnelsicherheit Weisungen. Dabei hält es sich an die Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April 200434
 über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen
 Strassennetz oder eine entsprechende Nachfolgeregelung.
 
@@ -1078,25 +1159,24 @@ Trägerschaften oder Dritte übertragen.
 
 tafeln), auch auf Nebenanlagen erstellen.
 
-28
-
-16
+34
 
 ABl. L 167 vom 30.4.2004, S. 39.
 
-Nationalstrassenverordnung
-
-Art. 52
+17
 
 725.111
+Art. 52
+
+Verkehrswege
 
 Verkehrsmanagementpläne der Kantone
 
 1 Für Strassen mit häufig auftretenden Ereignissen, die bedeutende Auswirkungen
 
 auf die Nationalstrasse haben und Massnahmen des nationalen Verkehrsmanagements erfordern, haben die Kantone Verkehrsmanagementpläne zu erstellen. Diese
-Strassen sind in Anhang 3 bezeichnet.29
-2 Das ASTRA kann den Anhang bei geänderten Verhältnissen anpassen.30
+Strassen sind in Anhang 3 bezeichnet.35
+2 Das ASTRA kann den Anhang bei geänderten Verhältnissen anpassen.36
 3 Die
 
 Kantone erstellen die Verkehrsmanagementpläne nach den Vorgaben des
@@ -1133,9 +1213,9 @@ Begründung, Änderung und Aufhebung von Baurechten und anderen beschränkten di
 
 c.
 
-Vermietung und Verpachtung.31
+Vermietung und Verpachtung.37
 
-Art. 54a32
+Art. 54a38
 
 Bildliche Erfassung der Nationalstrasseninfrastruktur
 
@@ -1143,10 +1223,12 @@ Bildliche Erfassung der Nationalstrasseninfrastruktur
 
 struktur bildlich erfassen. Fallen dabei Personendaten an, so dürfen diese nicht
 personenbezogen ausgewertet werden.
-29
-30
-31
-32
+35
+36
+37
+38
+
+18
 
 Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 2263).
@@ -1157,11 +1239,9 @@ Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 Eingefügt durch Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 2263).
 
-17
+Nationalstrassenverordnung
 
 725.111
-
-Verkehrswege
 
 2 Es kann das Bildmaterial den Gebietseinheiten auf Anfrage auch im Abrufverfah-
 
@@ -1209,18 +1289,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-18
+19
 
 725.111
 
-Nationalstrassenverordnung
+Verkehrswege
 
-Anhang 133
+Anhang 139
 (Art. 32)
 
 Strecken, die im Rahmen der Fertigstellung des beschlossenen
 Nationalstrassennetzes durch die Kantone erstellt werden
-(Stand: 1. März 2015)
+(Stand: 31. Dezember 2017)
 Legende:
 N
 SN
@@ -1234,7 +1314,7 @@ Ab.
 = Klasse
 = Abschnitt
 
-A) Liste der in Arbeit stehenden Strecken
+1. Liste der in Arbeit stehenden Strecken
 N
 
 Kl. Ab.
@@ -1246,38 +1326,11 @@ Spurenzahl
 Länge km
 in Arbeit
 
-N05
-N16
-
-2
-2
-
-Bern
-Biel Ost (Längfeld)–Biel Süd (Brüggmoos)
-Court–Loveresse
-
-2+2
-2/2+2
-
-7.1
-8.8
-
-N28
-
-2/3 01
-
-2
-
-3.3
-
 N09
 N09
 
 2
 2
-
-55
-56
 
 Valais
 Sierre–Gampel
@@ -1286,41 +1339,13 @@ Gampel–Brig-Glis
 2+2
 2+2
 
-15.5
-17.0
+8,0
+17,0
 
-N16
+55
+56
 
-2
-
-08
-
-Jura
-Delémont Est–Frontière BE
-
-2/2 + 2
-
-4.9
-
-33
-
-09
-03
-
-Graubünden
-Landquart–Klosters Selfranga
-(Umfahrung Küblis und Anschluss Jenaz–Küblis)
-
-Fassung gemäss Ziff. II der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2263).
-
-19
-
-725.111
-
-Verkehrswege
-
-B) Liste der in Betrieb befindlichen Strecken mit Restarbeiten
+2. Liste der in Betrieb befindlichen Strecken mit Restarbeiten
 oder -zahlungen
 N
 
@@ -1348,21 +1373,33 @@ Bergermoos–Fildern
 2+2
 2+2
 
-13.4
-5.2
+13,4
+5,2
 
+N16
+N05
 N16
 
 2
+2
+2
 
 02
+09
+03
 
 Bern
-Moutier Est–Court
+Moutier Est – Court
+Biel Ost (Längfeld)–Biel Süd (Brüggmoos)
+Court–Loveresse
 
 2/2+2
+2+2
+2/2+2
 
-7.8
+7,8
+7,1
+8,8
 
 N02
 N08
@@ -1374,7 +1411,7 @@ N08
 01
 
 Nidwalden
-Obkirchen-Acheregg
+Obkirchen–Acheregg
 Loppertunnel/Kirchenwaldtunnel
 Verbindungstunnel N8 an N2
 
@@ -1382,8 +1419,29 @@ Verbindungstunnel N8 an N2
 2+2
 2
 
-1.8
-2.0
+1,8
+2,0
+
+39
+
+20
+
+Fassung gemäss Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
+
+725.111
+
+Nationalstrassenverordnung
+
+N
+
+Kl. Ab.
+
+Bezeichnung
+
+Spurenzahl
+
+Länge km
 
 N01
 
@@ -1397,7 +1455,7 @@ Cheyres–Cugy, y compris Domdidier,
 
 2+2
 
-11.8
+11,8
 
 N02
 
@@ -1410,7 +1468,7 @@ Wiese–Landesgrenze F
 
 SN 2 + 2
 
-2.8
+2,8
 
 N1c
 
@@ -1427,52 +1485,65 @@ N28
 
 2/3 01
 
-Graubünden
-Landquart–Klosters Selfranga (Trasse Mezzasalva)
+N28
 
-2
+2/3 01
 
-1.1
-
+N09
 N09
 
 2
+2
 
 54
+55
 
-Valais
-Sion–Sierre (mesure de compensation)
-
-2+2
-
-12.1
-
-N01
 N01
 N05
 
 2
 2
+
+N05
+N16
+N16
+
+Graubünden
+Landquart–Klosters Selfranga
+(Trasse Mezzaselva)
+Landquart-Klosters Selfranga
+(Umfahrung Küblis und Anschluss Küblis)
+
 2
 
+1,1
+
+2
+
+3,3
+
+Valais
+Sion–Sierre (mesure de compensation)
+Sierre-Gampel
+
+2+2
+2+2
+
+12,1
+7,5
+
 07
-08
 02
 
 Vaud
 Yverdon–Arrissoules (Frontière FR)
-Payerne (Frontière FR)–Avenches
 Frontière NE–Arnon
 
 2+2
 2+2
-2+2
 
-12.2
-10.4
-8.6
-
-N05
+12,2
+8,6
 
 2
 
@@ -1483,34 +1554,29 @@ Serrières–Areuse (Contournement de Serrières)
 
 2+2
 
-1.7
-
-N16
-N16
+1,7
 
 2
 2
 
 02
-06
+08
 
 Jura
 Frontière F–Porrentruy Ouest
-Glovelier–Delémont Ouest
+Delémont Est–Frontière BE
 
 2/2 + 2
-2+2
+2/2 + 2
 
-13.7
-10.0
+13,7
+4,9
 
-20
+Spurenzahl
 
-725.111
+Länge km
 
-Nationalstrassenverordnung
-
-C) Liste der noch nicht begonnenen Strecken
+3. Liste der noch nicht begonnenen Strecken
 N
 
 Kl. Ab.
@@ -1525,6 +1591,10 @@ N03
 2
 2
 
+01
+02
+01
+
 Zürich
 Hardturm–Verkehrsdreieck Letten
 Stadttunnel Letten–Irchel
@@ -1534,18 +1604,62 @@ N05
 N05
 N05
 
-2 08
-2 01
-2/3 08
+2
+2
+2
+
+08
+01
+08
 
 N05
 N08
 
-3
-3
+3 09
+2/3 09
 
-09
-09
+SN 3 + 3
+SN 3 + 3
+SN 3 + 3
+
+Bern
+Biel Süd (Brüggmoos)–Biel West (See-Vorstadt)
+2+2
+Zubringer rechtes Bielerseeufer (Porttunnel)
+SN 2
+2
+Biel West–Rusel
+(Umfahrung Vingelz)
+Anschluss Biel Nord
+2+2
+G 2
+Brienzwiler Ost–Kantonsgrenze OW
+(Brünigtunnel/Passstrasse)
+
+2,8
+0,7
+2,6
+5,2
+2,2
+2,7
+0,3
+5,9
+
+21
+
+725.111
+
+Verkehrswege
+
+N
+
+Kl. Ab.
+
+Bezeichnung
+
+Spurenzahl
+
+Länge km
 
 N04
 
@@ -1556,11 +1670,11 @@ N04
 Uri
 Neue Axenstrasse
 Kantonsgrenze SZ–Flüelen
-(Sisikoner- und Rophaien-Tunnel)
+(Sisikoner-Tunnel)
 
 2
 
-3.5
+3,5
 
 N04
 
@@ -1575,7 +1689,7 @@ Anschluss Brunnen–Kantonsgrenze UR
 
 2
 
-7.3
+7,3
 
 N08
 
@@ -1585,7 +1699,7 @@ N08
 
 2
 
-4.8
+4,8
 
 N08
 
@@ -1601,7 +1715,7 @@ Lungern Nord–Giswil Süd
 
 2
 
-4.0
+4,0
 
 N02
 
@@ -1614,7 +1728,7 @@ Zubringer Bahnhof SBB–Gellertdreieck
 
 SN 2 + 2
 
-2.0
+2,0
 
 N28
 
@@ -1622,31 +1736,9 @@ N28
 
 2
 
-2.9
+2,9
 
-01
-02
-01
-
-Spurenzahl
-
-SN 3 + 3
-SN 3 + 3
-SN 3 + 3
-
-Bern
-Biel Süd (Brüggmoos)–Biel West (See-Vorstadt)
-2+2
-Zubringer Nidau (Porttunnel)
-SN 2
-Biel West–Schlössli
-G 2
-(Umfahrung Biel, Tunnel Vingelz)
-Anschluss Biel Nord
-2+2
-Brienzwiler Ost–Kantonsgrenze OW
-G 2
-(Brünigtunnel/Passstrasse)
+22
 
 Graubünden
 Landquart–Klosters Selfranga
@@ -1654,22 +1746,9 @@ Landquart–Klosters Selfranga
 
 G
 
-Länge km
-
-2.8
-0.7
-2.6
-5.2
-2.2
-1.7
-0.3
-5.9
-
-21
-
 725.111
 
-Verkehrswege
+Nationalstrassenverordnung
 
 Anhang 2
 (Art. 47)
@@ -1765,711 +1844,942 @@ N2: Portale sud della galleria San Gottardo
 N2: Anschluss Beckenried
 N4: Anschluss Küssnacht
 
-22
-
-725.111
-
-Nationalstrassenverordnung
-
-Anhang 3
-(Art. 52)
-
-Strassen, für die die Kantone Verkehrsmanagementpläne
-zu erstellen haben
-Kanton Strasse von
-
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-LU
-LU
-LU
-LU
-LU
-LU
-LU
-UR
-
-1
-1
-3
-3
-7
-1
-
-A53
-A52
-4
-
-1
-1
-5
-5
-A6
-12
-22
-10
-10
-10
-6
-223
-11
-12
-1
-6
-2
-2
-24
-4
-
-2
-
-via
-
-Zürich
-Brüttisellen
-Anschluss Zürich-Affoltern Furttal
-Bergdietikon
-Anschluss Urdorf-Nord
-Anschluss Urdorf-Nord
-Zürich
-Dietikon
-Zürich
-Geroldswil
-Zürich
-Uetikon-Waldegg
-Zürich
-Horgen
-Räterschen
-Winterthur
-Winterthur
-Attikon
-Attikon
-Bertschikon
-Andelfingen
-Winterthur
-
-bis
-
-Winterthur
-Kantonsgrenze Aargau
-Kantonsgrenze Aargau
-Schlieren
-Kantonsgrenze Aargau
-Kantonsgrenze Aargau
-Birmensdorf
-Kantonsgrenze Schwyz
-Kantonsgrenze Thurgau
-Kantonsgrenze Thurgau
-Kantonsgrenze Thurgau
-Kantonsgrenze
-Schaffhausen
-Kantonsgrenze Thurgau
-Kantonsgrenze St. Gallen
-Zürich
-Kantonsgrenze Zug
-Kantonsgrenze Zug
-Anschluss Wädenswil
-Anschluss Flughafen
-Anschluss Zürich-Affoltern
-Anschluss Kirchberg
-Kantonsgrenze Aargau
-Kantonsgrenze Solothurn
-Kantonsgrenze Solothurn
-Biel
-Kantonsgrenze Solothurn
-Kantonsgrenze Freiburg
-Kantonsgrenze Freiburg
-Anschluss Muri
-Kantonsgrenze Neuchâtel
-
-Anschluss Kleinandelfingen Ossingen
-Verzweigung Brüttisellen Uster
-Hinwil
-Forch
-Zürich
-Sihltal
-Anschluss Urdorf-Nord
-Affoltern a.A.
-Sihlbrugg
-Hirzel
-Anschluss Zürich-Seebach Glattbrugg
-Anschluss Dietikon
-Weiningen
-Bern
-Schönbühl
-Anschluss Kirchberg
-Herzogenbuchsee
-Kantonsgrenze Solothurn Niederbipp
-Biel
-Pieterlen
-Anschluss Schönbühl
-Lyss
-Schönbühl
-Jegenstorf
-Kantonsgrenze Solothurn
-Lyss
-Rizenbach
-Bern
-Muri
-Ins
-Kantonsgrenze Freiburg
-(Müntschemier)
-Anschluss Thun-Nord
-Bern
-Belp, Seftigen
-Anschluss Muri
-Münsingen, Thun
-Spiez
-Anschluss Spiez
-Kandersteg
-Kantonsgrenze Wallis
-Interlaken
-Anschluss Brienz
-Spiez
-Bern
-Niederwangen
-Kantonsgrenze Freiburg
-Bern
-Mühleberg
-Kantonsgrenze Freiburg
-Limite cantonale Jura
-Biel
-Moutier
-Nottwil, Dagmarsellen Kantonsgrenze Aargau
-Anschluss Emmen-Nord
-Luzern
-Anschluss Emmen-Nord
-Anschluss Emmen-Süd
-Emmen
-Seeplatz
-Anschluss Sursee
-Triengen
-Kantonsgrenze Aargau
-Luzern
-Ebikon
-Anschluss Gisikon-Root
-Inwil
-Kantonsgrenze Zug
-Emmen, Seeplatz
-Anschluss Luzern-Horw
-Kantonsgrenze Nidwalden
-Anschluss Flüelen
-
-Altdorf, Amsteg
-
-Anschluss Göschenen
-
 23
 
 725.111
 
 Verkehrswege
 
-Kanton Strasse von
+Anhang 340
+(Art. 52 Abs. 1)
 
-SZ
-SZ
-SZ
-SZ
-OW
-NW
-NW
-GL
-ZG
-ZG
-ZG
-ZG
-ZG
-ZG
-FR
-FR
+Strassen, für die die Kantone Verkehrsmanagementpläne
+zu erstellen haben
+Nr. Kanton
 
-8
-3
-2
-4
-4
-3
-4
-4
-4
-4
-22
-10
+Strasse
 
-FR
+von
 
+Region Aargau / Solothurn
+1 AG, SO 2
+A1
+2 AG/ZH 1
+A3
+2 AG
 1
-
-FR
-FR
-FR
-FR
-SO
-SO
-SO
-SO
-SO
-SO
-SO
-BL
-BL
-BL
-BL
-BL
-BL
-BL
-BL
-SH
-SH
-SG
-
+A1
+2 AG
 1
-12
-12
-2
-5
-12
-5
-22
-12
-2
-12/2
-12
-
-13
-
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-GR
-GR
-
+A1
+2 AG
+1
+A1
+2 AG
+1
+A1
+3 AG/SO 5
+A1
+4 AG
 3
-13
-7
-
-GR
-
-13
-
+A1
+5 AG
+279/280
+5 AG
+279/280 A3
+6 AG
+279
+A1
+6 AG
+279
+A1
+7 AG
 24
+8 AG
+120
+Region Basel
+1 BL
+A22
+1 BL
+A22
+2 BL
+2/12
+2 BL
+2/12
+3 AG
+3/7
+3
+
+AG
+
+3/7
+
+3
+4
+
+BL
+BL
+
+3/7
+A18
+
+A2
+A22
+A2
+A2
+A3
 
 via
 
-Schübelbach
-Tuggen
-Anschluss Pfäffikon
-Seedamm
-Lachen
-Kantonsgrenze Zürich
-Brunnen
-Seewen, Arth
-Sarnen
-Alpnach
-Anschluss Beckenried
-Stans
-Anschluss Stansstad
-Niederurnen, Mollis
-Kantonsgrenze Schwyz
-Zug
-Sihlbrugg
-Zug
-Cham
-Friesencham
-Anschluss Zug-West
-Cham
-Rotkreuz
-Rotkreuz
-Risch
-Anschluss Murten
-Galmiz, Kerzers
-Kantonsgrenze Bern (Münt- Kerzers
-schemier)
-Kantonsgrenze Bern
-Gempenach, Murten,
-Avenches
-Limite cantonale Vaud
-Domdidier
-Limite cantonale Vaud
-Estavayer-le-Lac
-Jonction Matran
-Prez-Vers-Noréaz
-Kantonsgrenze Bern
-Fribourg, Bulle
-Anschluss Oensingen
-Balsthal
-Kantonsgrenze Aargau
-Olten
-Kantonsgrenze Bern
-Oensingen, Olten
-Solothurn
-Biberist
-Anschluss Kriegstetten
-Derendingen
-Kantonsgrenze Bern
-Solothurn, Grenchen
-Solothurn
-Lüsslingen
-Liestal
-Waldenburg
-Sissach
-Läufelfingen
-Anschluss Liestal
-Frenkendorf
-Liestal
-Arisdorf
-Thürnen
-Umfahrung Sissach
-Basel Stadt
-Pratteln
-Augst
-Kantonsgrenze Aargau
-Anschluss Sissach
-Tenniken
-Schaffhausen
-Mühlental
-Schaffhausen
-Herblingen
-Sargans
-Bad Ragaz
+46 Rothrist
+27 Urdorf-Nord
+51 Lenzburg
+50 Aarau-Ost
+49 Aarau-West
+48 Oftringen
+50 Aarau-Ost
+54 Baden-West
+Brugg
+19 Brugg
+51 Lenzburg
+52 Mägenwil
+Aarau
+Otelfingen
 
-Sargans
-Sargans
-St.Gallen
-Anschluss Rorschach
-7
-St. Gallen
--/A53 Kantonsgrenze Schwyz
-Anschluss Rapperswil
-28
-Landquart
-3/417 Thusis
-Confine cantonale Ticino
+8 Liestal
+Liestal Süd
+5 Basel City
+7 Pratteln
+15 RheinfeldenOst
+A98 14a RheinfeldenWest
+A2 8 Liestal
+A18 Muttenz Süd
+
+Aarburg
+Wohlen
+Lenzburg
+Suhr
+Safenwil
+Oftringen
+Aarau, Olten
+Baden
+Windisch
+Birr
+Othmarsingen
+Mellingen
+Unterentfelden
+
+Pratteln
+Lausen
+Muttenz
 
 bis
 
-Kantonsgrenze St.Gallen
-Kantonsgrenze St.Gallen
-Kantonsgrenze Glarus
-Kantonsgrenze Zug
-Kantonsgrenze Nidwalden
-Kantonsgrenze Luzern
-Kantonsgrenze Obwalden
-Kantonsgrenze St. Gallen
-Kantonsgrenze Zürich
-Anschluss Zug-West
-Kantonsgrenze Zürich
-Anschluss Cham
-Kantonsgrenze Luzern
-Kantonsgrenze Schwyz
-Kantonsgrenze Bern
-Kantonsgrenze Bern
-(Gurbrü)
-Limite cantonale Vaud
+A1
+A1
+A1
+A2
+A1
+A3
+A1
+A1
+A1
+A1
 
-Limite cantonale Vaud
-Limite cantonale Vaud
-Limite cantonale Vaud
-Limite cantonale Vaud
-Kantonsgrenze Basel Land
-Kantonsgrenze Basel Land
-Kantonsgrenze Aargau
-Kantonsgrenze Bern
-Solothurn
-Kantonsgrenze Bern
-Kantonsgrenze Bern
-Kantonsgrenze Solothurn
-Kantonsgrenze Solothurn
-Anschluss Sissach
-Augst
-Anschluss Sissach
-Anschluss Liestal
-Kantonsgrenze Basel Stadt
-Anschluss Diegten
-Landesgrenze Oberbargen
-Landesgrenze Thayngen
-Kantonsgrenze
-Graubünden
-Walenstadt
-Kantonsgrenze Glarus
-St. Margrethen
-Rorschach
-Rorschach
-Tübach
-Kantonsgrenze Thurgau
-Oberbüren, Wil
-Kantonsgrenze Thurgau
-Uznach, Schmerikon Kantonsgrenze Zürich
-Seedamm Rapperswil Kantonsgrenze Schwyz
-Maienfeld
-Tiefencastel,
-Anschluss Chur-Süd
-Lenzerheide
-Reichenau, Chur,
-Kantonsgrenze St. Gallen
+Olten
+51 Lenzburg
+50 Aarau-Ost
+49 Aarau-West
+48 Oftringen
+46 Rothrist
+14 Egerkingen
+55 Neuenhof
+19 Brugg
+52 Mägenwil
+52 Mägenwil
+54 Baden-West
+49 Aarau-West
+56 Wettingen-Ost
+
+Rheinfelden
+
+A22
+A2
+A2
+A2
+A98
+
+Liestal Süd
+11 Sissach
+7 Pratteln
+8 Liestal
+14a RheinfeldenWest
+8 Liestal
+
+Kaiseraugst
+
+A2
+
+Birsfelden
+
+A2 4 Basel Breite
+A18 Reinach Nord
+
+Region Bern
+1 BE
+6/10
+A1
+2 BE
+10
+A6
+3 BE
+221/221.2 A6
+
+12 Bern-Ostring
+Worb
+A12 12 Bern-Bümpliz
+
+4
+
+BE
+
+1
+
+A1
+
+4
+
+BE
+
+12/6
+
+4
+5
+5
+5
+5
+
+BE
+BE
+BE
+BE
+BE
+
+1
+6
+6
+6/221.2
+6/221.2
+
+40
+
+Fassung gemäss Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6791).
+
+24
+
+35 Bern-Forsthaus Thunstrasse
+13 Muri
+14 Rubigen
+Kehrsatz–
+Wabern
+A1 35 Forsthaus
+Bremgartenstrasse
+A1 36 Bern-Neufeld Zollikofen
+37 Bern Wankdorf
+A22 38 Schönbühl
+Hindelbank
+A6 37 Bern-Wankdorf
+Muri
+A6 12 Bern-Ostring
+A6 13 Muri
+Allmendingen
+A6 14 Rubigen
+Münsingen
+
+A6
+
+36 Bern Neufeld
+
+A22 38 Schönbühl
+A1
+A6
+A6
+A6
+A6
+
+39 Kirchberg
+12 Bern-Ostring
+13 Muri
+14 Rubigen
+15 Kiesen
 
 725.111
 
 Nationalstrassenverordnung
 
-Kanton Strasse von
+Nr. Kanton
 
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-AG
-TG
-TG
-TG
-TG
-TG
-TG
-TI
-TI
-TI
-TI
+Strasse
+
+von
+
+Region Bern / Solothurn
+1 BE
+1/22
+A1
+1
+
+BE
+
+22/1/244 A1
 
 1
+
+BE
+
+1/244
+
 2
-5
-24
+
+BE, SO 5/12/22
+
+2
+
+BE, SO 12/22/244 A1
+
+2
+2
+
+BE, SO 12/244
+SO
+12
+
+Region Genève
+1 GE, VD 8
+1 GE
+8
+2 GE
+5-38
+3 GE
+6
+3 GE
+6
+4 GE
+7
+4 GE
+7
+5 GE
+29
+6 GE
 3
 
-7
+39 Kirchberg
+
+A1
+
+42 Wangen an
+der Aare
+43 Niederbipp
+
+A5
+
+33 Solothurn-Ost
+
+A1
+A1
+
+42 Wangen an
+der Aare
+43 Niederbipp
+44 Oensingen
+
+A1 10 Coppet
+A1a 2 Genève-Lac
+A1 4 Vernier
+Meyrin
+A1 5 Meyrin
+Ferney
+A1 7 Gd Saconnex
+A1a 4 Etoile
+Carouge
+
+Region La Côte
+1 VD
+1/19/31 A1
+2 VD
+1/2/6/19 A1
+3 VD
+19/30/31 A1
+4 VD
+2/11/19 A1
+
+bis
+
+Herzogenbuchsee
+Herzogenbuchsee, Langenthal
+Langenthal,
+Murgenthal
+Wiedlisbach
+
+A1
+
+Wiedlisbach
+
+A1
+
+42 Wangen an
+der Aare
+43 Niederbipp
+
+A1
+
+46 Rothrist
+
+A1
+A1
+
+42 Wangen an
+der Aare
+43 Niederbipp
+
+Niederbipp
+Oberbuchsiten
+
+A1
+A2
+
+44 Oensingen
+14 Egerkingen
+
+Versoix
+
+A1a 2 Genève-Lac
+Genève-centre
+A1a 2 Lancy-Sud
+A1 5 Meyrin
+Genève-centre
+A1 7 Gd Saconnex
+Genève-centre
+Genève-centre
+A1a 2 Lancy-Sud
+
+Lancy
+
+Nyon
+Founex
+Vinzel
+Cressier (FR)
+
+A1
+A1
+A1
+A1
+
+11 Nyon
+10 Coppet
+11 Nyon
+10 Coppet
+
+Region Centre Lausanne
+1 VD
 1
-14
-2
-2
-2
+E23 2 Lausanne-Malley Saint-Sulpice
 
-TI
+A1
 
-13
+15 Morges-Ouest
+16 Morges-Est
+18 LausanneCrissier
+9 LausanneBlécherette
+10 LausanneVennes
+11 Belmont
+12 La Croix
+16 Morges-Est
 
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
+14 Aubonne
+
+A1
+
+15 Morges-Ouest
+16 Morges-Est
+13 Rolle
+
+Bussigny
+
+A1
+
+20 Cossonay
+
+Penthaz
+
+A1
+
+20 Cossonay
+
+Chesaux-surLausanne
+CossonayAclens
+
+A9
 
 1
+
+VD
+
+1/47
+
+A1
+
+2
+
+VD
+
 9
 
-VD
-VD
-VD
-VD
+A1
 
-1
-1
+3
 
 VD
-VD
-VD
-VD
-VS
 
-9
-
-VS
-VS
-VS
-NE
-GE
-GE
-JU
-
-12
 5
 
-21
-9
-21/9
-509
-5
+A9
+
+4
+
+VD
+
 1
+
+A9
+
+5
+
+VD
+
+9
+
+A9
+
 6
+
+VD
+
+1/79/151 A1
+
+7
+
+VD
+
+8
+
+VD
+
+9
+
+VD
+
+317/313 A1
+251/179
+317/401 A1
+448/449
+251/173/ A1
+77
+
+12 Gland
+11 Nyon
+12 Gland
+11 Nyon
+
+via
+
+20 Cossonay
+
+Prilly
+
+Lausanne
+Lausanne
+Lausanne
+Lausanne
+
+A1
+
+18 LausanneCrissier
+18 Lausanne
+Crissier
+9 LausanneBlécherette
+15 Morges-Ouest
+16 Morges Est
+
+25
+
+725.111
+
+Nr. Kanton
+
+Verkehrswege
+
+Strasse
+
+von
 
 via
 
 bis
 
-Zizers
-Anschluss Wettigen
-Furttal
-Kantonsgrenze Zürich
-Kantonsgrenze Zürich
-Wohlen, Lenzburg,
-Kantonsgrenze Bern
-Oftrigen
-Kantonsgrenze Luzern
-Zofingen
-Kantonsgrenze Solothurn
-Kantonsgrenze Solothurn
-Anschluss Aarau-Ost
-Aarau
-Anschluss Aarau-West
-Schöftland
-Kantonsgrenze Luzern
-Anschluss Baden
-Wettingen
-Kantonsgrenze Zürich
-Kantonsgrenze Zürich
-Spreitenbach, Brugg, Kantonsgrenze Basel Land
-Frick
-Brugg
-Othmarsingen
-Anschluss Lenzburg
-Anschluss Baden
-Mellingen
-Anschluss Mägenwil
-Kantonsgrenze St. Gallen
-Autobahnende Arbon-West Roggwil
-Kantonsgrenze St. Gallen Wängi, Aadorf
-Kantonsgrenze Zürich
-Matzingen
-Kantonsgrenze Zürich
-Wängi
-Konstanz
-Müllheim
-Kantonsgrenze Zürich
-Wellhausen
-Hüttlingen
-Verzweigung Grüneck
-Kantonsgrenze Zürich
-Anschluss Frauenfeld-West Uesslingen
-Airolo
-Biasca
-Raccordo Bellinzona Nord
-Raccordo Bellinzona Nord Monte Ceneri, Lugano Mendrisio
-Mendrisio
-Chiasso
-Confine nazionale, Chiasso
-Mendrisio
-Stabio
-Confine nazionale, Gaggiolo
-Confine cantonale con i
-Raccordo Bellinzona Nord
-Grigioni
-Limite cantonale Genève
-Jonction Lausanne-Malley Rolle
-Lausanne
-Montreux
-Limite cantonale Valais
-Mies
-Jonction Coppet
-Jonction Coppet
-Crassier
-Jonction Nyon
-Jonction Rolle
-Vinzel
-Jonction Nyon
-Jonction Cossonay
-Bussy-Chardonney
-Jonction Rolle
-Bussy-Chardonney
-Jonction Morges-Ouest
-Le Chaux
-Limite cantonale Fribourg
-Vevey
-Jonction Yverdon-Sud
-Grandson
-Limite cantonale
-Neuchâtel
-Limite cantonale Fribourg
-Limite cantonale Fribourg Avenches
-Jonction Lausanne-Vennes Lucens, Moudon
-Limite cantonale Fribourg
-Yverdon-les-Bains
-Yvonand
-Limite cantonale Fribourg
-Limite cantonale Fribourg
-Limite cantonale Fribourg Payerne,
-Vers-chez-Perrin
-Cossonay
-Croy
-Frontière, Ballaigues
-Chavornay
-Lausanne-Blécherette
-Jonction Yverdon-Sud
-Jonction Lausanne-Crissier Bussigny
-Jonction Morges-Est
-Jonction Lausanne-Vennes Savigny
-Jonction Chexbres
-Echangeur Gd. St-Bernard Sembrancher
-Frontière, Tunnel du
-(Martigny)
-Gd. St-Bernard
-Brig
-Sion
-Martigny
-Martigny
-Limite cantonale Vaud
-Jonctions Gampel/Steg
-Goppenstein
-Limite cantonale Berne
-Limite cantonale Vaud
-Neuchâtel
-Limite cantonale Berne
-Genève
-Versoix
-Limite cantonale Vaud
-Jonctions Vernier/Meyrin Lancy
-Frontière, Bardonnex
-Delémont
-Limite cantonale Berne
-Porrentruy
+Region Lugano
+1 TI
+2
+1 TI
+2
+1 TI
+2
+1 TI
+2
+1 TI
+2
+2 TI
+2
+3 TI
 
-25
+A2
+A2
+A2
+A2
+A2
+A2
+A2
+
+48 Rivera
+49 Lugano-Nord Massagno
+Lugano
+Lugano
+Grancia
+51 Melide/Bissone Melano
+52 Mendrisio
+Chiasso
+52 Mendrisio
+Stabio
+
+A2
+A2
+A2
+
+49 Lugano-Nord
+Lugano
+50 Lugano-Sud
+51 Melide/Bissone
+52 Mendrisio
+53 Chiasso
+Confine nazionale,
+Gaggiolo
+
+Region Luzern
+1 LU
+2
+1 LU
+2
+1 LU
+2
+1 LU
+2/4
+1 LU
+4
+2 LU
+4
+3 LU
+4
+
+A2
+A2
+A2
+A2
+A2
+A2
+A2
+
+22 Rothenburg
+23 Emmen-Nord A2
+A2
+25 Emmen-Süd
+26 Luzern Zentrum
+A2
+27 Kriens
+Horw
+A2
+28 Horw
+A2
+25 Emmen-Süd
+Sedel
+A2
+26 Luzern Zentrum Ebikon
+A14
+
+25 Emmen-Süd
+26 Luzern Zentrum
+27 Kriens
+28 Horw
+29 Hergiswil
+26 Luzern Zentrum
+4 Gisikon-Root
+
+Region St. Gallen
+1 SG
+7
+1 SG
+7
+
+A1
+A1
+
+83 Neudorf
+82 St. Fiden
+
+82 St. Fiden
+81 Kreuzbleiche
+
+1
+
+SG
+
+7
+
+A1
+
+81 Kreuzbleiche
+
+1
+
+SG
+
+7
+
+A1
+
+2
+3
+
+SG/AR
+SG/AR 8
+
+80 St. GallenWinkeln
+Herisau
+Herisau
+
+4
+5
+6
+
+SG
+SG
+SG
+
+202
+204
+
+Region Zürich-Nord
+1 ZH
+17
+1 ZH
+17
+2 ZH
+4
+2 ZH
+348/584
+
+Unterer Graben A1
+St. LeonhardA1
+strasse
+Winkeln
+A1
+Gossau
+
+A1
+
+Gossau
+Winkeln
+
+A1
+A1
+
+A1 86 St. Margrethen Zollamt CH-A
+Zollamt CH-A
+A13 2 Au
+A13 3 Widnau
+Zollamt CH-A
+
+79 Gossau
+80 St. GallenWinkeln
+Bregenz (A)
+Lustenau (A)
+Diepoldsau (A)
+
+A1
+A1
+A1
+A1
+
+Zürich
+Regensdorf
+Zürich
+Flughafen
+
+61 Zürich-Affoltern Affoltern
+61 Zürich-Affoltern
+62 Zürich-Seebach Seebach
+62 Zürich-Seebach Glattbrugg
+
+Region Aargau / Zürich Limmattal
+1 ZH
+3
+A1H 3 Zürich Hardturm Schlieren
+1 AG
+3
+A1 58 Dietikon
+Region Linkes Zürichseeufer
+1 ZH
+383
+A3 33 Wollishofen
+1 ZH
+383
+Adliswil
+2 ZH
+3
+Zürich
+2 ZH
+3
+Thalwil
+2 ZH
+341
+Horgen
+3 ZH
+384
+A3 34 Thalwil
+4 ZH/ZG 338
+Kreisel Sihlbrugg
+4 ZH
+338
+A3 36 Wädenswil
+
+26
+
+80 St. GallenWinkeln
+79 Gossau
+
+Wollishofen
+
+A1
+A1
+
+A3
+A3
+
+Hirzel
+
+A3
+
+58 Dietikon
+57 Spreitenbach
+Zürich–Wollishofen
+33 Wollishofen
+Thalwil
+Horgen
+35 Horgen
+Thalwil
+36 Wädenswil
+Wädenswil
+
+725.111
+
+Nationalstrassenverordnung
+
+Nr. Kanton
+
+Strasse
+
+von
+
+Region Winterthur
+1 ZH
+1
+2 ZH
+7
+
+A1
+A1
+
+3
+
+ZH
+
+15
+
+A1
+
+4
+
+ZH
+
+1
+
+A1
+
+via
+
+bis
+
+68 Winterthur Töss Zürcherstrasse
+Wülflingerstrasse
+69 Winterthur
+Wülflingen
+Schaffhauser71 Winterthur
+Ohringen
+strasse
+72 Oberwinterthur Frauenfelderstrasse
+
+Winterthur
+Winterthur
+Winterthur
+Winterthur
+
+Region Glattal
+1 ZH
+1
+1 ZH
+1
+2 ZH
+1/340
+
+Dietlikon
+
+A1
+A1
+A1
+
+2
+3
+
+Dübendorf
+
+A53 2 Wangen
+A1 66 Brütisellen
+
+ZH
+ZH
+
+A1 65 Wallisellen
+A1 66 Brütisellen
+A1L 3 ZürichSchwamendingen
+340/756 A1 65 Wallisellen
+A53
+Uster
+
+66 Brütisellen
+67 Effretikon
+65 Wallisellen
+
+27
 
 725.111
 
@@ -2483,21 +2793,21 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 18. Dezember 199534 über die Nationalstrassen;
+Verordnung vom 18. Dezember 199541 über die Nationalstrassen;
 
 2.
 
-Bundesratsbeschluss vom 18. September 196135 über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
+Bundesratsbeschluss vom 18. September 196142 über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…36
+…43
 
-34
-35
-36
+41
+42
+43
 
-26
+28
 
 [AS 1996 250, 1997 557, 2000 345 703 Ziff. II 3, 2002 1177, 2004 5051]
 [AS 1961 796, 2000 762]
