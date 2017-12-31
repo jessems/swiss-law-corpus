@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordonnance du DDPS du 28 novembre 2003 concernant l'instruction prémilitaire (OInstr prém DDPS)"
 short: "OInstr prém DDPS"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20150101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’instruction prémilitaire
 512.151
 
 (OInstr prém DDPS)
-du 28 novembre 2003 (Etat le 1er janvier 2015)
+du 28 novembre 2003 (Etat le 1er janvier 2018)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -71,7 +71,7 @@ f.
 les cours pour maréchaux-ferrants;
 
 g.2 les cours sanitaires.
-2 Elle relève des Forces terrestres.
+2 Elle relève du commandement de l’Instruction3.
 
 RO 2003 4603
 1
@@ -79,13 +79,16 @@ RS 512.15
 2
 Introduite par le ch. I de l’O du DDPS du 1er nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3807).
+3
+Nouvelle expression selon le ch. I de l’O du DDPS du 30 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7403). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
 512.151
 Art. 3
 
-Instruction
+Instruction militaire
 
 Direction et organisation
 
@@ -98,8 +101,8 @@ b. Cours de musique militaire
 Centre de compétences de la musique
 militaire
 c. Cours pour pontonniers
-Formation d’application du génie/
-du sauvetage
+Formation d’application du génie/du
+sauvetage
 d. Cours pour jeunes automobilistes
 Formation d’application de la
 logistique
@@ -109,16 +112,16 @@ vétérinaire de l’armée
 f. Cours pour maréchaux-ferrants
 Centre de compétence animalier et
 vétérinaire de l’armée
-g.3 Cours sanitaires
-Formation d’application de
-la logistique/Affaires sanitaires
-de la Base logistique de l’armée
-2 En accord avec le commandant des Forces terrestres, les unités structurelles diri-
+g.4 Cours sanitaires
+Formation d’application de la
+logistique/Affaires sanitaires de la
+Base logistique de l’armée
+2 En accord avec le chef du commandement de l’Instruction5, les unités structurelles
+dirigeantes peuvent confier à des sociétés militaires ou à des associations faîtières
+militaires l’organisation des cours d’instruction.
+3 En accord avec le chef du commandement de l’Instruction, l’organisation des cours
 
-geantes peuvent confier à des sociétés militaires ou à des associations faîtières militaires l’organisation des cours d’instruction.
-3 En accord avec le commandant des Forces terrestres, l’organisation des cours pour
-
-explorateurs radio, des cours de musique militaire, des cours pour maréchauxferrants et des cours sanitaires peut être confiée par les unités structurelles dirigeantes à des tiers sur des bases contractuelles.4
+pour explorateurs radio, des cours de musique militaire, des cours pour maréchauxferrants et des cours sanitaires peut être confiée par les unités structurelles dirigeantes à des tiers sur des bases contractuelles.6
 Art. 4
 
 Participation
@@ -132,13 +135,16 @@ Livret de performances militaire
 L’accomplissement des cours d’instruction prémilitaire et des cours de formation de
 moniteurs est inscrit dans le livret de performances militaire.
 
-3
 4
+5
+6
 
 2
 
 Introduite par le ch. I de l’O du DDPS du 1er nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3807).
+Nouvelle expression selon le ch. I de l’O du DDPS du 30 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7403). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du DDPS du 1er nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3807).
 
@@ -185,9 +191,9 @@ Art. 9
 Budget
 
 1 Les unités structurelles dirigeantes établissent chaque année un budget.
-2 Elles présentent ce budget aux Forces terrestres; celles-ci établissent un budget
+2 Elles présentent ce budget au commandement de l’Instruction; celui-ci établit un
 
-global pour l’instruction prémilitaire.
+budget global pour l’instruction prémilitaire.
 Art. 10
 
 Décompte
@@ -204,7 +210,11 @@ Art. 11
 
 Office de révision
 
-L’instruction des Forces terrestres est l’office de révision pour l’instruction prémilitaire.
+Le commandement de l’Instruction7 est l’office de révision pour l’instruction prémilitaire.
+7
+
+Nouvelle expression selon le ch. I de l’O du DDPS du 30 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7403).
 
 3
 
@@ -212,18 +222,18 @@ L’instruction des Forces terrestres est l’office de révision pour l’instr
 
 Section 4
 
-Instruction
+Instruction militaire
 
 Dispositions finales
 
-Art. 125
+Art. 128
 Art. 13
 
 Directives techniques
 
 1 Les unités structurelles dirigeantes édictent des directives techniques en accord
 
-avec les Forces terrestres.
+avec le commandement de l’Instruction.
 2 Elles y mentionnent notamment les noms des moniteurs, l’année des naissance des
 
 personnes autorisées à participer aux cours et les autres conditions de participation.
@@ -231,13 +241,12 @@ Art. 14
 
 Exécution
 
-Les Forces terrestres sont chargées de l’exécution de la présente ordonnance et elles
-émettent les prescriptions nécessaires.
+Le commandement de l’Instruction est chargé de l’exécution de la présente ordonnance et il émet les prescriptions nécessaires.
 Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 décembre 1975 concernant les cours techniques prémilitaires6
+L’ordonnance du 18 décembre 1975 concernant les cours techniques prémilitaires9
 est abrogée.
 Art. 16
 
@@ -245,8 +254,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-5
-6
+8
+9
 
 4
 
@@ -258,7 +267,7 @@ Non publiée au RO.
 
 Instruction prémilitaire. O du DDPS
 
-Annexe7
+Annexe10
 (art. 6, al. 1)
 
 Indemnités
@@ -295,14 +304,28 @@ Indemnités de cours versées aux commissaires et aux participants
 
 1 Les indemnités journalières suivantes sont versées:
 
-a. aux inspecteurs
-b. aux conférenciers
-c. aux chefs des cours de formation des moniteurs
-d. aux participants à des cours de formation des moniteurs
+a.
+
+aux inspecteurs
 
 80 francs
+
+b.
+
+aux conférenciers
+
 80 francs
+
+c.
+
+aux chefs des cours de formation des moniteurs
+
 60 francs
+
+d.
+
+aux participants à des cours de formation des moniteurs
+
 40 francs
 
 2 Le temps consacré à l’activité est calculé depuis le départ du lieu de travail ou de
@@ -324,8 +347,7 @@ participants
 cours de formation des moniteurs reçoivent un bon leur permettant d’obtenir un
 billet de chemin de fer 2e classe à demi-tarif pour se rendre de leur domicile au lieu
 du cours et en revenir.
-
-7
+10
 
 Mise à jour selon le ch. III 2 de l’O du DDPS du 1er déc. 2014, en vigueur depuis le
 1er janv. 2015 (RO 2014 4495).
@@ -334,7 +356,7 @@ Mise à jour selon le ch. III 2 de l’O du DDPS du 1er déc. 2014, en vigueur d
 
 512.151
 
-Instruction
+Instruction militaire
 
 2 Les officiers et les sous-officiers supérieurs qui voyagent en uniforme reçoivent sur
 
