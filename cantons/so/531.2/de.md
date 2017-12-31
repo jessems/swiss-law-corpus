@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "531.2"
 title: "Verordnung über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/531.2/versions/3838/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/531.2/versions/4643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15784"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über den Bevölkerungsschutz und den Zivilschutz
 
 (BZVSO)
 
-Vom 15.11.2005 (Stand 01.08.2011)
+Vom 15.11.2005 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn vom 8. Juni 1986[^1], §§ 10 Absatz 3, 27 Absatz 2 und 31 Absatz 1 des Einführungsgesetzes zur eidgenössischen Bevölkerungs- und Zivilschutzgesetzgebung vom 2. Februar 2005[^2]
+gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1], §§ 10 Absatz 3, 27 Absaz 2 und 31 Absatz 1 des Einführungsgesetzes zur eidgenössischen Bevölkerungsschutz- und Zivilschutzgesetzgebung (EG BZG) vom 2. Februar 2005[^2]\*
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Vollzug
 
-<sup>1</sup> Der Vollzug des eidgenössischen und kantonalen Bevölkerungsschutz- und Zivilschutzrechts obliegt dem Volkswirtschaftsdepartement, soweit er nicht Sache einer anderen Behörde ist.
+<sup>1</sup> Der Vollzug des eidgenössischen und kantonalen Bevölkerungsschutz- und Zivilschutzrechts obliegt dem Departement, soweit er nicht Sache einer anderen Behörde ist.\*
 
 # 2. Organisation des Zivilschutzes
 
@@ -68,13 +68,17 @@ beschliesst:
 - d) Logistik: Versorgung und Schutzbauten, Material, Transport;
 - e) Schutz und Betreuung.
 
+###### § 6<sup>bis</sup>\* Kantonales Materiallager
+
+<sup>1</sup> Der Kanton betreibt und unterhält ein kantonales Materiallager zur Unterstützung der regionalen Zivilschutz- und der Partnerorganisationen.
+
 # 3. Schutzdienstpflicht
 
 ###### § 7 Zuteilung der Schutzdienstpflichtigen
 
 <sup>1</sup> Nach Absolvierung der Grundausbildung werden die Schutzdienstpflichtigen vom Amt für Militär und Bevölkerungsschutz den regionalen Zivilschutzorganisationen zugeteilt.
 
-<sup>2</sup> Die Schutzdienstpflichtigen stehen primär der Region, in welcher sie Wohnsitz haben, zur Verfügung.
+<sup>2</sup> Die Schutzdienstpflichtigen werden primär der Region, in welcher sie Wohnsitz haben, zugeteilt.\*
 
 <sup>3</sup> Die Zuteilung der Schutzdienstpflichtigen erfolgt in Zusammenarbeit mit den Zivilschutzkommandanten oder Zivilschutzkommandantinnen.
 
@@ -96,63 +100,81 @@ beschliesst:
 
 <sup>1</sup> Schutzdienstpflichtige, welche sich aus gesundheitlichen Gründen nicht in der Lage fühlen, Schutzdienst zu leisten, können ein Gesuch um Neubeurteilung der Schutzdiensttauglichkeit, unter Beilage eines ausführlichen und auf eigene Kosten beschafften Arztzeugnisses, an das Amt für Militär und Bevölkerungsschutz einreichen.
 
-<sup>2</sup> Die Schutzdienstpflichtigen werden zur Neubeurteilung in ein Rekrutierungszentrum aufgeboten.
+<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz leitet Gesuche zur Neubeurteilung der Schutzdiensttauglichkeit an den militärärztlichen Dienst weiter. \*
 
-###### § 10 Vorzeitige Entlassung aus dem Zivilschutz
+###### § 10 Vorzeitige Entlassung und Dienstbefreiung von Behördenmitgliedern\*
 
-<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Beurteilung von Gesuchen um vorzeitige Entlassung aus der Schutzdienstpflicht.
+<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Beurteilung von Gesuchen um vorzeitige Entlassung aus der Schutzdienstpflicht sowie für die Dienstbefreiung von Behördenmitgliedern.\*
 
-<sup>2</sup> Die Gesuche um vorzeitige Entlassung sind von der Partnerorganisation, welcher der Schutzdienstpflichtige angehört, einzureichen.
+<sup>2</sup> Die Gesuche um vorzeitige Entlassung sind von der Partnerorganisation, welcher der oder die Schutzdienstpflichtige angehört, einzureichen.\*
 
-###### § 11 Aufhebung der vorzeitigen Entlassung
+<sup>3</sup> Die Gesuche um Dienstbefreiung von Behördenmitgliedern können von diesen selbst eingereicht werden.\*
 
-<sup>1</sup> Wenn die für eine vorzeitige Entlassung geltend gemachten Gründe wegfallen, ist dies von der Partnerorganisation dem Amt für Militär und Bevölkerungsschutz schriftlich zu melden.
+###### § 11 Aufhebung der vorzeitigen Entlassung und der Dienstbefreiung von Behördenmitgliedern\*
 
-<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz entscheidet über die Aufhebung der vorzeitigen Entlassung.
+<sup>1</sup> Wenn die für eine vorzeitige Entlassung oder eine Dienstbefreiung geltend gemachten Gründe wegfallen, ist dies von der Partnerorganisation oder von den Dienstbefreiten dem Amt für Militär und Bevölkerungsschutz schriftlich zu melden.\*
 
-<sup>3</sup> Nach Aufhebung der Entlassung werden die Schutzdienstpflichtigen vom Amt für Militär und Bevölkerungsschutz einer regionalen Zivilschutzorganisation zugeteilt.
+<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz entscheidet über die Aufhebung der vorzeitigen Entlassung oder der Dienstbefreiung.\*
 
-<sup>4</sup> Das Amt für Militär und Bevölkerungsschutz überprüft periodisch die Berechtigung der vorzeitigen Entlassungen.
+<sup>3</sup> Nach Aufhebung der Entlassung oder der Dienstbefreiung werden die Schutzdienstpflichtigen vom Amt für Militär und Bevölkerungsschutz einer regionalen Zivilschutzorganisation zugeteilt.\*
+
+<sup>4</sup> Das Amt für Militär und Bevölkerungsschutz überprüft periodisch die Berechtigung der vorzeitigen Entlassungen oder der Dienstbefreiungen.\*
 
 # 4. Ausbildung und Kontrollführung
 
 ## 4.1. Allgemeines
 
-###### § 12 Kursplanung und Kursübersicht
+###### § 12 Kursplanung und Kursübersicht der kantonalen Ausbildung\*
 
-<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Planung und Durchführung der Zivilschutzausbildung. Diese richtet sich nach den Vorgaben des Leistungsauftrages des Bundes, den Bedürfnissen der Partnerorganisationen im Bevölkerungsschutz und der regionalen Zivilschutzorganisationen.
+<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Planung und Durchführung der Zivilschutzausbildung. Diese richtet sich nach den Vorgaben des Leistungsauftrages des Bundes, der Gefahren- und Risikoanalyse des Kantons, den Bedürfnissen der Partnerorganisationen im Bevölkerungsschutz und den Bedürfnissen der regionalen Zivilschutzorganisationen und Führungsstäbe.\*
 
-<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz bezeichnet die von ihm durchzuführenden Ausbildungsdienste und führt entsprechende Vorkurse durch.
+<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz benennt die von ihm vorzubereitenden und durchzuführenden Ausbildungsanlässe.\*
 
-<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz erlässt jährlich eine Kursübersicht und ein Dienstleistungsetat.
+<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz erlässt jährlich eine Kursübersicht und Weisungen für die Ausbildung.\*
+
+<sup>4</sup> Das Amt für Militär und Bevölkerungsschutz erstellt in Absprache mit den regionalen Zivilschutzorganisationen einen Mehrjahresplan zur periodischen Kontrolle der Einsatzbereitschaft.\*
+
+<sup>5</sup> Der Mehrjahresplan zur Kontrolle der Einsatzbereitschaft beinhaltet namentlich Einsatzüberprüfungen, Inspektionen und Kontrollen von Wiederholungskursen. Die Kontrolle der Einsatzbereitschaft erfolgt anlässlich der ordentlichen Wiederholungskurse der regionalen Zivilschutzorganisationen.\*
+
+###### § 12<sup>bis</sup>\* Ausbildung durch die Zivilschutzregionen
+
+<sup>1</sup> Die Zivilschutzregionen stellen, entsprechend ihrem Leistungsauftrag, den Ausbildungsstand sicher.
+
+<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz erstellt in Absprache mit den Zivilschutzkommandanten und Zivilschutzkommandantinnen Ausbildungsvorgaben für die regionalen Zivilschutzorganisationen.
 
 ###### § 13 Ausbildungsdienste
 
-<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Erstellung der Lehrpläne und die Durchführung folgender Dienstanlässe:
+<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Erstellung der Ausbildungsunterlagen und die Durchführung folgender Dienstanlässe:\*
 
-- a) Grundausbildung:
-- b) Grundkurse und Fachkurse;
-- c) Spezialistenausbildung:
-- d) Zusatzkurse, soweit nicht der Bund zuständig ist;
-- e) Kaderausbildung:
-- f) Kaderkurse;
-- g) Weiterbildung:
-- h) Weiterbildungskurse, soweit nicht der Bund zuständig ist;
+- a)\* Grundausbildung;
+- b)\* …
+- c)\* Ausbildung von Spezialisten und Spezialistinnen;
+- d)\* …
+- e)\* Kaderausbildung;
+- f)\* …
+- g)\* Weiterbildung;
+- h)\* …
 - i) Rapporte.
 
 <sup>2</sup> Die regionalen Zivilschutzorganisationen sind für die Durchführung ihrer Wiederholungskurse zuständig.
+
+<sup>3</sup> Für freiwillig Schutzdienstleistende kann von der Grundausbildung abgesehen werden, wenn das Amt für Militär und Bevölkerungsschutz auf Gesuch hin eine Ausbildung als gleichwertig anerkennt.\*
 
 ###### § 14 Dauer der Ausbildung
 
 <sup>1</sup> Die Grundausbildung dauert 10 Tage.
 
-<sup>2</sup> Die Kaderausbildung dauert 5 Tage.
+<sup>2</sup> Die Kaderausbildung dauert 7-12 Tage.\*
 
-<sup>3</sup> Die Zusatzausbildung dauert 5 Tage.
+<sup>2<sup>bis</sup></sup> Der kantonale Anteil der Ausbildung der Zivilschutzkommandanten und Zivilschutzkommandantinnen dauert 7-12 Tage.\*
+
+<sup>3</sup> Die Ausbildung der Spezialisten und Spezialistinnen dauert höchstens 5 Tage.\*
 
 ###### § 15 Bewilligung für Dienstanlässe
 
 <sup>1</sup> Die von den regionalen Zivilschutzorganisationen vorgesehenen Dienstanlässe sind vom Amt für Militär und Bevölkerungsschutz zu bewilligen.
+
+<sup>2</sup> Wiederholungskurse im grenznahen Ausland müssen mindestens 1 Jahr im Voraus von den regionalen Zivilschutzorganisationen beantragt werden. Über deren Durchführung und Finanzierung entscheidet das Amt für Militär und Bevölkerungsschutz.\*
 
 ###### § 16 Instruktionsmaterial
 
@@ -162,17 +184,17 @@ beschliesst:
 
 <sup>1</sup> Für die Sicherstellung der Ausbildung stellt der Kanton hauptamtliches Lehrpersonal zur Verfügung.
 
-<sup>2</sup> Nebenamtliche Lehrpersonen, welche fachtechnisch ausgebildet sind, können als Fachlehrer eingesetzt werden.
+<sup>2</sup> Nebenamtliche Lehrpersonen, welche fachtechnisch ausgebildet sind, können als Fachlehrer oder Fachlehrerinnen eingesetzt werden.\*
 
 ###### § 18 Weisungen über die Ausbildung
 
 <sup>1</sup> Das Amt für Militär und Bevölkerungsschutz erlässt Weisungen über die Ausbildung der Schutzdienstpflichtigen
 
-## 4.2. Aufgebot zu Ausbildungsdiensten
+## 4.2. Aufgebot\*
 
 ###### § 19 Erlass der Aufgebote und Vororientierung
 
-<sup>1</sup> Das Aufgebot für sämtliche Ausbildungsdienste erfolgt schriftlich.
+<sup>1</sup> Das Aufgebot für sämtliche Ausbildungsdienste erfolgt schriftlich mindestens 6 Wochen vor dem Dienstanlass.\*
 
 <sup>2</sup> Die Schutzdienstpflichtigen sind rechtzeitig über bevorstehende Dienstleistungen zu orientieren.
 
@@ -188,9 +210,9 @@ beschliesst:
 
 <sup>1</sup> Die aufbietenden Stellen haben einen Vertrauensarzt oder eine Vertrauensärztin zu bezeichnen, der oder die die Dienstfähigkeit der Schutzdienstleistenden vor und während den Dienstleistungen zu beurteilen hat.
 
-<sup>2</sup> Wer aus gesundheitlichen Gründen nicht einrücken kann, stellt dem Kursleiter unverzüglich das Dienstbüchlein und ein ärztliches Zeugnis zu, das auf eigene Kosten zu beschaffen ist.
+<sup>2</sup> Wer aus gesundheitlichen Gründen nicht einrücken kann, stellt der Kursleitung vor Kursbeginn das Dienstbüchlein und ein ärztliches Zeugnis zu, das auf eigene Kosten zu beschaffen ist.\*
 
-<sup>3</sup> Der Vertrauensarzt oder die Vertrauensärztin entscheidet, ob der oder die Schutzdienstpflichtige die Dienstleistung zu absolvieren hat oder ob eine Zuweisung an den militärärztlichen Dienst (MAD) erfolgt.
+<sup>3</sup> Der Vertrauensarzt oder die Vertrauensärztin entscheidet, ob der oder die Schutzdienstpflichtige die Dienstleistung zu absolvieren hat oder ob eine Zuweisung an den militärärztlichen Dienst zur Abklärung der generellen Diensttauglichkeit erfolgt.\*
 
 <sup>4</sup> Das Amt für Militär und Bevölkerungsschutz erlässt hierfür Weisungen.
 
@@ -208,9 +230,11 @@ beschliesst:
 
 ###### § 23 Einsätze in Katastrophen und Notlagen
 
-<sup>1</sup> Einsätze in Katastrophen und Notlagen umfassen die Schadensbekämpfung, die Sofortmassnahmen zur Verhütung von Folgeschäden, die behelfsmässige Sicherstellung der überlebenswichtigen Infrastrukturen und die Räumungsarbeiten soweit sie für die vorerwähnten Massnahmen unmittelbar erforderlich sind.
+<sup>1</sup> Einsätze in Katastrophen und Notlagen umfassen insbesondere die Schadensbekämpfung, die Sofortmassnahmen zur Verhütung von Folgeschäden, die behelfsmässige Sicherstellung der überlebenswichtigen Infrastrukturen und die Räumungsarbeiten soweit sie für die vorerwähnten Massnahmen unmittelbar erforderlich sind.\*
 
 <sup>2</sup> Über das Ende der Einsätze in Katastrophen und Notlagen entscheidet der Regierungsrat.
+
+<sup>3</sup> Über die regionalen Einsätze entscheiden die regionalen Führungsstäbe.\*
 
 ###### § 24 Instandstellungsarbeiten
 
@@ -227,7 +251,7 @@ beschliesst:
 
 <sup>3</sup> Einsätze auf Stufe Gemeinde erfordern eine Bewilligung durch das Amt für Militär und Bevölkerungsschutz. Dieses erlässt eine entsprechende Weisung.
 
-<sup>4</sup> Die Bevölkerungsschutzkommission oder der Kanton entscheidet, wann es sich um Einsätze im Rahmen der Instandstellung oder um Einsätze zu Gunsten der Gemeinschaft handelt.
+<sup>4</sup> Das Amt für Militär und Bevölkerungsschutz entscheidet nach Einwilligung der Bevölkerungsschutzkommission über Einsätze im Rahmen der Instandstellung oder über Einsätze zu Gunsten der Gemeinschaft. \*
 
 ###### § 26 Aufgebotsform, Aufgebotsfrist
 
@@ -243,15 +267,56 @@ beschliesst:
 
 ###### § 27 Baupflicht
 
-<sup>1</sup> Die örtlichen Baubehörden stellen dem Amt für Militär und Bevölkerungsschutz sämtliche Baugesuche für Bauten, die schutzraumbau- oder ersatzpflichtig sein könnten, zur Abklärung zu.
+<sup>1</sup> Die örtlichen Baubehörden stellen dem Amt für Militär und Bevölkerungsschutz alle Baugesuche von Neubauten mit Wohnbereichen zu.\*
 
 <sup>2</sup> Die Schutzraumprojekte unterliegen der Genehmigung durch das Amt für Militär und Bevölkerungsschutz.
 
-<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz entscheidet über die Baupflicht sowie Art und Umfang der Schutzräume und legt allenfalls den Ersatzbeitrag fest.
+<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz entscheidet über die Baupflicht sowie Art und Umfang der Schutzräume.\*
+
+<sup>4</sup> Wer keinen Schutzraum erstellen muss, hat einen Ersatzbeitrag nach Art und Umfang des Baus zu entrichten.\*
+
+| Anzahl Schutzplätze | Ersatzbeitrag pro Schutzplatz |
+|---|---|
+| 1-24 | 800 Franken |
+| 25-39 | 700 Franken |
+| 40-49 | 600 Franken |
+| 50-99 | 500 Franken |
+| ab 100 | 400 Franken |
+
+<sup>5</sup> Bei Bauvorhaben mit mehreren Gebäuden auf dem gleichen Areal werden Schutzraumpflicht, Schutzraumbau und Ersatzbeitrag pro Gebäude festgelegt.\*
+
+<sup>6</sup> Der vom Amt für Militär und Bevölkerungsschutz verfügte Ersatzbeitrag ist vor Baubeginn dem Kanton zu entrichten.\*
 
 ###### § 28 Sachbearbeiter für den baulichen Zivilschutz
 
 <sup>1</sup> Die Gemeinden haben einen Sachbearbeiter oder eine Sachbearbeiterin für den baulichen Zivilschutz zu bezeichnen. Sie können diese Funktion auch einem ordentlichen Mitglied der Baukommission übertragen.
+
+###### § 28<sup>bis</sup>\* Personenbezogene Daten für die Zuweisungsplanung
+
+<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz und die Zivilschutz Kommandos verwalten folgende Daten der ständigen Wohnbevölkerung, sofern diese für die Zuweisungsplanung notwendig sind.
+
+<sup>2</sup> Dazu werden mittels automatisiertem Abrufverfahren folgende Daten vom Amt für Finanzen des Kantons Solothurn (GERES-Daten) verwendet:
+
+- a) Name, Vorname, Geburtsdatum, Geschlecht und Adressen;
+- b) EGID (eidgenössischer Gebäudeidentifikator), EWID (eidgenössischer Gebäude- und Wohnungsidentifikator, Haushalts-ID).
+
+###### § 28<sup>ter</sup>\* Liegenschaftsdaten für die Zuweisungsplanung
+
+<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz und die Zivilschutz Kommandos führen ein Verzeichnis über alle Schutzräume in den Gemeinden und deren bauliche Daten für eine Belegung im Ereignisfall.
+
+<sup>2</sup> Dazu liefert die Solothurnische Gebäudeversicherung (SGV) auf Anfrage und sofern vorhanden folgende Daten in elektronischer Form:
+
+- a) Eigentümer und oder Verwalter und deren Adressen;
+- b) Grundstücknummer, Strassenname, Hausnummer, Ort und Gemeindenamen;
+- c) Versicherungsnummer, Gebäudebezeichnung samt Baujahr.
+
+<sup>3</sup> Im Weiteren werden mittels automatisiertem Abrufverfahren folgende Daten vom Amt für Geoinformation (SOGIS) verwendet:
+
+- a) Sämtliche Gebäude Koordinaten (N-/E-) aller Gemeinden;
+- b) Grundstücknummer, Strassennamen, Hausnummer, PLZ, Ort und Gemeindenamen, Status, Objektname (Point of Interest);
+- c) EGID (eidgenössischer Gebäudeidentifikator), EDID (eidgenössischer Eingangsidentifikator).
+
+<sup>4</sup> Das Amt für Militär und Bevölkerungsschutz verwaltet die Namen und Adressen der Gebäudeeigentümerschaft und der Liegenschaftsverwaltungen samt den Angaben über die Ansprechpersonen.
 
 ###### § 29 Zusammenlegung von Schutzräumen
 
@@ -259,19 +324,27 @@ beschliesst:
 
 <sup>2</sup> Das Amt für Militär und Bevölkerungsschutz stellt sicher, dass spätestens 3 Jahre nach Baubeginn des ersten betroffenen Bauvorhabens die gemeinsamen Schutzräume erstellt werden.
 
-<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz setzt Sicherheitszahlungen in der Höhe der entsprechenden Ersatzbeiträge fest, welche von den Hauseigentümern vor Baubeginn auf ein Sperrkonto der Gemeinde einzuzahlen sind.
+<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz setzt Sicherheitszahlungen in der Höhe der entsprechenden Ersatzbeiträge fest, welche von der Bauherrschaft vor Baubeginn dem Kanton zu entrichten sind.\*
 
 ###### § 30 Sicherheitszahlungen
 
-<sup>1</sup> Die Sicherheitszahlungen werden auf Gesuch hin zinslos zurückerstattet, sobald der gemeinsame Schutzraum erstellt wurde.
+<sup>1</sup> Die Sicherheitszahlungen werden auf Gesuch hin zinslos zurückerstattet, sobald der gemeinsame Schutzraum erstellt und mängelfrei abgenommen wurde.\*
 
 <sup>2</sup> Wird die Überbauung nur teilweise realisiert und deshalb der gemeinsame Schutzraum nicht gebaut, kann das Amt für Militär und Bevölkerungsschutz die Sicherheitszahlung in einen Ersatzbeitrag umwandeln.
 
-###### § 31 Verwendung von Ersatzbeiträgen
+###### § 31 Ersatzbeiträge\*
 
-<sup>1</sup> Die Ersatzbeiträge sind von der vereinnahmenden Gemeinde auf einem Sperrkonto zu führen.
+<sup>1</sup> Die an die Gemeinden entrichteten Ersatzbeiträge sind bis zu deren vollständigen Verwendung auf den Gemeindesperrkonten für Ersatzbeiträge zu führen.\*
 
-<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz bewilligt die Verwendung von Ersatzbeiträgen auf Gesuch der Gemeinden.
+<sup>1<sup>bis</sup></sup> Die eingehenden Ersatzbeiträge werden vom Kanton in der Sonderrechnung Ersatzbeiträge verbucht.\*
+
+<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz bewilligt die Verwendung von Ersatzbeiträgen auf Gesuch der Gemeinden und bestimmt die Verwendung der übrigen Ersatzbeiträge.\*
+
+<sup>3</sup> Zahlungen aus der Sonderrechnung Ersatzbeiträge des Kantons werden erst geleistet, wenn das Gemeindesperrkonto für Ersatzbeiträge der gesuchstellenden Gemeinde saldiert ist.\*
+
+<sup>4</sup> Der Regierungsrat beschliesst das Vorgehen für die Erneuerung und den Ersatz von privaten und öffentlichen Schutzräumen.\*
+
+<sup>5</sup> Das Amt für Militär und Bevölkerungsschutz erlässt eine Weisung zur Entnahme und weiteren Verwendung von Geldern aus den Gemeindesperrkonten für Ersatzbeiträge und aus der Sonderrechnung Ersatzbeiträge des Kantons.\*
 
 ## 6.2. Schutzraumkontrollen
 
@@ -281,7 +354,7 @@ beschliesst:
 
 <sup>2</sup> Nach Fertigstellung der Schutzräume erfolgt innert nützlicher Frist eine Schlussabnahme.
 
-<sup>3</sup> Vom Ergebnis der Schlussabnahme ist dem Amt für Militär und Bevölkerungsschutz mittels eines Abnahmeprotokolls Bericht zu erstatten.
+<sup>3</sup> Vom Ergebnis der Schlussabnahme ist dem Amt für Militär und Bevölkerungsschutz mittels Abnahmeprotokoll Bericht zu erstatten.\*
 
 ###### § 33 Kontrollbehörden
 
@@ -289,7 +362,7 @@ beschliesst:
 
 <sup>2</sup> Das Amt für Militär und Bevölkerungsschutz kann den Vollzug der Kontrollen stichprobeweise überprüfen.
 
-<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Kontrolle der Schutzräume mit mehr als 50 Schutzplätzen.
+<sup>3</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Kontrolle und die Schlussabnahme der Schutzräume mit mehr als 50 Schutzplätzen.\*
 
 ###### § 34 Mängel
 
@@ -311,21 +384,27 @@ beschliesst:
 
 ###### § 36 Schutzplatzsteuerung
 
-<sup>1</sup> Überkapazitäten an Schutzplätzen sind mit geeigneten Massnahmen zu verhindern.
+<sup>1</sup> Die Gemeinden sind verantwortlich, dass jedem ständigen Einwohner und jeder ständigen Einwohnerin ein vollwertiger Schutzplatz angeboten werden kann.\*
 
-<sup>2</sup> Das Amt für Militär und Bevölkerungsschutz kann die Gemeinden anhalten, Grundlagen für die Schutzplatzsteuerung zu beschaffen. Gestützt darauf verfügt das Amt für Militär und Bevölkerungsschutz Befreiungen von der Schutzraumbaupflicht.
+<sup>2</sup> Die Gemeinden beschaffen im Auftrag des Amtes für Militär und Bevölkerungsschutz die notwendigen Informationen für die Schutzplatzsteuerung. Gestützt darauf wird die Mindestzahl der Plätze der neuen Schutzräume durch den Kanton festgelegt.\*
 
-<sup>3</sup> Die Steuerung ist in jenen Gebieten angebracht und anzuordnen, die einen gedeckten Schutzplatzbedarf aufweisen.
+<sup>3</sup> Der Kanton erlässt Schutzplatzsteuerungsmassnahmen in Form einer Weisung und setzt diese in Zusammenarbeit mit den Gemeinden um.\*
 
-<sup>4</sup> Als gedeckt gilt der Schutzplatzbedarf, wenn für mindestens 100% der ständigen Wohnbevölkerung in einem Gebiet (Gemeinde, Teil einer Gemeinde) Schutzplätze für den Wohnbereich vorhanden sind, die den vom Bundesrat festgelegten Mindestanforderungen entsprechen und abgenommen sind.
+<sup>4</sup> Als gedeckt gilt der Schutzplatzbedarf, wenn für mindestens 100% der ständigen Wohnbevölkerung in einem Gebiet (Gemeinde, Teil einer Gemeinde) Schutzplätze für den Wohnbereich vorhanden sind, die den vom Bundesrat festgelegten Mindestanforderungen entsprechen und betriebsbereit sind.\*
 
 ###### § 37 Wahlmöglichkeit
 
-<sup>1</sup> Bei Gebäuden mit weniger als fünf Schutzplätzen kann der Hauseigentümer oder die Hauseigentümerin wahlweise einen Schutzraum erstellen oder einen gleichwertigen Ersatzbeitrag leisten.
+<sup>1</sup> Für Gebäude, welche die Mindestgrösse für einen Schutzraum unterschreiten, kann die Bauherrschaft zwischen der Erstellung eines Schutzraums oder der Bezahlung eines entsprechenden Ersatzbeitrags wählen.\*
 
-<sup>2</sup> Bei gedecktem Schutzplatzbedarf kann der Hauseigentümer oder die Hauseigentümerin wahlweise einen Schutzraum erstellen oder einen gleichwertigen Ersatzbeitrag leisten. Die Möglichkeit der Wahl besteht so lange, als der Deckungsgrad nicht unter 100% fällt. Die Wahlmöglichkeit wird neu ausgelöst, wenn der Deckungsgrad wieder 100% erreicht.
+<sup>2</sup> Bei gedecktem Schutzplatzbedarf kann die Bauherrschaft wahlweise einen Schutzraum erstellen oder einen entsprechenden Ersatzbeitrag leisten. Die Möglichkeit der Wahl besteht so lange, als der Deckungsgrad nicht unter 100% fällt.\*
 
 <sup>3</sup> Das Amt für Militär und Bevölkerungsschutz legt in Zusammenarbeit mit den Gemeinden die Grenzen der Gebiete und deren Ausdehnung fest, in denen ein Recht auf die Wahl zwischen der Erstellung eines Schutzraumes oder der Entrichtung eines Ersatzbeitrages besteht.
+
+###### § 37<sup>bis</sup>\* Aufhebung von Schutzräumen
+
+<sup>1</sup> Schutzräume können nach Vorgabe des Bundes vom Amt für Militär und Bevölkerungsschutz auf schriftlichen Antrag der Eigentümerschaft und der Gemeinde aufgehoben werden.
+
+<sup>2</sup> Wer seinen Schutzraum baulich so verändert, dass dieser nicht mehr voll funktionsfähig ist, ist verpflichtet, diesen wiederherzustellen oder eine entsprechende Ersatzabgabe zu leisten.
 
 # 7. Schutz der Kulturgüter
 
@@ -347,9 +426,9 @@ beschliesst:
 
 ###### § 39 Ernstfalleinsätze
 
-<sup>1</sup> Der Leiter der kantonalen Fachstelle ist bei Katastrophen oder anderen Ereignissen, bei denen Kulturgüter gefährdet sind, beizuziehen.
+<sup>1</sup> Der Leiter oder die Leiterin der kantonalen Fachstelle ist bei Katastrophen oder anderen Ereignissen, bei denen Kulturgüter gefährdet sind, beizuziehen.\*
 
-<sup>2</sup> Er kann weitere Hilfe anfordern.
+<sup>2</sup> Er oder sie kann weitere Hilfe anfordern.\*
 
 ###### § 40 Schutzräume für Kulturgüter
 
@@ -391,9 +470,9 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Planung und den Aufbau des Alarmierungsnetzes und überwacht die Einsatzbereitschaft der mobilen und stationären Alarmanlagen nach den Vorgaben des Bundes.
 
-###### § 46 Probealarm
+###### § 46 Sirenentest\*
 
-<sup>1</sup> Einmal jährlich ist nach Anordnung des Bundes und des Kantons im Rahmen eines Sirenentests die Einsatzbereitschaft der Alarmsirenen zu überprüfen.
+<sup>1</sup> Einmal jährlich ist nach Anordnung des Bundes und des Kantons im Rahmen eines Sirenentests die Einsatzbereitschaft der Alarmsysteme zu überprüfen.\*
 
 <sup>2</sup> Das Amt für Militär und Bevölkerungsschutz erlässt jährlich Weisungen über die Durchführung des Sirenentests.
 
@@ -407,16 +486,17 @@ beschliesst:
 
 - a) die administrativen Arbeiten in seiner Zuständigkeit;
 - b) den Betrieb des Verwaltungsschutzbaus Solothurn (VESO);
-- c) das haupt- und nebenamtliche Lehrpersonal.
+- c)\* das haupt- und nebenamtliche Lehrpersonal;
+- d)\* die Durchführung der periodischen Wartung der Alarmierungsmittel ohne allfällige Reparaturkosten.
 
 ###### § 48 Kostentragung durch die Gemeinden
 
 <sup>1</sup> Die Gemeinden tragen die Kosten für:
 
 - a) die administrativen Arbeiten in ihrer Zuständigkeit;
-- b) die Wiederholungskurse;
+- b)\* die Wiederholungskurse, die Einsätze zu Gunsten der Gemeinschaft, welche die Gemeinden oder Regionen betreffen sowie Einsätze und Instandstellungsdienste;
 - c) die Einsatzbereitschaft der regionalen Zivilschutzorganisationen;
-- d) die Erstellung und den Unterhalt der gemeindeeigenen Schutzräume;
+- d)\* die Erstellung und den Unterhalt der gemeindeeigenen Schutzräume, die nicht durch die Ersatzbeiträge gedeckt werden;
 - e) die vom Bund nicht gedeckten Ausgaben für den Unterhalt der Schutzanlagen;
 - f) die Beschaffung und den Unterhalt des Materials ihrer Zivilschutzorganisationen;
 - g) den weiteren Aufwand, der durch eigene Massnahmen entsteht.
@@ -455,11 +535,11 @@ beschliesst:
 
 ###### § 52 Strafverfolgung
 
-<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Verfolgung und Beurteilung der in Art. 68 und 69 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG)[^4] mit Strafe bedrohten Handlungen.
+<sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist zuständig für die Verzeigung und Verwarnung bei strafbaren Handlungen nach dem Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz (BZG)[^4].\*
 
-<sup>2</sup> In leichten Fällen kann auf die Einleitung eines Strafverfahrens verzichtet und die betreffende Person durch das Amt für Militär und Bevölkerungsschutz verwarnt werden.
+<sup>2</sup> …\*
 
-<sup>3</sup> Das Volkswirtschaftsdepartement umschreibt den leichten Fall und erlässt entsprechende Weisungen.
+<sup>3</sup> …\*
 
 # 11. Rechtspflege
 
@@ -469,9 +549,9 @@ beschliesst:
 
 <sup>2</sup> Gegen Verfügungen des baulichen Sachbearbeiters oder der baulichen Sachbearbeiterin kann innert 30 Tagen bei der zuständigen Gemeinde Beschwerde erhoben werden.
 
-<sup>3</sup> Gegen Verfügungen des Amtes für Militär und Bevölkerungsschutz kann innert 10 Tagen beim Volkswirtschaftsdepartement Beschwerde erhoben werden.
+<sup>3</sup> Gegen Verfügungen des Amtes für Militär und Bevölkerungsschutz kann innert 10 Tagen beim Departement Beschwerde erhoben werden.\*
 
-<sup>4</sup> Entscheide der regionalen Zivilschutzkommission, der zuständigen Gemeinde oder des Volkswirtschaftsdepartements können mit Beschwerde innert 10 Tagen beim Regierungsrat angefochten werden.
+<sup>4</sup> Entscheide der regionalen Zivilschutzkommission, der zuständigen Gemeinde oder des Departements können mit Beschwerde innert 10 Tagen beim Regierungsrat angefochten werden.\*
 
 # 12. Schlussbestimmungen
 
@@ -503,25 +583,187 @@ GS 100, 264
 | 07.06.2011 | 01.08.2011 | § 43 Abs. 1 | geändert | GS 2011, 25 |
 | 07.06.2011 | 01.08.2011 | § 43 Abs. 2 | geändert | GS 2011, 25 |
 | 07.06.2011 | 01.08.2011 | § 44 Abs. 3 | geändert | GS 2011, 25 |
+| 22.08.2017 | 01.01.2018 | Ingress | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 6<sup>bis</sup> | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 7 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 9 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 10 | Sachüberschrift geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 10 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 10 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 10 Abs. 3 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 11 | Sachüberschrift geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 11 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 11 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 11 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 11 Abs. 4 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 12 | Sachüberschrift geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 12 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 12 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 12 Abs. 4 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 12 Abs. 5 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 12<sup>bis</sup> | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, a) | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, b) | aufgehoben | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, c) | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, d) | aufgehoben | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, e) | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, f) | aufgehoben | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, g) | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 1, h) | aufgehoben | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 13 Abs. 3 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 14 Abs. 2<sup>bis</sup> | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 14 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 15 Abs. 2 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 17 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | Titel 4.2. | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 19 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 21 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 21 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 23 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 23 Abs. 3 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 25 Abs. 4 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 27 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 27 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 27 Abs. 4 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 27 Abs. 5 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 27 Abs. 6 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 28<sup>bis</sup> | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 28<sup>ter</sup> | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 29 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 30 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 31 | Sachüberschrift geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 31 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 31 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 31 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 31 Abs. 3 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 31 Abs. 4 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 31 Abs. 5 | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 32 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 33 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 36 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 36 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 36 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 36 Abs. 4 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 37 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 37 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 37<sup>bis</sup> | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 39 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 39 Abs. 2 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 46 | Sachüberschrift geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 46 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 47 Abs. 1, c) | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 47 Abs. 1, d) | eingefügt | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 48 Abs. 1, b) | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 48 Abs. 1, d) | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 52 Abs. 1 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 52 Abs. 2 | aufgehoben | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 52 Abs. 3 | aufgehoben | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 53 Abs. 3 | geändert | GS 2017, 39 |
+| 22.08.2017 | 01.01.2018 | § 53 Abs. 4 | geändert | GS 2017, 39 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.11.2005 | 01.01.2006 | Erstfassung | GS 100, 264 |
+| Ingress | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 1 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 6<sup>bis</sup> | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 7 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 9 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 10 | 22.08.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 39 |
+| § 10 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 10 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 10 Abs. 3 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 11 | 22.08.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 39 |
+| § 11 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 11 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 11 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 11 Abs. 4 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 12 | 22.08.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 39 |
+| § 12 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 12 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 12 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 12 Abs. 4 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 12 Abs. 5 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 12<sup>bis</sup> | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 13 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 13 Abs. 1, a) | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 13 Abs. 1, b) | 22.08.2017 | 01.01.2018 | aufgehoben | GS 2017, 39 |
+| § 13 Abs. 1, c) | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 13 Abs. 1, d) | 22.08.2017 | 01.01.2018 | aufgehoben | GS 2017, 39 |
+| § 13 Abs. 1, e) | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 13 Abs. 1, f) | 22.08.2017 | 01.01.2018 | aufgehoben | GS 2017, 39 |
+| § 13 Abs. 1, g) | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 13 Abs. 1, h) | 22.08.2017 | 01.01.2018 | aufgehoben | GS 2017, 39 |
+| § 13 Abs. 3 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 14 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 14 Abs. 2<sup>bis</sup> | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 14 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 15 Abs. 2 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 17 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| Titel 4.2. | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 19 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 21 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 21 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 23 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 23 Abs. 3 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 25 Abs. 4 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 27 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 27 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 27 Abs. 4 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 27 Abs. 5 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 27 Abs. 6 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 28<sup>bis</sup> | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 28<sup>ter</sup> | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 29 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 30 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 31 | 22.08.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 39 |
+| § 31 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 31 Abs. 1<sup>bis</sup> | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 31 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 31 Abs. 3 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 31 Abs. 4 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 31 Abs. 5 | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 32 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 33 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 36 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 36 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 36 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 36 Abs. 4 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 37 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 37 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 37<sup>bis</sup> | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
 | § 38 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 38 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 38 Abs. 2, b) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 38 Abs. 2, h) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 38 Abs. 2, i) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 39 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 39 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
 | § 41 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 42 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 42 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 43 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 43 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 44 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 46 | 22.08.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 39 |
+| § 46 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 47 Abs. 1, c) | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 47 Abs. 1, d) | 22.08.2017 | 01.01.2018 | eingefügt | GS 2017, 39 |
+| § 48 Abs. 1, b) | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 48 Abs. 1, d) | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
 | Titel 9<sup>bis</sup> | 11.09.2007 | 01.01.2008 | eingefügt | - |
 | § 51<sup>bis</sup> | 11.09.2007 | 01.01.2008 | eingefügt | - |
+| § 52 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 52 Abs. 2 | 22.08.2017 | 01.01.2018 | aufgehoben | GS 2017, 39 |
+| § 52 Abs. 3 | 22.08.2017 | 01.01.2018 | aufgehoben | GS 2017, 39 |
+| § 53 Abs. 3 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
+| § 53 Abs. 4 | 22.08.2017 | 01.01.2018 | geändert | GS 2017, 39 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 531.1.
