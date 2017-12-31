@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/182294/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/182295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32208"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ Für Naturalbezüge der Unselbstständigerwerbenden gelten die Ansätze
 gemäss Merkblatt der Eidgenössischen Steuerverwaltung über die Bewertung von Verpflegung und Unterkunft der Unselbstständigerwerbenden.
 1.2
 
-Naturalbezüge und private Unkostenanteile von
-Selbstständigerwerbenden6
+Naturalbezüge und private Unkostenanteile von Selbstständigerwerbenden6
 
 Für Naturalbezüge und private Unkostenanteile bei Selbstständigerwerbenden gelten die Pauschalansätze gemäss Merkblatt der Eidgenössischen Steuerverwaltung über die Bewertung der Naturalbezüge und der
 privaten Unkostenanteile von Geschäftsinhaberinnen und Geschäftsinhabern.
@@ -66,7 +65,7 @@ Fr.
 Autos
 Fr.
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2018
 
 700.-.40
 -.70
@@ -91,10 +90,10 @@ a) voller Abzug
 je Hauptmahlzeit bzw. Tag
 Fr.
 15.im Jahr
-Fr. 3200.je Hauptmahlzeit bzw. Tag
+Fr. 3200.b) halber Abzug
+je Hauptmahlzeit bzw. Tag
 Fr.
 7.50
-b) halber Abzug
 im Jahr
 Fr. 1600.-
 
@@ -116,8 +115,7 @@ Hauptmahlzeiten nur ein halber Abzug zulässig ist.
 
 Mehrkosten für Unterkunft bei Wochenaufenthalt
 
-Die Pauschale für die Unterkunft bei auswärtigem Wochenaufenthalt
-beträgt Fr. 2 500.-.
+Die Pauschale für die Unterkunft bei auswärtigem Wochenaufenthalt beträgt Fr. 2 500.-.
 3.4
 
 Übrige Berufskosten
@@ -132,8 +130,7 @@ Die Pauschale für nebenberufliche Behördentätigkeit beträgt Fr. 5 000.je Jah
 
 Nebenerwerb7
 
-Die Pauschale für unselbständige Nebenerwerbstätigkeit beträgt 20
-Prozent der Nettoeinkünfte, mindestens jedoch Fr. 800.- und höchstens
+Die Pauschale für unselbständige Nebenerwerbstätigkeit beträgt 20 Prozent der Nettoeinkünfte, mindestens jedoch Fr. 800.- und höchstens
 Fr. 2 400.- je Jahr.
 
 36
@@ -147,8 +144,7 @@ Steuerverordnung, StV
 Abschreibungen im Einmalerledigungsverfahren2
 
 Bei Abschreibungen auf dem Weg der Einmalerledigung sind auf dem
-Betrag der überhöhten Abschreibung (Differenz zwischen vorgenommener und zulässiger Abschreibung) folgende Ausgleichszuschläge
-aufzurechnen:
+Betrag der überhöhten Abschreibung (Differenz zwischen vorgenommener und zulässiger Abschreibung) folgende Ausgleichszuschläge aufzurechnen:
 normaler Abschreibungssatz
 
 Ausgleichszuschlag
@@ -177,9 +173,7 @@ Ausgleichszuschlag
 
 Wertschriftenverwaltungskosten3
 
-Die Pauschale für die Verwahrung und Verwaltung von Wertschriften
-beträgt 3 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens. Sie ist auf höchstens Fr. 9 000.- je Jahr
-begrenzt.
+Die Pauschale für die Verwahrung und Verwaltung von Wertschriften beträgt 3 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens. Sie ist auf höchstens Fr. 9 000.- je Jahr begrenzt.
 6
 
 Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten6
@@ -190,12 +184,11 @@ Der Pauschalabzug für behinderungsbedingte Kosten beträgt für Bezügerinnen u
 1. Behinderung leichten Grades:
 Fr. 2 500.2. Behinderung mittleren Grades:
 Fr. 5 000.3. Behinderung schweren Grades:
-Fr. 7 500.Unabhängig vom Bezug einer Hilflosenentschädigung können einen
-Pauschalabzug von Fr. 2 500.- geltend machen:
+Fr. 7 500.Unabhängig vom Bezug einer Hilflosenentschädigung können einen Pauschalabzug von Fr. 2 500.- geltend machen:
 1. Gehörlose;
 2. Nierenkranke, die sich einer Dialyse unterziehen müssen.
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2018
 
 37
 
@@ -211,7 +204,8 @@ Besondere Steuerwerte
 
 Steuerwerte des Viehbestandes2
 
-Die Steuerwerte des Viehbestandes sind grundsätzlich nach den Richtlinien der Schweizerischen Steuerkonferenz zur Bewertung der Viehhabe festzulegen.
+Die Steuerwerte des Viehbestandes sind grundsätzlich nach den Richtlinien der Schweizerischen Steuerkonferenz zur Bewertung der Viehhabe
+festzulegen.
 7.2
 
 Steuerwerte der Alptitel5
@@ -244,20 +238,15 @@ Unbewegliches Vermögen
 
 Der Prozentsatz gemäss Art. 49 Abs. 2 des Steuergesetzes beträgt
 100 Prozent.
-Zinssätze15
-
 8
 
-Der Verzugszinssatz gemäss Art. 238 Abs. 1 des Steuergesetzes beträgt nach der letzten Schlussrechnung gemäss § 84 der Steuerverordnung 4 Prozent.
-1
+Zinssätze15
 
-Der Vergütungszinssatz für Vorauszahlungen gemäss Art. 238 Abs. 3
-des Steuergesetzes beträgt 0,5 Prozent.
-2
-
-Der Ausgleichszinssatz gemäss Art. 238 Abs. 5 des Steuergesetzes
-beträgt 0,5 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.
-3
+1 Der Verzugszinssatz gemäss Art. 238 Abs. 1 des Steuergesetzes beträgt nach der letzten Schlussrechnung gemäss § 84 der Steuerverordnung 4 Prozent.
+2 Der Vergütungszinssatz für Vorauszahlungen gemäss Art. 238 Abs. 3
+des Steuergesetzes beträgt 0,1 Prozent.16
+3 Der Ausgleichszinssatz gemäss Art. 238 Abs. 5 des Steuergesetzes
+beträgt 0,1 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.16
 
 38
 
@@ -295,23 +284,20 @@ Kind.
 
 Abzüge für Familienlasten
 
-Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes
-betragen Fr. 5 400.- (Kinderabzug) zuzüglich Fr. 3 000.- (Eigenbetreuungsabzug) für jedes Kind.
+Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen Fr. 5 400.- (Kinderabzug) zuzüglich Fr. 3 000.- (Eigenbetreuungsabzug) für jedes Kind.
 9.4
 
 Steuerfuss13
 
 Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des
-gewogenen Mittels 2013 ein Steuerfuss von 5,06 Einheiten zugrunde
-gelegt.
+gewogenen Mittels 2013 ein Steuerfuss von 5,06 Einheiten zugrunde gelegt.
 9.5
 
 Quellensteuertarife13
 
-Die Quellensteuertarife können beim Kantonalen Steueramt oder im
-Internet14 eingesehen werden.
+Die Quellensteuertarife können beim Kantonalen Steueramt oder im Internet14 eingesehen werden.
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2018
 
 39
 
@@ -365,5 +351,8 @@ http://www.steuern-nw.ch/natuerlichepersonen/quellensteuer/
 15
 Fassung gemäss Regierungsratsbeschluss vom 1. Dezember 2015, A 2015, 1981; in
 Kraft seit 1. Januar 2016
+16
+Fassung gemäss Regierungsratsbeschluss vom 5. Dezember 2017, A 2017,2140; in
+Kraft seit 1. Januar 2018
 
 40
