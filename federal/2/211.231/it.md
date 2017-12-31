@@ -5,647 +5,366 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Legge federale del 18 giugno 2004 sull'unione domestica registrata di coppie omosessuali (Legge sull'unione domestica registrata, LUD)"
 short: "LUD"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130701-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2005-782-20180101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sull’unione domestica registrata
-di coppie omosessuali
-
 211.231
+
+Legge federale<br>sull’unione domestica registrata<br>di coppie omosessuali
 
 (Legge sull’unione domestica registrata, LUD)
-del 18 giugno 2004 (Stato 1° luglio 2013)
+
+del 18 giugno 2004 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 38 capoverso 2, 112 capoverso 1, 113 capoverso 1, 119 capoverso 2,
-121 capoverso 1, 122 capoverso 1, 123 capoverso 1, 128 capoverso 1 e 129
-capoverso 1 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 29 novembre 20022,
+
+visti gli articoli 38 capoverso 2, 112 capoverso 1, 113 capoverso 1, 119 capoverso 2, 121 capoverso 1, 122 capoverso 1, 123 capoverso 1, 128 capoverso 1 e 129 <br>capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 29 novembre 2002[^2],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-La presente legge disciplina la costituzione, gli effetti e lo scioglimento dell’unione
-domestica registrata di coppie omosessuali.
-Art. 2
+La presente legge disciplina la costituzione, gli effetti e lo scioglimento dell’unione domestica registrata di coppie omosessuali.
 
-Principio
+###### Art. 2 Principio
 
-1 Due persone dello stesso sesso possono far registrare ufficialmente la loro unione
+<sup>1</sup> Due persone dello stesso sesso possono far registrare ufficialmente la loro unione domestica.
 
-domestica.
-2 In tal modo si uniscono in una comunione di vita con diritti e doveri reciproci.
-3 Il loro stato civile è: «in unione domestica registrata».
+<sup>2</sup> In tal modo si uniscono in una comunione di vita con diritti e doveri reciproci.
 
-Capitolo 2: Registrazione dell’unione domestica
-Sezione 1: Condizioni e impedimenti
-Art. 3
+<sup>3</sup> Il loro stato civile è: «in unione domestica registrata».
 
-Condizioni
+# Capitolo 2: Registrazione dell’unione domestica
 
-1 Entrambi i partner devono aver compiuto il diciottesimo anno di età ed essere
+## Sezione 1: Condizioni e impedimenti
 
-capaci di discernimento.
-2 ...3
+###### Art. 3 Condizioni
 
-RU 2005 5685
-1
-RS 101
-2
-FF 2003 1165
-3
-Abrogato dal n. 8 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
+<sup>1</sup> Entrambi i partner devono aver compiuto il diciottesimo anno di età ed essere capaci di discernimento.
 
-1
+<sup>2</sup> ...[^3]
 
-211.231
-Art. 4
+###### Art. 4 Impedimenti
 
-Disposizioni di complemento e d’applicazione del CC
+<sup>1</sup> È proibito contrarre un’unione domestica registrata tra parenti in linea retta e tra fratelli o sorelle germani, consanguinei o uterini.
 
-Impedimenti
+<sup>2</sup> Entrambi i partner devono provare di non essere già vincolati da un’unione domestica registrata o coniugati.
 
-1 È proibito contrarre un’unione domestica registrata tra parenti in linea retta e tra
+## Sezione 2: Procedura
 
-fratelli o sorelle germani, consanguinei o uterini.
-2 Entrambi i partner devono provare di non essere già vincolati da un’unione dome-
+###### Art. 5 Domanda
 
-stica registrata o coniugati.
+<sup>1</sup> La domanda di registrazione si fa all’ufficio dello stato civile del domicilio di uno dei partner.
 
-Sezione 2: Procedura
-Art. 5
+<sup>2</sup> I partner compaiono personalmente. Se provano che la comparsa personale non può essere manifestamente pretesa da loro, la procedura preliminare si svolge per scritto.
 
-Domanda
+<sup>3</sup> I partner producono i documenti necessari. Dichiarano personalmente all’ufficio dello stato civile di soddisfare le condizioni di registrazione dell’unione domestica.
 
-1 La domanda di registrazione si fa all’ufficio dello stato civile del domicilio di uno
+<sup>4</sup> I partner che non hanno la cittadinanza svizzera devono provare la legalità del loro soggiorno in Svizzera durante la procedura preliminare.[^4]
 
-dei partner.
-2 I partner compaiono personalmente. Se provano che la comparsa personale non
+###### Art. 6 Esame
 
-può essere manifestamente pretesa da loro, la procedura preliminare si svolge per
-scritto.
-3 I partner producono i documenti necessari. Dichiarano personalmente all’ufficio
+<sup>1</sup> L’ufficio dello stato civile competente esamina se sono soddisfatte le condizioni di registrazione e se non sussistono impedimenti né circostanze secondo cui la domanda non corrisponde manifestamente alla libera volontà dei partner.[^5]
 
-dello stato civile di soddisfare le condizioni di registrazione dell’unione domestica.
-4 I partner che non hanno la cittadinanza svizzera devono provare la legalità del loro
+<sup>2</sup> L’ufficiale dello stato civile si rifiuta di procedere se uno dei partner manifestamente non intende creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.[^6]
 
-soggiorno in Svizzera durante la procedura preliminare.4
-Art. 6
+<sup>3</sup> Nei casi di cui al capoverso 2, l’ufficiale dello stato civile sente i partner e può sollecitare informazioni da altre autorità o terzi.[^7]
 
-Esame
+<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei partner che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^8]
 
-1 L’ufficio dello stato civile competente esamina se sono soddisfatte le condizioni di
+###### Art. 7 Forma
 
-registrazione e se non sussistono impedimenti né circostanze secondo cui la
-domanda non corrisponde manifestamente alla libera volontà dei partner.5
-2 L’ufficiale dello stato civile si rifiuta di procedere se uno dei partner manifesta-
+<sup>1</sup> L’ufficiale dello stato civile registra la dichiarazione di volontà di entrambi i partner e fa loro firmare il certificato di unione.
 
-mente non intende creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.6
-3 Nei casi di cui al capoverso 2, l’ufficiale dello stato civile sente i partner e può
+<sup>2</sup> La registrazione dell’unione domestica è pubblica.
 
-sollecitare informazioni da altre autorità o terzi.7
-4 L’ufficio dello stato civile comunica all’autorità competente l’identità dei partner
-
-che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.8
-4
-
-5
-6
-7
-8
-
-2
-
-Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
-caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
-2159).
-Nuovo testo giusta il n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni
-forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
-1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
-1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
-caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
-2159).
-
-Unione domestica registrata
-
-Art. 7
-
-211.231
-
-Forma
-
-1 L’ufficiale dello stato civile registra la dichiarazione di volontà di entrambi i
-
-partner e fa loro firmare il certificato di unione.
-2 La registrazione dell’unione domestica è pubblica.
-
-Art. 8
-
-Disposizioni di esecuzione
+###### Art. 8 Disposizioni di esecuzione
 
 Il Consiglio federale emana le disposizioni di esecuzione.
 
-Sezione 3: Annullamento
-Art. 9
+## Sezione 3: Annullamento
 
-Annullabilità assoluta
+###### Art. 9 Annullabilità assoluta
 
-1 Qualsiasi
+<sup>1</sup>
 
-interessato può in ogni tempo domandare al giudice l’annullamento
-dell’unione domestica registrata se:
-a.
+Qualsiasi interessato può in ogni tempo domandare al giudice l’annullamento dell’unione domestica registrata se:
 
-al momento della registrazione dell’unione domestica uno dei partner non
-era capace di discernimento e da allora non ha riacquistato la capacità di
-discernimento;
+- a. al momento della registrazione dell’unione domestica uno dei partner non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
+- b. l’unione domestica è stata registrata in violazione dell’articolo 4;
+- c.[^9] uno dei partner non intendeva creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri;
+- d.[^10] l’unione domestica registrata non corrispondeva alla libera volontà di uno dei partner;[^11]
+- e.[^12] uno dei partner è minorenne, salvo che interessi preponderanti dello stesso impongano il proseguimento dell’unione.
 
-b.
+<sup>2</sup> Durante l’unione domestica registrata l’azione di annullamento è promossa d’ufficio dall’autorità competente nel domicilio dei partner. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nulla un’unione domestica registrata ne informano l’autorità competente per promuovere l’azione.[^13]
 
-l’unione domestica è stata registrata in violazione dell’articolo 4;
+###### Art. 10 Annullabilità relativa
 
-c.9 uno dei partner non intendeva creare una comunione di vita bensì eludere le
-disposizioni relative all’ammissione e al soggiorno degli stranieri;
-d.10 l’unione domestica registrata non corrispondeva alla libera volontà di uno
-dei partner;11
-e.12 uno dei partner è minorenne, salvo che interessi preponderanti dello stesso
-impongano il proseguimento dell’unione.
-2 Durante l’unione domestica registrata l’azione di annullamento è promossa d’uffi-
+<sup>1</sup> Un partner può domandare al giudice l’annullamento dell’unione domestica registrata per vizi della volontà.
 
-cio dall’autorità competente nel domicilio dei partner. Compatibilmente con i loro
-compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere
-nulla un’unione domestica registrata ne informano l’autorità competente per promuovere l’azione.13
+<sup>2</sup> L’azione di annullamento dev’essere promossa entro sei mesi dal giorno in cui l’avente diritto ha scoperto il vizio della volontà, ma in ogni caso entro cinque anni dalla registrazione.
 
-9
-10
-11
-12
-13
+<sup>3</sup> Se il partner attore muore durante il procedimento, un erede può proseguire l’azione.
 
-Introdotta dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
-1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
-vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
-vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-Per. introdotto dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati,
-in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+###### Art. 11 Effetti della sentenza di annullamento
 
-3
+<sup>1</sup> L’annullamento dell’unione domestica registrata ha effetto dal giudicato della relativa sentenza.
 
-211.231
-Art. 10
+<sup>2</sup> I diritti di successione si estinguono retroattivamente. Per il rimanente si applicano per analogia le disposizioni concernenti gli effetti dello scioglimento giudiziale dell’unione domestica registrata.
 
-Disposizioni di complemento e d’applicazione del CC
+# Capitolo 3: Effetti dell’unione domestica registrata
 
-Annullabilità relativa
+## Sezione 1: Diritti e doveri generali
 
-1 Un partner può domandare al giudice l’annullamento dell’unione domestica regi-
-
-strata per vizi della volontà.
-2 L’azione di annullamento dev’essere promossa entro sei mesi dal giorno in cui
-
-l’avente diritto ha scoperto il vizio della volontà, ma in ogni caso entro cinque anni
-dalla registrazione.
-3 Se
-
-il partner attore muore durante il procedimento, un erede può proseguire
-l’azione.
-Art. 11
-
-Effetti della sentenza di annullamento
-
-1 L’annullamento
-
-dell’unione domestica registrata ha effetto dal giudicato della
-
-relativa sentenza.
-2 I diritti di successione si estinguono retroattivamente. Per il rimanente si applicano
-
-per analogia le disposizioni concernenti gli effetti dello scioglimento giudiziale
-dell’unione domestica registrata.
-
-Capitolo 3: Effetti dell’unione domestica registrata
-Sezione 1: Diritti e doveri generali
-Art. 12
-
-Assistenza e rispetto
+###### Art. 12 Assistenza e rispetto
 
 I partner si devono assistenza e rispetto reciproci.
-Art. 12a14
 
-Cognome
+###### Art. 12a[^14] Cognome
 
-1 Ciascun partner conserva il proprio cognome.
-2 Al momento della registrazione dell’unione domestica, i partner possono tuttavia
+<sup>1</sup> Ciascun partner conserva il proprio cognome.
 
-dichiarare all’ufficiale dello stato civile di voler assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile di uno di loro.
-Art. 13
+<sup>2</sup> Al momento della registrazione dell’unione domestica, i partner possono tuttavia dichiarare all’ufficiale dello stato civile di voler assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile di uno di loro.
 
-Mantenimento
+###### Art. 13 Mantenimento
 
-1 I partner provvedono in comune, ciascuno nella misura delle proprie forze, al
+<sup>1</sup> I partner provvedono in comune, ciascuno nella misura delle proprie forze, al debito mantenimento dell’unione domestica. Per il rimanente si applicano per analogia gli articoli 163–165 del Codice civile (CC)[^15].[^16]
 
-debito mantenimento dell’unione domestica.
-2 Se i partner non possono accordarsi in proposito, il giudice stabilisce, ad istanza di
+<sup>2</sup> Se i partner non possono accordarsi in proposito, il giudice stabilisce, ad istanza di parte, i contributi pecuniari per il mantenimento dell’unione domestica. Tali contributi possono essere pretesi per il futuro e per l’anno precedente l’istanza.
 
-parte, i contributi pecuniari per il mantenimento dell’unione domestica. Tali contributi possono essere pretesi per il futuro e per l’anno precedente l’istanza.
-3 Se un partner non adempie il proprio obbligo di mantenimento, il giudice può
+<sup>3</sup> Se un partner non adempie il proprio obbligo di mantenimento, il giudice può ordinare ai suoi debitori che facciano i loro pagamenti, in tutto o in parte, all’altro.
 
-ordinare ai suoi debitori che facciano i loro pagamenti, in tutto o in parte, all’altro.
+###### Art. 14 Abitazione comune
 
-14
+<sup>1</sup> Un partner non può, senza l’esplicito consenso dell’altro, disdire un contratto di locazione, alienare l’abitazione comune o limitare con altri negozi giuridici i diritti inerenti alla stessa.
 
-4
+<sup>2</sup> Il partner che non può procurarsi questo consenso, o cui il consenso è negato senza valido motivo, può adire il giudice.
 
-Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
-1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+###### Art. 15 Rappresentanza dell’unione domestica
 
-Unione domestica registrata
+<sup>1</sup> Durante la vita comune, ciascun partner rappresenta l’unione domestica per i bisogni correnti della stessa.
 
-Art. 14
+<sup>2</sup>
 
-211.231
+Per gli altri bisogni, un partner rappresenta l’unione domestica soltanto se:
 
-Abitazione comune
+- a. ne è stato autorizzato dall’altro o dal giudice; o
+- b. l’affare non consente una dilazione e l’altro partner è impossibilitato a dare il proprio consenso per malattia, assenza o analoghi motivi.
 
-1 Un partner non può, senza l’esplicito consenso dell’altro, disdire un contratto di
+<sup>3</sup> Con i propri atti ciascun partner obbliga sé stesso e, in quanto non ecceda il potere di rappresentanza in modo riconoscibile dai terzi, solidalmente anche l’altro.
 
-locazione, alienare l’abitazione comune o limitare con altri negozi giuridici i diritti
-inerenti alla stessa.
-2 Il partner che non può procurarsi questo consenso, o cui il consenso è negato senza
+<sup>4</sup> Se un partner eccede il suo potere di rappresentare l’unione domestica o se ne dimostra incapace, il giudice, ad istanza dell’altro, può privarlo in tutto o in parte della rappresentanza. La privazione è opponibile ai terzi di buona fede soltanto quando sia stata pubblicata per ordine del giudice.
 
-valido motivo, può adire il giudice.
-Art. 15
+###### Art. 16 Obbligo d’informazione
 
-Rappresentanza dell’unione domestica
+<sup>1</sup> Ciascun partner è tenuto a informare l’altro, a domanda, sui suoi redditi, la sua sostanza e i suoi debiti.
 
-1 Durante
+<sup>2</sup> Ad istanza di parte, il giudice può obbligare un partner o terzi a fornire le informazioni occorrenti e a produrre i documenti necessari.
 
-la vita comune, ciascun partner rappresenta l’unione domestica per i
-bisogni correnti della stessa.
+<sup>3</sup> Rimane salvo il segreto professionale degli avvocati, dei notai, dei medici, degli ecclesiastici e dei loro ausiliari.
 
-2 Per gli altri bisogni, un partner rappresenta l’unione domestica soltanto se:
+###### Art. 17 Sospensione della vita comune
 
-a.
+<sup>1</sup> Un partner è autorizzato a sospendere la vita comune per gravi motivi.
 
-ne è stato autorizzato dall’altro o dal giudice; o
+<sup>2</sup>
 
-b.
+Ad istanza di parte, il giudice:
 
-l’affare non consente una dilazione e l’altro partner è impossibilitato a dare
-il proprio consenso per malattia, assenza o analoghi motivi.
+- a. stabilisce i contributi pecuniari di un partner in favore dell’altro;
+- b. prende le misure riguardanti l’abitazione e le suppellettili domestiche.
 
-3 Con i propri atti ciascun partner obbliga sé stesso e, in quanto non ecceda il potere
+<sup>3</sup> Un partner può parimenti proporre l’istanza se l’altro rifiuta la convivenza senza valido motivo.
 
-di rappresentanza in modo riconoscibile dai terzi, solidalmente anche l’altro.
-4 Se un partner eccede il suo potere di rappresentare l’unione domestica o se ne
+<sup>3bis</sup> Se una persona ha adottato il figlio minorenne del partner, il giudice prende le misure necessarie secondo gli articoli 270–327*c* CC[^17].[^18]
 
-dimostra incapace, il giudice, ad istanza dell’altro, può privarlo in tutto o in parte
-della rappresentanza. La privazione è opponibile ai terzi di buona fede soltanto
-quando sia stata pubblicata per ordine del giudice.
-Art. 16
+<sup>4</sup> In caso di modifica delle circostanze, il giudice, ad istanza di parte, adatta o revoca le misure prese.
 
-Obbligo d’informazione
+## Sezione 2: Rapporti patrimoniali
 
-1 Ciascun partner è tenuto a informare l’altro, a domanda, sui suoi redditi, la sua
+###### Art. 18 Beni dei partner
 
-sostanza e i suoi debiti.
-2 Ad istanza di parte, il giudice può obbligare un partner o terzi a fornire le informa-
+<sup>1</sup> Ciascun partner dispone dei suoi beni.
 
-zioni occorrenti e a produrre i documenti necessari.
-3 Rimane salvo il segreto professionale degli avvocati, dei notai, dei medici, degli
+<sup>2</sup> Ciascun partner risponde dei suoi debiti con i suoi beni.
 
-ecclesiastici e dei loro ausiliari.
-Art. 17
+###### Art. 19 Prova
 
-Sospensione della vita comune
+<sup>1</sup> Chiunque affermi che un bene sia di proprietà dell’uno o dell’altro partner deve fornirne la prova.
 
-1 Un partner è autorizzato a sospendere la vita comune per gravi motivi.
-2 Ad istanza di parte, il giudice:
+<sup>2</sup> Mancando tale prova, si presume che il bene sia di comproprietà dei partner.
 
-a.
+###### Art. 20 Inventario
 
-stabilisce i contributi pecuniari di un partner in favore dell’altro;
+<sup>1</sup> Ciascun partner può in ogni tempo chiedere all’altro di concorrere alla compilazione per atto pubblico di un inventario dei loro beni rispettivi.
 
-b.
+<sup>2</sup> Questo inventario si presume esatto se compilato entro un anno dal conferimento dei beni.
 
-prende le misure riguardanti l’abitazione e le suppellettili domestiche.
+###### Art. 21 Mandato di amministrazione
 
-3 Un partner può parimenti proporre l’istanza se l’altro rifiuta la convivenza senza
+Se un partner affida all’altro l’amministrazione dei suoi beni, si applicano, salvo diverso accordo, le disposizioni sul mandato.
 
-valido motivo.
-4 In caso di modifica delle circostanze, il giudice, ad istanza di parte, adatta o revoca
+###### Art. 22 Restrizione del potere di disporre
 
-le misure prese.
+<sup>1</sup> Se necessario per assicurare le basi economiche o per adempiere un obbligo patrimoniale derivante dall’unione domestica registrata, il giudice, ad istanza di parte, può subordinare al consenso di un partner la disposizione di determinati beni da parte dell’altro e prendere provvedimenti conservativi.
 
-5
+<sup>2</sup> Se questa misura concerne un fondo, il giudice ne ordina la menzione nel registro fondiario.
 
-211.231
+###### Art. 23 Debiti tra partner
 
-Disposizioni di complemento e d’applicazione del CC
+<sup>1</sup> Il partner cui il rimborso di debiti esistenti nei confronti dell’altro arrechi serie difficoltà può chiedere dilazioni, sempreché si possa ragionevolmente esigerlo dal partner creditore.
 
-Sezione 2: Rapporti patrimoniali
-Art. 18
+<sup>2</sup> Se le circostanze lo esigono, la pretesa dev’essere garantita.
 
-Beni dei partner
+###### Art. 24 Attribuzione in caso di comproprietà
 
-1 Ciascun partner dispone dei suoi beni.
-2 Ciascun partner risponde dei suoi debiti con i suoi beni.
+Se un bene è in comproprietà dei partner, il partner che provi d’avere un interesse preponderante può, al momento dello scioglimento dell’unione domestica registrata e oltre alle altre misure legali, chiedere che tale bene gli sia attribuito per intero contro compenso all’altro partner.
 
-Art. 19
+###### Art. 25 Convenzione patrimoniale
 
-Prova
+<sup>1</sup> I partner possono concordare mediante convenzione patrimoniale una regolamentazione speciale per il caso in cui l’unione domestica registrata sia sciolta. Possono segnatamente convenire che i beni siano divisi conformemente agli articoli 196–219 CC[^19].[^20]
 
-1 Chiunque affermi che un bene sia di proprietà dell’uno o dell’altro partner deve
+<sup>2</sup> Tali convenzioni non devono pregiudicare la porzione legittima dei discendenti di un partner.
 
-fornirne la prova.
-2 Mancando tale prova, si presume che il bene sia di comproprietà dei partner.
+<sup>3</sup> La convenzione patrimoniale è stipulata per atto pubblico firmato dai contraenti e, se del caso, dal rappresentante legale.
 
-Art. 20
+<sup>4</sup> Gli articoli 185 e 193 CC si applicano per analogia.
 
-Inventario
+## Sezione 3: Effetti particolari
 
-1 Ciascun partner può in ogni tempo chiedere all’altro di concorrere alla compilazio-
-
-ne per atto pubblico di un inventario dei loro beni rispettivi.
-2 Questo inventario si presume esatto se compilato entro un anno dal conferimento
-
-dei beni.
-Art. 21
-
-Mandato di amministrazione
-
-Se un partner affida all’altro l’amministrazione dei suoi beni, si applicano, salvo
-diverso accordo, le disposizioni sul mandato.
-Art. 22
-
-Restrizione del potere di disporre
-
-1 Se necessario per assicurare le basi economiche o per adempiere un obbligo patri-
-
-moniale derivante dall’unione domestica registrata, il giudice, ad istanza di parte,
-può subordinare al consenso di un partner la disposizione di determinati beni da
-parte dell’altro e prendere provvedimenti conservativi.
-2 Se questa misura concerne un fondo, il giudice ne ordina la menzione nel registro
-
-fondiario.
-Art. 23
-
-Debiti tra partner
-
-1 Il partner cui il rimborso di debiti esistenti nei confronti dell’altro arrechi serie
-
-difficoltà può chiedere dilazioni, sempreché si possa ragionevolmente esigerlo dal
-partner creditore.
-2 Se le circostanze lo esigono, la pretesa dev’essere garantita.
-
-Art. 24
-
-Attribuzione in caso di comproprietà
-
-Se un bene è in comproprietà dei partner, il partner che provi d’avere un interesse
-preponderante può, al momento dello scioglimento dell’unione domestica registrata
-e oltre alle altre misure legali, chiedere che tale bene gli sia attribuito per intero
-contro compenso all’altro partner.
-6
-
-Unione domestica registrata
-
-Art. 25
-
-211.231
-
-Convenzione patrimoniale
-
-1 I partner possono concordare mediante convenzione patrimoniale una regolamen-
-
-tazione speciale per il caso in cui l’unione domestica registrata sia sciolta. Possono
-segnatamente convenire che i beni siano divisi secondo le norme del regime della
-partecipazione agli acquisti (art. 196–219 del Codice civile15, CC).
-2 Tali convenzioni non devono pregiudicare la porzione legittima dei discendenti di
-
-un partner.
-3 La convenzione patrimoniale è stipulata per atto pubblico firmato dai contraenti e,
-
-se del caso, dal rappresentante legale.
-4 Gli articoli 185 e 193 CC si applicano per analogia.
-
-Sezione 3: Effetti particolari
-Art. 26
-
-Esclusione del matrimonio
+###### Art. 26 Esclusione del matrimonio
 
 Chi è vincolato da un’unione domestica registrata non può contrarre matrimonio.
-Art. 27
 
-Figli del partner
+###### Art. 27 Figli del partner
 
-1 Se uno dei partner ha figli, l’altro lo assiste in modo adeguato nell’adempimento
+<sup>1</sup> Se uno dei partner ha figli, l’altro lo assiste in modo adeguato nell’adempimento del suo obbligo di mantenimento e nell’esercizio dell’autorità parentale e lo rappresenta ove le circostanze lo richiedano. I diritti dei genitori rimangono in ogni caso salvaguardati.
 
-del suo obbligo di mantenimento e nell’esercizio dell’autorità parentale e lo rappresenta ove le circostanze lo richiedano. I diritti dei genitori rimangono in ogni caso
-salvaguardati.
-2 In caso di sospensione della vita comune o di scioglimento dell’unione domestica
+<sup>2</sup> In caso di sospensione della vita comune o di scioglimento dell’unione domestica registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274*a*CC[^21], conferire il diritto di intrattenere relazioni personali.
 
-registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274a CC16, conferire il diritto di intrattenere relazioni personali.
-Art. 28
+###### Art. 27a[^22] Adozione del figliastro
 
-Adozione e medicina riproduttiva
+Se una persona ha adottato il figlio minorenne del partner, si applicano per analogia gli articoli 270–327*c* CC[^23].
 
-Chi è vincolato da un’unione domestica registrata non può adottare né valersi di
-tecniche di procreazione medicalmente assistita.
+###### Art. 28[^24] Adozione e medicina riproduttiva
 
-Capitolo 4: Scioglimento giudiziale dell’unione domestica registrata
-Sezione 1: Condizioni
-Art. 29
+Chi è vincolato da un’unione domestica registrata non può adottare congiuntamente né valersi di tecniche di procreazione medicalmente assistita.
 
-Richiesta comune
+# Capitolo 4: Scioglimento giudiziale dell’unione domestica registrata
 
-1 Qualora i partner domandino congiuntamente lo scioglimento dell’unione domesti-
+## Sezione 1: Condizioni
 
-ca registrata, il giudice li sente ed esamina se hanno presentato la richiesta dopo
-matura riflessione e per libera scelta e stipulato una convenzione sugli effetti dello
-scioglimento che può essere omologata.
-15
-16
+###### Art. 29 Richiesta comune
 
-RS 210
-RS 210
+<sup>1</sup> Qualora i partner domandino congiuntamente lo scioglimento dell’unione domestica registrata, il giudice li sente ed esamina se hanno presentato la richiesta dopo matura riflessione e per libera scelta e stipulato una convenzione sugli effetti dello scioglimento che può essere omologata.
 
-7
+<sup>2</sup> Se tali condizioni sono adempiute, il giudice pronuncia lo scioglimento dell’unione domestica registrata.
 
-211.231
+<sup>3</sup> I partner possono domandare mediante richiesta comune che il giudice decida, nella sentenza di scioglimento, sugli effetti dello scioglimento in merito ai quali sussiste disaccordo.
 
-Disposizioni di complemento e d’applicazione del CC
+###### Art. 30 Azione
 
-2 Se tali condizioni sono adempiute, il giudice pronuncia lo scioglimento dell’unione
+Un partner può domandare lo scioglimento dell’unione domestica registrata se al momento della proposizione dell’azione i partner vivono separati da almeno un anno.
 
-domestica registrata.
-3 I partner possono domandare mediante richiesta comune che il giudice decida,
+## Sezione 2: Effetti
 
-nella sentenza di scioglimento, sugli effetti dello scioglimento in merito ai quali
-sussiste disaccordo.
-Art. 30
+###### Art. 30a[^25] Cognome
 
-Azione
+Il partner che ha cambiato cognome in occasione della registrazione dell’unione domestica conserva il nuovo cognome anche dopo lo scioglimento della stessa; può tuttavia dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
 
-Un partner può domandare lo scioglimento dell’unione domestica registrata se al
-momento della proposizione dell’azione i partner vivono separati da almeno un
-anno.
+###### Art. 31 Diritto successorio
 
-Sezione 2: Effetti
-Art. 30a17
+<sup>1</sup> Dallo scioglimento dell’unione domestica registrata i partner cessano di essere eredi legittimi l’uno dell’altro.
 
-Cognome
+<sup>2</sup> Non possono avanzare pretese per disposizioni a causa di morte fatte prima della litispendenza della procedura di scioglimento.
 
-Il partner che ha cambiato cognome in occasione della registrazione dell’unione
-domestica conserva il nuovo cognome anche dopo lo scioglimento della stessa; può
-tuttavia dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il
-proprio cognome da celibe o nubile.
-Art. 31
+###### Art. 32 Attribuzione dell’abitazione comune
 
-Diritto successorio
+<sup>1</sup> Quando lo giustifichino gravi motivi, il giudice può attribuire a uno soltanto dei partner i diritti e gli obblighi risultanti dal contratto di locazione relativo all’abitazione comune, sempreché si possa ragionevolmente esigerlo dall’altro partner.
 
-1 Dallo scioglimento dell’unione domestica registrata i partner cessano di essere
+<sup>2</sup> Il partner ex locatario risponde solidalmente della pigione sino al momento in cui il rapporto di locazione cessa o può essere sciolto per contratto o per legge, ma in ogni caso durante due anni al massimo. Se è chiamato effettivamente a rispondere, può compensare l’importo versato con il contributo di mantenimento dovuto all’altro partner, mediante rate equivalenti alla pigione mensile.
 
-eredi legittimi l’uno dell’altro.
-2 Non possono avanzare pretese per disposizioni a causa di morte fatte prima della
+<sup>3</sup> Se l’abitazione comune appartiene a uno dei partner, il giudice può, alle condizioni di cui al capoverso 1, attribuire all’altro un diritto d’abitazione per una durata limitata e contro adeguata indennità o imputazione sul contributo di mantenimento. Il diritto d’abitazione è limitato o soppresso ove lo esigano fatti nuovi rilevanti.
 
-litispendenza della procedura di scioglimento.
-Art. 32
+###### Art. 33 Previdenza professionale
 
-Attribuzione dell’abitazione comune
+Le prestazioni di uscita della previdenza professionale acquisite durante l’unione domestica registrata sono divise secondo le disposizioni del diritto del divorzio concernenti la previdenza professionale.
 
-1 Quando lo giustifichino gravi motivi, il giudice può attribuire a uno soltanto dei
+###### Art. 34 Contributo di mantenimento
 
-partner i diritti e gli obblighi risultanti dal contratto di locazione relativo all’abitazione comune, sempreché si possa ragionevolmente esigerlo dall’altro partner.
-2 Il partner ex locatario risponde solidalmente della pigione sino al momento in cui il
+<sup>1</sup> In linea di principio, dopo lo scioglimento dell’unione domestica registrata ciascun partner provvede da sé al proprio mantenimento.
 
-rapporto di locazione cessa o può essere sciolto per contratto o per legge, ma in ogni
-caso durante due anni al massimo. Se è chiamato effettivamente a rispondere, può
-compensare l’importo versato con il contributo di mantenimento dovuto all’altro
-partner, mediante rate equivalenti alla pigione mensile.
-3 Se l’abitazione comune appartiene a uno dei partner, il giudice può, alle condizioni
+<sup>2</sup> Il partner che ha limitato la sua attività lucrativa, o non ne ha esercitata alcuna, a causa della ripartizione dei compiti durante l’unione domestica registrata può esigere dall’altro adeguati contributi di mantenimento finché non sia in grado di provvedere da sé al proprio mantenimento grazie all’esercizio di un’attività lucrativa.
 
-di cui al capoverso 1, attribuire all’altro un diritto d’abitazione per una durata limitata e contro adeguata indennità o imputazione sul contributo di mantenimento. Il
-diritto d’abitazione è limitato o soppresso ove lo esigano fatti nuovi rilevanti.
-17
+<sup>3</sup> Un partner può inoltre esigere contributi di mantenimento adeguati se si trova in stato di bisogno in seguito allo scioglimento dell’unione domestica registrata e si può ragionevolmente pretendere dall’altro, dato l’insieme delle circostanze, il versamento di contributi di mantenimento.
 
-8
+<sup>4</sup> Per il rimanente si applicano per analogia gli articoli 125 capoversi 2 e 3 nonché 126–134 CC[^26].[^27]
 
-Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
-1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+###### Art. 35[^28]
 
-Unione domestica registrata
+# Capitolo 5: Disposizioni finali
 
-Art. 33
-
-211.231
-
-Previdenza professionale
-
-Le prestazioni di uscita della previdenza professionale acquisite durante l’unione
-domestica registrata sono divise secondo le disposizioni del diritto del divorzio
-concernenti la previdenza professionale.
-Art. 34
-
-Contributo di mantenimento
-
-1 In linea di principio, dopo lo scioglimento dell’unione domestica registrata ciascun
-
-partner provvede da sé al proprio mantenimento.
-2 Il partner che ha limitato la sua attività lucrativa, o non ne ha esercitata alcuna, a
-
-causa della ripartizione dei compiti durante l’unione domestica registrata può esigere
-dall’altro adeguati contributi di mantenimento finché non sia in grado di provvedere
-da sé al proprio mantenimento grazie all’esercizio di un’attività lucrativa.
-3 Un partner può inoltre esigere contributi di mantenimento adeguati se si trova in
-
-stato di bisogno in seguito allo scioglimento dell’unione domestica registrata e si
-può ragionevolmente pretendere dall’altro, dato l’insieme delle circostanze, il versamento di contributi di mantenimento.
-4 Per il rimanente si applicano per analogia gli articoli 125 capoverso 3 e 126–132
-
-CC18 concernenti l’obbligo di mantenimento dopo il divorzio.
-Art. 3519
-
-Capitolo 5: Disposizioni finali
-Art. 36
-
-Modifica del diritto vigente
+###### Art. 36 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 37
 
-Coordinamento con modifiche di altre leggi
+###### Art. 37 Coordinamento con modifiche di altre leggi
 
-…20
-Art. 37a21
+...[^29]
 
-Disposizione transitoria della modifica del 30 settembre 2011
+###### Art. 37a[^30] Disposizione transitoria della modifica del 30 settembre 2011
 
-Se l’unione domestica è stata registrata prima dell’entrata in vigore della modifica
-del 30 settembre 2011 del Codice civile, i partner possono, entro un anno dall’entrata in vigore di tale modifica, dichiarare all’ufficiale dello stato civile di voler
-assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile
-di uno di loro.
-18
-19
-20
-21
+Se l’unione domestica è stata registrata prima dell’entrata in vigore della modifica del 30 settembre 2011 del Codice civile, i partner possono, entro un anno dall’entrata in vigore di tale modifica, dichiarare all’ufficiale dello stato civile di voler assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile di uno di loro.
 
-RS 210
-Abrogato dal n. II 4 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Le disp. di coordinazione possono essere consultate alla RU 2005 5885.
-Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore
-dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+###### Art. 38 Referendum ed entrata in vigore
 
-9
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-211.231
-Art. 38
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Disposizioni di complemento e d’applicazione del CC
+Data dell’entrata in vigore: 1° gennaio 2007[^31]
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 2007
-
-10
-
-Unione domestica registrata
-
-211.231
 Allegato
+
 (art. 36)
 
-Modifica del diritto vigente
-Le leggi federali qui appresso sono modificate come segue:
-…22
+# Modifica del diritto vigente
 
-22
+...[^32]
 
-Le mod. possono essere consultate alla RU 2005 5685.
-
-11
-
-211.231
-
-12
-
-Disposizioni di complemento e d’applicazione del CC
+[^1]: RS 101
+[^2]: FF 2003 1165
+[^3]: Abrogato dal n. 8 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^4]: Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^5]: Nuovo testo giusta il n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^6]: Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^7]: Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^8]: Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^9]: Introdotta dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^10]: Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^11]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^12]: Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^13]: Per. introdotto dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^14]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^15]: RS 210
+[^16]: Per. introdotto dal n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^17]: RS 210
+[^18]: Introdotto dal n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^19]: RS 210
+[^20]: Nuovo testo del per. giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^21]: RS 210
+[^22]: Introdotto dal n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^23]: RS 210
+[^24]: Nuovo testo giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^25]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^26]: RS 210
+[^27]: Nuovo testo giusta il n. 1 dell’all. della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^28]: Abrogato dal n. II 4 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^29]: Le disp. di coordinazione possono essere consultate alla RU 2005 5685.
+[^30]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^31]: DCF del 9 dic. 2005.
+[^32]: Le mod. possono essere consultate alla RU 2005 5685.
