@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.1"
 title: "Verkehrsabgabengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/121618/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21979"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ verwendet werden, gemeinnützigen Zwecken oder Gebrechlichen dienen oder bei den
 an denen das Motorfahrzeug oder der Anhänger mit zürcherischen
 Kontrollschildern verkehrsberechtigt ist oder mit Standort im Kanton
 Zürich im Verkehr steht.
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 1
 
@@ -80,7 +80,8 @@ den Ansätzen von § 2 fest für:
 a. besondere Arten von Motorfahrzeugen und Anhängern,
 b. Fahrzeuge mit besonderer Antriebsart,
 c. Fahrzeuge mit besonderen Bewilligungen.
-2 Er setzt die Verkehrsabgaben für die Fahrzeugarten der landwirtschaftlichen Motorfahrzeuge fest. Die Verkehrsabgaben betragen höchstens Fr. 200. Für landwirtschaftliche Anhänger wird keine Verkehrsabgabe erhoben.
+2 Er setzt die Verkehrsabgaben für die Fahrzeugarten der landwirtschaftlichen Motorfahrzeuge und der Veteranenfahrzeuge fest. Die Verkehrsabgaben für landwirtschaftliche Motorfahrzeuge betragen höchstens Fr. 200, für Veteranenfahrzeuge höchstens Fr. 400. Für Anhänger
+dieser beiden Fahrzeugarten wird keine Verkehrsabgabe erhoben.19
 3 Der Regierungsrat setzt den Betrag fest, bis zu dem wegen der
 Umtriebe die Verkehrsabgabe nicht erhoben oder nicht zurückerstattet wird.
 
@@ -119,7 +120,7 @@ sinngemässer Anwendung der Bestimmungen der Strafprozessordnung2
 über das Zeugnisverweigerungsrecht die Auskunft zu verweigern.
 2 Der gewerbsmässige Vermieter von Motorfahrzeugen oder Fahrrädern hat ausserdem ein Verzeichnis der Mieter zu führen, in das die
 Polizei jederzeit Einsicht nehmen kann.
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 3
 
@@ -192,7 +193,7 @@ LS 321.
 10 Text siehe OS 42, 356.
 2
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 5
 
@@ -219,6 +220,8 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 Kraft seit 1. Januar 2014.
 18 Fassung gemäss G vom 28. November 2011 (OS 68, 457; ABl 2010, 814). In
 Kraft seit 1. Januar 2014.
+19 Fassung gemäss G vom 3. April 2017 (OS 72, 451; ABl 2016-11-04). In Kraft
+seit 1. Januar 2018.
 
 6
 
@@ -313,7 +316,7 @@ von
 Zuschlag für je weitere volle
 oder angebrochene 1000 cm3 Hubraum
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 Fr.
 Fr.
