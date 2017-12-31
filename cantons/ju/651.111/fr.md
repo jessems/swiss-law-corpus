@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2017"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2018"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/50674/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2017
-du 15 novembre 2016
+financière pour l'année 2018
+du 24 octobre 2017
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -28,8 +28,8 @@ a) Revenu fiscal harmonisé
 
 :
 
-Selon liste par commune en
-annexe3)
+Selon liste par communes
+en annexe3)
 
 b) Revenu fiscal harmonisé par
 habitant
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-2'841.71 CHF/habitant
+CHF 2'757.94/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -122,9 +122,9 @@ Coefficient de
 transfert de la
 charge fiscale
 
-Art. 2 En application de l'article 14a de l'ordonnance concernant la
-péréquation financière2), le coefficient de transfert de la charge fiscale (kf) est
-fixé à 1,28071523.
+Art. 2 En application de l'article 14a de l'ordonnance concernant la péréquation
+financière2), le coefficient de transfert de la charge fiscale (kf) est fixé à
+1,28071523.
 
 Alimentation et
 versements du
@@ -132,16 +132,16 @@ fonds de
 péréquation
 financière
 
-Art. 3 Les versements (alimentation) au fonds de péréquation financière et
-les prestations du fonds de péréquation financière sont fixés dans le tableau
+Art. 3 Les versements (alimentation) au fonds de péréquation financière et les
+prestations du fonds de péréquation financière sont fixés dans le tableau
 annexé3).
 
 Charges
 structurelles
 topographiques
 
-Art. 4 En matière de compensation des charges
-topographiques, les paramètres sont fixés comme suit :
+Art. 4 En matière de compensation des charges structurelles topographiques,
+les paramètres sont fixés comme suit :
 
 a) liées à la
 surface
@@ -163,11 +163,9 @@ Selon tableau en annexe3)
 
 b) de déneigement
 
-structurelles
-
 Surface moyenne par habitant S com hab :
 
-1,15 ha/hab
+1,16 ha/hab
 
 Coefficient de compensation ks
 
@@ -298,18 +296,17 @@ du district
 
 Courrendlin, Courroux, Courtételle,
 Develier, Rossemaison et Soyhières.
-Haute-Sorne, Val-Terbi, Châtillon,
+Haute-Sorne, Val Terbi, Châtillon et
 Mettembert.
-Boécourt, Bourrignon, Corban,
-Courchapoix, Ederswiler, Mervelier,
-Movelier, Pleigne, Rebeuvelier,
-Vellerat.
+Boécourt, Bourrignon, Courchapoix,
+Ederswiler, Mervelier, Movelier,
+Pleigne, Rebeuvelier et Vellerat.
 Saulcy.
 
 District de Delémont
  Bibliothèque de la Ville
  Ludothèque
- Piscines couverte et plein air
+ Piscines couverte et de plein air
 District de Porrentruy
  Bibliothèque municipale
  Bibliothèque municipale des
@@ -331,8 +328,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 863'302
-CHF 228'078
+CHF 894’917
+CHF 282’025
 
 District de Porrentruy
  Communes de la couronne
@@ -347,8 +344,8 @@ Alle, Bure, Coeuve, Courchavon,
 Courgenay, Courtedoux et
 Fontenais.
 La Baroche, Cornol, Damphreux,
-Haute-Ajoie, Lugnez et
-Vendlincourt.
+Haute-Ajoie, Lugnez et Vendlincourt.
+
 3
 
 651.111
@@ -361,8 +358,8 @@ Vendlincourt.
 :
 
 Basse-Allaine, Beurnevésin,
-Boncourt, Bonfol, Fahy,
-Grandfontaine et Rocourt.
+Boncourt, Bonfol, Fahy et
+Grandfontaine.
 Clos du Doubs.
 
 f) Compensations
@@ -382,20 +379,19 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 10 novembre 2015 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2016 est
-abrogé.
+Art. 7 L'arrêté du Gouvernement du 15 novembre 2016 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2017 est abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2017.
-Delémont, le 15 novembre 2016
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2018.
+Delémont, le 24 octobre 2017
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
-Le chancelier : Jean-Christophe Kübler
+La présidente : Nathalie Barthoulot
+La chancelière : Gladys Winkler Docourt
 
 1)
 2)
@@ -403,7 +399,7 @@ Le chancelier : Jean-Christophe Kübler
 
 RSJU 651
 RSJU 651.11
-Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2016, n° 42, p. 839-840
+Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle se
+trouve dans le Journal officiel 2017, n° 40, p. 775-776
 
 4
