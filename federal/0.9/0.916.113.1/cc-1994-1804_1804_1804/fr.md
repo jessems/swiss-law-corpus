@@ -4,27 +4,29 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2016-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20161005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20161005-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Accord international de 1992
-sur le sucre
-
 0.916.113.1
 
+Texte original
+
+Accord international de 1992
+sur le sucre
 Conclu à Genève le 20 mars 1992
 Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 5 octobre 2016)
+(Etat le 1er janvier 2018)
 
-Chapitre premier
-Art. 1
+Chapitre I
 
 Objectifs
+
+Art. 1
 
 Objectifs
 
@@ -981,8 +983,8 @@ Cet Ac. a été prorogé par les Résolutions du Conseil international du sucre 
 31 déc. 2005 (RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du
 31 mai 2007 jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au
 31 déc. 2011 (RO 2009 3435), du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197), du
-6 juin 2013 jusqu’au 31 déc. 2015 (RO 2013 2105) et du 25 juin 2015 jusqu’au
-31 déc. 2017 (RO 2015 2643).
+6 juin 2013 jusqu’au 31 déc. 2015 (RO 2013 2105), du 25 juin 2015 jusqu’au
+31 déc. 2017 (RO 2015 2643) et du 1er déc. 2017 au 31 déc. 2019 (RO 2017 7767).
 
 Ac. International de 1992 sur le sucre
 
