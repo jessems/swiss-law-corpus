@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2016-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/1648/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/2344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la procédure et la juridiction administratives
 
 (LPJA)
 
-du 06.10.1976 (état 01.04.2016)
+du 06.10.1976 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -396,7 +396,7 @@ arrête:
 <sup>2</sup> L'autorité administrative compétente doit se dessaisir en faveur de l'autorité d'instruction du for de l'infraction: \*
 
 - a) \* si elle infère de l'état de fait que l'infraction commise est un crime ou un délit;
-- b) \* si le contrevenant requiert un travail d'intérêt général à la place d'une amende;
+- b) \* …
 - c) \* si le lésé entend faire valoir ses droits dans la procédure pénale.
 
 ###### Art. 34i \* Procédure
@@ -1219,6 +1219,7 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | 11.02.2009 | 01.01.2011 | Art. 34m | révisé totalement | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | 11.02.2009 | 01.01.2011 | Art. 34n | introduit | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | 12.11.2015 | 01.04.2016 | Art. 25 al. 3 | introduit | BO/Abl. 49/2015, 13/2016 |
+| 12.05.2016 | 01.01.2018 | Art. 34h al. 2, b) | abrogé | BO/Abl. 24/2016, 40/2017 |
 
 # Tableau des modifications par disposition
 
@@ -1300,6 +1301,7 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 34h al. 2 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 28/2000, 51/2000 |
 | Art. 34h al. 2, a) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | Art. 34h al. 2, b) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
+| Art. 34h al. 2, b) | 12.05.2016 | 01.01.2018 | abrogé | BO/Abl. 24/2016, 40/2017 |
 | Art. 34h al. 2, c) | 11.02.2009 | 01.01.2011 | introduit | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | Art. 34i | 16.05.1991 | 01.01.1993 | introduit | RO/AGS 1992 f 17 \| d 17 |
 | Art. 34i | 14.09.2006 | 01.01.2007 | révisé totalement | BO/Abl. 38/2006, 52/2006 |

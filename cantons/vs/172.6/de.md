@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/1648/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/2344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 
 (VVRG)
 
-vom 06.10.1976 (Stand 01.04.2016)
+vom 06.10.1976 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -396,7 +396,7 @@ beschliesst:
 <sup>2</sup> Die zuständige Verwaltungsbehörde muss sich zugunsten der Untersuchungsbehörde am Begehungsort für unzuständig erklären: \*
 
 - a) \* wenn sie aufgrund des Sachverhalts auf eine Straftat im Sinne eines Verbrechens oder Vergehens schliesst;
-- b) \* wenn der Fehlbare an Stelle einer Busse eine gemeinnützige Arbeit fordert;
+- b) \* …
 - c) \* wenn der Geschädigte seine Rechte im Strafverfahren geltend macht.
 
 ###### Art. 34i \* Verfahren
@@ -1219,6 +1219,7 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | 11.02.2009 | 01.01.2011 | Art. 34m | totalrevidiert | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | 11.02.2009 | 01.01.2011 | Art. 34n | eingefügt | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | 12.11.2015 | 01.04.2016 | Art. 25 Abs. 3 | eingefügt | BO/Abl. 49/2015, 13/2016 |
+| 12.05.2016 | 01.01.2018 | Art. 34h Abs. 2, b) | aufgehoben | BO/Abl. 24/2016, 40/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1300,6 +1301,7 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 34h Abs. 2 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 28/2000, 51/2000 |
 | Art. 34h Abs. 2, a) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | Art. 34h Abs. 2, b) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
+| Art. 34h Abs. 2, b) | 12.05.2016 | 01.01.2018 | aufgehoben | BO/Abl. 24/2016, 40/2017 |
 | Art. 34h Abs. 2, c) | 11.02.2009 | 01.01.2011 | eingefügt | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | Art. 34i | 16.05.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 17 \| d 17 |
 | Art. 34i | 14.09.2006 | 01.01.2007 | totalrevidiert | BO/Abl. 38/2006, 52/2006 |
