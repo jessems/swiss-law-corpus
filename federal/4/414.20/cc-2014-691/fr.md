@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Loi fédérale du 30 septembre 2011 sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (Loi sur l'encouragement et la coordination des hautes écoles, LEHE)"
 short: "LEHE"
 lang: "fr"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 sur l’encouragement des hautes écoles et la coordination
 dans le domaine suisse des hautes écoles*
 (Loi sur l’encouragement et la coordination des hautes écoles, LEHE)
-du 30 septembre 2011 (Etat le 1er février 2017)
+du 30 septembre 2011 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 63a, 64, al. 2, 66, al. 1, et 95, al. 1, de la Constitution1,
@@ -168,7 +168,8 @@ ordonnance de l’Assemblée fédérale de reprendre tout ou partie d’une inst
 domaine des hautes écoles d’importance majeure pour les activités de la Confédération. Elle consulte au préalable le Conseil des hautes écoles.
 5 La Confédération alloue en vertu de lois spéciales des contributions au Fonds
 
-national suisse, à la Commission pour la technologie et l’innovation et à des programmes de formation et de recherche nationaux et internationaux.
+national suisse, à l’Agence suisse pour l’encouragement de l’innovation (Innosuisse)
+et à des programmes de formation et de recherche nationaux et internationaux.4
 Art. 5
 
 Principes à respecter dans l’accomplissement des tâches
@@ -212,8 +213,11 @@ prévaut.
 6 Le Conseil fédéral conclut la convention pour la Confédération.
 
 3
+4
 
 RS 414.110
+Nouvelle teneur selon le ch. 1 de l’annexe à la L du 17 juin 2016 sur Innosuisse, en
+vigueur depuis le 1er janv. 2018 (RO 2016 4259; FF 2015 8661).
 
 3
 
@@ -413,9 +417,9 @@ Les personnes suivantes participent aux séances de la Conférence suisse des ha
 écoles avec voix consultative:
 a.
 
-le secrétaire d’Etat à la formation, à la recherche et à l’innovation4;
+le secrétaire d’Etat à la formation, à la recherche et à l’innovation5;
 
-b.5 …
+b.6 …
 c.
 
 le secrétaire général de la Conférence suisse des directeurs cantonaux de
@@ -434,15 +438,13 @@ f.
 
 le président du conseil de recherche du Fonds national suisse;
 
-g.
+g.7 un représentant d’Innosuisse;
+h.8 le président du Conseil suisse de la science et de l’innovation;
 
-le président de la Commission pour la technologie et l’innovation;
-
-h.6 le président du Conseil suisse de la science et de l’innovation;
-
-4
 5
 6
+7
+8
 
 6
 
@@ -465,6 +467,8 @@ les organisations et personnes invitées lorsque l’ordre du jour l’exige.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
 l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Sans objet.
+Nouvelle teneur selon le ch. 1 de l’annexe à la L du 17 juin 2016 sur Innosuisse, en
+vigueur depuis le 1er janv. 2018 (RO 2016 4259; FF 2015 8661).
 Nouvelle teneur selon l’art. 57, al. 3, de la LF du 14 déc. 2012 sur l’encouragement de la
 recherche et de l’innovation (RO 2013 4425; FF 2011 8089).
 
@@ -1259,7 +1263,7 @@ Art. 49
 Affectation
 
 Les contributions de base sont allouées à titre de participation aux frais d’exploitation.
-Art. 507
+Art. 509
 Art. 51
 
 Principes de calcul
@@ -1317,7 +1321,7 @@ son et la pondération des critères de calcul. Il procède de sorte que ces der
 contribuent à la réalisation des objectifs énoncés à l’art. 3. Il tient compte à cet effet
 des critères suivants:
 
-7
+9
 
 18
 
@@ -1632,7 +1636,7 @@ le retrait de l’accréditation.
 
 3 Les mesures administratives des autorités de subventionnement de la Confédéra-
 
-tion sont régies par la loi du 5 octobre 1990 sur les subventions8, celles des cantons,
+tion sont régies par la loi du 5 octobre 1990 sur les subventions10, celles des cantons,
 par le concordat sur les hautes écoles.
 Art. 65
 
@@ -1642,7 +1646,7 @@ Voies de droit
 
 ou en vertu de la convention de coopération peuvent faire l’objet d’un recours
 devant le Tribunal administratif fédéral.
-8
+10
 
 22
 
@@ -1731,7 +1735,7 @@ intercantonaux
 
 La déclaration de force obligatoire générale de conventions intercantonales dans le
 domaine des hautes écoles est régie par l’art. 14 de la loi fédérale du 3 octobre 2003
-sur la péréquation financière et la compensation des charges9.
+sur la péréquation financière et la compensation des charges11.
 Art. 69
 
 Evaluation
@@ -1759,7 +1763,7 @@ la capacité des diplômés à trouver un emploi et leur entrée en activité.
 
 2 Le Conseil fédéral consulte préalablement le Conseil des hautes écoles.
 
-Art. 7010
+Art. 7012
 
 Reconnaissance de diplômes étrangers
 
@@ -1778,8 +1782,8 @@ Abrogation et modification du droit en vigueur
 Art. 71
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-9
-10
+11
+12
 
 24
 
@@ -1841,9 +1845,9 @@ candidat des connaissances pratiques et théoriques dans une profession apparent
 
 domaines d’études santé, travail social, musique, arts de la scène et autres arts,
 psychologie appliquée et linguistique appliquée, les décisions ci-après valables au
-31 août 200411 sont applicables:
+31 août 200413 sont applicables:
 
-11
+13
 
 a.
 
@@ -1908,12 +1912,12 @@ obtenir leur accréditation d’institution au plus tard dans les huit ans qui s
 l’entrée en vigueur de la présente loi.
 1bis La demande de reconnaissance du droit aux contributions doit être déposée
 auprès du Conseil fédéral dans un délai d’un mois après l’octroi de l’accréditation
-d’institution.12
+d’institution.14
 2 Le droit aux contributions fondé sur la loi du 8 octobre 1999 sur l’aide aux univer-
 
-sités13 et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées14 est
+sités15 et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées16 est
 acquis jusqu’à ce que le Conseil fédéral statue sur le droit aux contributions prévu
-par la présente loi.15 Les hautes écoles pédagogiques, les EPF et les autres institutions fédérales du domaine des hautes écoles ont droit aux contributions liées à des
+par la présente loi.17 Les hautes écoles pédagogiques, les EPF et les autres institutions fédérales du domaine des hautes écoles ont droit aux contributions liées à des
 projets jusqu’à ce que le Conseil suisse d’accréditation statue sur leur accréditation
 d’institution, mais au plus pendant les huit ans qui suivent l’entrée en vigueur de la
 présente loi.
@@ -1921,10 +1925,10 @@ présente loi.
 
 accréditées après le 1er janvier 2011 selon l’ancien droit sont considérées comme
 accréditées pendant les huit ans qui suivent l’entrée en vigueur de la présente loi.
-12
-13
 14
 15
+16
+17
 
 26
 
@@ -1969,11 +1973,11 @@ reconnus par la Confédération sont protégés.
 2 Le Conseil fédéral règle les modalités du changement de statut des écoles supé-
 
 rieures reconnues en hautes écoles spécialisées et le port des titres décernés selon
-l’ancien droit.16
+l’ancien droit.18
 3 L’Office fédéral compétent veille, le cas échéant, à la conversion des titres décer-
 
 nés selon l’ancien droit. Il peut confier cette tâche à des tiers. Ceux-ci peuvent
-percevoir des émoluments pour leurs prestations.17
+percevoir des émoluments pour leurs prestations.19
 Art. 79
 
 Réglementations provisoires des cantons dans le domaine des hautes
@@ -1992,11 +1996,11 @@ peut prévoir que les dispositions suivantes restent applicables pendant cinq an
 plus:
 a.
 
-16
-17
+18
+19
 
 les art. 13 à 21 (subventions fédérales) et 23 de la loi fédérale du 8 octobre
-1999 sur l’aide aux universités18;
+1999 sur l’aide aux universités20;
 Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017
 (RO 2017 159; FF 2016 2917).
 Introduit par le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017
@@ -2010,7 +2014,7 @@ b.
 Haute école
 
 les art. 18 à 21 (subventions fédérales) et 23 de la loi fédérale du 6 octobre
-1995 sur les hautes écoles spécialisées19.
+1995 sur les hautes écoles spécialisées21.
 
 Section 4
 
@@ -2024,15 +2028,15 @@ Art. 81
 l’échelle nationale et à la répartition des tâches (chap. 6, art. 36 à 40), au financement (chap. 7, art. 41 à 44) et aux contributions fédérales (chap. 8, art. 45 à 61)
 entrent en vigueur au plus tard cinq ans après l’entrée en vigueur des autres dispositions.
 Date de l’entrée en vigueur:
-art. 1 à 35, 45, 46 et 62 à 81: 1er janv. 201520
-art. 36 à 44 et 47 à 61: 1er janv. 201721
-art. 50: 1er janv. 202022
+art. 1 à 35, 45, 46 et 62 à 81: 1er janv. 201522
+art. 36 à 44 et 47 à 61: 1er janv. 201723
+art. 50: 1er janv. 202024
 
-18
-19
 20
 21
 22
+23
+24
 
 28
 
@@ -2053,19 +2057,19 @@ I
 Les lois suivantes sont abrogées:
 1.
 
-loi fédérale du 8 octobre 1999 sur l’aide aux universités23;
+loi fédérale du 8 octobre 1999 sur l’aide aux universités25;
 
 2.
 
-loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées24.
+loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées26.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…25
+…27
 
-23
-24
 25
+26
+27
 
 [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5,
 2008 307 3437 ch. II 18, 2012 3655 ch. I 10]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG)"
 short: "HFKG"
 lang: "de"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Koordination im schweizerischen Hochschulbereich
 414.20
 
 (Hochschulförderungs- und -koordinationsgesetz, HFKG)
-vom 30. September 2011 (Stand am 1. Februar 2017)
+vom 30. September 2011 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 63a, 64 Absatz 2, 66 Absatz 1 und 95 Absatz 1
@@ -169,8 +169,8 @@ von erheblicher Bedeutung für die Tätigkeit des Bundes sind, mit Zustimmung de
 Trägers ganz oder teilweise übernehmen. Er hört vorgängig den Hochschulrat an.
 5 Er gewährt gestützt auf Spezialgesetze Beiträge an den Schweizerischen National-
 
-fonds, an die Kommission für Technologie und Innovation sowie an nationale und
-internationale Bildungs- und Forschungsprogramme.
+fonds, an die Schweizerische Agentur für Innovationsförderung (Innosuisse) sowie
+an nationale und internationale Bildungs- und Forschungsprogramme.4
 Art. 5
 
 Grundsätze der Aufgabenerfüllung
@@ -208,13 +208,10 @@ Organe.
 Gesetz vor.
 6 Die Vereinbarung wird seitens des Bundes vom Bundesrat abgeschlossen.
 
-3. Kapitel: Gemeinsame Organe
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 7
+4
 
-Die Organe
-
-Die gemeinsamen Organe sind:
+Fassung gemäss Anhang Ziff. 1 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit
+1. Jan. 2018 (AS 2016 4259; BBl 2015 9487).
 
 3
 
@@ -222,6 +219,13 @@ Die gemeinsamen Organe sind:
 
 Hochschule
 
+3. Kapitel: Gemeinsame Organe
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 7
+
+Die Organe
+
+Die gemeinsamen Organe sind:
 a.
 
 die Schweizerische Hochschulkonferenz in der Zusammensetzung als Plenarversammlung oder als Hochschulrat;
@@ -273,16 +277,19 @@ von Bund und Kantonen im Hochschulbereich.
 3 Sie verfügt über ein eigenes Budget und eine eigene Rechnung.
 4 Ihr Organisationsreglement wird vom Hochschulrat erlassen.
 
+4
+
+Hochschulförderungs- und -koordinationsgesetz
+
 Art. 11
+
+414.20
 
 Plenarversammlung
 
 1 Als
 
 Plenarversammlung setzt sich die Schweizerische Hochschulkonferenz zusammen aus:
-
-4
-
 a.
 
 dem vom Bundesrat bezeichneten zuständigen Mitglied des Bundesrates;
@@ -290,10 +297,6 @@ dem vom Bundesrat bezeichneten zuständigen Mitglied des Bundesrates;
 b.
 
 je einem Mitglied der Regierungen aller Kantone.
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
 
 2 Die Plenarversammlung behandelt im Rahmen dieses Gesetzes Geschäfte, welche
 
@@ -353,6 +356,12 @@ b.
 
 Festlegung der Merkmale der Hochschultypen;
 
+5
+
+414.20
+
+Hochschule
+
 c.
 
 Formulierung von Empfehlungen für die Mitwirkungsrechte der Hochschulangehörigen, insbesondere der Studentinnen und Studenten, sowie für die
@@ -367,11 +376,6 @@ e.
 
 Beschluss der gesamtschweizerischen hochschulpolitischen Koordination für
 den Hochschulbereich und der Aufgabenteilung in besonders kostenintensiven Bereichen;
-5
-
-414.20
-
-Hochschule
 
 f.
 
@@ -397,9 +401,9 @@ Teilnahme mit beratender Stimme
 Mit beratender Stimme nehmen an den Sitzungen der Schweizerischen Hochschulkonferenz teil:
 a.
 
-die Staatssekretärin oder der Staatssekretär für Bildung, Forschung und Innovation4;
+die Staatssekretärin oder der Staatssekretär für Bildung, Forschung und Innovation5;
 
-b.5 …
+b.6 …
 c.
 
 die Generalsekretärin oder der Generalsekretär der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK);
@@ -417,16 +421,32 @@ f.
 die Präsidentin oder der Präsident des Forschungsrats des Schweizerischen
 Nationalfonds;
 
-g.
-
-die Präsidentin oder der Präsident der Kommission für Technologie und Innovation;
-
-h.6 die Präsidentin oder der Präsident des Schweizerischen Wissenschafts- und
-Innovationsrates;
+g.7 eine Vertreterin oder ein Vertreter der Innosuisse;
+h.8 die Präsidentin oder der Präsident des Schweizerischen Wissenschaftsrats9;
 i.
+
+5
+6
+7
+8
+9
+
+6
 
 je eine Vertreterin oder ein Vertreter der Studierenden, des Mittelbaus und
 des Lehrkörpers der schweizerischen Hochschulen;
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+Gegenstandslos.
+Fassung gemäss Anhang Ziff. 1 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit
+1. Jan. 2018 (AS 2016 4259; BBl 2015 9487).
+Fassung gemäss Art. 57 Abs. 3 des BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation (AS 2013 4425; BBl 2011 8827).
+Die Bezeichnung des Rates wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1.1.2018 angepasst.
+
+Hochschulförderungs- und -koordinationsgesetz
+
+414.20
 
 j.
 
@@ -445,21 +465,6 @@ Präsidium und Geschäftsführung
 1 Das Präsidium der Schweizerischen Hochschulkonferenz besteht aus der Präsiden-
 
 tin oder dem Präsidenten und zwei Vizepräsidentinnen oder Vizepräsidenten.
-4
-5
-6
-
-6
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-Gegenstandslos.
-Fassung gemäss Art. 57 Abs. 3 des BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation (AS 2013 4425; BBl 2011 8827).
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
-
 2 Präsidentin oder Präsident ist das vom Bundesrat bezeichnete zuständige Mitglied
 
 des Bundesrates. Dieses leitet die Hochschulkonferenz. Der Bundesrat legt die
@@ -509,7 +514,13 @@ hochschulpolitischen Entwicklungen Stellung nehmen und Anträge stellen.
 Ausschüssen aus Vertreterinnen und Vertretern der Organisationen der Arbeitswelt
 und für Fragen der Hochschulmedizin. Es führt periodisch Zusammenkünfte mit
 ihnen durch.
+
+7
+
+414.20
 Art. 16
+
+Hochschule
 
 Entscheidverfahren in der Plenarversammlung
 
@@ -528,13 +539,7 @@ der Stimme des Bundes.
 3 Die Zusammenarbeitsvereinbarung kann anstelle der Regelung nach Absatz 2 für
 
 Wahlen, Verfahrensbeschlüsse und Stellungnahmen ein einfaches Mehr der anwesenden Mitglieder vorsehen.
-
-7
-
-414.20
 Art. 17
-
-Hochschule
 
 Entscheidverfahren im Hochschulrat
 
@@ -582,6 +587,12 @@ Hochschulen.
 
 auch die Teilnahme der Rektorinnen, Rektoren, Präsidentinnen und Präsidenten der
 nach diesem Gesetz akkreditierten privaten Hochschulen. Das Organisationsreglement bedarf der Genehmigung durch den Hochschulrat.
+8
+
+Hochschulförderungs- und -koordinationsgesetz
+
+414.20
+
 3 Die Rektorenkonferenz der schweizerischen Hochschulen verfügt über ein eigenes
 
 Budget und führt eine eigene Rechnung.
@@ -591,12 +602,6 @@ Aufgaben und Zuständigkeiten
 
 Die Rektorenkonferenz der schweizerischen Hochschulen hat die Aufgaben und die
 Zuständigkeiten, die ihr die Zusammenarbeitsvereinbarung überträgt.
-
-8
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
 
 4. Abschnitt:
 Schweizerischer Akkreditierungsrat und Schweizerische Agentur
@@ -636,6 +641,12 @@ Schweizerische Akkreditierungsagentur
 zerische Akkreditierungsagentur) ist eine rechtlich unselbstständige Anstalt.
 2 Sie ist dem Schweizerischen Akkreditierungsrat unterstellt.
 
+9
+
+414.20
+
+Hochschule
+
 4. Kapitel:
 Zulassung zu Hochschulen und Studiengestaltung an Fachhochschulen
 Art. 23
@@ -649,13 +660,7 @@ eine gymnasiale Maturität.
 
 Vorbildung vorsehen. Zur Qualitätssicherung erlässt der Hochschulrat gestützt auf
 die Zusammenarbeitsvereinbarung Richtlinien über die Gleichwertigkeit.
-
-9
-
-414.20
 Art. 24
-
-Hochschule
 
 Zulassung zu den pädagogischen Hochschulen
 
@@ -705,6 +710,12 @@ Fachbereich, gestalterische und künstlerische Fähigkeiten erfordern.
 2 Auf der ersten Studienstufe bereiten sie die Studierenden in der Regel auf einen
 berufsqualifizierenden Abschluss vor.
 
+10
+
+Hochschulförderungs- und -koordinationsgesetz
+
+414.20
+
 5. Kapitel: Qualitätssicherung und Akkreditierung
 Art. 27
 
@@ -718,12 +729,6 @@ Art. 28
 Institutionelle Akkreditierung und Programmakkreditierung
 
 1 Akkreditiert werden:
-
-10
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
 
 a.
 
@@ -780,22 +785,29 @@ Personal entsprechend qualifiziert ist;
 2. die Zulassungsvoraussetzungen nach Artikel 23, 24 oder 25 erfüllt sowie gegebenenfalls die Grundsätze über die Studiengestaltung an Fachhochschulen nach Artikel 26 eingehalten sind;
 3. eine leistungsfähige Hochschulorganisation und -leitung vorhanden
 sind;
-4. den Hochschulangehörigen angemessene Mitwirkungsrechte zustehen;
-5. die Aufgaben so erfüllt werden, dass die Chancengleichheit und die tatsächliche Gleichstellung von Mann und Frau gefördert werden;
-6. die Aufgaben im Einklang mit einer wirtschaftlich, sozial und ökologisch nachhaltigen Entwicklung erfüllt werden;
-7. überprüft werden kann, ob die Institution ihren Auftrag erfüllt.
+
+11
+
+414.20
+
+Hochschule
+
+4.
+5.
+6.
+7.
+
+den Hochschulangehörigen angemessene Mitwirkungsrechte zustehen;
+die Aufgaben so erfüllt werden, dass die Chancengleichheit und die tatsächliche Gleichstellung von Mann und Frau gefördert werden;
+die Aufgaben im Einklang mit einer wirtschaftlich, sozial und ökologisch nachhaltigen Entwicklung erfüllt werden;
+überprüft werden kann, ob die Institution ihren Auftrag erfüllt.
 
 b.
 
 Die universitäre Hochschule und die Fachhochschule bieten Lehre, Forschung und Dienstleistungen in mehreren Disziplinen oder Fachbereichen
 an.
 
-11
-
-414.20
 c.
-
-Hochschule
 
 Die Hochschule und die andere Institution des Hochschulbereichs sowie ihr
 Träger bieten Gewähr dafür, dass die Institution auf Dauer betrieben werden
@@ -837,7 +849,14 @@ Art. 34
 Dauer der Akkreditierung
 
 Der Hochschulrat bestimmt die Geltungsdauer der Akkreditierung.
+
+12
+
+Hochschulförderungs- und -koordinationsgesetz
+
 Art. 35
+
+414.20
 
 Gebühren
 
@@ -847,12 +866,6 @@ agentur erheben für ihre Verfügungen und Dienstleistungen grundsätzlich koste
 2 Der Akkreditierungsrat erlässt das Gebührenreglement; dieses bedarf der Geneh-
 
 migung durch den Hochschulrat.
-
-12
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
 
 6. Kapitel:
 Gesamtschweizerische hochschulpolitische Koordination und
@@ -895,7 +908,13 @@ Ziele und Schwerpunkte sowie den Finanzbedarf.
 
 berücksichtigen die Vorgaben der Schweizerischen Hochschulkonferenz und die
 Empfehlungen der Rektorenkonferenz der schweizerischen Hochschulen.
+
+13
+
+414.20
 Art. 38
+
+Hochschule
 
 Auf der Ebene der Rektorenkonferenz der schweizerischen
 Hochschulen
@@ -918,12 +937,7 @@ die Finanzplanung von Bund und Kantonen.
 3 Sie ermittelt für die jeweilige Planungsperiode den Koordinationsbedarf unter den
 
 Hochschulen und trifft im Hinblick darauf die entsprechenden Massnahmen.
-13
-
-414.20
 Art. 39
-
-Hochschule
 
 Auf der Ebene der Schweizerischen Hochschulkonferenz
 
@@ -954,6 +968,12 @@ im schweizerischen Hochschulbereich ausmachen.
 
 Bundesbeiträge nach diesem Gesetz gekürzt oder verweigert werden.
 
+14
+
+Hochschulförderungs- und -koordinationsgesetz
+
+414.20
+
 7. Kapitel: Finanzierung
 1. Abschnitt: Grundsätze
 Art. 41
@@ -970,12 +990,6 @@ Hand wirtschaftlich und wirksam verwendet werden.
 4 Die Hochschulen und die anderen Institutionen des Hochschulbereichs bemühen
 
 sich um angemessene Drittmittel.
-
-14
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
 
 2. Abschnitt: Ermittlung des Bedarfs an öffentlichen Finanzmitteln
 Art. 42
@@ -1020,7 +1034,13 @@ Finanzielle Rahmenbedingungen
 Die Plenarversammlung legt im Rahmen der Finanzplanungen des Bundes und der
 Kantone die finanziellen Rahmenbedingungen fest, die in einer Finanzierungsperiode zu beachten sind; dazu hört sie vorgängig die Rektorenkonferenz der
 schweizerischen Hochschulen an.
+
+15
+
+414.20
 Art. 44
+
+Hochschule
 
 Referenzkosten
 
@@ -1046,12 +1066,6 @@ Voraussetzungen
 1 Eine Hochschule kann vom Bund als beitragsberechtigt anerkannt werden, wenn
 
 sie:
-15
-
-414.20
-
-Hochschule
-
 a.
 
 institutionell akkreditiert ist;
@@ -1087,6 +1101,8 @@ sich in die vom Hochschulrat beschlossene gesamtschweizerische hochschulpolitisc
 
 3 Öffentliche Bildungsdienstleistungen sind Bildungsdienstleistungen:
 
+16
+
 a.
 
 die einem öffentlichen Bedürfnis entsprechen;
@@ -1099,7 +1115,11 @@ c.
 
 deren Curricula oder Abschlüsse im Rahmen der öffentlichen Bildungspolitik vorgegeben sind.
 
+Hochschulförderungs- und -koordinationsgesetz
+
 Art. 46
+
+414.20
 
 Entscheid
 
@@ -1131,15 +1151,7 @@ projektgebundenen Beiträgen.
 2 Pädagogische Hochschulen können nur projektgebundene Beiträge erhalten.
 3 Der Bund kann Finanzhilfen in Form von Beiträgen an gemeinsame Infrastruktur-
 
-einrichtungen der Hochschulen und der anderen Institutionen des Hochschulbereichs gewähren, wenn die Infrastruktureinrichtungen Aufgaben von gesamtschwei-
-
-16
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
-
-zerischer Bedeutung erfüllen. Diese Beiträge betragen höchstens 50 Prozent des
+einrichtungen der Hochschulen und der anderen Institutionen des Hochschulbereichs gewähren, wenn die Infrastruktureinrichtungen Aufgaben von gesamtschweizerischer Bedeutung erfüllen. Diese Beiträge betragen höchstens 50 Prozent des
 Betriebsaufwandes.
 Art. 48
 
@@ -1173,13 +1185,19 @@ b.
 
 die projektgebundenen Beiträge.
 
+17
+
+414.20
+
+Hochschule
+
 3. Abschnitt: Grundbeiträge
 Art. 49
 
 Verwendungszweck
 
 Grundbeiträge werden an die Betriebsaufwendungen gewährt.
-Art. 507
+Art. 5010
 Art. 51
 
 Bemessungsgrundsätze
@@ -1190,9 +1208,6 @@ chend ihren Leistungen in Lehre und Forschung ausgerichtet.
 2 Der Anteil Lehre wird auf der Grundlage der Referenzkosten bemessen. Dabei
 
 werden die folgenden Kriterien berücksichtigt:
-
-7
-
 a.
 
 Anzahl Studierende;
@@ -1208,14 +1223,6 @@ durchschnittliche Studiendauer;
 d.
 
 Betreuungsverhältnisse;
-
-In Kraft seit 1. Jan. 2020.
-
-17
-
-414.20
-
-Hochschule
 
 e.
 
@@ -1253,6 +1260,17 @@ die Besonderheiten von universitären Hochschulen und Fachhochschulen
 sowie ihrer Fachbereiche.
 
 6 Er überprüft die Festlegungen periodisch.
+
+10
+
+18
+
+In Kraft seit 1. Jan. 2020.
+
+Hochschulförderungs- und -koordinationsgesetz
+
+414.20
+
 7 Er erlässt die für die Berechnung notwendigen Ausführungsbestimmungen.
 8 Er hört vorgängig die Plenarversammlung an.
 
@@ -1275,12 +1293,6 @@ Artikeln 50–52 feste Beiträge an den Betriebsaufwand ausrichten.
 3 Der Hochschulrat erlässt gestützt auf die Zusammenarbeitsvereinbarung Grund-
 
 sätze über die Gewährung fester Beiträge.
-
-18
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
 
 4. Abschnitt: Bauinvestitions- und Baunutzungsbeiträge
 Art. 54
@@ -1334,6 +1346,11 @@ hohe ökologische und energetische Standards beachtet; und
 e.
 
 behindertengerecht ausgestaltet wird.
+19
+
+414.20
+
+Hochschule
 
 2 Baunutzungsbeiträge werden gewährt, wenn:
 
@@ -1369,13 +1386,6 @@ Höchstbeitragssatz
 
 Der vom Bund finanzierte Anteil beträgt höchstens 30 Prozent der anrechenbaren
 Aufwendungen.
-
-19
-
-414.20
-
-Hochschule
-
 Art. 57
 
 Berechnung
@@ -1407,6 +1417,9 @@ zerischer hochschulpolitischer Bedeutung ausgerichtet werden.
 
 von gesamtschweizerischer hochschulpolitischer Bedeutung liegen
 insbesondere vor, wenn sie zum Gegenstand haben:
+
+20
+
 a.
 
 die Bildung von Kompetenzzentren von nationaler oder regionaler Bedeutung, welche von mehreren Hochschulen oder anderen Institutionen des
@@ -1423,6 +1436,10 @@ die Profilbildung und die Aufgabenteilung unter den Hochschulen;
 d.
 
 die Förderung der Mehrsprachigkeit im Bereiche der Landessprachen;
+
+Hochschulförderungs- und -koordinationsgesetz
+
+414.20
 
 e.
 
@@ -1453,13 +1470,7 @@ Bemessungsgrundlagen und Befristung
 und Betrieb eines Projektes ausgerichtet.
 2 Sie werden befristet ausgerichtet.
 
-20
-
-Hochschulförderungs- und -koordinationsgesetz
-
 Art. 61
-
-414.20
 
 Entscheid und Leistungsvereinbarung
 
@@ -1494,6 +1505,13 @@ Bezeichnungen «Universität», «Fachhochschule», «Pädagogische Hochschule»
 
 universitären Hochschulen, Fachhochschulen, pädagogischen Hochschulen und
 anderen Institutionen des Hochschulbereichs sind nach ihren jeweiligen Rechtsgrundlagen geschützt.
+
+21
+
+414.20
+
+Hochschule
+
 Art. 63
 
 Strafbestimmungen
@@ -1532,15 +1550,10 @@ die Auferlegung von Auflagen;
 c.
 
 der Entzug der Akkreditierung.
-21
-
-414.20
-
-Hochschule
 
 3 Die Verwaltungsmassnahmen der Subventionsbehörden des Bundes richten sich
 
-nach dem Subventionsgesetz vom 5. Oktober 19908, diejenigen der Kantone nach
+nach dem Subventionsgesetz vom 5. Oktober 199011, diejenigen der Kantone nach
 dem Hochschulkonkordat.
 Art. 65
 
@@ -1563,6 +1576,17 @@ Art. 66
 1 Der Bundesrat kann für den Bereich der Hochschulen völkerrechtliche Verträge
 
 abschliessen über:
+
+11
+
+22
+
+SR 616.1
+
+Hochschulförderungs- und -koordinationsgesetz
+
+414.20
+
 a.
 
 die internationale Zusammenarbeit, insbesondere im Bereich der Studienstrukturierung sowie der Anerkennung von Studienleistungen, Studienabschlüssen und Gleichwertigkeiten im Hochschulbereich;
@@ -1604,16 +1628,6 @@ den Beitritt zu internationalen Organisationen.
 wirken gestützt auf die Zusammenarbeitsvereinbarung an der Vorbereitung dieser
 Abkommen mit. Die Zusammenarbeitsvereinbarung regelt das Verfahren der Mitwirkung.
 
-8
-
-22
-
-SR 616.1
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
-
 11. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 67
@@ -1627,7 +1641,7 @@ Art. 68
 Allgemeinverbindlicherklärung von Hochschulkonkordaten
 
 Die Allgemeinverbindlicherklärung interkantonaler Verträge im Hochschulbereich
-richtet sich nach Artikel 14 des Bundesgesetzes vom 3. Oktober 20039 über den
+richtet sich nach Artikel 14 des Bundesgesetzes vom 3. Oktober 200312 über den
 Finanz- und Lastenausgleich.
 Art. 69
 
@@ -1638,7 +1652,17 @@ Evaluation
 über:
 a.
 
+12
+
 die Wirksamkeit der aufgewendeten öffentlichen Mittel;
+
+SR 613.2
+
+23
+
+414.20
+
+Hochschule
 
 b.
 
@@ -1657,7 +1681,7 @@ Absolventen nach Abschluss der Hochschulstudien.
 
 2 Er hört dazu vorgängig den Hochschulrat an.
 
-Art. 7010
+Art. 7013
 
 Anerkennung ausländischer Abschlüsse
 
@@ -1670,19 +1694,6 @@ gen Gebühren erheben.
 3 Die Zuständigkeit der Kantone für die Anerkennung von Abschlüssen interkan-
 
 tonal geregelter Berufe bleibt vorbehalten.
-
-9
-10
-
-SR 613.2
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 159; BBl 2016 3089).
-
-23
-
-414.20
-
-Hochschule
 
 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 71
@@ -1704,7 +1715,18 @@ Anpassung der Beitragssätze nach Artikel 50.
 lichkeit nach Absatz 1 fest.
 3 Er hört vorgängig die Plenarversammlung an.
 
+13
+
+24
+
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 159; BBl 2016 3089).
+
+Hochschulförderungs- und -koordinationsgesetz
+
 Art. 73
+
+414.20
 
 Zulassung zu Fachhochschulen
 
@@ -1729,20 +1751,7 @@ vermittelt hat.
 
 chen Gesundheit, soziale Arbeit, Musik, Theater und andere Künste, angewandte
 Psychologie sowie angewandte Linguistik gelten die folgenden am 31. August
-200411 massgeblichen Beschlüsse:
-
-11
-
-24
-
-Nicht in der AS veröffentlicht. Der Text dieser Beschlüsse kann beim Staatssekretariat für
-Bildung, Forschung und Innovation (SBFI), Einsteinstrasse 2, 3003 Bern, bezogen und
-unter www.sbfi.admin.ch eingesehen werden.
-
-Hochschulförderungs- und -koordinationsgesetz
-
-414.20
-
+200414 massgeblichen Beschlüsse:
 a.
 
 Beschluss der Plenarversammlung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über den Fachhochschulbereich Gesundheit;
@@ -1782,6 +1791,19 @@ Kohäsionsbeiträge
 
 6 Prozent der Mittel, die für die Ausrichtung der Grundbeiträge zur Verfügung
 stehen, eingesetzt werden, um diejenigen Hochschulen zu unterstützen, deren
+
+14
+
+Nicht in der AS veröffentlicht. Der Text dieser Beschlüsse kann beim Staatssekretariat für
+Bildung, Forschung und Innovation (SBFI), Einsteinstrasse 2, 3003 Bern, bezogen und
+unter www.sbfi.admin.ch eingesehen werden.
+
+25
+
+414.20
+
+Hochschule
+
 Grundbeiträge durch die Änderung der Berechnungsmethode bei der Finanzierung
 um mehr als 5 Prozent sinken.
 2 Die Ausrichtung von Kohäsionsbeiträgen ist degressiv auszugestalten und spätes-
@@ -1794,32 +1816,13 @@ Beitragsberechtigung und Akkreditierung
 1 Die Hochschulen und die anderen Institutionen des Hochschulbereichs müssen sich
 
 bis spätestens acht Jahre nach Inkrafttreten dieses Gesetzes institutionell akkreditieren lassen.
-1bis Das Gesuch um Beitragsberechtigung ist innerhalb eines Monats nach der institutionellen Akkreditierung beim Bundesrat einzureichen.12
+1bis Das Gesuch um Beitragsberechtigung ist innerhalb eines Monats nach der institutionellen Akkreditierung beim Bundesrat einzureichen.15
 2 Die
 
 Beitragsberechtigungen aufgrund des Universitätsförderungsgesetzes vom
-8. Oktober 199913 sowie des Fachhochschulgesetzes vom 6. Oktober 199514 bleiben
+8. Oktober 199916 sowie des Fachhochschulgesetzes vom 6. Oktober 199517 bleiben
 bis zur Entscheidung des Bundesrates über die Beitragsberechtigung nach diesem
-Gesetz bestehen.15 Die pädagogischen Hochschulen sowie die ETH und die anderen
-12
-13
-14
-15
-
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 159; BBl 2016 3089).
-[AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307
-3437 Ziff. II 18, 2012 3655 Ziff. I 10]
-[AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11]
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 159; BBl 2016 3089).
-
-25
-
-414.20
-
-Hochschule
-
+Gesetz bestehen.18 Die pädagogischen Hochschulen sowie die ETH und die anderen
 eidgenössischen Institutionen des Hochschulbereichs gelten bis zur Entscheidung
 des Schweizerischen Akkreditierungsrates über die institutionelle Akkreditierung,
 längstens jedoch bis acht Jahre nach Inkrafttreten dieses Gesetzes, bezüglich projektgebundenen Beiträgen als beitragsberechtigt.
@@ -1844,7 +1847,26 @@ Hängige Gesuche
 nach neuem Recht beurteilt.
 2 Der Bundesrat kann in begründeten Fällen Ausnahmen vorsehen.
 
+15
+16
+17
+18
+
+26
+
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 159; BBl 2016 3089).
+[AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307
+3437 Ziff. II 18, 2012 3655 Ziff. I 10]
+[AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11]
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 159; BBl 2016 3089).
+
+Hochschulförderungs- und -koordinationsgesetz
+
 Art. 78
+
+414.20
 
 Schutz erworbener Titel im Fachhochschulbereich
 
@@ -1854,48 +1876,52 @@ Weiterbildungsmasterdiplome nach bisherigem Recht bleiben geschützt.
 2 Der Bundesrat regelt das Verfahren zur Überführung anerkannter höherer Fach-
 
 schulen in Fachhochschulen und die Titelführung der bisherigen Absolventinnen
-und Absolventen.16
+und Absolventen.19
 3 Das zuständige Bundesamt sorgt für die notwendigen Umwandlungen von nach
 
 bisherigem Recht verliehenen Titeln. Es kann Dritte mit dieser Aufgabe beauftragen.
-Diese können für ihre Leistungen Gebühren erheben.17
+Diese können für ihre Leistungen Gebühren erheben.20
 Art. 79
 
 Vorläufige Regelungen der Kantone im Fachhochschulbereich
 
 Die Kantonsregierungen können die Anpassungen ihrer Fachhochschulgesetzgebungen während fünf Jahren ab Inkrafttreten dieses Gesetzes auf dem Verordnungsweg
 erlassen, soweit dies unerlässlich ist.
-
-16
-17
-
-26
-
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 159; BBl 2016 3089).
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 159; BBl 2016 3089).
-
-Hochschulförderungs- und -koordinationsgesetz
-
 Art. 80
-
-414.20
 
 Weitergeltung von Bestimmungen
 des Universitätsförderungsgesetzes und des Fachhochschulgesetzes
 
 Der Bundesrat kann bei einer Inkraftsetzung nach Artikel 81 Absatz 3 vorsehen,
 dass die folgenden Bestimmungen für längstens fünf Jahre anwendbar bleiben:
+
+19
+20
+21
+22
+
 a.
 
-Universitätsförderungsgesetz vom 8. Oktober 199918: die Bestimmungen
+Universitätsförderungsgesetz vom 8. Oktober 199921: die Bestimmungen
 über die Bundesbeiträge (Art. 13-21) sowie Artikel 23;
 
 b.
 
-Fachhochschulgesetz vom 6. Oktober 199519: die Bestimmungen über die
+Fachhochschulgesetz vom 6. Oktober 199522: die Bestimmungen über die
 Bundesbeiträge (Art. 18-21) sowie Artikel 23.
+
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 159; BBl 2016 3089).
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 159; BBl 2016 3089).
+AS 2000 948, 2003 187 Anhang Ziff. II 3, 2007 5779, 2012 3655
+AS 1996 2588, 2005 4635
+
+27
+
+414.20
+
+Hochschule
 
 4. Abschnitt: Referendum und Inkrafttreten
 Art. 81
@@ -1906,27 +1932,22 @@ Art. 81
 Koordination und Aufgabenteilung (6. Kap.; Art. 36–40), über die Finanzierung
 (7. Kap.; Art. 41–44) und die Bundesbeiträge (8. Kap.; Art. 45–61) spätestens fünf
 Jahre nach Inkrafttreten der übrigen Bestimmungen in Kraft.
-Datum des Inkrafttretens:20
+Datum des Inkrafttretens:23
 Die Artikel 1–35, 45, 46 und 62–81 am 1. Januar 2015;
 die Artikel 36–44 und 47–61 am 1. Januar 2017;
-Artikel 50 am 1. Januar 202021.
+Artikel 50 am 1. Januar 202024.
 
-18
-19
-20
-21
+23
+24
 
-AS 2000 948, 2003 187 Anhang Ziff. II 3, 2007 5779, 2012 3655
-AS 1996 2588, 2005 4635
+28
+
 BRB vom 12. Nov. 2014
 BRB vom 23. Nov. 2016 (AS 2016 4855).
 
-27
+Hochschulförderungs- und -koordinationsgesetz
 
 414.20
-
-Hochschule
-
 Anhang
 (Art. 71)
 
@@ -1935,23 +1956,29 @@ I
 Die nachstehenden Bundesgesetze werden aufgehoben:
 1.
 
-Universitätsförderungsgesetz vom 8. Oktober 199922;
+Universitätsförderungsgesetz vom 8. Oktober 199925;
 
 2.
 
-Fachhochschulgesetz vom 6. Oktober 199523.
+Fachhochschulgesetz vom 6. Oktober 199526.
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…24
+…27
 
-22
-23
-24
-
-28
+25
+26
+27
 
 [AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307
 3437 Ziff. II 18, 2012 3655 Ziff. I 10]
 [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11]
 Die Änderungen können unter AS 2014 4103 konsultiert werden.
+
+29
+
+414.20
+
+30
+
+Hochschule
