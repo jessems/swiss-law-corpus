@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)"
 short: "StPO"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170901-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Schweizerische Strafprozessordnung
 312.0
 
 (Strafprozessordnung, StPO)
-vom 5. Oktober 2007 (Stand am 1. September 2017)
+vom 5. Oktober 2007 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 Absatz 1 der Bundesverfassung1,
@@ -31,6 +31,7 @@ Geltungsbereich
 1 Dieses Gesetz regelt die Verfolgung und Beurteilung der Straftaten nach Bundes-
 
 recht durch die Strafbehörden des Bundes und der Kantone.
+
 2 Die Verfahrensvorschriften anderer Bundesgesetze bleiben vorbehalten.
 
 Art. 2
@@ -50,6 +51,7 @@ Achtung der Menschenwürde und Fairnessgebot
 1 Die Strafbehörden achten in allen Verfahrensstadien die Würde der vom Verfahren
 
 betroffenen Menschen.
+
 2 Sie beachten namentlich:
 
 a.
@@ -89,6 +91,7 @@ Unabhängigkeit
 1 Die Strafbehörden sind in der Rechtsanwendung unabhängig und allein dem Recht
 
 verpflichtet.
+
 2 Gesetzliche Weisungsbefugnisse nach Artikel 14 gegenüber den Strafverfolgungs-
 
 behörden bleiben vorbehalten.
@@ -99,6 +102,7 @@ Beschleunigungsgebot
 1 Die Strafbehörden nehmen die Strafverfahren unverzüglich an die Hand und brin-
 
 gen sie ohne unbegründete Verzögerung zum Abschluss.
+
 2 Befindet sich eine beschuldigte Person in Haft, so wird ihr Verfahren vordringlich
 
 durchgeführt.
@@ -109,6 +113,7 @@ Untersuchungsgrundsatz
 1 Die Strafbehörden klären von Amtes wegen alle für die Beurteilung der Tat und
 
 der beschuldigten Person bedeutsamen Tatsachen ab.
+
 2 Sie untersuchen die belastenden und entlastenden Umstände mit gleicher Sorgfalt.
 
 Art. 7
@@ -174,10 +179,9 @@ nicht überwiegende Interessen der Privatklägerschaft entgegenstehen,
 können Staatsanwaltschaft und Gerichte von der Strafverfolgung absehen, wenn die
 Straftat bereits von einer ausländischen Behörde verfolgt oder die Verfolgung an
 eine solche abgetreten wird.
-
 4 Sie verfügen in diesen Fällen, dass kein Verfahren eröffnet oder das laufende
-
 Verfahren eingestellt wird.
+
 Art. 9
 
 Anklagegrundsatz
@@ -207,6 +211,7 @@ Verbot der doppelten Strafverfolgung
 1 Wer in der Schweiz rechtskräftig verurteilt oder freigesprochen worden ist, darf
 
 wegen der gleichen Straftat nicht erneut verfolgt werden.
+
 2 Vorbehalten bleiben die Wiederaufnahme eines eingestellten oder nicht anhand
 
 genommenen Verfahrens und die Revision.
@@ -267,11 +272,8 @@ Bezeichnung und Organisation der Strafbehörden
 
 den, soweit dieses Gesetz oder andere Bundesgesetze dies nicht abschliessend regeln.
 3 Sie können Ober- oder Generalstaatsanwaltschaften vorsehen.
-4 Sie
-
-können mehrere gleichartige Strafbehörden einsetzen und bestimmen für
+4 Sie können mehrere gleichartige Strafbehörden einsetzen und bestimmen für
 diesen Fall den jeweiligen örtlichen und sachlichen Zuständigkeitsbereich; ausgenommen sind die Beschwerdeinstanz und das Berufungsgericht.
-
 5 Sie regeln die Aufsicht über ihre Strafbehörden.
 
 2. Abschnitt: Strafverfolgungsbehörden
@@ -282,6 +284,7 @@ Polizei
 1 Die Tätigkeit der Polizei von Bund, Kantonen und Gemeinden im Rahmen der
 
 Strafverfolgung richtet sich nach diesem Gesetz.
+
 2 Die Polizei ermittelt Straftaten aus eigenem Antrieb, auf Anzeige von Privaten und
 
 Behörden sowie im Auftrag der Staatsanwaltschaft; dabei untersteht sie der Aufsicht
@@ -297,7 +300,6 @@ Staatsanwaltschaft
 
 Staatsanwaltschaft ist für die gleichmässige Durchsetzung des staatlichen
 Strafanspruchs verantwortlich.
-
 2 Sie
 
 leitet das Vorverfahren, verfolgt Straftaten im Rahmen der Untersuchung,
@@ -331,7 +333,6 @@ Zwangsmassnahmengericht
 
 Zwangsmassnahmengericht ist zuständig für die Anordnung der Untersuchungs- und der Sicherheitshaft und, soweit in diesem Gesetz vorgesehen, für die
 Anordnung oder Genehmigung weiterer Zwangsmassnahmen.
-
 2 Mitglieder
 
 des Zwangsmassnahmengerichts können im gleichen Fall nicht als
@@ -343,6 +344,7 @@ Erstinstanzliches Gericht
 1 Das erstinstanzliche Gericht beurteilt in erster Instanz alle Straftaten, die nicht in
 
 die Zuständigkeit anderer Behörden fallen.
+
 2 Bund und Kantone können als erstinstanzliches Gericht ein Einzelgericht vorsehen
 
 für die Beurteilung von:
@@ -404,6 +406,7 @@ Revisionsgesuche.
 2 Wer als Mitglied der Beschwerdeinstanz tätig geworden ist, kann im gleichen Fall
 
 nicht als Mitglied des Berufungsgerichts wirken.
+
 3 Mitglieder des Berufungsgerichts können im gleichen Fall nicht als Revisionsrich-
 
 terinnen und Revisionsrichter tätig sein.
@@ -427,6 +430,7 @@ und 190, sofern sie gegen völkerrechtlich geschützte Personen, gegen Magistrat
 
 5
 6
+7
 
 6
 
@@ -443,24 +447,28 @@ d.
 
 die Verbrechen und Vergehen der Artikel 224–226ter;
 
-e.
+e.7
 
 die Verbrechen und Vergehen des zehnten Titels betreffend Metallgeld, Papiergeld und Banknoten, amtliche Wertzeichen und sonstige Zeichen des
-Bundes, Mass und Gewicht;
+Bundes, Mass und Gewicht; ausgenommen sind Vignetten zur Benützung
+von Nationalstrassen erster und zweiter Klasse;
 
-f.
-
-die Verbrechen und Vergehen des elften Titels, sofern es sich um Urkunden
-des Bundes handelt, ausgenommen Fahrausweise und Belege des Postzahlungsverkehrs;
 SR 311.0
 Fassung gemäss Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Fassung gemäss Anhang Ziff. II 1 des Ordnungsbussengesetzes vom 18. März 2016, in
+Kraft seit 1. Jan. 2018 (AS 2017 6559; BBl 2015 959).
 
 Strafprozessordnung
 
+f.
+
 312.0
 
-g.7 die Straftaten des zwölften Titelsbis und des zwölften Titelster sowie des Artikels 264k;
+die Verbrechen und Vergehen des elften Titels, sofern es sich um Urkunden
+des Bundes handelt, ausgenommen Fahrausweise und Belege des Postzahlungsverkehrs;
+
+g.8 die Straftaten des zwölften Titelsbis und des zwölften Titelster sowie des Artikels 264k;
 h.
 
 die Straftaten des Artikels 260bis sowie des dreizehnten bis fünfzehnten und
@@ -496,7 +504,7 @@ des Terrorismus und Wirtschaftskriminalität
 
 1 Der
 
-Bundesgerichtsbarkeit unterstehen zudem die Straftaten nach den Artikeln 260ter, 260quinquies, 305bis, 305ter und 322ter–322septies StGB8 sowie die Verbrechen, die von einer kriminellen Organisation im Sinne von Artikel 260ter StGB
+Bundesgerichtsbarkeit unterstehen zudem die Straftaten nach den Artikeln 260ter, 260quinquies, 305bis, 305ter und 322ter–322septies StGB9 sowie die Verbrechen, die von einer kriminellen Organisation im Sinne von Artikel 260ter StGB
 ausgehen, wenn die Straftaten:
 a.
 
@@ -521,10 +529,9 @@ zuständige kantonale Strafverfolgungsbehörde die Staatsanwaltschaft des
 Bundes um Übernahme des Verfahrens ersucht.
 
 3 Die Eröffnung einer Untersuchung nach Absatz 2 begründet Bundesgerichtsbarkeit.
-
-7
-
 8
+
+9
 
 Fassung gemäss Ziff. I 3 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
 seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
@@ -543,10 +550,9 @@ Delegation an die Kantone
 
 Staatsanwaltschaft des Bundes kann eine Strafsache, für welche Bundesgerichtsbarkeit nach Artikel 23 gegeben ist, den kantonalen Behörden zur Untersuchung und Beurteilung, ausnahmsweise nur zur Beurteilung übertragen. Ausgenommen sind Strafsachen nach Artikel 23 Absatz 1 Buchstabe g.
 
-2 In einfachen Fällen kann sie auch eine Strafsache, für welche Bundesgerichtsbar-
-
-keit nach Artikel 24 gegeben ist, den kantonalen Behörden zur Untersuchung und
+2 In einfachen Fällen kann sie auch eine Strafsache, für welche Bundesgerichtsbarkeit nach Artikel 24 gegeben ist, den kantonalen Behörden zur Untersuchung und
 Beurteilung übertragen.
+
 Art. 26
 
 Mehrfache Zuständigkeit
@@ -556,12 +562,9 @@ Mehrfache Zuständigkeit
 Täterinnen, Täter, Mittäterinnen, Mittäter, Teilnehmerinnen oder Teilnehmer ihren
 Wohnsitz oder ihren gewöhnlichen Aufenthaltsort in verschiedenen Kantonen, so
 entscheidet die Staatsanwaltschaft des Bundes, welcher Kanton die Strafsache untersucht und beurteilt.
-2 Ist in einer Strafsache sowohl Bundesgerichtsbarkeit als auch kantonale Gerichts-
-
-barkeit gegeben, so kann die Staatsanwaltschaft des Bundes die Vereinigung der
+2 Ist in einer Strafsache sowohl Bundesgerichtsbarkeit als auch kantonale Gerichtsbarkeit gegeben, so kann die Staatsanwaltschaft des Bundes die Vereinigung der
 Verfahren in der Hand der Bundesbehörden oder der kantonalen Behörden anordnen.
 3 Eine nach Absatz 2 begründete Gerichtsbarkeit bleibt bestehen, auch wenn der die
-
 Zuständigkeit begründende Teil des Verfahrens eingestellt wird.
 4 Kommt eine Delegation im Sinne dieses Kapitels in Frage, so stellen die Staatsan-
 
@@ -578,6 +581,7 @@ durchgeführt werden, die nach den Gerichtsstandsregeln örtlich zuständig wär
 Die Staatsanwaltschaft des Bundes ist unverzüglich zu orientieren; der Fall ist ihr so
 bald als möglich zu übergeben beziehungsweise zum Entscheid nach Artikel 25 oder
 26 zu unterbreiten.
+
 2 Bei Straftaten, die ganz oder teilweise in mehreren Kantonen oder im Ausland
 
 begangen worden sind und bei denen die Zuständigkeit des Bundes oder eines
@@ -633,6 +637,7 @@ der Straftat eingetreten ist, in der Schweiz, so sind die Behörden dieses Ortes
 2 Ist die Straftat an mehreren Orten verübt worden oder ist der Erfolg an mehreren
 
 Orten eingetreten, so sind die Behörden des Ortes zuständig, an dem zuerst Verfolgungshandlungen vorgenommen worden sind.
+
 3 Hat eine beschuldigte Person am selben Ort mehrere Verbrechen, Vergehen oder
 
 Übertretungen verübt, so werden die Verfahren vereint.
@@ -647,14 +652,16 @@ werden, so sind für die Verfolgung und Beurteilung die Behörden des Ortes zust
 
 Schweiz, so sind die Behörden des Heimatortes zuständig; fehlt auch ein Heimatort,
 so sind die Behörden des Ortes zuständig, an dem die beschuldigte Person angetroffen worden ist.
-3 Fehlt ein Gerichtsstand nach den Absätzen 1 und 2, so sind die Behörden des
 
-Kantons zuständig, der die Auslieferung verlangt hat.
 9
 
 312.0
 
 Strafprozessrecht
+
+3 Fehlt ein Gerichtsstand nach den Absätzen 1 und 2, so sind die Behörden des
+
+Kantons zuständig, der die Auslieferung verlangt hat.
 
 2. Abschnitt: Besondere Gerichtsstände
 Art. 33
@@ -665,7 +672,6 @@ Gerichtsstand im Falle mehrerer Beteiligter
 
 Teilnehmerinnen und Teilnehmer einer Straftat werden von den gleichen
 Behörden verfolgt und beurteilt wie die Täterin oder der Täter.
-
 2 Ist eine Straftat von mehreren Mittäterinnen oder Mittätern verübt worden, so sind
 
 die Behörden des Ortes zuständig, an dem zuerst Verfolgungshandlungen vorgenommen worden sind.
@@ -692,9 +698,10 @@ Art. 35
 
 Gerichtsstand bei Straftaten durch Medien
 
-1 Bei einer in der Schweiz begangenen Straftat nach Artikel 28 StGB9 sind die
+1 Bei einer in der Schweiz begangenen Straftat nach Artikel 28 StGB10 sind die
 
 Behörden des Ortes zuständig, an dem das Medienunternehmen seinen Sitz hat.
+
 2 Ist die Autorin oder der Autor bekannt und hat sie oder er den Wohnsitz oder
 
 gewöhnlichen Aufenthalt in der Schweiz, so sind auch die Behörden des Wohnsitzes
@@ -707,7 +714,7 @@ Ortes zuständig, an dem das Medienerzeugnis verbreitet worden ist. Erfolgt die
 Verbreitung an mehreren Orten, so sind die Behörden des Ortes zuständig, an dem
 zuerst Verfolgungshandlungen vorgenommen worden sind.
 
-9
+10
 
 10
 
@@ -722,7 +729,9 @@ Art. 36
 Gerichtsstand bei Betreibungs- und Konkursdelikten
 und bei Strafverfahren gegen Unternehmen
 
-1 Bei Straftaten nach den Artikeln 163–171bis StGB10 sind die Behörden am Wohnsitz, am gewöhnlichen Aufenthaltsort oder am Sitz der Schuldnerin oder des
+1 Bei Straftaten nach den Artikeln 163–171bis StGB11 sind die Behörden am Wohn-
+
+sitz, am gewöhnlichen Aufenthaltsort oder am Sitz der Schuldnerin oder des
 Schuldners zuständig.
 2 Für Strafverfahren gegen das Unternehmen nach Artikel 102 StGB sind die Behör-
 
@@ -730,8 +739,8 @@ den am Sitz des Unternehmens zuständig. Dies gilt ebenso, wenn sich das Verfahr
 wegen des gleichen Sachverhalts auch gegen eine für das Unternehmen handelnde
 Person richtet.
 3 Fehlt ein Gerichtsstand nach den Absätzen 1 und 2, so bestimmt er sich nach den
-Artikeln 31–35.
 
+Artikeln 31–35.
 Art. 37
 
 Gerichtsstand bei selbstständigen Einziehungen
@@ -739,10 +748,11 @@ Gerichtsstand bei selbstständigen Einziehungen
 1 Selbstständige Einziehungen (Art. 376–378) sind an dem Ort durchzuführen, an
 
 dem sich die einzuziehenden Gegenstände oder Vermögenswerte befinden.
-2 Befinden sich die einzuziehenden Gegenstände oder Vermögenswerte in mehreren
 
+2 Befinden sich die einzuziehenden Gegenstände oder Vermögenswerte in mehreren
 Kantonen und stehen sie aufgrund der gleichen Straftat oder der gleichen Täterschaft
 in Zusammenhang, so sind die Behörden des Ortes zuständig, an dem das Einziehungsverfahren zuerst eröffnet worden ist.
+
 Art. 38
 
 Bestimmung eines abweichenden Gerichtsstands
@@ -753,7 +763,6 @@ Staatsanwaltschaften können untereinander einen anderen als den in den
 Artikeln 31–37 vorgesehenen Gerichtsstand vereinbaren, wenn der Schwerpunkt der
 deliktischen Tätigkeit oder die persönlichen Verhältnisse der beschuldigten Person
 es erfordern oder andere triftige Gründe vorliegen.
-
 2 Zur
 
 Wahrung der Verfahrensrechte einer Partei kann die Beschwerdeinstanz
@@ -770,11 +779,12 @@ Prüfung der Zuständigkeit und Einigung
 1 Die Strafbehörden prüfen ihre Zuständigkeit von Amtes wegen und leiten einen
 
 Fall wenn nötig der zuständigen Stelle weiter.
+
 2 Erscheinen mehrere Strafbehörden als örtlich zuständig, so informieren sich die
 
 beteiligten Staatsanwaltschaften unverzüglich über die wesentlichen Elemente des
 Falles und bemühen sich um eine möglichst rasche Einigung.
-10
+11
 
 SR 311.0
 
@@ -790,9 +800,8 @@ Gerichtsstandskonflikte
 1 Ist der Gerichtsstand unter Strafbehörden des gleichen Kantons streitig, so ent-
 
 scheidet die Ober- oder Generalstaatsanwaltschaft oder, wenn keine solche vorgesehen ist, die Beschwerdeinstanz dieses Kantons endgültig.
-2 Können sich die Strafverfolgungsbehörden verschiedener Kantone über den Ge-
 
-richtsstand nicht einigen, so unterbreitet die Staatsanwaltschaft des Kantons, der
+2 Können sich die Strafverfolgungsbehörden verschiedener Kantone über den Gerichtsstand nicht einigen, so unterbreitet die Staatsanwaltschaft des Kantons, der
 zuerst mit der Sache befasst war, die Frage unverzüglich, in jedem Fall vor der
 Anklageerhebung, dem Bundesstrafgericht zum Entscheid.
 3 Die zum Entscheid über den Gerichtsstand zuständige Behörde kann einen andern
@@ -808,10 +817,10 @@ Anfechtung des Gerichtsstands durch die Parteien
 
 anfechten, so hat sie dieser unverzüglich die Überweisung des Falles an die zuständige Strafbehörde zu beantragen.
 2 Gegen die von den beteiligten Staatsanwaltschaften getroffene Entscheidung über
-
 den Gerichtsstand (Art. 39 Abs. 2) können sich die Parteien innert 10 Tagen bei der
 nach Artikel 40 zum Entscheid über den Gerichtsstand zuständigen Behörde beschweren. Haben die Staatsanwaltschaften einen abweichenden Gerichtsstand vereinbart (Art. 38 Abs. 1), so steht diese Beschwerdemöglichkeit nur jener Partei
 offen, deren Antrag nach Absatz 1 abgewiesen worden ist.
+
 Art. 42
 
 Gemeinsame Bestimmungen
@@ -821,9 +830,11 @@ Gemeinsame Bestimmungen
 Sache befasste Behörde die unaufschiebbaren Massnahmen. Wenn nötig bezeichnet
 die zum Entscheid über den Gerichtsstand zuständige Behörde jene Behörde, die
 sich vorläufig mit der Sache befassen muss.
+
 2 Verhaftete Personen werden den Behörden anderer Kantone erst zugeführt, wenn
 
 die Zuständigkeit verbindlich bestimmt worden ist.
+
 3 Ein nach den Artikeln 38–41 festgelegter Gerichtsstand kann nur aus neuen wich-
 
 tigen Gründen und nur vor der Anklageerhebung geändert werden.
@@ -837,7 +848,6 @@ Geltungsbereich und Begriff
 
 Bestimmungen dieses Kapitels regeln die Rechtshilfe in Strafsachen von
 Behörden des Bundes und der Kantone zugunsten der Staatsanwaltschaften, Übertretungsstrafbehörden und Gerichte des Bundes und der Kantone.
-
 12
 
 Strafprozessordnung
@@ -847,6 +857,7 @@ Strafprozessordnung
 2 Für die Polizei gelten sie insoweit, als diese nach Weisungen der Staatsanwalt-
 
 schaften, Übertretungsstrafbehörden und Gerichte tätig ist.
+
 3 Die direkte Rechtshilfe zwischen den Polizeibehörden von Bund und Kantonen
 
 sowie von Kantonen unter sich ist zulässig, falls sie nicht Zwangsmassnahmen zum
@@ -854,7 +865,7 @@ Gegenstand hat, über welche einzig die Staatsanwaltschaft oder das Gericht ents
 4 Als Rechtshilfe gilt jede Massnahme, um die eine Behörde im Rahmen ihrer Zu-
 
 ständigkeit in einem hängigen Strafverfahren ersucht.
-Art. 4411
+Art. 4412
 
 Verpflichtung zur Rechtshilfe
 
@@ -869,7 +880,6 @@ Unterstützung
 
 Kantone stellen den Strafbehörden des Bundes und der anderen Kantone
 soweit erforderlich und möglich Räume für deren Amtstätigkeit und für die Unterbringung von Untersuchungsgefangenen zur Verfügung.
-
 2 Die Kantone treffen auf Gesuch der Strafbehörden des Bundes die erforderlichen
 
 Massnahmen, um die Sicherheit der Amtstätigkeit dieser Behörden zu gewährleisten.
@@ -877,14 +887,13 @@ Art. 46
 
 Direkter Geschäftsverkehr
 
-1 Die Behörden verkehren direkt miteinander12.
+1 Die Behörden verkehren direkt miteinander13.
 2 Gesuche um Rechtshilfe können in der Sprache der ersuchenden oder der ersuchten
 
 Behörde gestellt werden.
-3 Besteht Unklarheit darüber, welche Behörde zuständig ist, so richtet die ersuchen-
-
-de Behörde das Rechtshilfegesuch an die oberste Staatsanwaltschaft des ersuchten
+3 Besteht Unklarheit darüber, welche Behörde zuständig ist, so richtet die ersuchende Behörde das Rechtshilfegesuch an die oberste Staatsanwaltschaft des ersuchten
 Kantons oder des Bundes. Diese leitet es an die zuständige Stelle weiter.
+
 Art. 47
 
 Kosten
@@ -894,8 +903,8 @@ Kosten
 
 stützung im Sinne von Artikel 45.
 
-11
 12
+13
 
 Die Berichtigung der RedK der BVers vom 10. Nov. 2014, veröffentlicht am
 25. Nov. 2014 betrifft nur den französischen Text (AS 2014 4071).
@@ -912,7 +921,6 @@ Strafprozessrecht
 
 Kosten werden dem ersuchenden Kanton beziehungsweise Bund
 gemeldet, damit sie den kostenpflichtigen Parteien auferlegt werden können.
-
 4 Entschädigungspflichten aus Rechtshilfemassnahmen trägt der ersuchende Kanton
 
 oder Bund.
@@ -923,6 +931,7 @@ Konflikte
 1 Über Konflikte über die Rechtshilfe zwischen Behörden des gleichen Kantons
 
 entscheidet die Beschwerdeinstanz dieses Kantons endgültig.
+
 2 Über Konflikte zwischen Behörden des Bundes und der Kantone sowie zwischen
 
 Behörden verschiedener Kantone entscheidet das Bundesstrafgericht.
@@ -952,9 +961,11 @@ Gesuch um Zwangsmassnahmen
 1 Die ersuchende Behörde verlangt Festnahmen mit einem schriftlichen Vorführungs-
 
 befehl (Art. 208).
+
 2 Die ersuchte Behörde führt festgenommene Personen wenn möglich innert 24 Stun-
 
 den zu.
+
 3 Gesuche um andere Zwangsmassnahmen werden kurz begründet. In dringenden
 
 Fällen kann die Begründung nachgereicht werden.
@@ -965,6 +976,7 @@ Teilnahmerecht
 1 Die Parteien, ihre Rechtsbeistände und die ersuchende Behörde können an den
 
 verlangten Verfahrenshandlungen teilnehmen, soweit dieses Gesetz es vorsieht.
+
 2 Ist eine Teilnahme möglich, so gibt die ersuchte Behörde der ersuchenden Behör-
 
 de, den Parteien und ihren Rechtsbeiständen Ort und Zeit der Verfahrenshandlung
@@ -987,6 +999,7 @@ und des Bundes sind berechtigt, alle Verfahrenshandlungen im Sinne dieses Gesetz
 2 Die Staatsanwaltschaft des Kantons, in dem die Verfahrenshandlung durchgeführt
 
 werden soll, wird vorgängig benachrichtigt. In dringenden Fällen ist eine nachträgliche Benachrichtigung möglich. Für die Einholung von Auskünften und für Gesuche um Herausgabe von Akten ist keine Benachrichtigung nötig.
+
 3 Die
 
 Kosten der Verfahrenshandlungen und daraus folgende Entschädigungspflichten trägt der durchführende Bund oder Kanton; er kann sie nach Massgabe der
@@ -1018,13 +1031,11 @@ Staatsanwaltschaft zuständig.
 
 Gerichte können während des Hauptverfahrens selbst Rechtshilfegesuche
 stellen.
-
 3 Die Befugnisse der Strafvollzugsbehörden bleiben vorbehalten.
 4 Weist das Bundesrecht Aufgaben der Rechtshilfe einer richterlichen Behörde zu,
 
 so ist die Beschwerdeinstanz zuständig.
 5 Führt der Kanton, der mit einem ausländischen Rechtshilfeersuchen befasst ist,
-
 Verfahrenshandlungen in anderen Kantonen durch, so sind dafür die Bestimmungen
 über die nationale Rechtshilfe anwendbar.
 6 Die Kantone regeln das weitere Verfahren.
@@ -1086,6 +1097,7 @@ Ausstandsgesuch einer Partei
 so hat sie der Verfahrensleitung ohne Verzug ein entsprechendes Gesuch zu stellen,
 sobald sie vom Ausstandsgrund Kenntnis hat; die den Ausstand begründenden
 Tatsachen sind glaubhaft zu machen.
+
 2 Die betroffene Person nimmt zum Gesuch Stellung.
 
 Art. 59
@@ -1123,11 +1135,10 @@ das Bundesstrafgericht, wenn das gesamte Berufungsgericht betroffen ist.
 
 2 Der Entscheid ergeht schriftlich und ist zu begründen.
 3 Bis zum Entscheid übt die betroffene Person ihr Amt weiter aus.
-4 Wird
-
-das Gesuch gutgeheissen, so gehen die Verfahrenskosten zu Lasten des
+4 Wird das Gesuch gutgeheissen, so gehen die Verfahrenskosten zu Lasten des
 Bundes beziehungsweise des Kantons. Wird es abgewiesen oder war es offensichtlich verspätet oder mutwillig, so gehen die Kosten zu Lasten der gesuchstellenden
 Person.
+
 Art. 60
 
 Folgen der Verletzung von Ausstandsvorschriften
@@ -1136,14 +1147,13 @@ Folgen der Verletzung von Ausstandsvorschriften
 
 sind aufzuheben und zu wiederholen, sofern dies eine Partei innert 5 Tagen verlangt,
 nachdem sie vom Entscheid über den Ausstand Kenntnis erhalten hat.
-2 Beweise, die nicht wieder erhoben werden können, darf die Strafbehörde berück-
 
-sichtigen.
+2 Beweise, die nicht wieder erhoben werden können, darf die Strafbehörde berücksichtigen.
 3 Wird der Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt, so gelten
 
 die Bestimmungen über die Revision.
 
-7. Kapitel: Verfahrensleitung13
+7. Kapitel: Verfahrensleitung14
 Art. 61
 
 Zuständigkeit
@@ -1183,7 +1193,7 @@ Sitzungspolizeiliche Massnahmen
 
 handlungen.
 
-13
+14
 
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 
@@ -1199,6 +1209,7 @@ verwarnen. Im Wiederholungsfalle kann sie ihnen das Wort entziehen, sie aus dem
 Verhandlungsraum weisen und nötigenfalls bis zum Schluss der Verhandlung in
 polizeilichen Gewahrsam setzen lassen. Sie kann den Verhandlungsraum räumen
 lassen.
+
 3 Sie
 
 kann die Unterstützung der am Orte der Verfahrenshandlung zuständigen
@@ -1215,6 +1226,7 @@ Disziplinarmassnahmen
 
 verletzen oder verfahrensleitende Anordnungen missachten, mit Ordnungsbusse bis
 zu 1000 Franken bestrafen.
+
 2 Ordnungsbussen der Staatsanwaltschaft und der erstinstanzlichen Gerichte können
 
 innert 10 Tagen bei der Beschwerdeinstanz angefochten werden. Diese entscheidet
@@ -1226,6 +1238,7 @@ Anfechtbarkeit verfahrensleitender Anordnungen der Gerichte
 1 Verfahrensleitende Anordnungen der Gerichte können nur mit dem Endentscheid
 
 angefochten werden.
+
 2 Hat die Verfahrensleitung eines Kollegialgerichts vor der Hauptverhandlung ver-
 
 fahrensleitende Anordnungen getroffen, so kann sie das Gericht von Amtes wegen
@@ -1244,9 +1257,8 @@ Art. 67
 Verfahrenssprache
 
 1 Bund und Kantone bestimmen die Verfahrenssprachen ihrer Strafbehörden.
-2 Die Strafbehörden der Kantone führen alle Verfahrenshandlungen in ihren Verfah-
+2 Die Strafbehörden der Kantone führen alle Verfahrenshandlungen in ihren Verfahrenssprachen durch; die Verfahrensleitung kann Ausnahmen gestatten.
 
-renssprachen durch; die Verfahrensleitung kann Ausnahmen gestatten.
 Art. 68
 
 Übersetzungen
@@ -1268,16 +1280,14 @@ die protokollführende Person die fremde Sprache genügend beherrschen.
 ständlichen Sprache mindestens der wesentliche Inhalt der wichtigsten Verfahrenshandlungen mündlich oder schriftlich zur Kenntnis gebracht. Ein Anspruch auf
 vollständige Übersetzung aller Verfahrenshandlungen sowie der Akten besteht nicht.
 3 Akten, die nicht Eingaben von Parteien sind, werden soweit erforderlich schriftlich
-
 oder zuhanden des Protokolls mündlich übersetzt.
 4 Für die Übersetzung der Befragung des Opfers einer Straftat gegen die sexuelle
 
 Integrität ist eine Person gleichen Geschlechts beizuziehen, wenn das Opfer dies
 verlangt und wenn dies ohne ungebührliche Verzögerung des Verfahrens möglich
 ist.
-5 Für Übersetzerinnen und Übersetzer gelten die Bestimmungen über Sachverstän-
 
-dige (Art. 73, 105, 182–191) sinngemäss.
+5 Für Übersetzerinnen und Übersetzer gelten die Bestimmungen über Sachverständige (Art. 73, 105, 182–191) sinngemäss.
 
 2. Abschnitt: Öffentlichkeit
 Art. 69
@@ -1340,10 +1350,12 @@ grosser Andrang herrscht.
 
 Opfer und die Privatklägerschaft von höchstens drei Vertrauenspersonen begleiten
 lassen.
+
 3 Das Gericht kann Gerichtsberichterstatterinnen und Gerichtsberichterstattern und
 
 weiteren Personen, die ein berechtigtes Interesse haben, unter bestimmten Auflagen
 den Zutritt zu Verhandlungen gestatten, die nach Absatz 1 nicht öffentlich sind.
+
 4 Wurde die Öffentlichkeit ausgeschlossen, so eröffnet das Gericht das Urteil in
 
 einer öffentlichen Verhandlung oder orientiert die Öffentlichkeit bei Bedarf in
@@ -1355,6 +1367,7 @@ Bild- und Tonaufnahmen
 1 Bild- und Tonaufnahmen innerhalb des Gerichtsgebäudes sowie Aufnahmen von
 
 Verfahrenshandlungen ausserhalb des Gerichtsgebäudes sind nicht gestattet.
+
 2 Widerhandlungen können nach Artikel 64 Absatz 1 mit Ordnungsbusse bestraft
 
 werden. Unerlaubte Aufnahmen können beschlagnahmt werden.
@@ -1376,11 +1389,11 @@ Geheimhaltungspflicht
 von Strafbehörden ernannten Sachverständigen bewahren Stillschweigen hinsichtlich Tatsachen, die ihnen in Ausübung ihrer amtlichen Tätigkeit zur Kenntnis gelangt sind.
 2 Die Verfahrensleitung kann die Privatklägerschaft und andere Verfahrensbeteiligte
 
-und deren Rechtsbeistände unter Hinweis auf Artikel 292 StGB14 verpflichten, über
+und deren Rechtsbeistände unter Hinweis auf Artikel 292 StGB15 verpflichten, über
 das Verfahren und die davon betroffenen Personen Stillschweigen zu bewahren,
 wenn der Zweck des Verfahrens oder ein privates Interesse es erfordert. Die Verpflichtung ist zu befristen.
 
-14
+15
 
 20
 
@@ -1416,9 +1429,8 @@ wegen der besonderen Bedeutung eines Straffalles.
 2 Die Polizei kann ausserdem von sich aus die Öffentlichkeit über Unfälle und
 
 Straftaten ohne Nennung von Namen orientieren.
-3 Bei der Orientierung der Öffentlichkeit sind der Grundsatz der Unschuldsvermu-
 
-tung und die Persönlichkeitsrechte der Betroffenen zu beachten.
+3 Bei der Orientierung der Öffentlichkeit sind der Grundsatz der Unschuldsvermutung und die Persönlichkeitsrechte der Betroffenen zu beachten.
 4 In Fällen, in denen ein Opfer beteiligt ist, dürfen Behörden und Private ausserhalb
 
 eines öffentlichen Gerichtsverfahrens seine Identität und Informationen, die seine
@@ -1439,18 +1451,18 @@ Mitteilung an andere Behörden
 1 Befindet sich eine beschuldigte Person im Straf- oder Massnahmenvollzug, so
 
 informieren die Strafbehörden die zuständigen Vollzugsbehörden über neue Strafverfahren und die ergangenen Entscheide.
-2 Die Strafbehörden informieren die Sozial- und Vormundschaftsbehörden15 über
+2 Die Strafbehörden informieren die Sozial- und Vormundschaftsbehörden16 über
 eingeleitete Strafverfahren sowie über Strafentscheide, wenn dies zum Schutz einer
 beschuldigten oder geschädigten Person oder ihrer Angehörigen erforderlich ist.
-3 Stellen sie bei der Verfolgung von Straftaten, an denen Unmündige16 beteiligt sind,
-fest, dass weitere Massnahmen erforderlich sind, so informieren sie unverzüglich die
-Vormundschaftsbehörden17.
-3bis Die Verfahrensleitung informiert den Führungsstab der Armee über hängige
-Strafverfahren gegen Angehörige der Armee oder Stellungspflichtige, wenn ernstzu15
+3 Stellen sie bei der Verfolgung von Straftaten, an denen Unmündige17 beteiligt sind,
 
-16
+fest, dass weitere Massnahmen erforderlich sind, so informieren sie unverzüglich die
+Vormundschaftsbehörden18.
+3bis Die Verfahrensleitung informiert die Gruppe Verteidigung über hängige Strafverfahren gegen Angehörige der Armee oder Stellungspflichtige, wenn ernstzuneh16
 
 17
+
+18
 
 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und
 Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindes- und/oder Erwachsenenschutzbehörden.
@@ -1465,11 +1477,9 @@ Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindes- und/oder Erwachsenenschutzbeh
 
 Strafprozessrecht
 
-nehmende Anzeichen oder Hinweise bestehen, dass diese sich selbst oder Dritte mit
-einer Feuerwaffe gefährden könnten.18
-4 Bund und Kantone können die Strafbehörden zu weiteren Mitteilungen an Behör-
-
-den verpflichten oder berechtigen.
+mende Anzeichen oder Hinweise bestehen, dass diese sich selbst oder Dritte mit
+einer Feuerwaffe gefährden könnten.19
+4 Bund und Kantone können die Strafbehörden zu weiteren Mitteilungen an Behörden verpflichten oder berechtigen.
 
 4. Abschnitt: Protokolle
 Art. 76
@@ -1480,9 +1490,11 @@ Allgemeine Bestimmungen
 
 anderen Verfahrenshandlungen, die nicht schriftlich durchgeführt werden, werden
 protokolliert.
+
 2 Die protokollführende Person, die Verfahrensleitung und die allenfalls zur Über-
 
 setzung beigezogene Person bestätigen die Richtigkeit des Protokolls.
+
 3 Die
 
 Verfahrensleitung ist dafür verantwortlich, dass die Verfahrenshandlungen
@@ -1499,7 +1511,7 @@ Verfahrensprotokolle
 Die Verfahrensprotokolle halten alle wesentlichen Verfahrenshandlungen fest und
 geben namentlich Auskunft über:
 
-18
+19
 
 22
 
@@ -1537,8 +1549,10 @@ h.
 
 die Entscheide und deren Begründung, soweit diese den Akten nicht in separater Ausfertigung beigelegt werden.
 
-Eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
-(AS 2016 1831; BBl 2014 303).
+Eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2015 über Verbesserungen beim
+Informationsaustausch zwischen Behörden im Umgang mit Waffen (AS 2016 1831;
+BBl 2014 303). Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 
 Strafprozessordnung
 
@@ -1551,29 +1565,28 @@ Einvernahmeprotokolle
 1 Die Aussagen der Parteien, Zeuginnen, Zeugen, Auskunftspersonen und Sachver-
 
 ständigen werden laufend protokolliert.
-2 Die Protokollierung erfolgt in der Verfahrenssprache, doch sind wesentliche Aus-
 
-sagen soweit möglich in der Sprache zu protokollieren, in der die einvernommene
+2 Die Protokollierung erfolgt in der Verfahrenssprache, doch sind wesentliche Aussagen soweit möglich in der Sprache zu protokollieren, in der die einvernommene
 Person ausgesagt hat.
 3 Entscheidende Fragen und Antworten werden wörtlich protokolliert.
 4 Die Verfahrensleitung kann der einvernommenen Person gestatten, ihre Aussagen
-
 selbst zu diktieren.
 5 Nach Abschluss der Einvernahme wird der einvernommenen Person das Protokoll
-
 vorgelesen oder ihr zum Lesen vorgelegt. Sie hat das Protokoll nach Kenntnisnahme
 zu unterzeichnen und jede Seite zu visieren. Lehnt sie es ab, das Protokoll durchzulesen oder zu unterzeichnen, so werden die Weigerung und die dafür angegebenen
 Gründe im Protokoll vermerkt.
-5bis Wird die Einvernahme im Hauptverfahren mit technischen Hilfsmitteln aufgezeichnet, so kann das Gericht darauf verzichten, der einvernommenen Person das
+5bis Wird die Einvernahme im Hauptverfahren mit technischen Hilfsmitteln aufge-
+
+zeichnet, so kann das Gericht darauf verzichten, der einvernommenen Person das
 Protokoll vorzulesen oder zum Lesen vorzulegen und von dieser unterzeichnen zu
-lassen. Die Aufzeichnungen werden zu den Akten genommen.19
+lassen. Die Aufzeichnungen werden zu den Akten genommen.20
 6 Bei Einvernahmen mittels Videokonferenz ersetzt die mündliche Erklärung der
 
 einvernommenen Person, sie habe das Protokoll zur Kenntnis genommen, die Unterzeichnung und Visierung. Die Erklärung wird im Protokoll vermerkt.
 7 Sind handschriftlich erstellte Protokolle nicht gut lesbar oder wurden die Aussagen
-
 stenografisch aufgezeichnet, so werden sie unverzüglich in Reinschrift übertragen.
-Die Notizen werden bis zum Abschluss des Verfahrens aufbewahrt.20
+Die Notizen werden bis zum Abschluss des Verfahrens aufbewahrt.21
+
 Art. 79
 
 Berichtigung
@@ -1581,6 +1594,7 @@ Berichtigung
 1 Offenkundige Versehen berichtigt die Verfahrensleitung zusammen mit der proto-
 
 kollführenden Person; sie informiert darüber anschliessend die Parteien.
+
 2 Über Gesuche um Protokollberichtigung entscheidet die Verfahrensleitung.
 3 Berichtigungen,
 
@@ -1588,8 +1602,8 @@ kollführenden Person; sie informiert darüber anschliessend die Parteien.
 protokollführenden Person und der Verfahrensleitung beglaubigt. Inhaltliche Änderungen werden so ausgeführt, dass die ursprüngliche Protokollierung erkennbar
 bleibt.
 
-19
 20
+21
 
 Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
 Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
@@ -1614,10 +1628,10 @@ in Form eines Urteils. Die anderen Entscheide ergehen, wenn sie von einer Kollek
 
 rensleitung sowie der protokollführenden Person unterzeichnet und den Parteien
 zugestellt.
-3 Einfache verfahrensleitende Beschlüsse und Verfügungen brauchen weder beson-
 
-ders ausgefertigt noch begründet zu werden; sie werden im Protokoll vermerkt und
+3 Einfache verfahrensleitende Beschlüsse und Verfügungen brauchen weder besonders ausgefertigt noch begründet zu werden; sie werden im Protokoll vermerkt und
 den Parteien in geeigneter Weise eröffnet.
+
 Art. 81
 
 Inhalt der Endentscheide
@@ -1716,7 +1730,7 @@ das Urteil mündlich begründet; und
 b.
 
 nicht eine Freiheitsstrafe von mehr als zwei Jahren, eine Verwahrung nach
-Artikel 64 StGB21, eine Behandlung nach Artikel 59 Absatz 3 StGB oder,
+Artikel 64 StGB22, eine Behandlung nach Artikel 59 Absatz 3 StGB oder,
 bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen Freiheitsentzug von mehr als zwei Jahren ausspricht.
 
 2 Das Gericht stellt den Parteien nachträglich ein begründetes Urteil zu, wenn:
@@ -1746,13 +1760,16 @@ Erläuterung und Berichtigung von Entscheiden
 oder steht es mit der Begründung im Widerspruch, so nimmt die Strafbehörde, die
 den Entscheid gefällt hat, auf Gesuch einer Partei oder von Amtes wegen eine Erläuterung oder Berichtigung des Entscheids vor.
 2 Das Gesuch ist schriftlich einzureichen; die beanstandeten Stellen beziehungsweise
+
 die gewünschten Änderungen sind anzugeben.
+
 3 Die Strafbehörde gibt den anderen Parteien Gelegenheit, sich zum Gesuch zu
 
 äussern.
+
 4 Der erläuterte oder berichtigte Entscheid wird den Parteien eröffnet.
 
-21
+22
 
 SR 311.0
 
@@ -1770,9 +1787,11 @@ Eröffnung der Entscheide
 1 Ist das Verfahren öffentlich, so eröffnet das Gericht das Urteil im Anschluss an die
 
 Urteilsberatung mündlich und begründet es kurz.
+
 2 Das Gericht händigt den Parteien am Ende der Hauptverhandlung das Urteilsdispo-
 
 sitiv aus oder stellt es ihnen innert 5 Tagen zu.
+
 3 Kann das Gericht das Urteil nicht sofort fällen, so holt es dies so bald als möglich
 
 nach und eröffnet das Urteil in einer neu angesetzten Hauptverhandlung. Verzichten
@@ -1782,9 +1801,7 @@ das Gericht das Dispositiv sofort nach der Urteilsfällung zu.
 
 weise 90 Tagen, der beschuldigten Person und der Staatsanwaltschaft das vollständige begründete Urteil zu, den übrigen Parteien nur jene Teile des Urteils, in denen
 ihre Anträge behandelt werden.
-5 Die Strafbehörde eröffnet einfache verfahrensleitende Beschlüsse oder Verfügun-
-
-gen den Parteien schriftlich oder mündlich.
+5 Die Strafbehörde eröffnet einfache verfahrensleitende Beschlüsse oder Verfügungen den Parteien schriftlich oder mündlich.
 6 Entscheide
 
 sind nach den Bestimmungen des eidgenössischen und kantonalen
@@ -1796,15 +1813,18 @@ Form der Mitteilungen und der Zustellung
 1 Die Strafbehörden bedienen sich für ihre Mitteilungen der Schriftform, soweit
 
 dieses Gesetz nichts Abweichendes bestimmt.
+
 2 Die Zustellung erfolgt durch eingeschriebene Postsendung oder auf andere Weise
 
 gegen Empfangsbestätigung, insbesondere durch die Polizei.
+
 3 Sie ist erfolgt, wenn die Sendung von der Adressatin oder dem Adressaten oder
 
 von einer angestellten oder im gleichen Haushalt lebenden, mindestens 16 Jahre
 alten Person entgegengenommen wurde. Vorbehalten bleiben Anweisungen der
 Strafbehörden, eine Mitteilung der Adressatin oder dem Adressaten persönlich
 zuzustellen.
+
 4 Sie gilt zudem als erfolgt:
 
 26
@@ -1822,7 +1842,7 @@ festgehalten wird: am Tag der Weigerung.
 
 Strafprozessordnung
 
-Art. 8622
+Art. 8623
 
 312.0
 
@@ -1831,7 +1851,7 @@ Elektronische Zustellung
 1 Mit dem Einverständnis der betroffenen Person können Mitteilungen elektronisch
 
 zugestellt werden. Sie sind mit einer elektronischen Signatur gemäss Bundesgesetz
-vom 18. März 201623 über die elektronische Signatur zu versehen.
+vom 18. März 201624 über die elektronische Signatur zu versehen.
 2 Der Bundesrat regelt:
 
 a.
@@ -1860,13 +1880,10 @@ gewöhnlichen Aufenthaltsort oder an ihren Sitz zuzustellen.
 2 Parteien und Rechtsbeistände mit Wohnsitz, gewöhnlichem Aufenthaltsort oder
 
 Sitz im Ausland haben in der Schweiz ein Zustellungsdomizil zu bezeichnen; vorbehalten bleiben staatsvertragliche Vereinbarungen, wonach Mitteilungen direkt zugestellt werden können.
-3 Mitteilungen an Parteien, die einen Rechtsbeistand bestellt haben, werden rechts-
-
-gültig an diesen zugestellt.
-4 Hat eine Partei persönlich zu einer Verhandlung zu erscheinen oder Verfahrens-
-
-handlungen selbst vorzunehmen, so wird ihr die Mitteilung direkt zugestellt. Dem
+3 Mitteilungen an Parteien, die einen Rechtsbeistand bestellt haben, werden rechtsgültig an diesen zugestellt.
+4 Hat eine Partei persönlich zu einer Verhandlung zu erscheinen oder Verfahrenshandlungen selbst vorzunehmen, so wird ihr die Mitteilung direkt zugestellt. Dem
 Rechtsbeistand wird eine Kopie zugestellt.
+
 Art. 88
 
 Öffentliche Bekanntmachung
@@ -1889,8 +1906,8 @@ eine Partei oder ihr Rechtsbeistand mit Wohnsitz, gewöhnlichem Aufenthaltsort o
 
 2 Die Zustellung gilt am Tag der Veröffentlichung als erfolgt.
 
-22
 23
+24
 
 Fassung gemäss Anhang Ziff. II 7 des BG vom 18. März 2016 über die elektronische
 Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
@@ -1922,11 +1939,13 @@ Beginn und Berechnung der Fristen
 1 Fristen, die durch eine Mitteilung oder den Eintritt eines Ereignisses ausgelöst
 
 werden, beginnen am folgenden Tag zu laufen.
+
 2 Fällt der letzte Tag der Frist auf einen Samstag, einen Sonntag oder einen vom
 
 Bundesrecht oder vom kantonalen Recht anerkannten Feiertag, so endet sie am
 nächstfolgenden Werktag. Massgebend ist das Recht des Kantons, in dem die Partei
-oder ihr Rechtsbeistand den Wohnsitz oder den Sitz hat.24
+oder ihr Rechtsbeistand den Wohnsitz oder den Sitz hat.25
+
 Art. 91
 
 Einhaltung von Fristen
@@ -1940,18 +1959,18 @@ ben oder zu deren Handen der Schweizerischen Post, einer schweizerischen diploma
 der Anstaltsleitung übergeben werden.
 3 Bei elektronischer Einreichung ist für die Wahrung einer Frist der Zeitpunkt mass-
 
-gebend, in dem die Quittung ausgestellt wird, die bestätigt, dass alle Schritte abgeschlossen sind, die auf der Seite der Partei für die Übermittlung notwendig sind.25
+gebend, in dem die Quittung ausgestellt wird, die bestätigt, dass alle Schritte abgeschlossen sind, die auf der Seite der Partei für die Übermittlung notwendig sind.26
+
 4 Die Frist gilt auch dann als gewahrt, wenn die Eingabe spätestens am letzten Tag
 
 der Frist bei einer nicht zuständigen schweizerischen Behörde eingeht. Diese leitet
 die Eingabe unverzüglich an die zuständige Strafbehörde weiter.
 5 Die Frist für eine Zahlung an eine Strafbehörde ist gewahrt, wenn der Betrag
-
 spätestens am letzten Tag der Frist zugunsten der Strafbehörde der Schweizerischen
 Post übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden ist.
 
-24
 25
+26
 
 28
 
@@ -1989,6 +2008,7 @@ begründet bei der Behörde zu stellen, bei welcher die versäumte Verfahrenshan
 3 Das Gesuch hat nur aufschiebende Wirkung, wenn die zuständige Behörde sie
 
 erteilt.
+
 4 Über das Gesuch entscheidet die Strafbehörde in einem schriftlichen Verfahren.
 5 Die Absätze 1–4 gelten sinngemäss bei versäumten Terminen. Wird die Wieder-
 
@@ -2003,6 +2023,7 @@ Beschaffung von Personendaten
 1 Personendaten sind bei der betroffenen Person oder für diese erkennbar zu beschaf-
 
 fen, wenn dadurch das Verfahren nicht gefährdet oder unverhältnismässig aufwendig wird.
+
 2 War die Beschaffung von Personendaten für die betroffene Person nicht erkennbar,
 
 so ist diese umgehend darüber zu informieren. Die Information kann zum Schutze
@@ -2027,16 +2048,16 @@ Strafprozessrecht
 
 a.
 
-die Artikel 11, 13, 14 und 20 des Bundesgesetzes vom 21. März 199726 über
+die Artikel 11, 13, 14 und 20 des Bundesgesetzes vom 21. März 199727 über
 Massnahmen zur Wahrung der inneren Sicherheit;
 
 b.
 
-die Vorschriften des Bundesgesetzes vom 13. Juni 200827 über die polizeilichen Informationssysteme des Bundes;
+die Vorschriften des Bundesgesetzes vom 13. Juni 200828 über die polizeilichen Informationssysteme des Bundes;
 
 c.
 
-die Vorschriften des Bundesgesetzes vom 7. Oktober 199428 über kriminalpolizeiliche Zentralstellen des Bundes.29
+die Vorschriften des Bundesgesetzes vom 7. Oktober 199429 über kriminalpolizeiliche Zentralstellen des Bundes.30
 
 Art. 97
 
@@ -2051,6 +2072,7 @@ Berichtigung von Daten
 1 Erweisen sich Personendaten als unrichtig, so berichtigen die zuständigen Straf-
 
 behörden sie unverzüglich.
+
 2 Sie benachrichtigen unverzüglich die Behörden, denen sie unrichtige Daten mit-
 
 geteilt haben, über die Berichtigung.
@@ -2066,18 +2088,19 @@ von Bund und Kantonen.
 2 Die Dauer der Aufbewahrung von Personendaten nach Abschluss eines Verfahrens
 
 bestimmt sich nach Artikel 103.
-3 Vorbehalten bleiben die Vorschriften des Bundesgesetzes vom 7. Oktober 199430
+
+3 Vorbehalten bleiben die Vorschriften des Bundesgesetzes vom 7. Oktober 199431
 
 über kriminalpolizeiliche Zentralstellen des Bundes, des Bundesgesetzes vom 13. Juni
-200831 über die polizeilichen Informationssysteme des Bundes sowie die Bestimmungen dieses Gesetzes über erkennungsdienstliche Unterlagen und DNA-Profile.32
+200832 über die polizeilichen Informationssysteme des Bundes sowie die Bestimmungen dieses Gesetzes über erkennungsdienstliche Unterlagen und DNA-Profile.33
 
-26
 27
 28
 29
 30
 31
 32
+33
 
 30
 
@@ -2127,10 +2150,11 @@ Person und der Erhebung der übrigen wichtigsten Beweise durch die Staatsanwalts
 
 hängiger Zivil-, Straf- oder Verwaltungsverfahren benötigen und der Einsichtnahme
 keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-3 Dritte können die Akten einsehen, wenn sie dafür ein wissenschaftliches oder ein
 
+3 Dritte können die Akten einsehen, wenn sie dafür ein wissenschaftliches oder ein
 anderes schützenswertes Interesse geltend machen und der Einsichtnahme keine
 überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
 Art. 102
 
 Vorgehen bei Begehren um Akteneinsicht
@@ -2139,7 +2163,6 @@ Vorgehen bei Begehren um Akteneinsicht
 
 lichen Massnahmen, um Missbräuche und Verzögerungen zu verhindern und berechtigte Geheimhaltungsinteressen zu schützen.
 2 Die Akten sind am Sitz der betreffenden Strafbehörde oder rechtshilfeweise bei
-
 einer andern Strafbehörde einzusehen. Anderen Behörden sowie den Rechtsbeiständen der Parteien werden sie in der Regel zugestellt.
 3 Wer zur Einsicht berechtigt ist, kann gegen Entrichtung einer Gebühr die Anfer-
 
@@ -2226,10 +2249,10 @@ Prozessfähigkeit
 1 Die Partei kann Verfahrenshandlungen nur gültig vornehmen, wenn sie handlungs-
 
 fähig ist.
-2 Eine handlungsunfähige Person wird durch ihre gesetzliche Vertretung vertreten.
-3 Eine urteilsfähige handlungsunfähige Person kann neben ihrer gesetzlichen Vertre-
 
-tung jene Verfahrensrechte ausüben, die höchstpersönlicher Natur sind.
+2 Eine handlungsunfähige Person wird durch ihre gesetzliche Vertretung vertreten.
+3 Eine urteilsfähige handlungsunfähige Person kann neben ihrer gesetzlichen Vertretung jene Verfahrensrechte ausüben, die höchstpersönlicher Natur sind.
+
 Art. 107
 
 Anspruch auf rechtliches Gehör
@@ -2248,11 +2271,11 @@ b.
 
 an Verfahrenshandlungen teilzunehmen;
 
-Strafprozessordnung
-
 c.
 
 einen Rechtsbeistand beizuziehen;
+
+Strafprozessordnung
 
 d.
 
@@ -2280,9 +2303,7 @@ b.
 
 dies für die Sicherheit von Personen oder zur Wahrung öffentlicher oder privater Geheimhaltungsinteressen erforderlich ist.
 
-2 Einschränkungen gegenüber Rechtsbeiständen sind nur zulässig, wenn der Rechts-
-
-beistand selbst Anlass für die Beschränkung gibt.
+2 Einschränkungen gegenüber Rechtsbeiständen sind nur zulässig, wenn der Rechtsbeistand selbst Anlass für die Beschränkung gibt.
 3 Die Einschränkungen sind zu befristen oder auf einzelne Verfahrenshandlungen zu
 
 begrenzen.
@@ -2291,7 +2312,6 @@ begrenzen.
 scheide nur so weit auf Akten, die einer Partei nicht eröffnet worden sind, stützen,
 als ihr von deren wesentlichem Inhalt Kenntnis gegeben wurde.
 5 Ist der Grund für die Einschränkung weggefallen, so ist das rechtliche Gehör in
-
 geeigneter Form nachträglich zu gewähren.
 
 2. Abschnitt: Verfahrenshandlungen der Parteien
@@ -2302,9 +2322,8 @@ Eingaben
 1 Die Parteien können der Verfahrensleitung jederzeit Eingaben machen; vorbehal-
 
 ten bleiben besondere Bestimmungen dieses Gesetzes.
-2 Die Verfahrensleitung prüft die Eingaben und gibt den anderen Parteien Gelegen-
+2 Die Verfahrensleitung prüft die Eingaben und gibt den anderen Parteien Gelegenheit zur Stellungnahme.
 
-heit zur Stellungnahme.
 Art. 110
 
 Form
@@ -2313,21 +2332,14 @@ Form
 
 können schriftlich eingereicht oder mündlich zu Protokoll gegeben
 werden. Schriftliche Eingaben sind zu datieren und zu unterzeichnen.
-
-2 Bei elektronischer Einreichung muss die Eingabe mit einer qualifizierten elektro-
-
-nischen Signatur gemäss Bundesgesetz vom 18. März 201633 über die elektronische
+2 Bei elektronischer Einreichung muss die Eingabe mit einer qualifizierten elektronischen Signatur gemäss Bundesgesetz vom 18. März 201634 über die elektronische
 Signatur versehen werden. Der Bundesrat regelt:
-
-33
 
 a.
 
+34
+
 das Format der Eingabe und ihrer Beilagen;
-
-b.
-
-die Art und Weise der Übermittlung;
 
 SR 943.03
 
@@ -2337,18 +2349,20 @@ SR 943.03
 
 Strafprozessrecht
 
+b.
+
+die Art und Weise der Übermittlung;
+
 c.
 
-die Voraussetzungen, unter denen bei technischen Problemen die Nachreichung von Dokumenten auf Papier verlangt werden kann.34
+die Voraussetzungen, unter denen bei technischen Problemen die Nachreichung von Dokumenten auf Papier verlangt werden kann.35
 
 3 Im
 
 Übrigen sind Verfahrenshandlungen an keine Formvorschriften gebunden,
 soweit dieses Gesetz nichts Abweichendes bestimmt.
 
-4 Die
-
-Verfahrensleitung kann unleserliche, unverständliche, ungebührliche oder
+4 Die Verfahrensleitung kann unleserliche, unverständliche, ungebührliche oder
 weitschweifige Eingaben zurückweisen; sie setzt eine Frist zur Überarbeitung und
 weist darauf hin, dass die Eingabe, falls sie nicht überarbeitet wird, unbeachtet
 bleibt.
@@ -2361,10 +2375,11 @@ Begriff
 1 Als beschuldigte Person gilt die Person, die in einer Strafanzeige, einem Straf-
 
 antrag oder von einer Strafbehörde in einer Verfahrenshandlung einer Straftat verdächtigt, beschuldigt oder angeklagt wird.
+
 2 Die Rechte und die Pflichten einer beschuldigten Person gelten auch für Personen,
+
 deren Verfahren nach einer Einstellung oder einem Urteil im Sinne des Artikels 323
 oder der Artikel 410–415 wiederaufgenommen werden soll.
-
 Art. 112
 
 Strafverfahren gegen Unternehmen
@@ -2372,8 +2387,8 @@ Strafverfahren gegen Unternehmen
 1 In einem Strafverfahren gegen ein Unternehmen wird dieses von einer einzigen
 
 Person vertreten, die uneingeschränkt zur Vertretung des Unternehmens in zivilrechtlichen Angelegenheiten befugt ist.
-2 Bestellt das Unternehmen nicht innert angemessener Frist eine solche Vertretung,
 
+2 Bestellt das Unternehmen nicht innert angemessener Frist eine solche Vertretung,
 so bestimmt die Verfahrensleitung, wer von den zur zivilrechtlichen Vertretung
 befugten Personen das Unternehmen im Strafverfahren vertritt.
 3 Wird gegen die Person, die das Unternehmen im Strafverfahren vertritt, wegen des
@@ -2388,7 +2403,7 @@ wegen des gleichen oder eines damit zusammenhängenden Sachverhalts
 sowohl ein Verfahren gegen eine natürliche Person wie auch ein Verfahren gegen
 ein Unternehmen geführt, so können die Verfahren vereinigt werden.
 
-34
+35
 
 34
 
@@ -2422,9 +2437,7 @@ Lage ist, der Verhandlung zu folgen.
 
 vorübergehender Verhandlungsunfähigkeit werden die unaufschiebbaren
 Verfahrenshandlungen in Anwesenheit der Verteidigung durchgeführt.
-
 3 Dauert die Verhandlungsunfähigkeit fort, so wird das Strafverfahren sistiert oder
-
 eingestellt. Die besonderen Bestimmungen für Verfahren gegen eine schuldunfähige
 beschuldigte Person bleiben vorbehalten.
 
@@ -2434,6 +2447,7 @@ Art. 115
 1 Als geschädigte Person gilt die Person, die durch die Straftat in ihren Rechten
 
 unmittelbar verletzt worden ist.
+
 2 Die zur Stellung eines Strafantrags berechtigte Person gilt in jedem Fall als ge-
 
 schädigte Person.
@@ -2516,10 +2530,12 @@ Begriff und Voraussetzungen
 1 Als Privatklägerschaft gilt die geschädigte Person, die ausdrücklich erklärt, sich
 
 am Strafverfahren als Straf- oder Zivilklägerin oder -kläger zu beteiligen.
+
 2 Der Strafantrag ist dieser Erklärung gleichgestellt.
 3 Die Erklärung ist gegenüber einer Strafverfolgungsbehörde spätestens bis zum
 
 Abschluss des Vorverfahrens abzugeben.
+
 4 Hat die geschädigte Person von sich aus keine Erklärung abgegeben, so weist sie
 
 die Staatsanwaltschaft nach Eröffnung des Vorverfahrens auf diese Möglichkeit hin.
@@ -2530,6 +2546,7 @@ Form und Inhalt der Erklärung
 1 Die geschädigte Person kann die Erklärung schriftlich oder mündlich zu Protokoll
 
 abgeben.
+
 2 In der Erklärung kann die geschädigte Person kumulativ oder alternativ:
 
 36
@@ -2555,7 +2572,6 @@ Verzicht und Rückzug
 
 geschädigte Person kann jederzeit schriftlich oder mündlich zu Protokoll
 erklären, sie verzichte auf die ihr zustehenden Rechte. Der Verzicht ist endgültig.
-
 2 Wird der Verzicht nicht ausdrücklich eingeschränkt, so umfasst er die Straf- und
 
 die Zivilklage.
@@ -2566,9 +2582,8 @@ Rechtsnachfolge
 1 Stirbt die geschädigte Person, ohne auf ihre Verfahrensrechte als Privatkläger-
 
 schaft verzichtet zu haben, so gehen ihre Rechte auf die Angehörigen im Sinne von
-Artikel 110 Absatz 1 StGB35 in der Reihenfolge der Erbberechtigung über.
+Artikel 110 Absatz 1 StGB36 in der Reihenfolge der Erbberechtigung über.
 2 Wer von Gesetzes wegen in die Ansprüche der geschädigten Person eingetreten ist,
-
 ist nur zur Zivilklage berechtigt und hat nur jene Verfahrensrechte, die sich unmittelbar auf die Durchsetzung der Zivilklage beziehen.
 
 4. Abschnitt: Zivilklage
@@ -2579,11 +2594,12 @@ Allgemeine Bestimmungen
 1 Die geschädigte Person kann zivilrechtliche Ansprüche aus der Straftat als Privat-
 
 klägerschaft adhäsionsweise im Strafverfahren geltend machen.
+
 2 Das gleiche Recht steht auch den Angehörigen des Opfers zu, soweit sie gegenüber
 
 der beschuldigten Person eigene Zivilansprüche geltend machen.
-3 Die Zivilklage wird mit der Erklärung nach Artikel 119 Absatz 2 Buchstabe b
 
+3 Die Zivilklage wird mit der Erklärung nach Artikel 119 Absatz 2 Buchstabe b
 rechtshängig.
 4 Zieht die Privatklägerschaft ihre Zivilklage vor Abschluss der erstinstanzlichen
 
@@ -2604,12 +2620,8 @@ Zuständigkeit und Verfahren
 1 Das mit der Strafsache befasste Gericht beurteilt den Zivilanspruch ungeachtet des
 
 Streitwertes.
-2 Der
 
-beschuldigten Person wird spätestens im erstinstanzlichen Hauptverfahren
-Gelegenheit gegeben, sich zur Zivilklage zu äussern.
-
-35
+36
 
 SR 311.0
 
@@ -2619,9 +2631,13 @@ SR 311.0
 
 Strafprozessrecht
 
-3 Anerkennt sie die Zivilklage, so wird dies im Protokoll und im verfahrenserledi-
+2 Der
 
-genden Entscheid festgehalten.
+beschuldigten Person wird spätestens im erstinstanzlichen Hauptverfahren
+Gelegenheit gegeben, sich zur Zivilklage zu äussern.
+
+3 Anerkennt sie die Zivilklage, so wird dies im Protokoll und im verfahrenserledigenden Entscheid festgehalten.
+
 Art. 125
 
 Sicherheit für die Ansprüche gegenüber der Privatklägerschaft
@@ -2645,9 +2661,11 @@ aus anderen Gründen eine erhebliche Gefährdung oder Vereitelung des Anspruchs 
 2 Die Verfahrensleitung des Gerichts entscheidet über den Antrag endgültig. Sie
 
 bestimmt die Höhe der Sicherheit und setzt eine Frist zur Leistung.
+
 3 Die Sicherheit kann in bar oder durch Garantie einer in der Schweiz niedergelasse-
 
 nen Bank oder Versicherung geleistet werden.
+
 4 Sie kann nachträglich erhöht, herabgesetzt oder aufgehoben werden.
 
 Art. 126
@@ -2692,10 +2710,8 @@ spruchreif ist.
 dig, so kann das Gericht die Zivilklage nur dem Grundsatz nach entscheiden und sie
 im Übrigen auf den Zivilweg verweisen. Ansprüche von geringer Höhe beurteilt das
 Gericht nach Möglichkeit selbst.
-4 In Fällen, in denen Opfer beteiligt sind, kann das Gericht vorerst nur den Schuld-
 
-und Strafpunkt beurteilen; anschliessend beurteilt die Verfahrensleitung als Einzelgericht nach einer weiteren Parteiverhandlung die Zivilklage, ungeachtet des
-Streitwerts.
+4 In Fällen, in denen Opfer beteiligt sind, kann das Gericht vorerst nur den Schuldund Strafpunkt beurteilen; anschliessend beurteilt die Verfahrensleitung als Ein-
 
 38
 
@@ -2703,14 +2719,14 @@ Strafprozessordnung
 
 312.0
 
+zelgericht nach einer weiteren Parteiverhandlung die Zivilklage, ungeachtet des
+Streitwerts.
+
 4. Kapitel: Rechtsbeistand
 1. Abschnitt: Grundsätze
 Art. 127
-1 Die beschuldigte Person, die Privatklägerschaft und die anderen Verfahrensbetei-
-
-ligten können zur Wahrung ihrer Interessen einen Rechtsbeistand bestellen.
+1 Die beschuldigte Person, die Privatklägerschaft und die anderen Verfahrensbeteiligten können zur Wahrung ihrer Interessen einen Rechtsbeistand bestellen.
 2 Die Parteien können zwei oder mehrere Personen als Rechtsbeistand beiziehen,
-
 soweit dadurch das Verfahren nicht ungebührlich verzögert wird. In diesem Fall
 haben sie eine von ihnen als Hauptvertreterin oder Hauptvertreter zu bezeichnen, die
 oder der zu den Vertretungshandlungen vor den Strafbehörden befugt ist und deren
@@ -2719,14 +2735,11 @@ oder dessen Domizil als einzige Zustelladresse gilt.
 
 Rechtsbeistand kann in den Schranken von Gesetz und Standesregeln im
 gleichen Verfahren die Interessen mehrerer Verfahrensbeteiligter wahren.
-
 4 Die Parteien können jede handlungsfähige, gut beleumundete und vertrauenswür-
 
 dige Person als Rechtsbeistand bestellen; vorbehalten bleiben die Beschränkungen
 des Anwaltsrechts.
-5 Die Verteidigung der beschuldigten Person ist Anwältinnen und Anwälten vorbe-
-
-halten, die nach dem Anwaltsgesetz vom 23. Juni 200036 berechtigt sind, Parteien
+5 Die Verteidigung der beschuldigten Person ist Anwältinnen und Anwälten vorbehalten, die nach dem Anwaltsgesetz vom 23. Juni 200037 berechtigt sind, Parteien
 vor Gerichtsbehörden zu vertreten; vorbehalten bleiben abweichende Bestimmungen
 der Kantone für die Verteidigung im Übertretungsstrafverfahren.
 
@@ -2747,12 +2760,11 @@ beschuldigte Person ist berechtigt, in jedem Strafverfahren und auf jeder
 Verfahrensstufe einen Rechtsbeistand im Sinne von Artikel 127 Absatz 5 mit ihrer
 Verteidigung zu betrauen (Wahlverteidigung) oder, unter Vorbehalt von Artikel 130,
 sich selber zu verteidigen.
-
 2 Die Ausübung der Wahlverteidigung setzt eine schriftliche Vollmacht oder eine
 
 protokollierte Erklärung der beschuldigten Person voraus.
 
-36
+37
 
 SR 935.61
 
@@ -2772,7 +2784,7 @@ a.
 die Untersuchungshaft einschliesslich einer vorläufigen Festnahme mehr als
 10 Tage gedauert hat;
 
-b.37 ihr eine Freiheitsstrafe von mehr als einem Jahr, eine freiheitsentziehende
+b.38 ihr eine Freiheitsstrafe von mehr als einem Jahr, eine freiheitsentziehende
 Massnahme oder eine Landesverweisung droht;
 c.
 
@@ -2796,7 +2808,6 @@ Sicherstellung der notwendigen Verteidigung
 
 ein Fall notwendiger Verteidigung vor, so achtet die Verfahrensleitung
 darauf, dass unverzüglich eine Verteidigung bestellt wird.
-
 2 Sind die Voraussetzungen notwendiger Verteidigung bei Einleitung des Vorverfah-
 
 rens erfüllt, so ist die Verteidigung nach der ersten Einvernahme durch die Staatsanwaltschaft, jedenfalls aber vor Eröffnung der Untersuchung, sicherzustellen.
@@ -2822,11 +2833,9 @@ b.
 die beschuldigte Person nicht über die erforderlichen Mittel verfügt und die
 Verteidigung zur Wahrung ihrer Interessen geboten ist.
 
-2 Zur Wahrung der Interessen der beschuldigten Person ist die Verteidigung nament-
+2 Zur Wahrung der Interessen der beschuldigten Person ist die Verteidigung namentlich geboten, wenn es sich nicht um einen Bagatellfall handelt und der Straffall
 
-lich geboten, wenn es sich nicht um einen Bagatellfall handelt und der Straffall
-
-37
+38
 
 40
 
@@ -2840,8 +2849,9 @@ Strafprozessordnung
 
 in tatsächlicher oder rechtlicher Hinsicht Schwierigkeiten bietet, denen die beschuldigte Person allein nicht gewachsen wäre.
 3 Ein Bagatellfall liegt jedenfalls dann nicht mehr vor, wenn eine Freiheitsstrafe von
-mehr als 4 Monaten, eine Geldstrafe von mehr als 120 Tagessätzen oder gemeinnützige Arbeit von mehr als 480 Stunden zu erwarten ist.
 
+mehr als 4 Monaten oder eine Geldstrafe von mehr als 120 Tagessätzen zu erwarten
+ist.39
 Art. 133
 
 Bestellung der amtlichen Verteidigung
@@ -2871,9 +2881,11 @@ Entschädigung der amtlichen Verteidigung
 1 Die amtliche Verteidigung wird nach dem Anwaltstarif des Bundes oder desjeni-
 
 gen Kantons entschädigt, in dem das Strafverfahren geführt wurde.
+
 2 Die Staatsanwaltschaft oder das urteilende Gericht legen die Entschädigung am
 
 Ende des Verfahrens fest.
+
 3 Gegen den Entschädigungsentscheid kann die amtliche Verteidigung Beschwerde
 
 führen:
@@ -2888,8 +2900,8 @@ wenn der Entscheid von der Beschwerdeinstanz oder dem Berufungsgericht
 des Kantons gefällt wurde: beim Bundesstrafgericht.
 
 4 Wird die beschuldigte Person zu den Verfahrenskosten verurteilt, so ist sie, sobald
-es ihre wirtschaftlichen Verhältnisse erlauben, verpflichtet:
 
+es ihre wirtschaftlichen Verhältnisse erlauben, verpflichtet:
 a.
 
 dem Bund oder dem Kanton die Entschädigung zurückzuzahlen;
@@ -2902,6 +2914,9 @@ dem vollen Honorar zu erstatten.
 5 Der Anspruch des Bundes oder des Kantons verjährt in 10 Jahren nach Rechtskraft
 
 des Entscheides.
+39
+
+Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 
 41
 
@@ -2955,6 +2970,7 @@ Entschädigung und Kostentragung
 
 der definitive Entscheid über die Tragung der Kosten des Rechtsbeistands und jener
 Verfahrenshandlungen, für die der Kostenvorschuss erlassen wurde, bleibt vorbehalten.
+
 2 Wird der Privatklägerschaft eine Prozessentschädigung zulasten der beschuldigten
 
 Person zugesprochen, so fällt diese Entschädigung im Umfang der Aufwendungen
@@ -2970,6 +2986,7 @@ Grundsätze
 1 Die Strafbehörden setzen zur Wahrheitsfindung alle nach dem Stand von Wissen-
 
 schaft und Erfahrung geeigneten Beweismittel ein, die rechtlich zulässig sind.
+
 2 Über
 
 Tatsachen, die unerheblich, offenkundig, der Strafbehörde bekannt oder
@@ -2989,8 +3006,8 @@ Verbotene Beweiserhebungsmethoden
 
 Mittel, welche die Denkfähigkeit oder die Willensfreiheit einer Person beeinträchtigen können, sind bei der Beweiserhebung untersagt.
 2 Solche Methoden sind auch dann unzulässig, wenn die betroffene Person ihrer
-
 Anwendung zustimmt.
+
 Art. 141
 
 Verwertbarkeit rechtswidrig erlangter Beweise
@@ -3004,9 +3021,10 @@ keitsvorschriften erhoben haben, dürfen nicht verwertet werden, es sei denn, ih
 Verwertung sei zur Aufklärung schwerer Straftaten unerlässlich.
 3 Beweise,
 
+verwertbar.
+
 bei deren Erhebung Ordnungsvorschriften verletzt worden sind, sind
 
-verwertbar.
 4 Ermöglichte ein Beweis, der nach Absatz 2 nicht verwertet werden darf, die Erhe-
 
 bung eines weiteren Beweises, so ist dieser nicht verwertbar, wenn er ohne die
@@ -3025,6 +3043,7 @@ Einvernehmende Strafbehörde
 
 und den Gerichten durchgeführt. Bund und Kantone bestimmen, in welchem Masse
 Mitarbeiterinnen und Mitarbeiter dieser Behörden Einvernahmen durchführen können.
+
 2 Die Polizei kann beschuldigte Personen und Auskunftspersonen einvernehmen.
 
 Bund und Kantone können Angehörige der Polizei bestimmen, die im Auftrag der
@@ -3056,23 +3075,25 @@ Strafprozessrecht
 2 Im Protokoll ist zu vermerken, dass die Bestimmungen nach Absatz 1 eingehalten
 
 worden sind.
+
 3 Die Strafbehörde kann weitere Erhebungen über die Identität der einzuvernehmen-
 
 den Person durchführen.
+
 4 Sie fordert die einzuvernehmende Person auf, sich zum Gegenstand der Einver-
 
 nahme zu äussern.
+
 5 Sie
 
 strebt durch klar formulierte Fragen und Vorhalte die Vollständigkeit der
 Aussagen und die Klärung von Widersprüchen an.
 6 Die einzuvernehmende Person macht ihre Aussagen aufgrund ihrer Erinnerung. Sie
-
 kann mit Zustimmung der Verfahrensleitung schriftliche Unterlagen verwenden;
 diese werden nach Abschluss der Einvernahme zu den Akten genommen.
 7 Sprech- und hörbehinderte Personen werden schriftlich oder unter Beizug einer
-
 geeigneten Person einvernommen.
+
 Art. 144
 
 Einvernahme mittels Videokonferenz
@@ -3094,17 +3115,13 @@ Art. 146
 Einvernahme mehrerer Personen und Gegenüberstellungen
 
 1 Die einzuvernehmenden Personen werden getrennt einvernommen.
-2 Die Strafbehörden können Personen, einschliesslich solcher, die ein Aussagever-
-
-weigerungsrecht haben, einander gegenüberstellen. Die besonderen Rechte des
+2 Die Strafbehörden können Personen, einschliesslich solcher, die ein Aussageverweigerungsrecht haben, einander gegenüberstellen. Die besonderen Rechte des
 Opfers bleiben vorbehalten.
 3 Sie können einvernommene Personen, die nach Abschluss der Einvernahme vo-
 
 raussichtlich weiteren Personen gegenübergestellt werden müssen, verpflichten, bis
 zur Gegenüberstellung am Ort der Verfahrenshandlung zu bleiben.
-4 Die
-
-Verfahrensleitung kann eine Person vorübergehend von der Verhandlung
+4 Die Verfahrensleitung kann eine Person vorübergehend von der Verhandlung
 ausschliessen, wenn:
 
 44
@@ -3140,8 +3157,8 @@ verlangen, wenn der Rechtsbeistand oder die Partei ohne Rechtsbeistand aus zwing
 verzichtet werden, wenn sie mit unverhältnismässigem Aufwand verbunden wäre
 und dem Anspruch der Partei auf rechtliches Gehör, insbesondere dem Recht, Fragen zu stellen, auf andere Weise Rechnung getragen werden kann.
 4 Beweise, die in Verletzung der Bestimmungen dieses Artikels erhoben worden
-
 sind, dürfen nicht zulasten der Partei verwertet werden, die nicht anwesend war.
+
 Art. 148
 
 Im Rechtshilfeverfahren
@@ -3208,12 +3225,12 @@ die Akteneinsicht einschränkt.
 3 Die Verfahrensleitung kann der zu schützenden Person gestatten, sich von einem
 
 Rechtsbeistand oder von einer Vertrauensperson begleiten zu lassen.
-4 Wird eine Person unter 18 Jahren als Zeugin, Zeuge oder Auskunftsperson einver-
 
-nommen, so kann die Verfahrensleitung zudem Schutzmassnahmen nach Artikel 154 Absätze 2 und 4 anordnen.
+4 Wird eine Person unter 18 Jahren als Zeugin, Zeuge oder Auskunftsperson einvernommen, so kann die Verfahrensleitung zudem Schutzmassnahmen nach Artikel 154 Absätze 2 und 4 anordnen.
 5 Die Verfahrensleitung sorgt bei allen Schutzmassnahmen für die Wahrung des
 
 rechtlichen Gehörs der Parteien, insbesondere der Verteidigungsrechte der beschuldigten Person.
+
 6 Wurde der zu schützenden Person die Wahrung ihrer Anonymität zugesichert, so
 
 trifft die Verfahrensleitung die geeigneten Massnahmen, um Verwechslungen oder
@@ -3229,16 +3246,13 @@ mität zusichern.
 
 Staatsanwaltschaft unterbreitet die von ihr gemachte Zusicherung innert
 30 Tagen dem Zwangsmassnahmengericht zur Genehmigung; dabei hat sie sämtliche zur Beurteilung der Rechtmässigkeit erforderlichen Einzelheiten genau anzugeben. Das Zwangsmassnahmengericht entscheidet endgültig.
-
 3 Verweigert das Zwangsmassnahmengericht die Genehmigung, so dürfen die unter
 
 Zusicherung der Anonymität bereits erhobenen Beweise nicht verwertet werden.
 4 Eine genehmigte oder erteilte Zusicherung der Anonymität bindet sämtliche mit
 
 dem Fall betrauten Strafbehörden.
-5 Die zu schützende Person kann jederzeit auf die Wahrung der Anonymität verzich-
-
-ten.
+5 Die zu schützende Person kann jederzeit auf die Wahrung der Anonymität verzichten.
 6 Die
 
 Staatsanwaltschaft und die Verfahrensleitung des Gerichts widerrufen die
@@ -3275,9 +3289,8 @@ Allgemeine Massnahmen zum Schutz von Opfern
 1 Die Strafbehörden wahren die Persönlichkeitsrechte des Opfers auf allen Stufen
 
 des Verfahrens.
-2 Das Opfer kann sich bei allen Verfahrenshandlungen ausser von seinem Rechtsbei-
 
-stand von einer Vertrauensperson begleiten lassen.
+2 Das Opfer kann sich bei allen Verfahrenshandlungen ausser von seinem Rechtsbeistand von einer Vertrauensperson begleiten lassen.
 3 Die Strafbehörden vermeiden eine Begegnung des Opfers mit der beschuldigten
 
 Person, wenn das Opfer dies verlangt. Sie tragen in diesem Fall dem Anspruch der
@@ -3312,13 +3325,13 @@ Besondere Massnahmen zum Schutz von Kindern als Opfer
 1 Als Kind im Sinne dieses Artikels gilt das Opfer, das im Zeitpunkt der Einver-
 
 nahme oder Gegenüberstellung weniger als 18 Jahre alt ist.
+
 2 Die erste Einvernahme des Kindes hat so rasch als möglich stattzufinden.
 3 Die Behörde kann die Vertrauensperson vom Verfahren ausschliessen, wenn diese
-
 einen bestimmenden Einfluss auf das Kind ausüben könnte.
 4 Ist erkennbar, dass die Einvernahme oder die Gegenüberstellung für das Kind zu
-
 einer schweren psychischen Belastung führen könnte, so gelten die folgenden Regeln:
+
 a.
 
 Eine Gegenüberstellung mit der beschuldigten Person darf nur angeordnet
@@ -3364,13 +3377,10 @@ Art. 155
 Massnahmen zum Schutz von Personen mit einer psychischen
 Störung
 
-1 Einvernahmen von Personen mit einer psychischen Störung werden auf das Not-
-
-wendige beschränkt; mehrfache Befragungen werden vermieden.
-2 Die
-
-Verfahrensleitung kann spezialisierte Straf- oder Sozialbehörden mit der
+1 Einvernahmen von Personen mit einer psychischen Störung werden auf das Notwendige beschränkt; mehrfache Befragungen werden vermieden.
+2 Die Verfahrensleitung kann spezialisierte Straf- oder Sozialbehörden mit der
 Einvernahme beauftragen oder zur Einvernahme Familienangehörige, andere Vertrauenspersonen oder Sachverständige beiziehen.
+
 Art. 156
 
 Massnahmen zum Schutz von Personen ausserhalb eines Verfahrens
@@ -3386,14 +3396,16 @@ Grundsatz
 1 Die Strafbehörden können die beschuldigte Person auf allen Stufen des Strafver-
 
 fahrens zu den ihr vorgeworfenen Straftaten einvernehmen.
+
 2 Sie geben ihr dabei Gelegenheit, sich zu diesen Straftaten umfassend zu äussern.
 
 Art. 158
 
 Hinweise bei der ersten Einvernahme
 
-1 Polizei oder Staatsanwaltschaft weisen die beschuldigte Person zu Beginn der
+1 Polizei
 
+oder Staatsanwaltschaft weisen die beschuldigte Person zu Beginn der
 ersten Einvernahme in einer ihr verständlichen Sprache darauf hin, dass:
 
 48
@@ -3490,12 +3502,12 @@ Schweigegebot für die Zeugin oder den Zeugen
 
 1 Die einvernehmende Behörde kann eine Zeugin oder einen Zeugen unter Hinweis
 
-auf die Strafdrohung von Artikel 292 StGB38 verpflichten, über die beabsichtigte
+auf die Strafdrohung von Artikel 292 StGB40 verpflichten, über die beabsichtigte
 oder die erfolgte Einvernahme und deren Gegenstand Stillschweigen zu bewahren.
 2 Die Verpflichtung wird befristet.
 3 Die Anordnung kann mit der Vorladung der Zeugin oder des Zeugen verbunden
-
 werden.
+
 Art. 166
 
 Einvernahme der geschädigten Person
@@ -3517,7 +3529,7 @@ Zeugnisverweigerungsrecht aufgrund persönlicher Beziehungen
 
 1 Das Zeugnis können verweigern:
 
-38
+40
 
 50
 
@@ -3557,16 +3569,16 @@ g.
 312.0
 
 die für die beschuldigte Person zur Vormundschaft, zur Beiratschaft oder zur
-Beistandschaft39 eingesetzte Person.
+Beistandschaft41 eingesetzte Person.
 
 2 Das Zeugnisverweigerungsrecht nach Absatz 1 Buchstaben a und f besteht fort,
 
-wenn die Ehe aufgelöst wird oder wenn bei einer Familienpflege40 das Pflegeverhältnis nicht mehr besteht.
+wenn die Ehe aufgelöst wird oder wenn bei einer Familienpflege42 das Pflegeverhältnis nicht mehr besteht.
 3 Die eingetragene Partnerschaft ist der Ehe gleichgestellt.
 4 Das Zeugnisverweigerungsrecht entfällt, wenn:
 
-a.41 sich das Strafverfahren auf eine Straftat nach den Artikeln 111–113, 122,
-124, 140, 184, 185, 187, 189, 190 oder 191 StGB42 bezieht; und
+a.43 sich das Strafverfahren auf eine Straftat nach den Artikeln 111–113, 122,
+124, 140, 184, 185, 187, 189, 190 oder 191 StGB44 bezieht; und
 b.
 
 sich die Tat gegen eine Person richtete, zu der die Zeugin oder der Zeuge
@@ -3589,7 +3601,6 @@ b.
 zivilrechtlich verantwortlich gemacht werden könnte, und wenn das Schutzinteresse das Strafverfolgungsinteresse überwiegt.
 
 2 Das Zeugnisverweigerungsrecht besteht auch dann, wenn die Person mit ihrer
-
 Aussage eine ihr im Sinne von Artikel 168 Absätze 1–3 nahe stehende Person belasten würde; vorbehalten bleibt Artikel 168 Absatz 4.
 3 Eine Person kann das Zeugnis verweigern, wenn ihr oder einer ihr im Sinne von
 
@@ -3602,16 +3613,16 @@ Art. 170
 
 Zeugnisverweigerungsrecht aufgrund eines Amtsgeheimnisses
 
-1 Beamtinnen und Beamte im Sinne von Artikel 110 Absatz 3 StGB43 sowie Mit-
+1 Beamtinnen und Beamte im Sinne von Artikel 110 Absatz 3 StGB45 sowie Mit-
 
 glieder von Behörden können das Zeugnis über Geheimnisse verweigern, die ihnen
 in ihrer amtlichen Eigenschaft anvertraut worden sind oder die sie bei der Ausübung
 ihres Amtes wahrgenommen haben.
-39
-40
 41
 42
 43
+44
+45
 
 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und
 Kindesrecht; AS 2011 725) am 1. Jan. 2013: zur Vormundschaft oder zur Beistandschaft.
@@ -3632,7 +3643,6 @@ Strafprozessrecht
 
 haben auszusagen, wenn sie von ihrer vorgesetzten Behörde zur Aussage
 schriftlich ermächtigt worden sind.
-
 3 Die vorgesetzte Behörde erteilt die Ermächtigung zur Aussage, wenn das Interesse
 
 an der Wahrheitsfindung das Geheimhaltungsinteresse überwiegt.
@@ -3646,7 +3656,8 @@ ger, Notarinnen und Notare, Patentanwältinnen und Patentanwälte, Ärztinnen un
 Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren, Apothekerinnen und Apotheker, Hebammen, Psychologinnen und Psychologen sowie
 ihre Hilfspersonen können das Zeugnis über Geheimnisse verweigern, die ihnen
 aufgrund ihres Berufes anvertraut worden sind oder die sie in dessen Ausübung
-wahrgenommen haben.44
+wahrgenommen haben.46
+
 2 Sie haben auszusagen, wenn sie:
 
 a.
@@ -3655,16 +3666,13 @@ einer Anzeigepflicht unterliegen; oder
 
 b.
 
-nach Artikel 321 Ziffer 2 StGB45 von der Geheimnisherrin, dem Geheimnisherrn oder schriftlich von der zuständigen Stelle von der Geheimnispflicht
+nach Artikel 321 Ziffer 2 StGB47 von der Geheimnisherrin, dem Geheimnisherrn oder schriftlich von der zuständigen Stelle von der Geheimnispflicht
 entbunden worden sind.
 
-3 Die
-
-Strafbehörde beachtet das Berufsgeheimnis auch bei Entbindung von der
+3 Die Strafbehörde beachtet das Berufsgeheimnis auch bei Entbindung von der
 Geheimnispflicht, wenn die Geheimnisträgerin oder der Geheimnisträger glaubhaft
 macht, dass das Geheimhaltungsinteresse der Geheimnisherrin oder des Geheimnisherrn das Interesse an der Wahrheitsfindung überwiegt.
-
-4 Das Anwaltsgesetz vom 23. Juni 200046 bleibt vorbehalten.
+4 Das Anwaltsgesetz vom 23. Juni 200048 bleibt vorbehalten.
 
 Art. 172
 
@@ -3674,12 +3682,13 @@ Quellenschutz der Medienschaffenden
 
 tionellen Teil eines periodisch erscheinenden Mediums befassen, sowie ihre Hilfspersonen können das Zeugnis über die Identität der Autorin oder des Autors oder
 über Inhalt und Quellen ihrer Informationen verweigern.
+
 2 Sie haben auszusagen, wenn:
 
-44
-45
 46
 47
+48
+49
 
 52
 
@@ -3692,7 +3701,7 @@ b.
 
 ohne das Zeugnis eine der folgenden Straftaten nicht aufgeklärt werden oder
 die einer solchen Tat beschuldigte Person nicht ergriffen werden kann:
-1. Tötungsdelikte im Sinne der Artikel 111–113 StGB47,
+1. Tötungsdelikte im Sinne der Artikel 111–113 StGB49,
 2. Verbrechen, die mit einer Freiheitsstrafe von mindestens 3 Jahren bedroht sind,
 
 Fassung gemäss Art. 48 Ziff. 2 des Psychologieberufegesetzes vom 18. März 2011, in
@@ -3705,10 +3714,10 @@ Strafprozessordnung
 
 312.0
 
-3.48 Straftaten nach den Artikeln 187, 189, 190, 191, 197 Absatz 4, 260ter,
+3.50 Straftaten nach den Artikeln 187, 189, 190, 191, 197 Absatz 4, 260ter,
 260quinquies, 305bis, 305ter und 322ter–322septies StGB,
-4.49 Straftaten nach Artikel 19 Absatz 2 des Betäubungsmittelgesetzes vom
-3. Oktober 195150.
+4.51 Straftaten nach Artikel 19 Absatz 2 des Betäubungsmittelgesetzes vom
+3. Oktober 195152.
 Art. 173
 
 Zeugnisverweigerungsrecht bei weiteren Geheimhaltungspflichten
@@ -3718,18 +3727,18 @@ Zeugnisverweigerungsrecht bei weiteren Geheimhaltungspflichten
 nur auszusagen, wenn das Interesse an der Wahrheitsfindung das Geheimhaltungsinteresse überwiegt:
 a.
 
-Artikel 321bis StGB51;
+Artikel 321bis StGB53;
 
 b.
 
-Artikel 139 Absatz 3 des Zivilgesetzbuchs52;
+Artikel 139 Absatz 3 des Zivilgesetzbuchs54;
 
 c.
 
-Artikel 2 des Bundesgesetzes vom 9. Oktober 198153 über die Schwangerschaftsberatungsstellen;
+Artikel 2 des Bundesgesetzes vom 9. Oktober 198155 über die Schwangerschaftsberatungsstellen;
 
-d.54 Artikel 11 des Opferhilfegesetzes vom 23. März 200755;
-e.56 Artikel 3c Absatz 4 des Betäubungsmittelgesetzes vom 3. Oktober 195157.
+d.56 Artikel 11 des Opferhilfegesetzes vom 23. März 200757;
+e.58 Artikel 3c Absatz 4 des Betäubungsmittelgesetzes vom 3. Oktober 195159.
 2 Trägerinnen
 
 und Träger anderer gesetzlich geschützter Geheimnisse sind zur
@@ -3752,12 +3761,11 @@ nach Anklageerhebung: das Gericht.
 2 Die Zeugin oder der Zeuge kann sofort nach der Eröffnung des Entscheides die
 
 Beurteilung durch die Beschwerdeinstanz verlangen.
+
 3 Bis zum Entscheid der Beschwerdeinstanz hat die Zeugin oder der Zeuge ein
 
 Zeugnisverweigerungsrecht.
 
-48
-49
 50
 51
 52
@@ -3766,6 +3774,8 @@ Zeugnisverweigerungsrecht.
 55
 56
 57
+58
+59
 
 Fassung gemäss Anhang Ziff. 2 des BB vom 27. Sept. 2013 (Lanzarote-Konvention), in
 Kraft seit 1. Juli 2014 (AS 2014 1159; BBl 2012 7571).
@@ -3795,6 +3805,7 @@ Ausübung des Zeugnisverweigerungsrechts
 1 Die Zeugin oder der Zeuge kann sich jederzeit auf sein Zeugnisverweigerungsrecht
 
 berufen oder den Verzicht darauf widerrufen.
+
 2 Aussagen, die eine Zeugin oder ein Zeuge nach Belehrung über das Zeugnisver-
 
 weigerungsrecht gemacht hat, können auch dann als Beweis verwertet werden, wenn
@@ -3808,15 +3819,14 @@ Unberechtigte Zeugnisverweigerung
 busse bestraft und zur Tragung der Kosten und Entschädigungen verpflichtet werden, die durch die Verweigerung verursacht worden sind.
 2 Beharrt die zum Zeugnis verpflichtete Person auf ihrer Weigerung, so wird sie
 
-unter Hinweis auf Artikel 292 StGB58 nochmals zur Aussage aufgefordert. Bei
+unter Hinweis auf Artikel 292 StGB60 nochmals zur Aussage aufgefordert. Bei
 erneuter Verweigerung wird ein Strafverfahren eröffnet.
 
 3. Abschnitt: Zeugeneinvernahme
 Art. 177
 1 Die einvernehmende Behörde macht die Zeugin oder den Zeugen zu Beginn jeder
-
 Einvernahme auf die Zeugnis- und die Wahrheitspflichten und auf die Strafbarkeit
-eines falschen Zeugnisses nach Artikel 307 StGB59 aufmerksam. Unterbleibt die
+eines falschen Zeugnisses nach Artikel 307 StGB61 aufmerksam. Unterbleibt die
 Belehrung, so ist die Einvernahme ungültig.
 2 Die einvernehmende Behörde befragt die Zeugin oder den Zeugen zu Beginn der
 
@@ -3833,8 +3843,8 @@ Begriff
 
 Als Auskunftsperson wird einvernommen, wer:
 
-58
-59
+60
+61
 
 54
 
@@ -3884,9 +3894,10 @@ Auskunftspersonen bei polizeilichen Einvernahmen
 1 Die Polizei befragt eine Person, die nicht als beschuldigte Person in Betracht
 
 kommt, als Auskunftsperson.
-2 Vorbehalten bleibt die Einvernahme als Zeugin oder Zeuge gemäss Artikel 142
 
+2 Vorbehalten bleibt die Einvernahme als Zeugin oder Zeuge gemäss Artikel 142
 Absatz 2.
+
 Art. 180
 
 Stellung
@@ -3895,6 +3906,7 @@ Stellung
 
 verpflichtet; für sie gelten sinngemäss die Bestimmungen über die Einvernahme der
 beschuldigten Person.
+
 2 Die Privatklägerschaft (Art. 178 Bst. a) ist vor der Staatsanwaltschaft, vor den
 
 Gerichten sowie vor der Polizei, die sie im Auftrag der Staatsanwaltschaft einvernimmt, zur Aussage verpflichtet. Im Übrigen sind die Bestimmungen über die
@@ -3906,8 +3918,8 @@ Einvernahme
 1 Die Strafbehörden machen die Auskunftspersonen zu Beginn der Einvernahme auf
 
 ihre Aussagepflicht oder ihre Aussage- oder Zeugnisverweigerungsrechte aufmerksam.
-2 Sie weisen Auskunftspersonen, die zur Aussage verpflichtet sind oder sich bereit
 
+2 Sie weisen Auskunftspersonen, die zur Aussage verpflichtet sind oder sich bereit
 erklären auszusagen, auf die möglichen Straffolgen einer falschen Anschuldigung,
 einer Irreführung der Rechtspflege und einer Begünstigung hin.
 
@@ -3970,7 +3982,7 @@ ihrer allfälligen Hilfspersonen;
 f.
 
 den Hinweis auf die Straffolgen eines falschen Gutachtens nach Artikel 307
-StGB60.
+StGB62.
 
 3 Die Verfahrensleitung gibt den Parteien vorgängig Gelegenheit, sich zur sachver-
 
@@ -3978,13 +3990,16 @@ ständigen Person und zu den Fragen zu äussern und dazu eigene Anträge zu stel
 Sie kann bei Laboruntersuchungen davon absehen, namentlich wenn es um die
 Bestimmung der Blutalkoholkonzentration oder des Reinheitsgrades von Stoffen,
 den Nachweis von Betäubungsmitteln im Blut oder die Erstellung eines DNAProfils geht.
+
 4 Sie übergibt der sachverständigen Person zusammen mit dem Auftrag die zur
 
 Erstellung des Gutachtens notwendigen Akten und Gegenstände.
+
 5 Sie kann einen Auftrag jederzeit widerrufen und neue Sachverständige ernennen,
 
 wenn es im Interesse der Strafsache liegt.
-60
+
+62
 
 56
 
@@ -4006,9 +4021,11 @@ Ausarbeitung des Gutachtens
 2 Die Verfahrensleitung kann die sachverständige Person zu Verfahrenshandlungen
 
 beiziehen und sie ermächtigen, den einzuvernehmenden Personen Fragen zu stellen.
+
 3 Hält die sachverständige Person Ergänzungen der Akten für notwendig, so stellt sie
 
 der Verfahrensleitung einen entsprechenden Antrag.
+
 4 Die sachverständige Person kann einfache Erhebungen, die mit dem Auftrag in
 
 engem Zusammenhang stehen, selber vornehmen und zu diesem Zweck Personen
@@ -4109,6 +4126,7 @@ Beweisgegenstände
 1 Die Strafbehörden nehmen die Beweisgegenstände vollständig und im Original zu
 
 den Akten.
+
 2 Von Urkunden und weiteren Aufzeichnungen werden Kopien erstellt, wenn dies
 
 für die Zwecke des Verfahrens genügt. Die Kopien sind nötigenfalls zu beglaubigen.
@@ -4131,20 +4149,17 @@ Augenschein
 
 gen Gegenstände, Örtlichkeiten und Vorgänge, die für die Beurteilung eines Sachverhalts bedeutsam sind, aber nicht unmittelbar als Beweisgegenstände vorliegen, in
 einem Augenschein an Ort und Stelle.
+
 2 Jede Person hat den Augenschein zu dulden und den Teilnehmerinnen und Teil-
 
 nehmern den erforderlichen Zutritt zu gewähren.
-3 Müssen
-
-Häuser, Wohnungen oder andere nicht allgemein zugängliche Räume
+3 Müssen Häuser, Wohnungen oder andere nicht allgemein zugängliche Räume
 betreten werden, so beachten die Behörden die für die Hausdurchsuchung geltenden
 Vorschriften.
-
 4 Augenscheine
 
 werden mittels Bild- oder Tonaufnahmen, Plänen, Zeichnungen
 oder Beschreibungen oder in anderer Weise aktenkundig gemacht.
-
 5 Die Verfahrensleitung kann anordnen, dass:
 
 a.
@@ -4171,7 +4186,6 @@ Person erforderlich ist.
 und Gerichtsbehörden stellen ihre Akten zur Einsichtnahme zur
 Verfügung, wenn der Herausgabe keine überwiegenden öffentlichen oder privaten
 Geheimhaltungsinteressen entgegenstehen.
-
 3 Konflikte zwischen Behörden des gleichen Kantons entscheidet die Beschwer-
 
 deinstanz des jeweiligen Kantons, solche zwischen Behörden verschiedener Kantone
@@ -4342,6 +4356,7 @@ im Verfahren vor Gericht: mindestens 10 Tage vor der Verfahrenshandlung.
 2 Öffentliche Vorladungen werden mindestens einen Monat vor der Verfahrenshand-
 
 lung publiziert.
+
 3 Bei der Festlegung des Zeitpunkts wird auf die Abkömmlichkeit der vorzuladen-
 
 den Personen angemessen Rücksicht genommen.
@@ -4377,14 +4392,16 @@ Freies Geleit
 1 Sind Personen vorzuladen, die sich im Ausland befinden, so kann ihnen die Staats-
 
 anwaltschaft oder die Verfahrensleitung des Gerichts freies Geleit zusichern.
+
 2 Personen, denen freies Geleit zugesichert wurde, können in der Schweiz wegen
 
 Handlungen oder Verurteilungen aus der Zeit vor ihrer Abreise nicht verhaftet oder
 anderen freiheitsbeschränkenden Massnahmen unterworfen werden.
-3 Das freie Geleit kann an Bedingungen geknüpft werden. In diesem Fall sind die
 
+3 Das freie Geleit kann an Bedingungen geknüpft werden. In diesem Fall sind die
 betroffenen Personen darauf aufmerksam zu machen, dass das freie Geleit erlischt,
 wenn sie die daran geknüpften Bedingungen missachten.
+
 Art. 205
 
 Erscheinungspflicht, Verhinderung und Säumnis
@@ -4394,15 +4411,12 @@ Erscheinungspflicht, Verhinderung und Säumnis
 
 Behörde unverzüglich mitzuteilen; er oder sie hat die Verhinderung zu begründen
 und soweit möglich zu belegen.
+
 3 Eine Vorladung kann aus wichtigen Gründen widerrufen werden. Der Widerruf
-
 wird erst dann wirksam, wenn er der vorgeladenen Person mitgeteilt worden ist.
-4 Wer
-
-einer Vorladung von Staatsanwaltschaft, Übertretungsstrafbehörde oder
+4 Wer einer Vorladung von Staatsanwaltschaft, Übertretungsstrafbehörde oder
 Gericht unentschuldigt nicht oder zu spät Folge leistet, kann mit Ordnungsbusse
 bestraft und überdies polizeilich vorgeführt werden.
-
 5 Vorbehalten bleiben die Bestimmungen über das Abwesenheitsverfahren.
 
 Art. 206
@@ -4458,8 +4472,9 @@ Form der Anordnung
 
 Fällen kann sie mündlich angeordnet werden; sie ist aber nachträglich schriftlich zu
 bestätigen.
-2 Der Befehl enthält die gleichen Angaben wie eine Vorladung und zudem die
+2 Der Befehl enthält die gleichen Angaben wie eine Vorladung und zudem
 
+die
 ausdrückliche Ermächtigung der Polizei, zum Vollzug wenn nötig Gewalt anzuwenden sowie Häuser, Wohnungen und andere nicht allgemein zugängliche Räume zu
 betreten.
 Art. 209
@@ -4470,10 +4485,10 @@ Vorgehen
 
 Polizei führt den Vorführungsbefehl unter grösstmöglicher Schonung der
 betroffenen Personen aus.
-
 2 Sie weist der vorzuführenden Person den Vorführungsbefehl vor und führt sie
 
 unverzüglich oder zu der im Vorführungsbefehl genannten Zeit der Behörde zu.
+
 3 Die Behörde informiert die vorgeführte Person unverzüglich und in einer ihr ver-
 
 ständlichen Sprache über den Grund der Vorführung, nimmt die Verfahrenshandlung vor und entlässt sie danach unverzüglich, es sei denn, sie beantrage die Anordnung der Untersuchungs- oder der Sicherheitshaft.
@@ -4489,20 +4504,16 @@ Grundsätze
 deren Aufenthalt unbekannt und deren Anwesenheit im Verfahren erforderlich ist,
 zur Ermittlung des Aufenthaltsortes ausschreiben. In dringenden Fällen kann die
 Polizei eine Ausschreibung von sich aus veranlassen.
-
 2 Eine
 
 beschuldigte Person kann zur Verhaftung und Zuführung ausgeschrieben
 werden, wenn sie eines Verbrechens oder Vergehens dringend verdächtigt wird und
 Haftgründe zu vermuten sind.
-
 3 Ordnet
 
 die Staatsanwaltschaft, die Übertretungsstrafbehörde oder das Gericht
 nichts anderes an, so ist für die Durchführung der Ausschreibung die Polizei zuständig.
-
 4 Die Absätze 1 und 3 gelten sinngemäss für die Fahndung nach Gegenständen und
-
 Vermögenswerten.
 
 63
@@ -4516,9 +4527,7 @@ Art. 211
 Mithilfe der Öffentlichkeit
 
 1 Die Öffentlichkeit kann zur Mithilfe bei der Fahndung aufgefordert werden.
-2 Bund und Kantone können Bestimmungen erlassen, wonach Privaten für die er-
-
-folgreiche Mitwirkung bei der Fahndung Belohnungen ausgerichtet werden können.
+2 Bund und Kantone können Bestimmungen erlassen, wonach Privaten für die erfolgreiche Mitwirkung bei der Fahndung Belohnungen ausgerichtet werden können.
 
 3. Kapitel: Freiheitsentzug, Untersuchungs- und Sicherheitshaft
 1. Abschnitt: Allgemeine Bestimmungen
@@ -4530,6 +4539,7 @@ Grundsätze
 
 mungen dieses Gesetzes freiheitsentziehenden Zwangsmassnahmen unterworfen
 werden.
+
 2 Freiheitsentziehende Zwangsmassnahmen sind aufzuheben, sobald:
 
 a.
@@ -4554,9 +4564,9 @@ Betreten von Räumlichkeiten
 1 Müssen zur Anhaltung oder Festnahme einer Person Häuser, Wohnungen oder
 
 andere nicht allgemein zugängliche Räume betreten werden, so sind die Bestimmungen über die Hausdurchsuchung zu beachten.
-2 Ist Gefahr im Verzug, so kann die Polizei Räumlichkeiten auch ohne Hausdurch-
 
-suchungsbefehl betreten.
+2 Ist Gefahr im Verzug, so kann die Polizei Räumlichkeiten auch ohne Hausdurchsuchungsbefehl betreten.
+
 Art. 214
 
 Benachrichtigung
@@ -4588,10 +4598,9 @@ Strafprozessordnung
 312.0
 
 4 Das Opfer wird über die Anordnung und die Aufhebung der Untersuchungs- oder
-
 Sicherheitshaft und einer Ersatzmassnahme nach Artikel 237 Absatz 2 Buchstabe c
 oder g sowie über eine Flucht der beschuldigten Person orientiert, es sei denn, es
-habe ausdrücklich darauf verzichtet.61 Die Orientierung über die Aufhebung der
+habe ausdrücklich darauf verzichtet.63 Die Orientierung über die Aufhebung der
 Haft kann unterbleiben, wenn die beschuldigte Person dadurch einer ernsthaften
 Gefahr ausgesetzt würde.
 
@@ -4654,7 +4663,7 @@ Gebiet einer anderen Gemeinde, eines anderen Kantons und, im Rahmen völkerrecht
 die angehaltene Person anschliessend festgenommen werden, so wird sie
 unverzüglich der am Ort der Anhaltung zuständigen Behörde übergeben.
 
-61
+63
 
 Fassung gemäss Anhang Ziff. 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot
 und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055;
@@ -4687,9 +4696,9 @@ zur Verhaftung ausgeschrieben ist.
 gestützt auf Ermittlungen oder andere zuverlässige Informationen eines Verbrechens
 oder Vergehens verdächtig ist.
 3 Sie kann eine Person, die sie bei der Begehung einer Übertretung auf frischer Tat
+
 ertappt oder unmittelbar nach Begehung einer solchen Tat angetroffen hat, vorläufig
 festnehmen und auf den Polizeiposten bringen, wenn:
-
 a.
 
 die Person ihre Personalien nicht bekannt gibt;
@@ -4732,6 +4741,7 @@ Vorgehen der Polizei
 nen Person fest, informiert diese in einer ihr verständlichen Sprache über die Gründe
 der Festnahme und klärt sie im Sinne von Artikel 158 über ihre Rechte auf. Danach
 informiert sie unverzüglich die Staatsanwaltschaft über die Festnahme.
+
 2 Anschliessend befragt sie die festgenommene Person in Anwendung von Arti-
 
 kel 159 zu dem gegen sie bestehenden Verdacht und trifft unverzüglich die geeigneten Abklärungen, um den Tatverdacht und die weiteren Haftgründe zu erhärten oder
@@ -4746,6 +4756,7 @@ Strafprozessordnung
 3 Ergeben die Abklärungen, dass Haftgründe nicht oder nicht mehr bestehen, so lässt
 
 sie die festgenommene Person sofort frei. Bestätigen die Abklärungen den Tatverdacht und einen Haftgrund, so führt sie die Person unverzüglich der Staatsanwaltschaft zu.
+
 4 Entlassung oder Zuführung erfolgen in jedem Falle spätestens nach 24 Stunden;
 
 ging der Festnahme eine Anhaltung voraus, so ist deren Dauer an die Frist anzurechnen.
@@ -4766,12 +4777,11 @@ Begriffe
 Untersuchungshaft beginnt mit ihrer Anordnung durch das Zwangsmassnahmengericht und endet mit dem Eingang der Anklage beim erstinstanzlichen
 Gericht, dem vorzeitigen Antritt einer freiheitsentziehenden Sanktion oder mit der
 Entlassung der beschuldigten Person während der Untersuchung.
-
 2 Als Sicherheitshaft gilt die Haft während der Zeit zwischen dem Eingang der
 
 Anklageschrift beim erstinstanzlichen Gericht und der Rechtskraft des Urteils, dem
 Antritt einer freiheitsentziehenden Sanktion, dem Vollzug der Landesverweisung
-oder der Entlassung.62
+oder der Entlassung.64
 Art. 221
 
 Voraussetzungen
@@ -4798,7 +4808,7 @@ gefährdet, nachdem sie bereits früher gleichartige Straftaten verübt hat.
 
 Drohung, ein schweres Verbrechen auszuführen, wahrmachen.
 
-62
+64
 
 Fassung gemäss Anhang Ziff. 5 des BG vom 20. März 2015 (Umsetzung von Art. 121
 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Auslän-der), in
@@ -4807,7 +4817,7 @@ Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
 67
 
 312.0
-Art. 22263
+Art. 22265
 
 Strafprozessrecht
 
@@ -4823,6 +4833,7 @@ Verkehr mit der Verteidigung im Haftverfahren
 1 Die Verteidigung kann im Haftverfahren den Einvernahmen der beschuldigten
 
 Person und weiteren Beweiserhebungen beiwohnen.
+
 2 Die beschuldigte Person kann im Verfahren vor der Staatsanwaltschaft und den
 
 Gerichten um Anordnung von Haft jederzeit ohne Aufsicht mit der Verteidigung
@@ -4838,12 +4849,14 @@ Haftverfahren vor der Staatsanwaltschaft
 Gelegenheit, sich zum Tatverdacht und zu den Haftgründen zu äussern. Sie erhebt
 unverzüglich jene Beweise, die zur Erhärtung oder Entkräftung des Tatverdachts
 und der Haftgründe geeignet und ohne Weiteres verfügbar sind.
+
 2 Bestätigen sich der Tatverdacht und die Haftgründe, so beantragt die Staatsan-
 
 waltschaft dem Zwangsmassnahmengericht unverzüglich, spätestens aber innert
 48 Stunden seit der Festnahme, die Anordnung der Untersuchungshaft oder einer
 Ersatzmassnahme. Sie reicht ihren Antrag schriftlich ein, begründet ihn kurz und
 legt die wesentlichen Akten bei.
+
 3 Verzichtet sie auf einen Haftantrag, so verfügt sie die unverzügliche Freilassung.
 
 Beantragt sie eine Ersatzmassnahme, so trifft sie die erforderlichen sichernden
@@ -4860,12 +4873,13 @@ verpflichten, daran teilzunehmen.
 2 Es gewährt der beschuldigten Person und der Verteidigung auf Verlangen vor-
 
 gängig Einsicht in die ihm vorliegenden Akten.
+
 3 Wer
 
 der Verhandlung berechtigterweise fern bleibt, kann Anträge schriftlich
 einreichen oder auf frühere Eingaben verweisen.
 
-63
+65
 
 68
 
@@ -4879,6 +4893,7 @@ Strafprozessordnung
 4 Das Zwangsmassnahmengericht erhebt die sofort verfügbaren Beweise, die geeig-
 
 net sind, den Tatverdacht oder die Haftgründe zu erhärten oder zu entkräften.
+
 5 Verzichtet die beschuldigte Person ausdrücklich auf eine Verhandlung, so ent-
 
 scheidet das Zwangsmassnahmengericht in einem schriftlichen Verfahren aufgrund
@@ -4891,7 +4906,6 @@ Entscheid des Zwangsmassnahmengerichts
 
 48 Stunden nach Eingang des Antrags.
 2 Es eröffnet seinen Entscheid der Staatsanwaltschaft, der beschuldigten Person und
-
 ihrer Verteidigung unverzüglich mündlich oder, falls sie abwesend sind, schriftlich.
 Anschliessend stellt es ihnen eine kurze schriftliche Begründung zu.
 3 Ordnet es die Untersuchungshaft an, so weist es die beschuldigte Person darauf
@@ -4931,9 +4945,11 @@ wesentlichen Akten bei.
 
 gung Gelegenheit, die ihm vorliegenden Akten einzusehen und innert 3 Tagen
 schriftlich zum Gesuch Stellung zu nehmen.
+
 4 Es kann die provisorische Fortdauer der Untersuchungshaft bis zu seinem Ent-
 
 scheid anordnen.
+
 5 Das Zwangsmassnahmengericht entscheidet spätestens innert 5 Tagen nach Ein-
 
 gang der Stellungnahme beziehungsweise Ablauf der in Absatz 3 genannten Frist.
@@ -4949,6 +4965,7 @@ Strafprozessrecht
 6 Das Verfahren ist in der Regel schriftlich, doch kann das Zwangsmassnahmen-
 
 gericht eine Verhandlung anordnen; diese ist nicht öffentlich.
+
 7 Die Verlängerung der Untersuchungshaft wird jeweils für längstens 3 Monate, in
 
 Ausnahmefällen für längstens 6 Monate bewilligt.
@@ -4960,13 +4977,13 @@ Haftentlassungsgesuch
 
 mündlich zu Protokoll ein Gesuch um Haftentlassung stellen; vorbehalten bleibt
 Absatz 5. Das Gesuch ist kurz zu begründen.
+
 2 Entspricht die Staatsanwaltschaft dem Gesuch, so entlässt sie die beschuldigte
 
 Person unverzüglich aus der Haft. Will sie dem Gesuch nicht entsprechen, so leitet
 sie es zusammen mit den Akten spätestens 3 Tage nach dessen Eingang mit einer
 begründeten Stellungnahme an das Zwangsmassnahmengericht weiter.
 3 Das Zwangsmassnahmengericht stellt die Stellungnahme der beschuldigten Person
-
 und ihrer Verteidigung zu und setzt ihnen eine Frist von 3 Tagen zur Replik.
 4 Das Zwangsmassnahmengericht entscheidet spätestens innert 5 Tagen nach Ein-
 
@@ -4974,6 +4991,7 @@ gang der Replik beziehungsweise Ablauf der in Absatz 3 genannten Frist in einer
 nicht öffentlichen Verhandlung. Verzichtet die beschuldigte Person ausdrücklich auf
 eine Verhandlung, so kann der Entscheid im schriftlichen Verfahren ergehen. Im
 Übrigen ist Artikel 226 Absätze 2–5 sinngemäss anwendbar.
+
 5 Das Zwangsmassnahmengericht kann in seinem Entscheid eine Frist von längstens
 
 einem Monat setzen, innerhalb derer die beschuldigte Person kein Entlassungsgesuch stellen kann.
@@ -4986,9 +5004,8 @@ Entscheid über die Anordnung der Sicherheitshaft
 1 Über die Anordnung der Sicherheitshaft bei vorbestehender Untersuchungshaft
 
 entscheidet das Zwangsmassnahmengericht auf schriftliches Gesuch der Staatsanwaltschaft.
-2 Ergeben sich erst nach der Anklageerhebung Haftgründe, so führt die Verfahrens-
 
-leitung des erstinstanzlichen Gerichts in sinngemässer Anwendung von Artikel 224
+2 Ergeben sich erst nach der Anklageerhebung Haftgründe, so führt die Verfahrensleitung des erstinstanzlichen Gerichts in sinngemässer Anwendung von Artikel 224
 ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft.
 3 Das Verfahren vor dem Zwangsmassnahmengericht richtet sich:
 
@@ -5015,6 +5032,7 @@ Verfahrens
 1 Die beschuldigte Person und die Staatsanwaltschaft können während des erstin-
 
 stanzlichen Verfahrens ein Haftentlassungsgesuch stellen.
+
 2 Das Gesuch ist an die Verfahrensleitung des erstinstanzlichen Gerichts zu richten.
 3 Entspricht
 
@@ -5059,6 +5077,7 @@ Sicherheitshaft während eines Verfahrens vor dem Berufungsgericht
 
 so lässt die Verfahrensleitung des Berufungsgerichts die in Haft zu setzende Person
 unverzüglich vorführen und hört sie an.
+
 2 Sie entscheidet innert 48 Stunden seit der Zuführung; dieser Entscheid ist nicht
 
 anfechtbar.
@@ -5097,15 +5116,18 @@ inhaftierte Person darf in ihrer persönlichen Freiheit nicht stärker eingeschr
 Haftanstalt erfordern.
 
 2 Die Kontakte zwischen der inhaftierten Person und anderen Personen bedürfen der
-
 Bewilligung der Verfahrensleitung. Besuche finden wenn nötig unter Aufsicht statt.
 3 Die Verfahrensleitung kontrolliert die ein- und ausgehende Post, mit Ausnahme
 
 der Korrespondenz mit Aufsichts- und Strafbehörden. Während der Sicherheitshaft
 kann sie diese Aufgabe der Staatsanwaltschaft übertragen.
-4 Die inhaftierte Person kann mit der Verteidigung frei und ohne inhaltliche Kontrolle verkehren. Besteht begründeter Verdacht auf Missbrauch, so kann die Verfahrensleitung mit Genehmigung des Zwangsmassnahmengerichts den freien Verkehr
+
+4 Die inhaftierte Person kann mit der Verteidigung frei und ohne inhaltliche Kon-
+
+trolle verkehren. Besteht begründeter Verdacht auf Missbrauch, so kann die Verfahrensleitung mit Genehmigung des Zwangsmassnahmengerichts den freien Verkehr
 befristet einschränken; sie eröffnet die Beschränkungen der inhaftierten Person und
 der Verteidigung vorgängig.
+
 5 Die Kantone regeln die Rechte und Pflichten der inhaftierten Personen, ihre Be-
 
 schwerdemöglichkeiten, die Disziplinarmassnahmen sowie die Aufsicht über die
@@ -5121,9 +5143,11 @@ Verfahrens es erlaubt.
 2 Ist bereits Anklage erhoben worden, so gibt die Verfahrensleitung der Staatsan-
 
 waltschaft Gelegenheit zur Stellungnahme.
+
 3 Bund und Kantone können vorsehen, dass der vorzeitige Massnahmenvollzug der
 
 Zustimmung der Vollzugsbehörden bedarf.
+
 4 Mit dem Eintritt in die Vollzugsanstalt tritt die beschuldigte Person ihre Strafe oder
 
 Massnahme an; sie untersteht von diesem Zeitpunkt an dem Vollzugsregime, wenn
@@ -5179,7 +5203,6 @@ das Verbot, mit bestimmten Personen Kontakte zu pflegen.
 
 scher Geräte und deren feste Verbindung mit der zu überwachenden Person anordnen.
 4 Anordnung und Anfechtung von Ersatzmassnahmen richten sich sinngemäss nach
-
 den Vorschriften über die Untersuchungs- und die Sicherheitshaft.
 5 Das Gericht kann die Ersatzmassnahmen jederzeit widerrufen, andere Ersatzmass-
 
@@ -5193,6 +5216,7 @@ Sicherheitsleistung
 1 Bei Fluchtgefahr kann das zuständige Gericht die Leistung eines Geldbetrages
 
 vorsehen, der sicherstellen soll, dass die beschuldigte Person sich jederzeit zu Verfahrenshandlungen oder zum Antritt einer freiheitsentziehenden Sanktion einstellt.
+
 2 Die Höhe der Sicherheitsleistung bemisst sich nach der Schwere der Taten, die der
 
 beschuldigten Person vorgeworfen werden, und nach ihren persönlichen Verhältnissen.
@@ -5237,6 +5261,7 @@ Verfall der Sicherheitsleistung
 
 freiheitsentziehenden Sanktion, so verfällt die Sicherheitsleistung dem Bund oder
 dem Kanton, dessen Gericht sie angeordnet hat.
+
 2 Hat eine Drittperson die Sicherheit geleistet, so kann auf den Verfall verzichtet
 
 werden, wenn die Drittperson den Behörden rechtzeitig die Informationen geliefert
@@ -5244,9 +5269,10 @@ hat, die eine Ergreifung der beschuldigten Person ermöglicht hätten.
 3 Über den Verfall der Sicherheitsleistung entscheidet die Behörde, bei der die Sache
 
 hängig ist oder zuletzt hängig war.
+
 4 Eine verfallene Sicherheitsleistung wird in sinngemässer Anwendung von Arti-
 
-kel 73 StGB64 zur Deckung der Ansprüche der Geschädigten und, wenn ein Überschuss bleibt, zur Deckung der Geldstrafen, Bussen und der Verfahrenskosten verwendet. Ein allfällig noch verbleibender Überschuss fällt dem Bund oder dem
+kel 73 StGB66 zur Deckung der Ansprüche der Geschädigten und, wenn ein Überschuss bleibt, zur Deckung der Geldstrafen, Bussen und der Verfahrenskosten verwendet. Ein allfällig noch verbleibender Überschuss fällt dem Bund oder dem
 Kanton zu.
 
 4. Kapitel: Durchsuchungen und Untersuchungen
@@ -5261,11 +5287,11 @@ ordnet. In dringenden Fällen können sie mündlich angeordnet werden, sind aber
 nachträglich schriftlich zu bestätigen.
 2 Der Befehl bezeichnet:
 
-64
+a.
+
+66
 
 74
-
-a.
 
 die zu durchsuchenden oder zu untersuchenden Personen, Räumlichkeiten,
 Gegenstände oder Aufzeichnungen;
@@ -5285,13 +5311,11 @@ Strafprozessordnung
 312.0
 
 3 Ist Gefahr im Verzug, so kann die Polizei die Untersuchung der nicht einsehbaren
-
 Körperöffnungen und Körperhöhlen anordnen und ohne Befehl Durchsuchungen
 vornehmen; sie informiert darüber unverzüglich die zuständige Strafbehörde.
-4 Die
-
-Polizei kann eine angehaltene oder festgenommene Person durchsuchen,
+4 Die Polizei kann eine angehaltene oder festgenommene Person durchsuchen,
 namentlich um die Sicherheit von Personen zu gewährleisten.
+
 Art. 242
 
 Durchführung
@@ -5299,9 +5323,8 @@ Durchführung
 1 Die durchführenden Behörden oder Personen treffen geeignete Sicherheitsvorkeh-
 
 ren, um das Ziel der Massnahme zu erreichen.
-2 Sie können Personen untersagen, sich während der Durchsuchung oder Untersu-
+2 Sie können Personen untersagen, sich während der Durchsuchung oder Untersuchung zu entfernen.
 
-chung zu entfernen.
 Art. 243
 
 Zufallsfunde
@@ -5345,6 +5368,7 @@ Durchführung
 1 Die mit der Durchführung beauftragten Personen weisen zu Beginn der Mass-
 
 nahme den Hausdurchsuchungsbefehl vor.
+
 2 Anwesende Inhaberinnen und Inhaber der zu durchsuchenden Räume haben der
 
 Hausdurchsuchung beizuwohnen. Sind sie abwesend, so ist nach Möglichkeit ein
@@ -5392,6 +5416,7 @@ und dürfen von den Strafbehörden weder eingesehen noch verwendet werden.
 2 Stellt die Strafbehörde nicht innert 20 Tagen ein Entsiegelungsgesuch, so werden
 
 die versiegelten Aufzeichnungen und Gegenstände der berechtigten Person zurückgegeben.
+
 3 Stellt sie ein Entsiegelungsgesuch, so entscheidet darüber innerhalb eines Monats
 
 endgültig:
@@ -5440,6 +5465,7 @@ Grundsatz
 1 Die Untersuchung einer Person umfasst die Untersuchung ihres körperlichen oder
 
 geistigen Zustands.
+
 2 Die beschuldigte Person kann untersucht werden, um:
 
 a.
@@ -5456,7 +5482,7 @@ werden, wenn sie weder besondere Schmerzen bereiten noch die Gesundheit gefährd
 4 Gegenüber einer nicht beschuldigten Person sind Untersuchungen und Eingriffe in
 
 die körperliche Integrität gegen ihren Willen zudem nur zulässig, wenn sie unerlässlich sind, um eine Straftat nach den Artikeln 111–113, 122, 124, 140, 184, 185, 187,
-189, 190 oder 191 StGB65 aufzuklären.66
+189, 190 oder 191 StGB67 aufzuklären.68
 Art. 252
 
 Durchführung am Körper
@@ -5475,8 +5501,8 @@ Aussergewöhnliche Todesfälle
 dere für eine Straftat, oder ist die Identität des Leichnams unbekannt, so ordnet die
 Staatsanwaltschaft zur Klärung der Todesart oder zur Identifizierung des Leichnams
 
-65
-66
+67
+68
 
 SR 311.0
 Fassung gemäss Ziff. III des BG vom 30. Sept. 2011, in Kraft seit 1. Juli 2012
@@ -5493,11 +5519,13 @@ Arzt an.
 2 Bestehen nach der Legalinspektion keine Hinweise auf eine Straftat und steht die
 
 Identität fest, so gibt die Staatsanwaltschaft die Leiche zur Bestattung frei.
+
 3 Andernfalls ordnet die Staatsanwaltschaft die Sicherstellung der Leiche und wei-
 
 tere Untersuchungen durch eine rechtsmedizinische Institution, nötigenfalls die
 Obduktion an. Sie kann die Leiche oder Teile davon zurückbehalten, solange der
 Zweck der Untersuchung es erfordert.
+
 4 Die Kantone bestimmen, welche Medizinalpersonen verpflichtet sind, ausserge-
 
 wöhnliche Todesfälle den Strafbehörden zu melden.
@@ -5587,7 +5615,7 @@ Art. 259
 
 Anwendbarkeit des DNA-Profil-Gesetzes
 
-Im Übrigen findet das DNA-Profil-Gesetz vom 20. Juni 200367 Anwendung.
+Im Übrigen findet das DNA-Profil-Gesetz vom 20. Juni 200369 Anwendung.
 
 6. Kapitel:
 Erkennungsdienstliche Erfassung, Schrift- und Sprachproben
@@ -5599,12 +5627,9 @@ Erkennungsdienstliche Erfassung
 
 der erkennungsdienstlichen Erfassung werden die Körpermerkmale einer
 Person festgestellt und Abdrücke von Körperteilen genommen.
-
 2 Die Polizei, die Staatsanwaltschaft und die Gerichte, in dringenden Fällen ihre
-
 Verfahrensleitung, können die erkennungsdienstliche Erfassung anordnen.
 3 Die erkennungsdienstliche Erfassung wird in einem schriftlichen, kurz begründeten
-
 Befehl angeordnet. In dringenden Fällen kann sie mündlich angeordnet werden, ist
 aber nachträglich schriftlich zu bestätigen und zu begründen.
 4 Weigert sich die betroffene Person, sich der Anordnung der Polizei zu unterziehen,
@@ -5618,7 +5643,7 @@ Aufbewahrung und Verwendung erkennungsdienstlicher Unterlagen
 
 des Aktendossiers während folgender Dauer aufbewahrt und, sofern ein hinreichender Tatverdacht auf ein neues Delikt besteht, auch verwendet werden:
 
-67
+69
 
 a.
 
@@ -5647,6 +5672,7 @@ aufbewahrt und verwendet werden.
 
 nichten, sobald das Verfahren gegen die beschuldigte Person abgeschlossen oder
 eingestellt wurde oder entschieden wurde, es nicht an die Hand zu nehmen.
+
 4 Ist das Interesse an der Aufbewahrung und Verwendung vor Ablauf der Fristen
 
 nach den Absätzen 1–3 offensichtlich dahingefallen, so sind die erkennungsdienstlichen Unterlagen zu vernichten.
@@ -5692,6 +5718,7 @@ einzuziehen sind.
 2 Die Beschlagnahme ist mit einem schriftlichen, kurz begründeten Befehl anzuord-
 
 nen. In dringenden Fällen kann sie mündlich angeordnet werden, ist aber nachträglich schriftlich zu bestätigen.
+
 3 Ist Gefahr im Verzug, so können die Polizei oder Private Gegenstände und Ver-
 
 mögenswerte zuhanden der Staatsanwaltschaft oder der Gerichte vorläufig sicherstellen.
@@ -5718,11 +5745,11 @@ b.
 persönliche Aufzeichnungen und Korrespondenz der beschuldigten Person,
 wenn ihr Interesse am Schutz der Persönlichkeit das Strafverfolgungsinteresse überwiegt;
 
-c.68 Gegenstände und Unterlagen aus dem Verkehr der beschuldigten Person mit
+c.70 Gegenstände und Unterlagen aus dem Verkehr der beschuldigten Person mit
 Personen, die nach den Artikeln 170–173 das Zeugnis verweigern können
 und im gleichen Sachzusammenhang nicht selber beschuldigt sind;
-d.69 Gegenstände und Unterlagen aus dem Verkehr einer anderen Person mit ihrer Anwältin oder ihrem Anwalt, sofern die Anwältin oder der Anwalt nach
-dem Anwaltsgesetz vom 23. Juni 200070 zur Vertretung vor schweizerischen
+d.71 Gegenstände und Unterlagen aus dem Verkehr einer anderen Person mit ihrer Anwältin oder ihrem Anwalt, sofern die Anwältin oder der Anwalt nach
+dem Anwaltsgesetz vom 23. Juni 200072 zur Vertretung vor schweizerischen
 Gerichten berechtigt ist und im gleichen Sachzusammenhang nicht selber
 beschuldigt ist.
 2 Die Einschränkungen nach Absatz 1 gelten nicht für Gegenstände und Vermö-
@@ -5740,13 +5767,14 @@ Herausgabepflicht
 1 Die Inhaberin oder der Inhaber ist verpflichtet, Gegenstände und Vermögenswerte,
 
 die beschlagnahmt werden sollen, herauszugeben.
+
 2 Keine Herausgabepflicht haben:
 
-68
-
-69
-
 70
+
+71
+
+72
 
 a.
 
@@ -5761,7 +5789,6 @@ c.
 
 Unternehmen, wenn sie sich durch die Herausgabe selbst derart belasten
 würden, dass sie:
-1. strafrechtlich verantwortlich gemacht werden könnten, oder
 
 Fassung gemäss Ziff. I 6 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013
 (AS 2013 847; BBl 2011 8181).
@@ -5775,16 +5802,19 @@ SR 935.61
 
 Strafprozessrecht
 
+1.
 2.
 
+strafrechtlich verantwortlich gemacht werden könnten, oder
 zivilrechtlich verantwortlich gemacht werden könnten, und wenn das
 Schutzinteresse das Strafverfolgungsinteresse überwiegt.
 
 3 Die Strafbehörde kann die zur Herausgabe verpflichtete Person zur Herausgabe
 
 auffordern, ihr eine Frist setzen und sie für den Fall der Nichtbeachtung auf die
-Strafdrohung von Artikel 292 StGB71 oder die Möglichkeit einer Ordnungsbusse
+Strafdrohung von Artikel 292 StGB73 oder die Möglichkeit einer Ordnungsbusse
 hinweisen.
+
 4 Zwangsmassnahmen sind nur zulässig, wenn die Herausgabe verweigert wurde
 
 oder anzunehmen ist, dass die Aufforderung zur Herausgabe den Zweck der Massnahme vereiteln würde.
@@ -5796,7 +5826,6 @@ Durchführung
 
 anordnende Strafbehörde bestätigt im Beschlagnahmebefehl oder in einer
 separaten Quittung den Empfang der beschlagnahmten oder herausgegebenen Gegenstände und Vermögenswerte.
-
 2 Sie erstellt ein Verzeichnis und bewahrt die Gegenstände und Vermögenswerte
 
 sachgemäss auf.
@@ -5810,8 +5839,9 @@ angezeigt, mit dem Hinweis, dass eine Zahlung an die Gläubigerin oder den Gläu
 
 spieligen Unterhalt erfordern, sowie Wertpapiere oder andere Werte mit einem
 Börsen- oder Marktpreis können nach den Bestimmungen des Bundesgesetzes vom
-11. April 188972 über Schuldbetreibung und Konkurs (SchKG) sofort verwertet
+11. April 188974 über Schuldbetreibung und Konkurs (SchKG) sofort verwertet
 werden. Der Erlös wird mit Beschlag belegt.
+
 6 Der Bundesrat regelt die Anlage beschlagnahmter Vermögenswerte.
 
 Art. 267
@@ -5820,18 +5850,14 @@ Entscheid über die beschlagnahmten Gegenstände
 und Vermögenswerte
 
 1 Ist der Grund für die Beschlagnahme weggefallen, so hebt die Staatsanwaltschaft
-
 oder das Gericht die Beschlagnahme auf und händigt die Gegenstände oder Vermögenswerte der berechtigten Person aus.
 2 Ist unbestritten, dass ein Gegenstand oder Vermögenswert einer bestimmten Per-
 
 son durch die Straftat unmittelbar entzogen worden ist, so gibt die Strafbehörde ihn
 der berechtigten Person vor Abschluss des Verfahrens zurück.
-3 Ist die Beschlagnahme eines Gegenstandes oder Vermögenswertes nicht vorher
 
-aufgehoben worden, so ist über seine Rückgabe an die berechtigte Person, seine
-
-71
-72
+73
+74
 
 82
 
@@ -5842,24 +5868,26 @@ Strafprozessordnung
 
 312.0
 
+3 Ist die Beschlagnahme eines Gegenstandes oder Vermögenswertes nicht vorher
+
+aufgehoben worden, so ist über seine Rückgabe an die berechtigte Person, seine
 Verwendung zur Kostendeckung oder über seine Einziehung im Endentscheid zu
 befinden.
 4 Erheben
 
 mehrere Personen Anspruch auf Gegenstände oder Vermögenswerte,
 deren Beschlagnahme aufzuheben ist, so kann das Gericht darüber entscheiden.
-
 5 Die Strafbehörde kann die Gegenstände oder Vermögenswerte einer Person zu-
 
 sprechen und den übrigen Ansprecherinnen oder Ansprechern Frist zur Anhebung
 von Zivilklagen setzen.
-6 Sind
 
-im Zeitpunkt der Aufhebung der Beschlagnahme die Berechtigten nicht
+6 Sind im Zeitpunkt der Aufhebung der Beschlagnahme die Berechtigten nicht
 bekannt, so schreibt die Staatsanwaltschaft oder das Gericht die Gegenstände oder
 Vermögenswerte zur Anmeldung von Ansprüchen öffentlich aus. Erhebt innert fünf
 Jahren seit der Ausschreibung niemand Anspruch, so fallen die beschlagnahmten
 Gegenstände und Vermögenswerte an den Kanton oder den Bund.
+
 Art. 268
 
 Beschlagnahme zur Kostendeckung
@@ -5880,7 +5908,7 @@ der Geldstrafen und Bussen.
 mögensverhältnisse der beschuldigten Person und ihrer Familie Rücksicht.
 3 Von der Beschlagnahme ausgenommen sind Vermögenswerte, die nach den Arti-
 
-keln 92–94 SchKG73 nicht pfändbar sind.
+keln 92–94 SchKG75 nicht pfändbar sind.
 
 8. Kapitel: Geheime Überwachungsmassnahmen
 1. Abschnitt: Überwachung des Post- und Fernmeldeverkehrs
@@ -5891,6 +5919,9 @@ Voraussetzungen
 1 Die Staatsanwaltschaft kann den Post- und den Fernmeldeverkehr überwachen
 
 lassen, wenn:
+
+75
+
 a.
 
 der dringende Verdacht besteht, eine in Absatz 2 genannte Straftat sei begangen worden;
@@ -5905,12 +5936,6 @@ die bisherigen Untersuchungshandlungen erfolglos geblieben sind oder die
 Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert
 würden.
 
-2 Eine Überwachung kann zur Verfolgung der in den folgenden Artikeln aufgeführ-
-
-ten Straftaten angeordnet werden:
-
-73
-
 SR 281.1
 
 83
@@ -5919,32 +5944,34 @@ SR 281.1
 
 Strafprozessrecht
 
-a.74 StGB75: Artikel 111–113, 115, 118 Absatz 2, 122, 124, 127, 129, 135, 138–
+2 Eine Überwachung kann zur Verfolgung der in den folgenden Artikeln aufgeführ-
+
+ten Straftaten angeordnet werden:
+
+a.76 StGB77: Artikel 111–113, 115, 118 Absatz 2, 122, 124, 127, 129, 135, 138–
 140, 143, 144 Absatz 3, 144bis Ziffer 1 Absatz 2 und Ziffer 2 Absatz 2, 146–
 148, 156, 157 Ziffer 2, 158 Ziffer 1 Absatz 3 und Ziffer 2, 160, 163 Ziffer 1,
 180 –185bis, 187, 188 Ziffer 1, 189–191, 192 Absatz 1, 195–197, 221 Absätze 1 und 2, 223 Ziffer 1, 224 Absatz 1, 226, 227 Ziffer 1 Absatz 1, 228 Ziffer 1 Absatz 1, 230bis, 231, 232 Ziffer 1, 233 Ziffer 1, 234 Absatz 1, 237 Ziffer 1, 238 Absatz 1, 240 Absatz 1, 242, 244, 251 Ziffer 1, 258, 259 Absatz 1,
 260bis–260quinquies, 261bis, 264–267, 271, 272 Ziffer 2, 273, 274 Ziffer 1 Absatz 2, 285, 301, 303 Ziffer 1, 305, 305bis Ziffer 2, 310, 312, 314, 317 Ziffer
 1, 319, 322ter, 322quater und 322septies;
-b.76 Bundesgesetz vom 16. Dezember 200577 über die Ausländerinnen und Ausländer: Artikel 116 Absatz 3 und 118 Absatz 3;
-Bundesgesetz vom 22. Juni 200178 zum Haager Adoptionsübereinkommen
+b.78 Bundesgesetz vom 16. Dezember 200579 über die Ausländerinnen und Ausländer: Artikel 116 Absatz 3 und 118 Absatz 3;
+Bundesgesetz vom 22. Juni 200180 zum Haager Adoptionsübereinkommen
 und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen: Artikel 24;
 
 c.
 
-d.79 Kriegsmaterialgesetz vom 13. Dezember 199680: Artikel 33 Absatz 2 und
+d.81 Kriegsmaterialgesetz vom 13. Dezember 199682: Artikel 33 Absatz 2 und
 34–35b;
-e.
-
-Kernenergiegesetz vom 21. März 200381: Artikel 88 Absätze 1 und 2, 89
+Kernenergiegesetz vom 21. März 200383: Artikel 88 Absätze 1 und 2, 89
 Absätze 1 und 2 und 90 Absatz 1;
 
-f.82 Betäubungsmittelgesetz vom 3. Oktober 195183: Artikel 19 Absatz 2 sowie
+e.
+
+f.84 Betäubungsmittelgesetz vom 3. Oktober 195185: Artikel 19 Absatz 2 sowie
 20 Absatz 2;
 
-74
-
-75
 76
+
 77
 78
 79
@@ -5961,15 +5988,11 @@ f.82 Betäubungsmittelgesetz vom 3. Oktober 195183: Artikel 19 Absatz 2 sowie
 
 g.
 
-Umweltschutzgesetz vom 7. Oktober 198384: Artikel 60 Absatz 1 Buchstaben g–i sowie m und o;
+Umweltschutzgesetz vom 7. Oktober 198386: Artikel 60 Absatz 1 Buchstaben g–i sowie m und o;
 
 h.
 
-Güterkontrollgesetz vom 13. Dezember 199685: Artikel 14 Absatz 2;
-
-i.86
-
-Sportförderungsgesetz vom 17. Juni 201187: Artikel 22 Absatz 2;
+Güterkontrollgesetz vom 13. Dezember 199687: Artikel 14 Absatz 2;
 
 Fassung gemäss Anhang 2 Ziff. 2 des BB vom 18. Dez. 2015 über die Genehmigung und
 die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem
@@ -5988,19 +6011,17 @@ Berichtigung der RedK der BVers vom 19. Sept. 2011, veröffentlicht am 4. Okt. 2
 SR 812.121
 SR 814.01
 SR 946.202
-Eingefügt durch Art. 34 Ziff. 2 des Sportförderungsgesetzes vom 17. Juni 2011, in
-Kraft seit 1. Okt. 2012 (AS 2012 3953; BBl 2009 8189).
-SR 415.0
 
 Strafprozessordnung
 
 312.0
 
-j.88 Finanzmarktinfrastrukturgesetz vom 19. Juni 201589: Artikel 154 und 155.
+i.88 Sportförderungsgesetz vom 17. Juni 201189: Artikel 22 Absatz 2;
+j.90 Finanzmarktinfrastrukturgesetz vom 19. Juni 201591: Artikel 154 und 155.
 3 Wird die Beurteilung einer der militärischen Gerichtsbarkeit unterstehenden Straf-
 
 tat der zivilen Gerichtsbarkeit übertragen, so kann die Überwachung des Post- und
-Fernmeldeverkehrs auch angeordnet werden zur Verfolgung der in Artikel 70 Absatz 2 des Militärstrafprozesses vom 23. März 197990 aufgeführten Straftaten.
+Fernmeldeverkehrs auch angeordnet werden zur Verfolgung der in Artikel 70 Absatz 2 des Militärstrafprozesses vom 23. März 197992 aufgeführten Straftaten.
 Art. 270
 
 Gegenstand der Überwachung
@@ -6042,19 +6063,17 @@ besondere Gründe die Direktschaltung erfordern.
 den Artikeln 170–173 genannte Person das Zeugnis verweigern könnte, aus den
 Verfahrensakten auszusondern und sofort zu vernichten; sie dürfen nicht verwendet
 werden.
-Art. 272
-
-Genehmigungspflicht und Rahmenbewilligung
-
-1 Die Überwachung des Post- und des Fernmeldeverkehrs bedarf der Genehmigung
-
-durch das Zwangsmassnahmengericht.
 
 88
-
 89
 90
 
+91
+92
+
+Eingefügt durch Art. 34 Ziff. 2 des Sportförderungsgesetzes vom 17. Juni 2011, in
+Kraft seit 1. Okt. 2012 (AS 2012 3953; BBl 2009 8189).
+SR 415.0
 Eingefügt durch Ziff. II 4 des BG vom 28. Sept. 2012 (AS 2013 1105; BBl 2011 6875).
 Fassung gemäss Anhang Ziff. 4 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
@@ -6066,6 +6085,14 @@ SR 322.1
 312.0
 
 Strafprozessrecht
+
+Art. 272
+
+Genehmigungspflicht und Rahmenbewilligung
+
+1 Die Überwachung des Post- und des Fernmeldeverkehrs bedarf der Genehmigung
+
+durch das Zwangsmassnahmengericht.
 
 2 Ergeben die Ermittlungen, dass die zu überwachende Person in rascher Folge den
 
@@ -6084,7 +6111,7 @@ Verkehrs- und Rechnungsdaten, Teilnehmeridentifikation
 
 1 Besteht der dringende Verdacht, ein Verbrechen oder Vergehen oder eine Übertre-
 
-tung nach Artikel 179septies StGB91 sei begangen worden, und sind die Voraussetzungen nach Artikel 269 Absatz 1 Buchstaben b und c erfüllt, so kann die Staatsanwaltschaft Auskunft verlangen:
+tung nach Artikel 179septies StGB93 sei begangen worden, und sind die Voraussetzungen nach Artikel 269 Absatz 1 Buchstaben b und c erfüllt, so kann die Staatsanwaltschaft Auskunft verlangen:
 a.
 
 darüber, wann und mit welchen Personen oder Anschlüssen die überwachte
@@ -6119,22 +6146,21 @@ die Begründung und die für die Genehmigung wesentlichen Verfahrensakten.
 seit der Anordnung der Überwachung oder der Auskunftserteilung. Es kann die
 Genehmigung vorläufig oder mit Auflagen erteilen oder eine Ergänzung der Akten
 oder weitere Abklärungen verlangen.
-3 Das Zwangsmassnahmengericht eröffnet den Entscheid unverzüglich der Staats-
 
-anwaltschaft sowie dem Dienst für die Überwachung des Post- und Fernmeldeverkehrs nach Artikel 2 des Bundesgesetzes vom 6. Oktober 200092 betreffend die
-Überwachung des Post- und Fernmeldeverkehrs.
-91
-92
+93
 
 86
 
 SR 311.0
-SR 780.1
 
 Strafprozessordnung
 
 312.0
 
+3 Das Zwangsmassnahmengericht eröffnet den Entscheid unverzüglich der Staats-
+
+anwaltschaft sowie dem Dienst für die Überwachung des Post- und Fernmeldeverkehrs nach Artikel 2 des Bundesgesetzes vom 6. Oktober 200094 betreffend die
+Überwachung des Post- und Fernmeldeverkehrs.
 4 Die Genehmigung äussert sich ausdrücklich darüber, ob:
 
 a.
@@ -6196,10 +6222,7 @@ Zufallsfunde
 ordnung aufgeführten bekannt, so können die Erkenntnisse gegen die beschuldigte
 Person verwendet werden, wenn zur Verfolgung dieser Straftaten eine Überwachung
 hätte angeordnet werden dürfen.
-1bis Werden durch die Überwachung nach Artikel 3 des Bundesgesetzes vom
-6. Oktober 200093 betreffend die Überwachung des Post- und Fernmeldeverkehrs
-
-93
+94
 
 SR 780.1
 
@@ -6209,19 +6232,28 @@ SR 780.1
 
 Strafprozessrecht
 
-strafbare Handlungen bekannt, so dürfen die Erkenntnisse unter den Voraussetzungen der Absätze 2 und 3 verwendet werden.94
+1bis Werden
+
+durch die Überwachung nach Artikel 3 des Bundesgesetzes vom
+6. Oktober 200095 betreffend die Überwachung des Post- und Fernmeldeverkehrs
+strafbare Handlungen bekannt, so dürfen die Erkenntnisse unter den Voraussetzungen der Absätze 2 und 3 verwendet werden.96
 2 Erkenntnisse über Straftaten einer Person, die in der Anordnung keiner strafbaren
 
 Handlung beschuldigt wird, können verwendet werden, wenn die Voraussetzungen
 für eine Überwachung dieser Person erfüllt sind.
-3 In Fällen nach den Absätzen 1, 1bis und 2 ordnet die Staatsanwaltschaft unverzüglich die Überwachung an und leitet das Genehmigungsverfahren ein.95
+
+3 In Fällen nach den Absätzen 1, 1bis und 2 ordnet die Staatsanwaltschaft unverzüg-
+
+lich die Überwachung an und leitet das Genehmigungsverfahren ein.97
+
 4 Aufzeichnungen, die nicht als Zufallsfunde verwendet werden dürfen, sind von den
 
 Verfahrensakten gesondert aufzubewahren und nach Abschluss des Verfahrens zu
 vernichten.
-5 Für die Fahndung nach gesuchten Personen dürfen sämtliche Erkenntnisse einer
 
+5 Für die Fahndung nach gesuchten Personen dürfen sämtliche Erkenntnisse einer
 Überwachung verwendet werden.
+
 Art. 279
 
 Mitteilung
@@ -6230,9 +6262,8 @@ Mitteilung
 
 Artikel 270 Buchstabe b überwachten Drittpersonen spätestens mit Abschluss des
 Vorverfahrens Grund, Art und Dauer der Überwachung mit.
-2 Die Mitteilung kann mit Zustimmung des Zwangsmassnahmengerichts aufgescho-
+2 Die Mitteilung kann mit Zustimmung des Zwangsmassnahmengerichts aufgeschoben oder unterlassen werden, wenn:
 
-ben oder unterlassen werden, wenn:
 a.
 
 die Erkenntnisse nicht zu Beweiszwecken verwendet werden; und
@@ -6253,15 +6284,25 @@ Art. 280
 Zweck des Einsatzes
 
 Die Staatsanwaltschaft kann technische Überwachungsgeräte einsetzen, um:
+a.
 
-94
 95
+96
+97
 
 88
 
-a.
-
 das nicht öffentlich gesprochene Wort abzuhören oder aufzuzeichnen;
+
+SR 780.1
+Eingefügt durch Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Fassung gemäss Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+
+Strafprozessordnung
+
+312.0
 
 b.
 
@@ -6272,16 +6313,7 @@ c.
 
 den Standort von Personen oder Sachen festzustellen.
 
-Eingefügt durch Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-Fassung gemäss Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-
-Strafprozessordnung
-
 Art. 281
-
-312.0
 
 Voraussetzung und Durchführung
 
@@ -6384,15 +6416,13 @@ b.
 zivilrechtlich verantwortlich gemacht werden könnten, und wenn das Schutzinteresse das Strafverfolgungsinteresse überwiegt.
 
 3 Die Kontoberechtigten werden nach Massgabe von Artikel 279 Absätze 1 und 2
-
 nachträglich über die Massnahme informiert.
 4 Personen, deren Bankverkehr überwacht wurde, können Beschwerde nach den
-
 Artikeln 393–397 führen. Die Beschwerdefrist beginnt mit Erhalt der Mitteilung zu
 laufen.
 
-5. Abschnitt:96 Verdeckte Ermittlung
-Art. 285a97
+5. Abschnitt:98 Verdeckte Ermittlung
+Art. 285a99
 
 Begriff
 
@@ -6403,8 +6433,8 @@ Verhalten zu Personen Kontakte knüpfen mit dem Ziel, ein Vertrauensverhältnis
 aufzubauen und in ein kriminelles Umfeld einzudringen, um besonders schwere
 Straftaten aufzuklären.
 
-96
-97
+98
+99
 
 90
 
@@ -6439,34 +6469,38 @@ würden.
 2 Die
 
 verdeckte Ermittlung kann zur Verfolgung der in den folgenden Artikeln aufgeführten Straftaten eingesetzt werden:
-a.98 StGB99: Artikel 111–113, 122, 124, 129, 135, 138–140, 143 Absatz 1, 144
+a.100 StGB101: Artikel 111–113, 122, 124, 129, 135, 138–140, 143 Absatz 1, 144
 Absatz 3, 144bis Ziffer 1 Absatz 2 und Ziffer 2 Absatz 2, 146 Absätze 1 und
 2, 147 Absätze 1 und 2, 148, 156, 160, 182–185bis, 187, 188 Ziffer 1, 189
 Absätze 1 und 3, 190 Absätze 1 und 3, 191, 192 Absatz 1, 195, 196, 197 Absätze 3–5, 221 Absätze 1 und 2, 223 Ziffer 1, 224 Absatz 1, 227 Ziffer 1 Absatz 1, 228 Ziffer 1 Absatz 1, 230bis, 231, 232 Ziffer 1, 233 Ziffer 1, 234 Absatz 1, 237 Ziffer 1, 238 Absatz 1, 240 Absatz 1, 242, 244 Absatz 2, 251
 Ziffer 1, 260bis–260quinquies, 264–267, 271, 272 Ziffer 2, 273, 274 Ziffer 1
 Absatz 2, 301, 305bis Ziffer 2, 310, 322ter, 322quater und 322septies;
-b.100 Bundesgesetz vom 16. Dezember 2005101 über die Ausländerinnen und Ausländer: Artikel 116 Absatz 3 und 118 Absatz 3;
+b.102 Bundesgesetz vom 16. Dezember 2005103 über die Ausländerinnen und Ausländer: Artikel 116 Absatz 3 und 118 Absatz 3;
 c.
 
-Bundesgesetz vom 22. Juni 2001102 zum Haager Adoptionsübereinkommen
+Bundesgesetz vom 22. Juni 2001104 zum Haager Adoptionsübereinkommen
 und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen: Artikel 24;
 
-d.103 Kriegsmaterialgesetz vom 13. Dezember 1996104: Artikel 33 Absatz 2 und
+d.105 Kriegsmaterialgesetz vom 13. Dezember 1996106: Artikel 33 Absatz 2 und
 34–35b;
 e.
 
-98
+Kernenergiegesetz vom 21. März 2003107: Artikel 88 Absätze 1 und 2, 89
+Absätze 1 und 2 und 90 Absatz 1;
 
-99
+f.108 Betäubungsmittelgesetz vom 3. Oktober 1951109: Artikel 19 Absatz 2 sowie
+20 Absatz 2;
 100
+
 101
 102
 103
 104
 105
-
-Kernenergiegesetz vom 21. März 2003105: Artikel 88 Absätze 1 und 2, 89
-Absätze 1 und 2 und 90 Absatz 1;
+106
+107
+108
+109
 
 Fassung gemäss Anhang 2 Ziff. 2 des BB vom 18. Dez. 2015 über die Genehmigung und
 die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem
@@ -6480,6 +6514,9 @@ Fassung gemäss Ziff. II des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013
 (AS 2013 295; BBl 2011 5905).
 SR 514.51
 SR 732.1
+Berichtigung der RedK der BVers vom 19. Sept. 2011, veröffentlicht am 4. Okt. 2011
+(AS 2011 4487).
+SR 812.121
 
 91
 
@@ -6487,17 +6524,15 @@ SR 732.1
 
 Strafprozessrecht
 
-f.106 Betäubungsmittelgesetz vom 3. Oktober 1951107: Artikel 19 Absatz 2 sowie
-20 Absatz 2;
 g.
 
-Güterkontrollgesetz vom 13. Dezember 1996108: Artikel 14 Absatz 2;
+Güterkontrollgesetz vom 13. Dezember 1996110: Artikel 14 Absatz 2;
 
-h.109 Sportförderungsgesetz vom 17. Juni 2011110: Artikel 22 Absatz 2.
+h.111 Sportförderungsgesetz vom 17. Juni 2011112: Artikel 22 Absatz 2.
 3 Wird die Beurteilung einer der militärischen Gerichtsbarkeit unterstehenden straf-
 
 baren Handlung der zivilen Gerichtsbarkeit übertragen, so kann die verdeckte Ermittlung auch zur Verfolgung der in Artikel 70 Absatz 2 des Militärstrafprozesses
-vom 23. März 1979111 aufgeführten Straftaten angeordnet werden.
+vom 23. März 1979113 aufgeführten Straftaten angeordnet werden.
 Art. 287
 
 Anforderungen an die eingesetzten Personen
@@ -6518,36 +6553,45 @@ auch wenn sie nicht über eine polizeiliche Ausbildung verfügen.
 
 der Regel von ihrer bisherigen Führungsperson geführt.
 Art. 288
+
 1 Die
 
 Legende und Zusicherung der Anonymität
 
 Polizei stattet verdeckte Ermittlerinnen oder Ermittler mit einer Legende
 
-aus.112
+aus.114
+
 2 Die Staatsanwaltschaft kann verdeckten Ermittlerinnen oder Ermittlern zusichern,
 
 dass ihre wahre Identität auch dann nicht preisgegeben wird, wenn sie in einem
-Gerichtsverfahren als Auskunftspersonen oder Zeuginnen oder Zeugen auftreten.113
+Gerichtsverfahren als Auskunftspersonen oder Zeuginnen oder Zeugen auftreten.115
+
 3 Begehen verdeckte Ermittlerinnen oder Ermittler während ihres Einsatzes eine
 
 Straftat, so entscheidet das Zwangsmassnahmengericht, unter welcher Identität das
 Strafverfahren geführt wird.
+Art. 289
 
-106
-107
-108
-109
+Genehmigungsverfahren
+
+1 Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers bedarf
+
+der Genehmigung durch das Zwangsmassnahmengericht.
+
+2 Die Staatsanwaltschaft reicht dem Zwangsmassnahmengericht innert 24 Stunden
+
+seit der Anordnung der verdeckten Ermittlung folgende Unterlagen ein:
+
 110
 111
 112
 113
+114
+115
 
 92
 
-Berichtigung der RedK der BVers vom 19. Sept. 2011, veröffentlicht am 4. Okt. 2011
-(AS 2011 4487).
-SR 812.121
 SR 946.202
 Eingefügt durch Art. 34 Ziff. 2 des Sportförderungsgesetzes vom 17. Juni 2012, in
 Kraft seit 1. Okt. 2012 (AS 2012 3953; BBl 2009 8189).
@@ -6560,18 +6604,8 @@ Fahndung, in Kraft seit 1. Mai 2013 (AS 2013 1051; BBl 2012 5591 5609).
 
 Strafprozessordnung
 
-Art. 289
-
 312.0
 
-Genehmigungsverfahren
-
-1 Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers bedarf
-
-der Genehmigung durch das Zwangsmassnahmengericht.
-2 Die Staatsanwaltschaft reicht dem Zwangsmassnahmengericht innert 24 Stunden
-
-seit der Anordnung der verdeckten Ermittlung folgende Unterlagen ein:
 a.
 
 die Anordnung;
@@ -6587,7 +6621,10 @@ oder mit Auflagen erteilen oder eine Ergänzung der Akten oder weitere Abklärun
 verlangen.
 4 Die Genehmigung äussert sich ausdrücklich darüber, ob es erlaubt ist:
 
-a.114 Urkunden zum Aufbau oder zur Aufrechterhaltung einer Legende herzustellen oder zu verändern;
+a.
+
+Urkunden zum Aufbau oder zur Aufrechterhaltung einer Legende herzustellen oder zu verändern;
+
 b.
 
 die Anonymität zuzusichern;
@@ -6597,7 +6634,6 @@ c.
 Personen einzusetzen, die über keine polizeiliche Ausbildung verfügen.
 
 5 Die Genehmigung wird für höchstens 12 Monate erteilt. Sie kann einmal oder
-
 mehrmals um jeweils 6 Monate verlängert werden. Ist eine Verlängerung notwendig,
 so stellt die Staatsanwaltschaft vor Ablauf der bewilligten Dauer einen begründeten
 Verlängerungsantrag.
@@ -6623,17 +6659,8 @@ Einsatzes der direkten Weisungsbefugnis der Führungsperson. Während des Einsat
 
 a.
 
-114
-
 Sie instruiert die verdeckte Ermittlerin oder den verdeckten Ermittler detailliert und fortlaufend über Auftrag und Befugnisse sowie über den Umgang
 mit der Legende.
-Die Änd. betrifft nur den französischen Text (AS 2017 4095).
-
-93
-
-312.0
-
-Strafprozessrecht
 
 b.
 
@@ -6648,14 +6675,19 @@ Ermittlers schriftlich fest und führt ein vollständiges Dossier über den Eins
 d.
 
 Sie informiert die Staatsanwaltschaft laufend und vollständig über den Einsatz.
+93
 
+312.0
 Art. 292
+
+Strafprozessrecht
 
 Pflichten der verdeckten Ermittlerinnen und Ermittler
 
 1 Verdeckte Ermittlerinnen und Ermittler führen ihren Einsatz im Rahmen der In-
 
 struktionen pflichtgemäss durch.
+
 2 Sie berichten der Führungsperson laufend und vollständig über ihre Tätigkeit und
 
 ihre Feststellungen.
@@ -6667,12 +6699,12 @@ Mass der zulässigen Einwirkung
 
 wecken und die Tatbereitschaft nicht auf schwerere Straftaten lenken. Sie haben sich
 auf die Konkretisierung eines vorhandenen Tatentschlusses zu beschränken.
-2 Ihre Tätigkeit darf für den Entschluss zu einer konkreten Straftat nur von unterge-
 
-ordneter Bedeutung sein.
+2 Ihre Tätigkeit darf für den Entschluss zu einer konkreten Straftat nur von untergeordneter Bedeutung sein.
 3 Wenn erforderlich, dürfen sie zur Anbahnung des Hauptgeschäftes Probekäufe
 
 tätigen oder ihre wirtschaftliche Leistungsfähigkeit dokumentieren.
+
 4 Überschreitet eine verdeckte Ermittlerin oder ein verdeckter Ermittler das Mass der
 
 zulässigen Einwirkung, so ist dies bei der Zumessung der Strafe für die beeinflusste
@@ -6683,7 +6715,7 @@ Einsatz bei der Verfolgung von Delikten
 gegen das Betäubungsmittelgesetz
 
 Verdeckte Ermittlerinnen und Ermittler sind nicht nach den Artikeln 19 sowie 20–22
-des Betäubungsmittelgesetzes vom 3. Oktober 1951115 strafbar, soweit sie im Rahmen einer genehmigten verdeckten Ermittlung handeln.
+des Betäubungsmittelgesetzes vom 3. Oktober 1951116 strafbar, soweit sie im Rahmen einer genehmigten verdeckten Ermittlung handeln.
 Art. 295
 
 Vorzeigegeld
@@ -6693,17 +6725,8 @@ Vorzeigegeld
 Scheingeschäfte und die Dokumentation der wirtschaftlichen Leistungsfähigkeit
 benötigten Geldbeträge in der erforderlichen Menge und Art zur Verfügung stellen.
 
-115
-
-94
-
-SR 812.121
-
-Strafprozessordnung
-
-312.0
-
 2 Der Antrag ist mit einer kurzen Sachverhaltsdarstellung an das Bundesamt für
+
 Polizei zu richten.
 3 Die Staatsanwaltschaft trifft die notwendigen Vorkehrungen zum Schutze des zur
 
@@ -6717,6 +6740,16 @@ Zufallsfunde
 
 Anordnung genannte Straftat hindeuten, dürfen verwertet werden, wenn zur Aufklärung der neu entdeckten Straftat eine verdeckte Ermittlung hätte angeordnet werden
 dürfen.
+116
+
+94
+
+SR 812.121
+
+Strafprozessordnung
+
+312.0
+
 2 Die Staatsanwaltschaft ordnet unverzüglich die verdeckte Ermittlung an und leitet
 
 das Genehmigungsverfahren ein.
@@ -6739,9 +6772,7 @@ c.
 die verdeckte Ermittlerin oder der verdeckte Ermittler oder die Führungsperson Instruktionen nicht befolgt oder in anderer Weise ihre Pflichten nicht
 erfüllt, namentlich die Staatsanwaltschaft wissentlich falsch informiert.
 
-2 Sie teilt in den Fällen nach Absatz 1 Buchstaben a und c dem Zwangsmassnah-
-
-mengericht die Beendigung des Einsatzes mit.
+2 Sie teilt in den Fällen nach Absatz 1 Buchstaben a und c dem Zwangsmassnahmengericht die Beendigung des Einsatzes mit.
 3 Bei der Beendigung ist darauf zu achten, dass weder die verdeckte Ermittlerin oder
 
 der verdeckte Ermittler noch in die Ermittlung einbezogene Dritte einer abwendbaren Gefahr ausgesetzt werden.
@@ -6752,9 +6783,9 @@ Mitteilung
 1 Die Staatsanwaltschaft teilt der beschuldigten Person spätestens mit Abschluss des
 
 Vorverfahrens mit, dass gegen sie verdeckt ermittelt worden ist.
-2 Die Mitteilung kann mit Zustimmung des Zwangsmassnahmengerichts aufgescho-
 
-ben oder unterlassen werden, wenn:
+2 Die Mitteilung kann mit Zustimmung des Zwangsmassnahmengerichts aufgeschoben oder unterlassen werden, wenn:
+
 a.
 
 die Erkenntnisse nicht zu Beweiszwecken verwendet werden; und
@@ -6768,13 +6799,7 @@ der Aufschub oder die Unterlassung zum Schutze überwiegender öffentlicher oder
 keln 393–397 führen. Die Beschwerdefrist beginnt mit Erhalt der Mitteilung zu
 laufen.
 
-95
-
-312.0
-
-Strafprozessrecht
-
-5a. Abschnitt:116 Verdeckte Fahndung
+5a. Abschnitt:117 Verdeckte Fahndung
 Art. 298a
 
 Begriff
@@ -6782,6 +6807,18 @@ Begriff
 1 Verdeckte Fahndung liegt vor, wenn Angehörige der Polizei im Rahmen kurzer
 
 Einsätze in einer Art und Weise, dass ihre wahre Identität und Funktion nicht erkennbar ist, Verbrechen und Vergehen aufzuklären versuchen und dabei insbesondere Scheingeschäfte abschliessen oder den Willen zum Abschluss vortäuschen.
+
+117
+
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 über die verdeckte Ermittlung und
+Fahndung, in Kraft seit 1. Mai 2013 (AS 2013 1051; BBl 2012 5591 5609).
+
+95
+
+312.0
+
+Strafprozessrecht
+
 2 Verdeckte Fahnderinnen und Fahnder werden nicht mit einer Legende im Sinne
 
 von Artikel 285a ausgestattet. Ihre wahre Identität und Funktion wird in den Verfahrensakten und bei Einvernahmen offengelegt.
@@ -6811,9 +6848,10 @@ Anforderungen an die eingesetzten Personen und Durchführung
 1 Für die Anforderungen an die eingesetzten Personen gilt Artikel 287 sinngemäss.
 
 Der Einsatz von Personen nach Artikel 287 Absatz 1 Buchstabe b ist ausgeschlossen.
-2 Für Stellung, Aufgaben und Pflichten der verdeckten Fahnderinnen und Fahnder
 
+2 Für Stellung, Aufgaben und Pflichten der verdeckten Fahnderinnen und Fahnder
 sowie der Führungspersonen gelten die Artikel 291–294 sinngemäss.
+
 Art. 298d
 
 Beendigung und Mitteilung
@@ -6821,27 +6859,16 @@ Beendigung und Mitteilung
 1 Die anordnende Polizei oder Staatsanwaltschaft beendet die verdeckte Fahndung
 
 unverzüglich, wenn:
-
-116
-
-96
-
 a.
 
 die Voraussetzungen nicht mehr erfüllt sind;
 
 b.
 
-im Falle einer Anordnung durch die Polizei die Genehmigung der Fortsetzung durch die Staatsanwaltschaft verweigert wird; oder
-
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 über die verdeckte Ermittlung und
-Fahndung, in Kraft seit 1. Mai 2013 (AS 2013 1051; BBl 2012 5591 5609).
-
-Strafprozessordnung
+im Falle einer Anordnung durch die Polizei die Genehmigung der Fortsetung
+durch die Staatsanwaltschaft verweigert wird; oder
 
 c.
-
-312.0
 
 die verdeckte Fahnderin oder der verdeckte Fahnder oder die Führungsperson Instruktionen nicht befolgt oder in anderer Weise ihre Pflichten nicht erfüllt, namentlich die Staatsanwaltschaft wissentlich falsch informiert oder
 die Zielperson in unzulässiger Weise zu beeinflussen versucht.
@@ -6855,6 +6882,12 @@ verdeckte Fahnder keiner abwendbaren Gefahr ausgesetzt wird.
 4 Für die Mitteilung der verdeckten Fahndung gilt Artikel 298 Absätze 1 und 3
 
 sinngemäss.
+
+96
+
+Strafprozessordnung
+
+312.0
 
 6. Titel: Vorverfahren
 1. Kapitel: Allgemeine Bestimmungen
@@ -6904,18 +6937,12 @@ Anzeigerecht
 1 Jede Person ist berechtigt, Straftaten bei einer Strafverfolgungsbehörde schriftlich
 
 oder mündlich anzuzeigen.
+
 2 Die Strafverfolgungsbehörde teilt der anzeigenden Person auf deren Anfrage mit,
 
 ob ein Strafverfahren eingeleitet und wie es erledigt wird.
-3 Der anzeigenden Person, die weder geschädigt noch Privatklägerin oder Privat-
 
-kläger ist, stehen keine weitergehenden Verfahrensrechte zu.
-
-97
-
-312.0
-
-Strafprozessrecht
+3 Der anzeigenden Person, die weder geschädigt noch Privatklägerin oder Privatkläger ist, stehen keine weitergehenden Verfahrensrechte zu.
 
 Art. 302
 
@@ -6929,6 +6956,13 @@ Behörde anzuzeigen, soweit sie für die Verfolgung nicht selber zuständig sind
 3 Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168,
 
 169 und 180 Absatz 1 zur Aussage- oder Zeugnisverweigerung berechtigt sind.
+
+97
+
+312.0
+
+Strafprozessrecht
+
 Art. 303
 
 Antrags- und Ermächtigungsdelikte
@@ -6936,6 +6970,7 @@ Antrags- und Ermächtigungsdelikte
 1 Bei Straftaten, die nur auf Antrag oder nach Ermächtigung verfolgt werden, wird
 
 ein Vorverfahren erst eingeleitet, wenn der Strafantrag gestellt oder die Ermächtigung erteilt wurde.
+
 2 Die zuständige Behörde kann schon vorher die unaufschiebbaren sichernden Mas-
 
 snahmen treffen.
@@ -6946,16 +6981,17 @@ Form des Strafantrags
 1 Der Strafantrag ist bei der Polizei, der Staatsanwaltschaft oder der Übertretungs-
 
 strafbehörde schriftlich einzureichen oder mündlich zu Protokoll zu geben.
+
 2 Verzicht und Rückzug des Strafantrags bedürfen der gleichen Form.
 
-Art. 305117
+Art. 305118
 
-Information des Opfers und Meldung118
+Information des Opfers und Meldung119
 
 1 Die Polizei und die Staatsanwaltschaft informieren das Opfer bei der jeweils ersten
 
 Einvernahme umfassend über seine Rechte und Pflichten im Strafverfahren.
-2 Sie informieren bei gleicher Gelegenheit zudem über:119
+2 Sie informieren bei gleicher Gelegenheit zudem über:120
 
 a.
 
@@ -6969,19 +7005,23 @@ c.
 
 die Frist für die Einreichung von Gesuchen um Entschädigung und Genugtuung;
 
-d.120 das Recht nach Artikel 92a StGB, zu verlangen, über Entscheide und Tatsachen zum Straf- und Massnahmenvollzug der verurteilten Person informiert zu werden.
+d.121 das Recht nach Artikel 92a StGB, zu verlangen, über Entscheide und Tatsachen zum Straf- und Massnahmenvollzug der verurteilten Person informiert zu werden.
 3 Sie melden Name und Adresse des Opfers einer Beratungsstelle, sofern dieses
 
 damit einverstanden ist.
-117
+
+4 Die Absätze 1–3 finden auf Angehörige des Opfers sinngemäss Anwendung.
+5 Die Einhaltung der Bestimmungen dieses Artikels ist zu protokollieren.
+
+118
 
 Fassung gemäss Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-118 Fassung gemäss Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
-Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 119 Fassung gemäss Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
 Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-120 Eingefügt durch Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
+120 Fassung gemäss Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
+Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
+121 Eingefügt durch Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
 Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 
 98
@@ -6989,9 +7029,6 @@ Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 Strafprozessordnung
 
 312.0
-
-4 Die Absätze 1–3 finden auf Angehörige des Opfers sinngemäss Anwendung.
-5 Die Einhaltung der Bestimmungen dieses Artikels ist zu protokollieren.
 
 2. Kapitel: Polizeiliches Ermittlungsverfahren
 Art. 306
@@ -7018,9 +7055,9 @@ tatverdächtige Personen nötigenfalls anzuhalten und festzunehmen oder nach
 ihnen zu fahnden.
 
 3 Sie richtet sich bei ihrer Tätigkeit nach den Vorschriften über die Untersuchung,
-
 die Beweismittel und die Zwangsmassnahmen; vorbehalten bleiben besondere
 Bestimmungen dieses Gesetzes.
+
 Art. 307
 
 Zusammenarbeit mit der Staatsanwaltschaft
@@ -7039,7 +7076,6 @@ Polizei hält ihre Feststellungen und die von ihr getroffenen Massnahmen
 laufend in schriftlichen Berichten fest und übermittelt diese nach Abschluss ihrer
 Ermittlungen zusammen mit den Anzeigen, Protokollen, weiteren Akten sowie
 sichergestellten Gegenständen und Vermögenswerten umgehend der Staatsanwaltschaft.
-
 4 Sie kann von der Berichterstattung absehen, wenn:
 
 a.
@@ -7052,12 +7088,6 @@ b.
 keine Zwangsmassnahmen oder andere formalisierte Ermittlungshandlungen
 durchgeführt worden sind.
 
-99
-
-312.0
-
-Strafprozessrecht
-
 3. Kapitel: Untersuchung durch die Staatsanwaltschaft
 1. Abschnitt: Aufgaben der Staatsanwaltschaft
 Art. 308
@@ -7067,9 +7097,17 @@ Begriff und Zweck der Untersuchung
 1 In der Untersuchung klärt die Staatsanwaltschaft den Sachverhalt tatsächlich und
 
 rechtlich so weit ab, dass sie das Vorverfahren abschliessen kann.
+
+99
+
+312.0
+
+Strafprozessrecht
+
 2 Ist eine Anklage oder der Erlass eines Strafbefehls zu erwarten, so klärt sie die
 
 persönlichen Verhältnisse der beschuldigten Person ab.
+
 3 Soll Anklage erhoben werden, so hat die Untersuchung dem Gericht die für die
 
 Beurteilung von Schuld und Strafe wesentlichen Grundlagen zu liefern.
@@ -7094,12 +7132,12 @@ sie im Sinne von Artikel 307 Absatz 1 durch die Polizei informiert worden
 ist.
 
 2 Sie kann polizeiliche Berichte und Strafanzeigen, aus denen der Tatverdacht nicht
-
 deutlich hervorgeht, der Polizei zur Durchführung ergänzender Ermittlungen überweisen.
 3 Sie eröffnet die Untersuchung in einer Verfügung; darin bezeichnet sie die be-
 
 schuldigte Person und die Straftat, die ihr zur Last gelegt wird. Die Verfügung
 braucht nicht begründet und eröffnet zu werden. Sie ist nicht anfechtbar.
+
 4 Die Staatsanwaltschaft verzichtet auf die Eröffnung, wenn sie sofort eine Nichtan-
 
 handnahmeverfügung oder einen Strafbefehl erlässt.
@@ -7194,6 +7232,7 @@ ein Sachentscheid von der weiteren Entwicklung der Tatfolgen abhängt.
 2 Im Fall von Absatz 1 Buchstabe c ist die Sistierung auf 3 Monate befristet; sie
 
 kann einmal um 3 Monate verlängert werden.
+
 3 Vor der Sistierung erhebt die Staatsanwaltschaft die Beweise, deren Verlust zu
 
 befürchten ist. Ist die Täterschaft oder ihr Aufenthalt unbekannt, so leitet sie eine
@@ -7208,6 +7247,7 @@ Strafprozessrecht
 4 Die Staatsanwaltschaft teilt die Sistierung der beschuldigten Person, der Privat-
 
 klägerschaft sowie dem Opfer mit.
+
 5 Im Übrigen richtet sich das Verfahren nach den Bestimmungen über die Verfah-
 
 renseinstellung.
@@ -7218,6 +7258,7 @@ Wiederanhandnahme
 1 Die Staatsanwaltschaft nimmt von Amtes wegen eine sistierte Untersuchung wie-
 
 der an die Hand, wenn der Grund der Sistierung weggefallen ist.
+
 2 Die Wiederanhandnahme ist nicht anfechtbar.
 
 3. Abschnitt: Vergleich
@@ -7226,11 +7267,11 @@ Art. 316
 
 schaft die antragstellende und die beschuldigte Person zu einer Verhandlung vorladen mit dem Ziel, einen Vergleich zu erzielen. Bleibt die antragstellende Person aus,
 so gilt der Strafantrag als zurückgezogen.
-2 Kommt eine Strafbefreiung wegen Wiedergutmachung nach Artikel 53 StGB121 in
-
+2 Kommt eine Strafbefreiung wegen Wiedergutmachung nach Artikel 53 StGB122 in
 Frage, so lädt die Staatsanwaltschaft die geschädigte und die beschuldigte Person zu
 einer Verhandlung ein mit dem Ziel, eine Wiedergutmachung zu erzielen.
 3 Wird eine Einigung erzielt, so ist diese im Protokoll festzuhalten und von den
+
 Beteiligten zu unterzeichnen. Die Staatsanwaltschaft stellt alsdann das Verfahren
 ein.
 4 Bleibt bei einer Verhandlung nach Absatz 1 oder 2 die beschuldigte Person aus
@@ -7247,7 +7288,7 @@ Schlusseinvernahme
 In umfangreichen und komplizierten Vorverfahren befragt die Staatsanwaltschaft die
 beschuldigte Person vor Abschluss der Untersuchung nochmals in einer Schlusseinvernahme und fordert sie auf, zu den Ergebnissen Stellung zu nehmen.
 
-121
+122
 
 102
 
@@ -7273,7 +7314,6 @@ Tatsachen verlangt wird, die unerheblich, offenkundig, der Strafbehörde bekannt
 oder bereits rechtsgenügend erwiesen sind. Der Entscheid ergeht schriftlich und mit
 kurzer Begründung. Abgelehnte Beweisanträge können im Hauptverfahren erneut
 gestellt werden.
-
 3 Mitteilungen nach Absatz 1 und Entscheide nach Absatz 2 sind nicht anfechtbar.
 
 4. Kapitel: Einstellung des Verfahrens und Anklageerhebung
@@ -7342,9 +7382,8 @@ Strafprozessrecht
 
 der Einstellungsverfügung werden keine Zivilklagen behandelt. Der Privatklägerschaft steht nach Eintritt der Rechtskraft der Verfügung der Zivilweg offen.
 
-4 Eine
+4 Eine rechtskräftige Einstellungsverfügung kommt einem freisprechenden Endentscheid gleich.
 
-rechtskräftige Einstellungsverfügung kommt einem freisprechenden Endentscheid gleich.
 Art. 321
 
 Mitteilung
@@ -7378,6 +7417,7 @@ Genehmigung und Rechtsmittel
 1 Bund und Kantone können bestimmen, dass die Einstellungsverfügung durch die
 
 Ober- oder Generalstaatsanwaltschaft zu genehmigen ist.
+
 2 Die Parteien können die Einstellungsverfügung innert 10 Tagen bei der Beschwer-
 
 deinstanz anfechten.
@@ -7573,6 +7613,7 @@ zurück.
 
 nachdem es den Parteien und weiteren durch die Einstellung beschwerten Dritten
 das rechtliche Gehör gewährt hat. Artikel 320 ist sinngemäss anwendbar.
+
 5 Soll das Verfahren nur in einzelnen Anklagepunkten eingestellt werden, so kann
 
 die Einstellung zusammen mit dem Urteil ergehen.
@@ -7584,9 +7625,8 @@ Vorbereitung der Hauptverhandlung
 
 Durchführung der Hauptverhandlung notwendigen Anordnungen.
 2 Bei Kollegialgerichten setzt die Verfahrensleitung die Akten in Zirkulation.
-3 Die Verfahrensleitung informiert das Opfer über seine Rechte, sofern die Strafver-
+3 Die Verfahrensleitung informiert das Opfer über seine Rechte, sofern die Strafverfolgungsbehörden dies noch nicht getan haben; Artikel 305 ist sinngemäss anwendbar.
 
-folgungsbehörden dies noch nicht getan haben; Artikel 305 ist sinngemäss anwendbar.
 106
 
 Strafprozessordnung
@@ -7604,13 +7644,14 @@ tagen wird und welche Beweise erhoben werden sollen.
 2 Sie setzt den Parteien gleichzeitig Frist, um Beweisanträge zu stellen und zu be-
 
 gründen; dabei macht sie die Parteien auf die möglichen Kosten- und Entschädigungsfolgen verspäteter Beweisanträge aufmerksam.
-3 Lehnt sie Beweisanträge ab, so teilt sie dies den Parteien mit kurzer Begründung
 
+3 Lehnt sie Beweisanträge ab, so teilt sie dies den Parteien mit kurzer Begründung
 mit. Die Ablehnung ist nicht anfechtbar, doch können abgelehnte Beweisanträge an
 der Hauptverhandlung erneut gestellt werden.
 4 Die Verfahrensleitung setzt Datum, Zeit und Ort der Hauptverhandlung fest und
 
 lädt die Parteien sowie die Zeuginnen und Zeugen, Auskunftspersonen und Sachverständigen vor, die einvernommen werden sollen.
+
 5 Sie entscheidet endgültig über Verschiebungsgesuche, die vor Beginn der Haupt-
 
 verhandlung eingehen.
@@ -7621,9 +7662,11 @@ Vorverhandlungen
 1 Die Verfahrensleitung kann die Parteien zur Regelung organisatorischer Fragen zu
 
 einer Vorverhandlung vorladen.
+
 2 Sie kann die Parteien nach Massgabe von Artikel 316 zu Vergleichsverhandlungen
 
 vorladen.
+
 3 Ist die Erhebung eines Beweises in der Hauptverhandlung voraussichtlich nicht
 
 möglich, so kann die Verfahrensleitung eine vorgängige Beweiserhebung durchführen, damit eine Delegation des Gerichts, in dringenden Fällen auch die Staatsanwaltschaft betrauen oder die Beweiserhebung rechtshilfeweise vornehmen lassen.
@@ -7637,8 +7680,8 @@ Art. 333
 nach seiner Auffassung der in der Anklageschrift umschriebene Sachverhalt einen
 andern Straftatbestand erfüllen könnte, die Anklageschrift aber den gesetzlichen
 Anforderungen nicht entspricht.
-2 Werden während des Hauptverfahrens neue Straftaten der beschuldigten Person
 
+2 Werden während des Hauptverfahrens neue Straftaten der beschuldigten Person
 bekannt, so kann das Gericht der Staatsanwaltschaft gestatten, die Anklage zu erweitern.
 3 Eine Erweiterung ist ausgeschlossen, wenn dadurch das Verfahren über Gebühr
 
@@ -7663,6 +7706,7 @@ Art. 334
 eine Strafe oder Massnahme in Frage, die seine Urteilskompetenz überschreitet, so
 überweist es den Fall spätestens nach Abschluss der Parteivorträge dem zuständigen
 Gericht. Dieses führt ein eigenes Beweisverfahren durch.
+
 2 Der Überweisungsentscheid ist nicht anfechtbar.
 
 2. Kapitel: Durchführung der Hauptverhandlung
@@ -7678,10 +7722,12 @@ sigen Zusammensetzung und im Beisein einer Gerichtsschreiberin oder eines Gerich
 
 die gesamte Hauptverhandlung wiederholt, es sei denn, die Parteien verzichteten
 darauf.
+
 3 Die Verfahrensleitung kann anordnen, dass von Anfang an ein Ersatzmitglied des
 
 Gerichts an den Verhandlungen teilnimmt, um nötigenfalls ein Mitglied des Gerichts
 zu ersetzen.
+
 4 Hat das Gericht Straftaten gegen die sexuelle Integrität zu beurteilen, so muss ihm
 
 auf Antrag des Opfers wenigstens eine Person des gleichen Geschlechts wie das
@@ -7711,6 +7757,7 @@ wenn ihre Anwesenheit nicht erforderlich ist.
 4 Bleibt die beschuldigte Person unentschuldigt aus, so sind die Vorschriften über
 
 das Abwesenheitsverfahren anwendbar.
+
 5 Bleibt die amtliche oder die notwendige Verteidigung aus, so wird die Verhand-
 
 lung verschoben.
@@ -7728,14 +7775,15 @@ Staatsanwaltschaft
 1 Die Staatsanwaltschaft kann dem Gericht schriftliche Anträge stellen oder persön-
 
 lich vor Gericht auftreten.
-2 Sie ist weder an die in der Anklageschrift vorgenommene rechtliche Würdigung
 
+2 Sie ist weder an die in der Anklageschrift vorgenommene rechtliche Würdigung
 noch an die darin gestellten Anträge gebunden.
 3 Beantragt sie eine Freiheitsstrafe von mehr als einem Jahr oder eine freiheitsent-
 
 ziehende Massnahme, so hat sie die Anklage vor Gericht persönlich zu vertreten.
-4 Die Verfahrensleitung kann die Staatsanwaltschaft auch in anderen Fällen zur
+4 Die
 
+Verfahrensleitung kann die Staatsanwaltschaft auch in anderen Fällen zur
 persönlichen Vertretung der Anklage verpflichten, wenn sie dies für nötig erachtet.
 5 Erscheint die Staatsanwaltschaft nicht an der Hauptverhandlung, obwohl sie dazu
 
@@ -7747,9 +7795,11 @@ Privatklägerschaft und Dritte
 1 Die Verfahrensleitung kann die Privatklägerschaft auf ihr Gesuch hin vom persön-
 
 lichen Erscheinen dispensieren, wenn ihre Anwesenheit nicht erforderlich ist.
+
 2 Dem von einer beantragten Einziehung betroffenen Dritten ist das persönliche
 
 Erscheinen freigestellt.
+
 3 Erscheint die Privatklägerschaft oder der von einer beantragten Einziehung be-
 
 troffene Dritte nicht persönlich, so kann sie oder er sich vertreten lassen oder schriftliche Anträge stellen.
@@ -7762,6 +7812,7 @@ Eröffnung; Vor- und Zwischenfragen
 1 Die Verfahrensleitung eröffnet die Hauptverhandlung, gibt die Zusammensetzung
 
 des Gerichts bekannt und stellt die Anwesenheit der vorgeladenen Personen fest.
+
 2 Anschliessend können das Gericht und die Parteien Vorfragen aufwerfen, insbe-
 
 sondere betreffend:
@@ -7792,9 +7843,10 @@ die Zweiteilung der Verhandlung.
 3 Das Gericht entscheidet unverzüglich über die Vorfragen, nachdem es den anwe-
 
 senden Parteien das rechtliche Gehör gewährt hat.
-4 Stellen die Parteien während der Hauptverhandlung Zwischenfragen, so behandelt
 
+4 Stellen die Parteien während der Hauptverhandlung Zwischenfragen, so behandelt
 sie das Gericht wie Vorfragen.
+
 109
 
 312.0
@@ -7838,6 +7890,7 @@ Einvernahmen
 1 Die Verfahrensleitung oder ein von ihr bestimmtes Mitglied des Gerichts führt die
 
 Einvernahmen durch.
+
 2 Die anderen Mitglieder des Gerichts und die Parteien können durch die Verfah-
 
 rensleitung Ergänzungsfragen stellen lassen oder sie mit deren Ermächtigung selber
@@ -7888,8 +7941,8 @@ Beweisabnahme
 1 Das Gericht erhebt neue und ergänzt unvollständig erhobene Beweise.
 2 Es erhebt im Vorverfahren nicht ordnungsgemäss erhobene Beweise nochmals.
 3 Es erhebt im Vorverfahren ordnungsgemäss erhobene Beweise nochmals, sofern
-
 die unmittelbare Kenntnis des Beweismittels für die Urteilsfällung notwendig erscheint.
+
 Art. 344
 
 Abweichende rechtliche Würdigung
@@ -7921,7 +7974,7 @@ Privatklägerschaft;
 
 c.
 
-Dritte, die von einer beantragten Einziehung (Art. 69–73 StGB122) betroffen
+Dritte, die von einer beantragten Einziehung (Art. 69–73 StGB123) betroffen
 sind;
 
 d.
@@ -7938,7 +7991,7 @@ Abschluss der Parteiverhandlungen
 
 letzte Wort.
 2 Anschliessend erklärt die Verfahrensleitung die Parteiverhandlungen für geschlossen.
-122
+123
 
 SR 311.0
 
@@ -7980,8 +8033,8 @@ Urteilsfällung und Urteilseröffnung
 1 Kann das Gericht materiell über die Anklage entscheiden, so fällt es ein Urteil über
 
 die Schuld, die Sanktionen und die weiteren Folgen.
-2 Es fällt sein Urteil in allen Punkten mit einfacher Mehrheit. Jedes Mitglied ist zur
 
+2 Es fällt sein Urteil in allen Punkten mit einfacher Mehrheit. Jedes Mitglied ist zur
 Stimmabgabe verpflichtet.
 3 Es eröffnet sein Urteil nach den Bestimmungen von Artikel 84.
 
@@ -8005,27 +8058,24 @@ b.
 
 eine Geldstrafe von höchstens 180 Tagessätzen;
 
-c.
-
-eine gemeinnützige Arbeit von höchstens 720 Stunden;
-
-d.
-
-eine Freiheitsstrafe von höchstens 6 Monaten.
-
 112
 
 Strafprozessordnung
 
 312.0
 
-2 Jede dieser Strafen kann mit einer Massnahme nach den Artikeln 66 und 67e–73
-StGB123 verbunden werden.124
-3 Strafen
+c.124 …
+d.
 
-nach Absatz 1 Buchstaben b–d können miteinander verbunden werden,
+eine Freiheitsstrafe von höchstens 6 Monaten.
+
+2 Jede dieser Strafen kann mit einer Massnahme nach den Artikeln 66 und 67e–73
+
+StGB125 verbunden werden.126
+3 Strafen nach Absatz 1 Buchstaben b–d können miteinander verbunden werden,
 sofern die insgesamt ausgesprochene Strafe einer Freiheitsstrafe von höchstens
 6 Monaten entspricht. Eine Verbindung mit Busse ist immer möglich.
+
 Art. 353
 
 Inhalt und Eröffnung des Strafbefehls
@@ -8084,27 +8134,12 @@ den Zivilweg verwiesen.
 3 Der Strafbefehl wird den Personen und Behörden, die zur Einsprache befugt sind,
 
 unverzüglich schriftlich eröffnet.
-Art. 354
 
-Einsprache
-
-1 Gegen den Strafbefehl können bei der Staatsanwaltschaft innert 10 Tagen schrift-
-
-lich Einsprache erheben:
-
-123
 124
 
-a.
-
-die beschuldigte Person;
-
-b.
-
-weitere Betroffene;
-
-SR 311.0
-Fassung gemäss Anhang Ziff. 5 des BG vom 20. März 2015 (Umsetzung von Art. 121
+Aufgehoben durch Anhang Ziff. 3 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), mit Wirkung seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+125 SR 311.0
+126 Fassung gemäss Anhang Ziff. 5 des BG vom 20. März 2015 (Umsetzung von Art. 121
 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft
 seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
 
@@ -8113,6 +8148,21 @@ seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
 312.0
 
 Strafprozessrecht
+
+Art. 354
+
+Einsprache
+
+1 Gegen den Strafbefehl können bei der Staatsanwaltschaft innert 10 Tagen schrift-
+
+lich Einsprache erheben:
+a.
+
+die beschuldigte Person;
+
+b.
+
+weitere Betroffene;
 
 c.
 
@@ -8164,6 +8214,7 @@ Hauptverfahrens. Der Strafbefehl gilt als Anklageschrift.
 2 Das erstinstanzliche Gericht entscheidet über die Gültigkeit des Strafbefehls und
 
 der Einsprache.
+
 3 Die Einsprache kann bis zum Abschluss der Parteivorträge zurückgezogen werden.
 4 Bleibt die Einsprache erhebende Person der Hauptverhandlung unentschuldigt fern
 
@@ -8190,14 +8241,11 @@ Art. 357
 1 Die zur Verfolgung und Beurteilung von Übertretungen eingesetzten Verwaltungs-
 
 behörden haben die Befugnisse der Staatsanwaltschaft.
-2 Das Verfahren richtet sich sinngemäss nach den Vorschriften über das Strafbe-
-
-fehlsverfahren.
+2 Das Verfahren richtet sich sinngemäss nach den Vorschriften über das Strafbefehlsverfahren.
 3 Ist der Übertretungstatbestand nicht erfüllt, so stellt die Übertretungsstrafbehörde
 
 das Verfahren mit einer kurz begründeten Verfügung ein.
 4 Ist der zu beurteilende Sachverhalt nach Auffassung der Übertretungsstrafbehörde
-
 als Verbrechen oder Vergehen strafbar, so überweist sie den Fall der Staatsanwaltschaft.
 
 2. Kapitel: Abgekürztes Verfahren
@@ -8220,6 +8268,7 @@ Einleitung
 1 Die Staatsanwaltschaft entscheidet über die Durchführung des abgekürzten Verfah-
 
 rens endgültig. Die Verfügung muss nicht begründet werden.
+
 2 Die Staatsanwaltschaft teilt den Parteien die Durchführung des abgekürzten Ver-
 
 fahrens mit und setzt der Privatklägerschaft eine Frist von 10 Tagen, um Zivilansprüche und die Forderung auf Entschädigung für notwendige Aufwendungen
@@ -8272,13 +8321,12 @@ den Hinweis an die Parteien, dass diese mit der Zustimmung zur Anklageschrift au
 
 Staatsanwaltschaft eröffnet die Anklageschrift den Parteien. Diese haben
 innert zehn Tagen zu erklären, ob sie der Anklageschrift zustimmen oder sie ablehnen. Die Zustimmung ist unwiderruflich.
-
 3 Lehnt die Privatklägerschaft die Anklageschrift innert Frist nicht schriftlich ab, so
-
 gilt dies als Zustimmung.
 4 Stimmen die Parteien zu, so übermittelt die Staatsanwaltschaft die Anklageschrift
 
 mit den Akten dem erstinstanzlichen Gericht.
+
 5 Stimmt eine Partei nicht zu, so führt die Staatsanwaltschaft ein ordentliches Vor-
 
 verfahren durch.
@@ -8288,8 +8336,8 @@ Hauptverhandlung
 
 1 Das erstinstanzliche Gericht führt eine Hauptverhandlung durch.
 2 An der Hauptverhandlung befragt das Gericht die beschuldigte Person und stellt
-
 fest, ob:
+
 a.
 
 sie den Sachverhalt anerkennt, welcher der Anklage zu Grunde liegt; und
@@ -8325,11 +8373,10 @@ die beantragten Sanktionen angemessen sind.
 
 die Voraussetzungen für ein Urteil im abgekürzten Verfahren erfüllt, so
 erhebt das Gericht die Straftatbestände, Sanktionen und Zivilansprüche der Anklageschrift zum Urteil. Die Erfüllung der Voraussetzungen für das abgekürzte Verfahren wird summarisch begründet.
-
 3 Sind die Voraussetzungen für ein Urteil im abgekürzten Verfahren nicht erfüllt, so
-
 weist das Gericht die Akten an die Staatsanwaltschaft zur Durchführung eines ordentlichen Vorverfahrens zurück. Das Gericht eröffnet den Parteien seinen ablehnenden Entscheid mündlich sowie schriftlich im Dispositiv. Dieser Entscheid ist
 nicht anfechtbar.
+
 116
 
 Strafprozessordnung
@@ -8341,7 +8388,6 @@ Strafprozessordnung
 die von den Parteien im Hinblick auf das abgekürzte Verfahren
 abgegeben worden sind, sind nach der Ablehnung eines Urteils im abgekürzten
 Verfahren in einem folgenden ordentlichen Verfahren nicht verwertbar.
-
 5 Mit der Berufung gegen ein Urteil im abgekürzten Verfahren kann eine Partei nur
 
 geltend machen, sie habe der Anklageschrift nicht zugestimmt oder das Urteil entspreche der Anklageschrift nicht.
@@ -8360,9 +8406,10 @@ sofern Bund oder Kantone nichts anderes bestimmen.
 
 behörde im Übertretungsstrafverfahren entschieden, so treffen diese Behörden auch
 die nachträglichen Entscheide.
-3 Für nachträgliche Entscheide, die nicht dem Gericht zustehen, bestimmen Bund
 
+3 Für nachträgliche Entscheide, die nicht dem Gericht zustehen, bestimmen Bund
 und Kantone die zuständigen Behörden.
+
 Art. 364
 
 Verfahren
@@ -8411,6 +8458,7 @@ keinen Aufschub ertragen.
 2 Erscheint die beschuldigte Person zur neu angesetzten Hauptverhandlung nicht
 
 oder kann sie nicht vorgeführt werden, so kann die Hauptverhandlung in ihrer Abwesenheit durchgeführt werden. Das Gericht kann das Verfahren auch sistieren.
+
 3 Hat sich die beschuldigte Person selber in den Zustand der Verhandlungsunfähig-
 
 keit versetzt oder weigert sie sich, aus der Haft zur Hauptverhandlung vorgeführt zu
@@ -8434,9 +8482,11 @@ Durchführung und Entscheid
 2 Das Gericht urteilt aufgrund der im Vorverfahren und im Hauptverfahren erhobe-
 
 nen Beweise.
+
 3 Nach Abschluss der Parteivorträge kann das Gericht ein Urteil fällen oder das
 
 Verfahren sistieren, bis die beschuldigte Person persönlich vor Gericht erscheint.
+
 4 Im Übrigen richtet sich das Abwesenheitsverfahren nach den Bestimmungen über
 
 das erstinstanzliche Hauptverfahren.
@@ -8454,9 +8504,11 @@ kann.
 2 Im Gesuch hat die verurteilte Person kurz zu begründen, weshalb sie an der Haupt-
 
 verhandlung nicht teilnehmen konnte.
+
 3 Das Gericht lehnt das Gesuch ab, wenn die verurteilte Person ordnungsgemäss
 
 vorgeladen worden, aber der Hauptverhandlung unentschuldigt ferngeblieben ist.
+
 118
 
 Strafprozessordnung
@@ -8472,6 +8524,7 @@ Verfahren
 die Verfahrensleitung eine neue Hauptverhandlung an. An dieser entscheidet das
 Gericht über das Gesuch um neue Beurteilung und fällt gegebenenfalls ein neues
 Urteil.
+
 2 Die Rechtsmittelinstanzen sistieren die von anderen Parteien eingeleiteten Rechts-
 
 mittelverfahren.
@@ -8503,7 +8556,6 @@ Verhältnis zur Berufung
 dem Gesuch um neue Beurteilung auch die Berufung gegen das Abwesenheitsurteil
 erklären. Sie ist über diese Möglichkeit im Sinne von Artikel 368 Absatz 1 zu informieren.
 2 Auf eine Berufung wird nur eingetreten, wenn das Gesuch um neue Beurteilung
-
 abgelehnt wurde.
 
 5. Kapitel: Selbstständige Massnahmeverfahren
@@ -8514,11 +8566,11 @@ Voraussetzungen und Zuständigkeit
 
 1 Kann
 
-eine Friedensbürgschaft nach Artikel 66 StGB125 nicht im Rahmen des
+eine Friedensbürgschaft nach Artikel 66 StGB127 nicht im Rahmen des
 Strafverfahrens gegen die beschuldigte Person angeordnet werden, so findet ein
 selbstständiges Verfahren statt.
 
-125
+127
 
 SR 311.0
 
@@ -8528,9 +8580,7 @@ SR 311.0
 
 Strafprozessrecht
 
-2 Befindet sich die beschuldigte Person wegen Wiederholungs- oder Ausführungs-
-
-gefahr in Haft, so wird keine Friedensbürgschaft angeordnet.
+2 Befindet sich die beschuldigte Person wegen Wiederholungs- oder Ausführungsgefahr in Haft, so wird keine Friedensbürgschaft angeordnet.
 3 Das Gesuch um Einleitung des selbstständigen Verfahrens ist bei der Staatsanwalt-
 
 schaft des Ortes einzureichen, an dem die Drohung ausgesprochen oder die Wiederholungsabsicht geäussert worden ist.
@@ -8541,15 +8591,17 @@ Verfahren
 1 Die Staatsanwaltschaft befragt die beteiligten Personen und übermittelt anschlies-
 
 send die Akten dem Zwangsmassnahmengericht. Dieses ordnet die in Artikel 66
-StGB126 genannten Massnahmen an. Gegen die Anordnung von Haft kann die betroffene Person bei der Beschwerdeinstanz Beschwerde führen.
+StGB128 genannten Massnahmen an. Gegen die Anordnung von Haft kann die betroffene Person bei der Beschwerdeinstanz Beschwerde führen.
 2 Die bedrohte Person hat die gleichen Rechte wie die Privatklägerschaft. Sie kann
 
 in begründeten Fällen verpflichtet werden, für die Kosten des Verfahrens und für
 Entschädigungen Sicherheit zu leisten.
+
 3 Die drohende Person hat die Rechte einer beschuldigten Person.
 4 Verfällt die Sicherheitsleistung gemäss Artikel 66 Absatz 3 StGB dem Staat, so
 
 wird darüber in Anwendung von Artikel 240 verfügt.
+
 5 Droht von einer Person unmittelbar Gefahr, so kann die Staatsanwaltschaft diese
 
 Person vorläufig in Haft setzen oder andere Schutzmassnahmen treffen. Die Staatsanwaltschaft führt die Person unverzüglich dem zuständigen Zwangsmassnahmengericht zu; dieses entscheidet über die Anordnung der Haft.
@@ -8562,8 +8614,8 @@ Voraussetzungen und Verfahren
 
 1 Ist eine beschuldigte Person schuldunfähig und kommt eine Anwendung der Arti-
 
-kel 19 Absatz 4 oder 263 StGB127 nicht in Betracht, so beantragt die Staatsanwaltschaft dem erstinstanzlichen Gericht schriftlich eine Massnahme nach den Artikeln
-59–61, 63, 64, 67, 67b oder 67e StGB, ohne vorher das Verfahren wegen Schuldunfähigkeit einzustellen.128
+kel 19 Absatz 4 oder 263 StGB129 nicht in Betracht, so beantragt die Staatsanwaltschaft dem erstinstanzlichen Gericht schriftlich eine Massnahme nach den Artikeln
+59–61, 63, 64, 67, 67b oder 67e StGB, ohne vorher das Verfahren wegen Schuldunfähigkeit einzustellen.130
 2 Das erstinstanzliche Gericht kann mit Rücksicht auf den Gesundheitszustand oder
 
 zum Schutz der Persönlichkeit der beschuldigten Person:
@@ -8575,9 +8627,9 @@ b.
 
 die Öffentlichkeit von den Verhandlungen ausschliessen.
 
-126
-127
 128
+129
+130
 
 120
 
@@ -8594,6 +8646,7 @@ Strafprozessordnung
 3 Es gibt der Privatklägerschaft Gelegenheit, sich zum Antrag der Staatsanwaltschaft
 
 und zu ihrer Zivilklage zu äussern.
+
 4 Im Übrigen gelten die Bestimmungen über das erstinstanzliche Hauptverfahren.
 
 Art. 375
@@ -8604,9 +8657,11 @@ Entscheid
 
 schaft und die Schuldunfähigkeit für erwiesen und die Massnahme für erforderlich
 hält. Gleichzeitig entscheidet es über die geltend gemachten Zivilansprüche.
+
 2 Die Anordnung der Massnahme und der Entscheid über die Zivilansprüche erge-
 
 hen in einem Urteil.
+
 3 Erachtet das Gericht die beschuldigte Person als schuldfähig oder als für die im
 
 Zustand der Schuldunfähigkeit begangenen Straftaten verantwortlich, so weist es
@@ -8628,12 +8683,11 @@ Verfahren
 1 Gegenstände oder Vermögenswerte, die voraussichtlich in einem selbstständigen
 
 Verfahren einzuziehen sind, werden beschlagnahmt.
+
 2 Sind die Voraussetzungen für die Einziehung erfüllt, so ordnet die Staatsanwalt-
 
 schaft die Einziehung in einem Einziehungsbefehl an; sie gibt der betroffenen Person Gelegenheit zur Stellungnahme.
-3 Sind die Voraussetzungen nicht erfüllt, so verfügt sie die Einstellung des Verfah-
-
-rens und gibt die Gegenstände oder Vermögenswerte der berechtigten Person zurück.
+3 Sind die Voraussetzungen nicht erfüllt, so verfügt sie die Einstellung des Verfahrens und gibt die Gegenstände oder Vermögenswerte der berechtigten Person zurück.
 4 Das Einspracheverfahren richtet sich nach den Bestimmungen über den Strafbe-
 
 fehl. Ein allfälliger Entscheid des Gerichts ergeht in Form eines Beschlusses oder
@@ -8672,15 +8726,12 @@ Legitimation der Staatsanwaltschaft
 
 Staatsanwaltschaft kann ein Rechtsmittel zugunsten oder zuungunsten der
 beschuldigten oder verurteilten Person ergreifen.
-
-2 Sehen
-
-Bund oder Kantone eine Ober- oder Generalstaatsanwaltschaft vor, so
+2 Sehen Bund oder Kantone eine Ober- oder Generalstaatsanwaltschaft vor, so
 bestimmen sie, welche Staatsanwaltschaft berechtigt ist, Rechtsmittel zu ergreifen.
-
 3 Sie regeln, welche Behörden im Übertretungsstrafverfahren Rechtsmittel ergreifen
 
 können.
+
 4 Die Staatsanwaltschaft des Bundes kann gegen kantonale Entscheide Rechtsmittel
 
 ergreifen, wenn:
@@ -8707,11 +8758,11 @@ Sanktion nicht anfechten.
 
 3 Nach dem Tode der beschuldigten oder verurteilten Person oder der Privatkläger-
 
-schaft können die Angehörigen im Sinne von Artikel 110 Absatz 1 StGB129 in der
+schaft können die Angehörigen im Sinne von Artikel 110 Absatz 1 StGB131 in der
 Reihenfolge der Erbberechtigung ein Rechtsmittel ergreifen oder das Rechtsmittelverfahren weiterführen, soweit sie in ihren rechtlich geschützten Interessen betroffen
 sind.
 
-129
+131
 
 122
 
@@ -8725,13 +8776,13 @@ Art. 383
 
 Sicherheitsleistung
 
-1 Die Verfahrensleitung der Rechtsmittelinstanz kann die Privatklägerschaft ver-
+1 Die
 
-pflichten, innert einer Frist für allfällige Kosten und Entschädigungen Sicherheit zu
+Verfahrensleitung der Rechtsmittelinstanz kann die Privatklägerschaft verpflichten, innert einer Frist für allfällige Kosten und Entschädigungen Sicherheit zu
 leisten. Artikel 136 bleibt vorbehalten.
 2 Wird die Sicherheit nicht fristgerecht geleistet, so tritt die Rechtsmittelinstanz auf
-das Rechtsmittel nicht ein.
 
+das Rechtsmittel nicht ein.
 Art. 384
 
 Fristbeginn
@@ -8773,8 +8824,11 @@ welche Beweismittel sie anruft.
 zur Verbesserung innerhalb einer kurzen Nachfrist zurück. Genügt die Eingabe auch
 nach Ablauf der Nachfrist den Anforderungen nicht, so tritt die Rechtsmittelinstanz
 auf das Rechtsmittel nicht ein.
-3 Die unrichtige Bezeichnung eines Rechtsmittels beeinträchtigt seine Gültigkeit
+3 Die
+
 nicht.
+
+unrichtige Bezeichnung eines Rechtsmittels beeinträchtigt seine Gültigkeit
 
 Art. 386
 
@@ -8784,6 +8838,7 @@ Verzicht und Rückzug
 
 fechtbaren Entscheids durch schriftliche oder mündliche Erklärung gegenüber der
 entscheidenden Behörde auf die Ausübung dieses Rechts verzichten.
+
 2 Wer ein Rechtsmittel ergriffen hat, kann dieses zurückziehen:
 
 a.
@@ -8799,6 +8854,7 @@ allfälliger Beweis- oder Aktenergänzungen.
 
 eine Straftat oder eine unrichtige behördliche Auskunft zu ihrer Erklärung veranlasst
 worden.
+
 123
 
 312.0
@@ -8836,6 +8892,7 @@ Beweisergänzungen
 1 Das Rechtsmittelverfahren beruht auf den Beweisen, die im Vorverfahren und im
 
 erstinstanzlichen Hauptverfahren erhoben worden sind.
+
 2 Beweisabnahmen des erstinstanzlichen Gerichts werden nur wiederholt, wenn:
 
 a.
@@ -8869,6 +8926,7 @@ bleibt eine Stellungnahme aus, so wird das Verfahren gleichwohl weitergeführt.
 4 Sie fällt ihren Entscheid auf dem Zirkularweg oder in einer nicht öffentlichen
 
 Beratung aufgrund der Akten und der zusätzlichen Beweisabnahmen.
+
 5 Sie kann von Amtes wegen oder auf Antrag einer Partei eine Verhandlung anord-
 
 nen.
@@ -8894,7 +8952,6 @@ b.
 die Anträge der Parteien, ausser wenn sie Zivilklagen beurteilt.
 
 2 Sie darf Entscheide nicht zum Nachteil der beschuldigten oder verurteilten Person
-
 abändern, wenn das Rechtsmittel nur zu deren Gunsten ergriffen worden ist. Vorbehalten bleibt eine strengere Bestrafung aufgrund von Tatsachen, die dem erstinstanzlichen Gericht nicht bekannt sein konnten.
 3 Sie darf Entscheide im Zivilpunkt nicht zum Nachteil der Privatklägerschaft abän-
 
@@ -8995,6 +9052,7 @@ Form und Frist
 1 Die Beschwerde gegen schriftlich oder mündlich eröffnete Entscheide ist innert
 
 10 Tagen schriftlich und begründet bei der Beschwerdeinstanz einzureichen.
+
 2 Beschwerden wegen Rechtsverweigerung oder Rechtsverzögerung sind an keine
 
 Frist gebunden.
@@ -9004,8 +9062,10 @@ Verfahren und Entscheid
 
 1 Die Beschwerde wird in einem schriftlichen Verfahren behandelt.
 2 Heisst die Behörde die Beschwerde gut, so fällt sie einen neuen Entscheid oder
+
 hebt den angefochtenen Entscheid auf und weist ihn zur neuen Entscheidung an die
 Vorinstanz zurück.
+
 3 Heisst sie die Beschwerde gegen eine Einstellungsverfügung gut, so kann sie der
 Staatsanwaltschaft oder der Übertretungsstrafbehörde für den weiteren Gang des
 Verfahrens Weisungen erteilen.
@@ -9022,9 +9082,11 @@ Zulässigkeit und Berufungsgründe
 1 Die Berufung ist zulässig gegen Urteile erstinstanzlicher Gerichte, mit denen das
 
 Verfahren ganz oder teilweise abgeschlossen worden ist.
+
 2 Das Berufungsgericht kann das Urteil in allen angefochtenen Punkten umfassend
 
 überprüfen.
+
 126
 
 Strafprozessordnung
@@ -9128,7 +9190,6 @@ Strafprozessrecht
 Berufungsgerichts die Partei auf, ihre Erklärung zu verdeutlichen, und setzt ihr dafür
 eine Frist.
 2 Die Verfahrensleitung übermittelt den anderen Parteien unverzüglich eine Kopie
-
 der Berufungserklärung.
 3 Die anderen Parteien können innert 20 Tagen seit Empfang der Berufungserklä-
 
@@ -9149,6 +9210,7 @@ Anschlussberufung
 2 Sie ist nicht auf den Umfang der Hauptberufung beschränkt, es sei denn, diese
 
 beziehe sich ausschliesslich auf den Zivilpunkt des Urteils.
+
 3 Wird die Berufung zurückgezogen oder wird auf sie nicht eingetreten, so fällt auch
 
 die Anschlussberufung dahin.
@@ -9182,6 +9244,7 @@ es fehlten Prozessvoraussetzungen oder es lägen Prozesshindernisse vor.
 3 Tritt es auf die Berufung nicht ein, so eröffnet es den Parteien den begründeten
 
 Nichteintretensentscheid.
+
 4 Andernfalls trifft die Verfahrensleitung ohne Weiteres die notwendigen Anord-
 
 nungen zur Durchführung des weiteren Berufungsverfahrens.
@@ -9192,11 +9255,11 @@ Umfang der Überprüfung
 1 Das Berufungsgericht überprüft das erstinstanzliche Urteil nur in den angefochte-
 
 nen Punkten.
+
 2 Es
 
 kann zugunsten der beschuldigten Person auch nicht angefochtene Punkte
 überprüfen, um gesetzwidrige oder unbillige Entscheidungen zu verhindern.
-
 128
 
 Strafprozessordnung
@@ -9210,9 +9273,8 @@ Mündliches Verfahren
 1 Die mündliche Berufungsverhandlung richtet sich nach den Bestimmungen über
 
 die erstinstanzliche Hauptverhandlung.
-2 Hat die beschuldigte Person oder die Privatklägerschaft die Berufung oder An-
 
-schlussberufung erklärt, so lädt die Verfahrensleitung sie zur Berufungsverhandlung
+2 Hat die beschuldigte Person oder die Privatklägerschaft die Berufung oder Anschlussberufung erklärt, so lädt die Verfahrensleitung sie zur Berufungsverhandlung
 vor. In einfachen Fällen kann sie sie auf ihr Gesuch hin von der Teilnahme dispensieren und ihr gestatten, ihre Anträge schriftlich einzureichen und zu begründen.
 3 Die Verfahrensleitung lädt die Staatsanwaltschaft zur Verhandlung vor:
 
@@ -9254,7 +9316,7 @@ die Kosten-, Entschädigungs- und Genugtuungsfolgen angefochten sind;
 
 e.
 
-Massnahmen im Sinne der Artikel 66–73 StGB130 angefochten sind.
+Massnahmen im Sinne der Artikel 66–73 StGB132 angefochten sind.
 
 2 Mit dem Einverständnis der Parteien kann die Verfahrensleitung das schriftliche
 
@@ -9270,6 +9332,7 @@ Urteile eines Einzelgerichts Gegenstand der Berufung sind.
 3 Die Verfahrensleitung setzt der Partei, welche die Berufung erklärt hat, Frist zur
 
 schriftlichen Begründung.
+
 4 Das anschliessende Verfahren richtet sich nach Artikel 390 Absätze 2–4.
 
 Art. 407
@@ -9281,7 +9344,7 @@ Säumnis der Parteien
 sie erklärt hat:
 a.
 
-130
+132
 
 der mündlichen Berufungsverhandlung unentschuldigt fernbleibt und sich
 auch nicht vertreten lässt;
@@ -9366,7 +9429,7 @@ sich in einem anderen Strafverfahren erweist, dass durch eine strafbare
 Handlung auf das Ergebnis des Verfahrens eingewirkt worden ist; eine Verurteilung ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so
 kann der Beweis auf andere Weise erbracht werden.
 
-2 Die Revision wegen Verletzung der Konvention vom 4. November 1950131 zum
+2 Die Revision wegen Verletzung der Konvention vom 4. November 1950133 zum
 
 Schutze der Menschenrechte und Grundfreiheiten (EMRK) kann verlangt werden,
 wenn:
@@ -9386,9 +9449,10 @@ die Revision notwendig ist, um die Verletzung zu beseitigen.
 3 Die Revision zugunsten der verurteilten Person kann auch nach Eintritt der Verjäh-
 
 rung verlangt werden.
-4 Beschränkt sich die Revision auf Zivilansprüche, so ist sie nur zulässig, wenn das
 
+4 Beschränkt sich die Revision auf Zivilansprüche, so ist sie nur zulässig, wenn das
 am Gerichtsstand anwendbare Zivilprozessrecht eine Revision gestatten würde.
+
 Art. 411
 
 Form und Frist
@@ -9410,19 +9474,18 @@ Vorprüfung und Eintreten
 
 Berufungsgericht nimmt in einem schriftlichen Verfahren eine vorläufige
 Prüfung des Revisionsgesuchs vor.
-
 2 Ist das Gesuch offensichtlich unzulässig oder unbegründet oder wurde es mit den
-
 gleichen Vorbringen schon früher gestellt und abgelehnt, so tritt das Gericht nicht
 darauf ein.
 3 Andernfalls lädt es die anderen Parteien und die Vorinstanz zur schriftlichen Stel-
 
 lungnahme ein.
+
 4 Es beschliesst die erforderlichen Beweis- und Aktenergänzungen sowie vorsorg-
 
 lichen Massnahmen, soweit sie nicht nach Artikel 388 der Verfahrensleitung obliegen.
 
-131
+133
 
 SR 0.101
 
@@ -9439,6 +9502,7 @@ Entscheid
 1 Erachtet das Berufungsgericht die geltend gemachten Revisionsgründe als nicht
 
 gegeben, so weist es das Revisionsgesuch ab und hebt allfällige vorsorgliche Massnahmen auf.
+
 2 Erachtet das Berufungsgericht die geltend gemachten Revisionsgründe als gege-
 
 ben, so hebt es den angefochtenen Entscheid ganz oder teilweise auf und:
@@ -9480,7 +9544,6 @@ teilt, so werden ihr bereits verbüsste Strafen angerechnet.
 so werden ihr die zu viel bezahlten Bussen oder Geldstrafen zurückerstattet. Ansprüche der beschuldigten Person auf Entschädigung oder Genugtuung richten sich
 nach Artikel 436 Absatz 4.
 3 Ersetzt der Freispruch eine Verurteilung, so können die beschuldigte Person oder
-
 nach ihrem Tod ihre Angehörigen die Veröffentlichung des neuen Entscheids verlangen.
 
 10. Titel: Verfahrenskosten, Entschädigung und Genugtuung
@@ -9511,9 +9574,11 @@ Beteiligung mehrerer Personen und Haftung Dritter
 1 Sind mehrere beteiligte Personen kostenpflichtig, so werden die Kosten anteils-
 
 mässig auferlegt.
+
 2 Die Strafbehörde kann für gemeinsam verursachte Kosten eine solidarische Haf-
 
 tung der kostenpflichtigen Personen anordnen.
+
 3 Sie kann Dritte nach Massgabe der Haftungsgrundsätze des Zivilrechts verpflich-
 
 ten, die Kosten solidarisch mit der beschuldigten Person zu tragen.
@@ -9604,8 +9669,7 @@ Grundsätze
 
 Verfahrenskosten werden vom Bund oder dem Kanton getragen, der das
 Verfahren geführt hat; abweichende Bestimmungen dieses Gesetzes bleiben vorbehalten.
-
-2 und 3 …132
+2 und 3 …134
 
 Art. 424
 
@@ -9629,14 +9693,10 @@ Art. 426
 Kostentragungspflicht der beschuldigten Person
 und der Partei im selbstständigen Massnahmeverfahren
 
-1 Die
-
-beschuldigte Person trägt die Verfahrenskosten, wenn sie verurteilt wird.
+1 Die beschuldigte Person trägt die Verfahrenskosten, wenn sie verurteilt wird.
 Ausgenommen sind die Kosten für die amtliche Verteidigung; vorbehalten bleibt
 Artikel 135 Absatz 4.
-
 2 Wird das Verfahren eingestellt oder die beschuldigte Person freigesprochen, so
-
 können ihr die Verfahrenskosten ganz oder teilweise auferlegt werden, wenn sie
 rechtswidrig und schuldhaft die Einleitung des Verfahrens bewirkt oder dessen
 Durchführung erschwert hat.
@@ -9650,7 +9710,7 @@ b.
 
 für Übersetzungen anfielen, die durch die Fremdsprachigkeit der beschuldigten Person nötig wurden.
 
-132
+134
 
 134
 
@@ -9665,6 +9725,7 @@ Strafprozessordnung
 
 beschuldigte Person nur, wenn sie sich in günstigen wirtschaftlichen Verhältnissen
 befindet.
+
 5 Die Bestimmungen dieses Artikels gelten sinngemäss für die Partei im selbststän-
 
 digen Massnahmeverfahren, wenn der Entscheid zu ihrem Nachteil ausfällt.
@@ -9735,6 +9796,7 @@ der angefochtene Entscheid nur unwesentlich abgeändert wird.
 3 Fällt die Rechtsmittelinstanz selber einen neuen Entscheid, so befindet sie darin
 
 auch über die von der Vorinstanz getroffene Kostenregelung.
+
 135
 
 312.0
@@ -9744,9 +9806,8 @@ Strafprozessrecht
 4 Hebt sie einen Entscheid auf und weist sie die Sache zur neuen Entscheidung an
 
 die Vorinstanz zurück, so trägt der Bund oder der Kanton die Kosten des Rechtsmittelverfahrens und, nach Ermessen der Rechtsmittelinstanz, jene der Vorinstanz.
-5 Wird
 
-ein Revisionsgesuch gutgeheissen, so entscheidet die Strafbehörde, die
+5 Wird ein Revisionsgesuch gutgeheissen, so entscheidet die Strafbehörde, die
 anschliessend über die Erledigung der Strafsache zu befinden hat, nach ihrem Ermessen über die Kosten des ersten Verfahrens.
 
 3. Kapitel: Entschädigung und Genugtuung
@@ -9838,9 +9899,7 @@ der antragstellenden Person
 
 obsiegende beschuldigte Person hat gegenüber der Privatklägerschaft Anspruch auf angemessene Entschädigung für die durch die Anträge zum Zivilpunkt
 verursachten Aufwendungen.
-
 2 Obsiegt die beschuldigte Person bei Antragsdelikten im Schuldpunkt, so können
-
 die antragstellende Person, sofern diese mutwillig oder grob fahrlässig die Einleitung des Verfahrens bewirkt oder dessen Durchführung erschwert hat, oder die
 Privatklägerschaft verpflichtet werden, der beschuldigten Person die Aufwendungen
 für die angemessene Ausübung ihrer Verfahrensrechte zu ersetzen.
@@ -9899,15 +9958,17 @@ Entschädigung und Genugtuung im Rechtsmittelverfahren
 1 Ansprüche auf Entschädigung und Genugtuung im Rechtsmittelverfahren richten
 
 sich nach den Artikeln 429–434.
-2 Erfolgt weder ein vollständiger oder teilweiser Freispruch noch eine Einstellung
 
+2 Erfolgt weder ein vollständiger oder teilweiser Freispruch noch eine Einstellung
 des Verfahrens, obsiegt die beschuldigte Person aber in andern Punkten, so hat sie
 Anspruch auf eine angemessene Entschädigung für ihre Aufwendungen.
 3 Hebt die Rechtsmittelinstanz einen Entscheid nach Artikel 409 auf, so haben die
 
 Parteien Anspruch auf eine angemessene Entschädigung für ihre Aufwendungen im
 Rechtsmittelverfahren und im aufgehobenen Teil des erstinstanzlichen Verfahrens.
+
 4 Die nach einer Revision freigesprochene oder milder bestrafte beschuldigte Person
+
 hat Anspruch auf angemessene Entschädigung für ihre Aufwendungen im Revisionsverfahren. Sie hat zudem Anspruch auf Genugtuung und Entschädigung für
 ausgestandenen Freiheitsentzug, sofern dieser Freiheitsentzug nicht an die wegen
 anderer Straftaten ausgesprochenen Sanktionen angerechnet werden kann.
@@ -9937,6 +9998,7 @@ die Rechtsmittelinstanz auf das Rechtsmittel nicht eintritt oder es abweist.
 2 Die Rechtskraft tritt rückwirkend auf den Tag ein, an dem der Entscheid gefällt
 
 worden ist.
+
 3 Entscheide, gegen die kein Rechtsmittel nach diesem Gesetz zulässig ist, werden
 
 mit ihrer Ausfällung rechtskräftig.
@@ -9956,9 +10018,11 @@ Strafprozessordnung
 2 Wurde den Parteien mitgeteilt, dass ein Rechtsmittel ergriffen worden ist, so wird
 
 ihnen auch der Eintritt der Rechtskraft des Urteils mitgeteilt.
+
 3 Ist der Eintritt der Rechtskraft strittig, so entscheidet darüber die Behörde, die den
 
 Entscheid gefällt hat.
+
 4 Gegen den Entscheid über die Rechtskraft ist die Beschwerde zulässig.
 
 2. Kapitel: Vollstreckung der Strafentscheide
@@ -9969,11 +10033,11 @@ Vollzug von Strafen und Massnahmen
 1 Bund und Kantone bestimmen die für den Vollzug von Strafen und Massnahmen
 
 zuständigen Behörden sowie das entsprechende Verfahren; besondere Regelungen in
-diesem Gesetz und im StGB133 bleiben vorbehalten.
+diesem Gesetz und im StGB135 bleiben vorbehalten.
 2 Die Vollzugsbehörde erlässt einen Vollzugsbefehl.
 3 Rechtskräftige Freiheitsstrafen und freiheitsentziehende Massnahmen sind sofort
-
 zu vollziehen:
+
 a.
 
 bei Fluchtgefahr;
@@ -10017,7 +10081,7 @@ Vollstreckungsverjährung
 1 Verjährte Strafen dürfen nicht vollstreckt werden.
 2 Die Vollzugsbehörde prüft von Amtes wegen, ob die Strafe verjährt ist.
 
-133
+135
 
 SR 311.0
 
@@ -10030,6 +10094,7 @@ Strafprozessrecht
 3 Die verurteilte Person kann den drohenden Vollzug einer verjährten Strafe oder
 
 Massnahme bei der Beschwerdeinstanz des Vollzugskantons anfechten. Diese entscheidet auch über die aufschiebende Wirkung der Beschwerde.
+
 4 Hat die verurteilte Person eine verjährte freiheitsentziehende Sanktion verbüsst, so
 
 steht ihr in sinngemässer Anwendung von Artikel 431 eine Entschädigung und
@@ -10040,8 +10105,7 @@ Vollstreckung von Entscheiden über Verfahrenskosten
 und weitere finanzielle Leistungen
 
 1 Verfahrenskosten, Geldstrafen, Bussen und weitere im Zusammenhang mit einem
-
-Strafverfahren zu erbringende finanzielle Leistungen werden nach den Bestimmungen des SchKG134 eingetrieben.
+Strafverfahren zu erbringende finanzielle Leistungen werden nach den Bestimmungen des SchKG136 eingetrieben.
 2 Forderungen aus Verfahrenskosten verjähren in 10 Jahren seit Eintritt der Rechts-
 
 kraft des Kostenentscheides. Der Verzugszins beträgt 5 Prozent.
@@ -10049,7 +10113,6 @@ kraft des Kostenentscheides. Der Verzugszins beträgt 5 Prozent.
 
 und Kantone bestimmen, welche Behörden die finanziellen Leistungen
 eintreiben.
-
 4 Die Strafbehörden können ihre Forderungen aus Verfahrenskosten mit Entschädi-
 
 gungsansprüchen der zahlungspflichtigen Partei aus dem gleichen Strafverfahren
@@ -10059,7 +10122,7 @@ Art. 443
 Vollstreckung der Strafurteile im Zivilpunkt
 
 Soweit das Urteil Zivilansprüche betrifft, wird es nach Massgabe des am Ort der
-Vollstreckung geltenden Zivilprozessrechts und des SchKG135 vollstreckt.
+Vollstreckung geltenden Zivilprozessrechts und des SchKG137 vollstreckt.
 Art. 444
 
 Amtliche Bekanntmachungen
@@ -10073,8 +10136,8 @@ Art. 445
 Der Bundesrat und, soweit sie dafür zuständig sind, die Kantone erlassen die zum
 Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen.
 
-134
-135
+136
+137
 
 140
 
@@ -10093,6 +10156,7 @@ Aufhebung und Änderung bisherigen Rechts
 1 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang 1 gere-
 
 gelt.
+
 2 Die Bundesversammlung kann diesem Gesetz widersprechende, aber formell nicht
 
 geänderte Bestimmungen in Bundesgesetzen durch eine Verordnung anpassen.
@@ -10112,10 +10176,10 @@ Anwendbares Recht
 1 Verfahren, die bei Inkrafttreten dieses Gesetzes hängig sind, werden nach neuem
 
 Recht fortgeführt, soweit die nachfolgenden Bestimmungen nichts anderes vorsehen.
-2 Verfahrenshandlungen,
 
-die vor Inkrafttreten dieses Gesetzes angeordnet oder
+2 Verfahrenshandlungen, die vor Inkrafttreten dieses Gesetzes angeordnet oder
 durchgeführt worden sind, behalten ihre Gültigkeit.
+
 Art. 449
 
 Zuständigkeit
@@ -10125,7 +10189,6 @@ Zuständigkeit
 die bei Inkrafttreten dieses Gesetzes hängig sind, werden von den
 nach neuem Recht zuständigen Behörden weitergeführt, soweit die nachfolgenden
 Bestimmungen nichts anderes vorsehen.
-
 2 Konflikte über die Zuständigkeit zwischen Behörden des gleichen Kantons ent-
 
 scheidet die Beschwerdeinstanz des jeweiligen Kantons, solche zwischen Behörden
@@ -10159,12 +10222,13 @@ Abwesenheitsverfahren
 1 Gesuche um neue Beurteilung nach einem Abwesenheitsurteil, die bei Inkrafttreten
 
 dieses Gesetzes hängig sind, werden nach bisherigem Recht beurteilt.
+
 2 Gesuche um neue Beurteilung nach einem Abwesenheitsurteil nach bisherigem
 
 Recht, die nach Inkrafttreten dieses Gesetzes gestellt werden, werden nach dem
 Recht beurteilt, das für die gesuchstellende Person günstiger ist.
-3 Für die neue Beurteilung gilt neues Recht. Zuständig ist das Gericht, das nach
 
+3 Für die neue Beurteilung gilt neues Recht. Zuständig ist das Gericht, das nach
 diesem Gesetz für das Abwesenheitsurteil zuständig gewesen wäre.
 
 3. Abschnitt: Rechtsmittelverfahren
@@ -10177,6 +10241,7 @@ Vor Inkrafttreten dieses Gesetzes gefällte Entscheide
 ein Entscheid vor Inkrafttreten dieses Gesetzes gefällt worden, so werden
 Rechtsmittel dagegen nach bisherigem Recht, von den bisher zuständigen Behörden,
 beurteilt.
+
 2 Wird
 
 ein Verfahren von der Rechtsmittelinstanz oder vom Bundesgericht zur
@@ -10189,6 +10254,7 @@ Nach Inkrafttreten dieses Gesetzes gefällte Entscheide
 1 Für Rechtsmittel gegen erstinstanzliche Entscheide, die nach Inkrafttreten dieses
 
 Gesetzes gefällt werden, gilt neues Recht.
+
 2 Für Rechtsmittel gegen erstinstanzliche Entscheide höherer Gerichtsinstanzen, die
 
 nach Inkrafttreten dieses Gesetzes nach bisherigem Recht gefällt werden, gilt das
@@ -10217,7 +10283,7 @@ dieses Gesetzes bei einem erstinstanzlichen Gericht hängig sind, werden bis zum
 Abschluss des erstinstanzlichen Verfahrens nach bisherigem Recht, vom bisher
 zuständigen Gericht, fortgeführt.
 
-5. Abschnitt:136
+5. Abschnitt:138
 Übergangsbestimmung zur Änderung vom 28. September 2012
 Art. 456a
 In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses
@@ -10228,13 +10294,13 @@ Art. 457
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2011137
+Datum des Inkrafttretens: 1. Januar 2011139
 
-136
+138
 
 Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
 Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-137 BRB vom 31. März 2010
+139 BRB vom 31. März 2010
 
 143
 
@@ -10250,26 +10316,26 @@ I
 Die nachstehenden Bundesgesetze werden aufgehoben:
 1.
 
-Bundesgesetz vom 15. Juni 1934138 über die Bundesstrafrechtspflege;
+Bundesgesetz vom 15. Juni 1934140 über die Bundesstrafrechtspflege;
 
 2.
 
-Bundesgesetz vom 20. Juni 2003139 über die verdeckte Ermittlung.
+Bundesgesetz vom 20. Juni 2003141 über die verdeckte Ermittlung.
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…140
+…142
 
-138
+140
 
 [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4,
 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071
 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4,
 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang
 Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3]
-139 [AS 2004 1409, 2006 2197 Anhang Ziff. 29, 2007 5437 Anhang Ziff. II 6, 2006 5437
+141 [AS 2004 1409, 2006 2197 Anhang Ziff. 29, 2007 5437 Anhang Ziff. II 6, 2006 5437
 Art. 2 Ziff. 2. AS 2010 1881 Anhang 1 Ziff. I 2]
-140 Die Änderungen können unter AS 2010 1881 konsultiert werden.
+142 Die Änderungen können unter AS 2010 1881 konsultiert werden.
 
 144
 
@@ -10282,8 +10348,8 @@ Anhang 2
 
 Koordinationsbestimmungen
 1. Koordination von Artikel 305 Absatz 2 Buchstabe b
-Strafprozessordnung mit dem neuen Opferhilfegesetz141
-Unabhängig davon, ob das neue Opferhilfegesetz vom 23. März 2007142 (neues
+Strafprozessordnung mit dem neuen Opferhilfegesetz143
+Unabhängig davon, ob das neue Opferhilfegesetz vom 23. März 2007144 (neues
 OHG) oder die Strafprozessordnung vom 5. Oktober 2007 (StPO) zuerst in Kraft
 tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 305 Absatz 2 Buchstabe b StPO wie folgt geändert:
 …
@@ -10293,16 +10359,16 @@ Unabhängig davon, ob das neue OHG oder die StPO zuerst in Kraft tritt, wird mit
 Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 9 des Anhangs 1 der StPO gegenstandslos und das neue OHG wird
 gemäss Ziffer 10 des Anhangs 1 der StPO geändert.
 
-3. Koordination des Militärstrafprozesses vom 23. März 1979143
+3. Koordination des Militärstrafprozesses vom 23. März 1979145
 (Anhang 1 Ziffer 12) mit dem neuen OHG
 Unabhängig davon, ob das neue OHG oder die StPO zuerst in Kraft tritt, werden
 mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem
 Inkrafttreten die Artikel 84a, 104 Absatz 3 und 118 Absatz 2 von Ziffer 12 des Anhangs 1 der StPO wie folgt geändert:
 …
 
-141
-142
 143
+144
+145
 
 Das neue OHG trat am 1. Jan. 2009 in Kraft.
 SR 312.5
@@ -10319,37 +10385,37 @@ Inhaltsverzeichnis
 1. Titel: Geltungsbereich und Grundsätze
 1. Kapitel: Geltungsbereich und Ausübung der
 Strafrechtspflege
-Geltungsbereich ............................................................................. Art. 1
-Ausübung der Strafrechtspflege .................................................... Art. 2
+Geltungsbereich .............................................................................Art. 1
+Ausübung der Strafrechtspflege.....................................................Art. 2
 
 2. Kapitel: Grundsätze des Strafverfahrensrechts
-Achtung der Menschenwürde und Fairnessgebot .......................... Art. 3
-Unabhängigkeit .............................................................................. Art. 4
-Beschleunigungsgebot ................................................................... Art. 5
-Untersuchungsgrundsatz ................................................................ Art. 6
-Verfolgungszwang ......................................................................... Art. 7
-Verzicht auf Strafverfolgung ......................................................... Art. 8
-Anklagegrundsatz .......................................................................... Art. 9
-Unschuldsvermutung und Beweiswürdigung .............................. Art. 10
-Verbot der doppelten Strafverfolgung ......................................... Art. 11
+Achtung der Menschenwürde und Fairnessgebot ..........................Art. 3
+Unabhängigkeit..............................................................................Art. 4
+Beschleunigungsgebot ...................................................................Art. 5
+Untersuchungsgrundsatz ................................................................Art. 6
+Verfolgungszwang .........................................................................Art. 7
+Verzicht auf Strafverfolgung .........................................................Art. 8
+Anklagegrundsatz ..........................................................................Art. 9
+Unschuldsvermutung und Beweiswürdigung ..............................Art. 10
+Verbot der doppelten Strafverfolgung .........................................Art. 11
 
 2. Titel: Strafbehörden
 1. Kapitel: Befugnisse
 1. Abschnitt: Allgemeine Bestimmungen
-Strafverfolgungsbehörden............................................................ Art. 12
-Gerichte........................................................................................ Art. 13
-Bezeichnung und Organisation der Strafbehörden ...................... Art. 14
+Strafverfolgungsbehörden............................................................Art. 12
+Gerichte .......................................................................................Art. 13
+Bezeichnung und Organisation der Strafbehörden.......................Art. 14
 
 2. Abschnitt: Strafverfolgungsbehörden
-Polizei .......................................................................................... Art. 15
-Staatsanwaltschaft........................................................................ Art. 16
-Übertretungsstrafbehörden .......................................................... Art. 17
+Polizei ..........................................................................................Art. 15
+Staatsanwaltschaft .......................................................................Art. 16
+Übertretungsstrafbehörden...........................................................Art. 17
 
 3. Abschnitt: Gerichte
-Zwangsmassnahmengericht ......................................................... Art. 18
-Erstinstanzliches Gericht ............................................................. Art. 19
-Beschwerdeinstanz ...................................................................... Art. 20
-Berufungsgericht.......................................................................... Art. 21
+Zwangsmassnahmengericht .........................................................Art. 18
+Erstinstanzliches Gericht .............................................................Art. 19
+Beschwerdeinstanz ......................................................................Art. 20
+Berufungsgericht .........................................................................Art. 21
 
 146
 
@@ -10360,41 +10426,41 @@ Strafprozessordnung
 2. Kapitel: Sachliche Zuständigkeit
 1. Abschnitt: Abgrenzung der Zuständigkeit zwischen
 Bund und Kantonen
-Kantonale Gerichtsbarkeit ............................................................Art. 22
-Bundesgerichtsbarkeit im Allgemeinen .......................................Art. 23
+Kantonale Gerichtsbarkeit .......................................................... Art. 22
+Bundesgerichtsbarkeit im Allgemeinen ...................................... Art. 23
 Bundesgerichtsbarkeit bei organisiertem Verbrechen,
-Finanzierung des Terrorismus und Wirtschaftskriminalität .........Art. 24
-Delegation an die Kantone ...........................................................Art. 25
-Mehrfache Zuständigkeit ..............................................................Art. 26
-Zuständigkeit für erste Ermittlungen ............................................Art. 27
-Konflikte .......................................................................................Art. 28
+Finanzierung des Terrorismus und Wirtschaftskriminalität ........ Art. 24
+Delegation an die Kantone .......................................................... Art. 25
+Mehrfache Zuständigkeit ............................................................ Art. 26
+Zuständigkeit für erste Ermittlungen .......................................... Art. 27
+Konflikte ..................................................................................... Art. 28
 
 2. Abschnitt: Zuständigkeit beim Zusammentreffen
 mehrerer Straftaten
-Grundsatz der Verfahrenseinheit ..................................................Art. 29
-Ausnahmen ...................................................................................Art. 30
+Grundsatz der Verfahrenseinheit ................................................ Art. 29
+Ausnahmen ................................................................................. Art. 30
 
 3. Kapitel: Gerichtsstand
 1. Abschnitt: Grundsätze
-Gerichtsstand des Tatortes ............................................................Art. 31
+Gerichtsstand des Tatortes .......................................................... Art. 31
 Gerichtsstand bei Straftaten im Ausland oder ungewissem
-Tatort ............................................................................................Art. 32
+Tatort .......................................................................................... Art. 32
 
 2. Abschnitt: Besondere Gerichtsstände
-Gerichtsstand im Falle mehrerer Beteiligter.................................Art. 33
+Gerichtsstand im Falle mehrerer Beteiligter ............................... Art. 33
 Gerichtsstand bei mehreren an verschiedenen Orten
-verübten Straftaten........................................................................Art. 34
-Gerichtsstand bei Straftaten durch Medien ..................................Art. 35
+verübten Straftaten ...................................................................... Art. 34
+Gerichtsstand bei Straftaten durch Medien ................................. Art. 35
 Gerichtsstand bei Betreibungs- und Konkursdelikten und
-bei Strafverfahren gegen Unternehmen ........................................Art. 36
-Gerichtsstand bei selbstständigen Einziehungen ..........................Art. 37
-Bestimmung eines abweichenden Gerichtsstands ........................Art. 38
+bei Strafverfahren gegen Unternehmen ...................................... Art. 36
+Gerichtsstand bei selbstständigen Einziehungen......................... Art. 37
+Bestimmung eines abweichenden Gerichtsstands ....................... Art. 38
 
 3. Abschnitt: Gerichtsstandsverfahren
-Prüfung der Zuständigkeit und Einigung .....................................Art. 39
-Gerichtsstandskonflikte ................................................................Art. 40
-Anfechtung des Gerichtsstands durch die Parteien ......................Art. 41
-Gemeinsame Bestimmungen ........................................................Art. 42
+Prüfung der Zuständigkeit und Einigung .................................... Art. 39
+Gerichtsstandskonflikte .............................................................. Art. 40
+Anfechtung des Gerichtsstands durch die Parteien ..................... Art. 41
+Gemeinsame Bestimmungen ...................................................... Art. 42
 
 147
 
@@ -10404,42 +10470,42 @@ Strafprozessrecht
 
 4. Kapitel: Nationale Rechtshilfe
 1. Abschnitt: Allgemeine Bestimmungen
-Geltungsbereich und Begriff........................................................ Art. 43
-Verpflichtung zur Rechtshilfe...................................................... Art. 44
-Unterstützung ............................................................................... Art. 45
-Direkter Geschäftsverkehr ........................................................... Art. 46
-Kosten .......................................................................................... Art. 47
-Konflikte ...................................................................................... Art. 48
+Geltungsbereich und Begriff ........................................................Art. 43
+Verpflichtung zur Rechtshilfe ......................................................Art. 44
+Unterstützung ..............................................................................Art. 45
+Direkter Geschäftsverkehr ...........................................................Art. 46
+Kosten ..........................................................................................Art. 47
+Konflikte ......................................................................................Art. 48
 
 2. Abschnitt: Verfahrenshandlungen auf Verlangen des
 Bundes oder eines anderen Kantons
-Grundsätze ................................................................................... Art. 49
-Gesuch um Zwangsmassnahmen ................................................. Art. 50
-Teilnahmerecht ............................................................................ Art. 51
+Grundsätze ...................................................................................Art. 49
+Gesuch um Zwangsmassnahmen .................................................Art. 50
+Teilnahmerecht ............................................................................Art. 51
 
 3. Abschnitt: Verfahrenshandlungen in einem anderen
 Kanton
-Grundsätze ................................................................................... Art. 52
-Inanspruchnahme der Polizei ....................................................... Art. 53
+Grundsätze ...................................................................................Art. 52
+Inanspruchnahme der Polizei .......................................................Art. 53
 
 5. Kapitel: Internationale Rechtshilfe
-Anwendbarkeit dieses Gesetzes ................................................... Art. 54
-Zuständigkeit ............................................................................... Art. 55
+Anwendbarkeit dieses Gesetzes ...................................................Art. 54
+Zuständigkeit ...............................................................................Art. 55
 
 6. Kapitel: Ausstand
-Ausstandsgründe .......................................................................... Art. 56
-Mitteilungspflicht ........................................................................ Art. 57
-Ausstandsgesuch einer Partei ...................................................... Art. 58
-Entscheid...................................................................................... Art. 59
-Folgen der Verletzung von Ausstandsvorschriften...................... Art. 60
+Ausstandsgründe..........................................................................Art. 56
+Mitteilungspflicht ........................................................................Art. 57
+Ausstandsgesuch einer Partei.......................................................Art. 58
+Entscheid .....................................................................................Art. 59
+Folgen der Verletzung von Ausstandsvorschriften ......................Art. 60
 
 7. Kapitel: Verfahrensleitung
-Zuständigkeit ............................................................................... Art. 61
-Allgemeine Aufgaben .................................................................. Art. 62
-Sitzungspolizeiliche Massnahmen ............................................... Art. 63
-Disziplinarmassnahmen ............................................................... Art. 64
+Zuständigkeit ...............................................................................Art. 61
+Allgemeine Aufgaben ..................................................................Art. 62
+Sitzungspolizeiliche Massnahmen ...............................................Art. 63
+Disziplinarmassnahmen ...............................................................Art. 64
 Anfechtbarkeit verfahrensleitender Anordnungen der
-Gerichte........................................................................................ Art. 65
+Gerichte .......................................................................................Art. 65
 
 148
 
@@ -10449,89 +10515,89 @@ Strafprozessordnung
 
 8. Kapitel: Allgemeine Verfahrensregeln
 1. Abschnitt: Mündlichkeit; Sprache
-Mündlichkeit.................................................................................Art. 66
-Verfahrenssprache ........................................................................Art. 67
-Übersetzungen ..............................................................................Art. 68
+Mündlichkeit ............................................................................... Art. 66
+Verfahrenssprache ...................................................................... Art. 67
+Übersetzungen ............................................................................ Art. 68
 
 2. Abschnitt: Öffentlichkeit
-Grundsätze ....................................................................................Art. 69
-Einschränkungen und Ausschluss der Öffentlichkeit ...................Art. 70
-Bild- und Tonaufnahmen ..............................................................Art. 71
-Gerichtsberichterstattung ..............................................................Art. 72
+Grundsätze .................................................................................. Art. 69
+Einschränkungen und Ausschluss der Öffentlichkeit .................. Art. 70
+Bild- und Tonaufnahmen ............................................................ Art. 71
+Gerichtsberichterstattung ............................................................ Art. 72
 
 3. Abschnitt: Geheimhaltung, Orientierung der
 Öffentlichkeit, Mitteilung an Behörden
-Geheimhaltungspflicht .................................................................Art. 73
-Orientierung der Öffentlichkeit ....................................................Art. 74
-Mitteilung an andere Behörden ....................................................Art. 75
+Geheimhaltungspflicht ................................................................ Art. 73
+Orientierung der Öffentlichkeit................................................... Art. 74
+Mitteilung an andere Behörden ................................................... Art. 75
 
 4. Abschnitt: Protokolle
-Allgemeine Bestimmungen ..........................................................Art. 76
-Verfahrensprotokolle ....................................................................Art. 77
-Einvernahmeprotokolle ................................................................Art. 78
-Berichtigung .................................................................................Art. 79
+Allgemeine Bestimmungen ......................................................... Art. 76
+Verfahrensprotokolle .................................................................. Art. 77
+Einvernahmeprotokolle............................................................... Art. 78
+Berichtigung ............................................................................... Art. 79
 
 5. Abschnitt: Entscheide
-Form .............................................................................................Art. 80
-Inhalt der Endentscheide ..............................................................Art. 81
-Einschränkungen der Begründungspflicht....................................Art. 82
-Erläuterung und Berichtigung von Entscheiden ...........................Art. 83
+Form ........................................................................................... Art. 80
+Inhalt der Endentscheide ............................................................. Art. 81
+Einschränkungen der Begründungspflicht .................................. Art. 82
+Erläuterung und Berichtigung von Entscheiden.......................... Art. 83
 
 6. Abschnitt: Eröffnung der Entscheide und Zustellung
-Eröffnung der Entscheide .............................................................Art. 84
-Form der Mitteilungen und der Zustellung ..................................Art. 85
-Elektronische Zustellung ..............................................................Art. 86
-Zustellungsdomizil .......................................................................Art. 87
-Öffentliche Bekanntmachung .......................................................Art. 88
+Eröffnung der Entscheide ........................................................... Art. 84
+Form der Mitteilungen und der Zustellung ................................. Art. 85
+Elektronische Zustellung ............................................................ Art. 86
+Zustellungsdomizil ..................................................................... Art. 87
+Öffentliche Bekanntmachung ..................................................... Art. 88
 
 7. Abschnitt: Fristen und Termine
-Allgemeine Bestimmungen ..........................................................Art. 89
-Beginn und Berechnung der Fristen .............................................Art. 90
-Einhaltung von Fristen .................................................................Art. 91
-Erstreckung von Fristen und Verschiebung von Terminen ..........Art. 92
+Allgemeine Bestimmungen ......................................................... Art. 89
+Beginn und Berechnung der Fristen............................................ Art. 90
+Einhaltung von Fristen ................................................................ Art. 91
+Erstreckung von Fristen und Verschiebung von Terminen ......... Art. 92
 149
 
 312.0
 
 Strafprozessrecht
 
-Säumnis........................................................................................ Art. 93
-Wiederherstellung ........................................................................ Art. 94
+Säumnis .......................................................................................Art. 93
+Wiederherstellung ........................................................................Art. 94
 
 8. Abschnitt: Datenbearbeitung
-Beschaffung von Personendaten .................................................. Art. 95
+Beschaffung von Personendaten ..................................................Art. 95
 Bekanntgabe und Verwendung bei hängigem
-Strafverfahren .............................................................................. Art. 96
-Auskunftsrechte bei hängigem Verfahren ................................... Art. 97
-Berichtigung von Daten ............................................................... Art. 98
+Strafverfahren ..............................................................................Art. 96
+Auskunftsrechte bei hängigem Verfahren....................................Art. 97
+Berichtigung von Daten ...............................................................Art. 98
 Bearbeitung und Aufbewahrung von Personendaten nach
-Abschluss des Verfahrens ............................................................ Art. 99
+Abschluss des Verfahrens ............................................................Art. 99
 
 9. Abschnitt: Aktenführung, Akteneinsicht und
 Aktenaufbewahrung
-Aktenführung ............................................................................. Art. 100
-Akteneinsicht bei hängigem Verfahren ..................................... Art. 101
-Vorgehen bei Begehren um Akteneinsicht ................................ Art. 102
-Aktenaufbewahrung ................................................................... Art. 103
+Aktenführung .............................................................................Art. 100
+Akteneinsicht bei hängigem Verfahren......................................Art. 101
+Vorgehen bei Begehren um Akteneinsicht ................................Art. 102
+Aktenaufbewahrung...................................................................Art. 103
 
 3. Titel: Parteien und andere Verfahrensbeteiligte
 1. Kapitel: Allgemeine Bestimmungen
 1. Abschnitt: Begriff und Stellung
-Parteien ...................................................................................... Art. 104
-Andere Verfahrensbeteiligte ...................................................... Art. 105
-Prozessfähigkeit ......................................................................... Art. 106
-Anspruch auf rechtliches Gehör ................................................ Art. 107
-Einschränkungen des rechtlichen Gehörs .................................. Art. 108
+Parteien ......................................................................................Art. 104
+Andere Verfahrensbeteiligte ......................................................Art. 105
+Prozessfähigkeit .........................................................................Art. 106
+Anspruch auf rechtliches Gehör.................................................Art. 107
+Einschränkungen des rechtlichen Gehörs ..................................Art. 108
 
 2. Abschnitt: Verfahrenshandlungen der Parteien
-Eingaben .................................................................................... Art. 109
-Form ........................................................................................... Art. 110
+Eingaben ....................................................................................Art. 109
+Form ..........................................................................................Art. 110
 
 2. Kapitel: Beschuldigte Person
-Begriff ........................................................................................ Art. 111
-Strafverfahren gegen Unternehmen ........................................... Art. 112
-Stellung ...................................................................................... Art. 113
-Verhandlungsfähigkeit ............................................................... Art. 114
+Begriff .......................................................................................Art. 111
+Strafverfahren gegen Unternehmen ...........................................Art. 112
+Stellung ......................................................................................Art. 113
+Verhandlungsfähigkeit...............................................................Art. 114
 
 150
 
@@ -10542,45 +10608,45 @@ Strafprozessordnung
 3. Kapitel: Geschädigte Person, Opfer und
 Privatklägerschaft
 1. Abschnitt: Geschädigte Person
-....................................................................................................Art. 115
+.................................................................................................. Art. 115
 
 2. Abschnitt: Opfer
-Begriffe .......................................................................................Art. 116
-Stellung .......................................................................................Art. 117
+Begriffe ..................................................................................... Art. 116
+Stellung ..................................................................................... Art. 117
 
 3. Abschnitt: Privatklägerschaft
-Begriff und Voraussetzungen .....................................................Art. 118
-Form und Inhalt der Erklärung ...................................................Art. 119
-Verzicht und Rückzug ................................................................Art. 120
-Rechtsnachfolge .........................................................................Art. 121
+Begriff und Voraussetzungen ................................................... Art. 118
+Form und Inhalt der Erklärung ................................................. Art. 119
+Verzicht und Rückzug .............................................................. Art. 120
+Rechtsnachfolge........................................................................ Art. 121
 
 4. Abschnitt: Zivilklage
-Allgemeine Bestimmungen ........................................................Art. 122
-Bezifferung und Begründung .....................................................Art. 123
-Zuständigkeit und Verfahren ......................................................Art. 124
+Allgemeine Bestimmungen ....................................................... Art. 122
+Bezifferung und Begründung .................................................... Art. 123
+Zuständigkeit und Verfahren .................................................... Art. 124
 Sicherheit für die Ansprüche gegenüber der
-Privatklägerschaft .......................................................................Art. 125
-Entscheid ....................................................................................Art. 126
+Privatklägerschaft ..................................................................... Art. 125
+Entscheid .................................................................................. Art. 126
 
 4. Kapitel: Rechtsbeistand
 1. Abschnitt: Grundsätze
-....................................................................................................Art. 127
+.................................................................................................. Art. 127
 
 2. Abschnitt: Verteidigung
-Stellung .......................................................................................Art. 128
-Wahlverteidigung .......................................................................Art. 129
-Notwendige Verteidigung ..........................................................Art. 130
-Sicherstellung der notwendigen Verteidigung ...........................Art. 131
-Amtliche Verteidigung ...............................................................Art. 132
-Bestellung der amtlichen Verteidigung ......................................Art. 133
-Widerruf und Wechsel der amtlichen Verteidigung ...................Art. 134
-Entschädigung der amtlichen Verteidigung ...............................Art. 135
+Stellung ..................................................................................... Art. 128
+Wahlverteidigung ..................................................................... Art. 129
+Notwendige Verteidigung ......................................................... Art. 130
+Sicherstellung der notwendigen Verteidigung .......................... Art. 131
+Amtliche Verteidigung ............................................................. Art. 132
+Bestellung der amtlichen Verteidigung ..................................... Art. 133
+Widerruf und Wechsel der amtlichen Verteidigung.................. Art. 134
+Entschädigung der amtlichen Verteidigung .............................. Art. 135
 
 3. Abschnitt: Unentgeltliche Rechtspflege für die
 Privatklägerschaft
-Voraussetzungen.........................................................................Art. 136
-Bestellung, Widerruf und Wechsel.............................................Art. 137
-Entschädigung und Kostentragung .............................................Art. 138
+Voraussetzungen ....................................................................... Art. 136
+Bestellung, Widerruf und Wechsel ........................................... Art. 137
+Entschädigung und Kostentragung ........................................... Art. 138
 151
 
 312.0
@@ -10590,42 +10656,42 @@ Strafprozessrecht
 4. Titel: Beweismittel
 1. Kapitel: Allgemeine Bestimmungen
 1. Abschnitt: Beweiserhebung und Beweisverwertbarkeit
-Grundsätze ................................................................................. Art. 139
-Verbotene Beweiserhebungsmethoden ...................................... Art. 140
-Verwertbarkeit rechtswidrig erlangter Beweise ........................ Art. 141
+Grundsätze .................................................................................Art. 139
+Verbotene Beweiserhebungsmethoden ......................................Art. 140
+Verwertbarkeit rechtswidrig erlangter Beweise .........................Art. 141
 
 2. Abschnitt: Einvernahmen
-Einvernehmende Strafbehörde................................................... Art. 142
-Durchführung der Einvernahme ................................................ Art. 143
-Einvernahme mittels Videokonferenz ....................................... Art. 144
-Schriftliche Berichte .................................................................. Art. 145
-Einvernahme mehrerer Personen und Gegenüberstellungen ..... Art. 146
+Einvernehmende Strafbehörde ...................................................Art. 142
+Durchführung der Einvernahme ................................................Art. 143
+Einvernahme mittels Videokonferenz........................................Art. 144
+Schriftliche Berichte ..................................................................Art. 145
+Einvernahme mehrerer Personen und Gegenüberstellungen ......Art. 146
 
 3. Abschnitt: Teilnahmerechte bei Beweiserhebungen
-Im Allgemeinen ......................................................................... Art. 147
-Im Rechtshilfeverfahren ............................................................ Art. 148
+Im Allgemeinen .........................................................................Art. 147
+Im Rechtshilfeverfahren ............................................................Art. 148
 
 4. Abschnitt: Schutzmassnahmen
-Im Allgemeinen ......................................................................... Art. 149
-Zusicherung der Anonymität ..................................................... Art. 150
+Im Allgemeinen .........................................................................Art. 149
+Zusicherung der Anonymität .....................................................Art. 150
 Massnahmen zum Schutz verdeckter Ermittlerinnen und
-Ermittler ..................................................................................... Art. 151
-Allgemeine Massnahmen zum Schutz von Opfern ................... Art. 152
+Ermittler.....................................................................................Art. 151
+Allgemeine Massnahmen zum Schutz von Opfern ....................Art. 152
 Besondere Massnahmen zum Schutz von Opfern von
-Straftaten gegen die sexuelle Integrität...................................... Art. 153
+Straftaten gegen die sexuelle Integrität ......................................Art. 153
 Besondere Massnahmen zum Schutz von Kindern als
-Opfer .......................................................................................... Art. 154
+Opfer..........................................................................................Art. 154
 Massnahmen zum Schutz von Personen mit einer
-psychischen Störung .................................................................. Art. 155
+psychischen Störung ..................................................................Art. 155
 Massnahmen zum Schutz von Personen ausserhalb eines
-Verfahrens.................................................................................. Art. 156
+Verfahrens .................................................................................Art. 156
 
 2. Kapitel: Einvernahme der beschuldigten Person
-Grundsatz ................................................................................... Art. 157
-Hinweise bei der ersten Einvernahme ....................................... Art. 158
-Polizeiliche Einvernahmen im Ermittlungsverfahren ................ Art. 159
-Einvernahme einer geständigen beschuldigten Person .............. Art. 160
-Abklärung der persönlichen Verhältnisse im Vorverfahren ...... Art. 161
+Grundsatz...................................................................................Art. 157
+Hinweise bei der ersten Einvernahme ........................................Art. 158
+Polizeiliche Einvernahmen im Ermittlungsverfahren ................Art. 159
+Einvernahme einer geständigen beschuldigten Person ..............Art. 160
+Abklärung der persönlichen Verhältnisse im Vorverfahren.......Art. 161
 
 152
 
@@ -10635,88 +10701,88 @@ Strafprozessordnung
 
 3. Kapitel: Zeuginnen und Zeugen
 1. Abschnitt: Allgemeine Bestimmungen
-Begriff.........................................................................................Art. 162
-Zeugnisfähigkeit und Zeugnispflicht ..........................................Art. 163
-Abklärungen über die Zeugin oder den Zeugen .........................Art. 164
-Schweigegebot für die Zeugin oder den Zeugen ........................Art. 165
-Einvernahme der geschädigten Person .......................................Art. 166
-Entschädigung ............................................................................Art. 167
+Begriff....................................................................................... Art. 162
+Zeugnisfähigkeit und Zeugnispflicht ........................................ Art. 163
+Abklärungen über die Zeugin oder den Zeugen ........................ Art. 164
+Schweigegebot für die Zeugin oder den Zeugen ....................... Art. 165
+Einvernahme der geschädigten Person...................................... Art. 166
+Entschädigung .......................................................................... Art. 167
 
 2. Abschnitt: Zeugnisverweigerungsrechte
 Zeugnisverweigerungsrecht aufgrund persönlicher
-Beziehungen ...............................................................................Art. 168
+Beziehungen ............................................................................. Art. 168
 Zeugnisverweigerungsrecht zum eigenen Schutz oder zum
-Schutz nahe stehender Personen .................................................Art. 169
+Schutz nahe stehender Personen ............................................... Art. 169
 Zeugnisverweigerungsrecht aufgrund eines
-Amtsgeheimnisses ......................................................................Art. 170
+Amtsgeheimnisses .................................................................... Art. 170
 Zeugnisverweigerungsrecht aufgrund eines
-Berufsgeheimnisses ....................................................................Art. 171
-Quellenschutz der Medienschaffenden.......................................Art. 172
+Berufsgeheimnisses .................................................................. Art. 171
+Quellenschutz der Medienschaffenden ..................................... Art. 172
 Zeugnisverweigerungsrecht bei weiteren
-Geheimhaltungspflichten ............................................................Art. 173
-Entscheid über die Zulässigkeit der Zeugnisverweigerung ........Art. 174
-Ausübung des Zeugnisverweigerungsrechts ..............................Art. 175
-Unberechtigte Zeugnisverweigerung..........................................Art. 176
+Geheimhaltungspflichten .......................................................... Art. 173
+Entscheid über die Zulässigkeit der Zeugnisverweigerung ....... Art. 174
+Ausübung des Zeugnisverweigerungsrechts ............................. Art. 175
+Unberechtigte Zeugnisverweigerung ........................................ Art. 176
 
 3. Abschnitt: Zeugeneinvernahme
-....................................................................................................Art. 177
+.................................................................................................. Art. 177
 
 4. Kapitel: Auskunftspersonen
-Begriff.........................................................................................Art. 178
-Auskunftspersonen bei polizeilichen Einvernahmen .................Art. 179
-Stellung .......................................................................................Art. 180
-Einvernahme ...............................................................................Art. 181
+Begriff....................................................................................... Art. 178
+Auskunftspersonen bei polizeilichen Einvernahmen ................ Art. 179
+Stellung ..................................................................................... Art. 180
+Einvernahme ............................................................................. Art. 181
 
 5. Kapitel: Sachverständige
 Voraussetzungen für den Beizug einer sachverständigen
-Person .........................................................................................Art. 182
-Anforderungen an die sachverständige Person...........................Art. 183
-Ernennung und Auftrag ..............................................................Art. 184
-Ausarbeitung des Gutachtens .....................................................Art. 185
-Stationäre Begutachtung .............................................................Art. 186
+Person ....................................................................................... Art. 182
+Anforderungen an die sachverständige Person ......................... Art. 183
+Ernennung und Auftrag ............................................................ Art. 184
+Ausarbeitung des Gutachtens .................................................... Art. 185
+Stationäre Begutachtung ........................................................... Art. 186
 153
 
 312.0
 
 Strafprozessrecht
 
-Form des Gutachtens ................................................................. Art. 187
-Stellungnahme der Parteien ....................................................... Art. 188
-Ergänzung und Verbesserung des Gutachtens ........................... Art. 189
-Entschädigung............................................................................ Art. 190
-Pflichtversäumnis ...................................................................... Art. 191
+Form des Gutachtens .................................................................Art. 187
+Stellungnahme der Parteien .......................................................Art. 188
+Ergänzung und Verbesserung des Gutachtens ...........................Art. 189
+Entschädigung ...........................................................................Art. 190
+Pflichtversäumnis ......................................................................Art. 191
 
 6. Kapitel: Sachliche Beweismittel
-Beweisgegenstände .................................................................... Art. 192
-Augenschein .............................................................................. Art. 193
-Beizug von Akten ...................................................................... Art. 194
-Einholen von Berichten und Auskünften ................................... Art. 195
+Beweisgegenstände ....................................................................Art. 192
+Augenschein ..............................................................................Art. 193
+Beizug von Akten ......................................................................Art. 194
+Einholen von Berichten und Auskünften ...................................Art. 195
 
 5. Titel: Zwangsmassnahmen
 1. Kapitel: Allgemeine Bestimmungen
-Begriff ........................................................................................ Art. 196
-Grundsätze ................................................................................. Art. 197
-Zuständigkeit ............................................................................. Art. 198
-Eröffnung der Anordnung.......................................................... Art. 199
-Gewaltanwendung ..................................................................... Art. 200
+Begriff .......................................................................................Art. 196
+Grundsätze .................................................................................Art. 197
+Zuständigkeit .............................................................................Art. 198
+Eröffnung der Anordnung..........................................................Art. 199
+Gewaltanwendung .....................................................................Art. 200
 
 2. Kapitel: Vorladung, Vorführung und Fahndung
 1. Abschnitt: Vorladung
-Form und Inhalt ......................................................................... Art. 201
-Frist ............................................................................................ Art. 202
-Ausnahmen ................................................................................ Art. 203
-Freies Geleit ............................................................................... Art. 204
-Erscheinungspflicht, Verhinderung und Säumnis ..................... Art. 205
-Polizeiliche Vorladungen........................................................... Art. 206
+Form und Inhalt .........................................................................Art. 201
+Frist............................................................................................Art. 202
+Ausnahmen ................................................................................Art. 203
+Freies Geleit...............................................................................Art. 204
+Erscheinungspflicht, Verhinderung und Säumnis ......................Art. 205
+Polizeiliche Vorladungen...........................................................Art. 206
 
 2. Abschnitt: Polizeiliche Vorführung
-Voraussetzungen und Zuständigkeit .......................................... Art. 207
-Form der Anordnung ................................................................. Art. 208
-Vorgehen.................................................................................... Art. 209
+Voraussetzungen und Zuständigkeit ..........................................Art. 207
+Form der Anordnung .................................................................Art. 208
+Vorgehen ...................................................................................Art. 209
 
 3. Abschnitt: Fahndung
-Grundsätze ................................................................................. Art. 210
-Mithilfe der Öffentlichkeit ......................................................... Art. 211
+Grundsätze .................................................................................Art. 210
+Mithilfe der Öffentlichkeit .........................................................Art. 211
 
 154
 
@@ -10727,95 +10793,95 @@ Strafprozessordnung
 3. Kapitel: Freiheitsentzug, Untersuchungs- und
 Sicherheitshaft
 1. Abschnitt: Allgemeine Bestimmungen
-Grundsätze ..................................................................................Art. 212
-Betreten von Räumlichkeiten .....................................................Art. 213
-Benachrichtigung ........................................................................Art. 214
+Grundsätze ................................................................................ Art. 212
+Betreten von Räumlichkeiten .................................................... Art. 213
+Benachrichtigung ...................................................................... Art. 214
 
 2. Abschnitt: Polizeiliche Anhaltung und Nacheile
-Polizeiliche Anhaltung ...............................................................Art. 215
-Nacheile ......................................................................................Art. 216
+Polizeiliche Anhaltung.............................................................. Art. 215
+Nacheile .................................................................................... Art. 216
 
 3. Abschnitt: Vorläufige Festnahme
-Durch die Polizei ........................................................................Art. 217
-Durch Privatpersonen .................................................................Art. 218
-Vorgehen der Polizei ..................................................................Art. 219
+Durch die Polizei ...................................................................... Art. 217
+Durch Privatpersonen ............................................................... Art. 218
+Vorgehen der Polizei ................................................................ Art. 219
 
 4. Abschnitt: Untersuchungs- und Sicherheitshaft:
 Allgemeine Bestimmungen
-Begriffe .......................................................................................Art. 220
-Voraussetzungen.........................................................................Art. 221
-Rechtsmittel ................................................................................Art. 222
-Verkehr mit der Verteidigung im Haftverfahren ........................Art. 223
+Begriffe ..................................................................................... Art. 220
+Voraussetzungen ....................................................................... Art. 221
+Rechtsmittel .............................................................................. Art. 222
+Verkehr mit der Verteidigung im Haftverfahren....................... Art. 223
 
 5. Abschnitt: Untersuchungshaft
-Haftverfahren vor der Staatsanwaltschaft...................................Art. 224
-Haftverfahren vor dem Zwangsmassnahmengericht ..................Art. 225
-Entscheid des Zwangsmassnahmengerichts ...............................Art. 226
-Haftverlängerungsgesuch ...........................................................Art. 227
-Haftentlassungsgesuch ...............................................................Art. 228
+Haftverfahren vor der Staatsanwaltschaft ................................. Art. 224
+Haftverfahren vor dem Zwangsmassnahmengericht ................. Art. 225
+Entscheid des Zwangsmassnahmengerichts .............................. Art. 226
+Haftverlängerungsgesuch.......................................................... Art. 227
+Haftentlassungsgesuch .............................................................. Art. 228
 
 6. Abschnitt: Sicherheitshaft
-Entscheid über die Anordnung der Sicherheitshaft ....................Art. 229
+Entscheid über die Anordnung der Sicherheitshaft ................... Art. 229
 Entlassung aus der Sicherheitshaft während des
-erstinstanzlichen Verfahrens ......................................................Art. 230
-Sicherheitshaft nach dem erstinstanzlichen Urteil......................Art. 231
+erstinstanzlichen Verfahrens ..................................................... Art. 230
+Sicherheitshaft nach dem erstinstanzlichen Urteil .................... Art. 231
 Sicherheitshaft während eines Verfahrens vor dem
-Berufungsgericht ........................................................................Art. 232
+Berufungsgericht....................................................................... Art. 232
 Haftentlassungsgesuch während eines Verfahrens vor dem
-Berufungsgericht ........................................................................Art. 233
+Berufungsgericht....................................................................... Art. 233
 
 7. Abschnitt: Vollzug der Untersuchungs- und der
 Sicherheitshaft
-Haftanstalt...................................................................................Art. 234
+Haftanstalt................................................................................. Art. 234
 155
 
 312.0
 
 Strafprozessrecht
 
-Vollzug der Haft ........................................................................ Art. 235
-Vorzeitiger Straf- und Massnahmenvollzug .............................. Art. 236
+Vollzug der Haft ........................................................................Art. 235
+Vorzeitiger Straf- und Massnahmenvollzug ..............................Art. 236
 
 8. Abschnitt: Ersatzmassnahmen
-Allgemeine Bestimmungen ....................................................... Art. 237
-Sicherheitsleistung ..................................................................... Art. 238
-Freigabe der Sicherheitsleistung ................................................ Art. 239
-Verfall der Sicherheitsleistung .................................................. Art. 240
+Allgemeine Bestimmungen........................................................Art. 237
+Sicherheitsleistung .....................................................................Art. 238
+Freigabe der Sicherheitsleistung ................................................Art. 239
+Verfall der Sicherheitsleistung...................................................Art. 240
 
 4. Kapitel: Durchsuchungen und Untersuchungen
 1. Abschnitt: Allgemeine Bestimmungen
-Anordnung ................................................................................. Art. 241
-Durchführung ............................................................................. Art. 242
-Zufallsfunde ............................................................................... Art. 243
+Anordnung .................................................................................Art. 241
+Durchführung ............................................................................Art. 242
+Zufallsfunde ...............................................................................Art. 243
 
 2. Abschnitt: Hausdurchsuchung
-Grundsatz ................................................................................... Art. 244
-Durchführung ............................................................................. Art. 245
+Grundsatz...................................................................................Art. 244
+Durchführung ............................................................................Art. 245
 
 3. Abschnitt: Durchsuchung von Aufzeichnungen
-Grundsatz ................................................................................... Art. 246
-Durchführung ............................................................................. Art. 247
-Siegelung ................................................................................... Art. 248
+Grundsatz...................................................................................Art. 246
+Durchführung ............................................................................Art. 247
+Siegelung ...................................................................................Art. 248
 
 4. Abschnitt: Durchsuchung von Personen und von
 Gegenständen
-Grundsatz ................................................................................... Art. 249
-Durchführung ............................................................................. Art. 250
+Grundsatz...................................................................................Art. 249
+Durchführung ............................................................................Art. 250
 
 5. Abschnitt: Untersuchungen von Personen
-Grundsatz ................................................................................... Art. 251
-Durchführung am Körper .......................................................... Art. 252
+Grundsatz...................................................................................Art. 251
+Durchführung am Körper ..........................................................Art. 252
 
 6. Abschnitt: Untersuchungen an Leichen
-Aussergewöhnliche Todesfälle .................................................. Art. 253
-Exhumierung.............................................................................. Art. 254
+Aussergewöhnliche Todesfälle ..................................................Art. 253
+Exhumierung .............................................................................Art. 254
 
 5. Kapitel: DNA-Analysen
-Voraussetzungen im Allgemeinen ............................................. Art. 255
-Massenuntersuchungen .............................................................. Art. 256
-Bei verurteilten Personen ........................................................... Art. 257
-Durchführung der Probenahme.................................................. Art. 258
-Anwendbarkeit des DNA-Profil-Gesetzes ................................. Art. 259
+Voraussetzungen im Allgemeinen .............................................Art. 255
+Massenuntersuchungen ..............................................................Art. 256
+Bei verurteilten Personen ...........................................................Art. 257
+Durchführung der Probenahme ..................................................Art. 258
+Anwendbarkeit des DNA-Profil-Gesetzes .................................Art. 259
 156
 
 Strafprozessordnung
@@ -10824,43 +10890,43 @@ Strafprozessordnung
 
 6. Kapitel: Erkennungsdienstliche Erfassung,
 Schrift- und Sprachproben
-Erkennungsdienstliche Erfassung ...............................................Art. 260
+Erkennungsdienstliche Erfassung ............................................. Art. 260
 Aufbewahrung und Verwendung erkennungsdienstlicher
-Unterlagen ..................................................................................Art. 261
-Schrift- und Sprachproben ..........................................................Art. 262
+Unterlagen ................................................................................ Art. 261
+Schrift- und Sprachproben ........................................................ Art. 262
 
 7. Kapitel: Beschlagnahme
-Grundsatz ....................................................................................Art. 263
-Einschränkungen ........................................................................Art. 264
-Herausgabepflicht .......................................................................Art. 265
-Durchführung .............................................................................Art. 266
+Grundsatz .................................................................................. Art. 263
+Einschränkungen....................................................................... Art. 264
+Herausgabepflicht ..................................................................... Art. 265
+Durchführung............................................................................ Art. 266
 Entscheid über die beschlagnahmten Gegenstände und
-Vermögenswerte .........................................................................Art. 267
-Beschlagnahme zur Kostendeckung ...........................................Art. 268
+Vermögenswerte ....................................................................... Art. 267
+Beschlagnahme zur Kostendeckung ......................................... Art. 268
 
 8. Kapitel: Geheime Überwachungsmassnahmen
 1. Abschnitt: Überwachung des Post- und Fernmeldeverkehrs
-Voraussetzungen.........................................................................Art. 269
-Gegenstand der Überwachung ....................................................Art. 270
-Schutz von Berufsgeheimnissen .................................................Art. 271
-Genehmigungspflicht und Rahmenbewilligung .........................Art. 272
-Verkehrs- und Rechnungsdaten, Teilnehmeridentifikation ........Art. 273
-Genehmigungsverfahren.............................................................Art. 274
-Beendigung der Überwachung ...................................................Art. 275
-Nicht benötigte Ergebnisse .........................................................Art. 276
+Voraussetzungen ....................................................................... Art. 269
+Gegenstand der Überwachung .................................................. Art. 270
+Schutz von Berufsgeheimnissen ............................................... Art. 271
+Genehmigungspflicht und Rahmenbewilligung ........................ Art. 272
+Verkehrs- und Rechnungsdaten, Teilnehmeridentifikation ....... Art. 273
+Genehmigungsverfahren ........................................................... Art. 274
+Beendigung der Überwachung .................................................. Art. 275
+Nicht benötigte Ergebnisse ....................................................... Art. 276
 Verwertbarkeit von Ergebnissen aus nicht genehmigten
-Überwachungen ..........................................................................Art. 277
-Zufallsfunde ................................................................................Art. 278
-Mitteilung ...................................................................................Art. 279
+Überwachungen ........................................................................ Art. 277
+Zufallsfunde .............................................................................. Art. 278
+Mitteilung ................................................................................. Art. 279
 
 2. Abschnitt: Überwachung mit technischen
 Überwachungsgeräten
-Zweck des Einsatzes ...................................................................Art. 280
-Voraussetzung und Durchführung ..............................................Art. 281
+Zweck des Einsatzes ................................................................. Art. 280
+Voraussetzung und Durchführung ............................................ Art. 281
 
 3. Abschnitt: Observation
-Voraussetzungen.........................................................................Art. 282
-Mitteilung ...................................................................................Art. 283
+Voraussetzungen ....................................................................... Art. 282
+Mitteilung ................................................................................. Art. 283
 
 157
 
@@ -10869,42 +10935,42 @@ Mitteilung .....................................................................
 Strafprozessrecht
 
 4. Abschnitt: Überwachung von Bankbeziehungen
-Grundsatz ................................................................................... Art. 284
-Durchführung ............................................................................. Art. 285
+Grundsatz...................................................................................Art. 284
+Durchführung ............................................................................Art. 285
 
 5. Abschnitt: Verdeckte Ermittlung
-Begriffe .................................................................................... Art. 285a
-Voraussetzungen ........................................................................ Art. 286
-Anforderungen an die eingesetzten Personen ............................ Art. 287
-Legende und Zusicherung der Anonymität ............................... Art. 288
-Genehmigungsverfahren ............................................................ Art. 289
-Instruktion vor dem Einsatz ....................................................... Art. 290
-Führungsperson.......................................................................... Art. 291
-Pflichten der verdeckten Ermittlerinnen und Ermittler ............. Art. 292
-Mass der zulässigen Einwirkung ............................................... Art. 293
+Begriffe ....................................................................................Art. 285a
+Voraussetzungen ........................................................................Art. 286
+Anforderungen an die eingesetzten Personen ............................Art. 287
+Legende und Zusicherung der Anonymität ................................Art. 288
+Genehmigungsverfahren ............................................................Art. 289
+Instruktion vor dem Einsatz .......................................................Art. 290
+Führungsperson .........................................................................Art. 291
+Pflichten der verdeckten Ermittlerinnen und Ermittler ..............Art. 292
+Mass der zulässigen Einwirkung ...............................................Art. 293
 Einsatz bei der Verfolgung von Delikten gegen das
-Betäubungsmittelgesetz ............................................................. Art. 294
-Vorzeigegeld .............................................................................. Art. 295
-Zufallsfunde ............................................................................... Art. 296
-Beendigung des Einsatzes.......................................................... Art. 297
-Mitteilung .................................................................................. Art. 298
+Betäubungsmittelgesetz .............................................................Art. 294
+Vorzeigegeld..............................................................................Art. 295
+Zufallsfunde ...............................................................................Art. 296
+Beendigung des Einsatzes..........................................................Art. 297
+Mitteilung ..................................................................................Art. 298
 
 5a. Abschnitt: Verdeckte Fahndung
-Begriff ...................................................................................... Art. 298a
-Voraussetzungen ...................................................................... Art. 298b
+Begriff .....................................................................................Art. 298a
+Voraussetzungen ......................................................................Art. 298b
 Anforderungen an die eingesetzten Personen und
-Durchführung ............................................................................Art. 298c
-Beendigung und Mitteilung ..................................................... Art. 298d
+Durchführung .......................................................................... Art. 298c
+Beendigung und Mitteilung .....................................................Art. 298d
 
 6. Titel: Vorverfahren
 1. Kapitel: Allgemeine Bestimmungen
-Begriff und Zweck ..................................................................... Art. 299
-Einleitung ................................................................................... Art. 300
-Anzeigerecht .............................................................................. Art. 301
-Anzeigepflicht............................................................................ Art. 302
-Antrags- und Ermächtigungsdelikte .......................................... Art. 303
-Form des Strafantrags ................................................................ Art. 304
-Information des Opfers und Meldung........................................ Art. 305
+Begriff und Zweck .....................................................................Art. 299
+Einleitung ..................................................................................Art. 300
+Anzeigerecht ..............................................................................Art. 301
+Anzeigepflicht ...........................................................................Art. 302
+Antrags- und Ermächtigungsdelikte...........................................Art. 303
+Form des Strafantrags ................................................................Art. 304
+Information des Opfers und Meldung ........................................Art. 305
 
 158
 
@@ -10913,44 +10979,44 @@ Strafprozessordnung
 312.0
 
 2. Kapitel: Polizeiliches Ermittlungsverfahren
-Aufgaben der Polizei ..................................................................Art. 306
-Zusammenarbeit mit der Staatsanwaltschaft ..............................Art. 307
+Aufgaben der Polizei ................................................................ Art. 306
+Zusammenarbeit mit der Staatsanwaltschaft ............................. Art. 307
 
 3. Kapitel: Untersuchung durch die
 Staatsanwaltschaft
 1. Abschnitt: Aufgaben der Staatsanwaltschaft
-Begriff und Zweck der Untersuchung ........................................Art. 308
-Eröffnung ....................................................................................Art. 309
-Nichtanhandnahmeverfügung.....................................................Art. 310
+Begriff und Zweck der Untersuchung ....................................... Art. 308
+Eröffnung .................................................................................. Art. 309
+Nichtanhandnahmeverfügung ................................................... Art. 310
 
 2. Abschnitt: Durchführung der Untersuchung
-Beweiserhebung und Ausdehnung der Untersuchung ................Art. 311
-Aufträge der Staatsanwaltschaft an die Polizei ..........................Art. 312
-Beweiserhebungen im Zusammenhang mit Zivilklagen ............Art. 313
-Sistierung ....................................................................................Art. 314
-Wiederanhandnahme ..................................................................Art. 315
+Beweiserhebung und Ausdehnung der Untersuchung............... Art. 311
+Aufträge der Staatsanwaltschaft an die Polizei ......................... Art. 312
+Beweiserhebungen im Zusammenhang mit Zivilklagen ........... Art. 313
+Sistierung .................................................................................. Art. 314
+Wiederanhandnahme ................................................................ Art. 315
 
 3. Abschnitt: Vergleich
-....................................................................................................Art. 316
+.................................................................................................. Art. 316
 
 4. Abschnitt: Abschluss der Untersuchung
-Schlusseinvernahme ...................................................................Art. 317
-Abschluss ....................................................................................Art. 318
+Schlusseinvernahme ................................................................. Art. 317
+Abschluss .................................................................................. Art. 318
 
 4. Kapitel: Einstellung des Verfahrens und
 Anklageerhebung
 1. Abschnitt: Einstellung des Verfahrens
-Gründe ........................................................................................Art. 319
-Einstellungsverfügung ................................................................Art. 320
-Mitteilung ...................................................................................Art. 321
-Genehmigung und Rechtsmittel .................................................Art. 322
-Wiederaufnahme.........................................................................Art. 323
+Gründe ...................................................................................... Art. 319
+Einstellungsverfügung .............................................................. Art. 320
+Mitteilung ................................................................................. Art. 321
+Genehmigung und Rechtsmittel ................................................ Art. 322
+Wiederaufnahme ....................................................................... Art. 323
 
 2. Abschnitt: Anklageerhebung
-Grundsätze ..................................................................................Art. 324
-Inhalt der Anklageschrift ............................................................Art. 325
-Weitere Angaben und Anträge ...................................................Art. 326
-Zustellung der Anklage ..............................................................Art. 327
+Grundsätze ................................................................................ Art. 324
+Inhalt der Anklageschrift .......................................................... Art. 325
+Weitere Angaben und Anträge.................................................. Art. 326
+Zustellung der Anklage ............................................................. Art. 327
 
 159
 
@@ -10962,87 +11028,87 @@ Strafprozessrecht
 1. Kapitel: Rechtshängigkeit, Vorbereitung der
 Hauptverhandlung, allgemeine Bestimmungen zur
 Hauptverhandlung
-Rechtshängigkeit........................................................................ Art. 328
+Rechtshängigkeit .......................................................................Art. 328
 Prüfung der Anklage; Sistierung und Einstellung des
-Verfahrens.................................................................................. Art. 329
-Vorbereitung der Hauptverhandlung ......................................... Art. 330
-Ansetzen der Hauptverhandlung................................................ Art. 331
-Vorverhandlungen ..................................................................... Art. 332
-Änderung und Erweiterung der Anklage ................................... Art. 333
-Überweisung .............................................................................. Art. 334
+Verfahrens .................................................................................Art. 329
+Vorbereitung der Hauptverhandlung .........................................Art. 330
+Ansetzen der Hauptverhandlung ................................................Art. 331
+Vorverhandlungen .....................................................................Art. 332
+Änderung und Erweiterung der Anklage ...................................Art. 333
+Überweisung ..............................................................................Art. 334
 
 2. Kapitel: Durchführung der Hauptverhandlung
 1. Abschnitt: Gericht und Verfahrensbeteiligte
-Zusammensetzung des Gerichts ................................................ Art. 335
+Zusammensetzung des Gerichts.................................................Art. 335
 Beschuldigte Person, amtliche und notwendige
-Verteidigung .............................................................................. Art. 336
-Staatsanwaltschaft...................................................................... Art. 337
-Privatklägerschaft und Dritte ..................................................... Art. 338
+Verteidigung ..............................................................................Art. 336
+Staatsanwaltschaft .....................................................................Art. 337
+Privatklägerschaft und Dritte .....................................................Art. 338
 
 2. Abschnitt: Beginn der Hauptverhandlung
-Eröffnung; Vor- und Zwischenfragen ....................................... Art. 339
-Fortgang der Verhandlung ......................................................... Art. 340
+Eröffnung; Vor- und Zwischenfragen ........................................Art. 339
+Fortgang der Verhandlung .........................................................Art. 340
 
 3. Abschnitt: Beweisverfahren
-Einvernahmen ............................................................................ Art. 341
-Zweiteilung der Hauptverhandlung ........................................... Art. 342
-Beweisabnahme ......................................................................... Art. 343
-Abweichende rechtliche Würdigung ......................................... Art. 344
-Abschluss des Beweisverfahrens ............................................... Art. 345
+Einvernahmen ............................................................................Art. 341
+Zweiteilung der Hauptverhandlung ...........................................Art. 342
+Beweisabnahme .........................................................................Art. 343
+Abweichende rechtliche Würdigung..........................................Art. 344
+Abschluss des Beweisverfahrens ...............................................Art. 345
 
 4. Abschnitt: Parteivorträge und Abschluss der
 Parteiverhandlungen
-Parteivorträge ............................................................................. Art. 346
-Abschluss der Parteiverhandlungen ........................................... Art. 347
+Parteivorträge ............................................................................Art. 346
+Abschluss der Parteiverhandlungen ...........................................Art. 347
 
 5. Abschnitt: Urteil
-Urteilsberatung .......................................................................... Art. 348
-Ergänzung von Beweisen .......................................................... Art. 349
-Bindung an die Anklage; Grundlage des Urteils ....................... Art. 350
+Urteilsberatung ..........................................................................Art. 348
+Ergänzung von Beweisen ..........................................................Art. 349
+Bindung an die Anklage; Grundlage des Urteils........................Art. 350
 160
 
 Strafprozessordnung
 
 312.0
 
-Urteilsfällung und Urteilseröffnung ...........................................Art. 351
+Urteilsfällung und Urteilseröffnung .......................................... Art. 351
 
 8. Titel: Besondere Verfahren
 1. Kapitel: Strafbefehlsverfahren, Übertretungsstrafverfahren
 1. Abschnitt: Strafbefehlsverfahren
-Voraussetzungen.........................................................................Art. 352
-Inhalt und Eröffnung des Strafbefehls ........................................Art. 353
-Einsprache ..................................................................................Art. 354
-Verfahren bei Einsprache ...........................................................Art. 355
-Verfahren vor dem erstinstanzlichen Gericht .............................Art. 356
+Voraussetzungen ....................................................................... Art. 352
+Inhalt und Eröffnung des Strafbefehls ...................................... Art. 353
+Einsprache ................................................................................ Art. 354
+Verfahren bei Einsprache.......................................................... Art. 355
+Verfahren vor dem erstinstanzlichen Gericht............................ Art. 356
 
 2. Abschnitt: Übertretungsstrafverfahren
-....................................................................................................Art. 357
+.................................................................................................. Art. 357
 
 2. Kapitel: Abgekürztes Verfahren
-Grundsätze ..................................................................................Art. 358
-Einleitung ...................................................................................Art. 359
-Anklageschrift ............................................................................Art. 360
-Hauptverhandlung ......................................................................Art. 361
-Urteil oder ablehnender Entscheid .............................................Art. 362
+Grundsätze ................................................................................ Art. 358
+Einleitung ................................................................................. Art. 359
+Anklageschrift .......................................................................... Art. 360
+Hauptverhandlung..................................................................... Art. 361
+Urteil oder ablehnender Entscheid ............................................ Art. 362
 
 3. Kapitel: Verfahren bei selbstständigen
 nachträglichen Entscheiden des Gerichts
-Zuständigkeit ..............................................................................Art. 363
-Verfahren ....................................................................................Art. 364
-Entscheid ....................................................................................Art. 365
+Zuständigkeit ............................................................................ Art. 363
+Verfahren .................................................................................. Art. 364
+Entscheid .................................................................................. Art. 365
 
 4. Kapitel: Verfahren bei Abwesenheit der
 beschuldigten Person
 1. Abschnitt: Voraussetzungen und Durchführung
-Voraussetzungen.........................................................................Art. 366
-Durchführung und Entscheid ......................................................Art. 367
+Voraussetzungen ....................................................................... Art. 366
+Durchführung und Entscheid .................................................... Art. 367
 
 2. Abschnitt: Neue Beurteilung
-Gesuch um neue Beurteilung......................................................Art. 368
-Verfahren ....................................................................................Art. 369
-Neues Urteil ................................................................................Art. 370
-Verhältnis zur Berufung .............................................................Art. 371
+Gesuch um neue Beurteilung .................................................... Art. 368
+Verfahren .................................................................................. Art. 369
+Neues Urteil .............................................................................. Art. 370
+Verhältnis zur Berufung............................................................ Art. 371
 
 161
 
@@ -11052,42 +11118,42 @@ Strafprozessrecht
 
 5. Kapitel: Selbstständige Massnahmeverfahren
 1. Abschnitt: Anordnung der Friedensbürgschaft
-Voraussetzungen und Zuständigkeit .......................................... Art. 372
-Verfahren ................................................................................... Art. 373
+Voraussetzungen und Zuständigkeit ..........................................Art. 372
+Verfahren ...................................................................................Art. 373
 
 2. Abschnitt: Verfahren bei einer schuldunfähigen
 beschuldigten Person
-Voraussetzungen und Verfahren................................................ Art. 374
-Entscheid.................................................................................... Art. 375
+Voraussetzungen und Verfahren ................................................Art. 374
+Entscheid ...................................................................................Art. 375
 
 3. Abschnitt: Selbstständiges Einziehungsverfahren
-Voraussetzungen ........................................................................ Art. 376
-Verfahren ................................................................................... Art. 377
-Verwendung zugunsten der geschädigten Person...................... Art. 378
+Voraussetzungen ........................................................................Art. 376
+Verfahren ...................................................................................Art. 377
+Verwendung zugunsten der geschädigten Person ......................Art. 378
 
 9. Titel: Rechtsmittel
 1. Kapitel: Allgemeine Bestimmungen
-Anwendbare Vorschriften .......................................................... Art. 379
-Endgültige oder nicht anfechtbare Entscheide .......................... Art. 380
-Legitimation der Staatsanwaltschaft .......................................... Art. 381
-Legitimation der übrigen Parteien ............................................. Art. 382
-Sicherheitsleistung ..................................................................... Art. 383
-Fristbeginn ................................................................................. Art. 384
-Begründung und Form ............................................................... Art. 385
-Verzicht und Rückzug ............................................................... Art. 386
-Aufschiebende Wirkung ............................................................ Art. 387
-Verfahrensleitende und vorsorgliche Massnahmen ................... Art. 388
-Beweisergänzungen ................................................................... Art. 389
-Schriftliches Verfahren .............................................................. Art. 390
-Entscheid.................................................................................... Art. 391
-Ausdehnung gutheissender Rechtsmittelentscheide .................. Art. 392
+Anwendbare Vorschriften ..........................................................Art. 379
+Endgültige oder nicht anfechtbare Entscheide ...........................Art. 380
+Legitimation der Staatsanwaltschaft ..........................................Art. 381
+Legitimation der übrigen Parteien .............................................Art. 382
+Sicherheitsleistung .....................................................................Art. 383
+Fristbeginn .................................................................................Art. 384
+Begründung und Form ...............................................................Art. 385
+Verzicht und Rückzug ...............................................................Art. 386
+Aufschiebende Wirkung ............................................................Art. 387
+Verfahrensleitende und vorsorgliche Massnahmen ...................Art. 388
+Beweisergänzungen ...................................................................Art. 389
+Schriftliches Verfahren ..............................................................Art. 390
+Entscheid ...................................................................................Art. 391
+Ausdehnung gutheissender Rechtsmittelentscheide...................Art. 392
 
 2. Kapitel: Beschwerde
-Zulässigkeit und Beschwerdegründe ......................................... Art. 393
-Ausschluss der Beschwerde ....................................................... Art. 394
-Kollegialgericht als Beschwerdeinstanz .................................... Art. 395
-Form und Frist ........................................................................... Art. 396
-Verfahren und Entscheid ........................................................... Art. 397
+Zulässigkeit und Beschwerdegründe .........................................Art. 393
+Ausschluss der Beschwerde .......................................................Art. 394
+Kollegialgericht als Beschwerdeinstanz ....................................Art. 395
+Form und Frist ...........................................................................Art. 396
+Verfahren und Entscheid ...........................................................Art. 397
 
 162
 
@@ -11097,89 +11163,89 @@ Strafprozessordnung
 
 3. Kapitel: Berufung
 1. Abschnitt: Allgemeine Bestimmungen
-Zulässigkeit und Berufungsgründe .............................................Art. 398
-Anmeldung der Berufung und Berufungserklärung ...................Art. 399
-Vorprüfung .................................................................................Art. 400
-Anschlussberufung .....................................................................Art. 401
-Wirkung der Berufung ................................................................Art. 402
+Zulässigkeit und Berufungsgründe ........................................... Art. 398
+Anmeldung der Berufung und Berufungserklärung .................. Art. 399
+Vorprüfung ............................................................................... Art. 400
+Anschlussberufung ................................................................... Art. 401
+Wirkung der Berufung .............................................................. Art. 402
 
 2. Abschnitt: Verfahren
-Eintreten .....................................................................................Art. 403
-Umfang der Überprüfung ...........................................................Art. 404
-Mündliches Verfahren ................................................................Art. 405
-Schriftliches Verfahren ...............................................................Art. 406
-Säumnis der Parteien ..................................................................Art. 407
+Eintreten ................................................................................... Art. 403
+Umfang der Überprüfung.......................................................... Art. 404
+Mündliches Verfahren .............................................................. Art. 405
+Schriftliches Verfahren ............................................................. Art. 406
+Säumnis der Parteien ................................................................ Art. 407
 
 3. Abschnitt: Berufungsentscheid
-Neues Urteil ................................................................................Art. 408
-Aufhebung und Rückweisung ....................................................Art. 409
+Neues Urteil .............................................................................. Art. 408
+Aufhebung und Rückweisung ................................................... Art. 409
 
 4. Kapitel: Revision
-Zulässigkeit und Revisionsgründe ..............................................Art. 410
-Form und Frist ............................................................................Art. 411
-Vorprüfung und Eintreten...........................................................Art. 412
-Entscheid ....................................................................................Art. 413
-Neues Verfahren .........................................................................Art. 414
-Folgen des neuen Entscheids ......................................................Art. 415
+Zulässigkeit und Revisionsgründe ............................................ Art. 410
+Form und Frist .......................................................................... Art. 411
+Vorprüfung und Eintreten ......................................................... Art. 412
+Entscheid .................................................................................. Art. 413
+Neues Verfahren ....................................................................... Art. 414
+Folgen des neuen Entscheids .................................................... Art. 415
 
 10. Titel: Verfahrenskosten, Entschädigung und
 Genugtuung
 1. Kapitel: Allgemeine Bestimmungen
-Geltungsbereich ..........................................................................Art. 416
-Kostenpflicht bei fehlerhaften Verfahrenshandlungen ...............Art. 417
-Beteiligung mehrerer Personen und Haftung Dritter..................Art. 418
-Kostenpflicht von Schuldunfähigen ...........................................Art. 419
-Rückgriff.....................................................................................Art. 420
-Kostenentscheid ..........................................................................Art. 421
+Geltungsbereich ........................................................................ Art. 416
+Kostenpflicht bei fehlerhaften Verfahrenshandlungen.............. Art. 417
+Beteiligung mehrerer Personen und Haftung Dritter ................ Art. 418
+Kostenpflicht von Schuldunfähigen .......................................... Art. 419
+Rückgriff................................................................................... Art. 420
+Kostenentscheid ........................................................................ Art. 421
 
 2. Kapitel: Verfahrenskosten
-Begriff.........................................................................................Art. 422
-Grundsätze ..................................................................................Art. 423
+Begriff....................................................................................... Art. 422
+Grundsätze ................................................................................ Art. 423
 163
 
 312.0
 
 Strafprozessrecht
 
-Berechnung und Gebühren ........................................................ Art. 424
-Stundung und Erlass .................................................................. Art. 425
+Berechnung und Gebühren ........................................................Art. 424
+Stundung und Erlass ..................................................................Art. 425
 Kostentragungspflicht der beschuldigten Person und der
-Partei im selbstständigen Massnahmeverfahren ........................ Art. 426
+Partei im selbstständigen Massnahmeverfahren ........................Art. 426
 Kostentragungspflicht der Privatklägerschaft und der
-antragstellenden Person ............................................................. Art. 427
-Kostentragung im Rechtsmittelverfahren .................................. Art. 428
+antragstellenden Person .............................................................Art. 427
+Kostentragung im Rechtsmittelverfahren ..................................Art. 428
 
 3. Kapitel: Entschädigung und Genugtuung
 1. Abschnitt: Beschuldigte Person
-Ansprüche .................................................................................. Art. 429
+Ansprüche ..................................................................................Art. 429
 Herabsetzung oder Verweigerung der Entschädigung oder
-Genugtuung................................................................................ Art. 430
-Rechtswidrig angewandte Zwangsmassnahmen........................ Art. 431
+Genugtuung ...............................................................................Art. 430
+Rechtswidrig angewandte Zwangsmassnahmen ........................Art. 431
 Ansprüche gegenüber der Privatklägerschaft und der
-antragstellenden Person ............................................................. Art. 432
+antragstellenden Person .............................................................Art. 432
 
 2. Abschnitt: Privatklägerschaft und Dritte
-Privatklägerschaft ...................................................................... Art. 433
-Dritte .......................................................................................... Art. 434
+Privatklägerschaft ......................................................................Art. 433
+Dritte..........................................................................................Art. 434
 
 3. Abschnitt: Besondere Bestimmungen
-Verjährung ................................................................................. Art. 435
-Entschädigung und Genugtuung im Rechtsmittelverfahren ...... Art. 436
+Verjährung .................................................................................Art. 435
+Entschädigung und Genugtuung im Rechtsmittelverfahren .......Art. 436
 
 11. Titel: Rechtskraft und Vollstreckung der
 Strafentscheide
 1. Kapitel: Rechtskraft
-Eintritt ........................................................................................ Art. 437
-Feststellung ................................................................................ Art. 438
+Eintritt........................................................................................Art. 437
+Feststellung ................................................................................Art. 438
 
 2. Kapitel: Vollstreckung der Strafentscheide
-Vollzug von Strafen und Massnahmen ...................................... Art. 439
-Sicherheitshaft ........................................................................... Art. 440
-Vollstreckungsverjährung .......................................................... Art. 441
+Vollzug von Strafen und Massnahmen ......................................Art. 439
+Sicherheitshaft ...........................................................................Art. 440
+Vollstreckungsverjährung ..........................................................Art. 441
 Vollstreckung von Entscheiden über Verfahrenskosten
-und weitere finanzielle Leistungen ............................................ Art. 442
-Vollstreckung der Strafurteile im Zivilpunkt ............................ Art. 443
-Amtliche Bekanntmachungen .................................................... Art. 444
+und weitere finanzielle Leistungen ............................................Art. 442
+Vollstreckung der Strafurteile im Zivilpunkt .............................Art. 443
+Amtliche Bekanntmachungen ....................................................Art. 444
 
 164
 
@@ -11189,44 +11255,44 @@ Strafprozessordnung
 
 12. Titel: Schlussbestimmungen
 1. Kapitel: Ausführungsbestimmungen
-....................................................................................................Art. 445
+.................................................................................................. Art. 445
 
 2. Kapitel: Anpassung von Gesetzen
-Aufhebung und Änderung bisherigen Rechts.............................Art. 446
-Koordinationsbestimmungen ......................................................Art. 447
+Aufhebung und Änderung bisherigen Rechts ........................... Art. 446
+Koordinationsbestimmungen .................................................... Art. 447
 
 3. Kapitel: Übergangsbestimmungen
 1. Abschnitt: Allgemeine Verfahrensbestimmungen
-Anwendbares Recht ....................................................................Art. 448
-Zuständigkeit ..............................................................................Art. 449
+Anwendbares Recht .................................................................. Art. 448
+Zuständigkeit ............................................................................ Art. 449
 
 2. Abschnitt: Erstinstanzliches Hauptverfahren und
 besondere Verfahren
-Erstinstanzliches Hauptverfahren ...............................................Art. 450
-Selbstständige nachträgliche Entscheide des Gerichts ...............Art. 451
-Abwesenheitsverfahren ..............................................................Art. 452
+Erstinstanzliches Hauptverfahren ............................................. Art. 450
+Selbstständige nachträgliche Entscheide des Gerichts .............. Art. 451
+Abwesenheitsverfahren ............................................................. Art. 452
 
 3. Abschnitt: Rechtsmittelverfahren
-Vor Inkrafttreten dieses Gesetzes gefällte Entscheide ...............Art. 453
-Nach Inkrafttreten dieses Gesetzes gefällte Entscheide .............Art. 454
+Vor Inkrafttreten dieses Gesetzes gefällte Entscheide .............. Art. 453
+Nach Inkrafttreten dieses Gesetzes gefällte Entscheide ............ Art. 454
 
 4. Abschnitt: Einsprachen gegen Strafbefehle;
 Privatstrafklageverfahren
-Einsprachen gegen Strafbefehle .................................................Art. 455
-Privatstrafklageverfahren ...........................................................Art. 456
+Einsprachen gegen Strafbefehle ................................................ Art. 455
+Privatstrafklageverfahren .......................................................... Art. 456
 
 5. Abschnitt: Übergangsbestimmung zur Änderung vom
 28. September 2012
-..................................................................................................Art. 456a
+................................................................................................ Art. 456a
 
 4. Kapitel: Referendum und Inkrafttreten
-....................................................................................................Art. 457
+.................................................................................................. Art. 457
 
 Aufhebung und Änderung bisherigen Rechts
-................................................................................................. Anhang 1
+................................................................................................ Anhang 1
 
 Koordinationsbestimmungen
-................................................................................................. Anhang 2
+................................................................................................ Anhang 2
 
 165
 
