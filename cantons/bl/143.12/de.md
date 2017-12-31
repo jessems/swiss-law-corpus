@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/12772/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Dienstordnung
 der Volkswirtschafts- und Gesundheitsdirektion
-Vom 15. Dezember 2015 (Stand 1. Januar 2016)
+Vom 15. Dezember 2015 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und
-§ 6 des Dekrets vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz,
+gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 20171)
+über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
 beschliesst:
 
 1 Die Direktion
@@ -35,30 +35,17 @@ Gesundheit.
 § 2
 Gliederung
 1
-Die Direktion gliedert sich in folgende Dienststellen:
-a.
-Generalsekretariat;
-b.
-Standortförderung Baselland;
-c.
-Amt für Industrie, Gewerbe und Arbeit;
-d.
-Amt für Geoinformation;
-e.
-Amt für Wald beider Basel;
-f.
-Landwirtschaftliches Zentrum Ebenrain;
-g.
-Amt für Lebensmittelsicherheit und Veterinärwesen;
-h.
-Amt für Gesundheit.
-§ 3
-Führung
-1
-Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion in
-der Regel mit Leistungsaufträgen.
-1) SGS 140, GS 28.436
-2) SGS 140.1, GS 28.448
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 11 der Verordnung vom 19. Dezember 20172) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
+1) GS 2017.083, SGS 140
+2) GS 2017.086, SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -68,6 +55,12 @@ GS 2015.089
 
 143.12
 
+§ 3
+Führung
+1
+Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion in
+der Regel mit Leistungsaufträgen.
+2
 Die Direktionsvorsteherin oder der Direktionsvorsteher beziehungsweise die
 Generalsekretärin oder der Generalsekretär als Beauftragte oder Beauftragter
 überweist den Dienststellen die in ihren Geschäftsbereich fallenden Aufgaben.
@@ -77,8 +70,6 @@ statt.
 4
 Die Direktionsvorsteherin oder der Direktionsvorsteher regelt das Nähere im
 Geschäftsreglement.
-2
-
 § 4
 Anstellungsbehörden
 1
@@ -107,9 +98,6 @@ Die Dienststellenleiterin oder der Dienststellenleiter führt die Dienststelle g
 und ist verantwortlich für:
 a.
 die Planung, Durchführung und Kontrolle der Geschäfte im Zuständigkeitsbereich der Dienststelle;
-b.
-den Einbezug der zuständigen anderen Verwaltungseinheiten bei der
-operativen Durchführung von Geschäften.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.089
@@ -117,6 +105,11 @@ GS 2015.089
 3
 
 143.12
+
+b.
+
+den Einbezug der zuständigen anderen Verwaltungseinheiten bei der
+operativen Durchführung von Geschäften.
 
 § 7
 Interne Organisation
@@ -157,6 +150,15 @@ Vergabe von Aufträgen im Rahmen der gebundenen Ausgaben für Auftragswerte von 
 3
 Verträge sind dem Generalsekretariat vor der Unterzeichnung zur rechtlichen
 Prüfung vorzulegen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2015.089
+
+4
+
+143.12
+
 § 10
 Antragsbefugnis
 1
@@ -166,26 +168,15 @@ Anträge an den Regierungsrat;
 b.
 Verfügungen und Entscheide, welche nicht an die Dienststelle delegiert
 sind;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2015.089
-
-4
-
-143.12
-
 c.
-d.
-
 Anträge über interne Kreditverschiebungen zwischen Dienststellen;
+d.
 Korrespondenz mit grundsätzlichem, politischem oder öffentlichkeitswirksamem Inhalt;
+e.
 Schreiben, die sich an die Gemeinderäte aller Gemeinden des Kantons
 richten;
-Entscheide über Auftragsvergaben für Dienstleistungen und für Lieferungen, welche nicht an die Dienststelle delegiert sind.
-
-e.
 f.
-
+Entscheide über Auftragsvergaben für Dienstleistungen und für Lieferungen, welche nicht an die Dienststelle delegiert sind.
 § 11
 Zeichnungsbefugnis
 1
@@ -223,7 +214,6 @@ b.
 Support;
 c.
 Schlichtungsstellen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.089
@@ -437,6 +427,106 @@ Erstfassung
 
 GS 2015.089
 
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.089
@@ -465,6 +555,106 @@ Erlass
 Erstfassung
 
 GS 2015.089
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+§ 2 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. a.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. b.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. c.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. d.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. e.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. f.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. g.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. h.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
