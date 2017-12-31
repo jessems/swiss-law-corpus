@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2013-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/2077/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/2098/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "lexwork"
 ---
@@ -13,39 +13,37 @@ format: "lexwork"
 
 Dienstordnung<br>der Bau- und Umweltschutzdirektion
 
-Vom 11.06.2013 (Stand 01.07.2013)
+Vom 11.06.2013 (Stand 01.01.2018)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^1] und § 6 des Dekrets vom 6. Juni 1983[^2], beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
+
+beschliesst:
 
 # 1 Die Direktion
 
-###### § 1 Dienststellen der Direktion
+###### § 1 Gliederung der Direktion \*
 
-<sup>1</sup> Die Bau- und Umweltschutzdirektion untersteht der Direktionsvorsteherin oder dem Direktionsvorsteher und gliedert sich in folgende Dienststellen:
+<sup>1</sup> Die Gliederung der Direktion in Dienststellen richtet sich nach § 7 der Verordnung vom 19. Dezember 2017[^2] zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. \*
 
-- a. Generalsekretariat;
-- b. Amt für Industrielle Betriebe;
-- c. Amt für Raumplanung;
-- d. Amt für Umweltschutz und Energie;
-- e. Bauinspektorat;
-- f. Hochbauamt;
-- g. Lufthygieneamt beider Basel;
-- h. Sicherheitsinspektorat;
-- i. Tiefbauamt.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+- f. \* …
+- g. \* …
+- h. \* …
+- i. \* …
 
 ###### § 2 Bereiche der Direktion
 
-<sup>1</sup> Die Dienststellen sind folgenden Bereichen zugeordnet:
+<sup>1</sup> … \*
 
-- a. Bereich Generalsekretariat;
-- b. Bereich Umwelt und Energie, umfassend das Amt für Umweltschutz und Energie, das Sicherheitsinspektorat und das Lufthygieneamt beider Basel;
-- c. Bereich Infrastruktur und Mobilität, umfassend das Tiefbauamt und das Amt für Industrielle Betriebe;
-- d. Bereich Immobilien, umfassend das Hochbauamt;
-- e. Bereich Raumentwicklung und Baubewilligung, umfassend das Amt für Raumplanung und das Bauinspektorat.
+<sup>2</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Stellenbeschriebe für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung im Sinn von § 4 Absatz 4. \*
 
-<sup>2</sup> Die Bereichsleiterinnen und Bereichsleiter werden vom Regierungsrat auf Antrag der Direktionsvorsteherin oder des Direktionsvorstehers gewählt, die Stellvertreterinnen und Stellvertreter werden von der Direktionsvorsteherin oder dem Direktionsvorsteher bezeichnet.
-
-<sup>3</sup> Die Bereichsleiterinnen und Bereichsleiter sind zugleich Leiterin oder Leiter einer Dienststelle.
+<sup>3</sup> … \*
 
 ###### § 3 Führung der Direktion
 
@@ -461,15 +459,45 @@ GS 38.0172
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 11.06.2013 | 01.07.2013 | Erlass | Erstfassung | GS 38.0172 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 | Titel geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. a. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. b. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. c. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. d. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. e. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. f. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. g. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. h. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. i. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1 | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 2 | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 3 | aufgehoben | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.06.2013 | 01.07.2013 | Erstfassung | GS 38.0172 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 1 | 19.12.2017 | 01.01.2018 | Titel geändert | GS 2017.086 |
+| § 1 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 1 Abs. 1, Bst. a. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. b. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. c. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. d. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. e. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. f. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. g. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. h. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 1 Abs. 1, Bst. i. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1 | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 2 Abs. 3 | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 
-[^1]: GS 28.436, SGS 140
-[^2]: GS 28.448, SGS 140.1
+[^1]: GS 2017.083, SGS 140
+[^2]: GS 2017.086, SGS 140.11
 [^3]: GS 32.265, SGS 149.5
 [^4]: Landratsbeschluss vom 9. September 2010 zur Landratsvorlage 2010-138 vom 30. März 2010.
 [^5]: GS -, SGS 485 (am 11. September 2012 per 1. Januar 2014 gekündigt, GS 37.1036).
