@@ -1,46 +1,48 @@
 ---
 jurisdiction: "TI"
 number: "853.310"
-title: "Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2015"
+title: "Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2018"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/125237/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125242/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22448"
 format: "pdf"
 ---
 
-6.4.6.1.6
+853.310
+
 Decreto esecutivo
 concernente le basi di calcolo per l’applicazione delle riduzioni
-di premio LAMal per l’anno 2015
-(dell’11 febbraio 2015)
+di premio LAMal per l’anno 2018
+(del 15 novembre 2017)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli art. 40 e 43b della legge cantonale di applicazione della legge federale sull’assicurazione
-malattie (LCAMal);
-in applicazione dell’Ordinanza federale sulla correzione dei premi del 12 settembre 2014;
-ritenuto il preavviso dell’Istituto delle assicurazioni sociali;
-considerati i principi di Alleggerimento della legislazione cantonale;
+vista la legge di applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997
+(LCAMal),
 decreta:
 Art. 1
-Le basi di calcolo per le riduzioni di premio nell’assicurazione malattie per l’anno 2015
+Le basi di calcolo per le riduzioni di premio nell’assicurazione malattie per l’anno 2018
 sono definite come segue:
 a) periodo fiscale per l’accertamento del reddito disponibile di riferimento: classificazioni
-dell’imposta cantonale per l’anno 2012.
+dell’imposta cantonale per l’anno 2015.
 b) premio medio di riferimento:
 – adulti:
-CHF 4’875.–
-– giovani adulti di età tra 18 e 25 anni: CHF 4’504.–
+fr. 5’577.–
+– giovani adulti: fr. 5’119.–
 – minorenni:
-CHF 1’066.–
+fr. 1’284.–.
 c) costante per il calcolo del reddito disponibile massimo:
-– unità di riferimento senza figli:
-3.4
+– unità di riferimento senza figli: 3.2
 – unità di riferimento con figli:
-3.9
-1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+4.5.
+d) per i proprietari o usufruttuari di sostanza immobiliare, ai fini del calcolo del reddito disponibile
+di riferimento ai sensi dell’art. 30 LCAMal, il valore della sostanza immobiliare registrato nella
+tassazione di riferimento di ciascun membro dell’unità di riferimento è maggiorato con la
+percentuale di adeguamento prevista dall’Ufficio cantonale di stima.
+1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi.
 Art. 2
-2Esso entra in vigore retroattivamente il 1° gennaio 2015 e mantiene la sua validità fino al 31
-dicembre 2015.
+2Esso entra in vigore il 1° gennaio 2018 e mantiene la sua validità fino al 31 dicembre 2018.
 
-Pubblicato nel BU 2015, 47.
+Pubblicato nel BU 2017, 399.
+
+1
