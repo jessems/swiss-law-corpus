@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.322.1"
 title: "Verordnung über die Organisation und Steuerung der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/132350/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/132353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23577"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und Steuerung der dezentralen Verwaltung der
 Justiz-, Gemeinde- und Kirchendirektion (OSDV)
-vom 09.09.2009 (Stand 01.01.2013)
+vom 09.09.2009 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 14 Absatz 1 und Artikel 17 Absatz 6 des Gesetzes vom 1.
@@ -65,32 +65,46 @@ Art. 2
 Allgemeine Kompetenzabgrenzung;
 1. Geschäftsleitungen
 1
-Unter Vorbehalt der Bestimmungen des Personalrechts und des Finanzhaushaltrechts sind die Geschäftsleitungen in ihrem Zuständigkeitsbereich verantwortlich für alle Geschäfte, die nicht anderen Organen zugewiesen sind. Sie
-setzen die Ressourcen, die ihnen aufgrund der Leistungsvereinbarungen zur
-Verfügung stehen, optimal ein.
+Unter Vorbehalt der Bestimmungen des Personalrechts, des Finanzhaushaltrechts und von Artikel 3 sind die Geschäftsleitungen in ihrem Zuständigkeitsbereich verantwortlich für alle Geschäfte, die nicht anderen Organen zugewiesen
+sind. Sie setzen die Ressourcen, die ihnen aufgrund der Leistungsvereinbarungen zur Verfügung stehen, optimal ein. *
 2
 
 Den Geschäftsleitungen obliegt insbesondere die zweckmässige Zuteilung
 der finanziellen und personellen Ressourcen auf die einzelnen Einheiten.
+3
+
+Die Geschäftsleitungen unterstützen das Rechtsamt bei der Gesetzgebung. *
+
 Art. 3
 2. Justiz-, Gemeinde- und Kirchendirektion
 1
-Die Justiz-, Gemeinde- und Kirchendirektion schliesst mit den Geschäftsleitungen die Leistungsvereinbarung ab, mit der sie die dezentrale Verwaltung
-steuert.
+Die Justiz-, Gemeinde- und Kirchendirektion führt die Betreibungs- und
+Konkursämter, die Grundbuchämter und das Handelsregisteramt gleich wie die
+Ämter der Zentralverwaltung. Für diese gelten die Bestimmungen der Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion (Organisationsverordnung JGK, OrV
+JGK)1) sinngemäss. *
 2
 
-Das Kantonale Jugendamt (KJA) nimmt für die KESB das Controlling über die
-Einhaltung der Leistungsvereinbarung wahr. Es kann Inspektionen vornehmen
-und unterstützt die Geschäftsleitung und den Ausschuss der KESB durch Beratung. *
+Die Justiz-, Gemeinde- und Kirchendirektion steuert die Ämter gemäss Absatz
+1 sowie die Regierungsstatthalterämter und die KESB durch Leistungsvereinbarung. *
 3
 
-Für die übrigen Organisationseinheiten der dezentralen Verwaltung nimmt
-das Amt für Betriebswirtschaft und Aufsicht (ABA) die Aufgaben nach Absatz 2
-wahr. *
+Die durch das Bundesrecht vorgeschriebenen Aufsichts- und Prüfungsaufgaben der Kantone gegenüber den Betreibungs- und Konkursämtern, Grundbuchämtern und dem Handelsregisteramt nimmt die Justiz-, Gemeinde- und
+Kirchendirektion durch die Leistungsvereinbarung gemäss Absatz 2 wahr. *
+1)
+
+BSG 152.221.131
 
 3
 
 152.322.1
+
+4
+
+Die Aufgaben gemäss den Absätzen 1 und 2 nimmt seitens der Justiz-,
+Gemeinde- und Kirchendirektion die Direktorin oder der Direktor wahr. Sie oder
+er kann diese delegieren. Seitens der Ämter gemäss Absatz 1 nimmt die oder
+der Vorsitzende der Geschäftsleitung oder eine Stellvertretung die Aufgaben
+wahr. *
 
 2 Organisation
 Art. 4
@@ -127,6 +141,11 @@ den Vorsitzenden sowie die stellvertretende Vorsitzende oder den stellvertretend
 
 Für den Vorsitz der Geschäftsleitung der KESB und den Vorsitz der Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter gelten
 die Artikel 17 KESG und 6a RStG. *
+
+152.322.1
+
+4
+
 4
 
 Die oder der Vorsitzende ist, vorbehältlich anderer Regelung, verantwortlich
@@ -134,10 +153,6 @@ für die Vertretung und den Kontakt nach aussen. *
 Art. 6 *
 
 …
-
-152.322.1
-
-4
 
 Art. 7 *
 Beschlüsse, Stimmrecht, Protokoll
@@ -170,25 +185,27 @@ Hauptaufgaben der Geschäftsleitungen
 Die Geschäftsleitungen sind insbesondere zuständig für *
 a
 b
+c
+d
+e
+f*
+g
 
 den Abschluss und die Einhaltung der Leistungsvereinbarung,
 die Bewirtschaftung und das gesetzmässige Funktionieren der Produktgruppe,
-c
 die Aufteilung der Ressourcen innerhalb der Produktgruppe,
-d
 die personelle, fachliche und organisatorische Führung innerhalb der Produktgruppe,
-e
 das Berichtswesen,
-f * die Personalentwicklung und die Schulung der Mitarbeiterinnen und Mitarbeiter,
-g
+die Personalentwicklung und die Schulung der Mitarbeiterinnen und Mitarbeiter,
 die Unterstützung der Zentralverwaltung, der Gerichte und der Staatsanwaltschaft bei Bedarf.
-2
-Die Geschäftsleitungen können in ihrem Zuständigkeitsbereich Weisungen erlassen.
 
 5
 
 152.322.1
 
+2
+
+Die Geschäftsleitungen können in ihrem Zuständigkeitsbereich Weisungen erlassen.
 3
 
 Die detaillierte Abgrenzung der Aufgaben und der damit verbundenen Verantwortung in den einzelnen Produktgruppen regelt die Justiz-, Gemeinde- und
@@ -226,24 +243,24 @@ die jeweilige Geschäftsleitung für die Mitarbeiterinnen und Mitarbeiter der
 übrigen Organisationseinheiten der dezentralen Verwaltung.
 2
 Kopien der für den Vollzug von Absatz 1 notwendigen Verträge, Verfügungen
-und Erklärungen sind dem ABA und im Falle der KESB zudem dem KJA zuzustellen.
-3
-
-Die Anstellungsbehörden setzen das Personal optimal und insbesondere unter Berücksichtigung von Belastungsspitzen an einzelnen Organisationseinheiten ein.
+und Erklärungen sind dem Amt für Betriebswirtschaft und Aufsicht (ABA) zuzustellen. *
 
 152.322.1
 
 6
 
+3
+
+Die Anstellungsbehörden setzen das Personal optimal und insbesondere unter Berücksichtigung von Belastungsspitzen an einzelnen Organisationseinheiten ein.
 Art. 12 *
 Personalrechtliche Bewilligungen
 1
 Vorbehältlich abweichender Abmachungen in der Leistungsvereinbarung sind
 die Geschäftsleitungen der Betreibungs- und Konkursämter, der Grundbuchämter und des Handelsregisteramtes sowie die Ausschüsse der Geschäftsleitung der KESB und der Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter befugt, die folgenden personalrechtlichen Bewilligungen zu erteilen:
-a
+a*
 
 Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung
-(Art. 8 Abs. 2 der Personalverordnung vom 18.5.2005 (PV 1))
+(Art. 8 Abs. 2 der Personalverordnung vom 18. Mai 2005 [PV] 1)),
 b
 Bewilligung von bezahltem Urlaub für eine ärztlich verordnete Bade- oder
 Erholungskur (Art. 59 PV),
@@ -260,8 +277,7 @@ Bewilligung von unbezahltem Urlaub sowie Urlaub für den Besuch von externen Wei
 2 Bst. b PV).
 2
 Die zuständigen Stellen können die Befugnisse nach Absatz 1 Buchstaben d
-bis f generell oder im Einzelfall an Personen mit Führungsaufgaben in den regionalen Organisationseinheiten übertragen. Solche Delegationen sind der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu
-bringen.
+bis f generell oder im Einzelfall an Personen mit Führungsaufgaben in den regionalen Organisationseinheiten übertragen. *
 3
 
 Personalrechtliche Bewilligungen, welche die PV den Amtsvorsteherinnen
@@ -272,13 +288,15 @@ oder im Einzelfall an Personen mit Führungsaufgaben übertragen.
 
 Ist ein Mitglied der Geschäftsleitung betroffen, erteilt die personalrechtliche
 Bewilligung gemäss den Absätzen 1 und 3
-a
-b
+a*
+b*
 
 1)
 
-das KJA für die Mitglieder der Geschäftsleitung der KESB,
-das ABA für die Mitglieder der übrigen Geschäftsleitungen.
+das Kantonale Jugendamt (KJA) für die Mitglieder der Geschäftsleitung
+der KESB,
+die Justiz-, Gemeinde- und Kirchendirektion für die Vorsitzende oder den
+Vorsitzenden der übrigen Geschäftsleitungen,
 
 BSG 153.011.1
 
@@ -286,22 +304,31 @@ BSG 153.011.1
 
 152.322.1
 
+c*
+
+die oder der Vorsitzende der Geschäftsleitung für die weiteren Mitglieder
+der übrigen Geschäftsleitungen.
+
 Art. 13 *
-Standort-und Mitarbeitergespräch
+Standort- und Mitarbeitergespräche *
 1
-Die Justiz-, Gemeinde- und Kirchendirektorin oder der Justiz-, Gemeinde- und
-Kirchendirektor führt mit den Regierungsstatthalterinnen und Regierungsstatthaltern einmal pro Jahr ein Standortgespräch.
+Die Direktorin oder der Direktor führt mit den Regierungsstatthalterinnen und
+Regierungsstatthaltern einmal pro Jahr ein Standortgespräch. *
+1a
+
+Sie oder er führt mit den Vorsitzenden der Geschäftsleitungen der Betreibungs- und Konkursämter, der Grundbuchämter sowie des Handelsregisteramtes das Mitarbeitergespräch. *
 2
 
 Die Vorsteherin oder der Vorsteher des KJA oder eine von ihr oder ihm bezeichnete Person führt mit den Präsidentinnen und Präsidenten der KESB das
 Mitarbeitergespräch.
 3
 
-Die Vorsteherin oder der Vorsteher des ABA oder eine von ihr oder ihm be zeichnete Person führt mit den Vorsitzenden der Geschäftsleitungen der Betreibungs- und Konkursämter, der Grundbuchämter sowie des Handelsregisteramtes das Mitarbeitergespräch.
+…*
+
 4
 
 Die Vorsitzenden der Geschäftsleitungen der Betreibungs- und Konkursämter,
-der Grundbuchämter und des Handelsregisteramtes führen mit den ordentlichen Mitgliedern der Geschäftsleitungen das Mitarbeitergespräch.
+der Grundbuchämter sowie des Handelsregisteramtes führen mit den ordentlichen Mitgliedern der Geschäftsleitungen das Mitarbeitergespräch. *
 
 3.2 Finanzen
 Art. 14
@@ -323,21 +350,22 @@ Geschäftsleitungen der KESB und der Regierungsstatthalterinnen und Regierungsst
 a
 b
 c
-d
 
 neue einmalige Ausgaben bis 100 000 Franken,
 neue wiederkehrende Ausgaben bis 50 000 Franken,
 gebundene einmalige Ausgaben bis 100 000 Franken,
-gebundene wiederkehrende Ausgaben bis 100 000 Franken.
 
 152.322.1
 
 8
 
-2
+d
 
+gebundene wiederkehrende Ausgaben bis 100 000 Franken.
 Ausgaben, welche die in Absatz 1 genannten Grenzen übersteigen, sind dem
 für die Bewilligung zuständigen Organ vorzulegen.
+2
+
 3
 
 Die Geschäftsleitungen und Ausschüsse können die Befugnisse gemäss Absatz 1 an einzelne Personen mit Führungsfunktionen in den Regionen oder den
@@ -382,23 +410,58 @@ Die Justiz-, Gemeinde- und Kirchendirektion genehmigt die Geschäftsreglemente.
 
 152.322.1
 
+3.5 Ausbildung *
+Art. 18a * Organisation
+1
+Die Geschäftsleitungen können für ihren Fachbereich Ausbildungslehrgänge
+vorsehen. Zu deren Organisation und Durchführung bestellen sie Ausbildungskommissionen. Sie wählen insbesondere das Präsidium sowie die notwendige
+Anzahl an Mitgliedern.
+2
+
+Die Geschäftsleitungen haben Regeln über die Organisation der Ausbildung,
+den zu vermittelnden Stoff, den Teilnehmerkreis, die Kostentragung und weitere Fragen in einem Reglement zu erlassen. Die Kosten der Ausbildung sind zu
+budgetieren.
+Art. 18b * Finanzielles
+1
+Für die Entschädigung der Referentinnen und Referenten gilt sinngemäss Artikel 10 der Verordnung vom 20. Dezember 2006 über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie Betreibungs- und Konkursbeamten
+(AUV)1).
+2
+
+Für die Gebühren der Teilnehmenden gelten sinngemäss die Artikel 9 und 10a
+AUV. Die Ansätze sind an die jeweilige Kursdauer anzupassen.
+3
+
+Über die Ansätze gemäss Absatz 1 und 2 sowie über alle anderen Fragen im
+Zusammenhang mit der Ausbildung entscheidet die jeweilige Ausbildungskommission.
+
 4 Zuständigkeit der Justiz-, Gemeinde- und Kirchendirektion
 Art. 19 *
 Weisungen und vorsorgliche Massnahmen
 1
 Die Justiz-, Gemeinde- und Kirchendirektion kann zur Beseitigung drohender
-oder festgestellter gesetzwidriger Zustände sowie zum Schutz erheblicher öffentlicher oder privater Interessen generell oder im Einzelfall Weisungen erlassen und vorsorgliche Massnahmen anordnen.
+oder festgestellter gesetzwidriger Zustände sowie zum Schutz erheblicher öffentlicher oder privater Interessen gegenüber den Geschäftsleitungen der Betreibungs- und Konkursämter, der Grundbuchämter, des Handelsregisteramts
+sowie der KESB generell oder im Einzelfall Weisungen erlassen und vorsorgliche Massnahmen anordnen. *
 Art. 20
 Personal
 1
 Die Justiz-, Gemeinde- und Kirchendirektion legt die Grundsätze ihrer Personalstrategie fest. Diese ist in den Leistungsvereinbarungen zu konkretisieren.
+
+1)
+
+BSG 282.222
+
+152.322.1
+
+10
+
 2
 
 Das ABA ist für die Personalgeschäfte verantwortlich, die mit anderen Direktionen und der Staatskanzlei, insbesondere der Finanzdirektion, abgesprochen
 werden müssen. Das gilt insbesondere für Anstellungen ausserhalb des Stellenplans einer Produktgruppe, für Neueinreihungen von im Stellenplan enthaltenen Stellen sowie bei entsprechender Abmachung in der Leistungsvereinbarung. *
 3
 
-Das ABA und Aufsicht sorgt für die Kommunikation und die einheitliche Umsetzung der Vorgaben im Fachbereich Personal. *
+Das ABA sorgt für die Kommunikation und die einheitliche Umsetzung der
+Vorgaben im Fachbereich Personal. *
 4
 
 Es ist Ansprechstelle der Geschäftsleitungen und Ausschüsse und berät diese
@@ -416,11 +479,6 @@ Art. 22
 Informatik
 1
 Die Justiz-, Gemeinde- und Kirchendirektion legt die Grundsätze ihrer Informatikstrategie fest. Diese ist in den Leistungsvereinbarungen zu konkretisieren.
-
-152.322.1
-
-10
-
 2
 
 Das ABA beschafft, betreibt und unterhält die benötigten Informatikplattformen
@@ -432,16 +490,20 @@ Es sorgt für den informatikseitigen Betrieb der Fachapplikationen. Es betreut
 die zentral anfallenden Informatikaufgaben und sorgt für deren Umsetzung auf
 Stufe Geschäftsleitung und Ausschuss. Es sorgt zudem für die Kommunikation,
 Beratung und Steuerung in diesem Fachbereich. *
+
+11
+
+152.322.1
+
 Art. 23 *
 Infrastruktur und Logistik
 1
 Das ABA vertritt und koordiniert die Interessen und Bedürfnisse der Geschäftsleitungen und der Ausschüsse bei der Bau-, Verkehrs- und Energiedirektion. Im Rahmen seiner Controllingtätigkeit sorgt es für die Einhaltung der
 regierungsrätlichen Vorgaben in den Bereichen Raum und Arbeitsplatz.
-Art. 24
-Kontakt
-1
-Das ABA und das KJA führen regelmässige Sitzungen mit den Vorsitzenden
-der Geschäftsleitungen durch. Die konkrete Ausgestaltung wird in den Leistungsvereinbarungen geregelt. *
+Art. 24 *
+
+…
+
 Art. 25
 Aufhebung von Erlassen
 1
@@ -457,9 +519,9 @@ Im Namen des Regierungsrates
 Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
 
-11
-
 152.322.1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -495,6 +557,16 @@ Beschluss
 29.08.2012
 29.08.2012
 29.08.2012
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 
 Inkrafttreten
 01.01.2010
@@ -529,6 +601,16 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -563,6 +645,16 @@ Art. 22 Abs. 2
 Art. 22 Abs. 3
 Art. 23
 Art. 24 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 11 Abs. 2
+Art. 12 Abs. 1, a
+Art. 12 Abs. 2
+Art. 12 Abs. 4, a
 
 Änderung
 Erstfassung
@@ -593,6 +685,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -631,18 +733,111 @@ BAG-Fundstelle
 12-64
 12-64
 12-64
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+
+13
+Beschluss
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+
+152.322.1
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Element
+Art. 12 Abs. 4, b
+Art. 12 Abs. 4, c
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 1a
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Titel 3.5
+Art. 18a
+Art. 18b
+Art. 19 Abs. 1
+Art. 20 Abs. 3
+Art. 24
+
+Änderung
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
+17-054
 
 152.322.1
 
-12
+14
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Ingress
 Art. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 3
+Art. 3 Abs. 3
+Art. 3 Abs. 4
 Art. 4
 Art. 4 Abs. 4
 Art. 5
@@ -655,26 +850,38 @@ Art. 9 Abs. 1
 Art. 9 Abs. 1, f
 Art. 10
 Art. 11
+Art. 11 Abs. 2
 Art. 12
+Art. 12 Abs. 1, a
+Art. 12 Abs. 2
+Art. 12 Abs. 4, a
+Art. 12 Abs. 4, b
+Art. 12 Abs. 4, c
 Art. 13
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 1a
+Art. 13 Abs. 3
+Art. 13 Abs. 4
 Art. 15 Abs. 1
 Art. 15 Abs. 3
 Art. 16 Abs. 2
 Art. 18 Abs. 2
-Art. 19
-Art. 20 Abs. 2
-Art. 20 Abs. 3
-Art. 20 Abs. 4
-Art. 21 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 23
-Art. 24 Abs. 1
+Titel 3.5
+Art. 18a
 
 Beschluss
 09.09.2009
 29.08.2012
 29.08.2012
+08.11.2017
+08.11.2017
+08.11.2017
+29.08.2012
+08.11.2017
+29.08.2012
+08.11.2017
+08.11.2017
 29.08.2012
 29.08.2012
 29.08.2012
@@ -687,28 +894,38 @@ Beschluss
 29.08.2012
 29.08.2012
 29.08.2012
+08.11.2017
+29.08.2012
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+29.08.2012
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 29.08.2012
 29.08.2012
 29.08.2012
 29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
+08.11.2017
+08.11.2017
 
 Inkrafttreten
 01.01.2010
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -721,28 +938,36 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 Titel geändert
@@ -762,21 +987,33 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 09-102
 12-64
 12-64
+17-054
+17-054
+17-054
+12-64
+17-054
+12-64
+17-054
+17-054
 12-64
 12-64
 12-64
@@ -789,20 +1026,99 @@ BAG-Fundstelle
 12-64
 12-64
 12-64
+17-054
+12-64
+17-054
+17-054
+17-054
+17-054
+17-054
+12-64
+17-054
+17-054
+17-054
+17-054
+17-054
+12-64
+12-64
+12-64
+12-64
+17-054
+17-054
+
+15
+Element
+Art. 18b
+Art. 19
+Art. 19 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 3
+Art. 20 Abs. 4
+Art. 21 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 23
+Art. 24
+Art. 24 Abs. 1
+
+152.322.1
+Beschluss
+08.11.2017
+29.08.2012
+08.11.2017
+29.08.2012
+29.08.2012
+08.11.2017
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+08.11.2017
+29.08.2012
+
+Inkrafttreten
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2013
+01.01.2013
+01.01.2018
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2018
+01.01.2013
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+17-054
+12-64
+17-054
+12-64
+12-64
+17-054
 12-64
 12-64
 12-64
 12-64
 12-64
-12-64
-12-64
-12-64
-12-64
-12-64
-12-64
-12-64
-12-64
-12-64
-12-64
-12-64
+17-054
 12-64
