@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/129263/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.01.2017)
+vom 05.06.2012 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -2310,7 +2310,8 @@ von Gemeindebehörden und von Stimmausschüssen, die vorsätzlich Amtspflichten 
 gemäss diesem Gesetz oder gemäss den Ausführungsbestimmungen obliegen, werden mit Busse bestraft.
 2
 
-Wer sich weigert, als nichtständiges Mitglied eines Stimmausschusses zu amten und keinen Ausnahmegrund nach Artikel 37 Absatz 3 geltend machen
+Wer sich weigert, als nichtständiges Mitglied eines Stimmausschusses zu
+amten und keinen Ausnahmegrund nach Artikel 37 Absatz 3 geltend machen
 kann, wird mit Busse bis 1000 Franken bestraft.
 
 141.1
@@ -2436,74 +2437,47 @@ Art. A2-1
 1
 Der in Artikel 63 Absatz 1 Ziffer 7 bezeichnete Wahlkreis Mittelland- Süd besteht aus den folgenden Einwohnergemeinden:
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-
 Arni (BE),
+2
 Belp,
+3
 Biglen,
+4
 Bowil,
+5
 Brenzikofen,
+6
 Freimettigen,
-Gelterfingen,
+7* …
+8
 Gerzensee,
+9
 Grosshöchstetten,
-Guggisberg,
-Häutligen,
-Herbligen,
-Jaberg,
-Kaufdorf,
-Kehrsatz,
-Kiesen,
-Kirchdorf (BE),
-Kirchenthurnen,
-Köniz,
-Konolfingen,
-Landiswil,
-Linden,
-Lohnstorf,
-Mirchel,
-Mühledorf (BE),
-Mühlethurnen,
-Münsingen,
-Niederhünigen,
-Niedermuhlern,
-Noflen,
-Oberbalm,
-Oberdiessbach,
-Oberhünigen,
-Oberthal,
+10 Guggisberg,
+11 Häutligen,
+12 Herbligen,
+13 Jaberg,
+14 Kaufdorf,
+15 Kehrsatz,
+16 Kiesen,
+17 Kirchdorf (BE),
+18 Kirchenthurnen,
+19 Köniz,
+20 Konolfingen,
+21 Landiswil,
+22 Linden,
+23 Lohnstorf,
+24 Mirchel,
+25 * …
+26 Mühlethurnen,
+27 Münsingen,
+28 Niederhünigen,
+29 Niedermuhlern,
+30 * …
+31 Oberbalm,
+32 Oberdiessbach,
+33 Oberhünigen,
+34 Oberthal,
 
 49
 
@@ -2515,7 +2489,7 @@ Oberthal,
 38 Rüeggisberg,
 39 Rümligen,
 40 Rüschegg,
-41 Schlosswil,
+41 * …
 42 Schwarzenburg,
 43 * …
 44 Toffen,
@@ -2561,6 +2535,20 @@ Inkrafttreten
 
 01.01.2017
 
+22.11.2017
+22.11.2017
+
+01.01.2018
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
@@ -2569,6 +2557,13 @@ Art. A1-1 Abs. 1,
 29
 Art. A2-1 Abs. 1,
 43
+Art. A2-1 Abs. 1, 7
+Art. A2-1 Abs. 1,
+25
+Art. A2-1 Abs. 1,
+30
+Art. A2-1 Abs. 1,
+41
 
 Änderung
 Erstfassung
@@ -2586,6 +2581,20 @@ aufgehoben
 
 16-081
 
+aufgehoben
+aufgehoben
+
+17-062
+17-062
+
+aufgehoben
+
+17-062
+
+aufgehoben
+
+17-062
+
 51
 
 141.1
@@ -2597,6 +2606,13 @@ Art. A1-1 Abs. 1,
 25
 Art. A1-1 Abs. 1,
 29
+Art. A2-1 Abs. 1, 7
+Art. A2-1 Abs. 1,
+25
+Art. A2-1 Abs. 1,
+30
+Art. A2-1 Abs. 1,
+41
 Art. A2-1 Abs. 1,
 43
 
@@ -2623,6 +2639,34 @@ BAG-Fundstelle
 aufgehoben
 
 13-68
+
+22.11.2017
+22.11.2017
+
+01.01.2018
+01.01.2018
+
+aufgehoben
+aufgehoben
+
+17-062
+17-062
+
+22.11.2017
+
+01.01.2018
+
+aufgehoben
+
+17-062
+
+22.11.2017
+
+01.01.2018
+
+aufgehoben
+
+17-062
 
 16.11.2016
 
