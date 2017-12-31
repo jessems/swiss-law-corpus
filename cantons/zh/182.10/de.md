@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/182.10-095.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/182.10-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -246,7 +246,8 @@ Die Synode ist zuständig für:
 - b. Wahl des Synodalrates und seiner Präsidentin oder seines Präsidenten auf die Amtsdauer der Synode,
 - c. Wahl der Präsidentin oder des Präsidenten und der Mitglieder und Ersatzmitglieder der Rekurskommission,
 - d. Wahl der Ombudspersonen der Personalombudsstelle,
-- e. Wahl ihrer Vertretung in Organisationen.
+- e. Wahl ihrer Vertretung in Organisationen,
+- f. [^6] Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
 
 <sup>2</sup> Folgende Rechtserlasse:
 
@@ -262,7 +263,7 @@ Die Synode ist zuständig für:
 
 <sup>3</sup> Folgende allgemeine Verwaltungshandlungen:
 
-- a. Zusammenstellung, Bekanntmachung und Erwahrung von Wahl und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen gemäss § 149 des Gesetzes über die politischen Rechte[^5],
+- a. [^7] Zusammenstellung, Bekanntmachung und Erwahrung von Wahl und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen hinsichtlich der Wahlergebnisse der Mitglieder der Synode,
 - b. Aufsicht über den Synodalrat,
 - c. Genehmigung des Voranschlages und Abnahme von Jahresrechnung und Jahresbericht,
 - d. Festsetzung der Beitragssätze für die finanziellen Leistungen der Kirchgemeinden an die Zentralkasse,
@@ -352,11 +353,13 @@ Die Präsidentin oder der Präsident lädt die Synode jährlich zu mindestens zw
 
 <sup>1</sup> Die Mitgliedschaft im Synodalrat ist unvereinbar mit der Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
 
-<sup>2</sup> Für die Unvereinbarkeit wegen Verwandtschaft gilt § 28 des kantonalen Gesetzes über die politischen Rechte[^5] als subsidiäres Recht gemäss Art. 6.
+<sup>2</sup> Kein Mitglied des Synodalrates darf gleichzeitig der Aufsichtskommission über Kirchgemeinden und Zweckverbände angehören.[^6]
 
-<sup>3</sup> Die Mehrheit der Mitglieder des Synodalrates darf nicht in einem Anstellungsverhältnis nach der Anstellungsordnung der Körperschaft stehen.
+<sup>3</sup> Für die Unvereinbarkeit wegen Verwandtschaft gilt § 28 des kantonalen Gesetzes über die politischen Rechte[^5] als subsidiäres Recht gemäss Art. 6.
 
-<sup>4</sup> Die Mitgliedschaft im Synodalrat ist unvereinbar mit einem Anstellungsverhältnis beim Sekretariat des Synodalrates und beim Generalvikariat.
+<sup>4</sup> Die Mehrheit der Mitglieder des Synodalrates darf nicht in einem Anstellungsverhältnis nach der Anstellungsordnung der Körperschaft stehen.
+
+<sup>5</sup> Die Mitgliedschaft im Synodalrat ist unvereinbar mit einem Anstellungsverhältnis beim Sekretariat des Synodalrates und beim Generalvikariat.
 
 ###### Art. 39 Konstituierung
 
@@ -388,7 +391,8 @@ Dem Synodalrat kommen zu:
 - n. Oberaufsicht über die Kirchgemeinden und Zweckverbände,
 - o. Entscheide über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
 - p. Information der Synode und der Öffentlichkeit über seine Tätigkeiten von allgemeinem Interesse,
-- q. Erfüllung aller weiteren Aufgaben der Körperschaft, welche die Kirchenordnung nicht einer anderen Behörde überträgt.
+- q. Erfüllung aller weiteren Aufgaben der Körperschaft, welche die Kirchenordnung nicht einer anderen Behörde überträgt,
+- r. [^6] Entscheide über Rekurse gegen aufsichtsrechtliche Anordnungen der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
 
 ###### Art. 42 Finanzkompetenzen
 
@@ -403,13 +407,21 @@ Dem Synodalrat kommen zu:
 
 <sup>3</sup> Erreicht die Teuerung gemäss Zürcher Städteindex der Konsumentenpreise seit der letzten Anpassung 5%, stellt der Synodalrat der Synode Antrag auf Anpassung der Ansätze.
 
+###### Art. 42a[^6] Aufsicht über die Kirchgemeinden und Zweckverbände
+
+<sup>1</sup> Die allgemeine Aufsicht über die Kirchgemeinden und Zweckverbände obliegt einer eigenständigen und weisungsunabhängigen Kommission des Synodalrates. Sie führt Visitationen durch und ordnet die im Kirchgemeindereglement vorgesehenen aufsichtsrechtlichen Massnahmen an.
+
+<sup>2</sup> Die Aufsichtskommission über Kirchgemeinden und Zweckverbände besteht aus einer Präsidentin oder einem Präsidenten und vier weiteren Mitgliedern. Sie konstituiert sich selbst.
+
+<sup>3</sup> Die Wahl der fünf Mitglieder erfolgt durch die Synode auf Vorschlag des Synodalrates. Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der laufenden Amtsdauer. Die Wahl findet in der Mitte der Amtsdauer der Synode statt.
+
 # V. Die Rekurskommission
 
-###### Art. 43 Bestand
+###### Art. 43[^7] Bestand
 
-<sup>1</sup> Die Rekurskommission ist die Judikative der Körperschaft. Sie ist in ihrer Recht sprechenden Tätigkeit unabhängig und nur dem Recht verpflichtet.
+<sup>1</sup> Die Rekurskommission ist die Judikative der Körperschaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
-<sup>2</sup> Sie setzt sich aus der Präsidentin oder dem Präsidenten, vier ordentlichen Mitgliedern und drei Ersatzmitgliedern zusammen.
+<sup>2</sup> Sie setzt sich aus der Präsidentin oder dem Präsidenten und vier Mitgliedern zusammen.
 
 ###### Art. 44 Wahl
 
@@ -419,7 +431,7 @@ Dem Synodalrat kommen zu:
 
 ###### Art. 45 Unvereinbarkeit
 
-<sup>1</sup> Die Mitgliedschaft in der Rekurskommission ist unvereinbar mit der Mitgliedschaft in der Synode, im Synodalrat und in einer Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
+<sup>1</sup> Die Mitgliedschaft in der Rekurskommission ist unvereinbar mit der Mitgliedschaft in der Synode, im Synodalrat, in der Aufsichtskommission über Kirchgemeinden und Zweckverbände, in einer Kirchenpflege oder im Vorstand eines Zweckverbands von Kirchgemeinden.[^7]
 
 <sup>2</sup> Für die Unvereinbarkeit wegen Aufsichtsverhältnis und Verwandtschaft werden die §§ 26 und 28 GPR[^5] als subsidiäres Recht gemäss Art. 6 angewendet.
 
@@ -427,34 +439,34 @@ Dem Synodalrat kommen zu:
 
 <sup>1</sup> Die Rekurskommission beurteilt Rekurse in Dreierbesetzung. Vorbehalten ist die Zuständigkeit staatlicher Organe nach § 18 Abs. 1 des Kirchengesetzes[^3] bei Anordnungen, welche sich allein unmittelbar auf kantonales Recht stützen.
 
-<sup>2</sup> Sie übt die Aufsicht über die Kirchgemeinden und Zweckverbände in Dreierbesetzung aus. Vorbehalten ist die Aufsicht des Bezirksrates und des Regierungsrates nach § 11 Abs. 4 des Kirchengesetzes[^3] bei der Anwendung staatlichen Rechts.
+<sup>2</sup> ...[^8]
 
-###### Art. 47 Rekurse
+###### Art. 47[^7] Rekurse
 
 Mit Rekurs können angefochten werden:
 
-- a. Entscheide des Synodalrates über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
-- b. Entscheide des Synodalrates über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
-- c. Anordnungen des Synodalrates gegenüber Kirchgemeinden und Zweckverbänden,
-- d. Personalrechtliche Anordnungen des Synodalrates,
-- e. Anordnungen der Kirchgemeinden und Zweckverbände sowie ihrer Organe,
-- f. Einspracheentscheide der Kirchenpflegen in Steuersachen, wenn die Zugehörigkeit zur Kirche bestritten wird,
-- g. Handlungen und Unterlassungen der Organe der Körperschaft, die das Initiativ-, das Referendums- oder das Stimm- und Wahlrecht der Mitglieder der Körperschaft und der Kirchgemeinden verletzen,
-- h. Reglemente, Beschlüsse und andere nicht referendumspflichtige Rechtsakte der Synode, die nicht unter lit. g fallen, wenn geltend gemacht wird, dass sie gegen die Kirchenordnung oder staatliches Recht verstossen. Ausgenommen sind die Erwahrung von Wahl- und Abstimmungsergebnissen, die Genehmigung des Voranschlages und die Abnahme der Jahresrechnung und des Jahresberichts sowie die Festsetzung der Beitragssätze zur Ermittlung der Zentralkassenbeiträge der Kirchgemeinden.
+- a. Anordnungen und Erlasse des Synodalrates, insbesondere:
+  - 1. Entscheide des Synodalrates über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
+  - 2. Aufsichtsrechtliche Entscheide und Anordnungen des Synodalrates gegenüber Kirchgemeinden und Zweckverbänden,
+  - 3. Entscheide des Synodalrates über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
+  - 4. Personalrechtliche Anordnungen des Synodalrates,
+- b. Anordnungen und Erlasse der Kirchgemeinden und Zweckverbände sowie ihrer Organe,
+- c. Unrechtmässiges Verweigern oder Verzögern einer anfechtbaren Anordnung durch den Synodalrat, eine Kirchgemeinde, einen Zweckverband oder ihre Organe,
+- d. Handlungen und Unterlassungen der Organe der Körperschaft und der Kirchgemeinden, die das Initiativ-, das Referendums- oder das Stimm- und Wahlrecht der Mitglieder der Körperschaft oder der Kirchgemeinden verletzen,
+- e. Reglemente, Beschlüsse und andere nicht referendumspflichtige Rechtsakte der Synode, die nicht unter lit. d fallen, wenn geltend gemacht wird, dass sie gegen die Kirchenordnung oder staatliches Recht verstossen. Ausgenommen sind die Erwahrung von Wahl- und Abstimmungsergebnissen, die Genehmigung des Voranschlages und die Abnahme der Jahresrechnung und des Jahresberichts sowie die Festsetzung der Beitragssätze zur Ermittlung der Zentralkassenbeiträge der Kirchgemeinden,
+- f. Einspracheentscheide der Kirchenpflegen in Steuersachen, wenn die Zugehörigkeit zur Kirche bestritten wird.
 
 ###### Art. 48 Rekursverfahren
 
-<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^6] und bei Rekursen nach Art. 46 lit. f die für den Bezirksrat geltenden Bestimmungen des GPR[^5] als subsidiäres Recht gemäss Art. 6 Anwendung.
+<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^9] als subsidiäres Recht gemäss Art. 6 Anwendung.[^7]
 
-<sup>2</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt in gleicher Weise der vierte Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes[^6].
+<sup>2</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt in gleicher Weise der vierte Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes[^9].
 
 ###### Art. 49 Besondere Ausstands-bestimmung
 
 Ein Mitglied der Rekurskommission hat in Angelegenheiten der eigenen Kirchgemeinde oder des eigenen Zweckverbandes in den Ausstand zu treten.
 
-###### Art. 50 Aufsicht über die Kirchgemeinden und Zweckverbände
-
-Die Rekurskommission übt die Aufsicht über die Kirchgemeinden und Zweckverbände in Anwendung der Bestimmungen des kantonalen Gemeindegesetzes[^7] als subsidiäres Recht gemäss Art. 6 aus.
+###### Art. 50[^8]
 
 ###### Art. 51 Berichterstattung
 
@@ -482,11 +494,11 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und bestellt ihr Sekretari
 
 <sup>3</sup> Stimm- und wahlberechtigt sind die Mitglieder der Kirchgemeinde, welche das 18. Altersjahr zurückgelegt haben und im Besitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung sind.
 
-<sup>4</sup> Wo die Kirchgemeindeordnung keine eigenen Bestimmungen enthält, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.
+<sup>4</sup> Wo die Kirchgemeindeordnung und das Kirchgemeindereglement[^10] keine eigenen Bestimmungen enthalten, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.[^7]
 
 ###### Art. 55 Organisation
 
-<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3] in einer Kirchgemeindeordnung.
+<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3], der Kirchenordnung und des Kirchgemeindereglements[^10] in einer Kirchgemeindeordnung.[^7]
 
 <sup>2</sup> Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
 
@@ -538,13 +550,13 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und bestellt ihr Sekretari
 
 ###### Art. 61 Zusammenarbeit unter den Kirchgemeinden
 
-<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen. Die Bestimmungen des kantonalen Gemeindegesetzes gelten als subsidiäres Recht gemäss Art. 6.
+<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen.[^7]
 
 <sup>2</sup> Sie können auch vertraglich eine Zusammenarbeit vereinbaren, namentlich für die Organisation von Seelsorgeräumen und für die Seelsorge Anderssprachiger.
 
-###### Art. 62 Aufsicht
+###### Art. 62[^7] Aufsicht
 
-Die Kirchgemeinden und ihre Verbindungen unterstehen der Aufsicht der Rekurskommission und der Oberaufsicht des Synodalrates. Die Bestimmungen des kantonalen Gemeindegesetzes[^7] gelten als subsidiäres Recht gemäss Art. 6.
+Die Kirchgemeinden und ihre Verbindungen unterstehen der Aufsicht der Aufsichtskommission über Kirchgemeinden und Zweckverbände sowie der Oberaufsicht des Synodalrates.
 
 # VII. Finanzen
 
@@ -604,7 +616,7 @@ Entscheide des Synodalrates über finanzielle Leistungen der Körperschaft oder 
 
 Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem Steuerbezug (Steuer-Zweckverbände) sind bezüglich des Finanzwesens die Bestimmungen über die Kirchgemeinden sinngemäss anwendbar.
 
-###### Art. 72a[^8] Prüfung der Zentralkasse
+###### Art. 72a[^11] Prüfung der Zentralkasse
 
 <sup>1</sup> Die Finanzkontrolle des Kantons Zürich prüft die Zentralkasse und erstattet darüber dem Synodalrat und der Synode schriftlich Bericht.
 
@@ -618,7 +630,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 
 ###### Art. 74 Inkrafttreten
 
-<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^9] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^10].
+<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^12] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^13].
 
 <sup>2</sup> Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
 
@@ -636,8 +648,8 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 |---|---|
 | Adliswil | Adliswil |
 | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Hedingen, Obfelden, Ottenbach |
-| Andelfingen-Feuerthalen<sup>[^11]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen- Uhwiesen, Marthalen, Oberstammheim, Ossingen, Trüllikon, Truttikon, Unterstammheim, Waltalingen |
-| Bauma<sup>[^12]</sup> | Bäretswil, Bauma, Fischenthal |
+| Andelfingen-Feuerthalen<sup>[^14]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen- Uhwiesen, Marthalen, Oberstammheim, Ossingen, Trüllikon, Truttikon, Unterstammheim, Waltalingen |
+| Bauma<sup>[^15]</sup> | Bäretswil, Bauma, Fischenthal |
 | Birmensdorf | Aesch, Birmensdorf, Uitikon |
 | Bonstetten | Bonstetten, Stallikon, Wettswil a. A. |
 | Bülach | Bachenbülach, Bülach, Hochfelden, Höri, Winkel |
@@ -647,16 +659,16 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Egg | Egg, Maur, Mönchaltorf, Oetwil a. S. |
 | Elgg | Elgg, Hagenbuch, Hofstetten |
 | Geroldswil | Geroldswil, Oetwil a. d. L., Weiningen |
-| Glattfelden-Eglisau-Rafz<sup>[^13]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
+| Glattfelden-Eglisau-Rafz<sup>[^16]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
 | Hausen-Mettmenstetten | Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Rifferswil |
 | Herrliberg | Herrliberg |
 | Hinwil | Hinwil |
 | Hirzel-Schönenberg-Hütten | Hirzel, Hütten, Schönenberg |
 
-| Hombrechtikon | Bubikon, Grüningen, Hombrechtikon |
+| Hombrechtikon<sup>[^17]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
 |---|---|
 | Horgen | Horgen |
-| Illnau-Effretikon<sup>[^14]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
+| Illnau-Effretikon<sup>[^18]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
 | Kilchberg | Kilchberg |
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
@@ -671,25 +683,25 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^15]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^19]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
-| Rüti | Dürnten, Rüti |
+| Rüti<sup>[^17]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
 | Schlieren | Schlieren |
-| St. Petrus Embrachertal<sup>[^16]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Petrus Embrachertal<sup>[^20]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
-| Urdorf | Urdorf |
 
-| Uster | Greifensee, Uster, Volketswil |
+| Urdorf | Urdorf |
 |---|---|
+| Uster | Greifensee, Uster, Volketswil |
 | Wädenswil | Wädenswil |
 | Wald | Wald |
 | Wallisellen | Dietlikon, Wallisellen, Wangen-Brüttisellen |
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
-| Zell<sup>[^14]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
-| Zollikon-Zumikon<sup>[^17]</sup> | Zollikon, Zumikon |
+| Zell<sup>[^18]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
+| Zollikon-Zumikon<sup>[^21]</sup> | Zollikon, Zumikon |
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
@@ -721,15 +733,20 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 [^3]: LS 180.1.
 [^4]: LS 101.
 [^5]: LS 161.
-[^6]: LS 175.2.
-[^7]: LS 131.1.
-[^8]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
-[^9]: Vom Regierungsrat genehmigt am 25. November 2009.
-[^10]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
-[^11]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
-[^12]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^13]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
-[^14]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
-[^15]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^16]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
-[^17]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^6]: Eingefügt durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^7]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^8]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^9]: LS 175.2.
+[^10]: LS 182.60.
+[^11]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
+[^12]: Vom Regierungsrat genehmigt am 25. November 2009.
+[^13]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
+[^14]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
+[^15]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^16]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
+[^17]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
+[^18]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
+[^19]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^20]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^21]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^22]: LS 131.1.
