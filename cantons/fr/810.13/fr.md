@@ -1,94 +1,243 @@
 ---
 jurisdiction: "FR"
 number: "810.13"
-title: "Ausführungsbeschluss zur Stoffverordnung des Bundesrates"
+title: "Chemikalienverordnung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22351/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/22354/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "pdf"
 ---
 
 810.13
-Arrêté
-du 10 avril 1990
+Ordonnance sur les produits chimiques (OCChim)
+du 21.11.2017 (version entrée en vigueur le 01.01.2018)
 
-d’exécution de l’ordonnance fédérale sur les substances
-dangereuses pour l’environnement
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 7 octobre 1983 sur la protection de l’environnement ;
-Vu l’ordonnance fédérale du 9 juin 1986 sur les substances dangereuses
-pour l’environnement (OSubst) ;
-Sur la proposition de la Direction des travaux publics et de la Direction de
-la santé publique et des affaires sociales,
+Le Conseil d'Etat du canton de Fribourg
+Vu la loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (Loi sur les produits chimiques,
+LChim) et ses ordonnances d'application;
+Considérant:
+La législation fédérale sur les produits chimiques confie aux cantons de
+nombreuses tâches d'exécution qui figurent dans une série d'actes législatifs
+épars. Le but de la présente ordonnance est de coordonner ces tâches de manière transversale entre les différents organes cantonaux appelés à participer
+à leur exécution.
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-Arrête :
-Art. 1
-L’exécution de l’ordonnance fédérale du 9 juin 1986 sur les substances
-dangereuses pour l’environnement incombe à la Direction de l’aménagement,
-de l’environnement et des constructions et à la Direction des institutions, de
-l’agriculture et des forêts qui exercent leurs tâches par l’intermédiaire
-respectivement du Service de l’environnement et du Service de la sécurité
-alimentaire et des affaires vétérinaires, par le ou la chimiste cantonal-e.
-Art. 2
-1 Le Service de l’environnement exécute toutes les tâches qui ne sont pas
-confiées par le présent arrêté au Service de la sécurité alimentaire et des
-affaires vétérinaires, par le ou la chimiste cantonal-e.
-2 Il est en particulier chargé :
-
-a) de s’assurer que l’environnement est respecté (art. 9 et 10 OSubst) ;
-b) de délivrer les autorisations d’utiliser les substances prévues par
-l’article 46 al. 1 let. a OSubst ;
-c) de veiller au respect des dispositions des annexes 3 et 4 OSubst en ce
-qui concerne la fabrication, l’utilisation et l’élimination de substances
-dangereuses pour l’environnement ;
-
+Arrête:
 1
 
-Substances dangereuses pour l'environnement – A
+Dispositions générales
+
+Art. 1
+Objet et champ d'application
+1
+La présente ordonnance règle l'exécution par les autorités cantonales de la
+législation fédérale sur les produits chimiques.
+2
+Dans ce cadre, elle désigne les organes cantonaux qui sont chargés de son
+application.
+3
+La législation spéciale demeure réservée, en particulier la législation sur la
+protection contre les accidents majeurs.
+Art. 2
+Autorités d'exécution
+1
+Les organes cantonaux d'exécution de la législation fédérale sur les produits chimiques sont:
+a) le Service de l'environnement;
+b) le Service de la sécurité alimentaire et des affaires vétérinaires;
+c) le Service des forêts et de la faune;
+1
 
 810.13
 
-d) de dresser l’inventaire cantonal des condensateurs et transformateurs
-renfermant des polluants (annexe 4.8 OSubst).
-3 Il consulte les services et organes concernés par l’utilisation et
-l’élimination de substances dangereuses pour l’environnement (notamment
-le Service de l’agriculture, l’Institut agricole de l’Etat de Fribourg, le
-Service des forêts et de la faune, le Service des ponts et chaussées, les
-Entreprises électriques fribourgeoises, les Transports publics fribourgeois
-(TPF) et les Chemins de fer fédéraux).
-Art. 3
-Le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la
-chimiste cantonal-e, est chargé :
-a) de surveiller le marché (art. 54 à 59 OSubst) ;
-b) de délivrer les permis prévus par l’article 45 OSubst ;
-c) de procéder aux contrôles demandés par les bureaux de douane (art. 53
-OSubst).
-Art. 4
-Sont réservées les compétences du Service des forêts et de la faune
-découlant de la législation forestière.
-Art. 5
-Les décisions prises en application du présent arrêté sont sujettes à recours
-conformément au code de procédure et de juridiction administrative.
-Art. 6
-1 Les autorisations, les mesures de contrôle et les prestations spéciales
-découlant de l’ordonnance fédérale et du présent arrêté donnent lieu à la
-perception d’émoluments.
-2 Le tarif du 9 janvier 1968 des émoluments administratifs, l’ordonnance du
-20 décembre 2011 fixant les émoluments du Service de l’environnement et
-le tarif pour le contrôle officiel des denrées alimentaires édicté par
-l’Association des chimistes cantonaux de la Suisse (système de points selon
-le temps utilisé) sont applicables.
-Art. 7
-1 Cet arrêté entre en vigueur le 1er mai 1990.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+Produits chimiques – O
 
-imprimé en livrets.
+d)
+e)
 
+l'Institut agricole de l'Etat de Fribourg;
+le Service public de l'emploi ou l'organe d'exécution compétent au
+sens de la loi sur l'assurance-accidents;
+f)
+le Service du médecin cantonal;
+g) le Service de la santé publique;
+h) la Police cantonale.
+2
+L'organe de coordination en matière de produits chimiques veille à l'harmonisation et à une répartition rationnelle des tâches à accomplir.
 2
 
-Substances dangereuses pour l'environnement – A
+Compétences
+
+Art. 3
+Service de l'environnement
+1
+Le Service de l'environnement met en œuvre toutes les dispositions relatives à la manipulation de substances chimiques, qui concernent la protection de l'environnement, la protection des eaux superficielles et souter raines, les installations entreposant des produits chimiques et la gestion des
+déchets.
+Art. 4
+Service de la sécurité alimentaire et des affaires vétérinaires
+1
+Le Service de la sécurité alimentaire et des affaires vétérinaires assure
+l'application de toutes les dispositions relatives au contrôle de la mise sur le
+marché et aux annonces en cas de vol, de perte ou de mise sur le marché par
+erreur de produits chimiques.
+Art. 5
+Service des forêts et de la faune
+1
+Le Service des forêts et de la faune assure l'application de toutes les dispositions en lien avec l'emploi de produits chimiques dans les forêts.
+Art. 6
+Institut agricole de l'Etat de Fribourg
+1
+L'Institut agricole de l'Etat de Fribourg assure l'application de toutes les
+dispositions concernant l'emploi de produits chimiques et l'utilisation d'engrais et de produits phytosanitaires en lien avec l'agriculture.
+Art. 7
+Service public de l'emploi
+1
+Le Service public de l'emploi, ou l'organe d'exécution compétent au sens
+de la loi sur l'assurance-accidents, assure, pour tout ce qui relève du stockage de produits chimiques, l'application de toutes les dispositions en lien
+avec les mesures de protection des travailleurs et travailleuses dans les entreprises et les institutions de formation.
+2
 
 810.13
 
+Produits chimiques – O
+
+Art. 8
+Service du médecin cantonal
+1
+Le Service du médecin cantonal prête son concours pour les questions
+liées à la santé humaine, hormis celles qui touchent au cadre professionnel.
+Art. 9
+Service de la santé publique
+1
+Le Service de la santé publique, par l'intermédiaire du pharmacien ou de la
+pharmacienne cantonal-e, prête son concours, dans le cadre des contrôles
+qu'il effectue dans les pharmacies, les drogueries, les cabinets privés de médecins, les institutions de soins et les instituts scientifiques, lorsque des produits chimiques peuvent également être classés comme produits thérapeu tiques.
+Art. 10
+Police cantonale
+1
+La Police cantonale traite les questions liées à la détention, à la manipulation et à la fabrication d'explosifs.
+2
+Dans le cadre des enquêtes de police ou dans le cadre des enquêtes judi ciaires sur mandat du Ministère public, la Police cantonale peut requérir le
+soutien du Service de la sécurité alimentaire et des affaires vétérinaires, en
+faisant appel notamment à ses compétences analytiques et scientifiques.
+Art. 11
+Précurseurs d'explosifs
+1
+Les organes cantonaux d'exécution qui, lors d'enquêtes ou de contrôles, remarquent des situations suspectes impliquant des précurseurs d'explosifs ou
+qui en réceptionnent des signalements venant de tiers informent directement
+l'Office fédéral de la police (fedpol).
 3
+
+Organe de coordination en matière de produits chimiques
+
+Art. 12
+Composition
+1
+Il est institué un organe de coordination composé des personnes exerçant
+la fonction de responsable des autorités d'exécution au sens de l'article 2 ou
+des personnes qu'elles auront choisi de déléguer.
+2
+L'organe de coordination est présidé par la personne rattachée au Service
+de l'environnement et siège au moins une fois par an.
+
+3
+
+810.13
+
+Produits chimiques – O
+
+Art. 13
+Attribution
+1
+L'organe de coordination a principalement pour tâches de coordonner les
+missions des autorités cantonales chargées de l'exécution de la législation
+fédérale sur les produits chimiques et de veiller à ce que celles-ci échangent
+les données nécessaires à l'accomplissement de leurs tâches en tenant
+compte des aspects particuliers touchant à leurs domaines respectifs. Les
+autorités cantonales se concertent en cas de difficultés d'application.
+4
+
+Frais de procédure, voies de droit et dénonciation
+
+Art. 14
+Emoluments
+1
+Les autorisations, les mesures de contrôle et les prestations spéciales découlant de la législation fédérale sur les produits chimiques donnent lieu à
+la perception d'émoluments par l'autorité cantonale compétente respective.
+Art. 15
+Voies de droit
+1
+Les décisions prises en application de la présente ordonnance sont sujettes
+à recours conformément au code de procédure et de juridiction administrative.
+Art. 16
+Poursuite pénale
+1
+La poursuite et le jugement des infractions à la législation fédérale sur les
+produits chimiques ont lieu conformément au code de procédure pénale.
+2
+Si des soupçons fondés font présumer qu'un acte punissable a été commis
+dans le domaine d'exécution cantonal, l'organe d'exécution compétent le dénonce à l'autorité de poursuite. Dans les cas de très peu de gravité, il peut y
+renoncer.
+5
+
+Dispositions finales
+
+Art. 17
+Abrogations
+1
+Sont abrogés:
+a) l'arrêté du 10 avril 1990 d'exécution de l'ordonnance fédérale sur les
+substances dangereuses pour l'environnement (RSF 810.13);
+b) l'arrêté du 4 juin 1973 d'exécution de la loi fédérale du 21 mars 1969
+sur le commerce des toxiques (RSF 818.11).
+Art. 18
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1 er janvier 2018.
+4
+
+810.13
+
+Produits chimiques – O
+
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+21.11.2017
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.01.2018
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2018
+
+Source (ROF depuis 2002)
+
+2017_093
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+21.11.2017
+
+5
+
+2017_093
