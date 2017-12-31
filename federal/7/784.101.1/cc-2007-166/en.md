@@ -4,8 +4,8 @@ sr: "784.101.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 lang: "en"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20160613/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20160613-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Telecommunications Services
 (OTS)
-of 9 March 2007 (Status as of 13 June 2016)
+of 9 March 2007 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 based on Article 4 paragraphs 2 and 3, 11 paragraph 3, 12a paragraphs 1 and 2, 12b,
@@ -51,7 +51,7 @@ AS 2007 2945
 1
 SR 784.10
 2
-Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
+Inserted by No I of the O of 14 March 2014, in force since 1 July 2014
 (AS 2014 729).
 
 1
@@ -132,10 +132,10 @@ purposes.5
 
 2
 
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821).
 SR 784.40
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821).
 
 Telecommunications Services. Ordinance
@@ -176,10 +176,12 @@ Telecommunications network interfaces
 1 The telecommunications service provider must inform OFCOM of the types of
 
 interface it provides for access to telecommunications networks.
+
 2 It must publish accurate and appropriate technical specifications for these interfac-
 
 es before it makes the services provided across these interfaces publicly available.
 Updated specifications must be published without delay.
+
 3 The specifications must be sufficiently detailed so that the manufacture of tele-
 
 communications terminal equipment for the use of all services provided across the
@@ -198,7 +200,7 @@ services.
 8
 
 SR 784.101.2
-Title in accordance with Art. 43 para. 1 let. a of the Ordinance of 25 Nov. 2015 on Telecommunications Installations, in force since 13 June 2016 (AS 2016 179).
+Title in accordance with Art. 43 para. 1 let. a of the O of 25 Nov. 2015 on Telecommunications Installations, in force since 13 June 2016 (AS 2016 179).
 SR 784.102.1
 
 3
@@ -214,6 +216,7 @@ Apprenticeships
 
 apprenticeships 18 months at the latest after registration of notification. Part-time
 posts shall be counted according to the full-time equivalent posts which they represent.
+
 2 Providers may also fulfil this requirement in cooperation with third parties within
 
 the telecommunication industry.
@@ -227,13 +230,12 @@ communications services, higher prices are charged than for calls to the same pr
 calls between different customer groups of the same provider. Providers must make
 it possible for their customers to forgo the indication free of charge.
 1bis If customers are charged higher prices for calls to numbers in company-wide
+
 telecommunications networks than for calls to numbers with geographical codes,
 customers shall be informed of this when the call is established, free of charge,
 without advertising and in simple terms. Providers must make it possible for their
 customers to forgo the indication free of charge.9
-2 In the case of offerings of telecommunications services with limited free or dis-
-
-counted elements, the provider must make it possible for customers to inform themselves of the consumed or remaining elements free of charge.
+2 In the case of offerings of telecommunications services with limited free or discounted elements, the provider must make it possible for customers to inform themselves of the consumed or remaining elements free of charge.
 3 Paragraphs 1 and 2 do not apply to calls to value-added services, international calls
 
 and the use of foreign mobile radio networks (international roaming).10
@@ -246,8 +248,8 @@ Tariffs for international roaming
 in writing and in a manner which is easy to understand, how and where the latter
 may obtain the currently applicable tariffs as well as the tariff options for price
 reductions.
-2 In the case of a change to a foreign mobile radio network, they shall inform their
 
+2 In the case of a change to a foreign mobile radio network, they shall inform their
 customers without delay, free of charge and in a manner which is easy to understand, of the maximum costs of the following international roaming services which
 may be incurred:
 
@@ -265,11 +267,11 @@ b.
 
 incoming calls;
 
-Inserted by No I of the Ordinance of 5 Nov. 2014, in force since 1 July 2015
+Inserted by No I of the O of 5 Nov. 2014, in force since 1 July 2015
 (AS 2014 4161).
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821).
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821). Paras. 2 and 3 come into force on 1 July 2010.
 
 Telecommunications Services. Ordinance
@@ -345,7 +347,7 @@ granted to the bidder who best satisfies the criteria employed for qualitative e
 12
 13
 
-Repealed by No I of the Ordinance of 5 Nov. 2014, with effect from 1 Jan. 2015
+Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015
 (AS 2014 4161).
 SR 942.211
 
@@ -383,6 +385,7 @@ at the end of the tender no bidder meets the criteria.
 6 The licensee designated on the basis of paragraph 5 may request financial compen-
 
 sation.
+
 7 The new universal service licence shall be granted six months at the latest before
 
 the expiry of the licence in force.
@@ -393,6 +396,7 @@ Financial compensation
 1 The financial compensation serves exclusively to finance the uncovered costs of
 
 the universal service.
+
 2 The uncovered costs are equivalent to the net total costs of the universal service.
 
 The net total costs are equivalent to the difference between the costs to the company
@@ -431,6 +435,7 @@ direct and indirect revenues must be subtracted from the costs.
 2 The net total costs of the universal service are equivalent to the sum of the net
 
 costs assessed separately for the individual services following deduction of intangible advantages.
+
 3 The data used for the calculation must be supported, i.e. it must be transparent and
 
 must derive from dependable sources. For this purpose, the professional recommen6
@@ -450,90 +455,111 @@ Art. 15
 
 Services of the universal service
 
-1 The services of the universal service are defined as follows:
+1 The universal service comprises the following services:
 
 a.
 
-public telephone service: service which enables customers to conduct national and international telephone conversations in real time as well as telefax connections;
+a public telephone service that permits the conduct of national and international telephone conversations in real time with one telephone number;
 
 b.
 
-additional service: barring of outgoing calls;
+a public telephone service that permits the conduct of national and international telephone conversations in real time with three telephone numbers;
 
 c.
 
-emergency call: access to the emergency call services (numbers 112, 117,
-118, 143, 144, 147);
+an entry in the directory for the public telephone service for persons using a
+service mentioned in letters a or b; households are entitled to two entries;
 
 d.
 
-data transmission service;
+an internet access service with a guaranteed transmission rate of 3000/300
+kbit/s;
 
 e.
 
-public pay telephones: the provision of an adequate number of public pay
-telephones around the clock for conducting incoming and outgoing national
-telephone calls in real time, conducting outgoing international calls in real
-time and access to the emergency services and entries in the subscriber directories of all providers of services of the universal service in Switzerland,
-in the three official languages;
+the following services for the hearing impaired:
+1. provision of a transcription service for the hearing impaired including
+emergency calls and an SMS relay service, both of which are available
+round the clock,
+2. provision of an operator service by video telephony that is available
+from Monday to Friday from 8am to 9pm, and on Saturday, Sunday and
+on public holidays recognized by federal law from 10am to 5pm;
 
 f.
 
-services for the hearing impaired: provision of a transcription service including emergency calls as well as an SMS relay service which are available
-round the clock;
+directory and operator service for the visually impaired and people with limited mobility: access to directory data of the customers of all providers of
+services forming part of the public telephone service in Switzerland via a
+speech-based information service in the three official languages and provision of an operator service around the clock (number 1145); provided the
+universal service licensee offers a service to establish communication this
+operator service also enables a connection to customers who are not entered
+in a directory in accordance with Article 31 paragraph 2bis but who consent
+to be contacted as part of a service to establish communication.14
 
-g.14 directory and operator service for the visually impaired and people with limited mobility: access to directory data of the customers of all providers of
-services forming part of the universal service in Switzerland via a speechbased information service in the three official languages and provision of an
-operator service around the clock (number 1145); this operator service also
-enables a connection to customers who are not entered in a directory in accordance with Article 31 paragraph 2bis but who consent to be contacted as
-part of a service to establish communication provided the universal service
-licensee offers a service to establish communication.
 2 The universal service licensee is obliged to provide these services for the full term
 
 of the licence.
+
 3 OFCOM shall fix the specifications applicable to the services of the universal
 
 service. These specifications shall be based on harmonised international standards.
 
 14
 
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
+Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
 
 7
 
 784.101.1
-Art. 16
+Art. 1615
 
 Telecommunications
 
 Connection
 
-1 The services cited in Article 15 paragraph 1 shall be provided by means of a con-
+1 The services mentioned in Article 15 paragraph 1 shall be provided by means of a
 
-nection up to the network termination point.
-2 The universal service licensee is obliged to provide one of the following connec-
+connection up to the network termination point within the customer’s residence or
+business premises.
 
-tions inside the residential and commercial premises of the customer, at the choice
-of the customer:
+2 If the connection does not permit the provision of the service mentioned Article 15
+
+paragraph 1 letter d for technical or economic reasons, the universal service licensee
+may in exceptional cases:
 a.
 
-a fixed network termination point which includes a voice channel, a telephone number and an entry in the public telephone service directory and
-which allows narrowband data transmission;
+reduce the scope of the service; or
 
 b.
 
-a fixed network termination point which includes two voice channels, three
-telephone numbers and an entry in the public telephone service directory and
-which allows narrowband data transmission;
+forego providing the service if an alternative offer is available on the market
+on comparable terms.
 
-c.15 a fixed network termination point which includes a voice channel, a telephone number, an entry in the public telephone service directory and broadband internet access with a guaranteed transmission speed of 2000/200
-kbit/s; if the connection does not permit the provision of such broadband internet access for technical or economic reasons and no alternative offering is
-available on the market under comparable conditions, the performance of the
-connection may be reduced in exceptional cases.
-3 OFCOM shall designate the specifications for the network termination point which
+3 The universal service licensee must notify OFCOM each year of exceptional cases
 
-must be complied with. These shall be based on internationally harmonised standards.
+in terms of paragraph 2, providing the following details in particular:
+a.
+
+annual number of instances in which the scope of the service was reduced or
+the service was not provided;
+
+b
+
+the reasons why the scope of the service was reduced or the service was not
+provided;
+
+c.
+
+the place where the scope of the service was reduced or the service was not
+provided;
+
+d.
+
+the extent of the reduction in the scope of the service.
+
+4 OFCOM may publish the details in paragraph 3 in anonymised form.
+5 It shall designate the specifications for the network termination point that must be
+complied with. These shall be based on internationally harmonised standards.
+
 Art. 17
 
 Building entry point
@@ -542,98 +568,92 @@ Building entry point
 
 required for providing services of the universal service up to the building entry
 point. It is not obliged to provide the house installation.
-2 If it introduces a new technology which requires adaptation of the building installa-
-
-tion, it shall bear the costs of this adaptation.
+2 If it introduces a new technology that requires adaptation of the building installation, it shall bear the costs of this adaptation.
 3 On the occasion of the initial provision of these telecommunications installations,
 
 the proprietor may determine the location of the building entry point.
+
 4 In the case of existing telecommunications installations, the licensee is not permit-
 
 ted to demand that the building entry point be moved.
+
 5 OFCOM may issue technical regulations governing the building entry point.
-
-Art. 18
-
-Connections outside residential areas
-
-1 When the installation or maintenance of a connection outside residential areas
-
-involves particularly high costs or when it is particularly expensive to provide ser-
 
 15
 
 8
 
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
+Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
 
 Telecommunications Services. Ordinance
 
+Art. 1816
+
 784.101.1
 
-vices of the universal service, the person requesting the connection may be required
-to pay some of the costs or the scope of services may be reduced.
-2 The Federal Department of the Environment, Transport, Energy and Communica-
+Connections outside the residential area
 
-tions (DETEC) shall regulate the details.
-Art. 19
+1 If a customer requests that a different technology from that offered by the universal
 
-Barring outgoing calls
+service licensee be used in a location served by the telecommunications network that
+is outside the residential area, then the customer must pay the portion of the costs
+that exceeds the cost of installing a connection in accordance with Article 16.
+2 When the installation of a connection in accordance with Article 16 in locations
 
-1 The universal service licensee must offer the possibility of permanently barring all
+not served by the telecommunications network outside the residential area costs
+more than 20,000 francs, the customer may be required to pay the portion of the
+costs that exceeds 20,000 francs.
+3 If the installation of a connection outside the residential area costs more than
+20,000 francs, the universal service licensee may stipulate a minimum contractual
+term. This term may not exceed that of the universal service licence.
+4 Where the customer pays a share of the costs, the scope of the service may not be
 
-outgoing calls. It is permitted to charge an appropriate one-time fee solely to cover
-the costs of establishing the bar on calls. Such a fee shall not be charged if the bar is
-requested on the conclusion of a contract.
-2 On restoring all outgoing connections, the universal service licensee may charge an
-
-appropriate one-time fee to cover the bare costs of deactivating the bar on calls.
-Art. 20
-
-Determining the location of public pay telephones
-
-1 ComCom shall periodically determine the number of locations per commune at
-
-which at least one public pay telephone must be located. When determining the
-number of obligatory locations per commune, it shall pay particular attention to the
-political commune’s population, its surface area and its specific details. It shall
-ensure that there is at least one public pay telephone in each political commune,
-unless the commune dispenses with it.16
-2 ComCom shall, in response to the joint proposal of the universal service licensee
-
-and the communal authority, determine the precise locations to be assigned to the
-commune.
-3 If the communal authority and the universal service licensee are unable to reach an
-
-agreement, ComCom shall take the final decision.
+reduced in accordance with Article 16 paragraph 2 letter a.
+Art. 19 and 2017
 Art. 21
 
 Quality of the universal service
 
-1 The universal service licensee shall assess on an annual average the services which
+1 The universal service licensee shall assess the quality of the universal service
 
-it provides (Art. 15 para. 1 and Art. 16), according to the following criteria:
+offered according to the following criteria, and submit a report thereon each year to
+OFCOM:
 
 16
+17
+18
 
 a.
 
-concerning connection:
-1. deadline for the connection of a line,
-2. availability of the connection,
-3. fault notification per connection and per year,
-4. repair time;
+concerning connections:
+1. time taken to install a connection,
+2. number of fault notifications per connection and per year,
+3. repair time;
 
 b.
 
 concerning the public telephone service:
-1. voice transmission quality,
-2. availability of the service,
-3. call set-up time,
+1. availability of the service,
+2. call set-up time,
+3. voice transmission quality,
+4. unsuccessful call ratio for call set-up as a result of network congestion
+or network fault,
+5. billing accuracy;
 
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
+c.
+
+concerning the internet access service:
+1. availability of the service,
+2. data transmission quality;
+
+d.
+
+response times for services for persons with disabilities.18
+
+Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+Repealed by No I of the O of 2 Dec. 2016, with effect from 1 Jan. 2018
+(AS 2017 13).
+Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
 
 9
 
@@ -641,86 +661,86 @@ Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
 
 Telecommunications
 
-4.
-
-unsuccessful call ratio for call set-up as a result of network congestion
-or network fault,
-billing accuracy;
-
-5.
-c.
-
-concerning the data transmission service and fax connections:
-1. data transmission quality,
-2. availability of the service,
-3. billing accuracy;
-
-d.
-
-concerning other obligations:
-1. response times for switched services,
-2. number of operational public pay telephones.
-
 2 OFCOM shall regulate the technical details and set the target performance values
+
 for the quality criteria. In this context it shall be guided by advances in quality and
 take technical developments into account.
+
 3 The universal service licensee must guarantee OFCOM access to its installations so
 
-that the latter can check whether the target performance values for the quality criteria are being met.17
+that the latter can check whether the target performance values for the quality criteria are being met.19
 4 OFCOM may appoint an independent expert to determine whether the target per-
 
-formance values for the quality criteria are being met. The findings of such an investigation may be published.18
-Art. 22
+formance values for the quality criteria are being met. The findings of such an investigation may be published.20
+Art. 2221
 
 Maximum prices
 
-1 The following maximum prices apply (excluding value-added tax):19
+1 The following maximum prices apply (excluding value-added tax):
 
 a.
 
-connection (Art. 16):
-1. a one-time charge of 40.00 francs for establishing the connection,
-2. 23.45 francs per month for the connection cited in Article 16 paragraph 2 letter a,
-3. 40.00 francs per month for the connection cited in Article 16 paragraph 2 letter b,
-4.20 55.00 francs per month for the connection cited in Article 16 paragraph 2 letter c;
+public telephone service with one telephone number (Art. 15 para. 1 let. a)
+with either one or two entries in the directory (Art. 15 para. 1 let. c), including connection (Art. 16): 23.45 francs per month;
 
-b. national calls to fixed-network connections charged according to the number
-of seconds and rounded up to the next 10 cents: 7.5 cents per minute;
-c. surcharge for the use of a public pay telephone: 19 cents per minute started
-exclusive of calls to the 143 number and to the transcription service, for
-17
-18
-19
-20
+b.
 
-10
+internet access service (Art. 15 para. 1 let. d), including connection (Art. 16):
+45 francs per month;
 
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-Amended by No I of the Ordinance of 9 Dec. 2011, in force since 1 March 2012
-(AS 2012 367).
-Amended by No I of the Ordinance of 9 Dec. 2011, in force since 1 March 2012
-(AS 2012 367).
+c.
 
-Telecommunications Services. Ordinance
+public telephone service with one telephone number (Art. 15 para. 1 let. a)
+with either one or two entries in the directory (Art. 15 para. 1 let. c) and internet access service (Art. 15 para. 1 let. d), including connection (Art. 16):
+55 francs per month;
 
-784.101.1
+d.
 
-which only a one-time surcharge of 50 cents (including value added tax) is
-charged;
-d. use of the transcription service (Art. 15 para. 1 let. f), charged according to
-the number of seconds and rounded up to the next 10 cents: 3.4 cents per
-minute.
-2 If the introduction of a surcharge calculated according to call duration for the use
+public telephone service with three telephone numbers (Art. 15 para. 1
+let. b): in addition to the amount under letter a or c: 16.55 francs per month;
 
-of a public pay telephone is not technically feasible at a reasonable cost, a one-time
-surcharge of 50 cents (including value-added tax) may be charged per call.
+e.
+
+offering services in accordance with letters a–d: a non-recurring fee of 40
+francs on conclusion of the contract and on changing between the services
+offered at the customer’s request;
+
+f.
+
+national calls as part of public telephone service (Art. 15 para. 1 let. a and b)
+to fixed-network connections charged according to the number of seconds
+and rounded up to the next 10 cents: 7.5 cents per minute;
+
+g.
+
+use of the transcription service (Art. 15 para. 1 let. e no 1), charged according to the number of seconds and rounded up to the next 10 cents: 3.4 cents
+per minute.
+
+2 The maximum prices also apply to services that are provided via connections in
+
+accordance with Article 18.
+
 3 The universal service licensee shall report to OFCOM all changes to its tariffs no
 
 less than 30 days before they are due to take effect.
+
+19
+20
+21
+
+10
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+
+Telecommunications Services. Ordinance
+
 Art. 23
+
+784.101.1
 
 Unpaid bills and security deposits
 
@@ -729,6 +749,7 @@ Unpaid bills and security deposits
 the context of the universal service licence on time, the universal service licensee is
 obliged to send them a reminder containing a reference to the measures that can be
 expected.
+
 2 If the bill is disputed with grounds or if it does not apply to services of the univer-
 
 sal service provided in the context of the universal service licence, the universal
@@ -753,38 +774,41 @@ cle 14.
 
 that for which the budget has been prepared. If the universal service licence is put
 out to tender, the anticipated costs for the first two years of the licence shall be set
-out directly in the universal service licensee’s application.21
+out directly in the universal service licensee’s application.22
 3 The actual costs must be submitted to OFCOM two months following the end of
 
 the year at the latest. The universal service licensee must provide OFCOM with all
-data necessary for monitoring the actual costs.22
-21
-22
-
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-
-11
-
-784.101.1
-
-Telecommunications
+data necessary for monitoring the actual costs.23
 
 4 ComCom shall establish the amount of the financial compensation on the basis of
-
 the actual costs. The differences between the provisional and actual costs must be
 conclusively substantiated in order to be the object of a claim for compensation.
 5 The licensee shall advance the annual financial compensation. Interest is charged
 
 on the advance at a rate which applies for federal obligations with the same or a
 comparable term at the time of the compensation.
-6 OFCOM may demand an audit of the bookkeeping data and cost calculations.23
+6 OFCOM may demand an audit of the bookkeeping data and cost calculations.24
 7 If the licensee does not submit the required information within twelve months of
 
 the year-end, any claim to a contribution lapses.
+
+22
+23
+24
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+
+11
+
+784.101.1
 Art. 25
+
+Telecommunications
 
 Fees for the financing of the universal service
 
@@ -795,6 +819,7 @@ has purchased wholesale from third-party providers or billed for third parties.
 2 Telecommunications service providers shall provide OFCOM with information on
 
 the previous year’s turnover by 30 April at the latest, and for the first time in 2009.
+
 3 If
 
 a provider does not submit the data necessary for calculation of the fees,
@@ -810,7 +835,6 @@ period following this appraisal. The transfer does not cancel the payment obliga
 Amounts which are subsequently paid are transferred to the facility which the financing mechanism manages and deducted from the net total costs for the period
 following receipt of the payment.
 6 Providers with a definitive annual turnover (para. 1) of less than five million francs
-
 are exempt from the fee.
 7 OFCOM shall issue administrative regulations for determining turnover and the
 
@@ -822,24 +846,15 @@ Administration of the financing mechanism
 1 OFCOM shall administer the financing mechanism. It may issue technical and
 
 administrative regulations for this purpose.
+
 2 It shall periodically publish a report on the financing of the universal service.
 3 The costs for administration of the financing mechanism are covered by the fees
 
 for financing the universal service.
-23
 
-12
-
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-
-Telecommunications Services. Ordinance
-
-784.101.1
-
-Chapter 424
+Chapter 425
 Obligations deriving from the Provision of Specific Services
-Art. 26a25
+Art. 26a26
 
 Transmission of telephone numbers
 
@@ -847,56 +862,55 @@ Transmission of telephone numbers
 
 least one telephone number in conformity with the Swiss E.164 numbering plan is
 transmitted as the telephone number of the calling line.
-2 They must transmit the telephone number which is allocated to the customer for
 
-the service within the framework of which the call is established. The other telecommunications service providers involved in the call shall not modify transmitted
-telephone numbers.
+25
+26
+
+12
+
+Previously before Art. 27
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+
+Telecommunications Services. Ordinance
+
+784.101.1
+
+2 They must transmit the telephone number that is allocated to the customer for the
+
+service within the framework of which the call is established. The other telecommunications service providers involved in the call shall not modify transmitted telephone numbers.
 3 Providers of the public telephone service may enable their customers to transmit
-
 other telephone numbers when the call is established, provided they can demonstrate
 a right of use. If providers are aware that customers are transmitting telephone
 numbers for which they do not have a right of use, they must take appropriate
 measures to prevent the transmission of these telephone numbers.
 3bis If customers provide prima facie evidence that unauthorised third parties are
+
 using their telephone numbers, the providers of a public telephone service may with
 the consent of the customers concerned block calls that transmit the relevant telephone numbers. The foregoing does not apply to calls that are actually made from
-the connections of the customers concerned.26
+the connections of the customers concerned.27
 4 Transmitted telephone numbers must be provided with an identifier which indi-
 
 cates whether they are based on information from the calling customer or on information from the provider generating the call, and whether the latter has verified the
 customer’s number information.
-5 No telephone numbers from the ranges 0900, 0901 or 0906 shall be transmitted as
-telephone numbers of calling lines.
 
+5 No telephone numbers from the ranges 0900, 0901 or 0906 shall be transmitted as
+
+telephone numbers of calling lines.
 Art. 27
 
 Access to the emergency call services
 
 1 Access to the emergency call services (numbers 112, 117, 118, 143, 144 and 147)
 
-must be guaranteed from every telephone connection, including public pay telephones. Access to numbers 112, 117, 118, 144 and 147 must be possible without
-charge and without the use of a means of payment (coins or cards). A flat-rate
-charge of 20 cents as well as the supplement in accordance with Article 22 paragraph 1 letter c may be imposed for the number 143.
+must be guaranteed from every telephone connection. Access to numbers 112, 117,
+118, 144 and 147 must be free of charge. A flat-rate charge of 20 cents may be
+imposed for the number 143.28
 2 Providers of services of the universal service by satellite mobile radio, to which the
 
 International Telecommunication Union has allocated addressing resources, need
 only guarantee free-of-charge access to number 112.
-24
-25
-26
-
-Previously before Art. 27
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-Inserted by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-
-13
-
-784.101.1
 Art. 28
-
-Telecommunications
 
 Routing of emergency calls
 
@@ -911,15 +925,29 @@ Location of emergency calls
 for the numbers 112, 117, 118 and 144. This must also be guaranteed for customers
 who have chosen not to be entered in a public directory. On request, OFCOM may
 designate other numbers exclusively for emergency services of the police, fire
+27
+28
+
+Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+
+13
+
+784.101.1
+
+Telecommunications
+
 brigade, ambulance and rescue services for which caller location must be possible.
 OFCOM shall publish a list of these numbers.
 2 The universal service licensee, in co-operation with the other public telephone
 
 service providers and for the benefit of the public safety answering points, shall
-operate a caller location service for all subscribers to services of the universal service. This service must also be accessible for public safety answering points which
-are not connected to the universal service licensee. In the case of multiple universal
+operate a caller location service for all subscribers to services of the universal service. This service must also be accessible for public safety answering points that are
+not connected to the universal service licensee. In the case of multiple universal
 service licensees, ComCom may oblige one of them to operate the caller location
 service.
+
 3 The co-operation between the universal service licensee and the other public tele-
 
 phone service providers is based on the cost-oriented principles indicated in Article
@@ -934,30 +962,19 @@ Special provisions concerning emergency calls
 
 gency calls is not technically possible for every location, it must be guaranteed only
 for calls from the main location cited in the subscription contract. The same applies
-to location of emergency calls when the telephone number of the customer is transmitted in accordance with Article 26a.27
+to location of emergency calls when the telephone number of the customer is transmitted in accordance with Article 26a.29
+
 1bis Providers must ensure that customers are informed of this limitation and have
-explicitly confirmed that they are aware of it. They shall inform the latter that whenever possible a more suitable means of communication should be used for emergency calls.28
+
+explicitly confirmed that they are aware of it. They shall inform the latter that whenever possible a more suitable means of communication should be used for emergency calls.30
+
 2 If the chosen technology so permits, in extraordinary situations emergency calls
 must not be interrupted by priority treatment of civil telecommunications traffic by
 customers who have important duties to perform in such situations.
 3 OFCOM may issue technical and administrative regulations concerning the routing
 
 and the location of emergency calls.
-27
-28
-
-14
-
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-
-Telecommunications Services. Ordinance
-
 Art. 31
-
-784.101.1
 
 Collection and provision of universal service directory data
 
@@ -968,15 +985,30 @@ at the request of subscribers. They are not obliged to review the accuracy of th
 but must guarantee that it corresponds to the information provided by customers.
 They may refuse to include an entry in the directory if it is clearly inaccurate or if it
 serves an unlawful purpose, and they may remove such entries from the directory.
+
+29
+30
+
+14
+
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+
+Telecommunications Services. Ordinance
+
+784.101.1
+
 2 They are obliged to provide those entitled in accordance with Article 21 para-
 
 graphs 2 and 3 TCA both online access to directory data pertaining to their customers and the transmission of data en bloc, with the option of at least daily updates. In
 so doing, they may bill costs incurred exclusively by the provision of data in compliance with Article 54.
 2bis Subject to the same conditions as in paragraph 2, they shall enable the providers
+
 of a service for establishing communications to customers who are not entered in the
 directory but who have given their consent to be contacted within the framework of
 such a service to access the following data:
-
 a.
 
 the last name and first name or the company name of the customer;
@@ -987,46 +1019,26 @@ the address in full;
 
 c.
 
-the addressing resource by means of which the customer can be contacted.29
+the addressing resource by means of which the customer can be contacted.31
 
 2ter They shall inform their customers clearly and explicitly that if they have given
 
-their consent to be contacted within the framework of a communication establishment service, the data mentioned in paragraph 2bis must be forwarded to any provider of such a service that requests it.30
+their consent to be contacted within the framework of a communication establishment service, the data mentioned in paragraph 2bis must be forwarded to any provider of such a service that requests it.32
 3 They may call in third parties within the framework of a contractual relationship to
-fulfil their obligations under paragraphs 1, 2 and 2bis.31
+
+fulfil their obligations under paragraphs 1, 2 and 2bis.33
+
 4 The integrity of directory data received in accordance with paragraph 2 and 2bis
 
-must be preserved; it may under no circumstances undergo changes in content.32
+must be preserved; it may under no circumstances undergo changes in content.34
 4bis Providers which have access to the data mentioned in paragraph 2bis may process
 
 this data only in order to provide a service for establishing communications. In
 particular, they shall not publish it, use it for advertising purposes or disclose it to
-third parties.33
+third parties.35
 5 OFCOM shall issue the technical and administrative regulations.
 
-29
-30
-31
-32
-33
-
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-
-15
-
-784.101.1
 Art. 32
-
-Telecommunications
 
 Interoperability
 
@@ -1037,7 +1049,30 @@ The provider must guarantee interconnection directly or indirectly. It shall com
 with the provisions concerning:
 a.
 
+31
+32
+33
+34
+35
+
 transparency of the basic offering (Art. 53 paras. 1, 2 and 4);
+
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+
+15
+
+784.101.1
+
+Telecommunications
 
 b.
 
@@ -1050,6 +1085,7 @@ interfaces (Art. 55 paras. 1-3).
 2 The procedure in the event of disputes concerning interoperability is based, mutatis
 
 mutandis, on Articles 70–74.
+
 3 ComCom shall decide on the conditions of interconnection according to the princi-
 
 ples which are customary in the market and in the sector.
@@ -1074,22 +1110,26 @@ Leased lines
 not available or are available only in part of the area despite sufficient demand,
 ComCom may require telecommunications service providers to provide such leased
 lines in their area. In so doing, it shall take account of the infrastructure already
-existing in the area in question and impose the obligation on the most suitable provider.34
+existing in the area in question and impose the obligation on the most suitable provider.36
+
 2 When a given area is not covered by a provider, ComCom shall impose the obligation on the most suitable provider with the nearest infrastructure.
 3 Providers obliged to provide leased lines shall keep separate accounts for them.
 
 The cost-accounting model shall be based upon the principles for access services.
+
 4 The tariffs and supply conditions must be notified to OFCOM, which may publish
 
 them.
+
 5 OFCOM shall issue the technical regulations concerning the interfaces and the
 
 quality of the services.
-34
+
+36
 
 16
 
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821).
 
 Telecommunications Services. Ordinance
@@ -1098,7 +1138,7 @@ Chapter 5
 
 Value-Added Services
 
-Art. 3535
+Art. 3537
 
 Exceptions
 
@@ -1120,45 +1160,45 @@ Identifiability of value-added services
 2 For the provision of value-added services via addressing resources of the E.164
 
 numbering plan, only individually allocated numbers in accordance with Articles
-24b–24i of the Ordinance of 6 October 199736 on Addressing Resources in the
+24b–24i of the Ordinance of 6 October 199738 on Addressing Resources in the
 Telecommunications Sector (TSRO) and short numbers in accordance with Articles
-29–32 and 54 TSRO shall be used.37
+29–32 and 54 TSRO shall be used.39
 3 For the provision of value-added services via SMS or MMS, only short numbers in
 
 accordance with Articles 15a–15f TSRO shall be used.
 3bis Holders of numbers under paragraphs 2 and 3 are also deemed to be providers of
 
-value-added services even if they do not offer the services themselves.38
+value-added services even if they do not offer the services themselves.40
 4Value-added services which are offered neither via addressing resources of the
 
 E.164 numbering plan nor via SMS or MMS must be clearly and explicitly declared
 as value-added services.
 5Value-added services with erotic or pornographic content must belong to a separate
-
 category clearly identifiable for customers.
-Art. 3739
+
+Art. 3741
 
 Obligation regarding headquarters or branch office
 
 Providers of value-added services must operate their services from a headquarters or
 a branch office in a state contracting to the Lugano Convention of 30 October
-200740.
+200742.
 
-35
-36
 37
 38
 39
 40
+41
+42
 
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
 SR 784.104
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
-Inserted by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
 SR 0.275.12
 
@@ -1201,6 +1241,7 @@ made subject to only a small charge.
 3 A clear indication must be given on the bill as to how the identity and address of
 
 the value-added service provider may be determined.
+
 4 If a customer disputes a bill for value-added services, the provider of telecommu-
 
 nications services may not bar the connection or cancel the contract before the
@@ -1208,20 +1249,17 @@ dispute is resolved. This applies even if the value-added service is not provide
 telecommunications service but is merely offered via the latter. However, the provider of telecommunications services may bar access to value-added services.
 Art. 39
 
-Price ceilings for value-added services in general41
+Price ceilings for value-added services in general43
 
 1 In
 
 the case of value-added services, basic or fixed charges shall not exceed
 100 francs.
-
 2 In
 
 the case of value-added services, the price per minute shall never exceed
 10 francs.
-
 3 In the case of value-added services which are based on registration by the customer
-
 and which may activate a multiplicity of individual items of information, neither the
 charge per individual item of information nor the sum of the charges for the individual items of information transferred by the provider within one minute shall exceed
 5 francs.
@@ -1230,16 +1268,16 @@ charge per individual item of information nor the sum of the charges for the ind
 charges and time-dependent charges) per call or per registration shall not exceed
 400 francs.
 
-41
+43
 
 18
 
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
 
 Telecommunications Services. Ordinance
 
-Art. 39a42
+Art. 39a44
 
 784.101.1
 
@@ -1251,59 +1289,64 @@ Maximum prices for value-added services of type 084x, 0878,
 may only charge their customers a time-dependent price of a maximum of 7.5 cents
 per minute (excluding value added tax). Calls are charged on a per second basis. The
 final amount may be rounded up to the next 10 cents.
+
 2 Telecommunications service providers may not charge their customers for calls to
 
 numbers of type 0800 and 00800.
-Art. 39b43
+Art. 39b45
 
 Price transparency in the case of value-added services
 
 1 For calls to numbers of type 090x and to short numbers under Articles 29–32 and
 
-54 TSRO44, telecommunications service providers may only charge their customers
+54 TSRO46, telecommunications service providers may only charge their customers
 the price agreed between the holder of the number and the provider operating the
 number for a call to the number and which is disclosed in accordance with Article
-11a and 13a PIO45.
+11a and 13a PIO47.
 2 No surcharges may be added to prices regulated in paragraph 1 and Article 39a for
 
 calls to numbers of type 0800, 00800, 084x, 0878, 090x and short numbers under
-Articles 29–32 and 54 TSRO. Only the surcharge for using a public pay telephone is
-permitted (Art. 22 para. 1 let. c and 2).
+Articles 29–32 and 54 TSRO.48
 Art. 40
 
 Barring of access to value-added services
 
 1 Telecommunications service providers shall enable their customers to bar outgoing
 
-calls to all type 090x numbers or only to the type 0906 numbers numbers reserved
-for erotic or pornographic content.46
+calls to all type 090x numbers or only to the type 0906 numbers reserved for erotic
+or pornographic content.49
+
 2 Telecommunications service providers who offer access to short numbers for SMS
 
-and MMS services (Art. 15a-15f TSRO47) shall enable their customers to bar access
-to all SMS and MMS services or only to services with erotic or pornographic content. Reception of the corresponding SMS and MMS services must also be barred.48
+and MMS services (Art. 15a-15f TSRO50) shall enable their customers to bar access
+to all SMS and MMS services or only to services with erotic or pornographic content. Reception of the corresponding SMS and MMS services must also be barred.51
 3 Telecommunications service providers shall enable their customers to bar outgoing
-
 calls to all value-added services in accordance with Article 35 paragraph 2 or only to
 those with erotic or pornographic content.
+4 Customers must be able to activate and deactivate these call bars at any time,
 
-42
-43
+simply and free of charge. This does not apply to customers in accordance with
+Article 38 paragraph 4 third sentence and in accordance with Article 41.
 44
 45
 46
 47
 48
+49
+50
+51
 
-Inserted by No I of the Ordinance of 5 Nov. 2014, in force since 1 July 2015
+Inserted by No I of the O of 5 Nov. 2014, in force since 1 July 2015
 (AS 2014 4161).
-Inserted by No I of the Ordinance of 5 Nov. 2014, in force since 1 July 2015
+Inserted by No I of the O of 5 Nov. 2014, in force since 1 July 2015
 (AS 2014 4161).
 SR 784.104
 SR 942.211
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
 SR 784.104
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
 
 19
@@ -1312,14 +1355,10 @@ Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
 
 Telecommunications
 
-4 Customers must be able to activate and deactivate these call bars at any time,
-
-simply and free of charge. This does not apply to customers in accordance with
-Article 38 paragraph 4 third sentence and in accordance with Article 41.
 5 Telecommunications service providers in accordance with paragraphs 1, 2 and 3
-
 shall inform their customers of these call barring options on conclusion of the contract and thereafter at least once a year.
-Art. 4149
+
+Art. 4152
 
 Protection of minors
 
@@ -1340,9 +1379,8 @@ value-added services with erotic or pornographic content which are offered
 neither via E.164 numbering plan addressing resources nor via SMS or
 MMS.
 
-2 To determine whether it is appropriate to bar access, providers of mobile telecom-
+2 To determine whether it is appropriate to bar access, providers of mobile telecommunications services shall:
 
-munications services shall:
 a.
 
 record the age of the principal user, if he or she is less than 16 years of age,
@@ -1364,9 +1402,10 @@ Establishment
 1 OFCOM shall establish a dispute resolution service or commission a third party
 
 (the Agent) to establish one within 15 months of the entry into force of these provisions.
+
 2 It may transfer the task of dispute resolution if the Agent:
 
-49
+52
 
 20
 
@@ -1382,23 +1421,23 @@ term;
 c.
 
 undertakes to perform its duty independently, objectively, transparently and
-efficiently, and in particular ensures that the persons entrusted with the resoAmended by No I of the Ordinance of 9 Dec. 2011, in force since 1 March 2012
+efficiently, and in particular ensures that the persons entrusted with the resolution of disputes are in possession of the necessary professional qualifications;
+
+Amended by No I of the O of 9 Dec. 2011, in force since 1 March 2012
 (AS 2012 367).
 
 Telecommunications Services. Ordinance
 
-784.101.1
-
-lution of disputes are in possession of the necessary professional qualifications;
 d.
+
+784.101.1
 
 guarantees the transparency of its activity to OFCOM and the public and in
 particular undertakes to publish an annual report on its activities.
 
 3 OFCOM appoints the Agent for a limited term. It may carry out a public invitation
-
 to tender which is not subject to Articles 32 ff. of the Ordinance of 11 December
-199550 on Public Procurement.
+199553 on Public Procurement.
 4 The transfer takes place in the form of a contract under administrative law.
 5 OFCOM approves the appointment of the natural person responsible for the dis-
 
@@ -1410,6 +1449,7 @@ Mission
 1 The dispute resolution service is responsible for disputes in civil law between
 
 customers and their providers of telecommunications or value-added services.
+
 2 It shall fulfil its dispute resolution mission independently, objectively, transparent-
 
 ly and efficiently. It is not subject to any general or particular instruction regarding
@@ -1429,6 +1469,7 @@ Principles of the procedure
 1 The dispute resolution service must be fair, expeditious and affordable for custom-
 
 ers.
+
 2 An application for resolution of a dispute is permitted only if:
 
 a.
@@ -1452,11 +1493,14 @@ no court or arbitration court is dealing with the matter.
 3 The dispute resolution procedure is carried out in one of the Confederation’s
 
 official languages, at the choice of the customer.
+
 4 The dispute resolution service may take all necessary measures to resolve the
 
-dispute which it is called upon to deal with. It shall make an appropriate proposal to
+dispute that it is called upon to deal with. It shall make an appropriate proposal to
 resolve the dispute when the parties cannot agree on a solution by negotiation. It
-50
+shall produce a report on the conduct of the resolution procedure, which is issued to
+the parties on request.
+53
 
 SR 172.056.11
 
@@ -1466,8 +1510,6 @@ SR 172.056.11
 
 Telecommunications
 
-shall produce a report on the conduct of the resolution procedure which is issued to
-the parties on request.
 5 The dispute resolution procedure ends with the withdrawal of the application,
 
 agreement between the parties, the resolution proposal or the rejection of the application as clearly abusive.
@@ -1485,21 +1527,22 @@ Art. 47
 
 Providers’ obligations
 
-1 Any provider of telecommunications or value-added services which is involved in
+1 Any provider of telecommunications or value-added services that is involved in a
 
-a dispute resolution application must take part in the dispute resolution procedure. It
+dispute resolution application must take part in the dispute resolution procedure. It
 shall comply with the dispute resolution service’s requests for information.
 2 Providers of telecommunications or value-added services shall on request provide
 
 the dispute resolution service with the telecommunications traffic data necessary for
 resolution of the dispute and the other personal data of their customers provided they
 hold such data.
+
 3 Providers
 
 of telecommunications services shall inform their customers of the
 existence of the dispute resolution service on every bill. For customers with a connection with prepayment for services, they shall do this each time the user account is
 charged. Each time information is provided it shall be pointed out that the dispute
-resolution service is also competent for disputes in the area of value-added services.51
+resolution service is also competent for disputes in the area of value-added services.54
 
 Art. 48
 
@@ -1509,41 +1552,42 @@ Data protection
 
 dispute if this is necessary to fulfil its mission and to receive the payment for which
 the parties are responsible. It may conserve this data for a maximum of five years
-after the conclusion of a dispute resolution procedure.52
+after the conclusion of a dispute resolution procedure.55
+
 2 Persons performing a task for the dispute resolution service are bound by official
-
-secrecy in accordance with Article 320 of the Criminal Code53.54
+secrecy in accordance with Article 320 of the Criminal Code56.57
 3 The dispute resolution service may request OFCOM to provide it with personal
+information that is necessary for the resolution of disputes. In particular, it may
+request information concerning administrative or criminal prosecutions and penalties
+against a provider of telecommunications or value-added services.
 
-information which is necessary for the resolution of disputes. In particular, it may
-51
-52
-53
 54
+55
+56
+57
 
 22
 
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821).
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821).
 SR 311.0
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
 (AS 2014 4161).
 
 Telecommunications Services. Ordinance
 
 784.101.1
 
-request information concerning administrative or criminal prosecutions and penalties
-against a provider of telecommunications or value-added services.
 4 The dispute resolution service may publish its resolution proposals in full or in part
 
-on the internet, without making reference to the identity of the parties. It shall publish a summary of its most important proposals.
+on the internet, without referring to the identity of the parties. It shall publish a
+summary of its most important proposals.
 5 It must communicate free of charge the personal data which it has available at the
 
 time of cessation of its dispute resolution activity to a new appointee or to
-OFCOM.55
+OFCOM.58
 Art. 49
 
 Finance
@@ -1551,13 +1595,16 @@ Finance
 1 DETEC or the Agent shall set the fees for the procedure and the other sources of
 
 revenue to finance the dispute resolution service.
+
 2 The procedural fee demanded of customers must be low, except in the case of
 
-dispute resolution procedures which are clearly initiated in an abuse of the process.
+dispute resolution procedures that are clearly initiated in an abuse of the process.
+
 3 Providers of telecommunications or value-added services shall pay a fee for each
 
 procedure in which they are involved or should be involved. The dispute resolution
-service may waive a fee in the case of dispute resolution procedures which a customer has clearly initiated in an abuse of the process.
+service may waive a fee in the case of dispute resolution procedures that a customer
+has clearly initiated in an abuse of the process.
 4 The dispute resolution service may impose the procedural fees on the parties by
 
 way of an administrative decision.
@@ -1575,8 +1622,6 @@ conduct an examination. The Agent must provide all useful information. If it is
 established on the basis of the examination that the Agent is not fulfilling or is no
 longer fulfilling its obligations, it shall bear the costs of the examination.
 3 If OFCOM establishes that the Agent is not fulfilling its obligations, it may:
-
-55
 
 a.
 
@@ -1597,7 +1642,13 @@ d.
 restrict, suspend or cancel the contract under administrative law without
 compensation.
 
-Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
+4 OFCOM shall cancel the contract without compensation if the Agent has ceased its
+
+activity or is bankrupt.
+
+58
+
+Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5821).
 
 23
@@ -1606,9 +1657,6 @@ Inserted by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
 
 Telecommunications
 
-4 OFCOM shall cancel the contract without compensation if the Agent has ceased its
-
-activity or is bankrupt.
 5 It may cancel the contract without compensation if the actual or legal conditions
 
 have changed and the cancellation is necessary to safeguard predominant public
@@ -1632,21 +1680,20 @@ Non-discrimination
 1 The dominant provider shall allow other providers access to the facilities, services
 
 and the corresponding information without discrimination.
-2 Other providers must not be treated less favourably than business units, subsidiar-
-
-ies or other partners of the dominant provider.56
+2 Other providers must not be treated less favourably than business units, subsidiaries or other partners of the dominant provider.59
 2bis The difference between the access prices offered by the dominant provider and
 
-its end customer prices must allow a comparable, efficient provider to achieve costcovering revenues.57
-3 The dominant provider may provide only the technical reserves which are neces-
+its end customer prices must allow a comparable, efficient provider to achieve costcovering revenues.60
+3 The dominant provider may provide only the technical reserves that are necessary
 
-sary for current operation, maintenance and replacement of its own installations. On
+for current operation, maintenance and replacement of its own installations. On
 request it must allow other providers to inspect its installations and where applicable
 justify in writing why the capacities are not sufficient.
-4 It shall process the orders of other providers immediately in the order in which
 
+4 It shall process the orders of other providers immediately in the order in which
 they are received. It may reject an order if there are well-founded doubts that it
-corresponds to the actual requirements of the other provider.58
+corresponds to the actual requirements of the other provider.61
+
 Art. 53
 
 Transparency
@@ -1654,42 +1701,45 @@ Transparency
 1 The dominant provider shall publish an updated reference offer for access to its
 
 facilities and services at least once a year. It shall present the derivation of the individual prices in a summarised and comprehensible form.
-56
-57
-58
+
+2 It must give notice of changes in the reference offer at least three months in ad-
+
+vance.
+
+59
+60
+61
 
 24
 
-Amended by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
+Amended by No I of the O of 14 March 2014, in force since 1 July 2014
 (AS 2014 729).
-Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
+Inserted by No I of the O of 14 March 2014, in force since 1 July 2014
 (AS 2014 729).
-Amended by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
+Amended by No I of the O of 14 March 2014, in force since 1 July 2014
 (AS 2014 729).
 
 Telecommunications Services. Ordinance
 
 784.101.1
 
-2 It must give notice of changes in the reference offer at least three months in ad-
-
-vance.
 3 It provides other providers with up-to-date online information as required for the
 
 individual forms of access and their co-location and enables online standardised
 ordering, processing, operation and cancellation of the individual access and colocation services.
 4 If the dominant provider makes technical or operational changes to the access and
 
-co-location services after the order which are disadvantageous to the other provider,
-it shall give adequate notice of these. If the changes involve substantial costs to the
+co-location services after the order that are disadvantageous to the other provider, it
+shall give adequate notice of these. If the changes involve substantial costs to the
 provider concerned, the period of notice shall be at least 24 months. Changes may be
 made at any time with the agreement of the other provider.
+
 5 The dominant provider regularly publishes statistics on the access and co-location
 
 services it provides, with the relevant details of demand, actual availability and
 delivery periods. If services are comparable, it compares the details relating to its
 own customers with those for other providers.
-Art. 5459
+Art. 5462
 
 Cost-oriented pricing: Principle
 
@@ -1722,7 +1772,7 @@ A return, at the rate customary in the sector, on the capital used for investmen
 
 3 Access services must be charged and billed separately from other services.
 
-Art. 54a60
+Art. 54a63
 
 Cost-oriented pricing: Valuation of cable ducts
 
@@ -1730,12 +1780,16 @@ Cost-oriented pricing: Valuation of cable ducts
 
 dominant provider for maintaining and modifying the cable ducts.
 
-59
-60
+2 The depreciation costs correspond to the average of the investments in the cable
 
-Amended by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
+duct infrastructure that have been made and that are planned over an appropriate
+
+62
+63
+
+Amended by No I of the O of 14 March 2014, in force since 1 July 2014
 (AS 2014 729).
-Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
+Inserted by No I of the O of 14 March 2014, in force since 1 July 2014
 (AS 2014 729).
 
 25
@@ -1744,14 +1798,12 @@ Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
 
 Telecommunications
 
-2 The depreciation costs correspond to the average of the investments in the cable
-
-duct infrastructure that have been made and that are planned over an appropriate
 number of years (the infrastructure maintenance and modification ratio). They are
 expressed for one calendar year.
 3 The dominant provider's capital cost rate is used to calculate the imputed interest
 
 on the capital invested.
+
 4 The invested capital is the average capital employed; this is calculated according to
 
 the following rules:
@@ -1767,10 +1819,10 @@ b.
 
 In the following years, the average capital employed is calculated by indexing the previous year value using a averaged production cost index for the
 categories of utility line and surfacing construction work in a ratio of 7:3;
-this value is then reduced by the the infrastructure maintenance and modification ratio and increased by the investments made by the dominant provider
+this value is then reduced by the infrastructure maintenance and modification ratio and increased by the investments made by the dominant provider
 in the previous year.
 
-Art. 54b61
+Art. 54b64
 
 Cost-oriented pricing: lower price limit
 
@@ -1781,7 +1833,7 @@ Articles 54 and 54a.
 
 the short-term additional costs of network components used, the short-term additional costs incurred solely due to access services, and the joint and common costs (short
 run incremental costs plus, SRIC+).
-Art. 54c62
+Art. 54c65
 
 Cost-oriented pricing: price-related discrimination
 
@@ -1790,28 +1842,30 @@ accordance with Article 52 paragraph 2bis, the relevant access prices shall be c
 customer services provided on the basis of the form of access concerned by the
 downstream costs of providing these services and thereafter breaking the results
 down into a single unit (retail minus).
-
-61
-62
-
-26
-
-Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
-(AS 2014 729).
-Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
-(AS 2014 729).
-
-Telecommunications Services. Ordinance
-
-Art. 5563
-
-784.101.1
+Art. 5566
 
 Interfaces
 
 1 OFCOM shall publish a list of recommended interfaces for access and their tech-
 
 nical specifications. Internationally harmonised interfaces shall be given priority.
+64
+65
+66
+
+26
+
+Inserted by No I of the O of 14 March 2014, in force since 1 July 2014
+(AS 2014 729).
+Inserted by No I of the O of 14 March 2014, in force since 1 July 2014
+(AS 2014 729).
+Amended by No I of the O of 14 March 2014, in force since 1 July 2014
+(AS 2014 729).
+
+Telecommunications Services. Ordinance
+
+784.101.1
+
 2 Other providers may demand from the dominant provider the interfaces recom-
 
 mended by OFCOM or the interfaces that the dominant provider uses for its own
@@ -1864,9 +1918,9 @@ to acquire access services for third-party providers.
 3 The offering shall consist at least of use of the site without constructional separa-
 
 tion.
-4 Other providers shall immediately release co-location areas which have not been
+4 Other providers shall immediately release co-location areas that have not been used
 
-used for at least three months in the event of a shortage of space.
+for at least three months in the event of a shortage of space.
 Art. 57
 
 Co-location in the case of a shortage of space
@@ -1879,22 +1933,17 @@ dominant provider shall provide additional space at its location.
 which are reasonable for the dominant provider, the latter shall operate the other
 provider’s installations under the same technical and operational conditions as it
 operates its own installations, or it shall tolerate the other provider putting in and
-63
+operating installations in premises adjacent to the site or nearby, and enable it to
+connect these installations to the dominant provider’s network.
+3 The other provider shall decide which of the variants in accordance with para-
 
-Amended by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
-(AS 2014 729).
+graph 2 is chosen, within the framework of technical feasibility.
 
 27
 
 784.101.1
 
 Telecommunications
-
-operating installations in premises adjacent to the site or nearby, and enable it to
-connect these installations to the dominant provider’s network.
-3 The other provider shall decide which of the variants in accordance with para-
-
-graph 2 is chosen, within the framework of technical feasibility.
 
 Section 2
 
@@ -1928,6 +1977,7 @@ the specifications of network compatibility.
 
 spond to the state of the art for network compatibility. It shall provide the available
 spectrum in the copper-based access network in a technology-neutral and nondiscriminatory manner, taking account of interference-free operation.
+
 3 If the calculation of the replacement costs of modern equivalent assets under
 
 Article 54 paragraph 2 letter a relates to new technology no longer based on the
@@ -1951,26 +2001,26 @@ is the value of the assets based on the twisted metallic pair and the denominato
 
 d.
 
-The replacement costs are calculated by multiplying the quotient by the replacement costs of the modern equivalent assets.64
+The replacement costs are calculated by multiplying the quotient by the replacement costs of the modern equivalent assets.67
 
 4 In the case of access to a partial section, the dominant provider may keep free the
-
 reserve space in its local distribution cabinets which it needs to meet its expected
-64
+customers’ demand in the near future for services provided via the local distribution
+cabinets. On request, it shall disclose the expected demand and the reserve space and
+provide justification for these.
+
+67
 
 28
 
-Amended by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
+Amended by No I of the O of 14 March 2014, in force since 1 July 2014
 (AS 2014 729).
 
 Telecommunications Services. Ordinance
 
-784.101.1
-
-customers’ demand in the near future for services provided via the local distribution
-cabinets. On request, it shall disclose the expected demand and the reserve space and
-provide justification for these.
 Art. 59
+
+784.101.1
 
 Fast bitstream access
 
@@ -1998,10 +2048,11 @@ the specifications of network compatibility.
 
 customer uses its voice telephony service. It may not shut down bitstream access if
 the customer cancels only its voice telephony service.
-3 The period of four years provided for in Article 11 paragraph 1 letter b TCA begins
 
-at the time of effective availability of a national offering which complies with the
-legal requirements.
+3 The period of four years provided for in Article 11 paragraph 1 letter b TCA begins
+at the time of effective availability of a national offering that complies with the legal
+requirements.
+
 Art. 60
 
 Rebilling of the connection
@@ -2038,12 +2089,7 @@ the description of all standard interconnection points and the access conditions
 joining link itself and for the case in which it wishes to leave this to the
 dominant provider;
 
-29
-
-784.101.1
 b.
-
-Telecommunications
 
 the specifications of the interconnection interfaces used and the signalling
 protocols.
@@ -2054,6 +2100,11 @@ following interconnection services:
 a.
 
 originating, terminating and transit of calls;
+29
+
+784.101.1
+
+Telecommunications
 
 b.
 
@@ -2071,7 +2122,8 @@ the physical connection between the telecommunication installations of different
 3 In addition to minute and call-based access prices, the dominant provider shall
 
 offer capacity-based access prices (capacity based charges) based on the maximum
-bandwidth used by the interconnection partner.65
+bandwidth used by the interconnection partner.68
+
 4 If the calculation of the replacement costs of modern equivalent assets in accord-
 
 ance with Article 54 paragraph 2 letter a is based on new technology that is significantly different from the previously used technology, the following applies:
@@ -2089,7 +2141,7 @@ the new assets.
 c.
 
 In the following years, the costs in accordance with Article 54 paragraph 2
-shall be based in their entirety on the new assets.66
+shall be based in their entirety on the new assets.69
 
 Art. 62
 
@@ -2114,19 +2166,10 @@ the specifications of the interfaces.
 
 ance with Article 54 paragraph 2 letter a is based on new technology that is significantly different from the previously used technology, the following applies:
 
-65
-66
+68
+69
 
 30
-
-Amended by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
-(AS 2014 729).
-Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
-(AS 2014 729).
-
-Telecommunications Services. Ordinance
-
-784.101.1
 
 a.
 
@@ -2142,9 +2185,17 @@ the new assets.
 c.
 
 In the following years, the costs in accordance with Article 54 paragraph 2
-shall be based in their entirety on the new assets.67
+shall be based in their entirety on the new assets.70
+Amended by No I of the O of 14 March 2014, in force since 1 July 2014
+(AS 2014 729).
+Inserted by No I of the O of 14 March 2014, in force since 1 July 2014
+(AS 2014 729).
+
+Telecommunications Services. Ordinance
 
 Art. 63
+
+784.101.1
 
 Access to cable ducts
 
@@ -2208,18 +2259,6 @@ Confidentiality of the information
 
 concerning the access negotiations is confidential. It may not be
 provided to other business units, subsidiaries, partners or third parties.
-
-67
-
-Inserted by No I of the Ordinance of 14 March 2014, in force since 1 July 2014
-(AS 2014 729).
-
-31
-
-784.101.1
-
-Telecommunications
-
 2 Information concerning customers which a provider obtains in connection with the
 
 processing of an access relationship may be used only within the framework of the
@@ -2229,6 +2268,8 @@ access and for billing purposes.
 chosen a provider for national and international calls, has cancelled such a choice or
 has ported the telephone number to another provider, if:
 a.
+
+70
 
 this information is similarly available to all the providers concerned;
 
@@ -2240,6 +2281,15 @@ c.
 
 the customer has consented to the use of this information.
 
+Inserted by No I of the O of 14 March 2014, in force since 1 July 2014
+(AS 2014 729).
+
+31
+
+784.101.1
+
+Telecommunications
+
 4 Confidentiality in accordance with paragraphs 1 and 2 does not apply in respect of
 
 ComCom and OFCOM.
@@ -2250,6 +2300,7 @@ Notification of the initiation of negotiations
 1 A provider wishing to conclude an access arrangement may notify OFCOM in
 
 writing of the opening or resumption of negotiations, for purposes of proof.
+
 2 In the case of changes to the agreement, the assumption that the negotiations began
 
 with the making of the corresponding offer applies.
@@ -2260,6 +2311,7 @@ Obligation to notify
 1 Access agreements shall be delivered to OFCOM within 2 weeks from the signing
 
 thereof. The same rule shall apply if the agreement is amended or terminated.
+
 2 Any clause containing commercial secrets may be concealed for an inspection by
 
 third parties provided that it is summarised elsewhere. If the summary is incomplete,
@@ -2280,8 +2332,6 @@ Application for a decision concerning access
 
 1 An application for a decision concerning access must include:
 
-32
-
 a.
 
 the requests;
@@ -2290,17 +2340,32 @@ b.
 
 the main facts;
 
+c.71
+
+the form provided by OFCOM, if the application is justified by the dominant
+position of the opponent of the application and the latter disputes the dominant position.
+
+d.72 …
+2 …73
+3 OFCOM shall conduct the examination. If it deems the application to be incomplete or unclear, it shall allow the applicant a brief period to make an improvement.
+
+71
+72
+73
+
+32
+
+Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 5821).
+Repealed by No I of the O of 4 Nov. 2009, with effect from 1 Jan. 2010
+(AS 2009 5821).
+Repealed by No I of the O of 4 Nov. 2009, with effect from 1 Jan. 2010
+(AS 2009 5821).
+
 Telecommunications Services. Ordinance
 
 784.101.1
 
-c.68 the form provided by OFCOM, if the application is justified by the dominant
-position of the opponent of the application and the latter disputes the dominant position.
-d.69 …
-2 …70
-3 OFCOM shall conduct the examination. If it deems the application to be incom-
-
-plete or unclear, it shall allow the applicant a brief period to make an improvement.
 It shall inform the applicant that it will make a proposal to ComCom not to assess
 the application if the deficiency is not rectified within this period.
 Art. 71
@@ -2329,7 +2394,6 @@ Access decision
 
 a decision.
 2 ComCom decides on the access conditions according to the principles which are
-
 customary in the market and in the sector.
 3 If
 
@@ -2337,23 +2401,6 @@ the dominant provider cannot provide evidence of compliance with costorientation
 the sector. It may also decide prices on the basis of its own pricing and costing
 models or other appropriate methods, in particular if no suitable comparable values
 are available.
-
-68
-69
-70
-
-Amended by No I of the Ordinance of 4 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 5821).
-Repealed by No I of the Ordinance of 4 Nov. 2009, with effect from 1 Jan. 2010
-(AS 2009 5821).
-Repealed by No I of the Ordinance of 4 Nov. 2009, with effect from 1 Jan. 2010
-(AS 2009 5821).
-
-33
-
-784.101.1
-
-Telecommunications
 
 Chapter 8
 
@@ -2370,12 +2417,17 @@ project with another, provided that the project can be completed within three mo
 and that such temporary co-ordination does not excessively impede the intended use
 of the land in question.
 2 Owners may require the provider to obtain information from other enterprises
-
 concerning the projects they are planning on a plot of land in public use. They shall
 advise the provider of the enterprises from which it must request such information.
 The provider may also request such information from other enterprises. The latter
 are obliged to reply within four weeks.
+
+33
+
+784.101.1
 Art. 76
+
+Telecommunications
 
 Relocation of lines and public pay telephones
 
@@ -2385,9 +2437,10 @@ vider in writing of any relocation of lines or public pay telephones, stating th
 the costs and the bearing of the costs. If no agreement is reached on the type and
 manner of the relocation, the owner shall order the relocation, taking account of the
 information from the provider.
-2 The costs of the relocation are generally borne by the provider. Owners of land in
 
+2 The costs of the relocation are generally borne by the provider. Owners of land in
 public use must, however, contribute appropriately, provided:
+
 a.
 
 the current position of the line or public pay telephone corresponds to their
@@ -2416,17 +2469,11 @@ Land owned by railway undertakings
 1 Article 35 TCA applies by analogy to lines which cross land owned by railway
 
 undertakings by the most direct possible route.
+
 2 The telecommunications service provider shall be liable for costs caused to the
 
 railway undertaking by the construction or maintenance of the lines.
-
-34
-
-Telecommunications Services. Ordinance
-
 Art. 78
-
-784.101.1
 
 Utilisation of roads
 
@@ -2439,9 +2486,11 @@ road.
 may request that their free infrastructures be used, for appropriate compensation.
 The compensation shall not be more than the provider’s estimated costs for laying its
 own lines.
+
 3 Differing agreements between the parties involved concerning the use of land are
 
 reserved.
+
 4 Article 76 paragraph 2 letter a is not applicable to roads, with the exception of
 
 access roads.
@@ -2451,17 +2500,22 @@ Joint use
 
 Appropriate compensation for the joint use of installations of other providers shall
 be the corresponding proportion of the total costs.
+34
+
+Telecommunications Services. Ordinance
+
+784.101.1
 
 Chapter 9
 
 Telecommunications Confidentiality and Data Protection
 
-Art. 8071
+Art. 8074
 
 Processing traffic and billing data
 
 Telecommunications service providers may process the personal data of their customers in so far and for as long as this is necessary for establishing communications,
-fulfilling their obligations under Federal Act of 6 October 200072 on the Surveillance of Post and Telecommunications, and for obtaining due payment for their
+fulfilling their obligations under Federal Act of 6 October 200075 on the Surveillance of Post and Telecommunications, and for obtaining due payment for their
 services.
 Art. 81
 
@@ -2471,31 +2525,17 @@ Communication of traffic and billing data
 
 telecommunications service provider to supply them with all the information used
 for billing. Where numbers of the calling connections are provided for this purpose,
-the last four digits of the numbers are not supplied.73
+the last four digits of the numbers are not supplied.76
 2 Data concerning calls to the 147 number may not be communicated.
 3 In the case of connections with prepayment for services, the data must be commu-
 
 nicated on request within one month of charging of the fee.
+
 4 If customers dispute the bill for a value-added service or do not pay it on time, the
 
 telecommunications service provider may communicate to the value-added services
-71
-72
-73
-
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-SR 780.1
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-
-35
-
-784.101.1
-
-Telecommunications
-
-provider concerned the available personal data of these customers which is necessary to enforce the claim.
+provider concerned the available personal data of these customers that is necessary
+to enforce the claim.
 Art. 82
 
 Communication of data to identify nuisance calls and unfair mass
@@ -2516,13 +2556,30 @@ sent.
 
 2 If the data cannot be provided retrospectively and a continuation of the nuisance
 
-calls or unfair mass advertising is probable, the provider must assemble the necessary data and communicate the data which may be requested to customers.
+calls or unfair mass advertising is probable, the provider must assemble the necessary data and communicate the data that may be requested to customers.
+
 3 If nuisance calls are made or unfair mass advertising is sent from connections of
 
-customers of another telecommunications service provider, the latter must communicate the data to the telecommunications service provider of the customers
+customers of another telecommunications service provider, the latter must com74
+75
+76
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+SR 780.1
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+
+35
+
+784.101.1
+
+Telecommunications
+
+municate the data to the telecommunications service provider of the customers
 making the request. Only providers involved in the transfer are required to disclose
 to the provider for the customers making the request the identity of the provider
-from which they received the nuisance calls or the unfair mass advertising.74
+from which they received the nuisance calls or the unfair mass advertising.77
 Art. 83
 
 Unfair mass advertising
@@ -2531,6 +2588,7 @@ Unfair mass advertising
 
 unfair mass advertising, as far as the state of the art permits.
 2 They may suppress unfair mass advertising.
+
 3 If a provider is aware that one of its customers is sending or forwarding unfair
 
 mass advertising via its telecommunication network, it must immediately bar the
@@ -2541,23 +2599,11 @@ originates from its telecommunication network or which is forwarded via its tele
 5 OFCOM may issue technical and administrative regulations concerning the protec-
 
 tion of customers from receiving unfair mass advertising.
+
 6 In the case of violations of Article 3 letter o of the Unfair Competition Act of
 
-19 December 198675 or corresponding foreign regulations, the competent federal
+19 December 198678 or corresponding foreign regulations, the competent federal
 office may obtain the information and request documents from providers as required
-74
-75
-
-36
-
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-SR 241
-
-Telecommunications Services. Ordinance
-
-784.101.1
-
 in order to exercise its right to file an action and to provide administrative assistance
 in accordance with the above-mentioned Act.
 Art. 84
@@ -2568,8 +2614,10 @@ Calling line identification
 
 technically feasible with justifiable outlay, telecommunications service
 providers must offer their customers a simple and free-of-charge facility for concealing – for individual calls or permanently – the indication of their number that appears on the called person’s equipment.
-2 They must expressly draw their customers’ attention to this facility when the
 
+2 They
+
+must expressly draw their customers’ attention to this facility when the
 subscription contract is concluded.
 3 They must in all cases guarantee identification of the calling line for calls for
 
@@ -2578,7 +2626,20 @@ Article 90 paragraph 4 and for calls to the transcription service for the hearin
 impaired in accordance with Article 15 paragraph 1 letter f. Other than in the case of
 calls to their own fault service, no other customer shall be provided with an indication of the number of a caller who has requested suppression of the calling line
 identification.
+77
+78
+
+36
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+SR 241
+
+Telecommunications Services. Ordinance
+
 Art. 85
+
+784.101.1
 
 Called line identification
 
@@ -2587,8 +2648,9 @@ Called line identification
 technically feasible with justifiable outlay, telecommunications service
 providers shall offer their customers a facility for concealing the indication of their
 number on the equipment of the caller.
-2 They must expressly draw their customers’ attention to this facility when the
+2 They
 
+must expressly draw their customers’ attention to this facility when the
 subscription contract is concluded.
 Art. 86
 
@@ -2614,14 +2676,7 @@ Directories
 
 they do not wish to receive advertising communications from third parties and that
 their particulars may not be communicated for direct canvassing.
-
-37
-
-784.101.1
-
-Telecommunications
-
-2 and 3 …76
+2 and 3 …79
 4 Suppliers of online directories shall adopt the appropriate technical and organisa-
 
 tional measures to prevent the contents of an entry or part of the directory from
@@ -2631,7 +2686,20 @@ Art. 89
 Data protection legislation
 
 Provided this Ordinance does not contain any special regulations, the Federal Act of
-19 June 199277 on Data Protection applies.
+19 June 199280 on Data Protection applies.
+
+79
+80
+
+Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015
+(AS 2014 4161).
+SR 235.1
+
+37
+
+784.101.1
+
+Telecommunications
 
 Chapter 10 Vital National Interests
 Section 1
@@ -2666,21 +2734,16 @@ infrastructure can be operated from within the country and independently.
 3 If necessary, they must allow joint use of their premises and installations and allow
 
 exercises to be carried out provided normal operation of their services is not impaired thereby.
-4 On request by the bodies in accordance with Article 91, OFCOM shall determine
 
+4 On request by the bodies in accordance with Article 91, OFCOM shall determine
 the numbers for which caller location is to be guaranteed. For these numbers, the
 bodies receive access to the service described in Article 29 paragraph 2.
+
 Art. 91
 
 Authorised bodies
 
 The following bodies may make use of the services referred to in Article 90:
-
-76
-77
-
-38
-
 a.
 
 the armed forces, civil defence, national economic supply and the civil executive staffs;
@@ -2690,18 +2753,10 @@ b.
 the police, fire brigade and bodies charged by the communities with rescue
 missions and health services;
 
-Repealed by No I of the Ordinance of 5 Nov. 2014, with effect from 1 Jan. 2015
-(AS 2014 4161).
-SR 235.1
-
-Telecommunications Services. Ordinance
-
 c.
 
-784.101.1
-
 bodies which can be drawn on to provide assistance to the civil authorities as
-referred to in Article 67 of the Armed Forces Act of 3 February 199578.
+referred to in Article 67 of the Armed Forces Act of 3 February 199581.
 
 Art. 92
 
@@ -2709,11 +2764,22 @@ Providers
 
 1 In principle, the body responsible for preparing communications in extraordinary
 
-circumstances shall order on a contractual basis the services which they require from
+circumstances shall order on a contractual basis the services that they require from
 the telecommunications service provider of their choice.
-2 Following an unsuccessful invitation to tender, the body may ask OFCOM to
 
+2 Following an unsuccessful invitation to tender, the body may ask OFCOM to
 require a provider to provide the necessary services.
+
+81
+
+38
+
+SR 510.10
+
+Telecommunications Services. Ordinance
+
+784.101.1
+
 3 The Federal Council may require telecommunications service providers whose
 
 installations or services are of importance in extraordinary circumstances to prepare
@@ -2768,21 +2834,9 @@ Measures
 1 DETEC may order, provided the chosen technology allows, that civil telecommu-
 
 nications be restricted to only those customers with important duties to fulfil in
-
-78
-
-SR 510.10
-
-39
-
-784.101.1
-
-Telecommunications
-
 extraordinary circumstances. It may decree that the telecommunications traffic of
 these customers be prioritised over other civil telecommunications traffic.
 2 The priority treatment of customers with important duties to fulfil in extraordinary
-
 circumstances must not be adversely affected by prioritisations of other customers.
 If the implemented method of prioritisation permits, in extraordinary circumstances
 the National Emergency Operations Centre may restrict telecommunications in
@@ -2791,6 +2845,13 @@ inform OFCOM.
 3 Telecommunications service providers are authorised to restrict telecommunica-
 
 tions partially for no more than 36 hours if they find that their network is overloaded. They shall immediately inform OFCOM.
+
+39
+
+784.101.1
+
+Telecommunications
+
 4 OFCOM may issue technical and administrative regulations concerning the re-
 
 striction of civil telecommunications traffic in extraordinary circumstances.
@@ -2811,14 +2872,13 @@ Security and Availability
 
 Art. 96
 1 Telecommunications service providers must immediately inform OFCOM of faults
-
 in the operation of their networks which affect a relevant number of customers.
 2 OFCOM may issue the technical and administrative regulations concerning the
 
 handling of information security, the obligation to report faults in the operation of
 their networks and other measures which make a contribution to the security and
 availability of telecommunications infrastructures and services. It may declare
-internationally harmonised standards concerning security and availability of telecommunications infrastructures and services to be binding.79
+internationally harmonised standards concerning security and availability of telecommunications infrastructures and services to be binding.82
 
 Chapter 11 Official Telecommunications Statistics
 Art. 97
@@ -2828,32 +2888,38 @@ OFCOM’s powers
 1 OFCOM shall produce the official telecommunications statistics, in particular in
 
 order to perform the evaluation of the telecommunications legislation, to take the
-79
-
-40
-
-Amended by No I of the Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 4161).
-
-Telecommunications Services. Ordinance
-
-784.101.1
-
 necessary regulatory decisions and to ensure the implementation of the universal
 service.
+
 2 It shall ensure the collection and processing of the data as well as all statistical
 
 work within the framework of paragraph 1.
-3 Pursuant to the Ordinance of 30 June 199380 on the Conduct of Statistical Surveys
+
+3 Pursuant to the Ordinance of 30 June 199383 on the Conduct of Statistical Surveys
 
 by the Confederation, it shall co-ordinate its statistical work with the Federal Statistical Office and co-operate with that office.
+
+82
+83
+
+40
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015
+(AS 2014 4161).
+SR 431.011
+
+Telecommunications Services. Ordinance
+
 Art. 98
+
+784.101.1
 
 Data collected by OFCOM
 
 1 OFCOM shall collect the data required for production of the official telecommuni-
 
 cations statistics from the telecommunications service providers. It may also incorporate the data obtained through the implementation of telecommunications legislation or by other authorities implementing federal legislation.
+
 2 By means of an annual questionnaire, it shall collect data on the networks and
 
 services of the providers, in particular with regard to:
@@ -2879,9 +2945,6 @@ service numbers, type and extent of the infrastructure leased to third parties).
 3 It shall collect data by means of an annual questionnaire on the financial status of
 
 the providers, in particular with regard to:
-
-80
-
 a.
 
 the companies themselves (in particular name or company name, address
@@ -2909,13 +2972,6 @@ investment in intangible assets and financial assets;
 f.
 
 number of employees.
-SR 431.011
-
-41
-
-784.101.1
-
-Telecommunications
 
 4 Data may be collected by other means, in particular by means of one-time distrib-
 
@@ -2931,12 +2987,19 @@ charge.
 2 They must in particular complete OFCOM’s questionnaires in full, truthfully and
 
 in good time.
+
+41
+
+784.101.1
 Art. 100
+
+Telecommunications
 
 Use of the data
 
 The personal data collected for statistical purposes may be made available to public
-or private services and statistical services of international organisations which require such data to carry out statistical work, provided:
+or private services and statistical services of international organisations that require
+such data to carry out statistical work, provided:
 a.
 
 it is rendered anonymous, if the purpose of the processing so permits;
@@ -2971,7 +3034,7 @@ Art. 102
 Official secrecy
 
 The persons entrusted with carrying out statistical work are subject to professional
-confidentiality with regard to the data on natural or legal persons which they have
+confidentiality with regard to the data on natural or legal persons that they have
 acquired in the exercise of their activity.
 Art. 103
 
@@ -2984,25 +3047,25 @@ a fee, provided no public or private interests preclude this.
 2 The results must be in a form which does not permit any conclusions to be drawn
 
 about the situation of a natural or legal person, unless the processed data has been
+made accessible to the public by the person concerned or they have given their
+consent.
+
+3 The use or reproduction of statistical results is permitted subject to acknowledgement of the source. OFCOM may provide for exceptions.
+
 42
 
 Telecommunications Services. Ordinance
 
 784.101.1
 
-made accessible to the public by the person concerned or they have given their
-consent.
-3 The use or reproduction of statistical results is permitted subject to acknowledgement of the source. OFCOM may provide for exceptions.
-
 Chapter 12
 Participation in the Activities of the International
 Telecommunication Union
 Art. 104
 1 Providers of international telecommunications services or providers whose services
-
 might cause damaging interference shall have the status of «Recognised Operating
 Agencies» as defined in Article 19 of the International Telecommunication Union
-Convention of 22 December 199281 (ITU Convention).
+Convention of 22 December 199284 (ITU Convention).
 2 OFCOM may recognise as «Sector Members» (Article 19, ITU Convention) other
 
 telecommunications service providers and other organisations or institutions with a
@@ -3015,6 +3078,7 @@ Implementation
 Art. 105
 1 OFCOM shall issue the technical and administrative regulations.
 2 It is authorised to conclude international agreements on technical or administrative
+
 matters pertaining to this Ordinance.
 
 Section 2
@@ -3023,21 +3087,31 @@ Repeal and Amendment of Existing Legislation
 
 Art. 106
 
-Repeal of Existing Legislation
+Repeal of current legislation
 
-The Ordinance on Telecommunications Services of 31 October 200182 is repealed.
+The Ordinance on Telecommunications Services of 31 October 200185 is repealed.
+Art. 106a86
+
+Repeal of a further enactment
+
+The DETEC Ordinance of 15 December 199787 on Telecommunications Services
+outside Residential Areas is repealed.
 Art. 107
 
-Amendment of Current Legislation
+Amendment of current legislation
 
-…83
+…88
 
-81
-82
-83
+84
+85
+86
+87
+88
 
 SR 0.784.02
 [AS 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+[AS 1998 483, 2006 4393, 2009 477, 2013 4077]
 The amendments may be consulted under AS 2007 945.
 
 43
@@ -3056,9 +3130,17 @@ Headquarters or branch office in Switzerland
 
 Providers of value-added services which on the commencement of this Ordinance
 have their headquarters abroad must within six months designate a headquarters or
-branch office in a contracting state to the Convention of 16 September 198884 on
+branch office in a contracting state to the Convention of 16 September 198889 on
 Jurisdiction and the Enforcement of Judgements in Civil and Commercial Matters in
 accordance with Article 37 paragraph 2.
+Art. 108a90
+
+Transitional provision to the Amendment of 2 December 2016
+
+If requested by the customers, the universal service licensee must by 31 December
+2021 provide analogue and ISDN interfaces (ISDN: Integrated Services Digital
+Network) at the network termination point. It may not impose any charge for doing
+so.
 
 Section 4
 
@@ -3068,13 +3150,17 @@ Art. 109
 1 This Ordinance comes into force on 1 April 2007, with the exception of the provi-
 
 sions cited in paragraphs 2 and 3.
+
 2 Articles 15, 16, 17 paragraph 2, 21 paragraph 1 and 22 paragraphs 1 and 2 come
 
 into force on 1 January 2008.
+
 3 Article 9 comes into force on 1 October 2008.
 
-84
+89
+90
 
 44
 
 SR 0.275.11
+Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
