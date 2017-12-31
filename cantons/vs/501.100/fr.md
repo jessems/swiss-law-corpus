@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "fr"
-version: "2015-05-22"
-source: "https://www.lexfind.ch/tolv/95172/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/95174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 sur la protection de la population et la gestion
 des situations particulières et extraordinaires
 (OPPEx)
-du 18.12.2013 (état 22.05.2015)
+du 18.12.2013 (état 01.01.2018)
 
 Le Conseil d'Etat du Canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -145,7 +145,7 @@ usuels (procédure "Information Catastrophe Alarme Radio Organisation",
 ci-après: ICARO).
 2
 
-L'ordonnance de la loi sur la police cantonale du 1 er octobre 1986 est applicable pour le surplus aux interventions de la police cantonale.
+L'ordonnance de la loi sur la police cantonale est applicable pour le surplus aux interventions de la police cantonale. *
 3
 
 4 Organe cantonal de conduite (OCC)
@@ -1079,14 +1079,22 @@ BO/Abl. 52/2013
 
 Art. 45
 
+20.12.2017
+
+01.01.2018
+
+Art. 9 al. 3
+
 première
 version
 révisé
 totalement
+modifié
 
 20
 
 BO/Abl. 21/2015
+BO/Abl. 52/2017
 
 501.100
 
@@ -1103,10 +1111,13 @@ Entrée en
 vigueur
 01.01.2014
 
+Art. 9 al. 3
 Art. 45
 
+20.12.2017
 13.05.2015
 
+01.01.2018
 22.05.2015
 
 Modification
@@ -1115,10 +1126,12 @@ Source publication
 
 première
 version
+modifié
 révisé
 totalement
 
 BO/Abl. 52/2013
+BO/Abl. 52/2017
 BO/Abl. 21/2015
 
 21

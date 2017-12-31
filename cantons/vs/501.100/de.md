@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2015-05-22"
-source: "https://www.lexfind.ch/tolv/95172/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/95174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Bewältigung von besonderen und
 ausserordentlichen Lagen
 (VBBAL)
-vom 18.12.2013 (Stand 22.05.2015)
+vom 18.12.2013 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Kantonsverfassung;
@@ -146,8 +146,8 @@ einem Evakuationsbefehl bestehen kann, kann über die üblichen Informationskan�
 Radio Organisation", nachstehend: ICARO).
 2
 
-Die Verordnung zum Gesetz über die Kantonspolizei vom 1. Oktober 1986
-gilt ausserdem für die Einsätze der Kantonspolizei.
+Die Verordnung zum Gesetz über die Kantonspolizei gilt ausserdem für
+die Einsätze der Kantonspolizei. *
 3
 
 3
@@ -961,7 +961,8 @@ Art. 49
 Erwerbsersatz
 
 Personen, die kein Gehalt vom Staat erhalten oder nicht in den Genuss
-von Leistungen des Zivilschutzes kommen, haben Anrecht auf einen pauschalen Erwerbsersatz gemäss der Gesetzgebung zum Schutz gegen
+von Leistungen des Zivilschutzes kommen, haben Anrecht auf einen
+pauschalen Erwerbsersatz gemäss der Gesetzgebung zum Schutz gegen
 Feuer und Naturgefahren.
 1
 
@@ -1058,46 +1059,56 @@ mit dem Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen
 Beschluss
 18.12.2013
 13.05.2015
+20.12.2017
 
 20
 
 Inkrafttreten
 01.01.2014
 22.05.2015
+01.01.2018
 
 Element
 Erlass
 Art. 45
+Art. 9 Abs. 3
 
 Änderung
 Erstfassung
 totalrevidiert
+geändert
 
 Quelle Publikation
 BO/Abl. 52/2013
 BO/Abl. 21/2015
+BO/Abl. 52/2017
 
 501.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9 Abs. 3
 Art. 45
 
 Beschluss
 18.12.2013
+20.12.2017
 13.05.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2018
 22.05.2015
 
 Änderung
 Erstfassung
+geändert
 totalrevidiert
 
 Quelle Publikation
 BO/Abl. 52/2013
+BO/Abl. 52/2017
 BO/Abl. 21/2015
 
 21
