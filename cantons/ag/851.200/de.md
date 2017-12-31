@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/2278/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/2508/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.08.2016)
+Vom 06.03.2001 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Sozialhilfe bezweckt die Existenzsicherung, fördert die wirtschaftliche und persönliche Selbstständigkeit und unterstützt die gesellschaftliche Integration.
 
-<sup>2</sup> Sozialhilfe umfasst immaterielle und materielle Hilfe.
+<sup>2</sup> Sozialhilfe umfasst persönliche und materielle Hilfe. \*
 
 ###### § 5 Anspruch und Subsidiarität; Individualisierung; Mitspracherecht
 
@@ -68,6 +68,17 @@ beschliesst:
 <sup>3</sup> Die Hilfe suchende Person hat ein angemessenes Mitspracherecht.
 
 <sup>4</sup> Arbeitsuchende gemäss Art. 2 Abs. 1 des Anhangs I zum Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit[^1] sind von der Sozialhilfe ausgeschlossen.
+
+###### § 5a \* Kürzung und Einstellung mangels nachgewiesener Bedürftigkeit oder wegen Verletzung der Subsidiarität
+
+<sup>1</sup> Die zuständige Behörde kann bei bereits andauernder Sozialhilfe diese nach erfolgter schriftlicher Androhung kürzen oder einstellen, wenn die Person, die Leistungen nach diesem Gesetz bezieht,
+
+- a) ihrer Mitwirkungs- und Meldepflicht gemäss § 2 Abs. 1 und 3 nicht nachkommt und infolgedessen eine Überprüfung der Bedürftigkeit nicht möglich ist oder
+- b) sich weigert,
+  -  eine ihr mögliche, zumutbare und konkret zur Verfügung stehende Arbeit anzunehmen oder an einem ihr möglichen, zumutbaren und konkret zur Verfügung stehenden entlöhnten Beschäftigungsprogramm teilzunehmen oder
+  -  einen über dem Vermögensfreibetrag liegenden Vermögenswert innerhalb einer angemessenen Frist zu verwerten, und § 11 Abs. 5 nicht anwendbar ist.
+
+<sup>2</sup> Die Kürzung oder Einstellung gemäss Absatz 1 lit. b erfolgt mittels Anrechnung im Umfang des vorgesehenen Lohns oder des aus der Verwertung mutmasslich zu erzielenden Erlöses.
 
 ###### § 6 Zuständigkeit
 
@@ -87,11 +98,11 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat erlässt Richtlinien für die Geltendmachung der in Absatz 1 genannten Ansprüche.
 
-### 2.1.2. Immaterielle Hilfe
+### 2.1.2. Persönliche Hilfe \*
 
 ###### § 8 Gegenstand
 
-<sup>1</sup> Immaterielle Hilfe umfasst insbesondere Beratung, Betreuung und Vermittlung von Dienstleistungen.
+<sup>1</sup> Persönliche Hilfe umfasst insbesondere Beratung, Betreuung und Vermittlung von Dienstleistungen. \*
 
 ### 2.1.3. Materielle Hilfe
 
@@ -115,7 +126,7 @@ beschliesst:
 
 <sup>3</sup> Vermögen ist, unter Ansetzung einer angemessenen Frist, grundsätzlich zu verwerten.
 
-<sup>4</sup> Unterbleibt die Verwertung, wird der daraus mutmasslich zu erzielende Erlös als eigene Mittel angerechnet.
+<sup>4</sup> … \*
 
 <sup>5</sup> Ist die Verwertung nicht möglich, nicht zumutbar oder im gegenwärtigen Zeitpunkt nicht angezeigt, hat die Hilfe suchende Person eine Rückerstattungsverpflichtung zu unterzeichnen. Die Rückerstattungsforderung wird im Zeitpunkt des Eigentumsübergangs fällig. Bei Grundeigentum ist die Rückerstattung pfandrechtlich sicherzustellen.
 
@@ -129,11 +140,49 @@ beschliesst:
 
 <sup>3</sup> Im Übrigen kann die Gewährung materieller Hilfe davon abhängig gemacht werden, dass der Anspruch für den Zeitraum der Unterstützung und im Umfang der Unterstützungsleistungen an die Gemeinde abgetreten wird.
 
-###### § 13 Auflagen und Weisungen
+###### § 13 Auflagen und Weisungen; Grundsatz \*
 
-<sup>1</sup> Die Gewährung materieller Hilfe kann mit Auflagen und Weisungen verbunden werden.
+<sup>1</sup> Die Gewährung materieller Hilfe kann mit Auflagen und Weisungen verbunden werden. Diese haben sich auf die zweckentsprechende Verwendung der materiellen Hilfe zu beziehen oder müssen geeignet sein, die Lage der unterstützten Person und ihrer Angehörigen zu verbessern. \*
 
-<sup>2</sup> Werden Auflagen und Weisungen, die unter Androhung der Folgen bei Missachtung erlassen wurden, nicht befolgt, können die Leistungen gekürzt werden.
+<sup>2</sup> Gegenstand von Auflagen und Weisungen können sein: \*
+
+- a) \* Bemühungen um zumutbare Arbeit,
+- b) \* Teilnahme an einem zumutbaren Bildungs- oder Beschäftigungsprogramm,
+- c) \* Geltendmachung von Leistungen,
+- d) \* Beratung und Betreuung durch Fachpersonen und Fachstellen,
+- e) \* medizinische Untersuchung oder Behandlung oder sonstige Therapien,
+- f) \* Bestimmungen über die zweckmässige Verwendung der materiellen Hilfe,
+- g) \* andere verhältnismässige Verhaltensregeln.
+
+###### § 13a \* Gebundene Ausgaben
+
+<sup>1</sup> Die Gewährung materieller Hilfe kann mit der Auflage und Weisung verbunden werden, gebundene Ausgaben wie namentlich den Wohnungsmietzins und die Prämie für die obligatorische Krankenpflegeversicherung innert angemessener Frist an die entsprechenden Richtwerte anzupassen.
+
+<sup>2</sup> Sofern die unterstützte Person keine triftigen Gründe für die Nichtbefolgung dieser Auflage und Weisung vorbringen kann, werden gebundene Ausgaben nur noch im Umfang dieser Richtwerte übernommen.
+
+###### § 13b \* Kürzung und Einstellung der materiellen Hilfe bei Nichtbefolgung von Auflagen und Weisungen gemäss § 13
+
+<sup>1</sup> Die materielle Hilfe kann angemessen gekürzt werden, wenn die unterstützte Person Auflagen oder Weisungen nicht befolgt, die unter Androhung der Folgen bei Missachtung erlassen wurden.
+
+<sup>2</sup> Die materielle Hilfe kann unter die Existenzsicherung gekürzt oder ganz eingestellt werden, wenn die unterstützte Person den Auflagen und Weisungen in schwerwiegender Weise zuwiderhandelt, namentlich wenn sie
+
+- a) sich nicht um zumutbare Arbeit bemüht oder
+- b) die Teilnahme an einem zumutbaren Bildungs- oder Beschäftigungsprogramm verweigert.
+
+<sup>3</sup> Die Kürzung unter die Existenzsicherung sowie die Einstellung der materiellen Hilfe setzen voraus, dass
+
+- a) eine Kürzung der materiellen Hilfe aus dem gleichen Grund bereits erfolgt ist und
+- b) der unterstützten Person die Kürzung unter die Existenzsicherung und die Einstellung der materiellen Hilfe unter Ansetzung einer angemessenen Frist angedroht wurden.
+
+<sup>4</sup> Die berechtigten Interessen von Minderjährigen sind angemessen zu berücksichtigen.
+
+<sup>5</sup> Das Recht auf Hilfe in Notlagen gemäss Art. 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom 18. April 1999[^4] bleibt vorbehalten.
+
+###### § 13c \* Weitergeltung bei Wohnsitzwechsel
+
+<sup>1</sup> Der Wohnsitzwechsel hat bei gleichbleibenden Verhältnissen keine Wirkung auf vollstreckbare Auflagen und Weisungen, wenn die Gemeinde am neuen Unterstützungswohnsitz deren Weitergeltung schriftlich bestätigt und damit die Auflagen und Weisungen übernimmt.
+
+<sup>2</sup> Gleiches gilt für vollstreckbare Kürzungen oder Einstellungen gemäss § 13b.
 
 ### 2.1.4. Sonderbestimmungen
 
@@ -149,7 +198,7 @@ beschliesst:
 
 ###### § 15 Therapieeinrichtungen
 
-<sup>1</sup> Therapieeinrichtungen im Kanton Aargau gelten als anerkannt, wenn sie vom Gesundheitsdepartement[^4] bewilligt sind und mit dem Kanton eine Leistungsvereinbarung abgeschlossen haben.
+<sup>1</sup> Therapieeinrichtungen im Kanton Aargau gelten als anerkannt, wenn sie vom Gesundheitsdepartement[^5] bewilligt sind und mit dem Kanton eine Leistungsvereinbarung abgeschlossen haben.
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn
 
@@ -208,7 +257,7 @@ beschliesst:
 
 - a) Personen in kantonalen Unterkünften,
 - b) Personen in Bundesunterkünften,
-- c) Personen gemäss Art. 83 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^5].
+- c) Personen gemäss Art. 83 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^6].
 
 ###### § 19 Kantonale Unterkünfte \*
 
@@ -258,6 +307,8 @@ beschliesst:
 <sup>2</sup> Der Regierungsrat legt die Ausnahmen fest.
 
 <sup>3</sup> Die Erbinnen und Erben der unterstützten Person sind höchstens im Umfang der empfangenen Erbschaft, und soweit sie dadurch bereichert sind, zur Rückerstattung verpflichtet.
+
+<sup>3<sup>bis</sup></sup> Personen, die durch eine mit dem Ableben einer unterstützten Person fällig gewordenen Kapitalleistung der zweiten oder dritten Säule begünstigt worden sind, sind höchstens in diesem Umfang rückerstattungspflichtig. Davon ausgenommen sind überlebende Ehegatten, überlebende Konkubinatspartner, minderjährige Kinder sowie volljährige Kinder in Ausbildung bis zum vollendeten 25. Altersjahr. \*
 
 <sup>4</sup> Rückerstattungsforderungen sind unverzinslich.
 
@@ -347,7 +398,7 @@ beschliesst:
 
 <sup>3</sup> Unter Vorbehalt von Art. 290 ZGB erheben die Gemeinden jährlich für ihre Aufwändungen im Rahmen der Inkassohilfe bei guten finanziellen Verhältnissen der anspruchsberechtigten Person eine Gebühr. Der Regierungsrat regelt die Einzelheiten und bestimmt die Ansätze.
 
-<sup>4</sup> Die Inkassohilfe gemäss dem internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956[^6] liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten beziehungsweise unterhaltspflichtigen Person. \*
+<sup>4</sup> Die Inkassohilfe gemäss internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten beziehungsweise unterhaltspflichtigen Person. \*
 
 ## 3.5. Bevorschussung von Unterhaltsbeiträgen für Kinder
 
@@ -414,7 +465,7 @@ beschliesst:
 
 ###### § 41a \* Massnahmen gegen häusliche Gewalt
 
-<sup>1</sup> Kanton und Gemeinden treffen Massnahmen gegen häusliche Gewalt. Diese umfassen
+<sup>1</sup> Der Kanton trifft Massnahmen gegen häusliche Gewalt. Diese umfassen \*
 
 - a) den Betrieb einer Anlaufstelle gegen häusliche Gewalt,
 - b) die Beratung für gewaltbetroffene sowie gewaltausübende Personen,
@@ -440,7 +491,7 @@ beschliesst:
 - c) Planung, Förderung und Koordination privater und öffentlicher sozialer Tätigkeiten im Kanton;
 - d) Weiterbildung der in der Sozialhilfe tätigen Personen sowie der Mitglieder der Sozialbehörden;
 - e) \* Führung von Statistiken in Zusammenarbeit mit den Gemeinden;
-- f) \* Umsetzung des Rechtshilfeverfahrens gemäss internationalem Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956 als kantonale Empfangs- und Übermittlungsstelle. Diese beauftragt die gemäss § 31 Abs. 4 zuständige Gemeinde.
+- f) \* Umsetzung des Rechtshilfeverfahrens gemäss den internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen als kantonale Empfangs- und Übermittlungsstelle. Diese beauftragt die gemäss § 31 Abs. 4 zuständige Gemeinde.
 
 <sup>2</sup> Der Kanton kann Aufgaben an Dritte übertragen.
 
@@ -470,13 +521,15 @@ beschliesst:
 
 <sup>2</sup> Das Amtsgeheimnis bleibt auch nach Beendigung der Tätigkeit bestehen.
 
-###### § 46 Amtshilfe und Datenschutz
+###### § 46 Amtshilfe und Bekanntgabe von Daten \*
 
 <sup>1</sup> Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4 sowie Fachstellen gemäss § 41a Abs. 2 werden zur gegenseitigen Amtshilfe verpflichtet, soweit die Auskünfte nicht gemäss § 2 Abs. 1 erhältlich gemacht werden können. \*
 
 <sup>2</sup> Andere Behörden sind verpflichtet, die zur Aufgabenerfüllung notwendigen Auskünfte an Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4 sowie an Fachstellen gemäss § 41a Abs. 2 zu erteilen. \*
 
-<sup>3</sup> Daten von Personen, die Leistungen nach diesem Gesetz geltend machen, beziehen oder erhalten haben, können von zuständigen Stellen weitergegeben werden. Die Weitergabe ist nur zulässig, wenn die Aufgabe der weitergebenden Stelle oder der empfangenden Stelle es erfordert oder dies im Einzelfall im Interesse der betroffenen Person liegt und deren Zustimmung vorliegt oder vorausgesetzt werden kann.
+<sup>3</sup> Daten von Personen, die Leistungen nach diesem Gesetz geltend machen, beziehen oder erhalten haben, sind von Behörden gemäss Absatz 1, von Dritten gemäss den §§ 42 Abs. 2 und 43 Abs. 4 sowie von Fachstellen gemäss § 41a Abs. 2 im Rahmen der Amtshilfe vollständig bekannt zu geben. Dazu gehören auch besonders schützenswerte Personendaten. \*
+
+<sup>3<sup>bis</sup></sup> Beim Wegzug einer mit materieller Hilfe unterstützten Person sind deren Daten vollständig und in jedem Fall der neu zuständigen Sozialbehörde bekannt zu geben. \*
 
 <sup>4</sup> Im Streitfall entscheidet die zuständige kantonale Instanz.
 
@@ -502,42 +555,46 @@ beschliesst:
 
 <sup>2</sup> Die Kosten der materiellen Hilfe gemäss § 51 Abs. 1 lit. b–d werden der Gemeinde vom Kanton voll vergütet.
 
-<sup>3</sup> An die übrigen Kosten vergütet der Kanton der Gemeinde einen prozentualen Anteil, dessen Höhe sich bemisst nach
+<sup>3</sup> Entstehen einer Gemeinde in einem einzelnen Fall pro Rechnungsjahr Nettokosten gemäss Absatz 1 lit. a, b und e, die den Betrag von Fr. 60'000.– überschreiten, wird der über diesem Betrag liegende Kostenanteil durch einen Fonds getragen, den alle Gemeinden gemeinsam im Verhältnis zu ihrer Einwohnerzahl finanzieren. \*
 
-- a) der Anzahl der Fälle, bezogen auf die Bevölkerung der Gemeinde, sowie
-- b) den pro Einwohnerin und Einwohner der Gemeinde entstandenen Nettoaufwändungen im Vergleich zum Kantonsmittel.
+- a) \* …
+- b) \* …
 
-<sup>4</sup> Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.[^8] \*
+<sup>4</sup> Erhält eine Gemeinde in einem Fall, der durch den Fonds mitfinanziert wurde, nachträglich Rückerstattungen, hat sie diese bis maximal zur Höhe der durch den Fonds getragenen Kosten an diesen weiterzuleiten. \*
+
+<sup>5</sup> Das zuständige Departement organisiert die Durchführung der gemeinsamen Finanzierung gemäss Absatz 3. Es kann externe Dienstleistende mit der Verwaltung und Überwachung des Fonds beauftragen. \*
+
+<sup>6</sup> Die Kosten für die Durchführung der gemeinsamen Finanzierung gehen zu Lasten der Gemeinden im Verhältnis zu ihrer Einwohnerzahl. \*
 
 ###### § 47a \* Massnahmen gegen häusliche Gewalt
 
 <sup>1</sup> Die Kosten der Anlaufstelle gegen häusliche Gewalt gemäss § 41a Abs. 1 lit. a werden vom Kanton getragen.
 
-<sup>2</sup> Der Kanton erhebt von den Gemeinden Beiträge von 72 % an die Kosten für die Massnahmen gegen häusliche Gewalt gemäss § 41a Abs. 1 lit. b–d, soweit nicht andere Erlasse besondere Finanzierungen vorsehen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Regierungsrat legt den Anteil der einzelnen Gemeinden jährlich nach Massgabe der jeweiligen Einwohnerzahl fest. § 47 Abs. 4 ist sinngemäss anwendbar.
+<sup>3</sup> … \*
 
 ###### § 48 Begriffe
 
-<sup>1</sup> Als Fall im Sinne von § 47 Abs. 3 lit. a gilt die Ausrichtung von Leistungen gemäss § 47 Abs. 1 an eine Person oder Personengemeinschaft (Unterstützungseinheit) innerhalb eines Kalenderjahres.
+<sup>1</sup> … \*
 
-<sup>2</sup> Als Nettoaufwändungen im Sinne von § 47 Abs. 3 lit. b gelten die innerhalb eines Kalenderjahres ausgerichteten Leistungen gemäss § 47 Abs. 1 abzüglich der im gleichen Zeitraum eingegangenen Zahlungen, insbesondere Rückerstattungen, Rückzahlungen oder Kostenersatz.
+<sup>2</sup> … \*
 
 ###### § 49 Beitragshöhe
 
-<sup>1</sup> Der kantonale Beitrag gemäss § 47 Abs. 3 lit. a beträgt zwischen 5 % und 30 %, jener gemäss § 47 Abs. 3 lit. b zwischen 5 % und 35 % der Nettoaufwendungen. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Regierungsrat legt jährlich die Beitragsstufen so fest, dass die Gemeinden 72 % und der Kanton 28 % der Kosten tragen. \*
+<sup>2</sup> … \*
 
 ###### § 50 Verfahren
 
-<sup>1</sup> Die Gemeinde macht den Beitrag mit Gesuch bei der zuständigen kantonalen Behörde geltend.
+<sup>1</sup> … \*
 
-<sup>2</sup> Sie ist verpflichtet, die zur Prüfung des Gesuches erforderlichen Auskünfte zu erteilen und Akteneinsicht zu gewähren.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die zuständige kantonale Behörde entscheidet über die Höhe des Beitrages.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Gemeinden erhalten Akontozahlungen in der Höhe von 80 % des Vorjahresbeitrages. Die Auszahlung erfolgt vierteljährlich.
+<sup>4</sup> … \*
 
 ###### § 51 Kanton
 
@@ -561,7 +618,7 @@ beschliesst:
 <sup>1</sup> Die Gemeinde trägt die Kosten für
 
 - a) die Infrastruktur und den Betrieb des kommunalen oder regionalen Sozialdienstes,
-- b) die immaterielle Hilfe,
+- b) \* die persönliche Hilfe,
 - c) die Inkassohilfe,
 - d) \* die weiteren Massnahmen der sozialen Prävention gemäss den §§ 39 und 40 vorbehältlich der Leistungen des Kantons gemäss § 51 Abs. 2,
 - e) \* die an Arbeitgebende ausgerichteten Einarbeitungszuschüsse.
@@ -600,7 +657,7 @@ beschliesst:
 
 <sup>3</sup> Die Beschwerdefrist beträgt 30 Tage. \*
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^9]. \*
+<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^8]. \*
 
 # 8. Strafbestimmungen
 
@@ -616,7 +673,7 @@ beschliesst:
 
 ###### § 60 Übergangsrecht
 
-<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^10] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
+<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^9] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
 
 <sup>2</sup> Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht anwendbar, soweit es um Ansprüche oder Leistungen für die Zeit vor dem Inkrafttreten geht.
 
@@ -627,7 +684,7 @@ beschliesst:
 - a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau Wohnsitz hat oder
 - b) der Kanton eine schriftliche Rückerstattungsverpflichtung, eine pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
 
-<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^11] als anerkannt.
+<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^10] als anerkannt.
 
 <sup>6</sup> Bewilligungspflichtige stationäre Einrichtungen mit sozialer Zweckbestimmung im Sinne von § 57 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen.
 
@@ -639,19 +696,19 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Sozialhilfegesetz vom 2. März 1982[^12] mit Ausnahme der §§ 42 und 44;
-- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^13];
-- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^14].
+- a) das Sozialhilfegesetz vom 2. März 1982[^11] mit Ausnahme der §§ 42 und 44;
+- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^12];
+- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^13].
 
-<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^15] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^16] wird wie folgt geändert:
+<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^14] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^17] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^15] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^16] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -679,7 +736,7 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 10. Juni 2001.*
 
-*Inkrafttreten: 1. Januar 2003*[^18]
+*Inkrafttreten: 1. Januar 2003*[^17]
 
 2002 S. 254
 
@@ -745,6 +802,48 @@ i.V. Meier
 | 05.05.2015 | 01.01.2016 | § 51 Abs. 4 | eingefügt | 2015/6-02 |
 | 12.01.2016 | 01.08.2016 | § 39 | aufgehoben | 2016/4-01 |
 | 12.01.2016 | 01.08.2016 | § 51 Abs. 2 | aufgehoben | 2016/4-01 |
+| 01.03.2016 | 31.12.2017 | § 41a Abs. 1 | geändert | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47 Abs. 3 | geändert | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47 Abs. 3, lit. a) | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47 Abs. 3, lit. b) | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47 Abs. 4 | geändert | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47 Abs. 5 | eingefügt | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47 Abs. 6 | eingefügt | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47a Abs. 2 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 47a Abs. 3 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 48 Abs. 1 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 48 Abs. 2 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 49 Abs. 1 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 49 Abs. 2 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 50 Abs. 1 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 50 Abs. 2 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 50 Abs. 3 | aufgehoben | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 50 Abs. 4 | aufgehoben | 2017/9-02 |
+| 27.06.2017 | 01.01.2018 | § 4 Abs. 2 | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 5a | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | Titel 2.1.2. | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 8 Abs. 1 | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 11 Abs. 4 | aufgehoben | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 | Titel geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 1 | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2 | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2, lit. a) | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2, lit. b) | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2, lit. c) | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2, lit. d) | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2, lit. e) | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2, lit. f) | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13 Abs. 2, lit. g) | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13a | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13b | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 13c | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 20 Abs. 3<sup>bis</sup> | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 31 Abs. 4 | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 42 Abs. 1, lit. f) | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 46 | Titel geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 46 Abs. 3 | geändert | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 46 Abs. 3<sup>bis</sup> | eingefügt | 2017/9-10 |
+| 27.06.2017 | 01.01.2018 | § 52 Abs. 1, lit. b) | geändert | 2017/9-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -752,6 +851,24 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 06.03.2001 | 01.01.2003 | Erstfassung | 2002 S. 254 |
 | § 1a | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 329 |
+| § 4 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
+| § 5a | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| Titel 2.1.2. | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
+| § 8 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
+| § 11 Abs. 4 | 27.06.2017 | 01.01.2018 | aufgehoben | 2017/9-10 |
+| § 13 | 27.06.2017 | 01.01.2018 | Titel geändert | 2017/9-10 |
+| § 13 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
+| § 13 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
+| § 13 Abs. 2, lit. a) | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13 Abs. 2, lit. b) | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13 Abs. 2, lit. c) | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13 Abs. 2, lit. d) | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13 Abs. 2, lit. e) | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13 Abs. 2, lit. f) | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13 Abs. 2, lit. g) | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13a | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13b | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
+| § 13c | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
 | § 17a | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 18 | 05.05.2015 | 01.01.2016 | Titel geändert | 2015/6-02 |
 | § 18 Abs. 1 | 05.05.2015 | 01.01.2016 | geändert | 2015/6-02 |
@@ -773,30 +890,54 @@ i.V. Meier
 | § 19 Abs. 5 | 05.05.2015 | 01.01.2016 | aufgehoben | 2015/6-02 |
 | § 19a | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 19b | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
+| § 20 Abs. 3<sup>bis</sup> | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
 | § 27 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
 | § 27 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 31 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 31 Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 31 Abs. 4 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
 | § 33 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 33 Abs. 1, lit. d) | 09.05.2006 | 01.01.2007 | geändert | 2006 S. 148 |
 | § 38 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 39 | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 41a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
+| § 41a Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
 | § 41b | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 42 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 42 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 42 Abs. 1, lit. f) | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
 | § 42 Abs. 3 | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 43 Abs. 4 | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
+| § 46 | 27.06.2017 | 01.01.2018 | Titel geändert | 2017/9-10 |
 | § 46 Abs. 1 | 08.01.2008 | 01.07.2009 | geändert | 2009 S. 99 |
 | § 46 Abs. 2 | 08.01.2008 | 01.07.2009 | geändert | 2009 S. 99 |
+| § 46 Abs. 3 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
+| § 46 Abs. 3<sup>bis</sup> | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
 | § 46a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
+| § 47 Abs. 3 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
+| § 47 Abs. 3, lit. a) | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 47 Abs. 3, lit. b) | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
 | § 47 Abs. 4 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 47 Abs. 4 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
+| § 47 Abs. 5 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
+| § 47 Abs. 6 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
 | § 47a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
+| § 47a Abs. 2 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 47a Abs. 3 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 48 Abs. 1 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 48 Abs. 2 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
 | § 49 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
+| § 49 Abs. 1 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
 | § 49 Abs. 2 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
+| § 49 Abs. 2 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 50 Abs. 1 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 50 Abs. 2 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 50 Abs. 3 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 50 Abs. 4 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
 | § 51 Abs. 2 | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 51 Abs. 3 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 392 |
 | § 51 Abs. 4 | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
+| § 52 Abs. 1, lit. b) | 27.06.2017 | 01.01.2018 | geändert | 2017/9-10 |
 | § 52 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
 | § 52 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 56 | 02.05.2006 | 01.01.2007 | aufgehoben | 2006 S. 133 |
@@ -812,18 +953,17 @@ i.V. Meier
 [^1]: BBl 1999 S. 7027
 [^2]: SR 851.1
 [^3]: SR 210
-[^4]: Heute: Departement Gesundheit und Soziales
-[^5]: SR 142.20
-[^6]: SR 0.274.15
+[^4]: SR 101
+[^5]: Heute: Departement Gesundheit und Soziales
+[^6]: SR 142.20
 [^7]: SR 311.0
-[^8]: Heute: Statistik Aargau
-[^9]: SAR 271.200
-[^10]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
-[^11]: Heute: Departement Gesundheit und Soziales
-[^12]: AGS Bd. 11 S. 13; 1995 S. 146
-[^13]: AGS Bd. 3 S. 479; Bd. 5 S. 303
-[^14]: AGS Bd. 2 S. 128; Bd. 10 S. 310
-[^15]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
-[^16]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^17]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
-[^18]: RRB vom 6. März 2002 (AGS 2002 S. 275)
+[^8]: SAR 271.200
+[^9]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
+[^10]: Heute: Departement Gesundheit und Soziales
+[^11]: AGS Bd. 11 S. 13; 1995 S. 146
+[^12]: AGS Bd. 3 S. 479; Bd. 5 S. 303
+[^13]: AGS Bd. 2 S. 128; Bd. 10 S. 310
+[^14]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
+[^15]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^16]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
+[^17]: RRB vom 6. März 2002 (AGS 2002 S. 275)
