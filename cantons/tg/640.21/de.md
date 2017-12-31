@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.21"
 title: "Verordnung des Regierungsrates über die Pauschalierung der besonderen Berufsauslagen bei unselbständiger Erwerbstätigkeit"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.21/versions/2348/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.21/versions/2349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18447"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Pauschalierung der besonderen Berufsauslagen bei unselbständiger Erwerbstätigkeit
 
-vom 24.11.1992 (Stand 01.01.2016)
+vom 24.11.1992 (Stand 01.01.2018)
 
 # 1. Berufsauslagen
 
@@ -65,6 +65,10 @@ vom 24.11.1992 (Stand 01.01.2016)
 
 <sup>2</sup> Die einheitlichen Abzüge für einzelne Berufsgruppen und für behördliche Tätigkeit werden durch die Steuerverwaltung festgelegt.
 
+###### § 4b \* Nebenerwerb
+
+<sup>1</sup> Für die mit einer Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug von 20 Prozent der Nettoeinkünfte, mindestens Fr. 800.– und höchstens Fr. 2 400.– zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
+
 # 2. Allgemeine Bestimmungen
 
 ###### § 5 \* Dauer
@@ -102,6 +106,7 @@ vom 24.11.1992 (Stand 01.01.2016)
 | § 4 | 18.10.1994 | 01.01.1995 | geändert | 42/1994 |
 | § 4 Abs. 1, 1. | 20.02.2007 | 01.01.2007 | geändert | 8/2007 |
 | § 4a | 02.12.2008 | 01.01.2009 | eingefügt | 49/2008 |
+| § 4b | 28.11.2017 | 01.01.2018 | eingefügt | 48/2017 |
 | § 5 | 02.12.2008 | 01.01.2009 | geändert | 49/2008 |
 
 [^1]: Aufhebung bisherigen Rechtes, ABl. 1992, Seite 2163.
