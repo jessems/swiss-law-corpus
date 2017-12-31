@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)"
 short: "VFBF"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Führerinnen
 514.31
 
 (VFBF)
-vom 23. Februar 2005 (Stand am 1. Januar 2017)
+vom 23. Februar 2005 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -191,7 +191,7 @@ b. LBA
 
 für die Logistikbasis der Armee;
 
-c. …16
+c.16 …
 d. SVSAA für das Strassenverkehrs- und Schifffahrtsamt der Armee im VBS.
 2 Es werden folgende Abkürzungen für Erlasse verwendet:
 
@@ -748,9 +748,8 @@ sich diese Beschaffungsarten als ökonomisch und ökologisch sinnvoller erweisen
 3 Die Fahrzeuge sind nach ökonomischen und ökologischen Grundsätzen auszuwäh-
 
 len, insbesondere nach dem Grundsatz der Energieeffizienz. Die Stellen nach Artikel 2 Absatz 1 haben die Bestellung von Fahrzeugen der Energieeffizienz-Kategorien C und D zu begründen. Nicht gestattet ist die Beschaffung von Fahrzeugen der
-Energieeffizienz-Kategorien E, F und G (Anhang 3.6 der Energieverordnung vom
-7. Dez. 199852). Über Ausnahmen entscheiden die Generalsekretariate der Stellen
-nach Artikel 2 Absatz 1.53
+Energieeffizienz-Kategorien E, F und G (Anhang 4 der Energieeffizienzverordnung
+vom 1. November 201752). Über Ausnahmen entscheidet das zuständige Generalsekretariat der Stellen nach Artikel 2 Absatz 1.53
 4 Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach Artikel 71 der
 
 Bundespersonalverordnung vom 3. Juli 200154.
@@ -782,9 +781,9 @@ Eingefügt durch Ziff. III 1 der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
 Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 793).
-SR 730.01
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1871).
+SR 730.02
+Fassung gemäss Anhang 5 Ziff. I 2 der Energieeffizienzverordnung vom 1. Nov. 2017, in
+Kraft seit 1. Jan. 2018 (AS 2017 6951).
 SR 172.220.111.3
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1871).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)"
 short: "OVCC"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les véhicules automobiles de la Confédération
 et leurs conducteurs
 (OVCC)
-du 23 février 2005 (Etat le 1er janvier 2017)
+du 23 février 2005 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation du
@@ -803,10 +803,10 @@ quement plus judicieux, il faut préférer ces types d’acquisition à l’acha
 3 Les véhicules doivent être choisis selon des critères économiques et écologiques,
 
 notamment selon le principe du rendement énergétique. Les services cités à l’art. 2,
-al. 1, doivent justifier la commande de véhicules pourvus d’étiquettes Energie des
-classes C et D. L’acquisition de véhicules pourvus d’étiquettes Energie des classes
-E, F et G (appendice 3.6 de l’O du 7 déc. 1998 sur l’énergie51) est interdite. Les
-secrétariats généraux des services cités à l’art. 2, al. 1, se prononcent sur les exceptions.52
+al. 1, doivent justifier la commande de véhicules pourvus d’étiquettes-énergie des
+classes C et D. L’acquisition de véhicules pourvus d’étiquettes-énergie des classes
+E, F et G (annexe 4 de l’ordonnance du 1er novembre 2017 sur les exigences relatives à l’efficacité énergétique51) est interdite. Les secrétariats généraux compétents
+des services cités à l’art. 2, al. 1, se prononcent sur les exceptions.52
 4 L’acquisition de véhicules personnels de service est régie par l’art. 71 de l’ordon-
 
 nance du 3 juillet 2001 sur le personnel de la Confédération53.
@@ -824,9 +824,9 @@ Introduit par le ch. III 1 de l’O du 2 déc. 2016, en vigueur depuis le 1er ja
 (RO 2016 4507).
 Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 793).
-RS 730.01
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1871).
+RS 730.02
+Nouvelle teneur selon le ch. I 2 de l’annexe 5 à l’O du 1er nov. 2017 sur les exigences
+relatives à l’efficacité énergétique, en vigueur depuis le 1er janv. 2018 (RO 2017 6951).
 RS 172.220.111.3
 
 11
@@ -997,8 +997,8 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 14
 
-[RO 1971 399, 1983 627 art. 88 ch. 2, 1985 907, 1989 937, 1990 1838 art. 8,
-1994 2211 art. 63 ch. 2, 1998 1796 art. 1 ch. 16, 1999 891]
+[RO 1971 399, 1983 627 art. 88 ch. 2, 1985 907, 1989 937, 1990 1838 art. 8, 1994 2211
+art. 63 ch. 2, 1998 1796 art. 1 ch. 16, 1999 891]
 [RO 1978 1982, 1994 1667]
 [RO 1990 1838 2002, 1997 2779 ch. II 7, 2000 198 art. 32 ch. 2]
 [RO 1979 61, 1985 254, 1988 565, 1990 16]
