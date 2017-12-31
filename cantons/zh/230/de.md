@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/123111/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/123115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 1
 
@@ -51,26 +51,29 @@ EG ZGB
 Kantonsgebiet gemäss Art. 2 der eidgenössischen Zivilstandsverordnung vom 28. April 200421 einrichten.
 
 § 27.52 Jeder Zivilstandskreis hat einen Zivilstandsbeamten und
-mindestens einen Stellvertreter, die vom Gemeinderat ernannt werden. Die vom Regierungsrat bezeichnete Direktion kann einem Zivilstandskreis bewilligen, mehrere Zivilstandsbeamte mit gegenseitiger
-Stellvertretung zu ernennen.
+mindestens einen Stellvertreter, die vom Gemeindevorstand78 ernannt
+werden. Die vom Regierungsrat bezeichnete Direktion kann einem
+Zivilstandskreis bewilligen, mehrere Zivilstandsbeamte mit gegenseitiger Stellvertretung zu ernennen.
 § 28.50
 § 29. Die Zivilstandsbeamten werden von den Gemeinden entschädigt.
 § 30.
 § 31.63 1 Aufsichtsbehörden über die Zivilstandsämter sind
 a. in fachlicher Hinsicht die vom Regierungsrat bezeichnete Direktion,
-b. in organisatorischer und personeller Hinsicht der Gemeinderat.
+b. in organisatorischer und personeller Hinsicht der Gemeindevorstand78.
 2 Die Direktion prüft die Amtstätigkeit der Zivilstandsämter regelmässig.
 § 32.52 Der Regierungsrat erlässt zur Regelung des Zivilstandswesens die nötigen Ausführungsbestimmungen (Art. 49 Abs. 2 und 103
 ZGB20).
 
-II. Gemeinderat
-§ 33.52 Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde
-für die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB20).
+II. Gemeindevorstand78
+§ 33.52 Der Präsident des Gemeindevorstands78 oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde für
+die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB20).
 § 34.
+53
 
 1
 
-Der Gemeinderat ist die zuständige Behörde:
+Der Gemeindevorstand78 ist die zuständige Behörde:
+
 1.
 2.69 für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der
 Gemeinde angehören (Art. 84 ZGB20); §§ 13 und 14 des Gesetzes
@@ -78,8 +81,6 @@ Gemeinde angehören (Art. 84 ZGB20); §§ 13 und 14 des Gesetzes
 gelten sinngemäss,
 3.53
 4.53
-53
-
 2
 
 EG ZGB
@@ -92,10 +93,10 @@ Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB20),
 ZGB20),
 7. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR23).
 8.74
-2 Der Gemeinderat ist die zuständige Behörde, gegen welche sich
-im Falle von Art. 261 Abs. 2 a. E. ZGB20 die Vaterschaftsklage zu richten hat.
-§ 35.52 Im Fall von § 34 Ziff. 5 ist sowohl der Gemeinderat des
-Wohnsitzes als auch der Gemeinderat des Heimatortes zuständig.
+2 Der Gemeindevorstand78 ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB20 die Vaterschaftsklage
+zu richten hat.
+§ 35.52 Im Fall von § 34 Ziff. 5 ist sowohl der Gemeindevorstand78
+des Wohnsitzes als auch der Gemeindevorstand78 des Heimatortes zuständig.
 § 36.53
 
 III. Bezirksrat
@@ -115,8 +116,8 @@ IV. Handelsregisteramt
 das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 (Art. 9 e und 10 b Schlusstitel ZGB20).
 2 Es verwahrt das geschlossene Güterrechtsregister.
-3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates28.
-1. 4. 16 - 92
+
+1. 1. 18 - 99
 
 3
 
@@ -124,12 +125,15 @@ das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 
 EG ZGB
 
+3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates28.
+
 V. Polizei61
 § 42 a.61 1 Die Polizei ist die zuständige Stelle im Sinne von
 Art. 28 b Abs. 4 ZGB20.
 2 Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)8 vor, richtet sich das Verfahren nach diesem Gesetz.
 3 In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG8
 sinngemäss anwendbar.
+
 VI. Staatsanwaltschaft62
 § 43.73 Die Oberstaatsanwaltschaft ist die zuständige Behörde:
 1. für Klagen auf Auflösung eines Vereins wegen widerrechtlicher
@@ -156,10 +160,6 @@ Interesse des Kantons oder mehrerer Bezirke gemachten Auflage
 Die vom Regierungsrat bezeichnete Direktion ist zuständig:
 9. für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde
 (KESB) gemäss Art. 441 ZGB20,
-53
-10.
-11.38
-12.–14.70
 73
 
 4
@@ -168,6 +168,9 @@ EG ZGB
 
 230
 
+10.53
+11.38
+12.–14.70
 15.39 für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
 16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB20),
 17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR23).
@@ -190,8 +193,7 @@ Erster Abschnitt: Personenrecht
 Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
 bestehen, aus den Statuten ersichtlich ist.
-
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 5
 
@@ -259,7 +261,7 @@ PartG22).59
 § 70.74
 § 71.53
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 7
 
@@ -327,7 +329,7 @@ Gemeinde abzugeben.
 Abis.38
 § 124 a.38
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 9
 
@@ -394,7 +396,7 @@ der Einsprachen einzelner Erben anordnen.
 § 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB20
 erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 11
 
@@ -468,7 +470,7 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB20), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 13
 
@@ -540,7 +542,7 @@ V. Einfriedigung
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 15
 
@@ -606,7 +608,7 @@ nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 17
 
@@ -675,7 +677,7 @@ und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Priva
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
 a.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 19
 
@@ -753,7 +755,7 @@ werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 21
 
@@ -818,7 +820,7 @@ Beurkundung herstellen (Art. 948 ZGB20).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 23
 
@@ -881,7 +883,7 @@ Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 25
 
@@ -958,7 +960,7 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 27
 
@@ -1024,7 +1026,7 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 29
 
@@ -1092,7 +1094,7 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB20).
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 31
 
@@ -1171,7 +1173,7 @@ LS 211.1.
 4 LS 242.
 2
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 33
 
@@ -1273,7 +1275,7 @@ Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 35
 
@@ -1317,5 +1319,6 @@ Kraft seit 1. November 2013.
 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
 77 Eingefügt durch G vom 17. August 2015 (OS 71, 88; ABl 2014-10-31). In Kraft
 seit 1. April 2016.
+78 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 
 36
