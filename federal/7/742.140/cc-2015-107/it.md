@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/107"
 title: "Legge federale del 21 giugno 2013 concernente il Fondo per il finanziamento dell'infrastruttura ferroviaria (Legge sul Fondo per l'infrastruttura ferroviaria, LFIF)"
 short: "LFIF"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-107-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-107-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’infrastruttura ferroviaria1
 742.140
 
 (Legge sul Fondo per l’infrastruttura ferroviaria, LFIF)
-del 21 giugno 2013 (Stato 1° gennaio 2016)
+del 21 giugno 2013 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 87a della Costituzione federale2 (Cost.);
@@ -150,7 +150,7 @@ Art. 7
 Indebitamento, riserva e remunerazione
 
 1 Il Fondo non può indebitarsi oltre l’ammontare dell’anticipo.
-2 Il Fondo costituisce una riserva adeguata.
+2 Dal 1° gennaio 2020 il Fondo costituisce una riserva adeguata.7
 3 L’avere non è remunerato.
 
 Art. 8
@@ -167,13 +167,13 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Assemblea federale del 9 ottobre 19987 relativa al regolamento del
+L’ordinanza dell’Assemblea federale del 9 ottobre 19988 relativa al regolamento del
 fondo per i grandi progetti ferroviari è abrogata.
 Art. 10
 
 Scioglimento del fondo per i grandi progetti ferroviari
 
-1 Con l’entrata in vigore del decreto federale del 20 giugno 20138 concernente il
+1 Con l’entrata in vigore del decreto federale del 20 giugno 20139 concernente il
 
 finanziamento e l’ampliamento dell’infrastruttura ferroviaria (controprogetto diretto
 all’iniziativa popolare «Per i trasporti pubblici»), il Fondo si assume tutti gli attivi e i
@@ -194,8 +194,11 @@ all’articolo 196 numero 3 capoverso 2 Cost.
 6
 7
 8
+9
 
 RS 742.101
+Nuovo testo giusta il n. I 7 della LF del 17 mar. 2017 sul programma di stabilizzazione
+2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 [RU 1999 775, 2005 2517, 2009 1169, 2010 5017]
 RU 2015 645
 
@@ -207,10 +210,25 @@ Ferrovie
 
 2 Sull’anticipo sono prelevati tassi di interesse conformi al mercato. L’Amministrazione federale delle finanze stabilisce i dettagli.
 
-Data dell’entrata in vigore: 1° gennaio 20169
+Art. 1210
 
-9
+Disposizione transitoria della modifica del 17 marzo 2017
+
+1 In deroga all’articolo 7 capoverso 1, fino alla fine del 2020 al Fondo possono
+
+essere concessi anticipi a carico del bilancio della Confederazione per un importo
+complessivo massimo di 150 milioni di franchi.
+2 Sugli
+
+anticipi sono prelevati tassi di interesse conformi al mercato. L’Amministrazione federale delle finanze stabilisce i dettagli.
+
+Data dell’entrata in vigore: 1° gennaio 201611
+
+10
+11
 
 4
 
+Introdotto dal n. I 7 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
+2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 DCF del 2 giu. 2014 (FF 2014 3507).
