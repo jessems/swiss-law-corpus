@@ -4,8 +4,8 @@ sr: "412.101.222.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/631"
 title: "Verordnung des SBFI vom 21. Oktober 2016 über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/631/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-631-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/631/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-631-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des SBFI
 
 der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem
 Berufsattest (EBA)
-vom 21. Oktober 2016 (Stand am 1. Januar 2017)
+vom 21. Oktober 2016 (Stand am 1. Januar 2018)
 
 51919
 
@@ -54,12 +54,11 @@ Addetta al montaggio di avvolgibili CFP / Addetto al montaggio
 di avvolgibili CFP
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
 auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom
-28. September 20073 (ArGV 5),
-verordnet:
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
 AS 2016 3765
 1
@@ -68,6 +67,10 @@ SR 412.10
 SR 412.101
 3
 SR 822.115
+4
+Fassung gemäss Ziff. I 168 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
@@ -219,7 +222,7 @@ Montieren der Storenanlagen (HKB 3):
 6. Materialien lagern und Werkzeuge warten.
 
 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
@@ -231,54 +234,26 @@ den Qualifikationsverfahren berücksichtigt.
 3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
 insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entspre-
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-chend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungs5
 
 4
+
+Fassung gemäss Ziff. II 168 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
 V des SBFI
 
-a.
-
-Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen
-verbunden sind, namentlich Arbeiten, die mit erheblichem Lärm oder Erschütterungen verbunden sind;
-
-b.
-
-Arbeiten mit gesundheitsgefährdenden chemischen Agenzien (Substanzen),
-die mit einem der folgenden R-Sätze nach der Chemikalienverordnung vom
-18. Mai 20054 bzw. der folgenden H-Sätze nach der in Anhang 2 Ziffer 1 der
-Chemikalienverordnung vom 5. Juni 20155 genannten Fassung der Verordnung (EG) Nr. 1272/20086 versehen sind: R42/H334, R43/H317;
-
-c.
-
-Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie
-wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-
-d.
-
-Arbeiten in gefährlichen Höhen;
-
-e.
-
-Arbeiten, bei denen eine erhebliche Brand-, Explosions- oder Erkrankungsgefahr besteht;
-
-f.
-
-Arbeiten, welche die physische Leistungsfähigkeit von Jugendlichen objektiv übersteigen;
-
-g.
-
-Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen
-verbunden sind, namentlich Arbeiten bei extremer Hitze, Kälte oder erheblicher Nässe.
-
+stand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
 5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
 chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt:
 Umfang der Bildung an den einzelnen Lernorten
@@ -290,25 +265,7 @@ Lernorten
 
 Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der
 beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
-
-4
-5
-6
-
-[AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91]
-SR 813.11
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
-1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006.
-
-5
-
-412.101.222.25
 Art. 7
-
-Berufsbildung
 
 Berufsfachschule
 
@@ -318,12 +275,6 @@ obligatorische Unterricht an der Berufsfachschule umfasst 720 Lektionen.
 Diese teilen sich gemäss nachfolgender Tabelle auf:
 
 Unterricht
-
-a. Berufskenntnisse
-– berufsübergreifende Handlungskompetenzbereiche
-(HKB 1 und 2)
-– berufsspezifischer Handlungskompetenzbereich
-(HKB 3)
 
 1. Lehrjahr
 
@@ -371,6 +322,12 @@ Total Lektionen
 
 720
 
+a. Berufskenntnisse
+– berufsübergreifende Handlungskompetenzbereiche
+(HKB 1 und 2)
+– berufsspezifischer Handlungskompetenzbereich
+(HKB 3)
+
 2 Geringfügige
 
 Abweichungen von der vorgegebenen Anzahl der Lektionen pro
@@ -380,9 +337,20 @@ zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeit
 3 Für
 
 den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+
+6
+
+SR 412.101.241
+
+5
+
+412.101.222.25
+
+Berufsbildung
+
 5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer wei-
 
 teren Landessprache oder in Englisch ist empfohlen.
@@ -394,15 +362,6 @@ Art. 8
 
 1 Die überbetrieblichen Kurse umfassen 20–22 Tage zu acht Stunden.
 2 Die Tage und die Inhalte sind wie folgt auf 6–7 Kurse aufgeteilt:
-
-7
-
-6
-
-SR 412.101.241
-
-Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
-V des SBFI
 
 Kurs 4
 Kurs 5
@@ -539,6 +498,11 @@ Tage
 
 Kurse mehr statt.
 
+6
+
+Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
+V des SBFI
+
 5. Abschnitt: Bildungsplan
 Art. 9
 1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
@@ -552,26 +516,15 @@ Er enthält das Qualifikationsprofil; dieses besteht aus:
 1. dem Berufsbild;
 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
 3. dem Anforderungsniveau des Berufs.
-7
 
-412.101.222.25
 b.
-
-Berufsbildung
 
 Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
 und gelernt werden.
 
-3 Dem Bildungsplan angefügt sind:
+3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
 
-a.
-
-das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
-Grundbildung mit Angabe der Bezugsquelle;
-
-b.
-
-die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
 
 6. Abschnitt:
 Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner
@@ -584,6 +537,9 @@ Berufsbildner
 Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben
 a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine
 der folgenden Qualifikationen verfügt:
+
+7
+
 a.
 
 eidgenössisches Fähigkeitszeugnis im Berufsfeld Gebäudehülle mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet;
@@ -598,6 +554,16 @@ c.
 Bauisoleurinnen oder Bauisoleure, Dachdeckerinnen oder Dachdecker, Fassadenbauerinnen oder Fassadenbauer, Flachdachbauerinnen oder Flachdachbauer, Gerüstmonteurinnen oder Gerüstmonteure, Storenmonteurinnen oder
 Storenmonteure mit eidgenössischem Fähigkeitszeugnis und mit mindestens
 zwei Jahren beruflicher Praxis im Lehrgebiet;
+
+Fassung gemäss Ziff. III 38 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+7
+
+412.101.222.25
+
+Berufsbildung
 
 d.
 
@@ -620,11 +586,6 @@ zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäft
 
 zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
 Betrieb ausgebildet werden.
-8
-
-Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
-V des SBFI
-
 3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
 4 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
@@ -658,6 +619,12 @@ oder er bespricht den Bildungsbericht mit der lernenden Person.
 
 wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
 Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
+
+8
+
+Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
+V des SBFI
+
 3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
 
 Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
@@ -672,17 +639,268 @@ Leistungsdokumentation in der Berufsfachschule
 Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
 ihnen am Ende jedes Semesters ein Zeugnis aus.
 
+8. Abschnitt:8 Qualifikationsverfahren
+Art. 15
+
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+absolviert hat:
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich des
+angestrebten Berufes erworben hat, und
+3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+
+Art. 16
+
+Gegenstand
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 17
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
+
+tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+a.
+
+8
+
+Praktische Arbeit
+1. Als vorgegebene praktische Arbeit (VPA) für Abdichtungspraktikerin/
+Abdichtungspraktiker,
+Dachdeckerpraktikerin/Dachdeckerpraktiker,
+In Kraft ab 1. Jan. 2019.
+
 9
 
 412.101.222.25
 
 Berufsbildung
 
-8. Abschnitt: Qualifikationsverfahren
-Art. 15–208
+Fassadenbaupraktikerin/Fassadenbaupraktiker, Storenmontagepraktikerin/Storenmontagepraktiker im Umfang von 12 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht
+auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche
+mit den nachstehenden Gewichtungen:
+Position Handlungskompetenzbereiche
 
-9. Abschnitt: Ausweise und Titel
-Art. 219
+1
+2
+
+2.
+
+Gewichtung
+
+Handlungskompetenzbereich 1 (berufsübergreifend)
+Handlungskompetenzbereich 2 (berufsübergreifend)
+Handlungskompetenzbereich 3 (berufsspezifisch)
+
+50 %
+
+Als individuelle praktische Arbeit (IPA) für Gerüstbaupraktikerin/ Gerüstbaupraktiker im Umfang von 24–120 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich beinhaltet möglichst alle Handlungskompetenzbereiche
+und umfasst die folgenden Positionen mit den nachstehenden Gewichtungen:
+Position Beschreibung
+
+1
+2
+3
+4
+
+b
+
+50 %
+
+Gewichtung
+
+Ausführung und Resultat der Arbeit
+Dokumentation
+Präsentation
+Fachgespräch
+
+60 %
+10 %
+10 %
+20 %
+
+Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich
+wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse umfasst die folgenden Handlungskompetenzbereiche und Prüfungsformen mit den nachstehenden Gewichtungen:
+Position
+
+Handlungskompetenzbereiche
+
+Prüfungsform/Dauer
+
+Gewichtung
+
+schriftlich
+
+1
+2
+
+10
+
+Handlungskompetenzbereich 1 (berufsübergreifend)
+Handlungskompetenzbereich 2 (berufsübergreifend)
+Handlungskompetenzbereich 3 (berufsspezifisch)
+
+60 Min.
+
+50 %
+
+60 Min.
+
+50 %
+
+Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
+V des SBFI
+
+c.
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 18
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
+bewertet wird; und
+
+b.
+
+die Gesamtnote mindestens 4 beträgt.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
+der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe der vier Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
+4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Berufskenntnisse: 15 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote 15 %.
+
+Art. 19
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
+
+zu wiederholen.
+3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
+
+kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
+Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 20
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+
+9
+
+SR 412.101.241
+
+11
+
+412.101.222.25
+
+Berufsbildung
+
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Berufskenntnisse: 30 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt:10 Ausweise und Titel
+Art. 21
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Berufsattest (EBA).
+2 Das Berufsattest berechtigt, den gesetzlich geschützten Titel im erlernten Beruf
+
+wie folgt zu führen:
+a.
+
+«Abdichtungspraktikerin EBA» oder «Abdichtungspraktiker EBA»;
+
+b.
+
+«Dachdeckerpraktikerin EBA» oder «Dachdeckerpraktiker EBA»;
+
+c.
+
+«Fassadenbaupraktikerin EBA» oder «Fassadenbaupraktiker EBA»;
+
+d.
+
+«Gerüstbaupraktikerin EBA» oder «Gerüstbaupraktiker EBA»;
+
+e.
+
+«Storenmontagepraktikerin EBA» oder «Storenmontagepraktiker EBA».
+
+3 Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erwor-
+
+ben worden, so werden im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
 
 10. Abschnitt: Qualitätsentwicklung und Organisation
 Art. 22
@@ -708,14 +926,18 @@ je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
 Kantone.
 
 2 Die Sprachregionen müssen gebührend vertreten sein.
+10
+
+12
+
+In Kraft ab 1. Jan. 2019.
+
+Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
+V des SBFI
+
 3 Alle Berufe des Berufsfeldes Gebäudehülle müssen vertreten sein.
 4 Die Kommission konstituiert sich selbst.
 5 Sie hat insbesondere folgende Aufgaben:
-
-8
-9
-
-10
 
 a.
 
@@ -733,12 +955,6 @@ Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung de
 d.
 
 Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
-
-In Kraft ab 1. Jan. 2019.
-In Kraft ab 1. Jan. 2019.
-
-Berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit EBA. 412.101.222.25
-V des SBFI
 
 e.
 
@@ -764,7 +980,7 @@ Art. 24
 
 Aufhebung anderer Erlasse und Widerruf von Genehmigungen
 
-1 Die Verordnung des SBFI vom 8. November 200710 über die berufliche Grundbil-
+1 Die Verordnung des SBFI vom 8. November 200711 über die berufliche Grundbil-
 
 dung Polybaupraktikerin/Polybaupraktiker mit eidgenössischem Berufsattest (EBA)
 wird aufgehoben.
@@ -772,7 +988,17 @@ wird aufgehoben.
 
 Genehmigung des Bildungsplans Polybaupraktikerin/Polybaupraktiker vom
 8. November 2007 wird widerrufen.
+
+11
+
+[AS 2007 7039]
+
+13
+
+412.101.222.25
 Art. 25
+
+Berufsbildung
 
 Übergangsbestimmungen
 
@@ -792,14 +1018,4 @@ Inkrafttreten
 2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21)
 treten am 1. Januar 2019 in Kraft.
 
-10
-
-[AS 2007 7039]
-
-11
-
-412.101.222.25
-
-12
-
-Berufsbildung
+14
