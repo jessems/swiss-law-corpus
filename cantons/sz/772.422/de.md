@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.422"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/81581/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/81584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16551"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Fischeinsatz
 Der Fischeinsatz ist der Fischereikommission und den Kantonen vorbehalten.
 
 B. Schutzbestimmungen
-§4
+§43
 
 Schonzeiten
 
@@ -59,26 +59,18 @@ Es gelten folgende Schonzeiten:
 - Seesaibling
 - Äsche
 - Felchen (alle Rassen)
-- Hecht
-SRSZ 1.1.2015
 
-1. 10.
-1. 10.
-1. 1.
-20. 11.
-1. 3.
+SRSZ 1.2.2018
 
--
+1. Oktober bis 25. Dezember
+1. Oktober bis 25. Dezember
+1. Januar bis 30. April
+20. November bis 31. Dezember
 
-25. 12.
-25. 12.
-30. 4.
-31. 12.
-30. 4.
 1
 
 772.422
-§5
+§54
 
 Fangmindestmasse
 
@@ -91,8 +83,6 @@ Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse 
 32 cm
 - Felchen (alle Rassen)
 25 cm
-- Hecht
-45 cm
 §6
 
 Schon- und Sperrgebiete
@@ -126,7 +116,7 @@ Köderfische dürfen nur für den Eigenbedarf gefangen werden.
 1
 
 C. Angelfischerei
-§ 10 3
+§ 10 5
 
 Freiangelfischerei
 
@@ -134,6 +124,7 @@ Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem
 einzigen Köder mit einfachem Haken ohne Widerhaken gefischt werden. Erlaubt
 sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen
 sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
+
 2
 
 772.422
@@ -168,21 +159,22 @@ d) die Hegene mit höchstens fünf Ködern mit Einfachhaken;
 e) Feumer (Kescher);
 f) Fischortungsgeräte;
 g) Fanggeräte für den Köderfischfang gemäss § 9.
-
-§ 13
+§ 13 6
 
 Beschränkung der Fanggeräte
 
 Für die patentpflichtige Fischerei dürfen verwendet werden (pro Fischereiberechtigten):
 a) Für die Uferfischerei: Zwei Ruten oder Schnüre (keine zusätzliche Freiangel).
 b) Vom stehenden Boot: Drei Ruten oder Schnüre.
-c) Bei der Schleppangelfischerei: Acht Köder. Der Abstand von seitlichen
-Auslegern (Seehunde u.ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist
-im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur
-Schiffswerft Wollishofen nur vom 1. November bis 31. März erlaubt. Die
-Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in
-der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt.
-SRSZ 1.1.2015
+c) Bei der Schleppangelfischerei: Zehn Köder. Der Abstand von seitlichen
+Auslegern (Seehunde u.Ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im
+Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft
+Wollishofen nur vom 1. November bis 31. März erlaubt. Die Verwendung von
+Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt. Gemäss Art.
+53 Abs. 1 und 2 lit. c der Binnenschifffahrtsverordnung dürfen Schiffe, die
+mit der Schleppangel fischen, in der inneren Uferzone parallel zum Ufer fahren.
+
+SRSZ 1.2.2018
 
 3
 
@@ -238,15 +230,10 @@ Sachkundenachweis
 
 Bewerber für eine Bewilligung zur Netzfischerei müssen einen Sachkundenachweis erbringen. Die Fischereikommission legt die Anforderungen fest.
 § 21
-1
-
-4
 
 Zahl der Bewilligungen
 
 Die Kantone erteilen höchstens folgende Berufsfischerei-Bewilligungen:
-
-772.422
 - Zürich:
 12
 - Schwyz
@@ -255,6 +242,11 @@ Die Kantone erteilen höchstens folgende Berufsfischerei-Bewilligungen:
 4
 2
 Die erteilten Bewilligungen werden der Fischereikommission mitgeteilt.
+1
+
+4
+
+772.422
 § 22
 
 Fangstatistik
@@ -301,27 +293,25 @@ a) Grundnetze, höchstens 2.5 m hoch und 90 m lang,
 b) Schwebnetze, höchstens 10 m hoch und 90 m lang,
 c) Treibnetze, höchstens 2.5 m hoch und 90 m lang, Maschenweite mindestens 32 mm,
 d) Zuggarn, unter von der Fischereikommission festzulegenden Bedingungen.
-
-1
-
-SRSZ 1.1.2015
-
-5
-
-772.422
+2
 Andere Geräte (ausser dem Feumer, Fischortungsgerät, GPS und Radar) dürfen
 nur mit besonderer Bewilligung der Fischereikommission verwendet werden.
 3
 Weitere Bestimmungen zum Einsatz der Geräte werden durch die Sachbearbeiter der Konkordatskantone besonders geregelt.
 4
 Berufsfischergeräte dürfen nur durch Berechtigte ausgelegt und gehoben werden.
-2
+1
 
 § 26
 
 Netz- und Reusenmarkierungen
 
 Die Gerätschaften sind gemäss Vorgaben in Anhang IV deutlich zu markieren.
+SRSZ 1.2.2018
+
+5
+
+772.422
 § 27
 
 Behandlung geschonter Fische
@@ -340,13 +330,13 @@ E. Schlussbestimmungen
 Inkraftsetzung
 
 Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-UVEK 4 auf den 1. Januar 2008 in Kraft.
+UVEK 7 auf den 1. Januar 2008 in Kraft. 8
 § 30
 
 Aufhebung
 
 Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November
-1994 aufgehoben. 5
+1994 aufgehoben. 9
 § 31
 
 Veröffentlichung
@@ -360,7 +350,7 @@ Anhang I
 
 Kantonsgrenzen, Sonderrechte und Schongebiete im Zürichsee und Obersee
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 7
 
@@ -378,8 +368,6 @@ Anhang III
 
 Zeitliche Zulassung von Tiefseeschleike, Downrigger, Unterwasserseehund und
 Schlüchli
-
-*
 
 1.1.
 bis
@@ -449,9 +437,11 @@ erlaubt
 
 erlaubt
 
+*
+
 Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG UetikonHafenanlage Rietliau und der Linie Seewasserpumpwerk TiefenbrunnenStadtgrenze Zürich/Kilchberg.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 9
 
@@ -483,23 +473,32 @@ Mittelmarkierung
 Bei mehr als 5 zusammengehängten
 Netzen: ein mindestens
 5-l-Schwimmkörper, rot-weiss diagonal, in der Mitte des Satzes
+1
+
+GS 21-167 mit Änderungen vom 16. Juni 2017 (GS 25-11).
 
 10
 
 772.422
-1
-
-GS 21-167.
-SRSZ 772.421.1.
-3
-Fassung vom 13. November 2008; in Kraft getreten am 1. Januar 2009.
-4
-Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 18. Oktober
-2007 genehmigt.
-5
-GS 19-12.
 2
 
-SRSZ 1.1.2015
+SRSZ 772.421.1.
+Fassung vom 16. Juni 2017.
+4
+Fassung vom 16. Juni 2017.
+5
+Fassung vom 13. November 2008; in Kraft getreten am 1. Januar 2009.
+6
+Bst. c in der Fassung vom 16. Juni 2017.
+7
+Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 18. Oktober
+2007 genehmigt.
+8
+Änderungen vom 16. Juni 2017 am 1. Januar 2018 (Abl 2017 2643) in Kraft getreten
+9
+GS 19-12.
+3
+
+SRSZ 1.2.2018
 
 11
