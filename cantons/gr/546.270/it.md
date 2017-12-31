@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/44463/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44469/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sull'assistenza *
 (DELCAss)
-del 8 novembre 2005 (stato 1 gennaio 2017)
+del 8 novembre 2005 (stato 1 gennaio 2018)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
@@ -23,12 +23,16 @@ sull'assistenza2)
 Art. 1
 Principio
 1
-Per la valutazione dell'assistenza da parte del comune competente ai sensi dell'articolo 2 della legge sono determinanti i Concetti e indicazioni della Conferenza svizzera delle istituzioni dell'azione sociale per il calcolo dell'aiuto sociale dell'aprile
-2005 incluso il capitolo "Guida pratica" con le seguenti concretizzazioni e limitazioni.
+Per la valutazione dell'assistenza da parte del comune competente ai sensi
+dell'articolo 2 della legge sono determinanti i Concetti e indicazioni della
+Conferenza svizzera delle istituzioni dell'azione sociale per il calcolo dell'aiuto
+sociale dell'aprile 2005 incluso il capitolo "Guida pratica" con le seguenti
+concretizzazioni e limitazioni.
 Art. 2
 Minimo vitale rilevante per l'assistenza
 1
-Nel calcolo del minimo vitale determinante per la valutazione dell'assistenza devo no essere considerate le seguenti spese:
+Nel calcolo del minimo vitale determinante per la valutazione dell'assistenza
+devono essere considerate le seguenti spese:
 a)
 il forfait;
 b)
@@ -43,7 +47,8 @@ f)
 le spese per il conseguimento del reddito;
 g)
 le spese per la frequenza di scuole, corsi, formazioni, formazioni continue e
-perfezionamenti professionali riconosciuti dal comune competente, più le spese di vitto e alloggio nel caso in cui non sia possibile far rientro a casa;
+perfezionamenti professionali riconosciuti dal comune competente, più le
+spese di vitto e alloggio nel caso in cui non sia possibile far rientro a casa;
 h)
 le spese per la partecipazione a misure di integrazione.
 1)
@@ -93,7 +98,8 @@ Art. 4
 Parte non computabile del reddito
 1
 Se durante l'assistenza viene esercitata o iniziata un'attività lavorativa remunerata o
-viene incrementato il volume dell'attività lavorativa, il reddito proveniente dall'atti vità lavorativa non deve essere computato nella misura seguente: *
+viene incrementato il volume dell'attività lavorativa, il reddito proveniente
+dall'attività lavorativa non deve essere computato nella misura seguente: *
 Prestazione lavorativa
 
 Importo da non computare
@@ -120,8 +126,10 @@ fr. 500.–
 
 2
 
-Nel calcolo del bisogno di assistenza la parte non computabile del reddito deve essere dedotta dal reddito lavorativo per altri sei mesi dopo che la persona assistita è in
-grado di provvedere con i propri mezzi al proprio mantenimento e a quello dei pro pri familiari.
+Nel calcolo del bisogno di assistenza la parte non computabile del reddito deve
+essere dedotta dal reddito lavorativo per altri sei mesi dopo che la persona assistita è
+in grado di provvedere con i propri mezzi al proprio mantenimento e a quello dei
+propri familiari.
 Art. 5
 Quota di sostanza lasciata a libera disposizione
 1
@@ -140,14 +148,16 @@ d)
 massimo per famiglia
 fr. 10 000.–
 2
-Il mobilio e gli effetti personali non devono essere considerati nel calcolo della sostanza.
+Il mobilio e gli effetti personali non devono essere considerati nel calcolo della
+sostanza.
 2
 
 546.270
 Art. 6
 Assegno integrativo
 1
-Attraverso l'assegno integrativo vengono riconosciute le prestazioni fornite da persone non esercitanti un'attività lavorativa finalizzate alla loro integrazione sociale
+Attraverso l'assegno integrativo vengono riconosciute le prestazioni fornite da
+persone non esercitanti un'attività lavorativa finalizzate alla loro integrazione sociale
 e/o professionale. *
 a) * …
 b) * …
@@ -159,16 +169,19 @@ mese. *
 …*
 Art. 7
 
-Limite massimo per parti non computabili del reddito e assegni integrativi
+Limite massimo per parti non computabili del reddito e assegni
+integrativi
 1
-Il limite massimo per parti non computabili del reddito e assegni integrativi ammonta complessivamente a 650 franchi per nucleo familiare e mese.
+Il limite massimo per parti non computabili del reddito e assegni integrativi
+ammonta complessivamente a 650 franchi per nucleo familiare e mese.
 Art. 8
 Affitto
 1
 Nel calcolo del minimo vitale deve essere considerato l'affitto medio sul mercato
 locale di un appartamento economicamente vantaggioso per la rispettiva grandezza
-del nucleo familiare, più le spese accessorie. Spese di alloggio giudicate eccessiva mente elevate devono essere finanziate soltanto fino al prossimo termine di disdetta,
-al massimo tuttavia per sei mesi.
+del nucleo familiare, più le spese accessorie. Spese di alloggio giudicate
+eccessivamente elevate devono essere finanziate soltanto fino al prossimo termine di
+disdetta, al massimo tuttavia per sei mesi.
 Art. 9
 Assicurazioni complementari
 1
@@ -178,11 +191,15 @@ fino a 30 franchi al mese.
 Art. 9a *
 Veicolo a motore
 1
-A chi è proprietario di un veicolo a motore di cui non ha bisogno per motivi professionali o di salute, viene computato il valore patrimoniale che supera la quota di sostanza a libera disposizione. *
+A chi è proprietario di un veicolo a motore di cui non ha bisogno per motivi
+professionali o di salute, viene computato il valore patrimoniale che supera la quota
+di sostanza a libera disposizione. *
 2
 Chi utilizza con regolarità un veicolo a motore senza averne bisogno per motivi
-professionali o di salute deve dimostrare di non disporre di reddito o di sostanza supplementari e che l'assistenza non viene destinata a uno scopo diverso da quello previsto. Se ciò non può essere dimostrato, il forfait viene ricalcolato oppure vengono
-fissate condizioni relative all'utilizzo del veicolo a motore. *
+professionali o di salute deve dimostrare di non disporre di reddito o di sostanza
+supplementari e che l'assistenza non viene destinata a uno scopo diverso da quello
+previsto. Se ciò non può essere dimostrato, il forfait viene ricalcolato oppure
+vengono fissate condizioni relative all'utilizzo del veicolo a motore. *
 
 3
 
@@ -196,26 +213,37 @@ vitale del nucleo familiare. Nel calcolo del minimo vitale dei genitori non devo
 essere considerate, ad eccezione dei casi indicati nell'articolo 2 lettere g e h, spese di
 alloggio separate per adolescenti e giovani adulti.
 2
-Gli adolescenti e i giovani adulti hanno un proprio diritto all'assistenza se sono sposati o se non si può pretendere che vivano con i genitori. Per il calcolo del diritto
-all'assistenza di adolescenti e giovani adulti con un proprio diritto all'assistenza devono essere considerate le spese effettive, al massimo però le quote per un nucleo familiare composto di due persone calcolate per una persona.
+Gli adolescenti e i giovani adulti hanno un proprio diritto all'assistenza se sono
+sposati o se non si può pretendere che vivano con i genitori. Per il calcolo del diritto
+all'assistenza di adolescenti e giovani adulti con un proprio diritto all'assistenza
+devono essere considerate le spese effettive, al massimo però le quote per un nucleo
+familiare composto di due persone calcolate per una persona.
 3
 Il comune competente può anticipare le prestazioni dei genitori e dei parenti tenuti
 al mantenimento che si rifiutano di ottemperare ai propri obblighi.
 Art. 10a *
 
-Persone con procedura d'asilo pendente e stranieri ammessi provvisoriamente
+Persone con procedura d'asilo pendente e stranieri ammessi
+provvisoriamente
 1
-L'Ufficio della migrazione e del diritto civile versa le prestazioni assistenziali necessarie alle persone con una procedura d'asilo pendente, nonché agli stranieri ammessi provvisoriamente. Viene concessa al massimo la forfettaria di assistenza sociale versata dalla Confederazione ai Cantoni. *
+L'Ufficio della migrazione e del diritto civile versa le prestazioni assistenziali
+necessarie alle persone con una procedura d'asilo pendente, nonché agli stranieri
+ammessi provvisoriamente. Viene concessa al massimo la forfettaria di assistenza
+sociale versata dalla Confederazione ai Cantoni. *
 2
-Il comune competente deve prestare assistenza agli stranieri ammessi provvisoria mente che si trovano da oltre sette anni in Svizzera secondo gli stessi principi applicati dalla Confederazione per i richiedenti l'asilo. *
+Il comune competente deve prestare assistenza agli stranieri ammessi
+provvisoriamente che si trovano da oltre sette anni in Svizzera secondo gli stessi
+principi applicati dalla Confederazione per i richiedenti l'asilo. *
 Art. 10b *
 Persone la cui domanda d'asilo è stata respinta *
 1
 L'Ufficio della migrazione e del diritto civile concede alle persone la cui domanda
-d'asilo è stata respinta con una decisione passata in giudicato unicamente l'aiuto mi nimo d'urgenza conformemente all'articolo 12 della Costituzione federale. *
+d'asilo è stata respinta con una decisione passata in giudicato unicamente l'aiuto
+minimo d'urgenza conformemente all'articolo 12 della Costituzione federale. *
 2
 L'aiuto d'urgenza viene offerto nei limiti delle strutture d'aiuto d'urgenza messe a
-disposizione dal Cantone e comprende un tetto sotto cui vivere, cibo, assistenza medica d'emergenza e assistenza personale di base.
+disposizione dal Cantone e comprende un tetto sotto cui vivere, cibo, assistenza
+medica d'emergenza e assistenza personale di base.
 3
 Oltre a ciò non esiste alcun diritto a prestazioni assistenziali conformemente alle
 presenti disposizioni esecutive.
@@ -223,9 +251,11 @@ Art. 10c *
 Persone con permesso di breve durata
 1
 Il comune concede alle persone in possesso di un permesso di soggiorno di breve
-durata esclusivamente l'aiuto d'urgenza conformemente all'articolo 12 della Costituzione federale. Oltre a ciò non esiste alcun diritto ad aiuto sociale.
+durata esclusivamente l'aiuto d'urgenza conformemente all'articolo 12 della
+Costituzione federale. Oltre a ciò non esiste alcun diritto ad aiuto sociale.
 2
-Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limita al sostegno per il rientro nel Paese di domicilio, di residenza o di origine.
+Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limita al
+sostegno per il rientro nel Paese di domicilio, di residenza o di origine.
 
 4
 
@@ -233,9 +263,18 @@ Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limit
 3
 
 La presente disposizione vale anche per persone alla ricerca di impiego secondo
-l'articolo 2 capoverso 1 allegato I all'Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
-dall'altra, sulla libera circolazione delle persone 1) e l'articolo 2 capoverso 1 allegato K appendice 1 della Convenzione del 4 gennaio 1960 istitutiva dell'Associazione
-europea di libero scambio2).
+l'articolo 2 capoverso 1 allegato I all'Accordo del 21 giugno 1999 tra la
+Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati
+membri,
+dall'altra,
+sulla
+libera
+circolazione
+delle
+persone 1)
+e
+l'articolo 2 capoverso 1 allegato K appendice 1 della Convenzione del 4 gennaio
+1960 istitutiva dell'Associazione europea di libero scambio 2).
 Art. 11
 Riduzione delle prestazioni assistenziali
 1
@@ -246,12 +285,14 @@ b) * in caso di inadempienza ai doveri;
 c)
 in caso di violazione della legge.
 2
-Una riduzione compresa tra il 20 e il 30 per cento deve essere limitata a un massimo di sei mesi, una riduzione fino al 19 per cento deve essere limitata a un massimo
-di dodici mesi. *
+Una riduzione compresa tra il 20 e il 30 per cento deve essere limitata a un
+massimo di sei mesi, una riduzione fino al 19 per cento deve essere limitata a un
+massimo di dodici mesi. *
 Art. 12
 Obbligo di notifica dei servizi sociali
 1
-I servizi sociali sono tenuti a notificare immediatamente al comune competente informazioni che possono portare ad una riduzione del contributo di assistenza delle
+I servizi sociali sono tenuti a notificare immediatamente al comune competente
+informazioni che possono portare ad una riduzione del contributo di assistenza delle
 persone assistite.
 
 2. Somme forfettarie globali della Confederazione per rifugiati
@@ -263,9 +304,11 @@ Le somme forfettarie globali versate dalla Confederazione al Cantone per rifugia
 riconosciuti e ammessi provvisoriamente conformemente all'ordinanza 2 sull'asilo
 relativa alle questioni finanziarie 3) vengono utilizzate per:
 a)
-le spese di aiuto sociale dei comuni per rifugiati riconosciuti e ammessi provvisoriamente;
+le spese di aiuto sociale dei comuni per rifugiati riconosciuti e ammessi
+provvisoriamente;
 b)
-i compiti sovraordinati dei comuni nel settore dei rifugiati che vengono eseguiti dal Cantone.
+i compiti sovraordinati dei comuni nel settore dei rifugiati che vengono
+eseguiti dal Cantone.
 Art. 12b *
 Utilizzazione per le spese di aiuto sociale dei comuni
 1
@@ -325,7 +368,8 @@ a partire da 7 persone
 
 Art. 12c *
 
-Utilizzazione per compiti sovraordinati dei comuni nel settore dei rifugiati
+Utilizzazione per compiti sovraordinati dei comuni nel settore dei
+rifugiati
 1
 Facendo capo alle somme forfettarie globali, il Cantone copre i costi per i compiti
 sovraordinati dei comuni nel settore dei rifugiati. Sono compiti sovraordinati:
@@ -336,21 +380,30 @@ diritto civile;
 b)
 l'assistenza e il collocamento temporanei di rifugiati riconosciuti nel quadro
 della rilocazione della Confederazione;
-c)
-la mediazione di alloggi per rifugiati riconosciuti e ammessi provvisoriamente.
+c) * la mediazione di alloggi per rifugiati riconosciuti e ammessi
+provvisoriamente;
+d) * il finanziamento delle spese di viaggio in caso di misure di integrazione per
+rifugiati riconosciuti e ammessi provvisoriamente.
 Art. 12d *
 Verifica periodica
 1
-L'Ufficio cantonale del servizio sociale verifica periodicamente il grado di copertura dei costi garantito dai contributi versati ai comuni nonché i compiti sovraordinati
-e i relativi costi.
+L'Ufficio cantonale del servizio sociale verifica periodicamente il grado di
+copertura dei costi garantito dai contributi versati ai comuni nonché i compiti
+sovraordinati e i relativi costi.
 Art. 13
 Disposizione finale e transitoria *
 1
 Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2006.
-2
-A partire dal 1° aprile 2016, i casi di assistenza in corso dovranno essere gestiti secondo le disposizioni vigenti dal 1° gennaio 2016. *
 
 6
+
+546.270
+2
+
+A partire dal 1° aprile 2016, i casi di assistenza in corso dovranno essere gestiti
+secondo le disposizioni vigenti dal 1° gennaio 2016. *
+
+7
 
 546.270
 
@@ -420,6 +473,8 @@ Entrata in vigore
 24.01.2017
 24.01.2017
 24.01.2017
+06.02.2018
+06.02.2018
 
 01.01.2016
 01.01.2016
@@ -438,6 +493,10 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+
+8
 
 Elemento
 atto normativo
@@ -463,7 +522,8 @@ Art. 3 cpv. 1, tabella, "5
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella,
-"per ogni persona supplementare"
+"per ogni persona
+supplementare"
 Art. 6 cpv. 1
 Art. 6 cpv. 1, a)
 Art. 6 cpv. 1, b)
@@ -481,6 +541,8 @@ Art. 12a
 Art. 12b
 Art. 12c
 Art. 12d
+Art. 12c cpv. 1, c)
+Art. 12c cpv. 1, d)
 
 Cambiamento
 prima versione
@@ -532,6 +594,8 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica
+introduzione
 
 2015-048
 2015-048
@@ -550,8 +614,8 @@ introduzione
 2017-001
 2017-001
 2017-001
-
-7
+2018-001
+2018-001
 
 546.270
 
@@ -567,7 +631,8 @@ Art. 3 cpv. 1, tabella, "5
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella,
-"per ogni persona supplementare"
+"per ogni persona
+supplementare"
 Art. 4 cpv. 1
 Art. 6 cpv. 1
 Art. 6 cpv. 1, a)
@@ -595,11 +660,11 @@ Titolo 2.
 Art. 12a
 Art. 12b
 Art. 12c
+Art. 12c cpv. 1, c)
+Art. 12c cpv. 1, d)
 Art. 12d
 Art. 13
 Art. 13 cpv. 2
-
-8
 
 Decisione
 08.11.2005
@@ -670,6 +735,8 @@ introduzione
 24.01.2017
 24.01.2017
 24.01.2017
+06.02.2018
+06.02.2018
 24.01.2017
 15.12.2015
 15.12.2015
@@ -701,6 +768,8 @@ introduzione
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 01.01.2017
 01.01.2016
 01.01.2016
@@ -732,6 +801,8 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica
+introduzione
 introduzione
 modifica titolo
 modifica
@@ -750,6 +821,10 @@ modifica
 2017-001
 2017-001
 2017-001
+2018-001
+2018-001
 2017-001
 2015-048
 2015-048
+
+9
