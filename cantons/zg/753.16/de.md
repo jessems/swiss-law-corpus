@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "753.16"
 title: "Kantonsratsbeschluss betreffend Beiträge des Kantons und der Gemeinden an die eidgenössisch konzessionierte Schifffahrt auf den Zuger Seen"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/753.16/versions/659/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/753.16/versions/1685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21315"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss betreffend Beiträge des Kantons und der Gemeinden an die eidgenössisch konzessionierte Schifffahrt auf den Zuger Seen
 
-Vom 25. November 2010 (Stand 1. Januar 2012)
+Vom 25. November 2010 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Die Beteiligung erfolgt mittels einer jährlichen Abgeltung auf dem vom Kanton bestellten Leistungsangebot. Dieses beinhaltet einen massgeblichen Anteil an Kursschifffahrten.
 
-<sup>2</sup> Bei diesem Leistungsangebot haben die eidg. konzessionierten Schifffahrtsgesellschaften auf den Zuger Seen einen Kostendeckungsgrad von mindestens 60 % zu erreichen. Dieser entspricht dem prozentualen Anteil der Erträge gemessen am anrechenbaren Aufwand.
+<sup>2</sup> Bei diesem Leistungsangebot haben die eidgenössisch konzessionierten Schifffahrtsgesellschaften auf den Zuger Seen einen Kostendeckungsgrad von mindestens 70 Prozent zu erreichen. Dieser entspricht dem prozentualen Anteil der Erträge gemessen am anrechenbaren Aufwand. \*
 
 <sup>3</sup> Wird dieser Kostendeckungsgrad unterschritten, sind geeignete Massnahmen zu ergreifen, so dass spätestens in fünf Jahren die vorgegebene Limite wieder erreicht wird.
 
@@ -114,12 +114,14 @@ GS 31, 41
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 25.11.2010 | 01.01.2012 | Erlass | Erstfassung | GS 31, 41 |
+| 31.08.2017 | 01.01.2018 | § 2 Abs. 2 | geändert | GS 2017/063 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.11.2010 | 01.01.2012 | Erstfassung | GS 31, 41 |
+| § 2 Abs. 2 | 31.08.2017 | 01.01.2018 | geändert | GS 2017/063 |
 
 [^1]: BGS 944.1
 [^2]: GS 21, 49
