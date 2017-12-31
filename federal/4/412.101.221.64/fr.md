@@ -4,25 +4,25 @@ sr: "412.101.221.64"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/645"
 title: "Ordonnance du SEFRI du 17 août 2011 sur la formation professionnelle initiale de papetière/papetier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-645-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-645-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.64
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Papetière/Papetier <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de papetière/papetier<br>avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 17 août 2011 (Etat le 1<sup>er</sup> janvier 2013)
+du 17 août 2011 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 33004 | Papetière CFC/Papetier CFC Papiertechnologin EFZ/Papiertechnologe EFZ Cartaia AFC/Cartaio AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)<sup>[^4]</sup>,
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, durée et organisation
 
@@ -49,8 +49,8 @@ Les papetiers de niveau CFC maîtrisent notamment les activités suivantes et se
 
 Elle est régie par:
 
-- a. la *Verordnung des deutschen Bundesministeriums für Wirtschaft und Tec**h**nologie**vom 20. April 2010**über die Berufsausbildung**zum Papiertechnol**o**gen/zur Papiertechnologin*[^5], y compris le *Ausbildungsrahmenplan für die Berufsausbildung zum Papiertechnologen/zur Papiertechnologin*;
-- b. le *Rahmenlehrplan der Kultusministerkonferenz vom 25. März 2010 für den Ausbildungsberuf Papiertechnologe/Papiertechnologin*[^6].
+- a. la *Verordnung des deutschen Bundesministeriums für Wirtschaft und Tec**h**nologie**vom 20. April 2010**über die Berufsausbildung**zum Papiertechnol**o**gen/zur Papiertechnologin*[^6], y compris le *Ausbildungsrahmenplan für die Berufsausbildung zum Papiertechnologen/zur Papiertechnologin*;
+- b. le *Rahmenlehrplan der Kultusministerkonferenz vom 25. März 2010 für den Ausbildungsberuf Papiertechnologe/Papiertechnologin*[^7].
 
 <sup>3</sup> Les cantons intéressés concluent un contrat de prestations avec l’école visée à l’al. 1.
 
@@ -64,17 +64,19 @@ Elle est régie par:
 
 <sup>2</sup> Ils s’appliquent à tous les lieux de formation.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^8]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accident dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent en règle générale ni les identifier ni les prévenir.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveil-lance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs de formation de la *Ausbildungsordnung* et du *Rahmenlehrplan* en matière de sécurité au travail et de protection de la santé.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -155,7 +157,7 @@ La répétition de la procédure de qualification est régie par l’art. 33 OFP
 
 <sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «papetière CFC»/«papetier CFC».
 
-# Section 8 Commission pour le développement professionnel et la qualité <br>de la formation des papetiers CFC
+# Section 8 Commission pour le développement professionnel et la qualité de la formation des papetiers CFC
 
 ###### Art. 15
 
@@ -178,9 +180,9 @@ La Commission pour le développement professionnel et la qualité de la formatio
 
 Sont abrogés:
 
-- a. le règlement du 14 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis germanophones)[^7];
-- b. le règlement du 6 avril 1989 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis francophones et pour les apprentis italophones)[^8];
-- c. le programme d’enseignement professionnel du 6 avril 1989 pour les apprentis papetiers (règlement pour les apprentis francophones et pour les apprentis italophones)[^9].
+- a. le règlement du 14 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis germanophones)[^9];
+- b. le règlement du 6 avril 1989 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis francophones et pour les apprentis italophones)[^10];
+- c. le programme d’enseignement professionnel du 6 avril 1989 pour les apprentis papetiers (règlement pour les apprentis francophones et pour les apprentis italophones)[^11].
 
 ###### Art. 17 Dispositions transitoires
 
@@ -194,12 +196,14 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 10 à 14) entrent en vigueur le 1<sup>er</sup> janvier 2015.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: Bundesgesetzblatt 2010 I 17 vom 28. April 2010; cette Verordnung peut être téléchargée sur le site www.bibb.de.
-[^6]: Le Rahmenlehrplan peut être téléchargé sur le site www.bibb.de.
-[^7]: FF 2002 4355
-[^8]: FF 1989 II 1242
-[^9]: FF 1989 II 1242
+[^5]: Nouvelle teneur selon le ch. I 117 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Bundesgesetzblatt 2010 I 17 vom 28. April 2010; cette Verordnung peut être téléchargée sur le site www.bibb.de.
+[^7]: Le Rahmenlehrplan peut être téléchargé sur le site www.bibb.de.
+[^8]: Nouvelle teneur selon le ch. II 117 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: FF 2002 4355
+[^10]: FF 1989 II 1242
+[^11]: FF 1989 II 1242
