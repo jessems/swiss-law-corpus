@@ -4,23 +4,23 @@ sr: "412.101.221.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/783"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de réparatrice de chaussures/réparateur de chaussures avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/783/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-783-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/783/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-783-20180101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.46
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Réparatrice de chaussures/Réparateur de chaussures <br>avec attestation fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Réparatrice de chaussures/Réparateur de chaussures avec attestation fédérale de formation professionnelle (AFP)**[^2]*****[^3]**
 
-du 1<sup>er</sup> octobre 2010 (Etat le 1<sup>er</sup> janvier 2013)
+du 1<sup>er</sup> octobre 2010 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 36106 | Réparatrice de chaussures AFP/Réparateur de chaussures AFP Schuhreparateurin EBA/Schuhreparateur EBA Riparatrice di calzature CFP/Riparatore di calzature CFP |
 |---|---|
 
 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^4], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^5],
 
 arrête:
 
@@ -77,7 +77,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. résistance au stress;
 - g. conscience et respect écologiques au travail.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
 ###### Art. 7
 
@@ -85,7 +85,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-# Section 4 Parts assumées par les différents lieux de formation et langue <br>d’enseignement
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 8 Parts assumées par les différents lieux de formation
 
@@ -130,7 +130,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -200,7 +200,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 19 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 19 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -208,7 +208,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 8 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -307,8 +307,17 @@ La commission est chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 17 à 23) entrent en vigueur le 1<sup>er</sup> janvier 2013.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
+# Dispositions transitoires de l’abrogation du 14 août 2017[^8]
+
+<sup>1</sup> Les personnes qui ont commencé leur formation deréparateur de chaussures avant l’entrée en vigueur de la présente ordonnance l’achèvent selon l’ancien droit.
+
+<sup>2</sup> La procédure de qualification peut être répétée au plus tard jusqu’au 31 décembre 2021 selon l’ancien droit.
+
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^3]: Abrogée par le ch. I de l’O du SEFRI du 14 août 2017, avec effet au 1er janv. 2018 (RO 2017 4875).
+[^4]: RS 412.10
+[^5]: RS 412.101
+[^6]: RS 412.101.241
+[^7]: RS 412.101.241
+[^8]: RO 2017 4875

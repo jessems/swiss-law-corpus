@@ -4,23 +4,23 @@ sr: "412.101.221.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/783"
 title: "Ordinanza della SEFRI del 1° ottobre 2010 sulla formazione professionale di base Riparatrice di calzature/Riparatore di calzature con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/783/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2010-783-20130101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/783/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2010-783-20180101-it-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.46
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Riparatrice di calzature/Riparatore di calzature <br>con certificato federale di formazione pratica (CFP)
+Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Riparatrice di calzature/Riparatore di calzature <br>con certificato federale di formazione pratica (CFP)**[^2]**
 
-del 1° ottobre 2010 (Stato 1° gennaio 2013)
+del 1° ottobre 2010 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 | 36106 | Riparatrice di calzature CFP/ Riparatore di calzature CFP Réparatrice de chaussures AFP/ Réparateur de chaussures AFP Schuhreparateurin EBA/ Schuhreparateur EBA |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr),
+visto l’articolo 19 della legge del 13 dicembre 2002[^3] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^4] sulla formazione <br>professionale (OFPr),
 
 ordina:
 
@@ -130,7 +130,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
 
@@ -207,7 +207,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 8 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -306,8 +306,16 @@ La Commissione ha i seguenti compiti:
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 17–23) entrano in vigore il 1° gennaio 2013.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
+# Disposizioni transitorie dell’abrogazione del 14 agosto 2017[^7]
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di riparatore di calzature prima dell’entrata in vigore della presente ordinanza la portano a termine in base al diritto anteriore.
+
+<sup>2</sup> La procedura di qualificazione può essere ripetuta per l’ultima volta entro il 31 dicembre 2021 in base al diritto anteriore.
+
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^2]: Abrogata dal n. I dell’O della SEFRI del 14 ago. 2017, con effetto dal 1° gen. 2018 (RU 2017 4875).
+[^3]: RS 412.10
+[^4]: RS 412.101
 [^5]: RS 412.101.241
+[^6]: RS 412.101.241
+[^7]: RU 2017 4875
