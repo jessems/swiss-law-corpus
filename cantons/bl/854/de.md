@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "854"
-title: "Gesetz über die Betreuung und Pflege im Alter"
+title: "Gesetz über die Betreuung und Pflege im Alter --> 941"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/14186/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/14187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3412"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Betreuung und Pflege im Alter (GeBPA)
-Vom 20. Oktober 2005 (Stand 1. Oktober 2014)
-
+Vom 20. Oktober 2005 (Stand 1. Januar 2018)
 Der Landrat,
 gestützt auf § 63 Absatz 1, § 107 Absatz 2 und § 111 der Verfassung vom
 17. Mai 19841) des Kantons Basel-Landschaft,
@@ -71,7 +70,6 @@ er übt die gesundheitspolizeiliche Aufsicht über die stationären Altersund Pf
 er beteiligt sich personell an der Schulung der kommunalen Auskunftspersonen für Altersfragen.
 
 c.
-
 d.
 e.
 f.
@@ -130,7 +128,6 @@ Gemeinden bestimmte Vertretung an den Verhandlungen mit den Krankenversicherern;
 sie schulen die Auskunftspersonen für Altersfragen.
 
 e. *
-
 f.
 
 § 6
@@ -143,7 +140,7 @@ Schweigepflicht und Datenschutz
 Private, die mit dem Vollzug dieses Gesetzes betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie die Behördemitglieder und die
 Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden.
 2
-Bezüglich der medizinischen Daten sind alle mit dem Vollzug dieses Gesetzes Betrauten den Medizinalpersonen gleichgestellt.
+Bezüglich der medizinischen Daten sind alle mit dem Vollzug dieses Geset zes Betrauten den Medizinalpersonen gleichgestellt.
 3
 Die Datenschutzbestimmungen bleiben vorbehalten.
 § 8
@@ -281,8 +278,6 @@ GS 35.0828
 
 854
 
-2
-
 Die Alters- und Pflegeheime müssen zudem
 a.
 über die baulichen Voraussetzungen für gemeinsame Aktivitäten sowie
@@ -297,6 +292,8 @@ Kantons nur dann gewährt, wenn diese mit der Standortgemeinde eine Leis tungsve
 4
 Im Einzelfall wird der Investitionsbeitrag des Kantons nur gewährt, wenn die
 Trägerschaft der Alters- und Pflegeeinrichtung die Finanzierung des Investitionsvorhabens gewährleisten kann.
+2
+
 § 19
 Private, nicht gemeinnützige Alters- und Pflegeheime
 1
@@ -335,11 +332,11 @@ GS 35.0828
 
 854
 
-2
-
 Die Beitragshöhe in Abhängigkeit der anerkannten Betten wird von der zuständigen Direktion verfügt.
 3
 Die Auszahlung wird entsprechend dem Baufortschritt getätigt, sofern die Ankündigung des Baubeginns im 1. Quartal des Vorjahres erfolgt ist.
+2
+
 § 22
 Rückerstattungspflicht
 1
@@ -444,12 +441,11 @@ Leistungen der Krankenversicherer Geltung haben, abgestuft. Für die Abstufung d
 Gemeindebeiträge
 1
 Die Gemeinde richtet Bewohnerinnen und Bewohnern, deren Einkommen und
-Barvermögen unter Berücksichtigung allfälliger Ergänzungsleitungen nicht ausreicht, rückzahlbare Beiträge zur Deckung der Heimkosten aus.
-2
-Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner
-vor dem Heimeintritt Wohnsitz gehabt hat.
-3
-Gemeindebeiträge sind gegenüber Ergänzungsleistungen subsidiär.
+Barvermögen unter Berücksichtigung allfälliger Ergänzungsleistungen sowie
+allfälliger Zusatzbeiträge gemäss § 2abis des Ergänzungsleistungsgesetzes zur
+AHV und IV1) nicht ausreichen, rückzahlbare Beiträge zur Deckung der Heimkosten aus. *
+1) GS 25.130, SGS 833
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0828
@@ -457,6 +453,12 @@ GS 35.0828
 854
 
 9
+
+Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner
+vor dem Heimeintritt Wohnsitz gehabt hat.
+3
+Gemeindebeiträge sind gegenüber Ergänzungsleistungen und Zusatzbeiträgen subsidiär. *
+2
 
 § 38a * Rückforderung von Gemeindebeiträgen
 1
@@ -495,14 +497,6 @@ Der Regierungsrat regelt nach Anhören der Gemeinden den Übergang der
 Berechnung der finanziellen Leistungskraft und der Gemeindebeiträge von der
 Direktion auf die Gemeinden. Er sorgt für eine Instruktion des kommunalen
 Fachpersonals durch das kantonale Fachpersonal.
-2
-Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab
-Inkrafttreten dieses Gesetzes wahlweise auf Wunsch des Heimträgers nach
-diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5
-des Alters- und Pflegeheimdekretes vom 19. Februar 19901) gewährt.
-
-1) SGS 854.1, GS 30.250
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0828
@@ -510,6 +504,13 @@ GS 35.0828
 854
 
 10
+
+Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab
+Inkrafttreten dieses Gesetzes wahlweise auf Wunsch des Heimträgers nach
+diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5
+des Alters- und Pflegeheimdekretes vom 19. Februar 19901) gewährt.
+2
+
 § 43 *
 
 …
@@ -517,25 +518,26 @@ GS 35.0828
 § 44
 Änderung des Spitexgesetzes
 1
-Das Spitexgesetz vom 19. September 19961) wird wie folgt geändert: ...2)
+Das Spitexgesetz vom 19. September 19962) wird wie folgt geändert: ... 3)
 § 45
 Änderung des Spitalgesetzes
 1
-Das Spitalgesetz vom 24. Juni 19763) wird wie folgt geändert: ...4)
+Das Spitalgesetz vom 24. Juni 19764) wird wie folgt geändert: ... 5)
 § 46
 
-Änderung des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz)
+Änderung des Gesetzes über die Staats- und Gemeindesteuern
+(Steuergesetz)
 1
-Das Gesetz vom 7. Februar 1974 5) über die Staats- und Gemeindesteuern
-(Steuergesetz) wird wie folgt geändert: ...6)
+Das Gesetz vom 7. Februar 1974 6) über die Staats- und Gemeindesteuern
+(Steuergesetz) wird wie folgt geändert: ... 7)
 § 47
 Aufhebung bisherigen Rechts
 1
-Das Alters- und Pflegeheimdekret vom 19. Februar 1990 7) wird aufgehoben.
+Das Alters- und Pflegeheimdekret vom 19. Februar 1990 8) wird aufgehoben.
 § 48
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 8).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 9).
 
 1)
 2)
@@ -545,7 +547,9 @@ Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 8).
 6)
 7)
 8)
+9)
 
+SGS 854.1, GS 30.250
 SGS 903, GS 32.799
 GS 35.840
 SGS 930, GS 26.187
@@ -904,6 +908,36 @@ aufgehoben
 
 GS 2014.091
 
+15.06.2017
+
+01.01.2018
+
+§ 38 Abs. 1
+
+geändert
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 38 Abs. 3
+
+geändert
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0828
@@ -1193,6 +1227,26 @@ totalrevidiert
 
 GS 2014.091
 
+§ 38 Abs. 1
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.046
+
+§ 38 Abs. 3
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.046
+
 § 38a
 
 20.02.2014
@@ -1253,6 +1307,16 @@ aufgehoben
 
 GS 36.270
 
+Anhang 1
+
+15.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0828
@@ -1286,6 +1350,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+15.06.2017
+
+2017.046
+
+01.01.2018
+
+LRV 2016-167
 
 20.02.2014
 
