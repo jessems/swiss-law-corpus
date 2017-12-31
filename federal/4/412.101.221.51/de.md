@@ -4,23 +4,23 @@ sr: "412.101.221.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/867"
 title: "Verordnung des SBFI vom 27. Oktober 2010 über die berufliche Grundbildung Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/867/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-867-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/867/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2010-867-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.51
 
-Verordnung des SBFI**<sup>[^1]</sup>**<br>über die berufliche Grundbildung <br>Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur <br>mit eidgenössischem Berufsattest (EBA)
+Verordnung des SBFI<br>über die berufliche Grundbildung <br>Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 27. Oktober 2010 (Stand am 1. Januar 2013)
+vom 27. Oktober 2010 (Stand am 1. Januar 2018)
 
 | 21107 | Bäckerin-Konditorin-Confiseurin EBA/ Bäcker-Konditor-Confiseur EBA Boulangère-pâtissière-confiseuse AFP/ Boulanger-pâtissier-confiseur AFP Panettiera-pasticciera-confettiera CFP/ Panettiere-pasticciere-confettiere CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG), <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),[^4]
 
 verordnet:
 
@@ -28,10 +28,10 @@ verordnet:
 
 ###### Art. 1 Berufsbild
 
-Bäckerin-Konditorin-Confiseurin auf Stufe EBA/Bäcker-Konditor-Confiseur auf Stufe EBA beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+Die Bäckerin-Konditorin-Confiseurin und der Bäcker-Konditor-Confiseur auf Stufe EBA beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch die folgenden Haltungen aus:[^5]
 
 - a. Sie verarbeiten und veredeln Rohstoffe und Halbfabrikate zu konsumfertigen, qualitativ hochstehenden Konditoreiprodukten und je nach Wahl auch zu Bäckerei- oder Confiserieprodukten;
-- b. sie führen die Arbeiten mit den vorgegebenen Techniken, Geräten, Maschinen und Anlagen wirtschaftlich aus;
+- b.[^6] sie führen die Arbeiten mit den vorgegebenen Techniken, Geräten, Maschinen und Anlagen energieeffizient und wirtschaftlich aus;
 - c. sie gestalten Produkte nach Vorgaben, welche die Kunden überzeugen und zum Kauf animieren;
 - d. sie halten die Vorschriften der Hygiene, der Arbeitssicherheit, des Gesundheits- und des Umweltschutzes pflichtbewusst ein;
 - e. sie zeichnen sich durch Kundenorientierung sowie Sorgfalt aus und stellen damit eine hohe Qualität und Verlässlichkeit ihrer Arbeiten sicher.
@@ -80,11 +80,17 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7
+###### Art. 7[^7]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -110,32 +116,27 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 <sup>2</sup>
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie folgt näher aus:
+Der Bildungsplan hat folgenden Inhalt:
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+- a. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+- b. Er beinhaltet die Lektionentafel der Berufsfachschule.
+- c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest.
+- d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
+- e. Er führt die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes in einem Anhang aus.[^8]
 
-<sup>3</sup>
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^9]
 
-Der Bildungsplan legt überdies fest:
-
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
-
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+<sup>4</sup> …[^10]
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^12]
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^13]
 
 - a. Bäckerin-Konditorin-Confiseurin EFZ/Bäcker-Konditor-Confiseur EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Bäcker-Konditorin/gelernter Bäcker-Konditor mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
@@ -144,32 +145,35 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 ###### Art. 13 Höchstzahl der Lernenden
 
-<sup>1</sup>
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^14]
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^15]
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.[^16]
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
-
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
-
-<sup>4</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder eine gleichwertige Qualifikation verfügt.
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^17]
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^18]
 
-###### Art. 14 Im Betrieb
+###### Art. 14[^19] Lerndokumentation
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+<sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+###### Art. 14a[^20] Bildungsbericht
 
-###### Art. 15 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
+
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.
+
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
+
+<sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
+
+###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^21]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
@@ -184,8 +188,8 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 2 Jahre im Bereich der Bäckerin-Konditorin-Confiseurin mit EBA/Bäcker-Konditor-Confiseur mit EBA erworben hat,
-  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 18) gewachsen zu sein.
+  - 2.[^22] von dieser beruflichen Erfahrung mindestens zwei Jahre im Bereich der Bäckerin-Konditorin-Confiseurin EBA und des Bäcker-Konditor-Confiseurs EBA erworben hat, und
+  - 3.[^23] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 17 Gegenstand der Qualifikationsverfahren
 
@@ -199,7 +203,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 6–8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2–3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^24] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -214,7 +218,7 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
 <sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^25]
 
 <sup>4</sup>
 
@@ -249,7 +253,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest EBA.
 
-<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Bäckerin-Konditorin-Confiseurin EBA/Bächer-Konditor-Confiseur EBA» zu führen.
+<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Bäckerin-Konditorin-Confiseurin EBA» oder «Bäcker-Konditor-Confiseur EBA» zu führen.[^26]
 
 <sup>3</sup>
 
@@ -258,19 +262,19 @@ Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erwor
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
+# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität der Produktionsberufe der Bäckerei-Konditorei-Confiserie[^27]
 
 ###### Art. 23
 
 <sup>1</sup>
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+Die Schweizerische Kommission für Berufsentwicklung und Qualität der Produktionsberufe der Bäckerei-Konditorei-Confiseriesetzt sich zusammen aus:
 
-- a. 6–8 Vertreterinnen oder Vertretern des Schweizerischen Bäcker-Konditormeister Verbandes und des Schweizerischen Konditor-Confiseurmeister Verbandes. Die beiden Organisationen der Arbeitswelt sind paritätisch vertreten;
-- b. 1 Vertreterin oder Vertreter der Richemont Fachschule;
-- c. 1 Vertreterin oder Vertreter der Fachlehrerschaft;
-- d. 1 Vertreterin oder Vertreter des Schweizerischen Bäckerei- und Konditorei-Personal-Verband SBKPV;
-- e. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+- a. sechs bis acht Vertreterinnen oder Vertretern des Schweizerischen Bäcker-Confiseurmeister-Verbands (SBC);
+- b. einer Vertreterin oder einem Vertreter der Richemont-Fachschule;
+- c. einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
+- d. einer Vertreterin oder einem Vertreter des Schweizer Bäckerei- und Konditorei-Personal-Verbands (sbkpv);
+- e. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.[^28]
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
@@ -278,10 +282,15 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zu
 
 <sup>4</sup>
 
-Die Kommission hat folgende Aufgaben:
+Sie hat insbesondere folgende Aufgaben:
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach den Artikeln 4–6, betreffen.
+- a. Sie überprüft diese Verordnung und den Bildungsplan, mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d.
+  Sie nimmt Stellung zu:
+  - 1. den Instrumenten für die Validierung von Bildungsleistungen,
+  - 2. den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^29]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -291,8 +300,32 @@ Die Kommission hat folgende Aufgaben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Artikel 16 bis 22) treten am 1. Januar 2013 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^10]: Aufgehoben durch Ziff. I der V des SBFI vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6575).
+[^11]: SR 412.101.241
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^23]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^24]: SR 412.101.241
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^26]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^27]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^28]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
+[^29]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6575).
