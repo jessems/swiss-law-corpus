@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.43"
 title: "Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/129495/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129500/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23047"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ rechtmässig erfüllen.
 offene und in Konfliktsituationen durch das vermittelnde Gespräch a. Grundsatz
 mit den Beteiligten.
 
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 1
 
@@ -133,7 +133,7 @@ Pfarrerinnen, Pfarrer oder Angestellte überwälzt werden, wenn diese
 vorsätzlich oder grobfahrlässig gehandelt haben.
 3 Im Übrigen gelten die Bestimmungen des Haftungsgesetzes2.
 
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 3
 
@@ -213,7 +213,7 @@ pflegen. Erträge, Schenkungen, Vermächtnisse und andere Zuwendungen an die Bez
 2 Die Bezirkskirchenpflegen reichen dem Kirchenrat jeweils bis
 Ende Juni ein Budget für das Folgejahr ein.
 
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 5
 
@@ -291,7 +291,7 @@ erhalten die Pfarrerin oder der Pfarrer, die betreffende Kirchenpflege
 und die Bezirkskirchenpflege eine Kopie des Berichts. Vorbehalten
 bleibt in allen Fällen das Berufsgeheimnis gemäss Art. 101 KO.
 
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 7
 
@@ -328,24 +328,25 @@ Personalverordnung.
 Visitation, so informiert er möglichst bald die beteiligten Personen,
 Behörden und Organe sowie die Bezirkskirchenpflege und die Dekanin oder den Dekan.
 
+Finanzhaushalt
+und Rechnungswesen
+
+§ 25.7 1 Die Aufsicht des Kirchenrates über den Finanzhaushalt
+und das Rechnungswesen der Kirchgemeinden richtet sich nach der
+Finanzverordnung6.
 8
 
 V über die Aufsicht und die Visitation in den Kirchgemeinden
 
 181.43
 
-§ 25. 1 Die Aufsicht des Kirchenrates über den Finanzhaushalt und Finanzhaushalt
-das Rechnungswesen der Kirchgemeinden richtet sich nach der Finanz- und Rechnungswesen
-verordnung6.
-2 Der Kirchenrat nimmt Stichproben im Sinn von § 38 Abs. 2 der
-Finanzverordnung mindestens alle vier Jahre vor. Er kann damit die
-Bezirkskirchenpflegen beauftragen.
-3 Der Kirchenrat trifft gegenüber Kirchgemeinden, die durch die Art
+2 Der Kirchenrat trifft gegenüber Kirchgemeinden, die durch die Art
 der Haushalts- und Rechnungsführung ihre Zahlungsfähigkeit gefährden, die notwendigen Massnahmen.
-4 Er kann bei unmittelbar drohender oder eingetretener Zahlungsunfähigkeit einer Kirchgemeinde
+3 Er kann bei unmittelbar drohender oder eingetretener Zahlungsunfähigkeit einer Kirchgemeinde
 a. diese durch allgemeine oder besondere Anweisungen zur Steigerung der Erträge oder Verminderung der Aufwendungen veranlassen und sich zu diesem Zweck die Genehmigung des Budgets und
 von Ausgabenbeschlüssen vorbehalten,
 b. unter Vorbehalt der Zuständigkeit der Kirchensynode Bürgschaften gewähren und der Kirchgemeinde die zur Sicherung der Landeskirche oder der Geldgeber notwendigen Auflagen machen.
+
 § 26. 1 Die vom Kirchenrat bezeichneten Stellen beraten die Kir- Beratung und
 chenpflegen und die Bezirkskirchenpflegen in Fragen der Aufsicht, der Unterstützung
 Visitation und der Rechtsprechung. Sie leisten den Bezirkskirchenpflegen bei Bedarf fachliche und administrative Unterstützung.
@@ -363,26 +364,23 @@ Bezirkstagen und weiteren Veranstaltungen.
 reicht diese zusammen mit dem Jahresbericht ein.
 3 Der Kirchenrat kann bei der Übernahme des Aufwands einer
 Bezirkskirchenpflege deren Eigenkapital berücksichtigen.
-
-1. 7. 11 - 73
-
-9
-
-181.43
-
-V über die Aufsicht und die Visitation in den Kirchgemeinden
-
-Aufhebung
-bisherigen
+§ 28. 1 Die Verordnung betreffend die Visitation in den Kirch- Aufhebung
+gemeinden vom 16. Juni 1993 wird mit dem Inkrafttreten dieser Ver- bisherigen
 Rechts
-
-§ 28. 1 Die Verordnung betreffend die Visitation in den Kirchgemeinden vom 16. Juni 1993 wird mit dem Inkrafttreten dieser Verordnung aufgehoben.
+ordnung aufgehoben.
 2 Dieser Verordnung widersprechende Verordnungen, Richtlinien,
 Weisungen und Beschlüsse des Kirchenrates, der Bezirkskirchenpflegen,
 der Kirchgemeinden, der Kirchgemeinschaften und der Kirchgemeindeverbände werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
 
+1. 1. 18 - 99
+
+9
+
+181.43
 Laufende
 Verfahren
+
+V über die Aufsicht und die Visitation in den Kirchgemeinden
 
 § 29. Für die Aufsicht und die Visitation sowie für alle beim Inkrafttreten dieser Verordnung laufenden Verfahren gilt ab diesem Zeitpunkt
 diese Verordnung.
@@ -398,6 +396,8 @@ LS 170.1.
 4 LS 180.1.
 5 LS 181.10.
 6 LS 181.13.
+7 Fassung gemäss B des Kirchenrates vom 4. Oktober 2017 (OS 72, 603; ABl
+2017-10-13). In Kraft seit 1. Januar 2018.
 2
 
 10
