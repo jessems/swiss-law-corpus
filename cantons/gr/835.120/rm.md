@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/52309/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/52314/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart l'indemnisaziun da donns
 elementars betg assicurabels (OIDE)
-dals 26-10-2010 (versiun dals 01-01-2015)
+dals 26-10-2010 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 26 d'october 2010
@@ -58,11 +58,11 @@ Post da stimaziun *
 1
 Il post da stimaziun cumpetent è il secretariat. *
 2
-L'uffizi da stimaziun sustegna l'assicuranza d'edifizis en cas da donns mesauns e
-gronds. El prenda encunter annunzias da donns elementars betg assicurabels da
-l'assicuranza d'edifizis, eruescha quels ed elavura ils cas da donns. L'indemnisaziun
-vegn calculada tenor las tariffas da cumpensaziun per servetschs da l'administraziun
-chantunala a terzas persunas. *
+L'uffizi per la valitaziun d'immobiglias sustegna l'assicuranza d'edifizis en cas da
+donns mesauns e gronds. El prenda encunter annunzias da donns elementars betg
+assicurabels da l'assicuranza d'edifizis, eruescha quels ed elavura ils cas da donns.
+L'indemnisaziun vegn calculada tenor las tariffas da cumpensaziun per servetschs da
+l'administraziun chantunala a terzas persunas. *
 3
 …*
 Art. 5
@@ -141,9 +141,6 @@ b)
 surbajegiads, minimalmain dentant 5.– francs per proprietaria u per proprietari
 da bains immobigliars e per vischnanca da staziunament.
 
-3
-
-835.120
 6. Disposiziuns finalas
 Art. 14
 Entrada en vigur
@@ -155,10 +152,10 @@ davart l'indemnisaziun da donns elementars betg assicurabels dals 15 da zercladu
 1)
 2)
 
-4
-
 1. da schaner 2011
 DG 835.100
+
+3
 
 835.120
 
@@ -178,6 +175,9 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
+26-09-2017
+
+4
 
 Entrada en vigur
 01-01-2011
@@ -194,6 +194,7 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2018
 
 Element
 relasch
@@ -210,6 +211,7 @@ Art. 8 al. 2
 Art. 9 al. 1
 Art. 10
 Art. 11 al. 3
+Art. 4 al. 2
 
 Modificaziun
 emprima versiun
@@ -226,6 +228,7 @@ midada
 midada
 aboliziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2014-033
@@ -241,8 +244,7 @@ Publicaziun en la CUL
 2014-033
 2014-033
 2014-033
-
-5
+2017-035
 
 835.120
 
@@ -255,6 +257,7 @@ Art. 3a
 Art. 4
 Art. 4 al. 1
 Art. 4 al. 2
+Art. 4 al. 2
 Art. 4 al. 3
 Art. 5 al. 1
 Art. 8 al. 1
@@ -262,8 +265,6 @@ Art. 8 al. 2
 Art. 9 al. 1
 Art. 10
 Art. 11 al. 3
-
-6
 
 Conclus
 26-10-2010
@@ -273,6 +274,7 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
+26-09-2017
 25-11-2014
 25-11-2014
 25-11-2014
@@ -289,6 +291,7 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2018
 01-01-2015
 01-01-2015
 01-01-2015
@@ -303,6 +306,7 @@ midada dal titel
 midada
 integraziun
 midada dal titel
+midada
 midada
 midada
 aboliziun
@@ -320,6 +324,7 @@ Publicaziun en la CUL
 2014-033
 2014-033
 2014-033
+2017-035
 2014-033
 2014-033
 2014-033
@@ -327,3 +332,5 @@ Publicaziun en la CUL
 2014-033
 2014-033
 2014-033
+
+5
