@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Ordonnance du DFI du 13 novembre 2012 sur l'échange de données relatif à la réduction des primes (OEDRP-DFI)"
 short: "OEDRP-DFI"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20150701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’échange de données relatif à la réduction des primes
 (OEDRP-DFI)
-du 13 novembre 2012 (Etat le 1er juillet 2015)
+du 13 novembre 2012 (Etat le 1er janvier 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 106c, al. 2, et 106d, al. 2, de l’ordonnance du 27 juin 1995
@@ -22,7 +22,8 @@ sur l’assurance-maladie (OAMal)1,
 vu l’art. 14, al. 2, de l’ordonnance du 3 juillet 2001 concernant la réduction des
 primes dans l’assurance-maladie en faveur des rentiers qui résident dans un Etat
 membre de la Communauté européenne, en Islande ou en Norvège (ORPMCE)2,
-vu l’art. 54a, al. 6, de l’ordonnance du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité3,
+vu l’art. 54a, al. 6, de l’ordonnance du 15 janvier 1971 sur les prestations
+complémentaires à l’assurance-vieillesse, survivants et invalidité3,
 arrête:
 
 Art. 1
@@ -127,39 +128,42 @@ l’art. 5, al. 1, les membres du réseau doivent respecter les prescriptions re
 structure et à la sémantique des données (format des communications), aux actions,
 réactions et options des membres du réseau (comportement) et aux bases techniques
 pour le raccordement au réseau (transmission des communications) définies dans le
-document «Concept Echange de données sur la réduction des primes», version 2.3
-du 31 juillet 2014 (procédure RP)8.9
+document «Concept Echange de données sur la réduction des primes», version 2.4
+du 9 mai 2017 (procédure RP)8.9
 2 Le ch. 3.2.4 de la procédure RP n’est pas applicable, à moins que le droit cantonal
 
 ne prévoie une restriction temporelle au sens de ce chiffre.
+
+8
+
+9
+
+2
+
+Ce document peut être consulté à l’adresse www.bag.admin.ch > Assurances >
+Assurance-maladie > Assureurs et surveillance > Echange de données sur la réduction des
+primes
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 sept. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 5527).
+
+Echange de données relatif à la réduction des primes. O du DFI
+
 Art. 7
+
+832.102.2
 
 Données à communiquer
 
 1 Les membres du réseau communiquent les données nécessaires aux processus de
 
 communication visés à l’art. 5, al. 1; ces données sont définies dans la procédure RP.
+2 Ils peuvent communiquer des données complémentaires au sens du ch. 3.2.17 de la
 
-8
-9
-
-2
-
-Ce document peut être consulté à l’adresse www.bag.admin.ch/oedrp.
-Nouvelle teneur selon le ch. I de l’O du DFI du 19 mai 2015, en vigueur depuis le
-1er juil. 2015 (RO 2015 1661).
-
-Echange de données relatif à la réduction des primes. O du DFI
-
-832.102.2
-
-2 Ils peuvent communiquer des données complémentaires au sens du ch. 3.2.15 de la
-
-procédure RP si le droit cantonal le prévoit.
+procédure RP si le droit cantonal le prévoit.10
 3 Les services cantonaux au sens de l’art. 106b, al. 1, OAMal ne sont pas autorisés à
 
 communiquer les variations du montant de la prestation complémentaire annuelle au
-sens de la LPC10 si elles n’influent pas sur le montant forfaitaire annuel pour
+sens de la LPC11 si elles n’influent pas sur le montant forfaitaire annuel pour
 l’assurance obligatoire des soins.
 Art. 8
 
@@ -170,7 +174,7 @@ Test des processus d’échange de données
 les processus visés à l’art. 5, al. 1, en utilisant les données visées à l’art. 7, al. 1.
 2 La procédure est définie dans le document «Concept de test et d’introduction
 
-Echange de données Réduction des primes», version 2.1 du 21 août 201311.12
+Echange de données Réduction des primes», version 2.1 du 21 août 201312.13
 Art. 9
 
 Disposition transitoire
@@ -187,8 +191,14 @@ La présente ordonnance entre en vigueur le 1er janvier 2013.
 11
 12
 
+13
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 sept. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 5527).
 RS 831.30
-Ce document peut être consulté à l’adresse www.bag.admin.ch/oedrp
+Ce document peut être consulté à l’adresse www.bag.admin.ch > Assurances >
+Assurance-maladie > Assureurs et surveillance > Echange de données sur la réduction des
+primes
 Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4525).
 
