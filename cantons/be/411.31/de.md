@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/118397/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/118400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der römisch- katholischen Kirchgemeinden
 des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2017)
+vom 06.06.2012 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -281,14 +281,16 @@ den östlichen Teil der (unteren) Gemeinde Köniz, von der Kirchgemeinde St. Jos
 Dählenweg, von dessen Einmündung in den Dählenweg durch eine
 das Westsignal des Gurtens berührende Gerade bis zum Schnittpunkt mit der Gurtentalstrasse, von dort durch diese Strasse gegen
 Osten bis zur Grenze der Gemeinde Kehrsatz;
-c
-die Einwohnergemeinden Belp, Gelterfingen, Kaufdorf, Kehrsatz, Kirchenthurnen, Niedermuhlern, Rümligen, Toffen und Wald BE.
+c * die Einwohnergemeinden Belp, Ortschaft Gelterfingen der
+Einwohnergemeinde Kirchdorf, Kaufdorf, Kehrsatz, Kirchenthurnen,
+Niedermuhlern, Rümligen, Toffen und Wald BE.
 14.12 Paroisse de langue française de Berne et environs: umfassend die Gebiete der zur Gesamtkirchgemeinde Bern und Umgebung zusammengeschlossenen Kirchgemeinden. Sie besteht aus allen römisch-katholischen
 Konfessionsangehörigen französischer Sprache. Die Mitglieder der französisch römisch-katholischen Kirchgemeinde können in die Kirchgemeinde des Wohnortes übertreten.
 2
 
 15. * Kirchgemeinde Konolfingen umfassend: die Gebiete der Einwohnergemeinden Arni, Biglen, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten,
-Häutligen, Herbligen, Konolfingen, Landiswil, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen Oberthal, Oppligen, Schlosswil, Walkringen und Zäziwil.
+Häutligen, Herbligen, Konolfingen, Landiswil, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Walkringen und
+Zäziwil.
 16. * Kirchgemeinde Münsingen umfassend: die Gebiete der Einwohnergemeinden Allmendingen, Kiesen, Münsingen, Rubigen und Wichtrach.
 Art. A1-7
 
@@ -300,9 +302,8 @@ Thun
 17. Kirchgemeinde Thun umfassend:
 a * die Einwohnergemeinden des Verwaltungskreises Thun ohne die
 Ortschaften Niederstocken und Oberstocken der Einwohnergemeinde Stocken-Höfen und Reutigen;
-b
-vom Verwaltungskreis Bern-Mittelland die Gebiete der Einwohnergemeinden Gerzensee, Jaberg, Kirchdorf, Lohnstorf, Mühledorf BE,
-Mühlethurnen, Noflen, Riggisberg und Rüeggisberg.
+b * vom Verwaltungskreis Bern-Mittelland die Gebiete der Einwohnergemeinden Gerzensee, Jaberg, Kirchdorf, Lohnstorf, Ortschaft Mühledorf BE der Einwohnergemeinde Kirchdorf, Mühlethurnen, Ortschaft
+Noflen der Einwohnergemeinde Kirchdorf, Riggisberg und Rüeggisberg.
 
 411.31
 Art. A1-8
@@ -416,6 +417,18 @@ Inkrafttreten
 
 01.01.2017
 
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
@@ -448,6 +461,12 @@ Art. A1-6 Abs. 1,
 14.8, b
 Art. A1-6 Abs. 2,
 16.
+Art. A1-6 Abs. 1,
+14.11, c
+Art. A1-6 Abs. 2,
+15.
+Art. A1-7 Abs. 1,
+17., b
 
 Änderung
 Erstfassung
@@ -513,6 +532,18 @@ geändert
 
 16-081
 
+geändert
+
+17-062
+
+geändert
+
+17-062
+
+geändert
+
+17-062
+
 411.31
 
 10
@@ -540,6 +571,10 @@ Art. A1-6 Abs. 1,
 14.8, b
 Art. A1-6 Abs. 1,
 14.8, b
+Art. A1-6 Abs. 1,
+14.11, c
+Art. A1-6 Abs. 2,
+15.
 Art. A1-6 Abs. 2,
 15.
 Art. A1-6 Abs. 2,
@@ -548,6 +583,8 @@ Art. A1-6 Abs. 2,
 16.
 Art. A1-7 Abs. 1,
 17., a
+Art. A1-7 Abs. 1,
+17., b
 Art. A1-10 Abs. 1,
 22.
 
@@ -639,6 +676,14 @@ geändert
 
 15-88
 
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062
+
 06.11.2013
 
 01.01.2014
@@ -646,6 +691,14 @@ geändert
 geändert
 
 13-97
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062
 
 06.11.2013
 
@@ -670,6 +723,14 @@ geändert
 geändert
 
 13-97
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062
 
 06.11.2013
 
