@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4637/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.10.2017)
+Vom 08.03.2016 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -339,8 +339,8 @@ beschliesst:
 
 - a) Beschwerdeentscheid der Verwaltungskommission der Solothurnischen Gebäudeversicherung (SGV)
 - b) Verkehrswertschätzung von Grundstücken durch eine Schätzungskommission der SGV
-- c) Patentprüfung für Kaminfeger
-- d) Ausstellen einer Patenturkunde oder eines Duplikates für Kaminfeger
+- c)\* …
+- d)\* …
 - e) Bewilligung zur berufsmässigen Ausführung von Gebäudeblitzschutzvorrichtungen
 - f) Auskünfte über Versicherungswerte
 
@@ -777,6 +777,39 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für die Verkehrswertschätzung von Grundstücken durch die Abteilung Katasterschätzung betragen 300-1'500 Franken.
 
+### 2.2.16.<sup>bis</sup> Stiftungsaufsicht\*
+
+###### § 99<sup>bis</sup>\* Jährliche Aufsichtsgebühr
+
+<sup>1</sup> Die jährliche Aufsichtsgebühr für die Ausübung der Aufsicht über Stiftungen, die nach ihrem Zweck nicht der beruflichen Vorsorge dienen (klassische Stiftungen und öffentlich-rechtliche Stiftungen) bemisst sich wie folgt am Bruttovermögen:
+
+- a) bis 100'000
+- b) 100'001-500'000
+- c) 500'001-1'000'000
+- d) 1'000'001-5'000'000
+- e) 5'000'001-10'000'000
+- f) 10'000'001-20'000'000
+- g) 20'000'001-50'000'000
+- h) über 50'000'000
+
+<sup>2</sup> Als Bruttovermögen gilt die Bilanzsumme.
+
+###### § 99<sup>ter</sup>\* Gebühren für Prüfungen, Verfügungen und Dienstleistungen
+
+<sup>1</sup> Die Stiftungsaufsicht erhebt für Prüfungen, Verfügungen und weitere Dienstleistungen folgende Gebühren.
+
+- a) Übernahme oder Abgabe der Aufsicht
+- b) Urkundenüberprüfung, -änderung und -genehmigung
+- c) Reglementsprüfung, -änderung und -genehmigung
+- d) Fusion, Aufhebung oder Gesamtliquidation
+- e) Bearbeitung von Aufsichtsbeschwerden
+- f) Verhängung von aufsichtsrechtlichen Massnahmen
+- g) Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle
+- h) Mahnung für die Einreichung von Unterlagen oder für das Missachten von Fristen aufsichtsrechtlicher Massnahmen
+- i) Erlass weiterer Verfügungen
+
+<sup>2</sup> Bei der zweiten und jeder weiteren Mahnung gemäss Absatz 1 Buchstabe h in gleicher Angelegenheit wird eine Mahngebühr von je 100 Franken erhoben.
+
 ### 2.2.17. Kantonsstrassen
 
 ###### § 100 Bewilligungen
@@ -1143,30 +1176,30 @@ beschliesst:
 
 ###### § 123 Jagdpass
 
-<sup>1</sup> Die Gebühren für das Ausstellen eines Jagdpasses betragen für
+<sup>1</sup> Die Gebühren für das Ausstellen eines Jagdpasses betragen für den\*
 
-- a) Jagdpächter mit Wohnsitz im Kanton
-- b) Jagdpächter mit Wohnsitz ausserhalb des Kantons
-- c) Jagdaufseher
-- d) Jagdgäste mit Wohnsitz im Kanton
-  -  pro Jahr
-  -  pro Woche
-  -  pro Tag
-- e) Jagdgäste mit Wohnsitz ausserhalb des Kantons
-  -  pro Jahr
-  -  pro Woche
-  -  pro Tag
+- a)\* Jahresjagdpass für Jagdpächter mit Wohnsitz im Kanton
+- b)\* Jahresjagdpass für Jagdpächter mit Wohnsitz ausserhalb des Kantons
+- c)\* Jahresjagdpass für Jagdgäste mit Wohnsitz im Kanton
+- d)\* Jahresjagdpass für Jagdgäste mit Wohnsitz ausserhalb des Kantons
+  -  …
+  -  …
+  -  …
+- e)\* Mehrjahresjagdpass für Jagdpächter mit Wohnsitz im Kanton (pro Jahr)
+  -  …
+  -  …
+  -  …
+- f)\* Mehrjahresjagdpass für Jagdpächter mit Wohnsitz ausserhalb des Kantons (pro Jahr)
+- g)\* Jagdpass für Auszubildende
+- h)\* Tagesjagdpass
 
-<sup>2</sup> Dazu kommen die Auslagen für das Passformular und die Passkarte.
+<sup>2</sup> …\*
 
-<sup>3</sup> Der Zuschlag für die Eilausstellung beträgt für
-
-- a) einen Jahresjagdpass
-- b) einen Tages- oder Wochenjagdpass
+<sup>3</sup> …\*
 
 <sup>4</sup> Die Gebühr beträgt für
 
-- a) den Entzug des Jagdpasses
+- a)\* den Entzug des Jagdpasses
 - b) Duplikate des Jagdpasses
 
 ###### § 124 Jagdbewilligungen
@@ -1186,6 +1219,7 @@ beschliesst:
 - a) Ausstellen oder Ändern des Jagdpachtvertrages
 - b) Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
 - c) Verfügung des Departementes betreffend Wildschaden
+- d)\* Bergung und Entsorgung von Fallwild und das Ausfüllen der Unfallprotokolle bei Wildunfällen im Strassenverkehr
 
 #### 2.2.21.3. Fischerei
 
@@ -1315,6 +1349,12 @@ beschliesst:
 
 <sup>3</sup> Für Kopien von anonymisierten Urteilen kann zusätzlich zu Absatz 1 ein Pauschalbetrag von 20-100 Franken in Rechnung gestellt werden.
 
+## 3.1<sup>bis</sup>. Gerichtsverwaltungssachen\*
+
+###### § 143<sup>bis</sup>\* Gerichtsverwaltungskommission
+
+<sup>1</sup> Die Entscheidgebühr in Disziplinarsachen beträgt 100-7‘000 Franken.
+
 ## 3.2. Zivilsachen
 
 ###### § 144 Schlichtungsverfahren
@@ -1357,7 +1397,7 @@ beschliesst:
   -  Jugendgerichtspräsident
   -  Jugendgericht
 
-## 3.4. Gerichtssachen
+## 3.4. Verwaltungsgerichtssachen\*
 
 ###### § 147 Verwaltungsgericht
 
@@ -1465,7 +1505,7 @@ beschliesst:
 
 ###### § 159 Entschädigung Anwalt erster Stunde
 
-<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 177 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^82] gelten sinngemäss.
+<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^82] gelten sinngemäss.\*
 
 ## 3.8. Parteientschädigungen und Entschädigungen der unentgeltlichen Rechtsbeistände in Zivilverfahren
 
@@ -1508,18 +1548,74 @@ GS 2016, 8
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 08.03.2016 | 15.07.2016 | Erlass | Erstfassung | GS 2016, 8 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1 | geändert | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, a) | geändert | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, b) | geändert | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, c) | geändert | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, d) | geändert | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, d), 1. | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, d), 2. | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, d), 3. | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, e) | geändert | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, e), 1. | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, e), 2. | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, e), 3. | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, f) | eingefügt | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, g) | eingefügt | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 1, h) | eingefügt | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 2 | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 3 | aufgehoben | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 123 Abs. 4, a) | geändert | GS 2016, 39 |
+| 09.11.2016 | 01.01.2018 | § 125 Abs. 1, d) | eingefügt | GS 2016, 39 |
+| 10.05.2017 | 01.01.2018 | § 37 Abs. 1, c) | aufgehoben | GS 2017, 23 |
+| 10.05.2017 | 01.01.2018 | § 37 Abs. 1, d) | aufgehoben | GS 2017, 23 |
 | 17.05.2017 | 01.10.2017 | § 39 | aufgehoben | GS 2017, 27 |
 | 17.05.2017 | 01.10.2017 | § 42 | aufgehoben | GS 2017, 27 |
 | 17.05.2017 | 01.10.2017 | § 118<sup>bis</sup> | eingefügt | GS 2017, 27 |
+| 05.07.2017 | 01.01.2018 | Titel 3.1<sup>bis</sup>. | eingefügt | GS 2017, 37 |
+| 05.07.2017 | 01.01.2018 | § 143<sup>bis</sup> | eingefügt | GS 2017, 37 |
+| 05.07.2017 | 01.01.2018 | Titel 3.4. | geändert | GS 2017, 37 |
+| 05.07.2017 | 01.01.2018 | § 159 Abs. 1 | geändert | GS 2017, 37 |
+| 20.12.2017 | 01.01.2018 | Titel 2.2.16.<sup>bis</sup> | eingefügt | GS 2017, 63 |
+| 20.12.2017 | 01.01.2018 | § 99<sup>bis</sup> | eingefügt | GS 2017, 63 |
+| 20.12.2017 | 01.01.2018 | § 99<sup>ter</sup> | eingefügt | GS 2017, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.03.2016 | 15.07.2016 | Erstfassung | GS 2016, 8 |
+| § 37 Abs. 1, c) | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 23 |
+| § 37 Abs. 1, d) | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 23 |
 | § 39 | 17.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 27 |
 | § 42 | 17.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 27 |
+| Titel 2.2.16.<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
+| § 99<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
+| § 99<sup>ter</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
 | § 118<sup>bis</sup> | 17.05.2017 | 01.10.2017 | eingefügt | GS 2017, 27 |
+| § 123 Abs. 1 | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, a) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, b) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, c) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, d) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, d), 1. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 1, d), 2. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 1, d), 3. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 1, e) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, e), 1. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 1, e), 2. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 1, e), 3. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 1, f) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
+| § 123 Abs. 1, g) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
+| § 123 Abs. 1, h) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
+| § 123 Abs. 2 | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 3 | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
+| § 123 Abs. 4, a) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 125 Abs. 1, d) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
+| Titel 3.1<sup>bis</sup>. | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
+| § 143<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
+| Titel 3.4. | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 37 |
+| § 159 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 37 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 211.1.
