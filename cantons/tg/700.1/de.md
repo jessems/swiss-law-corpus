@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2016-11-05"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700.1/versions/1319/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700.1/versions/1486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe
 
-vom 18.09.2012 (Stand 05.11.2016)
+vom 18.09.2012 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -334,7 +334,7 @@ vom 18.09.2012 (Stand 05.11.2016)
 
 <sup>2</sup> Der Abstand gegenüber Flüssen, Bächen, Kanälen und Weihern wird ab Oberkante der Böschung gemessen beziehungsweise ab Hochwasserlinie, wenn diese über der Oberkante der Böschung liegt. Bei Flüssen mit Hinterdämmen wird ab wasserseitiger Oberkante des Hochwasserdammes gemessen.
 
-<sup>3</sup> Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 2 des Gesetzes über den Wasserbau[^10].
+<sup>3</sup> Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 4 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren[^10]. \*
 
 <sup>4</sup> Bäche im Sinne des Planungs- und Baugesetzes sind ober- oder unterirdische Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0.50 m aufweisen. Das Departement bezeichnet diese.
 
@@ -505,7 +505,7 @@ vom 18.09.2012 (Stand 05.11.2016)
 
 # Anhänge
 
-- [Anhang 1: Anhang PBV](https://www.rechtsbuch.tg.ch/api/annex_document_dictionaries/1898)
+- [Anhang 1: Anhang PBV](https://www.rechtsbuch.tg.ch/api/annex_document_dictionaries/2410)
 
 # Änderungstabelle - Nach Paragraph
 
@@ -527,6 +527,7 @@ vom 18.09.2012 (Stand 05.11.2016)
 | § 38 Abs. 1 | 01.11.2016 | 05.11.2016 | geändert | 44/2016 |
 | § 38 Abs. 2 | 01.11.2016 | 05.11.2016 | geändert | 44/2016 |
 | § 38 Abs. 3 | 01.11.2016 | 05.11.2016 | geändert | 44/2016 |
+| § 44 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
 | § 44a | 22.04.2014 | 01.05.2014 | eingefügt | 17/2014 |
 | § 45a | 22.04.2014 | 01.05.2014 | eingefügt | 17/2014 |
 | § 50a | 22.04.2014 | 01.05.2014 | eingefügt | 17/2014 |
