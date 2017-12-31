@@ -4,8 +4,8 @@ sr: "412.101.222.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/557"
 title: "Verordnung des SBFI vom 8. September 2014 über die berufliche Grundbildung Unterhaltspraktikerin/Unterhaltspraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/557/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2014-557-20150101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/557/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2014-557-20180101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Unterhaltspraktikerin/Unterhaltspraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 8. September 2014 (Stand am 1. Januar 2015)
+vom 8. September 2014 (Stand am 1. Januar 2018)
 
 | 80201 | Unterhaltspraktikerin EBA/Unterhaltspraktiker EBA Employée d’exploitation AFP/Employé d’exploitation AFP Addetta operatrice di edifici e infrastrutture CFP/ Addetto operatore di edifici e infrastrutture CFP |
 |---|---|
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV), und auf Artikel 4 Absatz 4 der Verordnung 5 vom 28. September 2007[^3] <br>zum Arbeitsgesetz (Jugendarbeitsschutzverordnung ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -73,25 +73,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup>
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-
-- a. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- b. Arbeiten, bei denen eine erhebliche Brand- Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-- c. Arbeiten in gefährlichen Höhen oder in engen Räumen;
-- d. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien;
-- e. Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen verbunden sind, namentlich Arbeiten bei extremer Hitze, Kälte oder erheblicher Nässe; Arbeiten mit erheblichen Stössen, Lärm oder Erschütterungen.
-
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten <br>und Unterrichtssprache
 
@@ -116,7 +108,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -157,12 +149,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden;
 
-<sup>3</sup>
-
-Dem Bildungsplan angefügt sind:
-
-- a. das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle;
-- b. die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -250,7 +237,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2. | Ausführen von Reinigungsarbeiten und Abfallbewirtschaftung | 30 Min. |  | 40 % |
 | 3. | Ausführen von baulichem Unterhalt und Reparaturen sowie von Grünpflegearbeiten | 30 Min. |  | 30 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -359,5 +346,8 @@ Sie hat insbesondere folgende Aufgaben:
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
+[^4]: Fassung gemäss Ziff. I 158 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 158 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: Fassung gemäss Ziff. III 29 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^8]: SR 412.101.241
