@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "643.111"
 title: "Ausführungsbestimmungen zum Allgemeinen Gebührengesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/643.111/versions/1138/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.111/versions/1729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12917"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Allgemeinen Gebührengesetz
 
-vom 07.06.2005 (Stand 01.01.2017)
+(AB AGG)
+
+vom 07.06.2005 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -59,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> Für die einzelnen Verwaltungsgeschäfte der Staatskanzlei werden folgende Gebühren erhoben (Beträge in Fr.):
 
-- a. Ausfertigung einer Bürgerrechtsurkunde
+- a. \* …
 - b Beglaubigung für das Ausland oder Ausstellung einer Apostille
 - c. Rechtskraftbescheinigung
 
@@ -122,7 +124,8 @@ Ursprüngliches Inkrafttreten: 1. Juli 2005
 
 Geändert durch
 
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- AB zur Bürgerrechtsverordnung vom 19. Dezember 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 69)
 
 OGS 2005, 39
 
@@ -134,6 +137,7 @@ OGS 2005, 39
 | 08.11.2016 | 01.01.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 64 |
 | 08.11.2016 | 01.01.2017 | Art. 2 Abs. 3 | eingefügt | OGS 2016, 64 |
 | 08.11.2016 | 01.01.2017 | Art. 2 Abs. 4 | eingefügt | OGS 2016, 64 |
+| 19.12.2017 | 01.01.2018 | Art. 4 Abs. 1, a. | aufgehoben | OGS 2017, 69 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -143,6 +147,7 @@ OGS 2005, 39
 | Art. 2 Abs. 1 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
 | Art. 2 Abs. 3 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
 | Art. 2 Abs. 4 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
+| Art. 4 Abs. 1, a. | 19.12.2017 | 01.01.2018 | aufgehoben | OGS 2017, 69 |
 
 [^1]: GDB 643.1
 [^2]: GDB 133.21
