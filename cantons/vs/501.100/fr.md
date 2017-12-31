@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "fr"
-version: "2015-05-22"
-source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/1876/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/2392/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la protection de la population et la gestion des situations pa
 
 (OPPEx)
 
-du 18.12.2013 (état 22.05.2015)
+du 18.12.2013 (état 01.01.2018)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -86,7 +86,7 @@ ordonne:
 
 <sup>2</sup> En situation d'urgence, si la décision n'est pas en possession de l'organe d'exécution, il est donné connaissance aux intéressés du motif et de l'objet de la mesure préventive contraignante. Celle-ci, comme par exemple un ordre d'évacuation, peut être diffusée au moyen des canaux d'information usuels (procédure "Information Catastrophe Alarme Radio Organisation", ci-après: ICARO).
 
-<sup>3</sup> L'ordonnance de la loi sur la police cantonale du 1<sup>er</sup> octobre 1986 est applicable pour le surplus aux interventions de la police cantonale.
+<sup>3</sup> L'ordonnance de la loi sur la police cantonale est applicable pour le surplus aux interventions de la police cantonale. \*
 
 # 4 Organe cantonal de conduite (OCC)
 
@@ -516,10 +516,12 @@ RCV BO/Abl. 52/2013
 |---|---|---|---|---|
 | 18.12.2013 | 01.01.2014 | Acte législatif | première version | BO/Abl. 52/2013 |
 | 13.05.2015 | 22.05.2015 | Art. 45 | révisé totalement | BO/Abl. 21/2015 |
+| 20.12.2017 | 01.01.2018 | Art. 9 al. 3 | modifié | BO/Abl. 52/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 18.12.2013 | 01.01.2014 | première version | BO/Abl. 52/2013 |
+| Art. 9 al. 3 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. 45 | 13.05.2015 | 22.05.2015 | révisé totalement | BO/Abl. 21/2015 |

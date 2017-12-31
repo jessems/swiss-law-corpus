@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2015-05-22"
-source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/1876/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/2392/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Bevölkerungsschutz und die Bewältigung von besonderen 
 
 (VBBAL)
 
-vom 18.12.2013 (Stand 22.05.2015)
+vom 18.12.2013 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -86,7 +86,7 @@ verordnet:
 
 <sup>2</sup> Im Notfall, wenn die Verfügung nicht im Besitz des Ausführungsorgans ist, werden die Betroffenen über den Grund und den Zweck der zwingenden Präventionsmassnahme in Kenntnis gesetzt. Diese, die beispielsweise in einem Evakuationsbefehl bestehen kann, kann über die üblichen Informationskanäle verbreitet werden (Verfahren "Information Catastrophe Alarme Radio Organisation", nachstehend: ICARO).
 
-<sup>3</sup> Die Verordnung zum Gesetz über die Kantonspolizei vom 1. Oktober 1986 gilt ausserdem für die Einsätze der Kantonspolizei.
+<sup>3</sup> Die Verordnung zum Gesetz über die Kantonspolizei gilt ausserdem für die Einsätze der Kantonspolizei. \*
 
 # 4 Kantonales Führungsorgan (KFO)
 
@@ -516,10 +516,12 @@ CSW BO/Abl. 52/2013
 |---|---|---|---|---|
 | 18.12.2013 | 01.01.2014 | Erlass | Erstfassung | BO/Abl. 52/2013 |
 | 13.05.2015 | 22.05.2015 | Art. 45 | totalrevidiert | BO/Abl. 21/2015 |
+| 20.12.2017 | 01.01.2018 | Art. 9 Abs. 3 | geändert | BO/Abl. 52/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 18.12.2013 | 01.01.2014 | Erstfassung | BO/Abl. 52/2013 |
+| Art. 9 Abs. 3 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. 45 | 13.05.2015 | 22.05.2015 | totalrevidiert | BO/Abl. 21/2015 |
