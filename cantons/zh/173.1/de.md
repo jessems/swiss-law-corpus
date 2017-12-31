@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/127999/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "pdf"
 ---
@@ -29,17 +29,15 @@ behörden
 
 § 3. Die Bezirksbehörden sind beim Entscheid über eine Straf- Unabhängigkeit
 sache oder ein Rechtsmittel an keine Weisungen gebunden, ausgenommen bei der Rückweisung durch eine höhere Instanz.
-§ 4. 1 Die Bezirksbehörden konstituieren sich selbst. Für die Kon- Geschäftsstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65–68 ordnung
-des Gemeindegesetzes2 sinngemäss.
-2 Die Bezirksbehörden können Kontroll- und Aufsichtsbefugnisse
-einzelnen Angestellten übertragen.7
+§ 4. Die Bezirksbehörden konstituieren sich selbst. Für die Kons- Geschäftstituierung und die Geschäftsordnung gelten §§ 6, 38–44, 46 und 52 des ordnung
+Gemeindegesetzes2 vom 20. April 2015 sinngemäss.18
 §§ 5 und 6.8
 § 7. Der Staat stellt den Bezirksbehörden die Amtsräume zur Amtsräume
 Verfügung.
 § 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden Berichterstattung
 jährlich Bericht über ihre Tätigkeit.
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 1
 
@@ -136,9 +134,13 @@ ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 16 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 17 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
 Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+18 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+19 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+20 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
+Horgen auf 1. Januar 2018 aus der Liste entfernt.
 2
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 3
 
@@ -155,8 +157,9 @@ Bezirk Affoltern: Hauptort Affoltern a. A. Zugehörige Gemeinden:
 Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen,
 Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Obfelden,
 Ottenbach, Rifferswil, Stallikon und Wettswil a. A.
-Bezirk Horgen: Hauptort Horgen. Zugehörige Gemeinden: Adliswil,
-Hirzel, Horgen, Hütten, Kilchberg, Langnau a. A., Oberrieden, Richterswil, Rüschlikon, Schönenberg, Thalwil und Wädenswil.
+Bezirk Horgen:20 Hauptort Horgen. Zugehörige Gemeinden: Adliswil,
+Horgen, Hütten, Kilchberg, Langnau a. A., Oberrieden, Richterswil,
+Rüschlikon, Schönenberg, Thalwil und Wädenswil.
 Bezirk Meilen: Hauptort Meilen. Zugehörige Gemeinden: Erlenbach,
 Herrliberg, Hombrechtikon, Küsnacht, Männedorf, Meilen, Oetwil a. S.,
 Stäfa, Uetikon a. S., Zollikon und Zumikon.
@@ -167,11 +170,10 @@ Bezirk Uster: Hauptort Uster. Zugehörige Gemeinden: Dübendorf,
 Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach, Uster, Volketswil und Wangen-Brüttisellen.
 Bezirk Pfäffikon:16, 17 Hauptort Pfäffikon. Zugehörige Gemeinden:
 Bauma, Fehraltorf, Hittnau, Illnau-Effretikon, Lindau, Pfäffikon, Russikon, Weisslingen, Wila und Wildberg.
-Bezirk Winterthur:14 Hauptort Winterthur. Zugehörige Gemeinden:
+Bezirk Winterthur:14, 19 Hauptort Winterthur. Zugehörige Gemeinden:
 Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th.,
-Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen,
-Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur
-und Zell.
+Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach,
+Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
 Bezirk Andelfingen: Hauptort Andelfingen. Zugehörige Gemeinden:
 Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf,
 Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen,
@@ -195,6 +197,6 @@ Bezirk Dietikon: Hauptort Dietikon. Zugehörige Gemeinden: Aesch,
 Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L.,
 Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen.
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 5
