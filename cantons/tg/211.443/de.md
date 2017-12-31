@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.443"
 title: "Verordnung des Regierungsrates über die amtliche Vermessung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90624/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18244"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die amtliche
 Vermessung
-vom 22. November 2011 (Stand 1. Januar 2012)
+vom 22. November 2011 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -37,7 +37,7 @@ Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragenen Person festzustelle
 die Mitwirkung verweigert, haftet für die entstehenden Mehrkosten.
 § 5
 Einsprache und Klage
-1 Nach dem Anbringen der Grenzzeichen ist den Grundeigentümerinnen und -eigentümern eine Einsprachefrist von 30 Tagen zu eröffnen, innert welcher sie die Grenz festsetzung beim Gemeinderat anfechten können.
+1 Nach dem Anbringen der Grenzzeichen ist den Grundeigentümerinnen und -eigentümern eine Einsprachefrist von 30 Tagen zu eröffnen, innert welcher sie die Grenzfestsetzung beim Gemeinderat anfechten können.
 2 Erfolgt eine Einsprache und erzielt der Gemeinderat keine Einigung, ist eine Frist
 von 30 Tagen zur Einreichung der zivilrechtlichen Klage anzusetzen.
 
@@ -57,6 +57,8 @@ Grenzzeichen
 1 Grundstücksgrenzen sind entsprechend den Vorgaben des Bundes zu vermarken.
 2 Die Gemeinden können entlang von Flur- und Waldstrassen auf das Anbringen von
 Grenzzeichen in Absprache mit dem Amt für Geoinformation teilweise verzichten.
+3 Auf das Anbringen von Grenzzeichen kann verzichtet werden, wenn dadurch die
+Bausubstanz beschädigt oder gefährdet wird. *
 § 7
 Gemeindegrenzen
 1 Die Gemeindegrenzen sind entlang von natürlichen oder künstlichen Grenzen wie
@@ -96,7 +98,7 @@ Einsprache
 Genehmigung
 1 Der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung
 erstellten Auszüge aus dem Grunddatensatz unterliegen der Genehmigung des Regierungsrates.
-2 Werden nicht rechtsrelevante Informationsebenen bearbeitet, erfolgt die Genehmigung durch das Amt für Geoinformation.
+2 Werden nicht rechtsrelevante Informationsebenen bearbeitet, erfolgt die Genehmigung durch das Departement. *
 3 Die Genehmigung erfolgt gestützt auf den Verifikationsbericht des Amtes für Geoinformation und eine Bescheinigung der auftraggebenden Stelle über die erfolgte öffentliche Auflage des Vermessungswerkes und die Erledigung aller Rechtsmittel, die
 gerichtlich anhängigen Fälle ausgenommen.
 
@@ -107,6 +109,9 @@ Zuständiges Amt
 Namen, soweit die Fachgesetzgebung nichts anderes bestimmt.
 2 Es ist insbesondere zuständig für die Festlegung der geografischen Namen der amtlichen Vermessung (Flurnamen, Ortsnamen, Geländenamen, Bodenbedeckung und
 Einzelobjekte).
+3 Es verwaltet die Daten des Thurgauer Namenbuchs, publiziert diese im ThurGIS
+und stellt sie berechtigten Dritten zur Verfügung. Die Nachführung dieser Daten hat
+es mit dem Schweizerischen Idiotikon abzusprechen und zu koordinieren. *
 § 13
 Nomenklaturkommission
 1 Die Nomenklaturkommission ist Fachstelle des Kantons für die geografischen Namen der amtlichen Vermessung.
@@ -133,8 +138,7 @@ Vergabe
 der Nachführung der amtlichen Vermessung (Nachführungsmandat).
 2 Das Nachführungsmandat wird in der Regel direkt vergeben.
 3 Wird eine Ausschreibung durchgeführt, sind die von der Konferenz der kantonalen
-Vermessungsämter und den Ingenieur-Geometern Schweiz erarbeiteten Empfehlungen für die Ausschreibung von Nachführungsmandaten in der amtlichen Vermessung
-einzuhalten.
+Vermessungsämter und den Ingenieur-Geometern Schweiz erarbeiteten Empfehlungen für die Ausschreibung von Nachführungsmandaten in der amtlichen Vermessung einzuhalten.
 4 Der Zuschlag ist im Amtsblatt zu publizieren.
 § 15
 Vertrag
@@ -167,7 +171,7 @@ RRV Amtliche Vermessung (RRV AV)
 
 § 18
 Meldepflicht der Fachstellen
-1 Die nach der Fachgesetzgebung zuständigen Stellen melden dem Nachführungs geometer:
+1 Die nach der Fachgesetzgebung zuständigen Stellen melden dem Nachführungsgeometer:
 1.
 Änderungen von Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung;
 2.
@@ -197,7 +201,7 @@ Rückmutation
 im Grundbuch eingetragen werden, setzt das Grundbuchamt unter der Androhung
 der Rückmutation eine Frist von höchstens drei Monaten an.
 2 Nach unbenütztem Fristablauf erteilt das Grundbuchamt dem Nachführungsgeometer den Auftrag zur Rückmutation der Grenzänderung.
-3 Die Kosten gehen zu Lasten der Person, die den ursprünglichen Vermessungsauf trag erteilt hat.
+3 Die Kosten gehen zu Lasten der Person, die den ursprünglichen Vermessungsauftrag erteilt hat.
 
 1)
 
@@ -232,32 +236,19 @@ verursacht hat.
 Zuständigkeit des Kantons
 1 Das Amt für Geoinformation ist für die periodische Nachführung und für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse zuständig.
 § 26
-Öffentliche Auflage
-1 Die öffentliche Auflage ist gemäss § 9 anzukündigen und durchzuführen.
-2 Wird eine Informationsveranstaltung im Sinne von § 27 durchgeführt, kann auf die
-Zustellung eines Güterzettels an Grundeigentümerinnen und -eigentümer mit Wohnsitz im betroffenen Gebiet verzichtet werden.
+Information der Grundeigentümerinnen und -eigentümer *
+1 Der Abschluss der periodischen Nachführung ist im Amtsblatt zu publizieren mit
+dem Hinweis, dass ausschliesslich nicht rechtsverbindliche Angaben zu den Liegenschaften aktualisiert worden sind. *
+2 … *
 3 Auf Verlangen ist den Grundeigentümerinnen und -eigentümern gegen Gebühr ein
 Planausschnitt über ihre Liegenschaften oder flächenmässig ausgeschiedene selbständige und dauernde Rechte zuzustellen.
-§ 27
-Informationsveranstaltung
-1 Vor der öffentlichen Auflage kann im betroffenen Gebiet eine öffentliche Informationsveranstaltung durchgeführt werden.
+§ 27–28 * …
 
 6
 
 RRV Amtliche Vermessung (RRV AV)
 
 211.443
-
-Die Veranstaltung ist im kantonalen Amtsblatt und in den Publikationsorganen der
-Gemeinden des betroffenen Gebietes anzukündigen.
-3 An der Veranstaltung ist insbesondere über die geplanten Änderungen und die Einsprachemöglichkeiten zu informieren.
-2
-
-§ 28
-Einsprache
-1 Gegen die aufgelegte Nachführung und die Angaben im Güterzettel kann innerhalb
-der angesetzten Frist beim Amt für Geoinformation Einsprache erhoben werden.
-2 Im Einspracheverfahren sind die betroffenen kantonalen Fachstellen anzuhören.
 
 5.4. Unterhalt
 § 29
@@ -281,19 +272,14 @@ Datenhaltung (Verwaltung, Sicherung und Aufbewahrung).
 Aufgaben des Kantons
 1 Dem Amt für Geoinformation obliegt der Unterhalt der Lage- und Höhenfixpunkte
 2 sowie der Kantonsgrenze.
+2 Es regelt den Unterhalt und die Dokumentation der historischen Hoheitsgrenzzeichen in Zusammenarbeit mit dem Amt für Denkmalpflege und dem Staatsarchiv. *
 
 6. Weitere Bestimmungen
 § 31
 Beglaubigung
-1 Einen Auszug aus der amtlichen Vermessung darf nur amtlich beglaubigen, wer das
-Nachführungsmandat beziehungsweise die Stellvertretung für das entsprechende Gebiet hat.
-
-7
-
-211.443
-
-RRV Amtliche Vermessung (RRV AV)
-
+1 Einen Auszug aus der amtlichen Vermessung darf nur amtlich beglaubigen, wer
+das Nachführungsmandat beziehungsweise die Stellvertretung für das entsprechende
+Gebiet hat.
 § 32
 Beitragskürzung
 1 Das Departement kann Beiträge an die Kosten der amtlichen Vermessung verweigern oder kürzen, wenn nicht das wirtschaftlich günstigste Angebot berücksichtigt
@@ -304,6 +290,13 @@ wurde.
 § 33
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Regierungsrates über die amtliche Vermessung vom 28. November 1998 wird aufgehoben.
+
+7
+
+211.443
+
+RRV Amtliche Vermessung (RRV AV)
+
 § 34
 Inkrafttreten
 1 Diese Verordnung tritt auf den 1. Januar 2012 in Kraft.
@@ -317,17 +310,62 @@ RRV Amtliche Vermessung (RRV AV)
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 6 Abs. 3
+§ 11 Abs. 2
+§ 12 Abs. 3
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 27
+§ 28
+§ 30 Abs. 2
 
 Beschluss
 22.11.2011
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 Amtsblatt
 ABl. 47/2011
+50/2017
+50/2017
+50/2017
+50/2017
+50/2017
+50/2017
+50/2017
+50/2017
+50/2017
 
 9
