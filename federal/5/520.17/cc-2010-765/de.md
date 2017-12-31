@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Verordnung vom 20. Oktober 2010 über die Organisation von Einsätzen bei ABC- und Naturereignissen (ABCN-Einsatzverordnung)"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20150201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Naturereignissen
 520.17
 
 (ABCN-Einsatzverordnung)
-vom 20. Oktober 2010 (Stand am 1. Februar 2015)
+vom 20. Oktober 2010 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
@@ -49,9 +49,6 @@ Organisation
 1 Für die Zusammenarbeit bei ABCN-Ereignissen und die Koordination der Einsätze
 
 wird ein Bundesstab (BST ABCN) eingesetzt.
-2 Der BST ABCN verfügt über einen Ausschuss und eine permanente Stabsstelle
-
-(ABCN-Stabsstelle).
 
 AS 2010 5395
 1
@@ -61,7 +58,11 @@ SR 510.10
 3
 SR 814.50
 4
-SR 818.101
+[AS 1974 1071, 1985 1992 Ziff. I 2, 1991 362 Ziff. II 405, 1997 1155 Anhang Ziff. 5,
+2000 1891 Ziff. III 2, 2001 2790 Anhang Ziff. 6, 2003 4803 Anhang Ziff. 7, 2004 4763
+Anhang Ziff. II 3, 2005 2293, 2006 2197 Anhang Ziff. 95 4137, 2008 3437 Ziff. II 34,
+2012 7281. AS 2015 1435 Art. 85 Ziff. 1]. Siehe heute: das Epidemiengesetz vom
+28. Sept. 2012 (SR 818.101).
 5
 SR 916.40
 6
@@ -70,9 +71,13 @@ SR 814.01
 1
 
 520.17
-Art. 3
 
 Bevölkerungs- und Zivilschutz
+
+2 Der BST ABCN verfügt über einen Ausschuss und eine permanente Stabsstelle
+
+(ABCN-Stabsstelle).
+Art. 3
 
 Zusammenarbeit
 
@@ -148,24 +153,24 @@ der Oberzolldirektor oder die Oberzolldirektorin (OZD);
 
 m. der Direktor oder die Direktorin des Bundesamtes für Landwirtschaft
 (BLW);
-n.
-
 7
 
 8
 
 2
 
-der Delegierte oder die Delegierte für wirtschaftliche Landesversorgung
-(WL);
-
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Dieser Stab wurde inzwischen aufgelöst.
 
 ABCN-Einsatzverordnung
 
 520.17
+
+n.
+
+der Delegierte oder die Delegierte für wirtschaftliche Landesversorgung
+(WL);
 
 o.
 
@@ -228,12 +233,10 @@ b.
 
 Er koordiniert die vorsorgliche Planung zur Bewältigung von ABCNEreignissen.
 
-c.
-
-Er koordiniert die Ausbildungen zur Bewältigung von ABCN-Ereignissen
-und überprüft die Einsatzbereitschaft durch regelmässige Übungen.
-
+c.9 Er überprüft die Einsatzbereitschaft durch regelmässige Übungen.
 2 Im Ereignisfall übernimmt er zusätzlich folgende Aufgaben:
+
+9
 
 a.
 
@@ -246,6 +249,15 @@ Er beantragt dem Bundesrat die Massnahmen zur Bewältigung eines ABCNEreignisses
 c.
 
 Er koordiniert die Massnahmen nach Buchstabe b und vollzieht sie.
+
+Fassung gemäss Anhang 11 Ziff. 3 der Strahlenschutzverordnung vom 26. April 2017, in
+Kraft seit 1. Jan. 2018 (AS 2017 4261).
+
+3
+
+520.17
+
+Bevölkerungs- und Zivilschutz
 
 d.
 
@@ -260,11 +272,6 @@ Bundesämter.
 f.
 
 Er koordiniert den Einsatz der zusätzlich erforderlichen Ressourcen.
-3
-
-520.17
-
-Bevölkerungs- und Zivilschutz
 
 3 Dem BST ABCN stehen zur Erfüllung dieser Aufgaben insbesondere folgende
 
@@ -328,6 +335,8 @@ der Chef oder die Chefin des FST A.
 
 2 Der Ausschuss hat folgende Aufgaben:
 
+4
+
 a.
 
 Er zieht bei Bedarf weitere Amtsdirektoren und Amtsdirektorinnen sowie
@@ -341,6 +350,10 @@ c.
 
 Er bereitet die Sitzungen des BST ABCN vor.
 
+ABCN-Einsatzverordnung
+
+520.17
+
 3 Im Ereignisfall entscheidet der Ausschuss aufgrund der aktuellen Lage und deren
 
 Entwicklung über die Zusammensetzung und das Aufgebot des BST ABCN sowie
@@ -348,13 +361,7 @@ Entwicklung über die Zusammensetzung und das Aufgebot des BST ABCN sowie
 4 Ist der Ausschuss aus zeitlichen Gründen nicht in der Lage, einen Entscheid zu
 
 fällen, so entscheidet zunächst der Direktor oder die Direktorin des BABS.
-4
-
-ABCN-Einsatzverordnung
-
 Art. 8
-
-520.17
 
 ABCN-Stabsstelle des BST ABCN
 
@@ -432,7 +439,7 @@ Kantonen.
 
 Bevölkerungs- und Zivilschutz
 
-2a. Abschnitt:9 Elektronische Lagedarstellung Bevölkerungsschutz
+2a. Abschnitt:10 Elektronische Lagedarstellung Bevölkerungsschutz
 Art. 9a
 
 Verantwortliches Organ
@@ -487,7 +494,7 @@ Einsatz
 Der BST ABCN wird eingesetzt, wenn Bevölkerung, Tiere und Umwelt durch
 erhöhte Radioaktivität gefährdet sind oder sein könnten.
 
-9
+10
 
 6
 
@@ -515,11 +522,8 @@ ist, und ordnet bei unmittelbarer Gefährdung Sofortmassnahmen zum Schutz
 der Bevölkerung an. Es stützt sich dabei auf das Dosis-Massnahmenkonzept
 (DMK) nach Anhang 1.
 
-b.
-
-Es beschafft die Daten und Informationen zur Erstellung der radiologischen
-Lage und stellt deren Auswertung sicher.
-
+b.11 Es beschafft die Daten und Informationen zur Erstellung der radiologischen
+Lage und stellt deren Auswertung für die Anordnung von Schutzmassnahmen in der Akutphase sicher.
 c.
 
 Es warnt die Behörden von Bund und Kantonen sowie ausgewählte Speziallaboratorien.
@@ -561,14 +565,16 @@ Art. 13
 Einsatz
 
 Im Ereignisfall kann der BST ABCN auf Antrag des Eidgenössischen Departements
-des Innern, des Departement für Wirtschaft, Bildung und Forschung10 oder des
+des Innern, des Departement für Wirtschaft, Bildung und Forschung12 oder des
 Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation
 die Koordination übernehmen.
+11
+12
 
-10
-
+Fassung gemäss Anhang 11 Ziff. 3 der Strahlenschutzverordnung vom 26. April 2017, in
+Kraft seit 1. Jan. 2018 (AS 2017 4261).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 
 7
 
@@ -723,7 +729,7 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 Bevölkerungs- und Zivilschutz
 
-Anhang 1
+Anhang 113
 (Art. 11 Abs. 2a)
 
 Dosis-Massnahmenkonzept
@@ -755,12 +761,17 @@ Weitere wichtige Entscheidungsfaktoren sind insbesondere:
 
 4.
 
-10
-
 Für jede der hauptsächlich in Frage kommenden Schutzmassnahmen gilt
 eine Dosisschwelle. Liegt die erwartete Dosis oberhalb der Dosisschwelle,
 so ist die betreffende Schutzmassnahme, wenn irgend möglich und sinnvoll,
 anzuordnen. Die Entscheidungsfaktoren nach Ziffer 3 sind dabei zu berücksichtigen.
+
+13
+
+Bereinigt gemäss Anhang 11 Ziff. 3 der Strahlenschutzverordnung vom 26. April 2017, in
+Kraft seit 1. Jan. 2018 (AS 2017 4261).
+
+10
 
 520.17
 
@@ -832,11 +843,6 @@ Gebiete, für die Massnahmen nach Absatz 5 ergriffen wurden, sowie für Gebiete,
 beziehungsweise bis zum Alpenkamm gilt. Die übrigen Massnahmen richten
 sich nach der Lebensmittelgesetzgebung.
 
-8.
-
-In der Akutphase ist das BABS für die Berechnung, Bilanzierung und Überprüfung der Dosen der Bevölkerung verantwortlich. In allen übrigen Fällen
-liegt die Verantwortung beim BAG.
-
 11
 
 520.17
@@ -848,14 +854,14 @@ Anhang 2
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 17. Oktober 200711 über die Einsatzorganisation bei erhöhter
+Die Verordnung vom 17. Oktober 200714 über die Einsatzorganisation bei erhöhter
 Radioaktivität wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…12
+…15
 
-11
-12
+14
+15
 
 12
 
