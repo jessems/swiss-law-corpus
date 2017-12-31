@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20171201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er décembre 2017)
+du 9 janvier 2012 (Etat le 1er janvier 2018)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011 sur les
@@ -149,25 +149,25 @@ prot. n° 26
 Différence de prix
 déterminante Suisse – UE
 
-215.10
-238.95
-255.55
+230.45
+267.45
+366.60
 
-204.35
-227.00
-242.75
+195.90
+227.35
+311.60
 
 201.10
 323.65
 642.80
 
-201.10
-227.00
-242.75
+195.90
+227.35
+311.60
 
-5
-5
-5
+15
+15
+15
 
  
 
@@ -203,21 +203,21 @@ réduction
 Différence de prix déterminante Suisse –
 autres pays
 
-216.35
-287.85
-365.85
+229.40
+298.90
+418.30
 
-5
-5
-5
+15
+15
+15
 
-205.55
-273.45
-347.55
+195.00
+254.05
+355.55
 
-205.55
-273.45
-347.55
+195.00
+254.05
+355.55
 
 fr./100 kg
 
@@ -225,8 +225,8 @@ fr./100 kg
 monde
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise
-à jour selon le ch. I de l’O du DFF du 6 déc. 2017, en vigueur depuis le 1er déc. 2017
-(RO 2017 7661).
+à jour selon le ch. I de l’O du DFF du 17 janv. 2018, en vigueur depuis le 1er janv. 2018
+(RO 2018 275).
 RS 632.10, annexe
 Prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
 (RS 0.632.401.2).
@@ -279,11 +279,11 @@ b
 
 =
 
-310.70
+326.90
 
 =
 
-584.80
+569.50
 
 3.2 Exportations vers d’autres pays, sous réserve de l’art. 2, al. 2
 Taux en fr.
@@ -323,11 +323,11 @@ MMP
 
 =
 
-478.50
+433.10
 
 =
 
-596.10
+565.70
 
 VMP
 
@@ -373,11 +373,11 @@ VMP
 
 =
 
-288.60
+373.60
 
 =
 
-607.80
+520.80
 
 BUT
 
@@ -402,6 +402,8 @@ a
 
 BUT
 
+Taux protéine du lait monde =
+
 b
 
 BUT
@@ -416,8 +418,6 @@ BUT
 c monde  a
 BUT
 
-Taux protéine du lait monde =
-
 VMP
 
 VMP
@@ -427,11 +427,11 @@ VMP
 
 =
 
-415.80
+426.60
 
 =
 
-661.40
+572.50
 
 BUT
 
@@ -446,14 +446,10 @@ des douanes7
 ex 0401.2010/2090
 ex 0401.5020
 
-7
+B
 
-4
-
-RS 632.10, annexe
-
-Désignation des
-produits de base
+Désignation des produits
+de base
 
 Lait frais
 Crème fraîche
@@ -465,18 +461,11 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-30 %
+34 %
 15 %
 
-38 %
+35 %
 15 %
-
-Taux des contributions à l’exportation de produits agricoles de base.
-O du DFF
-
-B
-
-632.111.723.1
 
 Taux des contributions à l’exportation pour les matières
 de base autres que celles du lait
@@ -496,52 +485,71 @@ ex
 2918
 ex
 3089
+
+7
+8
+
+4
+
+RS 632.10, annexe
+RS 632.10, annexe
+
+Taux en fr. par 100 kg
+Pour les exportations vers
+les Etats membres de l’UE
+
+Pour les exportations vers les
+autres pays
+
+34.10a
+34.10a
+34.10a
+34.10a
+34.10a
+34.10a
+34.10a
+34.10a
+18.70c
+
+32.75b
+32.75b
+32.75b
+32.75b
+32.75b
+32.75b
+32.75b
+32.75b
+18.70c
+
+Taux des contributions à l’exportation de produits agricoles de base.
+O du DFF
+
+Numéro du tarif des douanes8
+
+Taux en fr. par 100 kg
+Pour les exportations vers
+les Etats membres de l’UE
+
 a
 
 b
 
 c
 
-8
+632.111.723.1
 
-Taux en fr. par 100 kg
-Pour les exportations vers
-les Etats membres de l’UE
+Pour les exportations vers les
+autres pays
 
-Pour les exportations
-vers les autres pays
-
-26.65a
-26.65a
-26.65a
-26.65a
-26.65a
-26.65a
-26.65a
-26.65a
-14.40c
-
-24.65b
-24.65b
-24.65b
-24.65b
-24.65b
-24.65b
-24.65b
-24.65b
-14.40c
-
-Le taux des contributions à l’exportation se calcule sur la base de la
-différence de prix Suisse – UE pour la farine de blé tendre reprise
-dans le prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2). Il est réduit de 50 %.
-Le taux des contributions à l’exportation se calcule sur la base de la
-différence de prix Suisse – Marché mondial pour la farine de blé
-tendre. Il est réduit de 50 %.
-Le taux des contributions à l’exportation correspond au droit de
-douane perçu sur les germes de froment (blé) pour dégraissage partiel
-pour l’alimentation humaine. Il est réduit de 50 %.
-
-RS 632.10, annexe
+Le taux des contributions à l’exportation se calcule sur la base de la différence
+de prix Suisse – UE pour la farine de blé tendre reprise dans le prot. no 2 du 22
+juillet 1972 concernant certains produits agricoles transformés
+(RS 0.632.401.2). Il est réduit de 35 %.
+Le taux des contributions à l’exportation se calcule sur la base de la différence
+de prix Suisse – Marché mondial pour la farine de blé tendre. Il est réduit de
+35 %.
+Le taux des contributions à l’exportation correspond au droit de douane perçu
+sur les germes de froment (blé) pour dégraissage partiel pour l’alimentation humaine. Il est réduit de 35 %.
 
 5
 
