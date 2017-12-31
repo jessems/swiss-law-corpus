@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "351.115"
 title: "Heilmittel- und Betäubungsmittelverordnung"
 lang: "de"
-version: "2010-05-25"
-source: "https://www.lexfind.ch/tolv/5351/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/5354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1429"
 format: "pdf"
 ---
@@ -12,10 +12,11 @@ format: "pdf"
 351.115
 
 Heilmittel- und Betäubungsmittelverordnung (HBV)
-Vom 11. November 2009 (Stand 25. Mai 2010)
+Vom 11. November 2009 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 40 Abs. 3, 42 Abs. 3, 43 Abs. 2 lit. a und c sowie 57 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 1),
+gestützt auf die §§ 40 Abs. 3, 42 Abs. 3, 43 Abs. 2 sowie 57 des Gesundheitsgesetzes
+(GesG) vom 20. Januar 2009 1), *
 beschliesst:
 
 1. Einleitung
@@ -84,9 +85,8 @@ Departement mitzuteilen. Es trifft die erforderlichen Anordnungen.
 Das Departement kann vollzugserläuternde Richtlinien erlassen, welche insbesondere Details zu den einzureichenden Unterlagen und zum Verfahren enthalten.
 § 5
 Qualitätssicherung
-Jedes Detailhandelsgeschäft hat ein anerkanntes Qualitätssicherungssystem anzuwenden, das dem Risiko der Berufstätigkeit angemessen ist. Vom Berufsverband
-anerkannte oder gleichwertige Qualitätssicherungssysteme gelten als angemessen.
 1
+Jedes Detailhandelsgeschäft hat ein anerkanntes Qualitätssicherungssystem anzuwenden, das dem Risiko der Berufstätigkeit angemessen ist. Vom Berufsverband anerkannte oder gleichwertige Qualitätssicherungssysteme gelten als angemessen.
 
 1)
 2)
@@ -101,20 +101,19 @@ Berichtigung: AGS 2010 S. 38
 § 6
 Räumlichkeiten und Einrichtungen
 1
-Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung
-einer Apotheke ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten
+Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung einer Apotheke ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten
 und Einrichtungen gemäss den vollzugserläuternden Richtlinien des Departements
 vorhanden sind, die eine fachgerechte Herstellung, Lagerung und Abgabe der Heilmittel erlauben.
 § 7
 Herstellung von Arzneimitteln
+1
 Die Betriebsbewilligung beinhaltet das Recht auf Herstellung von Arzneimitteln
 nach Formula magistralis, Formula officinalis und nach eigener Formel.
 2
 Die gesamtverantwortliche Leitungsperson sorgt für eine lückenlose Dokumentation, welche die zur Beurteilung der Herstellung gemäss Absatz 1 erforderlichen Angaben und Unterlagen enthält. Sie muss im Zeitpunkt der Kontrolle in der Lage sein,
 diese Dokumentation den Inspektionsorganen zur Kontrolle vorzulegen.
 3
-Bei der Herstellung von Arzneimitteln nach Formula magistralis sind diese mit
-folgenden Angaben zu kennzeichnen:
+Bei der Herstellung von Arzneimitteln nach Formula magistralis sind diese mit fol genden Angaben zu kennzeichnen:
 a)
 Name und Praxisadresse der ausstellenden Person in Druckschrift,
 b)
@@ -131,10 +130,9 @@ g)
 Identifikationsnummer,
 h)
 Name und Adresse der Apotheke.
-1
-
 § 8
 Pflichten der gesamtverantwortlichen Leitungsperson
+1
 Der gesamtverantwortlichen Leitungsperson obliegt die Aufsicht über das Apothekenpersonal.
 2
 Sie ist dafür verantwortlich, dass
@@ -150,7 +148,6 @@ in zweckdienlicher Art über den Notfalldienst informiert wird,
 e)
 die Apotheke durch ein grünes Kreuz, das den Normen des Schweizerischen
 Apothekervereins entspricht, gut sichtbar gekennzeichnet ist.
-1
 
 3
 
@@ -176,25 +173,24 @@ Ausführung
 Rezepte sind durch eine Apothekerin oder einen Apotheker persönlich oder unter
 deren Aufsicht auszuführen.
 2
-Auf den auszuführenden Rezepten für rezeptpflichtige Heilmittel sind bei jeder
-Abgabe der Name der Apotheke und das Datum der Abgabe zu vermerken.
+Auf den auszuführenden Rezepten für rezeptpflichtige Heilmittel sind bei jeder Abgabe der Name der Apotheke und das Datum der Abgabe zu vermerken.
 3
 Die Ausführung des Rezepts richtet sich nach den Vorschriften der ausstellenden
-Person. Bei Unstimmigkeiten im Rezept nimmt die Apotheke Kontakt mit der ausstellenden Person auf.
+Person. Bei Unstimmigkeiten im Rezept nimmt die Apotheke Kontakt mit der aus stellenden Person auf.
 4
 Im Verdachtsfall klärt die Apotheke die Gültigkeit des Rezepts ab. Lässt sich der
-Verdacht nicht vollständig beseitigen, informiert die Apotheke umgehend die Kantonsapothekerin oder den Kantonsapotheker und übergibt ihr oder ihm das Rezept.
-Die Kantonsapothekerin oder der Kantonsapotheker trifft die notwendigen Anordnungen.
+Verdacht nicht vollständig beseitigen, informiert die Apotheke umgehend die
+Kantonsapothekerin oder den Kantonsapotheker und übergibt ihr oder ihm das Rezept. Die Kantonsapothekerin oder der Kantonsapotheker trifft die notwendigen Anordnungen.
 § 11
 Abgabe ohne Rezept
+1
 In begründeten Fällen darf die Apotheke ein rezeptpflichtiges Heilmittel auch ohne
 Rezept abgeben.
 2
-Die Abgabe ist mit den erforderlichen Angaben zu dokumentieren und die behandelnde Ärztin oder der behandelnde Arzt ist so bald als möglich darüber zu informieren.
-1
-
+Die Abgabe ist mit den erforderlichen Angaben zu dokumentieren und die behan delnde Ärztin oder der behandelnde Arzt ist so bald als möglich darüber zu informieren.
 § 12
 Apotheke und Drogerie
+1
 Wird einer Apotheke eine Drogerie angegliedert und will sie als solche bezeichnet
 werden, muss eine Drogistin oder ein Drogist, die oder der die Voraussetzungen zur
 Erteilung einer Berufsausübungsbewilligung erfüllt, zu mindestens 50 % angestellt
@@ -203,7 +199,6 @@ sein.
 Bei Abwesenheit der Drogistin oder des Drogisten hat die gesamtverantwortliche
 Leitungsperson der Apotheke die Fachkompetenz im Drogeriebereich auf andere
 Weise sicherzustellen.
-1
 
 1)
 
@@ -220,28 +215,24 @@ Wird die in Absatz 1 genannte Bedingung nicht erfüllt, kann sich die Apotheke a
 Abgrenzung
 1
 Die Führung einer Apotheke in den Gebäulichkeiten eines anderen Geschäfts ist
-nur zulässig, wenn sie räumlich und baulich klar vom übrigen Geschäftsbereich
-abgegrenzt ist.
+nur zulässig, wenn sie räumlich und baulich klar vom übrigen Geschäftsbereich abgegrenzt ist.
 
 2.3. Drogerien
 § 14
 Räumlichkeiten und Einrichtungen
 1
-Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung
-einer Drogerie ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten
-und Einrichtungen gemäss den vollzugserläuternden Richtlinien des Departements
-vorhanden sind, die eine fachgerechte Herstellung, Lagerung und Abgabe der Heilmittel erlauben.
+Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung einer Drogerie ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten und
+Einrichtungen gemäss den vollzugserläuternden Richtlinien des Departements vorhanden sind, die eine fachgerechte Herstellung, Lagerung und Abgabe der Heilmittel
+erlauben.
 § 15
 Herstellung von Arzneimitteln
-Denjenigen Drogerien, welche Arzneimittel nach Formula officinalis und nach
-eigener Formel herstellen, wird auf Antrag hin die Berechtigung dazu mit der Betriebsbewilligung erteilt.
-2
-Die verantwortliche Leitungsperson sorgt für eine lückenlose Dokumentation,
-welche die zur Beurteilung der Herstellung erforderlichen Angaben und Unterlagen
-enthält. Sie muss im Zeitpunkt der Kontrolle in der Lage sein, diese Dokumentation
-den Inspektionsorganen zur Kontrolle vorzulegen.
 1
-
+Denjenigen Drogerien, welche Arzneimittel nach Formula officinalis und nach
+eigener Formel herstellen, wird auf Antrag hin die Berechtigung dazu mit der
+Betriebsbewilligung erteilt.
+2
+Die verantwortliche Leitungsperson sorgt für eine lückenlose Dokumentation, welche die zur Beurteilung der Herstellung erforderlichen Angaben und Unterlagen enthält. Sie muss im Zeitpunkt der Kontrolle in der Lage sein, diese Dokumentation
+den Inspektionsorganen zur Kontrolle vorzulegen.
 § 16
 Pflichten der gesamtveranwortlichen Leitungsperson
 1
@@ -255,10 +246,9 @@ der Name und die korrekte Berufsbezeichnung der gesamtverantwortlichen
 Leitungsperson gut sichtbar an der Eingangstür angebracht ist.
 § 17
 Abgrenzung
+1
 Die Führung einer Drogerie in den Gebäulichkeiten eines anderen Geschäfts ist nur
 zulässig, wenn sie räumlich und baulich klar vom übrigen Geschäftsbereich abgegrenzt ist. § 12 bleibt vorbehalten.
-
-1
 
 5
 
@@ -268,7 +258,8 @@ zulässig, wenn sie räumlich und baulich klar vom übrigen Geschäftsbereich ab
 Voraussetzungen der Abgabebewilligung
 1
 Die Bewilligung zur Abgabe von Tierarzneimitteln an eine Tierärztin oder einen
-Tierarzt wird erteilt, wenn zweckmässige Räumlichkeiten und Einrichtungen vorhanden sind, die eine fachgerechte Lagerung und Abgabe der Tierarzneimittel gewährleisten.
+Tierarzt wird erteilt, wenn zweckmässige Räumlichkeiten und Einrichtungen vorhanden sind, die eine fachgerechte Lagerung und Abgabe der Tierarzneimittel
+gewährleisten.
 2
 Die Abgabebewilligung wird auf 10 Jahre befristet. Sie ist nicht übertragbar und
 kann erneuert werden.
@@ -277,11 +268,10 @@ kann erneuert werden.
 § 19
 Spitäler und Heime ohne Apotheke
 1
-Spitäler und Heime, welche keine eigene Apotheke betreiben, müssen die Verantwortung für die Abgabe von Heilmitteln mittels Vertrag einer Apothekerin oder
-einem Apotheker mit Berufsausübungsbewilligung übertragen.
+Spitäler und Heime, welche keine eigene Apotheke betreiben, müssen die Verantwortung für die Abgabe von Heilmitteln mittels Vertrag einer Apothekerin oder einem Apotheker mit Berufsausübungsbewilligung übertragen.
 2
-Dieser Vertrag muss insbesondere ein den konkreten Verhältnissen des Spitals
-oder Heims angemessenes Pensum vorsehen und ist dem Departement einzureichen.
+Dieser Vertrag muss insbesondere ein den konkreten Verhältnissen des Spitals oder
+Heims angemessenes Pensum vorsehen und ist dem Departement einzureichen.
 
 2.6. Weitere Detailhandelsgeschäfte
 § 20
@@ -297,7 +287,7 @@ Abgabe an Gewerbeausstellungen
 1
 Die Abgabe von Heilmitteln an Gewerbeausstellung durch Apotheken und Drogerien bedarf eine vorgängige Bewilligung des Departements.
 2
-Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsgemäss Abgabe der Heilmittel sichergestellt ist.
+Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsge mäss Abgabe der Heilmittel sichergestellt ist.
 
 6
 
@@ -311,14 +301,15 @@ Die Sicherstellung der Fachberatung wird durch die Inspektionsorgane anhand der
 betrieblichen Verhältnisse überprüft.
 § 23
 Anwendung von Arzneimitteln
-Personen gemäss Art. 27a Abs. 2 lit. a–d der Verordnung über die Arzneimittel
-(Arzneimittelverordnung, VAM) vom 17. Oktober 2001 1) sind berechtigt, die in
-ihrem Beruf notwendigen Arzneimittel anzuwenden.
-
 1
-
+Personen gemäss Art. 27a Abs. 2 lit. a–d der Verordnung über die Arzneimittel
+(Arzneimittelverordnung, VAM) vom 17. Oktober 2001 1) sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
+2
+Naturheilpraktikerinnen und Naturheilpraktiker unter eidgenössisch anerkanntem
+Diplom sind zur Anwendung von Arzneimitteln der Abgabekategorien C und D berechtigt. *
 § 24
 Privatapotheke von Ärztinnen und Ärzten
+1
 Ein Notfall gemäss § 44 Abs. 1 GesG liegt vor, wenn aus medizinischer Sicht mit
 der Abgabe des Arzneimittels nicht so lange zugewartet werden kann, wie im konkreten Fall die Medikamentenbeschaffung in der nächstgelegenen Apotheke dauern
 würde.
@@ -345,7 +336,6 @@ b)
 Entzug oder Erlöschen der Berufsausübungsbewilligung.
 7
 Die Bewilligung kann entzogen werden, wenn sich die für die Bewilligungserteilung massgebenden Verhältnisse verändert haben.
-1
 
 1)
 
@@ -354,7 +344,6 @@ SR 812.212.21
 7
 
 351.115
-
 § 25
 Bewilligung zur Lagerung von Blut und Blutprodukten
 1
@@ -374,8 +363,7 @@ fünf Jahre erteilt. Sie ist nicht übertragbar.
 § 26
 Kantonsapothekerin oder Kantonsapotheker
 1
-Unter der Leitung der Kantonsapothekerin oder des Kantonsapothekers finden
-regelmässig Inspektionen der Detailhandelsgeschäfte statt. Vorbehalten bleibt § 27.
+Unter der Leitung der Kantonsapothekerin oder des Kantonsapothekers finden regelmässig Inspektionen der Detailhandelsgeschäfte statt. Vorbehalten bleibt § 27.
 2
 Inspektionen finden immer statt
 a)
@@ -393,52 +381,43 @@ Bei begründetem Anlass können Inspektionen auch bei weiteren Personen, welche
 Heilmittel abgeben oder anwenden, wie namentlich Ärztinnen und Ärzte oder Personen gemäss § 23, durchgeführt werden.
 § 27
 Kantonstierärztin oder Kantonstierarzt
-Unter der Leitung der Kantonstierärztin oder des Kantonstierarztes finden regelmässige Inspektionen von Tierarztpraxen sowie Zoo- und Imkerfachgeschäften statt.
-
 1
+Unter der Leitung der Kantonstierärztin oder des Kantonstierarztes finden regelmässige Inspektionen von Tierarztpraxen sowie Zoo- und Imkerfachgeschäften statt.
 
 5. Betäubungsmittel
 § 28
 Zuständigkeiten
 1
-Dem Departement obliegt die Aufsicht über das Betäubungsmittelwesen. Es ist
-unter Vorbehalt von Absatz 3 zuständig für die Erteilung und den Entzug von Bewilligungen gemäss den Bestimmungen des eidgenössischen Betäubungsmittelrechts.
-
+Dem Departement obliegt die Aufsicht über das Betäubungsmittelwesen. Es ist unter Vorbehalt von Absatz 3 zuständig für die Erteilung und den Entzug von Bewilligungen gemäss den Bestimmungen des eidgenössischen Betäubungsmittelrechts.
+2
+Im Übrigen liegt die Zuständigkeit zum Vollzug der Betäubungsmittelgesetzgebung
+bei der Kantonsapothekerin oder dem Kantonsapotheker. Sie oder er sorgt insbesondere für die Durchführung der Kontrollen sowie die Entsorgung von beschlagnahmten Betäubungsmitteln.
 8
 
 351.115
-2
-
-Im Übrigen liegt die Zuständigkeit zum Vollzug der Betäubungsmittelgesetzgebung bei der Kantonsapothekerin oder dem Kantonsapotheker. Sie oder er
-sorgt insbesondere für die Durchführung der Kontrollen sowie die Entsorgung von
-beschlagnahmten Betäubungsmitteln.
 3
+
 Zuständig für die Bewilligung von Betäubungsmittel-Substitutions-programmen ist
 die Kantonsärztin oder der Kantonsarzt.
 § 29
 Betäubungsmittelrezepte
-Rezepte für Betäubungsmittel sind auf den von der Kantonsärztin oder dem Kantonsarzt abgegebenen nummerierten Rezeptformularen auszustellen.
-
 1
-
+Rezepte für Betäubungsmittel sind auf den von der Kantonsärztin oder dem Kantonsarzt abgegebenen nummerierten Rezeptformularen auszustellen.
 § 30
 Lagerung von Betäubungsmitteln
+1
 Betäubungsmittel müssen in einbruchsicheren Schränken aufbewahrt werden. Die
 Kantonsapothekerin oder der Kantonsapotheker kann weitergehende Sicherheitsvorkehrungen verlangen, wenn Betäubungsmittel in grossen Mengen gelagert werden.
-1
 
 6. Übergangs- und Schlussbestimmungen
 § 31
 Übergangsrecht
 1
-Die gesamtverantwortliche Leitungsperson einer Apotheke mit angegliederter
-Drogerie hat § 12 bis 31. Dezember 2010 umzusetzen.
+Die gesamtverantwortliche Leitungsperson einer Apotheke mit angegliederter Drogerie hat § 12 bis 31. Dezember 2010 umzusetzen.
 § 32
 Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2010 in Kraft.
-
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 
 Aarau, 11. November 2009
 
@@ -455,37 +434,57 @@ DR. GRÜNENFELDER
 Änderungstabelle - Nach Beschluss
 Beschluss
 25.05.2010
+08.11.2017
+08.11.2017
 
 10
 
 Inkrafttreten
 25.05.2010
+01.01.2018
+01.01.2018
 
 Element
 § 24 Abs. 3
+Ingress
+§ 23 Abs. 2
 
 Änderung
 aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2010 S. 201
+AGS 2017/9-25
+AGS 2017/9-25
 
 351.115
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
+§ 23 Abs. 2
 § 24 Abs. 3
 
 Beschluss
+08.11.2017
+08.11.2017
 25.05.2010
 
 Inkrafttreten
+01.01.2018
+01.01.2018
 25.05.2010
 
 Änderung
+geändert
+eingefügt
 aufgehoben
 
 AGS Fundstelle
+AGS 2017/9-25
+AGS 2017/9-25
 AGS 2010 S. 201
 
 11
