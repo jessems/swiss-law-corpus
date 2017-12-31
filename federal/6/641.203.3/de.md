@@ -4,8 +4,8 @@ sr: "641.203.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/766"
 title: "Verordnung vom 3. November 2010 über das Verfahren zur Überweisung des für die IV bestimmten Mehrwertsteuer-Ertragsanteils an den IV-Ausgleichsfonds"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/766/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-766-20110101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/766/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-766-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über das Verfahren zur Überweisung
 des für die IV bestimmten Mehrwertsteuer-Ertragsanteils
 an den IV-Ausgleichsfonds
-vom 3. November 2010 (Stand am 1. Januar 2011)
+vom 3. November 2010 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Bundesbeschluss vom 13. Juni 20081 über eine befristete Zusatzfinanzierung der Invalidenversicherung durch Anhebung der Mehrwertsteuersätze,
@@ -27,6 +27,7 @@ auf Artikel 107 Absatz 3 des Mehrwertsteuergesetzes vom 12. Juni 20094
 (MWSTG)
 sowie in Ausführung der Artikel 35, 71 und 86 MWSTG,
 verordnet:
+
 Art. 1
 
 Berechnung des Ertragsanteils für die IV
@@ -43,17 +44,9 @@ Folgejahres dem IV-Ausgleichsfonds überwiesen.
 2 Die Akontozahlungen entsprechen je einem Viertel des im Voranschlag des Bun-
 
 des budgetierten Ertragsanteils an den Jahreseinnahmen.
-3 Die Restzahlung wird aufgrund der im Rechnungsjahr tatsächlich erzielten Ein-
 
-nahmen ermittelt.
-Art. 3
+3 Die Restzahlung wird aufgrund der im Rechnungsjahr tatsächlich erzielten Einnahmen ermittelt.
 
-Überweisungen für das Jahr 2011
-
-1 Im Rechnungsjahr 2011 beträgt der für die IV bestimmte Ertragsanteil 3,98 Pro-
-
-zent der gesamten Einnahmen aus der Mehrwertsteuer. Der Bundesrat kann den
-Anteil anpassen, wenn das definitive Jahresergebnis 2011 vorliegt.
 AS 2010 5409
 1
 BBl 2008 5241
@@ -67,20 +60,29 @@ SR 641.20
 1
 
 641.203.3
+Art. 3
 
 Steuern
 
-2 Die Akontozahlungen des Jahres 2011 erfolgen am 31. März und 31. August. Sie
+Überweisungen für das Jahr 2011
 
+1 Im Rechnungsjahr 2011 beträgt der für die IV bestimmte Ertragsanteil 3,98 Pro-
+
+zent der gesamten Einnahmen aus der Mehrwertsteuer. Der Bundesrat kann den
+Anteil anpassen, wenn das definitive Jahresergebnis 2011 vorliegt.
+
+2 Die Akontozahlungen des Jahres 2011 erfolgen am 31. März und 31. August. Sie
 entsprechen je einem Drittel des im Voranschlag des Bundes budgetierten Ertragsanteils an den Jahreseinnahmen. Die Restzahlung wird im Januar 2012 überwiesen.
+
 Art. 4
 
 Überweisungen für das Jahr 2017
 
-1 Im Rechnungsjahr 2018 beträgt der für die IV bestimmte Ertragsanteil 1,09 Pro-
+1 Im
 
-zent der gesamten Einnahmen aus der Mehrwertsteuer. Der Bundesrat kann den
-Anteil anpassen, wenn das definitive Jahresergebnis 2018 vorliegt.
+Rechnungsjahr 2018 beträgt der für die IV bestimmte Ertragsanteil 1,079
+Prozent der Einnahmen aus der Mehrwertsteuer zuzüglich der Bussen und Verzugszinsen abzüglich der Vergütungszinsen aus der Mehrwertsteuer. Der Bundesrat kann
+den Anteil anpassen, wenn das definitive Jahresergebnis 2018 vorliegt.5
 2 Die Akontozahlung des Jahres 2018 erfolgt am 28. Februar. Sie entspricht drei
 
 Vierteln des im Voranschlag des Bundes budgetierten Ertragsanteils an den Jahreseinnahmen. Die Restzahlung wird im Januar 2019 überwiesen.
@@ -88,12 +90,12 @@ Art. 5
 
 Änderung bisherigen Rechts
 
-…5
+…6
 Art. 6
 
 Übergangsbestimmung
 
-Artikel 1 der Verordnung vom 19. April 19996 über das Verfahren zur Überweisung
+Artikel 1 der Verordnung vom 19. April 19997 über das Verfahren zur Überweisung
 des für die AHV bestimmten Mehrwertsteuer-Ertragsanteils an den AHV-Ausgleichsfonds wird für die Geltungsdauer von Artikel 1a der genannten Verordnung
 nach Artikel 7 suspendiert.
 Art. 7
@@ -107,8 +109,11 @@ Jahr 2018 auf.
 
 5
 6
+7
 
 2
 
+Fassung gemäss Ziff. II der V vom 8. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6329).
 Die Änderung kann unter AS 2010 5409 konsultiert werden.
 SR 641.203.2
