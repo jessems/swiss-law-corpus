@@ -3,36 +3,42 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/45863/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
 
 500.010
 
-Verordnung zum Gesundheitsgesetz
-Vom 16. Dezember 2008 (Stand 1. Juni 2016)
+Verordnung zum Gesundheitsgesetz (VOzGesG)
+Vom 20. Juni 2017 (Stand 1. Januar 2018)
 
-Gestützt auf Art. 45 der Kantonsverfassung vom 18. Mai / 14. September 20031)
-von der Regierung erlassen am 16. Dezember 2008
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1)
+von der Regierung erlassen am 20. Juni 2017
 
-1. Gesundheitsförderung und Prävention
+1. Zuständigkeiten und Aufgaben
 Art. 1
-
-Aufgaben
-1. Kanton
+Kanton
 1
-Das Gesundheitsamt ist für die Gesundheitsförderung und Prävention zuständig. Es
-koordiniert die bereichsübergreifenden Projekte.
+Für die im Gesundheitsgesetz dem Kanton übertragenen Aufgaben ist das Gesundheitsamt zuständig, soweit diese Aufgaben nicht einem andern Amt übertragen sind.
+Das Gesundheitsamt ist auch für die Mitteilung der vom Bundesrecht vorgegebenen
+Daten an das Medizinalberuferegister, das Psychologieberuferegister und das nationale Register für Gesundheitsfachpersonen (NAREG) zuständig.
 2
-Die Gesundheitsförderung und Prävention im Schulbereich obliegt im Kindergarten- und Volksschulbereich dem Amt für Volksschule und Sport, im Mittel- und
-Hochschulbereich dem Amt für höhere Bildung und in der Berufsschule dem Amt
-für Berufsbildung.
+Die Gesundheitsförderung und Prävention im Schulbereich obliegt:
+a)
+im Kindergarten- und Volksschulbereich dem Amt für Volksschule und Sport;
+b)
+im Mittel- und Hochschulbereich dem Amt für höhere Bildung;
+c)
+in der Berufsschule dem Amt für Berufsbildung.
 3
-Die Sekundär- und Tertiärprävention im Bereich der Alkohol-, Drogen- und Spielsucht obliegt dem Sozialamt.
+Die sekundäre und tertiäre Suchtprävention obliegt dem Sozialamt.
+4
+Der Gesundheitsschutz im Sinne der Arbeitsgesetzgebung und der Unfallversicherungsgesetzgebung obliegt, soweit er den Kanton betrifft, dem Amt für Industrie,
+Gewerbe und Arbeit.
 Art. 2
-2. Gemeinden
+Gemeinden
 1
 Die Gemeinden haben:
 a)
@@ -40,12 +46,6 @@ eine für die Gesundheitsförderung und Prävention auf Gemeinde- und Schulstufe
 b)
 bei der Erfüllung der ihnen obliegenden Aufgaben auf gesundheitsverträgliche
 Lösungen zu achten.
-Art. 3
-Werbeverbot für Alkohol, Tabak und Tabakprodukte
-1
-Nicht als Werbung im Sinne des Gesetzes gelten insbesondere:
-a)
-die ausgewogene und neutrale Produkte- oder Markeninformation;
 
 1)
 
@@ -56,438 +56,70 @@ BR 110.100
 1
 
 500.010
-b)
-c)
-d)
+2
 
-das Ausstellen von Produkten in einem Schaufenster oder einer Vitrine der
-Produzentin beziehungsweise des Produzenten oder der Verkäuferin beziehungsweise des Verkäufers;
-das Anbieten von Produkten an Messe- oder Verkaufsständen;
-die Beschriftung von firmeneigenen Fahrzeugen mit Firmen- oder Produktenamen.
+Sanitätsdienstliche Konzepte bei Veranstaltungen mit erhöhtem Risiko für Leib und
+Leben sind gemäss den Richtlinien des Interverbandes für Rettungswesen (IVR) zu
+erstellen und mit dem Rettungsdienst der entsprechenden Spitalregion abzustimmen.
+Die Konzepte sind mindestens zwei Monate vor Durchführung der Veranstaltung der
+Sanitätsnotrufzentrale 144 zur Kenntnisnahme einzureichen.
 
+2. Gesundheitspolizeiliche Bewilligungen
+Art. 3
+Gesuchseinreichung
+1
+Das vollständige Gesuch zur Erteilung einer Berufsausübungsbewilligung ist spätestens zwei Wochen, ein entsprechendes Gesuch zur Erteilung einer Betriebsbewilligung spätestens zwei Monate vor Tätigkeits- respektive Betriebsaufnahme einzureichen.
+
+3. Berufe des Gesundheitswesens
 Art. 4
-
-Nichtraucherschutz
-1. Raucherräume
+Berufsausübung unter fachlicher Verantwortung
 1
-Räume, bei denen zwei oder mehr der sie begrenzenden Flächen vollständig offen
-sind, gelten nicht als geschlossene Räume. *
+Gesundheitsfachpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung über ihre Tätigkeit wahrge nommen wird:
+a)
+bei Ärztinnen und Ärzten von einer Person, die über einen Facharzttitel in
+dem Fachgebiet verfügt, in dem sie die Verantwortung für die Tätigkeit für
+eine Ärztin oder einen Arzt übernimmt;
+b)
+bei den übrigen Gesundheitsfachpersonen von einer Person des gleichen
+Berufs.
 2
-Die Räume für Raucherinnen und Raucher sind so zu belüften, dass Personen in
-den übrigen Räumen nicht durch Rauch belästigt werden. *
-3
-…*
-4
-…*
-5
-…*
-6
-…*
-Art. 4a *
-2. Zuständigkeit
-1
-Die Überprüfung der Einhaltung der Vorgaben bezüglich Raucherräume in öffentlich zugänglichen Gebäuden obliegt den Gemeinden.
-2
-Die Überprüfung der Bestimmungen zum Schutz der Arbeitnehmerinnen und
-Arbeitnehmer in nicht öffentlich zugänglichen Räumen obliegt dem Amt für Indus trie, Gewerbe und Arbeit.
+Die die Verantwortung wahrnehmende Person muss zudem über eine Berufsausübungsbewilligung im Kanton verfügen.
 Art. 5
-
-3. Ordnungsbussenverfahren
-a) Voraussetzungen *
+Pflege von Angehörigen
 1
-Das für den Polizeibereich zuständige Mitglied des Gemeindevorstandes beziehungsweise die von der Gemeinde mit den polizeilichen Aufgaben betrauten Dritten
-sind befugt, Übertretungen der Bestimmungen zum Schutz der Nichtrauchenden gemäss Artikel 15a Absatz 1 des Gesetzes mit einer Ordnungsbusse von 50 Franken zu
-ahnden.
-2
-Auf der Stelle darf die Ordnungsbusse nur erhoben werden, wenn die Widerhandlung vom Polizeiorgan selber beobachtet wurde, der Sachverhalt rechtlich und tatsächlich eindeutig ist sowie die fehlbare Person den ihr zur Last gelegten Sachver halt anerkennt und sich schuldig bekennt.
+Die pflegebedürftige Person entscheidet eigenverantwortlich, ob ihr eine Person
+nahe steht.
 Art. 6
-b) Verfahren
+Ohne Bewilligung zulässige Tätigkeiten
 1
-Die fehlbare Person kann den Betrag sofort oder innert 30 Tagen bezahlen.
-2
-Bezahlt eine fehlbare Person die Busse sofort, erhält sie eine Quittung. Mit der Bezahlung wird die Busse rechtskräftig.
+Die Atlaslogie und die Craniosacraltherapie gelten nicht als Manipulationen an der
+Wirbelsäule und sind somit ohne Bewilligung zulässige Tätigkeiten.
+
 2
 
 500.010
-3
-
-Bezahlt eine fehlbare Person die Busse nicht sofort, erhält sie ein Bussenformular.
-Bezahlt sie innert Frist, wird das Formular vernichtet. Andernfalls erfolgt die Verzeigung bei der zuständigen kommunalen Behörde und es wird das kostenpflichtige ordentliche Verwaltungsstrafverfahren durchgeführt.
-4
-Bezahlt eine fehlbare Person mit Wohnsitz ausserhalb der Schweiz die Busse nicht
-sofort, hat sie den Betrag zu hinterlegen oder eine andere angemessene Sicherheit zu
-leisten.
-5
-Bei Widerhandlungen von Kindern und Jugendlichen, die zum Zeitpunkt der Tat
-das 15. Altersjahr noch nicht vollendet haben, findet das Ordnungsbussenverfahren
-keine Anwendung.
 Art. 7
-c) Inhalt der Quittung und des Bussenformulars
+Ohne Bewilligung nicht zulässige Tätigkeiten
 1
-Die Quittung bestätigt lediglich den Empfang des bezahlten Ordnungsbussenbetrages. Sie ist anonym.
-2
-Das Bussenformular hat folgende Angaben zu enthalten:
-a)
-Name, Vorname, Geburtsdatum und Wohnort der fehlbaren Person;
-b)
-Zeit und Ort der Widerhandlung gegen Artikel 15a Absatz 1 des Gesetzes über
-das Gesundheitswesen des Kantons Graubünden1);
-c)
-den Bussenbetrag;
-d)
-den Hinweis, dass das ordentliche Verwaltungsstrafverfahren durchgeführt
-wird, sofern die Busse nicht innert 30 Tagen bezahlt wird;
-e)
-das Datum der Abgabe des Bussenformulars;
-f)
-die Unterschrift des Polizeiorgans.
+Als Verrichtungen an den Zähnen oder in der Mundhöhle und somit als ohne Be willigung nicht zulässige Tätigkeiten gelten alle Behandlungsschritte in der Mundhöhle, so auch die Anfertigung und Anpassung von funktions-prothetischen Rekonstruktionen sowie die professionelle Zahnreinigung.
 Art. 8
-
-Hanfanbau
-1. Grundsatz
+Sprachkenntnisse
 1
-Zum Konsum als Betäubungsmittel geeignet sind alle Hanfsorten, deren Gehalt an
-Tetrahydrocannabinol (THC) zum Zeitpunkt der Ernte voraussichtlich 1.0 Prozent
-übersteigt. *
-2
-Das Gesundheitsamt ist berechtigt, zur Abklärung, ob der angebaute Hanf zum
-Konsum als Betäubungsmittel geeignet ist, Proben zu erheben.
+Die gesuchstellende Person hat, sofern die Aus- und die Weiterbildung nicht mehrheitlich in einer Amtssprache des Kantons erfolgt sind, ein international anerkanntes
+Sprachdiplom einer kantonalen Amtssprache der Niveaustufe B2 gemäss dem
+gemeinsamen europäischen Referenzrahmen für Sprachen nachzuweisen.
 Art. 9
-2. Ausnahmen
-1
-Der Anbau von Hanfsorten, welche zum Betäubungsmittelkonsum geeignet sind,
-kann auf Gesuch hin vom Gesundheitsamt unter Auflage ausreichender Sicherheitsvorkehrungen bewilligt werden, sofern die gesuchstellende Person oder Firma über
-eine entsprechende Ausnahmebewilligung des Bundesamtes für Gesundheit verfügt
-und die Anwendung des aus dem Hanf gewonnen zum Betäubungsmittelkonsum geeigneten Stoffs unter medizinischer Begleitung erfolgt.
-
-1)
-
-BR 500.000
-
-3
-
-500.010
-Art. 10
-3. Meldepflicht
-1
-Personen, die zehn und mehr Hanfpflanzen anbauen, haben dies dem Gesundheitsamt zu melden. Die Meldung hat zu erfolgen, bevor die angebauten Pflanzen eine
-Höhe von zehn Zentimeter, berechnet vom Wurzelansatz bis zum Pflanzenspitz, erreicht haben.
-2
-Die Meldung hat folgende Angaben beziehungsweise Unterlagen zu umfassen:
-a)
-die anzubauende Sorte;
-b)
-die Herkunft des Saatgutes;
-c)
-die genaue Örtlichkeit und Grösse der Anbaufläche;
-d)
-die verantwortlichen Produzenten;
-e)
-den vorgesehenen Verwendungszweck;
-f)
-den Abnahmevertrag.
-3
-Die Meldepflicht entfällt, wenn vorgängig eine Meldung an das Amt für Landwirtschaft und Geoinformation über den Anbau im Rahmen der Strukturdatenerhebung
-mit den Angaben und Unterlagen gemäss Absatz 2 erfolgte.
-
-2. Betriebsbewilligungen für Angebote zur stationären Pflege
-und Betreuung von Langzeitpatienten und von betagten
-Personen sowie von Diensten der häuslichen Pflege und
-Betreuung
-2.1. ALLGEMEINES
-Art. 11
-Gesuchseingabe
-1
-Gesuche um Erteilung und Erneuerung von Betriebsbewilligungen sind gemäss den
-auf der Homepage des Gesundheitsamts publizierten Vorgaben einzureichen.
-2
-Der Nachweis der Erfüllung der Bewilligungsvoraussetzungen ist nach den Vorgaben des Gesundheitsamtes zu strukturieren.
-Art. 12
-Bewilligungsdauer
-1
-Die Bewilligungen sind auf eine Dauer von maximal vier Jahren zu befristen.
-Art. 13
-Personal Pflege und Betreuung
-1
-Pflegerische Verrichtungen dürfen nur von Fach- und Assistenzpersonal des Fachbereichs Pflege und Betreuung vorgenommen werden.
-
-4
-
-500.010
-2
-
-Als Fachpersonal des Fachbereichs Pflege und Betreuung gelten: Dipl. Pflegefachfrau HF oder dipl. Pflegefachmann HF; dipl. Pflegefachfrau oder dipl. Pflegefach mann DN II (PsyKP, AKP), Pflegefachfrau oder Pflegefachmann DN I, Fachfrau
-oder Fachmann Gesundheit FaGe, Krankenpflegerin oder Krankenpfleger mit Ausbildung FA SRK, Fachfrau oder Fachmann Betreuung FaBe, Betagtenbetreuerin
-oder Betagtenbetreuer (EFZ oder SODK-Anerkennung) sowie Hauspflegerin oder
-Hauspfleger EFZ oder gelernte Hauspflegerin mit kantonaler Anerkennung und einer
-vom Gesundheitsamt anerkannten ergänzenden Ausbildung in Pathophysiologie,
-Medizinaltechnik und Pharmakologie und Personen mit SRK-anerkanntem ausländischem Diplom. *
-3
-Als Assistenzpersonal des Fachbereichs Pflege und Betreuung gelten: Assistentin
-Gesundheit und Soziales, Pflegehelferin oder Pflegehelfer SRK, Pflegeassistentin
-oder Pflegeassistent, Betagtenbetreuerin oder Betagtenbetreuer (EFZ oder SODKAnerkennung) sowie Hauspflegerin oder Hauspfleger EFZ ohne ergänzende Ausbildung oder gelernte Hauspflegerin mit kantonaler Anerkennung. *
-
-2.2. SPITÄLER, KLINIKEN UND GEBURTSHÄUSER *
-Art. 13a *
-Bewilligungsvoraussetzungen
-1
-Die Spitäler, Kliniken und Geburtshäuser erfüllen die quantitativen Anforderungen
-in personeller Hinsicht, wenn der für eine angemessene Behandlung und Pflege der
-Patientinnen und Patienten, die Qualitätssicherung und die Betreuung der Lernenden
-notwendige Personalbestand vorhanden ist. *
-2
-Die Spitäler und Kliniken sind verpflichtet, pro Vollzeitstelle in der Pflege und
-Betreuung 11.9 Aus- und Weiterbildungswochen für Pflege- und Betreuungsberufe
-zu erbringen. *
-3
-Die Spitäler und Kliniken sind verpflichtet, für die übrigen Berufe im Gesundheitswesen Lehrstellen und Praktikumsplätze in dem vom Amt vorgegebenen Umfang
-bereitzustellen. *
-4
-Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen. *
-
-5
-
-500.010
-2.3. PFLEGEHEIME, PFLEGEGRUPPEN UND
-PFLEGEWOHNUNGEN *
-Art. 14
-
-Bewilligungsvoraussetzungen
-1. Räumlich
-1
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen die Anforderungen in räumlicher Hinsicht, wenn:
-a) * die räumliche Ausgestaltung der Norm SIA 500 "Hindernisfreie Bauten", den
-Merkblättern 7/10 und 5/98 der Schweizerischen Fachstelle für behindertengerechtes Bauen sowie den Anforderungen des Gesundheitsamtes an Räume und
-Freianlagen sowie an Dementenstationen von Alters- und Pflegeheimen entspricht. Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen;
-b) * das Raumkonzept auf die Konzepte zum Betrieb und zur Pflege und Betreuung abgestimmt ist.
-Art. 15
-2. Betrieblich
-1
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen die Anforderungen in betrieblicher Hinsicht, wenn sie:
-a) * über ein Betriebs- sowie ein Pflege- und Betreuungskonzept zur angemessenen Pflege und Betreuung der verschiedenen Bewohnerkategorien im Heim
-verfügen;
-b)
-die ärztliche Versorgung der Bewohnerinnen und Bewohner durch eine Ärztin
-oder einen Arzt gewährleisten;
-c)
-über eine Heimärztin oder einen Heimarzt verfügen;
-d) * die psychiatrische Betreuung der Bewohnerinnen und Bewohner gewährleisten und über einen konsiliarischen psychiatrischen Dienst verfügen;
-e)
-über eine Konsiliarapothekerin oder Konsiliarapotheker verfügen;
-f)
-in der Pflege und Betreuung rund um die Uhr Fachpersonal einsetzen;
-g)
-über die für die Pflege und Betreuung der Bewohnerinnen und Bewohner notwendigen Einrichtungen, Geräte und Hilfsmittel verfügen.
-Art. 16
-
-3. Personell
-a) Qualitativ
-1
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen die qualitativen Anforderungen in personeller Hinsicht, wenn:
-a)
-die Leiterin oder der Leiter des Angebotes über ein vom Gesundheitsamt anerkanntes Diplom als Heimleiterin oder Heimleiter oder eine gleichwertige Ausbildung verfügt;
-b) * die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung über ein
-eidgenössisches Diplom als Pflegefachperson oder ein gleichwertiges Diplom,
-eine vom Gesundheitsamt anerkannte Weiterbildung im Führungsbereich und
-eine vom Gesundheitsamt anerkannte Weiterbildung in Gerontologie verfügt;
-
-6
-
-500.010
-c)
-
-die Leiterin oder der Leiter der Abteilung oder der Tagesstruktur für Demenzkranke über ein eidgenössisches Diplom als Pflegefachperson oder ein gleichwertiges Diplom sowie eine vom Gesundheitsamt anerkannte Zusatzausbildung in Psychogeriatrie verfügt;
-d) * die Mitarbeitenden in der Pflege- und Betreuung der Abteilung oder der Tagesstruktur für Demenzkranke Weiterbildungen und Kompetenzen im Bereich
-der Psychogeriatrie nachweisen können;
-e) * der Anteil des Fachpersonals 40 Prozent des gemäss Artikel 17 minimal erforderlichen Personals des Fachbereichs Pflege beträgt;
-f) * für die Aktivierung und Betreuung eine dafür ausgebildete Fachperson zuständig ist;
-g) * 20 Prozent des gemäss Artikel 17 minimal erforderlichen Personals des Fachbereichs Pflege und Betreuung über eine Diplomausbildung in Pflege und
-Betreuung verfügen.
-2
-Das Gesundheitsamt kann befristete Ausnahmen gewähren, sofern der Betrieb
-nachweist, dass er nicht oder nicht ausreichend den Anforderungen entsprechendes
-Personal rekrutieren konnte. 85 Prozent des gemäss Artikel 17 notwendigen Personalbestandes dürfen dabei nicht unterschritten werden.
-Art. 17
-b) Quantitativ
-1
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn der für eine angemessene Pflege und Betreuung der Bewohnerinnen und Bewohner, die Qualitätssicherung und die
-Betreuung der Lernenden notwendige Personalbestand vorhanden ist ist und die von
-der Regierung festgelegte Anzahl an Ausbildungs- und Praktikumsplätzen für Gesundheits- und Sozialberufe zur Verfügung gestellt wird. *
-2
-Der notwendige Personalbestand ergibt sich aus der Summe des Zeitaufwandes für
-die KVG-pflichtigen Pflegeleistungen aller Bewohnerinnen und Bewohner gemäss
-Einstufung nach BESA LK 2010. *
-3
-Auf dem sich aus Absatz 2 ergebenden Personalbestand sind folgende Zuschläge
-vorzunehmen:
-a) * 18 Prozent für Betreuungsleistungen, die vom Personal Pflege und Betreuung
-ausgeführt werden;
-b) * fünf Minuten Zeitaufwand pro Tag und Bewohnerin oder Bewohner der Pflegebedarfsstufe 0.
-4
-Auf dem sich aus Absatz 3 ergebenden Personalbestand sind folgende Zuschläge
-vorzunehmen:
-a)
-zehn Prozent für die nichtproduktive Zeit;
-b)
-zehn Prozent für die Gewährung von Zeitgutschriften für den Nachtdienst
-(23.00 Uhr bis 06.00 Uhr);
-c) * vier Prozent für Leitung, Führung, Administration und Qualitätssicherung auf
-der Stationsleitungsebene;
-d) * 0.1 Stelle pro Lernende der Ausbildungsgänge Pflege und Betreuung.
-7
-
-500.010
-e) * …
-5
-Die Arbeitsleistungen von Lernenden der Ausbildungsgänge Pflege und Betreuung
-wird zu 30 Prozent angerechnet.
-6
-Die Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen sind verpflichtet: *
-a)
-Lehrstellen pro Lehrjahr für Fachfrau oder Fachmann Gesundheit (FaGe) im
-Umfang von mindestens einem Zwanzigstel des für eine angemessene Pflege
-und Betreuung notwendigen Personalbestandes bereitzustellen;
-b)
-Praktikumsplätze pro Lehrjahr HF Pflege im Umfang von mindestens einem
-Sechzigstel des für eine angemessene Pflege und Betreuung notwendigen Personalbestandes bereitzustellen.
-7
-Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen. *
-Art. 18 *
-4. Qualitätsmanagement
-1
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen haben ein prozessorientiertes Qualitätsmanagement einzusetzen, welches Standards zu den vom Gesundheitsamt festgelegten Bereichen beinhaltet. Die Überprüfung des QMS erfolgt
-durch eine für diesen Bereich von der schweizerischen Akkreditierungsstelle anerkannte Firma.
-
-2.4. DIENSTE DER HÄUSLICHEN PFLEGE UND
-BETREUUNG *
-Art. 19
-
-Bewilligungsvoraussetzungen
-1. Betrieblich
-1
-Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in
-betrieblicher Hinsicht, wenn:
-a)
-sie über ein Betriebs- sowie ein Pflege- und Betreuungskonzept verfügen;
-b)
-die Administration an Werktagen während mindestens fünf Stunden telefonisch erreichbar ist;
-c)
-für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst rund um die Uhr bereitgestellt werden kann;
-d)
-eine diplomierte Pflegefachperson während den ordentlichen Pflegezeiten
-dem zur Pflege eingesetzten Personal für die Anleitung und Begleitung zur
-Verfügung steht.
-
-8
-
-500.010
-Art. 20
-
-2. Personell
-a) Qualitativ
-1
-Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in
-personeller Hinsicht, wenn:
-a) * …
-b)
-die Leiterin oder der Leiter des Fachbereiches Pflege und Betreuung über ein
-eidgenössisches Diplom als Pflegefachperson sowie über ein vom Gesundheitsamt anerkanntes Nachdiplom in Pflege oder eine gleichwertige Weiterbildung verfügt;
-c) * die Einsatzleiterin oder der Einsatzleiter über ein eidgenössisches Diplom als
-Pflegefachperson, eine Weiterbildung in Personalführung sowie eine Schulung
-zur Abklärung des Bedarfes an Pflege und Betreuung nachweisen kann;
-d)
-das pflegerische und betreuerische Assistenzpersonal im Minimum den Pflegehelferinnenkurs des Schweizerischen Roten Kreuzes absolviert hat.
-2
-Das Gesundheitsamt kann befristete Ausnahmen bei den Weiterbildungserfordernissen von Litera b und c gewähren, sofern der Dienst nachweist, dass er nicht diese
-Anforderungen erfüllendes Personal rekrutieren konnte.
-Art. 21
-b) Quantitativ
-1
-Die Dienste der häuslichen Pflege und Betreuung erfüllen die quantitativen Anfor derungen in personeller Hinsicht, wenn
-a) * die Personalstruktur gemäss Artikel 22 Litera c gegeben ist;
-b)
-pro Vollzeitstelle vier Stellenprozent für die Qualitätssicherung und die Personalführung vorhanden sind;
-c)
-pro Lernende der Ausbildungsgänge Pflege und Betreuung 0.1 Stelle für deren
-Begleitung vorhanden sind;
-d) * Lehrstellen pro Lehrjahr für Fachfrau oder Fachmann Gesundheit (FaGe) im
-Umfang von mindestens einem Zwanzigstel des effektiven Personalbestandes
-für Pflege und Betreuung bereitstellen;
-e) * Praktikumsplätze pro Lehrjahr für die ersten zwei Lehrjahre HF Pflege im
-Umfang von mindestens einem Sechzigstel des effektiven Personalbestandes
-für Pflege und Betreuung bereitstellen.
-Art. 22
-3. Qualitätsvorgaben
-1
-Die Dienste der häuslichen Pflege und Betreuung haben folgende Qualitätsvorgaben zu erfüllen:
-a) * die Dienste setzen ein prozessorientiertes Qualitätsmanagementsystem ein,
-welches Standards zu den vom Gesundheitsamt festgelegten Bereichen beinhaltet;
-b) * …
-
-9
-
-500.010
-c) * die Personalstruktur ist derart gestaltet, dass sie den Vorgaben von Artikel 7 Absatz 2bis der Krankenpflege-Leistungsverordnung sowie den personellen Mindestqualifikationen gemäss dem Administrativvertrag zwischen dem
-Spitex Verband Schweiz und santésuisse entspricht.
-d) * …
-
-3. Qualitätsbeurteilung der Einrichtungen der
-Gesundheitspflege, der Geburtshäuser und der Angebote zur
-Pflege und Betreuung *
-Art. 22a *
-Qualitätsmessungen/-bericht
-1
-Die Einrichtungen der Gesundheitspflege, die Geburtshäuser, die Angebote zur stationären Pflege und Betreuung von betagten und pflegebedürftigen Personen sowie
-die Dienste der häuslichen Pflege und Betreuung haben sich an den von der Regie rung festgelegten Qualitätsmessungen von gesamtschweizerischen Organisationen
-zu beteiligen.
-2
-Die Spitäler haben dem Gesundheitsamt einen Qualitätsbericht nach der Vorlage
-von H+ Die Spitäler der Schweiz einzureichen.
-
-4. Berufsausübungsbewilligungen *
-4.1. ALLGEMEINE BESTIMMUNGEN
-Art. 23
-Tätigkeitsgebiet
-1
-Personen, die im Besitze einer Berufsausübungsbewilligung sind, haben sich bei
-der Ausübung ihres Berufes auf das ihrer berufsspezifischen Aus- und Weiterbildung
-entsprechendes Tätigkeitsgebiet zu beschränken.
-2
-Wenn die Behandlung des Zustandes einer Person ihre berufsspezifischen Kenntnisse und Fähigkeiten übersteigt, sind sie verpflichtet, eine Person beizuziehen, die
-über die entsprechenden berufsspezifischen Kenntnisse und Fähigkeiten verfügt.
-Art. 23a *
-Meldepflicht
-1
-Die Aufgabe einer bewilligungspflichtigen Tätigkeit im Kanton und der Wechsel
-des Praxisstandortes sind dem Amt innert 20 Tagen zu melden.
-
-4.2. BESTIMMUNGEN ZU EINZELNEN BERUFEN
-Art. 24 *
-10
-
-…
-
-500.010
-Art. 25 *
-
-…
-
-Art. 25a *
 Apothekerinnen und Apotheker
 1
-Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung unter folgenden Voraussetzungen impfen:
+Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung impfen, wenn:
 a)
-die Apothekerinnen und Apotheker verfügen über eine Bewilligung zur Berufsausübung;
+sie über eine Bewilligung zur Berufsausübung verfügen;
 b)
-die Apothekerinnen und Apotheker müssen eine schweizerisch anerkannte
-spezifische Impfausbildung absolviert haben;
+sie eine schweizerisch anerkannte spezifische Impfausbildung absolviert haben;
 c)
-die Haftpflichtversicherung der Apothekerin beziehungsweise des Apothekers
-deckt das spezifische Risiko der Impftätigkeit;
+die zu impfenden Personen mindestens 16 Jahre alt sind; und
 d)
-die zu impfenden Personen müssen mindestens 16 Jahre alt sein;
-e)
-die zu impfenden Personen dürfen kein besonderes Impfrisiko aufweisen.
+die zu impfenden Personen kein besonderes Impfrisiko aufweisen.
 2
 Sie dürfen folgende Impfungen vornehmen:
 a)
@@ -499,729 +131,373 @@ Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Im
 3
 Apothekerinnen und Apotheker, die impfen möchten, müssen sich vorgängig mit
 dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker melden.
-Art. 26
-Hebamme/Entbindungspfleger; Berufspflichten *
+
+4. Betriebe des Gesundheitswesens
+4.1. ALLGEMEINE VORAUSSETZUNGEN
+Art. 10
+Pflegerische Verrichtungen
 1
-Bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbettes ist die Hebamme beziehungsweise der Entbindungspfleger verpflichtet, eine
-Ärztin beziehungsweise einen Arzt beizuziehen.
+Pflegerische Verrichtungen dürfen nur von Pflegefach- und -assistenzpersonen des
+Fachbereichs Pflege und Betreuung vorgenommen werden.
 2
-Aussergewöhnliche Befunde bei Mutter und Kind hat sie beziehungsweise er unverzüglich einer Ärztin beziehungsweise einem Arzt zu melden.
+Das Gesundheitsamt führt eine Liste der Berufe des Fachbereichs Pflege und
+Betreuung. Die Liste enthält die Berufe der Fach- und Assistenzpersonen.
 3
-Bei Totgeburten ist die Hebamme beziehungsweise der Entbindungspfleger verpflichtet, den Amtsarzt beziehungsweise die Amtsärztin zu benachrichtigen. *
-Art. 27
-
-Naturheilpraktikerin/Naturheilpraktiker
-1. Bewilligungsvoraussetzungen
-1
-Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungsweise als
-Naturheilpraktiker wird Personen erteilt, die sich ausweisen:
-a)
-für den Fachbereich Homöopathie: über eine Registrierung beim Erfahrungsmedizinischen Register, die erfolgreiche Absolvierung der Prüfung beim Verein Schweizerische Homöopathie Prüfung oder den Wieterbildungstitel der
-Foederatio Pharmaceutica Helvetiae in Klassischer Homöopathie;
-
-11
+Für die Ausübung von pflegerischen Verrichtungen haben die Personen, welche
+über ein ausländisches Diplom verfügen, dieses durch das Schweizerische Rote
+Kreuz anerkennen zu lassen.
+3
 
 500.010
-b)
-
-c)
-
-für den Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle
-Chinesische Medizin;
-für den Fachbereich Traditionelle Europäische Naturheilkunde: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schulprüfungs- und Anerkennungskommission
-der Naturärztevereinigung der Schweiz.
-
-Art. 28
-2. Bewilligungserteilung
+4.2. SPITÄLER, KLINIKEN UND GEBURTSHÄUSER
+Art. 11
+Quantitative Anforderungen
 1
-Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungsweise als
-Naturheilpraktiker wird im Umfang der Registrierung beim erfahrungsmedizinischen Register beziehungsweise der durch Experten der betreffenden Berufsorganisation geprüften Methode oder Methodengruppe erteilt.
-Art. 29
-3. Anwendung von Arzneimitteln
-1
-Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist die Anwendung von nicht verschreibungspflichtigen zugelassenen oder nicht zulassungspflichtigen Arzneimitteln wie folgt gestattet:
-a)
-im Fachbereich Homöopathie für homöopathische Arzneimittel;
-b)
-im Fachbereich Traditionelle Chinesische Medizin für Arzneimittel der Traditionellen Chinesischen Medizin;
-c)
-im Fachbereich Traditionelle Europäische Naturheilkunde für alternativmedizinische Arzneimittel, ausgenommen jene der Fachbereiche Homöopathie und
-Traditionelle Chinesische Medizin.
+Die Spitäler, Kliniken und Geburtshäuser erfüllen die quantitativen Anforderungen
+in personeller Hinsicht, wenn der für eine angemessene Behandlung und Pflege der
+Patientinnen und Patienten, die Qualitätssicherung und die Betreuung der Lernenden
+notwendige Personalbestand vorhanden ist.
 2
-Ihr beziehungsweise ihm ist es untersagt, Patientinnen und Patienten die Verwen dung von verschreibungspflichtigen Arzneimitteln zu empfehlen. Sie beziehungsweise er hat die schriftliche Empfehlung von Arzneimitteln der Abgabekategorien C
-bis E als "Arzneimittelempfehlung" zu kennzeichnen.
-Art. 30
-4. Berufspflichten
+Die öffentlichen Spitäler und Kliniken sind verpflichtet, pro Vollzeitstelle in der
+Pflege und Betreuung 11,9 Aus- und Weiterbildungswochen für Pflege- und Betreuungsberufe zu erbringen. Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen.
+3
+Die Spitäler und Kliniken bieten entsprechend der Betriebsgrösse eine angemessene Anzahl von Weiterbildungsstellen für Assistenzärztinnen und Assistenzärzte nach
+Massgabe der Weiterbildungsordnung der Verbindung Schweizer Ärzte (FMH) an.
+Die Anzahl der Weiterbildungsstellen wird zwischen den Spitälern beziehungsweise
+Kliniken und dem Kanton vereinbart.
+Art. 12
+Qualitative Anforderungen
 1
-Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es untersagt:
+Personen, die eine medizinisch, pflegerisch oder geburtshilflich fachlich verantwortliche Person vertreten, haben über die entsprechende Berufsausübungsbewilligung im Kanton zu verfügen.
+2
+Die Fortbildung der am Spital tätigen Fachärztinnen beziehungsweise Fachärzte
+hat der Fortbildungsordnung des schweizerischen Instituts für ärztliche Weiter- und
+Fortbildung zu entsprechen.
+Art. 13
+Betriebliche Anforderungen
+1
+Die Betriebe haben zusätzlich zu den Vorgaben des Bundesrechts folgende Anforderungen zu erfüllen:
 a)
-Blutentnahmen und Injektionen vorzunehmen oder anderweitige Praktiken anzuwenden, die Körperverletzungen und Blutungen zur Folge haben. Ausgenommen sind das blutige Schröpfen, das Baunscheidtieren und das Ansetzen
-von Blutegeln;
+die für die Erstbehandlung lebensbedrohlicher Zustände notwendige Infrastruktur ist jederzeit einsatzbereit;
 b)
-Substanzen und physikalische Mittel anzuwenden, welche die Gesundheit gefährden;
+die Zufahrt für Ambulanzfahrzeuge wird jederzeit gewährleistet;
 c)
-medizinische Interventionen sowie chirurgische und geburtshilfliche Verrichtungen vorzunehmen;
+der Zugang zum Notfall, zum Ambulatorium und zur Patientenaufnahme ist
+klar beschildert;
 d)
-übertragbare meldepflichtige Krankheiten, einschliesslich Geschlechtskrankheiten, zu behandeln;
+die Stellvertretung für die Leitung der medizinischen, pflegerischen und therapeutischen Bereiche ist schriftlich geregelt;
 e)
-Manipulationen an der Wirbelsäule und am Bewegungsapparat vorzunehmen;
-12
+auf jeder mit Patientinnen beziehungsweise Patienten belegten Bettenstation
+oder Abteilung ist rund um die Uhr eine diplomierte Pflegefachperson oder
+Fachperson Gesundheit anwesend.
+2
+Bei Spitälern muss zudem der Notfalldienst rund um die Uhr erreichbar sein.
+
+4
 
 500.010
+Art. 14
+Qualitätsbericht
+1
+Die Spitäler und Kliniken haben dem Gesundheitsamt einen Qualitätsbericht nach
+der Vorlage von H+ Die Spitäler der Schweiz einzureichen.
+Art. 15
+Anonymes Fehlermeldesystem
+1
+Die Spitäler und Kliniken haben sich dem Fehlermeldesystem Critical Incident Reporting & Reacting Network (CIRRNET) anzuschliessen.
+
+4.3. PFLEGEHEIME, PFLEGEGRUPPEN,
+PFLEGEWOHNUNGEN, STERBEHOSPIZE UND WEITERE
+STATIONÄRE PFLEGEANGEBOTE SOWIE TAGES- UND
+NACHTSTRUKTUREN FÜR PFLEGE- UND
+BETREUUNGSBEDÜRFTIGE PERSONEN
+Art. 16
+Räumliche Anforderungen
+1
+Die Betriebe erfüllen die Anforderungen in räumlicher Hinsicht, wenn die räumliche Ausgestaltung der Norm SIA 500 "Hindernisfreie Bauten" den Merkblättern
+7/10 und 5/98 der Schweizerischen Fachstelle für behindertengerechtes Bauen sowie
+den Anforderungen des Gesundheitsamtes an Räume und Freianlagen sowie an Demenzstationen von Pflegeheimen entspricht.
+2
+Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen.
+Art. 17
+Betriebliche Anforderungen
+1
+Die Betriebe erfüllen die Anforderungen in betrieblicher Hinsicht, wenn sie:
+a)
+über ein Betriebs- sowie ein Pflege- und Betreuungskonzept zur angemessenen Pflege und Betreuung der verschiedenen Bewohnerkategorien im Heim
+verfügen;
+b)
+über eine Heimärztin oder einen Heimarzt und eine Heimzahnärztin oder
+einen Heimzahnarzt verfügen;
+c)
+die ärztliche Versorgung der Bewohnerinnen und Bewohner unter Berücksichtigung der freien Arztwahl gewährleisten;
+d)
+die psychiatrische Betreuung der Bewohnerinnen und Bewohner gewährleisten und über einen konsiliarischen psychiatrischen Dienst verfügen;
+e)
+über eine Konsiliarapothekerin oder einen Konsiliarapotheker verfügen;
 f)
+in der Pflege und Betreuung rund um die Uhr Fachpersonal einsetzen;
+g)
+über die für die Pflege und Betreuung der Bewohnerinnen und Bewohner notwendigen Einrichtungen, Geräte und Hilfsmittel verfügen;
+h)
+ein prozessorientiertes Qualitätsmanagement einsetzen und zertifiziert sind.
 
-amtliche Gutachten, Zeugnisse und Bescheinigungen auszustellen.
+5
 
-Art. 31 *
-
-…
-
-Art. 32 *
-
-…
-
-Art. 33
-Ostheopatie
+500.010
+Art. 18
+Personelle Anforderungen
 1
-Die Tätigkeit als Osteopathin oder als Osteopath bedarf einer Bewilligung.
+Die Betriebe erfüllen die qualitativen Anforderungen in personeller Hinsicht,
+wenn:
+a)
+die Leiterin oder der Leiter des Angebotes über eine vom Gesundheitsamt anerkannte einschlägige Ausbildung verfügt;
+b)
+die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung eine vom
+Gesundheitsamt anerkannte Weiterbildung im Führungsbereich und in Gerontologie verfügt;
+c)
+der Anteil des Fachpersonals Pflege 40 Prozent des minimal erforderlichen
+Personals des Fachbereichs Pflege und Betreuung beträgt;
+d)
+15 Prozent des minimal erforderlichen Personals des Fachbereichs Pflege und
+Betreuung über einen Abschluss als Pflegefachfrau beziehungsweise Pflegefachmann FH oder Pflegefachfrau beziehungsweise Pflegefachmann HF verfügen.
 2
-Die Berufsausübungsbewilligung als Osteopathin beziehungsweise Osteopath wird
-erteilt, wenn die Bewerberin beziehungsweise der Bewerber das interkantonale Diplom besitzt und die weiteren Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes1) erfüllt.
-Art. 33a *
-Optometrist
+Die Betriebe erfüllen die quantitativen Anforderungen in personeller Hinsicht,
+wenn der Sollstellenplan des Gesundheitsamtes für eine angemessene Pflege und
+Betreuung der Bewohnerinnen und Bewohner erfüllt wird.
+Art. 19
+Ausbildung
 1
-Die Tätigkeit als Optometristin oder als Optometrist bedarf einer Bewilligung.
+Die Betriebe sind verpflichtet, pro Lehrjahr:
+a)
+Lernende des Bildungsganges Fachfrau oder Fachmann Gesundheit (FaGe) im
+Umfang eines Zwanzigstels des für eine angemessene Pflege und Betreuung
+notwendigen Personalbestandes auszubilden;
+b)
+Studierende der Höheren Fachschule Pflege (HF Pflege) im Umfang eines
+Sechzigstels des für eine angemessene Pflege und Betreuung notwendigen
+Personalbestandes auszubilden.
 2
-Die Berufsausübungsbewilligung als Optometristin beziehungsweise Optometrist
-wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber die Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes erfüllt.
+Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen.
 
-4.3. STELLVERTRETUNG
-Art. 34
-Dauer
+4.4. DIENSTE DER HÄUSLICHEN PFLEGE UND BETREUUNG
+Art. 20
+Betriebliche Anforderungen
 1
-Die Stellvertretungsbewilligung wird bis zu einem Jahr erteilt.
+Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in
+betrieblicher Hinsicht, wenn:
+a)
+sie über ein Betriebs- sowie ein Pflege- und Betreuungskonzept verfügen;
+b)
+die Administration an Werktagen zu den Bürozeiten während mindestens fünf
+Stunden telefonisch erreichbar ist;
+c)
+für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst rund um die Uhr bereitgestellt werden kann;
+d)
+eine diplomierte Pflegefachperson während den Pflegezeiten dem zur Pflege
+eingesetzten Personal für die Anleitung und Begleitung zur Verfügung steht.
+
+6
+
+500.010
+Art. 21
+Personelle Anforderungen
+1
+Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in
+personeller Hinsicht, wenn:
+a)
+die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung über eine
+vom Gesundheitsamt anerkannte Weiterbildung verfügt;
+b)
+die Einsatzleiterin oder der Einsatzleiter über ein eidgenössisches Diplom als
+Pflegefachperson, eine Weiterbildung in Personalführung sowie eine Schulung
+zur Abklärung des Bedarfs an Pflege und Betreuung nachweist.
 2
-Die Bewilligung zur vorübergehenden Führung der Praxis einer verstorbenen Person wird bis zu einem Jahr erteilt.
+Das Gesundheitsamt kann bei den Weiterbildungserfordernissen befristete Ausnahmen gewähren.
+Art. 22
+Ausbildung
+1
+Die Dienste der häuslichen Pflege und Betreuung sind verpflichtet, pro Lehrjahr:
+a)
+Lernende des Bildungsganges Fachfrau oder Fachmann Gesundheit (FaGe) im
+Umfang eines Zwanzigstels des effektiven Personalbestandes für Pflege und
+Betreuung auszubilden;
+b)
+Studierende der Höheren Fachschule Pflege (HF Pflege) im Umfang eines
+Sechzigstels des effektiven Personalbestandes für Pflege und Betreuung für
+die ersten zwei Lehrjahre auszubilden.
+2
+Das Gesundheitsamt kann Ausnahmen vorsehen.
+
+4.5. GEWERBSMÄSSIGER KRANKEN- UND
+VERUNFALLTENTRANSPORT
+Art. 23
+Definitionen
+1
+Als Kranken- und Verunfalltentransport gilt der Transport von kranken oder verunfallten Personen, die während des Transports einer medizinischen Betreuung bedürfen oder liegend transportiert werden müssen.
+2
+Der Transport von kranken und verunfallten Personen gilt als gewerbsmässig,
+wenn er berufsmässig und gegen Entgelt erfolgt.
 3
-Die Bewilligung kann verlängert werden.
+Die freie Arzt- und Spitalwahl gilt als berücksichtigt, wenn die kranke oder verun fallte Person einer anderen Organisation übergeben wird, die den Transport zur
+gewünschten Ärztin beziehungsweise zum gewünschten Arzt oder Spital durchführt.
+Art. 24
+Bewilligungsvoraussetzungen
+1
+Die Bewilligung wird erteilt, wenn der Betrieb über die Anerkennung des Interverbandes für Rettungswesen verfügt oder wenn er dem Betriebszweck entsprechend
+folgende Voraussetzungen erfüllt:
+a)
+die Anforderungen an eine fachlich qualifizierte Personenrettung sind erfüllt
+und die notwendige Rettungsausrüstung ist vorhanden;
 
-4.4. RECHTE UND PFLICHTEN
+7
+
+500.010
+b)
+c)
+
+die Einsatzbereitschaft ist sichergestellt;
+das Personal verfügt über die notwendige Aus-, Fort- und Weiterbildung.
+
+Art. 25
+Bewilligung
+1
+In der Bewilligung werden insbesondere das Einsatzgebiet und die zugelassenen
+Einsatzarten festgelegt.
+2
+Rettungsdienste, die über eine gleichwertige Bewilligung des Bundes oder eines
+andern Kantons verfügen, bedürfen keiner kantonalen Bewilligung.
+
+5. Pflichten der Gesundheitsfachpersonen und der Betriebe des
+Gesundheitswesens
+5.1. ALLGEMEINE PFLICHTEN
+Art. 26
+Patienteninteressen
+1
+Die Pflicht zur Wahrung der Interessen der Patientinnen und Patienten bezieht sich
+auf den gesundheitlichen Aspekt.
+Art. 27
+Meldepflicht bei Todesfällen
+1
+Meldepflichtig als aussergewöhnliche Todesfälle sind namentlich:
+a)
+Alle nicht natürlichen Todesfälle, insbesondere wenn Anzeichen vorhanden
+sind, dass ein Unfall, ein Behandlungsfehler oder eine Fremdeinwirkung einschliesslich der Spätfolgen oder eine Selbsttötung, Todesursache sein kann;
+b)
+Alle unklaren Todesfälle, bei welchen nicht mit hinreichender Sicherheit auf
+eine ausschliesslich krankheitsbedingte Todesursache geschlossen werden
+kann;
+c)
+Leichen mit unbekannter oder unklarer Identität.
+
+5.2. GESUNDHEITSFACHPERSONEN
+Art. 28
+Fortbildung
+1
+Die Dauer und der Umfang der Fortbildung der im Gesundheitsgesetz der Bewilli gungspflicht unterstellten Berufe werden im Anhang zur Verordnung festgelegt. Die
+Standesorganisationen beziehungsweise die Berufsverbände sind vor der Festlegung
+anzuhören.
+2
+Das Gesundheitsamt kann die Standesorganisationen beziehungsweise die Berufsverbände mit der Kontrolle der Einhaltung der Dauer und des Umfangs der berufsspezifischen Fortbildungsanforderungen beauftragen.
+
+8
+
+500.010
+Art. 29
+Berufshaftpflichtversicherung
+1
+Die minimale Deckungssumme der Berufshaftpflichtversicherung beträgt für:
+a)
+die Medizinalpersonen fünf Millionen Franken;
+b)
+die übrigen Gesundheitsfachpersonen drei Millionen Franken.
+Art. 30
+Notfalldienst
+1
+Für den ärztlichen Notfalldienst ist der Aufenthaltsort innerhalb der Notfalldienstregion so zu wählen, dass tagsüber (07.00 bis 20.00 Uhr) innert fünf Minuten und
+nachts (20.00 bis 07.00 Uhr) innert zehn Minuten seit der Alarmierung mit einem
+Motorfahrzeug zum Notfallort aufgebrochen werden kann.
+2
+Für den zahnärztlichen Notfalldienst ist der Aufenthaltsort so zu wählen, dass innerhalb von einer Stunde eine Behandlung in der Praxis durchgeführt werden kann.
+
+5.3. BETRIEBE DES GESUNDHEITSWESENS
+Art. 31
+Öffentliche Spitäler
+1
+Als öffentliche Spitäler gelten die im Krankenpflegegesetz als solche bezeichneten
+Spitäler.
+Art. 32
+Obhuts- und Schutzpflichten
+1
+Die Obhuts- und Schutzpflichten verpflichten die Betriebe des Gesundheitswesens,
+die Patientinnen und Patienten durch geeignete, auf das individuelle Gefährdungspotential abgestimmte Massnahmen vor Schaden zu bewahren.
+
+6. Rechte der Patientinnen und Patienten
+Art. 33
+Seelsorge
+1
+Die angemessene Seelsorge orientiert sich an den Bedürfnissen der Patientinnen
+und Patienten beziehungsweise der Bewohnerinnen und Bewohner.
+2
+Zur Sicherstellung der Seelsorge haben die Spitäler und Pflegeheime mit den
+Landeskirchen beziehungsweise den örtlichen Kirchgemeinden eine Vereinbarung
+zu treffen.
+Art. 34
+Palliative Behandlung
+1
+Die ganzheitliche Betreuung beinhaltet die umfassende Berücksichtigung aller
+Aspekte des unheilbar kranken Menschen unter Beachtung seiner Lebensbedingungen, seiner Vorstellung von Krankheit und Gesundheit sowie seiner Wünsche, am
+Behandlungsprozess teilzunehmen oder sich in ihm passiv zu verhalten.
+
+9
+
+500.010
+7. Verhütung und Bekämpfung übertragbarer Krankheiten des
+Menschen
 Art. 35
-Arzneimittelabgabe durch Ärztinnen und Ärzte
+Vollzugsbehörde
 1
-Die kleinste Originalpackung bestimmt sich nach dem Arzneimittelkompendium
-der Schweiz.
+Das Gesundheitsamt vollzieht die dem Kanton in der Bundesgesetzgebung über die
+Bekämpfung übertragbarer Krankheiten zugewiesenen Aufgaben.
 
-1)
-
-BR 500.000
-
-13
-
-500.010
-Art. 36
-Notfalldienst der Apotheken
-1
-Der kontinuierliche Notfalldienst ist gewährleistet, wenn eine Inhaberin beziehungsweise ein Inhaber eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms als Apothekerin oder Apotheker rund um die Uhr telefonisch erreichbar
-und die Medikamentenabgabe innert 30 Minuten sichergestellt ist.
-
-5. Schlussbestimmungen *
-Art. 37
-Übergangsbestimmungen *
-1
-Die Berufsausübung, welche sich auf eine vor Inkrafttreten dieser Verordnung erteilte Bewilligung stützt, ist weiterhin im Rahmen der erteilten Bewilligung gestattet.
-2
-Angebote zur stationären Pflege und Betreuung von Langzeitpatienten und von betagten Personen sowie von Diensten der häuslichen Pflege und Betreuung haben bis
-spätestens 31. Dezember 2010 die Bewilligungsvoraussetzungen gemäss Artikel 14 ff. beziehungsweise Artikel 19 ff. zu erfüllen.
-
-14
-
-500.010
-Art. 38
-Naturheilkunde
-1
-Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des
-shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
-Art. 38a *
-Dienste der häuslichen Pflege und Betreuung
-1
-Die Vorgabe von Artikel 13a ist bis 31. Dezember 2013 zu erfüllen.
-Art. 39
-Aufhebung bisherigen Rechts, Inkrafttreten
-1
-Die Verordnung zum Gesundheitsgesetz vom 28. März 20061) wird aufgehoben.
-2
-Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-
-1)
-
-AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
-
-15
+10
 
 500.010
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-16.12.2008
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-28.06.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-21.05.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-
-16
+20.06.2017
 
 Inkrafttreten
-01.01.2009
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.07.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.06.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2018
 
 Element
 Erlass
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 4 Abs. 6
-Art. 4a
-Art. 5
-Art. 17 Abs. 1
-Art. 17 Abs. 6
-Art. 17 Abs. 7
-Art. 21 Abs. 1, d)
-Art. 21 Abs. 1, e)
-Art. 22 Abs. 1, a)
-Titel 4.
-Art. 23a
-Art. 24
-Art. 25
-Art. 26
-Art. 32
-Art. 8 Abs. 1
-Art. 13a
-Titel 2.3.
-Titel 2.4.
-Titel 3.
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Titel 2.2.
-Art. 13a Abs. 1
-Art. 13a Abs. 2
-Art. 13a Abs. 3
-Art. 13a Abs. 4
-Art. 14 Abs. 1, a)
-Art. 14 Abs. 1, b)
-Art. 15 Abs. 1, a)
-Art. 15 Abs. 1, d)
-Art. 16 Abs. 1, b)
-Art. 16 Abs. 1, d)
-Art. 16 Abs. 1, e)
-Art. 16 Abs. 1, f)
-Art. 16 Abs. 1, g)
-Art. 17 Abs. 2
-Art. 17 Abs. 3, a)
-Art. 17 Abs. 3, b)
-Art. 17 Abs. 4, d)
-Art. 17 Abs. 4, e)
-Art. 18
-Art. 20 Abs. 1, a)
-Art. 20 Abs. 1, c)
-Art. 22 Abs. 1, b)
-Art. 22a
-Titel 5.
-Art. 37
-Art. 38a
-Art. 31
-Art. 17 Abs. 4, c)
-Art. 21 Abs. 1, a)
-Art. 22 Abs. 1, c)
-Art. 22 Abs. 1, d)
-Art. 33a
 
 Änderung
 Erstfassung
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-Titel geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-geändert
-Titel geändert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
 
 AGS Fundstelle
--
+2017-024
 
-500.010
-Beschluss
-23.06.2015
-17.05.2016
-
-Inkrafttreten
-01.01.2016
-01.06.2016
-
-Element
-Art. 26 Abs. 3
-Art. 25a
-
-Änderung
-geändert
-eingefügt
-
-AGS Fundstelle
-2015-019
-2016-009
-
-17
+11
 
 500.010
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 4 Abs. 6
-Art. 4a
-Art. 5
-Art. 8 Abs. 1
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Titel 2.2.
-Art. 13a
-Art. 13a Abs. 1
-Art. 13a Abs. 2
-Art. 13a Abs. 3
-Art. 13a Abs. 4
-Titel 2.3.
-Art. 14 Abs. 1, a)
-Art. 14 Abs. 1, b)
-Art. 15 Abs. 1, a)
-Art. 15 Abs. 1, d)
-Art. 16 Abs. 1, b)
-Art. 16 Abs. 1, d)
-Art. 16 Abs. 1, e)
-Art. 16 Abs. 1, f)
-Art. 16 Abs. 1, g)
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3, a)
-Art. 17 Abs. 3, b)
-Art. 17 Abs. 4, c)
-Art. 17 Abs. 4, d)
-Art. 17 Abs. 4, e)
-Art. 17 Abs. 6
-Art. 17 Abs. 7
-Art. 18
-Titel 2.4.
-Art. 20 Abs. 1, a)
-Art. 20 Abs. 1, c)
-Art. 21 Abs. 1, a)
-Art. 21 Abs. 1, d)
-Art. 21 Abs. 1, e)
-Art. 22 Abs. 1, a)
-Art. 22 Abs. 1, b)
-Art. 22 Abs. 1, c)
-Art. 22 Abs. 1, d)
-Titel 3.
-Art. 22a
-Titel 4.
-Art. 23a
-Art. 24
-Art. 25
-Art. 25a
-Art. 26
-Art. 26 Abs. 3
-Art. 31
-Art. 32
-Art. 33a
-Titel 5.
 
-18
+12
 
 Beschluss
-16.12.2008
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-13.04.2010
-28.06.2011
-18.12.2012
-18.12.2012
-18.12.2012
-01.11.2011
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-01.11.2011
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-21.12.2010
-18.12.2012
-18.12.2012
-18.12.2012
-17.12.2013
-18.12.2012
-18.12.2012
-21.12.2010
-21.12.2010
-18.12.2012
-01.11.2011
-18.12.2012
-18.12.2012
-17.12.2013
-21.12.2010
-21.12.2010
-21.12.2010
-18.12.2012
-17.12.2013
-17.12.2013
-01.11.2011
-18.12.2012
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-17.05.2016
-21.12.2010
-23.06.2015
-21.05.2013
-21.12.2010
-17.12.2013
-18.12.2012
+20.06.2017
 
 Inkrafttreten
-01.01.2009
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.05.2010
-01.07.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.06.2016
-01.01.2011
-01.01.2016
-01.06.2013
-01.01.2011
-01.01.2014
-01.01.2013
+01.01.2018
 
 Änderung
 Erstfassung
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
 
 AGS Fundstelle
-2016-009
-2015-019
--
-
-500.010
-Element
-Art. 37
-Art. 38a
-
-Beschluss
-18.12.2012
-18.12.2012
-
-Inkrafttreten
-01.01.2013
-01.01.2013
-
-Änderung
-Titel geändert
-totalrevidiert
-
-AGS Fundstelle
--
-
-19
+2017-024
