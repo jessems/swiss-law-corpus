@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2017-11-08"
-source: "https://www.lexfind.ch/tolv/176308/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/176309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -1844,7 +1844,10 @@ Travaux de transformation, de rénovation ou d’assainissement
 9 Lorsque l'autorisation délivrée porte sur des travaux de transformation, de rénovation ou d'assainissement, sans création
 de surface de plancher utile supplémentaire, l'émolument d'autorisation s'élève à la moitié de celui fixé aux alinéas 3 à
 7.(123)
-10 (126)
+Demandes de renseignement
+
+10 Pour les réponses relatives à une demande de renseignement, l'émolument consiste en un forfait de 1 250 F; il est
+indivisible.(128)
 
 Suite à une demande préalable ou de démolition
 
@@ -1911,9 +1914,9 @@ d’avis officielle, à retirer les choses conservées dans les 10 jours à comp
 Elimination
 
 2 A défaut, ils sont réputés renoncer à la restitution des choses conservées qui sont dès lors éliminées sans délai.
+
 Art. 264(93) Tarif
 Le montant des frais est calculé conformément au tarif ci-après :
-
 a)
 
 transport (manutention incluse)
@@ -3115,3 +3118,9 @@ a. : 220, 221, 222, 223, 224, 225
 01.11.2017
 
 08.11.2017
+
+128. n. : 257/10
+
+20.12.2017
+
+01.01.2018
