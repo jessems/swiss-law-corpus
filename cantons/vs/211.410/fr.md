@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.410"
 title: "Reglement über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/96966/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/96967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19086"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ Règlement
 sur l'acquisition d'immeubles par des
 personnes à l'étranger
 (RAIE)
-du 21.11.2012 (état 01.01.2016)
+du 21.11.2012 (état 01.01.2018)
 
 Le Conseil d'Etat du Canton du Valais
 vu la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger du 16 décembre 1983 (LFAIE) et son ordonnance du 1 er octobre 1984
 (OAIE);
-vu la loi réglant l'application de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger du 31 janvier
-1991 (LALFAIE);
-sur la proposition du Département de l’économie, de l'énergie et du territoire,
+vu la loi réglant l'application de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger du 31 janvier 1991
+(LALFAIE);
+sur la proposition du Département de l’économie, de l'énergie et du territoire, *
 décide:
 
 1 Organisation
@@ -402,7 +402,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2013.
 
 A1 Annexe 1 à l'article 3
-Art. A1-1 * Lieux où l'acquisition de logements de vacances par des personnes à l'étranger est nécessaire au développement du tourisme (lieux touristiques)
+Art. A1-1 * Lieux où l'acquisition de logements de vacances par des personnes à l'étranger est nécessaire au développement du tourisme (lieux touristiques): *
 1
 
 Haut-Valais:
@@ -411,83 +411,94 @@ Commune
 
 Région
 
-Obergoms
-Münster-Geschinen
-Reckingen-Gluringen
-Grafschaft
-Blitzingen
-Niederwald1)
-Bellwald
-Fieschertal
-Fiesch
-Lax
-Ernen
+Bellwald *
+Binn *
+Ernen *
+Fiesch *
+Fieschertal *
+Goms *
 
-Steinhaus, Mühlebach, Ausserbinn,
-Ernen
+Münster-Geschinen, ReckingenGluringen, Grafschaft, Blitzingen,
+Niederwald *
 
-Binn
-Grengiols
-1)
+Lax *
+Obergoms *
+Bister *
+Bitsch *
 
+Baletscha, Ebnet, Lengacher, Oberried *
+
+Bettmeralp *
+
+Bettmeralp, Martisberg *
+
+Grengiols *
+Mörel-Filet *
 8
 
-Dès que le plan d’affectation des zones sera homologué et conforme à la LAT.
+Breiten, Ägschhüs, Steimatta *
 
 211.410
 Commune
 
 Région
 
-Bettmeralp
+Riederalp *
 
-Bettmeralp1), Martisberg
+*
 
-Bitsch
+Eggerberg *
 
-Baletscha, Ebnet, Lengacher, Oberried
+*
 
-Riederalp
-
-Ried-Mörel, Greich und Goppisberg
-
-Bister
-Mörel-Filet
-
-Breiten
-
-Naters
+Naters *
 
 Birgisch, Mund, Blatten, Tschuggen,
 Rischinu, Täätsche, Egga, Bäll, Belalp, Geimen, Mehlbaum, Wieri,
-Hegdorn
+Hegdorn *
 
-Ried-Brig
+Ried-Brig *
 
-Breistrasse, Bleike (Feriendorf Simplon), Wieggischmatta
+Breistrasse, Bleike (Feriendorf Simplon), Wieggischmatta *
 
-Termen
+Simplon-Dorf *
 
-Rosswald
+*
 
-Simplon-Dorf
-Zwischbergen
+Termen *
+
+Rosswald *
+
+Zwischbergen *
+
+*
+
+Embd *
+
+*
+
+Eisten *
+Grächen *
 Randa
-Täsch
-Saas-Fee
+Saas-Almagell *
+Saas-Balen *
 Saas-Grund
-Saas-Almagell
-Saas-Balen
-Eisten
-Grächen
-Sankt-Niklaus
-Staldenried
-Stalden
+Saas-Fee *
+Sankt-Niklaus *
+Stalden *
+Staldenried *
+Täsch *
+Törbel *
+Visperterminen *
 
-1)
+Visperterminen *
 
-Le périmètre exact des lieux touristiques est celui figurant sur les cartes nationales
-1:25'000 déposées auprès du Service juridique du registre foncier et du Service cantonal du développement territorial.
+Zeneggen *
+
+*
+
+Ausserberg *
+Blatten *
 
 9
 
@@ -496,138 +507,161 @@ Commune
 
 Région
 
-Visperterminen
-
-Visperterminen
-
-Eischoll
-Unterbäch
 Bürchen
-Zeneggen
-Törbel
-Embd
-Eggerberg
-Ausserberg
-Niedergesteln
+Eischoll *
+Ferden *
+Kippel *
+Niedergesteln *
 
-Tatz
+Tatz *
 
-Raron
+Raron *
 
-Sankt-German
+Sankt-German *
 
-Steg-Hohtenn
+Steg-Hohtenn *
 
-Hohtenn
+Hohtenn *
 
-Blatten
-Ferden
-Kippel
-Wiler
-Gampel-Bratsch
+Unterbäch *
+
+*
+
+Wiler *
+
+*
+
+Albinen *
+Ergisch *
+
+Zwischmatten *
+
+Gampel-Bratsch *
 
 Jeizinen, Trogachra, Obere Matten,
-Aeggersch, Bord, Z'Opmisch Hubil
+Engersch, Bord, Z'Opmisch Hubil *
 
-Guttet-Feschel
+Guttet-Feschel *
+Inden *
+
+*
+
+Leuk *
+
+Dorf Erschmatt, Pletschen, Oberfeithieren, Sankt-Barbara, Thel *
+
 Leukerbad
-Inden
-Albinen
-Leuk
+Oberems *
+Varen *
 
-Dorf Erschmatt, Pletschen, Oberfeithieren, Sankt-Barbara, Thel
+Taschuniere *
 
-Turtmann-Unterems
+Turtmann-Unterems *
 
-Unterems
+Unterems *
 
-Oberems Ergisch
+Turtmann-Unterems *
 
-Zwischmatten
+…
 
-Varen
+Oberems Ergisch *
 
-Taschuniere
+…
+
+Varen *
+
+…
 
 2
 
+Valais central:
+
+Commune
+Anniviers
+
 10
 
-Valais central:
+Région
 
 211.410
 Commune
 
 Région
 
-Anniviers
-Chermignon
+Crans-Montana *
 
-Les Briesses et Crans1) au-dessus
-de la cote d'altitude 1'250
+Les Briesses et Crans au-dessus de
+la cote d'altitude 1'250,MontanaStation, Le Zotzet, Vermala, Bluche,
+Meiche, Les Barzettes, Laques,
+Conzor, l'Aminona, Zironde, Clojoués *
 
-Icogne
+Chalais *
 
-Assa, Crans, Plans-Mayens
+Vercorin *
 
-Lens
-
-Crans, Prarion, Plans-Mayens, Trionnaz
-
-Montana
-
-Montana-Station, Le Zotzet
-
-Randogne
-
-Vermala, Montana-Station, Bluche,
-Meiche, Les Barzettes
-
-Mollens
-
-Laques, Conzor, l'Aminona, Zironde,
-Clojoués
-
-Chalais
-
-Vercorin
-
-Grône
+Grône *
 
 Daillet, Erdesson, Loye, Itravers, La
 Coutoulaz, soit les secteurs correspondant à la zone à bâtir du plateau
-supérieur
+supérieur *
 
-Les Agettes
-Ayent
+Icogne *
 
-Anzère
+Assa, Crans, Plans-Mayens *
 
-Evolène
-Hérémence
+Lens *
+
+Crans, Prarion, Plans-Mayens, Trionnaz, Montana-Station, Le Zotzet *
+
+Ayent *
+
+Anzère *
+
+Evolène *
+
+*
+
+Hérémence *
 
 Les Collons, Les Masses, Pachié,
-La Comba, Ayer, Prolin, Riod, Cerise, Mâche, La Crettaz
+La Comba, Ayer, Prolin, Riod, Cerise, Mâche, La Crettaz *
 
-Mont-Noble
-Saint-Martin
-Vex
+Mont-Noble *
+Saint-Martin *
+
+*
+
+Vex *
 
 Thyon 2000, Thyon Alpage, Les
-Collons, Les Rindouets
+Collons, Les Rindouets *
 
-Arbaz
+Arbaz *
 
-Mayens d'Arbaz
+Mayens d'Arbaz *
 
-Savièse
+Savièse *
 
-Mayens de la Zour, Prafirmin
+Mayens de la Zour, Prafirmin *
 
-1)
+Sion *
 
-Le périmètre exact des lieux touristiques est celui figurant sur les cartes nationales
-1:25'000 déposées auprès du Service juridique du registre foncier et du Service cantonal du développement territorial.
+Les Agettes, Mayens de l'Hôpital,
+Les Fontannets, l'Orée des Bois,
+Trois Rois *
+
+Veysonnaz *
+
+*
+
+Chamoson *
+
+Mayens de Chamoson, Le Patier,
+Vérines, Neimia *
+
+Conthey *
+
+Le Praly *
 
 11
 
@@ -636,31 +670,27 @@ Commune
 
 Région
 
-Sion
-
-Mayens de l'Hôpital, Les Fontannets, l'Orée des Bois, Trois Rois
-
-Veysonnaz
-
-Toute la commune, à l'exception de
-la zone réservée en vigueur publiée
-dans le Bulletin officiel n° 12 du 23
-mars 2012
-
-Chamoson
-
-Mayens de Chamoson, Le Patier,
-Vérines, Neimia
-
-Conthey
-
-Le Praly
-
-Nendaz
+Nendaz *
 
 Nendaz-Station (sans les villages de
 Cerisier et La Crettaz), Saclentse
-(sans le village), Magrappé, Siviez
+(sans le village), Magrappé, Siviez *
+
+Veysonnaz *
+
+…
+
+Chamoson *
+
+…
+
+Conthey *
+
+…
+
+Nendaz *
+
+…
 
 3
 
@@ -681,7 +711,7 @@ Ravoire
 
 Riddes
 
-La Tzoumaz, Villy, l'Eterpay, Villard
+La Tzoumaz, Villy, l'Eterpay *
 
 Saillon
 
@@ -693,12 +723,15 @@ La zone à bâtir au-dessus de la
 cote d'altitude 850
 
 Trient
-Bourg-Saint-Pierre
-Liddes
-Bagnes
+Bagnes *
 
 Verbier (sans le village), Mayens de
-Bruson
+Bruson *
+
+Bourg-Saint-Pierre *
+Liddes *
+
+*
 
 Orsières
 
@@ -706,13 +739,6 @@ Maligue, Chez-les-Addy, Champex,
 Les Arlaches (sans le village),
 Branche-d'en-Bas, Praz-de-Fort
 (sans le village), Saleina, Branched'en-Haut, Prayon, La Fouly, L'ANeuve
-
-12
-
-211.410
-Commune
-
-Région
 
 Sembrancher
 
@@ -722,6 +748,13 @@ Vollèges
 
 Chemin, Vens, Levron, Cries, Col
 des Planches
+
+12
+
+211.410
+Commune
+
+Région
 
 Dorénaz
 
@@ -765,8 +798,14 @@ Vouvry
 
 Vésenand, Le Flon, Tanay
 
-Dans les communes sans précision, la totalité des zones à bâtir est ouverte à la vente aux étrangers.
+Dans les communes sans précision, la totalité des zones à bâtir (sur la
+base de l'état des zones à bâtir au 31.12.2014) est ouverte à la vente aux
+étrangers. *
 4
+
+Le périmètre exact des lieux touristiques (sur la base de l'état des zones à
+bâtir au 31.12.2014) est celui figurant sur les cartes nationales 1:25'000 déposées auprès du Service cantonal du développement territorial. *
+5
 
 13
 
@@ -901,15 +940,15 @@ Nombre d'unités
 
 Haut-Valais
 
-50
+48 *
 
 Valais Central
 
-71
+70 *
 
 Bas-Valais
 
-44
+47 *
 
 Total
 
@@ -1294,6 +1333,78 @@ vigueur
 
 01.01.2016
 
+20.12.2017
+20.12.2017
+20.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
 Elément
 
 Modification
@@ -1315,10 +1426,1400 @@ BO/Abl. 49/2015
 
 révisé
 totalement
+modifié
+titre modifié
+renommé
 
 BO/Abl. 49/2015
 
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+Préambule
+Art. A1-1
+Art. A1-1 al. 1,
+Tableau, "Bellwald"
+Art. A1-1 al. 1,
+Tableau, "Binn"
+Art. A1-1 al. 1,
+Tableau, "Ernen"
+Art. A1-1 al. 1,
+Tableau, "Fiesch"
+Art. A1-1 al. 1,
+Tableau,
+"Fieschertal"
+Art. A1-1 al. 1,
+Tableau, "Goms"
+Art. A1-1 al. 1,
+Tableau, "Goms" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Lax"
+Art. A1-1 al. 1,
+Tableau,
+"Obergoms"
+Art. A1-1 al. 1,
+Tableau, "Bister"
+Art. A1-1 al. 1,
+Tableau, "Bitsch"
+Art. A1-1 al. 1,
+Tableau, "Bitsch" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Bettmeralp"
+Art. A1-1 al. 1,
+Tableau,
+"Bettmeralp" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Grengiols"
+Art. A1-1 al. 1,
+Tableau, "MörelFilet"
+Art. A1-1 al. 1,
+Tableau, "MörelFilet" / "Région"
+
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+
 19
+
+211.410
+Décision
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20
+
+Elément
+
+Modification
+
+Source publication
+
+Art. A1-1 al. 1,
+Tableau,
+"Riederalp"
+Art. A1-1 al. 1,
+Tableau,
+"Riederalp" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Eggerberg"
+Art. A1-1 al. 1,
+Tableau,
+"Eggerberg" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Naters"
+Art. A1-1 al. 1,
+Tableau, "Naters" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "RiedBrig"
+Art. A1-1 al. 1,
+Tableau, "RiedBrig" / "Région"
+Art. A1-1 al. 1,
+Tableau, "SimplonDorf"
+Art. A1-1 al. 1,
+Tableau, "SimplonDorf" / "Région"
+Art. A1-1 al. 1,
+Tableau, "Termen"
+Art. A1-1 al. 1,
+Tableau,
+"Termen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Zwischbergen"
+Art. A1-1 al. 1,
+Tableau,
+"Zwischbergen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Embd"
+Art. A1-1 al. 1,
+Tableau, "Embd" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Eisten"
+Art. A1-1 al. 1,
+Tableau, "Grächen"
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+211.410
+Décision
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+Elément
+
+Modification
+
+Source publication
+
+Art. A1-1 al. 1,
+Tableau, "SaasAlmagell"
+Art. A1-1 al. 1,
+Tableau, "SaasBalen"
+Art. A1-1 al. 1,
+Tableau, "SaasFee"
+Art. A1-1 al. 1,
+Tableau, "SanktNiklaus"
+Art. A1-1 al. 1,
+Tableau, "Stalden"
+Art. A1-1 al. 1,
+Tableau,
+"Staldenried"
+Art. A1-1 al. 1,
+Tableau, "Täsch"
+Art. A1-1 al. 1,
+Tableau, "Törbel"
+Art. A1-1 al. 1,
+Tableau,
+"Visperterminen"
+Art. A1-1 al. 1,
+Tableau,
+"Visperterminen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Zeneggen"
+Art. A1-1 al. 1,
+Tableau,
+"Zeneggen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Ausserberg"
+Art. A1-1 al. 1,
+Tableau, "Blatten"
+Art. A1-1 al. 1,
+Tableau, "Eischoll"
+Art. A1-1 al. 1,
+Tableau, "Ferden"
+Art. A1-1 al. 1,
+Tableau, "Kippel"
+Art. A1-1 al. 1,
+Tableau,
+"Niedergesteln"
+Art. A1-1 al. 1,
+Tableau,
+"Niedergesteln" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Raron"
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+21
+
+211.410
+Décision
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+22
+
+Elément
+
+Modification
+
+Source publication
+
+Art. A1-1 al. 1,
+Tableau, "Raron" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "StegHohtenn"
+Art. A1-1 al. 1,
+Tableau, "StegHohtenn" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Unterbäch"
+Art. A1-1 al. 1,
+Tableau,
+"Unterbäch" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Wiler"
+Art. A1-1 al. 1,
+Tableau, "Wiler" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Albinen"
+Art. A1-1 al. 1,
+Tableau, "Ergisch"
+Art. A1-1 al. 1,
+Tableau,
+"Ergisch" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "GampelBratsch"
+Art. A1-1 al. 1,
+Tableau, "GampelBratsch" / "Région"
+Art. A1-1 al. 1,
+Tableau, "GuttetFeschel"
+Art. A1-1 al. 1,
+Tableau, "Inden"
+Art. A1-1 al. 1,
+Tableau, "Inden" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Leuk"
+Art. A1-1 al. 1,
+Tableau, "Leuk" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Oberems"
+Art. A1-1 al. 1,
+Tableau, "Varen"
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+211.410
+Décision
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+Elément
+
+Modification
+
+Source publication
+
+Art. A1-1 al. 1,
+Tableau, "Varen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"TurtmannUnterems"
+Art. A1-1 al. 1,
+Tableau,
+"TurtmannUnterems" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"TurtmannUnterems"
+Art. A1-1 al. 1,
+Tableau, "Oberems
+Ergisch"
+Art. A1-1 al. 1,
+Tableau, "Varen"
+Art. A1-1 al. 2,
+Tableau, "CransMontana"
+Art. A1-1 al. 2,
+Tableau, "CransMontana" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Chalais"
+Art. A1-1 al. 2,
+Tableau, "Chalais" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Grône"
+Art. A1-1 al. 2,
+Tableau, "Grône" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Icogne"
+Art. A1-1 al. 2,
+Tableau, "Icogne" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Lens"
+Art. A1-1 al. 2,
+Tableau, "Lens" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Ayent"
+Art. A1-1 al. 2,
+Tableau, "Ayent" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Evolène"
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+abrogé
+
+BO/Abl. 52/2017
+
+abrogé
+
+BO/Abl. 52/2017
+
+abrogé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+23
+
+211.410
+Décision
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+24
+
+Elément
+
+Modification
+
+Source publication
+
+Art. A1-1 al. 2,
+Tableau,
+"Evolène" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Hérémence"
+Art. A1-1 al. 2,
+Tableau,
+"Hérémence" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "MontNoble"
+Art. A1-1 al. 2,
+Tableau, "SaintMartin"
+Art. A1-1 al. 2,
+Tableau, "SaintMartin" / "Région"
+Art. A1-1 al. 2,
+Tableau, "Vex"
+Art. A1-1 al. 2,
+Tableau, "Vex" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Arbaz"
+Art. A1-1 al. 2,
+Tableau, "Arbaz" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Savièse"
+Art. A1-1 al. 2,
+Tableau,
+"Savièse" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Sion"
+Art. A1-1 al. 2,
+Tableau, "Sion" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Veysonnaz"
+Art. A1-1 al. 2,
+Tableau,
+"Veysonnaz" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Chamoson"
+Art. A1-1 al. 2,
+Tableau,
+"Chamoson" /
+"Région"
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+211.410
+Décision
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+20.12.2017
+20.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+20.12.2017
+
+01.01.2018
+
+Elément
+
+Modification
+
+Source publication
+
+Art. A1-1 al. 2,
+Tableau, "Conthey"
+Art. A1-1 al. 2,
+Tableau, "Conthey"
+/ "Région"
+Art. A1-1 al. 2,
+Tableau, "Nendaz"
+Art. A1-1 al. 2,
+Tableau,
+"Nendaz" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Veysonnaz"
+Art. A1-1 al. 2,
+Tableau,
+"Chamoson"
+Art. A1-1 al. 2,
+Tableau, "Conthey"
+Art. A1-1 al. 2,
+Tableau, "Nendaz"
+Art. A1-1 al. 3,
+Tableau, "Riddes" /
+"Région"
+Art. A1-1 al. 3,
+Tableau, "Bagnes"
+Art. A1-1 al. 3,
+Tableau,
+"Bagnes" /
+"Région"
+Art. A1-1 al. 3,
+Tableau, "BourgSaint-Pierre"
+Art. A1-1 al. 3,
+Tableau, "Liddes"
+Art. A1-1 al. 3,
+Tableau, "Liddes" /
+"Région"
+Art. A1-1 al. 4
+Art. A1-1 al. 5
+Art. A3-1 al. 1,
+Tableau, "HautValais" / "Nombre
+d'unités"
+Art. A3-1 al. 1,
+Tableau, "Valais
+Central" / "Nombre
+d'unités"
+Art. A3-1 al. 1,
+Tableau, "BasValais" / "Nombre
+d'unités"
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+abrogé
+
+BO/Abl. 52/2017
+
+abrogé
+
+BO/Abl. 52/2017
+
+abrogé
+
+BO/Abl. 52/2017
+
+abrogé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+renommé
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+modifié
+introduit
+modifié
+
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+modifié
+
+BO/Abl. 52/2017
+
+25
 
 211.410
 
@@ -1335,12 +2836,1330 @@ Entrée en
 vigueur
 01.01.2013
 
+Préambule
 Art. A1-1
 
+20.12.2017
 25.11.2015
 
+01.01.2018
 01.01.2016
 
+Art. A1-1
+Art. A1-1 al. 1,
+Tableau, "Bellwald"
+Art. A1-1 al. 1,
+Tableau, "Binn"
+Art. A1-1 al. 1,
+Tableau, "Ernen"
+Art. A1-1 al. 1,
+Tableau, "Fiesch"
+Art. A1-1 al. 1,
+Tableau,
+"Fieschertal"
+Art. A1-1 al. 1,
+Tableau, "Goms"
+Art. A1-1 al. 1,
+Tableau, "Goms" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Lax"
+Art. A1-1 al. 1,
+Tableau,
+"Obergoms"
+Art. A1-1 al. 1,
+Tableau, "Bister"
+Art. A1-1 al. 1,
+Tableau, "Bitsch"
+Art. A1-1 al. 1,
+Tableau, "Bitsch" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Bettmeralp"
+Art. A1-1 al. 1,
+Tableau,
+"Bettmeralp" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Grengiols"
+Art. A1-1 al. 1,
+Tableau, "MörelFilet"
+Art. A1-1 al. 1,
+Tableau, "MörelFilet" / "Région"
+
+20.12.2017
+20.12.2017
+
+26
+
+Modification
+
+Source publication
+BO/Abl. 48/2012
+
+01.01.2018
+01.01.2018
+
+première
+version
+modifié
+révisé
+totalement
+titre modifié
+renommé
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+BO/Abl. 52/2017
+BO/Abl. 49/2015
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+
+211.410
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+Art. A1-1 al. 1,
+Tableau,
+"Riederalp"
+Art. A1-1 al. 1,
+Tableau,
+"Riederalp" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Eggerberg"
+Art. A1-1 al. 1,
+Tableau,
+"Eggerberg" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Naters"
+Art. A1-1 al. 1,
+Tableau, "Naters" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "RiedBrig"
+Art. A1-1 al. 1,
+Tableau, "RiedBrig" / "Région"
+Art. A1-1 al. 1,
+Tableau, "SimplonDorf"
+Art. A1-1 al. 1,
+Tableau, "SimplonDorf" / "Région"
+Art. A1-1 al. 1,
+Tableau, "Termen"
+Art. A1-1 al. 1,
+Tableau,
+"Termen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Zwischbergen"
+Art. A1-1 al. 1,
+Tableau,
+"Zwischbergen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Embd"
+Art. A1-1 al. 1,
+Tableau, "Embd" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Eisten"
+Art. A1-1 al. 1,
+Tableau, "Grächen"
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+27
+
+211.410
+Elément
+
+Décision
+
+Art. A1-1 al. 1,
+Tableau, "SaasAlmagell"
+Art. A1-1 al. 1,
+Tableau, "SaasBalen"
+Art. A1-1 al. 1,
+Tableau, "SaasFee"
+Art. A1-1 al. 1,
+Tableau, "SanktNiklaus"
+Art. A1-1 al. 1,
+Tableau, "Stalden"
+Art. A1-1 al. 1,
+Tableau,
+"Staldenried"
+Art. A1-1 al. 1,
+Tableau, "Täsch"
+Art. A1-1 al. 1,
+Tableau, "Törbel"
+Art. A1-1 al. 1,
+Tableau,
+"Visperterminen"
+Art. A1-1 al. 1,
+Tableau,
+"Visperterminen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Zeneggen"
+Art. A1-1 al. 1,
+Tableau,
+"Zeneggen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Ausserberg"
+Art. A1-1 al. 1,
+Tableau, "Blatten"
+Art. A1-1 al. 1,
+Tableau, "Eischoll"
+Art. A1-1 al. 1,
+Tableau, "Ferden"
+Art. A1-1 al. 1,
+Tableau, "Kippel"
+Art. A1-1 al. 1,
+Tableau,
+"Niedergesteln"
+Art. A1-1 al. 1,
+Tableau,
+"Niedergesteln" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Raron"
+
+28
+
+Modification
+
+Source publication
+
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+211.410
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+Art. A1-1 al. 1,
+Tableau, "Raron" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "StegHohtenn"
+Art. A1-1 al. 1,
+Tableau, "StegHohtenn" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Unterbäch"
+Art. A1-1 al. 1,
+Tableau,
+"Unterbäch" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Wiler"
+Art. A1-1 al. 1,
+Tableau, "Wiler" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Albinen"
+Art. A1-1 al. 1,
+Tableau, "Ergisch"
+Art. A1-1 al. 1,
+Tableau,
+"Ergisch" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "GampelBratsch"
+Art. A1-1 al. 1,
+Tableau, "GampelBratsch" / "Région"
+Art. A1-1 al. 1,
+Tableau, "GuttetFeschel"
+Art. A1-1 al. 1,
+Tableau, "Inden"
+Art. A1-1 al. 1,
+Tableau, "Inden" /
+"Région"
+Art. A1-1 al. 1,
+Tableau, "Leuk"
+Art. A1-1 al. 1,
+Tableau, "Leuk" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"Oberems"
+Art. A1-1 al. 1,
+Tableau, "Varen"
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+29
+
+211.410
+Elément
+
+Décision
+
+Art. A1-1 al. 1,
+Tableau, "Varen" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"TurtmannUnterems"
+Art. A1-1 al. 1,
+Tableau,
+"TurtmannUnterems" /
+"Région"
+Art. A1-1 al. 1,
+Tableau,
+"TurtmannUnterems"
+Art. A1-1 al. 1,
+Tableau, "Oberems
+Ergisch"
+Art. A1-1 al. 1,
+Tableau, "Varen"
+Art. A1-1 al. 2,
+Tableau, "CransMontana"
+Art. A1-1 al. 2,
+Tableau, "CransMontana" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Chalais"
+Art. A1-1 al. 2,
+Tableau, "Chalais" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Grône"
+Art. A1-1 al. 2,
+Tableau, "Grône" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Icogne"
+Art. A1-1 al. 2,
+Tableau, "Icogne" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Lens"
+Art. A1-1 al. 2,
+Tableau, "Lens" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Ayent"
+Art. A1-1 al. 2,
+Tableau, "Ayent" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Evolène"
+
+30
+
+Modification
+
+Source publication
+
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+abrogé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+abrogé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+abrogé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+211.410
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+Art. A1-1 al. 2,
+Tableau,
+"Evolène" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Hérémence"
+Art. A1-1 al. 2,
+Tableau,
+"Hérémence" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "MontNoble"
+Art. A1-1 al. 2,
+Tableau, "SaintMartin"
+Art. A1-1 al. 2,
+Tableau, "SaintMartin" / "Région"
+Art. A1-1 al. 2,
+Tableau, "Vex"
+Art. A1-1 al. 2,
+Tableau, "Vex" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Arbaz"
+Art. A1-1 al. 2,
+Tableau, "Arbaz" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Savièse"
+Art. A1-1 al. 2,
+Tableau,
+"Savièse" /
+"Région"
+Art. A1-1 al. 2,
+Tableau, "Sion"
+Art. A1-1 al. 2,
+Tableau, "Sion" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Veysonnaz"
+Art. A1-1 al. 2,
+Tableau,
+"Veysonnaz" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Chamoson"
+Art. A1-1 al. 2,
+Tableau,
+"Chamoson" /
+"Région"
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+31
+
+211.410
+Elément
+
+Décision
+
+Art. A1-1 al. 2,
+Tableau, "Conthey"
+Art. A1-1 al. 2,
+Tableau, "Conthey"
+/ "Région"
+Art. A1-1 al. 2,
+Tableau, "Nendaz"
+Art. A1-1 al. 2,
+Tableau,
+"Nendaz" /
+"Région"
+Art. A1-1 al. 2,
+Tableau,
+"Veysonnaz"
+Art. A1-1 al. 2,
+Tableau,
+"Chamoson"
+Art. A1-1 al. 2,
+Tableau, "Conthey"
+Art. A1-1 al. 2,
+Tableau, "Nendaz"
+Art. A1-1 al. 3,
+Tableau, "Riddes" /
+"Région"
+Art. A1-1 al. 3,
+Tableau, "Bagnes"
+Art. A1-1 al. 3,
+Tableau,
+"Bagnes" /
+"Région"
+Art. A1-1 al. 3,
+Tableau, "BourgSaint-Pierre"
+Art. A1-1 al. 3,
+Tableau, "Liddes"
+Art. A1-1 al. 3,
+Tableau, "Liddes" /
+"Région"
+Art. A1-1 al. 4
+Art. A1-1 al. 5
 Art. A2-1 al. 1,
 Tableau, "4" /
 "Attribution
@@ -1355,6 +4174,166 @@ correspondante
 maximale d'unités
 de contingent pour
 des autres projets"
+
+32
+
+Modification
+
+Source publication
+
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+abrogé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+abrogé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+abrogé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+abrogé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+renommé
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+20.12.2017
+25.11.2015
+
+01.01.2018
+01.01.2018
+01.01.2016
+
+modifié
+introduit
+modifié
+
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+211.410
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+25.11.2015
+
+Entrée en
+vigueur
+01.01.2016
+
 Art. A2-1 al. 1,
 Tableau, "6" /
 "Attribution
@@ -1383,82 +4362,6 @@ correspondante
 maximale d'unités
 de contingent pour
 des autres projets"
-
-25.11.2015
-
-20
-
-Modification
-
-Source publication
-BO/Abl. 48/2012
-
-01.01.2016
-
-première
-version
-révisé
-totalement
-modifié
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-BO/Abl. 49/2015
-BO/Abl. 49/2015
-
-211.410
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-25.11.2015
-
-Entrée en
-vigueur
-01.01.2016
-
 Art. A2-1 al. 1,
 Tableau, "10" /
 "Attribution
@@ -1480,6 +4383,66 @@ correspondante
 maximale d'unités
 de contingent pour
 des autres projets"
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+33
+
+211.410
+Elément
+
+Décision
+
 Art. A2-1 al. 1,
 Tableau, "13" /
 "Attribution
@@ -1509,66 +4472,6 @@ correspondante
 maximale d'unités
 de contingent pour
 des autres projets"
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-25.11.2015
-
-01.01.2016
-
-modifié
-
-BO/Abl. 49/2015
-
-21
-
-211.410
-Elément
-
-Décision
-
 Art. A2-1 al. 1,
 Tableau, "16" /
 "Attribution
@@ -1591,38 +4494,8 @@ correspondante
 maximale d'unités
 de contingent pour
 des autres projets"
-Art. A2-1 al. 1,
-Tableau, "18" /
-"Attribution
-correspondante
-maximale d'unités
-de contingent pour
-des projets
-d'intérêt cantonal"
-Art. A2-1 al. 1,
-Tableau, "18" /
-"Attribution
-correspondante
-maximale d'unités
-de contingent pour
-des autres projets"
-Art. A2-1 al. 1,
-Tableau, "19" /
-"Attribution
-correspondante
-maximale d'unités
-de contingent pour
-des projets
-d'intérêt cantonal"
-Art. A2-1 al. 1,
-Tableau, "19" /
-"Attribution
-correspondante
-maximale d'unités
-de contingent pour
-des autres projets"
 
-22
+34
 
 Modification
 
@@ -1702,6 +4575,36 @@ vigueur
 01.01.2016
 
 Art. A2-1 al. 1,
+Tableau, "18" /
+"Attribution
+correspondante
+maximale d'unités
+de contingent pour
+des projets
+d'intérêt cantonal"
+Art. A2-1 al. 1,
+Tableau, "18" /
+"Attribution
+correspondante
+maximale d'unités
+de contingent pour
+des autres projets"
+Art. A2-1 al. 1,
+Tableau, "19" /
+"Attribution
+correspondante
+maximale d'unités
+de contingent pour
+des projets
+d'intérêt cantonal"
+Art. A2-1 al. 1,
+Tableau, "19" /
+"Attribution
+correspondante
+maximale d'unités
+de contingent pour
+des autres projets"
+Art. A2-1 al. 1,
 Tableau, "20 ou
 plus" / "Attribution
 correspondante
@@ -1718,9 +4621,75 @@ BO/Abl. 49/2015
 
 01.01.2016
 
-révisé
-totalement
+modifié
 
 BO/Abl. 49/2015
 
-23
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+modifié
+
+BO/Abl. 49/2015
+
+25.11.2015
+
+01.01.2016
+
+BO/Abl. 49/2015
+
+20.12.2017
+
+01.01.2018
+
+révisé
+totalement
+modifié
+
+Art. A3-1 al. 1,
+Tableau, "HautValais" / "Nombre
+d'unités"
+Art. A3-1 al. 1,
+Tableau, "Valais
+Central" / "Nombre
+d'unités"
+Art. A3-1 al. 1,
+Tableau, "BasValais" / "Nombre
+d'unités"
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+20.12.2017
+
+01.01.2018
+
+modifié
+
+BO/Abl. 52/2017
+
+BO/Abl. 52/2017
+
+35
