@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/176776/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/176777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -191,7 +191,10 @@ Art. 11(17) Montant des subsides
 
 70 F par mois
 
-– Groupe C 30 F par mois(29)
+– Groupe C
+
+0 F par mois(35)
+
 2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 – Groupes A, B, C ou D1 :
 il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
@@ -199,9 +202,7 @@ il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
 100 F par mois
 
 – Groupe D2 :
-
 75 F par mois
-
 – Groupe D3 :
 il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au minimum à :
 
@@ -253,21 +254,21 @@ terme de résiliation du contrat d’assurance. Passé ce délai, le subside est
 Art. 11D(32) Attribution des subsides
 1 Est considérée comme dernière taxation au sens de l'article 23, alinéa 1, de la loi, la taxation définie à l'article 9 de la loi sur le revenu déterminant unifié, du 19 mai 2005. Les
 situations visées par les articles 13B à 13E du présent règlement sont réservées.(27)
-2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 4, alinéa 2, du règlement
-d'exécution de la loi sur le revenu déterminant unifié, du 27 août 2014, sur demande adressée au service avant le 31 décembre de cette même année. La demande est accompagnée
-des pièces justificatives nécessaires pour établir le droit. Le service n'entre pas en matière sur les demandes présentées hors délai.(27)
+2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 9, alinéa 2, de la loi sur le revenu
+déterminant unifié, du 19 mai 2005, et de l'article 4 de son règlement d'exécution, du 27 août 2014, sur demande adressée au service avant le 31 décembre de cette même année. La
+demande est accompagnée des pièces justificatives nécessaires pour établir le droit. Le service n'entre pas en matière sur les demandes présentées hors délai.(36)
 3 En cas d'établissement d'un duplicata de l'attestation de subside envoyée, un émolument de 20 F est perçu par attestation. Le montant total de l'émolument ne peut dépasser 50 F
 par unité économique de référence et par année.(34)
 Art. 12(15) Assurés imposés à la source domiciliés en Suisse : revenu déterminant et attribution des subsides (26)
 1 La demande prévue par l'article 24, alinéa 1, de la loi doit être adressée au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai. (34)
-2 Le revenu déterminant au sens de l'article 24, alinéa 2, de la loi se calcule conformément à l'article 4, alinéa 2, du règlement d'exécution de la loi sur le revenu déterminant unifié, du
-27 août 2014. Les situations visées par les articles 13B à 13E du présent règlement sont réservées.(27)
+2 Le revenu déterminant au sens de l'article 24, alinéa 2, de la loi se calcule conformément à l'article 9, alinéa 2, de la loi sur le revenu déterminant unifié, du 19 mai 2005, et à l'article 4
+de son règlement d'exécution, du 27 août 2014. Les situations visées par les articles 13B à 13E du présent règlement sont réservées.(36)
 Art. 13(31) Assurés domiciliés à l’étranger : revenu déterminant et attribution des subsides
 1 La demande prévue par l'article 24A, alinéa 1, de la loi doit être adressée au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai. (34)
-2 Pour les assurés domiciliés à l'étranger, à l'exception des situations visées par les alinéas 3 et 4,le revenu déterminant au sens de l’article 24A, alinéa 2, de la loi se calcule
-conformément à l’article 4, alinéa 2, du règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014.
+2 Pour les assurés domiciliés à l'étranger, à l'exception des situations visées par les alinéas 3 et 4, le revenu déterminant au sens de l’article 24A, alinéa 2, de la loi se calcule
+conformément à l’article 9, alinéa 2, de la loi sur le revenu déterminant unifié, du 19 mai 2005, et à l'article 4 de son règlement d’exécution, du 27 août 2014.(36)
 3 Pour les assurés domiciliés à l'étranger, qui sont taxés selon le barème de l'impôt ordinaire ou qui disposent d’une taxation fiscale genevoise au sens de l'article 23, alinéa 1, 2 e
 phrase, de la loi, le revenu déterminant est celui mentionné à l'article 21, alinéa 2, de la loi. L'alinéa 4 ci-après est réservé.
 4 Les assurés domiciliés à l'étranger qui disposent d'une fortune brute ou d'un revenu annuel brut importants au sens de l'article 20, alinéa 2, de la loi et de l'article 10, alinéas 1 et 2, du
@@ -282,8 +283,8 @@ Art. 13A(26) Nouveaux assurés : revenu déterminant et droit aux subsides
 1 Les personnes nouvellement assujetties à l'assurance obligatoire des soins dans le canton de Genève, domiciliées à l'étranger ou arrivant dans le canton, peuvent solliciter l'octroi de
 
 subsides par une demande écrite adressée au service.
-2 Le droit au subside est calculé sur la base du revenu brut du groupe familial de l’année d’ouverture du droit aux subsides, multiplié par le coefficient figurant à l’article 4, alinéa 2, du
-règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014. L'alinéa 3 ci-après est réservé.(31)
+2 Le droit au subside est calculé sur la base du revenu déterminant du groupe familial de l'année d'ouverture du droit aux subsides, calculé conformément à l’article 9, alinéa 2, de la loi
+sur le revenu déterminant unifié, du 19 mai 2005, et à l'article 4 de son règlement d’exécution, du 27 août 2014. L'alinéa 3 ci‑après est réservé.(36)
 3 Les assurés visés par l'alinéa 1 ci-dessus, qui disposent d'une fortune brute ou d'un revenu annuel brut importants au sens de l'article 20, alinéa 2, de la loi et de l'article 10, alinéas 1
 et 2, du présent règlement, peuvent obtenir un subside lorsque leur revenu brut de l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15e de la
 fortune brute, ne dépasse pas les montants figurant à l'article 10B du présent règlement. Pour le calcul de la fortune brute, l'abattement mentionné à l'article 10, alinéa 1, du présent
@@ -501,10 +502,14 @@ Entrée en vigueur
 01.06.2016
 02.11.2016
 14.12.2016
+01.11.2017
+29.11.2017
 
 01.07.2016
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 
 Modifications :
 1. n.t. : 11/2
@@ -553,3 +558,5 @@ n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1, 13E/3
 32. n. : (d.: 11A-11C >> 11B-11D) 11A
 33. n.t. : 11C/5
 34. n.t. : 9, 10A, 11D/3, 12/1, 13/1, 13A/5, 13B/5, 14/4, 14/5
+35. n.t. : 11/1
+36. n.t. : 11D/2, 12/2, 13/2, 13A/2
