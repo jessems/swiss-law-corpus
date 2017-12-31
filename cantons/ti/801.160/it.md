@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "801.160"
 title: "Regolamento concernente la protezione contro il fumo"
 lang: "it"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/126627/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/126632/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22640"
 format: "pdf"
 ---
 
-6.1.1.1.8
+801.160
+
 Regolamento
 concernente la protezione contro il fumo
 (del 24 aprile 2013)
@@ -70,7 +71,9 @@ La vigilanza sul rispetto del divieto compete:
 a) all’Ufficio dell’ispettorato del lavoro per quanto riguarda la protezione della salute dei
 lavoratori;
 b) all’Ufficio di sanità per gli altri locali.
+1
 
+801.160
 Capitolo secondo
 Protezione dei giovani
 Principio
@@ -105,9 +108,9 @@ sanitaria e nel presente regolamento in virtù dell’art. 95 della legge sanita
 2Il perseguimento penale è di competenza:
 a) dell’Ufficio dell’ispettorato del lavoro per le infrazioni relative al divieto di fumare negli spazi
 adibiti a luogo di lavoro per più persone;
-b) della Sezione polizia amministrativa per le violazioni del divieto di vendere tabacco o i suoi
-1
-derivati ai minori di 18 anni commesse negli esercizi alberghieri e della ristorazione;
+b) del Dipartimento delle istituzioni, Polizia cantonale, Servizi generali, Servizio autorizzazioni,
+commercio e giochi per le violazioni del divieto di vendere tabacco o i suoi derivati ai minori di
+18 anni commesse negli esercizi alberghieri e della ristorazione;1
 c) dell’Ufficio di sanità per le altre infrazioni.
 3Le infrazioni constatate da parte della Polizia cantonale o della Polizia comunale, che possono
 ispezionare i locali, sono oggetto di un rapporto che è trasmesso all’Ufficio competente ai sensi del
@@ -129,13 +132,18 @@ Norma abrogativa
 Art. 11
 Il regolamento concernente la protezione contro il fumo passivo nei locali chiusi
 accessibili al pubblico o adibiti a luogo di lavoro per più persone del 29 marzo 2011 è abrogato.
-Entrata in vigore
+Lett. modificata dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precedente modifica: BU 2014,
+456.
 1
 
-Lett. modificata dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
+2
 
+801.160
+
+Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° settembre 2013.
-
 Pubblicato nel BU 2013, 215.
+
+3
