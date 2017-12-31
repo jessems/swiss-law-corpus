@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/78848/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/78850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15846"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über das kantonale Strafrecht
 und die Einführung des Schweizerischen
 Strafgesetzbuches
-Vom 14. September 1941 (Stand 1. Januar 2014)
+Vom 14. September 1941 (Stand 1. Januar 2018)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 335 und 391 des Schweizerischen Strafgesetzbuches
@@ -26,14 +26,15 @@ beschliesst:
 Anwendbarkeit des Strafgesetzbuches: Allgemeiner Teil
 1
 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
-(StGB), Artikel 1 - 110, gelten auch für das nach Artikel 335 StGB dem
-Kanton vorbehaltene Strafrecht (Verwaltungs- und Prozessrecht), sofern
-nicht ausdrücklich etwas anderes bestimmt ist.
+(StGB), Artikel 1 - 110, gelten auch für das nach Artikel 335 StGB dem Kanton vorbehaltene Strafrecht (Verwaltungs- und Prozessrecht), sofern nicht
+ausdrücklich etwas anderes bestimmt ist.
 § 2
 Fahrlässigkeit
-1
 Die fahrlässig begangenen Übertretungen des kantonalen Strafrechts
 sind auch strafbar, sofern nicht nach dem Sinne der Vorschrift nur die vorsätzliche Begehung strafbar ist.
+
+1
+
 § 3*
 Strafandrohungen
 1
@@ -41,7 +42,9 @@ Die Strafandrohungen «Gefängnis» und «Gefängnis oder (mit) Busse»,
 mit oder ohne Angabe eines Höchstbetrages, in kantonalen Gesetzen und
 Verordnungen wird durch «Freiheitsstrafe bis zu drei Jahren oder Geldstrafe» ersetzt.
 2
-Wird in kantonalen Gesetzen und Verordnungen Haft, mit oder ohne Angabe einer Höchstdauer, oder Busse oder Busse allein als Höchststrafe angedroht, liegt eine Übertretung vor. Die Artikel 104 - 109 StGB sind anwendbar; vorbehalten sind die von Artikel 106 StGB abweichenden Bussenbeträge.
+Wird in kantonalen Gesetzen und Verordnungen Haft, mit oder ohne
+Angabe einer Höchstdauer, oder Busse oder Busse allein als Höchststrafe
+angedroht, liegt eine Übertretung vor. Die Artikel 104 - 109 StGB sind anwendbar; vorbehalten sind die von Artikel 106 StGB abweichenden Bussenbeträge.
 3
 Droht ein kantonales Gesetz oder eine kantonale Verordnung Busse von
 mehr als 10'000 Franken an, so sind Artikel 34 - 36 StGB anwendbar; die
@@ -62,16 +65,18 @@ Strafbestimmungen in Verordnungen des Kantonsrates, Regierungsrates und der Geme
 1
 Der Kantonsrat und der Regierungsrat sind befugt, in ihren Verordnungen und Beschlüssen im Rahmen der Verfassung und der Gesetze Strafbestimmungen über die Widerhandlungen gegen die Vorschriften ihrer Erlasse aufzunehmen.
 2
-Die gleiche Befugnis steht den Gemeinden zu für die von ihnen zu erlassenden Verordnungen, Reglemente und Beschlüsse. Die von den Gemeinden erlassenen Strafbestimmungen sind innerhalb der Kompetenz des Friedensrichters zu halten.*
+Die gleiche Befugnis steht den Gemeinden zu für die von ihnen zu erlassenden Verordnungen, Reglemente und Beschlüsse. Die von den Gemeinden erlassenen Strafbestimmungen sind innerhalb der Kompetenz des
+Friedensrichters zu halten.*
 
 1.2. Besondere Bestimmungen - Einzelne Übertretungen
 1.2.1. Übertretungen gegen Leib und Leben
 § 5
 Unterlassung der Anzeige in Notwehr und Notstand
-1
 Wer in der Notwehr oder in einem Notstand einen Menschen verletzt
 oder getötet hat und es unterlässt, den Vorfall ohne Verzögerung einer
 Polizeibehörde anzuzeigen, wird mit Busse bestraft.
+1
+
 § 6
 Unterlassung der Nothilfe
 1
@@ -91,13 +96,14 @@ Die Mutter, die ihre Niederkunft verheimlicht, wird, sofern nicht Kindestötung 
 1.2.2. Übertretungen gegen das Vermögen
 § 8
 Verunreinigung von fremdem Eigentum
-1
 Wer aus Bosheit oder Mutwillen öffentliche Denkmäler, öffentliche Gebäude und anderes öffentliches Eigentum oder fremdes Privateigentum
 verunreinigt, wird, sofern nicht Sachbeschädigung vorliegt, mit Haft oder
 Busse bestraft.
 2
 Die Verunreinigung von fremdem Privateigentum wird nur auf Antrag
 verfolgt.
+1
+
 § 9
 Ausbeutung der Leichtgläubigkeit
 1
@@ -115,9 +121,9 @@ wird mit Haft oder Busse bestraft.
 Feldfrevel
 1
 Wer nicht eingesammelte Feld- oder Gartenfrüchte oder Futter im Wert
-von nicht mehr als 10 Franken entwendet, wird auf Antrag mit Busse be straft.
+von nicht mehr als 10 Franken entwendet, wird auf Antrag mit Busse bestraft.
 2
-Übersteigt der Wert der entwendeten Früchte oder des Futters den Betrag von 10 Franken, so wird die Tat nach den Bestimmungen über Dieb stahl oder Entwendung bestraft.
+Übersteigt der Wert der entwendeten Früchte oder des Futters den Betrag von 10 Franken, so wird die Tat nach den Bestimmungen über Diebstahl oder Entwendung bestraft.
 3
 Hat der Täter aus Not gehandelt, so kann der Richter von einer Bestrafung Umgang nehmen.
 § 11*
@@ -137,6 +143,7 @@ wer in Jugendvorstellungen nicht kontrollierte Filme oder Filmstücke zur
 Schau stellt,
 4
 wird, wenn nicht Artikel 197 StGB zutrifft, mit Haft oder Busse bestraft.*
+
 § 12bis* Abgabe alkoholischer Getränke an Minderjährige
 1
 Wer einer Person unter 18 Jahren gebrannte Wasser oder Alcopops abgibt, ohne die elterliche Obhut innezuhaben, wird mit Busse bestraft.
@@ -150,23 +157,26 @@ Gefährdung durch verbotenes Schiessen
 Wer bei Hochzeiten, Kindstaufen oder anderen Anlässen ohne polizeiliche Bewilligung Schiessereien veranstaltet, wird mit Busse bis 50 Franken
 bestraft.
 § 14
-1
 Wer unberechtigterweise Schusswaffen, scharfe Munition oder gefährliche Sprengstoffe an Kinder und Jugendliche unter 19 Jahren, an Geisteskranke oder Bevormundete abgibt, wird mit Haft oder Busse bestraft.
+1
+
 3
 
 311.1
 § 15
 Gefährdung durch Ausführung von Bauarbeiten
-1
 Wer da, wo eine Gefahr besteht, Sicherheits- und Warnvorrichtungen,
 wie Warnungszeichen bei Dachreparaturen und dergleichen, nicht anbringt und dadurch Personen gefährdet,
 2
-wer Gas-, Wasser- und Elektrizitätseinrichtungen fehlerhaft und nicht vorschriftsgemäss ausführt und dadurch Personen gefährdet,
+wer Gas-, Wasser- und Elektrizitätseinrichtungen fehlerhaft und nicht
+vorschriftsgemäss ausführt und dadurch Personen gefährdet,
 3
 wird mit Haft oder Busse bestraft.
 4
 Die Änderung der fehlerhaften Einrichtung auf Kosten des Schuldigen
 kann im Urteil angeordnet werden.
+1
+
 § 16
 
 Gefährdung durch Nichtbeseitigen von Einrichtungen, Offenlassen von Gruben u. dgl.
@@ -176,13 +186,13 @@ Wer trotz erfolgter Warnung durch die Polizei es unterlässt, gefahrdrohende Ein
 wer an Stellen, wo Gefahr für Personen besteht, Gruben, Brücken, Kellereingänge und dergleichen zur Nachtzeit offenlässt,
 3
 wird mit Haft oder Busse bestraft.
+
 § 17*
 § 18
 Störung des Verkehrs
 1
-Wer das freie und sichere Befahren oder Begehen der öffentlichen
-Strassen und Wege gefährdet, insbesondere durch Aufstellen, Verlegen
-oder Liegenlassen von Gegenständen, wird mit Haft oder Busse bestraft.
+Wer das freie und sichere Befahren oder Begehen der öffentlichen Strassen und Wege gefährdet, insbesondere durch Aufstellen, Verlegen oder
+Liegenlassen von Gegenständen, wird mit Haft oder Busse bestraft.
 § 19
 Vernachlässigung eines Geisteskranken
 1
@@ -205,11 +215,10 @@ wird mit Haft oder Busse bestraft.
 1.2.5. Übertretungen gegen den öffentlichen Frieden
 § 21
 Unerlaubte Selbsthilfe
+Wer sein vermeintliches oder wirkliches Recht, wenn es bestritten ist, eigenmächtig und mit Umgehung amtlicher Hilfe geltend macht, ist mit Haft
+oder Busse zu bestrafen. Die Bestrafung findet nur auf Antrag des Verletzten statt.
 1
-Wer sein vermeintliches oder wirkliches Recht, wenn es bestritten ist,
-eigenmächtig und mit Umgehung amtlicher Hilfe geltend macht, ist mit
-Haft oder Busse zu bestrafen. Die Bestrafung findet nur auf Antrag des
-Verletzten statt.
+
 4
 
 311.1
@@ -226,16 +235,19 @@ Die Polizei kann ausnahmsweise auf die Identifikation von vermummten
 Personen verzichten, wenn die Umstände dies erfordern.
 § 22
 Beschädigung von Bekanntmachungen
-1
 Wer öffentlich angeschlagene amtliche Bekanntmachungen (Verordnungen, Befehle, Anzeigen usw.) oder befugterweise angebrachte Plakate
 böswillig wegnimmt, abreisst, entstellt oder besudelt, wird mit Haft oder
 Busse bestraft.
+1
+
 § 23
 Ruhestörung, Trunkenheit und unanständiges Benehmen
 1
 Wer die öffentliche Ruhe und Ordnung durch groben Unfug oder Nachtlärm stört,
 2
-wer sich öffentlich ein unanständiges, Sitte und Anstand verletzendes Benehmen zuschulden kommen lässt, insbesondere in angetrunkenem Zustande Skandal verübt,
+wer sich öffentlich ein unanständiges, Sitte und Anstand verletzendes
+Benehmen zuschulden kommen lässt, insbesondere in angetrunkenem
+Zustande Skandal verübt,
 3
 wird mit Haft bis 8 Tage oder Busse bestraft.
 4
@@ -258,32 +270,33 @@ wird mit Haft oder Busse bestraft.
 …*
 § 25
 Beunruhigung der Bevölkerung und falscher Alarm
-1
 Wer vorsätzlich die Bevölkerung durch falsche Nachrichten oder falschen
 Alarm in Angst und Schrecken versetzt,
 2
 wer durch wissentlich falsche Meldung Organe des öffentlichen oder gemeinnützigen Sicherheits- oder Hilfsdienstes (Polizei, Feuerwehr, Sanität,
 Rettungsstationen usw.) alarmiert,
 3
-wer durch wissentlich falsche Meldung Medizinalpersonen (Ärzte,
-Tierärzte, Apotheker) und Hebammen alarmiert,
+wer durch wissentlich falsche Meldung Medizinalpersonen (Ärzte, Tierärzte, Apotheker) und Hebammen alarmiert,
 4
 wird mit Haft oder Busse bestraft.
 5
 Handelt der Täter fahrlässig, so ist die Strafe Busse.
+1
 
 5
 
 311.1
 § 26
 Missbrauch des Telefons und von Alarmvorrichtungen
-1
-Wer aus Bosheit oder Mutwillen die telefonischen Einrichtungen 1), Läutwerke oder Alarmvorrichtungen zu Beunruhigung oder Belästigung eines
+Wer aus Bosheit oder Mutwillen die telefonischen Einrichtungen1), Läutwerke oder Alarmvorrichtungen zu Beunruhigung oder Belästigung eines
 andern missbraucht,
 2
 wer mit seinem Radioapparat oder einer ähnlichen Einrichtung die Nachbarschaft stört, sofern nicht eine strengere Strafbestimmung in Anwendung kommt,
 3
 wird mit Haft bis 8 Tage oder Busse bis 100 Franken bestraft.
+
+1
+
 § 27
 Unbefugtes Herstellen von Schlüsseln, Siegeln und Stempeln
 1
@@ -309,13 +322,15 @@ Beseitigung einer Leiche
 Wer eine Leiche oder Teile einer Leiche heimlich beiseite schafft, aussetzt
 oder verbrennt, wird mit Haft oder Busse bestraft.
 2
-Wer eine Leiche ohne Anzeige an die Behörde, jedoch nicht heimlich, beisetzen lässt, wird mit Busse bestraft.
+Wer eine Leiche ohne Anzeige an die Behörde, jedoch nicht heimlich,
+beisetzen lässt, wird mit Busse bestraft.
 § 30
 Störung des Unterrichtes
-1
 Wer böswillig den Unterricht einer öffentlichen Lehranstalt stört, wird,
 sofern nicht eine strengere Bestimmung in Anwendung kommt, mit Busse,
 im Wiederholungsfalle mit Haft oder Busse bestraft.
+1
+
 § 30bis* Verbotene Filme
 1
 Wer Filme, die eine verrohende Wirkung ausüben, zur Begehung von
@@ -336,9 +351,11 @@ Artikel 179septies StGB gilt nur für dem Telefonregal unterstellte Telefonanlag
 1.2.6. Übertretungen gegen die staatliche Ordnung
 § 31
 Ungehorsam gegen die Polizei
+Wer der Anordnung oder Aufforderung nicht nachkommt, die ein Polizeibeamter innerhalb seiner Befugnisse erlässt, wird mit Haft bis 8 Tage
+oder Busse bestraft.
+
 1
-Wer der Anordnung oder Aufforderung nicht nachkommt, die ein Polizeibeamter innerhalb seiner Befugnisse erlässt, wird mit Haft bis 8 Tage oder
-Busse bestraft.
+
 § 32
 
 Weigerung der Namensangabe, Irreführung von Behörden und
@@ -380,16 +397,20 @@ oder Busse bestraft.
 
 § 39
 Zuständigkeit des Regierungsrates
-1a)
 Der Regierungsrat ist in folgenden im Strafgesetzbuch vorgesehenen
 Fällen zuständig:
 a)*
 …
-b)* Vollzug der Geldstrafen, Bussen und Ersatzfreiheitsstrafen (Art. 35,
+b)*
+Vollzug der Geldstrafen, Bussen und Ersatzfreiheitsstrafen (Art. 35,
 36 und 106 StGB);
 c)*
 …
-d)* …
+d)*
+…
+
+1a)
+
 7
 
 311.1
@@ -415,11 +436,13 @@ k)*
 l)
 
 § 39bis* Zuständigkeit des Departementes des Innern
+Zum Entscheid über die Einschränkung oder Aufhebung eines Tätigkeitsverbotes oder eines Kontakt- und Rayonverbotes nach Artikel 67c Absätze
+4 und 5 StGB1) ist das Departement des Innern zuständig.*
+
 1
-Zum Entscheid über die Einschränkung oder Aufhebung eines Berufsverbotes nach Artikel 67a Absatz 3 StGB ist das Departement des Innern zuständig.
+
 § 40
 Zuständigkeit des Regierungsrates zum Erlass von Verordnungen
-1
 Der Regierungsrat erlässt die nötig werdenden Vollzugsverordnungen.
 2
 Er erlässt je eine Verordnung über
@@ -429,12 +452,16 @@ die Jugendrechtspflege;*
 …*
 5
 die Führung des Strafregisters (Art. 365 ff. StGB).*
+
+1
+
 § 41
 
 Zuständigkeit des Regierungsrates zum Erlass einer Verordnung
 über die Abgabe von Waffen
 1
-Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die Abgabe von Waffen, Munition und Sprengstoffen an Zivilpersonen, über den Besitz und das Tragen von Waffen, Munition und Sprengstoffen durch solche Personen sowie über die Konfiskation derselben zu erlassen.1)
+Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die Abgabe von Waffen, Munition und Sprengstoffen an Zivilpersonen, über den Besitz und das Tragen von Waffen, Munition und Sprengstoffen durch solche Personen sowie über die Konfiskation derselben zu
+erlassen.2)
 § 42*
 § 43*
 
@@ -442,21 +469,21 @@ Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die
 
 § 44* Hinweis auf die Strafprozessordnung
 1
-Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung 2)
+Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung3)
 sind anwendbar, soweit nicht in diesem oder einem andern Gesetz Sondervorschriften enthalten sind.
 
 1)
 2)
+3)
 
 8
 
+SR 311.0.
 BGS 512.215.
 SR 312.0 .
 
-2.2. Die Jugendrechtspflege
-
 311.1
-
+2.2. Die Jugendrechtspflege
 2.2.1. Organisation
 § 45*
 
@@ -616,16 +643,21 @@ SR 312.0 .
 3. Übergangs- und Schlussbestimmungen
 § 83
 Ergänzung des Gebührentarifs
-1
 Die Gebühren (Staatsgebühren, Sitzungsgelder und Reiseentschädigungen) werden durch Verordnung des Regierungsrates festgesetzt.
 
-10
+1
 
-311.1
 § 84
 
 1)
 
+10
+
+1)
+
+Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
+
+311.1
 § 85
 Übergangsbestimmung
 1
@@ -633,12 +665,11 @@ Ist beim Inkrafttreten des Strafgesetzbuches ein Verfahren wegen einer
 Handlung anhängig, die das neue Gesetz nicht mit Strafe bedroht oder für
 die ein Strafausschliessungsgrund gilt, so ist das Verfahren einzustellen.
 2
-Ist beim Inkrafttreten des Strafgesetzbuches bei der Untersuchungsbehörde oder beim Gericht ein Verfahren wegen einer Handlung anhängig, die
-nach dem neuen Recht als Übertretung strafbar ist, so wird das Verfahren
-von den Behörden, die sich bereits damit befasst haben, zu Ende geführt.
+Ist beim Inkrafttreten des Strafgesetzbuches bei der Untersuchungsbehörde oder beim Gericht ein Verfahren wegen einer Handlung anhängig,
+die nach dem neuen Recht als Übertretung strafbar ist, so wird das Verfahren von den Behörden, die sich bereits damit befasst haben, zu Ende geführt.
 § 86
 
-2)
+1)
 
 § 87
 Aufhebung gesetzlicher Bestimmungen
@@ -663,18 +694,17 @@ das Gesetz über die Kompetenz des Regierungsrates betreffend
 Strafbestimmungen in Verordnungen vom 4. März 1865.
 § 88
 
-3)
+2)
 
 § 89
 Inkrafttreten
-1
 Dieses Gesetz tritt mit dem 1. Januar 1942 in Kraft.
+
+1
 
 1)
 2)
-3)
 
-Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
 Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
 Der Beschluss des Kleinen Rathes über die Sicherstellung der Aarebörder von
 Staad bis Olten vom 20. Hornung 1810 ist durch den RRB über den Schutz der
@@ -962,6 +992,7 @@ Inkrafttreten
 10.03.2010
 27.08.2013
 27.08.2013
+05.07.2017
 
 01.01.2007
 01.01.2007
@@ -970,6 +1001,7 @@ Inkrafttreten
 01.01.2011
 01.01.2014
 01.01.2014
+01.01.2018
 
 Element
 § 39 Abs. 1a),
@@ -1008,6 +1040,7 @@ g)
 § 44
 § 12bis
 § 35
+§ 39bis Abs. 1
 
 Änderung
 aufgehoben
@@ -1063,90 +1096,109 @@ eingefügt
 totalrevidiert
 eingefügt
 aufgehoben
+geändert
 
 GS 2013, 36
 GS 2013, 36
+GS 2017, 36
 
 13
 
 311.1
 * Änderungstabelle - Nach Artikel
 Element
+Beschluss
 Ingress
+16.05.2006
 §1
+16.05.2006
 §3
+16.05.2006
 § 4 Abs. 2
+07.02.1999
 § 11
+19.12.1958
 § 12 Abs. 4
-§ 12bis
+16.05.2006
+bis
+§ 12
+27.08.2013
 § 17
+19.12.1958
 § 21bis
+15.05.2007
 § 23 Abs. 4
+16.05.2006
 § 24 Abs. 1
+02.12.1984
 § 24 Abs. 3
+02.12.1984
 § 24 Abs. 5
+02.12.1984
 § 24 Abs. 6
+02.12.1984
 § 30bis
+06.06.1971
 § 30ter
+16.03.2004
 § 34
+16.02.1992
 § 35
+27.08.2013
 § 36
+07.12.1969
 § 37
+13.03.1977
 § 38
+13.03.1977
 § 39 Abs. 1a),
+03.03.1991
 a)
 § 39 Abs. 1a),
+16.05.2006
 b)
 § 39 Abs. 1a),
+03.03.1991
 c)
 § 39 Abs. 1a),
+03.03.1991
 d)
 § 39 Abs. 1a),
+03.03.1991
 e)
-§ 39 Abs. 1a), f)
+§ 39 Abs. 1a), f) 03.03.1991
 § 39 Abs. 1a),
+16.05.2006
 g)
 § 39 Abs. 1a),
+03.03.1991
 h)
-§ 39 Abs. 1a), i)
-§ 39 Abs. 1a), j)
+§ 39 Abs. 1a), i) 03.03.1991
+§ 39 Abs. 1a), j) 03.03.1991
 § 39 Abs. 1a),
+03.03.1991
 k)
-§ 39bis
+bis
+§ 39
+16.05.2006
+§ 39bis Abs. 1
+05.07.2017
 § 40 Abs. 3
+16.05.2006
 § 40 Abs. 4
+03.03.1991
 § 40 Abs. 5
+16.05.2006
 § 42
+19.12.1958
 § 43
+03.03.1991
 § 44
+10.03.2010
 § 45
-§ 46
+13.03.1977
 
 14
-
-Beschluss
-16.05.2006
-16.05.2006
-16.05.2006
-07.02.1999
-19.12.1958
-16.05.2006
-27.08.2013
-19.12.1958
-15.05.2007
-16.05.2006
-02.12.1984
-02.12.1984
-02.12.1984
-02.12.1984
-06.06.1971
-16.03.2004
-16.02.1992
-27.08.2013
-07.12.1969
-13.03.1977
-13.03.1977
-03.03.1991
 
 Inkrafttreten
 01.01.2007
@@ -1201,15 +1253,17 @@ GS 2013, 36
 GS 2013, 36
 -
 
-16.05.2006
-
 01.01.2007
 
 geändert
 
 -
 
-03.03.1991
+01.03.1992
+
+aufgehoben
+
+-
 
 01.03.1992
 
@@ -1217,24 +1271,11 @@ aufgehoben
 
 -
 
-03.03.1991
-
 01.03.1992
 
 aufgehoben
 
 -
-
-03.03.1991
-
-01.03.1992
-
-aufgehoben
-
--
-
-03.03.1991
-16.05.2006
 
 01.03.1992
 01.01.2007
@@ -1244,17 +1285,11 @@ geändert
 
 -
 
-03.03.1991
-
 01.03.1992
 
 aufgehoben
 
 -
-
-03.03.1991
-03.03.1991
-03.03.1991
 
 01.03.1992
 01.03.1992
@@ -1265,18 +1300,9 @@ aufgehoben
 aufgehoben
 
 -
-
-16.05.2006
-16.05.2006
-03.03.1991
-16.05.2006
-19.12.1958
-03.03.1991
-10.03.2010
-13.03.1977
-13.03.1977
 
 01.01.2007
+01.01.2018
 01.01.2007
 01.03.1992
 01.01.2007
@@ -1284,9 +1310,9 @@ aufgehoben
 01.03.1992
 01.01.2011
 01.05.1977
-01.05.1977
 
 totalrevidiert
+geändert
 geändert
 aufgehoben
 geändert
@@ -1294,12 +1320,13 @@ aufgehoben
 aufgehoben
 totalrevidiert
 aufgehoben
-aufgehoben
 
+GS 2017, 36
 -
 
 311.1
 Element
+§ 46
 § 47
 § 48
 § 49
@@ -1348,6 +1375,7 @@ Beschluss
 13.03.1977
 13.03.1977
 13.03.1977
+13.03.1977
 07.06.1970
 07.06.1970
 07.06.1970
@@ -1386,6 +1414,7 @@ Inkrafttreten
 01.05.1977
 01.05.1977
 01.05.1977
+01.05.1977
 01.01.1971
 01.01.1971
 01.01.1971
@@ -1414,6 +1443,7 @@ Inkrafttreten
 01.01.1971
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
