@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "631.33"
-title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2016)"
+title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2018)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/122328/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22069"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 
 Verfügung der Finanzdirektion
 über die Pauschalierung von Berufsauslagen
-Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Ausund Weiterbildungsabzugs (ab Steuerperiode 2016)
-(vom 19. März 2015)1, 2
+Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Ausund Weiterbildungsabzugs (ab Steuerperiode 2018)
+(vom 19. April 2018)1, 2
 Die Finanzdirektion verfügt:
 I. Unselbstständigerwerbende können als notwendige Berufsauslagen im Sinne von § 26 StG3 ohne besonderen Nachweis geltend
 machen:
@@ -40,7 +40,7 @@ und zurück) ergibt,
 – soweit der Steuerpflichtige auf Verlangen und gegen Entschädigung des Arbeitgebers das private Motorfahrzeug ständig während
 der Arbeitszeit benützt und für die Fahrten zwischen der Wohnund Arbeitsstätte keine Entschädigung erhält,
 
-1. 1. 16 - 91
+1. 7. 18 - 101
 
 1
 
@@ -53,11 +53,14 @@ Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 wenn der Steuerpflichtige zufolge Krankheit oder Gebrechlichkeit
 ausserstande ist, ein öffentliches Verkehrsmittel zu benützen.
 In diesen Fällen können zum Abzug geltend gemacht werden:
-für Motorrad mit weissem Kontrollschild . . . . . . . . . . . . . . . . . . . . . 40 Rp. pro Fahrkilometer
-für Auto . . . . . . . . . . . . . . . . . . . . 70 Rp. pro Fahrkilometer
+für Motorrad mit weissem Kontrollschild . . . . . . . . . . . . . . . . . . . 40 Rp. pro Fahrkilometer
+für Auto . . . . . . . . . . . . . . . . . 70 Rp. pro Fahrkilometer
 Für Hin- und Rückfahrt über Mittag sind in diesen Fällen höchstens
 Fr. 3200 im Jahr (Abzug für auswärtige Verpflegung gemäss Ziff. 2
 unten) als Arbeitswegkosten abziehbar.
+Für Fahrten zwischen Wohn- und Arbeitsstätte, unter Einbezug der
+Fahrkosten bei auswärtigem Wochenaufenthalt, können höchstens
+Fr. 5000 im Jahr abgezogen werden.
 2. Für Mehrkosten der Verpflegung:
 a. bei auswärtiger Verpflegung, sofern die
 Dauer der Arbeitspause die Heimkehr
@@ -108,7 +111,7 @@ so sind die Berufsauslagen in vollem Umfang nachzuweisen.
 V. Steuerpflichtige haben der Steuererklärung ein vollständig und
 genau ausgefülltes Formular «Berufsauslagen» beizulegen.
 
-1. 1. 16 - 91
+1. 7. 18 - 101
 
 3
 
@@ -124,13 +127,14 @@ diese in vollem Umfang nachzuweisen. In diesem Falle sind die Kosten
 im Formular «Aus- und Weiterbildung» auszuweisen und ist der Abzug
 in Ziff. 16.2 der Steuererklärung geltend zu machen; im Formular «Berufsauslagen» bzw. in Ziff. 11 der Steuererklärung kann diesfalls kein
 Abzug von Fr. 500 geltend gemacht werden.
-VII. Diese Verfügung gilt ab der Steuerperiode 2016. Sie ersetzt auf
-diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung vom 27. Oktober 2008 (ZStB I Nr. 17/203).
+VII. Diese Verfügung gilt ab der Steuerperiode 2018. Sie ersetzt
+auf diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der
+Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2016) vom 19. März 2015.
 
 1
 
-OS 70, 253; Begründung siehe ABl 2015-05-22.
-Inkrafttreten: 1. Januar 2016.
+OS 73, 179; Begründung siehe ABl 2018-04-27.
+Inkrafttreten: 1. Januar 2018.
 3 LS 631.1.
 2
 
