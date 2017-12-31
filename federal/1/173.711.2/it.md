@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordinanza dell'Assemblea federale del 13 dicembre 2002 concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale amministrativo federale, dei giudici ordinari del Tribunale penale federale e dei giudici ordinari del Tribunale federale dei brevetti (Ordinanza sui giudici)"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20150701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente i rapporti di lavoro e la retribuzione dei giudici del
 Tribunale amministrativo federale, dei giudici ordinari del Tribunale
 penale federale e dei giudici ordinari del Tribunale federale dei brevetti
 (Ordinanza sui giudici)1
-del 13 dicembre 2002 (Stato 1° luglio 2015)
+del 13 dicembre 2002 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 46 capoverso 3 della legge del 19 marzo 20102 sull’organizzazione
@@ -100,64 +100,67 @@ disdetta di sei mesi.
 disdetta più breve se nessun interesse essenziale vi si oppone.
 
 Sezione 3: Retribuzione
-Art. 5
+Art. 511
 
 Stipendio
 
-1 I giudici sono classificati nella classe di stipendio 33 secondo l’articolo 36 dell’or-
+1 Lo stipendio dei giudici corrisponde all’importo massimo della classe di stipen-
 
-dinanza del 3 luglio 200111 sul personale della Confederazione.
-2 Per determinare lo stipendio iniziale la commissione giudiziaria si basa innanzi
+dio 33 secondo l’articolo 36 dell’ordinanza del 3 luglio 200112 sul personale federale.
+2 L’importo massimo si applica alle persone che:
 
-tutto sull’età del giudice. Tiene inoltre conto in giusta misura della formazione e dell’esperienza professionale e di vita del giudice, nonché della situazione sul mercato
-del lavoro. Lo stipendio iniziale corrisponde almeno al 70 per cento dell’importo
-massimo della classe di stipendio 33 secondo l’articolo 36 dell’ordinanza del 3
-luglio 2001 sul personale federale.12 13
+a.
 
+hanno compiuto 45 anni o li compiono nell’anno civile in corso; e
+
+b.
+
+hanno esercitato, per almeno 48 mesi, la funzione di giudice secondo la presente ordinanza o di giudice ordinario presso un tribunale cantonale superiore o una funzione direttiva nel perseguimento penale.
+
+3 L’importo massimo è ridotto del 7,5 per cento per le persone che non adempiono
+
+uno dei due criteri di cui al capoverso 2. È ridotto del 15 per cento per le persone che
+non adempiono nessuno dei due criteri.
 10
 11
+
 12
-13
 
 2
 
 Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
 brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
+Nuovo testo giusta il n. I dell’O dell’AF del 15 dic. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7315; FF 2017 3027 3377). Vedi anche la disp. trans. di detta mod. alla fine del
+presente testo.
 RS 172.220.111.3
-Nuovo testo del per. giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal
-1° apr. 2012 (RU 2012 1461; FF 2011 7975 7993).
-Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4217; FF 2006 2021).
 
 173.711.2
 
 O sui giudici
 
-3 Il 1° gennaio di ogni anno lo stipendio aumenta del 3 per cento dell’importo mas-
-
-simo della classe di stipendio 33, fino al raggiungimento di tale importo massimo.14
-Art. 615
+Art. 613
 
 Assegni di presidenza
 
 1 Il presidente del Tribunale penale federale, quello del Tribunale amministrativo
 
-federale e quello del Tribunale federale dei brevetti ricevono un assegno di presidenza non assicurato di 30 000 franchi all’anno.16
+federale e quello del Tribunale federale dei brevetti ricevono un assegno di presidenza non assicurato di 30 000 franchi all’anno.14
 2 Il vicepresidente del Tribunale penale federale e quello del Tribunale amministra-
 
 tivo federale, nonché il vicepresidente del Tribunale federale dei brevetti, se si tratta
 di un giudice ordinario, ricevono un assegno di presidenza non assicurato di 20 000
-franchi all’anno.17
+franchi all’anno.15
 3 I presidenti delle corti del Tribunale penale federale e del Tribunale amministrativo
 federale ricevono un assegno di presidenza non assicurato di 10 000 franchi
 all’anno.
 4 I presidenti delle camere del Tribunale amministrativo federale ricevono un asse-
 
-gno di presidenza non assicurato di 5000 franchi all’anno.18
+gno di presidenza non assicurato di 5000 franchi all’anno.16
 5 Chi esercita simultaneamente più funzioni presidenziali riceve il più alto degli
+assegni previsti per tali funzioni.17
 
-assegni previsti per tali funzioni.19
-Art. 6a20
+Art. 6a18
 
 Assegno di funzione
 
@@ -167,10 +170,17 @@ Assegno di funzione
 2 I membri della commissione amministrativa che esercitano anche una funzione
 
 presidenziale ricevono il più alto degli assegni previsti per le loro funzioni.
-3 I capoversi 1 e 2 si applicano per analogia ai giudici ordinari membri della com-
+3 I capoversi 1 e 2 si applicano per analogia ai giudici ordinari membri della direzio-
 
-missione amministrativa21 del Tribunale federale dei brevetti.22
+ne del Tribunale federale dei brevetti.19
+Art. 720
 
+Indennità di residenza, compensazione del rincaro, assegni di
+custodia
+
+L’indennità di residenza, la compensazione del rincaro, l’assegno familiare, le prestazioni che integrano l’assegno familiare, l’assegno per il sostegno a congiunti e il
+rimborso dei costi per la custodia di bambini complementare alla famiglia sono
+13
 14
 15
 16
@@ -178,12 +188,7 @@ missione amministrativa21 del Tribunale federale dei brevetti.22
 18
 19
 20
-21
 
-22
-
-Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
-(RU 2012 1461; FF 2011 7975 7993).
 Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
 1° gen. 2007 (RU 2006 2627; FF 2004 4229).
 Nuovo testo giusta il n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
@@ -196,23 +201,17 @@ Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2
 (RU 2006 4217; FF 2006 2021).
 Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 12
-cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Di detta mod. è
-tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1213; FF 2010 1525 1535).
+Nuovo testo giusta il n. I dell’O dell’AF del 15 dic. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7315; FF 2017 3027 3377).
 
 3
 
 173.711.2
-Art. 7
 
 Autorità giudiziarie federali
 
-Indennità di residenza, compensazione del rincaro, assegni
-di custodia
-
-L’indennità di residenza, la compensazione del rincaro e gli assegni di custodia sono
 disciplinati dalle disposizioni concernenti i rapporti di lavoro del personale dell’Amministrazione federale.
 Art. 8
 
@@ -231,15 +230,15 @@ concernenti i rapporti di lavoro del personale dell’Amministrazione federale.
 2 Fino al compimento dei 65 anni i giudici sono assicurati presso la Cassa pensioni
 
 della Confederazione PUBLICA (cassa di previdenza della Confederazione) contro
-le conseguenze economiche di vecchiaia, morte e invalidità.23
+le conseguenze economiche di vecchiaia, morte e invalidità.21
 3 Su
 
 richiesta del giudice, la previdenza per la vecchiaia è mantenuta oltre il
 65° anno di età e fino all’età legale di pensionamento. In questo caso, il Tribunale
-competente finanzia i contributi di risparmio del datore di lavoro.24
+competente finanzia i contributi di risparmio del datore di lavoro.22
 
 Sezione 5: Tempo di lavoro, vacanze, congedi
-Art. 1025
+Art. 1023
 
 Tempo di lavoro
 
@@ -247,13 +246,14 @@ Tempo di lavoro
 
 dalle disposizioni concernenti i rapporti di lavoro del personale dell’Amministrazione federale. Le deroghe al versamento di un’indennità in contanti devono essere
 approvate dalla commissione amministrativa o dalla direzione del Tribunale.
-2 Per il computo del tempo di lavoro parziale si parte da una durata settimanale
+2 Per il computo del tempo di lavoro parziale ci si basa su una durata settimanale
 
-ordinaria del lavoro di 42 ore.
+ordinaria del lavoro di 41,5 ore.24
 
+21
+22
 23
 24
-25
 
 4
 
@@ -263,11 +263,16 @@ Introdotto dal n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 
 (RU 2012 1461; FF 2011 7975 7993).
 Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1461; FF 2011 7975 7993).
+Nuovo testo giusta il n. I dell’O dell’AF del 15 dic. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7315; FF 2017 3027 3377).
 
 173.711.2
 
 O sui giudici
 
+3 Per i giorni festivi e il loro computo quale congedo pagato si applicano le disposi-
+
+zioni concernenti i rapporti di lavoro del personale dell’Amministrazione federale.25
 Art. 11
 
 Vacanze
@@ -313,6 +318,7 @@ loro funzione.
 
 rale si applicano per analogia per:
 
+25
 26
 27
 
@@ -335,7 +341,8 @@ trasloco per motivi di servizio;
 e.
 
 spese di rappresentanza.
-
+Introdotto dal n. I dell’O dell’AF del 15 dic. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7315; FF 2017 3027 3377).
 Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1461; FF 2011 7975 7993).
 Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
@@ -431,9 +438,17 @@ Disposizione transitoria della modifica del 6 ottobre 200631
 Per i giudici del Tribunale penale federale che sono stati eletti dall’Assemblea federale il 1° ottobre 2003 l’articolo 5 capoverso 3 nel tenore del 6 ottobre 2006 vale
 soltanto a partire dall’inizio del secondo mandato.
 
+Disposizione transitoria della modifica del 15 dicembre 201732
+I giudici il cui stipendio al momento dell’entrata in vigore della presente modifica è
+superiore all’importo di cui all’articolo 5 continuano a percepire lo stesso stipendio
+senza cambiamenti. La compensazione del rincaro non è corrisposta fintantoché lo
+stipendio eccede l’importo di cui all’articolo
+
 31
+32
 
 RU 2006 4217; FF 2006 2021
+RS 2017 7315; FF 2017 3027 3377
 
 7
 
