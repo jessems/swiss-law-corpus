@@ -1,21 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.21"
-title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2017"
+title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2018"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/22619/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/22622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5157"
 format: "pdf"
 ---
 
 732.1.21
 Verordnung
-vom 22. November 2016
+vom 5. Dezember 2017
 
 über den Ansatz der Prämien und der Zuschlagsprämien
-der Gebäudeversicherung für 2017
-
+der Gebäudeversicherung für 2018
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45 ff. des Gesetzes vom 6. Mai 1965 über die
 Versicherung der Gebäude gegen Brand und andere Schäden;
@@ -36,30 +35,36 @@ In Artikel 47 wird bestimmt, dass die Eigentümer von Gebäuden mit
 Spezialrisiken eine Zuschlagsprämie und einen Beitrag entrichten müssen.
 Das Verzeichnis dieser Risiken und die entsprechenden Zuschlagsprämien
 wurden 1971 mit Beschluss des Staatsrats festgelegt.
-Für 2017 ist keine Erhöhung der Prämienansätze vorgesehen.
-Die Prämienansätze und die Beiträge für 2017 bleiben gegenüber 2016
+Für 2018 ist keine Erhöhung der Prämienansätze vorgesehen.
+Die Prämienansätze und die Beiträge für 2018 bleiben gegenüber 2017
 unverändert:
-a) für die Gebäude der Klasse 1 (unbrennbar)
-b) für die Gebäude der Klasse 2 (gemischt)
-c) für die Gebäude der Klasse 3 (brennbar)
-
-2016
-
 2017
 
-0,42 ‰
-0,52 ‰
-0,62 ‰
+2018
+
+a) für Gebäude der Klasse 1 (unbrennbar)
 
 0,42 ‰
+
+0,42 ‰
+
+b) für Gebäude der Klasse 2 (gemischt)
+
 0,52 ‰
+
+0,52 ‰
+
+c) für Gebäude der Klasse 3 (brennbar)
+
+0,62 ‰
+
 0,62 ‰
 1
 
 732.1.21
 Der Verwaltungsrat der KGV beantragt zudem, die Ansätze der
 Zuschlagsprämien, die im Staatsratsbeschluss vom 19. Oktober 1971
-festgelegt werden, für 2017 beizubehalten und die Prämie und den Beitrag
+festgelegt werden, für 2018 beizubehalten und die Prämie und den Beitrag
 auf mindestens 10 Franken festzusetzen; in diesem Betrag sind die Prämie,
 der Beitrag für die Verhütung, die Verwaltungskosten der Police und der
 Eidgenössische Stempel enthalten.
@@ -68,14 +73,18 @@ Auf Antrag der Sicherheits- und Justizdirektion,
 beschliesst:
 Art. 1
 Die Prämienansätze der Versicherung der Gebäude gegen Brand und andere
-Schäden und der Beitrag für die Verhütung werden für das Jahr 2017 wie
+Schäden und der Beitrag für die Verhütung werden für das Jahr 2018 wie
 folgt festgesetzt:
-a) für die Gebäude der Klasse 1 (unbrennbar)
-b) für die Gebäude der Klasse 2 (gemischt)
-c) für die Gebäude der Klasse 3 (brennbar)
+a) für Gebäude der Klasse 1 (unbrennbar)
 
 0,42 ‰
+
+b) für Gebäude der Klasse 2 (gemischt)
+
 0,52 ‰
+
+c) für Gebäude der Klasse 3 (brennbar)
+
 0,62 ‰
 
 Art. 2
@@ -88,8 +97,8 @@ in diesem Betrag sind ebenfalls die Verwaltungskosten der Police und der
 Eidgenössische Stempel enthalten.
 Art. 4
 Die Prämien und Zuschlagsprämien sowie die Beiträge werden vom
-1. Januar bis 31. März 2017 erhoben.
+1. Januar bis 31. März 2018 erhoben.
 Art. 5
-Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 2

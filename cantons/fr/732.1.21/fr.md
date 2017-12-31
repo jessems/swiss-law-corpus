@@ -1,21 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.21"
-title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2017"
+title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2018"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/22619/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/22622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5157"
 format: "pdf"
 ---
 
 732.1.21
 Ordonnance
-du 22 novembre 2016
+du 5 décembre 2017
 
 fixant le taux des primes, des surprimes et des
-contributions de l’assurance des bâtiments pour 2017
-
+contributions de l’assurance des bâtiments pour 2018
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 45 et suivants de la loi du 6 mai 1965 sur l’assurance des
 bâtiments contre l’incendie et les autres dommages ;
@@ -35,29 +34,34 @@ L’article 47 prescrit que le propriétaire d’un bâtiment paie une surprime
 ainsi qu’une contribution pour les risques spéciaux ; ceux-ci ont fait l’objet
 de la classification approuvée par le Conseil d’Etat et mise en vigueur en
 1971.
-Aucun changement concernant le taux des primes n’est envisagé pour 2017.
-Ainsi, les taux des primes et des contributions appliqués en 2016 restent les
-mêmes pour 2017, soit :
-a) pour les bâtiments de la classe 1 (incombustibles)
-b) pour les bâtiments de la classe 2 (mixtes)
-c) pour les bâtiments de la classe 3 (combustibles)
-
-2016
-
+Aucun changement concernant le taux des primes n’est envisagé pour 2018.
+Ainsi, les taux des primes et des contributions appliqués en 2017 restent les
+mêmes pour 2018, soit :
 2017
 
-0,42 ‰
-0,52 ‰
-0,62 ‰
+2018
+
+a) pour les bâtiments de la classe 1
+(incombustibles)
 
 0,42 ‰
+
+0,42 ‰
+
+b) pour les bâtiments de la classe 2 (mixtes)
+
 0,52 ‰
-0,62 ‰
+
+0,52 ‰
+
 1
 
 732.1.21
+c) pour les bâtiments de la classe 3 (combustibles)
+0,62 ‰
+0,62 ‰
 Le conseil d’administration de l’ECAB propose en outre de maintenir, pour
-2017, les taux des surprimes pour risques spéciaux fixés par l’arrêté du
+2018, les taux des surprimes pour risques spéciaux fixés par l’arrêté du
 Conseil d’Etat du 19 octobre 1971 et de fixer la prime et la contribution
 minimales à 10 francs, montant comprenant la prime, la contribution pour
 la prévention, les frais de gestion de la police et le timbre fédéral.
@@ -67,13 +71,19 @@ Arrête :
 Art. 1
 Les taux de la prime d’assurance des bâtiments et de la contribution pour la
 prévention contre l’incendie et les autres dommages sont fixés comme il
-suit pour 2017 :
+suit pour 2018 :
 a) pour les bâtiments de la classe 1 (incombustibles)
+
 0,42 ‰
+
 b) pour les bâtiments de la classe 2 (mixtes)
+
 0,52 ‰
+
 c) pour les bâtiments de la classe 3 (combustibles)
+
 0,62 ‰
+
 Art. 2
 Les taux des surprimes pour risques spéciaux restent inchangés et
 déterminés par l’arrêté du 19 octobre 1971 fixant le taux des surprimes
@@ -83,8 +93,8 @@ La prime et la contribution minimales sont fixées à 10 francs, y compris les
 frais de gestion de la police et le timbre fédéral.
 Art. 4
 La perception des primes, des surprimes et des contributions se fera du
-1er janvier au 31 mars 2017.
+1er janvier au 31 mars 2018.
 Art. 5
-Cette ordonnance entre en vigueur le 1er janvier 2017.
+Cette ordonnance entre en vigueur le 1er janvier 2018.
 
 2
