@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "931.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/105840/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/105844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20178"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Einführungsgesetz zum Bundesgesetz über den Wald
 (EG Waldgesetz)
-Vom 17. Dezember 1998 (Stand 1. August 2017)
+Vom 17. Dezember 1998 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 in Vollziehung von Art. 50 des Bundesgesetzes über den Wald vom 4. Ok­
@@ -137,7 +137,7 @@ Innern bewilligt, wenn an ihnen ein öffentliches Interesse besteht und sie
 sowohl bei der Errichtung als auch bei der Benutzung mit dem Wald als na­
 turnaher Lebensgemeinschaft vereinbar sind. *
 3
-Im Übrigen gelten die Vorschriften des Planungs­ und Baugesetzes2).
+Im Übrigen gelten die Vorschriften des Planungs­ und Baugesetzes1).
 4
 Für den forstlichen Wasserbau ist die Zustimmung der Direktion des In­
 nern notwendig. *
@@ -152,7 +152,7 @@ Schutzwirkungen ausgehen können. Die kantonalen Planungs­ und Baube­
 hörden erarbeiten die Planungsgrundlagen in den übrigen Fällen. Sie sorgen
 für die Koordination mit der Planung des Amtes für Wald und Wild. *
 
-2)
+1)
 
 BGS 721.11
 
@@ -378,18 +378,6 @@ desgesetz über das bäuerliche Bodenrecht2), entscheidet die Volkswirt­
 schaftsdirektion im Verfahren nach dem Einführungsgesetz zum Bundesge­
 setz über das bäuerliche Bodenrecht 3). Die Bewilligung bedarf der Zustim­
 mung der Direktion des Innern.
-
-1)
-2)
-3)
-
-8
-
-BGS 932.1
-SR 211.412.11
-BGS 215.13
-
-931.1
 § 18
 Waldreservate
 1
@@ -403,16 +391,33 @@ und allfällige dafür zu leistende Entschädigungen und Abgeltungen zu be­
 stimmen.
 3
 Das Verfahren richtet sich sinngemäss nach dem Gesetz über den Natur­
-und Landschaftsschutz1). *
+und Landschaftsschutz4). *
 § 19
 Naturschutzgebiete im Wald
 1
 Für Naturschutzgebiete im Wald gilt das Gesetz über den Natur­ und
-Landschaftsschutz2).
+Landschaftsschutz5).
+
+1)
+2)
+3)
+4)
+5)
+
+8
+
+BGS 932.1
+SR 211.412.11
+BGS 215.13
+BGS 432.1
+BGS 432.1
+
+931.1
 2
+
 Finanzielle Leistungen für forstliche Massnahmen richten sich nach der
 Waldgesetzgebung, soweit entsprechende Aufwendungen nicht bereits ge­
-stützt auf das Gesetz über den Natur­ und Landschaftsschutz 3) abgegolten
+stützt auf das Gesetz über den Natur­ und Landschaftsschutz 6) abgegolten
 werden.
 
 6. Förderungsmassnahmen
@@ -433,17 +438,6 @@ Forstpersonal obligatorisch erklären. In diesem Fall tragen die Betriebe die
 Lohnkosten während des Kursbesuchs und der Kanton die nicht vom Bund
 gedeckten Kurskosten und Kursnebenkosten. In den übrigen Fällen kann
 sich der Kanton angemessen an den Kosten beteiligen. *
-1)
-2)
-3)
-
-BGS 432.1
-BGS 432.1
-BGS 432.1
-
-9
-
-931.1
 § 20bis * Holzförderung
 1
 Bei der Projektierung von kantonalen und kommunalen sowie vom Kanton
@@ -460,11 +454,20 @@ wirkung beim Holzverkauf. *
 2
 Diese Dienstleistungen sind für Waldeigentumsberechtigte sowie für
 Forstbetriebe unentgeltlich.
+
+6)
+
+BGS 432.1
+
+9
+
+931.1
 3
+
 Für die Mitwirkung beim Vollzug der Waldgesetzgebung leistet der
 Kanton für Revierforstleute, die nicht in einem Arbeitsverhältnis mit dem
-Kanton stehen, eine Abgeltung von maximal 30 % der Beförsterungskosten,
-bestehend aus Lohn­, Lohnneben­ und Arbeitsplatzkosten.
+Kanton stehen, im Rahmen des Staatsvoranschlags Beiträge in Abhängig­
+keit von der betreuten Waldfläche und der darin genutzten Holzmenge. *
 § 22
 Verbesserung der Bewirtschaftungsbedingungen
 1
@@ -486,16 +489,7 @@ Für ortsfeste Walderschliessungsanlagen, die unter Inanspruchnahme öf­
 fentlicher Mittel erstellt werden und die dazu bestimmt sind, mehr als einem
 Grundstück zu dienen, sind die Rechte und Pflichten in das Grundbuch ein­
 zutragen.
-
-1)
-
-10
-
-BGS 923.1
-
-931.1
 3
-
 Soweit der Kanton Walderschliessungsanlagen auf eigene Kosten erstellt,
 beschafft oder unterhält, können von den nutzniessenden Eigentumsberech­
 tigten Kostenbeiträge erhoben werden. Kommt über die Höhe dieser Beiträ­
@@ -508,17 +502,28 @@ Interesse
 1
 Der Kanton leistet Beiträge bis zu 70 Prozent an die beitragsberechtigten
 Kosten für forstliche Massnahmen, die von den Forstbehörden als von be­
-sonderem öffentlichem Interesse anerkannt oder angeordnet werden:
+sonderem öffentlichem Interesse nach definierten Prioritäten anerkannt oder
+angeordnet werden: *
 a) * zum Schutz von Menschen oder erheblichen Sachwerten vor Naturer­
 eignissen, davon ausgenommen ist der forstliche Wasserbau;
-b) zur minimalen Pflege von Wäldern mit Schutzfunktion;
-c) zur Anlage und Wiederherstellung von Wäldern mit Schutzfunktion;
-d) zur Gewährleistung der Verkehrssicherheit entlang öffentlicher
+b) * zur minimalen Pflege von Wäldern mit besonderer Schutzfunktion ge­
+gen Naturgefahren;
+1)
+
+10
+
+BGS 923.1
+
+931.1
+c)
+d)
+
+zur Anlage und Wiederherstellung von Wäldern mit Schutzfunktion;
+zur Gewährleistung der Verkehrssicherheit entlang öffentlicher
 Strassen;
 e) zur Verhütung und Behebung von Waldschäden;
-f)
-zur Verwirklichung des Natur­ und Landschaftsschutzes;
-g) * zur Gewährleistung der Erholungsfunktion.
+f) * zur Behandlung von Wäldern mit besonderer Naturschutzfunktion;
+g) * zur Behandlung von Wäldern mit besonderer Erholungsfunktion.
 2
 Sind keine Bundesbeiträge erhältlich oder sind die Kosten einer Massnah­
 me nach Abs.1 aus anderen Gründen nicht voll gedeckt, kann der Kantons­
@@ -541,11 +546,7 @@ c) die Erstellung oder Beschaffung sowie den Unterhalt von Erschlies­
 sungsanlagen;
 d) Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen;
 e) Selbsthilfemassnahmen der Wald­ und der Holzwirtschaft.
-11
-
-931.1
 2
-
 Aus wichtigen Gründen kann der Kantonsbeitrag auf über 50 Prozent der
 beitragsberechtigten Kosten angehoben werden.
 3
@@ -562,8 +563,13 @@ c) Schwierigkeiten und Kosten der Massnahme;
 d) Ertragskraft und Bewirtschaftungsverhältnisse im betreffenden Wald­
 gebiet sowie Auswirkungen der Massnahme auf Ertragskraft und Be­
 wirtschaftungsverhältnisse;
-e) Höhe anderweitiger staatlicher Beiträge;
+11
+
+931.1
+e)
 f)
+
+Höhe anderweitiger staatlicher Beiträge;
 wirtschaftliche Leistungsfähigkeit des Beitragsempfängers oder der
 Beitragsempfängerin.
 2
@@ -591,10 +597,6 @@ Die Forstreviere werden von den Revierforstleuten des Kantons sowie
 denjenigen der Waldeigentumsberechtigten geleitet. In dieser Stellung sind
 die Revierforstleute ebenfalls Teil der kantonalen Behördenorganisation
 und üben hoheitliche Befugnisse aus.
-
-12
-
-931.1
 § 28
 Zuständigkeiten des Regierungsrates
 1
@@ -605,20 +607,25 @@ Schutzfunktion gegen Naturgefahren;
 b) scheidet Waldreservate aus;
 c) vergibt die Investitionskredite nach Art. 40 des Bundesgesetzes;
 d) * sichert Kantonsbeiträge an bauliche Massnahmen zum Schutz von
-Menschen oder erheblichen Sachwerten vor Naturereignissen zu; so­
-fern der Kantonsbeitrag den Betrag von Fr. 200 000.– nicht übersteigt,
-sichert die Direktion des Innern diesen zu;
+Menschen oder erheblichen Sachwerten vor Naturereignissen zu;1)
+
+1)
+
+12
+
+Delegation an die Direktion des Innern für Kantonsbeiträge an bauliche Massnahmen zum
+Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der
+Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 4 Abs. 1 Ziff. 4 der Delega­
+tionsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+
+931.1
 e) * sichert Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau
-von Waldstrassen zu; sofern der Kantonsbeitrag den Betrag von
-Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen
-zu;
+von Waldstrassen zu;1)
 f) * sichert Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirt­
 schaftungsstrukturen und an Selbsthilfemassnahmen der Wald­ und
-der Holzwirtschaft zu; sofern der Kantonsbeitrag den Betrag von
-Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen
-zu;
+der Holzwirtschaft zu;2)
 g) * ist zuständig für den Abschluss von Programmvereinbarungen im Sin­
-ne des Waldgesetzes vom 4. Oktober 19911).
+ne des Waldgesetzes vom 4. Oktober 19913).
 § 29
 Zuständigkeiten der Direktion des Innern
 1
@@ -636,22 +643,32 @@ f)
 beschränkt dauerhaft den Zugang zum Wald und die Ausübung stö­
 render Tätigkeiten im Wald;
 g) * erlässt die maximalen Holznutzungsmengen;
+h) entscheidet über Gesuche um Veräusserung oder Teilung von Wald,
+sofern nicht die Volkswirtschaftsdirektion dafür zuständig ist;
+i)
+vergibt Forschungsaufträge und sichert Kantonsbeiträge an For­
+schungsarbeiten zu.
 
 1)
 
+2)
+
+3)
+
+Delegation an die Direktion des Innern für Kantonsbeiträge an den Neubau oder den we­
+sentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von
+Fr. 200'000.– nicht übersteigt (§ 4 Abs. 1 Ziff. 5 der Delegationsverordnung (DelV) vom
+28. November 2017, BGS 153.3).
+Delegation an die Direktion des Innern für Kantonsbeiträge an Massnahmen zur Verbesse­
+rung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald­ und der Hol­
+zwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt
+(§ 4 Abs. 1 Ziff. 6 der Delegationsverordnung (DelV) vom 28. November 2017, BGS
+153.3).
 SR 921
 
 13
 
 931.1
-h)
-i)
-
-entscheidet über Gesuche um Veräusserung oder Teilung von Wald,
-sofern nicht die Volkswirtschaftsdirektion dafür zuständig ist;
-vergibt Forschungsaufträge und sichert Kantonsbeiträge an For­
-schungsarbeiten zu.
-
 § 30
 Aufgaben des Amtes für Wald und Wild *
 1
@@ -666,7 +683,8 @@ ches Vermehrungsgut», «forstlicher Pflanzenschutz» und «Verwendung
 umweltgefährdender Stoffe im Wald». *
 3
 Das Amt für Wald und Wild erstellt ein Pflichtenheft für den Forstdienst.
-Es kann forsttechnische Weisungen erlassen. *
+Es kann forsttechnische Weisungen und eine Prioritätenordnung für das
+Beitragswesen erlassen. *
 4
 Das Amt für Wald und Wild erhebt die Planungsgrundlagen, erarbeitet die
 waldspezifischen Planinhalte und sorgt für die Erfüllung der Planinhalte.
@@ -693,17 +711,15 @@ Wald und Wild an;
 c) * melden sie forstlich relevante Feststellungen an die Waldeigentumsbe­
 rechtigten sowie an das Amt für Wald und Wild und wirken mit bei
 der Behebung widerrechtlicher Zustände;
-
-14
-
-931.1
-d)
-
-arbeiten sie mit bei der Waldplanung und bei wildkundlichen Erhe­
+d) arbeiten sie mit bei der Waldplanung und bei wildkundlichen Erhe­
 bungen.
 2
 Revierforstleute können mit der Leitung des Forstbetriebes betraut wer­
 den.
+
+14
+
+931.1
 § 32
 Enteignungs­, Zutritts­ und Zufahrtsrecht
 1
@@ -738,24 +754,25 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a) § 137 Bst. b des Gesetzes betreffend die Einführung des schweizeri­
 schen Zivilgesetzbuches für den Kanton Zug vom 17. August 19113);
 b) das Forstgesetz für den Kanton Zug vom 16. Januar 19084).
+§ 35
 
 1)
 2)
 3)
 4)
+5)
+
+Änderung bisherigen Rechts5)
 
 BGS 721.11
 BGS 312.1
 BGS 211.1
 GS 9, 294 (a.BGS III, 611)
+Die Änderung ist im entsprechenden Erlass publiziert und wird hier nicht abgedruckt.
 
 15
 
 931.1
-§ 35
-
-Änderung bisherigen Rechts1)
-
 § 36
 Inkrafttreten
 1
@@ -765,11 +782,7 @@ in Kraft.
 
 Vom Bund genehmigt am 8. März 1999 und 21. Dezember 2007.
 
-1)
-
 16
-
-Die Änderung ist im entsprechenden Erlass publiziert und wird hier nicht abgedruckt.
 
 931.1
 
@@ -985,6 +998,15 @@ Beschluss
 23.05.2013
 04.05.2017
 04.05.2017
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
+28.11.2017
+28.11.2017
+28.11.2017
 
 18
 
@@ -1006,6 +1028,15 @@ Inkrafttreten
 01.10.2013
 01.08.2017
 01.08.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 25 Abs. 3
@@ -1025,6 +1056,15 @@ Element
 § 33 Abs. 1
 Ingress
 § 20bis
+§ 21 Abs. 3
+§ 24 Abs. 1
+§ 24 Abs. 1, b)
+§ 24 Abs. 1, f)
+§ 24 Abs. 1, g)
+§ 30 Abs. 3
+§ 28 Abs. 1, d)
+§ 28 Abs. 1, e)
+§ 28 Abs. 1, f)
 
 Änderung
 geändert
@@ -1044,6 +1084,15 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 77
@@ -1063,6 +1112,15 @@ GS 2013/052
 GS 2013/052
 GS 2017/029
 GS 2017/029
+GS 2017/068
+GS 2017/069
+GS 2017/069
+GS 2017/069
+GS 2017/069
+GS 2017/069
+GS 2017/075
+GS 2017/075
+GS 2017/075
 
 931.1
 
@@ -1095,15 +1153,15 @@ Titel 5.
 § 20 Abs. 3
 § 20bis
 § 21 Abs. 1
+§ 21 Abs. 3
+§ 24 Abs. 1
 § 24 Abs. 1, a)
+§ 24 Abs. 1, b)
+§ 24 Abs. 1, f)
+§ 24 Abs. 1, g)
 § 24 Abs. 1, g)
 § 25 Abs. 3
 § 27 Abs. 2
-§ 28 Abs. 1, a)
-§ 28 Abs. 1, abis)
-§ 28 Abs. 1, d)
-§ 28 Abs. 1, e)
-§ 28 Abs. 1, f)
 
 Beschluss
 17.12.1998
@@ -1133,15 +1191,15 @@ Beschluss
 08.03.2011
 04.05.2017
 08.03.2011
+31.08.2017
+31.08.2017
 30.10.2008
+31.08.2017
+31.08.2017
 27.09.2007
+31.08.2017
 08.03.2011
 08.03.2011
-27.09.2007
-27.09.2007
-03.10.2000
-03.10.2000
-03.10.2000
 
 Inkrafttreten
 01.04.1999
@@ -1171,15 +1229,15 @@ Inkrafttreten
 01.01.2012
 01.08.2017
 01.01.2012
+01.01.2018
+01.01.2018
 01.01.2009
+01.01.2018
+01.01.2018
 01.01.2008
+01.01.2018
 01.01.2012
 01.01.2012
-01.01.2008
-01.01.2008
-14.10.2000
-14.10.2000
-14.10.2000
 
 Änderung
 Erstfassung
@@ -1210,7 +1268,7 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1247,26 +1305,35 @@ GS 31, 77
 GS 31, 77
 GS 2017/029
 GS 31, 77
+GS 2017/068
+GS 2017/069
 GS 30, 39
+GS 2017/069
+GS 2017/069
 GS 29, 635
+GS 2017/069
 GS 31, 77
 GS 31, 77
-GS 29, 635
-GS 29, 635
-GS 26, 731
-GS 26, 731
-GS 26, 731
 
 19
 
 931.1
 Element
+§ 28 Abs. 1, a)
+§ 28 Abs. 1, abis)
+§ 28 Abs. 1, d)
+§ 28 Abs. 1, d)
+§ 28 Abs. 1, e)
+§ 28 Abs. 1, e)
+§ 28 Abs. 1, f)
+§ 28 Abs. 1, f)
 § 28 Abs. 1, g)
 § 29 Abs. 1, d)
 § 29 Abs. 1, g)
 § 30
 § 30 Abs. 1
 § 30 Abs. 2
+§ 30 Abs. 3
 § 30 Abs. 3
 § 30 Abs. 4
 § 30 Abs. 4
@@ -1282,6 +1349,14 @@ Element
 20
 
 Beschluss
+27.09.2007
+27.09.2007
+03.10.2000
+28.11.2017
+03.10.2000
+28.11.2017
+03.10.2000
+28.11.2017
 05.07.2007
 30.06.2011
 27.09.2007
@@ -1289,6 +1364,7 @@ Beschluss
 08.03.2011
 08.03.2011
 08.03.2011
+31.08.2017
 27.09.2007
 08.03.2011
 27.09.2007
@@ -1302,12 +1378,21 @@ Beschluss
 
 Inkrafttreten
 01.01.2008
+01.01.2008
+14.10.2000
+01.01.2018
+14.10.2000
+01.01.2018
+14.10.2000
+01.01.2018
+01.01.2008
 01.01.2012
 01.01.2008
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2018
 01.01.2008
 01.01.2012
 01.01.2008
@@ -1320,10 +1405,19 @@ Inkrafttreten
 01.10.2013
 
 Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1339,6 +1433,14 @@ geändert
 geändert
 
 GS Fundstelle
+GS 29, 635
+GS 29, 635
+GS 26, 731
+GS 2017/075
+GS 26, 731
+GS 2017/075
+GS 26, 731
+GS 2017/075
 GS 29, 336
 GS 31, 221
 GS 29, 635
@@ -1346,6 +1448,7 @@ GS 31, 77
 GS 31, 77
 GS 31, 77
 GS 31, 77
+GS 2017/069
 GS 29, 635
 GS 31, 77
 GS 29, 635
