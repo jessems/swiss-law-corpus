@@ -4,601 +4,290 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/656"
 title: "Verordnung vom 16. September 2014 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-656-20150101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2014-656-20180101-de-xml-1.xml"
+format: "akn"
 ---
 
 172.220.113.11
-Verordnung
-über das wissenschaftliche Personal der Eidgenössischen
-Technischen Hochschule Zürich
-vom 16. September 2014 (Stand am 1. Januar 2015)
+
+Verordnung<br>über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich
+
+vom 16. September 2014 (Stand am 1. Januar 2018)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Zürich,
-gestützt auf Artikel 3 Absatz 1 der Personalverordnung ETH-Bereich
-vom 15. März 20011 (PVO-ETH),
+
+gestützt auf Artikel 3 Absatz 1 der Personalverordnung ETH-Bereich <br>vom 15. März 2001[^1] (PVO-ETH),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Diese Verordnung regelt das Arbeitsverhältnis des wissenschaftlichen Personals
+<sup>1</sup>
 
-der Eidgenössischen Technischen Hochschule Zürich (ETH Zürich). Dieses umfasst:
-a.
+Diese Verordnung regelt das Arbeitsverhältnis des wissenschaftlichen Personals der Eidgenössischen Technischen Hochschule Zürich (ETH Zürich). Dieses umfasst:
 
-die Assistentinnen und Assistenten und die Oberassistentinnen und Oberassistenten;
+- a. die Assistentinnen und Assistenten und die Oberassistentinnen und Oberassistenten;
+- b. die befristet angestellten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter;
+- c. die unbefristet angestellten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter.
 
-b.
+<sup>2</sup> Nicht unter diese Verordnung fallen akademisch qualifizierte Mitarbeiterinnen und Mitarbeiter, denen überwiegend Infrastrukturaufgaben obliegen.
 
-die befristet angestellten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter;
+<sup>3</sup> Die Anstellungsbedingungen gemäss PVO-ETH sind vorbehalten.
 
-c.
+###### Art. 2 Funktionszuordnung
 
-die unbefristet angestellten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter.
+<sup>1</sup> Die Funktionszuordnung erfolgt nach Anhang 1 dieser Verordnung. Sie basiert auf dem Funktionsraster ETH-Bereich nach Anhang 1 PVO-ETH.
 
-2 Nicht unter diese Verordnung fallen akademisch qualifizierte Mitarbeiterinnen und
+<sup>2</sup> Ein Wechsel der Funktion oder der Funktionsstufe muss von der vorgesetzten Stelle beim Infrastrukturbereich Personal beantragt werden.
 
-Mitarbeiter, denen überwiegend Infrastrukturaufgaben obliegen.
-3 Die Anstellungsbedingungen gemäss PVO-ETH sind vorbehalten.
+###### Art. 3 Unterstellung
 
-Art. 2
+<sup>1</sup> Das wissenschaftliche Personal ist einer oder einem Budgetverantwortlichen nach Artikel 13 des Finanzreglements vom 28. September 2005[^2] der ETH Zürich unterstellt.
 
-Funktionszuordnung
+<sup>2</sup> Bei Zuteilung an ein Institut, ein Departement oder eine andere Einheit der ETH Zürich gilt dessen beziehungsweise deren Leiterin oder Leiter als vorgesetzte Stelle.
 
-1 Die Funktionszuordnung erfolgt nach Anhang 1 dieser Verordnung. Sie basiert auf
+###### Art. 4 Laufbahnplanung und Weiterbildung
 
-dem Funktionsraster ETH-Bereich nach Anhang 1 PVO-ETH.
-2 Ein Wechsel der Funktion oder der Funktionsstufe muss von der vorgesetzten
+<sup>1</sup> Die direkten Vorgesetzten führen mit Oberassistentinnen und Oberassistenten I und II und mit wissenschaftlichen Mitarbeitenden I und II, die länger als vier Jahre befristet angestellt sind, im vierten Anstellungsjahr ein Laufbahngespräch.
 
-Stelle beim Infrastrukturbereich Personal beantragt werden.
-Art. 3
+<sup>2</sup> Der Besuch von Veranstaltungen des Bachelor- und Masterstudiums an den beiden ETH ist für Assistentinnen und Assistenten sowie Oberassistentinnen und Oberassistenten und für wissenschaftliche Mitarbeiterinnen und Mitarbeiter unentgeltlich.
 
-Unterstellung
+<sup>3</sup> Im Einvernehmen mit der oder dem Vorgesetzten kann das wissenschaftliche Personal an Veranstaltungen der universitären Weiterbildung teilnehmen.
 
-1 Das wissenschaftliche Personal ist einer oder einem Budgetverantwortlichen nach
+# 2. Abschnitt: Assistentinnen und Assistenten sowie Oberassistentinnen <br>und Oberassistenten
 
-Artikel 13 des Finanzreglements vom 28. September 20052 der ETH Zürich unterstellt.
+###### Art. 5 Positionen
 
-AS 2014 3803
-1
-SR 172.220.113
-2
-RSETHZ 245
+<sup>1</sup> Die Anstellung als Assistentin oder Assistent oder als Oberassistentin oder Oberassistent dient dem Verfolgen einer akademischen Laufbahn oder beruflichen Weiterentwicklung.
 
-1
+<sup>2</sup>
 
-172.220.113.11
+Es bestehen folgende Positionen:
 
-Bundesrat und Bundesverwaltung
+- a. Assistentin oder Assistent;
+- b. Oberassistentin oder Oberassistent I;
+- c. Oberassistentin oder Oberassistent II.
 
-2 Bei Zuteilung an ein Institut, ein Departement oder eine andere Einheit der ETH
+###### Art. 6 Anstellungsvoraussetzungen
 
-Zürich gilt dessen beziehungsweise deren Leiterin oder Leiter als vorgesetzte Stelle.
-Art. 4
+<sup>1</sup> Voraussetzung für die Anstellung als Assistentin oder Assistent oder als Oberassistentin oder Oberassistent ist ein universitärer Hochschulabschluss, der von der ETH Zürich anerkannt wird.
 
-Laufbahnplanung und Weiterbildung
+<sup>2</sup>
 
-1 Die direkten Vorgesetzten führen mit Oberassistentinnen und Oberassistenten I
+Als Assistentinnen und Assistenten werden angestellt:
 
-und II und mit wissenschaftlichen Mitarbeitenden I und II, die länger als vier Jahre
-befristet angestellt sind, im vierten Anstellungsjahr ein Laufbahngespräch.
-2 Der Besuch von Veranstaltungen des Bachelor- und Masterstudiums an den beiden
+- a. Doktorandinnen und Doktoranden gemäss der Doktoratsverordnung ETH Zürich vom 1. Juli 2008[^3];
+- b. Postdoktorandinnen und Postdoktoranden.
 
-ETH ist für Assistentinnen und Assistenten sowie Oberassistentinnen und Oberassistenten und für wissenschaftliche Mitarbeiterinnen und Mitarbeiter unentgeltlich.
-3 Im
+<sup>3</sup> Als Oberassistentinnen und Oberassistenten I werden Hochschulabsolventinnen und -absolventen mit Doktorat und mindestens zwei Jahren Berufserfahrung angestellt.
 
-Einvernehmen mit der oder dem Vorgesetzten kann das wissenschaftliche
-Personal an Veranstaltungen der universitären Weiterbildung teilnehmen.
+<sup>4</sup> Als Oberassistentinnen und Oberassistenten II werden Hochschulabsolventinnen und -absolventen mit Doktorat und mindestens fünf Jahren Berufserfahrung angestellt.
 
-2. Abschnitt:
-Assistentinnen und Assistenten sowie Oberassistentinnen
-und Oberassistenten
-Art. 5
+###### Art. 7 Beschäftigungsgrad für Assistentinnen und Assistenten
 
-Positionen
+<sup>1</sup> Für Doktorandinnen und Doktoranden gilt ein Beschäftigungsgrad von 100 Prozent.
 
-1 Die Anstellung als Assistentin oder Assistent oder als Oberassistentin oder Oberas-
+<sup>2</sup> Eine Teilzeitanstellung ist in begründeten Fällen möglich, insbesondere bei Elternschaft oder Tätigkeiten bei einem weiteren Arbeitgeber.
 
-sistent dient dem Verfolgen einer akademischen Laufbahn oder beruflichen Weiterentwicklung.
-2 Es bestehen folgende Positionen:
+###### Art. 8 Lohn
 
-a.
-
-Assistentin oder Assistent;
-
-b.
-
-Oberassistentin oder Oberassistent I;
-
-c.
-
-Oberassistentin oder Oberassistent II.
-
-Art. 6
-
-Anstellungsvoraussetzungen
-
-1 Voraussetzung für die Anstellung als Assistentin oder Assistent oder als Oberassis-
-
-tentin oder Oberassistent ist ein universitärer Hochschulabschluss, der von der ETH
-Zürich anerkannt wird.
-2 Als Assistentinnen und Assistenten werden angestellt:
-
-a.
-
-Doktorandinnen und Doktoranden gemäss der Doktoratsverordnung ETH
-Zürich vom 1. Juli 20083;
-
-b.
-
-Postdoktorandinnen und Postdoktoranden.
-
-3 Als
-
-Oberassistentinnen und Oberassistenten I werden Hochschulabsolventinnen
-und -absolventen mit Doktorat und mindestens zwei Jahren Berufserfahrung angestellt.
-
-3
-
-2
-
-SR 414.133.1
-
-Wissenschaftliches Personal der ETH Zürich. V der Schulleitung
-
-172.220.113.11
-
-4 Als Oberassistentinnen und Oberassistenten II werden Hochschulabsolventinnen
-
-und -absolventen mit Doktorat und mindestens fünf Jahren Berufserfahrung angestellt.
-Art. 7
-
-Beschäftigungsgrad für Assistentinnen und Assistenten
-
-1 Für
-
-Doktorandinnen und Doktoranden gilt ein Beschäftigungsgrad von
-100 Prozent.
-
-2 Eine Teilzeitanstellung ist in begründeten Fällen möglich, insbesondere bei Eltern-
-
-schaft oder Tätigkeiten bei einem weiteren Arbeitgeber.
-Art. 8
-
-Lohn
-
-1 Der Lohn wird wie folgt festgesetzt:
-
-a.
-
-Doktorandinnen und Doktoranden: Ansätze nach Anhang 2;
-
-b.
-
-Postdoktorandinnen und Postdoktoranden: Ansätze nach Anhang 3;
-
-c.
-
-Oberassistentinnen und Oberassistenten I und II: individueller Anfangslohn
-unter Berücksichtigung der nutzbaren Erfahrung nach Artikel 26 PVO-ETH
-mit jährlicher Anpassung aufgrund der Leistungsbeurteilung.
-
-2 Die Ansätze nach Absatz 1 Buchstaben a und b werden von der Schulleitung
-
-festgelegt.
-3 Leistungen von Doktorandinnen und Doktoranden in der Lehre, die über das im
-
-jeweiligen Departement übliche Mindestmass hinausgehen, werden nach einem
-höheren Ansatz entgolten.
-Art. 9
-
-Dauer der Anstellung
-(Art. 17b Abs. 2 Bst. b ETH-Gesetz vom 4. Okt. 19914)
-
-1 Assistentinnen
-
-und Assistenten sowie Oberassistentinnen und Oberassistenten
-werden für höchstens sechs Jahre angestellt.
-
-2 Bei einem Wechsel von einer Assistenten- zu einer Oberassistentenstelle werden
-
-die Assistentenjahre nicht angerechnet.
-Art. 10
-
-Aufgaben
-
-1 Die Doktorandinnen und Doktoranden arbeiten während mindestens 70 Prozent
-
-ihrer Arbeitszeit an der Dissertation und dem zugrundeliegenden Forschungsprojekt
-und für ihr Doktoratsstudium. Sie nehmen Aufgaben in der Lehre und bei allgemeinen Dienstleistungen wahr. Die Departemente regeln den Umfang dieser Aufgaben.
-Vorbehalten bleiben besondere Vereinbarungen mit Drittmittelgebern.
-
-4
-
-SR 414.110
-
-3
-
-172.220.113.11
-
-Bundesrat und Bundesverwaltung
-
-2 Die
-
-Postdoktorandinnen und Postdoktoranden betreiben eigene Forschung und
-wirken in Forschungsprojekten mit. Sie nehmen zudem wichtige Aufgaben im
-Verantwortungsbereich der vorgesetzten Stelle in Lehre, Forschung und Dienstleistungen wahr.
-
-3 Die Oberassistentinnen und Oberassistenten I und II erfüllen leitende Aufgaben in
-
-Vorbereitung, Organisation und Durchführung von Forschungsprojekten sowie in
-der Lehre im Verantwortungsbereich der oder des Vorgesetzten. Sie nehmen zudem
-administrative und infrastrukturelle Aufgaben wahr.
-
-3. Abschnitt:
-Befristet angestellte wissenschaftliche Mitarbeiterinnen
-und Mitarbeiter
-Art. 11
-
-Positionen
-
-1 Die befristete Anstellung als wissenschaftliche Mitarbeiterin oder wissenschaftli-
-
-cher Mitarbeiter dient dem Verfolgen einer Projektlaufbahn.
-2 Es bestehen folgende Positionen:
-
-a.
-
-wissenschaftliche Assistenz I;
-
-b.
-
-wissenschaftliche Assistenz II;
-
-c.
-
-wissenschaftliche Mitarbeitende oder wissenschaftlicher Mitarbeitender I;
-
-d.
-
-wissenschaftliche Mitarbeitende oder wissenschaftlicher Mitarbeitender II.
-
-Art. 12
-
-Anstellungsvoraussetzungen
-
-1 Voraussetzung für die befristete Anstellung als wissenschaftliche Mitarbeiterin
-
-oder wissenschaftlicher Mitarbeiter ist ein universitärer Hochschulabschluss, der von
-der ETH Zürich anerkannt wird.
-2 Als wissenschaftliche Assistenz I werden Hochschulabsolventinnen und -absol-
-
-venten ohne Berufserfahrung angestellt, die kein Doktorat anstreben.
-3 Als wissenschaftliche Assistenz II können angestellt werden:
-
-a.
-
-Hochschulabsolventinnen und -absolventen mit Doktorat;
-
-b.
-
-Hochschulabsolventinnen und -absolventen ohne Doktorat mit mindestens
-drei Jahren Berufserfahrung, die ein dem Doktorat entsprechendes Fachwissen vorweisen können.
-
-4 Als wissenschaftliche Mitarbeitende I können Hochschulabsolventinnen und -ab-
-
-solventen nach Absatz 3 mit zusätzlich mindestens zwei Jahren Berufserfahrung
-angestellt werden.
-5 Als wissenschaftliche Mitarbeitende II können Hochschulabsolventinnen und -ab-
-
-solventen nach Absatz 3 mit zusätzlich mindestens fünf Jahren Berufserfahrung
-angestellt werden.
-
-4
-
-Wissenschaftliches Personal der ETH Zürich. V der Schulleitung
-
-Art. 13
-
-172.220.113.11
-
-Lohn
+<sup>1</sup>
 
 Der Lohn wird wie folgt festgesetzt:
-a.
 
-wissenschaftliche Assistenz I und II: Ansätze nach Anhang 3;
+- a. Doktorandinnen und Doktoranden*:* Ansätze nach Anhang 2;
+- b. Postdoktorandinnen und Postdoktoranden: Ansätze nach Anhang 3;
+- c. Oberassistentinnen und Oberassistenten I und II: individueller Anfangslohn unter Berücksichtigung der nutzbaren Erfahrung nach Artikel 26 PVO-ETH mit jährlicher Anpassung aufgrund der Leistungsbeurteilung.
 
-b.
+<sup>2</sup> Die Ansätze nach Absatz 1 Buchstaben a und b werden von der Schulleitung festgelegt.
 
-wissenschaftliche Mitarbeitende I und II: individueller Lohn unter Berücksichtigung der nutzbaren Erfahrung nach Artikel 27 PVO-ETH mit jährlicher
-Anpassung aufgrund der Leistungsbeurteilung.
+<sup>3</sup> Leistungen von Doktorandinnen und Doktoranden in der Lehre, die über das im jeweiligen Departement übliche Mindestmass hinausgehen, werden nach einem höheren Ansatz entgolten.
 
-Art. 14
+###### Art. 9 Dauer der Anstellung (Art. 17b Abs. 2 Bst. b ETH-Gesetz vom 4. Okt. 1991[^4])
 
-Dauer der Anstellung
-(Art. 17b Abs. 2 ETH-Gesetz vom 4. Okt. 19915)
+<sup>1</sup> Assistentinnen und Assistenten sowie Oberassistentinnen und Oberassistenten werden für höchstens sechs Jahre angestellt.
 
-Die Maximaldauer der befristeten Anstellung beträgt für wissenschaftliche Mitarbeitende mit gleichartiger Funktion wie Assistentinnen und Assistenten oder Oberassistentinnen und Oberassistenten sechs Jahre, für wissenschaftliche Mitarbeitende in
-Lehr- und Forschungsprojekten neun Jahre.
-Art. 15
+<sup>2</sup> Bei einem Wechsel von einer Assistenten- zu einer Oberassistentenstelle werden die Assistentenjahre nicht angerechnet.
 
-Aufgaben
+###### Art. 10 Aufgaben
 
-Die befristet angestellten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter
-nehmen Aufgaben in der Lehre, in der Forschung und bei allgemeinen Dienstleistungen wahr.
+<sup>1</sup> Die Doktorandinnen und Doktoranden arbeiten während mindestens 70 Prozent ihrer Arbeitszeit an der Dissertation und dem zugrundeliegenden Forschungsprojekt und für ihr Doktoratsstudium. Sie nehmen Aufgaben in der Lehre und bei allgemeinen Dienstleistungen wahr. Die Departemente regeln den Umfang dieser Aufgaben. Vorbehalten bleiben besondere Vereinbarungen mit Drittmittelgebern.
 
-4. Abschnitt:
-Unbefristet angestellte leitende wissenschaftliche Mitarbeiterinnen
-und Mitarbeiter
-Art. 16
+<sup>2</sup> Die Postdoktorandinnen und Postdoktoranden betreiben eigene Forschung und wirken in Forschungsprojekten mit. Sie nehmen zudem wichtige Aufgaben im Verantwortungsbereich der vorgesetzten Stelle in Lehre, Forschung und Dienstleistungen wahr.
 
-Positionen
+<sup>3</sup> Die Oberassistentinnen und Oberassistenten I und II erfüllen leitende Aufgaben in Vorbereitung, Organisation und Durchführung von Forschungsprojekten sowie in der Lehre im Verantwortungsbereich der oder des Vorgesetzten. Sie nehmen zudem administrative und infrastrukturelle Aufgaben wahr.
 
-1 Die unbefristete Anstellung als wissenschaftliche Mitarbeiterin oder wissenschaft-
+# 3. Abschnitt: Befristet angestellte wissenschaftliche Mitarbeiterinnen <br>und Mitarbeiter
 
-licher Mitarbeiter dient dem weiteren Verfolgen der akademischen Laufbahn.
-2 Es bestehen folgende Positionen:
+###### Art. 11 Positionen
 
-a.
+<sup>1</sup> Die befristete Anstellung als wissenschaftliche Mitarbeiterin oder wissenschaftlicher Mitarbeiter dient dem Verfolgen einer Projektlaufbahn.
 
-leitende wissenschaftliche Mitarbeitende oder leitender wissenschaftlicher
-Mitarbeitender I;
+<sup>2</sup>
 
-b.
+Es bestehen folgende Positionen:
 
-leitende wissenschaftliche Mitarbeitende oder leitender wissenschaftlicher
-Mitarbeitender II;
+- a. wissenschaftliche Assistenz I;
+- b. wissenschaftliche Assistenz II;
+- c. wissenschaftliche Mitarbeitende oder wissenschaftlicher Mitarbeitender I;
+- d. wissenschaftliche Mitarbeitende oder wissenschaftlicher Mitarbeitender II.
 
-c.
+###### Art. 12 Anstellungsvoraussetzungen
 
-Senior Scientist I;
+<sup>1</sup> Voraussetzung für die befristete Anstellung als wissenschaftliche Mitarbeiterin oder wissenschaftlicher Mitarbeiter ist ein universitärer Hochschulabschluss, der von der ETH Zürich anerkannt wird.
 
-d.
+<sup>2</sup> Als wissenschaftliche Assistenz I werden Hochschulabsolventinnen und -absolventen ohne Berufserfahrung angestellt, die kein Doktorat anstreben.
 
-Senior Scientist II.
+<sup>3</sup>
 
-Art. 17
+Als wissenschaftliche Assistenz II können angestellt werden:
 
-Anstellungsvoraussetzungen
+- a. Hochschulabsolventinnen und -absolventen mit Doktorat;
+- b. Hochschulabsolventinnen und -absolventen ohne Doktorat mit mindestens drei Jahren Berufserfahrung, die ein dem Doktorat entsprechendes Fachwissen vorweisen können.
 
-1 Unbefristet angestellt werden können Wissenschafterinnen und Wissenschafter mit
+<sup>4</sup> Als wissenschaftliche Mitarbeitende I können Hochschulabsolventinnen und -absolventen nach Absatz 3 mit zusätzlich mindestens zwei Jahren Berufserfahrung angestellt werden.
 
-anerkannter akademischer Qualifikation für Aufgaben in Lehre, Forschung und
-Dienstleistungen.
-5
+<sup>5</sup> Als wissenschaftliche Mitarbeitende II können Hochschulabsolventinnen und -absolventen nach Absatz 3 mit zusätzlich mindestens fünf Jahren Berufserfahrung angestellt werden.
 
-SR 414.110
+###### Art. 13 Lohn
 
-5
+Der Lohn wird wie folgt festgesetzt:
 
-172.220.113.11
+- a. wissenschaftliche Assistenz I und II: Ansätze nach Anhang 3;
+- b. wissenschaftliche Mitarbeitende I und II: individueller Lohn unter Berücksichtigung der nutzbaren Erfahrung nach Artikel 27 PVO-ETH mit jährlicher Anpassung aufgrund der Leistungsbeurteilung.
 
-Bundesrat und Bundesverwaltung
+###### Art. 14 Dauer der Anstellung (Art. 17b Abs. 2 ETH-Gesetz vom 4. Okt. 1991[^5])
 
-2 Die Umwandlung in eine unbefristete Anstellung während der Dauer des Arbeits-
+Die Maximaldauer der befristeten Anstellung beträgt für wissenschaftliche Mitarbeitende mit gleichartiger Funktion wie Assistentinnen und Assistenten oder Oberassistentinnen und Oberassistenten sechs Jahre, für wissenschaftliche Mitarbeitende in Lehr- und Forschungsprojekten neun Jahre.
 
-verhältnisses kann nur von der Schulleitung auf Antrag der Departementsleitung
-beschlossen werden.
-3 Als
+###### Art. 15 Aufgaben
 
-Senior Scientist II können Personen eingestuft werden, die zusätzlich zur
-Qualifikation nach Absatz 1:
-a.
+Die befristet angestellten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter nehmen Aufgaben in der Lehre, in der Forschung und bei allgemeinen Dienstleistungen wahr.
 
-international anerkannt sind und gemäss internationalem Massstab für eine
-Professur in Frage kommen; und
+# 4. Abschnitt: Unbefristet angestellte leitende wissenschaftliche Mitarbeiterinnen <br>und Mitarbeiter
 
-b.
+###### Art. 16 Positionen
 
-Titularprofessorin oder Titularprofessor der ETH Zürich sind.
+<sup>1</sup> Die unbefristete Anstellung als wissenschaftliche Mitarbeiterin oder wissenschaftlicher Mitarbeiter dient dem weiteren Verfolgen der akademischen Laufbahn.
 
-4 Für die Einstufung als Senior Scientist II ist die Schulleitung auf Antrag der Depar-
+<sup>2</sup>
 
-tementsleitung zuständig.
-Art. 18
+Es bestehen folgende Positionen:
 
-Lohn
+- a. leitende wissenschaftliche Mitarbeitende oder leitender wissenschaftlicher Mitarbeitender I;
+- b. leitende wissenschaftliche Mitarbeitende oder leitender wissenschaftlicher Mitarbeitender II;
+- c. Senior Scientist I;
+- d. Senior Scientist II.
 
-Für die Lohnfestsetzung und die Lohnentwicklung sind die Artikel 26–28 PVO-ETH
-anwendbar.
-Art. 19
+###### Art. 17 Anstellungsvoraussetzungen
 
-Aufgaben
+<sup>1</sup> Unbefristet angestellt werden können Wissenschafterinnen und Wissenschafter mit anerkannter akademischer Qualifikation für Aufgaben in Lehre, Forschung und Dienstleistungen.
 
-1 Leitende wissenschaftliche Mitarbeitende wirken im Unterricht, bei der Ausfüh-
+<sup>2</sup> Die Umwandlung in eine unbefristete Anstellung während der Dauer des Arbeitsverhältnisses kann nur von der Schulleitung auf Antrag der Departementsleitung beschlossen werden.
 
-rung von Forschungsarbeiten und bei der Betreuung von Studierenden mit und
-leisten administrative oder technische Unterstützung.
-2 Senior Scientists I und II leiten ein Lehr- oder ein Forschungsgebiet oder eine
+<sup>3</sup>
 
-Forschungsgruppe.
+Als Senior Scientist II können Personen eingestuft werden, die zusätzlich zur Qualifikation nach Absatz 1:
 
-5. Abschnitt: Schlussbestimmungen
-Art. 20
+- a. international anerkannt sind und gemäss internationalem Massstab für eine Professur in Frage kommen; und
+- b. Titularprofessorin oder Titularprofessor der ETH Zürich sind.
 
-Aufhebung anderer Erlasse
+<sup>4</sup> Für die Einstufung als Senior Scientist II ist die Schulleitung auf Antrag der Departementsleitung zuständig.
 
-Die Verordnung vom 12. Dezember 20056 über das wissenschaftliche Personal der
-Eidgenössischen Technischen Hochschule Zürich wird aufgehoben.
-Art. 21
+###### Art. 18 Lohn
 
-Inkrafttreten
+Für die Lohnfestsetzung und die Lohnentwicklung sind die Artikel 26–28 PVO-ETH anwendbar.
+
+###### Art. 19 Aufgaben
+
+<sup>1</sup> Leitende wissenschaftliche Mitarbeitende wirken im Unterricht, bei der Ausführung von Forschungsarbeiten und bei der Betreuung von Studierenden mit und leisten administrative oder technische Unterstützung.
+
+<sup>2</sup> Senior Scientists I und II leiten ein Lehr- oder ein Forschungsgebiet oder eine Forschungsgruppe.
+
+# 5. Abschnitt: Schlussbestimmungen
+
+###### Art. 20 Aufhebung anderer Erlasse
+
+Die Verordnung vom 12. Dezember 2005[^6] über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich wird aufgehoben.
+
+###### Art. 21 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
-6
-
-6
-
-[AS 2006 3375, 2008 4297, 2014 161]
-
-172.220.113.11
-
-Wissenschaftliches Personal der ETH Zürich. V der Schulleitung
-
 Anhang 1
+
 (Art. 2 Abs. 1)
 
-Funktionsbezeichnungen
-1 Befristete Anstellung
-Akademische Funktion
+# Funktionsbezeichnungen
 
-Projektfunktion
+## 1 Befristete Anstellung
 
-Code
+| Akademische Funktion | Projektfunktion | Code | Funktionsstufe |
+|---|---|---|---|
+| Doktorand/in | Wissenschaftliche Assistenz I | 1011 | 06 |
+| Postdoktorand/in | Wissenschaftliche Assistenz II | 1022 | 08 |
+| Oberassistent/in I | Wissenschaftliche Mitarbeitende I | 1023 | 09 |
+| Oberassistent/in II | Wissenschaftliche Mitarbeitende II | 1024 | 10 |
 
-Funktionsstufe
+## 2 Unbefristete Anstellung
 
-Doktorand/in
-Postdoktorand/in
-Oberassistent/in I
-Oberassistent/in II
-
-Wissenschaftliche Assistenz I
-Wissenschaftliche Assistenz II
-Wissenschaftliche Mitarbeitende I
-Wissenschaftliche Mitarbeitende II
-
-1011
-1022
-1023
-1024
-
-06
-08
-09
-10
-
-Funktion
-
-Code
-
-Funktionsstufe
-
-Leitende/r wiss. Mitarbeitende/r I
-Leitende/r wiss. Mitarbeitende/r II
-Senior Scientist I
-Senior Scientist II
-
-1031
-1032
-1033
-1034
-
-10
-11
-12
-13
-
-2 Unbefristete Anstellung
-
-7
-
-172.220.113.11
-
-Bundesrat und Bundesverwaltung
+| Funktion | Code | Funktionsstufe |
+|---|---|---|
+| Leitende/r wiss. Mitarbeitende/r I | 1031 | 10 |
+| Leitende/r wiss. Mitarbeitende/r II | 1032 | 11 |
+| Senior Scientist I | 1033 | 12 |
+| Senior Scientist II | 1034 | 13 |
 
 Anhang 2
+
 (Art. 8 Abs. 1 Bst. a)
 
-Lohnansätze für Doktorandinnen und Doktoranden
-Ansätze
-Jahr
+# Lohnansätze für Doktorandinnen und Doktoranden
 
-Ansatz
+## Ansätze
 
-Lohn (Fr.)
+| Jahr | Ansatz | Lohn (Fr.) |
+|---|---|---|
+| 1. Jahr | Standard | 47 040 |
+|  | 2 | 52 855 |
+|  | 3 | 58 670 |
+|  | 4 | 64 485 |
+|  | 5 | 70 300 |
+| 2. Jahr | Standard | 48 540 |
+|  | 2 | 55 230 |
+|  | 3 | 61 920 |
+|  | 4 | 68 610 |
+|  | 5 | 75 300 |
+| 3. Jahr | Standard | 50 040 |
+|  | 2 | 57 610 |
+|  | 3 | 65 180 |
+|  | 4 | 72 750 |
+|  | 5 | 80 320 |
 
-1. Jahr
+A
 
-Standard
-2
-3
-4
-5
+n
 
-47 040
-52 855
-58 670
-64 485
-70 300
+hang 3
 
-2. Jahr
-
-Standard
-2
-3
-4
-5
-
-48 540
-55 230
-61 920
-68 610
-75 300
-
-3. Jahr
-
-Standard
-2
-3
-4
-5
-
-50 040
-57 610
-65 180
-72 750
-80 320
-
-8
-
-Wissenschaftliches Personal der ETH Zürich. V der Schulleitung
-
-172.220.113.11
-
-Anhang 37
 (Art. 8 Abs. 1 Bst. b und 13 Bst. a)
 
-Lohnansätze für wissenschaftliche Assistenz I und II und
-Postdoktorandinnen und Postdoktoranden
-Lohnansätze
+# Lohnansätze für wissenschaftliche Assistenz I und II und Postdoktorandinnen und Postdoktoranden
 
-Wiss. Assistenz I
-Wiss. Assistenz II
-Postdoktorand/in
+## Lohnansätze
 
-7
+|  | 1. Jahr (Fr.) | 2. Jahr (Fr.) | 3. Jahr (Fr.) |
+|---|---|---|---|
+| Wiss. Assistenz I | 70 300 | 75 300 | 80 320 |
+| Wiss. Assistenz II | 86 800 | 91 150 | 95 600 |
+| Postdoktorand/in | 86 800 | 91 150 | 95 600 |
 
-1. Jahr (Fr.)
-
-2. Jahr (Fr.)
-
-3. Jahr (Fr.)
-
-70 300
-86 300
-86 300
-
-75 300
-90 600
-90 600
-
-80 320
-95 000
-95 000
-
-Bereinigt gemäss Berichtigung vom 23. Dez. 2014 (AS 2014 4715).
-
-9
-
-172.220.113.11
-
-10
-
-Bundesrat und Bundesverwaltung
+[^1]: SR 172.220.113
+[^2]: RSETHZ 245
+[^3]: SR 414.133.1
+[^4]: SR 414.110
+[^5]: SR 414.110
+[^6]: [AS 2006 3375, 2008 4297, 2014 161]
