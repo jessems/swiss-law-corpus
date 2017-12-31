@@ -4,27 +4,25 @@ sr: "412.101.220.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/42"
 title: "Ordonnance du SEFRI du 6 décembre 2005 sur la formation professionnelle initiale de praticienne en pneumatiques/praticien en pneumatiques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/42/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-42-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/42/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-42-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.25
 
-Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale<br>Praticienne en pneumatiques/Praticien en pneumatiques
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale de praticienne en pneumatiques/praticien en pneumatiques[^1]*
 
-du 6 décembre 2005 (Etat le 1<sup>er</sup> janvier 2013)
+du 6 décembre 2005 (État le 1<sup>er</sup> janvier 2018)
 
-| 46320 | Praticienne en pneumatiques/Praticien en pneumatiques |
+| 46320 | Praticienne en pneumatiques/Praticien en pneumatiques Reifenpraktikerin/Reifenpraktiker Addetta del pneumatico/Addetto del pneumatico |
 |---|---|
-|  | Reifenpraktikerin/Reifenpraktiker |
-|  | Addetta del pneumatico/Addetto del pneumatico |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],<br>vu l’art. 50 de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail <br>(OLT 1)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -36,11 +34,11 @@ arrête:
 
 Les praticiens en pneumatiques se distinguent notamment par les activités et les comportements suivants:
 
-- a. Ils maîtrisent le montage, le démontage et l’équilibrage des roues et des pneus ainsi que les techniques de réparation de pneus.
-- b. Ils effectuent dans les règles de l’art les travaux de base en matière de service des véhicules.
-- c. Ils connaissent les tâches générales propres à leur entreprise.
-- d. Durant leurs travaux sur les pneus et les roues, ils veillent à la sécurité au travail, à la protection de la santé et à la protection de l’environnement.
-- e. Ils planifient leur travail de manière ciblée, travaillent proprement et avec sûreté et se comportent de manière à offrir de bonnes prestations aux clients et aux collaborateurs de leur entreprise.
+- a. ils maîtrisent le montage, le démontage et l’équilibrage des roues et des pneus ainsi que les techniques de réparation de pneu;
+- b. ils effectuent dans les règles de l’art les travaux de base en matière de service des véhicules;
+- c. ils connaissent les tâches générales propres à leur entreprise;
+- d. durant leurs travaux sur les pneus et les roues, ils veillent à la sécurité au travail, à la protection de la santé et à la protection de l’environnement;
+- e. ils planifient leur travail de manière ciblée, travaillent proprement et avec sûreté et se comportent de manière à offrir de bonnes prestations aux clients et aux collaborateurs de leur entreprise.
 
 ###### Art. 2 Durée et début
 
@@ -93,17 +91,19 @@ Les compétences sociales et personnelles concernent les domaines suivants:
 - f. civilité;
 - g. résistance physique et psychique.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation donnent aux personnes en formation des directives et des recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et ils les leur expliquent.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
-<sup>2</sup> Ces directives et recommandations sont dispensées dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Le programme de formation défini à l’art. 4 comprend des activités qui, selon l’art. 47, let. a, OLT 1, sont interdites aux jeunes gens. Toutefois, en vertu de l’art. 50, al. 1, de cette même ordonnance, l’exercice de ces activités est autorisé dans le cadre de la formation professionnelle.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés au risque élevé d’accidents que doivent refléter les objectifs évaluateurs en matière de sécurité au travail et de protection de la santé (par ex. mesures de protection à prendre).
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -259,7 +259,7 @@ Pour les personnes qui ont suivi la formation préalable hors du cadre de la for
 
 <sup>3</sup> Le bulletin de notes mentionne la note globale et les notes de chaque domaine de qualification.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation des praticiens en pneumatiques
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation des praticiens en pneumatiques
 
 ###### Art. 22
 
@@ -273,7 +273,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^5]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^7]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -294,8 +294,10 @@ Les autorités cantonales compétentes décident de la reconnaissance de l’éq
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2008.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.101
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.111
-[^5]: RS 172.31
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 17 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 17 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 172.31

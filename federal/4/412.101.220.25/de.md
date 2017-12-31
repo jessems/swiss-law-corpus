@@ -4,27 +4,27 @@ sr: "412.101.220.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/42"
 title: "Verordnung des SBFI vom 6. Dezember 2005 über die berufliche Grundbildung Reifenpraktikerin/Reifenpraktiker"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/42/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2006-42-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/42/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2006-42-20180101-de-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.25
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Reifenpraktikerin/Reifenpraktiker
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Reifenpraktikerin/Reifenpraktiker
 
-vom 6. Dezember 2005 (Stand am 1. Januar 2013)
+vom 6. Dezember 2005 (Stand am 1. Januar 2018)
 
 | 46320 | Reifenpraktikerin/Reifenpraktiker |
 |---|---|
 |  | Praticienne en pneumatiques/Praticien en pneumatiques |
 |  | Addetta del pneumatico/Addetto del pneumatico |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),<br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG),<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 50 der Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz[^4] <sup><br></sup>(ArGV 1),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -95,15 +95,17 @@ Die Sozial- und Selbstkompetenz umfasst:
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Im Ausbildungsprogramm nach Art. 4 sind Tätigkeiten enthalten, die nach Art. 47 a ArGV 1 für Jugendliche als verboten gelten. Die Ausübung dieser Tätigkeiten im Rahmen der beruflichen Ausbildung wird hiermit gestützt auf Art. 50 Abs. 1 ArGV 1 bewilligt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-Voraussetzung für diese Ausnahme ist eine, der erhöhten Unfallgefahr angepasste, verstärkte Ausbildung, Anleitung und Überwachung, welche sich in den Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz (z.B. zu treffende Schutzmassnahmen) niederschlagen soll.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -273,7 +275,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Reifenpr
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^5]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^6]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -294,8 +296,9 @@ Die Kommission hat folgende Aufgaben:
 
 <sup>2</sup> Die Bestimmungen über das Qualifikationsverfahren, die Ausweise und die Titel (Art. 16–21) treten am 1. Januar 2008 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.111
-[^5]: SR 172.31
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 17 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 17 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 172.31
