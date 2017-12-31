@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.1"
 title: "Kantonales Geoinformationsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/133902/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23909"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gelten auch für die Geobasisdaten des Bundesrechts, sofern das Bundesrecht oder
 und Art. 2 der Verordnung vom 21. Mai 2008 über Geoinformation9
 gelten sinngemäss.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 1
 
@@ -88,8 +88,7 @@ Zugangsberechtigung
 Daten die Zugangsberechtigung. Unter den andern Geodaten des
 Kantons bezeichnet er jene, die mittels Download- oder Darstellungsdienst öffentlich zugänglich sind.
 2 Für die Geobasisdaten des kommunalen Rechts und die andern
-Geodaten der Gemeinde trifft der Gemeinderat die entsprechenden
-Festlegungen.
+Geodaten der Gemeinde trifft der Gemeindevorstand11 die entsprechenden Festlegungen.
 
 2
 
@@ -130,7 +129,7 @@ Geodienste.
 5 Die Gemeinden können Geodienste von kommunalem Interesse
 anbieten.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 3
 
@@ -166,6 +165,7 @@ Nutzung angemessenen Beitrag an die Kosten der Infrastruktur
 und der Datenverwaltung sowie an die Investitions- und Nachführungskosten.
 3 Die Grenzkosten umfassen die festen und variablen Bereitstellungskosten sowie die Transportkosten.
 4 Der Regierungsrat regelt die Einzelheiten.
+
 D. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 § 15. 1 Der Regierungsrat regelt die Organisation des Katasters
 der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 16
@@ -216,7 +216,7 @@ führung an.
 2 Sie schliesst Programmvereinbarungen mit dem Bund ab.
 3 Sie genehmigt die amtliche Vermessung.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 5
 
@@ -291,7 +291,7 @@ anordnen. Die Gemeinde ist vorgängig zu ermahnen und anzuhören.
 Gesetz, das die Zuständigkeit und Interessen der Gemeinden betrifft, der Gemeinden
 stellt der Kanton deren Mitwirkung auf geeignete Weise sicher.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 7
 
@@ -385,8 +385,9 @@ Inkrafttreten: 1. November 2012 (ABl 2012-07-06).
 8 SR 510.62.
 9 SR 510.620.
 10 Text siehe OS 67, 330.
+11 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 2
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 9
