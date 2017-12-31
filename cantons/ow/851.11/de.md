@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2015-04-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/1128/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/1263/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Krankenversicherungsgesetz
 
-vom 28.01.1999 (Stand 01.04.2015)
+vom 28.01.1999 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -32,7 +32,7 @@ beschliesst:
 - c. \* über die Mitwirkung des Kantons an der Institution der Versicherer zur Förderung der Gesundheit und zur Verhütung von Krankheiten entscheidet (Art. 19 Abs. 2 KVG),
 - d. \* bei Bedarf eine Liste säumiger Prämienzahlerinnen und Prämienzahler (Art. 64a Abs. 7 KVG) einführt.
 
-<sup>2</sup> Er bestimmt die für die Prämienverbilligung in der Krankenversicherung zuständige kantonale Amtsstelle. \*
+<sup>2</sup> Er bestimmt die für die Prämienverbilligung in ​der Krankenversicherung und für die ​Koordination gemäss Art. 64a KVG zuständigen kantonalen Amtsstellen. \*
 
 ###### Art. 2 b. Zuständiges Departement
 
@@ -52,7 +52,7 @@ beschliesst:
 - b. die Festlegung der Ansprüche im Einzelfall;
 - c. der Erlass der Verfügungen und die Mitwirkung im Rechtsmittelverfahren;
 - d. \* die Rückforderung unrechtmässig ausbezahlter Prämienbeiträge mittels Verfügung,
-- e. \* die Koordination zwischen Versicherern, Kanton, Gemeinden und Ausgleichskassen gemäss Art. 64a und 65 KVG.
+- e. \* die Koordination zwischen Versicherern, Kanton, Gemeinden und Ausgleichskassen gemäss Art. 65 KVG.
 
 ###### Art. 4 Aufgaben der Einwohnergemeinden
 
@@ -65,9 +65,11 @@ beschliesst:
 - c. \* die Mitwirkung bei der Überprüfung der wirtschaftlichen Leistungsfähigkeit der Antragsteller im Einzelfall;
 - d. die Mitwirkung bei der Information der Bevölkerung über die Möglichkeit der Prämienverbilligung in der Krankenversicherung zusammen mit der zuständigen kantonalen Stelle.
 
-<sup>3</sup> Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und Kostenanteile der obligatorischen Krankenpflegeversicherung. Zuständig ist jene Gemeinde, in der die versicherte Person ihren zivilrechtlichen Wohnsitz hat. \*
+<sup>3</sup> Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und Kostenanteile der obligatorischen Krankenpflegeversicherung. Zuständig ist jene Gemeinde, in der die Schuldnerin oder der Schuldner den zivilrechtlichen Wohnsitz hat. \*
 
 <sup>4</sup> Hat eine Gemeinde die uneinbringlichen Kosten gemäss Absatz 3 übernommen und erstattet der Versicherer dem Kanton nachträglich einen Teil zurück, so ist der Betrag der betroffenen Gemeinde weiterzuleiten. \*
+
+<sup>5</sup> Die Gemeinden haben innert 60 Tagen ab Anhebung der Betreibung die Möglichkeit, das Betreibungsverfahren zu stoppen und die Forderung zu 100 Prozent zu übernehmen. Die entsprechende Meldung muss erfolgen, bevor das Fortsetzungsbegehren gestellt wird. \*
 
 # 2. Prämienverbilligung
 
@@ -239,6 +241,20 @@ beschliesst:
 
 # 3. Schluss- und Übergangsbestimmungen
 
+###### Art. 17a \* Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug von Art. 64a KVG notwendigen Ausführungsbestimmungen. Er regelt darin insbesondere:
+
+- a. das Verfahren und die Meldeprozesse;
+- b. den elektronischen Datenaustausch und den Datenschutz;
+- c. die Koordination, Verschlüsselung und Nachvollziehbarkeit der Meldungen zwischen Versicherern, Kanton und Gemeinden;
+- d. den Beizug Dritter für die technische Umsetzung der Meldungen;
+- e. die Grundsätze der Übernahme uneinbringlicher Prämien- und Kostenanteile der obligatorischen Krankenpflegeversicherung durch die Gemeinden;
+- f. die Amts- und Rechtshilfe durch die Behörden und Amtsstellen des Kantons und der Gemeinden sowie der Ausgleichskassen;
+- g. die unentgeltliche Auskunftserteilung durch die Versicherer.
+
+<sup>2</sup> Das Finanzdepartement kann Weisungen und Richtlinien über den Vollzug von Art. 64a KVG erlassen.
+
 ###### Art. 18 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung werden aufgehoben:
@@ -265,7 +281,8 @@ geändert durch
 - Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011 (OGS 2011, 10 und 17),
 - Nachtrag zum Steuergesetz vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 86 und 59),
 - Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32),
-- Nachtrag vom 12. März 2015, Bericht und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzung vom 12. März 2015 (23.15.02), in Kraft seit 1. April 2015 (OGS 2015, 10)
+- Nachtrag vom 12. März 2015, Bericht und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzung vom 12. März 2015 (23.15.02), in Kraft seit 1. April 2015 (OGS 2015, 10),
+- Nachtrag vom 6. Dezember 2017 (OGS 2017, 64), Botschaft und Vorlage des Regierungsrats vom 17. Oktober 2017, Sitzung des Kantonsrats vom 6. Dezember 2017 (23.17.05), in Kraft seit 1. Januar 2018
 
 Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
@@ -359,6 +376,11 @@ OGS 1999, 65
 | 12.03.2015 | 01.04.2015 | Art. 14 Abs. 1 | geändert | OGS 2015, 10 |
 | 12.03.2015 | 01.04.2015 | Art. 16 Abs. 6 | eingefügt | OGS 2015, 10 |
 | 12.03.2015 | 01.04.2015 | Art. 17 Abs. 1 | geändert | OGS 2015, 10 |
+| 06.12.2017 | 01.01.2018 | Art. 1 Abs. 2 | geändert | OGS 2017, 64 |
+| 06.12.2017 | 01.01.2018 | Art. 3 Abs. 1, e. | geändert | OGS 2017, 64 |
+| 06.12.2017 | 01.01.2018 | Art. 4 Abs. 3 | geändert | OGS 2017, 64 |
+| 06.12.2017 | 01.01.2018 | Art. 4 Abs. 5 | eingefügt | OGS 2017, 64 |
+| 06.12.2017 | 01.01.2018 | Art. 17a | eingefügt | OGS 2017, 64 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -368,13 +390,17 @@ OGS 1999, 65
 | Art. 1 Abs. 1, c. | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 1 Abs. 1, d. | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 1 Abs. 2 | 16.12.1999 | 01.01.2000 | geändert | OGS 1999, 125 |
+| Art. 1 Abs. 2 | 06.12.2017 | 01.01.2018 | geändert | OGS 2017, 64 |
 | Art. 3 Abs. 1, d. | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 3 Abs. 1, e. | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 3 Abs. 1, e. | 06.12.2017 | 01.01.2018 | geändert | OGS 2017, 64 |
 | Art. 4 Abs. 2, b. | 02.12.2005 | 01.01.2007 | aufgehoben | OGS 2005, 85 |
 | Art. 4 Abs. 2, c. | 02.12.2005 | 01.01.2007 | geändert | OGS 2005, 85 |
 | Art. 4 Abs. 3 | 02.12.2005 | 01.01.2006 | eingefügt | OGS 2005, 85 |
 | Art. 4 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
+| Art. 4 Abs. 3 | 06.12.2017 | 01.01.2018 | geändert | OGS 2017, 64 |
 | Art. 4 Abs. 4 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 4 Abs. 5 | 06.12.2017 | 01.01.2018 | eingefügt | OGS 2017, 64 |
 | Titel 2.1. | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 5 | 16.12.1999 | 01.01.2000 | aufgehoben | OGS 1999, 125 |
 | Art. 5 | 25.04.2013 | 01.01.2014 | Titel geändert | OGS 2013, 27 |
@@ -448,6 +474,7 @@ OGS 1999, 65
 | Art. 16 Abs. 5 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 16 Abs. 6 | 12.03.2015 | 01.04.2015 | eingefügt | OGS 2015, 10 |
 | Art. 17 Abs. 1 | 12.03.2015 | 01.04.2015 | geändert | OGS 2015, 10 |
+| Art. 17a | 06.12.2017 | 01.01.2018 | eingefügt | OGS 2017, 64 |
 
 [^1]: GDB 851.1
 [^2]: SR 832.10
