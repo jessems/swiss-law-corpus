@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.860"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.860/versions/3309/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.860/versions/4318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Bundesgesetz über internationale Kindesen
 
 (VO HAKES)
 
-Vom 26. Januar 2010 (Stand 1. Januar 2010)
+Vom 26. Januar 2010 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>3</sup> In verwickelten Fällen können die Gebühren bis zu 100% erhöht werden. Ehepaare haften solidarisch. In Härtefällen können die Gebühren reduziert oder erlassen werden.
 
-<sup>4</sup> Die Gebühren für das obere Gericht bemessen sich nach der Verordnung über die Gerichtsgebühren vom 4. März 1975[^2].
+<sup>4</sup> Die Gebühren für das obere Gericht bemessen sich nach dem Reglement über die Gerichtsgebühren (Gerichtsgebührenreglement, GGR) vom 11. September 2017[^2]. \*
 
 # V. Übergangsbestimmungen
 
@@ -98,12 +98,14 @@ KB 30.01.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.01.2010 | 01.01.2010 | Erlass | Erstfassung | KB 30.01.2010 |
+| 11.09.2017 | 01.01.2018 | § 7 Abs. 4 | geändert | KB 16.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.01.2010 | 01.01.2010 | Erstfassung | KB 30.01.2010 |
+| § 7 Abs. 4 | 11.09.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 
 [^1]: SG 212.850.
 [^2]: SG 154.810.
