@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.21"
 title: "Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen"
 lang: "de"
-version: "2013-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.21/versions/2072/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.21/versions/2091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3193"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen \*
 
-Vom 15.02.1972 (Stand 01.03.2013)
+Vom 15.02.1972 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 20 Absatz 2 des Organisationsgesetzes vom 28. April 1958 und § 1 Absatz 3 der dazugehörenden Vollziehungsverordnung vom 28. August 1967,
+gestützt auf § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -96,13 +96,13 @@ beschliesst:
 
 # 2 Zuständigkeitsordnung für Liefer- und Werkverträge
 
-###### § 12 [^1]
+###### § 12 [^2]
 
-###### § 13 [^2]
+###### § 13 [^3]
 
 # 3 Schlussbestimmungen
 
-###### § 14 [^3]
+###### § 14 [^4]
 
 ###### § 15
 
@@ -120,6 +120,7 @@ GS 24.689
 | 26.11.1996 | 01.01.1997 | § 10 | aufgehoben | GS 32.682 |
 | 15.01.2013 | 01.03.2013 | § 1 Abs. 1, Bst. a. | geändert | wg. GS 38.12 |
 | 15.01.2013 | 01.03.2013 | § 4 Abs. 1, Bst. a. | geändert | wg. GS 38.12 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -127,11 +128,13 @@ GS 24.689
 |---|---|---|---|---|
 | Erlass | 15.02.1972 | 01.03.1972 | Erstfassung | GS 24.689 |
 | Erlasstitel | 26.11.1996 | 01.01.1997 | geändert | GS 32.682 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 1 Abs. 1, Bst. a. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 1 Abs. 3 | 26.11.1996 | 01.01.1997 | geändert | GS 32.682 |
 | § 4 Abs. 1, Bst. a. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 10 | 26.11.1996 | 01.01.1997 | aufgehoben | GS 32.682 |
 
-[^1]: Absätze 1, 2 und 4 aufgehoben am 26. November 1996 (GS 32.682), mit Wirkung ab 1. Januar 1997; Absatz 3 aufgehoben am 20. Dezember 1988 (GS 29.800), mit Wirkung ab 1. Januar 1989.
-[^2]: Absatz 2 aufgehoben am 26. November 1996 (GS 32.682), mit Wirkung ab 1. Januar 1997; Absatz 1 aufgehoben am 20. Dezember 1988 (GS 29.800), mit Wirkung ab 1. Januar 1989.
-[^3]: Absatz 1 aufgehoben am 26. November 1996 (GS 32.682), mit Wirkung ab 1. Januar 1997; Absatz 2 aufgehoben am 8. Februar 1994 (GS 31.583), mit Wirkung ab 1. März 1994.
+[^1]: GS 2017.083, SGS 140
+[^2]: Absätze 1, 2 und 4 aufgehoben am 26. November 1996 (GS 32.682), mit Wirkung ab 1. Januar 1997; Absatz 3 aufgehoben am 20. Dezember 1988 (GS 29.800), mit Wirkung ab 1. Januar 1989.
+[^3]: Absatz 2 aufgehoben am 26. November 1996 (GS 32.682), mit Wirkung ab 1. Januar 1997; Absatz 1 aufgehoben am 20. Dezember 1988 (GS 29.800), mit Wirkung ab 1. Januar 1989.
+[^4]: Absatz 1 aufgehoben am 26. November 1996 (GS 32.682), mit Wirkung ab 1. Januar 1997; Absatz 2 aufgehoben am 8. Februar 1994 (GS 31.583), mit Wirkung ab 1. März 1994.
