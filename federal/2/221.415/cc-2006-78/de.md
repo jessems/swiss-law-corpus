@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Verordnung vom 15. Februar 2006 über das Schweizerische Handelsamtsblatt (Verordnung SHAB, VSHAB)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 221.415
 
 (Verordnung SHAB)
-vom 15. Februar 2006 (Stand am 1. Januar 2017)
+vom 15. Februar 2006 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 931 Absätze 2bis und 3 des Obligationenrechts (OR)1,
@@ -106,14 +106,12 @@ licht werden.
 Art. 5
 Das SHAB wird vom Staatssekretariat für Wirtschaft (SECO) herausgegeben.
 
-4. Abschnitt: Erscheinungsweise und massgebende Fassung
+4. Abschnitt: Erscheinungsweise und Veröffentlichung4
 Art. 6
 
 Erscheinungsrhythmus
 
-1 Das SHAB erscheint Montag bis Freitag und trägt das Datum der elektronischen
-
-Veröffentlichung.4
+1 Das SHAB erscheint Montag bis Freitag und trägt das Datum der Veröffentlichung.5
 2 Das SHAB erscheint nicht an allgemeinen Feiertagen. Als Feiertage gelten Neujahr,
 
 Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Bundesfeiertag,
@@ -134,33 +132,34 @@ den.
 
 3
 4
+5
 
 2
 
 Aufgehoben durch Ziff. I der V vom 12. Aug. 2015, mit Wirkung seit 1. Sept. 2015
 (AS 2015 2745).
-Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7319).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7319).
 
 Verordnung SHAB
 
-Art. 8
+Art. 86
 
 221.415
 
-Form und Zeitpunkt der Veröffentlichung
+Form der Veröffentlichung
 
-1 Das SHAB wird in elektronischer und gedruckter Form veröffentlicht. Die elektro-
-
-nische Veröffentlichung erfolgt vor der gedruckten Publikation.5
+1 Das SHAB erscheint in elektronischer Form.
 2 Die SHAB-Daten werden vom Herausgeber mit einer elektronischen Signatur oder
 
 einem elektronischen Siegel nach Artikel 2 Buchstabe c, d oder e des Bundesgesetzes
-vom 18. März 20166 über die elektronische Signatur (ZertES) versehen.7
-Art. 9
+vom 18. März 20167 über die elektronische Signatur (ZertES) versehen.
+Art. 98
 
-Massgebende Fassung
+Einsichtnahme
 
-Die elektronische Fassung ist massgebend.
+Das SHAB kann bei den Stellen gemäss Artikel 18 des Publikationsgesetzes vom 18.
+Juni 20049 eingesehen werden.
 
 5. Abschnitt:
 Zustellung von Meldungen zur Veröffentlichung im SHAB
@@ -173,7 +172,7 @@ elektronisch zugestellt. Das SECO stellt dazu interaktive Formulare bereit.
 anliefern, direkte Schnittstellen zwischen den Systemen einrichten.
 3 Meldungen können in anderer elektronischer Form zugestellt werden, falls kein
 
-interaktives Formular und keine direkte Schnittstelle zur Verfügung stehen.8
+interaktives Formular und keine direkte Schnittstelle zur Verfügung stehen.10
 
 6. Abschnitt: Formen der elektronischen Veröffentlichung
 Art. 11
@@ -189,19 +188,20 @@ zeitraum. Meldungen über Privatkonkurse sind maximal während einem Jahr zugän
 Einzelmeldungen ermöglichen.
 4 Meldungen, die nicht mehr im Online-Archiv zugänglich sind, können bei der
 
-Schweizerischen Nationalbibliothek9 eingesehen werden.10
+Schweizerischen Nationalbibliothek11 eingesehen werden.12
 
-5
 6
 7
 8
 9
 10
+11
+12
 
-Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7319).
 SR 943.03
-Fassung gemäss Anhang Ziff. II 5 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7319).
+SR 170.512
 Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
 http://e-helvetica.nb.admin.ch
 Eingefügt durch Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
@@ -221,7 +221,7 @@ strukturierter Form an.
 2 Es ermöglicht eine Auswahl der zu abonnierenden Rubriken, des Intervalls der
 
 Zustellung und des Formats der Daten.
-3 …11
+3 …13
 
 Art. 13
 
@@ -230,7 +230,7 @@ Auflagen für die Verwertung von Daten
 1 Für die Verwertung der Daten nach Artikel 12 in elektronischer Form gelten die
 
 folgenden Auflagen:
-a.12 …
+a.14 …
 b.
 
 Die Daten dürfen inhaltlich nicht verändert werden.
@@ -246,31 +246,24 @@ ebenfalls zu veröffentlichen.
 
 2 Für die Verwertung von Daten, die nicht mit einer elektronischen Signatur oder
 
-einem elektronischen Siegel nach Artikel 2 Buchstabe c, d oder e ZertES13 versehen
-sind, gelten zusätzlich folgende Auflagen:14
-a.15 Die Daten sind mit folgendem Hinweis zu versehen: «Dies ist keine amtliche
+einem elektronischen Siegel nach Artikel 2 Buchstabe c, d oder e ZertES15 versehen
+sind, gelten zusätzlich folgende Auflagen:16
+a.17 Die Daten sind mit folgendem Hinweis zu versehen: «Dies ist keine amtliche
 Veröffentlichung. Massgebend sind die vom SECO mit einer elektronischen
 Signatur oder einem elektronischen Siegel versehenen SHAB-Daten.»
 b.
 
-Weder in der Werbung noch auf der Verpackung, dem Datenträger oder dem
-elektronischen Medium darf der Eindruck erweckt werden, es handle sich um
-eine amtliche Veröffentlichung.
-
-7. Abschnitt: Gebühren
-Art. 14
-
-Gebührenpflicht
-
-1 Eine Gebühr hat zu bezahlen, wer:
-
-11
-12
 13
 14
 15
+16
+17
 
 4
+
+Weder in der Werbung noch auf der Verpackung, dem Datenträger oder dem
+elektronischen Medium darf der Eindruck erweckt werden, es handle sich um
+eine amtliche Veröffentlichung.
 
 Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. März 2011
 (AS 2011 529).
@@ -286,18 +279,17 @@ Verordnung SHAB
 
 221.415
 
-a.16 gesetzlich vorgeschriebene Meldungen oder Unternehmensanzeigen zur Bekanntgabe zustellt;
-b.
+7. Abschnitt: Gebühren
+Art. 1418
 
-das SHAB in gedruckter Form abonniert;
+Gebührenpflicht
 
-c.
+1 Eine Gebühr hat zu bezahlen, wer dem SECO gesetzlich vorgeschriebene Mel-
 
-elektronisch aufbereitete Daten im Abonnement bezieht.
+dungen, Unternehmensanzeigen oder Anzeigen und Inserate zur Bekanntgabe zustellt.
+2 Die Verwaltungseinheiten der zentralen Bundesverwaltung bezahlen für Meldungen
+in eigener Sache keine Gebühren.
 
-2 Die Verwaltungseinheiten der zentralen Bundesverwaltung bezahlen keine Gebüh-
-
-ren.
 Art. 15
 
 Gebühren für Veröffentlichungen
@@ -306,26 +298,15 @@ Gebühren für Veröffentlichungen
 2 Soweit diese Verordnung keine besonderen Gebührenregelungen für Veröffentli-
 
 chungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung
-vom 8. September 200417.
-Art. 16
-
-Abonnementsgebühren
-
-1 Die Gebühren für die Abonnements des SHAB in gedruckter oder elektronischer
-
-Form bestimmen sich nach der Verordnung vom 23. November 2005 18 über die
-Gebühren für den Vertrieb von Publikationen des Bundes.
-2 Die
-
-Verwaltungseinheiten der dezentralen Bundesverwaltung, interkantonale
-Organe, Kantone und Gemeinden beziehen Abonnements des SHAB gebührenfrei.
+vom 8. September 200419.
+Art. 1620
 
 8. Abschnitt: Schlussbestimmungen
 Art. 17
 
 Aufhebung des bisherigen Rechts
 
-Die Verordnung vom 7. Juni 193719 über das Schweizerische Handelsamtsblatt wird
+Die Verordnung vom 7. Juni 193721 über das Schweizerische Handelsamtsblatt wird
 aufgehoben.
 Art. 18
 
@@ -333,15 +314,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2006 in Kraft.
 
-16
-17
 18
 19
+20
+21
 
-Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
-(AS 2015 2745).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7319).
 SR 172.041.1
-[AS 2005 5433. AS 2014 4329 Art. 8]. Siehe heute: die Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 7319).
 [BS 2 725; AS 2000 187 Art. 21 Ziff. 2]
 
 5
@@ -350,7 +331,7 @@ SR 172.041.1
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Anhang20
+Anhang22
 (Art. 15)
 
 Gebühren für Veröffentlichungen
@@ -401,7 +382,7 @@ Handelsregistereintragungen
 
 Die Gebühren für die Veröffentlichung von Handelsregistereintragungen im SHAB
 sind in den Handelsregistergebühren gemäss der Verordnung vom 3. Dezember
-195421 über die Gebühren für das Handelsregister enthalten.
+195423 über die Gebühren für das Handelsregister enthalten.
 
 2
 
@@ -410,8 +391,8 @@ Bilanzen nach Artikel 2
 Die Gebühr für die Veröffentlichung von Bilanzen beläuft sich auf 100 Franken pro
 Bilanz und Sprache.
 
-20
-21
+22
+23
 
 6
 
