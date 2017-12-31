@@ -4,299 +4,176 @@ sr: "811.113.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/379"
 title: "Ordonnance du DFI du 1<sup>er</sup> juin 2011 concernant la forme des examens fédéraux des professions médicales universitaires (Ordonnance concernant la forme des examens)"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/379/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-379-20110701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/379/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-379-20180101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance du DFI
-concernant la forme des examens fédéraux
-des professions médicales universitaires
-
 811.113.32
+
+Ordonnance du DFI <br>concernant la forme des examens fédéraux des professions médicales universitaires
 
 (Ordonnance concernant la forme des examens)
-du 1er juin 2011 (Etat le 1er juillet 2011)
+
+du 1<sup>er</sup> juin 2011 (État le 1<sup>er</sup> janvier 2018)
 
 Le Département fédéral de l’intérieur (DFI),
-vu l’art. 4, al. 1, de l’ordonnance du 26 novembre 2008 concernant les examens
-fédéraux des professions médicales universitaires (ordonnance concernant
-les examens LPMéd)1,
+
+vu l’art. 3, al. 2[^1], de l’ordonnance du 26 novembre 2008 concernant les examens fédéraux des professions médicales universitaires (ordonnance concernant les examens LPMéd)[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Principes
 
-Art. 1
+<sup>1</sup> L’examen ainsi que sa correction et son évaluation doivent se dérouler selon une procédure structurée ou uniformisée.
 
-Principes
+<sup>2</sup> Il doit être structuré de façon à comporter un nombre suffisant d’éléments mesurés qui soient aussi indépendants que possible les uns des autres et qui permettent de contrôler les stratégies de solution, les étapes suivies, les prestations fournies et les modes de comportement adoptés.
 
-1 L’examen ainsi que sa correction et son évaluation doivent se dérouler selon une
+###### Art. 2 Contenu et forme
 
-procédure structurée ou uniformisée.
-2 Il doit être structuré de façon à comporter un nombre suffisant d’éléments mesurés
+Les questions, les exercices et les stations doivent être corrects en termes de contenu, de forme et de langue, mais aussi compatibles avec le catalogue des objectifs de formation.
 
-qui soient aussi indépendants que possible les uns des autres et qui permettent de
-contrôler les stratégies de solution, les étapes suivies, les prestations fournies et les
-modes de comportement adoptés.
-Art. 2
+###### Art. 3[^3]
 
-Contenu et forme
+###### Art. 4 Langue d’examen
 
-Les questions, les exercices et les stations doivent être corrects en termes de
-contenu, de forme et de langue, mais aussi compatibles avec le catalogue des objectifs de formation.
-Art. 3
+<sup>1</sup> …[^4]
 
-Site d’examen
+<sup>2</sup> Si les différents sites d’examen utilisent les mêmes questionnaires pour des examens écrits de type questionnaire à choix multiples (QCM) ou questionnaire à réponses courtes (QRC), les candidats peuvent demander, avant l’examen, que le questionnaire rédigé dans l’autre langue leur soit remis.
 
-Chaque candidat doit passer l’examen fédéral là où il a achevé ses études.
-Art. 4
+###### Art. 5 Durée des examens
 
-Langue d’examen
+<sup>1</sup>
 
-1 Selon le site d’examen, la langue d’examen est le français ou l’allemand.
-2 Si les différents sites d’examen utilisent les mêmes questionnaires pour des examens écrits de type questionnaire à choix multiples (QCM) ou questionnaire à
-réponses courtes (QRC), les candidats peuvent demander, avant l’examen, que le
-questionnaire rédigé dans l’autre langue leur soit remis.
+La durée des examens est fixée de la manière suivante:
 
-RO 2011 2917
-1
-RS 811.113.3
+- a. pour les examens écrits de type QCM et QRC, chaque épreuve doit être de quatre heures au minimum, et chaque épreuve partielle de quatre heures et demie au maximum;
+- b. pour les examens pratiques, chaque épreuve doit être de deux heures et demie au minimum;
+- c. pour les examens oraux et les examens pratiques structurés, chaque épreuve doit être de deux heures au minimum.
 
-1
+<sup>2</sup> Le temps consacré à transmettre les instructions aux candidats n’est pas compris dans la durée des examens.
 
-811.113.32
-Art. 5
+<sup>3</sup> Pour chaque examen, la section «formation universitaire» de la Commission fédérale des professions médicales (MEBEKO), fixe le contenu des instructions et la durée de chaque examen.
 
-Professions médicales
+###### Art. 6 Utilisation de questionnaires et exercices identiques
 
-Durée des examens
+<sup>1</sup> Si les différents sites d’examen utilisent les mêmes questionnaires ou exercices, ils doivent tous organiser l’examen le même jour et durant le même créneau horaire.
 
-1 La durée des examens est fixée de la manière suivante:
+<sup>2</sup>
 
-a.
+Les examens pour lesquels sont utilisés les mêmes questionnaires et exercices peuvent se dérouler sur plusieurs jours:
 
-pour les examens écrits de type QCM et QRC, chaque épreuve doit être de
-quatre heures au minimum, et chaque épreuve partielle de quatre heures et
-demie au maximum;
+- a. si le nombre de candidats et la forme de l’examen l’exigent, et
+- b. s’il est garanti que ce procédé n’avantage pas les candidats qui passent l’examen plus tard, au cours de la même session.
 
-b.
+###### Art. 7[^5] Moyens auxiliaires
 
-pour les examens pratiques, chaque épreuve doit être de deux heures et
-demie au minimum;
+La section «formation universitaire» de la MEBEKO définit dans ses directives sur l’organisation des examens fédéraux les moyens auxiliaires auxquels les candidats ont droit.
 
-c.
+# Chapitre 2 Formes d’examen
 
-pour les examens oraux et les examens pratiques structurés, chaque épreuve
-doit être de deux heures au minimum.
+## Section 1 Examen écrit de type questionnaire à choix multiples (QCM)
 
-2 Le temps consacré à transmettre les instructions aux candidats n’est pas compris
-
-dans la durée des examens.
-3 Pour chaque examen, la section «formation universitaire» de la Commission fédé-
-
-rale des professions médicales (MEBEKO), fixe le contenu des instructions et la
-durée de chaque examen.
-Art. 6
-
-Utilisation de questionnaires et exercices identiques
-
-1 Si les différents sites d’examen utilisent les mêmes questionnaires ou exercices, ils
-
-doivent tous organiser l’examen le même jour et durant le même créneau horaire.
-2 Les examens pour lesquels sont utilisés les mêmes questionnaires et exercices
-
-peuvent se dérouler sur plusieurs jours:
-a.
-
-si le nombre de candidats et la forme de l’examen l’exigent, et
-
-b.
-
-s’il est garanti que ce procédé n’avantage pas les candidats qui passent
-l’examen plus tard, au cours de la même session.
-
-Art. 7
-
-Moyens auxiliaires
-
-Le président de la commission d’examen définit, en accord avec la section «formation universitaire» de la MEBEKO, les moyens auxiliaires auxquels les candidats
-ont droit.
-
-Chapitre 2 Formes d’examen
-Section 1
-Examen écrit de type questionnaire à choix multiples (QCM)
-Art. 8
-
-Types de questions
+###### Art. 8 Types de questions
 
 Seuls les types de questions scientifiquement éprouvés doivent être utilisés.
-Art. 9
 
-Forme
+###### Art. 9 Forme
 
-1 Chaque épreuve doit comporter au moins 120 questions.
-2 Chaque épreuve partielle ne doit pas comporter plus de 150 questions.
+<sup>1</sup> Chaque épreuve doit comporter au moins 120 questions.
 
-2
+<sup>2</sup> Chaque épreuve partielle ne doit pas comporter plus de 150 questions.
 
-Ordonnance concernant la forme des examens
+## Section 2 Examen écrit de type questionnaire à réponses courtes (QRC)
 
-811.113.32
+###### Art. 10 Types de questions
 
-Section 2
-Examen écrit de type questionnaire à réponses courtes (QRC)
-Art. 10
+<sup>1</sup> Les examens écrits de type QRC se composent de questions ouvertes ou d’exercices appelant des réponses ou des solutions succinctes.
 
-Types de questions
+<sup>2</sup> La décomposition des questions et exercices en plusieurs parties est autorisée.
 
-1 Les examens écrits de type QRC se composent de questions ouvertes ou d’exer-
+###### Art. 11 Forme
 
-cices appelant des réponses ou des solutions succinctes.
-2 La décomposition des questions et exercices en plusieurs parties est autorisée.
+L’étendue globale des examens doit être maintenue constante au fil des ans. Le nombre de questions et d’exercices peut varier suivant le temps estimé nécessaire pour répondre.
 
-Art. 11
+## Section 3 Examen pratique structuré
 
-Forme
+###### Art. 12 Définition
 
-L’étendue globale des examens doit être maintenue constante au fil des ans. Le
-nombre de questions et d’exercices peut varier suivant le temps estimé nécessaire
-pour répondre.
+L’examen pratique structuré se compose de différentes stations, organisées sous la forme d’un parcours. Chaque station peut comprendre un ou plusieurs exercices.
 
-Section 3
+###### Art. 13 Types d’exercices
 
-Examen pratique structuré
+<sup>1</sup> Les examens pratiques structurés consistent en des exercices pratiques, à effectuer par exemple sur des patients réels ou standardisés, ou encore sur des mannequins.
 
-Art. 12
+<sup>2</sup> Les examinateurs peuvent exiger un compte rendu écrit ou oral, auquel ils peuvent, le cas échéant, ajouter une interrogation orale.
 
-Définition
+<sup>3</sup> Le recours à des supports média pour présenter les questions et les exercices est autorisé.
 
-L’examen pratique structuré se compose de différentes stations, organisées sous la
-forme d’un parcours. Chaque station peut comprendre un ou plusieurs exercices.
-Art. 13
+###### Art. 14 Forme
 
-Types d’exercices
+<sup>1</sup> Chaque examen pratique structuré se compose d’au moins dix stations. Des temps de pause adaptés doivent être intégrés à chaque examen.
 
-1 Les examens pratiques structurés consistent en des exercices pratiques, à effectuer
+<sup>2</sup> A chaque station, un examinateur évalue la performance, pendant ou après l’examen, sur la base de critères d’évaluation prédéfinis présentés sous la forme d’une liste de contrôle. A chaque station, l’évaluation est faite par un autre examinateur.
 
-par exemple sur des patients réels ou standardisés, ou encore sur des mannequins.
-2 Les examinateurs peuvent exiger un compte rendu écrit ou oral, auquel ils peuvent,
+<sup>3</sup> Pour chaque examen, les commissions d’examen fixent la structure de la liste de contrôle.
 
-le cas échéant, ajouter une interrogation orale.
-3 Le recours à des supports média pour présenter les questions et les exercices est
+## Section 4 Examen pratique
 
-autorisé.
-Art. 14
+###### Art. 15 Types d’exercices
 
-Forme
+Les examens pratiques se composent notamment d’une étude de cas, d’un travail de laboratoire ou de l’analyse d’un dossier concret.
 
-1 Chaque examen pratique structuré se compose d’au moins dix stations. Des temps
+###### Art. 16 Forme
 
-de pause adaptés doivent être intégrés à chaque examen.
-2A
+<sup>1</sup> La structure de l’examen est établie sous la forme d’une liste de contrôle.
 
-chaque station, un examinateur évalue la performance, pendant ou après
-l’examen, sur la base de critères d’évaluation prédéfinis présentés sous la forme
-d’une liste de contrôle. A chaque station, l’évaluation est faite par un autre examinateur.
+<sup>2</sup> Deux examinateurs familiarisés avec l’enseignement présentent l’exercice à effectuer, encadrent le candidat lors de l’examen et l’évaluent.
 
-3 Pour chaque examen, les commissions d’examen fixent la structure de la liste de
+<sup>3</sup> Les examinateurs peuvent exiger un compte rendu écrit ou oral, auquel ils peuvent, le cas échéant, ajouter une interrogation orale.
 
-contrôle.
+<sup>4</sup> Les examinateurs établissent un procès-verbal de l’examen afin qu’il soit ultérieurement possible d’en retracer le déroulement.
 
-3
+<sup>5</sup> Il est possible d’organiser des épreuves partielles. Il est alors fait appel à des examinateurs différents.
 
-811.113.32
+###### Art. 17 Analyse de l’examen
 
-Professions médicales
+Les spécialistes ou organismes spécialisés mandatés par la Confédération analysent les listes de contrôle remplies et établissent un rapport à l’attention de la commission d’examen.
 
-Section 4
+## Section 5 Examen oral
 
-Examen pratique
+###### Art. 18 Types de questions
 
-Art. 15
+<sup>1</sup> Les examens oraux se composent de questions ouvertes.
 
-Types d’exercices
+<sup>2</sup> Les questions sont attribuées par tirage au sort.
 
-Les examens pratiques se composent notamment d’une étude de cas, d’un travail de
-laboratoire ou de l’analyse d’un dossier concret.
-Art. 16
+<sup>3</sup> Les questions portent sur au moins cinq thèmes indépendants les uns des autres mais pondérés de la même manière.
 
-Forme
+###### Art. 19 Forme
 
-1 La structure de l’examen est établie sous la forme d’une liste de contrôle.
-2 Deux examinateurs familiarisés avec l’enseignement présentent l’exercice à effec-
+<sup>1</sup> L’examen oral est conduit par deux examinateurs.
 
-tuer, encadrent le candidat lors de l’examen et l’évaluent.
-3 Les examinateurs peuvent exiger un compte rendu écrit ou oral, auquel ils peuvent,
+<sup>2</sup> Les examinateurs établissent un procès-verbal de l’examen afin qu’il soit ultérieurement possible d’en retracer le déroulement.
 
-le cas échéant, ajouter une interrogation orale.
-4 Les examinateurs établissent un procès-verbal de l’examen afin qu’il soit ultérieu-
+<sup>3</sup> Il est possible d’organiser des épreuves partielles. Il est alors fait appel à des examinateurs différents.
 
-rement possible d’en retracer le déroulement.
-5 Il est possible d’organiser des épreuves partielles. Il est alors fait appel à des exa-
+###### Art. 20 Analyse de l’examen
 
-minateurs différents.
-Art. 17
+<sup>1</sup> Les spécialistes ou organismes spécialisés mandatés par la Confédération analysent les listes de contrôle remplies et établissent un rapport à l’attention de la commission d’examen.
 
-Analyse de l’examen
+<sup>2</sup> La commission d’examen utilise ledit rapport pour réévaluer ses directives et les adapter si nécessaire.
 
-Les spécialistes ou organismes spécialisés mandatés par la Confédération analysent
-les listes de contrôle remplies et établissent un rapport à l’attention de la commission
-d’examen.
+# Chapitre 3 Entrée en vigueur
 
-Section 5
+###### Art. 21
 
-Examen oral
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2011.
 
-Art. 18
-
-Types de questions
-
-1 Les examens oraux se composent de questions ouvertes.
-2 Les questions sont attribuées par tirage au sort.
-3 Les questions portent sur au moins cinq thèmes indépendants les uns des autres
-
-mais pondérés de la même manière.
-Art. 19
-
-Forme
-
-1 L’examen oral est conduit par deux examinateurs.
-2 Les examinateurs établissent un procès-verbal de l’examen afin qu’il soit ultérieurement possible d’en retracer le déroulement.
-3 Il est possible d’organiser des épreuves partielles. Il est alors fait appel à des exa-
-
-minateurs différents.
-
-4
-
-Ordonnance concernant la forme des examens
-
-Art. 20
-
-811.113.32
-
-Analyse de l’examen
-
-1 Les spécialistes ou organismes spécialisés mandatés par la Confédération analysent
-
-les listes de contrôle remplies et établissent un rapport à l’attention de la commission
-d’examen.
-2 La commission d’examen utilise ledit rapport pour réévaluer ses directives et les
-
-adapter si nécessaire.
-
-Chapitre 3
-
-Entrée en vigueur
-
-Art. 21
-La présente ordonnance entre en vigueur le 1er juillet 2011.
-
-5
-
-811.113.32
-
-6
-
-Professions médicales
+[^1]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^2]: RS 811.113.3
+[^3]: Abrogé par le ch. I de l’O du DFI du 5 avr. 2017, avec effet au 1er janv. 2018 (RO 2017 2723).
+[^4]: Abrogé par le ch. I de l’O du DFI du 5 avr. 2017, avec effet au 1er janv. 2018 (RO 2017 2723).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2723).
