@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/118306/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/118309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der christkatholischen Kirchgemeinden des
 Kantons Bern
-vom 06.06.2012 (Stand 01.01.2014)
+vom 06.06.2012 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -102,8 +102,8 @@ und Plateau de Diesse. *
 Art. A1-4 Kirchgemeinde Thun
 1
 Die Verwaltungskreise Thun, Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken-Oberhasli. Vom Verwaltungskreis Bern-Mittelland die
-Gemeinden Brenzikofen, Herbligen, Jaberg, Kiesen, Kirchdorf, Linden, Noflen,
-Oberdiessbach, Oppligen und Wichtrach. *
+Gemeinden Brenzikofen, Herbligen, Jaberg, Kiesen, Kirchdorf (ohne die Ortschaften Gelterfingen und Mühledorf BE), Linden, Oberdiessbach, Oppligen
+und Wichtrach. *
 
 Bern, 6. Juni 2012
 
@@ -125,6 +125,7 @@ Beschluss
 06.11.2013
 06.11.2013
 06.11.2013
+22.11.2017
 
 Inkrafttreten
 06.06.2012
@@ -132,6 +133,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
 
 Element
 Erlass
@@ -139,9 +141,11 @@ Art. A1-1 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -153,6 +157,7 @@ BAG-Fundstelle
 13-97
 13-97
 13-97
+17-062
 
 5
 
@@ -165,6 +170,7 @@ Art. A1-1 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1
 
 Beschluss
 06.06.2012
@@ -172,6 +178,7 @@ Beschluss
 06.11.2013
 06.11.2013
 06.11.2013
+22.11.2017
 
 Inkrafttreten
 06.06.2012
@@ -179,9 +186,11 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -193,3 +202,4 @@ BAG-Fundstelle
 13-97
 13-97
 13-97
+17-062
