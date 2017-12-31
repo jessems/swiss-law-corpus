@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.200"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/954/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/2501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/95"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-Vom 22.02.2005 (Stand 01.01.2011)
+Vom 22.02.2005 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -117,13 +117,13 @@ beschliesst:
 
 ###### § 14 1. Untere kantonale Aufsichtsbehörde a) über die Betreibungsämter
 
-<sup>1</sup> Die Gerichtspräsidentin oder der Gerichtspräsident ist untere kantonale Aufsichtsbehörde über die Betreibungsämter ihres oder seines Bezirks.
+<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ist untere kantonale Aufsichtsbehörde über die Betreibungsämter ihres oder seines Bezirks. \*
 
-<sup>2</sup> Wird ein Betreibungskreis aus Gemeinden mehrerer Bezirke gebildet, so führt die Gerichtspräsidentin oder der Gerichtspräsident die Aufsicht, in deren oder dessen Bezirk das Betreibungsamt seinen Sitz hat.
+<sup>2</sup> Wird ein Betreibungskreis aus Gemeinden mehrerer Bezirke gebildet, führt die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident die Aufsicht, in deren oder dessen Bezirk das Betreibungsamt seinen Sitz hat. \*
 
 ###### § 15 b) über das Konkursamt
 
-<sup>1</sup> Die Gerichtspräsidentin oder der Gerichtspräsident, in deren oder dessen Bezirk der Konkurs eröffnet wurde, ist die untere kantonale Aufsichtsbehörde über das Konkursamt.
+<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident, in deren oder dessen Bezirk der Konkurs eröffnet wurde, ist die untere kantonale Aufsichtsbehörde über das Konkursamt. \*
 
 ###### § 16 2. Obere kantonale Aufsichtsbehörde a) Grundsatz
 
@@ -154,11 +154,11 @@ beschliesst:
 
 ## 2.4. Richterliche Behörden
 
-###### § 20 1. Gerichtspräsidentin oder Gerichtspräsident
+###### § 20 1. Bezirksgerichtspräsidentin oder Bezirksgerichtspräsident \*
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Gerichtspräsidentin oder der Gerichtspräsident ist Nachlassrichterin beziehungsweise Nachlassrichter (Art. 293–350 SchKG) erster Instanz.
+<sup>2</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ist Nachlassrichterin beziehungsweise Nachlassrichter (Art. 293–350 SchKG) erster Instanz. \*
 
 ###### § 21 \* …
 
@@ -272,6 +272,11 @@ Dr. Grünenfelder
 | 23.03.2010 | 01.01.2011 | § 23 Abs. 1 | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 23 Abs. 2 | aufgehoben | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 30 Abs. 3 | geändert | 2010/5-07 |
+| 27.06.2017 | 01.01.2018 | § 14 Abs. 1 | geändert | 2017/9-09 |
+| 27.06.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | 2017/9-09 |
+| 27.06.2017 | 01.01.2018 | § 15 Abs. 1 | geändert | 2017/9-09 |
+| 27.06.2017 | 01.01.2018 | § 20 | Titel geändert | 2017/9-09 |
+| 27.06.2017 | 01.01.2018 | § 20 Abs. 2 | geändert | 2017/9-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -279,7 +284,12 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 22.02.2005 | 01.01.2006 | Erstfassung | 2005 S. 554 |
 | § 8 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 361 |
+| § 14 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
+| § 14 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
+| § 15 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
+| § 20 | 27.06.2017 | 01.01.2018 | Titel geändert | 2017/9-09 |
 | § 20 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 20 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 21 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 23 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 23 Abs. 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
