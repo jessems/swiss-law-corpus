@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "341.1"
 title: "Loi sur l'exécution des peines et mesures"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51099/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9677"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ du 2 octobre 2013
 
 Le Parlement de la République et Canton du Jura,
 vu les articles 372 à 383 du Code pénal suisse (CP)1),
-vu les articles 439 à 444 du Code de procédure pénale suisse2),
+vu les articles 439 à 444 du Code de procédure pénale suisse 2),
 arrête :
 
 CHAPITRE PREMIER : Généralités
@@ -38,8 +38,8 @@ CHAPITRE II : Autorités compétentes
 Service juridique
 
 Art. 3 1 Le Service juridique est responsable, d'une part, de l'exécution des
-peines privatives de liberté, du travail d'intérêt général, des mesures et,
-d'autre part, de l'assistance de probation.12)
+peines privatives de liberté et des mesures et, d'autre part, de l'assistance de
+probation.12)16)
 1bis
 
 Ces tâches sont assumées par des personnes différentes au sein du
@@ -62,33 +62,38 @@ expressément la compétence du juge, du tribunal ou d'une autre autorité. 12)
 
 est en particulier compétent dans les cas suivants prévus par le Code
 pénal suisse1) :
-1. article 36, alinéas 1 et 5 : Conversion d'une peine pécuniaire en une peine
+1.
+
+article 36, alinéa 1 : Conversion d'une peine pécuniaire en une peine
 privative de liberté;
-2. article 36, alinéa 5 : Notification d’un avertissement comminatoire de
-conversion en une peine privative de liberté;
-3. article 38 : Fixation d'un délai pour l'accomplissement d'un travail d’intérêt
-général;
-4. article 39, alinéa 1 : Fixation de conditions et de charges en vue de
-l'accomplissement d'un travail d'intérêt général et notification d’un
-avertissement comminatoire de conversion d’un travail d’intérêt général
-en une peine pécuniaire ou en une peine privative de liberté;
-5. article 59, alinéa 4 : Requête de prolongation de la mesure;
-6. article 60, alinéa 4 : Requête de prolongation de la mesure;
-7. article 62, alinéa 4 : Requête de prolongation du délai d'épreuve;
-8. article 62a, alinéa 3 : Requête de réintégration;
-9. article 62c, alinéa 4 : Requête d'internement;
-10. article 62c, alinéa 5 : Avis aux autorités de tutelle;
-11. article 63, alinéa 4 : Requête de prolongation du traitement ambulatoire;
-12. article 64a, alinéa 2 : Requête de prolongation du délai d'épreuve;
-13. article 64a, alinéa 3 : Requête de réintégration;
-14. article 64b, alinéa 1, lettre b : Requête de traitement thérapeutique
+2. article 59, alinéa 4 : Requête de prolongation de la mesure;
+3. article 60, alinéa 4 : Requête de prolongation de la mesure;
+4. article 62, alinéa 4 : Requête de prolongation du délai d'épreuve;
+5. article 62a, alinéa 3 : Requête de réintégration;
+6. article 62c, alinéa 4 : Requête d'internement;
+7. article 62c, alinéa 5 : Avis à l'autorité de protection de l'adulte;
+8. article 63, alinéa 4 : Requête de prolongation du traitement ambulatoire;
+9. article 64a, alinéa 2 : Requête de prolongation du délai d'épreuve;
+10. article 64a, alinéa 3 : Requête de réintégration;
+11. article 64b, alinéa 1, lettre b : Requête de traitement thérapeutique
 institutionnel;
-15. article 87, alinéa 3 : Requête de prolongation de l'assistance de probation
+12. article 67, alinéa 6 : Requête de prolongation de l’interdiction d’exercer
+une activité;
+13. article 67b, alinéa 5 : Requête de prolongation de l’interdiction de contact
+ou géographique;
+14. article 67d, alinéas 1 et 2 : Requête de modification d’une interdiction ou
+de prononcé ultérieur d’une interdiction;
+15. article 77b : Octroi de la semi-détention, fixation des conditions et des
+charges, notification d’un avertissement, révocation;
+16. article 79a : Octroi du travail d’intérêt général, fixation du délai, des
+conditions et des charges, notification d’un avertissement, révocation;
+17. article 79b : Octroi de la surveillance électronique, fixation des conditions
+et des charges, révocation;
+18. article 87, alinéa 3 : Requête de prolongation de l'assistance de probation
 et des règles de conduite, requête de nouvelles règles de conduite;
-16. article 106, alinéa 5 : Conversion de l’amende en une peine privative de
-liberté de substitution;
-17. article 107, alinéa 3 : Notification d’un avertissement comminatoire de
-conversion d’un travail d’intérêt général en une amende.
+19. article 92a : Décision quant à la transmission des informations;
+20. article 106, alinéa 5 : Conversion de l’amende en une peine privative de
+liberté de substitution.16)
 4
 
 Le Service juridique est le service cantonal de coordination pour le
@@ -104,7 +109,6 @@ b) il assure le suivi des règles de conduite (art. 94 CP);
 c) il fait rapport au juge ou au Service juridique dans les cas prévus à l'article
 95, alinéa 3, du Code pénal suisse1);
 d) il fournit l'assistance sociale au sens de l'article 96 du Code pénal suisse1).
-
 2
 
 341.1
@@ -117,39 +121,55 @@ de toute démarche importante effectuée en cours de procédure.
 lorsque l'assistance de probation prend fin. Ce rapport porte sur le
 comportement de la personne condamnée durant le délai du mandat et son
 évolution.
-Département de
-la Justice
+Département16)
 
-Art. 4 1 Le Département de la Justice est compétent dans les cas suivants
-prévus par le Code pénal suisse1) :
-1. article 62, alinéas 1 à 3 : Libération conditionnelle, décision concernant le
-délai d'épreuve, décisions imposant un traitement ambulatoire, une
+Art. 4 1 Le Département auquel est rattaché le Service juridique (ci-après : "le
+Département") est compétent dans les cas suivants prévus par le Code pénal
+suisse1) :16)
+1.
+
+article 62, alinéas 1 à 3 : Libération conditionnelle, décision concernant
+le délai d'épreuve, décisions imposant un traitement ambulatoire, une
 assistance de probation et des règles de conduite;
-2. article 62a, alinéa 6 : Décision au sens de l'article 95, alinéa 4, dans la
-mesure où l'autorité d'exécution a imposé une assistance de probation et
-des règles de conduite;
-3. article 62c, alinéa 1 : Levée de la mesure;
-4. article 63, alinéa 3 : Décision imposant un traitement institutionnel initial
+2.
+article 62a, alinéa 6 : Décision au sens de l'article 95, alinéa 4, dans la
+mesure où l'autorité d'exécution a imposé une assistance de probation
+et des règles de conduite;
+3.
+article 62c, alinéa 1 : Levée de la mesure;
+4.
+article 63, alinéa 3 : Décision imposant un traitement institutionnel initial
 temporaire;
-5. article 63a, alinéas 1 et 2 : Décision ordonnant la poursuite ou l'arrêt du
+5.
+article 63a, alinéas 1 et 2 : Décision ordonnant la poursuite ou l'arrêt du
 traitement ambulatoire;
-6. article 63b, alinéa 3 : Décision concernant l'exécution de la peine privative
-de liberté;
-7. article 64a, alinéa 4 : Décision au sens de l'article 95, alinéa 4, dans la
-mesure où l'autorité d'exécution a imposé une assistance de probation et
-des règles de conduite;
-8. article 64b, alinéa 1, lettre a : Libération conditionnelle de l'internement;
-9. article 64c, alinéas 1 et 2 : Examen de l'existence de nouvelles
+6.
+…17);
+7.
+article 64a, alinéa 4 : Décision au sens de l'article 95, alinéa 4, dans la
+mesure où l'autorité d'exécution a imposé une assistance de probation
+et des règles de conduite;
+8.
+article 64b, alinéa 1, lettre a : Libération conditionnelle de l'internement;
+9.
+article 64c, alinéas 1 et 2 : Examen de l'existence de nouvelles
 connaissances scientifiques et proposition de traitement;
-10. article 67a, alinéas 3 à 5 : Limitation ou levée de l'interdiction d'exercer
-une profession;
-11. article 86 : Libération conditionnelle;
-12. article 87, alinéas 1 et 2 : Décision impartissant un délai d'épreuve,
+10.16) article 67c, alinéas 4 et 5 : Levée de l’interdiction ou limitation de sa
+durée ou de son contenu;
+11.
+article 86 : Libération conditionnelle;
+12.
+article 87, alinéas 1 et 2 : Décision impartissant un délai d'épreuve,
 décisions imposant une assistance de probation et des règles de
 conduite;
-13. article 89, alinéa 3 : Décision au sens de l'article 95, alinéa 4;
-14. article 92 : interruption de l’exécution d’une peine privative de liberté si
-celle-ci est supérieure à 6 mois ainsi que d’une mesure.
+13.
+article 89, alinéa 3 : Décision au sens de l'article 95, alinéa 4;
+14.16) article 92 : Interruption de l’exécution d’une peine privative de liberté si
+le solde à exécuter est supérieur à 12 mois ainsi que d’une mesure.
+1bis Sous réserve de la compétence des autorités judiciaires, il est également
+
+compétent pour les décisions à rendre en matière d’entraide internationale en
+matière d’exécution des peines et mesures.18)
 2 Le Service juridique procède à l'instruction des dossiers.
 
 3
@@ -165,8 +185,8 @@ est composée, outre d'un représentant des milieux de la psychiatrie, d'un
 procureur, du président de la Cour pénale, du bâtonnier de l’Ordre des
 avocats jurassiens et du chef du Service juridique ainsi que de quatre
 suppléants : un procureur, le vice-président de la Cour pénale, le vicebâtonnier de l’Ordre des avocats jurassiens et un remplaçant du chef du
-Service juridique désigné par le Département de la Justice. En cas de besoin,
-celui-ci peut désigner d’autres remplaçants.
+Service juridique désigné par le Département. En cas de besoin, celui-ci peut
+désigner d’autres remplaçants.
 2 La commission désigne, de cas en cas, le représentant des milieux de la
 
 psychiatrie qui a voix délibérative.
@@ -205,39 +225,46 @@ suivantes du Code pénal suisse1) :
 8.
 9.
 
-article 36, alinéa 3 : Prolongation du délai de paiement, réduction du
-montant du jour-amende, décision ordonnant un travail d'intérêt général;
-article 39, alinéa 1 : Conversion du travail d'intérêt général en une peine
-pécuniaire ou en une peine privative de liberté;
-article 46, alinéa 4 : Décision au sens de l'article 95, alinéas 4 et 5;
+article 46, alinéa 4 : Décision au sens de l’article 95, alinéas 4 et 5;
 article 59, alinéa 4 : Prolongation de la mesure;
 article 60, alinéa 4 : Prolongation de la mesure;
-article 62, alinéa 4 : Prolongation du délai d'épreuve;
-article 62a, alinéa 6 : Décision au sens de l'article 95, alinéa 5;
+article 62, alinéa 4 : Prolongation du délai d’épreuve;
+article 62a, alinéa 6 : Décision au sens de l’article 95, alinéa 5;
 article 62c, alinéas 2, 3, 4 et 6 : Suspension du reste de la peine, décision
 ordonnant une nouvelle mesure;
 article 63, alinéa 4 : Prolongation du traitement ambulatoire;
+article 63a, alinéa 4 : Décision au sens de l’article 95, alinéa 5;
+article 63b, alinéas 2 à 4 : Exécution de la peine privative de liberté
+suspendue, imputation du traitement ambulatoire sur la peine, suspension
+du reste de la peine;
 4
 
 341.1
-10. article 63a, alinéa 4 : Décision au sens de l'article 95, alinéa 5;
-11. article 63b, alinéa 4 : Imputation du traitement ambulatoire sur la peine,
-suspension du reste de la peine;
-12. article 63b, alinéa 5 : Décision ordonnant une mesure thérapeutique
+10. article 63b, alinéa 5 : Décision ordonnant une mesure thérapeutique
 institutionnelle;
-13. article 64, alinéa 3 : Libération conditionnelle de la peine privative de
+11. article 64, alinéa 3 : Libération conditionnelle de la peine privative de
 liberté;
-14. article 64a, alinéa 2 : Prolongation du délai d'épreuve;
-15. article 64a, alinéa 3 : Réintégration;
-16. article 73, alinéa 3 : Allocation de dommages-intérêts et d'une réparation
+12. article 64a, alinéa 2 : Prolongation du délai d’épreuve;
+13. article 64a, alinéa 3 : Réintégration;
+14. article 64c, alinéas 3 à 5 : Levée ou libération conditionnelle de
+l’internement à vie;
+15. article 65, alinéas 1 et 2 : Changement de sanction;
+16. article 67, alinéa 6 : Prolongation de l’interdiction d’exercer une activité;
+17. article 67b, alinéa 3 : Décision ordonnant l’utilisation d’un appareil
+technique;
+18. article 67b, alinéa 5 : Prolongation de l’interdiction de contact ou
+géographique;
+19. article 67c, alinéa 7 : Décision quant à l’assistance de probation;
+20. article 67d, alinéas 1 et 2 : Modification d’une interdiction ou prononcé
+ultérieur d’une interdiction;
+21. article 73, alinéa 3 : Allocation de dommages-intérêts et d’une réparation
 morale en dehors du jugement pénal;
-17. article 87, alinéa 3 : Prolongation de l'assistance de probation et des
-règles de conduite, prononcé de nouvelles règles de conduite;
-18. article 107, alinéa 3 : Décision ordonnant l'exécution de l'amende.
-2 Dans les cas où la décision à rendre au sens de l’alinéa premier, chiffres 1,
+22. article 87, alinéa 3 : Prolongation de l’assistance de probation et des
+règles de conduite, prononcé de nouvelles règles de conduite. 16)
+2 Dans les cas où la décision à rendre au sens de l’alinéa premier, chiffre 21,
 
-2, 16 et 18, concerne un jugement rendu en première instance par le Tribunal
-pénal, le président seul est compétent.
+concerne un jugement rendu en première instance par le Tribunal pénal, le
+président est seul compétent.16)
 3 Le juge pénal statue sur les requêtes d’autorités administratives tendant au
 
 prononcé de peines privatives de liberté de substitution pour des amendes ou
@@ -245,6 +272,24 @@ des peines pécuniaires (art. 36, al. 2, et 106, al. 5, CP).
 4 Les compétences du Ministère public selon l'article 363, alinéa 2, du Code
 
 de procédure pénale suisse2) sont réservées.
+5 En application de l’article 67b, alinéa 3, du Code pénal suisse 1), le juge qui
+
+prononce l’interdiction est également compétent pour ordonner, dans le
+jugement, l’utilisation d’un appareil technique fixé à l’auteur pour l’exécution
+de l’interdiction.18)
+Service de la
+population
+
+Art. 7a18) 1 Le Service de la population est l’autorité compétente pour
+exécuter l’expulsion prononcée par les autorités judiciaires pénales.
+2 Il est également compétent pour statuer, au sens de l’article 66d, alinéa 2,
+
+du Code pénal suisse1), sur le report de l’exécution de l’expulsion obligatoire.
+
+5
+
+341.1
+
 CHAPITRE III : Procédure d'exécution
 SECTION 1 : Généralités
 Communication
@@ -252,22 +297,27 @@ des jugements à
 fin d'exécution
 
 Art. 8 1 Dans les 5 jours qui suivent l'entrée en force de chose jugée,
-l'autorité transmet le dispositif du jugement ou de l'ordonnance pénale, avec
-la constatation de l’entrée en force :
-a) au Service juridique si une peine privative de liberté, un travail d’intérêt
-général ou une mesure est prononcée ou si le concours de ce service est
-requis d'une autre manière;
-b) à la Recette et administration de district si une peine pécuniaire, une
+l'autorité transmet, par courrier ou de façon électronique, le dispositif du
+jugement ou de l'ordonnance pénale, avec la constatation de l’entrée en
+force16) :
+a)16) au Service juridique si une peine privative de liberté ou une mesure est
+prononcée ou si le concours de ce service est requis d'une autre
+manière;
+b)
+à la Recette et administration de district si une peine pécuniaire, une
 amende, des frais de procédure ou des sûretés sont prononcés;
-c) à la Police cantonale si une arme ou des stupéfiants sont confisqués ou,
+c)
+à la Police cantonale si une arme ou des stupéfiants sont confisqués ou,
 pour information, si un objet confisqué doit être vendu ou détruit;
-d) à l’Office des poursuites et faillites si un objet confisqué doit être vendu;
-e) à l'agent de probation15), si une assistance de probation est ordonnée ou si
-le condamné fait déjà l’objet d’une assistance de probation.
-
-5
-
-341.1
+d)
+à l’Office des poursuites et faillites si un objet confisqué doit être vendu;
+e)
+à l'agent de probation15), si une assistance de probation est ordonnée ou
+si le condamné fait déjà l’objet d’une assistance de probation;
+18)
+f)
+au Service de la population en application de la législation fédérale sur
+les étrangers.
 2 L'autorité communique au Service juridique les motifs lorsque ceux-ci ont été
 
 rédigés, ainsi que l'expertise si une mesure est ordonnée.
@@ -279,38 +329,65 @@ transmet le dossier pénal pour consultation.
 Condamnation
 à une peine
 privative de
-liberté, un travail
-d'intérêt général
-ou une mesure
+liberté ou à une
+mesure
 
-Art. 9 Le Service juridique édicte un ordre d’exécution de peine en cas de
-condamnation à une peine privative de liberté, un travail d’intérêt général ou
-une mesure (art. 439, al. 2, CPP).
+Art. 916) Le Service juridique édicte un ordre d’exécution de peine en cas de
+condamnation à une peine privative de liberté ou à une mesure (art. 439,
+al. 2, CPP).
 
-Frais de
-procédure
-et autres
+Condamnation à
+une peine
+pécuniaire ou à
+une amende;
+frais de
+procédure et
+autres
 prestations
 financières
 
-Art. 10 1 La Recette et administration de district procède au recouvrement
+Art. 1016) 1 La Recette et administration de district procède au recouvrement
 des montants dus conformément à l’article 442 du Code de procédure pénale
-suisse2), aux articles 35, 36 et 106 du Code pénal suisse1) et à l'article 6 de la
+suisse2), aux articles 35 et 106 du Code pénal suisse1) et à l'article 6 de la
 présente loi.
 2
 
 Les personnes dont l'indigence est officiellement établie ne sont pas
 recherchées pour les frais de procédure, sous réserve d'un retour à meilleure
 fortune.
+
+6
+
+341.1
+3
+
+Dans la mesure où le condamné ne paie pas la peine pécuniaire ou
+l’amende et que celle-ci est inexécutable par la voie de la poursuite pour
+dettes, la Recette et administration de district transmet l’affaire, par courrier
+ou de façon électronique, au Service juridique pour mise à exécution de la
+peine privative de liberté de substitution, en joignant le dispositif du jugement
+ou de l’ordonnance pénale et en indiquant le solde dû par le condamné. Elle
+indique un éventuel paiement ultérieur.
+4 Le Service juridique informe la Recette et administration de district de l’issue
+
+donnée à l’affaire.
+Interdiction de
+contact ou
+géographique
+
+Art. 10a18) En cas d’interdiction de contact ou géographique, l’utilisation d’un
+appareil technique fixé à l’auteur (art. 67b, al. 3, CP) est réglée conformément
+aux articles 31b et 31c de la présente loi relatifs à la surveillance électronique.
+
 Autres formes de
 condamnation
 
 Art. 11 1 Lorsqu'une confiscation a été ordonnée, le Service juridique en
 charge la Police cantonale; les dispositions concernant la perquisition et le
 séquestre doivent être observées.
-2 Le Service juridique communique l'interdiction de conduire (art. 67b CP) à
+2 Le Service juridique communique l'interdiction de conduire (art. 67e CP) à
 
-l'Office des véhicules ainsi qu'à la Police cantonale.
+l'Office des véhicules ainsi qu'à la Police cantonale.16)
 3
 
 Lorsque la destruction d'un objet confisqué est ordonnée, l'autorité de
@@ -322,27 +399,16 @@ Police cantonale.
 confisqués qui doivent être réalisés.
 Registre
 
-Art. 12 Le Service juridique tient un registre des décisions qui lui sont
+Art. 12 1 Le Service juridique tient un registre des décisions qui lui sont
 communiquées pour exécution; il examine chaque année si les peines
 enregistrées sont exécutées ou prescrites.
+2 Le registre peut être tenu sur un support informatique. 18)
 
-6
+Art. 1317)
+
+7
 
 341.1
-
-Droits de la
-victime
-
-Art. 13 1 A sa demande, la victime au sens de la loi fédérale du 23 mars 2007
-sur l'aide aux victimes d'infractions3) peut être informée à l’avance par le
-Service juridique de la date et de la durée d’un allégement ou d'une
-interruption de l’exécution.
-2 Le Service juridique ou la Police cantonale peuvent la renseigner au sujet de
-
-l’évasion du détenu et de ses suites.
-L’autorité détermine dans quelle mesure elle informe la victime en
-application du principe de la proportionnalité.
-3
 
 SECTION 2 : Peines privatives de liberté et mesures
 Buts de
@@ -360,7 +426,8 @@ lésées.
 Lieu d'exécution
 1. Peines
 
-Art. 15 Les peines privatives de liberté sont exécutées dans les
+Art. 15
+Les peines privatives de liberté sont exécutées dans les
 établissements du Canton ou dans ceux d’autres cantons, conformément aux
 accords intercantonaux passés en la matière. Les accords internationaux sont
 réservés.
@@ -383,10 +450,6 @@ spécialisée sont réservées.
 Art. 18 La détention dans les établissements du Canton est régie par la loi du
 2 octobre 2013 sur les établissements de détention4).
 
-7
-
-341.1
-
 Détention pour
 des motifs de
 sûreté relevant
@@ -403,6 +466,11 @@ d'autres moyens.
 
 au tribunal des mesures de contrainte afin de maintenir la détention pour des
 motifs de sûreté.
+
+8
+
+341.1
+
 Echange
 d’informations
 entre autorités
@@ -436,11 +504,6 @@ mesures.
 Dans la mesure où cela est nécessaire, les autorités compétentes
 communiquent aux offices des poursuites et faillites le lieu de détention des
 personnes prévenues ou soumises à une sanction pénale.
-
-8
-
-341.1
-
 Libération du
 secret médical
 et de fonction
@@ -457,12 +520,16 @@ importants, y compris les données sensibles et les profils de la personnalité,
 pouvant avoir une influence sur les mesures en cours ou sur les allégements
 dans l’exécution ou, d’une manière générale, sur l’appréciation de la
 dangerosité de la personne considérée.
-SECTION 3 : Travail d'intérêt général
 
+9
+
+341.1
+
+SECTION 3 : Travail d'intérêt général
 Principe
 
-Art. 21 Le travail d’intérêt général doit être accompli conformément aux
-articles 37 à 39 du Code pénal suisse1).
+Art. 2116) Le travail d’intérêt général est accompli conformément à l’article
+79a du Code pénal suisse1) et aux dispositions concordataires.
 
 Autorité
 compétente
@@ -497,14 +564,11 @@ le devoir de confidentialité du bénéficiaire;
 la personne responsable de l’organisation et de la surveillance du travail
 d’intérêt général.
 
-9
+3
 
-341.1
-
-3 Le Département de la Justice peut déléguer, par mandat, à des institutions
-
-d'utilité publique la tâche d'assurer l'exécution du travail d'intérêt général, sous
-la supervision du Service juridique. Le mandat règle les modalités de la
+Le Département peut déléguer, par mandat, à des institutions d'utilité
+publique la tâche d'assurer l'exécution du travail d'intérêt général, sous la
+supervision du Service juridique. Le mandat règle les modalités de la
 délégation.
 Durée du travail
 
@@ -514,6 +578,11 @@ du travail à accomplir.
 2 Si la personne condamnée manque à son travail, les heures perdues doivent
 
 être rattrapées, même si l’absence a été excusée.
+
+10
+
+341.1
+
 Devoirs de
 la personne
 condamnée
@@ -528,7 +597,7 @@ Art. 26 1 L'agent de probation15) offre, en cas de besoin, l'assistance
 nécessaire au condamné.
 2 L'agent de probation peut être appelé à s'assurer de l’exécution du travail
 
-d’intérêt général, si nécessaire par une inspection sur le lieu de travail. 12)
+d’intérêt général, si nécessaire par une inspection sur le lieu de travail.12)
 3 Le bénéficiaire informe sans délai le Service juridique de toute violation des
 
 obligations incombant à la personne exécutant le travail d’intérêt général,
@@ -555,10 +624,6 @@ Art. 29 1 L’Etat prend en charge, à titre supplétif, les conséquences
 cadre de l'exécution du travail d'intérêt général.
 2 Il peut conclure une assurance à cette fin.
 
-10
-
-341.1
-
 Responsabilité
 civile
 
@@ -577,6 +642,72 @@ travail
 Art. 31 Lorsque la personne condamnée a accompli la totalité du travail
 d'intérêt général, le bénéficiaire l'atteste par écrit à l'adresse du Service
 juridique.
+
+11
+
+341.1
+
+SECTION 4 : Surveillance électronique18)
+Principe
+
+Art. 31a18) 1 Le Service juridique est compétent pour ordonner la surveillance
+électronique du condamné au sens de l’article 79b du Code pénal suisse 1)
+ainsi que pour fixer les conditions et charges y relatives. Il met fin à la
+surveillance électronique si les conditions ne sont plus réunies (art. 79b, al. 3,
+CP).
+2
+
+Au surplus, les dispositions concordataires relatives à la surveillance
+électronique sont applicables.
+Modalités
+
+Art. 31b18) 1 Le Gouvernement définit, par voie d’ordonnance, les modalités
+applicables à l’exécution par surveillance électronique.
+2 Il désigne en particulier les autorités compétentes pour installer l’appareil
+
+électronique, recevoir les données et en prendre connaissance, ainsi que
+pour surveiller le déroulement de l’exécution de la peine.
+Utilisation des
+données
+
+1 En demandant d’exécuter sa peine sous surveillance
+Art. 31c18)
+électronique, le condamné consent à l’utilisation et à la conservation des
+données spatiales et temporelles le concernant, conformément au présent
+article, à ses dispositions d’exécution et aux dispositions concordataires.
+
+L’autorité d’exécution peut en tout temps prendre connaissance des
+données relatives à la surveillance électronique. En cas de non-respect des
+conditions et des charges ou de sollicitation dans le cadre d’une enquête
+pénale en cours, elle est habilitée à transmettre ces données aux autorités de
+police et aux autorités judiciaires compétentes. Cette compétence peut être
+déléguée, par voie d’ordonnance, à l’organe chargé de la réception des
+données.
+2
+
+3
+
+En cas de fuite du condamné, les données peuvent également être
+transmises aux autorités étrangères du lieu où se situe la personne.
+4
+
+Les données récoltées sont conservées douze mois après la fin de la
+surveillance électronique. L’autorité d’exécution peut extraire et enregistrer les
+données sur un support indépendant en cas de contestation liée à l’exécution
+de la sanction. Il en va de même si une autorité judiciaire l’exige dans le cadre
+d’une procédure pénale.
+
+12
+
+341.1
+
+SECTION 5 : Semi-détention18)
+Art. 31d18) 1 Le Service juridique est compétent pour autoriser la semidétention au sens de l’article 77b du Code pénal suisse 1) ainsi que pour fixer
+les conditions et charges y relatives. Il met fin à la semi-détention si les
+conditions ne sont plus réunies (art. 77b, al. 4, CP).
+2 Au surplus, les dispositions concordataires relatives à la semi-détention sont
+
+applicables.
 CHAPITRE IV : …14)
 Art. 32 et 3314)
 CHAPITRE V : Sort des frais découlant de l'exécution
@@ -610,7 +741,7 @@ les frais sont avancés par l’Etat et admis à la répartition des charges ent
 l’Etat et les communes conformément à la législation sur l’action sociale au
 titre de l’aide matérielle.
 
-11
+13
 
 341.1
 
@@ -658,7 +789,7 @@ Art. 40 1 Le droit de recourir en grâce est régi par l'article 382 du Code pé
 suisse1).
 2 Le recours en grâce doit être formé par écrit devant le Gouvernement.
 
-12
+14
 
 341.1
 
@@ -711,7 +842,7 @@ provisionnelles.
 Pour le surplus, la procédure est régie par le Code de procédure
 administrative6).
 
-13
+15
 
 341.1
 
@@ -752,6 +883,7 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
+
 1)
 
 RS 311.0
@@ -765,13 +897,30 @@ RS 312.0
 9) Abrogé par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril 2015
 10) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril
 2015
-11) Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
-12) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier
+2)
+
+16
+
+341.1
+
+11)
+
+Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
+Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1er janvier
 2017
 13) Introduit(e) par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier 2017
 14) Abrogés par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier 2017
 15) Nouvelle dénomination selon le ch. II de la loi du 27 avril 2016, en vigueur depuis le
 1er janvier 2017
-2)
+16) Nouvelle teneur selon le ch. I de la loi du 27 septembre 2017, en vigueur depuis le
+1er janvier 2018
+17) Abrogé par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1er janvier 2018
+18) Introduit(e) par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1 er janvier
+2018
+12)
 
-14
+17
+
+341.1
+
+18
