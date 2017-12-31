@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordonnance du 11 février 2004 sur la circulation militaire (OCM)"
 short: "OCM"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la circulation militaire
 510.710
 
 (OCM)
-du 11 février 2004 (Etat le 1er janvier 2017)
+du 11 février 2004 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 8, 30, al. 4 et 5, 43, 55, 57 et 106 de la loi fédérale du 19 décembre
@@ -84,12 +84,14 @@ Organisation et administration
 3 Le personnel civil du Groupement Défense et les collaborateurs d’armasuisse sont
 
 soumis à la législation civile sur la circulation routière et aux dispositions de
-l’ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)6. Les art. 13, al. 2, 17, 54, 56, 79, al. 1 et 2,
-91, al. 7, et 91a, de la présente ordonnance s’appliquent en outre lorsque ces personnes conduisent des véhicules militaires dans le cadre d’activités professionnelles.
-Les art. 39 à 42, 46 et 91, al. 5 et 6, de la présente ordonnance régissent les exigences pour les véhicules militaires conduits dans le cadre de l’activité professionnelle.7
-Chemins pour piétons, chemins forestiers et sentiers
-
+l’OVCC6. Les art. 13, al. 2, 17, 54, 56, 79, al. 1 et 2, 91, al. 7, et 91a, de la présente
+ordonnance s’appliquent en outre lorsque ces personnes conduisent des véhicules
+militaires dans le cadre d’activités professionnelles. Les art. 39 à 42, 46 et 91, al. 5
+et 6, de la présente ordonnance régissent les exigences pour les véhicules militaires
+conduits dans le cadre de l’activité professionnelle.7
 Art. 38
+
+Chemins pour piétons, chemins forestiers et sentiers
 
 1 Les dispositions de droit fédéral visant les chemins pour piétons, les chemins
 
@@ -829,8 +831,7 @@ Examen de conduite
 Art. 31
 1 L’OCRNA arrête les exigences pour les examens théoriques et pratiques, en accord
 
-avec l’OFROU et sur la base de l’ordonnance du 27 octobre 1976 réglant
-l’admission des personnes et des véhicules à la circulation routière46.
+avec l’OFROU et sur la base de l’OAC46.
 2 Des
 
 experts de la circulation militaire font passer les examens de conduite.
@@ -2376,7 +2377,9 @@ dispositions nationales ou internationales telles que des protocoles d’entente
 136
 
 Nouvelle teneur selon le ch. II de l’O du 14 juin 2013 (RO 2013 1801). Mise à jour selon
-le ch. II al. 1 des O du 27 mai 2015 (RO 2015 1695) et du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4423).
+le ch. II al. 1 des O du 27 mai 2015 (RO 2015 1695), du 16 nov. 2016 (RO 2016 4423) et
+le ch. 2 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le
+1er janv. 2018 (RO 2017 4261).
 137 RS 741.621
 138 RS 0.741.621
 139 RS 814.610
@@ -2535,7 +2538,7 @@ heures déterminées, traversée en convois accompagnés ou utilisation de dispo
 Le matériel militaire comportant des matières radioactives qui peuvent être
 transportées en tant que colis exceptés conformément à la SDR/ADR et les
 objets homologués par l’Office fédéral de la santé publique (OFSP) en vertu
-de l’art. 128 de l’ordonnance du 22 juin 1994 sur la radioprotection141 ne
+de l’art. 15 de l’ordonnance du 26 avril 2017 sur la radioprotection141 ne
 sont pas soumis aux prescriptions de transport de la classe 7 de la
 SDR/ADR.
 

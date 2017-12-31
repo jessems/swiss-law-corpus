@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM)"
 short: "OCSM"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale militare
 510.710
 
 (OCSM)
-dell’11 febbraio 2004 (Stato 1° gennaio 2017)
+dell’11 febbraio 2004 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 8, 30 capoversi 4 e 5, 43, 55, 57 e106 della legge federale del
@@ -70,7 +70,7 @@ RS 510.10
 Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4423).
 4
-Questo cap., al momento dell’elaborazione del progetto, comprendeva 6 art.
+Questo Cap., al momento dell’elaborazione del progetto, comprendeva 6 art.
 5
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
@@ -791,9 +791,8 @@ d’esame delle singole categorie nonché il relativo equipaggiamento.
 
 Sezione 3: Esame di conducente
 Art. 31
-1 Sulla base dell’ordinanza del 27 ottobre 197643 sull’ammissione alla circolazione
+1 Sulla base dell’OAC43, l’UCNEs stabilisce, d’intesa con l’USTRA, le esigenze
 
-di persone e veicoli, l’UCNEs stabilisce, d’intesa con l’USTRA, le esigenze
 dell’esame teorico e pratico.
 2 Gli
 
@@ -2248,8 +2247,8 @@ d. se sono trasportate merci pericolose non menzionate nell’allegato 2;
 
 32
 
-Nuovo testo giusta il n. II dell’O del 14 giu. 2013 (RU 2013 1801). Aggiornato dai n. II cpv. 1 delle O del 27 mag. 2015 (RU 2015 1695) e del 16 nov. 2016, in
-vigore dal 1° gen. 2017 (RU 2016 4423).
+Nuovo testo giusta il n. II dell’O del 14 giu. 2013 (RU 2013 1801). Aggiornato dai n. II cpv. 1 delle O del 27 mag. 2015 (RU 2015 1695), del 16 nov. 2016 (RU
+2016 4423) e dal n. 2 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
 RS 741.621
 RS 0.741.621
 
@@ -2398,7 +2397,7 @@ Organizzazione e amministrazione militare
 1800 Trasporti di materiale radioattivo
 1801
 
-Il materiale dell’esercito con materiale radioattivo che conformemente alla SDR/ADR può essere trasportato come collo esente e gli oggetti ammessi dall’Ufficio federale della sanità pubblica (UFSP) in virtù dell’articolo 128 dell’ordinanza del 22 giugno 1994129 sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
+Il materiale dell’esercito con materiale radioattivo che conformemente alla SDR/ADR può essere trasportato come collo esente e gli oggetti ammessi dall’Ufficio federale della sanità pubblica (UFSP) in virtù dell’articolo 15 dell’ordinanza del 26 aprile 2017129 sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
 
 1802
 
