@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "121.1"
 title: "Gesetz über das St.Galler Bürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/121.1/versions/564/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/121.1/versions/2310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14149"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das St.Galler Bürgerrecht
 
 (BRG)
 
-vom 03.08.2010 (Stand 01.01.2013)
+vom 03.08.2010 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -100,20 +100,18 @@ als Gesetz:[^3]
 
 ###### Art. 9 Grundsatz
 
-<sup>1</sup> Ausländerinnen und Ausländer, die über eine Niederlassungsbewilligung[^6] verfügen, können um die Erteilung des Gemeinde- und Kantonsbürgerrechts nachsuchen, wenn sie acht Jahre im Kanton und davon die letzten vier Jahre ununterbrochen in der politischen Gemeinde wohnen.
+<sup>1</sup> Ausländerinnen und Ausländer, die über eine Niederlassungsbewilligung[^6] verfügen, können um die Erteilung des Gemeinde- und Kantonsbürgerrechts nachsuchen, wenn sie die letzten fünf Jahre ununterbrochen im Kanton und in der politischen Gemeinde wohnen.\*
 
 ###### Art. 10 Verheiratete und in eingetragener Partnerschaft lebende Personen
 
-<sup>1</sup> Die Wohnsitzdauer nach Art. 9 dieses Erlasses wird auf vier Jahre im Kanton und vier Jahre in der politischen Gemeinde festgesetzt, wenn die Ausländerin oder der Ausländer mit Niederlassungsbewilligung in einer seit wenigstens drei Jahren bestehenden ehelichen Gemeinschaft oder eingetragenen Partnerschaft mit einer Person lebt, die:
+<sup>1</sup> Die Wohnsitzdauer nach Art. 9 dieses Erlasses wird auf drei Jahre im Kanton und zwei Jahre in der politischen Gemeinde festgesetzt, wenn die Ausländerin oder der Ausländer mit Niederlassungsbewilligung in einer seit wenigstens drei Jahren bestehenden ehelichen Gemeinschaft oder eingetragenen Partnerschaft mit einer Person lebt, die:\*
 
 - a) bereits Bürgerin oder Bürger ist;
-- b) Ausländerin oder Ausländer ist und:
-  -  gleichzeitig um die Erteilung des Gemeinde- und Kantonsbürgerrechts nachsucht;
-  -  die Voraussetzungen nach Art. 9 dieses Erlasses erfüllt.
+- b)\* …
 
 ###### Art. 11\* Minderjährige
 
-<sup>1</sup> Minderjährige mit Wohnsitz im Kanton werden in der Regel in die Einbürgerung der gesuchstellenden Person einbezogen, wenn diese die elterliche Sorge ausübt.
+<sup>1</sup> Minderjährige mit Wohnsitz im Kanton und Niederlassungsbewilligung werden in der Regel in die Einbürgerung der gesuchstellenden Person einbezogen, wenn diese die elterliche Sorge ausübt.\*
 
 <sup>2</sup> Kinder, die das 10. Altersjahr vollendet haben, müssen seit wenigstens zwei Jahren in der politischen Gemeinde wohnen.
 
@@ -123,19 +121,21 @@ als Gesetz:[^3]
 
 <sup>1</sup> Ausländerinnen und Ausländer können eingebürgert werden, wenn sie zur Einbürgerung geeignet sind. Geeignet ist, wer integriert und mit den schweizerischen und örtlichen Lebensverhältnissen vertraut ist.
 
-<sup>2</sup> Gesuchstellende Personen, die aus unverschuldetem Unvermögen die Anforderungen der Eignung aus körperlichen, geistigen oder psychischen Gründen nicht erreichen, werden unter Berücksichtigung ihrer Fähigkeiten beurteilt.
+<sup>2</sup> …\*
 
 ###### Art. 13\* Integration
 
-<sup>1</sup> Ausländerinnen und Ausländer sind integriert, wenn sie:
+<sup>1</sup> Ausländerinnen und Ausländer sind integriert, wenn sie die Integrationskriterien nach Art. 12 Abs. 1 des Bundesgesetzes über das Schweizer Bürgerrecht vom 20. Juni 2014[^7] erfüllen und:\*
 
-- a) die rechtsstaatliche Ordnung sowie die Werte der Bundesverfassung respektieren und dies in einer schriftlichen Erklärung bekunden;
-- b) den Willen zur Teilnahme am Wirtschaftsleben und zum Erwerb von Bildung bekunden;
+- a)\* …
+- b)\* …
 - c) in geordneten finanziellen Verhältnissen leben;
-- d) soziale Beziehungen am Arbeitsplatz, in Nachbarschaft, Gemeinde, Ortsteil, Quartier, Kirche oder anderen Institutionen pflegen;
-- e) die Integration der Ehegattin beziehungsweise des Ehegatten oder der eingetragenen Partnerin beziehungsweise des eingetragenen Partners fördern und unterstützen;
+- d)\* …
+- e)\* …
 - f) ihre Erziehungsverantwortung gegenüber ihren minderjährigen Kindern wahrnehmen;
 - g) über gute Deutschkenntnisse zur Verständigung mit den Behörden und der einheimischen Bevölkerung verfügen. Die Deutschkenntnisse werden durch einen Test nachgewiesen, wenn sie nicht offenkundig vorhanden sind.
+
+<sup>1<sup>bis</sup></sup> Die Ausländerin oder der Ausländer bekundet in einer schriftlichen Erklärung, die rechtsstaatliche Ordnung, insbesondere die öffentliche Sicherheit und Ordnung, sowie die Werte der Bundesverfassung zu akzeptieren.\*
 
 <sup>2</sup> Die Regierung erlässt durch Verordnung nähere Bestimmungen über die Anforderungen an die Kommunikationsfähigkeit in deutscher Sprache.
 
@@ -144,7 +144,7 @@ als Gesetz:[^3]
 <sup>1</sup> Mit den schweizerischen und örtlichen Verhältnissen ist insbesondere vertraut, wer:
 
 - a) am öffentlichen Geschehen interessiert ist, darüber Bescheid weiss und sich daran beteiligt;
-- b) die Grundsätze von Staatsaufbau und Geschichte kennt.
+- b)\* über die Grundsätze des Staatsaufbaus Bescheid weiss sowie über Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse verfügt.
 
 ## (2.3.) 3. Verfahren
 
@@ -168,9 +168,20 @@ als Gesetz:[^3]
 
 <sup>2</sup> Er führt mit der gesuchstellenden Person das Einbürgerungsgespräch.
 
-###### Art. 18 d) Gegenstandslosigkeit
+###### Art. 17a\* c<sup>bis</sup>) Abfrage der Strafregisterdaten
 
-<sup>1</sup> Der Einbürgerungsrat erklärt das Einbürgerungsgesuch einer Ausländerin oder eines Ausländers als gegenstandslos, wenn die gesuchstellende Person im Zeitpunkt der Beschlussfassung nicht mehr in der politischen Gemeinde wohnt.
+<sup>1</sup> Der Einbürgerungsrat übermittelt dem zuständigen Departement zur Abfrage der Strafregisterdaten aus dem Strafregister-Informationssystem VOSTRA Kopien:
+
+- a) des Einbürgerungsgesuchs;
+- b) von Pass und Niederlassungsbewilligung der gesuchstellenden Person sowie der in das Einbürgerungsgesuch einbezogenen Erwachsenen und Minderjährigen ab vollendetem 10. Altersjahr.
+
+<sup>2</sup> Er legt eine Bestätigung bei, dass die gesuchstellende Person sowie die in die Einbürgerung einbezogenen Erwachsenen und Minderjährigen ab vollendetem 10. Altersjahr die erforderlichen Wohnsitzdauern erfüllen.
+
+<sup>3</sup> Das zuständige Departement nimmt die Abfrage der Strafregisterdaten vor und stellt dem Einbürgerungsrat den Registerauszug zu.
+
+###### Art. 18 d) Zuständigkeit bei Wegzug in eine andere Gemeinde oder einen anderen Kanton\*
+
+<sup>1</sup> Zieht eine Ausländerin oder ein Ausländer während des Verfahrens in eine andere Gemeinde oder einen anderen Kanton weg, bleibt der Einbürgerungsrat, bei dem das Einbürgerungsgesuch hängig ist, zuständig, wenn er die Einbürgerung im amtlichen Publikationsorgan der politischen Gemeinde veröffentlicht hat. In den übrigen Fällen erklärt er das Einbürgerungsgesuch als gegenstandslos.\*
 
 ### (2.3.2.) b) Einbürgerungsbeschluss
 
@@ -197,7 +208,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Einbürgerungsrat legt das Auflagedossier am Tag nach der amtlichen Bekanntmachung während dreissig Tagen öffentlich auf.
 
-<sup>2</sup> Öffentliche Auflage und amtliche Bekanntmachung unterbleiben während der Dauer des Stillstands der Fristen nach Art. 145 Abs. 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^7].
+<sup>2</sup> Öffentliche Auflage und amtliche Bekanntmachung unterbleiben während der Dauer des Stillstands der Fristen nach Art. 145 Abs. 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^8].
 
 ###### Art. 22 c) Einsichtnahme
 
@@ -255,7 +266,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Ist die Einsprache ungültig, teilt der Einbürgerungsrat den Entscheid der Einsprecherin oder dem Einsprecher durch Verfügung mit.
 
-<sup>2</sup> Die Verfügung kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^8] mit Rekurs beim zuständigen Departement angefochten werden.
+<sup>2</sup> Die Verfügung kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^9] mit Rekurs beim zuständigen Departement angefochten werden.
 
 ###### Art. 29 b) bei gültiger Einsprache 1. Rechtliches Gehör
 
@@ -305,7 +316,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Einbürgerungsrat eröffnet der gesuchstellenden Person den Einbürgerungsbeschluss.
 
-<sup>2</sup> Die gesuchstellende Person kann den Einbürgerungsbeschluss innert vierzehn Tagen seit Eröffnung mit Rekurs beim zuständigen Departement anfechten. Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^9]. Als Rekursgründe können geltend gemacht werden:
+<sup>2</sup> Die gesuchstellende Person kann den Einbürgerungsbeschluss innert vierzehn Tagen seit Eröffnung mit Rekurs beim zuständigen Departement anfechten. Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^10]. Als Rekursgründe können geltend gemacht werden:
 
 - a) unrichtige oder unvollständige Feststellung des Sachverhalts;
 - b) Rechtswidrigkeit.
@@ -324,11 +335,11 @@ als Gesetz:[^3]
 
 ###### Art. 36 Schweizerinnen und Schweizer
 
-<sup>1</sup> Schweizerinnen und Schweizer werden nach Art. 105 der Kantonsverfassung vom 10. Juni 2001[^10] eingebürgert.
+<sup>1</sup> Schweizerinnen und Schweizer werden nach Art. 105 der Kantonsverfassung vom 10. Juni 2001[^11] eingebürgert.
 
 ###### Art. 37 Ausländische und staatenlose Jugendliche
 
-<sup>1</sup> Ausländische und staatenlose Jugendliche, welche die Voraussetzungen für die Eignung nach Art. 12 bis 14 dieses Erlasses erfüllen, werden nach Art. 106 Abs. 1 der Kantonsverfassung vom 10. Juni 2001[^11] selbständig eingebürgert.
+<sup>1</sup> Ausländische und staatenlose Jugendliche, welche über eine Niederlassungsbewilligung verfügen und die Voraussetzungen für die Eignung nach Art. 12 bis 14 dieses Erlasses erfüllen, werden nach Art. 106 Abs. 1 der Kantonsverfassung vom 10. Juni 2001[^12] selbständig eingebürgert.\*
 
 ## (3.2.) 2. Verfahren
 
@@ -350,9 +361,13 @@ als Gesetz:[^3]
 
 <sup>2</sup> Er gibt der gesuchstellenden Person Gelegenheit zur Stellungnahme und zum Rückzug des Einbürgerungsgesuchs, wenn er beabsichtigt, die Einbürgerung abzulehnen.
 
-###### Art. 41 d) Gegenstandslosigkeit
+###### Art. 40a\* c<sup>bis</sup>) Abfrage der Strafregisterdaten
 
-<sup>1</sup> Der Einbürgerungsrat erklärt das Einbürgerungsgesuch einer oder eines ausländischen oder staatenlosen Jugendlichen als gegenstandslos, wenn sie oder er im Zeitpunkt der Beschlussfassung nicht mehr in der politischen Gemeinde wohnt.
+<sup>1</sup> Für die Abfrage der Strafregisterdaten von ausländischen und staatenlosen Jugendlichen wird Art. 17a dieses Erlasses sachgemäss angewendet.
+
+###### Art. 41 d) Zuständigkeit bei Wegzug in eine andere Gemeinde oder einen anderen Kanton\*
+
+<sup>1</sup> Zieht eine ausländische oder staatenlose Jugendliche oder ein ausländischer oder staatenloser Jugendlicher während des Verfahrens in eine andere politische Gemeinde oder in einen anderen Kanton weg, bleibt der Einbürgerungsrat, bei dem das Einbürgerungsgesuch hängig ist, zuständig, wenn die Einbürgerungsverfügung des Einbürgerungsrates in Rechtskraft erwachsen ist. In den übrigen Fällen erklärt er das Einbürgerungsgesuch als gegenstandslos.\*
 
 ###### Art. 42 Beschluss
 
@@ -362,7 +377,7 @@ als Gesetz:[^3]
 
 ###### Art. 43 Rechtsschutz
 
-<sup>1</sup> Der Einbürgerungsbeschluss des Einbürgerungsrates kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^12] mit Rekurs beim zuständigen Departement angefochten werden.
+<sup>1</sup> Der Einbürgerungsbeschluss des Einbürgerungsrates kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^13] mit Rekurs beim zuständigen Departement angefochten werden.
 
 # (4.) IV. Rechtswirksamkeit von Einbürgerungsbeschlüssen
 
@@ -370,7 +385,14 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Erteilung des Kantons- und Gemeindebürgerrechts an Nichtkantonsbürgerinnen und Nichtkantonsbürger wird mit dem Beschluss der Regierung rechtswirksam.
 
-<sup>2</sup> Der Beschluss über die Erteilung des Gemeindebürgerrechts an Ausländerinnen und Ausländer wird hinfällig, wenn das Kantonsbürgerrecht aus Gründen, die in der Verantwortung der um Einbürgerung ersuchenden Person liegen, nicht innert fünf Jahren erteilt wird.
+<sup>1<sup>bis</sup></sup> Das zuständige Departement tätigt vor dem Beschluss der Regierung über die Erteilung des Kantonsbürgerrechts an Ausländerinnen und Ausländer erneut eine Abfrage der Strafregisterdaten aus dem Strafregister-Informationssystem VOSTRA. Es prüft zusätzlich:\*
+
+- a) ob die gesuchstellende Person in geordneten finanziellen Verhältnissen lebt;
+- b) die Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung, wenn seit Erteilung der Einbürgerungsbewilligung des Bundes mehr als sechs Monate verstrichen sind.
+
+<sup>1<sup>ter</sup></sup> Die Regierung lehnt die Erteilung des Kantonsbürgerrechts ab, wenn die Prüfung nach Abs. 1<sup>bis</sup> dieser Bestimmung ergibt, dass die Voraussetzungen für eine Einbürgerung nicht mehr erfüllt sind.\*
+
+<sup>2</sup> Der Beschluss über die Erteilung des Gemeindebürgerrechts an Ausländerinnen und Ausländer wird hinfällig, wenn das Kantonsbürgerrecht aus Gründen, die in der Verantwortung der um Einbürgerung ersuchenden Person liegen, nicht innert fünf Jahren erteilt wird. Das zuständige Departement schreibt das Verfahren ab.\*
 
 ###### Art. 45 Einbürgerung von Kantonsbürgerinnen und Kantonsbürgern
 
@@ -428,11 +450,36 @@ als Gesetz:[^3]
 - a) stellt das Gemeinde- und das Kantonsbürgerrecht fest;
 - b) bezeichnet die Ortsgemeinde, deren Bürgerrecht das Kind erhält, wenn im Gebiet der politischen Gemeinde mehrere Ortsgemeinden bestehen.
 
+# (6<sup>bis</sup>.) VI<sup>bis</sup>. Weitere Ortsbürgerrechte\*
+
+###### Art. 52a\* Erwerb
+
+<sup>1</sup> Wer in einer politischen Gemeinde mit mehreren Ortsgemeinden wohnt, seit wenigstens zehn Jahren das Ortsbürgerrecht einer dieser Ortsgemeinden besitzt und in dieser Zeit ununterbrochen Wohnsitz in der politischen Gemeinde hatte, erwirbt auf Gesuch das Ortsbürgerrecht einer weiteren im Gebiet dieser politischen Gemeinde bestehenden Ortsgemeinde.
+
+###### Art. 52b\* Verlust
+
+<sup>1</sup> Die Inhaberin oder der Inhaber des weiteren Ortsbürgerrechts verliert es, wenn sie oder er nach Art. 46 bis 49 dieses Erlasses aus dem st.gallischen Kantons- und Gemeindebürgerrecht oder dem st.gallischen Gemeindebürgerrecht entlassen wird.
+
+###### Art. 52c\* Verzicht
+
+<sup>1</sup> Wer das Ortsbürgerrecht von mehreren in der politischen Gemeinde bestehenden Ortsgemeinden besitzt, kann unter Beibehaltung eines Ortsbürgerrechts auf die anderen verzichten.
+
+###### Art. 52d\* Verfahren
+
+<sup>1</sup> Der Verwaltungsrat oder Bürgerrat:
+
+- a) beschliesst über den Erwerb des weiteren Ortsbürgerrechts;
+- b) stellt den Verzicht nach Art. 52c dieses Erlasses fest.
+
+<sup>2</sup> Der Beschluss über den Erwerb und die Feststellung des Verzichts können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^14] mit Rekurs beim zuständigen Departement angefochten werden.
+
 # (7.) VII. Mitwirkung im Bund
 
 ###### Art. 53 Verfahren vor Bundesbehörden
 
 <sup>1</sup> Das zuständige Departement vertritt den Kanton in den Verfahren bei den zuständigen Bundesbehörden. Der Einbürgerungsrat trifft die für die zuständigen Bundesbehörden erforderlichen Abklärungen für Einbürgerungsentscheide des Bundes.
+
+<sup>2</sup> Das zuständige Departement übermittelt Einbürgerungsgesuche von Ausländerinnen und Ausländern sowie von ausländischen und staatenlosen Jugendlichen der zuständigen Bundesbehörde zur Erteilung der Einbürgerungsbewilligung des Bundes.\*
 
 ###### Art. 54 Beschwerdeverfahren
 
@@ -440,17 +487,17 @@ als Gesetz:[^3]
 
 # (8.) VIII. Schlussbestimmungen
 
-###### Art. 55 [^13]
+###### Art. 55 [^15]
 
 ###### Art. 56 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Bürgerrechtsgesetz vom 5. Dezember 1955[^14] wird aufgehoben.
+<sup>1</sup> Das Bürgerrechtsgesetz vom 5. Dezember 1955[^16] wird aufgehoben.
 
 ###### Art. 57 Übergangsbestimmung
 
 <sup>1</sup> Für Einbürgerungsgesuche, die bei Vollzugsbeginn dieses Erlasses beim Einbürgerungsrat hängig sind, werden angewendet:
 
-- a) für die Voraussetzungen zur Erteilung des Kantons- und Gemeindebürgerrechts die Bestimmungen des Bürgerrechtsgesetzes vom 5. Dezember 1955[^15] und des Einbürgerungsreglementes der politischen Gemeinde;
+- a) für die Voraussetzungen zur Erteilung des Kantons- und Gemeindebürgerrechts die Bestimmungen des Bürgerrechtsgesetzes vom 5. Dezember 1955[^17] und des Einbürgerungsreglementes der politischen Gemeinde;
 - b) für das Verfahren die Bestimmungen dieses Erlasses.
 
 ###### Art. 58 Vollzugsbeginn
@@ -465,13 +512,41 @@ nGS 27–76
 |---|---|---|---|---|
 | Erlass | Grunderlass | 27–76 | 03.08.2010 | 01.01.2011 |
 | Art. 8 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 9, Abs. 1 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 10, Abs. 1 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 10, Abs. 1, b) | aufgehoben | 2017-052 | 15.08.2017 | 01.01.2018 |
 | Art. 11 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 11, Abs. 1 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 12, Abs. 2 | aufgehoben | 2017-052 | 15.08.2017 | 01.01.2018 |
 | Art. 13 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 13, Abs. 1 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 13, Abs. 1, a) | aufgehoben | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 13, Abs. 1, b) | aufgehoben | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 13, Abs. 1, d) | aufgehoben | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 13, Abs. 1, e) | aufgehoben | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 13, Abs. 1<sup>bis</sup> | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 14, Abs. 1, b) | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
 | Art. 15 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 17a | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 18 | Artikeltitel geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 18, Abs. 1 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 37, Abs. 1 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
 | Art. 38 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 40a | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 41 | Artikeltitel geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 41, Abs. 1 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 44, Abs. 1<sup>bis</sup> | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 44, Abs. 1<sup>ter</sup> | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 44, Abs. 2 | geändert | 2017-052 | 15.08.2017 | 01.01.2018 |
 | Art. 46 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 47 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 48 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Gliederungstitel 6<sup>bis</sup>. | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 52a | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 52b | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 52c | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 52d | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
+| Art. 53, Abs. 2 | eingefügt | 2017-052 | 15.08.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -486,6 +561,34 @@ nGS 27–76
 | 24.04.2012 | 01.01.2013 | Art. 46 | geändert | 47–149 |
 | 24.04.2012 | 01.01.2013 | Art. 47 | geändert | 47–149 |
 | 24.04.2012 | 01.01.2013 | Art. 48 | geändert | 47–149 |
+| 15.08.2017 | 01.01.2018 | Art. 9, Abs. 1 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 10, Abs. 1 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 10, Abs. 1, b) | aufgehoben | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 11, Abs. 1 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 12, Abs. 2 | aufgehoben | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 13, Abs. 1 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 13, Abs. 1, a) | aufgehoben | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 13, Abs. 1, b) | aufgehoben | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 13, Abs. 1, d) | aufgehoben | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 13, Abs. 1, e) | aufgehoben | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 13, Abs. 1<sup>bis</sup> | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 14, Abs. 1, b) | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 17a | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 18 | Artikeltitel geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 18, Abs. 1 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 37, Abs. 1 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 40a | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 41 | Artikeltitel geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 41, Abs. 1 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 44, Abs. 1<sup>bis</sup> | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 44, Abs. 1<sup>ter</sup> | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 44, Abs. 2 | geändert | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Gliederungstitel 6<sup>bis</sup>. | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 52a | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 52b | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 52c | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 52d | eingefügt | 2017-052 |
+| 15.08.2017 | 01.01.2018 | Art. 53, Abs. 2 | eingefügt | 2017-052 |
 
 [^1]: ABl 2010, 11 ff.
 [^2]: sGS 111.1.
@@ -493,12 +596,14 @@ nGS 27–76
 [^4]: sGS 111.1.
 [^5]: sGS 111.1.
 [^6]: Art. 34 des Bundesgesetzes über die Ausländerinnen und Ausländer, SR 142.20.
-[^7]: SR 272.
-[^8]: sGS 951.1.
+[^7]: Referendumsvorlage: BBl 2014, 5133.
+[^8]: SR 272.
 [^9]: sGS 951.1.
-[^10]: sGS 111.1.
+[^10]: sGS 951.1.
 [^11]: sGS 111.1.
-[^12]: sGS 951.1.
-[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^14]: nGS 27–76 (sGS 121.1).
-[^15]: nGS 27–76 (sGS 121.1).
+[^12]: sGS 111.1.
+[^13]: sGS 951.1.
+[^14]: sGS 951.1.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: nGS 27–76 (sGS 121.1).
+[^17]: nGS 27–76 (sGS 121.1).
