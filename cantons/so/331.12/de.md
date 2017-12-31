@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.12"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2017-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/331.12/versions/4677/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/331.12/versions/4678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16115"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Justizvollzug
 
 (Justizvollzugsverordnung; JUVV)
 
-Vom 24.03.2014 (Stand 01.06.2017)
+Vom 24.03.2014 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -167,31 +167,11 @@ beschliesst:
 
 <sup>3</sup> Eine besondere Vollzugsform kann von Amtes wegen angeordnet werden.
 
-###### § 16 Elektronisch überwachter Vollzug von Freiheitsstrafen ausserhalb der Vollzugseinrichtung (Electronic Monitoring, EM)
+###### § 16\* …
 
-<sup>1</sup> Auf Gesuch hin kann einer verurteilten Person die Verbüssung einer Freiheitsstrafe in der Form des Electronic Monitoring (EM) bewilligt werden.
+###### § 17\* …
 
-<sup>2</sup> EM kann zur Anwendung gelangen:
-
-- a) bei kurzen Freiheitsstrafen von mindestens 20 Tagen bis zu höchstens einem Jahr;
-- b) bei langen Freiheitsstrafen am Ende der Strafe oder anstelle des Arbeitsexternats für die Dauer von mindestens einem Monat bis zu höchstens einem Jahr.
-
-<sup>3</sup> Für die Erteilung der Bewilligung zum Vollzug einer Freiheitsstrafe in der Form des EM ist die vom Gericht ausgesprochene Freiheitsstrafe massgebend. Beim Vollzug mehrerer Freiheitsstrafen wird auf die Gesamtdauer abgestellt. Bei teilbedingten Freiheitsstrafen ist der unbedingt zu vollziehende Teil massgebend.
-
-###### § 17 Voraussetzungen und Bewilligungserteilung
-
-<sup>1</sup> Die Bewilligung zum Vollzug einer Freiheitsstrafe in der Form des EM setzt voraus, dass
-
-- a) die verurteilte Person nicht als flucht- oder gemeingefährlich gilt;
-- b) die verurteilte Person ihr Einverständnis zu dieser Vollzugsform schriftlich erklärt hat;
-- c) die verurteilte Person sich bereit erklärt, die Vollzugsbedingungen einzuhalten;
-- d) die verurteilte Person über eine Wohnung verfügt und bereit ist, die zuständigen Mitarbeitenden des AJUV während der Dauer des Vollzugs ohne Voranmeldung in die Wohnung einzulassen;
-- e) die Wohnung der verurteilten Person über die erforderliche technische Infrastruktur verfügt;
-- f) das schriftliche Einverständnis der mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen vorliegt;
-- g) die verurteilte Person eine geregelte Arbeit, Beschäftigung oder Ausbildung im Umfang von mindestens 20 Stunden pro Woche nachweist;
-- h) keine beruflichen, familiären oder anderen persönlichen Gründe gegen diese Vollzugsform sprechen.
-
-###### § 18 Vollzug des EM
+###### § 18 Vollzug des Electronic Monitoring (EM)\*
 
 <sup>1</sup> Der Abteilung Bewährungshilfe obliegen insbesondere folgende Aufgaben:
 
@@ -333,6 +313,9 @@ GS 2014, 8
 | 21.03.2017 | 01.06.2017 | § 4 Abs. 1, j) | geändert | GS 2017, 11 |
 | 21.03.2017 | 01.06.2017 | § 4 Abs. 1, k) | eingefügt | GS 2017, 11 |
 | 21.03.2017 | 01.06.2017 | § 10<sup>bis</sup> | eingefügt | GS 2017, 11 |
+| 21.03.2017 | 01.01.2018 | § 16 | aufgehoben | GS 2017, 11 |
+| 21.03.2017 | 01.01.2018 | § 17 | aufgehoben | GS 2017, 11 |
+| 21.03.2017 | 01.01.2018 | § 18 | Sachüberschrift geändert | GS 2017, 11 |
 | 21.03.2017 | 01.06.2017 | § 29<sup>bis</sup> | eingefügt | GS 2017, 11 |
 | 21.03.2017 | 01.06.2017 | § 30<sup>bis</sup> | eingefügt | GS 2017, 11 |
 
@@ -346,6 +329,9 @@ GS 2014, 8
 | § 4 Abs. 1, j) | 21.03.2017 | 01.06.2017 | geändert | GS 2017, 11 |
 | § 4 Abs. 1, k) | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
 | § 10<sup>bis</sup> | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
+| § 16 | 21.03.2017 | 01.01.2018 | aufgehoben | GS 2017, 11 |
+| § 17 | 21.03.2017 | 01.01.2018 | aufgehoben | GS 2017, 11 |
+| § 18 | 21.03.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 11 |
 | § 29<sup>bis</sup> | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
 | § 30<sup>bis</sup> | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
 
