@@ -4,361 +4,759 @@ sr: "412.101.220.48"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/293"
 title: "Ordinanza della SEFRI del 27 aprile 2015 sulla formazione professionale di base Telematica/Telematico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/293/20150601/it/xml/fedlex-data-admin-ch-eli-cc-2015-293-20150601-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/293/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-293-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
+
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Telematica/Telematico
+con attestato federale di capacità (AFC)
 
 412.101.220.48
 
-Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Telematica/Telematico <br>con attestato federale di capacità (AFC)
+del 27 aprile 2015 (Stato 1° gennaio 2018)
 
-del 27 aprile 2015 (Stato 1° giugno 2015)
+47420
 
-| 47420 | Telematica AFC/Telematico AFC |
-|---|---|
-|  | Telematikerin EFZ/Telematiker EFZ |
-|  | Télématicienne CFC/Télématicien CFC |
+Telematica AFC/Telematico AFC
+Telematikerin EFZ/Telematiker EFZ
+Télématicienne CFC/Télématicien CFC
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza 5 del 28 settembre 2007[^3] <br>sulla protezione dei giovani lavoratori (OLL 5),
+Sezione 1: Oggetto e durata
+Art. 1
 
-ordina:
-
-# Sezione 1: Oggetto e durata
-
-###### Art. 1 Profilo professionale
+Profilo professionale
 
 I telematici di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per le seguenti conoscenze, capacità e comportamenti:
+a.
 
-- a. allestiscono e configurano impianti telematici e reti e provvedono alla loro manutenzione tenendo conto dell’efficienza energetica e delle risorse;
-- b. istruiscono i clienti sulle caratteristiche delle prestazioni e sull’uso degli apparecchi di comunicazione;
-- c. dimostrano elevata mobilità quanto al posto di lavoro, spiccata comprensione tecnica, elevata disponibilità alla formazione continua, autonomia e senso di responsabilità nel modo di operare;
-- d. nel loro campo d’attività organizzano il lavoro in modo efficiente e orientato agli obiettivi, dimostrano flessibilità e indipendenza adeguate e dispongono di competenze atte a facilitare il contatto con la clientela.
+allestiscono e configurano impianti telematici e reti e provvedono alla loro
+manutenzione tenendo conto dell’efficienza energetica e delle risorse;
 
-###### Art. 2 Durata e inizio
+b.
 
-<sup>1</sup> La formazione professionale di base dura 4 anni.
+istruiscono i clienti sulle caratteristiche delle prestazioni e sull’uso degli apparecchi di comunicazione;
 
-<sup>2</sup> La formazione professionale di base per i titolari di un attestato federale di capacità di installatore elettricista o di pianificatore elettricista dura, di norma, due anni.
+c.
 
-<sup>3</sup> L’inizio della formazione professionale di base segue il calendario della relativa scuola professionale.
+dimostrano elevata mobilità quanto al posto di lavoro, spiccata comprensione tecnica, elevata disponibilità alla formazione continua, autonomia e senso
+di responsabilità nel modo di operare;
 
-# Sezione 2: Obiettivi ed esigenze
+RU 2015 1413
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 35 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
+delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-###### Art. 3 Competenze operative
+1
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative secondo gli articoli 4–6.
+412.101.220.48
+d.
 
-<sup>2</sup> Le competenze operative comprendono competenze professionali, metodologiche, sociali e personali.
+Art. 2
 
-<sup>3</sup> Tutti i luoghi di formazione collaborano allo sviluppo delle competenze operative. Essi coordinano i contenuti della formazione e delle procedure di qualificazione.
+Istruzione professionale
 
-###### Art. 4 Competenza professionale
+nel loro campo d’attività organizzano il lavoro in modo efficiente e orientato
+agli obiettivi, dimostrano flessibilità e indipendenza adeguate e dispongono
+di competenze atte a facilitare il contatto con la clientela.
+Durata e inizio
+
+1 La formazione professionale di base dura 4 anni.
+2 La formazione professionale di base per i titolari di un attestato federale di capacità
+di installatore elettricista o di pianificatore elettricista dura, di norma, due anni.
+3 L’inizio della formazione professionale di base segue il calendario della relativa
+
+scuola professionale.
+
+Sezione 2: Obiettivi ed esigenze
+Art. 3
+
+Competenze operative
+
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
+
+sotto forma di competenze operative secondo gli articoli 4–6.
+2 Le competenze operative comprendono competenze professionali, metodologiche,
+
+sociali e personali.
+3 Tutti i luoghi di formazione collaborano allo sviluppo delle competenze operative.
+
+Essi coordinano i contenuti della formazione e delle procedure di qualificazione.
+Art. 4
+
+Competenza professionale
 
 La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. compiti e funzioni aziendali;
-- b. tecnica di lavorazione;
-- c. conoscenze di base in ambito tecnologico;
-- d. documentazione tecnica;
-- e telematica e tecnica delle reti;
-- f. tecnica dei sistemi elettrici;
-- g. temi formativi interdisciplinari.
+compiti e funzioni aziendali;
 
-###### Art. 5 Competenza metodologica
+b.
+
+tecnica di lavorazione;
+
+c.
+
+conoscenze di base in ambito tecnologico;
+
+d.
+
+documentazione tecnica;
+
+e
+
+telematica e tecnica delle reti;
+
+f.
+
+tecnica dei sistemi elettrici;
+
+g.
+
+temi formativi interdisciplinari.
+
+Art. 5
+
+Competenza metodologica
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
 
-- a. tecniche di lavoro;
-- b. approccio orientato ai processi a livello operativo;
-- c. tecniche d’informazione e di comunicazione;
-- d. strategie d’apprendimento;
-- e. tecniche di creatività;
-- f. metodi di consulenza;
-- g. comportamento ecologico.
+2
 
-###### Art. 6 Competenza sociale e personale
+a.
 
-La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
+tecniche di lavoro;
 
-- a. senso di responsabilità;
-- b. apprendimento permanente;
-- c. capacità di comunicazione;
-- d. capacità di gestire i conflitti;
-- e. capacità di lavorare in gruppo;
-- f. forme comportamentali;
-- g. capacità di lavorare sotto pressione.
+b.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+approccio orientato ai processi a livello operativo;
 
-###### Art. 7
+c.
 
-<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi tre settori.
+tecniche d’informazione e di comunicazione;
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+d.
 
-<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+strategie d’apprendimento;
 
-<sup>4</sup>
+Formazione professionale di base Telematica/Telematico
+con AFC. O della SEFRI
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
+e.
 
-- a. lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di infortuni che presumibilmente i giovani, per scarsa consapevolezza della sicurezza o per scarsa esperienza o formazione, non possono riconoscere o evitare;
-- b. lavori che comportano un notevole pericolo d’incendio, di esplosione, d’infortunio, di malattia o d’intossicazione;
-- c. lavori ad altezze pericolose.
+tecniche di creatività;
 
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+f.
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+metodi di consulenza;
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+g.
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su 3–4 giorni alla settimana per tutta la durata della formazione professionale di base.
+comportamento ecologico.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1800 lezioni. Di queste, 160 sono dedicate all’insegnamento dello sport.
+Art. 6
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 38 e massima di 40 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+412.101.220.48
 
-<sup>4</sup> Nel corso dei primi sette semestri le persone in formazione assolvono un periodo di pratica della durata di tre mesi. Il periodo di pratica serve ad acquisire le competenze operative necessarie per collegare le parti elettriche degli impianti telematici alle reti a bassa tensione e metterle in funzione. Il periodo di pratica viene assolto in un’azienda che dispone di un’autorizzazione per formare apprendisti e di un’autorizzazione generale d’installazione conformemente all’ordinanza del 7 novembre 2001[^4] sugli impianti a bassa tensione (OIBT).
+Competenza sociale e personale
 
-###### Art. 9 Lingua d’insegnamento
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti
+ambiti:
+a.
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+senso di responsabilità;
 
-<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+b.
 
-<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+apprendimento permanente;
 
-# Sezione 5: Piano di formazione e cultura generale
+c.
 
-###### Art. 10 Piano di formazione
+capacità di comunicazione;
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+d.
 
-<sup>2</sup>
+capacità di gestire i conflitti;
 
-Il piano di formazione:
+e.
 
-- a. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione;
-- b. riporta la griglia delle lezioni della scuola professionale;
-- c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+capacità di lavorare in gruppo;
 
-<sup>3</sup>
+f.
 
-Al piano di formazione sono allegati:
+forme comportamentali;
 
-- a. l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione;
-- b. le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+g.
 
-###### Art. 11 Cultura generale
+capacità di lavorare sotto pressione.
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 75
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-# Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-<sup>1</sup> Sono autorizzate a formare persone in formazione le aziende gestite da un responsabile tecnico in possesso di un titolo della formazione professionale superiore in ambito pertinente o di un diploma di scuola universitaria in ambito pertinente.
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-<sup>2</sup>
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
 
-- a. attestato federale di capacità di telematico AFC e almeno due anni di esperienza professionale nel campo d’insegnamento;
-- b. attestato federale di capacità di telematico qualificato e almeno due anni di esperienza professionale nel campo d’insegnamento;
-- c. titolo della formazione professionale superiore in ambito pertinente con almeno tre anni di esperienza professionale nel campo d’insegnamento.
-- d. diploma di scuola universitaria in ambito pertinente con almeno tre anni di esperienza professionale nel campo d’insegnamento.
+5
 
-###### Art. 13 Numero massimo di persone in formazione
+Nuovo testo giusta il n. II 35 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+3
 
-<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+412.101.220.48
 
-<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione, con almeno due anni di esperienza professionale nel campo d’insegnamento specifico.
+Istruzione professionale
 
-<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione, una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 8
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione <br>e documentazione delle prestazioni
+Parti svolte dai luoghi di formazione
 
-###### Art. 14 Documentazione dell’apprendimento
+1 La formazione professionale pratica si svolge in media su 3–4 giorni alla settimana
 
-<sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
+per tutta la durata della formazione professionale di base.
+2 L’insegnamento scolastico obbligatorio comprende 1800 lezioni. Di queste, 160
 
-<sup>2</sup> Il formatore controlla e firma la documentazione dell’apprendimento almeno una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+sono dedicate all’insegnamento dello sport.
+3 I corsi interaziendali hanno una durata complessiva minima di 38 e massima di
 
-###### Art. 15 Rapporto di formazione
+40 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
+non si svolgono corsi interaziendali.
+4 Nel corso dei primi sette semestri le persone in formazione assolvono un periodo di
 
-<sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
+pratica della durata di tre mesi. Il periodo di pratica serve ad acquisire le competenze
+operative necessarie per collegare le parti elettriche degli impianti telematici alle reti
+a bassa tensione e metterle in funzione. Il periodo di pratica viene assolto in
+un’azienda che dispone di un’autorizzazione per formare apprendisti e di
+un’autorizzazione generale d’installazione conformemente all’ordinanza del
+7 novembre 20016 sugli impianti a bassa tensione (OIBT).
+Art. 9
 
-<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure e le decisioni adottate vengono messe per iscritto.
+Lingua d’insegnamento
 
-<sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e riporta l’esito nel successivo rapporto di formazione.
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-<sup>4</sup> Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
+la scuola professionale.
+2 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
 
-###### Art. 16 Documentazione delle prestazioni nella scuola professionale
+lingua nazionale o in inglese.
+3 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-Le scuole professionali documentano le prestazioni delle persone in formazione nei campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e consegnano alle persone in formazione una pagella alla fine di ogni semestre.
+Sezione 5: Piano di formazione e cultura generale
+Art. 10
 
-###### Art. 17 Documentazione delle prestazioni nei corsi interaziendali
+Piano di formazione
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze per ogni corso interaziendale.
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
 
-<sup>2</sup> I controlli delle competenze vengono espressi in note. Queste confluiscono nel calcolo della nota dei luoghi di formazione.
+di formazione emanato dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione:
 
-# Sezione 8: Procedure di qualificazione
+a.
 
-###### Art. 18 Ammissione
+6
+
+4
+
+riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina
+RS 734.27
+
+Formazione professionale di base Telematica/Telematico
+con AFC. O della SEFRI
+
+412.101.220.48
+
+quali competenze operative vengono trasmesse e apprese in ciascun luogo di
+formazione;
+b.
+
+riporta la griglia delle lezioni della scuola professionale;
+
+c.
+
+designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
+
+d.
+
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
+
+qualità della formazione professionale di base con indicazione del centro di distribuzione.7
+Art. 11
+
+Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20068 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+Sezione 6:
+Requisiti per gli operatori della formazione nell’azienda di tirocinio
+Art. 12
+
+Requisiti professionali minimi richiesti ai formatori
+
+1 Sono autorizzate a formare persone in formazione le aziende gestite da un respon-
+
+sabile tecnico in possesso di un titolo della formazione professionale superiore in
+ambito pertinente o di un diploma di scuola universitaria in ambito pertinente.
+2 I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+
+7
+
+8
+
+a.
+
+attestato federale di capacità di telematico AFC e almeno due anni di esperienza professionale nel campo d’insegnamento;
+
+b.
+
+attestato federale di capacità di telematico qualificato e almeno due anni di
+esperienza professionale nel campo d’insegnamento;
+
+c.
+
+titolo della formazione professionale superiore in ambito pertinente con almeno tre anni di esperienza professionale nel campo d’insegnamento.
+
+d.
+
+diploma di scuola universitaria in ambito pertinente con almeno tre anni di
+esperienza professionale nel campo d’insegnamento.
+
+Nuovo testo giusta il n. III 13 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+RS 412.101.241
+
+5
+
+412.101.220.48
+Art. 13
+
+Istruzione professionale
+
+Numero massimo di persone in formazione
+
+1 Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascu-
+
+no almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+2 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+3 È considerato specialista il titolare di un attestato federale di capacità o di una
+
+qualifica equivalente nel campo della persona in formazione, con almeno due anni di
+esperienza professionale nel campo d’insegnamento specifico.
+4 Nelle aziende che possono impiegare solo una persona in formazione, una seconda
+
+persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+Sezione 7:
+Documentazione dell’apprendimento, rapporto di formazione e
+documentazione delle prestazioni
+Art. 14
+
+Documentazione dell’apprendimento
+
+1 Nel corso della formazione professionale pratica la persona in formazione tiene
+
+una documentazione dell’apprendimento in cui annota regolarmente i principali
+lavori eseguiti in relazione alle competenze operative da acquisire.
+2 Il formatore controlla e firma la documentazione dell’apprendimento almeno una
+
+volta al semestre. La discute con la persona in formazione almeno una volta al
+semestre.
+Art. 15
+
+Rapporto di formazione
+
+1 Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto
+
+dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione
+professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei
+corsi interaziendali. Discute il rapporto con la persona in formazione.
+2 Se necessario, il formatore e la persona in formazione concordano misure per il
+
+raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure
+e le decisioni adottate vengono messe per iscritto.
+3 Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concorda-
+
+te e riporta l’esito nel successivo rapporto di formazione.
+4 Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della forma-
+
+zione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
+6
+
+Formazione professionale di base Telematica/Telematico
+con AFC. O della SEFRI
+
+Art. 16
+
+412.101.220.48
+
+Documentazione delle prestazioni nella scuola professionale
+
+Le scuole professionali documentano le prestazioni delle persone in formazione nei
+campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e consegnano alle persone in formazione una pagella alla fine di ogni semestre.
+Art. 17
+
+Documentazione delle prestazioni nei corsi interaziendali
+
+1 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
+
+formazione mediante controlli delle competenze per ogni corso interaziendale.
+2 I controlli delle competenze vengono espressi in note. Queste confluiscono nel
+
+calcolo della nota dei luoghi di formazione.
+
+Sezione 8: Procedure di qualificazione
+Art. 18
+
+Ammissione
 
 È ammesso alla procedura di qualificazione chi ha assolto la formazione professionale di base:
+a.
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno cinque anni nel ramo d’attività; e
-  - 3. rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+secondo le disposizioni della presente ordinanza;
 
-###### Art. 19 Oggetto
+b.
 
-Nella procedura di qualificazione occorre dimostrare di aver acquisito le competenze operative di cui agli articoli 4–6.
+in un istituto di formazione autorizzato dal Cantone; o
 
-###### Art. 20 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+c.
 
-<sup>1</sup>
+al di fuori di un ciclo di formazione regolamentato, se
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno cinque anni nel ramo
+d’attività; e
+3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
+qualificazione.
 
-Nella procedura di qualificazione con esame finale vengono esaminate, nel modo indicato, le competenze operative dei seguenti campi di qualificazione:
+Art. 19
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 14 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento;
-- b. «conoscenze professionali», della durata di 6 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora e mezza;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Oggetto
 
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+Nella procedura di qualificazione occorre dimostrare di aver acquisito le competenze
+operative di cui agli articoli 4–6.
+Art. 20
 
-###### Art. 21 Superamento, calcolo e ponderazione delle note
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
-<sup>1</sup>
+1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
 
-La procedura di qualificazione con esame finale è superata se:
+indicato, le competenze operative dei seguenti campi di qualificazione:
+a.
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4;
-- b. per il campo di qualificazione «conoscenze professionali» viene attribuito almeno il 4; e
-- c. la nota complessiva raggiunge almeno il 4.
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di
+14 ore. L’esame per questo campo di qualificazione ha luogo verso la fine
+della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa
+come ausilio la consultazione della documentazione dell’apprendimento;
+7
 
-<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione.
+412.101.220.48
 
-<sup>3</sup> Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a
+Istruzione professionale
 
-- a. insegnamento professionale;
-- b. corsi interaziendali.
+b.
 
-<sup>4</sup> Per nota dell’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle 8 note delle pagelle semestrali.
+«conoscenze professionali», della durata di 6 ore. L’esame per questo campo
+di qualificazione ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale,
+la durata massima è di un’ora e mezza;
 
-<sup>5</sup> Per nota dei corsi interaziendali si intende la media arrotondata al punto o al mezzo punto della somma delle note conseguite nei 4 controlli delle competenze.
+c.
 
-<sup>6</sup>
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20069 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
-- a. lavoro pratico: 40 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota dei luoghi di formazione: 20 per cento.
+d’esame.
+Art. 21
 
-###### Art. 22 Ripetizioni
+Superamento, calcolo e ponderazione delle note
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr.
+1 La procedura di qualificazione con esame finale è superata se:
 
-<sup>2</sup> Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+a.
 
-<sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4;
 
-<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+b.
 
-###### Art. 23 Caso particolare
+per il campo di qualificazione «conoscenze professionali» viene attribuito
+almeno il 4; e
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza viene meno la nota dei luoghi di formazione.
+c.
 
-<sup>2</sup>
+la nota complessiva raggiunge almeno il 4.
 
-Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
+2 La nota complessiva è data dalla media, arrotondata a un decimale, della somma
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 30 per cento;
-- c. cultura generale: 20 per cento.
+delle note dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione.
+3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
 
-# Sezione 9: Attestazioni e titolo
+delle note relative a
+a.
 
-###### Art. 24
+insegnamento professionale;
 
-<sup>1</sup> Chi ha superato la procedura di qualificazione consegue l’attestato federale di capacità (AFC).
+b.
 
-<sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «telematica AFC/telematico AFC».
+corsi interaziendali.
 
-<sup>3</sup>
+4 Per nota dell’insegnamento professionale si intende la media arrotondata al punto o
 
-Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
+al mezzo punto della somma delle 8 note delle pagelle semestrali.
+5 Per nota dei corsi interaziendali si intende la media arrotondata al punto o al mezzo
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 23 capoverso 1, la nota dei luoghi di formazione.
+punto della somma delle note conseguite nei 4 controlli delle competenze.
+6 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
 
-# Sezione 10: Sviluppo della qualità e organizzazione
+ponderazione:
+a.
 
-###### Art. 25 Commissione svizzera per lo sviluppo professionale e la qualità <br>dei telematici AFC
+lavoro pratico: 40 per cento;
 
-<sup>1</sup>
+b.
 
-La Commissione svizzera per lo sviluppo professionale e la qualità dei telematici AFC è composta da:
+conoscenze professionali: 20 per cento;
 
-- a. cinque rappresentanti dell’Unione svizzera degli installatori elettricisti (USIE);
-- b. un rappresentante dell’associazione svizzera istruttori elettricisti *Schweizerischer Elektro-Instruktoren Verband* (*SEIV);*
-- c. un rappresentante dell’associazione svizzera dei docenti di meccanica, elettronica e informatica *Schweizerischer Maschinenbau-Elektro- und Informatikfachlehrer Verband* (*SMEIV);*
-- d. un rappresentante della Confederazione e uno dei Cantoni.
+c.
 
-<sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
+cultura generale: 20 per cento;
 
-<sup>3</sup> La Commissione si autocostituisce.
+d.
 
-<sup>4</sup>
+nota dei luoghi di formazione: 20 per cento.
 
-Essa svolge in particolare i seguenti compiti:
+Art. 22
 
-- a. verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
-- b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
-- c. chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di formazione, qualora gli sviluppi osservati lo rendano necessario;
-- d. esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
-- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
+Ripetizioni
 
-# Sezione 11: Disposizioni finali
+1 La
 
-###### Art. 26 Abrogazione di altri atti normativi
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr.
 
-<sup>1</sup> È abrogata l’ordinanza del 20 dicembre 2006[^7] sulla formazione professionale di base di telematico con attestato federale di capacità (AFC).
+9
 
-<sup>2</sup> È revocata l’approvazione del piano di formazione di telematico del 20 dicembre 2006.
+8
 
-###### Art. 27 Disposizioni transitorie
+RS 412.101.241
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di telematico AFC prima del 1<sup>°</sup>gennaio 2015 la portano a termine in base al diritto anteriore.
+Formazione professionale di base Telematica/Telematico
+con AFC. O della SEFRI
 
-<sup>2</sup> Chi ripete l’esame finale di tirocinio per telematico AFC entro il 31 dicembre 2020 viene valutato, su richiesta, in base al diritto anteriore.
+412.101.220.48
 
-###### Art. 28 Entrata in vigore
+2 Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto intera-
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° giugno 2015.
+mente.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
 
-<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 18–24) entrano in vigore il 1° gennaio 2019.
+professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno
+due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di
+formazione fanno stato solo le nuove note.
+4 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazienda-
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 734.27
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RU 2007 613
+li, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi
+interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato
+solo le nuove note.
+Art. 23
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
+viene meno la nota dei luoghi di formazione.
+2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 30 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Sezione 9: Attestazioni e titolo
+Art. 24
+1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
+
+capacità (AFC).
+2 L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmen-
+
+te protetto di «telematica AFC/telematico AFC».
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
+
+cazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 23 capoverso 1, la nota dei luoghi di formazione.
+
+9
+
+412.101.220.48
+
+Istruzione professionale
+
+Sezione 10: Sviluppo della qualità e organizzazione
+Art. 25
+
+Commissione svizzera per lo sviluppo professionale e la qualità dei
+telematici AFC
+
+1 La Commissione svizzera per lo sviluppo professionale e la qualità dei telematici
+
+AFC è composta da:
+a.
+
+cinque rappresentanti dell’Unione svizzera degli installatori elettricisti
+(USIE);
+
+b.
+
+un rappresentante dell’associazione svizzera istruttori elettricisti Schweizerischer Elektro-Instruktoren Verband (SEIV);
+
+c.
+
+un rappresentante dell’associazione svizzera dei docenti di meccanica, elettronica e informatica Schweizerischer Maschinenbau-Elektro- und Informatikfachlehrer Verband (SMEIV);
+
+d.
+
+un rappresentante della Confederazione e uno dei Cantoni.
+
+2 Le regioni linguistiche sono adeguatamente rappresentate.
+3 La Commissione si autocostituisce.
+4 Essa svolge in particolare i seguenti compiti:
+
+a.
+
+verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto
+di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+
+b.
+
+chiede alla competente organizzazione del mondo del lavoro di presentare
+alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
+
+c.
+
+chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di
+formazione, qualora gli sviluppi osservati lo rendano necessario;
+
+d.
+
+esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
+
+e.
+
+esprime un parere riguardo agli strumenti per la promozione della qualità
+della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
+
+Sezione 11: Disposizioni finali
+Art. 26
+
+Abrogazione di altri atti normativi
+
+1 È abrogata l’ordinanza del 20 dicembre 200610 sulla formazione professionale di
+
+base di telematico con attestato federale di capacità (AFC).
+10
+
+10
+
+RU 2007 613
+
+Formazione professionale di base Telematica/Telematico
+con AFC. O della SEFRI
+
+412.101.220.48
+
+2 È revocata l’approvazione del piano di formazione di telematico del 20 dicembre
+
+2006.
+Art. 27
+
+Disposizioni transitorie
+
+1 Le
+
+persone che hanno iniziato la formazione di telematico AFC prima del
+1° gennaio 2015 la portano a termine in base al diritto anteriore.
+
+2 Chi ripete l’esame finale di tirocinio per telematico AFC entro il 31 dicembre 2020
+
+viene valutato, su richiesta, in base al diritto anteriore.
+Art. 28
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° giugno 2015.
+2 Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo
+
+(art. 18–24) entrano in vigore il 1° gennaio 2019.
+
+11
+
+412.101.220.48
+
+12
+
+Istruzione professionale
