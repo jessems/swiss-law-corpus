@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Fernmeldegesetz vom 30. April 1997 (FMG)"
 short: "FMG"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20171201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Fernmeldegesetz
 784.10
 
 (FMG)
-vom 30. April 1997 (Stand am 1. Dezember 2017)
+vom 30. April 1997 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 36 der Bundesverfassung1,2
@@ -1065,39 +1065,42 @@ begründet keinen Anspruch auf Entschädigung.
 5. Kapitel: Fernmeldeanlagen
 Art. 3166
 
-Anbieten, Inverkehrbringen und Inbetriebnahme
+Anbieten, Bereitstellen auf dem Markt67 und Inbetriebnahme
 
-1 Der Bundesrat kann technische Vorschriften über das Anbieten, das Inverkehrbrin-
+1 Der Bundesrat kann technische Vorschriften über das Anbieten, das Bereitstellen
 
-gen und die Inbetriebnahme von Fernmeldeanlagen festlegen, insbesondere hinsichtlich grundlegender fernmeldetechnischer Anforderungen sowie der Konformitätsbewertung, Konformitätsbescheinigung, Konformitätserklärung, Kennzeichnung,
-Anmeldung und Nachweispflicht (Art. 3 des BG vom 6. Okt. 199567 über die technischen Handelshemmnisse).
+auf dem Markt und die Inbetriebnahme von Fernmeldeanlagen festlegen, insbesondere hinsichtlich grundlegender fernmeldetechnischer Anforderungen sowie der
+Konformitätsbewertung, Konformitätsbescheinigung, Konformitätserklärung, Kennzeichnung, Anmeldung und Nachweispflicht (Art. 3 des BG vom 6. Okt. 199568 über
+die technischen Handelshemmnisse).
 2 Hat der Bundesrat in Vorschriften grundlegende fernmeldetechnische Anforderungen nach Absatz 1 festgelegt, so konkretisiert das Bundesamt diese Anforderungen
 in der Regel, indem es:
+
+a.
 
 65
 66
 67
+68
 
 16
 
-a.
-
 technische Normen bezeichnet, bei deren Einhaltung vermutet wird, dass
 auch die grundlegenden Anforderungen erfüllt sind; oder
-
-b.
-
-technische Normen oder andere Festlegungen für verbindlich erklärt.
-
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
+Ausdruck gemäss Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5607; BBl 2016 7133). Die Änderung wurde im ganzen Text berücksichtigt.
 SR 946.51
 
 784.10
 
 Fernmeldegesetz
+
+b.
+
+technische Normen oder andere Festlegungen für verbindlich erklärt.
 
 3 Bei der Umsetzung von Absatz 2 berücksichtigt das Bundesamt die internationalen
 
@@ -1105,10 +1108,10 @@ Normen; Abweichungen bedürfen der Zustimmung des Staatssekretariats für Wirtsc
 4 Hat der Bundesrat keine grundlegenden fernmeldetechnischen Anforderungen nach
 
 Absatz 1 festgelegt oder hat das Bundesamt diese nicht nach Absatz 2 konkretisiert,
-so muss die Person, die eine Fernmeldeanlage anbietet, in Verkehr bringt oder in
-Betrieb nimmt, dafür sorgen, dass diese den anerkannten Regeln der Fernmeldetechnik entspricht. Als solche Regeln gelten in erster Linie die international harmonisierten technischen Normen. Wo solche fehlen, sind die technischen Spezifikationen
-des Bundesamtes und, soweit auch keine solchen bestehen, die nationalen Normen
-zu beachten.
+so muss die Person, die eine Fernmeldeanlage anbietet, auf dem Markt bereitstellt69
+oder in Betrieb nimmt, dafür sorgen, dass diese den anerkannten Regeln der Fernmeldetechnik entspricht. Als solche Regeln gelten in erster Linie die international
+harmonisierten technischen Normen. Wo solche fehlen, sind die technischen Spezifikationen des Bundesamtes und, soweit auch keine solchen bestehen, die nationalen
+Normen zu beachten.
 5 Wenn Gründe der fernmeldetechnischen Sicherheit es erfordern, kann das Bundes-
 
 amt vorschreiben, dass Fernmeldeanlagen nur an besonders befähigte Personen
@@ -1117,46 +1120,61 @@ Art. 32
 
 Erstellen und Betreiben
 
-Eine Fernmeldeanlage darf nur erstellt und betrieben werden, wenn sie zum Zeitpunkt ihres erstmaligen Inverkehrbringens, Erstellens oder Inbetriebnehmens den
-dafür geltenden Vorschriften entsprach und in diesem Zustand erhalten wurde. Der
-Bundesrat kann Ausnahmen festlegen.68
-Art. 32a69
+Eine Fernmeldeanlage darf nur erstellt und betrieben werden, wenn sie zum Zeitpunkt ihres erstmaligen Bereitstellens auf dem Markt, Erstellens oder Inbetriebnehmens den dafür geltenden Vorschriften entsprach und in diesem Zustand erhalten
+wurde. Der Bundesrat kann Ausnahmen festlegen.70
+Art. 32a71
 
 Fernmeldeanlagen zur Wahrung der öffentlichen Sicherheit
 
-Der Bundesrat regelt das Anbieten, das Inverkehrbringen, die Inbetriebnahme, das
-Erstellen und das Betreiben von Fernmeldeanlagen, die von Behörden im Interesse
-der öffentlichen Sicherheit eingesetzt werden müssen.
+Der Bundesrat regelt das Anbieten, das Bereitstellen auf dem Markt, die Inbetriebnahme, das Erstellen und das Betreiben von Fernmeldeanlagen, die von Behörden
+im Interesse der öffentlichen Sicherheit eingesetzt werden müssen.
+Art. 32b72
+
+Verbot störender Anlagen und Vorrichtungen
+
+1 Es ist verboten, Fernmeldeanlagen und andere Vorrichtungen, die dazu bestimmt
+
+sind, den Fernmeldeverkehr oder den Rundfunk zu stören oder zu verhindern, herzustellen, zu importieren, anzubieten, auf dem Markt bereitzustellen, zu besitzen, in
+Betrieb zu nehmen, zu erstellen oder zu betreiben.
+2 Artikel 32a bleibt vorbehalten.
+
+69
+70
+71
+72
+
+Ausdruck gemäss Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5607; BBl 2016 7133). Die Änderung wurde im ganzen Text berücksichtigt.
+Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April
+2007 (AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS
+2017 5607; BBl 2016 7133).
+
+17
+
+784.10
 Art. 33
+
+Fernmeldeverkehr
 
 Kontrolle
 
-1 Um zu kontrollieren, ob die Vorschriften über das Anbieten, das Inverkehrbringen,
+1 Um zu kontrollieren, ob die Vorschriften über das Anbieten, das Bereitstellen auf
 
-die Inbetriebnahme, das Erstellen oder das Betreiben von Fernmeldeanlagen eingehalten werden, kann das Bundesamt zu den üblichen Arbeitszeiten die Räume betreten, in welchen sich die Anlagen befinden.
+dem Markt, die Inbetriebnahme, das Erstellen oder das Betreiben von Fernmeldeanlagen eingehalten werden, kann das Bundesamt zu den üblichen Arbeitszeiten die
+Räume betreten, in welchen sich die Anlagen befinden.
+
 2 Der Bundesrat regelt das Zutrittsrecht zu Fernmeldeanlagen, die militärischen Ge-
 
 heimhaltungsvorschriften unterstehen.
 3 Entspricht eine Fernmeldeanlage den Vorschriften nicht, so trifft das Bundesamt
 
 die nötigen Massnahmen. Es kann insbesondere das Erstellen und Betreiben sowie
-das Anbieten und Inverkehrbringen einschränken oder verbieten, die Herstellung des
-vorschriftsgemässen Zustandes oder den Rückruf anordnen oder die Anlage entschädigungslos beschlagnahmen.
-
-68
-69
-
-Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April
-2007 (AS 2007 921; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-
-17
-
-784.10
-
-Fernmeldeverkehr
-
+das Anbieten und Bereitstellen auf dem Markt einschränken oder verbieten, die
+Herstellung des vorschriftsgemässen Zustandes oder den Rückruf anordnen oder die
+Anlage entschädigungslos beschlagnahmen.
 Art. 34
 
 Störung
@@ -1164,15 +1182,14 @@ Störung
 1 Stört eine Fernmeldeanlage den Fernmeldeverkehr oder den Rundfunk, so kann das
 
 Bundesamt die Betreiberin verpflichten, die Fernmeldeanlage auf eigene Kosten zu
-ändern oder den Betrieb einzustellen, auch wenn sie den Vorschriften über ihr Anbieten, ihr Inverkehrbringen, ihre Inbetriebnahme, ihr Erstellen und ihr Betreiben
-entspricht.
+ändern oder den Betrieb einzustellen, auch wenn sie den Vorschriften über ihr Anbieten, ihr Bereitstellen auf dem Markt, ihre Inbetriebnahme, ihr Erstellen und ihr
+Betreiben entspricht.
+1bis Das Bundesamt kann das Anbieten und das Bereitstellen auf dem Markt von
 
-1bis Das Bundesamt kann das Anbieten und das Inverkehrbringen von Funkanlagen
-
-einschränken oder verbieten, wenn diese Störungen von Anwendungen des Frequenzspektrums, die einen erhöhten Schutz erfordern, verursachen oder verursachen
-können. Dies gilt auch dann, wenn die Funkanlagen den Vorschriften über das
-Anbieten und das Inverkehrbringen entsprechen.70
-
+Funkanlagen einschränken oder verbieten, wenn diese Störungen von Anwendungen
+des Frequenzspektrums, die einen erhöhten Schutz erfordern, verursachen oder
+verursachen können. Dies gilt auch dann, wenn die Funkanlagen den Vorschriften
+über das Anbieten und das Bereitstellen auf dem Markt entsprechen.73
 1ter Der Bundesrat regelt, unter welchen Voraussetzungen die folgenden Behörden zu
 den nachstehenden Zwecken eine störende Fernmeldeanlage erstellen, in Betrieb
 nehmen oder betreiben können:
@@ -1184,14 +1201,36 @@ Polizei- und Strafvollzugsbehörden zur Gewährleistung der öffentlichen Sicher
 b.
 
 der Nachrichtendienst des Bundes zur Gewährleistung des Schutzes und der
-Sicherheit seiner Mitarbeiterinnen und Mitarbeiter, Informationen und Einrichtungen.71
+Sicherheit seiner Mitarbeiterinnen und Mitarbeiter, Informationen und Einrichtungen.74
 
 1quater Beeinträchtigen rechtmässige Störungen andere öffentliche Interessen oder
-Interessen Dritter übermässig, so wird Absatz 1 angewendet.72
+Interessen Dritter übermässig, so wird Absatz 1 angewendet.75
+
+73
+
+74
+
+75
+
+18
+
+Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951).
+Fassung gemäss Anhang Ziff. 2 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
+(AS 2010 2617; BBl 2008 7275).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951). Fassung gemäss Anhang Ziff. II 13 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095;
+BBl 2014 2105).
+Eingefügt durch Anhang Ziff. II 13 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+
+784.10
+
+Fernmeldegesetz
+
 2 Um den Ursprung von Störungen des Fernmeldeverkehrs und des Rundfunks zu
 bestimmen, hat das Bundesamt Zutritt zu allen Fernmeldeanlagen.
 
-Art. 34a73
+Art. 34a76
 
 Datenbearbeitung und Amtshilfe
 
@@ -1205,49 +1244,24 @@ Inanspruchnahme von Grund und Boden
 
 sen, Fusswege, öffentliche Plätze, Flüsse, Seen sowie Ufer) sind verpflichtet, den
 Anbieterinnen von Fernmeldediensten die Benutzung dieses Bodens für Bau und
-
-70
-
-71
-
-72
-73
-
-18
-
-Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951).
-Fassung gemäss Anhang Ziff. 2 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951). Fassung gemäss Anhang Ziff. II 13 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095;
-BBl 2014 2105).
-Eingefügt durch Anhang Ziff. II 13 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
-Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-
-784.10
-
-Fernmeldegesetz
-
 Betrieb von Leitungen und öffentlichen Sprechstellen zu bewilligen, sofern diese
-Einrichtungen den Gemeingebrauch nicht beeinträchtigen.74
+Einrichtungen den Gemeingebrauch nicht beeinträchtigen.77
 2 Anbieterinnen von Fernmeldediensten nehmen Rücksicht auf den Zweck und die
 
 Nutzung des in Anspruch genommenen Grundstücks und tragen die Kosten für die
-Wiederherstellung des ursprünglichen Zustandes.75 Sie sind verpflichtet, ihre Leitungen zu verlegen, wenn von der Grundeigentümerin oder vom Grundeigentümer eine
+Wiederherstellung des ursprünglichen Zustandes.78 Sie sind verpflichtet, ihre Leitungen zu verlegen, wenn von der Grundeigentümerin oder vom Grundeigentümer eine
 Benützung des Grundstücks beabsichtigt ist, die sich mit der Leitungsführung nicht
 verträgt.
 
 3 Der Bundesrat regelt die Einzelheiten, namentlich die Koordinationspflicht der
 
 Anbieterinnen sowie die Voraussetzungen für die Verlegung von Leitungen und
-öffentlichen Sprechstellen.76
+öffentlichen Sprechstellen.79
 4 Die Bewilligung ist in einem einfachen und raschen Verfahren zu erteilen. Ausser
 
 kostendeckenden Gebühren darf eine Entschädigung für die Inanspruchnahme von
 Grund und Boden, soweit sie den Gemeingebrauch nicht beeinträchtigt, nicht verlangt werden.
-Art. 35a77
+Art. 35a80
 
 Weitere Anschlüsse
 
@@ -1260,6 +1274,28 @@ weitere Anschlüsse dulden, wenn Mieter oder Pächter sie verlangen und die Kost
 Anschluss von Liegenschaften nach Massgabe kantonaler Erschliessungsbestimmungen bleibt vorbehalten.
 
 3 Nutzungsentgelte dürfen nicht erhoben werden, wenn:
+76
+77
+78
+79
+80
+
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Eingefügt durch Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
+
+19
+
+784.10
+
+Fernmeldeverkehr
 
 a.
 
@@ -1280,38 +1316,17 @@ Enteignungs- und Mitbenutzungsrecht
 
 1 Liegt die Erstellung einer Fernmeldeanlage im öffentlichen Interesse, so erteilt das
 
-Departement das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 193078.
-74
-75
-76
-77
-78
-
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Eingefügt durch Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-SR 711
-
-19
-
-784.10
-
-Fernmeldeverkehr
+Departement das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 193081.
 
 2 Das Bundesamt kann auf Antrag aus Gründen des öffentlichen Interesses, nament-
 
 lich um den Anliegen der Raumplanung, des Landschafts-, Heimat-, Umwelt, Naturund Tierschutzes oder technischen Schwierigkeiten Rechnung zu tragen, Anbieterinnen von Fernmeldediensten verpflichten, Dritten gegen angemessenes Entgelt die
 Mitbenutzung ihrer Fernmeldeanlagen und anderen Anlagen, wie Kabelkanäle und
-Sendestandorte, zu gestatten, wenn die Anlagen über ausreichende Kapazität verfügen.79
+Sendestandorte, zu gestatten, wenn die Anlagen über ausreichende Kapazität verfügen.82
 3 Unter denselben Voraussetzungen kann das Bundesamt Anbieterinnen von Fern-
 
-meldediensten verpflichten, Fernmeldeanlagen und andere Anlagen, wie Kabelkanäle und Sendestandorte, gemeinsam zu installieren und zu nutzen.80
-Art. 3781
+meldediensten verpflichten, Fernmeldeanlagen und andere Anlagen, wie Kabelkanäle und Sendestandorte, gemeinsam zu installieren und zu nutzen.83
+Art. 3784
 
 Eigentum an Leitungen
 
@@ -1324,38 +1339,17 @@ oder von Dritten erworben haben.
 Leitung oder den Kabelkanal einer Anbieterin von Fernmeldediensten beschädigen,
 haften bei Vorsatz oder grober Fahrlässigkeit für den Schaden.
 
-6. Kapitel: Abgaben
-Art. 3882
-
-Abgabe zur Finanzierung der Grundversorgung
-
-1 Das Bundesamt erhebt bei den Anbieterinnen von Fernmeldediensten eine Abgabe,
-
-deren Ertrag ausschliesslich zur Finanzierung der ungedeckten Kosten der Grundversorgung nach Artikel 16 und der Kosten für die Verwaltung des Finanzierungsmechanismus verwendet wird.
-2 Die Abgabe muss insgesamt die in Absatz 1 aufgeführten Kosten decken und wird
-
-proportional zu den Umsätzen aus den angebotenen Fernmeldediensten festgelegt.
-
-3 Der Bundesrat kann Anbieterinnen, deren Umsatz aus den angebotenen Fernmel-
-
-dediensten unter einem festgelegten Betrag liegt, von der Abgabe befreien.
-
-4 Er regelt die Einzelheiten der Bereitstellung der Informationen, die für die Auftei-
-
-lung und Kontrolle der in Absatz 1 aufgeführten Kosten benötigt werden.
-
-79
-80
 81
 82
+83
+84
 
 20
 
+SR 711
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
@@ -1364,14 +1358,32 @@ Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 
 Fernmeldegesetz
 
-Art. 3983
+6. Kapitel: Abgaben
+Art. 3885
+
+Abgabe zur Finanzierung der Grundversorgung
+
+1 Das Bundesamt erhebt bei den Anbieterinnen von Fernmeldediensten eine Abgabe,
+
+deren Ertrag ausschliesslich zur Finanzierung der ungedeckten Kosten der Grundversorgung nach Artikel 16 und der Kosten für die Verwaltung des Finanzierungsmechanismus verwendet wird.
+
+2 Die Abgabe muss insgesamt die in Absatz 1 aufgeführten Kosten decken und wird
+
+proportional zu den Umsätzen aus den angebotenen Fernmeldediensten festgelegt.
+3 Der Bundesrat kann Anbieterinnen, deren Umsatz aus den angebotenen Fernmel-
+
+dediensten unter einem festgelegten Betrag liegt, von der Abgabe befreien.
+4 Er regelt die Einzelheiten der Bereitstellung der Informationen, die für die Auftei-
+
+lung und Kontrolle der in Absatz 1 aufgeführten Kosten benötigt werden.
+Art. 3986
 
 Konzessionsgebühren für Funkkonzessionen
 
 1 Die Konzessionsbehörde erhebt für Funkkonzessionen eine Konzessionsgebühr.
 
 Keine Konzessionsgebühr wird erhoben auf Funkkonzessionen zur Verbreitung von
-konzessionierten Radio- und Fernsehprogrammen nach dem RTVG84.85
+konzessionierten Radio- und Fernsehprogrammen nach dem RTVG87.88
 2 Die Höhe der Funkkonzessionsgebühr bemisst sich nach:
 
 a.
@@ -1394,11 +1406,36 @@ der zeitlichen Nutzung.
 
 programme auch für die Übertragung anderer Radio- und Fernsehprogramme und
 Informationen genutzt werden, so wird dafür anteilsmässig eine Konzessionsgebühr
-erhoben.86
+erhoben.89
 3bis Um die Einführung neuer Verbreitungstechnologien nach Artikel 58 RTVG zu
 
 begünstigen, oder zur Wahrung der Angebotsvielfalt in drahtlos-terrestrisch unterversorgten Gebieten, kann der Bundesrat die Konzessionsgebühr für die Verbreitung
-von Radio- und Fernsehprogrammen reduzieren.87
+von Radio- und Fernsehprogrammen reduzieren.90
+85
+86
+87
+88
+89
+90
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
+in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
+SR 784.40
+Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit
+1. Dez. 2017 (AS 2016 2131, 2017 59292131; BBl 2013 4975).
+Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit
+1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+Eingefügt durch Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit
+1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+
+21
+
+784.10
+
+Fernmeldeverkehr
+
 4 Werden die Funkkonzessionen im Versteigerungsverfahren vergeben, so entspricht
 
 die Konzessionsgebühr dem angebotenen Betrag abzüglich der Verwaltungsgebühr
@@ -1408,12 +1445,6 @@ für die Ausschreibung und die Erteilung der Funkkonzession. Die Konzessionsbeh�
 
 gabe einer rationellen Frequenznutzung von der Funkkonzessionsgebühr befreien:
 a.
-
-83
-84
-85
-86
-87
 
 Behörden sowie öffentlichrechtliche Körperschaften und Anstalten des Bundes, der Kantone und der Gemeinden, sofern sie das Frequenzspektrum nur
 für Aufgaben nutzen, die ausschliesslich ihnen zur Erfüllung übertragen
@@ -1433,23 +1464,7 @@ d.
 private Körperschaften, soweit sie öffentliche Interessen im Auftrag von
 Bund, Kanton oder Gemeinden wahrnehmen.
 
-Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen,
-in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-SR 784.40
-Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit
-1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit
-1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-Eingefügt durch Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit
-1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-
-21
-
-784.10
-
-Fernmeldeverkehr
-
-Art. 4088
+Art. 4091
 
 Verwaltungsgebühren
 
@@ -1494,42 +1509,34 @@ sionen, die ganz oder teilweise der Verbreitung von Radio- und Fernsehprogrammen
 dienen, so kann die Behörde der beschränkten wirtschaftlichen Leistungsfähigkeit
 des zugangsberechtigten Programmveranstalters Rechnung tragen, der durch die
 Gebühr mittelbar oder unmittelbar belastet wird.
-3 Wurden in Absatz 1 aufgeführte Tätigkeiten Dritten übertragen, so können diese
 
-verpflichtet werden, die Preise ihrer Dienste dem Bundesamt zur Genehmigung zu
-unterbreiten, insbesondere wenn für diese Dienste kein Wettbewerb besteht.
-4 Das Departement kann Preisobergrenzen festlegen, namentlich wenn das Preis-
-
-niveau auf einem bestimmten Markt auf Missbräuche schliessen lässt.
-Art. 41
-
-Festlegung und Erhebung der Abgaben89
-
-1 Der Bundesrat regelt die Abgabenerhebung; er legt die Einzelheiten der Finanzie-
-
-rung der Grundversorgung und die Funkkonzessionsgebühren fest.90
-
-2 Das Departement legt die Verwaltungsgebühren fest. Es kann die Festlegung von
-
-Gebühren untergeordneter Bedeutung dem Bundesamt übertragen.
-
-88
-89
-90
+91
 
 22
 
 Fassung gemäss Art. 106 Ziff. 2 des BG vom 24. März 2006 über Radio und Fernsehen,
 in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
 
 784.10
 
 Fernmeldegesetz
 
+3 Wurden in Absatz 1 aufgeführte Tätigkeiten Dritten übertragen, so können diese
+
+verpflichtet werden, die Preise ihrer Dienste dem Bundesamt zur Genehmigung zu
+unterbreiten, insbesondere wenn für diese Dienste kein Wettbewerb besteht.
+
+4 Das Departement kann Preisobergrenzen festlegen, namentlich wenn das Preis-
+
+niveau auf einem bestimmten Markt auf Missbräuche schliessen lässt.
+Art. 41
+
+Festlegung und Erhebung der Abgaben92
+
+1 Der Bundesrat regelt die Abgabenerhebung; er legt die Einzelheiten der Finanzierung der Grundversorgung und die Funkkonzessionsgebühren fest.93
+2 Das Departement legt die Verwaltungsgebühren fest. Es kann die Festlegung von
+
+Gebühren untergeordneter Bedeutung dem Bundesamt übertragen.
 Art. 42
 
 Sicherheitsleistung
@@ -1537,7 +1544,7 @@ Sicherheitsleistung
 Die für die Erhebung von Abgaben zuständige Behörde kann von Abgabepflichtigen
 eine angemessene Sicherheit verlangen.
 
-7. Kapitel: Fernmeldegeheimnis und Datenschutz91
+7. Kapitel: Fernmeldegeheimnis und Datenschutz94
 Art. 43
 
 Pflicht zur Geheimhaltung
@@ -1545,7 +1552,7 @@ Pflicht zur Geheimhaltung
 Wer mit fernmeldedienstlichen Aufgaben betraut ist oder betraut war, darf Dritten
 keine Angaben über den Fernmeldeverkehr von Teilnehmerinnen und Teilnehmern
 machen und niemandem Gelegenheit geben, solche Angaben weiterzugeben.
-Art. 4492
+Art. 4495
 Art. 45
 
 Auskunft
@@ -1555,42 +1562,21 @@ Auskunft
 kunft über die für die Rechnungsstellung verwendeten Daten verlangen, insbesondere über die Adressierungselemente, den Zeitpunkt der Verbindung und das geschuldete Entgelt.
 2 Wer diese Daten zur Ermittlung missbräuchlich hergestellter Verbindungen oder
 
-unlauterer Massenwerbung benötigt, kann von der Anbieterin von Fernmeldediensten Auskunft über Namen und Adressen der anrufenden Anschlüsse verlangen.93
-Art. 45a94
+unlauterer Massenwerbung benötigt, kann von der Anbieterin von Fernmeldediensten Auskunft über Namen und Adressen der anrufenden Anschlüsse verlangen.96
 
-Unlautere Massenwerbung
-
-1 Die Anbieterinnen von Fernmeldediensten bekämpfen die unlautere Massenwer-
-
-bung (Art. 3 Bst. o des BG vom 19. Dez. 198695 gegen den unlauteren Wettbewerb).
-
-2 Der Bundesrat kann die zur Bekämpfung geeigneten und erforderlichen Massnah-
-
-men bestimmen.
-Art. 45b96
-
-Standortdaten
-
-Die Anbieterinnen von Fernmeldediensten dürfen Standortdaten von Kundinnen und
-Kunden nur für die Fernmeldedienste und ihre Abrechnung bearbeiten; für andere
-91
 92
 93
 94
 95
-96
 
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-SR 241
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
 
 23
 
@@ -1598,8 +1584,25 @@ Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 
 Fernmeldeverkehr
 
+Art. 45a97
+
+Unlautere Massenwerbung
+
+1 Die Anbieterinnen von Fernmeldediensten bekämpfen die unlautere Massenwer-
+
+bung (Art. 3 Bst. o des BG vom 19. Dez. 198698 gegen den unlauteren Wettbewerb).
+
+2 Der Bundesrat kann die zur Bekämpfung geeigneten und erforderlichen Massnah-
+
+men bestimmen.
+Art. 45b99
+
+Standortdaten
+
+Die Anbieterinnen von Fernmeldediensten dürfen Standortdaten von Kundinnen und
+Kunden nur für die Fernmeldedienste und ihre Abrechnung bearbeiten; für andere
 Dienste dürfen sie sie nur bearbeiten, wenn sie vorher die Einwilligung der Kundinnen und Kunden eingeholt haben, oder in anonymisierter Form.
-Art. 45c97
+Art. 45c100
 
 Daten auf fremden Geräten
 
@@ -1633,18 +1636,37 @@ Kommunikation in ausserordentlichen Lagen
 
 diensten in ausserordentlichen Lagen, insbesondere für Kommunikationsbedürfnisse
 der Armee, des Zivilschutzes, der Polizei, der Schutz- und Rettungsdienste sowie der
+
+96
+
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+97
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+98
+SR 241
+99
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+100 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+
+24
+
+784.10
+
+Fernmeldegesetz
+
 zivilen Führungsstäbe, zu erbringen haben. Er regelt ihre Abgeltung und trägt dabei
 dem Eigeninteresse der Dienstanbieterinnen angemessen Rechnung.
-
 2 Erfordert es eine ausserordentliche Lage, so kann der Bundesrat das notwendige
 
 Personal zum Dienst verpflichten. Bezüglich der Fernmeldeanlagen bleiben die
 Bestimmungen über die Beschlagnahme vorbehalten.
-
 3 Vorbehalten bleiben die Bestimmungen über die Verfügungsgewalt des Generals
 
-nach Artikel 91 des Militärgesetzes vom 3. Febr. 199598.
-
+nach Artikel 91 des Militärgesetzes vom 3. Febr. 1995101.
 Art. 48
 
 Einschränkung des Fernmeldeverkehrs
@@ -1653,23 +1675,9 @@ Einschränkung des Fernmeldeverkehrs
 
 des Fernmeldeverkehrs anordnen, wenn eine ausserordentliche Lage oder andere
 wichtige Landesinteressen es erfordern. Er regelt die Entschädigung für diese Aufgaben, wobei er das Eigeninteresse der Beauftragten angemessen berücksichtigt.
-
-97
-98
-
-24
-
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-SR 510.10
-
-784.10
-
-Fernmeldegesetz
-
 2 Die Massnahmen nach Absatz 1 begründen weder einen Anspruch auf Schadenersatz noch auf Rückerstattung von Abgaben.
 
-Art. 48a99
+Art. 48a102
 
 Sicherheit und Verfügbarkeit
 
@@ -1682,7 +1690,7 @@ Fälschen oder Unterdrücken von Informationen
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fernmelde-
 
-dienstliche Aufgaben erfüllt und dabei:100
+dienstliche Aufgaben erfüllt und dabei:103
 a.
 
 Informationen fälscht oder unterdrückt;
@@ -1694,58 +1702,49 @@ jemandem Gelegenheit gibt, Informationen zu fälschen oder zu unterdrücken.
 2 Wer eine mit fernmeldedienstlichen Aufgaben betraute Person durch Täuschung
 
 veranlasst, Informationen zu fälschen oder zu unterdrücken, wird mit Freiheitsstrafe
-bis zu drei Jahren oder Geldstrafe bestraft.101
+bis zu drei Jahren oder Geldstrafe bestraft.104
+
+101
+102
+
+SR 510.10
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+103 Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+104 Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+
+25
+
+784.10
+
+Fernmeldeverkehr
+
 Art. 50
 
 Unbefugtes Verwerten von Informationen
 
 Wer mit einer Fernmeldeanlage nichtöffentliche Informationen empfängt, die nicht
 für sie oder ihn bestimmt sind und sie unbefugt verwendet oder Dritten bekannt gibt,
-wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.102
-Art. 51
-
-Stören des Fernmeldeverkehrs und des Rundfunks
-
-Wer Fernmeldeanlagen in der Absicht, den Fernmeldeverkehr oder den Rundfunk zu
-stören, erstellt oder betreibt, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.103
-
-99
-100
-101
-102
-103
-
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-
-25
-
-784.10
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.105
+Art. 51106
 Art. 52
-
-Fernmeldeverkehr
 
 Übertretungen
 
-1 Mit Busse bis zu 100 000 Franken wird bestraft, wer:104
+1 Mit Busse bis zu 100 000 Franken wird bestraft, wer:107
 
-a.105 die Meldepflicht nach Artikel 4 verletzt;
+a.108 die Meldepflicht nach Artikel 4 verletzt;
 b.
 
 ohne die notwendige Konzession oder im Widerspruch dazu das Frequenzspektrum benutzt;
 
-c.106 Adressierungselemente ohne Zuteilung in Betrieb nimmt;
+c.109 Adressierungselemente ohne Zuteilung in Betrieb nimmt;
 d.
 
-Fernmeldeanlagen, die den Vorschriften nicht entsprechen, anbietet, in Verkehr bringt oder in Betrieb nimmt;
+Fernmeldeanlagen, die den Vorschriften nicht entsprechen, anbietet, auf dem
+Markt bereitstelt oder in Betrieb nimmt;
 
 e.
 
@@ -1753,7 +1752,12 @@ Fernmeldeanlagen, die den Vorschriften nicht entsprechen, erstellt oder betreibt
 
 f.
 
-Fernmeldeanlagen an unbefugte Personen abgibt.
+Fernmeldeanlagen an unbefugte Personen abgibt;
+
+g.110 Fernmeldeanlagen oder andere Vorrichtungen, die dazu bestimmt sind, den
+
+Fernmeldeverkehr oder den Rundfunk zu stören oder zu verhindern, herstellt, importiert, anbietet, auf dem Markt bereitstellt, besitzt, in Betrieb
+nimmt, erstellt oder betreibt.
 
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.
 
@@ -1764,11 +1768,38 @@ Ordnungswidrigkeit
 Wer vorsätzlich oder fahrlässig gegen eine andere Bestimmung des Fernmelderechts, eines Staatsvertrages oder einer internationalen Vereinbarung über das Fernmeldewesen oder gegen eine aufgrund einer solchen Bestimmung getroffene und mit
 einem Hinweis auf die Strafdrohung dieses Artikels versehene Verfügung verstösst,
 wird mit Busse bis zu 5000 Franken bestraft.
+
+105
+106
+107
+108
+109
+110
+
+26
+
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Juni 2017, mit Wirkung seit
+1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Eingefügt durch Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5607; BBl 2016 7133).
+
+784.10
+
+Fernmeldegesetz
+
 Art. 54
 
 Andere Strafbestimmungen
 
-Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974107 sind
+Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974111 sind
 anwendbar.
 Art. 55
 
@@ -1776,31 +1807,10 @@ Zuständigkeit
 
 1 Die Widerhandlungen nach den Artikeln 52–54 werden vom Departement nach
 
-den Vorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974108 verfolgt
+den Vorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974112 verfolgt
 und beurteilt.
 2 Das Departement kann die Verfolgung und Beurteilung von Widerhandlungen
 sowie den Vollzug der Entscheide dem Bundesamt übertragen.
-
-104
-105
-106
-107
-108
-
-26
-
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-SR 313.0
-SR 313.0
-
-784.10
-
-Fernmeldegesetz
 
 10. Kapitel: Kommunikationskommission
 Art. 56
@@ -1835,8 +1845,20 @@ einen Tätigkeitsbericht.
 
 ziehen und ihm Weisungen erteilen.
 
+111
+112
+
+SR 313.0
+SR 313.0
+
+27
+
+784.10
+
+Fernmeldeverkehr
+
 11. Kapitel: Aufsicht und Rechtsschutz
-Art. 58109
+Art. 58113
 
 Aufsicht
 
@@ -1849,8 +1871,6 @@ mit ihnen zusammenarbeiten.
 
 2 Stellt das Bundesamt eine Rechtsverletzung fest, so kann es:
 
-109
-
 a.
 
 von der für die Verletzung verantwortlichen juristischen oder natürlichen
@@ -1861,15 +1881,6 @@ b.
 von der für die Verletzung verantwortlichen juristischen oder natürlichen
 Person verlangen, die Einnahmen, die sie bei der Rechtsverletzung erzielt
 hat, an den Bund abzuliefern;
-
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-
-27
-
-784.10
-
-Fernmeldeverkehr
 
 c.
 
@@ -1896,15 +1907,18 @@ Auskunftspflicht
 
 1 Die diesem Gesetz unterstellten Personen sind verpflichtet, der zuständigen Behör-
 
-de die Auskünfte zu erteilen, die für dessen Vollzug notwendig sind.110
+de die Auskünfte zu erteilen, die für dessen Vollzug notwendig sind.114
 
 2 Meldepflichtige Anbieterinnen von Fernmeldediensten nach Artikel 4 haben dem
 
-Bundesamt regelmässig die zur Erstellung einer amtlichen Fernmeldestatistik erforderlichen Angaben einzureichen.111
+Bundesamt regelmässig die zur Erstellung einer amtlichen Fernmeldestatistik erforderlichen Angaben einzureichen.115
 
 2bis Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu
 
 anderen Zwecken genutzt werden, wenn:
+
+113
+
 a.
 
 ein Bundesgesetz dies ausdrücklich erlaubt;
@@ -1913,18 +1927,31 @@ b.
 
 die betroffene Person schriftlich zustimmt;
 
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+114 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+115 Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+
+28
+
+784.10
+
+Fernmeldegesetz
+
 c.
 
 dies der Evaluation des Fernmelderechts dient; oder
 
 d.
 
-dies als Grundlage für notwendige regulierende Entscheide dient.112
+dies als Grundlage für notwendige regulierende Entscheide dient.116
 
-2ter Das Bundesamt kann die Marktanteile veröffentlichen.113
+2ter Das Bundesamt kann die Marktanteile veröffentlichen.117
 3 Der Bundesrat regelt die Einzelheiten.
 
-Art. 60114
+Art. 60118
 
 Verwaltungssanktionen
 
@@ -1933,38 +1960,13 @@ Verwaltungssanktionen
 rechtskräftige Verfügung, so kann es mit einem Betrag von bis zu 10 Prozent des in
 den letzten drei Geschäftsjahren durchschnittlich in der Schweiz erzielten Umsatzes
 belastet werden.
-
-110
-111
-112
-113
-114
-
-28
-
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
-(AS 2007 921; BBl 2003 7951).
-
-784.10
-
-Fernmeldegesetz
-
 2 Verstösse werden vom Bundesamt untersucht. Es beurteilt die Fälle, die nicht im
 
 Zuständigkeitsbereich der Kommission nach Artikel 58 Absatz 4 liegen.
-
 3 Bei der Bemessung der Sanktion berücksichtigt die zuständige Behörde insbeson-
 
 dere die Schwere des Verstosses und die finanziellen Verhältnisse des Unternehmens.
-Art. 61115
+Art. 61119
 
 12. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug und Aufhebung bisherigen Rechts
@@ -1979,8 +1981,31 @@ Kommission.
 2 Der Bundesrat kann den Erlass der notwendigen administrativen und technischen
 
 Vorschriften dem Bundesamt übertragen.
-Art. 63116
+Art. 63120
+
+116
+117
+118
+119
+120
+
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+(AS 2007 921; BBl 2003 7951).
+Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+29
+
+784.10
 Art. 64
+
+Fernmeldeverkehr
 
 Internationale Vereinbarungen
 
@@ -1995,27 +2020,11 @@ Art. 65
 
 Aufhebung bisherigen Rechts
 
-Das Fernmeldegesetz vom 21. Juni 1991117 wird aufgehoben.
+Das Fernmeldegesetz vom 21. Juni 1991121 wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
-Art. 66–68118
-
-115
-
-Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-116 Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-117 [AS 1992 581, 1993 901 Anhang Ziff. 18]
-118 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-
-29
-
-784.10
-Art. 68a119
-
-Fernmeldeverkehr
+Art. 66–68122
+Art. 68a123
 
 Übergangsbestimmungen zur Änderung vom 24. März 2006
 
@@ -2026,47 +2035,54 @@ Artikel 4 Absatz 1. Die Funkkonzessionen, die zu den aufgehobenen Fernmeldediens
 2 Für die Grundversorgungskonzession nach altem Recht gelten bis zum Ablauf ihrer
 
 Dauer die bisherigen Bestimmungen.
-Art. 69120
+Art. 69124
 
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 70
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
-3 …121
+3 …125
 
-Datum des Inkrafttretens:122
-Art. 56, 57, 64, 67, 68 am 20. Oktober 1997
-alle übrigen Bestimmungen am 1. Januar 1998
+121
+122
 
-119
-
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
+[AS 1992 581, 1993 901 Anhang Ziff. 18]
+Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+123 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
-120 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
+124 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-121 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
+125 Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-122 BRB vom 6. Okt. 1997
 
 30
 
 Fernmeldegesetz
 
 784.10
-Anhang
 
-Änderung bisherigen Rechts
+Datum des Inkrafttretens:126
+Art. 56, 57, 64, 67, 68 am 20. Oktober 1997
+alle übrigen Bestimmungen am 1. Januar 1998
 
-…123
+126
 
-123
-
-Die Änderungen können unter AS 1997 2187 konsultiert werden.
+BRB vom 6. Okt. 1997
 
 31
 
 784.10
 
+Fernmeldeverkehr
+
+Anhang
+
+Änderung bisherigen Rechts
+…127
+
+127
+
 32
 
-Fernmeldeverkehr
+Die Änderungen können unter AS 1997 2187 konsultiert werden.
