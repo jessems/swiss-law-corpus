@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.20"
 title: "Spitalplanungs- und -finanzierungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/133766/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23869"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Leistungseinheit:
 von Diagnosen und Behandlungen,
 Leistungsgruppen: Zusammenzug von medizinischen Leistungseinheiten nach medizinischen und ökonomischen
 Kriterien zur Vergabe von Leistungsaufträgen,
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 1
 
@@ -103,9 +103,7 @@ Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 813.20
 
-f.
-
-die Aus- und Weiterbildung einer im Verhältnis zum gesamtkantonalen Bedarf angemessenen Zahl von Angehörigen der Berufe des
+f. die Aus- und Weiterbildung einer im Verhältnis zum gesamtkantonalen Bedarf angemessenen Zahl von Angehörigen der Berufe des
 Gesundheitswesens sicherstellen,
 g. eine Kostenrechnung führen, die eine sachgerechte Abgrenzung
 der Kosten der Leistungserbringung für die verschiedenen Versicherungsbereiche und weiterer Dienstleistungen ermöglicht.
@@ -134,7 +132,7 @@ Nähere zu den Leistungsaufträgen vereinbaren. Kommt keine Einigung zustande, e
 Verteilung der Leistungsgruppen auf die Spitäler und Geburtshäuser
 beschränken.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 3
 
@@ -222,7 +220,7 @@ die entsprechende Auszahlung.
 § 15. Die Direktion kann einen angemessenen Beitrag bis zu 100% Hospitalisaan die ungedeckten Kosten von Behandlungen von Zürcher Patientin- tionen in Nichtnen und Patienten ausrichten, wenn diese aus medizinischen Gründen listenspitälern
 in Vertragsspitälern oder Spitälern ohne KVG-Bezug hospitalisiert
 werden müssen.
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 5
 
@@ -288,11 +286,41 @@ zulassen.
 tons an den Vergütungen der Leistungen von Listenspitälern gemäss der
 Hand
 § 10 fest.
+a. Allgemeines13
 2 Der Finanzierungsanteil der öffentlichen Hand geht zulasten des
 Kantons, gilt als Kostenanteil gemäss Staatsbeitragsgesetz6 und wird
 durch die Direktion ausgerichtet.
-§ 20. 1 Ist der Weiterbestand eines zur Versorgung der Zürcher VersorgungsBevölkerung unverzichtbaren Listenspitals mit Betriebsstandort im Kan- notstand
-ton bedroht, ergreift der Kanton Massnahmen. Er kann insbesondere
+§ 19 a.13 1 Die Direktion bezeichnet Untersuchungen und Behand- b. Förderung
+lungen, bei denen die ambulante Durchführung in der Regel wirksamer, ambulanter
+Behandlungen
+zweckmässiger oder wirtschaftlicher ist als die stationäre.
+2 Der Kanton beteiligt sich nur dann an den Kosten der stationären
+Durchführung von Untersuchungen und Behandlungen nach Abs. 1,
+wenn besondere Umstände eine stationäre Durchführung erfordern.
+Besondere Umstände liegen insbesondere vor, wenn die Patientin oder
+der Patient
+a. besonders schwer erkrankt ist,
+b. an schweren Begleiterkrankungen leidet,
+c. einer besonderen Behandlung oder Betreuung bedarf oder
+d. besondere soziale Umstände vorliegen.
+3 Das Spital dokumentiert die besonderen Umstände und stellt der
+Direktion die Dokumentationen zur Verfügung. Die Direktion kann
+die Spitäler für bestimmte Untersuchungen und Behandlungen von der
+Dokumentationspflicht ganz oder teilweise befreien.
+4 Die Direktion kann jederzeit umfassend Einsicht in die Patientenunterlagen nehmen.
+
+1. 1. 18 - 99
+
+7
+
+813.20
+
+Spitalplanungs- und -finanzierungsgesetz (SPFG)
+
+Versorgungsnotstand
+
+§ 20. 1 Ist der Weiterbestand eines zur Versorgung der Zürcher
+Bevölkerung unverzichtbaren Listenspitals mit Betriebsstandort im Kanton bedroht, ergreift der Kanton Massnahmen. Er kann insbesondere
 a. Darlehen oder Subventionen bis zu 100% der für den Betriebserhalt notwendigen Mittel gewähren,
 b. sich an der Trägerschaft privater Spitäler beteiligen,
 c. betriebsnotwendige Infrastrukturen oder Betriebsgesellschaften
@@ -302,17 +330,11 @@ a. Pflicht zur Sicherung der Darlehen,
 b. Einsitznahme von Vertretungen des Kantons in die leitenden Organe,
 c. Vorgaben für die Betriebsführung.
 3 Die Gemeinden können bei von ihnen betriebenen Listenspitälern gleichartige Massnahmen ergreifen.
-§ 21. 1 Die Direktion überprüft regelmässig die Einhaltung der Kontrolle
+
+Kontrolle
+
+§ 21. 1 Die Direktion überprüft regelmässig die Einhaltung der
 Auflagen, Bedingungen und Anforderungen nach diesem Gesetz.
-
-1. 1. 14 - 83
-
-7
-
-813.20
-
-Spitalplanungs- und -finanzierungsgesetz (SPFG)
-
 2 Sie bezeichnet eine Stelle, bei der Beschwerden eingereicht werden
 können, wenn Patientinnen und Patienten die Aufnahme in ein Listenspital in Verletzung von § 5 Abs. 1 lit. d verwehrt wurde. Sie kann die
 Stelle selbst betreiben oder Dritte damit beauftragen.
@@ -332,30 +354,25 @@ a. Busse von Fr. 1000 bis Fr. 20 000,
 b. vollständige oder teilweise Rückerstattung von Finanzierungsanteilen der öffentlichen Hand,
 c. vollständige oder teilweise Rückerstattung von Subventionen,
 d. Abschöpfung unrechtmässig erlangter Vorteile.
-3 Bei schweren oder wiederholten Verletzungen kann der Regierungsrat den Leistungsauftrag ganz oder teilweise entziehen.
-
-F. Schlussbestimmungen
-Fehlende
-Tarifstruktur
-
-§ 23. 1 Liegen bei Inkrafttreten dieses Gesetzes keine gesamtschweizerisch gültigen Tarifstrukturen gemäss Art. 49 KVG vor, vereinbaren die Leistungserbringer und Versicherer eine Übergangsregelung. Diese bedarf der Genehmigung des Regierungsrates.
-2 Können sich Leistungserbringer und Versicherer nicht einigen oder
-legen sie keine KVG-konforme Regelung vor, setzt der Regierungsrat
-das Abgeltungssystem für stationäre Grundversicherungsleistungen
-nach den Grundsätzen des KVG fest.
-
-Fehlende
-Betriebsvergleiche
-
-§ 24. Solange die Ergebnisse der vom Bundesrat anzuordnenden
-schweizweiten Betriebsvergleiche zu Kosten und medizinischer Ergebnisqualität nicht vorliegen, führt die Direktion jährlich solche Vergleiche für Zürcher Listenspitäler und bei Bedarf für weitere Spitäler durch.
-
 8
 
 Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 813.20
 
+3 Bei schweren oder wiederholten Verletzungen kann der Regierungsrat den Leistungsauftrag ganz oder teilweise entziehen.
+
+F. Schlussbestimmungen
+§ 23. 1 Liegen bei Inkrafttreten dieses Gesetzes keine gesamt- Fehlende
+schweizerisch gültigen Tarifstrukturen gemäss Art. 49 KVG vor, ver- Tarifstruktur
+einbaren die Leistungserbringer und Versicherer eine Übergangsregelung. Diese bedarf der Genehmigung des Regierungsrates.
+2 Können sich Leistungserbringer und Versicherer nicht einigen oder
+legen sie keine KVG-konforme Regelung vor, setzt der Regierungsrat
+das Abgeltungssystem für stationäre Grundversicherungsleistungen
+nach den Grundsätzen des KVG fest.
+§ 24. Solange die Ergebnisse der vom Bundesrat anzuordnenden Fehlende
+schweizweiten Betriebsvergleiche zu Kosten und medizinischer Ergeb- Betriebsnisqualität nicht vorliegen, führt die Direktion jährlich solche Verglei- vergleiche
+che für Zürcher Listenspitäler und bei Bedarf für weitere Spitäler durch.
 § 25. Bis zur Schaffung bundesrechtlicher Vorgaben gemäss § 5 QualitätsAbs. 1 lit. c kann die Direktion Vorgaben zur Qualitätssicherung erlas- vorgaben
 sen oder entsprechende Verbandsrichtlinien verbindlich erklären.
 § 26. Der Kanton errechnet zuhanden der Gemeinden ihre finan- Auswirkungen
@@ -376,10 +393,22 @@ Restbuchwert separat als Guthaben des Kantons in den Gemeindebzw. Zweckverbandsr
 b. Bei den übrigen Spitälern werden sie zu ihrem Restbuchwert in ein
 Darlehen zugunsten des Kantons und zulasten der Eigentümer der
 Anlagen umgewandelt.
+
+1. 1. 18 - 99
+
+9
+
+813.20
+
+Spitalplanungs- und -finanzierungsgesetz (SPFG)
+
 2 Werden Spitäler der bisherigen Spitalliste oder einzelne ihrer
 Betriebsstandorte nicht auf die neue Spitalliste übernommen, werden
 die dafür geleisteten Staatsbeiträge und Darlehen nach den Bestimmungen der Staatsbeitragsgesetzgebung zurückgefordert.
-§ 29. 1 Der Restbuchwert früherer Investitionsleistungen wird auf b. Restbuchwert
+
+b. Restbuchwert
+
+§ 29. 1 Der Restbuchwert früherer Investitionsleistungen wird auf
 der Grundlage der gewährten Staatsbeiträge oder Darlehen ermittelt.
 Der Regierungsrat legt das Verfahren nach branchenüblichen Standards in einer Verordnung fest.
 2 In Fällen von § 28 Abs. 1 lit. a wird der Restbuchwert von der
@@ -389,15 +418,8 @@ festgelegt.
 4 Darlehen und Guthaben sind nach den Vorschriften von § 13 zu
 verzinsen und zu amortisieren.
 
-1. 1. 14 - 83
-
-9
-
-813.20
 Frühere Investitionsleistungen
 der Gemeinden
-
-Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 § 30. 1 Gemeindebeiträge, die vor Inkrafttreten dieses Gesetzes
 an Investitionen der Listenspitäler geleistet worden sind, werden auf
@@ -411,7 +433,13 @@ der Anlagen umgewandelt.
 2 Die Restbuchwerte gemäss Abs. 1 lit. a und lit. b können auch als
 unverzinsliche Beteiligungen eingebracht werden.
 3 §§ 28 Abs. 2 und 29 gelten sinngemäss. In Fällen von § 29 Abs. 2
-oder 3 entscheidet der Gemeinderat anstelle der Direktion.
+oder 3 entscheidet der Gemeindevorstand12 anstelle der Direktion.
+
+10
+
+Spitalplanungs- und -finanzierungsgesetz (SPFG)
+
+813.20
 
 Das Gesetz wird nach Art. 37 der Kantonsverfassung5 als dringlich
 erklärt und tritt auf den 1. Januar 2012 in Kraft. Wird das Referendum
@@ -436,13 +464,18 @@ Inkrafttreten: 1. Januar 2012.
 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
 11 Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom
 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
+12 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+13 Eingefügt durch G vom 12. Juni 2017 (OS 72, 562; ABl 2016-07-08). In Kraft
+seit 1. Januar 2018.
 2
 
-10
+1. 1. 18 - 99
 
-Spitalplanungs- und -finanzierungsgesetz (SPFG)
+11
 
 813.20
+
+Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 Anhang
 Die nachstehenden Gesetze werden wie folgt geändert:
@@ -458,6 +491,4 @@ f. Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni
 1999 (LS 832.01): . . .9
 g. Pflegegesetz vom 27. September 2010 (LS 855.1): . . .9
 
-1. 1. 14 - 83
-
-11
+12
