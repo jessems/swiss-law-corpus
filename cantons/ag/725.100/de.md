@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.100"
 title: "Gesetz über die Grundbuchabgaben"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/1277/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/1278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/452"
 format: "pdf"
 ---
@@ -13,35 +13,27 @@ format: "pdf"
 
 Gesetz
 über die Grundbuchabgaben
-Vom 7. Mai 1980 (Stand 1. Januar 2012)
+Vom 7. Mai 1980 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches 1), Art. 33 Abs. 1 lit. e
-und Art. 77 Abs. 3 der Staatsverfassung 2), § 140 des Einführungsgesetzes vom
-27. März 1911 zum Schweizerischen Zivilgesetzbuch 3) und § 39 der Grossratsverordnung vom 5. Juli 1911 über die Einführung des Grundbuches 4),
+gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches 1), § 117 Abs. 1 der
+Kantonsverfassung und § 39 der Grossratsverordnung vom 5. Juli 1911 über die Einführung des Grundbuches 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Grundsatz
 1
-Der Kanton erhebt auf allen grundbuchlichen Vorgängen neben den Kanzleigebühren eine Abgabe nach Massgabe dieses Gesetzes. Ausserdem sind die Auslagen
-(Porti, Telefon usw.) zu ersetzen.
+Der Kanton erhebt auf allen grundbuchlichen Vorgängen neben den Kanzleigebühren eine Abgabe nach Massgabe dieses Gesetzes. Ausserdem sind die Auslagen (Porti, Telefon usw.) zu ersetzen.
 § 1a * Personenbezeichnungen
+1
 Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter.
-1
 
 1)
 2)
 
-3)
-4)
-
 SR 210
-AGS Bd. 1 S. 1; der genannten Bestimmung entspricht heute § 117 Abs. 1 der Verfassung
-des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
-SAR 210.100
 SAR 720.110
 
 * Änderungstabellen am Schluss des Erlasses
@@ -53,39 +45,33 @@ AGS Bd. 10 S. 243
 § 2
 Abgabenbefreiung
 1
-Keine Abgaben werden erhoben auf grundbuchlichen Vorgängen, die mit Bodenverbesserungen (Art. 954 Abs. 2 und Art. 703 des Schweizerischen Zivilgesetzbuches 1)) oder Entschuldungsmassnahmen (Art. 100 des Bundesgesetzes über die
-Entschuldung landwirtschaftlicher Heimwesen 2)) im Zusammenhang stehen, oder
-die einen Bodenaustausch zur Abrundung landwirtschaftlicher Betriebe zum Gegenstand haben, sofern dabei eine volle Arrondierung erreicht wird.
+Keine Abgaben werden erhoben auf grundbuchlichen Vorgängen, die mit Bodenverbesserungen (Art. 954 Abs. 2 und Art. 703 des Schweizerischen Zivilgesetzbuches 1)) oder Entschuldungsmassnahmen (Art. 100 des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen 2)) im Zusammenhang stehen, oder die
+einen Bodenaustausch zur Abrundung landwirtschaftlicher Betriebe zum Gegenstand
+haben, sofern dabei eine volle Arrondierung erreicht wird.
 2
 Der Regierungsrat kann die Abgaben angemessen herabsetzen, wenn der Landabtausch zur teilweisen Abrundung landwirtschaftlicher Betriebe führt oder wenn nur
 ein Teil des abgetauschten Landes zu einer Parzelle vereinigt wird.
 § 3
 Erlass der Abgabe
+1
 Der Regierungsrat kann gemeinnützigen Institutionen auf Gesuch hin die Abgaben
 ganz oder teilweise erlassen.
-
-1
-
 § 4
 Berechnung
+1
 Die Summen, von denen die Abgaben berechnet werden, sind auf jeweils
 Fr. 1'000.– auf- oder abzurunden.
-
-1
-
 § 5
 Zahlungsart und Haftung
+1
 Die Abgaben sind im Voraus zu bezahlen oder angemessen sicherzustellen.
 2
 Die Parteien haften solidarisch.
-1
-
 § 6
 Eintrag in mehreren Bezirken
+1
 Behandeln mehrere Ämter einen grundbuchlichen Vorgang, so bezieht jenes Amt
 die Abgaben, bei dem das Geschäft angemeldet worden ist.
-1
-
 § 7*
 Auskunftspflicht
 1
@@ -110,8 +96,7 @@ Bei Handänderungen an Grundstücken beträgt die Abgabe 4 ‰ der Kauf- oder
 2
 Wird in der Vertragsurkunde kein Preis genannt oder liegt dieser unterhalb des
 Steuerwertes, ist letzterer massgebend. Fehlt ein Steuerwert, haben die Parteien auf
-Verlangen des Grundbuchamtes auf ihre Kosten eine nach anerkannten Regeln erstellte Verkehrswertschätzung vorzulegen. Weicht der Wert dieser Schätzung gegenüber der Kauf- oder Übernahmesumme um mehr als 10 % nach oben ab, ist die
-Abgabe vom Schätzungswert zu erheben. *
+Verlangen des Grundbuchamtes auf ihre Kosten eine nach anerkannten Regeln erstellte Verkehrswertschätzung vorzulegen. Weicht der Wert dieser Schätzung gegen über der Kauf- oder Übernahmesumme um mehr als 10 % nach oben ab, ist die Abgabe vom Schätzungswert zu erheben. *
 3
 Bei Enteignungen oder bei Vorgängen, auf die das Enteignungsrecht anwendbar
 wäre, wird 1 ‰ der Enteignungsentschädigung pro Enteignungsvertrag berechnet,
@@ -122,28 +107,23 @@ mindestens aber Fr. 50.–.
 
 § 10
 Weitere Leistungen des Käufers, Zugehör, Tauschverträge
-Die Abgabepflicht erstreckt sich auf alle vertraglichen Leistungen, welche die
-Parteien zu erbringen haben, auch wenn sie im beurkundeten Kaufpreis nicht inbegriffen sind, aber den Wert der Liegenschaft erhöhen.
+1
+Die Abgabepflicht erstreckt sich auf alle vertraglichen Leistungen, welche die Parteien zu erbringen haben, auch wenn sie im beurkundeten Kaufpreis nicht inbegriffen sind, aber den Wert der Liegenschaft erhöhen.
 2
 Die im Grundbuch angemerkte Zugehör wird, soweit sie nicht im Kaufpreis inbegriffen ist, zum Wert der Liegenschaft hinzugerechnet.
 3
 Bei Tauschverträgen werden die Werte sämtlicher Grundstücke zusammengezählt;
 die Abgabe wird von der Gesamtsumme berechnet.
-1
-
 § 11
 Gesamteigentum
-Bei vertraglicher Begründung sowie bei ganzer oder teilweiser Auflösung von
-Gesamthandsverhältnissen wie Erbengemeinschaft, Gütergemeinschaft oder einfacher Gesellschaft ist die Abgabe vom Wert der Gesamteigentumsanteile, welche auf
-die Übernehmer übergehen, zu entrichten.
-
 1
-
+Bei vertraglicher Begründung sowie bei ganzer oder teilweiser Auflösung von Gesamthandsverhältnissen wie Erbengemeinschaft, Gütergemeinschaft oder einfacher
+Gesellschaft ist die Abgabe vom Wert der Gesamteigentumsanteile, welche auf die
+Übernehmer übergehen, zu entrichten.
 § 12
 Baulandumlegungen
-Bei Baulandumlegungen beträgt die Abgabe 1 ‰ des Verkehrswertes der Gesamtfläche, mindestens jedoch Fr. 100.–.
-
 1
+Bei Baulandumlegungen beträgt die Abgabe 1 ‰ des Verkehrswertes der Gesamtfläche, mindestens jedoch Fr. 100.–.
 
 3
 
@@ -155,16 +135,14 @@ Bei Berichtigungen, die auf die Parteien selbst zurückzuführen sind, beträgt 
 Abgabe ½ ‰ der ursprünglichen Bemessungsgrundlage, mindestens jedoch Fr. 50.–.
 § 14
 Strafabgabe
-In Fällen, da der stipulierte Kaufpreis weniger beträgt als der tatsächlich vereinbarte, ist der dreifache Betrag der Abgabendifferenz nachzuzahlen.
+1
+In Fällen, da der stipulierte Kaufpreis weniger beträgt als der tatsächlich vereinbar te, ist der dreifache Betrag der Abgabendifferenz nachzuzahlen.
 2
 Die strafrechtliche Verfolgung bleibt vorbehalten.
-1
-
 § 15
 Erbgang
-Für die Eintragung des Erbganges beträgt die Abgabe 2 ‰ des Steuerwertes, mindestens jedoch Fr. 50.–.
 1
-
+Für die Eintragung des Erbganges beträgt die Abgabe 2 ‰ des Steuerwertes, mindestens jedoch Fr. 50.–.
 § 16
 Umwandlung gemeinschaftlichen Eigentums
 1
@@ -174,10 +152,9 @@ die Abgabe 2 ‰ des Steuerwertes, mindestens jedoch Fr. 50.–.
 Bei gleichzeitiger Anmeldung mit dem Erbgang entfällt die Erbgangsabgabe.
 § 17
 Vermächtnisse
+1
 Für Eintragungen auf Grund von Vermächtnissen beträgt die Abgabe – neben der
 Erbgangsabgabe – 3½ ‰ des Steuerwertes, mindestens jedoch Fr. 50.–.
-
-1
 
 2.2. Selbstständige und dauernde Rechte, Stockwerkeigentum,
 Parzellierungen
@@ -190,11 +167,10 @@ ihrer Geltung beträgt die Abgabe 2½ ‰ des Verkehrswertes der belasteten Bode
 Bei gleichzeitiger Eintragung der selbstständigen und dauernden Rechte als Grundstück entfällt die Abgabe nach § 29.
 § 19
 Wasserrechtsverleihungen
+1
 Für die Eintragung von Wasserrechtsverleihungen beträgt die Abgabe 2½ ‰ des
 Steuerwertes des Werkes und der dazu gehörenden Anlagen, mindestens jedoch
-Fr. 100.–.
-
-1
+Fr. 100.–. *
 
 4
 
@@ -205,10 +181,9 @@ Stockwerkeigentum
 Für die Aufnahme einer Stockwerkeinheit beträgt die Abgabe 2 ‰ des Verkehrswertes und für die Änderung von Miteigentumsquoten oder Aufhebung von Stockwerkeinheiten auf dem Stammgrundstück Fr. 20.– pro beteiligte Stockwerkeinheit.
 § 21
 Parzellierungen
+1
 Bei Parzellierungen beträgt die Abgabe 1 ‰ des Verkehrswertes des Bodens der
 abgetrennten Teilstücke, mindestens jedoch Fr. 50.– pro neue Parzelle.
-
-1
 
 2.3. … *
 § 22 *
@@ -237,8 +212,8 @@ c)
 leere Pfandstelle:
 ½ ‰;
 d)
-Aufteilung oder Zusammenlegung von Pfandstellen:
-½ ‰;
+Aufteilung oder Zusammenlegung von Pfandstellen: ½
+‰;
 e) * …
 § 24
 Pfandvermehrungen
@@ -257,35 +232,31 @@ Bei gleichzeitiger Erhöhung des Pfandrechtes ist nur die höhere Abgabe zu entr
 § 25
 Zugehör
 1
-Für die Anmerkung neuer oder weiterer Zugehör beträgt die Abgabe ½ ‰ des
-Wertes der Zugehör bzw. der Vermehrung, mindestens jedoch Fr. 50.– und höchstens Fr. 500.–.
+Für die Anmerkung neuer oder weiterer Zugehör beträgt die Abgabe ½ ‰ des Wertes der Zugehör bzw. der Vermehrung, mindestens jedoch Fr. 50.– und höchstens
+Fr. 500.–.
 § 26
 Vor- und Rückkaufsrechte, Nacherbschaften, Schenkungsrückfall
-Bei der Vormerkung von Vor- und Rückkaufsrechten, Nacherbschaften und
-Schenkungsrückfall beträgt die Abgabe ½ ‰ des Kaufpreises, beim Fehlen eines
-solchen ½ ‰ des Steuerwertes.
+1
+Bei der Vormerkung von Vor- und Rückkaufsrechten, Nacherbschaften und Schenkungsrückfall beträgt die Abgabe ½ ‰ des Kaufpreises, beim Fehlen eines solchen
+½ ‰ des Steuerwertes.
 2
 Die Abgabe hat mindestens Fr. 50.– und höchstens Fr. 500.– zu betragen.
-1
-
 § 27
 Kaufsrechte
+1
 Für die Vormerkung eines Kaufsrechtes beträgt die Abgabe 1 ‰ des Kaufpreises,
 mindestens jedoch Fr. 50.–.
-1
-
 § 28
 Miete und Pacht
 1
 Für die Vormerkung von Miete und Pacht beträgt die Abgabe ½ ‰ eines Jahreszinses, mindestens jedoch Fr. 50.–.
 § 29
 Dienstbarkeiten und Grundlasten
+1
 Für die Eintragung von Dienstbarkeiten und Grundlasten beträgt die Abgabe 1 ‰
-des Wertes pro herrschendes Grundstück oder pro berechtigte Person, mindestens
-jedoch Fr. 50.–.
+des Wertes pro herrschendes Grundstück oder pro berechtigte Person, mindestens jedoch Fr. 50.–.
 2
 Wird eine Entschädigung vereinbart, so gilt diese als Wert des Rechtes.
-1
 
 3. Schlussbestimmungen
 § 30 * Beschwerde gegen Abgaberechnungen
@@ -305,21 +276,16 @@ Rechtskräftige Verfügungen betreffend Grundbuchabgaben bilden definitive
 Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 1).
 § 32
 Aufhebung bisherigen Rechts
-Das Dekret über den Grundbuchtarif vom 15. Dezember 1970 2) ist aufgehoben.
-
 1
-
+Das Dekret über den Grundbuchtarif vom 15. Dezember 1970 2) ist aufgehoben.
 § 33
 Inkrafttreten
+1
 Dieses Gesetz wird nach der Annahme durch das Volk, zusammen mit einem vom
 Grossen Rat zu erlassenden Dekret über die Grundbuchgebühren, vom Regierungsrat in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
-
-1
-
 § 34 * Übergangsbestimmung
-Die mit dem Gesetz über Massnahmen des Finanzpakets 1998 geänderten Bestimmungen sind anwendbar auf alle im Zeitpunkt ihres Inkrafttretens hängigen Rechtsgeschäfte, sofern sie für den Abgabenpflichtigen zu einem günstigeren Resultat
-führen.
 1
+Die mit dem Gesetz über Massnahmen des Finanzpakets 1998 geänderten Bestimmungen sind anwendbar auf alle im Zeitpunkt ihres Inkrafttretens hängigen Rechtsgeschäfte, sofern sie für den Abgabenpflichtigen zu einem günstigeren Resultat führen.
 
 Aarau, den 7. Mai 1980
 
@@ -357,6 +323,8 @@ Beschluss
 25.11.2008
 25.11.2008
 24.05.2011
+27.06.2017
+27.06.2017
 
 8
 
@@ -373,6 +341,8 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.01.2012
+01.01.2018
+01.01.2018
 
 Element
 § 23 Abs. 1
@@ -387,6 +357,8 @@ Titel 2.3.
 § 22
 § 23 Abs. 1, lit. a)
 § 23 Abs. 1, lit. e)
+Ingress
+§ 19 Abs. 1
 
 Änderung
 geändert
@@ -401,6 +373,8 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 AGS 1995 S. 139
@@ -415,16 +389,20 @@ AGS 2009 S. 105
 AGS 2009 S. 105
 AGS 2009 S. 105
 AGS 2011/6-7
+AGS 2017/9-9
+AGS 2017/9-9
 
 725.100
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 1a
 §7
 § 8 Abs. 1
 § 8 Abs. 2
 §9
+§ 19 Abs. 1
 Titel 2.3.
 § 22
 § 23 Abs. 1
@@ -434,11 +412,13 @@ Titel 2.3.
 § 34
 
 Beschluss
+27.06.2017
 09.03.1999
 09.03.1999
 25.11.2008
 09.03.1999
 09.03.1999
+27.06.2017
 25.11.2008
 25.11.2008
 21.03.1995
@@ -448,11 +428,13 @@ Beschluss
 09.03.1999
 
 Inkrafttreten
+01.01.2018
 01.08.1999
 01.08.1999
 01.07.2009
 01.08.1999
 01.08.1999
+01.01.2018
 01.07.2009
 01.07.2009
 01.01.1996
@@ -462,11 +444,13 @@ Inkrafttreten
 01.08.1999
 
 Änderung
+geändert
 eingefügt
 totalrevidiert
 geändert
 geändert
 aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -476,11 +460,13 @@ totalrevidiert
 totalrevidiert
 
 AGS Fundstelle
+AGS 2017/9-9
 AGS 1999 S. 117
 AGS 1999 S. 117
 AGS 2009 S. 105
 AGS 1999 S. 117
 AGS 1999 S. 117
+AGS 2017/9-9
 AGS 2009 S. 105
 AGS 2009 S. 105
 AGS 1995 S. 139
