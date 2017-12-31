@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.21"
 title: "Verordnung zum Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2008-06-01"
-source: "https://zh.odat.ch/cc/722.21-061.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/722.21-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22412"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -56,7 +56,7 @@ Gesuche für bewilligungspflichtige Massnahmen innerhalb der Projektierungszonen
 
 ###### § 8 Ausführungsprojekte, Bekanntmachung und Auflage
 
-<sup>1</sup> Die auf Grund der genehmigten generellen Projekte ausgearbeiteten Ausführungsprojekte werden von der Direktion der öffentlichen Bauten den betroffenen Gemeinden zur öffentlichen Auflegung zugestellt.
+<sup>1</sup> Die aufgrund der genehmigten generellen Projekte ausgearbeiteten Ausführungsprojekte werden von der Direktion der öffentlichen Bauten den betroffenen Gemeinden zur öffentlichen Auflegung zugestellt.
 
 <sup>2</sup> Die Projektauflage ist von den Gemeinden öffentlich bekanntzumachen unter Ansetzung einer Frist von 30 Tagen, innerhalb welcher Einsprachen gegen das Ausführungsprojekt oder die darin enthaltenen Baulinien der Gemeinde schriftlich und mit Begründung eingereicht werden können.
 
@@ -64,7 +64,7 @@ Gesuche für bewilligungspflichtige Massnahmen innerhalb der Projektierungszonen
 
 ###### § 9 Einspracheverfahren
 
-<sup>1</sup> Nach Ablauf der Einsprachefrist überweist der Gemeinderat allfällige Einsprachen mit seiner Stellungnahme der Direktion der öffentlichen Bauten.
+<sup>1</sup> Nach Ablauf der Einsprachefrist überweist der Gemeindevorstand[^4] allfällige Einsprachen mit seiner Stellungnahme der Direktion der öffentlichen Bauten.
 
 <sup>2</sup> Lehnt die Direktion der öffentlichen Bauten die beantragten Änderungen des Ausführungsprojektes oder der Baulinien ab, so entscheidet der Regierungsrat über die Einsprachen. Er reicht das bereinigte Ausführungsprojekt dem Eidgenössischen Departement des Innern zur Genehmigung ein.
 
@@ -72,7 +72,7 @@ Gesuche für bewilligungspflichtige Massnahmen innerhalb der Projektierungszonen
 
 <sup>1</sup> Bewirkt der Entscheid des Eidgenössischen Departementes des Innern eine wesentliche Ergänzung oder Änderung des Ausführungsprojektes, so ist dieses zur Durchführung eines neuen Einspracheverfahrens in den betroffenen Gemeinden aufzulegen.
 
-<sup>2</sup> Berührt die Planbereinigung eine verhältnismässig kleine Zahl von Einspracheberechtigten, ist sie den Betroffenen durch den Gemeinderat schriftlich unter Einräumung einer Einsprachefrist von 30 Tagen zur Kenntnis zu bringen.
+<sup>2</sup> Berührt die Planbereinigung eine verhältnismässig kleine Zahl von Einspracheberechtigten, ist sie den Betroffenen durch den Gemeindevorstand[^4] schriftlich unter Einräumung einer Einsprachefrist von 30 Tagen zur Kenntnis zu bringen.
 
 ###### § 11 Baulinien, Publikation
 
@@ -98,7 +98,7 @@ Der freihändige Landerwerb und der Landerwerb im Enteignungsverfahren erfolgen 
 
 ###### § 15 Landumlegungsverfahren, grundsätzliche Entscheide
 
-Erfolgt der Landerwerb in einem Landumlegungsverfahren, so bestimmt der Regierungsrat nach Anhörung der Direktion der Volkswirtschaft und der Direktion der öffentlichen Bauten, welche Gebiete oder Grundstücke im Sinne von Art. 31 Abs. 1 des Bundesgesetzes über die Nationalstrassen[^4] in das Verfahren einzubeziehen sind, sowie über die Art des anzuwendenden Verfahrens.
+Erfolgt der Landerwerb in einem Landumlegungsverfahren, so bestimmt der Regierungsrat nach Anhörung der Direktion der Volkswirtschaft und der Direktion der öffentlichen Bauten, welche Gebiete oder Grundstücke im Sinne von Art. 31 Abs. 1 des Bundesgesetzes über die Nationalstrassen[^5] in das Verfahren einzubeziehen sind, sowie über die Art des anzuwendenden Verfahrens.
 
 ###### § 16 Vorprojekt, Zuständigkeit zur Ausarbeitung
 
@@ -114,7 +114,7 @@ Die Direktion der Volkswirtschaft setzt den betroffenen Grundeigentümern eine a
 
 <sup>2</sup> Der Regierungsrat entscheidet über die Begehren unter Berücksichtigung der Interessen des Strassenbaues.
 
-<sup>3</sup> Die Kosten zusätzlicher Zusammenlegungen gehen, abzüglich der ordentlichen Staatsbeiträge, zu Lasten der Grundeigentümer.
+<sup>3</sup> Die Kosten zusätzlicher Zusammenlegungen gehen, abzüglich der ordentlichen Staatsbeiträge, zulasten der Grundeigentümer.
 
 ###### § 19 Verfügte Landumlegungen
 
@@ -126,29 +126,29 @@ Die Neuzuteilungsentwürfe landwirtschaftlicher Güterzusammenlegungen oder von 
 
 ###### § 21 Umlegung von Bauland, Zuständigkeit und Verfahren
 
-<sup>1</sup> Die Durchführung des Verfahrens für die Umlegung von Bauland ist Sache der Direktion der öffentlichen Bauten. Sie kann, wo die Verhältnisse es rechtfertigen, den zuständigen Gemeinderat damit beauftragen.
+<sup>1</sup> Die Durchführung des Verfahrens für die Umlegung von Bauland ist Sache der Direktion der öffentlichen Bauten. Sie kann, wo die Verhältnisse es rechtfertigen, den zuständigen Gemeindevorstand[^4] damit beauftragen.
 
-<sup>2</sup> Führt die Baudirektion das Verfahren, so bezeichnet sie dessen Leiter und bestellt die Kommission von Sachverständigen für die Schätzung der Liegenschaften. Die nach der Quartierplanverordnung dem Gemeinderat zustehenden Befugnisse werden durch die Direktion der öffentlichen Bauten ausgeübt.
+<sup>2</sup> Führt die Baudirektion das Verfahren, so bezeichnet sie dessen Leiter und bestellt die Kommission von Sachverständigen für die Schätzung der Liegenschaften. Die nach der Quartierplanverordnung dem Gemeindevorstand[^4] zustehenden Befugnisse werden durch die Direktion der öffentlichen Bauten ausgeübt.
 
-<sup>3</sup> Die Kosten des durch den Strassenbau bedingten Verfahrens gehen zu Lasten des Strassenbaues.
+<sup>3</sup> Die Kosten des durch den Strassenbau bedingten Verfahrens gehen zulasten des Strassenbaues.
 
 ###### § 22 Vorzeitige Besitzeinweisung, Verfahren
 
-<sup>1</sup> Muss das für den Strassenbau erforderliche Land mit Rücksicht auf die Bauarbeiten vor Abschluss eines Landumlegungsverfahrens im Sinne der §§ 6 und 7 des Einführungsgesetzes zum Nationalstrassengesetz[^5] in Besitz genommen werden, so sind die Betroffenen vorgängig anzuhören. Die gestellten Anträge sind dem Regierungsrat zur Kenntnis zu bringen.
+<sup>1</sup> Muss das für den Strassenbau erforderliche Land mit Rücksicht auf die Bauarbeiten vor Abschluss eines Landumlegungsverfahrens im Sinne der §§ 6 und 7 des Einführungsgesetzes zum Nationalstrassengesetz[^6] in Besitz genommen werden, so sind die Betroffenen vorgängig anzuhören. Die gestellten Anträge sind dem Regierungsrat zur Kenntnis zu bringen.
 
 <sup>2</sup> Vor der Besitzergreifung sind, sofern die Bewertung des Landes noch nicht durchgeführt ist, alle für deren Sicherstellung erforderlichen Massnahmen (Photographien, Skizzen, Beschreibung des Zustandes usw.) zu treffen.
 
 ###### § 23 Kleine Landumlegungen, Zuständigkeit
 
-<sup>1</sup> Die Durchführung von Landumlegungen im Sinne des § 9 des Einführungsgesetzes zum Nationalstrassengesetz[^5] ist Sache der Direktion der öffentlichen Bauten. Diese kann, wo die Verhältnisse es rechtfertigen, den zuständigen Gemeinderat damit beauftragen.
+<sup>1</sup> Die Durchführung von Landumlegungen im Sinne des § 9 des Einführungsgesetzes zum Nationalstrassengesetz[^6] ist Sache der Direktion der öffentlichen Bauten. Diese kann, wo die Verhältnisse es rechtfertigen, den zuständigen Gemeindevorstand[^4] damit beauftragen.
 
-<sup>2</sup> Führt die Direktion der öffentlichen Bauten das Verfahren, so stehen die Befugnisse des Gemeinderates gemäss den Vorschriften der Quartierplanverordnung über Grenzbereinigungen sinngemäss ihr zu.
+<sup>2</sup> Führt die Direktion der öffentlichen Bauten das Verfahren, so stehen die Befugnisse des Gemeindevorstands[^4] gemäss den Vorschriften der Quartierplanverordnung über Grenzbereinigungen sinngemäss ihr zu.
 
-<sup>3</sup> Die Kosten des Verfahrens gehen zu Lasten des Strassenbaues.
+<sup>3</sup> Die Kosten des Verfahrens gehen zulasten des Strassenbaues.
 
 ###### § 24 Enteignungen
 
-<sup>1</sup> Die zum Bau der Nationalstrassen erforderlichen Enteignungen erfolgen nach den Bestimmungen des Bundesgesetzes über die Enteignung[^3] und Art. 39 des Bundesgesetzes über die Nationalstrassen[^4].
+<sup>1</sup> Die zum Bau der Nationalstrassen erforderlichen Enteignungen erfolgen nach den Bestimmungen des Bundesgesetzes über die Enteignung[^3] und Art. 39 des Bundesgesetzes über die Nationalstrassen[^5].
 
 <sup>2</sup> Tritt der Staat als Enteigner auf, so übermittelt die Direktion der öffentlichen Bauten für die betreffenden Strecken die Pläne des genehmigten Ausführungsprojektes sowie nach Gemeinden getrennte Enteignungspläne und Grunderwerbstabellen dem Präsidenten der Schätzungskommission.
 
@@ -168,29 +168,30 @@ Der Regierungsrat bestimmt den Zeitpunkt der Übergabe der Nationalstrassen an d
 
 # IV. Unterhalt und Betrieb der Nationalstrassen
 
-§§ 27–29.[^6]
+§§ 27–29.[^7]
 
 # V. Schlussbestimmungen
 
 ###### § 30 Verfahren bei Übertretungen
 
-<sup>1</sup> Die Gemeindebehörden sind verpflichtet, Übertretungen der Vorschriften des Bundesgesetzes über die Nationalstrassen[^4] und des Einführungsgesetzes zum Bundesgesetz[^5] der Direktion der öffentlichen Bauten unverzüglich zur Kenntnis zu bringen.
+<sup>1</sup> Die Gemeindebehörden sind verpflichtet, Übertretungen der Vorschriften des Bundesgesetzes über die Nationalstrassen[^5] und des Einführungsgesetzes zum Bundesgesetz[^6] der Direktion der öffentlichen Bauten unverzüglich zur Kenntnis zu bringen.
 
 <sup>2</sup> Die Direktion der öffentlichen Bauten trifft die erforderlichen Massnahmen.
 
-<sup>3</sup> Die Wiederherstellung des rechtmässigen Zustandes im Sinne von Art. 15 Abs. 2, Art. 23 Abs. 2 und Art. 44 Abs. 3 des Bundesgesetzes über die Nationalstrassen[^4] obliegt der Direktion der öffentlichen Bauten.
+<sup>3</sup> Die Wiederherstellung des rechtmässigen Zustandes im Sinne von Art. 15 Abs. 2, Art. 23 Abs. 2 und Art. 44 Abs. 3 des Bundesgesetzes über die Nationalstrassen[^5] obliegt der Direktion der öffentlichen Bauten.
 
 ###### § 31 Inkrafttreten
 
-Diese Verordnung tritt nach ihrer Genehmigung durch den Kantonsrat[^7] und den Bundesrat[^8] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^9].
+Diese Verordnung tritt nach ihrer Genehmigung durch den Kantonsrat[^8] und den Bundesrat[^9] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^10].
 
 [^1]: OS 42, 49 und GS V, 448.
 [^2]: Heute: Verwaltungsgerichtsgesetz vom 17. Juni 2005 (SR 173.32); vgl. Art. 14 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960 (SR 725.11).
 [^3]: SR 711.
-[^4]: SR 725.11.
-[^5]: LS 722.2.
-[^6]: Aufgehoben durch RRB vom 19. Dezember 2007 (OS 63, 193; ABl 2008, 15). In Kraft seit 1. Juni 2008.
-[^7]: Vom Kantonsrat genehmigt am 12. April 1965.
-[^8]: Vom Bundesrat genehmigt am 16. Juni 1965.
-[^9]: In Kraft seit 1. August 1965.
-[^10]: SR 210.
+[^4]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^5]: SR 725.11.
+[^6]: LS 722.2.
+[^7]: Aufgehoben durch RRB vom 19. Dezember 2007 (OS 63, 193; ABl 2008, 15). In Kraft seit 1. Juni 2008.
+[^8]: Vom Kantonsrat genehmigt am 12. April 1965.
+[^9]: Vom Bundesrat genehmigt am 16. Juni 1965.
+[^10]: In Kraft seit 1. August 1965.
+[^11]: SR 210.
