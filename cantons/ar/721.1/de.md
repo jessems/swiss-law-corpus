@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2017-01-13"
-source: "https://www.lexfind.ch/tolv/7754/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/7756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das Baurecht
 (Baugesetz)
-vom 12. Mai 2003 (Stand 13. Januar 2017)
+vom 12. Mai 2003 (Stand 1. Januar 2018)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung1) sowie Art. 31 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -1626,7 +1626,8 @@ Beiträge von Grundeigentümerinnen und Grundeigentümern
 1
 
 Erwachsen Grundstücken durch die Erstellung von Erschliessungsanlagen
-Sondervorteile, haben die Grundeigentümerinnen und Grundeigentümer angemessene Beiträge zu entrichten.
+Sondervorteile, haben die Grundeigentümerinnen und Grundeigentümer
+angemessene Beiträge zu entrichten.
 2
 
 Die Erschliessungsbeiträge sind im Verhältnis zu den Vorteilen zu bemessen. Sie dürfen in ihrem Gesamtbetrag die Höhe der Anlagekosten nicht
@@ -2922,7 +2923,9 @@ Ausserrhodische Gesetzessammlung
 Wird eine Wiederherstellungsanordnung nicht befolgt, kann die nach Abs. 1
 zuständige Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme
 verfügen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im
-Grundbuch.
+Grundbuch. Pfandrechte im Betrag von über 1'000 Franken stehen unter
+dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2
+ZGB. *
 5
 
 Diese Bestimmung ist sinngemäss auch anwendbar auf Bauruinen, welche
@@ -2962,14 +2965,15 @@ Bau und Volkswirtschaft, sofern mit dem kommunalen Entscheid
 gleichzeitig mindestens eine kantonale Verfügung zu eröffnen ist;
 c) * gegen Beschlüsse der Gemeinderäte an das Departement Bau und
 Volkswirtschaft;
-d) * gegen Verfügungen von Ämtern und Fachstellen des Departements
-Bau und Volkswirtschaft an das Departement Bau und Volkswirtschaft;
+
 51
 
 721.1
 
 Ausserrhodische Gesetzessammlung
 
+d) * gegen Verfügungen von Ämtern und Fachstellen des Departements
+Bau und Volkswirtschaft an das Departement Bau und Volkswirtschaft;
 e) * gegen Verfügungen von nicht dem Departement Bau und Volkswirtschaft unterstehenden kantonalen Ämtern an das Departement Bau
 und Volkswirtschaft, sofern die angefochtenen Verfügungen im Sinne
 von Art. 98 koordinationspflichtig sind.
@@ -3002,10 +3006,20 @@ Zu Eingaben mit blosser Bedeutung von kritischen Hinweisen oder Verbesserungsvor
 
 Die Rekursbehörde überprüft die angefochtenen Verfügungen oder Beschlüsse auf ihre Rechtmässigkeit, Angemessenheit und raumplanerische
 Zweckmässigkeit.
+
+1)
+
+52
+
+Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
+
+Ausserrhodische Gesetzessammlung
+
 3. Abschnitt: Materielle Bauvorschriften
 I. Lage, Gestaltung und Dimensionierung der Bauten
 Art. 112
 
+721.1
 (4.3.)
 
 (4.3.1.)
@@ -3016,16 +3030,6 @@ Schutz des Orts- und Landschaftsbildes
 
 Bauten und Anlagen sind so in ihre bauliche und landschaftliche Umgebung einzufügen, dass eine gute Gesamtwirkung entsteht. Sie dürfen das
 Orts-, Quartier- und Landschaftsbild nicht wesentlich beeinträchtigen.
-1)
-
-52
-
-Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 2
 
 Ausserhalb der Bauzonen haben sich Neubauten sowie Umbauten und Renovationen an traditionellen Gebäuden der herkömmlichen Bauart zumindest in Bezug auf Gebäude- und Dachform sowie Material- und Farbwahl
@@ -3050,12 +3054,19 @@ Verhältnis zum Wald
 Bauten und Anlagen haben gegenüber Waldrändern und Waldgrundstücken einen Abstand von 20 m einzuhalten.
 2
 
-Wo es die Interessen des Waldes zulassen, kann mit Zustimmung des Amtes für Raum und Wald für unbewohnbare Bauten und Anlagen sowie für
-Strassen, Wege und unterirdische Anlagen ein reduzierter Abstand bewilligt
-werden. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden. *
+Wo es die Interessen des Waldes zulassen, kann mit Zustimmung
+des Amtes für Raum und Wald für unbewohnbare Bauten und Anlagen sowie für Strassen, Wege und unterirdische Anlagen ein reduzierter Abstand
+bewilligt werden. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden. *
 3
 
 Die Bestandesgarantie bleibt im Umfang von Art. 94 und Art. 118 sinngemäss gewährleistet.
+
+53
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Die Gemeinden können in Zonen- oder Sondernutzungsplänen den
@@ -3065,13 +3076,7 @@ zulassen und weder Interessen des Waldes noch andere öffentliche Interessen ent
 
 Die Waldabstandsfläche soll in der Regel nicht in die ausnützungsfähige
 Bauzone eingeschlossen werden.
-
-53
-
-721.1
 Art. 114
-
-Ausserrhodische Gesetzessammlung
 
 Verhältnis zu Gewässern
 
@@ -3108,13 +3113,22 @@ a)
 b)
 c)
 
+1)
+
+54
+
 Grabungen zur Gewinnung von Bodenbestandteilen;
 Ablagerungen und Aufschichtungen;
 Abfall- und Düngergruben.
 
+EG zum ZGB (bGS 211.1)
+
+Ausserrhodische Gesetzessammlung
+
 II. Technische Ausgestaltung
 Art. 116
 
+721.1
 (4.3.2.)
 
 Sicherheit und Gesundheit
@@ -3123,17 +3137,6 @@ Sicherheit und Gesundheit
 
 Bauten und Anlagen sind so zu erstellen, zu betreiben und zu unterhalten,
 dass weder Personen noch Sachen gefährdet werden.
-
-1)
-
-54
-
-EG zum ZGB (bGS 211.1)
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 2
 
 Zum Wohnen oder Arbeiten bestimmte Bauten und Anlagen müssen dauernd den gesundheitlichen Anforderungen genügen.
@@ -3162,6 +3165,13 @@ enthalten, gilt Abs. 3 sinngemäss.
 5
 
 Wo es die Verkehrsverhältnisse erfordern, sind bei Parkplätzen von öffentlichen Gebäuden und Gebäuden mit erheblichem Publikumsverkehr ausreichend Parkfelder für Rollstuhlbenutzende in der Nähe der Eingänge vorzusehen und deutlich zu kennzeichnen.
+
+55
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 III. Ausnahmen von der Einhaltung der materiellen Bauvorschriften
 (4.3.3.)
 
@@ -3173,19 +3183,14 @@ a)
 
 b)
 
+c)
+
 die durch den Zweck bestimmte besondere Form oder Stellung eines
 Bauwerkes dies nötig macht und öffentliche Interessen dadurch nicht
 verletzt werden;
 unter den gegebenen Verhältnissen die Einhaltung der bestehenden
 Vorschriften die Bauherrschaft in unzumutbarer Weise benachteiligen
 würde und öffentliche Interessen der Ausnahmebewilligung nicht entgegenstehen;
-55
-
-721.1
-c)
-
-Ausserrhodische Gesetzessammlung
-
 eine den öffentlichen Interessen, namentlich den Anforderungen des
 Verkehrs, der Hygiene, der Feuersicherheit, der architektonischen und
 ortsplanerischen Gestaltung bedeutend besser entsprechende Überbauung erzielt werden kann.
@@ -3207,27 +3212,28 @@ Grundsatz
 
 Die Zulässigkeit von baubewilligungspflichtigen, zonenwidrigen Bauvorhaben und Vorkehren ausserhalb der Bauzonen bestimmt sich nach den Vorschriften des RPG.
 Art. 120
+1
 
 Landwirtschaftsfremde Wohnnutzungen in landwirtschaftlichen
 Wohnbauten
 
-1
-
 Landwirtschaftsfremde Wohnnutzungen sind in landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, nach Massgabe von Art. 24d
 RPG zulässig.
-Art. 121
-1
-
-Vollständige Zweckänderung als schützenswert anerkannter
-Bauten und Anlagen
-
-Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen ist nach Massgabe von Art. 24d RPG zulässig.
 
 56
 
 Ausserrhodische Gesetzessammlung
 
+Art. 121
+
 721.1
+
+Vollständige Zweckänderung als schützenswert anerkannter
+Bauten und Anlagen
+
+1
+
+Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen ist nach Massgabe von Art. 24d RPG zulässig.
 
 5. Kapitel: Schluss- und Übergangsbestimmungen
 Art. 122
@@ -3260,42 +3266,37 @@ Mit dem Inkrafttreten dieses Gesetzes sind widersprechende Bestimmungen in kommu
 Richt-, Schutz- und Nutzungspläne, die vor Inkrafttreten dieses Gesetzes
 genehmigt worden sind, bleiben bis zu ihrer Anpassung in Kraft.
 Art. 124
-1
 
 Übergangsbestimmungen für laufende Verfahren
 
+1
+
 Auf laufende Verfahren sind die neuen Bestimmungen anwendbar.
 
+1)
+
+Strafprozessordnung (StPO; SR 312.0)
+
+57
+
+721.1
 Art. 125
+
+Ausserrhodische Gesetzessammlung
 
 Aufhebung bisherigen Rechts
 
 1
 
-Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzesüber die Raumplanung (EG zum RPG)2) wird aufgehoben.
+Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzesüber die Raumplanung (EG zum RPG)1) wird aufgehoben.
 2
 
 Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und
--verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)3) wird aufgehoben.
-
-1)
-2)
-3)
-
-Strafprozessordnung (StPO; SR 312.0)
-bGS 721.1 (lf. Nr. 176)
-bGS 721.1 (lf. Nr. 206)
-
-57
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
+-verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)2) wird aufgehoben.
 3
 
 Die Art. 99 bis 106 des Gesetzes vom 27. April 1969 über die Einführung
-des Schweizerischen Zivilgesetzbuches1) werden aufgehoben.
+des Schweizerischen Zivilgesetzbuches3) werden aufgehoben.
 Art. 126
 1
 
@@ -3312,20 +3313,23 @@ Referendum und Inkrafttreten
 
 1
 
-Das Gesetz untersteht dem obligatorischen Referendum.2)
+Das Gesetz untersteht dem obligatorischen Referendum.4)
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.3)
+Der Regierungsrat bestimmt das Inkrafttreten.5)
 
 1)
 
-bGS 211.1
-Angenommen in der Volksabstimmung vom 19. Oktober 2003
-1. Januar 2004 (RRB vom 2. Dezember 2003; Abl. 2003, S. 1249)
-
-2)
+bGS 721.1 (lf. Nr. 176)
+bGS 721.1 (lf. Nr. 206)
 3)
+bGS 211.1
+4)
+Angenommen in der Volksabstimmung vom 19. Oktober 2003
+5)
+1. Januar 2004 (RRB vom 2. Dezember 2003; Abl. 2003, S. 1249)
+2)
 
 58
 
@@ -3371,6 +3375,7 @@ Beschluss
 31.10.2016
 31.10.2016
 31.10.2016
+20.03.2017
 
 Inkrafttreten
 01.01.2008
@@ -3409,6 +3414,7 @@ Inkrafttreten
 13.01.2017
 13.01.2017
 13.01.2017
+01.01.2018
 
 Element
 Art. 80 Abs. 6
@@ -3447,6 +3453,7 @@ Art. 113 Abs. 2
 Art. 91
 Art. 91a
 Art. 91b
+Art. 108 Abs. 4
 
 Änderung
 eingefügt
@@ -3485,6 +3492,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 Lf. Nr. / Abl.
 1016 / 2007, S. 995
@@ -3523,6 +3531,7 @@ Lf. Nr. / Abl.
 1323 / 2016, S. 1477
 1323 / 2016, S. 1477
 1323 / 2016, S. 1477
+1334 / 2017, S. 325
 
 59
 
@@ -3561,6 +3570,7 @@ Art. 91a
 Art. 91b
 Art. 97 Abs. 2
 Art. 97 Abs. 3
+Art. 108 Abs. 4
 Art. 110 Abs. 1, b)
 Art. 110 Abs. 1, c)
 Art. 110 Abs. 1, d)
@@ -3601,6 +3611,7 @@ Beschluss
 31.10.2016
 27.09.2016
 27.09.2016
+20.03.2017
 11.05.2015
 11.05.2015
 11.05.2015
@@ -3639,6 +3650,7 @@ Inkrafttreten
 13.01.2017
 30.09.2016
 30.09.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -3684,6 +3696,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
@@ -3715,6 +3728,7 @@ Lf. Nr. / Abl.
 1323 / 2016, S. 1477
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
+1334 / 2017, S. 325
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
