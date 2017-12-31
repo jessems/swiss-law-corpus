@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "311"
 title: "Finanzkontrollgesetz Basel-Landschaft"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/16420/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/213010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3811"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ format: "pdf"
 1
 
 Finanzkontrollgesetz Basel-Landschaft
-Vom 10. Dezember 2008 (Stand 1. April 2014)
+Vom 10. Dezember 2008 (Stand 1. Januar 2018)
+
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -57,14 +58,14 @@ GS 36.1117
 
 311
 
+3
+
 Die Finanzkommission wählt 2 bis 4 Mitglieder aus ihrer Mitte. Zudem gehört
 die Vorsteherin oder der Vorsteher der Finanz- und Kirchendirektion dem Begleitausschuss an.
 4
 Die Finanzkommission erlässt ein Pflichtenheft für den Begleitausschuss.
 5
 Der Begleitausschuss konstituiert sich selbst.
-3
-
 § 4
 Leitung
 1
@@ -83,16 +84,14 @@ Das Personalrecht des Kantons findet auf die Vorsteherin oder den Vorsteher
 sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die
 Bestimmungen dieses Gesetzes oder Spezialbestimmungen in anderen Gesetzen.
 2
-Die Vorsteherin oder der Vorsteher der Finanzkontrolle ist im Rahmen des
-Voranschlags für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere für Einstellungen, Beförderungen und Entlassungen.
+Der Vorsteher oder die Vorsteherin ist im Rahmen des vom Landrat beschlossenen Budgetkredits für alle Personalgeschäfte der Finanzkontrolle zuständig,
+insbesondere für Einstellungen, Beförderungen und Entlassungen. *
 3
 Personalgeschäfte betreffend die stellvertretende Vorsteherin oder den stellvertretenden Vorsteher, welche Anstellung, Kündigung oder wesentliche Änderungen des Arbeitsvertrags beinhalten, müssen vom Begleitausschuss genehmigt werden.
 § 6
 Zusammenarbeit mit Dritten
 1
-Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung
-ihrer Aufgaben besonderes Expertenwissen erfordert oder mit dem eigenen
-Personal nicht gewährleistet werden kann.
+Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besonderes Expertenwissen erfordert oder mit dem eigenen Personal nicht gewährleistet werden kann.
 2
 Die Finanzkontrolle kann zur gemeinsamen Lösung ihrer Aufgaben mit privaten oder öffentlichen Fachorganisationen zusammenarbeiten.
 § 7
@@ -100,30 +99,40 @@ Haushaltführung
 1
 Für die Haushaltführung der Finanzkontrolle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
 2
-Über die vom Landrat bewilligten Kredite verfügt die Finanzkontrolle in eigener Kompetenz.
-
+Der Vorsteher oder die Vorsteherin: *
+a. * verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1117
 
-3
-
 311
 
+3
+b. *
+
+beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+c. * bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat
+zuständig ist;
+d. * sorgt für ein zweckmässiges Controlling.
+3
+Nachtragskreditbegehren der Finanzkontrolle werden dem Landrat unverändert unterbreitet. *
+4
+Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren der Finanzkontrolle stellen. *
 § 8
-Voranschlag
+Aufgaben- und Finanzplan *
 1
-Der Voranschlagsentwurf und Nachtragskreditbegehren der Finanzkontrolle
-werden dem Landrat unverändert unterbreitet.
+Die Finanzkontrolle erstellt ihren eigenen Aufgaben- und Finanzplan. *
 2
-Regierungsrat und Begleitausschuss können sie zuhanden des Landrates
-kommentieren.
+Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Finanzkontrolle unverändert in denjenigen des Kantons. *
+3
+Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans
+der Finanzkontrolle stellen. *
 § 9
 Rechnungsstellung von Leistungen
 1
 Führt die Finanzkontrolle Leistungen im Sinne von § 15 Absatz 2 Buchstaben e und f und Absatz 4 durch, kann sie diese in Rechnung stellen.
 2
-Sofern eine Arbeitsteilung mit der Revisionsstelle einer anderen verwaltungsexternen Organisation erfolgt, wird der Aufwand der Finanzkontrolle in der Regel der Organisation in Rechnung gestellt.
+Sofern eine Arbeitsteilung mit der Revisionsstelle einer anderen verwaltungsexternen Organisation erfolgt, wird der Aufwand der Finanzkontrolle in der Re gel der Organisation in Rechnung gestellt.
 § 10
 Revisionsstelle der Finanzkontrolle
 1
@@ -146,7 +155,16 @@ a.
 die Finanz- und Geschäftsprüfungskommission des Landrates;
 b.
 die jeweils zuständigen landrätlichen Kommissionen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+4
+
+311
+
 c.
+
 weitere landrätliche Kommissionen, falls der Bericht ihre Geschäftsbereiche betrifft;
 d.
 die kantonalen Mitglieder der interparlamentarischen Kommissionen, falls
@@ -157,15 +175,7 @@ des Landrates und den Regierungsrat resp. das Kantonsgericht über die der
 Finanzkontrolle erteilten Aufträge und die behandelten Geschäfte.
 3
 Die Finanzkontrolle orientiert die Finanzkommission über die wesentlichen Erkenntnisse aus den durchgeführten Prüfungen sowie über unzureichende Bemühungen um die Behebung von beanstandeten wesentlichen Mängeln.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1117
-
 4
-
-311
-
 Die Einsichtsrechte gemäss Absatz 1 und die Orientierungspflicht gemäss
 Absatz 3 gelten nicht für Revisionsberichte, die auf einem Mandat bei einer
 verwaltungsexternen Organisation beruhen. *
@@ -174,19 +184,17 @@ Ist eine landrätliche Kommission Auftraggeberin, kann sie verlangen, dass die
 Einsicht gemäss Absatz 1 und die Orientierung gemäss Absatz 3 erst erfolgt,
 nachdem sie den Revisionsbericht beraten hat, längstens jedoch 3 Monate
 nach dem Zeitpunkt des Berichtsversands. *
-4
-
 § 12a *
 
 Einschränkung der Einsicht in Berichte und der Orientierungspflicht
 1
 Die Vorsteherin oder der Vorsteher der Finanzkontrolle kann, sofern überwiegende öffentliche Interessen bestehen, die Einsichtsrechte in Berichte und Orientierungspflichten der Finanzkontrolle einschränken.
 2
-In solchen Fällen konsultiert die Vorsteherin oder der Vorsteher der Finanz kontrolle vor seinem Entscheid den Begleitausschuss.
+In solchen Fällen konsultiert die Vorsteherin oder der Vorsteher der Finanzkontrolle vor seinem Entscheid den Begleitausschuss.
 3
 Nicht eingeschränkt werden dürfen die Einsichtsrechte der Präsidentinnen
-oder Präsidenten der Finanz- und der Geschäftsprüfungskommission sowie der
-Mitglieder des Regierungsrates.
+oder Präsidenten der Finanz- und der Geschäftsprüfungskommission sowie
+der Mitglieder des Regierungsrates.
 
 2 Aufgaben
 § 13
@@ -199,6 +207,15 @@ Wirkungsrechnungen.
 Die Finanzkontrolle übt ihre Tätigkeit nach den anerkannten Revisionsgrundsätzen aus.
 3
 Die Finanzkontrolle darf keine Vollzugsaufgaben übernehmen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+5
+
+311
+
 § 14
 Finanzaufsichtsbereich
 1
@@ -215,20 +232,10 @@ e.
 die Direktionen und deren Dienststellen;
 f.
 die richterlichen Behörden und die Strafverfolgungsbehörden;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1117
-
-5
-
-311
-
 g.
-
 die Organisationen jeglicher Rechtsform und Personen ausserhalb der
 Kantonsverwaltung, denen der Kanton öffentliche Aufgaben überträgt, an
-denen er sich massgeblich beteiligt oder für welche er eine Staatsgarantie
-abgibt;
+denen er sich massgeblich beteiligt oder für welche er eine Staatsgarantie abgibt;
 h.
 die Empfänger von Abgeltungen und Finanzhilfen.
 2
@@ -262,7 +269,17 @@ Prüfungen im Auftrage des Bundes;
 f.
 Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches
 Interesse besteht.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+6
+
+311
+
 3
+
 Die Finanzkontrolle ist befugt, sämtliche Beschlüsse und Verfügungen der
 richterlichen Behörden und der Strafverfolgungsbehörden, die den Finanzhaushalt des Kantons betreffen, zu überprüfen. Sie hat dabei die verfassungsmässige richterliche Unabhängigkeit zu beachten.
 4
@@ -272,18 +289,9 @@ c für verwaltungsexterne Organisationen durchführen, wenn sie von diesen beauf
 Koordination der Prüfungen
 1
 Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Prüfungsaufgaben wahrnehmen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1117
-
-6
-
-311
-
+2
 Die Prüftätigkeit bei Empfängerinnen und Empfängern von Abgeltungen und
 Finanzhilfen erfolgt in Koordination mit der für die Überwachung dieser Leistungen zuständigen Direktion.
-2
-
 § 17
 Aufträge und Beratung
 1
@@ -310,6 +318,13 @@ Landrates, dem Regierungsrat und dem Kantonsgericht zur Kenntnis.
 Die Finanzkontrolle erstattet dem Landrat, dem Regierungsrat und dem
 Kantonsgericht jährlich einen Geschäftsbericht, in dem sie über den Umfang
 und die Schwerpunkte ihrer Prüfungstätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+7
+
+311
 
 3 Prüfungsverfahren und Berichterstattung
 § 20
@@ -321,19 +336,10 @@ gibt sie der geprüften Einheit die Möglichkeit zur Stellungnahme;
 b.
 findet in der Regel eine Schlussbesprechung statt, zu welcher die geprüfte Einheit, die vorgesetzte Stelle sowie die zuständige Direktion, das
 Kantonsgericht oder die operative Gesamtleitung der verwaltungsexternen Organisation eingeladen wird.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1117
-
-7
-
-311
-
+2
 Die Finanzkontrolle teilt ihren Prüfungsbefund der geprüften Einheit, deren
 vorgesetzter Stelle, der Auftrag gebenden Stelle, den Regierungsratmitgliedern
 oder dem Kantonsgericht schriftlich mit.
-2
-
 § 21
 Andere Beanstandungen
 1
@@ -358,15 +364,6 @@ die Landschreiberin oder den Landschreiber, das Kantonsgerichtspräsidium
 oder die operative Gesamtleitung der verwaltungsexternen Organisation sowie
 zusätzlich die Vorsteherin oder den Vorsteher der Finanz- und Kirchendirektion.
 
-4 Weitere Verfahrensbestimmungen
-§ 23
-Strafbare Handlungen
-1
-Entdeckt die Finanzkontrolle eine möglicherweise strafbare Handlung, meldet
-sie dies dem Regierungsrat, dem Kantonsgericht oder der operativen Gesamtleitung der verwaltungsexternen Organisation, die für die gebotenen Massnah men sorgen.
-2
-Betrifft die möglicherweise strafbare Handlung eine verwaltungsexterne Organisation, meldet die Finanzkontrolle dies auch dem Regierungsrat.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1117
@@ -375,6 +372,14 @@ GS 36.1117
 
 311
 
+4 Weitere Verfahrensbestimmungen
+§ 23
+Strafbare Handlungen
+1
+Entdeckt die Finanzkontrolle eine möglicherweise strafbare Handlung, meldet
+sie dies dem Regierungsrat, dem Kantonsgericht oder der operativen Gesamtleitung der verwaltungsexternen Organisation, die für die gebotenen Massnahmen sorgen.
+2
+Betrifft die möglicherweise strafbare Handlung eine verwaltungsexterne Organisation, meldet die Finanzkontrolle dies auch dem Regierungsrat.
 § 24
 Laufende Verfahren
 1
@@ -391,10 +396,7 @@ Finanzkontrolle kann Ausnahmen zulassen.
 2
 Die Landeskanzlei stellt alle Beschlüsse des Regierungsrates und des Landrates, die den Finanzhaushalt betreffen, der Finanzkontrolle und der Finanzund Kirchendirektion zu.
 3
-Die obersten Organe der verwaltungsexternen Organisationen, mit Ausnahme
-der Sozialversicherungsanstalt Basel-Landschaft, soweit sie Bundesaufgaben
-erfüllt, und der Basellandschaftliche Kantonalbank, stellen der Finanzkontrolle
-und der Finanz- und Kirchendirektion ihre Revisionsberichte zu.
+Die obersten Organe der verwaltungsexternen Organisationen, mit Ausnahme der Sozialversicherungsanstalt Basel-Landschaft, soweit sie Bundesaufgaben erfüllt, und der Basellandschaftliche Kantonalbank, stellen der Finanzkontrolle und der Finanz- und Kirchendirektion ihre Revisionsberichte zu.
 § 26
 Datenzugriff
 1
@@ -403,18 +405,6 @@ Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht e
 Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, er streckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.
 3
 Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern.
-4
-Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
-§ 27
-Mitwirkungs- und Aufklärungspflicht
-1
-Wer der Finanzaufsicht durch die Finanzkontrolle untersteht, unterstützt sie
-bei der Durchführung ihrer Aufgaben. Insbesondere sind auf Verlangen die not wendigen Unterlagen rechtzeitig vorzulegen und die erforderlichen Auskünfte
-zu erteilen.
-2
-Auf Verlangen der Finanzkontrolle hat die geprüfte Stelle die Vollständigkeit
-der vorgelegten Unterlagen und der gegebenen Auskünfte und Erklärungen in
-einer von der Finanzkontrolle formulierten schriftlichen Erklärung zu bestätigen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1117
@@ -422,7 +412,19 @@ GS 36.1117
 311
 
 9
+4
 
+Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+§ 27
+Mitwirkungs- und Aufklärungspflicht
+1
+Wer der Finanzaufsicht durch die Finanzkontrolle untersteht, unterstützt sie
+bei der Durchführung ihrer Aufgaben. Insbesondere sind auf Verlangen die notwendigen Unterlagen rechtzeitig vorzulegen und die erforderlichen Auskünfte
+zu erteilen.
+2
+Auf Verlangen der Finanzkontrolle hat die geprüfte Stelle die Vollständigkeit
+der vorgelegten Unterlagen und der gegebenen Auskünfte und Erklärungen in
+einer von der Finanzkontrolle formulierten schriftlichen Erklärung zu bestätigen.
 § 28
 Meldung besonderer Vorkommnisse und Mängel
 1
@@ -437,11 +439,11 @@ Staatsrechnung und der Geschäftsbericht der Finanzkontrolle öffentlich.
 § 30
 Änderung des Finanzhaushaltsgesetzes
 1
-Das Finanzhaushaltsgesetz vom 18. Juni 19871) wird wie folgt geändert: ... 2)
+Das Finanzhaushaltsgesetz vom 18. Juni 19871) wird wie folgt geändert: ...2)
 § 31
 Änderung des Landratsgesetzes
 1
-Das Gesetz vom 21. November 19943) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie folgt geändert: ... 4)
+Das Gesetz vom 21. November 1994 3) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie folgt geändert: ... 4)
 § 32
 Inkrafttreten
 1
@@ -518,6 +520,136 @@ eingefügt
 
 GS 2014.024
 
+01.06.2017
+
+01.01.2018
+
+§ 5 Abs. 2
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 7 Abs. 2
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 7 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 7 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 7 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 7 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 7 Abs. 3
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 7 Abs. 4
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§8
+
+Titel geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 8 Abs. 3
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1117
@@ -546,6 +678,126 @@ Erlass
 Erstfassung
 
 GS 36.1117
+
+§ 5 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 7 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 7 Abs. 2, lit. a.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 7 Abs. 2, lit. b.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 7 Abs. 2, lit. c.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 7 Abs. 2, lit. d.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 7 Abs. 3
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 7 Abs. 4
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§8
+
+01.06.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.063
+
+§ 8 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 8 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 8 Abs. 3
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
 
 § 12 Abs. 4
 
@@ -576,6 +828,16 @@ GS 2014.024
 eingefügt
 
 GS 2014.024
+
+Anhang 1
+
+01.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.063
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -609,10 +871,20 @@ GS-Nr.
 
 In Kraft seit
 
+Bemerkungen
+
+01.06.2017
+
+2017.063
+
+01.01.2018
+
+LRV 2015-435
+
 11.12.2013
 
 2014.024
 
 01.04.2014
 
-Bemerkungen
+LRV 2012-232
