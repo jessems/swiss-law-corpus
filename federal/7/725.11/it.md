@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN)"
 short: "LSN"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle strade nazionali
 725.11
 
 (LSN)1
-dell’8 marzo 1960 (Stato 1° gennaio 2016)
+dell’8 marzo 1960 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 812, 823, 834, 865 e 197 numero 3 della Costituzione federale6;7
@@ -32,8 +32,8 @@ e specie
 
 per la Svizzera sono dichiarate strade nazionali dall’Assemblea federale.
 2 Esse sono ripartite in strade nazionali di prima, di seconda e di terza
-
 classe.
+
 Art. 2
 1. Prima classe
 
@@ -71,7 +71,7 @@ FF 1959 649
 
 725.11
 
-Strade e altre vie di trasporto e comunicazione
+Vie di trasporto
 
 Art. 3
 2. Seconda
@@ -85,12 +85,11 @@ Art. 4
 3. Terza classe
 
 1 Le strade nazionali di terza classe sono aperte anche ad altri utenti.
-
 Se le condizioni lo permettono, si dovranno evitare gli attraversamenti
 di abitati e le intersezioni a raso.
 2 Il Consiglio federale può limitarne l’accesso a punti di collegamento
-
 determinati.
+
 Art. 4a9
 4. Modifica della
 classificazione
@@ -140,9 +139,11 @@ Art. 710
 accessori
 
 1 Dove l’accesso laterale alle strade nazionali è vietato, possono essere
+
 stabilite nella zona stradale, secondo i bisogni del traffico, stazioni di
-distribuzione di carburanti e lubrificanti che siano inoltre in grado di
-offrire agli utenti della strada il rifornimento, il vitto e l’alloggio.
+distribuzione di carburanti, lubrificanti ed elettricità che siano inoltre
+in grado di offrire agli utenti della strada il rifornimento, il vitto e
+l’alloggio.11
 2 Il Consiglio federale emana le norme fondamentali concernenti gli
 
 impianti accessori.
@@ -150,18 +151,68 @@ impianti accessori.
 
 getti da parte delle autorità federali competenti, spetta ai Cantoni
 accordare i diritti necessari per la costruzione, l’ampliamento e la
-gestione degli impianti accessori.11
+gestione degli impianti accessori.12
+Art. 7a13
+3. Aree di sosta
+
+1 Le aree di sosta sono zone destinate agli utenti della strada che desi-
+
+derano fare una pausa di breve durata. Possono essere provviste di
+stazioni di distribuzione di carburanti alternativi, in particolare di
+elettricità, nonché di impianti mobili di piccole dimensioni per il
+rifornimento e il vitto.
+2 La costruzione di stazioni di distribuzione di carburanti alternativi è
+
+retta dal diritto cantonale. La Confederazione non partecipa alle spese
+di costruzione e di esercizio di tali stazioni.
+3 La Confederazione definisce i principi applicabili alle aree di sosta.
+
 Art. 8
 IV. Sovranità e
 proprietà
 
 1 Le strade nazionali sono di proprietà della Confederazione e sotto-
 
-stanno alla sua sovranità in materia stradale.12
+stanno alla sua sovranità in materia stradale.14
 2 Gli impianti accessori di cui all’articolo 7 sono di proprietà dei Can-
 
-toni.13
-Art. 8a14
+toni.15
+10
+11
+
+12
+
+13
+
+14
+
+15
+
+Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 15 nov. 1972
+(RU 1972 2441; FF 1971 I 843).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le
+strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotto dal n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le strade
+nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+3
+
+725.11
+
+Vie di trasporto
+
+Art. 8a16
 V. Trapasso
 della proprietà e
 ripresa di
@@ -177,45 +228,16 @@ indennizzo alla Confederazione.
 2 Qualora
 
 strade nazionali esistenti siano stralciate dalla rete delle
-strade nazionali o sostituite da una strada nazionale dal tracciato
-diverso, la loro proprietà è trasferita senza indennizzo al rispettivo
-Cantone al momento dello stralcio o dell’apertura alla circolazione
-della nuova strada.
+strade nazionali o sostituite da una strada nazionale dal tracciato diverso, la loro proprietà è trasferita senza indennizzo al rispettivo Cantone
+al momento dello stralcio o dell’apertura alla circolazione della nuova
+strada.
 
 3 Qualora per una strada integrata nella rete delle strade nazionali vi sia
+
 un progetto approvato in base al diritto cantonale con decisione passata
 in giudicato, l’Assemblea federale decide se tale progetto è ripreso
 dalla Confederazione. L’approvazione cantonale equivale a
 un’approvazione dei piani ai sensi dell’articolo 26. I costi del progetto
-10
-11
-
-12
-
-13
-
-14
-
-Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 15 nov. 1972
-(RU 1972 2441; FF 1971 I 843).
-Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Introdotto dal n. I della LF del 12 mar. 2013, in vigore dal 1° gen. 2016 (RU 2015 2259;
-FF 2012 543).
-
-3
-
-725.11
-
-Strade e altre vie di trasporto e comunicazione
-
 accumulati fino al momento dell’integrazione della strada nella rete
 delle strade nazionali sono a carico dei Cantoni.
 4 I progetti di costruzione, sistemazione e manutenzione non conclusi
@@ -225,21 +247,47 @@ nazionali devono essere completati e finanziati dai Cantoni.
 5 L’articolo 62a si applica per analogia ai capoversi 1–3.
 
 Capo secondo: Costruzione
-A. Piano di sistemazione e progetti generali
-Art. 9
-I. Piano di
-sistemazione
+A. Pianificazione, programma di sviluppo strategico
+e progetti generali17
+Art. 918
+I. Pianificazione
 1. Oggetto
 
-Il piano di sistemazione determina le regioni da collegare mediante
-strade nazionali, i tracciati generali e le specie di strada confacenti.
-Art. 10
+La pianificazione determina le regioni da collegare mediante strade
+nazionali, i tracciati generali e le specie di strada confacenti.
+Art. 1019
 
 2. Competenza
 
-Il piano di sistemazione è elaborato dall’Ufficio competente (Ufficio)15, con la collaborazione dei servizi federali e dei Cantoni, interessati.
-Art. 11
+16
+17
 
+18
+
+19
+
+4
+
+La pianificazione è curata dall’Ufficio competente (Ufficio), con la
+collaborazione dei servizi federali e dei Cantoni interessati.
+
+Introdotto dal n. I della LF del 12 mar. 2013, in vigore dal 1° gen. 2016 (RU 2015 2259;
+FF 2012 543).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le
+strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le
+strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le
+strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+
+Strade nazionali. LF
+
+725.11
+
+Art. 11
 3. Decisione
 
 1 L’Assemblea federale decide definitivamente, a proposta del Con-
@@ -249,6 +297,35 @@ costruire.
 2 Il Consiglio federale, dopo avere consultato con i Cantoni, stabilisce
 
 il programma di costruzione.
+Art. 11a20
+Ibis. Programma
+di sviluppo
+strategico
+
+1 Le strade nazionali sono potenziate gradualmente nell’ambito di un
+
+programma di sviluppo strategico. A tale riguardo, il Consiglio federale tiene conto in particolare dei moduli 1–421 del programma per
+l’eliminazione dei problemi di capacità sulla rete delle strade nazionali.
+2 Ogni
+
+quattro anni il Consiglio federale sottopone all’Assemblea
+federale un rapporto sullo stato di avanzamento dei lavori, sui necessari adeguamenti del programma di sviluppo strategico e sulla successiva
+fase di potenziamento prevista.
+Art. 11b22
+
+Iter. Fasi di
+potenziamento
+della rete
+delle strade
+nazionali
+
+1 Gli atti normativi sulle singole fasi di potenziamento sono emanati
+
+sotto forma di decreto federale. Tali decreti sottostanno a referendum
+facoltativo.
+2 Nei messaggi relativi alle fasi di potenziamento il Consiglio federale
+illustra in particolare i costi successivi.
+
 Art. 12
 II. Progetti
 generali
@@ -261,35 +338,47 @@ Art. 13
 
 2. Competenza
 
-15
+20
 
-4
+21
+22
 
-I progetti generali sono elaborati dall’Ufficio, con la collaborazione
+23
+
+I progetti generali sono elaborati dall’Ufficio23, con la collaborazione
 dei servizi federali e dei Cantoni, interessati.
 
+Introdotto dal n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le strade
+nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+FF 2014 2205
+Introdotto dal n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le strade
+nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
 Nuova espr. giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029). Di detta mod. è tenuto conto in tutto il presente testo.
 
-Strade nazionali. LF
+5
 
 725.11
+
+Vie di trasporto
 
 Art. 14
 3. Assicurazione 1 Per assicurare la disponibilità dell’area stradale, il Dipartimento
 della
-competente (Dipartimento)16, uditi i Cantoni, può determinare delle
+competente (Dipartimento)24, uditi i Cantoni, può determinare delle
 disponibilità
 dell’area stradale zone riservate.
 a.
 Determinazione 2 Ove dette zone possano essere assicurate mediante il diritto cantodelle zone
 nale, l’applicazione del medesimo rimane salva nel completamento
 riservate
-della rete delle strade nazionali17.18
+della rete delle strade nazionali25.26
 3 La determinazione delle zone riservate deve essere resa di pubblica
 
-ragione nei Comuni. La decisione che la concerne può essere impugnata mediante ricorso dinanzi al Tribunale amministrativo federale.19
+ragione nei Comuni. La decisione che la concerne può essere impugnata mediante ricorso dinanzi al Tribunale amministrativo federale.27
 4 I piani rifiniti delle zone devono rimanere depositati presso le amministrazioni comunali, onde possano essere esaminati. La determinazione delle zone riservate diviene esecutiva a contare dalla pubblicazione.
 
 Art. 15
@@ -300,9 +389,8 @@ b. Effetti
 le costruzioni esistenti accrescendone il valore. Il Consiglio federale
 può stabilire l’obbligo del permesso per altri atti, concernenti la proprietà fondiaria, i quali possano ostacolare o rincarare gli acquisti
 futuri di terreno.
-2 Quando il precedente divieto fosse violato, i Cantoni possono pren-
+2 Quando il precedente divieto fosse violato, i Cantoni possono prendere le misure necessarie al ripristino a spese del trasgressore, indipendentemente dalla punibilità del medesimo.
 
-dere le misure necessarie al ripristino a spese del trasgressore, indipendentemente dalla punibilità del medesimo.
 Art. 16
 c. Condizione
 della
@@ -319,13 +407,15 @@ la determinazione degli allineamenti.
 
 toni. L’autorità cantonale sente l’Ufficio prima di rilasciare il permes-
 
-16
+24
 
-17
+25
 
-18
+26
 
-19
+27
+
+6
 
 Nuova espr. giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
@@ -339,18 +429,16 @@ vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo del per. giusta il n. 68 dell’all. alla L del 17 giu. 2005 sul Tribunale
 amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
-5
+Strade nazionali. LF
 
 725.11
 
-Strade e altre vie di trasporto e comunicazione
-
-so di costruire.20 Contro le decisioni dell’autorità cantonale in applicazione della presente legge e delle relative disposizioni d’applicazione,
+so di costruire.28 Contro le decisioni dell’autorità cantonale in applicazione della presente legge e delle relative disposizioni d’applicazione,
 il Dipartimento è legittimato a esercitare i mezzi di ricorso previsti dal
-diritto federale e cantonale.21
-3 ...22
+diritto federale e cantonale.29
+3 ...30
 
-Art. 1723
+Art. 1731
 d. Soppressione
 delle zone
 riservate
@@ -362,7 +450,6 @@ possono essere prorogate di tre anni al massimo. Se una zona riservata
 decade, può esserne ridefinita un’altra con perimetro parzialmente o
 totalmente identico.
 2 Il Dipartimento sopprime una zona riservata quando è certo che non
-
 saranno eseguite le varianti di un tracciato garantite dalla medesima.
 3 Le decisioni concernenti la soppressione delle zone riservate devono
 
@@ -377,22 +464,20 @@ Procedura
 di zone riservate, dà luogo a un’indennità, se ne procedano delle conseguenze uguali a quelle d’un’espropriazione.
 2 L’interessato notifica per scritto le sue pretese all’autorità competen-
 
-te secondo l’articolo 21.24 Ove questa sia, in tutto o in parte, contestata, si procederà secondo gli articoli 57 e seguenti della legge federale
-del 20 giugno 193025 sull’espropriazione (LEspr).
+te secondo l’articolo 21.32 Ove questa sia, in tutto o in parte, contestata, si procederà secondo gli articoli 57 e seguenti della legge federale
+del 20 giugno 193033 sull’espropriazione (LEspr).
 
-20
+28
 
-21
+29
 
-22
+30
 
-23
+31
 
-24
+32
 
-25
-
-6
+33
 
 Nuovo testo del per. giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione
 della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
@@ -401,8 +486,8 @@ Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 Abrogato dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998
-2029).
+procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
+FF 1998 2029).
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
@@ -411,9 +496,11 @@ perequazione finanziaria e della ripartizione dei compiti tra Confederazione e C
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 711
 
+7
+
 725.11
 
-Strade nazionali. LF
+Vie di trasporto
 
 Art. 19
 4. Rifinimento e
@@ -432,44 +519,41 @@ Art. 20
 b. Approvazione
 
 1 I progetti generali sono approvati dal Consiglio federale.
-2 Nell’ambito del completamento della rete delle strade nazionali26, il
+2 Nell’ambito del completamento della rete delle strade nazionali34, il
 Consiglio federale decide in via definitiva, al momento dell’approvazione dei progetti generali, sul tracciato particolare delle strade
 nazionali nelle zone urbane e sul punto in cui le strade nazionali fuori
-dalle città diventano strade nazionali urbane.27
+dalle città diventano strade nazionali urbane.35
 
 B. Progetti esecutivi
-Art. 2128
+Art. 2136
 1. Allestimento
 dei progetti
 esecutivi
 
-1I
-
-progetti esecutivi indicano la specie, l’ampiezza e la posizione
+1 I progetti esecutivi indicano la specie, l’ampiezza e la posizione
 dell’opera, con tutti gli impianti accessori, i particolari tecnici della costruzione e gli allineamenti.
-
 2 L’allestimento dei progetti esecutivi compete a:
 
 a.
 
 i Cantoni in collaborazione con l’Ufficio e i servizi federali
-interessati, per il completamento della rete delle strade nazionali29;
+interessati, per il completamento della rete delle strade nazionali37;
 
 b.
 
-l’Ufficio, per la costruzione di nuove strade nazionali e la
-sistemazione di quelle esistenti.
+l’Ufficio, per la costruzione di nuove strade nazionali e la sistemazione di quelle esistenti.
 
 3 Il Consiglio federale stabilisce i requisiti dei progetti esecutivi e dei
-
 piani.
 
-26
+34
 
-27
-28
+35
+36
 
-29
+37
+
+8
 
 Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
 ultime versioni determinanti (RU 1960 900, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
@@ -483,11 +567,9 @@ Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali,
 ultime versioni determinanti (RU 1960 900, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
 2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
 
-7
+Strade nazionali. LF
 
 725.11
-
-Strade e altre vie di trasporto e comunicazione
 
 Art. 22
 2. Assicurazione
@@ -513,10 +595,9 @@ b. Effetti
 lizzare nuove costruzioni sia trasformare quelle esistenti, anche se
 queste vi abbiano soltanto a sporgere. I lavori di manutenzione di un
 immobile non sono considerati trasformazioni secondo la presente
-disposizione.30
-2 Quando il precedente divieto fosse violato, i Cantoni possono pren-
+disposizione.38
+2 Quando il precedente divieto fosse violato, i Cantoni possono prendere le misure necessarie al ripristino a spese del trasgressore, indipendentemente dalla punibilità del medesimo.
 
-dere le misure necessarie al ripristino a spese del trasgressore, indipendentemente dalla punibilità del medesimo.
 Art. 24
 c. Condizioni
 della
@@ -531,25 +612,24 @@ tando le disposizioni cantonali più restrittive, le opere edilizie che non
 ledono gli interessi pubblici da proteggere giusta l’articolo 22.
 2 Sulle domande di costruire decidono le autorità designate dai Can-
 
-toni. L’autorità cantonale sente l’Ufficio prima di rilasciare il permesso di costruire.31 Contro le decisioni dell’autorità cantonale in
+toni. L’autorità cantonale sente l’Ufficio prima di rilasciare il permesso di costruire.39 Contro le decisioni dell’autorità cantonale in
 applicazione della presente legge e delle relative disposizioni d’applicazione, il Dipartimento è legittimato a esercitare i mezzi di ricorso
-previsti dal diritto federale e cantonale.32
-3 ...33
+previsti dal diritto federale e cantonale.40
+3 ...41
 
 Art. 25
 d. Indennità.
 Procedura
 
-30
-31
+38
+39
 
-32
+40
 
-33
-
-8
+41
 
 1 La restrizione della proprietà fondiaria, per effetto degli allineamenti,
+
 dà luogo a un’indennità, se ne procedano delle conseguenze uguali a
 quelle d’un’espropriazione.
 
@@ -562,21 +642,25 @@ Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 Abrogato dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998
-2029).
+procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
+FF 1998 2029).
+
+9
 
 725.11
 
-Strade nazionali. LF
+Vie di trasporto
 
-2 Il diritto all’indennità e l’ammontare della medesima sono determinati secondo le condizioni al momento in cui ha effetto la restrizione
+2 Il diritto all’indennità e l’ammontare della medesima sono determi-
+
+nati secondo le condizioni al momento in cui ha effetto la restrizione
 della proprietà (art. 29).
 3 L’interessato notifica per scritto le sue pretese all’autorità competen-
 
 te entro cinque anni a contare dal giorno in cui ha avuto effetto la
-restrizione della proprietà.34 Se le pretese sono, in tutto o in parte,
-contestate, si procederà secondo gli articoli 57 e seguenti della LEspr35.
-Art. 2636
+restrizione della proprietà.42 Se le pretese sono, in tutto o in parte,
+contestate, si procederà secondo gli articoli 57 e seguenti della LEspr43.
+Art. 2644
 3. Procedura
 d’approvazione
 dei piani.
@@ -594,13 +678,13 @@ necessarie secondo il diritto federale.
 
 del diritto cantonale per quanto esso non limiti in modo sproporzionato
 la costruzione e la gestione delle strade nazionali.
-Art. 26a37
+Art. 26a45
 b. Diritto
 applicabile
 
 La procedura d’approvazione dei piani è retta dalle disposizioni della
-presente legge e, in subordine, da quelle della LEspr38.
-Art. 2739
+presente legge e, in subordine, da quelle della LEspr46.
+Art. 2747
 
 4. Procedura
 ordinaria
@@ -608,16 +692,18 @@ d’approvazione
 dei piani
 a. Introduzione
 
-34
+42
 
-35
+43
 
-36
+44
 
-37
+45
 
-38
-39
+46
+47
+
+10
 
 La domanda di approvazione dei piani va presentata, con la documentazione necessaria, al Dipartimento. Questo esamina se la documentazione è completa e, se del caso, chiede di completarla.
 
@@ -638,18 +724,14 @@ Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 
-9
+Strade nazionali. LF
 
 725.11
 
-Strade e altre vie di trasporto e comunicazione
-
-Art. 27a40
+Art. 27a48
 b. Picchettamento
 
-1 Prima del deposito pubblico della domanda, il richiedente deve met-
-
-tere in evidenza, mediante picchettamento e, per gli edifici, mediante
+1 Prima del deposito pubblico della domanda, il richiedente deve mettere in evidenza, mediante picchettamento e, per gli edifici, mediante
 l’indicazione dei profili, le modifiche del terreno necessarie per l’opera
 progettata.
 2 Le
@@ -657,7 +739,7 @@ progettata.
 obiezioni contro il picchettamento o l’indicazione dei profili
 devono essere presentate subito, al più tardi però entro il termine di
 deposito dei piani, presso il Dipartimento.
-Art. 27b41
+Art. 27b49
 
 c. Consultazione, 1 Il Dipartimento trasmette la domanda ai Cantoni interessati, invitanpubblicazione e
 doli a esprimere il loro parere entro tre mesi. In casi motivati tale terdeposito dei
@@ -668,38 +750,36 @@ mine può eccezionalmente essere prorogato.
 zione dei Cantoni e dei Comuni interessati e depositata pubblicamente
 durante 30 giorni.
 3 Il deposito pubblico ha per conseguenza il bando di espropriazione
+secondo gli articoli 42–44 LEspr50.
 
-secondo gli articoli 42–44 LEspr42.
-Art. 27c43
+Art. 27c51
 d. Avviso
 personale
 
 Al più tardi con il deposito pubblico della domanda, il richiedente deve
-inviare agli aventi diritto all’indennità secondo l’articolo 31 LEspr44
+inviare agli aventi diritto all’indennità secondo l’articolo 31 LEspr52
 un avviso personale sui diritti da espropriare.
-Art. 27d45
+Art. 27d53
 
 e. Opposizione
 
-40
+48
 
-41
+49
 
-42
-43
+50
+51
 
-44
-45
+52
+53
 
-46
-47
-
-10
+54
+55
 
 1 Chi
 
 ha qualità di parte secondo le prescrizioni della legge del
-20 dicembre 196846 sulla procedura amministrativa o della LEspr47
+20 dicembre 196854 sulla procedura amministrativa o della LEspr55
 può, durante il termine di deposito dei piani, fare opposizione presso il
 
 Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
@@ -721,9 +801,11 @@ FF 1998 2029).
 RS 172.021
 RS 711
 
-Strade nazionali. LF
+11
 
 725.11
+
+Vie di trasporto
 
 Dipartimento contro il progetto esecutivo o gli allineamenti in esso
 contenuti. Se non fa opposizione, è escluso dal seguito della procedura.
@@ -733,7 +815,7 @@ zioni relative al diritto d’espropriazione e vanno presentate tutte le
 domande di indennità o di prestazioni in natura. Successive opposizioni e domande secondo gli articoli 39–41 LEspr devono essere inoltrate al Dipartimento.
 3 I Comuni salvaguardano i loro interessi mediante opposizione.
 
-Art. 27e48
+Art. 27e56
 f. Eliminazione
 delle divergenze
 nella
@@ -742,18 +824,15 @@ federale
 
 La procedura di eliminazione delle divergenze nell’Amministrazione
 federale è disciplinata dall’articolo 62b della legge federale del
-21 marzo 199749 sull’organizzazione del Governo e dell’Amministrazione.
-Art. 2850
+21 marzo 199757 sull’organizzazione del Governo e dell’Amministrazione.
+Art. 2858
 
 5. Approvazione
 dei piani; durata
 di validità;
 ricorso
 
-1 Con
-
-l’approvazione dei piani il Dipartimento decide simultaneamente anche circa le opposizioni relative al diritto di espropriazione.
-
+1 Con l’approvazione dei piani il Dipartimento decide simultaneamente anche circa le opposizioni relative al diritto di espropriazione.
 2 Può approvare progetti a tappe, se la loro trattazione separata non
 
 pregiudica la valutazione globale del progetto.
@@ -761,18 +840,18 @@ pregiudica la valutazione globale del progetto.
 
 in giudicato della decisione non è stato dato inizio all’esecuzione del
 progetto di costruzione.
-4 Per gravi motivi, il Dipartimento può prorogare di tre anni al mas-
-
-simo la durata di validità dell’approvazione. La proroga è esclusa se la
+4 Per gravi motivi, il Dipartimento può prorogare di tre anni al massimo la durata di validità dell’approvazione. La proroga è esclusa se la
 situazione determinante di fatto o di diritto si è sostanzialmente modificata dal passaggio in giudicato dell’approvazione.
-5 ...51
+5 ...59
 
-48
+56
 
-49
-50
+57
+58
 
-51
+59
+
+12
 
 Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
@@ -784,13 +863,11 @@ semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° ge
 Abrogato dal n. 68 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
-11
-
 725.11
 
-Strade e altre vie di trasporto e comunicazione
+Strade nazionali. LF
 
-Art. 28a52
+Art. 28a60
 6. Procedura
 semplificata
 
@@ -802,8 +879,7 @@ progetti di costruzioni e impianti limitati localmente e che concernono pochi in
 
 b.
 
-costruzioni e impianti la cui modifica non altera in maniera
-sostanziale l’aspetto esterno, non lede interessi degni di protezione di terzi e ha soltanto ripercussioni insignificanti sulla
+costruzioni e impianti la cui modifica non altera in maniera sostanziale l’aspetto esterno, non lede interessi degni di protezione di terzi e ha soltanto ripercussioni insignificanti sulla
 pianificazione del territorio e sull’ambiente;
 
 c.
@@ -812,7 +888,6 @@ costruzioni e impianti che sono rimossi entro tre anni al più
 tardi.
 
 2 Il Dipartimento può ordinare il picchettamento. La domanda non è né
-
 pubblicata né depositata pubblicamente. Il Dipartimento sottopone il
 progetto agli interessati, sempreché non abbiano dato precedentemente
 il loro consenso per scritto; questi possono fare opposizione entro
@@ -824,7 +899,7 @@ ria. In caso di dubbio è eseguita la procedura ordinaria.
 Art. 29
 7. Pubblicazione
 degli
-allineamenti53
+allineamenti61
 
 Gli allineamenti, approvati insieme con i progetti esecutivi, sono resi
 di pubblica ragione nei Comuni e depositati per esame presso le amministrazioni comunali. Essi hanno forza esecutiva a contare dalla pubblicazione.
@@ -841,14 +916,11 @@ terreno.
 nazionali non possa aver luogo bonalmente, si procederà secondo le
 forme della rilottizzazione o dell’espropriazione.
 2 Quest’ultima sarà usata solo quando gli sforzi fatti per i due primi
-
 modi d’acquisto non abbiano sortito effetto alcuno.
 
-52
+60
 
-53
-
-12
+61
 
 Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
@@ -857,9 +929,11 @@ Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 
+13
+
 725.11
 
-Strade nazionali. LF
+Vie di trasporto
 
 Art. 31
 2.
@@ -897,13 +971,13 @@ con altri mezzi giuridici della procedura cantonale.
 Art. 32
 3. Competenza
 
-1 Le autorità competenti provvedono all’acquisto del terreno.54
+1 Le autorità competenti provvedono all’acquisto del terreno.62
 2 I Cantoni determinano la procedura di rilottizzazione in conformità
-
 delle norme qui appresso. Per i raggruppamenti di fondi e di foreste
 rimangono riservate le disposizioni pertinenti della legislazione federale concernente il promuovimento dell’agricoltura e la conservazione
 del ceto rurale, come anche della legislazione federale concernente
 l’alta vigilanza della Confederazione sulla polizia delle foreste.
+
 Art. 33
 4. Disposizioni
 particolari sul
@@ -921,23 +995,23 @@ insieme con i progetti stradali generali. Essi devono recare segnatamente i conf
 costruirvi e le opere idriche più importanti.
 2 Gli avamprogetti sono elaborati dai Cantoni. L’Ufficio, di concerto
 
-con l’Ufficio federale delle bonifiche fondiarie55 e gli altri servizi
+con l’Ufficio federale delle bonifiche fondiarie63 e gli altri servizi
 federali interessati, ne esercita l’alta vigilanza.
 
-54
+62
 
-55
+63
+
+14
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Ora: l’Ufficio federale dell’agricoltura.
 
-13
+Strade nazionali. LF
 
 725.11
-
-Strade e altre vie di trasporto e comunicazione
 
 Art. 34
 b.
@@ -947,7 +1021,7 @@ l’art. 703 CCS
 
 Ai proprietari di fondi può essere prefisso un termine adeguato perché
 si pronuncino su un raggruppamento di fondi o di foreste secondo
-l’articolo 703 del Codice civile svizzero56. La risoluzione concernente
+l’articolo 703 del Codice civile svizzero64. La risoluzione concernente
 le spese di raggruppamento da addebitare alla costruzione stradale
 dev’essere pubblicata.
 Art. 35
@@ -967,10 +1041,9 @@ Rilottizzazione
 comandata
 
 1 I Governi cantonali possono ordinare le rilottizzazioni necessarie alla
-
 costruzione stradale.
 2 Il Dipartimento può impartire un congruo termine al Governo cantonale. Se entro tale termine non è decisa la ricomposizione particellare,
-è eseguita la procedura ordinaria con espropriazione.57
+è eseguita la procedura ordinaria con espropriazione.65
 
 Art. 37
 6. Immissione
@@ -986,31 +1059,28 @@ Art. 38
 Addebitamento
 delle spese
 
-1 Le maggiori spese di rilottizzazione, cagionate dalla costruzione stra-
-
-dale in regioni bisognevoli di raggruppamento, sono a carico dell’opera stradale. Tutte le spese sono a carico della medesima, se, a cagione
+1 Le maggiori spese di rilottizzazione, cagionate dalla costruzione stradale in regioni bisognevoli di raggruppamento, sono a carico dell’opera stradale. Tutte le spese sono a carico della medesima, se, a cagione
 della costruzione stradale, si deve procedere a nuove rilottizzazioni, in
 regioni dove il raggruppamento sia già stato operato, oppure in regioni
 di colonie.
 2 Il Dipartimento, di concerto con i Dipartimenti federali interessati,
-
 risolve in ciascun caso sull’addebitamento delle spese.
 
-56
-57
-
-14
+64
+65
 
 RS 210
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 
-Strade nazionali. LF
+15
 
 725.11
 
-Art. 3958
+Vie di trasporto
+
+Art. 3966
 8.
 Espropriazione;
 procedura di
@@ -1021,32 +1091,33 @@ anticipata
 
 1 Il diritto d’espropriazione spetta alle autorità competenti. I Cantoni
 
-sono autorizzati a delegarlo ai Comuni.59
+sono autorizzati a delegarlo ai Comuni.67
 2 Se l’acquisto del terreno avviene per espropriazione, dopo la conclu-
 
 sione della procedura d’approvazione dei piani è eseguita la procedura
 di stima davanti alla Commissione federale di stima (Commissione di
-stima) secondo le disposizioni della LEspr60. Vengono discusse soltanto le pretese annunciate; è fatto salvo l’articolo 38 LEspr.
+stima) secondo le disposizioni della LEspr68. Vengono discusse soltanto le pretese annunciate; è fatto salvo l’articolo 38 LEspr.
 3 Il Dipartimento trasmette al presidente della Commissione di stima i
 
 piani approvati, il piano di espropriazione, la tabella dei fondi di cui si
 chiede l’espropriazione e le pretese annunciate.
-4 Il presidente della Commissione di stima può, sulla base di una deci-
-
-sione esecutiva d’approvazione dei piani, autorizzare l’immissione in
+4 Il presidente della Commissione di stima può, sulla base di una decisione esecutiva d’approvazione dei piani, autorizzare l’immissione in
 possesso anticipata. Si presume che, senza l’immissione in possesso
 anticipata, l’espropriante subirebbe un significativo pregiudizio. Per il
 rimanente si applica l’articolo 76 LEspr.
-Art. 4061
+
+Art. 4069
 II. Provvedimenti per l’impiego
 dei fondi
 
-58
+66
 
-59
+67
 
-60
-61
+68
+69
+
+16
 
 Quando il terreno necessario alla costruzione stradale venga acquistato
 a trattative private o mediante espropriazione, le autorità competenti
@@ -1064,38 +1135,35 @@ Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-15
-
 725.11
 
-Strade e altre vie di trasporto e comunicazione
+Strade nazionali. LF
 
-D. Costruzione e sistemazione delle strade nazionali62
-Art. 40a63
+D. Costruzione e sistemazione delle strade nazionali70
+Art. 40a71
 I. Competenze
 
 Sono competenti:
 a.
 
-i Cantoni, per il completamento della rete delle strade nazionali64;
+i Cantoni, per il completamento della rete delle strade nazionali72;
 
 b.
 
-l’Ufficio, per la costruzione di nuove strade nazionali e la
-sistemazione di quelle esistenti.
+l’Ufficio, per la costruzione di nuove strade nazionali e la sistemazione di quelle esistenti.
 
 Art. 41
 II. Costruzione
 1. Metodi,
 aggiudicazione
-e vigilanza65
+e vigilanza73
 
 1 Le strade nazionali devono essere costruite secondo i metodi tecnici
 
 più progrediti e con criteri economici.
 2 Le autorità competenti aggiudicano e sorvegliano i lavori. Il Consi-
 
-glio federale fissa i principi determinanti per i Cantoni.66
+glio federale fissa i principi determinanti per i Cantoni.74
 Art. 42
 2. Misure di
 protezione
@@ -1104,27 +1172,26 @@ protezione
 
 sicurezza della costruzione, per evitare pericoli alle persone e ai beni e
 per proteggere i vicini dalle molestie che non possano essere tenuti a
-tollerare.67
+tollerare.75
 2 Si provvederà a conservare al loro uso, in conformità del pubblico
 
 interesse, le costruzioni pubbliche, come vie di traffico, condutture e
 simili impianti, le quali siano toccate dai lavori.
 3 Si invigilerà affinché, durante la costruzione, sia assicurato l’impiego
+
 economico della proprietà fondiaria.
 
-62
+70
 
-63
+71
 
-64
+72
 
-65
+73
 
-66
+74
 
-67
-
-16
+75
 
 Originario avanti art. 41. Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova
 impostazione della perequazione finanziaria e della ripartizione dei compiti tra
@@ -1145,9 +1212,11 @@ Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-Strade nazionali. LF
+17
 
 725.11
+
+Vie di trasporto
 
 Art. 43
 3. Apertura alla
@@ -1157,14 +1226,14 @@ Le strade nazionali non saranno aperte alla circolazione, prima che lo
 stato dei lavori e le misure di sicurezza prese consentano un traffico
 scevro di pericoli e sia assicurato l’impiego economico della proprietà
 fondiaria contigua.
+Art. 44
 
 III. Trasformazioni edilizie
 nel settore delle
-strade nazionali68
+strade nazionali76
 
 1 Sono vietate, salvo un permesso, le trasformazioni edilizie attenenti
 
-Art. 44
 alle strade nazionali, come la costruzione, la modificazione, lo spostamento di incroci con altre vie di traffico, corsi d’acqua, teleferiche,
 condutture o simili impianti, e il raccordo di strade e sentieri con le
 strade nazionali. Dette trasformazioni non devono comunque recare
@@ -1172,29 +1241,31 @@ pregiudizio alla strada, né comprometterne una sistemazione futura.
 2 Il Consiglio federale stabilisce la procedura per il permesso e designa
 
 le istanze competenti. Ai proprietari delle istallazioni concernenti il
-traffico deve essere dato modo di pronunciarsi. Sono riservate le disposizioni della legge federale del 24 giugno 190269 concernente gli
+traffico deve essere dato modo di pronunciarsi. Sono riservate le disposizioni della legge federale del 24 giugno 190277 concernente gli
 impianti elettrici a corrente forte e a corrente debole.
 3 Quando il precedente divieto fosse violato, le autorità competenti
 
-possono prendere le misure necessarie al ripristino a spese del trasgressore, indipendentemente dalla punibilità del medesimo.70
+possono prendere le misure necessarie al ripristino a spese del trasgressore, indipendentemente dalla punibilità del medesimo.78
 Art. 45
 IV. Ripartizione 1 Quando una nuova strada nazionale rechi pregiudizio a vie di comudelle spese di
 nicazione, condutture e simili impianti, o quando nuovi impianti siffatspostamenti,
 incroci e
 ti rechino pregiudizio a una strada nazionale, le spese di tutti i provraccordi.
-1. Nuove opere71 vedimenti necessari a ovviarvi sono a carico dell’opera nuova. Rimangono salve le disposizioni della legislazione sulle telecomunicazioni.72
+1. Nuove opere79 vedimenti necessari a ovviarvi sono a carico dell’opera nuova. Rimangono salve le disposizioni della legislazione sulle telecomunicazioni.80
 2 Quando una nuova strada pubblica venga collegata, con una strada
 
 nazionale, gli interessati convengono circa alla ripartizione delle spese.
 
-68
+76
 
-69
-70
+77
+78
 
-71
+79
 
-72
+80
+
+18
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
@@ -1210,14 +1281,12 @@ Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-17
+Strade nazionali. LF
 
 725.11
 
-Strade e altre vie di trasporto e comunicazione
-
 Art. 46
-2. Trasformazione di incroci73
+2. Trasformazione di incroci81
 
 1 Qualora occorra migliorare, con nuove opere, degli incroci di strade
 
@@ -1227,12 +1296,12 @@ siano richieste dallo sviluppo del traffico.
 2 La ripartizione delle spese di trasformazione di incroci tra strade
 
 nazionali e ferrovie è fatta in conformità delle disposizioni della legge
-federale del 20 dicembre 195774 sulle ferrovie.
+federale del 20 dicembre 195782 sulle ferrovie.
 Art. 47
 3. Disciplinamento derogatorio delle spese.
 Decisione
 in caso di
-contestazioni75
+contestazioni83
 
 1 Gli articoli 45 capoverso 1, e 46 capoverso 1 non sono applicabili, in
 
@@ -1242,18 +1311,16 @@ derogatori circa alle spese.
 
 l’Ufficio. In caso di contestazione tra Cantoni oppure tra Confederazione e Cantoni è fatta salva l’azione di diritto amministrativo in virtù
 dell’articolo 116 lettera a o b della legge federale del 16 dicembre
-194376 sull’organizzazione giudiziaria.77
+194384 sull’organizzazione giudiziaria.85
 
-73
+81
 
-74
-75
+82
+83
 
-76
+84
 
-77
-
-18
+85
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
@@ -1265,42 +1332,44 @@ in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
-a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
-4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
-2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art.
-11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7
-3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
-all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale
-federale (RS 173.110).
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
+let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
+all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155
+all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2,
+2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3
+1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
+all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
+Tribunale federale (RS 173.110).
 Nuovo testo giusta il n. 8 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
 possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
 in vigore dal 1° gen. 1994 (RU 1993 901).
 
-Strade nazionali. LF
+19
 
 725.11
+
+Vie di trasporto
 
 Art. 48
 V. Ripartizione
 delle spese di
 adattamenti alle
-opere militari78
+opere militari86
 
 Il Consiglio federale stabilisce i principi per l’addebitamento delle
 spese di lavori d’adattamento a opere militari, cagionati dalla costruzione delle strade nazionali.
 
 Capo terzo:
-Manutenzione ed esercizio delle strade nazionali79
-Art. 4980
+Manutenzione ed esercizio delle strade nazionali87
+Art. 4988
 I. Manutenzione
 ed esercizio.
 1. Principio
 
 Le strade nazionali e le loro installazioni tecniche sono mantenute ed
 esercitate secondo criteri economici e in maniera da assicurare un traffico sicuro e spedito e mantenere per quanto possibile inalterata la viabilità.
-Art. 49a81
+Art. 49a89
 
 2. Competenza
 
@@ -1312,20 +1381,21 @@ delle strade nazionali.
 prestazioni concernenti l’esecuzione della manutenzione corrente e
 degli interventi di manutenzione edile esenti da progettazione. Se per
 determinate unità territoriali nessun Cantone o nessun ente è disposto a
-concludere un accordo sulle prestazioni, la Confederazione può
-affidare l’esecuzione a terzi. In casi motivati, può eseguire essa stessa
-questa manutenzione in singole unità territoriali o in parti di esse.
+concludere un accordo sulle prestazioni, la Confederazione può affidare l’esecuzione a terzi. In casi motivati, può eseguire essa stessa questa
+manutenzione in singole unità territoriali o in parti di esse.
 3 Il Consiglio federale emana in particolare disposizioni sulla delimita-
 
 zione delle unità territoriali, l’ampiezza e l’indennizzo della prestazione. Esso determina l’assegnazione delle singole unità territoriali.
 
-78
+86
 
-79
+87
 
-80
+88
 
-81
+89
+
+20
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
@@ -1340,13 +1410,11 @@ Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-19
+Strade nazionali. LF
 
 725.11
 
-Strade e altre vie di trasporto e comunicazione
-
-Art. 5082
+Art. 5090
 II. Gestione
 degli impianti
 accessori
@@ -1372,7 +1440,7 @@ impediscano la
 
 sibile convenire dell’indennità, essa sarà determinata dal presidente
 della Commissione di stima, in conformità dell’articolo 60 capoverso 2
-della LEspr83.
+della LEspr91.
 Art. 52
 
 2. Impianti di
@@ -1382,31 +1450,28 @@ premunizione
 
 effetti nocivi degli elementi, costruiti fuori dell’area stradale, devono
 essere tollerati dai proprietari dei fondi.
-2 Il danno che ne risulti, sarà risarcito congruamente. Ove non sia pos-
-
-sibile convenire dell’indennità, essa sarà determinata dal presidente
+2 Il danno che ne risulti, sarà risarcito congruamente. Ove non sia possibile convenire dell’indennità, essa sarà determinata dal presidente
 della Commissione di stima, in conformità dell’articolo 60 capoverso 2
-della LEspr84.
+della LEspr92.
+
 Art. 53
 3. Divieto di
 pubblicità
 
 1 Nell’ambito delle strade nazionali, sono vietati, giusta la legge fede-
 
-rale del 19 dicembre 195885 sulla circolazione stradale, i richiami pubblicitari e i cartelli.
+rale del 19 dicembre 195893 sulla circolazione stradale, i richiami pubblicitari e i cartelli.
 2 Il Consiglio federale emana disposizioni esecutive particolari per le
 
 strade nazionali.
 
-82
+90
 
-83
+91
 
-84
+92
 
-85
-
-20
+93
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
@@ -1419,21 +1484,23 @@ il quale però l’indennità è ora determinata dal presidente della Commission
 supplente da lui designato.
 RS 741.01
 
+21
+
 725.11
 
-Strade nazionali. LF
+Vie di trasporto
 
 Capo quarto: Alta vigilanza della Confederazione
-Art. 5486
+Art. 5494
 I. Alta vigilanza
 
-1 Il completamento della rete delle strade nazionali87 sottostà all’alta
+1 Il completamento della rete delle strade nazionali95 sottostà all’alta
 
 vigilanza della Confederazione.
 2 Ove occorra, il Consiglio federale provvede affinché i Cantoni inte-
 
 ressati assumano in comune l’elaborazione dei progetti e i lavori di costruzione.
-Art. 5588
+Art. 5596
 II. Surrogazione
 
 1 Mediante decisione del Consiglio federale, la Confederazione può
@@ -1441,8 +1508,7 @@ II. Surrogazione
 assumere, interamente o in parte, i compiti di un Cantone in conformità della presente legge se:
 a.
 
-il Cantone ne fa domanda e è realmente impossibilitato ad
-assumere esso stesso tali compiti;
+il Cantone ne fa domanda e è realmente impossibilitato ad assumere esso stesso tali compiti;
 
 b.
 
@@ -1451,23 +1517,25 @@ rifiuta d’adempiere tali compiti entro un termine adeguato stabilito dal Consi
 
 2 Anche in questi casi le spese sono ripartite secondo le disposizioni
 
-della legge federale del 22 marzo 198589 concernente l’utilizzazione
+della legge federale del 22 marzo 198597 concernente l’utilizzazione
 dell’imposta sugli oli minerali a destinazione vincolata.
 
 Capo quinto: ...
-Art. 56 a 5890
-Art. 5991
+Art. 56 a 5898
+Art. 5999
 
-86
+94
 
-87
+95
 
-88
+96
 
-89
-90
+97
+98
 
-91
+99
+
+22
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
@@ -1485,14 +1553,12 @@ finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con e
 Abrogato dall’art. 40 della LF del 22 mar. 1985 concernente i dazi sui carburanti, con
 effetto dal 1° gen. 1985 (RU 1985 834; FF 1984 I 800).
 
-21
-
 725.11
 
-Strade e altre vie di trasporto e comunicazione
+Strade nazionali. LF
 
 Capo sesto: Disposizioni esecutive, transitorie e finali
-Art. 6092
+Art. 60100
 I. Esecuzione
 della legge
 1. Consiglio
@@ -1513,32 +1579,22 @@ Art. 61
 tenze concernenti l’esecuzione dei compiti a essi assegnati e la procedura applicabile.
 2 I Cantoni prendono le disposizioni completive necessarie all’applica-
 
-zione della presente legge. ...93. Esse possono venir stabilite per via
+zione della presente legge. ...101. Esse possono venir stabilite per via
 d’ordinanza.
 3 Qualora un Cantone non stabilisca tempestivamente le disposizioni
 che si richiedono all’applicazione della presente legge, il Consiglio
 federale emana temporaneamente, in luogo di esso, le ordinanze necessarie e ne dà comunicazione all’Assemblea federale.
-Art. 61a94
+Art. 61a102
 Ia. Trattati
 internazionali
 
 Il Consiglio federale può concludere autonomamente trattati internazionali che riguardano le opere edilizie transfrontaliere nell’ambito di
 un collegamento di strade nazionali con arterie stradali estere a grande
 capacità.
-Art. 61b95
+Art. 61b103
 
 Ib. Prestazioni
 commerciali
-
-92
-
-93
-
-94
-
-95
-
-22
 
 1 L’Ufficio può fornire a terzi prestazioni commerciali se queste:
 
@@ -1550,21 +1606,25 @@ b.
 
 non pregiudicano l’adempimento dei compiti principali; e
 
+100
+
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Per. 2 abrogato dal n. II 32 della LF del 15 dic. 1989 concernente l’approvazione di atti
+101 Per. 2 abrogato dal n. II 32 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU
 1991 362; FF 1988 II 1149).
-Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+102 Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Introdotto dal n. 3 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+103 Introdotto dal n. 3 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5003; FF 2009 6281).
 
-Strade nazionali. LF
+23
 
 725.11
+
+Vie di trasporto
 
 c.
 
@@ -1575,7 +1635,7 @@ supplementari.
 
 analitica, a prezzi che consentano almeno di coprire i costi. Il Dipartimento può concedere deroghe per singole prestazioni, a condizione di
 non entrare in tal modo in concorrenza con l’economia privata.
-Art. 6296
+Art. 62104
 II. Disposizioni
 transitorie
 relative alla
@@ -1587,7 +1647,7 @@ modifica del
 vigore della presente modifica sono giudicate secondo il diritto procedurale previgente.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-Art. 62a97
+Art. 62a105
 IIa. Disposizioni
 transitorie
 relative alla
@@ -1595,48 +1655,40 @@ modifica del
 6 ottobre 2006
 
 1 All’entrata in vigore della modifica della presente legge del 6 ottobre
+2006106, la Confederazione diventa, senza indennizzo, proprietaria
+delle strade nazionali.
+2 Il Consiglio federale designa i fondi, i diritti reali limitati, le conven-
 
-200698, la Confederazione diventa, senza indennizzo, proprietaria delle
-strade nazionali.
-2 Il Consiglio federale designa i fondi, i diritti reali limitati, le convenzioni di diritto pubblico e gli accordi obbligatori, nonché le decisioni
+zioni di diritto pubblico e gli accordi obbligatori, nonché le decisioni
 che sono trasferiti alla Confederazione al momento dell’entrata in
 vigore della modifica del 6 ottobre 2006. Il Dipartimento può rettificare tali assegnazioni mediante decisione formale entro 15 anni
 dall’entrata in vigore della modifica del 6 ottobre 2006.
-3 Il Consiglio federale disciplina i rapporti di proprietà e le conseguen-
-
-ze in materia di indennità per le superfici, i posti di manutenzione e i
+3 Il Consiglio federale disciplina i rapporti di proprietà e le conseguenze in materia di indennità per le superfici, i posti di manutenzione e i
 centri di polizia che non sono più necessari per le strade nazionali o lo
 sono solo in parte. L’obbligo d’indennizzo è limitato a 15 anni.
 4 I fondi e i diritti reali limitati trasferiti alla Confederazione sono
-
 iscritti nel registro fondiario o intestati alla Confederazione senza prelievo di tassa.
-5 Il Consiglio federale designa le tratte che devono essere costruite nel-
-
-l’ambito del completamento della rete delle strade nazionali99. I Cantoni rimangono proprietari di tali tratte finché esse non vengano aperte
+5 Il Consiglio federale designa le tratte che devono essere costruite nell’ambito del completamento della rete delle strade nazionali107. I Cantoni rimangono proprietari di tali tratte finché esse non vengano aperte
 alla circolazione.
-96
 
-97
-
-98
-99
+104
 
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
-Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+105 Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-RU 2007 5788
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
+106 RU 2007 5779
+107 Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
 ultime versioni determinanti (RU 1960 900, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
 2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
 
-23
+24
+
+Strade nazionali. LF
 
 725.11
-
-Strade e altre vie di trasporto e comunicazione
 
 6 Al momento del trasferimento della proprietà alla Confederazione, i
 
@@ -1644,62 +1696,73 @@ Cantoni le consegnano i documenti, i piani e le banche dati pertinenti,
 conformemente all’attuale stato dell’esecuzione. I Cantoni archiviano
 gli atti storici a tempo indeterminato e i giustificativi contabili conformemente alle prescrizioni legali.
 7 Il Consiglio federale disciplina la competenza per l’ultimazione dei
+progetti di sistemazione e di manutenzione che sono in corso al momento dell’entrata in vigore della modifica del 6 ottobre 2006.
 
-progetti di sistemazione e di manutenzione che sono in corso al
-momento dell’entrata in vigore della modifica del 6 ottobre 2006.
-Art. 63
-III. 100
-Modificazioni
-1. Legge federale
-sulla
-circolazione
-stradale
+Art. 63108
+Disposizione
+transitoria
+relativa alla
+modifica del 30
+settembre 2016
 
-...
-
+In deroga all’articolo 28 capoverso 3, i permessi di costruire concernenti i progetti ripresi dalla Confederazione, vale a dire la tangenziale
+di Näfels della N17 Niederurnen–Glarus e le tangenziali di Le Locle e
+La Chaux-de-Fonds della N20 Le Locle (frontière)–La Chaux-deFonds–Tunnel de la Vue des Alpes–Neuchâtel e Thielle–Murten, sono
+da ritenersi validi anche nel caso in cui la loro durata di validità sia
+scaduta all’entrata in vigore del decreto federale del 10 dicembre
+201221 concernente la rete delle strade nazionali.
 Art. 64
-2. Legge federale
-sulla
-organizzazione
-della
-Amministrazione
-federale
 
-...
+III.
+Modificazioni
 
+...109
 Art. 65
+
 IV. Membri della
 Commissione di
 stima
 
 L’articolo 22 capoverso 1 lettera c della legge federale del 16 dicembre
-1943101 sull’organizzazione giudiziaria non si applica all’astensione e
+1943110 sull’organizzazione giudiziaria non si applica all’astensione e
 alla ricusazione dei membri e dei supplenti della Commissione di
 stima.
-Art. 66
 
+108
+
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le
+strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825;
+FF 2015 1717).
+109 La mod. possono essere consultate alla RU 1960 555.
+110 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
+let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
+all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155
+all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2,
+2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3
+1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
+all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
+Tribunale federale (RS 173.110).
+
+25
+
+725.11
+
+Vie di trasporto
+
+Art. 66
 V. Entrata in
 vigore
 
 Il Consiglio federale stabilisce la data nella quale la presente legge
 entra in vigore.
-Data dell’entrata in vigore: 21 giugno 1960102
+Data dell’entrata in vigore: 21 giugno 1960111
 
-100
-101
+111
 
-Le modifiche possono essere consultate alla RU 1960 555[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
-n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
-a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
-4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
-2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art.
-11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7
-3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
-all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale
-federale (RS 173.110).
-102 DCF del 13 giu. 1960
+26
 
-24
+DCF del 13 giu. 1960
