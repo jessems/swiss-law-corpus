@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/11202/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/11204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 185.11
 
 Finanzausgleichsverordnung (FAV)
-Vom 15. März 2016 (Stand 1. Dezember 2016)
+Vom 15. März 2016 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft 1) sowie auf die §§ 2a Absatz 3, 3 Absatz 1, 5 Absatz 2, 14 Absatz 2 und 21 Absatz 4 des Finanzausgleichsgesetzes (FAG) vom 25. Juni 20092),
 beschliesst:
@@ -252,6 +252,39 @@ ist die Arealstatistik des Kantons Basel-Landschaft.
 3
 Die betroffenen Einwohnergemeinden erhalten pro Hektar Nicht-Siedlungsfläche über dem Durchschnitt den gleichen Betrag.
 
+4a Kompensationsleistungen *
+§ 14a *
+
+Gemeindeanteil an der Kompensationsleistung für die Ergänzungsleistungen
+1
+Als hochbetagt im Sinne von § 15c Absatz 2 des Finanzausgleichsgesetzes 1)
+gelten die Einwohner und Einwohnerinnen ab Alter 80.
+2
+Als wirtschaftliche Verhältnisse im Sinne von § 15c Absatz 2 des Finanzausgleichsgesetzes2) gelten das steuerbare Einkommen zuzüglich 10% des steuerbaren Vermögens.
+3
+Einwohnergemeinden mit einem überdurchschnittlichen Anteil hochbetagter
+Einwohner und Einwohnerinnen in wirtschaftlichen Verhältnissen unter
+CHF 50‘000 wird die Anzahl hochbetagter Einwohner und Einwohnerinnen um
+die mit dem Faktor 1,5 verstärkte prozentuale Differenz zum Durchschnitt erhöht.
+4
+Einwohnergemeinden mit einem unterdurchschnittlichen Anteil hochbetagter
+Einwohner und Einwohnerinnen in wirtschaftlichen Verhältnissen unter
+CHF 50‘000 wird die Anzahl hochbetagter Einwohnerinnen und Einwohner um
+die mit dem Faktor 1,5 verstärkte prozentuale Differenz zum Durchschnitt gesenkt.
+5
+Die Einwohnergemeinden erhalten pro einkommensgewichtete hochbetagte
+Einwohnerin oder einkommensgewichteten hochbetagten Einwohner den gleichen Betrag.
+1) GS 36.1136, SGS 185
+2) GS 36.1136, SGS 185
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.007
+
+6
+
+185.11
+
 5 Weitere Bestimmungen
 § 15
 Auflösung des Projektfonds *
@@ -292,6 +325,41 @@ Bretzwil
 8.
 Brislach
 279 856
+9.
+Bubendorf
+206 734
+10. Buckten
+201 040
+11. Burg i.L.
+27 780
+12. Buus
+9 340
+13. Diegten
+212 481
+14. Diepflingen
+99 271
+15. Dittingen
+76 025
+16. Ettingen
+251 004
+17. Frenkendorf
+452 360
+18. Füllinsdorf
+234 716
+19. Gelterkinden
+508 025
+20. Giebenach
+22 349
+21. Grellingen
+161 869
+22. Häfelfingen
+43 673
+23. Hemmiken
+60 702
+24. Hölstein
+175 897
+25. Itingen
+79 607
 1) GS 36.1176, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
@@ -300,24 +368,7 @@ GS 2016.007
 
 185.11
 
-6
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
+7
 26.
 27.
 28.
@@ -339,24 +390,19 @@ GS 2016.007
 44.
 45.
 46.
+47.
+48.
+49.
+50.
+51.
+52.
+53.
+54.
+55.
+56.
+57.
+58.
 
-Bubendorf
-Buckten
-Burg i.L.
-Buus
-Diegten
-Diepflingen
-Dittingen
-Ettingen
-Frenkendorf
-Füllinsdorf
-Gelterkinden
-Giebenach
-Grellingen
-Häfelfingen
-Hemmiken
-Hölstein
-Itingen
 Kilchberg
 Langenbruck
 Läufelfingen
@@ -378,26 +424,21 @@ Röschenz
 Rothenfluh
 Rümlingen
 Rünenberg
+Tecknau
+Tenniken
+Titterten
+Wahlen
+Waldenburg
+Wenslingen
+Wintersingen
+Wittinsburg
+Zeglingen
+Ziefen
+Zunzgen
+Zwingen
 
 * Änderungstabellen am Schluss des Erlasses
 
-206 734
-201 040
-27 780
-9 340
-212 481
-99 271
-76 025
-251 004
-452 360
-234 716
-508 025
-22 349
-161 869
-43 673
-60 702
-175 897
-79 607
 13 259
 64 864
 86 546
@@ -419,39 +460,6 @@ Rünenberg
 91 484
 102 708
 16 111
-GS 2016.007
-
-185.11
-
-7
-47.
-48.
-49.
-50.
-51.
-52.
-53.
-54.
-55.
-56.
-57.
-58.
-
-Tecknau
-Tenniken
-Titterten
-Wahlen
-Waldenburg
-Wenslingen
-Wintersingen
-Wittinsburg
-Zeglingen
-Ziefen
-Zunzgen
-Zwingen
-
-* Änderungstabellen am Schluss des Erlasses
-
 173 133
 7 940
 77 557
@@ -542,6 +550,26 @@ aufgehoben
 
 GS 2016.077
 
+29.08.2017
+
+01.01.2018
+
+Titel 4a
+
+eingefügt
+
+GS 2017.047
+
+29.08.2017
+
+01.01.2018
+
+§ 14a
+
+eingefügt
+
+GS 2017.047
+
 24.10.2017
 
 01.01.2016
@@ -610,6 +638,26 @@ GS 2017.054
 eingefügt
 
 GS 2017.054
+
+Titel 4a
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.047
+
+§ 14a
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.047
 
 § 15
 
