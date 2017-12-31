@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.100"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern, die Tagespflegestrukturen, die selbständigen Pflegefachpersonen und die Organisationen für Krankenpflege zu Hause"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/99699/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19489"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ publics pour les établissements médicosociaux, les lits d'attente hospitaliers
 structures des soins de jour, les infirmières et
 infirmiers indépendants et les organisations
 de soins à domicile
-du 19.10.2016 (état 01.01.2017)
+du 17.01.2018 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 3 de la Constitution cantonale;
@@ -59,7 +59,7 @@ de longue durée du 15 octobre 2014.
 
 Art. 2
 
-Coûts facturables 2017
+Coûts facturables 2018
 
 Pour les établissements médico-sociaux et les lits d'attente hospitaliers,
 les coûts facturables pour les prestations de soins s'élèvent, par jour, à:
@@ -111,9 +111,9 @@ a)
 b)
 c)
 
-110.00 francs pour les prestations d'évaluation et de conseils;
-95.00 francs pour les prestations d'examens et de traitements;
-70.00 francs pour les prestations de soins de base.
+110 francs pour les prestations d'évaluation et de conseils;
+95 francs pour les prestations d'examens et de traitements;
+70 francs pour les prestations de soins de base.
 
 Ces coûts sont majorés de 10 pour cent pour les patients provenant
 d'autres cantons ou de l'étranger.
@@ -129,7 +129,7 @@ c)
 
 90.20 francs pour les prestations d'évaluation et de conseils;
 81.80 francs pour les prestations d'examens et de traitements;
-70.00 francs pour les prestations de soins de base.
+70 francs pour les prestations de soins de base.
 
 805.100
 Pour l'Association valaisanne du diabète en tant qu'organisation de soins
@@ -141,9 +141,9 @@ a)
 b)
 c)
 
-90.20 francs pour les prestations d'évaluation et de conseils;
-81.80 francs pour les prestations d'examens et de traitements;
-70.00 francs pour les prestations de soins de base.
+110 francs pour les prestations d'évaluation et de conseils;
+95 francs pour les prestations d'examens et de traitements;
+70 francs pour les prestations de soins de base.
 
 Pour la Ligue pulmonaire valaisanne en tant qu'organisation de soins à
 domicile, les coûts facturables pour les prestations de soins d'évaluation et
@@ -153,10 +153,10 @@ de conseils s'élèvent, par heure, à:
 a)
 b)
 
-110.00 francs pour les prestations d'évaluation et de conseils;
-95.00 francs pour les prestations d'examens et de traitements.
+110 francs pour les prestations d'évaluation et de conseils;
+95 francs pour les prestations d'examens et de traitements.
 
-Pour les organisations privées de soins à domicile, les coûts facturables
+Pour les autres organisations de soins à domicile, les coûts facturables
 pour les prestations de soins s'élèvent, par heure, à:
 6
 
@@ -164,13 +164,13 @@ a)
 b)
 c)
 
-87.00 francs pour les prestations d'évaluation et de conseils;
-79.00 francs pour les prestations d'examens et de traitements;
-70.00 francs pour les prestations de soins de base.
+87 francs pour les prestations d'évaluation et de conseils;
+79 francs pour les prestations d'examens et de traitements;
+70 francs pour les prestations de soins de base.
 
 Art. 3
 
-Contributions résiduelles 2017
+Contributions résiduelles 2018
 
 Pour les établissements médico-sociaux et les lits d'attente hospitaliers,
 les contributions résiduelles des pouvoirs publics aux coûts de soins
@@ -671,13 +671,13 @@ Par communes (Fr.)
 
 Evalution et conseil
 
-7.30
+21.15
 
-3.10
+9.05
 
-Examens et traitements 11.50
+Examens et traitements 20.70
 
-4.90
+8.90
 
 Soins de base
 
@@ -709,7 +709,7 @@ Examens et traitements 20.70
 6
 
 805.100
-Pour les organisations privées de soins à domicile, les contributions résiduelles des pouvoirs publics aux coûts de soins s'élèvent, par heure, à:
+Pour les autres organisations de soins à domicile, les contributions résiduelles des pouvoirs publics aux coûts de soins s'élèvent, par heure, à:
 6
 
 Prestation
@@ -739,9 +739,8 @@ Art. 4
 Structures de soins de jour ou de nuit
 
 Les coûts facturables et les contributions résiduelles des pouvoirs publics
-pour l'année 2017 pour les structures de soins de jour ou de nuit sont fixés
-par le Département de la santé, des affaires sociales et de la culture
-(DSSC) sur la base des comptes effectifs 2017 des établissements.
+pour l'année 2018 pour les structures de soins de jour ou de nuit sont fixés
+par le Département de la santé, des affaires sociales et de la culture (ciaprès: DSSC).
 1
 
 Art. 5
@@ -752,16 +751,11 @@ En l'absence de convention, les contributions résiduelles des pouvoirs publics 
 1
 
 Art. 6
+1
 
 Dispositions finales
 
-Le DSSC est chargé de l'exécution du présent arrêté qui est publié dans
-le Bulletin officiel.
-1
-
-2
-
-Il entre en vigueur le 1er janvier 2017 et échoit le 31 décembre 2017.
+Le DSSC est chargé de l'exécution du présent arrêté.
 
 7
 
@@ -769,13 +763,13 @@ Il entre en vigueur le 1er janvier 2017 et échoit le 31 décembre 2017.
 
 Tableau des modifications par date de décision
 Décision
-19.10.2016
+17.01.2018
 
 8
 
 Entrée en
 vigueur
-01.01.2017
+01.01.2018
 
 Elément
 
@@ -788,7 +782,7 @@ Acte législatif
 première
 version
 
-BO/Abl. 44/2016
+BO/Abl. 4/2018
 
 805.100
 
@@ -799,11 +793,11 @@ Décision
 
 Acte législatif
 
-19.10.2016
+17.01.2018
 
 Entrée en
 vigueur
-01.01.2017
+01.01.2018
 
 Modification
 
@@ -812,6 +806,6 @@ Source publication
 première
 version
 
-BO/Abl. 44/2016
+BO/Abl. 4/2018
 
 9
