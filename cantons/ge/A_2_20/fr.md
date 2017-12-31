@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/169536/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/169537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -76,7 +76,7 @@ conditions précitées.
 Art. 8 Incompatibilités
 1 La qualité de membre d’une commission est incompatible avec celles :
 a) de magistrat du pouvoir judiciaire ou de la Cour des comptes, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission. Cette règle ne s’applique pas
-aux juges prud’hommes et aux juges assesseurs; (3)
+aux juges assesseurs, ni aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes;(12)
 b) du personnel administratif ou technique hiérarchiquement subordonné aux personnes visées à la lettre a.
 2 Tout membre du personnel de l’administration cantonale peut être membre d’une commission officielle, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci.
 3 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre de la commission avec effet au jour de la survenance du cas
@@ -213,9 +213,11 @@ Entrée en vigueur
 
 13.11.2015
 29.01.2016
+25.11.2016
 
 01.05.2016
 30.03.2016
+01.01.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (14/4)
@@ -231,3 +233,4 @@ n.t. : 2/1, 2/2;
 a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
 10. n. : 6/2d
 11. n. : 6/2c
+12. n.t. : 8/1a
