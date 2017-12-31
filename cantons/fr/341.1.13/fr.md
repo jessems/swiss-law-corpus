@@ -1,131 +1,126 @@
 ---
 jurisdiction: "FR"
 number: "341.1.13"
-title: "Reglement über die Arbeitsdauer und die Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse"
+title: "Verordnung über die Arbeitsdauer und die Arbeitszeiten bestimmter Kategorien von Mitarbeitenden der Freiburger Strafanstalt"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21761/fr"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/341.1.13/versions/5155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4964"
-format: "pdf"
+format: "lexwork"
 ---
 
 341.1.13
-Règlement
-du 19 décembre 1995
 
-concernant la durée du travail et l’horaire de certaines
-catégories de collaborateurs rattachés aux Etablissements
-de Bellechasse
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 58 al. 2 de la loi du 17 octobre 2001 sur le personnel de l’Etat
-(LPers) ;
-Vu l’article 40 al. 2 du règlement du 17 décembre 2002 du personnel de
-l’Etat (RPers) ;
-Vu le préavis de la commission administrative des Etablissements de
-Bellechasse ;
-Vu le préavis de l’Office du personnel de l’Etat ;
-Sur la proposition de la Direction de la justice, de la police et des affaires
-militaires,
+Ordonnance concernant la durée du travail et les horaires de certaines catégories de collaborateurs et collaboratrices rattachés à l'Etablissement de détention fribourgeois
 
-Arrête :
-Art. 1
+du 05.12.2017 (version entrée en vigueur le 01.01.2018)
 
-Objet
+Le Conseil d'Etat du canton de Fribourg
 
-Le présent règlement établit, pour les collaborateurs des Etablissements de
-Bellechasse, des dispositions particulières concernant :
-a) la durée du travail des surveillants rattachés à l’exploitation agricole ;
-b) l’horaire des collaborateurs qui exercent les fonctions de surveillant et
-de garde de nuit et des extérieurs ;
-c) les services de piquet et de garde ;
-d) l’indemnité due pour le travail accompli la nuit, le dimanche ou un jour
-chômé.
-Art. 2
-Principes
-1 L’horaire de travail est fixé par la direction des Etablissements de manière
-à assurer, compte tenu des besoins, la permanence du service.
+Vu les articles 58 al. 2 et 59 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
 
-1
+Vu les articles 40 al. 2 et 47 et suivants du règlement du 17 décembre 2002 du personnel de l'Etat (RPers);
 
-Etablissements de Bellechasse, durée et horaire de travail – R
+Vu les articles 10 et 26 de la loi du 7 octobre 2016 sur l'exécution des peines et des mesures (LEPM);
 
-341.1.13
+Vu le préavis du Service du personnel et d'organisation de l'Etat;
 
-2 Les collaborateurs peuvent être tenus d’accomplir tout ou partie de leur
+Sur la proposition de la Direction de la sécurité et de la justice,
 
-horaire ordinaire de travail la nuit, le samedi, le dimanche et les jours
-chômés.
-3 Le travail accompli la nuit entre 23 heures et 6 heures est compensé
-conformément à l’article 47a RPers.
-Art. 3
+Arrête:
 
-Durée du travail des surveillants rattachés à l’exploitation
-agricole
-La durée hebdomadaire du travail des surveillants rattachés à l’exploitation
-agricole, calculée en moyenne sur l’année, est de quarante-six heures au
-maximum par semaine.
-Art. 4
+###### Art. 1 Objet
 
-Horaire ordinaire
-a) Surveillants
-1 Les surveillants sont tenus d’accomplir une partie de leur horaire ordinaire
-de travail la nuit, le samedi, le dimanche et les jours chômés.
-2 La durée hebdomadaire de travail est répartie sur des jours entiers et des
-demi-jours.
-3…
+<sup>1</sup> La présente ordonnance établit, pour les collaborateurs et collaboratrices de l'Etablissement de détention fribourgeois, des dispositions particulières concernant:
 
-Art. 5
-b) Gardes de nuit et des extérieurs
-1 Les gardes de nuit et des extérieurs accomplissent leur horaire ordinaire
-de travail principalement la nuit. Pour une partie de l’effectif, l’horaire de
-travail débute ou se termine le jour, selon un système de rotation.
-2 Les gardes de nuit et des extérieurs sont tenus d’accomplir une partie de
-leur horaire ordinaire de travail le samedi, le dimanche et les jours chômés.
-3 Ils peuvent être tenus d’accomplir, si les besoins du service l’exigent,
-jusqu’à huit nuits consécutives de travail. Ils ont congé consécutivement les
-nuits du samedi et du dimanche en moyenne deux fois par mois.
-Art. 6
+- a) la durée du travail des agents et agentes de détention rattachés à l'exploitation agricole;
+- b) l'horaire des agents et agentes de détention et des gardes de nuit;
+- c) l'indemnité due pour le travail accompli la nuit, le dimanche ou un jour chômé;
+- d) le service de piquet.
 
-Indemnité pour le travail accompli la nuit, le dimanche ou un
-jour chômé
-1 L’accomplissement de l’horaire ordinaire ou d’un service de permanence
-la nuit, le dimanche ou un jour chômé donne droit à une indemnité, calculée
-pro rata temporis, de 44 francs par nuit, par dimanche ou par jour chômé.
-Ces indemnités sont cumulées pour le travail de nuit accompli un dimanche
-ou un jour chômé.
-2 N’ont pas droit à l’indemnité de nuit :
+###### Art. 2 Principes
 
-a) les collaborateurs rattachés à l’exploitation agricole ;
-b) les gardes de nuit et des extérieurs.
-2
+<sup>1</sup> L'horaire de travail est fixé par la direction de l'Etablissement de manière à assurer, compte tenu des besoins, la permanence du service.
 
-Etablissements de Bellechasse, durée et horaire de travail – R
+<sup>2</sup> Les collaborateurs et collaboratrices peuvent être tenus d'accomplir tout ou partie de leur horaire ordinaire de travail la nuit, le samedi, le dimanche et les jours chômés.
 
-341.1.13
+<sup>3</sup> Le travail accompli la nuit entre 23 heures et 6 heures est compensé conformément à l'article 47a RPers.
 
-3 Le montant de l’indemnité est adapté au renchérissement conformément à
+###### Art. 3 Durée du travail des agents et agentes de détention rattachés à l'exploitation agricole
 
-l’article 110 RPers.
-Art. 7
+<sup>1</sup> La durée hebdomadaire du travail des agents et agentes de détention rattachés à l'exploitation agricole, calculée en moyenne sur l'année, est de quarante-deux heures par semaine.
 
-Services de piquet et de garde
+###### Art. 4 Horaire ordinaire
 
-1 Les collaborateurs rattachés à la direction des Etablissements peuvent être
+<sup>1</sup> Les agents et agentes de détention sont tenus d'accomplir une partie de leur horaire ordinaire de travail la nuit, le samedi, le dimanche et les jours chômés.
 
-tenus d’accomplir un service de piquet durant trois semaines consécutives ;
-un service de garde peut être imposé jusqu’à huit jours ou nuits
-consécutives.
-2 Les obligations visées à l’alinéa 1 peuvent également être imposées à
-d’autres collaborateurs des Etablissements en cas d’urgence ou de surcroît
-extraordinaire de travail.
-3 La compensation et la rémunération de ces services se font conformément
-aux articles 57, 58 et 110 RPers.
-Art. 8
+<sup>2</sup> Les agents et agentes de détention affectés au site de la Prison centrale accomplissent des horaires continus de onze heures et dix minutes pour le service de jour et de treize heures et dix minutes pour le service de nuit, dont deux heures de pause comprises dans le temps de travail.
 
-Entrée en vigueur
+<sup>3</sup> La durée hebdomadaire de travail des agents et agentes de détention affectés au site des Etablissements de Bellechasse est répartie sur des jours entiers et des demi-jours.
 
-1 Le présent règlement entre en vigueur le 1er janvier 1996.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+<sup>4</sup> Les gardes de nuit affectés au site des Etablissements de Bellechasse peuvent être tenus d'accomplir, si les besoins du service l'exigent, jusqu'à huit nuits consécutives de travail, d'une durée de dix heures et trente-cinq minutes durant la semaine et de onze heures et cinq minutes durant le week-end. Ils ont congé consécutivement les nuits du samedi et du dimanche en moyenne deux fois par mois.
 
-3
+<sup>5</sup> Pour les gardes de nuit, le temps nécessaire à la formation et à la conduite des chiens s'effectue en journée, en sus du travail ordinaire. En principe, ce temps est compensé conformément aux articles 59 et 91 LPers.
+
+###### Art. 5 Indemnité pour le travail accompli la nuit, le dimanche ou un jour chômé
+
+<sup>1</sup> L'accomplissement de l'horaire ordinaire ou d'un service de permanence la nuit, le dimanche ou un jour chômé donne droit à des indemnités, conformément à l'article 48 RPers.
+
+<sup>2</sup> Les gardes de nuit n'ont pas droit à l'indemnité de nuit.
+
+<sup>3</sup> Lorsqu'ils sont tenus de travailler de jour en dehors de leurs horaires habituels, les gardes de nuit perçoivent une indemnité horaire pour inconvénient de jour d'un montant de 3 fr. 30.
+
+<sup>4</sup> Le montant de l'indemnité est adapté au renchérissement, conformément à l'article 132 RPers.
+
+###### Art. 6 Indemnités pour l'achat, l'entretien et la formation des chiens de service
+
+<sup>1</sup> Au moment de l'achat d'un chien de service, les agents et agentes de détention ont droit à une contribution unique d'un montant correspondant:
+
+- a) à 45 % du prix d'achat pour un chiot âgé de 2 à 6 mois;
+- b) à 65 % du prix d'achat pour un chiot âgé de 6 à 24 mois.
+
+<sup>2</sup> Pour l'entretien d'un chien de service, les agents et agentes de détention perçoivent, par jour, un montant de:
+
+- a) 3 fr. 50 pour un chien en formation;
+- b) 7 fr. 50 pour un chien d'intervention ou de recherche;
+- c) 10 francs pour deux chiens.
+
+<sup>3</sup> En outre, l'Etablissement de détention fribourgeois participe à raison de 80 % aux frais des soins vétérinaires qui doivent être donnés aux chiens de service.
+
+<sup>4</sup> Les agents et agentes de détention perçoivent un montant de 8 francs par jour pour la formation d'un chien en dehors des heures de service.
+
+<sup>5</sup> Les montants des indemnités fixés à l'alinéa 2 du présent article sont adaptés conformément à l'article 132 RPers.
+
+###### Art. 7 Service de piquet
+
+<sup>1</sup> Les collaborateurs et collaboratrices rattachés à la direction de l'Etablissement de détention fribourgeois peuvent être tenus d'accomplir un service de piquet durant deux semaines consécutives.
+
+<sup>2</sup> Les obligations visées à l'alinéa 1 peuvent également être imposées à d'autres collaborateurs et collaboratrices de l'Etablissement de détention fribourgeois.
+
+<sup>3</sup> La compensation et la rémunération de ces services se font conformément aux articles 57 et 132 RPers.
+
+###### Art. 8 Indemnisation de remplacement
+
+<sup>1</sup> Les personnes remplaçant les chef-fe-s de secteur et les chef-fe-s de brigade perçoivent une indemnité mensuelle de 250 francs pour une activité à plein temps.
+
+###### Art. 9 Abrogation
+
+<sup>1</sup> Le règlement du 19 décembre 1995 concernant la durée du travail et l'horaire de certaines catégories de collaborateurs rattachés aux Etablissements de Bellechasse (RSF 341.1.13) est abrogé.
+
+###### Art. 10 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
+
+2017_108
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 05.12.2017 | Acte | acte de base | 01.01.2018 | 2017_108 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 05.12.2017 | 01.01.2018 | 2017_108 |
