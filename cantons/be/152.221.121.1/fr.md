@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.1"
 title: "Verordnung über die Fachkommissionen"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/127418/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22760"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les commissions spécialisées (OCom)
-du 24.10.2001 (état au 01.02.2007)
+du 24.10.2001 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 9, alinéas 2 et 3 de la loi du 2 décembre 1984 sur la santé publique
@@ -32,15 +32,13 @@ de la prévoyance sociale, ses offices et ses services pour tout ce qui a trait 
 activités professionnelles et aux entreprises du secteur sanitaire.
 2
 
-Elles peuvent notamment être appelées à rendre des expertises ou des
-rapports sur les questions suivantes:
+Elles peuvent notamment être appelées à rendre des expertises ou des rapports sur les questions suivantes:
 a
 
 évaluation de certificats de capacité et d'institutions de formation dans le
 cadre de procédures d'autorisation,
 b
-évaluation des manquements au devoir de diligence dans le cadre de
-procédures disciplinaires,
+évaluation des manquements au devoir de diligence dans le cadre de procédures disciplinaires,
 c
 prise de position sur les textes législatifs qui concernent leur spécialité.
 3
@@ -48,9 +46,8 @@ Les commissions spécialisées ne travaillent pas sur mandat privé.
 Art. 2
 Election
 1
-Le président ou la présidente ainsi que les membres des commissions
-spécialisées sont élus pour quatre ans par le Conseil-exécutif, sur proposition
-de la Direction de la santé publique et de la prévoyance sociale.
+Le président ou la présidente ainsi que les membres des commissions spécialisées sont élus pour quatre ans par le Conseil-exécutif, sur proposition de la
+Direction de la santé publique et de la prévoyance sociale.
 2
 
 1)
@@ -70,14 +67,12 @@ Indemnités
 1
 Les indemnités dues aux membres des commissions spécialisées sont régies
 par l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de
-déplacement des membres de commissions cantonales2). Les dispositions
-spéciales applicables aux employés dont l'engagement relève du droit public
-sont réservées.
+déplacement des membres de commissions cantonales2). Les dispositions spéciales applicables aux employés dont l'engagement relève du droit public sont
+réservées.
 2
 
 Dans le cadre de sa compétence en matière d'autorisation de dépenses, la
-Direction de la santé publique et de la prévoyance sociale règle par voie de
-décision les indemnités versées
+Direction de la santé publique et de la prévoyance sociale règle par voie de décision les indemnités versées
 a
 b
 
@@ -91,20 +86,16 @@ Le président ou la présidente de la commission spécialisée convoque les
 séances aussi souvent que l'exigent les affaires à traiter.
 2
 
-La Direction de la santé publique et de la prévoyance sociale peut à tout
-moment convoquer une séance.
+La Direction de la santé publique et de la prévoyance sociale peut à tout moment convoquer une séance.
 Art. 5
 Sous-commissions, expertises
 1
-Les commissions spécialisées peuvent confier la préparation de certaines
-affaires à des sous-commissions, à un ou à plusieurs de leurs membres ou à
-leur secrétariat.
+Les commissions spécialisées peuvent confier la préparation de certaines affaires à des sous-commissions, à un ou à plusieurs de leurs membres ou à leur
+secrétariat.
 2
 
-D'entente avec l'organe de la Direction de la santé publique et de la
-prévoyance sociale qui assure le secrétariat, elles peuvent demander des
-expertises à des tiers lorsque leurs membres ne disposent pas des
-connaissances requises pour traiter les questions qui leur sont soumises.
+D'entente avec l'organe de la Direction de la santé publique et de la prévoyance sociale qui assure le secrétariat, elles peuvent demander des expertises à des tiers lorsque leurs membres ne disposent pas des connaissances
+requises pour traiter les questions qui leur sont soumises.
 Art. 6
 Quorum, droit de vote
 1
@@ -146,23 +137,14 @@ Procès-verbal
 Un procès-verbal doit être établi pour chaque séance, sur lequel figureront au
 moins les décisions et les principaux considérants.
 
-2 Commission spécialisée pour la psychothérapie
-Art. 9
-Composition
-1
-La Commission spécialisée pour la psychothérapie est composée de quatre
-médecins et de quatre psychothérapeutes, ainsi que d'un président ou d'une
-présidente profane en la matière.
-2
+2…*
+Art. 9 *
 
-Les médecins doivent être spécialisés en psychiatrie et en psychothérapie.
-Les psychothérapeutes doivent remplir les exigences professionnelles requises
-pour l'octroi d'une autorisation d'exercer.
-Art. 10
-Secrétariat
-1
-Le secrétariat est assuré par l'Office du médecin cantonal de la Direction de
-la santé publique et de la prévoyance sociale.
+…
+
+Art. 10 *
+
+…
 
 3. … *
 Art. 11 *
@@ -173,30 +155,18 @@ Art. 12 *
 
 …
 
-4 Commission spécialisée pour l'optique
-Art. 13
-Composition
-1
-La Commission spécialisée pour l'optique compte cinq à sept membres.
-2
+4…*
+Art. 13 *
 
-Elle doit comprendre deux oculistes et au moins trois opticiens ou
-opticiennes.
+…
 
-152.221.121.1
+Art. 14 *
 
-4
+…
 
-Art. 14
-Tâches spéciales
-1
-Les membres de la commission peuvent être chargés de procéder à
-l'inspection de commerces d'opticien.
-Art. 15
-Secrétariat
-1
-Le secrétariat est assuré par l'Office du médecin cantonal de la Direction de
-la santé publique et de la prévoyance sociale.
+Art. 15 *
+
+…
 
 5 Commission spécialisée pour les médecines douces
 Art. 16
@@ -204,19 +174,24 @@ Composition
 1
 La Commission spécialisée pour les médecines douces se compose
 a
-
-d'un expert ou d'une experte pour chacune des disciplines suivantes:
-naturopathie, homéopathie, acupuncture, médecine traditionnelle chinoise
-et ostéopathie;
 b
+
+d'un expert ou d'une experte pour chacune des disciplines suivantes: naturopathie, homéopathie, acupuncture, médecine traditionnelle chinoise et
+ostéopathie;
 d'un représentant ou d'une représentante de la Kollegiale Instanz für
 Komplementärmedizin (KIKOM) de la Faculté de médecine de l'Université
 de Berne;
+
+152.221.121.1
+
+4
+
 c
+
 d'un président ou d'une présidente profane en la matière.
+Le médecin cantonal et le pharmacien cantonal ou la pharmacienne cantonale participent à la commission avec voix consultative.
 2
-Le médecin cantonal et le pharmacien cantonal ou la pharmacienne
-cantonale participent à la commission avec voix consultative.
+
 Art. 17
 Secrétariat
 1
@@ -241,17 +216,15 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-5
 Berne, le 24 octobre 2001
 
-152.221.121.1
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-152.221.121.1
+5
 
-6
+152.221.121.1
 
 Tableau des modifications par date de décision
 Décision
@@ -259,13 +232,26 @@ Décision
 22.11.2006
 22.11.2006
 22.11.2006
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2002
 01.02.2007
 01.02.2007
 01.02.2007
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -277,20 +263,41 @@ Texte législatif
 Titre 3.
 Art. 11
 Art. 12
+Titre 2
+Art. 9
+Art. 10
+Titre 4
+Art. 13
+Art. 14
+Art. 15
 
 première version
 abrogé
 abrogé
 abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 
 01-80
 01-80
 01-80
 01-80
-
-7
+18-009
+18-009
+18-009
+18-009
+18-009
+18-009
+18-009
 
 152.221.121.1
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -298,21 +305,41 @@ Elément
 Décision
 
 Texte législatif
+Titre 2
+Art. 9
+Art. 10
 Titre 3.
 Art. 11
 Art. 12
+Titre 4
+Art. 13
+Art. 14
+Art. 15
 
 24.10.2001
+15.11.2017
+15.11.2017
+15.11.2017
 22.11.2006
 22.11.2006
 22.11.2006
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2002
+01.01.2018
+01.01.2018
+01.01.2018
 01.02.2007
 01.02.2007
 01.02.2007
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Modification
 
@@ -322,8 +349,22 @@ première version
 abrogé
 abrogé
 abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 
 01-80
+18-009
+18-009
+18-009
 01-80
 01-80
 01-80
+18-009
+18-009
+18-009
+18-009
