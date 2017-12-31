@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/118634/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/118638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses réformées évangéliques du
 canton de Berne
-du 06.06.2012 (état au 01.01.2017)
+du 06.06.2012 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -136,8 +136,7 @@ Corcelles (BE), Crémines, Eschert, Grandval
 
 La Ferrière
 
-La Ferrière (avec la commune jurassienne des
-Bois) *
+La Ferrière *
 
 La Neuveville
 
@@ -179,7 +178,7 @@ Sonvilier
 
 Sornetan
 
-Petit-Val, Rebévelier (avec les communes jurassiennes des Genevez et de Lajoux) *
+Petit-Val, Rebévelier *
 
 Tavannes
 
@@ -312,7 +311,9 @@ Lyss (sans la localité de Busswil [BE]) *
 
 Oberwil bei Büren
 
-Oberwil bei Büren (en outre les communes soleuroises de Schnottwil, de Biezwil, de Lüterswil, de Gossliwil et de Bibern)
+Oberwil bei Büren (en outre les communes soleuroises de Schnottwil, de Biezwil, la localité
+de Lüterswil de la commune de Lüterswil-Gächliwil et les localités de Gossliwil et de Bibern
+de la commune de Buchegg) *
 
 Radelfingen
 
@@ -382,14 +383,6 @@ Huttwil
 
 Court, Sorvilier
 
-7
-
-411.21
-
-Paroisses
-
-Communes municipales / communes mixtes
-
 Herzogenbuchsee
 
 Berken, Bettenhausen, Graben, Heimenhausen, Herzogenbuchsee, Inkwil, Niederönz,
@@ -455,6 +448,14 @@ Wynau
 
 Wynau
 
+7
+
+411.21
+
+Paroisses
+
+Communes municipales / communes mixtes
+
 Wyssachen
 
 Wyssachen
@@ -470,14 +471,6 @@ Communes municipales / communes mixtes
 Affoltern i.E.
 
 Affoltern im Emmental
-
-411.21
-
-8
-
-Paroisses
-
-Communes municipales / communes mixtes
 
 Bätterkinden
 
@@ -539,25 +532,25 @@ Oberburg
 
 Oberburg et l'enclave de Lauterbach de la commune municipale de Lützelflüh, sans Hinterbiembach, mais avec Brüschhüsli
 
-Röthenbach im Emmental
-
-Röthenbach im Emmental
-
-Rüderswil
-
-Rüderswil
-
-Rüegsau
-
-Rüegsau
-
-9
-
 411.21
+
+8
 
 Paroisses
 
 Communes municipales / communes mixtes
+
+Röthenbach im Emmental
+
+Röthenbach im Emmental
+
+Rüderswil
+
+Rüderswil
+
+Rüegsau
+
+Rüegsau
 
 Schangnau
 
@@ -607,13 +600,17 @@ Wasen i. E.
 Sumiswald (sans le territoire de la paroisse de
 Sumiswald défini ci-dessus)
 
-Wynigen
-
-Rumendingen, Wynigen
+9
 
 411.21
 
-10
+Paroisses
+
+Communes municipales / communes mixtes
+
+Wynigen
+
+Rumendingen, Wynigen
 
 Art. A1-4 Région administrative de Berne-Mittelland
 1
@@ -622,8 +619,6 @@ municipale de Bremgarten bei Bern; paroisse générale de Berne, englobant les
 paroisses suivantes: *
 a
 
-b
-
 Kirchgemeinde Bethlehem (paroisse de Béthléhem): Cette paroisse est
 constituée, sur le territoire communal de Berne, par la région comprise
 dans les limites suivantes: partant du lac de Wohlen au sud de l'embouchure du Burggrabenbach, la limite suit la lisière ouest de la forêt de
@@ -631,6 +626,14 @@ Bremgarten, la Eymattstrasse et la Neue Murtenstrasse jusqu'à l'angle
 nord-est des bains du Weyermannshaus, longe ces derniers vers le sud
 jusqu'à la ligne du chemin de fer Berne–Neuchâtel, la longe jusqu'à la lisière est de la forêt d'Unterholz, suit cette dernière en direction nord jusqu'à la cote 519 (carte nationale 1:25 000), puis le Gäbelbach en direction
 ouest jusqu'à la Grabenmatt au sud de la borne no 10 de la limite communale de Frauenkappelen; enfin, elle longe les limites des communes politiques de Frauenkappelen et de Wohlen jusqu'à l'embouchure du Burggrabenbach.
+
+411.21
+b
+
+c
+
+10
+
 Kirchgemeinde Bümpliz (paroisse de Bümpliz): Cette paroisse est constituée, sur le territoire communal de Berne, par le territoire de Bümpliz situé
 au sud de la ligne du chemin de fer Berne–Neuchâtel. La limite suit cette
 ligne de chemin de fer, de la lisière est de la forêt d'Unterholz jusqu'au
@@ -644,15 +647,15 @@ et Riedbach, elle atteint la Grabenmatt, au sud de la borne no 10 de la limite c
 jusqu'au Gäbelbach, qu'elle suit en direction est jusqu'à la cote 519, pour
 longer enfin la lisière est de la forêt d'Unterholz en direction sud jusqu'à la
 ligne du chemin de fer Berne–Neuchâtel.
+Paroisse de l'Eglise française réformée de Berne: Cette paroisse englobe
+les arrondissements administratifs de Berne- Mittelland et de la Haute-Argovie ainsi que, de l'arrondissement administratif de l'Emmental, les paroisses de Bätterkinden, de Burgdorf, de Dürrenroth, de Hasle bei Burgdorf, de Heimiswil, de Hindelbank, de Kirchberg, de Koppigen, de Krauchthal, d'Oberburg, d'Utzenstorf et de Wynigen.
 
 11
 
 411.21
 
-c
+d
 
-Paroisse de l'Eglise française réformée de Berne: Cette paroisse englobe
-les arrondissements administratifs de Berne- Mittelland et de la Haute-Argovie ainsi que, de l'arrondissement administratif de l'Emmental, les paroisses de Bätterkinden, de Burgdorf, de Dürrenroth, de Hasle bei Burgdorf, de Heimiswil, de Hindelbank, de Kirchberg, de Koppigen, de Krauchthal, d'Oberburg, d'Utzenstorf et de Wynigen.
 Kirchgemeinde Frieden (paroisse de la Paix): Cette paroisse est constituée, sur le territoire de la commune municipale de Berne, par la partie
 ouest du quartier du Mattenhof et par les trois quartiers suivants: Weissenstein, Fischermätteli et Holligen. Sa limite est la suivante: de l'Eymatt
 par la Wohlenstrasse et, vers le sud, jusqu'au Forsthaus Murtenstrasse no
@@ -669,16 +672,6 @@ ouest du dépôt BN, passe à l'est des bains du Weyermannshaus et longe
 la forêt de Bremgarten à l'est du débouché de la Stöckackerstrasse dans
 la Murtenstrasse. Enfin, elle suit la lisière ouest de la forêt de Bremgarten
 jusqu'à la Wohlenstrasse.
-
-d
-
-411.21
-e
-
-f
-
-12
-
 Kirchgemeinde Heiliggeist (paroisse du St-Esprit): Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers à
 l'ouest de la Waisenhausplatz et du Kirchenfeld (Sandrain, Friedheim,
 Weissenbühl, Mattenhof et Villette) et est délimitée comme suit: partant du
@@ -688,6 +681,18 @@ jusqu'à la Schwarzenburgstrasse. De là, en direction du nord-est, elle atteint
 de la Murtenstrasse (no 1 non compris). Elle longe ensuite les voies ferrées des CFF jusqu'à la Schützenmatte. De là, en direction du nord, elle
 atteint l'Aar (Eisenbahnbrücke) dont elle suit le cours en amont jusqu'au
 groupe de maisons du Langmauerweg nos 110/112 (non compris), traverse la Waisenhausplatz en direction du sud pour atteindre le Palais fédéral (non compris), et longe enfin, à l'est, le Münzgraben jusqu'à la Casinoplatz.
+
+e
+
+411.21
+f
+
+g
+
+h
+
+12
+
 Kirchgemeinde Johannes (paroisse St-Jean): Cette paroisse comprend,
 sur le territoire de la commune municipale de Berne, les quartiers de la
 Lorraine et du Spitalacker, ainsi qu'une partie des quartiers du Breitenrain
@@ -701,13 +706,6 @@ Rodtmattstrasse jusqu'à la General-Guisan-Platz. De là, elle suit, par leur
 milieu, la Papiermühlestrasse, la Schänzlistrasse et la Sonnenbergstrasse, englobe l'Oberweg et la Rabbentalstrasse (entre les nos 69 et 71)
 et, par le milieu de la Rabbentaltreppe, elle atteint l'Altenbergsteg. Enfin,
 elle suit le cours de l'Aar en aval jusqu'au point situé à 200 m environ audessus du barrage.
-
-13
-
-411.21
-
-g
-
 Kirchgemeinde Markus (paroisse St-Marc): Cette paroisse comprend, sur
 le territoire de la commune municipale de Berne, les quartiers du Breitfeld,
 du Wankdorffeld, du Wylergut et du Löchligut, et est délimitée comme suit:
@@ -723,6 +721,11 @@ Cette paroisse comprend, sur le territoire de la commune municipale de
 Berne, le territoire sis au nord de la Studerstrasse avec prolongement en
 ligne droite des deux côtés jusqu'à l'Aar, toute la presqu'île de l'Enge et
 l'agglomération du Neubrücke sise au bord de l'Aar côté ville. Elle comprend, en outre, le territoire de la commune municipale de Bremgarten.
+
+13
+i
+
+411.21
 Kirchgemeinde Münster (paroisse de la Collégiale): Cette paroisse comprend, sur le territoire de la commune municipale de Berne, la vieille ville
 et le quartier du Kirchenfeld. Elle est délimitée comme suit: partant de la
 Nydeggasse dont les numéros impairs sont inclus, elle atteint le Nydeggtreppe et longe la Junkerngasshalde en ligne droite jusqu'au Kirchenfeldbrücke. Ensuite, elle traverse l'Aar pour atteindre le Schwellenmätteli (inclus). Partant de la rive droite de l'Aar, elle passe, en ligne droite, par le
@@ -734,10 +737,6 @@ pied du Palais fédéral (inclus), va en direction du nord et en ligne droite à
 travers la Waisenhausplatz jusqu'à l'Aar, atteint le groupe de maisons du
 Langmauerweg nos 110/112 (inclus), puis emprunte la Brunngasshalde et
 la Postgasshalde jusqu'à la Nydeggasse.
-
-h
-
-i
 
 411.21
 k
@@ -829,8 +828,8 @@ Ruppoldsried de la commune municipale de
 Rapperswil (BE), Localité de Scheunen de la
 commune municipale de Jegenstorf (sans
 Oberscheunen) (font aussi partie de la paroisse
-de Bernisch- Messen les communes soleuroises de Messen, de Brunnental, de Balm bei
-Messen, d'Oberramsern et de Gächliwil) *
+de Bernisch Messen la commune soleuroise de
+Messen et la localité de Gächliwil de la commune soleuroise de Lüterswil-Gächliwil) *
 
 Biglen
 
@@ -856,7 +855,8 @@ Schalunen) *
 
 Grosshöchstetten
 
-Bowil, Grosshöchstetten, Mirchel, Oberthal, Zäziwil
+Bowil, Grosshöchstetten (sans la localité de
+Schlosswil), Mirchel, Oberthal, Zäziwil *
 
 Guggisberg
 
@@ -885,8 +885,7 @@ Kehrsatz
 
 Kirchdorf
 
-Gelterfingen, Jaberg, Kirchdorf (BE), Mühledorf
-(BE), Noflen, Uttigen *
+Jaberg, Kirchdorf (BE), Uttigen *
 
 Kirchlindach
 
@@ -975,7 +974,7 @@ Communes municipales / communes mixtes
 
 Schlosswil
 
-Oberhünigen, Schlosswil
+Oberhünigen, localité de Schlosswil de la commune municipale de Grosshöchstetten *
 
 Schwarzenburg
 
@@ -1152,9 +1151,9 @@ Boltigen
 
 Boltigen
 
-Gsteig b. Gstaad
+... *
 
-Gsteig
+…
 
 Lauenen
 
@@ -1164,9 +1163,9 @@ Lenk
 
 Lenk
 
-Saanen
+Saanen-Gsteig *
 
-Saanen
+Gsteig, Saanen *
 
 St. Stephan
 
@@ -1708,6 +1707,14 @@ Entrée en vigueur
 
 01.01.2017
 
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
 Elément
 
 Modification
@@ -1726,6 +1733,10 @@ Art. A1-5 al. 1a,
 Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
 Art. A1-5 al. 1c,
 Tableau, "Wattenwil-Forst" / "Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau, "La Ferrière" / "Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau,
+"Sornetan" /
+"Communes municipales / communes mixtes"
 
 modifié
 
@@ -1750,10 +1761,112 @@ modifié
 modifié
 
 16-081
+
+modifié
+
+17-062
+
+modifié
+
+17-062
 
 411.21
+Décision
 
 28
+
+22.11.2017
+
+Entrée en vigueur
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-2 al. 2, Tableau, "Oberwil
+bei Büren" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Grosshöchstetten" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Schlosswil" / "Communes
+municipales /
+communes
+mixtes"
+Art. A1-5 al. 2, Tableau, "..."
+Art. A1-5 al. 2, Tableau, "SaanenGsteig"
+Art. A1-5 al. 2, Tableau, "SaanenGsteig" / "Communes municipales / communes mixtes"
+
+modifié
+
+17-062
+
+modifié
+
+17-062
+
+modifié
+
+17-062
+
+modifié
+
+17-062
+
+modifié
+
+17-062
+
+abrogé
+
+17-062
+
+renommé
+
+17-062
+
+modifié
+
+17-062
+
+29
+
+411.21
 
 Tableau des modifications par disposition
 Elément
@@ -1777,6 +1890,7 @@ Art. A1-1 al. 1, Tableau, "Bévilard" /
 Art. A1-1 al. 1, Tableau, "Diesse" /
 "Communes municipales / communes mixtes"
 Art. A1-1 al. 1, Tableau, "La Ferrière" / "Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau, "La Ferrière" / "Communes municipales / communes mixtes"
 Art. A1-1 al. 1, Tableau, "Rondchâtel" / "Communes
 municipales /
 communes
@@ -1785,9 +1899,6 @@ Art. A1-1 al. 1, Tableau, "Rondchâtel" / "Communes
 municipales /
 communes
 mixtes"
-Art. A1-1 al. 1, Tableau,
-"Sornetan" /
-"Communes municipales / communes mixtes"
 Art. A1-1 al. 1, Tableau,
 "Sornetan" /
 "Communes municipales / communes mixtes"
@@ -1814,6 +1925,14 @@ modifié
 
 16-081
 
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
 06.11.2013
 
 01.01.2014
@@ -1837,102 +1956,6 @@ modifié
 modifié
 
 14-110
-
-16.11.2016
-
-01.01.2017
-
-modifié
-
-16-081
-
-29
-
-411.21
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-06.11.2013
-
-Entrée en vigueur
-01.01.2014
-
-Art. A1-2 al. 2, Tableau, "Diessbach" / "Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Grossaffoltern" / "Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "KallnachNiederried" /
-"Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Lyss" /
-"Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Rapperswil (BE)"
-Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
-Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-16.11.2016
-
-01.01.2017
-
-renommé
-
-16-081
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
-
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
 
 411.21
 
@@ -1951,6 +1974,103 @@ Référence ROB
 Entrée en vigueur
 01.01.2017
 
+Art. A1-1 al. 1, Tableau,
+"Sornetan" /
+"Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau,
+"Sornetan" /
+"Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Diessbach" / "Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Grossaffoltern" / "Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "KallnachNiederried" /
+"Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Lyss" /
+"Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Oberwil
+bei Büren" /
+"Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Rapperswil (BE)"
+
+modifié
+
+16-081
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
+16.11.2016
+
+01.01.2017
+
+renommé
+
+16-081
+
+31
+
+411.21
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+06.11.2013
+
+Entrée en vigueur
+01.01.2014
+
+Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
 Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
 Art. A1-3 al. 1, Tableau, "Seeberg" /
 "Communes municipales / communes mixtes"
@@ -1961,11 +2081,30 @@ Art. A1-3 al. 2, Tableau, "Kirchberg"
 Art. A1-4 al. 1
 Art. A1-4 al. 2, Tableau, "Bernisch
 Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Grafenried" / "Communes municipales / communes mixtes"
+
+modifié
+
+13-97
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+16.11.2016
+
+01.01.2017
 
 modifié
 
@@ -2007,33 +2146,9 @@ modifié
 13-100
 13-97
 
-13.11.2013
-
-01.01.2014
-
-modifié
-
-13-100
-
-16.11.2016
-
-01.01.2017
-
-modifié
-
-16-081
-
-11.03.2013
-
-01.06.2013
-
-modifié
-
-13-37
-
-31
-
 411.21
+
+32
 
 Elément
 
@@ -2048,22 +2163,60 @@ Référence ROB
 Entrée en vigueur
 01.01.2014
 
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Grafenried" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Grosshöchstetten" /
+"Communes municipales / communes mixtes"
 Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
 "Communes municipales / communes mixtes"
 Art. A1-4 al. 2, Tableau,
 "Kirchdorf" /
 "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau,
-"Kirchdorf" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Limpach" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Münsingen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Münsingen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Oberdiessbach" /
-"Communes municipales / communes mixtes"
-Art. A1-5 al. 1a,
-Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
+
+modifié
+
+13-100
+
+16.11.2016
+
+01.01.2017
+
+modifié
+
+16-081
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
+11.03.2013
+
+01.06.2013
+
+modifié
+
+13-37
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
+13.11.2013
+
+01.01.2014
 
 modifié
 
@@ -2077,6 +2230,70 @@ modifié
 
 13-97
 
+33
+
+411.21
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+16.11.2016
+
+Entrée en vigueur
+01.01.2017
+
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Limpach" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Münsingen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Münsingen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Oberdiessbach" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Schlosswil" / "Communes
+municipales /
+communes
+mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
+
+modifié
+
+16-081
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
 16.11.2016
 
 01.01.2017
@@ -2093,29 +2310,13 @@ modifié
 
 13-97
 
-06.11.2013
+22.11.2017
 
-01.01.2014
-
-modifié
-
-13-97
-
-16.11.2016
-
-01.01.2017
+01.01.2018
 
 modifié
 
-16-081
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
+17-062
 
 06.11.2013
 
@@ -2127,7 +2328,7 @@ modifié
 
 411.21
 
-32
+34
 
 Elément
 
@@ -2148,6 +2349,9 @@ Art. A1-5 al. 1a,
 Tableau, "Reutigen" / "Communes municipales / communes mixtes"
 Art. A1-5 al. 1c,
 Tableau, "Wattenwil-Forst" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 2, Tableau, "..."
+Art. A1-5 al. 2, Tableau, "SaanenGsteig"
+Art. A1-5 al. 2, Tableau, "SaanenGsteig" / "Communes municipales / communes mixtes"
 Art. A1-5 al. 4, Tableau,
 "Gadmen" /
 "Communes municipales / communes mixtes"
@@ -2172,6 +2376,30 @@ modifié
 modifié
 
 16-081
+
+22.11.2017
+
+01.01.2018
+
+abrogé
+
+17-062
+
+22.11.2017
+
+01.01.2018
+
+renommé
+
+17-062
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
 
 06.11.2013
 
