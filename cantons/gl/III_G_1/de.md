@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/1837/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/1971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7339"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 04.05.1986 (Stand 01.09.2014)
+Vom 04.05.1986 (Stand 01.01.2018)
 
 Die Landsgemeinde,
 
@@ -1028,7 +1028,7 @@ beschliesst:
 
 ###### Art. 114 Zulässigkeit und Zuständigkeiten
 
-<sup>1</sup> Wegen der Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei der Vorbereitung und der Durchführung von Abstimmungen und Wahlen kann gegen Entscheide der Vorsteherschaften und Verwaltungsbehörden von Gemeinden und weiteren öffentlich-rechtlichen Körperschaften beim Regierungsrat Beschwerde erhoben werden.
+<sup>1</sup> Wegen der Verletzung des Stimmrechts, wegen Unregelmässigkeiten bei Abstimmungen und wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen kann gegen Entscheide der Vorsteherschaften und Verwaltungsbehörden von Gemeinden und weiteren öffentlich-rechtlichen Körperschaften beim Regierungsrat Beschwerde erhoben werden. \*
 
 <sup>2</sup> Aus demselben Beschwerdegrund kann gegen Entscheide des Regierungsrates Beschwerde beim Verwaltungsgericht erhoben werden. Gegen Entscheide in eidgenössischen Wahlen und Abstimmungen ist aber nach den Artikeln 80 - 82 des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte vor Bundesbehörden Beschwerde zu erheben.
 
@@ -1389,6 +1389,7 @@ SBE III/1 32
 | 04.05.2014 | 01.09.2014 | Art. 135 Abs. 1 | geändert | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 135 Abs. 3 | geändert | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 135a Abs. 1, c. | aufgehoben | SBE 2014 41 |
+| 07.05.2017 | 01.01.2018 | Art. 114 Abs. 1 | geändert | SBE 2017 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1454,6 +1455,7 @@ SBE III/1 32
 | Art. 108 Abs. 1 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 511 |
 | Art. 108 Abs. 1, c. | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 511 |
 | Art. 109 Abs. 1, c. | 05.05.1991 | 01.01.1992 | aufgehoben | SBE V/1 9 |
+| Art. 114 Abs. 1 | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
 | Art. 115 Abs. 1 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 274 |
 | Art. 115 Abs. 2 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 274 |
 | Art. 115 Abs. 3 | 02.05.1993 | 01.07.1994 | eingefügt | SBE V/5 274 |
