@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "480.112"
 title: "Verordnung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/17776/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/184049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4125"
 format: "pdf"
 ---
@@ -16,19 +16,20 @@ format: "pdf"
 Verordnung
 über die Beitragsleistung an Fahrten von
 mobilitätseingeschränkten Personen
-Vom 5. Juli 2016 (Stand 1. Januar 2017)
+Vom 5. Juli 2016 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf die Vereinbarung vom 25. August 2015 1) über die Beitragsleistung
-an Fahrten von mobilitätseingeschränkten Personen, § 2 Absätze 2 und 3 und
-§ 3 Absatz 1,
+gestützt auf die Vereinbarung vom 25. August 20151) über die Beitragsleistung
+an Fahrten von mobilitätseingeschränkten Personen, § 2 Abs. 2 und 3 und
+§ 3 Abs. 1,
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 Regelungsbereich
 1
-Diese Verordnung regelt den Vollzug der Vereinbarung vom 25. August
-20152) über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen.
+Diese Verordnung regelt den Vollzug der Vereinbarung vom 25. August 20152) über die Beitragsleistung an Fahrten von mobilitätseingeschränkten
+Personen.
 
 2 Berechtigte Personen
 § 2*
@@ -45,8 +46,8 @@ Die Grundlage für die Prüfung bildet die aktuelle Staatssteuereinschätzung
 des Kantons Basel-Landschaft oder, bei Personen, die Ergänzungsleistungen
 zur Invalidenversicherung oder zur Alters- und Hinterlassenenversicherung beziehen, die Verfügung über die Ergänzungsleistungen.
 
-1) GS 2015.070, SGS 480.111
-2) GS 2015.070, SGS 480.111
+1) SGS 480.111
+2) SGS 480.111
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -55,6 +56,7 @@ GS 2016.028
 480.112
 
 2
+4
 
 Das anrechenbare Einkommen setzt sich zusammen aus:
 a.
@@ -75,27 +77,26 @@ e.
 abzüglich der abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingte Kosten (Positionen 720, 730).
 5
 Werden die folgenden Einkommensgrenzen überschritten, besteht keine Anspruchsberechtigung:
-4
+a.
 
 Anrechenbares Einkommen *
-a CHF 80'000
-.
+CHF 80'000.–
+
+b.
+
+CHF 100'000.–
+
+c.
+d.
+
+CHF 50'000.–
+CHF 59'000.–
 
 1. Personen im erwerbsfähigen Alter
 2. Elternteile mit behinderten Kindern
 1. Ehepaare im erwerbsfähigen Alter
-
-b CHF 100'000
-.
-
 2. Eltern mit behinderten Kindern
 1. Personen im AHV-Alter
-
-c CHF 50'000
-.
-d CHF 59'000
-.
-
 1. Ehepaare im AHV-Alter
 
 3 Beiträge an Fahrten
@@ -103,41 +104,20 @@ d CHF 59'000
 Fahrtenkontingent
 1
 Pro Jahr stehen einer anspruchsberechtigten Person mit zivilrechtlichem
-Wohnsitz im Kanton Basel-Landschaft 120 beitragsberechtigte Fahrten zu Verfügung.
+Wohnsitz im Kanton Basel-Landschaft 168 beitragsberechtigte Fahrten zur
+Verfügung. *
 2
 Der Regierungsrat kann bei Bedarf unterjährig das Kontingent an subventionierten Fahrten anpassen.
 § 4
 Selbstbehalt
 1
 Der Anteil der selbstzutragenden Fahrtkosten wird wie folgt festgelegt:
+Bst.
 a.
 b.
 c.
 d.
 e.
-
-Betrag Taxi
-CHF 00.00-10.00
-CHF 10.05-15.00
-CHF 15.05-20.00
-CHF 20.05-25.00
-CHF 25.05-30.00
-
-Selbstbehalt Fahrgast
-CHF 7
-CHF 8
-CHF 11
-CHF 12
-CHF 13
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.028
-
-480.112
-
-3
-
 f.
 g.
 h.
@@ -146,6 +126,45 @@ j.
 k.
 l.
 m.
+
+Betrag Taxi
+CHF 00.00-10.00
+CHF 10.05-15.00
+CHF 15.05-20.00
+CHF 20.05-25.00
+CHF 25.05-30.00
+CHF 30.05-35.00
+CHF 35.05-40.00
+CHF 40.05-45.00
+CHF 45.05-50.00
+CHF 50.05-55.00
+CHF 55.05-60.00
+CHF 60.05-65.00
+CHF 65.05-70.00
+
+Selbstbehalt Fahrgast
+CHF 7.–; *
+CHF 8.–; *
+CHF 10.–; *
+CHF 11.–; *
+CHF 12.–; *
+CHF 13; *
+CHF 14.–; *
+CHF 15.–; *
+CHF 16.–; *
+CHF 17.–; *
+CHF 18.–; *
+CHF 19.–; *
+CHF 20.–; *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.028
+
+480.112
+
+3
+Bst.
 n.
 o.
 p.
@@ -156,14 +175,6 @@ t.
 u.
 
 Betrag Taxi
-CHF 30.05-35.00
-CHF 35.05-40.00
-CHF 40.05-45.00
-CHF 45.05-50.00
-CHF 50.05-55.00
-CHF 55.05-60.00
-CHF 60.05-65.00
-CHF 65.05-70.00
 CHF 70.05-75.00
 CHF 75.05-80.00
 CHF 80.05-85.00
@@ -174,27 +185,20 @@ CHF 100.05-110.00
 CHF 110.05-120.00
 
 Selbstbehalt Fahrgast
-CHF 14
-CHF 15
-CHF 17
-CHF 19
-CHF 21
-CHF 23
-CHF 25
-CHF 27
-CHF 29
-CHF 31
-CHF 33
-CHF 35
-CHF 37
-CHF 40
-CHF 45
-CHF 50
+CHF 21.–; *
+CHF 23.–; *
+CHF 25.–; *
+CHF 27.–; *
+CHF 29.–; *
+CHF 32.–; *
+CHF 35.–; *
+CHF 40.–. *
 
-Übersteigt der Taxameterbetrag die Grenze von CHF 120, setzt sich der
-Selbstbehalt des Fahrgastes wie folgt zusammen:
-CHF 50 + Betrag, der CHF 120 übersteigt = Selbstbehalt.
 2
+
+Übersteigt der Taxameterbetrag die Grenze von CHF 120.–, setzt sich der
+Selbstbehalt des Fahrgastes wie folgt zusammen:
+CHF 50.– + Betrag, der CHF 120.– übersteigt = Selbstbehalt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -265,6 +269,226 @@ umbenannt
 
 GS 2016.074
 
+28.11.2017
+
+01.01.2018
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "a." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "b." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "c." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "d." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "e." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "f." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "g." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "h." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "i." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "j." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "k." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "l." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "m." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "n." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "o." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "p." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "q." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "r." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "s." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "t." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
+28.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1, Tabelle, "u." / "Selbstbehalt Fahrgast"
+
+geändert
+
+GS 2017.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.028
@@ -333,6 +557,226 @@ GS 2016.074
 umbenannt
 
 GS 2016.074
+
+§ 3 Abs. 1
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "a." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "b." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "c." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "d." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "e." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "f." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "g." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "h." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "i." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "j." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "k." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "l." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "m." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "n." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "o." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "p." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "q." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "r." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "s." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "t." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
+
+§ 4 Abs. 1, Tabelle, "u." / "Selbstbehalt Fahrgast"
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.068
 
 * Änderungstabellen am Schluss des Erlasses
 
