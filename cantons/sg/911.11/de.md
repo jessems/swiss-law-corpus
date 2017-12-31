@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.11"
 title: "Einführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/76034/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/76035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15185"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsverordnung
 zum Schweizerischen Zivilgesetzbuch
-vom 14. Dezember 1945 (Stand 1. März 2014)
+vom 14. Dezember 1945 (Stand 1. Januar 2018)
 
 Landammann und Regierungsrat des Kantons St.Gallen,
 in Vollziehung von Art. 42, 48, 60, 73, 83, 171, 175, 184, 185, 189 und 194 des Ein führungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911/22. Juni
@@ -71,21 +71,21 @@ Art. 4*
 
 (2.)
 
-I. Adoption
+I. Adoption und Herkunftssuche*
 
-Das Gesuch ist mit dem Familienschein der adoptierenden Person, dem Geburtsschein der zu adoptierenden Person und allfällig weiteren Akten beim Departement für Inneres und Militär einzureichen.
+Das Departement des Innern ist zuständige kantonale Behörde für die Adoption
+und die Herkunftssuche.*
 1
 
-Das Departement für Inneres und Militär führt die Untersuchung im Sinne von
-Art. 268 a des Zivilgesetzbuches 4 und holt die für die Aussprechung der Adoption
-erforderlichen Zustimmungen ein.
 2
+
+…*
 
 Art. 4bis*
 
-Ibis. Eheungültigkeitsklage und Klage auf Ungültigerklärung der eingetragenen Partnerschaf
+Ibis. Eheungültigkeitsklage und Klage auf Ungültigerklärung der eingetragenen Partnerschaft
 
-Das Departement des Innern erhebt die Klage auf Ungültigerklärung der Ehe 5
+Das Departement des Innern erhebt die Klage auf Ungültigerklärung der Ehe 4
 und der eingetragenen Partnerschaft.
 1
 
@@ -97,8 +97,8 @@ a) Behörden*
 
 Das Handelsregisteramt verwahrt das Güterrechtsregister.*
 
-Die kantonale Aufsichtsbehörde für Schuldbetreibung und Konkurs 6 führt die
-Aufsicht über das Güterrechtsregister.7
+Die kantonale Aufsichtsbehörde für Schuldbetreibung und Konkurs 5 führt die
+Aufsicht über das Güterrechtsregister.6
 2
 
 Art. 6*
@@ -120,26 +120,24 @@ a) Inventar*
 
 1
 
-4
-5
-6
-7
-
-2
-
 …*
 
-SR 210.
-Art. 106 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-Art. 13 EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
-Art. 2 des G über die Führung des Handelsregisters, sGS 915.1.
-
-911.11
 Der Elternteil, dem die elterliche Sorge allein zusteht, hat der Kindes- und Erwachsenenschutzbehörde innert Monatsfrist, nachdem er alleiniger Inhaber der elterlichen Sorge geworden ist, ein Inventar über das Kindesvermögen einzureichen.
 Wird dem Kind ein Beistand nach Art. 309 Abs. 1 ZGB ernannt, so beginnt die
 Frist mit der Aufhebung der Beistandschaft.*
 2
 
+4
+5
+6
+
+2
+
+Art. 106 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+Art. 13 EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
+Art. 2 des G über die Führung des Handelsregisters, sGS 915.1.
+
+911.11
 Kommt der Elternteil dieser Verpflichtung nicht nach, so setzt ihm die Kindesund Erwachsenenschutzbehörde für die Einreichung des Inventars eine angemessene Frist an. Wird diese nicht eingehalten oder bestehen Gründe zur Annahme,
 dass ein eingereichtes Inventar unrichtig oder unvollständig ist, so nimmt die
 Kindes- und Erwachsenenschutzbehörde ein amtliches Inventar auf.*
@@ -189,19 +187,23 @@ Art. 14*
 
 …
 
-3
-
-911.11
 Art. 15*
 
 2. Vermögensverwaltung
 a) Inventar
 
-Das bei der Übernahme der Beistandschaft erstellte Inventar (Art. 405 ZGB8)
+Das bei der Übernahme der Beistandschaft erstellte Inventar (Art. 405 ZGB7)
 wird zu den Akten der Kindes- und Erwachsenenschutzbehörde genommen. Die
 Beiständin oder der Beistand erhält eine Kopie.
 1
 
+7
+
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+
+3
+
+911.11
 Ist die verbeiständete Person urteilsfähig, so wird ihr eine Kopie zugestellt und
 Gelegenheit zur Stellungnahme gegeben.
 2
@@ -211,7 +213,7 @@ Art. 16*
 b) Anlage
 
 Die Anlage und Aufbewahrung des Vermögens einer verbeiständeten Person
-richten sich nach den Bestimmungen der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft 9.
+richten sich nach den Bestimmungen der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft 8.
 1
 
 2
@@ -257,24 +259,24 @@ Die durch Art. 410 des Zivilgesetzbuches geforderte periodische Rechnungsstellun
 Ausserdem kann die Kindes- und Erwachsenenschutzbehörde ausserordentlicherweise Bericht und Rechnungsablegung verlangen.*
 2
 
-8
-9
-
-4
-
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-SR 211.223.11.
-
-911.11
 Die Rechnung muss die Einnahmen und Ausgaben aufführen sowie eine deutliche Darstellung des Vermögensbestandes und der seit der letzten Rechnungsablegung eingetretenen Veränderungen enthalten. Sie soll mit Belegen begleitet sein.
 3
 
 Die Rechnungsablegung erstreckt sich nicht auf das freie Vermögen der verbeiständeten Person nach Art. 409 des Zivilgesetzbuches.*
 4
 
-Die Rechnungsablegung erstreckt sich nicht auf das freie Vermögen des Bevormundeten gemäss Art. 414 des Zivilgesetzbuches.10
+Die Rechnungsablegung erstreckt sich nicht auf das freie Vermögen des Bevormundeten gemäss Art. 414 des Zivilgesetzbuches.9
 5
 
+8
+9
+
+4
+
+SR 211.223.11.
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+
+911.11
 Die Rechnungen sind nach Massgabe von Art. 411 Abs. 2 des Zivilgesetzbuches
 auch von der verbeiständeten Person zu unterzeichnen.
 6
@@ -316,13 +318,6 @@ h) Genehmigung der Rechnung
 Rechnung und Bericht (Art. 415 ZGB) werden zu den Akten der Kindes- und Erwachsenenschutzbehörde genommen.
 1
 
-10
-
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-
-5
-
-911.11
 Der Genehmigungsvermerk der Kindes- und Erwachsenenschutzbehörde wird
 auf der geprüften Rechnung angebracht.
 2
@@ -339,6 +334,9 @@ Die Kindes- und Erwachsenenschutzbehörde hat über ihre sämtlichen Verhandlung
 führen.
 1
 
+5
+
+911.11
 Art. 27*
 
 4. Register
@@ -370,8 +368,8 @@ Art. 31*
 II. Siegelung
 1. Behörde
 
-Die Siegelung wird in den durch Art. 83 des Einführungsgesetzes11 vorgesehenen
-Fällen vom Amtsnotariat des letzten Wohnsitzes des Erblassers 12 und, wenn dieser
+Die Siegelung wird in den durch Art. 83 des Einführungsgesetzes10 vorgesehenen
+Fällen vom Amtsnotariat des letzten Wohnsitzes des Erblassers 11 und, wenn dieser
 nicht im Kanton wohnhaft war, vom Amtsnotariat des Ortes, wo die zu sichernden
 Gegenstände sich befinden, angeordnet und vollzogen.
 1
@@ -387,15 +385,6 @@ Der Siegelung unterliegen insbesondere Wertsachen, Wertschriften und Buchaufschr
 
 Gegenstände, die nicht eingeschlossen werden können, sind zu verzeichnen.
 
-11
-12
-
-6
-
-sGS 911.1.
-Art. 76 des EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-
-911.11
 Art. 33
 
 3. Verfahren
@@ -412,6 +401,15 @@ deren Verletzung nicht geöffnet werden können.
 
 Über die Siegelung ist ein Protokoll aufzunehmen.
 
+10
+11
+
+6
+
+sGS 911.1.
+Art. 76 des EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+
+911.11
 Art. 34*
 
 4. Verwahrung von Gegenständen
@@ -436,7 +434,7 @@ Art. 36
 Bei der Entsiegelung haben, wenn tunlich, die gleichen Beamten mitzuwirken wie
 bei der Siegelung. Sie haben sich davon zu überzeugen, dass die Siegel unverletzt
 sind. Sind die Siegel nicht unverletzt gefunden worden, so ist hierüber ein genaues
-Protokoll aufzunehmen und Strafanzeige13 zu erstatten.
+Protokoll aufzunehmen und Strafanzeige12 zu erstatten.
 1
 
 Art. 37*
@@ -446,7 +444,7 @@ III. Erbbescheinigung
 Vor der Ausstellung der Erbbescheinigung hat das Amtsnotariat von Amtes wegen die zur Feststellung der Erben erforderlichen Erhebungen zu machen. Insbesondere hat es die nötigen Auszüge aus dem Zivilstandsregister zu beschaffen und
 bei den in Betracht kommenden Amtsstellen zu ermitteln, ob nicht letztwillige
 Verfügungen oder Erbverträge des Erblassers oder Ausschlagungserklärungen von
-Erben, allenfalls Annahme- oder Ausschlagungserklärungen der Kindes- und Erwachsenenschutzbehörde (Art. 416 Abs. 1 Ziff. 3 ZGB14), vorliegen.
+Erben, allenfalls Annahme- oder Ausschlagungserklärungen der Kindes- und Erwachsenenschutzbehörde (Art. 416 Abs. 1 Ziff. 3 ZGB13), vorliegen.
 1
 
 Wo eine Ausschlagung in Betracht kommt, wird die Erbbescheinigung nicht vor
@@ -454,16 +452,6 @@ Ablauf von drei Monaten nach dem Tod des Erblassers ausgestellt, es sei denn, da
 die Erben vorher ausdrücklich die Annahme der Erbschaft erklären.
 2
 
-13
-14
-
-Art. 166 StP, sGS 962.1, in Verbindung mit Art. 290 des Schweizerischen Strafgesetzbuchs
-vom 21. Dezember 1937, SR 311.0.
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-
-7
-
-911.11
 2bis
 3
 
@@ -483,6 +471,16 @@ Art. 40*
 
 …
 
+12
+13
+
+Art. 166 StP, sGS 962.1, in Verbindung mit Art. 290 des Schweizerischen Strafgesetzbuchs
+vom 21. Dezember 1937, SR 311.0.
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+
+7
+
+911.11
 Art. 40bis*
 
 …
@@ -500,13 +498,13 @@ Art. 41
 
 I. Eigentumsvorbehalt
 
-Die Register über Eigentumsvorbehalte 15 werden von den Betreibungsbeamten
+Die Register über Eigentumsvorbehalte 14 werden von den Betreibungsbeamten
 geführt nach der Verordnung des Bundesgerichtes betreffend die Eintragung der
-Eigentumsvorbehalte vom 19. Dezember 1910.16*
+Eigentumsvorbehalte vom 19. Dezember 1910.15*
 1
 
-Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs 17
-führen die Aufsicht über die Registerführung. 18
+Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs 16
+führen die Aufsicht über die Registerführung. 17
 2
 
 Art. 42
@@ -515,16 +513,31 @@ II. Viehverpfändung EG 173
 1. Verschreibungsprotokoll
 
 Die Verpfändung von Vieh ohne Übertragung des Besitzes durch Eintragung in
-ein Verschreibungsprotokoll19 geschieht nach den Vorschriften der Verordnung des
-Bundesrates betreffend die Viehverpfändung vom 30. Oktober 1917.20
+ein Verschreibungsprotokoll18 geschieht nach den Vorschriften der Verordnung des
+Bundesrates betreffend die Viehverpfändung vom 30. Oktober 1917.19
 1
 
+Art. 43
+1
+
+2. Verschreibungsbehörden
+
+Die Viehverschreibungsprotokolle werden vom Betreibungsbeamten geführt.
+
+Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs 20
+führen die Aufsicht über die Geschäftsführung der Verschreibungsämter und die
+Tätigkeit der Viehinspektoren als Viehverschreibungsorgane. Die obere Aufsichtsbehörde erstattet auf Grund der Berichte der untern Aufsichtsbehörden über die
+Geschäftsführung der Verschreibungsämter dem eidgenössischen Justiz- und Polizeidepartement den jährlichen Bericht (Art. 4 und 32 eidgV betreffend die Viehverpfändung).21
+2
+
+14
 15
 16
 17
 18
 19
 20
+21
 
 8
 
@@ -536,33 +549,22 @@ Art. 21 der eidgV betreffend die Eintragung der Eigentumsvorbehalte vom 19. Deze
 1910, SR 211.413.1.
 Art. 885 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 SR 211.423.1.
+Art. 12 ff. EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
+eidgV betreffend die Viehverpfändung vom 30. Oktober 1917, SR 211.423.1.
 
 911.11
-Art. 43
-1
-
-2. Verschreibungsbehörden
-
-Die Viehverschreibungsprotokolle werden vom Betreibungsbeamten geführt.
-
-Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs 21
-führen die Aufsicht über die Geschäftsführung der Verschreibungsämter und die
-Tätigkeit der Viehinspektoren als Viehverschreibungsorgane. Die obere Aufsichtsbehörde erstattet auf Grund der Berichte der untern Aufsichtsbehörden über die
-Geschäftsführung der Verschreibungsämter dem eidgenössischen Justiz- und Polizeidepartement den jährlichen Bericht (Art. 4 und 32 eidgV betreffend die Viehverpfändung).22
-2
-
 Art. 44
 
 3. Bewilligungsbehörden
 
-Die Erteilung und der Entzug der Ermächtigung zum Abschlusse von Viehverschreibungen sind Sache des zuständigen Departementes. Ihm bleibt die Genehmigung der von den Geldinstituten und Genossenschaften für die Viehverschreibungen aufgestellten Geschäftsbedingungen vorbehalten.23*
+Die Erteilung und der Entzug der Ermächtigung zum Abschlusse von Viehverschreibungen sind Sache des zuständigen Departementes. Ihm bleibt die Genehmigung der von den Geldinstituten und Genossenschaften für die Viehverschreibungen aufgestellten Geschäftsbedingungen vorbehalten.22*
 1
 
 Art. 44bis*
 
 Meldestelle für gefundene Tiere
 
-Der Fund eines Tieres wird angezeigt:24
+Der Fund eines Tieres wird angezeigt:23
 a) der Stadtpolizei St.Gallen, wenn das Tier auf dem Gebiet der Stadt St.Gallen
 gefunden wurde;
 b) der Kantonspolizei, wenn das Tier auf dem übrigen Kantonsgebiet gefunden
@@ -584,27 +586,15 @@ Art. 45
 
 …*
 
-Art. 46*
-21
-22
-23
-24
-
 (4.2.)
 (4.2.1.)
 
 I. Grundstückschätzung Alpbuch
 
+Art. 46*
+
 …
 
-Art. 12 ff. EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
-eidgV betreffend die Viehverpfändung vom 30. Oktober 1917, SR 211.423.1.
-Sicherheits- und Justizdepartement; Art. 26 lit. b GeschR, sGS 141.3.
-Art. 720a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-
-9
-
-911.11
 Art. 46bis*
 
 IIbis. Dauernde Bodenverschiebungen
@@ -613,20 +603,31 @@ Das Amt für Raumentwicklung und Geoinformation bezeichnet die Gebiete mit
 dauernden Bodenverschiebungen.
 1
 
-Es meldet die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet zur Anmerkung im Grundbuch an.25
+Es meldet die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet zur Anmerkung im Grundbuch an.24
 2
 
 Art. 47*
 
+22
+23
+24
+
 …
 
+Sicherheits- und Justizdepartement; Art. 26 lit. b GeschR, sGS 141.3.
+Art. 720a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+Art. 660a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+
+9
+
+911.11
 Art. 48
 
 IV. Betreten von Wald und Weide
 
-Wird die Befugnis nach Art. 699 ZGB26, in ortsüblichem Umfange Wald und
+Wird die Befugnis nach Art. 699 ZGB25, in ortsüblichem Umfange Wald und
 Weide zu betreten und wildwachsende Beeren, Pilze und dergleichen sich anzueignen, missbraucht oder erfordert das Interesse der Kulturen eine Einschränkung der
-Befugnis, so erlässt der Gemeinderat auf Verlangen von Grundeigentümern, Nutzniessern oder Pächtern die erforderlichen einschränkenden Verbote. 27 Wird der
+Befugnis, so erlässt der Gemeinderat auf Verlangen von Grundeigentümern, Nutzniessern oder Pächtern die erforderlichen einschränkenden Verbote. 26 Wird der
 Entscheid des Richters angerufen, so kann der Gemeinderat ein von ihm verfügtes
 Verbot als einstweilen vollziehbar erklären.
 1
@@ -645,25 +646,12 @@ Art. 49*
 I. Zuständigkeit
 1. Sachliche Zuständigkeit
 
-Unter den Begriff «Grundbuchsachen»28, für die der Grundbuchverwalter zur öffentlichen Beurkundung zuständig ist, fallen im Grundbuch eintragungsfähige
+Unter den Begriff «Grundbuchsachen»27, für die der Grundbuchverwalter zur öffentlichen Beurkundung zuständig ist, fallen im Grundbuch eintragungsfähige
 oder vormerkbare Rechtsverhältnisse, Vorverträge zu eintragungsfähigen oder
 vormerkbaren Rechtsverhältnissen sowie Verträge und Erklärungen, die in einem
 unmittelbaren Zusammenhang mit einem grundbuchlichen Vorgang stehen.
 1
 
-25
-26
-27
-28
-
-10
-
-Art. 660a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-Art. 5 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; Art. 10 UeStG, sGS 921.1.
-Art. 15 Bst. c EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-
-911.11
 Bildet eine Eigentumsänderung an einem Grundstück Gegenstand eines Ehevertrages mit Änderung des Güterstandes, einer Stiftungserrichtung, einer Sacheinlage oder Sachübernahme bei einer Gesellschaftsgründung oder Kapitalerhöhung,
 kann die öffentliche Beurkundung der Eigentumsänderung am Grundstück auch
 von jeder für die genannten Fälle zuständigen Urkundsperson vorgenommen werden. In die Urkunde ist ein vollständiger Grundbuchauszug aufzunehmen.
@@ -674,9 +662,22 @@ von jeder für die genannten Fälle zuständigen Urkundsperson vorgenommen werde
 ...
 
 Findet die Übertragung von dinglichen Rechten und vormerkbaren Rechtsverhältnissen im Rahmen des Bundesgesetzes über Fusion, Spaltung, Umwandlung
-und Vermögensübertragung vom 3. Oktober 200329 statt, ist der Grundbuchverwalter für die öffentliche Beurkundung nicht zuständig.
+und Vermögensübertragung vom 3. Oktober 200328 statt, ist der Grundbuchverwalter für die öffentliche Beurkundung nicht zuständig.
 4
 
+25
+26
+27
+28
+
+10
+
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+Art. 5 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; Art. 10 UeStG, sGS 921.1.
+Art. 15 Bst. c EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+SR 221.301.
+
+911.11
 Art. 50
 
 2. Örtliche Zuständigkeit
@@ -707,28 +708,31 @@ Zur öffentlichen Beurkundung einer Dienstbarkeit ist derjenige Grundbuchverwalt
 Sind aufgrund des gleichen Vertrags Grundstücke in zwei oder mehreren Grundbuchkreisen zu belasten, ist zur öffentlichen Beurkundung jeder Grundbuchverwalter zuständig, in dessen Grundbuchkreis ein zu belastendes Grundstück liegt.
 4
 
-29
-
-SR 221.301.
-
-11
-
-911.11
 Art. 52*
 
 c) im interkantonalen Verkehr
 aa) Ein Grundstück in verschiedenen Kantonen
 
 Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte an einem Grundstück, das in zwei oder mehreren Kantonen liegt, erfolgt durch die Urkundsperson desjenigen Kantons, in deren Gebiet die grössere Fläche liegt, nach
-den dort geltenden Vorschriften.30
+den dort geltenden Vorschriften.29
 1
 
+29
+
+Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend
+die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche
+Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an
+Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
+
+11
+
+911.11
 Art. 53
 
 bb) Mehrere Grundstücke in verschiedenen Kantonen
 
 Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte an
-mehreren Grundstücken, die getrennt in zwei oder mehreren Kantonen liegen, erfolgt nach den interkantonalen Übereinkommen.31
+mehreren Grundstücken, die getrennt in zwei oder mehreren Kantonen liegen, erfolgt nach den interkantonalen Übereinkommen.30
 1
 
 Bestehen keine Übereinkommen, so erfolgt die öffentliche Beurkundung des ganzen Rechtsgeschäfts in jedem Kanton. Der Vorbehalt der mehrfachen Beurkundung wird in die Urkunde aufgenommen.*
@@ -740,38 +744,16 @@ d) Beurkundung ausser Grundbuchkreis
 
 Zur Beurkundung von Rechtsgeschäften über dingliche Rechte an Grundstücken
 darf sich die örtlich zuständige Urkundsperson in jedem Falle auf das Gebiet einer
-anderen st.gallischen Gemeinde und, soweit interkantonale Übereinkommen 32 es
+anderen st.gallischen Gemeinde und, soweit interkantonale Übereinkommen 31 es
 vorsehen, auch in einen andern Kanton begeben.
 1
 
-30
-
-31
-
-32
-
-12
-
-Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend
-die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche
-Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an
-Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
-Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend
-die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche
-Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkun dung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an
-Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
-Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend
-die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche
-Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkun dung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an
-Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
-
-911.11
 Art. 55
 
 II. Verfahren
 1. Allgemeine Regel
 
-Die öffentliche Beurkundung erfolgt nach dem in Art. 17 ff. EG zum ZGB33 vorgeschriebenen Verfahren und nach folgenden Vorschriften.
+Die öffentliche Beurkundung erfolgt nach dem in Art. 17 ff. EG zum ZGB32 vorgeschriebenen Verfahren und nach folgenden Vorschriften.
 1
 
 Art. 56*
@@ -779,16 +761,37 @@ Art. 56*
 2. Ausweise
 a) fehlende
 
-Beim Fehlen der in Art. 18 Abs. 2 und 3 EG zum ZGB34 vorgeschriebenen Ausweise über die Vertretungsbefugnis, die Rechts- und Handlungsfähigkeit oder die
+Beim Fehlen der in Art. 18 Abs. 2 und 3 EG zum ZGB33 vorgeschriebenen Ausweise über die Vertretungsbefugnis, die Rechts- und Handlungsfähigkeit oder die
 notwendige Zustimmung eines Dritten oder Bewilligung einer Behörde kann die
 öffentliche Beurkundung gleichwohl vorgenommen werden, wenn die Parteien
 dies verlangen. In der Urkunde ist jedoch der Mangel zu erwähnen unter Nennung
 der fehlenden Ausweise.
 1
 
+30
+
+31
+
+32
+33
+
+12
+
+Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend
+die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche
+Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkun dung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an
+Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
+Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend
+die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche
+Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkun dung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an
+Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
+EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+
+911.11
 Wird die öffentliche Beurkundung mit einer Partei vorgenommen, bei der Zweifel
 hinsichtlich der Urteilsfähigkeit bestehen, ist in der Urkunde zu erwähnen, dass
-die Erklärung eines Sachverständigen über die Urteilsfähigkeit beizubringen ist. 35
+die Erklärung eines Sachverständigen über die Urteilsfähigkeit beizubringen ist. 34
 2
 
 Bevor die erforderlichen Ausweise über die Identität der Parteien und ihrer Vertreter erbracht sind, darf die öffentliche Beurkundung nicht stattfinden.
@@ -796,9 +799,9 @@ Bevor die erforderlichen Ausweise über die Identität der Parteien und ihrer Ve
 
 Art. 57*
 
-b) Form, Urschrif, Kopie
+b) Form, Urschrift, Kopie
 
-Die Ausweise nach Art. 56 sind in der Regel in Urschrift vorzulegen. Die Urkundsperson kann nach ihrem Ermessen die amtliche Beglaubigung der Unterschriften36 verlangen.
+Die Ausweise nach Art. 56 sind in der Regel in Urschrift vorzulegen. Die Urkundsperson kann nach ihrem Ermessen die amtliche Beglaubigung der Unterschriften35 verlangen.
 1
 
 Kopien von Ausweisen nach Abs. 1 dieser Bestimmung können verwendet werden, wenn sie amtlich beglaubigt sind.
@@ -819,19 +822,6 @@ Die Urkundsperson kann die Niederschrift und Vorlesung der Urkunde einem
 Angestellten übertragen. Die Vorlesung durch den Angestellten hat in Anwesenheit der Urkundsperson zu erfolgen.
 1
 
-33
-34
-35
-36
-
-EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-Art. 18 Abs. 4 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-V über die öffentliche Beurkundnung und die Beglaubigung, sGS 151.51.
-
-13
-
-911.11
 Art. 60*
 
 5. Inhalt der Urkunde Unterlagen
@@ -841,16 +831,29 @@ Stockwerkeigentum, einer Nutzniessung, eines Wohnrechts, eines selbständigen
 und dauernden Baurechts, eines Kaufs- und Rückkaufsrechts sowie eines limitierten Vorkaufsrechts ist ein vollständiger Grundbuchauszug aufzunehmen.
 1
 
-Sind Grundstücke ausserhalb des Kreises der zuständigen Urkundsperson Gegenstand des Rechtsgeschäfts37, ist vor der Beurkundung ein entsprechender Grundbuchauszug einzuholen.
+Sind Grundstücke ausserhalb des Kreises der zuständigen Urkundsperson Gegenstand des Rechtsgeschäfts36, ist vor der Beurkundung ein entsprechender Grundbuchauszug einzuholen.
 2
 
 Art. 61*
 
 6. Belastungsgrenze
 
-Muss bei der Errichtung von Grundpfandrechten eine gesetzliche Belastungsgrenze38 eingehalten werden, ist diese in den Anmeldungsbelegen anzugeben.
+Muss bei der Errichtung von Grundpfandrechten eine gesetzliche Belastungsgrenze37 eingehalten werden, ist diese in den Anmeldungsbelegen anzugeben.
 1
 
+34
+35
+36
+37
+
+Art. 18 Abs. 4 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+V über die öffentliche Beurkundnung und die Beglaubigung, sGS 151.51.
+Art. 51 bis 53 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+Art. 73 Abs. 1 des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+
+13
+
+911.11
 Art. 62*
 
 7. Zustimmung eines Dritten, behördliche Bewilligung
@@ -870,7 +873,7 @@ oder Grenzbeschreibungen festzustellen.
 
 Art. 64*
 
-9. Rechtswidrige Geschäfe
+9. Rechtswidrige Geschäfte
 
 Die Urkundsperson hat die öffentliche Beurkundung von Rechtsgeschäften, die
 einen rechtswidrigen Inhalt haben, zu verweigern.
@@ -886,15 +889,6 @@ werden sollen, ist eine die Eintragung ausschliessende Bestimmung in die Urkunde
 aufzunehmen.*
 1
 
-37
-38
-
-14
-
-Art. 51 bis 53 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-Art. 73 Abs. 1 des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-
-911.11
 Art. 65bis*
 
 11. Gesetzliches Pfandrecht
@@ -906,10 +900,10 @@ der Urkunde fest.
 
 Art. 65ter*
 
-12. Nicht eingetragene Geschäfsurkunden
+12. Nicht eingetragene Geschäftsurkunden
 
 Die öffentlich beurkundeten Rechtsgeschäfte, die nicht zur Eintragung gelangen
-und nicht unter die Grundbuchbelege 39 eingereiht werden, werden geordnet in einem besonderen, für nicht eingetragene Beurkundungsgeschäfte bestimmten Ordner aufbewahrt.
+und nicht unter die Grundbuchbelege 38 eingereiht werden, werden geordnet in einem besonderen, für nicht eingetragene Beurkundungsgeschäfte bestimmten Ordner aufbewahrt.
 1
 
 …*
@@ -918,8 +912,15 @@ und nicht unter die Grundbuchbelege 39 eingereiht werden, werden geordnet in ein
 
 Art. 66*
 
+38
+
+14
+
 …
 
+Art. 37 Abs. 1 GBV, SR 211.432.1.
+
+911.11
 …*
 
 (4.2.3.1.)
@@ -968,13 +969,6 @@ Art. 76*
 
 …
 
-39
-
-Art. 37 Abs. 1 GBV, SR 211.432.1.
-
-15
-
-911.11
 Art. 77*
 
 …
@@ -1007,6 +1001,9 @@ Art. 83bis*
 
 …
 
+15
+
+911.11
 …*
 
 (4.2.3.3.)
@@ -1059,9 +1056,6 @@ Art. 93*
 
 …
 
-16
-
-911.11
 Art. 94*
 
 …
@@ -1094,6 +1088,9 @@ Art. 101*
 
 …*
 
+16
+
+911.11
 Art. 102*
 
 …
@@ -1145,9 +1142,7 @@ Art. 111*
 Art. 112*
 
 …
-17
 
-911.11
 …*
 Art. 113*
 
@@ -1178,7 +1173,9 @@ Art. 117*
 Art. 118*
 
 …
+17
 
+911.11
 Art. 119*
 
 …
@@ -1229,9 +1226,6 @@ Art. 128*
 
 …
 
-18
-
-911.11
 Art. 129*
 
 …
@@ -1258,6 +1252,9 @@ Art. 133*
 …
 
 Art. 133bis* …
+18
+
+911.11
 …*
 
 (4.2.3.14.)
@@ -1307,9 +1304,7 @@ Art. 141*
 Art. 142*
 
 …
-19
 
-911.11
 Art. 143*
 
 …
@@ -1323,14 +1318,17 @@ Art. 145*
 
 …
 
+(5.)
+
+19
+
+911.11
 Art. 146
 
 III. Gantkommission
 
-(5.)
-
 Die gemeinderätliche Gantkommission (Gantamt) ist die zuständige Behörde für
-die Durchführung der amtlichen öffentlichen Versteigerungen. 40 Ausgenommen
+die Durchführung der amtlichen öffentlichen Versteigerungen. 39 Ausgenommen
 sind die Zwangsversteigerungen im Betreibungs- und Konkursverfahren, ebenso
 die vom Staate, von Gemeinden oder andern Körperschaften des öffentlichen
 Rechtes ausgehenden Versteigerungen zur Verpachtung von Liegenschaften, zur
@@ -1338,7 +1336,7 @@ Rechtes ausgehenden Versteigerungen zur Verpachtung von Liegenschaften, zur
 1
 
 Die Versteigerung eines Versatzpfandes (Gesetz über das Pfandleihgewerbe vom
-1. Juli 1912)41 findet durch das Betreibungsamt nach den Vorschriften über das betreibungsrechtliche Steigerungsverfahren (Art. 125 ff. SchKG42) statt.43
+1. Juli 1912)40 findet durch das Betreibungsamt nach den Vorschriften über das betreibungsrechtliche Steigerungsverfahren (Art. 125 ff. SchKG41) statt.42
 2
 
 3
@@ -1351,28 +1349,12 @@ Art. 147*
 
 Art. 147bis* IVbis. Berufsmässige Ehe- oder Partnervermittlung
 Das Sicherheits- und Justizdepartement erteilt die Bewilligung zur berufsmässigen Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem
-Ausland.44
+Ausland.43
 1
 
-40
-41
-42
-43
-44
-
-20
-
-Art. 189a EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-Art. 907 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-sGS 555.1.
-Art. 406c Abs. 1 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-
-911.11
 Art. 148
 
-V. Gemeinderschafsvertreter, Veröffentlichung ihrer Eintragung45
+V. Gemeinderschaftsvertreter, Veröffentlichung ihrer Eintragung44
 
 Die Veröffentlichung der Eintragungen über die Gemeinderschaftsvertreter nach
 Art. 108 der bundesrätlichen Verordnung über das Handelsregister vom 7. Juni
@@ -1389,16 +1371,27 @@ Art. 150
 
 (6.)
 
-Inkrafsetzung
+Inkraftsetzung
 
 Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.
 
-45
+39
+40
+41
+42
+43
+44
 
+20
+
+Art. 189a EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+Art. 907 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
+sGS 555.1.
+Art. 406c Abs. 1 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 Überholt; siehe Art. 150 der eidg Handelsregisterverordnung vom 17. Oktober 2007, SR
 221.411.
-
-21
 
 911.11
 
@@ -1412,6 +1405,9 @@ Art. 2, Abs. 4
 Art. 3
 Art. 3bis
 Art. 4
+Art. 4
+Art. 4, Abs. 1
+Art. 4, Abs. 2
 Art. 4bis
 Art. 5
 Art. 5, Abs. 1
@@ -1436,12 +1432,6 @@ Art. 13
 Art. 14
 Art. 15
 Art. 15
-Art. 16
-Art. 16
-Art. 17
-Art. 17bis
-
-22
 
 Änderungstyp
 Grunderlass
@@ -1452,6 +1442,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+Artikeltitel geändert
+geändert
+aufgehoben
 geändert
 Artikeltitel geändert
 geändert
@@ -1475,10 +1468,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 nGS-Fundstelle
@@ -1490,8 +1479,7 @@ GS 20, 1163
 30–32
 35–58
 35–43
-42–54
-22–89
+2018-017
 
 Erlassdatum
 14.12.1945
@@ -1502,8 +1490,7 @@ Erlassdatum
 13.12.1994
 14.11.2000
 13.06.2000
-13.02.2007
-08.09.1987
+05.12.2017
 
 Vollzugsbeginn
 26.12.1945
@@ -1514,6 +1501,20 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
+
+2018-017
+2018-017
+42–54
+22–89
+
+05.12.2017
+05.12.2017
+13.02.2007
+08.09.1987
+
+01.01.2018
+01.01.2018
 keine Angabe
 keine Angabe
 
@@ -1577,10 +1578,6 @@ keine Angabe
 48–47
 34–97
 48–47
-34–97
-48–47
-24–44
-42–101
 
 11.12.2012
 12.03.1996
@@ -1588,10 +1585,6 @@ keine Angabe
 11.12.2012
 10.08.1999
 11.12.2012
-10.08.1999
-11.12.2012
-20.06.1989
-30.10.2007
 
 01.01.2013
 keine Angabe
@@ -1599,13 +1592,15 @@ keine Angabe
 01.01.2013
 keine Angabe
 01.01.2013
-keine Angabe
-01.01.2013
-keine Angabe
-keine Angabe
+
+21
 
 911.11
 Bestimmung
+Art. 16
+Art. 16
+Art. 17
+Art. 17bis
 Art. 17bis
 Art. 18
 Art. 18bis
@@ -1644,12 +1639,14 @@ Art. 39
 Art. 40
 Art. 40bis
 Art. 40ter
-Art. 40ter
-Art. 41, Abs. 1
-Art. 44, Abs. 1
-Art. 44bis
+
+22
 
 Änderungstyp
+geändert
+geändert
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1688,12 +1685,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
+34–97
+48–47
+24–44
+42–101
 48–47
 34–97
 34–97
@@ -1707,6 +1704,10 @@ nGS-Fundstelle
 31–54
 
 Erlassdatum
+10.08.1999
+11.12.2012
+20.06.1989
+30.10.2007
 11.12.2012
 10.08.1999
 10.08.1999
@@ -1720,6 +1721,10 @@ Erlassdatum
 12.03.1996
 
 Vollzugsbeginn
+keine Angabe
+01.01.2013
+keine Angabe
+keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
@@ -1759,10 +1764,6 @@ GS 20, 1163
 29–38
 37–65
 35–43
-2014-041
-GS 20, 1163
-21–68
-39–49
 
 11.12.2012
 08.01.1981
@@ -1791,10 +1792,6 @@ GS 20, 1163
 01.03.1994
 02.07.2002
 13.06.2000
-07.01.2014
-24.12.1955
-30.01.1968
-10.02.2004
 
 01.01.2013
 keine Angabe
@@ -1823,15 +1820,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.03.2014
-keine Angabe
-keine Angabe
-keine Angabe
-
-23
 
 911.11
 Bestimmung
+Art. 40ter
+Art. 41, Abs. 1
+Art. 44, Abs. 1
+Art. 44bis
 Art. 45, Abs. 1
 Art. 45, Abs. 2
 Art. 46
@@ -1870,14 +1865,12 @@ Gliederungstitel 4.2.3.2.
 Art. 71
 Art. 72
 Art. 73
-Art. 74
-Art. 75
-Art. 76
-Art. 77
-
-24
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1916,12 +1909,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+2014-041
+GS 20, 1163
+21–68
+39–49
 31–54
 29–38
 24–44
@@ -1944,6 +1937,10 @@ nGS-Fundstelle
 2014-041
 
 Erlassdatum
+07.01.2014
+24.12.1955
+30.01.1968
+10.02.2004
 12.03.1996
 01.03.1994
 20.06.1989
@@ -1966,6 +1963,10 @@ Erlassdatum
 07.01.2014
 
 Vollzugsbeginn
+01.03.2014
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2005,10 +2006,6 @@ keine Angabe
 2014-041
 2014-041
 2014-041
-2014-041
-24–44
-24–44
-24–44
 
 07.01.2014
 02.11.2005
@@ -2028,10 +2025,6 @@ keine Angabe
 07.01.2014
 07.01.2014
 07.01.2014
-07.01.2014
-20.06.1989
-20.06.1989
-20.06.1989
 
 01.03.2014
 keine Angabe
@@ -2051,13 +2044,15 @@ keine Angabe
 01.03.2014
 01.03.2014
 01.03.2014
-01.03.2014
-keine Angabe
-keine Angabe
-keine Angabe
+
+23
 
 911.11
 Bestimmung
+Art. 74
+Art. 75
+Art. 76
+Art. 77
 Art. 78
 Art. 78
 Art. 79
@@ -2094,12 +2089,14 @@ Art. 91
 Gliederungstitel 4.2.3.5.
 Gliederungstitel 4.2.3.5.
 Art. 92
-Art. 92, Abs. 1, b)
-Art. 93
-Art. 94
-Art. 95
+
+24
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -2136,12 +2133,12 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+2014-041
+24–44
+24–44
+24–44
 GS 20, 1163
 2014-041
 24–44
@@ -2161,6 +2158,10 @@ GS 20, 1163
 31–54
 
 Erlassdatum
+07.01.2014
+20.06.1989
+20.06.1989
+20.06.1989
 24.12.1955
 07.01.2014
 20.06.1989
@@ -2180,6 +2181,10 @@ Erlassdatum
 12.03.1996
 
 Vollzugsbeginn
+01.03.2014
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 01.03.2014
 keine Angabe
@@ -2233,10 +2238,6 @@ keine Angabe
 24–44
 2014-041
 2014-041
-22–89
-13–53
-2014-041
-2014-041
 
 07.01.2014
 20.06.1989
@@ -2252,10 +2253,6 @@ keine Angabe
 20.06.1989
 07.01.2014
 07.01.2014
-08.09.1987
-29.08.1978
-07.01.2014
-07.01.2014
 
 01.03.2014
 keine Angabe
@@ -2271,15 +2268,13 @@ keine Angabe
 keine Angabe
 01.03.2014
 01.03.2014
-keine Angabe
-keine Angabe
-01.03.2014
-01.03.2014
-
-25
 
 911.11
 Bestimmung
+Art. 92, Abs. 1, b)
+Art. 93
+Art. 94
+Art. 95
 Art. 96
 Art. 97
 Art. 97, Abs. 1
@@ -2318,14 +2313,12 @@ Gliederungstitel 4.2.3.9.
 Art. 114
 Art. 115
 Art. 116
-Art. 117
-Art. 118
-Art. 119
-Art. 120
-
-26
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -2364,12 +2357,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+22–89
+13–53
+2014-041
+2014-041
 2014-041
 2014-041
 24–44
@@ -2380,6 +2373,10 @@ nGS-Fundstelle
 31–54
 
 Erlassdatum
+08.09.1987
+29.08.1978
+07.01.2014
+07.01.2014
 07.01.2014
 07.01.2014
 20.06.1989
@@ -2390,6 +2387,10 @@ Erlassdatum
 12.03.1996
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.03.2014
+01.03.2014
 01.03.2014
 01.03.2014
 keine Angabe
@@ -2429,10 +2430,6 @@ keine Angabe
 2014-041
 24–44
 24–44
-2014-041
-2014-041
-2014-041
-2014-041
 
 07.01.2014
 07.01.2014
@@ -2464,10 +2461,6 @@ keine Angabe
 07.01.2014
 20.06.1989
 20.06.1989
-07.01.2014
-07.01.2014
-07.01.2014
-07.01.2014
 
 01.03.2014
 01.03.2014
@@ -2499,13 +2492,15 @@ keine Angabe
 01.03.2014
 keine Angabe
 keine Angabe
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
+
+25
 
 911.11
 Bestimmung
+Art. 117
+Art. 118
+Art. 119
+Art. 120
 Gliederungstitel 4.2.3.10.
 Gliederungstitel 4.2.3.10.
 Art. 121
@@ -2544,12 +2539,14 @@ Art. 133bis
 Art. 133bis, Abs. 1
 Gliederungstitel 4.2.3.14.
 Gliederungstitel 4.2.3.14.
-Art. 134
-Art. 134
-Art. 135
-Art. 136
+
+26
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 Artikeltitel geändert
@@ -2588,22 +2585,30 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+2014-041
+2014-041
+2014-041
+2014-041
 24–44
 2014-041
 31–54
 
 Erlassdatum
+07.01.2014
+07.01.2014
+07.01.2014
+07.01.2014
 20.06.1989
 07.01.2014
 12.03.1996
 
 Vollzugsbeginn
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
 keine Angabe
 01.03.2014
 keine Angabe
@@ -2643,10 +2648,6 @@ GS 19, 33
 31–54
 24–44
 2014-041
-42–101
-2014-041
-2014-041
-2014-041
 
 07.01.2014
 12.03.1996
@@ -2683,10 +2684,6 @@ GS 19, 33
 12.03.1996
 20.06.1989
 07.01.2014
-30.10.2007
-07.01.2014
-07.01.2014
-07.01.2014
 
 01.03.2014
 keine Angabe
@@ -2723,15 +2720,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.03.2014
-keine Angabe
-01.03.2014
-01.03.2014
-01.03.2014
-
-27
 
 911.11
 Bestimmung
+Art. 134
+Art. 134
+Art. 135
+Art. 136
 Art. 137
 Gliederungstitel 4.2.3.15.
 Art. 138
@@ -2752,6 +2747,10 @@ Art. 147bis
 Art. 149
 
 Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2772,6 +2771,10 @@ geändert
 aufgehoben
 
 nGS-Fundstelle
+42–101
+2014-041
+2014-041
+2014-041
 2014-041
 2014-041
 2014-041
@@ -2792,6 +2795,10 @@ GS 20, 1163
 31–54
 
 Erlassdatum
+30.10.2007
+07.01.2014
+07.01.2014
+07.01.2014
 07.01.2014
 07.01.2014
 07.01.2014
@@ -2812,6 +2819,10 @@ Erlassdatum
 12.03.1996
 
 Vollzugsbeginn
+keine Angabe
+01.03.2014
+01.03.2014
+01.03.2014
 01.03.2014
 01.03.2014
 01.03.2014
@@ -2847,9 +2858,6 @@ geändert
 Artikeltitel geändert
 geändert
 aufgehoben
-eingefügt
-Artikeltitel geändert
-geändert
 
 nGS-Fundstelle
 GS 18, 357
@@ -2914,35 +2922,30 @@ Art. 9
 
 06.12.1977
 06.12.1977
-06.12.1977
-06.12.1977
 
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 
 Art. 9, Abs. 2
 Art. 9, Abs. 5
+
+12–93
+12–93
+
+27
+
+911.11
+Erlassdatum Vollzugsbeginn
+06.12.1977
+keine Angabe
+06.12.1977
+keine Angabe
+
+Bestimmung
 Art. 10
 Art. 11
 
 29.08.1978
-
-keine Angabe
-
-Art. 69
-
-28
-
-12–93
-12–93
-12–93
-12–93
-13–53
-
-911.11
-Erlassdatum
 29.08.1978
 29.08.1978
 29.08.1978
@@ -2957,7 +2960,7 @@ Erlassdatum
 08.01.1981
 08.09.1987
 
-Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2972,7 +2975,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 
-Bestimmung
+Art. 69
 Art. 93
 Art. 101
 Art. 111
@@ -3012,15 +3015,7 @@ Art. 5
 20.06.1989
 20.06.1989
 20.06.1989
-20.06.1989
-20.06.1989
-20.06.1989
-20.06.1989
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3072,12 +3067,13 @@ Art. 83
 Art. 83bis
 Art. 84, Abs. 2
 Art. 86, Abs. 1
-Gliederungstitel 4.2.3.4.
-Art. 88
-Art. 89
-Art. 90
+
+28
 
 Änderungstyp
+eingefügt
+Artikeltitel geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3116,12 +3112,11 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
+12–93
+12–93
+13–53
 13–53
 13–53
 13–53
@@ -3160,15 +3155,13 @@ nGS-Fundstelle
 24–44
 24–44
 24–44
-24–44
-24–44
-24–44
-24–44
-
-29
 
 911.11
 Erlassdatum
+20.06.1989
+20.06.1989
+20.06.1989
+20.06.1989
 20.06.1989
 20.06.1989
 20.06.1989
@@ -3245,8 +3238,16 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Gliederungstitel 4.2.3.4.
+Art. 88
+Art. 89
+Art. 90
 Art. 91
 Gliederungstitel 4.2.3.5.
 Art. 97, Abs. 1
@@ -3286,26 +3287,16 @@ Art. 13
 Art. 22
 
 12.03.1996
-12.03.1996
-12.03.1996
-12.03.1996
-12.03.1996
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 
 Art. 22, Abs. 4
-Art. 45, Abs. 1
-Art. 47
-Art. 82, Abs. 1
-Gliederungstitel 4.2.3.3.
-
-30
 
 Änderungstyp
+geändert
+aufgehoben
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3344,12 +3335,12 @@ aufgehoben
 aufgehoben
 Artikeltitel geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
+24–44
+24–44
+24–44
+24–44
 24–44
 24–44
 24–44
@@ -3388,17 +3379,29 @@ nGS-Fundstelle
 31–54
 31–54
 31–54
-31–54
-31–54
-31–54
-31–54
+
+29
 
 911.11
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 12.03.1996
+12.03.1996
+12.03.1996
+12.03.1996
+12.03.1996
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 45, Abs. 1
+Art. 47
+Art. 82, Abs. 1
+Gliederungstitel 4.2.3.3.
 Art. 84
 
 12.03.1996
@@ -3454,15 +3457,7 @@ Art. 121
 02.07.2002
 10.02.2004
 02.11.2005
-02.11.2005
-02.11.2005
-02.11.2005
-02.11.2005
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3522,12 +3517,14 @@ Art. 127
 Art. 40bis
 Art. 44bis
 Art. 49
-Art. 51
-Art. 52
-Art. 54
-Art. 56
+
+30
 
 Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+geändert
 Artikeltitel geändert
 Artikeltitel geändert
 Artikeltitel geändert
@@ -3561,13 +3558,13 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+31–54
+31–54
+31–54
+31–54
 31–54
 31–54
 31–54
@@ -3602,15 +3599,13 @@ nGS-Fundstelle
 37–65
 39–49
 40–67
-40–67
-40–67
-40–67
-40–67
-
-31
 
 911.11
 Erlassdatum
+02.11.2005
+02.11.2005
+02.11.2005
+02.11.2005
 02.11.2005
 02.11.2005
 02.11.2005
@@ -3669,6 +3664,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3691,6 +3690,10 @@ keine Angabe
 01.03.2014
 
 Bestimmung
+Art. 51
+Art. 52
+Art. 54
+Art. 56
 Art. 57
 Art. 58
 Art. 59
@@ -3730,24 +3733,11 @@ Art. 37, Abs. 2bis
 Art. 40ter
 Art. 65
 
-07.01.2014
-07.01.2014
-07.01.2014
-07.01.2014
-
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-
-Art. 65, Abs. 1
-Art. 65ter
-Gliederungstitel 4.2.3.
-Art. 66
-
-32
-
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3786,12 +3776,12 @@ geändert
 eingefügt
 aufgehoben
 Artikeltitel geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+40–67
+40–67
+40–67
+40–67
 40–67
 40–67
 40–67
@@ -3830,10 +3820,8 @@ nGS-Fundstelle
 2014-041
 2014-041
 2014-041
-2014-041
-2014-041
-2014-041
-2014-041
+
+31
 
 911.11
 Erlassdatum
@@ -3881,6 +3869,8 @@ Erlassdatum
 07.01.2014
 07.01.2014
 
+32
+
 Vollzugsbeginn
 01.03.2014
 01.03.2014
@@ -3927,6 +3917,10 @@ Vollzugsbeginn
 01.03.2014
 
 Bestimmung
+Art. 65, Abs. 1
+Art. 65ter
+Gliederungstitel 4.2.3.
+Art. 66
 Gliederungstitel 4.2.3.1.
 Art. 67
 Art. 68
@@ -3966,14 +3960,10 @@ Art. 103
 Gliederungstitel 4.2.3.6.
 Art. 104
 Art. 106
-Art. 107
-Gliederungstitel 4.2.3.7.
-Art. 108
-Art. 110
 
 Änderungstyp
-aufgehoben
-aufgehoben
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4060,8 +4050,6 @@ nGS-Fundstelle
 2014-041
 2014-041
 2014-041
-
-33
 
 911.11
 Erlassdatum
@@ -4102,8 +4090,11 @@ Erlassdatum
 07.01.2014
 07.01.2014
 07.01.2014
-
-34
+07.01.2014
+07.01.2014
+07.01.2014
+07.01.2014
+05.12.2017
 
 Vollzugsbeginn
 01.03.2014
@@ -4143,8 +4134,17 @@ Vollzugsbeginn
 01.03.2014
 01.03.2014
 01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.01.2018
 
 Bestimmung
+Art. 107
+Gliederungstitel 4.2.3.7.
+Art. 108
+Art. 110
 Art. 111
 Gliederungstitel 4.2.3.8.
 Art. 113
@@ -4182,6 +4182,7 @@ Gliederungstitel 4.2.3.17.
 Art. 140
 Art. 142
 Art. 143
+Art. 4
 
 Änderungstyp
 aufgehoben
@@ -4221,6 +4222,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
 
 nGS-Fundstelle
 2014-041
@@ -4260,3 +4266,31 @@ nGS-Fundstelle
 2014-041
 2014-041
 2014-041
+2014-041
+2014-041
+2014-041
+2014-041
+2018-017
+
+33
+
+911.11
+Erlassdatum Vollzugsbeginn
+05.12.2017
+01.01.2018
+05.12.2017
+01.01.2018
+
+34
+
+Bestimmung
+Art. 4, Abs. 1
+Art. 4, Abs. 2
+
+Änderungstyp
+geändert
+aufgehoben
+
+nGS-Fundstelle
+2018-017
+2018-017
