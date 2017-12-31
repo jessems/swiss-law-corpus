@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.10"
 title: "Verordnung über die Verteilung der Direktionen"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/17659/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/17663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4074"
 format: "pdf"
 ---
@@ -15,9 +15,10 @@ format: "pdf"
 
 Verordnung
 über die Verteilung der Direktionen
-Vom 11. Juni 2013 (Stand 1. Juli 2015)
+Vom 11. Juni 2013 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 10 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831),
+gestützt auf § 4 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
 beschliesst:
 § 1
 Zuteilung
@@ -56,8 +57,7 @@ Aufhebung bisherigen Rechts
 1
 Die Verordnung vom 19. April 20112) über die Verteilung der Direktionen wird
 aufgehoben.
-
-1) GS 28.436, SGS 140
+1) GS 2017.083, SGS 140
 2) SGS 140.10, GS 37.486
 
 * Änderungstabellen am Schluss des Erlasses
@@ -132,6 +132,16 @@ geändert
 
 GS 2015.009
 
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0145
@@ -160,6 +170,16 @@ Erlass
 Erstfassung
 
 GS 38.0145
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 § 1 Abs. 1
 
