@@ -3,225 +3,174 @@ jurisdiction: "SH"
 number: "413.511"
 title: "Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/72265/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.511/versions/820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14302"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.511
 
-Vereinbarung
-über die Thurgauisch-Schaffhauserische
-Maturitätsschule für Erwachsene
-vom 13. April 1993
+Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene
 
-Die Kantone Thurgau und Schaffhausen
-vereinbaren:
+Vom 13.04.1993 (Stand 01.01.2018)
 
-I.
+Die Kantone Thurgau und Schaffhausen,
 
-Allgemeine Bestimmungen
+beschliessen:
 
-§ 1
-1 Die Kantone Thurgau und Schaffhausen führen die Thurgauisch- Grundlagen
-Schaffhauserische Maturitätsschule für Erwachsene (nachstehend
-Maturitätsschule).
-2 Die Maturitätsschule ist eine selbständige öffentlich-rechtliche
-Anstalt mit Sitz in Frauenfeld.
-§ 2 2)
-1 Die Maturitätsschule führt Erwachsene zur Maturität und erteilt Zweck
-ihnen nach erfolgreichem Abschluss ein schweizerisch anerkanntes Maturitätszeugnis.
-2
-Sie führt einen Kurs zur Vorbereitung von Personen mit einer Berufs- oder Fachmaturität auf die schweizerisch anerkannte Ergänzungsprüfung zur generellen Zulassung für universitäre Hochschulen. 4)
-§ 3
-Schulort
-Schulort ist Frauenfeld.
-2 Bei Bedarf können Kurse auch an weiteren Kantonsschulen geführt werden. Die Bedingungen werden durch die Erziehungsdepartemente der Vereinbarungskantone festgelegt.
-1
+# 1 Allgemeine Bestimmungen
 
-Amtsblatt 1993, S. 1033; Rechtsbuch 1964, Nr. 103aa.
-Schaffhauser Rechtsbuch 1997
+###### § 1 Grundlagen
 
-1/2018
+<sup>1</sup> Die Kantone Thurgau und Schaffhausen führen die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene (nachstehend Maturitätsschule).
 
-1
+<sup>2</sup> Die Maturitätsschule ist eine selbständige öffentlich-rechtliche Anstalt mit Sitz in Frauenfeld.
 
-413.511
+###### § 2 \* Zweck
 
-Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene
-§ 4 3)
+<sup>1</sup> Die Maturitätsschule führt Erwachsene zur Maturität und erteilt ihnen nach erfolgreichem Abschluss ein schweizerisch anerkanntes Maturitätszeugnis.
 
-II.
+<sup>2</sup> Sie führt einen Kurs zur Vorbereitung von Personen mit einer Berufs- oder Fachmaturität auf die schweizerisch anerkannte Ergänzungsprüfung zur generellen Zulassung für universitäre Hochschulen. \*
 
-Zusammensetzung, Wahl
-und Konstituierung der
-Aufsichtskommission
+###### § 3 Schulort
 
-Aufgaben der
-Aufsichtskommission
+<sup>1</sup> Schulort ist Frauenfeld.
 
-Delegation von
-Aufgaben
+<sup>2</sup> Bei Bedarf können Kurse auch an weiteren Kantonsschulen geführt werden. Die Bedingungen werden durch die Erziehungsdepartemente der Vereinbarungskantone festgelegt.
 
-2
+###### § 4 \* …
 
-Organisation
+# 2 Organisation
 
-§ 5
-1 Die Aufsichtskommission setzt sich aus Vertretern der beiden
-Vereinbarungskantone zusammen.
-2 Auf eine Amtsdauer von vier Jahren wählen:
-a. die Regierung des Kantons Thurgau fünf Mitglieder, darunter
-den Präsidenten;
-b. die Regierung des Kantons Schaffhausen zwei Mitglieder.
-3 Mit Ausnahme des Präsidenten konstituiert sich die Aufsichtskommission selbst.
-§ 6
-Die Aufsichtskommission regelt, organisiert und überwacht die
-Maturitätsschule.
-2
-Sie hat insbesondere folgende Aufgaben:
-a. Erlass der Reglemente, der Lehrpläne und der Stundentafeln.
-Beschlüsse über das Maturitätsreglement bedürfen der Genehmigung beider Vereinbarungskantone;
-b. Anstellung des Rektors und des Prorektors; 2)
-c. Festsetzung der Höhe der Besoldung in Anlehnung an die Besoldungsverordnung des Kantons Thurgau;
-d. Aufstellung von Voranschlag und Jahresrechnung;
-e. Festsetzung der Schulgelder;
-f. Beurteilung von Rekursen gegen Entscheide unterer Organe
-der Schule;
-g. Überwachung der Schulführung durch Schulbesuche;
-h. Bewilligung der zu führenden Klassen;
-i. Regelung des Kurses zur Vorbereitung auf die schweizerisch
-anerkannte Ergänzungsprüfung für Personen mit einer Berufsoder Fachmaturität; 4)
-k. Wahl der Experten für die Maturitätsprüfungen;
-l. Abschluss von Verträgen;
-m. Erlass besonderer Disziplinar- und Ordnungsvorschriften für
-Studierende.
-1
+###### § 5 Zusammensetzung, Wahl und Konstituierung der Aufsichtskommission
 
-§ 7
-Die Aufsichtskommission kann einzelne Aufgaben an einen aus ihrer Mitte gebildeten Ausschuss oder an den Präsidenten übertragen.
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Aufsichtskommission setzt sich aus Vertretern der beiden Vereinbarungskantone zusammen.
 
-Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene
+<sup>2</sup> Auf eine Amtsdauer von vier Jahren wählen:
 
-413.511
+- a. die Regierung des Kantons Thurgau fünf Mitglieder, darunter den Präsidenten
+- b. die Regierung des Kantons Schaffhausen zwei Mitglieder
 
-§ 8
-1 Die Rekurskommission besteht aus zwei Vertretern des Kantons Zusammensetzung, Wahl
-Thurgau und einem Vertreter des Kantons Schaffhausen.
-und
-2
-Die Vertreter werden durch die Regierungen auf eine Amtsdauer Konstituierung
-der Rekursvon vier Jahren gewählt.
-kommission
-3 Die Mitglieder der Rekurskommission dürfen nicht in anderer
-Stellung für die Maturitätsschule tätig sein.
-4 Die Rekurskommission konstituiert sich selbst.
-§ 9
-Die Rekurskommission beurteilt Rekurse gegen Entscheide der Aufgaben der
-RekursAufsichtskommission abschliessend.
-kommission
-§ 10
-1 Die Regierungen der beiden Vereinbarungskantone üben die Oberaufsicht
-Oberaufsicht über die Maturitätsschule aus.
-2
-Koordinationsstelle ist das Departement für Erziehung und Kultur
-des Kantons Thurgau.
+<sup>3</sup> Mit Ausnahme des Präsidenten konstituiert sich die Aufsichtskommission selbst.
 
-III.
+###### § 6 Aufgaben der Aufsichtskommission
 
-Finanzhaushalt
+<sup>1</sup> Die Aufsichtskommission regelt, organisiert und überwacht die Maturitätsschule.
 
-§ 11
-1 Die Betriebsmittel werden beschafft durch:
-Einnahmen
-a. Schulgelder;
-b. Gebühren;
-c. Beiträge Dritter und der Vereinbarungskantone.
-2 Die Unterrichts- und Büroräume werden durch den Schulortskanton unentgeltlich zur Verfügung gestellt.
-§ 12
-1
-Die beiden Vereinbarungskantone tragen die durch Schulgelder, Beiträge
-Gebühren und Beiträge Dritter nicht gedeckten Kosten.
-2
-Die Beiträge bemessen sich nach dem Anteil der Studierenden
-mit zivilrechtlichem Wohnsitz in den Vereinbarungskantonen. Massgebend ist der Durchschnitt der im Rechnungsjahr beginnenden
-beiden Semester und der beiden diesen vorausgegangenen Semester.
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben:
 
-Schaffhauser Rechtsbuch 1997
+- a. Erlass der Reglemente, der Lehrpläne und der Stundentafeln. Beschlüsse über das Maturitätsreglement bedürfen der Genehmigung beider Vereinbarungskantone
+- b. \* Anstellung des Rektors und des Prorektors
+- c. Festsetzung der Höhe der Besoldung in Anlehnung an die Besoldungsverordnung des Kantons Thurgau
+- d. Aufstellung von Voranschlag und Jahresrechnung
+- e. Festsetzung der Schulgelder
+- f. Beurteilung von Rekursen gegen Entscheide unterer Organe der Schule
+- g. Überwachung der Schulführung durch Schulbesuche
+- h. Bewilligung der zu führenden Klassen
+- i. \* Regelung des Kurses zur Vorbereitung auf die schweizerisch anerkannte Ergänzungsprüfung für Personen mit einer Berufs- oder Fachmaturität
+- k. Wahl der Experten für die Maturitätsprüfungen
+- l. Abschluss von Verträgen
+- m. Erlass besonderer Disziplinar- und Ordnungsvorschriften für Studierende
 
-1/2005
+###### § 7 Delegation von Aufgaben
 
-3
+<sup>1</sup> Die Aufsichtskommission kann einzelne Aufgaben an einen aus ihrer Mitte gebildeten Ausschuss oder an den Präsidenten übertragen.
 
-413.511
+###### § 8 Zusammensetzung, Wahl und Konstituierung der Rekurskommission
 
-Voranschlag,
-Jahresrechnung
+<sup>1</sup> Die Rekurskommission besteht aus zwei Vertretern des Kantons Thurgau und einem Vertreter des Kantons Schaffhausen.
 
-Finanzkontrolle
+<sup>2</sup> Die Vertreter werden durch die Regierungen auf eine Amtsdauer von vier Jahren gewählt.
 
-Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene
-§ 13
-Voranschlag und Jahresrechnung bedürfen der Zustimmung der
-Regierungen beider Vereinbarungskantone. Ohne Gegenbericht
-innert einer Frist von sechs Wochen nach Vorlage von Voranschlag und Jahresrechnung gelten diese als genehmigt.
-§ 14
-Die Kontrolle der Rechnung erfolgt durch die Finanzkontrolle des
-Kantons Thurgau.
+<sup>3</sup> Die Mitglieder der Rekurskommission dürfen nicht in anderer Stellung für die Maturitätsschule tätig sein.
 
-IV.
+<sup>4</sup> Die Rekurskommission konstituiert sich selbst.
 
-Grundsatz
+###### § 9 Aufgaben der Rekurskommission
 
-§ 15
-Die Haftung der Maturitätsschule und die vermögensrechtliche und
-disziplinarische Verantwortlichkeit der Organe, der Lehrer und des
-weiteren Personals richten sich nach dem Verantwortlichkeitsgesetz des Kantons Thurgau.
+<sup>1</sup> Die Rekurskommission beurteilt Rekurse gegen Entscheide der Aufsichtskommission abschliessend.
 
-V.
+###### § 10 Oberaufsicht
 
-Verfahrensrecht
+<sup>1</sup> Die Regierungen der beiden Vereinbarungskantone üben die Oberaufsicht über die Maturitätsschule aus.
 
-Vollstreckbarkeit
+<sup>2</sup> Koordinationsstelle ist das Departement für Erziehung und Kultur des Kantons Thurgau.
 
-Kündigung
+# 3 Finanzhaushalt
 
-Inkrafttreten
+###### § 11 Einnahmen
 
-4
+<sup>1</sup> Die Betriebsmittel werden beschafft durch:
 
-Haftung und Verantwortlichkeit
+- a. Schulgelder
+- b. Gebühren
+- c. Beiträge Dritter und der Vereinbarungskantone
 
-Schlussbestimmungen
+<sup>2</sup> Die Unterrichts- und Büroräume werden durch den Schulortskanton unentgeltlich zur Verfügung gestellt.
 
-§ 16
-Das Rekursverfahren richtet sich nach den Vorschriften über die
-Verwaltungsrechtspflege des Kantons Thurgau.
-§ 17
-Die auf Geldzahlung oder Sicherheitsleistung gerichteten rechtskräftigen Entscheide der Organe der Maturitätsschule stehen hinsichtlich Rechtsöffnung vollstreckbaren gerichtlichen Urteilen
-gleich.
-§ 18
-Die Regierung eines Vereinbarungskantons kann die Vereinbarung
-unter Beachtung einer Frist von drei Jahren auf Ende eines Schuljahres kündigen.
-§ 19
-Die Vereinbarung tritt auf den 1. Januar 1994 in Kraft 1).
+###### § 12 Beiträge
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die beiden Vereinbarungskantone tragen die durch Schulgelder, Gebühren und Beiträge Dritter nicht gedeckten Kosten.
 
-Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene
+<sup>2</sup> Die Beiträge bemessen sich nach dem Anteil der Studierenden mit stipendienrechtlichem Wohnsitz in den Vereinbarungskantonen. Massgebend ist der Durchschnitt der im Rechnungsjahr beginnenden beiden Semester und der beiden diesen vorausgegangenen Semester. \*
 
-413.511
+###### § 13 Voranschlag, Jahresrechnung
 
-Fussnoten:
-1) Veröffentlicht im Amtsblatt 1993, S. 1033.
-2) Fassung gemäss Vereinbarung vom 26. Oktober 2004, in Kraft getreten am 1. Januar 2005.
-3) Aufgehoben durch Vereinbarung vom 26. Oktober 2004, in Kraft getreten am 1. Januar 2005.
-4) Fassung gemäss Beschluss vom 16./17. Januar 2017, in Kraft getreten am 1. Februar 2017 (Amtsblatt 2017, S. 109).
+<sup>1</sup> Voranschlag und Jahresrechnung bedürfen der Zustimmung der Regierungen beider Vereinbarungskantone. Ohne Gegenbericht innert einer Frist von sechs Wochen nach Vorlage von Voranschlag und Jahresrechnung gelten diese als genehmigt.
 
-Schaffhauser Rechtsbuch 1997
+###### § 14 Finanzkontrolle
 
-1/2018
+<sup>1</sup> Die Kontrolle der Rechnung erfolgt durch die Finanzkontrolle des Kantons Thurgau.
 
-5
+# 4 Haftung und Verantwortlichkeit
+
+###### § 15 Grundsatz
+
+<sup>1</sup> Die Haftung der Maturitätsschule und die vermögensrechtliche und disziplinarische Verantwortlichkeit der Organe, der Lehrer und des weiteren Personals richten sich nach dem Verantwortlichkeitsgesetz des Kantons Thurgau.
+
+# 5 Schlussbestimmungen
+
+###### § 16 Verfahrensrecht
+
+<sup>1</sup> Das Rekursverfahren richtet sich nach den Vorschriften über die Verwaltungsrechtspflege des Kantons Thurgau.
+
+###### § 17 Vollstreckbarkeit
+
+<sup>1</sup> Die auf Geldzahlung oder Sicherheitsleistung gerichteten rechtskräftigen Entscheide der Organe der Maturitätsschule stehen hinsichtlich Rechtsöffnung vollstreckbaren gerichtlichen Urteilen gleich.
+
+###### § 18 Kündigung
+
+<sup>1</sup> Die Regierung eines Vereinbarungskantons kann die Vereinbarung unter Beachtung einer Frist von drei Jahren auf Ende eines Schuljahres kündigen.
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Die Vereinbarung tritt auf den 1. Januar 1994 in Kraft[^1].
+
+Abl. 1993, S. 1033
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.04.1993 | 01.01.1994 | Erlass | Erstfassung | Abl. 1993, S. 1033 |
+| 26.10.2004 | 01.01.2005 | § 2 | totalrevidiert | - |
+| 26.10.2004 | 01.01.2005 | § 4 | aufgehoben | - |
+| 26.10.2004 | 01.01.2005 | § 6 Abs. 2, b. | geändert | - |
+| 17.01.2017 | 01.02.2017 | § 2 Abs. 2 | geändert | Abl. 2017, S. 109 |
+| 17.01.2017 | 01.02.2017 | § 6 Abs. 2, i. | geändert | Abl. 2017, S. 109 |
+| 17.01.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | Abl. 2017, S. 109 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.04.1993 | 01.01.1994 | Erstfassung | Abl. 1993, S. 1033 |
+| § 2 | 26.10.2004 | 01.01.2005 | totalrevidiert | - |
+| § 2 Abs. 2 | 17.01.2017 | 01.02.2017 | geändert | Abl. 2017, S. 109 |
+| § 4 | 26.10.2004 | 01.01.2005 | aufgehoben | - |
+| § 6 Abs. 2, b. | 26.10.2004 | 01.01.2005 | geändert | - |
+| § 6 Abs. 2, i. | 17.01.2017 | 01.02.2017 | geändert | Abl. 2017, S. 109 |
+| § 12 Abs. 2 | 17.01.2017 | 01.01.2018 | geändert | Abl. 2017, S. 109 |
+
+[^1]: Beitritt mit Dekret des Grossen Rates vom 20. September 1993, Amtsblatt 1993, S. 1031.
