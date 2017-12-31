@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.125"
 title: "Verordnung über das Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.125/versions/2311/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.125/versions/3612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1612"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über das Kindes- und Erwachsenenschutzrecht
 
 (V KESR)
 
-Vom 30.05.2012 (Stand 01.01.2017)
+Vom 30.05.2012 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 91 Abs. 2 der Kantonsverfassung und die §§ 63 Abs. 4, 64 Abs. 4, 67 Abs. 3 und 4 sowie 67s Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1]
+gestützt auf § 91 Abs. 2 der Kantonsverfassung und die §§ 30 Abs. 4, 32 Abs. 4, 33 Abs. 4, 43 Abs. 3 und 4 sowie 61 Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^1], \*
 
 beschliesst:
 
@@ -39,9 +39,21 @@ beschliesst:
 
 <sup>2</sup> Sie teilt den Gemeinden sowie den Beiständinnen und Beiständen mit, wer diese Funktion ausübt.
 
+###### § 2a \* Zusammenarbeit mit Behörden, Stellen und Drittpersonen
+
+<sup>1</sup> Unter der Leitung der Kindes- und Erwachsenenschutzbehörde findet ein Austausch zwischen allen an einem konkreten Fall beteiligten Behörden, Stellen und Drittpersonen (§ 30 EG ZGB) statt, soweit dies zur Erfüllung der Aufgaben aller Beteiligten und zum Schutz der betroffenen Person erforderlich ist.
+
+<sup>2</sup> Für den Austausch und zur Sicherstellung der Zusammenarbeit kann die Kindes- und Erwachsenenschutzbehörde alle im konkreten Fall beteiligten Behörden, Stellen und Drittpersonen zu Fallkonferenzen einladen. Sie bestimmt die Behörden, Stellen und Drittpersonen, die an einer Fallkonferenz teilnehmen.
+
+<sup>3</sup> Berufsbeiständinnen und -beistände, Abklärungspersonen der Gemeinden sowie weitere Fachbehörden können bei der Kindes- und Erwachsenenschutzbehörde die Einberufung einer Fallkonferenz beantragen.
+
 ###### § 3 Abklärungen
 
 <sup>1</sup> Die Abklärungen der Gemeinden erfolgen im Auftrag der Kindes- und Erwachsenenschutzbehörde im Rahmen eines Amts- oder eines Sozialberichts.
+
+<sup>1<sup>bis</sup></sup> Der Amts- oder Sozialbericht kann auf Anweisung der Kindes- und Erwachsenenschutzbehörde dieser oder einem ihrer Mitglieder mündlich zu Protokoll gegeben werden. \*
+
+<sup>1<sup>ter</sup></sup> Die Kindes- und Erwachsenenschutzbehörde kann den Sachverhalt auch mit elektronischen Hilfsmitteln (Telefon, E-Mail usw.) abklären beziehungsweise abklären lassen, soweit die Datensicherheit gewährleistet ist. Das Ergebnis dieser Abklärungen ist in schriftlicher Form festzuhalten und den Akten in geeigneter Form beizufügen. \*
 
 <sup>2</sup> Zu den Abklärungen der Gemeinden gehört auch die Beratung nicht miteinander verheirateter Eltern bei der Erstellung von Verträgen, die den Unterhalt und allenfalls die gemeinsame elterliche Sorge regeln, und bei der Begründung des Kindesverhältnisses durch Anerkennung.
 
@@ -81,7 +93,7 @@ beschliesst:
 
 ###### § 6 Einbezug der Gemeinde
 
-<sup>1</sup> Die Gemeinde ist im Sinne von § 64 Abs. 1 EG ZGB in ihren Interessen wesentlich berührt, wenn der Entscheid der Kindes- und Erwachsenenschutzbehörde eine direkte, mindestens vorläufige finanzielle Leistungspflicht der unterstützungspflichtigen Gemeinde bewirkt.
+<sup>1</sup> Die Gemeinde ist gemäss § 33 Abs. 1 EG ZGB in ihren Interessen wesentlich berührt, wenn der Entscheid der Kindes- und Erwachsenenschutzbehörde eine direkte, mindestens vorläufige finanzielle Leistungspflicht der unterstützungspflichtigen Gemeinde bewirkt. \*
 
 <sup>2</sup> Die Gemeinde hat im Übrigen das Recht, jederzeit eine Stellungnahme einzureichen.
 
@@ -141,9 +153,9 @@ beschliesst:
 
 ###### § 14 Kostentragung
 
-<sup>1</sup> Die Gemeinde trägt die Entschädigung sowie den Spesen- und Auslagenersatz, wenn das Vermögen gemäss § 67 Abs. 4 EG ZGB im Zeitpunkt der Rechnungsablage und unter Berücksichtigung der Belastung der Entschädigung den Betrag von Fr. 15'000.– unterschreitet.
+<sup>1</sup> Die Gemeinde trägt die Entschädigung sowie den Spesen- und Auslagenersatz, wenn das Vermögen gemäss § 43 Abs. 4 EG ZGB im Zeitpunkt der Rechnungsablage und unter Berücksichtigung der Belastung der Entschädigung den Betrag von Fr. 15'000.– unterschreitet. \*
 
-<sup>2</sup> Die Gemeinden können für den Fall, dass eine Berufsbeiständin oder ein Berufsbeistand bestellt ist (§ 66 Abs. 1 EG ZGB), diese oder diesen selbst besolden und die von der Kindes- und Erwachsenenschutzbehörde festgelegte Entschädigung sowie den Spesen- und Auslagenersatz aus dem Vermögen der verbeiständeten Person für die Gemeinde vereinnahmen.
+<sup>2</sup> Die Gemeinden können für den Fall, dass eine Berufsbeiständin oder ein Berufsbeistand bestellt ist (§ 42 Abs. 1 EG ZGB), diese oder diesen selbst besolden und die von der Kindes- und Erwachsenenschutzbehörde festgelegte Entschädigung sowie den Spesen- und Auslagenersatz aus dem Vermögen der verbeiständeten Person für die Gemeinde vereinnahmen. \*
 
 ###### § 15 Aktenführung und -aufbewahrung \*
 
@@ -160,6 +172,12 @@ beschliesst:
 ###### § 17 Fachtagung
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde führt für die Gemeinden, die mit den Abklärungen betrauten Personen sowie die Beiständinnen und Beistände regelmässig eine Fachtagung zu ausgewählten Fachfragen durch.
+
+# 3<sup>bis</sup>. Fürsorgerische Unterbringung \*
+
+###### § 17<sup>bis</sup> \* Zuständiges Departement
+
+<sup>1</sup> Das Departement Gesundheit und Soziales ist gemäss § 46 Abs. 3 EG ZGB zuständig.
 
 # 4. Schluss- und Übergangsbestimmungen \*
 
@@ -199,21 +217,39 @@ Grünenfelder
 | 28.09.2016 | 01.01.2017 | § 15 Abs. 2 | geändert | 2016/7-18 |
 | 28.09.2016 | 01.01.2017 | Titel 4. | geändert | 2016/7-18 |
 | 28.09.2016 | 01.01.2017 | § 17a | eingefügt | 2016/7-18 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 2a | eingefügt | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 3 Abs. 1<sup>bis</sup> | eingefügt | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 3 Abs. 1<sup>ter</sup> | eingefügt | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 14 Abs. 1 | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | Titel 3<sup>bis</sup>. | eingefügt | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 17<sup>bis</sup> | eingefügt | 2017/9-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.2012 | 01.01.2013 | Erstfassung | 2012/6-07 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 2a | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-15 |
+| § 3 Abs. 1<sup>bis</sup> | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-15 |
+| § 3 Abs. 1<sup>ter</sup> | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-15 |
+| § 6 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 13 Abs. 1 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
 | § 13 Abs. 2 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
 | § 13 Abs. 3 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
 | § 13 Abs. 3<sup>bis</sup> | 28.09.2016 | 01.01.2017 | eingefügt | 2016/7-18 |
 | § 13 Abs. 5 | 28.09.2016 | 01.01.2017 | eingefügt | 2016/7-18 |
+| § 14 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 14 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 15 | 28.09.2016 | 01.01.2017 | Titel geändert | 2016/7-18 |
 | § 15 Abs. 2 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
+| Titel 3<sup>bis</sup>. | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-15 |
+| § 17<sup>bis</sup> | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-15 |
 | Titel 4. | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
 | § 17a | 28.09.2016 | 01.01.2017 | eingefügt | 2016/7-18 |
 
-[^1]: SAR 210.100
+[^1]: SAR 210.300
 [^2]: SAR 165.171
