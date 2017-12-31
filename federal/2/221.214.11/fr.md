@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordonnance du 6 novembre 2002 relative à la loi fédérale sur le crédit à la consommation (OLCC)"
 short: "OLCC"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur le crédit à la consommation
 (OLCC)
-du 6 novembre 2002 (Etat le 1er janvier 2017)
+du 6 novembre 2002 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral,
-vu les art. 14, 23, al. 3, et 40, al. 3, de la loi fédérale du 23 mars 2001 sur le crédit
-à la consommation (LCC)1,
+vu les art. 14, 23, al. 3, et 40, al. 3, de la loi fédérale du 23 mars 2001 sur le crédit à
+la consommation (LCC)1,
 arrête:
 
 Section 1
@@ -52,8 +52,7 @@ Organisation
 1 Le centre de renseignements sur le crédit à la consommation au sens de l’art. 23,
 
 al. 1, LCC (centre de renseignements) peut faire appel à des tiers pour collaborer à
-l’exécution de ses tâches dans la mesure où leur aide reste de nature technique, en
-vue notamment de mettre en place l’infrastructure nécessaire.4
+
 RO 2002 3864
 1
 RS 221.214.1
@@ -61,12 +60,12 @@ RS 221.214.1
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er juil. 2016
 (RO 2016 273).
 3
-Le taux d’intérêt maximal s’élève, du 1er janv. 2017 au 31 déc. 2017 à 10 % et à 12 %
-pour les crédits consentis sous la forme d’une avance (art. 1 de l’O du DFJP sur le taux
-d’intérêt maximal pour les crédits à la consommation du 22 déc. 2016, RO 2017 477).
-4
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
-(RO 2006 95).
+Le taux d’intérêt maximal s’élève, du 1er janv. 2018 au 31 déc. 2018 à 10 % pour les
+crédits au comptant, les contrats portant sur le financement de biens ou de services et les
+contrats de leasing et à 12 % pour les crédits consentis sous la forme d’une avance sur
+compte courant ou sur compte lié à une carte de crédit ou à une carte de client avec une
+option de crédit (art. 1 de l’O du DFJP du 29 nov. 2017 sur le taux d’intérêt maximal pour
+les crédits à la consommation; RO 2017 7317).
 
 1
 
@@ -74,6 +73,8 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1e
 
 Dispositions complémentaires et d’exécution du CO
 
+l’exécution de ses tâches dans la mesure où leur aide reste de nature technique, en
+vue notamment de mettre en place l’infrastructure nécessaire.4
 2 Il répond du comportement des tiers auxquels il a fait appel.
 
 Art. 3
@@ -99,8 +100,8 @@ liste des donneurs de crédit autorisés à accéder à la procédure d’appel 
 régulièrement à jour. La liste est accessible à tous.
 
 Section 3
-Conditions de l’autorisation d’exercer l’activité d’octroi de crédits et de
-courtage en crédit
+Conditions de l’autorisation d’exercer l’activité d’octroi de crédits
+et de courtage en crédit
 Art. 4
 
 Conditions d’ordre personnel
@@ -127,10 +128,13 @@ de 8 % des crédits non encore remboursés, mais de 250 000 francs au moins.
 
 fonds propres.
 
+4
 5
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
 (RO 2006 95).
 
@@ -334,6 +338,7 @@ Données de base sur le consommateur:
 Nom, prénom,
 Date de naissance (jour, mois, année),
 Adresse (rue et numéro, numéro postal, lieu de résidence)
+
 Etendue de l’accès
 a:
 
@@ -358,7 +363,6 @@ contractés par un consommateur, en vue d’examiner sa capacité de
 contracter un crédit
 
 Personnes autorisées à accéder
-Données personnelles
 
 IKO
 
@@ -389,12 +393,12 @@ a
 b
 b
 b
-b
 
 a
 a
 a
-a
+
+Données personnelles
 
 I. Crédits au comptant, contrats de paiements partiels et
 facilités de paiements similaires
@@ -417,10 +421,8 @@ b
 – Données de base sur le consommateur
 – Début du contrat
 – Montant du crédit
-– Avis de demeure
 6
 
-b
 b
 b
 b
@@ -430,9 +432,6 @@ b
 LF sur le crédit à la consommation. O
 
 Personnes autorisées à accéder
-Données personnelles
-
-– Date de l’avis de demeure
 
 IKO
 
@@ -441,30 +440,6 @@ D1
 D2
 
 b
-
-b
-
-a
-
-b
-b
-b
-b
-b
-
-b
-b
-b
-b
-b
-
-a
-a
-a
-a
-a
-
-b
 b
 
 b
@@ -493,9 +468,20 @@ a
 
 b
 b
+
 b
 b
 
+a
+a
+
+b
+b
+b
+b
+b
+
+b
 b
 b
 b
@@ -504,20 +490,6 @@ b
 a
 a
 a
-a
-
-b
-
-b
-
-a
-
-b
-b
-
-b
-b
-
 a
 a
 
@@ -542,6 +514,40 @@ b
 
 a
 
+b
+b
+
+b
+b
+
+a
+a
+
+b
+b
+b
+b
+
+b
+b
+b
+b
+
+a
+a
+a
+a
+
+b
+
+b
+
+a
+
+Données personnelles
+
+– Avis de demeure
+– Date de l’avis de demeure
 II. Contrats de leasing
 1. après la conclusion du contrat:
 – Données de base sur le consommateur
@@ -587,13 +593,6 @@ IV. Crédit par découvert sur compte courant
 Dispositions complémentaires et d’exécution du CO
 
 Personnes autorisées à accéder
-Données personnelles
-
-2. Communication ultérieure:
-– Montant non remboursé (solde)
-– Date (jour préfixé) de la demande ultérieure
-
-8
 
 IKO
 
@@ -609,3 +608,11 @@ b
 
 a
 a
+
+Données personnelles
+
+2. Communication ultérieure:
+– Montant non remboursé (solde)
+– Date (jour préfixé) de la demande ultérieure
+
+8
