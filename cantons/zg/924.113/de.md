@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "924.113"
 title: "Verfügung betreffend kantonale Hangbeiträge"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/924.113/versions/1597/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/924.113/versions/1653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20974"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung betreffend kantonale Hangbeiträge
 
-Vom 30. März 2015 (Stand 1. Januar 2017)
+Vom 30. März 2015 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -23,7 +23,7 @@ verfügt:
 
 ###### § 1
 
-<sup>1</sup> Der Beitrag beträgt in allen Zonen pro Hektare und Jahr für Dauerweiden Fr. 20.– und für übrige beitragsberechtigte Flächen Fr. 150.–. \*
+<sup>1</sup> Der Beitrag beträgt in allen Zonen pro Hektare und Jahr für Dauerweiden Fr. 10.– und für übrige beitragsberechtigte Flächen Fr. 140.–. \*
 
 ###### § 2
 
@@ -45,6 +45,7 @@ GS 2015/009
 |---|---|---|---|---|
 | 30.03.2015 | 01.01.2015 | Erlass | Erstfassung | GS 2015/009 |
 | 16.12.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | GS 2016/056 |
+| 24.10.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017/037 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -52,5 +53,6 @@ GS 2015/009
 |---|---|---|---|---|
 | Erlass | 30.03.2015 | 01.01.2015 | Erstfassung | GS 2015/009 |
 | § 1 Abs. 1 | 16.12.2016 | 01.01.2017 | geändert | GS 2016/056 |
+| § 1 Abs. 1 | 24.10.2017 | 01.01.2018 | geändert | GS 2017/037 |
 
 [^1]: BGS 921.1
