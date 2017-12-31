@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/604_612_536"
 title: "Legge federale dell'8 ottobre 1971 sul lavoro nelle imprese di trasporti pubblici (Legge sulla durata del lavoro, LDL)"
 short: "LDL"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul lavoro nelle imprese di trasporti pubblici
 822.21
 
 (Legge sulla durata del lavoro, LDL)1
-dell’8 ottobre 1971 (Stato 1° gennaio 2016)
+dell’8 ottobre 1971 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 24ter, 26, 34ter, 36 e 64bis della Costituzione federale2;
@@ -108,9 +108,7 @@ stessi le corse soggette a concessione.11
 
 presa di cui all’articolo 1 e ai lavoratori occupati dalle agenzie postali è disciplinata
 mediante ordinanza.12
-4 La legge non è applicabile ai lavoratori dei servizi amministrativi, i cui rapporti di
-
-servizio sono di diritto pubblico.
+4 La presente legge non è applicabile ai lavoratori dei servizi amministrativi.13
 
 II. Durata del lavoro e del riposo
 1. Lavoratori del servizio dell’esercizio
@@ -124,6 +122,7 @@ turno di riposo.
 10
 11
 12
+13
 
 2
 
@@ -133,8 +132,10 @@ Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle fer
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2018
+(RU 2017 3595; FF 2015 3147).
 
-Durata del lavoro nelle imprese di trasporti pubblici. LF
+L sulla durata del lavoro
 
 Art. 4
 
@@ -142,7 +143,7 @@ Art. 4
 
 Durata del lavoro
 
-1 La durata giornaliera del lavoro è, nella media annuale, di 7 ore al massimo.13
+1 La durata giornaliera del lavoro è, nella media annuale, di 7 ore al massimo.14
 2 Nei servizi in cui la durata del lavoro comprende più di 2 ore di semplice presenza,
 
 la durata giornaliera media può essere prolungata di 40 minuti al massimo. Questi
@@ -150,7 +151,7 @@ servizi devono essere designati nell’ordinanza.
 3 La durata del lavoro non deve eccedere 10 ore in un singolo turno di servizio, né 9
 
 ore nella media di 7 giorni di lavoro consecutivi.
-Art. 4bis 14
+Art. 4bis 15
 
 Supplemento di tempo
 
@@ -191,8 +192,8 @@ nella media di 3 giorni di lavoro consecutivi.
 3 Se, per motivi imperativi (casi di forza maggiore, perturbazioni dell’esercizio ecc.),
 la durata massima del turno di servizio stabilita nel capoverso 2 dev’essere superata
 
-13
 14
+15
 
 Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
@@ -219,7 +220,7 @@ purché il servizio lo consenta, il lavoratore deve poterla trascorrere a domici
 
 proporzione di almeno il 30 per cento. Nel luogo di servizio, vanno computate come
 lavoro nella misura di almeno il 20 per cento qualora siano previste più di due pause
-nel medesimo turno di servizio.15
+nel medesimo turno di servizio.16
 4 Dopo aver consultato i lavoratori o i loro rappresentanti, si può rinunciare ad una
 
 pausa se il turno di servizio non eccede 9 ore e se al lavoratore è data la possibilità di
@@ -247,7 +248,7 @@ Art. 9
 Lavoro notturno
 
 1 È considerato lavoro notturno quello svolto tra le 24 e le 4.
-2 …16
+2 …17
 3 Il lavoro notturno non può essere assegnato al lavoratore più di 7 volte consecutive,
 
 né per più di 14 giorni durante un periodo di 28 giorni.
@@ -255,8 +256,8 @@ né per più di 14 giorni durante un periodo di 28 giorni.
 
 mente per il lavoro notturno.
 
-15
 16
+17
 
 4
 
@@ -265,7 +266,7 @@ Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° giu. 198
 Abrogato dal n. I della LF del 19 mar. 1993, con effetto dal 1° gen. 1994 (RU 1993 2916;
 FF 1991 III 1017).
 
-Durata del lavoro nelle imprese di trasporti pubblici. LF
+L sulla durata del lavoro
 
 822.21
 
@@ -280,7 +281,7 @@ Giorni di riposo
 
 pagati, adeguatamente ripartiti, di cui almeno 20 devono cadere in domenica. Sono
 parificati alle domeniche il Capodanno, l’Ascensione, il Natale e al massimo 5 altri
-giorni festivi cantonali.17
+giorni festivi cantonali.18
 2 Per singoli gruppi di lavoratori delle ferrovie secondarie, delle funivie e delle
 
 imprese di navigazione o d’autoservizi, il numero dei giorni di riposo domenicali
@@ -305,7 +306,7 @@ di conducente di veicoli tranviari è disciplinato nell’ordinanza.
 
 rale sulla durata del lavoro e del riposo dei conducenti professionali dei veicoli a
 motore, disposizioni particolari per i conducenti di veicoli a motore che, oltre ai
-trasporti in concessione, eseguono altri trasporti.18
+trasporti in concessione, eseguono altri trasporti.19
 Art. 12
 
 Piani di servizio e ripartizione del servizio
@@ -317,8 +318,8 @@ giorni di riposo e delle vacanze in uno schema definibile mediante ordinanza.
 
 zione definitiva dei piani e della ripartizione del servizio.
 
-17
 18
+19
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1981, in vigore dal 1° gen. 1981
 (RU 1981 1120; FF 1980 III 385).
@@ -331,32 +332,25 @@ in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
 Tutela dei lavoratori
 
-2. Lavoratori dei servizi amministrativi
-Art. 13
-
-Lavoratori dei servizi amministrativi
-
-L’ordinamento sulla durata del lavoro e del riposo della legislazione federale concernente il lavoro nell’industria, nell’artigianato e nel commercio è applicabile, per
-analogia, ai lavoratori del servizio amministrativo, con riserva dell’articolo 2 capoverso 4 della presente legge. L’ordinanza disciplina le questioni particolari.
+2....
+Art. 1320
 
 III. Vacanze
 Art. 14
 
-Vacanze
+...21
 
 1 Il lavoratore ha diritto, ogni anno civile, ad almeno 4 settimane di vacanze pagate.
 
 L’età a contare dalla quale devono essere concesse 5 o 6 settimane di vacanze pagate
-verrà stabilita nell’ordinanza.19
+verrà stabilita nell’ordinanza.22
 2 Ai lavoratori del servizio dell’esercizio, dev’essere conteggiato un giorno di riposo
 
 pagato per ogni periodo di 7 giorni di vacanza.
-3 Ai lavoratori del servizio amministrativo, i giorni festivi che cadono in un periodo
-
-di vacanze devono essere successivamente accordati come vacanze.
+3 ...23
 4 L’ordinanza disciplina il computo sulle vacanze delle assenze dovute a malattia,
 
-infortunio, servizio militare o di protezione civile, congedo o altri motivi.20
+infortunio, servizio militare o di protezione civile, congedo o altri motivi.24
 
 IV. Igiene e prevenzione degli infortuni
 Art. 15
@@ -370,35 +364,44 @@ zioni federali sull’igiene come anche sulla prevenzione degli infortuni e dell
 
 per tener conto delle condizioni particolari delle imprese.
 
-19
 20
+21
+22
+23
+24
 
 6
 
+Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018
+(RU 2017 3595; FF 2015 3147).
+Abrogata dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018
+(RU 2017 3595; FF 2015 3147).
 Nuovo testo giusta il n. I della LF del 20 mar. 1981, in vigore dal 1° gen. 1981
 (RU 1981 1120; FF 1980 III 385).
+Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018
+(RU 2017 3595; FF 2015 3147).
 Nuovo testo giusta il n. 10 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 
-Durata del lavoro nelle imprese di trasporti pubblici. LF
+L sulla durata del lavoro
 
 822.21
 
-V. Protezione speciale21
-Art. 1622
+V. Protezione speciale25
+Art. 1626
 
 Giovani
 
 Ai giovani si applicano le disposizioni di protezione speciale della legge del
-13 marzo 196423 sul lavoro.
-Art. 1724
+13 marzo 196427 sul lavoro.
+Art. 1728
 
 Altri gruppi di lavoratori
 
 1 La tutela della salute, l’occupazione, il lavoro compensativo e il pagamento conti-
 
 nuato del salario durante la maternità sono disciplinati dalle disposizioni della legge
-del 13 marzo 196425 sul lavoro.
+del 13 marzo 196429 sul lavoro.
 2 Il Consiglio federale può, per ragioni sanitarie, vietare l’occupazione delle donne
 
 incinte o di altri gruppi di lavoratori in determinati lavori oppure subordinarla a
@@ -407,27 +410,27 @@ condizioni speciali.
 VI. Esecuzione della legge
 Art. 18
 
-Vigilanza26
+Vigilanza30
 
 1 La vigilanza e l’esecuzione della legge incombono ai servizi del Dipartimento
 
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni27, da designare nell’ordinanza.
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni31, da designare nell’ordinanza.
 2 Le autorità di vigilanza decidono sull’assoggettamento alla legge di singole impre-
 
 se, di parti d’impresa o di esercizi accessori e sull’applicazione della legge a singoli
 lavoratori, come anche sulle controversie tra imprese e lavoratori circa l’osservanza
 della legge, della relativa ordinanza e delle decisioni prese in applicazione delle presenti disposizioni. Possono presentare proposte tanto le imprese, quanto i lavoratori
 e i loro rappresentanti.
-3 …28
+3 …32
 
-21
-22
-23
-24
 25
 26
 27
 28
+29
+30
+31
+32
 
 Nuovo testo giusta il n. I della LF del 19 dic. 1986; in vigore dal 1° giu. 1987
 (RU 1987 735; FF 1986 II 389).
@@ -450,7 +453,7 @@ con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 4000).
 
 Tutela dei lavoratori
 
-Art. 1929
+Art. 1933
 
 Misure contro decisioni e disposizioni illegali
 
@@ -497,7 +500,7 @@ Ordinanza
 
 Il Consiglio federale emana disposizioni per ordinanza:
 
-29
+33
 
 8
 
@@ -512,7 +515,7 @@ per l’esecuzione della presente legge.
 Nuovo testo giusta il n. I della LF del 19 mar. 1993, in vigore dal 1° gen. 1994
 (RU 1993 2916; FF 1991 III 1017).
 
-Durata del lavoro nelle imprese di trasporti pubblici. LF
+L sulla durata del lavoro
 
 822.21
 
@@ -537,7 +540,7 @@ c.
 
 su l’igiene e la prevenzione degli infortuni;
 
-d.30
+d.34
 
 sulla protezione speciale.
 
@@ -546,7 +549,7 @@ sulla protezione speciale.
 della presente legge, della relativa ordinanza o di una decisione presa dalle autorità
 competenti, in virtù delle prescrizioni sulla durata del lavoro e del riposo, come
 anche sull’igiene e la prevenzione degli infortuni.
-3 La pena è della multa.31
+3 La pena è della multa.35
 4 Se il lavoratore commette un reato secondo la presente legge ad incitamento del
 
 suo datore di lavoro o superiore oppure se quest’ultimi non hanno impedito, secondo
@@ -558,14 +561,14 @@ Perseguimento penale. Riserva concernente il Codice penale
 
 1 In caso di torto o colpa di lieve entità, l’autorità competente prescinde dal proce-
 
-dimento penale, dal rinvio a giudizio o dalla punizione.32
-2 Sono riservate le disposizioni speciali del Codice penale svizzero33.
+dimento penale, dal rinvio a giudizio o dalla punizione.36
+2 Sono riservate le disposizioni speciali del Codice penale svizzero37.
 3 Il perseguimento penale spetta ai Cantoni.
 
-30
-31
-32
-33
+34
+35
+36
+37
 
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° giu. 1987
 (RU 1987 735; FF 1986 II 389).
@@ -582,12 +585,12 @@ RS 311.0
 Tutela dei lavoratori
 
 VIII. Disposizioni finali e transitorie
-Art. 2634
+Art. 2638
 Art. 27
 
 Disposizioni transitorie
 
-1 …35
+1 …39
 2 L’applicazione della presente legge non deve cagionare alcuna diminuzione del
 
 guadagno annuo globale, finora riscosso dal lavoratore.
@@ -600,28 +603,28 @@ Abrogazione e modificazione di prescrizioni
 essa contrarie e segnatamente:
 –
 
-la legge federale del 6 marzo 192036 sulla durata del lavoro nell’esercizio
+la legge federale del 6 marzo 192040 sulla durata del lavoro nell’esercizio
 delle strade ferrate ed altre imprese di trasporto e di comunicazione;
 
 –
 
-l’articolo 66 della legge federale del 13 marzo 196437 sul lavoro nell’industria, nell’artigianato e nel commercio (L sul lavoro).
+l’articolo 66 della legge federale del 13 marzo 196441 sul lavoro nell’industria, nell’artigianato e nel commercio (L sul lavoro).
 
-2 …38
+2 …42
 
 Art. 29
 
 Entrata in vigore
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
-Data dell’entrata in vigore: 28 maggio 197239
+Data dell’entrata in vigore: 28 maggio 197243
 
-34
-35
-36
-37
 38
 39
+40
+41
+42
+43
 
 10
 
