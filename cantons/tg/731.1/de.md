@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "731.1"
 title: "Gesetz über die Energienutzung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/731.1/versions/1341/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/731.1/versions/1468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18021"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Energienutzung
 
-vom 10.03.2004 (Stand 01.01.2017)
+vom 10.03.2004 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -89,6 +89,12 @@ vom 10.03.2004 (Stand 01.01.2017)
 <sup>3</sup> Der Grosse Rat legt den Staatsbeitrag im Voranschlag so fest, dass für das Budgetjahr inklusive Fondsbestand eine kantonale Fördersumme von zwölf bis zweiundzwanzig Millionen Franken zur Verfügung steht. \*
 
 <sup>4</sup> Das Departement erlässt ein Förderprogramm.
+
+###### § 6b \* Angebot von Elektrizität aus erneuerbaren Energien
+
+<sup>1</sup> Die Elektrizitätsversorgungsunternehmen haben den Endverbrauchern ein Angebot zu unterbreiten, das ausschliesslich aus erneuerbaren Energien besteht, welche bevorzugt aus Schweizer Produktion stammen.
+
+<sup>2</sup> Fur Endverbraucher, die auf den freien Netzzugang verzichten, und für feste Endverbraucher besteht das Basisangebot ausschliesslich aus erneuerbaren Energien, welche bevorzugt aus Schweizer Produktion stammen. Sie sind vorgängig zu informieren und können eine andere Zusammensetzung der Elektrizität bestellen.
 
 # 3. Energiesparmassnahmen
 
@@ -239,6 +245,7 @@ ABl. 11/2004
 | § 6a | 10.09.2008 | 01.01.2009 | eingefügt | 38/2008 |
 | § 6a Abs. 2 | 08.12.2010 | 01.01.2012 | geändert | 3/2011 |
 | § 6a Abs. 3 | 08.12.2010 | 01.01.2012 | geändert | 3/2011 |
+| § 6b | 04.05.2016 | 01.01.2018 | eingefügt | 19/2016 |
 | § 9 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
 | § 10 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
 | § 11 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
