@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/1241/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/1687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung
 
-Vom 15. Dezember 1994 (Stand 1. Oktober 2013)
+Vom 15. Dezember 1994 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf den Bundesbeschluss über befristete Massnahmen gegen die Entsolidarisierung in der Krankenversicherung vom 13. Dezember 1991[^1] und die Verordnung über Beiträge an die Kantone zur Verbilligung der Prämien in der Krankenversicherung vom 31. August 1992[^2] sowie auf § 41 Bst. b der Kantonsverfassung[^3],
+gestützt auf den Bundesbeschluss über befristete Massnahmen gegen die Entsolidarisierung in der Krankenversicherung vom 13. Dezember 1991[^1] und die Verordnung über Beiträge an die Kantone zur Verbilligung der Prämien in der Krankenversicherung vom 31. August 1992[^2] sowie auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^3], \*
 
 beschliesst:
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### § 6 Berechnung des Anspruchs im Allgemeinen
 
-<sup>1</sup> Die massgebenden Prämien werden verbilligt, soweit sie einen vom Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens übersteigen. Das massgebende Einkommen entspricht der Summe aus dem Reineinkommen und 10 % des Reinvermögens, wobei allfällig abgezogene Beiträge an die gebundene Selbstvorsorge (Säule 3a) hinzugerechnet, ein Kinderabzug von 8 500 Franken pro Kind dagegen abgezogen wird. \*
+<sup>1</sup> Die massgebenden Prämien werden verbilligt, soweit sie einen vom Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens übersteigen. Der Regierungsrat bestimmt durch Verordnung die Elemente des massgebenden Einkommens unter Berücksichtigung eines Kinderabzugs von 8500 Franken pro Kind sowie eines Vermögenszuschlags. \*
 
 <sup>2</sup> Massgebend für die Berechnung der Prämienverbilligung sind die Steuerfaktoren der rechtskräftigen Veranlagung der vorletzten Steuerperiode beziehungsweise der letzten Steuerperiode für neu zugezogene Personen. \*
 
@@ -99,17 +99,17 @@ beschliesst:
 
 <sup>1</sup> Junge Erwachsene in Ausbildung haben zusammen mit ihren Eltern einen Gesamtanspruch auf Prämienverbilligung, sofern für sie in der massgebenden Steuerveranlagung ein Kinderabzug gewährt wird. \*
 
-<sup>2</sup> Steht mehreren Personen ein Gesamtanspruch zu, so wird für Kinder und junge Erwachsene in Ausbildung mindestens die Hälfte der für sie massgebenden Prämie verbilligt. Beträgt der gemäss § 6 berechnete Gesamtanspruch weniger als dieser Mindestanspruch, so wird der Mindestanspruch vergütet.
+<sup>2</sup> Steht mehreren Personen ein nicht reduzierter Gesamtanspruch zu, so wird für Kinder und junge Erwachsene in Ausbildung mindestens die Hälfte der für sie massgebenden Prämie verbilligt. Beträgt der gemäss § 6 berechnete Gesamtanspruch weniger als dieser Mindestanspruch, so wird der Mindestanspruch vergütet. \*
 
-<sup>3</sup> Steht einer oder einem jungen Erwachsenen in Ausbildung ein selbstständiger Anspruch auf Prämienverbilligung zu, so wird mindestens die Hälfte der massgebenden Prämie vergütet.
+<sup>3</sup> Steht einer oder einem jungen Erwachsenen in Ausbildung ein nicht reduzierter, selbstständiger Anspruch auf Prämienverbilligung zu, so wird mindestens die Hälfte der massgebenden Prämie vergütet. \*
 
 ###### § 7<sup>ter</sup> \* Anwendung des kantonalen Steuergesetzes
 
 <sup>1</sup> Folgende Rechtsbegriffe dieses Gesetzes richten sich nach dem kantonalen Steuergesetz[^8]:
 
-- a) das Reineinkommen gemäss § 6 Abs. 1,
-- b) das Reinvermögen gemäss § 6 Abs. 1,
-- c) Beiträge an die gebundene Selbstvorsorge (Säule 3a) gemäss § 6 Abs .1,
+- a) \* …
+- b) \* …
+- c) \* …
 - d) der Kinderabzug gemäss § 6 Abs. 1 und § 7<sup>bis</sup> Abs. 1,
 - e) Steuerperioden gemäss § 6 Abs. 2 und § 6<sup>ter</sup> Abs. 1,
 - f) Ausbildung gemäss § 7<sup>bis</sup>.
@@ -180,9 +180,7 @@ beschliesst:
 
 <sup>2</sup> Die Versicherer weisen die Prämienverbilligung gegenüber den anspruchsberechtigten versicherten Personen im Einzelfall aus. Sie haben der Ausgleichskasse über die Verwendung der Prämienbeiträge Rechenschaft abzulegen. Diese kann besondere Kontrollen anordnen.
 
-###### § 17 Subrogation
-
-<sup>1</sup> Soweit im Rahmen der Sozialhilfe Krankenkassenprämien bezahlt werden, geht der Anspruch auf Prämienverbilligung auf das zuständige Gemeinwesen über.
+###### § 17 \* …
 
 ###### § 18 Rückerstattungspflicht
 
@@ -246,12 +244,21 @@ GS 25, 31
 | 27.10.2011 | 01.01.2012 | § 9 Abs. 4 | eingefügt | GS 31, 389 |
 | 27.10.2011 | 01.01.2012 | § 11 Abs. 1<sup>bis</sup> | eingefügt | GS 31, 389 |
 | 23.05.2013 | 01.10.2013 | § 19 Abs. 1 | geändert | GS 2013/052 |
+| 31.08.2017 | 01.01.2018 | Ingress | geändert | GS 2017/065 |
+| 31.08.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017/065 |
+| 31.08.2017 | 01.01.2018 | § 7<sup>bis</sup> Abs. 2 | geändert | GS 2017/065 |
+| 31.08.2017 | 01.01.2018 | § 7<sup>bis</sup> Abs. 3 | geändert | GS 2017/065 |
+| 31.08.2017 | 01.01.2018 | § 7<sup>ter</sup> Abs. 1, a) | aufgehoben | GS 2017/065 |
+| 31.08.2017 | 01.01.2018 | § 7<sup>ter</sup> Abs. 1, b) | aufgehoben | GS 2017/065 |
+| 31.08.2017 | 01.01.2018 | § 7<sup>ter</sup> Abs. 1, c) | aufgehoben | GS 2017/065 |
+| 31.08.2017 | 01.01.2018 | § 17 | aufgehoben | GS 2017/065 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.12.1994 | 01.01.1995 | Erstfassung | GS 25, 31 |
+| Ingress | 31.08.2017 | 01.01.2018 | geändert | GS 2017/065 |
 | § 2 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 2 Abs. 3 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 380 |
 | § 3 Abs. 1 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 380 |
@@ -260,6 +267,7 @@ GS 25, 31
 | § 4 | 25.04.2002 | 01.06.2002 | unbekannt | GS 27, 409 |
 | § 4 Abs. 1, c) | 27.03.2004 | 01.01.2005 | unbekannt | GS 28, 191 |
 | § 6 Abs. 1 | 29.05.2008 | 01.01.2009 | geändert | GS 29, 996 |
+| § 6 Abs. 1 | 31.08.2017 | 01.01.2018 | geändert | GS 2017/065 |
 | § 6 Abs. 2 | 30.11.2006 | 01.01.2007 | geändert | GS 29, 55 |
 | § 6 Abs. 3 | 30.11.2006 | 01.01.2007 | geändert | GS 29, 55 |
 | § 6<sup>bis</sup> | 25.04.2002 | 01.06.2002 | unbekannt | GS 27, 409 |
@@ -269,11 +277,17 @@ GS 25, 31
 | § 7 Abs. 4 | 30.11.2006 | 01.01.2007 | eingefügt | GS 29, 55 |
 | § 7<sup>bis</sup> | 30.11.2006 | 01.01.2007 | eingefügt | GS 29, 55 |
 | § 7<sup>bis</sup> Abs. 1 | 29.05.2008 | 01.01.2009 | geändert | GS 29, 996 |
+| § 7<sup>bis</sup> Abs. 2 | 31.08.2017 | 01.01.2018 | geändert | GS 2017/065 |
+| § 7<sup>bis</sup> Abs. 3 | 31.08.2017 | 01.01.2018 | geändert | GS 2017/065 |
 | § 7<sup>ter</sup> | 30.11.2006 | 01.01.2007 | eingefügt | GS 29, 55 |
+| § 7<sup>ter</sup> Abs. 1, a) | 31.08.2017 | 01.01.2018 | aufgehoben | GS 2017/065 |
+| § 7<sup>ter</sup> Abs. 1, b) | 31.08.2017 | 01.01.2018 | aufgehoben | GS 2017/065 |
+| § 7<sup>ter</sup> Abs. 1, c) | 31.08.2017 | 01.01.2018 | aufgehoben | GS 2017/065 |
 | § 9 Abs. 4 | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
 | § 10 Abs. 3 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
 | § 11 Abs. 1 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
 | § 11 Abs. 1<sup>bis</sup> | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
+| § 17 | 31.08.2017 | 01.01.2018 | aufgehoben | GS 2017/065 |
 | § 19 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: SR 832.112
