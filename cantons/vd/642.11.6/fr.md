@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/896a72e7-16cc-4ff1-b2c4-177fb6d19663/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/01743807-fab3-46d8-add2-b26cacfb6d14/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "portal-html"
 ---
@@ -154,6 +154,8 @@ arrête
 <sup>14</sup> Pour le calcul des tranches 2016, l'indexation se rapportant à la période fiscale 2016 est de 1% pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
 
 <sup>15</sup> Pour le calcul des tranches 2017, l'indexation se rapportant à la période fiscale 2017 est de 1% pour l'impôt sur le revenu et de 2% pour l'impôt sur la fortune des personnes physiques.
+
+<sup>16</sup> Pour le calcul des tranches 2018, l'indexation se rapportant à la période fiscale 2018 est de 1% pour l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
 
 ###### Art. 11 …[^10]
 
