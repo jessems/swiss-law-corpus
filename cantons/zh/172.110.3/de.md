@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/172.110.3-095.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/172.110.3-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,17 +24,16 @@ verfügt:
 
 ## A. Gliederung
 
-###### § 1 Gliederung
+###### § 1[^4] Gliederung
 
 Die Finanzdirektion (FD) besteht aus der Direktionsvorsteherin oder dem Direktionsvorsteher und den ihr oder ihm unmittelbar beigeordneten Mitarbeitenden sowie den folgenden Verwaltungseinheiten:
 
 - a. Generalsekretariat (GS),
 - b. Finanzverwaltung (FV),
-- c. Amt für Tresorerie (AFT),
-- d. Steueramt (STA),
-- e. Personalamt (PA),
-- f. KITT-Geschäftsstelle (KITT-GS),
-- g. Kantonale Drucksachen- und Materialzentrale (KDMZ).
+- c. Steueramt (STA),
+- d. Personalamt (PA),
+- e. Amt für Informatik (AFI),
+- f. Kantonale Drucksachen- und Materialzentrale (KDMZ).
 
 ## B. Direktionsvorsteherin oder Direktionsvorsteher
 
@@ -117,7 +116,7 @@ Die Verwaltungseinheiten
 
 ###### § 9 Leitung – a. Verwaltungseinheiten im Allgemeinen
 
-<sup>1</sup> Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung für die Führung, Steuerung und Aufgabenerfüllung in ihrer oder seiner Verwaltungseinheit. Sie oder er erfüllt insbesondere die folgenden Aufgaben:
+Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung für die Führung, Steuerung und Aufgabenerfüllung in ihrer oder seiner Verwaltungseinheit. Sie oder er erfüllt insbesondere die folgenden Aufgaben:
 
 - a. Umsetzung der Legislaturziele des Regierungsrates und der Direktion in der Verwaltungseinheit,
 - b. Planung der Aufgaben und Steuerung der Aufgabenerfüllung der Verwaltungseinheit,
@@ -155,7 +154,7 @@ Die Verwaltungseinheiten
 - f. die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen,
 - g. die nach dem übergeordneten Recht, insbesondere nach der Gesetzgebung über die Information und den Datenschutz, erforderlichen Regelungen für die Verwaltungseinheit.
 
-<sup>2</sup> Das Organisationsreglement des Steueramtes beschränkt sich auf diejenigen Regelungen, die nicht bereits in der Verordnung über die Organisation des kantonalen Steueramtes vom 17. Dezember 2008[^4] enthalten sind.
+<sup>2</sup> Das Organisationsreglement des Steueramtes beschränkt sich auf diejenigen Regelungen, die nicht bereits in der Verordnung über die Organisation des kantonalen Steueramtes vom 17. Dezember 2008[^5] enthalten sind.
 
 <sup>3</sup> Die Leiterin oder der Leiter der Verwaltungseinheit übermittelt das Organisationsreglement und seine Änderungen spätestens vier Wochen vor ihrem Inkrafttreten der Generalsekretärin oder dem Generalsekretär zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers. Diese oder dieser kann jederzeit Änderungen verlangen.
 
@@ -179,7 +178,7 @@ Die Verwaltungseinheiten
 
 <sup>3</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Entscheidkompetenz für bestimmte Arten von Geschäften einer anderen Verwaltungseinheit, insbesondere dem Steueramt, übertragen. Entsprechende Regelungen werden im Internet veröffentlicht.
 
-###### § 13a[^5] c. Vertretung vor Rechtsmittelinstanzen
+###### § 13a[^6] c. Vertretung vor Rechtsmittelinstanzen
 
 <sup>1</sup> Hat die Direktionsvorsteherin oder der Direktionsvorsteher namens der Direktion entschieden, vertritt sie oder er diese auch vor den Rechtsmittelinstanzen. Sie oder er kann eine Verwaltungseinheit zur Vertretung ermächtigen.
 
@@ -195,7 +194,7 @@ Die Verwaltungseinheiten
 
 - a. neue oder gebundene einmalige Ausgaben bis Fr. 500 000,
 - b. neue oder gebundene wiederkehrende Ausgaben bis jährlich Fr. 100 000,
-- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^6] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
+- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^7] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
 
 <sup>3</sup> Diese Ausgabenkompetenzen gelten sinngemäss auch für:
 
@@ -206,7 +205,7 @@ Die Verwaltungseinheiten
 <sup>4</sup> Das Generalsekretariat entscheidet zudem über:
 
 - a. die Annahme gesetzlicher Erbschaften gemäss § 49 Abs. 1 FCV sowie anderer Erbschaften und Zuwendungen gemäss § 49 Abs. 3 FCV bis zu einem Nettowert von Fr. 500 000, soweit die Finanzdirektion zuständig ist,
-- b. [^7] die Anerkennung von (nicht versicherten) Staatshaftungsbegehren und den Abschluss von Vergleichen über solche bis Fr. 500 000 sowie die Ablehnung von Staatshaftungsbegehren.
+- b. [^8] die Anerkennung von (nicht versicherten) Staatshaftungsbegehren und den Abschluss von Vergleichen über solche bis Fr. 500 000 sowie die Ablehnung von Staatshaftungsbegehren.
 
 ###### § 15 b. Bewilligung
 
@@ -346,7 +345,8 @@ Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder f
 - b. Geschäfte, die eine politische Komponente beinhalten,
 - c. Geschäfte, die nicht eingeschätzt werden können (insbesondere hinsichtlich ihrer politischen oder fachlichen Bedeutung),
 - d. Interviews und grössere Publikationen,
-- e. Krisensituationen.
+- e. [^9] Personalgeschäfte,
+- f. Krisensituationen.
 
 ###### § 31 Medienanfragen und Öffentlichkeitsarbeiten
 
@@ -366,7 +366,7 @@ Die Kommunikation mit dem Kantonsrat, politischen Parteien, Interessenverbänden
 
 ###### § 34 Gesuche um Informationszugang
 
-<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^8] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
+<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^10] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
 
 <sup>2</sup> Betrifft ein Gesuch Belange der gesamten Direktion oder die Zuständigkeitsbereiche mehrerer Verwaltungseinheiten, wird es vom Generalsekretariat behandelt.
 
@@ -394,22 +394,22 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 
 | Bereich | Zuständigkeit |
 |---|---|
-| Zuständigkeitsbereiche der Direktion gemäss Anhang 1 VOG RR |  |
-| 1. Finanz- und Rechnungswesen | Finanzverwaltung (direktionsübergreifend und direktionsintern) |
+| Zuständigkeitsbereiche der Direktion gemäss Anhang 1 1. Finanz- und Rechnungswesen | VOG RR Finanzverwaltung (direktionsübergreifend und direktionsintern) |
 | Finanzcontrolling | Finanzverwaltung (direktionsübergreifend) Generalsekretariat (direktionsintern) |
-| 2. Vermögensverwaltung und Tresorerie | Amt für Tresorerie |
+| 2.<sup>[^4]</sup> Vermögensverwaltung und Tresorerie | Finanzverwaltung |
 | 3. Steuerwesen und Steuerverwaltung | Steueramt |
 | 4. Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen | Finanzverwaltung |
 | 5. Versicherungswesen und Staatshaftung | Generalsekretariat |
-| 6.<sup>[^5]</sup> Erbschaften und Zuwendungen Dritter | Generalsekretariat |
-| 7.<sup>[^7]</sup> Salzregal | Generalsekretariat |
+| 6.<sup>[^6]</sup> Erbschaften und Zuwendungen Dritter | Generalsekretariat |
+| 7.<sup>[^8]</sup> Salzregal | Generalsekretariat |
 | 8. Aufsicht über den Gebührenbezug der Notariate | Generalsekretariat |
 | 9. Lotteriefonds | Generalsekretariat |
 | 10. Zentrales Personalwesen | Personalamt |
 | 11. Personalvorsorge | Personalamt |
 | 12. Zentrale Beschaffung von Drucksachen und Material | Kantonale Drucksachen- und Materialzentrale |
-| 13. Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung – Rechnungswesen – Informatik | Personalamt Finanzverwaltung KITT-Geschäftsstelle (direktionsübergreifend) Generalsekretariat (direktionsintern [Führung]; Betrieb durch eine von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmte Verwaltungseinheit) |
-| Weitere Zuständigkeitsbereiche der Direktion<sup>[^7]</sup> |  |
+| 13.<sup>[^4]</sup> Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung | Personalamt |
+| – Rechnungswesen – Informatik | Finanzverwaltung Amt für Informatik |
+| Weitere Zuständigkeitsbereiche der Direktion<sup>[^8]</sup> |  |
 | Sicherstellung von Staatsbeiträgen und Erlass von Darlehen | Generalsekretariat |
 | Inseratewesen | Kommunikationsbeauftragte/r |
 | Rekurse und Aufsichtsbeschwerden | Generalsekretariat (oder andere Verwaltungseinheit gemäss besonderer Regelung der Direktionsvorsteherin oder des Direktionsvorstehers) |
@@ -417,8 +417,10 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 [^1]: OS 71, 44; Begründung siehe ABl 2015-12-24.
 [^2]: LS 172.1.
 [^3]: LS 172.11.
-[^4]: LS 631.51.
-[^5]: Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
-[^6]: LS 611.2.
-[^7]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
-[^8]: LS 170.4.
+[^4]: Fassung gemäss Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
+[^5]: LS 631.51.
+[^6]: Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^7]: LS 611.2.
+[^8]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^9]: Eingefügt durch Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
+[^10]: LS 170.4.
