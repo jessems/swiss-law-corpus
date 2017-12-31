@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Loi fédérale du 24 mars 2006 sur les allocations familiales et les aides financières aux organisations familiales (Loi sur les allocations familiales, LAFam)"
 short: "LAFam"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20130101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales
 836.2
 
 (Loi sur les allocations familiales, LAFam)
-du 24 mars 2006 (Etat le 1er janvier 2013)
+du 24 mars 2006 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 116, al. 2 et 4, de la Constitution1,
@@ -47,6 +47,15 @@ Définition et but des allocations familiales
 Les allocations familiales sont des prestations en espèces, uniques ou périodiques,
 destinées à compenser partiellement la charge financière représentée par un ou
 plusieurs enfants.
+Art. 3
+
+Genres d’allocations et compétences des cantons
+
+1 Les allocations familiales comprennent:
+
+a.
+
+l’allocation pour enfant; elle est octroyée dès et y compris le mois de la naissance de celui-ci, jusqu’à la fin du mois au cours duquel il atteint l’âge de
 
 RO 2008 131
 
@@ -70,18 +79,8 @@ RS 830.1
 
 Allocations familiales
 
-Art. 3
-
-Genres d’allocations et compétences des cantons
-
-1 Les allocations familiales comprennent:
-
-a.
-
-l’allocation pour enfant; elle est octroyée dès et y compris le mois de la naissance de celui-ci, jusqu’à la fin du mois au cours duquel il atteint l’âge de
 16 ans; si l’enfant est incapable d’exercer une activité lucrative (art. 7
 LPGA7), l’allocation est versée jusqu’à l’âge de 20 ans;
-
 b.
 
 l’allocation de formation professionnelle; elle est octroyée à partir du mois
@@ -102,7 +101,8 @@ pas des allocations familiales au sens de la présente loi.
 
 grossesse d’au moins 23 semaines. Le Conseil fédéral peut fixer d’autres conditions.
 L’allocation d’adoption est versée pour chaque enfant mineur placé en vue de son
-adoption. L’adoption de l’enfant du conjoint ne donne pas droit à l’allocation.
+adoption. L’adoption d’un enfant au sens de l’art. 264c du code civil8 ne donne pas
+droit à l’allocation.9
 Art. 4
 
 Enfants donnant droit aux allocations
@@ -112,7 +112,7 @@ Enfants donnant droit aux allocations
 a.
 
 les enfants avec lesquels l’ayant droit a un lien de filiation en vertu du code
-civil8;
+civil10;
 
 b.
 
@@ -132,19 +132,6 @@ de manière prépondérante.
 
 d’octroi des allocations. Le montant des allocations est établi en fonction du pouvoir
 d’achat du pays de résidence.
-
-7
-8
-
-2
-
-RS 830.1
-RS 210
-
-836.2
-
-Loi fédérale
-
 Art. 5
 
 Montant des allocations familiales
@@ -153,6 +140,23 @@ Montant des allocations familiales
 2 L’allocation de formation professionnelle s’élève à 250 francs par mois au mini-
 
 mum.
+7
+8
+9
+10
+
+2
+
+RS 830.1
+RS 210
+Nouvelle teneur de la phrase selon le ch. 4 de l’annexe à la LF du 17 juin 2016 (Droit de
+l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+RS 210
+
+L sur les allocations familiales
+
+836.2
+
 3 Le Conseil fédéral adapte les montants minimaux au renchérissement au même
 
 terme que les rentes de l’assurance-vieillesse et survivants (AVS), à condition que
@@ -191,9 +195,9 @@ d.
 à la personne à laquelle est applicable le régime d’allocations familiales du
 canton de domicile de l’enfant;
 
-e.9 à la personne dont le revenu soumis à l’AVS et provenant d’une activité
+e.11 à la personne dont le revenu soumis à l’AVS et provenant d’une activité
 lucrative dépendante est le plus élevé;
-f.10 à la personne dont le revenu soumis à l’AVS et provenant d’une activité
+f.12 à la personne dont le revenu soumis à l’AVS et provenant d’une activité
 lucrative indépendante est le plus élevé.
 2 Dans le cas où les allocations familiales du premier et du second ayants droit sont
 
@@ -206,8 +210,15 @@ Allocations familiales et contribution d’entretien
 
 L’ayant droit tenu, en vertu d’un jugement ou d’une convention, de verser une
 contribution d’entretien pour un ou plusieurs enfants doit, en sus de ladite contribution, verser les allocations familiales.
-9
-10
+Art. 9
+
+Versement à des tiers
+
+1 Si les allocations familiales ne sont pas utilisées en faveur de la personne à laquelle
+
+elles sont destinées, cette personne ou son représentant légal peut demander, en
+11
+12
 
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
@@ -220,14 +231,7 @@ Introduite par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv.
 
 Allocations familiales
 
-Art. 9
-
-Versement à des tiers
-
-1 Si les allocations familiales ne sont pas utilisées en faveur de la personne à laquelle
-
-elles sont destinées, cette personne ou son représentant légal peut demander, en
-dérogation à l’art. 20, al. 1, LPGA11, que les allocations familiales lui soient versées
+dérogation à l’art. 20, al. 1, LPGA13, que les allocations familiales lui soient versées
 directement, même si elle ne dépend pas de l’assistance publique ou privée.
 2 En dérogation à l’art. 20, al. 1, LPGA, l’allocation de formation professionnelle
 
@@ -242,7 +246,7 @@ Chapitre 3
 Section 1
 
 Régimes d’allocations familiales
-Personnes exerçant une activité lucrative non agricole12
+Personnes exerçant une activité lucrative non agricole14
 
 Art. 11
 
@@ -254,14 +258,14 @@ a.
 
 les employeurs tenus de payer des cotisations au titre de l’art. 12 de la loi
 fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants
-(LAVS)13;
+(LAVS)15;
 
 b.
 
 les salariés dont l’employeur n’est pas tenu de payer des cotisations selon
 l’art. 6 LAVS;
 
-c.14 les personnes exerçant une activité lucrative indépendante qui sont obligatoirement assurées à l’AVS à ce titre.
+c.16 les personnes exerçant une activité lucrative indépendante qui sont obligatoirement assurées à l’AVS à ce titre.
 2 Ont qualité de salariés ceux qui sont considérés comme tels par la législation
 
 fédérale sur l’assurance-vieillesse et survivants.
@@ -273,13 +277,17 @@ Régime d’allocations familiales applicable
 
 compensation pour allocations familiales dans le canton dont le régime d’allocations
 familiales leur est applicable. Les personnes exerçant une activité lucrative indépendante sont soumises comme les employeurs aux règles concernant l’affiliation aux
-caisses visées à l’art. 17, al. 2, let. b.15
+caisses visées à l’art. 17, al. 2, let. b.17
+2 Les employeurs et les personnes exerçant une activité lucrative indépendante sont
 
-11
-12
+assujettis au régime d’allocations familiales du canton dans lequel l’entreprise a un
+siège, ou à défaut d’un tel siège, de leur canton de domicile. Les succursales des
+
 13
 14
 15
+16
+17
 
 4
 
@@ -292,16 +300,12 @@ Introduite par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv.
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
 
+L sur les allocations familiales
+
 836.2
 
-Loi fédérale
-
-2 Les employeurs et les personnes exerçant une activité lucrative indépendante sont
-
-assujettis au régime d’allocations familiales du canton dans lequel l’entreprise a un
-siège, ou à défaut d’un tel siège, de leur canton de domicile. Les succursales des
 employeurs sont assujetties au régime d’allocations familiales du canton où elles
-sont établies. Les cantons peuvent convenir de dispositions divergentes.16
+sont établies. Les cantons peuvent convenir de dispositions divergentes.18
 3 Les salariés dont l’employeur n’est pas tenu de payer des cotisations sont assujettis
 
 au régime d’allocations familiales du canton dans lequel ils sont affiliés à l’AVS.
@@ -311,7 +315,7 @@ Droit aux allocations familiales
 
 1 Les salariés au service d’un employeur assujetti qui sont obligatoirement assurés à
 
-l’AVS à ce titre ont droit aux allocations familiales.17 Les prestations sont réglées
+l’AVS à ce titre ont droit aux allocations familiales.19 Les prestations sont réglées
 par le régime d’allocations familiales du canton visé à l’art. 12, al. 2. Le droit naît et
 expire avec le droit au salaire. Le Conseil fédéral règle le droit aux allocations
 familiales après l’expiration du droit au salaire.
@@ -322,7 +326,7 @@ Le Conseil fédéral règle le droit aux allocations familiales après l’expir
 au salaire.
 2bis Les personnes exerçant une activité lucrative indépendante qui sont obligatoirement assurées à l’AVS à ce titre ont droit aux allocations familiales. Les prestations
 sont réglées par le régime d’allocations familiales du canton visé à l’art. 12, al. 2. Le
-Conseil fédéral règle les modalités de naissance et d’expiration du droit aux allocations.18
+Conseil fédéral règle les modalités de naissance et d’expiration du droit aux allocations.20
 3 Seules des allocations entières sont versées. A droit aux allocations la personne qui
 
 paye des cotisations AVS sur un revenu annuel provenant d’une activité lucrative et
@@ -335,14 +339,19 @@ a.
 le droit aux allocations et la coordination avec les prestations versées en cas
 d’incapacité de travail et d’empêchement de travailler;
 
-b.19 la procédure et la compétence des caisses de compensation pour allocations
+b.21 la procédure et la compétence des caisses de compensation pour allocations
 familiales concernant les personnes qui ont plusieurs employeurs ou qui
 exercent à la fois une activité salariée et une activité indépendante.
+Art. 14
 
-16
-17
+Caisses de compensation pour allocations familiales admises
+
+Les organes d’exécution sont:
+
 18
 19
+20
+21
 
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
@@ -359,11 +368,6 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 
 Allocations familiales
 
-Art. 14
-
-Caisses de compensation pour allocations familiales admises
-
-Les organes d’exécution sont:
 a.
 
 les caisses de compensation pour allocations familiales professionnelles et
@@ -375,7 +379,8 @@ les caisses cantonales de compensation pour allocations familiales;
 
 c.
 
-les caisses de compensation pour allocations familiales gérées par des caisses de compensation AVS.
+les caisses de compensation pour allocations familiales gérées par des
+caisses de compensation AVS.
 
 Art. 15
 
@@ -417,21 +422,24 @@ l’AVS.
 
 tions familiales, le même taux de cotisation est appliqué aux revenus soumis à
 cotisations dans l’AVS des salariés et à ceux des personnes exerçant une activité
-lucrative indépendante.20
+lucrative indépendante.22
 4 Les cotisations des personnes exerçant une activité lucrative indépendante ne sont
 
 prélevées que sur la part de revenu qui équivaut au montant maximal du gain assuré
-dans l’assurance-accidents obligatoire.21
+dans l’assurance-accidents obligatoire.23
 Art. 17
 
 Compétences des cantons
 
-1 Les cantons créent une caisse cantonale de compensation pour allocations familia-
+1 Les cantons créent une caisse cantonale de compensation pour allocations fami-
 
-les et en transfèrent la gestion à la caisse cantonale de compensation AVS.
+liales et en transfèrent la gestion à la caisse cantonale de compensation AVS.
+2 Les caisses de compensation pour allocations familiales sont soumises à la surveil-
 
-20
-21
+lance des cantons. Sous réserve et en complément de la présente loi, en tenant
+
+22
+23
 
 6
 
@@ -440,13 +448,12 @@ Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013
 (RO 2011 3973 4949; FF 2009 5389 5407).
 
+L sur les allocations familiales
+
 836.2
 
-Loi fédérale
-
-2 Les caisses de compensation pour allocations familiales sont soumises à la surveillance des cantons. Sous réserve et en complément de la présente loi, en tenant compte également des structures organisationnelles et de la procédure régissant l’AVS, les
-cantons édictent les dispositions nécessaires. Ils règlent en particulier:
-
+compte également des structures organisationnelles et de la procédure régissant
+l’AVS, les cantons édictent les dispositions nécessaires. Ils règlent en particulier:
 a.
 
 la création obligatoire d’une caisse cantonale de compensation;
@@ -504,7 +511,7 @@ Personnes exerçant une activité lucrative agricole
 
 Art. 18
 Les travailleurs agricoles et les agriculteurs indépendants ont droit aux allocations
-familiales aux conditions fixées dans la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture22.
+familiales aux conditions fixées dans la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture24.
 
 Section 3
 
@@ -516,11 +523,13 @@ Droit aux allocations familiales
 
 1 Les personnes obligatoirement assurées à l’AVS en tant que personnes sans acti-
 
-vité lucrative sont considérées comme sans activité lucrative.23 Elles ont droit aux
+vité lucrative sont considérées comme sans activité lucrative.25 Elles ont droit aux
 allocations familiales prévues aux art. 3 et 5. L’art. 7, al. 2, n’est pas applicable.
 Elles relèvent du canton dans lequel elles sont domiciliées.
-22
-23
+1bis Les personnes qui sont obligatoirement assurées à l’AVS en tant que salariés ou
+en tant que personnes exerçant une activité lucrative indépendante et qui n’atteignent
+24
+25
 
 RS 836.1
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
@@ -532,10 +541,8 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 
 Allocations familiales
 
-1bis Les personnes qui sont obligatoirement assurées à l’AVS en tant que salariés ou
-en tant que personnes exerçant une activité lucrative indépendante et qui n’atteignent
 pas le revenu minimal visé à l’art. 13, al. 3, sont également considérées comme sans
-activité lucrative.24
+activité lucrative.26
 2 Le droit aux allocations familiales n’est accordé que si le revenu imposable est égal
 
 ou inférieur à une fois et demie le montant d’une rente de vieillesse complète maximale de l’AVS et qu’aucune prestation complémentaire de l’AVS/AI n’est perçue.
@@ -549,14 +556,14 @@ cées par les cantons.
 2 Les cantons peuvent prévoir que ces personnes paient une contribution fixée en
 
 pour cent des cotisations dues à l’AVS, si celles-ci dépassent le minimum prévu par
-l’art. 10 LAVS25.
+l’art. 10 LAVS27.
 Art. 21
 
 Compétences des cantons
 
 Sous réserve et en complément de la présente loi, les cantons édictent les dispositions nécessaires sur l’octroi des allocations, l’organisation du régime et son financement.
 
-Chapitre 3a26
+Chapitre 3a28
 Art. 21a
 
 Registre des allocations familiales
@@ -589,10 +596,13 @@ Accès aux données
 1 Le Conseil fédéral détermine les services qui ont accès en ligne au registre des
 
 allocations familiales.
+2 Le fait que des allocations familiales sont octroyées et le nom du service qui les
 
-24
-25
+verse sont des données accessibles au public. Les demandes d’informations doivent
+
 26
+27
+28
 
 8
 
@@ -602,13 +612,10 @@ RS 831.10
 Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010
 (RO 2010 4491; FF 2009 5491).
 
+L sur les allocations familiales
+
 836.2
 
-Loi fédérale
-
-2 Le fait que des allocations familiales sont octroyées et le nom du service qui les
-
-verse sont des données accessibles au public. Les demandes d’informations doivent
 mentionner le numéro AVS et la date de naissance de l’enfant. Le Conseil fédéral
 peut toutefois, pour le bien de l’enfant, interdire l’accès à ces données.
 Art. 21c
@@ -624,13 +631,13 @@ les caisses de compensation pour allocations familiales au sens de l’art. 14;
 b.
 
 les caisses de chômage au sens des art. 77 et 78 de la loi fédérale du 25 juin
-1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité27;
+1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité29;
 
 c.
 
 les caisses de compensation AVS, pour l’exécution des tâches qui leur
-incombent en vertu de l’art. 13 de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture28 et de l’art. 60, al. 1, de la loi fédérale
-du 19 juin 1959 sur l’assurance-invalidité29;
+incombent en vertu de l’art. 13 de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture30 et de l’art. 60, al. 1, de la loi fédérale
+du 19 juin 1959 sur l’assurance-invalidité31;
 
 d.
 
@@ -647,11 +654,6 @@ Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution en collaboration avec les
 services mentionnés à l’art. 21c. Il règle en particulier:
-
-27
-28
-29
-
 a.
 
 les données à saisir et leur traitement;
@@ -669,16 +671,6 @@ d.
 
 la durée de conservation des données.
 
-RS 837.0
-RS 836.1
-RS 831.20
-
-9
-
-836.2
-
-Allocations familiales
-
 Chapitre 4
 
 Contentieux et dispositions pénales
@@ -687,14 +679,31 @@ Art. 22
 
 Particularités du contentieux
 
-En dérogation à l’art. 58, al. 1 et 2, LPGA30, les décisions prises par les caisses de
+En dérogation à l’art. 58, al. 1 et 2, LPGA32, les décisions prises par les caisses de
 compensation pour allocations familiales peuvent faire l’objet d’un recours devant le
+
+29
+30
+31
+32
+
+RS 837.0
+RS 836.1
+RS 831.20
+RS 830.1
+
+9
+
+836.2
+
+Allocations familiales
+
 tribunal des assurances du canton dont le régime d’allocations familiales est appliqué.
 Art. 23
 
 Dispositions pénales
 
-Les art. 87 à 91 LAVS31 s’appliquent aux personnes qui enfreignent les dispositions
+Les art. 87 à 91 LAVS33 s’appliquent aux personnes qui enfreignent les dispositions
 de la loi de l’une des manières qualifiées dans ces articles.
 
 Chapitre 5
@@ -705,29 +714,36 @@ Art. 24
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/7132 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/7134 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente
-loi:33
-a.34 l’accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre
-part, la Communauté européenne et ses Etats membres sur la libre circulation des personnes (accord sur la libre circulation des personnes)35 dans la
-version des protocoles du 26 octobre 200436 et du 27 mai 200837 relatifs à
+loi:35
+a.36 l’accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre
+part, la Communauté européenne et ses Etats membres sur la libre circulation des personnes (accord sur la libre circulation des personnes)37 dans la
+version des protocoles du 26 octobre 200438 et du 27 mai 200839 relatifs à
 l’extension de l’accord sur la libre circulation des personnes aux
 
-30
-31
-32
+nouveaux Etats membres de la CE, son annexe II et les règlements
+nos 1408/71 et 574/7240 dans leur version adaptée;
+b.
 
 33
-
 34
 
 35
+
 36
+
 37
+38
+39
+40
+
+41
 
 10
 
-RS 830.1
+la convention du 4 janvier 1960 instituant l’Association européenne de libreéchange41 dans la version de l’accord du 21 juin 2001 amendant la conven-
+
 RS 831.10
 R (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de
 sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de
@@ -743,18 +759,18 @@ de l’Ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueu
 RS 0.142.112.681
 RO 2006 995
 RS 0.142.112.681.1
+R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du
+R (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
+l’intérieur de la Communauté; dans la dernière version en vigueur selon l’Ac. sur la libre
+circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
+RS 0.632.31
+
+L sur les allocations familiales
 
 836.2
 
-Loi fédérale
-
-nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/7238 dans leur version adaptée;
-b.
-
-la convention du 4 janvier 1960 instituant l’Association européenne de libreéchange39 dans la version de l’accord du 21 juin 2001 amendant la convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
+tion, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
-
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
@@ -768,10 +784,11 @@ Art. 25
 
 Application de la législation sur l’AVS
 
-Sont applicables les dispositions de la législation sur l’AVS, y compris les dérogations à la LPGA40, concernant:
+Sont applicables par analogie les dispositions de la législation sur l’AVS, y compris
+les dérogations à la LPGA42, concernant:43
 a.
 
-le traitement de données personnelles (art. 49a LAVS41);
+le traitement de données personnelles (art. 49a LAVS44);
 
 b.
 
@@ -789,8 +806,10 @@ e.
 
 le taux des intérêts moratoires et des intérêts rémunératoires;
 
-f. 42 le numéro AVS (art. 50c LAVS);
-g.43 l’utilisation systématique du numéro AVS (art. 50d LAVS).
+ebis.45 la réduction et la remise des cotisations (art. 11 LAVS);
+eter.46 la perception des cotisations (art. 14 à 16 LAVS);
+f. 47 le numéro AVS (art. 50c LAVS);
+g.48 l’utilisation systématique du numéro AVS (art. 50d LAVS).
 Art. 26
 
 Dispositions cantonales
@@ -802,23 +821,25 @@ l’art. 17.
 2 Lorsqu’il ne peut pas édicter à temps les dispositions définitives, le gouvernement
 
 cantonal peut arrêter une réglementation provisoire.
+3 Les dispositions d’exécution cantonales doivent être portées à la connaissance des
 
-38
-
-39
-40
-41
+autorités fédérales.
 42
 43
+44
+45
+46
+47
+48
 
-R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du
-R (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs
-salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté; dans la dernière version en vigueur selon l’Ac. sur la libre
-circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
-RS 0.632.31
 RS 830.1
+Nouvelle teneur selon le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 5521; FF 2016 141).
 RS 831.10
+Introduite par le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5521; FF 2016 141).
+Introduite par le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5521; FF 2016 141).
 Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010
 (RO 2010 4491; FF 2009 5491).
 Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010
@@ -827,13 +848,9 @@ Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2
 11
 
 836.2
+Art. 27
 
 Allocations familiales
-
-3 Les dispositions d’exécution cantonales doivent être portées à la connaissance des
-
-autorités fédérales.
-Art. 27
 
 Dispositions d’exécution
 
@@ -842,7 +859,7 @@ Dispositions d’exécution
 nécessaires pour garantir une application uniforme.
 2 Pour assumer le rôle d’autorité de surveillance qui lui est conféré par l’art. 76
 
-LPGA44, il peut charger l’Office fédéral des assurances sociales de donner des
+LPGA49, il peut charger l’Office fédéral des assurances sociales de donner des
 directives aux services chargés de l’exécution de la présente loi et d’établir des
 statistiques harmonisées.
 Art. 28
@@ -850,7 +867,7 @@ Art. 28
 Modification du droit en vigueur
 
 Les modifications du droit en vigueur figurent en annexe.
-Art. 28a45
+Art. 28a50
 
 Dispositions transitoires de la modification du 18 juin 2010
 
@@ -861,7 +878,7 @@ modification.
 2 Le Conseil fédéral règle les modalités de la livraison initiale des données à la
 
 Centrale de compensation.
-Art. 28b46
+Art. 28b51
 
 Disposition transitoire relative à la modification du 18 mars 2011
 
@@ -877,12 +894,13 @@ Référendum et entrée en vigueur
 
 deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
 premier jour du quatrième mois qui suit son acceptation par le peuple.
-Date de l’entrée en vigueur47: 1er janvier 2009
+Date de l’entrée en vigueur52: 1er janvier 2009
 Art. 17 et 26, al. 3: 1er mars 2007
-44
-45
-46
-47
+
+49
+50
+51
+52
 
 12
 
@@ -893,16 +911,16 @@ Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er sept. 
 (RO 2011 3973; FF 2009 5389 5407).
 ACF du 31 oct. 2007
 
-Loi fédérale
+L sur les allocations familiales
 
 836.2
 Annexe
 (art. 28)
 
 Modification du droit en vigueur
-...48
+...53
 
-48
+53
 
 Les mod. peuvent être consultées au RO 2008 131.
 
