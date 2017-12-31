@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1511/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die kantonalen Schulen
 
-Vom 27. September 1990 (Stand 1. August 2016)
+Vom 27. September 1990 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -108,7 +108,7 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 <sup>1</sup> Schüler, deren Eltern im Kanton Zug wohnen, zahlen kein Schulgeld.
 
-<sup>2</sup> Für die übrigen Schüler legt der Regierungsrat das Schulgeld fest. Die Direktion für Bildung und Kultur kann die Schulgeldbeiträge für ausserkantonale Schülerinnen und Schüler in besonderen Fällen reduzieren oder darauf verzichten. \*
+<sup>2</sup> Für die übrigen Schüler legt der Regierungsrat das Schulgeld fest.[^3] \*
 
 <sup>3</sup> Er bestimmt auch jene Leistungen und Aufwendungen der Schulen, für die Elternbeiträge erhoben werden können.
 
@@ -136,7 +136,7 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 <sup>3</sup> Als schwerste Massnahme kann die Schulleitung einen Schüler von der Schule weisen. Sofern er noch schulpflichtig ist, entscheidet die Schulkommission über den Ausschluss. Der Rektor der Wohnsitzgemeinde hat dafür besorgt zu sein, dass er an einer anderen Schule unterrichtet wird. \*
 
-###### § 13 \* Rechte und Pflichten der Eltern unmündiger Schüler[^3]
+###### § 13 \* Rechte und Pflichten der Eltern unmündiger Schüler[^4]
 
 <sup>1</sup> Die Eltern haben Anspruch darauf,
 
@@ -182,11 +182,11 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 ## 2.1. Gymnasien
 
-###### § 17 \* Aufgabe[^4]
+###### § 17 \* Aufgabe[^5]
 
 <sup>1</sup> Die Gymnasien vermitteln eine grundlegende Allgemeinbildung. Ihr Ziel ist die Hochschulreife. \*
 
-<sup>2</sup> Der Unterricht schliesst mit der schweizerisch anerkannten Maturität gemäss Reglement über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)[^5] ab.
+<sup>2</sup> Der Unterricht schliesst mit der schweizerisch anerkannten Maturität gemäss Reglement über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)[^6] ab.
 
 ###### § 18 Organisation
 
@@ -200,7 +200,7 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 ## 2.2. Wirtschaftsmittelschule
 
-###### § 20 \* Aufgabe[^6]
+###### § 20 \* Aufgabe[^7]
 
 <sup>1</sup> Die Wirtschaftsmittelschule vermittelt Kenntnisse des kaufmännischen Berufs und eine breite Allgemeinbildung.
 
@@ -226,7 +226,7 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 ###### § 25 \* Aufgabe
 
-<sup>1</sup> Die Fachmittelschule ist im Sinne des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 12. Juni 2003[^7] zu führen.
+<sup>1</sup> Die Fachmittelschule ist im Sinne des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 12. Juni 2003[^8] zu führen.
 
 <sup>2</sup> Sie bereitet auf die nachfolgenden Berufsausbildungen vor.
 
@@ -252,7 +252,7 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 ###### § 31 Strafbestimmungen
 
-<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird gemäss Übertretungsstrafgesetz[^8] bestraft: \*
+<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird gemäss Übertretungsstrafgesetz[^9] bestraft: \*
 
 - a) wer ein Kind an der Erfüllung der Schulpflicht oder ausserhalb der Schulpflicht am regelmässigen Schulbesuch hindert;
 - b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
@@ -262,7 +262,7 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 ###### § 32 Aufgehobener Erlass
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz über die Kantonsschule vom 11. März 1974[^9] aufgehoben.
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz über die Kantonsschule vom 11. März 1974[^10] aufgehoben.
 
 ###### § 33 Inkrafttreten
 
@@ -332,6 +332,7 @@ GS 23, 727
 | 02.04.2015 | 01.08.2016 | § 18 Abs. 2 | aufgehoben | GS 2015/065 |
 | 02.04.2015 | 01.08.2016 | § 20 Abs. 3 | geändert | GS 2015/065 |
 | 02.04.2015 | 01.08.2016 | § 21 Abs. 2 | geändert | GS 2015/065 |
+| 28.11.2017 | 01.01.2018 | § 9 Abs. 2 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -357,6 +358,7 @@ GS 23, 727
 | § 7 Abs. 3 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 8 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
 | § 9 Abs. 2 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 9 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 10 Abs. 3 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 10 Abs. 4 | 03.05.2007 | 01.08.2007 | eingefügt | GS 29, 269 |
 | § 12 Abs. 3 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
@@ -398,10 +400,11 @@ GS 23, 727
 
 [^1]: BGS 111.1
 [^2]: BGS 412.11
-[^3]: Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
+[^3]: Delegation an die Direktion für Bildung und Kultur für Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale Schülerinnen und Schüler in besonderen Fällen (§ 5 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 [^4]: Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
-[^5]: BGS 411.3
-[^6]: Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
-[^7]: BGS 414.22
-[^8]: BGS 312.1
-[^9]: GS 20, 411
+[^5]: Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
+[^6]: BGS 411.3
+[^7]: Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
+[^8]: BGS 414.22
+[^9]: BGS 312.1
+[^10]: GS 20, 411
