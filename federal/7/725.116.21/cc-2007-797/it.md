@@ -5,37 +5,75 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin)"
 short: "OUMin"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 725.116.21
 Ordinanza
-concernente l’utilizzazione dell’imposta sugli oli minerali
-a destinazione vincolata nel traffico stradale1
-(OUMin)
-del 7 novembre 2007 (Stato 1° gennaio 2016)
+concernente l’utilizzazione dell’imposta sugli oli minerali a
+destinazione vincolata e di altri mezzi a destinazione
+vincolata per il traffico stradale
+(OUMin)1
+del 7 novembre 2007 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 48, 49a capoverso 3, 60 e 62a capoverso 3 della legge federale
 dell’8 marzo 19602 sulle strade nazionali (LSN);
-visti gli articoli 12 capoverso 1, 13 capoverso 3, 17b capoverso 2 e 38 della legge
-federale del 22 marzo 19853 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (LUMin);
-nonché gli articoli 8 capoverso 2 e 16 della legge del 6 ottobre 20064 sul fondo
-infrastrutturale (LFIT),
+visti gli articoli 12 capoverso 1, 13 capoverso 3, 14 capoverso 2, 17b capoverso 2 e
+38 della legge federale del 22 marzo 19853 concernente l’utilizzazione dell’imposta
+sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata
+per il traffico stradale e aereo (LUMin),4
 ordina:
 
 Capitolo 1: Oggetto
 Art. 1
 1 La presente ordinanza disciplina l’utilizzazione dell’imposta sugli oli minerali a
 
-destinazione vincolata per il finanziamento delle strade nazionali, i contributi ai costi
-delle strade principali, i contributi ai provvedimenti per il miglioramento delle infrastrutture del traffico urbano e d’agglomerato e i contributi non vincolati ad opere,
-nonché la vigilanza delle finanze nell’ambito delle strade nazionali.
+destinazione vincolata e degli altri mezzi a destinazione vincolata per il traffico
+stradale per:
+a.
+
+il finanziamento delle strade nazionali;
+
+b.
+
+i contributi ai costi delle strade principali;
+
+c.
+
+i contributi ai provvedimenti intesi a migliorare l’infrastruttura di trasporto
+nelle città e negli agglomerati;
+
+d.
+
+i contributi non vincolati a opere.5
+
 2 Gli altri contributi vincolati ad opere e i contributi alla ricerca nel settore stradale
 
 non sono disciplinati nella presente ordinanza.
+
+RU 2007 5987
+1
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+2
+RS 725.11
+3
+RS 725.116.2
+4
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+5
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+
+1
+
+725.116.21
+
+Strade e altre vie di trasporto e comunicazione
 
 Capitolo 2: Strade nazionali
 Sezione 1: Costruzione e sistemazione
@@ -44,29 +82,12 @@ Art. 2
 Definizione dei costi di costruzione e sistemazione
 
 Nel progetto esecutivo sono definite le spese computabili, globalmente o parzialmente, come costi di costruzione e sistemazione.
-RU 2007 5987
-1
-Nuovo testo giusta l’art. 12 dell’O del 29 giu. 2011 concernente l’utilizzazione
-dell’imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico
-aereo, in vigore dal 1° ago. 2011 (RU 2011 3473).
-2
-RS 725.11
-3
-RS 725.116.2
-4
-RS 725.13
-
-1
-
-725.116.21
-Art. 35
-
-Strade e altre vie di trasporto e comunicazione
+Art. 36
 
 Interessi della protezione della natura e del paesaggio
 
 Sono computabili come costi di costruzione e sistemazione le spese per l’adempimento dei compiti di tutela degli interessi di cui all’articolo 3 capoverso 1 della
-legge federale del 1° luglio 19666 sulla protezione della natura e del paesaggio.
+legge federale del 1° luglio 19667 sulla protezione della natura e del paesaggio.
 Art. 4
 
 Ripartizione dei costi di adattamento alle opere militari
@@ -97,6 +118,65 @@ trae vantaggio da questo trasferimento.
 3 I costi delle installazioni stradali nuove o complementari necessarie a causa di un
 
 dispositivo di difesa sono a carico dei crediti militari.
+Art. 4a8
+
+Impianti nell’interesse dei Cantoni o di terzi
+
+1 Nel caso di impianti ai sensi dell’articolo 6 LSN che sono costruiti su domanda dei
+
+Cantoni o di terzi e che rispondono prevalentemente a interessi cantonali, regionali o
+locali (art. 8 cpv. 3 LUMin), l’Ufficio federale delle strade (USTRA) ha la competenza in particolare di valutare e realizzare i progetti nonché di determinare la data
+dell’attuazione. A tale riguardo tiene conto, oltre che degli interessi cantonali, regionali o locali, in particolare:
+a.
+6
+7
+8
+
+2
+
+dell’utilità dell’impianto per le strade nazionali;
+Nuovo testo giusta il n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012
+(RU 2012 4605).
+RS 451
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
+725.116.21
+
+b.
+
+di eventuali interessi pubblici o privati in contrasto con la finalità dell’impianto;
+
+c.
+
+della successiva pianificazione delle attività di costruzione, sistemazione,
+esercizio e manutenzione delle strade nazionali.
+
+2 I costi supplementari a carico della Confederazione per la manutenzione edile e
+
+corrente dell’impianto sono capitalizzati. Da tali costi vengono detratti gli investimenti che la Confederazione può evitare grazie all’impianto, se gli investimenti
+presentano similitudini dal profilo funzionale, temporale e spaziale. Il tasso di capitalizzazione corrisponde alla media aritmetica della rendita delle obbligazioni decennali della Confederazione degli ultimi cinque anni. Il valore attuale dei costi
+supplementari annui è calcolato di regola su 25 anni.
+3 A impianto completato, i Cantoni o i soggetti terzi corrispondono alla Confedera-
+
+zione i costi supplementari mediante un versamento unico. L’USTRA può autorizzare pagamenti rateali.
+4 In presenza di più partecipanti, i costi sono ripartiti in proporzione all’utilità che
+
+essi ne traggono.
+5 Un’eventuale partecipazione della Confederazione ai costi computabili dipende:
+
+a.
+
+per le fasi di potenziamento di cui all’articolo 5 capoverso 1 lettera a numero 2 della legge federale del 30 settembre 20169 concernente il Fondo per le
+strade nazionali e il traffico d’agglomerato, dall’utilità aggiuntiva
+dell’impianto rispetto alla variante di base della Confederazione;
+
+b.
+
+negli altri casi, dall’utilità dell’impianto per le strade nazionali.
+
 Art. 5
 
 Aliquote di partecipazione
@@ -117,19 +197,15 @@ Versamento
 delle strade nazionali approvata proporzionalmente al progredire dei lavori di
 costruzione e per l’acquisto di terreno al trapasso di proprietà.
 
-5
-6
+9
 
-2
+RS 725.13
 
-Nuovo testo giusta il n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012
-(RU 2012 4605).
-RS 451
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+3
 
 725.116.21
+
+Strade e altre vie di trasporto e comunicazione
 
 2 L’istanza cantonale competente redige le istruzioni e attribuisce direttamente al
 
@@ -143,8 +219,7 @@ Art. 8
 a.
 
 le parti costitutive delle strade nazionali conformemente all’articolo 2
-dell’ordinanza del 7 novembre 20077 sulle strade nazionali (OSN), eccettuati
-gli impianti accessori;
+dell’ordinanza del 7 novembre 200710 sulle strade nazionali (OSN), eccettuati gli impianti accessori;
 
 b.
 
@@ -153,9 +228,9 @@ loro rapporti di proprietà, come adattamenti territoriali, scarpate, attraversa
 per lavori di manutenzione, ruscelli, evacuazione delle acque, adattamenti di
 torrenti e fiumi.
 
-2 L’Ufficio federale delle strade (USTRA) stabilisce caso per caso quali costi sono
+2 L’USTRA stabilisce caso per caso quali costi sono computabili come costi di
 
-computabili come costi di manutenzione.
+manutenzione.11
 3 Per gli impianti utilizzati insieme a terzi, l’USTRA stabilisce il contributo della
 
 Confederazione ai costi commisurato all’interesse delle strade nazionali.
@@ -172,29 +247,32 @@ progettazione
 1 Rientrano nei costi di manutenzione corrente e per interventi di manutenzione edile
 
 esenti da progettazione le spese per:
-
-7
-8
-
 a.
 
-le parti costitutive delle strade nazionali giusta l’articolo 2 OSN8, eccettuati
+10
+11
+12
+
+4
+
+le parti costitutive delle strade nazionali giusta l’articolo 2 OSN12, eccettuati
 la carreggiata di una via di comunicazione di sotto o soprapassaggio, gli impianti accessori, i mezzi di gestione della polizia delle centrali dei controlli
 del traffico pesante, nonché le installazioni per gli altri controlli del traffico;
 
+RS 725.111
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+RS 725.111
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
 b.
-
-gli altri impianti che servono alle strade nazionali, indipendentemente dai
-loro rapporti di proprietà giusta l’articolo 8 capoverso 1 lettera b della presente ordinanza.
-
-RS 725.111
-RS 725.111
-
-3
 
 725.116.21
 
-Strade e altre vie di trasporto e comunicazione
+gli altri impianti che servono alle strade nazionali, indipendentemente dai
+loro rapporti di proprietà giusta l’articolo 8 capoverso 1 lettera b della presente ordinanza.
 
 2 Nelle convenzioni sulle prestazioni relative alla manutenzione corrente e agli
 interventi di manutenzione edile esenti da progettazione tra la Confederazione e i
@@ -210,9 +288,8 @@ Costi di determinazione delle immissioni
 
 1 I costi di determinazione delle immissioni secondo l’articolo 27 dell’ordinanza del
 
-16 dicembre 19859 contro l’inquinamento atmosferico sono indennizzati in funzione
-della quota di inquinamento atmosferico da imputare al traffico stradale sulle strade
-nazionali.
+16 dicembre 198513 contro l’inquinamento atmosferico sono indennizzati in funzione della quota di inquinamento atmosferico da imputare al traffico stradale sulle
+strade nazionali.
 2 L’USTRA può stipulare convenzioni sulle prestazioni con i Cantoni. In tali con-
 
 venzioni possono essere fissati importi forfetari per le misurazioni concordate.
@@ -238,6 +315,16 @@ tenzione edile esenti da progettazione è disciplinato nella convenzione sulle p
 danni o nella convenzione sulle prestazioni non è stato disposto altrimenti, i contributi vengono pagati ogni volta a metà anno in base alle istruzioni di pagamento
 emanate dai Cantoni.
 
+13
+
+RS 814.318.142.1
+
+5
+
+725.116.21
+
+Strade e altre vie di trasporto e comunicazione
+
 Sezione 4: Vigilanza finanziaria
 Art. 13
 
@@ -248,18 +335,6 @@ Controllo delle finanze da parte dei Cantoni
 ni devono sottoporre a un organo di controllo finanziario le attività riguardanti le
 strade nazionali per quanto siano cofinanziate dalla Confederazione, in particolare
 l’acquisto del terreno, l’appalto e l’esecuzione dei lavori di costruzione.
-
-9
-
-4
-
-RS 814.318.142.1
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
-
-725.116.21
-
 2 L’organo cantonale di controllo finanziario vigila in particolare affinché tutti gli
 
 organi esecutivi rispettino l’obbligo di impiegare economicamente i mezzi messi a
@@ -305,33 +380,57 @@ Art. 17
 Calcolo dei contributi
 
 1 Le quote percentuali dei Cantoni al credito annuo sono fissate nell’allegato 2.
-2 Esse sono calcolate in base alla ponderazione della lunghezza della strada, nella
 
-quale il fattore volume di traffico è valutato, in funzione della quantità di traffico,
-fino a un livello otto, mentre il fattore altitudine e carattere di strada di montagna è
-valutato, in funzione della topografia, fino a un livello sei. Il fattore altitudine e
-carattere di strada di montagna ha un peso pari a quattro volte il fattore volume di
-traffico (art. 14 cpv. 3 LFIT).
+6
 
-5
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 725.116.21
 
-Strade e altre vie di trasporto e comunicazione
+2 Esse sono calcolate in base alla lunghezza ponderata della strada, nella quale il
 
+criterio volume di traffico è valutato, in funzione della quantità di traffico, fino a un
+livello otto, mentre il criterio altitudine e carattere di strada di montagna è valutato,
+in funzione della topografia, fino a un livello sei.14
 3 Se singoli fattori subiscono modifiche di limitata entità, il DATEC può adeguare
 
 l’allegato 2.
-Art. 18
+Art. 1815
 
 Strade principali nelle regioni di montagna e nelle regioni periferiche
 
 I Cantoni con strade principali nelle regioni di montagna e nelle regioni periferiche
-che ricevono contributi forfetari conformemente all’articolo 8 LFIT sono designati
+che ricevono contributi forfetari conformemente all’articolo 14 LUMin sono indicati
 nell’allegato 3.
 
-Capitolo 4:
-Contributi per infrastrutture di trasporto nelle città e negli agglomerati
+Capitolo 4: Infrastrutture di trasporto nelle città e negli agglomerati16
+Art. 18a17
+
+Programma traffico d’agglomerato
+
+1 Le infrastrutture che rendono più efficiente e durevole il sistema globale dei tra-
+
+sporti nelle città e negli agglomerati (art. 17a LUMin) sono sostenute nel quadro di
+un programma di sviluppo (programma traffico d’agglomerato).
+2 La prova che le condizioni di cui all’articolo 17c LUMin sono adempiute deve
+
+essere fornita mediante un programma d’agglomerato.
+3 Il DATEC stabilisce i requisiti dei programmi d’agglomerato e disciplina in parti-
+
+colare:
+a.
+
+la procedura per la presentazione dei programmi;
+
+b.
+
+i criteri per l’esame dei programmi;
+
+c.
+
+i diritti e gli obblighi di collaborazione degli enti responsabili.
+
 Art. 19
 
 Città e agglomerati aventi diritto ai contributi
@@ -343,15 +442,42 @@ capoverso 2 LUMin sono designati nell’allegato 4.
 
 menti che parzialmente o completamente non concernono città o agglomerati, se i
 loro benefici riguardano prevalentemente l’agglomerato o gli agglomerati confinanti.
-3 Il DATEC può modificare l’allegato 4 in caso di aggregazioni comunali.
 
-Art. 20
+14
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+
+7
+
+725.116.21
+
+Strade e altre vie di trasporto e comunicazione
+
+3 Se più Comuni elencati nell’allegato 4 si aggregano per costituire un nuovo Comu-
+
+ne, questo ha diritto ai contributi. Se un Comune elencato si aggrega con un Comune
+non elencato nell’allegato 4, il DATEC decide se il nuovo Comune costituito ha
+diritto ai contributi e adegua di conseguenza l’allegato 4. 18
+4 Se durante l’elaborazione o l’esame di un programma d’agglomerato un Comune
+
+elencato nell’allegato 4 si aggrega con un Comune non elencato nell’allegato 4, il
+diritto ai contributi per il programma d’agglomerato in questione è mantenuto.19
+Art. 2020
 
 Richieste
 
-Le richieste di contributi federali a infrastrutture di traffico devono essere presentate
-all’Ufficio federale dello sviluppo territoriale assieme al corrispondente programma
-d’agglomerato.
+Le richieste di contributi per infrastrutture di trasporto nelle città e negli agglomerati
+devono essere presentate all’Ufficio federale dello sviluppo territoriale nel quadro
+del programma d’agglomerato.
 Art. 21
 
 Costi computabili
@@ -377,8 +503,6 @@ i costi relativi alle misure di protezione dell’ambiente e del paesaggio, nonc
 
 2 Non sono computabili:
 
-6
-
 a.
 
 i costi dovuti a misure particolari adottate su domanda di una delle parti interessate senza che siano assolutamente necessarie per l’opera; occorre tuttavia
@@ -392,18 +516,68 @@ c.
 
 i costi d’acquisto e gli interessi dei crediti edilizi.
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+Art. 21a21
 
-Art. 22
+Contributi federali forfetari
+
+1 Nelle
+
+seguenti categorie, i contributi federali per provvedimenti con costi
+d’investimento fino a un determinato importo vengono versati a forfait:
+
+18
+19
+20
+21
+
+8
+
+a.
+
+traffico lento;
+
+b.
+
+riqualifica e sicurezza dello spazio stradale;
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
+c.
+
+gestione del sistema dei trasporti;
+
+d.
+
+riqualifica di fermate di tram e autobus.
 
 725.116.21
 
+2 Il DATEC, d’intesa con il Dipartimento federale delle finanze, disciplina l’importo
+dei costi d’investimento fino al quale i contributi federali sono versati a forfait.
+3 Disciplina il calcolo dei contributi federali forfetari o ne determina le aliquote. Il
+
+calcolo e la determinazione delle aliquote si basano sulla qualità concettuale dei
+provvedimenti e sui costi standardizzati per unità di prestazione.
+4 In casi giustificati, il DATEC può rinunciare alla forfetizzazione e calcolare il
+
+contributo federale secondo l’articolo 21.
+Art. 2222
+
 Entità dei contributi
 
-La partecipazione della Confederazione ai programmi d’agglomerato si eleva, in
-funzione della loro efficacia globale, al 30–50 per cento delle spese computabili e
-documentabili; al massimo, tuttavia, all’importo fissato dall’Assemblea federale.
+La partecipazione della Confederazione ai programmi d’agglomerato ammonta, in
+funzione della loro efficacia globale, al 30–50 per cento della somma dei costi
+computabili documentati secondo l’articolo 21 e dell’importo complessivo stabilito
+dalla Confederazione per i provvedimenti secondo l’articolo 21a, ma non supera il
+contributo massimo fissato dall’Assemblea federale.
 Art. 23
 
 Ente responsabile
@@ -428,47 +602,40 @@ d’agglomerato e al decreto finanziario dell’Assemblea federale.
 menti e i pacchetti di provvedimenti da realizzare, lo scadenzario, il contributo
 federale, le esigenze per l’allestimento dei rapporti, le competenze e le responsabilità, le modalità d’adeguamento, le composizioni in caso di mancato adempimento
 della convenzione, come anche la durata di validità.
-3 L’Ufficio federale dei trasporti è competente per l’accompagnamento di progetti
-
-ferroviari o di progetti dei trasporti pubblici.
+3 ...23
 4 In base alla convenzione sulle prestazioni, l’Ufficio federale competente stabilisce
 
-nell’accordo sul finanziamento con l’ente responsabile le modalità di pagamento dei
-provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile che
-quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in un
-secondo tempo (prefinanziamento da parte dell’ente responsabile).10
-5 Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicem-
+con l’ente responsabile, nell’accordo sul finanziamento, le modalità di pagamento
+dei provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile
+22
+23
 
-bre 195711 sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
-6 L’Ufficio federale dello sviluppo territoriale verifica periodicamente il rispetto
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
 
-delle convenzioni sulle prestazioni.
-Art. 24a12
-
-Prefinanziamento da parte dell’ente responsabile
-
-1 Il prefinanziamento da parte dell’ente responsabile può essere convenuto se:
-
-10
-11
-12
-
-Nuovo testo giusta il n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011
-(RU 2011 491).
-RS 742.101
-Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
-
-7
+9
 
 725.116.21
 
 Strade e altre vie di trasporto e comunicazione
 
-a.
+che quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in
+un secondo tempo (prefinanziamento da parte dell’ente responsabile). Al momento
+della conclusione dell’accordo sul finanziamento non è necessario che i provvedimenti con contributo federale forfetario siano già pronti per essere realizzati.24
+5 Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicem-
 
-il provvedimento da realizzare è previsto nel Decreto federale che libera i
-crediti per il programma Traffico d’agglomerato;
+bre 195725 sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
+6 ...26
 
+Art. 24a27
+
+Prefinanziamento da parte dell’ente responsabile
+
+1 Il prefinanziamento da parte dell’ente responsabile può essere convenuto se:
+
+a.28 il provvedimento da realizzare è previsto nel corrispondente decreto federale
+relativo al programma Traffico d’agglomerato;
 b.
 
 il prefinanziamento concerne il contributo federale per un solo provvedimento o un pacchetto di provvedimenti;
@@ -478,10 +645,8 @@ c.
 il provvedimento o il pacchetto di provvedimenti rispetta i principi di base
 del programma d’agglomerato, in particolare l’ordine di priorità ivi previsto;
 
-d.
-
-l’accordo sul finanziamento prevede che il termine di versamento del contributo federale dipenda dalle condizioni quadro finanziarie del fondo infrastrutturale; e
-
+d.29 l’accordo sul finanziamento prevede che il termine di versamento del contributo federale dipenda dalle condizioni quadro finanziarie del Fondo per le
+strade nazionali e il traffico d’agglomerato; e
 e.
 
 l’accordo sul finanziamento prevede che gli interessi che ne risultano per
@@ -501,6 +666,30 @@ finanziario dei progetti urgenti in ambito ferroviario e dei trasporti pubblici.
 
 LFIT sono decisi dall’Ufficio federale competente nel caso di progetti stradali o
 concordati nel caso di progetti ferroviari.
+
+24
+25
+26
+27
+28
+29
+
+10
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+RS 742.101
+Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
+Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
+725.116.21
 
 Capitolo 5: Contributi non vincolati alle opere
 Art. 26
@@ -532,21 +721,12 @@ Chiave di ripartizione per i contributi generali
 Cantoni nel modo seguente:
 a.
 
-8
-
 60 per cento secondo la lunghezza delle strade, di cui
 1. 30 per cento, secondo la lunghezza delle strade principali,
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
-
-2.
-b.
-
-725.116.21
-
-30 per cento, secondo la lunghezza delle strade cantonali e delle altre
+2. 30 per cento, secondo la lunghezza delle strade cantonali e delle altre
 strade aperte al traffico motorizzato;
+
+b.
 
 40 per cento, secondo gli oneri stradali.
 
@@ -572,9 +752,20 @@ Oneri stradali
 
 1 Per oneri stradali s’intendono le spese sostenute dai Cantoni per le strade principali
 
-e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN13 per il completamento della rete delle
+e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN30 per il completamento della rete delle
 strade nazionali approvata. Sono determinanti gli ultimi tre anni per i quali sono
 disponibili dati statistici.
+
+30
+
+RS 725.111
+
+11
+
+725.116.21
+
+Strade e altre vie di trasporto e comunicazione
+
 2 Per spese s’intendono le spese di personale, d’amministrazione, di costruzione,
 
 d’esercizio e di manutenzione, di segnaletica e di regolazione del traffico secondo il
@@ -606,8 +797,6 @@ Contributi ai Cantoni privi di strade nazionali
 1 Sono Cantoni privi di strade nazionali Appenzello Esterno e Appenzello Interno.
 2 I contributi ai Cantoni privi di strade nazionali sono ripartiti come segue:
 
-13
-
 a.
 
 60 per cento, secondo la lunghezza delle strade dei Cantoni;
@@ -615,14 +804,6 @@ a.
 b.
 
 40 per cento, secondo gli oneri stradali dei Cantoni.
-
-RS 725.111
-
-9
-
-725.116.21
-
-Strade e altre vie di trasporto e comunicazione
 
 3 Per la determinazione della lunghezza e degli oneri stradali si applicano gli arti-
 
@@ -641,20 +822,37 @@ della presente ordinanza d’intesa con l’Amministrazione federale delle finan
 
 contabilità e dei bilanci nel quadro delle disposizioni sui servizi di cassa, pagamento
 e contabilità nell’Amministrazione federale.
-3 Amministra il fondo infrastrutturale e, d’intesa con l’Amministrazione federale
+3 Amministra il Fondo per le strade nazionali e il traffico d’agglomerato e, d’intesa
 
-delle finanze, fissa l’indice, la procedura e la prova del rincaro.
+con l’Amministrazione federale delle finanze, fissa l’indice, la procedura e la prova
+del rincaro.31
 4 D’intesa con il Dipartimento federale delle finanze e il Controllo federale delle
 
 finanze emana le istruzioni necessarie per l’esecuzione della vigilanza finanziaria e
 provvede al coordinamento dell’attività di controllo.
+
+31
+
+12
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
+725.116.21
+
+5 L’Ufficio federale dello sviluppo territoriale esamina i programmi d’agglomerato,
+
+prepara le convenzioni sulle prestazioni e ne verifica periodicamente il rispetto.32
 Art. 33
 
 Disposizioni transitorie
 
 1 Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3 e 4
 
-OSN14 si applica, riguardo all’indennizzo, il seguente disciplinamento:
+OSN33 si applica, riguardo all’indennizzo, il seguente disciplinamento:
 a.
 
 per i fondi, la Confederazione è risarcita secondo l’entità della sua partecipazione all’acquisto;
@@ -680,18 +878,6 @@ L’obbligo di risarcimento decade dopo 15 anni dal trasferimento della propriet
 Confederazione.
 4 I capoversi 1 e 2 si applicano per analogia agli edifici utilizzati in comune.
 5 Se il risarcimento è controverso, l’USTRA emana una decisione.
-
-14
-
-10
-
-RS 725.111
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
-
-725.116.21
-
 6 Il DATEC determina se e in quale misura i costi infrastrutturali che servono alla
 
 gestione e al controllo del traffico pesante attraverso le Alpi devono essere retroattivamente assunti dalla Confederazione.
@@ -702,50 +888,73 @@ salario annuo di base per persona interessata. In caso di pensionamento anticipa
 partecipazione è pari al massimo al 50 per cento del doppio del salario annuo di
 base. Non vi è alcuna partecipazione ai costi relativi al periodo precedente il
 1° luglio 2007 e successivo al 1° gennaio 2011.
+Art. 33a34
+
+Disposizione transitoria della modifica del 22 novembre 2017
+
+L’Ufficio federale dei trasporti rimane competente per l’accompagnamento dei
+progetti ferroviari e dei progetti dei trasporti pubblici per i quali la Confederazione
+ha deciso lo sblocco dei crediti prima del 1° gennaio 2016.
+
+32
+33
+34
+
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+RS 725.111
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+
+13
+
+725.116.21
 Art. 34
+
+Strade e altre vie di trasporto e comunicazione
 
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
 1.
 
-Ordinanza del 9 novembre 196515 sulla costruzione e manutenzione delle
+Ordinanza del 9 novembre 196535 sulla costruzione e manutenzione delle
 strade nazionali;
 
 2.
 
-Ordinanza dell’8 aprile 198716 sulle strade principali;
+Ordinanza dell’8 aprile 198736 sulle strade principali;
 
 3.
 
-Ordinanza del 25 aprile 199017 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
+Ordinanza del 25 aprile 199037 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
 
 4.
 
-Ordinanza del 9 dicembre 198518 sulla ripartizione delle quote dell’imposta
+Ordinanza del 9 dicembre 198538 sulla ripartizione delle quote dell’imposta
 sugli oli minerali non direttamente vincolate alle opere;
 
 5.
 
-Ordinanza del 6 novembre 199119 sulla separazione dei modi di traffico.
+Ordinanza del 6 novembre 199139 sulla separazione dei modi di traffico.
 
 Art. 35
 
 Modifica del diritto vigente
 
-…20
+…40
 Art. 36
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-15
-16
-17
-18
-19
-20
+35
+36
+37
+38
+39
+40
+
+14
 
 [RU 1965 1007]
 [RU 1987 725 1278, 1996 2243 3393 app. n. 6 lett. a, 1999 2204 n. II 2387 n. I 3]
@@ -754,17 +963,16 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 [RU 1991 2404, 1996 3393 app. n. 6 lett. d, 1997 1599, 2004 4625]
 La mod. può essere consultata alla RU 2007 5987.
 
-11
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 725.116.21
-
-Strade e altre vie di trasporto e comunicazione
 
 Allegato 1
 (art. 5)
 
-Aliquote di partecipazione per il completamento
-della rete delle strade nazionali approvata
+Aliquote di partecipazione per il completamento della rete delle
+strade nazionali approvata
 Cantone
 
 ZH
@@ -791,8 +999,6 @@ VS
 NE
 GE
 JU
-
-12
 
 Costruzione
 fuori delle
@@ -836,16 +1042,17 @@ urbane
 
 65
 
+15
+
 725.116.21
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+Strade e altre vie di trasporto e comunicazione
 
-Allegato 221
+Allegato 241
 (art. 16 e 17)
 
-Rete delle strade principali cui la Confederazione
-accorda contributi globali
+Rete delle strade principali cui la Confederazione accorda
+contributi globali
 Legenda:
 N
 = strada nazionale
@@ -893,7 +1100,9 @@ BE
 226
 18
 
-21
+41
+
+16
 
 Kirchberg (N1) – Langenthal – Aegerten – (AG).
 Mooswald (N5) – Lyss – Schönbühl
@@ -1011,15 +1220,14 @@ ponderato
 Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
 (RU 2015 2271).
 
-13
-
 725.116.21
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 Cantone Strada n.
 
 30
-
-Strade e altre vie di trasporto e comunicazione
 
 Tratto
 
@@ -1095,8 +1303,6 @@ Stans-Süd (N2) – Wolfenschiessen –
 (OW).
 Quota percentuale
 
-14
-
 Lunghezza g (S/V)
 km
 
@@ -1107,15 +1313,14 @@ km
 4xg
 (T/H)
 
-Totale km
-ponderato
-
 6,11
-
-211,12
 
 286,69
 
+Totale km
+ponderato
+
+211,12
 2 924,69
 11,24
 
@@ -1149,9 +1354,10 @@ ponderato
 
 5,64
 
+93,04
+
 71,43
 
-93,04
 549,12
 2,11
 
@@ -1249,10 +1455,11 @@ ponderato
 66,81
 0,26
 
+17
+
 725.116.21
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+Strade e altre vie di trasporto e comunicazione
 
 Cantone Strada n.
 
@@ -1335,6 +1542,8 @@ Schaffhausen-Süd (N4) – (ZH) – (…) –
 (D) – Thayngen – Schaffhausen Nord
 (N4).
 Quota percentuale
+
+18
 
 Lunghezza g (S/V)
 km
@@ -1433,14 +1642,14 @@ ponderato
 
 15,10
 
+33,95
+
 23,10
 
 2,32
 
-33,95
 202,95
 0,78
-
 2,11
 
 7,08
@@ -1481,25 +1690,26 @@ ponderato
 5,10
 4,58
 
+13,46
+31,01
+
 6,22
 
 3,79
 
 4,62
 
+52,31
+
 12,76
 
-13,46
-31,01
-52,31
 96,78
 0,37
 
-15
-
 725.116.21
 
-Strade e altre vie di trasporto e comunicazione
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 Cantone Strada n.
 
@@ -1586,8 +1796,6 @@ Thusis-Süd (N13) – Sils i. D –
 Alvaschein – Tiefencastel (H3) – (…) –
 Wiesen – Davos (H28).
 Quota percentuale
-
-16
 
 Lunghezza g (S/V)
 km
@@ -1683,9 +1891,10 @@ ponderato
 
 8,87
 
+115,25
+
 142,74
 
-115,25
 1 364,39
 5,24
 
@@ -1739,16 +1948,18 @@ ponderato
 
 14,37
 
+733,68
+
 455,12
 
-733,68
 7 132,06
 27,42
 
+19
+
 725.116.21
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+Strade e altre vie di trasporto e comunicazione
 
 Cantone Strada n.
 
@@ -1822,6 +2033,8 @@ Bivio di Quartino (H13/405) – Cadenazzo –Bellinzona Sud (N2).
 Ascona (N13).
 Quota percentuale
 
+20
+
 Lunghezza g (S/V)
 km
 
@@ -1873,10 +2086,9 @@ ponderato
 
 4,88
 
-79,04
-
 106,20
 
+79,04
 844,24
 3,25
 
@@ -1974,11 +2186,10 @@ ponderato
 1 403,81
 5,40
 
-17
-
 725.116.21
 
-Strade e altre vie di trasporto e comunicazione
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 Cantone Strada n.
 
@@ -2054,8 +2265,6 @@ La Chaux-de-Fonds (N20) – (BE).
 Chaux-de-Fonds – Neuchâtel-Vauseyon
 (H20)
 Quota percentuale
-
-18
 
 Lunghezza g (S/V)
 km
@@ -2205,10 +2414,11 @@ ponderato
 930,97
 3,58
 
+21
+
 725.116.21
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+Strade e altre vie di trasporto e comunicazione
 
 Cantone Strada n.
 
@@ -2240,6 +2450,8 @@ Soyhières – (BL).
 Quota percentuale
 
 CH
+
+22
 
 Totale
 
@@ -2306,17 +2518,16 @@ ponderato
 
 26 013,17
 
-19
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 725.116.21
-
-Strade e altre vie di trasporto e comunicazione
 
 Allegato 3
 (art. 18)
 
-Cantoni aventi strade principali nelle regioni di montagna
-e nelle regioni periferiche
+Cantoni aventi strade principali nelle regioni di montagna e nelle
+regioni periferiche
 Cantone
 
 Uri
@@ -2333,196 +2544,96 @@ Vallese
 Neuchâtel
 Giura
 
-20
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
-
-725.116.21
-
-Allegato 4
-(art. 19)
-
-Agglomerati e città isolate
-Wetzikon–Pfäffikon (ZH)
-Comuni: Bäretswil, Hinwil, Wetzikon (ZH), Hittnau, Pfäffikon
-Winterthur
-Comuni: Henggart, Dättlikon, Dinhard, Elsau, Hettlingen, Neftenbach, Pfungen,
-Rickenbach (ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
-Zürich
-Comuni: Aeugst am Albis, Affoltern am Albis, Bonstetten, Hedingen, Knonau,
-Mettmenstetten, Obfelden, Ottenbach, Stallikon, Wettswil am Albis, Bachenbülach,
-Bassersdorf, Bülach, Dietlikon, Eglisau, Embrach, Freienstein-Teufen, Glattfelden,
-Hochfelden, Höri, Hüntwangen, Kloten, Lufingen, Nürensdorf, Opfikon, Rafz,
-Rorbas, Wallisellen, Wasterkingen, Wil (ZH), Winkel, Boppelsen, Buchs (ZH),
-Dällikon, Dänikon, Dielsdorf, Hüttikon, Neerach, Niederglatt, Niederhasli, Niederweningen, Oberglatt, Oberweningen, Otelfingen, Regensberg, Regensdorf, Rümlang, Schleinikon, Schöfflisdorf, Stadel, Steinmaur, Weiach, Bubikon, Gossau (ZH),
-Grüningen, Seegräben, Adliswil, Horgen, Kilchberg (ZH), Langnau am Albis,
-Oberrieden, Richterswil, Rüschlikon, Thalwil, Wädenswil, Erlenbach (ZH),
-Herrliberg, Hombrechtikon, Küsnacht (ZH), Männedorf, Meilen, Oetwil am See,
-Stäfa, Uetikon am See, Zumikon, Zollikon, Fehraltorf, Illnau-Effretikon, Kyburg,
-Lindau, Russikon, Dübendorf, Egg, Fällanden, Greifensee, Maur, Mönchaltorf,
-Schwerzenbach, Uster, Volketswil, Wangen-Brüttisellen, Brütten, Aesch (ZH),
-Birmensdorf (ZH), Dietikon, Geroldswil, Oberengstringen, Oetwil an der Limmat,
-Schlieren, Uitikon, Unterengstringen, Urdorf, Weiningen (ZH), Zürich, Feusisberg,
-Freienbach, Wollerau, Bellikon, Bergdietikon, Killwangen, Neuenhof, Remetschwil,
-Spreitenbach, Würenlos, Ehrendingen, Arni (AG), Berikon, Bremgarten (AG),
-Eggenwil, Fischbach-Göslikon, Hermetschwil-Staffeln, Jonen, Oberlunkhofen,
-Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon, Islisberg, Rottenschwil, Kaiserstuhl
-Bern
-Comuni: Meikirch, Schüpfen, Bern, Bolligen, Bremgarten bei Bern, Kirchlindach,
-Köniz, Muri bei Bern, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen, Ittigen,
-Ostermundigen, Bäriswil, Diemerswil, Fraubrunnen, Grafenried, Jegenstorf, Mattstetten, Moosseedorf, Münchenbuchsee, Schalunen, Urtenen-Schönbühl, Grosshöchstetten, Konolfingen, Münsingen, Rubigen, Worb, Allmendingen, Trimstein,
-Wichtrach, Frauenkappelen, Laupen, Neuenegg, Belp, Kaufdorf, Kehrsatz, Toffen,
-Bösingen, Schmitten (FR), Wünnewil-Flamatt
-
-21
-
-725.116.21
-
-Strade e altre vie di trasporto e comunicazione
-
-Biel/Bienne
-Comuni: Biel/Bienne, Evilard, Busswil bei Büren, Pieterlen, Plagne, Vauffelin,
-Aegerten, Bellmund, Brügg, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Tüscherz-Alfermée, Worben
-Burgdorf
-Comuni: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, RüdtligenAlchenflüh
-Interlaken
-Comuni: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
-(BE), Unterseen, Wilderswil
-Thun
-Comuni: Spiez, Seftigen, Uttigen, Heimberg, Hilterfingen, Oberhofen am Thunersee, Steffisburg, Thierachern, Thun, Uetendorf
-Luzern
-Comuni: Emmen, Rothenburg, Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon,
-Honau, Horw, Kriens, Littau, Luzern, Meggen, Root, Udligenswil, Küssnacht (SZ),
-Hergiswil (NW)
-Lachen
-Comuni: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen, Wangen
-(SZ)
-Schwyz
-Comuni: Ingenbohl, Schwyz, Steinen
-Stans
-Comuni: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
-Stansstad
-Zug
-Comuni: Baar, Cham, Hünenberg, Neuheim, Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil, Zug
-Bulle
-Comuni: Bulle, Echarlens, Marsens, Morlon, Le Pâquier (FR), Riaz, Vuadens
-Fribourg
-Comuni: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens, Cottens
-(FR), Ependes (FR), Farvagny, Ferpicloz, Fribourg, Givisiez, Granges-Paccot,
-Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes, Villars-
-
-22
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
-
-725.116.21
-
-sur-Glâne, Villarsel-sur-Marly, Hauterive (FR), La Brillaz, La Sonnaz, Courtepin,
-Misery-Courtion, Düdingen, Giffers, Tafers, Tentlingen
-Grenchen
-Comuni: Lengnau (BE), Bettlach, Grenchen
-Olten–Zofingen
-Comuni: Egerkingen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten,
-Lostorf, Obergösgen, Trimbach, Winznau, Boningen, Däniken, Dulliken, Gunzgen,
-Hägendorf, Kappel (SO), Olten, Rickenbach (SO), Starrkirch-Will, Wangen bei
-Olten, Aarburg, Brittnau, Oftringen, Rothrist, Strengelbach, Zofingen
-Solothurn
-Comuni: Zielebach, Biberist, Derendingen, Gerlafingen, Halten, Horriwil, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil,
-Subingen, Zuchwil, Balm bei Günsberg, Bellach, Feldbrunnen-St. Niklaus, Hubersdorf, Langendorf, Lommiswil, Oberdorf (SO), Riedholz, Rüttenen, Solothurn
-Basel
-Comuni: Bättwil, Büren (SO), Dornach, Gempen, Hochwald, Hofstetten-Flüh,
-Nuglar-St. Pantaleon, Rodersdorf, Witterswil, Breitenbach, Himmelried, Basel,
-Bettingen, Riehen, Aesch (BL), Allschwil, Arlesheim, Biel-Benken, Binningen,
-Birsfelden, Bottmingen, Ettingen, Münchenstein, Muttenz, Oberwil (BL), Pfeffingen, Reinach (BL), Schönenbuch, Therwil, Blauen, Brislach, Duggingen, Grellingen, Laufen, Nenzlingen, Röschenz, Wahlen, Zwingen, Augst, Bubendorf, Frenkendorf, Füllinsdorf, Giebenach, Lausen, Liestal, Lupsingen, Pratteln, Ramlinsburg,
-Seltisberg, Ziefen, Böckten, Diepflingen, Gelterkinden, Itingen, Ormalingen,
-Rünenberg, Sissach, Tecknau, Tenniken, Thürnen, Zunzgen, Arboldswil, Hölstein,
-Lampenberg, Niederdorf, Oberdorf (BL), Kaiseraugst, Magden, Möhlin, Mumpf,
-Rheinfelden, Stein (AG), Wallbach, Zeiningen
-Comuni esteri: Sierentz, Koetzingue, Waltenheim, Rantzwiller, Rosenau, Uffheim,
-Bartenheim, Magstatt-le-Bas, Stetten, Brinckheim, Saint-Louis, Kappelen, VillageNeuf, Blotzheim, Helfrantzkirch, Michelbach-le-Bas, Huningue, Ranspach-le-Bas,
-Hésingue, Ranspach-le-Haut, Berentzwiller, Attenschwiller, Michelbach-le-Haut,
-Knoeringue, Hégenheim, Muespach, Buschwiller, Wentzwiller, Muespach-le-Haut,
-Folgensbourg, Hagenthal-le-Bas, Neuwiller, Hagenthal-le-Haut, Leymen, Schliengen, Kandern, Bad Bellingen, Steinen, Schopfheim, Efringen-Kirchen, Hasel,
-Wittlingen, Lörrach, Maulburg, Schallbach, Wittlingen, Rümmingen, Fischingen,
-Binzen, Eimeldingen, Weil am Rhein, Rheinfelden (Baden), Inzlingen, GrenzachWyhlen, Kembs
-
 23
 
 725.116.21
 
 Strade e altre vie di trasporto e comunicazione
 
-Schaffhausen
-Comuni: Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Löhningen, Büttenhardt, Dörflingen, Lohn (SH), Stetten (SH), Thayngen, Beringen, Neuhausen am
-Rheinfall, Schaffhausen
-Comune estero: Büsingen am Hochrhein
-St. Gallen
-Comuni: Herisau, Waldstatt, Speicher, Teufen (AR), St. Gallen, Wittenbach, Mörschwil, Flawil, Andwil (SG), Gaiserwald, Gossau (SG)
-Heerbrugg
-Comuni: Au (SG), Balgach, Berneck, Diepoldsau, St. Margrethen, Widnau, Altstätten, Eichberg, Marbach (SG), Rebstein
-Comuni esteri: Lustenau, Schwarzach, Dornbirn, Hohenems, Altach, Mäder, Götzis,
-Koblach, Höchst
-Buchs (SG)
-Comuni: Buchs (SG), Grabs, Sevelen
-Comuni esteri: Vaduz, Triesen, Balzers, Triesenberg, Schaan, Eschen, Mauren,
-Gamprin, Ruggell, Schellenberg
-Rapperswil-Jona–Rüti
-Comuni: Dürnten, Rüti (ZH), Eschenbach (SG), Rapperswil-Jona
-Wil (SG)
-Comuni: Oberuzwil, Uzwil, Bronschhofen, Oberbüren, Wil (SG), Zuzwil (SG),
-Eschlikon, Münchwilen (TG), Rickenbach (TG), Sirnach, Wilen (TG)
-St. Moritz
-Comuni: Bever, Celerina/Schlarigna, Pontresina, La Punt-Chamues-ch, Samedan,
-St. Moritz, Sils im Engadin/Segl, Silvaplana
-Chur
-Comuni: Bonaduz, Domat/Ems, Rhäzüns, Felsberg, Tamins, Trin, Chur, Malix,
-Haldenstein, Igis, Mastrils, Trimmis, Untervaz, Zizers, Malans
+Allegato 442
+(art. 19)
+
+Città e agglomerati aventi diritto ai contributi
 Aarau
-Comuni: Niedergösgen, Erlinsbach (SO), Eppenberg-Wöschnau, Gretzenbach,
-Schönenwerd, Aarau, Biberstein, Buchs (AG), Erlinsbach (AG), Gränichen,
-Hirschthal, Küttigen, Muhen, Oberentfelden, Rohr (AG), Suhr, Unterentfelden,
-Schöftland
+Comuni: Aarau, Biberstein, Buchs (AG), Eppenberg-Wöschnau, Erlinsbach (AG),
+Erlinsbach (SO), Gretzenbach, Gränichen, Hirschthal, Küttigen, Muhen, Niedergösgen, Oberentfelden, Schöftland, Schönenwerd, Suhr, Unterentfelden
+
+Altdorf
+Comuni: Altdorf (UR), Attinghausen, Bürglen (UR), Erstfeld, Flüelen, Schattdorf,
+Seedorf (UR), Silenen
+
+Amriswil–Romanshorn
+Comuni: Amriswil, Hefenhofen, Romanshorn, Salmsach, Uttwil
+
+Appenzell
+Comune: Appenzell, Rüte, Schwendi
+
+Arbon–Rorschach
+Comuni: Arbon, Goldach, Horn, Lutzenberg, Rheineck, Rorschach, Rorschacherberg, Steinach, Thal, Tübach
+
+Baden–Brugg
+Comuni: Baden, Birmenstorf (AG), Birr, Birrhard, Brugg, Ennetbaden, Fislisbach,
+Freienwil, Gebenstorf, Hausen (AG), Lupfig, Mellingen, Mülligen, Neuenhof,
+Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remigen, Riniken, Turgi, Untersiggenthal, Wettingen, Windisch, Würenlingen
+
+Basel
+Comuni: Aesch (BL), Allschwil, Arboldswil, Arisdorf, Arlesheim, Augst, Basel,
+Bettingen, Biel-Benken, Binningen, Birsfelden, Blauen, Bottmingen, Breitenbach,
+Brislach, Bubendorf, Buckten, Buus, Bättwil, Böckten, Büren (SO), Büsserach,
+42
 
 24
 
+Nuovo testo giusta il n. II cpv. 1 dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6801).
+
 Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 725.116.21
 
-Baden–Brugg
-Comuni: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf,
-Mellingen, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Turgi, Untersiggenthal,
-Wettingen, Würenlingen, Birr, Birrhard, Brugg, Hausen (AG), Lupfig, Mülligen,
-Riniken, Umiken, Windisch
-Wohlen (AG)
-Comuni: Villmergen, Wohlen (AG), Waltenschwil
-Lenzburg
-Comuni: Hunzenschwil, Lenzburg, Möriken-Wildegg, Niederlenz, Rupperswil,
-Schafisheim, Staufen
-Arbon–Rorschach
-Comuni: Lutzenberg, Goldach, Rorschach, Rorschacherberg, Steinach, Tübach,
-Rheineck, Thal, Arbon, Horn, Roggwil (TG)
-Comune estero: Gaissau
+Diegten, Diepflingen, Dornach, Duggingen, Ettingen, Frenkendorf, Füllinsdorf,
+Gelterkinden, Gempen, Giebenach, Grellingen, Hellikon, Hersberg, Himmelried,
+Hochwald, Hofstetten-Flüh, Hölstein, Itingen, Kaiseraugst, Kleinlützel, Känerkinden, Lampenberg, Laufen, Lausen, Liestal, Lupsingen, Magden, Maisprach, Mumpf,
+Muttenz, Möhlin, Münchenstein, Nenzlingen, Niederdorf, Nuglar-St. Pantaleon,
+Nunningen, Nusshof, Oberdorf (BL), Obermumpf, Oberwil (BL), Olsberg, Ormalingen, Pfeffingen, Pratteln, Ramlinsburg, Reigoldswil, Reinach (BL), Rheinfelden,
+Rickenbach (BL), Riehen, Rodersdorf, Röschenz, Rümlingen, Rünenberg, Schönenbuch, Seewen, Seltisberg, Sissach, Tecknau, Tenniken, Therwil, Thürnen, Wahlen,
+Wegenstetten, Wenslingen, Wintersingen, Witterswil, Wittinsburg, Zeiningen,
+Ziefen, Zullwil, Zunzgen, Zuzgen, Zwingen
+Comuni esteri: Attenschwiller, Bad Bellingen, Bartenheim, Berentzwiller, Binzen,
+Blotzheim, Brinckheim, Buschwiller, Durmenach, Efringen-Kirchen, Eimeldingen,
+Ferrette, Fischingen, Folgensbourg, Grenzach-Wyhlen, Hagenthal-le-Bas, Hagenthal-le-Haut, Hasel, Hausen im Wiesental, Helfrantzkirch, Huningue, Hégenheim,
+Hésingue, Inzlingen, Kandern, Kappelen, Kembs, Knoeringue, Koetzingue, Leymen,
+Lörrach, Magstatt-le-Bas, Maulburg, Michelbach-le-Bas, Michelbach-le-Haut,
+Muespach, Muespach-le-Haut, Neuwiller, Niffer, Oberdorf, Ranspach-le-Bas, Ranspach-le-Haut, Rantzwiller, Rheinfelden (Baden), Riespach, Roppentzwiller, Rosenau, Rümmingen, Saint-Louis, Schallbach, Schliengen, Schopfheim, Schwörstadt,
+Sierentz, Steinen, Stetten, Uffheim, Vieux-Ferrette, Village-Neuf, Waldighofen,
+Waltenheim, Weil am Rhein, Wentzwiller, Wittlingen, Zell im Wiesental
 
-Amriswil–Romanshorn
-Comuni: Hefenhofen, Romanshorn, Salmsach, Uttwil, Amriswil
-Frauenfeld
-Comuni: Felben-Wellhausen, Frauenfeld, Gachnang
-Kreuzlingen
-Comuni: Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
-Comuni esteri: Konstanz, Allensbach
 Bellinzona
-Comuni: Arbedo-Castione, Bellinzona, Cadenazzo, Camorino, Giubiasco, Gnosca,
-Gorduno, Gudo, Lumino, Monte Carasso, Pianezzo, Preonzo, Sant’Antonino,
-Sementina, Contone, Claro
-Locarno
-Comuni: Ascona, Brione sopra Minusio, Cavigliano, Cugnasco, Gerra (Verzasca),
-Gordola, Intragna, Lavertezzo, Locarno, Losone, Magadino, Minusio, Muralto,
-Orselina, Ronco sopra Ascona, Tegna, Tenero-Contra, Verscio, Avegno, Gordevio,
-Maggia
+Comuni: Arbedo-Castione,
+Sant’Antonino
+
+Bellinzona,
+
+Cadenazzo,
+
+Lumino,
+
+San
+
+Vittore,
+
+Bern
+Comuni: Allmendingen, Belp, Bern, Biglen, Bolligen, Bremgarten bei Bern, Bäriswil, Bösingen, Diemerswil, Fraubrunnen, Frauenkappelen, Grosshöchstetten,
+Hindelbank, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE),
+Kirchlindach, Konolfingen, Köniz, Laupen, Mattstetten, Meikirch, Moosseedorf,
+Muri bei Bern, Mühlethurnen, Münchenbuchsee, Münsingen, Neuenegg, Oppligen,
+Ostermundigen, Rubigen, Schlosswil, Schmitten (FR), Schüpfen, Stettlen, Toffen,
+Urtenen-Schönbühl, Uttigen, Vechigen, Wichtrach, Wohlen bei Bern, Worb,
+Wünnewil-Flamatt, Zollikofen, Zäziwil
+
+Biel/Bienne
+Comuni: Aegerten, Bellmund, Biel/Bienne, Brügg, Evilard, Ipsach, Jens, Meinisberg, Mörigen, Nidau, Orpund, Orvin, Pieterlen, Port, Péry-La Heutte, Safnern,
 
 25
 
@@ -2530,92 +2641,301 @@ Maggia
 
 Strade e altre vie di trasporto e comunicazione
 
-Lugano
-Comuni: Agno, Aranno, Barbengo, Bedano, Bedigliora, Bioggio, Bissone, Cademario, Cadempino, Cadro, Canobbio, Carabbia, Carabietta, Carona, Caslano, Comano,
-Croglio, Cureglia, Curio, Grancia, Gravesano, Iseo, Lamone, Lugaggia, Lugano,
-Magliaso, Manno, Maroggia, Massagno, Melano, Melide, Mezzovico-Vira, Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte Tresa,
-Porza, Pura, Rovio, Savosa, Sigirino, Sonvico, Sorengo, Capriasca, TorricellaTaverne, Vernate, Vezia, Vico Morcote, Villa Luganese, Collina d’Oro, Alto Malcantone
-Comuni esteri: Campione d’Italia, Lavena Ponte Tresa, Cugliate Fabiasco, Marchirolo, Cadegliano Viconago
+Sauge, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Twann-Tüscherz,
+Worben
+
+Brig–Visp
+Comuni: Ausserberg, Baltschieder, Bitsch, Brig-Glis, Bürchen, Eggerberg, Lalden,
+Mörel-Filet, Naters, Niedergesteln, Raron, Ried-Brig, Termen, Visp, Zeneggen
+
+Buchs
+Comuni: Buchs (SG), Gams, Grabs, Sevelen
+Comuni esteri: Balzers, Eschen, Gamprin, Mauren, Ruggell, Schaan, Schellenberg,
+Triesen, Triesenberg, Vaduz
+
+Bulle
+Comuni: Broc, Bulle, Echarlens, Le Pâquier (FR), Marsens, Morlon, Riaz, Vuadens
+
+Burgdorf
+Comuni: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, RüdtligenAlchenflüh
+
 Chiasso–Mendrisio
-Comuni: Brusino Arsizio, Arzo, Balerna, Besazio, Capolago, Castel San Pietro,
-Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore, Morbio
-Superiore, Novazzano, Rancate, Riva San Vitale, Sagno, Stabio, Tremona, Vacallo
-Comuni esteri: Laglio, Moltrasio, Carate Urio, Viggiù, Pognana Lario, Saltrio,
-Cernobbio, Faggeto Lario, Clivio, Torno, Maslianico, Blevio, Bizzarone, Como,
-Albese con Cassano, Ronago, Tavernerio, Uggiate Trevano, Rodero, Valmorea,
-Brunate, Drezzo, Cavallasca, Pare, Cagno, Faloppio, San Fermo della Battaglia,
-Albiolo, Gironico, Montano Lucino, Solbiate, Olgiate Comasco, Lipomo, Binago,
-Montorfano, Villa Guardia, Beregazzo con Figliaro, Capiago Intimiano, Lurate
-Caccivio, Grandate, Casnate con Bernate, Senna Comasco, Luisago, Oltrona di San
-Mamette, Bulgarograsso, Cassina Rizzardi, Fino Mornasco, Brienno
-Lausanne
-Comuni: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz, Penthaz,
-Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-sur-Morrens,
-Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD), Poliez-leGrand, Saint-Barthélemy (VD), Villars-Tiercelin, Belmont-sur-Lausanne, Cheseauxsur-Lausanne, Crissier, Epalinges, Jouxtens-Mézery, Lausanne, Le Mont-surLausanne, Paudex, Prilly, Pully, Renens (VD), Romanel-sur-Lausanne, Cully,
-Grandvaux, Lutry, Savigny, Villette (Lavaux), Aclens, Bremblens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-près-Renens, Chigny, Denens,
-Denges, Echandens, Echichens, Ecublens (VD), Etoy, Lonay, Lully (VD), Lussysur-Morges, Morges, Préverenges, Romanel-sur-Morges, Saint-Prex, SaintSaphorin-sur-Morges, Saint-Sulpice (VD), Tolochenaz, Villars-Sainte-Croix, Villars-sous-Yens, Vufflens-le-Château, Carrouge (VD), Les Cullayes, Mézières (VD),
-Montpreveyres, Servion
-Vevey–Montreux
-Comuni: Attalens, Bossonnens, Châtel-Saint-Denis, Remaufens, Noville, Rennaz,
-Villeneuve (VD), Blonay, Chardonne, Corseaux, Corsier-sur-Vevey, Jongny, Montreux, Saint-Légier-La Chiésaz, La Tour-de-Peilz, Vevey, Veytaux
+Comuni: Balerna, Breggia, Brusino Arsizio, Castel San Pietro, Chiasso, Coldrerio,
+Mendrisio, Morbio Inferiore, Novazzano, Riva San Vitale, Stabio, Vacallo
+Comuni esteri: Albavilla, Albese con Cassano, Albiolo, Alserio, Alzate Brianza,
+Anzano del Parco, Beregazzo con Figliaro, Binago, Bizzarone, Blevio, Brienno,
+Brunate, Bulgarograsso, Cagno, Capiago Intimiano, Carate Urio, Casnate con Bernate, Cassina Rizzardi, Cavallasca, Cernobbio, Clivio, Como, Drezzo, Faggeto
+Lario, Faloppio, Fino Mornasco, Gironico, Grandate, Laglio, Lipomo, Luisago,
+Lurate Caccivio, Maslianico, Moltrasio, Montano Lucino, Montorfano, Nesso,
+Olgiate Comasco, Oltrona di San Mamette, Orsenigo, Parè, Pognana Lario, Rodero,
+Ronago, Saltrio, San Fermo della Battaglia, Senna Comasco, Solbiate, Tavernerio,
+Torno, Uggiate-Trevano, Valmorea, Viggiù, Villa Guardia
+
+Chur
+Comuni: Bonaduz, Chur, Churwalden, Domat/Ems, Felsberg, Haldenstein,
+Landquart, Malans, Rhäzüns, Tamins, Trimmis, Trin, Untervaz, Zizers
 
 26
 
 Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
-nel traffico stradale. O
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
 
 725.116.21
 
-Yverdon-les-Bains
-Comuni: Grandson, Chamblon, Cheseaux-Noréaz, Montagny-près-Yverdon, Treycovagnes, Valeyres-sous-Montagny, Yverdon-les-Bains
-Brig–Visp
-Comuni: Brig-Glis, Eggerberg, Naters, Ried-Brig, Termen, Bitsch, Baltschieder,
-Lalden, Visp, Zeneggen
-Monthey–Aigle
-Comuni: Aigle, Collombey-Muraz, Monthey, Troistorrents, Massongex
-Sierre–Montana
-Comuni: Chalais, Chermignon, Chippis, Grône, Miège, Mollens (VS), Montana,
-Randogne, Sierre, Venthône, Veyras
-Sion
-Comuni: Ardon, Conthey, Vétroz, Les Agettes, Vex, Saint-Léonard, Arbaz, Grimisuat, Salins, Savièse, Sion
-La Chaux-de-Fonds–Le Locle
-Comuni: La Chaux-de-Fonds, Le Locle
-Comuni esteri: Les Fins, Morteau, Montlebon, Villers-le-Lac
-Neuchâtel
-Comuni: Auvernier, Bevaix, Bôle, Boudry, Colombier (NE), CorcellesCormondrèche, Cortaillod, Peseux, Rochefort, Cornaux, Hauterive (NE), MarinEpagnier, Neuchâtel, Saint-Blaise, Thielle-Wavre, Fenin-Vilars-Saules, Savagnier
-Genève
-Comuni: Arnex-sur-Nyon, Arzier, Bassins, Bogis-Bossey, Borex, Chavannes-deBogis, Chavannes-des-Bois, Chéserex, Coinsins, Commugny, Coppet, Crans-prèsCéligny, Crassier, Duillier, Eysins, Founex, Genolier, Gingins, Givrins, Gland,
-Grens, Mies, Nyon, Prangins, La Rippe, Saint-Cergue, Signy-Avenex, Tannay,
-Trélex, Le Vaud, Vich, Dully, Aire-la-Ville, Anières, Avusy, Bardonnex, Bellevue,
-Bernex, Carouge (GE), Cartigny, Céligny, Chancy, Chêne-Bougeries, Chêne-Bourg,
-Choulex, Collex-Bossy, Collonge-Bellerive, Cologny, Confignon, Corsier (GE),
-Genève, Genthod, Le Grand-Saconnex, Gy, Hermance, Jussy, Laconnex, Lancy,
-Meinier, Meyrin, Onex, Perly-Certoux, Plan-les-Ouates, Pregny-Chambésy, Presinge, Puplinge, Satigny, Soral, Thônex, Troinex, Vandoeuvres, Vernier, Versoix,
-Veyrier
+Davos
+Comune: Davos
 
+Delémont
+Comuni: Boécourt, Courrendlin, Courroux, Courtételle, Delémont, Develier, Rossemaison, Soyhières, Val Terbi
+
+Einsiedeln
+Comune: Einsiedeln
+
+Frauenfeld
+Comuni: Felben-Wellhausen, Frauenfeld, Gachnang
+
+Fribourg
+Comuni: Arconciel, Avry, Belfaux, Corminboeuf, Cottens (FR), Courtepin, Düdingen, Ependes (FR), Ferpicloz, Fribourg, Giffers, Givisiez, Granges-Paccot, Grolley,
+Hauterive (FR), La Brillaz, La Sonnaz, Le Gibloux, Le Mouret, Marly, Matran,
+Misery-Courtion, Neyruz (FR), Prez-vers-Noréaz, Senèdes, Tafers, Tentlingen,
+Villars-sur-Glâne, Villarsel-sur-Marly
+
+Genève
+Comuni: Aire-la-Ville, Anières, Arnex-sur-Nyon, Arzier, Avully, Avusy, Bardonnex, Bassins, Begnins, Bellevue, Bernex, Bogis-Bossey, Borex, Bursinel, Bursins,
+Carouge (GE), Cartigny, Chancy, Chavannes-de-Bogis, Chavannes-des-Bois, Choulex, Chéserex, Chêne-Bougeries, Chêne-Bourg, Coinsins, Collex-Bossy, Collonge-Bellerive, Cologny, Commugny, Confignon, Coppet, Corsier (GE),
+Crans-près-Céligny, Crassier, Céligny, Dardagny, Duillier, Dully, Eysins, Founex,
+Genolier, Genthod, Genève, Gilly, Gingins, Givrins, Gland, Grens, Gy, Hermance,
+Jussy, La Rippe, Laconnex, Lancy, Le Grand-Saconnex, Le Vaud, Meinier, Meyrin,
+Mies, Mont-sur-Rolle, Nyon, Onex, Perly-Certoux, Plan-les-Ouates, Prangins,
+Pregny-Chambésy, Presinge, Puplinge, Rolle, Russin, Saint-Cergue, Satigny,
+Signy-Avenex, Soral, Tannay, Thônex, Troinex, Trélex, Vandoeuvres, Vernier,
+Versoix, Veyrier, Vich
+Comuni esteri: Ambilly, Andilly, Annemasse, Arbusigny, Archamps, Arthaz-PontNotre-Dame, Ballaison, Beaumont, Bonne, Bons-en-Chablais, Bossey, Boëge,
+Cessy, Challex, Chens-sur-Léman, Chevry, Clarafond-Arcine, Collonges-sousSalève, Contamine-sur-Arve, Cornier, Cranves-Sales, Crozet, Divonne-les-Bains,
+Douvaine, Feigères, Ferney-Voltaire, Fillinges, Gaillard, Gex, Grilly, Habère-Poche,
 27
 
 725.116.21
 
 Strade e altre vie di trasporto e comunicazione
 
-Comuni esteri: Gex, Messery, Échenevex, Grilly, Chens-sur-Léman, Cessy, Douvaine, Crozet, Sauverny, Versonnex, Ballaison, Ségny, Bons-en-Chablais, Chevry,
-Loisin, Ornex, Veigy-Foncenex, Prévessin-Moëns, Sergy, Saint-Genis-Pouilly,
-Thoiry, Machilly, Ferney-Voltaire, Saint-Cergues, Saint-Jean-de-Gonville, Juvigny,
-Cranves-Sales, Ville-la-Grand, Lucinges, Ambilly, Annemasse, Vétraz-Monthoux,
-Gaillard, Fillinges, Bonne, Étrembières, Monnetier-Mornex, Arthaz-Pont-NotreDame, Reignier, Nangy, Bossey, Marcellaz, Saint-Julien-en-Genevois, Collongessous-Salève, Viry, Archamps, Feigères, Valleiry, Neydens, Pers-Jussy, Beaumont,
-Vers, Présilly, Andilly, Jonzier-Épagny, Saint-Blaise, Divonne-les-Bains
-Delémont
-Comuni: Courrendlin, Courroux, Delémont, Develier, Rossemaison, Soyhières,
-Vicques
-Città isolate
-Lyss, Langenthal, Einsiedeln, Davos, Martigny
+Jonzier-Épagny, Juvigny, La Tour, Loisin, Lucinges, Machilly, Marcellaz, Messery,
+Monnetier-Mornex, Nangy, Nernier, Neydens, Ornex, Peillonnex, Pers-Jussy, Présilly, Prévessin-Moëns, Reignier-Esery, Saint-Blaise, Saint-Cergues, Saint-GenisPouilly, Saint-Jean-de-Gonville, Saint-Jean-de-Tholome, Saint-Julien-en-Genevois,
+Sauverny, Scientrier, Sergy, Ségny, Thoiry, Valleiry, Veigy-Foncenex, Vers, Versonnex, Villard, Ville-en-Sallaz, Ville-la-Grand, Viry, Viuz-en-Sallaz, Vulbens,
+Vétraz-Monthoux, Yvoire, Échenevex, Étrembières
+
+Glarus
+Comuni: Glarus, Glarus Nord
+
+Grenchen
+Comuni: Bettlach, Grenchen, Lengnau (BE)
+
+Interlaken
+Comuni: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
+(BE), Unterseen, Wilderswil
+
+Kreuzlingen
+Comuni: Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
+Comuni esteri: Allensbach, Konstanz, Universitätsstadt, Reichenau
+
+La Chaux-de-Fonds – Le Locle
+Comuni: La Chaux-de-Fonds, Le Locle, Les Brenets
+Comuni esteri: Les Fins, Montlebon, Morteau, Villers-le-Lac
+
+Lachen
+Comuni: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen, Wangen
+(SZ)
+
+Langenthal
+Comune: Langenthal
 
 28
 
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
 725.116.21
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata nel traffico stradale. O
+Lausanne
+Comuni: Aclens, Apples, Assens, Aubonne, Belmont-sur-Lausanne, Bercher, Bioley-Orjulaz, Bottens, Bourg-en-Lavaux, Boussens, Bremblens, Bretigny-surMorrens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-prèsRenens, Chavornay, Cheseaux-sur-Lausanne, Chexbres, Chigny, Cossonay, Crissier,
+Cugy (VD), Daillens, Denens, Denges, Echallens, Echandens, Echichens, Eclépens,
+Ecublens (VD), Epalinges, Etagnières, Etoy, Froideville, Gollion, Jorat-Menthue,
+Jorat-Mézières, Jouxtens-Mézery, La Sarraz, Lausanne, Le Mont-sur-Lausanne,
+Lonay, Lully (VD), Lussy-sur-Morges, Lutry, Mex (VD), Montilliez, Montpreveyres, Montricher, Morges, Morrens (VD), Pampigny, Paudex, Penthalaz, Penthaz,
+Poliez-Pittet, Prilly, Préverenges, Pully, Renens (VD), Rivaz, Romanel-surLausanne, Romanel-sur-Morges, Saint-Barthélemy (VD), Saint-Prex, Saint-Sulpice
+(VD), Savigny, Servion, Sullens, Tolochenaz, Villars-Sainte-Croix, Villars-leTerroir, Villars-sous-Yens, Vuarrens, Vufflens-la-Ville, Vufflens-le-Château, Yens
+
+Lenzburg
+Comuni: Holderbank (AG), Hunzenschwil, Lenzburg, Möriken-Wildegg, Niederlenz, Rupperswil, Schafisheim, Staufen
+
+Locarno
+Comuni: Ascona, Avegno Gordevio, Brione sopra Minusio, Centovalli, Cugnasco-Gerra, Gambarogno, Gordola, Lavertezzo, Locarno, Losone, Maggia, Minusio,
+Muralto, Orselina, Ronco sopra Ascona, Tenero-Contra, Terre di Pedemonte
+
+Lugano
+Comuni: Agno, Alto Malcantone, Aranno, Bedano, Bedigliora, Bioggio, Bissone,
+Cademario, Cadempino, Canobbio, Capriasca, Caslano, Collina d’Oro, Comano,
+Croglio, Cureglia, Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso, Manno,
+Maroggia, Massagno, Melano, Melide, Mezzovico-Vira, Monteceneri, Monteggio,
+Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte
+Tresa, Porza, Pura, Rovio, Savosa, Sorengo, Torricella-Taverne, Vernate, Vezia,
+Vico Morcote
+Comuni esteri: Bene Lario, Cadegliano-Viconago, Campione d’Italia, Carlazzo,
+Corrido, Cremenaga, Cugliate-Fabiasco, Lavena Ponte Tresa, Marchirolo, Porlezza,
+San Bartolomeo Val Cavargna, Valsolda
+
+29
+
+725.116.21
+
+Strade e altre vie di trasporto e comunicazione
+
+Luzern
+Comuni: Adligenswil, Buchrain, Dierikon, Ebikon, Emmen, Eschenbach (LU),
+Gisikon, Hergiswil (NW), Hildisrieden, Honau, Horw, Inwil, Kriens, Küssnacht
+(SZ), Luzern, Malters, Meggen, Neuenkirch, Rain, Root, Rothenburg, Udligenswil
+
+Lyss
+Comune: Lyss
+
+Martigny
+Comuni: Martigny, Martigny-Combe
+
+Monthey
+Comuni: Aigle, Bex, Collombey-Muraz, Massongex, Monthey, Ollon, Troistorrents
+
+Neuchâtel
+Comuni: Bevaix, Boudry, Corcelles-Cormondrèche, Cornaux, Cortaillod, Cressier
+(NE), Hauterive (NE), La Tène, Le Landeron, Milvignes, Neuchâtel, Peseux, Rochefort, Saint-Blaise, Val-de-Ruz, Valangin
+
+Olten–Zofingen
+Comuni: Aarburg, Boningen, Brittnau, Dulliken, Däniken, Egerkingen, Gunzgen,
+Hägendorf, Härkingen, Kappel (SO), Lostorf, Neuendorf, Niederbuchsiten, Oberbuchsiten, Obergösgen, Oftringen, Olten, Rickenbach (SO), Rothrist, Starrkirch-Wil,
+Strengelbach, Trimbach, Wangen bei Olten, Wikon, Winznau, Zofingen
+
+Rapperswil-Jona–Rüti
+Comuni: Dürnten, Eschenbach (SG), Rapperswil-Jona, Rüti (ZH), Schmerikon,
+Uznach
+
+Rheintal
+Comuni: Altstätten, Au (SG), Balgach, Berneck, Diepoldsau, Eichberg, Marbach
+(SG), Rebstein, St. Margrethen, Widnau
+Comuni esteri: Alberschwende, Altach, Bildstein, Bregenz, Dornbirn, Eichenberg,
+Feldkirch, Frastanz, Fraxern, Fußach, Gaißau, Göfis, Götzis, Hard, Hohenems,
+Hohenweiler, Höchst, Hörbranz, Kennelbach, Klaus, Koblach, Krumbach, Lange30
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
+725.116.21
+
+negg, Lauterach, Lingenau, Lochau, Lustenau, Meiningen, Mäder, Rankweil, Röthis,
+Satteins, Schwarzach, Sulz, Sulzberg, Viktorsberg, Weiler, Wolfurt, Zwischenwasser
+
+Sarnen
+Comune: Sarnen
+
+Schaffhausen
+Comuni: Beringen, Büttenhardt, Dachsen, Dörflingen, Feuerthalen, Flurlingen,
+Laufen-Uhwiesen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall,
+Schaffhausen, Siblingen, Stetten (SH), Thayngen
+Comune estere: Büsingen am Hochrhein
+
+Schwyz
+Comuni: Ingenbohl, Schwyz, Steinen
+
+Sierre
+Comuni: Chalais, Chippis, Crans-Montana, Miège, Sierre, Venthône, Veyras
+
+Sion
+Comuni: Arbaz, Ardon, Ayent, Conthey, Grimisuat, Grône, Saint-Léonard, Savièse,
+Sion, Vex, Veysonnaz, Vétroz
+
+Solothurn
+Comuni: Balm bei Günsberg, Bellach, Biberist, Deitingen, Derendingen, Feldbrunnen-St. Niklaus, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf, Kriegstetten,
+Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Oberdorf (SO), Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Solothurn, Subingen, Zielebach,
+Zuchwil
+
+St. Gallen
+Comuni: Andwil (SG), Berg (SG), Eggersriet, Flawil, Gaiserwald, Gossau (SG),
+Herisau, Mörschwil, Roggwil (TG), Speicher, St. Gallen, Teufen (AR), Untereggen,
+Waldstatt, Wittenbach
+
+31
+
+725.116.21
+
+Strade e altre vie di trasporto e comunicazione
+
+St.Moritz
+Comuni: Bever, Celerina/Schlarigna, La Punt-Chamues-ch, Pontresina, Samedan,
+Sils im Engadin/Segl, Silvaplana, St. Moritz
+
+Stans
+Comuni: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
+Stansstad
+
+Stein
+Comuni: Münchwilen (AG), Stein (AG), Wallbach
+Comune estere: Bad Säckingen
+
+Thun
+Comuni: Heimberg, Hilterfingen, Oberhofen am Thunersee, Seftigen, Spiez, Steffisburg, Thierachern, Thun, Uetendorf
+
+Vevey–Montreux
+Comuni: Attalens, Blonay, Bossonnens, Chardonne, Châtel-Saint-Denis, Corseaux,
+Corsier-sur-Vevey, Jongny, La Tour-de-Peilz, Montreux, Noville, Remaufens,
+Rennaz, Saint-Légier-La Chiésaz, Vevey, Veytaux, Villeneuve (VD)
+
+Wil
+Comuni: Eschlikon, Jonschwil, Münchwilen (TG), Oberbüren, Oberuzwil, Rickenbach (TG), Sirnach, Uzwil, Wil (SG), Wilen (TG), Zuzwil (SG)
+
+Winterthur
+Comuni: Dinhard, Elgg, Elsau, Henggart, Hettlingen, Neftenbach, Rickenbach (ZH),
+Seuzach, Wiesendangen, Winterthur, Zell (ZH)
+
+Wohlen
+Comuni: Villmergen, Waltenschwil, Wohlen (AG)
+
+32
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+e di altri mezzi a destinazione vincolata per il traffico stradale. O
+
+725.116.21
+
+Yverdon-les-Bains
+Comuni: Chamblon, Cheseaux-Noréaz, Grandson, Montagny-près-Yverdon, Treycovagnes, Valeyres-sous-Montagny, Yverdon-les-Bains, Yvonand
+
+Zug
+Comuni: Arth, Baar, Cham, Hünenberg, Knonau, Meierskappel, Neuheim, Oberrüti,
+Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil, Zug
+
+Zürich
+Comuni: Adliswil, Aesch (ZH), Aeugst am Albis, Affoltern am Albis, Arni (AG),
+Bachenbülach, Bassersdorf, Bellikon, Bergdietikon, Berikon, Birmensdorf (ZH),
+Bonstetten, Boppelsen, Bremgarten (AG), Brütten, Bubikon, Buchberg, Buchs (ZH),
+Bäretswil, Bülach, Dielsdorf, Dietikon, Dietlikon, Dällikon, Dänikon, Dättlikon,
+Dübendorf, Egg, Eggenwil, Eglisau, Ehrendingen, Embrach, Erlenbach (ZH), Fehraltorf, Feusisberg, Fischbach-Göslikon, Freienbach, Freienstein-Teufen, Fällanden,
+Geroldswil, Glattfelden, Gossau (ZH), Greifensee, Grüningen, Hausen am Albis,
+Hedingen, Herrliberg, Hinwil, Hittnau, Hochfelden, Hombrechtikon, Horgen, Höri,
+Hüntwangen, Hüttikon, Illnau-Effretikon, Islisberg, Jonen, Kaiserstuhl, Kappel am
+Albis, Kilchberg (ZH), Killwangen, Kloten, Künten, Küsnacht (ZH), Langnau am
+Albis, Lindau, Lufingen, Maschwanden, Maur, Meilen, Mettmenstetten, Männedorf,
+Mönchaltorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Nürensdorf,
+Oberembrach, Oberengstringen, Oberglatt, Oberlunkhofen, Oberrieden, Oberweningen, Oberwil-Lieli, Obfelden, Oetwil am See, Oetwil an der Limmat, Opfikon,
+Otelfingen, Ottenbach, Pfungen, Pfäffikon, Rafz, Regensberg, Regensdorf, Remetschwil, Richterswil, Rifferswil, Rorbas, Rottenschwil, Rudolfstetten-Friedlisberg,
+Russikon, Rümlang, Rüschlikon, Schleinikon, Schlieren, Schneisingen, Schwerzenbach, Schöfflisdorf, Seegräben, Spreitenbach, Stadel, Stallikon, Steinmaur, Stäfa,
+Thalwil, Uetikon am See, Uitikon, Unterengstringen, Unterlunkhofen, Urdorf, Uster,
+Volketswil, Wallisellen, Wangen-Brüttisellen, Wasterkingen, Weiach, Weiningen
+(ZH), Weisslingen, Wettswil am Albis, Wetzikon (ZH), Widen, Wil (ZH), Winkel,
+Wollerau, Wädenswil, Würenlos, Zollikon, Zufikon, Zumikon, Zürich
+
+33
+
+725.116.21
+
+Strade e altre vie di trasporto e comunicazione
 
 Allegato 5
 (art. 28 e 31)
@@ -2630,8 +2950,11 @@ UR
 SZ
 …
 CH
+1
+2
+3
 
-29
+34
 
 Totale oneri
 stradali dei
@@ -2728,8 +3051,6 @@ Ripartizione in Fr.
 …
 141 229 360
 
-725.116.21
-
-30
-
-Strade e altre vie di trasporto e comunicazione
+Calcolo: valore «media oneri stradali» * 100/ø «media oneri stradali»
+Calcolo: valore «somma da ripartire» * valore «indice»/100
+Calcolo: valore «coefficiente»/totale «coefficiente» * totale «somma da ripartire»

@@ -5,38 +5,75 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 725.116.21
 Verordnung
-über die Verwendung der
-zweckgebundenen Mineralölsteuer im Strassenverkehr1
+über die Verwendung der zweckgebundenen
+Mineralölsteuer und weiterer für den Strassenverkehr
+zweckgebundener Mittel 1
 (MinVV)
-vom 7. November 2007 (Stand am 1. Januar 2016)
+vom 7. November 2007 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48, 49a Absatz 3, 60 und 62a Absatz 3 des Bundesgesetzes
 vom 8. März 19602 über die Nationalstrassen (NSG),
-die Artikel 12 Absatz 1, 13 Absatz 3, 17b Absatz 2 und 38 des
+und auf die Artikel 12 Absatz 1, 13 Absatz 3, 14 Absatz 2, 17b Absatz 2 und 38 des
 Bundesgesetzes vom 22. März 19853 über die Verwendung der zweckgebundenen
-Mineralölsteuer (MinVG)
-sowie die Artikel 8 Absatz 2 und 16 des Infrastrukturfondsgesetzes vom
-6. Oktober 20064 (IFG),
+Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener
+Mittel (MinVG),4
 verordnet:
 
 1. Kapitel: Gegenstand
 Art. 1
 1 Diese Verordnung regelt die Verwendung der zweckgebundenen Mineralölsteuer
 
-für die Finanzierung der Nationalstrassen, für die Beiträge an die Kosten der Hauptstrassen, für die Beiträge an Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen und für die nicht werkgebundenen
-Beiträge sowie die Finanzaufsicht im Bereich der Nationalstrassen.
+und der weiteren für den Strassenverkehr zweckgebundenen Mittel für:
+a.
+
+die Finanzierung der Nationalstrassen;
+
+b.
+
+die Beiträge an die Kosten der Hauptstrassen;
+
+c.
+
+die Beiträge an Massnahmen zur Verbesserung der Verkehrsinfrastruktur in
+Städten und Agglomerationen;
+
+d.
+
+die nicht werkgebundenen Beiträge.5
+
 2 Nicht
 
 durch diese Verordnung geregelt werden die übrigen werkgebundenen
 Beiträge und die Beiträge an die Forschung im Strassenwesen.
+
+AS 2007 5987
+1
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+2
+SR 725.11
+3
+SR 725.116.2
+4
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+5
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+
+1
+
+725.116.21
+
+Verkehrswege
 
 2. Kapitel: Nationalstrassen
 1. Abschnitt: Bau und Ausbau
@@ -46,28 +83,12 @@ Festlegung der Bau- und Ausbaukosten
 
 Im Ausführungsprojekt wird festgelegt, welche Aufwendungen ganz oder teilweise
 als Bau- und Ausbaukosten gelten.
-AS 2007 5987
-1
-Fassung gemäss Art. 12 der V vom 29. Juni 2011 über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr, in Kraft seit 1. Aug. 2011
-(AS 2011 3473).
-2
-SR 725.11
-3
-SR 725.116.2
-4
-SR 725.13
-
-1
-
-725.116.21
-Art. 35
-
-Verkehrswege
+Art. 36
 
 Interessen des Natur- und Heimatschutzes
 
 Die Aufwendungen für die Erfüllung von Aufgaben zum Schutz von Interessen nach
-Artikel 3 Absatz 1 des Bundesgesetzes vom 1. Juli 19666 über den Natur- und Heimatschutz gelten als Bau- und Ausbaukosten.
+Artikel 3 Absatz 1 des Bundesgesetzes vom 1. Juli 19667 über den Natur- und Heimatschutz gelten als Bau- und Ausbaukosten.
 Art. 4
 
 Verteilung der Kosten von Anpassungen an militärischen
@@ -84,9 +105,7 @@ c. dem Militärflugwesen dienen (Militärflugplätze usw.);
 
 2.
 
-unterirdische militärische Anlagen sowie die Einrichtungen (Leitungen,
-Zugangswege, Tarnungen usw.), die ihren Betrieb und ihre Sicherheit
-gewährleisten;
+unterirdische militärische Anlagen sowie die Einrichtungen (Leitungen, Zugangswege, Tarnungen usw.), die ihren Betrieb und ihre Sicherheit gewährleisten;
 
 3.
 
@@ -101,6 +120,66 @@ erwachsen.
 3 Die Kosten neuer oder in Ergänzung eines Verteidigungsdispositivs notwendiger
 
 Anlagen an Nationalstrassen gehen zu Lasten der Militärkredite.
+Art. 4a8
+
+Anlagen im Interesse der Kantone oder von Dritten
+
+1 Bei Anlagen im Sinne von Artikel 6 NSG, die auf Wunsch der Kantone oder
+
+Dritter erstellt werden und überwiegend kantonalen, regionalen oder lokalen Interessen dienen (Art. 8 Abs. 3 MinVG), ist das Bundesamt für Strassen (ASTRA) insbe6
+7
+8
+
+2
+
+Fassung gemäss Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4605).
+SR 451
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
+725.116.21
+
+sondere für deren Beurteilung und Realisierung sowie für die Festlegung des Zeitpunktes der Umsetzung zuständig. Es berücksichtigt dabei nebst den kantonalen,
+regionalen oder lokalen Interessen insbesondere:
+a.
+
+den Nutzen der Anlage für die Nationalstrasse;
+
+b.
+
+allfällige der Anlage entgegenstehende öffentliche oder private Interessen;
+
+c.
+
+die weitere Planung für den Bau, Ausbau, Betrieb und Unterhalt der Nationalstrassen.
+
+2 Die Mehrkosten, die dem Bund für den baulichen und den betrieblichen Unterhalt
+
+der Anlage entstehen, werden kapitalisiert. Von den Mehrkosten werden die Investitionen abgezogen, die der Bund durch die Anlage vermeiden kann, wenn die Investitionen in funktionaler, zeitlicher und räumlicher Nähe dazu liegen. Der Kapitalisierungszinsfuss entspricht dem arithmetischen Mittel der Rendite der 10-jährigen
+Obligationen der Eidgenossenschaft der letzten 5 Jahre. Der Zeitwert der jährlichen
+Mehrkosten berechnet sich in der Regel über 25 Jahre.
+3 Nach Fertigstellung der Anlage entgelten die Kantone beziehungsweise Dritte dem
+
+Bund die Mehrkosten mit einer einmaligen Zahlung. Das ASTRA kann Zahlungen
+in Raten gestatten.
+4 Bei mehreren Beteiligten werden die Kosten proportional zum entstehenden Nut-
+
+zen zugeteilt.
+5 Eine allfällige Beteiligung des Bundes an den anrechenbaren Kosten richtet sich:
+
+a.
+
+bei Ausbauschritten nach Artikel 5 Absatz 1 Buchstabe a Ziffer 2 des Bundesgesetzes vom 30. September 20169 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr: nach dem Nutzen, den die Anlage im
+Vergleich zur Basisvariante des Bundes zusätzlich aufweist.
+
+b.
+
+in den übrigen Fällen: nach dem Nutzen der Anlage für die Nationalstrasse.
+
 Art. 5
 
 Beitragssätze
@@ -115,20 +194,16 @@ Landerwerb
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) regelt die Einzelheiten des Landerwerbs bei der Fertigstellung des
 beschlossenen Nationalstrassennetzes.
 
-5
-6
+9
 
-2
+SR 725.13
 
-Fassung gemäss Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4605).
-SR 451
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
-
-Art. 7
+3
 
 725.116.21
+Art. 7
+
+Verkehrswege
 
 Auszahlung
 
@@ -147,7 +222,7 @@ Art. 8
 
 a.
 
-die Bestandteile der Nationalstrassen nach Artikel 2 der Nationalstrassenverordnung vom 7. November 20077 (NSV), ausgenommen Nebenanlagen;
+die Bestandteile der Nationalstrassen nach Artikel 2 der Nationalstrassenverordnung vom 7. November 200710 (NSV), ausgenommen Nebenanlagen;
 
 b.
 
@@ -155,9 +230,7 @@ die der Nationalstrasse dienenden weiteren Anlagen ungeachtet der Eigentumsverh�
 anderen Verkehrswegen und Leitungen, Unterhaltswege und Zufahrten für
 Unterhaltsarbeiten, Vorfluter, Entwässerungen, Bach- und Flussverbauungen.
 
-2 Das Bundesamt für Strassen (ASTRA) legt im Einzelfall fest, welche Kosten als
-
-Unterhaltskosten gelten.
+2 Das ASTRA setzt im Einzelfall fest, welche Kosten als Unterhaltskosten gelten.11
 3 Bei gemeinsam mit Dritten genutzten Anlagen setzt das ASTRA die Beteiligung
 
 des Bundes an den Kosten nach Massgabe des Interesses der Nationalstrasse fest.
@@ -176,21 +249,26 @@ Betrieblicher und projektfreier baulicher Unterhalt
 Aufwendungen für:
 a.
 
-7
-8
+10
+11
+12
 
-die Bestandteile der Nationalstrassen nach Artikel 2 NSV8, ausgenommen
+4
+
+die Bestandteile der Nationalstrassen nach Artikel 2 NSV12, ausgenommen
 die Fahrbahn eines unter- oder überführenden Verkehrsweges, die Nebenanlagen, die polizeilichen Betriebsmittel der Zentren für Schwerverkehrskontrollen sowie die Einrichtungen für die anderen Verkehrskontrollen;
 
 SR 725.111
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
 SR 725.111
 
-3
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
-725.116.21
 b.
 
-Verkehrswege
+725.116.21
 
 die der Nationalstrasse dienenden weiteren Anlagen ungeachtet der Eigentumsverhältnisse nach Artikel 8 Absatz 1 Buchstabe b dieser Verordnung.
 
@@ -209,7 +287,7 @@ Kosten für die Ermittlung der Immissionen
 
 1 Die Kosten für die Ermittlung der Immissionen nach Artikel 27 der Luftreinhalte-
 
-Verordnung vom 16. Dezember 19859 werden gemäss dem Anteil vergütet, den der
+Verordnung vom 16. Dezember 198513 werden gemäss dem Anteil vergütet, den der
 Strassenverkehr auf den Nationalstrassen an der Luftverunreinigung hat.
 2 Das ASTRA kann mit den Kantonen Leistungsvereinbarungen abschliessen. In der
 
@@ -243,20 +321,21 @@ Finanzkontrolle durch die Kantone
 
 ihre die Nationalstrassen betreffenden Tätigkeiten, soweit sie vom Bund mitfinanziert werden, durch ein Finanzkontrollorgan überprüfen zu lassen, insbesondere den
 Landerwerb sowie die Vergabe und die Ausführung von Bauarbeiten.
+
+13
+
+SR 814.318.142.1
+
+5
+
+725.116.21
+
+Verkehrswege
+
 2 Das kantonale Finanzkontrollorgan wacht insbesondere darüber, dass die Pflicht
 
 zur wirtschaftlichen Verwendung der zur Verfügung stehenden Mittel von allen
 Vollzugsorganen eingehalten wird.
-9
-
-4
-
-SR 814.318.142.1
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
-
-725.116.21
-
 3 Die Revisionsberichte der kantonalen Finanzkontrollorgane sind dem ASTRA und
 
 der Eidgenössischen Finanzkontrolle auf Verlangen zur Verfügung zu stellen.
@@ -298,28 +377,58 @@ Art. 17
 Beitragsbemessung
 
 1 Die prozentualen Anteile der Kantone am Jahreskredit sind in Anhang 2 festgelegt.
-2 Sie bemessen sich nach der gewichteten Strassenlänge, wobei der Faktor Verkehrs-
+2 Sie bemessen sich nach der gewichteten Strassenlänge, wobei das Kriterium Ver-
 
-stärke je nach Verkehrsaufkommen bis zu einem Gewicht acht, der Faktor Höhenlage und Bergstrassencharakter je nach Topografie bis zu einem Gewicht sechs
-bewertet ist. Der Faktor Höhenlage und Bergstrassencharakter wird viermal höher
-gewichtet als der Faktor Verkehrsstärke (Art. 14 Abs. 3 IFG).
+kehrsstärke je nach Verkehrsaufkommen bis zu einem Gewicht acht und das Kriterium Höhenlage und Bergstrassencharakter je nach Topografie bis zu einem Gewicht
+sechs bewertet ist.14
+
+14
+
+6
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
+725.116.21
+
 3 Das UVEK kann Anhang 2 anpassen, wenn sich einzelne Faktoren geringfügig
 
 ändern.
-
-5
-
-725.116.21
-Art. 18
-
-Verkehrswege
+Art. 1815
 
 Hauptstrassen in Berggebieten und Randregionen
 
-Die Kantone mit Hauptstrassen in Berggebieten und Randregionen, die Pauschalbeiträge nach Artikel 8 IFG erhalten, sind in Anhang 3 bezeichnet.
+Die Kantone mit Hauptstrassen in Berggebieten und Randregionen, die Pauschalbeiträge nach Artikel 14 MinVG erhalten, sind in Anhang 3 bezeichnet.
 
-4. Kapitel:
-Beiträge an Verkehrsinfrastrukturen in Städten und Agglomerationen
+4. Kapitel: Verkehrsinfrastrukturen in Städten und Agglomerationen16
+Art. 18a17
+
+Programm Agglomerationsverkehr
+
+1 Die Verkehrsinfrastrukturen, die zu einem effizienteren und nachhaltigeren Ge-
+
+samtverkehrssystem in Städten und Agglomerationen führen (Art. 17a MinVG),
+werden im Rahmen eines Entwicklungsprogramms (Programm Agglomerationsverkehr) unterstützt.
+2 Der Nachweis, dass die Voraussetzungen nach Artikel 17c MinVG erfüllt sind, ist
+mit einem Agglomerationsprogramm zu erbringen.
+3 Das UVEK legt die Anforderungen an die Agglomerationsprogramme fest und
+
+regelt insbesondere:
+a.
+
+das Verfahren für die Einreichung der Agglomerationsprogamme;
+
+b.
+
+die Kriterien für die Prüfung der Agglomerationsprogramme;
+
+c.
+
+die Rechte und Mitwirkungspflichten der Trägerschaften.
+
 Art. 19
 
 Beitragsberechtigte Städte und Agglomerationen
@@ -327,24 +436,87 @@ Beitragsberechtigte Städte und Agglomerationen
 1 Die beitragsberechtigten Städte und Agglomerationen nach Artikel 17b Absatz 2
 
 MinVG sind in Anhang 4 festgelegt.
-2 Beitragsberechtigt
+2 Beitragsberechtigt sind auch ganz oder teilweise ausserhalb einer Stadt oder Ag-
 
-sind auch ganz oder teilweise ausserhalb einer Stadt oder
-Agglomeration liegende Teile von Massnahmen beziehungsweise von Massnahmenpaketen, wenn deren Nutzen grösstenteils innerhalb der angrenzenden Agglomeration oder Agglomerationen anfällt.
+glomeration liegende Teile von Massnahmen beziehungsweise von Massnahmenpaketen, wenn deren Nutzen grösstenteils innerhalb der angrenzenden Agglomeration oder Agglomerationen anfällt.
+3 Fusionieren mehrere Gemeinden, die alle in Anhang 4 aufgeführt sind, zu einer
 
-3 Das UVEK kann Anhang 4 bei Gemeindefusionen anpassen.
+neuen Gemeinde, so gilt die neu gebildete Gemeinde als beitragsberechtigt. Fusioniert eine Gemeinde, die in Anhang 4 aufgeführt ist, mit einer Gemeinde, die nicht
 
-Art. 20
+15
+16
+17
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+
+7
+
+725.116.21
+
+Verkehrswege
+
+in Anhang 4 aufgeführt ist, so entscheidet das UVEK darüber, ob die neu gebildete
+Gemeinde beitragsberechtigt ist, und passt Anhang 4 entsprechend an.18
+4 Fusioniert eine Gemeinde, die in Anhang 4 aufgeführt ist, während der Erarbeitung
+
+oder Prüfung eines Agglomerationsprogramms mit einer Gemeinde, die nicht in
+Anhang 4 aufgeführt ist, so bleibt die Beitragsberechtigung für dieses Agglomerationsprogramm bestehen.19
+Art. 2020
 
 Gesuche
 
-Die Gesuche um Bundesbeiträge an Verkehrsinfrastrukturen sind zusammen mit
-dem entsprechenden Agglomerationsprogramm dem Bundesamt für Raumentwicklung einzureichen.
+Die Gesuche um Beiträge an Verkehrsinfrastrukturen in Städten und Agglomerationen sind im Rahmen des Agglomerationsprogramms dem Bundesamt für Raumentwicklung einzureichen.
+Art. 21a21
+
+Pauschale Bundesbeiträge
+
+1 In den folgenden Massnahmenkategorien werden für Massnahmen mit Investiti-
+
+onskosten bis zu einer bestimmten Höhe die Bundesbeiträge pauschal ausgerichtet:
+a.
+
+Langsamverkehr;
+
+b.
+
+Aufwertung und Sicherheit des Strassenraums;
+
+c.
+
+Verkehrssystemmanagement;
+
+d.
+
+Aufwertung von Tram- und Bushaltestellen.
+
+2 Das UVEK regelt im Einvernehmen mit dem Eidgenössischen Finanzdepartement
+
+die Höhe der Investitionskosten, bis zu der die Bundesbeiträge pauschal ausgerichtet
+werden.
+3 Es regelt die Berechnung der pauschalen Bundesbeiträge oder legt Ansätze fest.
+
+Die Berechnung und die Festlegung beruhen auf der Qualität der Konzeption der
+Massnahmen und auf standardisierten Kosten pro Leistungseinheit.
+4 In begründeten Fällen kann das UVEK auf die Pauschalisierung verzichten und
+
+den Bundesbeitrag nach Artikel 21 berechnen.
 Art. 21
 
 Anrechenbare Kosten
 
 1 Für die Berechnung der Bundesbeiträge sind folgende Kosten anrechenbar:
+
+18
+19
+20
+21
+
+8
 
 a.
 
@@ -353,6 +525,20 @@ die Kosten der Projektierung, der Bauleitung und der Aufsicht;
 b.
 
 die Kosten des Landerwerbs mit den dem Projekt anzulastenden Aufwendungen für Landumlegungen;
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
+725.116.21
 
 c.
 
@@ -364,8 +550,6 @@ die Kosten für Umwelt- und Landschaftsschutzmassnahmen sowie für
 Schutzmassnahmen gegen Naturgewalten.
 
 2 Nicht anrechenbar sind:
-
-6
 
 a.
 
@@ -382,16 +566,13 @@ c.
 
 die Kosten der Beschaffung und die Verzinsung von Baukrediten.
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
-
-Art. 22
-
-725.116.21
+Art. 2222
 
 Höhe der Beteiligung
 
-Die Beteiligung des Bundes an den Agglomerationsprogrammen beträgt abhängig
-von deren Gesamtwirkung 30–50 Prozent der nachgewiesenen anrechenbaren Kosten, maximal jedoch den von der Bundesversammlung festgelegten Höchstbetrag.
+Die Beteiligung des Bundes an den Agglomerationsprogrammen beträgt, abhängig
+von deren Gesamtwirkung, 30–50 Prozent der Summe der nachgewiesenen anrechenbaren Kosten nach Artikel 21 und des vom Bund festgelegten Gesamtbetrags
+für die Massnahmen nach Artikel 21a, überschreitet jedoch nicht den von der Bundesversammlung festgelegten Höchstbeitrag.
 Art. 23
 
 Trägerschaft
@@ -413,50 +594,44 @@ beschluss der Bundesversammlung, nach Anhörung der Eidgenössischen Finanzverwa
 
 nahmen und Massnahmenpakete, Zeitplan, Bundesbeitrag, Anforderungen an die
 Berichterstattung, Zuständigkeiten und Verantwortlichkeiten, Anpassungsmodalitäten, Regelungen bei Nichterfüllung der Vereinbarung sowie Geltungsdauer.
-3 Für die Begleitung von Projekten des Schienenverkehrs beziehungsweise Projekten
-
-des öffentlichen Verkehrs ist das Bundesamt für Verkehr zuständig.
+3 …23
 4 Gestützt auf die Leistungsvereinbarung vereinbart das zuständige Bundesamt mit
 
-der Trägerschaft für die baureifen Massnahmen die Auszahlungsmodalitäten in der
-Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die
-Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft).10
-5 Geht
+der Trägerschaft die Auszahlungsmodalitäten für die baureifen Massnahmen in der
+22
+23
 
-die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom
-20. Dezember 195711, so können bedingt rückzahlbare, zinslose Darlehen gewährt
-werden.
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6801).
 
-6 Das Bundesamt für Raumentwicklung überprüft die Einhaltung der Leistungsver-
-
-einbarungen periodisch.
-Art. 24a12
-
-Vorfinanzierung durch die Trägerschaft
-
-1 Die Vorfinanzierung durch die Trägerschaft kann vereinbart werden, wenn:
-
-10
-11
-12
-
-Fassung gemäss Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
-(AS 2011 491).
-SR 742.101
-Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
-(AS 2011 491).
-
-7
+9
 
 725.116.21
 
 Verkehrswege
 
-a.
+Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die
+Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft). Die Massnahmen mit pauschalem Bundesbeitrag
+müssen zum Zeitpunkt des Abschlusses der Finanzierungsvereinbarung noch nicht
+baureif sein.24
+5 Geht
 
-das Agglomerationsprogramm im entsprechenden Bundesbeschluss über die
-Freigabe der Mittel für das Programm Agglomerationsverkehr die Massnahme enthält;
+die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom
+20. Dezember 195725, so können bedingt rückzahlbare, zinslose Darlehen gewährt
+werden.
 
+6 …26
+
+Art. 24a27
+
+Vorfinanzierung durch die Trägerschaft
+
+1 Die Vorfinanzierung durch die Trägerschaft kann vereinbart werden, wenn:
+
+a.28 das Agglomerationsprogramm im entsprechenden Bundesbeschluss zum
+Programm Agglomerationsverkehr die Massnahme enthält;
 b.
 
 die Vorfinanzierung den Bundesbeitrag für eine einzelne Massnahme oder
@@ -467,11 +642,8 @@ c.
 die Massnahme oder das Massnahmenpaket den Grundgedanken des Agglomerationsprogramms und insbesondere die im Agglomerationsprogramm
 festgehaltene Prioritätensetzung respektiert;
 
-d.
-
-die Finanzierungsvereinbarung vorsieht, dass sich der Termin für die Auszahlung des Bundesbeitrags nach den finanziellen Rahmenbedingungen des
-Infrastrukturfonds richtet; und
-
+d.29 die Finanzierungsvereinbarung vorsieht, dass sich der Termin für die Auszahlung des Bundesbeitrags nach den finanziellen Rahmenbedingungen des
+Fonds für die Nationalstrassen und den Agglomerationsverkehr richtet; und
 e.
 
 die Finanzierungsvereinbarung vorsieht, dass die Zinsen, die der Trägerschaft durch die Vorfinanzierung entstehen, vom Bund nicht übernommen
@@ -487,10 +659,37 @@ Zuständigkeit für dringende Projekte
 1 Für die Begleitung und die Finanzkontrolle der dringenden Projekte des Schienen-
 
 verkehrs und des öffentlichen Verkehrs ist das Bundesamt für Verkehr zuständig.
-2 Die
 
-Beiträge und die Modalitäten für dringende Projekte gemäss Artikel 7
-Absatz 1 IFG werden vom zuständigen Bundesamt bei Projekten des Strassenverkehrs verfügt beziehungsweise bei Projekten des Schienenverkehrs vereinbart.
+24
+25
+26
+27
+28
+29
+
+10
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+SR 742.101
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6801).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
+(AS 2011 491).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
+725.116.21
+
+2 Die Beiträge und die Modalitäten für dringende Projekte gemäss Artikel 7 Ab-
+
+satz 1 IFG werden vom zuständigen Bundesamt bei Projekten des Strassenverkehrs
+verfügt beziehungsweise bei Projekten des Schienenverkehrs vereinbart.
 
 5. Kapitel: Nicht werkgebundene Beiträge
 Art. 26
@@ -519,13 +718,6 @@ Verteilschlüssel für die allgemeinen Beiträge
 1 Die für allgemeine Beiträge im Strassenwesen verfügbaren Mittel werden wie folgt
 
 auf die Kantone verteilt:
-
-8
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
-
-725.116.21
-
 a.
 
 60 Prozent nach der Strassenlänge, und zwar:
@@ -550,8 +742,7 @@ das Hauptstrassennetz nach Anhang 2;
 
 b.
 
-die Kantonsstrassen, abzüglich Hauptstrassen, sowie die übrigen dem
-Motorfahrzeugverkehr geöffneten Strassen nach den Erhebungen des Bundesamtes für Statistik.
+die Kantonsstrassen, abzüglich Hauptstrassen, sowie die übrigen dem Motorfahrzeugverkehr geöffneten Strassen nach den Erhebungen des Bundesamtes für Statistik.
 
 Art. 30
 
@@ -560,7 +751,14 @@ Strassenlasten
 1 Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantons-
 
 strassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie
-die Ausgaben der Kantone nach Anhang 1 NSV13 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die
+
+11
+
+725.116.21
+
+Verkehrswege
+
+die Ausgaben der Kantone nach Anhang 1 NSV30 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die
 statistische Daten verfügbar sind.
 2 Als Ausgaben gelten die gemäss Strassenrechnung geleisteten Aufwendungen für
 
@@ -592,16 +790,6 @@ Beiträge an Kantone ohne Nationalstrassen
 nerrhoden.
 2 Der Anteil für Beiträge an Kantone ohne Nationalstrassen wird wie folgt verteilt:
 
-13
-
-SR 725.111
-
-9
-
-725.116.21
-
-Verkehrswege
-
 a.
 
 60 Prozent nach den Strassenlängen der Kantone;
@@ -627,20 +815,34 @@ Einvernehmen mit der Eidgenössischen Finanzverwaltung.
 
 der Buchhaltung und der Finanzübersichten im Rahmen der Bestimmungen über den
 Kassen-, Zahlungs- und Buchhaltungsdienst in der Bundesverwaltung.
-3 Es verwaltet den Infrastrukturfonds und bestimmt im Einvernehmen mit der Eid-
 
-genössischen Finanzverwaltung den Index, das Verfahren und den Nachweis der
-Teuerung.
+30
+
+12
+
+SR 725.111
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
+725.116.21
+
+3 Es verwaltet den Fonds für die Nationalstrassen und den Agglomerationsverkehr
+
+und bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung den
+Index, das Verfahren und den Nachweis der Teuerung.31
 4 Es erlässt im Einvernehmen mit dem Eidgenössischen Finanzdepartement und der
 
 Eidgenössischen Finanzkontrolle die zur Ausführung der Finanzaufsicht erforderlichen Weisungen und sorgt für die Koordination der Kontrolltätigkeit.
+5 Das Bundesamt für Raumentwicklung prüft die Agglomerationsprogramme, bereitet die Leistungsvereinbarungen vor und überprüft periodisch deren Einhaltung.32
+
 Art. 33
 
 Übergangsbestimmungen
 
 1 Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3
 
-und 4 NSV14 gilt bezüglich Entschädigung folgende Regelung:
+und 4 NSV33 gilt bezüglich Entschädigung folgende Regelung:
 a.
 
 Bei Grundstücken ist der Bund in der Höhe seines Anteils beim Erwerb des
@@ -663,16 +865,6 @@ Absatz 1 zu beteiligen. Die Entschädigungen nach Absatz 1 werden angerechnet.
 Kantone anteilsmässig aufgrund des seinerzeitigen Anteils an den Erwerbs- und
 Baukosten zu entschädigen. Die Entschädigungspflicht erlischt 15 Jahre nach der
 Eigentumsübertragung auf den Bund.
-14
-
-10
-
-SR 725.111
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
-
-725.116.21
-
 4 Bei gemischt genutzten Gebäuden gelten die Absätze 1 und 2 sinngemäss.
 5 Ist die Entschädigung streitig, so erlässt das ASTRA eine Verfügung.
 6 Das UVEK bestimmt, ob und in welchem Umfang die Kosten für Infrastrukturen,
@@ -683,8 +875,32 @@ dienen, rückwirkend durch den Bund übernommen werden.
 
 der Kosten der Kantone, maximal jedoch 50 Prozent des Jahresgrundlohnes pro
 betroffene Person. Bei vorzeitiger Pensionierung beträgt die Beteiligung maximal
+
+31
+32
+33
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+SR 725.111
+
+13
+
+725.116.21
+
+Verkehrswege
+
 50 Prozent des doppelten Jahresgrundlohnes. Für Kosten, welche vor dem 1. Juli
 2007 und nach dem 1. Januar 2011 anfallen, entfällt die Beteiligung.
+Art. 33a34
+
+Übergangsbestimmung zur Änderung vom 22. November 2017
+
+Für die Begleitung von Projekten des Schienenverkehrs beziehungsweise Projekten
+des öffentlichen Verkehrs, für die der Bund die Freigabe der Mittel vor dem
+1. Januar 2016 beschlossen hat, bleibt das Bundesamt für Verkehr zuständig.
 Art. 34
 
 Aufhebung bisherigen Rechts
@@ -692,44 +908,49 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 9. November 196515 betreffend die Aufsicht über Bau und
+Verordnung vom 9. November 196535 betreffend die Aufsicht über Bau und
 Unterhalt der Nationalstrassen;
 
 2.
 
-Verordnung vom 8. April 198716 über die Hauptstrassen;
+Verordnung vom 8. April 198736 über die Hauptstrassen;
 
 3.
 
-Verordnung vom 25. April 199017 über Beiträge an strassenverkehrsbedingte
+Verordnung vom 25. April 199037 über Beiträge an strassenverkehrsbedingte
 Massnahmen gemäss Luftreinhalte-Verordnung;
 
 4.
 
-Verordnung vom 9. Dezember 198518 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
+Verordnung vom 9. Dezember 198538 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
 
 5.
 
-Verkehrstrennungsverordnung vom 6. November 199119.
+Verkehrstrennungsverordnung vom 6. November 199139.
 
 Art. 35
 
 Änderung bisherigen Rechts
 
-…20
+…40
 Art. 36
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-15
-16
-17
-18
-19
-20
+34
+35
+36
+37
+38
+39
+40
 
+14
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
 [AS 1965 1009]
 [AS 1987 725 1278, 1996 2243 3393 Anhang Ziff. 6 Bst. a, 1999 2204 Ziff. II 2387
 Ziff. I 3]
@@ -738,11 +959,10 @@ Ziff. I 3]
 [AS 1991 2404, 1996 3393 Anhang Ziff. 6 Bst. d, 1997 1599, 2004 4625]
 Die Änd. kann unter AS 2007 5987 konsultiert werden.
 
-11
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
 725.116.21
-
-Verkehrswege
 
 Anhang 1
 (Art. 5)
@@ -775,8 +995,6 @@ VS
 NE
 GE
 JU
-
-12
 
 Bau
 ausserhalb
@@ -820,11 +1038,13 @@ von Städten
 
 65
 
+15
+
 725.116.21
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+Verkehrswege
 
-Anhang 221
+Anhang 241
 (Art. 16 und 17)
 
 Hauptstrassennetz, für das der Bund Globalbeiträge gewährt
@@ -898,6 +1118,8 @@ La Cibourg (H18)–St-Imier–
 Sonceboz–(N16).
 
 Länge km g (S/V)
+
+16
 
 Total km
 gewichtet
@@ -994,22 +1216,21 @@ gewichtet
 6,11
 
 286,69
-21
+41
 
 4×g
 (T/H)
 
-211,12
-2924,69
-
 Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 2271).
 
-13
+211,12
+2924,69
 
 725.116.21
 
-Verkehrswege
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -1094,8 +1315,6 @@ GL
 Näfels (N17)–Glarus–Linthal–(UR).
 Prozentualer Anteil
 
-14
-
 Total km
 gewichtet
 
@@ -1159,10 +1378,9 @@ gewichtet
 
 15,65
 
-511,96
-
 92,00
 
+511,96
 1423,71
 5,47
 
@@ -1235,7 +1453,11 @@ gewichtet
 330,29
 1,27
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+17
+
+725.116.21
+
+Verkehrswege
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -1310,6 +1532,8 @@ Schaffhausen-Süd (N4)–(ZH)–(…)–
 (N4).
 Prozentualer Anteil
 
+18
+
 Länge km g (S/V)
 
 8,79
@@ -1317,8 +1541,6 @@ Länge km g (S/V)
 
 3,34
 2,65
-
-725.116.21
 
 4×g
 (T/H)
@@ -1459,11 +1681,10 @@ gewichtet
 96,78
 0,37
 
-15
-
 725.116.21
 
-Verkehrswege
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -1546,8 +1767,6 @@ Thusis-Süd (N13)–Sils i. D–
 Alvaschein–Tiefencastel (H3)–(…)–
 Wiesen–Davos (H28).
 Prozentualer Anteil
-
-16
 
 Länge km g (S/V)
 
@@ -1695,14 +1914,17 @@ gewichtet
 
 14,37
 
-733,68
-
 455,12
 
+733,68
 7132,06
 27,42
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+19
+
+725.116.21
+
+Verkehrswege
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -1774,9 +1996,9 @@ Biasca (N2).
 (N13).
 Prozentualer Anteil
 
-Länge km g (S/V)
+20
 
-725.116.21
+Länge km g (S/V)
 
 4×g
 (T/H)
@@ -1927,11 +2149,10 @@ gewichtet
 1403,81
 5,40
 
-17
-
 725.116.21
 
-Verkehrswege
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -2018,8 +2239,6 @@ Genève-Cornavin (H101/105)–Aéroport (N1)–(…)–Aéroport (N1)–(F).
 La Praille (N1)–Carouge–Pont d’Arve–
 Florissant–Thônex–(F).
 Prozentualer Anteil
-
-18
 
 Länge km g (S/V)
 
@@ -2194,14 +2413,17 @@ gewichtet
 
 5,63
 
-68,55
-
 32,26
 
+68,55
 316,15
 1,22
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+21
+
+725.116.21
+
+Verkehrswege
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -2216,6 +2438,8 @@ Prozentualer Anteil
 
 CH
 
+22
+
 Total
 
 Länge km g (S/V)
@@ -2223,8 +2447,6 @@ Länge km g (S/V)
 42,90
 
 2,07
-
-725.116.21
 
 4×g
 (T/H)
@@ -2245,11 +2467,10 @@ gewichtet
 
 26 013,17
 
-19
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
 725.116.21
-
-Verkehrswege
 
 Anhang 3
 (Art. 18)
@@ -2271,293 +2492,390 @@ Wallis
 Neuenburg
 Jura
 
-20
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
-
-725.116.21
-Anhang 4
-(Art. 19)
-
-Agglomerationen und isolierte Städte
-Wetzikon–Pfäffikon (ZH)
-Gemeinden: Bäretswil, Hinwil, Wetzikon (ZH), Hittnau, Pfäffikon
-Winterthur
-Gemeinden: Henggart, Dättlikon, Dinhard, Elsau, Hettlingen, Neftenbach, Pfungen,
-Rickenbach (ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
-Zürich
-Gemeinden: Aeugst am Albis, Affoltern am Albis, Bonstetten, Hedingen, Knonau,
-Mettmenstetten, Obfelden, Ottenbach, Stallikon, Wettswil am Albis, Bachenbülach,
-Bassersdorf, Bülach, Dietlikon, Eglisau, Embrach, Freienstein-Teufen, Glattfelden,
-Hochfelden, Höri, Hüntwangen, Kloten, Lufingen, Nürensdorf, Opfikon, Rafz,
-Rorbas, Wallisellen, Wasterkingen, Wil (ZH), Winkel, Boppelsen, Buchs (ZH),
-Dällikon, Dänikon, Dielsdorf, Hüttikon, Neerach, Niederglatt, Niederhasli, Niederweningen, Oberglatt, Oberweningen, Otelfingen, Regensberg, Regensdorf, Rümlang, Schleinikon, Schöfflisdorf, Stadel, Steinmaur, Weiach, Bubikon, Gossau (ZH),
-Grüningen, Seegräben, Adliswil, Horgen, Kilchberg (ZH), Langnau am Albis,
-Oberrieden, Richterswil, Rüschlikon, Thalwil, Wädenswil, Erlenbach (ZH),
-Herrliberg, Hombrechtikon, Küsnacht (ZH), Männedorf, Meilen, Oetwil am See,
-Stäfa, Uetikon am See, Zumikon, Zollikon, Fehraltorf, Illnau-Effretikon, Kyburg,
-Lindau, Russikon, Dübendorf, Egg, Fällanden, Greifensee, Maur, Mönchaltorf,
-Schwerzenbach, Uster, Volketswil, Wangen-Brüttisellen, Brütten, Aesch (ZH),
-Birmensdorf (ZH), Dietikon, Geroldswil, Oberengstringen, Oetwil an der Limmat,
-Schlieren, Uitikon, Unterengstringen, Urdorf, Weiningen (ZH), Zürich, Feusisberg,
-Freienbach, Wollerau, Bellikon, Bergdietikon, Killwangen, Neuenhof, Remetschwil,
-Spreitenbach, Würenlos, Ehrendingen, Arni (AG), Berikon, Bremgarten (AG),
-Eggenwil, Fischbach-Göslikon, Hermetschwil-Staffeln, Jonen, Oberlunkhofen,
-Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon, Islisberg, Rottenschwil, Kaiserstuhl
-Bern
-Gemeinden: Meikirch, Schüpfen, Bern, Bolligen, Bremgarten bei Bern, Kirchlindach, Köniz, Muri bei Bern, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen, Ittigen, Ostermundigen, Bäriswil, Diemerswil, Fraubrunnen, Grafenried, Jegenstorf,
-Mattstetten, Moosseedorf, Münchenbuchsee, Schalunen, Urtenen-Schönbühl, Grosshöchstetten, Konolfingen, Münsingen, Rubigen, Worb, Allmendingen, Trimstein,
-Wichtrach, Frauenkappelen, Laupen, Neuenegg, Belp, Kaufdorf, Kehrsatz, Toffen,
-Bösingen, Schmitten (FR), Wünnewil-Flamatt
-
-21
-
-725.116.21
-
-Verkehrswege
-
-Biel/Bienne
-Gemeinden: Biel/Bienne, Evilard, Busswil bei Büren, Pieterlen, Plagne, Vauffelin,
-Aegerten, Bellmund, Brügg, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Tüscherz-Alfermée, Worben
-Burgdorf
-Gemeinden: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, RüdtligenAlchenflüh
-Interlaken
-Gemeinden: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
-(BE), Unterseen, Wilderswil
-Thun
-Gemeinden: Spiez, Seftigen, Uttigen, Heimberg, Hilterfingen, Oberhofen am
-Thunersee, Steffisburg, Thierachern, Thun, Uetendorf
-Luzern
-Gemeinden: Emmen, Rothenburg, Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Honau, Horw, Kriens, Littau, Luzern, Meggen, Root, Udligenswil, Küssnacht
-(SZ), Hergiswil (NW)
-Lachen
-Gemeinden: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen,
-Wangen (SZ)
-Schwyz
-Gemeinden: Ingenbohl, Schwyz, Steinen
-Stans
-Gemeinden: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
-Stansstad
-Zug
-Gemeinden: Baar, Cham, Hünenberg, Neuheim, Oberägeri, Risch, Steinhausen,
-Unterägeri, Walchwil, Zug
-Bulle
-Gemeinden: Bulle, Echarlens, Marsens, Morlon, Le Pâquier (FR), Riaz, Vuadens
-
-22
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
-
-725.116.21
-
-Freiburg
-Gemeinden: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens,
-Cottens (FR), Ependes (FR), Farvagny, Ferpicloz, Freiburg, Givisiez, GrangesPaccot, Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes,
-Villars-sur-Glâne, Villarsel-sur-Marly, Hauterive (FR), La Brillaz, La Sonnaz,
-Courtepin, Misery-Courtion, Düdingen, Giffers, Tafers, Tentlingen
-Grenchen
-Gemeinden: Lengnau (BE), Bettlach, Grenchen
-Olten–Zofingen
-Gemeinden: Egerkingen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten,
-Lostorf, Obergösgen, Trimbach, Winznau, Boningen, Däniken, Dulliken, Gunzgen,
-Hägendorf, Kappel (SO), Olten, Rickenbach (SO), Starrkirch-Will, Wangen bei
-Olten, Aarburg, Brittnau, Oftringen, Rothrist, Strengelbach, Zofingen
-Solothurn
-Gemeinden: Zielebach, Biberist, Derendingen, Gerlafingen, Halten, Horriwil,
-Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Subingen, Zuchwil, Balm bei Günsberg, Bellach, Feldbrunnen-St. Niklaus,
-Hubersdorf, Langendorf, Lommiswil, Oberdorf (SO), Riedholz, Rüttenen, Solothurn
-Basel
-Gemeinden: Bättwil, Büren (SO), Dornach, Gempen, Hochwald, Hofstetten-Flüh,
-Nuglar-St. Pantaleon, Rodersdorf, Witterswil, Breitenbach, Himmelried, Basel,
-Bettingen, Riehen, Aesch (BL), Allschwil, Arlesheim, Biel-Benken, Binningen,
-Birsfelden, Bottmingen, Ettingen, Münchenstein, Muttenz, Oberwil (BL), Pfeffingen, Reinach (BL), Schönenbuch, Therwil, Blauen, Brislach, Duggingen, Grellingen, Laufen, Nenzlingen, Röschenz, Wahlen, Zwingen, Augst, Bubendorf, Frenkendorf, Füllinsdorf, Giebenach, Lausen, Liestal, Lupsingen, Pratteln, Ramlinsburg,
-Seltisberg, Ziefen, Böckten, Diepflingen, Gelterkinden, Itingen, Ormalingen,
-Rünenberg, Sissach, Tecknau, Tenniken, Thürnen, Zunzgen, Arboldswil, Hölstein,
-Lampenberg, Niederdorf, Oberdorf (BL), Kaiseraugst, Magden, Möhlin, Mumpf,
-Rheinfelden, Stein (AG), Wallbach, Zeiningen
-Ausländische Gemeinden: Sierentz, Koetzingue, Waltenheim, Rantzwiller, Rosenau,
-Uffheim, Bartenheim, Magstatt-le-Bas, Stetten, Brinckheim, Saint-Louis, Kappelen,
-Village-Neuf, Blotzheim, Helfrantzkirch, Michelbach-le-Bas, Huningue, Ranspachle-Bas, Hésingue, Ranspach-le-Haut, Berentzwiller, Attenschwiller, Michelbach-leHaut, Knoeringue, Hégenheim, Muespach, Buschwiller, Wentzwiller, Muespach-leHaut, Folgensbourg, Hagenthal-le-Bas, Neuwiller, Hagenthal-le-Haut, Leymen,
-Schliengen, Kandern, Bad Bellingen, Steinen, Schopfheim, Efringen-Kirchen,
-Hasel, Wittlingen, Lörrach, Maulburg, Schallbach, Wittlingen, Rümmingen,
-Fischingen, Binzen, Eimeldingen, Weil am Rhein, Rheinfelden (Baden), Inzlingen,
-Grenzach-Wyhlen, Kembs
-
 23
 
 725.116.21
 
 Verkehrswege
 
-Schaffhausen
-Gemeinden: Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Löhningen, Büttenhardt, Dörflingen, Lohn (SH), Stetten (SH), Thayngen, Beringen, Neuhausen am
-Rheinfall, Schaffhausen
-Ausländische Gemeinde: Büsingen am Hochrhein
-St. Gallen
-Gemeinden: Herisau, Waldstatt, Speicher, Teufen (AR), St. Gallen, Wittenbach,
-Mörschwil, Flawil, Andwil (SG), Gaiserwald, Gossau (SG)
-Heerbrugg
-Gemeinden: Au (SG), Balgach, Berneck, Diepoldsau, St. Margrethen, Widnau,
-Altstätten, Eichberg, Marbach (SG), Rebstein
-Ausländische Gemeinden: Lustenau, Schwarzach, Dornbirn, Hohenems, Altach,
-Mäder, Götzis, Koblach, Höchst
-Buchs (SG)
-Gemeinden: Buchs (SG), Grabs, Sevelen
-Ausländische Gemeinden: Vaduz, Triesen, Balzers, Triesenberg, Schaan, Eschen,
-Mauren, Gamprin, Ruggell, Schellenberg
-Rapperswil-Jona–Rüti
-Gemeinden: Dürnten, Rüti (ZH), Eschenbach (SG), Rapperswil-Jona
-Wil (SG)
-Gemeinden: Oberuzwil, Uzwil, Bronschhofen, Oberbüren, Wil (SG), Zuzwil (SG),
-Eschlikon, Münchwilen (TG), Rickenbach (TG), Sirnach, Wilen (TG)
-St. Moritz
-Gemeinden: Bever, Celerina/Schlarigna, Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, Sils im Engadin/Segl, Silvaplana
-Chur
-Gemeinden: Bonaduz, Domat/Ems, Rhäzüns, Felsberg, Tamins, Trin, Chur, Malix,
-Haldenstein, Igis, Mastrils, Trimmis, Untervaz, Zizers, Malans
+Anhang 442
+(Art. 19)
+
+Beitragsberechtigte Städte und Agglomerationen
 Aarau
-Gemeinden: Niedergösgen, Erlinsbach (SO), Eppenberg-Wöschnau, Gretzenbach,
-Schönenwerd, Aarau, Biberstein, Buchs (AG), Erlinsbach (AG), Gränichen,
-Hirschthal, Küttigen, Muhen, Oberentfelden, Rohr (AG), Suhr, Unterentfelden,
-Schöftland
+Gemeinden: Aarau, Biberstein, Buchs (AG), Eppenberg-Wöschnau, Erlinsbach
+(AG), Erlinsbach (SO), Gretzenbach, Gränichen, Hirschthal, Küttigen, Muhen,
+Niedergösgen, Oberentfelden, Schöftland, Schönenwerd, Suhr, Unterentfelden
+
+Altdorf
+Gemeinden: Altdorf (UR), Attinghausen, Bürglen (UR), Erstfeld, Flüelen, Schattdorf, Seedorf (UR), Silenen
+
+Amriswil–Romanshorn
+Gemeinden: Amriswil, Hefenhofen, Romanshorn, Salmsach, Uttwil
+
+Appenzell
+Gemeinde: Appenzell, Rüte, Schwendi
+
+Arbon–Rorschach
+Gemeinden: Arbon, Goldach, Horn, Lutzenberg, Rheineck, Rorschach, Rorschacherberg, Steinach, Thal, Tübach
+
+Baden–Brugg
+Gemeinden: Baden, Birmenstorf (AG), Birr, Birrhard, Brugg, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Hausen (AG), Lupfig, Mellingen, Mülligen, Neuenhof,
+Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remigen, Riniken, Turgi, Untersiggenthal, Wettingen, Windisch, Würenlingen
+
+Basel
+Gemeinden: Aesch (BL), Allschwil, Arboldswil, Arisdorf, Arlesheim, Augst, Basel,
+Bettingen, Biel-Benken, Binningen, Birsfelden, Blauen, Bottmingen, Breitenbach,
+Brislach, Bubendorf, Buckten, Buus, Bättwil, Böckten, Büren (SO), Büsserach,
+42
 
 24
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+Fassung gemäss Ziff. II Abs. 1 der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6801).
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
 725.116.21
 
-Baden–Brugg
-Gemeinden: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Mellingen, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Turgi, Untersiggenthal, Wettingen, Würenlingen, Birr, Birrhard, Brugg, Hausen (AG), Lupfig, Mülligen, Riniken, Umiken, Windisch
-Wohlen (AG)
-Gemeinden: Villmergen, Wohlen (AG), Waltenschwil
-Lenzburg
-Gemeinden: Hunzenschwil, Lenzburg, Möriken-Wildegg, Niederlenz, Rupperswil,
-Schafisheim, Staufen
-Arbon–Rorschach
-Gemeinden: Lutzenberg, Goldach, Rorschach, Rorschacherberg, Steinach, Tübach,
-Rheineck, Thal, Arbon, Horn, Roggwil (TG)
-Ausländische Gemeinde: Gaissau
-Amriswil–Romanshorn
-Gemeinden: Hefenhofen, Romanshorn, Salmsach, Uttwil, Amriswil
-Frauenfeld
-Gemeinden: Felben-Wellhausen, Frauenfeld, Gachnang
-Kreuzlingen
-Gemeinden: Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
-Ausländische Gemeinden: Konstanz, Allensbach
-Bellinzona
-Gemeinden: Arbedo-Castione, Bellinzona, Cadenazzo, Camorino, Giubiasco,
-Gnosca, Gorduno, Gudo, Lumino, Monte Carasso, Pianezzo, Preonzo, Sant’Antonino, Sementina, Contone, Claro
-Locarno
-Gemeinden: Ascona, Brione sopra Minusio, Cavigliano, Cugnasco, Gerra
-(Verzasca), Gondola, Intragna, Lavertezzo, Locarno, Losone, Magadino, Minusio,
-Muralto, Orselina, Ronco sopra Ascona, Tegna, Tenero-Contra, Verscio, Avegno,
-Gordevio, Maggia
+Diegten, Diepflingen, Dornach, Duggingen, Ettingen, Frenkendorf, Füllinsdorf,
+Gelterkinden, Gempen, Giebenach, Grellingen, Hellikon, Hersberg, Himmelried,
+Hochwald, Hofstetten-Flüh, Hölstein, Itingen, Kaiseraugst, Kleinlützel, Känerkinden, Lampenberg, Laufen, Lausen, Liestal, Lupsingen, Magden, Maisprach, Mumpf,
+Muttenz, Möhlin, Münchenstein, Nenzlingen, Niederdorf, Nuglar-St. Pantaleon,
+Nunningen, Nusshof, Oberdorf (BL), Obermumpf, Oberwil (BL), Olsberg, Ormalingen, Pfeffingen, Pratteln, Ramlinsburg, Reigoldswil, Reinach (BL), Rheinfelden,
+Rickenbach (BL), Riehen, Rodersdorf, Röschenz, Rümlingen, Rünenberg, Schönenbuch, Seewen, Seltisberg, Sissach, Tecknau, Tenniken, Therwil, Thürnen, Wahlen,
+Wegenstetten, Wenslingen, Wintersingen, Witterswil, Wittinsburg, Zeiningen,
+Ziefen, Zullwil, Zunzgen, Zuzgen, Zwingen
+Ausländische Gemeinden: Attenschwiller, Bad Bellingen, Bartenheim, Berentzwiller, Binzen, Blotzheim, Brinckheim, Buschwiller, Durmenach, Efringen-Kirchen,
+Eimeldingen, Ferrette, Fischingen, Folgensbourg, Grenzach-Wyhlen, Hagenthal-le-Bas, Hagenthal-le-Haut, Hasel, Hausen im Wiesental, Helfrantzkirch, Huningue, Hégenheim, Hésingue, Inzlingen, Kandern, Kappelen, Kembs, Knoeringue,
+Koetzingue, Leymen, Lörrach, Magstatt-le-Bas, Maulburg, Michelbach-le-Bas,
+Michelbach-le-Haut, Muespach, Muespach-le-Haut, Neuwiller, Niffer, Oberdorf,
+Ranspach-le-Bas, Ranspach-le-Haut, Rantzwiller, Rheinfelden (Baden), Riespach,
+Roppentzwiller, Rosenau, Rümmingen, Saint-Louis, Schallbach, Schliengen,
+Schopfheim, Schwörstadt, Sierentz, Steinen, Stetten, Uffheim, Vieux-Ferrette,
+Village-Neuf, Waldighofen, Waltenheim, Weil am Rhein, Wentzwiller, Wittlingen,
+Zell im Wiesental
 
+Bellinzona
+Gemeinden: Arbedo-Castione, Bellinzona, Cadenazzo, Lumino, San Vittore,
+Sant’Antonino
+
+Bern
+Gemeinden: Allmendingen, Belp, Bern, Biglen, Bolligen, Bremgarten bei Bern,
+Bäriswil, Bösingen, Diemerswil, Fraubrunnen, Frauenkappelen, Grosshöchstetten,
+Hindelbank, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE),
+Kirchlindach, Konolfingen, Köniz, Laupen, Mattstetten, Meikirch, Moosseedorf,
+Muri bei Bern, Mühlethurnen, Münchenbuchsee, Münsingen, Neuenegg, Oppligen,
+Ostermundigen, Rubigen, Schlosswil, Schmitten (FR), Schüpfen, Stettlen, Toffen,
+Urtenen-Schönbühl, Uttigen, Vechigen, Wichtrach, Wohlen bei Bern, Worb, Wünnewil-Flamatt, Zollikofen, Zäziwil
+
+Biel/Bienne
+Gemeinden: Aegerten, Bellmund, Biel/Bienne, Brügg, Evilard, Ipsach, Jens, Meinisberg, Mörigen, Nidau, Orpund, Orvin, Pieterlen, Port, Péry-La Heutte, Safnern,
 25
 
 725.116.21
 
 Verkehrswege
 
-Lugano
-Gemeinden: Agno, Aranno, Barbengo, Bedano, Bedigliora, Bioggio, Bissone,
-Cademario, Cadempino, Cadro, Canobbio, Carabbia, Carabietta, Carona, Caslano,
-Comano, Croglio, Cureglia, Curio, Grancia, Gravesano, Iseo, Lamone, Lugaggia,
-Lugano, Magliaso, Manno, Maroggia, Massagno, Melano, Melide, Mezzovico-Vira,
-Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte
-Tresa, Porza, Pura, Rovio, Savosa, Sigirino, Sonvico, Sorengo, Capriasca, Torricella-Taverne, Vernate, Vezia, Vico Morcote, Villa Luganese, Collina d’Oro, Alto
-Malcantone
-Ausländische Gemeinden: Campione d’Italia, Lavena Ponte Tresa, Cugliate
-Fabiasco, Marchirolo, Cadegliano Viconago
-Chiasso–Mendrisio
-Gemeinden: Brusino Arsizio, Arzo, Balerna, Besazio, Capolago, Castel San Pietro,
-Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore, Morbio
-Superiore, Novazzano, Rancate, Riva San Vitale, Sagno, Stabio, Tremona, Vacallo
-Ausländische Gemeinden: Laglio, Moltrasio, Carate Urio, Viggiu, Pognana Lario,
-Saltrio, Cernobbio, Faggeto Lario, Clivio, Torno, Maslianico, Blevio, Bizzarone,
-Como, Albese con Cassano, Ronago, Tavernerio, Uggiate Trevano, Rodero, Valmorea, Brunate, Drezzo, Cavallasca, Pare, Cagno, Faloppio, San Fermo della Battaglia,
-Albiolo, Gironico, Montano Lucino, Solbiate, Olgiate Comasco, Lipomo, Binago,
-Montorfano, Villa Guardia, Beregazzo con Figliaro, Capiago Intimiano, Lurate
-Caccivio, Grandate, Casnate con Bernate, Senna Comasco, Luisago, Oltrona di San
-Mamette, Bulgarograsso, Cassina Rizzardi, Fino Mornasco, Brienno
-Lausanne
-Gemeinden: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz, Penthaz, Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-surMorrens, Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD),
-Poliez-le-Grand, Saint-Barthélemy (VD), Villars-Tiercelin, Belmont-sur-Lausanne,
-Cheseaux-sur-Lausanne, Crissier, Epalinges, Jouxtens-Mézery, Lausanne, Le Montsur-Lausanne, Paudex, Prilly, Pully, Renens (VD), Romanel-sur-Lausanne, Cully,
-Grandvaux, Lutry, Savigny, Villette (Lavaux), Aclens, Bremblens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-près-Renens, Chigny, Denens,
-Denges, Echandens, Echichens, Ecublens (VD), Etoy, Lonay, Lully (VD), Lussysur-Morges, Morges, Préverenges, Romanel-sur-Morges, Saint-Prex, SaintSaphorin-sur-Morges, Saint-Sulpice (VD), Tolochenaz, Villars-Sainte-Croix, Villars-sous-Yens, Vufflens-le-Château, Carrouge (VD), Les Cullayes, Mézières (VD),
-Montpreveyres, Servion
-Vevey–Montreux
-Gemeinden: Attalens, Bossonnens, Châtel-Saint-Denis, Remaufens, Noville, Rennaz, Villeneuve (VD), Blonay, Chardonne, Corseaux, Corsier-sur-Vevey, Jongny,
-Montreux, Saint-Légier-La Chiésaz, La Tour-de-Peilz, Vevey, Veytaux
+Sauge, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Twann-Tüscherz,
+Worben
 
+Brig–Visp
+Gemeinden: Ausserberg, Baltschieder, Bitsch, Brig-Glis, Bürchen, Eggerberg,
+Lalden, Mörel-Filet, Naters, Niedergesteln, Raron, Ried-Brig, Termen, Visp, Zeneggen
+
+Buchs
+Gemeinden: Buchs (SG), Gams, Grabs, Sevelen
+Ausländische Gemeinden: Balzers, Eschen, Gamprin, Mauren, Ruggell, Schaan,
+Schellenberg, Triesen, Triesenberg, Vaduz
+
+Bulle
+Gemeinden: Broc, Bulle, Echarlens, Le Pâquier (FR), Marsens, Morlon, Riaz, Vuadens
+
+Burgdorf
+Gemeinden: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, Rüdtligen-Alchenflüh
+
+Chiasso–Mendrisio
+Gemeinden: Balerna, Breggia, Brusino Arsizio, Castel San Pietro, Chiasso, Coldrerio, Mendrisio, Morbio Inferiore, Novazzano, Riva San Vitale, Stabio, Vacallo
+Ausländische Gemeinden: Albavilla, Albese con Cassano, Albiolo, Alserio, Alzate
+Brianza, Anzano del Parco, Beregazzo con Figliaro, Binago, Bizzarone, Blevio,
+Brienno, Brunate, Bulgarograsso, Cagno, Capiago Intimiano, Carate Urio, Casnate
+con Bernate, Cassina Rizzardi, Cavallasca, Cernobbio, Clivio, Como, Drezzo, Faggeto Lario, Faloppio, Fino Mornasco, Gironico, Grandate, Laglio, Lipomo, Luisago,
+Lurate Caccivio, Maslianico, Moltrasio, Montano Lucino, Montorfano, Nesso,
+Olgiate Comasco, Oltrona di San Mamette, Orsenigo, Parè, Pognana Lario, Rodero,
+Ronago, Saltrio, San Fermo della Battaglia, Senna Comasco, Solbiate, Tavernerio,
+Torno, Uggiate-Trevano, Valmorea, Viggiù, Villa Guardia
+
+Chur
+Gemeinden: Bonaduz, Chur, Churwalden, Domat/Ems, Felsberg, Haldenstein,
+Landquart, Malans, Rhäzüns, Tamins, Trimmis, Trin, Untervaz, Zizers
 26
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
 
 725.116.21
 
-Yverdon-les-Bains
-Gemeinden: Grandson, Chamblon, Cheseaux-Noréaz, Montagny-près-Yverdon,
-Treycovagnes, Valeyres-sous-Montagny, Yverdon-les-Bains
-Brig–Visp
-Gemeinden: Brig-Glis, Eggerberg, Naters, Ried-Brig, Termen, Bitsch, Baltschieder,
-Lalden, Visp, Zeneggen
-Monthey–Aigle
-Gemeinden: Aigle, Collombey-Muraz, Monthey, Troistorrents, Massongex
-Sierre–Montana
-Gemeinden: Chalais, Chermignon, Chippis, Grône, Miège, Mollens (VS), Montana,
-Randogne, Sierre, Venthône, Veyras
-Sion
-Gemeinden: Ardon, Conthey, Vétroz, Les Agettes, Vex, Saint-Léonard, Arbaz,
-Grimisuat, Salins, Savièse, Sion
-La Chaux-de-Fonds–Le Locle
-Gemeinden: La Chaux-de-Fonds, Le Locle
-Ausländische Gemeinden: Les Fins, Morteau, Montlebon, Villers-le-Lac
-Neuchâtel
-Gemeinden: Auvernier, Bevaix, Bôle, Boudry, Colombier (NE), CorcellesCormondrèche, Cortaillod, Peseux, Rochefort, Cornaux, Hauterive (NE), MarinEpagnier, Neuchâtel, Saint-Blaise, Thielle-Wavre, Fenin-Vilars-Saules, Savagnier
+Davos
+Gemeinde: Davos
+
+Delémont
+Gemeinden: Boécourt, Courrendlin, Courroux, Courtételle, Delémont, Develier,
+Rossemaison, Soyhières, Val Terbi
+
+Einsiedeln
+Gemeinde: Einsiedeln
+
+Frauenfeld
+Gemeinden: Felben-Wellhausen, Frauenfeld, Gachnang
+
+Fribourg
+Gemeinden: Arconciel, Avry, Belfaux, Corminboeuf, Cottens (FR), Courtepin,
+Düdingen, Ependes (FR), Ferpicloz, Fribourg, Giffers, Givisiez, Granges-Paccot,
+Grolley, Hauterive (FR), La Brillaz, La Sonnaz, Le Gibloux, Le Mouret, Marly,
+Matran, Misery-Courtion, Neyruz (FR), Prez-vers-Noréaz, Senèdes, Tafers, Tentlingen, Villars-sur-Glâne, Villarsel-sur-Marly
+
 Genève
-Gemeinden: Arnex-sur-Nyon, Arzier, Bassins, Bogis-Bossey, Borex, Chavannes-deBogis, Chavannes-des-Bois, Chéserex, Coinsins, Commugny, Coppet, Crans-prèsCéligny, Crassier, Duillier, Eysins, Founex, Genolier, Gingins, Givrins, Gland,
-Grens, Mies, Nyon, Prangins, La Rippe, Saint-Cergue, Signy-Avenex, Tannay,
-Trélex, Le Vaud, Vich, Dully, Aire-la-Ville, Anières, Avusy, Bardonnex, Bellevue,
-Bernex, Carouge (GE), Cartigny, Céligny, Chancy, Chêne-Bougeries, Chêne-Bourg,
-Choulex, Collex-Bossy, Collonge-Bellerive, Cologny, Confignon, Corsier (GE),
-Genève, Genthod, Le Grand-Saconnex, Gy, Hermance, Jussy, Laconnex, Lancy,
-Meinier, Meyrin, Onex, Perly-Certoux, Plan-les-Ouates, Pregny-Chambésy, Presinge, Puplinge, Satigny, Soral, Thônex, Troinex, Vandoeuvres, Vernier, Versoix,
-Veyrier
-Ausländische Gemeinden: Gex, Messery, Échenevex, Grilly, Chens-sur-Léman,
-Cessy, Douvaine, Crozet, Sauverny, Versonnex, Ballaison, Ségny, Bons-enChablais, Chevry, Loisin, Ornex, Veigy-Foncenex, Prévessin-Moëns, Sergy, SaintGenis-Pouilly, Thoiry, Machilly, Ferney-Voltaire, Saint-Cergues, Saint-Jean-deGonville, Juvigny, Cranves-Sales, Ville-la-Grand, Lucinges, Ambilly, Annemasse,
-27
+Gemeinden: Aire-la-Ville, Anières, Arnex-sur-Nyon, Arzier, Avully, Avusy, Bardonnex, Bassins, Begnins, Bellevue, Bernex, Bogis-Bossey, Borex, Bursinel,
+Bursins, Carouge (GE), Cartigny, Chancy, Chavannes-de-Bogis, Chavannes-des-Bois, Choulex, Chéserex, Chêne-Bougeries, Chêne-Bourg, Coinsins, Collex-Bossy, Collonge-Bellerive, Cologny, Commugny, Confignon, Coppet, Corsier
+(GE), Crans-près-Céligny, Crassier, Céligny, Dardagny, Duillier, Dully, Eysins,
+Founex, Genolier, Genthod, Genève, Gilly, Gingins, Givrins, Gland, Grens, Gy,
+Hermance, Jussy, La Rippe, Laconnex, Lancy, Le Grand-Saconnex, Le Vaud, Meinier, Meyrin, Mies, Mont-sur-Rolle, Nyon, Onex, Perly-Certoux, Plan-les-Ouates,
+Prangins, Pregny-Chambésy, Presinge, Puplinge, Rolle, Russin, Saint-Cergue,
+Satigny, Signy-Avenex, Soral, Tannay, Thônex, Troinex, Trélex, Vandoeuvres,
+Vernier, Versoix, Veyrier, Vich
+Ausländische Gemeinden: Ambilly, Andilly, Annemasse, Arbusigny, Archamps,
+Arthaz-Pont-Notre-Dame, Ballaison, Beaumont, Bonne, Bons-en-Chablais, Bossey,
+Boëge, Cessy, Challex, Chens-sur-Léman, Chevry, Clarafond-Arcine, Collonges-sous-Salève, Contamine-sur-Arve, Cornier, Cranves-Sales, Crozet, Divon27
 
 725.116.21
 
 Verkehrswege
 
-Vétraz-Monthoux, Gaillard, Fillinges, Bonne, Étrembières, Monnetier-Mornex,
-Arthaz-Pont-Notre-Dame, Reignier, Nangy, Bossey, Marcellaz, Saint-Julien-enGenevois, Collonges-sous-Salève, Viry, Archamps, Feigères, Valleiry, Neydens,
-Pers-Jussy, Beaumont, Vers, Présilly, Andilly, Jonzier-Épagny, Saint-Blaise, Divonne-les-Bains
-Delémont
-Gemeinden: Courrendlin, Courroux, Delémont, Develier, Rossemaison, Soyhières,
-Vicques
-Isolierte Städte
-Lyss, Langenthal, Einsiedeln, Davos, Martigny
+ne-les-Bains, Douvaine, Feigères, Ferney-Voltaire, Fillinges, Gaillard, Gex, Grilly,
+Habère-Poche, Jonzier-Épagny, Juvigny, La Tour, Loisin, Lucinges, Machilly,
+Marcellaz, Messery, Monnetier-Mornex, Nangy, Nernier, Neydens, Ornex, Peillonnex, Pers-Jussy, Présilly, Prévessin-Moëns, Reignier-Esery, Saint-Blaise,
+Saint-Cergues, Saint-Genis-Pouilly, Saint-Jean-de-Gonville, Saint-Jean-de-Tholome,
+Saint-Julien-en-Genevois, Sauverny, Scientrier, Sergy, Ségny, Thoiry, Valleiry,
+Veigy-Foncenex, Vers, Versonnex, Villard, Ville-en-Sallaz, Ville-la-Grand, Viry,
+Viuz-en-Sallaz, Vulbens, Vétraz-Monthoux, Yvoire, Échenevex, Étrembières
+
+Glarus
+Gemeinden: Glarus, Glarus Nord
+
+Grenchen
+Gemeinden: Bettlach, Grenchen, Lengnau (BE)
+
+Interlaken
+Gemeinden: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
+(BE), Unterseen, Wilderswil
+
+Kreuzlingen
+Gemeinden: Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
+Ausländische Gemeinden: Allensbach, Konstanz, Universitätsstadt, Reichenau
+
+La Chaux-de-Fonds–Le Locle
+Gemeinden: La Chaux-de-Fonds, Le Locle, Les Brenets
+Ausländische Gemeinden: Les Fins, Montlebon, Morteau, Villers-le-Lac
+
+Lachen
+Gemeinden: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen,
+Wangen (SZ)
+
+Langenthal
+Gemeinden: Langenthal
 
 28
 
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
 725.116.21
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+Lausanne
+Gemeinden: Aclens, Apples, Assens, Aubonne, Belmont-sur-Lausanne, Bercher,
+Bioley-Orjulaz, Bottens, Bourg-en-Lavaux, Boussens, Bremblens, Bretigny-surMorrens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-prèsRenens, Chavornay, Cheseaux-sur-Lausanne, Chexbres, Chigny, Cossonay, Crissier,
+Cugy (VD), Daillens, Denens, Denges, Echallens, Echandens, Echichens, Eclépens,
+Ecublens (VD), Epalinges, Etagnières, Etoy, Froideville, Gollion, Jorat-Menthue,
+Jorat-Mézières, Jouxtens-Mézery, La Sarraz, Lausanne, Le Mont-sur-Lausanne,
+Lonay, Lully (VD), Lussy-sur-Morges, Lutry, Mex (VD), Montilliez, Montpreveyres, Montricher, Morges, Morrens (VD),, Pampigny, Paudex, Penthalaz, Penthaz,
+Poliez-Pittet, Prilly, Préverenges, Pully, Renens (VD), Rivaz, Romanel-surLausanne, Romanel-sur-Morges, Saint-Barthélemy (VD), Saint-Prex, Saint-Sulpice
+(VD), Savigny, Servion, Sullens, Tolochenaz, Villars-Sainte-Croix, Villars-leTerroir, Villars-sous-Yens, Vuarrens, Vufflens-la-Ville, Vufflens-le-Château, Yens
+
+Lenzburg
+Gemeinden: Holderbank (AG), Hunzenschwil, Lenzburg, Möriken-Wildegg, Niederlenz, Rupperswil, Schafisheim, Staufen
+
+Locarno
+Gemeinden: Ascona, Avegno Gordevio, Brione sopra Minusio, Centovalli, Cugnasco-Gerra, Gambarogno, Gordola, Lavertezzo, Locarno, Losone, Maggia, Minusio,
+Muralto, Orselina, Ronco sopra Ascona, Tenero-Contra, Terre di Pedemonte
+
+Lugano
+Gemeinden: Agno, Alto Malcantone, Aranno, Bedano, Bedigliora, Bioggio, Bissone,
+Cademario, Cadempino, Canobbio, Capriasca, Caslano, Collina d’Oro, Comano,
+Croglio, Cureglia, Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso, Manno,
+Maroggia, Massagno, Melano, Melide, Mezzovico-Vira, Monteceneri, Monteggio,
+Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte
+Tresa, Porza, Pura, Rovio, Savosa, Sorengo, Torricella-Taverne, Vernate, Vezia,
+Vico Morcote
+Ausländische Gemeinden: Bene Lario, Cadegliano-Viconago, Campione d’Italia,
+Carlazzo, Corrido, Cremenaga, Cugliate-Fabiasco, Lavena Ponte Tresa, Marchirolo,
+Porlezza, San Bartolomeo Val Cavargna, Valsolda
+
+29
+
+725.116.21
+
+Verkehrswege
+
+Luzern
+Gemeinden: Adligenswil, Buchrain, Dierikon, Ebikon, Emmen, Eschenbach (LU),
+Gisikon, Hergiswil (NW), Hildisrieden, Honau, Horw, Inwil, Kriens, Küssnacht
+(SZ), Luzern, Malters, Meggen, Neuenkirch, Rain, Root, Rothenburg, Udligenswil
+
+Lyss
+Gemeinde: Lyss
+
+Martigny
+Gemeinden: Martigny, Martigny-Combe
+
+Monthey
+Gemeinden: Aigle, Bex, Collombey-Muraz, Massongex, Monthey, Ollon, Troistorrents
+
+Neuchâtel
+Gemeinden: Bevaix, Boudry, Corcelles-Cormondrèche, Cornaux, Cortaillod, Cressier (NE), Hauterive (NE), La Tène, Le Landeron, Milvignes, Neuchâtel, Peseux,
+Rochefort, Saint-Blaise, Val-de-Ruz, Valangin
+
+Olten–Zofingen
+Gemeinden: Aarburg, Boningen, Brittnau, Dulliken, Däniken, Egerkingen, Gunzgen,
+Hägendorf, Härkingen, Kappel (SO), Lostorf, Neuendorf, Niederbuchsiten, Oberbuchsiten, Obergösgen, Oftringen, Olten, Rickenbach (SO), Rothrist, Starrkirch-Wil,
+Strengelbach, Trimbach, Wangen bei Olten, Wikon, Winznau, Zofingen
+
+Rapperswil-Jona–Rüti
+Gemeinden: Dürnten, Eschenbach (SG), Rapperswil-Jona, Rüti (ZH), Schmerikon,
+Uznach
+
+Rheintal
+Gemeinden: Altstätten, Au (SG), Balgach, Berneck, Diepoldsau, Eichberg, Marbach
+(SG), Rebstein, St. Margrethen, Widnau
+Ausländische Gemeinden: Alberschwende, Altach, Bildstein, Bregenz, Dornbirn,
+Eichenberg, Feldkirch, Frastanz, Fraxern, Fußach, Gaißau, Göfis, Götzis, Hard,
+30
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
+725.116.21
+
+Hohenems, Hohenweiler, Höchst, Hörbranz, Kennelbach, Klaus, Koblach, Krumbach, Langenegg, Lauterach, Lingenau, Lochau, Lustenau, Meiningen, Mäder,
+Rankweil, Röthis, Satteins, Schwarzach, Sulz, Sulzberg, Viktorsberg, Weiler, Wolfurt, Zwischenwasser
+
+Sarnen
+Gemeinde: Sarnen
+
+Schaffhausen
+Gemeinden: Beringen, Büttenhardt, Dachsen, Dörflingen, Feuerthalen, Flurlingen,
+Laufen-Uhwiesen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall,
+Schaffhausen, Siblingen, Stetten (SH), Thayngen
+Ausländische Gemeinde: Büsingen am Hochrhein
+
+Schwyz
+Gemeinden: Ingenbohl, Schwyz, Steinen
+
+Sierre
+Gemeinden: Chalais, Chippis, Crans-Montana, Miège, Sierre, Venthône, Veyras
+
+Sion
+Gemeinden: Arbaz, Ardon, Ayent, Conthey, Grimisuat, Grône, Saint-Léonard,
+Savièse, Sion, Vex, Veysonnaz, Vétroz
+
+Solothurn
+Gemeinden: Balm bei Günsberg, Bellach, Biberist, Deitingen, Derendingen, Feldbrunnen-St. Niklaus, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf,
+Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Oberdorf
+(SO), Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Solothurn,
+Subingen, Zielebach, Zuchwil
+
+St. Gallen
+Gemeinden: Andwil (SG), Berg (SG), Eggersriet, Flawil, Gaiserwald, Gossau (SG),
+Herisau, Mörschwil, Roggwil (TG), Speicher, St. Gallen, Teufen (AR), Untereggen,
+Waldstatt, Wittenbach
+31
+
+725.116.21
+
+Verkehrswege
+
+St. Moritz
+Gemeinden: Bever, Celerina/Schlarigna, La Punt-Chamues-ch, Pontresina, Samedan, Sils im Engadin/Segl, Silvaplana, St. Moritz
+
+Stans
+Gemeinden: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
+Stansstad
+
+Stein
+Gemeinden: Münchwilen (AG), Stein (AG), Wallbach
+Ausländische Gemeinde: Bad Säckingen
+
+Thun
+Gemeinden: Heimberg, Hilterfingen, Oberhofen am Thunersee, Seftigen, Spiez,
+Steffisburg, Thierachern, Thun, Uetendorf
+
+Vevey–Montreux
+Gemeinden: Attalens, Blonay, Bossonnens, Chardonne, Châtel-Saint-Denis, Corseaux, Corsier-sur-Vevey, Jongny, La Tour-de-Peilz, Montreux, Noville, Remaufens,
+Rennaz, Saint-Légier-La Chiésaz, Vevey, Veytaux, Villeneuve (VD)
+
+Wil
+Gemeinden: Eschlikon, Jonschwil, Münchwilen (TG), Oberbüren, Oberuzwil, Rickenbach (TG), Sirnach, Uzwil, Wil (SG), Wilen (TG), Zuzwil (SG)
+
+Winterthur
+Gemeinden: Dinhard, Elgg, Elsau, Henggart, Hettlingen, Neftenbach, Rickenbach
+(ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
+
+Wohlen
+Gemeinden: Villmergen, Waltenschwil, Wohlen (AG)
+
+32
+
+Verwendung der zweckgebundenen Mineralölsteuer und
+weiterer für den Strassenverkehr zweckgebundener Mittel. V
+
+725.116.21
+
+Yverdon-les-Bains
+Gemeinden: Chamblon, Cheseaux-Noréaz, Grandson, Montagny-près-Yverdon,
+Treycovagnes, Valeyres-sous-Montagny, Yverdon-les-Bains, Yvonand
+
+Zug
+Gemeinden: Arth, Baar, Cham, Hünenberg, Knonau, Meierskappel, Neuheim, Oberrüti, Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil, Zug
+
+Zürich
+Gemeinden: Adliswil, Aesch (ZH), Aeugst am Albis, Affoltern am Albis, Arni
+(AG), Bachenbülach, Bassersdorf, Bellikon, Bergdietikon, Berikon, Birmensdorf
+(ZH), Bonstetten, Boppelsen, Bremgarten (AG), Brütten, Bubikon, Buchberg, Buchs
+(ZH), Bäretswil, Bülach, Dielsdorf, Dietikon, Dietlikon, Dällikon, Dänikon, Dättlikon, Dübendorf, Egg, Eggenwil, Eglisau, Ehrendingen, Embrach, Erlenbach (ZH),
+Fehraltorf, Feusisberg, Fischbach-Göslikon, Freienbach, Freienstein-Teufen, Fällanden, Geroldswil, Glattfelden, Gossau (ZH), Greifensee, Grüningen, Hausen am
+Albis, Hedingen, Herrliberg, Hinwil, Hittnau, Hochfelden, Hombrechtikon, Horgen,
+Höri, Hüntwangen, Hüttikon, Illnau-Effretikon, Islisberg, Jonen, Kaiserstuhl, Kappel
+am Albis, Kilchberg (ZH), Killwangen, Kloten, Künten, Küsnacht (ZH), Langnau
+am Albis, Lindau, Lufingen, Maschwanden, Maur, Meilen, Mettmenstetten, Männedorf, Mönchaltorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Nürensdorf,
+Oberembrach, Oberengstringen, Oberglatt, Oberlunkhofen, Oberrieden, Oberweningen, Oberwil-Lieli, Obfelden, Oetwil am See, Oetwil an der Limmat, Opfikon,
+Otelfingen, Ottenbach, Pfungen, Pfäffikon, Rafz, Regensberg, Regensdorf, Remetschwil, Richterswil, Rifferswil, Rorbas, Rottenschwil, Rudolfstetten-Friedlisberg,
+Russikon, Rümlang, Rüschlikon, Schleinikon, Schlieren, Schneisingen, Schwerzenbach, Schöfflisdorf, Seegräben, Spreitenbach, Stadel, Stallikon, Steinmaur, Stäfa,
+Thalwil, Uetikon am See, Uitikon, Unterengstringen, Unterlunkhofen, Urdorf, Uster,
+Volketswil, Wallisellen, Wangen-Brüttisellen, Wasterkingen, Weiach, Weiningen
+(ZH), Weisslingen, Wettswil am Albis, Wetzikon (ZH), Widen, Wil (ZH), Winkel,
+Wollerau, Wädenswil, Würenlos, Zollikon, Zufikon, Zumikon, Zürich
+
+33
+
+725.116.21
+
+Öffentliche Werke
 
 Anhang 5
 (Art. 28 und 31)
 
 Allgemeine Beiträge im Strassenwesen: Berechnungsmodell Strassenlasten
-Kanton
-
-Total Strassenlasten der Kantone
-in 1 000 Fr.
-2002–2004
 
 1
 
@@ -2572,14 +2890,6 @@ in 1 000 Fr.
 62
 
 73
-
-ZH
-BE
-LU
-UR
-SZ
-…
-CH
 
 2 263 519
 1 473 690
@@ -2637,36 +2947,57 @@ CH
 …
 141 229 360
 
-1
-2
 3
 
-29
-
-Summe zu verteilen
-(40 %) in Fr.
-(ungewichtet)
-
-Mittlere
-Wohnbevölkerung
-2002–2004
+34
 
 Strassenlasten im
 Mittel (Fr. pro Kopf
 und Jahr)
 
+Verteilung in Fr.
+
+ZH
+BE
+LU
+UR
+SZ
+…
+CH
+2
+
+Mittlere
+Wohnbevölkerung
+2002–2004
+
+Masszahl
+
+Total Strassenlasten der Kantone
+in 1 000 Fr.
+2002–2004
+
+1
+
+Summe zu verteilen
+(40 %) in Fr.
+(ungewichtet)
+
+Index
+
+Kanton
+
 Berechnung: Einzelwert «Strassenlasten im Mittel» * 100/ø «Strassenlasten im Mittel»
 Berechnung: Einzelwert «Summe zu verteilen» * Einzelwert «Index»/100
 Berechnung: Einzelwert «Masszahl»/Total «Masszahl» * Total «Summe zu verteilen»
 
-Index
-
-Masszahl
-
-Verteilung in Fr.
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 725.116.21
 
-30
+35
+
+725.116.21
+
+36
 
 Öffentliche Werke
