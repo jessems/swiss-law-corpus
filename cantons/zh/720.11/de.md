@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.11"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/128945/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22971"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ ein Auftrag in mehrere gleichartige Einzelaufträge unterteilt, gilt als Berechn
 geschätzten Gesamtwerts für die Laufzeit des Vertrags; bei Verträgen
 mit unbestimmter Laufzeit berechnet sich der Auftragswert anhand
 der jährlichen Rate multipliziert mit vier.
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 1
 
@@ -131,7 +131,7 @@ angewendet werden kann,
 h. die Vergabestelle beschafft Erstanfertigungen von Gütern (Prototypen) oder neuartige Dienstleistungen, die auf ihr Ersuchen im
 Rahmen eines Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrags hergestellt oder entwickelt werden,
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 3
 
@@ -158,7 +158,9 @@ vergeben wurde.
 IV. Ausschreibung
 Form
 
-§ 11. 1 Im offenen und selektiven Verfahren werden Aufträge mindestens im kantonalen Amtsblatt und auf einer gemeinsamen elektronischen Plattform von Bund und Kantonen ausgeschrieben.
+§ 11. 1 Im offenen und selektiven Verfahren werden Aufträge auf
+einer gemeinsamen elektronischen Plattform von Bund und Kantonen
+ausgeschrieben.10
 2 Im Einladungsverfahren sowie im freihändigen Verfahren erfolgt
 die Einladung zur Einreichung eines Angebots durch direkte Mitteilung. Im freihändigen Verfahren kann dies formlos erfolgen.
 
@@ -220,7 +222,7 @@ lagen die erforderlichen technischen Spezifikationen. Diese werden: Spezifikatio
 a. eher in Bezug auf den Nutzen der Leistung als auf die Konstruktion
 umschrieben,
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 5
 
@@ -308,7 +310,7 @@ folgende Angaben:
 a. Aufzählung der geführten Listen,
 b. Aufnahmebedingungen und Prüfungsmethoden,
 c. Dauer der Gültigkeit und Verfahren zur Erneuerung der Listen.
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 7
 
@@ -395,7 +397,7 @@ Lehrlingsausbildung, Infrastruktur.
 2 Der Zuschlag für weitgehend standardisierte Güter kann auch
 ausschliesslich nach dem Kriterium des niedrigsten Preises erfolgen.
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 9
 
@@ -414,9 +416,8 @@ Veröffentlichung des
 Zuschlags
 
 § 35. Die Vergabestelle veröffentlicht Zuschläge im offenen und
-selektiven Verfahren sowie freihändig erteilte Zuschläge im Staatsvertragsbereich innert 72 Tagen im kantonalen Amtsblatt und auf einer
-gemeinsamen elektronischen Plattform von Bund und Kantonen. Die
-Veröffentlichung enthält folgende Angaben:
+selektiven Verfahren sowie freihändig erteilte Zuschläge im Staatsvertragsbereich innert 72 Tagen auf einer gemeinsamen elektronischen
+Plattform von Bund und Kantonen. Die Veröffentlichung enthält folgende Angaben:10
 a. Art des angewandten Verfahrens,
 b. Gegenstand und Umfang des Auftrags,
 c. Name und Adresse der Vergabestelle,
@@ -485,7 +486,7 @@ Direktion der Justiz und des Innern mit. Diese leitet sie dem Interkantonalen Or
 § 42. 1 Soweit nicht weiter gehende Bestimmungen bestehen, Archivierung
 werden die Vergabeakten während dreier Jahre nach dem rechtsgültigen Abschluss des Verfahrens aufbewahrt.
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 11
 
@@ -506,7 +507,6 @@ Berichte über im Staatsvertragsbereich freihändig vergebene Aufträge gemäss 
 3 Die übrigen Akten können bei Rechtskraft des Vergabeentscheids
 vernichtet werden, sofern in den Ausschreibungsunterlagen darauf
 hingewiesen und die Rückgabe nicht verlangt wurde.
-
 a.
 b.
 c.
@@ -544,6 +544,8 @@ Kraft seit 1. Dezember 2013.
 In Kraft seit 1. August 2014.
 9 Fassung gemäss RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29).
 In Kraft seit 1. August 2014.
+10 Fassung gemäss RRB vom 22. Oktober 2014 (OS 72, 545; ABl 2014-11-07). In
+Kraft seit 1. Januar 2018 (ABl 2017-12-22).
 2
 
 12
