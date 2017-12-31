@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20160801-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de la Chancellerie fédérale
 172.210.10
 
 (Org ChF)
-du 29 octobre 2008 (Etat le 1er août 2016)
+du 29 octobre 2008 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -36,8 +36,8 @@ Objectifs et fonctions essentielles
 1 La Chancellerie fédérale est l’état-major du gouvernement; elle joue un rôle char-
 
 nière entre le gouvernement, l’administration, l’Assemblée fédérale et le public.
-2 Elle œuvre auprès du Conseil fédéral et des départements afin que les décisions du
 
+2 Elle œuvre auprès du Conseil fédéral et des départements afin que les décisions du
 gouvernement soient prises selon une démarche cohérente s’inscrivant dans une
 vision à long terme et afin que le principe de collégialité soit respecté.
 3 Elle remplit les fonctions fixées aux art. 30 et 32 à 34 LOGA, notamment les
@@ -126,6 +126,7 @@ Prestations linguistiques
 1 La Chancellerie fédérale s’engage en faveur du plurilinguisme au sein de l’admi-
 
 nistration fédérale et veille au respect de l’égalité de traitement des langues officielles.
+
 2 Dans les langues officielles, elle veille à la qualité des textes destinés à la publica-
 
 tion et à celle d’autres textes importants.
@@ -182,9 +183,9 @@ d.
 des droits politiques.
 
 3 Au sein de l’administration fédérale, elle est responsable des questions relatives au
+
 droit parlementaire. Elle prépare notamment les avis du Conseil fédéral concernant
 ce domaine.
-
 Art. 5
 
 Publication de répertoires et de données personnelles
@@ -211,14 +212,10 @@ de l’administration fédérale, des Services du Parlement et des autres grande
 organisations de droit public chargées de tâches administratives de la Confédération.
 
 2 Dans le cadre de la publication électronique de l’Annuaire fédéral, la Chancellerie
-
 fédérale accorde un accès en ligne aux données relatives à d’autres personnes, pour
 autant que cela soit approprié et nécessaire en raison de leur fonction.
-3 Elle
-
-peut publier des organigrammes et d’autres répertoires ou en déléguer la
+3 Elle peut publier des organigrammes et d’autres répertoires ou en déléguer la
 publication à d’autres unités administratives.
-
 4 …6
 
 6
@@ -233,13 +230,15 @@ Confédération exploités par l’OFIT, avec effet au 1er janv. 2014 (RO 2013 4
 Conseil fédéral et administration fédérale
 
 5 Elle accorde aux personnes extérieures à l’administration un accès en ligne aux
+
 données personnelles des employés de l’administration fédérale qui sont les interlocuteurs directs de tiers, dans la mesure où cette fonction l’exige.
+
 6 Sur proposition de la personne concernée, elle peut rendre accessibles en ligne
+
 d’autres données personnelles en rapport direct avec la fonction de cette personne.
 La personne concernée doit être avisée des risques inhérents à cette accessibilité.
 Elle peut révoquer à tout moment son consentement à la publication élargie des
 données la concernant.
-
 Art. 5a7
 
 Banque de données EXE-BRC
@@ -262,45 +261,63 @@ Conseil fédéral, dans la mesure où la législation spéciale autorise le trai
 
 3 La Conférence des secrétaires généraux décide, sur proposition de la Chancellerie
 
-fédérale, combien de personnes par département et à la Chancellerie fédérale ont
-accès en ligne à la banque de données EXE-BRC.
-4 La Chancellerie fédérale octroie les autorisations d’accès à la banque de données
+fédérale, combien de personnes ont accès en ligne à la banque de données
+EXE-BRC:
+a.
 
-EXE-BRC aux collaborateurs de l’administration fédérale chargés de la coordination
-et de l’assurance de la qualité des affaires du Conseil fédéral, pour autant que cela
-soit opportun et nécessaire.
-Art. 6
+dans chaque département et à la Chancellerie fédérale;
 
-Publication de la Jurisprudence des autorités administratives de
-la Confédération et d’études, d’évaluations et de rapports externes8
+b.
 
-1 La Chancellerie fédérale publie, en collaboration avec les services concernés, les
+au sein de la Délégation des finances et de la Délégation de gestion des
+Chambres fédérales;
 
-textes relatifs au droit fédéral qui sont d’une importance fondamentale pour la jurisprudence des autorités administratives et revêtent un intérêt pour le public, s’ils
-émanent notamment du Conseil fédéral, d’un département, de la Chancellerie fédérale ou d’une autre unité de l’administration fédérale (jurisprudence administrative
-des autorités fédérales, JAAC). Elle publie périodiquement la JAAC sous forme
-électronique.
-2 Elle offre, de manière centralisée, une plate-forme sur laquelle peuvent être publiés
+c.
 
-des études, des évaluations et des rapports élaborés à l’extérieur de l’administration
-fédérale. La publication s’accompagne d’indications, notamment sur le donneur
+au sein des services du Préposé fédéral à la protection des données et à la
+transparence;
+
+d.
+
+au sein du Contrôle fédéral des finances.8
+
+4 La Chancellerie fédérale accorde les droits d’accès aux personnes concernées, dans
+
+la mesure où elles en ont besoin pour accomplir leurs tâches.9
+
 7
 8
+9
 
 4
 
 Introduit par le ch. I de l’O du 17 juin 2016, en vigueur depuis le 1er août 2016
 (RO 2016 2311).
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6177).
+Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5765).
+Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5765).
 
 Organisation de la Chancellerie fédérale. O
 
+Art. 610
+
 172.210.10
 
-d’ouvrage, le mandataire, les coûts et le budget auquel ces derniers sont imputés.
-Elle a lieu de façon décentralisée et relève des départements et des offices.9
-Art. 6a10
+Publication de rapports, d’études et d’évaluations externes
+
+1 La Chancellerie fédérale propose une plate-forme en ligne11 sur laquelle peuvent
+
+être publiés des rapports, des études et des évaluations établis à l’extérieur de
+l’administration fédérale.
+
+2 La publication s’accompagne d’indications, notamment sur le donneur d’ouvrage,
+
+le mandataire, les coûts et le budget auquel ces derniers sont imputés.
+
+3 Elle a lieu de façon décentralisée et relève des départements et des offices.
+
+Art. 6a12
 
 Portail des autorités
 
@@ -317,19 +334,25 @@ de la communication
 1 La Chancellerie fédérale prête son assistance aux activités de communication des
 
 départements et des offices qui en font la demande.
+
 2 Elle veille à l’uniformité de l’identité visuelle de l’administration fédérale.
 3 Elle gère le Centre de presse du Palais fédéral.
-4 Elle gère le forum politique de la Confédération (Käfigturm), conjointement avec
-
-les Services du Parlement.
+4 …13
 5 Elle représente les intérêts des départements auprès de la bibliothèque du Parle-
 
 ment.
+
 Art. 8
 
 Légalisations
 
 Sont du ressort de la Chancellerie fédérale:
+
+10
+11
+12
+13
+
 a.
 
 la légalisation des signatures définitives apposées sur un document par les
@@ -339,27 +362,14 @@ tâches publiques dans l’intérêt du pays tout entier;
 
 b.
 
-l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers11 et de l’arrêté fédéral du 27 avril 197212
-approuvant ladite convention.
+l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légali-
 
-Art. 9
-
-Situations particulières ou extraordinaires
-
-1 La Chancellerie fédérale assure la formation à la gestion des crises par l’adminis-
-
-tration fédérale.
-9
-10
-11
-12
-
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6177).
+Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5765).
+Accessible sous www.admin.ch > Documentation > Études
 Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6177).
-RS 0.172.030.4
-RO 1973 346
+Abrogé par le ch. I de l’O du 11 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5765).
 
 5
 
@@ -367,11 +377,22 @@ RO 1973 346
 
 Conseil fédéral et administration fédérale
 
-1bis Elle conseille et soutient les départements d’un point de vue logistique et méthodologique dans les situations particulières ou extraordinaires qui concernent plus
-d’un département.13
-2 Elle organise l’alerte des membres du Conseil fédéral et du chancelier de la Confé-
+sation des actes publics étrangers14 et de l’arrêté fédéral du 27 avril 197215
+approuvant ladite convention.
+Art. 9
 
-dération en cas d’événement grave.
+Situations particulières ou extraordinaires
+
+1 La Chancellerie fédérale assure la formation à la gestion des crises par l’adminis-
+
+tration fédérale.
+
+1bis Elle conseille et soutient les départements d’un point de vue logistique et métho-
+
+dologique dans les situations particulières ou extraordinaires qui concernent plus
+d’un département.16
+
+2 Elle organise l’alerte des membres du Conseil fédéral et du chancelier de la Confédération en cas d’événement grave.
 3 Elle veille, conjointement avec le Département fédéral de la défense, de la protec-
 
 tion de la population et des sports, au maintien en état de fonctionner des installations protégées de la Confédération.
@@ -382,7 +403,6 @@ Unité de l’administration fédérale décentralisée
 
 Art. 10
 1 Le Préposé à la protection des données et à la transparence (PFPDT) est rattaché
-
 administrativement à la Chancellerie fédérale.
 2 L’organisation et les tâches du PFPDT sont régies par la législation sur la protec-
 
@@ -396,7 +416,7 @@ Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale14 est
+L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale17 est
 abrogée.
 Art. 12
 
@@ -408,12 +428,15 @@ Art. 13
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
-
-13
 14
+15
+16
+17
 
 6
 
+RS 0.172.030.4
+RO 1973 346
 Introduit par le ch. 2 de l’annexe à l’O du 29 nov. 2013 sur l’organisation du CF, en
 vigueur depuis le 1er janv. 2014 (RO 2013 4561).
 [RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7]
@@ -425,9 +448,9 @@ Annexe
 (art. 12)
 
 Modification du droit en vigueur
-…15
+…18
 
-15
+18
 
 Les mod. peuvent être consultées au RO 2008 5153.
 
