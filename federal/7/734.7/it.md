@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20171001-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.7
 
 (LAEl)
-del 23 marzo 2007 (Stato 1° ottobre 2017)
+del 23 marzo 2007 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 89, 91 capoverso 1, 96 e 97 capoverso 1 della Costituzione federale1;
@@ -230,6 +230,8 @@ rete», «fornitura di energia», «tasse» e «prestazioni a enti pubblici».
 4 Per determinare la componente tariffaria relativa all’utilizzazione della rete si
 applicano gli articoli 14 e 15. Per la componente tariffaria relativa alla fornitura di
 energia il gestore di rete tiene una contabilità per unità finali di imputazione.
+L’eventuale immissione di energia da parte dei consumatori finali fissi non può
+essere presa in considerazione nel fissare la componente tariffaria relativa alla fornitura di energia.8
 5 I gestori delle reti di distribuzione hanno l’obbligo di traslare proporzionalmente
 
 sui consumatori fissi finali i vantaggi tariffari derivanti dal loro libero accesso alla
@@ -237,7 +239,10 @@ rete.
 6 I consumatori fissi finali non hanno diritto d’accesso alla rete secondo l’articolo 13
 
 capoverso 1.
-Art. 78
+7 Al raggruppamento per il consumo proprio si applicano gli articoli 17 e 18 della
+
+legge federale del 30 settembre 20169 sull’energia.10
+Art. 711
 
 Sezione 2: Garanzia dell’approvvigionamento
 Art. 8
@@ -248,9 +253,27 @@ Compiti dei gestori di rete
 
 a.
 
+8
+9
+10
+11
+
+4
+
 garantire una rete sicura, performante ed efficiente;
 
+Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+RS 730.0
+Introdotto dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen.
+2018 (RU 2017 6839; FF 2013 6489).
+Non ancora in vigore.
+
+Approvvigionamento elettrico. L
+
 b.
+
+734.7
 
 organizzare l’utilizzazione della rete e assicurarne la regolazione tenendo
 conto dello scambio con altre reti;
@@ -268,16 +291,6 @@ emanate da organizzazioni specializzate riconosciute.
 2 I gestori di rete allestiscono piani pluriennali atti a garantire una rete sicura, per-
 
 formante ed efficiente.
-8
-
-4
-
-Non ancora in vigore.
-
-Approvvigionamento elettrico. L
-
-734.7
-
 3 I gestori di rete informano con scadenza annuale la Commissione dell’energia elet-
 
 trica (ElCom) in merito all’esercizio e al carico delle reti, nonché in merito ad avvenimenti straordinari.
@@ -330,7 +343,6 @@ ridurre i costi di trasporto delle reti ad alta tensione;
 b.
 
 potenziare o sviluppare le reti ad alta tensione.
-
 5
 
 734.7
@@ -430,7 +442,7 @@ a.
 
 le forniture a consumatori finali secondo l’articolo 6 capoverso 1;
 
-b.9 ...
+b.12 ...
 c.
 
 le forniture di energia elettrica a partire da energie rinnovabili, in particolare
@@ -456,29 +468,25 @@ b.
 
 non devono dipendere dalla distanza fra punto di prelievo e punto di immissione;
 
-c.
-
-nella rete di un gestore di rete devono essere unitari per livello di tensione e
-gruppo di clienti;
-
-d.10 ...
-e.
-
-devono tener conto degli obiettivi di un’utilizzazione efficiente dell’energia
-elettrica.
-
+c.13 devono fondarsi sul profilo dell’acquisto e nella rete di un gestore di rete devono essere unitari per livello di tensione e gruppo di clienti;
+d.14 ...
+e.15 devono tenere conto degli obiettivi di efficienza dell’infrastruttura di rete e
+dell’utilizzazione dell’energia elettrica.
 3bis Nel determinare il corrispettivo per l’utilizzazione della rete non possono essere
-presi in considerazione i costi fatturati individualmente dai gestori di rete.11
-4 I Cantoni adottano adeguati provvedimenti per armonizzare i divari sproporzionati
-dei tariffari sul loro territorio. Qualora tali provvedimenti non siano sufficienti, il
-Consiglio federale prende altri provvedimenti adeguati. Esso può in particolare
-9
-10
-11
+presi in considerazione i costi fatturati individualmente dai gestori di rete.16
+12
+13
+14
+15
+16
 
 Non ancora in vigore.
+Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° giu. 2015 (RU 2015 1309;
 FF 2014 3395 3405).
+Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
 FF 2014 3395 3405).
 
@@ -488,6 +496,10 @@ FF 2014 3395 3405).
 
 Impianti elettrici
 
+4 I Cantoni adottano adeguati provvedimenti per armonizzare i divari sproporzionati
+
+dei tariffari sul loro territorio. Qualora tali provvedimenti non siano sufficienti, il
+Consiglio federale prende altri provvedimenti adeguati. Esso può in particolare
 ordinare l’istituzione di un fondo di compensazione con la partecipazione obbligatoria di tutti i gestori di rete. L’efficienza della gestione della rete deve permanere
 garantita. In caso di fusioni di gestori di rete vi è un termine di transizione di cinque
 anni.
@@ -501,11 +513,11 @@ Costi di rete computabili
 
 1 Per costi computabili si intendono i costi d’esercizio e i costi del capitale di una
 
-rete sicura, performante ed efficiente. Essi comprendono un utile d’esercizio adeguato.
+rete sicura, performante ed efficiente. Essi comprendono un utile d’esercizio adeguato. I costi d’esercizio e i costi del capitale di sistemi di misurazione intelligenti
+prescritti per legge, installati presso il consumatore finale, sono sempre costi computabili.17
 2 Per costi d’esercizio si intendono i costi per le prestazioni in relazione diretta con
 
-la gestione delle reti. Vi rientrano in particolare i costi per le prestazioni di servizio
-relative al sistema e per la manutenzione delle reti.
+la gestione delle reti, rispettivamente con i sistemi di misurazione intelligenti installati presso il consumatore finale.18 Vi rientrano in particolare i costi per le prestazioni di servizio relative al sistema e per la manutenzione delle reti.
 3 I costi del capitale devono essere calcolati in base ai costi iniziali di acquisto e di
 
 costruzione degli impianti esistenti. Sono computabili come costi del capitale al
@@ -530,36 +542,39 @@ la traslazione unitaria dei costi secondo il principio di causalità, nonché de
 tributi e delle prestazioni agli enti pubblici. Al riguardo occorre tener conto
 dell’immissione di elettricità ai livelli di tensione più bassi.
 
-Art. 15a12
+Art. 15a19
 
 Costi fatturati individualmente per l’energia di compensazione
 
 1 La società nazionale di rete fattura individualmente ai gruppi di bilancio i costi per
 
 l’energia di compensazione.
-2 La società nazionale di rete fissa i prezzi dell’energia di compensazione in modo
 
-tale da incentivare su tutto il territorio svizzero un impiego efficiente dell’energia di
-regolazione e della potenza di regolazione e in modo da evitare abusi. I prezzi dell’energia di compensazione si basano sui costi per l’energia di regolazione13.
-3 Se dalla vendita di energia di compensazione risulta un utile, il relativo importo
-
-deve essere preso in considerazione nel calcolo dei costi per le prestazioni di servizio relative al sistema.
-
-12
-13
+17
+18
+19
 
 8
 
+Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
 FF 2014 3395 3405).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
 
 Approvvigionamento elettrico. L
 
-Art. 16
-
 734.7
+
+2 La società nazionale di rete fissa i prezzi dell’energia di compensazione in modo
+
+tale da incentivare su tutto il territorio svizzero un impiego efficiente dell’energia di
+regolazione e della potenza di regolazione e in modo da evitare abusi. I prezzi dell’energia di compensazione si basano sui costi per l’energia di regolazione20.
+3 Se dalla vendita di energia di compensazione risulta un utile, il relativo importo
+
+deve essere preso in considerazione nel calcolo dei costi per le prestazioni di servizio relative al sistema.
+Art. 16
 
 Costi derivanti dall’utilizzazione della rete per forniture
 transfrontaliere
@@ -588,7 +603,7 @@ procedura.
 2 Nell’ambito dell’attribuzione di capacità nella rete di trasporto transfrontaliera
 
 sono prioritarie le forniture basate su contratti internazionali di acquisto e di fornitura conclusi prima del 31 ottobre 2002. Le forniture provenienti da centrali idroelettriche di frontiera sono parimenti prioritarie, per quanto il trasporto transfrontaliero
-sia necessario al fine di assicurare le rispettive parti di sovranità.14
+sia necessario al fine di assicurare le rispettive parti di sovranità.21
 3 L’utilizzazione della capacità attribuita può essere limitata soltanto se la sicurezza
 della rete di trasporto è minacciata e la società nazionale di rete non può adottare
 altri provvedimenti ragionevolmente esigibili e economicamente accettabili per
@@ -596,12 +611,24 @@ compensare il carico della rete.
 4 Se non è stata utilizzata, la capacità attribuita deve essere riassegnata secondo
 
 procedure orientate al mercato.
+
+20
+21
+
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017
+(RU 2017 4999; FF 2016 7427 7449).
+
+9
+
+734.7
+
+Impianti elettrici
+
 5 Le entrate risultanti dalle procedure di attribuzione orientate al mercato vanno
 
 impiegate per coprire:
-
-14
-
 a.
 
 i costi delle forniture transfrontaliere di energia elettrica che non sono addebitati direttamente a chi li ha causati, in particolare i costi legati alla garanzia
@@ -615,19 +642,102 @@ c.
 
 i costi computabili della rete di trasporto secondo l’articolo 15.
 
-Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017
-(RU 2017 4999; FF 2016 7427 7449).
-
-9
-
-734.7
-
-Impianti elettrici
-
 6 Per le capacità nella rete di trasporto transfrontaliera messe in esercizio dopo il
 
 1° gennaio 2005 il Consiglio federale può prevedere eccezioni all’accesso alla rete
 (art. 13) e nel calcolo dei costi di rete computabili (art. 15)
+
+Sezione 2a:22 Sistemi di misurazione e di controllo
+Art. 17a
+
+Sistemi di misurazione intelligenti installati presso il consumatore
+finale
+
+1 Un sistema di misurazione intelligente installato presso il consumatore finale è un
+
+dispositivo di misurazione dell’energia elettrica che supporta la trasmissione bidirezionale di dati e registra tempo e quantità effettivi del consumo energetico presso il
+consumatore finale.
+2 Il
+
+Consiglio federale può emanare prescrizioni sull’installazione di sistemi di
+misurazione intelligenti presso il consumatore finale. In particolare può obbligare i
+gestori di rete a disporre entro un dato termine l’installazione di sistemi di misurazione intelligenti presso tutti i consumatori finali o presso determinati gruppi di
+consumatori finali.
+
+3 Il Consiglio federale può, tenuto conto della legislazione federale sulla metrologia,
+
+stabilire i requisiti tecnici minimi che i sistemi di misurazione intelligenti installati
+presso il consumatore finale devono soddisfare, nonché le ulteriori caratteristiche,
+dotazioni e funzionalità che devono presentare per poter, in particolare:
+a.
+
+trasmettere i dati di misurazione;
+
+b.
+
+supportare i sistemi tariffari;
+
+c.
+
+supportare altri servizi e applicazioni.
+
+Art. 17b
+
+Sistemi di controllo e di regolazione installati presso i consumatori
+finali e i produttori
+
+1 Un sistema di controllo e di regolazione intelligente è un dispositivo che permette
+
+di influenzare a distanza il consumo, la produzione o lo stoccaggio di energia elettrica, segnatamente per ottimizzare il consumo proprio o assicurare un esercizio stabile
+della rete.
+22
+
+10
+
+Introdotta dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+
+Approvvigionamento elettrico. L
+
+734.7
+
+2 Il Consiglio federale può emanare prescrizioni sull’impiego di sistemi di controllo
+
+e di regolazione intelligenti installati presso i consumatori finali e i produttori. Può
+definire le condizioni alle quali tali sistemi possono essere impiegati e stabilire i loro
+requisiti tecnici minimi, nonché le ulteriori caratteristiche, dotazioni e funzionalità
+che devono presentare. Il Consiglio federale può inoltre emanare disposizioni in
+particolare:
+a.
+
+sulla trasmissione dei dati di controllo e di regolazione;
+
+b.
+
+sul supporto di altri servizi e applicazioni;
+
+c.
+
+sul controllo della potenza consumata e di quella fornita.
+
+3 L’impiego di sistemi di controllo e di regolazione intelligenti è subordinato al
+
+consenso dei consumatori finali e dei produttori presso i quali tali sistemi sono
+installati. Il Consiglio federale può prevedere eccezioni.
+4 Il Consiglio federale può stabilire i costi che possono essere computati in quanto
+costi di rete. Può dichiarare computabili anche i costi cagionati al gestore di rete
+dall’impiego di sistemi di controllo e di regolazione intelligenti di terzi.
+
+Art. 17c
+
+Protezione dei dati
+
+1 Al trattamento di dati in relazione con sistemi di misurazione, controllo o regola-
+
+zione intelligenti si applica la legge federale del 19 giugno 199223 sulla protezione
+dei dati.
+2 Il Consiglio federale emana le disposizioni di esecuzione in materia di trattamento
+di dati. Può emanare disposizioni particolari, segnatamente in relazione con le misurazioni del profilo di carico.
 
 Sezione 3: Rete di trasporto svizzera
 Art. 18
@@ -646,6 +756,17 @@ gano in maggioranza, direttamente o indirettamente, ai Cantoni e ai Comuni.
 hanno un diritto di prelazione sulle azioni della società di rete. Gli statuti della
 società di rete disciplinano i particolari.
 5 Le azioni della società di rete non possono essere quotate in borsa.
+
+23
+
+RS 235.1
+
+11
+
+734.7
+
+Impianti elettrici
+
 6 La società di rete non è autorizzata a svolgere attività nei settori della generazione,
 
 della distribuzione o del commercio di energia elettrica né a detenere partecipazioni
@@ -668,9 +789,6 @@ Statuti della società nazionale di rete
 2 A tal fine, il Consiglio federale verifica in particolare se gli statuti o la loro modi-
 
 fica garantiscono:
-
-10
-
 a.
 
 la sicurezza dell’approvvigionamento della Svizzera o delle singole regioni
@@ -684,11 +802,7 @@ c.
 
 la gestione non discriminatoria della rete.
 
-Approvvigionamento elettrico. L
-
 Art. 20
-
-734.7
 
 Compiti della società nazionale di rete
 
@@ -696,6 +810,8 @@ Compiti della società nazionale di rete
 
 bile e performante della rete di trasporto quale base essenziale per l’approvvigionamento sicuro della Svizzera. Essa determina le capacità di trasporto transfrontaliere assicurando il coordinamento con i gestori di rete dei Paesi limitrofi.
 2 In particolare, la società di rete:
+
+12
 
 a.
 
@@ -715,6 +831,10 @@ ordina i provvedimenti necessari in caso di minaccia per l’esercizio stabile
 della rete. Disciplina i dettagli con i gestori delle centrali, i gestori di rete e
 gli altri partecipanti;
 
+Approvvigionamento elettrico. L
+
+734.7
+
 d.
 
 elabora procedure trasparenti e non discriminatorie per far fronte alle congestioni;
@@ -730,7 +850,28 @@ prioritariamente quale energia di regolazione elettricità generata da energia r
 4 Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere
 
 l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del
-20 giugno 193015 sull’espropriazione non sono applicabili.
+20 giugno 193024 sull’espropriazione non sono applicabili.
+Art. 20a25
+
+Controlli di sicurezza relativi alle persone
+
+1 Le
+
+persone incaricate presso la società nazionale di rete di svolgere compiti
+nell’ambito dei quali possono influenzare la sicurezza della rete di trasporto e il suo
+esercizio affidabile e performante devono sottoporsi regolarmente a un controllo di
+sicurezza relativo alle persone.
+
+2 Il contenuto del controllo e la rilevazione dei dati sono retti dall’articolo 20 della
+
+legge federale del 21 marzo 199726 sulle misure per la salvaguardia della sicurezza
+interna. I dati possono essere trattati.
+3 La società nazionale di rete dispone lo svolgimento del controllo. Il risultato,
+
+corredato da una breve motivazione, deve esserle comunicato.
+4 Il Consiglio federale indica le persone soggette al controllo e disciplina la proce-
+
+dura di controllo.
 
 Capitolo 4: Commissione dell’energia elettrica
 Art. 21
@@ -748,11 +889,17 @@ intrattenere rapporti di prestazione di servizi con tali persone giuridiche.
 federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni per quanto
 riguarda le sue decisioni. È indipendente dalle autorità amministrative. Dispone di
 una propria segreteria.
-15
+
+24
+25
+26
 
 RS 711
+Introdotto dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
+1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+RS 120
 
-11
+13
 
 734.7
 
@@ -814,7 +961,7 @@ Tutela giurisdizionale
 Le decisioni della ElCom sono impugnabili con ricorso al Tribunale amministrativo
 federale.
 
-12
+14
 
 Approvvigionamento elettrico. L
 
@@ -822,7 +969,7 @@ Approvvigionamento elettrico. L
 
 Capitolo 5: Convenzioni internazionali
 Art. 24
-Fatto salvo l’articolo 7a capoverso 2 della legge del 21 marzo 199716 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può concludere
+Fatto salvo l’articolo 7a capoverso 2 della legge del 21 marzo 199727 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può concludere
 convenzioni internazionali che rientrano nel campo d’applicazione della presente
 legge.
 
@@ -867,11 +1014,11 @@ federale può riscuotere una tassa di vigilanza adeguata presso la società di r
 quest’ultima può computarla nel corrispettivo per l’utilizzazione transfrontaliera
 della rete di trasporto.
 
-16
+27
 
 RS 172.010
 
-13
+15
 
 734.7
 
@@ -919,7 +1066,7 @@ presente articolo.
 2 In caso di infrazione colposa, la pena è della multa fino a 20 000 franchi.
 3 L’Ufficio federale persegue e giudica le infrazioni secondo la legge federale del
 
-22 marzo 197417 sul diritto penale amministrativo.
+22 marzo 197428 sul diritto penale amministrativo.
 
 Capitolo 8: Disposizioni finali
 Art. 30
@@ -939,9 +1086,9 @@ Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-17
+28
 
-14
+16
 
 RS 313.0
 
@@ -983,26 +1130,26 @@ trasporto a livello nazionale. In compenso vengono loro attribuite azioni della 
 le imprese d’approvvigionamento elettrico non adempiono il loro obbligo
 secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete
 o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale
-del 20 giugno 193018 sull’espropriazione non sono applicabili.
+del 20 giugno 193029 sull’espropriazione non sono applicabili.
 
 6 Le ristrutturazioni necessarie secondo i capoversi 1 e 4 sono esenti da qualsiasi
 
 imposta diretta e indiretta federale, cantonale e comunale.
-Art. 33a19
+Art. 33a30
 
 Disposizione transitoria della modifica del 12 dicembre 2014
 
 L’imputazione dei costi per l’energia di compensazione effettuata secondo il diritto
 anteriore mantiene la sua validità.
-Art. 33b20
+Art. 33b31
 
 Disposizione transitoria della modifica del 17 marzo 2017
 
 1 Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per
 
-forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente artico18
-19
-20
+forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente artico29
+30
+31
 
 RS 711
 Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
@@ -1010,13 +1157,13 @@ FF 2014 3395 3405).
 Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 7427
 4999; FF 2016 7449).
 
-15
+17
 
 734.7
 
 Impianti elettrici
 
-lo 17 capoverso 221 e pendenti al momento dell’entrata in vigore della modifica del
+lo 17 capoverso 232 e pendenti al momento dell’entrata in vigore della modifica del
 17 marzo 2017 sono valutate secondo il diritto anteriore.
 2 I ricorsi contro le decisioni relative alle domande di cui al capoverso 1 sono pari-
 
@@ -1036,17 +1183,17 @@ Referendum ed entrata in vigore
 l’entrata in vigore della presente legge mediante un decreto federale sottostante a
 referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 13
 capoverso 3 lettera a e 29 capoverso 1 lettera a.
-Data dell’entrata in vigore:22 1° gennaio 2008
+Data dell’entrata in vigore:33 1° gennaio 2008
 Art. 21 e 22: 15 luglio 2007
 N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008
 N. 2 dell’all. (art. 7a cpv. 2 e 3): 1° maggio 2008
 Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009
 Art. 7 e 13 cpv. 3 lett. b: ulteriormente
 
-21
-22
+32
+33
 
-16
+18
 
 RU 2007 3425
 DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008
@@ -1060,16 +1207,16 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
-…23
+…34
 
-23
+34
 
 Le mod. possono essere consultate alla RU 2007 3425.
 
-17
+19
 
 734.7
 
-18
+20
 
 Impianti elettrici
