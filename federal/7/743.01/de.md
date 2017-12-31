@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Bundesgesetz vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung (Seilbahngesetz, SebG)"
 short: "SebG"
 lang: "de"
-version: "2017-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20170704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20170704-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 743.01
 
 (Seilbahngesetz, SebG)
-vom 23. Juni 2006 (Stand am 4. Juli 2017)
+vom 23. Juni 2006 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 87 der Bundesverfassung1,
@@ -105,7 +105,7 @@ sicher, umweltverträglich und raumplanungskonform sind.
 
 sene Ausbildung des für die Sicherheit zuständigen Personals. Der Bundesrat regelt
 die Einzelheiten.
-5 Betriebsbewilligungen werden in der Regel bis zum Ablauf der Konzession erteilt.
+5 …5
 
 Art. 4
 
@@ -134,23 +134,26 @@ dass die grundlegenden Anforderungen erfüllt werden.
 
 3 Wer eine Seilbahn in Betrieb nimmt oder Teilsysteme oder Sicherheitsbauteile
 
-einer Seilbahn in Verkehr bringen will, die den technischen Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere
-Weise erfüllt werden.
-3
+einer Seilbahn in Verkehr bringen will, die den technischen Normen nicht entspre3
 4
+
+5
 
 2
 
-[AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2. AS 2009
-5631 Art. 64]. Siehe heute: das BG vom 20. März 2009 (SR 745.1).
+[AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2.
+AS 2009 5631 Art. 64]. Siehe heute: das BG vom 20. März 2009 (SR 745.1).
 Abkürzung gemäss Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2, in
 Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681). Die Anpassung
 wurde im ganzen Text vorgenommen.
+Aufgehoben durch Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, mit Wirkung seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 
 743.01
 
 Seilbahngesetz
 
+chen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere
+Weise erfüllt werden.
 4 Sind keine grundlegenden Anforderungen festgelegt worden, so muss nachgewie-
 
 sen werden können, dass die Seilbahn, das Teilsystem oder das Sicherheitsbauteil
@@ -220,7 +223,7 @@ werden sämtliche für den Bau der Seilbahn erforderlichen Bewilligungen erteilt
 Dabei ist das kantonale Recht zu berücksichtigen, soweit es die Seilbahnunternehmung in der Erfüllung von Aufgaben nicht unverhältnismässig einschränkt.
 2 Gleichzeitig mit der Plangenehmigung wird die entsprechende Personenbeförde-
 
-rungskonzession nach dem Personenbeförderungsgesetz vom 18. Juni 19935 erteilt.
+rungskonzession nach dem Personenbeförderungsgesetz vom 18. Juni 19936 erteilt.
 3 Die Plangenehmigung wird erteilt, wenn:
 
 a.
@@ -239,7 +242,7 @@ die Voraussetzungen zur Erteilung der Personenbeförderungskonzession erfüllt s
 
 4 Die Bedürfnisse der Menschen mit Behinderungen sind im Sinne des Behinderten-
 
-gleichstellungsgesetzes vom 13. Dezember 20026 zu berücksichtigen.
+gleichstellungsgesetzes vom 13. Dezember 20027 zu berücksichtigen.
 5 Plangenehmigungsverfahren sind von allen involvierten Behörden beförderlich zu
 
 behandeln. Der Bundesrat legt dazu Fristen fest.
@@ -264,9 +267,9 @@ Ergänzungen.
 
 lerin beizubringen hat.
 
-5
-
 6
+
+7
 
 4
 
@@ -293,9 +296,9 @@ Art. 13
 
 Einsprache
 
-1 Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19687 über
+1 Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19688 über
 
-das Verwaltungsverfahren oder des Bundesgesetzes vom 20. Juni 19308 über die
+das Verwaltungsverfahren oder des Bundesgesetzes vom 20. Juni 19309 über die
 Enteignung (EntG) Partei ist, kann während der Auflagefrist beim BAV Einsprache
 erheben.
 2 Die Gemeinden wahren ihre Interessen mit Einsprache.
@@ -306,7 +309,7 @@ Art. 14
 Konzentriertes Entscheidverfahren in der Bundesverwaltung
 
 Das weitere Verfahren innerhalb der Bundesverwaltung richtet sich nach dem konzentrierten Entscheidverfahren gemäss den Artikeln 62a ff. des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19979.
+Verwaltungsorganisationsgesetzes vom 21. März 199710.
 Art. 15
 
 Vereinfachtes Verfahren
@@ -335,9 +338,9 @@ eine angemessene Frist.
 7 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren; im Zweifels-
 
 fall wird dieses durchgeführt.
-7
 8
 9
+10
 
 SR 172.021
 SR 711
@@ -349,12 +352,31 @@ SR 172.010
 
 Seilbahnen
 
+Art. 15a11
+
+Genehmigungs- und bewilligungsfreie Änderung von Seilbahnen
+
+1 Seilbahnen können genehmigungs- und bewilligungsfrei geändert werden, wenn:
+
+a.
+
+keine schutzwürdigen Interessen der Raumplanung, des Umweltschutzes,
+des Natur- und Heimatschutzes oder Dritter berührt sind;
+
+b.
+
+keine Bewilligungen oder Genehmigungen nach den Bestimmungen des übrigen Bundesrechts erforderlich sind.
+
+2 Im Zweifelsfall wird das vereinfachte Verfahren durchgeführt.
+3 Der Bundesrat legt fest, welche Arten von Änderungen genehmigungs- und bewil-
+
+ligungsfrei vorgenommen werden dürfen.
 Art. 16
 
 Anwendbares Recht
 
 Das Plangenehmigungsverfahren richtet sich subsidiär nach dem Eisenbahngesetz
-vom 20. Dezember 1957 (EBG)10 und nach dem EntG vom 20. Juni 193011.
+vom 20. Dezember 1957 (EBG)12 und nach dem EntG vom 20. Juni 193013.
 
 3. Abschnitt: Betrieb
 Art. 17
@@ -375,6 +397,12 @@ die zuständige kantonale Behörde bei anderen Seilbahnen.
 
 Artikel 6. Sie legt fest, wofür der Gesuchsteller oder die Gesuchstellerin Sicherheitsgutachten zu erbringen hat.
 3 Die Betriebsbewilligung wird erteilt, wenn:
+
+11
+12
+13
+
+6
 
 a.
 
@@ -398,21 +426,7 @@ e.
 die Betriebs- und Instandhaltungsorganisation, die Bergungsorganisation
 sowie das ausgebildete Personal vorhanden sind.
 
-4 Betriebsbewilligungen werden in der Regel bis zum Ablauf der Konzession erteilt.
-
-Bei einer Verlängerung der Konzession wird die Betriebsbewilligung, unter Vorbehalt der Erfüllung der Sorgfaltspflicht nach Artikel 18, entsprechend verlängert.
-Art. 18
-
-Sorgfaltspflicht
-
-Der Inhaber oder die Inhaberin der Betriebsbewilligung ist für die Sicherheit des
-Betriebs verantwortlich. Namentlich muss er oder sie die Seilbahn so in Stand halten, dass die Sicherheit jederzeit gewährleistet ist.
-
-10
-11
-
-6
-
+Eingefügt durch Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 SR 742.101
 SR 711
 
@@ -420,11 +434,20 @@ SR 711
 
 Seilbahngesetz
 
-Art. 18a12
+4 Betriebsbewilligungen konzessionierter Seilbahnen werden in der Regel unbefristet
+
+erteilt. Eine Betriebsbewilligung fällt jedoch dahin, wenn die Konzession erlischt.14
+Art. 18
+
+Sorgfaltspflicht
+
+Der Inhaber oder die Inhaberin der Betriebsbewilligung ist für die Sicherheit des
+Betriebs verantwortlich. Namentlich muss er oder sie die Seilbahn so in Stand halten, dass die Sicherheit jederzeit gewährleistet ist.
+Art. 18a15
 
 Anwendbares Recht
 
-Das EBG13 gilt sinngemäss für:
+Das EBG16 gilt sinngemäss für:
 a.
 
 die unabhängige Unfalluntersuchung (Art. 15 EBG);
@@ -433,7 +456,7 @@ b.
 
 die Finanzierung der Infrastruktur (Art. 49–57 EBG);
 
-c.14 …
+c.17 …
 Art. 19
 
 Beseitigung der Seilbahn
@@ -442,11 +465,11 @@ Wird der Betrieb einer Seilbahn definitiv eingestellt, so sind die Anlagen auf K
 des Eigentümers oder der Eigentümerin zu entfernen. Die zuständige Behörde entscheidet, inwieweit der ursprüngliche Zustand wiederherzustellen ist.
 
 4. Abschnitt: Haftung und Versicherungspflicht
-Art. 2015
+Art. 2018
 
 Haftung
 
-Für die Haftung des Betreibers oder der Betreiberin einer Seilbahn gelten die Artikel 40b–40f des EBG16.
+Für die Haftung des Betreibers oder der Betreiberin einer Seilbahn gelten die Artikel 40b–40f des EBG19.
 Art. 21
 
 Versicherungspflicht
@@ -455,14 +478,32 @@ Versicherungspflicht
 
 zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen oder einer anderen
 von der Versicherungsaufsichtsbehörde anerkannten Einrichtung genügend zu versichern gegen die Folgen der Haftpflicht.
-2 Von der Versicherungspflicht sind ausgenommen:
-
-12
-
-13
 14
 15
+
 16
+17
+18
+19
+
+Fassung gemäss Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+Eingefügt durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2
+(AS 2009 5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 6 des BG vom
+16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013
+(AS 2012 5619, 2013 1603; BBl 2011 911).
+SR 742.101
+Aufgehoben durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+Fassung gemäss Ziff. I 4 des BG vom 19. Dez. 2009 über Änderungen des Transportrechts, in Kraft seit 1. Jan. 2010 (AS 2009 5973; BBl 2007 4377).
+SR 742.101
+
+7
+
+743.01
+
+Seilbahnen
+
+2 Von der Versicherungspflicht sind ausgenommen:
 
 a.
 
@@ -479,21 +520,6 @@ Ansprüche aus Sachschäden, die die folgenden Angehörigen der ersatzpflichtige
 c.
 
 Ansprüche aus Sachschäden an beförderten Sachen.
-Eingefügt durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2
-(AS 2009 5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 6 des BG vom 16.
-März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013
-(AS 2012 5619, 2013 1603; BBl 2011 911).
-SR 742.101
-Aufgehoben durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, mit Wirkung seit
-1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-Fassung gemäss Ziff. I 4 des BG vom 19. Dez. 2009 über Änderungen des Transportrechts, in Kraft seit 1. Jan. 2010 (AS 2009 5973; BBl 2007 4377).
-SR 742.101
-
-7
-
-743.01
-
-Seilbahnen
 
 3 Die Versicherungsverträge und deren nachträgliche Änderungen sind der zuständi-
 
@@ -543,15 +569,15 @@ Melde- und Mitwirkungspflicht
 der Aufsichtsbehörde umgehend gemeldet werden.
 2 Der Betreiber oder die Betreiberin hat der Aufsichtsbehörde jederzeit Auskunft zu
 
-erteilen und sämtliche Dokumente herauszugeben. Er oder sie hat der Aufsichtsbehörde freien Zutritt zu allen Teilen der Seilbahn zu gewähren und sie bei der Prüfund Kontrolltätigkeit kostenlos zu unterstützen.
-
-8
+erteilen und sämtliche Dokumente herauszugeben. Er oder sie hat der Aufsichts8
 
 743.01
 
 Seilbahngesetz
 
-5a. Abschnitt:17
+behörde freien Zutritt zu allen Teilen der Seilbahn zu gewähren und sie bei der Prüfund Kontrolltätigkeit kostenlos zu unterstützen.
+
+5a. Abschnitt:20
 Sicherheitsrelevante Tätigkeiten im Seilbahnbereich
 Art. 24a
 
@@ -597,12 +623,19 @@ Zuständigkeiten
 
 Die Anordnung und Durchführung von Massnahmen nach den Artikeln 24a und 24b
 obliegt:
-
-17
-
 a.
 
+20
+
 den von den Seilbahnunternehmen bezeichneten Personen oder Unternehmenseinheiten;
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+
+9
+
+743.01
+
+Seilbahnen
 
 b.
 
@@ -612,15 +645,7 @@ c.
 
 dem BAV;
 
-Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3205; BBl 2013 7185).
-
-9
-
-743.01
 d.
-
-Seilbahnen
 
 der Transportpolizei, sofern sie von den zuständigen Organen nach den
 Buchstaben a–c beauftragt wird.
@@ -662,29 +687,22 @@ die nach Artikel 24d Buchstabe a bezeichneten Personen und Unternehmenseinheiten
 2 Er bezeichnet die sicherheitsrelevanten Tätigkeiten im Seilbahnbereich.
 
 6. Abschnitt: Strafbestimmungen
-Art. 2518
+Art. 2521
 
 Vergehen
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
-lich:19
+lich:22
 a.
+
+21
+22
+
+10
 
 eine Seilbahn ohne die dafür erforderliche Plangenehmigung (Art. 9) oder,
 bei Seilbahnen ohne Bundeskonzession, ohne die dafür erforderliche kantonale Bewilligung oder in Widerspruch dazu baut oder bauen lässt;
-
-b.
-
-eine Seilbahn ohne Betriebsbewilligung (Art. 17) oder in Widerspruch dazu
-betreibt oder betreiben lässt.
-
-2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
-
-18
-19
-
-10
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
@@ -695,7 +713,14 @@ betrifft nur den französischen Text. (AS 2017 3671).
 
 Seilbahngesetz
 
-Art. 25a20
+b.
+
+eine Seilbahn ohne Betriebsbewilligung (Art. 17) oder in Widerspruch dazu
+betreibt oder betreiben lässt.
+
+2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
+
+Art. 25a23
 
 Übertretungen
 
@@ -706,7 +731,7 @@ Abs. 2) verletzt.
 2 Der Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen für straf-
 
 bar erklären.
-Art. 25b21
+Art. 25b24
 
 Ausübung einer sicherheitsrelevanten Tätigkeit
 in dienstunfähigem Zustand
@@ -724,7 +749,7 @@ im Seilbahnbereich eine sicherheitsrelevante Tätigkeit ausübt, wird mit Freihe
 3 Die vorgesetzte Person, die vorsätzlich eine nach Absatz 1 oder 2 strafbare Hand-
 
 lung veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen Strafandrohung.
-Art. 25c22
+Art. 25c25
 
 Vereitelung von Massnahmen zur Feststellung der Dienstunfähigkeit
 
@@ -737,17 +762,10 @@ gerechnet werden musste, oder einer zusätzlichen ärztlichen Untersuchung wider
 
 veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen
 Strafandrohung.
-Art. 25d23
 
-Verfolgung von Amtes wegen
-
-Nach dem Strafgesetzbuch24 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
-werden:
-20
-21
-22
 23
 24
+25
 
 Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
@@ -755,9 +773,6 @@ Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan.
 (AS 2015 3205; BBl 2013 7185).
 Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
-Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3205; BBl 2013 7185).
-SR 311.0
 
 11
 
@@ -765,19 +780,25 @@ SR 311.0
 
 Seilbahnen
 
+Art. 25d26
+
+Verfolgung von Amtes wegen
+
+Nach dem Strafgesetzbuch27 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
+werden:
 a.
 
 Angestellte von Seilbahnunternehmen mit einer Bewilligung nach Artikel 3
 Absatz 1 oder 2 dieses Gesetzes oder einer Konzession oder Bewilligung
 nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März
-200925;
+200928;
 
 b.
 
 Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
 betraut sind.
 
-Art. 25e26
+Art. 25e29
 
 Strafverfolgung
 
@@ -810,6 +831,24 @@ Art. 27
 Der Bundesrat kann Aufsichtsaufgaben an unabhängige technische Kontrollstellen
 übertragen.
 
+26
+27
+28
+29
+
+12
+
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+SR 311.0
+SR 745.1
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+
+743.01
+
+Seilbahngesetz
+
 8. Abschnitt: Schlussbestimmungen
 Art. 28
 
@@ -823,23 +862,15 @@ Art. 29
 1 Gesuche, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, werden
 
 von der nach bisherigem Recht zuständigen Behörde nach bisherigem Recht beurteilt.
+2 …30
 
-25
-26
+Art. 29a31
 
-12
+Übergangsbestimmung zur Änderung vom 17. März 2017
 
-SR 745.1
-Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3205; BBl 2013 7185).
-
-743.01
-
-Seilbahngesetz
-
-2 Nach bisherigem Recht erteilte eidgenössische Konzessionen bleiben bis zu ihrem
-
-Ablauf gültig. Für nach bisherigem kantonalen oder Bundesrecht erteilte Betriebsbewilligungen gilt Artikel 17 Absatz 4.
+Betriebsbewilligungen konzessionierter Seilbahnen, die vor der Änderung vom
+17. März 2017 erteilt wurden, gelten als unbefristet, wenn die Betriebsbewilligung
+bis zum Ablauf der Konzession erteilt oder erneuert wurde.
 Art. 30
 
 Referendum und Inkrafttreten
@@ -847,10 +878,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200727
+Datum des Inkrafttretens: 1. Januar 200732
 
-27
+30
+31
+32
 
+Aufgehoben durch Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, mit Wirkung seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+Eingefügt durch Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 BRB vom 21. Dez. 2006
 
 13
@@ -864,9 +899,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…28
+…33
 
-28
+33
 
 14
 

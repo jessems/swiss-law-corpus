@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Loi fédérale du 23 juin 2006 sur les installations à câbles transportant des personnes (Loi sur les installations à câbles, LICa)"
 short: "LICa"
 lang: "fr"
-version: "2017-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20170704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20170704-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur les installations à câbles transportant des personnes*
 (Loi sur les installations à câbles, LICa)
-du 23 juin 2006 (Etat le 4 juillet 2017)
+du 23 juin 2006 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87 de la Constitution1,
@@ -80,10 +80,9 @@ FF 2005 827
 1
 
 743.01
-
-Installation à câbles
-
 Art. 3
+
+Installations à câbles
 
 Principes
 
@@ -112,9 +111,8 @@ sûres, respectueuses de l’environnement et conformes aux dispositions sur l�
 
 que le personnel chargé de la sécurité a reçu une formation appropriée. Le Conseil
 fédéral règle les modalités.
-5 En règle générale l’autorisation d’exploiter est octroyée jusqu’à l’échéance de la
+5 …5
 
-concession.
 Art. 4
 
 Exigences essentielles et normes techniques
@@ -140,11 +138,11 @@ conformes aux exigences essentielles.
 
 ou fabriqués conformément aux normes techniques sont présumés satisfaire aux
 exigences essentielles.
-3 Quiconque met en service une installation à câbles ou entend mettre sur le marché
 
-des sous-systèmes ou des composants de sécurité qui ne sont pas conformes aux
 3
 4
+
+5
 
 2
 
@@ -153,11 +151,16 @@ art. 64]. Voir actuellement la loi du 20 mars 2009 (RS 745.1).
 Nouvelle expression selon le ch. II 18 de la loi du 20 mars 2009 sur la réforme des
 chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517). Il a été tenu compte de cette mod. dans tout le texte.
+Abrogé par le ch. I 8 de la LF du 17 mars 2017 sur le programme de stabilisation
+2017-2019, avec effet au 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 
 L sur les installations à câbles
 
 743.01
 
+3 Quiconque met en service une installation à câbles ou entend mettre sur le marché
+
+des sous-systèmes ou des composants de sécurité qui ne sont pas conformes aux
 normes techniques doit pouvoir apporter la preuve qu’ils répondent d’une autre
 manière aux exigences essentielles.
 4 Lorsqu’aucune exigence essentielle n’a été définie, la preuve doit pouvoir être
@@ -215,7 +218,7 @@ cation des données.
 
 743.01
 
-Installation à câbles
+Installations à câbles
 
 Section 2
 Construction d’installations à câbles soumises à concession fédérale
@@ -229,7 +232,7 @@ tions nécessaires à la construction de l’installation sont octroyées avec e
 cantonal est pris en compte dans la mesure où il n’entrave pas de manière disproportionnée l’entreprise de transport à câbles dans l’accomplissement de ses tâches.
 2 La concession pour le transport de personnes est octroyée en vertu de la loi du
 
-18 juin 1993 sur le transport de voyageurs5 en même temps que l’approbation des
+18 juin 1993 sur le transport de voyageurs6 en même temps que l’approbation des
 plans.
 3 L’approbation des plans est octroyée lorsque:
 
@@ -251,7 +254,7 @@ remplies.
 
 4 Les besoins des handicapés sont pris en compte conformément à la loi du 13 dé-
 
-cembre 2002 sur l’égalité pour les handicapés6.
+cembre 2002 sur l’égalité pour les handicapés7.
 5 Toutes les autorités concernées mènent les procédures d’approbation des plans
 
 avec célérité. Le Conseil fédéral fixe les délais.
@@ -272,8 +275,8 @@ ments requis.
 2 L’OFT examine le dossier et le fait compléter au besoin.
 3 Le Conseil fédéral désigne les documents que le requérant doit fournir.
 
-5
 6
+7
 
 4
 
@@ -302,7 +305,7 @@ Opposition
 
 1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur
 
-la procédure administrative7 ou de la loi fédérale du 20 juin 1930 sur l’expropriation8 peut faire opposition auprès de l’OFT pendant le délai de mise à l’enquête.
+la procédure administrative8 ou de la loi fédérale du 20 juin 1930 sur l’expropriation9 peut faire opposition auprès de l’OFT pendant le délai de mise à l’enquête.
 2 Les communes font valoir leurs intérêts par voie d’opposition.
 3 Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
@@ -312,7 +315,7 @@ Concentration des décisions au sein de l’administration fédérale
 
 La poursuite de la procédure au sein de l’administration fédérale est soumise à la
 concentration des procédures d’élaboration des décisions au sens des art. 62a ss de
-la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration9.
+la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration10.
 Art. 15
 
 Procédure simplifiée
@@ -342,9 +345,9 @@ de 30 jours, sauf s’ils ont donné leur accord écrit auparavant.
 sonnable pour se prononcer.
 7 Dans les autres cas et en cas de doute, l’OFT applique la procédure ordinaire.
 
-7
 8
 9
+10
 
 RS 172.021
 RS 711
@@ -354,15 +357,37 @@ RS 172.010
 
 743.01
 
-Installation à câbles
+Installations à câbles
 
+Art. 15a11
+
+Modification d’installations à câbles non soumise à approbation
+ou à autorisation
+
+1 Les installations à câbles peuvent être modifiées sans approbation ni autorisation:
+
+a.
+
+si aucun intérêt digne de protection de l’aménagement du territoire, de la
+protection de l’environnement, de la nature et du patrimoine ou encore de
+tiers n’est touché;
+
+b.
+
+si aucune autorisation ou approbation fondée sur d’autres dispositions du
+droit fédéral n’est requise.
+
+2 En cas de doute, la procédure simplifiée s’applique.
+3 Le Conseil fédéral détermine les types de modifications pouvant être effectués sans
+
+approbation ni autorisation.
 Art. 16
 
 Droit applicable
 
 La procédure d’approbation des plans est régie subsidiairement par la loi fédérale du
-20 décembre 1957 sur les chemins de fer (LCdF)10 et par la loi fédérale du 20 juin
-1930 sur l’expropriation11.
+20 décembre 1957 sur les chemins de fer (LCdF)12 et par la loi fédérale du 20 juin
+1930 sur l’expropriation13.
 
 Section 3
 
@@ -388,6 +413,12 @@ l’art. 6. Elle établit les points sur lesquels le requérant doit présenter 
 sécurité.
 3 Elle octroie l’autorisation d’exploiter lorsque:
 
+11
+12
+13
+
+6
+
 a.
 
 le dossier de sécurité et les rapports de sécurité sont présentés;
@@ -404,39 +435,35 @@ d.
 
 une attestation d’assurance au sens de l’art. 21 est présentée;
 
+Introduit par le ch. I 8 de la LF du 17 mars 2017 sur le programme de stabilisation
+2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+RS 742.101
+RS 711
+
+L sur les installations à câbles
+
 e.
+
+743.01
 
 l’organisation de l’exploitation, de la maintenance et du sauvetage est prête
 et le personnel formé.
 
-4 En règle générale, l’autorisation d’exploiter est octroyée jusqu’à l’échéance de la
+4 En règle générale, l’autorisation d’exploiter des installations à câbles au bénéfice
+d’une concession est octroyée pour une durée illimitée. Une autorisation d’exploiter
+expire toutefois lorsque la concession arrive à échéance.14
 
-concession. La prolongation de la concession implique celle de l’autorisation, sous
-réserve du devoir de diligence visé à l’art. 18.
 Art. 18
 
 Devoir de diligence
 
 Le titulaire de l’autorisation d’exploiter est responsable de la sécurité de l’exploitation. Il doit notamment maintenir l’installation dans un état garantissant la sécurité
 à tout moment.
-
-10
-11
-
-6
-
-RS 742.101
-RS 711
-
-L sur les installations à câbles
-
-Art. 18a12
-
-743.01
+Art. 18a15
 
 Droit applicable
 
-La LCdF13 s’applique par analogie:
+La LCdF16 s’applique par analogie:
 a.
 
 aux enquêtes indépendantes en cas d’accident (art. 15, LCdF);
@@ -445,7 +472,7 @@ b.
 
 au financement de l’infrastructure (art. 49 à 57, LCdF).
 
-c.14 …
+c.17 …
 Art. 19
 
 Démantèlement de l’installation
@@ -457,12 +484,42 @@ Section 4
 
 Responsabilité et assurance obligatoire
 
-Art. 2015
+Art. 2018
 
 Responsabilité
 
-Les art. 40b à 40f de la LCdF16 s’appliquent à la responsabilité de l’exploitant d’une
+Les art. 40b à 40f de la LCdF19 s’appliquent à la responsabilité de l’exploitant d’une
 installation de transport à câbles.
+
+14
+
+15
+
+16
+17
+18
+19
+
+Nouvelle teneur selon le ch. I 8 de la LF du 17 mars 2017 sur le programme de
+stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
+FF 2016 4519).
+Introduit par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2
+(RO 2009 5597; FF 2005 2269, 2007 2517). Nouvelle teneur selon le ch. I 6 de la LF du
+16 mars 2012 sur la deuxième partie de la réforme des chemins de fer 2, en vigueur
+depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+RS 742.101
+Abrogée par le ch. 4 de l’annexe à la LF du 26 sept. 2014, avec effet au 1er janv. 2016
+(RO 2015 3205; FF 2013 6441).
+Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2008 sur les mod. du droit des
+transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
+RS 742.101
+
+7
+
+743.01
+
+Installations à câbles
+
 Art. 21
 
 Assurance obligatoire
@@ -475,13 +532,6 @@ l’autorité de surveillance en matière d’assurance une assurance suffisante
 couvrir sa responsabilité civile.
 
 2 Il est dispensé d’assurer:
-
-12
-
-13
-14
-15
-16
 
 a.
 
@@ -498,23 +548,6 @@ personne tenue de réparer le dommage, à savoir:
 c.
 
 les prétentions découlant de dommages causés à des biens transportés.
-
-Introduit par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2
-(RO 2009 5597; FF 2005 2269, 2007 2517). Nouvelle teneur selon le ch. I 6 de la LF du
-16 mars 2012 sur la deuxième partie de la réforme des chemins de fer 2, en vigueur
-depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-RS 742.101
-Abrogée par le ch. 4 de l’annexe à la LF du 26 sept. 2014, avec effet au 1er janv. 2016
-(RO 2015 3205; FF 2013 6441).
-Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2008 sur les mod. du droit des
-transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
-RS 742.101
-
-7
-
-743.01
-
-Installation à câbles
 
 3 Les contrats d’assurance responsabilité civile et leurs avenants doivent être com-
 
@@ -558,7 +591,14 @@ des contrôles par sondages.
 
 de biens, elle prend les mesures nécessaires au rétablissement de la sécurité. Elle
 peut limiter ou interdire l’exploitation de l’installation.
+
+8
+
+L sur les installations à câbles
+
 Art. 24
+
+743.01
 
 Obligation d’annoncer et de collaborer
 
@@ -570,13 +610,7 @@ d’une installation à câbles doit être annoncé sans délai à l’autorité
 les documents requis. Il lui donne libre accès à toutes les parties de l’installation et
 lui prête gratuitement assistance lors de ses contrôles.
 
-8
-
-L sur les installations à câbles
-
-743.01
-
-Section 5a17
+Section 5a20
 Activités déterminantes pour la sécurité dans le domaine des transports
 à câbles
 Art. 24a
@@ -621,14 +655,23 @@ Interdiction d’exercer des activités déterminantes pour la sécurité
 Si une personne qui exerce une activité déterminante pour la sécurité dans le
 domaine des transports à câbles se trouve dans un état qui exclut l’exercice de ladite
 activité en toute sécurité, l’activité doit lui être interdite aussi longtemps que nécessaire.
+
+20
+
+Introduite par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+
+9
+
+743.01
+
+Installations à câbles
+
 Art. 24d
 
 Compétences
 
 Ont compétence pour ordonner et exécuter les mesures visées aux art. 24a et 24b:
-
-17
-
 a.
 
 les personnes ou les unités d’entreprise désignées par les entreprises de
@@ -642,15 +685,7 @@ c.
 
 l’OFT;
 
-Introduite par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-
-9
-
-743.01
 d.
-
-Installation à câbles
 
 la police des transports si elle est mandatée par les organes compétents selon
 les let. a à c.
@@ -699,18 +734,25 @@ Section 6
 
 Dispositions pénales
 
-Art. 2518
+Art. 2521
 
 Délits
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-niaire quiconque, de manière intentionnelle:19
-
-18
-19
+niaire quiconque, de manière intentionnelle:22
+21
+22
 
 10
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+Erratum de la CdR de l’Ass. féd. du 21 juin 2017, publié le 4 juil. 2017 (RO 2017 3671).
+
+L sur les installations à câbles
+
+743.01
 
 a.
 
@@ -722,18 +764,10 @@ b.
 
 exploite ou fait exploiter une installation à câbles sans disposer d’une autorisation d’exploiter (art. 17) ou en contradiction avec celle-ci.
 
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-Erratum de la CdR de l’Ass. féd. du 21 juin 2017, publié le 4 juil. 2017 (RO 2017 3671).
-
-L sur les installations à câbles
-
-743.01
-
 2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
 
 amende au plus.
-Art. 25a20
+Art. 25a23
 
 Contraventions
 
@@ -745,7 +779,7 @@ gence, contrevient à son devoir de diligence (art. 18) ou à son obligation d�
 
 Conseil fédéral peut déclarer punissables les infractions aux dispositions
 d’exécution.
-Art. 25b21
+Art. 25b24
 
 Exercice d’une activité déterminante pour la sécurité dans un état
 d’incapacité d’assurer le service
@@ -764,7 +798,7 @@ d’une peine pécuniaire.
 3 Tout supérieur qui provoque intentionnellement un des actes visés aux al. 1 et 2 ou
 
 ne fait pas tout son possible pour l’empêcher est puni des mêmes peines.
-Art. 25c22
+Art. 25c25
 
 Entrave aux mesures de constatation de l’incapacité d’assurer
 le service
@@ -773,15 +807,10 @@ le service
 
 transports à câbles et s’oppose ou se soustrait à une prise de sang, à un alcootest ou à
 tout autre examen préliminaire régi par le Conseil fédéral, ces mesures étant ordonnées ou devant l’être selon toute vraisemblance, ou s’oppose ou se soustrait à un
-examen médical supplémentaire ou entrave l’une ou l’autre de ces mesures est puni
-d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-2 Tout supérieur qui provoque intentionnellement un des actes visés à l’al. 1 ou ne
 
-fait pas tout son possible pour l’empêcher est puni des mêmes peines.
-
-20
-21
-22
+23
+24
+25
 
 Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
@@ -794,25 +823,30 @@ Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depui
 
 743.01
 
-Installation à câbles
+Installations à câbles
 
-Art. 25d23
+examen médical supplémentaire ou entrave l’une ou l’autre de ces mesures est puni
+d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+2 Tout supérieur qui provoque intentionnellement un des actes visés à l’al. 1 ou ne
+
+fait pas tout son possible pour l’empêcher est puni des mêmes peines.
+Art. 25d26
 
 Poursuite d’office
 
-Les actes punissables en vertu du code pénal24 sont poursuivis d’office lorsqu’ils
+Les actes punissables en vertu du code pénal27 sont poursuivis d’office lorsqu’ils
 sont commis contre les personnes suivantes dans l’exercice de leurs fonctions:
 a.
 
 les employés des entreprises de transport à câbles titulaires d’une autorisation au sens de l’art. 3, al. 1 ou 2 de la présente loi ou disposant d’une concession ou d’une autorisation au sens des art. 6 à 8 de la loi du 20 mars 2009
-sur le transport de voyageurs25;
+sur le transport de voyageurs28;
 
 b.
 
 les personnes qui sont chargées d’une tâche à la place des employés visés à
 la let. a.
 
-Art. 25e26
+Art. 25e29
 
 Poursuite pénale
 
@@ -848,20 +882,10 @@ Délégation de tâches de surveillance
 Le Conseil fédéral peut confier des tâches de surveillance à des services de contrôle
 technique indépendants.
 
-Section 8
-
-Dispositions finales
-
-Art. 28
-
-Modification du droit en vigueur
-
-Les modifications du droit en vigueur sont réglées en annexe.
-
-23
-24
-25
 26
+27
+28
+29
 
 12
 
@@ -874,19 +898,34 @@ Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depui
 
 L sur les installations à câbles
 
-Art. 29
+Section 8
+
+Dispositions finales
+
+Art. 28
+
+Modification du droit en vigueur
 
 743.01
+
+Les modifications du droit en vigueur sont réglées en annexe.
+Art. 29
 
 Dispositions transitoires
 
 1 Les demandes pendantes lors de l’entrée en vigueur de la présente loi sont jugées
 
 selon l’ancien droit par l’autorité compétente selon l’ancien droit.
-2 Les concessions fédérales fondées sur l’ancien droit restent valables jusqu’à leur
+2 …30
 
-expiration. L’art. 17, al. 4, s’applique aux autorisations d’exploiter fondées sur
-l’ancien droit cantonal ou fédéral.
+Art. 29a31
+
+Disposition transitoire relative à la modification du 17 mars 2017
+
+Les autorisations d’exploiter des installations à câbles au bénéfice d’une concession
+qui ont été délivrées avant la modification du 17 mars 2017 sont considérées de
+durée illimitée lorsqu’elles ont été octroyées ou renouvelées avant l’échéance de la
+concession.
 Art. 30
 
 Référendum et entrée en vigueur
@@ -894,25 +933,31 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200727
+Date de l’entrée en vigueur: 1er janvier 200732
 
-27
+30
+31
+32
 
+Abrogé par le ch. I 8 de la LF du 17 mars 2017 sur le programme de stabilisation
+2017-2019, avec effet au 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+Introduit par le ch. I 8 de la LF du 17 mars 2017 sur le programme de stabilisation
+2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 ACF du 21 déc. 2006
 
 13
 
 743.01
 
-Installation à câbles
+Installations à câbles
 
 Annexe
 (art. 28)
 
 Modification du droit en vigueur
-…28
+…33
 
-28
+33
 
 14
 
