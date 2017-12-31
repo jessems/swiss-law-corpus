@@ -4,167 +4,94 @@ sr: "510.725"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1820_1820_1820"
 title: "Ordinanza del 16 ottobre 1986 sulla manutenzione delle strade durante il servizio attivo"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1820_1820_1820/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1820_1820_1820-20080101-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1820_1820_1820/20180101/it/xml/fedlex-data-admin-ch-eli-cc-1986-1820_1820_1820-20180101-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulla manutenzione delle strade
-durante il servizio attivo
-
 510.725
 
-del 6 ottobre 1986 (Stato 1° gennaio 2008)
+Ordinanza <br>sulla manutenzione delle strade <br>durante il servizio attivo
+
+del 6 ottobre 1986 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visto l’articolo 1 della legge federale del 27 giugno 19691
-su gli organi direttivi e il Consiglio della difesa,
+
+visto l’articolo 1 della legge federale del 27 giugno 1969[^1] <br>su gli organi direttivi e il Consiglio della difesa,
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Campo d’applicazione
+###### Art. 1 Campo d’applicazione
 
-1 La manutenzione delle strade durante il servizio attivo nel senso della presente or-
+<sup>1</sup> La manutenzione delle strade durante il servizio attivo nel senso della presente ordinanza comprende l’esercizio e tutti i lavori indispensabili al mantenimento del traffico per le necessità della difesa integrata.
 
-dinanza comprende l’esercizio e tutti i lavori indispensabili al mantenimento del traffico per le necessità della difesa integrata.
-2 Durante la mobilitazione di guerra sono applicabili le pertinenti prescrizioni del
+<sup>2</sup> Durante la mobilitazione di guerra sono applicabili le pertinenti prescrizioni del capo dello Stato maggiore generale.
 
-capo dello Stato maggiore generale.
-Art. 2
+###### Art. 2 Competenza
 
-Competenza
+<sup>1</sup> Per la manutenzione stradale delle strade nazionali è responsabile l’Ufficio federale delle strade, per quella delle altre strade sono responsabili i Cantoni.[^2]
 
-1 Per la manutenzione stradale delle strade nazionali è responsabile l’Ufficio federale
+<sup>2</sup> La Confederazione coordina i preparativi secondo gli articoli 5 e seguenti.
 
-delle strade, per quella delle altre strade sono responsabili i Cantoni.2
-2 La Confederazione coordina i preparativi secondo gli articoli 5 e seguenti.
+###### Art. 3 Collaborazione
 
-Art. 3
+<sup>1</sup> Gli organi civili e militari che, durante il servizio attivo, pianificano, preparano o eseguono la manutenzione delle strade, lavorano in stretta collaborazione.
 
-Collaborazione
+<sup>2</sup> Essi si aiutano reciprocamente con personale, veicoli, nonché macchine e attrezzi del genio civile.
 
-1 Gli organi civili e militari che, durante il servizio attivo, pianificano, preparano o
+###### Art. 4 Strade che devono essere mantenute aperte
 
-eseguono la manutenzione delle strade, lavorano in stretta collaborazione.
-2 Essi si aiutano reciprocamente con personale, veicoli, nonché macchine e attrezzi
+<sup>1</sup> Le strade di prima priorità necessarie alla difesa integrata sono indicate negli allegati 1 e 2 dell’ordinanza del 18 dicembre 1991[^3] concernente le strade di grande transito e contrassegnate sulla carta stradale della Svizzera 1:200 000 in colore arancio (autostrade e semiautostrade), rosso (strade principali di transito) e giallo (strade principali d’importanza regionale).[^4]
 
-del genio civile.
-Art. 4
+<sup>2</sup> I Cantoni designano, d’intesa con i partner della difesa, le strade di seconda e terza priorità.
 
-Strade che devono essere mantenute aperte
+# Sezione 2: Coordinamento
 
-1 Le strade di prima priorità necessarie alla difesa integrata sono indicate negli alle-
-
-gati 1 e 2 dell’ordinanza del 18 dicembre 19913 concernente le strade di grande transito e contrassegnate sulla carta stradale della Svizzera 1:200 000 in colore arancio
-RU 1986 1820
-1
-[RU 1970 349. RU 2003 187 all. n. I 27].
-2
-Nuovo testo giusta il n. II 4 dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali, in
-vigore dal 1° gen. 2008 (RS 725.111).
-3
-RS 741.272
-
-1
-
-510.725
-
-Organizzazione e amministrazione
-
-(autostrade e semiautostrade), rosso (strade principali di transito) e giallo (strade
-principali d’importanza regionale).4
-2 I Cantoni designano, d’intesa con i partner della difesa, le strade di seconda e terza
-
-priorità.
-
-Sezione 2: Coordinamento
-Art. 5 5
-
-Confederazione
+###### Art. 5 [^5] Confederazione
 
 L’Ufficio federale delle strade coordina i provvedimenti secondo la presente ordinanza nell’ambito della Confederazione e tra i Cantoni.
-Art. 6
 
-Cantoni
+###### Art. 6 Cantoni
 
-1 Ogni Cantone designa un capo responsabile della manutenzione delle strade du-
+<sup>1</sup> Ogni Cantone designa un capo responsabile della manutenzione delle strade durante il servizio attivo. Questi dirige e coordina i preparativi e l’esecuzione dei lavori su tutto il territorio del Cantone, in collaborazione con i partner della difesa.
 
-rante il servizio attivo. Questi dirige e coordina i preparativi e l’esecuzione dei lavori
-su tutto il territorio del Cantone, in collaborazione con i partner della difesa.
-2 Di regola, il responsabile dell’organizzazione civile della manutenzione stradale del
+<sup>2</sup> Di regola, il responsabile dell’organizzazione civile della manutenzione stradale del Cantone dirige anche la manutenzione durante il servizio attivo.
 
-Cantone dirige anche la manutenzione durante il servizio attivo.
-Art. 7
+###### Art. 7 Organo militare di collegamento
 
-Organo militare di collegamento
+Il collegamento tra le autorità militari e civili è assicurato dal comando territoriale competente.
 
-Il collegamento tra le autorità militari e civili è assicurato dal comando territoriale
-competente.
-Art. 86
+###### Art. 8[^6] Personale
 
-Personale
+Se funzioni di superiore gerarchico o di specialista possono essere occupate unicamente da persone obbligate a servire nella protezione civile o da militari, si applicano le disposizioni dell’ordinanza del 22 novembre 2017[^7] concernente l’obbligo di prestare servizio militare.
 
-Se funzioni di superiore gerarchico o di specialista possono essere occupate unicamente da persone obbligate a servire nella protezione civile o da militari, si applicano le disposizioni dell’ordinanza del 19 ottobre 19947 concernente l’esonero dal
-servizio di protezione civile o dell’ordinanza del 18 ottobre 19958 concernente la
-dispensa e il congedo dal servizio d’appoggio e dal servizio attivo.
-Art. 99
-
-Veicoli e attrezzi
+###### Art. 9[^8] Veicoli e attrezzi
 
 I veicoli necessari sono assicurati mediante decisione di requisizione.
 
-4
-5
-6
-7
-8
-9
+# Sezione 3: Disposizioni finali
 
-2
-
-Nuovo testo giusta il n. I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
-Nuovo testo giusta il n. I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
-Nuovo testo giusta il n. I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
-[RU 1994 2741, 1995 787, 1998 220. RU 2003 5147 art. 42 let. h].
-[RU 1995 3350, 2003 4609 art. 85. RU 2004 5319 n. III]. Vedi ora gli art. 82a - 82d
-dell'O del 19 nov. 2003 concernente l'obbligo di prestare servizio militare (RS 512.21).
-Nuovo testo giusta il n. I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
-
-Manutenzione delle strade durante il servizio attivo
-
-510.725
-
-Sezione 3: Disposizioni finali
-Art. 1010
-
-Esecuzione
+###### Art. 10[^9] Esecuzione
 
 L’Ufficio federale delle strade è incaricato dell’esecuzione della presente ordinanza.
-Art. 11
 
-Diritto previgente: abrogazione
+###### Art. 11 Diritto previgente: abrogazione
 
-L’ordinanza del Dipartimento militare federale del 24 ottobre 197511 concernente la
-manutenzione delle strade durante il servizio attivo è abrogata.
-Art. 12
+L’ordinanza del Dipartimento militare federale del 24 ottobre 1975[^10] concernente la manutenzione delle strade durante il servizio attivo è abrogata.
 
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1987.
 
-10
-11
-
-Nuovo testo giusta il n. I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
-Non pubblicata nella RU.
-
-3
-
-510.725
-
-4
-
-Organizzazione e amministrazione
+[^1]: [RU 1970 349. RU 2003 187 all. n. I 27]
+[^2]: Nuovo testo giusta la cifra II 4 dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1° gen. 2008 (RU 2007 5957).
+[^3]: RS 741.272
+[^4]: Nuovo testo giusta la cifra I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
+[^5]: Nuovo testo giusta la cifra I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
+[^6]: Nuovo testo giusta la cifra II 2 dell’all. 7 all’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+[^7]: RS 512.21
+[^8]: Nuovo testo giusta la cifra I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
+[^9]: Nuovo testo giusta la cifra I dell’O del 30 ott. 1996, in vigore dal 1° gen. 1997 (RU 1996 3023).
+[^10]: Non pubblicata nella RU.
