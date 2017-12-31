@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/802"
 title: "Verordnung des WBF vom 26. Oktober 2011 über die Produktion und das Inverkehrbringen von Futtermitteln, Zusatzstoffen für die Tierernährung und Diätfuttermitteln (Futtermittelbuch-Verordnung, FMBV)"
 short: "FMBV"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20161101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ für die Tierernährung und Diätfuttermitteln
 916.307.1
 
 (Futtermittelbuch-Verordnung, FMBV)1
-vom 26. Oktober 2011 (Stand am 1. November 2016)
+vom 26. Oktober 2011 (Stand am 1. Januar 2018)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2,
 gestützt auf die Artikel 7 Absatz 2, 8, 9 Absatz 1, 11, 15 Absatz 2, 16, 19 Absatz 3,
@@ -90,7 +90,9 @@ Gehalt an Futtermittelzusatzstoffen
 
 1 Unter Vorbehalt der in der Bewilligung festgelegten Verwendungsbedingungen
 
-dürfen Einzelfuttermittel und Ergänzungsfuttermittel nicht mehr als das Einhundertfache des entsprechenden festgelegten Höchstgehalts an Futtermittelzusatzstoffen in Alleinfuttermitteln oder das Fünffache dieses Gehalts im Falle von Kokzidiostatika und Histomonostatika enthalten.
+dürfen Einzelfuttermittel und Ergänzungsfuttermittel nicht mehr als das Einhundertfache des entsprechenden festgelegten Höchstgehalts an Futtermittelzusatzstoffen in
+Alleinfuttermitteln oder das Fünffache dieses Gehalts im Falle von Kokzidiostatika
+und Histomonostatika enthalten.
 2 Das Einhundertfache des entsprechenden festgelegten Höchstgehalts an Futtermit-
 
 telzusatzstoffen in Alleinfuttermitteln darf nur überschritten werden, wenn die
@@ -155,8 +157,7 @@ ist, so verlangt es die Entfernung der betreffenden Angabe.
 
 2 Angaben über die Optimierung der Ernährung und die Unterstützung oder die
 
-Sicherung physiologischer Bedürfnisse sind zulässig, sofern sie nicht eine in
-Absatz 3 Buchstabe a genannte Angabe enthalten.
+Sicherung physiologischer Bedürfnisse sind zulässig, sofern sie nicht eine in Absatz 3 Buchstabe a genannte Angabe enthalten.
 3 Durch die Kennzeichnung von Einzelfuttermitteln und Mischfuttermitteln und die
 
 Aufmachung der Kennzeichnung darf nicht behauptet werden, dass das Einzelfuttermittel oder das Mischfuttermittel:
@@ -240,7 +241,8 @@ die Tierarten oder Tierkategorien, für die das Mischfuttermittel bestimmt ist;
 b.8
 
 die Hinweise für die ordnungsgemässe Verwendung und die Hinweise nach
-Anhang 8.1 Ziffer 4, wenn das Futtermittel einen höheren Gehalt an Futtermittelzusatzstoffen aufweist als die für Alleinfuttermittel festgelegten Höchstgehalte;
+Anhang 8.1 Ziffer 4, wenn das Futtermittel einen höheren Gehalt an Futtermittelzusatzstoffen aufweist als die für Alleinfuttermittel festgelegten
+Höchstgehalte;
 
 c.
 
@@ -355,20 +357,22 @@ Art. 12
 Zusätzliche Kennzeichnungsanforderungen
 für nicht konforme Futtermittel
 
-Zusätzlich zu den Anforderungen nach Artikel 15 FMV und nach den Artikeln 8 und
-9 ist ein Futtermittel, das den gesetzlichen Anforderungen nicht genügt, wie etwa
-kontaminierte Futtermittel, mit den besonderen Kennzeichnungsangaben nach
+Zusätzlich zu den Anforderungen nach Artikel 15 FMV und nach den Artikeln 8
+und 9 ist ein Futtermittel, das den gesetzlichen Anforderungen nicht genügt, wie
+etwa kontaminierte Futtermittel, mit den besonderen Kennzeichnungsangaben nach
 Anhang 8.4 zu versehen.
 Art. 13
 
 Ausnahmen für die Kennzeichnung
 
-1 Bei abgepackten Futtermitteln können die Angaben nach Artikel 15 Absatz 1
+1 Bei
 
+abgepackten Futtermitteln können die Angaben nach Artikel 15 Absatz 1
 Buchstaben c, d und e FMV und Artikel 8 Absatz 2 Buchstabe c oder Artikel 9
 Absatz 1 Buchstaben c, d und e auf der Verpackung ausserhalb des Etiketts gemäss
 Artikel 14 Absatz 1 FMV gemacht werden. In diesem Fall ist darauf hinzuweisen,
 wo diese Angaben zu finden sind.
+
 2 Die obligatorischen Angaben nach Artikel 9 Absatz 1 Buchstabe f sind bei Mi-
 
 schungen aus ganzen Pflanzenkörnern, Saaten und Früchten nicht erforderlich.
@@ -384,8 +388,8 @@ Artikel 9 Absatz 1 Buchstaben a und b der Käuferin oder dem Käufer spätestens
 oder mit der Rechnung übermittelt.
 5 Bei Heimtierfuttermitteln, die in Verpackungen mit mehreren Behältnissen ver-
 
-kauft werden, können die Angaben nach Artikel 15 Absatz 1 Buchstaben b, c, f und
-g FMV und Artikel 9 Absatz 1 Buchstaben b, c, e und f nur auf der äusseren Ver-
+kauft werden, können die Angaben nach Artikel 15 Absatz 1 Buchstaben b, c, f
+und g FMV und Artikel 9 Absatz 1 Buchstaben b, c, e und f nur auf der äusseren
 
 6
 
@@ -393,7 +397,8 @@ Futtermittelbuch-Verordnung
 
 916.307.1
 
-packung anstatt auf jedem einzelnen Behältnis gemacht werden, sofern das kombinierte Gesamtgewicht der Packung 10 kg nicht überschreitet.
+Verpackung anstatt auf jedem einzelnen Behältnis gemacht werden, sofern das
+kombinierte Gesamtgewicht der Packung 10 kg nicht überschreitet.
 6 Einzelfuttermittel, die von Betrieben der Primärproduktion an Unternehmen des
 
 Tierproduktionssektors geliefert werden, unterstehen nicht den Kennzeichnungsvorschriften nach Artikel 15 FMV und Artikel 8.
@@ -401,9 +406,9 @@ Tierproduktionssektors geliefert werden, unterstehen nicht den Kennzeichnungsvor
 
 Versuchszwecken gehalten werden, abweichende Bestimmungen anwenden, sofern
 dieser Zweck auf dem Etikett angegeben wird.
-8 Die Angaben nach Artikel 15 Absatz 1 Buchstaben c, d, e und g FMV und Ar-
+8 Die Angaben nach Artikel 15 Absatz 1 Buchstaben c, d, e und g FMV und Arti-
 
-tikel 9 Absatz 1 Buchstaben b und c sind nicht erforderlich, wenn die Käuferin oder
+kel 9 Absatz 1 Buchstaben b und c sind nicht erforderlich, wenn die Käuferin oder
 der Käufer vor jedem Geschäftsvorgang schriftlich bestätigt hat, dass er diese Informationen nicht verlangt. Ein Geschäftsvorgang kann mehrere Sendungen umfassen.
 9 Die
 
@@ -416,8 +421,7 @@ Freiwillige Kennzeichnung
 1 Zusätzlich
 
 zu den zwingenden Kennzeichnungsanforderungen können bei der
-Kennzeichnung von Einzelfuttermitteln und Mischfuttermitteln die folgenden
-freiwilligen Kennzeichnungsangaben gemacht werden, sofern die in diesem Kapitel
+Kennzeichnung von Einzelfuttermitteln und Mischfuttermitteln die folgenden freiwilligen Kennzeichnungsangaben gemacht werden, sofern die in diesem Kapitel
 enthaltenen allgemeinen Grundsätze eingehalten werden:
 a.
 
@@ -478,8 +482,8 @@ Besondere Kennzeichnungsanforderungen für
 Futtermittelzusatzstoffe und Vormischungen
 
 Zusätzlich zu den Informationen nach Artikel 32 Absatz 1 FMV müssen auf der
-Verpackung oder dem Behältnis eines Futtermittelzusatzstoffes aus einer Funktionsgruppe nach Anhang 8.5 oder einer Vormischung, die eine solche enthält, die
-Informationen nach Anhang 8.5 sichtbar, deutlich lesbar und unzerstörbar angegeben sein.
+Verpackung oder dem Behältnis eines Futtermittelzusatzstoffes aus einer Funktionsgruppe nach Anhang 8.5 oder einer Vormischung, die eine solche enthält, die Informationen nach Anhang 8.5 sichtbar, deutlich lesbar und unzerstörbar angegeben
+sein.
 
 4. Abschnitt: Unerwünschte Stoffe in der Tierernährung
 Art. 19
@@ -527,9 +531,11 @@ können vom BLW festgelegt werden, im Einvernehmen mit der Futtermittelbranche.
 6. Abschnitt:
 Toleranzen, Probenahmen, Analysenmethoden und Transport
 Art. 21
-1 In Anhang 7 sind die zulässigen Toleranzen für Abweichungen zwischen den
+1 In
 
+Anhang 7 sind die zulässigen Toleranzen für Abweichungen zwischen den
 Angaben über die Zusammensetzung eines Einzelfuttermittels oder eines Mischfuttermittels in der Kennzeichnung und den bei amtlichen Kontrollen ermittelten Werten festgelegt.
+
 2 Das Verfahren für die Probenahme und die Analysemethoden bei der amtlichen
 
 Kontrolle von Futtermitteln richten sich nach den Vorschriften von Anhang 9.
@@ -615,18 +621,34 @@ lassen sind, dürfen noch bis zum 30. April 2017 nach bisherigem Recht hergestel
 und gekennzeichnet werden. Sie dürfen bis zur Erschöpfung der Bestände in Verkehr gebracht werden. Ist das Futtermittel für Heimtiere bestimmt, so darf es bis
 zum 30. April 2018 nach bisherigen Recht hergestellt und in Verkehr gebracht
 werden.
-Art. 24
+Art. 23e16
 
-Inkrafttreten
+Übergangsbestimmung zur Änderung vom 18. Oktober 2017
 
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+1 Futtermittelzusatzstoffe, die mit der Änderung vom 18. Oktober 2017 aus der Liste
+
+der zugelassenen Futtermittelzusatzstoffe in Anhang 2 gestrichen werden, dürfen ab
+Inkrafttreten der Änderung noch wie folgt in Verkehr gebracht werden:
 
 13
 
 14
 15
+16
 
 10
+
+a.
+
+reine Zusatzstoffe: 12 Monate;
+
+b.
+
+Zusatzstoffe in Vormischungen: 18 Monate;
+
+c.
+
+Zusatzstoffe in Mischfutter: 24 Monate.
 
 Eingefügt durch Ziff. I der V des WBF vom 21. Mai 2014 (AS 2014 1621). Aufgehoben
 durch Ziff. I der V des WBF vom 16. Sept. 2016, mit Wirkung seit 1. Nov. 2016
@@ -635,10 +657,63 @@ Eingefügt durch Ziff. I der V des WBF vom 20. Mai 2015, in Kraft seit 1. Juli 2
 (AS 2015 1793).
 Eingefügt durch Ziff. I der V des WBF vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016
 (AS 2016 3351).
+Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6421).
 
 Futtermittelbuch-Verordnung
 
 916.307.1
+
+2 Im
+
+Zusammenhang mit der Aufhebung der Zulassung des Zusatzstoffs E 324
+dürfen die folgenden Produkte noch wie folgt in Verkehr gebracht werden:
+a.
+
+bis zum 31. März 2018: der Zusatzstoff Ethoxyquin, wenn er bestimmt ist
+für die Einarbeitung in die folgenden Zusatzstoffzubereitungen, wenn diese
+gemäss bisherigem Recht zugelassen worden sind und wenn auf dem Etikett
+des Zusatzstoffs Ethoxyquin die beabsichtigte Einarbeitung in die genannten
+Zusatzstoffzubereitungen angegeben wird:
+1. Vitamin-A-Zubereitungen,
+2. Vitamin-D-Zubereitungen,
+3. Vitamin-E-Zubereitungen,
+4. Vitamin-K-Zubereitungen,
+5. Lutein-Zubereitungen,
+6. Zeaxanthin-Zubereitungen,
+7. Beta-apo-8′-Carotinsäure-Ethylester-Zubereitungen,
+8. Citranaxanthin-Zubereitungen,
+9. Capsanthin-Zubereitungen,
+10. Astaxanthin-Zubereitungen,
+11. Astaxanthin-Dimethyldisuccinat-Zubereitungen,
+12. Canthaxanthin-Zubereitungen,
+13. Beta-Carotin-Zubereitungen;
+
+b.
+
+bis zum 30. Juni 2018: die unter Buchstabe a genannten Zusatzstoffzubereitungen, die den Zusatzstoff Ethoxyquin enthalten, und Vormischungen, die
+diese Zusatzstoffzubereitungen enthalten;
+
+c.
+
+bis zum 30. September 2018: Einzelfuttermittel und Mischfuttermittel, die
+die unter Buchstabe b genannten Produkte enthalten.
+
+3 Die Produkte nach Absatz 2 Buchstaben a, b und c dürfen ab dem im betreffenden
+
+Buchstaben genannten Datum noch während höchstens drei Monaten gemäss bisherigem Recht verwendet werden.
+Art. 24
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+11
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
 Anhang 1.1
 (Art. 1 und 7)
 
@@ -648,8 +723,7 @@ oder Denaturierung, den Asche- und Feuchtegehalt in
 Futtermitteln
 1.
 
-Entsprechend der guten Praxis im Sinne von Artikel 41 FMV müssen Einzelfuttermittel frei sein von chemischen Verunreinigungen, die sich aus
-ihrem Herstellungsverfahren ergeben, sowie von Verarbeitungshilfsstoffen,
+Entsprechend der guten Praxis im Sinne von Artikel 41 FMV müssen Einzelfuttermittel frei sein von chemischen Verunreinigungen, die sich aus ihrem Herstellungsverfahren ergeben, sowie von Verarbeitungshilfsstoffen,
 sofern nicht ein besonderer Höchstgehalt im Katalog gemäss Artikel 9 FMV
 festgelegt ist.
 
@@ -664,8 +738,7 @@ darf für jede Art Ölsaat oder Ölfrucht höchstens 0,5 Prozent betragen.
 
 3.
 
-Der Eisengehalt in Milchaustausch-Futtermitteln für Kälber mit einer Lebendmasse von höchstens 70 kg muss mindestens 30 Milligramm je Kilogramm des Alleinfuttermittels bei einem Feuchtegehalt von 12 Prozent
-betragen.
+Der Eisengehalt in Milchaustausch-Futtermitteln für Kälber mit einer Lebendmasse von höchstens 70 kg muss mindestens 30 Milligramm je Kilogramm des Alleinfuttermittels bei einem Feuchtegehalt von 12 Prozent betragen.
 
 4.
 
@@ -685,14 +758,13 @@ Trockenmasse betragen. Der Gehalt von 2,2 Prozent darf jedoch überschritten wer
 15 Prozent aus Fischmehl bestehen;
 sofern der Gehalt auf dem Etikett angegeben wird.
 
-11
-
-916.307.1
-6.
-
 12
 
-Landwirtschaftliche Produktion
+Futtermittelbuch-Verordnung
+
+6.
+
+916.307.1
 
 Sofern im Anhang 1.2 oder im Katalog der Einzelfuttermittel kein anderer
 Gehalt festgelegt ist, muss der Feuchtegehalt des Futtermittels angegeben
@@ -703,9 +775,11 @@ werden, falls er folgende Werte übersteigt:
 – 10 Prozent bei Mineralfuttermitteln, die organische Stoffe enthalten;
 – 14 Prozent bei anderen Futtermitteln.
 
+13
+
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 Anhang 1.2
 (Art. 8)
@@ -758,6 +832,27 @@ Knollen, Wurzeln
 Erzeugnissen und Nebenerzeugnissen
 aus Knollen und Wurzeln
 
+Stärke
+Rohfaser
+Salzsäureunlöslicher Asche,
+wenn > 3,5 % der Trockenmasse
+
+10. Erzeugnissen und Nebenerzeugnissen aus
+der zuckerrübenverarbeitenden Industrie
+
+Rohfaser, wenn > 15 %
+Gesamtzuckergehalt,berechnet
+als Saccharose
+Salzsäureunlöslicher Asche,
+wenn > 3,5 % der Trockenmasse
+
+11. Erzeugnissen und Nebenerzeugnissen aus
+der zuckerrohrverarbeitenden Industrie
+
+Rohfaser, wenn > 15 %
+Gesamtzuckergehalt, berechnet
+als Saccharose
+
 Stärke, wenn > 20 %
 Rohprotein, wenn > 10 %
 Rohölen und -fetten, wenn > 5 %
@@ -770,31 +865,11 @@ Rohfaser
 Rohprotein, wenn > 10 %
 Rohfaser
 
-Stärke
-Rohfaser
-Salzsäureunlöslicher Asche,
-wenn > 3,5 % der Trockenmasse
-
-10. Erzeugnissen und Nebenerzeugnissen aus
-der zuckerrübenverarbeitenden Industrie
-
-Rohfaser, wenn > 15 %
-Gesamtzuckergehalt, berechnet als Saccharose
-Salzsäureunlöslicher Asche,
-wenn > 3,5 % der Trockenmasse
-
-11. Erzeugnissen und Nebenerzeugnissen aus
-der zuckerrohrverarbeitenden Industrie
-
-Rohfaser, wenn > 15 %
-Gesamtzuckergehalt, berechnet als
-Saccharose
-
 12. Anderen Saaten und Früchten, deren ErRohprotein
-zeugnissen und Nebenerzeugnissen, mit Au- Rohfaser
-snahme der unter den Nummern 2–7
-Rohölen und -fetten, wenn > 10 %
-aufgeführten Erzeugnisse
+zeugnissen und Nebenerzeugnissen, mit
+Rohfaser
+Ausnahme der unter den Nummern 2–7 auf- Rohölen und -fetten, wenn > 10 %
+geführten Erzeugnisse
 13. Anderen Pflanzen, deren Erzeugnissen
 Rohprotein, wenn > 10 %
 und Nebenerzeugnissen, mit Ausnahme
@@ -802,21 +877,21 @@ Rohfaser
 der unter den Nummern 8–11 aufgeführten
 Erzeugnisse
 
-13
+14
 
 916.307.1
 
-Kategorie von Einzelfuttermittel
+Futtermittelbuch-Verordnung
 
-Landwirtschaftliche Produktion
+Kategorie von Einzelfuttermittel
 
 Obligatorische Angabe von
 
 14. Milcherzeugnissen und -nebenerzeugnissen Rohprotein
 Feuchtigkeit, wenn > 5 %
 Laktose, wenn > 10 %
-15. Erzeugnissen und Nebenerzeugnissen von
-Landtieren
+15. Erzeugnissen und Nebenerzeugnissen
+von Landtieren
 
 Rohprotein, wenn > 10 %
 Rohölen und -fetten, wenn > 5 %
@@ -847,11 +922,11 @@ Saccharose, wenn > 10 %
 Salzsäureunlöslicher Asche,
 wenn > 3,5 % der Trockenmasse
 
-14
+15
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 Anhang 1.3
 (Art. 9)
@@ -865,89 +940,72 @@ Kategorie
 
 Definition
 
-1.
-
-Fleisch und tierische
+1. Fleisch und tierische
 Nebenprodukte
 
-2.
+Alle Fleischteile geschlachteter warmblütiger Landtiere,
+frisch oder durch ein geeignetes Verfahren haltbar gemacht
+sowie alle Produkte und Nebenprodukte aus der Verarbeitung
+von Tierkörpern oder Teilen von Tierkörpern warmblütiger
+Landtiere
+Alle Milchprodukte, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie die Nebenprodukte
+aus der Verarbeitung
 
-Milch und Molkereiprodukte
-
-Alle Fleischteile geschlachteter warmblütiger Landtiere, frisch
-oder durch ein geeignetes Verfahren haltbar gemacht sowie alle
-Produkte und Nebenprodukte aus der Verarbeitung von
-Tierkörpern oder Teilen von Tierkörpern warmblütiger Landtiere
-Alle Milchprodukte, frisch oder durch ein geeignetes Verfahren
-haltbar gemacht, sowie die Nebenprodukte aus der Verarbeitung
-
-3.
-
-Eier und Eierprodukte
+2. Milch und Molkereiprodukte
+3. Eier und Eierprodukte
 
 Alle Eiprodukte, frisch oder durch ein geeignetes Verfahren
 haltbar gemacht , sowie die Nebenprodukte aus der Verarbeitung
 
-4.
-
-Öle und Fette
+4. Öle und Fette
 
 Alle tierischen und pflanzlichen Öle und Fette
 
-5.
-
-Hefen
+5. Hefen
 
 Alle Hefen, deren Zellen abgetötet und getrocknet worden sind
 
-6.
+6. Fisch und Fischnebenprodukte
 
-Fisch und Fischnebenprodukte
+Fische oder Fischteile, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie die Nebenprodukte
+aus der Verarbeitung
 
-Fische oder Fischteile, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie die Nebenprodukte aus der Verarbeitung
+7. Getreide
 
-7.
+Alle Getreidearten, ganz gleich in welcher Aufmachung,
+und die aus der Verarbeitung des Getreidemehlkörpers gewonnenen Produkte
 
-Getreide
+8. Gemüse
 
-Alle Getreidearten, ganz gleich in welcher Aufmachung, und
-die aus der Verarbeitung des Getreidemehlkörpers gewonnenen
-Produkte
+Alle Arten von Gemüse und Hülsenfrüchten, frisch oder
+durch ein geeignetes Verfahren haltbar gemacht
 
-8.
-
-Gemüse
-
-Alle Arten von Gemüse und Hülsenfrüchten, frisch oder durch
-ein geeignetes Verfahren haltbar gemacht
-
-9.
-
-Pflanzliche
+9. Pflanzliche
 Nebenprodukte
 
 Nebenprodukte aus der Aufbereitung pflanzlicher Produkte,
 insbesondere Getreide, Gemüse, Hülsenfrüchte, Ölfrüchte
 
-10. Pflanzliche Eiweissextrakte
+10. Pflanzliche
+Eiweissextrakte
 
-Alle Produkte pflanzlichen Ursprungs, deren Proteine durch ein
-geeignetes Verfahren auf mindestens 50 % Rohprotein, bezogen auf die Trockenmasse, angereichert sind und umstrukturiert (texturiert) sein können
+Alle Produkte pflanzlichen Ursprungs, deren Proteine durch
+ein geeignetes Verfahren auf mindestens 50 % Rohprotein,
+bezogen auf die Trockenmasse, angereichert sind und umstrukturiert (texturiert) sein können
 
 11. Mineralstoffe
 
-Alle anorganischen Stoffe, die für die Tierernährung geeignet
-sind
+Alle anorganischen Stoffe, die für die Tierernährung geeignet sind
 
 12. Zucker
 
 Alle Zuckerarten
 
-15
+16
 
 916.307.1
 
-Landwirtschaftliche Produktion
+Futtermittelbuch-Verordnung
 
 Kategorie
 
@@ -955,8 +1013,7 @@ Definition
 
 13. Früchte
 
-Alle Arten von Früchten, frisch oder durch ein geeignetes
-Verfahren haltbar gemacht
+Alle Arten von Früchten, frisch oder durch ein geeignetes Verfahren haltbar gemacht
 
 14. Nüsse
 
@@ -972,9 +1029,9 @@ Alle Arten von Algen, frisch oder durch ein geeignetes Verfahren haltbar gemacht
 
 17. Weich- und Krebstiere
 
-Alle Arten von Weich- oder Krebstieren, Muscheln, frisch oder
-durch ein geeignetes Verfahren haltbar gemacht, sowie die
-Nebenprodukte aus ihrer Verarbeitung
+Alle Arten von Weich- oder Krebstieren, Muscheln, frisch
+oder durch ein geeignetes Verfahren haltbar gemacht, sowie
+die Nebenprodukte aus ihrer Verarbeitung
 
 18. Insekten
 
@@ -987,29 +1044,7 @@ Brot, Kuchen, Kekse sowie Teigwaren
 
 20. Kräuter
 
-Alle Arten von Kräutern, frisch oder durch ein geeignetes
-Verfahren haltbar
-
-16
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-Anhang 1.416
-(Art. 1a)
-
-Liste der Einzelfuttermittel, die nicht gemeldet werden müssen
-(Katalog der Einzelfuttermittel)
-Die Liste der Einzelfuttermittel, die nicht gemeldet werden müssen, entspricht dem
-Katalog der Einzelfuttermittel im Anhang der Verordnung (EU) Nr. 68/201317.
-
-16
-17
-
-Eingefügt durch Ziff. II Abs. 1 der V des WBF vom 15. Mai 2013, in Kraft seit 1. Juli
-2013 (AS 2013 1739).
-Verordnung (EU) Nr. 68/2013 der Kommission vom 16. Jan. 2013 zum Katalog der
-Einzelfuttermittel, ABl. L 29 vom 30.1.2013, S. 3.
+Alle Arten von Kräutern, frisch oder durch ein geeignetes Verfahren haltbar
 
 17
 
@@ -1017,15 +1052,38 @@ Einzelfuttermittel, ABl. L 29 vom 30.1.2013, S. 3.
 
 Landwirtschaftliche Produktion
 
-Anhang 218
+Anhang 1.417
+(Art. 1a)
+
+Liste der Einzelfuttermittel, die nicht gemeldet werden müssen
+(Katalog der Einzelfuttermittel)
+Die Liste der Einzelfuttermittel, die nicht gemeldet werden müssen, entspricht dem
+Katalog der Einzelfuttermittel im Anhang der Verordnung (EU) Nr. 68/201318.
+
+17
+18
+
+18
+
+Eingefügt durch Ziff. II Abs. 1 der V des WBF vom 15. Mai 2013, in Kraft seit 1. Juli
+2013 (AS 2013 1739).
+Verordnung (EU) Nr. 68/2013 der Kommission vom 16. Jan. 2013 zum Katalog der
+Einzelfuttermittel, ABl. L 29 vom 30.1.2013, S. 3.
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Anhang 219
 (Art. 17 Abs. 1)
 
 Liste der zugelassenen Futtermittelzusatzstoffe (Zusatzstoffliste)
 1
-1. Kategorie: Technologische Futtermittelzusatzstoffe
 1.1
+
+1. Kategorie: Technologische Futtermittelzusatzstoffe
 Funktionsgruppe: a) Konservierungsmittel
-1.1.1 Funktionsgruppe: a) Konservierungsmittel, in der Neubeurteilung
+
 Kennnummer
 
 Kategorie
@@ -1065,19 +1123,20 @@ mg/kg des Alleinfuttermittels
 
 8
 
+9
+
+10
+
 E 200
 E 202
 E 236
 E 237
-1a237a
 
 1
 1
 1
 1
-1
 
-a
 a
 a
 a
@@ -1087,57 +1146,143 @@ Sorbinsäure
 Kaliumsorbat
 Ameisensäure
 Natriumformiat
-Kaliumdiformat
 
 C6H8O2
 C6H7O2K
 CH2O2
 CHO2Na
-Kaliumdiformat: 50 ± 5 %,
+
+Alle
+Alle
+Alle
+Alle
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+
+19
+
+19
+
+Fassung gemäss Ziff. II Abs. 1 der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6421).
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+1a237a
+
+1
+
+a
+
+Kaliumdiformat
+
+Kaliumdiformat: 50 ± 5 %, Alle Tierarten
 Wasser: 50 ± 5 %
 CAS-Nr. 20642-05-1
 C2H3O4K
 Hergestellt durch chemische Synthese
 
+E 238
+
+1
+
+a
+
+Calciumformiat
+
+C2H2O4Ca
+
+20
+
+6
+
 Alle
-Alle
-Alle
-Alle
-Alle Tierarten
+
+7
 
 –
-–
-–
-–
+
+8
 
 –
-–
-–
-–
-
-18
-
-18
 
 9
 
-–
-–
-–
+10
+
 –
 
+– Nur zugelassen in rohem Fisch
+und Fischnebenprodukten zu
+Fütterungszwecken mit einem
+Höchstgehalt an Kaliumdiformat von 9000 mg/kg rohem
+Fisch als Wirkstoff.
+– Bei der Verwendung in Futtermitteln für Schweine darf
+die Summe verschiedener
+Quellen von Kaliumdiformat
+den in Alleinfuttermitteln zulässigen Höchstgehalt von
+18 000 mg/kg Alleinfuttermittel für entwöhnte Ferkel und
+12 000 mg/kg Alleinfuttermittel für Säue und Mastschweine
+nicht übersteigen.
+– Angaben in der Gebrauchsanweisung: «Die gleichzeitige
+Verabreichung weiterer organischer Säuren in den zugelassenen Höchstmengen ist kontraindiziert.»
+– «Sicherheitshinweis: Bei der
+Handhabung sind Atemschutz,
+Schutzbrille und Handschuhe
+zu tragen.»
 Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-– Nur zugelassen in rohem
-Fisch und Fischnebenprodukten zu Fütterungszwecken mit einem Höchstgehalt
-an Kaliumdiformat von 9000
-mg/kg rohem Fisch als Wirkstoff.
-– Bei der Verwendung in
-
-Fassung gemäss Ziff. II Abs. 1 der V des WBF vom 21. Mai 2014 (AS 2014 1621). Bereinigt gemäss Ziff. II der V des WBF vom 20. Mai 2015
-(AS 2015 1793) und Ziff. II Abs. 1 vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3351).
 
 916.307.1
 
@@ -1182,30 +1327,9 @@ mg/kg des Alleinfuttermittels
 
 8
 
-E 238
-E 240
+9
 
-1
-1
-
-a
-a
-
-Calciumformiat
-Formaldehyd
-
-C2H2O4Ca
-CH2O
-
-Alle
-Schweine
-
-–
-6 Mte
-
-–
-
-–
+10
 
 E 250
 
@@ -1227,93 +1351,6 @@ Katzen
 100
 
 E 260
-
-1
-
-a
-
-Essigsäure
-
-C2H4O2
-
-Alle
-
-–
-
-–
-
-–
-
-19
-
-9
-
-Futtermitteln für Schweine
-darf die Summe verschiedener Quellen von Kaliumdiformat den in Alleinfuttermitteln zulässigen
-Höchstgehalt von 18 000
-mg/kg Alleinfuttermittel für
-entwöhnte Ferkel und 12 000
-mg/kg Alleinfuttermittel für
-Säue und Mastschweine
-nicht übersteigen.
-– Angaben in der Gebrauchsanweisung: «Die gleichzeitige Verabreichung weiterer
-organischer Säuren in den
-zugelassenen Höchstmengen
-ist kontraindiziert.»
-– «Sicherheitshinweis: Bei der
-Handhabung sind Atemschutz, Schutzbrille und
-Handschuhe zu tragen.»
-Alle Futtermittel
-Nur in Magermilch:
-Höchstgehalt: 600 mg/kg
-Nur bei Futtermitteln mit einem
-Feuchtigkeitsgehalt von mehr als
-20 Prozent
-Alle Futtermittel
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
 E 262
 E 263
 E 270
@@ -1335,6 +1372,7 @@ E 296
 1
 1
 1
+1
 
 a
 a
@@ -1346,7 +1384,9 @@ a
 a
 a
 a
+a
 
+Essigsäure
 Natriumdiacetat
 Calciumacetat
 Milchsäure
@@ -1360,6 +1400,7 @@ Fumarsäure 99,5 %
 fest
 CAS-Nr. 110-17-8
 
+C2H4O2
 C4H7O4Na
 C4H6O4Ca
 C3H6O3
@@ -1380,14 +1421,13 @@ Alle
 Alle
 Alle
 Alle
+Alle
 Geflügel und
 Schweine
-Mit MilchaustauschFuttermitteln
-ernährte Jungtiere
+Mit Milchaustausch-Futtermitteln ernährte
+Jungtiere
 Sonstige
 Tierarten
-Alle
-Alle
 
 –
 –
@@ -1399,18 +1439,21 @@ Alle
 –
 –
 –
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 –
@@ -1426,60 +1469,731 @@ Alle
 
 –
 
-10 00019
+10 000
+
+Nur bei Futtermitteln mit einem
+Feuchtigkeitsgehalt von mehr als
+20 Prozent
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+Sicherheitshinweis: Bei der Handhabung sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
 
 –
 
 –
-
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-E 327
-E 330
-
-19
 
 20
 
+21
+
+pro kg Milchaustausch-Futtermittel
+
+20
+
+–
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+E 327
+E 330
+1a338
+
+1
 1
 1
 
+a
 a
 a
 
 Calciumlactat
 Citronensäure
-
-pro kg Milchaustausch-Futtermittel
+Orthophosphorsäure
 
 C6H10O6Ca
+Alle
 C6H8O7
+Alle
+Alle
+Zubereitung aus Orthophosphorsäure
+(67–85,7 %) p/p (wässrige
+Lösung)
+Wirkstoff: Orthophosphorsäure H3PO4
+CAS-Nr. 7664-38-2
+Flüchtige Säuren:
+≤ 10 mg/kg (ausgedrückt
+in Essigsäure) Chloride:
+≤ 200 mg/kg (ausgedrückt
+in Chlor) Sulfate:
+≤ 1500 mg/kg (ausgedrückt in CaSO4)
+
+22
+
+6
+
+7
+
+8
 
 9
 
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Sicherheitshinweis: Bei der
-Handhabung sind Atemschutz,
-Schutzbrille und Handschuhe zu
-tragen.
+10
 
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+Alle Futtermittel
+Alle Futtermittel
+Sicherheitshinweis: Bei der Handhabung sind Atemschutz, Schutzbrille, Handschuhe und Schutzkleidung zu tragen.
+Der Phosphorgehalt ist auf der
+Etikette der Vormischung anzugeben.
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+1j514ii
+
+1
+
+a
+
+Natrium-Bisulfat
+
+Natrium-Bisulfat: ≥ 95,2 %
+CAS-Nr. 7681-38-1
+NaHSO4, Na 19,15 %,
+SO4 80,01 %
+Hergestellt durch chemische Synthese
+
+Alle Tierarten
+ausser Katzen
+und Nerze
+Katzen
+Nerze
+
+–
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+1.2
+Kennnummer
+
+8
+
+9
+
+10
+
+4000
+
+In der Gebrauchsanweisung sind
+für den Zusatzstoff und die Vormischung die Lagertemperatur, die
+Haltbarkeit und die Pelletierstabilität anzugeben.
+Sicherheitshinweis: Bei der Handhabung sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
+Der Gesamtgehalt an NatriumBisulfat darf den für die einzelnen
+entsprechenden Arten festgelegten
+zulässigen Höchstgehalt im Alleinfuttermittel nicht übersteigen.
+
+20 000
+10 000
+
+Funktionsgruppe: b) Antioxidationsmittel
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+E 300
+1b301
+1b302
+
+1
+1
+1
+
+b
+b
+b
+
+L-Ascorbinsäure
+Natrium-L-ascorbat
+Calcium-L-ascorbat
+
+C6H8O6
+C6H7O6Na
+C12H14O12Ca · 2H2O
+
+Alle
+Alle
+Alle
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+
+23
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1b304
+
+1
+
+b
+
+C22H38O7
+
+Alle
+
+1b306
+(i) / (ii)
+
+1
+
+b
+
+6-Palmityl-LAscorbinsäure (Vit.
+C)
+Extrakte natürlichen
+Ursprungs
+(i) stark tocopherolhaltige
+(ii) stark deltatocopherolhaltige
+
+E 307
+
+1
+
+b
+
+E 310
+E 320
+
+1
+1
+
+b
+b
+
+E 321
+
+1
+
+b
+
+21
+22
+23
+
+24
+
+Synthetisches Alpha-Tocopherol
+Propylgallat
+Butylhydroxyanisol
+(BHA)
+Butylhydroxytoluol
+(BHT)
+
+7
+
+8
+
+9
+
+Alpha-, beta-, gamma- und Alle
+delta-tocopherol:
+Chemische Formel:
+C29H50O2, CAS 59-02-9
+C28H48O2, CAS 490-23-3
+C28H48O2, CAS 54-28-4
+C27H46O2, CAS 119-13-1
+
+10
+
+Tocopherol-Extrakte aus Pflanzenölen dürfen in Verkehr gebracht und als Zusatzstoff in Form
+einer Zubereitung verwendet
+werden.
+In der Gebrauchsanweisung für
+den Zusatzstoff sind die Lagerund Stabilitätsbedingungen, für
+die Vormischungen die Lagerbedingungen anzugeben.
+
+C29H50O2
+
+Alle
+
+C10H12O5
+C11H16O2
+
+Alle
+Alle
+
+–
+–
+
+–
+–
+
+10021
+15022
+
+Alle Futtermittel
+Alle Futtermittel
+
+C15H24O
+
+Alle
+
+–
+
+–
+
+15023
+
+Alle Futtermittel
+
+Maximal 100 mg/kg allein oder aus E 310, E 311 und E 312 kombiniert.
+Maximal 150 mg/kg allein oder aus E 320, E 321 und E 324 kombiniert.
+Maximal 150 mg/kg allein oder aus E 320, E 321 und E 324 kombiniert.
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+E 324
+
+1
+
+b
+
+Ethoxyquin
+
+C14H19ON
+
+Alle
+
+24
+
+25
+
+Maximal 150 mg/kg allein oder aus E 320, E 321 und E 324 kombiniert.
+
+7
+
+8
+
+9
+
+10
+
+–
+
+15024
+
+Ausschliesslich zugelassen für die
+Konservierung der folgenden
+Zusatzstoffe: Vitamin-AZubereitungen, Vitamin-DZubereitungen, Vitamin-EZubereitungen, Vitamin-KZubereitungen, LuteinZubereitungen, ZeaxanthinZubereitungen, Beta-apo-8′Carotinsäure-EthylesterZubereitungen, CitranaxanthinZubereitungen, CapsanthinZubereitungen, AstaxanthinZubereitungen, AstaxanthinDimethyldisuccinatZubereitungen, CanthaxanthinZubereitungen, Beta-CarotinZubereitungen.
+Zulassung sistiert für Mischfuttermittel: Dieser Zusatzstoff darf
+bei der Herstellung des Futtermittels nicht beigefügt werden, kann
+jedoch als Rückstand der Behandlung von Fischmehlen oder
+Vitaminen darin vorhanden sein.
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+1.3
+Kennnummer
+
+Funktionsgruppe: c) Emulgatoren, d) Stabilisatoren, e) Verdickungsmittel und f) Geliermittel
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+E 322
+E 401
+
+1
+1
+
+c
+c; d; e; f
+
+Lecithin
+Natriumalginat
+
+–
+
+E 406
+
+1
+
+c; d; e; f
+
+Agar-Agar
+
+–
+
+E 407
+
+1
+
+c; d; e; f
+
+Carrageen
+
+–
+
+E 410
+E 412
+
+1
+1
+
+c; d; e; f
+c; d; e; f
+
+E 413
+E 414
+E 415
+
+1
+1
+1
+
+c; d; e; f
+c; d; e; f
+c; d; e; f
+
+Johannisbrotkernmehl
+Guarkernmehl,
+Guargummi
+Traganth
+Gummi arabicum
+Xanthangummi
+
+26
+
+5
+
+6
+
+–
+–
+
+Alle
+Fische, Heimtiere und andere
+nicht der
+Lebensmittelgewinnung
+dienende Tiere
+Heimtiere und
+andere nicht der
+Lebensmittelgewinnung
+dienende Tiere
+Heimtiere und
+andere nicht der
+Lebensmittelgewinnung
+dienende Tiere
+Alle
+Alle
+
+–
+–
+–
+
+Alle
+Alle
+Alle
+
+7
+
+8
+
+9
+
+10
+
+–
+
+–
+
+–
+
+Alle Futtermittel
+Alle Futtermittel
+
+–
+
+–
+
+–
+
+Alle Futtermittel
+
+–
+
+–
+
+–
+
+Alle Futtermittel
+
+–
+–
+
+–
+–
+
+–
+–
+
+Alle Futtermittel
+Alle Futtermittel
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
 
@@ -1526,1013 +2240,27 @@ mg/kg des Alleinfuttermittels
 
 8
 
-1a338
-
-1
-
-a
-
-Orthophosphorsäure
-
-Alle
-
-–
-
-–
-
-1j514ii
-
-1
-
-a
-
-Natrium-Bisulfat
-
-Zubereitung aus Orthophosphorsäure (67–85,7 %)
-p/p (wässrige Lösung)
-Wirkstoff: Orthophosphorsäure H3PO4
-CAS-Nr. 7664-38-2
-Flüchtige Säuren: ≤
-10 mg/kg (ausgedrückt in
-Essigsäure) Chloride: ≤
-200 mg/kg (ausgedrückt in
-Chlor) Sulfate: ≤ 1 500
-mg/kg (ausgedrückt in
-CaSO4)
-Natrium-Bisulfat: ≥ 95,2 %
-CAS-Nr. 7681-38-1
-NaHSO4, Na 19,15 %,
-SO4 80,01 %
-Hergestellt durch chemische Synthese
-
-Alle Tierarten
-ausser Katzen
-und Nerze
-Katzen
-Nerze
-
-–
-
-21
-
 9
 
-–
+10
 
-Sicherheitshinweis: Bei der
-Handhabung sind Atemschutz,
-Schutzbrille, Handschuhe und
-Schutzkleidung zu tragen.
-Der Phosphorgehalt ist auf der
-Etikette der Vormischung
-anzugeben.
-
-4 000
-
-In der Gebrauchsanweisung sind
-für den Zusatzstoff und die
-Vormischung die Lagertemperatur, die Haltbarkeit und die
-Pelletierstabilität anzugeben.
-Sicherheitshinweis: Bei der
-Handhabung sind Atemschutz,
-Schutzbrille und Handschuhe zu
-tragen.
-Der Gesamtgehalt an NatriumBisulfat darf den für die einzelnen entsprechenden Arten
-festgelegten zulässigen Höchstgehalt im Alleinfuttermittel nicht
-übersteigen.
-
-20 000
-10 000
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-1.1.2 Funktionsgruppe: a) Konservierungsmittel, nicht in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 201
-E 203
-E 214
-
-1
-1
-1
-
-a
-a
-a
-
-C6H7O2Na
-C12H14O4Ca
-C9H10O3
-
-Alle
-Alle
-Heimtiere
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-
-E 215
-
-1
-
-a
-
-C9H9O3Na
-
-Heimtiere
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-E 216
-
-1
-
-a
-
-C10H12O3
-
-Heimtiere
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-E 217
-
-1
-
-a
-
-C10H11O3Na
-
-Heimtiere
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-E 218
-
-1
-
-a
-
-C8H8O3
-
-Heimtiere
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-E 219
-
-1
-
-a
-
-C8H7O3Na
-
-Heimtiere
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-E 222
-
-1
-
-a
-
-Natriumsorbat
-Calciumsorbat
-4-Hydroxybenzoesäureethylester
-4-Hydroxybenzoesäureethylester-Natriumsalz
-4-Hydroxybenzoesäurepropylester
-4-Hydroxybenzoesäurepropylester-Natriumsalz
-4-Hydroxybenzoesäuremethylester
-4-Hydroxybenzoesäuremethylester-Natriumsalz
-Natriumbisulfit
-
-NaHSO3
-
-Hunde und
-Katzen
-
-–
-
-–
-
-500, ausgedrückt
-in SO220
-
-Alle Futtermittel,
-ausgenommen nicht
-verarbeitetes
-Fleisch und nicht
-verarbeiteter Fisch
-
-20
-
-22
-
-Allein oder zusammen mit Natriummetabisulfit.
-
-9
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 223
-
-1
-
-a
-
-Natriummetabisulfit
-
-Na2S2O5
-
-Hunde und
-Katzen
-
-–
-
-–
-
-E 237
-E 261
-E 283
-E 285
-
-1
-1
-1
-1
-
-a
-a
-a
-a
-
-Natriumformiat
-Kaliumacetat
-Kaliumpropionat
-Methylpropionsäure
-
-CHO2Na
-C2H3O2K
-C3H5O2K
-C4H8O2
-
-–
-–
-–
-–
-
-–
-–
-–
-1000
-
-E 325
-E 326
-E 331
-E 332
-E 333
-E 334
-E 335
-E 336
-E 337
-E 507
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-
-Natriumlactat
-Kaliumlactat
-Natriumcitrate
-Kaliumcitrate
-Calciumcitrate
-L-Weinsäure
-L-Natriumtartrate
-L-Kaliumtartrate
-Natrium-Kaliumtartrat
-Salzsäure
-
-C3H5O3Na
-C3H5O3K
-–
-–
-–
-C4H6O6
-–
-–
-C4H4O6KNa  4H2O
-HCl
-
-Alle
-Alle
-Alle
-Wiederkäuer
-mit Pansenfunktion
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-
-50021, aus- Alle Futtermittel,
-ausgenommen nicht
-gedrückt
-verarbeitetes
-in SO2
-Fleisch und nicht
-verarbeiteter Fisch
-–
-Alle Futtermittel
-–
-Alle Futtermittel
-–
-Alle Futtermittel
-4000
-Alle Futtermittel
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-21
-
-23
-
-Allein oder zusammen mit Natriumbisulfit.
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Nur für Silage
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-1
-
-2
-
-3
-
-E 513
-
-1
-
-a
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-4
-
-5
-
-6
-
-7
-
-8
-
-Schwefelsäure
-
-H2SO4
-
-Alle
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-1.2
-Funktionsgruppe: b) Antioxidationsmittel
-1.2.1 Funktionsgruppe: b) Antioxidationsmittel, in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-mg/kg des Alleinfuttermittels
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 300
-1b301
-1b302
-1b304
-
-1
-1
-1
-1
-
-b
-b
-b
-b
-
-C6H8O6
-C6H7O6Na
-C12H14O12Ca  2H2O
-C22H38O7
-
-Alle
-Alle
-Alle
-Alle
-
-–
-–
-–
-
-–
-–
-–
-
-1b306
-(i) / (ii)
-
-1
-
-b
-
-L-Ascorbinsäure
-Natrium-L-ascorbat
-Calcium-L-ascorbat
-6-Palmityl-L-Ascorbinsäure
-(Vit. C)
-Extrakte natürlichen
-Ursprungs
-(i)stark tocopherolhaltige
-(ii) stark deltatocopherolhaltige
-
-Alpha-, beta-, gamma- und deltatocopherol:
-Chemische Formel:
-C29H50O2,
-CAS 59-02-9
-C28H48O2,
-CAS 490-23-3
-C28H48O2,
-CAS 54-28-4
-C27H46O2,
-CAS 119-13-1 –
-
-Alle
-
-24
-
-9
-
-–
-–
-–
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-
-TocopherolExtrakte aus
-Pflanzenölen
-dürfen in Verkehr
-gebracht und als
-Zusatzstoff in Form
-einer Zubereitung
-verwendet werden.
-In der Gebrauchsanweisung für den
-Zusatzstoff sind die
-Lager- und Stabili-
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 307
-
-1
-
-b
-
-C29H50O2
-
-Alle
-
-E 310
-E 320
-E 321
-E 324
-
-1
-1
-1
-1
-
-b
-b
-b
-b
-
-Synthetisches
-Alpha-Tocopherol
-Propylgallat
-Butylhydroxyanisol (BHA)
-Butylhydroxytoluol (BHT)
-Ethoxyquin
-
-C10H12O5
-C11H16O2
-C15H24O
-C14H19ON
-
-Alle
-Alle
-Alle
-Alle
-
-–
-–
-–
-
-–
-–
-–
-–
-
-10022
-15023
-15023
-15023
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-tätsbedingungen,
-für die Vormischungen die
-Lagerbedingungen
-anzugeben.
-
-1.2.2 Funktionsgruppe: b) Antioxidationsmittel, nicht in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-mg/kg des Alleinfuttermittels
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 311
-E 312
-
-1
-1
-
-b
-b
-
-Octylgallat
-Dodecylgallat
-
-C15H22O5
-C19H30O5
-
-Alle
-Alle
-
-–
-–
-
-–
-–
-
-22
-23
-24
-
-25
-
-Maximal 100 mg/kg allein oder aus E 310, E 311 und E 312 kombiniert.
-Maximal 150 mg/kg allein oder aus E 320, E 321 und E 324 kombiniert.
-Maximal 100 mg/kg allein oder aus E 310, E 311 und E 312 kombiniert.
-
-9
-
-10024
-10024
-
-Alle Futtermittel
-Alle Futtermittel
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-1.3
-Funktionsgruppe: c) Emulgatoren, d) Stabilisatoren, e) Verdickungsmittel und f) Geliermittel
-1.3.1 Funktionsgruppe: c) Emulgatoren, d) Stabilisatoren, e) Verdickungsmittel und
-f) Geliermittel, in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-Mindestgehalt
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 322
-E 410
-E 412
-E 413
-E 414
-E 415
 E 433
 
 1
-1
-1
-1
-1
-1
-1
 
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
 c; d; e; f
 
 –
-–
-–
-–
-–
-–
 
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
 Alle
 
 –
-–
-–
-–
-–
-–
 
 –
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
 500025
+
+Nur in Milchaustauschfuttermitteln
 
 E 460
 
@@ -2551,146 +2279,102 @@ Alle
 –
 
 Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Nur in Milchaustauschfuttermitteln
-Alle Futtermittel
 
-E 460(ii)
 E 461
 E 462
 E 463
+
+1
+1
+1
+
+c; d; e; f
+c; d; e; f
+c; d; e; f
+
+–
+–
+–
+
+Alle
+Alle
+Alle
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+
 E 464
 
 1
+
+c; d; e; f
+
+–
+
+Alle
+
+–
+
+–
+
+–
+
+Alle Futtermittel
+
+E 466
+
 1
+
+c; d; e; f
+
+–
+
+Alle
+
+–
+
+–
+
+–
+
+Alle Futtermittel
+
+E 484
+
 1
+
+c; d; e; f
+
+–
+
+Alle
+
+–
+
+–
+
+–
+
+Alle Futtermittel
+
+E 487
+
 1
-1
 
 c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-
-Lecithin
-Johannisbrotkernmehl
-Guarkernmehl, Guargummi
-Traganth
-Gummi arabicum
-Xanthangummi
-Polyoxyethylen(20)Sorbitan-Monooleat
-Mikrokristalline
-Cellulose
-Cellulosepulver
-Methylcellulose
-Ethylcellulose
-Hydroxypropylcellulose
-Hydroxypropylmethylcellulose
-
-–
-–
-–
-–
-–
-
-Alle
-Alle
-Alle
-Alle
-Alle
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-
-25
-
-26
-
-Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-5
-
-6
-
-7
-
-8
-
-–
-
-Alle
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-–
-
-Alle
-
-–
-
-–
-
-–
-
-Alle Futtermittel
 
 –
 
@@ -2702,46 +2386,7 @@ Kälber
 
 6000
 
-–
-–
-
-Alle
-Hunde und
-Katzen
-
-–
-–
-
-–
-–
-
-–
-17600
-
 Nur in Milchaustauschfuttermitteln
-Alle Futtermittel
-Nur bei Futtermitteln mit einem
-Feuchtigkeitsgehalt
-von mehr als
-20 Prozent
-
-1
-
-2
-
-3
-
-E 466
-
-1
-
-E 484
-
-1
-
-E 487
-
-1
 
 E 493
 E 499
@@ -2749,581 +2394,59 @@ E 499
 1
 1
 
-c; d; e; f Carboxymethylcellulose
-(Natriumsalz des
+c; d; e; f
+c; d; e; f
+
+Polyoxyethylen(20)Sorbitan-Monooleat
+Mikrokristalline
+Cellulose
+Methylcellulose
+Ethylcellulose
+Hydroxypropylcellulose
+Hydroxypropylmethyl-cellulose
+Carboxymethylcellulose (Natriumsalz des
 Cellulosecarboxymethylethers)
-c; d; e; f Polyethylenglykolglycerylricinoleat
-c; d; e; f PolyethylenglykolSojaölfettsäureester
-c; d; e; f Sorbitan-Monolaurat
-c; d; e; f Cassia-Gum
-
-4
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-1.3.2 Funktionsgruppe: c) Emulgatoren, d) Stabilisatoren, e) Verdickungsmittel und f) Geliermittel,
-nicht in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 400
-E 401
-E 402
-E 403
-
-1
-1
-1
-1
-
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-
-Alginsäure
-Natriumalginat
-Kaliumalginat
-Ammoniumalginat
-
-–
-–
-–
-–
-
-Alle
-Alle
-Alle
-Alle ausser
-Zierfischen
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-27
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-–
-–
-–
-–
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-5
-
-6
-
-7
-
-8
+Polyethylenglykolglycerylricinoleat
+PolyethylenglykolSojaölfettsäureester
+Sorbitan-Monolaurat
+Cassia-Gum
 
 –
 –
 
-Alle
-Alle
-
-–
-–
-
-–
-–
-
-–
-–
-
-Alle Futtermittel
-Alle Futtermittel
-
-Alle
 Alle
 Hunde und
 Katzen
 
 –
 –
-–
 
 –
 –
-–
 
 –
-–
-–
+17 600
 
-Alle Futtermittel
 Alle Futtermittel
 Nur bei Futtermitteln mit einem
-Feuchtigkeitsgehalt
-von mehr als
+Feuchtigkeitsgehalt von mehr als
 20 Prozent
 
-Alle
+25
 
-–
-
-–
-
-500026
-
-Alle
-
-–
-
-–
-
-500027
-
-Alle
-
-–
-
-–
-
-500028
-
-Alle
-
-–
-
-–
-
-500029
-
-Alle
-Alle
-
-–
-–
-
-–
-–
-
-–
-–
-
-Nur in Milchaustauschfuttermitteln
-Nur in Milchaustauschfuttermitteln
-Nur in Milchaustauschfuttermitteln
-Nur in Milchaustauschfuttermitteln
-Alle Futtermittel
-Alle Futtermittel
-
-1
-
-2
-
-3
-
-E 404
-E 405
-
-1
-1
-
-E 406
-E 407
-E 418
-
-1
-1
-1
-
-c; d; e; f Calciumalginat
-c; d; e; f Propylenglycolalginat (1,2Propandiol-Alginat)
-c; d; e; f Agar-Agar
-c; d; e; f Carrageen
-c; d; e; f Gellangummi
-
-E 432
-
-1
-
-c; d; e; f
-
-E 434
-
-1
-
-c; d; e; f
-
-E 435
-
-1
-
-c; d; e; f
-
-E 436
-
-1
-
-c; d; e; f
-
-E 465
-E 475
-
-1
-1
-
-c; d; e; f
-c; d; e; f
-
-26
 27
-28
-29
-
-28
-
-4
-
-–
-–
-Polytetrasaccharid aus
-Glucose, Gluconsäure
-und Rhamnose
-(2:1:1), aus Pseudomonas elodea (ATCC
-31466)
-Polyoxyethylen(20)-Sorbitan- –
-Monolaurat
-Polyoxyethylen(20-Sorbitan- –
-Monopalmitat
-Polyoxyethylen(20)-Sorbitan- –
-Monostearat
-Polyoxyethylen(20)-Sorbitan- –
-Tristearat
-Methylethylcellulose
-–
-Polyglycerinester von Spei–
-sefettsäuren
-
-Tierart oder
-Tierkategorie
 
 Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
-Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
-Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
-Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
-
-Höchstalter
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 480
-E 481
-E 482
-E 483
-E 486
-E 488
-
-1
-1
-1
-1
-1
-1
-
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-
-Alle
-Alle
-Alle
-Alle
-Alle
-Kälber
-
-–
-
-–
-
-5000
-
-E 489
-
-1
-
-c; d; e; f
-
-–
-
-Kälber
-
-–
-
-–
-
-5000
-
-E 491
-E 492
-E 494
-E 495
-E 496
-E 497
-
-1
-1
-1
-1
-1
-1
-
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-
-–
-–
-–
-–
-–
-–
-
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-300
-50
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-
-E 498
-
-1
-
-c; d; e; f
-
-Stearyl-2-lactylsäure
-Natriumstearyllactyl-2-lactat
-Calciumstearyllactyl-2-lactat
-Stearyltartrat
-Dextrane
-PolyethylenglykolglycerylTalgfettsäureester
-Polyglycerinether mit den
-durch Reduktion von Ölsäure
-und Palmitinsäure erhaltenen
-Alkoholen
-Sorbitan-Monostearat
-Sorbitan-Tristearat
-Sorbitan-Monooleat
-Sorbitan-Monopalmitat
-Polyethylenglykol 6000
-Polymere von
-Polyoxypropylenpolyoxyethylen
-(M.G. 6800–9000)
-Teilpolyglycerinester von
-polykondensierten Rizinusfettsäuren
-
-–
-
-Hunde
-
-–
-
-–
-
-–
-
-Alle Futtermittel
-
-29
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-9
-
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
-Nur in Milchaustauschfuttermitteln
-Nur in Milchaustauschfuttermitteln
 
 916.307.1
 
 Landwirtschaftliche Produktion
 
 1.4
+Kennnummer
 
 Funktionsgruppen: g) Bindemittel, h) Verhinderung der Absorption von Radionukliden, i) Trennmittel und
 m) Verringerung der Kontamination mit Mykotoxinen
-1.4.1 Funktionsgruppen: g) Bindemittel, h) Verhinderung der Absorption von Radionukliden, i) Trennmittel und
-m) Verringerung der Kontamination mit Mykotoxinen, in der Neubeurteilung
-Kennnummer
-
 Kategorie
 
 Funktionsgruppe
@@ -3355,29 +2478,17 @@ mg/kg des Alleinfuttermittels
 
 6
 
-7
-
-E 330
 E 535
 
 1
-1
 
 g; i
-g; i
 
-Citronensäure
 Natriumferrocyanid
 
-C6H8O7
 Na4[Fe(CN)6] · 10H2O
 
 Alle
-Alle
-
-–
-
-–
 
 E 536
 
@@ -3401,10 +2512,6 @@ g; i
 
 Alle
 
-–
-
-–
-
 E 551b
 
 1
@@ -3413,29 +2520,11 @@ g; i
 
 –*
 
-Alle
-
-–
-
-–
-
-Alle Futtermittel
-
 E 551c
 
 1
 
 g; i
-
-–*
-
-Alle
-
-–
-
-–
-
-Alle Futtermittel
 
 E 552
 
@@ -3443,31 +2532,11 @@ E 552
 
 g; i
 
-–*
-
-Alle
-
-–
-
-–
-
-Alle Futtermittel
-
 E 554
 
 1
 
 g; i
-
-–*
-
-Alle
-
-–
-
-–
-
-Alle Futtermittel
 
 –
 
@@ -3477,21 +2546,67 @@ g; i
 
 Kieselsäure, gefällt
 und getrocknet
-Kolloidales
-Siliciumdioxid
-Kieselgur
-(Diatomeenerde,
-gereinigt)
+Kolloidales Siliciumdioxid
+Kieselgur (Diatomeenerde, gereinigt)
 Calcium-Silikat,
 synthetisch
 Natriumaluminiumsilikat, synthetisch
 Paraffinöl
 
+28
+
+7
+
+8
+
+9
+
+–
+
+–
+
+Höchstgehalt: 80 mg/kg NaCl (berechnet
+als Ferrocyanidanion)
+Höchstgehalt: 80 mg/kg NaCl (berechnet
+als Ferrocyanidanion)
 Alle Futtermittel
-Höchstgehalt: 80 mg/kg NaCl (berechnet
-als Ferrocyanidanion)
-Höchstgehalt: 80 mg/kg NaCl (berechnet
-als Ferrocyanidanion)
+
+Alle
+
+–
+
+–
+
+Alle Futtermittel
+
+–*
+
+Alle
+
+–
+
+–
+
+Alle Futtermittel
+
+–*
+
+Alle
+
+–
+
+–
+
+Alle Futtermittel
+
+–*
+
+Alle
+
+–
+
+–
+
 Alle Futtermittel
 
 Medizinisches Weissöl
@@ -3500,15 +2615,13 @@ Alle
 
 –
 
-50000
+50 000
 
 Nur zugelassen in Zusatzstoffvormischungen und in Mineralfuttermitteln.
 Höchstgehalt für Vormischungen und
 Mineralfuttermittel.
-
-30
-
-8
+Mischfuttermittel: Höchstgehalt gemäss
+Vormischungsanteil.
 
 916.307.1
 
@@ -3545,10 +2658,6 @@ mg/kg des Alleinfuttermittels
 
 5
 
-6
-
-7
-
 1m01
 
 1
@@ -3559,16 +2668,78 @@ MikroorganismusStamm DSM 11798
 der Coriobacteriaceae- Familie
 BBSH 797
 
-Zubereitung aus lebensfähigen Zellen von
-Mikroorganismus-Stamm
-DSM 11798 der Coriobacteriaceae-Familie mit
-mindestens 5 × 109 KBE/g
-Zusatzstoff.
+Zubereitung aus lebensfäSchweine
+higen Zellen von Mikroorganismus-Stamm DSM
+11798 der Coriobacteriaceae-Familie mit mindestens 5 × 109 KBE/g Zusatzstoff.
 Fest
 
-Schweine
+29
+
+6
+
+7
 
 1,7×108
+
+8
+
+9
+
+Zur Verringerung der Kontamination von
+Futtermitteln mit dem Mykotoxin Deoxynivalenol (DON).
+In der Gebrauchsanweisung für den
+Zusatzstoff und die Vormischung sind die
+Lagertemperatur, die Haltbarkeit und die
+Pelletierstabilität anzugeben.
+Die Verwendung des Zusatzstoffs ist in
+Futtermitteln zulässig, die den EUVorschriften über unerwünschte Stoffe in
+der Tierernährung genügen.
+Sicherheitshinweis: Bei der Handhabung
+sollten Atemschutz und Handschuhe
+getragen werden.
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
 
 1m558
 
@@ -3590,27 +2761,8 @@ Schweine
 
 –
 
-31
+20 000
 
-8
-
-20000
-
-Mischfuttermittel: Höchstgehalt gemäss
-Vormischungsanteil.
-Zur Verringerung der Kontamination von
-Futtermitteln mit dem Mykotoxin
-Deoxynivalenol (DON).
-In der Gebrauchsanweisung für den
-Zusatzstoff und die Vormischung sind die
-Lagertemperatur, die Haltbarkeit und die
-Pelletierstabilität anzugeben.
-Die Verwendung des Zusatzstoffs ist in
-Futtermitteln zulässig, die den EUVorschriften über unerwünschte Stoffe in
-der Tierernährung genügen.
-Sicherheitshinweis: Bei der Handhabung
-sollten Atemschutz und Handschuhe
-getragen werden.
 Zur Verringerung der Kontamination von
 Futtermitteln mit dem Mykotoxin Aflatoxin B1.
 Angaben in der Gebrauchsanweisung:
@@ -3621,66 +2773,6 @@ Für Geflügel:
 Robenidin ist zu vermeiden».
 Die gleichzeitige Verabreichung von
 Kokzidiostatika ausser Robenidin ist
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-1m558i
-
-1
-
-g,h,i
-
-Bentonit
-
-Bentonit: ≥ 50 % Smektit
-
-Alle
-
-–
-
-32
-
-8
-
-20000
-
 kontraindiziert bei einer Bentonit-Menge
 ab 5000 mg/kg Alleinfuttermittel.
 Die Gesamtmenge an Bentonit darf den in
@@ -3691,19 +2783,8 @@ Futtermitteln erlaubt, die den Rechtsvorschriften über unerwünschte Stoffe in
 Futtermitteln genügen.
 Sicherheitshinweis: Bei der Handhabung
 sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
-Angaben in der Gebrauchsanweisung:
-– «Die gleichzeitige orale Verabreichung
-von Makroliden ist zu vermeiden»;
-Für Geflügel:
-– «Die gleichzeitige Verabreichung von
-Robenidin ist zu vermeiden».
-Die gleichzeitige Verabreichung von
-Kokzidiostatika ausser Robenidin ist
-kontraindiziert bei einer Bentonit-Menge
-ab 5000 mg/kg Alleinfuttermittel.
-Die Gesamtmenge an Bentonit darf den in
-Alleinfuttermitteln zulässigen Höchstgehalt von 20 000 mg/kg Alleinfuttermittel
-nicht übersteigen.
+
+30
 
 916.307.1
 
@@ -3738,59 +2819,45 @@ mg/kg des Alleinfuttermittels
 
 4
 
-E 559
-
-1
-
-g; i
-
-Kaolinit-Tone,
-asbestfrei
-
-E 560
-
-1
-
-g; i
-
-Steatit, chlorithaltig
-(natürliche Mischungen)
-
-E 561
-
-1
-
-g; i
-
-Vermiculit
-
-33
-
 5
 
 6
-
-Natürliche Mischungen von Alle
-tonartigen Mineralien mit
-einem Gehalt von mindestens 65 % komplexen
-wasserhaltigen Aluminiumsilikaten, deren
-Hauptbestandteil Kaolinit
-ist*
-Natürliche Mischungen von Alle
-Steatit und Chlorit, asbestfrei
-– Mindestreinheit der
-Mischungen: 85 %
-Natürliches MagnesiumAlle
-Aluminium-Eisen-Silikat,
 
 7
 
 8
 
-–
+9
+
+1m558i
+
+1
+
+g; h; i
+
+Bentonit
+
+Bentonit: ≥ 50 % Smektit
+
+Alle
 
 –
 
+20 000
+
+Angaben in der Gebrauchsanweisung:
+– «Die gleichzeitige orale Verabreichung
+von Makroliden ist zu vermeiden»;
+Für Geflügel:
+– «Die gleichzeitige Verabreichung von
+Robenidin ist zu vermeiden».
+Die gleichzeitige Verabreichung von
+Kokzidiostatika ausser Robenidin ist
+kontraindiziert bei einer Bentonit-Menge
+ab 5000 mg/kg Alleinfuttermittel.
+Die Gesamtmenge an Bentonit darf den in
+Alleinfuttermitteln zulässigen Höchstgehalt von 20 000 mg/kg Alleinfuttermittel
+nicht übersteigen.
 Sicherheitshinweis: Bei der Handhabung
 sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
 Bei Verwendung zur Beherrschung einer
@@ -3801,19 +2868,8 @@ Der Zusatzstoff darf verwendet werden,
 wenn Futtermittel durch radioaktives
 Cäsium kontaminiert sind, um es in Tieren
 und ihren Erzeugnissen zu bekämpfen.
-Alle Futtermittel
 
-–
-
-–
-
-Alle Futtermittel
-
-–
-
-–
-
-Alle Futtermittel
+31
 
 916.307.1
 
@@ -3848,6 +2904,66 @@ mg/kg des Alleinfuttermittels
 
 4
 
+5
+
+6
+
+7
+
+8
+
+9
+
+E 559
+
+1
+
+g; i
+
+Kaolinit-Tone,
+asbestfrei
+
+Alle
+
+–
+
+–
+
+Alle Futtermittel
+
+E 560
+
+1
+
+g; i
+
+Steatit, chlorithaltig
+(natürliche Mischungen)
+
+Alle
+
+–
+
+–
+
+Alle Futtermittel
+
+E 561
+
+1
+
+g; i
+
+Vermiculit
+
+Alle
+
+–
+
+–
+
+Alle Futtermittel
+
 E 562
 
 1
@@ -3856,17 +2972,108 @@ g; i
 
 Sepiolit
 
+Alle
+
+–
+
+20 000
+
+Alle Futtermittel
+
 E 565
-E 566
 
 1
-1
 
-g; i
 g; i
 
 Ligninsulfonate
+
+Natürliche Mischungen von
+tonartigen Mineralien mit
+einem Gehalt von mindestens 65 % komplexen
+wasserhaltigen Aluminiumsilikaten, deren Hauptbestandteil Kaolinit ist*
+Natürliche Mischungen von
+Steatit und Chlorit, asbestfrei
+– Mindestreinheit der
+Mischungen: 85 %
+Natürliches MagnesiumAluminium-Eisen-Silikat,
+hitzeexpandiert, asbestfrei
+Höchstgehalt an Fluor:
+0,3 %*
+Wasserhaltiges Magnesium-Silikat sedimentärer
+Herkunft mit min. 60 %
+Sepiolit und max. 30 %
+Montmorillonit, asbestfrei
+–*
+
+Alle
+
+–
+
+–
+
+Alle Futtermittel
+
+32
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+E 566
+
+1
+
+g; i
+
 Natrolith-Phonolith
+
+Alle
+
+–
+
+25 000
+
+Alle Futtermittel
 
 E 567
 
@@ -3876,6 +3083,15 @@ g; i
 
 Klinoptilolith vulkanischen Ursprungs
 
+Schweine,
+Geflügel
+
+–
+
+20 000
+
+Alle Futtermittel
+
 1g568
 
 1
@@ -3884,22 +3100,12 @@ g; i
 
 Klinoptilolith sedimentären Ursprungs
 
-34
-
-5
-
-hitzeexpandiert, asbestfrei
-Höchstgehalt an Fluor:
-0,3 %*
-Wasserhaltiges Magnesium-Silikat sedimentärer
-Herkunft mit min. 60 %
-Sepiolit und max. 30 %
-Montmorillonit, asbestfrei
-–*
 Natürliche Mischungen von
 Alumosilikaten (alkali- und
-erdalkalihaltig) und Alumohydrosilikaten, Natrolith
-(43–46,5 %) und Feldspat*
+erdalkalihaltig) und
+Alumohydrosilikaten,
+Natrolith (43–46,5 %) und
+Feldspat*
 Calcium-Alumosilikathydrat vulkanischen
 Ursprungs mit einem
 Mindestgehalt von 85 %
@@ -3911,84 +3117,17 @@ Quarz
 Höchstgehalt an Blei:
 80 mg/kg
 Klinoptilolith (hydriertes
-Natrium-Calcium- Alumi-
-
-6
-
-7
-
-8
-
-Alle
-
-–
-
-20000
-
-Alle Futtermittel
-
-Alle
-Alle
-
-–
-–
-
-–
-25000
-
-Alle Futtermittel
-Alle Futtermittel
-
-Schweine,
-Geflügel
-
-–
-
-20000
-
-Alle Futtermittel
+Natrium-Calcium- Aluminiumsilicat) sedimentären
+Ursprungs ≥ 80 % und
+Tonminerale ≤ 20 %
+(faser- und quarzfrei).
+CAS-Nummer 12173-10-3
 
 Alle Tierarten
 
 –
 
-10000
-
-Sicherheitshinweis: Bei der Handhabung
-sollten Atem- und Augenschutz sowie
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-1
-
-2
-
-3
-
-4
+10 000
 
 E 599
 
@@ -3998,7 +3137,97 @@ g; i
 
 Perlit
 
+Natürliches NatriumAluminium-Silikat, hitzeexpandiert, asbestfrei*
+
+Alle
+
+–
+
+–
+
+Sicherheitshinweis: Bei der Handhabung
+sollten Atem- und Augenschutz sowie
+Handschuhe getragen werden.
+Die Gesamtmenge an Klinoptilolit sedimentären Ursprungs aus allen Quellen darf
+den Höchstgehalt von 10 000 mg nicht
+überschreiten.
+Alle Futtermittel
+
+33
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+15
+In der Gebrauchsanweisung für den
+Zubereitung aus Fumonisi- Schweine
+Zusatzstoff und die Vormischung sind die
+nesterase, gewonnen aus
+Lagerbedingungen und die PelletierstabiliKomagataella pastoris
+tät anzugeben.
+DSM 26643, mit mindestens 3000 U/g(1).
+Empfohlene Höchstdosis: 300 U/kg
+Alleinfuttermittel.
+Analysemethode:
+Die Verwendung des Zusatzstoffs ist
+Zur Bestimmung der Fuin Futtermitteln zulässig, die den
+monisinesterase-Aktivität:
+EU-Vorschriften über unerwünschte Stoffe
+Hochleistungsflüssigchroin der Tierernährung genügen.
+matographie gekoppelt mit
+Tandem-MassenspekSicherheitshinweis: Während der Handtrometrie (HPLC-MS/MS),
+habung sind Atemschutz, Schutzbrille und
+basierend auf der QuantifiHandschuhe zu tragen.
+zierung der freigesetzten
+Tricarballylsäure infolge
+der Einwirkung des Enzyms auf Fumonisin B1 bei
+pH-Wert 8,0 und 30 °C.
+* Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
+Dibenzofurane (PCDF), ausgedrückt in toxischen Äquivalenten der Weltgesundheitsorganisation (WHO) unter Anwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). Der Gehalt ist als Höchstgehalt auszudrücken, d.h. bei der Berechnung der Gehalte ist davon auszugehen, dass alle unter der Nachweisgrenze
+liegenden Werte aller gleichartigen Verbindungen der Nachweisgrenze entsprechen.
 1m03
+
+34
 
 1
 
@@ -4008,177 +3237,14 @@ Fumonisinesterase
 EC 3.1.1.87
 FUMzyme
 
-35
-
-5
-
-niumsilicat) sedimentären
-Ursprungs ≥ 80 % und
-Tonminerale ≤ 20 %
-(faser- und quarzfrei).
-CAS-Nummer 12173-10-3
-
-6
-
-Alle
-Natürliches NatriumAluminium-Silikat, hitzeexpandiert, asbestfrei*
-Zubereitung aus Fumonisi- Schweine
-nesterase, gewonnen aus
-Komagataella pastoris
-DSM 26643, mit mindestens 3 000 U/g(1).
-Analysemethode:
-Zur Bestimmung der Fumonisinesterase-Aktivität:
-Hochleistungsflüssigchromatographie gekoppelt mit
-Tandem-Massenspektrometrie (HPLC-MS/MS),
-basierend auf der Quantifizierung der freigesetzten
-Tricarballylsäure infolge
-der Einwirkung des
-Enzyms auf Fumonisin B1
-bei pH-Wert 8,0 und 30 °C.
-
-7
-
-–
-15
-
-8
-
-–
-
-Handschuhe getragen werden.
-Die Gesamtmenge an Klinoptilolit sedimentären Ursprungs aus allen Quellen darf
-den Höchstgehalt von 10 000 mg nicht
-überschreiten.
-Alle Futtermittel
-
-In der Gebrauchsanweisung für den
-Zusatzstoff und die Vormischung sind die
-Lagerbedingungen und die Pelletierstabilität anzugeben.
-Empfohlene Höchstdosis: 300 U/kg
-Alleinfuttermittel.
-Die Verwendung des Zusatzstoffs ist in
-Futtermitteln zulässig, die den EUVorschriften über unerwünschte Stoffe in
-der Tierernährung genügen.
-Sicherheitshinweis: Während der Handhabung sind Atemschutz, Schutzbrille und
-Handschuhe zu tragen.
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-* Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
-Dibenzofurane (PCDF), ausgedrückt in toxischen Äquivalenten der Weltgesundheitsorganisation (WHO) unter Anwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). Der Gehalt ist als Höchstgehalt auszudrücken, d.h. bei der Berechnung der Gehalte ist davon auszugehen, dass alle unter der Nachweisgrenze
-liegenden Werte aller gleichartigen Verbindungen der Nachweisgrenze entsprechen.
-
-1.4.2 Funktionsgruppe: g) Bindemittel und i) Trennmittel, nicht in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-E 567
-
-1
-
-g; i
-
-Klinoptilolith vulkanischen
-Ursprungs
-
-Kaninchen
-
-–
-
-20000
-
-Alle Futtermittel
-
-E 598
-
-1
-
-g; i
-
-Synthetische Calciumaluminate
-
-Calcium-Alumosilikathydlkanischen Ursprungs mit einem
-Mindestgehalt von
-85 % Klinoptilolith
-und einem Höchstgehalt von 15 % Feldspat,
-Glimmer und Lehm,
-frei von Fasern und
-Quarz
-Höchstgehalt an Blei:
-80 mg/kg
-Mischungen von
-Calciumaluminaten,
-die zwischen 35 und
-51 % AI2O3 enthalten
-Höchstgehalt an
-Molybdän: 20 mg/kg*
-
-Geflügel, Kaninchen und
-Schweine
-Milchkühe, Mastrinder,
-Kälber, Schaf- und Ziegenlämmer
-
-–
-
-20000
-
-Alle Futtermittel
-
-–
-
-8000
-
-Alle Futtermittel
-
-36
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-
 916.307.1
 
 Futtermittelbuch-Verordnung
 
 1.5
-Funktionsgruppe: j) Säureregulatoren
-1.5.1 Funktionsgruppe: j) Säureregulatoren, in der Neubeurteilung
 Kennnummer
 
+Funktionsgruppe: j) Säureregulatoren
 Kategorie
 
 Funktionsgruppe
@@ -4206,7 +3272,7 @@ mg/kg des Alleinfuttermittels
 
 4
 
-6
+5
 
 7
 
@@ -4214,76 +3280,59 @@ mg/kg des Alleinfuttermittels
 
 9
 
-E 210
+E 296
 
 1
 
 j
 
-Benzoesäure
+–
 
-Mastschweine
+1
 
-5000
+j
 
-10000
-
-E 296
-E 524
 1j514ii
 
 1
-1
-1
 
 j
-j
-j
 
-DL- und L-Apfelsäure
-Natriumhydroxid
 Natrium-Bisulfat
 
-Hunde und Katzen –
-Hunde, Katzen
+Hunde und
 –
-Alle Tierarten
-–
-ausser Katzen
-und Nerze
 Katzen
-Nerze
-
-In der Gebrauchsanweisung ist Folgendes
-anzugeben:
-«Ergänzungsfutermittel, die Benzoesäure
-enthalten, dürfen nicht als al-leiniges
-Futter für Mastschweine ver-trieben
-werden.»
-«Zur Anwendersicherheit: Im Hinblick auf
-die Anwendersicherheit sollten Massnahmen ergriffen wer-den, um die Entstehung
-von einatembarem Staub durch diesen
-Wirkstoff zu minimieren. Sicherheitsdatenblätter (SDB) sind verfügbar.»
+Hunde, Katzen, –
+Zierfische
 –
-
-37
-
-5
-
-Natrium-Bisulfat:
-≥ 95,2 %
+Natrium-Bisulfat: ≥ 95,2 % Alle Tierarten
+ausser Katzen
 CAS-Nr. 7681-38-1
+und Nerze
 NaHSO4,
 Na 19,15 %,
+Katzen
 SO4 80,01 %
-Hergestellt durch
-chemische Synthese
+Nerze
+Hergestellt durch chemische Synthese
 
 –
+
+1j524
+
+DL- und
+L-Apfelsäure
+Natriumhydroxid
+
+35
+
+6
+
 –
 4000
-20000
-10000
+20 000
+10 000
 
 In der Gebrauchsanweisung sind für den
 Zusatzstoff und die Vormischung die
@@ -4293,194 +3342,15 @@ Sicherheitshinweis: Bei der Handhabung
 sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
 Der Gesamtgehalt an Natrium-Bisulfat
 darf den für die einzelnen entsprechenden
+Arten festgelegten zulässigen Höchstgehalt im Alleinfuttermittel nicht übersteigen.
 
 916.307.1
 
 Landwirtschaftliche Produktion
 
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-Arten festgelegten zulässigen Höchstgehalt
-im Alleinfuttermittel nicht übersteigen.
-
-1.5.2 Funktionsgruppe: j) Säureregulatoren, nicht in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-gruppe
-
-Chemische Bezeichnung,
-Beschreibung
-
-1
-
-2
-
-3
-
-4
-
-5
-
-E 350(i)
-
-1
-
-j
-
-E 450a(i)
-
-1
-
-j
-
-E 507
-E 513
-E 525
-E 526
-
-1
-1
-1
-1
-
-j
-j
-j
-j
-
-Natriummalat (Salz der DLoder L-Apfelsäure)
-Dinatriumdihydrogendiphosphat
-Salzsäure
-Schwefelsäure
-Kaliumhydroxid
-Calciumhydroxid
-
 1.6
-Kennnummer
-
-38
-
-Tierart oder
-Tierkategorie
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-
-6
-
-7
-
-8
-
-9
-
-Hunde und Katzen
-
-–
-
-–
-
-–
-
-Hunde und Katzen
-
-–
-
-–
-
-–
-
-Hunde und Katzen
-Hunde und Katzen
-Hunde und Katzen
-Hunde und Katzen
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-–
-–
-–
 
 Funktionsgruppe: k) Silierzusatzstoffe
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Untergruppe Bezeichnung
-
-Verwendung
-
-1
-
-k
-
-Natriumbenzoat
-
-Chemische Substanzen
-
-Silagekonservierung
-
-Sonstige Bestimmungen
-
-916.307.1
-
-Futtermittelbuch-Verordnung
 
 Kennnummer
 
@@ -4544,40 +3414,10 @@ Silagekonservierung
 
 k
 
-Enzyme
-
-Silagekonservierung
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-
 Alpha-amylase EC 3.2.1.1 aus Bacillus amyloliquefaciens
 DSM 9553, SD80
-Alpha-amylase EC 3.2.1.1 aus Aspergillus orizae DS 114 ou
-CBS 585.94
+Alpha-amylase EC 3.2.1.1 aus Aspergillus orizae DS 114
+ou CBS 585.94
 Alpha-amylase EC 3.2.1.1 aus Bacillus subtilis DS 098
 Beta-glucanase EC 3.2.1.6 aus Aspergillus niger MUCL
 39199
@@ -4586,233 +3426,78 @@ Cellulase EC 3.2.1.4 aus Trichoderma longibrachiatum
 ATCC PTA-10001, ATCC 74252, CBS 120604 294
 Xylanase EC 3.2.1.8 aus Trichoderma longibrachiatum
 MUCL 39203, CBS 614.94
-Enterococcus faecium BIO 34
-Enterococcus faecium CCM 6226
-Enterococcus faecium CNCM I-3236/ATCC 19434
-Enterococcus faecium NCIMB 11181
 
 Chemische Substanzen
 Enzyme
 
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
+Enzyme
+
+Silagekonservierung
+
+1
+1
+1
+
+k
+k
+k
+
+Enterococcus faecium CCM 6226
+Enterococcus faecium CNCM I-3236/ATCC 19434
+Enterococcus faecium DSM 22502, NCIMB 11181,
+CCM 6226
+
 Mikroorganismen
 Mikroorganismen
 Mikroorganismen
 
 Silagekonservierung
 Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung EU VO 849/2014
-Silagekonservierung EU VO 849/2014
+Silagekonservierung EU VO 304/2014
 
-1k20748
-1k20749
+1
+1
+1
+1
+1
+1
 
-39
+k
+k
+k
+k
+k
+k
 
 Enterococcus faecium NCIMB 30122
+
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+
+1k20602
+
+36
+
 Enterococcus faecium SF202 DSM 4788 ATCC 53519
 Enterococcus faecium SF301 DSM 4789 ATCC 55593
 Lactobacillus buchneri CCM 1819
 Lactobacillus buchneri KKP. 907
 Lactobacillus casei ATCC 7469
-Lactobacillus paracasei NCIMB 30151
-Lactobacillus plantarum 16627
 
 Sonstige Bestimmungen
 
 Silagekonservierung
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-1k21008
-
-1k21013
-
-1k1009
-1k1010
-1k1011
-1k20601
-1k20602
-1k20710
-1k20711
-1k20713
-
-40
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Untergruppe Bezeichnung
-
-Verwendung
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-
-Lactobacillus plantarum C KKP/788/p
-Lactobacillus plantarum DSM 11520
-Lactobacillus plantarum DSM 12836
-Lactobacillus plantarum DSM 12837
-Lactobacillus plantarum K KKP/593/p
-Lactobacillus plantarum LP287 DSM 5257 ATCC 55058
-Lactobacillus plantarum LP329 DSM 5258 ATCC 55942
-Lactobacillus plantarum MBS-LP-01
-Lactobacillus plantarum NCIMB 30094
-Lactobacillus salivarius CNCM I-3238/ATCC 11741
-Lactococcus lactis SR 3.54 NCIMB 30117
-Pediococcus acidilactici 30005
-Pediococcus acidilactici DSM 16243
-Pediococcus pentosaceus DSM 12834
-Pediococcus pentosaceus DSM 16244
-Pediococcus pentosaceus MBS-PP-01
-Saccharomyces cerevisiae IFO 0203
-Pediococcus pentosaceus DSM 14021
-Pediococcus acidilactici DSM 23688 (33-11 NCIMB 30085)
-Pediococcus acidilactici DSM 23689 (33-06 NCIMB 30086)
-Enterococcus faecium NCIMB 10415
-Enterococcus faecium DSM 22502 (M74 NCIMB 11181)
-Lactobacillus brevis DSM 12835
-Lactobacillus rhamnosus NCIMB 30121
-Lactobacillus plantarum NCIMB 41028
-
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
-
-Sonstige Bestimmungen
-
-EU VO 1489/2015
-
-EU VO 849/2014
-
-EU VO 84/2014
-EU VO 84/2014
-EU VO 84/2014
-EU VO 304/214
-EU VO 304/2014
-EU VO 863/2011
-EU VO 1263/2011
-EU VO 841/2012
 
 916.307.1
 
@@ -4830,6 +3515,177 @@ Untergruppe Bezeichnung
 
 Verwendung
 
+1k20748
+1k20749
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+k
+k
+k
+k
+k
+k
+k
+k
+k
+k
+
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+
+Silagekonservierung EU VO 849/2014
+Silagekonservierung EU VO 849/2014
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung EU VO 1489/2015
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+k
+k
+k
+k
+k
+k
+k
+k
+k
+k
+k
+k
+k
+
+Lactobacillus paracasei NCIMB 30151
+Lactobacillus plantarum 16627
+Lactobacillus plantarum C KKP/788/p
+Lactobacillus plantarum DSM 11520
+Lactobacillus plantarum DSM 12836
+Lactobacillus plantarum DSM 12837
+Lactobacillus plantarum K KKP/593/p
+Lactobacillus plantarum LP287 DSM 5257 ATCC 55058
+Lactobacillus plantarum LP329 DSM 5258 ATCC 55942
+Lactobacillus plantarum NCIMB 30238 und Pediococcus
+pentosaceus NCIMB 30237
+Lactobacillus plantarum NCIMB 30094
+Lactococcus lactis SR 3.54 NCIMB 30117
+Pediococcus acidilactici 30005
+Pediococcus acidilactici DSM 16243
+Pediococcus pentosaceus DSM 12834
+Pediococcus pentosaceus DSM 16244
+Pediococcus pentosaceus MBS-PP-01
+Saccharomyces cerevisiae IFO 0203
+Pediococcus pentosaceus DSM 14021
+Pediococcus acidilactici DSM 23688 (33-11 NCIMB 30085)
+Pediococcus acidilactici DSM 23689 (33-06 NCIMB 30086)
+Enterococcus faecium NCIMB 10415
+Enterococcus faecium DSM 22502 (M74 NCIMB 11181)
+
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+
+1k21008
+
+1k21013
+
+1k1009
+1k1010
+1k1011
+1k20601
+1k20602
+
+37
+
+Sonstige Bestimmungen
+
+EU VO 849/2014
+
+EU VO 84/2014
+EU VO 84/2014
+EU VO 84/2014
+EU VO 304/214
+EU VO 304/2014
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Untergruppe Bezeichnung
+
+Verwendung
+
+Sonstige Bestimmungen
+
+1k20710
+1k20711
+1k20713
 1k20714
 1k20715
 1k20716
@@ -4837,7 +3693,13 @@ Verwendung
 1
 1
 1
+1
+1
+1
 
+k
+k
+k
 k
 k
 k
@@ -4845,10 +3707,23 @@ k
 Mikroorganismen
 Mikroorganismen
 Mikroorganismen
+Mikroorganismen
+Mikroorganismen
+Mikroorganismen
 
-Silagekonservierung EU VO 841/2012
-Silagekonservierung EU VO 838/2012
-Silagekonservierung EU VO 1065/2012
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+Silagekonservierung
+
+EU VO 863/2011
+EU VO 1263/2011
+EU VO 841/2012
+EU VO 841/2012
+EU VO 838/2012
+EU VO 1065/2012
 
 1k20717
 1k20718
@@ -4903,13 +3778,7 @@ EU VO 1065/2012
 1k20732
 1k20733
 1k20734
-1k20735
-1k20736
-1k20737
 
-1
-1
-1
 1
 1
 1
@@ -4933,14 +3802,14 @@ k
 k
 k
 k
-k
-k
-k
 
+Lactobacillus brevis DSM 12835
+Lactobacillus rhamnosus NCIMB 30121
+Lactobacillus plantarum NCIMB 41028
 Lactobacillus plantarum L54 NCIMB 30148
 Lactobacillus brevis DSM 21982
-Lactobacillus plantarum DSM 23377 (AK 5106 DSM
-20174)
+Lactobacillus plantarum DSM 23377
+(AK 5106 DSM 20174)
 Lactobacillus plantarum CNCM I-3235/ATCC 8014
 Lactobacillus plantarum IFA 96 (DSM 19457)
 Lactobacillus plantarum DSM 16565
@@ -4959,9 +3828,6 @@ Lactobacillus plantarum DSM 3676
 Lactobacillus plantarum DSM 3677
 Lactobacillus buchneri DSM 13573
 Lactobacillus buchneri NCIMB 30139
-Lactobacillus casei ATCC PTA 6135 (LC 32909)
-Lactobacillus plantarum NCIMB 30083 (LSI)
-Lactobacillus plantarum NCIMB 30084 (L-256)
 
 Mikroorganismen
 Mikroorganismen
@@ -4974,13 +3840,7 @@ Mikroorganismen
 Mikroorganismen
 Mikroorganismen
 Mikroorganismen
-Mikroorganismen
-Mikroorganismen
-Mikroorganismen
 
-Silagekonservierung
-Silagekonservierung
-Silagekonservierung
 Silagekonservierung
 Silagekonservierung
 Silagekonservierung
@@ -5004,17 +3864,12 @@ EU VO 1119/2012
 EU VO 1119/2012
 EU VO 1119/2012
 EU VO 96/2013
-EU VO 96/2013
-EU VO 308/213
-EU VO 308/2013
 
-41
-
-Sonstige Bestimmungen
+38
 
 916.307.1
 
-Landwirtschaftliche Produktion
+Futtermittelbuch-Verordnung
 
 Kennnummer
 
@@ -5030,6 +3885,9 @@ Verwendung
 
 Sonstige Bestimmungen
 
+1k20735
+1k20736
+1k20737
 1k20738
 1k20739
 1k2074
@@ -5052,7 +3910,6 @@ Sonstige Bestimmungen
 1k2106
 1k2107
 1k2111
-1k2706
 
 1
 1
@@ -5077,6 +3934,8 @@ Sonstige Bestimmungen
 1
 1
 1
+1
+1
 
 k
 k
@@ -5101,7 +3960,12 @@ k
 k
 k
 k
+k
+k
 
+Lactobacillus casei ATCC PTA 6135 (LC 32909)
+Lactobacillus plantarum NCIMB 30083 (LSI)
+Lactobacillus plantarum NCIMB 30084 (L-256)
 Lactobacillus buchneri DSM 22501
 Lactobacillus buchneri NCIMB 40788/CNCM I-4323;
 Lactobacillus buchneri DSM 16774
@@ -5124,7 +3988,6 @@ Pediococcus pentosaceus NCIMB 30171
 Pediococcus pentosaceus NCIMB 12455
 Pediococcus pentosaceus NCIMB 30168
 Propionibacterium acidipropionici CNCM MA 26/4U
-Lactobacillus paracasei DSM 16245
 
 Mikroorganismen
 Mikroorganismen
@@ -5149,6 +4012,8 @@ Mikroorganismen
 Mikroorganismen
 Mikroorganismen
 Mikroorganismen
+Mikroorganismen
+Mikroorganismen
 
 Silagekonservierung
 Silagekonservierung
@@ -5173,7 +4038,12 @@ Silagekonservierung
 Silagekonservierung
 Silagekonservierung
 Silagekonservierung
+Silagekonservierung
+Silagekonservierung
 
+EU VO 96/2013
+EU VO 308/213
+EU VO 308/2013
 EU VO 1113/2013
 EU VO 1113/2013
 EU VO 1263/2011
@@ -5196,7 +4066,284 @@ EU VO 1119/2012
 EU VO 1119/2012
 EU VO 1119/2012
 EU VO 990/2012
-EU VO 1263/2011
+
+39
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Untergruppe Bezeichnung
+
+Verwendung
+
+1k2706
+1k20752
+
+1
+1
+
+k
+k
+
+Lactobacillus paracasei DSM 16245
+lactobacillus diolivorans DSM 32074
+
+Mikroorganismen
+Mikroorganismen
+
+Silagekonservierung EU VO 1263/2011
+Silagekonseriverung EU VO 2017/194
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+1k202
+
+1
+
+k
+
+Kaliumsorbat
+
+C6H7 KO2 ≥ 99 %
+CAS-Nr.: 24634-61-5
+
+Alle
+
+–
+
+300
+
+Die Futtermittelunternehmer müssen für
+die Anwender des Zusatzstoffs und der
+Vormischungen operative Verfahren und
+organisatorische Massnahmen festlegen,
+um Gefahren aufgrund der Verwendung
+des Stoffes zu vermeiden. Können diese
+Risiken durch solche Verfahren und
+Massnahmen nicht ausgeräumt oder auf
+ein Minimum reduziert werden, so ist bei
+der Handhabung des Zusatzstoffs und der
+Vormischungen eine persönliche Schutzausrüstung zu tragen, einschliesslich
+Atemschutz, Schutzbrille und Handschuhen.
+Der Zusatzstoff wird in leicht und mässig
+schwer zu silierendem Material verwendet.
+
+40
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1k236
+
+1
+
+k
+
+Ameisensäure
+
+CH2O2 ≥ 84,5 %
+Flüssig
+CAS-Nr.: 64-18-6
+
+Alle Tierarten
+
+41
+
+7
+
+8
+
+9
+
+10 000
+
+Die Futtermittelunternehmer müssen für
+die Anwender des Zusatzstoffs und der
+Vormischungen operative Verfahren und
+organisatorische Massnahmen festlegen,
+um Gefahren aufgrund der Verwendung
+des Stoffes zu vermeiden. Können diese
+Risiken durch solche Verfahren und
+Massnahmen nicht ausgeräumt oder auf
+ein Minimum reduziert werden, so ist bei
+der Handhabung des Zusatzstoffs und der
+Vormischungen eine persönliche Schutzausrüstung zu tragen, einschliesslich
+Atemschutz, Schutzbrille und Handschuhen.
+Die Mischung verschiedener Quellen von
+Ameisensäure darf die zulässigen Höchstgehalte in Alleinfuttermitteln nicht überschreiten
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+1k237
+
+1
+
+k
+
+Natriumformiat
+
+NaHCO2
+CAS-Nr.: 141-53-7
+Fest:
+Natriumformiat ≥ 98 %
+Flüssig:
+Natriumformiat ≥ 15 %
+Ameisensäure (≤ 75 %)
+Wasser ≤ 25 %
+Charakterisierung des
+Wirkstoffs:
+Formaldehyd ≤ 6,2 mg/kg
+Acetaldehyd ≤ 5 mg/kg
+Butylaldehyd ≤ 25 mg/kg
+Natriumformiat ≥ 15 %
+(in fester Form)
+Ameisensäure (≤ 75 %)
+Hergestellt durch chemische Synthese
+
+Alle
+
+–
+
+10 000
+(Ameisensäureäquivalent)
+
+Die Futtermittelunternehmer müssen für
+die Anwender des Zusatzstoffs und der
+Vormischungen operative Verfahren und
+organisatorische Massnahmen festlegen,
+um Gefahren aufgrund der Verwendung
+des Stoffes zu vermeiden. Können diese
+Risiken durch solche Verfahren und
+Massnahmen nicht ausgeräumt oder auf
+ein Minimum reduziert werden, so ist bei
+der Handhabung des Zusatzstoffs und der
+Vormischungen eine persönliche Schutzausrüstung zu tragen, einschliesslich
+Atemschutz, Schutzbrille und Handschuhen.
+Die Mischung verschiedener Quellen von
+Ameisensäure darf die zulässigen Höchstgehalte in Alleinfuttermitteln nicht überschreiten.
 
 42
 
@@ -5212,9 +4359,11 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
 
-Tierart oder Tierkategorie
+Tierart oder
+Tierkategorie
 
 Mindestgehalt
 
@@ -5222,8 +4371,7 @@ Höchstgehalt
 
 Sonstige Bestimmungen
 
-mg/kg des
-Alleinfuttermittels
+mg/kg des Alleinfuttermittels
 1
 
 2
@@ -5255,69 +4403,18 @@ C3H6O2
 CAS-Nr.: 79-09-4
 
 Wiederkäuer
-
-–
-
-–
-
 Schweine
-
-–
-
-30 000
-
 Geflügel
 
 –
-
-10 000
-
-Wiederkäuer
-
+–
 –
 
 –
-
-Schweine
-
-–
-
 30 000
-
-Geflügel
-
-–
-
 10 000
-
-Die gleichzeitige Verabreichung
-weiterer organischer Säuren in
-den zugelassenen Höchstmengen
-ist kontraindiziert.
-Der Zusatzstoff wird in leicht zu
-silierendem Material verwendet30.
-Bei gleichzeitiger Verwendung
-mit anderen Quellen des Wirkstoffs darf der zugelassene
-Höchstgehalt nicht überschritten
-werden.
-Sicherheitshinweis: Bei der
-Handhabung sind Atemschutz,
-Schutzbrille, Handschuhe und
-Schutzkleidung zu tragen.
-Die gleichzeitige Verabreichung
-weiterer organischer Säuren in
-den zugelassenen Höchstmengen
-ist kontraindiziert.
-Der Zusatzstoff wird in leicht zu
-silierendem Material verwendet31.
-Bei gleichzeitiger Verwendung
 
 1k281
-
-30
-31
-
-43
 
 1
 
@@ -5325,9 +4422,43 @@ k
 
 Natriumpropionat
 
-Natriumpropionat ≥ 98,5 %
+Natriumpropionat ≥ 98,5 % Wiederkäuer
+Schweine
 C3H5O2Na
+Geflügel
 CAS-Nr: 137-40-6
+
+–
+–
+–
+
+–
+30 000
+10 000
+
+Die gleichzeitige Verabreichung weiterer
+organischer Säuren in den zugelassenen
+Höchstmengen ist kontraindiziert.
+Der Zusatzstoff wird in leicht zu silierendem Material verwendet26.
+Bei gleichzeitiger Verwendung mit
+anderen Quellen des Wirkstoffs darf der
+zugelassene Höchstgehalt nicht überschritten werden.
+Sicherheitshinweis: Bei der Handhabung
+sind Atemschutz, Schutzbrille, Handschuhe und Schutzkleidung zu tragen.
+Die gleichzeitige Verabreichung weiterer
+organischer Säuren in den zugelassenen
+Höchstmengen ist kontraindiziert.
+Der Zusatzstoff wird in leicht zu silierendem Material verwendet27.
+Bei gleichzeitiger Verwendung mit
+anderen Quellen des Wirkstoffs darf der
+zugelassene Höchstgehalt nicht überschritten werden.
+Sicherheitshinweis: Bei der Handhabung
+sind Atemschutz, Schutzbrille, Handschuhe und Schutzkleidung zu tragen.
+
+26
+27
+
+43
 
 Leicht zu silierendes Futter: > 3 % lösliche Kohlenhydrate im Frischmaterial (z. B. Maisganzpflanze, Weidelgras, Trespe oder Zuckerrübenschnitzel).
 Leicht zu silierendes Futter: > 3 % lösliche Kohlenhydrate im Frischmaterial (z. B. Maisganzpflanze, Weidelgras, Trespe oder Zuckerrübenschnitzel).
@@ -5344,9 +4475,11 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
 
-Tierart oder Tierkategorie
+Tierart oder
+Tierkategorie
 
 Mindestgehalt
 
@@ -5354,8 +4487,90 @@ Höchstgehalt
 
 Sonstige Bestimmungen
 
-mg/kg des
-Alleinfuttermittels
+mg/kg des Alleinfuttermittels
+1
+
+2
+
+3
+
+4
+
+1k284
+
+1
+
+k
+
+Ammoniumpropionat Zubereitung aus Ammoni- Wiederkäuer
+umpropionat ≥ 19,0 %,
+Schweine
+Propionsäure ≤ 80,0 % und
+Geflügel
+Wasser ≤ 30 %
+Ammoniumpropionat:
+C3H9O2N
+CAS-Nr.: 17496-08-1
+
+28
+
+44
+
+5
+
+6
+
+7
+
+8
+
+9
+
+–
+–
+–
+
+–
+30 000
+10 000
+
+Die gleichzeitige Verabreichung weiterer
+organischer Säuren in den zugelassenen
+Höchstmengen ist kontraindiziert.
+Der Zusatzstoff wird in leicht zu silierendem Material verwendet28.
+Bei gleichzeitiger Verwendung mit
+anderen Quellen des Wirkstoffs darf der
+zugelassene Höchstgehalt nicht überschritten werden.
+Sicherheitshinweis: Bei der Handhabung
+sind Atemschutz, Schutzbrille, Handschuhe und Schutzkleidung zu tragen.
+
+Leicht zu silierendes Futter: > 3 % lösliche Kohlenhydrate im Frischmaterial (z. B. Maisganzpflanze, Weidelgras, Trespe oder Zuckerrübenschnitzel).
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
 1
 
 2
@@ -5368,81 +4583,57 @@ Alleinfuttermittels
 
 6
 
-7
-
-8
-
-1k284
+1k301
 
 1
 
 k
 
-Ammoniumpropionat
+Natriumbenzoat
 
-Zubereitung aus Ammoniumpropionat ≥ 19,0 %, Propionsäure ≤ 80,0 % und
-Wasser ≤ 30 %
-Ammoniumpropionat:
-C3H9O2N
-CAS-Nr.: 17496-08-1
+Natriumbenzoat: ≥ 99,5 %
+C7H5NaO2
+CAS-Nr.: 532-32-1 Hergestellt durch chemische
+Synthese
 
-Wiederkäuer
+Alle
 
-–
+45
 
-–
+7
 
-Schweine
-
-–
-
-30 000
-
-Geflügel
-
-–
-
-10 000
-
-32
-
-44
+8
 
 9
 
-mit anderen Quellen des Wirkstoffs darf der zugelassene
-Höchstgehalt nicht überschritten
-werden.
-Sicherheitshinweis: Bei der
-Handhabung sind Atemschutz,
-Schutzbrille, Handschuhe und
-Schutzkleidung zu tragen.
-Die gleichzeitige Verabreichung
-weiterer organischer Säuren in
-den zugelassenen Höchstmengen
-ist kontraindiziert.
-Der Zusatzstoff wird in leicht zu
-silierendem Material verwendet32.
-Bei gleichzeitiger Verwendung
-mit anderen Quellen des Wirkstoffs darf der zugelassene
-Höchstgehalt nicht überschritten
-werden.
-Sicherheitshinweis: Bei der
-Handhabung sind Atemschutz,
-Schutzbrille, Handschuhe und
-Schutzkleidung zu tragen.
+2400
 
-Leicht zu silierendes Futter: > 3 % lösliche Kohlenhydrate im Frischmaterial (z. B. Maisganzpflanze, Weidelgras, Trespe oder Zuckerrübenschnitzel).
+Die Futtermittelunternehmer müssen für
+die Anwender des Zusatzstoffs und der
+Vormischungen operative Verfahren und
+organisatorische Massnahmen festlegen,
+um Gefahren aufgrund der Verwendung
+des Stoffes zu vermeiden. Können diese
+Risiken durch solche Verfahren und
+Massnahmen nicht ausgeräumt oder auf
+ein Minimum reduziert werden, so ist bei
+der Handhabung des Zusatzstoffs und der
+Vormischungen eine persönliche Schutzausrüstung zu tragen, einschliesslich
+Atemschutz, Schutzbrille und Handschuhen.
+Die Mischung verschiedener Quellen von
+Natriumbenzoat darf die zulässigen
+Höchstgehalte nicht überschreiten.
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 2
-2. Kategorie: Sensorische Futtermittelzusatzstoffe
 2.1
+
+2. Kategorie: Sensorische Futtermittelzusatzstoffe
 Funktionsgruppe: a) Farbstoffe
-2.1.1 Funktionsgruppe: a) Farbstoffe, in der Neubeurteilung
+
 Kennnummer
 
 Kategorie
@@ -5451,7 +4642,8 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
 
 Tierart oder
 Tierkategorie
@@ -5485,7 +4677,7 @@ E 102
 
 2
 
-a (iii)33
+a (iii)29
 
 Tartrazin
 
@@ -5525,28 +4717,42 @@ C16H10N2O7S2Na2
 
 E 124
 E 127
+2a131
 
 2
 2
+2
 
+a (iii)
 a (iii)
 a (iii)
 
 Ponceau 4 R
 Erythrosin
+Patentblau V
 
 C20H11N2O10S3Na3
 C20H6I6O5Na2H2O
+Calcium- oder Natriumverbindung des inneren
+Salzes von
+[4-(α-(4-Diethylaminophenyl)-5-hydroxy-2,4disulfophenyl-methyliden)2,5- cyclohexadien-1yliden] diethylammoni-
 
 Zierfische
-Körnerfressende Ziervögel
+Körnerfressende
+Ziervögel
 Kleinnager
 Zierfische
-Körnerfressende Ziervögel
+Körnerfressende
+Ziervögel
 Kleinnager
 Zierfische
 Zierfische
+Alle nicht
+Lebensmittel
+produzierende
+Tiere
 
+–
 –
 –
 –
@@ -5554,14 +4760,17 @@ Zierfische
 150
 –
 –
+250
 
 –
 –
 –
+Hinweise zur Anwendersicherheit: Atemschutz, Schutzbrille und Handschuhe
+während der Handhabung.
 
-33
+29
 
-45
+46
 
 i) Stoffe, die einem Futtermittel Farbe geben oder die Farbe in einem Futtermittel wiederherstellen;
 ii) Stoffe, die bei Verfütterung an Tiere Lebensmitteln tierischen Ursprungs Farbe geben;
@@ -5569,7 +4778,7 @@ iii) Stoffe, die die Farbe von Zierfischen und -vögeln positiv beeinflussen.
 
 916.307.1
 
-Landwirtschaftliche Produktion
+Futtermittelbuch-Verordnung
 
 Kennnummer
 
@@ -5579,7 +4788,8 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
 
 Tierart oder
 Tierkategorie
@@ -5598,36 +4808,6 @@ mg/kg des Alleinfuttermittels
 3
 
 4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-2a131
-
-2
-
-a (iii)
-
-Patentblau V
-
-Alle nicht
-Lebensmittel
-produzierende
-Tiere
-
-–
-
-250
-
-Hinweise zur Anwendersicherheit:
-Atemschutz, Schutzbrille und Handschuhe während der Handhabung.
 
 E 132
 E 141
@@ -5638,83 +4818,51 @@ a (iii)
 a (iii)
 
 Indigotin
-ChlorophyllKupfer-Komplex
+Chlorophyll-KupferKomplex
 
-Calcium- oder Natriumverbindung des inneren Salzes von
-[4-(α-(4-Diethylamino-phenyl)5-hydroxy-2,4-disulfophenylmethyli-den)2,5- cyclohexadien1-yliden] diethylammoniumhydroxid und sonstigen
-Farbstoffen sowie Natriumchlorid und/oder Natriumsulfat
-und/oder Calciumsulfat als den
-wichtigsten farblosen Bestandteilen.
-Das Kaliumsalz ist ebenfalls
-zulässig.
-Zusammensetzung des
-Zusatzstoffs Reinheitskriterien:
-mindestens 90 % der Gesamtfarbstoffe, berechnet als Natrium-, Calcium- oder Kaliumsalze.
-Leukobase: Nicht mehr als
-1,0 %.
-C16H8N2O8S2Na2
-–
-
-Zierfische
-Zierfische
-Körnerfressende Ziervögel
-Kleinnager
-
-–
-–
-–
-
-–
-–
-150
-
-–
-–
-–
-
-–
-
-150
-
-–
-
-46
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung, Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-1
+E 160a
+E 160b
 
 2
+2
 
-3
+a (iii)
+a (iii)
 
-4
+Beta-Karotin
+Bixin
+
+47
 
 5
 
 6
+
+umhydroxid und sonstigen
+Farbstoffen sowie Natriumchlorid und/oder
+Natriumsulfat und/oder
+Calciumsulfat als den
+wichtigsten farblosen
+Bestandteilen.
+Das Kaliumsalz ist ebenfalls zulässig.
+Zusammensetzung des
+Zusatzstoffs Reinheitskriterien: mindestens 90 %
+der Gesamtfarbstoffe,
+berechnet als Natrium-,
+Calcium- oder Kaliumsalze.
+Leukobase: Nicht mehr
+als 1,0 %.
+C16H8N2O8S2Na2
+Zierfische
+–
+Zierfische
+Körnerfressende
+Ziervögel
+Kleinnager
+C40H56
+Kanarienvögel
+C25H30O4
+Zierfische
 
 7
 
@@ -5722,121 +4870,29 @@ mg/kg des Alleinfuttermittels
 
 9
 
-E 142
-
-2
-
-a(iii)
-
-Brillantsäuregrün
-BS (Lisamingrün)
-
-Natriumsalz der
-4,4’-Bis (Dymethylamino)
-Diphenylmethylen-2-Naphtol3,6-Disulfonsäure
-
-Alle ausser
-Hunden,
-Katzen und
-Zierfische
-
-–
-
-–
-
-Nur in Futtermitteln zugelassen aufgrund der Verarbeitung von
-I) Lebensmittelabfällen
-II) denaturiertem Getreide oder
-Tapiokamehl
-III) sonstigem Ausgangsmaterial, das
-mit diesen Stoffen denaturiert oder
-zum Zweck einer innerbetrieblichen notwendigen Identitätssicherung bei der technischen Fertigung gefärbt worden ist
-
-E 142
-
-2
-
-a (iii)
-a (iii)
-a (iii)
-a
-a
-
-Hunde, Katzen
-und Zierfische
-Kanarienvögel
-Zierfische
-Geflügel
-Geflügel
-
-–
-
-2
-2
-2
-2
-
-Natriumsalz der 4,4’-Bis (Dymethylamino) Diphenylm
-C40H56
-C25H30O4
-C40H56O3
-C32H44O2
-
-–
-
-E 160a
-E 160b
-E 160c
-E 160f
-
-–
 –
 –
 –
 
 –
 –
-8034
-8035
+150
 
 –
 –
 –
-–
-
-E 161b
-
-2
-
-a
-
-Brillantsäuregrün
-BS (Lisamingrün)
-Beta-Karotin
-Bixin
-Capsanthin
-Beta-Apo-8’CarotinsäureEthylester
-Lutein
-
-C40H56O2
-
-Geflügel
 
 –
-
-8036
-
+–
 –
 
-34
-35
-36
+150
+–
+–
 
-47
-
-Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
-Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
-Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
+–
+–
+–
 
 916.307.1
 
@@ -5850,7 +4906,8 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
 
 Tierart oder
 Tierkategorie
@@ -5874,71 +4931,101 @@ mg/kg des Alleinfuttermittels
 
 6
 
+7
+
 8
 
 9
 
-2a161g
+E 160c
 
 2
 
 a
 
+Capsanthin
+
+C40H56O3
+
+–
+
+8030
+
+–
+
+E 160f
+
+2
+
+a
+
+C32H44O2
+
+–
+
+8031
+
+–
+
+E 161b
+2a161g
+
+2
+2
+
+a
+a
+
+Beta-Apo-8’CarotinsäureEthylester
+Lutein
 Canthaxanthin
 
-C40H52O2
-Triphenylphosphinoxid (TPPO)
-≤ 100 mg/kg
-Dichlormethan ≤ 600 mg/kg
-CAS-Nummer: 514-78-3,
-Fester Form, durch chemische
-Synthese gewonnen.
-Reinheit: Assay: mindestens
-96 % Carotinoide ausser Canthaxanthin: höchstens 5 % der
-Farbstoffe insgesamt.
+Geflügel ausser
+Truthühner
+Geflügel
 
-Masthühner
+Geflügel
 –
-und Mastgeflügelarten von
-geringerer
-wirtschaftlicher
-Bedeutung
+Masthühner und –
+Mastgeflügelarten von geringerer wirtschaftlicher Bedeutung
 
+8032
 25
 
-Canthaxanthin darf in Verkehr gebracht und als Zusatzstoff in Form einer
-Zubereitung verwendet werden.
+–
+Canthaxanthin darf in Verkehr gebracht
+und als Zusatzstoff in Form einer Zubereitung verwendet werden.
 Die Mischung von Canthaxanthin mit
-anderen Carotinoiden und Xanthophyllen sollte 80 mg/kg im Alleinfuttermittel nicht übersteigen.
-Sicherheitshinweis: Atemschutz,
-Schutzbrille und Handschuhe
-während der Handhabung.
+anderen Carotinoiden und Xanthophyllen
+sollte 80 mg/kg im Alleinfuttermittel nicht
+übersteigen.
+Sicherheitshinweis: Atemschutz, Schutzbrille und Handschuhe während der
+Handhabung.
 Höchstwerte in Lebensmitteln einhalten.
 
-Legegeflügel
-und Junggeflügel für
-Legezwecke
-
-–
-
-8
-
-Zierfische und
--vögel, ausser
-Hennen für die
-Aufzucht von
-Ziervögeln.
-
-–
-
-100
+30
+31
+32
 
 48
 
-7
+C40H56O2
+C40H52O2
+Triphenylphosphinoxid
+(TPPO) ≤ 100 mg/kg
+Dichlormethan
+≤ 600 mg/kg
+CAS-Nummer: 514-78-3,
+Fester Form, durch
+chemische Synthese
+gewonnen.
+Reinheit: Assay: mindestens 96 % Carotinoide
+ausser Canthaxanthin:
+höchstens 5 % der Farbstoffe insgesamt.
 
-Canthaxanthin darf in Verkehr gebracht und als Zusatzstoff in Form einer
-Zubereitung verwendet werden.
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161c , E 161g, E 161h, E 161i).
 
 916.307.1
 
@@ -5952,7 +5039,8 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
 
 Tierart oder
 Tierkategorie
@@ -5968,11 +5056,25 @@ mg/kg des Alleinfuttermittels
 
 2
 
+E 161i
+
+33
+
+49
+
+2
+
 3
+
+a
 
 4
 
+Citranaxanthin
+
 5
+
+C33H44O
 
 6
 
@@ -5980,97 +5082,50 @@ mg/kg des Alleinfuttermittels
 
 8
 
+Legegeflügel
+und Junggeflügel für Legezwecke
+
+–
+
+8
+
 9
 
+Zierfische und
+-vögel, ausser
+Hennen für die
+Aufzucht von
+Ziervögeln
 Hennen für die
 Aufzucht von
 Ziervögeln
 
 –
 
+100
+
+Canthaxanthin darf in Verkehr gebracht
+und als Zusatzstoff in Form einer Zubereitung verwendet werden.
+
+–
+
 8
 
-Die Mischung von Canthaxanthin mit
-anderen Carotinoiden und Xanthophyllen sollte 100 mg/ kg im Alleinfuttermittel nicht übersteigen.
-Sicherheitshinweis: Atemschutz,
-Schutzbrille und Handschuhe
-während der Handhabung.
-–
-Astaxanthin darf in Verkehr gebracht
-und als Zusatzstoff in Form einer
-Zubereitung verwendet werden.
-In der Gebrauchsanweisung für den
-Zusatzstoff und die Vormischungen
-sind die Stabilitäts- und die Lagerbedingungen anzugeben.
-Die Mischung von Astaxanthin und
-anderen Carotenoiden und Xanthophyllen darf 100 mg/kg Alleinfuttermittel nicht überschreiten (Feuchtigkeitsgehalt von 12 %).
-Sicherheitshinweis: Bei der Handhabung sind Atemschutz, Schutzbrille
-und Handschuhe zu tragen.
-Der Höchstgehalt wird ausgedrückt
-als Summe aus: Astaxanthin, Adoni-
-
-E 161i
-2a161j
-
-2
-2
-
-a
-a
-
-Citranaxanthin
-Astaxanthin
-
-C33H44O
-C40H52O4
-Triphenylphosphinoxid (TPPO)
-≤ 100 mg/kg Dichlormethan
-≤ 600 mg/kg
-CAS-Nr.: 7542-45-2 Astaxanthin, in fester Form, durch
-chemische Synthese gewonnen
-Reinheitskriterien:
-– Assay (ausgedrückt als
-Astaxanthin): mindestens
-96 % der Gesamtfarbstoffe.
-– andere Carotinoide als
-Astaxanthin: höchstens 5 %
-der Gesamtfarbstoffe
-
 Legehennen
-Fisch
-Krebstiere
-Zierfische
-
-–
-–
-
-8037
-100
-100
-100
-
-2a(ii)167
-
-2
-
-a(ii)
-
-Panaferd
-
-Wirkstoff:
-
-Lachse,
-Forellen
 
 –
 
-100
+8033
 
-37
+Die Mischung von Canthaxanthin mit
+anderen Carotinoiden und Xanthophyllen
+sollte 100 mg/ kg im Alleinfuttermittel
+nicht übersteigen.
+Sicherheitshinweis: Atemschutz, Schutzbrille und Handschuhe während der
+Handhabung.
+–
 
-49
-
-Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
 
 916.307.1
 
@@ -6084,7 +5139,8 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
 
 Tierart oder
 Tierkategorie
@@ -6104,35 +5160,51 @@ mg/kg des Alleinfuttermittels
 
 4
 
-5
+2a161j
 
-An roten Carotinoiden reiches
-Paracoccus
-carotinifaciens
+2
 
-Astaxanthin (C40H52O4,
-CAS: 472-61-7)
-Adonirubin (C40H52O3,
-3-Hydroxy-beta,beta-carotene4,4'-dione, CAS: 511-23801)
-Canthaxanthin (C40H52O2,
-CAS: 514-78-3)
-Zusammensetzung des
-Zusatzstoffs:
-Zubereitung von getrocknetem,
-sterilisiertem Paracoccus
-carotinifaciens (NITE SD
-00017) mit
-20–23 g/kg Astaxanthin,
-7–15 g/kg Adonirubin,
-1–5 g/kg Canthaxanthin.
-Analysemethode:
-NormalphasenHochleistungsflüssigkeitschromatografie (HPLC) verbunden
-mit UV/Vis-Detektion zur
-Bestimmung von Astaxanthin,
-Adonirubin und Canthaxanthin
-in Futtermitteln und Fischgewebe
+a
+
+Astaxanthin
+
+E 161h
+2
+2a(ii)167 2
+
+34
 
 50
+
+a
+a(ii)
+
+5
+
+C40H52O4
+Triphenylphosphinoxid
+(TPPO) ≤ 100 mg/kg
+Dichlormethan
+≤ 600 mg/kg
+CAS-Nr.: 7542-45-2
+Astaxanthin, in fester
+Form, durch chemische
+Synthese gewonnen
+Reinheitskriterien:
+– Assay (ausgedrückt
+als Astaxanthin): mindestens 96 % der Gesamtfarbstoffe.
+– andere Carotinoide als
+Astaxanthin: höchstens 5 % der Gesamtfarbstoffe
+Zeaxanthin
+C40H56O2
+Panaferd
+Wirkstoff:
+An roten Carotinoiden Astaxanthin (C40H52O4,
+reiches Paracoccus
+CAS: 472-61-7)
+carotinifaciens
+Adonirubin (C40H52O3,
+3-Hydroxy-beta,
 
 6
 
@@ -6142,16 +5214,47 @@ in Futtermitteln und Fischgewebe
 
 9
 
-rubin und Canthaxanthin.
+Fisch
+Krebstiere
+Zierfische
+
+–
+
+100
+100
+100
+
+Astaxanthin darf in Verkehr gebracht und
+als Zusatzstoff in Form einer Zubereitung
+verwendet werden.
+In der Gebrauchsanweisung für den
+Zusatzstoff und die Vormischungen sind
+die Stabilitäts- und die Lagerbedingungen
+anzugeben.
+Die Mischung von Astaxanthin und
+anderen Carotenoiden und Xanthophyllen
+darf 100 mg/kg Alleinfuttermittel nicht
+überschreiten (Feuchtigkeitsgehalt von
+12 %).
+Sicherheitshinweis: Bei der Handhabung
+sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
+
+Geflügel
+–
+Lachse, Forellen –
+
+8034
+100
+
+–
+Der Höchstgehalt wird ausgedrückt als
+Summe aus: Astaxanthin, Adonirubin und
+Canthaxanthin.
 Verabreichung an Tiere unter sechs
 Monaten oder leichter als 50 g nicht
 zulässig.
-Die Mischung des Zusatzstoffs mit
-Astaxanthin oder Canthaxanthin ist
-zulässig, sofern die Gesamtkonzentration der Summe aus Astaxanthin,
-Adonirubin und Cantaxanthin aus
-anderen Quellen 100 mg/kg im
-Alleinfuttermittel nicht übersteigt.
+
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
 
 916.307.1
 
@@ -6165,7 +5268,79 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-Chemische Bezeichnung, Beschreibung
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+mg/kg des Alleinfuttermittels
+1
+
+51
+
+2
+
+3
+
+4
+
+5
+
+beta-carotene-4,4'-dione,
+CAS: 511-23801)
+Canthaxanthin
+(C40H52O2,
+CAS: 514-78-3)
+Zusammensetzung des
+Zusatzstoffs:
+Zubereitung von getrocknetem, sterilisiertem
+Paracoccus carotinifaciens (NITE SD 00017)
+mit
+20–23 g/kg Astaxanthin,
+7–15 g/kg Adonirubin,
+1–5 g/kg Canthaxanthin.
+Analysemethode:
+NormalphasenHochleistungsflüssigkeitschromatografie
+(HPLC) verbunden mit
+UV/Vis-Detektion zur
+Bestimmung von Astaxanthin, Adonirubin und
+Canthaxanthin in Futtermitteln und Fischgewebe
+
+6
+
+7
+
+8
+
+9
+
+Die Mischung des Zusatzstoffs mit Astaxanthin oder Canthaxanthin ist zulässig,
+sofern die Gesamtkonzentration der
+Summe aus Astaxanthin, Adonirubin und
+Canthaxanthin aus anderen Quellen 100
+mg/kg im Alleinfuttermittel nicht übersteigt.
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
 
 Tierart oder
 Tierkategorie
@@ -6223,156 +5398,27 @@ Alle Stoffe, die zur Färbung von
 Lebensmitteln zugelassen sind,
 ausser Patentblau V, Brillantsäuregrün und Canthaxanthin
 
-Nur in Futtermitteln zugelassen
-aufgrund der Verarbeitung von:
-I) Lebensmittelabfällen;
-II) sonstigem Ausgangsmaterial, das
-mit diesen Stoffen denaturiert oder
-zum Zweck einer innerbetrieblichen notwendigen Identitätssicherung bei der technischen Fertigung gefärbt worden ist
-–
-–
-
 Hunde und
 Katzen
 
-2.1.2 Funktionsgruppe: a) Farbstoffe, nicht in der Neubeurteilung
-Kennnummer
+52
 
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-1
-
-2
-
-3
-
-E 153
-E 160e
-
-2
-2
-
-a (iii)
-a
-
-38
-
-51
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Mindestgehalt Höchstgehalt
-
-Sonstige Bestimmungen
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-Kohlenschwarz
-Beta-Apo-8’-Carotinal
-
-C
-C30H40O
-
-Zierfische
-Geflügel
-
+Nur in Futtermitteln zugelassen aufgrund
+der Verarbeitung von:
+I) Lebensmittelabfällen;
+II) sonstigem Ausgangsmaterial, das mit
+diesen Stoffen denaturiert oder zum
+Zweck einer innerbetrieblichen notwendigen Identitätssicherung bei der
+technischen Fertigung gefärbt worden
+ist
 –
 –
-
-–
-8038
-
-–
-–
-
-mg/kg des Alleinfuttermittels
-
-Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
 
 916.307.1
 
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-1
-
-2
-
-3
-
-4
-
-E 161c
-E 161h
-
-2
-2
-
-a
-a
-
-Kryptoxanthin
-Zeaxanthin
+Futtermittelbuch-Verordnung
 
 2.2
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Mindestgehalt Höchstgehalt
-
-5
-
-6
-
-7
-
-8
-
-9
-
-C40H56O
-C40H56O2
-
-Geflügel
-Geflügel
-
-–
-–
-
-8039
-8040
-
-–
-–
 
 Funktionsgruppe: b) Aromastoffe
 
@@ -6380,6 +5426,17 @@ Kennnummer
 
 Kategorie
 
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder Tierkategorie
+
+Höchstalter
+
 1
 
 2
@@ -6396,10 +5453,12 @@ Kategorie
 
 8
 
-E 954(iii)
-2b959
+9
 
-2
+10
+
+E 954(iii) 2
+2b959
 2
 
 b
@@ -6412,12 +5471,23 @@ C7H4NNaO3S
 Zusammensetzung des
 Zusatzstoffs: Neohesperidin-Dihydrochalkon. C28H36O15
 Ethanol ≤ 5000 mg/kg
+Charakterisierung des
+Wirkstoffs Neohesperidin-Dihydrochalkon
+C28H36O15
+CAS-Nr.: 20702-77-6
+NeohesperidinDihydrochalkon, in
+fester Form, durch
+chemische Synthese
+gewonnen
+Reinheit: mind. 96 %
+(Trockenmasse)
 
 Ferkel
 Ferkel und Mastschweine
 Kälber
 Schafe
 Fische
+Hunde
 
 4 Monate
 –
@@ -6431,7 +5501,9 @@ Fische
 –
 –
 –
+–
 
+–
 –
 –
 –
@@ -6439,27 +5511,19 @@ Fische
 35
 35
 30
+35
 
-39
-40
+–
+In der Gebrauchsanweisung für den
+Zusatzstoff und die
+Vormischung sind
+die Lagerbedingungen anzugeben.
+Sicherheitshinweis:
+Atemschutz,
+Schutzbrille und
+Handschuhe während der Handhabung.
 
-52
-
-Sonstige Bestimmungen
-
-mg/kg des Alleinfuttermittels
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
+53
 
 Mindestgehalt
 
@@ -6468,20 +5532,10 @@ Höchstgehalt
 Sonstige Bestimmungen
 
 mg/kg des Alleinfuttermittels
-9
-
-Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
-Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
-
-–
-In der Gebrauchsanweisung für den
-Zusatzstoff und die
-Vormischung sind
-die Lagerbedingungen anzugeben.
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 Kennnummer
 
@@ -6491,40 +5545,10 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-1
-
-2
-
-3
-
-4
-
-E 959
-
-2
-
-b
-
-–
-
-1j514ii
-
-41
-42
-
-53
-
-2
-
-b
-
-NeohesperidinDihydrochalcon
-
 Chemische Bezeichnung,
 Beschreibung
 
-Tierart oder
-Tierkategorie
+Tierart oder Tierkategorie
 
 Höchstalter
 
@@ -6536,6 +5560,14 @@ Sonstige Bestimmungen
 
 mg/kg des Alleinfuttermittels
 
+1
+
+2
+
+3
+
+4
+
 5
 
 6
@@ -6544,29 +5576,19 @@ mg/kg des Alleinfuttermittels
 
 8
 
-Charakterisierung des
-Wirkstoffs Neohesperidin-Dihydrochalkon
+9
+
+10
+
+E 959
+
+2
+
+b
+
+NeohesperidinDihydrochalcon
+
 C28H36O15
-CAS-Nr.: 20702-77-6
-NeohesperidinDihydrochalkon, in
-fester Form, durch
-chemische Synthese
-gewonnen
-Reinheit: mind. 96 %
-(Trockenmasse)
-C28H36O15
-
-Hunde
-
-–
-
-–
-
-35
-
-Sicherheitshinweis:
-Atemschutz, Schutzbrille und Handschuhe während
-der Handhabung.
 
 Ferkel
 Hunde
@@ -6598,33 +5620,61 @@ Alle
 –
 –
 
-Heimtiere und
-sonstige nicht zur
-Nahrungsmitteler-
-
-–
-
 4000
 
 In der Gebrauchsanweisung sind für
 den Zusatzstoff und
+die Vormischung
+die Lagertemperatur, die Haltbarkeit
+und die Pelletierstabilität anzugeben.
+Sicherheitshinweis:
+Bei der Handhabung
+sind Atemschutz,
+Schutzbrille und
+Handschuhe zu
+tragen.
+
+–
+
+1j514ii
+
+35
+36
+
+54
+
+2
+
+b
 
 Alle natürlichen Produkte und synthetischen
 Produkte die ähnlich sind mit Ausnahme der
 Produkte, die in den Verordnungen (EU)
-Nr. 230/201341 und 796/201342 gelistet sind.
+Nr. 230/201335 und 796/201336 gelistet sind.
 Natrium-Bisulfat
 
-9
+Heimtiere und
+–
+sonstige nicht zur
+Nahrungsmittelerzeugung genutzten
+Tiere, ausgenommen Katzen und
+Nerze
+Katzen
+–
+Nerze
+–
+
+20 000
+10 000
 
 Durchführungsverordnung (EU) Nr. 230/2013 der Kommission vom 14. März 2013 über die Marktrücknahme bestimmter in die Funktionsgruppe «Aroma- und
-appetitanregende Stoffe» einzuordnender Futtermittelzusatzstoffe, Fassung des ABl. L 80 vom 21.3.2013, S. 1
+appetitanregende Stoffe» einzuordnender Futtermittelzusatzstoffe, Fassung des ABl. L 80 vom 21.3.2013, S. 1.
 Durchführungsverordnung (EU) Nr. 796/2013 der Kommission vom 21. August 2013 zur Verweigerung der Zulassung von 3-Acetyl-2,5-Dimethylthiophen als
-Futtermittelzusatzstoff, Fassung des ABl. L 224 vom 22.8.2013, S. 4
+Futtermittelzusatzstoff, Fassung des ABl. L 224 vom 22.8.2013, S. 4.
 
 916.307.1
 
-Landwirtschaftliche Produktion
+Futtermittelbuch-Verordnung
 
 Kennnummer
 
@@ -6642,30 +5692,18 @@ Futtermittelzusatzstoff
 
 4
 
-54
-
 Chemische Bezeichnung,
 Beschreibung
-5
 
-Tierart oder
-Tierkategorie
+Tierart oder Tierkategorie
 
 Höchstalter
+
+5
 
 6
 
 7
-
-Katzen
-Nerze
-
-–
-–
-
-zeugung genutzten
-Tiere, ausgenommen Katzen und
-Nerze
 
 Mindestgehalt
 
@@ -6678,15 +5716,8 @@ mg/kg des Alleinfuttermittels
 
 9
 
-die Vormischung
-die Lagertemperatur, die Haltbarkeit
-und die Pelletierstabilität anzugeben.
-Sicherheitshinweis:
-Bei der Handhabung
-sind Atemschutz,
-Schutzbrille und
-Handschuhe zu
-tragen.
+10
+
 Der Gesamtgehalt
 an Natrium-Bisulfat
 darf den für die
@@ -6694,29 +5725,24 @@ einzelnen entsprechenden Arten
 festgelegten zulässigen Höchstgehalt im
 Alleinfuttermittel
 nicht übersteigen.
-20000
-10000
+
+55
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 3
 3.1
+Kennnummer
 
 3. Kategorie: Ernährungsphysiologische Futtermittelzusatzstoffe
 Funktionsgruppe: a) Vitamine, Provitamine und chemisch definierte Stoffe mit ähnlicher Wirkung
-
-Kennnummer
-
 Kategorie
 
 Funktionsgruppe
 
 Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
 
 1
 
@@ -6726,17 +5752,41 @@ Beschreibung
 
 4
 
-5
-
 3a672a
 
 3
 
 a
 
-«Retinylace- Retinylacetat Triphenylphotat» oder
-sphinoxid (TPPO) ≤ 100
-«Vitamin A» mg/kg
+«Retinylacetat»
+oder «Vitamin A»
+
+56
+
+Chemische Bezeichnung, Beschreibung
+
+Tierart oder Tierkategorie
+
+Höchstalter
+Höchstgehalt pro kg
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
+12 %
+Feuchtigkeitsgehalt
+
+Sonstige Bestimmungen
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Retinylacetat Triphenylphosphinoxid (TPPO) ≤ 100 mg/kg
 Charakterisierung des Wirkstoffs Retinylacetat
 C22H32O2
 CAS-Nr.: 127-47-9
@@ -6748,30 +5798,6 @@ Reinheitskriterien: min. 95 %
 Analysemethoden:
 Zur Bestimmung von Vitamin A im Futtermittelzusatzstoff: Dünnschichtchromatografie und UV-Detektion
 (TLC-UV) (Europäisches
-Arzneibuch (Ph. Eur.)
-
-55
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
-Höchstgehalt pro kg
-Alleinfuttermittel mit
-12 %
-Feuchtigkeitsgehalt
-
-Sonstige Bestimmungen
-
-6
-
-7
-
-8
 
 Ferkel (Saugferkel
 und abgesetzte
@@ -6779,17 +5805,18 @@ Ferkel)
 Mastschweine
 Sauen
 Sonstige Schweine
-Hühner und Geflügelarten von
-geringerer wirtschaftlicher Bedeutung
+Hühner und Geflügelarten
+von geringerer
+wirtschaftlicher
+Bedeutung
 Truthühner
 
 16 000
 
 Der Zusatzstoff wird Futtermitteln durch
 eine Vormischung beigegeben.
-Retinylacetat darf in Verkehr gebracht und
-als Zusatzstoff in Form einer Zubereitung
-verwendet werden.
+Retinylacetat darf in Verkehr gebracht
+und als Zusatzstoff in Form einer Zubereitung verwendet werden.
 Für den auf dem Etikett angegebenen
 Gehalt ist die folgende Äquivalenz zu
 verwenden: 1 IE = 0,344 μg Retinylacetat.
@@ -6800,8 +5827,10 @@ In der Gebrauchsanweisung für den
 Zusatzstoff und die Vormischungen sind
 die Lager- und die Stabilitätsbedingungen
 anzugeben.
-Sicherheitshinweis: Bei der Handhabung
-sind Atemschutz, Schutzbrille und Han-
+
+Sonstige Geflügel
+Milchkühe und
+Zuchtkühe
 
 ≤ 14 Tg.
 
@@ -6819,18 +5848,105 @@ sind Atemschutz, Schutzbrille und Han-
 20 000
 
 > 28 Tg.
-Sonstige Geflügel
-Milchkühe und
-Zuchtkühe
-Aufzuchtkälber
 
 10 000
 10 000
 9 000
 
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+1
+
+2
+
+3
+
+4
+
+Chemische Bezeichnung, Beschreibung
+
+5
+
+Arzneibuch (Ph. Eur.)
+6. Ausgabe, Monografie
+0217)37. Bestimmung von
+Vitamin A in Vormischungen
+und Futtermitteln: Hochleistungsflüssigkeitschromatografie (RP-HPLC) mit UV- oder
+Fluoreszenzdetektion – Anhang 9 der vorliegenden
+Verordnung.
+
+Tierart oder Tierkategorie
+
+Höchstalter
+Höchstgehalt pro kg
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
+12 %
+Feuchtigkeitsgehalt
+
+Sonstige Bestimmungen
+
+6
+
+7
+
+8
+
+9
+
+Aufzuchtkälber
+Sonstige Kälber
+und Kühe
+Lämmer und Kitze
+für die Aufzucht
+
 4 Mt.
 
 16 000
+25 000
+
+Sicherheitshinweis: Bei der Handhabung
+sind Atemschutz, Schutzbrille und
+Handschuhe zu tragen.
+
+≤ 2 Mt.
+
+16 000
+
+> 2 Mt.
+
+25 000
+
+Mastrinder, -schafe
+und -ziegen
+Sonstige Rinder,
+Schafe und Ziegen
+Säugetiere
+
+Sonstige Tierarten
+
+37
+
+57
+
+10 000
+–
+Nur
+Milchaustauschfuttermittel:
+25 000
+–
+
+Die Ph. Eur. kann in Deutsch und Französisch unter www.bundespublikationen.admin.ch oder beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden.
 
 916.307.1
 
@@ -6852,90 +5968,117 @@ Futtermittelzusatzstoff
 
 4
 
-3a672b
-
-43
-
-56
-
 «Retinylpalmitat»
 oder «Vitamin A»
 
-Chemische Bezeichnung,
-Beschreibung
+3a672b
 
-5
+38
 
-6. Ausgabe, Monografie
-0217)43. Bestimmung von
-Vitamin A in Vormischungen
-und Futtermitteln: Hochleistungsflüssigkeitschromatografie (RP-HPLC) mit UV- oder
-Fluoreszenzdetektion – Anhang 9 der vorliegenden
-Verordnung.
+58
 
-Retinylpalmitat Triphenylphosphinoxid (TPPO) ≤ 100
-mg/kg des Zusatzstoffs Charakterisierung des Wirkstoffs
+Chemische Bezeichnung, Beschreibung
 
-Tierart oder
-Tierkategorie
+Tierart oder Tierkategorie
 
 Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
 Höchstgehalt pro kg
-Alleinfuttermittel mit
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
 12 %
 Feuchtigkeitsgehalt
+
+Sonstige Bestimmungen
+
+5
 
 6
 
 7
 
-Sonstige Kälber und
-Kühe
-Lämmer und Kitze ≤ 2 Mt.
-für die Aufzucht
-> 2 Mt.
+8
 
-25 000
+9
 
-Mastrinder, -schafe
-und -ziegen
-Sonstige Rinder,
-Schafe und Ziegen
-Säugetiere
+Retinylpalmitat Triphenylphosphinoxid (TPPO) ≤ 100
+mg/kg des Zusatzstoffs Charakterisierung des Wirkstoffs
+Retinylpalmitat C36H60O2
+CAS-Nr.: 79-81-2 Retinylpalmitat, in fester und flüssiger
+Form, durch chemische
+Synthese gewonnen: min.
+90 % oder 1,64 mIE/g.
+Analysemethoden:
+Zur Bestimmung von Vitamin
+A im Futtermittelzusatzstoff:
+Dünnschichtchromatografie
+und UV-Detektion (TLC-UV)
+(Europäisches Arzneibuch (Ph.
+Eur) 6. Ausgabe, Monografie
+0217)38. Bestimmung von
+Vitamin A in Vormischungen
+und Futtermitteln: Hochleistungsflüssigkeitschromatografie (RP-HPLC) mit UV- oder
+Fluoreszenzdetektion.
 
-10 000
-
-Sonstige Tierarten
 Ferkel (Saugferkel
 und abgesetzte
 Ferkel)
 Mastschweine
-
-Sonstige Bestimmungen
-
-8
-
-dschuhe zu tragen.
+Sauen
+Sonstige Schweine
+Hühner und Geflügelarten von
+geringerer wirtschaftlicher Bedeutung
+Truthühner
 
 16 000
-25 000
-
-–
-Nur
-Milchaustauschfuttermittel:
-25 000
-–
-16 000
-6 500
 
 Der Zusatzstoff wird Futtermitteln durch
 eine Vormischung beigegeben.
 Retinylpalmitat darf in Verkehr gebracht
-und als Zusatzstoff in Form einer Zuberei-
+und als Zusatzstoff in Form einer Zubereitung verwendet werden.
+Für den auf dem Etikett angegebenen
+Gehalt ist die folgende Äquivalenz zu
+verwenden: 1 IE = 0,5458 μg Retinylpalmitat.
+Die Mischung aus Retinylacetat, Retinylpalmitat oder Retinylpropionat darf den
+Höchstgehalt für die relevanten Tierarten
+und Kategorien von Tieren nicht überschreiten.
+In der Gebrauchsanweisung für den
+Zusatzstoff und die Vormischungen sind
+die Lager- und die Stabilitätsbedingungen
+anzugeben.
+Sicherheitshinweis: Bei der Handhabung
+sind Atemschutz, Schutzbrille und
+Handschuhe zu tragen.
+
+Sonstiges Geflügel
+Milchkühe und
+Zuchtkühe
+Aufzuchtkälber
+Andere Kälber und
+Kühe
+
+≤ 14 Tg.
+
+6 500
+12 000
+–
+20 000
+
+> 14 Tg.
+
+10 000
+
+≤ 28 Tg.
+> 28 Tg.
+
+20 000
+10 000
+10 000
+9 000
+
+4 Mt.
+
+16 000
+25 000
 
 Die Ph. Eur. kann in Deutsch und Französisch unter www.bundespublikationen.admin.ch oder beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden.
 
@@ -6959,67 +6102,178 @@ Futtermittelzusatzstoff
 
 4
 
-Chemische Bezeichnung,
-Beschreibung
+Chemische Bezeichnung, Beschreibung
+
+Tierart oder Tierkategorie
+
+59
+
+«Retinylpropionat»
+oder «Vitamin A»
+
+Sonstige Bestimmungen
+
+9
 
 5
-
-Retinylpalmitat C36H60O2
-CAS-Nr.: 79-81-2 Retinylpalmitat, in fester und flüssiger
-Form, durch chemische
-Synthese gewonnen: min.
-90 % oder 1,64 mIE/g.
-Analysemethoden:
-Zur Bestimmung von Vitamin
-A im Futtermittelzusatzstoff:
-Dünnschichtchromatografie
-und UV-Detektion (TLC-UV)
-(Europäisches Arzneibuch (Ph.
-Eur) 6. Ausgabe, Monografie
-0217)44. Bestimmung von
-Vitamin A in Vormischungen
-und Futtermitteln: Hochleistungsflüssigkeitschromatografie (RP-HPLC) mit UV- oder
-Fluoreszenzdetektion. Anhang 9 der vorliegenden
-Verordnung.
-
-Tierart oder
-Tierkategorie
-
-57
-
-Höchstgehalt pro kg
-Alleinfuttermittel mit
-12 %
-Feuchtigkeitsgehalt
 
 6
 
 7
 
+8
+
+Anhang 9 der vorliegenden
+Verordnung.
+
+Lämmer und Kitze
+für die Aufzucht
+
+≤ 2 Mt.
+
+16 000
+
+> 2 Mt.
+
+–
+
+Mastrinder, -schafe
+und -ziegen
+Sonstige Rinder,
+Schafe und Ziegen
+Säugetiere
+
+3a672c
+
+Höchstalter
+Höchstgehalt pro kg
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
+12 %
+Feuchtigkeitsgehalt
+
+Retinylpropionat Triphenylphosphinoxid (TPPO)
+≤ 100 mg/kg des Zusatzstoffs
+Charakterisierung des Wirkstoffs Retinylpropionat
+C23H34O2
+CAS-Nr. 7069-42-3 Retinylpropionat, in flüssiger Form,
+durch chemische Synthese
+gewonnen: min. 95 % oder
+2,64 mIE/g
+
+Sonstige Tierarten
+Ferkel (Saugferkel
+und abgesetzte
+Ferkel)
+Mastschweine
 Sauen
 Sonstige Schweine
 Hühner und Geflügelarten von
 geringerer wirtschaftlicher Bedeutung
-Truthühner
-
-≤ 14 Tg.
-
-12 000
-–
-20 000
-
-> 14 Tg.
 
 10 000
+–
+-
+
+≤ 14 Tg.
+>14 Tg.
+
+Nur
+Milchaustauschfuttermittel:
+25 000
+–
+16 000
+Der Zusatzstoff wird Futtermitteln durch
+eine Vormischung beigegeben.
+Retinylpropionat darf in Verkehr gebracht und als Zusatzstoff in Form einer
+6 500
+Zubereitung verwendet werden.
+12 000
+Für den auf dem Etikett angegebenen
+–
+Gehalt ist die folgende Äquivalenz zu
+verwenden: 1 IE = 0,3585 μg Retinyl20 000
+propionat.
+10 000
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktionsgruppe
+
+Futtermittelzusatzstoff
+
+1
+
+2
+
+3
+
+4
+
+39
+
+60
+
+Chemische Bezeichnung, Beschreibung
+
+Tierart oder Tierkategorie
+
+Höchstalter
+Höchstgehalt pro kg
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
+12 %
+Feuchtigkeitsgehalt
+
+Sonstige Bestimmungen
+
+5
+
+6
+
+7
+
+9
+
+Analysemethoden Zur Bestimmung von Vitamin A im
+Futtermittelzusatzstoff: Dünnschichtchromatografie und
+UV-Detektion (TLC-UV)
+(Europäisches Arzneibuch
+(Ph. Eur.) 6. Ausgabe, Monografie 0217)39. Bestimmung
+von Vitamin A in Vormischungen und Futtermitteln:
+Hochleistungsflüssigkeitschromatografie (RP-HPLC)
+mit UV- oder Fluoreszenzdetektion – Anhang 9 der
+vorliegenden Verordnung.
+
+Truthühner
 
 ≤ 28 Tg.
 > 28 Tg.
 
-20 000
-10 000
+Sonstige Geflügel
+Milchkühe und
+Zuchtkühe
+Aufzuchtkälber
+Sonstige Kälber
+und Kühe
+Lämmer und Kitze
+für die Aufzucht
+Mastrinder, -schafe
+und -ziegen
+Sonstige Rinder,
+Schafe und Ziegen
+Säugetiere
+
+8
+
 10 000
 9 000
-
 4 Mt.
 
 16 000
@@ -7033,31 +6287,6 @@ Truthühner
 
 –
 
-Sonstiges Geflügel
-Milchkühe und
-Zuchtkühe
-Aufzuchtkälber
-Andere Kälber und
-Kühe
-Lämmer und Kitze
-für die Aufzucht
-Mastrinder, -schafe
-
-44
-
-Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
-Sonstige Bestimmungen
-
-8
-
-tung verwendet werden.
-Für den auf dem Etikett angegebenen
-Gehalt ist die folgende Äquivalenz zu
-verwenden: 1 IE = 0,5458 μg Retinylpalmitat.
 Die Mischung aus Retinylacetat, Retinylpalmitat oder Retinylpropionat darf den
 Höchstgehalt für die relevanten Tierarten
 und Kategorien von Tieren nicht überschreiten.
@@ -7066,122 +6295,16 @@ Zusatzstoff und die Vormischungen sind
 die Lager- und die Stabilitätsbedingungen
 anzugeben.
 Sicherheitshinweis: Bei der Handhabung
-sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
+sind Atemschutz, Schutzbrille und
+Handschuhe zu tragen.
 
 10 000
-
-Die Ph. Eur. kann in Deutsch und Französisch unter www.bundespublikationen.admin.ch oder beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden.
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3a672c
-
-58
-
-«Retinylpro- Retinylpropionat Triphenylpionat» oder phosphinoxid (TPPO) ≤ 100
-«Vitamin A» mg/kg des Zusatzstoffs
-Charakterisierung des Wirkstoffs Retinylpropionat
-C23H34O2
-CAS-Nr. 7069-42-3 Retinylpropionat, in flüssiger Form,
-durch chemische Synthese
-gewonnen: min. 95 % oder
-2,64 mIE/g
-Analysemethoden Zur Bestimmung von Vitamin A im
-Futtermittelzusatzstoff: Dünnschichtchromatografie und
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
-6
-
-und -ziegen
-Sonstige Rinder,
-Schafe und Ziegen
-Säugetiere
-
-Sonstige Tierarten
-Ferkel (Saugferkel
-und abgesetzte
-Ferkel)
-Mastschweine
-Sauen
-Sonstige Schweine
-Hühner und Geflügelarten von
-geringerer wirtschaftlicher Bedeutung
-Truthühner
-
-Höchstgehalt pro kg
-Alleinfuttermittel mit
-12 %
-Feuchtigkeitsgehalt
-
-Sonstige Bestimmungen
-
-7
-
-8
-
 –
--
-
 Nur
 Milchaustauschfuttermittel:
 25 000
-–
-16 000
 
-≤ 14 Tg.
-
-6 500
-12 000
-–
-20 000
-
->14 Tg.
-
-10 000
-
-≤ 28 Tg.
-> 28 Tg.
-
-Der Zusatzstoff wird Futtermitteln durch
-eine Vormischung beigegeben.
-Retinylpropionat darf in Verkehr gebracht
-und als Zusatzstoff in Form einer Zubereitung verwendet werden.
-Für den auf dem Etikett angegebenen
-Gehalt ist die folgende Äquivalenz zu
-verwenden: 1 IE = 0,3585 μg Retinylpropionat.
-Die Mischung aus Retinylacetat, Retinylpalmitat oder Retinylpropionat darf den
-Höchstgehalt für die relevanten Tierarten
-und Kategorien von Tieren nicht überschreiten.
+Die Ph. Eur. kann in Deutsch und Französisch unter www.bundespublikationen.admin.ch oder beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden.
 
 916.307.1
 
@@ -7195,113 +6318,7 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
-1
-
-2
-
-3
-
-4
-
-Chemische Bezeichnung,
-Beschreibung
-
-5
-
-UV-Detektion (TLC-UV)
-(Europäisches Arzneibuch (Ph.
-Eur.) 6. Ausgabe, Monografie
-0217)45. Bestimmung von
-Vitamin A in Vormischungen
-und Futtermitteln: Hochleistungsflüssigkeitschromatografie (RP-HPLC) mit UV- oder
-Fluoreszenzdetektion – Anhang 9 der vorliegenden
-Verordnung.
-
-Tierart oder
-Tierkategorie
-
-59
-
-Höchstgehalt pro kg
-Alleinfuttermittel mit
-12 %
-Feuchtigkeitsgehalt
-
-Sonstige Bestimmungen
-
-6
-
-7
-
-8
-
-Sonstige Geflügel
-Milchkühe und
-Zuchtkühe
-Aufzuchtkälber
-4 Mt.
-Sonstige Kälber und
-Kühe
-Lämmer und Kitze ≤ 2 Mt.
-für die Aufzucht
-> 2 Mt.
-
-10 000
-9 000
-
-In der Gebrauchsanweisung für den
-Zusatzstoff und die Vormischungen sind
-die Lager- und die Stabilitätsbedingungen
-anzugeben.
-Sicherheitshinweis: Bei der Handhabung
-sind Atemschutz, Schutzbrille und Handschuhe zu tragen.
-
-Mastrinder, -schafe
-und -ziegen
-Sonstige Rinder,
-Schafe und Ziegen
-Säugetiere
-
-10 000
-
-Sonstige Tierarten
-45
-
-Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
-16 000
-25 000
-16 000
-–
-
-–
-Nur
-Milchaustauschfuttermittel:
-25 000
-–
-
-Die Ph. Eur. kann in Deutsch und Französisch unter www.bundespublikationen.admin.ch oder beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden.
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
+Chemische Bezeichnung, Beschreibung
 
 1
 
@@ -7312,14 +6329,13 @@ Tierkategorie
 4
 
 5
-
-6
 
 3a160(a) 3
 
+61
+
 a
 
-Alle Tierarten
 Beta-Carotin Triphenylphosphinoxid
 (TPPO) ≤ 100 mg/kg des
 Zusatzstoffs
@@ -7333,50 +6349,53 @@ und XCPA 07-05-2 (CGMCC
 7.45).
 Reinheitskriterien:
 – (Assay) mindestens 96 %
-der Gesamtfarbstoffe
-(Trockenmasse) ausgedrückt als Beta-Carotin.
+der Gesamtfarbstoffe (Trockenmasse) ausgedrückt
+als Beta-Carotin.
 – Andere Carotinoide als
 Beta-Carotin ≤ 3 % der
 Gesamtfarbstoffe.
-Analysemethode:
-Zur Bestimmung von BetaCarotin im Futtermittelzusatzstoff: spektralphotome-
 
-60
+Tierart oder Tierkategorie
 
 Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
 Höchstgehalt pro kg
-Alleinfuttermittel mit
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
 12 %
 Feuchtigkeitsgehalt
 
 Sonstige Bestimmungen
 
+6
+
 7
+
+9
+
+Sonstige Tierarten
+Alle Tierarten
 
 8
 
 –
+–
 
-Beta-Carotin darf in Verkehr gebracht und
-als Zusatzstoff in Form einer Zubereitung
-verwendet werden.
+Beta-Carotin darf in Verkehr gebracht
+und als Zusatzstoff in Form einer Zubereitung verwendet werden.
 Für Milchaustauschfuttermittel für Kälber
 wird ein Höchstgehalt von 50 mg BetaCarotin/kg Milchaustauschfuttermittel
 empfohlen.
 In der Gebrauchsanweisung für den
 Zusatzstoff und die Vormischung sind die
-Lager- und Stabilitätsbedingungen anzugeben.
+Lager- und Stabilitätsbedingungen
+anzugeben.
 Sicherheitshinweis: beim Umgang mit
 dem Wirkstoff ist ein Atemschutz zu
 tragen.
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 Kennnummer
 
@@ -7402,54 +6421,29 @@ a
 
 Vitamin D2
 
-E 671
+Chemische Bezeichnung, Beschreibung
 
-61
-
-3
-
-a
-
-Vitamin D3
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-5
-
-6
-
-trisches Verfahren auf der
-Grundlage des Europäischen
-Arzneibuches (Ph. Eur. monograph 1069).
-Bestimmung von Beta-Carotin
-in Vormischungen und Futtermitteln: UmkehrphasenHochleistungsflüssigkeitschromatografie (RP-HPLC)
-in Verbindung mit einem UVDetektor.
-–
-Ferkel
-Kälber
-
-–
+Tierart oder Tierkategorie
 
 Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
 Höchstgehalt pro kg
-Alleinfuttermittel mit
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
 12 %
 Feuchtigkeitsgehalt
 
 Sonstige Bestimmungen
 
+5
+
+6
+
 7
 
 8
 
+9
+
 10000 IE
 
 Nur in Milchaustauschfuttermitteln.
@@ -7458,139 +6452,32 @@ D3 unzulässig
 Gleichzeitige Verabreichung von Vitamin
 D3 unzulässig
 
+Analysemethode:
+Zur Bestimmung von BetaCarotin im Futtermittelzusatzstoff: spektralphotometrisches
+Verfahren auf der Grundlage
+des Europäischen Arzneibuches (Ph. Eur. monograph
+1069).
+Bestimmung von Beta-Carotin
+in Vormischungen und Futtermitteln: UmkehrphasenHochleistungsflüssigkeitschromatografie (RP-HPLC)
+in Verbindung mit einem
+UV-Detektor.
+–
+Ferkel
+Kälber
 Rinder
 Schafe
 Tiere der Pferdegattung
 Sonstige Tierarten
-oder Tierkategorien,
-ausser Geflügel und
-Fische
-Ferkel
-Kälber
-
-4000 IE
-
-Rinder
-
-4000 IE
-
-2000 IE
-
-Gleichzeitige Verabreichung von Vitamin
-D3 unzulässig
-
-10000 IE
-
-Nur in Milchaustauschfuttermitteln.
-Gleichzeitige Verabreichung von Vitamin D2 unzulässig
-Gleichzeitige Verabreichung von Vita-
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3a670a
+oder Tierkategorien, ausser Geflügel und Fische
 
 62
 
-3
+4000 IE
 
-a
-
-25-Hydroxy- Zusammensetzung des
-cholecalcife- Zusatzstoffs:
-rol
-Stabilisierte Form von
-25-Hydroxycholecalciferol
-Charakterisierung des Wirkstoffs:
-25-Hydroxycholecalciferol,
-C27H44O2.H2O, CASNummer: 63283-36-3
-Reinheitsanforderungen:
-25-Hydroxycholecalciferol
-> 94 %
-Sonstige verwandte Sterole
-jeweils < 1 %
-Erythrosin < 5 mg/kg
-
-Tierart oder
-Tierkategorie
-
-6
-
-Schafe
-Tiere der Pferdegattung
-Masthühner und
-Truthühner
-Sonstiges Geflügel
-und Fische
-Sonstige Tierarten
-oder Tierkategorien
-Masthühner
-Sonstiges Geflügel
-Masttruthühner
-Schweine
-
-Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
-Höchstgehalt pro kg
-Alleinfuttermittel mit
-12 %
-Feuchtigkeitsgehalt
-7
-
-5000 IE
-3000 IE
 2000 IE
-0,100 mg
-0,080 mg
-0,100 mg
-0,050 mg
 
-Sonstige Bestimmungen
-
-8
-
-min D2 unzulässig
-Gleichzeitige Verabreichung von Vitamin D2 unzulässig
-Gleichzeitige Verabreichung von Vitamin D2 unzulässig
-Gleichzeitige Verabreichung von Vitamin D2 unzulässig
-1. Der Zusatzstoff wird Futtermitteln als
-Vormischung beigegeben.
-2. Höchstgehalt der Kombination
-25-Hydroxycholecalciferol/
-Vitamin D3 (Cholecalciferol) je kg Alleinfuttermittel
-(40 IE Vit. D3 = 0,001 mg):
-– ≤ 0,125 mg (5000 IE Vitamin D3)
-für Masthühner und Masttruthühner;
-– ≤ 0,080 mg für sonstiges Geflügel;
-– ≤ 0,050 mg für Schweine.
-3. Gleichzeitige Verabreichung von
-Vitamin D2 unzulässig
-4. Ethoxyquingehalt ist auf dem Etikett
+Gleichzeitige Verabreichung von Vitamin
+D3 unzulässig
 
 916.307.1
 
@@ -7604,6 +6491,18 @@ Funktionsgruppe
 
 Futtermittelzusatzstoff
 
+Chemische Bezeichnung, Beschreibung
+
+Tierart oder Tierkategorie
+
+Höchstalter
+Höchstgehalt pro kg
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
+12 %
+Feuchtigkeitsgehalt
+7
+
 1
 
 2
@@ -7612,104 +6511,86 @@ Futtermittelzusatzstoff
 
 4
 
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
 5
-
-Höchstalter
-Tg.=Tage
-Mt.=
-Monate
-
-Höchstgehalt pro kg
-Alleinfuttermittel mit
-12 %
-Feuchtigkeitsgehalt
-
-Sonstige Bestimmungen
 
 6
 
-7
+E 671
 
-8
+3
 
-Alle
+a
+
+Vitamin D3
 
 –
 
-Analysemethode:
-Bestimmung von 25-Hydroxycholecalciferol: Hochleistungsflüssigchromatographie
-mit MassenspektrometrieKopplung (HPLC-MS)
-Bestimmung von Vitamin D3
-in Alleinfuttermittel:
-Reverse-Phase-HPLC mit UVDetektion bei 265 nm
-[EN 12821:2000]
-–
+Ferkel
+Kälber
 
-Alle Stoffe der
-Gruppe, ausgenommen Vitamin A und
-Vitamin D
-
-anzugeben.
-5. Sicherheit: Es ist Atemschutz zu
-tragen.
-
-Alle Futtermittel
-
-3.2
-Funktionsgruppe: b) Verbindungen von Spurenelementen
-3.2.1 Funktionsgruppe: b) Verbindungen von Spurenelementen, in der Neubeurteilung
-Kennnummer
-1
+3a670a
 
 63
 
-Kategorie
-
-Funktions- Element
-gruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung
-
-2
-
 3
 
-3
+a
 
-b
-
-Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
-Feuchtigkeitsgehalt
+Rinder
+Schafe
+Tiere der Pferdegattung
+Masthühner und
+Truthühner
+Sonstiges Geflügel
+und Fische
+Sonstige Tierarten
+oder Tierkategorien
+25-Hydroxy- Zusammensetzung des Zusatz- Masthühner
+cholecalstoffs:
+ciferol
+Stabilisierte Form von
+25-Hydroxycholecalciferol
+Sonstiges Geflügel
+Charakterisierung des WirkMasttruthühner
+stoffs:
+25-Hydroxycholecalciferol,
+Schweine
+C27H44O2.H2O, CASNummer: 63283-36-3
 
 Sonstige Bestimmungen
 
-4
-
-5
-
-6
-
-7
-
 8
 
-E1
+9
 
-Eisen-(II)-carbonat
+10000 IE
 
-FeCO3
+Nur in Milchaustauschfuttermitteln.
+Gleichzeitige Verabreichung von Vitamin D2 unzulässig
+Gleichzeitige Verabreichung von Vitamin D2 unzulässig
 
-Schafe 500 (insge-
+4000 IE
 
-–
+5000 IE
+3000 IE
+2000 IE
+0,100 mg
+0,080 mg
+0,100 mg
+0,050 mg
+
+Gleichzeitige Verabreichung von Vitamin D2 unzulässig
+Gleichzeitige Verabreichung von Vitamin D2 unzulässig
+Gleichzeitige Verabreichung von Vitamin D2 unzulässig
+1. Der Zusatzstoff wird Futtermitteln als
+Vormischung beigegeben.
+2. Höchstgehalt der Kombination
+25-Hydroxycholecalciferol/ Vitamin D3 (Cholecalciferol) je kg Alleinfuttermittel
+(40 IE Vit. D3 = 0,001 mg):
+– ≤ 0,125 mg (5000 IE Vitamin D3)
+für Masthühner und Masttruthühner;
+– ≤ 0,080 mg für sonstiges Geflügel;
+– ≤ 0,050 mg für Schweine.
 
 916.307.1
 
@@ -7719,8 +6600,7 @@ Kennnummer
 
 Kategorie
 
-Funktions- Element
-gruppe
+Funktionsgruppe
 
 Futtermittelzusatzstoff
 
@@ -7730,10 +6610,101 @@ Futtermittelzusatzstoff
 
 3
 
+4
+
+Chemische Bezeichnung, Beschreibung
+
+Tierart oder Tierkategorie
+
+Höchstalter
+Höchstgehalt pro kg
+Tg.=Tage
+Mt.= Monate Alleinfuttermittel mit
+12 %
+Feuchtigkeitsgehalt
+
 5
+
+6
+
+7
+
+8
+
+Reinheitsanforderungen:
+25-Hydroxycholecalciferol
+> 94 %
+Sonstige verwandte Sterole
+jeweils < 1 %
+Erythrosin < 5 mg/kg
+Analysemethode:
+Bestimmung von
+25-Hydroxycholecalciferol:
+Hochleistungsflüssigchromatographie mit Massenspektrometrie-Kopplung
+(HPLC-MS)
+Bestimmung von Vitamin D3
+in Alleinfuttermittel:
+Reverse-Phase-HPLC mit
+UV-Detektion bei 265 nm
+[EN 12821:2000]
+–
+
+64
+
+Alle Stoffe der Gruppe,
+ausgenommen Vitamin A
+und Vitamin D
+
+Sonstige Bestimmungen
+
+9
+
+3. Gleichzeitige Verabreichung von
+Vitamin D2 unzulässig
+4. Ethoxyquingehalt ist auf dem Etikett
+anzugeben.
+5. Sicherheit: Es ist Atemschutz zu
+tragen.
+
+Alle
+
+–
+
+Alle Futtermittel
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+3.2
+
+Funktionsgruppe: b) Verbindungen von Spurenelementen
+
+Kennnummer
+
+Kategorie
+
+Funktions- Element
+gruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung
+
+2
+
+3
 
 4
 
+5
+
+3
+
+b
+
+E1
+Eisen-(II)-carbonat
 Eisen – Fe Eisen-(III)-chlorid, Hexahydrat
 Eisen-(II)-fumarat
 Eisen-(III)-oxid
@@ -7741,6 +6712,9 @@ Eisen-(II)-sulfat, Monohydrat
 Eisen-(II)-sulfat, Heptahydrat
 Eisenaminosäurenchelat,
 Hydrat
+
+1
+
 Glycin-Eisenchelat-Hydrat
 3b201
 
@@ -7748,7 +6722,7 @@ Glycin-Eisenchelat-Hydrat
 
 3b203
 
-64
+65
 
 3
 
@@ -7757,7 +6731,14 @@ b
 E2
 Jod – I
 
-Chemische Bezeichnung
+Kaliumjodid und Kalziumstearat als Pulver mit einem Mindestgehalt von 69 % Jod.
+CAS-Nummer: 7681-11-0
+Kalziumjodat, wasserfrei als
+Pulver mit einem Mindestgehalt von 63,5 % Jod.
+CAS-Nummer: 7789-80-2
+Gecoatete GranulatZubereitung aus Kalziumjodat,
+wasserfrei mit einem Jodgehalt
+von 1–10 %
 
 Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
 Feuchtigkeitsgehalt
@@ -7770,53 +6751,21 @@ Sonstige Bestimmungen
 
 8
 
-Tiere der Pferdegattung: 4 (insgesamt)
-Der Milchgewinnung
-dienende Wiederkäuer und Legehennen: 5 (insgesamt)
-Fisch: 20 (insgesamt)
-Sonstige Tierarten
-oder Tierkategorien:
-10 (insgesamt)
-
-3b201 und 3b202:
-– Der Zusatzstoff wird
-Mischfuttermitteln als
-Vormischung beigegeben.
-– Kaliumjodid und Kalziumjodat, wasserfrei, dürfen in Verkehr gebracht
-und als Zusatzstoffe in
-Form einer Zubereitung
-verwendet werden.
-3b201, 3b202 und 3b203:
-– Schutzmassnahmen sind
-gemäss nationalen Vorschriften zur Umsetzung
-von Rechtsvorschriften
-
+FeCO3
 FeCl3 · 6H2O
 FeC4H2O4
 Fe2O3
 FeSO4 · H2O
 FeSO4 · 7H2O
 Fe(x)1–3 · nH2O (x = Anion
-von Aminosäuren aus Sojaproteinen, hydrolysiert) Molekulargewicht unter 1500
-Fe(x)1–3 · nH2O
-(x = Anion des synthetischen
-Glycins)
+von Aminosäuren aus Sojaproteinen, hydrolysiert)
+Molekulargewicht unter 1500
+Fe(x)1–3 · nH2O (x = Anion
+des synthetischen Glycins)
 Kl
 
-Kaliumjodid und Kalziumstearat als Pulver mit einem Mindestgehalt von 69 % Jod.
-CAS-Nummer: 7681-11-0
-Kalziumjodat, wasserfrei als
-Ca(IO3)2
-Pulver mit einem Mindestgehalt
-von 63,5 % Jod.
-CAS-Nummer: 7789-80-2
-Gecoatete GranulatCa(IO3)2
-Zubereitung aus Kalziumjodat,
-wasserfrei mit einem Jodgehalt
-von 1–10 %
-Überzugmittel und Dispergiermittel (Polyoxyethylen (20),
-
-samt)
+–
+Schafe 500 (insgesamt)
 Heimtiere 1250
 (insgesamt)
 Ferkel bis zu
@@ -7827,9 +6776,29 @@ sonstige Schweine
 andere Tierarten 750
 (insgesamt)
 
+Ca(IO3)2
+
+Ca(IO3)2
+
+Tiere der Pferdegattung: 4 (insgesamt)
+Der Milchgewinnung
+dienende Wiederkäuer und Legehennen: 5 (insgesamt)
+Fisch: 20 (insgesamt)
+Sonstige Tierarten
+oder Tierkategorien:
+10 (insgesamt)
+
+3b201 und 3b202:
+– Der Zusatzstoff wird Mischfuttermitteln als Vormischung beigegeben.
+– Kaliumjodid und Kalziumjodat, wasserfrei, dürfen in
+Verkehr gebracht und als Zusatzstoffe in Form einer Zubereitung verwendet werden.
+3b201, 3b202 und 3b203:
+– Schutzmassnahmen sind
+gemäss nationalen Vorschriften zur Umsetzung von
+
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 Kennnummer
 
@@ -7837,6 +6806,14 @@ Kategorie
 
 Funktions- Element
 gruppe
+
+1
+
+2
+
+3
+
+4
 
 Futtermittelzusatzstoff
 
@@ -7847,14 +6824,6 @@ Feuchtigkeitsgehalt
 
 Sonstige Bestimmungen
 
-1
-
-2
-
-3
-
-4
-
 5
 
 6
@@ -7863,7 +6832,19 @@ Sonstige Bestimmungen
 
 8
 
+Überzugmittel und Dispergiermittel (Polyoxyethylen (20),
+Sorbitanmonolaurat (E432),
+GlycerinPolyethylenglycolricinoleat
+(E484), Polyethylenglycol 300,
+Sorbitol (E420ii) und Maltodextrin): < 5 %. Einzelfuttermittel (Kalzium-MagnesiumKarbonat, Maisspindeln) als
+Granulierungshilfsmittel.
+Partikel < 50 μm: < 1,5 %.
+CAS-Nummer: 7789-80-2
 3b301
+
+3b302
+
+66
 
 3
 
@@ -7879,43 +6860,29 @@ Partikel < 50 μm: unter 1 %
 Kobalt(II)carbonat als Pulver,
 mit einem Mindestgehalt von
 46 % Cobalt.
-
-Co(CH3COO)2 · 4H2O
-CAS-Nummer: 6147-53-1
-
 Kobaltcarbonat mindestens
 75 %,
 Kobalthydroxid: 3 %–15 %,
 Wasser: höchstens 6 %
 Partikel < 11 μm: unter 90 %
 
+Co(CH3COO)2 · 4H2O
+CAS-Nummer: 6147-53-1
+CoCO3
+CAS-Nummer: 513-79-1
 Co(OH)2
 CAS-Nummer: 21041-93-0
 
-3b302
-
-65
-
-Sorbitanmonolaurat (E432),
-GlycerinPolyethylenglycolricinoleat
-(E484), Polyethylenglycol 300,
-Sorbitol (E420ii) und Maltodextrin): < 5 %. Einzelfuttermittel (Kalzium-MagnesiumKarbonat, Maisspindeln) als
-Granulierungshilfsmittel.
-Partikel < 50 μm: < 1,5 %.
-CAS-Nummer: 7789-80-2
-
-CoCO3
-CAS-Nummer: 513-79-1
-
-über Gesundheit und Sicherheit am Arbeitsplatz zu
-nehmen. zu ergreifen.
-– Der empfohlene Höchstgehalt an Gesamtjod im Alleinfuttermittel beträgt für:
-– Tiere der Pferdegattung
-3 mg/kg,
+Rechtsvorschriften über Gesundheit und Sicherheit am
+Arbeitsplatz zu nehmen. zu
+ergreifen.
+– Der empfohlene Höchstgehalt
+an Gesamtjod im Alleinfuttermittel beträgt für:
+– Tiere der Pferdegattung 3
+mg/kg,
 – Hunde 4 mg/kg,
 – Katzen 5 mg/kg,
-– der Milchgewinnung
-dienende Wiederkäuer
+– der Milchgewinnung dienende Wiederkäuer
 2 mg/kg
 – Legehennen 3 mg/kg.
 Für alle KobaltNur für Wiederkäuer mit voll
@@ -7929,13 +6896,12 @@ Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
 Schutzmassnahmen sind nach
 nationalen Vorschriften über
 Gesundheit und Sicherheit am
-Arbeitsplatz zu ergreifen. Bei
-der Handhabung sind Hände,
-Atemwege und Augen zu
+Arbeitsplatz zu ergreifen. Bei der
+Handhabung sind Hände, Atem-
 
 916.307.1
 
-Landwirtschaftliche Produktion
+Futtermittelbuch-Verordnung
 
 Kennnummer
 
@@ -7944,15 +6910,11 @@ Kategorie
 Funktions- Element
 gruppe
 
-Futtermittelzusatzstoff
-
 1
 
 2
 
 3
-
-4
 
 3b303
 
@@ -7960,13 +6922,11 @@ Futtermittelzusatzstoff
 
 3b305
 
-3
+67
 
-66
+4
 
-b
-
-E4
+Futtermittelzusatzstoff
 
 Chemische Bezeichnung
 
@@ -7980,14 +6940,14 @@ Feuchtigkeitsgehalt
 7
 
 Kobalt(II)carbonathydroxid(2:3)-Monohydrat
-Kobalt(II)carbonathydroxid(2:3)- MonohydratPulver mit einem Mindestgehalt
-von 50 % Kobalt
+Kobalt(II)carbonathydroxid(2:3)- MonohydratPulver mit einem Mindestgehalt von 50 % Kobalt
 Partikel < 50 μm: unter 98 %
 Gecoatetes Kobalt(II)carbonathydroxid (2:3)-Mono-hydrat
 Gecoatetes Kobalt(II)carbonathydroxid (2:3)-Monohydrat-Granulat mit einem
 Cobaltgehalt von 1 %–5 %
 Überzugmittel (2,3 %–3,0 %)
-und Dispergiermittel (Polyoxyethylen, Sorbitanmonolaurat, Glycerin-Polyethylenglyvolricinoleat, Polyethylenglycol 300, Sorbitol und Maltodextrin)
+und Dispergiermittel (Polyoxyethylen, Sorbitanmonolaurat, Glycerin-Polyethylenglyvolricinoleat, Polyethylenglycol 300, Sorbitol und
+Maltodextrin)
 Partikel < 50 μm: unter 1 %
 Kobalt-(II)-sulfat, Heptahydrat
 mit einem Mindestgehalt von
@@ -8000,52 +6960,45 @@ CAS-Nummer: 51839-24-8
 2CoCO3 · 3Co(OH)2 · H2O
 CAS-Nummer: 51839-24-8
 
+CoSO4 · 7H2O
+CAS-Nummer: 10026-24-1
+
 Sonstige Bestimmungen
 
 8
 
-schützen.
-Obligatorischer Hinweis auf
-der Kennzeichnung des
-Zusatzstoffs und der Vormischung:
+wege und Augen zu schützen.
+Obligatorischer Hinweis auf der
+Kennzeichnung des Zusatzstoffs
+und der Vormischung:
 – «Es wird empfohlen, den
 Zusatz von Cobalt auf
-0,3 mg/kg Alleinfuttermittel zu beschränken. In diesem Zusammenhang sollte
-das Risiko eines Cobaltmangels aufgrund der örtlichen Gegebenheiten und
-der spezifischen Zusammensetzung des Futters
-berücksichtigt werden.»
-Obligatorischer Hinweis auf
-der Kennzeichnung der
-Zusatzstoffe und Vormischungen mit 3b302, 3b303, 3b305:
-– «Futter mit diesem
-Zusatzstoff nur in staubfreier Form anbieten.»
-
-CoSO4 · 7H2O
-CAS-Nummer: 10026-24-1
-
-Kupferacetat Kupfer-(II)-acetat, Cu(CH1COO)2 · H2O
-Monohydrat
-
-Schweine
-– Ferkel bis zu
-
-Folgende Erklärungen sind auf
-dem Etikett und in den Be-
+0,3 mg/kg Alleinfuttermittel
+zu beschränken. In diesem
+Zusammenhang sollte das
+Risiko eines Cobaltmangels
+aufgrund der örtlichen Gegebenheiten und der spezifischen Zusammensetzung des
+Futters berücksichtigt werden.»
+Obligatorischer Hinweis auf der
+Kennzeichnung der Zusatzstoffe
+und Vormischungen mit 3b302,
+3b303, 3b305:
+– «Futter mit diesem Zusatzstoff nur in staubfreier Form
+anbieten.»
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 Kennnummer
+1
+
+3b409
 
 Kategorie
 
 Funktions- Element
 gruppe
-
-Futtermittelzusatzstoff
-
-1
 
 2
 
@@ -8053,11 +7006,33 @@ Futtermittelzusatzstoff
 
 4
 
-5
+3
 
+b
+
+E4
 Kupfer –
 Cu
 
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung
+
+Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
+Feuchtigkeitsgehalt
+
+Sonstige Bestimmungen
+
+5
+
+6
+
+7
+
+8
+
+Kupferacetat Kupfer-(II)-acetat,
+Monohydrat
 Basisches Kupfer-(II)-carbonat,
 Monohydrat
 Kupfer-(II)-chlorid, Dihydrat
@@ -8068,83 +7043,146 @@ Dikupferchloridtrihydroxid
 Aminosäuren-Kupferchelat,
 Hydrat
 
-3b409
+Cu(CH1COO)2 · H2O
 
 Glycin-Kupferchelat-Hydrat
 3b4.10
 
-67
+68
 
 Kupferchelat des Hydroxyanalogs von Methionin
 
-Chemische Bezeichnung
-
-Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
-Feuchtigkeitsgehalt
-
-6
-
-7
-
+Schweine
+– Ferkel bis zu
 12 Wochen: 170
+CuCO3 · Cu(OH)2 · H2O
 (insgesamt)
 – sonstige Schweine
 CuCl2 · 2H2O
 25 (insgesamt)
-CuO
 Rinder*
-– MilchaustauCuSO4 · H2O
-schfuttermittel
+CuO
+– MilchaustauschCuSO4 · H2O
+futtermittel und
 CuSO4 · 5H2O
-und sonstige Alleinfuttermittel für
+sonstige Alleinfuttermittel für
 Cu2(OH)3Cl
 Rinder vor dem
 Cu(x)1–3 · nH2O
 Wiederkäueralter
 15 (insgesamt)
 (x = Anion von Aminosäuren
-– sonstige Rinder 35
-aus hydrolisiertem Soja(insgesamt)
+– sonstige Rinder
+aus hydrolisiertem Soja35 (insgesamt)
 protein) Molekulargewicht
 höchstens 1500
 Schafe** 15 (insgesamt)
 Cu (x)1–3 · nH2O
-(x = Anion des synthetischen
-Fische 25 (insgesamt)
+(x = Anion des synthetischen Fische 25 (insgesamt)
 Glycins)
 Schalentiere 50
 Kupferchelat des Hydroxyana- (insgesamt)
 logs von Methionin mit einem sonstige Tierarten 25
 Gehalt von 18 % Kupfer und
 (insgesamt)
-79,5-81 % (2-Hydroxy-4methylthio) buttersäure Mineralöl: ≤ 1 %
+79,5-81 % (2-Hydroxy-4methylthio) buttersäure
+Mineralöl: ≤ 1 %
 CAS: 292140-30-8
-CuCO3 · Cu(OH)2 · H2O
+
+Folgende Erklärungen sind auf
+dem Etikett und in den Begleitpapieren anzubringen:
+* Bei Rindern nach Beginn des
+Wiederkäueralters: Sofern
+der Kupfergehalt in Futtermitteln weniger als 20 mg/kg
+beträgt: «Der Kupfergehalt
+dieses Futtermittels kann bei
+Rindern, die auf Weiden mit
+hohem Molybdän- oder
+Schwefelgehalt gehalten
+werden, zu Kupfermangel
+führen».
+** Bei Schafen: Sofern der
+Gehalt an Kupfer in Futtermitteln 10 mg/kg übersteigt:
+«Der Kupfergehalt dieses
+Futtermittels kann bei bestimmten Schafrassen zu
+Vergiftungen führen».
+Zusätzliche Bedingungen für den
+Zusatzstoff 4b4.10:
+– Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
+– Hinweise zur Anwendersicherheit: Atemschutz,
+Schutzbrille und Handschuhe
+bei der Handhabung.
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktions- Element
+gruppe
+
+1
+
+2
+
+3
+
+3b411
+
+69
+
+4
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung
+
+Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
+Feuchtigkeitsgehalt
 
 Sonstige Bestimmungen
 
+5
+
+6
+
+7
+
 8
 
-gleitpapieren anzubringen:
-* Bei Rindern nach Beginn
-des Wiederkäueralters: Sofern der Kupfergehalt in
-Futtermitteln weniger als
-20 mg/kg beträgt: «Der
-Kupfergehalt dieses Futtermittels kann bei Rindern,
-die auf Weiden mit hohem
-Molybdän- oder Schwefelgehalt gehalten werden, zu
+Kupfer-Bilysinat
+
+Pulver oder Granulat mit
+einem Gehalt an Kupfer von
+≥ 14,5 % und Lysin von
+≥ 84,0 %.
+Charakterisierung des Wirkstoffs:
+Kupferchelat von L-lysinatHCl
+Chemische Formel:
+Cu(C6H13N2O2)2 × 2HCl
+CAS-Nummer: 53383-24-7
+
+Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
+Zur Sicherheit der Anwender:
+Atemschutz, Schutzbrille und
+Handschuhe während der Handhabung.
+In die Kennzeichnung sind
+folgende Angaben aufzunehmen:
+– Für Futtermittel für Schafe,
+falls der Kupfergehalt des
+Futtermittels 10 mg/kg übersteigt: «Der Kupfergehalt
+dieses Futtermittels kann bei
+bestimmten Schafrassen zu
+Vergiftungen führen».
+– Für Futtermittel für Rinder
+nach Erreichen des Wiederkäueralters, falls der Kupfergehalt des Futtermittels weniger als 20 mg/kg beträgt:
+«Der Kupfergehalt dieses
+Futtermittels kann bei Rindern, die auf Weiden mit hohem Molybdän- oder Schwefelgehalt gehalten werden, zu
 Kupfermangel führen».
-** Bei Schafen: Sofern der
-Gehalt an Kupfer in Futtermitteln 10 mg/kg übersteigt: «Der Kupfergehalt
-dieses Futtermittels kann
-bei bestimmten Schafrassen
-zu Vergiftungen führen».
-Zusätzliche Bedingungen für
-den Zusatzstoff 4b4.10:
-– Der Zusatzstoff wird
-Futtermitteln als Vormischung beigegeben.
-– Hinweise zur Anwendersicherheit: Atemschutz,
-Schutzbrille und Handschuhe bei der Handhabung.
+– «Der Lysingehalt des Zusatzstoffes sollte bei der Formulierung von Futtermitteln berücksichtigt werden»
 
 916.307.1
 
@@ -8152,6 +7190,10 @@ Landwirtschaftliche Produktion
 
 Kennnummer
 1
+
+3b5.10
+
+70
 
 Kategorie
 
@@ -8165,9 +7207,15 @@ Chemische Bezeichnung
 Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
 Feuchtigkeitsgehalt
 
+Sonstige Bestimmungen
+
 2
 
 3
+
+3
+
+b
 
 4
 
@@ -8179,31 +7227,21 @@ Feuchtigkeitsgehalt
 
 8
 
-3
-
-b
-
 E5
 Mangan –
 Mn
 
-Mangan-(II)-chlorid, Tetrahydrat
-
-MnCl2 · 4H2O
-
-–
-
-Sekundäres Mangan-(II)phosphat, Trihydrat
+Mangan-(II)-chlorid, Tetrahyd- MnCl2 · 4H2O
+rat
 Mangan-(II)-oxid
+
+MnO
+
 Mangan-(II)-sulfat, Monohydrat
 Aminosäuren-Manganchelat,
 Hydrat
 
-MnHPO4 · 3H2O
-
-Fische 100 (insgesamt)
-Andere Tierarten 150
-(insgesamt)
+MnSO4 · H2O
 
 Mn(x)1–3 · nH2O (x = Anion
 von Aminosäuren aus hydrolisiertem Sojaprotein) Molekulargewicht höchstens 1500
@@ -8212,54 +7250,229 @@ Mn (x)1–3 · nH2O (x = Anion
 des synthetischen Glycins)
 Manganchelat des Hydroxyana- Methionin mit einem Gehalt
 logs von Methionin
-von 15,5 %–17 % Mangan und
-77 %–78 % (2-Hydroxy-4methylthio) buttersäure
+von 15,5 %–17 % Mangan
+und 77 %–78 % (2-Hydroxy4-methylthio) buttersäure
 Mineralöl: ≤ 1
 
-3b5.10
-
-3
-
-68
-
-MnO
-MnSO4 · H2O
-
-b
-
-E6
-Zink – Zn
-
-Zinkacetat, Dihydrat
-Zinkchlorid, Monohydrat
-Zinkoxid
-Zinksulfat, Heptahydrat
-Zinksulfat, Monohydrat
-
-Zn(CH3  COO)2 · 2H2O
-ZnCl2 · H2O
-ZnO
-ZnSO4 · 7H2O
-ZnSO4 · H2O
-
-Sonstige Bestimmungen
-
+Fische 100 (insge–
+samt)
+Andere Tierarten 150
 –
+(insgesamt)
 –
 –
 –
 
 –
 Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
-Hinweise zur Anwendersicherheit: Atemschutz, Schutzbrille und Handschuhe bei der
-Handhabung.
-Heimtiere 250 (insge- –
-samt)
+Hinweise zur Anwendersicherheit: Atemschutz, Schutzbrille
+und Handschuhe bei der Handhabung.
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktions- Element
+gruppe
+
+1
+
+2
+
+3
+
+3b601
+3b602
+3b603
+3b604
+3b605
+3b606
+
+3
+
+b
+
+3b607
+
+3b608
+
+71
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung
+
+Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
+Feuchtigkeitsgehalt
+
+4
+
+5
+
+6
+
+7
+
+8
+
+E6
+Zink – Zn
+
+Zinkacetat, Dihydrat
+Zinc chlorid anhydrous
+Zinkoxid
+Zinksulfat, Heptahydrat
+Zinksulfat, Monohydrat
+Aminosäuren-Zinkchelat,
+Hydrat
+
+Hunde und Katzen:
+200 (insgesamt)
+Salmoniden und
+Milchaustauschfuttermittel für Kälber:
+180 (insgesamt)
+Ferkel, Sauen,
+Kaninchen und alle
+Fischarten ausser
+Salmoniden: 150
+(insgesamt)
+Andere Arten und
+Kategorien: 120
+(insgesamt)
+
 –
-Fische 200 (insge–
-samt)
+–
+–
 Bleigehalt max. 600 mg/kg
-Milchaustauschfuttermittel 200 (insge- –
+–
+3b606: Aminosäuren-Zinkchelat
+darf in Verkehr gebracht und als
+Zusatzstoff in Form einer Zubereitung verwendet werden.
+Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
+Für Anwender des Zusatzstoffs
+und der Vormischungen müssen
+Futtermittelunternehmer operative Verfahren und angemessene
+organisatorische Massnahmen
+festlegen, um Gefahren beim
+Einatmen und bei Berührungen
+mit der Haut oder den Augen zu
+verhüten. Wenn die Risiken mit
+diesen Verfahren und Massnahmen nicht auf ein vertretbares
+Mass reduziert werden können,
+sind Zusatzstoff und Vormischungen mit geeigneter persönlicher Schutzausrüstung zu
+verwenden.
+
+Zn(CH3 · COO)2 · 2H2O
+ZnCl2
+ZnO
+ZnSO4 · 7H2O
+ZnSO4 · H2O
+Zn(x)1–3 · nH2O
+(x = Anion von Aminosäuren
+aus hydrolisiertem Sojaprotein), Molekulargewicht
+höchstens 1500
+Glycin-Zinkchelat-Hydrat solid Glycin-Zinkchelat-Hydrat als
+Pulver, mit einem Mindestgehalt von 15 % Zink.
+Feuchtigkeit: höchstens 10 %
+Charakterisierung des Wirkstoffs Chemische Formel:
+Zn(x)1-3 · nH2O, x = Anion
+von Glycin.
+Glycin-Zinkchelat-Hydrat
+Zn (x)1–3 · nH2O
+liquid
+(x = Anion des synthetischen
+Glycins)
+
+Sonstige Bestimmungen
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktions- Element
+gruppe
+
+Futtermittelzusatzstoff
+
+Chemische Bezeichnung
+
+Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
+Feuchtigkeitsgehalt
+
+Sonstige Bestimmungen
+
+1
+
+2
+
+3
+
+5
+
+6
+
+7
+
+8
+
+3b609
+3b610
+
+3b611
+
+3b613
+
+72
+
+4
+
+Zn5(OH)8Cl2 · (H2O)
+ZinkchloridhydroxidMonohydrat
+Zinkchelat des Hydroxyanalogs Zinkchelat des Hydroxyanavon Methionin
+logs von Methionin mit einem
+Gehalt von 17,5 %–18 % Zink
+und 81 % (2-Hydroxy-4methylthio)buttersäure
+Erdöl: ≤ 1 %
+Methionin- Zinkchelat (1:2)
+Pulver mit einem Mindestgehalt an 78 % DL- Methionin
+und einem Zinkgehalt zwischen 17,5 % und 18,5 %
+Charakterisierung des Wirkstoffs
+Methionin-Zinkchelat: ZinkMethionin 1:2 (Zn(Met) 2)
+Chemische Formel: C 10H
+20N 2O 4S 2Zn
+CAS-Nummer: 151214-86-7
+Zinkbislysinat
+Pulver oder Granulat mit
+einem Mindestgehalt von
+13,5 % Zink und einem
+Mindestgehalt von 85,0 %
+Lysin.
+Zink in Form von Zinkchelat
+von Bislysinat: mindestens
+85 %.
+
+Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
+Hinweise zur Anwendersicherheit: Beim Umgang mit dem
+Zusatzstoff sind Atemschutz,
+Schutzbrille und Handschuhe zu
+tragen.
+Der Beitrag des Zusatzstoffs zur
+Versorgung mit Methionin über
+die Nahrung sollte berücksichtigt
+werden.
+
+Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
+Zinkbislysinat darf in Verkehr
+gebracht und als Zusatzstoff in
+Form einer Zubereitung verwendet werden.
 
 916.307.1
 
@@ -8282,104 +7495,85 @@ Futtermittelzusatzstoff
 
 5
 
-6
-
-7
-
-8
-
-ZinkchloridhydroxidMonohydrat
-Aminosäuren-Zinkchelat,
-Hydrat
-
-Zn5(OH)8Cl2 · (H2O)
-
-samt)
-Andere Tierarten 150
-(insgesamt)
-
-–
-
 4
 
-3b609
-
-Zn(x)1–3 · nH2O
-(x = Anion von Aminosäuren
-aus hydrolisiertem Sojaprotein), Molekulargewicht
-höchstens 1500
-Glycin-Zinkchelat-Hydrat
-Zn (x)1–3 · nH2O
-(x = Anion des synthetischen
-Glycins)
-Zinkchelat des Hydroxyanalogs Zinkchelat des Hydroxyanavon Methionin
-logs von Methionin mit einem
-Gehalt von 17,5 %—18 %
-Zink und 81 % (2-Hydroxy-4methylthio)buttersäure
-Erdöl: ≤ 1 %
-
-3b6.10
-
-3b8.10
-
-69
-
 Chemische Bezeichnung
-
-3
-
-b
-
-3
-
-b
-
-E7
-Molybdän
-– Mo
-E8
-Selen – Se
 
 Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
 Feuchtigkeitsgehalt
 
 Sonstige Bestimmungen
 
-–
+6
 
-–
-Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
-Hinweise zur Anwendersicherheit: Beim Umgang mit dem
-Zusatzstoff sind Atemschutz,
-Schutzbrille und Handschuhe
-zu tragen.
+7
+
+8
+
+Charakterisierung des Wirkstoffs:
+Zinkchelat von Bislysinat-HCl
+Chemische Formel:
+Zn(C6H13N2O2)2 × 2HCl ×
+2H2O
+CAS-Nummer: 23333-98-4
+
+3b8.10
+
+73
+
+3
+
+b
+
+3
+
+b
 
 Natriummolybdat
+E7
+Molybdän
+– Mo
+E8
+Natriumselenit
+Selen – Se Sel-Plex
+Selen in organischer Form aus
+Saccharomyces cerevisiae
+CNCM I-3060 (inaktivierte
+Selenhefe)
+
+Für Verwender des Zusatzstoffs
+und der Vormischungen in
+Futtermittelbetrieben müssen
+operative Verfahren und angemessene organisatorische Massnahmen festgelegt werden, um
+Gefahren beim Einatmen und bei
+Berührungen mit der Haut und
+den Augen zu vermeiden. Wenn
+die Gefahren mit diesen Verfahren und Massnahmen nicht auf
+ein vertretbares Mass reduziert
+werden können, muss bei der
+Handhabung des Zusatzstoffs
+und der Vormischungen eine
+geeignete persönliche Schutzausrüstung getragen werden.
 
 Na2MoO4 · 2H2O
 
 Alle Tierarten
 2,5 (insgesamt)
 
-Natriumselenit
-Sel-Plex
-Selen in organischer Form aus
-Saccharomyces cerevisiae
-CNCM I-3060 (inaktivierte
-Selenhefe)
-
 Na2SeO3
 Selen in organischer Form,
 hauptsächlich Selenmethionin
 (63 %), und Selenverbindungen mit niedrigem Molekulargewicht (34–36 %) mit einem
+Gehalt von 2000–2400 mg
+Se/kg
 
 Alle Tierarten
 0,5 (insgesamt)
 
 Betrifft:
 – 3b8.10, 3b8.11, 3b8.12,
-3b814, 3b815
-1. Der Zusatzstoff wird Futtermitteln als Vormischung
+3b813, 3b814, 3b815
+1. Der Zusatzstoff wird Futtermitteln als Vormischung beigegeben.
 
 916.307.1
 
@@ -8417,9 +7611,9 @@ Selenmethionin aus Saccharomyces cerevisiae
 CNCM I-3399
 (inaktivierte Selenhefe)
 
-46
+40
 
-70
+74
 
 Chemische Bezeichnung
 
@@ -8430,24 +7624,21 @@ Feuchtigkeitsgehalt
 
 7
 
-Gehalt von 2000–2400 mg
-Se/kg
 (97–99 % Selen in organischer
 Form)
-Analysemethode46:
+Analysemethode40:
 Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
 (AAS) oder Hydrid-AAS
 Charakterisierung des Wirkstoffs:
 Selen in organischer Form,
 hauptsächlich Selenmethionin
-(63 %) Inhalt von 2000–2400
+(63 %) Inhalt von 2000–3500
 mg Se/kg (97–99 % Selen in
 organischer Form)
 Analysemethode:
 Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
 (AAS) oder Hydrid-AAS
-Charakterisierung des
-Zusatzstoffs:
+Charakterisierung des Zusatzstoffs:
 Selen in organischer Form,
 hauptsächlich Selenmethionin
 (63 %) Inhalt von 2000–
@@ -8458,13 +7649,12 @@ Sonstige Bestimmungen
 
 8
 
-beigegeben.
-2. Zur Sicherheit der Anwender: Atemschutz, Schutzbrille
-und Handschuhe während der
-Handhabung.
+2. Zur Sicherheit der Anwender:
+Atemschutz, Schutzbrille und
+Handschuhe während der Handhabung.
 3. Maximale Supplementierung
-mit organischem Selen: 0,20
-mg Se/kg Alleinfuttermittel mit
+mit organischem Selen: 0,20 mg
+Se/kg Alleinfuttermittel mit
 einem Feuchtigkeitsgehalt von
 12 %.
 
@@ -8492,15 +7682,21 @@ Futtermittelzusatzstoff
 
 5
 
-3b814
-
-71
-
 4
+
+3b813
+
+Selemax 1000/2000
+Plexomin Se 2300
+Selenomethionin
+
+3b814
 
 Selisseo
 Hydroxy-Analog
 von Selenmethionin
+
+75
 
 Chemische Bezeichnung
 
@@ -8516,23 +7712,27 @@ Sonstige Bestimmungen
 8
 
 Charakterisierung des Wirkstoffs:
-Selenmethionin aus Saccharomyces cerevisiae CNCM I3399 (inaktivierte Selenhefe)
+Selenmethionin aus Saccharomyces cerevisiae CNCM
+I-3399 (inaktivierte Selenhefe)
 Analysemethode:
 Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
 (AAS) oder Hydrid-AAS
+Zubereitung aus Selen in
+organischer Form:
+Selengehalt: 1 000 bis 2 650
+mg Se/kg
+Selen in organischer Form >
+98 % des enthaltenen Selens
+Selenomethionin > 70 % des
+enthaltenen Selens
+Charakterisierung des Wirkstoffs Selenomethionin aus
+Saccharomyces cerevisiae
+NCYC R646
 Feste und flüssige Zubereitung
 von Hydroxy-Analog von
 Selenmethionin
 Selengehalt: 18000–24000 mg
 Se/kg
-Organisches Selen > 99 % des
-Gesamtgehalts an Se
-Hydroxy-Analog von Selenmethionin > 98 % des Gesamtgehalts an Se
-Feste Zubereitung: 5 %
-Hydroxy-Analog von Selenmethionin und 95 % Trägerstoff
-Flüssige Zubereitung: 5 %
-Hydroxy-Analog von Selenmethionin und 95 % destilliertes Wasser
-Charakterisierung des Wirk-
 
 916.307.1
 
@@ -8557,6 +7757,8 @@ Futtermittelzusatzstoff
 
 3b815
 
+76
+
 4
 
 L-Selenomethionin
@@ -8576,9 +7778,15 @@ Sonstige Bestimmungen
 
 8
 
-stoffs:
-Organisches Selen aus
-Hydroxy-Analog von Selenmethionin (R,S-2-Hydroxy-4methylselenbutansäure)
+Organisches Selen > 99 % des
+Gesamtgehalts an Se
+Hydroxy-Analog von Selenmethionin > 98 % des Gesamtgehalts an Se
+Feste Zubereitung: 5 %
+Hydroxy-Analog von Selenmethionin und 95 % Trägerstoff
+Flüssige Zubereitung: 5 %
+Hydroxy-Analog von Selenmethionin und 95 % destilliertes Wasser
+Charakterisierung des Wirkstoffs:
+Organisches Selen aus Hydroxy-Analog von Selenmethionin (R,S-2-Hydroxy-4methylselenbutansäure)
 Chemische Formel:
 C5H10O3Se
 CAS-Nr: 873660-49-2
@@ -8586,323 +7794,59 @@ Feste Zubereitung aus LSelenmethionin mit einem
 Selengehalt von < 40 g/kg.
 Charakterisierung des Wirkstoffs: Organisches Selen in
 Form von L-Selenmethionin
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Kennnummer
+
+Kategorie
+
+Funktions- Element
+gruppe
+
+Futtermittelzusatzstoff
+
+1
+
+2
+
+3
+
+5
+
+3.3
+
+Funktionsgruppe: c) Aminosäuren, deren Salze und Analoge
+
+Kennnummer
+
+Kategorie
+
+4
+
+Funktions- Futtermittelzusatzstoff
+Gruppe
+
+Chemische Bezeichnung
+
+Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
+Feuchtigkeitsgehalt
+
+Sonstige Bestimmungen
+
+6
+
+7
+
+8
+
 (2-Amino-4-methylselanylbutansäure) aus chemischer
 Synthese. Chemische Formel:
 C5H11NO2Se
 CAS-Nr.: 3211-76-5 Kristallines Pulver mit LSelenmethionin > 97 % und
 Selen > 39 %
-
-3.2.2 Funktionsgruppe: b) Verbindungen von Spurenelementen, nicht in der Neubeurteilung
-
-72
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktions- Element
-gruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung
-
-Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
-Feuchtigkeitsgehalt
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-Eisen – Fe
-
-Eisen-(II)-chlorid,
-Tetrahydrat
-Eisen-(II)-citrat,
-Hexahydrat
-Eisen-(II)-lactat,
-Trihydrat
-
-FeCl2 · 4H2O
-
-Schafe 500 (insgesamt)
-Heimtiere 1250
-(insgesamt)
-Ferkel bis zu 1
-Woche vor dem
-Absetzen 250 mg/Tag
-sonstige Schweine
-750 (insgesamt)
-andere Tierarten 750
-(insgesamt)
-Equiden: 4 (insgesamt); Milchkühe und
-Legehennen 5 (insgesamt); Fische: 20
-(insgesamt) andere
-Tierarten oder Tierkategorien: 10
-(insgesamt)
-
-–
-
-E1
-
-Fe
-Fe
-
-E2
-
-73
-
-3
-
-b
-
-Jod – I
-I
-
-Calciumjodat, Hexahydrat
-Natriumjodid
-
-Fe3(C6H5O7) · 6H2O
-Fe(C3H5O3)2 · 3H2O
-
-Ca(IO3)2 · 6H2O
-NaI
-
-Sonstige Bestimmungen
-
-–
-–
-
-–
-–
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktions- Element
-gruppe
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-Kupfer Cu
-
-Kupfer-(II)-Methionat
-
-Cu(C5H10NO2S)2
-
-Folgende Erklärungen sind auf
-dem Etikett und in den Begleitpapieren anzubringen:
-* Bei Rindern nach Beginn
-des Wiederkäueralters: Sofern der Kupfergehalt in
-Futtermitteln weniger als
-20 mg/kg beträgt: «Der Kupfergehalt dieses Futtermittels kann bei Rindern, die
-auf Weiden mit hohem
-Molybdän- oder Schwefelgehalt gehalten werden, zu
-Kupfermangel führen».
-** Bei Schafen: Sofern
-der Gehalt an Kupfer in Futtermitteln 10 mg/kg übersteigt: «Der Kupfergehalt
-dieses Futtermittels kann bei
-bestimmten Schafrassen zu
-Vergiftungen führen».
-
-Mangan –
-Mn
-
-Mangan-(II)-carbonat
-
-MnCO3
-
-Mangan-(II,III)-oxid
-
-MnO Mn2O3
-
-Schweine
-– Ferkel bis zu 12
-Wochen: 170 (insgesamt)
-– sonstige Schweine
-25 (insgesamt)
-Rinder*
-– Milchaustauschfuttermittel
-und sonstige
-Alleinfuttermittel
-für Rinder vor
-dem Wiederkäueralter 15 (insgesamt)
-– sonstige Rinder
-35
-(insgesamt)
-Schafe** 15 (insgesamt)
-Fische 25 (insgesamt)
-Schalentiere 50
-(insgesamt)
-sonstige Tierarten 25
-(insgesamt)
-Fische 100 (insgesamt)
-Andere Tierarten 150
-
-E4
-
-E5
-
-74
-
-3
-
-b
-
-Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
-Feuchtigkeitsgehalt
-
-Sonstige Bestimmungen
-
-–
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktions- Element
-gruppe
-
-1
-
-2
-
-3
-
-4
-
-E6
-
-3
-
-b
-
-Zink – Zn
-
-E7
-
-3
-
-b
-
-E8
-
-3
-
-b
-
-Molybdän
-– Mo
-Selen – Se
-
-75
-
-Futtermittelzusatzstoff
-
-Chemische Bezeichnung
-
-Höchstgehalt des Elementes in mg/kg des Alleinfuttermittels mit 12 %
-Feuchtigkeitsgehalt
-
-Sonstige Bestimmungen
-
-7
-
-8
-
-5
-
-6
-
-Mangan-(III)-oxid
-Mangan-(II)-sulfat,
-Tetrahydrat
-Zinklactat, Trihydrat
-Zinkcarbonat
-
-Mn2O3
-MnSO4 · 4H2O
-
-(insgesamt)
-
-Zn(C3H5O3)2 · 3H2O
-ZnCO3
-
-Ammoniummolybdat
-
-(NH4)6Mo7O24 · 4H2O
-
-Heimtiere 250 (insge- –
-samt)
-Fische 200 (insgesamt)
-Milchaustauschfuttermittel 200 (insgesamt)
-Andere Tierarten 150
-(insgesamt)
-2,5 (insgesamt)
-–
-
-Natriumselenat
-
-Na2SeO4
-
-Alle Tierarten
-0,5 (insgesamt)
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-3.3
-Kennnummer
-
-Funktionsgruppe: c) Aminosäuren, deren Salze und Analoge
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-Gruppe
 
 Beschreibung
 
@@ -8935,67 +7879,12 @@ DL-Methionin,
 technisch rein
 
 Methionin: min. 99 %
-IUPAC-Bezeichnung: 2Amino-4(methylthio)buttersäure
+IUPAC-Bezeichnung:
+2-Amino-4(methylthio)buttersäure
 CAS-Nr.: 59-51-8
 C5H11NO2S
 
-3.1.3
-
-3
-
-c
-
-Zink-Methionin, technisch
-rein
-[CH3S(CH2)2-CH(NH2)COO]2Zn
-
-Wasser
-DL-Methionin
-
-DL-Methionin
-Zink
-
-min. 80 %
-max. 18,5 %
-
-3.1.4
-
-3
-
-c
-
-Zink-Methionin für
-Rinder, Schafe und
-Ziegen mit Pansenfunktion (ZinkMethionin)
-DL-MethioninNatrium-Konzentrat,
-flüssig
-
-Wasser
-DL-Methionin
-
-DL-Methionin
-Natrium
-
-min. 40 %
-min. 6,2 %
-
-3.1.5
-
-3
-
-c
-
-DL-Methionin-NatriumKonzentrat, flüssig, technisch
-rein
-[CH3S(CH2)2-CH(NH2)COO]Na
-DL-Methionin, technisch
-rein, geschützt durch Copolymere Vinylpyridinestyrene
-
-76
-
-DL-Methionin,
-pansengeschützt, für
-Wiederkäuer (DLMethionin, pansengeschützt)
+77
 
 8
 
@@ -9014,12 +7903,9 @@ der Zusatzstoff über das
 Trinkwasser verabreicht
 wird, ist ein Proteinüberschuss zu vermeiden.»
 
-Wasser
-DL-Methionin
-
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
 Kennnummer
 
@@ -9034,9 +7920,70 @@ Gruppe
 
 3
 
+3.1.4
+
+3
+
+c
+
+3.1.5
+
+3
+
+c
+
+3.1.6
+
+3
+
+c
+
+DL-Methionin,
+pansengeschützt,
+für Wiederkäuer
+(DL-Methionin,
+pansengeschützt)
+DL-2-Hydroxy-4methyl-mercaptobuttersäure für alle
+Tierarten (HydroxyAnalog von Methionin)
+
+3.1.7
+
+78
+
+3
+
+c
+
+Beschreibung
+
+Obligatorische
+Angaben
+
 4
 
 5
+
+DL-MethioninNatrium-Konzentrat,
+flüssig
+
+DL-Methionin-NatriumKonzentrat, flüssig, technisch
+rein
+[CH3S(CH2)2-CH(NH2)COO]Na
+DL-Methionin, technisch
+rein, geschützt durch Copolymere Vinylpyridinestyrene
+
+Calciumsalz der DL2-Hydroxy-4-methylmercapto-buttersäure
+für alle Tierarten
+(Calciumsalz des
+Hydroxy-Analogs
+von Methionin)
+
+DL-2-Hydroxy-4-methylmercapto-buttersäure
+CH3-S-(CH2)2-CH(OH)COOH
+
+Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
+
+Bemerkung
 
 6
 
@@ -9046,35 +7993,27 @@ Gruppe
 
 9
 
-3.1.6
-
-3
-
-c
-
-DL-2-Hydroxy-4methyl-mercaptobuttersäure für
-alle Tierarten
-(Hydroxy-Analog
-von Methionin)
-
-DL-2-Hydroxy-4-methylmercapto-buttersäure
-CH3-S-(CH2)2-CH(OH)COOH
-
 Wasser
-Gesamtsäure
-Monomere
-Säure
+DL-Methionin
+
+DL-Methionin
+Natrium
+
+min. 40 %
+min. 6,2 %
 
 Gesamtsäure
 
 min. 85 %
 min. 65 %
 
-Calciumsalz der DL2-Hydroxy-4-methylmercapto-buttersäure
-für alle Tierarten
-(Calciumsalz des
-Hydroxy-Analogs
-von Methionin)
+Wasser
+DL-Methionin
+
+Wasser
+Gesamtsäure
+Monomere
+Säure
 
 Wasser
 Calciumsalz der DL-2Hydroxy-4-methyl-mercapto- Monomere
@@ -9082,10 +8021,14 @@ buttersäure
 Säure
 [CH3-S-(CH2)2-CH(OH)COO]2 Ca
 
-Methionin-analoge
+Monomere Säure
 
-Isopropylester des Methioninhydroxyanalogs
-CH3-S-CH2-C(OH)HCOOCH-(CH3)2
+Monomere
+Säure
+Calcium
+
+min. 83 %
+min. 12 %
 
 Angabe auf Etikette oder
 Verpackung von Mischfuttermitteln
@@ -9101,174 +8044,6 @@ Gehalt an monomerer
 Säure
 Anteil des Produktes im
 Futtermittel
-Für Milchkühe:
-Auf der Etikette oder der
-Verpackung des Produkts anzugeben:
-– Isopropylester der
-2-Hydroxy-4 methylthiobuttersäure
-Auf dem Etikett oder der
-Verpackung des Mischfuttermittels anzugeben:
-
-3.1.7
-
-3.1.8
-
-77
-
-3
-
-3
-
-c
-
-c
-
-Beschreibung
-
-Obligatorische
-Angaben
-
-Wasser
-Ester
-
-Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
-
-Monomere Säure
-
-Monomere
-Säure
-Calcium
-
-min. 83 %
-min. 12 %
-
-Monomere
-min 90 %
-Ester, in der
-Trockensubstanz
-max. 1 %
-Feuchtigkeitsgehalt:
-
-Bemerkung
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-Gruppe
-
-Beschreibung
-
-Obligatorische
-Angaben
-
-Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-3.2.1
-
-3
-
-c
-
-L-Lysin
-
-Wasser
-L-Lysin
-
-L-Lysin
-
-min. 98 %
-
-3.2.2
-
-3
-
-c
-
-Wasser
-L-Lysin
-
-L-Lysin
-
-min. 60 %
-
-3.2.3
-
-3
-
-c
-
-Wasser
-L-Lysin
-
-L-Lysin
-
-min. 78 %
-
-3.2.4
-
-3
-
-c
-
-Wasser
-L-Lysin
-
-L-Lysin
-
-min. 22,4 %
-
-78
-
-L-Lysin, technisch rein
-NH2-(CH2)4-CH(NH2)COOH
-L-Lysin-Konzentrat, Basisches L-Lysin-Konzenflüssig
-trat, flüssig, aus der Fermentation von Saccharose,
-Melasse, Stärkeprodukten
-und ihren Hydrolysaten
-NH2-(CH2)4-CH(NH2)COOH
-L-Lysin-MonohydL-Lysin-Monohydrochlorid,
-rochlorid
-technisch rein
-(L-Lysin-HCl)
-NH2-(CH2)4-CH(NH2)COOH · HCI
-L-Lysin-Monohydro- L-Lysin-Monohydrochloridchlorid-Konzentrat,
-Konzentrat, flüssig, aus der
-flüssig (L-Lysin-HCl, Fermentation
-flüssig)
-von Saccharose, Melasse,
-Stärkeprodukte und ihren
-Hydrolysaten
-NH2-(CH2)4-CH(NH2)COOH · HCI
-
-Bemerkung
-9
-
-– Methioninanalog:
-Isopropylester der 2Hydroxy-4-methylthio-Buttersäure
-– Prozentsatz des
-Methioninanaloggehalts im Futtermittel
 
 916.307.1
 
@@ -9291,64 +8066,56 @@ Gruppe
 
 5
 
-3.2.5
+3.1.8
 
 3
 
 c
 
-L-Lysin-Sulfat
-und seine Nebenprodukte aus der Fermentation
-(L-Lysin-Sulfat mit
-Fermentationsprodukten)
+Methionin-analoge
 
-3.3.1
+Isopropylester des Methioninhydroxyanalogs
+CH3-S-CH2-C(OH)HCOOCH-(CH3)2
+
+3.2.2
 
 3
 
 c
 
-L-Threonin
+L-Lysin-Konzentrat,
+flüssig
 
 Wasser
-L-Threonin
+L-Lysin
 
-3c3.7.
-1
+L-Lysin
 
-3
+min. 60 %
 
-c
-
-L-Valin
-
-3.4.1
+3.2.3
 
 3
 
 c
 
-L-Tryptophan
+L-Lysin-Monohydrochlorid
+(L-Lysin-HCl)
 
-L-Lysin-Sulfat und seine
-Nebenprodukte aus der
-Fermentation von Zuckersirup, Melasse, Getreide,
-Stärkeprodukten und ihren
-Hydrolysaten mit Corynebacterium glutamicum [NH2(CH2)4-CH(NH2)-COOH]2 ·
-H2SO4
-L-Threonin,
+Basisches L-Lysin-Konzentrat, flüssig, aus der Fermentation von Saccharose,
+Melasse, Stärkeprodukten
+und ihren Hydrolysaten
+NH2-(CH2)4-CH(NH2)COOH
+L-Lysin-Monohydrochlorid,
 technisch rein
-CH3-CH(OH)-CH(NH2)COOH
-L-Val in mit einem Reinheitsgrad von mindestens 98
-% (in der Trockensubstanz),
-hergestellt aus Escherichia
-coli (K-12 AG314) FERM
-ABP-10640
-C5H11NO2
-L-Tryptophan,
-technisch rein
-(C8H5NH)-CH2-CH-COOH
-NH2
+NH2-(CH2)4-CH(NH2)COOH · HCI
+
+Wasser
+L-Lysin
+
+L-Lysin
+
+min. 78 %
 
 79
 
@@ -9365,9 +8132,140 @@ Bemerkung
 
 7
 
+9
+
+Wasser
+Ester
+
+Monomere
+min. 90 %
+Ester, in der
+Trockensubstanz
+Feuchtigkeitsmax. 1 %
+gehalt:
+
 8
 
+Für Milchkühe:
+Auf der Etikette oder der
+Verpackung des Produkts anzugeben:
+– Isopropylester der
+2-Hydroxy-4 methylthiobuttersäure
+Auf dem Etikett oder der
+Verpackung des Mischfuttermittels anzugeben:
+– Methioninanalog:
+Isopropylester der 2Hydroxy-4-methylthio-Buttersäure
+– Prozentsatz des
+Methioninanaloggehalts im Futtermittel
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
+Kennnummer
+
+Kategorie
+
+Funktions- Futtermittelzusatzstoff
+Gruppe
+
+Beschreibung
+
+1
+
+2
+
+3
+
+4
+
+5
+
+3.2.4
+
+3
+
+c
+
+L-Lysin-Monohydrochlorid-Konzentrat,
+flüssig (L-Lysin-HCl,
+flüssig)
+
+3.2.5
+
+3
+
+c
+
+3.3.1
+
+3
+
+c
+
+3c3.7.
+1
+
+3
+
+c
+
+3.4.1
+
+3
+
+c
+
+80
+
+L-Lysin-MonohydrochloridKonzentrat, flüssig, aus der
+Fermentation von Saccharose, Melasse, Stärkeprodukte
+und ihren Hydrolysaten
+NH2-(CH2)4-CH(NH2)COOH · HCI
+L-Lysin-Sulfat und
+L-Lysin-Sulfat und seine
+seine Nebenprodukte Nebenprodukte aus der
+aus der Fermentation Fermentation von Zucker(L-Lysin-Sulfat mit
+sirup, Melasse, Getreide,
+FermentationsproStärkeprodukten und ihren
+dukten)
+Hydrolysaten mit Corynebacterium glutamicum [NH2(CH2)4-CH(NH2)-COOH]2 ·
+H2SO4
+L-Threonin
+L-Threonin, technisch rein
+CH3-CH(OH)-CH(NH2)COOH
+L-Valin
+L-Val in mit einem Reinheitsgrad von mindestens 98
+% (in der Trockensubstanz),
+hergestellt aus Escherichia
+coli (K-12 AG314) FERM
+ABP-10640
+C5H11NO2
+L-Tryptophan
+L-Tryptophan, technisch rein
+(C8H5NH)-CH2-CH-COOH
+NH2
+
+Obligatorische
+Angaben
+
+Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
+
+Bemerkung
 9
+
+6
+
+7
+
+8
+
+Wasser
+L-Lysin
+
+L-Lysin
+
+min. 22,4 %
 
 Wasser
 L-Lysin
@@ -9375,6 +8273,9 @@ L-Lysin
 L-Lysin
 
 min. 40 %
+
+Wasser
+L-Threonin
 
 L-Threonin
 
@@ -9395,7 +8296,7 @@ min. 98 %
 
 916.307.1
 
-Landwirtschaftliche Produktion
+Futtermittelbuch-Verordnung
 
 Kennnummer
 
@@ -9413,6 +8314,12 @@ Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
 
 Bemerkung
 
+6
+
+7
+
+9
+
 1
 
 2
@@ -9423,12 +8330,6 @@ Bemerkung
 
 5
 
-6
-
-7
-
-9
-
 3c370
 
 3
@@ -9437,8 +8338,9 @@ c
 
 L-Valin
 
-L-Valin, mindestens 98 % (in Wasser
-der Trockensubstanz)
+Wasser
+L-Valin, mindestens 98 %
+(in der Trockensubstanz)
 L-Valin
 2-Amino-3methylbutansäure, hergestellt
 aus Corynebacterium glutamicum (KCCM 80058)
@@ -9455,20 +8357,16 @@ gruppe
 
 Beschreibung
 
-3c3.7.2 3
+Zugelassene
+Tierarten
+
+Mindestgehalt
+
+Höchstgehalt
 
 c
-
-Guanidinoessigsäure
-
-3c305
-
-c
-
-L-Methionin
 
 Guanidinoessigsäure mit
-Masthühner
 einem Reinheitsgrad von
 mindestens 98 % (bezogen
 auf die Trockenmasse)
@@ -9478,31 +8376,8 @@ durch chemische Synthese
 mit
 ≤ 0,5 % Dicyanamid
 ≤ 0,03 % Cyanamid
-L-Methionin mit einer
-Reinheit von mindestens
-98,5 %, durch Fermentierung
-mit Escherichia coli (KCCM
-11252P und KCCM 11340P)
-hergestelltes L-Methionin
-[(2S)-2-Amino-4(methylthio)-Buttersäure]
 
-80
-
-3
-
-Zugelassene
-Tierarten
-
-8
-
-Der Feuchtigkeitsgehalt
-ist anzugeben.
-
-Mindestgehalt
-
-Höchstgehalt
-
-Sonstige Bestimmungen
+Masthühner
 
 600 mg/kg
 Alleinfuttermittel mit 88 % TS
@@ -9514,20 +8389,40 @@ mit 88 % TS
 Der Zusatzstoff wird
 Futtermitteln als Vormischung beigegeben.
 
-L-Methionin kann auch
-in Trinkwasser verwendet werden.
-Obligatorischer Hinweis
-auf der Kennzeichnung
-des Zusatzstoffs und der
-Vormischungen: «Falls
+3c3.7.2 3
+
+81
+
+Guanidinoessigsäure
+
+8
+
+Der Feuchtigkeitsgehalt
+ist anzugeben.
+
+Sonstige Bestimmungen
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaftliche Produktion
 
-Chemische Formel:
-C5H11NO2S
-CAS-Nr.: 63-68-3
+Kennnummer
+
+Kategorie
+
+Funktions- Futtermittelzusatzstoff
+gruppe
+
+Beschreibung
+
+3c305
+
+3
+
+c
+
+L-Methionin
+
 3b611
 
 3
@@ -9536,6 +8431,16 @@ c
 
 MethioninZinkchelat (1:2)
 
+L-Methionin mit einer
+Reinheit von mindestens
+98,5 %, durch Fermentierung
+mit Escherichia coli (KCCM
+11252P und KCCM 11340P)
+hergestelltes L-Methionin
+[(2S)-2-Amino-4(methylthio)-Buttersäure]
+Chemische Formel:
+C5H11NO2S
+CAS-Nr.: 63-68-3
 Pulver mit einem Mindestgehalt an 78 % DL-Methionin
 und einem Zinkgehalt
 zwischen 17,5 % und 18,5 %
@@ -9544,35 +8449,54 @@ Chemische Formel:
 C10H20N2O4S2Zn
 CAS-Nr.: 151214-86-7
 
+82
+
+Zugelassene
+Tierarten
+
+Mindestgehalt
+
+Höchstgehalt
+
+Sonstige Bestimmungen
+
+L-Methionin kann auch
+in Trinkwasser verwendet werden.
+Obligatorischer Hinweis
+auf der Kennzeichnung
+des Zusatzstoffs und der
+Vormischungen: «Falls
+der Zusatzstoff über das
+Trinkwasser verabreicht
+wird, ist ein Proteinüberschuss zu vermeiden.»
 Heimtiere
 Fische
 Andere Tierarten
-Milchaustauschfuttermittel
-(Allein- und
-Ergänzungsfuttermittel)
+Milchaustauschfuttermittel (Alleinund Ergänzungsfuttermittel)
 
 250 (insgesamt)
 200 (insgesamt)
 150 (insgesamt)
 200 (insgesamt)
 
-der Zusatzstoff über das
-Trinkwasser verabreicht
-wird, ist ein Proteinüberschuss zu vermeiden.»
 Der Zusatzstoff wird
 Futtermitteln als Vormischung beigegeben.
 Zur Sicherheit der
 Anwender: Atemschutz,
 Schutzbrille und Handschuhe während der
 Handhabung.
-Der Beitrag des
-Zusatzstoffs zur Versorgung mit Methionin über
-die Nahrung sollte
-berücksichtigt werden.
+Der Beitrag des Zusatzstoffs zur Versorgung
+mit Methionin über die
+Nahrung sollte berücksichtigt werden.
+
+916.307.1
+
+Futtermittelbuch-Verordnung
 
 3.4
+
 Funktionsgruppe: d) Harnstoff und seine Derivate
-3.4.1 Funktionsgruppe: d) Harnstoff und seine Derivate, in der Neubeurteilung
+
 Kennnummer
 
 Kategorie
@@ -9588,9 +8512,14 @@ Tierkategorie
 
 Höchstgehalt in mg/kg
 Alleinfuttermittel mit
-einem Feuchtigkeitsgehalt von 12 %
+einem Feuchtigkeitsgehalt
+von 12 %
 
 Bemerkung
+
+7
+
+8
 
 1
 
@@ -9603,10 +8532,6 @@ Bemerkung
 5
 
 6
-
-7
-
-8
 
 3d1
 
@@ -9622,251 +8547,38 @@ Stickstoffgehalt: 46 %
 Diaminomethanon
 CAS-Nr.: 58069-82-2,
 Chemische Formel:
-
-Wiederkäuer
-mit voll
-entwickeltem
-Pansen
-
-8800
-
-Die Gebrauchsanleitung für den Zusatzstoff
-und Harnstoff enthaltende Futtermittel
-besagt: «Harnstoff darf nur an Tiere mit
-entwickeltem Pansen verfüttert werden. Die
-Dosis von Harnstoff im Futter sollte nach
-und nach bis zur Höchstdosierung gesteigert werden. Die Höchst-dosis sollte nur
-
-81
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-Kennnummer
-
-Kategorie
-
-Funktionsgruppe
-
-Futtermittelzusatzstoff
-
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
-Höchstgehalt in mg/kg
-Alleinfuttermittel mit
-einem Feuchtigkeitsgehalt von 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
 CO(NH2)2
 
-Bemerkung
-
-8
-
-zusammen mit Futter gegeben werden, das
-reich an leicht verdaulichen Kohlehydraten
-und arm an löslichem Stickstoff ist. Höchstens 30 % des Gesamtstickstoffs in der
-Tagesration sollten aus Harnstoff-N stammen.»
-
-3.4.2 Funktionsgruppe: d) Harnstoff und seine Derivate, nicht in der Neubeurteilung
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-Gruppe
-
-1
-
-2
-
-3
-
-4
-
-5
-
-2.1.2.
-
-3
-
-d
-
-Biuret für Rinder,
-Schafe und Ziegen
-mit Pansenfunktion
-(Biuret)
-
-Biuret, technisch rein
-(CONH2)2-NH
-
-82
-
-Beschreibung
-
-Obligatorische
-Angaben
-
-Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
-
-Bemerkung
-
-6
-
-7 Mindestgehalt
-
-8 Höchstgehalt
-
-9
-
-Stickstoff
-
-Biuret
-
-min. 97 %
-
-Angabe auf Etikett oder
-Verpackung von Mischfuttermitteln
-– Bezeichnung des
-Produktes gemäss Spalte 4
-– Anteil des Produktes im
-Futtermittel
-– Anteil an Nichteiweissstickstoff ausgedrückt in
-Rohprotein (in % bezogen auf Gesamtrohprotein)
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzstoff
-Gruppe
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7 Mindestgehalt
-
-8 Höchstgehalt
-
-9
-
-2.1.3.
-
-3
-
-d
-
-Harnstoffphosphat
-für Rinder, Schafe
-und Ziegen mit
-Pansenfunktion
-(Harnstoffphosphat)
-
-Harnstoffphosphat,
-technisch rein
-CO(NH2)2 · H3PO4
-
-Stickstoff
-Phosphor
-
-Stickstoff
-Phosphor
-
-min. 16,5 %
-min. 18 %
-
-2.1.4.
-
-3
-
-d
-
-Isobutylidendiharnstoff für Rinder,
-Schafe und Ziegen
-mit Pansenfunktion
-(Isobutylidendiharnstoff)
-
-Stickstoff
-Isobutylidendiharnstoff,
-technisch rein
-(CH3)2-(CH)2-(NHCONH2)2
-
-Angabe auf Etikett oder
-Verpackung von Mischfuttermitteln
-– Bezeichnung des
-Produktes gemäss Spalte 4
-– Anteil des Produktes im
-Futtermittel
-– Anteil an Nichteiweissstickstoff ausgedrückt in
-Rohprotein (in % bezogen auf Gesamtrohprotein)
-Angabe auf Etikett oder
-Verpackung von Mischfuttermitteln
-– Bezeichnung des
-Produktes gemäss Spalte 4
-– Anteil des Produktes im
-Futtermittel
-– Anteil an Nichteiweissstickstoff ausgedrückt in
-Rohprotein (in % bezogen auf Gesamtrohprotein)
+Wiederkäuer mit 8800
+voll entwickeltem Pansen
 
 83
 
-Beschreibung
-
-Obligatorische
-Angaben
-
-Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
-
-Stickstoff
-min. 30 %
-Isobutyr-aldehyd min. 35 %
-
-Bemerkung
+Die Gebrauchsanleitung für den Zusatzstoff
+und Harnstoff enthaltende Futtermittel besagt:
+«Harnstoff darf nur an Tiere mit entwickeltem
+Pansen verfüttert werden. Die Dosis von
+Harnstoff im Futter sollte nach und nach bis
+zur Höchstdosierung gesteigert werden. Die
+Höchst-dosis sollte nur zusammen mit Futter
+gegeben werden, das reich an leicht verdaulichen Kohlehydraten und arm an löslichem
+Stickstoff ist. Höchstens 30 % des Gesamtstickstoffs in der Tagesration sollten aus
+Harnstoff-N stammen.»
 
 916.307.1
 
 Landwirtschaftliche Produktion
 
-Anhang 3.147
+Anhang 3.141
 (Art. 4 Abs. 2, 5 Abs. 1, 6 Abs. 3 Bst. b und 10 Bst. b)
 
 Liste der zugelassenen Verwendungszwecke von Futtermitteln
 für besondere Ernährungszwecke (Diätfuttermittelliste)
 Das Verzeichnis der zugelassenen Verwendungszwecke für Diätfuttermittel sowie
-die entsprechenden Ernährungsmerkmale entsprechen den Vorschriften von Anhang 1 der Richtlinie 2008/38/EG48.
+die entsprechenden Ernährungsmerkmale entsprechen den Vorschriften von Anhang 1 der Richtlinie 2008/38/EG42.
 
-47
-48
+41
+42
 
 84
 
@@ -9880,7 +8592,7 @@ Verwendungen von Futtermitteln für besondere Ernährungszwecke, ABl. L 62 vom
 Futtermittelbuch-Verordnung
 
 916.307.1
-Anhang 3.249
+Anhang 3.243
 (Art. 5 Abs. 2)
 
 Anforderungen an Futtermittel, die in Form eines Bolus
@@ -9900,7 +8612,7 @@ die täglich bereitgestellte Menge des Futtermittelzusatzstoffs im Verdauungstra
 den Höchstgehalt des Zusatzstoffs je kg Alleinfuttermittel während des gesamten
 Fütterungszeitraums (langsame Freisetzung) nicht überschreitet.
 
-49
+43
 
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 21. Mai 2014, in Kraft seit
 1. Juli 2014 (AS 2014 1621).
@@ -9911,7 +8623,7 @@ Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 21. Mai 2014, in Kraft seit
 
 Landwirtschaftliche Produktion
 
-Anhang 4.150
+Anhang 4.144
 (Art. 2)
 
 Liste der Stoffe, deren Inverkehrbringen oder Verwendung
@@ -9936,14 +8648,13 @@ auf seine Zweckbestimmung einer besonderen Behandlung mit Pflanzenschutzmitteln 
 
 d.
 
-mit Holzschutzmitteln behandeltes Holz und Sägemehl sowie daraus
-gewonnene Nebenerzeugnisse;
+mit Holzschutzmitteln behandeltes Holz und Sägemehl sowie daraus gewonnene Nebenerzeugnisse;
 
 e.
 
 alle Abfälle, die in den verschiedenen Phasen aus der Behandlung von
 kommunalem, häuslichem oder industriellem Abwasser gewonnen wurden,
-unabhängig davon, ob diese Abfälle weiter verarbeitet wurden und unabhängig vom Ursprung des Abwassers51;
+unabhängig davon, ob diese Abfälle weiter verarbeitet wurden und unabhängig vom Ursprung des Abwassers45;
 
 f.
 
@@ -9966,30 +8677,34 @@ Die folgenden Produkte dürfen nicht zur Produktion von Futtermitteln für Nutzt
 verwendet, nicht als Futtermittel für Nutztiere in Verkehr gebracht und nicht an
 Nutztiere verfüttert werden:
 a.–k. …
-l.
 
-50
-51
+44
+45
 
 86
 
-Hanf oder Produkte davon in jeder Form oder Art.
-
-Bereinigt gemäss Ziff. II der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6401).
+Bereinigt gemäss Ziff. II der V des WBF vom 31. Okt. 2012 (AS 2012 6401) und Ziff. II
+Abs. 2 der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6421).
 Der Begriff «Abwasser» bezieht sich nicht auf «Prozesswasser», d.h. Wasser aus unabhängigen Leitungen in Lebensmittel- oder Futtermittelbetrieben; sofern in diesen Leitungen Wasser geführt wird, darf zur Tierernährung nur genusstaugliches und
 sauberes Wasser geführt werden.
 
 Futtermittelbuch-Verordnung
 
+l.
+
 916.307.1
+
+Hanf oder Produkte davon in jeder Form oder Art für laktierende Tiere, deren Milch zum menschlichen Verzehr bestimmt ist. Hanfsamen und Produkte davon dürfen an andere Nutztiere verfüttert werden, wenn die Anforderungen nach Artikel 20 Buchstabe a der Saat- und Pflanzgut-Verordnung des
+WBF vom 7. Dezember 199846 erfüllt sind.
 
 Teil 3
 Zur Fütterung dürfen tierische Nebenprodukte nur nach den Artikeln 27–34 der
-Verordnung vom 25. Mai 201152 über die Entsorgung von tierischen Nebenprodukten (VTNP) verwendet und in Verkehr gebracht werden.
+Verordnung vom 25. Mai 201147 über die Entsorgung von tierischen Nebenprodukten (VTNP) verwendet und in Verkehr gebracht werden.
 
-52
+46
+47
 
+SR 916.151.1
 SR 916.441.22
 
 87
@@ -10004,11 +8719,8 @@ Anhang 4.2
 Teil 1
 Futtermittel nichttierischen Ursprungs, die verstärkten amtlichen
 Kontrollen unterliegen
-Vorgesehener
-Verwendungszweck:
-Futtermittel
-
-KN-Code53
+Vorgesehener Verwen- KN-Code48
+dungszweck: Futtermittel
 
 Herkunftsland
 
@@ -10025,13 +8737,13 @@ Begleitpapier für die Freigabe der verstärkten Kontrolle
 1 Das
 
 Begleitpapier für die Freigabe der verstärkten Kontrollen muss nach den
-Angaben nach Anhang II der Verordnung (EG) Nr. 669/200954 erstellt werden.
+Angaben nach Anhang II der Verordnung (EG) Nr. 669/200949 erstellt werden.
 
 2 In dieser Verordnung sind die Begriffe nach Absatz 1 wie folgt zu verstehen:
 
-53
+48
 
-54
+49
 
 88
 
@@ -10131,28 +8843,28 @@ Vollständiges Dossier nach Absatz 2.
 
 2 Das Dossier für einen Antrag auf Zulassung eines Futtermittelzusatzstoffs muss
 
-den Anforderungen Anhangs II, III und IV der Verordnung (EG) Nr. 429/200855
+den Anforderungen Anhangs II, III und IV der Verordnung (EG) Nr. 429/200850
 genügen.
 
-55
+50
 
 90
 
-Verordnung (EG) Nr. 429/2008 der Kommission vom 25. April 2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments und
-des Rates hinsichtlich der Erstellung und Vorlage von Anträgen sowie der Bewertung und
+Verordnung (EG) Nr. 429/2008 der Kommission vom 25. April 2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments und des
+Rates hinsichtlich der Erstellung und Vorlage von Anträgen sowie der Bewertung und
 Zulassung von Futtermittelzusatzstoffen, ABl. L 133 vom 22.5.2008, S. 1.
 
 916.307.1
 
 Futtermittelbuch-Verordnung
 
-Anhang 6.156
+Anhang 6.151
 (Art. 17)
 
 Nomenklatur der Futtermittelzusatzstoff-Funktionsgruppen
-1 In die Kategorie «1. Technologische Zusatzstoffe» werden folgende Funktion-
+1 In die Kategorie «1. Technologische Zusatzstoffe» werden folgende Funktions-
 
-sgruppen aufgenommen:
+gruppen aufgenommen:
 a.
 
 Konservierungsmittel: Stoffe oder gegebenenfalls Mikroorganismen, die
@@ -10176,8 +8888,7 @@ Stabilisatoren: Stoffe, die es ermöglichen, den physikalisch-chemischen Zustand
 
 e.
 
-Verdickungsmittel: Stoffe, welche die Viskosität eines Futtermittels
-erhöhen;
+Verdickungsmittel: Stoffe, welche die Viskosität eines Futtermittels erhöhen;
 
 f.
 
@@ -10191,8 +8902,7 @@ Bindemittel: Stoffe, welche die Tendenz der Partikel eines Futtermittels, haften
 h.
 
 Stoffe zur Beherrschung einer Kontamination mit Radionukliden: Stoffe,
-welche die Absorption von Radionukliden verhindern oder ihre
-Ausscheidung fördern;
+welche die Absorption von Radionukliden verhindern oder ihre Ausscheidung fördern;
 
 i.
 
@@ -10212,9 +8922,8 @@ l.
 Vergällungsmittel: Stoffe, die, wenn sie bei der Herstellung verarbeiteter
 Futtermittel verwendet werden, den Herkunftsnachweis für bestimmte Lebensmittel oder Futtermittel-Ausgangsprodukte ermöglichen;
 
-m. Stoffe zur Verringerung der Kontamination von Futtermitteln mit Mykotoxinen: Stoffe, die die Aufnahme von Mykotoxinen unterdrücken oder verringern, ihre Ausscheidung fördern oder ihre Wirkungsweise verändern
-können;
-56
+m. Stoffe zur Verringerung der Kontamination von Futtermitteln mit Mykotoxinen: Stoffe, die die Aufnahme von Mykotoxinen unterdrücken oder verringern, ihre Ausscheidung fördern oder ihre Wirkungsweise verändern können;
+51
 
 Bereinigt gemäss Ziff. II Abs. 1 vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016
 (AS 2016 3351).
@@ -10226,9 +8935,7 @@ n.
 
 Landwirtschaftliche Produktion
 
-Stoffe zur Verbesserung der hygienischen Beschaffenheit: Stoffe oder
-gegebenenfalls Mikroorganismen, die die Hygieneeigenschaften eines Futtermittels durch die Verringerung einer spezifischen mikrobiologischen
-Kontamination positiv beeinflussen.
+Stoffe zur Verbesserung der hygienischen Beschaffenheit: Stoffe oder gegebenenfalls Mikroorganismen, die die Hygieneeigenschaften eines Futtermittels durch die Verringerung einer spezifischen mikrobiologischen Kontamination positiv beeinflussen.
 
 2 In die Kategorie «2. Sensorische Zusatzstoffe» werden folgende Funktionsgruppen
 
@@ -10242,7 +8949,8 @@ iii. Stoffe, welche die Farbe von Zierfischen und -vögeln positiv beeinflussen;
 
 b.
 
-Aromastoffe: Stoffe, deren Zusatz zu Futtermitteln deren Geruch oder Schmackhaftigkeit verbessert.
+Aromastoffe: Stoffe, deren Zusatz zu Futtermitteln deren Geruch oder
+Schmackhaftigkeit verbessert.
 
 3 In
 
@@ -10264,9 +8972,9 @@ d.
 
 Harnstoff und seine Derivate.
 
-4 In die Kategorie «4. Zootechnische Zusatzstoffe» werden folgende Funktionsgrup-
+4 In
 
-pen aufgenommen:
+die Kategorie «4. Zootechnische Zusatzstoffe» werden folgende Funktionsgruppen aufgenommen:
 a.
 
 Verdaulichkeitsförderer: Stoffe, die bei der Verfütterung an Tiere durch ihre
@@ -10300,7 +9008,7 @@ bestimmte Substanzen mit kokzidiostatischer und histomonostatischer Wirkung.
 
 Futtermittelbuch-Verordnung
 
-Anhang 6.257
+Anhang 6.252
 (Art. 15)
 
 Allgemeine Verwendungsbedingungen
@@ -10321,7 +9029,8 @@ angestrebten Wirkung.
 3.
 
 Ergänzungsfuttermittel, die wie angegeben verdünnt werden, dürfen keinen
-höheren Gehalt an Zusatzstoffen aufweisen als den für Alleinfuttermittel festgelegten Gehalt.
+höheren Gehalt an Zusatzstoffen aufweisen als den für Alleinfuttermittel
+festgelegten Gehalt.
 
 4.
 
@@ -10330,13 +9039,12 @@ dem Wort «VORMISCHUNG» in deutlich lesbarer Form die Worte «mit Silierzusatzs
 
 5.
 
-Technologische Zusatzstoffe oder andere Stoffe oder Erzeugnisse, die in
-Zusatzstoffen enthalten sind, die aus Zubereitungen bestehen, dürfen nur die
-physikalisch-chemischen Eigenschaften des Wirkstoffs der Zubereitung
-verändern und müssen entsprechend ihren Zulassungsbedingungen verwendet werden, wenn solche Bedingungen vorliegen.
+Technologische Zusatzstoffe oder andere Stoffe oder Erzeugnisse, die in Zusatzstoffen enthalten sind, die aus Zubereitungen bestehen, dürfen nur die
+physikalisch-chemischen Eigenschaften des Wirkstoffs der Zubereitung verändern und müssen entsprechend ihren Zulassungsbedingungen verwendet
+werden, wenn solche Bedingungen vorliegen.
 Die physikalisch-chemische und biologische Verträglichkeit der Bestandteile der Zubereitung ist im Hinblick auf das Zustandekommen der angestrebten Wirkung sicherzustellen.
 
-57
+52
 
 Bereinigt gemäss Ziff. II Abs. 1 vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016
 (AS 2016 3351).
@@ -10368,66 +9076,65 @@ gemäss Anhang 1.1, 1.2, 8.2 und 8.3 abweicht, gelten folgende Toleranzen:
 a.
 
 bei Rohölen und -fetten, Rohprotein und Rohasche:
-i. ±3 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+i. ± 3 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von 24 % oder mehr,
-ii. ±12,5 % des angegebenen Gehalts bei angegebenen Gehalten von 8 %
+ii. ± 12,5 % des angegebenen Gehalts bei angegebenen Gehalten von 8 %
 bis weniger als 24 %,
-iii. ±1 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+iii. ± 1 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von weniger als 8 %;
 
 b.
 
 bei Rohfaser, Zucker und Stärke:
-i. ±3,5 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+i. ± 3,5 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von 20 % oder mehr,
-ii. ±17,5 % des angegebenen Gehalts bei angegebenen Gehalten von 10 %
+ii. ± 17,5 % des angegebenen Gehalts bei angegebenen Gehalten von 10 %
 bis weniger als 20 %,
-iii. ±1,7 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+iii. ± 1,7 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von weniger als 10 %;
 
 c.
 
 bei Calcium, salzsäureunlöslicher Asche, Gesamtphosphor, Natrium, Kalium
 und Magnesium:
-i. ±1 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+i. ± 1 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von 5 % oder mehr,
-ii. ±20 % des angegebenen Gehalts bei angegebenen Gehalten von 1 % bis
-weniger als 5 %,
-iii. ±0,2 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+ii. ± 20 % des angegebenen Gehalts bei angegebenen Gehalten von 1 %
+bis weniger als 5 %,
+iii. ± 0,2 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von weniger als 1 %;
 
 d.
 
 bei Feuchte:
-i. ±8 % des angegebenen Gehalts bei angegebenen Gehalten von 12,5 %
+i. ± 8 % des angegebenen Gehalts bei angegebenen Gehalten von 12,5 %
 oder mehr,
-ii. ±1 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+ii. ± 1 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von 5 % bis weniger als 12,5 %,
 
 916.307.1
 
 Futtermittelbuch-Verordnung
 
-iii. ±20 % des angegebenen Gehalts bei angegebenen Gehalten von 2 % bis
-weniger als 5 %,
-iv. ±0,4 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
+iii. ± 20 % des angegebenen Gehalts bei angegebenen Gehalten von 2 %
+bis weniger als 5 %,
+iv. ± 0,4 % der Gesamtmasse oder des Gesamtvolumens bei angegebenen
 Gehalten von weniger als 2 %;
 e.
 
 Toleranzen für die berechneten Nährwerte: beim Energiewert 5 % und beim
 Proteinwert 10 %.
 
-3 Abweichend von Absatz 2 Buchstabe a ist bei Rohölen und -fetten sowie Rohpro-
+3 Abweichend von Absatz 2 Buchstabe a ist bei Rohölen und -fetten sowie Roh-
 
-tein in Heimtierfuttermitteln, für die der angegebene Gehalt weniger als 16 %
+protein in Heimtierfuttermitteln, für die der angegebene Gehalt weniger als 16 %
 beträgt, eine Abweichung von ±2 % der Gesamtmasse oder des Gesamtvolumens
 zulässig.
 4 Abweichend
 
 von Absatz 2 beträgt die zulässige Abweichung nach oben vom
 angegebenen Gehalt bei Rohölen und -fetten, Zucker, Stärke, Calcium, Natrium,
-Kalium, Magnesium, Energiewert und Proteinwert das Doppelte der in den
-Absätzen 2 und 3 festgelegten Toleranz.
+Kalium, Magnesium, Energiewert und Proteinwert das Doppelte der in den Absätzen 2 und 3 festgelegten Toleranz.
 
 5 Abweichend von Absatz 2 gelten die Toleranzen für salzsäureunlösliche Asche
 
@@ -10447,13 +9154,6 @@ unterschreitend
 
 überschreitend
 
-Rohprotein (ausgenommen
-Heimtierfuttermittel)
-
-unter 8
-8 bis unter 24
-24 und mehr
-
 1,0 Einheiten
 12,5 %
 3,0 Einheiten
@@ -10462,9 +9162,7 @@ unter 8
 12,5 %
 3,0 Einheiten
 
-Rohprotein (Heimtierfuttermittel)
-
-unter 16
+Rohprotein (Heimtierfuttermittel) unter 16
 16 bis unter 24
 24 und mehr
 
@@ -10476,10 +9174,8 @@ unter 16
 12,5 %
 3,0 Einheiten
 
-Rohfett (ausgenommen
-Heimtierfuttermittel)
-
-unter 8
+Rohfett (ausgenommen Heimtier- unter 8
+futtermittel)
 8 bis unter 24
 24 und mehr
 
@@ -10532,6 +9228,11 @@ unter 10
 1,7 Einheiten
 17,5 %
 3,5 Einheiten
+
+Rohprotein (ausgenommen Heim- unter 8
+tierfuttermittel)
+8 bis unter 24
+24 und mehr
 
 95
 
@@ -10681,17 +9382,15 @@ Energiewert
 Proteinwert
 
 sofern nicht durch
-eine amtliche
-Methode anders
-vorgeschrieben
+eine amtliche Methode anders vorgeschrieben
+
+96
 
 5%
 10 %
 
 10 %
 20 %
-
-96
 
 Futtermittelbuch-Verordnung
 
@@ -10705,16 +9404,15 @@ gen ein. Sie gelten für Futtermittelzusatzstoffe in der Liste der Futtermittelz
 1b Hinsichtlich der als analytische Bestandteile aufgeführten Futtermittelzusatzstoffe
 gelten die Toleranzen für die Gesamtmenge, die als garantierte Menge am Ende der
 Mindesthaltbarkeitsdauer des Futtermittels angegeben ist.
-1c Liegt der festgestellte Gehalt eines Futtermittelzusatzstoffs in einem Einzelfuttermittel oder Mischfuttermittel unter dem angegebenen Gehalt, gelten folgende Toleranzen58:
+1c Liegt der festgestellte Gehalt eines Futtermittelzusatzstoffs in einem Einzelfuttermittel oder Mischfuttermittel unter dem angegebenen Gehalt, gelten folgende Toleranzen53:
 
 a.
 
-10 % des angegebenen Gehalts, wenn der angegebene Gehalt 1000 Einheiten
-oder mehr beträgt;
+10 % des angegebenen Gehalts, wenn der angegebene Gehalt 1 000 Einheiten oder mehr beträgt;
 
 b.
 
-100 Einheiten, wenn der angegebene Gehalt 500 bis weniger als 1000 Einheiten beträgt;
+100 Einheiten, wenn der angegebene Gehalt 500 bis weniger als 1 000 Einheiten beträgt;
 
 c.
 
@@ -10723,13 +9421,12 @@ als 500 Einheiten beträgt;
 
 d.
 
-0,2 Einheiten, wenn der angegebene Gehalt 0,5 bis weniger als 1 Einheit
-beträgt;
+0,2 Einheiten, wenn der angegebene Gehalt 0,5 bis weniger als 1 Einheit beträgt;
 
 e.
 
-40 % des angegebenen Gehalts, wenn der angegebene Gehalt weniger als 0,5
-Einheiten beträgt.
+40 % des angegebenen Gehalts, wenn der angegebene Gehalt weniger als
+0,5 Einheiten beträgt.
 
 2 Wurde ein Mindest- und/oder Höchstgehalt eines Zusatzstoffs in einem Futtermit-
 
@@ -10744,9 +9441,9 @@ Gruppe der Mikroorganismen zählenden Futtermittelzusatzstoffen ein Höchstgehal
 im jeweiligen Rechtsakt zur Zulassung dieses Futtermittelzusatzstoffs festgelegt
 wurde, bildet der Höchstgehalt den oberen zulässigen Grenzwert.
 
-58
+53
 
-1 Einheit bedeutet hier 1 mg, 1000 IU, 1 × 109 KBE bzw. 100 Enzymaktivitätseinheiten
+1 Einheit bedeutet hier 1 mg, 1 000 IU, 1 × 109 KBE bzw. 100 Enzymaktivitätseinheiten
 des entsprechenden Futtermittelzusatzstoffs je kg Futtermittel.
 
 97
@@ -10790,14 +9487,12 @@ angegeben, um sicherzustellen, dass der jeweilige Höchstgehalt an Futtermittelz
 98
 
 Unbeschadet der Analyseverfahren kann bei Futtermitteln für Heimtiere der
-Ausdruck «Rohprotein» ersetzt werden durch «Protein», «Rohöle und
-Rohfette» durch «Fettgehalt» und «Rohasche» durch «Ascherückstand» oder
+Ausdruck «Rohprotein» ersetzt werden durch «Protein», «Rohöle und Rohfette» durch «Fettgehalt» und «Rohasche» durch «Ascherückstand» oder
 «anorganischer Stoff».
-
-916.307.1
 
 Futtermittelbuch-Verordnung
 
+916.307.1
 Anhang 8.2
 (Art. 7 und 9)
 
@@ -10807,10 +9502,11 @@ Kapitel I: Kennzeichnung von Futtermittelzusatzstoffen
 1.
 
 Folgende Zusatzstoffe sind mit ihrer spezifischen Bezeichnung gemäss dem
-einschlägigen Rechtsakt zur Zulassung des betreffenden Futtermittelzusatzstoffes, der zugesetzten Menge, der Kennnummer und der entsprechenden Bezeichnung der Funktionsgruppe gemäss Anhang 6.1 oder der Kategorie nach Artikel 25 FMV aufzuführen:
+einschlägigen Rechtsakt zur Zulassung des betreffenden Futtermittelzusatzstoffes, der zugesetzten Menge, der Kennnummer und der entsprechenden
+Bezeichnung der Funktionsgruppe gemäss Anhang 6.1 oder der Kategorie
+nach Artikel 25 FMV aufzuführen:
 a. Zusatzstoffe, für die ein Höchstgehalt für jede beliebige Zieltierart festgelegt ist;
-b. Zusatzstoffe der Kategorien «zootechnische Zusatzstoffe» sowie
-«Kokzidiostatika und Histomonostatika»;
+b. Zusatzstoffe der Kategorien «zootechnische Zusatzstoffe» sowie «Kokzidiostatika und Histomonostatika»;
 c. Zusatzstoffe der Funktionsgruppe «Harnstoff und seine Derivate» der
 Kategorie «ernährungsphysiologische Zusatzstoffe» gemäss Anhang
 6.1.
@@ -10834,16 +9530,25 @@ der in Absatz 1 genannten Form oder teilweise angegeben werden.
 
 5.
 
-Wird ein sensorischer oder ernährungsphysiologischer Futtermittelzusatzstoff gemäss Anhang 6.1 freiwillig angegeben, ist auch die zugesetzte
-Menge anzugeben.
+Wird ein sensorischer oder ernährungsphysiologischer Futtermittelzusatzstoff gemäss Anhang 6.1 freiwillig angegeben, ist auch die zugesetzte Menge anzugeben.
 
 6.
 
 Zählt ein Futtermittelzusatzstoff zu mehr als einer Funktionsgruppe, ist die
 Funktionsgruppe oder Kategorie anzugeben, die beim betreffenden Futtermittel seiner Hauptfunktion entspricht.
 
+99
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
 Kapitel II: Kennzeichnung der analytischen Bestandteile
 1.
+
+2.
+
+100
 
 Die analytischen Bestandteile von Mischfuttermitteln für Nutztiere sind wie
 folgt zu kennzeichnen:
@@ -10859,21 +9564,6 @@ Alleinfuttermittel
 Rohprotein
 Rohfaser
 Rohöle und -fette
-
-Alle Tierarten
-Alle Tierarten
-Alle Tierarten
-
-99
-
-916.307.1
-
-2.
-
-100
-
-Landwirtschaftliche Produktion
-
 Rohasche
 Lysin
 Methionin
@@ -10881,6 +9571,9 @@ Calcium
 Natrium
 Phosphor
 
+Alle Tierarten
+Alle Tierarten
+Alle Tierarten
 Alle Tierarten
 Schweine und Geflügel
 Schweine und Geflügel
@@ -10933,7 +9626,7 @@ Wenn Aminosäuren, Vitamine und/oder Spurenelemente unter der Überschrift «Ana
 
 Futtermittelbuch-Verordnung
 
-Anhang 8.359
+Anhang 8.354
 (Art. 7 Abs. 1 und 9 Abs. 1 Bst. f)
 
 Kennzeichnungsangaben für Einzelfuttermittel und
@@ -10942,24 +9635,21 @@ Kapitel I: Kennzeichnung von Futtermittelzusatzstoffen
 1.
 
 Folgende Zusatzstoffe werden mit ihrer spezifischen Bezeichnung gemäss
-dem einschlägigen Rechtsakt zur Zulassung des betreffenden Futtermittelzusatzstoffes und/oder der Kennnummer, der zugesetzten Menge und der entsprechenden Bezeichnung der Funktionsgruppe gemäss Anhang 6.1 oder
-der Kategorie nach Artikel 25 FMV aufzuführen:
+dem einschlägigen Rechtsakt zur Zulassung des betreffenden Futtermittelzusatzstoffes und/oder der Kennnummer, der zugesetzten Menge und der entsprechenden Bezeichnung der Funktionsgruppe gemäss Anhang 6.1 oder der
+Kategorie nach Artikel 25 FMV aufzuführen:
 a. Zusatzstoffe, für die ein Höchstgehalt für jede beliebige Zieltierart festgelegt ist;
-b. Zusatzstoffe der Kategorien «zootechnische Zusatzstoffe» sowie
-«Kokzidiostatika und Histomonostatika»;
-c. Zusatzstoffe der Funktionsgruppe «Harnstoff und seine Derivate» der
-Kategorie «ernährungsphysiologische Zusatzstoffe» gemäss Anhang
-6.1.
+b. Zusatzstoffe der Kategorien «zootechnische Zusatzstoffe» sowie «Kokzidiostatika und Histomonostatika»;
+c. Zusatzstoffe der Funktionsgruppe «Harnstoff und seine Derivate»
+der Kategorie «ernährungsphysiologische Zusatzstoffe» gemäss Anhang 6.1.
 
 2.
 
 Abweichend von Absatz 1 kann für Zusatzstoffe der Funktionsgruppen
 «Konservierungsmittel», «Antioxidationsmittel» und «Farbstoffe» gemäss
 Anhang 6.1. lediglich die betreffende Funktionsgruppe angegeben werden.
-In diesem Fall werden die Angaben gemäss Absatz 1 von dem für die
-Kennzeichnung verantwortlichen Betrieb auf Anfrage des Käufers mitgeteilt.
+In diesem Fall werden die Angaben gemäss Absatz 1 von dem für die Kennzeichnung verantwortlichen Betrieb auf Anfrage des Käufers mitgeteilt.
 
-59
+54
 
 3.
 
@@ -10980,8 +9670,7 @@ der in Absatz 1 festgelegten Form oder teilweise angegeben werden.
 
 6.
 
-Wird ein sensorischer oder ernährungsphysiologischer Futtermittelzusatzstoff gemäss Anhang 6.1 freiwillig angegeben, ist auch die zugesetzte
-Menge anzugeben.
+Wird ein sensorischer oder ernährungsphysiologischer Futtermittelzusatzstoff gemäss Anhang 6.1 freiwillig angegeben, ist auch die zugesetzte Menge anzugeben.
 
 7.
 
@@ -11073,8 +9762,7 @@ Betrieb zu verwenden]». Die Zulassung solcher Betriebe erfolgt gemäss Artikel 
 
 Soll die Kontamination des Futtermittels durch Reinigung verringert oder
 beseitigt werden, ist zusätzlich folgende Kennzeichnungsangabe zu machen:
-«[Futtermittel mit zu hohem Gehalt an … (Bezeichnung des/der unerwünschten Stoffe(s) gemäss Anhang 10; als Futtermittel erst nach ausreichender
-Reinigung zu verwenden]».
+«[Futtermittel mit zu hohem Gehalt an … (Bezeichnung des/der unerwünschten Stoffe(s) gemäss Anhang 10; als Futtermittel erst nach ausreichender Reinigung zu verwenden]».
 
 103
 
@@ -11082,7 +9770,7 @@ Reinigung zu verwenden]».
 
 Landwirtschaftliche Produktion
 
-Anhang 8.560
+Anhang 8.555
 (Art. 18)
 
 Besondere Kennzeichnungsvorschriften für Vormischungen und
@@ -11131,10 +9819,9 @@ f.
 Aromastoffe:
 – Zusatzmenge in Vormischungen.
 
-2. Zusätzliche Kennzeichnungs- und Informationsvorschriften für bestimmte
-Zusatzstoffe, die aus Zubereitungen bestehen, und für Vormischungen, die solche
+2. Zusätzliche Kennzeichnungs- und Informationsvorschriften für bestimmte Zusatzstoffe, die aus Zubereitungen bestehen, und für Vormischungen, die solche
 Zubereitungen enthalten:
-60
+55
 
 104
 
@@ -11156,12 +9843,12 @@ beigefügt:
 – die spezifische Bezeichnung und die Kennnummer jedes in der
 Zubereitung enthaltenen technologischen Zusatzstoffes, und
 – die Bezeichnung aller anderen in der Zubereitung enthaltenen
-Stoffe oder Erzeugnisse, in absteigender Reihenfolge ihres
-Gewichtsanteils;
+Stoffe oder Erzeugnisse, in absteigender Reihenfolge ihres Gewichtsanteils;
 
 b.
 
-Vormischungen, die Zusatzstoffe enthalten, gemäss Artikel 25 Absatz 1 Buchstaben a–c FMV fallen und aus Zubereitungen bestehen:
+Vormischungen, die Zusatzstoffe enthalten, gemäss Artikel 25 Absatz 1
+Buchstaben a–c FMV fallen und aus Zubereitungen bestehen:
 1. falls zutreffend, Angabe auf der Verpackung oder dem Behälter, dass in
 der Vormischung technologische Zusatzstoffe enthalten sind, die Bestandteil von aus Zubereitungen bestehenden Zusatzstoffen sind und für
 die in der entsprechenden Zulassung Höchstgehalte festgelegt sind,
@@ -11211,16 +9898,17 @@ APDOS (g/kg) = 560 + 0,00033xRP2OS – 5,8230xaRP – 0,00384xRL2OS –
 0,4886xRFOS
 Angabe der Rohnährstoffgehalte in g/kg OS, Angabe von aRP in Prozent
 
-2. Schweine
-Verdauliche Energie Schweine (VES)
-a.
 106
-
-Rohproteingehalt maximal 240 g/kg TS
 
 916.307.1
 
 Futtermittelbuch-Verordnung
+
+2. Schweine
+Verdauliche Energie Schweine (VES)
+a.
+
+Rohproteingehalt maximal 240 g/kg TS
 
 VES (MJ/kg) = – 16.691xRP + 26.992xRL – 25.291xRF + 16.085xNfE –
 433.463xRF2 + 73.372xRPxRL + 301.491xRPxRF + 46.321xRPxNfE
@@ -11259,16 +9947,17 @@ UEK (MJ/kg) = (0,0242xRP + 0,0366xRL + 0,0209xRF + 0,0170xNfE –
 0,00063xMDS*) * vE * 0,98
 * MDS = 0,98 NfE; nur bei Milchprodukten zu berücksichtigen,
 falls MDS  80 g/kg TS
-In Milchaustauschfuttermitteln:
-vE = 0,00095xRPOS + 0,00092xRLOS + 0,00099xNfEOS – 0,01
-RP = N*6,25
-In Einzelfuttermitteln:
+
 107
 
 916.307.1
 
 Landwirtschaftliche Produktion
 
+In Milchaustauschfuttermitteln:
+vE = 0,00095xRPOS + 0,00092xRLOS + 0,00099xNfEOS – 0,01
+RP = N*6,25
+In Einzelfuttermitteln:
 RP = N*6,38
 Vollmilch frisch: vE = 0,97
 Magermilch und Schotte, frisch oder Pulver: vE = 0,96
@@ -11306,7 +9995,6 @@ St
 Zuck
 aRP
 vE
-
 108
 
 = Organische Substanz (TS minus RA)
@@ -11326,21 +10014,21 @@ vE
 Futtermittelbuch-Verordnung
 
 916.307.1
-Anhang 961
+Anhang 956
 (Art. 21 Abs. 2)
 
 Probenahmeverfahren und Analysemethoden
 für die Futtermittelkontrolle
-Die Probenahmeverfahren und Analysemethoden für die Futtermittelkontrolle entsprechen den Anhängen I–VIII der Verordnung (EG) Nr. 152/200962.
+Die Probenahmeverfahren und Analysemethoden für die Futtermittelkontrolle entsprechen den Anhängen I–VIII der Verordnung (EG) Nr. 152/200957.
 
-61
-62
+56
+57
 
-Fassung gemäss Ziff. II Abs. 2 der V des WBF vom 16. Sept. 2016, in Kraft seit
-1. Nov. 2016 (AS 2016 3351).
+Fassung gemäss Ziff. II Abs. 1 der V des WBF vom 18. Okt. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6421).
 Verordnung (EG) Nr. 152/2009 der Kommission vom 27. Januar 2009 zur Festlegung der
-Probenahmeverfahren und Analysemethoden für die amtliche Untersuchung von Futtermitteln. ABl. L 54 vom 26.2.2009, S. 1, zuletzt geändert durch Verordnung (EU)
-Nr. 709/2014, ABl. L 188 vom 27.6.2014, S. 1.
+Probenahmeverfahren und Analysemethoden für die amtliche Untersuchung von Futtermitteln, ABl. L 54 vom 26.2.2009, S. 1; zuletzt geändert durch Verordnung (EU)
+2017/771, ABl. L 115 vom 4.5.2017, S. 22.
 
 109
 
@@ -11348,29 +10036,30 @@ Nr. 709/2014, ABl. L 188 vom 27.6.2014, S. 1.
 
 Landwirtschaftliche Produktion
 
-Anhang 1063
+Anhang 1058
 (Art. 19 Abs. 1, 2 und 3)
 
 Unerwünschte Stoffe in Futtermitteln
 Teil 1
 Höchstgehalte für unerwünschte Stoffe in Futtermitteln
 Die Höchstkonzentrationen an unerwünschten Stoffen in Futtermitteln entsprechen
-den Vorschriften von Anhang I der Richtlinie 2002/32/EG64.
+den Vorschriften von Anhang I der Richtlinie 2002/32/EG59.
 
 Teil 2
-Aktionsgrenzwerte (Auslösewerte) für unerwünschte Stoffe in Futtermitteln
+Aktionsgrenzwerte (Auslösewerte) für unerwünschte Stoffe in
+Futtermitteln
 Die für Futtermittel geltenden Auslösewerte entsprechen den Vorschriften von
 Anhang II der Richtlinie 2002/32/EG. Die Spalte 4 dieses Anhangs enthält die
 Massnahmen, die im Fall einer Überschreitung der Auslösewerte zu treffen sind.
 
 Teil 3
 Höchstgehalte für Rückstände von Pflanzenschutzmitteln
-Die Höchstkonzentrationen an Rückständen von Pflanzenschutzmitteln, die im
-Anhang Ziffer 1 der Verordnung des EDI vom 26. Juni 199565 über Fremd- und
-Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV) aufgeführt
-sind, gelten auch, wenn diese Produkte in der Tierernährung verwendet werden.
-Vorbehalten bleiben die Ausnahmen nach den EU-Bestimmungen, auf die im Anhang Ziffer 1 FIV verwiesen wird. Spezifische Höchstgehalte für Produkte, die nur
-als Futtermittel verwendet werden, sind in der folgenden Tabelle aufgeführt:
+Die Höchstkonzentrationen an Rückständen von Pflanzenschutzmitteln, die in der
+Verordnung des EDI vom 16. Dezember 201660 über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH)
+aufgeführt sind, gelten auch, wenn diese Produkte in der Tierernährung verwendet
+werden; vorbehalten bleiben die Ausnahmen nach den EU-Bestimmungen, auf die in
+der VPRH verwiesen wird. Spezifische Höchstgehalte für Produkte, die nur als
+Futtermittel verwendet werden, sind in der folgenden Tabelle aufgeführt:
 …
 
 …
@@ -11379,26 +10068,26 @@ als Futtermittel verwendet werden, sind in der folgenden Tabelle aufgeführt:
 
 …
 
-63
+58
 
-64
+59
 
-65
+60
 
 110
 
 Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 15. Mai 2013 (AS 2013 1739),
-Ziff. II Abs. 5 der V des WBF vom 21. Mai 2014 (AS 2014 1621) und Ziff. II der V des
-WBF vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1793).
+Ziff. II Abs. 5 der V des WBF vom 21. Mai 2014 (AS 2014 1621), Ziff. II der V des WBF
+vom 20. Mai 2015 (AS 2015 1793) und Ziff. II Abs. 2 der V des WBF vom
+18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6421).
 Richtlinie 2002/32/EG des Europäischen Parlaments und des Rates vom 7. Mai 2002 über
-unerwünschte Stoffe in der Tierernährung, ABl. L 140 vom 30.5.2002, S. 10; zuletzt
-geändert durch die Verordnung (EU) Nr. 2015/186, ABl. L 31 vom 7.2.2015, S. 11.
+unerwünschte Stoffe in der Tierernährung, ABl. L 140 vom 30.5.2002, S. 10; zuletzt geändert durch die Verordnung (EU) Nr. 2015/186, ABl. L 31 vom 7.2.2015, S. 11.
 SR 817.021.23
 
 Futtermittelbuch-Verordnung
 
 916.307.1
-Anhang 1166
+Anhang 1161
 (Art. 20 Abs. 1 und 2)
 
 Anforderungen an die Futtermittelunternehmen, die sich nicht
@@ -11423,7 +10112,7 @@ Der Ausdruck raffiniertes Öl oder Fett bezeichnet Öl oder Fett, das nach einem
 
 Einrichtungen und Ausrüstungen
 
-66
+61
 
 1.
 
@@ -11458,8 +10147,7 @@ Landwirtschaftliche Produktion
 a.
 
 sämtliche bei der Herstellung von Futtermitteln verwendeten Waagen
-und Messgeräte müssen für die Skala der zu ermittelnden Gewichte
-oder Volumen geeignet sein und regelmässig auf Genauigkeit geprüft
+und Messgeräte müssen für die Skala der zu ermittelnden Gewichte oder Volumen geeignet sein und regelmässig auf Genauigkeit geprüft
 werden;
 sämtliche bei der Herstellung von Futtermitteln verwendeten Mischanlagen müssen für die Skala der zu mischenden Gewichte oder Volumen
 geeignet und in der Lage sein, angemessene homogene Mischungen
@@ -11484,8 +10172,9 @@ geeignet sein; die Wasserleitungen müssen aus inertem Material sein.
 
 7.
 
-Abwässer, Abfälle und Regenwasser sind so zu beseitigen, dass die
-Ausrüstungen sowie Sicherheit und Qualität der Futtermittel nicht beeinträchtigt werden. Verunreinigungen und Staubansammlungen sind zu kontrollieren, um das Eindringen von Schädlingen zu verhindern.
+Abwässer, Abfälle und Regenwasser sind so zu beseitigen, dass die Ausrüstungen sowie Sicherheit und Qualität der Futtermittel nicht beeinträchtigt
+werden. Verunreinigungen und Staubansammlungen sind zu kontrollieren,
+um das Eindringen von Schädlingen zu verhindern.
 
 8.
 
@@ -11506,15 +10195,16 @@ schriftlich eindeutig über seine Aufgaben, Verantwortungsbereiche und Befugniss
 zu informieren, insbesondere bei jeder Änderung, damit die gewünschte Qualität der
 betreffenden Erzeugnisse erreicht wird.
 
-Herstellung
-1.
 112
-
-Es ist eine für die Herstellung verantwortliche Fachkraft zu bezeichnen.
 
 Futtermittelbuch-Verordnung
 
 916.307.1
+
+Herstellung
+1.
+
+Es ist eine für die Herstellung verantwortliche Fachkraft zu bezeichnen.
 
 2.
 
@@ -11573,18 +10263,18 @@ zu bezeichnen.
 
 Die Futtermittelunternehmen müssen im Rahmen eines Qualitätskontrollsystems Zugang zu einem Labor mit geeignetem Personal und angemessener
 Ausrüstung haben.
-
-3.
-
-Es ist ein schriftlicher Qualitätskontrollplan zu erstellen und durchzuführen,
-der insbesondere die Kontrolle der kritischen Punkte des Herstellungspro113
+113
 
 916.307.1
 
 Landwirtschaftliche Produktion
 
-zesses, die Verfahren der Stichprobenentnahme und deren Häufigkeit, die
+3.
+
+Es ist ein schriftlicher Qualitätskontrollplan zu erstellen und durchzuführen,
+der insbesondere die Kontrolle der kritischen Punkte des Herstellungsprozesses, die Verfahren der Stichprobenentnahme und deren Häufigkeit, die
 Methoden und die Häufigkeit der Analysen sowie die Beachtung der Spezifikationen von der Verarbeitung der Ausgangserzeugnisse bis zu den Enderzeugnissen – und den Verbleib bei Nichtübereinstimmung mit den Spezifikationen – umfasst.
+
 4.
 
 Vom Hersteller müssen Unterlagen über die im Endprodukt verwendeten
@@ -11598,8 +10288,7 @@ Rückverfolgbarkeit sicherzustellen (regelmässig in dem Fall, dass die Herstell
 versiegelt und so gekennzeichnet, dass sie leicht zu identifizieren sind; sie
 sind unter Lagerbedingungen aufzubewahren, die anomale Änderungen der
 Zusammensetzung der Probe oder Veränderungen der Probe ausschliessen.
-Sie müssen für die zuständigen Behörden während eines Zeitraums verfügbar sein, der dem Verwendungszweck der Futtermittel, für den sie in Verkehr gebracht werden, angemessen ist. Im Falle von Futtermitteln für Heimtiere muss der Futtermittelhersteller nur Proben des Enderzeugnisses
-aufbewahren.
+Sie müssen für die zuständigen Behörden während eines Zeitraums verfügbar sein, der dem Verwendungszweck der Futtermittel, für den sie in Verkehr gebracht werden, angemessen ist. Im Falle von Futtermitteln für Heimtiere muss der Futtermittelhersteller nur Proben des Enderzeugnisses aufbewahren.
 
 Dioxinüberwachung von Ölen, Fetten und daraus hergestellten
 Erzeugnissen
@@ -11610,9 +10299,9 @@ die zur Verwendung in Futtermitteln bestimmt sind, in Verkehr bringen, lassen di
 
 2.
 
-In Ergänzung des Systems «Gefahrenanalyse und kritische Lenkungspunkte» (HACCP) des Futtermittelunternehmers sind die in Ziffer 1
-genannten Untersuchungen mindestens mit folgenden Häufigkeiten durchzuführen (wenn nicht anders angegeben, darf die zu untersuchende Partie
-nicht grösser als 1000 Tonnen sein):
+In Ergänzung des Systems «Gefahrenanalyse und kritische Lenkungspunkte» (HACCP) des Futtermittelunternehmers sind die in Ziffer 1 genannten
+Untersuchungen mindestens mit folgenden Häufigkeiten durchzuführen
+(wenn nicht anders angegeben, darf die zu untersuchende Partie nicht grösser als 1000 Tonnen sein):
 
 2.1
 
@@ -11624,16 +10313,15 @@ Futtermittelunternehmer, die rohe pflanzliche Fette und Öle verarbeiten:
 Ursprungs, ausgenommen Glycerin, Lecithin, Gummen und Erzeugnisse
 gemäss Ziffer 2.1.2;
 
-2.1.2
-
-Fettsäuren aus der chemischen Raffination, Soapstocks, gebrauchte Filterhilfsstoffe, gebrauchte Bleicherden und eingehende Partien an rohem Kokosöl
-werden im Rahmen des HACCP-Systems untersucht und dokumentiert.
-
 114
 
 Futtermittelbuch-Verordnung
 
 916.307.1
+
+2.1.2
+
+Fettsäuren aus der chemischen Raffination, Soapstocks, gebrauchte Filterhilfsstoffe, gebrauchte Bleicherden und eingehende Partien an rohem Kokosöl werden im Rahmen des HACCP-Systems untersucht und dokumentiert.
 
 2.2
 
@@ -11641,9 +10329,9 @@ Futtermittelunternehmer, die tierisches Fett herstellen, einschliesslich Verarbe
 
 2.2.1
 
-Je 5000 Tonnen an tierischem Fett und daraus gewonnenen Erzeugnissen der
-Kategorie 3 gemäss Artikel 7 der Verordnung vom 25. Mai 201167 über die
-Entsorgung von tierischen Nebenprodukten (VTNP) oder aus einem zugelassenen Lebensmittelbetrieb erfolgt.
+Je 5 000 Tonnen an tierischem Fett und daraus gewonnenen Erzeugnissen
+der Kategorie 3 gemäss Artikel 7 der Verordnung vom 25. Mai 201162 über
+die Entsorgung von tierischen Nebenprodukten (VTNP) oder aus einem zugelassenen Lebensmittelbetrieb erfolgt.
 
 2.3
 
@@ -11655,8 +10343,8 @@ Futtermittelunternehmer, die Fischöl herstellen:
 – Erzeugnissen aus Fischöl, ausgenommen raffiniertes Fischöl;
 – Fisch ohne Überwachungshistorie, mit ungeklärtem Ursprung oder mit
 Ursprung in der Ostsee;
-– Fischnebenprodukten aus Betrieben, die Fischerzeugnisse für den menschlichen Verzehr herstellen und die gemäss Lebensmittelgesetzgebung
-nicht zugelassen sind;
+– Fischnebenprodukten aus Betrieben, die Fischerzeugnisse für den
+menschlichen Verzehr herstellen und die gemäss Lebensmittelgesetzgebung nicht zugelassen sind;
 – Blauem Wittling oder Menhaden;
 
 2.3.2
@@ -11665,7 +10353,7 @@ nicht zugelassen sind;
 
 2.3.3
 
-eine repräsentative Analyse je 2000 Tonnen bei Fischöl, das nicht unter
+eine repräsentative Analyse je 2 000 Tonnen bei Fischöl, das nicht unter
 Ziffer 2.3.1 fällt;
 
 2.3.4
@@ -11690,19 +10378,20 @@ worden sind, und an Mischfetten und Mischölen,
 – Glycerin,
 – reine destillierte Fettsäuren aus der Fettspaltung,
 – Erzeugnisse gemäss Ziffer 2.4.1.3,
-2.4.1.3 Rohe Fettsäuren aus der Fettspaltung, mit Glycerol veresterte Fettsäuren,
-Mono- und Diglyceride von Fettsäuren, Salze von Fettsäuren und eingehende Partien an rohem Kokosöl werden im Rahmen des HACCP-Systems untersucht und dokumentiert.
 
-67
+62
 
 SR 916.441.22
 
 115
 
 916.307.1
-2.4.2
 
 Landwirtschaftliche Produktion
+
+2.4.1.3 Rohe Fettsäuren aus der Fettspaltung, mit Glycerol veresterte Fettsäuren,
+Mono- und Diglyceride von Fettsäuren, Salze von Fettsäuren und eingehende Partien an rohem Kokosöl werden im Rahmen des HACCP-Systems untersucht und dokumentiert.
+2.4.2
 
 Unternehmen der Biodieselindustrie, die Futtermittel in den Verkehr bringen:
 
@@ -11731,7 +10420,8 @@ zurückgewonnen worden sind, an Mischfetten und Mischölen sowie an Erzeugnissen
 
 2.5.2
 
-Fettsäuren aus der chemischen Raffination, rohe Fettsäuren aus der Fettspaltung, reine destillierte Fettsäuren aus der Fettspaltung; Filterhilfsstoffe, Bleicherden und Soapstocks werden im Rahmen des HACCP-Systems untersucht und dokumentiert; oder
+Fettsäuren aus der chemischen Raffination, rohe Fettsäuren aus der Fettspaltung, reine destillierte Fettsäuren aus der Fettspaltung; Filterhilfsstoffe,
+Bleicherden und Soapstocks werden im Rahmen des HACCP-Systems untersucht und dokumentiert; oder
 
 2.5.3
 
@@ -11747,25 +10437,22 @@ Tiere, ausgenommen die in Ziffer 2.5 genannten Betriebe:
 2.6.1
 
 100 Prozent der eingehenden Partien an rohem Kokosöl, an tierischen Fetten, die nicht unter Ziffer 2.2 oder 2.7 fallen, an Fischöl, das nicht unter Ziffer 2.3 oder 2.7 fällt, an Ölen und Fetten, die von Lebensmittelunternehmern
-zurückgewonnen worden sind, an Mischfetten und Mischölen sowie an Erzeugnissen aus Ölen und Fetten, ausgenommen:
-– Glycerin,
-– Lecithin,
 
 116
 
 Futtermittelbuch-Verordnung
 
-–
-–
-
 916.307.1
 
-Gummen,
-Erzeugnisse gemäss Ziffer 2.6.2.
-
+zurückgewonnen worden sind, an Mischfetten und Mischölen sowie an Erzeugnissen aus Ölen und Fetten, ausgenommen:
+– Glycerin,
+– Lecithin,
+– Gummen,
+– Erzeugnisse gemäss Ziffer 2.6.2.
 2.6.2
 
-Fettsäuren aus der chemischen Raffination, rohe Fettsäuren aus der Fettspaltung, reine destillierte Fettsäuren aus der Fettspaltung; Filterhilfsstoffe, Bleicherden und Soapstocks werden im Rahmen des HACCP-Systems untersucht und dokumentiert.
+Fettsäuren aus der chemischen Raffination, rohe Fettsäuren aus der Fettspaltung, reine destillierte Fettsäuren aus der Fettspaltung; Filterhilfsstoffe,
+Bleicherden und Soapstocks werden im Rahmen des HACCP-Systems untersucht und dokumentiert.
 
 2.6.3
 
@@ -11791,9 +10478,9 @@ Fettsäuren aus der chemischen Raffination, rohe Fettsäuren aus der Fettspaltun
 
 3.
 
-Fette und Öle, die mit einem anerkannten Prozess raffiniert sind, sodass die
-Maximalwerte nach Anhang 10 Teil 1 (Abschnitt V der Richtlinie
-2002/32/EG68) eingehalten werden, müssen nach den allgemeinen HACCPGrundsätzen nach Artikel 44 FMV analysiert werden.
+Fette und Öle, die mit einem anerkannten Prozess raffiniert sind, sodass
+die Maximalwerte nach Anhang 10 Teil 1 (Abschnitt V der Richtlinie
+2002/32/EG63) eingehalten werden, müssen nach den allgemeinen HACCPGrundsätzen nach Artikel 44 FMV analysiert werden.
 
 4.
 
@@ -11806,13 +10493,8 @@ Jeder Partie an Erzeugnissen, die gemäss Ziffer 2 untersucht wurde, liegt ein
 schriftlicher Nachweis darüber bei, dass diese Erzeugnisse oder alle ihre Bestandteile untersucht oder einem gemäss Ziffer 1 akkreditierten Labor zur
 Untersuchung übermittelt wurden, ausgenommen die Partien an Erzeugnissen gemäss den Ziffern 2.1.2, 2.2.1, 2.3.3, 2.3.4, 2.4.1.3, 2.4.2.3,2.5.2, 2.6.2
 und 2.7.2.
-Aus dem Nachweis über die Untersuchung muss unmissverständlich die
-Verknüpfung zwischen Lieferung und untersuchter Partie bzw. untersuchten
-Partien hervorgehen. Eine Beschreibung dieser Verbindung muss aus den
-Unterlagen über das beim Lieferanten angewandte Rückverfolgbarkeitssystem hervorgehen. Stammt die Lieferung aus mehr als einer Partie oder aus
-mehr als einem Bestandteil, muss der vorzulegende schriftliche Nachweis
 
-68
+63
 
 Siehe Fussnote zu Anhang 10 Teil 1.
 
@@ -11822,6 +10504,11 @@ Siehe Fussnote zu Anhang 10 Teil 1.
 
 Landwirtschaftliche Produktion
 
+Aus dem Nachweis über die Untersuchung muss unmissverständlich die
+Verknüpfung zwischen Lieferung und untersuchter Partie bzw. untersuchten
+Partien hervorgehen. Eine Beschreibung dieser Verbindung muss aus den
+Unterlagen über das beim Lieferanten angewandte Rückverfolgbarkeitssystem hervorgehen. Stammt die Lieferung aus mehr als einer Partie oder aus
+mehr als einem Bestandteil, muss der vorzulegende schriftliche Nachweis
 für jeden Bestandteil der Lieferung gelten. Wenn das ausgehende Erzeugnis
 untersucht wird, ist der Nachweis für die Untersuchung des Erzeugnisses der
 Untersuchungsbericht.
@@ -11849,23 +10536,12 @@ untersucht es stattdessen in Übereinstimmung mit dem HACCP-System.
 Beauftragt ein Futtermittelunternehmer ein Labor mit der Durchführung
 einer Analyse nach Ziffer 1, so muss er das Labor anweisen, die Ergebnisse
 der zuständigen Behörde des Landes, in dem das Labor angesiedelt ist, zu
-melden, wenn die Analyse ergibt, dass die Dioxinhöchstgehalte nach Anhang 10 Teil 1 (Abschnitt V Ziff. 1 und 2 der Richtlinie 2002/32/EG69)
+melden, wenn die Analyse ergibt, dass die Dioxinhöchstgehalte nach Anhang 10 Teil 1 (Abschnitt V Ziffer 1 und 2 der Richtlinie 2002/32/EG64)
 überschritten wurden.
 Beauftragt ein Futtermittelunternehmer ein Labor aus einem Drittstaat mit
 der Durchführung einer Analyse nach Ziffer 1, so informiert er das BLW.
 
-Lagerung und Beförderung
-1.
-
-Verarbeitete Futtermittel sind von nicht verarbeiteten Futtermittel-Ausgangserzeugnissen und -zusatzstoffen getrennt zu halten, um eine Kreuzkontamination der verarbeiteten Futtermittel zu vermeiden; es ist geeignetes
-Verpackungsmaterial zu verwenden.
-
-2.
-
-Futtermittel sind in geeigneten Behältern zu lagern und zu befördern. Sie
-müssen an Orten gelagert werden, die so gestaltet, angepasst und instandgehalten werden, damit gute Lagerungsbedingungen gewährleistet sind, und
-
-69
+64
 
 118
 
@@ -11875,8 +10551,22 @@ Futtermittelbuch-Verordnung
 
 916.307.1
 
+Lagerung und Beförderung
+
+65
+
+1.
+
+Verarbeitete Futtermittel sind von nicht verarbeiteten Futtermittel-Ausgangserzeugnissen und -zusatzstoffen getrennt zu halten, um eine Kreuzkontamination der verarbeiteten Futtermittel zu vermeiden; es ist geeignetes
+Verpackungsmaterial zu verwenden.
+
+2.
+
+Futtermittel sind in geeigneten Behältern zu lagern und zu befördern. Sie
+müssen an Orten gelagert werden, die so gestaltet, angepasst und instandgehalten werden, damit gute Lagerungsbedingungen gewährleistet sind, und
 zu denen nur von den Futtermittelunternehmern ermächtigte Personen Zutritt
 haben.
+
 3.
 
 Die Futtermittel sind so zu lagern und zu befördern, dass sie leicht zu identifizieren sind, damit keine Verwechslung oder Kreuzkontamination möglich
@@ -11891,8 +10581,7 @@ minimiert werden.
 
 5.
 
-Verunreinigungen sind so gering zu halten, dass ein Eindringen von
-Schädlingen möglichst eingeschränkt wird.
+Verunreinigungen sind so gering zu halten, dass ein Eindringen von Schädlingen möglichst eingeschränkt wird.
 
 6.
 
@@ -11911,13 +10600,18 @@ Anforderungen dieser Verordnung.
 Risiko einer Kontamination besteht.
 7.3 Ist eine solche getrennte Nutzung nicht möglich und wurden die Behälter vorher für Erzeugnisse verwendet, die den Anforderungen von Anhang 10 nicht entsprechen, so sind die Behälter gründlich zu reinigen
 und ist jede Spur des zuvor enthaltenen Erzeugnisses zu beseitigen.
-7.4 Nach den Bestimmungen von Anhang 4 Ziffern 21–24 VTNP70 werden
+7.4 Nach den Bestimmungen von Anhang 4 Ziffern 21–24 VTNP65 werden
 tierische Fette der Kategorie 3, die zur Verwendung in Futtermitteln bestimmt sind, im Einklang mit der VTNP gelagert und befördert.
 
+SR 916.441.22
+
+119
+
+916.307.1
+
+Landwirtschaftliche Produktion
+
 Dokumentation
-
-70
-
 1.
 
 Alle Futtermittelunternehmer, auch wenn sie ausschliesslich als Händler tätig sind, ohne dass sich die Erzeugnisse jemals auf ihrem Betriebsgelände
@@ -11930,39 +10624,34 @@ einschliesslich Ausfuhr bis zum Endverbraucher enthalten.
 Die Futtermittelunternehmer, mit Ausnahme derjenigen, die nur als Händler
 tätig sind, ohne dass sich die Erzeugnisse jemals auf ihrem Betriebsgelände
 befinden, müssen in einem Register Folgendes aufbewahren:
-
-SR 916.441.22
-
-119
-
-916.307.1
-
-Landwirtschaftliche Produktion
-
-a.
-
-Unterlagen über das Herstellungsverfahren und Kontrollen
+a. Unterlagen über das Herstellungsverfahren und Kontrollen
 Die Futtermittelunternehmen müssen über ein Dokumentationssystem
 verfügen, das sowohl dazu dient, die kritischen Punkte des Herstellungsprozesses zu identifizieren und zu beherrschen, als auch dazu, einen Qualitätskontrollplan zu erstellen und durchzuführen. Sie müssen
 die Ergebnisse der entsprechenden Kontrollen aufbewahren. Diese Unterlagen müssen aufbewahrt werden, damit der Werdegang einer jeden
 in Verkehr gebrachten Partie des Erzeugnisses zurückverfolgt und damit bei Beschwerden festgestellt werden kann, wer die Verantwortung
 getragen hat.
-Unterlagen über die Rückverfolgbarkeit, und zwar insbesondere in Bezug auf
+b. Unterlagen über die Rückverfolgbarkeit, und zwar insbesondere in Bezug auf
 i. Futtermittelzusatzstoffe:
 – Art und Menge der hergestellten Zusatzstoffe, jeweiliges Herstellungsdatum und gegebenenfalls Nummer der Partie oder
 der Teilpartie bei kontinuierlicher Herstellung,
-– Name und Anschrift des Betriebs, der mit dem Futtermittelzusatzstoff beliefert wurde, Art und Menge der gelieferten Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder der
-Teilpartie bei kontinuierlicher Herstellung;
+– Name und Anschrift des Betriebs, der mit dem Futtermittelzusatzstoff beliefert wurde, Art und Menge der gelieferten
+Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder
+der Teilpartie bei kontinuierlicher Herstellung;
 ii. Vormischungen:
-– Name und Anschrift der Hersteller oder Lieferanten von
-Zusatzstoffen, Art und Menge der verwendeten Zusatzstoffe
-sowie gegebenenfalls Nummer der Partie oder der Teilpartie
-bei kontinuierlicher Herstellung,
+– Name und Anschrift der Hersteller oder Lieferanten von Zusatzstoffen, Art und Menge der verwendeten Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder der Teilpartie bei
+kontinuierlicher Herstellung,
 – Herstellungsdatum der Vormischung, gegebenenfalls Nummer der Partie,
 – Name und Anschrift des Betriebs, der mit der Vormischung
 beliefert wird, Datum der Lieferung und Art und Menge der
 gelieferten Vormischung sowie gegebenenfalls Nummer der
 Partie;
+
+120
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
 iii. Mischfuttermittel/Futtermittel-Ausgangserzeugnisse:
 – Name und Anschrift der Hersteller oder Lieferanten von Futtermittelzusatzstoffen/Vormischungen, Art und Menge der
 verwendeten Vormischung, gegebenenfalls Nummer der Partie,
@@ -11970,14 +10659,6 @@ verwendeten Vormischung, gegebenenfalls Nummer der Partie,
 – Art, Menge und Zusammensetzung des Mischfuttermittels,
 – Art und Menge der hergestellten Futtermittel-Ausgangserzeugnisse oder Mischfuttermittel, mit Herstellungsdatum,
 sowie Name und Anschrift des Käufers (z.B. Landwirte, sonstige Futtermittelunternehmer).
-
-b.
-
-120
-
-Futtermittelbuch-Verordnung
-
-916.307.1
 
 Beanstandungen und Produktrückruf
 1.
