@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/118397/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/118400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses catholiques romaines du
 canton de Berne
-du 06.06.2012 (état au 01.01.2017)
+du 06.06.2012 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -300,10 +300,8 @@ relie le Chaumontweg au Dählenweg, depuis le débouché de ce chemin sur le Dä
 du Gurten jusqu'au point de jonction avec la Gurtentalstrasse, de là,
 par cette rue en direction de l'est jusqu'à la limite de la commune de
 Kehrsatz;
-c
-les communes de Belp, de Gelterfingen, de Kaufdorf, de Kehrsatz,
-de Kirchenthurnen, de Niedermuhlern, de Rümligen, de Toffen et de
-Wald (BE).
+c * la commune de Belp, la localité de Gelterfingen de la commune de
+Kirchdorf, les communes de Kaufdorf, de Kehrsatz, de Kirchenthurnen, de Niedermuhlern, de Rümligen, de Toffen et de Wald (BE).
 14.12 Paroisse de langue française de Berne et environs: Elle englobe les territoires des paroisses qui composent la paroisse générale de Berne et environs. Elle comprend toutes les personnes de confession catholique romaine de langue française. Les membres de la paroisse catholique romaine de langue française peuvent passer dans la paroisse de leur lieu
 de domicile.
 
@@ -315,7 +313,7 @@ de domicile.
 
 15. * Kirchgemeinde Konolfingen: Elle comprend les communes d'Arni, de Biglen, de Bowil, de Brenzikofen, de Freimettigen, de Grosshöchstetten, de
 Häutligen, de Herbligen, de Konolfingen, de Landiswil, de Linden, de Mirchel, de Niederhünigen, d'Oberdiessbach, d'Oberhünigen, d'Oberthal,
-d'Oppligen, de Schlosswil, de Walkringen et de Zäziwil.
+d'Oppligen, de Walkringen et de Zäziwil.
 16. * Kirchgemeinde Münsingen: Elle comprend les communes d'Allmendingen,
 de Kiesen, de Münsingen, de Rubigen et de Wichtrach.
 Art. A1-7
@@ -327,10 +325,9 @@ Région administrative germanophone de l'Oberland, Arrondissement administratif 
 17. Kirchgemeinde Thun: Elle comprend
 a * les communes de l'arrondissement administratif de Thoune sans les
 localités de Niederstocken et d'Oberstocken de la commune de Stocken-Höfen et la commune de Reutigen,
-b
-les communes de l'arrondissement administratif de Berne-Mittelland
-de Gerzensee, de Jaberg, de Kirchdorf, de Lohnstorf, de Mühledorf
-BE, de Mühlethurnen, de Noflen, de Riggisberg et de Rüeggisberg.
+b * les communes de l'arrondissement administratif de Berne-Mittelland
+de Gerzensee, de Jaberg, de Kirchdorf, de Lohnstorf, la localité de
+Mühledorf BE de la commune de Kirchdorf, la commune de Mühlethurnen, la localité de Noflen de la commune de Kirchdorf, les communes de Riggisberg et de Rüeggisberg.
 Art. A1-8
 
 Arrondissement administratif du Haut-Simmental et de Gessenay
@@ -434,8 +431,16 @@ Entrée en vigueur
 01.01.2016
 
 16.11.2016
+22.11.2017
 
 01.01.2017
+01.01.2018
+
+22.11.2017
+22.11.2017
+
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -469,6 +474,11 @@ Art. A1-6 al. 1,
 Art. A1-6 al. 1,
 14.8, b
 Art. A1-6 al. 2, 16.
+Art. A1-6 al. 1,
+14.11, c
+Art. A1-6 al. 2, 15.
+Art. A1-7 al. 1,
+17., b
 
 première version
 modifié
@@ -521,8 +531,16 @@ modifié
 15-88
 
 modifié
+modifié
 
 16-081
+17-062
+
+modifié
+modifié
+
+17-062
+17-062
 
 11
 
@@ -567,11 +585,16 @@ Art. A1-6 al. 1,
 14.8, b
 Art. A1-6 al. 1,
 14.8, b
+Art. A1-6 al. 1,
+14.11, c
+Art. A1-6 al. 2, 15.
 Art. A1-6 al. 2, 15.
 Art. A1-6 al. 2, 16.
 Art. A1-6 al. 2, 16.
 Art. A1-7 al. 1,
 17., a
+Art. A1-7 al. 1,
+17., b
 Art. A1-10 al. 1,
 22.
 
@@ -641,12 +664,22 @@ modifié
 
 15-88
 
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
 06.11.2013
+22.11.2017
 06.11.2013
 16.11.2016
 06.11.2013
 
 01.01.2014
+01.01.2018
 01.01.2014
 01.01.2017
 01.01.2014
@@ -655,11 +688,21 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 13-97
+17-062
 13-97
 16-081
 13-97
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
 
 06.11.2013
 
