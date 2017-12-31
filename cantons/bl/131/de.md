@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/13175/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/191664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "pdf"
 ---
@@ -16,9 +16,10 @@ format: "pdf"
 Gesetz
 über die Organisation und die Geschäftsführung des
 Landrats (Landratsgesetz)
-Vom 21. November 1994 (Stand 1. Juli 2015)
+Vom 21. November 1994 (Stand 1. Januar 2018)
+
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 70 Absatz 1 der Kantonsverfassung1),
+gestützt auf § 70 Abs. 1 der Kantonsverfassung1),
 beschliesst2):
 
 1 Beginn der Amtsperiode, Eröffnung und Anlobung
@@ -34,7 +35,7 @@ Zur ersten, konstituierenden Sitzung einer neuen Amtsperiode wird der Landrat du
 Anlobung
 1
 Jedes Ratsmitglied hat bei Amtsantritt zu geloben, die Verfassung und die
-Gesetze zu beachten und die Pflichten des Amtes gewissenhaft zu erfüllen.
+Gesetze zu beachten und die Pflichten des Amts gewissenhaft zu erfüllen.
 2
 Wer das Gelöbnis verweigert, verzichtet auf das Amt.
 
@@ -44,8 +45,8 @@ Sitzungsteilnahme
 1
 Die Ratsmitglieder sind verpflichtet, an den Sitzungen des Landrats teilzunehmen.
 2
-Wer verhindert ist, entschuldigt sich vor Beginn der Sitzung bei der Landes kanzlei zuhanden des Landratspräsidiums. *
-1) GS 29.276, SGS 100
+Wer verhindert ist, entschuldigt sich vor Beginn der Sitzung bei der Landeskanzlei zuhanden des Landratspräsidiums. *
+1) SGS 100
 2) In der Volksabstimmung vom 12. März 1995 angenommen.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -56,9 +57,9 @@ GS 32.58
 
 131
 
-Diese Bestimmungen gelten sinngemäss auch für die Sitzungen der Geschäftsleitung, der Kommissionen und der Fraktionen. *
 3
 
+Diese Bestimmungen gelten sinngemäss auch für die Sitzungen der Geschäftsleitung, der Kommissionen und der Fraktionen. *
 § 5
 Offenlegung der Interessenbindungen
 1
@@ -102,7 +103,7 @@ vertraulich erklärte Kommissionsprotokolle.
 Ausstandspflicht
 1
 Die Ratsmitglieder treten bei Geschäften, die sie unmittelbar betreffen, in den
-Ausstand (§ 58 Absatz 1 KV).
+Ausstand (§ 58 Abs. 1 KV).
 2
 Ratsmitglieder sind insbesondere unmittelbar betroffen, wenn:
 a.
@@ -124,10 +125,10 @@ d.
 ...1)
 3
 Die Ratsmitglieder treten auch in den Ausstand, wenn ihre Lebenspartnerin
-oder ihr Lebenspartner im Sinne von Absatz 2 unmittelbar betroffen ist.
+oder ihr Lebenspartner im Sinne von Abs. 2 unmittelbar betroffen ist.
 4
 Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung
-(§ 58 Absatz 2 K\/).
+(§ 58 Abs. 2 K\/).
 5
 In Streitfällen entscheidet der Landrat beziehungsweise das betreffende Organ.
 6
@@ -135,8 +136,8 @@ Der Landrat kann gültig beraten und beschliessen, auch wenn wegen Ausstands nic
 § 8
 Mitwirkungsrechte
 1
-Die Ratsmitglieder können Anträge zur Sache oder zum Verfahren stellen und
-Vorstösse einreichen.
+Die Ratsmitglieder können Anträge zur Sache oder zum Verfahren stellen
+und Vorstösse einreichen.
 § 9
 Akteneinsichtsrecht
 1
@@ -167,7 +168,7 @@ Entschädigung
 Die Ratsmitglieder haben Anspruch auf eine Entschädigung, die den notwendigen Aufwand für die Ausübung des Landratsmandats angemessen entgelten
 soll.
 1) Aufgehoben durch das Schweizerische Bundesgericht am 28. April 1999 (GS 33.682), mit Wirkung ab 28. April 1999.
-2) SR 141.0, Art. 9
+2) SR 141.0, Art. 9.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -176,9 +177,10 @@ GS 32.58
 131
 
 4
-
-Der Landrat legt die Entschädigung in der Geschäftsordnung fest. Die Bestimmungen über das fakultative Referendum (§ 31 Absatz 1 Buchstabe b KV) bleiben vorbehalten.
 2
+
+Der Landrat legt die Entschädigung in der Geschäftsordnung fest. Die Bestimmungen über das fakultative Referendum (§ 31 Abs. 1 Bst. b KV) bleiben
+vorbehalten.
 
 3 Organisation des Landrats
 § 12
@@ -236,28 +238,31 @@ Die Fraktionspräsidien können sich in der Geschäftsleitung vertreten lassen.
 3
 Die Geschäftsleitung hat folgende Aufgaben:
 a.
-Sie wählt das Präsidium und das Vizepräsidium der Kommissionen, wobei die Fraktionen ein Vorschlagsrecht besitzen;
+Sie wählt das Präsidium und das Vizepräsidium der Kommissionen, wobei die Fraktionen ein Vorschlagsrecht besitzen.
 b.
-sie wählt die Mitglieder der Spezialkommissionen, wobei die Fraktionen
-ein Vorschlagsrecht besitzen;
+Sie wählt die Mitglieder der Spezialkommissionen, wobei die Fraktionen
+ein Vorschlagsrecht besitzen.
 c.
-sie wählt 5 Stimmenzähler und Stimmenzählerinnen, wobei die Fraktionen ein Vorschlagsrecht besitzen;
+Sie wählt 5 Stimmenzähler und Stimmenzählerinnen, wobei die Fraktionen ein Vorschlagsrecht besitzen.
 d.
 sie entscheidet über die Rückweisung von Vorlagen und Vorstössen aus
-formellen Gründen;
+formellen Gründen.
 e.
-sie beschliesst über die inneren Angelegenheiten des Landrats;
+Sie beschliesst über die inneren Angelegenheiten des Landrats.
 f.
-sie entwirft das Budget für Parlamentsaufwendungen und entscheidet
-über den Vollzug von bewilligten Ausgaben;
+Sie entwirft das Budget für Parlamentsaufwendungen und entscheidet
+über den Vollzug von bewilligten Ausgaben.
+bis *
+f.
+Sie sorgt für ein zweckmässiges Controlling.
 g.
-sie berät die Verfahrenspostulate und stellt dem Landrat Antrag;
+Sie berät die Verfahrenspostulate und stellt dem Landrat Antrag.
 h.
-sie legt die Traktandenliste des Landrats fest;
+Sie legt die Traktandenliste des Landrats fest.
 i.
-sie berät das Vorgehen bei politisch schwierigen Fragen;
+Sie berät das Vorgehen bei politisch schwierigen Fragen.
 j.
-sie entscheidet über die Teilnahme der Gerichtspräsidien an den Landratssitzungen (§ 54 dieses Gesetzes).
+Sie entscheidet über die Teilnahme der Gerichtspräsidien an den Landratssitzungen (§ 54 dieses Gesetzes).
 4
 Der Landrat kann der Geschäftsleitung weitere Aufgaben übertragen.
 5
@@ -278,8 +283,6 @@ die Mitgliederzahl sowie eventuelle Unvereinbarkeiten fest.
 3
 Die Aufgaben der Geschäftsprüfungskommission und der Finanzkommission
 richten sich nach den §§ 61 und 62 dieses Gesetzes.
-4
-Der Landrat wählt die Mitglieder der ständigen Kommissionen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -288,7 +291,10 @@ GS 32.58
 
 131
 
-Der Regierungsrat informiert die ständigen Kommissionen über folgende bevorstehende Geschäfte: *
+4
+
+Der Landrat wählt die Mitglieder der ständigen Kommissionen.
+Der Regierungsrat informiert vorgängig die ständigen Kommissionen über folgende beabsichtigte Geschäfte: *
 a.
 Gesetzesvorlagen;
 b.
@@ -299,8 +305,10 @@ d.
 wesentliche Kostenüberschreitungen bei Verpflichtungskrediten;
 e.
 Zusatz- und Nachtragskreditbegehren;
-f.
-grundlegende Pläne der staatlichen Tätigkeiten.
+f. * grundlegende Pläne der staatlichen Tätigkeiten (§ 65 Kantonsverfassung1));
+g. * grundlegende Änderungen der Verwaltungsorganisation, namentlich die
+Festlegung der Aufgabenbereiche der Direktionen sowie Änderungen der
+Bereichs- und Dienststellenstruktur.
 5
 
 § 18
@@ -331,6 +339,17 @@ des Regierungsrats zu verzichten.
 4
 An den Sitzungen der Geschäftsprüfungskommission nehmen die Mitglieder
 des Regierungsrats auf Einladung teil.
+
+1) SGS 100
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+7
+
+131
+
 § 20
 Beizug von weiteren Teilnehmern und Teilnehmerinnen
 1
@@ -340,22 +359,12 @@ Datenschutzbeauftragte/n zu ihren Sitzungen einladen;
 b.
 unter Mitteilung an den Direktionsvorsteher oder die Direktionsvorsteherin
 weitere Mitarbeiter und Mitarbeiterinnen aus der Verwaltung zu ihren Sitzungen einladen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-7
-c. *
-
-unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mitarbeiterinnen und Mitarbeiter der Gerichte zu ihren Sitzungen einladen.
-
+c. * unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mitarbeiterinnen und Mitarbeiter der Gerichte zu ihren Sitzungen einladen.
 § 21
 Auskünfte und Aktenherausgabe
 1
 Die Mitglieder des Regierungsrats haben den Kommissionen alle Auskünfte
-zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufgaben benötigen.
+zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufga ben benötigen.
 2
 Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidien des Kantonsgerichts. *
 3
@@ -366,8 +375,8 @@ zu. *
 Regeln für die Durchführung der Kommissionssitzungen
 1
 Die Sitzungen der Kommissionen und deren Protokolle sind nicht öffentlich.
-Die Kommissionen können jedoch beschliessen, Anhörungen und Befragungen
-von Sachverständigen, Verantwortlichen und Direktbetroffenen (Hearings) öffentlich durchzuführen.
+Die Kommissionen können jedoch beschliessen, Anhörungen und Befragungen von Sachverständigen, Verantwortlichen und Direktbetroffenen (Hearings)
+öffentlich durchzuführen.
 2
 Wer an Kommissionssitzungen teilnimmt, ist an das Amtsgeheimnis gebunden.
 3
@@ -381,14 +390,6 @@ Interkantonale Zusammenarbeit
 1
 Betrifft ein Geschäft interkantonale Probleme, so können die Kommissionen
 mit den entsprechenden Parlamentskommissionen anderer Kantone gemeinsam beraten.
-§ 24
-Begleitende Beratung bei Staatsverträgen
-1
-Der Landrat kann bei der Vorbereitung wichtiger Staatsverträge, die seiner
-Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat
-bei den Vertragsverhandlungen begleitend beraten (§ 64 Absatz 3 KV).
-2
-Der Regierungsrat informiert die ständigen Kommissionen über sein Vorhaben, einen wichtigen der Genehmigung unterliegenden Staatsvertrag abzuschliessen, sobald er ein Verhandlungsmandat verabschiedet hat. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -398,6 +399,14 @@ GS 32.58
 
 131
 
+§ 24
+Begleitende Beratung bei Staatsverträgen
+1
+Der Landrat kann bei der Vorbereitung wichtiger Staatsverträge, die seiner
+Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat
+bei den Vertragsverhandlungen begleitend beraten (§ 64 Abs. 3 KV).
+2
+Der Regierungsrat informiert die ständigen Kommissionen über sein Vorhaben, einen wichtigen der Genehmigung unterliegenden Staatsvertrag abzuschliessen, sobald er ein Verhandlungsmandat verabschiedet hat. *
 3.3 Fraktionen
 § 25
 Zulassung
@@ -419,7 +428,7 @@ a. * bei der Wahl der Geschäftsleitungsmitglieder;
 b. * bei der Wahl der Präsidien, des Vizepräsidiums sowie der übrigen Mitglieder der Kommissionen.
 2
 Fraktionen, die aufgrund ihrer Mitgliederzahl keinen proportionalen Anspruch
-auf eine Vertretung in den einzelnen Kommissionen gemäss § 27 Absatz 1 hätten, erhalten insgesamt mindestens so viele Sitze in diesen Kommissionen,
+auf eine Vertretung in den einzelnen Kommissionen gemäss § 27 Abs. 1 hätten, erhalten insgesamt mindestens so viele Sitze in diesen Kommissionen,
 wie dies ihrem proportionalen Anspruch an der Summe aller Sitze dieser Kommissionen entspricht.
 2bis
 Eine ausserordentliche Gesamterneuerung der Kommissionen kann für den
@@ -432,10 +441,6 @@ Mandatsverteilung bei den Landratswahlen der letzten 16 Jahre. *
 Beiträge
 1
 Die Fraktionen erhalten für die Erfüllung ihrer Aufgaben jährliche Beiträge.
-2
-Die Beiträge bestehen aus einem festen Grundbetrag und einem Zusatzbetrag, der sich nach der Mitgliederzahl der Fraktionen bemisst. Den Zusatzbetrag erhalten auch Ratsmitglieder, die keiner Fraktion angehören.
-3
-Der Landrat regelt die Beiträge in der Geschäftsordnung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -445,6 +450,11 @@ GS 32.58
 
 131
 
+2
+
+Die Beiträge bestehen aus einem festen Grundbetrag und einem Zusatzbetrag, der sich nach der Mitgliederzahl der Fraktionen bemisst. Den Zusatzbetrag erhalten auch Ratsmitglieder, die keiner Fraktion angehören.
+3
+Der Landrat regelt die Beiträge in der Geschäftsordnung.
 § 29
 Fraktionslose Ratsmitglieder
 1
@@ -460,15 +470,17 @@ Entspringt ein Geschäft ihrer Initiative, müssen sie beigezogen werden.
 § 30
 Landeskanzlei
 1
-Die Landeskanzlei steht dem Landrat und seinen Organen sowie den Rats mitgliedern für Dienstleistungen zur Verfügung. Sie erfüllt insbesondere folgende Aufgaben:
-a. * Sie wirkt mit bei der Planung und Organisation der Ratssitzungen;
-b. * sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats, der Geschäftsleitung und der Kommissionen;
+Die Landeskanzlei steht dem Landrat und seinen Organen sowie den Ratsmitgliedern für Dienstleistungen zur Verfügung. Sie erfüllt insbesondere folgende Aufgaben:
+a. * Sie wirkt mit bei der Planung und Organisation der Ratssitzungen.
+b. * Sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats, der Geschäftsleitung und der Kommissionen.
 c.
-sie beschafft Dokumente für den Landrat und seine Kommissionen sowie
-für die Fraktionen und die Ratsmitglieder;
+Sie beschafft Dokumente für den Landrat und seine Kommissionen sowie
+für die Fraktionen und die Ratsmitglieder.
 d.
-sie archiviert Dokumente für den Landrat und seine Kommissionen;
-e. * sie berät die Ratsmitglieder, insbesondere das Landratspräsidium sowie
+Sie archiviert Dokumente für den Landrat und seine Kommissionen.
+*
+e.
+Sie berät die Ratsmitglieder, insbesondere das Landratspräsidium sowie
 die Kommissionspräsidien, in fachlichen Belangen und in Verfahrensfragen.
 2
 Der Landrat kann der Landeskanzlei weitere Aufgaben übertragen.
@@ -484,11 +496,6 @@ Finanzkontrolle
 1
 Die Finanzkontrolle steht dem Landrat und seinen Kommissionen gemäss
 den Bestimmungen des Finanzkontrollgesetzes zur Verfügung.
-§ 33
-Aufträge an auswärtige Sachverständige
-1
-Durch Beschluss der Gesamtkommission können die landrätlichen Kommissionen auswärtigen Sachverständigen selbständig Aufträge erteilen. Solche
-Aufträge bedürfen der Genehmigung durch die Geschäftsleitung. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -497,11 +504,16 @@ GS 32.58
 
 131
 
+§ 33
+Aufträge an auswärtige Sachverständige
+1
+Durch Beschluss der Gesamtkommission können die landrätlichen Kommissionen auswärtigen Sachverständigen selbständig Aufträge erteilen. Solche
+Aufträge bedürfen der Genehmigung durch die Geschäftsleitung. *
+2
 Die mit der Auftragserteilung verbundenen Kosten gelten als endgültig bewilligt.
 3
 Soweit die auswärtigen Sachverständigen Kenntnis von Tatsachen erhalten,
 die dem Amtsgeheimnis unterstehen, sind sie an das Amtsgeheimnis gebunden.
-2
 
 4 Geschäfte
 4.1 Parlamentarische Vorstösse
@@ -530,15 +542,12 @@ Postulat
 1
 Mit dem Postulat kann der Landrat:
 a.
-den Regierungsrat beauftragen, einen bestimmten Gegenstand zu prüfen,
-ihm über die Abklärungen zu berichten und Antrag zu stellen;
+den Regierungsrat beauftragen, einen bestimmten Gegenstand zu prüfen, ihm über die Abklärungen zu berichten und Antrag zu stellen;
 b.
 den Regierungsrat in seinem eigenen Kompetenzbereich zu einem bestimmten Vorgehen oder Verhalten einladen.
 2
 Ratsmitglieder, Kommissionen und Fraktionen können dem Landrat Postulate
 unterbreiten.
-3
-Überwiesene Postulate verpflichten den Regierungsrat zur Prüfung und Berichterstattung innert 1 Jahr. Der Landrat kann die Frist verlängern oder verkürzen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -548,6 +557,9 @@ GS 32.58
 
 131
 
+3
+
+Überwiesene Postulate verpflichten den Regierungsrat zur Prüfung und Berichterstattung innert 1 Jahr. Der Landrat kann die Frist verlängern oder verkürzen. *
 § 36
 Parlamentarische Initiative
 1
@@ -556,7 +568,8 @@ Entwürfe einreichen *
 a.
 für den Erlass, die Änderung, Ergänzung oder Aufhebung von Verfassungs-, Gesetzes- und Dekretsbestimmungen;
 b.
-für Beschlüsse über Kantonsreferenden und Kantonsinitiativen (Artikel 141 und Artikel 160 Absatz 1 Bundesverfassung.
+für Beschlüsse über Kantonsreferenden und Kantonsinitiativen
+(Art. 141 und Art. 160 Abs. 1 Bundesverfassung).
 1bis
 Die parlamentarische Initiative muss von mindestens 12 Ratsmitgliedern unterzeichnet sein. *
 2
@@ -584,6 +597,15 @@ der kantonalen Politik ersucht wird.
 2
 Der Regierungsrat beantwortet die Interpellation schriftlich innerhalb von
 3 Monaten. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+12
+
+131
+
 § 39
 Resolution
 1
@@ -593,14 +615,6 @@ Der Regierungsrat kann zum Resolutionsbegehren Stellung nehmen.
 3
 Die Resolution gilt als zustande gekommen, wenn ihr 2/3 der Ratsmitglieder
 zugestimmt haben.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-12
-
-131
-
 § 40
 Fragestunde
 1
@@ -635,72 +649,51 @@ sie den Ratsmitgliedern zugestellt worden sind, nur mit Zustimmung der Geschäft
 § 44
 Regierungsprogramm
 1
-Der Regierungsrat unterbreitet dem Landrat das Regierungsprogramm mit Finanzplan bis Ende Dezember des 1. Amtsjahres einer neuen Amtsperiode zur
-Genehmigung.
-2
-Der Landrat berät das Regierungsprogramm. Er kann es:
-a.
-unverändert genehmigen;
-b.
-zusammen mit eigenen Ergänzungs- und Änderungsbeschlüssen genehmigen;
-c.
-an den Regierungsrat zurückweisen.
-
+Der Regierungsrat unterbreitet dem Landrat das Regierungsprogramm bis
+Ende Dezember des 1. Amtsjahres einer neuen Amtsperiode zur Kenntnis. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
 
-13
-
 131
 
+13
+2
+
+…*
 Das Regierungsprogramm enthält: *
 a.
 die übergeordneten Zielsetzungen und strategischen Schwerpunkte der
 regierungsrätlichen Politik der nächsten 4 Jahre;
 b.
 die wichtigsten Massnahmen und Projekte der Direktionen zur Umsetzung der Schwerpunkte;
-c.
-den Finanzplan für die Amtsperiode.
+c. * …
 4
 Für die Auflistung der wichtigsten Massnahmen und Projekte der Direktionen
 wird ein durchgängiges Nummerierungssystem angewendet. *
 3
 
-§ 45
-Jahresprogramm
-1
-Der Regierungsrat unterbreitet dem Landrat für jedes Kalenderjahr seine Vorhaben und Ziele und berichtet dabei namentlich über beabsichtigte Gesetzgebungsarbeiten, Planungen und Vertragsverhandlungen.
-2
-Der Landrat nimmt vom Jahresprogramm Kenntnis (§ 65 Absatz 3 KV).
+§ 45 *
+
+…
+
 § 46
-Amtsbericht
+Jahresberichte *
 1
-Der Regierungsrat, die Gerichte, der Ombudsman und die selbständigen Verwaltungsbetriebe berichten dem Landrat jährlich im Amtsbericht über ihre Tätigkeit.
+Der Regierungsrat, die Gerichte und der Ombudsman berichten dem Landrat
+jährlich über ihre Tätigkeit. *
 2
-Der Landrat genehmigt die Amtsberichte (§ 67 Absatz 1 Buchstabe a KV).
+Der Landrat genehmigt die Jahresberichte. *
 3
-Der Amtsbericht des Regierungsrates gibt Auskunft über die Umsetzung der
-jährlichen Ziele und Hauptaufgaben aus dem Jahresprogramm in der Jahresplanung. *
+…*
 4
-Der Amtsbericht über das letzte Jahr in der Amtsperiode gibt zusätzlich Auskunft über die Umsetzung des Regierungsprogramms und des Finanzplans. *
+…*
 § 46a * Beteiligungsbericht
 1
-Der Regierungsrat unterbreitet dem Landrat den Beteiligungsbericht für die
-Beteiligungen gemäss § 47a des Gesetzes vom 6. Juni 19831) über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) zur Kenntnis.
+Der Regierungsrat unterbreitet dem Landrat den Beteiligungsbericht gemäss
+Gesetz vom 15. Juni 20171) über die Beteiligungen (PCGG) zur Kenntnis. *
 2
-Der Beteiligungsbericht enthält die Eigentümerziele und deren Erreichung sowie die wichtigsten Fakten und Entwicklungen der Beteiligungen inklusive Man datsvergütungen an die Kantonsvertreter.
-
-1) GS 28.436, SGS 140
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-14
-
-131
-
+…*
 4.4 Petitionen
 § 47
 Begriff
@@ -713,13 +706,23 @@ Weiterleitung oder Beantwortung von Petitionen durch die zuständige Kommission 
 1
 Die zuständige Kommission oder die Geschäftsleitung kann Petitionen, deren
 Behandlung nicht in die Kompetenz des Landrats fällt, an die zuständige Behörde weiterleiten. *
+
+1) SGS 314
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+14
+
+131
+
 2
+
 Das Kommissionspräsidium entscheidet im Sinne einer vorsorglichen Massnahme über den vorläufigen Strafantritt oder die vorläufige Strafentlassung: *
 a. * bei Gesuchen um teilweisen oder vollständigen Erlass einer unbedingten
 Freiheitsstrafe;
-*
-b.
-bei Gesuchen um Umwandlung einer unbedingten in eine bedingte Gefängnisstrafe.
+b. * bei Gesuchen um Umwandlung einer unbedingten in eine bedingte Gefängnisstrafe.
 3
 Die Kommission oder die Geschäftsleitung kann Petitionen mit offensichtlich
 abwegigem Inhalt abschliessend beantworten. *
@@ -727,7 +730,7 @@ abwegigem Inhalt abschliessend beantworten. *
 Die Kommission oder die Geschäftsleitung kann bestimmte Petitionen unter
 Benachrichtigung des Petenten oder der Petentin unmittelbar dem Ombudsman unterbreiten. *
 5
-Die Kommission oder die Geschäftsleitung gibt dem Landrat von Fällen gemäss Absätzen 1, 3 und 4 Kenntnis. *
+Die Kommission oder die Geschäftsleitung gibt dem Landrat von Fällen ge mäss Abs. 1, 3 und 4 Kenntnis. *
 
 5 Sitzungen des Landrats
 5.1 Einberufung und Verhandlungsfähigkeit
@@ -739,15 +742,6 @@ Der Landrat versammelt sich zu ordentlichen Sitzungen auf eigenen Beschluss oder
 Der Landrat tritt zu ausserordentlichen Sitzungen zusammen, wenn dies
 30 Ratsmitglieder oder der Regierungsrat unter Angabe der zu behandelnden
 Geschäfte verlangen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-15
-
-131
-
 § 50
 Verhandlungsfähigkeit
 1
@@ -764,7 +758,16 @@ In schweren Fällen oder bei fortgesetzten Verstössen ist das Landratspräsidiu
 a. * dem Ratsmitglied einen Verweis zu erteilen;
 b.
 das Ratsmitglied von der laufenden Landratssitzung auszuschliessen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+15
+
+131
+
 3
+
 In wiederholten, schweren Fällen ist die Geschäftsleitung befugt, Ratsmitglieder von weiteren Landratssitzungen auszuschliessen. *
 4
 Diese Bestimmung gilt sinngemäss auch für die Sitzungen der Geschäftsleitung und der Kommissionen. *
@@ -790,11 +793,26 @@ und vom Landrat bewilligt wird.
 § 54 *
 Teilnahme von Gerichtspräsidien *
 1
-Das Präsidium des Kantonsgerichts nimmt von Amtes wegen an den Sitzungen des Landrats zum Voranschlag, zur Rechnung und zum Amtsbericht der
-Gerichte teil. *
+Das Präsidium des Kantonsgerichts nimmt von Amtes wegen an den Sitzungen des Landrats zum Aufgaben- und Finanzplan, zur Jahresrechnung und
+zum Jahresbericht des Kantonsgerichts teil. Es hat beratende Stimme und das
+Recht, Anträge zu stellen.
+*
 2
+
 Die Geschäftsleitung kann die Abteilungspräsidien des Kantonsgerichts für
 die Beratung von Justizgeschäften zu den Landratssitzungen beiziehen. *
+3
+Die Gerichtspräsidien haben beratende Stimme und das Recht, Anträge zu
+stellen. *
+§ 54a *
+
+Teilnahme von Ombudsman, Finanzkontrolle und Aufsichtsstelle Datenschutz
+1
+Der Ombudsman, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz können an den Sitzungen des Landrats zum Aufgaben- und Finanzplan und zur Jahresrechnung teilnehmen. Sie haben beratende Stimme.
+2
+
+Der Ombudsman kann an den Sitzungen des Landrats zum Jahresbericht
+des Ombudsman teilnehmen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -804,14 +822,14 @@ GS 32.58
 
 131
 
-Die Gerichtspräsidien haben beratende Stimme und das Recht, Anträge zu
-stellen. *
 3
 
+Die Geschäftsleitung kann den Ombudsman, die Leitung der Finanzkontrolle
+und die Leitung der Aufsichtsstelle Datenschutz zur Sitzungsteilnahme verpflichten.
 § 55
 Öffentlichkeit
 1
-Die Verhandlungen des Landrats sind öffentlich (§ 55 Absatz 1 KV).
+Die Verhandlungen des Landrats sind öffentlich (§ 55 Abs. 1 KV).
 2
 Der Landrat kann zur Wahrung schützenswerter Interessen die Öffentlichkeit
 für die Behandlung eines bestimmten Geschäfts ausschliessen.
@@ -826,8 +844,8 @@ Die Vertreter und Vertreterinnen der Medien erhalten grundsätzlich jene Unterla
 regelt die Ausnahmen. *
 2
 Bild- und Tonaufnahmen während der Landratssitzungen sind unter Vorbehalt
-von § 55 Absatz 2 dieses Gesetzes gestattet. Der Ratsbetrieb darf dadurch
-nicht gestört werden.
+von § 55 Abs. 2 dieses Gesetzes gestattet. Der Ratsbetrieb darf dadurch nicht
+gestört werden.
 5.3 Abstimmungen und Wahlen
 § 57
 Abstimmungsregeln
@@ -848,11 +866,10 @@ der Landrat stille Wahl beschliessen. In diesem Fall erklärt das Landratspräsi
 3
 Stille Wahl ist ausgeschlossen bei der Bestellung: *
 a. * des Präsidiums und der Vizepräsidien des Landrats;
-b. * des Präsidiums und des Vizepräsidiums des Regierungsrates.
+b. * des Präsidiums und des Vizepräsidiums des Regierungsrats.
 4
 Für die Wahlen gilt im 1. Wahlgang das absolute Mehr der gültigen Stimmen
 und in jedem weiteren Wahlgang das relative Mehr.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -879,7 +896,7 @@ Folgende Beschlüsse des Landrates sind im kantonalen Amtsblatt zu publizieren:
 a.
 Wahlen;
 b.
-Ausgabenbeschlüsse und Planungsbeschlüsse, soweit sie der fakultativen Volksabstimmung unterstellt sind (§ 31 Absatz 1 KV);
+Ausgabenbeschlüsse und Planungsbeschlüsse, soweit sie der fakultativen Volksabstimmung unterstellt sind (§ 31 Abs. 1 KV);
 c.
 Resolutionen;
 d.
@@ -921,12 +938,14 @@ Geschäftsprüfungskommission
 1
 Der Geschäftsprüfungskommission obliegen folgende Aufgaben:
 a. * Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der
-Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht;
-b. * sie prüft den Amtsbericht im Rahmen des Jahresberichts des Regierungsrates sowie die Amtsberichte der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe, erstattet dem Landrat Bericht und stellt ihm Antrag über die Genehmigung;
+Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht.
+b. * Sie prüft die Jahresberichte des Regierungsrats, der Gerichte und des
+Ombudsman.
 c.
-sie führt Untersuchungen durch und berichtet dem Landrat über ihre Feststellungen;
+Sie führt Untersuchungen durch und berichtet dem Landrat über ihre
+Feststellungen.
 d.
-sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
+Sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
 2
 Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen.
 3
@@ -941,14 +960,15 @@ Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest.
 1
 Soweit in den Staatsverträgen nichts anders vorgesehen, haben die eingesetzten Interparlamentarischen Geschäftsprüfungskommissionen folgende Aufgaben:
 a.
-Sie überprüfen den Vollzug der Staatsverträge und erstatten den Parlamenten Bericht;
+Sie überprüfen den Vollzug der Staatsverträge und erstatten den Parlamenten Bericht.
 b.
-sie prüfen Geschäftsbericht und Jahresrechnung der Interkantonalen Institutionen und nehmen den Revisionsbericht zur Kenntnis;
+Sie prüfen Geschäftsbericht und Jahresrechnung der Interkantonalen Institutionen und nehmen den Revisionsbericht zur Kenntnis.
 c.
-sie lassen sich von den Leitungs- und Aufsichtsorganen der interkantonalen Institutionen rechtzeitig und umfassend informieren;
+Sie lassen sich von den Leitungs- und Aufsichtsorganen der interkantonalen Institutionen rechtzeitig und umfassend informieren.
 d.
-sie können den Parlamenten Änderungen der Staatsverträge, die deren
+Sie können den Parlamenten Änderungen der Staatsverträge, die deren
 Genehmigung unterliegen, oder besondere oberaufsichtsrechtliche Massnahmen beantragen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -957,35 +977,35 @@ GS 32.58
 
 131
 
+2
+
 Jedes Parlament der Vereinbarungskantone kann den Interparlamentarischen
 Geschäftsprüfungskommissionen im Rahmen des Oberaufsichtsrechts weitere
 Aufgaben und Befugnisse übertragen.
 3
 Die Interparlamentarischen Geschäftsprüfungskommissionen können jederzeit Einsicht in die Akten nehmen und Auskünfte von Organen und Mitarbeitenden der interkantonalen Institutionen einholen.
-2
-
 § 62
 Finanzkommission
 1
-Die Finanzkommission behandelt zuhanden des Landrates:
-a. * das Jahresprogramm und den Voranschlag in der Jahresplanung des Regierungsrates;
-b. * die Staatsrechnung im Jahresbericht des Regierungsrates;
-c.
-den Finanzplan;
+Die Finanzkommission behandelt zuhanden des Landrats:
+a. * den Aufgaben- und Finanzplan;
+b. * die Jahresrechnung;
+c. * …
 d.
 das Investitionsprogramm;
-e.
-alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und
+e. * alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und
 Institutionen vorsehen oder Kreditbegehren enthalten, soweit sie durch
-die Geschäftsordnung nicht ständigen Kommissionen zugewiesen werden.
+die Geschäftsordnung nicht ständigen Kommissionen zugewiesen werden;
+*
+f.
+den Beteiligungsbericht.
 2
 Die Finanzkommission überwacht den gesamten Finanzhaushalt, insbesondere:
 a.
 den Vollzug der Ausgaben;
 b.
 die Verwaltung des Staatsvermögens;
-c.
-die Aufnahme der Staatsanleihen;
+c. * die Aufnahme der Anleihen;
 d.
 die Liquiditätsplanung.
 3
@@ -1031,30 +1051,31 @@ b.
 vom Regierungsrat, vom Kantonsgericht, vom Ombudsman sowie von
 der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
 c.
-vom Regierungsrat, vom Kantonsgericht, vom Ombudsman sowie von
-der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
+Zeugen und Zeuginnen einvernehmen;
 d.
 Sachverständige beiziehen;
 e.
 Augenscheine durchführen.
 3
 Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die
-sie kraft ihres Amtes oder in Ausübung ihres Dienstes gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand
-der Untersuchung betreffen.
+sie kraft ihres Amts oder in Ausübung ihres Dienstes gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der
+Untersuchung betreffen.
 § 65
 
 Die Stellung der unmittelbar betroffenen Personen, des Regierungsrats, des Kantonsgerichts, des Ombudsman sowie der
 oder des Datenschutzbeauftragten *
 1
 Die unmittelbar betroffenen Personen haben das Recht, den Befragungen
-beizuwohnen, Ergänzungsfragen zu stellen sowie in die Akten der PUK Ein sicht zu nehmen und weitere Abklärungen zu verlangen.
+beizuwohnen, Ergänzungsfragen zu stellen sowie in die Akten der PUK Einsicht zu nehmen und weitere Abklärungen zu verlangen.
 2
 Die gleichen Rechte stehen auch:
 a. * den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
-b. * den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
 *
-c.
-dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht;
+b.
+den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
+c. * dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht;
+d. * der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse
+innerhalb der Aufsichtsstelle geht.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -1063,11 +1084,8 @@ GS 32.58
 
 131
 
-d. *
-
-der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse
-innerhalb der Aufsichtsstelle geht.
 3
+
 Die PUK kann die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es zur Durchführung der Untersuchung sowie zur Wahrung überwiegender öffentlicher oder privater Interessen unerlässlich ist.
 4
 Die PUK unterbreitet ihren Schlussbericht Behörden und Personen, denen
@@ -1077,7 +1095,7 @@ Stellungnahme ist dem Schlussbericht beizufügen.
 Einvernahme von Zeugen und Zeuginnen
 1
 Für die Einvernahme von Zeugen und Zeuginnen gelten die Bestimmungen
-der Schweizerischen Strafprozessordnung (StPO1)) sinngemäss. *
+der Schweizerischen Strafprozessordnung (StPO 1)) sinngemäss. *
 2
 Behördemitglieder, Beamte, Beamtinnen und Angestellte können durch die
 zuständige Behörde von der Zeugnispflicht entbunden werden, wenn sie über
@@ -1100,6 +1118,15 @@ vorläufigen Erkenntnisse Aussagen zu machen.
 Die Mitglieder des Regierungsrats können den Regierungsrat über die Kommissionssitzungen und die Befragungen informieren. Dasselbe Informationsrecht steht den Mitgliedern des Kantonsgerichts gegenüber den Präsidien ihres
 Gerichts zu. *
 
+8 Akteneinsichtsrecht für die Bevölkerung
+§ 69
+Ausschluss des Akteneinsichtsrechts für die Öffentlichkeit
+1
+Das in § 55 Abs. 2 der Kantonsverfassung vorgesehene Akteneinsichtsrecht
+für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Gesetzes
+vom Einsichtsrecht ausgeschlossen sind, sowie für Kommissionsprotokolle.
+2
+Die Geschäftsleitung entscheidet in Zweifelsfällen. *
 1) SR 312.0
 2) SR 312.0
 
@@ -1110,21 +1137,13 @@ GS 32.58
 131
 
 22
-8 Akteneinsichtsrecht für die Bevölkerung
-
-§ 69
-Ausschluss des Akteneinsichtsrechts für die Öffentlichkeit
-1
-Das in § 55 Absatz 2 der Kantonsverfassung vorgesehene Akteneinsichtsrecht für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Gesetzes vom Einsichtsrecht ausgeschlossen sind sowie für Kommissionsprotokolle.
-2
-Die Geschäftsleitung entscheidet in Zweifelsfällen. *
-
 9 Schlussbestimmungen
+
 § 70
 Ausführende Bestimmungen
 1
-Der Landrat erlässt die ausführenden Bestimmungen zu diesem Gesetz in der
-Geschäftsordnung.
+Der Landrat erlässt die ausführenden Bestimmungen zu diesem Gesetz in
+der Geschäftsordnung.
 § 71
 Aufhebung bisherigen Rechts
 1
@@ -1132,23 +1151,29 @@ Es werden aufgehoben:
 a.
 die Geschäftsordnung des Landrates vom 5. September 1977 1),
 b.
-das Dekret vom 16. Dezember 1976 2) über die Entschädigungen an die
+das Dekret vom 16. Dezember 19762) über die Entschädigungen an die
 Mitglieder des Landrates.
 § 71a
 Änderung des Gesetzes über die politischen Rechte
 1
-Das Gesetz vom 7. Dezember 1981 3) über die politischen Rechte wird wie
+Das Gesetz vom 7. September 19813) über die politischen Rechte wird wie
 folgt geändert: ...4)
 § 71b
 Änderung des Verwaltungsorganisationsgesetzes
 1
-Das Gesetz vom 6. Juni 19835) über die Organisation des Regierungsrates
+Das Gesetz vom 6. Juni 1983 5) über die Organisation des Regierungsrates
 und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie
 folgt geändert: ...6)
 § 71c
 Änderung des EG StGB
 1
-Das Gesetz vom 30. Oktober 19417) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ... 8)
+Das Gesetz vom 30. Oktober 1941 7) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ... 8)
+§ 72
+Inkrafttreten
+1
+Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1.
+Juli in Kraft9).
+
 1)
 2)
 3)
@@ -1157,39 +1182,25 @@ Das Gesetz vom 30. Oktober 19417) betreffend die Einführung des Schweizerischen
 6)
 7)
 8)
+9)
 
-GS 26.498, SGS 131.1
-GS 26.272, SGS 131.3
-GS 27.820, SGS 120
+GS 26.498
+GS 26.272
+SGS 210
 GS 32.75
 GS 28.436, SGS 140
 GS 32.75
 GS 18.592, SGS 241
 GS 32.75
+In Kraft seit 1. Juli 1995.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
+
+131
 
 23
-
-131
-
-§ 72
-Inkrafttreten
-1
-Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1.
-Juli in Kraft9).
-
-9) In Kraft seit 1. Juli 1995.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-24
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1588,7 +1599,7 @@ GS 32.58
 
 131
 
-25
+24
 Beschluss
 
 Inkraft seit
@@ -2015,7 +2026,7 @@ GS 32.58
 
 131
 
-26
+25
 Beschluss
 
 Inkraft seit
@@ -2406,6 +2417,293 @@ Name und Inhalt geändert
 
 GS 2014.099
 
+01.06.2017
+
+01.01.2018
+
+§ 16a Abs. 3, lit. f.bis
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 44 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 44 Abs. 2
+
+aufgehoben
+
+GS 2017.063
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+26
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+01.06.2017
+
+01.01.2018
+
+§ 44 Abs. 3, lit. c.
+
+aufgehoben
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 45
+
+aufgehoben
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 46
+
+Titel geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 46 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 46 Abs. 2
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 46 Abs. 3
+
+aufgehoben
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 46 Abs. 4
+
+aufgehoben
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 54 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 54a
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 62 Abs. 1, lit. a.
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 62 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 62 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 62 Abs. 2, lit. c.
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.063
+
+15.06.2017
+
+01.01.2018
+
+§ 46a Abs. 1
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 46a Abs. 2
+
+aufgehoben
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 61 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 62 Abs. 1, lit. e.
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 62 Abs. 1, lit. f.
+
+eingefügt
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.077
+
+28.09.2017
+
+01.01.2018
+
+§ 17 Abs. 5
+
+geändert
+
+GS 2017.083
+
+28.09.2017
+
+01.01.2018
+
+§ 17 Abs. 5, lit. f.
+
+geändert
+
+GS 2017.083
+
+28.09.2017
+
+01.01.2018
+
+§ 17 Abs. 5, lit. g.
+
+eingefügt
+
+GS 2017.083
+
+28.09.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.083
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -2705,6 +3003,16 @@ eingefügt
 
 GS 2014.099
 
+§ 16a Abs. 3, lit. f.bis
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
 § 17 Abs. 1bis
 
 10.04.2014
@@ -2724,6 +3032,36 @@ GS 2014.099
 eingefügt
 
 GS 2014.099
+
+§ 17 Abs. 5
+
+28.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.083
+
+§ 17 Abs. 5, lit. f.
+
+28.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.083
+
+§ 17 Abs. 5, lit. g.
+
+28.09.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.083
 
 § 19 Abs. 2
 
@@ -2765,6 +3103,23 @@ geändert
 
 GS 34.181
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+28
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 21 Abs. 2
 
 10.04.2014
@@ -2804,23 +3159,6 @@ GS 37.819
 geändert
 
 GS 2014.099
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-28
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 27 Abs. 1
 
@@ -3062,6 +3400,26 @@ geändert
 
 GS 37.382
 
+§ 44 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 44 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.063
+
 § 44 Abs. 3
 
 28.10.2010
@@ -3071,6 +3429,16 @@ GS 37.382
 geändert
 
 GS 37.382
+
+§ 44 Abs. 3, lit. c.
+
+01.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.063
 
 § 44 Abs. 4
 
@@ -3082,6 +3450,46 @@ eingefügt
 
 GS 37.382
 
+§ 45
+
+01.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.063
+
+§ 46
+
+01.06.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.063
+
+§ 46 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 46 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
 § 46 Abs. 3
 
 28.10.2010
@@ -3091,6 +3499,16 @@ GS 37.382
 eingefügt
 
 GS 37.382
+
+§ 46 Abs. 3
+
+01.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.063
 
 § 46 Abs. 4
 
@@ -3102,6 +3520,33 @@ eingefügt
 
 GS 37.382
 
+§ 46 Abs. 4
+
+01.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.063
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+29
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 46a
 
 10.04.2014
@@ -3111,6 +3556,26 @@ GS 37.382
 eingefügt
 
 GS 2014.099
+
+§ 46a Abs. 1
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
+§ 46a Abs. 2
+
+15.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.077
 
 § 48
 
@@ -3232,23 +3697,6 @@ geändert
 
 GS 2014.099
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-29
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 51 Abs. 3
 
 10.04.2014
@@ -3309,6 +3757,16 @@ geändert
 
 GS 2014.099
 
+§ 54 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
 § 54 Abs. 2
 
 10.04.2014
@@ -3328,6 +3786,16 @@ GS 2014.099
 geändert
 
 GS 2014.099
+
+§ 54a
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
 
 § 55 Abs. 4
 
@@ -3449,6 +3917,16 @@ geändert
 
 GS 2014.099
 
+§ 61 Abs. 1, lit. b.
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
 § 61 Abs. 3
 
 10.02.2011
@@ -3479,6 +3957,33 @@ geändert
 
 GS 37.382
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 62 Abs. 1, lit. a.
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
 § 62 Abs. 1, lit. b.
 
 28.10.2010
@@ -3488,6 +3993,56 @@ GS 37.382
 geändert
 
 GS 37.382
+
+§ 62 Abs. 1, lit. b.
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 62 Abs. 1, lit. c.
+
+01.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.063
+
+§ 62 Abs. 1, lit. e.
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
+§ 62 Abs. 1, lit. f.
+
+15.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.077
+
+§ 62 Abs. 2, lit. c.
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
 
 § 64 Abs. 1
 
@@ -3625,11 +4180,39 @@ Anhang 1
 
 01.07.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.099
 
-dert
+Anhang 1
+
+01.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.063
+
+Anhang 1
+
+15.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.077
+
+Anhang 1
+
+28.09.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.083
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3637,7 +4220,8 @@ GS 32.58
 
 Erlasstitel
 
-Landratsgesetz
+Gesetz über die Organisation und die Geschäftsführung
+des Landrats (Landratsgesetz)
 
 SGS-Nr.
 
@@ -3645,7 +4229,7 @@ SGS-Nr.
 
 GS-Nr.
 
-32.131
+32.58
 
 Erlassdatum 21. November 1994 (Tr. 2); LRV 1991-294
 In Kraft seit
@@ -3664,6 +4248,30 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+28.09.2017
+
+2017.083
+
+01.01.2018
+
+LRV 2017-007
+
+15.06.2017
+
+2017.077
+
+01.01.2018
+
+LRV 2016-212
+
+01.06.2017
+
+2017.063
+
+01.01.2018
+
+LRV 2015-435
 
 10.04.2014
 
