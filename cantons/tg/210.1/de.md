@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/92975/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/92977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.1
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1)
-vom 3. Juli 1991 (Stand 1. Juni 2016)
+vom 3. Juli 1991 (Stand 1. Januar 2018)
 
 1. Sachliche Zuständigkeit
 § 1
@@ -945,30 +945,33 @@ für Grundbuchgebühren;
 öffentliche Kanalisation;
 7. * für Forderungen des Kantons aus Bewilligungen oder Konzessionen zur Nutzung öffentlichen Wassers und des Untergrundes, wenn die Nutzung mit dem
 betreffenden Grundstück einen engen Zusammenhang aufweist;
-8. * für Abgaben von Planungsmehrwerten gemäss den §§ 63 bis 65 des Planungsund Baugesetzes4).
-2 Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre 5). *
+8. * für Abgaben von Planungsmehrwerten gemäss den §§ 63 bis 65 des Planungsund Baugesetzes4);
+9. * für Beiträge Dritter an die Kosten für den Unterhalt und für Korrektionen gemäss den §§ 27 und 28 des Gesetzes über den Wasserbau und den Schutz vor
+gravitativen Naturgefahren 5).
+2 Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre 6). *
 3 Die gesetzlichen Grundpfandrechte gehen den im Grundbuch eingetragenen Belastungen vor; sie stehen untereinander im gleichen Rang.
-§ 69 *
-
 1)
 2)
 3)
 4)
 5)
-
-…
+6)
 
 SR 210
 Vom Bund genehmigt am 2. Juli 2003.
 Vom Bund genehmigt am 27. Januar 1994.
 700
+721.1
 Vom Bund genehmigt am 27. Januar 1994.
 
 21
 
 210.1
+§ 69 *
 
 Einführungsgesetz zum ZGB (EG ZGB)
+
+…
 
 6.3. Grundbuch
 § 70
@@ -992,10 +995,6 @@ Kantonales Grundbuch
 2 Die Eintragungen und Löschungen haben in bezug auf Entstehung, Änderung oder
 Untergang von dinglichen Rechten an Grundstücken Grundbuchwirkung.
 3 Die Vorschriften der eidgenössischen Grundbuchverordnung 3) sind auf das kantonale Grundbuch sinngemäss anzuwenden.
-§ 73
-Einführung des Grundbuches
-1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB an. Das Grundbuch kann
-auch für Teile einer Gemeinde eingeführt werden.
 
 1)
 2)
@@ -1011,6 +1010,10 @@ Einführungsgesetz zum ZGB (EG ZGB)
 
 210.1
 
+§ 73
+Einführung des Grundbuches
+1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB an. Das Grundbuch kann
+auch für Teile einer Gemeinde eingeführt werden.
 § 74
 Übertragung, nicht eingetragene Rechte
 1 Die im kantonalen Grundbuch eingetragenen Rechtsverhältnisse werden von Amtes
@@ -1041,10 +1044,6 @@ Altrechtliche Pfandtitel
 1 Die unter dem kantonalen Recht errichteten Pfandtitel sind vor der Anlage des
 Grundbuches in Grundpfandrechte des Zivilgesetzbuches umzuschreiben und neu
 auszufertigen.
-§ 78
-Inkraftsetzung des Grundbuches, Wirkung
-1 Nach Anlage des Grundbuches durch das Grundbuchamt bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
-2 Hängige Rechtsstreite über Rechtsverhältnisse an Grundstücken schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
 
 23
 
@@ -1052,9 +1051,12 @@ Inkraftsetzung des Grundbuches, Wirkung
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
-Zwei Jahre nach Veröffentlichung des Inkrafttretens erlöschen alle im Grundbuch
+§ 78
+Inkraftsetzung des Grundbuches, Wirkung
+1 Nach Anlage des Grundbuches durch das Grundbuchamt bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
+2 Hängige Rechtsstreite über Rechtsverhältnisse an Grundstücken schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
+3 Zwei Jahre nach Veröffentlichung des Inkrafttretens erlöschen alle im Grundbuch
 nicht eingetragenen dinglichen Rechte.
-3
 
 8. Freiwillige öffentliche Versteigerung
 § 79
@@ -1076,24 +1078,25 @@ Zuschlag erfolgt ist.
 § 82
 Hängige Verfahren
 1 Unter Vorbehalt von Artikel 14 und 14a des Schlusstitels zum Schweizerischen Zivilgesetzbuch1) werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. *
-§ 83
-Ergänzende Anordnungen
-1 Für ergänzende Anordnungen im Sinne von Artikel 52 des Schlusstitels zum ZGB
-ist im Zusammenhang mit der Zivilrechtspflege 2) das Obergericht, im übrigen der
-Regierungsrat zuständig.
-§ 83a *
 
 1)
-2)
 
 24
 
 SR 210
-SR 272
-
-…
 
 Einführungsgesetz zum ZGB (EG ZGB)
+
+210.1
+
+§ 83
+Ergänzende Anordnungen
+1 Für ergänzende Anordnungen im Sinne von Artikel 52 des Schlusstitels zum ZGB
+ist im Zusammenhang mit der Zivilrechtspflege 1) das Obergericht, im übrigen der
+Regierungsrat zuständig.
+§ 83a *
+
+…
 
 § 83b *
 
@@ -1105,17 +1108,17 @@ Einführungsgesetz zum ZGB (EG ZGB)
 
 § 85
 
-...1)
-
-210.1
+...2)
 
 § 86
 Inkrafttreten
-1 Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 2).
+1 Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 3).
 
 1)
 2)
+3)
 
+SR 272
 Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
 In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
 
@@ -1610,6 +1613,8 @@ Element
 § 68 Abs. 1, 7.
 § 68 Abs. 1, 7.
 § 68 Abs. 1, 8.
+§ 68 Abs. 1, 8.
+§ 68 Abs. 1, 9.
 § 68 Abs. 2
 § 69
 § 71 Abs. 1
@@ -1646,6 +1651,8 @@ Beschluss
 25.08.1999
 18.11.2015
 21.12.2011
+19.04.2017
+19.04.2017
 15.12.1993
 29.02.2012
 22.04.2015
@@ -1678,6 +1685,8 @@ Inkrafttreten
 01.01.2000
 01.04.2016
 01.01.2013
+01.01.2018
+01.01.2018
 01.01.1994
 01.01.2013
 01.06.2016
@@ -1708,6 +1717,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1742,6 +1753,8 @@ ABl. 14/2013
 ABl. 35/1999
 ABl. 48/2015
 ABl. 1/2011
+ABl. 17/2017
+ABl. 17/2017
 ABl. 50/1993
 ABl. 10/2012
 ABl. 18/2015
