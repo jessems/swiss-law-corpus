@@ -4,27 +4,25 @@ sr: "412.101.221.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/816"
 title: "Verordnung des SBFI vom 15. Oktober 2012 über die berufliche Grundbildung Forstpraktikerin/Forstpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20150801/de/xml/fedlex-data-admin-ch-eli-cc-2012-816-20150801-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-816-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.87
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Forstpraktikerin/Forstpraktiker <br>mit eidgenössischem Berufsattest (EBA)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Forstpraktikerin/Forstpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 15. Oktober 2012 (Stand am 1. August 2015)
+vom 15. Oktober 2012 (Stand am 1. Januar 2018)
 
 | 19103 | Forstpraktikerin EBA/Forstpraktiker EBA Praticienne forestière AFP/Praticien forestier AFP Addetta selvicoltrice CFP/Addetto selvicoltore CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV), und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^4] (ArGV 5),
-
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -93,20 +91,11 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup>
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-
-- a. Arbeiten, welche die physische oder psychische Leistungsfähigkeit von Jugendlichen objektiv übersteigen;
-- b. Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen verbunden sind, namentlich Arbeiten mit erheblichen Stössen, erheblichem Lärm oder Erschütterungen;
-- c. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem der folgenden R-Sätzen nach der Chemikalienverordnung vom 18. Mai 2005[^6] versehen sind: R40, R45 und R46.
-- d. Arbeiten mit Maschinen, Geräten oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- e. Arbeiten, bei denen eine erhebliche Brand- oder Explosionsgefahr besteht;
-- f. Arbeiten in gefährlichen Höhen.
-
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -126,7 +115,7 @@ In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend i
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 8 Bildungsplan[^7]
+###### Art. 8 Bildungsplan[^6]
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt wird.
 
@@ -139,12 +128,7 @@ Der Bildungsplan hat folgenden Inhalt:
 - c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest;
 - d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup>
-
-Dem Bildungsplan angefügt sind:
-
-- a. das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle;
-- b. die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
 
 ###### Art. 9 Allgemeinbildung
 
@@ -319,13 +303,13 @@ Sie hat insbesondere folgende Aufgaben:
 
 <sup>3</sup> Die Änderungen vom 6 Juli 2015 treten am 1. August 2015 in Kraft.[^14]
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
-[^6]: SR 813.11
-[^7]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 136 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 136 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
+[^7]: Fassung gemäss Ziff. III 28 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^8]: SR 412.101.241
 [^9]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
 [^10]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
