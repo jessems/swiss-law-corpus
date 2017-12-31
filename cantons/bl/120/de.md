@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/1865/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/2147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die politischen Rechte
 
-Vom 07.09.1981 (Stand 01.01.2016)
+Vom 07.09.1981 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -210,6 +210,10 @@ beschliesst:[^2]
 
 <sup>2</sup> Sofern der Gemeinderat bei kommunalen Vorlagen sachliche Erläuterungen beilegt, haben diese den Anforderungen von Absatz 1 zu entsprechen.
 
+<sup>2<sup>bis</sup></sup> Im Falle des Behördenreferendums legt die Geschäftsordnung des Einwohnerrats fest, wer den Standpunkt der Einwohnerratsmitglieder darstellt, die die Urnenabstimmung verlangen.
+
+\*
+
 <sup>3</sup> Die Erläuterungen sind den Stimmberechtigten gleichzeitig mit den Vorlagen zuzustellen.
 
 ###### § 20 \* Mehrfachabstimmungen
@@ -252,7 +256,7 @@ beschliesst:[^2]
 
 ###### § 25 Anordnung
 
-<sup>1</sup> Die kantonalen Wahlen werden vom Regierungsrat angeordnet.
+<sup>1</sup> Die kantonalen Wahlen werden vom Regierungsrat angeordnet. Die Wahl der Mitglieder des Landrats und der Mitglieder des Regierungsrats findet gleichzeitig statt. \*
 
 <sup>2</sup> Die Gemeindewahlen werden vom Gemeinderat bzw. Bürgerrat angeordnet. \*
 
@@ -273,7 +277,7 @@ beschliesst:[^2]
 <sup>1</sup> Nach dem Mehrheitswahlverfahren werden gewählt:
 
 - a. der Regierungsrat,
-- b. das Mitglied des Ständerats
+- b. das Mitglied des Ständerats,
 - c. \* die Präsidien und die Mitglieder der Zivilkreisgerichte,
 - d. die Friedensrichter und deren Stellvertreter,
 - e. die Behörden der Einwohnergemeinde gemäss Gemeindeordnung,
@@ -778,7 +782,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die §§ 54–57, 59–63, 67–74, 78, 79, 81 und 91 gelten sinngemäss auch für Referendum und Volksinitiative in der Gemeinde. Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes vom 28. Mai 1970[^5]. \*
 
-<sup>2</sup> Die Veröffentlichungen erfolgen in geeigneter Weise. \*
+<sup>2</sup> Die Veröffentlichungen erfolgen im amtlichen Publikationsorgan der Gemeinde. \*
 
 <sup>3</sup> Zuständig sind: die Gemeindeverwaltung anstelle der Landeskanzlei, der Gemeinderat bzw. der Bürgerrat anstelle des Regierungsrates, die Gemeindeversammlung bzw. der Einwohnerrat anstelle des Landrates.
 
@@ -894,7 +898,7 @@ GS 27.820
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3284)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4105)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1028,6 +1032,11 @@ GS 27.820
 | 05.03.2015 | 01.01.2016 | § 26 Abs. 3 | geändert | GS 2015.057 |
 | 05.03.2015 | 01.01.2016 | § 26 Abs. 4 | eingefügt | GS 2015.057 |
 | 05.03.2015 | 01.01.2016 | Anhang 1 | Name und Inhalt geändert | GS 2015.057 |
+| 01.06.2017 | 01.01.2018 | § 19 Abs. 2<sup>bis</sup> | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 82 Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.041 |
+| 28.09.2017 | 01.01.2018 | § 25 Abs. 1 | geändert | GS 2017.083 |
+| 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1068,11 +1077,13 @@ GS 27.820
 | § 18 Abs. 3 | 10.12.1997 | 01.07.1998 | geändert | GS 33.87 |
 | § 18 Abs. 4 | 10.12.1997 | 01.07.1998 | geändert | GS 33.87 |
 | § 19 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
+| § 19 Abs. 2<sup>bis</sup> | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 20 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 22 Abs. 1, Bst. e. | 22.03.2012 | 01.04.2014 | geändert | wg. GS 38.37 |
 | § 22 Abs. 1, Bst. g. | 26.06.1997 | 01.01.1998 | aufgehoben | GS 32.929 |
 | § 24 Abs. 3 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 24 Abs. 4 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
+| § 25 Abs. 1 | 28.09.2017 | 01.01.2018 | geändert | GS 2017.083 |
 | § 25 Abs. 2 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
 | § 26 Abs. 3 | 12.03.2009 | 01.01.2011 | geändert | GS 37.95 |
 | § 26 Abs. 3 | 05.03.2015 | 01.01.2016 | geändert | GS 2015.057 |
@@ -1147,6 +1158,7 @@ GS 27.820
 | § 81c | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 82 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.285 |
 | § 82 Abs. 2 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
+| § 82 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 83 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 83 Abs. 3 | 10.12.1997 | 01.07.1998 | geändert | GS 33.87 |
 | § 84 | 23.05.1991 | 01.01.1992 | aufgehoben | GS 30.763 |
@@ -1161,6 +1173,8 @@ GS 27.820
 | § 93 | 21.02.2008 | 01.09.2008 | aufgehoben | GS 36.690 |
 | § 98 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | Anhang 1 | 05.03.2015 | 01.01.2016 | Name und Inhalt geändert | GS 2015.057 |
+| Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.041 |
+| Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 29. November 1981 angenommen.
