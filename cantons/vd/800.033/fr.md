@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.033"
 title: "DÉCRET sur le développement d'outils et de processus favorisant la continuité et la coordination des soins"
 lang: "fr"
-version: "2017-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b654c87c-4682-4bcf-b176-3abdb9bad6bb/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/800.033?id=e3cf7140-4bff-4787-b58e-c335ace0c667"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24359"
 format: "portal-html"
 ---
@@ -111,6 +111,10 @@ décrète
 
 <sup>3</sup> Pour le surplus, la législation cantonale sur l'assurance-maladie s'applique par analogie aux questions de compétence et de procédure d'octroi des subsides, y compris à celles relatives à l'obligation de restitution.
 
+###### Art. 10a Utilisation du numéro d'assuré AVS[^4]
+
+<sup>1</sup> Les organes compétents pour gérer l'adhésion des patients à un projet ou une action relevant du décret ainsi que les organes compétents pour octroyer le subside de quote-part peuvent utiliser le numéro d'assuré au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance vieillesse et survivants et se le communiquer dans un but d'aide à l'identification de la personne concernée.
+
 # Chapitre IV Dispositions finales
 
 ###### Art. 11 Durée, évaluation et voie de recours
@@ -128,3 +132,4 @@ décrète
 [^1]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
 [^2]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 [^3]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^4]: Historique: Modif. 1 du 13.12.2017 (Introduction Art. 10a; entrée en vigueur au 01.01.2018)
