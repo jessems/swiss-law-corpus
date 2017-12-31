@@ -1,49 +1,52 @@
 ---
 jurisdiction: "TG"
 number: "721.1"
-title: "Gesetz über den Wasserbau"
+title: "Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/86216/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/86219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17534"
 format: "pdf"
 ---
 
 721.1
 
-Gesetz über den Wasserbau
-vom 25. April 1983 (Stand 1. Januar 2008)
+Gesetz über den Wasserbau und den Schutz vor
+gravitativen Naturgefahren (WBSNG)
+vom 19. April 2017 (Stand 1. Januar 2018)
 
-1. Wasserbau
-1.1. Flüsse und Bäche
-1.1.1 Allgemeine Bestimmungen
+1. Geltungsbereich und Grundlagen
 § 1
-Zweck
-1 Der Wasserbau dient der angemessenen Sicherung von Flüssen und Bächen sowie
-deren Umgebung durch Unterhalt und nötigenfalls durch Korrektion.
-2 Die übrigen öffentlichen Interessen sind zu berücksichtigen.
-§ 1a *
-Genereller Wasserbauplan
-1 Der Kanton erstellt in Zusammenarbeit mit den Gemeinden einen generellen
-Wasserbauplan. Er enthält soweit erforderlich:
+Geltungsbereich
+1 Dieses Gesetz regelt den Wasserbau, die Wasserbaupolizei, die Festlegung und
+Nutzung des Gewässerraums sowie den Schutz vor gravitativen Naturgefahren.
+2 Die Nutzung der Gewässer richtet sich nach dem Wassernutzungsgesetz 1), soweit
+dieses Gesetz keine besonderen Vorschriften enthält.
+§ 2
+Grundlagen
+1 Der Kanton erarbeitet unter Mitwirkung der Gemeinden behördenverbindliche
+Grundlagen für den Vollzug dieses Gesetzes, namentlich
 1.
-Gewässerstrecken und Uferflächen, die in natürlichem Zustand erhalten, naturnah gestaltet oder in naturnahen Zustand zurückversetzt werden sollen;
+zur Sicherstellung von koordinierten Wasserbaumassnahmen;
 2.
-Flächen, die als Überflutungsgebiet oder Rückhaltebecken dienen sollen;
+für die Planung von Revitalisierungen;
 3.
-den Raumbedarf, der zur Gewährleistung des Hochwasserschutzes und der
-ökologischen Funktionsfähigkeit erforderlich ist;
+für die Planung von Sanierungsmassnahmen in den Bereichen Geschiebehaushalt und Fischdurchgängigkeit;
 4.
-Gewässerstrecken, an welchen bestehende Ausbreitungshindernisse oder Barrieren beseitigt werden sollen;
+für die Festlegung des Gewässerraumes;
 5.
-Gewässerstrecken und Ufergebiete, bei welchen aktive Hochwasserschutzmassnahmen getroffen werden sollen;
-6.
-das Mass der bei Verbauungen anzustrebenden Sicherheit (Projektwassermengen);
-7.
-die Gebiete im Umkreis von Gewässern, in welchen Vorkehrungen gegen Bodenbewegungen zu treffen sind;
-8.
-Massnahmen, die für den Geschiebehaushalt von Bedeutung sind.
-2 Der generelle Wasserbauplan ist behördenverbindlich.
+für die Beurteilung der gravitativen Naturgefahren.
+
+2. Wasserbau
+2.1. Allgemeine Bestimmungen
+§ 3
+Grundsatz
+1 Der Wasserbau bezweckt den Schutz von Menschen, Tieren oder erheblichen Sachwerten vor den schädlichen Einwirkungen des Wassers sowie die Erhaltung und
+Wiederherstellung naturnaher Gewässer.
+
+1)
+
+721.8
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -51,448 +54,553 @@ Massnahmen, die für den Geschiebehaushalt von Bedeutung sind.
 
 721.1
 
-Wasserbaugesetz (WBG)
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
 
-§ 2
-Flüsse
-1 Als Flüsse gelten der Rhein ab Eschenzerhorn, der Seerhein bis zur Insel Langenrain, die Thur mit Binnenkanälen, die Sitter, die Murg, die Lützelmurg ab Einmündung Dorfbach Ettenhausen, die Lauche ab Einmündung Hartenauerbach, die Goldach und die Aach ab Staatsstrassenbrücke Oberaach.
-§ 3
-Bäche
-1 Als Bäche gelten alle übrigen Fliessgewässer mit Ausnahme unterirdischer Entwässerungsanlagen. Die Abgrenzung erfolgt durch den Kanton nach Anhören der
-Gemeindebehörde.
+Der Schutz vor den schädlichen Einwirkungen des Wassers erfolgt in erster Linie
+durch Unterhalt und in zweiter Linie durch raumplanerische Massnahmen. Reicht
+dies nicht aus, sind Korrektionsmassnahmen zu treffen.
+3 Die übrigen öffentlichen Interessen sowie die Interessen der Grundeigentümer und
+Anstösser sind angemessen zu berücksichtigen.
+2
+
+2.2. Flüsse und Bäche
+2.2.1. Allgemeines
 § 4
-Meliorationen
-1 Für die Dauer von Meliorationsverfahren kann der Regierungsrat Bäche ausscheiden, auf welche die §§ 5 bis 16 keine Anwendung finden.
-
-1.1.2. Unterhalt
+Flüsse
+1 Als Flüsse gelten der Rhein ab Eschenzerhorn, der Seerhein bis zur Gemeindegrenze Gottlieben/Ermatingen, die Thur mit Binnenkanälen, die Sitter, die Murg, die Lützelmurg ab Einmündung Dorfbach Ettenhausen, die Lauche ab Einmündung Hartenauerbach, die Goldach bis Tübacherbrücke und die Aach ab Kantonsstrassenbrücke
+Oberaach.
 § 5
-Begriff
-1 Als Unterhalt gelten Massnahmen, welche geeignet sind, einen guten Zustand von
-Flüssen und Bächen zu erhalten oder wiederherzustellen. Zum Unterhalt gehören
-insbesondere Instandstellung und Pflege der Ufer, provisorische Sicherungen, Unterhalt von Wuhrwegen, Räumungsarbeiten, Entfernen von Unrat, forstliche Massnahmen zur Ufersicherung sowie Hangentwässerungen.
+Bäche
+1 Als Bäche gelten alle übrigen offenen oder eingedolten Fliessgewässer mit Ausnahme der Entwässerungsanlagen.
+2 Als Entwässerungsanlagen gelten nicht durch eine Quelle gespeiste Rohre, Gräben
+und Zusatzbauten zur Ableitung von Niederschlagswasser zu einem Vorfluter.
 § 6
+Bachabgrenzung
+1 Die Abgrenzung zwischen Bach und Entwässerungsanlage erfolgt durch den
+Kanton. Die Gemeinde ist anzuhören.
+2 Die Abgrenzung erfolgt auf Gesuch eines Betroffenen oder der Gemeinde. Soweit
+öffentliche Interessen dies gebieten, erfolgt die Abgrenzung von Amtes wegen.
+3 Der Kanton gibt den Betroffenen entweder durch persönliche Mitteilung oder
+durch Publikation im Amtsblatt die Gelegenheit, sich am Verfahren zu beteiligen.
+Als betroffen gilt, wer durch die Abgrenzung berührt ist und ein schutzwürdiges In teresse hat. Anstösser sind persönlich anzuschreiben.
+§ 7
+Interkantonale Gewässer
+1 Wo Grenzgewässer betroffen sind, können der Kanton und die Gemeinden mit den
+jeweils zuständigen ausserkantonalen Behörden Verträge über den Unterhalt oder die
+Korrektion von Fliessgewässern abschliessen.
+
+2
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
+
+721.1
+
+Verträge der Gemeinden mit ausserkantonalen Behörden bedürfen der Genehmi gung des Kantons.
+2
+
+2.2.2. Unterhalt
+§ 8
+Grundsatz
+1 Flüsse und Bäche sind so zu unterhalten, dass ein guter Zustand von Gerinne, Ufer
+und Dämmen sowie weiteren Anlagen des Hochwasserschutzes erhalten oder wiederhergestellt wird.
+2 Zum Unterhalt gehören insbesondere folgende Massnahmen:
+1.
+Instandstellung und Pflege der Ufer;
+2.
+Unterhalt von Wuhrwegen;
+3.
+Entfernen von Abfall und grossen Schwemmholzansammlungen;
+4.
+forstliche Massnahmen zur Ufersicherung;
+5.
+Pflege der Ufervegetation;
+6.
+Hangentwässerungen;
+7.
+Entfernen von lokalen Auflandungen;
+8.
+Leeren von Kies- und Holzfängen;
+9.
+Bekämpfung von Neophyten.
+§ 9
 Zuständigkeit
-1 Grundsätzlich obliegt der Unterhalt der Flüsse dem Kanton und der Unterhalt der
-Bäche der Gemeinde. *
-2 Das Mähen der Uferböschungen und der Dämme ist Sache der Anstösser.
-3 Das Entfernen von Unrat aus Flüssen ist Aufgabe der Gemeinde. *
-4 Wird der Unterhalt vernachlässigt, kann der Regierungsrat nach erfolgloser Mahnung die nötigen Massnahmen auf Kosten der Pflichtigen treffen.
-§ 6a *
+1 Unter Vorbehalt der Absätze 2 und 3 obliegt der Unterhalt der Flüsse dem Kanton
+und der Unterhalt der Bäche der Gemeinde.
+2 Das Mähen der Uferböschungen und der Dämme ist Sache der Grundeigentümer
+oder Anstösser, bei revitalisierten Bächen im Sinne von Artikel 4 litera m des Bundesgesetzes über den Schutz der Gewässer 1) Sache der Gemeinde.
+3 Das Entfernen von Abfall aus Fliessgewässern ist Sache der Gemeinde.
+§ 10
 Unterhaltskonzept
-1 Der Kanton und die Gemeinden erarbeiten in ihren Zuständigkeitsbereichen ge mäss § 6 Absatz 1 ein Unterhaltskonzept. Es legt soweit erforderlich fest:
+1 Der Kanton und die Gemeinden erarbeiten in ihren Zuständigkeitsbereichen ein
+Unterhaltskonzept. Es legt soweit erforderlich fest:
 1.
 die zu erreichenden Ziele;
 2.
 die Zuständigkeiten für die Kontroll- und Unterhaltsarbeiten;
 3.
 die räumliche und zeitliche Planung der Unterhaltsarbeiten;
-
-2
-
-Wasserbaugesetz (WBG)
-
-721.1
-
 4.
-den Umfang der Arbeiten.
+den Umfang der Arbeiten;
+5.
+die standortgerechte Bepflanzung.
 2 Das Unterhaltskonzept ist behördenverbindlich.
-§ 7
-Verfahren
-1 Die
-baulichen Unterhaltsmassnahmen werden Beitragspflichtigen gemäss
-§§ 14 Absatz 2, 15 und 24 sowie weiteren Betroffenen rechtzeitig vor Beginn der
-Arbeiten schriftlich angezeigt. Bei Unterhaltsmassnahmen des Kantons ergeht die
-Anzeige auch an die Gemeinde. *
+1)
 
-1.1.3. Korrektion
-§ 8
-Begriff
-1 Als Korrektionen gelten insbesondere die Veränderungen eines Flusses oder Baches in Lage oder Höhe, das Erstellen oder Ändern von Hochwasserdämmen, umfangreiche Uferverbauungen, Sohlensicherungen und das Schaffen oder Ändern von
-Retentions- und Überschwemmungsgebieten.
-§ 9
-Zuständigkeit
-1 Flusskorrektionen obliegen dem Kanton, Bachkorrektionen der Gemeinde. *
-2 Wird eine notwendige Bachkorrektion nicht ausgeführt, kann der Regierungsrat
-nach erfolgloser Mahnung die erforderlichen Massnahmen auf Kosten der Gemeinde
-treffen. *
-§ 10
-Projekt
-1 Für jede Korrektion ist ein Projekt mit Bepflanzungsplan, Kostenvoranschlag und
-Kostenverteiler zu erstellen. Das Projekt ist nach Erledigung allfälliger kantonaler
-Rechtsmittel durch den Regierungsrat oder durch das von ihm bezeichnete Departement zu genehmigen.
-§ 11
-Verfahren
-1 Die Gemeindebehörde legt das Projekt während 20 Tagen öffentlich auf und macht
-die Auflage im Amtsblatt bekannt. Sie teilt die Auflage den betroffenen Grundeigentümern schriftlich mit. *
-2 Wer durch das Projekt berührt ist und ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der für die Korrektion zuständigen Behörde Einsprache erheben. *
-3 Bewirkt der Schutz eines Rechtsmittels erhebliche Änderungen des aufgelegten
-Projektes, ist das Auflageverfahren zu wiederholen.
+SR 814.20
 
 3
 
 721.1
 
-Wasserbaugesetz (WBG)
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
 
-1.1.4. Finanzierung
-§ 12 *
-Flüsse
-1 Die Gemeinde hat sich an den Kosten für Unterhalt und Korrektion, die dem
-Kanton nach Abzug von Bundessubventionen und Beiträgen gemäss §§ 14, 15 und
-24 verbleiben, mit 10 bis 50 Prozent zu beteiligen. Bei ausserordentlicher Härte
-kann der Regierungsrat diesen Gemeindeanteil herabsetzen.
-2 Der Regierungsrat setzt den Gemeindeanteil nach Anhören der Gemeindebehörde
-fest. Dabei sind insbesondere die Gesamtlänge der Flüsse und Bäche in der Gemeinde, die Lage der Unterhalts- oder Korrektionsstrecke, die Häufung von Hochwasserschäden, die Schadenursache sowie die Bedeutung des Flusses für die Gemeinde zu
-berücksichtigen.
-§ 13 *
-Bäche
-1 Die Gemeinde trägt unter Vorbehalt der §§ 13a und 13b die Kosten für Unterhalt
-und Korrektion der Bäche.
-§ 13a * Beiträge an den Unterhalt
-1 Der Kanton leistet Beiträge an Massnahmen des Hochwasserschutzes der Gemeinden gemäss § 5, wenn:
+§ 11
+Informationspflicht
+1 Die Unterhaltsmassnahmen werden Beitragspflichtigen gemäss §§ 27 und 38 sowie
+weiteren Betroffenen vor Beginn der Arbeiten mitgeteilt. Bei Unterhaltsmassnahmen
+des Kantons ergeht die Anzeige auch an die Gemeinden.
+
+2.2.3. Korrektion
+§ 12
+Grundsatz
+1 Als Korrektion gelten insbesondere folgende Massnahmen:
 1.
-die Massnahmen den Anforderungen von Bund und Kanton entsprechen, und
+Veränderungen eines Flusses oder Baches in Lage oder Höhe;
 2.
-die Gemeinde ein Unterhaltskonzept gemäss § 6a erstellt hat und die Massnahmen diesem Konzept entsprechen.
-2 Die Beiträge betragen 25 Prozent der anrechenbaren Kosten.
+Erstellen oder Ändern von Hochwasserdämmen;
+3.
+Erstellen oder Ändern von Uferverbauungen und Sohlensicherungen;
+4.
+Erstellen oder Ändern von Retentions- und Überschwemmungsgebieten;
+5.
+Unterhaltsarbeiten, die mit Eingriffen in die Sohle oder Böschung verbunden
+sind, die Entfernung von Ufervegetation vorsehen oder zeitlich beschränkte
+Änderungen des Wasserabflusses zur Folge haben;
+6.
+Revitalisierungen im Sinne von Artikel 4 litera m des Bundesgesetzes über
+den Schutz der Gewässer1).
+§ 13
+Zuständigkeit
+1 Flusskorrektionen obliegen dem Kanton und Bachkorrektionen der Gemeinde.
+§ 14
+Gemeindeübergreifende Bachkorrektionen
+1 Der Kanton kann an Stelle der Gemeinden Bachkorrektionen planen oder durchführen, wenn die Bachkorrektion mehrere Gemeinden betrifft, sämtliche Gemeinden
+diesem Vorgehen zustimmen und die zu treffenden Massnahmen von regionaler Bedeutung sind.
+2 Die Kostentragung richtet sich nach § 24.
+3 Die Zuständigkeit für den Unterhalt der betroffenen Bachabschnitte verbleibt bei
+den jeweiligen Gemeinden.
+§ 15
+Projekt
+1 Für Korrektionen sind ein Projekt, ein Kostenteiler und wenn erforderlich ein Unterhaltskonzept zu erstellen.
+
+1)
 
 4
 
-Wasserbaugesetz (WBG)
+SR 814.20
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
 
 721.1
 
-§ 13b * Beiträge an Korrektionen
-1 Der Kanton leistet Beiträge an Massnahmen des Hochwasserschutzes der Gemeinden gemäss §§ 8 und 25, wenn:
-1.
-es sich um Massnahmen gemäss Artikel 6 und 7 des Bundesgesetzes über den
-Wasserbau1) handelt,
-2.
-die Massnahmen den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen dem Bund und dem Kanton für den betreffenden Realisierungszeitraum entsprechen,
-3.
-die Massnahmen den Voraussetzungen von Art. 9 des Bundesgesetzes über
-den Wasserbau entsprechen und
-4.
-die Massnahmen dem generellen Wasserbauplan gemäss § 1a entsprechen.
-2 Die Beiträge bemessen sich nach der Gefahr für Menschen und Sachwerte, nach
-dem voraussichtlichen Schutzgrad und nach ihrem Anteil an der Zielerfüllung der
-Programmvereinbarung. Sie entsprechen 10 bis 50 Prozent der anrechenbaren
-Kosten.
-3 Der Beitrag kann angemessen herabgesetzt werden, wenn die Kosten, an die er geleistet wird, auf eine Vernachlässigung des Gewässerunterhalts zurückzuführen sind.
-§ 14
-Beiträge
-1 Bringt eine Korrektion einem Anstösser, Unter- oder Hinterlieger, Werkeigentümer
-oder Unternehmen besondere Vorteile, sind diesem die Kosten nach Abzug einer all fälligen Bundessubvention im Verhältnis zum Vorteil aufzuerlegen.
-2 Sind Ufersicherungen im Interesse angrenzender Grundstücke besonders gestaltet
-worden, können den Anstössern die zusätzlichen Unterhaltskosten im Verhältnis
-zum Vorteil überbunden werden. Eine solche Verpflichtung ist im Grundbuch anzumerken.
-3 Für Beiträge besteht ein gesetzliches Grundpfandrecht im Sinne von § 105 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 2).
-§ 15
-Anpassungen
-1 Werden bei Unterhalt oder Korrektion Anpassungen an Einleitungen, Stauwehren
-oder dergleichen ausgeführt, trägt der Inhaber der Anlage die Kosten.
-2 Erschwert eine Anlage Unterhalt oder Korrektion, trägt der Inhaber die Mehrkosten.
-
-1)
-2)
-
-SR 721.100
-vom 25. April 1911; aufgehoben; jetzt § 68 EG ZGB, 210.1.
+§ 16
+Genehmigung von Bachkorrektionen
+1 Projekte für Bachkorrektionen bedürfen der Genehmigung durch den Kanton, soweit nicht § 14 zur Anwendung gelangt.
+2 Die Genehmigung erfolgt nach Rechtskraft des Projektes und des Kostenteilers. Im
+Rahmen seines Entscheides prüft der Kanton insbesondere, ob das Projekt den
+Grundlagen von § 2 entspricht und legt den Kantonsbeitrag nach § 26 fest.
+3 Das Projekt und der Kostenteiler sind vor der öffentlichen Auflage dem Kanton zur
+Vorprüfung einzureichen.
+§ 17
+Baubeschluss über Flusskorrektionen
+1 Über Flusskorrektionen entscheidet der Grosse Rat mit dem Voranschlag.
+2 Vorhaben von besonderer Bedeutung können ihm separat unterbreitet werden.
+§ 18
+Verfahren
+1 Die zuständige Behörde legt das Projekt und den Kostenteiler während 20 Tagen
+öffentlich auf und macht die Auflage im Amtsblatt bekannt. Sie teilt die Auflage den
+betroffenen Grundeigentümern und den Beitragspflichtigen gemäss den §§ 28 und
+38 schriftlich mit.
+2 Wer durch das Projekt oder den Kostenteiler berührt ist und ein schutzwürdiges In teresse hat, kann während der Auflagefrist bei der für die Korrektion zuständigen
+Behörde Einsprache erheben.
+3 Bewirkt der Schutz eines Rechtsmittels erhebliche Änderungen des aufgelegten
+Projektes, ist das Auflageverfahren zu wiederholen.
+4 Bei kleinen oder unbedeutenden Projektänderungen kann die öffentliche Auflage
+durch schriftliche Mitteilung an die Betroffenen ersetzt werden.
+5 Bei Bachkorrektionen erfolgt die Mitteilung gemäss Absatz 4 auch an den Kanton.
+6 Im Einspracheverfahren werden keine Kosten erhoben.
+§ 19
+Baubeginn
+1 Mit den Bauarbeiten darf erst nach Rechtskraft des Projektes und des Kostenteilers
+und, sofern erforderlich, nach dessen Genehmigung durch den Kanton begonnen
+werden.
+2 Die zuständige Behörde kann nach Ablauf der Einsprachefrist in Abwägung der beteiligten Interessen namentlich bei einem ausgewiesenen Hochwasserschutzdefizit
+und zeitlicher Dringlichkeit einen vorzeitigen Baubeginn bewilligen.
+3 Ein Rechtsmittel gegen die Bewilligung des vorzeitigen Baubeginns hat keine aufschiebende Wirkung. Vorbehalten bleibt die Wiedererteilung durch die Rechtsmittelinstanz.
 
 5
 
 721.1
 
-Wasserbaugesetz (WBG)
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
 
-1.1.5. Pflichten der Anstösser und Hinterlieger
-§ 16
-Duldung
-1 Für Kontrollen, Unterhalt oder Korrektion steht den Organen des Kantons und der
-Gemeinde sowie den von diesen Beauftragten jederzeit ein schonend auszuübendes
-Tret- und Fahrwegrecht zu. *
-2 Die Anstösser und Hinterlieger haben Unterhalt, Korrektion und vorübergehende
-Ablagerung von Baumaterialien oder -geräten zu dulden. Sie sind vorher zu benachrichtigen. Schäden sind zu vergüten und die Grundstücke wieder nutzbar zu machen.
-Bei Grundstücken, denen die Massnahme unmittelbar dient, ist für Ertragsausfälle
-kein Ersatz zu leisten.
-3 Das im Hochwasserprofil vorhandene Material wie Kies und Sand sowie die
-Holzausschläge sind für Unterhalt und Korrektion unentgeltlich zur Verfügung zu
-stellen.
-§ 17
-Bepflanzung
-1 Die Ufer der Flüsse werden durch den Kanton, diejenigen der Bäche durch die
-Gemeinden angemessen und standortgerecht bepflanzt. Die Anstösser haben solche
-Pflanzungen zu dulden. Private Interessen sind angemessen zu berücksichtigen. Entsteht ein wesentlicher Nachteil, ist eine einmalige Entschädigung auszurichten. *
-2 Für Neubepflanzungen von bestehenden Fluss- oder Bachläufen ohne Korrektion
-wird nur ein Bepflanzungsplan erstellt, der mit den betroffenen Grundeigentümern
-abzusprechen ist.
+§ 20
+Verhältnis zum Baulinien- und Gestaltungsplan
+1 Ist die Lage eines Fliessgewässers durch einen Baulinien- oder Gestaltungsplan
+festgelegt, kann davon im Projekt nur insoweit abgewichen werden, als der Plan in
+den wesentlichen Zügen nicht geändert wird.
 
-1.1.6. Notarbeiten
-§ 18
-Organisation
-1 Jede Gemeinde mit Hochwasserdämmen hat eine Wache zu stellen. In Fällen von
-Hochwasser- oder Eistriebgefahr ordnet die Gemeindebehörde die Notarbeiten an
-Flüssen und Bächen an. *
-2 Bei den Flüssen übernimmt der Kanton die Koordination und Leitung. Die
-Gemeinden haben Hilfe zu leisten.
-3 Der Regierungsrat regelt das Melde- und Hilfswesen.
-§ 19
-Kosten
-1 Die Aufwendungen an Flüssen gehen zu Lasten des Kantons. Die Gemeinden entrichten einen Anteil gemäss § 12. *
+2.2.4. Finanzierung
+§ 21
+Flüsse
+1 Der Kanton trägt unter Vorbehalt der §§ 22, 23, 27 und 28 die Kosten für den Unterhalt und die Korrektion der Flüsse.
+§ 22
+Beiträge der Gemeinde an die Kosten für den Unterhalt
+1 Die Gemeinde hat sich im Umfang von 25 Prozent an den Kosten für den in ihrem
+Gemeindegebiet durchgeführten Unterhalt der Flüsse zu beteiligen.
+2 Bei ausserordentlicher Härte kann der Kanton den Gemeindeanteil angemessen reduzieren.
+§ 23
+Beiträge der Gemeinde an die Kosten für Korrektionen
+1 Die anstossenden Gemeinden haben sich gesamthaft im Umfang von 5 Prozent an
+den Kosten für die Korrektion der Flüsse zu beteiligen.
+2 Der Regierungsrat regelt, nach welchen Kriterien die Kosten auf die Gemeinden
+verteilt werden.
+§ 24
+Bäche
+1 Die Gemeinde trägt unter Vorbehalt der §§ 25 – 28 die Kosten für den Unterhalt
+und die Korrektion der Bäche.
+§ 25
+Beiträge des Kantons an die Kosten für den Unterhalt
+1 Der Kanton leistet Beiträge von 25 Prozent an die Kosten für den Unterhalt der Bäche, sofern die Gemeinde ein Unterhaltskonzept gemäss § 10 erstellt hat und die
+Massnahmen diesem Konzept entsprechen.
+§ 26
+Beiträge des Kantons an die Kosten für Korrektionen
+1 Der Kanton leistet Beiträge von 60 Prozent an die Kosten für die Korrektion der
+Bäche, sofern die Massnahmen den Grundlagen gemäss § 2 entsprechen.
 
 6
 
-Wasserbaugesetz (WBG)
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
 
 721.1
 
-§ 19a * Ausserordentliche Ereignisse
-1 Zur Bewältigung von ausserordentlichen Hochwasserereignissen kann der Kanton
-unabhängig der Bestimmungen von § 13b Beiträge für Sofortmassnahmen, Interventionen, Räumungen und Massnahmen zur Wiederherstellung an Gerinnen leisten.
+Die Beiträge werden auf bis zu 80 Prozent der Kosten erhöht für Korrektionen mit
+einem grossen ökologischen Nutzen für Natur und Landschaft oder wenn eingedolte
+Gewässer geöffnet werden.
+3 Soweit der Bund projektbezogene Beiträge ausrichtet, sind diese in den Beiträgen
+des Kantons enthalten.
+2
 
-1.2. Seen und Weiher
-§ 20
-Ufersicherung
-1 Die Sicherung der Ufer von Seen und Weihern ist unter Vorbehalt von § 23 Sache
-der Anstösser. Treten Missstände auf, kann der Regierungsrat nach erfolgloser Mahnung die Sicherung auf Kosten des Anstössers anordnen. In besonderen Fällen können Kantonsbeiträge ausgerichtet werden.
-§ 21
-Uferreinigung
-1 Am Bodensee und Untersee obliegt die Uferreinigung der Gemeinde, an den übrigen Seen und Weihern den Anstössern. *
+§ 27
+Beiträge Dritter an die Kosten für den Unterhalt
+1 Sind Uferverbauungen an Flüssen oder Bächen im Interesse angrenzender Grundstücke besonders gestaltet worden, können den Grundeigentümern oder Anstössern
+die zusätzlichen Unterhaltskosten im Verhältnis zum Vorteil überbunden werden.
+Eine solche Verpflichtung ist im Grundbuch anzumerken.
+2 Grundeigentümer haben sich im Umfang von 40 Prozent an den Kosten für den auf
+ihrem Grundstück durchgeführten Unterhalt von eingedolten Bächen zu beteiligen.
+§ 28
+Beiträge Dritter an die Kosten für Korrektionen
+1 Bringt die Korrektion eines Flusses oder Baches einem Grundeigentümer, Anstösser, Unter- oder Hinterlieger oder Werkeigentümer besondere Vorteile, sind diesem
+die Kosten im Verhältnis zum Vorteil aufzuerlegen.
+2 Ein besonderer Vorteil liegt insbesondere vor, wenn Massnahmen im Hinblick auf
+die konkreten Interessen Dritter in Abweichung vom eigentlich Notwendigen gestaltet werden.
+§ 29
+Anlagen
+1 Erschweren Leitungen oder andere Anlagen im Hochwasserprofil, für die keine
+Pflichtstrecken nach § 38 festgelegt wurden, Unterhalt oder Korrektion von Flüssen
+oder Bächen, so haben sich die Inhaber dieser Anlagen an den Kosten der Massnahmen, die zur Behebung der Beeinträchtigung erforderlich sind, in angemessenem
+Umfang zu beteiligten. Vorbehalten bleibt Artikel 29 des Bundesgesetzes über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe1).
+2 Die Höhe der Kostenbeteiligung richtet sich insbesondere nach dem Ausmass der
+Beeinträchtigung von Unterhalt und Korrektion sowie nach dem Vorteil, der dem Inhaber aus der Behebung der Beeinträchtigung entsteht.
+§ 30
+Abrechnung, Verfahren
+1 Die Schlussabrechnung ist den Beitragspflichtigen zu eröffnen.
+2 Einsprachen gegen die Schlussabrechnung sind innert 20 Tagen bei der zuständigen
+Behörde zu erheben.
+1)
 
-2. Wasserbaupolizei
-§ 22
-Zuständigkeit
-1 Der Regierungsrat übt die Wasserbaupolizei an den Flüssen, Bächen, Seen und
-Weihern aus.
-2 Das Hochwasserprofil wird bei Bedarf durch das zuständige Departement festgelegt. *
-§ 23
-Eingriffsverbot
-1 Eingriffe aller Art in das Hochwasserprofil, in wasserbauliche Anlagen und in die
-Ufervegetation sind untersagt. Der Kanton kann Ausnahmen regeln oder bewilligen.
-Bedingungen, Auflagen oder Befristungen können im Grundbuchamt angemerkt
-werden.
-2 Eingriffe, die ohne Bewilligung ausgeführt werden, können auf Kosten des Verantwortlichen rückgängig gemacht werden.
+SR 746.1
 
 7
 
 721.1
 
-Wasserbaugesetz (WBG)
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
 
-§ 24
-Brücken, Stauwehre, Mauern, Leitungen und andere Anlagen
-1 Die Bewilligung kann mit der Bedingung verbunden werden, dass die Kosten für
-Unterhalt und Korrektion auf einer dem Einfluss und den Schutzbedürfnissen der
-Anlage angemessenen Strecke zu übernehmen sind. Für Brücken, Stege und Fähren
-kann zusätzlich die Öffnung für den öffentlichen Verkehr verlangt werden.
-2 Bei bestehenden Anlagen ist die Pflichtstrecke, soweit notwendig, anzupassen oder
-festzusetzen.
+2.3. Seen und Weiher
+§ 31
+Uferunterhalt
+1 Der Unterhalt der Ufer von Seen und Weihern obliegt den Grundeigentümern oder
+Anstössern, soweit in kantonalen oder kommunalen Schutzanordnungen, beziehungsweise in gestützt darauf abgeschlossenen Vereinbarungen, keine anderweitigen
+Zuständigkeiten festgelegt sind.
+2 Der Unterhalt hat so zu erfolgen, dass ein guter Zustand der Ufer erhalten oder
+wiederhergestellt wird und umfasst insbesondere die Instandstellung und Pflege der
+Ufer sowie das Entfernen von Abfall.
+3 Treten Missstände auf, ordnet die Gemeinde nach erfolgloser Mahnung die notwendigen Massnahmen auf Kosten der Grundeigentümer oder Anstösser an.
+§ 32
+Revitalisierungen
+1 Revitalisierungen am Bodensee und Untersee im Sinne von Artikel 4 litera m des
+Bundesgesetzes über den Schutz der Gewässer 1) obliegen den Gemeinden.
+2 Die §§ 15, 16 und 18 sind anwendbar.
+3 Der Kanton beteiligt sich in analoger Anwendung von § 26 Absätze 2 und 3 an den
+Kosten der Gemeinden für Revitalisierungen.
+4 Die Beteiligung von Dritten an den Kosten von Revitalisierungen richtet sich nach
+§ 28.
+§ 33
+Kantonsbeiträge an Private
+1 Der Kanton kann an die Kosten bewilligter Revitalisierungsprojekte Privater angemessene Beiträge leisten.
+2 Werden Beiträge des Kantons aufgrund anderer Bestimmungen ausgerichtet, darf
+die Summe der Kantonsbeiträge 70 Prozent der Kosten nicht überschreiten.
 
-3. Besondere Bestimmungen
-§ 25
-Aufhebung von Eindolungen
-1 Sind an bestehenden Eindolungen bauliche Unterhaltsarbeiten auszuführen, ist die
-Aufhebung zu prüfen.
-2 An die Kosten leistet der Kantone Beiträge von 10 bis 50 Prozent. *
-§ 26 *
-Bewirtschaftung im Hochwasserprofil und im Uferbereich
-1 Das Departement kann Beschränkungen der Bewirtschaftung im Hochwasserprofil
-sowie der Ufer in angemessener Breite verfügen.
-§ 27
-Wasserrechtsanlagen
-1 Zur Verhinderung nachteiliger Auswirkungen auf die Sicherheit der Gewässer bei
-Wasserentnahmen, Wasserrückgaben und Stauhaltungen können zu Lasten des
-Eigentümers Unterhalts- oder Korrektionsmassnahmen an Wasserechtsanlagen angeordnet werden.
-§ 28
-Grenzen an Bodensee, Untersee und Rhein
-1 Als Gemeindegrenze gilt am Bodensee und Untersee die Privateigentumsgrenze,
-im Seerhein und Rhein die Staatsgrenze.
-2 Der Boden seeseits der Privateigentumsgrenze am Bodensee und Untersee gehört
-dem Staat (Reichsboden).
+3. Gewässerraum und Wasserbaupolizei
+§ 34
+Gewässerraumlinien
+1 Zur Abgrenzung des Gewässerraumes im Sinne von Artikel 36a des Bundesgesetzes über den Schutz der Gewässer legen die Gemeinden auf Basis der Grundlagen
+gemäss § 2 Gewässerraumlinien fest.
 
-4. Straf-, Übergangs- und Schlussbestimmungen
-§ 29 *
-Strafbestimmung
-1 Widerhandlungen gegen das Eingriffsverbot im Sinne von § 23 Absatz 1 werden
-mit Busse bestraft.
+1)
 
 8
 
-Wasserbaugesetz (WBG)
+SR 814.20
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
 
 721.1
 
-§ 30
-Aufhebung der Wuhrkorporationen
-1 Mit der Erfüllung aller Verbindlichkeiten aus dem Gesetz betreffend die Korrektion
-und den Unterhalt der öffentlichen Gewässer vom 21. Mai 1895 sind die Wuhrkorporationen aufgelöst. Ihr Vermögen geht entsprechend der Uferlänge auf die
-Gemeinden über. *
-§ 31
+Soweit keine überwiegenden Interessen entgegenstehen, wird bei eingedolten
+Gewässern in Landwirtschaftszonen auf die Festlegung des Gewässerraumes verzichtet. In den weiteren in Artikel 41a Absatz 5 und Artikel 41b Absatz 4 der Gewässerschutzverordnung1) genannten Fällen kann auf die Festlegung des Gewässerraumes verzichtet werden.
+3 Für das Verfahren zur Festlegung der Gewässerraumlinien gelten § 5 Absätze 2 – 5
+sowie die §§ 6 und 29 – 31 des Planungs- und Baugesetzes2).
+2
 
-...1)
-
-§ 32
-
-...2)
-
-§ 33
-Inkrafttreten
-1 Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung durch
-den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 3).
+§ 35
+Gestaltung und Bewirtschaftung des Gewässerraumes
+1 Die zulässige Gestaltung und Bewirtschaftung des Gewässerraumes richtet sich
+nach Artikel 41c der Gewässerschutzverordnung.
+2 Die Errichtung, Änderung oder Erweiterung von Bauten und Anlagen im Gewässerraum bedürfen der Zustimmung des Kantons, soweit sie nicht in einem anderen
+Verfahren nach diesem Gesetz beurteilt werden.
+§ 36
+Hochwasserprofil
+1 Das Hochwasserprofil ist jener Profilquerschnitt eines Gewässers, der bei Hochwasser durchströmt wird. Es wird entsprechend dem Schutzziel der Nutzungen im
+massgebenden Gewässerabschnitt festgelegt.
+2 Die Festlegung des Hochwasserprofils erfolgt auf Gesuch eines Betroffenen oder
+der Gemeinde durch den Kanton. Soweit öffentliche Interessen dies gebieten, erfolgt
+die Festlegung von Amtes wegen.
+§ 37
+Wasserbaupolizeiliche Bewilligung
+1 Eingriffe im Hochwasserprofil und in wasserbauliche Anlagen wie Hochwasserdämme, Uferverbauungen oder Sohlensicherungen bedürfen der Bewilligung des
+Kantons, soweit sie nicht in einem anderen Verfahren nach diesem Gesetz beurteilt
+werden.
+2 Ausgenommen ist der Unterhalt nach den §§ 8 – 11 sowie das Entfernen von Abfall
+aus Seen und Weihern.
+3 Die Bewilligung kann mit Bedingungen, Auflagen oder Befristungen verbunden
+werden. Diese sind im Grundbuch anzumerken, soweit es sich um öffentlich-rechtliche Eigentumsbeschränkungen mit länger dauernder Wirkung handelt.
 
 1)
 2)
-3)
 
-Aufhebung und Änderung bisherigen Rechtes, ABl. 1983, Seite 445.
-Aufhebung und Änderung bisherigen Rechtes, ABl. 1983, Seite 445.
-Vom Bundesrat genehmigt am 7. Oktober 1983, in Kraft gesetzt auf den 1. Januar 1984.
+SR 814.201
+700
 
 9
 
 721.1
 
-Wasserbaugesetz (WBG)
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
+
+§ 38
+Pflichtstrecken
+1 Die wasserbaupolizeiliche Bewilligung sowie die Zustimmung nach § 35 Absatz 2
+können mit der Bedingung verbunden werden, dass die Kosten für Unterhalt und
+Korrektion auf einer dem Einfluss und den Schutzbedürfnissen der Anlage angemessenen Strecke zu übernehmen sind.
+2 Bei bestehenden Anlagen kann die Pflichtstrecke, soweit notwendig, angepasst
+oder festgesetzt werden.
+
+4. Gravitative Naturgefahren
+§ 39
+Grundsatz
+1 Wo es der Schutz von Menschen, Tieren oder erheblichen Sachwerten vor gravitativen Naturgefahren wie Hochwasser, Murgänge, Rutschungen, Steinschlag oder Felssturz erfordert, sind die Gefahrengebiete durch geeignete planerische und bauliche
+Massnahmen zu sichern.
+§ 40
+Naturgefahrenhinweiskarte und Naturgefahrenkarten
+1 Zur Beurteilung der gravitativen Naturgefahren erstellt der Kanton unter Mitwirkung der Gemeinden die Naturgefahrenhinweiskarte und die Naturgefahrenkarten.
+2 Diese Karten sind behördenverbindlich. Die Gemeinden setzen sie in der Kommunalplanung um. Sie vermindern die bestehenden und vermeiden die Schaffung neuer
+Gefahren- und Schadenpotentiale.
+§ 41
+Hochwasser
+1 Der Kanton überwacht die Flüsse.
+2 Die Gemeinden überwachen die Bäche sowie Bodensee und Untersee.
+3 Die Zuständigkeit zur Ergreifung der erforderlichen Hochwasserschutzmassnahmen bei Flüssen und Bächen, das Verfahren sowie die Finanzierung richten sich
+nach den entsprechenden Bestimmungen dieses Gesetzes.
+§ 42
+Übrige gravitative Naturgefahren
+1 Die Zuständigkeit zur Überwachung der Gefahrengebiete und zur Ergreifung der
+erforderlichen Massnahmen zum Schutz vor den übrigen gravitativen Naturgefahren
+liegt bei den Gemeinden.
+2 Der Kanton leistet Beiträge an die Kosten für Massnahmen nach Absatz 1 im Umfang von 60 Prozent, soweit diese zweckmässig sind, den technischen, wirtschaftlichen und ökologischen Anforderungen genügen und mit den öffentlichen Interessen
+aus anderen Sachbereichen koordiniert sind.
+
+10
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
+
+721.1
+
+Das Verfahren und die Kostenbeteiligung Dritter richten sich sinngemäss nach den
+§§ 15, 16, 18, 19, 28 und 30.
+4 Werden Massnahmen aufgrund eines Verhaltens Dritter erforderlich, so kann diesen ein angemessener Teil der Kosten überbunden werden.
+3
+
+5. Notarbeiten
+§ 43
+Organisation
+1 Die Vorbereitung auf ausserordentliche Lagen und deren Bewältigung richten sich
+nach dem Gesetz über die Bewältigung von ausserordentlichen Lagen 1).
+2 In den übrigen Fällen ordnet der Kanton bei Flüssen die erforderlichen Massnahmen zur Abwehr unmittelbarer Gefahren an. Bei den Bächen, beim Bodensee und
+Untersee sowie bei den übrigen gravitativen Naturgefahren sind die Gemeinden zuständig.
+3 Der Kanton unterstützt die Gemeinden bei der Bewältigung ihrer Aufgaben und
+kann bei erheblichen Schadensausmassen die Koordination und Leitung der Arbeiten
+von den Gemeinden übernehmen.
+§ 44
+Finanzierung
+1 Die Aufwendungen für Notarbeiten an Flüssen gehen zu Lasten des Kantons.
+2 Die Aufwendungen für Notarbeiten an Bächen, Bodensee und Untersee sowie bei
+den übrigen gravitativen Naturgefahren gehen zu Lasten der Gemeinden. Der
+Kanton leistet Beiträge an die Kosten der notwendigen Arbeiten im Umfang von 50
+Prozent.
+§ 45
+Ausserordentliche Beiträge
+1 Der Kanton kann an die Kosten der Gemeinden zur Bewältigung von ausserordentlichen Lagen infolge von gravitativen Naturgefahren unabhängig der Bestimmungen
+von §§ 25 und 44 Beiträge leisten für notwendige Sofortmassnahmen, Interventionen und Räumungen.
+§ 46
+Schwemmholz
+1 Der Kanton sorgt für die Schwemmholzbeseitigung nach Hochwasserereignissen
+am Bodensee und Untersee, soweit sie zur Freihaltung der Gewässer für die öffentli che Schifffahrt oder zum Schutz von Schilfbeständen notwendig ist.
+
+1)
+
+530.1
+
+11
+
+721.1
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
+
+6. Besondere Bestimmungen
+§ 47
+Zutritts- und Benutzungsrecht
+1 Grundeigentümer und sonstigte Berechtigte sowie Anstösser und Hinterlieger haben jederzeit das Betreten, Befahren und die vorübergehende Inanspruchnahme ihrer
+Grundstücke durch die Organe des Kantons und der Gemeinde sowie durch die von
+diesen Beauftragten zu dulden, soweit es für den Vollzug dieses Gesetzes nötig ist.
+2 Die Benützung ist möglichst früh anzuzeigen. Schäden sind zu ersetzen.
+3 Soweit der Kanton oder die Gemeinden für den Unterhalt oder die Korrektion der
+Gewässer zuständig sind, darf deren Zugang nicht durch Einfriedungen oder andere
+Vorkehrungen erschwert werden.
+§ 48
+Verfügungs- und Nutzungsbeschränkungen
+1 Die Grundeigentümer und sonstigen Berechtigten haben Verfügungs- und Nutzungsbeschränkungen als Folge von Unterhalt und Korrektion zu dulden.
+2 Führen diese Verfügungs- und Nutzungsbeschränkungen zu Eigentumsbeschränkungen, die einer Enteignung gleichkommen, sind sie voll zu entschädigen.
+3 Entschädigungsansprüche sind im Enteignungsverfahren geltend zu machen.
+§ 49
+Landerwerb
+1 Die für den Vollzug dieses Gesetzes benötigten Rechte sind freihändig, im
+Landumlegungsverfahren oder nötigenfalls durch Enteignung zu erwerben.
+2 Das Landumlegungsverfahren richtet sich sinngemäss nach den §§ 51 ff. des Planungs- und Baugesetzes1).
+3 Für in Aussicht stehende Korrektionen kann der Kanton im Rahmen des Voranschlags vorsorglich Land erwerben.
+§ 50
+Materialentnahmen
+1 Die Grundeigentümer und sonstigen Berechtigten haben das im Hochwasserprofil
+vorhandene Material wie Kies und Sand sowie die Stockausschläge für Unterhalt
+und Korrektion unentgeltlich zur Verfügung zu stellen.
+§ 51
+Grenzen an Bodensee, Untersee und Rhein
+1 Als Gemeindegrenze gilt am Bodensee und Untersee die Privateigentumsgrenze,
+im Seerhein und Rhein die Staatsgrenze.
+2 Der Boden seeseits der Privateigentumsgrenze am Bodensee und Untersee gehört
+dem Kanton.
+1)
+
+12
+
+700
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
+
+721.1
+
+7. Verwaltungszwang und Strafen
+§ 52
+Säumnis der Gemeinden
+1 Vernachlässigen die Gemeinden ihre Pflichten und werden dadurch öffentliche Interessen gefährdet, trifft der Kanton nach erfolgloser Mahnung die erforderlichen
+Massnahmen. Ordnet er die Ersatzvornahme an, haften die säumigen Gemeinden für
+die Kosten.
+2 In dringenden Fällen kann der Kanton die notwendigen Massnahmen sogleich anordnen.
+§ 53
+Behebung des rechtswidrigen Zustandes
+1 Werden Eingriffe im Hochwasserprofil, in wasserbauliche Anlagen wie Hochwasserdämme, Uferverbauungen oder Sohlensicherungen oder in die Ufervegetation ohne Bewilligung vorgenommen, trifft die Gemeindebehörde die zur Herstellung
+des gesetzmässigen Zustandes erforderlichen Massnahmen, soweit durch andere Gesetze keine anderweitigen Zuständigkeiten festgelegt sind.
+2 Die Gemeindebehörde ordnet die Einstellung der Arbeiten an. Die Anordnung ist
+sofort vollstreckbar.
+3 Kann der Mangel nicht durch eine nachträgliche Bewilligung behoben werden, hat
+die Gemeindebehörde dem Verursacher eine angemessene Frist zur Wiederherstellung anzusetzen und die Ersatzvornahme im Sinn von § 86 des Gesetzes über die
+Verwaltungsrechtspflege 1) anzudrohen.
+§ 54
+Strafen
+1 Wer als Grundeigentümer, Bauherr oder sonstiger Berechtigter, Projektverfasser,
+Unternehmer, Bauleiter oder für die Ausführung von Arbeiten Verantwortlicher vorsätzlich oder fahrlässig Eingriffe aller Art im Gewässerraum, im Hochwasserprofil,
+in wasserbauliche Anlagen und in die Ufervegetation vornimmt, ohne über eine Bewilligung nach § 35 Absatz 2 oder § 37 Absatz 1 zu verfügen, wird mit Busse bis zu
+20 000 Franken bestraft.
+2 In schweren Fällen oder bei Rückfall kann auf Busse bis 100 000 Franken erkannt
+werden. Wird die Widerhandlung aus Gewinnsucht begangen, ist die Höhe der Busse
+unbeschränkt.
+3 Die Verfolgungsverjährung beträgt drei Jahre.
+
+1)
+
+170.1
+
+13
+
+721.1
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
+
+8. Übergangs- und Schlussbestimmungen
+§ 55
+Unterhaltskonzept
+1 Die Gemeinden und der Kanton erstellen die Unterhaltskonzepte nach § 10 bis zum
+31. Dezember 2018.
+2 Bis zum Vorliegen des Unterhaltskonzeptes bedürfen Unterhaltsmassnahmen an
+Bächen der vorgängigen Bewilligung des Kantons. Die Bewilligung wird erteilt,
+wenn die Massnahmen den Grundsätzen von § 8 Absatz 1 entsprechen.
+§ 56
+Naturgefahrenkarten
+1 Die Gemeinden haben die Naturgefahrenkarten bis zum 31. Dezember 2018 in die
+Kommunalplanung zu überführen.
+2 Der Kanton kann diese Frist auf begründetes Gesuch um höchstens fünf Jahre verlängern.
+
+14
+
+G Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNG)
+
+721.1
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-§ 1a
-§ 6 Abs. 1
-§ 6 Abs. 3
-§ 6a
-§ 7 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12
-§ 13
-§ 13
-§ 13a
-§ 13b
-§ 16 Abs. 1
-§ 17 Abs. 1
-§ 18 Abs. 1
-§ 19 Abs. 1
-§ 19a
-§ 21 Abs. 1
-§ 22 Abs. 2
-§ 25 Abs. 2
-§ 26
-§ 29
-§ 30 Abs. 1
-
-10
 
 Beschluss
-25.04.1983
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-21.11.2001
-21.11.2001
-25.04.2007
-04.12.1996
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.08.1999
-04.12.1996
-08.04.1992
-25.04.2007
-25.04.2007
+19.04.2017
 
 Inkrafttreten
-01.01.1984
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.04.2002
-01.04.2002
-01.01.2008
-01.04.1997
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2000
-01.04.1997
-01.04.1994
-01.01.2008
-01.01.2008
+01.01.2018
 
 Änderung
 Erstfassung
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Amtsblatt
-ABl. 19/1983
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-48/2001
-48/2001
-18/2007
-50/1996
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-35/1999
-50/1996
-16/1992
-18/2007
-18/2007
+17/2017
+
+15
