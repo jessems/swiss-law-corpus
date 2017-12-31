@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "406.210"
 title: "Regolamento sulla formazione continua dei docenti"
 lang: "it"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/129304/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129308/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23019"
 format: "pdf"
 ---
 
-5.1.4.3.2
+406.210
+
 Regolamento
 sulla formazione continua dei docenti
 (del 9 giugno 2015)
@@ -21,25 +22,26 @@ Capitolo primo
 Principi generali
 Dipartimento competente
 1Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
-Art. 1
+Art. 11
 competente per l’attuazione della legge sulla formazione continua dei docenti del 19 giugno 1990
 e del presente regolamento.
-2Gli uffici dipartimentali ai sensi del presente regolamento sono:
-a) l’Ufficio delle scuole comunali per le scuole dell’infanzia e le scuole elementari;
-b) l’Ufficio dell’insegnamento medio per le scuole medie;
-c) l’Ufficio dell’insegnamento medio superiore per le scuole medie superiori;
-d) l’Ufficio della pedagogia speciale per le scuole speciali;
-e) l’Ufficio della formazione industriale, agraria, artigianale e artistica per le scuole professionali
-tecniche, agrarie e artistiche;
-f) l’Ufficio della formazione commerciale e dei servizi per le scuole professionali commerciali;
-g) l’Ufficio della formazione sanitaria e sociale per le scuole professionali sociosanitarie;
+2Le sezioni dipartimentali ai sensi del presente regolamento sono:
+a) La Sezione delle scuole comunali per le scuole dell’infanzia e le scuole elementari;
+b) La Sezione dell’insegnamento medio per le scuole medie;
+c) La Sezione dell’insegnamento medio superiore per le scuole medie superiori;
+d) La Sezione della pedagogia speciale per le scuole speciali;
+e) La Sezione della formazione industriale, agraria, artigianale e artistica per le scuole
+professionali tecniche, agrarie e artistiche;
+f) La Sezione della formazione commerciale e dei servizi per le scuole professionali
+commerciali;
+g) La Sezione della formazione sanitaria e sociale per le scuole professionali sociosanitarie;
 h) l’Ufficio della formazione continua e dell’innovazione per l’istituto della formazione continua.
 Organizzazione e finanziamento delle attività
 1Le attività di formazione continua sono di regola organizzate o promosse:
-Art. 2
-a) dal Dipartimento o dai suoi uffici;
-b) dal Dipartimento o dai suoi uffici in collaborazione con enti esterni o istituti di formazione dei
-docenti riconosciuti sotto la responsabilità del Dipartimento;
+Art. 22
+a) dal Dipartimento o dalle sue sezioni;
+b) dal Dipartimento o dalle sue sezioni in collaborazione con enti esterni o istituti di formazione
+dei docenti riconosciuti sotto la responsabilità del Dipartimento;
 c) da enti esterni e istituti di formazione dei docenti riconosciuti sotto la loro responsabilità;
 d) da gruppi di istituti scolastici o di docenti, rispettivamente da singoli istituti scolastici o docenti.
 2Le attività di cui al cpv. 1 lett. a) e b) sono finanziate dal Cantone nel quadro della gestione
@@ -61,13 +63,21 @@ Pianificazione quadriennale
 Documenti ufficiali
 1Il Dipartimento elabora ogni quattro anni:
 Art. 3
-a) il documento di indirizzo della formazione continua dei docenti delle scuole di ogni ordine e
+1
+2
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+1
+
+406.210
+a)
+
+il documento di indirizzo della formazione continua dei docenti delle scuole di ogni ordine e
 grado;
 b) la pianificazione delle attività di formazione continua dei docenti delle scuole di ogni ordine e
 grado.
-
 2Il documento di indirizzo comprende la descrizione per schede degli ambiti nei quali dovranno
-
 essere sviluppate attività di formazione continua nel corso del quadriennio, le priorità e gli obiettivi
 da raggiungere. Le schede sono aggiornate ogni anno.
 3La pianificazione delle attività comprende un programma di massima quadriennale e le modalità
@@ -87,9 +97,9 @@ Principi
 Art. 5
 almeno 8 giornate complessive nell’arco di un quadriennio. Esse comprendono sia le attività
 obbligatorie, sia quelle facoltative.
-2Nel caso in cui il docente abbia già svolto 8 o più giornate di formazione continua obbligatoria, gli
-uffici dipartimentali competenti possono autorizzarlo a seguire fino a 2 ulteriori giornate facoltative
-alle stesse condizioni di cui all’art. 8 cpv. 1.
+2Nel caso in cui il docente abbia già svolto 8 o più giornate di formazione continua obbligatoria, le
+sezioni dipartimentali competenti possono autorizzarlo a seguire fino a 2 ulteriori giornate
+facoltative alle stesse condizioni di cui all’art. 8 cpv. 1.3
 3Ogni docente è tenuto a documentare le attività di formazione continua riconosciute. Se lo
 desidera può documentare anche le attività personali.
 Modalità di documentazione e colloquio
@@ -113,27 +123,36 @@ dagli istituti di formazione dei docenti riconosciuti e finanziate tramite conve
 considerate attività riconosciute.
 2Le altre, segnatamente quelle promosse da enti esterni, da gruppi di istituti scolastici o di docenti,
 da singoli istituti scolastici o docenti, rispettivamente dagli istituti di formazione dei docenti
-riconosciuti al di fuori di quanto previsto all’art. 2 cpv. 2, vengono riconosciute dagli uffici
+riconosciuti al di fuori di quanto previsto all’art. 2 cpv. 2, vengono riconosciute dalle sezioni
 dipartimentali sulla base della loro qualità e pertinenza. Per il riconoscimento il Dipartimento
-istituisce una procedura.
+istituisce una procedura.4
 3Le attività di formazione continua riconosciute possono essere obbligatorie o facoltative; queste
 ultime sono scelte liberamente dai docenti.
+
+3
+4
+
+2
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+
+406.210
 4Le attività di formazione continua non riconosciute sono considerate personali e di principio
+
 esulano da questo regolamento.
 Sezione 2
 Docenti cantonali
-
 Attività riconosciute obbligatorie e facoltative
-1
 1Per le attività di formazione continua obbligatorie, come pure per quelle facoltative
-Art. 8
+Art. 85
 considerate nel quadro del quantitativo minimo, le spese di partecipazione sono interamente a
 carico del Cantone; ai partecipanti sono rimborsate le spese di viaggio, dei pasti e pernottamento,
 qualora non fossero incluse nell’organizzazione dell’attività, secondo quanto disposto dal
 regolamento concernente le indennità ai dipendenti dello Stato del 27 settembre 2011.
 2Per le altre attività facoltative, le spese di partecipazione sono a carico del Cantone se esse sono
-organizzate dal Dipartimento, dagli uffici dipartimentali o dagli istituti di formazione dei docenti
-riconosciuti. In casi particolari il Dipartimento può richiedere una partecipazione alle spese.
+organizzate dal Dipartimento, dalle sezioni dipartimentali o dagli istituti di formazione dei docenti
+riconosciuti. In casi particolari il Dipartimento può richiedere una partecipazione alle spese.6
 3Per le attività di cui al cpv. 2 organizzate da enti esterni, esse possono essere sostenute con i
 contributi sulla tassa d’iscrizione e sulle spese per pasti e per pernottamenti di cui al cpv. 1 in base
 alle seguenti percentuali:
@@ -181,34 +200,34 @@ interamente a carico dei partecipanti.
 del Cantone, il quale non preleva tasse d’iscrizione.
 Sezione 5
 Procedura
+5
+6
+
+Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 348.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+3
+
+406.210
+
 Richiesta di autorizzazione alla frequenza
 1L’autorizzazione alla frequenza delle attività facoltative di cui all’art. 8 deve essere
 Art. 11
 chiesta dai docenti delle scuole cantonali e comunali per il tramite dell’apposito formulario.
 2La richiesta, corredata del preventivo di spesa, deve essere presentata almeno un mese prima
 dell’inizio dell’attività, salvo eccezioni motivate.
-
-1
-
-Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 348.
-
 Preavviso e decisione
 1La richiesta di autorizzazione alla frequenza è preavvisata dal direttore dell’istituto
 Art. 12
 scolastico. La priorità è data alle attività fuori dal tempo di scuola.
-2La decisione sull’autorizzazione spetta per i docenti cantonali agli uffici dipartimentali e per i
-docenti comunali al Municipio.
-2
-
-Modalità della registrazione e del rimborso spese
-3
-1La registrazione delle attività di formazione continua e il rimborso delle spese sono
-Art. 13
+2La decisione sull’autorizzazione spetta per i docenti cantonali alle sezioni dipartimentali e per i
+docenti comunali al Municipio.7
+Modalità della registrazione e del rimborso spese8
+Art. 139 1La registrazione delle attività di formazione continua e il rimborso delle spese sono
 subordinati alla consegna da parte del docente di un attestato di frequenza accompagnato da un
 consuntivo delle spese.
 2La consegna dell’attestato di frequenza non è richiesta se l’attività di formazione continua è
 organizzata dal Dipartimento o si svolge presso un istituto di formazione dei docenti riconosciuto.
-3Il versamento del contributo è preavvisato dal competente ufficio dipartimentale.
+3Il versamento del contributo è preavvisato dalla competente sezione dipartimentale.10
 Supplenze cantonali e comunali
 Art. 14
 Le assenze occasionate dalla partecipazione ad attività riconosciute fino al
@@ -223,7 +242,6 @@ docenti delle scuole cantonali e comunali che soddisfano i requisiti stabiliti d
 2Il numero dei congedi messi a disposizione, equivalenti ad altrettanti posti d’insegnamento a
 orario completo, è deciso annualmente in base ai crediti stanziati dal Gran Consiglio in sede di
 preventivo.
-
 Durata
 1Il congedo di formazione o ricerca ha, di regola, la durata di un anno scolastico ed è
 Art. 16
@@ -239,34 +257,40 @@ a) il campo tematico scelto e il progetto particolareggiato della formazione o d
 prevista, con l’indicazione delle consulenze (persone o istituti) a cui si intende far capo;
 b) gli obiettivi pedagogici, disciplinari o interdisciplinari perseguiti;
 c) la relazione tra le attività previste e le possibili applicazioni didattiche.
-3Le richieste devono essere inoltrate all’ufficio dipartimentale competente.
+3Le richieste devono essere inoltrate alla sezione dipartimentale competente.11
 Termini
 1Le richieste devono essere presentate almeno un anno prima dell’inizio del congedo,
 Art. 18
 in ogni caso entro il 31 agosto.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Nota marginale modificata dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 348.
+9 Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 348.
+10 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+11 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+7
+8
+
+4
+
+406.210
 2Le richieste inoltrate dopo questa data sono escluse d’ufficio, come pure le richieste incomplete.
+
 Esame delle richieste e decisione
 1Le richieste sono esaminate e preavvisate dalla Commissione cantonale prevista
 Art. 19
-dall’art. 18 della legge, viste le osservazioni degli uffici dipartimentali.
+dall’art. 18 della legge, viste le osservazioni delle sezioni dipartimentali.12
 2La Commissione, composta di rappresentanti del Dipartimento, delle associazioni rappresentative
 del corpo insegnante e di docenti universitari, può avvalersi della consulenza di esperti.
 3Le decisioni sulla concessione dei congedi, che spettano alle autorità di nomina, sono
 comunicate di regola entro la fine del mese di marzo. Per i docenti comunali il Consiglio di Stato
 esprime all’autorità di nomina comunale il proprio parere in merito.
-2
-3
-
-Nota marginale modificata dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 348.
-Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 348.
-
 Rendiconto
-1I beneficiari di un congedo di formazione o ricerca sono tenuti a:
-Art. 20
-a) presentare semestralmente un rapporto intermedio sull’attività svolta all’ufficio dipartimentale;
+Art. 2013 1I beneficiari di un congedo di formazione o ricerca sono tenuti a:
+a) presentare semestralmente un rapporto intermedio sull’attività svolta alla sezione
+dipartimentale;
 b) presentare il rapporto finale di cui all’art. 15 lett. f) della legge;
 c) presentare l’esito degli approfondimenti svolti nel quadro del congedo a docenti ed altri
-interessati di cui all’art. 15 lett. g) della legge secondo modalità definite dall’ufficio
+interessati di cui all’art. 15 lett. g) della legge secondo modalità definite dalla sezione
 dipartimentale, segnatamente nel quadro di attività di formazione continua.
 2Il Dipartimento si riserva di procedere alla diffusione dei risultati conseguiti.
 Pubblicazione e proprietà intellettuale
@@ -280,9 +304,9 @@ Trasferimento temporaneo con finalità di formazione continua
 Principi
 1Le richieste di trasferimento temporaneo con finalità di formazione continua devono
 Art. 22
-essere presentate tramite l’apposito formulario all’ufficio dipartimentale competente di regola entro
-il 31 agosto dell’anno precedente il trasferimento. Esse devono specificare le motivazioni e le
-ricadute sull’attività professionale.
+essere presentate tramite l’apposito formulario alla sezione dipartimentale competente di regola
+entro il 31 agosto dell’anno precedente il trasferimento. Esse devono specificare le motivazioni e
+le ricadute sull’attività professionale.14
 2Il trasferimento temporaneo ha una durata massima di 3 anni e non rientra nel conteggio degli
 anni di congedo non pagato definito all’art. 50 della legge sull’ordinamento degli impiegati dello
 Stato e dei docenti del 15 marzo 1995.
@@ -300,3 +324,11 @@ Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli at
 ed entra in vigore il 1° agosto 2015.
 
 Pubblicato nel BU 2015, 297.
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+14 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+12
+13
+
+5
