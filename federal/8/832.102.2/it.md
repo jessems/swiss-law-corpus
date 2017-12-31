@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Ordinanza del DFI del 13 novembre 2012 sullo scambio di dati relativi alla riduzione dei premi (OSDRP-DFI)"
 short: "OSDRP-DFI"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20150701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 sullo scambio di dati relativi alla riduzione dei premi
 (OSDRP-DFI)
-del 13 novembre 2012 (Stato 1° luglio 2015)
+del 13 novembre 2012 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 106c capoverso 2 e 106d capoverso 2 dell’ordinanza del
@@ -128,19 +128,22 @@ notifiche), le azioni, reazioni e opzioni dei membri della rete (comportamento) 
 requisiti tecnici per collegarsi al gruppo (trasmissione delle notifiche) secondo il
 «Concept Echange de données sur la réduction des primes» (progetto di scambio di
 dati relativi alla riduzione dei premi, disponibile unicamente in francese e tedesco),
-versione 2.3 del 31 luglio 20148 (standard RP).9
+versione 2.4 del 9 maggio 20178 (standard RP).9
 2 Il numero 3.2.4 degli standard RP non è applicabile, a meno che il diritto cantonale
 
 non preveda una limitazione temporale ai sensi del suddetto numero.
 
 8
+
 9
 
 2
 
-Consultabile all’indirizzo www.bag.admin.ch/osdrp
-Nuovo testo giusta il n. I dell’O del DFI del 19 mag. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1661).
+Consultabile all’indirizzo www.bag.admin.ch > Assicurazioni > Assicurazione malattie >
+Assicuratori e vigilanza > Scambio di dati relativi alla riduzione dei premi tra assicuratore
+e Cantoni
+Nuovo testo giusta il n. I dell’O del DFI del 20 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5527).
 
 Scambio di dati relativi alla riduzione dei premi. O del DFI
 
@@ -155,11 +158,11 @@ Dati da notificare
 cedure di notifica di cui all’articolo 5 capoverso 1.
 2 Se previsto dal diritto cantonale, essi possono notificare dati supplementari ai sensi
 
-del numero 3.2.15 degli standard RP.
+del numero 3.2.17 degli standard RP.10
 3 I servizi cantonali ai sensi dell’articolo 106b capoverso 1 OAMal non possono
 
 notificare le variazioni dell’importo della prestazione complementare annua secondo
-la LPC10 che non influiscono sull’importo forfettario per l’assicurazione obbligatoria
+la LPC11 che non influiscono sull’importo forfettario per l’assicurazione obbligatoria
 delle cure medico-sanitarie.
 Art. 8
 
@@ -171,7 +174,7 @@ le procedure di notifica di cui all’articolo 5 capoverso 1 con i dati di cui a
 2 La procedura del test è stabilita nel «Concept de test et d’introduction Echange de
 
 données Réduction des primes» (progetto per il test e l’introduzione dello scambio
-di dati relativi alla riduzione dei premi, disponibile unicamente in francese e tedesco), versione 2.1 del 21 agosto 201311.12
+di dati relativi alla riduzione dei premi, disponibile unicamente in francese e tedesco), versione 2.1 del 21 agosto 201312.13
 Art. 9
 
 Disposizione transitoria
@@ -189,8 +192,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2013.
 11
 12
 
+13
+
+Nuovo testo giusta il n. I dell’O del DFI del 20 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5527).
 RS 831.30
-Consultabile all’indirizzo www.bag.admin.ch/osdrp.
+Consultabile all’indirizzo www.bag.admin.ch > Assicurazioni > Assicurazione malattie >
+Assicuratori e vigilanza > Scambio di dati relativi alla riduzione dei premi tra assicuratore
+e Cantoni
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4525).
 
