@@ -4,25 +4,25 @@ sr: "412.101.220.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/865"
 title: "Verordnung des SBFI vom 3. November 2008 über die berufliche Grundbildung Produktionsmechanikerin/Produktionsmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/865/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2008-865-20160101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/865/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2008-865-20180101-de-xml-7.xml"
 format: "akn"
 ---
 
 412.101.220.89
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Produktionsmechanikerin/Produktionsmechaniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Produktionsmechanikerin/Produktionsmechaniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 3. November 2008 (Stand am 1. Januar 2016)
+vom 3. November 2008 (Stand am 1. Januar 2018)
 
 | 45716 | Produktionsmechanikerin EFZ/Produktionsmechaniker EFZ Mécanicienne de production CFC/Mécanicien de production CFC Meccanica di produzione AFC/Meccanico di produzione AFC |
 |---|---|
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 4 Absatz 4 der Verordnung 5 vom 28. September 2007[^4] zum <br>Arbeitsgesetz (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -102,13 +102,17 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6
+###### Art. 6[^11]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5[^11] können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden: für die Bedienung und den Unterhalt von Betriebseinrichtungen, wie Maschinen, Antrieben und Transporteinrichtungen, und für die Handhabung von Werkzeugen, die mit einer erheblichen Unfallgefahr verbunden sind, sowie für die Bedienung und den Unterhalt von Druckbehältern mit gesundheitsschädlichem, brand- oder explosionsgefährlichem Inhalt. Voraussetzung dafür ist eine dem erhöhten gesundheitlichen Risiko angepasste verstärkte Ausbildung, Anleitung und Überwachung.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -144,16 +148,11 @@ Der Bildungsplan hat folgenden Inhalt:
 - d. er beinhaltet die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
 - e. er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup>
-
-Dem Bildungsplan angefügt sind:
-
-- a. Das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung (mit Angabe der Bezugsquelle);
-- b. die begleitenden Massnahmen zur Arbeitssicherheit und zum Gesundheitsschutz.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^13]
 
 ###### Art. 10 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^13] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^14] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -168,7 +167,7 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 - e. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Produktionsmechanikerin EFZ/ des Produktionsmechanikers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - f. einschlägiger Abschluss auf der Tertiärstufe und mindestens 2 Jahre berufliche Praxis im Lehrgebiet.
 
-###### Art. 12[^14] Höchstzahl der Lernenden
+###### Art. 12[^15] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, welche eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -186,9 +185,9 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
-<sup>2–3</sup> …[^15]
+<sup>2–3</sup> …[^16]
 
-###### Art. 13a[^16] Bildungsbericht
+###### Art. 13a[^17] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -236,7 +235,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 - a. Praktische Arbeit im Umfang von 16–40 Stunden als individuelle praktische Arbeit (IPA). Die Prüfung umfasst eine Handlungskompetenz der Schwerpunktausbildung. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Unterlagen der überbetrieblichen Kurse und die Fachliteratur dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 2–3 Stunden. Die lernende Person wird schriftlich geprüft.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^18] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
 
@@ -258,7 +257,7 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Note der 
 - d. Allgemeinbildung: 20 %;
 - e. Erfahrungsnote: 15 %.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten des berufskundlichen Unterrichts.[^18]
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten des berufskundlichen Unterrichts.[^19]
 
 ###### Art. 19 Wiederholungen
 
@@ -285,7 +284,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Produktionsmechanikerin EFZ» oder «Produktionsmechaniker EFZ» zu führen.[^19]
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Produktionsmechanikerin EFZ» oder «Produktionsmechaniker EFZ» zu führen.[^20]
 
 <sup>3</sup>
 
@@ -296,7 +295,7 @@ Im Notenausweis werden aufgeführt:
 
 # 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität<br>für die Grundbildungen der Maschinen-, Elektro- und Metallindustrie
 
-###### Art. 22[^20]
+###### Art. 22[^21]
 
 <sup>1</sup>
 
@@ -309,7 +308,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für die Grun
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^21]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^22]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -329,8 +328,8 @@ Die Kommission hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das vorläufige Reglement vom 21. November 2000[^22] über die Ausbildung und die Lehrabschlussprüfung für Mechapraktiker/Mechapraktikerin;
-- b. der Lehrplan vom 21. November 2000[^23] für den beruflichen Unterricht für Mechapraktiker/Mechapraktikerin.
+- a. das vorläufige Reglement vom 21. November 2000[^23] über die Ausbildung und die Lehrabschlussprüfung für Mechapraktiker/Mechapraktikerin;
+- b. der Lehrplan vom 21. November 2000[^24] für den beruflichen Unterricht für Mechapraktiker/Mechapraktikerin.
 
 <sup>2</sup>
 
@@ -338,7 +337,7 @@ Die Genehmigungen werden widerrufen für:
 
 - a. den Bildungsplan vom 8. November 2008 für Produktionsmechanikerin EFZ oder Produktionsmechaniker EFZ;
 - b. das Qualifikationsprofil vom 4. August 2011 für Produktionsmechanikerin EFZ oder Produktionsmechaniker EFZ;
-- c. die Bestehensregeln vom 4. August 2011 für Produktionsmechanikerin EFZ oder Produktionsmechaniker EFZ.[^24]
+- c. die Bestehensregeln vom 4. August 2011 für Produktionsmechanikerin EFZ oder Produktionsmechaniker EFZ.[^25]
 
 ###### Art. 24 Übergangsbestimmungen
 
@@ -346,9 +345,9 @@ Die Genehmigungen werden widerrufen für:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung als Mechapraktikerin oder Mechapraktiker bis zum 31. Dezember 2013 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-<sup>3</sup> Die Änderung vom 5. Juli 2012 gilt für alle Lernenden, die ihre Bildung nach dem 1. Januar 2012 begonnen haben.[^25]
+<sup>3</sup> Die Änderung vom 5. Juli 2012 gilt für alle Lernenden, die ihre Bildung nach dem 1. Januar 2012 begonnen haben.[^26]
 
-###### Art. 24a[^26] Übergangsbestimmungen zur Änderung vom 9. November 2015
+###### Art. 24a[^27] Übergangsbestimmungen zur Änderung vom 9. November 2015
 
 <sup>1</sup> Die Änderung vom 9. November 2015 gilt für alle Lernenden, die ihre Bildung als Produktionsmechanikerin EFZ oder Produktionsmechaniker EFZ nach dem 1. Januar 2016 begonnen haben.
 
@@ -362,32 +361,33 @@ Die Genehmigungen werden widerrufen für:
 
 <sup>3</sup> Die Bestimmungen über die Teilprüfung treten am 1. Januar 2011 in Kraft.
 
-<sup>4</sup> Die Änderung vom 5. Juli 2012 tritt rückwirkend am 1. Juli 2012 in Kraft.[^27]
+<sup>4</sup> Die Änderung vom 5. Juli 2012 tritt rückwirkend am 1. Juli 2012 in Kraft.[^28]
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 61 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^5]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
 [^6]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
 [^7]: Fassung vom 5. Juli 2012, rückwirkend in Kraft seit 1. Juli 2012
 [^8]: Fassung vom 31. März 2010
 [^9]: Fassung vom 5. Juli 2012, rückwirkend in Kraft seit 1. Juli 2012
 [^10]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^11]: SR 822.115.2
+[^11]: Fassung gemäss Ziff. II 61 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^12]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^13]: SR 412.101.241
-[^14]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^15]: Aufgehoben am 9. November 2015, in Kraft seit 1. Januar 2016
-[^16]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^17]: SR 412.101.241
-[^18]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^13]: Fassung gemäss Ziff. III 20 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^14]: SR 412.101.241
+[^15]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^16]: Aufgehoben am 9. November 2015, mit Wirkung seit 1. Januar 2016
+[^17]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^18]: SR 412.101.241
 [^19]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
 [^20]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^21]: SR 172.31
-[^22]: BBl 2001 I 1110
+[^21]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^22]: SR 172.31
 [^23]: BBl 2001 I 1110
-[^24]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^25]: Eingefügt am 5. Juli 2012, rückwirkend in Kraft seit 1. Juli 2012
-[^26]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^27]: Eingefügt am 5. Juli 2012, rückwirkend in Kraft seit 1. Juli 2012
+[^24]: BBl 2001 I 1110
+[^25]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^26]: Eingefügt am 5. Juli 2012, rückwirkend in Kraft seit 1. Juli 2012
+[^27]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^28]: Eingefügt am 5. Juli 2012, rückwirkend in Kraft seit 1. Juli 2012
