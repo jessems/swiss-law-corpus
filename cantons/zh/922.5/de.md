@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.5"
 title: "Wildschadenverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/125624/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22501"
 format: "pdf"
 ---
@@ -23,11 +23,13 @@ I. Verhütung von Wildschaden
 und der für das Jagdrevier zuständigen Gemeinde die notwendigen
 Wildschadenverhütungsmassnahmen.
 2 Beiträge für Schutzmassnahmen werden ausgerichtet, wenn
-a. im Rahmen eines naturnahen Waldbaues die natürliche Verjüngung von standortgerechten Baumarten mit geeigneten waldbaulichen Massnahmen nicht möglich ist,
+a. im Rahmen eines naturnahen Waldbaues die natürliche Verjüngung
+von standortgerechten Baumarten mit geeigneten waldbaulichen
+Massnahmen nicht möglich ist,
 b. nicht standortgerechte Bestände überführt oder umgewandelt werden sollen.
 3 Nicht beitragsberechtigt sind Massnahmen in Ersatz- oder freiwilligen Neuaufforstungen.
 § 2. 1 Ist der Jungwald nicht mehr gefährdet oder mangels Unter- Beseitigung
-halt der Schutzeinrichtungen nicht mehr geschützt, müssen diese der Schutzbeseitigt werden. Die Jagdgesellschaft oder der Forstdienst können die einrichtungen
+halt der Schutzeinrichtungen nicht mehr geschützt, müssen diese be- der Schutzseitigt werden. Die Jagdgesellschaft oder der Forstdienst können die einrichtungen
 Beseitigung verlangen.
 2 . . .6
 § 3. An die Kosten für die Biotophege wie die Pflanzung von Ver- Biotophege
@@ -39,7 +41,7 @@ von der neuen Jagdgesellschaft zu tragen.
 Rehwildabschüsse in einem Jagdjahr nicht erreicht, können Beiträge, des Abschussdie gestützt auf § 45bis des Jagdgesetzes2 ausgerichtet worden sind, ganz planes
 oder teilweise von der Jagdgesellschaft zurückgefordert werden.
 
-1. 4. 09 - 64
+1. 1. 18 - 99
 
 1
 
@@ -49,7 +51,7 @@ Zuständigkeit
 Wildschadenverordnung
 
 § 5. 1 Streitigkeiten über die Erstellung und Beseitigung von
-Schutzeinrichtungen entscheidet der Gemeinderat.
+Schutzeinrichtungen entscheidet der Gemeindevorstand7.
 2 Gegen diesen Entscheid kann Rekurs an die Baudirektion3 erhoben werden.
 
 2. Wildschadenverhütung in der offenen Flur
@@ -63,14 +65,11 @@ b. Gemüse ohne Konservengemüse, Kartoffeln und andere Kulturen
 mit hohem Deckungsbeitrag, wenn erste Wildschäden aufgetreten
 sind,
 c. besonders wildschadengefährdete Wiesen, in welchen wiederholt
-Schäden durch Schwarzwild verursacht worden sind. An Stelle
-solcher Beiträge kann ein pauschaler Flächenbeitrag ausgerichtet
-werden. Bei Flächenbeiträgen entfällt der Anspruch auf die Vergütung von Schäden.
+Schäden durch Schwarzwild verursacht worden sind. An Stelle solcher Beiträge kann ein pauschaler Flächenbeitrag ausgerichtet werden. Bei Flächenbeiträgen entfällt der Anspruch auf die Vergütung
+von Schäden.
 d. Reben an besonders wildschadengefährdeten Stellen,
 e. Mais, Konservengemüse, Getreide und andere Kulturen mit tiefem
-Deckungsbeitrag, sofern durch die Abwehrmassnahmen grosse
-Schäden verhindert und diese nicht in andere Gebiete verlagert
-werden.
+Deckungsbeitrag, sofern durch die Abwehrmassnahmen grosse Schäden verhindert und diese nicht in andere Gebiete verlagert werden.
 3 Zusätzlich zu den Beiträgen gemäss Abs. 2 können weitere Vergütungen ausbezahlt werden, insbesondere für
 a. Nachsaaten und die Instandstellung von Feldkulturen,
 b. das Ergreifen weiterer Kulturmassnahmen zur Vermeidung wildschadenbedingter Ertragsausfälle in Folgekulturen.
@@ -90,6 +89,7 @@ Zweckentfremdung
 
 § 9. Wird eine Schutzmassnahme vor Ablauf von acht Jahren seit
 der Erstellung für andere Zwecke verwendet, muss der Beitrag anteilmässig zurückerstattet werden.
+
 2
 
 Wildschadenverordnung
@@ -126,15 +126,15 @@ Entschädigungs2 Sie bestimmt eine Fachperson, die mit den Parteien die Höhe de
 ansätze
 Wildschadens ermittelt. Im Übrigen richtet sich das Verfahren nach
 §§ 21 ff.
-§ 16. 1 Bei Schäden an Waldbäumen wird festgestellt, ob die Bäu- Schätzung
-me den Schaden ohne bleibenden Nachteil auszuheilen vermögen. Ist des Schadens
-dies der Fall, wird der Schaden nach Massgabe der erforderlichen Er- a. An Waldholungszeit und des Zuwachsverlustes berechnet. Kann der Schaden bäumen
+§ 16. 1 Bei Schäden an Waldbäumen wird festgestellt, ob die Bäume Schätzung
+den Schaden ohne bleibenden Nachteil auszuheilen vermögen. Ist dies des Schadens
+der Fall, wird der Schaden nach Massgabe der erforderlichen Erho- a. An Waldlungszeit und des Zuwachsverlustes berechnet. Kann der Schaden bäumen
 nicht mehr ausgeheilt werden, gilt der Minderwert als Schaden.
 2 Falls beschädigte Bäume ersetzt werden müssen, ist ihr Wert
 unter Abzug des Holzwertes sowie der Wertverminderung des neuen
 Bestandes infolge der veränderten Mischungsverhältnisse als Schaden
 anzunehmen.
-1. 4. 09 - 64
+1. 1. 18 - 99
 
 3
 
@@ -145,8 +145,9 @@ Wildschadenverordnung
 b. An Feldern
 und Wiesen
 
-§ 17. 1 Bei Schäden an Feldern und Wiesen wird der Wert festgestellt, den die geschädigte Kultur zur Zeit der Ernte erfahrungsgemäss ohne den Wildschaden hätte. Massgebend dafür ist die Wegleitung des Schweizerischen Bauernverbandes für die Schätzung von
-Kulturschäden. Von diesem Betrag werden abgezogen
+§ 17. 1 Bei Schäden an Feldern und Wiesen wird der Wert festgestellt, den die geschädigte Kultur zur Zeit der Ernte erfahrungsgemäss
+ohne den Wildschaden hätte. Massgebend dafür ist die Wegleitung des
+Schweizerischen Bauernverbandes für die Schätzung von Kulturschäden. Von diesem Betrag werden abgezogen
 a. die eingesparten Besorgungs- und Erntekosten,
 b. der geschätzte Ertrag, der trotz Beschädigung noch zu erwarten ist,
 c. der geschätzte Ertrag, der durch Wiederanbau im selben Jahr noch
@@ -170,39 +171,38 @@ Herabsetzungsund Ausschlussgründe
 
 § 20. 1 Der Schadenersatz wird herabgesetzt, insbesondere wenn
 die Geschädigten
-a. nach Wahrnehmung eines Schadens die Jagdgesellschaft nicht
-sofort darauf aufmerksam gemacht oder selbst zumutbare Vorkehrungen zur künftigen Verhütung getroffen haben und der Schaden
-dadurch eine wesentliche Vergrösserung erfahren hat,
-b. die Einleitung und Durchführung des Verfahrens grundlos verzögert und dadurch die Stellung der Jagdgesellschaft erschwert
-haben,
+a. nach Wahrnehmung eines Schadens die Jagdgesellschaft nicht sofort
+darauf aufmerksam gemacht oder selbst zumutbare Vorkehrungen
+zur künftigen Verhütung getroffen haben und der Schaden dadurch
+eine wesentliche Vergrösserung erfahren hat,
+b. die Einleitung und Durchführung des Verfahrens grundlos verzögert
+und dadurch die Stellung der Jagdgesellschaft erschwert haben,
 c. den Unterhalt üblicher Einrichtungen zur Haltung von Nutztieren
 und deren Obhut vernachlässigt haben.
-2 Der Schadenersatz entfällt ganz oder teilweise, insbesondere
-wenn der Schaden darauf zurückzuführen ist, dass die Geschädigten
-a. Wildschadenverhütungsmassnahmen, an welche sie Beiträge erhalten haben, nicht ordnungsgemäss kontrolliert und unterhalten
-haben,
+2 Der Schadenersatz entfällt ganz oder teilweise, insbesondere wenn
+der Schaden darauf zurückzuführen ist, dass die Geschädigten
+a. Wildschadenverhütungsmassnahmen, an welche sie Beiträge erhalten haben, nicht ordnungsgemäss kontrolliert und unterhalten haben,
 b. Massnahmen der Jagdgesellschaft nicht zugelassen haben, obwohl
 die Duldung zumutbar war,
 c. beitragsberechtigte Wildschadenverhütungsmassnahmen gemäss
 § 1 Abs. 2 und § 6 Abs. 2 lit. a–d trotz einer vorhersehbaren Gefährdung der geschädigten Fläche nicht durchgeführt haben,
 d. nicht standortgerechte Baumarten angepflanzt und nicht geschützt
 haben,
+e. Nutztiere, die üblicherweise innerhalb eines raubwilddichten Zaunes oder Stalles gehalten werden, nicht so geschützt haben,
 4
 
 Wildschadenverordnung
 
 922.5
 
-e. Nutztiere, die üblicherweise innerhalb eines raubwilddichten Zaunes oder Stalles gehalten werden, nicht so geschützt haben,
-f. Weisungen des Schiedsrichters oder des Schiedsgerichtes nicht
-befolgt haben.
+f. Weisungen des Schiedsrichters oder des Schiedsgerichtes nicht befolgt haben.
 3 Der Schadenersatz entfällt in den Fällen gemäss § 45 Abs. 5 des
 Jagdgesetzes2 sowie bei Schäden an Ziergeflügel und Heimtieren.
 
 III. Schiedsverfahren
 § 21. 1 Kann nicht sofort eine Einigung über die Höhe des Wild- Schiedsschadens erzielt werden, kommt das Schiedsverfahren gemäss § 46 des verfahren
 Jagdgesetzes2 zur Anwendung.
-2 Den Vorsitz des Schiedsgerichts führt der vom Gemeinderat
+2 Den Vorsitz des Schiedsgerichts führt der vom Gemeindevorstand7
 gewählte Schiedsrichter.
 § 22. 1 Die Klageschrift soll den Ort, die Art und die mutmass- Inhalt der Klage
 liche Höhe des Schadens bezeichnen.
@@ -223,24 +223,21 @@ vertreten lassen, wenn sie aus wichtigen Gründen verhindert sind.
 § 26. Der Schiedsrichter und das Schiedsgericht können von sich Sachverständige
 aus oder, bei Leistung eines angemessenen Kostenvorschusses, auf
 Begehren einer Partei einen Sachverständigen beiziehen.
+§ 27. Im Schiedsverfahren besteht ein Anspruch auf Parteient- Parteischädigung nur, wenn eine Partei das Verfahren auf mutwillige oder entschädigung
+grobfahrlässige Weise veranlasst oder erschwert hat.
 
-1. 4. 09 - 64
+1. 1. 18 - 99
 
 5
 
 922.5
-Parteientschädigung
 
 Wildschadenverordnung
-
-§ 27. Im Schiedsverfahren besteht ein Anspruch auf Parteientschädigung nur, wenn eine Partei das Verfahren auf mutwillige oder
-grobfahrlässige Weise veranlasst oder erschwert hat.
 
 IV. Schlussbestimmungen
 Wildschongebiete
 
-§ 28. Soweit das Gesetz nichts anderes bestimmt, gilt diese Verordnung sinngemäss auch für Wildschongebiete. Beiträge für Wildschadenverhütungsmassnahmen sind vom Gemeinwesen zu tragen,
-welches das Wildschongebiet geschaffen hat.
+§ 28. Soweit das Gesetz nichts anderes bestimmt, gilt diese Verordnung sinngemäss auch für Wildschongebiete. Beiträge für Wildschadenverhütungsmassnahmen sind vom Gemeinwesen zu tragen, welches das Wildschongebiet geschaffen hat.
 
 Ausführungsbestimmungen
 
@@ -268,6 +265,8 @@ Kraft seit 1. Januar 2009.
 Kraft seit 1. Januar 2009.
 6 Aufgehoben durch RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In
 Kraft seit 1. Januar 2009.
+7 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 2
 
 6
