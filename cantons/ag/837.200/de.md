@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.200"
 title: "Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/6451/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/6452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1731"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 zum Bundesgesetz über die Krankenversicherung (KVGG)
-Vom 15. Dezember 2015 (Stand 1. Juli 2016)
+Vom 15. Dezember 2015 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die Art. 6, 22a, 64a, 65, 65a und 66 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie § 39 der Kantonsverfassung,
@@ -153,7 +153,6 @@ Die Prämienverbilligung wird aufgrund der rechtskräftigen Steuerveranlagung de
 massgebenden Steuerjahres festgelegt. Das massgebende Steuerjahr ist dasjenige
 Jahr, das drei Jahre vor dem Anspruchsjahr begonnen hat. Vorbehalten bleiben die
 Bestimmungen gemäss den §§ 11–16.
-
 1)
 
 SR 822.41
@@ -383,7 +382,6 @@ Der Regierungsrat bezeichnet die Revisionsstelle gemäss Art. 64a Abs. 3 KVG
 durch Verordnung.
 § 20
 Betreibungsmeldung
-1
 Die Versicherer melden der SVA Aargau die Schuldnerinnen und Schuldner, die
 wegen ausstehender Prämien oder Kostenbeteiligungen betrieben werden sowie alle
 versicherten Personen, die von der Betreibung betroffen sind.
@@ -400,6 +398,8 @@ d)
 zivilrechtlichen Wohnsitz,
 e)
 AHV-Versichertennummer.
+1
+
 8
 
 837.200
@@ -538,7 +538,7 @@ Finanzierung
 Zahlungspflichtig für den Anteil gemäss Art. 64a Abs. 4 KVG am Gesamtbetrag
 der Forderungen aus der obligatorischen Krankenpflegeversicherung (ausstehende
 Prämien und Kostenbeteiligungen sowie Verzugszinsen und Betreibungskosten) ist
-diejenige Gemeinde, in der die Schuldnerin oder der Schuldner bei Betreibungsanhebung zivilrechtlichen Wohnsitz hatte. Entscheidend ist das Datum der Betreibung. 1)
+diejenige Gemeinde, in der die Schuldnerin oder der Schuldner bei Betreibungsanhebung zivilrechtlichen Wohnsitz hatte. Entscheidend ist das Datum der Betreibung. 1) *
 § 29
 Zahlungsverkehr
 1
@@ -555,11 +555,10 @@ Datenaustausch
 1
 Der Datenaustausch erfolgt sowohl zwischen der SVA Aargau und den Gemeinden
 als auch zwischen der SVA Aargau und den Versicherern elektronisch.
-
 1)
 
 Tritt am 1. Januar des Folgejahrs des Inkrafttretens des Gesetzes über den Ausgleich der
-Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft.
+Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft. Inkrafttreten AVBiG: 31. Dezember 2017.
 
 11
 
@@ -602,10 +601,10 @@ Die Entschädigung wird vom Regierungsrat jeweils mit der Jahresschlussabrechnun
 
 § 33
 Information
+1
 Das zuständige Departement, die SVA Aargau und die Gemeinden sorgen für eine
 angemessene Information der Bevölkerung über die Versicherungspflicht, die Möglichkeiten der Prämienverbilligung und die Folgen bei Nichtbezahlung von Prämien
 und Kostenbeteiligungen.
-1
 
 12
 
@@ -725,27 +724,28 @@ Anträge auf Prämienverbilligung für das erste Anspruchsjahr nach Inkrafttrete
 Die Anspruchsprüfung für das erste Anspruchsjahr nach Inkrafttreten dieses Gesetzes erfolgt gemäss der Berechnungsmethodik des neuen Rechts. Die individuelle
 Benachrichtigung der Haushalte mit Prämienverbilligungsanspruch erfolgt ab dem
 Zeitpunkt des Inkrafttretens dieses Gesetzes.
+
 § 42
 Einträge in der Liste der säumigen Versicherten von jungen Erwachsenen
-1
 Bei Inkrafttreten des Gesetzes bestehende Einträge von jungen Erwachsenen in der
 Liste der säumigen Versicherten werden gelöscht, wenn diese unter die Ausschlussregelung gemäss § 25 Abs. 1 lit. c fallen.
+1
+
 § 43
 Finanzierung Verlustscheine
 1
 Die Gemeinden haben erstmals für Verlustscheine aus ausstehenden Krankenkassenforderungen gemäss Art. 64a Abs. 3 KVG aufzukommen, die ab dem 1. Januar
 nach Inkrafttreten dieses Gesetzes in Betreibung gesetzt wurden. Entscheidend ist
-das Datum der Betreibung. 1)
+das Datum der Betreibung. 1) *
 § 44
 Vollzug
+1
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen durch
 Verordnung.
-1
-
 1)
 
 Tritt am 1. Januar des Folgejahrs des Inkrafttretens des Gesetzes über den Ausgleich der
-Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft.
+Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft. Inkrafttreten AVBiG: 31. Dezember 2017.
 
 15
 
@@ -768,3 +768,53 @@ Ablauf der Referendumsfrist: 9. Juni 2016
 Inkrafttreten: 1. Juli 2016 (mit Ausnahme der §§ 28 und 43)
 
 16
+
+837.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.12.2015
+15.12.2015
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+
+Element
+§ 28 Abs. 1
+§ 43 Abs. 1
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2016/3-14
+AGS 2016/3-14
+
+17
+
+837.200
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 28 Abs. 1
+§ 43 Abs. 1
+
+18
+
+Beschluss
+15.12.2015
+15.12.2015
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2016/3-14
+AGS 2016/3-14
