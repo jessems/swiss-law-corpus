@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "121.11"
 title: "Verordnung über das St.Galler Bürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/71174/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/185172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14091"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über das St.Galler Bürgerrecht
-vom 19. Oktober 2010 (Stand 1. Januar 2013)
+vom 19. Oktober 2010 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -30,14 +30,15 @@ Art. 1
 Wohnsitzdauer
 
 Für die Feststellung, ob gesuchstellende und in die Einbürgerung einbezogene
-Personen die Voraussetzung der Wohnsitzdauer erfüllen, ist der Zeitpunkt der Einreichung des Einbürgerungsgesuchs massgebend.
+Personen die Voraussetzung der Wohnsitzdauer erfüllen, ist der Zeitpunkt der
+Einreichung des Einbürgerungsgesuchs massgebend.
 1
 
 Art. 2
 
 Deutschkenntnisse
 
-Über gute Deutschkenntnisse3 verfügt, wer wenigstens das im Anhang zu diesem
+Über gute Deutschkenntnisse 3 verfügt, wer wenigstens das im Anhang zu diesem
 Erlass aufgeführte Referenzniveau B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen des Europarates (GER) erreicht.
 1
 
@@ -78,22 +79,29 @@ Art. 4
 Gesuchsunterlagen
 
 Ausländerinnen und Ausländer legen dem Einbürgerungsgesuch bei:
-a) das Bewerbungsschreiben mit Fotografie;5
+a) das Bewerbungsschreiben mit Fotografie; 5
 b) Wohnsitzbescheinigungen ihrer schweizerischen Wohnorte;
 c) einen aktuellen Ausweis über den registrierten Familienstand, wenn die gesuchstellende Person verheiratet ist oder in eingetragener Partnerschaft lebt;
 d) eine aktuelle Bestätigung über den registrierten Personenstand für ausländische Staatsangehörige und Staatenlose, wenn die gesuchstellende Person weder verheiratet ist noch in eingetragener Partnerschaft lebt;
 e) eine Kopie des Ausländerausweises;
 f) den Nachweis über die Staatsangehörigkeit;
-g) einen aktuellen Auszug aus dem Zentralstrafregister;
-h) den Nachweis über das Bestehen guter Deutschkenntnisse, wenn die Beherrschung der deutschen Sprache nicht offenkundig ist; 6
-i) Erklärung über die Respektierung der rechtsstaatlichen Ordnung und der
-Werte der Bundesverfassung. 7
+g)* …
+h) den Nachweis über das Bestehen guter Deutschkenntnisse, wenn die Beherrschung der deutschen Sprache nicht offenkundig ist;6
+i)* Erklärung über die Respektierung der rechtsstaatlichen Ordnung, insbesondere der öffentlichen Sicherheit und Ordnung, sowie der Werte der Bundesverfassung.7
 1
 
 Die gesuchstellende Person und die in die Einbürgerung einbezogenen Personen
 reichen dem Einbürgerungsrat und dem Amt für Bürgerrecht und Zivilstand auf
 Verlangen weitere Unterlagen zur Feststellung der für die Einbürgerung massgebenden Sachverhalte ein.
 2
+
+Art. 5
+
+Personenstandsregister
+
+Wer im schweizerischen Personenstandsregister 8 noch nicht eingetragen ist, lässt
+sich vor der Gesuchseinreichung registrieren.
+1
 
 5
 6
@@ -103,17 +111,9 @@ Verlangen weitere Unterlagen zur Feststellung der für die Einbürgerung massgeb
 
 Art. 16 Abs. 1 BRG, sGS 121.1.
 Art. 13 Abs. 1 Bst. g BRG, sGS 121.1.
-Art. 13 Abs. 1 Bst. a BRG, sGS 121.1.
+Art. 13 Abs. 1bis BRG, sGS 121.1.
 
 121.11
-Art. 5
-
-Personenstandsregister
-
-Wer im schweizerischen Personenstandsregister 8 noch nicht eingetragen ist, lässt
-sich vor der Gesuchseinreichung registrieren.
-1
-
 Die gesuchstellende Person lässt das Personenstandsregister betreffende Änderungen, die während des Einbürgerungsverfahrens eintreten, unverzüglich beurkunden. Sie informiert den Einbürgerungsrat oder, nach Erteilung des Gemeindebürgerrechts, das Amt für Bürgerrecht und Zivilstand.
 2
 
@@ -121,9 +121,7 @@ Art. 6
 
 Erhebungsbericht
 
-Der Einbürgerungsrat hält im Verfahren der Einbürgerung im Allgemeinen sowie
-im Verfahren der Besonderen Einbürgerung von ausländischen und staatenlosen
-Jugendlichen die für die Einbürgerung massgebenden Sachverhalte im Erhebungsbericht fest.
+Der Einbürgerungsrat hält im Verfahren der Einbürgerung im Allgemeinen sowie im Verfahren der Besonderen Einbürgerung von ausländischen und staatenlosen Jugendlichen die für die Einbürgerung massgebenden Sachverhalte im Erhebungsbericht fest.
 1
 
 Er kann im Verfahren der Besonderen Einbürgerung von Schweizerinnen und
@@ -154,7 +152,17 @@ Art. 8
 
 Eidgenössische Einbürgerungsbewilligung
 
-Das Amt für Bürgerrecht und Zivilstand koordiniert das Verfahren mit den Bundesbehörden und beantragt die eidgenössische Einbürgerungsbewilligung.
+Das Amt für Bürgerrecht und Zivilstand koordiniert das Verfahren mit den
+Bundesbehörden und beantragt die eidgenössische Einbürgerungsbewilligung.
+1
+
+Art. 8a*
+
+Sistierung des Einbürgerungsverfahrens
+
+Der Einbürgerungsrat oder, nach erfolgter Weiterleitung der Unterlagen nach
+Art. 7 Abs. 1 dieses Erlasses, das Amt für Bürgerrecht und Zivilstand sistiert bei
+hängigem Strafverfahren das Einbürgerungsverfahren bis zum rechtskräftigen Abschluss des Strafverfahrens.
 1
 
 8
@@ -165,6 +173,9 @@ Art. 23 Abs. 2 Bst. b der eidgenössischen Zivilstandsverordnung, SR 211.112.2.
 3
 
 121.11
+2
+
+Die gesuchstellende Person wird über die Sistierung informiert.
 
 II. Entlassung aus dem Bürgerrecht
 Art. 9
@@ -196,9 +207,11 @@ Das Amt für Bürgerrecht und Zivilstand besorgt den Einzug der Gebühr. Es erhe
 2
 
 IV. Mitteilungen
+1. Gemeinde- und Kantonsbürgerrecht*
 Art. 11
 
 (4.)
+(4.1.)
 
 Einbürgerungsrat
 
@@ -210,6 +223,9 @@ Gemeindebürgerrecht, wenn die gesuchstellende Person ein weiteres
 st.gallisches Bürgerrecht besitzt.
 1
 
+4
+
+121.11
 Art. 12
 
 Amt für Bürgerrecht und Zivilstand
@@ -217,14 +233,20 @@ Amt für Bürgerrecht und Zivilstand
 Das Amt für Bürgerrecht und Zivilstand teilt mit:
 a) dem Zivilstandsamt des neuen Heimatorts die Erteilung des Kantonsbürgerrechts;
 b) dem Zivilstandsamt des bisherigen Heimatorts die Entlassung aus dem Bürgerrecht;
+c) dem Zivilstandsamt des bisherigen oder neuen Heimatorts die Bürgerrechtsfeststellung.
 1
 
-4
+2. Weitere Ortsbürgerrechte*
+Art. 12a*
 
-121.11
-c)
+(4.2.)
 
-dem Zivilstandsamt des bisherigen oder neuen Heimatorts die Bürgerrechtsfeststellung.
+Verwaltungsrat oder Bürgerrat
+
+Der Verwaltungsrat oder Bürgerrat übermittelt dem Zivilstandsamt der politischen Gemeinde seinen rechtskräftigen Beschluss über:
+a) den Erwerb eines weiteren Ortsbürgerrechts;
+b) die Feststellung des Verzichts auf ein Ortsbürgerrecht.
+1
 
 V. Schlussbestimmungen
 Art. 13
@@ -274,43 +296,91 @@ nGS 42–83 (sGS 121.11).
 Bestimmung
 Erlass
 Art. 3
+Art. 4, Abs. 1, g)
+Art. 4, Abs. 1, i)
+Art. 8a
 Art. 10
+Gliederungstitel 4.1.
+Gliederungstitel 4.2.
+Art. 12a
 
 Änderungstyp
 Grunderlass
 geändert
 aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 45–82
 48–47
+2017-053
+2017-053
+2017-053
 48–47
+2017-053
+2017-053
+2017-053
 
 Erlassdatum
 19.10.2010
 11.12.2012
+05.09.2017
+05.09.2017
+05.09.2017
 11.12.2012
+05.09.2017
+05.09.2017
+05.09.2017
 
 Vollzugsbeginn
 01.01.2011
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderungstyp
 Grunderlass
 geändert
 aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 45–82
 48–47
 48–47
+2017-053
+2017-053
+2017-053
+2017-053
+2017-053
+2017-053
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 19.10.2010
 11.12.2012
 11.12.2012
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
 
 6
 
@@ -318,11 +388,23 @@ Vollzugsbeginn
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Bestimmung
 Erlass
 Art. 3
 Art. 10
+Art. 4, Abs. 1, g)
+Art. 4, Abs. 1, i)
+Art. 8a
+Gliederungstitel 4.1.
+Gliederungstitel 4.2.
+Art. 12a
 
 121.11
 Anhang
