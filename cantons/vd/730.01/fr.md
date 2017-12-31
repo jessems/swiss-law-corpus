@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2014-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/63976923-8d62-417c-a803-a7c8b7ab5f7a/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eae29bfa-f9c7-4a1a-9741-cae11e834f78/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "portal-html"
 ---
@@ -390,9 +390,9 @@ sont interdits.
 
 ###### Art. 39 Améliorations énergétiques et loyers[^38]
 
-<sup>1</sup> En cas de rénovation ou transformation d'un bâtiment permettant une amélioration énergétique dont les avantages sont opportuns par rapport à l'investissement à consentir, l'autorisation est accordée dans le cadre de l'article 4 de la loi concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation[^39] .
+<sup>1</sup> En cas de rénovation ou transformation d'un bâtiment permettant une amélioration énergétique dont les avantages sont opportuns par rapport à l'investissement à consentir, l'autorisation est accordée dans le cadre de l'article 13 de la loi sur la préservation et la promotion du parc locatif.
 
-###### Art. 39a Certificat énergétique des bâtiments[^40]
+###### Art. 39a Certificat énergétique des bâtiments[^39]
 
 <sup>1</sup> Lors de la vente d'un bâtiment d'habitation, le propriétaire fait établir à ses frais un certificat évaluant la qualité énergétique des bâtiments.
 
@@ -410,7 +410,7 @@ sont interdits.
 
 <sup>8</sup> L'établissement d'un CECB n'est lié à aucune obligation d'assainissement énergétique des bâtiments.
 
-###### Art. 39b Suivi de la qualité énergétique du parc immobilier[^41]
+###### Art. 39b Suivi de la qualité énergétique du parc immobilier[^40]
 
 <sup>1</sup> Le Conseil d'Etat évalue la qualité énergétique des bâtiments situés sur territoire vaudois régulièrement, en principe une fois par législature.
 
@@ -418,7 +418,7 @@ sont interdits.
 
 <sup>3</sup> Il peut rendre obligatoire l'établissement du certificat énergétique pour d'autres catégories de bâtiments chauffés ou refroidis.
 
-###### Art. 40 Taxe sur l'électricité[^42]
+###### Art. 40 Taxe sur l'électricité[^41]
 
 <sup>1</sup> Une taxe sur l'électricité est prélevée auprès de tous les consommateurs finaux domiciliés dans le canton. Elle est destinée à un fonds exclusivement affecté à la promotion des mesures prévues par la présente loi.
 
@@ -426,13 +426,13 @@ sont interdits.
 
 <sup>3</sup> Un règlement du Conseil d'Etat[^8] fixe la quotité, les modalités de perception et la gestion du fonds.
 
-# Titre VIbis Subventions[^43]
+# Titre VIbis Subventions[^42]
 
-###### Art. 40a Principe[^44]
+###### Art. 40a Principe[^43]
 
 <sup>1</sup> Le département peut subventionner les activités qui répondent à la politique énergétique cantonale.
 
-###### Art. 40b Activités[^45]
+###### Art. 40b Activités[^44]
 
 <sup>1</sup> Les mesures prises en application de la présente loi peuvent faire l'objet d'une subvention notamment :
 
@@ -448,13 +448,13 @@ sont interdits.
 
 <sup>4</sup> Sauf si une disposition particulière de la présente loi ne le prévoit expressément, aucune aide financière ne peut être allouée pour le respect d'obligations légales.
 
-###### Art. 40c Demande[^46]
+###### Art. 40c Demande[^45]
 
 <sup>1</sup> La procédure de demande de subvention est définie dans le règlement.
 
 <sup>2</sup> Les demandes de subvention sont accompagnées de tous les documents utiles ou requis.
 
-###### Art. 40d Bénéficiaires[^47]
+###### Art. 40d Bénéficiaires[^46]
 
 <sup>1</sup> Peuvent bénéficier d'une subvention :
 
@@ -462,7 +462,7 @@ sont interdits.
 - b. les particuliers ;
 - c. les entreprises et autres personnes morales.
 
-###### Art. 40e Forme[^48]
+###### Art. 40e Forme[^47]
 
 <sup>1</sup> Les subventions sont octroyées par décision ou convention.
 
@@ -473,7 +473,7 @@ sont interdits.
 - c. prêt sans intérêt ou à taux fixe préférentiel ;
 - d. cautionnement.
 
-###### Art. 40f Conditions[^49]
+###### Art. 40f Conditions[^48]
 
 <sup>1</sup> La décision ou la convention de subventionnement fixe :
 
@@ -484,7 +484,7 @@ sont interdits.
 
 <sup>2</sup> Pour promouvoir des mesures ou des installations spécifiques, le département peut décider de conditions et de montants standardisés. Ces derniers s'appliquent à tous les requérants sans tenir compte du principe de subsidiarité.
 
-###### Art. 40g Durée[^50]
+###### Art. 40g Durée[^49]
 
 <sup>1</sup> L'octroi de la subvention est valable pour une durée de 18 mois dès la notification de la décision ou la signature de la convention.
 
@@ -496,7 +496,7 @@ sont interdits.
 
 <sup>5</sup> Au-delà de ce délai maximal, le renouvellement de la subvention implique le réexamen complet de la demande.
 
-###### Art. 40h Montant[^51]
+###### Art. 40h Montant[^50]
 
 <sup>1</sup> La subvention est fixée sur la base de l'effort financier consenti par le bénéficiaire, de l'impact énergétique de la mesure et de son effet d'exemplarité.
 
@@ -504,13 +504,13 @@ sont interdits.
 
 <sup>3</sup> La subvention peut prendre la forme d'allocations forfaitaires.
 
-###### Art. 40i Moment du versement des prestations pécuniaires[^52]
+###### Art. 40i Moment du versement des prestations pécuniaires[^51]
 
 <sup>1</sup> La subvention accordée sous forme de prestation pécuniaire est payée après réalisation de l'objet subventionné et sur présentation des justificatifs de paiement.
 
 <sup>2</sup> Exceptionnellement, le service peut décider de verser une avance avant ou en cours de réalisation. La demande doit être motivée par le bénéficiaire qui fournit toutes les pièces utiles ou requises par le service.
 
-###### Art. 40j Contrôle[^53]
+###### Art. 40j Contrôle[^52]
 
 <sup>1</sup> Le service effectue le suivi et le contrôle des subventions.
 
@@ -522,35 +522,35 @@ sont interdits.
 
 <sup>5</sup> L'article 19 de la loi sur les subventions est au surplus applicable.
 
-###### Art. 40k Sanction[^54]
+###### Art. 40k Sanction[^53]
 
 <sup>1</sup> Le bénéficiaire qui ne respecte pas les conditions d'octroi de la subvention peut être tenu à la restitution de celle-ci.
 
 <sup>2</sup> Le service lui adresse un avertissement assorti d'un délai pour remédier à la situation. A défaut d'exécution, le département statue sur la restitution de la subvention.
 
-# Titre VIter Procédures et recours[^55]
+# Titre VIter Procédures et recours[^54]
 
-###### Art. 40l Travaux non conformes[^56]
+###### Art. 40l Travaux non conformes[^55]
 
 <sup>1</sup> Les communes, à défaut le département, sont en droit de faire suspendre et, le cas échéant, supprimer ou modifier, aux frais du propriétaire, tous travaux qui ne sont pas conformes aux prescriptions légales et réglementaires.
 
 <sup>2</sup> Le département est en droit de faire suspendre et, le cas échéant, supprimer ou modifier, aux frais du propriétaire ou du distributeur, tous travaux qui ne sont pas conformes aux prescriptions légales et réglementaires en matière de distribution de gaz.
 
-###### Art. 40m Recours[^57]
+###### Art. 40m Recours[^56]
 
 <sup>1</sup> La loi sur la procédure administrative est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 <sup>2</sup> Le département peut recourir, dans le délai légal, contre la décision communale refusant l'autorisation d'implantation d'un dispositif permettant la valorisation d'une énergie renouvelable ou d'amélioration de l'efficacité énergétique. La décision de refus communale est notifiée au service en même temps qu'au requérant.
 
-# Titre VII Dispositions pénale et finale[^58]
+# Titre VII Dispositions pénale et finale[^57]
 
 ###### Art. 41 Contraventions
 
 <sup>1</sup> Les infractions à la présente loi et ses règlements d'exécution sont punies d'amende jusqu'à Fr. 50'000.-.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^59] .
+<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^58] .
 
-###### Art. 42 Emoluments[^60]
+###### Art. 42 Emoluments[^59]
 
 <sup>1</sup> Le service, de même que les communes et la Commission consultative pour la promotion et l'intégration de l'énergie solaire et de l'efficacité énergétique, peuvent percevoir des émoluments, de frs 100.- à frs 10'000.-, pour toute opération ou décision prise en application de la présente loi.
 
@@ -608,30 +608,30 @@ sont interdits.
 [^36]: Historique: Modif. 1 du 29.10.2013 (Abrogation Art. 37; entrée en vigueur au 01.07.2014)
 [^37]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 [^38]: Historique: Modif. 2 du 03.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^39]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
-[^40]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39a; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^41]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39b; entrée en vigueur au 01.07.2014)
-[^42]: Historique: Modif. 4 du 21.01.2020 (Modification Al. 2; entrée en vigueur au 01.05.2020)
-[^43]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
-[^44]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40a; entrée en vigueur au 01.07.2014)
-[^45]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40b; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Modification Al. 3; entrée en vigueur au 01.09.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^46]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40c; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^47]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40d; entrée en vigueur au 01.07.2014)
-[^48]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40e; entrée en vigueur au 01.07.2014)
-[^49]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40f; entrée en vigueur au 01.07.2014)
-[^50]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40g; entrée en vigueur au 01.07.2014)
-[^51]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40h; entrée en vigueur au 01.07.2014)
-[^52]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40i; entrée en vigueur au 01.07.2014)
-[^53]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40j; entrée en vigueur au 01.07.2014)
-[^54]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40k; entrée en vigueur au 01.07.2014)
-[^55]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
-[^56]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40l; entrée en vigueur au 01.07.2014)
-[^57]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40m; entrée en vigueur au 01.07.2014)
-[^58]: Historique: Modif. 5 du 04.05.2021 (Modification ; entrée en vigueur au 01.09.2021)
-[^59]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^60]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 2-7; entrée en vigueur au 01.07.2014)
-[^61]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^62]: Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^39]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39a; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
+[^40]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39b; entrée en vigueur au 01.07.2014)
+[^41]: Historique: Modif. 4 du 21.01.2020 (Modification Al. 2; entrée en vigueur au 01.05.2020)
+[^42]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
+[^43]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40a; entrée en vigueur au 01.07.2014)
+[^44]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40b; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Modification Al. 3; entrée en vigueur au 01.09.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
+[^45]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40c; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
+[^46]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40d; entrée en vigueur au 01.07.2014)
+[^47]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40e; entrée en vigueur au 01.07.2014)
+[^48]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40f; entrée en vigueur au 01.07.2014)
+[^49]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40g; entrée en vigueur au 01.07.2014)
+[^50]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40h; entrée en vigueur au 01.07.2014)
+[^51]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40i; entrée en vigueur au 01.07.2014)
+[^52]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40j; entrée en vigueur au 01.07.2014)
+[^53]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40k; entrée en vigueur au 01.07.2014)
+[^54]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
+[^55]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40l; entrée en vigueur au 01.07.2014)
+[^56]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40m; entrée en vigueur au 01.07.2014)
+[^57]: Historique: Modif. 5 du 04.05.2021 (Modification ; entrée en vigueur au 01.09.2021)
+[^58]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^59]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 2-7; entrée en vigueur au 01.07.2014)
+[^60]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^61]: Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^62]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
 [^63]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 [^64]: Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
 [^65]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
