@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.111"
 title: "Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/618.111/versions/3269/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/618.111/versions/4619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16118"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementars
 
 (Gebäudeversicherungsgesetz)
 
-Vom 24.09.1972 (Stand 01.01.2011)
+Vom 24.09.1972 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -496,7 +496,9 @@ Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
 
 <sup>3</sup> Die Beitragsberechtigung und die Höhe der Beiträge werden durch die Vollzugsverordnung geregelt. Die Erfordernisse der Raumplanung sind zu beachten.
 
-# 2. Brandverhütung
+# 2. Brandverhütung und Feuerungsanlagen\*
+
+## 2.1. Brandverhütung\*
 
 ###### § 59 Vollzug Oberaufsicht
 
@@ -552,23 +554,54 @@ Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
 
 <sup>3</sup> Der Kostenentscheid ist einem Gerichtsurteil gleichgestellt.
 
-###### § 67 Kaminfegerwesen
+## 2.2. Feuerungsanlagen\*
 
-<sup>1</sup> Die Verwaltungskommission teilt das Kantonsgebiet in Kaminfegerkreise ein.\*
+###### § 67 Unterhaltspflicht\*
 
-<sup>2</sup> Die Wahl der Kaminfegermeister erfolgt nach Anhören der Gemeinde durch die Verwaltungskommission.
+<sup>1</sup> Der Unterhalt von Feuerungsanlagen, die mit festen, flüssigen oder gasförmigen Brennstoffen betrieben werden, liegt in der Verantwortung der Anlageneigentümer.\*
 
-<sup>3</sup> Über die Taxen der Kaminfeger erlässt die Verwaltungskommission einen Tarif.
+<sup>2</sup> Die Unterhaltspflicht gilt als erfüllt, wenn in zweckmässigen Zeitabständen durch eine zugelassene Fachperson eine sicherheitstechnische Wartung vorgenommen wird und allenfalls festgestellte Mängel behoben sind.\*
 
-###### § 68\* Kaminfegerpatent
+<sup>3</sup> …\*
 
-<sup>1</sup> Zur selbständigen Ausübung des Kaminfegerberufs ist ein Patent erforderlich. Dieses wird von der Verwaltungskommission ausgestellt, wenn der Bewerber die Meisterprüfung und eine Ergänzungsprüfung über die solothurnischen Brandverhütungsvorschriften bestanden hat.
+###### § 68\* Sicherheitstechnische Wartung\*
 
-###### § 69 Russungen
+<sup>1</sup> Die sicherheitstechnische Wartung hat fachgerecht nach den Regeln der Technik zu erfolgen. Sie besteht aus der Kontrolle und wenn nötig der Reinigung der Feuerungsanlage.\*
 
-<sup>1</sup> Der Gebäudeeigentümer ist verpflichtet, sämtliche Feuerungseinrichtungen (Kamine, Rauchzüge, Rauchrohre, Kochherde, Öfen, Zentralheizungen, Dampfkessel, Feuerungsanlagen usw.) so oft als nötig durch den Kaminfeger kontrollieren und russen zu lassen.
+<sup>2</sup> Mit der sicherheitstechnischen Wartung sollen Personensicherheit und Brandschutz garantiert werden.\*
 
-<sup>2</sup> Auf Gesuch hin kann nach Anhören des zuständigen Kreiskaminfegermeisters die Reinigung von Spezialfeuerungsanlagen und Fabrikkaminen dem betreffenden Betrieb überlassen werden, unter dem Vorbehalt der Nachkontrolle durch den zuständigen Kreiskaminfegermeister.
+<sup>3</sup> Die Gebäudeversicherung kann die nötigen Weisungen erlassen.\*
+
+###### § 69 Zweckmässige Zeitabstände\*
+
+<sup>1</sup> Die Zeitabstände zwischen den sicherheitstechnischen Wartungen sind in Absprache mit der Fachperson anlage- und nutzungsbezogen festzulegen. Zu berücksichtigen sind namentlich Herstellerangaben, technische Spezifikationen, Brennstoff, Leistung, Nutzungsintensität, Verschmutzungsgrad und Anlagealter.\*
+
+<sup>2</sup> …\*
+
+###### § 69<sup>bis</sup>\* Zulassung der Fachperson
+
+<sup>1</sup> Für die Ausführung der sicherheitstechnischen Wartung von Feuerungsanlagen ist eine Zulassung der Gebäudeversicherung erforderlich.
+
+<sup>2</sup> Die Zulassung setzt das eidgenössische Diplom als Kaminfegermeister oder den Nachweis einer gleichwertigen Ausbildung voraus. Wer ausserkantonaler Monopolkonzessionär eines Kaminfegerkreises ist, hat keinen Anspruch auf Erteilung einer Zulassung.
+
+<sup>3</sup> Die zugelassenen Fachpersonen sind verpflichtet:
+
+- a) zur Übernahme der sicherheitstechnischen Wartung im ganzen Kanton, auch in abgelegenen Gebieten, zu verhältnismässigen Kosten;
+- b) zur regelmässigen Aus- und Weiterbildung.
+
+<sup>4</sup> Kontroll- und Reinigungsarbeiten können unter Aufsicht der Fachperson auch durch Kaminfeger oder Personen mit gleichwertiger Ausbildung und Lernende durchgeführt werden.
+
+<sup>5</sup> Die Gebäudeversicherung führt eine öffentliche Liste der zugelassenen Fachpersonen.
+
+###### § 69<sup>ter</sup>\* Dokumentations-, Mitwirkungs- und Meldepflicht
+
+<sup>1</sup> Die Anlageneigentümer müssen die sicherheitstechnische Wartung in geeigneter Weise dokumentieren und bei Bedarf belegen können. Sie werden dabei von der Fachperson unterstützt.
+
+<sup>2</sup> Die Gebäudeversicherung kann die Einhaltung der Unterhaltspflicht prüfen und im Unterlassungsfall Massnahmen anordnen.
+
+<sup>3</sup> Die Fachperson hat dem Anlageneigentümer festgestellte Mängel schriftlich mitzuteilen.
+
+<sup>4</sup> Bei grosser Gefahr oder wenn Mängel trotz wiederholter Aufforderung nicht behoben werden, hat die Fachperson der Gebäudeversicherung Meldung zu erstatten.
 
 # 3. Feuerwehrwesen
 
@@ -871,6 +904,22 @@ GS 85, 945
 | 25.08.2010 | 01.01.2011 | § 36 Abs. 1 | geändert | - |
 | 25.08.2010 | 01.01.2011 | § 36 Abs. 2 | geändert | - |
 | 25.08.2010 | 01.01.2011 | § 36 Abs. 5 | geändert | - |
+| 10.05.2017 | 01.01.2018 | Titel 2. | geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | Titel 2.1. | eingefügt | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | Titel 2.2. | eingefügt | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 67 | Sachüberschrift geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 67 Abs. 1 | geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 67 Abs. 2 | geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 67 Abs. 3 | aufgehoben | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 68 | Sachüberschrift geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 68 Abs. 1 | geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 68 Abs. 2 | eingefügt | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 68 Abs. 3 | eingefügt | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 69 | Sachüberschrift geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 69 Abs. 1 | geändert | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 69 Abs. 2 | aufgehoben | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 69<sup>bis</sup> | eingefügt | GS 2017, 22 |
+| 10.05.2017 | 01.01.2018 | § 69<sup>ter</sup> | eingefügt | GS 2017, 22 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -926,9 +975,25 @@ GS 85, 945
 | § 54 Abs. 5 | 26.06.2007 | 01.07.2007 | geändert | - |
 | § 57 Abs. 1 | 26.06.2007 | 01.07.2007 | geändert | - |
 | § 58 Abs. 2 | 07.12.1986 | 01.01.1987 | aufgehoben | - |
+| Titel 2. | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 22 |
+| Titel 2.1. | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 22 |
 | § 64 | 07.02.1999 | 01.08.1999 | totalrevidiert | - |
+| Titel 2.2. | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 22 |
+| § 67 | 10.05.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 22 |
 | § 67 Abs. 1 | 11.04.2000 | 01.08.2000 | geändert | - |
+| § 67 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 22 |
+| § 67 Abs. 2 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 22 |
+| § 67 Abs. 3 | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 22 |
 | § 68 | 11.04.2000 | 01.08.2000 | totalrevidiert | - |
+| § 68 | 10.05.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 22 |
+| § 68 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 22 |
+| § 68 Abs. 2 | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 22 |
+| § 68 Abs. 3 | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 22 |
+| § 69 | 10.05.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 22 |
+| § 69 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 22 |
+| § 69 Abs. 2 | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 22 |
+| § 69<sup>bis</sup> | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 22 |
+| § 69<sup>ter</sup> | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 22 |
 | § 72 Abs. 1 | 11.04.2000 | 01.08.2000 | geändert | - |
 | § 72 Abs. 2 | 11.04.2000 | 01.08.2000 | geändert | - |
 | § 72 Abs. 3 | 11.04.2000 | 01.08.2000 | geändert | - |
