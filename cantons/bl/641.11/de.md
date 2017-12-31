@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2104/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.08.2016)
+Vom 13.05.2003 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>7</sup> Alle Lektionen sind für die Erfüllung des Lehrplans einzusetzen. \*
 
-<sup>8</sup> Die Schulen organisieren die wöchentliche Unterrichtszeit von Montag Morgen bis und mit Freitag Nachmittag. Am Mittwoch Nachmittag findet in der Regel kein Unterricht statt. \*
+<sup>8</sup> Die Schulen organisieren die wöchentliche Unterrichtszeit von Montagmorgen bis und mit Freitagnachmittag. Am Mittwochnachmittag findet in der Regel kein Unterricht statt. \*
 
 ###### § 6 Haus- und Absenzenordnung
 
@@ -127,15 +127,26 @@ beschliesst:
 
 ###### § 10 \* Schulbesuch am Tagesaufenthaltsort
 
-<sup>1</sup> Erziehungsberechtigte, die ihr Kind den Kindergarten anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, stellen ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
+<sup>1</sup> Erziehungsberechtigte, die ihr Kind den Kindergarten anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, stellen ein entsprechendes Gesuch an den Gemeinderat der Wohnortgemeinde. \*
 
-<sup>2</sup> Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte der Wohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der Wohngemeinde über die Bewilligungserteilung. \*
+<sup>2</sup> Der Gemeinderat bewilligt das Gesuch, den Kindergarten in der Tagesaufenthaltsgemeinde zu besuchen, sofern: \*
 
-<sup>3</sup> Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind bei der Schulleitung ihrer Wohngemeinde ab.
+- a. \* in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des Gesetzes über die familienergänzende Kinderbetreuung vom 21. Mai 2015[^2] zur Verfügung steht,
+- b. \* das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
+- c. \* die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf dient und
+- d. \* die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
 
-<sup>4</sup> Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde entrichtet, darf 80% des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch des Kindergartens erhoben wird.
+<sup>3</sup> Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. \*
 
-<sup>5</sup> Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind regelmässig während mindestens der Hälfte einer Arbeitswoche von einer verantwortlichen Person betreut wird. \*
+<sup>4</sup> Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d ab. \*
+
+<sup>5</sup> Der Gemeinderat beachtet bei seiner Entscheidung das Wohl des Kindes. \*
+
+<sup>6</sup> Der Gemeinderat der Wohnortgemeinde informiert die Schulleitung der Tagesaufenthalts- und Wohnortgemeinde sowie den Gemeinderat der Tagesaufenthaltsgemeinde über seinen Entscheid. \*
+
+<sup>7</sup> Wird das Gesuch bewilligt, melden die Erziehungsberechtigten ihr Kind bei der Schulleitung ihrer Wohnortgemeinde ab. \*
+
+<sup>8</sup> Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde entrichtet, darf 80 % des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch des Kindergartens erhoben wird. \*
 
 ###### § 10a \* Besuch der Spitalschule
 
@@ -184,15 +195,26 @@ beschliesst:
 
 ###### § 16 \* Schulbesuch am Tagesaufenthaltsort
 
-<sup>1</sup> Erziehungsberechtigte, die ihr Kind die Primarschule anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, richten ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
+<sup>1</sup> Erziehungsberechtigte, die ihr Kind die Primarschule anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, stellen ein entsprechendes Gesuch an den Gemeinderat der Wohnortgemeinde. \*
 
-<sup>2</sup> Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte der Wohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der Wohngemeinde über die Bewilligungserteilung. \*
+<sup>2</sup> Der Gemeinderat bewilligt das Gesuch, die Primarschule in der Tagesaufenthaltsgemeinde zu besuchen, sofern: \*
 
-<sup>3</sup> Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind bei der Schulleitung ihrer Wohngemeinde ab.
+- a. \* in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des Gesetzes über die familienergänzende Kinderbetreuung vom 21. Mai 2015[^3] zur Verfügung steht,
+- b. \* das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
+- c. \* die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf dient und
+- d. \* die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
 
-<sup>4</sup> Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde entrichtet, darf 80% des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch der Primarschule erhoben wird.
+<sup>3</sup> Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. \*
 
-<sup>5</sup> Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind regelmässig während mindestens der Hälfte einer Arbeitswoche von einer verantwortlichen Person betreut wird. \*
+<sup>4</sup> Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d ab. \*
+
+<sup>5</sup> Der Gemeinderat beachtet bei seiner Entscheidung das Wohl des Kindes. \*
+
+<sup>6</sup> Der Gemeinderat der Wohnortgemeinde informiert die Schulleitung der Tagesaufenthalts- und Wohnortgemeinde sowie den Gemeinderat der Tagesaufenthaltsgemeinde über seinen Entscheid. \*
+
+<sup>7</sup> Wird das Gesuch bewilligt, melden die Erziehungsberechtigten ihr Kind bei der Schulleitung ihrer Wohnortgemeinde ab. \*
+
+<sup>8</sup> Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde entrichtet, darf 80 % des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch der Primarschule erhoben wird. \*
 
 ###### § 16a \* Besuch der Spitalschule
 
@@ -280,10 +302,10 @@ beschliesst:
 <sup>1</sup> Für Schulen mit 100 oder weniger Schülerinnen und Schülern gelten folgende Klassenzahlen: \*
 
 - a. \* bis 20 Schülerinnen und Schüler
-- b. \* 21 - 40 Schülerinnen und Schüler
-- c. \* 41 - 60 Schülerinnen und Schüler
-- d. \* 61 - 80 Schülerinnen und Schüler
-- e. \* 81 - 100 Schülerinnen und Schüler
+- b. \* 21–40 Schülerinnen und Schüler
+- c. \* 41–60 Schülerinnen und Schüler
+- d. \* 61–80 Schülerinnen und Schüler
+- e. \* 81–100 Schülerinnen und Schüler
 - f. \* 101 und mehr Schülerinnen und Schüler
 
 <sup>2</sup> ... \*
@@ -304,8 +326,8 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler erhalten pro Schulwoche Unterricht: \*
 
-- a. \* im Kindergarten an 5 Vormittagen und 1 bis 2 Nachmittagen;
-- b. \* in der Primarschule an 5 Vormittagen und 1 bis 3 Nachmittagen.
+- a. \* im Kindergarten an 5 Vormittagen und 1–2 Nachmittagen;
+- b. \* in der Primarschule an 5 Vormittagen und 1–3 Nachmittagen.
 
 <sup>2</sup> Im Kindergarten ist im Anschluss an die Eingangslektion eine andere Rhythmisierung als mit 45-Minuten-Lektionen üblich. \*
 
@@ -424,7 +446,7 @@ beschliesst:
 
 <sup>1</sup> Werden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen der Integrativen Schulungsform heilpädagogisch gefördert, so stehen dafür folgende Zusatzlektionen zur Verfügung:
 
-- a. bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4 bis 6 Lektionen;
+- a. bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4–6 Lektionen;
 - b. für jede weitere geförderte Schülerin und jeden weiteren geförderten Schüler in einer Klasse 2 Lektionen.
 
 ## 6.3 Förderunterricht
@@ -451,7 +473,7 @@ beschliesst:
 
 <sup>4</sup> Das Amt für Volksschulen kann zusätzlich Lektionen für die gruppenweise Förderung von Kindern mit besonders kognitiven Leistungsfähigkeiten bewilligen, sofern die Kostengutsprache des Gemeinderates vorliegt.
 
-<sup>5</sup> Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31. August 2004[^2] über die Förderung von sportbegabten Jugendlichen Anwendung.
+<sup>5</sup> Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31. August 2004[^4] über die Förderung von sportbegabten Jugendlichen Anwendung.
 
 ## 6.4 Integration von fremdsprachigen Schülerinnen und Schülern
 
@@ -551,11 +573,11 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
 
-<sup>2</sup> Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
+<sup>2</sup> Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
 
 <sup>3</sup> Das System der internen Evaluation wird im Rahmen des Schulprogramms durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
 
-<sup>4</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+<sup>4</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
 
 ## 7.3 Externe Evaluation
 
@@ -736,13 +758,13 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. Er verabschiedet das Budget und die Abrechnung der Schule zuhanden des Gemeinderates.
+- a. Er verabschiedet das Budget und die Abrechnung der Schule zuhanden des Gemeinderats.
 - b. Er legt auf Antrag der Schulleitung deren Organisation fest.
 - c. Er unterstützt die Lehrkräfte in ihrem Auftrag.
 
 ###### § 68 Vertretung der Lehrerinnen und Lehrer
 
-<sup>1</sup> Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist möglich.
+<sup>1</sup> Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist möglich.
 
 ###### § 69 Unterrichtsbesuche
 
@@ -811,7 +833,7 @@ beschliesst:
 <sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung für Schülerinnen und Schüler der Primarschule einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Dabei gilt:
 
 - a. Der befristete Schulausschluss mittels Besuch von TimeOut bedarf der vorgängigen Kostengutsprache durch den Gemeinderat der Wohngemeinde der Schülerin oder des Schülers.
-- b. Die Tagespauschale von TimeOut zulasten der Gemeinde beträgt CHF 160. Sie wird gemäss Rechenlegung zweier Jahre periodisch überprüft.
+- b. Die Tagespauschale von TimeOut zulasten der Gemeinde beträgt CHF 160.–. Sie wird gemäss Rechenlegung zweier Jahre periodisch überprüft.
 - c. Die Transportkosten zum TimeOut gehen zulasten der Erziehungsberechtigten. Sie können von der Gemeinde mitgetragen werden.
 - d. \* Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel der Wiedereingliederung hört der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an.
 
@@ -825,7 +847,7 @@ beschliesst:
 
 ###### § 72c \* Rechtliches Gehör
 
-<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 71 Absatz 1 Buchstaben d-h, § 72 und § 72a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 71 Abs. 1 Bst. d–h, § 72 und § 72a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 
 <sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und den Schulrat gemäss § 72 und § 72a sind auch die Erziehungsberechtigten anzuhören.
 
@@ -835,16 +857,16 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Verordnung vom 22. Februar 2000[^3] über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
-- b. Schulordnung vom 4. Dezember 1984[^4] für die Volksschulen und IV-Sonderschulen;
-- c. Reglement vom 14. März 2000[^5] über die Bildung von Klassen, Kursen und Abteilungen an den Volksschulen (Klassenbildungsreglement);
-- d. Verordnung vom 3. Juli 1973[^6] über die Behandlung von Sprachgebrechen;
-- e. Reglement vom 6. Januar 1939[^7] betreffend die Lehrvikariate;
-- f. Regierungsratverordnung vom 8. Mai 1984[^8] über die Pflichten und Rechte der Kindergarteninspektorin.
+- a. Verordnung vom 22. Februar 2000[^5] über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
+- b. Schulordnung vom 4. Dezember 1984[^6] für die Volksschulen und IV-Sonderschulen;
+- c. Reglement vom 14. März 2000[^7] über die Bildung von Klassen, Kursen und Abteilungen an den Volksschulen (Klassenbildungsreglement);
+- d. Verordnung vom 3. Juli 1973[^8] über die Behandlung von Sprachgebrechen;
+- e. Reglement vom 6. Januar 1939[^9] betreffend die Lehrvikariate;
+- f. Regierungsratverordnung vom 8. Mai 1984[^10] über die Pflichten und Rechte der Kindergarteninspektorin.
 
 ###### § 73a \* Übergangsbestimmung zur Änderung vom 16. August 2011
 
-<sup>1</sup> Für das Schuljahr 2011/2012 gelten die §§ 8, 9, 13 und 31 in der Fassung vom 13. Mai 2003[^9], § 30 in der Fassung vom 10. Januar 2006[^10].
+<sup>1</sup> Für das Schuljahr 2011/2012 gelten die §§ 8, 9, 13 und 31 in der Fassung vom 13. Mai 2003[^11], § 30 in der Fassung vom 10. Januar 2006[^12].
 
 ###### § 73b \* Übergangsbestimmungen zur Änderung vom 25. Oktober 2011
 
@@ -996,6 +1018,30 @@ GS 34.0947
 | 21.06.2016 | 01.01.2015 | § 10a | eingefügt | GS 2016.023 |
 | 21.06.2016 | 01.01.2015 | § 16a | eingefügt | GS 2016.023 |
 | 23.08.2016 | 01.08.2016 | § 64 Abs. 3 | aufgehoben | GS 2016.036 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 1 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 2 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 2, Bst. a. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 2, Bst. b. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 2, Bst. c. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 2, Bst. d. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 3 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 4 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 5 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 6 | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 7 | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 10 Abs. 8 | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 1 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 2 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 2, Bst. a. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 2, Bst. b. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 2, Bst. c. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 2, Bst. d. | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 3 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 4 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 5 | geändert | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 6 | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 7 | eingefügt | GS 2017.088 |
+| 19.12.2017 | 01.01.2018 | § 16 Abs. 8 | eingefügt | GS 2017.088 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1018,16 +1064,40 @@ GS 34.0947
 | § 9 Abs. 2 | 16.08.2011 | 01.09.2011 | geändert | GS 37.630 |
 | § 9 Abs. 4 | 16.08.2011 | 01.09.2011 | geändert | GS 37.630 |
 | § 10 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.857 |
+| § 10 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
 | § 10 Abs. 2 | 02.12.2008 | 01.02.2009 | geändert | GS 36.846 |
+| § 10 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
+| § 10 Abs. 2, Bst. a. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 10 Abs. 2, Bst. b. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 10 Abs. 2, Bst. c. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 10 Abs. 2, Bst. d. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 10 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
+| § 10 Abs. 4 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
 | § 10 Abs. 5 | 02.12.2008 | 01.02.2009 | geändert | GS 36.846 |
+| § 10 Abs. 5 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
+| § 10 Abs. 6 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 10 Abs. 7 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 10 Abs. 8 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
 | § 10a | 21.06.2016 | 01.01.2015 | eingefügt | GS 2016.023 |
 | § 11 | 16.08.2011 | 01.09.2011 | aufgehoben | GS 37.630 |
 | § 13 | 16.08.2011 | 01.09.2011 | totalrevidiert | GS 37.630 |
 | § 14 Abs. 2 | 10.01.2006 | 01.08.2006 | geändert | GS 35.857 |
 | § 15 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.857 |
 | § 16 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.857 |
+| § 16 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
 | § 16 Abs. 2 | 02.12.2008 | 01.02.2009 | geändert | GS 36.846 |
+| § 16 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
+| § 16 Abs. 2, Bst. a. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 16 Abs. 2, Bst. b. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 16 Abs. 2, Bst. c. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 16 Abs. 2, Bst. d. | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 16 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
+| § 16 Abs. 4 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
 | § 16 Abs. 5 | 02.12.2008 | 01.02.2009 | geändert | GS 36.846 |
+| § 16 Abs. 5 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
+| § 16 Abs. 6 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 16 Abs. 7 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
+| § 16 Abs. 8 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
 | § 16a | 21.06.2016 | 01.01.2015 | eingefügt | GS 2016.023 |
 | § 20 Abs. 3 | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
 | § 20a | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
@@ -1121,13 +1191,15 @@ GS 34.0947
 | § 73a | 16.08.2011 | 01.09.2011 | eingefügt | GS 37.630 |
 | § 73b | 25.10.2011 | 01.08.2012 | eingefügt | GS 37.661 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 35.233, SGS 640.51
-[^3]: GS 33.1153, SGS 640.44
-[^4]: GS 28.776, SGS 642.11
-[^5]: GS 33.1187, SGS 642.111
-[^6]: GS 25.157, SGS 645.31
-[^7]: GS 18.281, SGS 646.13
-[^8]: GS 28.547, SGS 647.33
-[^9]: GS 34.947
-[^10]: GS 35.857
+[^1]: SGS 100
+[^2]: SGS 852
+[^3]: SGS 852
+[^4]: SGS 640.51
+[^5]: GS 33.1153
+[^6]: GS 28.776
+[^7]: GS 33.1187
+[^8]: GS 25.157
+[^9]: GS 18.281
+[^10]: GS 28.547
+[^11]: GS 34.947
+[^12]: GS 35.857
