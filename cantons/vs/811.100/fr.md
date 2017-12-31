@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99261/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l'exercice des professions de la santé et
 leur surveillance
-du 18.03.2009 (état 01.01.2014)
+du 18.03.2009 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu les dispositions de la loi fédérale sur les professions médicales universitaires du 23 juin 2006 (LPMéd);
@@ -746,123 +746,37 @@ la loi sur la procédure et la juridiction administratives du 6 octobre
 1976 (LPJA).
 1
 
-3.3 Médiateur
-Art. 42
+3.3 … *
+Art. 42 *
 
-Principe et but de la médiation
+…
 
-Le patient ayant un différend avec un professionnel de la santé au sujet
-du respect des droits qui lui sont reconnus par la loi peut s’adresser à un
-médiateur.
-1
+Art. 43 *
 
-Le but de la médiation consiste à restaurer le dialogue entre les intéressés et à les aider à trouver une solution à leur différend.
-2
+…
 
-L’indépendance et l’impartialité du médiateur et de son suppléant sont garanties. L’un et l’autre doivent se récuser, spontanément ou sur demande
-d’une partie, s’il existe une raison de douter de leur impartialité.
-3
+Art. 44 *
+
+…
+
+Art. 45 *
+
+…
+
+Art. 46 *
+
+…
 
 14
 
 811.100
-Art. 43
+Art. 47 *
 
-Compétences du médiateur
+…
 
-Un médiateur ainsi qu’un suppléant sont nommés par le Conseil d’Etat
-dans chaque région linguistique pour quatre ans.
-1
+Art. 48 *
 
-Le médiateur et son suppléant doivent avoir suivi une formation spécifique
-en matière de médiation et disposer de l'expérience et des qualités humaines nécessaires à l'exercice de la médiation.
-2
-
-Le médiateur est compétent pour traiter tout différend relatif à une violation des droits reconnus aux patients, à l'exclusion des plaintes concernant
-uniquement le montant des honoraires.
-3
-
-Art. 44
-
-Devoir de confidentialité
-
-Le médiateur et son suppléant sont tenus à la confidentialité sur tout ce
-qui se passe au cours d’une médiation.
-1
-
-Ils ne peuvent pas être appelés à témoigner ou à fournir des renseignements sur le contenu de la médiation devant une autre autorité.
-2
-
-De même, les parties qui ont accepté la médiation ne peuvent pas se prévaloir devant une autre autorité de ce qui a été dit durant la médiation.
-3
-
-Art. 45
-
-Initiation de la médiation
-
-Le patient peut s’adresser au médiateur par écrit pour solliciter une médiation.
-1
-
-La lettre peut être rédigée en son nom et avec son accord par ses
-proches. Si le patient est hospitalisé, il peut demander l’aide du personnel
-de l’établissement ou de l’institution dans cette démarche.
-2
-
-En cas de décès du patient, ses proches peuvent solliciter une médiation
-pour un différend qui les opposerait à un professionnel de la santé en lien
-avec ce décès.
-3
-
-Art. 46
-
-Déroulement de la médiation
-
-Le médiateur qui a été saisi par un patient convoque d’abord chaque partie à une séance individuelle et confidentielle.
-1
-
-Si les deux parties acceptent de poursuivre la médiation, le médiateur les
-convoque ensemble et les aide à trouver une solution mutuellement acceptable à leur différend.
-2
-
-15
-
-811.100
-Les parties se présentent personnellement. Elles ne peuvent pas être assistées par un mandataire, mais peuvent se faire accompagner d’un
-proche.
-3
-
-Au besoin, le médiateur peut, avec le consentement des deux parties,
-consulter les dossiers du patient pour clarifier les faits.
-4
-
-5
-
-Chaque partie reste libre d’interrompre la médiation en tout temps.
-
-Art. 47
-
-Aboutissement de la médiation
-
-Si les parties parviennent à un accord, elles signent un protocole qui en
-atteste.
-1
-
-Lorsque le médiateur ne parvient pas à résoudre le différend, il remet aux
-parties un document constatant l’échec de la médiation et informe le patient
-de la possibilité de saisir la commission de surveillance ou d’autres instances.
-2
-
-Art. 48
-
-Indemnisation du médiateur
-
-Le département précise les modalités d’indemnisation du médiateur et de
-son suppléant.
-1
-
-2
-
-La médiation est gratuite pour les deux parties.
+…
 
 4 Dispositions transitoires et finales
 Art. 49
@@ -879,12 +793,26 @@ sous réserve de l’alinéa 2.
 1
 
 Les causes instruites par la commission de surveillance concernant
-d'éventuelles violations des droits des patients sont en principe gratuites.
+d'éventuelles violations des droits des patients sont gratuites pour les patients, sous réserve de témérité ou de légèreté. *
 2
 
-16
+Pour les professionnels de la santé, l'émolument perçu pour les décisions
+rendues sur instruction de la commission est fixé en fonction de l'ampleur
+et de la difficulté des causes: *
+3
 
-811.100
+a)
+b)
+c)
+
+jusqu'à 500 francs pour les causes simples;
+500 à 1'000 francs pour les causes ordinaires;
+1'000 à 2'000 francs pour les causes complexes.
+
+Les frais d'expertises s'ajoutent à l'émolument.
+Aucun émolument n'est perçu lorsqu'aucune violation des devoirs professionnels n'est retenue. *
+4
+
 Art. 50
 
 Dispositions abrogatoires
@@ -893,6 +821,9 @@ Sont abrogées toutes les dispositions contraires à la présente ordonnance, no
 et leur surveillance du 20 novembre 1996.
 1
 
+15
+
+811.100
 Art. 51
 
 Dispositions transitoires
@@ -914,7 +845,7 @@ Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même
 temps que la loi sur la santé du 14 février 2008.
 2
 
-17
+16
 
 811.100
 
@@ -967,14 +898,47 @@ Art. 26
 18.12.2013
 18.12.2013
 18.12.2013
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+25.10.2017
+25.10.2017
+25.10.2017
 
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Art. 27 al. 1
 Art. 27 al. 2
 Art. 27 al. 3
+Titre 3.3
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 4
 
 première
 version
@@ -990,8 +954,17 @@ totalement
 modifié
 modifié
 modifié
-
-18
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
 
 BO/Abl. 2/2011
 BO/Abl. 2/2011
@@ -1004,6 +977,19 @@ BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017
+
+17
 
 811.100
 
@@ -1048,16 +1034,51 @@ Art. 26a
 Art. 27 al. 1
 Art. 27 al. 2
 Art. 27 al. 3
+Titre 3.3
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 4
 
 16.12.2010
 18.12.2013
 18.12.2013
 18.12.2013
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+25.10.2017
+25.10.2017
+25.10.2017
 
 01.01.2011
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+18
 
 Modification
 
@@ -1077,6 +1098,17 @@ introduit
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
 
 BO/Abl. 18/2009
 BO/Abl. 52/2013
@@ -1090,5 +1122,14 @@ BO/Abl. 2/2011
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
-
-19
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017

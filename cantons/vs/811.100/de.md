@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99261/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ausübung und Beaufsichtigung der
 Gesundheitsberufe
-vom 18.03.2009 (Stand 01.01.2014)
+vom 18.03.2009 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Bestimmungen des Bundesgesetzes über die universitären
@@ -722,124 +722,36 @@ Im Übrigen verfährt die Kommission nach den Bestimmungen des Gesetzes über da
 6. Oktober 1976 (VVRG).
 1
 
-3.3 Mediator
-Art. 42
+3.3 … *
+Art. 42 *
 
-Prinzip und Zweck der Mediation
+…
 
-Falls der Patient mit einer Gesundheitsfachperson eine Auseinandersetzung wegen der Rechte hat, die ihm das Gesetz gewährt, kann er sich an
-einen Mediator wenden.
-1
+Art. 43 *
 
-Der Zweck der Mediation besteht in der Wiederherstellung des Dialogs
-zwischen den Beteiligten und in der Hilfe bei der Suche nach einer Einigung.
-2
+…
 
-Die Unabhängigkeit und Unparteilichkeit des Mediators und seines Stellvertreters sind gewährleistet. Der eine und der andere müssen von sich
-aus oder auf Begehren einer Partei in den Ausstand treten, wenn ein Grund
-besteht, an ihrer Unparteilichkeit zu zweifeln.
-3
+Art. 44 *
 
+…
+
+Art. 45 *
+
+…
+
+Art. 46 *
+
+…
+
+Art. 47 *
+
+…
 15
 
 811.100
-Art. 43
+Art. 48 *
 
-Kompetenzen des Mediators
-
-In jeder Sprachregion werden vom Staatsrat ein Mediator und ein Stellvertreter für eine Dauer von vier Jahren ernannt.
-1
-
-Der Mediator und sein Stellvertreter müssen eine spezifische Ausbildung
-auf dem Gebiet der Mediation absolviert haben und über die Erfahrungen
-und die menschlichen Qualitäten verfügen, die für die Durchführung der
-Mediation notwendig sind.
-2
-
-Der Mediator ist zuständig, um jegliche Auseinandersetzung wegen der
-Verletzung der Patientenrechte zu behandeln, unter Ausschluss der Beschwerden, die lediglich den Betrag der Honorare betreffen.
-3
-
-Art. 44
-
-Geheimhaltungspflicht
-
-Der Mediator und sein Stellvertreter sind zur Geheimhaltung über alles
-verpflichtet, was sich im Laufe einer Mediation ereignet.
-1
-
-Sie können nicht dazu aufgerufen werden, über den Inhalt der Mediation
-vor einer anderen Behörde Zeugnis abzulegen oder Auskünfte zu erteilen.
-2
-
-Desgleichen können sich die Parteien, die mit der Mediation einverstanden waren, vor einer anderen Behörde nicht darauf berufen, was während
-der Mediation gesagt wurde.
-3
-
-Art. 45
-
-Auslösung der Mediation
-
-Der Patient kann sich schriftlich an den Mediator wenden, um eine Mediation zu beantragen.
-1
-
-Der Brief kann in seinem Namen und mit seiner Zustimmung durch seine
-Angehörigen verfasst werden. Falls sich der Patient im Spital aufhält, kann
-er für diesen Schritt die Hilfe des Personals der Anstalt oder Institution beanspruchen.
-2
-
-Ist der Patient verstorben, können seine Angehörigen aufgrund einer Auseinandersetzung, die sie in Verbindung mit diesem Tod mit einer Gesundheitsfachperson haben, eine Mediation beantragen.
-3
-
-Art. 46
-
-Verlauf der Mediation
-
-Der Mediator, der von einem Patient angegangen wurde, lädt zunächst
-jede Partei zu einer individuellen und vertraulichen Sitzung ein.
-1
-
-16
-
-811.100
-Sind beide Parteien mit der Weiterführung der Mediation einverstanden,
-lädt sie der Mediator gemeinsam ein und hilft ihnen dabei, eine allseits annehmbare Lösung für ihre Auseinandersetzung zu finden.
-2
-
-Die Parteien erscheinen persönlich. Sie können nicht von einem Rechtsvertreter unterstützt werden, können sich jedoch von einem Angehörigen
-begleiten lassen.
-3
-
-Nötigenfalls kann der Mediator mit der Zustimmung beider Parteien die
-Patientendossiers einsehen, um die Fakten zu klären.
-4
-
-Es steht jeder Partei frei, die Mediation zu einem beliebigen Zeitpunkt
-abzubrechen.
-5
-
-Art. 47
-
-Abschluss der Mediation
-
-Wenn die Parteien zu einer Einigung gelangen, unterzeichnen sie ein Protokoll, das dies bestätigt.
-1
-
-Gelingt es dem Mediator nicht, die Auseinandersetzung zu lösen, übergibt
-er den Parteien ein Dokument, welches das Misslingen der Mediation festhält und den Patienten über die Möglichkeit informiert, an die Aufsichtskommission oder an andere Instanzen zu gelangen.
-2
-
-Art. 48
-
-Entgelt für den Mediator
-
-Das Departement legt die Modalitäten des Entgelts für den Mediator und
-seinen Stellvertreter näher fest.
-1
-
-2
-
-Die Mediation ist für beide Parteien unentgeltlich.
+…
 
 4 Übergangs- und Schlussbestimmungen
 Art. 49
@@ -852,11 +764,25 @@ die Kosten und Auslagen, die durch ein Verfahren verursacht wurden, können Gege
 dem Weg eines Beschlusses festgelegt wird, unter Vorbehalt von Absatz 2.
 1
 
-17
-
-811.100
-Die Fälle, die von der Aufsichtskommission bezüglich allfälliger Verletzungen von Patientenrechten untersucht werden, sind grundsätzlich unentgeltlich.
+Die Fälle, die von der Aufsichtskommission bezüglich allfälliger Verletzungen von Patientenrechten untersucht werden, sind für die Patienten grundsätzlich unentgeltlich, vorbehalten bleibt leichtfertiges oder mutwilliges Verhalten. *
 2
+
+Für Gesundheitsfachpersonen wird die erhobene Gebühr für die von der
+Kommission erteilten Entscheide nach Umfang und Schweregrad der
+Rechtssachen festgesetzt: *
+3
+
+a)
+b)
+c)
+
+bis zu 500 Franken für einfache Rechtssachen;
+500 bis 1'000 Franken für gewöhnliche Rechtssachen;
+1'000 bis 2'000 Franken für komplexe Rechtssachen.
+
+Die Kosten der Expertise werden der Gebühr hinzugefügt.
+Wenn keine Verletzung der Berufspflichten vorliegt, wird keine Gebühr erhoben. *
+4
 
 Art. 50
 
@@ -866,6 +792,9 @@ Alle Bestimmungen, die mit der vorliegenden Verordnung in Widerspruch
 stehen, insbesondere die Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe vom 20. November 1996, sind aufgehoben.
 1
 
+16
+
+811.100
 Art. 51
 
 Übergangsbestimmungen
@@ -885,7 +814,7 @@ Das Departement ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
 Sie wird im Amtsblatt veröffentlicht, und tritt gleichzeitig mit dem Gesund heitsgesetz vom 14. Februar 2008 in Kraft.
 2
 
-18
+17
 
 811.100
 
@@ -903,6 +832,19 @@ Beschluss
 18.12.2013
 18.12.2013
 18.12.2013
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+25.10.2017
+25.10.2017
+25.10.2017
+
+18
 
 Inkrafttreten
 01.07.2009
@@ -917,6 +859,17 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -931,6 +884,17 @@ Art. 26
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 3
+Titel 3.3
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 4
 
 Änderung
 Erstfassung
@@ -945,6 +909,17 @@ totalrevidiert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 18/2009
@@ -959,8 +934,17 @@ BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
-
-19
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017
 
 811.100
 
@@ -978,8 +962,17 @@ Art. 26a
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 3
-
-20
+Titel 3.3
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 4
 
 Beschluss
 18.03.2009
@@ -994,6 +987,17 @@ Beschluss
 18.12.2013
 18.12.2013
 18.12.2013
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+25.10.2017
+25.10.2017
+25.10.2017
 
 Inkrafttreten
 01.07.2009
@@ -1008,6 +1012,17 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
@@ -1022,6 +1037,17 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 18/2009
@@ -1036,3 +1062,16 @@ BO/Abl. 2/2011
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 47/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017
+BO/Abl. 44/2017
+
+19
