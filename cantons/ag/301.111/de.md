@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/5447/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/5449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz (GesV)
-Vom 11. November 2009 (Stand 1. Mai 2017)
+Vom 11. November 2009 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 1, 3 Abs. 1 lit. b, 37 Abs. 3, 38 Abs. 5, 40 Abs. 3, 40b
@@ -31,7 +31,6 @@ b)
 Massnahmen der Gesundheitsvorsorge,
 c) * Massnahmen der Versorgungssicherheit,
 d) * Ausbildungsverpflichtungen von Leistungserbringern.
-
 1
 
 2. Kantonale Gesundheitsbehörden
@@ -75,7 +74,8 @@ Fleischkontrollorgane,
 m) * …
 n) * Anordnungsberechtigte Ärzteschaft im Bereich von fürsorgerischen Unterbringungen (FU-Ärztinnen und -Ärzte),
 o) * Infektionsärztinnen und -ärzte,
-p) * Ärztinnen und Ärzte des koordinierten Sanitätsdienstes (KSD-Ärztinnen und Ärzte).
+p) * Ärztinnen und Ärzte des koordinierten Sanitätsdienstes (KSD-Ärztinnen und
+-Ärzte).
 § 3
 Aufgaben; Kantonsärztin oder Kantonsarzt
 1
@@ -113,6 +113,7 @@ Das Departement Gesundheit und Soziales ernennt eine Stellvertretung.
 § 5
 Kantonschemikerin oder Kantonschemiker
 Die Kantonschemikerin oder der Kantonschemiker leitet die kantonale Lebensmittelkontrolle.
+
 1
 
 2
@@ -231,13 +232,11 @@ und -Ärzte zuständig für die Prüfung und Anordnung von fürsorgerischen Unte
 301.111
 § 14b * Infektionsärztinnen und -ärzte
 Unter Aufsicht der Kantonsärztin oder des Kantonsarztes leisten die Infektionsärztinnen und -ärzte Unterstützung beim Vollzug der Epidemiengesetzgebung.
-
 1
 
 § 14c * KSD-Ärztinnen und -Ärzte
-Unter Aufsicht der Kantonsärztin oder des Kantonsarztes leisten die KSDÄrztinnen und -Ärzte Unterstützung bei Ereignissen mit grossem Patientenanfall.
-
 1
+Unter Aufsicht der Kantonsärztin oder des Kantonsarztes leisten die KSDÄrztinnen und -Ärzte Unterstützung bei Ereignissen mit grossem Patientenanfall.
 
 3. Gesundheitsvorsorge
 3.1. Mütter- und Väterberatung
@@ -369,11 +368,10 @@ Ein Raucherbetrieb darf erst geführt werden, wenn die Bewilligung vorliegt.
 Veränderungen an den Lüftungsanlagen und den Räumlichkeiten sowie der Wechsel der betriebsleitenden Person erfordern eine neue Bewilligung.
 § 25
 Rechtsmittel
+1
 Der Rechtsmittelweg gegen die gestützt auf die eidgenössische Gesetzgebung zum
 Schutz vor Passivrauchen ergangenen Verfügungen des Amts für Verbraucherschutz
 richtet sich nach § 11 Abs. 2 und 3 der Lebensmittelverordnung.
-1
-
 1)
 
 SAR 361.111
@@ -486,8 +484,8 @@ Ausbildungsverpflichtung, aber mit anrechenbaren Ausbildungsleistungen gemäss
 
 Das Departement Gesundheit und Soziales ist die zuständige kantonale Behörde
 zum Vollzug der §§ 40b–i und 56b GesG.
+
 § 29b * Festlegung der Soll-Ausbildungspunkte
-1
 Die von einem Leistungserbringer zu erreichenden Ausbildungspunkte (SollAusbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte aller Gesundheitsberufe gemäss Absatz 2. Das Departement Gesundheit und Soziales verfügt die Soll-Ausbildungspunkte pro Kalenderjahr im Vorjahr.
 2
 Pro Gesundheitsberuf werden multipliziert:
@@ -506,6 +504,8 @@ der Vollzeitäquivalente gemäss Absatz 2 lit. a die jährliche Anzahl Stunden g
 Art. 7a Abs. 1 der Verordnung des EDI über Leistungen in der obligatorischen
 Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom
 29. September 1995 1) geteilt durch 1'000 verwendet.
+1
+
 § 29c * Berechnung der Ist-Ausbildungspunkte
 1
 Die in einem Kalenderjahr von einem Leistungserbringer erreichten Ausbildungspunkte (Ist-Ausbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte
@@ -575,12 +575,11 @@ weitere Beiträge im Rahmen des Zwecks gemäss § 40b Abs. 1 GesG.
 Das Departement Gesundheit und Soziales entscheidet über die Ausrichtung des
 Bonus und weiterer Beiträge pro Kalenderjahr.
 § 29g * Steuergruppe
+1
 Das Departement Gesundheit und Soziales setzt eine Steuergruppe ein, die aus je
 einer Vertreterin oder einem Vertreter des Departements Gesundheit und Soziales
 und des Departements Bildung, Kultur und Sport sowie aus je einer Vertreterin oder
 einem Vertreter der Verbände der Leistungserbringer zusammengesetzt ist.
-1
-
 11
 
 301.111
@@ -615,7 +614,12 @@ Berechnung nach pflichtgemässem Ermessen vorgenommen. Dabei können Erfahrungsz
 1
 Das Departement Gesundheit und Soziales kann für die Erhebung und Bearbeitung
 von Daten der Leistungserbringer Dritte beauftragen. Es schliesst mit dem Dritten eine Leistungsvereinbarung ab.
+
+12
+
+301.111
 2
+
 Das Departement Gesundheit und Soziales und der beauftragte Dritte können zur
 Überprüfung der Angaben eines Leistungserbringers insbesondere folgende Daten
 unentgeltlich beiziehen:
@@ -625,20 +629,15 @@ Stellenpläne und Daten aus den Qualitätsreportings der stationären Pflegeeinr
 vom 21. November 2012 1),
 b)
 vom Departement Bildung, Kultur und Sport: Anonymisierte Liste der Lernenden der Sekundarstufe II pro Leistungserbringer,
-
-1)
-
-12
-
-SAR 301.215
-
-301.111
 c)
-d)
-
 von der Berufsfachschule Gesundheit und Soziales: Anonymisierte Liste der
 Lernenden der Sekundarstufe II pro Leistungserbringer inklusive Schultag,
+d)
 von der Höheren Fachschule Gesundheit: Anonymisierte Liste der Studierenden der Tertiärstufe pro Leistungserbringer.
+§ 29j * Datentransparenz
+1
+Das Departement macht die Ausbildungsdaten und Ausbildungsleistungen der
+einzelnen Leistungserbringer der Öffentlichkeit und weiteren Interessierten in geeigneter Weise zugänglich.
 
 5. Übergangs- und Schlussbestimmungen
 § 30
@@ -653,6 +652,10 @@ Landammann
 BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
+
+1)
+
+SAR 301.215
 
 13
 
@@ -695,6 +698,7 @@ Beschluss
 15.03.2017
 15.03.2017
 15.03.2017
+08.11.2017
 
 14
 
@@ -734,6 +738,7 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.01.2018
 
 Element
 § 2 Abs. 1, lit. m)
@@ -771,6 +776,7 @@ Anhang 3
 § 28 Abs. 3
 § 28 Abs. 4
 § 28 Abs. 6
+§ 29j
 
 Änderung
 aufgehoben
@@ -807,6 +813,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -845,6 +852,7 @@ AGS 2017/4-6
 AGS 2017/4-6
 AGS 2017/4-6
 AGS 2017/4-6
+AGS 2017/9-25
 
 301.111
 
@@ -882,6 +890,7 @@ Titel 4bis.
 § 29g
 § 29h
 § 29i
+§ 29j
 Anhang 1
 Anhang 2
 Anhang 3
@@ -919,6 +928,7 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+08.11.2017
 28.10.2015
 28.10.2015
 28.10.2015
@@ -956,6 +966,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -981,6 +992,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1030,6 +1042,7 @@ AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
+AGS 2017/9-25
 AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
