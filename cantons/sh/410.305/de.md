@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.305"
 title: "Verordnung über den schulischen Sozialdienst des Kantons Schaffhausen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/74802/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/74804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14846"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Allgemeine Bestimmungen
 
 §1
 1
-Der kantonale schulische Sozialdienst gehört der Abteilung Son- Organisation
-derpädagogik des Erziehungsdepartements an.
+Der kantonale schulische Sozialdienst gehört der Dienststelle Organisation
+Sport, Familie und Jugend des Erziehungsdepartements an. 2)
 2 Die interne Organisation und Aufgabenzuweisung sowie die internen Abläufe sind im Organigramm des kantonalen schulischen Sozialdienstes festgehalten. Dieses wird vom Erziehungsdepartement
 genehmigt.
 
@@ -44,7 +44,7 @@ schulischen Sozialdienst abzugelten.
 Amtsblatt 2015, S. 957
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2018
 
 1
 
@@ -144,14 +144,13 @@ Schlussbestimmung
 §9
 Diese Verordnung tritt am 1. August 2015 in Kraft.
 Inkrafttreten
-1)
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 1
 2
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2018
 
 3
 
@@ -161,6 +160,8 @@ V über den schulischen Sozialdienst des Kantons SH
 
 Fussnoten:
 1) Amtsblatt 2015, S. 957.
+2) Fassung gemäss RRB vom 14. November 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, S. 1816).
 
 4
 
