@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2217/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRP)
 
-vom 16.05.1965 (Stand 01.06.2017)
+vom 16.05.1965 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -423,7 +423,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Bei der Verwaltungsrekurskommission können mit Rekurs angefochten werden:
 
-- a) Sozialhilfe: Verfügungen auf Rückerstattung finanzieller Sozialhilfe;
+- a)\* …
 - b) Arbeitnehmerschutz:
   -  Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes zuständigen Stellen betreffend die Anwendbarkeit des Gesetzes, die Arbeits- und Ruhezeit, den Sonderschutz der jugendlichen und weiblichen Arbeitnehmer und die Betriebsordnung;
   -  Verfügungen der zum Vollzug des Bundesgesetzes über die Heimarbeit zuständigen Stelle;
@@ -476,11 +476,11 @@ als Gesetz:[^2]
 
 - a) Verfügungen und Einspracheentscheide, gegen die nach dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts[^18] Beschwerde erhoben werden kann;
 - a<sup>bis</sup>) Einspracheentscheide der Sozialversicherungsanstalt über ausserordentliche Ergänzungsleistungen;
-- a<sup>ter</sup>) Verfügungen und Entscheide des Gemeinderates über Mutterschaftsbeiträge und Bevorschussung von Unterhaltsbeiträgen;
+- a<sup>ter</sup>)\* Verfügungen und Entscheide des Gemeinderates über Elternschaftsbeiträge und Bevorschussung von Unterhaltsbeiträgen;
 - b) ...
 - b<sup>bis</sup>) ...
 - b<sup>ter</sup>) Einspracheentscheide der Sozialversicherungsanstalt des Kantons St.Gallen über Prämienverbilligungen für Versicherte in bescheidenen wirtschaftlichen Verhältnissen;
-- c) Einspracheentscheide der Durchführungsstellen der Kinderzulagengesetzgebung;
+- c)\* …
 - d) …
 - e) Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit des Weiterzugs an das Versicherungsgericht vorsieht.
 
@@ -1193,6 +1193,7 @@ nGS 3, 477
 | Art. 40 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 41 | geändert | 47–21 | 19.04.2011 | *keine Angabe* |
 | Art. 41 | Artikeltitel geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 41, Abs. 1, a) | aufgehoben | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 41, Abs. 1, f) | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 41, Abs. 1, h), 7. | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 41, Abs. 1, i) | aufgehoben | 2017-032 | 31.01.2017 | 01.06.2017 |
@@ -1201,6 +1202,8 @@ nGS 3, 477
 | Art. 41<sup>ter</sup> | Artikeltitel geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 41<sup>quater</sup> | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 42 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 42, Abs. 1, a<sup>ter</sup>) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 42, Abs. 1, c) | aufgehoben | 2017-063 | 27.06.2017 | 01.01.2018 |
 | Art. 43 | aufgehoben | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 43<sup>bis</sup> | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
@@ -1497,6 +1500,9 @@ nGS 3, 477
 | 31.01.2017 | 01.06.2017 | Art. 95, Abs. 2 | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 97<sup>bis</sup>, Abs. 1, b) | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 97<sup>bis</sup>, Abs. 1, c) | eingefügt | 2017-032 |
+| 25.04.2017 | 01.01.2018 | Art. 41, Abs. 1, a) | aufgehoben | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 42, Abs. 1, a<sup>ter</sup>) | geändert | 2017-064 |
+| 27.06.2017 | 01.01.2018 | Art. 42, Abs. 1, c) | aufgehoben | 2017-063 |
 
 [^1]: ABl 1963, 429.
 [^2]: Abgekürzt VRP. nGS 3, 477; nGS 9, 141; nGS 16–35; nGS 19–117; nGS 22–51; nGS 29–43; nGS 32–63; nGS 39–64; nGS 42–56. Vom Grossen Rat erlassen am 3. Februar 1965; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 16. Mai 1965; vom Bundesrat genehmigt am 18. Januar 1966; in Vollzug ab 1. Juli 1966.
