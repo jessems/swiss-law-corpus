@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Bundespersonalverordnung vom 3. Juli 2001 (BPV)"
 short: "BPV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalverordnung
 172.220.111.3
 
 (BPV)
-vom 3. Juli 2001 (Stand am 1. Januar 2017)
+vom 3. Juli 2001 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -555,9 +555,9 @@ Eingliederungsmassnahmen des Arbeitgebers
 
 schöpft die zuständige Stelle nach Artikel 2 alle sinnvollen und zumutbaren Möglichkeiten aus, um die betroffene Person wieder in den Arbeitsprozess einzugliedern
 (Eingliederungsmassnahmen des Arbeitgebers). Sie kann die Personal- und Sozialberatung in ihre Abklärungen einbeziehen.
-2 Die zuständige Stelle kann die angestellte Person verpflichten, an den Eingliede-
+2 Die angestellte Person ist verpflichtet, an den Eingliederungsmassnahmen mitzu-
 
-rungsmassnahmen mitzuwirken.
+wirken.40
 Art. 12
 
 Verantwortung in Familie und Gesellschaft
@@ -588,17 +588,20 @@ gen Angelegenheiten umfassend und rechtzeitig.
 2 Die Departemente informieren ihr Personal umfassend und rechtzeitig.
 
 39
+40
 
 8
 
 Eingefügt durch Ziff. I der V vom 15. Juni 2007 (AS 2007 2871). Fassung gemäss Ziff. I
 der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 
 Bundespersonalverordnung
 
 172.220.111.3
 
-3 Das EFD sorgt für eine regelmässige Information des Bundespersonals.40
+3 Das EFD sorgt für eine regelmässige Information des Bundespersonals.41
 4 Form und Inhalt der Information richten sich nach den Bedürfnissen der Adressa-
 
 tinnen und Adressaten.
@@ -624,7 +627,7 @@ der vereinbarten Ziele bezüglich Leistung, Verhalten und Fähigkeiten.
 3bis Die Lohnentwicklung wird nur dann gewährt, wenn die angestellte Person wäh-
 
 rend der Beurteilungsperiode trotz längerer Abwesenheiten genügend lange anwesend war, damit ihre Leistung, ihr Verhalten und ihre Fähigkeiten beurteilt werden
-können.41
+können.42
 4 Das Mitarbeitergespräch und die Personalbeurteilung orientieren sich am personal-
 
 politischen Leitbild der Bundesverwaltung.
@@ -641,16 +644,16 @@ die Wahrnehmung und Urteilsbildung besondere Beachtung zu schenken.
 2 Die Mitarbeitenden erhalten Aufschluss über die Grundlagen, die für das Mitarbei-
 
 tergespräch, die Personalbeurteilung und die Entlöhnung massgebend sind.
-Art. 1742
+Art. 1743
 
 Beurteilungsstufen
 (Art. 4 Abs. 3 BPG)
 
 Die Leistungen und das Verhalten der Angestellten werden wie folgt beurteilt:
 
-40
 41
 42
+43
 
 a.
 
@@ -671,8 +674,8 @@ Fassung gemäss Ziff. I der V vom 15. Okt. 2014, in Kraft seit 1. Jan. 2015
 
 Bundesrat und Bundesverwaltung
 
-c.43 Beurteilungsstufe 2: genügend;
-d.44 Beurteilungsstufe 1: ungenügend.
+c.44 Beurteilungsstufe 2: genügend;
+d.45 Beurteilungsstufe 1: ungenügend.
 
 3. Abschnitt: Koordination und Berichterstattung
 Art. 18
@@ -690,16 +693,16 @@ Erlass Recht setzender Normen handelt.
 
 für personalpolitische Fragen ist das Eidgenössische Personalamt
 (EPA). Es nimmt folgende Aufgaben wahr:
-a.45 Es erarbeitet die Personal- und Vorsorgepolitik und befasst sich mit Führungsfragen.
+a.46 Es erarbeitet die Personal- und Vorsorgepolitik und befasst sich mit Führungsfragen.
 b.
 
 Es bereitet personalpolitische Vorlagen des Bundesrates vor.
 
-bbis.46 Es setzt die Entscheide des Bundesrats um, soweit deren Vollzug nicht explizit den Departementen zugewiesen wird.
-c.47 Es führt das Ausbildungszentrum der Bundesverwaltung als Dienstleister für
+bbis.47 Es setzt die Entscheide des Bundesrats um, soweit deren Vollzug nicht explizit den Departementen zugewiesen wird.
+c.48 Es führt das Ausbildungszentrum der Bundesverwaltung als Dienstleister für
 die bundesweite Aus- und Weiterbildung und sorgt für entsprechende Angebote, insbesondere in den Bereichen Personalwesen, Berufsbildung und
 Vermittlung von Führungs-, Selbst- und Sozialkompetenzen.
-d.48 Es bestimmt die Ausgestaltung der zentralen Personalinformationssysteme
+d.49 Es bestimmt die Ausgestaltung der zentralen Personalinformationssysteme
 der Bundesverwaltung und führt diese. Es kann departementsspezifische
 Personalinformationssysteme bewilligen.
 e.
@@ -711,9 +714,8 @@ f.
 Es koordiniert die Umsetzung von Massnahmen zur Chancengleichheit und
 zur Gleichstellung von Frau und Mann.
 
-g.49 …
-h.50 Es koordiniert die Umsetzung von Massnahmen zur Beschäftigung und Integration von Menschen mit Behinderungen.
-43
+g.50 …
+h.51 Es koordiniert die Umsetzung von Massnahmen zur Beschäftigung und Integration von Menschen mit Behinderungen.
 44
 45
 46
@@ -721,6 +723,7 @@ h.50 Es koordiniert die Umsetzung von Massnahmen zur Beschäftigung und Integrat
 48
 49
 50
+51
 
 10
 
@@ -747,12 +750,12 @@ j.
 Es stellt die Grundlagen für die Berichterstattung an den Bundesrat und an
 die Bundesversammlung bereit (Art. 21).
 
-k.51 Es berät und unterstützt die Departemente bei der Umsetzung der Personalund Vorsorgepolitik.
+k.52 Es berät und unterstützt die Departemente bei der Umsetzung der Personalund Vorsorgepolitik.
 l.
 
 Es führt einen Dienst für die Personal- und Sozialberatung.
 
-m.52 Es sorgt für die bundesweite interne Kommunikation und zentrale Information des Bundespersonals.
+m.53 Es sorgt für die bundesweite interne Kommunikation und zentrale Information des Bundespersonals.
 n.
 
 Es stellt den Kontakt zu den Sozialpartnern sicher.
@@ -762,7 +765,7 @@ o.
 Es ist zuständig für die zentrale öffentliche Ausschreibung offener Stellen
 und erarbeitet departementsübergreifende Strategien für die Gewinnung geeigneten Personals.
 
-p.53 Es stellt Systeme und Instrumente zur Umsetzung von Massnahmen in den
+p.54 Es stellt Systeme und Instrumente zur Umsetzung von Massnahmen in den
 Bereichen Arbeitssicherheit, Gesundheitsschutz und Gesundheitsförderung
 bereit.
 Art. 19
@@ -772,7 +775,7 @@ Departemente
 
 Die Departemente sind für die Umsetzung der Personalpolitik und für die Anwendung der vorgegebenen Instrumente und Systeme in ihren Bereichen verantwortlich.
 Sie haben insbesondere folgende Aufgaben:
-a.54 Sie konkretisieren, koordinieren und steuern die Personal- und Organisationsentwicklung einschliesslich der Kaderentwicklung.
+a.55 Sie konkretisieren, koordinieren und steuern die Personal- und Organisationsentwicklung einschliesslich der Kaderentwicklung.
 b.
 
 Sie koordinieren und steuern den Einsatz der personellen und finanziellen
@@ -787,7 +790,7 @@ d.
 Sie führen das Personalcontrolling in ihrem Bereich in Abstimmung mit dem
 strategischen Controlling des EPA.
 
-Art. 2055
+Art. 2056
 
 Human-Resources-Konferenz
 
@@ -799,11 +802,11 @@ zusammen und wird vom EPA geleitet.
 bundesrätlichen Personal- und Vorsorgepolitik und erfüllt insbesondere folgende
 Aufgaben:
 
-51
 52
 53
 54
 55
+56
 
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
@@ -825,7 +828,7 @@ b.
 
 Sie beurteilt die Entwicklung von Systemen und Instrumenten und prüft deren Einsatz.
 
-Art. 20a56
+Art. 20a57
 
 Vertrauensstelle für das Bundespersonal und Vertrauensstelle für
 das Personal des VBS
@@ -868,7 +871,7 @@ Berichterstattung
 bestimmungen in der Bundesverwaltung erreicht wurden, und stellt die Berichterstattung sicher.
 2 Die Berichterstattung äussert sich insbesondere über:
 
-56
+57
 
 12
 
@@ -898,7 +901,7 @@ Bundespersonalverordnung
 3 Das EFD informiert den Bundesrat jährlich über die Verteilung der Löhne nach
 
 den vier Beurteilungsstufen sowie über die Ausrichtung von Leistungsprämien und
-weiterer wichtiger Zulagen und zeigt die finanziellen Auswirkungen auf.57
+weiterer wichtiger Zulagen und zeigt die finanziellen Auswirkungen auf.58
 4 Um eine zeitgerechte und aussagekräftige Berichterstattung sicherzustellen, setzen
 
 die Departemente das Personalinformationssystem der Bundesverwaltung ein.
@@ -915,42 +918,42 @@ Stellenausschreibung
 
 1 Offene Stellen werden zumindest im elektronischen Stellenanzeiger des Bundes im
 
-Internet ausgeschrieben.58
+Internet ausgeschrieben.59
 2 Von der Pflicht zur öffentlichen Ausschreibung sind ausgenommen:
 
 a.
 
 bis zu einem Jahr befristete Stellen;
 
-b.59
+b.60
 
 Stellen, die in einer Verwaltungseinheit intern besetzt werden mit Ausnahme
 der Stellen nach Artikel 2 Absatz 1 Buchstaben a, b und e;
 
-bbis.60 Stellen nach Artikel 2 Absatz 1 Buchstabe d;
+bbis.61 Stellen nach Artikel 2 Absatz 1 Buchstabe d;
 c.
 
 Stellen für die interne Jobrotation;
 
-d.61
+d.62
 
 Stellen, die im Rahmen der beruflichen Wiedereingliederung von erkrankten
 und verunfallten Mitarbeitenden und der Integration von Menschen mit Behinderungen besetzt werden;
 
-e.62 Stellen, die von Angestellten besetzt werden, die von Umstrukturierungen
+e.63 Stellen, die von Angestellten besetzt werden, die von Umstrukturierungen
 oder Reorganisationen betroffen sind.
 3 Offene Stellen, die nicht von der Pflicht zur öffentlichen Ausschreibung ausge-
 
 nommen sind, werden spätestens eine Woche vor der Publikation im elektronischen
-Stellenanzeiger des Bundes den Regionalen Arbeitsvermittlungszentren gemeldet.63
+Stellenanzeiger des Bundes den Regionalen Arbeitsvermittlungszentren gemeldet.64
 
-57
 58
 59
 60
 61
 62
 63
+64
 
 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
@@ -985,7 +988,7 @@ durch das Eidgenössische Justiz- und Polizeidepartement (EJPD) für das in
 der internationalen Verbrechensbekämpfung sowie für das bei der Polizei
 und in der Strafverfolgung eingesetzte Personal;
 
-b.64 durch das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) für das in der Landesverteidigung und im Nachrichtendienst des Bundes eingesetzte Personal;
+b.65 durch das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) für das in der Landesverteidigung und im Nachrichtendienst des Bundes eingesetzte Personal;
 c.
 
 durch das EDA für das für die Vertretung der Schweiz im Ausland eingesetzte Personal;
@@ -999,8 +1002,8 @@ e.
 durch die Departemente für ihr Personal, das die Schweiz an internationalen
 Verhandlungen vertritt;
 
-f.65 …
-2 …66
+f.66 …
+2 …67
 3 Die zuständige Stelle nach Artikel 2 weist auf allfällige Zugangsbeschränkungen in
 
 der Stellenausschreibung (Art. 22) hin.
@@ -1012,18 +1015,18 @@ Anstellungsvoraussetzungen
 1 Die zuständige Stelle nach Artikel 2 kann, wenn es die Funktion erfordert, die
 
 Anstellung von bestimmten Kriterien wie Alter, Vorbildung oder Handlungsfähigkeit abhängig machen.
-2 …67
+2 …68
 3 Bei
 
 sicherheitsrelevanten Tätigkeiten können die Anstellung nach Vertragsabschluss und die Weiterbeschäftigung vom Bestehen einer medizinischen Eignungsprüfung abhängig gemacht werden. Das EFD erstellt in Zusammenarbeit mit den
 Departementen eine Liste der betroffenen Tätigkeiten und legt die Periodizität der
-Wiederholung der Eignungsprüfung fest.68
+Wiederholung der Eignungsprüfung fest.69
 
-64
 65
 66
 67
 68
+69
 
 14
 
@@ -1071,20 +1074,20 @@ e.
 
 den Beschäftigungsgrad;
 
-f.69 die Lohnklasse und den Lohn;
+f.70 die Lohnklasse und den Lohn;
 g.
 
 die Vorsorgeeinrichtung und den Vorsorgeplan.
 
 3 Der Arbeitgeber kann ohne Kündigung des Arbeitsvertrages unter Einhaltung der
 
-Fristen nach Artikel 30a Absätze 1–3 folgende Änderungen vornehmen:70
+Fristen nach Artikel 30a Absätze 1–3 folgende Änderungen vornehmen:71
 a.
 
 Änderungen der Funktion beziehungsweise des Arbeitsbereichs und des Arbeitsorts, wenn diese dienstlich erforderlich und zumutbar sind;
 
-b.71 Änderungen der organisatorischen Eingliederung im Zusammenhang mit einer Umstrukturierung oder einer Reorganisation.
-3bis Der Arbeitgeber kann ohne Änderung des Arbeitsvertrages folgende Massnahmen für längstens zwölf Monate anordnen:72
+b.72 Änderungen der organisatorischen Eingliederung im Zusammenhang mit einer Umstrukturierung oder einer Reorganisation.
+3bis Der Arbeitgeber kann ohne Änderung des Arbeitsvertrages folgende Massnahmen für längstens zwölf Monate anordnen:73
 
 a.
 
@@ -1092,12 +1095,12 @@ a.
 
 b.
 
-Änderungen der organisatorischen Eingliederung im Zusammenhang mit einer Umstrukturierung oder einer Reorganisation.73
+Änderungen der organisatorischen Eingliederung im Zusammenhang mit einer Umstrukturierung oder einer Reorganisation.74
 
 4 Dem einer Versetzungspflicht unterstehenden Personal kann jederzeit durch dienstliche Anweisung ein anderer Arbeitsbereich und ein anderer Arbeitsort zugewiesen
 werden.
 
-Art. 25a74
+Art. 25a75
 
 Arbeitsvertrag für Hochschulpraktikanten und -praktikantinnen:
 allgemeine Bestimmungen
@@ -1107,12 +1110,12 @@ allgemeine Bestimmungen
 
 Vertrag für ein Praktikum von höchstens folgender Dauer angestellt werden:
 
-69
 70
 71
 72
 73
 74
+75
 
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
@@ -1148,7 +1151,7 @@ wird ein Zwölftel des Jahreslohns ausbezahlt.
 4 Die
 
 Hochschulpraktikanten und -praktikantinnen erhalten weder einen Ortszuschlag (Art. 43) noch einen Teuerungsausgleich (Art. 44).
-Art. 25b75
+Art. 25b76
 
 Arbeitsvertrag für Hochschulpraktikanten und -praktikantinnen:
 besondere Bestimmungen
@@ -1175,7 +1178,7 @@ Monaten und mit einem Beschäftigungsgrad von mindestens 60 Prozent angestellt.
 
 5 Für den Lohn und die Zulagen zum Lohn gilt Artikel 25a Absätze 3 und 4.
 
-Art. 2676
+Art. 2677
 
 Vertragliche Anstellungsbedingungen
 (Art. 10 Abs. 3 Bst. f BPG)
@@ -1185,8 +1188,8 @@ Vertragliche Anstellungsbedingungen
 Arbeitsvertrag mit den Staatssekretären und Staatssekretärinnen, mit den
 Amtsdirektoren und Amtsdirektorinnen und mit den Vizekanzlern und den Vizekanzlerinnen hält den Wegfall der gedeihlichen Zusammenarbeit mit dem Departementsvorsteher oder der Departementsvorsteherin beziehungsweise mit dem Bun-
 
-75
 76
+77
 
 16
 
@@ -1232,7 +1235,7 @@ Angestellten nur mit Zustimmung des Bundesrates vereinbart werden.
 7 Der Arbeitgeber kann das der Versetzungspflicht unterstehende Personal des EDA
 
 von den Anstellungsbedingungen nach den Absätzen 1, 3 und 4 ausnehmen.
-Art. 2777
+Art. 2778
 
 Probezeit
 (Art. 8 Abs. 2 BPG)
@@ -1242,28 +1245,31 @@ Probezeit
 
 sechs Monate festgesetzt werden:
 
-77
+78
+79
 
 a.
 
 das militärische Personal;
 
-b.
+b.79
 
-Aspiranten und Aspirantinnen des Grenzwachtkorps und des zivilen Zolls
-sowie Mitarbeiter und Mitarbeiterinnen der Edelmetallkontrolle;
-
-c.
-
-Steuerinspektoren und Steuerinspektorinnen der Eidgenössischen Steuerverwaltung;
+Aspiranten und Aspirantinnen des Grenzwachtkorps und des Zolls sowie
+Mitarbeiter und Mitarbeiterinnen der Edelmetallkontrolle;
 
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 
 17
 
 172.220.111.3
 
 Bundesrat und Bundesverwaltung
+
+c.
+
+Steuerinspektoren und Steuerinspektorinnen der Eidgenössischen Steuerverwaltung;
 
 d.
 
@@ -1274,12 +1280,12 @@ e.
 Mitarbeiter und Mitarbeiterinnen des Nachrichtendiensts des Bundes, die
 regelmässig Zugang zu sensitiven Informationen haben;
 
-f.78 Revisionsexperten und Revisionsexpertinnen sowie Evaluationsexperten und
+f.80 Revisionsexperten und Revisionsexpertinnen sowie Evaluationsexperten und
 Evaluationsexpertinnen der Eidgenössischen Finanzkontrolle.
 3 Die Vertragsparteien können im gegenseitigen Einvernehmen auf die Probezeit
 
 verzichten oder eine kürzere Probezeit vereinbaren.
-Art. 2879
+Art. 2881
 
 Befristete Arbeitsverhältnisse
 (Art. 9 BPG)
@@ -1289,38 +1295,35 @@ nach Artikel 10 BPG oder der Pflicht zur Stellenausschreibung abgeschlossen werd
 Art. 29
 
 Interne Übertritte
-(Art. 10 BPG)80
+(Art. 10 BPG)82
 
 1 Angestellte, die aus eigener Veranlassung in eine andere Verwaltungseinheit nach
 
 Artikel 1 Absatz 1 übertreten, müssen den bisherigen Arbeitsvertrag kündigen. Die
-Beteiligten vereinbaren den Termin des Übertritts. Bei Uneinigkeit gelten die Kündigungsfristen nach Artikel 30a.81
+Beteiligten vereinbaren den Termin des Übertritts. Bei Uneinigkeit gelten die Kündigungsfristen nach Artikel 30a.83
 2 Folgt auf den bisherigen Arbeitsvertrag unterbruchslos ein neuer Arbeitsvertrag, so
 
-finden die Schutzbestimmungen nach Artikel 336c OR82 auch während der Dauer
+finden die Schutzbestimmungen nach Artikel 336c OR84 auch während der Dauer
 der vereinbarten Probezeit Anwendung.
 3 Für die Dauer eines internen, befristeten Übertrittes in eine andere Verwaltungs-
 
 einheit nach Artikel 1 muss der Arbeitsvertrag nicht gekündigt werden. Die Beteiligten vereinbaren gemeinsam die Bedingungen.
 4 Für die Berechnung der Kündigungsfristen zählen alle in den Verwaltungseinhei-
 
-ten nach Artikel 1 Absatz 1 ohne Unterbruch geleisteten Arbeitsverhältnisse.83
+ten nach Artikel 1 Absatz 1 ohne Unterbruch geleisteten Arbeitsverhältnisse.85
 Art. 30
 
 Änderung des Arbeitsvertrages
 (Art. 8 Abs. 1 und 13 BPG)
 
 1 Jede Vertragsänderung bedarf der schriftlichen Form.
-2 Kommt über eine Vertragsänderung keine Einigung zustande, so muss der Vertrag,
 
-mit Ausnahme der Fälle nach Artikel 25 Absätze 3, 3bis und 4, nach den Bestimmungen von Artikel 10 BPG gekündigt werden.84
-78
-79
 80
 81
 82
 83
 84
+85
 
 18
 
@@ -1331,13 +1334,15 @@ Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 20
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 SR 220
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 
 Bundespersonalverordnung
 
-Art. 30a85
-
 172.220.111.3
+
+2 Kommt über eine Vertragsänderung keine Einigung zustande, so muss der Vertrag,
+
+mit Ausnahme der Fälle nach Artikel 25 Absätze 3, 3bis und 4, nach den Bestimmungen von Artikel 10 BPG gekündigt werden.86
+Art. 30a87
 
 Kündigungsfristen
 (Art. 12 Abs. 2 BPG)
@@ -1383,41 +1388,38 @@ Auflösung des Arbeitsverhältnisses aus eigenem Verschulden
 
 1 Die Auflösung des Arbeitsverhältnisses gilt als verschuldet, wenn:
 
-a.86 es durch den Arbeitgeber aus einem Grund nach Artikel 10 Absatz 3 Buchstaben a–d oder Absatz 4 BPG oder aus einem anderen sachlichen Grund, an
+a.88 es durch den Arbeitgeber aus einem Grund nach Artikel 10 Absatz 3 Buchstaben a–d oder Absatz 4 BPG oder aus einem anderen sachlichen Grund, an
 dem die angestellte Person das Verschulden trägt, aufgelöst wird;
 b.
 
 die angestellte Person zumutbare andere Arbeit bei einem Arbeitgeber nach
 Artikel 3 BPG ablehnt;
 
-c.
+c.89 der Versetzungspflicht unterstehende Angestellte des EDA auf das schweizerische Bürgerrecht freiwillig verzichten;
 
-der Versetzungspflicht unterstehende unbefristet Angestellte des EDA auf
-das schweizerische Bürgerrecht freiwillig verzichten oder eine weitere
-Staatsangehörigkeit verschwiegen oder durch eigene Bemühungen erworben
-haben (Art. 24 Abs. 2);
-
-d.
-
-einer Versetzungspflicht unterstehende Angestellte sich weigern, einer Versetzung Folge zu leisten.
-
-2 …87
-
-85
 86
 87
+88
+89
 
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017
-(AS 2016 4507).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 
 19
 
 172.220.111.3
-Art. 31a88
+d.
 
 Bundesrat und Bundesverwaltung
+
+einer Versetzungspflicht unterstehende Angestellte sich weigern, einer Versetzung Folge zu leisten.
+
+2 …90
+
+Art. 31a91
 
 Auflösung des Arbeitsverhältnisses bei Arbeitsverhinderung wegen
 Krankheit oder Unfall
@@ -1425,14 +1427,14 @@ Krankheit oder Unfall
 
 1 Bei Arbeitsverhinderung wegen Krankheit oder Unfall kann der Arbeitgeber das
 
-Arbeitsverhältnis nach Ablauf der Probezeit frühestens auf das Ende einer mindestens zwei Jahre dauernden Arbeitsverhinderung ordentlich auflösen.89
+Arbeitsverhältnis nach Ablauf der Probezeit frühestens auf das Ende einer mindestens zwei Jahre dauernden Arbeitsverhinderung ordentlich auflösen.92
 2 Bestand schon vor Beginn der Arbeitsverhinderung wegen Krankheit oder Unfall
 
 ein Kündigungsgrund nach Artikel 10 Absatz 3 BPG, so kann der Arbeitgeber nach
-Ablauf der Sperrfristen gemäss Artikel 336c Absatz 1 Buchstabe b OR90 das Arbeitsverhältnis vor Ende der Frist nach Absatz 1 auflösen, sofern der Kündigungsgrund der angestellten Person vor der Arbeitsverhinderung bekanntgegeben wurde.
+Ablauf der Sperrfristen gemäss Artikel 336c Absatz 1 Buchstabe b OR93 das Arbeitsverhältnis vor Ende der Frist nach Absatz 1 auflösen, sofern der Kündigungsgrund der angestellten Person vor der Arbeitsverhinderung bekanntgegeben wurde.
 Davon ausgenommen ist eine auf Artikel 10 Absatz 3 Buchstabe c BPG gestützte
 Kündigung, sofern die mangelnde Eignung oder Tauglichkeit gesundheitlich bedingt
-ist.91
+ist.94
 3 Bei Arbeitsverhinderung infolge einer neuen Krankheit oder eines neuen Unfalls
 
 oder infolge erneuten Auftretens einer Krankheit oder von Unfallfolgen beginnt die
@@ -1441,7 +1443,7 @@ mindestens zwölf Monaten ununterbrochen entsprechend ihrem Beschäftigungsgrad
 arbeitsfähig war. Kurze Abwesenheiten werden nicht berücksichtigt. Bei einem
 Übertritt in eine andere Verwaltungseinheit nach Artikel 1 Absatz 1 im Rahmen
 einer Eingliederungsmassnahme nach Artikel 11a beginnt die Frist nicht neu zu
-laufen.92 93
+laufen.95 96
 4 Verweigert die angestellte Person ihre Mitwirkung an den Eingliederungsmass-
 
 nahmen nach Artikel 11a oder befolgt sie die ärztlichen Anordnungen gemäss Artikel 56 Absatz 4 nicht, so kann der Arbeitgeber das Arbeitsverhältnis vor Ende der
@@ -1449,18 +1451,18 @@ Frist nach Absatz 1 kündigen, sofern ein Kündigungsgrund nach Artikel 10 Absä
 5 Der Arbeitgeber kann das Arbeitsverhältnis von angestellten Personen, bei denen
 
 durch die Invalidenversicherung eine dauernde Teilarbeitsunfähigkeit festgestellt
-wurde, vor Ablauf der Frist nach Absatz 1 wegen mangelnder Tauglichkeit kündigen, sofern ihnen eine zumutbare Arbeit angeboten wird. Die Kündigung kann
-frühestens auf den Zeitpunkt des Beginns der Auszahlung der Invalidenrente erfolgen.
-
-88
-89
-90
+wurde, vor Ablauf der Frist nach Absatz 1 wegen mangelnder Tauglichkeit kündi90
 91
 92
 93
+94
+95
+96
 
 20
 
+Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017
+(AS 2016 4507).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
@@ -1476,23 +1478,25 @@ Bundespersonalverordnung
 
 172.220.111.3
 
-Art. 3294
-Art. 33 und 3495
-Art. 34a96
-Art. 3597
+gen, sofern ihnen eine zumutbare Arbeit angeboten wird. Die Kündigung kann
+frühestens auf den Zeitpunkt des Beginns der Auszahlung der Invalidenrente erfolgen.
+Art. 3297
+Art. 33 und 3498
+Art. 34a99
+Art. 35100
 
 Altersgrenze
 (Art. 10 Abs. 2 BPG)
 
 Die zuständige Stelle nach Artikel 2 kann nach Beendigung des Arbeitsverhältnisses
 infolge Erreichens der Altersgrenze nach Artikel 21 des Bundesgesetzes vom
-20. Dezember 194698 über die Alters- und Hinterlassenenversicherung (AHVG) im
+20. Dezember 1946101 über die Alters- und Hinterlassenenversicherung (AHVG) im
 Einvernehmen mit der betroffenen Person ein neues Arbeitsverhältnis bis längstens
 zum 70. Altersjahr begründen. Artikel 52a BPV ist nicht anwendbar.
 
 4. Kapitel: Leistungen des Arbeitgebers
 1. Abschnitt: Lohn
-Art. 3699
+Art. 36102
 
 Lohnklassen
 (Art. 15 BPG)
@@ -1507,42 +1511,29 @@ Höchstbetrag in Franken
 36
 35
 34
-33
-32
-31
-30
 
 370 568
 308 552
 289 645
 270 922
 252 402
-234 053
-215 920
-206 892
-197 876
-
-94
-95
-
-96
 
 97
-98
-99
 
 Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1515).
+98
 Aufgehoben durch Art. 7 der V vom 20. Febr. 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien, mit Wirkung seit 1. Juli 2013 (AS 2013 771).
 Siehe jedoch die UeB in Art. 8 dieser V.
+99
 Eingefügt durch Ziff. II 3 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
 infolge des Primatwechsels bei PUBLICA (AS 2008 2181). Aufgehoben durch Art. 7 der
 V vom 20. Febr. 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien, mit Wirkung seit 1. Juli 2013 (AS 2013 771). Siehe jedoch die UeB in Art. 8
 dieser V.
-Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+100 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
-SR 831.10
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+101 SR 831.10
+102 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 
 21
 
@@ -1554,6 +1545,10 @@ Lohnklasse
 
 Höchstbetrag in Franken
 
+33
+32
+31
+30
 29
 28
 27
@@ -1584,6 +1579,10 @@ Höchstbetrag in Franken
 2
 1
 
+234 053
+215 920
+206 892
+197 876
 184 415
 175 683
 168 040
@@ -1639,11 +1638,11 @@ Lohn bei Teilzeitbeschäftigung
 
 1 Bei teilzeitbeschäftigten Angestellten entsprechen der Lohn, der Ortszuschlag und
 
-die Zulagen dem Beschäftigungsgrad. Artikel 51a bleibt vorbehalten.100
+die Zulagen dem Beschäftigungsgrad. Artikel 51a bleibt vorbehalten.103
 2 Bei unregelmässigem Einsatz können mit den Angestellten Tages-, Durchschnitts-
 
 oder Stundenlöhne vereinbart werden.
-Art. 38a101
+Art. 38a104
 
 Lohn bei verminderter Leistungsfähigkeit
 (Art. 15 BPG)
@@ -1664,7 +1663,7 @@ bei gleichbleibendem Beschäftigungsgrad ein tieferer Lohn und Ortszuschlag ausg
 
 stellte Person die für die Erfüllung der Aufgaben erforderliche Leistungsfähigkeit
 wieder erreicht hat, ist die Vertragsänderung rückgängig zu machen.
-Art. 39102
+Art. 39105
 
 Lohnentwicklung
 (Art. 15 BPG)
@@ -1672,35 +1671,34 @@ Lohnentwicklung
 1 Berechnungsgrundlage für die Lohnentwicklung aufgrund der Personalbeurteilung
 
 und der Erfahrung ist der Höchstbetrag der Lohnklasse nach Arbeitsvertrag einschliesslich einer allfälligen Höhereinreihung nach Artikel 52 Absatz 6.
-2 Bei Leistungen der Beurteilungsstufe 4 wird der Lohn jährlich um 2,5‒3 Prozent
+2 Bei Leistungen der Beurteilungsstufe 4 wird der Lohn jährlich um 3‒4 Prozent
 
-erhöht, bis der Höchstbetrag der Lohnklasse erreicht ist.103
-3 Bei Leistungen der Beurteilungsstufe 3 wird der Lohn jährlich um 1‒2 Prozent
-
-erhöht, bis der Höchstbetrag der Lohnklasse erreicht ist.104
+erhöht, bis der Höchstbetrag der Lohnklasse erreicht ist.106
+3 Bei Leistungen der Beurteilungsstufe 3 wird der Lohn jährlich um 1,5‒2,5 Prozent
+erhöht, bis der Höchstbetrag der Lohnklasse erreicht ist.107
 4 Bei
 
 Leistungen der Beurteilungsstufe 2 kann der Lohn jährlich um höchstens
-0,5 Prozent erhöht werden, bis der Höchstbetrag der Lohnklasse erreicht ist.105
+1 Prozent erhöht werden, bis der Höchstbetrag der Lohnklasse erreicht ist.108
 
-100
-101
-102
 103
 104
 105
+106
+107
+108
 
 Fassung gemäss Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 145).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 3155).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 3155).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 3155).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 
 23
 
@@ -1711,13 +1709,13 @@ Bundesrat und Bundesverwaltung
 5 Bei
 
 Leistungen der Beurteilungsstufe 1 kann der Lohn jährlich um höchstens
-2 Prozent des Höchstbetrags der Lohnklasse gesenkt werden.106
+4 Prozent des Höchstbetrags der Lohnklasse gesenkt werden.109
 
 6 Die Bundesämter und die ihnen gleichzustellenden Verwaltungseinheiten setzen
 
 auf Antrag der direkten Vorgesetzten der Angestellten den Lohn fest. Die Departemente, die Bundesämter und die ihnen gleichzustellenden Verwaltungseinheiten
 können Vorgaben machen.
-Art. 40107
+Art. 40110
 
 Ausserordentliche Lohnanpassungen
 (Art. 15 BPG)
@@ -1732,7 +1730,7 @@ Auszahlung
 (Art. 15 BPG)
 
 Der Lohn wird in 13 Teilen ausbezahlt.
-Art. 42108
+Art. 42111
 
 Besondere Massnahmen und Verantwortlichkeiten
 (Art. 15 BPG)
@@ -1757,13 +1755,13 @@ Ortszuschlag
 1 Zum Lohn wird ein Ortszuschlag ausgerichtet, der abgestuft ist nach den Lebens-
 
 kosten, den Steuern sowie der Grösse und Lage des Arbeitsortes.
-106
+109
 
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2243).
-107 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+110 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
-108 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+111 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
 
 24
@@ -1812,14 +1810,14 @@ g.
 
 die Arbeitsmarktzulage;
 
-h.109 die Familienzulage und die ergänzenden Leistungen;
-i.110 die Zulage für Verwandtschaftsunterstützung.
+h.112 die Familienzulage und die ergänzenden Leistungen;
+i.113 die Zulage für Verwandtschaftsunterstützung.
 3 Die Höchstbeträge des Lohnes (Art. 36) und des Ortszuschlages (Art. 43) erhöhen
 
 sich jeweils um den Teuerungsausgleich.
-4 …111
+4 …114
 
-Art. 44a112
+Art. 44a115
 
 Reallohnerhöhung
 (Art. 15 BPG)
@@ -1840,15 +1838,15 @@ Verwaltungseinheit nach Artikel 1 Absatz 1 gekündigt haben.
 
 tung der bisherige Lohn nominal garantiert ist (Art. 52a).
 
-109
+112
 
 Fassung gemäss Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 145).
-110 Eingefügt durch Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
+113 Eingefügt durch Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 145).
-111 Aufgehoben durch Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+114 Aufgehoben durch Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, mit Wirkung seit 1. Febr. 2009 (AS 2008 5643).
-112 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+115 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 
 25
 
@@ -1878,7 +1876,7 @@ b.
 
 Pikettdienst;
 
-c.113 Einsätze im Rahmen von festen Dienstplänen.
+c.116 Einsätze im Rahmen von festen Dienstplänen.
 2 Das EFD regelt die Anrechnungsweise und die Höhe der Vergütung.
 
 Art. 46
@@ -1893,9 +1891,9 @@ Funktionszulagen ausgerichtet werden.
 2 Die
 
 Funktionszulagen entsprechen höchstens dem Unterschied zwischen dem
-Höchstbetrag der Lohnklasse nach Arbeitsvertrag und dem Höchstbetrag der Lohnklasse der höher eingereihten Funktion.114
+Höchstbetrag der Lohnklasse nach Arbeitsvertrag und dem Höchstbetrag der Lohnklasse der höher eingereihten Funktion.117
 
-Art. 47115
+Art. 47118
 Art. 48
 
 Sonderzulagen
@@ -1909,20 +1907,20 @@ derer Verhältnisse können Sonderzulagen ausgerichtet werden.
 ten, die zu berücksichtigenden Risiken und Verhältnisse, die Anrechnungsweise und
 die Höhe der Zulagen.
 
-113
+116
 
 Eingefügt durch Ziff. I der V vom 27. Nov. 2009 (AS 2009 6417). Fassung gemäss Ziff. I
 der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2243).
-114 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+117 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
-115 Aufgehoben durch Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+118 Aufgehoben durch Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, mit Wirkung seit 1. Febr. 2009 (AS 2008 5643).
 
 26
 
 Bundespersonalverordnung
 
-Art. 49116
+Art. 49119
 
 172.220.111.3
 
@@ -1935,7 +1933,7 @@ prämien abgegolten werden.
 2 Angestellten mit Leistungen der Beurteilungsstufen 1 und 2 dürfen keine Leis-
 
 tungsprämien ausgerichtet werden.
-Art. 49a117
+Art. 49a120
 
 Spontanprämien
 (Art. 15 BPG)
@@ -1947,15 +1945,21 @@ werden.
 2 Angestellten mit Leistungen der Beurteilungsstufe 1 dürfen keine Spontanprämien
 
 ausgerichtet werden.
-Art. 49b118
+Art. 49b121
 
 Höhe der Prämien und Festlegung
 (Art. 15 BPG)
 
-1 Die
+1 Die Leistungs- und die Spontanprämien dürfen zusammen pro Kalenderjahr den
 
-Leistungs- und die Spontanprämien dürfen zusammen pro Kalenderjahr
-10 Prozent des Höchstbetrags der Lohnklasse nach Arbeitsvertrag nicht überschreiten.119
+folgenden Betrag nicht überschreiten:
+a.
+
+10 Prozent des Höchstbetrags der Lohnklasse nach Arbeitsvertrag für Angestellte, deren Lohn das Maximum der Lohnklasse erreicht hat;
+
+b.
+
+5 Prozent des Höchstbetrags der Lohnklasse nach Arbeitsvertrag für Angestellte, deren Lohn das Maximum der Lohnklasse noch nicht erreicht hat.122
 
 2 Die Bundesämter und die ihnen gleichzustellenden Verwaltungseinheiten setzen
 
@@ -1969,17 +1973,13 @@ Arbeitsmarktzulage
 1 Zur Gewinnung und Erhaltung ausgewiesenen Personals kann die zuständige Stelle
 
 nach Artikel 2 eine Arbeitsmarktzulage von bis zu 20 Prozent des Höchstbetrages
-der Lohnklasse nach Arbeitsvertrag gewähren.120
-2 Für die Gewährung der Zulage ist die Zustimmung des EFD erforderlich. Der
+der Lohnklasse nach Arbeitsvertrag gewähren. Die Arbeitsmarktzulage wird während längstens fünf Jahren gewährt.123
 
-Bundesrat entscheidet über die Gewährung der Zulage an Angestellte nach Artikel 2
-Absatz 1.
-
-116
-117
-118
 119
 120
+121
+122
+123
 
 Fassung gemäss Ziff. I der V vom 15. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3403).
@@ -1987,25 +1987,30 @@ Eingefügt durch Ziff. I der V vom 15. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3403).
 Eingefügt durch Ziff. I der V vom 15. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3403).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 3155).
-Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
-des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 
 27
 
 172.220.111.3
-Art. 51121
 
 Bundesrat und Bundesverwaltung
+
+2 Für die Gewährung der Zulage ist die Zustimmung des EFD erforderlich. Der
+
+Bundesrat entscheidet über die Gewährung der Zulage an Angestellte nach Artikel 2
+Absatz 1.
+Art. 51124
 
 Anspruch auf Familienzulage
 
 Die Familienzulage wird bis zum vollendeten 18. Altersjahr des Kindes ausgerichtet.
 Für in Ausbildung stehende Kinder und für erwerbsunfähige Kinder (Art. 7 des BG
-vom 6. Okt. 2000122 über den Allgemeinen Teil des Sozialversicherungsrechts) wird
+vom 6. Okt. 2000125 über den Allgemeinen Teil des Sozialversicherungsrechts) wird
 sie längstens bis zum vollendeten 25. Altersjahr ausgerichtet.
-Art. 51a123
+Art. 51a126
 
 Ergänzende Leistungen zur Familienzulage
 
@@ -2031,27 +2036,24 @@ massgebenden Betrag nach Absatz 1 und der Familienzulage. Dabei werden zur
 Familienzulage hinzugerechnet:
 a.
 
-von anderen Personen geltend gemachte Familienzulagen nach dem Familienzulagengesetz vom 24. März 2006124;
+von anderen Personen geltend gemachte Familienzulagen nach dem Familienzulagengesetz vom 24. März 2006127;
 
-b.125 von der angestellten Person bei anderen Arbeitgebern geltend gemachte Familien-, Kinder- oder Betreuungszulagen.
+b.128 von der angestellten Person bei anderen Arbeitgebern geltend gemachte Familien-, Kinder- oder Betreuungszulagen.
 2bis Ist die angestellte Person für mehrere Kinder in verschiedenen Haushalten oder
 Familien anspruchsberechtigt, so werden die ergänzenden Leistungen nach Absatz 1
-Buchstabe a für jedes erste zulagenberechtigte Kind je Haushalt oder Familie ausgerichtet.126
+Buchstabe a für jedes erste zulagenberechtigte Kind je Haushalt oder Familie ausgerichtet.129
 3 Angestellte Personen mit einem Beschäftigungsgrad von weniger als 50 Prozent
 
 erhalten die ergänzenden Leistungen nur bei Vorliegen eines Härtefalls. Haben
 mehrere angestellte Personen für das gleiche Kind Anspruch auf Familienzulagen,
 so werden ihnen die ergänzenden Leistungen ausbezahlt, wenn der Beschäftigungsgrad insgesamt mindestens 50 Prozent beträgt.
-4 Bei Versetzungen und Einsätzen im Ausland können den Angestellten ergänzende
 
-Leistungen zur Familienzulage ausgerichtet werden, selbst wenn ein Anspruch auf
-
-121
-122
-123
 124
 125
 126
+127
+128
+129
 
 28
 
@@ -2069,13 +2071,16 @@ Bundespersonalverordnung
 
 172.220.111.3
 
+4 Bei Versetzungen und Einsätzen im Ausland können den Angestellten ergänzende
+
+Leistungen zur Familienzulage ausgerichtet werden, selbst wenn ein Anspruch auf
 eine Familienzulage im Ausland im Sinne von Artikel 7 Absatz 1 Buchstabe a der
-Familienzulagenverordnung vom 31. Oktober 2007127 besteht.128
+Familienzulagenverordnung vom 31. Oktober 2007130 besteht.131
 5 Ergänzende Leistungen nach Absatz 4 werden auch für Stief- und Pflegekinder mit
 
 Wohnsitz im Ausland ausgerichtet, sofern die Voraussetzungen nach den Artikeln 4
-und 5 der Familienzulagenverordnung vom 31. Oktober 2007129 erfüllt sind.130
-Art. 51b131
+und 5 der Familienzulagenverordnung vom 31. Oktober 2007132 erfüllt sind.133
+Art. 51b134
 
 Zulage für Verwandtschaftsunterstützung
 
@@ -2112,21 +2117,19 @@ reiht werden, und regelt deren Zuweisung zu den Lohnklassen.
 Departemente regeln im Einvernehmen mit dem EFD die Einreihung der
 Funktionen, die allein in ihrem Zuständigkeitsbereich liegen.
 
-6 Die zuständige Stelle nach Artikel 2 kann bis 5 Prozent der Stellen der Klassen 1–
+6 Die zuständige Stelle nach Artikel 2 kann bis 2 Prozent der Stellen der Klassen 1–
 
 31 in Bezug auf die ordentliche Bewertung eine Klasse höher einreihen; Voraussetzung dafür ist eine durch die angestellte Person begründete Funktionserweiterung.
-Unter der gleichen Voraussetzung können in jedem Departement bis 5 Prozent der
-Stellen der Klassen 32 und höher, mit Ausnahme der Stellen nach Artikel 2 Absät-
-
-127
-128
+Unter der gleichen Voraussetzung können in jedem Departement bis 2 Prozent der
+130
+131
 
 SR 836.21
 Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. Jan. 2009
 (AS 2009 1137).
-129 SR 836.21
-130 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-131 Eingefügt durch Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
+132 SR 836.21
+133 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+134 Eingefügt durch Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 145).
 
 29
@@ -2135,17 +2138,17 @@ in Kraft seit 1. Jan. 2009 (AS 2008 145).
 
 Bundesrat und Bundesverwaltung
 
-ze 1 und 1bis, in Bezug auf die ordentliche Bewertung eine Klasse höher eingereiht
-werden.132
-7 …133
+Stellen der Klassen 32 und höher, mit Ausnahme der Stellen nach Artikel 2 Absätze 1 und 1bis, in Bezug auf die ordentliche Bewertung eine Klasse höher eingereiht
+werden.135
+7 …136
 7bis Sind die Voraussetzungen für die Höherbewertung gemäss Absatz 6 nicht mehr
 gegeben, so werden die Lohnklasse und der Lohn im Arbeitsvertrag angepasst.
-Artikel 52a ist nicht anwendbar.134
+Artikel 52a ist nicht anwendbar.137
 8 Für Personal, das sich in Ausbildung befindet oder aufgrund besonderer Verhält-
 
 nisse angestellt wird, kann das EFD einen Maximallohn festlegen, der niedriger ist
-als der Höchstbetrag der Lohnklasse 1.135
-Art. 52a136
+als der Höchstbetrag der Lohnklasse 1.138
+Art. 52a139
 
 Tieferbewertung einer Funktion
 
@@ -2154,38 +2157,35 @@ Tieferbewertung einer Funktion
 tiefer bewertet oder eine tiefer bewertete Funktion zugewiesen werden, so wird die
 Lohnklasse im Arbeitsvertrag angepasst. Übersteigt der Lohn den Höchstbetrag der
 neuen Lohnklasse, so bleibt er während zwei Jahren unverändert. Er wird während
-dieser Frist vom Teuerungsausgleich und von einer Lohnentwicklung nach Artikel 39 ausgenommen, bis er den Betrag nicht mehr übersteigt, der aufgrund der
-Funktionsbewertung gerechtfertigt ist. Nach spätestens zwei Jahren wird der Lohn
-an die neue Lohnklasse angepasst.137
+dieser Frist vom Teuerungsausgleich und von einer Lohnerhöhung nach Artikel 39
+ausgenommen, bis er den Betrag nicht mehr übersteigt, der aufgrund der Funktionsbewertung gerechtfertigt ist.140 Nach spätestens zwei Jahren wird der Lohn an die
+neue Lohnklasse angepasst.141
 1bis Bei Angestellten nach Artikel 26 Absatz 5 beträgt die Frist für die Anpassung
-des Lohnes an die neue Lohnklasse maximal vier Jahre.138
+des Lohnes an die neue Lohnklasse maximal vier Jahre.142
 2 Muss aus Gründen, die nicht bei der angestellten Person liegen, die Funktion einer
 
 Person, die das 55. Altersjahr zurückgelegt hat, tiefer bewertet oder eine tiefer
 bewertete Funktion zugewiesen werden, so wird die Lohnklasse im Arbeitsvertrag
 angepasst. Der Lohn bleibt unverändert und wird vom Teuerungsausgleich und von
-einer Lohnentwicklung nach Artikel 39 ausgenommen, bis er den Betrag nicht mehr
-übersteigt, der aufgrund der Funktionsbewertung gerechtfertigt ist. Angestellte nach
-Artikel 26 Absatz 5 sind von dieser Bestimmung ausgenommen.139
-3 Der Bundesrat kann den Lohn einer angestellten Person, die vor der Neubewertung
+einer Lohnerhöhung nach Artikel 39 ausgenommen, bis er den Betrag nicht mehr
+übersteigt, der aufgrund der Funktionsbewertung gerechtfertigt ist.143 Angestellte
+nach Artikel 26 Absatz 5 sind von dieser Bestimmung ausgenommen.144
 
-ihrer Funktion das 55. Altersjahr zurückgelegt hat und in der Lohnklasse 32 oder
-höher eingereiht war, nach zwei Jahren anpassen, sofern der Höchstbetrag der neuen
-Lohnklasse mehr als 10 Prozent unter demjenigen der bisherigen Lohnklasse liegt.
-
-132
-133
-134
 135
 136
 137
 138
 139
+140
+141
+142
+143
+144
 
 30
 
-Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4567).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 Aufgehoben durch Ziff. I der V vom 22. Dez. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2005 3).
 Eingefügt durch Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
@@ -2193,15 +2193,24 @@ des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
 Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 3).
+Fassung des dritten Satzes gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6737).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6737).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 
 Bundespersonalverordnung
 
-Art. 52b140
-
 172.220.111.3
+
+3 Der Bundesrat kann den Lohn einer angestellten Person, die vor der Neubewertung
+
+ihrer Funktion das 55. Altersjahr zurückgelegt hat und in der Lohnklasse 32 oder
+höher eingereiht war, nach zwei Jahren anpassen, sofern der Höchstbetrag der neuen
+Lohnklasse mehr als 10 Prozent unter demjenigen der bisherigen Lohnklasse liegt.
+Art. 52b145
 
 Stellvertretung
 
@@ -2218,7 +2227,7 @@ bei Abwesenheit ihrer Vorgesetzten keine Personalführungsaufgaben innehaben.
 
 2 Bei Wegfall der Stellvertretung richtet sich die Lohngarantie nach Artikel 52a.
 
-Art. 53141
+Art. 53146
 
 Bewertungsstellen
 (Art. 15 BPG)
@@ -2237,10 +2246,10 @@ die Departemente für die Funktionen der Klassen 1 bis 31.
 2 Die Departemente können einen Teil der Bewertungskompetenzen an die ihnen
 
 direkt unterstellten Gruppen und Bundesämter delegieren.
-Art. 54–55142
+Art. 54–55147
 
 4. Abschnitt: Sozialleistungen
-Art. 56143
+Art. 56148
 
 Lohnanspruch bei Krankheit und Unfall
 (Art. 29 BPG)
@@ -2253,22 +2262,15 @@ vollen Lohn nach den Artikeln 15 und 16 BPG während zwölf Monaten.
 Ablauf dieser Frist bezahlt der Arbeitgeber während zwölf Monaten 90
 Prozent des Lohnes.
 
-3 Die Lohnfortzahlung nach Absatz 2 kann in begründeten Ausnahmefällen bis zum
-
-Abschluss der medizinischen Abklärungen oder bis zur Ausrichtung einer Rente,
-längstens aber um weitere zwölf Monate weitergeführt werden.
-4 Voraussetzung für die Leistungen nach den Absätzen 1–3 ist, dass ein Arztzeugnis
-
-vorliegt und die ärztlichen Anordnungen befolgt werden. Die zuständige Stelle nach
-140
-141
+145
+146
 
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 24. Jan. 2007, in Kraft seit 1. Jan. 2007
 (AS 2007 271 869).
-142 Aufgehoben durch Ziff. I der V vom 24. Jan. 2007, mit Wirkung seit 1. Jan. 2007
+147 Aufgehoben durch Ziff. I der V vom 24. Jan. 2007, mit Wirkung seit 1. Jan. 2007
 (AS 2007 271 869).
-143 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+148 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
 
 31
@@ -2277,8 +2279,19 @@ Fassung gemäss Ziff. I der V vom 24. Jan. 2007, in Kraft seit 1. Jan. 2007
 
 Bundesrat und Bundesverwaltung
 
+3 Die Lohnfortzahlung nach Absatz 2 kann in begründeten Ausnahmefällen bis zum
+
+Abschluss der medizinischen Abklärungen oder bis zur Ausrichtung einer Rente,
+längstens aber um weitere zwölf Monate weitergeführt werden.
+4 Voraussetzung für die Leistungen nach den Absätzen 1–3 ist, dass ein Arztzeugnis
+
+vorliegt und die ärztlichen Anordnungen befolgt werden. Die zuständige Stelle nach
 Artikel 2 kann eine Untersuchung durch einen Vertrauensarzt oder eine Vertrauensärztin oder durch den ärztlichen Dienst veranlassen.
-Art. 56a144
+5 Ist eine angestellte Person wegen Krankheit oder Unfall an der Arbeit verhindert
+
+und war sie in den zwölf Monaten vor dem Beginn dieser Abwesenheit während
+insgesamt mindestens 30 Tagen wegen Krankheit oder Unfall an der Arbeit verhindert, so wird die Dauer dieser Abwesenheit an die Frist nach Absatz 1 angerechnet.149
+Art. 56a150
 
 Unterbruch und Neubeginn der Lohnfortzahlungsfrist bei Krankheit
 und Unfall
@@ -2295,18 +2308,36 @@ gemäss Stellenbeschrieb erfüllt werden.
 
 Unfalls oder eines erneuten Auftretens einer Krankheit oder von Unfallfolgen beginnen die Fristen nach Artikel 56 Absätze 1–3 neu zu laufen, wenn die angestellte
 Person zuvor während mindestens zwölf Monaten ununterbrochen entsprechend
-ihrem Beschäftigungsgrad arbeitsfähig war. Kurze Abwesenheiten werden nicht
-berücksichtigt. Bei einem Übertritt in eine andere Verwaltungseinheit nach Artikel 1
-Absatz 1 im Rahmen einer Eingliederungsmassnahme nach Artikel 11a beginnen die
-Fristen nach Artikel 56 Absätze 1–3 nicht neu zu laufen.
+ihrem Beschäftigungsgrad arbeitsfähig war. Abwesenheiten wegen Krankheit oder
+Unfall von insgesamt weniger als 30 Tagen werden nicht berücksichtigt. Bei einem
+Übertritt in eine andere Verwaltungseinheit nach Artikel 1 Absatz 1 im Rahmen
+einer Eingliederungsmassnahme nach Artikel 11a beginnen die Fristen nach Artikel
+56 Absätze 1–3 nicht neu zu laufen.151
 3 War die angestellte Person vor einer Arbeitsverhinderung nach Absatz 2 während
 
 weniger als zwölf Monaten ununterbrochen entsprechend ihrem Beschäftigungsgrad
 arbeitsfähig, so werden ihr nach Ablauf der Fristen nach Artikel 56 Absätze 1–3 im
 ersten Dienstjahr während 30 Tagen, ab zweitem bis fünftem Dienstjahr während
 90 Tagen und ab sechstem Dienstjahr während 180 Tagen 90 Prozent des Lohnes
-bezahlt. Diese Lohnfortzahlung kann in Härtefällen um höchstens zwölf Monate
-verlängert werden.
+bezahlt. Diese Lohnfortzahlung kann in Härtefällen bis höchstens zwölf Monate
+verlängert werden.152
+149
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+150 Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4507).
+151 Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+152 Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+
+32
+
+Bundespersonalverordnung
+
+172.220.111.3
+
 4 Wird einer angestellten Person nach Artikel 31a Absatz 5 gekündigt, so besteht die
 Lohnfortzahlungspflicht nach Artikel 56 Absätze 1 und 2 so lange weiter, wie sie
 nach dem gekündigten Arbeitsverhältnis gedauert hätte. Der Lohn nach dem neuen
@@ -2315,7 +2346,7 @@ von PUBLICA werden dabei angerechnet.
 5 Bei befristeten Arbeitsverhältnissen endet die Lohnfortzahlung nach Artikel 56
 
 Absätze 1–3 spätestens mit dem Ende des Arbeitsverhältnisses.
-Art. 56b145
+Art. 56b153
 
 Berechnung des Lohnanspruchs von Angestellten im Stundenlohn
 bei Krankheit und Unfall
@@ -2325,24 +2356,11 @@ bei Krankheit und Unfall
 
 für die Berechnung des Lohnanspruchs bei Arbeitsverhinderung wegen Krankheit
 oder Unfall der durchschnittliche Lohn der letzten zwölf Monate vor Beginn der
-144
-
-Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4507).
-145 Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4507).
-
-32
-
-Bundespersonalverordnung
-
-172.220.111.3
-
 Arbeitsverhinderung. War die angestellte Person vor der Arbeitsverhinderung weniger als zwölf Monate beschäftigt, so gilt als Basis der durchschnittliche Lohn während der bisherigen Beschäftigungsdauer.
 2 Bei Angestellten im Stundenlohn mit vertraglich geregelten regelmässigen Ar-
 
 beitszeiten berechnet sich der Lohnanspruch bei Arbeitsverhinderung wegen Krankheit oder Unfall nach dem Stundenlohn für diese Arbeitszeiten.
-Art. 56c146
+Art. 56c154
 
 Leistungen bei Krankheit und Unfall während Dienstreisen
 im Ausland
@@ -2350,8 +2368,8 @@ im Ausland
 
 Bei Krankheit oder Unfall während Dienstreisen im Ausland übernimmt der Arbeitgeber die von den privaten Versicherungen der Angestellten nicht gedeckten Kosten
 derjenigen Leistungen, die in der Schweiz im Rahmen des Bundesgesetzes vom
-18. März 1994147 über die Krankenversicherung und des Bundesgesetzes vom
-20. März 1981148 über die Unfallversicherung rückvergütet werden.
+18. März 1994155 über die Krankenversicherung und des Bundesgesetzes vom
+20. März 1981156 über die Unfallversicherung rückvergütet werden.
 Art. 57
 
 Kürzung des Lohnanspruchs
@@ -2363,6 +2381,22 @@ Absätze 2 und 3 ungekürzt ausgerichtet; danach entfällt der Anspruch.
 2 Die Kürzung nach Artikel 56 unterbleibt, wenn die Arbeit infolge eines Berufs-
 
 unfalles oder einer gleichzusetzenden Berufskrankheit ausgesetzt werden muss.
+
+153
+
+Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4507).
+154 Ursprünglich: Art. 56a. Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit
+1. Jan. 2010 (AS 2009 6417).
+155 SR 832.10
+156 SR 832.20
+
+33
+
+172.220.111.3
+
+Bundesrat und Bundesverwaltung
+
 3 Der Lohnanspruch ist zu kürzen oder zu entziehen, wenn die angestellte Person
 
 eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig herbeigeführt oder
@@ -2370,7 +2404,7 @@ sich bewusst einer aussergewöhnlichen Gefahr oder einem Wagnis ausgesetzt hat.
 4 Die zuständige Stelle kann den Lohnanspruch nach Artikel 56 Absätze 1–3 kürzen
 
 oder in schweren Fällen entziehen, wenn die angestellte Person ohne triftigen Grund
-ihre Mitwirkung an den Eingliederungsmassnahmen nach Artikel 11a verweigert.149
+ihre Mitwirkung an den Eingliederungsmassnahmen nach Artikel 11a verweigert.157
 Art. 58
 
 Anrechnung von Leistungen der Sozialversicherungen auf den Lohn
@@ -2383,23 +2417,8 @@ andern obligatorischen Unfallversicherung dem Beschäftigungsgrad entsprechend
 angerechnet. Die Renten und Taggelder der Invalidenversicherung werden dem
 Beschäftigungsgrad entsprechend so weit angerechnet, als diese zusammen mit dem
 Lohn, einschliesslich der angerechneten Leistungen der Militärversicherung, der
-
-146
-
-Ursprünglich: Art. 56a. Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit
-1. Jan. 2010 (AS 2009 6417).
-147 SR 832.10
-148 SR 832.20
-149 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-
-33
-
-172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
 SUVA oder einer andern obligatorischen Unfallversicherung den ungekürzten
-Anspruch übersteigen.150
+Anspruch übersteigen.158
 2 Der Anspruch wird nach den Grundsätzen des jeweiligen Versicherungsträgers
 
 gekürzt, wenn sich die Person auf Kosten der Militärversicherung, der SUVA oder
@@ -2426,7 +2445,20 @@ weniger als 4 Jahre gedauert hat.
 pro Jahr ausgerichtet werden.
 5 Die Sozialzulagen werden ungekürzt ausgerichtet.
 
-Art. 60151
+157
+158
+
+34
+
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2243).
+
+Bundespersonalverordnung
+
+Art. 60159
+
+172.220.111.3
 
 Lohnfortzahlung bei Mutterschaft
 (Art. 29 Abs. 1 BPG)
@@ -2434,39 +2466,25 @@ Lohnfortzahlung bei Mutterschaft
 1 Bei
 
 Arbeitsaussetzung wegen Mutterschaft werden der Angestellten während
-4 Monaten der volle Lohn und die Sozialzulagen ausgerichtet.152
+4 Monaten der volle Lohn und die Sozialzulagen ausgerichtet.160
 
 2 Die Angestellte kann auf Wunsch maximal 2 Wochen vor der errechneten Geburt
 
 die Arbeit aussetzen.
 3 Endet der Lohnanspruch nach Absatz 1 vor Ablauf des Anspruchs auf Mutter-
 
-schaftsentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952153,
+schaftsentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952161,
 weil diese Entschädigung aufgeschoben wurde, so wird der Angestellten zwischen
 dem Ende des Lohnanspruchs und dem Ablauf des Anspruchs auf Mutterschaftsentschädigung nur diese ausbezahlt.
 4 Kantonale Regelungen bleiben vorbehalten.
 
-150
-
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2243).
-151 Fassung gemäss Ziff. I 2 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2007 (AS 2005 2479).
-152 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-153 SR 834.1
-
-34
-
-Bundespersonalverordnung
-
-Art. 60a154
-
-172.220.111.3
+Art. 60a162
 
 Reduktion des Beschäftigungsgrads nach der Geburt oder Adoption
 
 1 Die Eltern haben ab der Geburt oder Adoption und die eingetragenen Partner und
 
-Partnerinnen ab der Geburt eines oder mehrerer Kinder Anspruch auf eine Reduktion des Beschäftigungsgrads in ihrer Funktion um höchstens 20 Prozent. Der Beschäftigungsgrad darf dabei nicht unter 60 Prozent fallen.155
+Partnerinnen ab der Geburt eines oder mehrerer Kinder Anspruch auf eine Reduktion des Beschäftigungsgrads in ihrer Funktion um höchstens 20 Prozent. Der Beschäftigungsgrad darf dabei nicht unter 60 Prozent fallen.163
 2 Der Anspruch auf Reduktion des Beschäftigungsgrads ist innerhalb von 12 Mona-
 
 ten nach der Geburt oder der Adoption geltend zu machen.
@@ -2476,7 +2494,7 @@ nach Ablauf der zwölfmonatigen Frist nach Absatz 2.
 Art. 61
 
 Lohnfortzahlung bei Adoption
-(Art. 17a Abs. 4 BPG)156
+(Art. 17a Abs. 4 BPG)164
 
 1 Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erzie-
 
@@ -2484,9 +2502,31 @@ hung zwecks späterer Adoption wird der Lohn während 2 Monaten ausgerichtet.
 2 Arbeiten beide Adoptiveltern bei der Bundesverwaltung, so besteht der Anspruch
 
 nur für einen Elternteil. Sie können die zweimonatige Arbeitsaussetzung nach eigenem Ermessen aufteilen.
-3 Kantonale Regelungen bleiben vorbehalten.157
+3 Kantonale Regelungen bleiben vorbehalten.165
 
+159
+160
+161
+162
+163
+164
+165
+
+Fassung gemäss Ziff. I 2 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2007 (AS 2005 2479).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+SR 834.1
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4397).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Eingefügt durch Ziff. I 2 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2007 (AS 2005 2479).
+
+35
+
+172.220.111.3
 Art. 62
+
+Bundesrat und Bundesverwaltung
 
 Lohnfortzahlung im Todesfall
 (Art. 29 Abs. 2 BPG)
@@ -2496,7 +2536,7 @@ Lohnfortzahlung im Todesfall
 des Lohnes in der Höhe eines Sechstels des Jahreslohnes.
 2 In gleichem Masse wird die Zulage für Verwandtschaftsunterstützung nach Arti-
 
-kel 51b ausgerichtet.158
+kel 51b ausgerichtet.166
 Art. 63
 
 Leistungen bei Berufsunfall
@@ -2507,23 +2547,6 @@ Leistungen bei Berufsunfall
 Schädigungen infolge einer einem Berufsunfall gleichzustellenden Berufskrankheit
 richtet der Arbeitgeber der betroffenen Person beziehungsweise deren Hinterbliebenen Leistungen aus, sofern die Gesamtheit der Leistungen aus den Sozialversicherungen den massgebenden Verdienst nicht erreicht. Zur Deckung von ausserordentlichen Aufwendungen, die im Zusammenhang mit dem Ereignis stehen,
 können einmalige Beiträge ausgerichtet werden.
-154
-155
-
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4397).
-156 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-157 Eingefügt durch Ziff. I 2 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2007 (AS 2005 2479).
-158 Fassung gemäss Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 145).
-
-35
-
-172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
 2 Das EFD hat folgende Aufgaben:
 
 a.
@@ -2543,25 +2566,44 @@ Es bezeichnet die für die Ausrichtung der Leistungen des Arbeitgebers zuständi
 Art. 64
 
 Arbeitszeit
-(Art. 17 BPG)
+(Art. 17a BPG)167
 
-1 Die durchschnittliche Wochenarbeitszeit beträgt 41,5 Stunden. Für teilzeitbeschäf-
+1 Die durchschnittliche Wochenarbeitszeit beträgt 41,5 Stunden. Für teilzeitbeschäftigte Angestellte reduziert sie sich entsprechend dem Beschäftigungsgrad. Vorbehalten bleiben abweichende Regelungen für das Kader.168
+2 … 169
+2bis …170
 
-tigte Angestellte reduziert sie sich entsprechend dem Beschäftigungsgrad. Vorbehalten bleiben abweichende Regelungen für das Kader.159
-2 … 160
-2bis …161
+166
+167
+168
+169
+170
+
+36
+
+Fassung gemäss Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 145).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 1515).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6411). Aufgehoben durch Ziff.
+I der V vom 1. Mai 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 1515).
+
+Bundespersonalverordnung
+
+172.220.111.3
+
 3 Wo besondere Verhältnisse eine längere Arbeitszeit erfordern, kann die wöchent-
 
 liche Arbeitszeit vorübergehend auf höchstens 45 Stunden verlängert werden. Der
 entsprechende Ausgleich hat innerhalb eines Jahres zu erfolgen.
 4 Soweit es betrieblich möglich ist, werden den Angestellten flexible Arbeitszeitmo-
 
-delle sowie die Möglichkeit zur Teilzeitarbeit und zum Jobsharing angeboten.162
-4bis Die Angestellten leisten ihre Arbeitszeit mit den Arbeitszeitmodellen der Jahres-
-
-arbeitszeit oder der Vertrauensarbeitszeit gemäss Artikel 64a. Die Departemente
+delle sowie die Möglichkeit zur Teilzeitarbeit und zum Jobsharing angeboten.171
+4bis Die Angestellten leisten ihre Arbeitszeit mit den Arbeitszeitmodellen der Jahresarbeitszeit oder der Vertrauensarbeitszeit gemäss Artikel 64a. Die Departemente
 können aus betrieblichen Gründen zusätzlich das Arbeitszeitmodell der gleitenden
-Arbeitszeit anbieten.163
+Arbeitszeit anbieten.172
 5 Für regelmässige und angeordnete Arbeit zwischen 20 und 24 Uhr erhalten die
 
 Angestellten einen Zeitzuschlag von 10 Prozent.
@@ -2570,32 +2612,14 @@ Angestellten einen Zeitzuschlag von 10 Prozent.
 wird ebenfalls für Nachtarbeit zwischen 4 und 5 Uhr gewährt, sofern der Arbeitsbeginn auf die Zeit vor 4 Uhr fällt. Mit Beginn des Kalenderjahres, in dem die
 angestellte Person das 55. Altersjahr vollendet, wird der Zeitzuschlag von 30 auf
 40 Prozent erhöht.
-
-159
-160
-
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 1515).
-161 Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6411). Aufgehoben durch Ziff.
-I der V vom 1. Mai 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 1515).
-162 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-163 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-
-36
-
-Bundespersonalverordnung
-
-172.220.111.3
-
 7 Angestellten der industriellen Betriebe kann der Arbeitgeber anstelle der Zuschläge
 
 nach den Absätzen 5 und 6 diejenigen nach Artikel 17b des Arbeitsgesetzes vom
-13. März 1964164 ausrichten.165
-Art. 64a166
+13. März 1964173 ausrichten.174
+Art. 64a175
 
 Vertrauensarbeitszeit
-(Art. 17 BPG)
+(Art. 17a BPG)176
 
 1 Angestellte mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit be-
 
@@ -2606,12 +2630,35 @@ freit. Sie können keine Mehrarbeit, Überzeit und Gleitzeit kompensieren.
 gesetzten vereinbaren.
 4 Angestellte, die vom Arbeitgeber zusätzliche Beiträge nach Artikel 3 Absatz 2
 
-Buchstabe a oder b der Verordnung vom 20. Februar 2013167 über die Pensionierung
-von Angehörigen der besonderen Personalkategorien erhalten, sind von der Vertrauensarbeitszeit ausgeschlossen.168
+Buchstabe a oder b der Verordnung vom 20. Februar 2013177 über die Pensionierung
+von Angehörigen der besonderen Personalkategorien erhalten, sind von der Vertrauensarbeitszeit ausgeschlossen.178
 5 Anstelle der Kompensation für Mehrarbeit, Überzeit und Gleitzeit erhalten Ange-
 
-stellte mit Vertrauensarbeitszeit eine jährliche Entschädigung in Form einer Barvergütung von 6 Prozent des Jahreslohnes. Die Angestellten können sich im Einvernehmen mit den Vorgesetzten anstelle der Barvergütung ausnahmsweise zehn
-Ausgleichstage oder 100 Stunden auf ein Sabbaticalkonto gutschreiben lassen.169
+stellte mit Vertrauensarbeitszeit eine jährliche Entschädigung in Form einer Barver171
+172
+173
+174
+175
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+SR 822.11
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6411).
+176 Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+177 SR 172.220.111.35
+178 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2171).
+
+37
+
+172.220.111.3
+
+Bundesrat und Bundesverwaltung
+
+gütung von 6 Prozent des Jahreslohnes. Die Angestellten können sich im Einvernehmen mit den Vorgesetzten anstelle der Barvergütung ausnahmsweise zehn Ausgleichstage oder 100 Stunden auf ein Sabbaticalkonto gutschreiben lassen.179
 6 Die Ausgleichstage sind in dem Kalenderjahr zu beziehen, in welchem der An-
 
 spruch entsteht. Ist dies wegen Krankheit, Unfall oder Mutterschaftsurlaub nicht
@@ -2620,7 +2667,7 @@ anderen Gründen nicht bezogen, verfallen sie entschädigungslos.
 Art. 65
 
 Mehrarbeit und Überzeit
-(Art. 17 BPG)
+(Art. 17a BPG)180
 
 1 Bei ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann die zu-
 
@@ -2634,25 +2681,6 @@ Arbeitszeit ausgeschöpft sind.
 stellte mehr als die vereinbarte Arbeitszeit, jedoch weniger als ein Vollzeitpensum
 arbeiten und die Zeitreserven der gleitenden und flexiblen Arbeitszeit ausgeschöpft
 sind.
-164
-165
-166
-
-SR 822.11
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6411).
-167 SR 172.220.111.35
-168 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2171).
-169 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-
-37
-
-172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
 4 Mehrarbeit und Überzeit sind durch Freizeit von gleicher Dauer auszugleichen. Die
 
 Vorgesetzten schaffen in ihren Bereichen die entsprechenden Voraussetzungen.
@@ -2675,11 +2703,26 @@ Angestellte nach Artikel 2 Absatz 1 ist die Zustimmung des EFD erforderlich.
 7 Es
 
 dürfen insgesamt höchstens 100 Stunden Mehrarbeit und Überzeit auf das
-folgende Kalenderjahr oder auf ein Sabbaticalkonto übertragen werden.170
-Art. 66171
+folgende Kalenderjahr oder auf ein Sabbaticalkonto übertragen werden.181
+
+179
+180
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+181 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+
+38
+
+Bundespersonalverordnung
+
+Art. 66182
+
+172.220.111.3
 
 Feiertage
-(Art. 17 BPG)
+(Art. 17a BPG)183
 
 1 An Feiertagen, die auf einen Arbeitstag fallen, wird bezahlter Urlaub gewährt.
 2 Als ganze Feiertage gelten Neujahr, der Berchtoldstag, der Karfreitag, der Oster-
@@ -2697,14 +2740,9 @@ Urlaub kann in dem Kalenderjahr nachbezogen werden, in dem der Anspruch entsteht
 Art. 67
 
 Ferien
-(Art. 17 BPG)
+(Art. 17a BPG)184
 
 1 Die Angestellten haben pro Kalenderjahr Anspruch auf Ferien von:
-
-170
-171
-
-38
 
 a.
 
@@ -2720,17 +2758,10 @@ c.
 6 Wochen vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr
 vollenden;
 
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-
-Bundespersonalverordnung
-
 d.
 
-172.220.111.3
-
 7 Wochen vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr
-vollenden.172
+vollenden.185
 
 2 Ferien sind derart anzusetzen, dass der Ablauf der Arbeiten nicht beeinträchtigt
 
@@ -2739,9 +2770,26 @@ und die Erholung gewährleistet wird.
 
 Ist dies aus zwingenden betrieblichen Gründen oder wegen Krankheit oder Unfall
 nicht möglich, so sind sie im Folgejahr zu beziehen.
-4 …173
+4 …186
 
-Art. 67a174
+182
+183
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+184 Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+185 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
+186 Eingefügt durch Ziff. I der V vom 1. Mai 2013 (AS 2013 1515). Aufgehoben durch Ziff. I
+der V vom 12. Juni 2015, mit Wirkung seit 1. Aug. 2015 (AS 2015 2243).
+
+39
+
+172.220.111.3
+Art. 67a187
+
+Bundesrat und Bundesverwaltung
 
 Ferienkürzung
 (Art. 17a BPG)
@@ -2764,11 +2812,11 @@ b.
 3 Für die Berechnung der Kürzung der Ferien nach Absatz 1 werden die Voll- und
 
 Teilabwesenheiten zusammengezählt und durch die Anzahl Arbeitstage des entsprechenden Jahres dividiert. Bei Angestellten im Stundenlohn wird der anstelle des
-Ferienanspruchs ausgerichtete Zuschlag gekürzt.175
+Ferienanspruchs ausgerichtete Zuschlag gekürzt.188
 Art. 68
 
 Urlaub
-(Art. 17 BPG)
+(Art. 17a BPG)189
 
 1 Müssen oder wollen Angestellte die Arbeit aussetzen, so haben sie bei der zustän-
 
@@ -2777,27 +2825,9 @@ digen Stelle nach Artikel 2 ein begründetes Gesuch um bezahlten, teilweise beza
 
 den Grund sowie die Arbeitssituation. Sie kann in begründeten Fällen auch die
 Leistungen und das Verhalten berücksichtigen.
-
-172
-173
-
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1515).
-Eingefügt durch Ziff. I der V vom 1. Mai 2013 (AS 2013 1515). Aufgehoben durch Ziff. I
-der V vom 12. Juni 2015, mit Wirkung seit 1. Aug. 2015 (AS 2015 2243).
-174 Eingefügt durch Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2243).
-175 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4507).
-
-39
-
-172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
 3 Urlaube dürfen von der zuständigen Stelle nicht für mehr als 3 Jahre gewährt
 
-werden. Ausnahmen nach Artikel 88 Absatz 1 Buchstabe a bleiben vorbehalten.176
+werden. Ausnahmen nach Artikel 88 Absatz 1 Buchstabe a bleiben vorbehalten.190
 
 6. Abschnitt: Weitere Leistungen des Arbeitgebers
 Art. 69
@@ -2808,6 +2838,24 @@ Arbeitsgeräte, Material
 1 Die Angestellten werden mit den Arbeitsgeräten und dem Material ausgerüstet, die
 
 sie zur Ausführung der Arbeit benötigen.
+
+187
+
+Eingefügt durch Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2243).
+188 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4507).
+189 Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+190 Eingefügt durch Ziff. I der V vom 15. Juni 2007 (AS 2007 2871). Aufgehoben durch
+Ziff. I der V des EFD vom 12. Juni 2015, mit Wirkung seit 1. Aug. 2015 (AS 2015 2243).
+
+40
+
+Bundespersonalverordnung
+
+172.220.111.3
+
 2 Verwenden Angestellte im Einvernehmen mit dem Arbeitgeber eigene Arbeits-
 
 geräte und Materialien, so kann ihnen dafür eine Vergütung ausgerichtet werden.
@@ -2849,18 +2897,7 @@ Dienstkleidern eine Entschädigung ausgerichtet werden, wenn es die Verhältniss
 erfordern.
 3 Die Departemente regeln die Einzelheiten für ihre Bereiche.
 
-176
-
-40
-
-Eingefügt durch Ziff. I der V vom 15. Juni 2007 (AS 2007 2871). Aufgehoben durch
-Ziff. I der V des EFD vom 12. Juni 2015, mit Wirkung seit 1. Aug. 2015 (AS 2015 2243).
-
-Bundespersonalverordnung
-
 Art. 71
-
-172.220.111.3
 
 Persönliche Dienstfahrzeuge
 (Art. 18 Abs. 1 BPG)
@@ -2878,14 +2915,19 @@ b.
 
 die Departemente im Einvernehmen mit dem EFD für die übrigen Personalkategorien.
 
+41
+
+172.220.111.3
 Art. 72
+
+Bundesrat und Bundesverwaltung
 
 Spesen
 (Art. 18 Abs. 2 BPG)
 
 1 Den Angestellten werden die Auslagen ersetzt, die ihnen durch berufliche Einsätze
 
-entstehen.177
+entstehen.191
 2 Das EFD regelt die Vergütungen für:
 
 a.
@@ -2915,27 +2957,38 @@ Treueprämie
 
 1 Nach 10 Anstellungsjahren und jeweils nach 5 weiteren Anstellungsjahren wird bis
 
-zur Vollendung des 45. Anstellungsjahres eine Treueprämie ausgerichtet.178
+zur Vollendung des 45. Anstellungsjahres eine Treueprämie ausgerichtet.192
 2 Die Treueprämie besteht aus:
 
-a.179 …
+a.193 …
 b.
 
 der Hälfte des Monatslohns nach zehn und nach 15 Anstellungsjahren;
 
 c.
 
-einem Monatslohn nach jeweils fünf weiteren Anstellungsjahren.180
+einem Monatslohn nach jeweils fünf weiteren Anstellungsjahren.194
 
 3 Die Treueprämie wird grundsätzlich als Barbetrag ausgerichtet. Die Angestellten
 
 können sie im Einvernehmen mit den Vorgesetzten ausnahmsweise ganz oder zur
-Hälfte als bezahlten Urlaub beziehen.181
-177
-178
-179
-180
-181
+Hälfte als bezahlten Urlaub beziehen.195
+4 Die zuständige Stelle nach Artikel 2 kann die Treueprämie Angestellten, deren
+
+Leistungen oder Verhalten nur teilweise genügen, ganz oder teilweise verweigern.
+5 Für die Berechnung der Anzahl Anstellungsjahre zählen unabhängig vom Beschäf-
+
+tigungsgrad die ununterbrochenen Arbeitsverhältnisse bei Arbeitgebern nach Artikel 2 Absatz 1 Buchstaben f und g BPG sowie in Verwaltungseinheiten nach Artikel 1. Die Lehrzeit nach der Gesetzgebung über die Berufsbildung und die damit
+verbundenen Praktika werden nicht berücksichtigt.196
+
+191
+192
+193
+194
+195
+196
+
+42
 
 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
 (AS 2015 2243).
@@ -2947,21 +3000,14 @@ Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6411).
 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2243).
 
-41
+Bundespersonalverordnung
+
+Art. 74
 
 172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
-4 Die zuständige Stelle nach Artikel 2 kann die Treueprämie Angestellten, deren
-
-Leistungen oder Verhalten nur teilweise genügen, ganz oder teilweise verweigern.
-5 Für die Berechnung der Anzahl Anstellungsjahre zählen unabhängig vom Beschäf-
-
-tigungsgrad die ununterbrochenen Arbeitsverhältnisse bei Arbeitgebern nach Artikel 2 Absatz 1 Buchstaben f und g BPG sowie in Verwaltungseinheiten nach Artikel 1. Die Lehrzeit nach der Gesetzgebung über die Berufsbildung und die damit
-verbundenen Praktika werden nicht berücksichtigt.182
-Art. 74
 
 Erfindungen, Verbesserungsvorschläge
 (Art. 32 Bst. c BPG)
@@ -2975,7 +3021,7 @@ Leistungen im entsprechenden Gegenwert belohnt werden.
 Art. 75
 
 Unterstützung von Einrichtungen zu Gunsten des Personals
-(Art. 32 Bst. e BPG)183
+(Art. 32 Bst. e BPG)197
 
 1 Zur Erleichterung der Arbeitsbedingungen oder der persönlichen Arbeitsorganisation kann der Arbeitgeber Einrichtungen zu Gunsten des Personals unterstützen, so
 insbesondere:
@@ -2996,13 +3042,13 @@ die Beschaffung von Wohnraum.
 2 Zudem
 
 können vorteilhafte Konditionen auf Sparkapitalien bei der Sparkasse
-Bundespersonal gewährt werden.184
+Bundespersonal gewährt werden.198
 
 3 Die
 
 Departemente können Anlässe zur Pflege der Beziehungen zwischen den
 aktiven und den pensionierten Angestellten unterstützen.
-Art. 75a185
+Art. 75a199
 
 Familienergänzende Kinderbetreuung
 (Art. 4 Abs. 2 Bst. i und 31 Abs. 2 BPG)
@@ -3012,22 +3058,7 @@ Familienergänzende Kinderbetreuung
 gänzende Kinderbetreuung.
 2 Das EFD regelt die Höhe der Beteiligung.
 
-182
-
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2243).
-183 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-184 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-185 Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5793).
-
-42
-
-Bundespersonalverordnung
-
-Art. 75b186
-
-172.220.111.3
+Art. 75b200
 
 Anspruch auf Vergütung von Kosten der familienergänzenden
 Kinderbetreuung
@@ -3039,9 +3070,26 @@ a.
 
 sie erziehungsberechtigt ist und alleinstehend oder in einer Lebensgemeinschaft lebt, in welcher der andere Elternteil oder der Partner oder die Partnerin erwerbstätig ist oder in Ausbildung steht;
 
+197
+198
+199
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5793).
+200 Eingefügt durch Ziff. I der V vom 24. Nov. 2010 (AS 2010 5793). Fassung gemäss Ziff. I
+der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4397).
+
+43
+
+172.220.111.3
+
+Bundesrat und Bundesverwaltung
+
 b.
 
-zwischen der angestellten Person und dem betreuten Kind ein Kindesverhältnis nach Artikel 252 des Zivilgesetzbuches187 besteht und das Kind in ihrer Obhut steht oder das betreute Kind ein Pflege- oder Stiefkind der angestellten Person ist;
+zwischen der angestellten Person und dem betreuten Kind ein Kindesverhältnis nach Artikel 252 des Zivilgesetzbuches201 besteht und das Kind in ihrer Obhut steht oder das betreute Kind ein Pflege- oder Stiefkind der angestellten Person ist;
 
 c.
 
@@ -3049,8 +3097,8 @@ das Kind kostenpflichtig betreut wird:
 1. in einer Betreuungsstätte oder einem Tageselternverein, die ein teil- oder vollzeitliches Betreuungsangebot für Kinder im Vorschulalter anbieten, oder
 2. durch Privatpersonen, mit denen ein der Sozialversicherungspflicht unterstelltes Vertragsverhältnis besteht; und
 
-d.188 das gemeinsame jährliche Bruttoeinkommen der in einer Lebensgemeinschaft lebenden Personen nach Buchstabe a oder das jährliche Bruttoeinkommen der alleinstehenden erziehungsberechtigten Person, jeweils einschliesslich des 13. Monatslohns, nicht höher als 240 000 Franken ist.
-Art. 75c189
+d.202 das gemeinsame jährliche Bruttoeinkommen der in einer Lebensgemeinschaft lebenden Personen nach Buchstabe a oder das jährliche Bruttoeinkommen der alleinstehenden erziehungsberechtigten Person, jeweils einschliesslich des 13. Monatslohns, nicht höher als 240 000 Franken ist.
+Art. 75c203
 
 Dauer des Anspruchs
 (Art. 4 Abs. 2 Bst. i und 31 Abs. 2 BPG)
@@ -3075,29 +3123,32 @@ c.
 3 Kein Anspruch auf Vergütung besteht bei unbezahltem Urlaub der angestellten
 
 Person oder des Partners oder der Partnerin.
-
-186
-
-Eingefügt durch Ziff. I der V vom 24. Nov. 2010 (AS 2010 5793). Fassung gemäss Ziff. I
-der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4397).
-187 SR 210
-188 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4507).
-189 Eingefügt durch Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4397).
-
-43
-
-172.220.111.3
-Art. 76190
-
-Bundesrat und Bundesverwaltung
+Art. 76204
 
 Vergünstigungen für das Personal
-(Art. 32 Bst. a und g BPG)191
+(Art. 32 Bst. a und g BPG)205
 
 Das EFD legt die Vergünstigungen fest.
+
+201
+202
+
+SR 210
+Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4507).
+203 Eingefügt durch Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4397).
+204 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+205 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4507).
+
+44
+
+Bundespersonalverordnung
+
 Art. 77
+
+172.220.111.3
 
 Verfahrens- und Parteikosten
 (Art. 18 Abs. 2 BPG)
@@ -3124,11 +3175,11 @@ werden, bevor der Entscheid vorliegt.
 Art. 78
 
 Ausrichtung von Entschädigungen
-(Art. 19 Abs. 3 und 4 BPG)192
+(Art. 19 Abs. 3, 4 und 6 Bst. b BPG)206
 
-1 Eine Entschädigung nach Artikel 19 Absatz 3 BPG erhalten:193
+1 Eine Entschädigung nach Artikel 19 Absatz 3 BPG erhalten:207
 
-a.194 Angestellte in Monopolberufen sowie Angestellte mit sehr spezialisierter
+a.208 Angestellte in Monopolberufen sowie Angestellte mit sehr spezialisierter
 Funktion;
 b.
 
@@ -3138,21 +3189,17 @@ c.
 
 Angestellte, die über 50-jährig sind;
 
-d.195 Angestellte, die über 40-jährig sind oder während mindestens zehn Jahren
+d.209 Angestellte, die über 40-jährig sind oder während mindestens zehn Jahren
 bei Verwaltungseinheiten nach Artikel 1 angestellt waren und deren Arbeitsverhältnis infolge Umstrukturierungen und Reorganisationen aufgelöst wird.
 2 Entschädigungen nach Artikel 19 Absatz 4 BPG können bei Auflösung des Ar-
 
-beitsverhältnisses ausgerichtet werden:196
+beitsverhältnisses ausgerichtet werden:210
 
-190
-191
-192
-193
-194
-195
-196
-
-44
+206
+207
+208
+209
+210
 
 a.
 
@@ -3165,20 +3212,6 @@ den Amtsdirektoren und Amtsdirektorinnen;
 c.
 
 den höheren Stabsoffizieren;
-
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4507).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Eingefügt durch Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
-(AS 2016 3637).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-
-Bundespersonalverordnung
-
-172.220.111.3
 
 d.
 
@@ -3197,6 +3230,20 @@ g.
 den persönlichen Mitarbeitern und Mitarbeiterinnen der Departementschefs
 und Departementschefinnen;
 
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Eingefügt durch Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+(AS 2016 3637).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+
+45
+
+172.220.111.3
+
+Bundesrat und Bundesverwaltung
+
 h.
 
 in Einzelfällen weiteren höheren Kaderangehörigen;
@@ -3205,44 +3252,48 @@ i.
 
 den Angestellten, mit denen eine Anstellungsbedingung nach Artikel 26 Absatz 6 vereinbart wurde;
 
-j.197 …
+j.211 …
 k.
 
 dem Personal der DEZA.
 
 2bis Die Entschädigungen nach den Absätzen 1 und 2 können auch bei Beendigung
 
-des Arbeitsverhältnisses im gegenseitigen Einvernehmen ausgerichtet werden.198
+des Arbeitsverhältnisses im gegenseitigen Einvernehmen ausgerichtet werden.212
 3 Keine Entschädigung wird an Personen ausgerichtet:
 
 a.
 
 die bei einem Arbeitgeber nach Artikel 3 BPG weiterbeschäftigt werden;
 
-b.199 deren Arbeitsverhältnis nach Ablauf der Fristen gemäss Artikel 31a wegen
+b.213 deren Arbeitsverhältnis nach Ablauf der Fristen gemäss Artikel 31a wegen
 mangelnder Eignung oder Tauglichkeit aufgelöst wird;
 c.
 
 deren Arbeitsverhältnis nach Artikel 31 aufgelöst wird;
 
-d.200 deren Arbeitsverhältnis aus betrieblichen oder personalpolitischen Gründen
+d.214 deren Arbeitsverhältnis aus betrieblichen oder personalpolitischen Gründen
 einvernehmlich aufgelöst wurde und denen der Arbeitgeber Leistungen nach
-Artikel 106 erbringt.
+Artikel 106 erbringt;
+e.215 die Leistungen bei vorzeitiger Pensionierung nach Artikel 105b beziehen.
 4 Personen, die innerhalb eines Jahres nach der Auflösung des Arbeitsverhältnisses
 
 ein neues Arbeitsverhältnis bei einem Arbeitgeber nach Artikel 3 BPG eingehen,
 müssen den Anteil ihrer Entschädigung nach den Absätzen 1–2bis zurückzahlen, der
-dem Anteil der Dauer des neuen Arbeitsverhältnisses an diesem Jahr entspricht.201
+dem Anteil der Dauer des neuen Arbeitsverhältnisses an diesem Jahr entspricht.216
 5 Wird die Entschädigung in Raten ausgerichtet, so muss sie spätestens 12 Monate
 
-nach Beendigung des Arbeitsverhältnisses vollständig ausgerichtet sein.202
+nach Beendigung des Arbeitsverhältnisses vollständig ausgerichtet sein.217
 
-197
-198
-199
-200
-201
-202
+211
+212
+213
+214
+215
+216
+217
+
+46
 
 Aufgehoben durch Ziff. I der V vom 12. Okt. 2016, mit Wirkung seit 1. Dez. 2016
 (AS 2016 3637).
@@ -3252,33 +3303,33 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
 Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
 Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3). Fassung gemäss Ziff. I der
 V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2243).
 
-45
+Bundespersonalverordnung
+
+Art. 79218
 
 172.220.111.3
-Art. 79203
-
-Bundesrat und Bundesverwaltung
 
 Höhe der Entschädigung
-(Art. 19 Abs. 5 Bst. a BPG)204
+(Art. 19 Abs. 5 und 6 Bst. a BPG)219
 
 1 Die Entschädigung nach Artikel 78 Absätze 1, 2 und 2bis entspricht mindestens
-
-einem Monatslohn und höchstens einem Jahreslohn.205
+einem Monatslohn und höchstens einem Jahreslohn.220
 1bis Die Entschädigung nach Artikel 78 Absatz 1 Buchstabe d richtet sich nach
-Anhang 3.206
+Anhang 3.221
 2 Bei Kündigungen aus einem Grund nach Artikel 26 Absatz 1 oder bei Kündigung
 
 des Arbeitsvertrages eines Generalsekretärs oder einer Generalsekretärin nach
-Artikel 26 Absatz 3 entspricht die Entschädigung einem Jahreslohn.207
+Artikel 26 Absatz 3 entspricht die Entschädigung einem Jahreslohn.222
 3 Entschädigungen, die an Personen nach Artikel 2 Absatz 1 ausgerichtet werden,
 
-sind durch den Bundesrat zu genehmigen.208
+sind durch den Bundesrat zu genehmigen.223
 4 Bei
 
 der Festsetzung der Entschädigungen werden insbesondere das Alter der
@@ -3288,10 +3339,16 @@ Anstellung bei Verwaltungseinheiten nach Artikel 1 und die Kündigungsfrist ber�
 5 Die Berechnung der Entschädigung richtet sich nach den Bestandteilen des versi-
 
 cherbaren Lohnes nach Anhang 2, die am Tag der Fälligkeit der Entschädigung von
-der angestellten Person bezogen würden. Ausgenommen davon ist die Leistungsprämie.209
-6 und 7 …210
+der angestellten Person bezogen würden. Ausgenommen davon ist die Leistungsprämie.224
+6 Die
 
-Art. 80211
+Entschädigung für Angestellte, die eine vorzeitige Pensionierung gemäss
+Artikel 105a abgelehnt haben, darf die Höhe der gesamten Kosten der angebotenen
+Leistungen nach Artikel 105b nicht übersteigen.225
+
+7 …226
+
+Art. 80227
 
 Ersatz von nicht gedeckten Schäden aufgrund von
 Ausschlussklauseln
@@ -3299,27 +3356,21 @@ Ausschlussklauseln
 1 Angestellten, die aufgrund ihrer beruflichen Tätigkeit ohne eigenes Verschulden
 
 einen Schaden erlitten haben und denen der Ersatz dieses Schadens aufgrund von
-Ausschlussklauseln von privat abgeschlossenen Zusatzversicherungen verweigert
-wird, werden die erlittenen Leistungseinbussen vergütet.
-2 Der Arbeitgeber hört vor seinem Entscheid die Eidgenössische Finanzverwaltung
-
-an, sofern die Schadenersatzforderung den Betrag von 5000 Franken übersteigt.
-203
-204
-205
-206
-207
-208
-209
-210
-211
-
-46
+218
+219
+220
+221
+222
+223
+224
+225
+226
+227
 
 Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005
 (AS 2005 3).
-Fassung gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4397).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6417).
 Eingefügt durch Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
@@ -3328,14 +3379,24 @@ Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6417).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
 Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
 (AS 2015 2243).
 
-Bundespersonalverordnung
+47
 
 172.220.111.3
+
+Bundesrat und Bundesverwaltung
+
+Ausschlussklauseln von privat abgeschlossenen Zusatzversicherungen verweigert
+wird, werden die erlittenen Leistungseinbussen vergütet.
+2 Der Arbeitgeber hört vor seinem Entscheid die Eidgenössische Finanzverwaltung
+
+an, sofern die Schadenersatzforderung den Betrag von 5000 Franken übersteigt.
 
 7. Abschnitt:
 Leistungen des Arbeitgebers bei Versetzungen und Einsätzen im
@@ -3398,22 +3459,21 @@ Kaufkraftausgleich
 
 1 Mit dem Kaufkraftausgleich werden Unterschiede zwischen dem Preisniveau von
 
-Konsumgütern und Dienstleistungen am Arbeitsort und dem entsprechenden Preisniveau in Bern ausgeglichen. Bei der Berechnung des Kaufkraftausgleichs wird den
+Konsumgütern und Dienstleistungen am Arbeitsort und dem entsprechenden Preis48
+
+Bundespersonalverordnung
+
+172.220.111.3
+
+niveau in Bern ausgeglichen. Bei der Berechnung des Kaufkraftausgleichs wird den
 besonderen Verhältnissen, die sich auf die Lebenshaltungskosten am Arbeitsort
 auswirken, wie auch dem offiziellen Wechselkurs Rechnung getragen.
 2 Dem positiven oder negativen Kaufkraftausgleich unterliegen ganz oder teilweise
 
 der Lohn, die ergänzenden Leistungen zur Familienzulage nach Artikel 51a, die
-
-47
-
-172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
 Zulage für Verwandtschaftsunterstützung, die Pauschalen für Öffentlichkeitsarbeit
-und die Vergütungen von Auslagen am Arbeitsort.212
-3 …213
+und die Vergütungen von Auslagen am Arbeitsort.228
+3 …229
 
 Art. 84
 
@@ -3439,7 +3499,7 @@ Leistungen bei Krankheit
 
 1 Der Arbeitgeber übernimmt die Mehrkosten der Versicherungen, die bedingt sind
 
-durch den Auslandaufenthalt des entsandten Personals, der Ehegatten, der eingetragenen Partnerinnen und Partner sowie der Kinder, für die Anspruch auf Familienzulagen besteht.214
+durch den Auslandaufenthalt des entsandten Personals, der Ehegatten, der eingetragenen Partnerinnen und Partner sowie der Kinder, für die Anspruch auf Familienzulagen besteht.230
 2 Die Versicherungspflicht, die Leistungen der Versicherung und der Bundesbeitrag
 
 können durch das EDA im Rahmen eines Kollektivversicherungsvertrages bei einer
@@ -3452,37 +3512,37 @@ Ersatz von Schäden
 1 Dem ins Ausland entsandten Personal, das ohne Verschulden, namentlich infolge
 
 von Kriegshandlungen, Revolution oder Aufruhr oder aus anderen durch seinen
-Auslandaufenthalt bedingten Gründen eine Vermögenseinbusse erlitten hat, kann
-eine Entschädigung gewährt werden.
-2 Das EDA bestimmt den Betrag der Entschädigung im Einzelfall im Einvernehmen
 
-mit dem EFD.
-
-212
-213
+228
+229
 
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Eingefügt durch Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
 (AS 2008 145). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit
 1. Jan. 2009 (AS 2009 1137).
-214 Fassung gemäss Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
+230 Fassung gemäss Anhang Ziff. 2 der Familienzulagenverordnung vom 31. Okt. 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 145).
 
-48
-
-Bundespersonalverordnung
-
-Art. 88
+49
 
 172.220.111.3
 
+Bundesrat und Bundesverwaltung
+
+Auslandaufenthalt bedingten Gründen eine Vermögenseinbusse erlitten hat, kann
+eine Entschädigung gewährt werden.
+2 Das EDA bestimmt den Betrag der Entschädigung im Einzelfall im Einvernehmen
+
+mit dem EFD.
+Art. 88
+
 Leistungen bei Einsatz in internationalen Organisationen
-(Art. 17a BPG)215
+(Art. 17a BPG)231
 
 1 Zur Förderung des Einsatzes von Angestellten in internationalen Organisationen
 
 kann insbesondere:
-a.216 Interessierten bezahlter, teilweise bezahlter oder unbezahlter Urlaub von bis
+a.232 Interessierten bezahlter, teilweise bezahlter oder unbezahlter Urlaub von bis
 zu zehn Jahren Dauer gewährt werden;
 b.
 
@@ -3492,14 +3552,14 @@ die internationalen Organisationen abgegolten wird.
 2 Als internationale Organisationen im Sinne dieser Bestimmung gelten institutionel-
 
 le Begünstigte nach Artikel 2 Absatz 1 Buchstaben a, b, c, h, i, j, k, l und m des
-Gaststaatgesetzes vom 22. Juni 2007217, die ihren Sitz in der Schweiz oder im Ausland haben.218
+Gaststaatgesetzes vom 22. Juni 2007233, die ihren Sitz in der Schweiz oder im Ausland haben.234
 3 Angestellte nach Artikel 2 Absatz 1 mit Ausnahme von Missionschefs und Mis-
 
 sionschefinnen werden nach Beendigung ihres Einsatzes in internationalen Organisationen in der Funktion, die sie vor ihrer Beurlaubung innehatten, oder in einer
 anderen ihnen zumutbaren Funktion eingesetzt. Ist dies nicht möglich, so wird ihnen
-gestützt auf Artikel 10 Absatz 3 Buchstabe e BPG gekündigt und eine Abgangsentschädigung von bis zu einem Jahreslohn ausgerichtet.219
+gestützt auf Artikel 10 Absatz 3 Buchstabe e BPG gekündigt und eine Abgangsentschädigung von bis zu einem Jahreslohn ausgerichtet.235
 
-4a. Kapitel:220 Berufliche Vorsorge
+4a. Kapitel:236 Berufliche Vorsorge
 1. Abschnitt: Massgebender Lohn
 Art. 88a
 
@@ -3509,38 +3569,36 @@ Versicherbarer Lohn
 1 Bei PUBLICA versichert werden im Rahmen der reglementarischen Bestimmun-
 
 gen der Lohn sowie die Lohnbestandteile nach Anhang 2. Nicht versichert werden
-die Leistungen des Arbeitgebers nach den Artikeln 81–83.221
-2 Wird einer angestellten Person nach Artikel 52a keine Teuerungszulage ausgerich-
+die Leistungen des Arbeitgebers nach den Artikeln 81–83.237
 
-tet oder wird ihr Lohn nach Artikel 56 Absätze 2 oder 3 herabgesetzt, so bleibt der
-bisherige versicherbare Lohn bis zu dem Zeitpunkt unverändert, in dem die Teue-
-
-215
-216
-217
-218
+231
+232
+233
+234
 
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
 SR 192.12
 Eingefügt durch Anhang Ziff. 4 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 6657).
-219 Eingefügt durch Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
+235 Eingefügt durch Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4397).
-220 Eingefügt durch Ziff. I der V vom 15. Juni 2007, in Kraft seit 1. Juli 2008
+236 Eingefügt durch Ziff. I der V vom 15. Juni 2007, in Kraft seit 1. Juli 2008
 (AS 2007 2871, 2008 577).
-221 Fassung gemäss Ziff. II 3 der V über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2181).
 
-49
+50
+
+Bundespersonalverordnung
 
 172.220.111.3
 
-Bundesrat und Bundesverwaltung
+2 Wird einer angestellten Person nach Artikel 52a keine Teuerungszulage ausgerich-
 
-rungszulage wieder ausgerichtet wird oder der Lohnanspruch bei Krankheit oder
-Unfall erlischt.222
-3 …223
-4 …224
+tet oder wird ihr Lohn nach Artikel 56 Absätze 2 oder 3 herabgesetzt, so bleibt der
+bisherige versicherbare Lohn bis zu dem Zeitpunkt unverändert, in dem die Teuerungszulage wieder ausgerichtet wird oder der Lohnanspruch bei Krankheit oder
+Unfall erlischt.238
+3 …239
+4 …240
 
 Art. 88b
 
@@ -3577,30 +3635,29 @@ Arbeitgeberbeiträge oder die Risikoprämie nicht mehr, so meldet sie den Urlaub
 PUBLICA. Die angestellte Person kann den bisherigen Versicherungsschutz aufrechterhalten, indem sie nebst den eigenen Sparbeiträgen auch die Sparbeiträge des
 Arbeitgebers und die Risikoprämie bezahlt, oder die Versicherung auf die Risiken
 Tod und Invalidität beschränken.
-4 Die während des Urlaubs von der angestellten Person geschuldeten Beiträge wer-
+237
 
-den ihr nach der Wiederaufnahme der Arbeit vom Lohn abgezogen.
-
-222
-223
-
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Aug. 2014
+Fassung gemäss Ziff. II 3 der V über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+238 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+239 Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 1. Aug. 2014
 (AS 2014 2171).
-224 Aufgehoben durch Ziff. I der V vom 12. Okt. 2016, mit Wirkung seit 1. Dez. 2016
+240 Aufgehoben durch Ziff. I der V vom 12. Okt. 2016, mit Wirkung seit 1. Dez. 2016
 (AS 2016 3637).
 
-50
-
-Bundespersonalverordnung
+51
 
 172.220.111.3
 
-Art. 88dbis 225 Weiterführung der Vorsorge nach Lohnreduktion
+Bundesrat und Bundesverwaltung
+
+4 Die während des Urlaubs von der angestellten Person geschuldeten Beiträge wer-
+
+den ihr nach der Wiederaufnahme der Arbeit vom Lohn abgezogen.
+Art. 88dbis 241 Weiterführung der Vorsorge nach Lohnreduktion
 1 Wird der versicherbare Lohn einer angestellten Person nach dem 58. Altersjahr um
 
 höchstens die Hälfte reduziert, so kann auf ihr Verlangen die Vorsorge für den
-bisherigen Versicherungsschutz aufrechterhalten werden (Art. 33a BVG226), indem
+bisherigen Versicherungsschutz aufrechterhalten werden (Art. 33a BVG242), indem
 sie neben den eigenen Sparbeiträgen auch die Sparbeiträge des Arbeitgebers und die
 Risikoprämie auf dem der Lohnreduktion entsprechenden Anteil des bisherigen
 versicherten Verdienstes bezahlt.
@@ -3612,8 +3669,8 @@ Lohnreduktion entsprechenden Anteil nicht.
 
 kann sie sich zulasten der Personalkredite bis höchstens zur Hälfte an den Sparbeiträgen und an der Risikoprämie für die Weiterführung der Vorsorge beteiligen.
 Die Kostenbeteiligung kann befristet werden.
-Art. 88dter 227 Weiterführung der Vorsorge nach Vollendung des 65. Altersjahres
-Vereinbaren der Arbeitgeber und die angestellte Person eine Fortsetzung des Anstellungsverhältnisses über das 65. Altersjahr hinaus, so kann auf Verlangen der angestellten Person ihre Altersvorsorge bis zum Ende der Erwerbstätigkeit, höchstens jedoch bis zur Vollendung des 70. Altersjahres weitergeführt werden (Art. 33 BVG228).
+Art. 88dter 243 Weiterführung der Vorsorge nach Vollendung des 65. Altersjahres
+Vereinbaren der Arbeitgeber und die angestellte Person eine Fortsetzung des Anstellungsverhältnisses über das 65. Altersjahr hinaus, so kann auf Verlangen der angestellten Person ihre Altersvorsorge bis zum Ende der Erwerbstätigkeit, höchstens jedoch bis zur Vollendung des 70. Altersjahres weitergeführt werden (Art. 33 BVG244).
 In diesem Fall finanziert die zuständige Stelle die Sparbeiträge des Arbeitgebers.
 Art. 88e
 
@@ -3622,7 +3679,16 @@ Berufsinvalidität
 
 1 Die zuständige Stelle nach Artikel 2 beantragt bei PUBLICA die Ausrichtung einer
 
-Berufsinvalidenleistung für angestellte Personen, wenn:229
+Berufsinvalidenleistung für angestellte Personen, wenn:245
+
+241
+242
+243
+244
+245
+
+52
+
 a.
 
 sie das 50. Altersjahr vollendet haben;
@@ -3632,17 +3698,6 @@ b.
 der ärztliche Dienst auf Antrag der zuständigen Stelle nach Artikel 2 feststellt, dass sie aus gesundheitlichen Gründen nicht oder nur noch teilweise
 fähig sind, ihre bisherige oder eine andere zumutbare Beschäftigung auszuüben;
 
-c.230 ein rechtskräftiger Entscheid der zuständigen IV-Stelle vorliegt, wonach
-kein Anspruch oder nur ein Teilanspruch auf eine Rente nach dem Bundesgesetz vom 19. Juni 1959231 über die Invalidenversicherung (IVG) besteht;
-und
-225
-226
-227
-228
-229
-230
-231
-
 Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5793).
 SR 831.40
@@ -3650,27 +3705,27 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5793).
 SR 831.40
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-SR 831.20
 
-51
+Bundespersonalverordnung
 
 172.220.111.3
-d.
 
-Bundesrat und Bundesverwaltung
+c.246 ein rechtskräftiger Entscheid der zuständigen IV-Stelle vorliegt, wonach
+kein Anspruch oder nur ein Teilanspruch auf eine Rente nach dem Bundesgesetz vom 19. Juni 1959247 über die Invalidenversicherung (IVG) besteht;
+und
+d.
 
 Eingliederungsmassnahmen nach Artikel 11a ohne ihr Verschulden erfolglos
 geblieben sind.
 
 2 Die Einzelheiten des Anspruchs auf die Berufsinvalidenleistung sowie deren Art
 
-und Höhe werden im Vorsorgereglement vom 15. Juni 2007232 für die Angestellten
+und Höhe werden im Vorsorgereglement vom 15. Juni 2007248 für die Angestellten
 und die Rentenbeziehenden des Vorsorgewerks Bund (VRAB) geregelt.
 3 Für seine Angestellten im Flugdienst kann das VBS im Einvernehmen mit dem
 
 EFD von der Altersgrenze nach Absatz 1 Buchstabe a abweichen.
-Art. 88f233
+Art. 88f249
 
 Beteiligung des Arbeitgebers an der Finanzierung der
 Überbrückungsrente
@@ -3683,7 +3738,7 @@ a.
 
 freiwillig vorzeitig ganz oder teilweise pensioniert wird;
 
-b.234 unmittelbar vor der vorzeitigen Pensionierung mindestens fünf Jahre bei Arbeitgebern nach Artikel 2 Absatz 1 Buchstaben f oder g BPG oder in Verwaltungseinheiten nach Artikel 1 angestellt war; und
+b.250 unmittelbar vor der vorzeitigen Pensionierung mindestens fünf Jahre bei Arbeitgebern nach Artikel 2 Absatz 1 Buchstaben f oder g BPG oder in Verwaltungseinheiten nach Artikel 1 angestellt war; und
 c.
 
 die Ausrichtung einer ganzen oder halben Überbrückungsrente verlangt.
@@ -3701,39 +3756,42 @@ während der Anstellungsjahre und der prozentuale Anteil der zu beziehenden regl
 1 Buchstaben f und g BPG sowie in Verwaltungseinheiten nach Artikel 1, sofern sie
 nicht während mehr als drei Jahren unterbrochen werden. Angebrochene Anstellungsjahre werden nach Vollendung des sechsten Monats als ganze Anstellungsjahre
 angerechnet. Die Lehrzeit nach der Gesetzgebung über die Berufsbildung und die
-damit verbundenen Praktika werden nicht berücksichtigt.235
+damit verbundenen Praktika werden nicht berücksichtigt.251
+246
+247
+248
+249
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+SR 831.20
+SR 172.220.141.1
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2171).
+250 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2243).
+251 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2243).
+
+53
+
+172.220.111.3
+
+Bundesrat und Bundesverwaltung
+
 5 Die prozentuale Beteiligung des Arbeitgebers an der Finanzierung der Überbrü-
 
 ckungsrente richtet sich nach Anhang 1. Sie wird bei einer vorzeitigen Pensionierung nach dem vollendeten 62. Altersjahr für jedes Jahr, das bis zum vollendeten
 25. Anstellungsjahr fehlt, um einen Fünfundzwanzigstel gekürzt.
-
-232
-233
-
-SR 172.220.141.1
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2171).
-234 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2243).
-235 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2243).
-
-52
-
-Bundespersonalverordnung
-
-172.220.111.3
-
 6 Die Verwaltungseinheit, bei der die angestellte Person unmittelbar vor der vorzei-
 
 tigen Pensionierung gearbeitet hat, prüft die Anspruchsvoraussetzungen und berechnet den durchschnittlichen Beschäftigungsgrad dieser Person.
 
 3. Abschnitt: …
-Art. 88g–88j236
+Art. 88g–88j252
 
 4. Abschnitt: …
-Art. 88k237
-Art. 88l238
+Art. 88k253
+Art. 88l254
 
 5. Kapitel: Pflichten des Personals
 Art. 89
@@ -3753,21 +3811,22 @@ Dienstwohnung
 den dafür zu entrichtenden Betrag.
 2 Die Departemente regeln die Einzelheiten für ihren Bereich.
 
-236
+252
 
 Aufgehoben durch Art. 7 der V vom 20. Febr. 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien, mit Wirkung seit 1. Juli 2013 (AS 2013 771).
 Siehe jedoch die UeB in Art. 8 dieser V.
-237 Eingefügt durch Ziff. II 3 der V über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA vom 21. Mai 2008 (AS 2008 2181). Aufgehoben durch Ziff. I der
+253 Eingefügt durch Ziff. II 3 der V über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA vom 21. Mai 2008 (AS 2008 2181). Aufgehoben durch Ziff. I der
 V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4507).
-238 Eingefügt durch Ziff. I der V vom 24. Nov. 2010 (AS 2010 5793). Aufgehoben durch
+254 Eingefügt durch Ziff. I der V vom 24. Nov. 2010 (AS 2010 5793). Aufgehoben durch
 Ziff. I der V vom 20. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4397).
 
-53
+54
+
+Bundespersonalverordnung
+
+Art. 91255
 
 172.220.111.3
-Art. 91239
-
-Bundesrat und Bundesverwaltung
 
 Nebenbeschäftigung
 (Art. 23 BPG)
@@ -3776,9 +3835,9 @@ Nebenbeschäftigung
 
 gegen Entgelt ausgeübten Tätigkeiten, die sie ausserhalb ihres Arbeitsverhältnisses
 ausüben.
-1bis Unentgeltlich ausgeübte Tätigkeiten sind meldepflichtig, sofern Interessenkonflikte nicht ausgeschlossen werden können.240
+1bis Unentgeltlich ausgeübte Tätigkeiten sind meldepflichtig, sofern Interessenkonflikte nicht ausgeschlossen werden können.256
 2 Die Ausübung der Ämter und Tätigkeiten nach den Absätzen 1 und 1bis bedarf der
-Bewilligung, wenn:241
+Bewilligung, wenn:257
 
 a.
 
@@ -3821,30 +3880,30 @@ Ablieferungspflicht
 nisses mit dem Bund aus, so müssen sie ein damit erzieltes Einkommen dem Bund
 abliefern, soweit es zusammen mit ihrem Lohn in einem Kalenderjahr 110 Prozent
 
-239
+255
 
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6417).
-240 Eingefügt durch Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
+256 Eingefügt durch Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
 (AS 2012 4483).
-241 Fassung gemäss Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
+257 Fassung gemäss Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
 (AS 2012 4483).
 
-54
-
-Bundespersonalverordnung
+55
 
 172.220.111.3
 
+Bundesrat und Bundesverwaltung
+
 des Höchstbetrages der Lohnklasse nach Arbeitsvertrag übersteigt. Sie haben der
-zuständigen Stelle nach Artikel 2 alle notwendigen Angaben zu machen.242
+zuständigen Stelle nach Artikel 2 alle notwendigen Angaben zu machen.258
 2 Hat der Bund an der Ausübung einer Tätigkeit zu Gunsten Dritter ein wesentliches
 
 Interesse, so können die Angestellten von der Ablieferungspflicht ganz oder teilweise befreit werden.
 3 Das EFD regelt die Festsetzung des anrechenbaren Einkommens und die Art und
 
 Weise der Ablieferung.
-Art. 93243
+Art. 93259
 
 Annahme von Geschenken und sonstigen Vorteilen
 (Art. 21 Abs. 3 BPG)
@@ -3873,7 +3932,7 @@ der Eidgenossenschaft.
 4 In Zweifelsfällen klären die Angestellten mit den Vorgesetzten die Zulässigkeit der
 
 Annahme von Vorteilen ab.
-Art. 93a244
+Art. 93a260
 
 Einladungen
 (Art. 21 Abs. 3 BPG)
@@ -3883,20 +3942,20 @@ Einladungen
 oder ihre Handlungsfähigkeit beeinträchtigen könnte. Einladungen ins Ausland sind
 abzulehnen, ausser es liegt eine schriftliche Bewilligung der Vorgesetzten vor.
 
-242
+258
 
 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
-243 Fassung gemäss Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
+259 Fassung gemäss Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
 (AS 2012 4483).
-244 Eingefügt durch Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
+260 Eingefügt durch Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
 (AS 2012 4483).
 
-55
+56
+
+Bundespersonalverordnung
 
 172.220.111.3
-
-Bundesrat und Bundesverwaltung
 
 2 Angestellten, die an einem Beschaffungs- oder Entscheidprozess beteiligt sind, ist
 
@@ -3935,14 +3994,14 @@ Aufgaben oder in Ausübung ihrer Funktion gemacht haben und die sich auf ihre
 dienstlichen Aufgaben beziehen, nur äussern, wenn die zuständige Stelle nach
 Artikel 2 sie schriftlich dazu ermächtigt hat. Keine Ermächtigung ist erforderlich,
 wenn die Aussagen Tatsachen betreffen, die eine Anzeige- oder Meldepflicht der
-Angestellten nach Artikel 302 der Strafprozessordnung245 oder nach Artikel 22a
-Absätze 1 und 2 BPG begründen.246
+Angestellten nach Artikel 302 der Strafprozessordnung261 oder nach Artikel 22a
+Absätze 1 und 2 BPG begründen.262
 4 Vorbehalten
 
 bleibt Artikel 156 des Parlamentsgesetzes vom 13. Dezember
 
-2002247.248
-Art. 94a249
+2002263.264
+Art. 94a265
 
 Ausstand
 (Art. 20 BPG)
@@ -3952,23 +4011,23 @@ Ausstand
 einer Sache oder aus anderen Gründen befangen sein könnten. Der Anschein der
 Befangenheit genügt als Ausstandsgrund.
 
-245
-246
+261
+262
 
 SR 312.0
 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
-247 SR 171.10
-248 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+263 SR 171.10
+264 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
 (AS 2015 2243).
-249 Eingefügt durch Ziff. I der V vom 27. Nov. 2009 (AS 2009 6417). Fassung gemäss
+265 Eingefügt durch Ziff. I der V vom 27. Nov. 2009 (AS 2009 6417). Fassung gemäss
 Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012 (AS 2012 4483).
 
-56
-
-Bundespersonalverordnung
+57
 
 172.220.111.3
+
+Bundesrat und Bundesverwaltung
 
 2 Als Befangenheitsgründe gelten namentlich:
 
@@ -3988,8 +4047,8 @@ davon betroffen ist.
 rechtzeitig offen. In Zweifelsfällen entscheiden diese über den Ausstand.
 4 Für Angestellte, die eine Verfügung zu treffen oder diese vorzubereiten haben, gilt
 
-Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968250.
-Art. 94b251
+Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968266.
+Art. 94b267
 
 Karenzfrist
 
@@ -4022,20 +4081,21 @@ sind.
 
 frist erhaltenen Einkünfte, Entschädigungen und Vorsorgeleistungen der nach Artikel 2 zuständigen Stelle zu melden.
 6 Zu Unrecht bezogene Karenzfristentschädigungen müssen zurückerstattet werden.
-250
-251
+266
+267
+
+58
 
 SR 172.021
 Ursprünglich Art. 94a Abs. 2. Eingefügt durch Ziff. I der V vom 15. Aug. 2012
 (AS 2012 4483). Fassung gemäss Ziff. I 2 der Karenzfristverordnung vom 25. Nov. 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5019).
 
-57
+Bundespersonalverordnung
+
+Art. 94c268
 
 172.220.111.3
-Art. 94c252
-
-Bundesrat und Bundesverwaltung
 
 Eigengeschäfte
 (Art. 20 BPG)
@@ -4064,8 +4124,8 @@ für das Angestellte eine Drittperson einschalten, insbesondere um ihre Identit�
 
 4 Vorbehalten bleiben die Gesetzgebung zu den Finanzmarktinfrastrukturen und das
 
-Strafrecht.253
-Art. 94d254
+Strafrecht.269
+Art. 94d270
 
 Konkretisierung der Verhaltenspflichten
 (Art. 20 BPG)
@@ -4084,9 +4144,6 @@ Besondere Pflichten des im Ausland eingesetzten Personals
 1 Der Arbeitgeber kann von Angestellten, die im Ausland eingesetzt werden, verlan-
 
 gen zu melden, wenn sie:
-
-252
-
 a.
 
 Vereinen zugehören;
@@ -4099,25 +4156,27 @@ c.
 
 Texte veröffentlichen oder öffentliche Erklärungen abgeben.
 
+268
+
 Eingefügt durch Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
 (AS 2012 4483).
-253 Fassung gemäss Anhang 1 Ziff. 1 der Finanzmarktinfrastrukturverordnung vom
+269 Fassung gemäss Anhang 1 Ziff. 1 der Finanzmarktinfrastrukturverordnung vom
 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-254 Eingefügt durch Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
+270 Eingefügt durch Ziff. I der V vom 15. Aug. 2012, in Kraft seit 15. Sept. 2012
 (AS 2012 4483).
 
-58
-
-Bundespersonalverordnung
+59
 
 172.220.111.3
+
+Bundesrat und Bundesverwaltung
 
 2 Am Arbeitsort im Ausland dürfen die Angestellten kein öffentliches Amt beklei-
 
 den.
 3 Das EDA kann für Begleitpersonen der an einer schweizerischen Vertretung im
 
-Ausland eingesetzten Angestellten eine Melde- und Bewilligungspflicht für öffentliche Ämter im Ausland vorsehen.255
+Ausland eingesetzten Angestellten eine Melde- und Bewilligungspflicht für öffentliche Ämter im Ausland vorsehen.271
 Art. 96
 
 Aufhebung des Streikrechts
@@ -4139,14 +4198,11 @@ c.
 den der Versetzungspflicht unterstehenden, im Ausland tätigen Angestellten
 des EDA;
 
-d.
-
-dem Grenzwachtkorps und dem zivilen Zollpersonal;
-
-e.256 den Angehörigen des Überwachungsgeschwaders, des militärischen Flugsicherungspersonals und der Berufsformation der Militärischen Sicherheit.
+d.272 dem Grenzwachtkorps und dem Zollpersonal;
+e.273 den Angehörigen des Überwachungsgeschwaders, des militärischen Flugsicherungspersonals und der Berufsformation der Militärischen Sicherheit.
 
 6. Kapitel: Verletzung der arbeitsrechtlichen Pflichten
-Art. 97257
+Art. 97274
 Art. 98
 
 Disziplinaruntersuchung
@@ -4156,26 +4212,28 @@ Disziplinaruntersuchung
 
 bezeichnet die Person, die mit der Untersuchung beauftragt wird. Mit der Disziplinaruntersuchung können auch Personen ausserhalb der Bundesverwaltung betraut
 werden.
-2 Das erstinstanzliche Disziplinarverfahren wird durch das Verwaltungsverfahrens-
 
-gesetz vom 20. Dezember 1968258 geregelt.
-255
+271
 
 Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6417).
-256 Fassung gemäss Ziff. II 1 der V vom 5. Dez. 2003 über die Aufhebung und Änderung
+272 Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+273 Fassung gemäss Ziff. II 1 der V vom 5. Dez. 2003 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit der Neuregelung des militärischen Personals,
 in Kraft seit 1. Jan. 2004 (AS 2003 5011).
-257 Aufgehoben durch Ziff. II der V vom 10. Dez. 2004, mit Wirkung seit 1. Jan. 2005
+274 Aufgehoben durch Ziff. II der V vom 10. Dez. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 5251).
-258 SR 172.021
 
-59
+60
 
 172.220.111.3
 
-Bundesrat und Bundesverwaltung
+Bundespersonalverordnung
 
+2 Das erstinstanzliche Disziplinarverfahren wird durch das Verwaltungsverfahrens-
+
+gesetz vom 20. Dezember 1968275 geregelt.
 3 Mit
 
 Beendigung des Arbeitsverhältnisses endigt die Disziplinaruntersuchung
@@ -4203,7 +4261,7 @@ a.
 
 Verwarnung;
 
-b.259 …
+b.276 …
 c.
 
 Änderung des Aufgabenkreises.
@@ -4243,25 +4301,26 @@ nach der letzten Verletzung dieser Pflichten.
 durchgeführt wird oder solange über Rechtsmittel noch nicht entschieden ist, die in
 der Disziplinaruntersuchung ergriffen wurden.
 
-259
+275
+276
 
-60
-
+SR 172.021
 Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1515).
 
-Bundespersonalverordnung
-
-Art. 101
+61
 
 172.220.111.3
+Art. 101
+
+Bundesrat und Bundesverwaltung
 
 Haftung der Angestellten
 (Art. 25 BPG)
 
 Die Haftung der Angestellten für Schaden, den sie dem Bund oder einem Dritten
 zufügen, sowie das Verfahren zur Geltendmachung dieses Schadens richten sich
-nach dem Verantwortlichkeitsgesetz vom 14. März 1958260.
+nach dem Verantwortlichkeitsgesetz vom 14. März 1958277.
 Art. 102
 
 Strafrechtliche Verantwortlichkeit
@@ -4272,11 +4331,11 @@ Strafrechtliche Verantwortlichkeit
 einer strafbaren Handlung nach eidgenössischem oder kantonalem Strafrecht in Betracht kommt, überweisen die Departemente die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft.
 2 Die Einleitung von Strafverfahren gegen Angestellte richtet sich nach Artikel 7 der
 
-Verordnung vom 30. Dezember 1958261 zum Verantwortlichkeitsgesetz.
+Verordnung vom 30. Dezember 1958278 zum Verantwortlichkeitsgesetz.
 Art. 103
 
 Freistellung vom Dienst
-(Art. 25 BPG)262
+(Art. 25 BPG)279
 
 1 Ist eine korrekte Aufgabenerfüllung gefährdet, so kann die zuständige Stelle nach
 
@@ -4296,7 +4355,7 @@ ein laufendes Verfahren behindert wird.
 
 2 Sie kann zudem den Lohn und weitere Leistungen kürzen oder streichen.
 
-Art. 103a263
+Art. 103a280
 
 Freistellung nach Kündigung
 (Art. 25 BPG)
@@ -4304,16 +4363,18 @@ Freistellung nach Kündigung
 1 Wird das Arbeitsverhältnis durch die zuständige Stelle gekündigt, so kann diese
 
 die angestellte Person während der Kündigungsfrist nach Artikel 30a von der Arbeit
-freistellen, sofern das notwendige Vertrauen nicht mehr vorhanden ist.264
+freistellen, sofern das notwendige Vertrauen nicht mehr vorhanden ist.281
 2 Die angestellte Person muss ein bei anderen Arbeit- oder Auftraggebern erzieltes
 
 Ersatzeinkommen melden. Dieses Einkommen wird vom Lohn abgezogen.
 
-260
-261
-262
-263
-264
+277
+278
+279
+280
+281
+
+62
 
 SR 170.32
 SR 170.321
@@ -4322,23 +4383,21 @@ Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2
 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
 (AS 2015 2243).
 
-61
+Bundespersonalverordnung
 
 172.220.111.3
 
-Bundesrat und Bundesverwaltung
-
-7. Kapitel:265
+7. Kapitel:282
 Massnahmen und Leistungen des Arbeitgebers in besonderen Fällen
 1. Abschnitt: Umstrukturierungen und Reorganisationen
 Art. 104
 
 Grundsätze
-(Art. 31 Abs. 5 BPG)266
+(Art. 31 Abs. 5 BPG)283
 
 1 Die Departemente setzen alles daran, Massnahmen zur Umstrukturierung oder zur
 Reorganisation von Verwaltungseinheiten oder Tätigkeitsbereichen, die die Kündigung einer oder mehreren angestellten Personen oder den Umbau oder Abbau einer
-oder mehrerer Stellen vorsehen, sozialverträglich und ökonomisch umzusetzen.267
+oder mehrerer Stellen vorsehen, sozialverträglich und ökonomisch umzusetzen.284
 2 Die
 
 Verwaltungseinheiten führen einen Stellenabbau so durch, dass möglichst
@@ -4367,28 +4426,28 @@ b.
 für den Hin- und Rückweg zwischen Wohn- und Arbeitsort mit den öffentlichen Verkehrsmitteln insgesamt höchstens vier Stunden benötigt werden;
 und
 
-c.268 die angestellte Person nach Abschluss der Einführung und unter Berücksichtigung von Vorbildung, Sprache und Alter in der Lage ist, die Leistungsund Verhaltensziele auf der Ebene der Beurteilungsstufe 3 zu erreichen.
+c.285 die angestellte Person nach Abschluss der Einführung und unter Berücksichtigung von Vorbildung, Sprache und Alter in der Lage ist, die Leistungsund Verhaltensziele auf der Ebene der Beurteilungsstufe 3 zu erreichen.
 2 In Abweichung von Absatz 1 Buchstabe a ist für Angestellte, die das 55. Altersjahr
 
 vollendet haben und deren Stelle in den Lohnklassen 24 oder höher eingereiht ist,
 eine Stelle in der Bundesverwaltung zumutbar, wenn diese höchstens fünf Lohnklassen tiefer eingereiht ist.
 
-265
+282
 
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
 (AS 2014 2171).
-266 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+283 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
 (AS 2016 3637).
-267 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+284 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
 (AS 2016 3637).
-268 Fassung gemäss Ziff. I der V vom 15. Okt. 2014, in Kraft seit 1. Jan. 2015
+285 Fassung gemäss Ziff. I der V vom 15. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3403).
 
-62
-
-Bundespersonalverordnung
+63
 
 172.220.111.3
+
+Bundesrat und Bundesverwaltung
 
 3 Stellen ausserhalb der Bundesverwaltung sind zumutbar, wenn die allgemeinen
 
@@ -4446,17 +4505,17 @@ Auflösung des Arbeitsverhältnisses
 so kündigt der Arbeitgeber das Arbeitsverhältnis gestützt auf Artikel 10 Absatz 3
 Buchstabe d BPG.
 
-63
+64
+
+Bundespersonalverordnung
 
 172.220.111.3
-
-Bundesrat und Bundesverwaltung
 
 3 Kann innerhalb von sechs Monaten nach Unterzeichnung der Vereinbarung keine
 
 andere zumutbare Stelle gefunden werden, so kündigt der Arbeitgeber das Arbeitsverhältnis gestützt auf Artikel 10 Absatz 3 Buchstabe e BPG.
-Art. 104f269
-Art. 105270
+Art. 104f286
+Art. 105287
 
 Massnahmen und Leistungen
 (Art. 31 Abs. 5 BPG)
@@ -4501,7 +4560,7 @@ gestaffelte Reduktion des Ortzuschlags während höchstens vier Jahren, sofern d
 
 analog anwendbar, sofern diese Verordnung keine eigene entsprechende Regelung
 vorsieht.
-Art. 105a271
+Art. 105a288
 
 Vorzeitige Pensionierung als Folge von Umstrukturierungen und
 Reorganisationen
@@ -4513,20 +4572,20 @@ Falle von Umstrukturierungen und Reorganisationen kann eine angestellte
 Person unter den folgenden Bedingungen vorzeitig ganz oder teilweise pensioniert
 werden:
 
-269
+286
 
 Aufgehoben durch Ziff. I der V vom 12. Okt. 2016, mit Wirkung seit 1. Dez. 2016
 (AS 2016 3637).
-270 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+287 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
 (AS 2016 3637).
-271 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+288 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
 (AS 2016 3637).
 
-64
-
-Bundespersonalverordnung
+65
 
 172.220.111.3
+
+Bundesrat und Bundesverwaltung
 
 a.
 
@@ -4574,7 +4633,7 @@ Es soll eine nachhaltige Nachfolgeregelung umgesetzt werden.
 3 Die vorzeitigen Pensionierungen werden im Einvernehmen mit dem EPA vorge-
 
 nommen. Diese Bestimmung gilt nicht für das VBS.
-Art. 105b272
+Art. 105b289
 
 Leistungen bei vorzeitiger Pensionierung
 (Art. 31 Abs. 5 BPG)
@@ -4589,6 +4648,9 @@ neben ihrer reglementarischen Altersrente die vom Arbeitgeber vollständig finan
 3 Der Arbeitgeber kann aus triftigen Gründen zusätzlich zur vorzeitigen Teil- oder
 
 Vollpensionierung die folgenden Leistungen erbringen:
+
+289
+
 a.
 
 eine Beteiligung an den Kosten für die Weiterführung der Vorsorge nach Artikel 88dbis Absatz 3;
@@ -4596,28 +4658,22 @@ eine Beteiligung an den Kosten für die Weiterführung der Vorsorge nach Artikel
 b.
 
 eine Beteiligung am Einkauf zur Erhöhung der Altersrente nach Artikel 32a
-VRAB273;
-
-272
+VRAB290;
 
 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
 (AS 2016 3637).
-273 SR 172.220.141.1
+290 SR 172.220.141.1
 
-65
+66
+
+Bundespersonalverordnung
 
 172.220.111.3
 
-Bundesrat und Bundesverwaltung
-
-c.274 vollständige oder teilweise Übernahme der auf das Renteneinkommen entfallenden Beiträge nach Artikel 28 der Verordnung vom 31. Oktober 1947275
-über die Alters- und Hinterlassenenversicherung, längstens aber bis zum Erreichen der Altersgrenze nach Artikel 21 AHVG276;
-d.
-
-eine höhere Beteiligung an der Finanzierung der Überbrückungsrente, als
-nach Anhang 1 vorgesehen ist.
-
-Art. 105c277
+c.291 vollständige oder teilweise Übernahme der auf das Renteneinkommen entfallenden Beiträge nach Artikel 28 der Verordnung vom 31. Oktober 1947292
+über die Alters- und Hinterlassenenversicherung, längstens aber bis zum Erreichen der Altersgrenze nach Artikel 21 AHVG293;
+d.294 …
+Art. 105c295
 
 Finanzierung
 
@@ -4638,7 +4694,7 @@ finanzierte Teil der Altersrente und der Überbrückungsrente wird vom Arbeitgeb
 Artikel 105b Absätze 1 und 2 mit dem Voranschlag.
 5 Die Absätze 3 und 4 gelten nicht für das VBS.
 
-Art. 105d278
+Art. 105d296
 
 Sozialplan
 (Art. 31 Abs. 4 BPG)
@@ -4653,53 +4709,53 @@ Stellen zur Folge haben, wird ein Sozialplan erlassen.
 den Personalverbänden unterzeichnet.
 4 Die Finanzierung der Massnahmen und Leistungen erfolgt analog Artikel 105c.
 
-274
-275
-276
-277
-278
-
-66
+291
+292
+293
+294
+295
+296
 
 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4507).
 SR 831.101
 SR 831.10
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6737).
 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
 (AS 2016 3637).
 Eingefügt durch Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
 (AS 2016 3637).
 
-Bundespersonalverordnung
+67
 
 172.220.111.3
 
+Bundesrat und Bundesverwaltung
+
 2. Abschnitt:
 Leistungen des Arbeitgebers zur sozialen Sicherung des Personals bei
-einvernehmlicher Auflösung des Arbeitsverhältnisses279
+einvernehmlicher Auflösung des Arbeitsverhältnisses297
 Art. 106
 
 Leistungen bei einvernehmlicher Auflösung des Arbeitsverhältnisses
-(Art. 19 Abs. 4 BPG)280
+(Art. 19 Abs. 4 BPG)298
 
 1 Der Arbeitgeber kann der angestellten Person, die das 60. Altersjahr vollendet hat,
-die Leistungen nach Artikel 105 und 105b Absatz 3 auch dann erbringen, wenn:281
+die Leistungen nach Artikel 105 und 105b Absatz 3 sowie eine höhere Beteiligung
+an der Finanzierung der Überbrückungsrente, als nach Anhang 1 vorgesehen ist,
+auch dann erbringen, wenn:299
 
 a.
 
 das Arbeitsverhältnis aus betrieblichen oder personalpolitischen Gründen
 einvernehmlich aufgelöst wird; und
 
-b.
-
-kein Kündigungsgrund nach Artikel 10 Absatz 3 oder 4 BPG vorliegt.
-
+b.300 kein Kündigungsgrund nach Artikel 10 Absatz 3 Buchstaben a–d und f oder
+Absatz 4 BPG vorliegt.
 2 Betriebliche oder personalpolitische Gründe bestehen namentlich dann, wenn:
 
-a.
-
-die Voraussetzungen für die Anwendung des Sozialplanes nicht erfüllt sind;
-
+a.301 …
 b.
 
 beabsichtigt wird, die Stelle aufzuheben;
@@ -4723,6 +4779,29 @@ vom zuständigen Departement im Einvernehmen mit dem EPA festgelegt und dem
 Personalkredit der Verwaltungseinheit belastet, die die Auflösung veranlasst hat.
 2 Sie dürfen insgesamt einen Jahreslohn nicht übersteigen.
 
+297
+298
+299
+300
+301
+
+68
+
+Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+(AS 2016 3637).
+Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+(AS 2016 3637).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6737).
+
+Bundespersonalverordnung
+
+172.220.111.3
+
 8. Kapitel: Mitwirkung und Sozialpartnerschaft
 Art. 107
 
@@ -4734,28 +4813,12 @@ Sozialpartnerschaft
 
 ten Angelegenheiten insbesondere bei Umstrukturierungen oder Reorganisationen
 werden sie frühzeitig und umfassend informiert; gegebenenfalls werden mit ihnen
-Verhandlungen geführt.282
-279
-
-Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
-(AS 2016 3637).
-280 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
-(AS 2016 3637).
-281 Fassung gemäss Ziff. I der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
-(AS 2016 3637).
-282 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-
-67
-
-172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
+Verhandlungen geführt.302
 3 Der Vorsteher oder die Vorsteherin des EFD schliesst im Rahmen der bundesrät-
 
 lichen Vorgaben mit den anerkannten Bundespersonalverbänden periodisch eine
 Absichtserklärung bezüglich der Zusammenarbeit und den personalpolitischen
-Zielen; sie wird dem Personal zur Kenntnis gebracht.283
+Zielen; sie wird dem Personal zur Kenntnis gebracht.303
 4 Das EFD nimmt die Rolle als Sozialpartner der anerkannten Bundespersonalver-
 
 bände wahr, wenn die Bundesverwaltung oder mehrere Teile davon betroffen sind.
@@ -4781,14 +4844,29 @@ Begleitung bezieht sich grundsätzlich auf überindividuelle Daten zu allen
 Funktionen und Lohnklassen. Als überindividuelle Daten gelten anonymisierte,
 verallgemeinerte Aussagen über die Anwendung der Bestimmungen bezüglich Mitarbeitergespräch, Personalbeurteilung und Entlöhnung.
 
-4 …284
+4 …304
 5 Zur
 
 Behandlung von Einzelfällen kann der Begleitausschuss einen paritätisch
 zusammengesetzten Ausschuss einsetzen. Diesem können auch Personen angehören,
 die nicht Mitglied des Begleitausschusses sind. Der paritätische Ausschuss gibt seine
 Empfehlungen zu Handen des Begleitausschusses ab.
+
+302
+303
+304
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1515).
+
+69
+
+172.220.111.3
 Art. 109
+
+Bundesrat und Bundesverwaltung
 
 Personalkommissionen
 (Art. 33 Abs. 4 BPG)
@@ -4799,26 +4877,12 @@ ten und dem Personal zu fördern, können Personalkommissionen gebildet werden,
 wenn die Mehrheit der Angestellten der Verwaltungseinheit dies wünscht.
 2 Die Departemente bestimmen das Wahlverfahren. Sie können diese Kompetenz an
 
-die Ämter oder die ihnen gleichzustellenden Organisationseinheiten delegieren.285
+die Ämter oder die ihnen gleichzustellenden Organisationseinheiten delegieren.305
 3 Die Personalkommissionen begutachten zuhanden der Geschäftsleitungen:
 
 a.
 
-283
-284
-
 allgemeine Personalfragen ihrer Verwaltungseinheiten;
-
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 1515).
-285 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-
-68
-
-Bundespersonalverordnung
-
-172.220.111.3
 
 b.
 
@@ -4829,17 +4893,43 @@ c.
 
 Anregungen zu Gesundheits- und Ausbildungsfragen.
 
-9. Kapitel: Verjährung286
-Art. 110287
-Art. 111288
-Art. 112289
+9. Kapitel: Verjährung306
+Art. 110307
+Art. 111308
+Art. 112309
 Art. 113
 
-…290
+…310
 (Art. 34 BPG)
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 OR291.
+den Artikeln 127 und 128 OR311.
+
+305
+306
+307
+308
+309
+310
+311
+
+70
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1515).
+Aufgehoben durch Anhang Ziff. 1 der V vom 7. Sept. 2005, mit Wirkung seit 1. Jan. 2007
+(AS 2005 4595).
+Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1515).
+Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1515).
+SR 220
+
+Bundespersonalverordnung
+
+172.220.111.3
 
 10. Kapitel: Ausführungsbestimmungen
 Art. 114
@@ -4855,14 +4945,6 @@ Eidgenössisches Departement für Auswärtige Angelegenheiten
 
 das der Versetzungspflicht unterstehende und das im Ausland eingesetzte Personal
 erlassen im Bereich von:
-
-286
-287
-288
-289
-290
-291
-
 a.
 
 Artikel 15–17: Mitarbeitergespräch und Personalbeurteilung;
@@ -4879,20 +4961,6 @@ d.
 
 Artikel 43: Ortszuschlag;
 
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 1515).
-Aufgehoben durch Anhang Ziff. 1 der V vom 7. Sept. 2005, mit Wirkung seit 1. Jan. 2007
-(AS 2005 4595).
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 1515).
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 1515).
-SR 220
-
-69
-
-172.220.111.3
 e.
 
 Artikel 44: Teuerungsausgleich;
@@ -4901,14 +4969,12 @@ f.
 
 Artikel 46: Funktionszulagen;
 
-Bundesrat und Bundesverwaltung
-
-g.292 Artikel 49: Leistungsprämien;
+g.312 Artikel 49: Leistungsprämien;
 h.
 
 Artikel 52: Funktionsbewertung;
 
-hbis.293 Artikel 52a: Tieferbewertung einer Funktion;
+hbis.313 Artikel 52a: Tieferbewertung einer Funktion;
 i.
 
 Artikel 53: Bewertungsstellen;
@@ -4921,7 +4987,7 @@ k.
 
 Artikel 64: Arbeitszeit;
 
-kbis.294 Artikel 64a Vertrauensarbeitszeit;
+kbis.314 Artikel 64a Vertrauensarbeitszeit;
 l.
 
 Artikel 65: Mehrarbeit und Überzeit;
@@ -4935,27 +5001,13 @@ o.
 
 Artikel 68: Urlaub;
 
-obis.295 Artikel 75a Absatz 2: Familienergänzende Kinderbetreuung;
-oter.296 Artikel 75b: Anspruch auf Vergütung von Kosten der familienergänzenden Kinderbetreuung;
-p.297 Artikel 78 Absatz 2 Buchstabe k: Ausrichtung von Entschädigungen an Personal der DEZA;
-q.298 Artikel 78 Absatz 2bis: Entschädigungen an Personal der DEZA bei Beendigung des Arbeitsverhältnisses im gegenseitigen Einvernehmen;
-r. und s.299 …
-3 Bei der Festlegung der Abgeltungen und sonstiger Massnahmen zugunsten des
-
-Personals nach den Artikeln 63 und 81–88 wird der persönlichen Situation des
-entsandten Personals Rechnung getragen. In den Ausführungsbestimmungen bestimmt das EDA im Einvernehmen mit dem EFD, inwieweit über die Familienangehörigen hinaus weitere Begleitpersonen zu berücksichtigen sind, und ordnet die
-Einzelheiten.
-
-292
-293
-294
-295
-296
-297
-298
-299
-
-70
+obis.315 Artikel 75a Absatz 2: Familienergänzende Kinderbetreuung;
+oter.316 Artikel 75b: Anspruch auf Vergütung von Kosten der familienergänzenden Kinderbetreuung;
+312
+313
+314
+315
+316
 
 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
 des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
@@ -4966,20 +5018,26 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5793).
 Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5793).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Aufgehoben durch Ziff. I der V vom 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 5793).
 
-Bundespersonalverordnung
+71
 
 172.220.111.3
 
+Bundesrat und Bundesverwaltung
+
+p.317 Artikel 78 Absatz 2 Buchstabe k: Ausrichtung von Entschädigungen an Personal der DEZA;
+q.318 Artikel 78 Absatz 2bis: Entschädigungen an Personal der DEZA bei Beendigung des Arbeitsverhältnisses im gegenseitigen Einvernehmen;
+r. und s.319 …
+3 Bei der Festlegung der Abgeltungen und sonstiger Massnahmen zugunsten des
+
+Personals nach den Artikeln 63 und 81–88 wird der persönlichen Situation des
+entsandten Personals Rechnung getragen. In den Ausführungsbestimmungen bestimmt das EDA im Einvernehmen mit dem EFD, inwieweit über die Familienangehörigen hinaus weitere Begleitpersonen zu berücksichtigen sind, und ordnet die
+Einzelheiten.
 4 Das EDA erlässt im Einvernehmen mit dem EFD Bestimmungen über die Indexie-
 
 rung der Einsatzorte, abgestuft nach Schwierigkeit der Lebensbedingungen, wobei
 von 100 Indexpunkten für die Stadt Bern auszugehen ist, und legt jene Einsatzorte
-fest, an denen sehr schwierige Lebensbedingungen herrschen.300
+fest, an denen sehr schwierige Lebensbedingungen herrschen.320
 Art. 115
 
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz
@@ -4987,7 +5045,7 @@ und Sport (VBS)
 (Art. 37 BPG)
 
 Das VBS kann im Einvernehmen mit dem EFD abweichende Bestimmungen für das
-militärische Personal erlassen:301
+militärische Personal erlassen:321
 a.
 
 Artikel 4: Personalentwicklung und Ausbildung;
@@ -5008,10 +5066,12 @@ e.
 
 Artikel 48: Sonderzulagen;
 
-ebis.302Artikel
-
-60a: Reduktion des Beschäftigungsgrads nach der Geburt oder
+ebis.322Artikel 60a: Reduktion des Beschäftigungsgrads nach der Geburt oder
 Adoption; die Abweichung darf nur Angestellte betreffen, für die aus dienstlichen Gründen eine Reduktion des Beschäftigungsgrads nicht möglich ist.
+
+317
+318
+319
 
 f.
 
@@ -5025,6 +5085,20 @@ h.
 
 Artikel 67: Ferien;
 
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Aufgehoben durch Ziff. I der V vom 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5793).
+320 Eingefügt durch Art. 7 der V vom 20. Febr. 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien, in Kraft seit 1. Juli 2013 (AS 2013 771).
+321 Fassung gemäss Ziff. I der V vom 20. Nov. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 4397).
+322 Eingefügt durch Ziff. I der V vom 20. Nov. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 4397).
+
+72
+
+Bundespersonalverordnung
+
 i.
 
 Artikel 72: Spesen;
@@ -5034,6 +5108,8 @@ j.
 Artikel 102: Strafrechtliche Verantwortlichkeit.
 
 Art. 116
+
+172.220.111.3
 
 Eidgenössisches Finanzdepartement (EFD)
 (Art. 37 BPG)
@@ -5049,22 +5125,7 @@ a.
 
 für das Personal der Zollämter und des Grenzwachtkorps im Bereich von:
 1. Artikel 5: Kaderförderung und Managemententwicklung,
-
-300
-
-Eingefügt durch Art. 7 der V vom 20. Febr. 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien, in Kraft seit 1. Juli 2013 (AS 2013 771).
-301 Fassung gemäss Ziff. I der V vom 20. Nov. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 4397).
-302 Eingefügt durch Ziff. I der V vom 20. Nov. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 4397).
-
-71
-
-172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
-1bis.303 Artikel 10b Absätze 1, 2 Buchstabe d, 3 und 8: Gesundheitsschutz
+1bis.323 Artikel 10b Absätze 1, 2 Buchstabe d, 3 und 8: Gesundheitsschutz
 und Arbeitszeiten bei Einsätzen im Rahmen von festen Dienstplänen,
 2. Artikel 24: Arbeitsort und Mobilität,
 3. Artikel 64: Arbeitszeit,
@@ -5072,6 +5133,7 @@ und Arbeitszeiten bei Einsätzen im Rahmen von festen Dienstplänen,
 5. Artikel 69: Bewaffnung,
 6. Artikel 72: Spesen,
 7. Artikel 102: Strafrechtliche Verantwortlichkeit;
+
 b.
 
 für die Steuerinspektorinnen und Steuerinspektoren der Eidgenössischen
@@ -5081,13 +5143,32 @@ Steuerverwaltung in den Bereichen:
 3. Artikel 65: Mehrarbeit und Überzeit,
 4. Artikel 72: Spesen.
 
-c.304 für die Schatzungsexpertinnen und Schatzungsexperten des Bundesamtes für
+c.324 für die Schatzungsexpertinnen und Schatzungsexperten des Bundesamtes für
 Bauten und Logistik im Bereich der Spesen (Art. 72).
 
-11. Kapitel: Schlussbestimmungen305
-Art. 116a306
-Art. 116b307
-Art. 116c308
+11. Kapitel: Schlussbestimmungen325
+Art. 116a326
+
+323
+
+Eingefügt durch Ziff. I der V vom 12. Juni 2015 (AS 2015 2243). Fassung gemäss Ziff. I
+der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4507).
+324 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+325 Ursprünglich vor Art. 117. Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit
+1. Jan. 2005 (AS 2005 3).
+326 Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 3).
+Aufgehoben durch Ziff. II 3 der V über Änderungen des Bundesrechts infolge des
+Primatwechsels bei PUBLICA vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008
+(AS 2008 2181).
+
+73
+
+172.220.111.3
+
+Bundesrat und Bundesverwaltung
+
+Art. 116b327
+Art. 116c328
 
 Übergangsbestimmungen zur Änderung vom 15. Juni 2007
 (Art. 41a Abs. 1 BPG)
@@ -5096,41 +5177,13 @@ Art. 116c308
 
 deren Arbeitsverhältnis vor dem Inkrafttreten der Änderung vom
 15. Juni 2007 aufgrund einer vorzeitigen Pensionierung nach bisherigem Recht
-
-303
-304
-305
-306
-
-307
-308
-
-72
-
-Eingefügt durch Ziff. I der V vom 12. Juni 2015 (AS 2015 2243). Fassung gemäss Ziff. I
-der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4507).
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
-Ursprünglich vor Art. 117. Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit
-1. Jan. 2005 (AS 2005 3).
-Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 3).
-Aufgehoben durch Ziff. II 3 der V über Änderungen des Bundesrechts infolge des
-Primatwechsels bei PUBLICA vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008
-(AS 2008 2181).
-Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3). Aufgehoben durch Ziff. I
-der V vom 12. Juni 2015, mit Wirkung seit 1. Aug. 2015 (AS 2015 2243).
-Eingefügt durch Ziff. I der V vom 15. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2007 2871,
-2008 577). Siehe auch die UeB in Art. 8 der V vom 20. Febr. 2013 über die Pensionierung von Angehörigen der besonderen Personalategorien (SR 172.222.111.35).
-
-Bundespersonalverordnung
-
-172.220.111.3
-
 geendet hat, mit Ausnahme des versetzbaren Personals des EDA, haben Anspruch
-auf die Renten und Zusatzleistungen nach bisherigem Recht.309
+auf die Renten und Zusatzleistungen nach bisherigem Recht.329
+
 2 Bei Beginn des Vorruhestandsurlaubs nach Artikel 34 erhalten folgende Personen
 
 anstelle der Leistung nach Artikel 88h eine Abfindung in der Höhe von drei Vierteln
-des letzten Jahresgehalts:310
+des letzten Jahresgehalts:330
 a.
 
 Angestellte nach Artikel 33 Absatz 1 Buchstaben a und b, wenn sie im Zeitpunkt der vollständigen Inkraftsetzung des PUBLICA-Gesetzes das
@@ -5146,37 +5199,29 @@ vollendet haben.
 
 dung in der Höhe von drei Vierteln des letzten Jahresgehalts, wenn sie im Zeitpunkt
 der vollständigen Inkraftsetzung des PUBLICA-Gesetzes das 55. Altersjahr vollendet haben.
-4 Die Abfindung nach den Absätzen 2 und 3 wird im Rahmen des BVG311 zugunsten
+4 Die Abfindung nach den Absätzen 2 und 3 wird im Rahmen des BVG331 zugunsten
 des Altersguthabens an PUBLICA überwiesen oder auf Verlangen der versicherten
 Person bar ausbezahlt.
-5 Für Angestellte nach Absatz 2 wird Artikel 34a Absatz 2 nicht angewendet.312
+5 Für Angestellte nach Absatz 2 wird Artikel 34a Absatz 2 nicht angewendet.332
 
-Art. 116d313
+Art. 116d333
 
-Übergangsbestimmung zur Änderung vom 5. Dezember 2008
-(Art. 17 BPG)
+327
+328
 
-1 Ausgleichstage nach Artikel 64 Absatz 2 und freie Tage nach Artikel 66 Absatz 1,
+329
 
-die nicht bis zum 31. Dezember 2008 bezogen worden sind, können bis spätestens
-31. Dezember 2012 bezogen werden; danach entfallen sie entschädigungslos.
-Art. 116e314
+330
+331
+332
+333
 
-Übergangsbestimmungen zur Änderung vom 1. Mai 2013
+74
 
-1 Für die Berechnung der Treueprämie nach Artikel 73 Absatz 5 werden die vor dem
-
-Inkrafttreten der Änderung vom 1. Mai 2013 anerkannten Anstellungsjahre nach
-bisherigem Recht angerechnet.
-
-309
-
-310
-311
-312
-313
-314
-
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3). Aufgehoben durch Ziff. I
+der V vom 12. Juni 2015, mit Wirkung seit 1. Aug. 2015 (AS 2015 2243).
+Eingefügt durch Ziff. I der V vom 15. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2007 2871,
+2008 577). Siehe auch die UeB in Art. 8 der V vom 20. Febr. 2013 über die Pensionierung von Angehörigen der besonderen Personalategorien (SR 172.222.111.35).
 Art. 33 in der Fassung vom 3. Juli 2001 (AS 2001 2206), Abs. 1–3bis in der Fassung der
 V vom 5. Dez. 2003 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit der Neuregelung des militärischen Personals (AS 2003 5011); Art. 16 der V
 vom 2. Dez. 1991 über die Leistungen bei vorzeitigem Altersrücktritt von Bediensteten in
@@ -5186,29 +5231,28 @@ Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6417).
 SR 831.40
 Fassung gemäss Ziff. II 3 der V über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2181).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6411).
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6411). Aufgehoben durch
+Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6737).
 
-73
+Bundespersonalverordnung
+
+Art. 116e334
 
 172.220.111.3
 
-Bundesrat und Bundesverwaltung
+Übergangsbestimmungen zur Änderung vom 1. Mai 2013
 
+1 Für die Berechnung der Treueprämie nach Artikel 73 Absatz 5 werden die vor dem
+
+Inkrafttreten der Änderung vom 1. Mai 2013 anerkannten Anstellungsjahre nach
+bisherigem Recht angerechnet.
 2 Bei Aus- und Wiedereintritten der angestellten Person bei Verwaltungseinheiten
 
 nach Artikel 1 nach dem Inkrafttreten der Änderung vom 1. Mai 2013 werden die
 bisherigen Anstellungsjahre für die Berechnung der Treueprämie nicht mehr angerechnet.
-3 War die angestellte Person vor dem Inkrafttreten der Änderung vom 1. Mai 2013
+3 und 4 …335
 
-wegen Krankheit oder Unfall an der Arbeit verhindert, so wird die Dauer der Arbeitsverhinderung an die Frist von zwei Jahren nach Artikel 31a angerechnet.
-4 Erreicht die angestellte Person die Dreimonatsfrist der mindestens hälftigen Wie-
-
-deraufnahme der Arbeit nach Artikel 56 Absatz 5 des bisherigen Rechts erst nach
-Inkrafttreten der Änderung vom 1. Mai 2013, so wird die Arbeitsverhinderung nicht
-unterbrochen.
-Art. 116f315
+Art. 116f336
 
 Übergangsbestimmungen zur Änderung vom 20. Juni 2014
 
@@ -5222,24 +5266,44 @@ Angestellten, die beim Inkrafttreten der Änderung vom 20 Juni 2014 das 59. Alte
 3 Für die Berechnung der Überbrückungsrente nach Artikel 88f werden die vor dem
 
 Inkrafttreten dieser Änderung anerkannten Anstellungsjahre und der daraus ermittelte durchschnittliche Beschäftigungsgrad nach bisherigem Recht angerechnet.
+Art. 116g337
+
+Übergangsbestimmungen zur Änderung vom 22. November 2017
+
+1 Angestellten, die im Zeitpunkt des Inkrafttretens der Änderung vom 22. November
+
+2017 eine Arbeitsmarktzulage nach Artikel 50 erhalten, kann diese bis längstens am
+31. Dezember 2022 gewährt werden.
+2 Verwaltungseinheiten, deren Anteil an höher eingereihten Stellen nach Artikel 52
+
+Absatz 6 im Zeitpunkt des Inkrafttretens der Änderung vom 22. November 2017 von
+2 Prozent überschreitet, müssen die entsprechenden Stellen nicht tiefer einreihen.
+Sie dürfen aber weitere Stellen erst dann wieder höher einreihen, wenn dadurch der
+Höchstwert von 2 Prozent nicht überschritten wird.
 Art. 117
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-315
+334
+335
 
-74
-
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6737).
+336 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
 (AS 2014 2171).
+337 Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6737).
+
+75
 
 172.220.111.3
 
-Bundespersonalverordnung
+Bundesrat und Bundesverwaltung
 
-Anhang 1316
+Anhang 1338
 (Art. 88f Abs. 5)
 
 Prozentuale Beteiligung des Arbeitgebers an der Finanzierung
@@ -5290,28 +5354,24 @@ Alter bei Rücktritt
 45 %
 50 %
 
-316
+338
+
+76
 
 Eingefügt durch Ziff. II der V vom 15. Juni 2007 (AS 2007 2871, 2008 577). Fassung
 gemäss Ziff. II der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4507).
 
-75
+Bundespersonalverordnung
 
 172.220.111.3
-
-Bundesrat und Bundesverwaltung
-
-Anhang 2317
+Anhang 2339
 (Art. 88a Abs. 1)
 
 Bestandteile des versicherbaren Lohnes
-
-317
-
 a.
 
 der Monatslohn nach Artikel 36 und der Monatslohn von Angestellten des
-Bundes nach Artikel 12 Absatz 2 PVFMH318, höchstens jedoch der Monatslohn des Stammdepartements, die Lohnentwicklung nach Artikel 39 Absätze
+Bundes nach Artikel 12 Absatz 2 PVFMH340, höchstens jedoch der Monatslohn des Stammdepartements, die Lohnentwicklung nach Artikel 39 Absätze
 1–5 und die ausserordentlichen Lohnanpassungen nach Artikel 40 bis zum
 Höchstbetrag der Lohnklasse;
 
@@ -5361,19 +5421,21 @@ l.
 
 der massgebende Jahreslohn nach Artikel 21 Absatz 2 PVFMH.
 
+339
+
 Eingefügt durch Ziff. II 3 der V über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA vom 21. Mai 2008 (AS 2008 2181). Bereinigt gemäss Ziff. I 1
 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem des Bundespersonals
 (AS 2008 5643), Ziff. I der V vom 1. Mai 2013 (AS 2013 1515) und vom 12. Juni 2015,
 in Kraft seit 1. Aug. 2015 (AS 2015 2243).
-318 SR 172.220.111.9
+340 SR 172.220.111.9
 
-76
+77
 
 172.220.111.3
 
-Bundespersonalverordnung
+Bundesrat und Bundesverwaltung
 
-Anhang 3319
+Anhang 3341
 (Art. 79 Abs. 1bis)
 
 Bemessung der Entschädigung bei einer
@@ -5442,15 +5504,9 @@ satz 1 ermittelte Abgangsentschädigung auf maximal 12 Monatslöhne erhöht werd
 von drei Jahren nicht übersteigen.
 5 Angebrochene Anstellungs- und Lebensjahre werden aufgerundet.
 
-319
-
-Eingefügt durch Ziff. II der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
-(AS 2016 3637).
-
-77
-
-172.220.111.3
+341
 
 78
 
-Bundesrat und Bundesverwaltung
+Eingefügt durch Ziff. II der V vom 12. Okt. 2016, in Kraft seit 1. Dez. 2016
+(AS 2016 3637).
