@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/1311/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/1460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens
 
 (BbO)
 
-vom 25.11.2014 (Stand 01.08.2016)
+vom 25.11.2014 (Stand 01.01.2018)
 
 # 1. Kantonale Organisation
 
@@ -84,26 +84,30 @@ vom 25.11.2014 (Stand 01.08.2016)
 
 <sup>3</sup> Das Gewerbliche Bildungszentrum Weinfelden und das Bildungszentrum für Technik Frauenfeld führen Brückenangebote. \*
 
-###### § 6 Berufsschulkommissionen
+<sup>4</sup> Das Bildungszentrum für Bau und Mode Kreuzlingen führt das niederschwellige Ausbildungsangebot. \*
 
-<sup>1</sup> Die Berufsschulkommissionen beraten und beaufsichtigen die Bildungszentren.
+<sup>5</sup> Das Gewerbliche Bildungszentrum Weinfelden führt den kantonalen Integrationskurs 1b und das Bildungszentrum für Technik Frauenfeld sowie das Bildungszentrum Arbon führen die kantonalen Integrationskurse 2. \*
+
+###### § 6 Berufsfachschulkommissionen \*
+
+<sup>1</sup> Die Berufsfachschulkommissionen beraten und beaufsichtigen die Bildungszentren. \*
 
 <sup>2</sup> Sie erfüllen namentlich folgende Aufgaben:
 
-- 1. Kontrolle über die Umsetzung der eidgenössischen und kantonalen Erlasse, insbesondere durch Schulbesuche;
-- 2. Beurteilung der Qualität und der Entwicklung der fachlichen Angebote;
-- 3. Beratung bei den strategischen Zielen der Schule;
-- 4. Beratung und Unterstützung der Schulleitung und der Lehrpersonen, namentlich in fachlichen und personellen Belangen;
-- 5. Beratung der Schulleitung bezüglich Leistungsauftrag, Budget und Rechnung;
-- 6. Beratung der Schulleitung in schulorganisatorischen Fragen;
-- 7. Einsetzen von Funktionsverantwortlichen und Wahl von Fachausschüssen;
-- 8. Beratung des Rektors oder der Rektorin bei der Anstellung und Entlassung von Lehrpersonen sowie bei der Lehrerbeurteilung;
-- 9. Antragstellung für die Ernennung und Entlassung von Schulleitungsmitgliedern;
-- 10. Antrag für Sanktionen gegen Lehrbetriebe.
+- 1. \* Kontrolle über die Umsetzung der eidgenössischen und kantonalen Erlasse, insbesondere durch Unterrichtsbesuche und Überprüfung der Bildungsangebote;
+- 2. \* Überprüfung der Umsetzung von Qualitätsvorgaben und Beratung über die Qualitätsentwicklung und -sicherung;
+- 3. \* Überprüfung des Schulklimas durch Teilnahme an Schulanlässen, insbesondere Konventen oder Fachausschüssen;
+- 4. \* …
+- 5. \* Beratung und Unterstützung des Rektors oder der Rektorin und des Chefs oder der Chefin des Amtes in schulorganisatorischen, strategischen und fachbezogenen Belangen, wie:
+  -  Erarbeitung strategischer Ziele im Zusammenhang mit den Bildungsangeboten;
+  -  Anstellung oder Entlassung von Hauptlehrpersonen sowie Rektoren und Rektorinnen, Prorektoren und Prorektorinnen;
+  -  Standortbestimmung der Lehrpersonen (lohnwirksame Qualifikation);
+  -  Vermittlung bei Konflikten.
+- 6.–10. \* …
 
-<sup>3</sup> Das Departement kann den Berufsschulkommissionen weitere Aufgaben zuteilen.
+<sup>3</sup> Das Departement kann den Berufsfachschulkommissionen weitere Aufgaben zuteilen. \*
 
-<sup>4</sup> Die Lehrerschaft stellt eine Vertretung mit beratender Stimme, deren Anzahl von der Kommission bestimmt wird. Die Lehrervertretung hat in den Ausstand zu treten, wenn Belange von Lehrpersonen behandelt werden.
+<sup>4</sup> Der Lehrerkonvent ist mit beratender Stimme in der Kommission vertreten. Die Anzahl Personen in der Vertretung wird von der Kommission bestimmt. Die Lehrervertretung hat in den Ausstand zu treten, wenn Belange von Lehrpersonen behandelt werden. \*
 
 ###### § 7 Schulleitung
 
@@ -117,7 +121,7 @@ vom 25.11.2014 (Stand 01.08.2016)
 
 <sup>2</sup> Die Leitungsfunktion umfasst namentlich folgende Aufgaben:
 
-- 1. Erlass eines Führungskonzeptes unter Anhörung der Berufsschulkommission, das vom Departement zu genehmigen ist;
+- 1. \* Erlass eines Führungskonzeptes unter Anhörung der Berufsfachschulkommission, das vom Departement zu genehmigen ist;
 - 2. Anstellung und Entlassung von Lehr- und Verwaltungspersonal;
 - 3. Fachlich-pädagogische Führung des Lehrbereichs;
 - 4. Qualitätsentwicklung und -sicherung;
@@ -138,7 +142,7 @@ vom 25.11.2014 (Stand 01.08.2016)
 
 - 1. Austausch über Schulfragen von grundsätzlicher Bedeutung;
 - 2. Wahl der Lehrervertretung in Kommissionen und Konferenzen;
-- 3. Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der Berufsschulkommission, soweit sie die gesamte Schule betreffen;
+- 3. \* Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der Berufsfachschulkommission, soweit sie die gesamte Schule betreffen;
 - 4. Vorschläge für Schulanlässe.
 
 ###### § 10 Lernende
@@ -153,7 +157,7 @@ vom 25.11.2014 (Stand 01.08.2016)
 
 ###### § 11 Präsidialkonferenz
 
-<sup>1</sup> Die Konferenz der Präsidenten und Präsidentinnen der Berufsschulkommissionen behandelt unter Zuzug des Chefs oder der Chefin des Amtes schulübergreifende Themen aus ihrem Zuständigkeitsbereich und tauscht gegenseitig Informationen aus.
+<sup>1</sup> Die Konferenz der Präsidenten und Präsidentinnen der Berufsfachschulkommissionen behandelt unter Zuzug des Chefs oder der Chefin des Amtes schulübergreifende Themen aus ihrem Zuständigkeitsbereich und tauscht gegenseitig Informationen aus. \*
 
 <sup>2</sup> Sie organisiert sich selbst.
 
@@ -184,7 +188,7 @@ vom 25.11.2014 (Stand 01.08.2016)
 
 ###### § 16 Kosten
 
-<sup>1</sup> Dienstleistungen, welche über das Grundangebot hinausgehen, wie vertiefte Laufbahnberatung, Realisierung des Beratungsergebnisses, Potentialabklärungen, Kurse und Seminare für Erwachsene sind kostenpflichtig.
+<sup>1</sup> Dienstleistungen, welche über das Grundangebot hinausgehen, wie Laufbahnberatung, Realisierung des Beratungsergebnisses, Potentialabklärungen, Kurse und Seminare für Erwachsene sind kostenpflichtig. \*
 
 <sup>2</sup> Das Departement legt den Umfang des Grundangebots sowie den Tarif fest.
 
@@ -196,5 +200,29 @@ vom 25.11.2014 (Stand 01.08.2016)
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
 | § 5 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
+| § 5 Abs. 4 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 5 Abs. 5 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 6 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
+| § 6 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 2, 1. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 2, 2. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 2, 3. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 2, 4. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 6 Abs. 2, 5. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 2, 5., 5.1 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 6 Abs. 2, 5., 5.2 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 6 Abs. 2, 5., 5.3 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 6 Abs. 2, 5., 5.4 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 6 Abs. 2, 6. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 6 Abs. 2, 7. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 6 Abs. 2, 8. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 6 Abs. 2, 9. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 6 Abs. 2, 10. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 6 Abs. 3 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 4 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 8 Abs. 2, 1. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 9 Abs. 2, 3. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 11 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 16 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 
 [^1]: SR 412.10
