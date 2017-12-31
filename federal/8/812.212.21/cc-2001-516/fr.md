@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Ordonnance du 17 octobre 2001 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160501-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments
 812.212.21
 
 (OMéd)
-du 17 octobre 2001 (Etat le 1er mai 2016)
+du 17 octobre 2001 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
@@ -67,7 +67,10 @@ RS 812.21
 2
 RS 814.01
 3
-RS 817.0
+[RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe
+ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II,
+2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I].
+Voir actuellement la LF du 20 juin 2014 (RS 817.0).
 4
 RS 946.51
 5
@@ -75,7 +78,7 @@ Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
 1er sept. 2004 (RO 2004 4037).
 6
 Abrogée par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
-en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
+en vigueur du fait de la L sur les produits chimiques, avec effet au 1er août 2005
 (RO 2005 2695).
 
 1
@@ -1070,9 +1073,9 @@ Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sep
 (RO 2004 4037).
 Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 4037).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avr. 2010
 (RO 2010 1295).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avr. 2010
 (RO 2010 1295).
 Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 4037).
@@ -1588,7 +1591,6 @@ codynamique primaire et pharmacodynamique secondaire).
 certains essais, il le justifie envers l’institut. Dans les cas dûment justifiés, l’institut
 évalue la qualité et la fiabilité de l’essai et vérifie si les exigences visées à l’al. 1
 sont respectées; il décide de la prise en compte des essais non cliniques correspondants pour son examen.
-Art. 41 et 4255
 
 51
 52
@@ -1596,25 +1598,51 @@ Art. 41 et 4255
 53
 54
 
-55
-
 22
 
 RS 812.212.1
 Abrogé par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
-en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
+en vigueur du fait de la L sur les produits chimiques, avec effet au 1er août 2005
 (RO 2005 2695).
 RS 813.112.1
 Nouvelle teneur selon le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification
-du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
+du droit en vigueur du fait de la L sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
-Abrogés par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
-en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
-(RO 2005 2695).
 
 812.212.21
 
 Médicaments. O
+
+Chapitre 7a
+Recommandations de dosage pour les médicaments utilisés en
+pédiatrie55
+Art. 4156
+
+Collecte et harmonisation
+
+1 Les personnes exerçant une profession médicale qui travaillent dans les hôpitaux
+
+pédiatriques en Suisse transmettent à l’OFSP les données figurant dans l’annexe
+concernant le dosage Off Label des médicaments utilisés en pédiatrie.
+2 Les données doivent correspondre à l’état des connaissances scientifiques et tech-
+
+niques ainsi qu’aux règles des sciences médicales et pharmaceutiques.
+3 L’OFSP émet sur la base de ces données des recommandations de dosage Off
+
+Label harmonisées au niveau national.
+Art. 4257
+
+Publication des recommandations de dosage Off Label harmonisées
+
+1 Les recommandations de dosage Off Label harmonisées sont mises à la disposition
+
+des professionnels et des services fédéraux et cantonaux chargés de l’exécution de la
+LPTh sous la forme d’une liste publiée en ligne dans un format interopérable. Leur
+consultation est gratuite.
+2 Ces recommandations peuvent être réutilisées dans les systèmes d’information des
+
+hôpitaux ou dans des systèmes similaires. Ces systèmes doivent garantir que lors de
+la consultation des données, la source des recommandations est indiquée.
 
 Chapitre 8
 
@@ -1630,18 +1658,37 @@ Art. 44
 
 Autorité compétente
 
-L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires56:
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires58:
 a.
+
+55
+56
+57
+58
 
 exécute les dispositions de la présente ordonnance en ce qui concerne
 l’autorisation de mise sur le marché des médicaments immunologiques à
 usage vétérinaire;
 
+Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2787).
+Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2787).
+Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2787).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+
+23
+
+812.212.21
 b.
+
+Substances thérapeutiques
 
 procède à la libération officielle des lots pour les médicaments immunologiques à usage vétérinaire conformément à l’art. 17 LPTh.
 
-Art. 44a57
+Art. 44a59
 
 Collaboration de l’Office fédéral de l’environnement (OFEV)
 
@@ -1653,15 +1700,16 @@ fait la demande.
 2 Avant la première utilisation d’un principe actif pour médicament à usage humain,
 
 il y a lieu d’évaluer les risques pour l’environnement. L’évaluation s’effectue selon
-le guide du 1er juin 2006 pour l’évaluation du risque environnemental des médicaments à usage humain de l’Agence européenne des médicaments (EMEA)58.
+le guide du 1er juin 2006 pour l’évaluation du risque environnemental des médicaments à usage humain de l’Agence européenne des médicaments (EMEA)60.
 L’OFEV est consulté en cas d’incidence particulière sur l’environnement ou s’il en
 fait la demande.
 3 Pour
 
 l’exécution des dispositions concernant des médicaments contenant des
 organismes génétiquement modifiés, la collaboration est régie par l’ordonnance du
-10 septembre 2008 sur la dissémination dans l’environnement59.
-Art. 44b60
+10 septembre 2008 sur la dissémination dans l’environnement61.
+
+Art. 44b62
 
 Traitement des données personnelles
 
@@ -1669,32 +1717,6 @@ Traitement des données personnelles
 
 personnelles dont ils ont besoin pour accomplir toutes les tâches que leur confère la
 présente ordonnance. Ils peuvent aussi traiter:
-56
-57
-
-58
-
-59
-60
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-Introduit par le ch. I 3 de l’O du 18 août 2004 (RO 2004 4037). Nouvelle teneur selon le
-ch. 1 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement,
-en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de
-l’Agence européenne des médicaments (EMEA) à l’adresse Internet:
-http://www.emea.europa.eu
-RS 814.911
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-
-23
-
-812.212.21
-
-Substances thérapeutiques
-
 a.
 
 les données relatives à la santé, recueillies dans le cadre de la surveillance
@@ -1709,13 +1731,38 @@ assumer les tâches qui lui incombent.
 
 2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données61.
+sur la protection des données63.
+
+59
+
+60
+
+61
+62
+63
+
+24
+
+Introduit par le ch. I 3 de l’O du 18 août 2004 (RO 2004 4037). Nouvelle teneur selon le
+ch. 1 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en
+vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de
+l’Agence européenne des médicaments (EMEA) à l’adresse Internet:
+http://www.emea.europa.eu
+RS 814.911
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+RS 235.1
+
+812.212.21
+
+Médicaments. O
 
 Chapitre 9
 
-Dispositions finales62
+Dispositions finales64
 
-Art. 44c63
+Art. 44c65
 
 Droguistes sans diplôme fédéral
 
@@ -1742,7 +1789,7 @@ continue et d’avoir passé avec succès un examen en pharmacothérapie.
 
 sée, à l’issue du délai transitoire légal (art. 95, al. 6, LPTh), à remettre des médicaments au sens de l’art. 26 que si elle a suivi un cours de formation continue fixé par
 le canton et passé avec succès un examen en pharmacothérapie.
-Art. 44d64
+Art. 44d66
 
 Dispositions transitoires pour les transplants standardisés
 
@@ -1750,27 +1797,7 @@ Quiconque a déjà mis en circulation des transplants standardisés, adresse à 
 une demande d’autorisation de mise sur le marché jusqu’au 31 décembre 2007. Il
 peut poursuivre la mise sur le marché des transplants standardisés jusqu’à ce que
 l’institut rende sa décision.
-
-61
-62
-63
-64
-
-24
-
-RS 235.1
-Anciennement avant art. 45. Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004,
-en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
-vigueur depuis le 1er juil. 2007 (RO 2007 1961).
-
-812.212.21
-
-Médicaments. O
-
-Art. 44e65
+Art. 44e67
 
 Disposition transitoire relative à la modification du
 8 septembre 2010
@@ -1783,24 +1810,84 @@ titulaire de l’autorisation doit le notifier à l’institut au plus tard le 3
 conditions fixées aux art. 19c à 19e peuvent être fabriqués et étiquetés selon l’ancien
 droit jusqu’au 31 décembre 2010. Ils peuvent être remis aux consommateurs jusqu’à
 épuisement des stocks.
-Art. 45
 
-Entrée en vigueur66
-
-La présente ordonnance entre en vigueur le 1er janvier 2002.
-
+64
 65
 66
+67
 
-Introduit par le ch. I de l’O du 29 mai 2009 (RO 2009 2643). Nouvelle teneur selon le
-ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4039).
+Anciennement avant art. 45. Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en
+vigueur depuis le 1er sept. 2004 (RO 2004 4037).
 Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 4037).
+Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
+vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+Introduit par le ch. I de l’O du 29 mai 2009 (RO 2009 2643). Nouvelle teneur selon le
+ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4039).
 
 25
 
 812.212.21
+Art. 44f68
+
+Substances thérapeutiques
+
+Adaptation de l’annexe
+
+Le Département fédéral de l’intérieur peut adapter l’annexe de la présente ordonnance aux développements internationaux ou techniques.
+Art. 45
+
+Entrée en vigueur69
+
+La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+68
+69
 
 26
+
+Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2787).
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+
+Médicaments. O
+
+812.212.21
+Annexe70
+(art. 41, al. 1)
+
+Données concernant le dosage Off Label des médicaments utilisés
+en pédiatrie
+
+70
+
+1.
+
+Les personnes exerçant une profession médicale qui travaillent dans un hôpital pédiatrique suisse transmettent à l’OFSP les données suivantes, dans la
+mesure où elles sont disponibles:
+a. dénomination du principe actif;
+b. classe d’âge;
+c. identifiant pour les nouveau-nés prématurés;
+d. poids corporel;
+e. indication;
+f. mode d’administration;
+g. dose individuelle;
+h. répétition des doses individuelles par jour;
+i. degré d’évidence.
+
+2.
+
+En outre, elles communiquent à l’OFSP toute remarque utile à l’élaboration
+des recommandations.
+
+Introduite par le ch. II de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2787).
+
+27
+
+812.212.21
+
+28
 
 Substances thérapeutiques

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Ordinanza del 17 ottobre 2001 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160501-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti
 812.212.21
 
 (OM)
-del 17 ottobre 2001 (Stato 1° maggio 2016)
+del 17 ottobre 2001 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
@@ -65,7 +65,10 @@ RS 812.21
 2
 RS 814.01
 3
-RS 817.0
+[RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775,
+2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011
+5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I]. Vedi ora la LF del 20 giu.
+2014 (RS 817.0).
 4
 RS 946.51
 5
@@ -73,8 +76,8 @@ Nuovo testo giusta il n. I 3 dell’O del 18 ago. 2004, in vigore dal 1° set. 2
 (RU 2004 4037).
 6
 Abrogata dal n. II 6 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici, con effetto dal
-1° ago. 2005 (RU 2005 2695).
+in relazione con l’entrata in vigore della legge sui prodotti chimici, con effetto dal 1° ago.
+2005 (RU 2005 2695).
 
 1
 
@@ -1523,7 +1526,36 @@ dal 1° ago. 2005 (RU 2005 2695).
 
 Sostanze terapeutiche
 
-Art. 41 e 4254
+Capitolo 7a:
+Raccomandazioni di dosaggio per i medicamenti in pediatria54
+Art. 4155
+
+Rilevamento e armonizzazione
+
+1 Gli operatori sanitari degli ospedali pediatrici svizzeri trasmettono all’UFSP i dati
+
+specificati nell’allegato relativi al dosaggio off-label dei medicamenti utilizzati in
+pediatria.
+2 I dati devono corrispondere allo stato attuale della scienza e della tecnica nonché
+
+alle norme delle scienze mediche e farmaceutiche.
+3 Sulla base di questi dati, l’UFSP formula raccomandazioni di dosaggio off-label
+
+armonizzate a livello nazionale.
+Art. 4256
+
+Pubblicazione delle raccomandazioni di dosaggio off-label
+armonizzate
+
+1 Le raccomandazioni di dosaggio off-label armonizzate sono messe a disposizione
+
+degli specialisti e dei servizi federali e cantonali responsabili dell’esecuzione della
+LATer in un elenco pubblicato online in un formato interoperabile. La consultazione
+è gratuita.
+2 Tali raccomandazioni possono essere riutilizzate nei sistemi d’informazione delle
+
+cliniche o in sistemi simili. Questi sistemi devono assicurare che la consultazione dei
+dati rimandi all’origine delle raccomandazioni.
 
 Capitolo 8: Esecuzione
 Art. 43
@@ -1536,19 +1568,39 @@ Art. 44
 
 Autorità competente
 
-L’Ufficio federale della sicurezza alimentare e di veterinaria55:
+L’Ufficio federale della sicurezza alimentare e di veterinaria57:
 a.
+
+54
+55
+56
+57
+
+22
 
 è competente per l’esecuzione delle disposizioni della presente ordinanza
 relative all’omologazione per l’immissione in commercio di medicamenti
 immunologici per uso veterinario;
+
+Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2787).
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2787).
+Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018
+(RU 2017 2787).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
+gen. 2014.
+
+812.212.21
+
+Medicamenti. O
 
 b.
 
 rilascia la liberazione ufficiale delle partite per medicamenti immunologici
 per uso veterinario di cui all’articolo 17 LATer.
 
-Art. 44a56
+Art. 44a58
 
 Collaborazione dell’Ufficio federale dell’ambiente (UFAM)
 
@@ -1560,7 +1612,7 @@ rilevanza ambientale o su sua richiesta.
 2 Prima di omologare per la prima volta un principio attivo quale componente di un
 
 medicamento per uso umano occorre valutare i rischi ambientali. La valutazione si
-basa sulle linee guida del 1° giugno 200657 per la valutazione del rischio ambientale
+basa sulle linee guida del 1° giugno 200659 per la valutazione del rischio ambientale
 dei farmaci per uso umano elaborate dall’Agenzia europea dei medicinali (EMEA).
 L’UFAM è consultato nei casi che hanno una particolare rilevanza ambientale o su
 sua richiesta.
@@ -1568,37 +1620,9 @@ sua richiesta.
 
 l’esecuzione di disposizioni relative a medicamenti contenenti organismi
 geneticamente modificati la collaborazione è retta dall’ordinanza del 10 settembre
-200858 sull’emissione deliberata nell’ambiente.
+200860 sull’emissione deliberata nell’ambiente.
 
-54
-
-55
-
-56
-
-57
-58
-
-22
-
-Abrogati dal n. II 6 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici, con effetto dal
-1° ago. 2005 (RU 2005 2695).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
-con effetto dal 1° gen. 2014.
-Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037). Nuovo testo giusta il
-n. 1 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore
-dal 1° ott. 2008 (RU 2008 4377).
-Rif. EMEA/CHMP/SWP/4447/00, 1° giu. 2006. Le linee guida possono essere
-consultate al seguente sito: www.emea.europa.eu.
-RS 814.911
-
-812.212.21
-
-Medicamenti. O
-
-Art. 44b59
+Art. 44b61
 
 Trattamento di dati personali
 
@@ -1617,10 +1641,32 @@ i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
 esaminare domande di autorizzazione, segnatamente quando si tratta di
 valutare se un responsabile tecnico è adatto a questo compito specifico.
 
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199260 sulla protezione dei dati.
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199262 sulla protezione dei dati.
 
-Capitolo 9: Disposizioni finali61
-Art. 44c62
+58
+
+59
+60
+61
+62
+
+Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037). Nuovo testo giusta il
+n. 1 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore
+dal 1° ott. 2008 (RU 2008 4377).
+Rif. EMEA/CHMP/SWP/4447/00, 1° giu. 2006. Le linee guida possono essere
+consultate al seguente sito: www.emea.europa.eu.
+RS 814.911
+Introdotto dal n. I 3 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004 (RU 2004 4037).
+RS 235.1
+
+23
+
+812.212.21
+
+Sostanze terapeutiche
+
+Capitolo 9: Disposizioni finali63
+Art. 44c64
 
 Droghieri senza diploma federale
 
@@ -1645,33 +1691,14 @@ un esame sulla farmacoterapia.
 
 termine transitorio legale (art. 95 cpv. 6 LATer) può dispensare medicamenti secondo l’articolo 26 soltanto se ha assolto un perfezionamento professionale stabilito dal
 Cantone e superato un esame sulla farmacoterapia.
-Art. 44d63
+Art. 44d65
 
 Disposizione transitoria concernente gli espianti standardizzati
 
 Chi immette già in commercio espianti standardizzati deve presentare all’Istituto una
 domanda di omologazione entro il 31 dicembre 2007. Può continuare a mettere in
 commercio gli espianti standardizzati fino alla decisione dell’Istituto.
-59
-60
-61
-62
-63
-
-Introdotto dal n. I 3 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004 (RU 2004 4037).
-RS 235.1
-Originario tit. avanti l’art. 45. Nuovo testo giusta il n. I 3 dell’O del 18 ago. 2004, in
-vigore dal 1° set. 2004 (RU 2004 4037).
-Introdotto dal n. I 3 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004 (RU 2004 4037).
-Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RU 2007 1961).
-
-23
-
-812.212.21
-Art. 44e64
-
-Sostanze terapeutiche
+Art. 44e66
 
 Disposizione transitoria della modifica dell’8 settembre 2010
 
@@ -1683,17 +1710,75 @@ dell’omologazione deve notificarlo all’Istituto entro il 31 marzo 2011.
 sfano i requisiti di cui agli articoli 19c–19e possono essere fabbricati e caratterizzati
 secondo il diritto anteriore fino al 31 dicembre 2010. Possono essere dispensati ai
 consumatori fino a esaurimento delle scorte.
-Art. 45
+Art. 44f67
 
-Entrata in vigore65
+Adeguamento dell’allegato
 
-La presente ordinanza entra in vigore il 1° gennaio 2002.
-
+Il Dipartimento federale dell’interno può adeguare l’allegato della presente ordinanza agli sviluppi internazionali o tecnici
+63
 64
 65
+66
+67
 
 24
 
+Originario tit. avanti l’art. 45. Nuovo testo giusta il n. I 3 dell’O del 18 ago. 2004, in
+vigore dal 1° set. 2004 (RU 2004 4037).
+Introdotto dal n. I 3 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004 (RU 2004 4037).
+Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
+1° lug. 2007 (RU 2007 1961).
 Introdotto dal n. I dell’O del 29 mag. 2009 (RU 2009 2643). Nuovo testo giusta il n. I
 dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4039).
+Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2787).
+
+812.212.21
+
+Medicamenti. O
+
+Art. 45
+
+Entrata in vigore68
+
+La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+68
+
 Introdotto dal n. I 3 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004 (RU 2004 4037).
+
+25
+
+812.212.21
+
+Sostanze terapeutiche
+
+Allegato69
+(art. 41 cpv. 1)
+
+Dati concernenti il dosaggio off-label dei medicamenti utilizzati
+in pediatria
+
+69
+
+26
+
+1.
+
+Gli operatori sanitari degli ospedali pediatrici svizzeri trasmettono all’UFSP
+i dati seguenti, se disponibili:
+a. designazione del principio attivo;
+b. fascia d’età;
+c. caratterizzazione parto prematuro;
+d. peso corporeo;
+e. indicazione;
+f. modo di somministrazione;
+g. dose singola;
+h. ripetizione della dose singola per giornata;
+i. livello di evidenza.
+
+2.
+
+Inoltre, trasmettono all’UFSP qualsiasi osservazione utile all’elaborazione
+delle raccomandazioni.
+
+Introdotto dal n. II dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2787).
