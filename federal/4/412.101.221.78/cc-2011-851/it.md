@@ -4,18 +4,20 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/851"
 title: "Ordinanza della SEFRI del 4 novembre 2011 sulla formazione professionale di base Installatrice di sistemi di refrigerazione/Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/851/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-851-20130101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/851/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-851-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-412.101.221.78
-Ordinanza della SEFRI1
+Ordinanza della SEFRI
 sulla formazione professionale di base
 Installatrice di sistemi di refrigerazione/
 Installatore di sistemi di refrigerazione
 con attestato federale di capacità (AFC)
-del 4 novembre 2011 (Stato 1° gennaio 2013)
+
+412.101.221.78
+
+del 4 novembre 2011 (Stato 1° gennaio 2018)
 
 47803
 
@@ -25,14 +27,12 @@ Kältesystem-Monteurin EFZ/Kältesystem-Monteur EFZ
 Monteuse frigoriste CFC/Monteur frigoriste CFC
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con il Segreteria di Stato dell’economia,
-visto l’articolo 19 della legge del 13 dicembre 20022 sulla formazione
-professionale (LFPr);
-visto l’articolo 12 dell’ordinanza del 19 novembre 20033 sulla formazione
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
 professionale (OFPr);
-visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20074 sulla
-protezione dei giovani lavoratori (OLL 5),
-ordina:
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
 Sezione 1: Oggetto, orientamenti e durata
 Art. 1
@@ -50,24 +50,6 @@ b.
 
 costruiscono e montano condotte e componenti;
 
-RU 2011 6121
-1
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013.
-2
-RS 412.10
-3
-RS 412.101
-4
-RS 822.115
-
-1
-
-412.101.221.78
-
-Istruzione professionale
-
 c.
 
 montano sistemi di refrigerazione, li mettono in funzione, ne assicurano la
@@ -77,7 +59,23 @@ d.
 
 si distinguono per la loro comprensione tecnica e la loro autonomia. Lavorano con scrupolosità, garantendo così un lavoro di alta qualità;
 
+RU 2011 6121
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 128 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+1
+
+412.101.221.78
 e.
+
+Istruzione professionale
 
 nel lavoro applicano le direttive concernenti la protezione dell’ambiente e
 della salute nonché della sicurezza sul lavoro e dell’impiego efficiente
@@ -128,20 +126,15 @@ sociali e personali.
 3 Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti
 
 i luoghi di formazione coordinando i loro apporti.
-
-2
-
-Formazione professionale di base Installatrice/Installatore
-di sistemi di refrigerazione con AFC. O della SEFRI
-
 Art. 4
-
-412.101.221.78
 
 Competenze operative
 
 La formazione prevede, nei seguenti campi di competenze operative, le competenze
 operative qui elencate:
+
+2
+
 a.
 
 preparazione di condotte e montaggio di componenti:
@@ -154,10 +147,18 @@ b.
 installazione, manutenzione e smaltimento di sistemi di refrigerazione:
 1. conoscere i sistemi di refrigerazione;
 2. assemblare e mettere in servizio i sistemi di refrigerazione;
-3. mantenere / riparare i sistemi di refrigerazione;
-4. smaltire i sistemi di refrigerazione.
 
+Formazione professionale di base Installatrice/Installatore
+di sistemi di refrigerazione con AFC. O della SEFRI
+
+3.
+4.
 c.
+
+412.101.221.78
+
+mantenere / riparare i sistemi di refrigerazione;
+smaltire i sistemi di refrigerazione.
 
 sicurezza sul lavoro, protezione della salute, tutela dell’ambiente, preservazione del valore e manutenzione:
 1. garantire la sicurezza sul lavoro e la protezione della salute;
@@ -165,33 +166,29 @@ sicurezza sul lavoro, protezione della salute, tutela dell’ambiente, preservaz
 3. assicurare la preservazione del valore e la manutenzione.
 
 Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
-1 All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone
+Art. 55
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
-e alla protezione della salute e dell’ambiente.
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di forma-
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-zione e considerate ai fini delle procedure di qualificazione.
-3 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
+considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-formazione in conformità con il loro stato di formazione per:
-–
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-lavori che comportano un notevole pericolo di incendio, di esplosione, di
-infortunio, di malattia o di intossicazione.
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-4 Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, ade-
-
-guate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di
-valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati
-nel piano di formazione.
-
-3
-
-412.101.221.78
-
-Istruzione professionale
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
 Sezione 4:
 Parti svolte dai luoghi di formazione e lingua d’insegnamento
@@ -202,6 +199,17 @@ Parti svolte dai luoghi di formazione
 1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
 
 mana per tutta la durata della formazione professionale di base.
+5
+
+Nuovo testo giusta il n. II 128 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+3
+
+412.101.221.78
+
+Istruzione professionale
+
 2 L’insegnamento scolastico obbligatorio comprende 1440 lezioni. Di queste, 160
 
 sono dedicate all’insegnamento dello sport.
@@ -252,8 +260,6 @@ rapporta coerentemente le competenze operative alle procedure di qualificazione,
 
 3 Il piano di formazione stabilisce inoltre:
 
-4
-
 a.
 
 la struttura curricolare della formazione professionale di base;
@@ -268,22 +274,25 @@ c.
 le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
 protezione della salute e dell’ambiente.
 
-Formazione professionale di base Installatrice/Installatore
-di sistemi di refrigerazione con AFC. O della SEFRI
-
-412.101.221.78
-
 4 Al
 
 piano di formazione è allegato l’elenco della documentazione concernente
 l’attuazione della formazione professionale di base con indicazione di titolo, data e
 centro di distribuzione.
+
+4
+
+Formazione professionale di base Installatrice/Installatore
+di sistemi di refrigerazione con AFC. O della SEFRI
+
 Art. 9
+
+412.101.221.78
 
 Cultura generale
 
 Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20065 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 Sezione 6:
 Requisiti per gli operatori della formazione di base organizzata
@@ -329,8 +338,6 @@ Numero massimo di persone in formazione
 
 1 Una persona in formazione può svolgere il tirocinio in un’azienda se:
 
-5
-
 a.
 
 vi è occupato al 100 per cento un formatore adeguatamente qualificato;
@@ -341,6 +348,12 @@ b.
 vi sono occupati due formatori adeguatamente qualificati, ciascuno almeno
 al 60 per cento.
 
+2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
+
+un’altra persona in formazione può iniziare il tirocinio.
+
+6
+
 RS 412.101.241
 
 5
@@ -349,11 +362,7 @@ RS 412.101.241
 
 Istruzione professionale
 
-2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
-
-un’altra persona in formazione può iniziare il tirocinio.
 3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
-
 occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
 formazione in più.
 4 È considerato specialista il titolare di un attestato federale di capacità nel campo
@@ -424,8 +433,8 @@ Nelle procedure di qualificazione si deve dimostrare di aver acquisito le compet
 operative di cui all’articolo 4.
 Art. 16
 
-Durata e svolgimento della procedura di qualificazione
-con esame finale
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
 1 Nella procedura di qualificazione con esame finale vengono esaminati i campi di
 
@@ -453,7 +462,7 @@ esame orale, la durata massima è di 0,5 ore;
 d.
 
 «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
-della SEFRI del 27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+della SEFRI del 27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
@@ -481,7 +490,7 @@ la nota complessiva raggiunge o supera il 4.
 
 ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
 
-6
+7
 
 RS 412.101.241
 
@@ -637,12 +646,12 @@ Diritto previgente: abrogazione
 
 a.
 
-il regolamento del 12 novembre 20037 concernente il tirocinio e l’esame
+il regolamento del 12 novembre 20038 concernente il tirocinio e l’esame
 finale di tirocinio – montatore/montatrice di impianti di refrigerazione;
 
 b.
 
-il programma del 23 novembre 20038 d’insegnamento professionale – montatore/montatrice di impianti di refrigerazione.
+il programma del 23 novembre 20039 d’insegnamento professionale – montatore/montatrice di impianti di refrigerazione.
 
 2 È revocata l’approvazione del regolamento del 23 ottobre 2003 concernente i corsi
 
@@ -667,8 +676,8 @@ Entrata in vigore
 (art. 14–20) entrano in vigore il 1° gennaio 2016.
 3 Le disposizioni concernenti l’esame parziale entrano in vigore il 1° gennaio 2014.
 
-7
 8
+9
 
 10
 
