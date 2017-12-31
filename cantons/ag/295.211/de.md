@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.211"
 title: "Beurkundungs- und Beglaubigungsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.211/versions/1586/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.211/versions/2572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1617"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Beurkundungs- und Beglaubigungsverordnung
 
 (BeurV)
 
-Vom 04.07.2012 (Stand 01.01.2013)
+Vom 04.07.2012 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -49,7 +49,7 @@ beschliesst:
 <sup>1</sup> Die Urkundsperson kann sich bei einer Kapitalgesellschaft anstellen lassen, wenn folgende Voraussetzungen erfüllt sind:
 
 - a) Sitz oder Zweigniederlassung der Gesellschaft befindet sich im Kanton,
-- b) Erbringen von notariellen und anderen Rechtsdienstleistungen durch Urkundspersonen entweder alleine oder zusammen mit in der Schweiz registrierten Anwältinnen oder Anwälten als Hauptzweck der Gesellschaft,
+- b) \* Erbringen von notariellen und anderen Rechtsdienstleistungen als Hauptzweck der Gesellschaft,
 - c) Aktien- oder Stammkapital ist mehrheitlich im Besitz von Urkundspersonen entweder alleine oder zusammen mit im Anwaltsregister des Kantons eingetragenen Anwältinnen oder Anwälten,
 - d) Urkundspersonen entweder alleine oder zusammen mit im Anwaltsregister des Kantons eingetragenen Anwältinnen oder Anwälten verfügen über die Mehrheit der Stimmen im Verwaltungsrat und in der General- oder Gesellschafterversammlung,
 - e) Aktien sind ausschliesslich als vinkulierte Namenaktien ausgestaltet,
@@ -152,7 +152,7 @@ beschliesst:
 
 <sup>1</sup> Der schriftliche Prüfungsteil umfasst zwei Klausurarbeiten von je vier Stunden und vier Klausurarbeiten von je zwei Stunden namentlich aus folgenden Rechtsgebieten:
 
-- a) Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG[^2], BGBB[^3], EG ZGB[^4],
+- a) \* Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG[^2], BGBB[^3], EG ZGB[^4],
 - b) Personen-, Familien- und Erbrecht,
 - c) Obligationenrecht mit Neben- und Ausführungserlassen, namentlich FusG[^5], HRegV[^6],
 - d) Beurkundungs- und Beglaubigungsrecht.
@@ -167,9 +167,9 @@ beschliesst:
 
 <sup>3</sup> Er dauert in der Regel zwei Stunden und umfasst namentlich folgende Rechtsgebiete:
 
-- a) Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG[^7], BGBB[^8], EG ZGB[^9],
+- a) \* Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG, BGBB, EG ZGB,
 - b) Personen-, Familien- und Erbrecht,
-- c) Obligationenrecht mit Neben- und Ausführungserlassen, namentlich FusG[^10], HRegV[^11],
+- c) \* Obligationenrecht mit Neben- und Ausführungserlassen, namentlich FusG, HRegV,
 - d) Beurkundungsrecht, Schuldbetreibungs- und Konkursrecht, Zivilprozessrecht, die für das Notariat relevanten Bereiche des Internationalen Privatrechts,
 - e) Grundzüge des öffentlichen Rechts,
 - f) Abgabenrecht.
@@ -230,7 +230,7 @@ beschliesst:
 
 ###### § 22 Stempel und Siegel
 
-<sup>1</sup> Der Stempel und das Siegel der Urkundsperson enthalten Vornamen und Namen, den akademischen Titel, die Bezeichnung «Aargauische Urkundsperson» oder «Urkundsperson des Kantons Aargau» und das Kantonswappen mit dem eidgenössischen Kreuz darüber. Die Notariatskommission kann die Verwendung von Abkürzungen bewilligen.
+<sup>1</sup> Stempel und Siegel der Urkundsperson enthalten Vornamen und Namen, den akademischen Titel, die Bezeichnung «Aargauische Urkundsperson» oder «Urkundsperson des Kantons Aargau» und das Kantonswappen mit dem eidgenössischen Kreuz darüber. Die Notariatskommission kann die Verwendung von Abkürzungen bewilligen. \*
 
 <sup>2</sup> Stempel und Siegel müssen beim DVI zum Selbstkostenpreis bestellt werden. Die ausgegebenen Stempel und Siegel werden samt Abdruck registriert.
 
@@ -317,7 +317,7 @@ beschliesst:
 
 ###### § 32 Vertretung juristischer Personen
 
-<sup>1</sup> Vertretende von Vereinen, Stiftungen und öffentlich-rechtlichen Körperschaften haben sich durch Vorlegung der Beschlüsse der zuständigen Organe über ihre Vertretungsbefugnis und bei fehlendem Eintrag ins Handelsregister über ihre Vertretereigenschaft auszuweisen.
+<sup>1</sup> Vertretende von Vereinen, Stiftungen und öffentlich-rechtlichen Körperschaften haben sich bei fehlendem Eintrag im Handelsregister über ihre Vertretungsbefugnis und über ihre Vertretereigenschaft auszuweisen. \*
 
 ###### § 33 Änderungen
 
@@ -341,7 +341,7 @@ beschliesst:
 
 - a) das Kantonswappen und die Bezeichnung als öffentliche Urkunde,
 - b) die Bezeichnung des Gegenstands der Beurkundung,
-- c) Name, Vorname und Sitz der Urkundsperson sowie den Beurkundungsort bei Beurkundung ausserhalb des Büros,
+- c) \* Name, Vorname und Ort des Büros der Urkundsperson sowie den Beurkundungsort bei Beurkundung ausserhalb des Büros,
 - d) die Personalien der Parteien gemäss bundesrechtlichen Vorschriften für das konkrete Rechtsgeschäft beziehungsweise wenn solche fehlen:
   -  bei natürlichen Personen: Name, Vorname, Geburtsdatum, Heimatort oder Staatsangehörigkeit, Wohnort und -adresse,
   -  bei juristischen Personen und Kollektiv- und Kommanditgesellschaften: Firma oder Name, Sitz, Domizil, Rechtsform, wenn diese nicht aus der Firma oder dem Namen hervorgeht, die Unternehmens-Identifikationsnummer (UID) und die für sie handelnden Personen (Name, Vorname, Funktion und Zeichnungsberechtigung) sowie die Angabe, wie die Vertretungsbefugnis nachgewiesen wurde,
@@ -391,11 +391,11 @@ beschliesst:
 
 <sup>1</sup> Bezieht sich eine öffentliche Urkunde auf ein Grundstück, muss dieses genau bezeichnet werden.
 
-<sup>2</sup> Bei Rechtsgrundausweisen für Eigentumsübertragungen muss die aktuelle grundbuchliche Beschreibung in der Urkunde enthalten sein.
+<sup>2</sup> Bei Rechtsgrundausweisen für Eigentumsübertragungen muss die im Zeitpunkt der Eintragung aktuelle grundbuchliche Beschreibung in der Urkunde enthalten sein. \*
 
 <sup>3</sup> Bei Pfandverträgen genügt die Bezeichnung des Pfandgrundstücks mit Angabe der Fläche, der Pfandstelle und des Vorgangs.
 
-<sup>4</sup> Bei Vermögensübertragungen gemäss dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG) vom 3. Oktober 2003[^12] genügt die genaue Bezeichnung des Grundstücks.
+<sup>4</sup> Bei Vermögensübertragungen gemäss dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG) vom 3. Oktober 2003[^7] genügt die genaue Bezeichnung des Grundstücks.
 
 ###### § 41 Hinweise
 
@@ -412,7 +412,7 @@ beschliesst:
 
 <sup>1</sup> Bei der Beurkundung des Rechtsgrundausweises für die Eintragung eines Pfandrechts ist die Anwesenheit der Gläubigerin oder des Gläubigers nicht erforderlich.
 
-<sup>2</sup> Die Mitwirkung der Gläubigerin oder des Gläubigers erfolgt in einer schriftlichen Erklärung, die der Urkundsperson bei der Beurkundung vorliegen muss.
+<sup>2</sup> Die Mitwirkung der Gläubigerin oder des Gläubigers erfolgt in einer schriftlichen Erklärung. \*
 
 ###### § 43 Mehrsprachige Urkunden
 
@@ -492,7 +492,7 @@ beschliesst:
 
 ###### § 54 Gebühren
 
-<sup>1</sup> Für Entscheide im Zusammenhang mit der Beurkundungsbefugnis und dem Registereintrag werden Gebühren von Fr. 500.– bis Fr. 1'000.– erhoben.
+<sup>1</sup> Für Entscheide im Zusammenhang mit der Beurkundungsbefugnis und dem Registereintrag werden Gebühren von Fr. 100.– bis Fr. 1'000.– erhoben. \*
 
 <sup>2</sup> Für Inspektionen wird eine Gebühr von Fr. 150.– pro Stunde erhoben.
 
@@ -573,22 +573,39 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 04.07.2012 | 01.01.2013 | Erlass | Erstfassung | 2012/4-12 |
+| 27.09.2017 | 01.01.2018 | § 14 Abs. 1, lit. a) | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 15 Abs. 3, lit. a) | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 15 Abs. 3, lit. c) | geändert | 2017/9-15 |
+| 18.10.2017 | 01.01.2018 | § 2 Abs. 1, lit. b) | geändert | 2017/9-16 |
+| 18.10.2017 | 01.01.2018 | § 22 Abs. 1 | geändert | 2017/9-16 |
+| 18.10.2017 | 01.01.2018 | § 32 Abs. 1 | geändert | 2017/9-16 |
+| 18.10.2017 | 01.01.2018 | § 35 Abs. 1, lit. c) | geändert | 2017/9-16 |
+| 18.10.2017 | 01.01.2018 | § 35 Abs. 1, lit. c) | geändert | 2018/1-06 |
+| 18.10.2017 | 01.01.2018 | § 40 Abs. 2 | geändert | 2017/9-16 |
+| 18.10.2017 | 01.01.2018 | § 42 Abs. 2 | geändert | 2017/9-16 |
+| 18.10.2017 | 01.01.2018 | § 54 Abs. 1 | geändert | 2017/9-16 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2012 | 01.01.2013 | Erstfassung | 2012/4-12 |
+| § 2 Abs. 1, lit. b) | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 14 Abs. 1, lit. a) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 15 Abs. 3, lit. a) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 15 Abs. 3, lit. c) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 22 Abs. 1 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 32 Abs. 1 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 35 Abs. 1, lit. c) | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 35 Abs. 1, lit. c) | 18.10.2017 | 01.01.2018 | geändert | 2018/1-06 |
+| § 40 Abs. 2 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 42 Abs. 2 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 54 Abs. 1 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
 
 [^1]: SAR 295.200
 [^2]: Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 16. Dezember 1983, SR 211.412.41
 [^3]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11
-[^4]: Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz vom 27. März 1911, SAR 210.100
+[^4]: Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. Juni 2017, SAR 210.300
 [^5]: Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2011, SR 221.301
 [^6]: Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411
-[^7]: Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 16. Dezember 1983, SR 211.412.41
-[^8]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11
-[^9]: Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz vom 27. März 1911, SAR 210.100
-[^10]: Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003, SR 221.301
-[^11]: Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411
-[^12]: SR 221.301
+[^7]: SR 221.301
