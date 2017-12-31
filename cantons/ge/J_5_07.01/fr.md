@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/178266/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/178267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ Genève pour le compte d'employeurs assujettis.
 activité salariée dans le canton.
 Art. 2 Cotisations
 1 Les cotisations sont uniquement destinées à couvrir les prestations de l'assurance en cas de maternité et d'adoption et les frais d'administration.
-2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,082%. Ces cotisations sont réparties en parts égales entre l'employeur et le salarié. Il incombe
-toutefois à l'employeur de payer l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié.(8)
+2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,092%. Ces cotisations sont réparties en parts égales entre l'employeur et le salarié. Il incombe
+toutefois à l'employeur de payer l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié.(11)
 3 Pour les personnes de condition indépendante et les salariés d'employeurs non tenus de cotiser à l'AVS, les cotisations sont assumées uniquement par la personne de condition
 indépendante ou par le salarié d'un employeur non tenu de cotiser. Ces cotisations sont en principe calculées sur la base du revenu d'indépendant taxé fiscalement dans le canton de
 Genève. En cas de revenu taxé par un autre canton, la personne de condition indépendante peut apporter la preuve de son revenu réalisé exclusivement dans le canton de Genève.
@@ -164,6 +164,7 @@ Entrée en vigueur
 18.12.2013
 15.02.2014
 25.11.2015
+22.11.2017
 
 01.01.2006
 28.02.2006
@@ -175,6 +176,7 @@ Entrée en vigueur
 01.01.2014
 15.02.2014
 01.01.2016
+01.01.2018
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -187,3 +189,4 @@ Modifications :
 8. n.t. : 2/2
 9. n.t. : rectification selon 7C/1, B 2 05 (13)
 10. n.t. : 7/3
+11. n.t. : 2/2
