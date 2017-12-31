@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 15.03"
 title: "Règlement relatif aux taux d'intérêt de la caisse des consignations"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/173445/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/173446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31239"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ du 4 décembre 2013
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 2 de la loi sur la caisse des consignations de l'Etat, du 9 juillet 1817,
 arrête :
-Art. 1 (3) Taux d'intérêt pour espèces déposées en francs suisses
-Le taux d'intérêt applicable aux espèces déposées en francs suisses à la caisse des consignations de l'Etat est fixé à 0,00% pour l'année 2017.
+Art. 1 (4) Taux d'intérêt pour espèces déposées en francs suisses
+Le taux d'intérêt applicable aux espèces déposées en francs suisses à la caisse des consignations de l'Etat est fixé à 0,00% pour l'année 2018.
 Art. 2 Taux d'intérêt pour espèces déposées en monnaies étrangères
 Le taux d'intérêt applicable aux espèces déposées en monnaies étrangères à la caisse des consignations de l’Etat est déterminé par le taux moyen de rémunération des dépôts pour
 chaque monnaie étrangère concernée, déduction faite des frais de gestion et administratifs.
@@ -51,12 +51,15 @@ Entrée en vigueur
 18.02.2015
 16.12.2015
 09.11.2016
+22.11.2017
 
 25.02.2015
 01.01.2016
 01.01.2017
+01.01.2018
 
 Modifications :
 1. n.t. : 1
 2. n.t. : 1
 3. n.t. : 1
+4. n.t. : 1
