@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "645"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/51542/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9766"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 645
 Gesetz
 über die Handänderungssteuer
 (HStG)
-vom 28. Juni 1983 (Stand 1. Juli 2014)
+vom 28. Juni 1983 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982 1,
@@ -73,11 +73,9 @@ Steuerfreie Handänderungen sind:
 Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes 3 und
 im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des
 Gesetzes über die Unterstützung der Bodenverbesserungen 4, des Gesetzes betreffend Güterzusammenlegungen und Siedlungen 5 und des Forstgesetzes6.
-2. * Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern sowie zwischen Verwandten in
-auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder
-durch Erbschaft erworben wird,
-3. * der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an
-einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2,
+2. * Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern, zwischen Lebenspartnern, die
+während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt haben, sowie zwischen Verwandten in auf- und absteigender Linie einschliesslich ihrer Partner (Ehegatten, eingetragene Partner oder Lebenspartner),
+3. * der Erbgang (Erbfolge, Erbteilung, Vermächtnis),
 4.
 die Umwandlung von Gesamteigentum in Miteigentum und umgekehrt, soweit die
 Beteiligungsverhältnisse nicht ändern, sowie die Realteilung von Gemeinschaftsgut, soweit die zugeteilten Grundstücke den bisherigen Anteilen entsprechen. Vorbehalten bleiben die Fälle, wo die Umwandlung oder Realteilung im Rahmen einer Erbteilung erfolgt,
@@ -155,7 +153,9 @@ die Steuer vom Verkehrswert zu ermitteln. *
 
 Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620
 ZGB7, so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu berechnen. Vorbehalten bleibt § 3 Ziffer 2.
+4
 
+Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende Leistungen zum Barwert anzurechnen.
 7
 
 SR 210
@@ -163,10 +163,6 @@ SR 210
 4
 
 Nr. 645
-
-4
-
-Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende Leistungen zum Barwert anzurechnen.
 
 § 8
 
@@ -213,13 +209,6 @@ Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes 
 
 Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter
 gelten zusätzlich die Bestimmungen des Steuergesetzes 8 sinngemäss.
-8
-
-SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 645
-
-5
 
 § 11
 
@@ -227,6 +216,14 @@ Melde- und Mitwirkungspflichten
 Die Grundbuchämter melden die Handänderungen der Veranlagungsbehörde und der
 Dienststelle Steuern des Kantons. *
 1
+
+8
+
+SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 645
+
+5
 
 2
 
@@ -267,8 +264,7 @@ ist die Veranlagungsbehörde.
 2
 
 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach erfolgter
-Handänderung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine
-vollständige rechtskräftige Veranlagung vorgenommen wurde.
+Handänderung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine vollständige rechtskräftige Veranlagung vorgenommen wurde.
 3
 
 Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach erfolgter Handänderung.
@@ -276,8 +272,7 @@ Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach erfolgter 
 § 13 *
 
 Veranlagungsverjährung
-Das Recht auf Steuerfestsetzung erlischt fünf Jahre nach der Handänderung. § 12b
-Absätze 2 und 3 bleiben vorbehalten.
+Das Recht auf Steuerfestsetzung erlischt fünf Jahre nach der Handänderung. § 12b Absätze 2 und 3 bleiben vorbehalten.
 1
 
 2
@@ -549,6 +544,8 @@ Erlass
 § 2 Abs. 1, 3., a.
 § 3 Abs. 1, 1.
 § 3 Abs. 1, 2.
+§ 3 Abs. 1, 2.
+§ 3 Abs. 1, 3.
 § 3 Abs. 1, 3.
 § 3 Abs. 1, 5.
 § 5 Abs. 1, 3.
@@ -587,7 +584,9 @@ Beschlussdatum
 23.01.1995
 07.03.1989
 11.09.2006
+12.12.2016
 22.11.1999
+12.12.2016
 13.09.2004
 28.04.2008
 09.03.2009
@@ -625,7 +624,9 @@ Inkrafttreten
 01.07.1995
 01.01.1990
 01.01.2007
+01.01.2018
 01.01.2001
+01.01.2018
 01.01.2005
 01.08.2008
 01.01.2011
@@ -675,6 +676,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -703,7 +706,9 @@ G 1983 151
 G 1995 64
 G 1989 97
 G 2007 9
+G 2017-035
 G 2000 1
+G 2017-035
 G 2004 513
 G 2008 294
 G 2009 321
@@ -778,6 +783,8 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 17.06.2013
+12.12.2016
+12.12.2016
 
 Inkrafttreten
 01.01.1984
@@ -816,6 +823,8 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -854,6 +863,8 @@ Erlass
 § 11 Abs. 1
 § 18 Abs. 2
 § 25
+§ 3 Abs. 1, 2.
+§ 3 Abs. 1, 3.
 
 Änderung
 Erstfassung
@@ -879,6 +890,8 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -930,3 +943,5 @@ G 2009 321
 G 2014 41
 G 2014 41
 G 2014 41
+G 2017-035
+G 2017-035
