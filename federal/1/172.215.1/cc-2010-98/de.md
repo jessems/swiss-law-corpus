@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20161001-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Finanzdepartement
 172.215.1
 
 (OV-EFD)
-vom 17. Februar 2010 (Stand am 1. Oktober 2016)
+vom 17. Februar 2010 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -466,7 +466,7 @@ a.
 24
 25
 
-die Zentrale Ausgleichsstelle (ZAS) unter Einschluss folgender Einheiten:
+die Zentrale Ausgleichsstelle unter Einschluss folgender Einheiten:
 1. Finanzen und Zentralregister,
 2. Eidgenössische Ausgleichskasse mit Familienausgleichskasse,
 3. Schweizerische Ausgleichskasse,
@@ -849,8 +849,8 @@ Ziele und Funktionen
 a.
 
 Es sorgt nach Massgabe von Artikel 6 der Verordnung vom 5. Dezember
-200835 über das Immobilienmanagement und die Logistik des Bundes
-(VILB) für die Unterbringung insbesondere:
+200835 über das Immobilienmanagement und die Logistik des Bundes für
+die Unterbringung insbesondere:
 1. der Bundesverwaltung;
 2. der Bundesversammlung und der Parlamentsdienste;
 3. der eidgenössischen Gerichte;
@@ -922,9 +922,9 @@ auch Dritten erbringen.
 
 9. Abschnitt:38 Informatiksteuerungsorgan des Bundes
 Art. 20a
-1 Das Informatiksteuerungsorgan des Bundes (ISB) ist eine Verwaltungseinheit nach
+1 Das ISB ist eine Verwaltungseinheit nach Artikel 7 Absatz 1 Buchstabe d in Ver-
 
-Artikel 7 Absatz 1 Buchstabe d in Verbindung mit Artikel 7 Absatz 2 RVOV.
+bindung mit Artikel 7 Absatz 2 RVOV.
 2 Es wird von dem oder der Delegierten für die Informatiksteuerung geleitet.
 3 Es verfolgt die folgenden Ziele:
 
@@ -962,97 +962,41 @@ der Schweiz.
 wahr.
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt: Eidgenössische Alkoholverwaltung
-Art. 21
-
-Ziele und Funktionen
-
-1 Die Eidgenössische Alkoholverwaltung (EAV) verfolgt im Bereich der gebrannten
-
-Wasser die folgenden Ziele:
-a.
-
-Sie beschafft dem Bund einen Teil der zur Finanzierung seiner Aufgaben
-notwendigen Einnahmen.
-
-b.
-
-Sie stellt die inländische Versorgung mit hochprozentigem Alkohol zu
-Trink- und Genuss- sowie zu industriellen Zwecken sicher.
-
-c.
-
-Sie leistet einen Beitrag zur Förderung der Gesundheit, insbesondere im Bereich des Jugendschutzes.
-
-2 Zur Verfolgung ihrer Ziele nimmt die EAV insbesondere die folgenden Funktionen
-
-wahr:
-a.
-
-Sie erteilt Konzessionen an inländische Herstellerinnen und Hersteller.
-
-b.
-
-Sie erhebt die Verbrauchssteuer auf gebrannten Wassern zu Trinkzwecken.
-
-c.
-
-Sie vollzieht handelsbezogene Vorschriften der Alkoholgesetzgebung.
-
-d.
-
-Sie beschafft, lagert und verkauft hochprozentigen Alkohol.
-
-e.40 …
-Art. 22
-
-Besondere Bestimmungen
-
-1 Die EAV hat die folgenden besonderen Aufgaben:
-
-a.
-
-39
-40
-
-14
-
-Sie fördert beim Vollzug der Alkoholgesetzgebung den Informationsaustausch und die Zusammenarbeit zwischen Bundesämtern, den Kantonen, der
-Wirtschaft und den Organisationen der Prävention.
-
-SR 172.010.58
-Aufgehoben durch Ziff. II 1 der V vom 31. Aug. 2011, mit Wirkung seit 1. Nov. 2011
-(AS 2011 4325).
-
-Organisationsverordnung für das EFD
-
-b.
-
-172.215.1
-
-Sie richtet den Alkoholzehntel zum Zwecke der Prävention an die Kantone
-aus.
-
-2 Sie führt für den Handel mit hochprozentigem Alkohol das Profitcenter «Alco-
-
-suisse».
-3 Sie ist administrativ der EZV zugeordnet.41
+1. Abschnitt: …
+Art. 21 und 2240
 
 2. Abschnitt: Eidgenössische Finanzmarktaufsicht
 Art. 23
 1 Die FINMA ist die Aufsichtsbehörde des Bundes über den Finanzmarkt.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem FINMAG42.
+sich nach dem FINMAG41.
 
 3. Abschnitt: Pensionskasse des Bundes PUBLICA
 Art. 24
 1 Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4
 
-des PUBLICA-Gesetzes vom 20. Dezember 200643 die berufliche Vorsorge durch.
+des PUBLICA-Gesetzes vom 20. Dezember 200642 die berufliche Vorsorge durch.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
 sich nach dem PUBLICA-Gesetz.
+
+39
+40
+41
+42
+
+14
+
+SR 172.010.58
+Aufgehoben durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, mit
+Wirkung seit 1. Jan. 2018 (AS 2017 5161).
+SR 956.1
+SR 172.222.1
+
+Organisationsverordnung für das EFD
+
+172.215.1
 
 4. Abschnitt: Eidgenössische Finanzkontrolle
 Art. 25
@@ -1076,21 +1020,7 @@ das Parlament in seiner Oberaufsicht über die Verwaltung und die Rechtspflege.
 3 Sie sorgt mit der Prüfung des Finanzhaushalts auf allen Stufen des Vollzuges des
 
 Voranschlags für ein ordnungsgemässes, rechtmässiges und wirtschaftliches Finanzgebaren in dem ihr gesetzlich zugewiesenen Kontrollbereich.
-41
-42
-43
-
-Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2241).
-SR 956.1
-SR 172.222.1
-
-15
-
-172.215.1
 Art. 26
-
-Bundesrat und Bundesverwaltung
 
 Stellungnahmen zuhanden des Bundesrates
 
@@ -1107,25 +1037,58 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 11. Dezember 200044 für das Eidgenössische
+Die Organisationsverordnung vom 11. Dezember 200043 für das Eidgenössische
 Finanzdepartement wird aufgehoben.
 Art. 29
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+Art. 29a44
+
+Übergangsbestimmungen zur Änderung vom 15. September 2017
+
+Bis zum Inkrafttreten der Artikel 27, 38, 52, 71 und 76b der Änderungen vom 30.
+September 201645 des Alkoholgesetzes vom 2. Juni 193246 (AlkG) erfüllt die EZV
+alle Aufgaben des Alkoholrechts mit folgenden Ausnahmen:
+43
+44
+45
+46
+
+[AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
+Ziff. II 1 5363 Anhang Ziff. 2]
+Eingefügt durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, in Kraft
+seit 1. Jan. 2018 (AS 2017 5161).
+AS 2017 777
+SR 680
+
+15
+
+172.215.1
+
+Bundesrat und Bundesverwaltung
+
+a.
+
+Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der EAV erteilt.
+
+b.
+
+Die EAV überwacht die Verwendung der von ihr mit Bewilligung abgegebenen gebrannten Wasser.
+
+c.
+
+Die EAV führt den Betrieb in Schachen, Kanton Luzern, weiter und wickelt
+alle damit verbundenen Rechtsgeschäfte ab.
+
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-44
-
 16
-
-[AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
-Ziff. II 1 5363 Anhang Ziff. 2]
 
 Organisationsverordnung für das EFD
 
@@ -1135,9 +1098,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…45
+…47
 
-45
+47
 
 Die Änd. können unter AS 2010 635 konsultiert werden.
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20161001-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 17 février 2010 (Etat le 1er octobre 2016)
+du 17 février 2010 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -40,8 +40,7 @@ l’équité et de la proximité avec le citoyen.
 
 2 Il veille à ce que la quote-part fiscale et la quote-part de l’Etat soient parmi les plus
 
-basses au sein de l’Organisation de coopération et de développement économiques
-(OCDE).
+basses au sein de l’Organisation de coopération et de développement économiques.
 3 Le DFF poursuit les objectifs suivants:
 
 a.
@@ -479,7 +478,7 @@ matière.
 
 a.
 
-la Centrale de compensation (CdC), y compris les unités suivantes:
+la Centrale de compensation, y compris les unités suivantes:
 1. Finances et registres centraux,
 2. Caisse fédérale de compensation, avec la Caisse d’allocations familiales,
 3. Caisse suisse de compensation,
@@ -504,7 +503,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1e
 
 Conseil fédéral et administration fédérale
 
-4 ...28
+4 …28
 
 Section 4
 
@@ -844,7 +843,7 @@ Art. 18
 
 Dispositions particulières
 
-1 ...34
+1 …34
 2 L’OFIT facture ses services à ses clients et veille à garantir la transparence des
 
 coûts vis-à-vis du DFF.35
@@ -867,7 +866,8 @@ suivants:
 a.
 
 en application de l’art. 6 de l’ordonnance du 5 décembre 2008 concernant la
-gestion de l’immobilier et la logistique de la Confédération (OILC)36, il assure la mise à disposition de locaux, en particulier pour:
+gestion de l’immobilier et la logistique de la Confédération36, il assure la
+mise à disposition de locaux, en particulier pour:
 1. l’administration fédérale,
 2. l’Assemblée fédérale et les Services du Parlement,
 3. les tribunaux fédéraux,
@@ -927,7 +927,7 @@ Dispositions particulières
 a.
 
 il dirige la Conférence de coordination des services de la construction et des
-immeubles des maîtres d’ouvrage publics (KBOB) et assure son secrétariat;
+immeubles des maîtres d’ouvrage publics et assure son secrétariat;
 
 b.
 
@@ -996,80 +996,9 @@ Chapitre 3
 Section 1
 
 Unités de l’administration fédérale décentralisée
-Régie fédérale des alcools
+…
 
-Art. 21
-
-Objectifs et fonctions
-
-1 Dans le domaine des boissons distillées, la Régie fédérale des alcools (RFA) pour-
-
-suit les objectifs suivants:
-a.
-
-elle procure à la Confédération une partie des recettes dont celle-ci a besoin
-pour financer ses tâches;
-
-b.
-
-elle assure l’approvisionnement du marché suisse en alcool à haut degré destiné à la consommation ou à l’industrie;
-
-c.
-
-elle contribue à promouvoir la santé, notamment dans le domaine de la protection de la jeunesse.
-
-2 Dans ce cadre, la RFA exerce en particulier les fonctions suivantes:
-
-a.
-
-elle accorde des concessions aux producteurs suisses;
-
-b.
-
-elle prélève l’impôt à la consommation sur les boissons distillées;
-
-c.
-
-elle exécute les dispositions commerciales de la législation sur l’alcool;
-
-d.
-
-elle achète, stocke et vend de l’alcool à haut degré;
-
-e.41 …
-Art. 22
-
-Dispositions particulières
-
-1 La RFA assume les tâches particulières suivantes:
-
-a.
-
-elle encourage, dans l’application de la législation sur l’alcool, l’échange
-d’informations et la collaboration entre les offices fédéraux, les cantons, les
-milieux économiques et les organisations de prévention;
-
-b.
-
-elle verse la dîme de l’alcool aux cantons à des fins de prévention.
-
-2 Dans le domaine du commerce de l’alcool à haut degré, elle gère le centre de profit
-
-«Alcosuisse».
-40
-41
-
-14
-
-RS 172.010.58
-Abrogée par le ch. II 1 de l’O du 31 août 2011, avec effet au 1er nov. 2011
-(RO 2011 4325).
-
-Organisation du DFF. O
-
-172.215.1
-
-3 Elle est rattachée administrativement à l’AFD.42
+Art. 21 et 2241
 
 Section 2
 
@@ -1082,7 +1011,7 @@ marchés financiers.
 2 Son
 
 rôle, ses tâches, ses compétences et son organisation sont régis par la
-FINMA43.
+FINMA42.
 
 Section 3
 
@@ -1091,10 +1020,25 @@ Caisse fédérale de pensions PUBLICA
 Art. 24
 1 La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des em-
 
-ployeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA44;
+ployeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA43;
 2 Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi
 
 relative à PUBLICA.
+
+40
+41
+42
+43
+
+14
+
+RS 172.010.58
+Abrogés par le ch. II 4 de l’annexe 2 à l’O du 15 sept. 2017 sur l’alcool, avec effet au
+1er janv. 2018 (RO 2017 5161).
+RS 956.1
+RS 172.222.1
+
+Organisation du DFF. O
 
 Section 4
 
@@ -1103,6 +1047,8 @@ Contrôle fédéral des finances
 Art. 25
 
 Objectifs et fonctions
+
+172.215.1
 
 1 Le Contrôle fédéral des finances (CDF) est l’organe suprême de la Confédération
 
@@ -1129,20 +1075,6 @@ Avis à l’intention du Conseil fédéral
 
 Dans le cadre de la procédure de co-rapport, le CDF peut émettre de lui-même des
 avis à l’intention du Conseil fédéral.
-42
-43
-44
-
-Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 2241).
-RS 956.1
-RS 172.222.1
-
-15
-
-172.215.1
-
-Conseil fédéral et administration fédérale
 
 Chapitre 4
 
@@ -1158,24 +1090,61 @@ Art. 28
 Abrogation du droit en vigueur
 
 L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des
-finances45 est abrogée.
+finances44 est abrogée.
 Art. 29
 
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
+Art. 29a45
+
+Dispositions transitoires relatives à la modification
+du 17 septembre 2017
+
+Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76b la modification du
+30 septembre 201646 de la loi fédérale du 2 juin 1932 (Lalc)47 prévues par, l’AFD
+44
+45
+46
+
+[RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II
+1 5363 annexe ch. 2]
+Introduits par le ch. II 4 de l’annexe 2 à l’O du 15 sept. 2017 sur l’alcool, en vigueur
+depuis le 1er janv. 2018 (RO 2017 5161).
+RO 2017 777
+
+15
+
+172.215.1
+
+Conseil fédéral et administration fédérale
+
+assume toutes les tâches découlant de la législation sur l’alcool, sous réserve des
+exceptions suivantes:
+a.
+
+la RFA octroie les autorisations visées à l’art. 27, al. 2, LAlc;
+
+b.
+
+la RFA surveille l’utilisation des boissons distillées qu’elle vend aux détenteurs de licence;
+
+c.
+
+la RFA continue de gérer l’exploitation de Schachen, située dans le canton
+de Lucerne, et conclut les actes juridiques correspondants.
+
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2010.
 
-45
+47
 
 16
 
-[RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II
-1 5363 annexe ch. 2]
+RS 680
 
 Organisation du DFF. O
 
@@ -1184,9 +1153,9 @@ Annexe
 (art. 29)
 
 Modification du droit en vigueur
-…46
+…48
 
-46
+48
 
 Les mod. peuvent être consultées au RO 2010 635.
 
