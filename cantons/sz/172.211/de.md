@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.211"
 title: "Vollzugsverordnung zum Steuergesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/83317/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/83321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16868"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Selbstständig besteuerte Personengemeinschaften haben gegenüber der Veranlagun
 handlungsfähigen Gesellschafter bzw. Erben zugestellt wurden.
 1
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 1
 
@@ -163,7 +163,7 @@ Nur der halbe Abzug ist zulässig, wenn die Verpflegung in einem Personalrestaur
 Der Schichtarbeit ist die gestaffelte oder unregelmässige Arbeitszeit gleichgestellt, wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
 1
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 3
 
@@ -222,11 +222,11 @@ beträgt und betragsmässig nachgewiesen wird.
 b) Liegenschaftskosten (§ 32 Abs. 2 und 3 Buchstabe b StG)
 
 Die Abzugsfähigkeit von Aufwendungen für den Unterhalt, die Versicherung und
-die Verwaltung von Liegenschaften des Privatvermögens sowie von energiesparenden, dem Umweltschutz oder der Denkmalpflege dienenden Investitionen
-richtet sich nach den Ausführungsvorschriften des Bundessteuerrechts.
-4
+die Verwaltung von Liegenschaften des Privatvermögens sowie von energiespa4
 
 172.211
+renden, dem Umweltschutz oder der Denkmalpflege dienenden Investitionen
+richtet sich nach den Ausführungsvorschriften des Bundessteuerrechts.
 § 18
 
 11. Allgemeine Abzüge
@@ -276,6 +276,12 @@ Der Einkommenssteuersatz nach §§ 36 Abs. 1 und 36a StG wird auf vier Dezimalst
 Die kantonale Steuerverwaltung publiziert eine Umrechnungstabelle, die auf
 Kapitalabfindungen im Sinne von § 37 StG Anwendung findet, soweit diese in
 eine lebenslängliche Rente umzurechnen sind.
+
+SRSZ 1.2.2018
+
+5
+
+172.211
 § 24
 
 15. Steuerfreies Vermögen (§ 40 Abs. 4 StG)
@@ -284,20 +290,13 @@ Zum Hausrat gehören die Gegenstände, die zur üblichen Einrichtung einer
 Wohnung gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel,
 Teppiche, Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der
 Unterhaltungselektronik.
-
-1
-
-SRSZ 1.2.2017
-
-5
-
-172.211
+2
 Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des
 Alltags, namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
 3
 Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen
 namentlich Motorfahrzeuge, Boote, Flugzeuge, Reitpferde, wertvolle Kunstgegenstände und Sammlungen.
-2
+1
 
 § 25 20
 
@@ -334,7 +333,10 @@ Zur Wertbestimmung von Kunstgegenständen und Sammlungen ist der Versicherungswe
 c) Ausländische Währungen
 
 Die Umrechnung ausländischer Währungen in Schweizerfranken erfolgt in der
-Regel zu den in der Kursliste der Eidgenössischen Steuerverwaltung aufgeführten Kursen. Vorbehalten bleibt die Einzelfallbewertung bei abweichenden Bemessungsstichtagen.
+Regel zu den in der Kursliste der Eidgenössischen Steuerverwaltung aufgeführ6
+
+172.211
+ten Kursen. Vorbehalten bleibt die Einzelfallbewertung bei abweichenden Bemessungsstichtagen.
 § 28
 
 17. Zeitliche Bemessung (§§ 50 ff. StG)
@@ -342,9 +344,6 @@ a) Verweis auf Bundessteuerrecht
 
 Soweit keine abweichenden kantonalen Vorschriften bestehen, gelten die Ausführungsvorschriften des Bundessteuerrechts zur zeitlichen Bemessung bei der
 einjährigen Gegenwartsbesteuerung sinngemäss.
-6
-
-172.211
 § 29
 
 b) Wechsel zwischen Quellensteuerpflicht und ordentlicher Veranlagung (§§ 53 Abs. 1 und 2 und 87 Abs. 2 StG)
@@ -385,7 +384,11 @@ Abs. 1 StG)
 Der Mindestbetrag bei der Minimalsteuer gilt auch für juristische Personen,
 welche aufgrund wirtschaftlicher Zugehörigkeit im Sinne von § 56 Abs. 1 StG
 steuerpflichtig sind.
+SRSZ 1.2.2018
 
+7
+
+172.211
 IV. Organisation und Verfahren
 § 32
 
@@ -393,12 +396,6 @@ IV. Organisation und Verfahren
 
 Die kantonale Steuerverwaltung sorgt in geeigneter Weise für die Veröffentlichung von Erlassen und Weisungen, soweit diese von allgemeiner Bedeutung
 sind.
-
-SRSZ 1.2.2017
-
-7
-
-172.211
 § 33
 
 2. Kantonale Steuerkommission (§ 126 StG)
@@ -433,10 +430,13 @@ a) wenn eine steuerpflichtige Person in der Schweiz nur auf Grund wirtschaftlich
 in der Schweiz steuerbaren Werte befindet;
 b) für die erste Steuerperiode, wenn eine juristische Person nach einem Sitzwechsel aus einem anderen Kanton am Ende der Steuerperiode hier ihren
 steuerrechtlichen Sitz hat;
-c) für die erste Steuerperiode, wenn eine der Besteuerung nach § 93 StG unterliegende Person nach einem Wechsel des steuerrechtlichen Wohnsitzes
-bzw. Aufenthalts aus einem anderen Kanton am Ende der Steuerperiode ihren steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton hat.
 1
 
+8
+
+172.211
+c) für die erste Steuerperiode, wenn eine der Besteuerung nach § 93 StG unterliegende Person nach einem Wechsel des steuerrechtlichen Wohnsitzes
+bzw. Aufenthalts aus einem anderen Kanton am Ende der Steuerperiode ihren steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton hat.
 § 37
 
 6. Aktenführung (§§ 134 und 135 StG)
@@ -447,9 +447,6 @@ Eingaben und Kopien der ausgehenden Briefe und Verfügungen sind in den
 Steuerakten geordnet aufzubewahren.
 1
 
-8
-
-172.211
 § 38
 
 7. Akteneinsicht (§ 134 StG)
@@ -471,7 +468,7 @@ und Rechnung an sich verlangen.
 1
 
 § 39a 26
-§ 40
+§ 40 27
 
 9. Steuererklärung im ordentlichen Veranlagungsverfahren
 a) Aufforderung zur Einreichung der Steuererklärung
@@ -482,35 +479,36 @@ Steuererklärungsformulare an die steuerpflichtigen Personen als auch durch
 öffentliche Aufforderung zur Einreichung der Steuererklärung im kantonalen
 Amtsblatt eingeleitet.
 2
-Die kantonale Steuerverwaltung stellt die Formulare und Wegleitungen zur Verfügung. Sie besorgt die Zustellung der Formulare an die juristischen Personen
-und die Amtsblattpublikation.
-3
-Die Gemeinden besorgen die Zustellung an die natürlichen Personen. Die Zustellung erfolgt durch diejenige Gemeinde, in welcher die steuerpflichtige Person
-am Ende der Steuerperiode ihren steuerrechtlichen Wohnsitz oder Aufenthalt
-hatte. Für Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt im
-Kanton ist diejenige Gemeinde zuständig, in der sich am Ende der Steuerperiode
-der grösste Teil der steuerbaren Werte befand. Im Übrigen erlässt die kantonale
-Steuerverwaltung die notwendigen Weisungen.
+Die kantonale Steuerverwaltung stellt die Formulare und Wegleitungen zur
+Verfügung. Sie besorgt die Zustellung der Formulare unter Vorbehalt von Abs. 3
+an die steuerpflichtigen natürlichen Personen und an die juristischen Personen
+sowie die Amtsblattpublikation.
 1
+
+SRSZ 1.2.2018
+
+9
+
+172.211
+Die Gemeinden besorgen die Zustellung an die natürlichen Personen, deren
+Steuerpflicht im ordentlichen Veranlagungsverfahren vor dem 31. Dezember
+endet. Im Falle des Todes erfolgt die Zustellung an den überlebenden Ehegatten
+oder die Erben.
+
+3
 
 § 41
 
 b) Fehlende Zustellung der Steuererklärung (§ 142 Abs. 1 StG)
 
 Wer kein Steuererklärungsformular erhält, hat ein solches zu verlangen.
-§ 42 27
+§ 42 28
 
 c) Amtliche Steuererklärung (§ 142 Abs. 2 StG)
 
 Personen, die im Kanton nur auf Grund wirtschaftlicher Zugehörigkeit steuerpflichtig sind, können an Stelle der amtlichen Steuererklärung eine Kopie der
 Steuererklärung des Wohnsitz- oder Sitzkantons einreichen.
-1
-
-SRSZ 1.2.2017
-
-9
-
-172.211
+2
 Personen ohne steuerrechtlichen Wohnsitz oder Sitz in der Schweiz genügen
 ihrer Deklarationspflicht, indem sie eine Kopie der Steuererklärung desjenigen
 Kantons einreichen, in dem sich der grösste Teil der steuerbaren Werte befindet.
@@ -525,25 +523,30 @@ vorsehen.
 Vertretungsvollmachten auf ausserkantonalen Steuererklärungen, die auf der im
 Kanton Schwyz eingereichten Kopie nicht durchgestrichen werden, gelten bis zu
 einem allfälligen Widerruf auch für das Verfahren vor den Schwyzer Steuerbehörden.
-2
+1
 
-§ 43
+§ 43 29
 
 d) Einreichungsstelle (§ 142 Abs. 2 StG)
 
-Natürliche Personen haben ihre Steuererklärung bei der Gemeinde, juristische
-Personen bei der kantonalen Steuerverwaltung einzureichen. Vorbehalten bleiben abweichende Regelungen durch die kantonale Steuerverwaltung.
-§ 44 28
+Natürliche und juristische Personen haben ihre Steuererklärung bei der kantonalen Steuerverwaltung einzureichen.
+§ 44 30
 
 e) Einreichungsfrist (§ 142 Abs. 3 StG)
 aa) Für die reguläre Deklaration natürlicher Personen
 
 Natürliche Personen haben ihre Steuererklärung für die vorangegangene Steuerperiode jeweils bis zum 31. März einzureichen.
-§ 45 29
+§ 45 31
 
 bb) Für die Deklaration natürlicher Personen in Sonderfällen
 
 Innert 30 Tagen seit Zustellung der Steuerformulare haben eine Steuererklärung einzureichen:
+
+1
+
+10
+
+172.211
 a) der überlebende Ehegatte und die Erben nach dem Tod einer steuerpflichtigen Person für die laufende Steuerperiode bis zum Todestag;
 b) der ordentlichen Veranlagung unterliegende Personen, die zum Steuerabzug
 an der Quelle wechseln, für die laufende Steuerperiode bis zum ersten Quellensteuermonat.
@@ -554,13 +557,7 @@ bis zum Wegzugstag;
 b) Steuerpflichtige mit steuerrechtlichem Wohnsitz oder Aufenthalt im Ausland,
 die ihre wirtschaftliche Steuerpflicht im Kanton Schwyz beenden, für die
 laufende Steuerperiode bis zur Beendigung der Steuerpflicht.
-1
-
-§ 46 30
-
-10
-
-172.211
+§ 46 32
 § 47
 
 dd) Für die Deklaration juristischer Personen
@@ -574,7 +571,7 @@ bei Antragstellung auf Löschung und für solche ohne Handelsregistereintrag bei
 Abschluss der Liquidation.
 1
 
-§ 48 31
+§ 48 33
 
 f) Fristerstreckung
 
@@ -590,33 +587,33 @@ Fristerstreckungen für die Deklaration natürlicher und juristischer Personen
 nur in besonders begründeten Härtefällen zulässig.
 1
 
-§ 49 32
+§ 49 34
 
 g) Mahnverfahren (§ 142 Abs. 4 StG)
 
 Steuerpflichtige, welche die Steuererklärung oder die Beilagen nicht rechtzeitig
-einreichen, werden von der Amtsstelle, bei welcher die Steuererklärung einzureichen ist, vorerst mit gewöhnlicher Post gemahnt. Wird der Mahnung nicht
-Folge gegeben, erfolgt unter Ansetzung einer Frist von acht Tagen und unter
-Hinweis auf die Folgen der Unterlassung eine weitere Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
+einreichen, werden vorerst mit gewöhnlicher Post gemahnt. Wird der Mahnung
+nicht Folge geleistet, erfolgt unter Ansetzung einer Frist von acht Tagen und
+unter Hinweis auf die Folgen der Unterlassung eine weitere Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
 2
-Mangelhaft ausgefüllte Formulare oder Beilagen werden von der Amtsstelle,
-der die Steuererklärung einzureichen ist, unter Ansetzung einer Frist von acht
-Tagen zur Ergänzung an die steuerpflichte Person zurückgesandt. Wird diese
-Frist nicht beachtet, erfolgt unter gleicher Fristansetzung und unter Hinweis auf
-die Folgen der Unterlassung eine Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
+Mangelhaft ausgefüllte Formulare oder mangelhafte Beilagen werden unter
+Ansetzung einer Frist von acht Tagen zur Ergänzung oder Verbesserung an die
+1
+
+SRSZ 1.2.2018
+
+11
+
+172.211
+steuerpflichtige Person zurückgesandt. Wird diese Frist nicht beachtet, erfolgt
+unter gleicher Fristansetzung und unter Hinweis auf die Folgen der Unterlassung
+eine Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
 3
 Steuererklärungen, die entgegen dem Erfordernis gemeinsamer Unterzeichnung
 gemäss § 133 Abs. 2 StG nur mit der Unterschrift eines Ehegatten eingereicht
 werden, sind dem nichtunterzeichnenden Ehegatten unter Zustellungsnachweis
 zurückzusenden. Dabei ist ihm eine Frist von acht Tagen zur Nachholung der
 Unterschrift und Wiedereinreichung der Formulare anzusetzen. Die steuerpflichtige Person ist auf die Folgen einer allfälligen Unterlassung hinzuweisen.
-1
-
-SRSZ 1.2.2017
-
-11
-
-172.211
 § 50
 
 h) Wiederherstellung der Einreichungsfrist (§ 142 Abs. 5 StG)
@@ -630,13 +627,8 @@ Erwerbstätigkeit (§§ 143 Abs. 2 und 144 Abs. 3 StG)
 
 Die Aufzeichnungs- und Aufbewahrungspflicht natürlicher Personen mit selbstständiger Erwerbstätigkeit richtet sich nach den Ausführungsvorschriften des
 Bundessteuerrechts.
-§ 52
-
-k) Prüfung durch die Gemeinden
-
-Die eingegangenen Steuererklärungen und Beilagen werden durch die Gemeinden auf Vollständigkeit und formelle Richtigkeit geprüft und an die kantonale
-Steuerverwaltung weitergeleitet.
-§ 53 33
+§ 52 35
+§ 53 36
 
 10. Eröffnung der Veranlagung (§ 150 StG)
 
@@ -662,17 +654,16 @@ Abteilung den Einsprecher über das Ergebnis und den beabsichtigten Abschluss
 des Vorverfahrens sowie die Kostenregelung vor der Steuerkommission.
 1
 
+12
+
+172.211
 § 55
 
 b) Parteientschädigung (§ 154 StG)
 
 Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale
 Steuerkommission ist das Ergebnis des Vorverfahrens mit zu berücksichtigen.
-Insbesondere besteht kein Anspruch auf Parteientschädigung, wenn eine Teilgutheissung der Einsprache nicht über das Ergebnis des Vorverfahrens hinausgeht. Im Übrigen findet § 74 des Verwaltungsrechtspflegegesetzes 34 Anwendung.
-
-12
-
-172.211
+Insbesondere besteht kein Anspruch auf Parteientschädigung, wenn eine Teilgutheissung der Einsprache nicht über das Ergebnis des Vorverfahrens hinausgeht. Im Übrigen findet § 74 des Verwaltungsrechtspflegegesetzes 37 Anwendung.
 § 56
 
 12. Besondere Verfahren
@@ -700,25 +691,30 @@ Der kantonalen Steuerverwaltung kommen dieselben Befugnisse zu wie im Veranlagun
 
 13. Inventar (§§ 178 ff. StG)
 
-Für die Aufnahme des Inventars nach den §§ 178 bis 183 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer 35
+Für die Aufnahme des Inventars nach den §§ 178 bis 183 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer 38
 sinngemäss.
 2
 Die Frist zur Aufnahme des Inventars richtet sich nach Art. 154 Abs. 1 des
-Bundesgesetzes über die direkte Bundessteuer. 36
+Bundesgesetzes über die direkte Bundessteuer. 39
 1
 
 V. Steuerstrafrecht
-§ 59 37
+§ 59 40
 
 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
 
 Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im
-Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung. 38 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
+Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung. 41 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
 2
 Die angeklagte Person hat ihre Beweisanträge innert zehn Tagen seit Aufforderung durch das Verwaltungsgericht zu stellen und zu begründen.
 1
 
-§ 60 39
+SRSZ 1.2.2018
+
+13
+
+172.211
+§ 60 42
 
 2. Parteientschädigung
 
@@ -730,25 +726,19 @@ im Falle der direkten gerichtlichen Beurteilung das Strafverfahren auf Grund
 eines Anklagerückzugs innert der Frist zur Anklageergänzung nach § 59 Abs. 1
 eingestellt oder wird die Busse auf Grund eines innert derselben Frist gestellten
 Antrages der Steuerverwaltung herabgesetzt, wird hiefür keine Parteientschädigung ausgerichtet.
+3
+Im Übrigen findet § 74 Abs. 1 des Verwaltungsrechtspflegegesetzes (VRP) 43
+sinngemäss Anwendung.
 1
 
-SRSZ 1.2.2017
-
-13
-
-172.211
-Im Übrigen findet § 74 Abs. 1 des Verwaltungsrechtspflegegesetzes (VRP) 40
-sinngemäss Anwendung.
-3
-
-§ 61 41
+§ 61 44
 
 3. Revisionsverfahren
 
 Ein rechtskräftig erledigtes Steuerstrafverfahren betreffend Verfahrenspflichtverletzung oder Steuerhinterziehung kann in sinngemässer Anwendung der §§ 61 ff.
 VRP in Revision gezogen werden. Das weitere Verfahren richtet sich nach den
 Bestimmungen über das Steuerstrafverfahren.
-§ 62 42
+§ 62 45
 
 4. Vertretung bei Steuervergehen und weiteren Delikten
 
@@ -766,7 +756,7 @@ Ende gehende Steuerperiode. Veranlagungen bis und mit Steuerjahr 2000 werden nac
 Ausschliesslich neues Recht gilt hinsichtlich Organisation der kantonalen Steuerkommission (§ 33), Steuerausweis (§ 35), Akteneinsicht (§ 38) und Haftungsverfügungen (§ 56).
 1
 
-§ 64 43
+§ 64 46
 § 65
 
 c) Strafuntersuchungen
@@ -779,7 +769,10 @@ sich nach neuem Recht.
 Auf Strafuntersuchungen, die nach dem 31. Dezember 2000 eingeleitet werden, ist ausschliesslich neues Recht anwendbar.
 1
 
-§ 65a 44
+14
+
+172.211
+§ 65a 47
 
 d) Teilrevision 2006
 
@@ -789,11 +782,7 @@ zu Ende gehende Steuerperiode Anwendung.
 Ausschliesslich neues Recht gilt hinsichtlich § 35 (Abschaffung Steuerausweis).
 3
 § 8 Bst. e und § 30 Bst. d gelten für Umstrukturierungen und Ersatzbeschaffungen von Beteiligungen rückwirkend ab dem 1. März 2006.
-1
-
-14
-
-172.211
+4
 Natürliche Personen haben ihre Steuererklärung 2006 bis zum 31. März 2007
 einzureichen. Das Gleiche gilt für die Steuererklärung 2005, soweit noch keine
 Deklaration nach bisherigem Recht vorliegt. Die Fristerstreckung richtet sich
@@ -801,9 +790,9 @@ nach bisherigem Recht.
 5
 § 53 Abs. 2 findet Anwendung für den Versand von Veranlagungsverfügungen
 ab dem 1. Januar 2008.
-4
+1
 
-§ 65b 45
+§ 65b 48
 
 e) Teilrevision 2009
 
@@ -814,22 +803,27 @@ b) §§ 8 Bst. f, 22 Abs. 2 und 3 sowie 23 Randtitel, Abs.1 und 2 auf die Steuer
 Die übrigen Bestimmungen finden periodenunabhängig ab sofort Anwendung.
 1
 
-§ 65c 46
+§ 65c 49
 
 f) Teilrevision 2016
 
 §§ 12 Abs. 2, 14 Abs. 4 und 14a finden erstmals auf die im Kalenderjahr 2017
 zu Ende gehende Steuerperiode Anwendung.
+§ 65d 50
+
+g) Teilrevision 2017
+
+§§ 40 Abs. 2 und 3, 43, 49 Abs. 1 und 2 finden erstmals auf die im Kalenderjahr 2017 zu Ende gehende Steuerperiode Anwendung.
 § 66
 
 2. Inkrafttreten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. 47
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. 51
 Auf den gleichen Zeitpunkt werden aufgehoben:
-a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980; 48
-b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979; 49
+a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980; 52
+b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979; 53
 c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom
-23. April 1958. 50
+23. April 1958. 54
 1
 2
 
@@ -840,14 +834,20 @@ c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 
+SRSZ 1.2.2018
+
+15
+
+172.211
 1
 
 GS 20-77 mit Änderungen vom 16. Dezember 2003 (GS 20-478), vom 21. Dezember 2004
 (GS 20-637), vom 21. November 2006 (GS 21-97), vom 15. Dezember 2009 (GS 22-85a), vom
 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131i), vom 10. Dezember 2013 (GS 2396a), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz,
-GS 24-19a) und vom 13. Dezember 2016 (RRB Anpassung von Ausführungsbestimmungen zum
+GS 24-19a), vom 13. Dezember 2016 (RRB Anpassung von Ausführungsbestimmungen zum
 Steuergesetz und der Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der
-Vereinigten Staaten von Amerika, GS 24-86a).
+Vereinigten Staaten von Amerika, GS 24-86a) und vom 12. Dezember 2017 (RRB Anpassung von
+Ausführungsbestimmungen zum Steuergesetz, GS 25-12a).
 2
 SRSZ 172.200.
 3
@@ -856,15 +856,9 @@ SRSZ 172.200.
 SR 211.231.
 5
 Aufgehoben am 21. Oktober 2014.
-
-SRSZ 1.2.2017
-
-15
-
-172.211
 6
-
 Fassung vom 21. Oktober 2014.
+7
 SR 642.123.
 8
 Abs. 2 aufgehoben am 10. Dezember 2013; Überschrift in der Fassung vom 13. Dezember
@@ -909,64 +903,73 @@ Abs. 2 Bst. c in der Fassung vom 21. November 2006.
 26
 Aufgehoben am 13. Dezember 2016.
 27
+Abs. 2 und 3 in der Fassung vom 12. Dezember 2017.
+28
 Abs. 1 und 2 in der Fassung vom 16. Dezember 2003; Abs. 5 (neu) in der Fassung vom 21.
 Dezember 2004.
-28
-Fassung vom 21. November 2006.
 29
-Fassung vom 21. November 2006; bisheriger Abs. 3 aufgehoben.
+Fassung vom 12. Dezember 2017.
 30
-Aufgehoben am 21. November 2006.
+Fassung vom 21. November 2006.
 31
-Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 13. Dezember 2016.
+Fassung vom 21. November 2006; bisheriger Abs. 3 aufgehoben.
 32
-Fassung vom 10. Dezember 2013.
+Aufgehoben am 21. November 2006.
 33
-Abs. 2 in der Fassung vom 10. Dezember 2013.
+Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 13. Dezember 2016.
 34
-SRSZ 234.110.
+Abs. 3 in der Fassung vom 10. Dezember 2013, Abs. 1 und 2 in der Fassung vom 12. Dezember 2017.
 35
-SR 642.113.
+Aufgehoben am 12. Dezember 2017.
 36
-SR 642.11.
+Abs. 2 in der Fassung vom 10. Dezember 2013.
 37
-Abs. 1 in der Fassung vom 7. Dezember 2010.
-38
-SR 312.
-39
-Abs. 3 in der Fassung vom 21. Oktober 2014.
-40
 SRSZ 234.110.
-41
-Fassung vom 21. Oktober 2014.
-42
-Fassung vom 15. Dezember 2009.
-43
-Aufgehoben am 15. Dezember 2009.
-44
-Neu eingefügt am 21. November 2006.
-45
-Neu eingefügt am 15. Dezember 2009.
-46
-Neu eingefügt am 13. Dezember 2016.
-47
-Änderungen vom 16. Dezember 2003 am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar
-2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 7.
-7
 
 16
 
 172.211
-Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 10. Dezember 2013 am 1. Januar
-2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) und vom
-13. Dezember 2016 am 1. Januar 2017 (Abl 2016 2869) in Kraft getreten.
-48
-GS 17-281.
-49
-GS 17-132.
-50
-GS 14-117.
+38
 
-SRSZ 1.2.2017
+SR 642.113.
+SR 642.11.
+40
+Abs. 1 in der Fassung vom 7. Dezember 2010.
+41
+SR 312.
+42
+Abs. 3 in der Fassung vom 21. Oktober 2014.
+43
+SRSZ 234.110.
+44
+Fassung vom 21. Oktober 2014.
+45
+Fassung vom 15. Dezember 2009.
+46
+Aufgehoben am 15. Dezember 2009.
+47
+Neu eingefügt am 21. November 2006.
+48
+Neu eingefügt am 15. Dezember 2009.
+49
+Neu eingefügt am 13. Dezember 2016.
+50
+Neu eingefügt am 12. Dezember 2017.
+51
+Änderungen vom 16. Dezember 2003 am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar
+2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 7.
+Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 10. Dezember 2013 am 1. Januar
+2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) vom 13.
+Dezember 2016 am 1. Januar 2017 (Abl 2016 2869) und vom 12. Dezember 2017 am 1.
+Januar 2018 (Abl 2017 2856) in Kraft getreten.
+52
+GS 17-281.
+53
+GS 17-132.
+54
+GS 14-117.
+39
+
+SRSZ 1.2.2018
 
 17
