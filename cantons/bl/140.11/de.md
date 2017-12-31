@@ -1,158 +1,180 @@
 ---
 jurisdiction: "BL"
 number: "140.11"
-title: "Verordnung über die Zuordnung der Dienststellen"
+title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2013-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/335/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
 
 140.11
 
-Verordnung<br>über die Zuordnung der Dienststellen
+Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft
 
-Vom 06.04.1999 (Stand 01.08.2013)
+(Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 32 Absatz 2 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^1], beschliesst:
+Vom 19.12.2017 (Stand 01.01.2018)
 
-###### § 1 Finanz- und Kirchendirektion
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-<sup>1</sup> Die Finanz- und Kirchendirektion besteht aus folgenden 6 Dienststellen: \*
+gestützt auf § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
 
-- a. \* Generalsekretariat,
-- b. \* ...
-- c. \* ...
-- d. Finanzverwaltung
-- e. \* Kantonales Sozialamt,
-- f. Personalamt,
-- g. Statistisches Amt,
-- h. Steuerverwaltung.
+beschliesst:
 
-###### § 2 \* Volkswirtschafts- und Gesundheitsdirektion
+# 1 Allgemeine Bestimmungen
 
-<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion besteht aus folgenden 6 Dienststellen:
+###### § 1 Bezeichnung und Aufgabenbereiche der Direktionen
 
-- a. Generalsekretariat;
-- b. Amt für Geoinformation;
-- c. Amt für Industrie, Gewerbe und Arbeit (KIGA);
-- d. Amt für Wald beider Basel;
-- e. Kantonales Laboratorium;
-- f. Landwirtschaftliches Zentrum Ebenrain.
+<sup>1</sup> Die Direktionen werden wie folgt gebildet:
 
-###### § 3 Bau- und Umweltschutzdirektion
+- a. Bau- und Umweltschutzdirektion (BUD);
+- b. Bildungs-, Kultur- und Sportdirektion (BKSD);
+- c. Finanz- und Kirchendirektion (FKD);
+- d. Sicherheitsdirektion (SID);
+- e. Volkswirtschafts- und Gesundheitsdirektion (VGD).
 
-<sup>1</sup> Die Bau- und Umweltschutzdirektion besteht aus folgenden 9 Dienststellen: \*
+<sup>2</sup> Den Direktionen sind insbesondere folgende Aufgabenbereiche zugewiesen:
 
-- a. \* Generalsekretariat,
-- b. Amt für Industrielle Betriebe,
-- c. \* ...
-- d. Amt für Raumplanung,
-- e. Amt für Umweltschutz und Energie,
-- f. Bauinspektorat,
-- g. Hochbauamt,
-- h. Lufthygieneamt beider Basel,
-- i. Tiefbauamt,
-- k. Sicherheitsinspektorat.
+- a. Bau- und Umweltschutzdirektion: Bau, Raumplanung, öffentlicher Verkehr, Umweltschutz, Energie.
+- b. Bildungs-, Kultur- und Sportdirektion: Bildung, Kultur, Sport, Jugend- und Behindertenangebote.
+- c. Finanz- und Kirchendirektion: Finanzen, Personal, Soziales, Gemeinden, Kirchen, Informatik.
+- d. Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Zivilrecht.
+- e. Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung, Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
 
-###### § 4 \* Sicherheitsdirektion \*
+###### § 2 Organisation der Direktionen
 
-<sup>1</sup> Die Sicherheitsdirektion besteht aus folgenden 15 Dienststellen: \*
+<sup>1</sup> Die Direktionen sind in Dienststellen gegliedert.
 
-- a. Generalsekretariat,
-- b. Amt für Migration,
-- c. Amt für Militär und Bevölkerungsschutz,
-- d. \* Massnahmezentrum für junge Erwachsene Arxhof
-- e. Bezirksschreibereien (6),
-- f. Jugendanwaltschaft,
-- g. Motorfahrzeugkontrolle,
-- h. Polizei Basel-Landschaft,
-- i. Rechtsdienst des Regierungsrates,
-- k. Staatsanwaltschaft.
+<sup>2</sup> Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden. Die Bereichsleiterinnen oder Bereichsleiter sind zugleich Leiterin oder Leiter einer Dienststelle.
 
-###### § 5 \* Bildungs-, Kultur- und Sportdirektion
+###### § 3 Unterstellungen
 
-<sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion besteht aus folgenden 10 Dienststellen:
+<sup>1</sup> Der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt sind:
 
-- a. Generalsekretariat,
-- b. Amt für Berufsbildung und Berufsberatung,
-- c. Amt für Kultur,
-- d. Amt für Volksschulen,
-- e. Dienststelle Gymnasien,
-- f. Fachstelle Erwachsenenbildung,
-- g. \* Amt für Kind, Jugend und Behindertenangebote,
-- h. Schulpsychologischer Dienst,
-- i. Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft,
-- j. Sportamt.
+- a. die Bereiche;
+- b. die Dienststellen, die keinem Bereich zugeordnet sind.
 
-###### § 6 Anstalten und Vereinigungen
+<sup>2</sup> Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleiterin oder dem Bereichsleiter unmittelbar unterstellt.
 
-<sup>1</sup> Anstalten und Vereinigungen, die eine öffentliche Aufgabe erfüllen, sind zur Erledigung der administrativen Geschäfte jener Direktion zugeordnet, mit der sie den engsten sachlichen Zusammenhang aufweisen.
+###### § 4 Organisation und Zuständigkeiten der Dienststellen
+
+<sup>1</sup> Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation und die Aufgaben der Dienststellen.
+
+<sup>2</sup> Die Direktionen können die Zuständigkeiten der Dienststellen und ihrer Abteilungen zusätzlich in Reglementen regeln.
+
+###### § 5 Staatsarchiv
+
+<sup>1</sup> Das Staatsarchiv ist eine Dienststelle der Landeskanzlei. Diese erlässt eine Dienstordnung für das Staatsarchiv, die vom Regierungsrat zu genehmigen ist.
+
+###### § 6 Andere Träger öffentlicher Aufgaben
+
+<sup>1</sup> Andere Träger öffentlicher Aufgaben (§ 80 Verfassung des Kantons Basel-Landschaft[^2]) sind jener Direktion administrativ zugeordnet, mit der sie den engsten sachlichen Zusammenhang aufweisen.
 
 <sup>2</sup> In Zweifelsfällen entscheidet der Regierungsrat über die Zuordnung.
 
-###### § 7 Landeskanzlei
+# 2 Gliederung der Direktionen
 
-<sup>1</sup> Das Staatsarchiv wird der Landeskanzlei zugeordnet.
+###### § 7 Bau- und Umweltschutzdirektion (BUD)
 
-###### § 8 Aufhebung bisherigen Rechts
+<sup>1</sup> Die Bau- und Umweltschutzdirektion umfasst folgende Dienststellen:
 
-<sup>1</sup> Die Verordnung vom 20. Dezember 1983[^2] über die Zuordnung der Dienststellen wird aufgehoben.
+- a. Generalsekretariat;
+- b. Amt für Industrielle Betriebe;
+- c. Amt für Raumplanung;
+- d. Amt für Umweltschutz und Energie;
+- e. Bauinspektorat;
+- f. Hochbauamt;
+- g. Lufthygieneamt beider Basel;
+- h. Sicherheitsinspektorat;
+- i. Tiefbauamt.
 
-###### § 9 Inkrafttreten
+<sup>2</sup> Die Dienststellen sind folgenden Bereichen zugeordnet:
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 1999 in Kraft.
+- a. Bereich Generalsekretariat;
+- b. Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und Energie, das Lufthygieneamt beider Basel und das Sicherheitsinspektorat;
+- c. Bereich Infrastruktur und Mobilität: umfassend das Tiefbauamt und das Amt für Industrielle Betriebe;
+- d. Bereich Immobilien: umfassend das Hochbauamt;
+- e. Bereich Raumentwicklung und Baubewilligung, umfassend das Amt für Raumplanung und das Bauinspektorat.
 
-GS 33.0641
+###### § 8 Bildungs-, Kultur- und Sportdirektion (BKSD)
+
+<sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion umfasst folgende Dienststellen:
+
+- a. Generalsekretariat;
+- b. Amt für Berufsbildung und Berufsberatung;
+- c. Amt für Kind, Jugend und Behindertenangebote;
+- d. Amt für Kultur;
+- e. Amt für Volksschulen;
+- f. Dienststelle Gymnasien;
+- g. Fachstelle Erwachsenenbildung;
+- h. Schulpsychologischer Dienst;
+- i. Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft;
+- j. Sportamt.
+
+###### § 9 Finanz- und Kirchendirektion (FKD)
+
+<sup>1</sup> Die Finanz- und Kirchendirektion umfasst folgende Dienststellen:
+
+- a. Generalsekretariat;
+- b. Finanzverwaltung;
+- c. Kantonales Sozialamt;
+- d. Personalamt;
+- e. Statistisches Amt;
+- f. Steuerverwaltung;
+- g. Zentrale Informatik.
+
+###### § 10 Sicherheitsdirektion (SID)
+
+<sup>1</sup> Die Sicherheitsdirektion umfasst folgende Dienststellen:
+
+- a. Generalsekretariat;
+- b. Amt für Migration;
+- c. Amt für Militär und Bevölkerungsschutz;
+- d. Jugendanwaltschaft;
+- e. Massnahmenzentrum für junge Erwachsene Arxhof;
+- f. Motorfahrzeugkontrolle;
+- g. Polizei Basel-Landschaft;
+- h. Rechtsdienst von Regierungsrat und Landrat;
+- i. Staatsanwaltschaft;
+- j. Zivilrechtsverwaltung.
+
+<sup>2</sup> Die Dienststellen, ausgenommen der Rechtsdienst von Regierungsrat und Landrat, sind folgenden Bereichen zugeordnet:
+
+- a. Bereich Generalsekretariat;
+- b. Bereich Polizei: umfassend die Polizei Basel-Landschaft;
+- c. Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle;
+- d. Bereich Sicherheit 2: umfassend die Jugendanwaltschaft und das Massnahmenzentrum für junge Erwachsene Arxhof;
+- e. Bereich Zivilrecht: umfassend die Zivilrechtsverwaltung;
+- f. Bereich Staatsanwaltschaft.
+
+###### § 11 Volkswirtschafts- und Gesundheitsdirektion (VGD)
+
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion umfasst folgende Dienststellen:
+
+- a. Generalsekretariat;
+- b. Amt für Geoinformation;
+- c. Amt für Gesundheit;
+- d. Amt für Industrie, Gewerbe und Arbeit;
+- e. Amt für Lebensmittelsicherheit und Veterinärwesen;
+- f. Amt für Wald beider Basel;
+- g. Landwirtschaftliches Zentrum Ebenrain;
+- h. Standortförderung Baselland.
+
+GS 2017.086
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| 06.04.1999 | 01.07.1999 | Erlass | Erstfassung | GS 33.0641 |
-| 25.09.2001 | 01.01.2002 | § 1 Abs. 1, Bst. e. | geändert | GS 34.272 |
-| 03.09.2002 | 01.10.2002 | § 1 Abs. 1, Bst. a. | geändert | GS 34.603 |
-| 03.09.2002 | 01.10.2002 | § 1 Abs. 1, Bst. b. | aufgehoben | GS 34.603 |
-| 03.09.2002 | 01.10.2002 | § 3 Abs. 1, Bst. a. | geändert | GS 34.603 |
-| 17.12.2002 | 01.01.2004 | § 4 | totalrevidiert | GS 34.764 |
-| 22.06.2004 | 01.08.2004 | § 5 | totalrevidiert | GS 35.180 |
-| 19.12.2006 | 01.01.2007 | § 4 Abs. 1, Bst. d. | geändert | GS 35.1119 |
-| 18.10.2011 | 01.01.2012 | § 5 Abs. 1, Bst. g. | geändert | GS 37.655 |
-| 12.06.2012 | 01.01.2012 | § 2 | totalrevidiert | GS 37.941 |
-| 15.01.2013 | 01.03.2013 | § 4 | Titel geändert | wg. GS 38.12 |
-| 15.01.2013 | 01.03.2013 | § 4 Abs. 1 | geändert | wg. GS 38.12 |
-| 15.01.2013 | 01.03.2013 | § 4 Abs. 1 | geändert | wg. GS 38.12 |
-| 09.07.2013 | 01.08.2013 | § 1 Abs. 1 | geändert | GS 38.208 |
-| 09.07.2013 | 01.08.2013 | § 1 Abs. 1 | geändert | GS 38.208 |
-| 09.07.2013 | 01.08.2013 | § 1 Abs. 1, Bst. c. | aufgehoben | GS 38.208 |
-| 09.07.2013 | 01.08.2013 | § 3 Abs. 1 | geändert | GS 38.208 |
-| 09.07.2013 | 01.08.2013 | § 3 Abs. 1 | geändert | GS 38.208 |
-| 09.07.2013 | 01.08.2013 | § 3 Abs. 1, Bst. c. | aufgehoben | GS 38.208 |
+| 19.12.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| Erlass | 06.04.1999 | 01.07.1999 | Erstfassung | GS 33.0641 |
-| § 1 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 38.208 |
-| § 1 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 38.208 |
-| § 1 Abs. 1, Bst. a. | 03.09.2002 | 01.10.2002 | geändert | GS 34.603 |
-| § 1 Abs. 1, Bst. b. | 03.09.2002 | 01.10.2002 | aufgehoben | GS 34.603 |
-| § 1 Abs. 1, Bst. c. | 09.07.2013 | 01.08.2013 | aufgehoben | GS 38.208 |
-| § 1 Abs. 1, Bst. e. | 25.09.2001 | 01.01.2002 | geändert | GS 34.272 |
-| § 2 | 12.06.2012 | 01.01.2012 | totalrevidiert | GS 37.941 |
-| § 3 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 38.208 |
-| § 3 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 38.208 |
-| § 3 Abs. 1, Bst. a. | 03.09.2002 | 01.10.2002 | geändert | GS 34.603 |
-| § 3 Abs. 1, Bst. c. | 09.07.2013 | 01.08.2013 | aufgehoben | GS 38.208 |
-| § 4 | 17.12.2002 | 01.01.2004 | totalrevidiert | GS 34.764 |
-| § 4 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
-| § 4 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
-| § 4 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
-| § 4 Abs. 1, Bst. d. | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
-| § 5 | 22.06.2004 | 01.08.2004 | totalrevidiert | GS 35.180 |
-| § 5 Abs. 1, Bst. g. | 18.10.2011 | 01.01.2012 | geändert | GS 37.655 |
+| Erlass | 19.12.2017 | 01.01.2018 | Erstfassung | GS 2017.086 |
 
-[^1]: GS 28.436, SGS 140
-[^2]: GS 28.462, SGS 140.11
+[^1]: GS 2017.083, SGS 140
+[^2]: GS 29.276, SGS 100
