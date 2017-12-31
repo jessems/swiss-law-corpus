@@ -1,0 +1,152 @@
+---
+jurisdiction: "BL"
+number: "144.121"
+title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bau- und Umweltschutzdirektion"
+lang: "de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/222367/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4181"
+format: "pdf"
+---
+
+1
+
+144.121
+
+Reglement über die Zuständigkeiten für
+Ausgabenbewilligungen in der Bau- und
+Umweltschutzdirektion
+Vom 7. Februar 2018 (Stand 1. Januar 2018)
+Die Vorsteherin der Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft,
+gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November
+20171) (Vo FHG),
+beschliesst:
+§ 1
+Allgemeine Zuständigkeiten2) (§ 38 Abs. 1 Vo FHG)
+1
+Die Vorsteherin oder der Vorsteher der Bau- und Umweltschutzdirektion («Direktion») ist zuständig für die Bewilligung:
+a.
+von einmaligen Ausgaben von CHF 200'000 bis CHF 300‘000,
+b.
+von wiederkehrenden Ausgaben von CHF 80'000 bis CHF 100‘000,
+c.
+von einmaligen Ausgaben gemäss § 38 Absatz 1 Buchstabe b. Vo FHG
+von CHF 300'000 bis CHF 500‘000.
+2
+Die Bereichsleitenden der Direktion sind zuständig für die Bewilligung:
+a.
+von einmaligen Ausgaben von CHF 100'000 bis CHF 200'000,
+b.
+von wiederkehrenden Ausgaben von CHF 50'000 bis CHF 80'000,
+c.
+von einmaligen Ausgaben gemäss § 38 Absatz 1 Buchstabe b Vo FHG
+von CHF 100'000 bis CHF 300'000.
+3
+Die Dienststellenleitenden der Direktion sind zuständig für die Bewilligung:
+a.
+von einmaligen Ausgaben von CHF 50'000 bis CHF 100'000,
+b.
+von wiederkehrenden Ausgaben von CHF 10'000 bis CHF 50'000.
+4
+Die auf die Dienststellenleitenden nachfolgende Hierarchiestufe (in der Regel
+Abteilungsleitende) ist zuständig für die Bewilligung:
+a.
+von einmaligen Ausgaben bis CHF 50'000,
+b.
+von wiederkehrenden Ausgaben bis CHF 10'000.
+
+1) GS 2017.064, SGS 310.11
+2) Alle Beträge unter § 1 verstehen sich inkl. Mehrwertsteuer (MWST) oder, falls die MWST effektiv abgerechnet wird, exkl.
+MWST.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.016
+
+2
+
+144.121
+
+§ 2
+Besondere Zuständigkeiten (§ 39 Abs. 3 Vo FHG)
+1
+Der Vorsteher oder die Vorsteherin der Direktion ist zuständig für die Bewilligung der Ausgaben gemäss § 39 Absatz 3 Buchstaben b-d Vo FHG.
+§ 3
+Unzulässige Weiterdelegation
+1
+Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1 und 2 ist unzulässig.
+§ 4
+Dokumentation
+1
+Sämtliche Ausgabenbewilligungen müssen nachvollziehbar dokumentiert
+werden. Das Generalsekretariat kann zur Dokumentation und Ablage Weisungen erlassen.
+§ 5
+Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG)
+1
+Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
+§ 6
+Publikation (§ 48 Abs. 3 Vo FHG)
+1
+Dieses Reglement sowie dessen Änderungen sind in den Gesetzessammlungen zu publizieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.016
+
+144.121
+
+3
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+07.02.2018
+
+01.01.2018
+
+Erlass
+
+Erstfassung
+
+GS 2018.016
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.016
+
+144.121
+
+4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+07.02.2018
+
+01.01.2018
+
+Erstfassung
+
+GS 2018.016
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.016
