@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/14663/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/192384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3496"
 format: "pdf"
 ---
@@ -14,9 +14,10 @@ format: "pdf"
 1
 
 Ergänzungsleistungsgesetz zur AHV und IV
-Vom 15. Februar 1973 (Stand 1. Januar 2017)
+Vom 15. Februar 1973 (Stand 1. Januar 2018)
+
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
 beschliesst:2)
 
@@ -26,12 +27,12 @@ Zweck
 1
 Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 § 1a *
-Heime (Art 25a Absatz 1 ELV3)) *
+Heime (Art. 25a Abs. 1 ELV3)) *
 1
 Als im bundesrechtlichen Sinne kantonal bewilligte und anerkannte Heime
 gelten: *
 a. * die gemäss der kantonalen Sozialhilfegesetzgebung bewilligten bzw. generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten Heime;
-b. * die gemäss dem Gesetz vom 29. September 2016 4) über die Behindertenhilfe (BHG) anerkannten Heime;
+b. * die gemäss dem Gesetz vom 29. September 20164) über die Behindertenhilfe (BHG) anerkannten Heime;
 c.
 die auf den kantonalen Pflegeheimlisten aufgeführten Heime;
 d.
@@ -47,10 +48,55 @@ Höhe der Beiträge für persönliche Auslagen fest.
 3)
 4)
 
-GS 29.276, SGS 100
+SGS 100
 In der Volksabstimmung vom 20. Mai 1973 angenommen.
 SR 831.301
-GS 2016.071, SGS 853
+SGS 853
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
+
+2
+
+833
+
+§ 2a *
+
+Anrechenbare Kosten in Alters- und Pflegeheimen und in Spitälern
+1
+Der Regierungsrat begrenzt für Personen, die in Alters- und Pflegeheimen
+oder in Spitälern leben, die anrechenbaren Heim- und Spitalkosten (Obergrenze). *
+2
+Er orientiert sich dabei an den Taxen der Alters- und Pflegeheime gemäss
+Pflegeheimliste des Kantons Basel-Landschaft sowie der kantonalen Spitäler
+für Unterbringung und Betreuung sowie am Kostenanteil der versicherten Person für Pflegeleistungen. *
+§ 2abis * Zusatzbeiträge
+1
+An Personen, die Ergänzungsleistungen erhalten und in Alters- und Pflegeheimen oder in Spitälern leben, deren Taxen über der Obergrenze liegen, werden auf Gesuch hin Zusatzbeiträge im Umfang der Differenz zwischen der
+Obergrenze und der Taxe ausgerichtet.
+2
+An Personen, die in Alters- und Pflegeheimen oder in Spitälern leben und die
+aufgrund der Obergrenze keine Ergänzungsleistungen erhalten, werden auf
+Gesuch hin Zusatzbeiträge im Umfang derjenigen Ergänzungsleistung ausgerichtet, die die Personen bei Nichtbestehen einer Obergrenze erhalten würden.
+§ 2ater * Zuständigkeiten
+1
+Die Gemeinden sind zuständig für die Finanzierung und Ausrichtung derjenigen Zusatzbeiträge, die an die Personen gemäss § 13 Abs. 1 Bst. a auszurichten sind.
+2
+Zuständig ist diejenige Einwohnergemeinde, in welcher die Person vor dem
+Heim- oder Spitaleintritt ihre Niederlassung hatte.
+3
+Der Kanton ist zuständig für die Finanzierung derjenigen Zusatzbeiträge, die
+an die Personen gemäss § 13 Abs. 1 Bst. b auszurichten sind.
+§ 2aquater * Begrenzung
+1
+Die Einwohnergemeinde kann per Reglement die Zusatzbeiträge begrenzen.
+2
+Kann die Einwohnergemeinde einer Person innert zumutbarer Frist keinen
+Platz in einem Alters- und Pflegeheim anbieten, in welchem der begrenzte Zusatzbeitrag zur Finanzierung ausreicht, so sind die Begrenzungen unwirksam,
+und es gilt § 2abis.
+3
+Keine Begrenzung ist gegenüber Personen zulässig, die sich aus medizinischen Gründen auf der Langzeitpflegeabteilung in einem Spital oder einer psychiatrischen Klinik im Kanton Basel-Landschaft aufhalten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -58,16 +104,20 @@ GS 25.130
 
 833
 
-2
-§ 2a *
+3
 
-Anrechenbare Kosten in Alters- und Pflegeheimen und in Spitälern
+§ 2aquinquies *
+Rückzahlung, Übergangsrecht
 1
-Der Regierungsrat kann für Personen, die in Alters- und Pflegeheimen oder in
-Spitälern leben, die anrechenbaren Heim- und Spitalkosten begrenzen.
+Die Einwohnergemeinde kann per Reglement:
+a.
+die Zusatzbeiträge als rückzahlbar erklären und die entsprechenden Details regeln;
+b.
+Übergangsregelungen zu § 2aquater Abs. 1 sowie zu Bst. a für Personen
+vorsehen, die vor dem Inkrafttreten der Änderung vom 15. Juni 2017 in
+ein Alters- und Pflegeheim oder in ein Spital eingetreten sind.
 2
-Er orientiert sich dabei an den Taxen der gemeinnützigen Alters- und Pflegeheime sowie der kantonalen Krankenhäuser für Unterbringung und Betreuung
-sowie am Kostenanteil der versicherten Person für Pflegeleistungen. *
+Die jeweiligen Reglementsbestimmungen gemäss § 2aquater Abs. 1 sowie gemäss Abs. 1 gelten auch für die Personen, deren Zusatzbeiträge der Kanton finanziert.
 § 2b *
 
 Anrechenbare Kosten in Heimen für Kinder, Jugendliche und
@@ -76,7 +126,7 @@ Erwachsene
 Bei Personen, die in einem Heim leben, gelten grundsätzlich die Taxen als
 anrechenbare Heimkosten. *
 2
-In der Behindertenhilfe entsprechen die Taxen den Kosten für die nicht personalen Leistungen gemäss § 19 des Gesetzes vom 29. September 2016 1) über
+In der Behindertenhilfe entsprechen die Taxen den Kosten für die nicht personalen Leistungen gemäss § 19 des Gesetzes vom 29. September 20161) über
 die Behindertenhilfe (BHG). *
 § 2c *
 Krankheits- und Behinderungskosten
@@ -88,7 +138,8 @@ b.
 die Höchstbeträge für die zusätzlich zur jährlichen Ergänzungsleistung
 vergüteten Krankheits- und Behinderungskosten.
 2
-Er orientiert sich bei der Festlegung der Vergütungen gemäss Absatz 1 Buchstabe a an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
+Er orientiert sich bei der Festlegung der Vergütungen gemäss Abs. 1 Bst. a
+an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
 § 3*
 
 …
@@ -101,30 +152,30 @@ Er orientiert sich bei der Festlegung der Vergütungen gemäss Absatz 1 Buchstab
 
 …
 
-2 Organisation und Verfahren
-§ 6
-Durchführungsorgane und Verwaltungskosten
-1
-Die Durchführung dieses Gesetzes wird der Ausgleichskasse des Kantons
-Basel-Landschaft übertragen. Die sich daraus ergebenden Verwaltungskosten
-werden ihr aus der Staatskasse vergütet. Die Ausgleichskasse informiert die
-möglichen Anspruchsberechtigten durch regelmässige und gezielte Massnahmen. *
-1) GS 2016.071, SGS 853
+1) SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
 
-3
+4
 
 833
 
+2 Organisation und Verfahren
+§ 6
+Durchführungsorgane und Verwaltungskosten
+1
+Die Durchführung dieses Gesetzes wird mit Ausnahme der Gemeindezuständigkeiten an die Ausgleichskasse des Kantons Basel-Landschaft übertragen.
+Die sich daraus ergebenden Verwaltungskosten werden ihr aus der Staatskasse vergütet. Die Ausgleichskasse informiert die möglichen Anspruchsberechtigten durch regelmässige und gezielte Massnahmen. *
+2
 Die Mitwirkung der Gemeindezweigstellen richtet sich sinngemäss nach der
 Gesetzgebung über die Alters- und Hinterlassenenversicherung. Die Kosten,
 die den Gemeindezweigstellen aufgrund dieses Gesetzes erwachsen, gehen
 zulasten der Einwohnergemeinden.
-2
-
+3
+Die Ausgleichskasse meldet den Einwohnergemeinden die Daten, die diese
+für die Durchführung von § 2ater benötigen. *
 § 7
 Auskunfts- und Schweigepflicht
 1
@@ -152,20 +203,20 @@ Buchführung
 Die kantonale Ausgleichskasse hat über die Ergänzungsleistungen gesondert
 Buch zu führen. Die Buchführung ist jährlich durch die externe Revisionsstelle
 der kantonalen Ausgleichskasse zu prüfen.
-§ 10
-Berichterstattung
-1
-Die kantonale Ausgleichskasse erstattet über die Ergänzungsleistungen jährlich Bericht und legt die Jahresrechnung vor.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
 
 833
 
-4
-3 Rechtspflege
+5
 
+§ 10
+Berichterstattung
+1
+Die kantonale Ausgleichskasse erstattet über die Ergänzungsleistungen jährlich Bericht und legt die Jahresrechnung vor.
+
+3 Rechtspflege
 § 11 *
 Einsprache
 1
@@ -201,7 +252,7 @@ Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
 GS 25.130
 
-5
+6
 
 833
 
@@ -212,15 +263,15 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz
 vom 7. März 19661) über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung und der Landratsbeschluss vom 2. November
 19722) betreffend die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
 § 16
-In-Kraft-Treten, Verordnung
+Inkrafttreten, Verordnung
 1
-Der Landrat bestimmt das In-Kraft-Treten dieses Gesetzes.3)
+Der Landrat bestimmt das Inkrafttreten dieses Gesetzes. 3)
 2
 Der Regierungsrat erlässt die Verordnung zu diesem Gesetz. *
 
 1) GS 23.286
 2) GS 24.835
-3) Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
+3) Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 geneh migt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -228,7 +279,7 @@ GS 25.130
 
 833
 
-6
+7
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -511,13 +562,103 @@ Inhalt geändert
 
 GS 2016.071
 
+15.06.2017
+
+01.01.2018
+
+§ 2a Abs. 1
+
+geändert
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 2a Abs. 2
+
+geändert
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 2abis
+
+eingefügt
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 2ater
+
+eingefügt
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 2aquater
+
+eingefügt
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 2aquinquies
+
+eingefügt
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+§ 6 Abs. 3
+
+eingefügt
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
 
 833
 
-7
+8
 
 Änderungstabelle - Nach Artikel
 Element
@@ -630,6 +771,16 @@ eingefügt
 
 GS 36.268
 
+§ 2a Abs. 1
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.046
+
 § 2a Abs. 2
 
 09.12.2010
@@ -639,6 +790,56 @@ GS 36.268
 geändert
 
 GS 37.483
+
+§ 2a Abs. 2
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.046
+
+§ 2abis
+
+15.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.046
+
+§ 2ater
+
+15.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.046
+
+§ 2aquater
+
+15.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.046
+
+§ 2aquinquies
+
+15.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.046
 
 § 2b
 
@@ -720,6 +921,26 @@ geändert
 
 GS 34.305
 
+§ 6 Abs. 1
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.046
+
+§ 6 Abs. 3
+
+15.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.046
+
 § 11
 
 21.06.2007
@@ -786,22 +1007,31 @@ Anhang 1
 
 01.01.2016
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2016.003
 
-dert
 Anhang 1
 
 29.09.2016
 
 01.01.2017
 
-* Änderungstabellen am Schluss des Erlasses
-
 Inhalt geändert
 
 GS 2016.071
+
+Anhang 1
+
+15.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.046
+
+* Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
 
@@ -834,6 +1064,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+15.06.2017
+
+2017.046
+
+01.01.2018
+
+LRV 2016-167
 
 29.09.2016
 
