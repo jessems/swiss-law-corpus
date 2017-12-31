@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.3"
 title: "Gesetz über den SNB-Gewinnausschüttungsfonds"
 lang: "de"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/134465/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/134467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über den SNB-Gewinnausschüttungsfonds (SNBFG)
-vom 17.11.2015 (Stand 31.12.2015)
+vom 17.11.2015 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -69,10 +69,10 @@ Art. 4
 1
 Im Rechnungsjahr 2015 wird der Fonds im Umfang des von der SNB für das
 Geschäftsjahr 2014 an den Kanton ausgeschütteten Gewinnanteils geäufnet.
-Art. 5
-1
-Solange Mittel im Fonds vorhanden sind, wird im Voranschlag und im Aufgaben- und Finanzplan jeweils nur die Hälfte der Gewinnausschüttung gemäss
-Gewinnausschüttungsvereinbarung berücksichtigt.
+Art. 5 *
+
+…
+
 Art. 6
 Inkrafttreten, Befristung
 1
@@ -100,18 +100,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 17.11.2015
+12.06.2017
 
 Inkrafttreten
 31.12.2015
+01.01.2018
 
 Element
 Erlass
+Art. 5
 
 Änderung
 Erstfassung
+aufgehoben
 
 BAG-Fundstelle
 16-033
+18-047
 
 621.3
 
@@ -120,15 +125,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 5
 
 Beschluss
 17.11.2015
+12.06.2017
 
 Inkrafttreten
 31.12.2015
+01.01.2018
 
 Änderung
 Erstfassung
+aufgehoben
 
 BAG-Fundstelle
 16-033
+18-047
