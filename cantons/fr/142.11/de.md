@@ -1,102 +1,130 @@
 ---
 jurisdiction: "FR"
 number: "142.11"
-title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2017"
+title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2018"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/29111/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/29113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6138"
 format: "pdf"
 ---
 
 142.11
-Verordnung
-vom 3. Oktober 2016
-
-über den interkommunalen Finanzausgleich im Jahr 2017
-(IFAV 2017)
+Verordnung über den interkommunalen Finanzausgleich im
+Jahr 2018 (IFAV 2018)
+vom 09.10.2017 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. November 2009 über den interkommunalen
 Finanzausgleich (IFAG);
-auf Antrag der Direktion der Institutionen und der Land- und
-Forstwirtschaft,
+auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
 Art. 1
-
 Steuerpotenzialindex (Art. 4 und 5 IFAG)
-
-Der Steuerpotenzialindex (StPI) jeder Gemeinde für das Jahr 2017 wird im
+1
+Der Steuerpotenzialindex (StPI) jeder Gemeinde für das Jahr 2018 wird im
 Anhang zu dieser Verordnung veröffentlicht.
 Art. 2
-
 Gesamtbetrag für den Ressourcenausgleich (Art. 6 IFAG)
-
-2017 stehen für den Ressourcenausgleich 28 631 857 Franken zur
-Verfügung.
+1
+2018 stehen für den Ressourcenausgleich 29'611'361 Franken zur Verfü gung.
 Art. 3
 
 Beitragspflichtige und begünstigte Gemeinden (Art. 7 und 8
 IFAG)
-1 Im Anhang dieser Verordnung werden die Beträge veröffentlicht, welche
-die Gemeinden 2017 im Rahmen des Ressourcenausgleichs zahlen müssen
+1
+Im Anhang dieser Verordnung werden die Beträge veröffentlicht, welche
+die Gemeinden 2018 im Rahmen des Ressourcenausgleichs zahlen müssen
 oder erhalten.
-2 Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung
-am 31. Dezember 2015 berechnet wurden, sind endgültig.
+2
+Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung
+am 31. Dezember 2016 berechnet wurden, sind endgültig.
 Art. 4
-
 Synthetischer Bedarfsindex (Art. 11–13 IFAG)
-
+1
 Im Anhang dieser Verordnung wird ferner der synthetische Bedarfsindex
-(SBI) jeder Gemeinde für das Jahr 2017 veröffentlicht.
+(SBI) jeder Gemeinde für das Jahr 2018 veröffentlicht.
 Art. 5
-
 Gesamtbetrag für den Bedarfsausgleich (Art. 14 IFAG)
-
-2017 stehen für den Bedarfsausgleich 14 315 928 Franken zur Verfügung.
+1
+2018 stehen für den Bedarfsausgleich 14'805'681 Franken zur Verfügung.
 
 1
 
-Interkommunaler Finanzausgleich – V
-
-Art. 6
+Interkommunaler Finanzausgleich im Jahr 2018 – V
 
 142.11
 
+Art. 6
 Beträge nach dem Bedarfsausgleich (Art. 16 IFAG)
-
 1
-
-Im Anhang dieser Verordnung werden die Beträge für das Jahr 2017
-veröffentlicht, auf welche die Gemeinden im Rahmen des
-Bedarfsausgleichs Anspruch haben.
-2 Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung
-am 31. Dezember 2015 berechnet wurden, sind endgültig.
+Im Anhang dieser Verordnung werden die Beträge für das Jahr 2018 veröffentlicht, auf welche die Gemeinden im Rahmen des Bedarfsausgleichs Anspruch haben.
+2
+Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung
+am 31. Dezember 2016 berechnet wurden, sind endgültig.
 Art. 7
 
 Fälligkeit der Ein- und Auszahlungen (Art. 18 Abs. 2 Bst. h
 IFAG)
-1 Die Beträge des Ressourcenausgleichs, welche die beitragspflichtigen
-Gemeinden leisten müssen, werden ihnen auf dem Kontokorrent bei der
-Finanzverwaltung mit Valutadatum 30. Juni 2017 belastet.
-2 Die den begünstigten Gemeinden zustehenden Beträge des Ressourcenund des Bedarfsausgleichs werden ihnen auf ihrem Kontokorrent bei der
-Finanzverwaltung mit Valutadatum 30. Juni 2017 gutgeschrieben.
+1
+Die Beträge des Ressourcenausgleichs, welche die beitragspflichtigen
+Gemeinden leisten müssen, werden ihnen auf dem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2018 belastet.
+2
+Die den begünstigten Gemeinden zustehenden Beträge des Ressourcenund des Bedarfsausgleichs werden ihnen auf ihrem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2018 gutgeschrieben.
 Art. 8
-
 Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2018 in Kraft und gilt bis 31. Dezember 2018.
 
-Diese Verordnung tritt am 1. Januar 2017 in Kraft und gilt bis zum
-31. Dezember 2017.
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
+
+Ressourcen- und Bedarfsausgleich im Jahr 2018
 
 2
 
+Interkommunaler Finanzausgleich im Jahr 2018 – V
+
 142.11
 
-Interkommunaler Finanzausgleich – V
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+09.10.2017
 
-ANHANG
-Ressourcen- und Bedarfsausgleich im Jahr 2017
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2017_078
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+09.10.2017
+
+3
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2017_078
+
+142.11
+
+Interkommunaler Finanzausgleich im Jahr 2018 – V
+
+ANHANG 1
+Ressourcen- und Bedarfsausgleich im Jahr 2018
+
 BEZIRK
 Gemeinden
 
@@ -109,44 +137,39 @@ Gemeinde erhält (+)
 Bedarf
 SBI
 
- 11 757 009
-
-SAANEBEZIRK
-
 Gemeinde
 erhält
 
-5 459 261
-
+SAANEBEZIRK
 Arconciel
 Autigny
 Avry
 Belfaux
 La Brillaz
 
-86,29
-72,28
-131,37
-82,47
-82,15
+83,90
+72,65
+130,69
+81,29
+81,72
 
-108 165
-203 256
-– 541 172
-526 318
-309 363
+137 695
+202 910
+– 544 877
+586 786
+339 562
 
-98,37
-90,66
-103,84
-103,92
-106,42
+98,33
+92,18
+103,08
+104,36
+105,17
 
-34 181
-22 919
-92 054
-162 011
-102 850
+36 752
+24 623
+90 616
+170 995
+104 460
 
 Chénens
 Corminbœuf
@@ -154,29 +177,29 @@ Corserey
 Cottens
 Ependes
 
-71,02
-126,51
-74,05
-83,83
-79,97
+71,96
+124,95
+74,72
+82,22
+78,84
 
-225 991
-– 599 118
-99 048
-220 004
-203 385
+221 687
+– 583 177
+96 855
+245 332
+221 406
 
-101,11
-101,95
-103,66
-110,86
-91,64
+102,74
+101,41
+104,41
+110,20
+90,32
 
-37 710
-112 051
-20 391
-95 083
-33 133
+40 491
+111 753
+20 929
+93 538
+32 007
 
 Ferpicloz
 Fribourg/Freiburg
@@ -184,29 +207,29 @@ Gibloux
 Givisiez
 Granges-Paccot
 
-263,31
-110,75
-83,23
-140,85
-142,78
+244,83
+109,60
+83,63
+135,41
+137,61
 
-– 428 458
-– 3 808 869
-1 093 212
-– 1 175 149
-– 1 322 429
+– 382 115
+– 3 550 447
+1 109 603
+– 1 071 853
+– 1 291 768
 
-106,71
-107,41
-103,25
-104,78
-105,21
+105,83
+108,17
+102,71
+106,20
+105,83
 
-15 613
-2 164 373
-342 779
-159 140
-173 830
+14 962
+2 288 991
+346 745
+174 065
+194 770
 
 Grolley
 Hauterive (FR)
@@ -214,29 +237,29 @@ Marly
 Matran
 Le Mouret
 
-81,01
-87,67
-96,24
-113,93
-77,71
+81,35
+87,05
+94,20
+116,83
+77,44
 
-329 468
-271 903
-277 520
-– 197 352
-625 470
+339 796
+294 900
+444 700
+– 245 743
+666 955
 
-98,94
-109,32
-101,36
-105,73
-98,08
+97,20
+108,11
+102,11
+104,99
+96,62
 
-76 923
-145 724
-360 459
-81 255
-120 144
+74 756
+142 991
+383 135
+80 204
+118 431
 
 Neyruz
 Noréaz
@@ -244,36 +267,35 @@ Pierrafortscha
 Ponthaux
 Prez-vers-Noréaz
 
-92,88
-80,25
-138,98
-68,33
-85,58
+93,84
+81,90
+138,40
+67,91
+85,62
 
-167 219
-112 354
-– 49 878
-198 384
-131 937
+149 279
+110 547
+– 54 131
+217 334
+140 496
 
-99,83
-99,03
-90,68
-109,13
-93,04
+98,00
+104,84
+83,90
+108,49
+93,23
 
-107 927
-25 315
-3 971
-41 107
-31 722
+102 745
+33 917
+3 158
+43 128
+33 929
 
-3
+1
 
 142.11
 
-Interkommunaler Finanzausgleich – V
-
+Interkommunaler Finanzausgleich im Jahr 2018 – V
 Ressourcen
 
 Bedarf
@@ -282,11 +304,6 @@ BEZIRK
 Gemeinden
 
 StPI
-
-Gemeinde zahlt (–)
-Gemeinde erhält (+)
-
-SBI
 
 Senèdes
 La Sonnaz
@@ -294,37 +311,27 @@ Treyvaux
 Villars-sur-Glâne
 Villarsel-sur-Marly
 
-75,02
-86,57
-70,71
-183,34
-69,16
+70,97
+42 694
+85,09
+152 518
+71,06
+392 814
+189,39 – 10 326 037
+70,18
+22 068
 
-35 584
-132 199
-385 673
-– 9 315 254
-24 218
+102,98
+95,05
+100,16
+111,32
+70,24
 
-102,56
-97,25
-100,44
-111,24
-73,41
-
-SENSEBEZIRK
-
-4 157 771
-
-Gemeinde
-erhält
-
-7 292
-40 737
-62 002
-785 508
-1 055
-1 443 235
+7 603
+38 379
+62 792
+801 941
+828
 
 Alterswil
 Bösingen
@@ -332,29 +339,29 @@ Brünisried
 Düdingen
 Giffers
 
-77,96
-92,80
-67,31
-106,05
-79,36
+79,23
+93,32
+69,75
+105,16
+83,16
 
-411 968
-222 286
-196 714
-– 434 077
-289 302
+396 322
+213 504
+183 620
+– 384 583
+246 244
 
-95,31
-88,03
-93,41
-95,16
-95,11
+96,10
+89,23
+92,11
+95,34
+93,78
 
-71 365
-85 780
-21 197
-270 019
-53 068
+74 807
+93 135
+20 085
+278 385
+51 988
 
 Heitenried
 Plaffeien
@@ -362,29 +369,29 @@ Plasselb
 Rechthalten
 St. Antoni
 
-72,65
-72,65
-70,30
-75,58
-77,98
+72,97
+73,37
+70,19
+75,71
+78,59
 
-342 896
-890 080
-276 896
-239 265
-404 959
+345 620
+889 555
+290 413
+243 007
+409 938
 
-93,82
-89,88
-79,20
-98,25
-88,64
+95,43
+90,29
+79,76
+98,21
+88,30
 
-44 944
-98 267
-16 972
-42 242
-52 529
+48 745
+102 047
+18 123
+42 781
+53 504
 
 St. Silvester
 St. Ursen
@@ -392,104 +399,107 @@ Schmitten
 Tafers
 Tentlingen
 
-63,35
-77,41
-105,18
-101,42
-82,35
+64,13
+80,32
+103,75
+99,38
+79,79
 
-322 281
-269 191
-– 192 647
-– 42 954
-214 192
+331 306
+243 159
+– 145 444
+19 340
+250 465
 
-83,87
-91,44
-97,97
-99,42
-90,03
+84,08
+91,19
+98,33
+101,56
+89,76
 
-20 131
-38 545
-157 243
-135 637
-36 888
+21 218
+39 273
+163 913
+152 544
+36 979
 
 Ueberstorf
 Wünnewil-Flamatt
 
-88,81
-89,83
+89,19
+90,92
 
-240 837
-506 582
+237 257
+465 258
 
-98,20
-97,21
+97,23
+97,58
 
-92 602
-205 805
+90 164
+213 546
 
-4
+Gemeinde zahlt (–)
+Gemeinde erhält (+)
+
+SBI
+
+Gemeinde
+erhält
+
+SENSEBEZIRK
+
+2
 
 142.11
 
-Interkommunaler Finanzausgleich – V
+Interkommunaler Finanzausgleich im Jahr 2018 – V
 
 BEZIRK
 Gemeinden
 
 Ressourcen
+
+Bedarf
+
 StPI
 
-GREYERZBEZIRK
+Gemeinde zahlt (–)
+Gemeinde erhält (+)
+
+SBI
+
+Gemeinde
+erhält
+
 Bas-Intyamon
 Botterens
 Broc
 Bulle
 Châtel-surMontsalvens
 
-Gemeinde zahlt (–)
-Gemeinde erhält (+)
+69,54
+76,98
+77,63
+105,50
+99,49
 
-Bedarf
-SBI
+377 779
+122 698
+551 534
+– 1 179 898
+1 319
 
-2 190 667
+92,04
+102,48
+105,17
+105,13
+82,38
 
-Gemeinde
-erhält
-
-2 409 706
-
-69,89
-76,60
-76,34
-107,67
-
-354 953
-116 666
-541 415
-– 1 552 714
-
-90,77
-102,91
-105,84
-104,62
-
-37 026
-25 873
-132 861
-1 113 065
-
-104,23
-
-– 10 669
-
-82,00
-
-5 234
+40 912
+27 023
+138 648
+1 184 659
+5 473
 
 Corbières
 Crésuz
@@ -497,29 +507,29 @@ Echarlens
 Grandvillard
 Gruyères
 
-83,17
-217,16
-85,28
-85,61
-86,89
+85,83
+214,32
+82,65
+89,80
+87,96
 
-128 938
-– 356 992
-109 412
-104 463
-257 739
+113 755
+– 362 595
+130 345
+77 585
+247 448
 
-96,09
-76,03
-100,73
-93,43
-101,76
+94,52
+76,22
+99,28
+94,27
+100,72
 
-30 220
-4 673
-35 406
-25 593
-97 537
+29 453
+4 839
+33 549
+27 613
+97 221
 
 Hauteville
 Haut-Intyamon
@@ -527,29 +537,29 @@ Jaun
 Marsens
 Morlon
 
-78,08
-66,77
-64,58
-89,43
-99,48
+78,11
+65,84
+62,23
+89,41
+97,18
 
-128 702
-462 130
-214 112
-174 601
-2 811
+135 950
+493 107
+237 405
+185 605
+15 506
 
-103,33
-92,10
-97,70
-113,00
-102,52
+102,13
+93,42
+97,51
+111,84
+101,31
 
-30 969
-46 297
-25 483
-124 615
-27 629
+31 059
+50 539
+26 120
+126 044
+26 626
 
 Le Pâquier
 Pont-en-Ogoz
@@ -557,29 +567,29 @@ Pont-la-Ville
 Riaz
 La Roche
 
-80,80
-88,25
-84,66
-90,84
-87,25
+82,10
+87,56
+87,21
+90,26
+86,40
 
-200 217
-190 445
-82 644
-198 736
-187 793
+195 847
+209 872
+69 969
+227 732
+209 441
 
-106,68
-95,52
-102,20
-98,25
-95,14
+105,09
+93,55
+98,39
+98,07
+94,50
 
-62 491
-62 430
-27 194
-93 539
-55 835
+61 341
+59 395
+23 566
+99 415
+56 453
 
 Sâles
 Sorens
@@ -587,56 +597,54 @@ Val-de-Charmey
 Vaulruz
 Vuadens
 
-80,63
-111,51
-102,08
-79,00
-82,53
+78,79
+111,10
+102,28
+79,50
+83,09
 
-255 937
-– 116 340
-– 46 261
-197 894
-364 035
+287 296
+– 114 395
+– 52 880
+200 674
+363 694
 
-103,40
-96,86
-91,44
-97,67
-106,49
+102,40
+96,68
+90,72
+98,68
+106,20
 
-69 882
-40 832
-71 361
-39 677
-123 985
+68 459
+40 704
+71 019
+42 667
+125 757
 
-5
+GREYERZBEZIRK
+
+3
 
 142.11
 
-Interkommunaler Finanzausgleich – V
+Interkommunaler Finanzausgleich im Jahr 2018 – V
 
 BEZIRK
 Gemeinden
 
 Ressourcen
+
+Bedarf
+
 StPI
 
 Gemeinde zahlt (–)
 Gemeinde erhält (+)
 
-Bedarf
 SBI
-
- 1 307 041
-
-SEEBEZIRK
 
 Gemeinde
 erhält
-
-1 586 828
 
 Courgevaux
 Courtepin
@@ -644,29 +652,29 @@ Cressier
 Fräschels
 Galmiz
 
-101,28
-76,80
-238,50
-101,50
-83,06
+102,80
+76,70
+218,38
+99,53
+83,07
 
-– 16 826
-1 115 586
-– 1 188 274
-– 6 352
-99 772
+– 37 551
+1 178 173
+– 1 062 147
+2 030
+106 573
 
-96,92
-108,51
-105,51
-87,84
-93,93
+99,33
+108,52
+105,38
+89,07
+90,83
 
-53 235
-308 444
-48 799
-11 570
-21 213
+59 018
+322 354
+50 020
+12 494
+19 695
 
 Gempenach
 Greng
@@ -674,29 +682,29 @@ Gurmels
 Kerzers
 Kleinbösingen
 
-77,75
-397,01
-81,91
-93,41
-111,12
+79,89
+393,02
+82,53
+93,84
+109,28
 
-62 374
-– 483 944
-684 200
-291 731
-– 61 624
+55 949
+– 488 417
+684 216
+283 381
+– 56 658
 
-84,69
-93,49
-94,89
-98,96
-79,83
+83,55
+92,49
+94,09
+98,09
+80,89
 
-6 672
-5 713
-141 876
-196 435
-10 329
+6 232
+5 514
+141 096
+195 762
+11 817
 
 Meyriez
 Misery-Courtion
@@ -704,44 +712,70 @@ Mont-Vully
 Muntelier
 Murten/Morat
 
-146,28
-73,43
-126,09
-156,31
-109,53
+144,63
+72,18
+127,50
+157,12
+111,11
 
-– 252 212
-445 207
-– 839 406
-– 495 040
-– 712 361
+– 246 553
+497 489
+– 931 429
+– 518 486
+– 864 341
 
-104,15
-102,68
-98,06
-103,26
-105,72
+102,88
+101,30
+97,23
+103,47
+106,30
 
-29 429
-86 178
-136 531
-45 872
-428 550
+27 978
+86 557
+136 843
+47 034
+449 065
 
 Ried bei Kerzers
 Ulmiz
 
-99,58
-87,85
+101,68
+88,09
 
-4 199
-45 932
+– 18 546
+47 304
 
-96,25
-98,22
+95,97
+94,98
 
-39 704
-16 279
+42 334
+14 858
+
+129,90
+67,96
+81,90
+59,94
+68,74
+
+– 80 311
+218 797
+46 965
+144 475
+240 996
+
+92,57
+100,16
+94,34
+101,73
+100,39
+
+8 916
+31 591
+9 448
+17 755
+35 993
+
+SEEBEZIRK
 
 GLANEBEZIRK
 Auboranges
@@ -750,40 +784,11 @@ Chapelle
 Le Châtelard
 Châtonnaye
 
-69 309
-
-113,68
-67,44
-79,80
-59,56
-67,11
-
-– 34 254
-204 256
-47 773
-139 215
-236 059
-
-1 105 570
-
-90,52
-100,97
-95,20
-103,64
-105,58
-
-7 715
-30 168
-8 988
-18 377
-41 263
-
-6
+4
 
 142.11
 
-Interkommunaler Finanzausgleich – V
-
+Interkommunaler Finanzausgleich im Jahr 2018 – V
 Ressourcen
 
 Bedarf
@@ -799,29 +804,29 @@ Grangettes
 Massonnens
 Mézières
 
-79,03
-68,80
-77,60
-58,73
-64,78
+80,50
+68,29
+77,31
+62,30
+68,10
 
-63 573
-272 077
-39 067
-194 455
-319 997
+60 645
+288 427
+39 321
+180 108
+298 223
 
-84,26
-97,40
-90,67
-104,32
-93,87
+86,52
+99,39
+96,46
+103,95
+94,16
 
-7 070
-36 312
-5 454
-25 819
-32 640
+8 011
+40 799
+6 896
+25 641
+33 780
 
 Montet
 Romont
@@ -829,72 +834,54 @@ Rue
 Siviriez
 Torny
 
-83,98
-85,02
-73,81
-281,52
-78,32
+82,06
+84,16
+73,36
+299,43
+76,14
 
-57 343
-710 337
-352 267
-– 3 748 045
-175 201
+65 372
+772 170
+374 322
+– 4 205 558
+200 262
 
-91,86
-107,89
-95,44
-96,66
-101,45
+88,74
+108,94
+94,29
+97,99
+101,34
 
-11 793
-297 276
-51 635
-82 724
-39 607
+10 387
+315 607
+51 052
+87 895
+40 690
 
 Ursy
 Villaz-Saint-Pierre
 Villorsonnens
 Vuisternens-devantRomont
 
-79,26
-74,39
-68,54
+79,85
+73,67
+70,73
+70,40
 
-556 031
-287 874
-374 602
+571 924
+316 938
+369 327
+629 694
 
-108,51
-107,07
-99,01
+108,16
+107,55
+98,71
+103,45
 
-171 970
-68 351
-52 943
-
-68,70
-
-643 360
-
-104,97
-
-115 466
-
-BROYEBEZIRK
-
-Gemeinde zahlt (–)
-Gemeinde erhält (+)
-
-SBI
-
-4 387 892
-
-Gemeinde
-erhält
-
-1 391 876
+178 554
+74 030
+55 065
+111 995
 
 Belmont-Broye
 Châtillon
@@ -902,29 +889,29 @@ Cheiry
 Cheyres-Châbles
 Cugy
 
-91,55
-98,13
-57,99
-101,72
-79,48
+89,38
+97,61
+59,00
+99,30
+79,06
 
-393 978
-7 633
-145 387
-– 34 517
-305 983
+537 402
+10 276
+149 017
+14 570
+331 500
 
-104,67
-98,38
-99,13
-99,23
-101,30
+105,04
+97,32
+98,86
+98,62
+99,40
 
-258 932
-17 691
-15 462
-89 299
-72 651
+283 161
+17 729
+15 958
+90 503
+71 038
 
 Delley-Portalban
 Estavayer
@@ -932,36 +919,45 @@ Fétigny
 Gletterens
 Lully
 
-93,96
-87,63
-66,54
-87,04
-72,60
+98,84
+87,72
+67,81
+88,06
+72,70
 
-58 793
-1 046 185
-293 924
-118 815
-281 223
+11 801
+1 085 212
+294 904
+115 538
+297 415
 
-83,97
-100,31
-111,02
-100,36
-107,23
+87,05
+99,58
+108,75
+100,00
+104,66
 
-22 391
-396 185
-61 744
-43 032
-62 784
+26 851
+399 434
+58 900
+44 480
+60 085
 
-7
+Gemeinde zahlt (–)
+Gemeinde erhält (+)
+
+SBI
+
+Gemeinde
+erhält
+
+BROYEBEZIRK
+
+5
 
 142.11
 
-Interkommunaler Finanzausgleich – V
-
+Interkommunaler Finanzausgleich im Jahr 2018 – V
 Ressourcen
 
 Bedarf
@@ -977,68 +973,54 @@ Les Montets
 Nuvilly
 Prévondavaux
 
-72,66
-69,89
-71,04
-65,62
-68,91
+74,00
+70,76
+72,23
+66,96
+65,50
 
-103 355
-647 219
-371 543
-128 086
-18 453
+99 857
+658 464
+370 170
+125 966
+22 299
 
-115,75
-102,02
-100,07
-100,23
-129,08
+117,95
+101,95
+101,12
+98,79
+123,40
 
-31 398
-107 737
-59 526
-17 397
-7 624
+34 169
+111 826
+64 064
+16 692
+6 889
 
 Saint-Aubin
 Sévaz
 Surpierre
 Vallon
 
-88,92
-93,01
-65,86
-73,63
+89,30
+96,27
+65,57
+71,41
 
-167 850
-17 234
-219 468
-97 280
+170 995
+9 713
+229 635
+110 340
 
-98,09
-113,58
-92,45
-107,06
+97,40
+109,21
+93,51
+108,72
 
-64 888
-18 984
-21 728
-22 424
-
-VIVISBACHBEZIRK
-
-Gemeinde zahlt (–)
-Gemeinde erhält (+)
-
-SBI
-
-1 436 530
-
-Gemeinde
-erhält
-
-919 453
+66 111
+17 028
+23 441
+24 785
 
 Attalens
 Bossonnens
@@ -1046,53 +1028,63 @@ Châtel-Saint-Denis
 Le Flon
 Granges
 
-93,23
-83,05
-109,57
-59,03
-89,26
+94,31
+81,41
+113,05
+59,79
+93,06
 
-203 694
-231 235
-– 568 669
-439 580
-81 791
+178 717
+256 857
+– 811 421
+446 724
+55 063
 
-108,91
-109,58
-101,32
-108,65
-109,71
+108,63
+108,76
+101,16
+108,07
+106,65
 
-195 859
-91 011
-287 404
-69 179
-51 047
+201 045
+88 865
+294 358
+69 657
+47 183
 
 Remaufens
 Saint-Martin
 Semsales
 La Verrerie
 
-83,16
-72,03
-81,13
-63,91
+85,02
+72,10
+83,84
+66,31
 
-160 538
-264 087
-243 644
-380 630
+152 392
+265 272
+217 227
+365 452
 
-110,16
-100,74
-99,72
-103,47
+108,62
+100,77
+99,78
+101,93
 
-64 955
-44 993
-59 074
-55 931
+65 092
+45 066
+61 247
+53 824
 
-8
+Gemeinde zahlt (–)
+Gemeinde erhält (+)
+
+SBI
+
+Gemeinde
+erhält
+
+VIVISBACHBEZIRK
+
+6
