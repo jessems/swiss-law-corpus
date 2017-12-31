@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "101.0"
 title: "Verfassung des Kantons Obwalden"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/101.0/versions/970/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/101.0/versions/1642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12769"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Obwalden \*
 
-(Kantonsverfassung)
+(Kantonsverfassung, KV)
 
-vom 19.05.1968 (Stand 01.01.2011)
+vom 19.05.1968 (Stand 01.01.2018)
 
 Im Namen Gottes des Allmächtigen!
 
@@ -510,7 +510,7 @@ Er kann zu diesem Zwecke Verträge oder Konkordate abschliessen.
 - 8. \* die Ausübung des Begnadigungsrechtes bei Freiheitsstrafen;
 - 9. der Entscheid über Kompetenzkonflikte zwischen kantonalen Behörden unter sich sowie zwischen einer kantonalen und einer kommunalen Behörde;
 - 10. \* der Entscheid über die verfassungsmässige Zulässigkeit und die Behandlung der eingereichten Volksbegehren;
-- 11. \* die Aufnahme von Ausländern ins Kantonsbürgerrecht;
+- 11. \* …
 - 12. die Ausübung der dem Kanton gemäss Bundesverfassung gegenüber dem Bunde zustehenden Rechte;
 - 13. \* der Entscheid über den Beitritt zu interkantonalen Vereinbarungen sowie über den Abschluss von Rechtsgeschäften mit dem Bistum, unter Vorbehalt des Finanzreferendums und soweit diese Befugnisse nicht durch die Gesetzgebung dem Regierungsrat übertragen sind;
 - 14. alle übrigen ihm durch die Gesetzgebung übertragenen Aufgaben.
@@ -561,7 +561,7 @@ Er kann zu diesem Zwecke Verträge oder Konkordate abschliessen.
 - 8. \* unter Vorbehalt weitergehender, ihm durch die Gesetzgebung oder durch Beschluss des Kantonsrates übertragener Vollmachten frei bestimmbare, für den gleichen Zweck bestimmte, einmalige Ausgaben bis 200 000 Franken und jährlich wiederkehrende Ausgaben bis 50 000 Franken zu beschliessen;
 - 9. das Kantonsvermögen zu verwalten, insbesondere die kantonalen Gebäude und Anlagen zu unterhalten;
 - 10. Vernehmlassungen zu erstatten;
-- 11. \* über die Aufnahme von Schweizerbürgern ins Kantonsbürgerrecht und die Entlassung aus dem Kantonsbürgerrecht zu entscheiden;
+- 11. \* …
 - 12. \* das Begnadigungsrecht auszuüben, soweit dieses nicht dem Kantonsrat vorbehalten ist;
 - 13. alle übrigen ihm durch die Gesetzgebung übertragenen Aufgaben zu erfüllen.
 
@@ -745,6 +745,10 @@ Er kann zu diesem Zwecke Verträge oder Konkordate abschliessen.
 
 - 1. auf die Amtsdauer von vier Jahren die Wahl eines aus fünf bis neun Mitgliedern bestehenden Bürgergemeinderates;
 - 2. \* die Aufnahme von Ausländern ins Gemeindebürgerrecht.
+
+<sup>1a</sup> Die Bürgergemeindeversammlung kann in der Gemeindeordnung die Zuständigkeit für die Aufnahme von Ausländern ins Gemeindebürgerrecht dem Bürgergemeinderat oder einer Einbürgerungskommission übertragen. \*
+
+<sup>1b</sup> Überträgt sie diese Befugnis einer Einbürgerungskommission, kann sie dieser in der Gemeindeordnung auch die Zuständigkeit für die Aufnahme von Schweizern ins Gemeindebürgerrecht zuweisen. \*
 
 <sup>2</sup> Die weiteren Befugnisse richten sich sinngemäss nach den Bestimmungen über die Einwohnergemeinde.
 
@@ -939,7 +943,8 @@ Geändert durch:
 - Nachtrag vom 28. November 2004 (Neuregelung des Elektrizitätswerks Obwalden), Gewährleistungsbeschluss des Bundes vom 18. Dezember 2008 (BBl 2009 555), in Kraft seit 1. Januar 2005 (OGS 2004, 96, OGS 2004, 79),
 - Nachtrag vom 21. Mai 2006 (Neuregelung der Obwaldner Kantonalbank), Gewährleistungsbeschluss des Bundes vom 18. Dezember 2008 (BBl 2009 555), in Kraft seit 1. Juli 2006 (OGS 2006, 95, OGS 2006, 47),
 - Nachtrag vom 16. Dezember 2007 (Ergänzung der Unvereinbarkeitsregelung), Gewährleistungsbeschluss des Bundes vom 18. Dezember 2008 (BBl 2009 555), in Kraft seit 16. Dezember 2007 (OGS 2007, 95, OGS 2008, 5),
-- Nachtrag vom 26. September 2010 (Justizreform), Botschaft und Entwurf des Regierungsrats vom 23. Februar 2010, Sitzungen des Kantonsrat vom 22. April 2010 und 20./21. Mai 2010 (22.10.01), Abstimmungsvorlage des Kantonsrats vom 21. Mai 2010 und Abstimmungserläuterungen (OGS 2010, 99; in den Abstimmungserläuterungen wurde fälschlicherweise als Beschlussdatum der 21. Mai 2010 angeführt), Ergebnis der Volksabstimmung vom 26. September 2010 (ABl 2010, 1840), Gewährleistungsbeschluss des Bundes vom 29. September 2011 (BBl 2011 7619), in Kraft seit 1. Januar 2011 (OGS 2010, 59).
+- Nachtrag vom 26. September 2010 (Justizreform), Botschaft und Vorlage des Regierungsrats vom 23. Februar 2010, Sitzungen des Kantonsrat vom 22. April 2010 und 20./21. Mai 2010 (22.10.01), Abstimmungsvorlage des Kantonsrats vom 21. Mai 2010 und Abstimmungserläuterungen (OGS 2010, 99; in den Abstimmungserläuterungen wurde fälschlicherweise als Beschlussdatum der 21. Mai 2010 angeführt), Ergebnis der Volksabstimmung vom 26. September 2010 (ABl 2010, 1840), Gewährleistungsbeschluss des Bundes vom 29. September 2011 (BBl 2011 7619), in Kraft seit 1. Januar 2011 (OGS 2010, 59),
+- Nachtrag vom 26. November 2017, Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Sitzungen des Kantonsrates vom 24. März und 31. Mai 2017 (21.17.01), Abstimmungserläuterungen vom 26. November 2017 (OGS 2017, 57), Ergebnis der Volksabstimmung vom 26. November 2017 (OGS 2017, 58), Gewährungsbeschluss des Bundes vom 17. September 2018 (BBl 2018 6287), in Kraft seit 1. Januar 2018 (OGS 2017, 61)
 
 Titelnummerierungen und weitere redaktionelle Änderungen wurden von der Staatskanzlei formlos angepasst bzw. vorgenommen.
 
@@ -1044,6 +1049,10 @@ OGS 1973, 1
 | 26.09.2010 | 01.01.2011 | Art. 81 Abs. 1 | geändert | OGS 2010, 99 |
 | 26.09.2010 | 01.01.2011 | Art. 93 Abs. 1, 2., c. | aufgehoben | OGS 2010, 99 |
 | 26.09.2010 | 01.01.2011 | Art. 106 Abs. 1 | geändert | OGS 2010, 99 |
+| 26.11.2017 | 01.01.2018 | Art. 70 Abs. 1, 11. | aufgehoben | OGS 2017, 57 |
+| 26.11.2017 | 01.01.2018 | Art. 76 Abs. 2, 11. | aufgehoben | OGS 2017, 57 |
+| 26.11.2017 | 01.01.2018 | Art. 98 Abs. 1a | eingefügt | OGS 2017, 57 |
+| 26.11.2017 | 01.01.2018 | Art. 98 Abs. 1b | eingefügt | OGS 2017, 57 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1103,6 +1112,7 @@ OGS 1973, 1
 | Art. 70 Abs. 1, 8. | 26.09.2010 | 01.01.2011 | geändert | OGS 2010, 99 |
 | Art. 70 Abs. 1, 10. | 29.11.1998 | 29.11.1998 | geändert | OGS 1999, 49 |
 | Art. 70 Abs. 1, 11. | 17.05.1992 | 17.05.1992 | geändert | OGS 1993, 29 |
+| Art. 70 Abs. 1, 11. | 26.11.2017 | 01.01.2018 | aufgehoben | OGS 2017, 57 |
 | Art. 70 Abs. 1, 13. | 29.11.1998 | 29.11.1998 | geändert | OGS 1999, 49 |
 | Art. 71 | 08.06.1997 | 08.06.1997 | totalrevidiert | OGS 1997, 82 |
 | Art. 71 | 29.11.1998 | 29.11.1998 | aufgehoben | OGS 1999, 49 |
@@ -1112,6 +1122,7 @@ OGS 1973, 1
 | Art. 76 Abs. 2, 3. | 08.06.1997 | 08.06.1997 | geändert | OGS 1997, 82 |
 | Art. 76 Abs. 2, 8. | 08.06.1997 | 08.06.1997 | geändert | OGS 1997, 82 |
 | Art. 76 Abs. 2, 11. | 17.05.1992 | 17.05.1992 | geändert | OGS 1993, 29 |
+| Art. 76 Abs. 2, 11. | 26.11.2017 | 01.01.2018 | aufgehoben | OGS 2017, 57 |
 | Art. 76 Abs. 2, 12. | 26.09.2010 | 01.01.2011 | geändert | OGS 2010, 99 |
 | Art. 77 | 22.09.1996 | 15.02.1997 | totalrevidiert | OGS 1997, 29 |
 | Art. 77a | 22.09.1996 | 15.02.1997 | eingefügt | OGS 1997, 29 |
@@ -1126,6 +1137,8 @@ OGS 1973, 1
 | Art. 93 Abs. 1, 5. | 08.06.1997 | 08.06.1997 | geändert | OGS 1997, 82 |
 | Art. 94 Abs. 1, 7. | 08.06.1997 | 08.06.1997 | geändert | OGS 1997, 82 |
 | Art. 98 Abs. 1, 2. | 17.05.1992 | 17.05.1992 | geändert | OGS 1993, 29 |
+| Art. 98 Abs. 1a | 26.11.2017 | 01.01.2018 | eingefügt | OGS 2017, 57 |
+| Art. 98 Abs. 1b | 26.11.2017 | 01.01.2018 | eingefügt | OGS 2017, 57 |
 | Art. 99 | 17.05.1992 | 17.05.1992 | totalrevidiert | OGS 1993, 29 |
 | Art. 106 Abs. 1 | 26.09.2010 | 01.01.2011 | geändert | OGS 2010, 99 |
 | Art. 111 | 08.06.1997 | 08.06.1997 | totalrevidiert | OGS 1997, 82 |
