@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 640.100"
 title: "Steuerordnung der Gemeinde Bettingen"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/22197/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/22199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5063"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ BeE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Bettingen 1)
-Vom 7. Dezember 1999 (Stand 1. Mai 2017)
+Vom 7. Dezember 1999 (Stand 1. Januar 2018)
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2) und
 auf § 12 der Gemeindeordnung der Einwohnergemeinde Bettingen
@@ -23,7 +23,7 @@ beschliesst:
 
 1. Teil: Die einzelnen Steuern
 I. Abschnitt: Allgemeines
-§ 1.
+§ 1
 
 Zweck
 
@@ -31,14 +31,14 @@ Zur Erfüllung ihrer Aufgaben erhebt die Einwohnergemeinde Bettingen, gestützt 
 Basel-Stadt, Steuern von den in der Gemeinde steuerpflichtigen Personen.
 1
 
-§ 2.
+§ 2
 
 Anwendbares Recht
 
 Soweit diese Steuerordnung keine Regelung enthält, ist das kantonale Steuergesetz analog anwendbar.
 1
 
-§ 3.
+§ 3
 
 Steuerarten
 
@@ -55,7 +55,7 @@ Vom Regierungsrat genehmigt am 18. 1. 2000.
 SG 170.100
 BeE 111.100
 4)
-Fassung vom 13. Dezember 2016, wirksam seit 1. Mai 2017 (KB 07.01.2017)
+Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
 5)
 § 3 lit. b in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008, publiziert am 3. 12. 2008); dadurch wurde die bisherige lit. b zu lit. c.
 1)
@@ -70,7 +70,7 @@ Bettingen: Einwohnergemeinde
 
 II. Abschnitt: Die Einkommenssteuer, die Vermögenssteuer und
 die Grundstückgewinnsteuer der natürlichen Personen 6)
-§ 4.
+§ 4
 
 Steuerpflicht und Bemessungsgrundlagen
 
@@ -81,7 +81,7 @@ Massgabe des kantonalen Steuergesetzes. 7)
 1
 2
 
-§ 5.
+§ 5
 
 Steuergrundlage und Steuerfuss 8)
 
@@ -93,14 +93,14 @@ des Budgets den Steuerfuss für die verschiedenen Steuerarten fest. 10)
 1
 
 2. Teil: Organisation, Verfahren und Steuerbezug
-§ 6.
+§ 6
 1
 
 Behörden
 
 Für den Vollzug der Steuerordnung ist der Gemeinderat zuständig.
 
-§ 7.
+§ 7
 
 Steuererhebung
 
@@ -125,7 +125,7 @@ publiziert am 3. 12. 2008).
 § 5 Abs. 1 in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
 publiziert am 3. 12. 2008).
 10)
-Fassung vom 13. Dezember 2016, wirksam seit 1. Mai 2017 (KB 07.01.2017)
+Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
 6)
 
 2
@@ -134,7 +134,7 @@ BeE 640.100
 
 Steuerordnung
 
-§ 8.
+§ 8
 
 Provisorischer Bezug der Einkommens- und Vermögenssteuer 11)
 
@@ -148,7 +148,7 @@ Der provisorische Bezug wird nach Vorliegen der Veranlagung der
 kantonalen Steuer mit definitiver Steuerrechnung berichtigt.
 1
 
-§ 9.
+§ 9
 
 Fälligkeit
 
@@ -158,7 +158,7 @@ Die Grundstückgewinnsteuer wird 90 Tage nach Entstehung der
 Steuer fällig.
 1
 
-§ 10.
+§ 10
 
 Zinsausgleich
 
@@ -170,7 +170,7 @@ Einzelheiten legt der Gemeinderat nach Massgabe des kantonalen
 Steuergesetzes fest.
 1
 
-§ 11.
+§ 11
 
 Einsprache
 
@@ -194,9 +194,9 @@ publiziert am 3. 12. 2008).
 13)
 § 10 Abs. 2: Zinssätze siehe Anhang.
 14)
-Fassung vom 13. Dezember 2016, wirksam seit 1. Mai 2017 (KB 07.01.2017)
+Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
 15)
-Eingefügt am 13. Dezember 2016, wirksam seit 1. Mai 2017 (KB 07.01.2017)
+Eingefügt am 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
 11)
 
 12)
@@ -204,7 +204,7 @@ Eingefügt am 13. Dezember 2016, wirksam seit 1. Mai 2017 (KB 07.01.2017)
 3
 
 BeE 640.100
-§ 12.
+§ 12
 
 Bettingen: Einwohnergemeinde
 
@@ -218,7 +218,7 @@ Der weitere Rekurs an das Verwaltungsgericht innert 30 Tagen richtet sich nach �
 1
 
 3. Teil: Schlussbestimmungen
-§ 13.
+§ 13
 
 Übergangsbestimmungen
 
@@ -246,7 +246,7 @@ Einkünfte gemäss Abs. 2 unmittelbar zusammenhängen, sind
 ausschliesslich mit den in dieser Steuerperiode erzielten Einkünften verrechenbar.
 1
 
-§ 14.
+§ 14
 
 Inkraftsetzung
 
@@ -257,12 +257,12 @@ Die Steuerordnung wird nach Eintritt der Rechtskraft am 1. Januar
 1
 
 § 12 in der Fassung des GVB vom 11. 12. 2001 (wirksam seit 1. 1. 2001, publi ziert am 13. 2. 2002);
-Fassung vom 13. Dezember 2016, wirksam seit 1. Mai 2017 (KB 07.01.2017)
+Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
 18)
 § 12 Abs. 2 aufgehoben durch GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
 publiziert am 3. 12. 2008).
 19)
-Eingefügt am 13. Dezember 2016, wirksam seit 1. Mai 2017 (KB 07.01.2017)
+Eingefügt am 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
 16)
 
 17)
@@ -290,14 +290,14 @@ zu § 10 Abs. 2
 
 Vergütungs- und Verzugszins für Steuerzahlungen:
 Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-- Vergütungszins vom 1. 1. - 31. 8. 2015 auf Vorauszahlungen: 1,5 %,
-Verzugszins für das Steuerjahr 2015 auf Steuerausstände: 4 %
-(GB vom 13. 10. 2014, KtBl 2014 II 1991);
 - Vergütungszins vom 1. 1. - 31. 8. 2016 auf Vorauszahlungen: 1 %,
 Verzugszins für das Steuerjahr 2016 auf Steuerausstände: 4 %
 (GB vom 5. 10. 2015, KtBl 2015 II 2023);
 - Vergütungszins vom 1. 1. - 31. 8. 2017 auf Vorauszahlungen: 0,25 %,
 Verzugszins für das Steuerjahr 2017 auf Steuerausstände: 3 %
 (GB vom 17. 10. 2016, KtBl 2016 II 2011).
+- Vergütungszins vom 1. 1. - 31. 8. 2018 auf Vorauszahlungen: 0,1 %,
+Verzugszins für das Steuerjahr 2018 auf Steuerausstände: 3 %
+(GB vom 16. 10. 2017, KtBl 2017 II 2025).
 
 1
