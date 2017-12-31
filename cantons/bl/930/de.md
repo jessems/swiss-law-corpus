@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "930"
 title: "Spitalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/13788/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/13789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3325"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 930
 
 Spitalgesetz
-Vom 17. November 2011 (Stand 1. Januar 2013)
+Vom 17. November 2011 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1, § 80 Absatz 3, § 110 Absatz 3 und § 111 Absätze 2
 und 4 der Kantonsverfassung vom 17. Mai 19841),
@@ -355,7 +355,7 @@ die Kredite für gemeinwirtschaftliche Leistungen;
 d.
 die Kredite für andere besondere Leistungen.
 3
-Er genehmigt die Jahresrechnung und den Geschäftsbericht.
+Er nimmt die Jahresrechnung und den Geschäftsbericht zur Kenntnis. *
 4
 Er nimmt die Spitalliste zur Kenntnis.
 § 20
@@ -371,9 +371,7 @@ er beantragt dem Landrat das Grundkapital;
 c.
 er beantragt dem Landrat die Bewilligung von Krediten für gemeinwirtschaftliche und andere besondere Leistungen, die die Unternehmen im
 Auftrag des Kantons erfüllen;
-d.
-er beantragt dem Landrat die Genehmigung der Jahresrechnung und des
-Geschäftsberichtes;
+d. * er genehmigt die Jahresrechnung und den Geschäftsbericht;
 e.
 er wählt die Verwaltungsräte der Unternehmen und deren Präsidien;
 f.
@@ -385,6 +383,7 @@ eigenständige Einheiten und die Beteiligung an anderen Unternehmen.
 Revisionsstelle
 1
 Revisionsstelle ist die Kantonale Finanzkontrolle Basel-Landschaft.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0867
@@ -622,6 +621,36 @@ aufgehoben
 
 GS 38.314
 
+15.06.2017
+
+01.01.2018
+
+§ 19 Abs. 3
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 20 Abs. 2, lit. d.
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.077
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0867
@@ -651,6 +680,26 @@ Erstfassung
 
 GS 37.0867
 
+§ 19 Abs. 3
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
+§ 20 Abs. 2, lit. d.
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
 § 29
 
 19.09.2013
@@ -660,6 +709,16 @@ GS 37.0867
 aufgehoben
 
 GS 38.314
+
+Anhang 1
+
+15.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.077
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -694,6 +753,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+15.06.2017
+
+2017.077
+
+01.01.2018
+
+LRV 2016-212
 
 19.09.2013
 
