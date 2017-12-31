@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2017-12-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1636/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 1. Dezember 2017)
+Vom 9. Dezember 1998 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Administrativ zugeteilt sind der Gesundheitsdirektion die Ambulanten Psychiatrischen Dienste. \*
+<sup>3</sup> … \*
 
 ###### § 8 Finanzdirektion
 
@@ -187,6 +187,7 @@ GS 26, 251
 | 10.05.2016 | 01.01.2017 | § 4 Abs. 2 | geändert | GS 2016/053 |
 | 27.06.2017 | 01.12.2017 | § 7 Abs. 1, 3. | aufgehoben | GS 2017/028 |
 | 27.06.2017 | 01.12.2017 | § 7 Abs. 3 | eingefügt | GS 2017/028 |
+| 27.06.2017 | 01.01.2018 | § 7 Abs. 3 | aufgehoben | GS 2017/077 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -229,6 +230,7 @@ GS 26, 251
 | § 7 Abs. 1, 8. | 11.11.2008 | 01.01.2009 | aufgehoben | GS 29, 961 |
 | § 7 Abs. 2 | 08.06.2004 | 01.01.2004 | aufgehoben | GS 28, 107 |
 | § 7 Abs. 3 | 27.06.2017 | 01.12.2017 | eingefügt | GS 2017/028 |
+| § 7 Abs. 3 | 27.06.2017 | 01.01.2018 | aufgehoben | GS 2017/077 |
 | § 8 Abs. 1, 5. | 06.04.2004 | 01.05.2004 | geändert | GS 28, 73 |
 | § 8 Abs. 2 | 24.06.2008 | 01.01.2008 | geändert | GS 29, 799 |
 
