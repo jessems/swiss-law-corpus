@@ -4,25 +4,25 @@ sr: "412.101.220.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/657"
 title: "Ordonnance du SEFRI du 10 septembre 2015 sur la formation professionnelle initiale d'employée en intendance/employé en intendance avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/657/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-657-20160101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/657/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-657-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.220.27
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’employée en intendance/employé en intendance<br>avec attestation fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’employée en intendance/employé en intendance avec attestation fédérale de formation professionnelle (AFP)**[^1]***
 
-du 10 septembre 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 10 septembre 2015 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 79616 | Employée en intendance/Employé en intendance AFP Hauswirtschatspraktikerin EBA/ Hauswirtschaftspraktiker EBA Addetta/Addetto d’economia domestica CFP |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la <br>protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -97,26 +97,19 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 2. respecter les limites de ses fonctions dans tous les domaines d’activité,
   - 3. prendre soin de sa santé physique et psychique.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup>
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-
-- a. les travaux exposant les jeunes à des agents biologiques dangereux pour la santé, notamment les micro-organismes des groupes 3 et 4 au sens de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux micro-organismes[^4];
-- b. les travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^5]: R42 et R43;
-- c. les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- d. le triage de matériaux usagés tels que le papier et le carton, ainsi que de linge sale et non désinfecté, de crins, de soies de porc et de peaux.
-
-<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
 
@@ -144,7 +137,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -193,12 +186,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup>
-
-Sont annexées au plan de formation:
-
-- a. la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
-- b. les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -289,7 +277,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3. | Réalisation des travaux du circuit du linge | 30 min. | 25 % |
 | 4. | Préparation et distribution de repas | 30 min. | 25 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -390,7 +378,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation du droit en vigueur
 
-<sup>1</sup> L’ordonnance du SEFRI du 20 décembre 2005 sur la formation professionnelle initiale d’employé en intendance avec attestation fédérale de formation professionnelle (AFP)<sup>[^8]</sup> est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 20 décembre 2005 sur la formation professionnelle initiale d’employé en intendance avec attestation fédérale de formation professionnelle (AFP)<sup>[^10]</sup> est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation d’employé en intendance du 20 décembre 2005 est révoquée.
 
@@ -406,11 +394,13 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2018.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 832.321
-[^5]: RS 813.11
-[^6]: RS 412.101.241
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 19 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 19 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: RS 412.101.241
-[^8]: RO 2006 583
+[^8]: Nouvelle teneur selon le ch. III 5 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: RS 412.101.241
+[^10]: RO 2006 583
