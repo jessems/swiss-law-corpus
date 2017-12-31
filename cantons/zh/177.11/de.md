@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/128590/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ für die Mitglieder der Kommissionen des Regierungsrates und seiner
 Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des
 Regierungsrates.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 1
 
@@ -135,7 +135,7 @@ die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
 der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
 Zuständigkeit zur Einreihung bis Lohnklasse 23.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 3
 
@@ -233,7 +233,7 @@ Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 4 Angestellten in der ersten Leistungsklasse, die mit mindestens
 «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen
 gewährt werden.20
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 5
 
@@ -329,7 +329,7 @@ Höchstlohn gewähren.
 § 28.22 1 Für treue Tätigkeit im Dienst des Kantons wird den An- Dienstaltersgestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je geschenk
 15 Arbeitstage bezahlter Urlaub als Dienstaltersgeschenk gewährt.
 Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 7
 
@@ -410,7 +410,7 @@ Vergütungen nach § 31 ausgerichtet.
 § 36.11
 § 37.14
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 9
 
@@ -488,7 +488,7 @@ Finanzdirektion.
 3 Die Vereinigten Personalverbände werden vor dem Erlass oder
 der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 11
 
@@ -575,7 +575,7 @@ wird der Amtsleitung zugestellt.
 4 Die Amtsleitung ist berechtigt, ihre Anliegen vor dem Personalausschuss zu vertreten. Der Personalausschuss kann eine Vertretung
 der Personalverbände mit beratender Stimme zur Sitzung beiziehen.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 13
 
@@ -664,9 +664,11 @@ Kraft seit 1. Januar 2014.
 21 Redaktionell berichtigt.
 22 Fassung gemäss RRB vom 18. Mai 2016 (OS 72, 329; ABl 2016-06-03). In Kraft
 seit 1. Januar 2017.
+23 Fassung gemäss RRB vom 1. November 2017 (OS 73, 16; ABl 2017-11-10). In
+Kraft seit 1. Januar 2018.
 2
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 15
 
@@ -674,7 +676,7 @@ seit 1. Januar 2017.
 
 Personalverordnung (PVO)
 
-Anhang17
+Anhang23
 Mindest- und Höchstbeträge der Lohnklassen
 Lohnklasse
 
@@ -712,65 +714,65 @@ Maximum (LS 29)
 28
 29
 
-45 826
-46 425
-47 184
-48 123
-49 259
-50 611
-52 196
-54 043
-56 160
-58 571
-61 307
-64 383
-67 823
-71 651
-75 893
-80 568
-85 705
-91 327
-96 672
-103 350
-110 590
-117 633
-126 091
-135 201
-144 987
-155 483
-166 713
-178 718
-191 516
+46 055
+46 657
+47 420
+48 364
+49 505
+50 864
+52 457
+54 313
+56 441
+58 864
+61 614
+64 705
+68 162
+72 009
+76 272
+80 971
+86 134
+91 784
+97 155
+103 867
+111 143
+118 221
+126 721
+135 877
+145 712
+156 260
+167 547
+179 612
+192 474
 
-66 169
-67 048
-68 159
-69 527
-71 186
-73 161
-75 479
-78 166
-81 261
-84 785
-88 777
-93 271
-97 497
-103 086
-109 276
-115 310
-122 809
-131 022
-139 980
-149 730
-160 302
-171 743
-184 094
-197 390
-211 679
-227 001
-243 402
-255 564*
-268 122**
+66 500
+67 383
+68 500
+69 875
+71 542
+73 527
+75 856
+78 557
+81 667
+85 209
+89 221
+93 737
+97 984
+103 601
+109 822
+115 887
+123 423
+131 677
+140 680
+150 479
+161 104
+172 602
+185 014
+198 377
+212 737
+228 136
+244 619
+256 842*
+269 463**
 
 * In Lohnklasse 28 entspricht das Maximum der LS 27.
 ** In Lohnklasse 29 entspricht das Maximum der LS 25.
