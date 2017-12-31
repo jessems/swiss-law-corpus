@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Verordnung vom 2. September 2015 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV)"
 short: "HasLV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Herkunftsangaben für Lebensmittel
 232.112.1
 
 (HasLV)
-vom 2. September 2015 (Stand am 1. Januar 2017)
+vom 2. September 2015 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48 Absatz 4, 48b Absätze 1 und 4 sowie 50
@@ -97,9 +97,7 @@ Rezeptur.
 2 Die für die Berechnung massgebenden Feststellungen nach Artikel 48b Absatz 3
 
 MSchG sind im Anhang 1 sowie in der Verordnung des Departements für Wirtschaft, Bildung und Forschung (WBF) gemäss den Artikeln 8 und 9 Absatz 1 enthalten.
-3 Enthält die Rezeptur Wasser, so ist das Wasser von der Berechnung ausgeschlos-
-
-sen. In die Berechnung einbezogen werden darf Wasser, wenn es für ein Getränk
+3 Enthält die Rezeptur Wasser, so ist das Wasser von der Berechnung ausgeschlossen. In die Berechnung einbezogen werden darf Wasser, wenn es für ein Getränk
 wesensbestimmend ist und nicht der Verdünnung dient.
 4 Einzelne Naturprodukte und daraus hergestellte Rohstoffe sowie Mikroorganis-
 
@@ -125,12 +123,9 @@ Erfüllung des erforderlichen Mindestanteils
 1 Ob der erforderliche Mindestanteil für ein bestimmtes Lebensmittel erfüllt ist, darf
 
 aufgrund der durchschnittlichen Warenflüsse eines Kalenderjahres bestimmt werden.
-2 Erfüllen
-
-Halbfabrikate, die wie ein einzelner Rohstoff in die Berechnung des
+2 Erfüllen Halbfabrikate, die wie ein einzelner Rohstoff in die Berechnung des
 erforderlichen Mindestanteils einbezogen werden, die Anforderungen an die Verwendung von schweizerischen Herkunftsangaben, so werden sie bei der Erfüllung
 des erforderlichen Mindestanteils zu 80 Prozent berücksichtigt.
-
 3 Soweit Naturprodukte aus der Schweiz stammen, können sie bei der Bestimmung,
 
 ob der erforderliche Mindestanteil erfüllt ist, immer berücksichtigt werden. Ausgenommen sind:
@@ -172,6 +167,7 @@ die Region oder der Ort für das Lebensmittel einen besonderen Ruf hat.
 2 Setzt sich ein Lebensmittel aus mehreren Naturprodukten zusammen, so gelten die
 
 Prozentsätze nach Artikel 48b Absatz 2 MSchG.
+
 3 Für Lebensmittel, die ausschliesslich aus importierten Naturprodukten und daraus
 
 hergestellten Rohstoffen bestehen, dürfen keine schweizerischen Herkunftsangaben
@@ -204,7 +200,6 @@ Die Angabe der schweizerischen Herkunft des Rohstoffes darf nicht den
 Eindruck entstehen lassen, dass sie sich auf das Lebensmittel als Ganzes bezieht.
 
 6 Die Pflicht, nach der Lebensmittelgesetzgebung das Produktionsland anzugeben,
-
 bleibt bestehen.
 
 4
@@ -230,15 +225,15 @@ Festlegung des Selbstversorgungsgrades von Naturprodukten
 
 sorgungsgrad wird jährlich aufgrund des Durchschnitts der Selbstversorgungsgrade
 von drei aufeinanderfolgenden Kalenderjahren festgelegt. Der Selbstversorgungsgrad für die einzelnen Naturprodukte ist in Anhang 1 festgelegt.
+
 2 Als
 
 Selbstversorgungsgrad gilt der Anteil der Inlandproduktion am Inlandverbrauch. Der Inlandverbrauch entspricht der Summe der Inlandproduktion und der
 Importe von Rohstoffen abzüglich der Vorräteänderungen. Zum Inlandverbrauch
 zählt auch der Verbrauch für die Herstellung von Exportprodukten.
 
-3 Die Vorräteänderung ergibt sich aus dem Bestand Ende Jahr abzüglich des Be-
+3 Die Vorräteänderung ergibt sich aus dem Bestand Ende Jahr abzüglich des Bestands Anfang Jahr.
 
-stands Anfang Jahr.
 Art. 8
 
 Temporär nicht verfügbare Naturprodukte
@@ -252,7 +247,6 @@ Für bestimmte Verwendungszwecke in der Schweiz
 nicht verfügbare Naturprodukte
 
 1 Das WBF kann auf Begehren hin Naturprodukte, die in der Schweiz nicht so
-
 produziert werden können, dass sie die für einen bestimmten Verwendungszweck
 erforderlichen technischen Anforderungen erfüllen, von der Berechnung nach Artikel 48b Absatz 3 Buchstabe a MSchG ausschliessen. Es kann dies nur für eine
 befristete Zeit vorsehen. Es legt die Naturprodukte in einer Departementsverordnung
@@ -261,6 +255,7 @@ fest.
 
 das Naturprodukt oder die daraus hergestellten Lebensmittel repräsentativ sind,
 eingereicht werden. Die Organisationen müssen zuvor weitere vom Begehren betroffene Organisationen konsultieren.
+
 3 Das Begehren muss insbesondere Folgendes enthalten:
 
 4
@@ -341,15 +336,15 @@ Weichweizen
 Getreide, andere
 wie Wildreis
 
-62,0
+53,3
 <5
 <5
 <5
 <5
 <5
-75,5
-62,5
-<5
+70,4
+59,4
+5,9
 
 Kartoffeln und sonstige Wurzeln
 und Knollen
@@ -359,7 +354,7 @@ Zichorienwurzel
 Wurzeln und Knollen,
 andere
 
-74,1
+71,7
 <5
 <5
 
@@ -371,8 +366,8 @@ Zuckerrohr
 Zuckerrüben
 Glucose
 
-30,5
-57,4
+27,6
+58,1
 
 Hülsenfrüchte, getrocknet
 
@@ -380,7 +375,7 @@ Nüsse
 
 6
 
-58,2
+60,2
 <5
 
 Johannisbrot
@@ -405,14 +400,14 @@ Cashewnüsse
 <5
 <5
 <5
-16,3
+16,0
 <5
 <5
 
 x
 
-Fassung gemäss Ziff. I der V des WBF vom 15. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4225).
+Fassung gemäss Ziff. I der V des WBF vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6551).
 
 232.112.1
 
@@ -499,32 +494,32 @@ in % (Art. 7)
 <5
 <5
 x
-84,7
+86,0
 x
 <5
 <5
 x
 x
-11,7
-5,6
+10,3
+6,2
 <5
-40,8
-88,3
-92,6
-85,6
-95,9
-65,9
-73,8
-96,1
-67,3
+42,1
+91,0
+99,5
+87,2
+90,6
+66,7
+82,2
+96,6
+72,1
 <5
-74,0
-69,0
-37,8
-47,4
-32,2
-92,7
-79,8
+76,9
+70,9
+39,2
+47,1
+31,5
+93,2
+76,7
 
 7
 
@@ -599,42 +594,42 @@ Pilze, andere
 Selbstversorgungsgrad
 in % (Art. 7)
 
-53,5
-35,2
-26,6
-95,3
-91,6
-97,9
+53,6
+38,0
+27,4
+93,9
+93,1
+98,2
 <5
-62,0
-54,5
-46,7
-95,3
+60,4
+55,3
+47,8
+95,0
 <5
-71,2
-79,9
-32,0
-81,2
+71,1
+80,5
+38,9
+78,3
 100
-72,9
-79,6
-5,9
-93,0
-60,7
-43,7
+72,0
+79,0
+6,0
+92,3
+60,1
+41,7
 
-38,8
-34,3
-48,3
+36,0
+35,9
+56,6
 <5
 <5
-30,4
-33,6
-55,9
-46,1
-5,7
-7,6
-52,4
+30,0
+34,5
+56,9
+46,4
+5,5
+6,0
+50,2
 <5
 
 232.112.1
@@ -649,18 +644,16 @@ Untergruppe
 
 Naturprodukt
 
-Nicht
-verfügbar
-(Art. 6)
-
 Andersartiges
 Gemüse
 
 Gemüse, andere
 
-x
-
 Kernobst
+
+Nicht
+verfügbar
+(Art. 6)
 
 Äpfel zu Brennzwecken
 Äpfel zum Mosten
@@ -712,32 +705,33 @@ te
 Selbstversorgungsgrad
 in % (Art. 7)
 
-82,2
-79,2
-90,9
-99,9
-86,2
-62,9
-60,5
-34,7
-52,1
-44,3
-42,8
 <5
-26,6
-66,8
-82,7
-90,9
-34,5
-7,8
-46,8
-88,8
-85,0
+81,0
+93,3
+90,6
+99,9
+88,9
+61,3
+55,5
+35,5
+53,7
+52,7
+39,4
+<5
+26,0
+65,3
+78,1
+90,7
+34,7
+7,0
+44,6
+86,9
+87,0
 <5
 
 <5
-42,0
-55,8
+47,0
+64,5
 <5
 
 <5
@@ -804,15 +798,22 @@ Kaninchen
 Wild
 Tiere ohne Fisch, andere
 
-97,3
-9,1
-70,9
-36,7
-80,0
-63,2
-54,6
-10,8
+97,2
+9,6
+71,0
+36,2
+80,6
+62,4
+55,3
+11,8
 <5
+
+Hühnereier (Eier von
+Gallus Domesticus)
+Eier, andere wie von
+Strauss, Wachteln, Enten
+
+54,8
 
 Tiere
 
@@ -824,17 +825,11 @@ Eier
 
 Naturprodukt
 
-50,9
-28,5
-x
+49,1
+29,2
+<5
 
-Hühnereier (Eier von
-Gallus Domesticus)
-Eier, andere wie von
-Strauss, Wachteln, Enten
-
-52,9
-93,6
+91,1
 
 Fische und Wassertiere
 
@@ -847,7 +842,7 @@ Milch
 Kuh-, Ziegen-, Schaf- und
 Büffelmilch
 
-90,4
+89,8
 
 Sonstige
 
@@ -861,5 +856,5 @@ Speisesalz (ohne Meersalz)
 
 10
 
-16,4
+17,3
 x
