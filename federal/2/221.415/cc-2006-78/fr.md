@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Ordonnance du 15 février 2006 sur la Feuille officielle suisse du commerce (Ordonnance FOSC, OFOSC)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la Feuille officielle suisse du commerce
 221.415
 
 (Ordonnance FOSC)
-du 15 février 2006 (Etat le 1er janvier 2017)
+du 15 février 2006 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 931, al. 2bis et 3 du code des obligations1,
@@ -62,10 +62,7 @@ f.
 
 titres disparus;
 
-g.
-
-…2
-
+g.2 …
 h.
 
 contrôle des métaux précieux;
@@ -115,15 +112,13 @@ La FOSC est publiée par le Secrétariat d’Etat à l’économie (SECO).
 
 Section 4
 
-Mode de parution et version faisant foi
+Mode de parution et publication4
 
 Art. 6
 
 Fréquence de parution
 
-1 La FOSC paraît du lundi au vendredi et porte la date de la publication sous forme
-
-électronique.4
+1 La FOSC paraît du lundi au vendredi et porte la date de la publication.5
 2 La FOSC ne paraît pas les jours de fêtes générales. Sont considérés comme des
 
 jours de fêtes générales le Nouvel-An, le 2 janvier, le Vendredi-Saint, le lundi de
@@ -144,33 +139,35 @@ publiées en anglais.
 
 3
 4
+5
 
 2
 
 Abrogé par le ch. I de l’O du 12 août 2015, avec effet au 1er sept. 2015 (RO 2015 2745).
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
-(RO 2011 529).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7319).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7319).
 
 221.415
 
 O FOSC
 
-Art. 8
+Art. 86
 
-Forme et date de la publication
+Forme de la publication
 
-1 La FOSC est publiée sous forme électronique et sous forme imprimée. La publica-
-
-tion sous forme électronique précède celle sous forme imprimée.5
+1 La FOSC paraît sous forme électronique.
 2 L’éditeur pourvoit les données de la FOSC d’une signature ou d’un cachet électro-
 
 niques au sens de l’art. 2, let. c, d ou e, de la loi du 18 mars 2016 sur la signature
-électronique (SCSE)6.7
-Art. 9
+électronique (SCSE)7.
+Art. 98
 
-Version faisant foi
+Consultation
 
-La version électronique fait foi.
+La FOSC peut être consultée dans les bureaux des services visés à l’art. 18 de la loi
+du 18 juin 2004 sur les publications officielles9.
 
 Section 5
 
@@ -185,7 +182,7 @@ tronique. Le SECO établit à cet effet des formulaires interactifs.
 d’annonces qui lui livrent régulièrement des quantités importantes de données.
 3 A défaut de formulaire interactif et d’interface directe, les avis peuvent être dépo-
 
-sés sous une autre forme électronique.8
+sés sous une autre forme électronique.10
 
 Section 6
 
@@ -204,24 +201,23 @@ au maximum. Les avis concernant les faillites de particuliers sont accessibles p
 par avis.
 4 Les avis qui ne sont plus accessibles dans les archives en ligne peuvent être consul-
 
-tés à la Bibliothèque nationale suisse9.10
-5
+tés à la Bibliothèque nationale suisse11.12
 6
 7
 8
 9
 10
+11
 
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
-(RO 2011 529).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7319).
 RS 943.03
-Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4667).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7319).
+RS 170.512
 Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
 (RO 2011 529).
 http://e-helvetica.nb.admin.ch
-Introduit par le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
-(RO 2011 529).
 
 3
 
@@ -238,7 +234,7 @@ nique et structurée.
 2 Il propose un choix de rubriques d’abonnement, de fréquences de livraisons et de
 
 formats de données.
-3 …11
+3 …13
 
 Art. 13
 
@@ -247,8 +243,7 @@ Exigences relatives à l’exploitation des données
 1 L’exploitation sous forme électronique des données visées à l’art. 12 doit se faire
 
 conformément aux exigences suivantes:
-a.12 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
-une publication officielle. Seules font foi les données que le SECO a pourvues d’une signature ou d’un cachet électroniques»;
+a.14 …
 b.
 
 le contenu des données ne doit pas être modifié;
@@ -265,30 +260,32 @@ fournies doivent aussi être publiées.
 
 2 L’exploitation des données dépourvues d’une signature ou d’un cachet électro-
 
-niques au sens de l’art. 2, let. c, d ou e, SCSE13 doit répondre en outre aux exigences
-suivantes:14
-a.15 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
+niques au sens de l’art. 2, let. c, d ou e, SCSE15 doit répondre en outre aux exigences
+suivantes:16
+a.17 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
 une publication officielle. Seules font foi les données que le SECO a pourvues d’une signature ou d’un cachet électroniques»;
 b.
 
-11
 12
 13
 14
 15
+16
+17
 
 4
 
 ni la publicité, ni l’emballage, le support de données ou le média électronique ne doivent donner l’impression qu’il s’agit d’une publication officielle.
 
+Introduit par le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 529).
 Abrogé par le ch. I de l’O du 26 janv. 2011, avec effet au 1er mars 2011 (RO 2011 529).
-Nouvelle teneur selon le ch. I 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4667).
+Abrogée par le ch. I de l’O du 26 janv. 2011, avec effet au 1er mars 2011 (RO 2011 529).
 RS 943.03
-Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4667).
-Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4667).
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 
 221.415
 
@@ -298,25 +295,17 @@ Section 7
 
 Emoluments et taxes d’abonnement
 
-Art. 14
+Art. 1418
 
 Assujettissement aux émoluments et aux taxes d’abonnement
 
-1 Est tenue de payer des émoluments ou une taxe d’abonnement toute personne:
+1 Est tenue de payer des émoluments ou une taxe d’abonnement toute personne qui
 
-a.16 qui dépose des avis dont la publication est exigée par la loi ou des annonces
-d’entreprises;
-b.
-
-qui s’abonne à la FOSC sous forme imprimée;
-
-c.
-
-qui acquiert par abonnement des données sous forme électronique.
-
+dépose auprès du SECO des avis dont la publication est exigée par la législation, des
+annonces d’entreprises ou d’autres annonces.
 2 Les unités de l’administration fédérale centrale ne paient pas d’émolument ni de
 
-taxe d’abonnement.
+taxe d’abonnement pour leurs propres avis.
 Art. 15
 
 Emoluments de publication
@@ -324,18 +313,8 @@ Emoluments de publication
 1 Les émoluments de publication sont déterminés selon le barème annexé.
 2 Sauf disposition contraire de la présente ordonnance, les émoluments de publica-
 
-tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments17.
-Art. 16
-
-Taxes d’abonnement
-
-1 Les taxes pour les abonnements à la FOSC sous forme imprimée ou sous forme
-
-électronique sont déterminées conformément à l’ordonnance du 23 novembre 2005
-sur les émoluments applicables à la diffusion des publications de la Confédération18.
-2 Les unités de l’administration fédérale décentralisée, les autorités intercantonales,
-
-les cantons et les communes bénéficient d’un abonnement gratuit à la FOSC.
+tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments19.
+Art. 1620
 
 Section 8
 
@@ -345,7 +324,7 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce19 est
+L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce21 est
 abrogée.
 Art. 18
 
@@ -353,16 +332,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2006.
 
-16
-17
 18
 19
+20
+21
 
-Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
-(RO 2015 2745).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7319).
 RS 172.041.1
-[RO 2005 5433. RO 2014 4329 art. 8]. Voir actuellement l’O du 19 nov. 2014 sur les
-émoluments relatifs aux publications (RS 172.041.11).
+Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7319).
 [RS 2 714; RO 2000 187 art. 21 ch. 2]
 
 5
@@ -371,7 +349,7 @@ RS 172.041.1
 
 Dispositions complémentaires et d’exécution du CO
 
-Annexe20
+Annexe22
 (art. 15)
 
 Emoluments de publication
@@ -423,7 +401,7 @@ Inscriptions provenant du registre du commerce
 
 Le régime des émoluments pour la publication dans la FOSC d’inscriptions au
 registre du commerce est déterminé par l’ordonnance du 3 décembre 1954 sur les
-émoluments en matière de registre du commerce21.
+émoluments en matière de registre du commerce23.
 
 2
 
@@ -432,8 +410,8 @@ Bilans au sens de l’art. 2
 L’émolument perçu pour la publication de bilans s’élève à 100 francs par bilan et
 par langue.
 
-20
-21
+22
+23
 
 6
 
