@@ -3,15 +3,17 @@ jurisdiction: "TI"
 number: "561.110"
 title: "Regolamento sulla polizia"
 lang: "it"
-version: "2017-12-15"
-source: "https://www.lexfind.ch/tolv/120158/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/120169/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21747"
 format: "pdf"
 ---
 
-1.4.2.1.1
+561.110
+
 Regolamento
-sulla polizia (RPol)1
+sulla polizia
+(RPol)1
 (del 6 marzo 1990)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -22,8 +24,7 @@ Norme generali sulla polizia cantonale
 I. Impiego della polizia
 1Il corpo di polizia è subordinato al Consiglio di Stato attraverso il Dipartimento delle
 Art. 1
-2
-istituzioni (in seguito: Dipartimento).
+istituzioni (in seguito: Dipartimento).2
 2Le altre autorità e i servizi della pubblica amministrazione che ricorrono abitualmente alla polizia
 cantonale per accertamenti, informazioni o esecuzioni concordano con il comando le modalità di
 collaborazione.
@@ -63,47 +64,43 @@ colpa dell’utente, segnatamente,
 - accertamento del tenore alcolico
 - sequestro targhe
 - intimazione documenti
-- prestazioni per inchieste giudiziarie o per contravvenzioni
 1
 2
 
 Titolo modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+1
 
+561.110
 -
 
+prestazioni per inchieste giudiziarie o per contravvenzioni
 interventi per falsi allarmi
 interventi per il recupero, il trattamento e la consegna a domicilio di minorenni che
 vengono trovati in stato alterato in luoghi pubblici o che hanno turbato l’ordine o la
 sicurezza pubblica
 - interventi per l’esecuzione di obblighi e diritti sanciti da autorità giudiziarie o
-3
-amministrative;
+amministrative;3
 c) tasse predeterminate, o un onorario corrispondente ai costi, per le prestazioni dipendenti da
 libero impegno contrattuale, segnatamente,
 - allacciamenti d’allarme automatici
 - rilievi, analisi e perizie di polizia scientifica a usi privati
 - servizi in occasione di manifestazioni sportive, ricreative e simili
-4
-- procedura di selezione e costi di formazione.
+- procedura di selezione e costi di formazione.4
 2L’elenco delle prestazioni soggette a tassa con relativa tariffa è pubblicato e aggiornato con
 separato decreto.
 2) conteggio e ricorsi
 1Il conteggio delle tasse dovute è allestito dagli organi della polizia cantonale ed è
 Art. 5
 impugnabile mediante reclamo entro il termine di 30 giorni davanti al comando; in mancanza di
-5
-reclamo, il conteggio costituisce decisione esecutiva per l’incasso.
-6
-2...
+reclamo, il conteggio costituisce decisione esecutiva per l’incasso.5
+2...6
 3Le tasse e spese per prestazioni della polizia cantonale nell’ambito di procedure dirette da altri
 servizi dello Stato sono di regola conteggiate e riscosse nelle procedure applicate da questi
 servizi.
 Art. 6
 
-7
-
-…
+…7
 
 V. Ricompense
 Art. 7
@@ -122,9 +119,7 @@ b) la disponibilità di una fonte unica per rispondere alle interpellazioni degl
 c) l’autorizzazione per interviste e servizi speciali.
 VII. Delega ad altri organi pubblici con compiti
 di sicurezza
-8
-1Il Consiglio di Stato può delegare a organi pubblici con compiti di sicurezza,
-Art. 8a
+Art. 8a8 1Il Consiglio di Stato può delegare a organi pubblici con compiti di sicurezza,
 segnatamente al corpo delle guardie di confine e alla polizia ferroviaria, funzioni di controllo, di
 accertamento e di polizia giudiziaria su oggetti di competenza dell’autorità giudiziaria penale
 relativi a reati minori; il magistrato può servirsi degli organi pubblici con compiti di sicurezza per
@@ -133,48 +128,38 @@ coordinamento.
 2Le prestazioni fornite dagli organi pubblici di sicurezza avvengono senza controprestazione da
 parte del cantone, salvo particolari accordi.
 Capitolo II
-Organizzazione della polizia cantonale
-3
-
 Lett. modificata dal R 7.6.2011; in vigore dal 10.6.2011 - BU 2011, 341; precedente modifica: BU 2009,
 130.
-4
-Lett. modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-5
-Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
-6
-Cpv. abrogato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
-7
-Art. abrogato dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
-8
-Art. introdotto dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
+4 Lett. modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+5 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
+6 Cpv. abrogato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
+7 Art. abrogato dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
+8 Art. introdotto dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
+3
 
+2
+
+561.110
+Organizzazione della polizia cantonale
 I. Struttura organizzativa
-1) organi del Corpo
-9
+1) organi del corpo
 1Il corpo di polizia è composto da organi operativi e di supporto; il comando è l’organo
-Art. 9
+Art. 99
 direttivo generale.
-2Organi operativi sono i posti, le sezioni e i reparti della gendarmeria nonché le sezioni, i
-commissariati e servizi della polizia giudiziaria. I servizi della polizia giudiziaria, quali organi
-operativi, di regola sono composti da agenti di polizia, ad eccezione dei casi in cui sono richieste
-conoscenze specifiche, segnatamente nell’ambito delle scienze forensi, economico-finanziario ed
-informatico e/o in altri ambiti a seconda della necessità.
-3Organi di supporto sono i servizi dello stato maggiore e dei servizi generali.
-4L’organizzazione è determinata in particolare dall’organigramma della polizia cantonale e dalla
-pianta organica dei dipendenti dello Stato.
+2…
+3…
+4L’organizzazione è determinata in particolare dall’organigramma della polizia cantonale
+approvato dal Dipartimento, dal regolamento concernente le funzioni e le classificazioni dei
+dipendenti dello Stato dell’11 luglio 2017 e dal regolamento concernente i gradi e le promozioni
+presso la polizia cantonale del 12 dicembre 2017.
 2) composizione e coordinamento
-10
-1Il corpo di polizia è composto da funzionari con o senza statuto di agente, a
-Art. 10
+Art. 1010 1Il corpo di polizia è composto da funzionari con o senza statuto di agente, a
 dipendenza delle responsabilità attribuite e delle esigenze imposte dalla funzione.
 2Il coordinamento tra gli organi operativi e di supporto va promosso per quanto possibile anche
 con il cumulo di funzioni, segnatamente nel campo della formazione, della pianificazione e dello
 sviluppo di progetti.
 3) responsabilità e rango
-11
-1Per ogni intervento di polizia vi è sempre un capo responsabile.
-Art. 11
+Art. 1111 1Per ogni intervento di polizia vi è sempre un capo responsabile.
 2A parità di grado, la responsabilità è determinata dall’anzianità nel grado, subordinatamente
 dall’età; ciò vale in particolare per determinare le sostituzioni dei capi in mancanza di designazione
 preventiva.
@@ -182,6 +167,16 @@ preventiva.
 gerarchia può essere definita in base alle competenze tecnico-professionali o di condotta acquisite
 con l’esperienza, in particolare quando queste sono convalidate da formazioni specifiche
 conseguite e/o da certificati specialistici riconosciuti.
+4I gradi corrispondono alle subordinazioni e all’importanza delle funzioni secondo i criteri e le
+condizioni di cui al regolamento concernente i gradi e le promozioni presso la polizia cantonale del
+12 dicembre 2017.
+5I sottufficiali superiori a capo di un posto, di una sezione, di un commissariato o di un servizio o i
+loro sostituti costituiscono i quadri: ad essi incombe in primo luogo di vigilare sul disbrigo corretto e
+tempestivo dei compiti.
+6Gli altri sottufficiali costituiscono i quadri intermedi: essi conducono i singoli interventi o
+assumono compiti speciali permanenti.
+7Tutti gli agenti sono tenuti a mantenersi in grado di supplire ai compiti di prima urgenza,
+indipendentemente dalla propria specializzazione.
 II. Ufficiali
 1) comandante
 1Il comandante dirige e coordina l’attività del corpo, assicurando la cooperazione
@@ -198,143 +193,100 @@ ferma restando la sua personale responsabilità di fronte al Direttore del Dipar
 Art. 13
 a) assiste e sostituisce il comandante nella pianificazione e nella condotta in una determinata
 specializzazione di polizia (compiti di stato maggiore);
-b) è delegato in permanenza od occasionalmente alla collaborazione con autorità ed uffici
+
+Art. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480; precedente modifica: BU
+2008, 509.
+10 Art. modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 509.
+11 Art. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480; precedente modifica: BU
+2009, 286.
+9
+
+3
+
+561.110
+b)
+
+è delegato in permanenza od occasionalmente alla collaborazione con autorità ed uffici
 esterni (compiti di collegamento);
-c) è responsabile degli organi del Corpo a lui attribuiti, quale funzionario dirigente intermedio tra
+c) è responsabile degli organi del corpo a lui attribuiti, quale funzionario dirigente intermedio tra
 il comandante e i capi di derminati posti, commissariati e servizi (compiti di capo ufficio);
 d) vigila sugli atti coercitivi più importanti, controlla il funzionamento generale e assicura il
-rispetto delle prescrizioni e della disciplina in tutto il Corpo (compiti ispettivi);
+rispetto delle prescrizioni e della disciplina in tutto il corpo (compiti ispettivi);
 e) dirige e coordina operazioni che coinvolgono organi di polizia diversi e assicura la prontezza
-per le decisioni urgenti straordinarie (compiti di capo intervento e di picchetto).
+per le decisioni urgenti straordinarie (compiti di capo intervento e di picchetto);
+f) gli ufficiali assicurano l’unità tecnica e tattica.12
 2La sostituzione reciproca tra gli ufficiali è garantita per tutti i compiti. La rotazione nelle funzioni è
 da favorire.
 3) gradi e promozioni
-9
-
-Art. modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 509.
-Art. modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 509.
-11
-Art. modificato dal R 23.6.2009; in vigore dal 26.6.2009 - BU 2009, 286.
-10
-
-12
-
-1Il comandante ha il grado di colonnello.
-Art. 14
-2Gli ufficiali direttamente subordinati al comandante possono essere promossi fino al grado di
-13
-tenente colonnello; alcuni fino al grado di maggiore gli altri fino al grado di capitano.
-3Il grado è attribuito dal Consiglio di Stato con la nomina, la promozione o l’avanzamento, in modo
-da corrispondere alle subordinazioni e all’importanza della funzione.
-
-III. Gendarmeria
-1) gradi e funzioni
-1Agli agenti di gendarmeria sono attribuiti i gradi di:
-Art. 15
-gendarme
-appuntato
-caporale
-sergente
-sottoufficiali
-sergente maggiore
-sottoufficiali superiori
-aiutante
-"
-"
-2I gradi corrispondono alle subordinazioni e all’importanza delle funzioni.
-3I sottufficiali superiori e i sergenti effettivamente a capo di un posto, di una sezione o di un
-servizio costituiscono i quadri della gendarmeria: ad essi incombe in primo luogo di vigilare sul
-disbrigo corretto e tempestivo dei compiti.
-4Gli altri sottufficiali costituiscono i quadri interni nei posti e servizi: essi conducono i singoli
-interventi o assumono compiti speciali permanenti.
-2) suddivisione
-1La gendarmeria è suddivisa in:
+Art. 1413 1La polizia cantonale è diretta dal comandante.
+2Gradi e funzioni sono definiti dall’organigramma della polizia cantonale approvato dal
+Dipartimento, dal regolamento concernente le funzioni e le classificazioni dei dipendenti dello
+Stato dell’11 luglio 2017 e dal regolamento concernente i gradi e le promozioni presso la polizia
+cantonale del 12 dicembre 2017. Sono attribuiti dal Consiglio di Stato con la nomina o la
+promozione, in modo da corrispondere alle subordinazioni e all’importanza della funzione.
+III. Polizia di sicurezza
+1) Definizione, compiti e organi14
+Art. 1515 1La polizia di sicurezza assicura in ogni tempo e luogo gli interventi d’urgenza
+necessari alla sicurezza pubblica e provvede alla protezione di persone e di beni. Essa opera
+prevalentemente tramite il contatto locale con la popolazione e garantisce inoltre un’azione
+permanente di prevenzione.
+2Gli agenti della polizia di sicurezza sono tenuti al lavoro esterno, di regola, in uniforme e per turni.
+Per comprovate ragioni mediche o per ragioni organizzative gli agenti possono essere
+temporaneamente attribuiti a funzioni di servizio interne, riservate le conseguenze previste dal
+regolamento dei dipendenti dello Stato e dei docenti.
+3Servizi di polizia di sicurezza specializzati secondo la natura dei reati o il metodo di intervento
+sono costituiti nelle sedi più opportune ed operano in tutto il Cantone.
+2) …
 Art. 16
-organi territoriali (posti di gendarmeria)
-organi del traffico (servizio stradale, lacuale, ecc.)
-reparti speciali.
-2Gli ufficiali particolarmente incaricati della gendarmeria assicurano l’unità tecnica e tattica.
-3Tutti gli agenti sono tenuti a mantenersi in grado di supplire ai compiti di prima urgenza
-abitualmente svolti da altri servizi della gendarmeria, indipendentemente dalla propria
-specializzazione.
-3) organi
-a) in generale
-1Ai posti è attribuita una circoscrizione territoriale; i servizi operano invece sull’intero
-Art. 17
-Cantone indipendentemente dalla sede.
-2Posti e servizi sono organizzati in reparti, di regola come segue:
-nuclei, composti da 2-4 agenti
-gruppi, composti da 5-10 agenti
-sezioni, composte da più gruppi.
-b) posti
-1I posti di gendarmeria svolgono per la rispettiva circoscrizione tutti i compiti di polizia
-Art. 18
-non assunti dalla pubblica sicurezza o da altri servizi o specialisti.
-2Assicurano in particolare il primo intervento, la prevenzione generale, i contatti con la
-popolazione e le autorità locali e la protezione e custodia di persone e cose.
-3Gli agenti di ogni posto intervengono a favore degli altri posti e servizi in caso di necessità.
-c) organizzazione territoriale
-1Quattro posti permanenti assicurano il primo intervento in ogni tempo in tutto il
-Art. 19
-Cantone e hanno sede:
-nel Distretto di Mendrisio
-nel Distretto di Lugano
-nel Distretto di Locarno, anche per la Valle Maggia
-presso il Comando, per i Distretti di Bellinzona, Riviera, Blenio e Leventina.
 
+…16
+
+3) Gendarmeria
+a) in generale17
+Art. 1718 1Ai reparti di gendarmeria è attribuita una circoscrizione territoriale.
+2Quattro reparti permanenti assicurano il primo intervento in ogni tempo nelle proprie regioni di
+competenza e hanno sede:
+–
+nel Distretto di Mendrisio;
+–
+nel Distretto di Lugano;
+–
+nel Distretto di Locarno, anche per la Valle Maggia;
+–
+nel Distretto di Bellinzona, anche per la Riviera, Blenio e Leventina.
+3Il Quinto reparto (gendarmeria stradale) assicura in ogni tempo i propri compiti specialistici su
+tutto il territorio cantonale.
+b) regioni19
+Art. 1820 1Nelle regioni vi sono più posti di gendarmeria che svolgono per la rispettiva
+circoscrizione i compiti ad esse assegnati dal Comando e in particolare il primo intervento, la
+Lett. introdotta dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+Art. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+14 Nota marginale modificata dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+15 Art. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480; precedenti modifiche: BU
+1993, 73; BU 1999, 87.
+16 Art. abrogato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+17 Nota marginale modificata dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+18 Art. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+19 Nota marginale modificata dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+20 Art. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
 12
-
-Cpv. modificato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modifica: BU 1993,
-73.
 13
-Cpv. modificato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modifica: BU 1993,
-73.
 
-2Altri
+4
 
-posti istituiti dal Dipartimento, subordinati a quelli permanenti, svolgono compiti
-prevalentemente amministrativi in circoscrizioni più ristrette.
-3L’elenco dei Comuni attribuiti alla circoscrizione di ciascun posto per le incombenze
-amministrative è pubblicato dal Dipartimento.
-d) servizi del traffico
-1I servizi del traffico si occupano segnatamente:
-Art. 20
-a) dei compiti di polizia sulle strade cantonali e nazionali e, sussidiariamente alle polizie
-comunali, su tutte le altre strade;
-b) dei compiti di polizia sui laghi e corsi d’acqua;
-c) dell’informazione al pubblico sul traffico e le condizioni delle strade, dell’educazione stradale
-nelle scuole, delle scorte di protocollo, e di altri compiti speciali.
-2Nei centri autostradali di Noranco, Camorino e Airolo risiedono tre sezioni di polizia stradale. A
-queste sezioni può essere attribuita una circoscrizione nella quale funzionano come posti del
-servizio territoriale. I servizi lacuali possono far capo ad altre sedi.
-e) reparti speciali
-1I reparti speciali della gendarmeria sono composti da agenti addestrati ed equipaggiati
-Art. 21
-per interventi specializzati, operanti normalmente negli organi territoriali o del traffico e
-temporaneamente distaccati per l’allenamento e gli interventi.
-2L’attribuzione a questi reparti compete al comandante, di regola previo concorso interno ed
-esame delle attitudini.
-4) lavoro esterno e interno
-1Gli agenti della gendarmeria sono tenuti al lavoro esterno in uniforme e per turni.
-Art. 22
-2Funzioni di servizio interno sono svolte a turno oppure da agenti temporaneamente indonei al
-servizio esterno per motivi di salute.
-3La definitiva attribuzione a funzioni di servizio interno, chiesta dal dipendente o giustificata da
-ragioni di idoneità, comporta di regola la perdita dello statuto di agente di polizia, tranne quando
-sia dovuta ad anzianità di servizio o a lesioni conseguenti al rischio professionale.
+561.110
+prevenzione generale, le inchieste di polizia giudiziaria di loro competenza, i contatti con la
+popolazione e le autorità locali e la protezione e custodia di persone e cose.
+2Le regioni si supportano a vicenda in caso di necessità.
+Art. 19-22 …21
 IV. Polizia giudiziaria
-14
-1) In generale
-15
-1La polizia giudiziaria delucida le infrazioni che in ragione della loro gravità o
-Art. 23
+1) In generale22
+Art. 2323 1La polizia giudiziaria delucida le infrazioni che in ragione della loro gravità o
 complessità necessitano di un lavoro d’inchiesta approfondito. A questo scopo la polizia giudiziaria
 si occupa della ricerca e dell’analisi degli elementi probatori.
 2La polizia giudiziaria opera di regola in abiti civili.
 2) organi
-16
-1Quattro commissariati assicurano le indagini nell’ambito locale con sede:
-Art. 24
+Art. 2424 1Quattro commissariati assicurano le indagini nell’ambito locale con sede:
 –
 nel Distretto di Mendrisio
 –
@@ -347,30 +299,12 @@ nel Distretto di Bellinzona, anche per la Riviera, Blenio e Leventina.
 costituiti nelle sedi più opportune ed operano in tutto il Cantone.
 3Commissariati e servizi possono essere organizzati in gruppi e nuclei.
 4Gli ufficiali assicurano il collegamento con la magistratura penale.
-17
-
-V. Collaborazione tra le aree della polizia cantonale
-18
-1La collaborazione tra le differenti aree della polizia cantonale è il compito principale di
-Art. 25
+V. Collaborazione tra le aree della polizia cantonale25
+Art. 2526 1La collaborazione tra le differenti aree della polizia cantonale è il compito principale di
 tutti gli ufficiali.
 2Operazioni complesse sono dirette da un ufficiale, il quale determina gli organi che vi prendono
 parte e affida i compiti.
-
-14
-
-Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-16
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-17
-Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-18
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-15
-
 3In assenza dell’ufficiale e di disposizioni deroganti ai sensi dell’art. 11 cpv. 3, le responsabilità
-
 sono, di principio, così ripartite:
 –
 l’agente di rango più elevato della centrale operativa è responsabile dello sgancio delle
@@ -382,7 +316,7 @@ soccorso pubblici e privati;
 –
 l’agente di polizia giudiziaria di rango più elevato sul posto è responsabile degli accertamenti,
 delle misure d’inchiesta e della collaborazione con i magistrati e altri servizi inquirenti.
-Capitolo III.
+Capitolo III
 Norme per i dipendenti
 I. Diritti e doveri degli agenti
 1) doveri generali
@@ -397,30 +331,46 @@ c) a perfezionare costantemente la conoscenza di luoghi e persone e ad interessa
 avvenimenti e alle situazioni di sospetta illegalità, indipendentemente dai compiti ricevuti;
 d) a curare la condizioni fisica e la collegialità, come pure la tenuta ed il comportamento,
 particolarmente quando portano l’uniforme;
-e) a mantenere la discrezione sulla propria attività e sulle proprie conoscenze professionali,
+Art. abrogati dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+23 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+24 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+25 Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+26 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+21
+22
+
+5
+
+561.110
+e)
+f)
+
+a mantenere la discrezione sulla propria attività e sulle proprie conoscenze professionali,
 specialmente per quanto concerne funzionamento, mezzi, indagini e operazioni della polizia e
-informazioni sulle persone.
-f) a fornire i propri recapiti privati, annunciando immediatamente eventuali modifiche, al fine di
-19
-poter essere allarmati in situazioni particolari.
+informazioni sulle persone;
+a fornire i propri recapiti privati, annunciando immediatamente eventuali modifiche, al fine di
+poter essere allarmati in situazioni particolari.27
+
 1a) accertamento dell’idoneità
-20
-Art. 26a 1Gli agenti di polizia ed i collaboratori della polizia cantonale possono essere sottoposti
+Art. 26a28 1Gli agenti di polizia ed i collaboratori della polizia cantonale possono essere sottoposti
 ad adeguati esami onde verificare l’influsso, l’uso o l’abuso di bevande alcoliche o di sostanze
 stupefacenti o psicotrope a garanzia della sicurezza dell’esercizio della propria funzione e per la
 salvaguardia di terzi.
 2In caso di risultato positivo i costi degli esami medici dovranno essere assunti dall’agente di
 polizia, rispettivamente dal collaboratore della polizia cantonale.
 3Essi saranno tenuti a sottoscrivere una liberatoria in modo tale da autorizzare il Comando della
-Polizia cantonale ad eseguire gli esami che più ritiene opportuni.
+polizia cantonale ad eseguire gli esami che più ritiene opportuni.
 2) via di servizio
 Art. 27
 La via di servizio tra superiori e subordinati di ogni rango va rispettata, in particolare per
 trasmettere rapporti, segnalazioni, ordini e proposte scritte.
 3) promozioni e avanzamenti
-1La pianta organica dei dipendenti dello Stato definisce le funzioni e il grado massimo
+1Gli organigrammi della polizia cantonale, il regolamento concernente le funzioni e le
 Art. 28
-raggiungibile per ciascuna di esse.
+classificazioni dei dipendenti dello Stato dell’11 luglio 2017 e il regolamento concernente i gradi e
+le promozioni presso la polizia cantonale del 12 dicembre 2017 definiscono le funzioni e il grado
+massimo raggiungibile per ciascuna di esse.29
 2Le condizioni di promozione ed avanzamento sono fissate con risoluzione del Consiglio di Stato.
 4) trasferimenti
 1La nomina nel corpo di polizia non conferisce diritto ad una determinata sede di
@@ -430,25 +380,13 @@ servizio.
 trasferimento.
 3Il comando dispone i trasferimenti secondo le necessità di servizio e quelle di formazione del
 personale, tenendo conto della situazione familiare e delle richieste degli agenti.
-
-19
-20
-
-Lett. introdotta dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-Art. introdotto dal R 7.6.2011; in vigore dal 10.6.2011 - BU 2011, 341.
-
 4Nei casi controversi decide il Consiglio di Stato, ritenuto il diritto di essere sentito e assistito nella
-
-procedura.
-
-21
-
+procedura.30
 5) obblighi di residenza
-1Gli agenti risiedono nel Cantone o in Mesolcina.22
+1Gli agenti risiedono nel Cantone o in Mesolcina.31
 Art. 30
 2Per circostanze eccezionali e per ordine di un ufficiale, gli agenti possono essere tenuti a restare
 di picchetto in sede o sui luoghi d’intervento durante il riposo tra due turni di lavoro.
-
 6) colloqui e reclami
 1Ogni agente può chiedere ai propri superiori un colloquio personale, che dev’essere
 Art. 31
@@ -463,7 +401,19 @@ Dipartimento i reclami contro il proprio operato.
 1Nel legittimo esercizio delle sue funzioni, l’agente di polizia è protetto dalla legge e
 Art. 32
 dall’autorità, e ha diritto al rispetto di tutti.
+Lett. introdotta dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+Art. introdotto dal R 7.6.2011; in vigore dal 10.6.2011 - BU 2011, 341.
+29 Cpv. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 480.
+30 Cpv. modificato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
+31 Cpv. modificato dal R 29.9.2016; in vigore dal 1.10.2016 - BU 2016, 409.
+27
+28
+
+6
+
+561.110
 2Le offese agli agenti nell’esercizio delle loro funzioni possono fare oggetto di querela penale o
+
 azione civile soltanto previo esame del comandante, che può prescrivere la forma o le condizioni,
 per prevalenti interessi di servizio.
 3Agli agenti coinvolti in una procedura giudiziaria civile o penale per un’azione od omissione
@@ -472,17 +422,12 @@ Stato, riservato il regresso in caso di colpa grave.
 4Agli agenti deceduti per lesioni riportate durante il servizio, i funerali sono fatti a spese dello
 Stato; il Dipartimento stabilisce gli onori funebri, d’intesa con la famiglia.
 8) commissione del personale
-23
-1Le attribuzioni delle normative cantonali ai sensi della LORD sono esercitate da una
-Art. 33
+Art. 3332 1Le attribuzioni delle normative cantonali ai sensi della LORD sono esercitate da una
 commissione del personale unica per tutto il corpo di polizia.
 2Gli ufficiali e i funzionari dirigenti non possono farne parte.
 II. Formazione
-24
-1) scuola aspiranti agenti di polizia
-25
-1La scuola ha la durata di un anno, compreso un periodo di pratica assistita.
-Art. 34
+1) Scuola aspiranti agenti di polizia33
+Art. 3434 1La scuola ha la durata di un anno, compreso un periodo di pratica assistita.
 2Durante la scuola gli aspiranti possono essere tenuti alla presenza continua, nel rispetto del
 numero dei giorni di congedo totali; non è dato diritto a recupero in relazione all’orario delle lezioni,
 degli esercizi e degli esami.
@@ -505,37 +450,19 @@ servizi dell’amministrazione, da docenti e specialisti esterni all’Amministr
 ultimi sono incaricati dal Dipartimento e retribuiti secondo risoluzione speciale.
 5Gli aspiranti della polizia cantonale sono assimilati a dipendenti dello Stato con incarico
 revocabile in ogni tempo in caso di inidoneità o per motivi gravi.
-21
-
-Cpv. modificato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
-Cpv. modificato dal R 29.9.2016; in vigore dal 1.10.2016 - BU 2016, 409.
-23
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-24
-Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-25
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-22
-
-26
-
-2) dichiarazione di fedeltà
-27
-Art. 35
-Gli agenti di polizia vengono nominati dopo aver dichiarato la propria fedeltà alla
+2) dichiarazione di fedeltà35
+Art. 3536 Gli agenti di polizia vengono nominati dopo aver dichiarato la propria fedeltà alla
 Costituzione e alle leggi ed aver confermato di adempiere coscienziosamente tutti i doveri imposti
 dal loro ufficio.
 3) formazione permanente
-28
-1La formazione permanente è assicurata segnatamente:
-Art. 36
+Art. 3637 1La formazione permanente è assicurata segnatamente:
 –
 dai corsi di aggiornamento generale o per specialisti organizzati dal comando, nell’ambito
 della collaborazione intercantonale e internazionale di polizia, o da altri enti;
 –
 dalle formazioni periodiche organizzate nelle singole aree;
 –
-dai periodi di pratica presso il Corpo altri servizi o corpi di polizia;
+dai periodi di pratica presso il corpo altri servizi o corpi di polizia;
 –
 dalla promozione dell’attività sportiva attinente al servizio di polizia nel tempo libero e, in
 misura corrispondente a quella prevista dalla LORD per gli altri dipendenti cantonali, durante
@@ -547,20 +474,29 @@ per ogni agente; il comando regola la partecipazione ai corsi di formazione e le
 caso di mancata partecipazione e/o di non raggiungimento degli obiettivi.
 3Il comandante può sottoscrivere convenzioni concernenti lo scambio temporaneo di agenti con
 altri Cantoni, a fini di istruzione e apprendimento delle lingue, su basi di reciprocità.
+Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+34 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+35 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+36 Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+37 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+32
+33
+
+7
+
+561.110
+
 III. Nomina in polizia giudiziaria
-29
-1) concorso
-30
-1Per la nomina in polizia giudiziaria è indetto un concorso interno alla polizia cantonale
-Art. 37
+1) concorso38
+Art. 3739 1Per la nomina in polizia giudiziaria è indetto un concorso interno alla polizia cantonale
 e/o un concorso pubblico.
 2Il numero di ispettori assunti tramite concorso esterno non deve essere preponderante rispetto al
-numero di ispettori provenienti dall’interno del Corpo al fine di garantire un sano equilibrio fra le
-due categorie, privilegiando comunque l’assunzione per concorso interno alla Polizia cantonale.
-3La Polizia cantonale emana le direttive in materia di esami di ammissione.
+numero di ispettori provenienti dall’interno del corpo al fine di garantire un sano equilibrio fra le
+due categorie, privilegiando comunque l’assunzione per concorso interno alla polizia cantonale.
+3La polizia cantonale emana le direttive in materia di esami di ammissione.
 2) selezione candidati tramite concorso interno
-31
-Art. 37a 1Il Consiglio di Stato nomina una commissione d’esame, presieduta da un magistrato
+Art. 37a40 1Il Consiglio di Stato nomina una commissione d’esame, presieduta da un magistrato
 dell’ordine giudiziario, e ammette all’esame i concorrenti con almeno tre anni di servizio, visti i
 preavvisi sull’idoneità fatti dai superiori.
 2L’esame verte principalmente sulle conoscenze di diritto e procedura penali, sulle cognizioni
@@ -568,9 +504,8 @@ tecniche e tattiche del servizio investigativo e sulla conoscenza delle lingue; 
 sufficiente di una seconda lingua è requisito necessario.
 3Il candidato può prendere visione dei propri esami e relativi risultati.
 3) selezione candidati tramite concorso pubblico
-32
-Art. 37b 1Icandidati esterni ad aspirante ispettore di Polizia giudiziaria devono disporre dei
-requisiti definiti nel bandi di concorso per gli aspiranti gendarmi riservati quelli specifici per la
+Art. 37b41 1I candidati esterni ad aspirante ispettore di polizia giudiziaria devono disporre dei
+requisiti definiti nel bando di concorso per gli aspiranti gendarmi riservati quelli specifici per la
 funzione, di seguito elencati:
 a) avere un’età compresa fra i 25 e i 35 anni compiuti alla scadenza del concorso per
 l’ammissione alla Scuola di polizia del V circondario;
@@ -581,28 +516,10 @@ d) attestare un livello B1 (secondo il Portfolio Europeo delle Lingue) nella com
 produzione orale in francese, tedesco e inglese.
 2La direzione di polizia si riserva il diritto di integrare ulteriori criteri nel caso si rivelasse
 necessario.
-
-26
-
-Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-28
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-29
-Nota marginale. modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-30
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-31
-Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-32
-Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-27
-
-4) formazione aspiranti ispettori assunti tramite
-concorso pubblico
-33
-Art. 37c 1I candidati selezionati con concorso esterno sono assunti come aspiranti ispettori e
-frequentano la scuola di polizia del V circondario (in seguito SCP).
+4) formazione aspiranti ispettori assunti
+tramite concorso pubblico
+Art. 37c42 1I candidati selezionati con concorso esterno sono assunti come aspiranti ispettori e
+frequentano la Scuola di polizia del V circondario (in seguito SCP).
 2Il superamento con successo della SCP permette l’accesso agli esami federali di professione per
 agente di polizia con attestato professionale federale (in seguito APF) come da relativo
 regolamento d’esami.
@@ -614,25 +531,33 @@ dello statuto di aspirante ispettore, in attesa della successiva sessione d’es
 5L’introduzione alla professione è finalizzata all’acquisizione delle necessarie conoscenze e
 competenze professionali, per il tramite di periodi di pratica in diversi ambiti di polizia, nonché
 presso le autorità giudiziarie. Durante questo periodo l’ispettore in formazione è tenuto a portare a
-termine con successo la formazione interna della Scuola di Polizia Giudiziaria (SPG).
+termine con successo la formazione interna della Scuola di polizia giudiziaria (SPG).
 6Il non superamento dell’esame finale della SPG può implicare, con il consenso dell’autorità di
 nomina, il prolungo dello statuto di aspirante ispettore, in attesa della successiva sessione
 d’esami.
 7Per le ulteriori disposizioni si applicano le normative in vigore per la SCP.
-5) nomina aspiranti ispettori selezionati tramite
-34
-concorso interno
-35
-1
-Art. 38
-Il Consiglio di Stato nomina gli ispettori di polizia giudiziaria. Per i candidati provenienti
+
+Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+40 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+41 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+42 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+38
+39
+
+8
+
+561.110
+5) nomina aspiranti ispettori selezionati
+tramite concorso interno43
+Art. 3844 1Il Consiglio di Stato nomina gli ispettori di polizia giudiziaria. Per i candidati provenienti
 dall’interno della polizia cantonale, procede alla nomina sentito il preavviso della commissione
 d’esame.
 2I nuovi ispettori sono assegnati secondo le necessità di servizio e possono essere tenuti a periodi
 di pratica presso il Ministero pubblico, presso più servizi di polizia giudiziaria e fuori Cantone.
-6) nomina aspiranti ispettori selezionati tramite
-concorso pubblico
-Art. 38a36 1Il completamento del ciclo di formazione indicato nei capoversi 2, 3 e 5 dell’art. 37c
+6) nomina aspiranti ispettori selezionati
+tramite concorso pubblico
+Art. 38a45 1Il completamento del ciclo di formazione indicato nei capoversi 2, 3 e 5 dell’art. 37c
 permette di proporre la nomina quale ispettore al Consiglio di Stato. In caso contrario verrà
 esaminato il prolungo del periodo di IP o l’interruzione del
 contratto di lavoro o in casi eccezionali l’esame del proseguo del rapporto d’impiego quale
@@ -642,13 +567,9 @@ l’autorità di nomina potrà incaricare per un periodo determinato gli ispetto
 ispettori in attesa della nomina definitiva.
 3Dopo la nomina a ispettore essi possono essere tenuti ad assolvere un periodo di stage presso
 una polizia confederata, nonché a seguire tutta la formazione continua e specialistica prevista per
-la Polizia giudiziaria.
-37
-
-7) attribuzione senza nomina
-38
-1Per il rinforzo temporaneo della polizia giudiziaria, il comandante può disporre
-Art. 39
+la polizia giudiziaria.
+7) attribuzione senza nomina46
+Art. 3947 1Per il rinforzo temporaneo della polizia giudiziaria, il comandante può disporre
 l’attribuzione di agenti a rotazione.
 2Agenti con adeguate competenze possono essere attribuiti stabilmente in polizia giudiziaria per
 compiti particolari.
@@ -657,30 +578,14 @@ IV. Materiale
 1Lo Stato mette a disposizione personale di ogni agente le uniformi, l’arma d’ordinanza
 Art. 40
 e gli accessori di uso corrente nella sua funzione.
-
-33
-
-Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-35
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-36
-Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-37
-Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-38
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-34
-
 2Questo equipaggiamento personale resta di proprietà dello Stato e deve essere restituito dagli
-
 agenti che lasciano il Corpo o cambiano funzione; chi è pensionato come agente dopo almeno
 venti anni di servizio conserva gratuitamente in proprietà la pistola d’ordinanza.
 3Il rinnovo dell’equipaggiamento personale viene effettuato sulla base di tabelle di sostituzione e di
 ispezioni periodiche, in modo da favorire l’accurata manutenzione.
 4Le tabelle di fornitura e sostituzione dell’equipaggiamento personale sono approvate dal
 Consiglio di Stato; il comando regola le tenute e le particolarità.
-2) materiale del Corpo
+2) materiale del corpo
 1Il materiale non costituito in equipaggiamento personale è affidato ai singoli organi,
 Art. 41
 oppure gestito nei depositi centrali o regionali dai servizi logistici.
@@ -696,22 +601,34 @@ V. Mancanze ai doveri di servizio
 1Il comandante, o un ufficiale da lui incaricato, provvede all’assunzione di informazioni
 Art. 43
 preliminari se viene a conoscenza di possibili infrazioni ai doveri di servizio da parte degli agenti.
+Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+45 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+46 Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+47 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+43
+44
+
+9
+
+561.110
 2Il comandante promuove e conduce, o fa condurre da un ufficiale da lui incaricato, la formale
+
 inchiesta disciplinare, riservati i casi nei quali, d’intesa con la Cancelleria dello Stato e il
 Dipartimento, il procedimento sia subito trasmesso al Consiglio di Stato, o sia da esso avocato.
-3Sono per il resto applicabili le disposizioni della LORD.39
+3Sono per il resto applicabili le disposizioni della LORD.48
 2) competenze per le sanzioni disciplinari
-Art. 4440 1Possono infliggere le sanzioni disciplinari previste dalla LORD:
+Art. 4449 1Possono infliggere le sanzioni disciplinari previste dalla LORD:
 –
 il comandante, sentita la commissione disciplinare: l’ammonimento e la multa sino a 500
 franchi;
 –
-il Dipartimento: l’ammonimento, la multa e il trasferimento all’interno del Corpo;
+il Dipartimento: l’ammonimento, la multa e il trasferimento all’interno del corpo;
 –
 il Consiglio di Stato: tutte le sanzioni.
 2Sanzioni a carico di ufficiali sono di esclusiva competenza del Dipartimento o del Consiglio di
 Stato.
-3La commissione disciplinare è composta almeno dal Comandante, dagli ufficiali capi area, dal
+3La commissione disciplinare è composta almeno dal comandante, dagli ufficiali capi area, dal
 responsabile delle risorse umane e da un giurista della polizia cantonale.
 3) rapporti con l’autorità giudiziaria
 Art. 45
@@ -720,9 +637,7 @@ quanto concerne il comportamento di rilevanza penale o disciplinare del personal
 polizia, quando sia di qualche rilievo per la funzione.
 VI. Prestazione lavorativa
 1) orari
-41
-1Il turno di lavoro giornaliero è, di regola e riservate diverse necessità di servizio, di 8
-Art. 46
+Art. 4650 1Il turno di lavoro giornaliero è, di regola e riservate diverse necessità di servizio, di 8
 ore. Tra due turni di lavoro deve intercorrere, di principio, un turno di riposo di almeno 10 ore.
 2Tenuto conto dei congedi mensili e delle vacanze annuali, il totale delle ore di lavoro in un anno
 deve corrispondere a quello per i funzionari.
@@ -730,16 +645,6 @@ deve corrispondere a quello per i funzionari.
 agenti oppure a quelle valide per gli altri dipendenti dello Stato; la situazione è regolata
 all’assunzione o ad ogni cambio di funzione.
 2) congedi e vacanze
-
-39
-
-Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436; precedenti modifiche: BU
-1993, 73; BU 1999, 87; BU 2009, 582.
-41
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-40
-
 1I giorni di congedo mensile sono almeno 8, di regola raggruppati a gruppi di due o tre
 Art. 47
 giorni consecutivi ad intervalli regolari.
@@ -748,24 +653,33 @@ giorni consecutivi ad intervalli regolari.
 modifiche successive per esigenze di servizio sono di competenza di un ufficiale.
 4La durata delle vacanze annuali è di sei giorni per ogni settimana di diritto; la sospensione ed
 interruzione delle vacanze per esigenze di servizio compete al comandante.
-42
-
 VII. …
-43
-Art. 48…
+Art. 48
+
+…51
+
 VIII. Rapporti con la Sezione del personale
 Art. 49
 Il Consiglio di Stato determina per il resto con speciale risoluzione le attribuzioni del
 Comando a quelle della Sezione del personale dello Stato per quanto concerne la gestione del
-personale del Corpo di polizia.
+personale del corpo di polizia.
 Capitolo IV
 Polizie comunali
+
+Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436; precedenti modifiche: BU
+1993, 73; BU 1999, 87; BU 2009, 582.
+50 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+51 Art. abrogato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+48
+49
+
+10
+
+561.110
 I. In generale
-44
-1) statuto degli agenti di polizia comunali
-45
-1Sono agenti di polizia comunale coloro che dispongono dell’attestato professionale
-Art. 50
+1) statuto degli agenti di polizia comunali52
+Art. 5053 1Sono agenti di polizia comunale coloro che dispongono dell’attestato professionale
 federale di agente di polizia o di un titolo equivalente.
 2Eccezioni al requisito dell’attestato professionale federale sono in particolare ammesse per i
 comandanti e gli ufficiali che, per lo svolgimento della loro funzione, devono poter disporre dello
@@ -773,88 +687,59 @@ statuto di agente di polizia sebbene privi del citato attestato professionale fe
 comunque richiesto il conseguimento di certificazioni professionali in ambito di polizia che
 attestano l’acquisizione delle necessarie competenze professionali di polizia.
 3Gli agenti di polizia comunale, di regola, prestano servizio esterno con l’uniforme prescritta.
-4Nell’esercizio delle sue funzioni la polizia comunale si avvale dei poteri di cui all’art. 25 cpv.1
+4Nell’esercizio delle sue funzioni la polizia comunale si avvale dei poteri di cui all’art. 25 cpv. 1
 della legge sulla polizia del 12 dicembre 1989 e all’art. 54a lett. b) del regolamento sulla polizia del
 6 marzo 1990.
 5Le denominazioni gendarmeria, polizia giudiziaria, pubblica sicurezza e termini analoghi nonché i
 gradi di polizia giudiziaria sono riservati alla sola polizia cantonale.
-46
-
-2) compiti assistenti di polizia
-47
-Art. 51
-Agli assistenti di polizia possono essere attribuiti, oltre a quelli previsti dall’art. 27c lett.
+2) compiti assistenti di polizia54
+Art. 5155 Agli assistenti di polizia possono essere attribuiti, oltre a quelli previsti dall’art. 27c lett.
 a) della legge, i compiti di prossimità, centrale operativa, sportello e amministrazione come pure
 supporto logistico.
-48
-
-Art. 52
-
-…
-
-Art. 53
-
-…
-
+Art. 52-53 …56
 Art. 54
 
-…
-
-49
-
-50
-
-51
-
-Capitolo IVbis
+…57
+Capitolo IVbis58
 Competenze della polizia nella procedura penale
+
 Interrogatori
 (art. 142 cpv. 2 CPP)
-42
-
-Nota marginale abrogata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-Art. abrogato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-44
-Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-45
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-46
-Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-47
-Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-48
-Art. abrogato dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
-49
-Art. abrogato dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
-50
-Art. abrogato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-51
-Capitolo introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
-43
-
-52
-
-Art. 54a Sono abilitati a interrogare imputati, persone informate sui fatti e testimoni:
+Art. 54a59 Sono abilitati a interrogare imputati, persone informate sui fatti e testimoni:
 a) tutti gli agenti della polizia cantonale;
 b) tutti gli agenti dei corpi di polizia comunale strutturati nell’ambito delle competenze loro
 attribuite, in particolare in virtù dell’Allegato 2 del regolamento della legge sulla collaborazione
-53
-fra la Polizia cantonale e le Polizie comunali del 27 giugno 2012;
+fra la polizia cantonale e le polizie comunali del 27 giugno 2012;60
 c) i funzionari degli altri organi pubblici con compiti di sicurezza, limitatamente alle competenze
-54
-loro assegnate tramite le rispettive convenzioni.
+loro assegnate tramite le rispettive convenzioni.61
 Arresto provvisorio
 (art. 219 cpv. 5 CPP e art. 7 cpv. 2 LPol)
-55
-Art. 54b Sono autorizzati a ordinare l’arresto oltre le tre ore i quadri superiori della polizia
+Art. 54b62 Sono autorizzati a ordinare l’arresto oltre le tre ore i quadri superiori della polizia
 cantonale, segnatamente, gli ufficiali, i commissari-capo, gli aiutanti-capo, i commissari e gli
 aiutanti.
+
+Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+54 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+55 Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+56 Art. abrogati dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
+57 Art. abrogato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+58 Capitolo introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+59 Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+60 Lett. modificata dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
+61 Lett. modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+62 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436; precedente modifica: BU
+2010, 442.
+52
+53
+
+11
+
+561.110
 Collaborazione con il Ministero pubblico
 (art. 307 CPP e art. 2 cpv. 2 e 3 LPol)
-56
-Art. 54c Sono autorizzati a ordinare l’arresto oltre le tre ore i quadri superiori della polizia
-cantonale, segnatamente, gli ufficiali, i commissari-capo, gli aiutanti-capo, i commissari e gli
-aiutanti.
+Art. 54c63 La polizia cantonale si organizza in modo autonomo per garantire l’esecuzione efficace
+delle istruzioni del Ministero pubblico e degli atti di cui all’articolo 2 capoverso 3 LPol.
 Capitolo V
 Disposizioni finali
 I. Disposizioni abrogative
@@ -868,14 +753,8 @@ esecutivi ed entra in vigore con effetto retroattivo al 1° gennaio 1990.
 
 Pubblicato nel BU 1990, 63.
 
-52
+63
+
+12
 
 Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
-Lett. modificata dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
-54
-Lett. modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-55
-Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
-56
-Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-53
