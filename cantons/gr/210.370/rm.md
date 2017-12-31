@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.370"
 title: "Verordnung über die Notariatsgebühren"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49128/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/192223/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9270"
 format: "pdf"
 ---
 
 210.370
 
-Ordinaziun davart las taxas da notariat
-dals 05-12-2000 (versiun dals 01-01-2013)
+Ordinaziun davart las taxas da notariat * (OTNot)
+dals 05-12-2000 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 49 da la lescha davart il notariat1) *
 relaschada da la regenza ils 5 da december 2000
@@ -55,7 +55,7 @@ fixescha la presidenta u il president da la cumissiun da notariat definitivamain
 taxa.
 3
 Per las proceduras tenor ils alineas 1 e 2 po vegnir applitgada la lescha davart la
-giurisdicziun administrativa1) confurm al senn
+giurisdicziun administrativa1) confurm al senn.
 Art. 3
 Garanzia
 1
@@ -190,7 +190,7 @@ c)
 Conclusiun u midada d'in contract d'indivisiun: fr. 500.–. Da la valur sur fr.
 200 000.–, sche la valur dal contract surpassa fr. 200 000.–: supplementarmain
 1‰, maximalmain fr. 15 000.–.
-d) * Constituziun u revocaziun d'in mandat preventiv: fr. 100.–. En cas da custs
+d) * Constituziun u revocaziun d'in mandat preventiv: fr. 200.–. En cas da custs
 spezials per la cussegliaziun e per la constituziun vegn mess a quint in
 supplement tenor il temp impundì.
 e) * Las literas a e b valan confurm al senn per il partenadi registrà.
@@ -240,8 +240,8 @@ vegnir calculadas tenor las summas contractualas.
 2
 Sch'i na vegnan fixadas naginas summas contractualas, sto la valur – che sto vegnir
 fixada per incassar las taxas – vegnir eruida en enclegientscha cun las partidas. Sch'i
-na dat naginas cunvegnas, ston las partidas appurtar sin lur custs ina stimaziun
-actuala ed uffiziala da la valur commerziala.
+na dat naginas cunvegnas, ston las partidas appurtar sin lur custs ina valitaziun
+actuala ed uffiziala da la valur commerziala. *
 3
 Sch'in bain immobigliar vegn transferì per la valur da rendita sin basa d'in dretg
 fixà en la legislaziun federala, sto la taxa vegnir incassada tenor questa valur.
@@ -280,13 +280,12 @@ construcziun independents e permanents (valur dal terren e custs da
 construcziun u valur d'edifizis existents): 1‰, minimalmain fr. 100.–,
 maximalmain fr. 15 000.–.
 Agiunta tar la constituziun da proprietad en condomini, quai cun resguardar la
-dimensiun e l'impurtanza da l'agiunta: minimalmain fr. 100.–,
-maximalmain fr. 5000.–.
+dimensiun e l'impurtanza da l'agiunta: minimalmain fr. 100.–, maximalmain fr.
+5000.–.
 Midada da la relaziun da proprietad tras ina partiziun reala da bains
 immobigliars ch'èn en cumproprietad u en proprietad communabla da pliras
 persunas (da la valur totala dal bain immobigliar): 1‰, minimalmain fr. 100.–,
 maximalmain fr. 15 000.–.
-
 5
 
 210.370
@@ -316,7 +315,6 @@ n)
 o)
 p)
 q)
-r)
 
 6
 
@@ -333,6 +331,8 @@ viceversa: 0,5‰, minimalmain fr. 100.–, maximalmain fr. 7500.–.
 5.
 Renovaziun separada d'in dretg da pegn: 0,5‰, minimalmain fr. 100.–,
 maximalmain fr. 7500.–.
+6. * Transfurmaziun d'ina brev ipotecara sin palpiri en ina brev ipotecara
+registrada: 0,5‰, minimalmain fr. 100.–, maximalmain fr. 7500.–.
 Augment dal tschains maximal: fr. 50.–.
 Midada dal pegn:
 1.
@@ -361,10 +361,13 @@ Dretgs da precumpra, da cumpra e da recumpra: 1‰, minimalmain fr. 100.–,
 maximalmain fr. 15 000.–.
 Aboliziun e midada d'in dretg da precumpra legal: fr. 100.– fin 1000.–.
 Contract preliminar: 1‰, minimalmain fr. 100.–, maximalmain fr. 15 000.–.
+
+210.370
+r)
+
 Constataziuns tar l'obligaziun da dumandar ina permissiun per l'acquist da
 bains immobigliars tras persunas a l'exteriur: fr. 100.– fin 5000.–.
 
-210.370
 Art. 17
 
 5. dretg d'aczias
@@ -372,41 +375,34 @@ Art. 17
 1
 
 a)
-b)
-c)
-
-d)
-
-e)
-f)
-g)
-h)
 
 Document public davart la constituziun d'ina societad anonima (er d'ina
 societad acziunara commanditara): fr. 1000.–. Da la valur sur fr. 200 000.–, en
 cas d'in chapital d'aczias da passa fr. 200 000.–: supplementarmain 1‰.
+b)
 Elavuraziun e documentaziun publica d'in contract davart valurs en natiralias:
 medema taxa sco en l'artitgel 15 ed en l'artitgel 16 litera a da questa
 ordinaziun.
+c)
 Documents publics concernent ils conclus da la radunanza generala e dal
 cussegl administrativ davart l'augment dal chapital da societads anonimas:
 mintgamai fr. 500.–. Da la valur sur fr. 200 000.–, en cas d'in augment da
 passa fr. 200 000.–: supplementarmain mintgamai 1‰.
+d)
 Documents publics davart la reducziun dal chapital da societads anonimas:
 medema taxa sco per ils conclus tenor la litera c. En cas ch'il chapital d'aczias
 vegn reducì e reaugmentà a medem temp, sto la taxa vegnir messa a quint mo
 ina giada, eventualmain per l'import pli aut.
+e)
 Document da constataziun davart la procedura realisada concernent la
 communicaziun a las credituras ed als crediturs en cas d'ina reducziun dal
 chapital: fr. 500.– fin 2000.–.
+f)
 Document public davart conclus d'ina societad anonima (revisiun dals statuts,
 liberaziun posteriura, dissoluziun e.u.v.), sche las literas a, c, d u h na vegnan
 betg applitgadas: fr. 500.– fin 2000.–.
-Documentaziun publica d'in contract da fusiun: taxa tenor la litera b.
-Document public concernent la surpigliada d'ina societad anonima tras in'autra
-societad anonima u tras ina societad acziunara commanditara: taxa tenor la
-litera a.
-
+g) * …
+h) * …
 Art. 18
 
 6. dretg da ScRL
@@ -417,7 +413,6 @@ a)
 b)
 c)
 d)
-e)
 
 Document public davart la fundaziun d'ina societad cun responsabladad
 limitada (ScRL): fr. 500.–. Da la valur sur fr. 100 000.–, en cas d'in chapital da
@@ -430,28 +425,45 @@ d'ina societad cun responsabladad limitada: taxa tenor la litera a.
 Document da constataziun davart la procedura realisada concernent la
 communicaziun a las credituras ed als crediturs en cas d'ina reducziun dal
 chapital: fr. 500.– fin 1000.–.
-Document public davart ils conclus d'ina societad cun responsabladad limitada
-(revisiun dals statuts, dissoluziun e.u.v.), sche las literas a, c u g na vegnan
-betg applitgadas: fr. 500.– fin 1000.–.
 
 7
 
 210.370
+e)
+
+Document public davart ils conclus d'ina societad cun responsabladad limitada
+(revisiun dals statuts, dissoluziun e.u.v.), sche las literas a, c u g na vegnan
+betg applitgadas: fr. 500.– fin 1000.–.
+f) * …
+g) * …
+Art. 18a *
+
+7. dretg da fusiun
+
+1
+
+a)
+b)
+c)
+d)
+e)
 f)
 
-g)
-
-Document public davart la cessiun d'ina quota u d'ina quota parziala da la
-societad cun responsabladad limitada sco er davart l'obligaziun da ceder la
-quota da las associadas e dals associads: fr. 500.– fin 1000.–. Da la valur
-nominala da la quota da basa a partir da fr. 100 000.–, respectivamain da la
-cuntraprestaziun, sche quella è pli auta: supplementarmain 1‰.
-Document public davart la transfurmaziun d'ina societad anonima en ina
-societad cun responsabladad limitada: taxa tenor la litera a.
+Document public davart in conclus da fusiun: fr. 500.– fin 2000.–.
+Document public davart in conclus da partiziun: fr. 500.– fin 2000.–.
+Document public davart in conclus da transfurmaziun: fr. 500.– fin 2000.–.
+Constituziun e documentaziun d'in contract da transferiment da facultad:
+medema taxa sco en l'artitgel 15 ed en l'artitgel 16 litera a da questa
+ordinaziun, minimalmain fr. 500.–.
+Document public davart il contract da fusiun da fundaziuns da famiglia e da
+fundaziuns ecclesiasticas: fr. 500.– fin 1000.–. Da la valur sur 200 000 francs,
+sche la valur da la fundaziun surpassa 200 000 francs: supplementarmain 1‰.
+Document public davart la constataziun concernent il transferiment d'in bain
+immobigliar: fr. 200.– fin 2000.–.
 
 Art. 19
 
-7. ulteriur dretg d'obligaziuns
+8. ulteriur dretg d'obligaziuns *
 
 1
 
@@ -460,10 +472,6 @@ b)
 c)
 
 d)
-e)
-
-f)
-g)
 
 1)
 
@@ -487,6 +495,15 @@ minimalmain fr. 100.–, maximalmain fr. 1000.–.
 Constituziun d'in contract da vitalizi: fr. 500.–. Da la valur sur fr. 200 000.–,
 sche la valur dal contract surpassa fr. 200 000.–: supplementarmain 1‰,
 maximalmain fr. 15 000.–.
+
+CS 220
+
+210.370
+e)
+
+f)
+g)
+
 Protesta tar la cambiala e tar il schec, per rediger il document: fr. 200.–. Da la
 valur sur fr. 100 000.–, en cas d'ina valur da la cambiala u dal schec da passa
 fr. 100 000.–: supplementarmain 1‰, maximalmain fr. 1000.–. Per
@@ -499,9 +516,24 @@ kilometer u las spesas da taxi.
 Documentaziun publica d'ina lottaria: fr. 100.– fin 1000.–.
 Documentaziun publica d'ina decleraziun sut engirament: fr. 100.– fin 300.–.
 
-CS 220
+Art. 19a *
 
-210.370
+9. document public exequibel
+
+1
+
+a)
+b)
+c)
+
+Constituziun d'in document public exequibel: fr. 200.–.
+Consegna d'in document public exequibel, inclusiv sia legalisaziun, tras la
+persuna da notariat che ha constituì il document public exequibel che vegn
+consegnà: fr. 100.–.
+Consegna d'in document public exequibel tras ina persuna da notariat che n'ha
+betg constituì il document public exequibel che vegn consegnà: fr. 100.– fin
+200.–.
+
 3. Disposiziuns finalas
 Art. 20
 Entrada en vigur
@@ -527,6 +559,17 @@ Conclus
 12-12-2006
 11-12-2012
 11-12-2012
+26-09-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
 
 10
 
@@ -537,6 +580,17 @@ Entrada en vigur
 01-01-2007
 01-01-2013
 01-01-2013
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
@@ -545,6 +599,17 @@ Art. 1 al. 1
 Art. 2
 Art. 12 al. 1, d)
 Art. 12 al. 1, e)
+Art. 14 al. 2
+titel dal relasch
+Art. 12 al. 1, d)
+Art. 16 al. 1, i), 6.
+Art. 17 al. 1, g)
+Art. 17 al. 1, h)
+Art. 18 al. 1, f)
+Art. 18 al. 1, g)
+Art. 18a
+Art. 19
+Art. 19a
 
 Modificaziun
 emprima versiun
@@ -553,46 +618,121 @@ midada
 revisiun totala
 midada
 integraziun
+midada
+midada
+midada
+integraziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+integraziun
+midada dal titel
+integraziun
 
 Publicaziun en la CUL
--
+2017-035
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
 
 210.370
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
 ingress
 Art. 1 al. 1
 Art. 2
 Art. 12 al. 1, d)
+Art. 12 al. 1, d)
 Art. 12 al. 1, e)
+Art. 14 al. 2
+Art. 16 al. 1, i), 6.
+Art. 17 al. 1, g)
+Art. 17 al. 1, h)
+Art. 18 al. 1, f)
+Art. 18 al. 1, g)
+Art. 18a
+Art. 19
+Art. 19a
 
 Conclus
 05-12-2000
+07-11-2017
 26-04-2005
 26-04-2005
 12-12-2006
 11-12-2012
+07-11-2017
 11-12-2012
+26-09-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
+07-11-2017
 
 Entrada en vigur
 01-01-2001
+01-01-2018
 01-05-2005
 01-05-2005
 01-01-2007
 01-01-2013
+01-01-2018
 01-01-2013
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
 
 Modificaziun
 emprima versiun
 midada
 midada
+midada
 revisiun totala
 midada
+midada
+integraziun
+midada
+integraziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+integraziun
+midada dal titel
 integraziun
 
 Publicaziun en la CUL
--
+2017-038
+2017-038
+2017-035
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
 
 11

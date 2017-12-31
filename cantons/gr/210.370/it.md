@@ -3,19 +3,19 @@ jurisdiction: "GR"
 number: "210.370"
 title: "Verordnung über die Notariatsgebühren"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49128/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/192223/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9270"
 format: "pdf"
 ---
 
 210.370
 
-Ordinanza sulle tasse notarili
-del 5 dicembre 2000 (stato 1 gennaio 2013)
+Ordinanza sulle tasse notarili * (OTNot)
+del 5 dicembre 2000 (stato 1 gennaio 2018)
 
 emanata dal Governo il 5 dicembre 2000
-ai sensi dell'articolo 49 della legge sul notariato1) *
+ai sensi dell'articolo 49 della legge sul notariato 1) *
 
 1. Disposizioni generali
 Art. 1
@@ -38,12 +38,11 @@ della decisione.
 2
 Su richiesta del notaio e del debitore d'imposta, la tassa viene fissata in via definitiva dal Presidente della Commissione notarile.
 3
-Per la procedura giusta i capoversi 1 e 2 si applica per analogia la legge sulla giustizia amministrativa 3)
+Per la procedura giusta i capoversi 1 e 2 si applica per analogia la legge sulla giustizia amministrativa3).
 Art. 3
 Garanzia
 1
 A titolo di garanzia delle sue tasse e spese il notaio può chiedere degli anticipi.
-
 1)
 2)
 3)
@@ -174,7 +173,7 @@ c)
 Stipulazione o modifica di un contratto di indivisione: fr. 500.–, per un valore
 contrattuale superiore ai 200 000 franchi per il valore in più oltre i
 200 000 franchi supplemento di 1 ‰ fino ad un massimo di fr. 15 000.–
-d) * Costituzione o revoca di un mandato precauzionale: fr. 100.–. In caso di onere
+d) * Costituzione o revoca di un mandato precauzionale: fr. 200.–, in caso di onere
 particolare per consulenza e costituzione vi è un supplemento secondo il tempo impiegato.
 e) * Le lettere a e b fanno stato per analogia per l'unione domestica registrata.
 Art. 13
@@ -212,8 +211,10 @@ a) Base di calcolo
 1
 Le tariffe vanno calcolate in base alla somma del contratto, per quanto qui di seguito non siano fissate deroghe.
 2
-Se non sono fissate somme contrattuali, il valore ai fini della tassa da prelevare
-deve essere convenuto con le parti. Se non si giunge a un'intesa, le parti devono esi bire a proprie spese una stima ufficiale del valore commerciale attuale.
+Se non vengono fissati importi contrattuali, il valore determinante per il calcolo
+delle tasse deve essere fissato d'intesa con le parti. Se non si giunge a un'intesa, le
+parti devono esibire a proprie spese una valutazione ufficiale del valore commerciale
+attuale. *
 3
 Se un fondo viene ceduto al valore di reddito in base a un diritto fissato dalla legislazione federale, l'importo della tassa da riscuotere si basa su questo valore.
 4
@@ -279,12 +280,12 @@ Conversione di un'ipoteca massimale in un'ipoteca sul capitale e viceversa: 0,5 
 5.
 Rinnovamento separato di un diritto di pegno: 0,5 ‰, minimo: fr. 100.–,
 massimo: fr. 7 500.–
+6. * Conversione di una cartella ipotecaria documentale in una cartella ipotecaria registrale: 0,5‰, minimo: fr. 100.–, massimo: fr. 7500.–
 Aumento del tasso massimo d'interesse: fr. 50.–
 Permuta di pegno
 1.
 – in caso di permuta dell'intero pegno sulla somma del pegno: 0,5 ‰,
 minimo: fr. 100.–, massimo: fr. 7 500.–
-
 5
 
 210.370
@@ -326,37 +327,29 @@ Art. 17
 1
 
 a)
-b)
-c)
-
-d)
-
-e)
-f)
-g)
-
-6
 
 Atto pubblico sulla costituzione di una società anonima (anche società in accomandita per azioni): fr. 1 000.–, con un capitale azionario superiore a
 200 000 franchi per il valore in più supplemento di 1 ‰
+b)
 Confezione e attestazione di un contratto per conferimento in natura stessa
 tassa come all'articolo 15 e 16 lettera a della presente ordinanza
+c)
 Atti pubblici sulle deliberazioni dell'assemblea generale e del consiglio
 d'amministrazione sull'aumento del capitale sociale di società anonime di fr.
 500.–, per ogni aumento superiore a 200 000 franchi per il valore in più supplemento di 1 ‰
+d)
 Atti pubblici sulla riduzione del capitale sociale di società anonime: stessa tassa come per le deliberazioni ai sensi della lettera c. In caso di riduzione e contemporaneo rinnovato aumento del capitale azionario la tassa è calcolata una
 volta sola, eventualmente sull'importo maggiore.
+e)
 Atti di accertamento sulla procedura eseguita in merito alla notifica ai creditori in caso di riduzione del capitale: da fr. 500.– a fr. 2 000.–
+f)
 Atto pubblico su deliberazioni di una società anonima (revisione statutaria, liberazione posteriore d'azioni, scioglimento ecc.), se non si applicano le lettere
 a, e, d oppure h: da fr. 500.– a fr. 2 000.–
-Attestazione pubblica di un contratto di fusione: ai sensi della lettera b.
+g) * …
+h) * …
+6
 
 210.370
-h)
-
-Atto pubblico sul rilevamento di una società anonima da parte di un'altra società anonima o di una società in accomandita per azioni: tassa ai sensi della
-lettera a.
-
 Art. 18
 
 6. Diritto S. a g. l.
@@ -364,46 +357,71 @@ Art. 18
 1
 
 a)
-b)
-c)
-d)
-e)
-f)
-
-g)
 
 Atto pubblico sulla creazione di una società a garanzia limitata: fr. 500.–, con
 un capitale azionario superiore ai 100 000 franchi sul valore superiore ai
 100 000 franchi: 1 ‰
+b)
 Confezione e attestazione di un contratto per il conferimento in natura: stessa
 tassa come agli articoli 15 e 16 lettera a della presente ordinanza
+c)
 Atto pubblico sull'aumento o riduzione del capitale azionario di una società a
 garanzia limitata: tassa ai sensi della lettera a.
+d)
 Atti di accertamento sulla procedura eseguita in merito all'ingiunzione ai creditori in caso di riduzione del capitale: da fr. 500.– a fr. 1 000.–
+e)
 Atto pubblico su deliberazioni di una sociètà a garanzia limitata (revisione statutaria, scioglimento ecc.), se non si applicano le lettere a, c oppure g: da fr.
 500.– a fr. 1 000.–
-Atto pubblico sulla cessione di una quota o di parte di una quota di una società
-a garanzia limitata nonché sull'obbligo di cessione della quota societaria: da fr.
-500.– a fr. 1 000.–, dal valore nominale delle quote sociali a partire da
-100 000 franchi risp. dal corrispettivo, se quest'ultimo è maggiore: un ulteriore
-1‰
-Atto pubblico sulla trasformazione di una società anonima in una società a garanzia limitata: tassa ai sensi della lettera a.
+f) * …
+g) * …
+Art. 18a *
 
-Art. 19
-
-7. Ulteriore diritto obbligazionario
+7. Diritto in materia di fusione
 
 1
 
 a)
 b)
 c)
-
 d)
+e)
+
+f)
+
+Atto pubblico relativo a una decisione di fusione: da fr. 500.– a fr. 2000.–
+Atto pubblico relativo a una decisione di scissione: da fr. 500.– a fr. 2000.–
+Atto pubblico relativo a una decisione di conversione: da fr. 500.– a fr. 2000.–
+Costituzione e attestazione di un contratto di trasferimento di patrimonio: stessa tassa prevista dagli articoli 15 e 16 lettera a della presente ordinanza, minimo fr. 500.–
+Atto pubblico relativo a un contratto di fusione di fondazioni di famiglia e
+fondazioni ecclesiastiche: da fr. 500.– a fr. 1000.–, in caso di valore della fondazione superiore a 200 000 franchi in aggiunta l'1‰ del valore eccedente i
+200 000 franchi.
+Atto pubblico relativo all'accertamento concernente un trasferimento di un
+fondo: da fr. 200.– a fr. 2000.–
+
+Art. 19
+
+8. Ulteriore diritto obbligazionario *
+
+1
+
+a)
+b)
 
 Attestazione della sostituzione di una firma secondo l'articolo 15 dei Codice
 delle obbligazioni: da fr. 100.– a fr. 300.–
 Attestazione di una dichiarazione secondo l'articolo 90 del Codice delle obbligazioni: da fr. 100.– a fr. 300.–
+
+7
+
+210.370
+c)
+
+d)
+e)
+
+f)
+g)
+
 Attestazioni di fideiussioni, di procure per costituire una fideiussione,
 dell'aumento della somma garantita, di trasformazione di una fideiussione
 semplice in una solidale: fr. 100.–, per una somma garantita superiore a
@@ -414,24 +432,31 @@ ogni successiva attestazione, come minimo fr. 100.–, al massimo fr. 1 000.–
 Confezione di un contratto di vitalizio: fr. 500.–, per un valore superiore ai
 200 000 franchi per il valore in più oltre i 200 000 franchi un ulteriore 1 ‰, al
 massimo fr. 15 000.–
-
-7
-
-210.370
-e)
-
-f)
-g)
-
 Protesto della cambiale o dell'assegno bancario per la redazione dell'atto: fr.
 200.–, per un valore della cambiale o dell'assegno superiore ai 100 000 franchi
 un ulteriore 1 ‰, al massimo fr. 1 000.–, per la presentazione della cambiale o
 dell'assegno senza redazione del protesto: fr. 100.–. Se la cambiale deve essere
 presentata a più persone la tassa è pari al 50 per cento delle precedenti aliquote per ogni successiva persona abitante nella stessa località. Se la cambiale o
-l'assegno devono essere presentati fuori dalla località, possono essere calcolate un'indennità di viaggio di cinque franchi al chilometro oppure le spese per il
+l'assegno devono essere presentati fuori dalla località, possono essere calcolate
+un'indennità di viaggio di cinque franchi al chilometro oppure le spese per il
 tassì.
 Attestazione di una estrazione della lotteria: da fr. 100.– a fr. 1 000.–
 Attestazione di una dichiarazione giurata: da fr. 100.– a fr. 300.–
+
+Art. 19a *
+
+9. Atto pubblico esecutivo
+
+1
+
+a)
+b)
+c)
+
+Costituzione di un atto pubblico esecutivo: fr. 200.–
+Notifica di un atto pubblico esecutivo, inclusa la sua autenticazione, da parte
+del notaio che ha costituito l'atto pubblico esecutivo da notificare: fr. 100.–
+Notifica di un atto pubblico esecutivo da parte di un notaio che non ha costituito l'atto pubblico esecutivo da notificare: da fr. 100.– a fr. 200.–
 
 3. Disposizioni finali
 Art. 20
@@ -456,6 +481,17 @@ Decisione
 12.12.2006
 11.12.2012
 11.12.2012
+26.09.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
 
 Entrata in vigore
 01.01.2001
@@ -464,6 +500,17 @@ Entrata in vigore
 01.01.2007
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
@@ -472,6 +519,17 @@ Art. 1 cpv. 1
 Art. 2
 Art. 12 cpv. 1, d)
 Art. 12 cpv. 1, e)
+Art. 14 cpv. 2
+titolo dell'atto normativo
+Art. 12 cpv. 1, d)
+Art. 16 cpv. 1, i), 6.
+Art. 17 cpv. 1, g)
+Art. 17 cpv. 1, h)
+Art. 18 cpv. 1, f)
+Art. 18 cpv. 1, g)
+Art. 18a
+Art. 19
+Art. 19a
 
 Cambiamento
 prima versione
@@ -480,9 +538,30 @@ modifica
 revisione totale
 modifica
 introduzione
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
+modifica titolo
+introduzione
 
 Rimando AGS
--
+2017-035
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
 
 9
 
@@ -491,37 +570,91 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+titolo dell'atto normativo
 ingresso
 Art. 1 cpv. 1
 Art. 2
 Art. 12 cpv. 1, d)
+Art. 12 cpv. 1, d)
 Art. 12 cpv. 1, e)
+Art. 14 cpv. 2
+Art. 16 cpv. 1, i), 6.
+Art. 17 cpv. 1, g)
+Art. 17 cpv. 1, h)
+Art. 18 cpv. 1, f)
+Art. 18 cpv. 1, g)
+Art. 18a
+Art. 19
+Art. 19a
 
 10
 
 Decisione
 05.12.2000
+07.11.2017
 26.04.2005
 26.04.2005
 12.12.2006
 11.12.2012
+07.11.2017
 11.12.2012
+26.09.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
 
 Entrata in vigore
 01.01.2001
+01.01.2018
 01.05.2005
 01.05.2005
 01.01.2007
 01.01.2013
+01.01.2018
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica
 revisione totale
 modifica
+modifica
+introduzione
+modifica
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
+modifica titolo
 introduzione
 
 Rimando AGS
--
+2017-038
+2017-038
+2017-035
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
