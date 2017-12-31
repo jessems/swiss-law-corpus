@@ -4,37 +4,31 @@ sr: "412.101.220.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/867"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/867/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-867-20140101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/867/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-867-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.81
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Champ professionnel <br>«construction de voies de communication» avec <br>attestation fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale champ professionnel «construction de voies de communication» avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 1<sup>er</sup> novembre 2013 (Etat le 1<sup>er</sup> janvier 2014)
+du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> janvier 2018)
 
 | 51422 | Assistante-constructrice de voies ferrées AFP/ Assistant-constructeur de voies ferrées AFP Gleisbaupraktikerin EBA/Gleisbaupraktiker EBA Addetta alla costruzione di binari CFP/ Addetto alla costruzione di binari CFP |
 |---|---|
-
 | 51423 | Assistante-constructrice de fondations AFP/ Assistant-constructeur de fondations AFP Grundbaupraktikerin EBA/Grundbaupraktiker EBA Addetta sondatrice CFP/Addetto sondatore CFP |
-|---|---|
-
 | 51424 | Assistante-constructrice de sols industriels et de chapes AFP/ Assistant-constructeur de sols industriels et de chapes AFP Industrie- und Unterlagsbodenbaupraktikerin EBA/ Industrie- und Unterlagsbodenbaupraktiker EBA Addetta alla costruzione di sottofondi e pavimenti industriali CFP/<br>Addetto alla costruzione di sottofondi e pavimenti industriali CFP |
-|---|---|
-
 | 51425 | Poseuse de pierres AFP/Poseur de pierres AFP Steinsetzerin EBA/Steinsetzer EBA Posatrice di pietre CFP/Posatore di pietre CFP |
-|---|---|
-
 | 51426 | Assistante-constructrice de routes AFP/ Assistant-constructeur de routes AFP Strassenbaupraktikerin EBA/Strassenbaupraktiker EBA Addetta alla costruzione stradale CFP/ Addetto alla costruzione stradale CFP |
-|---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)<sup>[^3]</sup>,
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],
 
-arrête:
+vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -128,25 +122,17 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup>
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-
-- a. travaux qui dépassent objectivement les capacités physiques ou psychiques des jeunes;
-- b. travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- c. travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement;
-- d. travaux qui exposent les jeunes à des influences physiques dangereuses pour la santé, notamment les travaux exposant à des rayonnements ionisants, les travaux effectués en présence de chaleur, de froid ou d’humidité extrême, les travaux exposant à des secousses ou à des vibrations extrêmes ou à un bruit considérable;
-- e. les travaux exposant les jeunes à des agents chimiques dangereux pour la santé.
-
-<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation sous la forme d’objectifs évaluateurs en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
 
@@ -170,7 +156,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -192,7 +178,7 @@ Les jours et les contenus sont répartis sur 4 à 6 cours comme suit:
 |---|---|---|---|---|
 | A1 | Organisation du travail et application des mesures de sécurité au travail et de protection de la santé et de l’environnement Exécution des travaux généraux dans la construction de voies de communication | – Application des mesures de sécurité au travail et de protection de la santé– Préparation des postes de travail– Installation et rangement des postes de travail– Exécution des travaux dans une approche axée sur la qualité, le respect de l’environnement et la durabilité– Mesurage et piquetage des objets | 1<sup>re</sup> | 5 |
 | A2 | Organisation du travail et application des mesures de sécurité au travail et de protection de la santé et de l’environnement Exécution des travaux généraux dans la construction de voies de communication | – Utilisation et entretien des machines, des engins et des outils– Application des mesures de sécurité au travail et de protection de la santé– Mesurage et piquetage des objets | 1<sup>re</sup> | 5 |
-| Total des jours de cours |  | **10** |  |  |
+| Total des jours de cours |  | 10 |  |  |
 
 AA = année d’apprentissage
 
@@ -202,7 +188,7 @@ AA = année d’apprentissage
 |---|---|---|---|---|
 | ACVF1 | Exécution des travaux de construction de voies ferrées | – Montage des voies et des aiguillages | 1<sup>re</sup> | 5 |
 | ACVF2 | Exécution des travaux de construction de voies ferrées | – Entretien des voies et des aiguillages– Exécution des travaux d’aménagement | 2<sup>e</sup> | 5 |
-| Nombre total de jours de cours |  | **10** |  |  |
+| Nombre total de jours de cours |  | 10 |  |  |
 
 - c. Cours interentreprises spécifiques aux assistants-constructeurs de fondations AFP
 
@@ -210,7 +196,7 @@ AA = année d’apprentissage
 |---|---|---|---|---|
 | ACF1 | Exécution des travaux de fondation | – Captage et rabattage des nappes phréatiques– Mise en place des blindages et des étayages de fouilles et exécution des travaux de projection de béton | 1<sup>re</sup> | 5 |
 | ACF2 | Exécution des travaux de fondation | – Exécution des travaux d’ancrage, de raidissement et d’injection – Exécution des travaux de battage de pieux et de fonçage | 2<sup>e</sup> | 5 |
-| Nombre total de jours de cours |  | **10** |  |  |
+| Nombre total de jours de cours |  | 10 |  |  |
 
 - d. Cours interentreprises spécifiques aux assistants-constructeurs de sols industriels et de chapes AFP
 
@@ -220,7 +206,7 @@ AA = année d’apprentissage
 | ACSC2 | Exécution de travaux sur des chapes et des sols industriels | Revêtements cémenteux et de magnésium:– Vérification et préparation du fond– Réalisation de joints et de profils de finition et exécution de travaux annexes– Réalisation de chapes flottantes et des sols industriels | 1<sup>re</sup> | 5 |
 | ACSC3 | Exécution de travaux sur des chapes et des sols industriels | [tab]Revêtements en résine synthétique:– Vérification et préparation du fond– Réalisation de joints, de profils de finition et exécution de travaux annexes– Réalisation des chapes flottantes et des sols industriels | 2<sup>e</sup> | 10 |
 | ACSC4 | Exécution de travaux sur des chapes et des sols industriels | Revêtements en béton et en résine synthétique:– Vérification et préparation du fond– Réalisation de joints et de profils de finition et exécution de travaux annexes– Réalisation de chapes flottantes et des sols industriels | 2<sup>e</sup> | 5 |
-| Nombre total de jours de cours |  | **25** |  |  |
+| Nombre total de jours de cours |  | 25 |  |  |
 
 - e. Cours interentreprises spécifiques aux poseurs de pierres AFP
 
@@ -229,7 +215,7 @@ AA = année d’apprentissage
 | APP1 | Exécution de travaux de pose de pierres Exécution de travaux de construction de routes | – Piquetages– Pavages de surfaces– Entretien et assainissement– Bordures | 1<sup>re</sup> | 10 |
 | APP2 | Exécution de travaux de pose de pierres Exécution de travaux de construction de routes | – Piquetages– Pavages de surfaces– Bordures | 1<sup>re</sup> | 5 |
 | APP3 | Exécution de travaux de pose de pierres Exécution de travaux de construction de routes | – Piquetages– Pavages de surfaces– Dallages en pierre naturelle– Bordures | 2<sup>e</sup> | 5 |
-| Nombre total de jours de cours |  | **20** |  |  |
+| Nombre total de jours de cours |  | 20 |  |  |
 
 - f. Cours interentreprises spécifiques aux assistants-constructeurs de routes AFP
 
@@ -239,7 +225,7 @@ AA = année d’apprentissage
 | ACR2 | Exécution de travaux de construction de routes | – Bordures, pavés en béton autobloquants ou à emboîtement simple | 1<sup>re</sup> | 5 |
 | ACR3 | Exécution de travaux de construction de routes | – Réalisation de couches de fondation, travaux de nivellement– Pose de revêtements bitumeux | 2<sup>e</sup> | 5 |
 | ACR4 | Exécution de travaux de construction de routes | – Pose et assainissement de revêtements bitumeux | 2<sup>e</sup> | 5 |
-| Nombre total de jours de cours |  | **20** |  |  |
+| Nombre total de jours de cours |  | 20 |  |  |
 
 <sup>3</sup> Aucun cours interentreprises n’a lieu durant le dernier semestre de la formation professionnelle initiale.
 
@@ -361,7 +347,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Organisation du travail et application des mesures de sécurité au travail et de protection de la santé et de l’environnement Exécution de travaux généraux dans la construction de voies de communication | 30 min |  | 30 % |
 | 2 | Exécution de travaux spécifiques à la profession | 30 min | 30 min | 70 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006[^5] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -487,7 +473,7 @@ La commission est chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation du droit en vigueur
 
-<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2007 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» est abrogée**[^6]**.
+<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2007 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» est abrogée[^9].
 
 <sup>2</sup> L’approbation du plan de formation pour le champ professionnel «construction de voies de communication» du 18 décembre 2007 est révoquée.
 
@@ -503,9 +489,12 @@ La commission est chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2016.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: RS 412.101.220.81
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 56 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 56 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: RS 412.101.220.81
