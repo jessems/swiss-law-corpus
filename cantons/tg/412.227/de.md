@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.227"
 title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/93287/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/93290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18558"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ format: "pdf"
 
 Reglement des Departementes für Erziehung und Kultur
 über die Ausbildung zur diplomierten Pflegefachperson HF
-vom 30. August 2010 (Stand 1. August 2012)
+vom 30. August 2010 (Stand 1. Januar 2018)
 
 1. Allgemeines
 § 1*
 Geltungsbereich
 1 Dieses Reglement regelt in Ergänzung zu den bundesrechtlichen Vorschriften die
-Ausbildung zur Pflegefachperson HF am Bildungszentrum für Gesundheit und Soziales (BfGS).
+Ausbildung zur Pflegefachperson HF am Bildungszentrum für Gesundheit und
+Soziales (BfGS).
 § 2
 Umfang und Dauer der Ausbildung
 1 Die Ausbildung umfasst 5 400 Lernstunden während sechs Semestern.
@@ -29,8 +30,10 @@ werden. *
 3 Vorleistungen können individuell angerechnet werden.
 4 Die Ausbildung kann in Teilzeit absolviert werden.
 § 3*
-Beginn
-1 Die Ausbildung beginnt jeweils im September.
+Organisation *
+1 Die Ausbildung beginnt jeweils im September und verläuft in Blockkursen während drei beziehungsweise sechs Monaten. *
+2 Der Betrieb läuft ganzjährig, mit Ausnahme der unterrichtsfreien Kalenderwochen
+1, 11, 37 und 52. *
 § 4*
 Ausbildungsvereinbarung
 1 Das Bildungszentrum für Gesundheit und Soziales schliesst mit den Praktikumsbetrieben eine Ausbildungsvereinbarung ab. Diese regelt die gegenseitigen Verpflichtungen.
@@ -231,6 +234,9 @@ Erlass
 §1
 § 2 Abs. 2
 §3
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
 §4
 § 7 Abs. 1, 1.
 § 11 Abs. 2
@@ -244,6 +250,9 @@ Beschluss
 04.07.2012
 04.07.2012
 04.07.2012
+08.12.2017
+08.12.2017
+08.12.2017
 04.07.2012
 04.07.2012
 04.07.2012
@@ -255,6 +264,9 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2018
+01.01.2018
+01.01.2018
 01.08.2012
 01.08.2012
 01.08.2012
@@ -266,6 +278,9 @@ Erstfassung
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -277,6 +292,9 @@ ABl. 36/2010
 28/2012
 28/2012
 28/2012
+50/2017
+50/2017
+50/2017
 28/2012
 28/2012
 28/2012
