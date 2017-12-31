@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2017-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/1995/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Rechtspflege
 
 (RPflG)
 
-vom 11.02.2009 (Stand 01.06.2017)
+vom 11.02.2009 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -174,7 +174,7 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>1</sup> Das Zwangsmassnahmengericht ist ein zentrales erstinstanzliches Gericht, welches aus mehreren Richtern besteht und seinen Sitz in Sitten hat. Es entscheidet als Einzelrichter. Der Zwangsmassnahmenrichter kann jederzeit angerufen werden. Er kann Verhandlungen an ihm geeignet erscheinenden Orten durchführen.
 
-<sup>2</sup> Das Straf- und Massnahmenvollzugsgericht ist ein zentrales erstinstanzliches Gericht, welches aus mehreren Richtern besteht und seinen Sitz in Sitten hat. Es entscheidet als Einzelrichter.
+<sup>2</sup> Das Straf- und Massnahmenvollzugsgericht ist ein zentrales erstinstanzliches Gericht, das aus mehreren Richtern besteht und seinen Sitz in Sitten hat. Bestimmt es das Gesetz nicht anders, so entscheidet es als Einzelrichter. \*
 
 <sup>3</sup> Der Zwangsmassnahmenrichter und der Straf- und Massnahmenvollzugsrichter können einem anderen Gericht zugeteilt oder für die Behandlung von bestimmten anderen Fällen eingesetzt werden (Art. 15 Abs. 2).
 
@@ -549,6 +549,7 @@ CSW BO/Abl. 13/2009, 26/2010
 | 13.09.2012 | 01.01.2013 | Art. 6 Abs. 2 | geändert | BO/Abl. 39/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 6a | eingefügt | BO/Abl. 39/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 9 | aufgehoben | BO/Abl. 39/2012 |
+| 12.05.2016 | 01.01.2018 | Art. 12 Abs. 2 | geändert | BO/Abl. 24/2016, 40/2017 |
 | 16.02.2017 | 01.06.2017 | Art. 23 Abs. 4 | geändert | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Art. 23 Abs. 5 | aufgehoben | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Art. 26 Abs. 2, a) | geändert | BO/Abl. 9/2017, 22/2017 |
@@ -573,6 +574,7 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 6 Abs. 2 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012 |
 | Art. 6a | 13.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012 |
 | Art. 9 | 13.09.2012 | 01.01.2013 | aufgehoben | BO/Abl. 39/2012 |
+| Art. 12 Abs. 2 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
 | Art. 13 Abs. 4 | 12.11.2009 | 01.01.2011 | geändert | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 Abs. 5 | 12.11.2009 | 01.01.2011 | eingefügt | BO/Abl. 49/2009, 26/2010 |
 | Art. 23 Abs. 4 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |

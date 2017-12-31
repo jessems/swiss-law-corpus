@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2017-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/1995/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation de la Justice
 
 (LOJ)
 
-du 11.02.2009 (état 01.06.2017)
+du 11.02.2009 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -174,7 +174,7 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>1</sup> Le tribunal des mesures de contrainte est un tribunal centralisé de première instance, composé de plusieurs juges, et dont le siège est à Sion. Il statue dans la composition du juge unique. Le juge des mesures de contrainte peut être saisi en permanence; il peut tenir séance en tout lieu qui lui paraît opportun.
 
-<sup>2</sup> Le tribunal de l'application des peines et mesures est un tribunal centralisé de première instance, composé de plusieurs juges, et dont le siège est à Sion. Il statue dans la composition du juge unique.
+<sup>2</sup> Le tribunal de l'application des peines et mesures est un tribunal centralisé de première instance, composé de plusieurs juges, et dont le siège est à Sion. Il statue dans la composition du juge unique, sauf disposition contraire de la loi. \*
 
 <sup>3</sup> Le juge des mesures de contrainte et le juge de l'application des peines et mesures peuvent être affectés à un autre tribunal ou au traitement d'autres affaires déterminées (art. 15 al. 2).
 
@@ -549,6 +549,7 @@ RCV BO/Abl. 13/2009, 26/2010
 | 13.09.2012 | 01.01.2013 | Art. 6 al. 2 | modifié | BO/Abl. 39/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 6a | introduit | BO/Abl. 39/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 9 | abrogé | BO/Abl. 39/2012 |
+| 12.05.2016 | 01.01.2018 | Art. 12 al. 2 | modifié | BO/Abl. 24/2016, 40/2017 |
 | 16.02.2017 | 01.06.2017 | Art. 23 al. 4 | modifié | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Art. 23 al. 5 | abrogé | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Art. 26 al. 2, a) | modifié | BO/Abl. 9/2017, 22/2017 |
@@ -573,6 +574,7 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 6 al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012 |
 | Art. 6a | 13.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012 |
 | Art. 9 | 13.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012 |
+| Art. 12 al. 2 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
 | Art. 13 al. 4 | 12.11.2009 | 01.01.2011 | modifié | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 al. 5 | 12.11.2009 | 01.01.2011 | introduit | BO/Abl. 49/2009, 26/2010 |
 | Art. 23 al. 4 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
