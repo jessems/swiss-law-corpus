@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50857/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50858/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 gennaio 2016)
+del 24 ottobre 2006 (stato 1 gennaio 2018)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -215,21 +215,26 @@ Tabella modifiche - Secondo decisione
 Decisione
 24.10.2006
 30.06.2015
+26.09.2017
 
 Entrata in vigore
 01.01.2007
 01.01.2016
+01.01.2018
 
 Elemento
 atto normativo
+Allegato 1
 Allegato 1
 
 Cambiamento
 prima versione
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2015-021
+2017-035
 
 5
 
@@ -239,29 +244,34 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Allegato 1
+Allegato 1
 
 6
 
 Decisione
 24.10.2006
 30.06.2015
+26.09.2017
 
 Entrata in vigore
 01.01.2007
 01.01.2016
+01.01.2018
 
 Cambiamento
 prima versione
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2015-021
+2017-035
 
 170.310-A1
 
 Appendice 1: Settori di competenza e articolazione dei
 Dipartimenti (art. 10 e 11)
-(Stato 1 gennaio 2016)
+(Stato 1 gennaio 2018)
 
 1. Settori di competenza dei Dipartimenti e della Cancelleria
 dello Stato
@@ -447,6 +457,7 @@ b)
 c)
 d)
 e)
+
 4
 
 Natura e paesaggio
@@ -476,7 +487,7 @@ f) Imposte
 – imposte comunali
 – gratuito patrocinio (presa di posizione prima della concessione, nonché obbligo di rimborso in procedure amministrative, civili e penali)
 g) Informatica
-h) Stime
+h) Valutazioni
 
 1.4.2. Comuni
 a) vigilanza sui comuni
@@ -642,7 +653,7 @@ DIPARTIMENTO DELLE FINANZE E DEI COMUNI
 
 Il Dipartimento delle finanze e dei comuni si articola come segue:
 a) Segretariato del Dipartimento
-b) Ufficio delle stime
+b) Ufficio per le valutazioni ufficiali
 c) Amministrazione delle finanze
 d) Ufficio del personale
 e) Amministrazione delle imposte
