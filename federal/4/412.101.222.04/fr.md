@@ -4,25 +4,25 @@ sr: "412.101.222.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/93"
 title: "Ordonnance du SEFRI du 4 février 2014 sur la formation professionnelle initiale de laborantine en physique/laborantin en physique avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/93/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-93-20150101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/93/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-93-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.222.04
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Laborantine en physique/Laborantin en physique <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de laborantine en physique/laborantin en physique avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 4 février 2014 (Etat le 1<sup>er</sup> janvier 2015)
+du 4 février 2014 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 65328 | Laborantine en physique CFC/Laborantin en physique CFC Physiklaborantin EFZ/Physiklaborant EFZ Laboratorista in fisica AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, domaines spécifiques et durée
 
@@ -45,20 +45,20 @@ Les laborantins en physique de niveau CFC maîtrisent notamment les activités s
 
 Les laborantins en physique de niveau CFC peuvent choisir entre les domaines spécifiques suivants:
 
-- a. Optique;
-- b. Thermométrie;
-- c. Microscopie;
-- d. Electronique;
-- e. Technique des capteurs;
-- f. Analyse technique de l’image;
-- g. Analyse matérialographique;
-- h. Instrumentation analytique;
-- i. Procédés d’essais pour matériaux;
-- j. Microtechnologie et nanotechnologie;
-- k. Technique du vide;
-- l. Technique de commande et de régulation;
-- m. Construction;
-- n. Tribologie.
+- a. optique;
+- b. thermométrie;
+- c. microscopie;
+- d. electronique;
+- e. technique des capteurs;
+- f. analyse technique de l’image;
+- g. analyse matérialographique;
+- h. instrumentation analytique;
+- i. procédés d’essais pour matériaux;
+- j. microtechnologie et nanotechnologie;
+- k. technique du vide;
+- l. technique de commande et de régulation;
+- m. construction;
+- n. tribologie.
 
 <sup>3</sup> Parmi les domaines spécifiques mentionnés, l’entreprise formatrice détermine, pour la pratique en entreprise, au moins trois domaines pour les deux dernières années de la formation en entreprise.
 
@@ -118,17 +118,19 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 3. écrire l’anglais technique;
   - 4. appliquer les bases de la langue anglaise.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent en règle générale ni identifier ni prévenir.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -175,7 +177,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -238,7 +240,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 16 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 16 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -247,7 +249,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 - a. examen partiel sous la forme d’un travail pratique prescrit (TPP) d’une durée de 8 heures. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation. L’examen partiel porte sur les travaux professionnels de base. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 36 à 120 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides.
 - c. connaissances professionnelles d’une durée de 5 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -309,7 +311,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 19, al. 1, la note d’expérience.
 
-# Section 10 Commission pour le développement professionnel et la qualité <br>de la formation de laborantin en physique CFC
+# Section 10 Commission pour le développement professionnel et la qualité de la formation de laborantin en physique CFC
 
 ###### Art. 21
 
@@ -338,8 +340,8 @@ Elle est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 18 février 2003 concernant l’apprentissage et l’examen de fin d’apprentissage de laborantin en physique[^6];
-- b. le programme d’enseignement professionnel du 18 février 2003 pour les laborantins en physique[^7].
+- a. le règlement du 18 février 2003 concernant l’apprentissage et l’examen de fin d’apprentissage de laborantin en physique[^9];
+- b. le programme d’enseignement professionnel du 18 février 2003 pour les laborantins en physique[^10].
 
 ###### Art. 23 Dispositions transitoires
 
@@ -355,10 +357,13 @@ Sont abrogés:
 
 <sup>3</sup> Les dispositions relatives à l’examen partiel entrent en vigueur le 1<sup>er</sup> janvier 2017.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: FF 2003 3883
-[^7]: FF 2003 3883
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 151 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 151 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: FF 2003 3883
+[^10]: FF 2003 3883
