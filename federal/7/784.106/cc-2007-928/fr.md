@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
 title: "Ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications (OREDT)"
 short: "OREDT"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20171201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ dans le domaine des télécommunications
 784.106
 
 (OREDT)
-du 7 décembre 2007 (Etat le 1er décembre 2017)
+du 7 décembre 2007 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 39, al. 5, 41, al. 1, 56, al. 4, et 62, al. 1, de la loi du 30 avril 1997 sur les
-télécommunications (LTC)1,
+vu les art. 39, al. 5, 41, al. 1, 56, al. 4, et 62, al. 1, de la loi du 30 avril 1997
+sur les télécommunications (LTC)1,
 arrête:
 
 Section 1
@@ -158,23 +158,20 @@ Exceptions au remboursement
 
 Les émoluments annuels ou pluriannuels perçus à l’avance ne sont pas remboursés
 en cas de:5
-a.
-
-révocation de ressources d’adressage au sens des art. 11, al. 1, let. b à d, et
-24g de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans
-le domaine des télécommunications6;
-
+a.6 révocation de ressources d’adressage au sens de l’art. 11, al. 1, let. b à dbis,
+de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le
+domaine des télécommunications7;
 b.
 
 renonciation à un numéro attribué individuellement;
 
-c.7
+c.8
 
 renonciation à un indicatif d’appel attribué pour la transmission de données
 par paquets (packet radio) sur les fréquences des radiocommunications à
 usage général;
 
-d.8 révocation de l’attribution d’un nom de domaine subordonné à un domaine
+d.9 révocation de l’attribution d’un nom de domaine subordonné à un domaine
 dont la gestion relève de la Confédération.
 Art. 7
 
@@ -201,6 +198,7 @@ a.
 6
 7
 8
+9
 
 le trajet point-à-point entre un émetteur et un récepteur, indépendamment de
 l’emploi éventuel de répéteurs passifs;
@@ -216,6 +214,8 @@ occupent en alternance le même canal.
 
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6583).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6333).
 RS 784.104
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6583).
@@ -266,13 +266,13 @@ de 45 à moins de 70 GHz
 0,125
 0,12
 0,006
-
-.9
+.10
 
 5 Le coefficient de largeur de bande se calcule en divisant la largeur de bande attri-
 
 buée par 25 kHz. Pour les installations à plusieurs canaux, la largeur de bande
 déterminante se calcule en additionnant les canaux.
+
 6 Le coefficient de catégorie de bande de fréquences se détermine comme suit:
 Mécanisme d’assignation des fréquences
 
@@ -293,9 +293,10 @@ Raccordement sans fil à large bande
 raccordement sans fil à large bande se calcule en multipliant le prix de base pour les
 fréquences par les coefficients de gamme de fréquences, de largeur de bande et de
 territoire.
+
 2 Le prix de base annuel pour les fréquences s’élève à 0,018 franc.
 
-9
+10
 
 4
 
@@ -461,13 +462,6 @@ radiocommunications mobiles par satellite se calcule en multipliant le prix de b
 pour les fréquences par les coefficients de gamme de fréquences, de largeur de
 bande et de classe de fréquences.
 2 Le prix de base annuel pour les fréquences s’élève à 15 francs.
-
-6
-
-Redevances et émoluments dans le domaine des télécommunications. O
-
-784.106
-
 3 Le coefficient de gamme de fréquences se détermine comme suit:
 Gamme de fréquences
 
@@ -476,18 +470,31 @@ Coefficient
 moins de 1 GHz
 de 1 à moins de 3 GHz
 de 3 à moins de 15 GHz
-de 15 à moins de 40 GHz
-40 GHz et plus
 
 1,2
 1,7
 1,1
+
+6
+
+Redevances et émoluments dans le domaine des télécommunications. O
+
+Gamme de fréquences
+
+Coefficient
+
+de 15 à moins de 40 GHz
+40 GHz et plus
+
 1,4
 1,0
+
+784.106
 
 4 Le coefficient de largeur de bande se calcule en divisant la largeur de bande attri-
 
 buée par 25 kHz.
+
 5 Le coefficient de classe de fréquences se détermine comme suit:
 
 a.
@@ -508,9 +515,22 @@ Radiocommunications mobiles terrestres
 1 La redevance de concession de radiocommunication pour une concession pour les
 
 radiocommunications mobiles terrestres de la classe de fréquences A se calcule en
-multipliant le prix de base pour les fréquences par les coefficients de largeur de
-bande et de territoire.
+multipliant le prix de base pour les fréquences par les coefficients de gamme de
+fréquences, de largeur de bande et de territoire.11
 2 Le prix de base annuel pour les fréquences s’élève à 156 francs.
+2bis Le coefficient de gamme de fréquences se détermine comme suit:
+Gamme de fréquences
+
+Coefficient
+
+moins de 3 GHz
+3 GHz et plus
+
+1,0
+0,1
+
+12
+
 3 Le coefficient de largeur de bande se calcule en divisant la largeur de bande par
 
 12,5 kHz et en arrondissant le résultat au nombre entier supérieur. Pour les installations à plusieurs canaux, la largeur de bande déterminante se calcule en additionnant
@@ -530,6 +550,24 @@ avec 1 à 10 appareils
 1,0
 
 Utilisation des fréquences à l’échelle régionale:
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6333).
+Introduit par le ch. I de l’O du 8 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6333).
+
+7
+
+784.106
+
+Télécommunications
+
+Etendue du territoire couvert
+
+Coefficient
+
 avec plus de 30 appareils
 avec 11 à 30 appareils
 avec 1 à 10 appareils
@@ -538,16 +576,14 @@ avec 1 à 10 appareils
 0,7
 0,2
 
-7
-
-784.106
-
-Télécommunications
-
 5 La redevance de concession de radiocommunication pour une concession pour
 
 les radiocommunications mobiles terrestres de la classe de fréquences B s’élève à
 48 francs par année.
+6 La redevance de concession de radiocommunication pour les caméras sans fil
+
+utilisées comme installations auxiliaires à la radiodiffusion pour l’information par
+voie électronique est régie par l’art. 8, al. 2 à 6.13
 Art. 13
 
 Transmission numérique de données à sens unique dans le domaine
@@ -555,7 +591,7 @@ VHF/UHF
 
 1 La redevance de concession de radiocommunication pour la transmission numé-
 
-rique de données à sens unique dans le domaine VHF/UHF10 se calcule en multipliant le prix de base pour les fréquences par les coefficients de largeur de bande et
+rique de données à sens unique dans le domaine VHF/UHF14 se calcule en multipliant le prix de base pour les fréquences par les coefficients de largeur de bande et
 de territoire.
 2 Le prix de base annuel pour les fréquences s’élève à 5200 francs.
 3 Le coefficient de largeur de bande correspond à la part de la largeur de bande
@@ -565,7 +601,7 @@ diffusion de programmes de radio ou de télévision, divisée par 1 MHz.
 
 4 Le coefficient de territoire correspond au nombre de canaux attribués pour desser-
 
-vir une région prédéfinie11.
+vir une région prédéfinie15.
 Art. 14
 
 Radiocommunications sur ondes courtes et sur ondes longues
@@ -575,8 +611,6 @@ radiocommunications sur ondes courtes ou pour les radiocommunications sur ondes
 longues se détermine comme suit, en fonction de la largeur de bande totale attribuée:
 Largeur de bande totale
 
-Redevance
-
 jusqu’à 1 kHz
 plus de 1 et jusqu’à 2 kHz
 plus de 2 et jusqu’à 4 kHz
@@ -584,6 +618,33 @@ plus de 4 et jusqu’à 8 kHz
 plus de 8 et jusqu’à 16 kHz
 plus de 16 et jusqu’à 32 kHz
 plus de 32 et jusqu’à 64 kHz
+13
+14
+15
+
+8
+
+Redevance
+
+150 francs
+180 francs
+210 francs
+255 francs
+300 francs
+360 francs
+420 francs
+
+Introduit par le ch. I de l’O du 8 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6333).
+Cf. Lignes directrices VHF/UHF du Conseil fédéral du 2 mai 2007 (FF 2007 3241).
+Cf. art. 2, let. c, des Lignes directrices VHF/UHF du Conseil fédéral.
+
+Redevances et émoluments dans le domaine des télécommunications. O
+
+Largeur de bande totale
+
+Redevance
+
 plus de 64 et jusqu’à 125 kHz
 plus de 125 et jusqu’à 250 kHz
 plus de 250 et jusqu’à 500 kHz
@@ -593,13 +654,6 @@ plus de 2 et jusqu’à 4 MHz
 plus de 4 et jusqu’à 8 MHz
 plus de 8 MHz
 
-150 francs
-180 francs
-210 francs
-255 francs
-300 francs
-360 francs
-420 francs
 495 francs
 600 francs
 705 francs
@@ -609,16 +663,6 @@ plus de 8 MHz
 1425 francs
 1680 francs
 
-10
-11
-
-8
-
-Cf. Lignes directrices VHF/UHF du Conseil fédéral du 2 mai 2007 (FF 2007 3241).
-Cf. art. 2, let. c, des Lignes directrices VHF/UHF du Conseil fédéral.
-
-Redevances et émoluments dans le domaine des télécommunications. O
-
 Art. 15
 
 784.106
@@ -627,7 +671,7 @@ Autres concessions de radiocommunication
 
 La redevance de concession de radiocommunication s’élève pour chaque concession
 annuellement à:
-a.12 48 francs pour les radars terrestres, les radiocommunications aériennes,
+a.16 48 francs pour les radars terrestres, les radiocommunications aériennes,
 maritimes ou rhénanes, les installations de radiocommunication maritimes
 portables avec appel sélectif numérique (digital selective calling, DSC), les
 essais de radiocommunication et les présentations d’installations de radiocommunication;
@@ -635,7 +679,7 @@ b.
 
 24 francs pour les radiocommunications d’amateurs;
 
-c.13 …
+c.17 …
 Art. 16
 
 Exonération
@@ -648,17 +692,37 @@ LTC; sont par ailleurs exemptées les organisations et les personnes mentionnée
 l’art. 39, al. 5, LTC.
 2 Sont réputées entreprises de transport public au sens de l’art. 39, al. 5, let. b, LTC:
 
+16
+17
+18
+
+19
+
 a.
 
 les entreprises de transport régies par la loi fédérale du 18 juin 1993 sur le
-transport des voyageurs14 et qui disposent d’une concession fédérale ou
+transport des voyageurs18 et qui disposent d’une concession fédérale ou
 d’une autorisation cantonale pour transporter des voyageurs;
 
 b.
 
 les entreprises de transport aérien qui disposent de l’autorisation
 d’exploitation requise à l’art. 27 de la loi fédérale du 21 décembre 1948 sur
-l’aviation15.
+l’aviation19.
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6583).
+Abrogé par le ch. I de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6583).
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
+annexe ch. 2. RO 2009 5631 art. 64]. Voir actuellement la L du 20 mars 2009 sur le
+transport de voyageurs (RS 745.1).
+RS 748.0
+
+9
+
+784.106
+
+Télécommunications
 
 Section 4
 
@@ -668,38 +732,15 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications16 est abrogée.
-
-12
-13
-14
-
-15
-16
-
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6583).
-Abrogé par le ch. I de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6583).
-[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
-annexe ch. 2. RO 2009 5631 art. 64]. Voir actuellement la L du 20 mars 2009 sur le
-transport de voyageurs (RS 745.1).
-RS 748.0
-[RO 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777, 2005 3387,
-2007 1047]
-
-9
-
-784.106
-Art. 17a17
-
-Télécommunications
+L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications20 est abrogée.
+Art. 17a21
 
 Disposition transitoire concernant la modification
 du 25 octobre 2017
 
 1 Jusqu’à l’abandon de la diffusion analogique des programmes de radio, la rede-
 
-vance de concession de radiocommunication correspond à la redevance de concession selon l’art. 22 de la loi fédérale du 24 mars 2006 sur la radio et la télévision18
+vance de concession de radiocommunication correspond à la redevance de concession selon l’art. 22 de la loi fédérale du 24 mars 2006 sur la radio et la télévision22
 qui a été perçue pour la dernière fois auprès du diffuseur concerné, mais au minimum à 10 000 francs.
 2 En cas de diminution importante de la zone de desserte, une réduction de la rede-
 
@@ -715,11 +756,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-17
-18
+20
+21
+22
 
 10
 
+[RO 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777, 2005 3387,
+2007 1047]
 Introduit par le ch. 2 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le 1er déc. 2017
 (RO 2017 5931).
 RS 784.40
