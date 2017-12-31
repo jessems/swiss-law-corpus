@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/127606/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ kreise11
 a. den Sitz und die Bezeichnung des Zivilstandskreises,
 b. wem die Rechte und Pflichten zukommen, die nach Gesetz der
 Gemeinde oder einem Gemeindeorgan zukommen.
-3 Zuständig für den Vertragsabschluss sind die Gemeinderäte. Die
-Vereinbarungen bedürfen der Genehmigung durch das Gemeindeamt.11
+3 Zuständig für den Vertragsabschluss sind die Gemeindevorstände20. Die Vereinbarungen bedürfen der Genehmigung durch das
+Gemeindeamt.11
 § 1 a.10 Der Kanton führt ein Sonderzivilstandsamt. Es wird vom Sonderzivilstandsamt
 Gemeindeamt geführt. Es hat Sitz in Zürich.
 
@@ -43,8 +43,7 @@ a. dem Anlass würdig,
 b. für alle Paare zu den gleichen Bedingungen benutzbar,
 c. dem Publikum kostenfrei zugänglich,
 d. für Personen mit Behinderung geeignet.
-
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 1
 
@@ -56,9 +55,8 @@ Kantonale Zivilstandsverordnung (ZVO)
 
 Öffnungszeiten
 
-§ 3.11 1 Das Zivilstandsamt legt im Einvernehmen mit dem Gemeinderat die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest,
-während denen Ehepaare getraut und eingetragene Partnerschaften
-beurkundet werden. Das Zivilstandsamt macht die Zeiten bekannt.
+§ 3.11 1 Das Zivilstandsamt legt im Einvernehmen mit dem Gemeindevorstand20 die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Ehepaare getraut und eingetragene Partnerschaften beurkundet werden. Das Zivilstandsamt macht die Zeiten
+bekannt.
 2 An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen
 oder Beurkundungen von eingetragenen Partnerschaften vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der
 eidgenössischen Zivilstandsverordnung 28. April 2004 (ZStV)4 und
@@ -98,7 +96,8 @@ kann die Frist auf sechs Monate verlängern.
 
 Stellvertretung
 
-§ 7. 1 Mit Zustimmung des Gemeinderates eines andern Zivilstandskreises kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter dieses Amtes als Stellvertretung ernannt werden.
+§ 7. 1 Mit Zustimmung des Gemeindevorstands20 eines andern
+Zivilstandskreises kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter dieses Amtes als Stellvertretung ernannt werden.
 
 2
 
@@ -107,7 +106,8 @@ Kantonale Zivilstandsverordnung (ZVO)
 231.1
 
 2 Sind die Zivilstandsbeamtinnen und Zivilstandsbeamten eines
-Zivilstandsamtes wie auch deren Stellvertretung aus zwingenden Gründen während längerer Zeit verhindert, so bezeichnet das Gemeindeamt11 nach Anhörung des Gemeinderates eine ausserordentliche Stellvertretung.
+Zivilstandsamtes wie auch deren Stellvertretung aus zwingenden Gründen während längerer Zeit verhindert, so bezeichnet das Gemeindeamt11 nach Anhörung des Gemeindevorstands20 eine ausserordentliche
+Stellvertretung.
 
 § 8. Wechsel in der Person einer Zivilstandsbeamtin oder eines Meldung
 Zivilstandsbeamten, der Stellvertretung oder einer Sachbearbeiterin
@@ -121,8 +121,7 @@ Weiterbildung
 für obligatorisch erklären.
 
 D. Aufsichtsbehörden
-§ 11. 1 Der Gemeinderat ist Aufsichts- und Beschwerdeinstanz, Gemeinderat
-soweit die Organisation des Zivilstandsamtes in Frage steht.
+§ 11. 1 Der Gemeindevorstand20 ist Aufsichts- und Beschwerde- Gemeindeinstanz, soweit die Organisation des Zivilstandsamtes in Frage steht. vorstand20
 2 . . .12
 § 12.11 1 Kantonale Aufsichtsbehörde ist das Gemeindeamt.
 Kantonale Auf2 Dem Gemeindeamt kommen die im Bundesrecht der kantonalen sichtsbehörden
@@ -141,7 +140,7 @@ der Justiz und des Innern (Direktion) kantonale Aufsichtsbehörde.
 Innern
 2 Die Direktion ist Beschwerdeinstanz gemäss Art. 90 Abs. 1 ZStV.
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 3
 
@@ -216,15 +215,15 @@ der neuen und der bisherigen Leitung.
 2 Es wird ein Protokoll erstellt, das insbesondere über die Vollständigkeit der Register, die Lückenlosigkeit der Belege, den Stand der
 Registerführung und die übergebenen Dienstmaterialien informiert.
 3 Das Protokoll wird von den Anwesenden unterzeichnet und dem
-zuständigen Gemeinderat zugestellt. Die Anwesenden erhalten eine
-Kopie.
+zuständigen Gemeindevorstand20 zugestellt. Die Anwesenden erhalten
+eine Kopie.
 § 17.11 1 Wer ein ausgesetztes Kind unbekannter oder unsicherer Findelkinder
 Herkunft findet, macht der Polizei des Fundortes sofort Anzeige.
-2 Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeinderat des Fundortes und Letzterer die Kindes- und Erwachsenenschutzbehörde14.
-3 Der Gemeinderat gibt dem Kind Familien- und Vorname, bestimmt
-dessen Geburtstermin und erteilt ihm das Gemeindebürgerrecht.
-4 Der Beschluss des Gemeinderates ist dem Zivilstandsamt des
-Fundortes mitzuteilen.
+2 Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeindevorstand20 des Fundortes und Letzterer die Kindes- und Erwachsenenschutzbehörde14.
+3 Der Gemeindevorstand20 gibt dem Kind Familien- und Vorname,
+bestimmt dessen Geburtstermin und erteilt ihm das Gemeindebürgerrecht.
+4 Der Beschluss des Gemeindevorstands20 ist dem Zivilstandsamt
+des Fundortes mitzuteilen.
 §§ 18–20.18
 
 G. Rechtsschutz10
@@ -236,8 +235,7 @@ H. Schlussbestimmungen11
 § 21.11 Die Direktion lässt die Angaben des Anhangs zu dieser Anpassung des
 Verordnung nachführen, wenn die zu einem Zivilstandskreis zusam- Anhangs
 mengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
-
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 5
 
@@ -318,7 +316,12 @@ seit 1. Januar 2016.
 Kraft seit 1. Januar 2016.
 19 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
 Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-1. 1. 16 - 91
+20 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
+21 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+22 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
+Horgen auf 1. Januar 2018 aus der Liste entfernt.
+1. 1. 18 - 99
 
 7
 
@@ -419,7 +422,7 @@ Beteiligte Gemeinden:
 
 Horgen
 
-Hirzel, Horgen und Oberrieden
+Horgen und Oberrieden
 
 Illnau-Effretikon
 
@@ -498,15 +501,16 @@ Wetzikon
 Gossau, Grüningen, Hinwil, Seegräben
 und Wetzikon
 
-Winterthur15
+Winterthur15, 21
 
 Winterthur
 
 Altikon, Brütten, Dägerlen, Dättlikon,
 Dinhard, Elgg, Ellikon an der Thur, Elsau,
-Hagenbuch, Hettlingen, Hofstetten,
-Neftenbach, Pfungen, Rickenbach,
-Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell
+Hagenbuch, Hettlingen, Neftenbach,
+Pfungen, Rickenbach, Schlatt, Seuzach,
+Turbenthal, Wiesendangen, Winterthur
+und Zell
 
 Zollikon
 
@@ -521,9 +525,12 @@ Zürich
 Zürich
 
 Horgen
+
+22
+
 Illnau-Effretikon
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 19
 
