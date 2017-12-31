@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "631.21"
-title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2016 und 2017"
+title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2018 und 2019"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/124249/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/124252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22321"
 format: "pdf"
 ---
@@ -12,14 +12,16 @@ format: "pdf"
 631.21
 Beschluss des Kantonsrates
 über die Festsetzung des Steuerfusses
-für die Jahre 2016 und 2017
-(vom 14. Dezember 2015)1
+für die Jahre 2018 und 2019
+(vom 19. Dezember 2017)1
 Der Kantonsrat,
-nach Einsichtnahme in die Anträge des Regierungsrates vom 15. September 20152 und der Finanzkommission vom 19. November 20153,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 30. August
+20172 und der Finanzkommission vom 23. November 20173,
 beschliesst:
-Der Steuerfuss für die Jahre 2016 und 2017 wird auf 100% der einfachen Staatssteuer festgesetzt.
+Der Steuerfuss für die Jahre 2018 und 2019 wird auf 100% der einfachen Staatssteuer festgesetzt.
 
 Frühere Steuerfüsse:
+2016 und 2017 100%
 2014 und 2015 100%
 2012 und 2013 100%
 2010 und 2011 100%
@@ -31,6 +33,7 @@ Frühere Steuerfüsse:
 1994 bis 1996 108%
 1991 bis 1993 108%
 
+(OS 71, 1)
 (OS 69, 1)
 (OS 67, 1)
 (OS 65, 8)
@@ -44,11 +47,11 @@ Frühere Steuerfüsse:
 
 1
 
-OS 71, 1.
-ABl 2015-09-25.
-3 ABl 2015-11-27.
+OS 73, 7.
+ABl 2017-09-08.
+3 ABl 2017-12-01.
 2
 
-1. 1. 16 - 91
+1. 4. 18 - 100
 
 1
