@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.10"
 title: "Verordnung über die Verteilung der Direktionen"
 lang: "de"
-version: "2015-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.10/versions/2068/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.10/versions/2412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4074"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Verteilung der Direktionen
 
-Vom 11.06.2013 (Stand 01.07.2015)
+Vom 11.06.2013 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 10 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^1],
+gestützt auf § 4 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -59,15 +59,17 @@ GS 38.0145
 | 10.02.2015 | 01.07.2015 | § 1 Abs. 1 | geändert | GS 2015.009 |
 | 10.02.2015 | 01.07.2015 | § 1 Abs. 1, Bst. d., 2. | geändert | GS 2015.009 |
 | 10.02.2015 | 01.07.2015 | § 1 Abs. 1, Bst. e., 1. | geändert | GS 2015.009 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.06.2013 | 01.07.2013 | Erstfassung | GS 38.0145 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 1 Abs. 1 | 10.02.2015 | 01.07.2015 | geändert | GS 2015.009 |
 | § 1 Abs. 1, Bst. d., 2. | 10.02.2015 | 01.07.2015 | geändert | GS 2015.009 |
 | § 1 Abs. 1, Bst. e., 1. | 10.02.2015 | 01.07.2015 | geändert | GS 2015.009 |
 
-[^1]: GS 28.436, SGS 140
+[^1]: GS 2017.083, SGS 140
 [^2]: SGS 140.10, GS 37.486
