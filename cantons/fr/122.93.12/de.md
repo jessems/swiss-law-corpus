@@ -3,272 +3,215 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/24698/de"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/5051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.93.12
-Reglement
-vom 28. Dezember 1984
 
-betreffend die Kommission für Grundstückerwerb
+Reglement betreffend die Kommission für Grundstückerwerb
+
+vom 28.12.1984 (Fassung in Kraft getreten am 01.01.2018)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Ausführungsgesetz vom 14. Februar 1961 zum
-Bundesgesetz vom 8. März 1960 über die Nationalstrassen (Art. 6 und 7);
+
+gestützt auf das Ausführungsgesetz vom 14. Februar 1961 zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen (Art. 6 und 7);
+
 gestützt auf das Strassengesetz vom 15. Dezember 1967 (Art. 41);
+
 auf Antrag der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
-KAPITEL I
-Organisation
-Art. 1
 
-Statut
+# 1 Organisation
 
-1 Die
+###### Art. 1 Statut
 
-Kommission für Grundstückerwerb (die Kommission) schätzt die
-Grundstücke und Rechte, die für die Verwirklichung von Projekten und die
-Erfüllung von anderen Aufgaben des Staates erforderlich sind.
-Ausgenommen sind Projekte und Aufgaben, für die das Amt für Wald,
-Wild und Fischerei zuständig ist.
-2 Sie ist der Direktion der Institutionen und der Land- und Forstwirtschaft
-(die Direktion) administrativ zugewiesen.
-Art. 2
+<sup>1</sup> Die Kommission für Grundstückerwerb (die Kommission) schätzt die Grundstücke und Rechte, die für die Verwirklichung von Projekten und die Erfüllung von anderen Aufgaben des Staates erforderlich sind. Ausgenommen sind Projekte und Aufgaben, für die das Amt für Wald, Wild und Fischerei zuständig ist.
 
-Zusammensetzung
+<sup>2</sup> Sie ist der Raumplanungs-, Umwelt- und Baudirektion (die Direktion) administrativ zugewiesen.
 
-1 Die Kommission besteht aus höchstens dreizehn Mitgliedern, darunter:
+###### Art. 2 Zusammensetzung
 
-a) Vertreter der verschiedenen landwirtschaftlichen Betriebsformen;
-b) Vertreter der Industrie und des Bauwesens;
-c) mindestens ein Jurist;
-d) Vertreter nachfolgender Dienststellen der Staatsverwaltung:
-1. des Amts für Landwirtschaft,
-2. des Amts für Wald, Wild und Fischerei,
-3. des Amts für Vermessung und Geomatik,
-1
+<sup>1</sup> Die Kommission besteht aus höchstens dreizehn Mitgliedern, darunter:
 
-122.93.12
+- a) Vertreter der verschiedenen landwirtschaftlichen Betriebsformen;
+- b) Vertreter des Bau- und Raumplanungswesens;
+- c) mindestens ein Jurist;
+- d) Vertreter des Amts für Landwirtschaft und des Tiefbauamts.
 
-Kommission für Grundstückerwerb – R
+<sup>2</sup> Die Vertreter der Verwaltung sind verpflichtet, an den Sitzungen teilzunehmen, an denen Probleme ihrer Dienststelle behandelt werden.
 
-4. …
-5. des Tiefbauamts.
-Die Vertreter der Verwaltung sind verpflichtet, an den Sitzungen
-teilzunehmen, an denen Probleme ihrer Dienststelle behandelt werden.
+###### Art. 3 Ernennung
 
-2
+<sup>1</sup> Der Staatsrat ernennt die Mitglieder und den Sekretär der Kommission. Er bezeichnet den Präsidenten.
 
-Art. 3
+<sup>2</sup> Die Kommission bestimmt ihren Vizepräsidenten selbst.
 
-Ernennung
+###### Art. 4 Dauer und Entlöhnung
 
-1 Der Staatsrat ernennt die Mitglieder und den Sekretär der Kommission. Er
+<sup>1</sup> Die Amtsdauer der Kommissionsmitglieder ist durch das Gesetz, das die Dauer der öffentlichen Nebenämter regelt, bestimmt.
 
-bezeichnet den Präsidenten.
+<sup>2</sup> Die Mitglieder werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
 
-2 Die Kommission bestimmt ihren Vizepräsidenten selbst.
+###### Art. 5 Büro
 
-Art. 4
+<sup>1</sup> Der Präsident, der Vizepräsident und der Sekretär bilden das Kommissionsbüro.
 
-Dauer und Entlöhnung
+###### Art. 6 Sekretär
 
-1 Die Amtsdauer der Kommissionsmitglieder ist durch das Gesetz, das die
+<sup>1</sup> Der Sekretär ist, Ausnahmen vorbehalten, ein Mitarbeiter des Staats, welcher verwaltungsmässig der Direktion durch eine ihrer Dienststellen unterstellt ist.
 
-Dauer der öffentlichen Nebenämter regelt, bestimmt.
-2 Die Mitglieder werden gemäss der Verordnung über die Entschädigung
-der Mitglieder der Kommissionen des Staates entschädigt.
-Art. 5
+# 2 Zuständigkeitsbereich
 
-Büro
+###### Art. 7 Allgemeine Kompetenzen der Kommission
 
-Der Präsident, der
-Kommissionsbüro.
-Art. 6
+<sup>1</sup> Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das Raumplanungs-und Baugesetz, das Ausführungsgesetz zum Bundesgesetz über die Nationalstrassen und das Strassengesetz, das Reglement über den Wald und den Schutz vor Naturereignissen anvertrauen, sowie gleich geartete Aufgaben, die ihr der Staat durch seine Direktionen und Dienststellen überträgt.
 
-Vizepräsident
+<sup>2</sup> Im Rahmen ihrer Befugnisse:
 
-und
+- a) setzt sie, unter Vorbehalt der Genehmigung durch den Staatsrat, die Kauf-, Verkauf- und Mietbedingungen fest und, sofern rechtlich keine gegenteilige Verfügung besteht, die Entschädigungen bezüglich der Sachen, die sie behandelt;
+- b) unterbreitet sie Vorschläge betreffend den Erwerb von Grundstücken, die Zweckmässigkeit von Landumlegungen und die Wahl der Grundstücke, die für Ersatzaufforstungen zu bestimmen sind;
+- c) kann sie eingeladen werden, ihre Meinung über die Zweckmässigkeit der Einleitung eines Enteignungsverfahrens zu äussern;
+- d) macht sie Vorschläge zur Höhe der Mehrwertabgabe gemäss Artikel 113a Abs. 2 des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 und Artikel 20 des Gesetzes vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen.
 
-der
+###### Art. 8 Besondere Kompetenzen der Kommission
 
-Sekretär
+<sup>1</sup> Die Kommission kann Sonderaufträge betreffend Grundstückprobleme der Eidgenossenschaft, der Gemeinden, der Pfarreien oder anderer Vereinigungen und Institutionen öffentlichen Rechts entgegennehmen.
 
-bilden
+<sup>2</sup> Für die Ausführung solcher Aufträge erhebt sie [die Kommission] Gebühren und Honorare gemäss einem vom Staatsrat festgesetzten Tarif.
 
-das
+###### Art. 8<sup>bis</sup> Rechnungstellung
 
-Sekretär
+<sup>1</sup> Die Rechnungen für die Gebühren und Honorare, die für die Aufträge nach Artikel 8 Abs. 1 erhoben werden, werden direkt nach Abschluss des Auftrags erstellt.
 
-Der Sekretär ist, Ausnahmen vorbehalten, ein Mitarbeiter des Staats,
-welcher verwaltungsmässig der Direktion durch eine ihrer Dienststellen
-unterstellt ist.
-KAPITEL II
-Zuständigkeitsbereich
-Art. 7
+<sup>2</sup> Die Kommission kann vor der Ausführung eines Auftrags eine Anzahlung verlangen.
 
-Kompetenzen der Kommission
-1. Allgemeine
-1 Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren
-Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das
-Ausführungsgesetz zum Bundesgesetz über die Nationalstrassen und das
-Strassengesetz, das Reglement über den Wald und den Schutz vor
-Naturereignissen anvertrauen, sowie gleich geartete Aufgaben, die ihr der
-Staat durch seine Direktionen und Dienststellen überträgt.
-2 Im Rahmen ihrer Befugnisse:
+###### Art. 9 Unterkommissionen und Experten
 
-a) setzt sie, unter Vorbehalt der Genehmigung durch den Staatsrat, die
-Kauf-, Verkauf- und Mietbedingungen fest und, sofern rechtlich keine
-2
-
-Kommission für Grundstückerwerb – R
-
-122.93.12
-
-gegenteilige Verfügung besteht, die Entschädigungen bezüglich der
-Sachen, die sie behandelt;
-b) unterbreitet sie Vorschläge betreffend den Erwerb von Grundstücken,
-die Zweckmässigkeit von Landumlegungen und die Wahl der
-Grundstücke, die für Ersatzaufforstungen zu bestimmen sind;
-c) kann sie eingeladen werden, ihre Meinung über die Zweckmässigkeit
-der Einleitung eines Enteignungsverfahrens zu äussern;
-d) macht sie Vorschläge zur Höhe der Mehrwertabgabe in Anwendung
-von Artikel 20 des Gesetzes über den Wald und den Schutz vor
-Naturereignissen.
-Art. 8
-2. Besondere
-1 Die Kommission kann Sonderaufträge betreffend Grundstückprobleme
-der Eidgenossenschaft, der Gemeinden, der Pfarreien oder anderer
-Vereinigungen und Institutionen öffentlichen Rechts entgegennehmen.
-2 Für die Ausführung solcher Aufträge erhebt sie [die Kommission]
-Gebühren und Honorare gemäss einem vom Staatsrat festgesetzten Tarif.
-Art. 8bis
-
-Rechnungstellung
-
-1 Die Rechnungen für die Gebühren und Honorare, die für die Aufträge
-
-nach Artikel 8 Abs. 1 erhoben werden, werden direkt nach Abschluss des
-Auftrags erstellt.
-2 Die Kommission kann vor der Ausführung eines Auftrags eine Anzahlung
-verlangen.
-Art. 9
-Unterkommissionen und Experten
-Die Kommission kann die Untersuchung von besonderen Problemen
-Unterkommissionen anvertrauen, die sie bezeichnet. Die Entscheide fallen
-jedoch in die Zuständigkeit der Gesamtkommission.
-2 Wenn nötig, kann sie ebenfalls unter den gleichen Bedingungen
-selbständige Experten beiziehen.
-1
-
-Art. 10
-
-Zuständigkeitsbeschränkung
-
-1 Die Kommission spricht sich nicht über Rechtsfragen aus und trifft bei
-
-Streitsachen keinen Entscheid.
-Wenn sie als beratendes Organ angerufen wird, kann sie jedoch die
-Grundsätze bekanntgeben, die ihr zur Formulierung von Bewertungen oder
-Entscheiden dienen.
-2
-
-3 ...
-
-3
-
-Kommission für Grundstückerwerb – R
-
-122.93.12
-
-Art. 11
-Unterschrift
-Der Präsident oder der Vizepräsident, mit dem Sekretär, unterzeichnen die
-Korrespondenz und die wichtigen Dokumente.
-Art. 12
-
-Dringende Fälle
-
-...
-Art. 13
-
-Jahresbericht
-
-Die Kommission erstattet dem Staatsrat jährlich Bericht über ihre Tätigkeit.
-Art. 14
-
-Aufgaben des Büros
-
-Das Büro:
-a) leitet die Tätigkeit der Kommission und des Sekretariates;
-b) bereitet das Budget zuhanden der Direktion vor;
-c) erstellt die jährlichen Berichte und Abrechnungen;
-d) bestimmt die Vertretungsart der Kommission bei den Behörden und bei
-Dritten.
-Art. 15
-
-Aufgaben des Sekretärs
-
-1 Der Sekretär übernimmt die Verantwortung für folgende Aufgaben:
-
-a) Er nimmt die Aufträge entgegen und bereitet das Dossier zuhanden der
-Kommission vor.
-b) Er beruft die Mitglieder zu den Kommissionssitzungen und die in die
-Delegationen der Kommission ernannten Personen ein.
-c) Er führt das Sitzungsheft der Kommission und ihrer Delegationen,
-wobei er den Auftrag, die bei einer Ortsbesichtigung festgestellten
-Elemente, die verwendeten Grundlagen und Unterlagen sowie die
-Schlussfolgerungen festhält.
-d) Er verfasst das Protokoll der Sitzungen der Kommission und ihrer
-Delegationen gestützt auf das Sitzungsheft.
-e) Er bewahrt die Urkunden und die für die Arbeit der Kommission
-notwendigen Unterlagen auf.
-f) Er führt einen Katalog der Grundstückpreise, der Entschädigungen und
-der Bedingungen des Immobilienhandels.
-g) Er unternimmt alle für die Arbeit der Kommission zweckdienlichen
-Schritte.
-h) Er verfasst und verschickt die laufende Korrespondenz der
-Kommission.
-4
-
-Kommission für Grundstückerwerb – R
-
-122.93.12
-
-i) Er verfolgt die Entwicklung der Einnahmen und Ausgaben, vergleicht
-sie mit dem Budget der Kommission und informiert das Büro darüber.
-2 Er kann mit anderen Aufgaben, die im Zusammenhang mit seiner
-Tätigkeit stehen, beauftragt werden.
-KAPITEL III
-Schlussbestimmungen
-Art. 16
-
-Programm
-
-Die Direktionen, die Dienststellen und die anderen Auftraggeber, welche
-die Kommission regelmässig in Anspruch nehmen, übergeben dieser ihr
-Programm wenn möglich anfangs des Kalenderjahres.
-Art. 17
-Meinungsverschiedenheiten
-Meinungsverschiedenheiten zwischen der Kommission und den
-Dienststellen des Staates werden, falls keine Einigung zustande kommt,
-durch den Staatsrat entschieden.
-Art. 18
-Aufhebungsbestimmung
-Der Beschluss vom 25. November 1974 über die Bildung der Kommission
-für Grundstückerwerb, wie auch seine Beilagen, sind aufgehoben.
-Art. 19
-
-Inkrafttretung
-
-1 Dieses Reglement tritt am 1. Januar 1985 in Kraft.
-
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-
-2
-
-5
+<sup>1</sup> Die Kommission kann die Untersuchung von besonderen Problemen Unterkommissionen anvertrauen, die sie bezeichnet. Die Entscheide fallen jedoch in die Zuständigkeit der Gesamtkommission.
+
+<sup>2</sup> Wenn nötig, kann sie ebenfalls unter den gleichen Bedingungen selbständige Experten beiziehen.
+
+###### Art. 10 Zuständigkeitsbeschränkung
+
+<sup>1</sup> Die Kommission spricht sich nicht über Rechtsfragen aus und trifft bei Streitsachen keinen Entscheid.
+
+<sup>2</sup> Wenn sie als beratendes Organ angerufen wird, kann sie jedoch die Grundsätze bekanntgeben, die ihr zur Formulierung von Bewertungen oder Entscheiden dienen.
+
+<sup>3</sup> …
+
+###### Art. 11 Unterschrift
+
+<sup>1</sup> Der Präsident oder der Vizepräsident, mit dem Sekretär, unterzeichnen die Korrespondenz und die wichtigen Dokumente.
+
+###### Art. 12 …
+
+###### Art. 13 Jahresbericht
+
+<sup>1</sup> Die Kommission erstattet dem Staatsrat jährlich Bericht über ihre Tätigkeit.
+
+###### Art. 14 Aufgaben des Büros
+
+<sup>1</sup> Das Büro:
+
+- a) leitet die Tätigkeit der Kommission und des Sekretariates;
+- b) bereitet das Budget zuhanden der Direktion vor;
+- c) erstellt die jährlichen Berichte und Abrechnungen;
+- d) bestimmt die Vertretungsart der Kommission bei den Behörden und bei Dritten.
+
+###### Art. 15 Aufgaben des Sekretärs
+
+<sup>1</sup> Der Sekretär übernimmt die Verantwortung für folgende Aufgaben:
+
+- a) Er nimmt die Aufträge entgegen und bereitet das Dossier zuhanden der Kommission vor.
+- b) Er beruft die Mitglieder zu den Kommissionssitzungen und die in die Delegationen der Kommission ernannten Personen ein.
+- c) Er führt das Sitzungsheft der Kommission und ihrer Delegationen, wobei er den Auftrag, die bei einer Ortsbesichtigung festgestellten Elemente, die verwendeten Grundlagen und Unterlagen sowie die Schlussfolgerungen festhält.
+- d) Er verfasst das Protokoll der Sitzungen der Kommission und ihrer Delegationen gestützt auf das Sitzungsheft.
+- e) Er bewahrt die Urkunden und die für die Arbeit der Kommission notwendigen Unterlagen auf.
+- f) Er führt einen Katalog der Grundstückpreise, der Entschädigungen und der Bedingungen des Immobilienhandels.
+- g) Er unternimmt alle für die Arbeit der Kommission zweckdienlichen Schritte.
+- h) Er verfasst und verschickt die laufende Korrespondenz der Kommission.
+- i) Er verfolgt die Entwicklung der Einnahmen und Ausgaben, vergleicht sie mit dem Budget der Kommission und informiert das Büro darüber.
+
+<sup>2</sup> Er kann mit anderen Aufgaben, die im Zusammenhang mit seiner Tätigkeit stehen, beauftragt werden.
+
+# 3 Schlussbestimmungen
+
+###### Art. 16 Programm
+
+<sup>1</sup> Die Direktionen, die Dienststellen und die anderen Auftraggeber, welche die Kommission regelmässig in Anspruch nehmen, übergeben dieser ihr Programm wenn möglich anfangs des Kalenderjahres.
+
+###### Art. 17 Meinungsverschiedenheiten
+
+<sup>1</sup> Meinungsverschiedenheiten zwischen der Kommission und den Dienststellen des Staates werden, falls keine Einigung zustande kommt, durch den Staatsrat entschieden.
+
+###### Art. 18 Aufhebungsbestimmung
+
+<sup>1</sup> Der Beschluss vom 25. November 1974 über die Bildung der Kommission für Grundstückerwerb, wie auch seine Beilagen, sind aufgehoben.
+
+###### Art. 19 Inkrafttretung
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 1985 in Kraft.
+
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+BL/AGS 1984 f 418 / d 427
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 28.12.1984 | Erlass | Grunderlass | 01.01.1985 | BL/AGS 1984 f 418 / d 427 |
+| 16.09.1996 | Art. 1 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 2 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 7 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 8 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 8<sup>bis</sup> | eingefügt | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 10 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 12 | aufgehoben | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 14 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 15 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 16.09.1996 | Art. 17 | geändert | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| 11.12.2001 | Art. 1 | geändert | 01.01.2002 | 2002_008 |
+| 11.12.2001 | Art. 2 | geändert | 01.01.2002 | 2002_008 |
+| 11.12.2001 | Art. 7 | geändert | 01.01.2002 | 2002_008 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 28.01.2003 | Art. 6 | geändert | 01.01.2003 | 2003_027 |
+| 27.03.2007 | Art. 2 | geändert | 01.03.2007 | 2007_044 |
+| 16.11.2010 | Art. 4 | geändert | 01.01.2012 | 2010_127 |
+| 06.12.2011 | Art. 2 | geändert | 01.01.2012 | 2011_135 |
+| 11.12.2017 | Art. 1 | geändert | 01.01.2018 | 2017_114 |
+| 11.12.2017 | Art. 2 | geändert | 01.01.2018 | 2017_114 |
+| 11.12.2017 | Art. 7 | geändert | 01.01.2018 | 2017_114 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 28.12.1984 | 01.01.1985 | BL/AGS 1984 f 418 / d 427 |
+| Art. 1 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 1 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 2 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 2 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 2 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 2 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 4 | geändert | 16.11.2010 | 01.01.2012 | 2010_127 |
+| Art. 6 | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
+| Art. 7 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 7 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 7 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 8 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 8<sup>bis</sup> | eingefügt | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 10 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 12 | aufgehoben | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 14 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 15 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 17 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
