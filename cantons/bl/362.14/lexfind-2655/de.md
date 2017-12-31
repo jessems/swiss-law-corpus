@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/2014/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/2216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Finanzierung von Pflegeleistungen
 
-Vom 22.02.2011 (Stand 01.01.2016)
+Vom 22.02.2011 (Stand 01.01.2018)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 
-gestützt auf §§ 15c und 17b des Einführungsgesetzes vom 25. März 1996[^1] zum Bundesgesetz über die Krankenversicherung (EG KVG),
+gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und §§ 15b<sup>bis</sup> und 15c des Einführungsgesetzes vom 25. März 1996[^2] zum Bundesgesetz über die Krankenversicherung (EG KVG), \*
 
 beschliesst:
 
@@ -25,28 +25,28 @@ beschliesst:
 
 <sup>1</sup> Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für Pflegeleistungen in Alters- und Pflegeheimen pro Tag:
 
-- a. \* in der Pflegebedarfsstufe 1
-- b. \* in der Pflegebedarfsstufe 2
-- c. \* in der Pflegebedarfsstufe 3
-- d. \* in der Pflegebedarfsstufe 4
-- e. \* in der Pflegebedarfsstufe 5
-- f. \* in der Pflegebedarfsstufe 6
-- g. \* in der Pflegebedarfsstufe 7
-- h. \* in der Pflegebedarfsstufe 8
-- i. \* in der Pflegebedarfsstufe 9
-- j. \* in der Pflegebedarfsstufe 10
-- k. \* in der Pflegebedarfsstufe 11
-- l. \* in der Pflegebedarfsstufe 12
+- a. \* in der Pflegebedarfsstufe 1 CHF 23.15,
+- b. \* in der Pflegebedarfsstufe 2 CHF 34.70,
+- c. \* in der Pflegebedarfsstufe 3 CHF 57.85,
+- d. \* in der Pflegebedarfsstufe 4 CHF 80.95,
+- e. \* in der Pflegebedarfsstufe 5 CHF 104.10,
+- f. \* in der Pflegebedarfsstufe 6 CHF 127.25,
+- g. \* in der Pflegebedarfsstufe 7 CHF 150.35,
+- h. \* in der Pflegebedarfsstufe 8 CHF 173.50,
+- i. \* in der Pflegebedarfsstufe 9 CHF 196.65,
+- j. \* in der Pflegebedarfsstufe 10 CHF 219.75,
+- k. \* in der Pflegebedarfsstufe 11 CHF 242.90,
+- l. \* in der Pflegebedarfsstufe 12 CHF 266.05.
 
 ###### § 1<sup>bis</sup> \* Erhöhter Pflegebedarf
 
-<sup>1</sup> Übersteigt der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und Pflegeheims 241 Minuten pro Tag, wird dieser nach Aufwand mit CHF 68.25 pro Stunde abgegolten.
+<sup>1</sup> Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit CHF 69.40 pro Stunde abgegolten. \*
 
-<sup>2</sup> Die Gemeinde trägt die dadurch entstehenden Kosten, abzüglich des Beitrags des Krankenversicherers und der versicherten Person.
+<sup>2</sup> Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags des Krankenversicherers und der versicherten Person. \*
 
 <sup>3</sup> Der Pflegebedarf ist vorgängig durch das Amt für Gesundheit überprüfen zu lassen.
 
-<sup>4</sup> Die Gemeinden können vereinbaren, die dadurch entstehenden Kosten solidarisch zu tragen.
+<sup>4</sup> … \*
 
 ###### § 1a \* Anrechenbare Normkosten für ambulante Pflegeleistungen
 
@@ -103,26 +103,62 @@ GS 37.0396
 | 01.12.2015 | 01.01.2016 | § 1a Abs. 1, Bst. b. | geändert | GS 2015.078 |
 | 01.12.2015 | 01.01.2016 | § 1a Abs. 1, Bst. c. | geändert | GS 2015.078 |
 | 01.12.2015 | 01.01.2016 | § 1a Abs. 2 | eingefügt | GS 2015.078 |
+| 20.03.2018 | 01.01.2018 | Ingress | geändert | GS 2018.020 |
+| 20.03.2018 | 01.01.2018 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2018.020 |
+| 20.03.2018 | 01.01.2018 | § 1<sup>bis</sup> Abs. 2 | geändert | GS 2018.020 |
+| 20.03.2018 | 01.01.2018 | § 1<sup>bis</sup> Abs. 4 | aufgehoben | GS 2018.020 |
+| 22.05.2018 | 01.01.2018 | Ingress | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. a. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. b. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. c. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. d. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. e. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. f. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. g. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. h. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. i. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. j. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. k. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1 Abs. 1, Bst. l. | geändert | GS 2018.035 |
+| 22.05.2018 | 01.01.2018 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2018.035 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 22.02.2011 | 01.01.2011 | Erstfassung | GS 37.0396 |
+| Ingress | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
+| Ingress | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 | 09.07.2013 | 01.01.2014 | totalrevidiert | GS 38.221 |
 | § 1 Abs. 1, Bst. a. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. a. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. b. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. b. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. c. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. c. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. d. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. d. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. e. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. e. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. f. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. f. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. g. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. g. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. h. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. h. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. i. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. i. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. j. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. j. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. k. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. k. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1 Abs. 1, Bst. l. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
+| § 1 Abs. 1, Bst. l. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1<sup>bis</sup> | 01.12.2015 | 01.01.2016 | eingefügt | GS 2015.077 |
+| § 1<sup>bis</sup> Abs. 1 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
+| § 1<sup>bis</sup> Abs. 1 | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
+| § 1<sup>bis</sup> Abs. 2 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
+| § 1<sup>bis</sup> Abs. 4 | 20.03.2018 | 01.01.2018 | aufgehoben | GS 2018.020 |
 | § 1a | 11.12.2012 | 01.01.2013 | eingefügt | GS 37.1211 |
 | § 1a Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
 | § 1a Abs. 1, Bst. a. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
@@ -131,4 +167,5 @@ GS 37.0396
 | § 1a Abs. 2 | 01.12.2015 | 01.01.2016 | eingefügt | GS 2015.078 |
 | § 2 | 11.12.2012 | 01.01.2013 | totalrevidiert | GS 37.1211 |
 
-[^1]: GS 32.474, SGS 362
+[^1]: GS 29.276, SGS 100
+[^2]: GS 32.474, SGS 362
