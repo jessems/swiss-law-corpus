@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/54038/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/54039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 400a
 Gesetz
 über die Volksschulbildung
 (VBG)
-vom 22. März 1999 (Stand 1. Februar 2017)
+vom 22. März 1999 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -458,7 +458,8 @@ persönlichen Eigenschaften und eine abgeschlossene Ausbildung, welche sie zur E
 § 24
 
 Unterricht und Erziehung
-Die Lehrpersonen unterrichten und erziehen die Lernenden und beaufsichtigen sie angemessen. *
+Die Lehrpersonen unterrichten und erziehen die Lernenden und beaufsichtigen sie
+angemessen. *
 1
 
 2
@@ -890,8 +891,8 @@ Der Gemeinderat
 a. * legt das kommunale Volksschulangebot der Gemeinde unter Berücksichtigung der
 kantonalen Vorgaben fest,
 b. * legt den Leistungsauftrag der Volksschule mit den zu erreichenden Zielen fest,
-c. * erstellt die mehrjährige Sach- und Finanzplanung, die Kreditanträge sowie den
-Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots,
+c. * erstellt die mehrjährige Sach- und Finanzplanung, die Kreditanträge sowie das
+Budget und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots,
 
 Nr. 400a
 d.
@@ -901,7 +902,7 @@ f. *
 15
 
 sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschulangebot,
-prüft die Einhaltung des Voranschlags für die Volksschule im Sinn der Rechtskontrolle.
+prüft die Einhaltung des Budgets für die Volksschule im Sinn der Rechtskontrolle.
 …
 
 § 47 *
@@ -1146,8 +1147,8 @@ Nr. 400a
 § 58
 
 Ausserschulische musische Erziehung
-Die ausserschulische musische Erziehung fördert in Ergänzung zum schulischen Angebot eine ausgewogene Erziehung und dient der weiter gehenden musischen Betätigung
-der Lernenden.
+Die ausserschulische musische Erziehung fördert in Ergänzung zum schulischen
+Angebot eine ausgewogene Erziehung und dient der weiter gehenden musischen Betätigung der Lernenden.
 1
 
 2
@@ -1702,6 +1703,8 @@ G 2016 73
 Element
 § 46 Abs. 2, b.
 § 46 Abs. 2, c.
+§ 46 Abs. 2, c.
+§ 46 Abs. 2, e.
 § 46 Abs. 2, e.
 § 46 Abs. 2, f.
 § 47
@@ -1765,7 +1768,9 @@ Nr. 400a
 Beschlussdatum
 14.03.2016
 14.03.2016
+20.06.2016
 14.03.2016
+20.06.2016
 14.03.2016
 04.05.2004
 14.03.2016
@@ -1827,7 +1832,9 @@ Beschlussdatum
 Inkrafttreten
 01.08.2016
 01.08.2016
+01.01.2018
 01.08.2016
+01.01.2018
 01.08.2016
 01.08.2008
 01.08.2016
@@ -1887,6 +1894,8 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1951,7 +1960,9 @@ Inhalt geändert
 Fundstelle G
 G 2016 73
 G 2016 73
+G 2016 173
 G 2016 73
+G 2016 173
 G 2016 73
 G 2004 381
 G 2016 73
@@ -2386,6 +2397,8 @@ Beschlussdatum
 14.03.2016
 14.03.2016
 14.03.2016
+20.06.2016
+20.06.2016
 07.11.2016
 
 Nr. 400a
@@ -2449,6 +2462,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2018
+01.01.2018
 01.02.2017
 
 Element
@@ -2511,6 +2526,8 @@ Element
 § 67b
 Anhang 1
 Anhang 2
+§ 46 Abs. 2, c.
+§ 46 Abs. 2, e.
 § 49b
 
 Änderung
@@ -2573,6 +2590,8 @@ aufgehoben
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
 eingefügt
 
 Fundstelle G
@@ -2635,6 +2654,8 @@ G 2016 73
 G 2016 73
 G 2016 73
 G 2016 73
+G 2016 173
+G 2016 173
 G 2017-002
 
 Nr. 400a-A1
