@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "121.111"
-title: "Verordnung über das Einbürgerungsverfahren"
+title: "Verordnung über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/129562/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -14,572 +14,575 @@ format: "pdf"
 121.111
 
 Verordnung
-über das Einbürgerungsverfahren (Einbürgerungsverordnung, EbüV)
-vom 01.03.2006 (Stand 01.07.2014)
+über das Kantons- und Gemeindebürgerrecht (Kantonale
+Bürgerrechtsverordnung, KBüV)
+vom 20.09.2017 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13, 14 Absatz 7 und 15 Absatz 3 des Gesetzes vom 9. September 1996 über das Kantons- und Gemeindebürgerrecht (KBüG 1)), auf Antrag der Polizei- und Militärdirektion,
+gestützt auf Artikel 22 Absatz 3 und Artikel 29 des Gesetzes vom 13. Juni 2017
+über das Kantons- und Gemeindebürgerrecht (Kantonales Bürgerrechtsgesetz,
+KBüG)1),
+auf Antrag der Polizei- und Militärdirektion
 beschliesst:
 
 1 Allgemeines
 Art. 1
+Gegenstand
+1
+Diese Verordnung enthält die Ausführungsbestimmungen zum KBüG.
+2
+
+Sie regelt insbesondere die Zuständigkeiten und konkretisiert und ergänzt die
+Voraussetzungen für den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts sowie das Verfahren.
+Art. 2
+Zuständigkeiten
+1
+Die Polizei- und Militärdirektion ist zuständig für
+a
+b
+
+die Erteilung des Kantonsbürgerrechts nach Artikel 22 Absatz 3 KBüG,
+die Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 des
+Bundesgesetzes vom 20. Juni 2014 über das Schweizer Bürgerrecht [Bürgerrechtsgesetz, BüG]2)).
+2
+Das Amt für Migration und Personenstand (MIP) ist zuständig für
+a
+b
+c
+1)
+
+die Behandlung der Anträge nach Artikel 3 Absatz 2 KBüG und Artikel 31
+KBüG,
+die Genehmigung des kommunalen Entscheids nach Artikel 8 Absatz 2
+KBüG,
+die Mitteilung an die Gemeinde nach Artikel 15 Absatz 2 KBüG,
+
+BSG 121.1
+SR 141.0
+* Änderungstabellen am Schluss des Erlasses
+17-046
+2)
+
+121.111
+d
+
+e
+f
+g
+h
+i
+k
+l
+
+2
+
+die Verfahrensinstruktion und die Zusicherung des Kantonsbürgerrechts
+nach Artikel 16 Absatz 1 und 2 KBüG sowie die Koordination des Verfahrens mit der Bundesbehörde und das Einholen der eidgenössischen Einbürgerungsbewilligung (Art. 13 Abs. 2 BüG),
+die Stellungnahme gegenüber der Bundesbehörde bei erleichterten Einbürgerungen (Art. 25 BüG) und bei Wiedereinbürgerungen (Art. 29 BüG),
+die Bestimmung des Gemeindebürgerrechts bei erleichterten Einbürgerungen (Art. 22 Abs. 2 BüG),
+die Erhebungen im Auftrag der Bundesbehörde (Art. 34 BüG),
+die Entlassung aus dem Schweizerbürgerrecht nach Artikel 37 Absatz 2
+BüG sowie aus dem Kantons- und Gemeindebürgerrecht nach Artikel 23
+Absatz 1 KBüG,
+die Zustimmung zum Entzug des Schweizer Bürgerrechts (Art. 42 BüG),
+die Feststellung des Bürgerrechts, wenn fraglich ist, ob eine Person das
+Bürgerrecht einer Gemeinde und des Kantons besitzt (Art. 43 Abs. 1
+BüG),
+die Beschwerdeführung gegen Entscheide der Verwaltungsbehörden des
+Bundes in Bürgerrechtssachen (Art. 47 Abs. 2 BüG).
+
+Art. 3
+Bürgerrecht nach Gemeindezusammenschlüssen
+1
+Die Anträge nach Artikel 3 Absatz 2 KBüG und Artikel 31 KBüG sind auf dem
+amtlichen Formular unter Beilage einer Kopie des Reisepasses oder der Identitätskarte schriftlich beim MIP einzureichen.
+2
+
+Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, können bei gemeinsamem Heimatort den Antrag einzeln oder
+gemeinsam stellen.
+3
+
+Kinder können in den Antrag der Eltern oder eines Elternteils einbezogen werden, wenn
+a
+b
+
+sie zum Zeitpunkt der Antragstellung minderjährig sind,
+sie das gleiche Bürgerrecht wie die antragstellenden Eltern oder des antragstellenden Elternteils haben und
+c
+die Zustimmung der sorgeberechtigten Personen vorliegt.
+4
+Ab dem vollendeten 16. Altersjahr haben minderjährige Kinder ihren eigenen
+Willen schriftlich zu erklären.
+
+3
+
+121.111
+
+2 Ordentliche Einbürgerungen
+2.1 Schweizerinnen und Schweizer
+Art. 4
 Gesuch
 1
-Das Einbürgerungsgesuch ist auf dem amtlichen Formular zu stellen und mit
-sämtlichen Unterlagen versehen bei der Gemeinde einzureichen, um deren
-Bürgerrecht nachgesucht wird (Einbürgerungsgemeinde). *
+Das Einbürgerungsgesuch oder das Einburgerungsgesuch ist auf dem amtlichen Gesuchsformular zusammen mit den erforderlichen Unterlagen bei der
+Gemeinde einzureichen, um deren Bürgerrecht oder Burgerrecht ersucht wird.
 2
 
-Ehepaare und Personen, die in einer eingetragenen Partnerschaft leben, können ein gemeinsames Gesuch einreichen.
+Schweizerinnen und Schweizer sowie die Gemeinden sind verpflichtet, das
+vom MIP zur Verfügung gestellte amtliche Formular zu verwenden.
 3
 
-Ein unvollständiges Gesuch wird zur Ergänzung zurückgewiesen.
-
-4
-
-Soll eine Person ehrenhalber eingebürgert werden, wird das Gesuch von der
-Gemeinde gestellt. Die betroffene Person erteilt ihre Zustimmung und reicht die
-erforderlichen Urkunden über den Zivilstand ein.
-Art. 2 *
-Urkunden, Ausweise und Bescheinigungen
-1
-Sämtliche erforderlichen Urkunden, Ausweise und Bescheinigungen sind dem
-Gesuch im Original beizulegen, soweit diese Verordnung nicht etwas anderes
-vorsieht.
-Art. 3 *
-Bericht, Auskünfte und Meldepflichten
-1
-Die Gemeinde erstellt einen detaillierten Bericht gestützt auf die eingereichten
-Unterlagen und die durchgeführten Erhebungen gemäss der Wegleitung Einbürgerungsverfahren des Zivilstands- und Bürgerrechtsdiensts des Kantons
-Bern und beurteilt die Eignung für die Einbürgerung.
-1)
-
-BSG 121.1
-* Änderungstabellen am Schluss des Erlasses
-06-36
-
-121.111
-
-2
-
-2
-
-Die Gesuchstellerinnen und Gesuchsteller sind verpflichtet, den Behörden,
-die sich mit dem Einbürgerungsgesuch befassen, alle für die Beurteilung des
-Gesuches erforderlichen Auskünfte über den Lebenslauf, den Personenstand,
-die Familienverhältnisse, allfällige Vorstrafen, Schulden sowie aktuelle und bis
-zehn Jahre zurückliegende Sozialhilfebezüge zu erteilen. *
-3
-
-Treten vor dem Abschluss des Verfahrens folgende Gegebenheiten ein, ist die
-Gemeinde, bei der das Gesuch eingereicht worden ist, durch die Gesuchstellerin oder den Gesuchsteller unverzüglich darüber zu informieren und zu dokumentieren, damit die Gemeinde die Änderungen im Formular nachträgt oder
-das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst)
-informiert, wenn das Gesuch bereits weitergeleitet worden ist:
+Dem Einbürgerungsgesuch oder Einburgerungsgesuch sind folgende Unterlagen beizulegen:
 a
+
+Personenstandsausweis (für Einzelpersonen), Familienausweis (für Ehegatten) oder Partnerschaftsausweis (für eingetragene Partnerschaften),
 b
-c
-
-Änderungen im Personenstand oder in den Familienverhältnissen,
-ein mehr als sechs Monate dauernder Auslandsaufenthalt,
-der Wegzug aus der Gemeinde.
+Kopie des Reisepasses oder der Identitätskarte.
 4
-Die persönliche Befragung erfolgt unter Wahrung der Privatsphäre in den
-Amtsräumen. Auf eine persönliche Befragung kann verzichtet werden, wenn
-die Gesuchstellerin oder der Gesuchsteller den Gemeindebehörden seit längerer Zeit persönlich bekannt ist und der positiven Behandlung des Gesuches
-nichts im Wege steht.
-Art. 4
-
-Gebühren
-1. Bemessung
-1
-Für die Behandlung des Gesuchs werden kostendeckende Gebühren verlangt.
-2
-
-Ausländische Jugendliche, die ihr Gesuch gestützt auf Artikel 8 Absatz 2
-KBüG1) stellen, sowie Kinder zwischen dem vollendeten 11. und dem vollendeten 15. Altersjahr, die sich selbstständig einbürgern lassen, entrichten der
-Gemeinde eine Gebühr gemäss Absatz 1 in reduzierter Höhe. *
-3
-
-Erstreckt sich das Gesuch auf minderjährige Kinder, entrichten diese keine
-Gebühren, auch wenn sie während des Verfahrens volljährig werden. *
-4
-
-Erfolgt die Einbürgerung ehrenhalber, verzichtet der Kanton auf die Erhebung
-einer Gebühr.
-5
-
-Die Gebühren des Kantons und des Bundes richten sich im Übrigen nach den
-entsprechenden Gebührenverordnungen.
-
-1)
-
-BSG 121.1
-
-3
-
-121.111
-
+Die Gemeinden bestimmen, welche weiteren Unterlagen dem Gesuch beizulegen sind.
 Art. 5
-2. Bezug
+Nachweis der engen Verbundenheit
 1
-Die Gemeinde stellt die anfallenden Gebühren auf Stufe Gemeinde, Kanton
-und Bund für alle drei Behörden gemeinsam in Rechnung, nachdem das
-Gemeindebürgerrecht definitiv erteilt, definitiv zugesichert oder das Gesuch
-rechtkräftig abgewiesen worden ist.
+Schweizerinnen und Schweizer weisen die enge Verbundenheit mit der
+Gemeinde im amtlichen Gesuchsformular nach.
 2
 
-Das Verfahren nimmt erst dann seinen weiteren Verlauf, wenn sämtliche in
-Rechnung gestellten Gebühren bezahlt sind.
-3
+a
+b
+c
 
-Die Gemeinden haben die für die gutgeheissenen Gesuche anfallenden und
-einkassierten Gebühren auf Stufe Kanton und Bund mindestens einmal jährlich
-auf Jahresende an das Amt für Migration und Personenstand (Zivilstands- und
-Bürgerrechtsdienst) weiterzuleiten.
+Die enge Verbundenheit ist namentlich begründet durch
+langjährigen Wohnsitz,
+besondere Verbindung familiärer Art oder
+berufliche, kulturelle oder soziale Leistungen.
 
-2 Einbürgerungen von Schweizerinnen und Schweizern
 Art. 6
-Unterlagen
+Kommunaler Entscheid und Aktenweitergabe
 1
-Schweizerinnen und Schweizer haben folgende Unterlagen einzureichen:
-a
-
-Personenstandsausweis (für Einzelpersonen), Familienausweis (für Ehegatten) oder gleichwertiges Dokument (für eingetragene Partnerschaften),
-b
-Wohnsitzbescheinigung,
-c
-Auszug aus dem Zentralstrafregister,
-d
-Auszug aus dem Betreibungs- und Konkursregister über hängige Verfahren und Verlustscheine, die in den letzten fünf Jahren ausgestellt worden
-sind,
-e * Bescheinigung über die Bezahlung der Steuern.
+Die Gemeinden halten die für die Einbürgerung oder Einburgerung massgebenden Sachverhalte im Entscheid über die Zusicherung des Gemeindebürgerrechts oder des Gemeindeburgerrechts fest.
 2
-Für minderjährige Kinder, die in das Gesuch eines Elternteils eingeschlossen
-werden, sind ein Personenstandsausweis sowie eine Wohnsitzbescheinigung
-einzureichen. *
+
+Die Gemeinden sind verpflichtet, für den Entscheid über die Zusicherung des
+Gemeindebürgerrechts oder des Gemeindeburgerrechts das vom MIP zur Verfügung gestellte amtliche Formular zu verwenden.
+3
+
+Die Gemeinden leiten dem MIP sämtliche rechtskräftige verfahrensabschliessende Entscheide mit den vollständigen Verfahrensakten weiter.
+
+121.111
+
+4
+
+2.2 Ausländerinnen und Ausländer
+2.2.1 Materielle Voraussetzungen
 Art. 7
-Eintreten
+Einbürgerungstest im Allgemeinen
 1
-Auf das Einbürgerungsgesuch wird eingetreten, wenn der Nachweis erbracht
-ist, dass
-a
-b
-
-die gesetzlichen Wohnsitzerfordernisse erfüllt sind oder
-eine enge Verbundenheit zur Gemeinde besteht.
-
-121.111
-
-4
-
-Art. 8
-Abklärungen und Antrag
-1
-Die zuständige Stelle der Gemeinde klärt ab, ob die übrigen Voraussetzungen
-nach Artikel 7 KBüG1) erfüllt sind und stellt dem Gemeinderat bzw. dem zuständigen Organ der Burgergemeinde Antrag über die Erteilung oder Zusicherung
-des Gemeindebürgerrechts bzw. des Burgerrechts.
+Ausländerinnen und Ausländer haben vor der Gesuchseinreichung bei der
+Gemeinde einen von dieser organisierten Einbürgerungstest zu absolvieren.
 2
 
-Die Abklärungen erstrecken sich auf alle in die Einbürgerung eines Elternteils
-einzubeziehenden minderjährigen Kinder. Wenn sie das 16. Altersjahr zurückgelegt haben oder diese Altersgrenze voraussichtlich noch während des Verfahrens erreichen, ist für sie ein separater Bericht gemäss Artikel 3 zu erstellen. *
-3
-
-Das Gesuch kann im Einvernehmen mit den betroffenen Personen für höchstens zwei Jahre eingestellt werden, wenn die Voraussetzungen für die Einbürgerung noch nicht vollumfänglich erfüllt sind.
-Art. 9
-
-Erteilung oder Zusicherung des Gemeindebürgerrechts bzw. des
-Burgerrechts
-1
-Der Gemeinderat oder das zuständige Organ der Burgergemeinde erteilt Bernerinnen und Bernern das Gemeindebürgerrecht bzw. das Burgerrecht.
-2
-
-Schweizerinnen und Schweizern anderer Kantone wird das Gemeindebürgerrecht bzw. das Burgerrecht unter Vorbehalt der Erteilung des Kantonsbürgerrechts zugesichert.
-3
-
-Wird das Gemeindebürgerrecht bzw. das Burgerrecht erteilt oder zugesichert,
-ist das Gesuch mit allen Unterlagen unverzüglich dem Amt für Migration und
-Personenstand (Zivilstands- und Bürgerrechtsdienst) zur weiteren Bearbeitung
-zuzustellen.
-4
-
-Wird die Erteilung oder Zusicherung des Gemeindebürgerrechts bzw. des
-Burgerrechts verweigert, ist die begründete Verfügung der Gesuchstellerin oder
-dem Gesuchsteller zu eröffnen und dem Amt für Migration und Personenstand
-(Zivilstands- und Bürgerrechtsdienst) zur Kenntnis zu bringen. Die Gesuchstellerin oder der Gesuchsteller kann in diesen Fällen erst bei veränderter Sachoder Rechtslage erneut ein Einbürgerungsgesuch stellen.
-Art. 10
-Erteilung des Kantonsbürgerrechts
-1
-Das Kantonsbürgerrecht wird gestützt auf die Zusicherung des Gemeindebürgerrechts oder des Burgerrechts mit Verfügung der Polizei- und Militärdirektion
-erteilt.
-1)
-
-BSG 121.1
-
-5
-
-121.111
-
-2
-
-Mit der Erteilung des Kantonsbürgerrechts erwirbt die betroffene Person
-gleichzeitig das ihr zugesicherte Gemeindebürgerrecht.
-3
-
-Ist ihr das Burgerrecht einer Burgergemeinde zugesichert worden, erwirbt sie
-mit der Erteilung des Kantonsbürgerrechts gleichzeitig das Burgerrecht, welches das Bürgerrecht der entsprechenden Einwohnergemeinde einschliesst.
-4
-
-Wird die Erteilung des Kantonsbürgerrechts verweigert, ist die begründete
-Verfügung der Gesuchstellerin oder dem Gesuchsteller zu eröffnen und der
-Gemeinde, bei der das Gesuch eingereicht worden ist, zur Kenntnis zu bringen.
-
-3 Einbürgerung von Ausländerinnen und Ausländern
-Art. 11
-Unterlagen
-1
-Ausländerinnen und Ausländer, die noch nicht in den schweizerischen Registern registriert sind, haben vor dem Einbürgerungsverfahren ihren Personenstand beim zuständigen Zivilstandsamt registrieren zu lassen. Dabei sind namentlich folgende Unterlagen einzureichen:
-a
-b
-c
-
-Geburtsurkunde mit Angaben über die Abstammung,
-Nachweis über den aktuellen Namen und den Zivilstand,
-Nachweis über die Eheschliessung oder eingetragene Partnerschaft für
-Paare, die ein gemeinsames Gesuch stellen,
-d
-Nachweis der Staatsangehörigkeit oder Bestätigung über den Flüchtlingsstatus,
-e
-Erklärung über nicht streitige Angaben zum Personenstand, wenn die Angaben ausnahmsweise nicht mit Urkunden belegt werden können.
-2
-Im Rahmen der Gesuchseinreichung bei der Einbürgerungsgemeinde sind
-beizubringen: *
-a
-b
-c
-d
-e
-f*
-g*
-
-Dokument des zuständigen Zivilstandsamtes, welches über den Personenstand der Gesuchstellerin oder des Gesuchstellers Auskunft gibt,
-Wohnsitzbescheinigungen für die gesetzlich vorgeschriebene Dauer,
-Aufstellung über die bisherigen Wohnorte, Schulorte und Arbeitsstellen,
-Auszug aus dem Zentralstrafregister,
-Auszug aus dem Betreibungs- und Konkursregister über hängige Verfahren und Verlustscheine, die in den letzten fünf Jahren ausgestellt worden
-sind,
-Bescheinigung über die Bezahlung der Steuern,
-Bestätigung über den erfolgreichen Abschluss des Einbürgerungstests gemäss Artikel 11a,
-
-121.111
-
-6
-
-h
-
-Bescheinigungen über den Nichtbezug von Sozialhilfeleistungen in den
-vergangenen zehn Jahren oder deren Rückzahlung,
-i
-Bestätigung der guten Kenntnisse in der Amtssprache des jeweiligen Verwaltungskreises gemäss Artikel 11e,
-k
-Kopien der Niederlassungsbewilligung (Ausweis C) sowie des Reisepasses, des Reiseausweises für Flüchtlinge oder der Identitätskarte.
-3
-Minderjährige Kinder, die in das Gesuch eines Elternteils einbezogen werden,
-haben gestützt auf Absatz 1 nur ihre Geburtsurkunde mit Angaben der Abstammung, den Nachweis über den aktuellen Namen und die Staatsangehörigkeit
-einzureichen. Im Rahmen der Gesuchseinreichung bei der Gemeinde sind der
-Nachweis über den Wohnsitz sowie eine Aufstellung über alle bisherigen
-Wohn- und Schulorte einzureichen. Vorbehalten bleiben Artikel 11a bis 11e. *
-4
-
-Die Unterlagen nach Absatz 2 Buchstabe k sind der Einbürgerungsgemeinde
-bei der persönlichen Vorsprache im Original vorzulegen. *
-Art. 11a * Einbürgerungstest
-1
-Ausländerinnen und Ausländer haben im Rahmen des Einbürgerungsverfahrens bei der Gemeinde einen von dieser Gemeinde organisierten Einbürgerungstest zu absolvieren.
-2
-
-Der Test hat folgende Themen:
+Getestet werden folgende Themen:
 
 a
 
 Geografie, Geschichte, Sprachen, Religionen und Feiertage der Schweiz
 und des Kantons Bern,
 b
-Demokratie, Föderalismus sowie Rechte und Pflichten der Bürgerinnen
-und Bürger,
+politische und gesellschaftliche Verhältnisse, Demokratie, Föderalismus
+sowie Rechte und Pflichten der Bürgerinnen und Bürger,
 c
-Soziale Sicherheit, Gesundheit, Arbeit und Bildung.
+soziale Sicherheit, Gesundheit, Arbeit und Bildung.
 3
-Die Rahmenbedingungen für den Test, den Testrhythmus, die Lernziele und
-die Lerninhalte werden in der Wegleitung Einbürgerungsverfahren des Zivilstands- und Bürgerrechtsdienstes des Kantons Bern näher geregelt.
+Der Einbürgerungstest ist schriftlich und in der Amtssprache nach Artikel 12
+Absatz 1 Buchstabe d KBüG zu absolvieren. Er dauert 90 Minuten und gilt als
+bestanden, wenn mindestens 60 Prozent der Fragen korrekt beantwortet worden sind.
 4
 
-Der Einbürgerungstest ist schriftlich und in der Amtssprache des jeweiligen
-Verwaltungskreises zu absolvieren. Er dauert 90 Minuten.
-5
-
-Vom Einbürgerungstest befreit sind Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind.
-6
-
-Der besonderen Situation von Personen, die geistig behindert sind oder nicht
-lesen oder schreiben können, ist Rechnung zu tragen. *
-
-7
-
-121.111
-
-Art. 11b * Bei Bestehen des Einbürgerungstests
-1
-Über den erfolgreichen Abschluss des Einbürgerungstests wird eine Bestätigung ausgestellt. Der Test gilt als bestanden, wenn 60% oder mehr der Fragen
-korrekt beantwortet sind. Die Bestätigung hat eine Gültigkeit von zwei Jahren.
-2
-
-Der Nachweis des erfolgreich absolvierten Einbürgerungstests befreit die
-Gemeinden nicht von der Überprüfung der Eignung gemäss Artikel 14 Buchstaben a und b des Bundesgesetzes vom 29. September 1952 über Erwerb und
-Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG)1).
-Art. 11c * Bei Nichtbestehen des Einbürgerungstests
-1
-Wird der Einbürgerungstest beim ersten Mal nicht bestanden, muss die Gesuchstellerin oder der Gesuchsteller einen von der Einbürgerungsgemeinde
-bestimmten Einbürgerungskurs besuchen. Die Kursdauer hat sich im Rahmen
-von 12 bis 18 Lektionen zu 45 Minuten zu bewegen.
-Art. 11d * Durchführung der Einbürgerungstests und -kurse
-1
-Die Gemeinden sorgen für die Durchführung der Einbürgerungstests und Einbürgerungskurse. Sie können die Kurse und Prüfungen zusammen mit anderen
-Gemeinden durchführen oder an öffentliche oder private Anbieter delegieren.
-2
-
-Die Test- und Kurskosten gehen vollumfänglich zulasten der Gesuchstellerinnen oder der Gesuchsteller.
-Art. 11e * Sprachkenntnisse
-1
-Gute Kenntnisse der Amtssprache des jeweiligen Verwaltungskreises im Sinne von Artikel 7 Absatz 3 Buchstabe c der Kantonsverfassung 2) liegen vor,
-wenn die Gesuchstellerin oder der Gesuchsteller Sprachkompetenzen auf dem
-Niveau B1 (mündlich) und A2 (schriftlich) des Gemeinsamen Europäischen Referenzrahmens für Sprachen des Europarates (GER) 3) besitzt.
-2
-
-Die mündlichen und schriftlichen Sprachkenntnisse werden mit einer individuellen Sprachstandanalyse von einer bis zwei Lektionen zu 45 Minuten durch
-die Einbürgerungsgemeinde überprüft.
-3
-
-Die Gemeinden können die Sprachstandanalyse zusammen mit anderen
-Gemeinden durchführen oder die Durchführung an öffentliche oder private Anbieterinnen und Anbieter übertragen.
-1)
-2)
-3)
-
-SR 141.0
-BSG 101.1
-http://www.coe.int/t/dg4/linguistic/cadre1_FR.asp
-
-121.111
-
-8
-
-4
-
-Über die absolvierte Sprachstandanalyse wird eine Bestätigung ausgestellt,
-die über die Sprachkenntnisse der Gesuchstellerin oder des Gesuchstellers im
-mündlichen und schriftlichen Bereich Auskunft gibt.
-5
-
-Wird das sprachliche Anforderungsprofil gemäss Absatz 1 nicht erreicht, wird
-der Gesuchstellerin oder dem Gesuchsteller der Besuch eines Sprachkurses
-empfohlen.
-6
-
-Die Kosten der Sprachstandanalyse und der Sprachkurse gehen vollumfänglich zulasten der Gesuchstellerinnen und Gesuchsteller.
-7
-
-Von der Sprachstandanalyse befreit sind:
+Vom Einbürgerungstest befreit sind
 
 a
-
-Gesuchstellerinnen und Gesuchsteller, welche die Amtssprache des jeweiligen Verwaltungskreises als Muttersprache beherrschen,
 b
+
 Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind,
+Personen, die während mindestens fünf Jahren die obligatorische Schule
+nach schweizerischem Lehrplan besucht haben,
 c
-Personen, die in der Schweiz während gesamthaft mindestens drei
-Jahren ohne Unterbruch einen Bildungsgang in der Volksschule, auf der
-Sekundarstufe II oder der Tertiärstufe in der Amtssprache des jeweiligen
-Verwaltungskreises absolviert haben,
-d
-Personen, die eine Sprachprüfung in der Amtssprache des jeweiligen Verwaltungskreises auf dem Niveau B1 (mündlich) bzw. A2 (schriftlich) des
-GER erfolgreich bestanden haben.
-8
-Der besonderen Situation von Personen, die geistig behindert sind, nicht lesen oder schreiben können oder das sprachliche Anforderungsprofil trotz absolviertem Sprachkurs nicht erreicht haben, ist Rechnung zu tragen.
-Art. 12
-Eintreten
+Personen, die eine Ausbildung auf Sekundarstufe II nach schweizerischem Lehrplan oder Tertiärstufe in der Schweiz abgeschlossen haben.
+5
+Die persönlichen Verhältnisse der Ausländerin oder des Ausländers nach Artikel 9 Buchstabe a, b und c Ziffer 1 der Verordnung vom 17. Juni 2016 über das
+Schweizer Bürgerrecht (eidgenössische Bürgerrechtsverordnung, BüV) 1) sind in
+klar begründeten Fällen angemessen zu berücksichtigen.
+Art. 8
+Durchführung des Einbürgerungstests
 1
-Auf das Einbürgerungsgesuch wird eingetreten, wenn der Nachweis erbracht
-ist, dass sowohl die örtliche Zuständigkeit als auch die bundesrechtlichen und
-kantonalen Wohnsitzerfordernisse erfüllt sind. *
+Die Gemeinden sorgen dafür, dass die Einbürgerungstests mindestens dreimal jährlich durchgeführt werden. Sie können diese zusammen mit anderen
+Gemeinden durchführen oder an öffentliche oder private Anbieterinnen und Anbieter delegieren.
 2
 
-Sind die kantonalen Wohnsitzerfordernisse nicht erfüllt, kann das Einbürgerungsverfahren eingeleitet werden, wenn die Bewilligung gemäss Artikel 8 Absatz 3 KBüG1) vorliegt. Das begründete Gesuch um Erteilung dieser Bewilligung ist im Einvernehmen mit der betroffenen Person von der Gemeinde beim
-Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) zu
-stellen.
+Die Kosten für den Einbürgerungstest gehen vollumfänglich zulasten der Ausländerinnen und Ausländer.
 
 1)
 
-BSG 121.1
+SR 141.01
+
+5
+
+121.111
+
+Art. 9
+
+Folgen des Bestehens oder Nichtbestehens des Einbürgerungstests
+1
+Über das erfolgreiche Bestehen des Einbürgerungstests wird eine Bestätigung ausgestellt.
+2
+
+Der Nachweis des erfolgreich bestandenen Einbürgerungstests befreit die
+Gemeinden und das MIP nicht von der Überprüfung des Vertrautseins mit den
+schweizerischen und örtlichen Lebensverhältnissen nach Artikel 12 Absatz 1
+Buchstabe b KBüG.
+3
+
+Wird der Einbürgerungstest nicht bestanden, wird den Ausländerinnen und
+Ausländern der Besuch eines Einbürgerungskurses empfohlen.
+Art. 10
+Schriftliche Erklärung (Selbstdeklaration)
+1
+Ausländerinnen und Ausländer bestätigen durch Unterzeichnung einer schriftlichen Erklärung auf dem amtlichen Formular,
+a
+
+dass sie die öffentliche Sicherheit und Ordnung nach Artikel 4 BüV beachten,
+b
+dass gegen sie keine strafrechtlichen Verurteilungen im Ausland wegen
+Vergehen oder Verbrechen vorliegen,
+c
+dass sie die Werte der Bundes- und Kantonsverfassung achten und
+d
+dass sie die Integration von Familienmitgliedern fördern.
+2
+Die Erklärung ist durch Ausländerinnen und Ausländer ab vollendetem 16. Altersjahr zu unterzeichnen.
+Art. 11
+
+Beachtung der öffentlichen Sicherheit und Ordnung im Bereich
+Straffälligkeit
+1
+Einträge im Strafregister-Informationssystem VOSTRA stehen einer Einbürgerung nach Massgabe von Artikel 4 BüV entgegen.
+2
+
+Ausländerinnen und Ausländer zwischen dem vollendeten 10. und 18. Altersjahr gelten zudem nicht als erfolgreich integriert, wenn sie in den letzten drei
+Jahren vor der Gesuchseinreichung oder während des Einbürgerungsverfahrens ein Vergehen oder Verbrechen begangen haben, zu dem sie rechtskräftig
+verurteilt worden sind.
+3
+
+Die Gemeinden prüfen die Beachtung der öffentlichen Sicherheit und Ordnung im Bereich Straffälligkeit bei volljährigen Ausländerinnen und Ausländern
+aufgrund des Strafregisterauszugs für Privatpersonen sowie bei Ausländerinnen und Ausländern zwischen dem vollendeten 10. und 25. Altersjahr aufgrund
+des Voraktenverzeichnisses der Jugendanwaltschaft.
+
+121.111
+
+6
+
+4
+
+Die Gemeinden können unter Beilage einer Kopie des Einbürgerungsgesuchs
+und des eingereichten Strafregisterauszugs für Privatpersonen beim MIP
+schriftlich Auskunft über allfällige Einträge im Strafregister-Informationssystem
+VOSTRA verlangen, die für das hängige Einbürgerungsverfahren von Bedeutung sein können.
+Art. 12
+Sprachkenntnisse und -nachweis
+1
+Gute Kenntnisse der Amtssprache im Sinne von Artikel 12 Absatz 1 Buchstabe d KBüG liegen vor, wenn die Ausländerin oder der Ausländer über Sprachkompetenzen auf dem Niveau B1 (mündlich) und A2 (schriftlich) des Gemeinsamen Europäischen Referenzrahmens für Sprachen des Europarates (GER)
+verfügt.
+2
+
+Ausländerinnen und Ausländer haben die erforderlichen Sprachkenntnisse im
+Sinne von Absatz 1 durch einen vom Staatssekretariat für Migration anerkannten Sprachnachweis zu belegen.
+3
+
+Der Sprachnachweis nach Absatz 2 gilt als erbracht, wenn eine der Voraussetzungen nach Artikel 6 Absatz 2 BüV erfüllt wird.
+4
+
+Die persönlichen Verhältnisse der Ausländerin oder des Ausländers nach Artikel 9 Buchstabe a, b und c Ziffer 1 BüV sind in klar begründeten Fällen angemessen zu berücksichtigen.
+5
+
+Die Kosten zur Erlangung des Sprachnachweises gehen vollumfänglich zulasten der Ausländerinnen und Ausländer.
+Art. 13
+Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung
+1
+Für die Beurteilung der Teilnahme am Wirtschaftsleben oder am Erwerb von
+Bildung sind Artikel 7 Absatz 1 und 2 BüV sowie Artikel 12 Absatz 1 Buchstabe
+c KBüG massgebend.
+2
+
+Die persönlichen Verhältnisse der Ausländerinnen und Ausländer nach Artikel
+9 Buchstabe a, b und c Ziffer 4 BüV sind in klar begründeten Fällen angemessen zu berücksichtigen. Die persönlichen Verhältnisse nach Artikel 9 Buchstabe c Ziffer 2 und 3 BüV sind nur insoweit zu berücksichtigen, als sie eine Einbürgerung unangemessen lange verunmöglichen, so dass damit eine besondere Härte verbunden ist.
+3
+
+Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, haften für gemeinsam bezogene Leistungen der Sozialhilfe solidarisch.
+
+7
+
+121.111
+
+4
+
+Leistungen der Sozialhilfe, die für minderjährige Familienmitglieder bezogen
+wurden, werden nicht im Sinne von Artikel 12 Absatz 1 Buchstabe c KBüG berücksichtigt.
+5
+
+Zurückbezahlte Leistungen der Sozialhilfe werden an die zuletzt bezogenen
+Leistungen angerechnet.
+Art. 14
+Einhaltung der finanziellen Verpflichtungen
+1
+Ausländerinnen und Ausländer haben ihren finanziellen Verpflichtungen nachzukommen. Der Nachweis erfolgt durch Vorlage von Betreibungsregisterauszügen der Aufenthaltsorte der letzten fünf Jahre.
+2
+
+Die Betreibungsregisterauszüge dürfen in den letzten fünf Jahren vor Gesuchseinreichung und während des Einbürgerungsverfahrens keine offenen
+Verlustscheine und keine offenen Betreibungen aufweisen.
+3
+
+Betreibungen, gegen die Rechtsvorschlag erhoben worden ist, sind nicht zu
+berücksichtigen, sofern der Rechtsvorschlag vor mehr als einem Jahr erfolgt
+ist und die Gläubigerin oder der Gläubiger keine Bemühungen unternommen
+hat, den Rechtsvorschlag zu beseitigen.
+4
+
+Definitiv veranlagte, offene Steuerschulden stehen einer Einbürgerung entgegen, wenn keine Abzahlungsvereinbarung mit der Steuerbehörde vorliegt oder
+die Vereinbarung nicht eingehalten wird.
+5
+
+Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, haften für finanzielle Verpflichtungen solidarisch.
+
+2.2.2 Verfahren
+Art. 15
+Gesuch
+1
+Das Einbürgerungsgesuch ist auf dem amtlichen Gesuchsformular zusammen mit den erforderlichen Unterlagen bei der Gemeinde einzureichen, um deren Bürgerrecht ersucht wird.
+2
+
+Ausländerinnen und Ausländer sowie die Gemeinden sind verpflichtet, das
+vom MIP zur Verfügung gestellte amtliche Formular zu verwenden.
+Art. 16
+Erforderliche Gesuchsunterlagen
+1
+Dem Einbürgerungsgesuch sind folgende Unterlagen beizulegen:
+a
+
+Bestätigung über den registrierten Personenstand für ausländische
+Staatsangehörige und Staatenlose ausgestellt durch ein schweizerisches
+Zivilstandsamt,
+
+121.111
+
+8
+
+b
+c
+d
+
+Kopie der Niederlassungsbewilligung,
+Kopie des Reisepasses oder der Identitätskarte,
+Wohnsitz- oder Aufenthaltsnachweise für den für die Einbürgerung relevanten Zeitraum nach Artikel 9 BüG und Artikel 11 KBüG unter Nachweis
+der jeweiligen Aufenthaltstitel,
+e
+Strafregisterauszug für Privatpersonen (ab Volljährigkeit),
+f
+Auszüge aus den Betreibungsregistern der Aufenthaltsorte der letzten fünf
+Jahre und, sofern verheiratet oder in eingetragener Partnerschaft lebend,
+auch von der Ehegattin oder vom Ehegatten bzw. von der eingetragenen
+Partnerin oder vom eingetragenen Partner (ab Volljährigkeit),
+g
+Bestätigung über die Bezahlung der Steuern (ab Volljährigkeit),
+h
+Bestätigung über das aktuelle Arbeitsverhältnis, die Ausbildung oder den
+Bezug von Leistungen der Sozialversicherungen (ab dem vollendeten 15.
+Altersjahr),
+i
+Nachweis über den Bezug oder Nichtbezug von Leistungen der Sozialhilfe
+in den letzten zehn Jahren vor Gesuchseinreichung oder über deren
+Rückzahlung (ab Volljährigkeit),
+k
+Bestätigung über den erfolgreichen Abschluss des Einbürgerungstests,
+l
+Nachweis der guten Kenntnisse der Amtssprache des jeweiligen Verwaltungskreises nach Artikel 12,
+m unterzeichnete schriftliche Erklärung nach Artikel 10.
+2
+Die Gemeinden bestimmen, welche weiteren Unterlagen dem Gesuch beizulegen sind.
+Art. 17
+Verfahrenssprache
+1
+Die Verfahrenssprache richtet sich nach der für die Einbürgerung massgebenden Amtssprache nach Artikel 12 Absatz 1 Buchstabe d KBüG.
+Art. 18
+Ablauf
+1
+Die Gemeinden treffen die nach kantonalen Vorgaben für die Integrationsprüfung erforderlichen Erhebungen, führen mit den Ausländerinnen und Ausländern ein Einbürgerungsgespräch und prüfen die Einbürgerungsvoraussetzungen.
+2
+
+Sie halten die für die Einbürgerung massgebenden Sachverhalte im amtlichen
+Erhebungsbericht fest. Dieser wird auf Verlangen des MIP aktualisiert. Die
+massgebenden Sachverhalte sind bei minderjährigen Kindern dem Alter und
+Entwicklungsstand entsprechend im Erhebungsbericht festzuhalten.
 
 9
 
 121.111
 
-Art. 13
-Abklärungen und Antrag
-1
-Die zuständige Stelle der Gemeinde klärt insbesondere ab, ob die Gesuchstellerin oder der Gesuchsteller
-a
-b
-
-in die schweizerischen Verhältnisse eingegliedert ist,
-mit den schweizerischen Lebensgewohnheiten, Sitten und Gebräuchen
-vertraut ist,
-c
-die schweizerische Rechtsordnung beachtet sowie
-d
-die innere und äussere Sicherheit der Schweiz nicht gefährdet.
-2
-Die Abklärungen erstrecken sich auf alle in die Einbürgerung eines Elternteils
-einzubeziehenden minderjährigen Kinder. Wenn sie das 16. Altersjahr zurückgelegt haben oder diese Altersgrenze voraussichtlich noch während des Verfahrens erreichen, ist für sie ein separater Bericht gemäss Artikel 3 zu erstellen. *
 3
 
-Gestützt auf die Erhebungen stellt die zuständige Stelle der Gemeinde dem
-Gemeinderat Antrag über die Zusicherung des Gemeindebürgerrechts.
+Sie leiten die rechtskräftigen Entscheide über die Zusicherung des Gemeindebürgerrechts oder deren Verweigerung mit den vollständigen Verfahrensakten an das MIP weiter.
 4
 
-Das Gesuch kann im Einvernehmen mit den betroffenen Personen für höchstens zwei Jahre eingestellt werden, wenn die Voraussetzungen für die Einbürgerung noch nicht vollumfänglich erfüllt sind.
-Art. 14
-Zusicherung des Gemeindebürgerrechts
+Das MIP prüft das Gesuch nach kommunalen Zusicherungen, trifft allenfalls
+weitere Erhebungen und holt die eidgenössische Einbürgerungsbewilligung
+ein.
+5
+
+Die Gemeinden sind verpflichtet, für den Erhebungsbericht sowie den Entscheid über die Zusicherung des Gemeindebürgerrechts die vom MIP zur Verfügung gestellten amtlichen Formulare zu verwenden.
+Art. 19
+Einbürgerungsgespräch
 1
-Der Gemeinderat sichert das Gemeindebürgerrecht unter Vorbehalt der Erteilung des Kantonsbürgerrechts zu.
+Das Einbürgerungsgespräch wird in den Amtsräumen individuell durchgeführt
+und ist zu protokollieren.
 2
 
-Wird das Gemeindebürgerrecht zugesichert, ist das Gesuch mit allen Unterlagen unverzüglich dem Amt für Migration und Personenstand (Zivilstands- und
-Bürgerrechtsdienst) zur weiteren Bearbeitung zuzustellen.
+Es ist bei Kindern ab dem 12. Altersjahr dem Alter und Entwicklungsstand entsprechend durchzuführen.
 3
 
-Wird die Zusicherung des Gemeindebürgerrechts verweigert, ist die begründete Verfügung der Gesuchstellerin oder dem Gesuchsteller zu eröffnen und
-dem Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) zur Kenntnis zu bringen. Die Gesuchstellerin oder der Gesuchsteller
-kann in diesen Fällen erst bei veränderter Sach- oder Rechtslage erneut ein
-Einbürgerungsgesuch stellen.
+Die Gemeinde prüft die Identität der Ausländerinnen und Ausländer anhand
+des Reisepasses, der Identitätskarte oder in Ausnahmefällen auf andere geeignete Weise.
+Art. 20
+Wegzug während des Verfahrens
+1
+Verlegt eine Ausländerin oder ein Ausländer den Aufenthalt vor Zusicherung
+des Gemeindebürgerrechts in eine andere Gemeinde, wird das Gesuch gegenstandslos.
+2
+
+Verlegt sie oder er den Aufenthalt nach Zusicherung des Gemeindebürgerrechts in eine andere Gemeinde, bleibt der Kanton Bern für die Erteilung des
+Kantonsbürgerrechts zuständig.
+3
+
+Mit der Beendigung des Aufenthalts in der Schweiz nach Artikel 33 Absatz 3
+BüG wird das Gesuch gegenstandslos.
+
+2.3 Gemeinsame Bestimmungen
+Art. 21
+Behandlungsfristen
+1
+Die Gemeinden entscheiden über die Zusicherung des Bürgerrechts in der
+Regel innerhalb von zwölf Monaten nach Eingang der vollständigen Gesuchsunterlagen.
 
 121.111
 
 10
 
-Art. 15
-Eidgenössische Einbürgerungsbewilligung
-1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) holt die Einbürgerungsbewilligung des Bundesamtes für Migration ein
-(Art. 13 des Bundesgesetzes vom 29. September 1952 über Erwerb und Verlust des Schweizer Bürgerrechts [Bürgerrechtsgesetz, BüG1)].
-Art. 16
-Erteilung des Kantonsbürgerrechts
-1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) prüft die Einbürgerungsgesuche auf die formellen und materiellen Einbürgerungsvoraussetzungen. *
 2
 
-Das Kantonsbürgerrecht wird gestützt auf die Zusicherung des Gemeindebürgerrechts und auf die Einbürgerungsbewilligung des Bundes mit Verfügung der
-Polizei- und Militärdirektion erteilt.
+Für den Kanton gilt die gleiche Behandlungsfrist ab Erhalt des rechtskräftigen
+Zusicherungsentscheids sowie der vollständigen Verfahrensakten von den
+Gemeinden.
 3
 
-Mit der Erteilung des Kantonsbürgerrechts erwirbt die betroffene Person
-gleichzeitig das ihr zugesicherte Gemeindebürgerrecht und damit das Schweizer Bürgerrecht.
-4
-
-Wird die Erteilung des Kantonsbürgerrechts verweigert, ist die begründete
-Verfügung der Gesuchstellerin oder dem Gesuchsteller zu eröffnen und der
-Gemeinde, bei der das Gesuch eingereicht worden ist, zur Kenntnis zu bringen.
-
-4 Abschluss des Verfahrens
-Art. 17
-Amtliche Mitteilungen
+Während der Sistierung des Verfahrens und der Gesuchsbehandlung durch
+die Bundesbehörde ruhen die Behandlungsfristen.
+Art. 22
+Sistierung
 1
-Die Einbürgerung wird vom Amt für Migration und Personenstand (Zivilstandsund Bürgerrechtsdienst) mitgeteilt
+Die Gemeinden und der Kanton können das Verfahren mit Zustimmung der
+Gesuchstellerin oder des Gesuchstellers jeweils einmalig für höchstens zwei
+Jahre sistieren, wenn ein anderes Verfahren Auswirkungen auf die Einbürgerungsvoraussetzungen hat.
+Art. 23
+Mitteilungen
+1
+Das MIP teilt mit
 a
+
+den Einbürgerungsgemeinden oder Einburgerungsgemeinden den
+rechtskräftigen Entscheid über die Einbürgerung oder Einburgerung,
 b
-
-der Einbürgerungsgemeinde,
-dem für die Beurkundung der Einbürgerung zuständigen Zivilstandsamt.
+dem für die Beurkundung zuständigen Zivilstandsamt die rechtskräftige
+Einbürgerung oder Einburgerung,
+c
+dem Staatssekretariat für Migration den rechtskräftigen Entscheid über
+die Einbürgerung.
 2
-Die eingereichten Urkunden über den Personenstand werden vom Zivilstandsamt als Beleg zur Beurkundung der Einbürgerung aufbewahrt. Das Gesuch wird mit allen anderen Unterlagen der Gemeinde zurückgesandt, bei der
-es eingereicht worden war.
-Art. 18
-Einbürgerungsurkunde
-1
-Die Gemeinde fertigt die Einbürgerungsurkunde aus und überreicht sie gestützt auf die Mitteilung nach Artikel 17 Absatz 1 Buchstabe a.
-1)
+Die Gemeinde teilt der Gesuchstellerin oder dem Gesuchsteller die
+rechtskräftige Einbürgerung oder Einburgerung mit.
 
-SR 141.0
+3 Entlassung
+Art. 24
+Gesuch
+1
+Das Gesuch um Entlassung aus dem Bürgerrecht einer Einwohnergemeinde
+oder gemischten Gemeinde ist beim MIP einzureichen.
+2
+
+Das Gesuch um Entlassung aus dem Burgerrecht ist bei der Burgergemeinde
+einzureichen.
+Art. 25
+Mitteilungen
+1
+Die Burgergemeinde teilt dem MIP die rechtskräftige Entlassung aus dem
+Burgerrecht unter Beilage der vollständigen Verfahrensakten mit.
+2
+
+Das MIP teilt dem für die Beurkundung zuständigen Zivilstandsamt die
+rechtskräftige Entlassung aus dem Bürgerrecht oder Burgerrecht mit.
 
 11
 
 121.111
 
-Art. 19
-Archivierung der Akten
+4 Aktenaufbewahrung und -einsicht sowie Gebühren
+Art. 26
+Aktenaufbewahrung und -einsicht
 1
-Die Einbürgerungsakten werden von der Gemeinde archiviert, deren Bürgerrecht die Person erworben hat.
+Die Akten von Einbürgerungs- und Einburgerungsverfahren sowie von Entlassungsverfahren werden durch das MIP aufbewahrt.
 2
 
-Die Einbürgerungsakten sind während fünfzig Jahren aufzubewahren. Nach
-Ablauf dieser Frist sind sie innert eines Jahres zu vernichten. Vorbehalten bleiben besondere Aufbewahrungsvorschriften sowie die Vorschriften über die öffentlichen Archive.
+Die Gemeinden können kostenfrei in die Akten Einsicht nehmen, die ihre
+Gemeinde betreffen.
+Art. 27
+Gebühren
+1
+Die Gemeinden stellen der Gesuchstellerin oder dem Gesuchsteller die kommunalen und kantonalen Gebühren gemeinsam in Rechnung, nachdem das
+Gemeindebürgerrecht oder Gemeindeburgerrecht zugesichert worden ist.
+2
+
+Das Einbürgerungsverfahren wird erst dann fortgesetzt, wenn die in Rechnung gestellten Gebühren bezahlt worden sind.
+3
+
+Das MIP fordert mindestens einmal jährlich die von den Gemeinden erhobenen kantonalen Gebühren bei den Gemeinden ein.
+4
+
+Die kantonalen Gebührensätze richten sich nach der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung,
+GebV)1).
 
 5 Schlussbestimmungen
-Art. 20
+Art. 28
 Änderung eines Erlasses
 1
-Der Anhang VA der Verordnung vom 22. Februar 1995 über die Gebühren der
-Kantonsverwaltung (Gebührenverordnung, GebV1)) wird wie folgt geändert:
-Art. 21
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)2) wird geändert.
+Art. 29
 Aufhebung eines Erlasses
 1
-Die Verordnung vom 22. Januar 1997 über das Einbürgerungsverfahren (Einbürgerungsverordnung, EbüV) (BSG 121.111) wird aufgehoben.
-Art. 22
+Die Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung, EbüV) (BSG 121.111) wird aufgehoben.
+Art. 30
 Inkrafttreten
 1
-Diese Verordnung tritt am 1. Juni 2006 in Kraft.
-
-T1 Übergangsbestimmungen der Änderung vom 12.08.2009 *
-Art. T1-1 *
-1
-Gesuche, die bei der Gemeinde vor dem Inkrafttreten dieser Änderung eingereicht worden sind, werden nach bisherigem Recht beurteilt.
-2
-
-Die durch Gesuche gemäss Abs. 1 eingeleiteten Verfahren sind durch die
-Gemeindebehörde binnen zwei Jahren nach Inkrafttreten dieser Änderung abzuschliessen.
-
-T2 Übergangsbestimmungen der Änderung vom 15.08.2012 *
-Art. T2-1 *
-1
-Gesuche, die bei der Gemeinde vor dem Inkrafttreten dieser Änderung eingereicht worden sind, werden nach bisherigem Recht beurteilt.
+Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 1)
+2)
 
+BSG 154.21
 BSG 154.21
 
 121.111
+Bern, 20. September 2017
 
 12
-
-2
-
-Die durch Gesuche gemäss Abs. 1 eingeleiteten Verfahren sind durch die
-Gemeindebehörde binnen zwei Jahren nach Inkrafttreten dieser Änderung abzuschliessen.
-
-T3 Übergangsbestimmungen der Änderung vom 23.04.2014 *
-Art. T3-1 *
-1
-Gesuche, die bei der Einbürgerungsgemeinde vor dem Inkrafttreten dieser
-Änderung vollständig mit den Unterlagen nach Artikel 11 eingereicht worden
-sind, werden hinsichtlich des erforderlichen Sprachniveaus nach bisherigem
-Recht beurteilt.
-
-Bern, 1. März 2006
-
 Im Namen des Regierungsrates
-Der Präsident: Annoni
-Der Staatsschreiber: Nuspliger
+Der Präsident: Pulver
+Der Staatsschreiber: Auer
 
 13
 
@@ -587,179 +590,19 @@ Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
 Beschluss
-01.03.2006
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
+20.09.2017
 
 Inkrafttreten
-01.06.2006
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
+01.01.2018
 
 Element
 Erlass
-Art. 3
-Art. 4 Abs. 2
-Art. 6 Abs. 1, e
-Art. 11 Abs. 2, f
-Art. 11 Abs. 3
-Art. 12 Abs. 1
-Titel T1
-Art. T1-1
-Art. 11 Abs. 2, g
-Art. 11a
-Art. 11b
-Art. 11c
-Art. 11d
-Art. 11e
-Titel T2
-Art. T2-1
-Art. 4 Abs. 3
-Art. 6 Abs. 2
-Art. 8 Abs. 2
-Art. 11 Abs. 3
-Art. 13 Abs. 2
-Art. 1 Abs. 1
-Art. 2
-Art. 3 Abs. 2
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 11a Abs. 6
-Art. 11e
-Art. 16 Abs. 1
-Titel T3
-Art. T3-1
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
-06-36
-09-92
-09-92
-09-92
-09-92
-09-92
-09-92
-09-92
-09-92
-12-63
-12-63
-12-63
-12-63
-12-63
-12-63
-12-63
-12-63
-12-97
-12-97
-12-97
-12-97
-12-97
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
+17-046
 
 121.111
 
@@ -768,175 +611,15 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
-Art. 1 Abs. 1
-Art. 2
-Art. 3
-Art. 3 Abs. 2
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 6 Abs. 1, e
-Art. 6 Abs. 2
-Art. 8 Abs. 2
-Art. 11 Abs. 2
-Art. 11 Abs. 2, f
-Art. 11 Abs. 2, g
-Art. 11 Abs. 3
-Art. 11 Abs. 3
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 11a
-Art. 11a Abs. 6
-Art. 11b
-Art. 11c
-Art. 11d
-Art. 11e
-Art. 11e
-Art. 12 Abs. 1
-Art. 13 Abs. 2
-Art. 16 Abs. 1
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
 
 Beschluss
-01.03.2006
-23.04.2014
-23.04.2014
-12.08.2009
-23.04.2014
-12.08.2009
-24.10.2012
-12.08.2009
-24.10.2012
-24.10.2012
-23.04.2014
-12.08.2009
-15.08.2012
-12.08.2009
-24.10.2012
-23.04.2014
-23.04.2014
-15.08.2012
-23.04.2014
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-23.04.2014
-12.08.2009
-24.10.2012
-23.04.2014
-12.08.2009
-12.08.2009
-15.08.2012
-15.08.2012
-23.04.2014
-23.04.2014
+20.09.2017
 
 Inkrafttreten
-01.06.2006
-01.07.2014
-01.07.2014
-01.01.2010
-01.07.2014
-01.01.2010
-01.01.2013
-01.01.2010
-01.01.2013
-01.01.2013
-01.07.2014
-01.01.2010
-01.01.2014
-01.01.2010
-01.01.2013
-01.07.2014
-01.07.2014
-01.01.2014
-01.07.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.07.2014
-01.01.2010
-01.01.2013
-01.07.2014
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
-01.07.2014
-01.07.2014
+01.01.2018
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
-06-36
-14-45
-14-45
-09-92
-14-45
-09-92
-12-97
-09-92
-12-97
-12-97
-14-45
-09-92
-12-63
-09-92
-12-97
-14-45
-14-45
-12-63
-14-45
-12-63
-12-63
-12-63
-12-63
-14-45
-09-92
-12-97
-14-45
-09-92
-09-92
-12-63
-12-63
-14-45
-14-45
+17-046

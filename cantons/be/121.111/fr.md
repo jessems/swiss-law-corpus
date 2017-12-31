@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "121.111"
-title: "Verordnung über das Einbürgerungsverfahren"
+title: "Verordnung über das Kantons- und Gemeindebürgerrecht"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/129562/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -14,587 +14,602 @@ format: "pdf"
 121.111
 
 Ordonnance
-sur la procédure de naturalisation et d'admission au droit de cité
-(Ordonnance sur la naturalisation, ONat)
-du 01.03.2006 (état au 01.07.2014)
+sur le droit de cité cantonal et le droit de cité communal (Ordonnance sur
+le droit de cité, ODC)
+du 20.09.2017 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 13, 14, alinéa 7 et 15, alinéa 3 de la loi du 9 septembre 1996 sur
-le droit de cité cantonal et le droit de cité communal (LDC 1)),
+vu les articles 22, alinéa 3 et 29 de la loi du 13 juin 2017 sur le droit de cité
+cantonal et le droit de cité communal (loi sur le droit de cité, LDC) 1),
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
-1 Dispositions générales
+1 Généralités
 Art. 1
+Objet
+1
+La présente ordonnance contient les dispositions d'exécution de la LDC.
+2
+
+Elle règle en particulier les compétences et concrétise et complète les conditions applicables à l'acquisition et à la perte des droits de cité cantonal et communal ainsi que la procédure.
+Art. 2
+Compétences
+1
+La Direction de la police et des affaires militaires a compétence pour
+a
+b
+
+octroyer le droit de cité cantonal en vertu de l'article 22, alinéa 3 LDC;
+annuler une naturalisation ordinaire (art. 36, al. 3 de la loi du 20 juin 2014
+sur la nationalité suisse, LN2)).
+2
+L'Office de la population et des migrations (OPM) a compétence pour
+a
+b
+c
+
+1)
+
+traiter les demandes formulées sur la base des articles 3, alinéa 2 et 31
+LDC;
+approuver les décisions communales en vertu de l'article 8, alinéa 2 LDC;
+informer les communes en vertu de l'article 15, alinéa 2 LDC;
+
+RSB 121.1
+RS 141.0
+* Tableaux des modifications à la fin du document
+17-046
+2)
+
+121.111
+d
+
+e
+f
+g
+h
+i
+k
+l
+
+2
+
+instruire la procédure et rendre un préavis favorable quant à l'octroi du
+droit de cité cantonal sur la base de l'article 16, alinéas 1 et 2 LDC de
+même que coordonner la procédure avec l'autorité fédérale et requérir
+l'autorisation fédérale de naturalisation (art. 13, al. 2 LN);
+émettre un avis à l'intention de l'autorité fédérale en cas de naturalisation
+facilitée (art. 25 LN) et de réintégration (art. 29 LN);
+déterminer le droit de cité communal en cas de naturalisation facilitée (art.
+22, al. 2 LN);
+réaliser des enquêtes sur mandat de l'autorité fédérale (art. 34 LN);
+prononcer la libération de la nationalité suisse en vertu de l'article 37, alinéa 2 LN et du droit de cité cantonal et communal en vertu de l'article 23,
+alinéa 1 LDC;
+approuver le retrait de la nationalité suisse (art. 42 LN);
+déterminer le droit de cité en cas de doute sur les droits de cité communal
+et cantonal d'une personne (art. 43, al. 1 LN);
+recourir contre les décisions rendues par les autorités administratives de
+la Confédération en matière de droit de cité (art. 47, al. 2 LN).
+
+Art. 3
+Droit de cité en cas de une fusion de communes
+1
+Les demandes formulées sur la base des articles 3, alinéa 2 et 31 LDC
+doivent être soumises par écrit à l'OPM, au moyen du formulaire officiel accompagné d'une copie du passeport ou de la carte d'identité.
+2
+
+Les personnes qui sont mariées ou liées par un partenariat enregistré et possèdent le même lieu d'origine peuvent déposer une demande individuelle ou
+conjointe.
+3
+
+Les enfants peuvent être inclus dans la demande de leurs parents ou de l'un
+d'eux
+a
+b
+
+s'ils sont mineurs au moment du dépôt de cette dernière;
+s'ils ont le même droit de cité que le ou les parents déposant la demande
+et
+c
+si les personnes titulaires de l'autorité parentale ont donné leur accord.
+4
+À partir de l'âge de 16 ans révolus, les enfants mineurs doivent faire part de
+leur volonté par écrit.
+
+3
+
+121.111
+
+2 Naturalisations ordinaires
+2.1 Personnes de nationalité suisse
+Art. 4
 Demande
 1
-Toute demande de naturalisation ou d’admission au droit de cité doit être déposée au moyen du formulaire officiel et adressée avec l’ensemble des documents requis à la commune dont le droit de cité est sollicité (commune de naturalisation). *
+La demande d'admission au droit de cité ou au droit de bourgeoisie doit être
+déposée auprès de la commune concernée au moyen du formulaire officiel accompagné des documents requis.
 2
 
-Les personnes mariées et celles qui vivent sous le régime d’un partenariat
-enregistré peuvent présenter une demande commune.
+Les personnes de nationalité suisse et les communes doivent utiliser le formulaire officiel mis à leur disposition par l'OPM.
 3
 
-Aucun dossier incomplet ne sera accepté.
-
-4
-
-La commune qui souhaite octroyer un droit de cité d'honneur se charge de
-présenter la demande. La personne concernée donne son consentement et remet les actes d'état civil requis.
-Art. 2 *
-Actes, pièces d’identité et attestations
-1
-Le dossier de demande de naturalisation ou d’admission au droit de cité comporte les originaux de tous les actes, pièces d’identité et attestations requis,
-pour autant que la présente ordonnance n’en dispose pas autrement.
-
-1)
-
-RSB 121.1
-* Tableaux des modifications à la fin du document
-06-36
-
-121.111
-
-2
-
-Art. 3 *
-Rapport, renseignements et obligation d’annoncer
-1
-La commune établit un rapport détaillé sur la base des documents remis et de
-l’enquête réalisée conformément aux recommandations du Service de l’état civil et des naturalisations du canton de Berne en matière de procédure de naturalisation. Elle se prononce sur l’aptitude des requérants et requérantes à être
-naturalisés.
-2
-
-Les requérants et requérantes sont tenus de communiquer aux autorités compétentes tous les renseignements nécessaires concernant leur curriculum vitae, leur état civil, leur situation familiale ainsi que leurs éventuels antécédents
-judiciaires et dettes, et d’indiquer s’ils bénéficient de prestations de l’aide sociale, ou s’ils en ont bénéficié au cours des dix années qui précèdent leur de mande. *
-3
-
-Le requérant ou la requérante doit informer au plus tôt la commune auprès de
-laquelle la demande a été déposée lorsque les événements suivants surviennent au cours de la procédure, et fournir les documents s’y rapportant, ceci
-afin de permettre à la commune de corriger le formulaire ou d’en informer l’Office de la population et des migrations (Service de l’état civil et des naturalisations) si la demande lui a déjà été transmise:
+La demande d'admission au droit de cité ou au droit de bourgeoisie doit être
+accompagnée des documents suivants:
 a
+
+certificat individuel d'état civil (pour les personnes seules), certificat de famille (pour les personnes mariées) ou certificat de partenariat (pour les
+personnes liées par un partenariat enregistré),
 b
-c
-
-changement d’état civil ou de la situation familiale,
-séjour à l’étranger de plus de six mois,
-départ de la commune.
+copie du passeport ou de la carte d'identité.
 4
-L’interrogatoire du requérant ou de la requérante se déroule dans les locaux
-de l'administration et dans le respect de la vie privée. Les autorités commu nales peuvent renoncer à procéder à l’interrogatoire lorsqu’elles connaissent
-personnellement et de longue date le requérant ou la requérante et que rien ne
-s’oppose à l’approbation de la demande.
-Art. 4
-
-Emoluments
-1. Calcul
-1
-Un émolument couvrant les frais de traitement de la demande est perçu.
-2
-
-Les jeunes ressortissants et ressortissantes étrangers qui déposent leur demande en vertu de l’article 8, alinéa 2 LDC 1), ainsi que les enfants de onze ans
-révolus à quinze ans révolus qui se font naturaliser de façon autonome versent
-à la commune un émolument réduit, conformément à l’alinéa 1.. *
-
-1)
-
-RSB 121.1
-
-3
-
-121.111
-
-3
-
-Lorsque la demande concerne également des enfants mineurs, ceux-ci ne
-doivent pas verser d’émolument, même s’ils deviennent majeurs au cours de la
-procédure. *
-4
-
-Le canton renonce à percevoir un émolument lorsque le droit de cité est octroyé à titre honorifique.
-5
-
-Les émoluments perçus par le canton et la Confédération sont pour le reste
-fixés conformément aux ordonnances en la matière.
+Les communes déterminent les autres documents qui doivent être joints à la
+demande.
 Art. 5
-2. Perception
+Attestation du lien étroit
 1
-Une fois le droit de cité communal définitivement octroyé ou définitivement
-promis ou après que le rejet de la demande est entré en force de chose jugée,
-la commune facture les émoluments destinés aux autorités communales, cantonales et fédérales.
+Les personnes de nationalité suisse attestent de leur lien étroit avec la commune sur le formulaire officiel.
 2
 
-La procédure ne reprend son cours que lorsque les différents émoluments
-facturés ont été réglés.
-3
+a
+b
+c
 
-Les communes versent au moins une fois par année, avant la fin de l’année
-en cours, au Service de l’état civil et des naturalisations de l’Office de la popu lation et des migrations, les émoluments qu’elles ont perçus pour le compte du
-canton et de la Confédération pour les demandes acceptées.
+Le lien étroit résulte notamment
+d'une durée de résidence de plusieurs années,
+d'une relation familiale particulière, ou
+de prestations d'ordre professionnel, culturel ou social.
 
-2 Admission au droit de cité des ressortissants et ressortissantes
-suisses
 Art. 6
-Constitution du dossier
+Décision communale et transmission du dossier
 1
-Les ressortissants et ressortissantes suisses fournissent
-a
-
-un certificat individuel d’état civil s’il s’agit d’un particulier ou un certificat
-de famille s’il s’agit de conjoints ou des documents de même nature s’il
-s’agit d’un partenariat enregistré,
-b
-une attestation de domicile,
-c
-un extrait du casier judiciaire central,
-d
-un extrait du registre des poursuites et des faillites concernant les procédures en cours et les actes de défaut de biens délivrés dans les cinq dernières années,
-e * une attestation de paiement des impôts.
+Les communes consignent les faits déterminants pour l'admission au droit de
+cité ou au droit de bourgeoisie dans leur décision de préavis favorable.
 2
-Seuls un certificat individuel d’état civil et une attestation de domicile sont nécessaires pour les enfants mineurs compris dans la demande d’un de leurs parents. *
+
+Elles doivent utiliser le formulaire officiel mis à leur disposition par l'OPM pour
+rendre leur décision de préavis favorable à l'admission au droit de cité ou au
+droit de bourgeoisie.
+3
+
+Elles transmettent à l'OPM toutes les décisions finales entrées en force, accompagnées du dossier complet de la procédure.
 
 121.111
 
 4
 
+2.2 Personnes étrangères
+2.2.1 Conditions matérielles
 Art. 7
-Recevabilité
+Test de naturalisation en général
 1
-Une demande d’admission au droit de cité est recevable lorsqu’il est avéré
-a
-b
-
-que les conditions légales de résidence sont remplies, ou
-qu’une relation étroite avec la commune est établie.
-
-Art. 8
-Enquête et proposition
-1
-Le service communal compétent détermine si les autres conditions précisées
-à l’article 7 LDC sont remplies et propose au conseil communal ou à l’organe
-de la commune bourgeoise compétent d’octroyer ou de promettre le droit de cité communal ou le droit de bourgeoisie.
+Les personnes étrangères doivent passer un test de naturalisation organisé
+par la commune avant de déposer une demande auprès de cette dernière.
 2
 
-L’enquête concerne également tous les enfants mineurs compris dans la demande d’un de leurs parents. Un rapport séparé les concernant est établi
-conformément à l’article 3 s’ils ont déjà atteint l’âge de 16 ans révolus ou s’ils
-vont probablement l’atteindre au cours de la procédure. *
-3
-
-D’entente avec les personnes concernées, la demande peut être ajournée
-pendant deux ans au plus si les conditions d’admission au droit de cité ne sont
-pas encore intégralement remplies.
-Art. 9
-
-Octroi ou promesse d’octroi du droit de cité communal ou du droit
-de bourgeoisie
-1
-Le conseil communal ou l’organe de la commune bourgeoise compétent octroie le droit de cité communal ou le droit de bourgeoisie aux personnes ayant
-le droit de cité du canton de Berne.
-2
-
-Les ressortissants et ressortissantes suisses d’autres cantons se voient promettre le droit de cité communal ou le droit de bourgeoisie à la condition d’ob tenir le droit de cité cantonal.
-3
-
-En cas d’octroi ou de promesse d’octroi du droit de cité communal ou du droit
-de bourgeoisie, l’organe compétent transmet immédiatement le dossier complet au Service de l’état civil et des naturalisations de l’Office de la population
-et des migrations.
-4
-
-Si l’octroi ou la promesse d’octroi du droit de cité communal ou du droit de
-bourgeoisie sont refusés, la décision motivée doit être notifiée au requérant ou
-à la requérante, et le Service de l’état civil et des naturalisations de l’Office de
-la population et des migrations doit en être informé. En pareil cas, le requérant
-ou la requérante ne peut présenter une nouvelle demande d’admission au droit
-de cité que si la situation de fait ou de droit s’est modifiée.
-
-5
-
-121.111
-
-Art. 10
-Admission au droit de cité cantonal
-1
-La décision d'admission des ressortissants et ressortissantes suisses au droit
-de cité cantonal incombe à la Direction de la police et des affaires militaires,
-qui se fonde sur la promesse d’octroi du droit de cité communal ou du droit de
-bourgeoisie.
-2
-
-L’admission au droit de cité cantonal entraîne l’admission dans le même
-temps de la personne concernée au droit de cité communal promis.
-3
-
-Lorsqu’elle est admise au droit de cité cantonal, une personne qui s’est vu
-promettre l’octroi du droit de bourgeoisie d’une commune bourgeoise acquiert
-le droit de bourgeoisie en question, qui comprend le droit de cité de la com mune municipale correspondante.
-4
-
-Si l’admission au droit de cité cantonal est refusée, la décision motivée doit
-être notifiée au requérant ou à la requérante, et la commune auprès de laquelle
-la demande a été déposée doit en être informée.
-
-3 Naturalisation des ressortissants et ressortissantes étrangers
-Art. 11
-Constitution du dossier
-1
-Tout ressortissant étranger qui n’est pas encore enregistré dans les registres
-suisses doit faire enregistrer les données d’état civil le concernant auprès de
-l’office de l’état civil compétent avant de présenter une demande de naturalisation. Il fournira
-a
-b
-c
-
-un acte de naissance faisant apparaître sa filiation,
-un acte attestant de son nom actuel et de son état civil,
-un acte attestant du mariage ou du partenariat enregistré pour les couples
-qui présentent une demande commune,
-d
-un acte attestant de sa nationalité ou de son statut de réfugié,
-e
-une déclaration de données d’état civil non litigieuses, lorsque les données ne peuvent exceptionnellement être attestées.
-2
-La demande présentée à la commune de naturalisation sera accompagnée *
-a
-b
-c
-d
-
-d’un document de l’office de l’état civil compétent fournissant des renseignements sur l’état civil du requérant ou de la requérante,
-d’attestations de résidence pour la durée prescrite légalement,
-d’un relevé des lieux de résidence connus, des écoles fréquentées et des
-emplois occupés jusqu'alors,
-d’un extrait du casier judiciaire central,
-
-121.111
-
-6
-
-e
-
-d’un extrait du registre des poursuites et des faillites concernant les procédures en cours et les actes de défaut de biens délivrés dans les cinq
-dernières années,
-f * d’une attestation de paiement des impôts,
-g * d’une attestation de réussite du test de naturalisation visé à l’article 11a,
-h
-de documents attestant que la personne requérante n’a pas perçu de
-prestations d’aide sociale au cours des dix dernières années ou les a
-remboursées,
-i
-d’une attestation de bonnes connaissances de la langue de l’arrondissement administratif concerné au sens de l’article 11e,
-k
-d’une copie de l’autorisation d’établissement (permis C) et du passeport,
-du titre de voyage pour réfugiés ou de la carte d’identité.
-3
-Seuls un acte de naissance faisant apparaître la filiation, un acte attestant du
-nom actuel et de la nationalité sont nécessaires pour les enfants mineurs compris dans la demande d’un de leurs parents. La demande présentée aux autorités communales sera accompagnée d’une attestation de résidence et d’un relevé des lieux de résidence passés et des écoles fréquentées jusqu’alors. Les
-articles 11a ä 11e sont réservés. *
-4
-
-Les originaux des documents visés à l’alinéa 2, lettre i doivent être présentés
-à la commune de naturalisation lors de l’entretien personnel. *
-Art. 11a * Test de naturalisation
-1
-Dans le cadre de la procédure de naturalisation, les personnes étrangères
-doivent passer un test de naturalisation organisé par la commune.
-2
-
-Le test porte sur les thèmes suivants:
+Le test porte sur les sujets suivants:
 
 a
 
-géographie, histoire, langues, religions et jours fériés de la Suisse et du
-canton de Berne,
+géographie, histoire, langues, religions et jours de fête en Suisse et dans
+le canton de Berne,
 b
-démocratie, fédéralisme, droits et devoirs des citoyens et des citoyennes,
+aspects politiques et sociétaux, démocratie, fédéralisme, droits et devoirs
+des citoyens,
 c
 sécurité sociale, santé, travail et formation.
 3
-Les conditions générales applicables au test, à sa périodicité, aux objectifs
-d’apprentissage et au contenu abordé sont réglées en détail dans le guide sur
-la procédure de naturalisation publié par le Service de l’état civil et des naturalisations du canton de Berne.
+Le test de naturalisation doit être dispensé par écrit dans la langue officielle
+visée à l'article 12, alinéa 1, lettre d LDC. Il dure 90 minutes et est réussi en
+cas de réponse correcte à au moins 60 pour cent des questions.
 4
 
-Le test de naturalisation se fait par écrit dans la langue de l’arrondissement
-administratif concerné. Sa durée est de 90 minutes.
-5
-
-Les enfants âgés de moins de 16 ans au moment du dépôt de la demande
-sont dispensés du test de naturalisation.
-
-7
-
-121.111
-
-6
-
-La situation particulière des personnes présentant un handicap mental ou ne
-sachant pas lire ou écrire doit être prise en compte. *
-Art. 11b * Réussite du test
-1
-Le test est considéré comme réussi lorsqu’au moins 60 pour cent des questions ont reçu une réponse correcte. Une attestation de réussite, valable deux
-ans, est alors délivrée.
-2
-
-L’attestation de réussite ne dispense pas les communes de procéder à l’exa men d’aptitude visé à l’article 14, lettres a et b de la loi fédérale du 29 septembre 1952 sur l’acquisition et la perte de la nationalité suisse (loi sur la natio nalité, LN)1).
-Art. 11c * Echec
-1
-Le requérant ou la requérante qui ne réussit pas le test à sa première tenta tive doit suivre un cours de naturalisation organisé par la commune. Le cours
-compte douze à 18 leçons de 45 minutes.
-Art. 11d * Organisation du test et du cours
-1
-Les communes sont responsables de l’organisation du test et du cours de naturalisation. Elles peuvent s’associer entre elles pour les organiser ou déléguer
-cette tâche à des prestataires publics ou privés.
-2
-
-Les coûts du test et du cours sont intégralement pris en charge par les requérants et requérantes.
-Art. 11e * Connaissances linguistiques
-1
-Le requérant ou la requérante peut faire valoir de bonnes connaissances
-dans la langue officielle de l’arrondissement administratif concerné au sens de
-l’article 7, alinéa 3, lettre c de la Constitution cantonale 2) s’il dispose de compétences linguistiques correspondant aux niveaux B1 (oral) et A2 (écrit) du cadre
-européen commun de référence pour les langues (CECR) 3) défini par le
-Conseil de l’Europe.
-2
-
-La commune de naturalisation contrôle les connaissances linguistiques orales
-et écrites par un examen individuel d’une ou deux périodes de 45 minutes.
-
-1)
-2)
-3)
-
-RS 141.0
-RSB 101.1
-http://www.coe.int/t/dg4/linguistic/cadre1_FR.asp
-
-121.111
-
-8
-
-3
-
-Les communes peuvent s’associer entre elles pour l’organisation de l’examen
-des connaissances linguistiques ou déléguer cette tâche à des prestataires publics ou privés.
-4
-
-En cas de réussite de l’examen des connaissances linguistiques, une attestation est délivrée. Elle contient des informations sur les connaissances linguistiques à l’écrit ainsi qu’à l’oral du requérant ou de la requérante.
-5
-
-Si les exigences requises à l’alinéa 1 ne sont pas remplies, le requérant ou la
-requérante est invitée à suivre un cours de langue.
-6
-
-Les coûts de l’examen des connaissances linguistiques et des cours de
-langue sont intégralement pris en charge par le requérant ou la requérante.
-7
-
-Sont dispensés de l’examen des connaissances linguistiques
+Sont dispensées du test de naturalisation les personnes qui
 
 a
-
-les requérants et requérantes dont la langue maternelle est une langue officielle de l’arrondissement administratif concerné;
 b
-les enfants âgés de moins de 16 ans au moment du dépôt de la demande;
+
+sont âgées de moins de 16 ans au moment du dépôt de la demande;
+ont suivi l'école obligatoire selon un programme d'enseignement suisse
+pendant au moins cinq ans;
 c
-les personnes ayant suivi une formation en Suisse pendant au moins trois
-ans sans interruption à l’école obligatoire, au degré secondaire II ou au
-degré tertiaire dans la langue de l’arrondissement administratif concerné;
-d
-Les personnes ayant réussi un examen linguistique de niveaux B1 (oral)
-et A2 (écrit) du CECR dans la langue officielle de l’arrondissement administratif concerné.
-8
-La situation particulière des personnes présentant un handicap mental, ne sachant pas lire ou écrire ou ne remplissant pas les exigences linguistiques après
-avoir suivi un cours de langue doit être prise en compte.
-Art. 12
-Recevabilité
+ont suivi une formation du degré secondaire II selon un programme d'enseignement suisse ou une formation du degré tertiaire en Suisse.
+5
+Les circonstances personnelles de la personne étrangère au sens de l'article 9, lettres a, b et c, chiffre 1 de l'ordonnance fédérale du 17 juin 2016 sur
+sur la nationalité suisse (ordonnance sur la nationalité, OLN) 1) doivent être
+prises en compte de manière appropriée dans des cas dûment justifiés.
+Art. 8
+Organisation du test de naturalisation
 1
-Une demande de naturalisation est recevable lorsqu’il s’avère que la compétence à raison du lieu est donnée et que les conditions légales fédérales et
-cantonales de résidence sont remplies. *
+Les communes veillent à ce qu'un test de naturalisation soit organisé au
+moins trois fois par an. Elles peuvent s'associer pour accomplir cette tâche ou
+la déléguer à des prestataires publics ou privés.
 2
 
-Si les conditions légales cantonales de résidence ne sont pas remplies, la
-procédure de naturalisation peut être entamée pour autant que l’autorisation
-mentionnée à l’article 8, alinéa 3 LDC ait été délivrée. D’entente avec la personne concernée, la commune se charge de présenter la demande dûment
-motivée d’une telle autorisation au Service de l’état civil et des naturalisations
-de l’Office de la population et des migrations.
+Les coûts du test sont intégralement à la charge de la personne étrangère.
+
+Art. 9
+
+Conséquences de la réussite ou de l'échec au test de naturalisation
+1
+Une attestation est émise en cas de réussite au test de naturalisation.
+1)
+
+RS 141.01
+
+5
+
+121.111
+
+2
+
+L'attestation de réussite au test de naturalisation ne dispense pas les communes ni l'OPM de contrôler que la personne étrangère s'est familiarisée avec
+les conditions de vie suisses et locales conformément à l'article 12, alinéa 1,
+lettre b LDC.
+3
+
+En cas d'échec au test de naturalisation, la personne étrangère se voit recommander de suivre un cours de naturalisation.
+Art. 10
+Attestation écrite (déclaration personnelle)
+1
+Les personnes étrangères confirment, en signant une attestation écrite sur le
+formulaire officiel,
+a
+b
+
+qu'elles respectent la sécurité et l'ordre publics au sens de l'article 4 OLN;
+qu'elles n'ont pas été condamnées pénalement à l'étranger pour des
+crimes ou des délits;
+c
+qu'elles respectent les valeurs de la Constitution fédérale et de la Constitution cantonale et
+d
+qu'elles encouragent l'intégration des membres de leur famille.
+2
+L'attestation écrite doit être signée par toutes les personnes étrangères à partir de l'âge de 16 ans révolus.
+Art. 11
+
+Respect de la sécurité et de l'ordre publics sous l'angle de la délinquance
+1
+Les inscriptions au casier judiciaire informatisé VOSTRA visées à l'article 4
+OLN empêchent la naturalisation.
+2
+
+Les personnes étrangères âgées de 10 à 18 ans révolus ne sont pas considérées comme intégrées avec succès si elles ont commis un crime ou un délit au
+cours des trois années qui précèdent le dépôt de leur demande ou pendant la
+procédure de naturalisation et qu'elles ont fait l'objet d'une condamnation entrée en force.
+3
+
+Pour les personnes étrangères majeures, les communes contrôlent le respect
+de la sécurité et de l'ordre publics sous l'angle de la délinquance sur la base
+d'un extrait du casier judiciaire pour les particuliers; pour les personnes âgées
+de 10 à 25 ans révolus, elles se fondent également sur le bordereau des
+pièces du Ministère public des mineurs.
+
+121.111
+
+6
+
+4
+
+Les communes peuvent demander à l'OPM, par écrit et sur présentation
+d'une copie de la demande de naturalisation et de l'extrait du casier judiciaire
+pour les particuliers qui leur ont été remis, des informations sur d'éventuelles
+inscriptions dans le casier judiciaire informatisé VOSTRA qui pourraient revêtir
+une pertinence pour la procédure de naturalisation en cours.
+Art. 12
+Attestation des connaissances linguistiques
+1
+De bonnes connaissances de la langue officielle au sens de l'article 12, alinéa 1, lettre d LDC sont données lorsque la personne étrangère dispose de
+compétences linguistiques du niveau B1 à l'oral et A2 à l'écrit du Cadre européen commun de référence pour les langues (CECR) défini par le Conseil de
+l'Europe.
+2
+
+Les personnes étrangères doivent prouver qu'elles disposent des connaissances linguistiques visées à l'alinéa 1 au moyen d'une attestation reconnue
+par le Secrétariat d'État aux migrations.
+3
+
+La preuve au sens de l'alinéa 2 est réputée fournie lorsque l'une des conditions visées à l'article 6, alinéa 2 OLN est remplie.
+4
+
+Les circonstances personnelles de la personne étrangère au sens de l'article 9, lettres a, b et c, chiffre 1 OLN doivent être prises en compte de manière
+appropriée dans des cas dûment justifiés.
+5
+
+Les coûts liés à l'obtention de l'attestation des connaissances linguistiques
+sont intégralement à la charge de la personne étrangère.
+Art. 13
+Participation à la vie économique ou acquisition d'une formation
+1
+L'appréciation de la participation à la vie économique ou de l'acquisition d'une
+formation se fonde sur les articles 7, alinéas 1 et 2 OLN et 12, alinéa 1, lettre c
+LDC.
+2
+
+Les circonstances personnelles des personnes étrangères au sens de l'article 9, lettres a, b et c, chiffre 4 OLN doivent être prises en compte de manière
+appropriée dans des cas dûment justifiés. Celles au sens de l'article 9, lettre c,
+chiffres 2 et 3 doivent l'être uniquement lorsqu'elles empêchent une naturalisation pendant une durée inappropriée, donnant ainsi lieu à un cas de rigueur
+particulière.
+3
+
+Les personnes qui sont mariées ou liées par un partenariat enregistré assument solidairement les prestations d'aide sociale qu'elles ont perçues
+conjointement.
+
+7
+
+121.111
+
+4
+
+Les prestations d'aide sociale perçues pour des mineurs membres de la famille ne sont pas prises en compte sur la base de l'article 12, alinéa 1, lettre c
+LDC.
+5
+
+Les remboursements effectués sont portés en compensation des prestations
+le plus récemment perçues.
+Art. 14
+Respect des engagements financiers
+1
+Les personnes étrangères doivent respecter leurs engagements financiers.
+Pour en attester, elles présentent un extrait du registre des poursuites pour
+chaque lieu où elles ont séjourné pendant les cinq ans qui précèdent leur demande.
+2
+
+Les extraits du registre des poursuites ne doivent pas comporter d'actes de
+défaut de biens ni de poursuites en cours pour les cinq ans qui précèdent le
+dépôt de la demande ni durant la procédure de naturalisation.
+3
+
+Les poursuites qui ont fait l'objet d'une opposition ne sont pas prises en
+compte si cette dernière remonte à plus d'un an et que le créancier ou la créancière n'a rien entrepris pour l'écarter.
+4
+
+Les dettes d'impôt dues sur la base d'une taxation définitive empêchent la naturalisation si aucun accord de paiement n'a été conclu avec l'autorité fiscale
+ou qu'un accord existant n'est pas respecté.
+5
+
+Les personnes qui sont mariées ou liées par un partenariat enregistré assument solidairement leurs engagements financiers.
+
+2.2.2 Procédure
+Art. 15
+Demande
+1
+La demande de naturalisation doit être déposée auprès de la commune dont
+le droit de cité est sollicité au moyen du formulaire officiel accompagné des documents requis.
+2
+
+Les personnes étrangères et les communes doivent utiliser le formulaire officiel mis à leur disposition par l'OPM.
+Art. 16
+Documents à joindre à la demande
+1
+La demande de naturalisation doit être accompagnée des documents suivants:
+a
+
+attestation de l'état civil enregistré par un office de l'état civil suisse pour
+les personnes étrangères et les apatrides;
+
+121.111
+
+8
+
+b
+c
+d
+
+copie de l'autorisation d'établissement;
+copie du passeport ou de la carte d'identité;
+justificatifs de domicile ou de séjour portant sur la période pertinente pour
+la naturalisation en vertu des articles 9 LN et 11 LDC, accompagnés de
+justificatifs des titres de séjours dont la personne a été titulaire pendant
+cette période;
+e
+extrait du casier judiciaire pour les particuliers (pour les personnes majeures);
+f
+extrait du registre des poursuites pour chaque lieu où la personne étrangère a séjourné au cours des cinq ans qui précèdent sa demande et pour
+chaque lieu où son époux ou son épouse ou son ou sa partenaire a résidé
+pendant cette même période, si elle est mariée ou liée par un partenariat
+enregistré (pour les personnes majeures);
+g
+attestation de paiement des impôts (pour les personnes majeures);
+h
+attestation sur la situation professionnelle actuelle, l'acquisition d'une formation ou la perception de prestations des assurances sociales (à partir
+de 15 ans révolus);
+i
+attestation sur la perception de prestations d'aide sociale au cours des dix
+ans qui précèdent le dépôt de la demande et, le cas échéant, sur leur
+remboursement (pour les personnes majeures);
+k
+attestation de réussite au test de naturalisation;
+l
+attestation de bonnes connaissances de la langue officielle de l'arrondissement administratif concerné au sens de l'article 12;
+m attestation écrite et signée au sens de l'article 10.
+2
+Les communes déterminent les autres documents qui doivent être joints à la
+demande.
+Art. 17
+Langue de la procédure
+1
+La langue de la procédure dépend de la langue officielle déterminante pour la
+naturalisation en vertu de l'article 12, alinéa 1, lettre d LDC.
+Art. 18
+Étapes de la procédure
+1
+Les communes mènent les enquêtes nécessaires à l'évaluation de l'intégration en vertu des prescriptions cantonales; elles ont un entretien de naturalisation avec la personne étrangère et examinent le respect des conditions de naturalisation.
 
 9
 
 121.111
 
-Art. 13
-Enquête et proposition
-1
-Le service communal compétent vérifie notamment que la personne qui présente une demande
-a
-b
-c
-d
-
-s'est intégrée dans la communauté suisse
-s'est accoutumée au mode de vie et aux usages suisses,
-se conforme à l'ordre juridique suisse, et
-ne compromet pas la sûreté intérieure ou extérieure de la Suisse.
 2
-L’enquête concerne également tous les enfants mineurs compris dans la demande d’un de leurs parents. Un rapport séparé les concernant est établi
-conformément à l’article 3 s’ils ont déjà atteint l’âge de 16 ans révolus ou s’ils
-vont probablement l’atteindre au cours de la procédure. *
+
+Elles consignent les faits pertinents pour la naturalisation dans un rapport
+d'enquête officiel, qu'elles mettent à jour sur demande de l'OPM. Pour les enfants mineurs, elles y consignent les faits déterminants en fonction de l'âge et
+du stade de développement.
 3
 
-Le service communal compétent se base sur l’enquête effectuée pour soumettre au conseil communal une proposition de promesse d’octroi du droit de
-cité communal.
+Elles remettent à l'OPM les décisions de préavis sur l'octroi ou le refus du
+droit de cité communal une fois qu'elles sont entrées en force, accompagnées
+du dossier complet de la procédure.
 4
 
-D’entente avec les personnes concernées, la demande peut être ajournée
-pendant deux ans au plus si les conditions d’admission au droit de cité ne sont
-pas encore intégralement remplies.
-Art. 14
-Promesse d'admission au droit de cité communal
+L'OPM examine la demande après le préavis communal, mène d'autres enquêtes si nécessaire et requiert l'autorisation fédérale de naturalisation.
+5
+
+Les communes doivent utiliser les formulaires officiels mis à leur disposition
+par l'OPM pour établir le rapport d'enquête et la décision relative au préavis sur
+l'octroi du droit de cité communal.
+Art. 19
+Entretien de naturalisation
 1
-L'organe communal compétent promet l’admission au droit de cité communal
-sous réserve de l’octroi du droit de cité cantonal.
+L'entretien individuel de naturalisation a lieu avec chaque personne étrangère
+dans les locaux de la commune; il fait l'objet d'un procès-verbal.
 2
 
-En cas de promesse d'admission au droit de cité communal, la commune
-transmet immédiatement le dossier au Service de l’état civil et des naturalisations de l'Office de la population et des migrations.
+Il a lieu pour les enfants à partir de la douzième année et tient compte de leur
+âge et de leur stade de développement
 3
 
-Si la promesse d’admission au droit de cité communal est refusée, la décision
-motivée doit être notifiée au requérant ou à la requérante, et le Service de l’état
-civil et des naturalisations de l’Office de la population et des migrations doit en
-être informé. En pareil cas, le requérant ou la requérante ne peut présenter
-une nouvelle demande de naturalisation que si la situation de fait ou de droit
-s’est modifiée.
-Art. 15
-Autorisation fédérale de naturalisation
+La commune contrôle l'identité de la personne étrangère sur la base de son
+passeport, de sa carte d'identité ou, exceptionnellement, d'autres documents
+appropriés.
+Art. 20
+Déménagement en cours de procédure
 1
-Le Service de l’état civil et des naturalisations de l’Office de la population et
-des migrations se procure l'autorisation de naturalisation de l'Office fédéral des
-migrations (art. 13 de la loi fédérale du 29 septembre 1952 sur l’acquisition et
-la perte de la nationalité suisse [loi sur la nationalité, LN 1)] ).
-1)
+La demande de naturalisation devient sans objet si la personne étrangère
+transfère son domicile dans une autre commune avant le préavis communal
+sur l'octroi du droit de cité.
+2
 
-RS 141.0
+Le canton de Berne conserve sa compétence d'octroi du droit de cité cantonal
+si la personne étrangère transfère son domicile dans une autre commune
+après le préavis communal sur l'octroi du droit de cité.
+3
+
+La demande de naturalisation devient sans objet si la personne étrangère met
+fin à son séjour en Suisse au sens de l'article 33, alinéa 3 LN.
 
 121.111
 
 10
 
-Art. 16
-Octroi du droit de cité cantonal
+2.3 Dispositions communes
+Art. 21
+Délais de traitement
 1
-Le Service de l’état civil et des naturalisations de l’Office de la population et
-des migrations examine les demandes de naturalisation pour déterminer si
-elles satisfont aux conditions formelles et matérielles de naturalisation. *
+Les communes émettent leur préavis sur l'octroi du droit de cité dans un délai
+qui, en règle générale, ne doit pas dépasser douze mois à réception du dossier
+complet de naturalisation.
 2
 
-Le droit de cité cantonal est octroyé sur décision de la Direction de la police et
-des affaires militaires, sur la base de la promesse d’octroi du droit de cité communal et de l’autorisation fédérale de naturalisation.
+Le canton doit respecter un délai de traitement de même durée à réception du
+préavis entré en force et du dossier complet de la procédure de la part de la
+commune.
 3
 
-La personne qui est admise au droit de cité cantonal acquiert dans le même
-temps le droit de cité communal qui lui a été promis et donc la nationalité
-suisse.
-4
-
-Si l’admission au droit de cité cantonal est refusée, la décision motivée doit
-être notifiée au requérant ou à la requérante, et la commune auprès de laquelle
-la demande a été déposée doit en être informée.
-
-4 Clôture de la procédure
-Art. 17
-Communication officielle
+Les délais ne courent pas pendant la suspension de la procédure ni pendant
+le traitement de la demande par l'autorité fédérale.
+Art. 22
+Suspension
 1
-Le Service de l’état civil et des naturalisations de l’Office de la population et
-des migrations communique la naturalisation
+Lorsqu'une autre procédure aura des répercussions sur les conditions de naturalisation, les communes et le canton peuvent, avec l'accord de la personne
+requérante, suspendre la procédure de naturalisation une fois pour une durée
+de deux ans au maximum.
+Art. 23
+Communication
+1
+L'OPM communique
 a
+
+la décision d'admission au droit de cité ou au droit de bourgeoisie à la
+commune concernée, après son entrée en force,
 b
-
-à la commune dont le droit de cité est octroyé, et
-à l’office de l’état civil chargé de l’enregistrement de la naturalisation.
+la décision d'admission au droit de cité ou au droit de bourgeoisie à l'office
+de l'état civil responsable de l'enregistrement, après son entrée en force,
+c
+la décision d'admission au droit de cité au Secrétariat d'État aux migrations, après son entrée en force.
 2
-L’office de l’état civil archive comme pièces justificatives de l’enregistrement
-de la naturalisation les actes concernant les données personnelles qui ont été
-remis. La demande et tous les autres documents y relatifs sont retournés à la
-commune auprès de laquelle la demande a été présentée.
-Art. 18
-Acte de naturalisation ou d'admission au droit de cité
+La commune communique la décision d'admission au droit de cité ou au droit
+de bourgeoisie à la personne requérante, après son entrée en force.
+
+3 Libération
+Art. 24
+Demande
 1
-La commune établit l'acte de naturalisation ou d'admission au droit de cité et
-le délivre en vertu de la communication prévue à l'article 17, alinéa 1, lettre a.
-Art. 19
-Archivage du dossier d'admission
-1
-La commune dont la personne concernée a obtenu le droit de cité archive le
-dossier de naturalisation ou d'admission au droit de cité.
+La demande de libération du droit de cité d'une commune municipale ou
+mixte doit être soumise à l'OPM.
 2
 
-Les dossiers de naturalisation ou d’admission au droit de cité sont archivés
-pendant cinquante ans. A l’échéance de ce délai, ils sont détruits dans l’année
-qui suit. Les prescriptions de conservation spéciales ainsi que les dispositions
-régissant les archives publiques sont réservées.
+La demande de libération du droit de bourgeoisie doit être soumise à la commune bourgeoise.
 
 11
 
 121.111
 
+Art. 25
+Communication
+1
+La commune bourgeoise communique la libération du droit de bourgeoisie à
+l'OPM après son entrée en force et y joint le dossier complet de la procédure.
+2
+
+L'OPM communique la libération du droit de cité ou du droit de bourgeoisie à
+l'office de l'état civil responsable de l'enregistrement après son entrée en force.
+
+4 Archivage et consultation des dossiers, émoluments
+Art. 26
+Archivage et consultation des dossiers
+1
+Les dossiers relatifs aux procédures d'admission au droit de cité ou au droit
+de bourgeoisie et de libération sont conservés par l'OPM.
+2
+
+Les communes peuvent consulter gratuitement les dossiers qui les
+concernent.
+Art. 27
+Émoluments
+1
+Les communes facturent en même temps les émoluments communaux et
+cantonaux aux personnes requérantes après qu'elles ont émis un préavis favorable quant à l'octroi du droit de cité ou du droit de bourgeoisie.
+2
+
+La procédure de naturalisation ne se poursuit qu'une fois que les émoluments
+facturés ont été acquittés.
+3
+
+L'OPM exige des communes au moins une fois par année qu'elles lui reversent les émoluments cantonaux qu'elles ont encaissés.
+4
+
+Le montant des émoluments cantonaux est régi par l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur
+les émoluments, OEmo)1).
+
 5 Dispositions finales
-Art. 20
-Modification d’un acte législatif
+Art. 28
+Modification d'un acte législatif
 1
-L’annexe VA de l’ordonnance du 22 février 1995 fixant les émoluments de
-l’administration cantonale (ordonnance sur les émoluments, OEmo) 1) est modifiée comme suit:
-Art. 21
-Abrogation d’un acte législatif
+L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
+cantonale (ordonnance sur les émoluments, OEmo)2) est modifiée.
+Art. 29
+Abrogration d'un acte législatif
 1
-L’ordonnance du 22 janvier 1997 sur la procédure de naturalisation et d’admission au droit de cité (ordonnance sur la naturalisation, ONat; RSB 121.111)
-est abrogée.
-Art. 22
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er juin 2006.
-
-T1 Dispositions transitoires de la modification du 12.08.2009 *
-Art. T1-1 *
-1
-Les demandes déposées auprès de la commune avant l'entrée en vigueur de
-la présente modification sont soumises à l'ancien droit.
-2
-
-Les autorités communales doivent clore les procédures engagées suite aux
-demandes déposées au sens du al. 1 deux ans au plus tard après l'entrée en
-vigueur de la présente modification.
-
-T2 Dispositions transitoires de la modification du 15.08.2012 *
-Art. T2-1 *
-1
-Les demandes déposées auprès d'une commune avant l'entrée en vigueur de
-la présente modification sont traitées selon l'ancien droit.
-2
-
-Les autorités communales doivent clore les procédures ouvertes suite aux
-demandes visées au al. 1 dans un délai de deux ans dès l'entrée en vigueur de
-la présente modification.
-
+L'ordonnance du 1er mars 2006 sur la procédure de naturalisation et d'admission au droit de cité (ordonnance sur la naturalisation, ONat) (RSB 121.111) est
+abrogée.
 1)
+2)
 
+RSB 154.21
 RSB 154.21
 
 121.111
 
 12
 
-T3 Disposition transitoire de la modification du 23.04.2014 *
-Art. T3-1 *
+Art. 30
+Entrée en vigueur
 1
-La situation particulière des personnes présentant un handicap mental, ne sachant pas lire ou écrire ou ne remplissant pas les exigences linguistiques après
-avoir suivi un cours de langue doit être prise en compte.
+La présente ordonnance entre en vigueur le 1er janvier 2018.
 
-Berne, le 1er mars 2006
+Berne, le 20 septembre 2017
 
 Au nom du Conseil-exécutif,
-le président: Annoni
-le chancelier: Nuspliger
+le président: Pulver
+le chancelier: Auer
 
 13
 
@@ -602,74 +617,10 @@ le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
 Décision
-01.03.2006
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-12.08.2009
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
-23.04.2014
+20.09.2017
 
 Entrée en vigueur
-01.06.2006
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
+01.01.2018
 
 Elément
 
@@ -678,106 +629,10 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 3
-Art. 4 al. 2
-Art. 6 al. 1, e
-Art. 11 al. 2, f
-Art. 11 al. 3
-Art. 12 al. 1
-Titre T1
-Art. T1-1
-Art. 11 al. 2, g
-Art. 11a
-Art. 11b
-Art. 11c
-Art. 11d
-Art. 11e
-Titre T2
-Art. T2-1
-Art. 4 al. 3
-Art. 6 al. 2
-Art. 8 al. 2
-Art. 11 al. 3
-Art. 13 al. 2
-Art. 1 al. 1
-Art. 2
-Art. 3 al. 2
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 11a al. 6
-Art. 11e
-Art. 16 al. 1
-Titre T3
-Art. T3-1
 
 première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
 
-06-36
-09-92
-09-92
-09-92
-09-92
-09-92
-09-92
-09-92
-09-92
-12-63
-12-63
-12-63
-12-63
-12-63
-12-63
-12-63
-12-63
-12-97
-12-97
-12-97
-12-97
-12-97
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
-14-45
+17-046
 
 121.111
 
@@ -789,176 +644,16 @@ Elément
 Décision
 
 Texte législatif
-Art. 1 al. 1
-Art. 2
-Art. 3
-Art. 3 al. 2
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 6 al. 1, e
-Art. 6 al. 2
-Art. 8 al. 2
-Art. 11 al. 2
-Art. 11 al. 2, f
-Art. 11 al. 2, g
-Art. 11 al. 3
-Art. 11 al. 3
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 11a
-Art. 11a al. 6
-Art. 11b
-Art. 11c
-Art. 11d
-Art. 11e
-Art. 11e
-Art. 12 al. 1
-Art. 13 al. 2
-Art. 16 al. 1
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Titre T3
-Art. T3-1
 
-01.03.2006
-23.04.2014
-23.04.2014
-12.08.2009
-23.04.2014
-12.08.2009
-24.10.2012
-12.08.2009
-24.10.2012
-24.10.2012
-23.04.2014
-12.08.2009
-15.08.2012
-12.08.2009
-24.10.2012
-23.04.2014
-23.04.2014
-15.08.2012
-23.04.2014
-15.08.2012
-15.08.2012
-15.08.2012
-15.08.2012
-23.04.2014
-12.08.2009
-24.10.2012
-23.04.2014
-12.08.2009
-12.08.2009
-15.08.2012
-15.08.2012
-23.04.2014
-23.04.2014
+20.09.2017
 
 Entrée en vigueur
-01.06.2006
-01.07.2014
-01.07.2014
-01.01.2010
-01.07.2014
-01.01.2010
-01.01.2013
-01.01.2010
-01.01.2013
-01.01.2013
-01.07.2014
-01.01.2010
-01.01.2014
-01.01.2010
-01.01.2013
-01.07.2014
-01.07.2014
-01.01.2014
-01.07.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.07.2014
-01.01.2010
-01.01.2013
-01.07.2014
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
-01.07.2014
-01.07.2014
+01.01.2018
 
 Modification
 
 Référence ROB
 
 première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
-06-36
-14-45
-14-45
-09-92
-14-45
-09-92
-12-97
-09-92
-12-97
-12-97
-14-45
-09-92
-12-63
-09-92
-12-97
-14-45
-14-45
-12-63
-14-45
-12-63
-12-63
-12-63
-12-63
-14-45
-09-92
-12-97
-14-45
-09-92
-09-92
-12-63
-12-63
-14-45
-14-45
+17-046
