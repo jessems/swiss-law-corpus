@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20170101-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 to the Federal Act on Archiving
 (Archiving Ordinance)
-of 8 September 1999 (Status as of 1 January 2017)
+of 8 September 1999 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 based on Article 24 of the Archiving Act of 26 June 19981 (the Act),
@@ -64,7 +64,7 @@ SR 152.1
 
 152.11
 
-Freedom of Opinions and Informations
+Freedom of Speech and Information
 
 4 The Department may amend or supplement Annexes 1 and 2 in consultation with
 
@@ -192,7 +192,7 @@ Federal Legislation, in force since 1 Aug. 2008 (AS 2007 4477, 2008 3452).
 
 152.11
 
-Freedom of Opinions and Informations
+Freedom of Speech and Information
 
 Art. 8
 
@@ -333,7 +333,7 @@ Act or extended in accordance with Article 12 paragraph 2 of the Act.
 
 152.11
 
-Freedom of Opinions and Informations
+Freedom of Speech and Information
 
 2 If there is an overriding and legitimate public or private interest in preventing the
 
@@ -472,7 +472,7 @@ AS 1999 2858
 
 152.11
 
-Freedom of Opinions and Informations
+Freedom of Speech and Information
 
 Section 5
 
@@ -616,7 +616,7 @@ SR 235.11
 152.11
 Art. 27
 
-Freedom of Opinions and Informations
+Freedom of Speech and Information
 
 Amendment of current legislation
 
@@ -674,10 +674,6 @@ Swiss Institute of Comparative Law
 Federal Department of Finance
 –
 
-Swiss Alcohol Board
-
-–
-
 Swiss Federal Audit Office
 
 –
@@ -687,6 +683,10 @@ Swiss Financial Market Supervisory Authority13
 Federal Department of Economic Affairs, Education and Research14
 –
 
+Competition Commission
+
+Federal Department of the Environment, Transport, Energy and Communications
+–
 10
 
 11
@@ -694,13 +694,12 @@ Federal Department of Economic Affairs, Education and Research14
 13
 14
 
-Competition Commission
-
+Swiss Transportation Safety Investigation Board
 Amended by No. I of the FDHA Ordinance of 31 Oct. 2003 (AS 2003 4525). Revised by
 No. IV 2 of the Ordinance of 22 Aug. 2007 on the Formal Revision of Federal Legislation
-(AS 2007 4477, 2008 3452) and by Annex No 1 of the Ordinance of 17 Dec. 2014 on the
-Safety Investigation of Transportation Incidents, in force since 1 Feb. 2015
-(AS 2015 215).
+(AS 2007 4477, 2008 3452), by Annex No 1 of the Ordinance of 17 Dec. 2014 on the
+Safety Investigation of Transportation Incidents (AS 2015 215), and by Annex 2 No II 1
+of the Alcohol Ordinance of 15 Sept. 2017, in force since 1 Jan. 2018 (AS 2017 5161)
 SR 172.010.1
 The name of the administrative unit has been modified in application of Art. 16 para. 3 of
 the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
@@ -712,15 +711,9 @@ Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
 11
 
 152.11
-
-Freedom of Opinions and Informations
-
-Federal Department of the Environment, Transport, Energy and Communications
 –
 
-Swiss Transportation Safety Investigation Board
-
-–
+Freedom of Speech and Information
 
 Federal Communications Commission
 
@@ -840,7 +833,7 @@ Nuclear Safety Inspectorate (AS 2008 5747) and Annex No 1 of the Ordinance of
 
 152.11
 
-Freedom of Opinions and Informations
+Freedom of Speech and Information
 
 Annex 316
 (Art. 14 para. 5)
@@ -859,11 +852,11 @@ Affairs. The up-to-date list shall be held by the Federal Archives and is access
 Official Compilation.
 
 The current list is not translated. For further information, please consult the
-list in the German version of the ArchO.
+list in the Swiss language versions of the ArchO.
 
 16
 
 14
 
-Amended by No I of the FDHA Ordinance of 2 Nov. 2016, in force since 1 Jan. 2017
-(AS 2016 3895).
+Amended by No I of the FDHA Ordinance of 10 Nov. 2017, in force since 1 Jan. 2018
+(AS 2017 6185).
