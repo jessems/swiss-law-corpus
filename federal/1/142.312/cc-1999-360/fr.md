@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20170301-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au financement
 142.312
 
 (Ordonnance 2 sur l’asile, OA 2)
-du 11 août 1999 (Etat le 1er mars 2017)
+du 11 août 1999 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi)
@@ -84,15 +84,16 @@ Art. 37
 autorisation de séjour, la fixation, l’octroi et la limitation des prestations d’aide
 sociale sont régis par le droit cantonal. L’égalité de traitement avec les personnes
 résidant en Suisse doit être assurée.8
-2 S’agissant des requérants d’asile, des personnes à protéger sans autorisation de
 
+2 S’agissant des requérants d’asile, des personnes à protéger sans autorisation de
 séjour et des personnes admises à titre provisoire, la fixation, l’octroi et la limitation
 des prestations d’aide sociale sont régis par le droit cantonal. Demeurent réservés les
 art. 82, al. 3, et 83, al. 1, LAsi, ainsi que les dispositions dérogatoires de la présente
 ordonnance.
-3 Sous réserve des dispositions des art. 82, al. 4, et 83a LAsi, ainsi que des dispositions dérogatoires de la présente ordonnance, la fixation et l’octroi des prestations
-d’aide d’urgence sont régis par le droit cantonal s’agissant des personnes suivantes:
+3 Sous réserve des dispositions des art. 82, al. 4, et 83a LAsi, ainsi que des disposi-
 
+tions dérogatoires de la présente ordonnance, la fixation et l’octroi des prestations
+d’aide d’urgence sont régis par le droit cantonal s’agissant des personnes suivantes:
 a.
 
 les personnes frappées d’une décision de non-entrée en matière exécutoire
@@ -115,6 +116,7 @@ Bureau de coordination
 1 Les cantons désignent un bureau de coordination pour assurer la liaison avec la
 
 Confédération.
+
 2 …10
 
 Art. 511
@@ -158,9 +160,11 @@ O 2 sur l’asile
 2 Les versements trimestriels sont effectués dans les 60 jours sur la base de la date de
 
 la saisie dans la banque de données du SEM.
+
 3 Les cantons déposent régulièrement auprès du SEM leurs demandes de rectifica-
 
 tion portant sur des données déterminantes pour les versements, sans toutefois dépasser le 30 avril de l’année suivante.
+
 4 Les rectifications concernant les versements effectués conformément à l’al. 2 sont
 
 apportées l’année suivante. Les différences entre la date de l’événement et la date de
@@ -251,36 +255,39 @@ reconnu comme personne à protéger.
 
 pres moyens au sens de l’art. 81 de la loi.
 
-Chapitre 222
-Remboursement, taxe spéciale et saisie des valeurs patrimoniales
-(art. 85 à 87 LAsi; art. 88 LEtr)
+Chapitre 222 Taxe spéciale sur les valeurs patrimoniales23
+Art. 8 et 924
+Art. 1025
 
-Section 1
+Étendue et durée de l’obligation de s’acquitter de la taxe spéciale
+sur les valeurs patrimoniales
+(art. 86 et 87 LAsi; art. 88 LEtr)
 
-Dispositions générales
-
-Art. 8
-
-Remboursement
-(art. 85, 86, al. 1, et 87, LAsi, art. 88 LEtr)
-
-1 Le remboursement des prestations d’aide sociale perçues par un réfugié ou une
-
-personne à protéger disposant d’une autorisation de séjour est régi par le droit cantonal. Le canton fait valoir le droit au remboursement. Les remboursements fournis
-doivent être crédités à la Confédération à raison du montant des dépenses remboursées par celle-ci au canton. Ces remboursements sont effectués par analogie aux
-principes énoncés à l’art. 87 du code des obligations23.
-2 Les frais liés à l’aide sociale, aux départs et à l’exécution des renvois engendrés
-
-par les requérants d’asile, les personnes à protéger sans autorisation de séjour et les
-personnes admises à titre provisoire, de même que ceux occasionnés par la procédure de recours au niveau fédéral doivent être remboursés. A cette fin, la Confédération perçoit auprès de ces personnes une taxe spéciale dont la durée de perception et
+1 Sont assujettis à la taxe spéciale sur les valeurs patrimoniales:
 
 19
 20
 21
 22
 23
+24
+25
 
 4
+
+a.
+
+les requérants d’asile, à compter du dépôt de leur demande d’asile;
+
+b.
+
+les personnes à protéger dépourvues d’autorisation de séjour, à compter du
+dépôt de leur demande de protection provisoire;
+
+c.
+
+les personnes admises à titre provisoire, à compter de la décision relative à
+l’octroi de l’admission provisoire;
 
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5585).
@@ -289,427 +296,188 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 RS 142.20
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5585).
-RS 220
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545).
+Abrogés par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6545).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 
 142.312
 
 O 2 sur l’asile
 
-le montant sont limités conformément à l’art. 86 LAsi et saisit des valeurs patrimoniales conformément à l’art. 87 LAsi.
-3 Lorsque le montant maximal de la taxe spéciale n’a, conformément à l’art. 10,
-
-al. 2, été atteint ni par les retenues sur le salaire ni par les valeurs patrimoniales
-saisies, l’al. 1 s’applique par analogie.
-Art. 9
-
-Champ d’application personnel de la taxe spéciale et de la saisie des
-valeurs patrimoniales
-(art. 86 et 87 et 115 à 118 LAsi)
-
-1 Les requérants d’asile, les personnes à protéger sans autorisation de séjour et les
-
-personnes admises à titre provisoire sont soumis à l’obligation de s’acquitter de la
-taxe spéciale prévue à l’art. 86 LAsi et aux dispositions portant sur la saisie des
-valeurs patrimoniales de l’art. 87 LAsi.
-2 Est considérée comme employeur toute personne à laquelle s’appliquent les dispo-
-
-sitions pénales du chap. 10 LAsi, notamment les administrateurs, les directeurs, les
-fondés de pouvoir, les comptables, les mandataires et les personnes habilitées à
-signer. Ces personnes sont solidairement responsables de l’opération correcte des
-retenues sur le salaire et de leur versement.
-Art. 10
-
-Début et fin de l’obligation de s’acquitter de la taxe spéciale et de se
-soumettre à la saisie des valeurs patrimoniales
-(art. 86 et 87 LAsi)
-
-1 L’obligation de s’acquitter de la taxe spéciale débute au moment où la personne
-
-concernée commence sa première activité lucrative ou au moment où la décision de
-saisir pour la première fois ses valeurs patrimoniales entre en force. S’agissant des
-jeunes exerçant une activité lucrative, elle débute au même moment que l’obligation
-de payer des cotisations AVS conformément à l’art. 3, al. 2, let. a, de la loi fédérale
-du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)24.
-2 L’obligation de s’acquitter de la taxe spéciale prend fin:
-
-a.
-
-lorsque le montant de 15 000 francs est atteint, mais au plus tard au bout de
-dix ans;
-
-b.
-
-lorsque la personne concernée quitte la Suisse;
-
-c.
-
-lorsque le requérant d’asile, la personne admise à titre provisoire ou la personne à protéger reçoit une autorisation de séjour;
-
 d.
 
-lorsque le requérant d’asile obtient l’asile ou que le réfugié est admis à titre
-provisoire; ou
+les personnes frappées d’une décision de renvoi, à compter de l’entrée en
+force de cette décision après l’issue négative de la procédure d’asile ou la
+levée de l’admission provisoire;
 
 e.
 
-après trois années d’admission provisoire, mais au plus après sept ans suivant l’entrée en Suisse.
+les personnes frappées d’une décision d’expulsion pénale entrée en force,
+après l’issue négative de la procédure d’asile ou la fin de l’admission provisoire.
 
-3 A chaque nouvelle procédure d’asile, l’obligation de s’acquitter de la taxe spéciale
+2 L’assujettissement à la taxe spéciale sur les valeurs patrimoniales prend fin:
 
-recommence à courir et le montant de ladite taxe est dû dans son intégralité.
-24
+a.
 
-RS 831.10
+lorsque le montant de 15 000 francs est atteint, mais au plus tard dix ans
+après l’entrée en Suisse de l’intéressé;
+
+b.
+
+lorsque le requérant d’asile, la personne admise à titre provisoire, la personne à protéger ou la personne frappée d’une décision de renvoi entrée en
+force reçoit une autorisation de séjour, ou
+
+c.
+
+lorsque le requérant d’asile obtient l’asile ou le statut de réfugié admis à titre
+provisoire.
+
+3 À chaque nouvelle procédure d’asile, le montant de la taxe spéciale sur les valeurs
+
+patrimoniales est dû dans son intégralité.
+Art. 1126
+
+Administration de la taxe spéciale sur les valeurs patrimoniales
+(art. 86 et 87 LAsi)
+
+1 La Confédération administre la taxe spéciale sur les valeurs patrimoniales et rend
+
+les décisions concernant les valeurs saisies.
+
+2 Le SEM renseigne la personne assujettie à la taxe spéciale ou les autorités cantonales compétentes, à leur demande, sur le montant versé au titre de la taxe spéciale.
+La demande doit être accompagnée d’une copie du titre de séjour.
+
+Art. 1227
+
+Système d’information sur la taxe spéciale
+(art. 3 et 4 LDEA28)
+
+1 Le SEM exploite un système d’information qui lui permet d’administrer la taxe
+
+spéciale sur les valeurs patrimoniales conformément aux art. 86 et 87 LAsi.
+
+2 Le système d’information sur la taxe spéciale renferme les données suivantes:
+
+a.
+
+26
+27
+28
+
+noms, prénoms, sexe, adresse et langue de correspondance des requérants
+d’asile, des personnes à protéger sans autorisation de séjour, des personnes
+admises à titre provisoire, des personnes frappées d’une décision de renvoi et
+des personnes frappées d’une décision d’expulsion pénale entrée en force;
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545).
+Loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des
+étrangers et de l’asile (RS 142.51).
 
 5
 
 142.312
-Art. 11
 
 Migration
 
-Administration de la taxe spéciale et des valeurs patrimoniales
-saisies
-(art. 86, al. 5, LAsi)
-
-1 Des
-
-comptes personnels sont ouverts pour administrer la taxe spéciale et les
-valeurs patrimoniales saisies. La Confédération en est le titulaire.25
-
-2 Le SEM charge un tiers de percevoir la taxe spéciale et d’administrer cette taxe,
-
-ainsi que les valeurs patrimoniales saisies.
-3 Lorsqu’un tiers se voit déléguer l’accomplissement de telles tâches, il agit en tant
-
-qu’office fédéral, ayant la qualité d’autorité au sens de l’art. 1, al. 2, de la loi fédérale du 20 décembre 1968 sur la procédure administrative26.
-Art. 12
-
-Système d’information sur la taxe spéciale
-(art. 3 et 4 LDEA27)
-
-1 Le SEM exploite un système d’information sur la taxe spéciale qui lui permet
-
-d’administrer ladite taxe et les valeurs patrimoniales saisies conformément aux art.
-86 et 87 LAsi.
-2 Le système d’information sur la taxe spéciale renferme les données suivantes:
-
-a.28 noms, prénoms, sexe, adresses et langues de correspondance des requérants
-d’asile, des personnes à protéger sans autorisation de séjour et des personnes
-admises à titre provisoire, ainsi que de leurs employeurs;
-b.29 numéros personnels, numéros des entreprises et numéros d’identification des
-demandes d’asile du SYMIC, numéros d’assurés AVS, numéros de registre
-des entreprises (no REE) et numéros d’identification des entreprises
-(no IDE);
-c.
-
-versements de la taxe spéciale et des valeurs patrimoniales saisies;
-
-d.
-
-données relatives aux transferts et aux rappels, tels que paiements en suspens, frais de sommation et pénalités.
-
-3 Ont accès aux données du système d’information sur la taxe spéciale les collabora-
-
-teurs du SEM chargés de percevoir et d’administrer la taxe spéciale et les valeurs
-patrimoniales saisies, les tiers mandatés par ce dernier en vertu de l’art. 86, al. 5,
-LAsi, ainsi que le Tribunal administratif fédéral.
-
-25
-26
-27
-28
-29
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6087).
-RS 172.021
-LF du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et
-de l’asile (RS 142.51).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6087).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6087).
-
-142.312
-
-O 2 sur l’asile
-
-Section 2
-Taxe spéciale perçue sur le revenu provenant de l’exercice
-d’une activité lucrative
-Art. 13
-
-Prélèvement et versement des retenues sur le salaire
-(art. 86, al. 2, 3 et 4, LAsi)
-
-1 L’employeur déduit, lors de chaque versement de salaire, 10 % du revenu résultant
-
-de l’exercice d’une activité lucrative. En règle générale, il verse ces retenues effectuées sur le salaire tous les trimestres sur le compte ouvert conformément à l’art. 11.
-Les dispositions dérogatoires du SEM demeurent réservées. L’octroi ou la prorogation par les autorités cantonales d’une autorisation d’exercer une activité lucrative
-sont assortis d’un rappel de cette obligation.
-2 Est, en principe, considéré comme revenu résultant de l’exercice d’une activité
-
-lucrative le salaire déterminant conformément à l’art. 5 LAVS30.
-3 N’est pas considéré comme revenu au sens de l’al. 2 soumis à la taxe spéciale le
-
-revenu de remplacement s’élevant à moins de 100 % du salaire déterminant de la
-dernière activité lucrative, notamment des prestations fournies en vertu de la loi
-fédérale du 25 juin 1982 sur l’assurance-chômage31 et de la loi fédérale du 19 juin
-1959 sur l’assurance-invalidité32. Il en va de même des indemnités versées pour les
-travaux non soumis à l’octroi d’une autorisation individuelle de travail. Le SEM
-peut fixer d’autres exceptions.
-4 L’employeur est tenu:
-
-a.
-
-de verser les retenues effectuées sur le salaire au sens de l’al. 1 sur le compte
-ouvert conformément à l’art. 11 dans les 10 jours suivant la fin du trimestre;
-les dispositions dérogatoires du SEM demeurent réservées;
-
 b.
 
-de renseigner le SEM et de lui donner accès en tout temps aux dossiers et
-pièces comptables nécessaires.
-
-5 Si l’employeur ne verse pas dans les délais les retenues en vertu de l’al. 1, le SEM
-
-peut exiger de lui des intérêts moratoires lorsque les retenues sur le salaire non
-virées représentent un montant d’au moins 3000 francs. Le taux d’intérêt est de
-0,5 % par mois civil ou, en cas de poursuites, de 6 % par an.
-6 Si l’employeur ne verse pas dans les délais les retenues en vertu de l’al. 1, le SEM
-
-peut exiger des frais de rappel pouvant aller jusqu’à 200 francs.
-7 Si l’employeur, bien que sommé de s’exécuter, ne procure pas les dossiers et
-
-pièces comptables nécessaires pour fixer le montant des retenues sur le salaire aux
-termes de l’al. 1, le SEM détermine ledit montant dans les limites de son pouvoir
-d’appréciation. A cet effet, il peut notamment recourir aux indications figurant dans
-la demande d’octroi ou de prorogation de l’autorisation de travail adressée à
-l’autorité cantonale compétente. Les autorités cantonales compétentes en matière
-
-30
-31
-32
-
-RS 831.10
-RS 837.0
-RS 831.20
-
-7
-
-142.312
-
-Migration
-
-d’autorisations de travail sont tenues de fournir au SEM les renseignements nécessaires.
-8 Les retenues sur le salaire qui ont été perçues après la fin de l’obligation de
-
-s’acquitter de la taxe spéciale conformément à l’art. 10, al. 2, de même que tout
-versement erroné sont remboursés à la personne qui les a versées. Celle-ci est tenue
-de les faire parvenir à l’ayant droit.
-9 Les créances envers l’employeur expirent 10 ans après la naissance du droit. Ce
-
-dernier naît à l’échéance du délai de paiement. La prescription est interrompue par
-tout acte officiel, tel que sommation, poursuite pour dette et créance présentée dans
-le cadre d’une faillite, ainsi que par la reconnaissance de la créance par l’employeur,
-notamment sous forme de paiements d’intérêts et d’acomptes.
-Art. 14
-
-Renseignements concernant la taxe spéciale versée
-(art. 86, al. 4, LAsi)
-
-1 Le tiers mandaté par le SEM remet aux personnes assujetties à la taxe spéciale qui
-
-le désirent un aperçu de leur compte conformément à l’art. 11 (extrait de compte).
-Les demandes devront être accompagnées d’une copie du livret pour étrangers. Les
-extraits de compte sont adressés exclusivement aux personnes assujetties à la taxe
-spéciale, au plus tôt à l’échéance du délai de paiement conformément à l’art. 13,
-al. 4.
-2 Le tiers mandaté par le SEM peut adresser périodiquement aux personnes assujet-
-
-ties à la taxe spéciale les extraits de compte afin qu’elles contrôlent si les retenues
-sur le salaire ont été effectuées correctement et si elles ont bien été versées.
-3 Les personnes assujetties à la taxe spéciale sont tenues de vérifier si les extraits de
-
-compte qu’elles reçoivent sont complets et exacts.
-4 Les personnes assujetties à la taxe spéciale qui estiment que leurs relevés ne sont
-
-pas exacts ou complets doivent communiquer leur désaccord au tiers mandaté par le
-SEM dans les 30 jours à compter de la notification des extraits de compte et joindre
-les preuves qui s’y rapportent.
-5 Si aucun extrait de compte n’a été remis à une personne assujettie à la taxe spéciale
-
-ou si cette personne a communiqué son désaccord conformément à l’al. 4, les retenues sur le salaire qui n’ont pas été versées par l’employeur conformément à l’art.
-11 sont prises en compte dans l’obligation de s’acquitter de la taxe spéciale.
-6 Si aucun désaccord n’a été communiqué au sens de l’al. 4 suite à la remise d’un
-
-extrait de compte, il n’est possible de prendre en compte dans l’obligation de
-s’acquitter de la taxe spéciale la correction d’erreurs revendiquée ultérieurement
-que:
-
-8
-
-a.
-
-si les erreurs sont manifestes ou que la preuve formelle en a été apportée; et
-
-b.
-
-si les retenues sur le salaire qui n’ont pas été versées par l’employeur conformément à l’art. 11 sont désormais disponibles.
-
-142.312
-
-O 2 sur l’asile
-
-Art. 15
-
-Mesures de droit administratif et de droit pénal
-(art. 86, al. 4, LAsi)
-
-Le SEM sanctionne les infractions à l’art. 13 que commettent les employeurs, notamment:
-a.
-
-en réduisant le rythme des versements effectués conformément à l’art. 13,
-al. 1;
-
-b.
-
-en informant l’autorité cantonale compétente en matière d’autorisation afin
-qu’elle introduise des mesures au sens de l’art. 122 LEtr33;
+numéros personnels, date d’entrée en Suisse, date de dépôt de la demande
+d’asile, date de la demande de protection et date de l’admission provisoire
+tirés de SYMIC;
 
 c.
 
-en saisissant l’autorité judiciaire dans le cadre des dispositions pénales du
-chap. 10 LAsi;
+versements et montant total versé au titre de la taxe spéciale.
 
-d.
+3 Les données du système d’information sur la taxe spéciale sont accessibles aux
 
-en infligeant une amende d’ordre aux termes de l’art. 116a LAsi.
-
-Section 3
-
-Saisie des valeurs patrimoniales
-
+collaborateurs du SEM chargés d’administrer la taxe spéciale sur les valeurs patrimoniales.
+Art. 13 à 1529
 Art. 16
 
 Valeurs patrimoniales susceptibles d’être saisies
 
-1 Constituent
+1 Constituent des valeurs patrimoniales au sens des art. 86 et 87 LAsi des sommes
 
-des valeurs patrimoniales au sens de l’art. 87 LAsi des sommes
 d’argent, des objets de valeur et des biens incorporels tels que des avoirs bancaires.
 Les pertes éventuelles au niveau des cours et de la valeur sont à la charge de la
-personne assujettie à la taxe spéciale.
-
+personne assujettie à la taxe spéciale.30
 2 L’autorité chargée de saisir les valeurs patrimoniales doit les verser, en francs
 
 suisses, au SEM.
-3 Les valeurs patrimoniales saisies après la fin de l’obligation de s’acquitter de la
 
-taxe spéciale conformément à l’art. 10, al. 2, et versées au SEM, de même que tout
-versement erroné sont remboursés à l’autorité qui les a versées. Celle-ci est tenue de
-les faire parvenir à l’ayant droit.
-4 Le montant de l’art. 87, al. 2, let. c, LAsi s’élève à 1000 francs.
+3 Les valeurs patrimoniales saisies après la fin de l’assujettissement à la taxe spéciale
 
-Art. 17
+sur les valeurs patrimoniales visée à l’art. 10, al. 2, et versées au SEM de même que
+tout versement erroné sont remboursés à l’autorité qui les a versés. Celle-ci est tenue
+de les faire parvenir à l’ayant droit. 31
 
-Prise en compte des valeurs patrimoniales saisies dans l’obligation
-de s’acquitter de la taxe spéciale
+4 Le montant visé à l’art. 86, al. 3, let. c, LAsi s’élève à 1000 francs.32
 
-Les valeurs patrimoniales saisies sont versées sur le compte conformément à l’art.
-11 et prises en compte dans leur intégralité dans l’obligation de s’acquitter de la taxe
-spéciale.
+Art. 1733
 Art. 18
 
 Restitution des valeurs patrimoniales saisies
 (art. 87, al. 5, LAsi)
 
-1 Un requérant d’asile ou une personne à protéger qui quitte la Suisse de manière
+1 Les requérants d’asile, les personnes à protéger sans autorisation de séjour, les
 
-autonome dans les sept mois suivant le dépôt de sa demande d’asile ou de sa demande de protection temporaire peut demander au tiers mandaté par le SEM que les
-
+personnes admises à titre provisoire, les personnes frappées d’une décision de renvoi
+et les personnes frappées d’une décision d’expulsion pénale entrée en force qui
+quittent la Suisse de manière autonome dans les sept mois suivant le dépôt de leur
+demande d’asile ou de leur demande de protection temporaire peuvent demander au
+SEM que les valeurs patrimoniales qui leur avaient été retirées leur soient restituées
+avant leur départ.34
+29
+30
+31
+32
 33
+34
 
-RS 142.20
+6
 
-9
+Abrogés par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6545).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545).
+Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6545).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6545).
 
 142.312
 
-Migration
+O 2 sur l’asile
 
-valeurs patrimoniales qui lui avaient été retirées lui soient restituées avant son départ.
 2 L’al. 1 s’applique également aux personnes admises à titre provisoire qui quittent
+
 la Suisse de manière autonome dans les sept mois suivant le dépôt de leur demande
 d’asile ou le prononcé de l’admission provisoire.
 3 En règle générale, les valeurs patrimoniales saisies ou leur valeur actualisée sont
 
 restituées en espèces au moment du départ, à l’aéroport. Sur demande, le montant à
 restituer peut être viré à l’étranger après le départ.
-4 La demande de restitution des valeurs patrimoniales saisies peut également être
-
-déposée de l’étranger par la personne habilitée. Elle doit être accompagnée de la
-preuve que le délai a été respecté conformément à l’art. 87, al. 5, LAsi. Cette preuve
-peut notamment être apportée par:
-1.
-
-la remise dans les délais de la carte reçue à la frontière;
-
-2.
-
-la confirmation que le départ a bien eu lieu dans les délais sous contrôle de
-l’autorité cantonale compétente;
-
-3.
-
-la preuve du retour dans les délais dans l’Etat d’origine ou de provenance;
-ou
-
-4.
-
-la preuve du départ de Suisse dans les délais et de l’établissement d’une
-autorisation de séjour dans un Etat tiers.
-
-La demande doit contenir au moins les indications suivantes:
-1.
-
-l’office de paiement valable;
-
-2.
-
-l’adresse de correspondance;
-
-3.
-
-la preuve de l’identité lorsque la personne se trouve à l’étranger après un départ non contrôlé;
-
-4.
-
-la signature;
-
-5.
-
-la procuration en cas de désignation d’un mandataire.
+4 …35
 
 Art. 19
 Abrogé
 
-10
-
-142.312
-
-O 2 sur l’asile
-
 Titre 3
 Subventions fédérales
-Chapitre 134 Aide sociale et aide d’urgence
+36
+Chapitre 1 Aide sociale et aide d’urgence
 Section 1
 Requérants d’asile, personnes admises à titre provisoire et personnes à
 protéger sans autorisation de séjour
-Art. 2035
+Art. 2037
 
 Durée de l’obligation de rembourser les frais
 (art. 88 et 89 LAsi; art. 87, al.1, let. a, et 87, al. 3, LEtr)
@@ -718,8 +486,13 @@ La Confédération verse aux cantons des forfaits globaux pour les personnes pen
 la durée de la procédure d’asile, de l’admission provisoire ou de la protection temporaire. En sont exclues les indemnités octroyées pendant la durée d’une procédure
 selon l’art. 111c LAsi. La Confédération verse ce forfait à compter du début du mois
 qui suit l’attribution de l’intéressé à un canton ou la décision relative à l’octroi de
-l’admission provisoire ou de la protection temporaire, jusqu’à la fin du mois où:36
+l’admission provisoire ou de la protection temporaire, jusqu’à la fin du mois où:38
 a.
+
+35
+36
+37
+38
 
 la décision de non-entrée en matière ou la décision négative d’asile assortie
 d’une décision de renvoi entre en force;
@@ -743,50 +516,45 @@ e.
 la protection temporaire prend fin ou la décision de lever cette mesure entre
 en force, mais au plus tard jusqu’au moment où une autorisation de séjour
 doit être délivrée conformément à l’art. 74, al. 2, LAsi;
-
-f.37 une autorisation de séjour ou d’établissement est délivrée en vertu du droit
-des étrangers ou du mois où un tel droit naît pour l’intéressé conformément à
-l’art. 42, al. 1, ou 43, al. 1 ou 3, LEtr; dans ce dernier cas, le forfait global
-n’est pas remboursé pendant la durée de la procédure d’octroi de l’autorisation; si l’autorisation de séjour ou d’établissement est refusée dans le cadre
-d’une décision cantonale exécutoire, la Confédération rembourse rétroactivement au canton, sur demande, le forfait global au plus jusqu’à ce que le
-motif du refus soit devenu caduc.
-
-34
-35
-36
-37
-
+Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6545).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5585).
 Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
 (RO 2013 5359).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
 
-11
+7
 
 142.312
-Art. 2138
 
 Migration
+
+f.39 une autorisation de séjour ou d’établissement est délivrée en vertu du droit
+des étrangers ou du mois où un tel droit naît pour l’intéressé conformément à
+l’art. 42, al. 1, ou 43, al. 1 ou 3, LEtr; dans ce dernier cas, le forfait global
+n’est pas remboursé pendant la durée de la procédure d’octroi de l’autorisation; si l’autorisation de séjour ou d’établissement est refusée dans le cadre
+d’une décision cantonale exécutoire, la Confédération rembourse rétroactivement au canton, sur demande, le forfait global au plus jusqu’à ce que le
+motif du refus soit devenu caduc.
+Art. 2140
 
 Etendue de l’obligation de rembourser les frais
 
 Le forfait global mentionné à l’art. 22 permet de couvrir l’ensemble des dépenses
 enregistrées par les cantons dans le domaine de l’aide sociale, lorsque ces dépenses
 sont susceptibles d’être remboursées et que des solutions avantageuses ont été trouvées.
-Art. 2239
+Art. 2241
 
 Montant et adaptation du forfait global
 
 1 La Confédération verse aux cantons un forfait global pour chaque bénéficiaire de
 
 l’aide sociale. Ce forfait s’élève, en moyenne suisse, à 1429,98 francs par mois
-(indice au 31 oct. 2008).40
+(indice au 31 oct. 2008).42
+
 2 Le forfait global se compose de trois parts: la première concerne les frais de loyer,
 
 la deuxième les dépenses liées à l’aide sociale ainsi qu’à l’encadrement et la troisième les primes d’assurance-maladie, les participations et les franchises.
+
 3 La part destinée aux frais de loyer varie selon les cantons et se situe dans une
 
 fourchette de 80 à 120 %:
@@ -802,9 +570,12 @@ Fribourg
 Genève
 Glaris
 Grisons
-Jura
-Lucerne
-Neuchâtel
+39
+40
+41
+42
+
+8
 
 en pour-cent
 
@@ -818,9 +589,6 @@ en pour-cent
 102,3
 93,5
 100,9
-80,0
-100,8
-80,0
 
 Canton
 
@@ -834,9 +602,6 @@ Tessin
 Thurgovie
 Uri
 Valais
-Vaud
-Zoug
-Zurich
 
 en pour-cent
 
@@ -850,22 +615,9 @@ en pour-cent
 94,4
 89,4
 80,0
-95,8
-120,0
-113,9
 
-En cas de modifications substantielles sur le marché immobilier, le SEM peut adapter ces pourcentages cantonaux en se fondant sur l’enquête de structure sur les loyers
-publiée par l’Office fédéral de la statistique (OFS).
-4 La part consacrée aux primes d’assurance-maladie, aux participations et aux fran-
-
-chises est adaptée selon les cantons sur la base de la moyenne des primes publiée par
-
-38
-39
-40
-
-12
-
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
 Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
 Voir aussi les disp. trans. des mod. des 24 oct. 2007, 12 déc. 2008 et 7 déc. 2012 à la fin
 du texte.
@@ -876,16 +628,45 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1e
 
 O 2 sur l’asile
 
-l’Office fédéral de la santé publique41, du montant total de la franchise minimale et
-des participations conformément à l’art. 64 LAMal42, ainsi que du nombre de mineurs, de jeunes adultes et d’adultes. L’adaptation a lieu à la fin de chaque année
+Canton
+
+en pour-cent
+
+Jura
+Lucerne
+Neuchâtel
+
+80,0
+100,8
+80,0
+
+Canton
+
+Vaud
+Zoug
+Zurich
+
+en pour-cent
+
+95,8
+120,0
+113,9
+
+En cas de modifications substantielles sur le marché immobilier, le SEM peut adapter ces pourcentages cantonaux en se fondant sur l’enquête de structure sur les loyers
+publiée par l’Office fédéral de la statistique (OFS).
+4 La part consacrée aux primes d’assurance-maladie, aux participations et aux fran-
+
+chises est adaptée selon les cantons sur la base de la moyenne des primes publiée par
+l’Office fédéral de la santé publique43, du montant total de la franchise minimale et
+des participations conformément à l’art. 64 LAMal44, ainsi que du nombre de mineurs, de jeunes adultes et d’adultes. L’adaptation a lieu à la fin de chaque année
 pour l’année civile suivante.
 5 La part destinée aux frais de loyer s’élève à 220,38 francs, celle consacrée aux
 
 autres dépenses liées à l’aide sociale, à 630,85 francs, et celle dévolue à l’encadrement, à 279,90 francs. Ces parts sont calculées sur la base de l’indice suisse des prix
 à la consommation, fixé à 116,7 points (état au 31 oct. 2008). A la fin de chaque
 année, le SEM les adapte, en fonction de l’évolution de l’indice, pour l’année civile
-suivante.43
-Art. 2344
+suivante.45
+Art. 2346
 
 Calcul du montant total
 
@@ -908,12 +689,30 @@ P – ETAS – BETVA
 étant établi que:
 P
 
+43
+44
+45
+46
+
 =
 
 nombre de requérants d’asile, de personnes admises à titre provisoire et
 de personnes à protéger sans autorisation de séjour indiqués comme présents le premier jour du mois;
 
+O du DFI relative aux primes moyennes de l’assurance obligatoire des soins pour le calcul
+des prestations complémentaires (RS 831.309.1).
+RS 832.10
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951). Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
+
+9
+
+142.312
 ETAS
+
+Migration
 
 =
 
@@ -931,27 +730,8 @@ BETVA = EAVA × (EQCH + ALQCH – ALQKT)
 étant établi que:
 EAVA =
 
-41
-42
-43
-44
-
 nombre de personnes admises à titre provisoire et de personnes à protéger sans autorisation de séjour en âge d’exercer une activité lucrative le
 premier jour du mois (âgées de 18 à 60 ans);
-
-O du DFI relative aux primes moyennes de l’assurance obligatoire des soins pour le calcul
-des prestations complémentaires (RS 831.309.1).
-RS 832.10
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951). Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
-
-13
-
-142.312
-
-Migration
 
 EQCH =
 
@@ -973,12 +753,12 @@ Secrétariat d’Etat à l’économie (SECO).
 par mois pour le maintien d’une structure d’encadrement minimale. Cette contribution est calculée sur la base de l’indice suisse des prix à la consommation, fixé à
 116,7 points (état au 31 oct. 2008). A la fin de chaque année, le SEM l’adapte, en
 fonction de l’évolution de l’indice, pour l’année civile suivante.
-Art. 23a45
+Art. 23a47
 
 Section 2
 Réfugiés, réfugiés admis à titre provisoire, apatrides et personnes à
 protéger titulaires d’une autorisation de séjour
-Art. 2446
+Art. 2448
 
 Durée de l’obligation de rembourser les frais
 (art. 88, al. 3, LAsi; art. 31, 87, al. 1, let. b, et 87, al. 3, LEtr)
@@ -986,61 +766,87 @@ Durée de l’obligation de rembourser les frais
 1 La Confédération verse aux cantons des forfaits globaux pour les réfugiés et les
 
 apatrides. Elle verse ces forfaits à compter du début du mois qui suit la décision
-d’octroi de l’asile, du statut de réfugié admis à titre provisoire ou de la reconnaissance du statut d’apatride jusqu’à la fin du mois où:47
-a.48 le réfugié obtient une autorisation d’établissement ou du mois où un tel droit
-naît pour l’intéressé conformément à l’art. 42, al. 3 ou al. 4, ou 43, al. 2 ou 3,
-LEtr, mais au plus tard 5 ans après le dépôt de la demande d’asile qui a mené
-à l’octroi de l’asile;
-b.49 le réfugié admis à titre provisoire obtient une autorisation de séjour ou
-d’établissement en vertu du droit des étrangers ou le mois où un tel droit naît
-pour l’intéressé conformément à l’art. 42, al. 1, ou 43, al. 1 ou 3, LEtr, mais
-au plus tard 7 ans après l’entrée en Suisse;
-45
-46
+
 47
 48
-49
 
-14
+10
 
 Introduit par le ch. I de l’O du 12 déc. 2008 (RO 2009 235). Abrogé par le ch. I de l’O du
 7 déc. 2012, avec effet au 1er avr. 2013 (RO 2012 6951).
 Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
 
 O 2 sur l’asile
 
 142.312
 
-bbis.50 le réfugié frappé d’une décision exécutoire d’expulsion pénale, au sens de
-l’art. 66a ou 66abis du code pénal51 ou 49a ou 49abis du code pénal militaire
-du 13 juin 192752, a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités compétentes, mais au plus tard 5 ans après le
+relative à l’octroi de l’asile, à l’admission provisoire pour réfugié ou à la reconnaissance de l’apatridie jusqu’à la fin du mois où:49 50
+a.51 le réfugié obtient une autorisation d’établissement, ou du mois où un tel droit
+naît pour l’intéressé conformément à l’art. 42, al. 3 ou 4, ou 43, al. 2 ou 3,
+LEtr52, mais au plus pendant cinq ans à compter du dépôt de la demande
+d’asile qui a mené à l’octroi de l’asile;
+b.53 le réfugié admis à titre provisoire obtient une autorisation de séjour ou d’établissement en vertu du droit des étrangers, ou le mois où un tel droit naît
+pour l’intéressé conformément à l’art. 42, al. 1, ou 43, al. 1 ou 3, LEtr, mais
+au plus pendant sept ans à compter de l’entrée en Suisse;
+bbis.54 le réfugié frappé d’une décision exécutoire d’expulsion pénale, au sens de
+l’art. 66a ou 66abis du code pénal55 ou 49a ou 49abis du code pénal militaire
+du 13 juin 192756, a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités compétentes, mais au plus tard 5 ans après le
 dépôt de sa demande d’asile;
-c.53 l’apatride obtient une autorisation d’établissement ou le mois où un tel droit
-naît pour l’intéressé conformément à l’art. 31, al. 3, 42, al. 3 ou 4, ou 43,
-al. 2 ou 3, LEtr;
-d.54 l’apatride admis à titre provisoire obtient une autorisation de séjour ou
-d’établissement en vertu du droit des étrangers ou du mois où un tel droit
-naît pour l’intéressé conformément à l’art. 42, al. 1, ou 43, al. 1 ou al. 3 LEtr,
-mais au plus tard 7 ans après l’entrée en Suisse;
-dbis.55 l’apatride frappé d’une décision exécutoire d’expulsion pénale a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités
-compétentes, mais au plus tard 5 ans après son entrée en Suisse.
+c.57 l’apatride obtient une autorisation d’établissement, ou du mois où un tel droit
+naît pour l’intéressé conformément à l’art. 42, al. 3 ou 4, ou 43, al. 2 ou 3,
+LEtr, mais au plus pendant cinq ans à compter de la reconnaissance de
+l’apatridie;
+d.58 l’apatride admis à titre provisoire obtient une autorisation de séjour ou d’établissement en vertu du droit des étrangers, ou du mois où un tel droit naît
+pour l’intéressé conformément à l’art. 42, al. 1, ou 43, al. 1 ou al. 3 LEtr,
+mais au plus pendant sept ans après l’entrée en Suisse;
+dbis.59 l’apatride frappé d’une décision exécutoire d’expulsion pénale a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités
+compétentes, mais au plus pendant cinq ans après la reconnaissance de l’apatridie;
+
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 6173).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017
+(RO 2017 6173).
+RS 142.20
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017
+(RO 2017 6173).
+Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+RS 311.0
+RS 321.0
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017
+(RO 2017 6173).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017
+(RO 2017 6173).
+Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale (RO 2017 563). Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur
+depuis le 1er janv. 2017 (RO 2017 6173).
+
+11
+
+142.312
 e.
+
+Migration
 
 l’asile est révoqué;
 
-f.56
-
-le réfugié ou l’apatride a quitté définitivement la Suisse ou est parti sans
+f.60 le réfugié ou l’apatride a quitté définitivement la Suisse ou est parti sans
 annoncer son départ aux autorités compétentes.
-
 2 Lorsque l’intéressé a droit à une autorisation de séjour ou d’établissement, le
-
 forfait global n’est pas remboursé pendant la durée de la procédure d’octroi de
 l’autorisation. Si l’autorisation de séjour ou d’établissement est refusée dans le cadre
 d’une décision cantonale exécutoire, la Confédération rembourse rétroactivement au
@@ -1053,39 +859,13 @@ jour où elles ont droit à une telle autorisation en vertu de l’art. 74, al. 
 où elles obtiennent pour la première fois une autorisation d’établissement ou qu’elles
 ont droit à une telle autorisation, mais au plus tard jusqu’au moment où une telle
 autorisation pourrait être délivrée conformément à l’art. 74, al. 3, LAsi.
+
 4 La Confédération verse également aux cantons un forfait global en faveur des
 
 réfugiés au bénéfice de l’aide sociale qui ont obtenu une autorisation d’établissement
 ou ont séjourné cinq ans en Suisse, ce forfait n’étant toutefois dû, au plus tard, que
-50
-51
-52
-53
-54
-55
-56
-
-Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
-pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-RS 311.0
-RS 321.0
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
-pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-Introduite par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-
-15
-
-142.312
-
-Migration
-
 jusqu’à ce que les intéressés soient pour la première fois devenus autonomes sur le
-plan économique, lorsqu’ils:57
+plan économique, lorsqu’ils:61
 a.
 
 ont été admis dans le cadre du programme spécial pour handicapés mis en
@@ -1104,21 +884,38 @@ ont été admis en Suisse en tant qu’enfants seuls ou adolescents non accompag
 5 Les cantons informent immédiatement la Confédération dès qu’une personne aux
 
 termes de l’al. 4 n’est plus dépendante de l’aide sociale.
-Art. 2558
+Art. 2562
 
 Etendue de l’obligation de rembourser les frais
 
 Le forfait global mentionné à l’art. 26 permet de couvrir l’ensemble des dépenses
 enregistrées par les cantons dans le domaine de l’aide sociale, lorsque ces dépenses
 sont susceptibles d’être remboursées et que des solutions avantageuses ont été trouvées.
-Art. 2659
+
+60
+61
+62
+
+12
+
+Introduite par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
+Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
+
+142.312
+
+O 2 sur l’asile
+
+Art. 2663
 
 Montant et adaptation du forfait global
 
 1 La Confédération verse aux cantons un forfait global pour chaque bénéficiaire de
 
 l’aide sociale. La moyenne suisse de ce forfait s’élève à 1507,83 francs (indice au
-31 oct. 2008).60
+31 oct. 2008).64
 2 Le forfait global se compose de trois parts: la première concerne les frais de loyer,
 
 la deuxième les dépenses liées à l’aide sociale, à l’encadrement ainsi qu’aux tâches
@@ -1133,52 +930,6 @@ Appenzell Rhodes intérieures
 Argovie
 Bâle-Campagne
 Bâle-Ville
-57
-58
-59
-60
-
-16
-
-en pour-cent
-
-95,3
-97,2
-104,9
-106,8
-94,0
-
-Canton
-
-Nidwald
-Obwald
-Saint-Gall
-Schaffhouse
-Schwyz
-
-en pour-cent
-
-117,2
-102,3
-95,6
-87,2
-114,2
-
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
-Voir aussi la disp. trans. des mod. des 24 oct. 2007 et 7 déc. 2012 à la fin du texte.
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-
-142.312
-
-O 2 sur l’asile
-
-Canton
-
-en pour-cent
-
 Berne
 Fribourg
 Genève
@@ -1188,6 +939,13 @@ Jura
 Lucerne
 Neuchâtel
 
+en pour-cent
+
+95,3
+97,2
+104,9
+106,8
+94,0
 91,7
 92,8
 102,3
@@ -1199,6 +957,11 @@ Neuchâtel
 
 Canton
 
+Nidwald
+Obwald
+Saint-Gall
+Schaffhouse
+Schwyz
 Soleure
 Tessin
 Thurgovie
@@ -1210,6 +973,11 @@ Zurich
 
 en pour-cent
 
+117,2
+102,3
+95,6
+87,2
+114,2
 90,7
 89,4
 94,4
@@ -1223,15 +991,32 @@ En cas de modifications substantielles sur le marché immobilier, le SEM peut ad
 publiée par l’OFS.
 4 Le montant total de la franchise minimale et des participations est fixé selon
 
-l’art. 64 LAMal61, ainsi que d’après le nombre de mineurs et d’adultes. L’adaptation
+l’art. 64 LAMal65, ainsi que d’après le nombre de mineurs et d’adultes. L’adaptation
 a lieu à la fin de chaque année pour l’année civile suivante.
+
 5 La part destinée aux frais de loyer s’élève à 320,87 francs, celle consacrée aux
 
 autres dépenses liées à l’aide sociale, à 845,92 francs, et celle dévolue à l’encadrement et à l’administration, à 275,27 francs. Ces parts sont calculées sur la base de
 l’indice suisse des prix à la consommation, fixé à 116,7 points (état au 31 oct. 2008).
+
+63
+64
+65
+
+Voir aussi la disp. trans. des mod. des 24 oct. 2007 et 7 déc. 2012 à la fin du texte.
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+RS 832.10
+
+13
+
+142.312
+
+Migration
+
 A la fin de chaque année, le SEM adapte les parts du forfait global, en fonction de
-l’évolution de l’indice, pour l’année civile suivante.62
-Art. 2763
+l’évolution de l’indice, pour l’année civile suivante.66
+Art. 2767
 
 Calcul du montant total
 
@@ -1251,27 +1036,11 @@ SP = P – BETF
 étant établi que:
 P
 
-61
-62
-63
-
 =
 
 nombre de réfugiés, d’apatrides et de personnes à protéger titulaires
 d’une autorisation de séjour indiqués comme présents le premier jour du
 mois;
-
-RS 832.10
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951). Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
-
-17
-
-142.312
-
-Migration
 
 BETF =
 
@@ -1306,6 +1075,20 @@ ALQKT =
 taux de chômage cantonal enregistré le mois précédent pour la population étrangère établie dans le canton selon les données fournies par le
 Secrétariat d’Etat à l’économie (SECO).
 
+66
+67
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951). Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
+
+142.312
+
+O 2 sur l’asile
+
 Section 3
 
 Aide d’urgence
@@ -1313,20 +1096,13 @@ Aide d’urgence
 Art. 28
 
 Forfait d’aide d’urgence
-(art. 88, al. 4, LAsi)64
+(art. 88, al. 4, LAsi)68
 
-La Confédération verse aux cantons un forfait pour chaque personne:65
-a.66 dont la demande d’asile a abouti à une non-entrée en matière conformément
+La Confédération verse aux cantons un forfait pour chaque personne:69
+a.70 dont la demande d’asile a abouti à une non-entrée en matière conformément
 à l’art. 31a, al. 1 et 3, LAsi, lorsque la décision de non-entrée en matière et
 de renvoi correspondante est entrée en force, et à laquelle un délai de départ
 a été imparti;
-
-64
-65
-66
-
-18
-
 b.
 
 dont la demande d’asile a été rejetée, lorsque la décision d’asile et de renvoi
@@ -1336,17 +1112,6 @@ c.
 
 dont l’admission provisoire a été levée, lorsque la décision correspondante
 est entrée en force, et à laquelle un délai de départ a été imparti.
-
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-
-142.312
-
-O 2 sur l’asile
 
 Art. 29
 
@@ -1359,8 +1124,8 @@ en fonction de cet indice à la fin de chaque année pour l’année civile suiv
 2 Le forfait d’aide d’urgence se compose d’un montant de base de 4000 francs et
 
 d’un montant compensatoire de 2000 francs. Le montant compensatoire sert notamment à équilibrer les différences entre les cantons en matière de charges.
-3 Le montant de base est versé trimestriellement au canton compétent pour exécuter
 
+3 Le montant de base est versé trimestriellement au canton compétent pour exécuter
 les renvois. Le montant compensatoire est versé une fois par an.
 4 La Conférence des directrices et directeurs des départements cantonaux de justice
 
@@ -1368,11 +1133,30 @@ et police (CCDJP) et la Conférence des directeurs et directrices cantonaux des 
 Elles communiquent la clé de répartition au SEM avant la fin de chaque année
 civile.
 5 Si la clé de répartition n’est pas communiquée dans les temps au sens de l’al. 4 ou
+
 si les conférences ne parviennent pas à s’entendre, le paiement sera réglé selon la clé
 de répartition prévue à l’art. 21 de l’ordonnance 1 du 11 août 1999 sur l’asile relative
-à la procédure (OA 1)67.
+à la procédure (OA 1)71.
 
+68
+69
+70
+71
+
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
+RS 142.311
+
+15
+
+142.312
 Art. 30
+
+Migration
 
 Suivi concernant la suppression de l’aide sociale
 
@@ -1380,12 +1164,15 @@ Suivi concernant la suppression de l’aide sociale
 
 dépenses liées à l’aide d’urgence sur la base de critères déterminés d’un commun
 accord.
+
 2 Le DFJP adapte le montant du forfait d’aide d’urgence sur la base des résultats
 
 obtenus conformément à l’al. 1.
+
 3 Le SEM exploite un système d’information sur le suivi concernant la suppression
 
 de l’aide sociale, qui renferme les données suivantes:
+
 a. le nom, le prénom, la date de naissance, l’état civil et la nationalité des bénéficiaires de l’aide d’urgence;
 b. leur numéro personnel SYMIC;
 c. des données relatives au type de coûts et à leur montant.
@@ -1396,22 +1183,12 @@ le suivi.
 
 sociale les collaborateurs du SEM et des cantons chargés d’effectuer le suivi.
 
-67
-
-RS 142.311
-
-19
-
-142.312
-
 Chapitre 2
 
-Migration
-
-Frais administratifs68
+Frais administratifs72
 (art. 91, al. 2bis, LAsi)
 
-Art. 3169
+Art. 3173
 
 Frais administratifs pour les requérants d’asile et les personnes à
 protéger sans autorisation de séjour
@@ -1419,6 +1196,7 @@ protéger sans autorisation de séjour
 1 Par frais administratifs, on entend les frais encourus par les cantons du fait de
 
 l’application de la LAsi et dont le remboursement n’est prévu dans aucune disposition particulière.
+
 2 La Confédération participe à ces frais au moyen d’une contribution forfaitaire
 
 annuelle, calculée selon la formule P x G x Y: 100, sachant que:
@@ -1438,6 +1216,21 @@ clé de répartition décisive conformément à l’art. 27 LAsi
 
 selon l’indice suisse des prix à la consommation au 31 octobre 2007. Le SEM
 l’adapte en fonction de cet indice à la fin de chaque année pour l’année civile suivante.
+
+72
+73
+
+16
+
+Anciennement avant l’art. 29. Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en
+vigueur depuis le 1er janv. 2008 (RO 2007 5585).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+
+142.312
+
+O 2 sur l’asile
+
 Art. 32
 
 Identification
@@ -1465,25 +1258,10 @@ Logements
 tenue de prendre en charge, lorsque les cantons en raison des obligations qui leur
 incombent et qui sont inscrites dans les dispositions du droit d’asile et du droit des
 étrangers, hébergent au moins 10 personnes vivant en communauté.
-
-68
-69
-
-20
-
-Anciennement avant l’art. 29. Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en
-vigueur depuis le 1er janv. 2008 (RO 2007 5585).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-
-142.312
-
-O 2 sur l’asile
-
 2 Si le financement des logements est réalisé en vertu des dispositions du présent
-
 chapitre, les subventions fédérales perçues conformément à l’art. 40 doivent être
 remboursées.
+
 Art. 34
 
 Détail des frais remboursables
@@ -1528,6 +1306,11 @@ e.
 
 les équipements d’exploitation et d’installation, pour autant qu’ils ne se confondent pas avec l’équipement de départ, l’encadrement ou l’administration
 et ne fassent pas l’objet d’une indemnisation conformément à l’art. 24;
+17
+
+142.312
+
+Migration
 
 f.
 
@@ -1560,12 +1343,6 @@ S’il n’est pas possible d’obtenir un bail à loyer ou à ferme ou un droit
 le SEM peut rembourser le prix de revient et les charges accessoires lors de
 l’acquisition d’un terrain. L’art. 40 demeure réservé.
 
-21
-
-142.312
-
-Migration
-
 Section 2
 
 Procédure d’autorisation
@@ -1577,14 +1354,17 @@ Dépôt des demandes de financement
 1 Les demandes de financement de logement doivent être présentées au bureau can-
 
 tonal de coordination.
+
 2 Le bureau cantonal de coordination examine si la demande comprend tous les
 
 documents nécessaires, évalue sur les plans juridique et politique la faisabilité du
 projet et décide, en se fondant sur une approche cantonale de l’hébergement, s’il y a
 lieu de transmettre la demande au SEM.
+
 3 Les frais occasionnés avant d’obtenir la garantie du SEM ne sont partiellement ou
 
 complètement remboursés que si des circonstances particulières peuvent être invoquées.
+
 4 Toute modification substantielle apportée à un projet doit être signalée sans retard
 
 au SEM et assortie de l’exposé des motifs.
@@ -1599,6 +1379,13 @@ projet.
 2 Dans sa décision d’octroi, le SEM précise la base légale ainsi que le type d’indem-
 
 nité et le montant à rembourser. En application de l’art. 40, il fixe le délai de la garantie, la durée de l’affectation de l’hébergement, ainsi que les modalités de remboursement.
+
+18
+
+142.312
+
+O 2 sur l’asile
+
 3 Le bénéficiaire des indemnités est tenu de notifier sans retard au SEM, en exposant
 
 les motifs par écrit, une éventuelle désaffectation ou aliénation des logements financés conformément à l’art. 33. Dans ce cas, les remboursements qui doivent encore
@@ -1617,16 +1404,9 @@ Versement
 examine le décompte de construction et le transmet, ainsi que toutes les factures et
 les justificatifs de paiement.
 2 Sur demande, le SEM octroie, compte tenu de l’avancement des travaux et des
-
 crédits de paiement dont il dispose, des paiements partiels correspondant au maximum à 80 % du remboursement garanti. Après avoir vérifié le décompte final et en
 se fondant sur les justificatifs, il établit le montant définitif du remboursement et en
 ordonne le versement au canton.
-
-22
-
-142.312
-
-O 2 sur l’asile
 
 Art. 40
 
@@ -1640,26 +1420,39 @@ Swiss-Bond relatif aux emprunts fédéraux publié le 1er décembre de l’anné
 cours.
 2 Les remboursements échelonnés seront pris en compte, pour chaque canton, dans
 
-les versements effectués selon le titre 3.70
+les versements effectués selon le titre 3.74
+
 3 Le SEM peut convenir avec les cantons d’autres modalités de remboursement. Il
 
 fixe les exigences minimales.
 
+74
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+
+19
+
+142.312
+
 Chapitre 4
-Section 171
+Section 175
+
+Migration
 
 Autres subventions
 Frais de sécurité
 (art. 91, al. 2ter, LAsi)
 
-Art. 4172
+Art. 4176
 1 La contribution forfaitaire versée par la Confédération pour les frais de sécurité est
 
 fonction de la taille des logements de la Confédération. Le montant de référence
-annuel est de 110 000 francs pour 100 places d’hébergement dans un centre d’enregistrement et de procédure ou pour 25 places dans un centre spécifique de la Confédération visé à l’art. 26, al. 1bis, LAsi.73
+annuel est de 110 000 francs pour 100 places d’hébergement dans un centre d’enregistrement et de procédure ou pour 25 places dans un centre spécifique de la Confédération visé à l’art. 26, al. 1bis, LAsi.77
 2 La contribution forfaitaire par canton est versée à la fin de l’année et calculée selon
 
 la formule suivante:
+
 PB = (PE × DE × FE + PB × DB × FB) × JA/JT
 étant établi que:
 PB = contribution forfaitaire par canton
@@ -1667,14 +1460,24 @@ PE = nombre de places d’hébergement par centre d’enregistrement et de proc�
 PB = nombre de places d’hébergement par centre spécifique de la Confédération dans le canton
 DE = durée d’exploitation par centre d’enregistrement et de procédure de la
 Confédération en jours
-70
-71
-72
+DB = durée d’exploitation par centre spécifique de la Confédération en jours
+FE = 0,01 (facteur centre d’enregistrement et de procédure)
+FB = 0,04 (facteur centre spécifique)
+JA = montant de référence annuel visé à l’al. 1
+JT = nombre de jours civils dans l’année.78
+3 Le montant de référence visé à l’al. 1 est basé sur l’indice suisse des prix à la
+consommation de 109,0 points (état au 31 octobre 2012). A la fin de chaque année,
+le SEM adapte ce montant pour l’année civile suivante en fonction de l’évolution de
+l’indice.
 
-73
+75
+76
 
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
+77
+78
+
+20
+
 Introduite par l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
 (RO 2013 3065).
 Nouvelle teneur selon l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
@@ -1682,30 +1485,20 @@ Nouvelle teneur selon l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct
 les disp. trans. de la mod. du 4 sept. 2013 à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 déc. 2016
 (RO 2016 4223).
-
-23
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 déc. 2016
+(RO 2016 4223).
 
 142.312
 
-Migration
+O 2 sur l’asile
 
-DB = durée d’exploitation par centre spécifique de la Confédération en jours
-FE = 0,01 (facteur centre d’enregistrement et de procédure)
-FB = 0,04 (facteur centre spécifique)
-JA = montant de référence annuel visé à l’al. 1
-JT = nombre de jours civils dans l’année.74
-3 Le montant de référence visé à l’al. 1 est basé sur l’indice suisse des prix à la
-
-consommation de 109,0 points (état au 31 octobre 2012). A la fin de chaque année,
-le SEM adapte ce montant pour l’année civile suivante en fonction de l’évolution de
-l’indice.
 4 La contribution forfaitaire versée conformément à l’al. 2 indemnise les cantons
 
 dans lesquels se situent des centres pour la totalité de leurs frais de sécurité susceptibles d’être remboursés selon l’art. 91, al. 2ter, LAsi.
-Art. 42 à 4375
+Art. 42 à 4379
 
 Section 1a
-Installations destinées aux personnes victimes de traumatismes76
+Installations destinées aux personnes victimes de traumatismes80
 (art. 91, al. 3 LAsi)
 
 Art. 44
@@ -1716,40 +1509,19 @@ destinées au traitement de personnes victimes de traumatismes.
 
 contribution de la Confédération a notamment pour objet d’encourager
 l’enseignement et la recherche dans le domaine de l’encadrement spécialisé de
-personnes victimes de traumatismes.77
-Art. 4578
-
-74
-75
-76
-77
-78
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 déc. 2016
-(RO 2016 4223).
-Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
-Anciennement section 1. Nouvelle teneur selon l’annexe à l’O du 4 sept. 2013, en vigueur
-du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
-
-142.312
-
-O 2 sur l’asile
+personnes victimes de traumatismes.81
+Art. 4582
 
 Section 2
 
-Préparation des décisions par les cantons79
+Préparation des décisions par les cantons83
 (art. 31 et 91, al. 6 LAsi)
 
 Art. 46
 
 Contrat
 
-Le DFJP80 conclut, dans le cadre des dispositions ci-après, un contrat écrit avec les
+Le DFJP84 conclut, dans le cadre des dispositions ci-après, un contrat écrit avec les
 cantons dans lesquels des employés préparent, sous la direction du SEM, des décisions aux termes des art. 32 à 40 de la loi.
 Art. 47
 
@@ -1761,8 +1533,31 @@ temps à la préparation des décisions.
 2 Les employés cantonaux sont soumis aux mêmes exigences, quant à leurs presta-
 
 tions, que le personnel fédéral.
-3 Le SEM est habilité à donner des directives aux employés cantonaux en matière de
+79
+80
+81
+82
+83
+84
 
+Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
+Anciennement section 1. Nouvelle teneur selon l’annexe à l’O du 4 sept. 2013, en vigueur
+du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Nouvelle expression selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 5585). Il a été tenu compte de cette mod. dans tout le texte.
+
+21
+
+142.312
+
+Migration
+
+3 Le SEM est habilité à donner des directives aux employés cantonaux en matière de
 formation et de perfectionnement, ainsi que de la préparation de décisions sur l’asile.
 4 Le DFJP détermine les systèmes informatiques à utiliser.
 5 Le SEM fournit aux cantons les informations nécessaires à la préparation des
@@ -1785,9 +1580,6 @@ un forfait spécial pour frais administratifs équivalant à 40 % des coûts rem
 
 2 La Confédération assume en outre:
 
-79
-80
-
 a.
 
 les frais d’acquisition, d’installation, d’exploitation et d’entretien des systèmes informatiques et de transmission de données pour autant qu’ils soient
@@ -1797,17 +1589,7 @@ b.
 
 les frais de formation et de perfectionnement prévus à l’art. 47, al. 3.
 
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Nouvelle expression selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 5585). Il a été tenu compte de cette mod. dans tout le texte.
-
-25
-
-142.312
 Art. 49
-
-Migration
 
 Procédure
 
@@ -1829,7 +1611,6 @@ les indications sur les charges salariales prévues pour chaque poste.
 
 2 Le SEM établit un projet de contrat qu’il soumet au canton pour avis.
 3 Une fois le contrat approuvé par le DFJP et le canton, le SEM rend une décision
-
 sur la garantie des frais remboursables.
 4 Le contrat peut être révoqué par les deux parties, par écrit, dans un délai de six
 
@@ -1841,20 +1622,25 @@ Décompte
 1 En application des directives du SEM, le canton présente à la Confédération un
 
 décompte semestriel.
-2 Le SEM procède tous les trimestres à des paiements partiels, se montant à 80 %
+22
 
+142.312
+
+O 2 sur l’asile
+
+2 Le SEM procède tous les trimestres à des paiements partiels, se montant à 80 %
 des frais prévus.
 
 Section 3
 
-Collaboration internationale81
+Collaboration internationale85
 (art. 91, al. 7 LAsi)
 
 Art. 51
 
 Subventions fédérales
 
-1 …82
+1 …86
 2 Le SEM peut verser des subventions pour:
 
 a.
@@ -1868,25 +1654,12 @@ des organisations internationales travaillant à assurer la coordination et
 l’harmonisation internationales en matière de politique d’asile et des réfugiés.
 
 3 Le SEM peut pourvoir au financement partiel ou intégral de projets menés par des
-
 institutions à caractère scientifique, notamment dans les domaines de la détection
 précoce et de la régulation de mouvements incontrôlées de fuite ou de migration
 transfrontalières, de l’établissement de normes pour le traitement des requérants
-81
-82
-
-26
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
-
-142.312
-
-O 2 sur l’asile
-
 d’asile et des réfugiés, ainsi que dans celui de l’évaluation de la situation politique.
 Les projets de recherche ont notamment pour objectif de préparer les données permettant de prendre des décisions sur le développement du droit et de la jurisprudence dans le domaine de l’asile et des migrations.
+
 Art. 52
 
 Examen de la demande par le SEM
@@ -1895,7 +1668,20 @@ Le SEM examine la demande sous l’angle de sa nécessité, de son opportunité 
 son utilité. S’agissant de subventions allouées pour des projets de portée internationale, il s’assure en outre qu’un financement suffisant est garanti par des tiers et
 veille à une gestion professionnelle du projet.
 
+85
+86
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
+
+23
+
+142.312
+
 Chapitre 5
+
+Migration
 
 Frais d’entrée et de départ
 (art. 92 LAsi)
@@ -1906,7 +1692,7 @@ Frais d’entrée
 
 Art. 53
 
-Principe83
+Principe87
 
 La Confédération peut prendre à sa charge les frais d’entrée directe en Suisse, notamment pour les personnes suivantes:
 a.
@@ -1922,40 +1708,28 @@ c.
 personnes à protéger se trouvant à l’étranger, conformément à l’art. 68 de la
 loi;
 
-d.84 personnes auxquelles l’entrée en Suisse est accordée dans le cadre du
+d.88 personnes auxquelles l’entrée en Suisse est accordée dans le cadre du
 regroupement familial avec des réfugiés reconnus selon l’art. 51, al. 4, LAsi
-ou l’art. 85, al. 7, LEtr85;
-e.86 personnes auxquelles l’entrée en Suisse est accordée en raison d’une menace
+ou l’art. 85, al. 7, LEtr89;
+e.90 personnes auxquelles l’entrée en Suisse est accordée en raison d’une menace
 sérieuse et concrète sur leur vie ou leur intégrité corporelle.
-
-83
-84
-
-85
-86
-
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Introduite par le ch. I de l’O du 24 oct. 2007 (RO 2007 5585). Nouvelle teneur selon
-l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 83 al. 3). Voir aussi les disp. trans.
-de la mod. du 4 sept. 2013 à la fin du texte.
-RS 142.20
-Introduite par l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 83 al. 3).
-
-27
-
-142.312
-Art. 53a87
-
-Migration
+Art. 53a91
 
 Frais d’hébergement à l’aéroport
 (art. 22 LAsi)
 
 En cas d’assignation d’un logement adéquat à l’aéroport ou, à titre exceptionnel,
 dans un autre lieu, le SEM rembourse pendant 60 jours au plus les frais:
+
+87
+88
+
+89
+90
+91
+
+24
+
 a.
 
 d’hébergement et d’encadrement;
@@ -1967,6 +1741,22 @@ de repas; et
 c.
 
 d’assistance médicale et dentaire de base ou d’urgence.
+
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Introduite par le ch. I de l’O du 24 oct. 2007 (RO 2007 5585). Nouvelle teneur selon
+l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 83 al. 3). Voir aussi les disp. trans.
+de la mod. du 4 sept. 2013 à la fin du texte.
+RS 142.20
+Introduite par l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 83 al. 3).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+
+142.312
+
+O 2 sur l’asile
 
 Section 2
 
@@ -1980,8 +1770,9 @@ Compétence
 
 engendrés par le départ de Suisse des groupes de personnes mentionnées à l’art. 92,
 al. 2, de la loi.
-2 Seules les autorités cantonales de la police des étrangers ou d’assistance sont habilitées à requérir le remboursement, dans le cadre de la présente ordonnance.
+2 Seules les autorités cantonales de la police des étrangers ou d’assistance sont habi-
 
+litées à requérir le remboursement, dans le cadre de la présente ordonnance.
 Art. 55
 
 Examen de l’indigence
@@ -1989,10 +1780,11 @@ Examen de l’indigence
 1 Le canton examine si l’étranger est indigent au moment de l’organisation du dé-
 
 part. Il doit notamment tenir compte du revenu professionnel, du patrimoine disponible (comptes bancaires, caisse de pension, garantie de loyer, indemnités de chômage, etc.). Toutefois, cet examen sera succinct s’il n’y a pas de source d’information tangible.
+
 2 L’étranger doit régler lui-même ses frais de départ avec les moyens dont il dispose.
 
 Dans chaque cas, il lui sera laissé un montant correspondant à l’indemnité de voyage
-prévue à l’art. 59a, al. 1.88
+prévue à l’art. 59a, al. 1.92
 Art. 56
 
 Etendue
@@ -2004,42 +1796,40 @@ n’est prévu, seuls les frais effectifs sont remboursés.
 2 Toute prise en charge qui ne s’inscrit pas dans les limites prévues aux art. 57 à 60
 
 de la présente ordonnance est exclue. Une dérogation à cette règle dans des circonstances exceptionnelles requiert l’accord préalable du SEM.
-3 Dans tous les cas, il y a lieu de retenir la solution la plus avantageuse financière-
-
-ment, pour autant qu’elle soit adaptée aux circonstances (état de santé, prescriptions
-87
-88
-
-28
-
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-
-142.312
-
-O 2 sur l’asile
-
+3 Dans tous les cas, il y a lieu de retenir la solution la plus avantageuse financièrement, pour autant qu’elle soit adaptée aux circonstances (état de santé, prescriptions
 applicables pour le transit dans des pays tiers et pour l’admission dans le pays de
 destination).
-Art. 5789
+
+Art. 5793
 
 Obtention de documents de voyage
 
 La Confédération prend à sa charge:
 a.
 
+92
+93
+
 les frais d’établissement par les autorités consulaires étrangères des documents de voyage nécessaires, ainsi que les frais d’établissement d’autres documents nécessaires à l’obtention des documents de voyage; seul le type de
 document le plus rapidement disponible est remboursé;
 
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
+(RO 2006 933).
+
+25
+
+142.312
 b.
+
+Migration
 
 les frais de déplacement de l’étranger pour se rendre de son lieu de domicile
 à la représentation consulaire la plus proche de l’Etat concerné située sur territoire suisse (transports publics en 2e classe), si celle-ci exige que l’étranger
 se présente personnellement.
 
-Art. 5890
+Art. 5894
 
 Frais d’accompagnement
 
@@ -2067,7 +1857,7 @@ b.
 300 francs par jour et par accompagnant pour l’accompagnement de l’aéroport au pays d’origine, de provenance ou dans un Etat tiers, à titre de contribution aux frais de repas, de logement et autres dépenses; les salaires du personnel d’accompagnement et les éventuels émoluments ou indemnités ne
 sont pas remboursés.
 
-3 …91
+3 …95
 4 Lorsque le lieu de destination se trouve dans le canton de séjour de l’étranger, le
 
 forfait d’accompagnement au sens des al. 1 et 2, let. a est réduit à 50 francs.
@@ -2075,26 +1865,9 @@ forfait d’accompagnement au sens des al. 1 et 2, let. a est réduit à 50 fran
 
 mentionnées à l’al. 1, let. b, et sollicite à cet effet un forfait d’accompagnement, il
 doit demander au préalable l’accord du SEM.
-89
-90
-91
+6 Les frais de transport d’un canton à l’autre ou à l’intérieur du même canton, notamment lors d’une comparution devant le juge, d’un transfert dans un autre établissement ou d’une convocation par un service cantonal ne sont pas remboursés.
 
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
-(RO 2006 933).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
-(RO 2006 933).
-Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 6951).
-
-29
-
-142.312
-
-Migration
-
-6 Les frais de transport d’un canton à l’autre ou à l’intérieur du même canton, no-
-
-tamment lors d’une comparution devant le juge, d’un transfert dans un autre établissement ou d’une convocation par un service cantonal ne sont pas remboursés.
-Art. 58a92
+Art. 58a96
 
 Frais d’établissement de l’identité
 
@@ -2105,13 +1878,30 @@ l’identité sont à la charge de la Confédération, dans la mesure où le SEM
 son accord au préalable. Il y a lieu d’appliquer les tarifs en vigueur pour de telles
 prestations au cours durant la procédure d’asile.
 
+94
+95
+96
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
+(RO 2006 933).
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 6951).
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
+(RO 2006 933).
+
+142.312
+
+O 2 sur l’asile
+
 2 La Confédération accorde un forfait de 300 francs au canton chargé d’exécuter le
 
 renvoi lorsque la personne contrainte au départ doit passer la nuit sur le lieu où est
 effectuée la vérification de l’identité. Ce forfait comprend les frais de détention,
 conformément à l’art. 15. al. 1, de l’ordonnance du 11 août 1999 sur l’exécution du
-renvoi et de l’expulsion d’étrangers (OERE)93.
-Art. 5994
+renvoi et de l’expulsion d’étrangers (OERE)97.
+
+Art. 5998
 
 Frais remboursables
 
@@ -2124,35 +1914,45 @@ de l’intéressé en Suisse et un aéroport international de son Etat d’origi
 de provenance, ou un port international ou une gare principale de son Etat
 d’origine ou de provenance;
 
-b.95 …
-c.96 l’expédition des bagages jusqu’à concurrence de 200 francs par adulte et de
+b.99 …
+c.100 l’expédition des bagages jusqu’à concurrence de 200 francs par adulte et de
 50 francs par enfant, mais au maximum de 500 francs par famille;
 d.
 
 un forfait de 300 francs pour chaque nuitée nécessaire dans le centre
 d’hébergement de la prison d’un aéroport; ce montant comprend les frais de
-détention, conformément à l’art. 15, al. 1, OERE97;
+détention, conformément à l’art. 15, al. 1, OERE101;
 
-e.98 …
+e.102 …
 2 Le SEM ne prend pas à sa charge, en règle générale, les frais de transfert dans le
 
 pays de destination.
+
 3 Si une personne contrainte au départ ne se présente pas à la date prévue, le SEM
 
 facture les frais d’annulation du vol au canton, lorsque celui-ci aurait pu éviter
 l’annulation.
-92
-93
-94
-95
-96
+4 …103
+5 Le SEM règle les modalités de commande des billets de voyage et du choix de
+l’itinéraire.
+
+Art. 59a104
+
+Indemnités de voyage
+
+1 Le SEM peut verser les indemnités de voyage destinées à couvrir les frais engen-
+
+drés pour satisfaire les besoins vitaux durant le voyage de retour dans le pays
+
 97
 98
+99
+100
+101
+102
+103
+104
 
-30
-
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
-(RO 2006 933).
 RS 142.281
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 933).
@@ -2161,80 +1961,50 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1e
 (RO 2012 6951).
 RS 142.281
 Abrogée par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 6951).
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+
+27
 
 142.312
 
-O 2 sur l’asile
+Migration
 
-4 …99
-5 Le SEM règle les modalités de commande des billets de voyage et du choix de
-l’itinéraire.
-
-Art. 59a100
-
-Indemnités de voyage
-
-1 Le SEM peut verser les indemnités de voyage destinées à couvrir les frais engen-
-
-drés pour satisfaire les besoins vitaux durant le voyage de retour dans le pays
 d’origine ou de provenance. Ces indemnités s’élèvent à 100 francs par adulte et
-50 francs par enfant.101
+50 francs par enfant.105
 2 Le SEM peut augmenter les indemnités de voyage jusqu’à 500 francs par adulte,
 
 sans toutefois dépasser la somme de 1000 francs par famille, lorsque cette mesure
 permet de favoriser le départ contrôlé des intéressés pour des raisons particulières,
 notamment des motifs spécifiques à leur pays ou des impératifs de santé.
 2bis Le SEM peut verser une indemnité de voyage de 500 francs au plus à toute
-personne détenue sur la base des art. 75 à 78 LEtr102 qui se déclare disposée à quitter
-la Suisse de manière autonome. L’indemnité de voyage est versée seulement après la
-conduite d’un entretien de départ conformément à l’art. 59ater.103
-3 Le SEM verse les montants forfaitaires mentionnés aux al. 1, 2 et 2bis directement
-aux personnes concernées.104
 
-Art. 59abis 105 Indemnité de départ
+personne détenue sur la base des art. 75 à 78 LEtr106 qui se déclare disposée à quitter
+la Suisse de manière autonome. L’indemnité de voyage est versée seulement après la
+conduite d’un entretien de départ conformément à l’art. 59ater.107
+3 Le SEM verse les montants forfaitaires mentionnés aux al. 1, 2 et 2bis directement
+
+aux personnes concernées.108
+Art. 59abis 109 Indemnité de départ
 1 Le SEM peut verser une indemnité de départ de 2000 francs au plus à toute per-
 
 sonne tenue de quitter la Suisse et exclue de l’aide au retour en vertu de l’art. 64,
 al. 1.
 2 La personne tenue de quitter la Suisse doit être disposée à participer à l’obtention
+
 des documents de voyage nécessaires et à quitter la Suisse.
+
 3 A la demande des cantons, le SEM statue sur le versement d’une indemnité de
 
 départ. A cet effet, le canton doit justifier:
 a.
 
-99
-100
-101
-102
-103
-104
-105
-
 qu’il a entrepris à temps toutes les démarches nécessaires à l’obtention des
 documents de voyage et mené un entretien de départ, conformément à
-
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-RS 142.20
-Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-
-31
-
-142.312
-
-Migration
-
-l’art. 59ater, avec les personnes détenues sur la base des art. 75 à 78 LEtr106;
+l’art. 59ater, avec les personnes détenues sur la base des art. 75 à 78 LEtr110;
 et
+
 b.
 
 qu’une des conditions suivantes est remplie:
@@ -2245,24 +2015,45 @@ sous escorte policière dans son pays d’origine, ou
 3. la personne devant être renvoyée a été placée en détention sur la base
 des art. 75 à 78 LEtr.
 
-4 L’indemnité
-
-de départ ne peut pas s’ajouter à l’indemnité de voyage visée à
+4 L’indemnité de départ ne peut pas s’ajouter à l’indemnité de voyage visée à
 l’art. 59a, al. 2bis.
+105
+106
+107
+108
+109
+110
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+RS 142.20
+Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+RS 142.20
+
+142.312
+
+O 2 sur l’asile
 
 5 L’indemnité de départ est versée par la représentation suisse présente dans le pays
 
 d’origine ou le pays tiers concerné ou par l’organisation internationale mandatée par
 le SEM.
-Art. 59ater 107 Entretien de départ
+Art. 59ater 111 Entretien de départ
 1 Dans l’entretien de départ, les personnes détenues sur la base des art. 75 à 78
 
-LEtr108 sont informées de leurs perspectives après le retour et de leur possibilité
+LEtr112 sont informées de leurs perspectives après le retour et de leur possibilité
 d’obtenir une indemnité de voyage ou de départ.
 2 Le SEM peut conclure, avec les cantons ou avec des tiers, des contrats de presta-
 
 tions portant sur la réalisation des entretiens de départ.
-Art. 59b109
+Art. 59b113
 
 Transports intercantonaux de détenus
 
@@ -2273,32 +2064,14 @@ transports intercantonaux de détenus.
 
 subvention de la Confédération est indépendante du nombre de personnes
 transportées sur mandat de la Confédération et s’élève à un tiers du total des coûts
-du système de transport. Le SEM verse la subvention annuelle à la CCDJP.110
-
+du système de transport. Le SEM verse la subvention annuelle à la CCDJP.114
 3 S’agissant du transport intercantonal de personnes qui peuvent être déplacées au
+
 moyen des transports de détenus intercantonaux conformément aux normes des
 sociétés d’exploitation, mais qui sont malgré tout escortées par la police, le SEM ne
 verse pas de forfait d’accompagnement au titre de l’art. 58, al. 2, let. a.
+Art. 60115
 
-106
-107
-
-RS 142.20
-Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-108 RS 142.20
-109 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-110 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2011
-(RO 2011 6087).
-
-32
-
-142.312
-
-O 2 sur l’asile
-
-Art. 60111
 Art. 61
 
 Contrôle
@@ -2306,11 +2079,33 @@ Contrôle
 1 Le SEM examine les demandes de remboursement. A cet effet, il peut exiger, si
 
 nécessaire, des indications ou des justificatifs supplémentaires.
+
 2 En cas d’organisation insuffisante du départ ou de non-respect des présentes pres-
 
 criptions, le SEM refuse tout remboursement partiel ou intégral.
 
+111
+112
+113
+114
+115
+
+Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+RS 142.20
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2011
+(RO 2011 6087).
+Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
+
+29
+
+142.312
+
 Chapitre 6
+
+Migration
 
 Aide au retour et réintégration
 (art. 93 LAsi)
@@ -2327,54 +2122,45 @@ But de l’aide au retour
 
 l’art. 63 à retourner de leur gré, dans les délais impartis, dans leur Etat d’origine ou
 de provenance ou à se rendre dans un Etat tiers.
+
 2 Par retour autonome, on entend tout départ de Suisse effectué par une personne de
 
-son propre chef ou suite à une décision de renvoi prononcée à son égard.112
+son propre chef ou suite à une décision de renvoi prononcée à son égard.116
+
 3 Les mesures d’aide au retour peuvent également comprendre des prestations four-
 
-nies dans le but de soutenir le processus de réintégration du rapatrié.113
+nies dans le but de soutenir le processus de réintégration du rapatrié.117
+
 4 L’aide au retour n’est accordée qu’une seule fois. Les bénéficiaires qui ne quittent
 
 finalement pas la Suisse ou qui y reviennent doivent rembourser les montants qui
-leur ont été versés à ce titre.114
-Art. 63115
+leur ont été versés à ce titre.118
+
+Art. 63119
 
 Bénéficiaires
 
 Les bénéficiaires des prestations fournies à titre d’aide au retour sont des personnes
 dont les conditions de séjour sont réglementées par la LAsi ou par les dispositions de
-la LEtr116 relatives à l’admission provisoire.
+la LEtr120 relatives à l’admission provisoire.
 Art. 64
 
 Limitations
 
-1 Sont exclues de l’aide au retour financière les personnes:117
+1 Sont exclues de l’aide au retour financière les personnes:121
 
-111
-112
-113
-114
-115
+a.122 …
+
 116
+117
+118
+119
+120
+121
+122
 
-Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-RS 142.20
+30
 
-33
-
-142.312
-
-Migration
-
-a.118 …
 b.
 
 qui ont commis un crime ou qui ont commis des délits à plusieurs reprises;
@@ -2386,14 +2172,33 @@ qui ont commis un abus manifeste, notamment si elles:
 de la loi,
 2. refusent de renseigner l’organe compétent sur leur situation économique ou ne l’autorisent pas à accéder à ces renseignements,
 3. refusent un travail acceptable,
-4. font un usage abusif des prestations d’assistance;
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+RS 142.20
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
+(RO 2006 933).
+Abrogée par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
 
-d.119 qui disposent manifestement de moyens financiers suffisants ou d’importantes valeurs patrimoniales.
-2 …120
+142.312
+
+O 2 sur l’asile
+
+4.
+
+font un usage abusif des prestations d’assistance;
+
+d.123 qui disposent manifestement de moyens financiers suffisants ou d’importantes valeurs patrimoniales.
+2 …124
 3 L’obtention de prestations d’aide au retour ne doit pas retarder le départ.
-4 …121
+4 …125
 
-Section 2122 Conseil en vue du retour
+Section 2126 Conseil en vue du retour
 (art. 93, al. 1, let. a, LAsi)
 
 Art. 65
@@ -2406,7 +2211,7 @@ Les services-conseils en vue du retour situés dans les cantons, dans les centre
 d’enregistrement et de procédure et dans les aéroports de Zurich-Kloten et de Genève-Cointrin veillent à diffuser des informations portant sur le retour et l’aide au
 retour à l’intention des autorités cantonales, des institutions privées intéressées et des
 personnes relevant du domaine de l’asile, ainsi que de celles sous le coup de l’art. 60
-LEtr123. Ils fournissent également aux intéressés des conseils en vue de leur retour.
+LEtr127. Ils fournissent également aux intéressés des conseils en vue de leur retour.
 Art. 67
 
 Compétences
@@ -2414,29 +2219,6 @@ Compétences
 1 Les bureaux chargés du conseil en vue du retour sont désignés par les cantons et
 
 sont les interlocuteurs exclusifs du SEM.
-117
-118
-119
-120
-121
-122
-123
-
-34
-
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
-(RO 2006 933).
-Abrogée par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
-Introduite par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
-Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
-Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-RS 142.20
-
-142.312
-
-O 2 sur l’asile
 
 2 Les cantons peuvent se regrouper dans le but de créer et d’entretenir les structures
 
@@ -2448,7 +2230,25 @@ données dont ils ont besoin pour exécuter leur travail, notamment les données
 bureaux chargés du conseil en vue du retour sis dans les centres
 d’enregistrement et de procédure et les aéroports de Zurich-Kloten et de GenèveCointrin sont placés sous la responsabilité du SEM. Celui-ci peut déléguer cette
 responsabilité à des tiers.
+
+123
+124
+125
+126
+
+Introduite par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
+Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
+Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avr. 2006 (RO 2006 933).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+127 RS 142.20
+
+31
+
+142.312
 Art. 68
+
+Migration
 
 Subventions fédérales allouées aux cantons
 
@@ -2525,27 +2325,33 @@ francs
 312 312
 
 4 Le forfait lié aux prestations fournies s’élève à 600 francs par personne ayant quitté
-
 la Suisse l’année précédente.
 5 80 % du montant des forfaits mentionnés aux al. 3 et 4 sont versés au cours du
 
 premier trimestre de l’année civile en cours sur les comptes de compensation des
 cantons auprès des Services fédéraux de caisse et comptabilité. Le solde est réglé à
 la fin de l’année civile, pour autant que la subvention n’ait pas été réduite ou qu’elle
-
-35
-
-142.312
-
-Migration
-
 ne doive pas être restituée en vertu de la loi fédérale du 5 octobre 1990 sur les aides
-financières et les indemnités124.
-6 Les subventions fédérales aux termes de l’al. 5 sont allouées aux cantons à condition qu’ils remettent un rapport d’activité portant sur l’année civile précédente.
+financières et les indemnités128.
+6 Les subventions fédérales aux termes de l’al. 5 sont allouées aux cantons à condi-
+
+tion qu’ils remettent un rapport d’activité portant sur l’année civile précédente.
+
 7 Le DFJP peut adapter les forfaits mentionnés aux al. 3 et 4 en cas de hausse ou de
 
 baisse sensible du nombre de demandes d’asile.
-Art. 68a125
+
+128
+
+32
+
+RS 616.1
+
+142.312
+
+O 2 sur l’asile
+
+Art. 68a129
 
 Subventions fédérales pour tâches supplémentaires
 
@@ -2568,7 +2374,7 @@ auxquels sont confiées ces tâches.
 Art. 69 et 70
 Abrogés
 
-Section 3126 Programmes à l’étranger
+Section 3130 Programmes à l’étranger
 (art. 93, al. 1, let. c, LAsi)
 
 Art. 71
@@ -2581,29 +2387,14 @@ de personnes et leur réintégration dans leur Etat d’origine ou de provenance
 encore dans un Etat tiers; ils sont limités dans le temps. Certaines parties de ces
 programmes peuvent se dérouler avant le départ de Suisse des intéressés.
 2 Les programmes à l’étranger peuvent notamment comprendre une ou plusieurs des
-
 mesures prises en faveur des rapatriés et décrites ci-après:
-a.
 
-124
-125
+a.
 
 la préparation et l’organisation du voyage de retour et l’accompagnement
 pendant celui-ci, ainsi que des dispositions visant à faciliter le départ et la
 suite du voyage dans l’Etat d’origine ou de provenance ou encore dans un
 Etat tiers;
-
-RS 616.1
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-126 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5585).
-
-36
-
-142.312
-
-O 2 sur l’asile
 
 b.
 
@@ -2617,6 +2408,20 @@ l’amélioration des infrastructures.
 
 de provenance ou de transit en vue de contribuer à la prévention de la migration
 irrégulière en Suisse, comme celle qui consiste à mener des campagnes
+
+129
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+130 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5585).
+
+33
+
+142.312
+
+Migration
+
 d’information et de sensibilisation en faveur des personnes relevant des domaines de
 l’asile et des étrangers.
 Art. 72
@@ -2626,12 +2431,13 @@ Compétence et collaboration
 1 Le SEM détermine les catégories de bénéficiaires et définit les objectifs que de-
 
 vront atteindre les programmes au sens de l’art. 71.
+
 2 La Direction du développement et de la coopération du Département fédéral des
 
 affaires étrangères planifie les programmes à l’étranger et les met en oeuvre,
 d’entente avec le SEM.
 
-Section 4127 Aide au retour individuelle
+Section 4131 Aide au retour individuelle
 (art. 93, al. 1, let. d, LAsi)
 
 Art. 73
@@ -2655,37 +2461,40 @@ maximum à 1000 francs par personne. Il peut varier en fonction de l’individu,
 peut être complété par une aide complémentaire matérielle. Cette dernière consiste
 en des mesures individuelles prises notamment dans les domaines du travail, de la
 formation et du logement.
+
 4 L’aide complémentaire matérielle s’élève à 3000 francs au maximum par personne
 
 ou famille. Le SEM peut augmenter cette aide jusqu’à 5000 francs au maximum
-
-127
+pour les personnes ayant des besoins particuliers en matière de réintégration dans le
+pays de destination sur le plan personnel, social ou professionnel.132
+5 En présence de cas de rigueur, notamment s’agissant de personnes susceptibles
+d’être considérées comme vulnérables en raison de leur situation familiale, de leur
+âge ou de leur état de santé, et pour des motifs spécifiques à un pays, l’aide complémentaire matérielle peut aussi être accordée à des personnes qui séjournent en Suisse
+depuis moins de trois mois.133
+131
 
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5585).
+132 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+133 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5359).
 
-37
+34
 
 142.312
 
-Migration
+O 2 sur l’asile
 
-pour les personnes ayant des besoins particuliers en matière de réintégration dans le
-pays de destination sur le plan personnel, social ou professionnel.128
-5 En présence de cas de rigueur, notamment s’agissant de personnes susceptibles
-
-d’être considérées comme vulnérables en raison de leur situation familiale, de leur
-âge ou de leur état de santé, et pour des motifs spécifiques à un pays, l’aide complémentaire matérielle peut aussi être accordée à des personnes qui séjournent en Suisse
-depuis moins de trois mois.129
 Art. 74a
 
 Frais de départ
 
-1 …130
+1 …134
 2 Les frais de départ et les indemnités de voyage sont, conformément aux art. 59,
-
 al. 1, let. a, et 59a, financés par le SEM, indépendamment de l’octroi de l’aide au
 retour individuelle.
+
 Art. 75
 
 Aide au retour médicale
@@ -2694,10 +2503,12 @@ Aide au retour médicale
 
 des subventions de façon à ce qu’il soit dispensé. La durée de l’aide médicale est
 toutefois limitée à six mois au maximum.
+
 2 En cas de traitement médical indispensable, la durée du traitement peut être pro-
 
 longée pour autant qu’elle permette une guérison totale. Les prestations fournies
 pour une durée indéterminée sont toutefois exclues.
+
 3 L’aide au retour individuelle peut également se présenter sous la forme de médi-
 
 caments ou d’un forfait consacré aux prestations médicales.
@@ -2712,25 +2523,8 @@ autant que cette personne soit habilitée à rester durablement dans ledit Etat 
 2 Aucune aide au retour individuelle n’est octroyée lorsque la personne concernée
 
 poursuit sa route vers un Etat de l’UE ou de l’AELE ou encore vers un Etat tiers, tel
-que les Etats-Unis, le Canada ou l’Australie, ni aux ressortissants de ces Etats.131
-
-128
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-129 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
-130 Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er avr. 2013 (RO 2012 6951).
-131 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-
-38
-
-142.312
-
-O 2 sur l’asile
-
-Art. 76a132
+que les Etats-Unis, le Canada ou l’Australie, ni aux ressortissants de ces Etats.135
+Art. 76a136
 
 Départ dans un Etat non soumis à l’obligation de visa
 
@@ -2750,7 +2544,22 @@ les personnes qui poursuivent leur route vers un Etat visé à la let. a.
 
 liers en matière de réintégration dans le pays de destination sur le plan personnel,
 social ou professionnel.
+
+134
+135
+
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er avr. 2013 (RO 2012 6951).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+136 Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
+(RO 2012 6951).
+
+35
+
+142.312
 Art. 77
+
+Migration
 
 Compétence
 
@@ -2758,6 +2567,7 @@ Compétence
 
 aide au retour individuelle sont remplies, s’assurent qu’il n’existe aucun motif
 d’exclusion et décident de l’octroi du forfait aux termes de l’art. 74.
+
 2 Le SEM décide, à la demande des services cantonaux compétents, de l’octroi d’une
 
 aide complémentaire matérielle selon l’art. 74.
@@ -2781,23 +2591,12 @@ Missions des œuvres d’entraide
 1 L’Organisation suisse d’aide aux réfugiés (OSAR) coordonne et veille à assurer
 
 l’exécution des missions qui ont été déléguées aux organisations d’aide aux réfugiés
-autorisées (œuvres d’entraide) en vertu de l’art. 24 OA 1133.
+autorisées (œuvres d’entraide) en vertu de l’art. 24 OA 1137.
+
 2 Les œuvres d’entraide sont responsables du recrutement, de la formation et du
 
 suivi de leurs représentants.
-
-132
-
-Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
-(RO 2012 6951).
-133 RS 142.311
-
-39
-
-142.312
 Art. 80
-
-Migration
 
 Indemnisation
 
@@ -2805,13 +2604,26 @@ Indemnisation
 
 de personnel occasionnés par les missions définies à l’art. 79, al. 1. Le SEM fixe le
 montant du forfait.
-2 Les œuvres d’entraide reçoivent une indemnité forfaitaire de 350 francs par audi-
-
-tion.134 Ce forfait est adapté au renchérissement du coût de la vie au même taux que
-celui accordé au personnel de la Confédération.135
+2 Les œuvres d’entraide reçoivent une indemnité forfaitaire de 350 francs par audition.138 Ce forfait est adapté au renchérissement du coût de la vie au même taux que
+celui accordé au personnel de la Confédération.139
 3 L’OSAR facture tous les trimestres au SEM les indemnités forfaitaires visées à
 
 l’al. 2. Le SEM vérifie le décompte et ordonne le versement du forfait.
+
+137
+138
+
+RS 142.311
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6087).
+139 Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
+(RO 2009 1563).
+
+36
+
+142.312
+
+O 2 sur l’asile
 
 Titre 4
 
@@ -2822,7 +2634,7 @@ Art. 81
 
 Abrogation du droit actuel
 
-L’ordonnance 2 du 22 mai 1991 sur l’asile136 est abrogée.
+L’ordonnance 2 du 22 mai 1991 sur l’asile140 est abrogée.
 Art. 82
 
 Dispositions transitoires
@@ -2841,7 +2653,9 @@ somme remboursée est supérieure à ce montant, la différence n’est pas rest
 
 ment aux art. 41 à 43, le SEM peut conclure avec certains cantons des accords à titre
 de projet pilote.
+
 4 Les forfaits prévus aux art. 21, al. 2, 29, al. 4, 30, al. 3, et 31, al. 1, seront adaptés
+
 pour la première fois le 1er janvier 2001.
 5 Le forfait journalier d’hébergement accordé aux requérants d’asile et aux person-
 
@@ -2849,22 +2663,7 @@ nes à protéger ne possédant pas d’autorisation de séjour aux termes de l�
 let. a, se monte à 12.05 francs jusqu’au 31 décembre 2000 et à 11.85 francs du
 1er janvier 2001 au 31 décembre 2001.
 6 Pour les requérants d’asile et les personnes à protéger sans autorisation de séjour,
-
 le forfait d’hébergement énoncé à l’art. 24, al. 2, let. a, se monte à 8.80 francs
-134
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6087).
-135 Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
-(RO 2009 1563).
-136 [RO 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
-
-40
-
-O 2 sur l’asile
-
-142.312
-
 jusqu’au 31 décembre 2000 et à 8.60 francs du 1er janvier 2001 au 31 décembre
 2001, le taux hypothécaire pour ancienne hypothèque de premier rang de la Banque
 Cantonale Bernoise s’élevant à 3 ¾ % et l’indice suisse des prix à la consommation
@@ -2882,6 +2681,16 @@ l’art. 24, al. 2, let. a.
 d’encadrement et d’administration pour les réfugiés visé à l’art. 31 est accordé au
 prorata à l’œuvre d’entraide concernée, puis au canton concerné. Jusqu’au changement de compétences, l’octroi des subventions fédérales aux œuvres d’entraide est
 régi par l’ancien droit, à moins que ces dernières ne fassent parvenir, jusqu’au
+140
+
+[RO 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
+
+37
+
+142.312
+
+Migration
+
 31 décembre 1999, une demande écrite au SEM requérant un remboursement en
 vertu du nouveau droit.
 9 La Confédération continue de prendre à sa charge les frais prévus à l’art. 2 pour les
@@ -2889,41 +2698,57 @@ vertu du nouveau droit.
 personnes dont, au moment de l’entrée en vigueur de la présente ordonnance, elle
 assume les frais d’encadrement et d’assistance malgré l’octroi de l’autorisation
 d’établissement.
+
 10 Avant l’entrée en vigueur de la présente ordonnance, la Confédération rembourse
+
 aux cantons les bourses accordées et celles à verser au prorata.
+
 11 Avant l’entrée en vigueur de la présente ordonnance, les subventions versées aux
+
 cantons, en vue du financement des logements doivent être remboursées, à l’exception des intérêts, en vertu de l’art. 40, dans la mesure où elles ne sont pas encore
 amorties aux termes de la législation actuelle. Le SEM détermine, pour chaque
 subvention, le montant à rembourser ainsi que, pour chaque canton, le montant total
 et les acomptes dus chaque trimestre.
 12 Pour déterminer le montant à rembourser en vertu de l’al. 11, dans le cas de
+
 l’acquisition de terrain à bâtir, les frais d’acquisition et les charges accessoires fixés
 dans la décision de garantie font l’objet d’une majoration égale à la différence existant entre le niveau de l’indice national des prix à la consommation au moment où
 ladite décision a été prise et celui du même indice au moment de l’entrée en vigueur
 de la présente ordonnance.
+
 13 Pour les projets d’intégration visés à l’art. 45 ainsi que pour les programmes
+
 d’occupation prévus à l’art. 91, al. 4, de la loi, qui ont été autorisés avant l’entrée en
 vigueur de la présente ordonnance, la garantie accordée est valable jusqu’à la fin de
 1999.
-
-41
-
-142.312
 Art. 83
 
-Migration
-
-Entrée en vigueur et durée de validité137
+Entrée en vigueur et durée de validité141
 
 1 La présente ordonnance entre en vigueur le 1er octobre 1999, à l’exception des
 
 art. 41 à 43.
+
 2 Les art. 41 à 43 entrent en vigueur le 1er janvier 2001.
 3 La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre
 
-2015138, est prolongée jusqu’au 28 septembre 2019: art. 41 et 53, let. d et e.139
+2015142, est prolongée jusqu’au 28 septembre 2019: art. 41 et 53, let. d et e.143
 
-Dispositions finales de la modification du 24 mars 2004140
+141
+
+Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
+(RO 2015 2053).
+142 RO 2013 3065
+143 Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
+(RO 2015 2053).
+
+38
+
+O 2 sur l’asile
+
+142.312
+
+Dispositions finales de la modification du 24 mars 2004144
 Pour les personnes frappées d’une décision de non-entrée en matière en application
 des art. 32 à 34 de la loi et dont la décision de renvoi, prise en vertu de l’art. 44 de la
 loi, est passée en force avant l’entrée en vigueur de la présente modification, la
@@ -2931,49 +2756,20 @@ Confédération verse aux cantons un forfait pour les frais d’assistance confo
 à l’art. 88, al. 1, let. a, de la loi au plus tard jusqu’à l’échéance du délai de départ. Si
 elle s’est engagée à continuer à rembourser les frais d’assistance dans le cadre du
 soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédérale du 26 mars
-1931 sur le séjour et l’établissement des étrangers (LSEE)141, la Confédération verse
+1931 sur le séjour et l’établissement des étrangers (LSEE)145, la Confédération verse
 aux cantons les forfaits définis à l’art. 88, al. 1, let. a, de la loi, à condition que les
 cantons aient présenté leur demande de soutien à l’exécution du renvoi et de prise en
 charge des frais avant la fin du mois au cours duquel la présente ordonnance est
 entrée en vigueur; le versement a lieu pendant neuf mois au maximum à compter de
 l’entrée en vigueur de la présente modification.
 
-Dispositions finales de la modification du 3 décembre 2004142
+Dispositions finales de la modification du 3 décembre 2004146
 Le forfait selon l’art. 30, al. 3, est adapté pour l’année 2005 au renchérissement du
 coût de la vie en fonction de l’état de l’indice suisse des prix à la consommation du
 31 octobre 2004.
 
-137
-138
-139
-140
-141
-
-142
-
-42
-
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
-(RO 2015 2053).
-RO 2013 3065
-Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
-(RO 2015 2053).
-RO 2004 1657
-[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
-1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
-ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
-ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
-3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch.
-I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-RO 2004 5007
-
-O 2 sur l’asile
-
-142.312
-
-Disposition transitoire de la modification du 24 octobre 2007143
+Disposition transitoire de la modification du 24 octobre 2007147
 1 La Confédération verse aux cantons une contribution unique de 15 000 francs pour
-
 chaque personne dont la décision d’asile ou de renvoi est entrée en force avant le
 1er janvier 2008 ou dont la décision de lever l’admission provisoire est devenue
 exécutoire, pour autant que le bénéficiaire n’ait pas encore quitté définitivement la
@@ -2984,11 +2780,29 @@ versement de cette contribution est effectué au 1er trimestre 2008.
 chaque personne admise à titre provisoire au 31 décembre 2007. Le versement de
 cette contribution est effectué au 1er trimestre 2008.
 3 Les forfaits des art. 22 et 26 sont adaptés pour l’année 2008 au renchérissement du
-
 coût de la vie.
 4 Le facteur relatif à la structure familiale par canton au sens des art. 23 et 27 et la
 
 part de la prime d’assurance-maladie, de la franchise minimale et des participations
+144
+145
+
+RO 2004 1657
+[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
+1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
+ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
+ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
+3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
+ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
+146 RO 2004 5007
+147 RO 2007 5585
+
+39
+
+142.312
+
+Migration
+
 aux termes des art. 22, al. 6, et 26, al. 5, sont déterminés pour l’année 2008 sur la
 base des effectifs enregistrés dans la banque de données du SEM au 31 janvier 2008.
 5 La procédure d’indemnisation des cantons pour leurs coûts liés à l’aide sociale, y
@@ -2996,70 +2810,83 @@ base des effectifs enregistrés dans la banque de données du SEM au 31 janvier 
 compris les remboursements et les paiements complémentaires portant sur la période
 précédant l’entrée en vigueur des présentes modifications d’ordonnance sont régis
 par l’ancien droit.
-6 Pour les requérants d’asile, les personnes admises à titre provisoire et les personnes
 
+6 Pour les requérants d’asile, les personnes admises à titre provisoire et les personnes
 à protéger sans autorisation de séjour soumis, suite à l’entrée en vigueur de la présente modification, à la taxe spéciale conformément à l’art. 86 LAsi, le temps écoulé
 depuis la première activité lucrative sujette au prélèvement de sûretés ou celui écoulé depuis l’entrée en force de la décision de saisie des valeurs patrimoniales est pris
 en compte dans la durée de l’obligation de s’acquitter de la taxe spéciale.
 7 Les remboursements effectués sur la base d’un décompte intermédiaire conformé-
 
-ment à l’art. 16 OA 2, dans sa version du 11 août 1999144, sont intégralement pris en
+ment à l’art. 16 OA 2, dans sa version du 11 août 1999148, sont intégralement pris en
 compte dans l’obligation de s’acquitter de la taxe spéciale incombant aux personnes
 concernées par ce décompte.
-8 Les sûretés aux termes des art. 86 LAsi, dans sa version du 26 juin 1998145, et 14c,
 
-al. 6, LSEE146 sont saisies par la Confédération à hauteur du montant maximum de
+8 Les sûretés aux termes des art. 86 LAsi, dans sa version du 26 juin 1998149, et 14c,
+al. 6, LSEE150 sont saisies par la Confédération à hauteur du montant maximum de
 la taxe spéciale, à savoir 15 000 francs, et intégralement prises en compte dans
 l’obligation de s’acquitter de ladite taxe, les éventuels remboursements conformément à l’al. 6 étant pris en considération. Les sûretés dépassant le montant de 15 000
 francs sont versées au détenteur du compte ou prises en compte dans l’obligation de
 s’acquitter de la taxe spéciale incombant au conjoint.
 
-143
-144
-145
-146
-
-RO 2007 5585
-RO 1999 2318
-RO 1999 2262
-RO 1999 2262
-
-43
-
-142.312
-
-Migration
-
-Disposition transitoire de la modification du 12 décembre 2008147
+Disposition transitoire de la modification du 12 décembre 2008151
 Les forfaits prévus aux art. 22 et 23a sont adaptés rétroactivement dès le 1er juillet
 2008 au renchérissement du coût de la vie (indice au 31 oct. 2007).
 
-Dispositions transitoires de la modification du 7 décembre 2012148
+Dispositions transitoires de la modification du 7 décembre 2012152
 1 Au moment de l’entrée en vigueur de la présente modification, les montants des
 
 forfaits visés aux art. 22, 23, al. 3, et 26 sont calculés et adaptés à l’état de l’indice
 suisse des prix à la consommation au 31 octobre 2012.
+
 2 Le calcul, le versement ainsi que les paiements complémentaires et les rembourse-
 
 ments des forfaits visés aux art. 20 à 27 concernant la période précédant l’entrée en
 vigueur de la présente modification sont régis par l’ancien droit.
+
+148
+149
+150
+151
+152
+
+40
+
+RO 1999 2318
+RO 1999 2262
+RO 1999 2262
+RO 2009 235
+RO 2012 6951
+
+O 2 sur l’asile
+
+142.312
 
 Dispositions transitoires de la modification du 4 septembre 2013
 1 Pour le calcul des forfaits prévus à l’art. 41, la Confédération tient compte du
 
 nombre de places d’hébergement à disposition à partir du 1er janvier 2013 dans les
 centres fédéraux.
+
 2 Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à
 
 l’étranger avant le 29 septembre 2012, l’art. 53, let. d, est applicable dans sa teneur
-du 1er janvier 2008149.
+du 1er janvier 2008153.
 
-147
-148
-149
+Disposition transitoire de la modification du 15 novembre 2017154
+Jusqu’à l’entrée en vigueur de la modification du 15 novembre 2017, les sommes
+versées ou exigibles au titre de la taxe spéciale sur le revenu de l’activité lucrative
+ainsi que les valeurs patrimoniales saisies sont intégralement imputées sur le montant maximal visé à l’art. 10, al. 2, let. a.
 
-44
+153
+154
 
-RO 2009 235
-RO 2012 6951
 RO 2007 5585
+RO 2017 6545
+
+41
+
+142.312
+
+42
+
+Migration
