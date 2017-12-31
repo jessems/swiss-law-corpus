@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Verordnung vom 19. Oktober 2016 über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV)"
 short: "IAMV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verzeichnisdienste des Bundes
 172.010.59
 
 (IAMV)
-vom 19. Oktober 2016 (Stand am 1. Januar 2017)
+vom 19. Oktober 2016 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz
@@ -317,12 +317,10 @@ Art. 12
 
 Bezug von Personendaten
 
-1 IAM-Systeme und Verzeichnisdienste können Daten der im Personalinformations-
+1 IAM-Systeme und Verzeichnisdienste können Daten der im Informationssystem
 
-system der Bundesverwaltung (BV PLUS) geführten Personen nach Artikel 11 der
-Verordnung vom 26. Oktober 20119 über den Schutz von Personendaten des Bundespersonals automatisch beziehen.
-2 Sie können Daten von nicht im BV PLUS erfassten Personen automatisch von den
-
+Personaldatenmanagement (IPDM) geführten Personen nach Artikel 34 der Verordnung vom 22. November 20179 über den Schutz von Personendaten des Bundespersonals automatisch beziehen.10
+2 Sie können Daten von nicht im IPDM11 erfassten Personen automatisch von den
 jeweiligen Stellen nach Artikel 8 beziehen, sofern die entsprechende Personengruppe grundsätzlich Zugang zu Informationssystemen oder anderen Ressourcen des
 Bundes benötigt.
 3 Sie können Daten von externen Personen mit regelmässigem Zugang zu Ressour-
@@ -337,11 +335,10 @@ Zentraler Identitätsspeicher als Verteiler
 Verzeichnisdienste betreibt das BIT einen zentralen Identitätsspeicher. In diesem
 können alle Personendaten gemäss Anhang bearbeitet werden. Verantwortliches
 Bundesorgan ist das ISB.
-2 Das BV PLUS liefert die Daten gemäss Anhang soweit verfügbar regelmässig an
+2 Das IPDM liefert die Daten gemäss Anhang soweit verfügbar regelmässig an den
 
-den zentralen Identitätsspeicher. Jeder automatische Bezug von Personendaten aus
-dem BV PLUS erfolgt über diesen Verteiler. Ausgenommen ist der direkte Bezug
-von Personalstammdaten im SAP-Standard für die berechtigten SAP-Systeme.
+zentralen Identitätsspeicher. Jeder automatische Bezug von Personendaten aus dem
+IPDM erfolgt über diesen Verteiler. Ausgenommen ist der direkte Bezug von Personalstammdaten im SAP-Standard für die berechtigten SAP-Systeme.
 3 Die Personendaten gemäss Artikel 8 Absatz 1 Buchstabe c und Absatz 3 werden
 
 den Parlamentsdiensten zur Übernahme und zum Abgleich bereitgestellt.
@@ -350,8 +347,15 @@ den Parlamentsdiensten zur Übernahme und zum Abgleich bereitgestellt.
 Übernahme und zum Abgleich bereitgestellt werden, sofern das jeweilige System:
 
 9
+10
+11
 
 SR 172.220.111.4
+Fassung gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von
+Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
+Audruck gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von
+Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
+Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 5
 
@@ -362,7 +366,7 @@ Bundesrat und Bundesverwaltung
 a.
 
 über eine Rechtsgrundlage und ein Bearbeitungsreglement nach Artikel 21
-der Verordnung vom 14. Juni 199310 zum Bundesgesetz über den Datenschutz (VDSG) verfügt; und
+der Verordnung vom 14. Juni 199312 zum Bundesgesetz über den Datenschutz (VDSG) verfügt; und
 
 b.
 
@@ -370,7 +374,7 @@ beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten angemeldet i
 
 5 Die für die Publikation des Eidgenössischen Staatskalenders nötigen Daten nach
 
-Artikel 5 der Organisationsverordnung vom 29. Oktober 200811 für die Bundeskanzlei werden regelmässig an die Bundeskanzlei übermittelt.
+Artikel 5 der Organisationsverordnung vom 29. Oktober 200813 für die Bundeskanzlei werden regelmässig an die Bundeskanzlei übermittelt.
 Art. 14
 
 Aufbewahrungsfrist für Personendaten
@@ -408,8 +412,8 @@ Bekanntgabe von Personendaten an einen externen Betreiber
 des Bundes betrieben oder müssen Personen nach Artikel 8 Absatz 1 oder 3 Buchstabe a auf fremde Informationssysteme zugreifen, so dürfen die dazu notwendigen
 Personendaten aus Personalinformationssystemen, dem zentralen Identitätsspeicher
 oder IAM-Systemen automatisiert dem externen Betreiber bekanntgegeben werden.
-10
-11
+12
+13
 
 6
 
@@ -444,7 +448,7 @@ Anforderungen an die Informationssicherheit
 
 dokumentierte Vorgaben für die Handhabung der Informationssicherheit und der
 Risiken verfügen. Insbesondere erlässt jedes verantwortliche Organ eines Systems
-nach dieser Verordnung ein Bearbeitungsreglement nach Artikel 21 VDSG12.
+nach dieser Verordnung ein Bearbeitungsreglement nach Artikel 21 VDSG14.
 2 IAM-Systeme, die nicht von Stellen nach Artikel 2 oder in deren Auftrag geführt
 werden, dürfen nur mit bundesinternen IAM-Systemen verbunden werden, wenn sie
 die vordefinierten Minimalanforderungen bezüglich der Informationssicherheit
@@ -470,7 +474,7 @@ bereits hinterlegte Fotos oder Unterschriften zum Abgleich mit dem Ausweisdokume
 3 Die zur Identifikation verwendeten Daten werden zusammen mit den Daten zum
 
 Identifikationsmittel gespeichert. Wenn es die Sicherheitsanforderungen für das
-12
+14
 
 SR 235.11
 
@@ -705,14 +709,14 @@ Art. 30
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. Dezember 201313 über die vom BIT betriebenen Verzeichnisdienste des Bundes wird aufgehoben.
+Die Verordnung vom 6. Dezember 201315 über die vom BIT betriebenen Verzeichnisdienste des Bundes wird aufgehoben.
 Art. 31
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
-13
+15
 
 [AS 2013 4553]
 
