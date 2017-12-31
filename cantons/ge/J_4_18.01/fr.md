@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 18.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180093/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/180094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31911"
 format: "pdf"
 ---
@@ -60,20 +60,7 @@ Art. 9 Signature
 adjoints.
 3 Le pouvoir de signature avec le directeur ou l'un de ses adjoints peut également être délégué au comptable de la caisse pour certains actes particuliers, tel que l'endossement de
 chèques.
-Art. 10 Taux de contribution aux frais d'administration
-1 Les taux des contributions aux frais d'administration de la caisse, fixés par le conseil d'administration conformément à l'article 6, lettre f, de la loi, sont les suivants :
-a) 2,70‰ de la somme des salaires sur lesquels un employeur est tenu de verser des cotisations;
-b) 2,80% des cotisations dues par une personne de condition indépendante ou par un salarié dont l’employeur n’est pas tenu de payer des cotisations; (6)
-c) 5% des cotisations dues par une personne sans activité lucrative. (6)
-2 La caisse est autorisée à réduire le taux des contributions dues par les employeurs :
-a) à 2,30‰ si la somme des salaires est supérieure à 2 800 000 F par année, sans que la contribution puisse être inférieure à 7 560 F;
-b) à 1,74‰ si la somme des salaires est supérieure à 14 200 000 F par année, sans que la contribution puisse être inférieure à 32 660 F;
-c) à 1,46‰ si la somme des salaires est supérieure à 113 000 000 F par année, sans que la contribution puisse être inférieure à 196 620 F. (1)
-3 Le taux réduit est fixé d'après la somme des salaires de l'année courante; celle de l'année précédente peut servir de référence provisoire.
-Art. 10A(3) Taux de contribution aux frais d'administration – allocations familiales dans l'agriculture
-Le taux de contribution aux frais d'administration pour les allocations familiales aux travailleurs agricoles, fixé par le conseil d'administration conformément à l'article 6, lettre f, de la loi,
-s'élève à 0,12% des salaires sur lesquels un employeur agricole est tenu de verser des contributions aux allocations familiales en vertu de l'article 18, alinéa 1, de la loi fédérale sur les
-allocations familiales dans l'agriculture, du 20 juin 1952.
+[Art. 10, 10A] (8)
 Art. 11(7) Autorité chargée de préaviser en cas de remise
 La caisse est l'autorité appelée à préaviser quant aux remises de cotisations prévues à l'article 11, alinéa 2, LAVS.
 
@@ -89,7 +76,6 @@ Art. 14 Direction
 1 La direction de l'office est constituée du directeur qui peut être assisté par des adjoints.
 2 Dans le cadre de l'exercice de ses attributions, le directeur peut se faire remplacer par l'un de ses adjoints.
 Art. 15 Signature
-
 1 L'office est valablement engagé par la signature de son directeur qui peut déléguer sa compétence dans la mesure nécessaire au bon fonctionnement de l'office.
 2 Les principes généraux en matière de signature sont énoncés dans les descriptions de poste qui sont portées à la connaissance du conseil d'administration de l'OCAS.
 
@@ -101,6 +87,7 @@ ou son représentant légal.
 3 Si l'opposition ne satisfait pas aux exigences de l'article 27, alinéa 2, de la loi, ou si elle n'est pas signée, la caisse impartit un délai convenable pour réparer le vice, avec
 l'avertissement que, à défaut, l'opposition ne sera pas recevable.
 Art. 17 Effet suspensif
+
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre
 2002.
 2 La caisse peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai. (2)
@@ -153,6 +140,7 @@ Entrée en vigueur
 01.11.2012
 13.11.2013
 14.12.2016
+06.12.2017
 
 01.01.2007
 07.06.2007
@@ -162,6 +150,7 @@ Entrée en vigueur
 01.11.2012
 01.01.2014
 01.01.2017
+01.01.2018
 
 Modifications et commentaire :
 1. n.t.: 10/1-2
@@ -172,3 +161,4 @@ Modifications et commentaire :
 a. changement de la référence du règlement (anc. J 7 04.01)
 6. n. : 10/1c; n.t. : 10/1b
 7. n.t. : 6/1, 11
+8. a. : 10, 10A
