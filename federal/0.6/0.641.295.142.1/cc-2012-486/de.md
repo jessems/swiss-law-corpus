@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Vereinbarung vom 12. Juli 2012 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zum Vertrag betreffend die Mehrwertsteuer im Fürstentum Liechtenstein (mit Anlagen)"
 lang: "de"
-version: "2016-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20161011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20161011-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ die Mehrwertsteuer im Fürstentum Liechtenstein
 Abgeschlossen am 12. Juli 2012
 In Kraft getreten durch Notenaustausch am 17. August 2012
 
-(Stand am 11. Oktober 2016)
+(Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat
 und
@@ -267,31 +267,31 @@ Mehrwertsteuer. Vereinb. mit Liechtenstein
 
 0.641.295.142.1
 
-Anlage I
+Anlage I4
 Massgebende schweizerische Mehrwertsteuergesetzgebung
 Artikel 1 Absätze 1, 2 Buchstaben a und b und 3, Artikel 3, die Artikel 5–14, Artikel 15 Absätze 1, 2, 4 und 5, die Artikel 16 und 17, Artikel 18 Absätze 1 und 2
-Buchstaben a, b und d–l, die Artikel 19 und 20, Artikel 21 Absatz 1, Absatz 2 Ziffern 1–24 und 26–29 sowie Absätze 3–5, die Artikel 22 und 23, Artikel 24 Absätze
-1–5 und Absatz 6 Buchstaben a–c, die Artikel 25–36, Artikel 37 Absätze 1, 2, 3
-erster Satz, 4 und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108, Artikel
-112 Absätze 1, 2 erster Satzteil und 3, die Artikel 113–115 sowie Artikel 116 Absatz
-2 des Bundesgesetzes vom 12. Juni 20094 über die Mehrwertsteuer einschliesslich
-der gestützt darauf erlassenen Ausführungsverordnungen.
+Buchstaben a, b und d–l, die Artikel 19 und 20, Artikel 21 Absatz 1, Absatz 2 Ziffern 1–24 und 26–30 sowie Absätze 3–7, die Artikel 22 und 23, Artikel 24 Absätze 1–5 und Absatz 6 Buchstaben a–c, die Artikel 24a–36, Artikel 37 Absätze 1,
+2, 3 erster Satz, 4 und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108,
+Artikel 112 Absätze 1, 2 erster Satzteil und 3, die Artikel 113–115a sowie Artikel 116 Absatz 2 des Bundesgesetzes vom 12. Juni 20095 über die Mehrwertsteuer
+einschliesslich der gestützt darauf erlassenen Ausführungsverordnungen.
 
 Anlage II
 Vorschriften zur Einfuhrsteuer
-Artikel 50–62 und 64 des Bundesgesetzes vom 12. Juni 20095 über die Mehrwertsteuer.
+Artikel 50–62 und 64 des Bundesgesetzes vom 12. Juni 20096 über die Mehrwertsteuer.
 
-Anlage III6
+Anlage III7
 Regelung der Kassenzuweisungen
-Anlage IV7
+Anlage IV8
 Verteilung der Mehrwertsteuererträge
 
 4
 5
 6
-
 7
 
+8
+
+Von der Gemischten Kommission anlässlich ihrer 49. Sitzung vom 8. Mai 2017 genehmigte Fassung, in Kraft seit 1. Jan. 2018 (AS 2017 7227).
 SR 641.20
 SR 641.20
 Wird in der AS nicht publiziert. Der Text kann bei der Eidgenössischen Steuerverwaltung, Hauptabteilung MWST, Stabsstelle Gesetzgebung, Schwarztorstrasse 50, 3003 Bern

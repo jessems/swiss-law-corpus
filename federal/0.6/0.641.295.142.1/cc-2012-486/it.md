@@ -4,14 +4,14 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accordo del 12 luglio 2012 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo al Trattato concernente l'imposta sul valore aggiunto nel Principato del Liechtenstein (con all.)"
 lang: "it"
-version: "2016-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20161011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20161011-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.641.295.142.1
 
-Traduzione1
+Traduzione
 
 Accordo
 tra la Confederazione Svizzera e il Principato del
@@ -20,12 +20,12 @@ sul valore aggiunto nel Principato del Liechtenstein
 Concluso il 12 luglio 2012
 Entrato in vigore il mediante scambio di note il 17 agosto 2012
 
-(Stato 11 ottobre 2016)
+(Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero
 e
 il Governo del Principato del Liechtenstein,
-in esecuzione del Trattato del 28 ottobre 19942, stipulato tra la Confederazione
+in esecuzione del Trattato del 28 ottobre 19941, stipulato tra la Confederazione
 Svizzera e il Principato del Liechtenstein, concernente l’imposta sul valore aggiunto
 nel Principato del Liechtenstein, di seguito denominato «Trattato»,
 hanno convenuto quanto segue:
@@ -55,10 +55,9 @@ Imposizione di gruppo e stabilimenti d’impresa
 
 (1) L’imposizione di gruppo non è applicabile oltre la frontiera che separa i due
 Stati contraenti.
+
 RU 2012 4147
 1
-Dal testo originale tedesco.
-2
 RS 0.641.295.142
 
 1
@@ -185,7 +184,7 @@ comunicazione delle informazioni, nella misura in cui l’interesse pubblico pre
 un’istruzione penale o di un’altra procedura d’inchiesta. Appena cessano i motivi di
 rifiuto, limitazione o differimento, le amministrazioni delle contribuzioni dei due
 Stati contraenti forniscono le informazioni, a meno che ciò sia impossibile, o possibile soltanto con mezzi sproporzionati.
-Art. 123
+Art. 122
 
 Potere giurisdizionale del Tribunale federale
 
@@ -212,7 +211,7 @@ Tribunale arbitrale
 
 (1) Il Tribunale arbitrale è composto di caso in caso, tenuto conto che ogni Stato
 contraente nomina un membro e che i due membri designano di comune intesa il
-3
+2
 
 4
 
@@ -238,7 +237,7 @@ Art. 15
 
 Entrata in vigore e durata di validità
 
-(1) Il presente Accordo sostituisce quello del 28 novembre 19944. Esso entra in
+(1) Il presente Accordo sostituisce quello del 28 novembre 19943. Esso entra in
 vigore il trentesimo giorno successivo alla data in cui le parti contraenti notificano di
 aver adempiuto le rispettive procedure costituzionali necessarie per l’entrata in
 vigore. È determinante il giorno di ricezione dell’ultima notifica.
@@ -256,7 +255,7 @@ Samuel Tanner
 
 Hubert Büchel
 
-4
+3
 
 [RU 1996 1217, 2009 7107]
 
@@ -266,38 +265,73 @@ Hubert Büchel
 
 Imposte indirette
 
-Allegato I
+Allegato I4
+
 Legislazione svizzera applicabile in materia d’IVA
-Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; articolo 15 capoversi 1, 2, 4 e 5; articoli 16 e 17; articolo 18 capoversi 1 e 2 lettere a, b e d–1; articoli 19 e 20; articolo 21 capoversi 1, 2 numeri 1–24 e 26–29, nonché capoversi 3–5;
-articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 25–36; articolo 37
+Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; articolo 15 capoversi 1, 2, 4 e 5; articoli 16 e 17; articolo 18 capoversi 1 e 2 lettere a, b e d–1; articoli 19 e 20; articolo 21 capoversi 1, 2 numeri 1–24 e 26–30, nonché capoversi 3–7;
+articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 24a–36; articolo 37
 capoversi 1, 2, 3 primo periodo, 4 e 5; articoli 38–49; articolo 63; articoli 107 e 108;
-articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115 nonché
+articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115a nonché
 articolo 116 capoverso 2 della legge federale del 12 giugno 20095 concernente
 l’imposta sul valore aggiunto, comprese le relative ordinanze d’esecuzione.
 
+4
+5
+
+6
+
+Nuovo testo giusta la Dec. approvata dalla Commissione mista l’8 mag. 2017, in vigore
+dal 1° gen. 2018 (RU 2017 7227).
+RS 641.20
+
+Imposta sul valore aggiunto. Acc. con il Liechtenstein
+
+0.641.295.142.1
 Allegato II
+
 Disposizioni concernenti l’imposta sull’importazione
 Articoli 50–62 e 64 della legge federale del 12 giugno 20096 concernente l’imposta
 sul valore aggiunto.
 
-Allegato III7
-Regolamentazione dei versamenti alla cassa comune
-Allegato IV8
-Ripartizione delle entrate IVA
-
-5
 6
+
+RS 641.20
+
+7
+
+0.641.295.142.1
+
+Imposte indirette
+
+Allegato III7
+
+Regolamentazione dei versamenti alla cassa comune
+
 7
 
 8
 
-6
+Non pubblicato nella RU. Può essere visionato presso l’Amministrazione federale delle
+contribuzioni, Divisione principale TVA, Stato maggiore Legislazione, Schwarztorstrasse
+50, 3003 Berna.
 
-RS 641.20
-RS 641.20
+Imposta sul valore aggiunto. Acc. con il Liechtenstein
+
+0.641.295.142.1
+Allegato IV8
+
+Ripartizione delle entrate IVA
+
+8
+
 Non pubblicato nella RU. Può essere visionato presso l’Amministrazione federale delle
 contribuzioni, Divisione principale TVA, Stato maggiore Legislazione, Schwarztorstrasse
 50, 3003 Berna.
-Non pubblicato nella RU. Può essere visionato presso l’Amministrazione federale delle
-contribuzioni, Divisione principale TVA, Stato maggiore Legislazione, Schwarztorstrasse
-50, 3003 Berna.
+
+9
+
+0.641.295.142.1
+
+10
+
+Imposte indirette
