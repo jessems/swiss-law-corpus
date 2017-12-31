@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/855"
 title: "Bundesgesetz vom 23. Dezember 2011 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Gesetz)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-855-20130101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-855-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 641.71
 
 (CO2-Gesetz)
-vom 23. Dezember 2011 (Stand am 1. Januar 2013)
+vom 23. Dezember 2011 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 und 89 der Bundesverfassung1,
@@ -32,8 +32,7 @@ Zweck
 
 diesem Gesetz sollen die Treibhausgasemissionen, insbesondere die CO2Emissionen, die auf die energetische Nutzung fossiler Energieträger (Brenn- und
 Treibstoffe) zurückzuführen sind, vermindert werden mit dem Ziel, einen Beitrag zu
-leisten, den globalen Temperaturanstieg auf weniger als 2 Grad Celsius zu
-beschränken.
+leisten, den globalen Temperaturanstieg auf weniger als 2 Grad Celsius zu beschränken.
 2 Der Bundesrat bezeichnet die Treibhausgase.
 
 Art. 2
@@ -43,7 +42,7 @@ Begriffe
 1 Brennstoffe sind fossile Energieträger, die zur Gewinnung von Wärme, zur Erzeu-
 
 gung von Licht, in thermischen Anlagen zur Stromproduktion oder für den Betrieb
-von Wärme-Kraft-Koppelungsanlagen verwendet werden.
+von Wärme-Kraft-Koppelungsanlagen (WKK-Anlagen) verwendet werden.4
 2 Treibstoffe
 
 sind fossile Energieträger, die in Verbrennungsmotoren zur Krafterzeugung eingesetzt werden.
@@ -62,6 +61,9 @@ SR 101
 BBl 2009 7433
 3
 BBl 2010 973
+4
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 
 1
 
@@ -174,45 +176,86 @@ Technik.
 
 men.
 
-2. Abschnitt: Bei Personenwagen
-Art. 10
-
-Grundsatz
-
-1 Die CO2-Emissionen von Personenwagen, die erstmals in Verkehr gesetzt werden
-
-(Personenwagen), sind bis Ende 2015 auf durchschnittlich 130 g CO2/km zu vermindern.
-
 3
 
 641.71
 
 Steuern
 
-2 Der Bundesrat erstattet der Bundesversammlung erstmals im Jahr 2016 und an-
+2. Abschnitt:5
+Bei Personenwagen, Lieferwagen und leichten Sattelschleppern
+Art. 10
 
-schliessend alle drei Jahre Bericht, inwieweit der Zielwert nach Absatz 1 erreicht
-worden ist.
-3 Er unterbreitet der Bundesversammlung rechtzeitig Vorschläge zu einer weiterge-
+Grundsatz
 
-henden Verminderung der CO2-Emissionen von Personenwagen für die Zeit nach
-dem Jahr 2015. Dabei berücksichtigt er die Vorschriften der Europäischen Union.
+1 Die CO2-Emissionen von Personenwagen, die erstmals in Verkehr gesetzt werden,
+
+sind bis Ende 2015 auf durchschnittlich 130 g CO2/km und bis Ende 2020 auf
+durchschnittlich 95 g CO2/km zu vermindern.
+2 Die CO2-Emissionen von Lieferwagen und Sattelschleppern mit einem Gesamt-
+
+gewicht von bis zu 3,50 t (leichte Sattelschlepper), die erstmals in Verkehr gesetzt
+werden, sind bis Ende 2020 auf durchschnittlich 147 g CO2/km zu vermindern.
+
+3 Zu diesem Zweck hat jeder Importeur oder Hersteller von Fahrzeugen nach den
+
+Absätzen 1 und 2 (nachfolgend Fahrzeuge) die durchschnittlichen CO2-Emissionen
+der von ihm eingeführten oder in der Schweiz hergestellten Fahrzeuge, die im jeweiligen Jahr erstmals in Verkehr gesetzt werden, gemäss seiner individuellen Zielvorgabe (Art. 11) zu vermindern.
+Art. 10a
+
+Zwischenziele, Erleichterungen und Ausnahmen
+
+1 Der Bundesrat kann zusätzlich zu den Zielwerten nach Artikel 10 verpflichtende
+
+Zwischenziele vorsehen.
+2 Er kann beim Übergang zu neuen Zielen besondere Bestimmungen vorsehen, die
+
+das Erreichen der Ziele während einer begrenzten Zeit erleichtern.
+3 Er kann bestimmte Fahrzeuge vom Geltungsbereich der Vorschriften über die
+
+Verminderung der CO2-Emissionen ausschliessen.
+4 Er berücksichtigt dabei die Vorschriften der Europäischen Union.
+
+Art. 10b
+
+Berichterstattung und Vorschläge zu einer weitergehenden
+Verminderung der CO2-Emissionen
+
+1 Der Bundesrat erstattet der Bundesversammlung erstmals im Jahr 2016 und an-
+
+schliessend alle drei Jahre Bericht, inwieweit die Zielwerte nach Artikel 10 sowie
+die Zwischenziele nach Artikel 10a Absatz 1 erreicht worden sind.
+2 Er unterbreitet der Bundesversammlung rechtzeitig Vorschläge zu einer weiter-
+
+gehenden Verminderung der CO2-Emissionen von Fahrzeugen für die Zeit nach dem
+Jahr 2020. Dabei berücksichtigt er die Vorschriften der Europäischen Union.
 Art. 11
 
 Individuelle Zielvorgabe
 
 1 Der Bundesrat legt eine Berechnungsmethode fest, nach der für jeden Importeur
 
-oder Hersteller von Personenwagen eine individuelle Zielvorgabe für die durchschnittlichen CO2-Emissionen der eingeführten oder in der Schweiz hergestellten
-Personenwagen berechnet wird. Die Berechnung bezieht sich auf die im jeweiligen
-Jahr erstmals in Verkehr gesetzten Personenwagen des Importeurs oder Herstellers
-(Personenwagenflotte).
+oder Hersteller von Fahrzeugen die individuelle Zielvorgabe berechnet wird. Die
+Berechnung bezieht sich auf die im jeweiligen Jahr erstmals in Verkehr gesetzten
+Fahrzeuge des Importeurs oder Herstellers (Neuwagenflotte). Dabei bilden die
+5
+
+4
+
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+
+641.71
+
+CO2-Gesetz
+
+Personenwagen einerseits und die Lieferwagen und leichten Sattelschlepper andererseits je eine eigene Neuwagenflotte.
 2 Bei der Festlegung der Berechnungsmethode berücksichtigt der Bundesrat insbe-
 
 sondere:
 a.
 
-die Eigenschaften der eingeführten oder in der Schweiz hergestellten Personenwagen wie Leergewicht, Standfläche oder Ökoinnovationen;
+die Eigenschaften der eingeführten oder in der Schweiz hergestellten Fahrzeuge wie Leergewicht, Standfläche oder Ökoinnovationen;
 
 b.
 
@@ -220,105 +263,109 @@ die Vorschriften der Europäischen Union.
 
 3 Importeure und Hersteller können sich zu Emissionsgemeinschaften zusammen-
 
-schliessen. In diesem Fall wird die individuelle Zielvorgabe für die Personenwagenflotte der einzelnen Emissionsgemeinschaft berechnet.
-4 Im Falle von Importeuren und Herstellern, die jährlich weniger als 50 Personen-
+schliessen. Für eine Emissionsgemeinschaft gelten dieselben Rechte und Pflichten
+wie für den einzelnen Importeur oder Hersteller.
+4 Werden von den eingeführten oder in der Schweiz hergestellten Fahrzeugen eines
 
-wagen einführen oder herstellen, wird die individuelle Zielvorgabe anhand der
-Berechnungsmethode nach Absatz 1 für jeden einzelnen Personenwagen festgelegt.
+Importeurs oder Herstellers jährlich höchstens 49 Personenwagen beziehungsweise
+höchstens fünf Lieferwagen oder leichte Sattelschlepper erstmals in Verkehr gesetzt,
+so wird die individuelle Zielvorgabe anhand der Berechnungsmethode nach Absatz 1 für jedes einzelne Fahrzeug festgelegt.
 Art. 12
 
-Berechnung der individuellen Zielvorgabe und der
-durchschnittlichen CO2-Emissionen
+Berechnung der individuellen Zielvorgabe und
+der durchschnittlichen CO2-Emissionen
 
 1 Das Bundesamt für Energie berechnet am Ende des jeweiligen Jahres für jeden
 
-Importeur oder Hersteller beziehungsweise für jede Emissionsgemeinschaft:
+Importeur oder Hersteller:
 a.
 
-die individuelle Zielvorgabe nach Artikel 11 Absatz 1;
+die individuelle Zielvorgabe;
 
 b.
 
-die durchschnittlichen CO2-Emissionen der betreffenden Personenwagenflotte.
+die durchschnittlichen CO2-Emissionen der betreffenden Neuwagenflotte.
 
-2 Der Bundesrat legt fest, welche Angaben die Importeure oder Hersteller von Per-
+2 Der Bundesrat legt fest, welche Angaben die Importeure oder Hersteller von Fahr-
 
-sonenwagen, für die keine Typengenehmigung vorliegt, für die Berechnungen nach
+zeugen, für die keine Typengenehmigung vorliegt, für die Berechnungen nach
 Absatz 1 machen müssen. Er kann für die Berechnung nach Absatz 1 Buchstabe b
 einen pauschalen Emissionswert festlegen für den Fall, dass die Angaben nicht
 innerhalb einer bestimmten Frist eingereicht werden.
-3 Für die Berechnung der durchschnittlichen CO2-Emissionen werden für die Jahre
+3 Der Bundesrat kann festlegen, inwieweit Fahrzeuge mit sehr tiefen CO2-Emis-
 
-2013 und 2014 folgende Anteile der Personenwagenflotte mit den tiefsten CO2Emissionen berücksichtigt:
-
-4
-
-641.71
-
-CO2-Gesetz
-
-a.
-
-für das Jahr 2013: 75 Prozent;
-
-b.
-
-für das Jahr 2014: 80 Prozent.
-
-4 Der Bundesrat kann festlegen, inwieweit Personenwagen mit sehr tiefen CO2Emissionen bei der Berechnung nach Absatz 1 Buchstabe b besonders berücksichtigt
+sionen bei der Berechnung nach Absatz 1 Buchstabe b besonders berücksichtigt
 werden.
-
 Art. 13
 
 Sanktion bei Überschreiten der individuellen Zielvorgabe
 
-1 Überschreiten
+1 Überschreiten die durchschnittlichen CO2-Emissionen der Neuwagenflotte eines
 
-die durchschnittlichen CO2-Emissionen der Personenwagenflotte
-eines Importeurs oder Herstellers beziehungsweise einer Emissionsgemeinschaft die
-individuelle Zielvorgabe, so muss der Hersteller, der Importeur oder die Emissionsgemeinschaft dem Bund pro im jeweiligen Kalenderjahr erstmals in Verkehr gesetzten Personenwagen folgende Beträge entrichten:
+Importeurs oder Herstellers die individuelle Zielvorgabe, so muss der Hersteller oder
+Importeur dem Bund pro im jeweiligen Kalenderjahr erstmals in Verkehr gesetztes
+Fahrzeug folgende Beträge entrichten:
 a.
 
-für die Jahre 2013–2018:
-1. für das erste Gramm CO2/km über der individuellen Zielvorgabe: 7.50
-Franken,
+für die Jahre 2017–2018:
+1. für das erste Gramm CO2/km über der individuellen Zielvorgabe: zwischen 5.00 und 8.00 Franken,
 2. für das zweite Gramm CO2/km über der individuellen Zielvorgabe:
-22.50 Franken,
-3. für das dritte Gramm CO2km über der individuellen Zielvorgabe: 37.50
-Franken,
-4. für das vierte und jedes weitere Gramm CO2/km über der individuellen
-Zielvorgabe: 142.50 Franken;
-
-b.
-
-ab dem 1. Januar 2019: für jedes Gramm CO2/km über der individuellen
-Zielvorgabe 142.50 Franken.
-
-2 Für Importeure und Hersteller, die jährlich weniger als 50 Personenwagen einfüh-
-
-ren oder herstellen, gelten die Beträge nach Absatz 1 für jeden einzelnen Personenwagen. Für die Jahre 2013 und 2014 werden die Beträge mit den Prozentsätzen nach
-Artikel 12 Absatz 3 multipliziert.
-3 Die Mitglieder von Emissionsgemeinschaften haften solidarisch.
-4 Im Übrigen gelten die Artikel 10 und 11 des Mineralölsteuergesetzes vom 21. Juni
-
-19964 sinngemäss.
-5 Der Bundesrat kann vorsehen, dass in den Verkaufsunterlagen für Personenwagen
-
-der Betrag anzugeben ist, der nach Massgabe der Absätze 1 und 2 zu entrichten
-wäre, wenn die Sanktion aufgrund der CO2-Emissionen des einzelnen Personenwagens festgesetzt würde.
-
-3. Kapitel: Senkenleistungen
-Art. 14
-Die Leistung der Senken von verbautem Holz ist anrechenbar.
-4
-
-SR 641.61
-
+zwischen 15.00 und 24.00 Franken,
 5
 
 641.71
 
 Steuern
+
+3.
+4.
+b.
+
+für das dritte Gramm CO2/km über der individuellen Zielvorgabe: zwischen 25.00 und 40.00 Franken,
+für das vierte und jedes weitere Gramm CO2/km über der individuellen
+Zielvorgabe: zwischen 95.00 und 152.00 Franken;
+
+ab dem 1. Januar 2019: für jedes Gramm CO2/km über der individuellen
+Zielvorgabe: zwischen 95.00 und 152.00 Franken.
+
+2 Die Beträge nach Absatz 1 werden für jedes Jahr neu festgelegt. Der Bundesrat
+
+regelt die Methode, nach welcher sie festgelegt werden. Er richtet sich dabei nach
+den in der Europäischen Union geltenden Beträgen und dem Wechselkurs. Die
+Berechnung und Publikation der Beträge erfolgt jeweils vor Beginn des betreffenden
+Jahres durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und
+Kommunikation.
+3 Für Importeure und Hersteller nach Artikel 11 Absatz 4 gelten die Beträge nach
+
+den Absätzen 1 und 2 für jedes einzelne Fahrzeug, dessen CO2-Emissionen die
+individuelle Zielvorgabe überschreiten. Führen gewisse nach Artikel 10a erlassene
+Bestimmungen dazu, dass Importeure und Hersteller nach Artikel 11 Absatz 4
+wegen der für sie geltenden besonderen Regeln zur Festlegung der Zielvorgabe
+gegenüber den übrigen Herstellern oder Importeuren benachteiligt wären, so kann
+der Bundesrat die Sanktion für die Betroffenen mindern.
+4 Die Mitglieder von Emissionsgemeinschaften haften solidarisch.
+5 Im Übrigen gelten die Artikel 10 und 11 des Mineralölsteuergesetzes vom 21. Juni
+
+19966 sinngemäss.
+6 Der Bundesrat kann vorsehen, dass in den Verkaufsunterlagen für Fahrzeuge der
+
+Betrag anzugeben ist, der nach Massgabe der Absätze 1–3 zu entrichten wäre, wenn
+die Sanktion aufgrund der CO2-Emissionen des einzelnen Fahrzeugs festgesetzt
+würde.
+
+3. Kapitel: Senkenleistungen
+Art. 14
+Die Leistung der Senken von verbautem Holz ist anrechenbar.
+
+6
+
+6
+
+SR 641.61
+
+641.71
+
+CO2-Gesetz
 
 4. Kapitel: Emissionshandel und Kompensation
 1. Abschnitt: Emissionshandelssystem
@@ -343,8 +390,7 @@ betreffenden Wirtschaftszweigs zueinander verhalten;
 
 b.
 
-wie stark die CO2-Abgabe die internationale Wettbewerbsfähigkeit des
-betreffenden Wirtschaftszweigs beeinträchtigt.
+wie stark die CO2-Abgabe die internationale Wettbewerbsfähigkeit des betreffenden Wirtschaftszweigs beeinträchtigt.
 
 Art. 16
 
@@ -376,13 +422,12 @@ Artikel 3.
 
 neuen Marktteilnehmern zugänglich zu machen.
 
-6
+7
 
 641.71
-
-CO2-Gesetz
-
 Art. 19
+
+Steuern
 
 Vergabe von Emissionsrechten
 
@@ -429,7 +474,10 @@ b.
 
 das Kraftwerk nach dem aktuellen Stand der Technik zu betreiben; der Bundesrat legt den zu gewährleistenden minimalen Gesamtwirkungsgrad fest.
 
-2 Höchstens 50 Prozent der CO2-Emissionen dürfen durch Emissionsminderungszertifikate kompensiert werden.
+2 Höchstens 50 Prozent der CO2-Emissionen dürfen durch Emissionsminderungs-
+
+zertifikate kompensiert werden.
+
 3 Der Bundesrat kann Investitionen in erneuerbare Energien im Inland als Kompen-
 
 sationsmassnahmen anrechnen.
@@ -440,18 +488,16 @@ Strom oder gleichzeitig auch Wärme produzieren. Anlagen der zweiten Kategorie
 sind erfasst, wenn sie:
 a.
 
+8
+
 primär auf die Produktion von Strom ausgelegt sind; oder
 
-b.
-
-primär auf die Produktion von Wärme ausgelegt sind und eine Gesamtleistung von mehr als 100 Megawatt aufweisen.
-
-7
-
 641.71
-Art. 23
 
-Steuern
+CO2-Gesetz
+
+b.7 primär auf die Produktion von Wärme ausgelegt sind und eine Feuerungswärmeleistung von mehr als 125 Megawatt aufweisen.
+Art. 23
 
 Kompensationsvertrag
 
@@ -484,7 +530,7 @@ Art. 26
 
 Grundsatz
 
-1 Wer nach dem Mineralölsteuergesetz vom 21. Juni 19965 Treibstoffe in den steuer-
+1 Wer nach dem Mineralölsteuergesetz vom 21. Juni 19968 Treibstoffe in den steuer-
 
 rechtlich freien Verkehr überführt, muss einen Teil der CO2-Emissionen, die bei der
 energetischen Nutzung der Treibstoffe entstehen, kompensieren.
@@ -503,20 +549,20 @@ Art. 27
 Kompensationspflicht
 
 Kompensationspflichtig sind die nach dem Mineralölsteuergesetz vom 21. Juni
-19966 steuerpflichtigen Personen. Sie können sich zu Kompensationsgemeinschaften
+19969 steuerpflichtigen Personen. Sie können sich zu Kompensationsgemeinschaften
 zusammenschliessen.
-
-5
-6
-
+7
 8
 
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 SR 641.61
-SR 641.61
+
+9
 
 641.71
 
-CO2-Gesetz
+Steuern
 
 Art. 28
 
@@ -530,6 +576,7 @@ sierte Tonne CO2 einen Betrag von 160 Franken entrichten.
 zugeben.
 
 5. Kapitel: CO2-Abgabe
+1. Abschnitt: Abgabeerhebung10
 Art. 29
 
 CO2-Abgabe auf Brennstoffen
@@ -550,32 +597,49 @@ Abgabepflichtig sind:
 a.
 
 für die Abgabe auf Kohle: die bei der Einfuhr nach dem Zollgesetz vom
-18. März 20057 anmeldepflichtigen Personen sowie die Hersteller und Erzeuger im Inland;
+18. März 200511 anmeldepflichtigen Personen sowie die Hersteller und Erzeuger im Inland;
 
 b.
 
-für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 19968 steuerpflichtigen Personen.
+für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 199612 steuerpflichtigen Personen.
 
+2. Abschnitt:
+Rückerstattung der CO2-Abgabe an Unternehmen mit Verpflichtung
+zur Verminderung der Treibhausgasemissionen13
 Art. 31
 
-Rückerstattung der CO2-Abgabe
+Verpflichtung zur Verminderung der Treibhausgasemissionen14
 
-1 Auf Gesuch hin wird zurückerstattet:
+1 Unternehmen bestimmter Wirtschaftszweige wird die CO2-Abgabe auf Gesuch hin
 
-a.
+zurückerstattet, sofern sie sich gegenüber dem Bund verpflichten, die Treibhaus-
 
-die CO2-Abgabe auf Brenn- und Treibstoffen: an Personen, die nachweisen,
-dass sie Brenn- oder Treibstoffe nicht energetisch genutzt haben;
+9
+10
+11
+12
+13
+14
 
-b.
+10
 
-die CO2-Abgabe auf Brennstoffen: an Unternehmen bestimmter Wirtschaftszweige, sofern sie sich gegenüber dem Bund verpflichten, die Treibhausgasemissionen bis zum Jahr 2020 in einem bestimmten Umfang zu vermindern
-und jedes Jahr darüber Bericht zu erstatten.
+SR 641.61
+Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+SR 631.0
+SR 641.61
+Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 
+641.71
+
+CO2-Gesetz
+
+gasemissionen bis zum Jahr 2020 in einem bestimmten Umfang zu vermindern
+(Verminderungsverpflichtung) und jedes Jahr darüber Bericht zu erstatten.15
 2 Der Bundesrat bezeichnet die Wirtschaftszweige und berücksichtigt dabei:
-
-7
-8
 
 a.
 
@@ -584,21 +648,10 @@ betreffenden Wirtschaftszweigs zueinander verhalten;
 
 b.
 
-wie stark die CO2-Abgabe die internationale Wettbewerbsfähigkeit des
-betreffenden Wirtschaftszweigs beeinträchtigt.
+wie stark die CO2-Abgabe die internationale Wettbewerbsfähigkeit des betreffenden Wirtschaftszweigs beeinträchtigt.
 
-SR 631.0
-SR 641.61
+3 Der Umfang der Verminderungsverpflichtung orientiert sich namentlich:16
 
-9
-
-641.71
-
-Steuern
-
-3 Der Umfang der Verpflichtung zur Verminderung der Treibhausgasemissionen
-
-orientiert sich namentlich:
 a.
 
 an den im Durchschnitt der Jahre 2008–2012 zugestandenen Treibhausgasemissionen;
@@ -607,9 +660,10 @@ b.
 
 am Reduktionsziel nach Artikel 3.
 
-4 Der Bundesrat legt fest, inwieweit die Unternehmen ihre Verpflichtung durch die
+4 Der
 
-Abgabe von Emissionsminderungszertifikaten erfüllen können.
+Bundesrat legt fest, inwieweit die Unternehmen ihre Verminderungsverpflichtung durch die Abgabe von Emissionsminderungszertifikaten erfüllen können.17
+
 5 Auf Gesuch des Unternehmens kann der Bund auch Emissionsreduktionen berück-
 
 sichtigen, welche aufgrund von Produkteverbesserungen ausserhalb der eigenen
@@ -617,19 +671,140 @@ Produktionsanlagen realisiert werden.
 6 Der Bundesrat kann die Rückerstattung ausschliessen, wenn sie gemessen an ihrem
 
 Betrag einen unverhältnismässigen Aufwand erfordern würde.
+Art. 31a18
+
+Unternehmen mit Verminderungsverpflichtung, die WKK-Anlagen
+betreiben
+
+1 Die Verminderungsverpflichtung wird auf Gesuch hin angepasst für Unternehmen,
+
+die:
+a.
+
+eine WKK-Anlage betreiben, welche die Anforderungen nach Artikel 32a
+erfüllt; und
+
+b.
+
+gegenüber dem Referenzjahr 2012 in einem vom Bundesrat bestimmten
+Mass zusätzlich Strom produzieren, der ausserhalb des Unternehmens verwendet wird.
+
+2 40 Prozent der CO2-Abgabe auf Brennstoffen, die nachweislich für die Produktion
+des Stroms nach Absatz 1 eingesetzt werden, werden in diesem Fall nur zurückerstattet, sofern das Unternehmen gegenüber dem Bund nachweist, dass es im Umfang dieser Mittel Massnahmen ergriffen hat für die Steigerung seiner eigenen
+
+15
+16
+17
+18
+
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+
+11
+
+641.71
+
+Steuern
+
+Energieeffizienz oder der Energieeffizienz von Unternehmen oder Anlagen, die aus
+der WKK-Anlage Strom oder Wärme beziehen.
+3 Der Bundesrat regelt die Einzelheiten, insbesondere:
+
+a.
+
+welche Effizienzmassnahmen zur Rückerstattung berechtigen;
+
+b.
+
+den Zeitraum für die Ergreifung der Effizienzmassnahmen; und
+
+c.
+
+die Berichterstattung.
+
+4 Abgabebeträge, die mangels Erfüllung der Voraussetzungen nach Absatz 2 nicht
+
+zurückerstattet werden, werden nach Artikel 36 an Bevölkerung und Wirtschaft
+verteilt.
 Art. 32
 
 Sanktion bei Nichteinhalten der Verpflichtung
 
-1 Unternehmen nach Artikel 31 Absatz 1 Buchstabe b, die ihre gegenüber dem Bund
+1 Unternehmen nach Artikel 31, die ihre gegenüber dem Bund eingegangene Ver-
 
-eingegangene Verpflichtung nicht einhalten, müssen dem Bund pro zu viel emittierte
-Tonne CO2eq einen Betrag von 125 Franken entrichten.
+minderungsverpflichtung nicht einhalten, müssen dem Bund pro zu viel emittierte
+Tonne CO2eq einen Betrag von 125 Franken entrichten.19
 2 Für die zu viel emittierten Tonnen CO2eq sind dem Bund im Folgejahr Emissionsminderungszertifikate abzugeben.
 
+3. Abschnitt:20
+Rückerstattung der CO2-Abgabe an Betreiber von WKK-Anlagen,
+die weder am EHS teilnehmen noch eine Verminderungsverpflichtung
+eingegangen sind
+Art. 32a
+
+Berechtigte Betreiber von WKK-Anlagen
+
+1 Betreibern von WKK-Anlagen, die weder am EHS teilnehmen noch eine Vermin-
+
+derungsverpflichtung eingegangen sind, wird die CO2-Abgabe nach Massgabe von
+Artikel 32b teilweise zurückerstattet, sofern die Anlage:
+a.
+
+primär auf die Produktion von Wärme ausgelegt ist;
+
+b.
+
+die energetischen, ökologischen oder anderen Mindestanforderungen erfüllt.
+
+2 Der Bundesrat legt die Leistungsgrenzen sowie die Mindestanforderungen fest.
+
+Art. 32b
+
+Umfang und Voraussetzungen der teilweisen Rückerstattung
+
+1 Zurückerstattet werden auf Gesuch hin in jedem Fall 60 Prozent der CO2-Abgabe
+
+auf Brennstoffen, die nachweislich für die Stromproduktion eingesetzt wurden.
+
+2 Die restlichen 40 Prozent werden nur zurückerstattet, sofern der Betreiber gegen-
+
+über dem Bund nachweist, dass er im Umfang dieser Mittel Massnahmen ergriffen
+19
+20
+
+12
+
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+
+641.71
+
+CO2-Gesetz
+
+hat für die Steigerung seiner eigenen Energieeffizienz oder der Energieeffizienz von
+Unternehmen oder Anlagen, die aus der WKK-Anlage Strom oder Wärme beziehen.
+3 Der Bundesrat regelt die Einzelheiten analog zu Artikel 31a Absatz 3. Für die Ab-
+
+gabebeträge, die nicht zurückerstattet werden können, gilt Artikel 31a Absatz 4.
+
+4. Abschnitt:21
+Rückerstattung der CO2-Abgabe bei nicht energetischer Nutzung
+Art. 32c
+Personen, die nachweisen, dass sie Brennstoffe nicht energetisch genutzt haben,
+wird die CO2-Abgabe auf diesen Brennstoffen auf Gesuch hin zurückerstattet.
+
+5. Abschnitt: Verfahren22
 Art. 33
 
-Verfahren
+...23
 
 1 Für die Erhebung und die Rückerstattung der CO2-Abgabe gelten die Verfahrens-
 
@@ -640,44 +815,65 @@ bestimmungen der Mineralölsteuergesetzgebung. Vorbehalten bleibt Absatz 2.
 Zollgesetzgebung.
 
 6. Kapitel: Verwendung der Erträge
-Art. 34
+Art. 3424
 
 Verminderung der CO2-Emissionen bei Gebäuden
 
-1 Ein Drittel des Ertrags aus der CO2-Abgabe, höchstens aber 300 Millionen Franken
+1 Ein Drittel des Ertrags aus der CO2-Abgabe, höchstens aber 450 Millionen Franken
 
-pro Jahr, wird für Massnahmen zur Verminderung der CO2-Emissionen bei Gebäuden verwendet. In diesem Rahmen gewährt der Bund den Kantonen globale Finanzhilfen an:
-a.
+pro Jahr wird für Massnahmen zur langfristigen Verminderung der CO2-Emissionen
+bei Gebäuden einschliesslich Senkung des Stromverbrauchs im Winterhalbjahr
+verwendet. Zu diesem Zweck gewährt der Bund den Kantonen Globalbeiträge an
+Massnahmen nach den Artikeln 47, 48 und 50 des Energiegesetzes vom 30. September 201625 (EnG).
+2 Der
 
-die energetische Sanierung bestehender beheizter Gebäude;
+Bund unterstützt zur langfristigen Verminderung der CO2-Emissionen bei
+Gebäuden Projekte zur direkten Nutzung der Geothermie für die Wärmebereitstellung. Er setzt dafür einen kleinen Teil der in Absatz 1 vorgesehenen Mittel ein,
 
-b.
+21
+22
+23
+24
+25
 
-die Förderung der erneuerbaren Energien, der Abwärmenutzung und der Gebäudetechnik im Umfang von höchstens einem Drittel der zweckgebundenen
-Erträge pro Jahr.
+Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Aufgehoben durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, mit
+Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+SR 730.0
 
-2 Der Bund gewährt Finanzhilfen:
-
-10
+13
 
 641.71
 
-CO2-Gesetz
+Steuern
 
+höchstens aber 30 Millionen Franken. Der Bundesrat legt die Kriterien und Einzelheiten der Unterstützung sowie den jährlichen Höchstbetrag der Finanzhilfen fest.
+3 Die Ausrichtung der Globalbeiträge erfolgt nach Artikel 52 EnG unter Beachtung
+
+der folgenden Besonderheiten:
 a.
 
-an Massnahmen nach Absatz 1 Buchstabe a: auf der Grundlage einer Programmvereinbarung mit den Kantonen, die eine harmonisierte Umsetzung
-gewährleisten;
+In Ergänzung der Voraussetzungen von Artikel 52 EnG werden Globalbeiträge nur Kantonen ausgerichtet, die über Programme zur Förderung
+energetischer Gebäudehüllen- und Gebäudetechniksanierungen sowie zum
+Ersatz bestehender elektrischer Widerstandsheizungen oder Ölheizungen
+verfügen und dabei eine harmonisierte Umsetzung gewährleisten.
 
 b.
 
-an Massnahmen nach Absatz 1 Buchstabe b: im Rahmen von Globalbeiträgen nach Artikel 15 des Energiegesetzes vom 26. Juni 19989.
+In Abweichung von Artikel 52 Absatz 1 EnG werden die Globalbeiträge in
+einen Sockelbeitrag pro Einwohnerin oder Einwohner und in einen Ergänzungsbeitrag aufgeteilt. Der Sockelbeitrag pro Einwohnerin oder Einwohner
+beträgt maximal 30 Prozent der verfügbaren Mittel. Der Ergänzungsbeitrag
+darf nicht höher sein als das Doppelte des vom Kanton zur Durchführung
+seines Programms bewilligten jährlichen Kredits.
 
-3 Die Höhe der Finanzhilfen richtet sich nach der Wirksamkeit der Massnahmen.
-4 Die Gewährung der Finanzhilfen an die Kantone ist bis Ende 2019 befristet. Der
+4 Werden die nach Absatz 1 zur Verfügung stehenden Mittel nicht ausgeschöpft, so
 
-Bundesrat erstellt im Jahr 2015 zuhanden der Bundesversammlung einen Bericht zur
-Wirksamkeit der Finanzhilfen.
+werden sie nach Artikel 36 an Bevölkerung und Wirtschaft verteilt.
 Art. 35
 
 Förderung von Technologien zur Verminderung der Treibhausgase
@@ -722,24 +918,19 @@ teilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kanton
 3 Der Anteil der Wirtschaft wird den Arbeitgebern entsprechend dem abgerechneten
 
 massgebenden Lohn der Arbeitnehmerinnen und Arbeitnehmer (Art. 5 des BG vom
-20. Dez. 194610 über die Alters- und Hinterlassenenversicherung) über die AHVAusgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
-Art. 37
+
+14
+
+641.71
+
+CO2-Gesetz
+
+20. Dez. 194626 über die Alters- und Hinterlassenenversicherung) über die AHVAusgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
+Art. 3727
 
 Zuweisung des Ertrags aus der Sanktion
 
 Der Ertrag aus der Sanktion nach Artikel 13 wird dem Infrastrukturfonds zugewiesen.
-9
-10
-
-SR 730.0
-SR 831.10
-
-11
-
-641.71
-
-Steuern
-
 Art. 38
 
 Berechnung der Erträge
@@ -789,6 +980,20 @@ Aus- und Weiterbildung
 1 Der Bund fördert in Zusammenarbeit mit den Kantonen die Aus- und Weiterbil-
 
 dung von Personen, die mit Aufgaben nach diesem Gesetz betraut sind.
+26
+27
+
+SR 831.10
+Fassung gemäss Anhang Ziff. II 2 des BG vom 30. Sept. 2016 über den Fonds für die
+Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018
+(AS 2017 6825; BBl 2015 2065).
+
+15
+
+641.71
+
+Steuern
+
 2 Die Behörden informieren die Öffentlichkeit über Vorsorgemassnahmen im Kli-
 
 maschutz und beraten Gemeinden, Unternehmen und Konsumentinnen und Konsumenten über Massnahmen zur Verminderung der CO2-Emissionen.
@@ -803,12 +1008,6 @@ Hinterziehung der CO2-Abgabe
 vorteil verschafft, namentlich die Abgabe hinterzieht, oder eine Abgabebefreiung,
 -vergütung oder -rückerstattung unrechtmässig erwirkt, wird mit Busse bis zum
 Dreifachen des unrechtmässigen Vorteils bestraft.
-12
-
-641.71
-
-CO2-Gesetz
-
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Wer durch fahrlässiges Verhalten sich oder einer anderen Person einen unrecht-
 
@@ -854,9 +1053,16 @@ oder verunmöglicht.
 
 sofern dies einen höheren Betrag ergibt, bis zum Betrag der gefährdeten Abgabe
 ausgesprochen werden.
+
+16
+
+641.71
+
+CO2-Gesetz
+
 Art. 44
 
-Falschangaben über Personenwagen
+Falschangaben über Fahrzeuge28
 
 1 Wer für die Berechnungen nach Artikel 12 vorsätzlich falsche Angaben macht,
 
@@ -867,7 +1073,7 @@ Art. 45
 
 Verhältnis zum Bundesgesetz über das Verwaltungsstrafrecht
 
-1 Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197411 über das
+1 Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197429 über das
 
 Verwaltungsstrafrecht verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
@@ -876,27 +1082,18 @@ Verwaltungsstrafrecht verfolgt und beurteilt.
 kel 42 oder 43 und einer durch die Eidgenössische Zollverwaltung zu verfolgenden
 Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt
 und angemessen erhöht.
-11
-
-SR 313.0
-
-13
-
-641.71
-
-Steuern
 
 9. Kapitel: Schlussbestimmungen
 Art. 46
 
 Aufhebung bisherigen Rechts
 
-Das CO2-Gesetz vom 8. Oktober 199912 wird aufgehoben.
+Das CO2-Gesetz vom 8. Oktober 199930 wird aufgehoben.
 Art. 47
 
 Änderung bisherigen Rechts
 
-…13
+…31
 Art. 48
 
 Übertragung nicht verwendeter Emissionsrechte und
@@ -910,7 +1107,25 @@ unbeschränkt in den Zeitraum 2013–2020 übertragen werden.
 die in den Jahren 2008–2012 nicht verwendet
 wurden, können in beschränktem Umfang in den Zeitraum 2013–2020 übertragen
 werden. Der Bundesrat regelt die Einzelheiten.
+
+28
+29
+30
+31
+
+Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+SR 313.0
+[AS 2000 979, 2007 1411 Anhang Ziff. 10, 2009 5043 Art. 10, 2010 951, 2011 13,
+2012 351]
+Die Änderung kann unter AS 2012 6989 konsultiert werden.
+
+17
+
+641.71
 Art. 49
+
+Steuern
 
 Übergangsbestimmung für die Erhebung und Rückerstattung
 der CO2-Abgabe und die Verteilung des Ertrags
@@ -922,6 +1137,22 @@ bisherigem Recht erhoben oder zurückerstattet.
 2 Der Ertrag aus der CO2-Abgabe, die vor Inkrafttreten dieses Gesetzes erhoben
 wurde, wird nach bisherigem Recht an Bevölkerung und Wirtschaft verteilt.
 
+Art. 49a32
+
+Übergangsbestimmungen zur Änderung vom 30. September 2016
+
+1 Für Lieferwagen und leichte Sattelschlepper erfolgt die Berichterstattung nach
+
+Artikel 10b Absatz 1 erstmals im Jahr 2019.
+2 Der nach Artikel 34 in der Fassung vom 23. Dezember 201133 gebundene Ertrag
+
+aus der bis zum Inkrafttreten der Änderung vom 30. September 2016 erhobenen,
+aber nicht verwendeten CO2-Abgabe wird nach neuem Recht verwendet.
+3 Der nach Artikel 34 gebundene Ertrag des Jahres 2017 kann bis zu einer Höhe von
+
+100 Millionen Franken im Rahmen des Artikels 34 Absatz 3 Buchstabe a in der
+Fassung vom 23. Dezember 2011 verwendet werden. Zusätzlich können den Kantonen Vollzugskosten erstattet werden, die aufgrund der vorzeitigen Ablösung der
+Programmvereinbarungen durch Globalbeiträge verbleiben.
 Art. 50
 
 Referendum und Inkrafttreten
@@ -929,15 +1160,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 201314
+Datum des Inkrafttretens: 1. Januar 201334
 
-12
-13
-14
+32
+33
+34
 
-14
+18
 
-[AS 2000 979, 2007 1411 Anhang Ziff. 10, 2009 5043 Art. 10, 2010 951, 2011 13,
-2012 351]
-Die Änderung kann unter AS 2012 6989 konsultiert werden.
+Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+AS 2012 6989
 BRB vom 20. Nov. 2012
