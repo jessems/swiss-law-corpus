@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "161.1"
 title: "Loi d'organisation judiciaire neuchâteloise"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/59981/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/59985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11353"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation judiciaire neuchâteloise (OJN)
 
 Etat au
 er
-1 janvier 2017
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 29 et 83 de la Constitution de la République et Canton de
@@ -211,7 +211,7 @@ civile.
 5
 
 Il exerce les autres compétences qui lui sont attribuées par le code civil
-suisse, du 10 décembre 19076), la loi d'introduction au code civil suisse (LICC), du 22 mars 19107) et par d'autres lois.
+suisse, du 10 décembre 19076), la loi d'introduction du code civil suisse (LICC), du 22 mars 19107) et par d'autres lois.
 2. En instance
 unique
 
@@ -1403,27 +1403,27 @@ régionaux
 
 Art. 98a44) Tant que la loi spéciale prévue à l'article 8, alinéa 1, de la présente
 loi n'est pas entrée en vigueur, il subsiste deux juridictions de première
-instance distinctes, l'une pour les districts de Neuchâtel, de Boudry et du Valde-Travers (Tribunal régional du Littoral et du Val-de-Travers) et l'autre pour
-les districts de La Chaux-de-Fonds, du Locle et du Val-de-Ruz (Tribunal
-régional des Montagnes et du Val-de-Ruz).
+instance distinctes, l'une pour les régions électorales du Littoral et du Val-deTravers et l'autre pour les régions électorales des Montagnes et du Val-deRuz, au sens de l'article 44a de la loi sur les droits politiques (LDP), du 17
+octobre 198445).
 
 Siège et dotation
 
-Art. 98b45) 1Le Tribunal régional du Littoral et du Val-de-Travers a son siège à
+Art. 98b46) 1Le Tribunal régional du Littoral et du Val-de-Travers a son siège à
 Neuchâtel. Il comprend deux sites, l'un à Neuchâtel, l'autre à Boudry et est
 doté globalement de douze postes de juges.
-2
 
-Le Tribunal régional des Montagnes et du Val-de-Ruz a son siège à La
-Chaux-de-Fonds. Il est doté de huit postes de juges.
 43)
 
 er
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et modifié
+er
+par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1 janvier 2018
 45)
+RSN 141
+46)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 44)
@@ -1431,6 +1431,10 @@ Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 17
 
 161.1
+2
+
+Le Tribunal régional des Montagnes et du Val-de-Ruz a son siège à La
+Chaux-de-Fonds. Il est doté de huit postes de juges.
 3
 
 En cas de nécessité, la commission administrative des autorités judiciaires
@@ -1441,7 +1445,7 @@ Rapports entre les
 sites d'une même
 juridiction
 
-Art. 98c46) 1Une action adressée à l'un des sites d'une juridiction peut être
+Art. 98c47) 1Une action adressée à l'un des sites d'une juridiction peut être
 transmise d'office et sans indication de motifs à un autre site.
 2
 
@@ -1454,7 +1458,7 @@ parties répondent d'éventuels désagréments dus à leur inadvertance.
 Répartition du
 travail
 
-Art. 98d47) 1Chaque tribunal régional veille à ce que la charge de travail soit
+Art. 98d48) 1Chaque tribunal régional veille à ce que la charge de travail soit
 équitablement répartie entre tous ses sites.
 2
 
@@ -1464,7 +1468,7 @@ commission administrative des autorités judiciaires peut édicter des directive
 Renvoi à d'autres
 dispositions
 
-Art. 98e48) 1Pour le surplus, les dispositions prévues pour le Tribunal
+Art. 98e49) 1Pour le surplus, les dispositions prévues pour le Tribunal
 d'instance s'appliquent aux tribunaux régionaux.
 2
 
@@ -1487,38 +1491,36 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197949);
+a) loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197950);
 b) loi sur la nomination et la juridiction des prud'hommes (LJPH), du 23 mai
-195150);
+195151);
 c) loi portant révision de la loi sur la nomination et la juridiction des
-prud'hommes, du 21 décembre 195951);
-d) loi concernant le tarif des frais de justice, du 8 mars 192652).
+prud'hommes, du 21 décembre 195952);
 
-46)
+47)
 
 er
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+49)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 48)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-47)
 
-49)
+50)
 
 RLN VII 342
 RLN II 289
-51)
-RLN II 816
 52)
-RLN I 574
-50)
+RLN II 816
+51)
 
 18
 
 161.1
+d) loi concernant le tarif des frais de justice, du 8 mars 192653).
 Rapport
 
 Art. 101 1La commission administrative des autorités judiciaires établit à
@@ -1539,11 +1541,13 @@ Le rapport contient des conclusions et, le cas échéant, des propositions.
 Il porte sur une période de deux ans échéant le 31 décembre 2012. Il est
 remis au Grand Conseil jusqu’au 30 juin 2013.
 
-Entrée en vigueur: 1er janvier 201153).
+Entrée en vigueur: 1er janvier 201154).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
 53)
+54)
 
+RLN I 574
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 er
