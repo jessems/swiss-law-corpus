@@ -5,811 +5,409 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/416"
 title: "Ordinanza del 9 giugno 2006 concernente il sostegno alla promozione dello smercio di prodotti agricoli (Ordinanza sulla promozione dello smercio, OPSAgr)"
 short: "OPSAgr"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20140101-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2006-416-20180101-it-xml-9.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente il sostegno alla promozione
-dello smercio di prodotti agricoli
-
 916.010
+
+Ordinanza <br>concernente il sostegno alla promozione dello smercio di prodotti agricoli
 
 (Ordinanza sulla promozione dello smercio, OPSAgr)
-del 9 giugno 2006 (Stato 1° gennaio 2014)
+
+del 9 giugno 2006 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 12 capoverso 4 e 177 capoverso 1 della legge federale del
-29 aprile 19981 (LAgr) sull’agricoltura,
+
+visti gli articoli 12 capoverso 4 e 177 capoverso 1 della legge federale del 29 aprile 1998[^1] (LAgr) sull’agricoltura,
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Progetti che danno diritto a un aiuto
+###### Art. 1[^2] Scopo
 
-1 Gli aiuti finanziari per sostenere la promozione dello smercio dei prodotti agricoli
+La presente ordinanza si prefigge, mediante il versamento di aiuti finanziari, di incrementare i ricavi sui mercati dell’agricoltura svizzera; in particolare ha lo scopo di:
 
-svizzeri possono essere concessi per:
-a.
+- a. aumentare il consumo di prodotti agricoli svizzeri rispetto a prodotti esteri della concorrenza e di sostituzione;
+- b. indirizzare le preferenze in materia di consumi verso prodotti agricoli svizzeri possibilmente a elevato valore aggiunto;
+- c. mantenere e sviluppare le esportazioni di prodotti agricoli svizzeri;
+- d. creare sbocchi su nuovi mercati all’estero e diversificare le esportazioni di prodotti agricoli svizzeri;
+- e. rendere note le prestazioni d’interesse generale fornite dall’agricoltura svizzera;
 
-progetti organizzati a livello nazionale con mercati bersaglio nel Paese o
-all’estero;
+###### Art. 1a[^3] Provvedimenti sostenuti
 
-b.
+<sup>1</sup>
 
-progetti organizzati a livello sovraregionale con mercati bersaglio nel Paese
-e all’estero in zone vicine al confine;
+Beneficiano del sostegno i progetti che, in particolare, contengono i seguenti provvedimenti:
 
-c.2 iniziative legate all’esportazione nel settore dell’analisi di mercato o della
-prospezione di mercato.
-2 Gli aiuti finanziari sono concessi per la comunicazione delle prestazioni d’interesse
+- a. concezione, produzione e diffusione di pubblicità di base, dii provvedimenti di marketing diretto nonché di comunicazione elettronica;
+- b. provvedimenti nel settore delle pubbliche relazioni;
+- c. partecipazione a fiere, esposizioni, eventi nonché attività di sponsorizzazione;
+- d. attività di promozione delle vendite nel punto vendita;
+- e. layout e design di imballaggi collettivi se questi garantiscono la riconoscibilità dell’origine svizzera;
+- f. progetti di ricerca di mercato e controlling del marketing.
 
-generale fornite dall’agricoltura svizzera.3
-2bis Beneficiano del sostegno in particolare:
+<sup>2</sup> Beneficiano del sostegno i progetti collettivi di più persone giuridiche o fisiche. I progetti isolati non sono sostenuti.
 
-a.
-
-la concezione, la produzione e le spese per i media della pubblicità di base,
-dei provvedimenti di marketing diretto e nonché della comunicazione
-elettronica;
-
-b.
-
-i provvedimenti nel settore delle pubbliche relazioni;
-
-c.
-
-la partecipazione a fiere, esposizioni, eventi nonché le attività di sponsorizzazione;
-
-d.
-
-le attività di promozione delle vendite nel punto vendita;
-
-RU 2006 2695
-1
-RS 910.1
-2
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-3
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-
-1
-
-916.010
-
-Produzione agricola
-
-e.
-
-i costi di layout e design per la creazione di imballaggi comuni se questi
-garantiscono la riconoscibilità dell’origine svizzera;
-
-f.
-
-i progetti di ricerca di mercato e il controlling del marketing.4
-
-3 Beneficiano del sostegno i progetti in comune di più persone giuridiche o fisiche
-
-nel settore marketing/comunicazione. I progetti di singoli non sono sostenuti.
-Art. 2
-
-Provvedimenti che non hanno diritto a un aiuto
+###### Art. 2 Provvedimenti non sostenuti[^4]
 
 Non beneficiano del sostegno:
-a.5 i provvedimenti nei settori della formazione dei prezzi, della distribuzione o
-dello sviluppo dei prodotti;
-b.
 
-i provvedimenti nel settore della comunicazione politica;
+- a.[^5] i provvedimenti nei settori della formazione dei prezzi, della distribuzione o dello sviluppo dei prodotti;
+- b. i provvedimenti nel settore della comunicazione politica;
+- c.[^6] le pubbliche relazioni o la pubblicità d’immagine a favore di organizzazioni o imprese nonché la comunicazione interna;
+- d. la pubblicità di marche, specie e ditte nel Paese o altri provvedimenti che possono provocare una distorsione della concorrenza;
+- e. i provvedimenti che possono essere finanziati anche autonomamente;
+- f. i provvedimenti che si rivolgono prevalentemente a un pubblico agricolo nel Paese;
+- g. i vari provvedimenti dello stesso genere di diverse organizzazioni che potrebbero essere realizzati anche in comune;
+- h. i provvedimenti a favore di tabacco, alcolici e stupefacenti di cui all’articolo 1 della legge del 3 ottobre 1951[^7] sugli stupefacenti.
 
-c.6 le pubbliche relazioni o la pubblicità d’immagine a favore di organizzazioni
-o imprese nonché la comunicazione interna;
-d.
+###### Art. 3 Prodotti agricoli
 
-la pubblicità di marche, specie e ditte nel Paese o altri provvedimenti che
-possono provocare una distorsione della concorrenza;
+<sup>1</sup>
 
-e.
+Sono considerati prodotti agricoli ai sensi della presente ordinanza:
 
-i provvedimenti che possono essere finanziati anche autonomamente;
+- a.[^8] i prodotti valorizzabili derivanti dalla produzione vegetale e dalla detenzione di animali da reddito;
+- b. i prodotti dell’orticoltura produttrice;
+- c. i prodotti della pesca professionale e della piscicoltura;
+- d. gli animali da allevamento e da reddito.
 
-f.
+<sup>2</sup> I prodotti devono adempiere i requisiti relativi alle indicazioni di provenienza svizzere ai sensi degli articoli 48, 48*a* e 48*b* della legge del 28 agosto 1992[^9] sulla protezione dei marchi e ai sensi dell’ordinanza del 2 settembre 2015[^10] sull’utilizzo di indicazioni di provenienza svizzere per le derrate alimentari.[^11]
 
-i provvedimenti che si rivolgono prevalentemente a un pubblico agricolo nel
-Paese;
+###### Art. 4[^12] Spese computabili
 
-g.
+<sup>1</sup> Per spese computabili s’intendono le spese nell’ambito dell’articolo 1*a* capoverso 1, effettivamente occasionate e necessarie per la realizzazione degli scopi prefissati dai provvedimenti della promozione dello smercio.
 
-i vari provvedimenti dello stesso genere di diverse organizzazioni che
-potrebbero essere realizzati anche in comune;
+<sup>2</sup> Sono computabili le spese del personale, comprese le spese del posto di lavoro direttamente imputabili al progetto. La portata della computabilità può essere limitata.
 
-h.
+<sup>3</sup> Sono computabili solo le spese direttamente collegate alla realizzazione dei progetti e necessarie per l’attuazione dei provvedimenti di cui all’articolo 1*a* capoverso 1.
 
-i provvedimenti a favore di tabacco, alcolici e stupefacenti di cui all’articolo 1 della legge del 3 ottobre 19517 sugli stupefacenti.
+<sup>4</sup>
 
-Art. 3
+Non sono computabili, in particolare, le uscite seguenti:
 
-Prodotti agricoli
+- a. riserve, accantonamenti e ammortamenti;
+- b. spese e gettoni di presenza degli enti promotori che non sono direttamente necessarie per l’attuazione dei provvedimenti di cui all’articolo 1*a* capoverso 1;
+- c. costi per assunzione di personale, formazione e perfezionamento professionale interni nonché manifestazioni per il personale;
+- d. contributi dei membri.
 
-1 Sono considerati prodotti agricoli ai sensi della presente ordinanza:
+###### Art. 5 Mezzi finanziari propri
 
-a.
+<sup>1</sup> I progetti devono essere finanziati in misura sufficiente con mezzi finanziari propri.
 
-i prodotti derivanti dalla produzione vegetale e dalla detenzione di animali
-da reddito;
+<sup>2</sup>
 
-b.
+Non sono considerati mezzi finanziari propri segnatamente:
 
-i prodotti dell’orticoltura produttrice;
+- a. le entrate di attività commerciali nell’ambito del progetto sostenuto;
+- b. la sponsorizzazione di prestazioni di beni e servizi;
+- c. le prestazioni di lavoro remunerate da terzi;
+- d. gli aiuti finanziari e le indennità della Confederazione.
 
-c.
+###### Art. 6[^13]
 
-i prodotti della pesca professionale e della piscicoltura;
+###### Art. 7[^14] Identità visiva comune
 
-d.
+<sup>1</sup> I progetti sono sostenuti soltanto se i provvedimenti fanno chiaramente riferimento all’origine svizzera dei prodotti.
 
-gli animali da allevamento e da reddito.
+<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^15] determina i requisiti che i provvedimenti di comunicazione sostenuti devono soddisfare in materia di identità visiva comune.
 
-2 In linea di massima i prodotti devono essere stati interamente ottenuti in Svizzera
+###### Art. 8[^16] Importo dell’aiuto finanziario
 
-ai sensi della legislazione sulle derrate alimentari.
+<sup>1</sup> L’aiuto finanziario ammonta al 50 per cento al massimo delle spese computabili.
 
-4
-5
-6
-7
+<sup>2</sup> L’UFAG stabilisce l’importo dell’aiuto finanziario in base all’attribuzione dei fondi giusta gli articoli 13 e 13*a* nonché alla valutazione delle domande secondo l’articolo 13*b*.
 
-2
+<sup>3</sup> Può derogare all’aliquota massima di cui al capoverso 1 per provvedimenti finalizzati alla creazione dell’immagine in occasione di grandi eventi internazionali d’importanza nazionale.
 
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-RS 812.121
+###### Art. 9[^17] Requisiti relativi ai progetti sostenuti
 
-O sulla promozione dello smercio
+<sup>1</sup>
 
-Art. 4
+I provvedimenti devono soddisfare i seguenti requisiti:
 
-916.010
+- a. perseguire uno degli scopi di cui all’articolo 1 capoverso 1;
+- b. essere in funzione delle condizioni di mercato specifiche e degli obiettivi in materia di comunicazione;
+- c. servire a trasmettere i particolari pregi dei prodotti agricoli svizzeri o dei loro metodi di produzione;
+- d. i mezzi finanziari impiegati devono essere proporzionati al valore aggiunto ottenuto e agli obiettivi d’efficacia;
+- e. i mezzi finanziari propri necessari devono essere disponibili;
+- f. i provvedimenti non possono basarsi su una pubblicità comparativa che si riferisce ad altri prodotti agricoli svizzeri;
+- g. rifarsi agli obiettivi della strategia della qualità per l’agricoltura e la filiera alimentare svizzere di cui all’articolo 2 capoverso 3 LAgr;
+- h. i provvedimenti e i sottoprogetti regionali devono costituire parte integrante di un concetto unitario di comunicazione dell’ente promotore nazionale o sovraregionale ed essere da questi coordinati.
 
-Spese computabili
+<sup>2</sup> I richiedenti devono disporre di una strategia a medio o a lungo termine per il progetto. Questa va aggiornata almeno ogni quattro anni.
 
-1 Per
+<sup>3</sup> Essi devono fissare obiettivi qualitativi e quantitativi per ogni anno di realizzazione per il progetto e i sottoprogetti nonché disporre di un concetto adeguato per il controlling del marketing.
 
-spese computabili s’intendono le spese nell’ambito dell’articolo 1 capoverso 2bis, effettivamente sostenute e necessarie per la realizzazione degli scopi
-prefissati dai provvedimenti della promozione dello smercio.8
-2 Sono computabili le spese del personale, comprese le spese del posto di lavoro
+<sup>4</sup> Essi devono fissare obiettivi di efficacia del progetto per quanto riguarda gli effetti sui gruppi di destinatari e sullo smercio di prodotti agricoli svizzeri. Questi obiettivi di efficacia sono aggiornati almeno ogni quattro anni.
 
-direttamente imputabili al progetto. L’Ufficio federale dell’agricoltura (UFAG9) può
-fissare importi massimi o limiti.
-3 Sono computabili solo le spese direttamente collegate alla realizzazione del pro-
+<sup>5</sup> Per il controllo della contabilità i richiedenti devono incaricare un ufficio di revisione indipendente.
 
-getto.
-Art. 5
+# Sezione 2: Progetti sulla promozione dello smercio[^18]
 
-Mezzi finanziari propri
+###### Art. 9a[^19] Progetti organizzati a livello nazionale
 
-1 I progetti devono essere finanziati in misura sufficiente con mezzi finanziari pro-
+<sup>1</sup>
 
-pri.
-2 Non sono considerati mezzi finanziari propri segnatamente:
+Possono essere sostenuti progetti organizzati a livello nazionale concernenti:
 
-a.
+- a. prodotti agricoli;
+- b.
+  gli ambiti tematici seguenti:
+  - 1. prodotti di montagna e dell’alpe ai sensi dell’articolo 14 LAgr,
+  - 2. prodotti biologici ai sensi dell’articolo 15 LAgr,
+  - 3. prodotti a denominazione di origine protetta (DOP) o con indicazione geografica protetta (IGP) ai sensi dell’articolo 16 LAgr,
+  - 4. prodotti regionali,
+  - 5. prodotti da produzione integrata,
+  - 6. marchio di provenienza collettivo per i prodotti agricoli svizzeri,
+  - 7. prestazioni di servizi agricole nel settore dell’agriturismo.
 
-le entrate di attività commerciali nell’ambito del progetto sostenuto;
+<sup>2</sup> Per prodotto agricolo e per ambito tematico viene sostenuto soltanto un progetto organizzato a livello nazionale.
 
-b.
+###### Art. 9b[^20] Progetti organizzati a livello nazionale per rendere note le prestazioni d’interesse generale fornite dall’agricoltura
 
-la sponsorizzazione di prestazioni di beni e servizi;
+Possono essere sostenuti progetti organizzati a livello nazionale per rendere note le prestazioni d’interesse generale fornite dall’agricoltura svizzera.
 
-c.
+###### Art. 9c[^21] Progetti organizzati a livello sovraregionale per la promozione dello smercio
 
-le prestazioni di lavoro remunerate da terzi;
+<sup>1</sup>
 
-d.
+Possono essere sostenuti progetti organizzati a livello sovraregionale:
 
-gli aiuti finanziari e le indennità della Confederazione.
+- a. per la comunicazione di marketing realizzata collettivamente;
+- b. per la fornitura di prestazioni di servizi a favore di progetti organizzati a livello regionale.
 
-Art. 610
-Art. 7
+<sup>2</sup> I progetti organizzati a livello sovraregionale sono sostenuti soltanto se i mezzi finanziari propri, senza i contributi dei Cantoni, ammontano almeno al 25 per cento delle spese computabili.
 
-Identità visiva comune
+###### Art. 9d[^22] Progetti di comunicazione integrativi
 
-1 I progetti sono sostenuti soltanto se i provvedimenti fanno chiaramente riferimento
+<sup>1</sup>
 
-all’origine svizzera dei prodotti.11
-2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)12
+Per progetti di cui agli articoli 9*a* e 9*b* nonché per progetti incentrati su più prodotti o pluritematici possono essere sostenuti progetti di comunicazione integrativi qualora essi adempiano i seguenti requisiti:
 
-determina i requisiti che i provvedimenti di comunicazione aventi diritto a un aiuto
-devono soddisfare in materia di identità visiva comune.
+- a. sono realizzati da gruppi di produttori e da addetti alla trasformazione o da commercianti nonché, se del caso, da consumatori;
+- b. sono organizzati a livello nazionale;
+- c. sono rivolti a particolari gruppi di destinatari, creano sbocchi su nuovi canali di smercio, si basano su nuove forme di cooperazione e partenariati, trattano nuovi temi di comunicazione o si distinguono per un altro approccio innovativo nella comunicazione.
 
-8
-9
-10
-11
-12
+<sup>2</sup> I progetti di comunicazione integrativi possono essere sostenuti per quattro anni al massimo.
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951). Di detta mod. è tenuto conto in tutto il presente testo.
-Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+###### Art. 9e[^23] Bandi di concorso per progetti di comunicazione su temi specifici
 
-3
+L’UFAG può, in casi particolari, mettere a concorso l’attuazione di provvedimenti di comunicazione su temi specifici. Può derogare alle aliquote massime dell’aiuto finanziario di cui all’articolo 8 capoversi 1 e 2 e ai requisiti ai sensi dell’articolo 9*d*.
 
-916.010
-Art. 813
+###### Art. 10 Condizioni e oneri particolari per provvedimenti con mercati bersaglio nel Paese
 
-Produzione agricola
+<sup>1</sup> I provvedimenti con mercato bersaglio nel Paese non possono fare concorrenza in primo luogo ai prodotti indigeni.[^24]
 
-Importo e genere di aiuto finanziario
+<sup>2</sup>
 
-1 L’aiuto finanziario può ammontare al 50 per cento al massimo delle spese compu-
+I provvedimenti destinati a promuovere lo smercio di vini nel Paese sono sostenuti soltanto se:
 
-tabili.
-2 L’aiuto finanziario per i sottoprogetti regionali facenti parte di progetti organizzati
+- a. non includono scene in cui sono consumate bevande alcoliche;
+- b. non sono destinati ai giovani;
+- c. fanno riferimento a uno degli slogan del programma di prevenzione «Che ci cavi?» della Confederazione.
 
-a livello nazionale o sovraregionale può ammontare al 25 per cento al massimo delle
-spese computabili. Può ammontare fino al 50 per cento delle spese computabili se:
-a.
+<sup>3</sup> Le prestazioni di servizio nel settore dell’agriturismo che hanno un legame con l’agricoltura sono sostenute soltanto nell’ambito di un progetto unico coordinato a livello nazionale.
 
-il coordinamento avviene a livello nazionale o sovraregionale;
+# Sezione 3: …
 
-b.
+###### Art. 11[^25]
 
-alla base del progetto vi è un messaggio comune nazionale o sovraregionale e
-la sua realizzazione avviene quale parte di un concetto nazionale o sovraregionale;
+# Sezione 4:[^26] Iniziative legate all’esportazione
 
-c.
+###### Art. 12 Requisiti generali
 
-è coinvolta in maniera determinante la maggioranza delle regioni attive nei
-progetti.
+<sup>1</sup> Per le iniziative di analisi di mercato sono sostenuti provvedimenti per la valutazione delle prospettive strategiche di successo in nuovi mercati, in particolare l’acquisizione di dati concernenti le aspettative dei consumatori, le condizioni quadro di mercato, le dimensioni del mercato, le strutture di distribuzione e la concorrenza.
 
-3 L’UFAG può derogare all’aliquota massima di cui al capoverso 1 per provvedi-
+<sup>2</sup> Per le iniziative di prospezione del mercato in nuovi mercati sono sostenute l’attuazione di strategie di marchi mantello da parte delle categorie nonché le strategie di singole imprese. Queste ultime sono sostenute soltanto se subordinate agli obiettivi strategici e specifici del mercato della categoria interessata secondo l’articolo 12*a*.
 
-menti finalizzati alla creazione dell’immagine in occasione di grandi eventi internazionali d’importanza nazionale.
-4 L’UFAG si pronuncia con decisione in merito alla concessione di degli aiuti finan-
+<sup>3</sup> Le domande di aiuto finanziario vanno inoltrate dalle organizzazioni responsabili dei provvedimenti di cui all’articolo 9*a* e rappresentative della rispettiva categoria.
 
-ziari.
-Art. 9
+<sup>4</sup> L’aiuto finanziario è concesso per cinque anni al massimo per progetto.
 
-Requisiti relativi ai provvedimenti che hanno diritto a un aiuto
+###### Art. 12a Requisiti specifici relativi alle iniziative sostenute di prospezione del mercato in nuovi mercati
 
-1 I progetti devono soddisfare i seguenti requisiti:
+<sup>1</sup> Per valutare l’attrattiva dei mercati d’esportazione in relazione all’investimento per il marketing, i richiedenti devono effettuare un’analisi del portafoglio dei Paesi in questione.
 
-a.
+<sup>2</sup>
 
-i provvedimenti devono produrre risultati positivi nello smercio di prodotti
-agricoli o sul prezzo alla produzione;
+Le basi dell’analisi del portafoglio sono costituite dalla:
 
-b.
+- a. valutazione dell’attrattiva dei mercati bersaglio per i provvedimenti della promozione dello smercio;
+- b. valutazione della competitività dei singoli prodotti agricoli.
 
-i mezzi impiegati devono essere proporzionati al valore aggiunto prodotto e
-agli obiettivi dei risultati da raggiungere;
+<sup>3</sup> I richiedenti elaborano una strategia per Paese specifica per ogni mercato bersaglio contenente i rispettivi obiettivi.
 
-c.14 ...
-d.
+###### Art. 12b Accertamenti preliminari
 
-i mezzi finanziari propri necessari devono essere disponibili;
+Per gli accertamenti preliminari l’UFAG[^27] può concedere un aiuto finanziario unico del 50 per cento al massimo delle spese computabili e di 20 000 franchi al massimo per progetto.
 
-e.
+###### Art. 12c Riduzione degli ostacoli tecnici al commercio
 
-i provvedimenti non possono basarsi su una pubblicità comparativa che si
-riferisce ad altri prodotti agricoli svizzeri;
+Per provvedimenti di riduzione degli ostacoli tecnici al commercio necessari per raggiungere gli obiettivi strategici e specifici del mercato della categoria interessata di cui all’articolo 12*a* l’UFAG può concedere un aiuto finanziario unico del 50 per cento al massimo delle spese computabili.
 
-f.15 i provvedimenti devono rifarsi agli obiettivi della strategia della qualità per
-l’agricoltura e la filiera alimentare svizzere di cui all’articolo 2 capoverso 3
-LAgr.
-2 I richiedenti devono disporre di una strategia a medio o a lungo termine. Questa va
+# Sezione 5:[^28] Attuazione
 
-aggiornata almeno ogni cinque anni.16
+###### Art. 13 Priorità d’incentivazione e ambiti d’incentivazione
 
-13
-14
-15
-16
+<sup>1</sup>
 
-4
+L’UFAG assegna i mezzi finanziari disponibili in funzione delle priorità d’incentivazione agli ambiti d’incentivazione seguenti:
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-Abrogata dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
+- a. progetti organizzati a livello nazionale concernenti prodotti agricoli;
+- b. progetti organizzati a livello nazionale concernenti ambiti tematici di cui all’articolo 9*a* capoverso 1 lettera b nonché progetti organizzati a livello sovraregionale concernenti prodotti regionali ai sensi dell’articolo 9*c*;
+- c. progetti organizzati a livello nazionale per rendere note le prestazioni d’interesse generale fornite dall’agricoltura svizzera;
+- d. iniziative legate all’esportazione ai sensi della sezione 4;
+- e. progetti di comunicazione integrativi ai sensi dell’articolo 9*d.*
 
-O sulla promozione dello smercio
+<sup>2</sup> Le priorità d’incentivazione e l’assegnazione dei mezzi finanziari agli ambiti d’incentivazione sono periodicamente verificate e adeguate.
 
-916.010
+###### Art. 13a Assegnazione dei mezzi finanziari
 
-3 I richiedenti devono fissare obiettivi qualitativi e quantitativi per ogni anno di
+<sup>1</sup> I mezzi finanziari disponibili per i progetti di cui all’articolo 9*a* sono assegnati in funzione della loro attrattiva d’investimento.
 
-realizzazione e disporre di un concetto adeguato per il controlling del marketing.17
-4 Per il controllo della contabilità i richiedenti devono incaricare un ufficio di revi-
+<sup>2</sup> Per l’assegnazione dei mezzi finanziari ai singoli progetti, l’UFAG si basa su importi minimi e massimi.
 
-sione indipendente.18
+# Sezione 6: Procedura
 
-Sezione 2: Progetti organizzati a livello nazionale19
-Art. 9a20
+###### Art. 14[^29] Domande di sostegno ai sensi degli articoli 9a–9d
 
-Principio
+<sup>1</sup> Le domande di sostegno ai sensi degli articoli 9*a–*9*d* vanno inoltrate entro il 31 maggio dell’anno precedente. Devono contenere le indicazioni e i documenti seguenti.
 
-1 Possono essere sostenuti progetti organizzati a livello nazionale concernenti pro-
+<sup>2</sup>
 
-dotti o gruppi di prodotti di cui all’allegato nonché i seguenti ambiti tematici:
-a.
+Esse devono contenere le indicazioni e i documenti seguenti:
 
-prodotti di montagna e dell’alpe secondo l’articolo 14 LAgr;
+- a. una descrizione del progetto;
+- b. un concetto per il marketing;
+- c. un preventivo;
+- d. un piano di finanziamento;
+- e. un concetto per il controlling del marketing sui singoli provvedimenti e per il controllo del raggiungimento degli obiettivi d’efficacia definiti.
 
-b.
+<sup>3</sup> Le domande di sostegno ai sensi dell’articolo 9*d* devono contenere un parere dell’ente promotore che riceve già aiuti finanziari per un progetto nello stesso ambito.
 
-prodotti biologici secondo l’articolo 15 LAgr;
+###### Art. 15[^30] Domande per iniziative legate all’esportazione
 
-c.
+<sup>1</sup> Le domande di sostegno per iniziative legate all’esportazione vanno inoltrate entro il 30 settembre dell’anno precedente.[^31]
 
-prodotti a denominazione di origine protetta (DOP) o a indicazione geografica protetta (IGP) secondo l’articolo 16 LAgr;
+<sup>2</sup>
 
-d.
+Le domande per iniziative di analisi di mercato devono contenere le indicazioni e i documenti seguenti:
 
-prodotti provenienti dalla produzione integrata;
+- a. prime considerazioni strategiche in relazione alla creazione di nuovi sbocchi;
+- b. una descrizione del progetto;
+- c. un preventivo;
+- d. un piano di finanziamento.
 
-e.
+<sup>3</sup>
 
-prestazioni di servizio agricole nel settore agrituristico.
+Le domande per iniziative di prospezione del mercato devono contenere le indicazioni e i documenti seguenti:
 
-2 Per prodotto o gruppo di prodotti nonché per ambito tematico ai sensi del capo-
+- a. un’analisi del portafoglio dei Paesi in questione;
+- b. una descrizione del progetto;
+- c. un piano d’affari con un orizzonte di pianificazione di cinque anni;
+- d. un calcolo del punto di pareggio;
+- e. un preventivo;
+- f. un piano di finanziamento;
+- g.[^32] un concetto per il controlling del marketing sui singoli provvedimenti e per il controllo del raggiungimento degli obiettivi d’efficacia massimi.
 
-verso 1 viene sostenuto soltanto un progetto organizzato a livello nazionale.
-Art. 10
+<sup>4</sup> Le domande per accertamenti preliminari devono contenere una descrizione del progetto, un preventivo e un piano di finanziamento.
 
-Condizioni e oneri particolari per provvedimenti con mercati
-bersaglio nel Paese
+###### Art. 15a[^33] Valutazione delle domande
 
-1 I provvedimenti con mercato bersaglio nel Paese non possono fare concorrenza in
+Le domande sono valutate segnatamente in base ai criteri seguenti:
 
-primo luogo ai prodotti indigeni.21
-2 I provvedimenti destinati a promuovere lo smercio di vini nel Paese sono sostenuti
-soltanto se:
+- a. adempimento dei requisiti di cui all’articolo 9 e, se del caso, di cui all’articolo 9*d*;
+- b. conformità a uno degli scopi di cui all’articolo 1 e alla rispettiva priorità d’incentivazione ai sensi dell’articolo 13 capoverso 1;
+- c. efficienza dal profilo dei costi ed economicità;
+- d. qualità della concezione, dell’attuazione e del controllo dell’efficacia del progetto;
+- e. risultati conseguiti negli anni precedenti.
 
-a.
+###### Art. 16 Decisione in merito agli aiuti finanziari e determinazione dell’importo definitivo
 
-non includono scene in cui sono consumate bevande alcoliche;
+<sup>1</sup> L’UFAG si pronuncia mediante decisione in merito alla concessione degli aiuti finanziari.[^34]
 
-b.
+<sup>2</sup> L’UFAG determina le modalità di versamento di caso in caso.
 
-non sono destinati ai giovani;
+<sup>3</sup> La determinazione dell’importo definitivo è effettuata dopo la verifica del conteggio definitivo presentato dai richiedenti.
 
-c.
+<sup>4</sup> I pareri in virtù dell’articolo 14 capoverso 3 non sono vincolanti per la decisione dell’UFAG.[^35]
 
-fanno riferimento a uno degli slogan del programma di prevenzione «Che ci
-cavi?» della Confederazione.
+###### Art. 17[^36] Controlling del marketing, controllo dell’efficacia e resoconto
 
-3 Le prestazioni di servizio nel settore dell’agriturismo che hanno un legame con
+<sup>1</sup> I beneficiari di aiuti finanziari sono tenuti a realizzare un controlling del marketing sui singoli provvedimenti. Essi sottopongono i risultati all’UFAG nell’ambito di un resoconto annuale, al più tardi prima dell’ultimo versamento.
 
-l’agricoltura sono sostenute soltanto nell’ambito di un progetto unico coordinato a
-livello nazionale.
-17
-18
-19
-20
-21
+<sup>2</sup> Essi devono controllare il raggiungimento degli obiettivi d’efficacia definiti. Almeno ogni quattro anni devono stilare un resoconto sull’efficacia del progetto.
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-Originaria avanti art. 6.
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
+# Sezione 7: Disposizioni finali
 
-5
-
-916.010
-
-Produzione agricola
-
-Sezione 3: Progetti organizzati a livello sovraregionale
-Art. 11
-1 I progetti organizzati a livello sovraregionale possono essere sostenuti nei settori
-
-del marketing/comunicazione realizzati in comune, del coordinamento nonché nella
-fornitura di prestazione di servizi a progetti organizzati a livello regionale.
-2 e 3 ...22
-4 I mezzi finanziari propri, senza i contributi dei Cantoni, devono ammontare almeno
-
-al 25 per cento delle spese computabili.
-5 ...23
-
-Sezione 4:24 Iniziative legate all’esportazione
-Art. 12
-
-Requisiti generali
-
-1 Per le iniziative di analisi di mercato sono sostenuti provvedimenti per la valuta-
-
-zione delle prospettive strategiche di successo in nuovi mercati, in particolare
-l’acquisizione di dati concernenti le aspettative dei consumatori, le condizioni quadro di mercato, le dimensioni del mercato, le strutture di distribuzione e la concorrenza.
-2 Per le iniziative di prospezione del mercato in nuovi mercati sono sostenute l’attuazione di strategie di marchi mantello da parte delle categorie nonché le strategie di
-singole imprese. Queste ultime sono sostenute soltanto se subordinate agli obiettivi
-strategici e specifici del mercato della categoria interessata secondo l’articolo 12a.
-3 Le domande di aiuto finanziario vanno inoltrate dalle organizzazioni responsabili
-
-dei provvedimenti di cui all’articolo 9a e rappresentative della rispettiva categoria.
-4 L’aiuto finanziario è concesso per cinque anni al massimo per progetto.
-
-Art. 12a
-
-Requisiti specifici relativi alle iniziative sostenute di prospezione
-del mercato in nuovi mercati
-
-1 Per valutare l’attrattiva dei mercati d’esportazione in relazione all’investimento per
-
-il marketing, i richiedenti devono effettuare un’analisi del portafoglio dei Paesi in
-questione.
-2 Le basi dell’analisi del portafoglio sono costituite dalla:
-
-22
-23
-24
-
-6
-
-a.
-
-valutazione dell’attrattiva dei mercati bersaglio per i provvedimenti della
-promozione dello smercio;
-
-b.
-
-valutazione della competitività dei singoli prodotti agricoli.
-
-Abrogati dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3951).
-Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-
-O sulla promozione dello smercio
-
-916.010
-
-3 I richiedenti elaborano una strategia per Paese specifica per ogni mercato bersaglio
-
-contenente i rispettivi obiettivi.
-Art. 12b
-
-Accertamenti preliminari
-
-Per gli accertamenti preliminari l’UFAG può concedere un aiuto finanziario unico
-del 50 per cento al massimo delle spese computabili e di 20 000 franchi al massimo
-per progetto.
-Art. 12c
-
-Riduzione degli ostacoli tecnici al commercio
-
-Per provvedimenti di riduzione degli ostacoli tecnici al commercio necessari per
-raggiungere gli obiettivi strategici e specifici del mercato della categoria interessata
-di cui all’articolo 12a l’UFAG può concedere un aiuto finanziario unico del 50 per
-cento al massimo delle spese computabili.
-
-Sezione 5: Principi dell’attribuzione dei fondi
-Art. 1325
-
-Attribuzione dei fondi
-
-1 Dei fondi disponibili per i progetti secondo l’articolo 1 capoverso 1 lettere a e b
-
-viene impiegato:
-a.
-
-il 15 per cento per provvedimenti ai sensi dell’articolo 9a lettere a–e nonché
-per progetti organizzati a livello sovraregionale ai sensi dell’articolo 1 capoverso 1 lettera b;
-
-b.
-
-il 5 per cento per i provvedimenti d’informazione sulle prestazioni d’interesse generale fornite dall’agricoltura svizzera.
-
-2 Se le domande inoltrate per provvedimenti ai sensi del capoverso 1 superano i
-
-fondi disponibili, l’UFAG dà la priorità in particolare a quei provvedimenti che sul
-mercato generano un elevato valore aggiunto per l’agricoltura.
-3 I fondi disponibili per i prodotti e gruppi di prodotti di cui all’allegato sono attri-
-
-buiti dall’UFAG a detti prodotti e gruppi di prodotti sulla base della rispettiva attrattiva d’investimento.
-4 Se le varie categorie eseguono provvedimenti comuni a livello sovrasettoriale,
-
-questi vengono finanziati con i fondi approntati per i singoli prodotti o gruppi di
-prodotti secondo l’allegato.
-5 L’UFAG può attribuire i fondi non esauriti in deroga ai capoversi 1 e 3.
-
-25
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-
-7
-
-916.010
-Art. 13a26
-
-Produzione agricola
-
-Analisi del portafoglio
-
-1 Per valutare l’attrattiva d’investimento dei singoli prodotti e gruppi di prodotti,
-
-l’UFAG effettua un’analisi del portafoglio almeno ogni quattro anni.
-2 Le basi dell’analisi del portafoglio sono costituite dalla:
-
-a.
-
-valutazione dell’attrattiva dei mercati bersaglio per i provvedimenti della
-promozione dello smercio;
-
-b.
-
-valutazione della competitività dei singoli prodotti agricoli.
-
-Sezione 6: Procedura
-Art. 1427
-
-Domande per progetti organizzati a livello nazionale
-e sovraregionale
-
-Le domande per i progetti organizzati a livello nazionale e sovraregionale vanno
-inoltrate entro il 31 maggio dell’anno precedente. Devono contenere le indicazioni e
-i documenti seguenti:
-a.
-
-una descrizione del progetto;
-
-b.
-
-un piano d’affari;
-
-c.
-
-un preventivo;
-
-d.
-
-un piano di finanziamento;
-
-e.
-
-un concetto per il controlling del marketing.
-
-Art. 1528
-
-Domande per iniziative legate all’esportazione
-
-1 Le domande per iniziative legate all’esportazione vanno inoltrate entro il 30 set-
-
-tembre dell’anno precedente.
-2 Le domande per iniziative di analisi di mercato devono contenere le indicazioni e i
-
-documenti seguenti:
-a.
-
-prime considerazioni strategiche in relazione alla creazione di nuovi sbocchi;
-
-b.
-
-una descrizione del progetto;
-
-c.
-
-un preventivo;
-
-d.
-
-un piano di finanziamento.
-
-3 Le domande per iniziative di prospezione del mercato devono contenere le indica-
-
-zioni e i documenti seguenti:
-a.
-26
-27
-28
-
-8
-
-un’analisi del portafoglio dei Paesi in questione;
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-
-O sulla promozione dello smercio
-
-b.
-
-una descrizione del progetto;
-
-c.
-
-un piano d’affari con un orizzonte di pianificazione di cinque anni;
-
-d.
-
-un calcolo del punto di pareggio;
-
-e.
-
-un preventivo;
-
-f.
-
-un piano di finanziamento;
-
-g.
-
-un concetto per il controlling del marketing.
-
-916.010
-
-4 Le domande per accertamenti preliminari devono contenere una descrizione del
-
-progetto, un preventivo e un piano di finanziamento.
-Art. 16
-
-Decisione in merito agli aiuti finanziari e determinazione
-dell’importo definitivo
-
-1 In base alla valutazione della domanda, l’UFAG statuisce in merito alla concessio-
-
-ne di aiuti finanziari con decisione. La decisione per i progetti organizzati a livello
-nazionale è presa ogni anno entro il 30 novembre.
-2 L’UFAG determina le modalità di versamento di caso in caso.
-3 La determinazione dell’importo definitivo è effettuata dopo la verifica del conteg-
-
-gio definitivo presentato dai richiedenti.
-Art. 1729
-
-Controlling del marketing e resoconto
-
-I beneficiari di aiuti finanziari sono tenuti a effettuare un controlling del marketing. I
-risultati dei provvedimenti vanno presentati all’UFAG nell’ambito di un resoconto
-annuale al più tardi prima dell’ultimo versamento.
-
-Sezione 7: Disposizioni finali
-Art. 18
-
-Esecuzione
+###### Art. 18 Esecuzione
 
 L’UFAG esegue la presente ordinanza.
-Art. 19
 
-Diritto previgente: abrogazione
+###### Art. 19 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199830 concernente il sostegno della promozione dello
-smercio di prodotti agricoli è abrogata.
+L’ordinanza del 7 dicembre 1998[^37] concernente il sostegno della promozione dello smercio di prodotti agricoli è abrogata.
 
-29
-30
+###### Art. 20[^38] Disposizioni transitorie
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-[RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415]
+<sup>1</sup> Per le domande per progetti organizzati a livello nazionale e sovraregionale con anno di realizzazione 2014 si applica il diritto anteriore.
 
-9
+<sup>2</sup> Le domande per iniziative legate all’esportazione con le quali viene chiesto un aiuto finanziario a decorrere dal 2014 vanno inoltrate all’UFAG entro il 31 marzo 2014.
 
-916.010
-Art. 2031
+<sup>3</sup> Le domande per progetti organizzati a livello sovraregionale che vengono realizzati nel 2015 vanno inoltrate all’UFAG entro il 30 settembre 2014.
 
-Produzione agricola
+###### Art. 20a[^39] Disposizione transitoria della modifica del 18 ottobre 2017
 
-Disposizioni transitorie
+Per domande relative a progetti che sono realizzati nel 2018 si applica il diritto anteriore.
 
-1 Per le domande per progetti organizzati a livello nazionale e sovraregionale con
-
-anno di realizzazione 2014 si applica il diritto anteriore.
-2 Le domande per iniziative legate all’esportazione con le quali viene chiesto un
-
-aiuto finanziario a decorrere dal 2014 vanno inoltrate all’UFAG entro il 31 marzo
-2014.
-3 Le domande per progetti organizzati a livello sovraregionale che vengono realiz-
-
-zati nel 2015 vanno inoltrate all’UFAG entro il 30 settembre 2014.
-Art. 21
-
-Entrata in vigore
+###### Art. 21 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-31
-
-10
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3951).
-
-O sulla promozione dello smercio
-
-916.010
 Allegato
+
 (art. 6 e 13)
 
-Prodotti e gruppi di prodotti ai sensi della presente ordinanza
-a.
-
-Latte e latticini;
-
-b.
-
-Formaggio (nel Paese, all’estero);
-
-c.
-
-Carne;
-
-d.
-
-Patate;
-
-e.
-
-Cereali;
-
-f.
-
-Semi oleosi;
-
-g.
-
-Verdure;
-
-h.
-
-Frutta;
-
-i.
-
-Succhi di frutta;
-
-j.
-
-Prodotti dell’orticoltura produttrice (fiori recisi, piante in vaso e ornamentali);
-
-k.
-
-Vino;
-
-l.
-
-Uova;
-
-m. Animali da allevamento e da reddito;
-n.
-
-Pesci;
-
-o.
-
-Miele;
-
-p.
-
-Funghi.
-
-11
-
-916.010
-
-12
-
-Produzione agricola
+[^1]: RS 910.1
+[^2]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^3]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^4]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^5]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
+[^6]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
+[^7]: RS 812.121
+[^8]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^9]: RS 232.11
+[^10]: RS 232.112.1
+[^11]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^12]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^13]: Abrogato dalla cifra I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3951).
+[^14]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 novembre 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^17]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^18]: Originaria avanti art. 6. Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^19]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3951). Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^20]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^21]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^22]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^23]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^24]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
+[^25]: Abrogato dalla cifra I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6115).
+[^26]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
+[^27]: Nuova espr. giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951). Di detta mod. è tenuto conto in tutto il presente testo.
+[^28]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^29]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^30]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
+[^31]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^32]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^33]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^34]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^35]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^36]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
+[^37]: [RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415]
+[^38]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3951).
+[^39]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6115).
