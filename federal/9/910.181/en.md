@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "en"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20161001/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20161001-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
