@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/50704/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50709/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 gennaio 2017)
+del 14 settembre 2003 (stato 1 gennaio 2018)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -118,8 +118,8 @@ Art. 10
 Principi di elezione e di votazione
 1
 Il diritto di elezione e di voto è garantito secondo la forma del suffragio universale,
-libero, diretto e segreto e nel rispetto del principio di ugua-glianza. Restano riservate
-le votazioni per alzata di mano in occasione di assemblee di circolo e comunali.
+libero, diretto e segreto e nel rispetto del principio di uguaglianza. Restano riservate
+le votazioni per alzata di mano in occasione di assemblee comunali. *
 2
 I progetti in votazione devono essere semplici e comprensibili. Devono essere garantite una formazione e una manifestazione autentiche della volontà popolare.
 Art. 11
@@ -629,9 +629,7 @@ In veste di corte costituzionale, il Tribunale amministrativo giudica: *
 1.
 i ricorsi per violazione di diritti costituzionali e politici nonché per violazione
 del principio della preminenza del diritto di rango superiore;
-2.
-i ricorsi per violazione dell'autonomia dei comuni, dei circoli e di altri enti di
-diritto pubblico, nonché delle Chiese riconosciute dallo Stato.
+2. * i ricorsi per violazione dell'autonomia dei comuni e di altri enti di diritto pubblico, nonché delle Chiese riconosciute dallo Stato.
 3
 Nelle pratiche di diritto costituzionale le leggi e le ordinanze possono essere sia impugnate direttamente sia esaminate in caso di applicazione.
 Art. 56
@@ -772,41 +770,20 @@ Le regioni sono corporazioni del diritto pubblico cantonale e assolvono esclusiv
 L'organizzazione delle regioni e i diritti politici si conformano alla legge. *
 3
 Le regioni costituiscono le circoscrizioni giudiziarie per i tribunali regionali. *
-Art. 72
-Corporazioni regionali
-1
-Le corporazioni regionali sono enti del diritto pubblico cantonale con personalità
-giuridica propria.
-2
-Assolvono i compiti loro assegnati dal Cantone, dai circoli o dai comuni.
+Art. 72 *
+
+…
 
 5.2.3. Organizzazione e vigilanza
-Art. 73
-Organi
-1
-Organi obbligatori dei circoli e delle corporazioni regionali sono:
-1.
-l'insieme delle e degli aventi diritto di voto che esercitano i loro diritti politici
-tramite votazione per urna o votazione per alzata di mano nell'assemblea popolare dei cittadini;
-2.
-il consiglio del circolo rispettivamente le o i delegati della corporazione regionale;
-3.
-la o il presidente del circolo rispettivamente della corporazione regionale;
-4.
-altri organi a norma di legge.
-2
-La legge provvede affinché i circoli e le unioni di comuni garantiscano l'esercizio
-dei diritti politici.
+Art. 73 *
+
+…
+
 Art. 74
 Vigilanza
 1
 Il Governo esercita, nei limiti previsti dal diritto cantonale, la vigilanza sulle regioni. Fa eccezione la vigilanza sulla giustizia. *
-
-16
-
-110.100
 2
-
 Per quanto attiene ai compiti che i comuni hanno delegato alle regioni, la vigilanza
 si limita al controllo della legalità, salvo diversa disposizione di legge. *
 
@@ -821,7 +798,11 @@ Si impegnano affinché tutti abbiano pari opportunità, segnatamente a favore de
 uguaglianza fra donna e uomo.
 3
 Sostengono l'iniziativa privata fissando condizioni quadro favorevoli.
+16
+
+110.100
 4
+
 Nell'adempimento di compiti pubblici devono essere rispettate le basi di vita naturali.
 Art. 76
 Competenza e collaborazione
@@ -849,9 +830,6 @@ Il Cantone e i comuni garantiscono l'ordine e la sicurezza pubblici.
 2
 Adottano misure per la protezione della popolazione da catastrofi e per il mantenimento delle funzioni importanti dello Stato in situazioni di emergenza.
 
-17
-
-110.100
 6.3. PIANIFICAZIONE TERRITORIALE, AMBIENTE, ENERGIA,
 TRASPORTI E TELECOMUNICAZIONI
 Art. 80
@@ -864,7 +842,12 @@ Protezione dell'ambiente nonché protezione della natura e del patrimonio cultur
 1
 Il Cantone disciplina l'esecuzione del diritto federale sulla protezione dell'uomo e
 del suo ambiente naturale da effetti nocivi e molesti. I costi di prevenzione e di eli minazione sono a carico di chi li provoca.
+
+17
+
+110.100
 2
+
 Il Cantone e i comuni provvedono alla salvaguardia e alla protezione della fauna e
 della flora nonché dei loro spazi vitali.
 3
@@ -896,9 +879,6 @@ Partecipazioni in centrali a carbone
 Il Cantone non partecipa in società che effettuano investimenti in centrali a carbone. Nei limiti delle proprie possibilità giuridiche e politiche, il Cantone provvede affinché le società con partecipazione del Cantone rinuncino a investimenti in centrali
 a carbone.
 
-18
-
-110.100
 6.4. ECONOMIA
 Art. 84
 Politica economica
@@ -911,6 +891,9 @@ posti di lavoro.
 Sostengono misure a favore della riqualificazione, del prefezionamento e del reinserimento professionale nonché della conciliabilità di lavoro e famiglia.
 4
 Essi adottano misure per mantenere al livello più basso possibile la densità normativa e l'onere amministrativo per le imprese, in particolare per le piccole e medie im prese (PMI). *
+18
+
+110.100
 Art. 85
 Regalie e monopoli
 1
@@ -950,11 +933,7 @@ Art. 87
 Salute
 1
 Il Cantone disciplina la sanità pubblica.
-19
-
-110.100
 2
-
 Il Cantone e i comuni provvedono ad un'adeguata, economica e sufficiente assistenza e cure mediche.
 3
 Promuovono e sostengono la prevenzione sanitaria e delle tossicodipendenze.
@@ -963,6 +942,9 @@ Famiglia
 1
 Il Cantone e i comuni creano condizioni quadro favorevoli alle famiglie.
 
+19
+
+110.100
 6.6. ISTRUZIONE, CULTURA E TEMPO LIBERO
 Art. 89
 Istruzione
@@ -995,9 +977,6 @@ Il Cantone sostiene e promuove la collaborazione transfrontaliera.
 2
 Sostiene l'aiuto umanitario a favore di persone e popolazioni bisognose.
 
-20
-
-110.100
 7. Ordinamento finanziario
 Art. 93
 Principi
@@ -1009,8 +988,13 @@ A media scadenza deve essere garantita una gestione finanziaria equilibrata tene
 3
 Ogni uscita presuppone una base legale, un decreto di concessione del credito e
 un'autorizzazione al pagamento.
+20
+
+110.100
 4
+
 In linea di principio le spese devono essere assunte da chi le ha causate.
+
 Art. 94
 Competenze in materia fiscale
 1
@@ -1043,9 +1027,6 @@ Vigilanza sulle finanze
 Il Gran Consiglio esercita la vigilanza sulle finanze. In questo suo compito viene
 coadiuvato da un organo di controllo indipendente.
 
-21
-
-110.100
 8. Stato e Chiese
 Art. 98
 Chiese riconosciute dallo Stato e comuni parrocchiali
@@ -1056,6 +1037,10 @@ La Chiesa evangelica-riformata di Stato e i loro comuni parrocchiali nonché la
 Chiesa cattolica di Stato sono corporazioni di diritto pubblico.
 3
 La legge può conferire lo statuto di diritto pubblico ad altre comunità religiose.
+
+21
+
+110.100
 Art. 99
 Autonomia
 1
@@ -1232,6 +1217,10 @@ Decisione
 11.03.2012
 23.09.2012
 23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
 03.03.2013
 13.01.2015
 13.01.2015
@@ -1281,7 +1270,11 @@ Entrata in vigore
 01.01.2011
 29.01.2012
 01.01.2013
+01.01.2018
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
 01.03.2014
 01.05.2013
 01.01.2016
@@ -1330,7 +1323,11 @@ Art. 55 cpv. 2
 Art. 54 cpv. 1, 3.
 Art. 84 cpv. 4
 Art. 9 cpv. 2
+Art. 10 cpv. 1
 Art. 54 cpv. 1, 2.
+Art. 55 cpv. 2, 2.
+Art. 72
+Art. 73
 Art. 108 cpv. 1
 Art. 16 cpv. 1, 6.
 Art. 3 cpv. 3
@@ -1380,6 +1377,10 @@ abrogazione
 introduzione
 modifica
 modifica
+modifica
+modifica
+abrogazione
+abrogazione
 introduzione
 abrogazione
 modifica
@@ -1418,6 +1419,10 @@ introduzione
 introduzione
 
 Rimando AGS
+2015-001
+2015-001
+2015-001
+2015-001
 2015-001
 2015-001
 2015-001
@@ -1461,6 +1466,7 @@ Elemento
 atto normativo
 Art. 3 cpv. 3
 Art. 9 cpv. 2
+Art. 10 cpv. 1
 Art. 11 cpv. 1, 4.
 Art. 11 cpv. 1, 5.
 Art. 11 cpv. 1, 6.
@@ -1475,6 +1481,7 @@ Art. 51a
 Art. 54 cpv. 1, 2.
 Art. 54 cpv. 1, 3.
 Art. 55 cpv. 2
+Art. 55 cpv. 2, 2.
 Titolo 5.2.
 Art. 68
 Art. 68 cpv. 1
@@ -1496,6 +1503,8 @@ Art. 71
 Art. 71 cpv. 1
 Art. 71 cpv. 2
 Art. 71 cpv. 3
+Art. 72
+Art. 73
 Art. 74 cpv. 1
 Art. 74 cpv. 2
 Art. 76 cpv. 2
@@ -1510,6 +1519,7 @@ Decisione
 14.09.2003
 13.01.2015
 11.03.2012
+23.09.2012
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1524,6 +1534,7 @@ Decisione
 23.09.2012
 17.05.2009
 26.11.2006
+23.09.2012
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1545,6 +1556,8 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+23.09.2012
+23.09.2012
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1559,6 +1572,7 @@ Entrata in vigore
 01.01.2004
 01.01.2016
 01.01.2013
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1573,6 +1587,7 @@ Entrata in vigore
 01.01.2017
 01.01.2011
 01.01.2007
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1594,6 +1609,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1609,6 +1626,7 @@ prima versione
 modifica
 modifica
 modifica
+modifica
 abrogazione
 abrogazione
 abrogazione
@@ -1621,6 +1639,7 @@ introduzione
 introduzione
 modifica
 abrogazione
+modifica
 modifica
 modifica
 modifica titolo
@@ -1643,6 +1662,8 @@ modifica titolo
 modifica
 modifica
 introduzione
+abrogazione
+abrogazione
 modifica
 modifica
 modifica
@@ -1654,6 +1675,10 @@ introduzione
 introduzione
 
 Rimando AGS
+2015-001
+2015-001
+2015-001
+2015-001
 2015-001
 2015-001
 2015-001
