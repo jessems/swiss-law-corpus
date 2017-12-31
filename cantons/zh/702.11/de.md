@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.11"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/121847/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22008"
 format: "pdf"
 ---
@@ -35,12 +35,12 @@ Gemeinden bezeichnen zur Erfüllung ihrer Aufgaben auf dem Gebiet Kommissionen
 des Natur- und Heimatschutzes Fachstellen und beratende Kommissionen.
 2 Bei Vorhaben und Geschäften, die Objekte des Natur- und Heimatschutzes berühren, insbesondere bei Tätigkeiten gemäss § 1, lädt
 die verantwortliche Stelle die örtlich und sachlich zuständigen Fachstellen rechtzeitig zur Stellungnahme ein.
-3 Die Zusammensetzung, die Aufgabenzuweisung und die Geschäftsführung der beratenden Kommissionen werden durch den Regierungsrat bzw. den Gemeinderat in einem Reglement geordnet.
+3 Die Zusammensetzung, die Aufgabenzuweisung und die Geschäftsführung der beratenden Kommissionen werden durch den Regierungsrat bzw. den Gemeindevorstand15 in einem Reglement geordnet.
 § 2 a.13 1 Der Vollzug des Sachgebietes Naturschutz obliegt dem Zuständigkeit
 Amt für Landschaft und Natur (ALN), jener der Sachgebiete Landschaftsschutz, Denkmalpflege, Archäologie und Ortsbildschutz dem
 Amt für Raumentwicklung (ARE).
 2 Die Baudirektion ist zuständig für den Erlass von Schutzanordnungen für Objekte von überkommunaler Bedeutung.
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 1
 
@@ -126,12 +126,11 @@ und den Umfang der Schutzmassnahmen, so ist hierüber innert eines dem
 Interesse
 Monats seit dem Einreichen der erforderlichen Gesuchsunterlagen zu
 entscheiden.
-2 Der Gemeinderat überweist das Gesuch unverzüglich an das
-zuständige Amt, sofern das Schutzobjekt in einem überkommunalen
-Inventar enthalten ist. Ist das Objekt noch nicht inventarisiert, entscheidet der Gemeinderat nach Einholung der Zustimmung durch das
-zuständige Amt innert zweier Monate.12
+2 Der Gemeindevorstand15 überweist das Gesuch unverzüglich an
+das zuständige Amt, sofern das Schutzobjekt in einem überkommunalen Inventar enthalten ist. Ist das Objekt noch nicht inventarisiert, entscheidet der Gemeindevorstand15 nach Einholung der Zustimmung
+durch das zuständige Amt innert zweier Monate.12
 
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 3
 
@@ -216,7 +215,7 @@ werden.
 § 18 a.12 Das ALN kann zur Aufsicht in den Naturschutzgebieten Naturschutzgeeignete Personen als Naturschutzaufseher ausbilden. Sie sind für aufsicht
 ihre Tätigkeiten vom Statthalter ins Handgelübde zu nehmen.
 
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 5
 
@@ -228,7 +227,7 @@ III. Landschaftsschutz
 Landschaftsschutzgebiete
 
 § 19.7 Landschaftsschutzgebiete sind bestimmt abgegrenzte Landschaften oder Geländeabschnitte und ihre Bestandteile wie schöne oder
-typische Hügel und Täler, Flüsse und Seen und deren Ufer, Moorlandschaften, bedeutende geologische Formationen (z. B. Moränen, Drumlins, Giessen, Wasserfälle, Grundwasseraufstösse, aufgeschlossene Gesteinsprofile, erratische Blöcke, Fossilfundstellen), kennzeichnende
+typische Hügel und Täler, Flüsse und Seen und deren Ufer, Moorlandschaften, bedeutende geologische Formationen (z.B. Moränen, Drumlins, Giessen, Wasserfälle, Grundwasseraufstösse, aufgeschlossene Gesteinsprofile, erratische Blöcke, Fossilfundstellen), kennzeichnende
 Elemente bestimmter Kulturformen (z.B. Rebberge), Heckenlandschaften, Baumbestände, wertvolle Einzelbäume, Parkanlagen oder
 andere landschaftsprägende Elemente.
 
@@ -301,7 +300,7 @@ Hauszuleitungen, Liftaufbauten, Entlüftungen, Sonnenkollektoren,
 – Pflege und Unterhalt,
 – Restaurierung.
 
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 7
 
@@ -317,13 +316,10 @@ in Freihaltezonen und/oder besondere Anordnungen, zu treffen.
 Melde- und Bewilligungspflicht
 
 § 28. 1 Werden in oder an einer Baute oder Anlage Teile oder
-Darstellungen entdeckt, denen künstlerischer oder kultur- und kunstgeschichtlicher Wert zukommen könnte, wie Fresken, Riegel, Gebäudekonstruktionen usw., so ist der Fund unverzüglich dem Gemeinderat
-und der kantonalen Denkmalpflege anzuzeigen. Die Fundsituation
-darf nicht verändert werden. Werden ortsgebundene archäologische
+Darstellungen entdeckt, denen künstlerischer oder kultur- und kunstgeschichtlicher Wert zukommen könnte, wie Fresken, Riegel, Gebäudekonstruktionen usw., so ist der Fund unverzüglich dem Gemeindevorstand15 und der kantonalen Denkmalpflege anzuzeigen. Die Fundsituation darf nicht verändert werden. Werden ortsgebundene archäologische
 Gegenstände, wie Siedlungs- und Baureste, Gräber, Brandschichten,
 Werkgruben, Befestigungen, Keramik, Schmuck, Werkzeuge, Textilien
-und andere archäologische Fundstücke, gefunden, so ist der Fund unverzüglich dem Gemeinderat und der Kantonsarchäologie anzuzeigen.
-Die Fundsituation darf nicht verändert werden.9
+und andere archäologische Fundstücke, gefunden, so ist der Fund unverzüglich dem Gemeindevorstand15 und der Kantonsarchäologie anzuzeigen. Die Fundsituation darf nicht verändert werden.9
 2 Gezielte Nachforschungen, insbesondere archäologische Grabungen, bedürfen der Bewilligung des ARE. Gemeinden mit ausgewiesenen Fachstellen können vom ARE ermächtigt werden, solche Bewilligungen auszustellen.12
 
 V. Kommunale Erholungsflächen
@@ -368,7 +364,6 @@ VI. Inkraftsetzung
 § 33. Diese Verordnung tritt nach ihrer Genehmigung durch den Inkraftsetzung
 Kantonsrat5 und nach der Veröffentlichung im Amtsblatt auf den vom
 Regierungsrat zu bestimmenden Zeitpunkt in Kraft4.
-
 1
 
 OS 46, 779 und GS V, 168.
@@ -393,8 +388,10 @@ Kraft seit 1. November 2011.
 Kraft seit 1. April 2013.
 14 Fassung gemäss RRB vom 11. Juli 2012 (OS 68, 127; ABl 2012-07-20). In Kraft
 seit 1. April 2013.
+15 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 2
 
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 9
