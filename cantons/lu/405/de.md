@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/53938/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/53940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. August 2017)
+vom 16. Dezember 2008 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom
@@ -688,12 +688,32 @@ Bildungskommission einen Massnahmenplan, der von der Dienststelle Volksschulbild
 § 26 *
 
 Berechnungsgrundlagen der Kantonsbeiträge
-Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten der drei letzten
-verfügbaren Jahre von der Dienststelle Volksschulbildung jährlich neu berechnet.
+Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten des vorletzten
+Jahres von der Dienststelle Volksschulbildung jährlich neu berechnet. *
 1
 
-2
+1bis
 
+Die Gemeinden ermitteln ihre Betriebskosten nach den folgenden Vorgaben: *
+Bei den Besoldungen der Lehrpersonen dürfen nur die Kosten berücksichtigt werden, die für kantonal vorgegebene Aufgaben anfallen.
+b.
+Für Bereiche mit kantonalen Vorgaben, namentlich die Schulleitungspensen, dürfen nur die Kosten für Aufwände im vorgegebenen Umfang berücksichtigt werden.
+a.
+
+12
+
+Nr. 405
+
+c.
+
+Für Bereiche mit kantonalen Mindestvorgaben, namentlich die Integrative Förderung, dürfen nur die Kosten für Aufwände bis maximal fünf Prozent über der Mindestvorgabe berücksichtigt werden.
+d.
+Bei den Kosten für Schulbauten ist ein pauschaler Abzug von zehn Prozent für
+nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage
+auf andere Aufgabenbereiche ausweist.
+e.
+Von den Kosten der allgemeinen Verwaltung, die Leistungen für die Schule erbringt, dürfen fünf Prozent eingerechnet werden, sofern die Gemeinde keine entsprechende Zeit- und Leistungserfassung führt.
+2
 Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des
 Vorjahres massgebend.
 
@@ -703,10 +723,6 @@ Kantonsbeiträge
 Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine
 öffentliche Schule besuchen, ausgerichtet.
 1
-
-12
-
-Nr. 405
 
 2
 
@@ -748,6 +764,10 @@ Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit
 anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu
 übernehmen.
 
+Nr. 405
+
+13
+
 § 28a *
 
 Beiträge an die frühe Sprachförderung
@@ -772,19 +792,15 @@ und sollen durchschnittlich einen Viertel der Kosten decken.
 
 § 30
 1
-2
 
 Beiträge an private Anbieterinnen
 Der Kanton kann Privatschulen auf Gesuch hin Beiträge ausrichten.
 
+2
+
 Die jährlichen Kantonsbeiträge an Privatschulen betragen pro Lernende und Lernenden *
 a.
 der Kindergartenstufe höchstens 600 Franken,
-
-Nr. 405
-
-13
-
 b.
 der Primarstufe höchstens 800 Franken,
 c.
@@ -811,6 +827,14 @@ Rechtsmittel
 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege4 schriftlich und begründet Beschwerde geführt werden.
 1
 
+4
+
+SRL Nr. 40
+
+14
+
+Nr. 405
+
 § 33
 
 Übergangsbestimmungen *
@@ -835,17 +859,16 @@ Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordn
 § 35
 1
 
-4
 5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
-SRL Nr. 40
+
 G 1999 369 (SRL Nr. 405)
 
-14
-
 Nr. 405
+
+15
 
 Änderungstabelle - nach Paragraf
 Element
@@ -893,6 +916,8 @@ Erlass
 § 25 Abs. 3
 § 25 Abs. 4
 § 26
+§ 26 Abs. 1
+§ 26 Abs. 1bis
 § 27 Abs. 2
 § 28a
 § 29
@@ -948,6 +973,8 @@ Beschlussdatum
 24.05.2016
 24.05.2016
 05.03.2013
+12.12.2017
+12.12.2017
 24.05.2011
 24.05.2016
 12.04.2011
@@ -1003,6 +1030,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.04.2013
+01.01.2018
+01.01.2018
 01.08.2011
 01.08.2016
 01.08.2011
@@ -1058,6 +1087,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1113,6 +1144,8 @@ G 2013 59
 G 2016 83
 G 2016 83
 G 2013 59
+G 2017-112
+G 2017-112
 G 2011 162
 G 2016 83
 G 2011 135
@@ -1123,9 +1156,9 @@ G 2011 162
 G 2011 162
 G 2011 162
 
-Nr. 405
+16
 
-15
+Nr. 405
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1182,6 +1215,8 @@ Beschlussdatum
 14.02.2017
 14.02.2017
 14.02.2017
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.01.2009
@@ -1237,6 +1272,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -1292,6 +1329,8 @@ Erlass
 § 22a
 § 22b
 § 22c
+§ 26 Abs. 1
+§ 26 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -1346,6 +1385,8 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 Fundstelle G
@@ -1402,3 +1443,5 @@ G 2016 83
 G 2017-037
 G 2017-037
 G 2017-037
+G 2017-112
+G 2017-112
