@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordonnance du 29 novembre 2013 relative à la loi fédérale sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20171201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,18 +18,19 @@ de la recherche et de l’innovation
 
 (Ordonnance sur l’encouragement de la recherche et de l’innovation,
 O-LERI)
-du 29 novembre 2013 (Etat le 1er décembre 2017)
+du 29 novembre 2013 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 10, al. 4, 2e phrase, 15, al. 6, 16, al. 6, 2e phrase, 19, al. 2, let. d, 24, al. 3,
-2e phrase, 29, al. 2, 47, al. 1, et 56 de la loi fédérale du 14 décembre 2012
-sur l’encouragement de la recherche et de l’innovation (LERI)1,
+vu les art. 10, al. 4, 2e phrase, 15, al. 6, 16, al. 6, 2e phrase, 19, al. 2, let. d, 23, al. 2,
+29, al. 2, 47, al. 1, et 56 de la loi fédérale du 14 décembre 2012 sur l’encouragement
+de la recherche et de l’innovation (LERI)1,
+vu l’art. 1, al. 5, de la loi du 17 juin 2016 sur Innosuisse (LASEI)2,3
 arrête:
 
 Chapitre 1
 Programmes d’encouragement thématiques des institutions
-chargées d’encourager la recherche et de la Commission pour
-la technologie et l’innovation
+chargées d’encourager la recherche et de l’Agence suisse pour
+l’encouragement de l’innovation4
 Section 1
 Dispositions générales
 (art. 7, al. 3, LERI)
@@ -41,7 +42,6 @@ Principes
 1 Les programmes d’encouragement thématiques doivent présenter un intérêt natio-
 
 nal.
-
 2 Ils peuvent être exécutés:
 
 a.
@@ -49,20 +49,26 @@ a.
 à l’aide des instruments d’encouragement des organes d’encouragement (organes d’encouragement) suivants:
 1. des institutions chargées d’encourager la recherche au sens de l’art. 4,
 let. a, LERI,
-2. de la Commission pour la technologie et l’innovation (CTI);
+2. de l’Agence suisse pour l’encouragement de l’innovation (Innosuisse5);
 
 b.
 
 à l’aide de mesures spéciales, qui doivent être prises dans le cadre des compétences des organes d’encouragement.
 
-3 Ils sont limités dans le temps.
-4 Au besoin, des mesures adaptées au cas par cas sont définies pour l’évaluation des
-
-programmes, en particulier pour l’évaluation de l’impact.
-
 RO 2013 4593
 1
 RS 420.1
+2
+RS 420.2
+3
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+4
+Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
+5
+Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
@@ -70,6 +76,10 @@ RS 420.1
 
 Encouragement de la recherche et de l’innovation
 
+3 Ils sont limités dans le temps.
+4 Au besoin, des mesures adaptées au cas par cas sont définies pour l’évaluation des
+
+programmes, en particulier pour l’évaluation de l’impact.
 Art. 2
 
 Procédure
@@ -80,6 +90,7 @@ du mandat d’exécution d’un programme d’encouragement thématique
 repose sur l’arrêté financier y afférent pris par l’Assemblée fédérale dans le cadre
 des messages périodiques relatifs à l’encouragement de la formation, de la recherche
 et de l’innovation (messages FRI) au sens de l’art. 35, al. 1, let. a, LERI.
+
 2 Pour les mandats urgents, un arrêté financier peut également être proposé par le
 
 biais d’un message spécifique relatif à l’encouragement de la recherche et de
@@ -118,6 +129,8 @@ ceux dont l’étude approfondie est censée aboutir en l’espace de cinq ans e
 potentiel de recherche supplémentaire en Suisse.
 4 Il s’agit aussi de considérer, lors du choix des programmes, si:
 
+2
+
 a.
 
 les résultats escomptés des programmes peuvent servir de base scientifique à
@@ -127,30 +140,28 @@ b.
 
 le programme peut être réalisé dans le cadre d’une coopération internationale.
 
+O sur l’encouragement de la recherche et de l’innovation
+
 Art. 4
+
+420.11
 
 Dépôt, tri et ordre de priorité des propositions
 
 1 Les services fédéraux et toute personne physique ou morale peuvent soumettre au
 
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI) des propositions concernant des PNR.
-
 2 Le SEFRI procède périodiquement au tri des propositions reçues. Il consulte les
+
 services fédéraux représentés dans le comité interdépartemental de coordination
-
-2
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
-
 pour la recherche de l’administration et dresse une liste des priorités sur la base de
 cette consultation.
-3 Pour les thèmes relevant d’une priorité élevée, il rédige une proposition de programme succincte qui précise les interrogations et qui expose le mandat de recherche et les conditions afférentes.
+3 Pour les thèmes relevant d’une priorité élevée, il rédige une proposition de pro-
 
+gramme succincte qui précise les interrogations et qui expose le mandat de recherche et les conditions afférentes.
 Art. 5
 
-Etude de la faisabilité, élaboration des projets de programme2
+Etude de la faisabilité, élaboration des projets de programme6
 
 1 Le SEFRI charge le FNS d’examiner la faisabilité des propositions de programme
 
@@ -178,77 +189,71 @@ environnement de recherche national et international;
 
 e.
 
-destinataires et utilité pratique.3
+destinataires et utilité pratique.7
 
 3 Pour les thèmes de recherche touchant à l’activité économique, le FNS veille à ce
 
-que la CTI soit associée à l’élaboration des projets de programme.4
+qu’Innosuisse8 soit associée à l’élaboration des projets de programme.9
 4 Dans certains cas, notamment face à des thèmes sociétaux actuels d’importance
 
 nationale, le SEFRI peut, sur mandat du Conseil fédéral ou du Département fédéral
 de l’économie, de la formation et de la recherche (DEFR) et en dérogation à la
 procédure visée à l’art. 4, al. 2 et 3, charger directement le FNS d’examiner la faisabilité d’un programme. A cet effet, il soumet au FNS des questions spécifiques et lui
 donne les instructions nécessaires.
-Art. 6
 
-Etude et choix des programmes
-
-1 Le SEFRI demande aux services fédéraux représentés dans le comité interdéparte-
-
-mental de coordination pour la recherche de l’administration d’examiner les projets
-de programme quant à leur pertinence et leur urgence pour les tâches de la Confédération. Il peut en outre demander l’avis du Conseil suisse de la science et de l’innovation (CSSI).5
-
-2
-3
-4
-5
+6
+7
+8
+9
 
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
 (RO 2016 3565).
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
 (RO 2016 3565).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
-(RO 2016 3565).
+Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
 (RO 2016 3565).
 
 3
 
 420.11
+Art. 6
 
 Encouragement de la recherche et de l’innovation
 
+Etude et choix des programmes
+
+1 Le SEFRI demande aux services fédéraux représentés dans le comité interdéparte-
+
+mental de coordination pour la recherche de l’administration d’examiner les projets
+de programme quant à leur pertinence et leur urgence pour les tâches de la Confédération. Il peut en outre demander l’avis du Conseil suisse de la science (CSS)10.11
 2 Il remet périodiquement au DEFR une sélection de propositions de nouveaux
 
 programmes.
-
 3 Le DEFR propose périodiquement au Conseil fédéral la réalisation de un à trois
 
 PNR. Il tient compte de l’enveloppe financière prévue dans le message FRI et fixée
 dans la convention de prestations avec le FNS pour chaque période de financement
 concernée.
-Art. 76
+Art. 712
 
 Dossiers de mise au concours et exécution des programmes
 
 1 Le FNS établit pour chaque programme un dossier de mise au concours conforme à
 
 la décision du Conseil fédéral.
-
 2 Il crée pour chaque programme un comité de direction ou met en place une autre
 
 structure de direction appropriée.
-
 3 Le SEFRI désigne pour chaque programme des représentants de l’administration
 
 fédérale (observateurs) qui seront chargés de la circulation de l’information et du
 transfert du savoir entre le programme et les offices concernés.
-
 4 Le DEFR approuve le dossier de mise au concours. Il peut déléguer cette compé-
 
 tence au SEFRI. Les services intéressés de l’administration fédérale sont consultés
 avant toute approbation.
-
 5 Le FNS publie la mise au concours, évalue les propositions de projet déposées et
 
 décide des projets à exécuter dans le cadre des programmes.
@@ -265,6 +270,23 @@ de l’économie et de la société sur l’état d’avancement des travaux des
 
 dans quelle mesure les objectifs du PNR ont été atteints.
 
+10
+11
+12
+
+4
+
+Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
+(RO 2016 3565).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
+(RO 2016 3565).
+
+O sur l’encouragement de la recherche et de l’innovation
+
+420.11
+
 5 Après consultation du FNS, le SEFRI décide s’il y a lieu d’évaluer l’impact d’un
 
 PNR terminé ou de l’instrument des PNR en tant que tel. Il arrête les modalités de
@@ -276,18 +298,7 @@ Dispositions d’exécution
 Le DEFR règle dans une ordonnance les détails de la procédure applicable au tri et à
 l’examen des thèmes pour les PNR ainsi que pour l’évaluation de l’impact.
 
-6
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
-(RO 2016 3565).
-
-O sur l’encouragement de la recherche et de l’innovation
-
 Section 3
-
-420.11
 
 Pôles de recherche nationaux du FNS
 (art. 10, al. 2, let. c, LERI)
@@ -312,7 +323,6 @@ non académiques.
 2 Seuls les établissements de recherche du domaine des hautes écoles peuvent être
 
 institution hôte.
-
 3 Seule peut être institution hôte unique d’un PRN donné une institution capable
 
 d’en remplir en compétence propre tous les objectifs visés à l’al. 4.
@@ -340,7 +350,12 @@ Durée
 1 Un PRN est établi pour une durée maximale de douze ans.
 2 La durée est divisée en périodes de financement de quatre ans au maximum.
 
+5
+
+420.11
 Art. 12
+
+Encouragement de la recherche et de l’innovation
 
 Organisation
 
@@ -364,17 +379,12 @@ c.
 
 la gestion opérationnelle du pôle de recherche et le contrôle des ressources
 financières.
-5
-
-420.11
-
-Encouragement de la recherche et de l’innovation
 
 3 Les institutions hôtes optimisent et renforcent leurs structures de recherche dans les
+
 domaines de recherche respectifs du PRN. Elles contribuent, sur leurs fonds propres
 et à hauteur adéquate, au financement du pôle de recherche, notamment pour la
 direction du pôle.
-
 Art. 13
 
 Procédure de sélection et de décision
@@ -389,7 +399,6 @@ sens des buts visés à l’art. 10, al. 4. A cette fin, il fait appel à des ex
 4 Il recommande au SEFRI la réalisation d’un choix de requêtes jugées de haut
 
 niveau scientifique et structurel.
-
 5 Le SEFRI opère l’évaluation des requêtes sous l’angle de la politique de la re-
 
 cherche et de la politique des hautes écoles. Dans le cadre de la procédure de sélection et de décision:
@@ -405,7 +414,8 @@ l’importance du projet pour les tâches de la Confédération;
 
 c.
 
-il sollicite l’avis de la CTI quant à l’importance du projet pour l’encouragement de l’innovation;
+il sollicite l’avis d’Innosuisse quant à l’importance du projet pour
+l’encouragement de l’innovation;
 
 d.
 
@@ -413,13 +423,20 @@ il s’entend avec le FNS sur les conditions financières et structurelles;
 
 e.
 
-il sollicite l’avis du CSSI quant à l’évaluation globale du projet;
+il sollicite l’avis du CSS quant à l’évaluation globale du projet;
 
 6 Il fait une proposition motivée au DEFR concernant l’établissement de PRN.
 7 Le DEFR décide de l’établissement des PRN et fixe pour chaque PRN les condi-
 
 tions et les enveloppes financières pour la première période de subventionnement.
+
+6
+
+O sur l’encouragement de la recherche et de l’innovation
+
 Art. 14
+
+420.11
 
 Notification des décisions
 
@@ -436,13 +453,6 @@ Contrat PRN
 1 Le FNS, les institutions hôtes et la direction du pôle de recherche concluent un
 
 contrat PRN pour chaque période de subventionnement.
-
-6
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
-
 2 Il soumet, avant signature, le contrat du PRN au SEFRI pour approbation. Celui-ci
 
 examine les dispositions prises concernant le respect de l’enveloppe financière
@@ -458,7 +468,6 @@ sur la base d’une demande de poursuite du financement émanant de la direction
 pôle de recherche. Une telle demande doit être accompagnée d’une lettre de soutien
 des institutions hôtes, dans laquelle ces dernières garantissent leur dotation financière du pôle de recherche et leurs mesures de développement structurelles. Le FNS
 prend sa décision en tenant également compte des résultats de son évaluation intermédiaire.
-
 3 En cas d’approbation de la demande de prolongation par le FNS, un nouveau
 
 contrat au sens de l’art. 15 est conclu pour la nouvelle période de subventionnement.
@@ -469,12 +478,10 @@ Monitorage, présentation des rapports et évaluation
 1 Le FNS veille à assurer un contrôle suivi des PRN. Il institue un comité d’accom-
 
 pagnement international pour le monitorage de chaque pôle de recherche.
-
 2 Il établit pour chaque PRN arrivé à son terme un rapport final. Celui-ci comprend
 
 le bouclement financier ainsi qu’un rapport sur les résultats scientifiques et structurels. A cette fin, il prévoit une évaluation finale des objectifs principaux poursuivis
 par le PRN. Il s’appuie pour cela sur les rapports finaux correspondants de la direction du PRN et sur l’évaluation du comité d’accompagnement international.
-
 3 Le SEFRI décide, après consultation du FNS, s’il y a lieu de mener une évaluation
 
 de plus grande ampleur de l’impact du PNR ou de la série de PRN arrivant à terme
@@ -487,6 +494,12 @@ Abandon d’un PRN
 1 Si le FNS n’approuve pas la demande de reconduction d’un PRN, il demande au
 
 DEFR d’abandonner le PRN.
+7
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
 2 Avant la fin d’une période de financement, le DEFR décide si le PRN sera recon-
 
 duit pour une nouvelle période. La procédure de décision est régie par analogie par
@@ -494,17 +507,9 @@ l’art. 13, al. 2 à 7.
 3 Si les circonstances le commandent, le DEFR peut, sur proposition du FNS, déci-
 
 der d’abandonner un PRN en cours de période de financement.
-
 4 En cas d’abandon d’un PRN, le FNS assure pendant douze mois au maximum un
 
 financement permettant de conclure le pôle.
-
-7
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
 Art. 19
 
 Procédure
@@ -524,7 +529,6 @@ Procédure de demande et d’évaluation; décision
 1 Les établissements de recherche soumettent leurs demandes de contributions au
 
 SEFRI.
-
 2 La demande doit comprendre:
 
 a.
@@ -551,16 +555,20 @@ aux institutions de recherche
 1 Les taux de contribution au sens de l’art. 15, al. 5, LERI et les taux de contribution
 
 déterminants au cas par cas font office de valeur moyenne pour la période FRI.
-
 2 La participation financière des cantons, d’autres collectivités publiques, des hautes
 
 écoles ou du secteur privé peut prendre la forme de prestations en espèces ou de
 prestations en nature.
 
+8
+
+O sur l’encouragement de la recherche et de l’innovation
+
+420.11
+
 3 Seules les hautes écoles ont la possibilité de fournir une participation financière
 
 exclusivement sous forme de prestations en nature.
-
 4 Les prestations en nature doivent en outre pouvoir être clairement identifiables
 
 comme recettes de l’infrastructure de recherche ou de l’institution de recherche.
@@ -572,25 +580,19 @@ compétences technologiques
 1 Les taux de contribution au sens de l’art. 15, al. 5. LERI et les taux de contribution
 
 déterminants au cas par cas font office de valeur moyenne pour la période FRI.
-8
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
-
 2 La participation financière des cantons, d’autres collectivités publiques, des hautes
+
 écoles ou du secteur privé et les contributions de l’économie issues de coopérations
 de recherche et développement peuvent prendre la forme de prestations en espèces
 ou de prestations en nature.
 3 Seules les hautes écoles ont la possibilité de fournir une participation financière
 
 exclusivement sous forme de prestations en nature.
-
 4 Les prestations en nature doivent en outre pouvoir être clairement identifiables
 
 comme recettes du centre de compétences technologiques.
-
 5 Les nouveaux domaines d’activité au sens de l’art. 15, al. 6, LERI doivent être
+
 d’importance nationale et se distinguer des PRN existants d’autres établissements de
 recherche du domaine des hautes écoles.
 6 Dans le cadre du développement de nouveaux domaines d’activité, les éventuels
@@ -620,22 +622,23 @@ cours du projet;
 c.
 
 il ne fournit à la start-up ni prestation en espèces, ni prestation en nature non
-indemnisée; cependant il peut, à titre gracieux, transférer à la start-up concernée la propriété intellectuelle générée par le projet de recherche ainsi que
-les droits d’utilisation s’y rapportant;
+indemnisée; cependant il peut, à titre gracieux, transférer à la start-up con-
 
+9
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
+cernée la propriété intellectuelle générée par le projet de recherche ainsi que
+les droits d’utilisation s’y rapportant;
 d.
 
 il fait apparaître dans les comptes les revenus issus des ventes de brevet, des
 redevances de licence et des cessions de participations à des start-up et
 prouve leur réinvestissement dans l’exploitation ordinaire.
 
-9
-
-420.11
-
 Section 2
-
-Encouragement de la recherche et de l’innovation
 
 Recherche de l’administration
 (art. 16 LERI)
@@ -648,7 +651,6 @@ Moyens alloués à la recherche de l’administration
 
 coûts de recherche indirects au sens de l’art. 39 sont fixés dans le cadre de contrats
 ou de décisions.
-
 2 En cas de recherche contractuelle, l’administration fédérale couvre les dépenses
 
 nécessaires à l’exécution du contrat.
@@ -661,15 +663,12 @@ recherche de l’administration
 
 nation interdépartemental pour la recherche de l’administration prend en compte les
 principes de l’assurance qualité des organes d’encouragement.
-
-2 Dans les contrats ou décisions relatifs au domaine de la recherche de l’administra-
-
-tion, les services de la Confédération règlent les droits sur les résultats de la recherche ainsi que leur utilisation.
+2 Dans les contrats ou décisions relatifs au domaine de la recherche de l’administration, les services de la Confédération règlent les droits sur les résultats de la recherche ainsi que leur utilisation.
 
 Chapitre 3
 
 Encouragement de l’innovation
-(art. 18 à 25 LERI)
+(art. 18 à 25 LERI; art. 23 LASEI)13
 
 Art. 26
 
@@ -680,10 +679,30 @@ Bases de l’encouragement de l’innovation
 
 stratégie en matière de politique d’innovation, et les soumet au Conseil fédéral dans
 le cadre du message FRI.
+2 Il coordonne cette activité avec Innosuisse et d’autres services fédéraux et veille à
 
-2 Il coordonne cette activité avec d’autres services fédéraux, notamment avec la CTI
-et le SECO, et veille à intégrer l’économie et les organes des hautes écoles de manière appropriée.
+intégrer l’économie et les organes des hautes écoles de manière appropriée.14
 
+13
+14
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+
+O sur l’encouragement de la recherche et de l’innovation
+
+Art. 26a15
+
+420.11
+
+Siège d’Innosuisse
+(art. 1, al. 5, LASEI)
+
+Innosuisse a son siège à Berne.
 Art. 27
 
 Evaluation de l’encouragement de l’innovation
@@ -692,45 +711,16 @@ Evaluation de l’encouragement de l’innovation
 1 Le SEFRI assure l’évaluation de l’impact et de l’efficacité de l’encouragement de
 
 l’innovation.
-
 2 Il en présente les résultats au Conseil fédéral sous forme de rapport quadriennal
 
 dans le cadre du message FRI.
-Art. 28
-
-Monitorage, controlling et évaluation par la CTI
-(art. 24, al. 7, LERI)
-
-1 La CTI effectue le monitorage et le controlling des mesures qu’elle soutient.
-
-10
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
-
-2 Le rapport d’activité annuel rédigé à l’attention du Conseil fédéral comprend
-notamment:
-
-a.
-
-la manière dont elle a mis en œuvre les directives stratégiques de la Confédération;
-
-b.
-
-des données concernant les effets de son activité d’encouragement sur
-l’économie nationale;
-
-c.
-
-une vue d’ensemble de toutes les demandes et de tous les projets.
-
+Art. 2816
 Art. 29
 
-Contributions de la CTI en faveur de projets d’innovation
-(art.19 et 24, al. 2, let. a, LERI)
+Contributions d’Innosuisse en faveur de projets d’innovation
+(art. 19 LERI)17
 
-La CTI soutient des projets d’innovation par des contributions pour autant que les
+Innosuisse soutient des projets d’innovation par des contributions pour autant que les
 partenaires chargés de la mise en valeur attestent qu’une mise en valeur efficace des
 résultats de la recherche en faveur de l’économie ou de la société peut être escomptée. Elle tient compte:
 a.
@@ -752,9 +742,15 @@ Art. 30
 Participation du partenaire chargé de la mise en valeur
 (art. 19, al. 2, let. d, LERI)
 
-1 La CTI peut, à titre exceptionnel, fixer la participation du partenaire chargé de la
+1 Innosuisse peut, à titre exceptionnel, fixer la participation du partenaire chargé de
 
-mise en valeur au coût total du projet à moins de 50 %:
+la mise en valeur aux coûts du projet à moins de 50 %:18
+
+15
+16
+17
+18
+
 a.
 
 si la réalisation du projet est particulièrement risquée et que dans le même
@@ -766,97 +762,28 @@ b.
 si les résultats attendus ne profitent pas uniquement au partenaire chargé de
 la mise en valeur, mais également à un large cercle d’utilisateurs qui ne participent pas au projet, ou
 
+Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+
+11
+
+420.11
 c.
+
+Encouragement de la recherche et de l’innovation
 
 si la participation du partenaire chargé de la mise en valeur, complétée par
 un financement de tiers qui ne comprend aucun fond fédéral, correspond au
 moins à une participation pour moitié aux coûts du projet.
 
-2 …7
+2 …19
 
-7
-
-Introduit par le ch. I de l’O du 3 juin 2016, en vigueur du 1er janv. 2016 au 31 déc. 2016
-(RO 2016 1843).
-
-11
-
-420.11
-Art. 31
-
-Encouragement de la recherche et de l’innovation
-
-Règlement des contributions de la CTI
-(art. 23, al. 1, let. b, LERI)
-
-Le règlement des contributions de la CTI doit notamment régler les éléments suivants:
-a.
-
-la participation de partenaires chargés de la mise en valeur à des projets
-d’innovation;
-
-b.
-
-l’encouragement de projets sans partenaires chargés de la mise en valeur;
-
-c.
-
-le calcul du financement de projet et de la contribution aux coûts de recherche indirects;
-
-d.
-
-l’encouragement de l’entrepreneuriat ainsi que de la création et du développement d’entreprises dont les activités sont basées sur la science;
-
-e.
-
-l’encouragement du transfert de savoir et de technologie entre les hautes
-écoles et l’économie;
-
-f.
-
-la procédure d’octroi de contributions et d’autres types de soutien.
-
-Art. 32
-
-Coopérations avec des organisations d’encouragement étrangères
-(art. 24, al. 5, LERI)
-
-1 Pour soutenir les partenaires de recherche suisses dans des projets d’innovation
-
-transnationaux, la CTI peut mettre au concours de programmes et conduire des
-évaluations de projets conjointement avec des organisations d’encouragement étrangères.
-
-2 Elle peut octroyer une partie de la contribution destinée à l’ensemble du projet à
-des travaux de projet d’un partenaire de recherche étranger:
-
-a.
-
-si les compétences de recherche correspondantes ne sont pas disponibles en
-Suisse;
-
-b.
-
-si le partenaire de recherche étranger fournit la preuve qu’il dispose des
-compétences nécessaires pour atteindre les objectifs du projet; et
-
-c.
-
-si la majeure partie des travaux est exécutée par le partenaire de recherche
-suisse.
-
-3 Dans les projets d’innovation transnationaux, le partenaire de recherche suisse
-
-ayant droit aux contributions est responsable de la gestion administrative de la
-contribution suisse pour l’ensemble du projet.
-4 Pour le reste, les dispositions applicables aux projets sans partenaire de recherche
-
-étranger s’appliquent également aux projets d’innovation transnationaux.
-
-12
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
+Art. 31 et 3220
 
 Chapitre 4
 Contributions pour l’indemnisation des coûts de recherche indirects
@@ -867,17 +794,17 @@ Art. 33
 But des contributions aux coûts de recherche indirects
 
 Les contributions aux coûts de recherche indirects représentent une compensation
-partielle des coûts encourus par les institutions en relation avec les projets de recherche soutenus par le FNS, la CTI et l’administration fédérale au titre de
+partielle des coûts encourus par les institutions en relation avec les projets de recherche soutenus par le FNS, Innosuisse et l’administration fédérale au titre de
 l’encouragement de la recherche et de l’innovation.
 Art. 34
 
 Rapport et contrôle
 
-1 Pour chaque période de subventionnement, le FNS et la CTI remettent au SEFRI
+1 Pour chaque période de subventionnement, le FNS et Innosuisse remettent au
 
-un rapport sur les contributions versées au titre de coûts de recherche indirects. Ils
-rendent notamment compte de la répartition des contributions par institutions bénéficiaires, par instruments d’encouragement et par domaines de recherche.
+SEFRI un rapport sur les contributions versées au titre de coûts de recherche indirects. Ils rendent notamment compte de la répartition des contributions par institutions bénéficiaires, par instruments d’encouragement et par domaines de recherche.
 2 Dans le cadre de sa fonction de contrôle, le SEFRI approuve le rapport après avoir
+
 vérifié le respect du taux maximum de contribution fixé dans l’arrêté financier.
 3 Les unités de l’administration fédérale présentent un rapport selon l’art. 52, LERI.
 
@@ -902,6 +829,19 @@ b.
 du taux de contribution maximum fixé par le Parlement dans l’arrêté financier correspondant.
 
 2 Il alloue les contributions par voie de décision.
+19
+20
+
+12
+
+Introduit par le ch. I de l’O du 3 juin 2016, en vigueur du 1er janv. 2016 au 31 déc. 2016
+(RO 2016 1843).
+Abrogés par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
+
+O sur l’encouragement de la recherche et de l’innovation
+
+420.11
+
 3 Les contributions sont versées en deux tranches égales, au terme du premier et du
 
 troisième trimestre de l’année civile.
@@ -921,25 +861,17 @@ b.
 le remboursement des contributions dans des cas motivés tels que l’abandon
 d’un projet.
 
-13
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
 2 Le règlement est soumis à l’approbation du Conseil fédéral.
 
 Section 3
+Contributions d’Innosuisse aux coûts de recherche indirects
+(art. 23, al. 2, LERI)21
 
-Contributions aux coûts de recherche indirects de la CTI
-
-Art. 378
+Art. 3722
 
 Calcul, allocation et versement
 
-(art. 24, al. 3, 2e phrase, LERI)
-
-1 La CTI calcule les contributions aux coûts de recherche indirects à partir des
+1 Innosuisse calcule les contributions aux coûts de recherche indirects à partir des
 
 contributions de projet qu’elle a autorisés durant l’année en cours et dans le cadre:
 a.
@@ -954,12 +886,27 @@ du taux de contribution maximum fixé par le Parlement dans l’arrêté financi
 3 Les contributions sont versées en même temps que les contributions aux coûts de
 
 recherche directs.
-Art. 389
+Art. 3823
 
-Règlement
+Ordonnance sur les contributions
 
-La CTI définit les modalités de l’allocation de contributions aux coûts de recherche
-indirects dans son règlement des contributions.
+Innosuisse définit les modalités de l’allocation de contributions aux coûts de recherche indirects dans son ordonnance sur les contributions.
+
+21
+22
+23
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+En vigueur depuis le 1er janv. 2017.
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+
+13
+
+420.11
+
+Encouragement de la recherche et de l’innovation
 
 Section 4
 Contributions aux coûts de recherche indirects dans la recherche
@@ -968,26 +915,14 @@ de l’administration
 
 Art. 39
 1 L’administration fédérale mentionne séparément les contributions pour les mesures
+
 au sens de l’art. 16, al. 2, let. b et c, LERI dans ses décisions.
 2 Les contributions sont calculées sur la base du taux de contribution maximum fixé
 
 par le Parlement pour les contributions aux coûts de recherche indirects du FNS.
-
 3 Les contributions sont versées en même temps que les contributions aux coûts de
 
 recherche directs.
-
-8
-9
-
-14
-
-En vigueur depuis le 1er janv. 2017.
-En vigueur depuis le 1er janv. 2017.
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
 
 Chapitre 5
 Mesures relatives à l’encouragement de la mise en valeur des résultats
@@ -1006,6 +941,11 @@ sens de l’art. 27, al. 1 et 2, LERI.
 2 Si les organes d’encouragement prennent un décision au sens de l’al. 1, les règles
 
 suivantes s’appliquent:
+
+24
+
+14
+
 a.
 
 les chercheurs qui, dans l’exercice de leurs activités financées par la Confédération, obtiennent des résultats productifs de droits de propriété intellectuelle, ont l’obligation d’en informer l’établissement de recherche du domaine des hautes écoles auquel ils sont rattachés;
@@ -1019,15 +959,21 @@ c.
 
 si l’établissement de recherche du domaine des hautes écoles exploite les
 droits sur les résultats de recherches, il verse aux chercheurs une rétribution
-équitable conformément à l’art. 332, al. 4, du code des obligations10; les dispositions spéciales sont réservées;
+équitable conformément à l’art. 332, al. 4, du code des obligations24; les dispositions spéciales sont réservées;
 
 d.
 
 si l’établissement de recherche du domaine des hautes écoles ne prend pas
 de mesures pour la mise en valeur des droits de propriété intellectuelle dans
+
+RS 220
+
+O sur l’encouragement de la recherche et de l’innovation
+
+420.11
+
 le délai convenu suivant l’annonce faite par les chercheurs, ceux-ci peuvent
 exiger la rétrocession de ces droits;
-
 e.
 
 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
@@ -1041,27 +987,16 @@ concerné; l’art. 41 demeure réservé.
 de recherche sans but lucratif situé en dehors du domaine des hautes écoles ne
 remplit pas les obligations liées à l’octroi de la contribution fédérale pour l’exploitation des résultats de recherches, les organes d’encouragement peuvent réduire les
 contributions octroyées ou exiger le remboursement des contributions déjà versées.
-
-10
-
-RS 220
-
-15
-
-420.11
 Art. 41
-
-Encouragement de la recherche et de l’innovation
 
 Réglementation concernant la propriété intellectuelle et les droits
 d’utilisation dans les projets d’innovation
 
-1 La CTI décide pour chaque demande de lier ou non l’octroi de contributions à la
+1 Innosuisse décide pour chaque demande de lier ou non l’octroi de contributions à
 
-condition que les partenaires chargés de la recherche et les partenaires chargés de la
-mise en valeur passent une convention sur la propriété intellectuelle et les droits
+la condition que les partenaires chargés de la recherche et les partenaires chargés de
+la mise en valeur passent une convention sur la propriété intellectuelle et les droits
 d’utilisation.
-
 2 La convention visée à l’al. 1 doit régler:
 
 a.
@@ -1090,19 +1025,20 @@ les obligations quant au maintien du secret et les droits relatifs aux publicati
 
 d’utiliser et de mettre en valeur gratuitement des résultats issus du projet
 d’innovation dans leurs produits ou services. Ce droit doit être stipulé dans la convention.
-
 4 Les droits d’utilisation et de mise en valeur des partenaires au sens de l’al. 3 peu-
 
 vent être exclusifs si la situation sur le marché du partenaire chargé de la mise en
 valeur l’exige. La convention tient compte des intérêts des partenaires chargés de la
 recherche.
-
 5 Lors de la fixation d’une indemnisation pour l’utilisation et la mise en valeur
 
 exclusives des résultats du projet d’innovation par un partenaire chargé de la mise en
 valeur, on veille notamment à ce que:
+15
 
-16
+420.11
+
+Encouragement de la recherche et de l’innovation
 
 a.
 
@@ -1115,11 +1051,7 @@ l’indemnisation due ne compromette pas la réussite de la mise en valeur des
 résultats du projet; dans le cas contraire, le partenaire chargé de la mise en
 valeur est tenu de fournir des explications.
 
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
-
-Chapitre 5a11
+Chapitre 5a25
 Communication des données par les institutions chargées
 d’encourager la recherche
 (art. 9 LERI)
@@ -1148,7 +1080,7 @@ l’évaluation de l’utilisation des fonds de tiers.
 
 3 Les données sensibles et les profils de la personnalité au sens de l’art. 3, let. c et d,
 
-de la loi fédérale du 19 juin 1992 sur la protection des données12 ne sont pas rendus
+de la loi fédérale du 19 juin 1992 sur la protection des données26 ne sont pas rendus
 accessibles en ligne.
 
 Chapitre 6 Coopération internationale
@@ -1164,30 +1096,28 @@ Accords et déclarations d’intention
 1 Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale
 
 dans les domaines de la recherche et de l’innovation, des accords internationaux de
+
+25
+26
+
+16
+
+Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1843).
+RS 235.1
+
+O sur l’encouragement de la recherche et de l’innovation
+
+420.11
+
 portée mineure au sens de l’art. 7a, al. 2, de la loi du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration13. Des dispositions spéciales sont réservées.
+du gouvernement et de l’administration27. Des dispositions spéciales sont réservées.
 2 En vertu de la compétence visée à l’al. 1, le DEFR est autorisé à conclure des
 
 déclarations d’intention relatives à l’encouragement de la coopération internationale
 dans les domaines de la recherche et de l’innovation, notamment dans le cadre de la
 Coopération européenne dans le domaine de la recherche scientifique et technique
 (COST).
-
-11
-12
-13
-
-Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1843).
-RS 235.1
-RS 172.010
-
-17
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
 3 Il peut déléguer au SEFRI les compétences visées aux al. 1 et 2.
 
 Art. 43
@@ -1201,16 +1131,11 @@ ration internationale dans les domaines de la recherche et de l’innovation, à
 de la réélection ou du renouvellement des délégations suisses dans les comités
 d’organisations internationales, de programmes internationaux et de projets de
 coopération internationaux.
-
 2 Il invite les autres services de la Confédération ou les organes de recherche qui, de
 
 par leur domaine d’activité, pourraient être intéressés à siéger dans des délégations,
 à proposer des membres de délégation et des experts.
-Art. 44
-
-Représentation au sein du Comité COST
-
-Le SEFRI représente la Suisse au Comité des hauts fonctionnaires COST.
+Art. 4428
 
 Section 2
 Contributions visant à encourager la participation de la Suisse
@@ -1242,13 +1167,23 @@ d’utiliser les infrastructures d’organisations scientifiques internationales
 
 nant la participation aux programmes-cadres de recherche de l’Union européenne
 sont réservés.
+27
+28
+
+RS 172.010
+Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
+
+17
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
 Art. 46
 
 Conditions et calculs des contributions
 
 1 Les contributions sont octroyées aux institutions et aux organisations si le projet:
-
-18
 
 a.
 
@@ -1259,11 +1194,7 @@ b.
 ne peut être financé d’une autre manière et que la participation de la Suisse
 n’est possible qu’avec une aide financière de la Confédération;
 
-O sur l’encouragement de la recherche et de l’innovation
-
 c.
-
-420.11
 
 est porté par une institution ou une organisation garantissant une utilisation
 efficace des contributions et une charge administrative réduite.
@@ -1317,46 +1248,28 @@ Décision
 2 Le DEFR décide des contributions de plus d’un million de francs. Le SEFRI dé-
 
 pose une demande.
+3 Pour les contributions dépassant deux millions de francs, l’approbation du Dépar-
 
-3 Pour les contributions dépassant deux millions de francs, l’approbation du Département fédéral des finances doit être obtenue au préalable. Si un accord ne peut être
+tement fédéral des finances doit être obtenue au préalable. Si un accord ne peut être
 trouvé, le Conseil fédéral décide à la demande du DEFR.
 4 Les contributions peuvent être octroyées par voie de décision ou dans le cadre
 
 d’accords.
-Art. 5014
 
-Information et conseil
+18
 
-1 Le SEFRI peut informer les organes de recherche, les organisations et les entre-
+O sur l’encouragement de la recherche et de l’innovation
 
-prises ayant leur siège en Suisse des activités soutenues par la Confédération concernant les programmes et projets internationaux se déroulant hors des programmes14
-
-Nouvelle teneur selon le ch. II de l’O du 1er nov. 2017, en vigueur depuis le 1er déc. 2017
-(RO 2017 6029).
-
-19
+Art. 5029
 
 420.11
 
-Encouragement de la recherche et de l’innovation
+Information et conseil
 
-cadres de l’Union européenne pour la recherche et l’innovation et du domaine de
-compétences de la CTI ; il peut les conseiller dans l’élaboration et le dépôt des
-requêtes.
-2 Il peut allouer des contributions à des institutions et des organisations sans but
-
-lucratif pour leurs activités d’information et de conseil au sens de l’art. 29, al. 1,
-let. f, LERI.
-3 Il fixe le montant annuel maximal des contributions visées à l’al. 2 par voie de
-
-contrat ou de décision dans la limite des moyens disponibles. Il tient compte des
-frais de personnel, de matériel et d’infrastructure (frais de voyage inclus) occasionnés par les activités d’information et de conseil ainsi que des autres financements
-perçus de la part des collectivités publiques ou de tiers.
-
-4 Les contributions sont allouées pour quatre ans au maximum. Le soutien peut être
-
-prolongé une ou plusieurs fois pour une durée maximale de quatre ans. Le droit aux
-contributions est réexaminé avant chaque prolongation.
+Le SEFRI peut informer les organes de recherche, les organisations et les entreprises
+domiciliées en Suisse sur les activités soutenues par la Confédération concernant les
+programmes et projets internationaux et les conseiller dans l’élaboration et le dépôt
+de demandes.
 
 Section 3
 Contributions pour la coopération scientifique bilatérale en dehors des
@@ -1380,6 +1293,7 @@ communs, l’utilisation commune de laboratoires, l’attribution de titresconjo
 financement de bourses pour l’échange d’étudiants et de chercheurs, par des projets
 isolés et des activités pilotes.
 3 Les programmes et les projets sont soutenus si les pays partenaires garantissent la
+
 réciprocité.
 4 Il peut être dérogé au principe de la réciprocité si l’intérêt d’un projet pour la
 
@@ -1392,22 +1306,29 @@ Procédure pour les mises au concours communes avec les pays et
 régions prioritaires
 
 1 Le SEFRI institue pour les pays ou régions prioritaires des comités nationaux de
+
 pilotage pour l’évaluation des projets. Ceux-ci décident, le cas échéant en accord
 avec la leading house compétente au sens de l’al. 2, de l’orientation du programme
 de coopération du point de vue national.
-
-20
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
-
 2 Le SEFRI peut nommer pour chaque pays ou région prioritaire un établissement de
 
 recherche du domaine des hautes écoles (leading house), mandaté pour le pilotage et
 la mise en œuvre du programme de coopération. A cette fin, il consulte au préalable
-la Conférence des recteurs des hautes écoles suisses.15 Si, pour un pays ou une
+la Conférence des recteurs des hautes écoles suisses.30 Si, pour un pays ou une
 région prioritaire, aucune leading house n’a été nommée, le SEFRI prend les mesures et les décisions nécessaires.
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+En vigueur depuis le 1er janv. 2015
+
+19
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
 3 Le FNS est, sur mandat du SEFRI, responsable de la mise au concours des projets
 
 de coopération scientifique bilatérale et de leur évaluation, et décide sur la base des
@@ -1428,11 +1349,13 @@ Fixation des contributions, mandats de prestations
 pour chaque programme de coopération avec le pays ou la région prioritaire pour la
 mise en œuvre du programme pour chaque période de subventionnement.
 2 Le SEFRI conclut avec chaque leading house un contrat de prestations qui précise
+
 les objectifs de la coopération bilatérale, les prestations que doit fournir la leading
 house et la manière de rendre compte de l’utilisation de la contribution (reporting et
 controlling). Dans le contrat de prestations, le SEFRI peut transférer à la leading
 house une compétence décisionnelle pour le choix de projets et d’activités pilotes.
 3 Les détails des tâches du FNS et les contributions s’y rapportant sont fixés dans la
+
 convention de prestations avec le FNS.
 
 Chapitre 7
@@ -1450,9 +1373,6 @@ Politique scientifique extérieure
 
 fédéral conformément aux directives visées à l’art. 41, al. 3, LERI sur l’état et le
 développement de la politique scientifique extérieure suisse. Il tient compte:
-
-15
-
 a.
 
 des obligations de la Suisse liés aux accords internationaux;
@@ -1462,24 +1382,23 @@ b.
 des développements dans l’espace de recherche et d’innovation européen et
 non européen;
 
-En vigueur depuis le 1er janv. 2015
-
-21
-
-420.11
 c.
-
-Encouragement de la recherche et de l’innovation
 
 des mesures au sens de l’art. 29 LERI prises dans le cadre de la coopération
 internationale dans les domaines de la recherche et de l’innovation.
 
 2 Il coordonne cette activité avec les services responsables de la politique extérieure
 
-du Département fédéral des affaires étrangères (DFAE) et les autres services de la
-Confédération intéressés. Il consulte le FNS et la CTI, notamment en ce qui concerne les tâches qui leur sont déléguées respectivement aux art. 24, al. 4, et 30,
-LERI.
+du Département fédéral des affaires étrangères et les autres services de la Confédéra-
 
+20
+
+O sur l’encouragement de la recherche et de l’innovation
+
+420.11
+
+tion intéressés; il consulte le FNS et Innosuisse, notamment en ce qui concerne les
+tâches qui leur sont déléguées respectivement aux art. 30 LERI et 3, al. 3, LASEI.31
 3 Le Conseil fédéral prend acte du rapport visé à l’al. 1 et décide des mesures de
 
 coordination nécessaires.
@@ -1512,14 +1431,13 @@ les autres hautes écoles.
 
 2 Il consulte à cet effet les organes d’encouragement, les services fédéraux concernés
 
-et au besoin le CSSI et veille à la réalisation des expertises scientifiques nécessaires.
-
+et au besoin le CSS et veille à la réalisation des expertises scientifiques nécessaires.
 3 Il veille en outre à la cohérence entre la planification de la politique de recherche et
 
 d’innovation selon la LERI et la coordination de la politique des hautes écoles selon
 la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles
-(LEHE)16 dans les cas où un lien direct existe avec les domaines particulièrement
-onéreux au sens de la LEHE.17
+(LEHE)32 dans les cas où un lien direct existe avec les domaines particulièrement
+onéreux au sens de la LEHE.33
 4 Le Conseil fédéral prend connaissance du rapport et décide des mesures de coordi-
 
 nation nécessaires.
@@ -1530,23 +1448,26 @@ Projets d’encouragement nationaux
 1 Le DEFR coordonne la planification et l’exécution des projets d’encouragement
 
 nationaux au sens de l’art. 41, al. 5, LERI.
-
-16
-17
-
-22
-
-RS 414.20
-En vigueur depuis le 1er janv. 2015.
-
-O sur l’encouragement de la recherche et de l’innovation
-
-420.11
-
 2 Il coordonne ces projets et la procédure de planification ordinaire (art. 58 et 59) et
 
 veille à ce que les propositions de mesures d’encouragement soient faites dans les
 messages FRI périodiques.
+
+31
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
+RS 414.20
+En vigueur depuis le 1er janv. 2015.
+
+21
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
 Art. 57
 
 Comité interdépartemental de coordination de la recherche de
@@ -1567,7 +1488,7 @@ de l’Administration fédérale des finances.
 2 Les membres du comité représentent les directions des offices fédéraux respectifs.
 
 Leur nomination relève de ces derniers.
-3 Des représentants du FNS, de la CTI et du Conseil des EPF prennent part aux
+3 Des représentants du FNS, d’Innosuisse et du Conseil des EPF prennent part aux
 
 séances du comité avec voix consultative.
 4 Le comité est dirigé par le Secrétaire d’Etat à la formation, à la recherche et à
@@ -1617,16 +1538,16 @@ la recherche
 1 Chaque institution chargée d’encourager la recherche vérifie la validité de son
 
 programme pluriannuel lorsqu’elle établit son plan d’encouragement annuel. Les
-23
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
 écarts par rapport aux conventions de prestations basées sur les programmes pluriannuels doivent être motivés.
 2 Le plan d’encouragement indique la façon dont les fonds doivent être utilisés au
 
 cours de l’année à venir. Les montants sont exprimés en francs et en pour-cent des
+22
+
+O sur l’encouragement de la recherche et de l’innovation
+
+420.11
+
 dépenses totales; les montants correspondants des deux années précédentes sont
 mentionnés à titre de comparaison. L’encouragement projeté doit être motivé.
 
@@ -1639,28 +1560,25 @@ Art. 60
 1 Les organes d’encouragement exigent, dans le cadre de la procédure de demande,
 
 des informations sur la contribution des projets au développement durable.
-
 2 Les institutions chargées d’encourager la recherche et l’administration fédérale
 
 rendent compte, dans leurs rapports au sens de l’art. 52 LERI, de l’intégration des
 objectifs de la Confédération en matière de développement durable de la société, de
-l’économie et de l’environnement dans leur activité d’encouragement; la CTI en fait
-de même dans son rapport d’activité.
+l’économie et de l’environnement dans leur activité d’encouragement; Innosuisse en
+fait de même dans son rapport de gestion selon l’art. 7, al. 1, let. o, LASEI.34
 
 Chapitre 8
 
-Conseil suisse de la science et de l’innovation
+Conseil suisse de la science
 (art. 54 et 55 LERI)
 
 Art. 61
-1 Le Conseil suisse de la science et de l’innovation (CSSI) est une commission
+1 Le CSS est une commission consultative permanente au sens de l’art. 8a, al. 2 de
 
-consultative permanente au sens de l’art. 8a, al. 2 de l’ordonnance du 25 novembre
-1998 sur l’organisation du gouvernement et de l’administration18. Il est rattaché
-administrativement au DEFR.
-
+l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
+l’administration35. Il est rattaché administrativement au DEFR.
 2 Il gère son propre secrétariat.
-3 Les charges de fonctionnement du CSSI sont inscrites au budget du SEFRI.
+3 Les charges de fonctionnement du CSS sont inscrites au budget du SEFRI.
 
 Chapitre 9
 
@@ -1673,40 +1591,45 @@ Abrogation et modification d’autres actes
 1 L’ordonnance
 
 du 10 juin 1985 sur l’encouragement de la recherche et de
-l’innovation19 est abrogée.
+l’innovation36 est abrogée.
 
 2 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-18
-19
+…37
 
-24
+34
+35
+36
+37
 
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6607).
 RS 172.010.1
 [RO 1985 775, 1996 1807, 2000 187 art. 21 ch. 3 1861, 2004 4263 4871, 2008 683 4617
 5747 annexe ch. 8, 2010 5461, 2011 3151 4541, 2012 3631 ch. I 8, 2013 2641]
+Les mod. peuvent être consultées au RO 2013 4593.
 
-O sur l’encouragement de la recherche et de l’innovation
+23
 
 420.11
-
-…20
 Art. 63
+
+Encouragement de la recherche et de l’innovation
 
 Dispositions transitoires
 
-1 Pour l’octroi de contributions aux coûts de recherche indirects de la CTI, ainsi que
+1 Pour l’octroi de contributions aux coûts de recherche indirects d’Innosuisse, ainsi
 
-pour les détails concernant le calcul des contributions, sont valables, jusqu’à l’entrée
-en vigueur des dispositions concernant le financement et les contributions selon les
-chap. 7 et 8 LEHE21 et au plus tard jusqu’au 31 décembre 2016, le droit en vigueur
-au sens de l’art. 10s, al. 6 et 7, annexe comprise, et la disposition transitoire du
-24 novembre 2010 de l’ordonnance du 10 juin 1985 sur l’encouragement de la
-recherche et de l’innovation s’y rapportant22.
+que pour les détails concernant le calcul des contributions, sont valables, jusqu’à
+l’entrée en vigueur des dispositions concernant le financement et les contributions
+selon les chap. 7 et 8 LEHE38 et au plus tard jusqu’au 31 décembre 2016, le droit en
+vigueur au sens de l’art. 10s, al. 6 et 7, annexe comprise, et la disposition transitoire
+du 24 novembre 2010 de l’ordonnance du 10 juin 1985 sur l’encouragement de la
+recherche et de l’innovation s’y rapportant39.
 2 Jusqu’à l’entrée en vigueur des chap. 1 à 5 LEHE, l’art. 52, al. 2, 2e phrase, a la
 teneur suivante:
 
-…23
+…40
 Art. 64
 
 Entrée en vigueur
@@ -1714,29 +1637,20 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2014, sous réserve des al. 2
 
 et 3.
-
-2 L’art. 55, al. 3, entre en vigueur en même temps que les chap. 1 à 5 LEHE24.
+2 L’art. 55, al. 3, entre en vigueur en même temps que les chap. 1 à 5 LEHE41.
 3 Les art. 37 et 38 entrent en vigueur en même temps que les dispositions concernant
 
 le financement et les contributions fédérales selon les chap. 7 et 8 LEHE, mais au
 plus tard le 1er janvier 2017.
 
-20
-21
-22
-23
+38
+39
+40
+41
+
 24
 
-Les mod. peuvent être consultées au RO 2013 4593.
 RS 414.20
 RO 2010 5461
 Phrase insérée dans ledit art. jusqu’au 31 déc. 2014.
 RS 414.20; en vigueur depuis le 1er janv. 2015.
-
-25
-
-420.11
-
-26
-
-Encouragement de la recherche et de l’innovation
