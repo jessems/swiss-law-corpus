@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49592/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Gemeindegesetz des Kantons Graubünden
-Vom 28. April 1974 (Stand 1. Januar 2016)
+Vom 28. April 1974 (Stand 1. Januar 2018)
 
 Vom Volke angenommen am 28. April 19741)
 
@@ -1135,7 +1135,11 @@ Art. 89 *
 Schliessen sich zwei oder mehrere politische Gemeinden zusammen, müssen sich
 auch die Bürgergemeinden deckungsgleich zusammenschliessen. *
 2
-Das Bürgerrecht richtet sich nach der politischen Gemeinde. *
+Das Bürgerrecht richtet sich nach der politischen Gemeinde. Personen mit Bürgerrecht der sich zusammenschliessenden Gemeinden erhalten das Bürgerrecht der neuen politischen Gemeinde. *
+2bis
+Sie können innerhalb von drei Jahren nach Inkrafttreten des Zusammenschlusses
+gegen Gebühr beantragen, dass im Personenstandsregister hinter dem neuen Bürgerrecht in Klammern der Name einer früheren Heimatgemeinde als Hinweis auf die
+Herkunft eingetragen wird. *
 3
 Lösen sich die Bürgergemeinden im Zuge eines Zusammenschlusses der politischen Gemeinden auf, kann das bürgerliche Vermögen in bürgerliche Genossenschaften ausgelagert werden. *
 Art. 90 *
@@ -1160,17 +1164,18 @@ Art. 93 *
 7. Förderung durch den Kanton
 1
 Der Kanton fördert den Zusammenschluss von Gemeinden.
+
+22
+
+175.050
 2
+
 Er unterstützt den Zusammenschluss mit einem Förderbeitrag. Art und Umfang
 werden in der Finanzausgleichsgesetzgebung geregelt.
 3
 Wo die Verhältnisse es rechtfertigen, kann er Art und Umfang bisheriger Leistungen an einzelne der betroffenen Gemeinden für eine angemessene Übergangsfrist garantieren oder Leistungen an zusätzliche Investitionen erbringen.
 4
 Der Entscheid über den Förderbeitrag ist endgültig. *
-
-22
-
-175.050
 Art. 94 *
 8. Verfügung durch den Grossen Rat
 1
@@ -1209,6 +1214,14 @@ Genehmigung von Erlassen der Gemeinde 1).
 4
 Die Genehmigung schliesst die Anfechtung einer Vorschrift durch Beschwerde
 nicht aus.
+
+1)
+
+Vgl. dazu insbesondere Art. 42 und 77 dieses Gesetzes.
+
+23
+
+175.050
 Art. 97 *
 
 2. Finanzaufsicht
@@ -1219,15 +1232,7 @@ von Gemeinden.
 2
 Im Rahmen der Finanzaufsicht wird insbesondere geprüft, ob die Grundsätze der
 Artikel 29, 39 ff. und 49 dieses Gesetzes eingehalten werden.
-1)
-
-Vgl. dazu insbesondere Art. 42 und 77 dieses Gesetzes.
-
-23
-
-175.050
 3
-
 Werden die Grundsätze einer ordnungsgemässen Finanzverwaltung nicht beachtet,
 ordnet das zuständige Departement die erforderlichen Erhebungen an und beantragt
 der Regierung die notwendigen Massnahmen.
@@ -1268,11 +1273,6 @@ Art. 98
 Wenn Anordnungen der Regierung oder Bedingungen und Auflagen auf Grund des
 Gesetzes über den interkommunalen Finanzausgleich 1) nicht ausreichen oder nicht
 befolgt werden, kann die Regierung eine Gemeinde unter zeitweilige Kuratel stellen.
-2
-Die Regierung kann die Kuratel auch auf bestimmte Gebiete der Gemeindeverwaltung oder auf die Ausübung der Befugnisse einzelner Gemeindebehörden beschränken. *
-3
-Mit der Anordnung der Kuratel gehen die Befugnisse der Gemeindeorgane auf den
-von der Regierung eingesetzten Kurator oder auf die von ihr eingesetzte Kuratelkommission über. *
 1)
 
 24
@@ -1280,12 +1280,16 @@ von der Regierung eingesetzten Kurator oder auf die von ihr eingesetzte Kuratelk
 BR 730.200
 
 175.050
+2
+
+Die Regierung kann die Kuratel auch auf bestimmte Gebiete der Gemeindeverwaltung oder auf die Ausübung der Befugnisse einzelner Gemeindebehörden beschränken. *
+3
+Mit der Anordnung der Kuratel gehen die Befugnisse der Gemeindeorgane auf den
+von der Regierung eingesetzten Kurator oder auf die von ihr eingesetzte Kuratelkommission über. *
 4
-5
-
 Der Kurator oder die Kuratelkommission unterstehen der Aufsicht der Regierung. *
+5
 Die Gemeinde hat die Kosten der Kuratel dem Kanton zu erstatten. *
-
 Art. 99
 4. Abordnung eines Regierungskommissärs
 1
@@ -1313,6 +1317,13 @@ Der Kanton leistet wenn nötig den Gemeinden auf ihr Ersuchen hin Vollstreckungs
 Insbesondere können den Gemeinden die kantonalen Polizeiorgane zur Verfügung
 gestellt werden. *
 
+1)
+
+SR 311.0
+
+25
+
+175.050
 11. Schlussbestimmungen
 Art. 102
 I. Aufgehobenes Recht
@@ -1321,28 +1332,12 @@ Mit dem Inkrafttreten dieses Gesetzes sind alle mit ihm in Widerspruch stehenden
 Bestimmungen des kantonalen Rechts aufgehoben, insbesondere:
 a)
 Artikel 12, 13 und 14 des Gesetzes über die Niederlassung von Schweizerbürgern vom 12. Juni 18742) und die Ausführungsbestimmungen dazu vom 2. Oktober 19193) und vom 27. Mai l9584);
-
-1)
-2)
-3)
-4)
-
-SR 311.0
-BR 130.200
-aRB 32
-AGS 1958, 86 (§§ 2 und 3)
-
-25
-
-175.050
 b)
-c)
-
 Artikel 160 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
 vom 5. März 19445);
+c)
 Artikel 5 des Gesetzes über die Ausübung der politischen Rechte im Kanton
 Graubünden vom 7. Oktober 19626).
-
 Art. 103
 II. Eigentumsausscheidung
 1
@@ -1361,6 +1356,22 @@ Die Kreise haben innert zwei Jahren ab In-Kraft-Treten dieses Gesetzes die Zusam
 Art. 103b * IV. Bürgerliche Korporationen *
 1
 Bestehende bürgerliche Korporationen unterstehen den Bestimmungen von Artikel 82.
+
+2)
+3)
+4)
+5)
+6)
+
+26
+
+BR 130.200
+aRB 32
+AGS 1958, 86 (§§ 2 und 3)
+aRB 260 (EG zum ZGB siehe BR 210.100)
+AGS 1962, 186 (Gesetz siehe BR 150.100)
+
+175.050
 Art. 103c *
 
 V. Übergangsbestimmungen zur Teilrevision vom 23. April 2014
@@ -1372,16 +1383,6 @@ Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen erfüllen. Für 
 Regionalverbände gelten für die Dauer ihres Bestehens die Bestimmungen von Artikel 1 und 50 bis 59 beziehungsweise die für Regionalverbände im Weiteren massge benden Bestimmungen fort.
 2
 Regionalverbände, welche keine Aufgaben mehr erfüllen, werden auf diesen Zeit punkt hin aufgelöst, womit für sie die Bestimmungen gemäss Absatz 1 hinfällig werden.
-
-5)
-6)
-
-26
-
-aRB 260 (EG zum ZGB siehe BR 210.100)
-AGS 1962, 186 (Gesetz siehe BR 150.100)
-
-175.050
 Art. 103d * 2. Vermögen und Verbindlichkeiten
 1
 Ein allfällig vorhandenes Verbandsvermögen beziehungsweise allfällige Verbindlichkeiten sind je nach ihrer Kostenbeteiligung beziehungsweise ihrer Beitragspflicht auf die Regionalverbandsgemeinden zu verteilen, sofern die Statuten nichts
@@ -1405,7 +1406,12 @@ Art. 103g * 5. Arbeitsmittel, Mobiliar und Grundstücke
 Die Regionalverbände treten der Region die zum Zeitpunkt des Übertrags vorhandenen und von der Region benötigten Arbeitsmittel, das benötigte Mobiliar sowie
 benötigte Grundstücke und beschränkte dingliche Rechte entschädigungslos ab. Der
 Grundbucheintrag erfolgt auf Anmeldung der Region gebührenfrei.
+
+27
+
+175.050
 2
+
 Kommt über die Zuordnung von Grundstücken und beschränkten dinglichen Rechten zwischen dem Regionalverband und der Region keine Einigung zustande, entscheidet die Regierung endgültig.
 Art. 103h * 6. Region
 1
@@ -1417,12 +1423,14 @@ Die Statuten sind nach Massgabe von Artikel 62e zu erlassen.
 3
 Die Statuten sind der Regierung spätestens bis zum letzten Monat vor Inkrafttreten
 der Einteilung des Kantons in Regionen zur Genehmigung einzureichen.
-
-27
-
-175.050
+Art. 103i *
+VI. Bürgerrecht bei Gemeindezusammenschlüssen
+1
+Personen mit Bürgerrecht von Gemeinden, die sich zuvor zusammengeschlossen
+haben, können gegen Gebühr innerhalb von drei Jahren seit Inkrafttreten dieses Gesetzes beantragen, dass ihr Gemeindebürgerrecht im Personenstandsregister nach
+neuem Recht eingetragen wird.
 Art. 104
-VI. Inkrafttreten *
+VII. Inkrafttreten *
 1
 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 1).
 
@@ -2329,6 +2337,10 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+13.06.2017
+13.06.2017
+13.06.2017
+13.06.2017
 
 32
 
@@ -2360,6 +2372,10 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 62'
@@ -2389,6 +2405,10 @@ Art. 103f
 Art. 103g
 Art. 103h
 Art. 104
+Art. 89 Abs. 2
+Art. 89 Abs. 2bis
+Art. 103i
+Art. 104
 
 Änderung
 eingefügt
@@ -2415,6 +2435,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -2447,6 +2471,10 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2017-045
+2017-045
+2017-045
+2017-045
 
 175.050
 
@@ -3083,6 +3111,8 @@ Art. 88
 Art. 89
 Art. 89 Abs. 1
 Art. 89 Abs. 2
+Art. 89 Abs. 2
+Art. 89 Abs. 2bis
 Art. 89 Abs. 3
 Art. 90
 Art. 90
@@ -3095,8 +3125,6 @@ Art. 93 Abs. 4
 Art. 94
 Art. 94 Abs. 3
 Titel 10.
-Art. 95
-Art. 95 Abs. 1
 
 Beschluss
 13.01.2015
@@ -3151,6 +3179,8 @@ Beschluss
 26.11.2000
 14.02.2012
 14.02.2012
+13.06.2017
+13.06.2017
 14.02.2012
 07.12.2005
 13.01.2015
@@ -3163,8 +3193,6 @@ Beschluss
 07.12.2005
 31.08.2006
 07.12.2005
-07.12.2005
-13.01.2015
 
 Inkrafttreten
 01.01.2016
@@ -3219,6 +3247,8 @@ Inkrafttreten
 01.01.2001
 01.07.2012
 01.07.2012
+01.01.2018
+01.01.2018
 01.07.2012
 01.07.2006
 01.01.2016
@@ -3231,8 +3261,6 @@ Inkrafttreten
 01.07.2006
 01.01.2007
 01.07.2006
-01.07.2006
-01.01.2016
 
 Änderung
 eingefügt
@@ -3287,6 +3315,8 @@ totalrevidiert
 totalrevidiert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 totalrevidiert
 aufgehoben
@@ -3298,8 +3328,6 @@ totalrevidiert
 eingefügt
 totalrevidiert
 eingefügt
-geändert
-totalrevidiert
 geändert
 
 AGS Fundstelle
@@ -3320,16 +3348,20 @@ AGS Fundstelle
 2006, 3310
 2006, 3310
 2006, 3310
+2017-045
+2017-045
 2015-005
 2006, 3310
 2006, 3310
 2006, 3310
-2015-005
+-
 
 35
 
 175.050
 Element
+Art. 95
+Art. 95 Abs. 1
 Art. 95 Abs. 2
 Art. 96 Abs. 1
 Art. 96 Abs. 2
@@ -3355,12 +3387,16 @@ Art. 103e
 Art. 103f
 Art. 103g
 Art. 103h
+Art. 103i
+Art. 104
 Art. 104
 Art. 104
 
 36
 
 Beschluss
+07.12.2005
+13.01.2015
 31.08.2006
 07.12.2005
 26.11.2000
@@ -3386,10 +3422,14 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+13.06.2017
 31.08.2006
 13.01.2015
+13.06.2017
 
 Inkrafttreten
+01.07.2006
+01.01.2016
 01.01.2007
 01.07.2006
 01.01.2001
@@ -3415,10 +3455,14 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.02.2015
+01.01.2018
 01.01.2007
 01.01.2016
+01.01.2018
 
 Änderung
+totalrevidiert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -3444,10 +3488,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+Titel geändert
 Titel geändert
 Titel geändert
 
 AGS Fundstelle
+2015-005
 2006, 3310
 2014-031
 2014-031
@@ -3461,5 +3508,7 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2017-045
 2006, 3311
 2015-005
+2017-045
