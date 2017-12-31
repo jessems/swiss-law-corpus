@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.200"
 title: "Verordnung über die Gebühren der Grundbuchämter"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48931/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/242148/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9234"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 217.200
 
 Ordinaziun davart las taxas dals uffizis dal register funsil
-dals 05-12-2000 (versiun dals 01-01-2015)
+dals 05-12-2000 (versiun dals 01-01-2018)
 
-sa basond sin l'art. 954 dal cudesch civil svizzer 1) e sin l'art. 140 da la lescha
-introductiva tar il cudesch civil svizzer 2)
+sa basond sin l'art. 954 dal cudesch civil svizzer1) e sin l'art. 140 da la lescha
+introductiva tar il cudesch civil svizzer2)
 relaschada da la regenza ils 5 da december 2000
 
 1. Disposiziuns generalas
@@ -116,9 +116,9 @@ vegnir calculadas tenor las summas contractualas.
 
 Sch'i na vegnan fixadas naginas summas contractualas, sto la valur – che sto vegnir
 fixada per incassar las taxas – vegnir eruida en enclegientscha cun las partidas. Sch'i
-na dat naginas cunvegnas, ston las partidas appurtar sin lur custs ina stimaziun
+na dat naginas cunvegnas, ston las partidas appurtar sin lur custs ina valitaziun
 actuala ed uffiziala da la valur commerziala, tenor la quala la taxa sto vegnir
-incassada.
+incassada. *
 3
 Sch'in bain immobigliar vegn transferì per la valur da rendita sin basa d'in dretg
 fixà en la legislaziun federala, sto la taxa vegnir incassada tenor questa valur.
@@ -189,7 +189,7 @@ minimalmain fr. 100.–
 2.
 maximalmain fr. 15 000.–
 3.
-constituziun en il senn da l'artitgel 712c CCS1): fr. 100.–
+constituziun en il senn da l'artitgel 712c CCS4): fr. 100.–
 
 Art. 13
 
@@ -234,7 +234,7 @@ minimalmain fr. 50.–
 2.
 maximalmain fr. 15 000.–
 dbis) * Midada da l'inscripziun da la proprietad sin basa da causals tenor la lescha da
-fusiun2): fusiun, partiziun, transferiment da facultad, per bain immobigliar:
+fusiun5): fusiun, partiziun, transferiment da facultad, per bain immobigliar:
 1.
 fin 5 bains immobigliars: mintgamai fr. 250.–
 2.
@@ -253,8 +253,8 @@ Entrada ed extrada da commembras e da commembers d'ina societad u d'ina
 cuminanza en proprietad communabla (da la valur da la midada da maun): 1‰
 1.
 minimalmain fr. 50.–
-1)
-2)
+4)
+5)
 
 4
 
@@ -398,16 +398,7 @@ Autras prestaziuns
 
 1
 
-a)
-
-a)'
-
-b)
-c)
-
-6
-
-Extract dal portal d'infurmaziun electronic (taxa dal register funsil senza custs
+a) * Extract dal portal d'infurmaziun electronic (taxa dal register funsil senza custs
 da transacziun externs):
 1.
 extract da basa: fr. 2.–
@@ -418,23 +409,27 @@ extract legalisà electronicamain: fr. 50.–
 4.
 extract dal register funsil sin palpiri: fr. 25.– per mintga pagina
 (minimalmain fr. 50.–)
-Extract en furma d'ina fotocopia dal fegl dal register principal sin palpiri:
+a)' * Extract en furma d'ina fotocopia dal fegl dal register principal sin palpiri:
 1.
 emprima pagina: fr. 25.–
 2.
 mintga ulteriura pagina: fr. 5.–
 3.
 minimalmain fr. 50.–
+b)
 Annunziar la midada da maun:
 1.
 emprima annunzia: fr. 30.–
 2.
 mintga ulteriura annunzia: fr. 15.–
+c)
 Actualisar brevs ipotecaras (incl. nova emissiun):
 1.
 minimalmain fr. 20.–
 2.
 maximalmain fr. 100.–
+
+6
 
 217.200
 d)
@@ -457,9 +452,9 @@ Art. 19
 Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2001 e remplazza l'ordinaziun da
-la regenza davart las taxas dals 28 da matg 19841).
+la regenza davart las taxas dals 28 da matg 19846).
 
-1)
+6)
 
 CUL 1984, 1282
 
@@ -473,6 +468,12 @@ Conclus
 20-10-2014
 20-10-2014
 20-10-2014
+20-10-2014
+20-10-2014
+20-10-2014
+20-10-2014
+20-10-2014
+26-09-2017
 
 8
 
@@ -481,39 +482,75 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2018
 
 Element
 relasch
 Art. 13 al. 1, d)
+Art. 13 al. 1, d)
+Art. 13 al. 1, dbis)
 Art. 13 al. 1, dbis)
 Art. 13 al. 1, dbis)'
+Art. 13 al. 1, dbis)'
+Art. 18 al. 1, a)
+Art. 18 al. 1, a)'
+Art. 9 al. 2
 
 Modificaziun
 emprima versiun
 midada
+midada
 integraziun
 integraziun
+integraziun
+integraziun
+midada
+integraziun
+midada
 
 Publicaziun en la CUL
--
+2017-035
 
 217.200
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 9 al. 2
+Art. 13 al. 1, d)
 Art. 13 al. 1, d)
 Art. 13 al. 1, dbis)
+Art. 13 al. 1, dbis)
 Art. 13 al. 1, dbis)'
+Art. 13 al. 1, dbis)'
+Art. 18 al. 1, a)
+Art. 18 al. 1, a)'
 
 Conclus
 05-12-2000
+26-09-2017
+20-10-2014
+20-10-2014
+20-10-2014
+20-10-2014
+20-10-2014
 20-10-2014
 20-10-2014
 20-10-2014
 
 Entrada en vigur
 01-01-2001
+01-01-2018
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 01-01-2015
 01-01-2015
 01-01-2015
@@ -521,10 +558,17 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
+midada
 integraziun
+integraziun
+integraziun
+integraziun
+midada
 integraziun
 
 Publicaziun en la CUL
+2017-035
 -
 
 9
