@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.1"
 title: "Verordnung zum EG KVG"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/832.1-095.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/832.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22723"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -189,7 +189,7 @@ Die Meldungen gemäss Art. 105 f Abs. 1 KVV sind bis zu folgenden Terminen abzul
 
 <sup>1</sup> Die Gemeinde erstellt jährlich bis Ende Februar eine Abrechnung über die Prämienübernahmen gemäss § 18 EG KVG und die Forderungsübernahme gemäss § 20 dieser Verordnung.
 
-<sup>2</sup> Sie lässt die Abrechnung in sinngemässer Anwendung der §§ 34– 35 a der Verordnung über den Gemeindehaushalt vom 26. September 1984[^9] finanztechnisch prüfen. Sie reicht der Gesundheitsdirektion den Prüfungsbericht bis Ende Mai ein.
+<sup>2</sup> Sie lässt die Abrechnung in sinngemässer Anwendung von §§ 142– 150 des Gemeindegesetzes vom 20. April 2015[^9] finanztechnisch prüfen. § 145 Abs. 3 findet dabei keine Anwendung. Sie reicht der Gesundheitsdirektion den Prüfungsbericht bis Ende Mai ein.[^10]
 
 <sup>3</sup> Erfolgen die Abrechnung und die Berichterstattung nicht fristgerecht oder entsprechen sie nicht den Anforderungen des Kantons und des Bundes, kann der Kanton die Rückvergütung kürzen oder verweigern.
 
@@ -225,4 +225,5 @@ Begleicht eine Gemeinde eine Prämienforderung gemäss § 18 Abs. 2 EG KVG in de
 [^6]: Eingefügt durch RRB vom 28. September 2016 (OS 71, 469; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
 [^7]: LS 631.1.
 [^8]: SR 281.1.
-[^9]: LS 133.1.
+[^9]: LS 131.1.
+[^10]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 322; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
