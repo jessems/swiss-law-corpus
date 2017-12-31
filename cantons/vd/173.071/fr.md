@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.071"
 title: "DÉCRET fixant les traitements de certains magistrats de l'ordre judiciaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/baecaa86-9024-48b9-98e0-f7aff907d55f/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.071?id=1f3fc97e-9c9a-4079-9854-28a719cb91d1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20581"
 format: "portal-html"
 ---
@@ -25,17 +25,17 @@ décrète
 
 ###### Art. 1[^1]
 
-<sup>1</sup> Les traitements des magistrats de l'ordre judiciaire mentionnés à l'article 29, alinéa 2, de la loi d'organisation judiciaire du 12 décembre 1979 sont fixés comme il suit :
+<sup>1</sup> Les traitements des magistrats de l'ordre judiciaire mentionnés à l'article 29, alinéa 2, de la loi d'organisation judiciaire du 12 décembre 1979[^2] sont fixés comme il suit :
 
-- a. pour le juge d'instruction cantonal, dans les limites de 140'888 francs à 170'127 francs ;
-- b. pour les présidents des tribunaux d'arrondissement et pour les présidents du Tribunal des mineurs, dans les limites de 135'980 francs à 167'139 francs ;
+- a. ...
+- b. pour les magistrats de première instance, dans les limites de CHF 156'360.- à CHF 192'189.- par année versés en 13 mensualités ;
 - c. ...
-- d. pour les juges de paix licenciés ou ayant une formation jugée équivalente, dans les limites de 116'076 francs à 143'459 francs ;
-- e. pour les juges de paix non licenciés, dans les limites de 79'345 francs à 127'942 francs.
+- d. ...
+- e. ...
 
-<sup>2</sup> Les traitements fixés sous lettres a) à e) progressent dans l'amplitude à raison d'augmentations annuelles de 2'738 francs. Ils correspondent à 101.2 points de l'indice suisse des prix à la consommation (mai 2000 = 100) ; ils sont adaptés au renchérissement selon le principe prévu par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud.
+<sup>2</sup> Les salaires fixés sous lettres a) à e) progressent dans l'amplitude à raison d'augmentations annuelles de CHF 3'150.-, 13<sup>ème</sup>salaire compris. Exprimés en valeur 2017, ils sont adaptés au renchérissement conformément à l'article 25 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^3] et à l'article 2 du décret du 18 juin 2013 accordant au Conseil d'Etat un crédit de CHF 1'440'000'000.- pour diverses mesures permettant la recapitalisation de la Caisse de pensions de l'Etat de Vaud et fixant le montant annuel disponible pour la prise en charge du coût de la rente-pont AVS.
 
-<sup>3</sup> Un complément de traitement égal au douzième du traitement annuel est versé dans les formes et aux conditions prévues par le Conseil d'Etat.
+<sup>3</sup> Le 13<sup>ème</sup>salaire est versé au mois de décembre, sous réserve d'une cessation d'activité en cours d'année, auquel cas il est versé au moment du départ, prorata temporis.
 
 ###### Art. 2
 
