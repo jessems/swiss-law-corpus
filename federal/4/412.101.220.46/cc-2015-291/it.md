@@ -4,27 +4,25 @@ sr: "412.101.220.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/291"
 title: "Ordinanza della SEFRI del 27 aprile 2015 sulla formazione professionale di base Pianificatrice elettricista/Pianificatore elettricista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/291/20150601/it/xml/fedlex-data-admin-ch-eli-cc-2015-291-20150601-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/291/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2015-291-20180101-it-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.46
 
-Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Pianificatrice elettricista/Pianificatore elettricista <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Pianificatrice elettricista/Pianificatore elettricista <br>con attestato federale di capacità (AFC)
 
-del 27 aprile 2015 (Stato 1° giugno 2015)
+del 27 aprile 2015 (Stato 1° gennaio 2018)
 
-| 64505 | Pianificatrice elettricista AFC/Pianificatore elettricista AFC |
+| 64505 | Pianificatrice elettricista AFC/Pianificatore elettricista AFC Elektroplanerin EFZ/Elektroplaner EFZ Planificatrice-électricienne CFC/Planificateur-électricien CFC |
 |---|---|
-|  | Elektroplanerin EFZ/Elektroplaner EFZ |
-|  | Planificatrice-électricienne CFC/Planificateur-électricien CFC |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza 5 del 28 settembre 2007[^3] <br>sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^4]
 
 # Sezione 1: Oggetto e durata
 
@@ -95,23 +93,17 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi tre settori.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup>
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
-
-- a. lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di infortuni che presumibilmente i giovani, per scarsa consapevolezza della sicurezza o per scarsa esperienza o formazione, non possono riconoscere o evitare;
-- b. lavori che comportano un notevole pericolo d’incendio, di esplosione, di infortunio, di malattia o di intossicazione.
-- c. lavori ad altezze pericolose.
-
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -123,7 +115,7 @@ In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone i
 
 <sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 32 e massima di 34 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
 
-<sup>4</sup> Nel corso dei primi sette semestri le persone in formazione assolvono un periodo di pratica della durata di sei mesi. Il periodo di pratica serve ad acquisire capacità manuali e conoscenze pratiche dei materiali impiegati e delle norme applicate. La parte relativa ai lavori d’installazione viene assolta in un’azienda che dispone di un’autorizzazione per formare apprendisti e di un’autorizzazione generale d’installazione conformemente all’ordinanza del 7 novembre 2001[^4] sugli impianti a bassa tensione (OIBT). L’eventuale frequenza di corsi d’istruzione pratica ha valenza doppia per quanto concerne la durata del periodo di pratica.
+<sup>4</sup> Nel corso dei primi sette semestri le persone in formazione assolvono un periodo di pratica della durata di sei mesi. Il periodo di pratica serve ad acquisire capacità manuali e conoscenze pratiche dei materiali impiegati e delle norme applicate. La parte relativa ai lavori d’installazione viene assolta in un’azienda che dispone di un’autorizzazione per formare apprendisti e di un’autorizzazione generale d’installazione conformemente all’ordinanza del 7 novembre 2001[^6] sugli impianti a bassa tensione (OIBT). L’eventuale frequenza di corsi d’istruzione pratica ha valenza doppia per quanto concerne la durata del periodo di pratica.
 
 ###### Art. 9 Lingua d’insegnamento
 
@@ -148,22 +140,17 @@ Il piano di formazione:
 - c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
 - d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup>
-
-Al piano di formazione sono allegati:
-
-- a. l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione;
-- b. le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
 ###### Art. 12 Requisiti professionali minimi richiesti ai formatori
 
-<sup>1</sup> Sono autorizzate a formare persone in formazione le aziende che garantiscono l’adempimento delle disposizioni sulle esigenze minime in materia di sicurezza e in materia di prevenzione delle perturbazioni dell’ordinanza del 7 novembre 2001[^6] sugli impianti a bassa tensione (OIBT). Ciò presuppone, da parte del responsabile tecnico, il possesso di un titolo della formazione professionale superiore o di un diploma di scuola universitaria in ambito pertinente e almeno tre anni di pratica nella progettazione.
+<sup>1</sup> Sono autorizzate a formare persone in formazione le aziende che garantiscono l’adempimento delle disposizioni sulle esigenze minime in materia di sicurezza e in materia di prevenzione delle perturbazioni dell’ordinanza del 7 novembre 2001[^9] sugli impianti a bassa tensione (OIBT). Ciò presuppone, da parte del responsabile tecnico, il possesso di un titolo della formazione professionale superiore o di un diploma di scuola universitaria in ambito pertinente e almeno tre anni di pratica nella progettazione.
 
 <sup>2</sup>
 
@@ -186,7 +173,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione <br>e documentazione delle prestazioni
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
 ###### Art. 14 Documentazione dell’apprendimento
 
@@ -233,7 +220,7 @@ Le scuole professionali documentano le prestazioni delle persone in formazione n
 
 Nella procedura di qualificazione si deve dimostrare di aver acquisito le competenze di cui agli articoli 4–6.
 
-###### Art. 20 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 20 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -241,7 +228,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 20 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento;
 - b. «conoscenze professionali», della durata di 4,5 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora e mezza;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -316,7 +303,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 # Sezione 10: Sviluppo della qualità e organizzazione
 
-###### Art. 25 Commissione svizzera per lo sviluppo professionale e la qualità <br>dei pianificatori elettricisti AFC
+###### Art. 25 Commissione svizzera per lo sviluppo professionale e la qualità dei pianificatori elettricisti AFC
 
 <sup>1</sup>
 
@@ -347,7 +334,7 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 26 Abrogazione di altri atti normativi
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 20 dicembre 2006<sup>[^8]</sup> sulla formazione professionale di base pianificatrice elettricista/pianificatore elettricista con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 20 dicembre 2006<sup>[^11]</sup> sulla formazione professionale di base pianificatrice elettricista/pianificatore elettricista con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione di pianificatrice elettricista/pianificatore elettricista del 20 dicembre 2006.
 
@@ -366,8 +353,11 @@ Essa svolge in particolare i seguenti compiti:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 734.27
-[^5]: RS 412.101.241
+[^4]: Nuovo testo giusta il n. I 33 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 33 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 734.27
-[^7]: RS 412.101.241
-[^8]: RU 2007 609
+[^7]: Nuovo testo giusta il n. III 11 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^8]: RS 412.101.241
+[^9]: RS 734.27
+[^10]: RS 412.101.241
+[^11]: RU 2007 609
