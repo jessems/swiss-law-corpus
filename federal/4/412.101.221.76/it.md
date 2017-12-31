@@ -4,370 +4,759 @@ sr: "412.101.221.76"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/849"
 title: "Ordinanza della SEFRI del 31 ottobre 2011 sulla formazione professionale di base Giardiniera/Giardiniere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/849/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-849-20130101-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/849/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-849-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
+
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Giardiniera/Giardiniere
+con attestato federale di capacità (AFC)
 
 412.101.221.76
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Giardiniera/Giardiniere <br>con attestato federale di capacità (AFC)
+del 31 ottobre 2011 (Stato 1° gennaio 2018)
 
-del 31 ottobre 2011 (Stato 1° gennaio 2013)
+17000
 
-| 17000 | Giardiniera AFC/Giardiniere AFC Gärtnerin EFZ/Gärtner EFZ Horticultrice CFC/ Horticulteur CFC |
-|---|---|
-| 17012 17013 17014 17015 | Paesaggismo Vivaismo Piante erbacee perenni Floricoltura |
+Giardiniera AFC/Giardiniere AFC
+Gärtnerin EFZ/Gärtner EFZ
+Horticultrice CFC/ Horticulteur CFC
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+17012
+17013
+17014
+17015
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell'ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr), <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla <br>protezione dei giovani lavoratori (OLL 5),
+Paesaggismo
+Vivaismo
+Piante erbacee perenni
+Floricoltura
 
-ordina:
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-# Sezione 1: Oggetto, indirizzo professionale e durata
+Sezione 1: Oggetto, indirizzo professionale e durata
+Art. 1
 
-###### Art. 1 Profilo e indirizzo professionale
+Profilo e indirizzo professionale
 
 I giardinieri di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+a.
 
-- a. si occupano principalmente delle piante e dei loro habitat naturali e artificiali;
-- b. su incarico dei clienti producono piante o concepiscono ambienti, sia interni sia esterni, in cui vivere. La passione per la loro professione si manifesta nella conoscenza delle piante e delle loro esigenze nonché nel desiderio di creare e curare attivamente i suddetti ambienti;
-- c. impiegano piante e diversi materiali, avendo cura dell’ambiente e della propria salute e contribuendo alla biodiversità e allo sfruttamento sostenibile delle risorse;
-- d. operano in piccoli o grandi gruppi di lavoro, ricevono ordinazioni o incarichi o danno istruzioni a collaboratori. In tutti e quattro gli indirizzi professionali il contributo autonomo fornito da tutti i collaboratori concorre al raggiungimento del risultato voluto.
+si occupano principalmente delle piante e dei loro habitat naturali e artificiali;
 
-<sup>2</sup>
+b.
 
-Il giardiniere di livello AFC prevede i seguenti indirizzi professionali:
+su incarico dei clienti producono piante o concepiscono ambienti, sia interni
+sia esterni, in cui vivere. La passione per la loro professione si manifesta
+nella conoscenza delle piante e delle loro esigenze nonché nel desiderio di
+creare e curare attivamente i suddetti ambienti;
 
-- a. paesaggismo;
-- b. vivaismo;
-- c. piante erbacee perenni;
-- d. floricoltura.
+RU 2011 6117
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 126 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>3</sup> L’indirizzo professionale viene riportato nel contratto di tirocinio prima dell’inizio della formazione professionale di base.
+1
 
-###### Art. 2 Durata e inizio
+412.101.221.76
 
-<sup>1</sup> La formazione professionale di base dura tre anni.
+Istruzione professionale
 
-<sup>2</sup> Ai titolari di un certificato federale di formazione pratica di giardiniere di livello CFP può venire riconosciuto il primo anno della formazione professionale di base.
+c.
 
-<sup>3</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+impiegano piante e diversi materiali, avendo cura dell’ambiente e della propria salute e contribuendo alla biodiversità e allo sfruttamento sostenibile
+delle risorse;
 
-# Sezione 2: Obiettivi ed esigenze
+d.
 
-###### Art. 3 Competenze operative
+operano in piccoli o grandi gruppi di lavoro, ricevono ordinazioni o incarichi
+o danno istruzioni a collaboratori. In tutti e quattro gli indirizzi professionali
+il contributo autonomo fornito da tutti i collaboratori concorre al raggiungimento del risultato voluto.
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative agli articoli 4–6.
+2 Il giardiniere di livello AFC prevede i seguenti indirizzi professionali:
 
-<sup>2</sup> Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione.
+a.
 
-###### Art. 4 Competenza professionale
+paesaggismo;
+
+b.
+
+vivaismo;
+
+c.
+
+piante erbacee perenni;
+
+d.
+
+floricoltura.
+
+3 L’indirizzo professionale viene riportato nel contratto di tirocinio prima dell’inizio
+della formazione professionale di base.
+
+Art. 2
+
+Durata e inizio
+
+1 La formazione professionale di base dura tre anni.
+2 Ai titolari di un certificato federale di formazione pratica di giardiniere di livello
+CFP può venire riconosciuto il primo anno della formazione professionale di base.
+3 L’inizio della formazione professionale di base segue il calendario scolastico della
+
+relativa scuola professionale.
+
+Sezione 2: Obiettivi ed esigenze
+Art. 3
+
+Competenze operative
+
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
+
+sotto forma di competenze operative agli articoli 4–6.
+2 Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione.
+
+Art. 4
+
+Competenza professionale
 
 La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
 
-- a. consulenza e vendita;
-- b. fornitura e prestazione di servizi;
-- c. lavori di manutenzione aziendali;
-- d. lavori di piantagione e di semina;
-- e. nutrimento e protezione delle piante;
-- f. conoscenze e impiego delle piante;
-- g. manutenzione di giardini e di superfici verdi;
-- h. costruzione di giardini e del paesaggio;
-- i. produzione di piante;
-- j. moltiplicazione di piante.
+2
 
-###### Art. 5 Competenza metodologica
+a.
+
+consulenza e vendita;
+
+b.
+
+fornitura e prestazione di servizi;
+
+c.
+
+lavori di manutenzione aziendali;
+
+d.
+
+lavori di piantagione e di semina;
+
+e.
+
+nutrimento e protezione delle piante;
+
+f.
+
+conoscenze e impiego delle piante;
+
+Formazione professionale di base Giardiniera/
+Giardiniere con AFC. O della SEFRI
+
+g.
+
+manutenzione di giardini e di superfici verdi;
+
+h.
+
+costruzione di giardini e del paesaggio;
+
+i.
+
+produzione di piante;
+
+j.
+
+moltiplicazione di piante.
+
+Art. 5
+
+412.101.221.76
+
+Competenza metodologica
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. tecniche di lavoro e risoluzione di problemi;
-- b. sicurezza sul lavoro e protezione della salute;
-- c. comportamento ecologico;
-- d. approccio reticolare, orientato ai processi, a livello teorico e operativo;
-- e. modo di pensare e di operare improntato all’economia aziendale;
-- f. metodi di consulenza e di vendita orientati alla clientela.
+tecniche di lavoro e risoluzione di problemi;
 
-###### Art. 6 Competenza sociale e personale
+b.
 
-La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
+sicurezza sul lavoro e protezione della salute;
 
-- a. autonomia e senso di responsabilità;
-- b. capacità di comunicare e forme comportamentali;
-- c. accuratezza;
-- d. apprendimento permanente;
-- e. capacità di lavorare sotto pressione e di adeguarsi.
+c.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+comportamento ecologico;
 
-###### Art. 7
+d.
 
-<sup>1</sup> <sup></sup>All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+approccio reticolare, orientato ai processi, a livello teorico e operativo;
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+e.
 
-<sup>3</sup> In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità al loro stato di formazione per le attività qui di seguito elencate:
+modo di pensare e di operare improntato all’economia aziendale;
 
-lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
+f.
 
-lavori con agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 2005[^5] sui prodotti chimici:
+metodi di consulenza e di vendita orientati alla clientela.
 
-- [tab] «può provocare sensibilizzazione per inalazione»;
-- [tab] «può provocare sensibilizzazione per contatto con la pelle»;
+Art. 6
 
-lavori che si effettuano ad altezze pericolose;
+Competenza sociale e personale
 
-lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori che implicano una forte esposizione al rumore o a vibrazioni o scosse a forte impatto.
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti
+ambiti:
+a.
 
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse sono fissate nel piano di formazione sotto la competenza metodologica «sicurezza sul lavoro e protezione della salute» in relazione a ciascuna competenza operativa pertinente.
+autonomia e senso di responsabilità;
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+b.
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+capacità di comunicare e forme comportamentali;
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+c.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1170 lezioni. Di queste, 120 sono dedicate all’insegnamento dello sport.
+accuratezza;
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 15 e massima di 25 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+d.
 
-###### Art. 9 Lingua d’insegnamento
+apprendimento permanente;
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+e.
 
-<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+capacità di lavorare sotto pressione e di adeguarsi.
 
-<sup>3</sup> I Cantoni possono autorizzare altre lingue d'insegnamento.
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 75
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-# Sezione 5: Piano di formazione e cultura generale
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-###### Art. 10 Piano di formazione
+considerate nelle procedure di qualificazione.
 
-<sup>1</sup> Al momento dell'entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+5
 
-<sup>2</sup>
+Nuovo testo giusta il n. II 126 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-Il piano di formazione specifica le competenze operative di cui agli articoli 4–6 come segue:
+3
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+412.101.221.76
 
-<sup>3</sup>
+Istruzione professionale
 
-Il piano di formazione stabilisce inoltre:
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. l'organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione professionale di base;
-- c. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell'ambiente.
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-<sup>4</sup> Al piano di formazione è allegato l'elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-###### Art. 11 Cultura generale
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 8
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
+Parti svolte dai luoghi di formazione
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+mana per tutta la durata della formazione professionale di base.
+2 L’insegnamento scolastico obbligatorio comprende 1170 lezioni. Di queste, 120
 
-- a. diploma di formazione professionale superiore in ambito pertinente.
-- b. diploma di scuola universitaria professionale in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
+sono dedicate all’insegnamento dello sport.
+3 I corsi interaziendali hanno una durata complessiva minima di 15 e massima di
 
-###### Art. 13 Numero massimo di persone in formazione
+25 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
+non si svolgono corsi interaziendali.
+Art. 9
 
-<sup>1</sup>
+Lingua d’insegnamento
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-- a. vi è occupato al 100 per cento un formatore qualificato; oppure
-- b. vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+la scuola professionale.
+2 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
 
-<sup>2</sup> Quando una persona arriva all'ultimo anno della formazione professionale di base, un'altra persona in formazione può iniziare il tirocinio.
+lingua nazionale o in inglese.
+3 I Cantoni possono autorizzare altre lingue d'insegnamento.
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+Sezione 5: Piano di formazione e cultura generale
+Art. 10
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+Piano di formazione
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+1 Al momento dell'entrata in vigore della presente ordinanza è disponibile un piano
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+di formazione redatto dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione specifica le competenze operative di cui agli articoli 4–6
 
-###### Art. 14 Formazione in azienda
+come segue:
+4
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell'apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+Formazione professionale di base Giardiniera/
+Giardiniere con AFC. O della SEFRI
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+412.101.221.76
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+a.
 
-###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+spiega la loro rilevanza per la formazione professionale di base;
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+b.
 
-###### Art. 16 Formazione nei corsi interaziendali
+definisce il tipo di comportamento atteso in determinate situazioni operative
+sul posto di lavoro;
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
+c.
 
-<sup>2</sup> Gli esiti dei controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione secondo l’articolo 20 capoverso 3.
+precisa le competenze operative mediante obiettivi di valutazione concreti;
 
-# Sezione 8: Procedure di qualificazione
+d.
 
-###### Art. 17 Ammissione
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+3 Il piano di formazione stabilisce inoltre:
+
+a.
+
+la struttura curricolare della formazione professionale di base;
+
+b.
+
+l'organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
+della formazione professionale di base;
+
+c.
+
+le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
+protezione della salute e dell'ambiente.
+
+4 Al piano di formazione è allegato l'elenco della documentazione concernente
+l’attuazione della formazione professionale di base con indicazione di titolo, data e
+centro di distribuzione.
+
+Art. 11
+
+Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 12
+
+Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+a.
+
+diploma di formazione professionale superiore in ambito pertinente.
+
+b.
+
+diploma di scuola universitaria professionale in ambito pertinente e almeno
+due anni di esperienza professionale nel campo d’insegnamento.
+
+Art. 13
+
+Numero massimo di persone in formazione
+
+1 Una persona in formazione può svolgere il tirocinio in un’azienda se:
+
+6
+
+a.
+
+vi è occupato al 100 per cento un formatore qualificato; oppure
+
+b.
+
+vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+
+RS 412.101.241
+
+5
+
+412.101.221.76
+
+Istruzione professionale
+
+2 Quando una persona arriva all'ultimo anno della formazione professionale di base,
+
+un'altra persona in formazione può iniziare il tirocinio.
+3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+4 È considerato specialista il titolare di un attestato federale di capacità nel campo
+
+della persona in formazione o chi dispone di una qualifica equivalente.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Art. 14
+
+Formazione in azienda
+
+1 La persona in formazione tiene una documentazione dell'apprendimento, in cui
+
+annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
+fatte in azienda.
+2 Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+3 Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto
+
+dalla persona in formazione.
+Art. 15
+
+Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+Art. 16
+
+Formazione nei corsi interaziendali
+
+1 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
+
+formazione mediante controlli delle competenze secondo le disposizioni del piano di
+formazione.
+2 Gli esiti dei controlli delle competenze vengono espressi in note e confluiscono nel
+
+calcolo della nota dei luoghi di formazione secondo l’articolo 20 capoverso 3.
+
+Sezione 8: Procedure di qualificazione
+Art. 17
+
+Ammissione
 
 È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+6
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; o
-- c.
-  al di fuori di un ciclo di formazione regolamentato, se:
-  - 1. ha maturato l’esperienza di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del giardiniere AFC;
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
+Formazione professionale di base Giardiniera/
+Giardiniere con AFC. O della SEFRI
 
-###### Art. 18 Oggetto
+412.101.221.76
 
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui agli articoli 4–6.
+a.
 
-###### Art. 19 Durata e svolgimento della procedura di qualificazione con esame finale
+secondo le disposizioni della presente ordinanza;
 
-<sup>1</sup>
+b.
 
-Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+in un istituto di formazione autorizzato dal Cantone; o
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 10 a 18 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «conoscenze professionali generali», della durata da 2 a 3 ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di 30 minuti;
-- c. «conoscenze professionali approfondite», della durata da 3 a 4 ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di 30 minuti;
-- d. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+c.
 
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+al di fuori di un ciclo di formazione regolamentato, se:
+1. ha maturato l’esperienza di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno tre anni nel campo del
+giardiniere AFC;
+3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
 
-###### Art. 20 Superamento dell’esame finale, calcolo e ponderazione delle note
+Art. 18
 
-<sup>1</sup>
+Oggetto
 
-La procedura di qualificazione con esame finale è superata se:
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze
+operative di cui agli articoli 4–6.
+Art. 19
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore;
-- b. per il campo di qualificazione «conoscenze professionali approfondite» viene attribuito il 4 o una nota superiore; e
-- c. la nota complessiva raggiunge o supera il 4.
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
-<sup>2</sup>
+1 Nella procedura di qualificazione con esame finale vengono esaminati i campi di
 
-La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
+qualificazione sotto elencati nel modo seguente:
+a.
 
-- a. lavoro pratico: 30 per cento;
-- b. conoscenze professionali generali: 15 per cento;
-- c. conoscenze professionali approfondite: 15 per cento;
-- d. cultura generale: 20 per cento:
-- e. nota dei luoghi di formazione: 20 per cento.
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 10
+a 18 ore. L’esame ha luogo verso la fine della formazione professionale di
+base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle
+necessità e alla situazione. È ammessa come ausilio la consultazione della
+documentazione dell’apprendimento e dei corsi interaziendali;
 
-<sup>3</sup>
+b.
 
-Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a:
+«conoscenze professionali generali», della durata da 2 a 3 ore. L’esame ha
+luogo verso la fine della formazione professionale di base. L’esame è scritto
+oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è
+di 30 minuti;
 
-- a. insegnamento professionale (vale il triplo);
-- b. corsi interaziendali (vale una volta sola).
+c.
 
-<sup>4</sup> Per nota relativa all'insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali ottenute per l'insegnamento professionale.
+«conoscenze professionali approfondite», della durata da 3 a 4 ore. L’esame
+ha luogo verso la fine della formazione professionale di base. L’esame è
+scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata
+massima è di 30 minuti;
 
-<sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
+d.
 
-###### Art. 21 Ripetizioni
+«cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del
+27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella
+formazione professionale di base.
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall'articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
-<sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota dei luoghi di formazione conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+d’esame.
+Art. 20
 
-- [tab] <sup>3</sup>Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+Superamento dell’esame finale, calcolo e ponderazione delle note
 
-###### Art. 22 Caso particolare
+1 La procedura di qualificazione con esame finale è superata se:
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota dei luoghi di formazione.
+7
 
-<sup>2</sup>
+RS 412.101.241
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+7
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali generali: 15 per cento;
-- c. conoscenze professionali approfondite: 15 per cento;
-- d. cultura generale: 20 per cento.
+412.101.221.76
 
-# Sezione 9: Attestazioni e titolo
+Istruzione professionale
 
-###### Art. 23
+a.
 
-<sup>1</sup> Chi ha superato una procedura di qualificazione consegue l'attestato federale di capacità (AFC).
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore;
 
-<sup>2</sup> L'attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «giardiniera AFC» o di «giardiniere AFC».
+b.
 
-<sup>3</sup>
+per il campo di qualificazione «conoscenze professionali approfondite»
+viene attribuito il 4 o una nota superiore; e
 
-Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
+c.
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
-- c. l’indirizzo professionale.
+la nota complessiva raggiunge o supera il 4.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
 
-###### Art. 24
+ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
+a.
 
-<sup>1</sup>
+lavoro pratico: 30 per cento;
 
-La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
+b.
 
-- a. da cinque a dieci rappresentanti dell’associazione JardinSuisse, tra cui rappresentanti dei quattro indirizzi professionali;
-- b. da uno a quattro rappresentanti dei docenti di materie professionali;
-- c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+conoscenze professionali generali: 15 per cento;
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+c.
 
-<sup>3</sup> La Commissione si autocostituisce.
+conoscenze professionali approfondite: 15 per cento;
 
-<sup>4</sup>
+d.
 
-La Commissione ha i seguenti compiti:
+cultura generale: 20 per cento:
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- a. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui agli articoli 4–6.
+e.
 
-# Sezione 11: Disposizioni finali
+nota dei luoghi di formazione: 20 per cento.
 
-###### Art. 25 Diritto previgente: abrogazione
+3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
 
-<sup>1</sup>
+delle note relative a:
+a.
 
-Sono abrogati:
+insegnamento professionale (vale il triplo);
 
-- a. il regolamento del 7 marzo 2000[^8] concernente il tirocinio e l’esame finale di tirocinio - Giardiniere;
-- b. il programma del 7 marzo 2000[^9] per l’insegnamento professionale Giardiniere.
+b.
 
-<sup>2</sup> È revocata l’approvazione del regolamento sui corsi d’introduzione nel giardinaggio del 9 marzo 2000.
+corsi interaziendali (vale una volta sola).
 
-###### Art. 26 Disposizioni transitorie
+4 Per nota relativa all'insegnamento professionale si intende la media arrotondata al
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di giardiniere prima del 1<sup>o</sup> gennaio 2012 la portano a termine in base al diritto anteriore.
+punto o al mezzo punto di tutte le note semestrali ottenute per l'insegnamento professionale.
+5 Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al
 
-<sup>2</sup> Chi ripete l’esame finale di tirocinio per giardiniere entro il 31 dicembre 2016 viene valutato, su richiesta, in base al diritto anteriore.
+mezzo punto delle note conseguite nei controlli delle competenze.
+Art. 21
 
-###### Art. 27 Entrata in vigore
+Ripetizioni
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2012.
+1 La
 
-<sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 17–23) entrano in vigore il 1° gennaio 2015.
+ripetizione della procedura di qualificazione è disciplinata dall'articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
+interamente.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 813.11
-[^6]: RS 412.101.241
-[^7]: RS 412.101.241
-[^8]: FF 2000 3109
-[^9]: FF 2000 3109
+2 Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professio-
+
+nale, resta valida la nota dei luoghi di formazione conseguita in precedenza. Se si
+ripetono almeno due semestri di insegnamento professionale, per il calcolo della
+nota dei luoghi di formazione fanno stato solo le nuove note.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazienda-
+
+li, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi
+interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato
+solo le nuove note.
+Art. 22
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
+viene meno la nota dei luoghi di formazione.
+8
+
+Formazione professionale di base Giardiniera/
+Giardiniere con AFC. O della SEFRI
+
+412.101.221.76
+
+2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali generali: 15 per cento;
+
+c.
+
+conoscenze professionali approfondite: 15 per cento;
+
+d.
+
+cultura generale: 20 per cento.
+
+Sezione 9: Attestazioni e titolo
+Art. 23
+1 Chi ha superato una procedura di qualificazione consegue l'attestato federale di
+
+capacità (AFC).
+2 L'attestato federale di capacità conferisce al titolare il diritto di avvalersi della
+
+designazione legalmente protetta di «giardiniera AFC» o di «giardiniere AFC».
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
+
+cazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
+
+c.
+
+l’indirizzo professionale.
+
+Sezione 10:
+Commissione svizzera per lo sviluppo professionale e la qualità
+Art. 24
+1 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente
+
+composizione:
+a.
+
+da cinque a dieci rappresentanti dell’associazione JardinSuisse, tra cui rappresentanti dei quattro indirizzi professionali;
+
+b.
+
+da uno a quattro rappresentanti dei docenti di materie professionali;
+
+c.
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei
+Cantoni.
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione si autocostituisce.
+4 La Commissione ha i seguenti compiti:
+
+9
+
+412.101.221.76
+
+Istruzione professionale
+
+a.
+
+adegua costantemente, ma almeno ogni cinque anni, il piano di formazione
+di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai
+rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
+
+b.
+
+richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi
+osservati interessino disposizioni della stessa, segnatamente le competenze
+operative di cui agli articoli 4–6.
+
+Sezione 11: Disposizioni finali
+Art. 25
+
+Diritto previgente: abrogazione
+
+1 Sono abrogati:
+
+a.
+
+il regolamento del 7 marzo 20008 concernente il tirocinio e l’esame finale di
+tirocinio - Giardiniere;
+
+b.
+
+il programma del 7 marzo 20009 per l’insegnamento professionale Giardiniere.
+
+2 È revocata l’approvazione del regolamento sui corsi d’introduzione nel giardinag-
+
+gio del 9 marzo 2000.
+Art. 26
+
+Disposizioni transitorie
+
+1 Le persone che hanno iniziato la formazione di giardiniere prima del 1o gennaio
+
+2012 la portano a termine in base al diritto anteriore.
+2 Chi ripete l’esame finale di tirocinio per giardiniere entro il 31 dicembre 2016
+
+viene valutato, su richiesta, in base al diritto anteriore.
+Art. 27
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° gennaio 2012.
+2 Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo
+(art. 17–23) entrano in vigore il 1° gennaio 2015.
+
+8
+9
+
+10
+
+FF 2000 3109
+FF 2000 3109
