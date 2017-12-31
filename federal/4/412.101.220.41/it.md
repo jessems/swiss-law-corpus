@@ -4,16 +4,16 @@ sr: "412.101.220.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/41"
 title: "Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Metalcostruttrice/Metalcostruttore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/41/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-41-20130101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/41/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2007-41-20180101-it-xml-2.xml"
 format: "akn"
 ---
 
 412.101.220.41
 
-Ordinanza della SEFRI**[^1]**<br>sulla formazione professionale di base<br>Metalcostruttrice/Metalcostruttore con <br>attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Metalcostruttrice/Metalcostruttore con <br>attestato federale di capacità (AFC)
 
-del 20 dicembre 2006 (Stato 1° gennaio 2013)
+del 20 dicembre 2006 (Stato 1° gennaio 2018)
 
 |  | Metalcostruttrice AFC/Metalcostruttore AFC |
 |---|---|
@@ -21,13 +21,13 @@ del 20 dicembre 2006 (Stato 1° gennaio 2013)
 |  | Constructrice métallique CFC/Constructeur métallique CFC |
 | 44504 | Metalcostruzione |
 | 44505 | Lavori di fucinatura |
-| 44507 | Costruzioni in acciaio[^2] |
+| 44507 | Costruzioni in acciaio[^1] |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^3] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^4] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza 5 del 28 settembre 2007[^5] concernente la legge sul lavoro (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^5]*
 
 # Sezione 1: Oggetto, indirizzi professionali e durata
 
@@ -116,19 +116,17 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^7]
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> In deroga all’articolo 4 capoverso 1 OLL 5 le persone in formazione possono essere coinvolte, a seconda del loro stato di formazione, nelle seguenti attività[^7]:
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-a. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-b. lavori che comportano un notevole pericolo d’incendio, di esplosione, d’infortunio, di malattia o d’intossicazione.
-
-<sup>4</sup> L’impiego nelle attività di cui al capoverso 3 presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute[^8].
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -176,7 +174,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
 
@@ -308,7 +306,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità nel campo de
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^10] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^9] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -325,10 +323,10 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 16 dicembre 1996[^11] concernente il tirocinio e l’esame finale di tirocinio per metalcostruttori;
-- b. il programma del 16 dicembre 1996[^12] per l’insegnamento professionale dei metalcostruttori;
-- c. il regolamento del 18 gennaio 2000[^13] concernente il tirocinio e l’esame finale di tirocinio per fabbri ferrai;
-- d. il programma del 18 gennaio 2000[^14] per l’insegnamento professionale dei fabbri ferrai.
+- a. il regolamento del 16 dicembre 1996[^10] concernente il tirocinio e l’esame finale di tirocinio per metalcostruttori;
+- b. il programma del 16 dicembre 1996[^11] per l’insegnamento professionale dei metalcostruttori;
+- c. il regolamento del 18 gennaio 2000[^12] concernente il tirocinio e l’esame finale di tirocinio per fabbri ferrai;
+- d. il programma del 18 gennaio 2000[^13] per l’insegnamento professionale dei fabbri ferrai.
 
 <sup>2</sup>
 
@@ -349,17 +347,16 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. da 16 a 21) entrano in vigore il 1° gennaio 2011.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: Introdotto con la modifica del 12 giugno 2008, in vigore dal 1° agosto 2008.
-[^3]: RS 412.10
-[^4]: RS 412.101
-[^5]: RS 822.115
+[^1]: Introdotto con la modifica del 12 giugno 2008, in vigore dal 1° agosto 2008.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 29 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: Introdotto con la modifica del 12 giugno 2008, in vigore dal 1° agosto 2008.
-[^7]: Versione del 12 giugno 2008.
-[^8]: Versione del 12 giugno 2008.
-[^9]: RS 412.101.241
-[^10]: RS 172.31
+[^7]: Nuovo testo giusta il n. II 29 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^8]: RS 412.101.241
+[^9]: RS 172.31
+[^10]: FF 1997 II 751
 [^11]: FF 1997 II 751
-[^12]: FF 1997 II 751
+[^12]: FF 2000 II2132
 [^13]: FF 2000 II2132
-[^14]: FF 2000 II2132

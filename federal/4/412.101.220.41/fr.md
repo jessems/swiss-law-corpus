@@ -4,30 +4,28 @@ sr: "412.101.220.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/41"
 title: "Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de constructrice métallique/constructeur métallique avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/41/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-41-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/41/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-41-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.220.41
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Constructrice métallique/Constructeur métallique <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de constructrice métallique/constructeur métallique avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 20 décembre 2006 (Etat le 1<sup>er</sup> janvier 2013)
+du 20 décembre 2006 (Etat le 1<sup>er</sup> janvier 2018)
 
-|  | Constructrice métallique CFC/Constructeur métallique CFC |
+|  | Constructrice métallique CFC/Constructeur métallique CFC Metallbauerin EFZ/Metallbauer EFZ Metalcostruttrice AFC/Metalcostruttore AFC |
 |---|---|
-|  | Metallbauerin EFZ/Metallbauer EFZ |
-|  | Metalcostruttrice AFC/Metalcostruttore AFC |
 | 44504 | Construction métallique |
 | 44505 | Travaux de forge |
 | 44507 | Charpente métallique[^2] |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^3],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^4],<br>vu l’art. 4 al. 4 de l’ordonnance 5 du 28 septembre 2007[^5] relative à la loi sur le travail (OLT 5),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^4],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:
+arrête:*[^6]*
 
 # Section 1 Objet, orientations et durée
 
@@ -51,7 +49,7 @@ Les constructeurs métalliques CFC peuvent choisir entre les orientations suivan
 
 - a. construction métallique;
 - b. travaux de forge ;
-- c. charpente métallique[^6].
+- c. charpente métallique[^7].
 
 <sup>4</sup> L’orientation choisie est inscrite dans le contrat d’apprentissage avant le début de la formation professionnelle initiale.
 
@@ -114,21 +112,19 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. civilité;
 - g. résistance physique et psychique.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^8]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation donnent aux personnes en formation des directives et des recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et ils les leur expliquent.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants[^7] :
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-les travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement.
-
-<sup>4</sup> Une dérogation selon l’al. 3 présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, que doivent refléter les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé[^8].
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -215,7 +211,7 @@ Une personne peut être formée dans une entreprise si:
 
 <sup>3</sup> Tous les semestres, le formateur établit un rapport attestant le niveau atteint par la personne en formation.
 
-###### Art. 15 Dossier des prestations fournies durant la formation scolaire <br>et la formation initiale en école
+###### Art. 15 Dossier des prestations fournies durant la formation scolaire et la formation initiale en école
 
 Les prestataires de formations scolaires ainsi que de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -293,7 +289,7 @@ Le bulletin de notes mentionne:
 - b. les notes de chaque domaine de qualification ainsi que la note d’expérience de l’enseignement des connaissances professionnelles;
 - c. l’orientation choisie.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation dans la branche de la construction métallique
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation dans la branche de la construction métallique
 
 ###### Art. 22
 
@@ -349,14 +345,14 @@ Sont révoquées:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Introduit par la modification du 12 juin 2008, avec effet au 1er août 2008.
 [^3]: RS 412.10
 [^4]: RS 412.101
 [^5]: RS 822.115
-[^6]: Introduit par la modification du 12 juin 2008, avec effet au 1er août 2008.
-[^7]: Version du 12 juin 2008.
-[^8]: Version du 12 juin 2008.
+[^6]: Nouvelle teneur selon le ch. I 29 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Introduit par la mod. du 12 juin 2008, en vigueur depuis le 1er août 2008.
+[^8]: Nouvelle teneur selon le ch. II 29 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^9]: RS 412.101.241
 [^10]: RS 172.31
 [^11]: FF 1997 II 826
