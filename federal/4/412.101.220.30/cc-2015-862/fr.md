@@ -4,25 +4,25 @@ sr: "412.101.220.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/862"
 title: "Ordonnance du SEFRI du 9 novembre 2015 sur la formation professionnelle initiale de logisticienne/logisticien avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/862/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-862-20160101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/862/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-862-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.220.30
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Logisticienne/Logisticien avec attestation fédérale <br>de formation professionnelle (AFP)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale de logisticienne/logisticien avec attestation fédérale de formation professionnelle (AFP)**[^1]***
 
-du 9 novembre 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 9 novembre 2015 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 95511 | Logisticienne AFP/Logisticien AFP Logistikerin EBA/Logistiker EBA Addetta alla logistica CFP/Addetto alla logistica CFP |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -85,31 +85,23 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 2. encourager la rentabilité et l’efficacité des ressources,
   - 3. faire preuve de professionnalisme et de courtoisie à l’égard des clients.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup>
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-
-- a. les travaux qui dépassent objectivement les capacités physiques ou psychiques des jeunes;
-- b. les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- c. les travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement;
-- d. les travaux qui exposent les jeunes à des influences physiques dangereuses pour la santé, notamment les travaux exposant à un bruit considérable;
-- e. le triage de matériaux usagés.
-
-<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
 
-###### Art. 6 Formation à la pratique professionnelle dans l’entreprise <br>et dans d’autres lieux de formation comparables
+###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
@@ -120,7 +112,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | Total |
 |---|---|---|---|
 | a. Connaissances professionnelles |  |  |  |
-| – Réception des marchandises– Gestion des marchandises– Distribution des marchandises– Respect des directives en termes de sécurité au travail et de protection de la santé, des données et de l’environnement– Optimisation de la qualité, de la rentabilité et de l’efficacité des ressources | 200 | 200 | 400 |
+| – Réception des marchandisesGestion des marchandisesDistribution des marchandisesRespect des directives en termes de sécurité au travail et de protection de la santé, des données et de l’environnementOptimisation de la qualité, de la rentabilité et de l’efficacité des ressources | 200 | 200 | 400 |
 | Total | 200 | 200 | 400 |
 | b. Culture générale | 120 | 120 | 240 |
 | c. Education physique | [tab]40 | [tab]40 | [tab]80 |
@@ -128,7 +120,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -168,14 +160,9 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup>
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
 
-Sont annexées au plan de formation:
-
-- a. la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
-- b. les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
-
-# Section 6 Exigences minimales posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise
+# Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
 ###### Art. 10 Exigences minimales posées aux formateurs
 
@@ -216,7 +203,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 14 Dossier des prestations relatives à la formation <br>à la pratique professionnelle
+###### Art. 14 Dossier des prestations relatives à la formation à la pratique professionnelle
 
 <sup>1</sup> A la fin de chaque semestre, le formateur documente, sous la forme de contrôles de compétence, les prestations de la personne en formation.
 
@@ -256,7 +243,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 19 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 19 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -277,7 +264,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1. | Réception des marchandises Gestion des marchandises Distribution des marchandises | 80 min |  | 70 % |
 | 2. | Respect des directives en termes de sécurité au travail et de protection de la santé, des données et de l’environnement Optimisation de la qualité, de la rentabilité et de l’efficacité des ressources | 40 min |  | 30 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -356,7 +343,7 @@ Si l’AFP a été obtenue par le biais de la procédure de qualification avec e
 
 # Section 10 Développement de la qualité et organisation
 
-###### Art. 24 Commission suisse pour le développement de la profession <br>et la qualité de la formation desmétiers de la logistique
+###### Art. 24 Commission suisse pour le développement de la profession et la qualité de la formation desmétiers de la logistique
 
 <sup>1</sup>
 
@@ -396,7 +383,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 26 Abrogation d’un autre acte et révocation d’approbations
 
-<sup>1</sup> L’ordonnance du SEFRI du 18 octobre 2006 sur la formation professionnelle initiale de logisticien avec attestation fédérale de formation professionnelle (AFP)[^6] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 18 octobre 2006 sur la formation professionnelle initiale de logisticien avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation de logisticien AFP du 26 juillet 2010 est révoquée.
 
@@ -412,9 +399,13 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 17 à 23) entrent en vigueur le 1<sup>er</sup> janvier 2018.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: FF …
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 20 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 20 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: Nouvelle teneur selon le ch. III 6 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: RS 412.101.241
+[^10]: FF …
