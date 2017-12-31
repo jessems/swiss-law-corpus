@@ -4,19 +4,17 @@ sr: "412.101.220.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/628"
 title: "Ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/boucher-charcutier avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-628-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-628-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du SEFRI
-sur la formation professionnelle initiale de
-
 412.101.220.61
-
-bouchère-charcutière/boucher-charcutier
-avec attestation fédérale de formation professionnelle (AFP)*
-du 18 octobre 2016 (Etat le 1er janvier 2017)
+Ordonnance du SEFRI
+sur la formation professionnelle initiale
+Bouchère-charcutière/Boucher-charcutier avec attestation
+fédérale de formation professionnelle (AFP)*
+du 18 octobre 2016 (Etat le 1er janvier 2018)
 
 21812
 
@@ -24,15 +22,13 @@ Bouchère-charcutière AFP/Boucher-charcutier AFP
 Fleischfachassistentin EBA/Fleischfachassistent EBA
 Macellaia-salumiera CFP /Macellaio-salumiere CFP
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-en accord avec le Secrétariat d’Etat à l’économie,
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle
-(LFPr)1,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
 vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
 (OFPr)2,
 vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
 travailleurs (OLT 5)3,
-arrête:
+arrête:4
 
 Section 1
 
@@ -64,6 +60,9 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nouvelle teneur selon le ch. I 40 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 1
 
@@ -189,96 +188,43 @@ opérationnelles dans les domaines de compétences opérationnelles a et b. Selo
 domaine spécifique, elles doivent aussi acquérir obligatoirement les compétences
 opérationnelles du domaine de compétences opérationnelles c ou d.
 
-Section 3
-Sécurité au travail, protection de la santé et protection
-de l’environnement
-Art. 5
-1 Dès le début de la formation, les prestataires de la formation remettent et expli-
-
-quent aux personnes en formation les directives et les recommandations en matière
-de sécurité au travail, de protection de la santé et de protection de l’environnement,
 3
 
 412.101.220.61
 
 Formation professionnelle
 
+Section 3
+Sécurité au travail, protection de la santé et protection
+de l’environnement
+Art. 55
+1 Dès le début de la formation, les prestataires de la formation remettent et expli-
+
+quent aux personnes en formation les directives et les recommandations en matière
+de sécurité au travail, de protection de la santé et de protection de l’environnement,
 en particulier celles relatives à la communication des dangers (symboles de danger,
 pictogrammes, signes d’interdiction) dans ces trois domaines.
 2 Les directives et les recommandations précitées font partie intégrante de la forma-
 
 tion dispensée dans tous les lieux de formation et elles sont prises en considération
 dans les procédures de qualification.
-3 Les personnes en formation acquièrent, sur tous les lieux de formation, des con-
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-naissances en matière de développement durable, notamment en ce qui concerne
-l’équilibre entre les intérêts sociétaux, écologiques et économiques.
-4 En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+5 La dérogation visée à l’al. 4 présuppose que les personnes en formation soient
 
-formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-a.
-
-les travaux qui dépassent objectivement les capacités physiques ou psychiques des jeunes;
-
-b.
-
-les travaux exposant les jeunes à des agents chimiques dangereux pour la
-santé signalés par une phrase R conformément à l’ordonnance du 18 mai
-2005 sur les produits chimiques4 ou par une phrase H selon le règlement
-(CE) no 1272/20085, dans sa version citée dans l’ordonnance du 5 juin 2015
-sur les produits chimiques6: substances pouvant entraîner une sensibilisation
-par contact avec la peau (désignées par «S» dans la liste «Valeurs limites
-d’exposition aux postes de travail»; R43 / H317);
-
-c.
-
-les travaux qui s’effectuent avec des machines, des équipements et des outils
-présentant des risques d’accidents dont on peut supposer que les jeunes, du
-fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-
-d.
-
-les travaux comportant des risques importants d’incendie, d’explosion,
-d’accident, de maladie ou d’empoisonnement;
-
-e.
-
-les travaux qui les exposent à des influences physiques dangereuses pour la
-santé, notamment les travaux exposant à un bruit considérable;
-
-f.
-
-l’abattage industriel d’animaux.
-
-5 Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les
-
-personnes en formation soient formées, encadrées et surveillées en fonction des
-risques élevés; ces dispositions particulières sont définies dans le plan de formation
-en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
-
-4
-5
-
-6
-
-4
-
-[RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
-3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857. RO 2015 1903 art. 91].
-Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
-relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
-modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006.
-RS 813.11
-
-412.101.220.61
-
-Formation professionnelle initiale
-Bouchère-charcutière/Boucher-charcutier avec AFP. O du SEFRI
+formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces
+dispositions particulières sont définies dans l’annexe du plan de formation à titre de
+mesures d’accompagnement en matière de sécurité au travail et de protection de la
+santé.
 
 Section 4
-Etendue de la formation dans les différents lieux de formation et langue
-d’enseignement
+Etendue de la formation dans les différents lieux de formation et
+langue d’enseignement
 Art. 6
 
 Formation à la pratique professionnelle dans l’entreprise et
@@ -294,6 +240,18 @@ Ecole professionnelle
 
 obligatoire dispensé à l’école professionnelle comprend 720
 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
+
+5
+
+4
+
+Nouvelle teneur selon le ch. II 40 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+
+412.101.220.61
+
+Formation professionnelle initiale
+Bouchère-charcutière/Boucher-charcutier avec AFP. O du SEFRI
 
 Enseignement
 
@@ -360,7 +318,7 @@ du travail compétentes.
 3 L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
 
 27 avril 2006 concernant les conditions minimales relatives à la culture générale
-dans la formation professionnelle initiale7.
+dans la formation professionnelle initiale6.
 4 La langue d’enseignement est en règle générale la langue nationale du lieu d’im-
 
 plantation de l’école.
@@ -369,16 +327,7 @@ plantation de l’école.
 plantation de l’école et dans une autre langue nationale ou en anglais.
 6 Les cantons peuvent admettre d’autres langues d’enseignement.
 
-7
-
-RS 412.101.241
-
-5
-
-412.101.220.61
 Art. 8
-
-Formation professionnelle
 
 Cours interentreprises
 
@@ -386,6 +335,16 @@ Cours interentreprises
 
 cours par jour.
 2 Les jours et les contenus sont répartis sur 2 cours comme suit:
+
+6
+
+RS 412.101.241
+
+5
+
+412.101.220.61
+
+Formation professionnelle
 
 Production et
 transformation
@@ -460,22 +419,21 @@ détaille les contenus de la formation initiale et les dispositions en matière 
 sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et
 acquises dans chaque lieu de formation.
 
-3 Sont annexées au plan de formation:
+3 Le plan de formation est assorti de la liste des instruments servant à promouvoir la
 
-a.
+qualité de la formation professionnelle initiale avec indication des sources.7
+
+7
 
 6
 
-la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
+Nouvelle teneur selon le ch. III 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 Formation professionnelle initiale
 Bouchère-charcutière/Boucher-charcutier avec AFP. O du SEFRI
 
-b.
-
 412.101.220.61
-
-les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 Section 6
 Exigences minimales posées aux formateurs et nombre maximal
@@ -578,28 +536,201 @@ Dossier des prestations fournies durant les cours interentreprises
 
 Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme d’un contrôle de compétence.
 
-Section 8
+Section 88
 
 Procédures de qualification
 
-Art. 16 à 218
+Art. 16
 
+Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation
+professionnelle initiale:
 8
 
 8
 
-En vigueur à partir du 1er janv. 2019.
+Entre en vigueur le 1er janvier 2019.
 
 Formation professionnelle initiale
 Bouchère-charcutière/Boucher-charcutier avec AFP. O du SEFRI
 
-Section 9
+412.101.220.61
+
+a.
+
+conformément à la présente ordonnance;
+
+b.
+
+dans une institution de formation accréditée par le canton, ou
+
+c.
+
+dans un autre cadre que celui d’une filière de formation réglementée et qui:
+1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
+2. a effectué 2 ans au minimum de cette expérience dans le domaine
+d’activité des bouchers-charcutiers AFP, et
+3. démontre qu’elle satisfait aux exigences des procédures de qualification.
+
+Art. 17
+
+Objet
+
+Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
+Art. 18
+
+Etendue et organisation de la procédure de qualification
+avec examen final
+
+1 La procédure de qualification avec examen final porte sur les compétences opéra-
+
+tionnelles dans les domaines de qualification ci-après selon les modalités suivantes:
+a.
+
+travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une
+durée de 8 heures. Ce domaine de qualification est évalué vers la fin de la
+formation professionnelle initiale. La personne en formation doit montrer
+qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art
+et en fonction des besoins et de la situation. Le dossier de formation et les
+documents relatifs aux cours interentreprises peuvent être utilisés comme
+aides. Ce domaine de qualification porte sur les domaines de compétences
+opérationnelles ci-après assortis des pondérations suivantes:
+Point
+Domaine de compétences opérationnelles
+d’appréciation
+
+1
+2
+
+b.
+
+Pondération
+
+60 %
+Transformation de la viande
+Garantie de la durabilité et des prescriptions en matière de qualité
+Domaine de compétences opérationnelles propre au domaine
+40 %
+spécifique
+
+culture générale. Ce domaine de qualification est régi par l’ordonnance du
+SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
+culture générale dans la formation professionnelle initiale9.
+
+2 Dans chaque domaine de qualification, les prestations sont évaluées par au moins
+
+deux experts aux examens.
+
+9
+
+RS 412.101.241
+
+9
+
+412.101.220.61
+Art. 19
+
+Formation professionnelle
+
+Conditions de réussite, calcul et pondération des notes
+
+1 La procédure de qualification avec examen final est réussie si:
+
+a.
+
+la note du domaine de qualification «travail pratique» est supérieure ou égale
+à 4, et
+
+b.
+
+la note globale est supérieure ou égale à 4.
+
+2 La note globale correspond à la moyenne, arrondie à la première décimale, des
+
+notes pondérées des domaines de qualification de l’examen final et de la note
+d’expérience pondérée.
+3 La note d’expérience correspond à la moyenne, arrondie à une note entière ou à
+
+une demi-note, des quatre notes semestrielles pour l’enseignement des connaissances professionnelles.
+4 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+a.
+
+travail pratique: 50 %;
+
+b.
+
+culture générale: 20 %;
+
+c.
+
+note d’expérience: 30 %.
+
+Art. 20
+
+Répétitions
+
+1 La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
+2 Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+3 Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseigne-
+
+ment des connaissances professionnelles, l’ancienne note d’expérience est prise en
+compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances
+professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont
+prises en compte pour le calcul de la note d’expérience.
+4 Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours
+
+interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent
+à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes
+sont prises en compte pour le calcul de la note d’expérience.
+Art. 21
+
+Cas particulier
+
+1 Pour les personnes qui ont suivi la formation préalable hors du cadre de la forma-
+
+tion professionnelle initiale réglementée et subi l’examen final régi par la présente
+ordonnance, il n’y a pas de note d’expérience.
+2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+10
+
+a.
+
+travail pratique: 80 %;
+
+b.
+
+culture générale: 20 %.
+
+Formation professionnelle initiale
+Bouchère-charcutière/Boucher-charcutier avec AFP. O du SEFRI
+
+Section 910
 
 412.101.220.61
 
 Certificat et titre
 
-Art. 229
+Art. 22
+1 La personne qui a réussi une procédure de qualification reçoit l’attestation fédérale
+
+de formation professionnelle (AFP).
+2 L’AFP autorise ses titulaires à porter le titre légalement protégé de «bouchère-
+
+charcutière AFP»/«boucher-charcutier AFP».
+3 Si l’AFP a été obtenue par le biais de la procédure de qualification avec examen
+
+final, le bulletin de notes mentionne:
+a.
+
+la note globale;
+
+b.
+
+les notes de chaque domaine de qualification de l’examen final et, sous
+réserve de l’art. 21, al. 1, la note d’expérience.
 
 Section 10
 
@@ -634,19 +765,28 @@ cantons.
 3 Les domaines spécifiques et les orientations selon l’ordonnance du SEFRI du
 
 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/
-boucher-charcutier avec certificat fédéral de capacité (CFC)10 doivent être représentés.
+boucher-charcutier avec certificat fédéral de capacité (CFC)11 doivent être représentés.
 4 La commission s’auto-constitue.
 5 Elle est notamment chargée des tâches suivantes:
 
-9
-10
-
 a.
+
+10
+11
 
 examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de
 formation en fonction des développements économiques, technologiques,
 écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects
 organisationnels de la formation professionnelle initiale;
+
+Entre en vigueur le 1er janvier 2019.
+RS 412.101.220.62
+
+11
+
+412.101.220.61
+
+Formation professionnelle
 
 b.
 
@@ -667,15 +807,8 @@ e.
 
 prendre position sur les instruments servant à promouvoir la qualité de la
 formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.
-En vigueur à partir du 1er janv. 2019.
-RS 412.101.220.62
 
-9
-
-412.101.220.61
 Art. 24
-
-Formation professionnelle
 
 Organe responsable et organisation des cours interentreprises
 
@@ -701,7 +834,7 @@ Abrogation d’un autre acte et révocation d’approbations
 
 1 L’ordonnance du SEFRI du 22 août 2007 sur la formation professionnelle initiale
 
-d’assistant en boucherie et charcuterie avec attestation fédérale de formation professionnelle (AFP)11 est abrogée.
+d’assistant en boucherie et charcuterie avec attestation fédérale de formation professionnelle (AFP)12 est abrogée.
 2 L’approbation du plan de formation d’assistant en boucherie et charcuterie AFP du
 
 22 août 2007 est révoquée.
@@ -715,7 +848,19 @@ terie avant le 1er janvier 2017 l’achèvent selon l’ancien droit.
 2 Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2020
 
 la procédure de qualification avec examen final d’assistant en boucherie et charcuterie verront leurs prestations appréciées selon l’ancien droit.
+
+12
+
+12
+
+[RO 2007 7025]
+
+Formation professionnelle initiale
+Bouchère-charcutière/Boucher-charcutier avec AFP. O du SEFRI
+
 Art. 27
+
+412.101.220.61
 
 Entrée en vigueur
 
@@ -726,8 +871,10 @@ l’al. 2 étant réservées.
 
 (art. 16 à 22) entrent en vigueur le 1er janvier 2019.
 
-11
+13
 
-10
+412.101.220.61
 
-[RO 2007 7025]
+14
+
+Formation professionnelle
