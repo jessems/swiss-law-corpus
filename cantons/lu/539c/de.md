@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/52755/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/52756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539c
 Statut
 der Universität Luzern
-vom 12. Dezember 2001 (Stand 1. März 2017)
+vom 12. Dezember 2001 (Stand 1. Januar 2018)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -679,17 +679,21 @@ Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten
 § 25
 
 Gleichstellungskommission
-Die Gleichstellungskommission unterstützt die Universitätsorgane in ihren Bestrebungen zur Beseitigung von Diskriminierungen sowie zur Verwirklichung der Gleichstellung der Geschlechter und der Gleichstellung der Menschen mit Behinderung. Sie arbeitet zu diesem Zweck mit den zuständigen Instanzen der Universität Luzern und den Fakultäten, Seminaren, Instituten und weiteren Organisationseinheiten zusammen. Sie erhält dazu die notwendigen Informationen. *
+Die Gleichstellungskommission begleitet und fördert die nachhaltige Verankerung der
+Chancengleichheit als Querschnittaufgabe im Sinne der Qualitätsentwicklung in allen
+Aufgabenbereichen der Universität. *
 1
 
 2
 
-Die Gleichstellungskommission besteht aus mindestens sechs Mitgliedern, wobei die
-Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte und die Generalsekretärin oder der Generalsekretär Einsitz nehmen. Es ist auf eine
-ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
+Die Gleichstellungskommission besteht aus mindestens sieben Mitgliedern, wobei die
+Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte, die Generalsekretärin oder der Generalsekretär und die Leiterin oder der Leiter
+des Personaldienstes Einsitz nehmen. Weitere Personen können auf Antrag der Rektorin
+oder des Rektors zur Wahl vorgeschlagen werden. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin
+oder dem zuständigen Prorektor geleitet. *
 3
 
-Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten und der einzelnen Gruppierungen auf eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
+Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten, der einzelnen Gruppierungen und der Rektorin oder des Rektors auf eine Amtsdauer von zwei Jahren. Eine Wiederwahl ist möglich; die gesamte Amtszeit eines Mitglieds der Gleichstellungskommission darf die Dauer von acht Jahren nicht überschreiten. Für die Mitglieder von Amtes wegen gemäss Absatz 2 gilt keine Amtszeitbeschränkung. *
 
 Nr. 539c
 
@@ -1353,16 +1357,16 @@ Titel 2.2
 § 24 Abs. 2
 § 24 Abs. 2
 § 25 Abs. 1
+§ 25 Abs. 1
 § 25 Abs. 2
+§ 25 Abs. 2
+§ 25 Abs. 3
 Titel 2.3a
 § 25a
 Titel 2.4
 § 26
 § 26 Abs. 1
 § 26 Abs. 2
-§ 27
-§ 29
-§ 30
 
 Beschlussdatum
 12.12.2001
@@ -1415,16 +1419,16 @@ Beschlussdatum
 22.02.2013
 18.01.2017
 22.02.2013
+15.12.2017
 18.01.2017
+15.12.2017
+15.12.2017
 22.02.2013
 22.02.2013
 18.01.2017
 18.01.2017
 18.01.2017
 18.01.2017
-22.02.2013
-22.02.2013
-22.02.2013
 
 Inkrafttreten
 01.10.2001
@@ -1477,16 +1481,16 @@ Inkrafttreten
 01.08.2013
 01.03.2017
 30.11.2014
+01.01.2018
 01.03.2017
+01.01.2018
+01.01.2018
 01.08.2013
 01.08.2013
 01.03.2017
 01.03.2017
 01.03.2017
 01.03.2017
-01.08.2013
-01.08.2013
-01.08.2013
 
 Änderung
 Erstfassung
@@ -1540,13 +1544,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 Titel geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -1601,19 +1605,22 @@ G 2013 196
 G 2013 196
 G 2017-015
 G 2014 403
+G 2017-120
 G 2017-015
+G 2017-120
+G 2017-120
 G 2013 196
 G 2013 196
 G 2017-015
 G 2017-015
 G 2017-015
 G 2017-015
-G 2013 196
-G 2013 196
-G 2013 196
 
 Nr. 539c
 Element
+§ 27
+§ 29
+§ 30
 § 31
 § 32
 § 32 Abs. 2
@@ -1630,6 +1637,9 @@ Element
 
 25
 Beschlussdatum
+22.02.2013
+22.02.2013
+22.02.2013
 28.01.2009
 28.01.2009
 22.02.2013
@@ -1645,6 +1655,9 @@ Beschlussdatum
 22.02.2013
 
 Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
 01.08.2009
 01.08.2009
 01.08.2013
@@ -1663,6 +1676,9 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1675,6 +1691,9 @@ geändert
 geändert
 
 Fundstelle G
+G 2013 196
+G 2013 196
+G 2013 196
 G 2009 37
 G 2009 37
 G 2013 196
@@ -2019,6 +2038,9 @@ Beschlussdatum
 18.01.2017
 18.01.2017
 18.01.2017
+15.12.2017
+15.12.2017
+15.12.2017
 
 27
 Inkrafttreten
@@ -2035,6 +2057,9 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 14a Abs. 3
@@ -2050,6 +2075,9 @@ Titel 2.4
 § 26
 § 26 Abs. 1
 § 26 Abs. 2
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 25 Abs. 3
 
 Änderung
 aufgehoben
@@ -2063,6 +2091,9 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -2080,3 +2111,6 @@ G 2017-015
 G 2017-015
 G 2017-015
 G 2017-015
+G 2017-120
+G 2017-120
+G 2017-120
