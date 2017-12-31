@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.100"
 title: "Gesetz über die Grundbuchabgaben"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.100/versions/1669/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.100/versions/2503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/452"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>über die Grundbuchabgaben
 
-Vom 07.05.1980 (Stand 01.01.2012)
+Vom 07.05.1980 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches[^1], Art. 33 Abs. 1 lit. e und Art. 77 Abs. 3 der Staatsverfassung[^2], § 140 des Einführungsgesetzes vom 27. März 1911 zum Schweizerischen Zivilgesetzbuch[^3] und § 39 der Grossratsverordnung vom 5. Juli 1911 über die Einführung des Grundbuches[^4],
+gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches[^1], § 117 Abs. 1 der Kantonsverfassung und § 39 der Grossratsverordnung vom 5. Juli 1911 über die Einführung des Grundbuches[^2], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Abgabenbefreiung
 
-<sup>1</sup> Keine Abgaben werden erhoben auf grundbuchlichen Vorgängen, die mit Bodenverbesserungen (Art. 954 Abs. 2 und Art. 703 des Schweizerischen Zivilgesetzbuches[^5]) oder Entschuldungsmassnahmen (Art. 100 des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen[^6]) im Zusammenhang stehen, oder die einen Bodenaustausch zur Abrundung landwirtschaftlicher Betriebe zum Gegenstand haben, sofern dabei eine volle Arrondierung erreicht wird.
+<sup>1</sup> Keine Abgaben werden erhoben auf grundbuchlichen Vorgängen, die mit Bodenverbesserungen (Art. 954 Abs. 2 und Art. 703 des Schweizerischen Zivilgesetzbuches[^3]) oder Entschuldungsmassnahmen (Art. 100 des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen[^4]) im Zusammenhang stehen, oder die einen Bodenaustausch zur Abrundung landwirtschaftlicher Betriebe zum Gegenstand haben, sofern dabei eine volle Arrondierung erreicht wird.
 
 <sup>2</sup> Der Regierungsrat kann die Abgaben angemessen herabsetzen, wenn der Landabtausch zur teilweisen Abrundung landwirtschaftlicher Betriebe führt oder wenn nur ein Teil des abgetauschten Landes zu einer Parzelle vereinigt wird.
 
@@ -123,7 +123,7 @@ beschliesst:
 
 ###### § 19 Wasserrechtsverleihungen
 
-<sup>1</sup> Für die Eintragung von Wasserrechtsverleihungen beträgt die Abgabe 2½ ‰ des Steuerwertes des Werkes und der dazu gehörenden Anlagen, mindestens jedoch Fr. 100.–.
+<sup>1</sup> Für die Eintragung von Wasserrechtsverleihungen beträgt die Abgabe 2½ ‰ des Steuerwertes des Werkes und der dazu gehörenden Anlagen, mindestens jedoch Fr. 100.–. \*
 
 ###### § 20 Stockwerkeigentum
 
@@ -193,11 +193,11 @@ beschliesst:
 
 ###### § 31 Vollstreckbarkeit der Abgabenrechnungen
 
-<sup>1</sup> Rechtskräftige Verfügungen betreffend Grundbuchabgaben bilden definitive Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^7].
+<sup>1</sup> Rechtskräftige Verfügungen betreffend Grundbuchabgaben bilden definitive Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^5].
 
 ###### § 32 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Dekret über den Grundbuchtarif vom 15. Dezember 1970[^8] ist aufgehoben.
+<sup>1</sup> Das Dekret über den Grundbuchtarif vom 15. Dezember 1970[^6] ist aufgehoben.
 
 ###### § 33 Inkrafttreten
 
@@ -219,7 +219,7 @@ Sieber
 
 *Angenommen in der Volksabstimmung vom 28. September 1980.*
 
-*Inkrafttreten: 1. Januar 1981*[^9]
+*Inkrafttreten: 1. Januar 1981*[^7]
 
 Bd. 10 S. 243
 
@@ -240,17 +240,21 @@ Bd. 10 S. 243
 | 25.11.2008 | 01.07.2009 | § 22 | aufgehoben | 2009 S. 105 |
 | 25.11.2008 | 01.07.2009 | § 23 Abs. 1, lit. a) | geändert | 2009 S. 105 |
 | 24.05.2011 | 01.01.2012 | § 23 Abs. 1, lit. e) | aufgehoben | 2011/6-07 |
+| 27.06.2017 | 01.01.2018 | Ingress | geändert | 2017/9-09 |
+| 27.06.2017 | 01.01.2018 | § 19 Abs. 1 | geändert | 2017/9-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1980 | 01.01.1981 | Erstfassung | Bd. 10 S. 243 |
+| Ingress | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 1a | 09.03.1999 | 01.08.1999 | eingefügt | 1999 S. 117 |
 | § 7 | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 117 |
 | § 8 Abs. 1 | 25.11.2008 | 01.07.2009 | geändert | 2009 S. 105 |
 | § 8 Abs. 2 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 117 |
 | § 9 | 09.03.1999 | 01.08.1999 | aufgehoben | 1999 S. 117 |
+| § 19 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | Titel 2.3. | 25.11.2008 | 01.07.2009 | aufgehoben | 2009 S. 105 |
 | § 22 | 25.11.2008 | 01.07.2009 | aufgehoben | 2009 S. 105 |
 | § 23 Abs. 1 | 21.03.1995 | 01.01.1996 | geändert | 1995 S. 139 |
@@ -260,11 +264,9 @@ Bd. 10 S. 243
 | § 34 | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 117 |
 
 [^1]: SR 210
-[^2]: AGS Bd. 1 S. 1; der genannten Bestimmung entspricht heute § 117 Abs. 1 der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
-[^3]: SAR 210.100
-[^4]: SAR 720.110
-[^5]: SR 210
-[^6]: SR 211.412.12
-[^7]: SR 281.1
-[^8]: AGS Bd. 7 S. 533; Bd. 10 S. 61
-[^9]: RRB vom 20. Oktober 1980 (AGS Bd. 10 S. 257).
+[^2]: SAR 720.110
+[^3]: SR 210
+[^4]: SR 211.412.12
+[^5]: SR 281.1
+[^6]: AGS Bd. 7 S. 533; Bd. 10 S. 61
+[^7]: RRB vom 20. Oktober 1980 (AGS Bd. 10 S. 257).
