@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20170901-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale
 741.01
 
 (LCStr)
-del 19 dicembre 1958 (Stato 1° settembre 2017)
+del 19 dicembre 1958 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 82 capoversi 1 e 2, 110 capoverso 1 lettera a, 122 capoverso 1
@@ -3787,7 +3787,8 @@ Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 201
 federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
 200 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013, Capo terzo in
 vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455), Capo primo non
-ancora in vigore.
+ancora in vigore. Vedi anche le mod. degli art. 89b e 89e per il 1. gen. 2018
+(RU 2017 6839).
 
 56
 
