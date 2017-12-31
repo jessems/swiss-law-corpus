@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "fr"
-version: "2016-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/451.1/versions/1788/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/451.1/versions/2275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la protection de la nature, du paysage et des sites
 
 (LcPN)
 
-du 13.11.1998 (état 01.01.2016)
+du 13.11.1998 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -132,6 +132,14 @@ ordonne:
 
 <sup>3</sup> Le concept est publié et actualisé périodiquement.
 
+###### Art. 7b \* Consultation des organes cantonaux
+
+<sup>1</sup> Lorsqu'un projet de construction figure dans un inventaire fédéral ou cantonal, la commune transmet le dossier au secrétariat cantonal des constructions qui consulte les organes cantonaux concernés.
+
+<sup>2</sup> Dans les secteurs de fouilles archéologiques, tout projet de construction entraînant des modifications du sol ou rendant impossible des fouilles ultérieures doit être soumis pour préavis au service chargé des recherches archéologiques.
+
+<sup>3</sup> Les objets dont la protection n'est pas réglée peuvent être soumis à des conditions particulières dans le cadre de la procédure d'autorisation de construire
+
 ###### Art. 8 Inventaire des objets de protection
 
 <sup>1</sup> Les objets d'importance nationale figurent dans les inventaires fédéraux. \*
@@ -148,9 +156,11 @@ ordonne:
 
 <sup>2</sup> Le canton détermine les objets à protéger d'importance cantonale. Le Conseil d'Etat règle la procédure dans le respect de l'article 3.
 
-<sup>3</sup> Les communes déterminent les objets à protéger d'importance communale dans le cadre de leur aménagement du territoire et selon la législation sur les constructions. Elles coordonnent le classement des objets qui relèvent de l'intérêt de plusieurs communes.
+<sup>3</sup> Les communes déterminent les objets à protéger d'importance communale et requièrent leur classement. Le Conseil d'Etat règle la procédure. Cas échéant, elles coordonnent le classement des objets qui relèvent de l'intérêt de plusieurs communes \*
 
 <sup>4</sup> Le dossier de classement précise les motifs qui confèrent aux objets de l'inventaire une importance cantonale ou communale, ainsi que les conséquences financières prévisibles de ce classement.
+
+<sup>4<sup>bis</sup></sup> Dès la mise à l'enquête du dossier jusqu'à l'entrée en vigueur de la décision de classement, il ne peut être apporté aucune modification à l'état des objets à classer. \*
 
 <sup>5</sup> La documentation concernant les objets soumis au classement est accessible au public dès l'ouverture de la procédure.
 
@@ -174,7 +184,7 @@ ordonne:
 
 <sup>3</sup> Toute modification ou construction se rapportant aux objets protégés par le canton ainsi qu'au voisinage immédiat des sites protégés nécessite l'avis du service spécialisé cantonal.
 
-<sup>4</sup> Les communes règlent la protection des objets d'importance communale selon la législation spéciale, en particulier celle sur les constructions et l'aménagement du territoire.
+<sup>4</sup> Les communes règlent la protection des objets d'importance communale selon la législation sur l'aménagement du territoire. Les objets dignes de protection peuvent exceptionnellement faire l’objet d'une décision de mise sous protection de cas en cas à l'intérieur de la zone à bâtir, après avoir obtenu le préavis du service compétent. \*
 
 ###### Art. 13 Faune et flore protégées
 
@@ -560,6 +570,10 @@ RCV BO/Abl. 5/1999, 39/2000
 | 16.05.2013 | 01.01.2014 | Art. 34a | introduit | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 35 al. 1 | modifié | BO/Abl. 36/2013, 52/2013 |
 | 07.03.2016 | 01.01.2016 | Art. 21 al. 3 | modifié | BO/Abl. 15/2016 |
+| 15.12.2016 | 01.01.2018 | Art. 7b | introduit | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 9 al. 3 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 9 al. 4<sup>bis</sup> | introduit | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 12 al. 4 | modifié | BO/Abl. 1/2017, 31/2017 |
 
 # Tableau des modifications par disposition
 
@@ -572,10 +586,14 @@ RCV BO/Abl. 5/1999, 39/2000
 | Art. 6 al. 2 | 14.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 6a | 14.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
 | Art. 7a | 14.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
+| Art. 7b | 15.12.2016 | 01.01.2018 | introduit | BO/Abl. 1/2017, 31/2017 |
 | Art. 8 al. 1 | 14.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 al. 1<sup>bis</sup> | 14.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 al. 1<sup>ter</sup> | 14.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
+| Art. 9 al. 3 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 9 al. 4<sup>bis</sup> | 15.12.2016 | 01.01.2018 | introduit | BO/Abl. 1/2017, 31/2017 |
 | Art. 9 al. 6 | 14.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
+| Art. 12 al. 4 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
 | Art. 16 al. 1 | 14.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 16 al. 2 | 14.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 17 | 14.09.2011 | 01.01.2012 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
