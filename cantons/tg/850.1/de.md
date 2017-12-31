@@ -3,16 +3,17 @@ jurisdiction: "TG"
 number: "850.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/89504/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/214368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18069"
 format: "pdf"
 ---
 
 850.1
 
-Gesetz über die öffentliche Sozialhilfe (Sozialhilfegesetz)
-vom 29. März 1984 (Stand 1. Juni 2015)
+Gesetz über die öffentliche Sozialhilfe (Sozialhilfegesetz,
+SHG)
+vom 29. März 1984 (Stand 1. Januar 2018)
 
 1. Zweck und Organisation
 § 1
@@ -29,15 +30,14 @@ Zusammenarbeit
 Gemeinden und führt eine Koordinationsstelle.
 § 3
 Vereinbarungen mit anderen Kantonen
-1 Der Grosse Rat kann Vereinbarungen der Kantone über Einrichtungen der öffentli chen Sozialhilfe beitreten.
+1 Der Grosse Rat kann Vereinbarungen der Kantone über Einrichtungen der öffentlichen Sozialhilfe beitreten.
 § 4
 Zuständigkeit
 1 Zuständig ist die Wohnsitzgemeinde des Hilfsbedürftigen. Die Gemeinde des Aufenthaltsortes ist zuständig, solange die Wohnsitzgemeinde nicht feststeht oder wenn
 jemand unaufschiebbar der Hilfe bedarf.
 2 Wohnsitz und Aufenthalt bestimmen sich nach den Vorschriften des Bundes über
-die Zuständigkeit für die Unterstützung Bedürftiger 1).
+die Zuständigkeit für die Unterstützung Bedürftiger1).
 3 Kantonale Amtsstelle gemäss dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger ist das Fürsorgeamt. *
-
 1)
 
 SR 851.1
@@ -47,14 +47,17 @@ SR 851.1
 1
 
 850.1
-
-Sozialhilfegesetz (SHG)
-
 § 5
+
+SHG
+
 Fürsorgebehörde
-1 Die Gemeinde wählt die Fürsorgebehörde, deren Präsidenten sowie einen oder
+
+Die Gemeinde wählt die Fürsorgebehörde, deren Präsidenten sowie einen oder
 mehrere Fürsorger. Sie kann ihre Wahlbefugnisse dem Gemeinderat oder der erweiterten Behörde übertragen.
 2 Mehrere Gemeinden können einen gemeinsamen Fürsorger ernennen.
+1
+
 § 6*
 Aufsicht
 1 Das zuständige Departement beaufsichtigt die für die Sozialhilfe zuständigen Behörden.
@@ -62,7 +65,7 @@ Aufsicht
 3 … *
 § 6a *
 Heime
-1 Unter einem Heim ist ein von einer oder mehreren Personen geleiteter Kollektiv haushalt zu verstehen, der bezweckt, mehr als vier Personen für die Dauer von mindestens fünf Tagen in der Woche, in der Regel gegen Entgelt, Unterkunft, Verpflegung, Betreuung oder weitere Dienstleistungen zu gewähren.
+1 Unter einem Heim ist ein von einer oder mehreren Personen geleiteter Kollektiv haushalt zu verstehen, der bezweckt, mehr als vier Personen für die Dauer von mindestens fünf Tagen in der Woche, in der Regel gegen Entgelt, Unterkunft, Verpfle gung, Betreuung oder weitere Dienstleistungen zu gewähren.
 § 6b *
 Bewilligung
 1 Errichtung und Betrieb eines Heimes bedürfen einer Bewilligung des Departementes.
@@ -75,9 +78,10 @@ die Räumlichkeiten und Einrichtungen zweckmässig sind,
 eine einwandfreie Betriebsführung gewährleistet ist.
 § 6c *
 Betreuungs- und Pflegeangebote
-1 Errichtung und Betrieb von Betreuungs- und Pflegeangeboten, in denen bis zu
-vier volljährigen Personen gegen Entgelt Unterkunft, Verpflegung, Betreuung oder
-weitere Dienstleistungen gewährt werden, bedürfen einer Bewilligung der Politischen Gemeinde und unterstehen deren Aufsicht. Der Regierungsrat regelt die Ausnahmen für Angehörige und enge Bezugspersonen. *
+1 Errichtung und Betrieb von Betreuungs- und Pflegeangeboten, in denen bis zu vier
+volljährigen Personen gegen Entgelt Unterkunft, Verpflegung, Betreuung oder weitere Dienstleistungen gewährt werden, bedürfen einer Bewilligung der Politischen
+Gemeinde und unterstehen deren Aufsicht. Der Regierungsrat regelt die Ausnahmen
+für Angehörige und enge Bezugspersonen. *
 2 Gegen Entscheide der Politischen Gemeinde kann innert 20 Tagen beim Departement für Finanzen und Soziales Rekurs erhoben werden.
 § 6d *
 Richtlinien
@@ -86,7 +90,7 @@ die notwendigen Richtlinien.
 
 2
 
-Sozialhilfegesetz (SHG)
+SHG
 
 850.1
 
@@ -116,43 +120,16 @@ Weigerung wird die Unterstützung gekürzt oder eingestellt.
 
 2.2. Besondere Massnahmen
 2.2.1. … *
-§ 9*
+§ 9–12 * …
 
-…
-
-§ 10 *
-
-…
-
-§ 11 *
-
-…
+2.2.2. Inkassohilfe und Bevorschussung
+§ 13–16 * …
 
 3
 
 850.1
-§ 12 *
 
-Sozialhilfegesetz (SHG)
-
-…
-
-2.2.2. Inkassohilfe und Bevorschussung
-§ 13 *
-
-…
-
-§ 14 *
-
-…
-
-§ 15 *
-
-…
-
-§ 16 *
-
-…
+SHG
 
 3. Finanzierung
 § 17
@@ -162,8 +139,7 @@ Herkunft der Mittel
 familienrechtlichen Unterhalts- oder Unterstützungsbeiträgen;
 2.
 Rückerstattungen;
-3.
-Einbürgerungstaxen und Erträgen von Fonds;
+3. * Erträgen von Fonds;
 4.
 allgemeinen Mitteln;
 5. * Beiträgen des Kantons an stationäre Aufenthalte.
@@ -175,18 +151,7 @@ Unterstützungspflichtige zur Hilfe aufzufordern und zwischen ihnen und dem Hilf
 § 19
 Rückerstattungen durch Private
 1 Zu Unrecht bezogene Leistungen sind samt Zins zurückzuerstatten.
-
-1)
-
-4
-
-SR 210
-
-Sozialhilfegesetz (SHG)
-
-850.1
-
-Wer nach dem vollendeten 18. Altersjahr Unterstützungsbeiträge bezogen hat, ist
+2 Wer nach dem vollendeten 18. Altersjahr Unterstützungsbeiträge bezogen hat, ist
 zur Rückerstattung verpflichtet, soweit dies zumutbar ist. Erben haften bis zur Höhe
 ihrer Erbschaft. *
 3 Wer Vorschüsse bezogen hat, ist zur Rückerstattung verpflichtet, soweit der
@@ -194,11 +159,19 @@ Schuldner die vorgeschossenen Unterhaltsbeiträge bezahlt hat oder soweit er die
 beerbt.
 4 Rückerstattungsansprüche verjähren fünf Jahre seit Kenntnis, in jedem Fall aber 15
 Jahre seit der letzten Leistung. Bei Haftung aus Erbschaft beträgt die Frist 20 Jahre.
-2
-
 § 19a * Rückerstattung von Bevorschussungen
 1 Bevorschusst die Fürsorgebehörde Versicherungsleistungen oder vermögensrechtliche Forderungen gegenüber Dritten, gehen die betreffenden Ansprüche der Sozialhilfebedürftigen im Umfang der geleisteten Zahlungen mit allen Rechten auf die
 Fürsorgebehörde über. Diese kann verlangen, dass ihr diese Leistungen direkt ausbezahlt werden.
+1)
+
+4
+
+SR 210
+
+850.1
+
+SHG
+
 § 20 *
 
 …
@@ -213,8 +186,7 @@ Beiträge des Kantons
 1.
 Erwerb, Bau oder Betrieb von Einrichtungen für Hilfsbedürftige;
 2.
-anerkannte Hilfswerke, soweit diese der Verhinderung oder Linderung sozialer
-Not dienen;
+anerkannte Hilfswerke, soweit diese der Verhinderung oder Linderung sozialer Not dienen;
 3.
 Ausbildung von Fachpersonal.
 § 21a * Beiträge an stationäre Aufenthalte
@@ -222,15 +194,7 @@ Ausbildung von Fachpersonal.
 Beiträge an den stationären Aufenthalt von: *
 1.
 Hilfsbedürftigen, deren Aufenthalt aus Mitteln der öffentlichen Sozialhilfe finanziert wird;
-
-5
-
-850.1
-
-Sozialhilfegesetz (SHG)
-
 2.
-
 nicht versicherten Ausländern ohne festen Wohnsitz in der Schweiz, die infolge Krankheit oder Unfall einer unaufschiebbaren Behandlung bedürfen, sofern
 eine Kostengutsprache des Kantons eingeholt worden ist.
 2 Der Regierungsrat regelt die näheren Voraussetzungen für die Beiträge. Die Höhe
@@ -243,7 +207,19 @@ AHV-Rente und Ergänzungsleistungen für Heimbewohner gedeckt werden.
 § 21b * Beiträge an Restdefizite
 1 Der Kanton richtet einer pflichtigen Gemeinde ab Eingang ihres Kostengutsprachegesuches Beiträge an die Nettotageskosten abzüglich Kostgeld (Restdefizit) gemäss
 Interkantonaler Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung)1) aus.
-2 § 21a Absatz 2 gilt sinngemäss.
+1)
+
+Jetzt Interkantonale Vereinbarung für soziale Einrichtungen IVSE (RB 850.6)
+
+5
+
+850.1
+2
+
+SHG
+
+§ 21a Abs. 2 gilt sinngemäss.
+
 § 22
 Öffentliche Sammlungen, Betteln
 1 Öffentliche Sammlungen für gemeinnützige oder wohltätige Zwecke bedürfen einer Bewilligung des zuständigen Departementes des Regierungsrates. Beschränkt
@@ -257,17 +233,6 @@ Gemeindepräsidenten. *
 Schweigepflicht
 1 Wer Aufgaben der öffentlichen Sozialhilfe wahrnimmt, ist zur Verschwiegenheit
 verpflichtet.
-
-1)
-
-6
-
-Jetzt Interkantonale Vereinbarung für soziale Einrichtungen IVSE; 850.6.
-
-Sozialhilfegesetz (SHG)
-
-850.1
-
 § 24
 Beginn und Durchführung der Hilfe
 1 Die Fürsorgebehörde leistet die in diesem Gesetz vorgesehene Hilfe, sobald sie
@@ -287,9 +252,19 @@ vermögensrechtliche Ansprüche, die nicht von Gesetzes wegen übergehen, an die
 Gemeinde abtritt.
 3 Hilfsbedürftigen, die Anordnungen der Behörden nicht befolgen oder deren Hilfe
 missbrauchen, wird die Unterstützung nach Verwarnung gekürzt oder eingestellt. *
+
+6
+
+850.1
+
+SHG
+
 § 26 *
+
 Rechtsmittel
-1 Gegen Entscheide der für die Sozialhilfe zuständigen Behörden kann innert 20 Tagen beim Departement Rekurs erhoben werden.
+
+Gegen Entscheide der für die Sozialhilfe zuständigen Behörden kann innert 20 Tagen beim Departement Rekurs erhoben werden.
+1
 
 5. Übergangs- und Schlussbestimmungen
 § 27 *
@@ -308,7 +283,7 @@ Vom Bundesrat genehmigt am 30. Dezember 1985, in Kraft gesetzt auf den 1. Januar
 
 850.1
 
-Sozialhilfegesetz (SHG)
+SHG
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -344,6 +319,7 @@ Titel 2.2.1.
 § 14
 § 15
 § 16
+§ 17 Abs. 1, 3.
 § 17 Abs. 1, 5.
 § 19 Abs. 2
 § 19a
@@ -380,6 +356,7 @@ Titel 2.2.1.
 07.03.2007
 07.03.2007
 07.03.2007
+06.12.2017
 17.08.1994
 21.04.1999
 21.05.2003
@@ -416,6 +393,7 @@ Titel 2.2.1.
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2018
 01.10.1995
 01.01.2000
 01.10.2003
@@ -452,6 +430,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -493,6 +472,7 @@ ABl. 11/2007
 ABl. 11/2007
 ABl. 11/2007
 ABl. 11/2007
+ABl. 50/2017
 ABl. 34/1994
 ABl. 17/1999
 ABl. 21/2003
