@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.171"
 title: "Reglement über die Höhere Berufsbildung Bäuerin"
 lang: "de"
-version: "2014-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.171/versions/1338/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.171/versions/1771/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21568"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement<br>über die Höhere Berufsbildung Bäuerin
 
-Vom 11. Juni 2014 (Stand 1. August 2014)
+Vom 11. Juni 2014 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
-gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^1] und § 6 Bst. c der Delegationsverordnung vom 23. November 1999[^2],
+gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^1] und § 6 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017[^2], \*
 
 verfügt:
 
@@ -94,12 +94,14 @@ GS 2014/028
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 11.06.2014 | 01.08.2014 | Erlass | Erstfassung | GS 2014/028 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.06.2014 | 01.08.2014 | Erstfassung | GS 2014/028 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
