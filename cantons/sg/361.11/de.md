@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "361.11"
 title: "Verordnung über Arbeitslosenversicherung und Arbeitsvermittlung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/77365/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/77369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15518"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Arbeitslosenversicherung und Arbeitsvermittlung
-vom 29. September 2009 (Stand 1. Juni 2016)
+vom 29. September 2009 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 in Ausführung des Gesetzes über Arbeitslosenversicherung und Arbeitsvermittlung vom 1. April 19931
-als Verordnung:2
+als Verordnung: 2
 
 I. Vollzugsorgane
 Art. 1*
@@ -29,28 +29,22 @@ Art. 1*
 
 Amt für Wirtschaft und Arbeit
 
-Das Amt für Wirtschaft und Arbeit vollzieht die Gesetzgebung über Arbeitslosenversicherung und Arbeitsvermittlung3, soweit kein anderes Vollzugsorgan zuständig ist.
+Das Amt für Wirtschaft und Arbeit vollzieht die Gesetzgebung über Arbeitslosenversicherung und Arbeitsvermittlung 3, soweit kein anderes Vollzugsorgan zuständig ist.
 1
 
-Es handelt in ausserordentlichen Situationen für das regionale Arbeitsvermittlungszentrum, insbesondere wenn dieses überlastet ist oder dessen Verfügungen
+Es handelt in ausserordentlichen Situationen für das regionale Arbeitsvermitt lungszentrum, insbesondere wenn dieses überlastet ist oder dessen Verfügungen
 angefochten werden.
 2
 
+Es ist kantonale Koordinationsstelle für die interinstitutionelle Zusammenarbeit.4
 3
-
-Es ist kantonale Koordinationsstelle für die interinstitutionelle Zusammenarbeit. 4
 
 Art. 2*
 
 Öffentliche Arbeitslosenkasse
 
+Die öffentliche Arbeitslosenkasse vollzieht die Aufgaben nach dem Bundesrecht.5
 1
-
-Die öffentliche Arbeitslosenkasse vollzieht die Aufgaben nach dem Bundesrecht. 5
-
-2
-
-Sie ist dem Amt für Wirtschaft und Arbeit unterstellt.
 
 1
 2
@@ -70,17 +64,26 @@ Art. 81 AVIG.
 nGS 44–110
 
 361.11
+2
+
+Sie ist dem Amt für Wirtschaft und Arbeit unterstellt.
+
 Art. 3
-1
 
 Regionale Arbeitsvermittlungszentren
 a) Grundsatz
 
+1
+
 Der Kanton führt die regionalen Arbeitsvermittlungszentren.
 
-Standorte, Einzugsgebiet und Zweigstellen werden im Anhang zu diesem Erlass
-aufgeführt.
 2
+
+Standorte und Einzugsgebiet werden im Anhang zu diesem Erlass aufgeführt.*
+
+In besonderen Fällen können Stellensuchende vorübergehend einem bestimmten regionalen Arbeitsvermittlungszentrum zugewiesen werden, auch wenn ihre
+Wohnsitzgemeinde nicht in dessen Einzugsgebiet liegt.*
+3
 
 Art. 4
 
@@ -99,26 +102,26 @@ werden;
 i) bewilligt arbeitsmarktliche Massnahmen nach Bundesrecht. 6
 1
 
-Das regionale Arbeitsvermittlungszentrum kann nicht-hoheitliche Aufgaben Privaten übertragen.
+Das regionale Arbeitsvermittlungszentrum kann nicht-hoheitliche Aufgaben
+Privaten übertragen.
 2
 
 Art. 5
 
 Tripartite Kommission
 
-Die Regierung wählt für die regionalen Arbeitsvermittlungszentren eine tripartite
-Kommission.7
+Die Regierung wählt für die regionalen Arbeitsvermittlungszentren eine tripartite Kommission. 7
 1
 
 Der Kommission gehören an:
 a)* vier Vertreter der Arbeitgeberorganisationen;
 b)* vier Vertreter der Arbeitnehmerorganisationen;
 c)* vier Vertreter des Kantons;
-d) je ein Vertreter der öffentlichen Arbeitslosenkasse und der kantonalen Berufsbildungsbehörde mit beratender Stimme.
+d) je ein Vertreter der öffentlichen Arbeitslosenkasse und der kantonalen
+Berufsbildungsbehörde mit beratender Stimme.
 2
 
-Die Leiterin oder der Leiter des Amtes für Wirtschaft und Arbeit übt den Vorsitz
-aus.*
+Die Leiterin oder der Leiter des Amtes für Wirtschaft und Arbeit übt den Vorsitz aus.*
 3
 
 6
@@ -140,7 +143,7 @@ Meldepflicht
 
 Arbeitgeberinnen und Arbeitgeber melden dem Amt für Wirtschaft und Arbeit:
 a) offene Stellen;
-b) Entlassungen nach Bundesrecht.8
+b) Entlassungen nach Bundesrecht. 8
 1
 
 III. Arbeitsmarktliche Massnahmen zulasten des Arbeitsmarktfonds (3.)
@@ -150,17 +153,15 @@ Beiträge
 a) an Arbeitnehmerinnen und Arbeitnehmer
 
 Arbeitslosen sowie von Arbeitslosigkeit bedrohten Arbeitnehmerinnen und
-Arbeitnehmern können Beiträge zur Umschulung und Weiterbildung ausgerichtet
-werden.
+Arbeitnehmern können Beiträge zur Umschulung und Weiterbildung ausgerichtet werden.
 1
 
 Haben Arbeitslose sowie von Arbeitslosigkeit bedrohte Arbeitnehmerinnen und
 Arbeitnehmer das 55. Altersjahr vollendet, können diesen auch Beiträge zur Weiterbeschäftigung oder Wiedereingliederung ausgerichtet werden.
 2
 
-3
-
 Die Beiträge belaufen sich auf höchstens Fr. 20 000.– je Person und Kalenderjahr.
+3
 
 Art. 8
 
@@ -241,56 +242,71 @@ Bestimmung
 Erlass
 Art. 1
 Art. 2
+Art. 3, Abs. 2
+Art. 3, Abs. 3
 Art. 5, Abs. 2, a)
 Art. 5, Abs. 2, b)
 Art. 5, Abs. 2, c)
 Art. 5, Abs. 3
 Art. 6
 Art. 9
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+Name und Inhalt geändert
 
 nGS-Fundstelle
 44–110
 48–60
 48–60
+2018-022
+2018-022
 2016-067
 2016-067
 2016-067
 48–60
 48–60
 48–60
+2018-022
 
 Erlassdatum
 29.09.2009
 22.01.2013
 22.01.2013
+12.12.2017
+12.12.2017
 03.05.2016
 03.05.2016
 03.05.2016
 22.01.2013
 22.01.2013
 22.01.2013
+12.12.2017
 
 Vollzugsbeginn
 01.11.2009
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2018
 01.06.2016
 01.06.2016
 01.06.2016
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2018
 
 Änderungstyp
 Grunderlass
@@ -302,6 +318,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+Name und Inhalt geändert
 
 nGS-Fundstelle
 44–110
@@ -313,6 +332,9 @@ nGS-Fundstelle
 2016-067
 2016-067
 2016-067
+2018-022
+2018-022
+2018-022
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -325,6 +347,9 @@ Erlassdatum
 03.05.2016
 03.05.2016
 03.05.2016
+12.12.2017
+12.12.2017
+12.12.2017
 
 Vollzugsbeginn
 01.11.2009
@@ -336,6 +361,9 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.06.2016
+01.01.2018
+01.01.2018
+01.01.2018
 
 Bestimmung
 Erlass
@@ -347,6 +375,9 @@ Art. 9
 Art. 5, Abs. 2, a)
 Art. 5, Abs. 2, b)
 Art. 5, Abs. 2, c)
+Art. 3, Abs. 2
+Art. 3, Abs. 3
+Anhang 1
 
 5
 
@@ -354,9 +385,8 @@ Art. 5, Abs. 2, c)
 Anhang
 
 Regionale Arbeitsvermittlungszentren (RAV):
-Standorte, Zweigstellen und Einzugsgebiet 1
-Standort RAV
-Zweigstelle RAV
+Standorte und Einzugsgebiet 1
+Standort RAV1
 
 Einzugsgebiet
 Politische Gemeinden
@@ -385,9 +415,9 @@ RAV Oberuzwil
 
 Kirchberg, Jonschwil, Oberuzwil, Uzwil, Flawil, Wil, Zuzwil, Oberbüren, Niederbüren, Niederhelfenschwil
 
-Zweigstelle Wattwil
+RAV Wattwil1
 
 Wildhaus-Alt St.Johann, Nesslau, Ebnat-Kappel, Wattwil,
 Lichtensteig, Oberhelfenschwil, Neckertal, Hemberg, Bütschwil-Ganterschwil, Lütisburg, Mosnang, Degersheim
 
-1	Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–60.
+1	Geändert durch II. Nachtrag vom 12. Dezember 2017, nGS 2018-022.
