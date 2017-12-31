@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "276.1"
 title: "Bibliotheksgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/276.1/versions/1279/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/276.1/versions/2318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17200"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bibliotheksgesetz
 
-vom 30.04.2013 (Stand 01.01.2014)
+vom 30.04.2013 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -83,6 +83,10 @@ als Gesetz:[^3]
 - a) die unterstützenden Aufgaben der Kantonsbibliothek zugunsten der anderen Bibliotheken;
 - b) die Bibliotheksstrategie;
 - c) die Ausrichtung von Kantonsbeiträgen.
+
+###### Art. 6a\* Unersitzbarkeit
+
+<sup>1</sup> Medienerzeugnisse, die nach dem Kulturerbegesetz vom 15. August 2017[^5] unter Schutz gestelltes Kulturerbe sind, können weder ersessen noch gutgläubig erworben werden. Ein Herausgabeanspruch verjährt nicht.
 
 # (2.) II. Kantonsbibliothek
 
@@ -201,7 +205,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Kanton und Stadt St.Gallen errichten und führen an zentralem Standort gemeinsam eine allgemein zugängliche Kantons- und Stadtbibliothek.
 
-<sup>2</sup> Die Kantons- und Stadtbibliothek kann durch Abschluss einer Vereinbarung zwischen Kanton und Stadt St.Gallen als gemeinsame selbständige öffentlich-rechtliche Anstalt oder öffentlich-rechtliche Stiftung errichtet werden. Die Bestimmungen der Kantonsverfassung vom 10. Juni 2001[^5] über die zwischenstaatlichen Vereinbarungen mit Gesetzesrang und des Gemeindegesetzes vom 21. April 2009[^6] über allgemein verbindliche Vereinbarungen werden sachgemäss angewendet.
+<sup>2</sup> Die Kantons- und Stadtbibliothek kann durch Abschluss einer Vereinbarung zwischen Kanton und Stadt St.Gallen als gemeinsame selbständige öffentlich-rechtliche Anstalt oder öffentlich-rechtliche Stiftung errichtet werden. Die Bestimmungen der Kantonsverfassung vom 10. Juni 2001[^6] über die zwischenstaatlichen Vereinbarungen mit Gesetzesrang und des Gemeindegesetzes vom 21. April 2009[^7] über allgemein verbindliche Vereinbarungen werden sachgemäss angewendet.
 
 <sup>3</sup> Die Kantons- und Stadtbibliothek ist Rechtsnachfolgerin der Kantonsbibliothek nach Art. 7 dieses Erlasses.
 
@@ -233,16 +237,19 @@ nGS 2014-010
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2014-010 | 30.04.2013 | 01.01.2014 |
+| Art. 6a | eingefügt | 2017-059 | 15.08.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 30.04.2013 | 01.01.2014 | Erlass | Grunderlass | 2014-010 |
+| 15.08.2017 | 01.01.2018 | Art. 6a | eingefügt | 2017-059 |
 
 [^1]: ABl 2012, 2403 ff.
 [^2]: sGS 111.1.
 [^3]: Vom Kantonsrat erlassen am 27. Februar 2013; nach unbenützter Referendumsfrist rechtsgültig geworden am 30. April 2013; in Vollzug ab 1. Januar 2014.
 [^4]: Art. 25 des Volksschulgesetzes, sGS 213.1; Art. 4 des Mittelschulgesetzes, sGS 215.1; Art. 9 des Einführungsgesetzes zur Bundesgesetzgebung über die Berufsbildung, sGS 231.1.
-[^5]: sGS 111.1.
-[^6]: sGS 151.2.
+[^5]: sGS 277.1.
+[^6]: sGS 111.1.
+[^7]: sGS 151.2.
