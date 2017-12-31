@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "915.1"
 title: "Gesetz über die Wirtschaftspflege im Kanton Zug"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/915.1/versions/1257/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/915.1/versions/1912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21554"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Wirtschaftspflege im Kanton Zug
 
 (Wirtschaftspflegegesetz)
 
-Vom 4. Juli 2013 (Stand 1. Oktober 2013)
+Vom 4. Juli 2013 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Zusammenarbeit und Koordination
 
-<sup>1</sup> Behörden und Verwaltung vernetzen den Wirtschaftsstandort Zug aktiv nach innen und aussen.
+<sup>1</sup> Behörden und Verwaltung vernetzen den Wirtschaftsstandort Zug aktiv nach innen und aussen. \*
 
 <sup>2</sup> Der Kanton kann zu diesem Zweck regionalen oder nationalen Trägerschaften, Plattformen und/oder Institutionen im Wirtschaftsbereich beitreten.
 
@@ -60,11 +60,15 @@ GS 2013/058
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 04.07.2013 | 01.10.2013 | Erlass | Erstfassung | GS 2013/058 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2013 | 01.10.2013 | Erstfassung | GS 2013/058 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 2 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
 [^1]: BGS 111.1
