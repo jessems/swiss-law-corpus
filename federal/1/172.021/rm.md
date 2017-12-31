@@ -4,8 +4,8 @@ sr: "172.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20170101-rm-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20180101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Lescha federala
 davart la procedura administrativa
 (PA)1
-dals 20 da december 1968 (versiun dal 1. schaner 2017)
+dals 20 da december 1968 (versiun dal 1. schaner 2018)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 103 da la Constituziun federala2,3
@@ -29,9 +29,7 @@ A. Champ
 d’applicaziun
 I. Princip
 
-1 Questa lescha vegn applitgada per la procedura en fatgs administra-
-
-tivs, ils quals ston vegnir liquidads en emprima instanza u sin basa d’in
+1 Questa lescha vegn applitgada per la procedura en fatgs administrativs, ils quals ston vegnir liquidads en emprima instanza u sin basa d’in
 recurs tras disposiziuns d’autoritads administrativas federalas.
 2 Sco autoritads en il senn da l’alinea 1 valan:
 
@@ -41,20 +39,20 @@ da l’administraziun federala subordinads;
 
 AS 1969 737
 1
-Abreviaziun integrada tras la cifra II 3 da l’agiunta tar la LF dals 19 da mars 2010
+Abreviaziun integrada tras la cifra II 3 da l’agiunta da la LF dals 19 da mars 2010
 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011
 (AS 2010 3267; BBl 2008 8125).
 2
 [BS 1 3]. A questa disp. correspundan ils art. 177 al. 3 e 187 al. 1 lit. d Cst. dals
 18 d’avr. 1999 (SR 101).
 3
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 6 d’oct. 2000 davart la part generala dal
-dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
+dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 4
 BBl 1965 II 1348
 5
-Versiun tenor la cifra II da la LF dals 28 da zercl. 1972 concernent la midada da la LF
+Versiun tenor la cifra II da la LF dals 28 da zer. 1972 concernent la midada da la LF
 davart la relaziun da lavur dals funcziunaris federals, en vigur dapi il 1. da schan. 1973
 (AS 1972 2435; BBl 1971 II 1914).
 
@@ -105,15 +103,8 @@ e 30–33.
 la procedura da prender giu examens professiunals, examens
 spezialisads ed auters examens da qualificaziun vegnan applitgads ils
 artitgels 4–6, 10, 34, 35, 37 e 38.
-
-3 Per
-
-la procedura d’expropriaziun da las cumissiuns da stimaziun
+3 Per la procedura d’expropriaziun da las cumissiuns da stimaziun
 vegnan applitgads ils artitgels 20–24.
-
-4 La procedura davant il Tribunal administrativ federal sa drizza tenor
-
-questa lescha, uschenavant che la Lescha federala dals 17 da zercladur
 
 6
 7
@@ -126,26 +117,29 @@ questa lescha, uschenavant che la Lescha federala dals 17 da zercladur
 
 2
 
-Versiun tenor la cifra 4 da l’agiunta tar la LF dals 8 d’oct. 1999, en vigur dapi il
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 8 d’oct. 1999, en vigur dapi il
 1. da schan. 2000 (AS 2000 273; BBl 1999 4809 5979).
 [BS 1 489; AS 1958 1413 art. 27 lit. c, 1997 2465 agiunta cifra 4, 2000 411 cifra II 1853,
 2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. AS 2008 3437 cifra I 1]. Ussa: Lescha davart
 il persunal da la Confederaziun dals 24 da mars 2000 (SR 172.220.1).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 831.10
-Versiun da la frasa tenor la cifra 2 da l’agiunta tar la LF dals 6 d’oct. 2000 davart la part
+Versiun da la frasa tenor la cifra 2 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part
 generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Versiun tenor la cifra II 7 da la LF dals 24 da zercl. 1977 (9avla revisiun da la AVS), en
-vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
+Versiun tenor la cifra II 7 da la LF dals 24 da zer. 1977 (9avla revisiun da la AVS),
+en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
 
 Procedura administrativa. LF
 
 172.021
 
+4 La procedura davant il Tribunal administrativ federal sa drizza tenor
+questa lescha, uschenavant che la Lescha federala dals 17 da zercladur
 200512 davart il Tribunal administrativ federal na divergescha betg da
 quella.13
+
 Art. 3
 2. Inapplitgabladad
 
@@ -176,7 +170,6 @@ l’administraziun militara,17 ...18;
 dbis.19 la procedura en fatgs da l’assicuranza sociala, uschenavant che
 la Lescha federala dals 6 d’october 200020 davart la part generala dal dretg d’assicuranza sociala è applitgabla;
 e.21 la procedura da la taxaziun da duana;
-ebis. …22
 
 12
 13
@@ -192,23 +185,23 @@ ebis. …22
 21
 
 SR 173.32
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Formulaziun da la part da la frasa tenor la cifra 2 da l’agiunta tar la LF dals
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Formulaziun da la part da la frasa tenor la cifra 2 da l’agiunta da la LF dals
 19 da dec. 1986, en vigur dapi il 1. da fan. 1987 (AS 1987 932; BBl 1986 II 313).
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 22 da zercl. 1990, en vigur dapi il
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 1990, en vigur dapi il
 1. da schan. 1991 (AS 1990 1882; BBl 1989 II 1194).
 SR 510.10
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 da favr. 1995 davart l’armada e
-l’administraziun militara, en vigur dapi il 1. da schan. 1996 (AS 1995 4093;
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 da favr. 1995 davart l’armada
+e l’administraziun militara, en vigur dapi il 1. da schan. 1996 (AS 1995 4093;
 BBl 1993 IV 1).
-Terz lemma abolì tras la cifra 1 da l’agiunta tar la LF dals 4 d’oct. 2002, en vigur dapi il
+Terz lemma abolì tras la cifra 1 da l’agiunta da la LF dals 4 d’oct. 2002, en vigur dapi il
 1. da schan. 2004 (AS 2003 3957; BBl 2002 858).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 6 d’oct. 2000 davart la part generala
+Integrà tras la cifra 2 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
 dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 830.1
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 18 da mars 2005 davart la duana ed ils
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da mars 2005 davart la duana ed ils
 dazis, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
 
 3
@@ -217,6 +210,7 @@ dazis, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
 
 Cussegl federal e administriaziun federala
 
+ebis. …22
 f.
 
 la procedura d’emprima instanza en auters fatgs administrativs,
@@ -229,13 +223,13 @@ cumplementaras
 
 Disposiziuns dal dretg federal che reglan pli detagliadamain ina procedura vegnan applitgadas, sch’ellas na cuntrafan betg a las disposiziuns
 da questa lescha.
-Art. 5
 
 B. Noziuns
 I. Disposiziuns
 
 1 Sco disposiziuns valan ordinaziuns da las autoritads en il cas singul
 
+Art. 5
 che sa basan sin dretg public federal e che tractan:
 a.
 
@@ -252,7 +246,6 @@ constatar dretgs u obligaziuns, ubain la decisiun da betg entrar
 sin talas pretensiuns.
 
 2 Sco disposiziuns valan er disposiziuns d’execuziun (art. 41 al. 1 lit. a
-
 e b), disposiziuns intermediaras (art. 45 e 46), decisiuns da protesta
 (art. 30 al. 2 lit. b ed art. 74), decisiuns da recurs (art. 61), decisiuns en
 il rom d’ina revisiun (art. 68) e l’interpretaziun (art. 69).23
@@ -274,10 +267,10 @@ cunter la disposiziun.
 
 Integrà tras l’art. 26 dal CF dals 7 d’oct. 1983 davart l’Autoritad independenta da recurs
 davart radio e televisiun (AS 1984 153; BBl 1981 III 105). Abolì tras la cifra II 1 da
-l’agiunta tar la LF dals 24 da mars 2006 davart radio e televisiun, en vigur dapi il
+l’agiunta da la LF dals 24 da mars 2006 davart radio e televisiun, en vigur dapi il
 1. d’avr. 2007 (AS 2007 737; BBl 2003 1569).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Procedura administrativa. LF
 
@@ -290,43 +283,38 @@ I. Examinaziun
 
 1 L’autoritad examinescha d’uffizi, sch’ella è cumpetenta.
 2 La cumpetenza na po betg vegnir constituida tras in consentiment
-
 tranter l’autoritad e la partida.
+
 Art. 8
 II. Surdada e
 barat d’opiniuns
 
 1 L’autoritad che chatta, ch’ella na saja betg cumpetenta, surdat la
-
 chaussa senza retardar a l’autoritad cumpetenta.
 2 Sche l’autoritad è intscherta dad esser cumpetenta, organisescha ella
-
 senza retardar in barat d’opiniuns en chaussa cun l’autoritad che po
 esser cumpetenta.
+
 Art. 9
 III. Dispitas
 
 1 L’autoritad che chatta, ch’ella saja cumpetenta, constatescha quai cun
-
 ina disposiziun, sch’ina partida contesta la cumpetenza.
 2 L’autoritad che chatta, ch’ella na saja betg cumpetenta, decida cun
-
 ina disposiziun da betg entrar en chaussa, sch’ina partida pretenda
 ch’ella saja cumpetenta.
 3 Davart conflicts da cumpetenza tranter autoritads, cun resalva da
-
 conflicts da cumpetenza cun il Tribunal federal, cun il Tribunal administrativ federal u cun autoritads chantunalas, giuditgescha l’autoritad
 da surveglianza cuminaivla ubain, sch’ina tala manca, il Cussegl
 federal.24
+
 Art. 10
 B. Recusaziun
 
-1 Persunas che ston prender u preparar ina disposiziun, prendan recusa-
-
-ziun, sch’ellas:
-
 24
 25
+
+1 Persunas che ston prender u preparar ina disposiziun, prendan recusaziun, sch’ellas:
 
 a.
 
@@ -338,9 +326,9 @@ b.25
 ubain mainan facticamain ina communitad da vita cun ina
 partida;
 
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 5 da l’agiunta tar la LF dals 18 da zercl. 2004 davart il partenadi
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 5 da l’agiunta da la LF dals 18 da zer. 2004 davart il partenadi
 registrà da pèrs da la medema schlattaina, en vigur dapi il 1. da schan. 2007
 (AS 2005 5685; BBl 2003 1288).
 
@@ -377,6 +365,7 @@ assister.28
 2 L’autoritad po pretender dal represchentant da preschentar in plain-
 
 pudair en scrit.
+
 3 Uscheditg che la partida na revochescha betg il plainpudair, trametta
 
 l’autoritad sias communicaziuns al represchentant.
@@ -384,7 +373,6 @@ Art. 11a29
 II. Represchentanza obligatorica
 
 1 Sche passa 20 partidas fan inoltraziuns collectivas u individualas en
-
 ina chaussa per defender ils medems interess, po l’autoritad pretender
 ch’ellas designeschan in u plirs represchentants per la procedura.
 2 Sch’ellas n’adempleschan betg questa pretensiun entaifer in termin
@@ -404,14 +392,14 @@ ordinaziun da l’autoritad.
 
 6
 
-Integrà tras la cifra 5 da l’agiunta tar la LF dals 18 da zercl. 2004 davart il partenadi
-registrà da pèrs da la medema schlattaina, en vigur dapi il 1. da schan. 2007
-(AS 2005 5685; BBl 2003 1288).
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Integrà tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2004 davart il partenadi registrà
+da pèrs da la medema schlattaina, en vigur dapi il 1. da schan. 2007 (AS 2005 5685;
+BBl 2003 1288).
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
 
 Procedura administrativa. LF
@@ -423,7 +411,6 @@ III. Domicil
 da consegna
 
 1 Las partidas che fan pretensiuns en ina procedura ston annunziar a
-
 l’autoritad lur domicil u lur sedia. Sch’ellas abitan a l’exteriur, ston
 ellas designar in domicil da consegna en Svizra, nun ch’il dretg internaziunal permettia a l’autoritad da trametter communicaziuns per posta
 en il stadi respectiv.
@@ -480,18 +467,20 @@ uschenavant ch’ellas han in’ulteriura obligaziun da dar infurmaziuns u in’
 sin basa d’ina autra lescha federala.
 
 1bis L’obligaziun da cooperar na pertutga betg la consegna d’objects e
+
 da documents dal contact tranter ina partida e ses advocat, sche quel è
 autorisà da represchentar partidas davant dretgiras svizras tenor la Lescha dals 23 da zercladur 200031 davart las advocatas ed ils advocats.32
 2 L’autoritad na sto betg entrar sin pretensiuns en il senn da l’alinea 1
 
 litera a u b, sche las partidas refusan la cooperaziun necessaria e
 pretendibla.
+
 30
 31
 32
 
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 935.61
 Integrà tras la cifra I 2 da la LF dals 28 da sett. 2012 davart l’adattaziun da disposiziuns da
 procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013
@@ -524,27 +513,19 @@ d.35 las autoritads da concurrenza en il senn da la Lescha da cartels
 dals 6 d’october 199536;
 e.37 lʼAutoritad federala per la surveglianza dals martgads da
 finanzas;
-f.38 lʼAutoritad federala da surveglianza en chaussas da revisiun.
-2 Las autoritads en il senn da lʼalinea 1 literas a, b e d–f incumbense-
+f.38 lʼAutoritad federala da surveglianza en chaussas da revisiun;
+g.39 l’Administraziun federala da taglia.
+2 Las autoritads en il senn da l’alinea 1 literas a, b e d–g incumbense-
 
-schan in emploià adattà cun lʼinterrogaziun da perditgas.39
+schan in emploià adattà cun l’interrogaziun da perditgas.40
+
 3 Las autoritads en il senn da l’alinea 1 litera a pon autorisar persunas
-
 ordaifer in’autoritad ch’èn incumbensadas cun ina retschertga uffiziala
 d’interrogar perditgas.
+
 Art. 15
 2. Obligaziun
 da dar perditga
-
-Mintgin è obligà da dar perditga.
-
-3. Dretg
-da refusar da
-dar perditga
-
-1 Il dretg da refusar da dar perditga sa drizza tenor l’artitgel 42 alineas
-
-Art. 16
 
 33
 34
@@ -556,42 +537,47 @@ Art. 16
 38
 
 39
-
 40
 
 8
 
-1 e 3 da la Lescha federala dals 4 da december 194740 davart la procedura civila (PC).
+Mintgin è obligà da dar perditga.
 
 Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997.
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 6 d’oct. 1995 davart ils cartels ed autras
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 2 da l’agiunta da la LF dals 6 d’oct. 1995 davart ils cartels ed autras
 restricziuns da la concurrenza, en vigur dapi il 1. da fan. 1996 (AS 1996 546;
 BBl 1995 I 468).
 SR 251
-Integrà tras la cifra 2 da lʼagiunta tar la LF dals 22 da zercl. 2007 davart la surveglianza
+Integrà tras la cifra 2 da lʼagiunta da la LF dals 22 da zer. 2007 davart la surveglianza
 dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207;
 BBl 2006 2829).
-Integrà tras la cifra 1 da lʼagiunta tar la LF dals 20 da zercl. 2014 (Concentraziun da la
-surveglianza da las interpresas da revisiun e da las societads da controlla), en vigur dapi il
-1. da schan. 2015 (AS 2014 4073; BBl 2013 6857).
-Versiun tenor la cifra 1 da lʼagiunta tar la LF dals 20 da zercl. 2014 (Concentraziun da la
-surveglianza da las interpresas da revisiun e da las societads da controlla), en vigur dapi il
-1. da schan. 2015 (AS 2014 4073; BBl 2013 6857).
-SR 273
+Integrà tras la cifra 1 da lʼagiunta da la LF dals 20 da zer. 2014 (concentraziun da la
+surveglianza da las interpresas da revisiun e da las societads da controlla), en vigur
+dapi il 1. da schan. 2015 (AS 2014 4073; BBl 2013 6857).
+Integrà tras la cifra 1 da l’agiunta da la LF dals 30 da sett. 2016, en vigur dapi il
+1. da schan. 2018 (AS 2017 3575; BBl 2015 2615).
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 30 da sett. 2016, en vigur dapi il
+1. da schan. 2018 (AS 2017 3575; BBl 2015 2615).
 
 Procedura administrativa. LF
 
 172.021
 
-1bis Il mediatur ha il dretg da refusar da dar perditga davart fatgs ch’el
-ha percepì durant sia activitad tenor l’artitgel 33b.41
-2 Il purtader d’in secret professiunal u d’in secret da fatschenta en il
+Art. 16
+3. Dretg
+da refusar da
+dar perditga
 
+1 Il dretg da refusar da dar perditga sa drizza tenor l’artitgel 42 alineas
+1 e 3 da la Lescha federala dals 4 da december 194741 davart la procedura civila (PC).
+1bis Il mediatur ha il dretg da refusar da dar perditga davart fatgs ch’el
+ha percepì durant sia activitad tenor l’artitgel 33b.42
+2 Il purtader d’in secret professiunal u d’in secret da fatschenta en il
 senn da l’artitgel 42 alinea 2 PC po refusar da dar perditga, nun ch’ina
 autra lescha federala l’obligheschia da dar perditga.
-3 …42
+3 …43
 
 Art. 17
 4. Autras
@@ -600,51 +586,41 @@ da perditgas
 
 La persuna che po vegnir interrogada sco perditga sto er cooperar tar la
 registraziun d’autras cumprovas; ella sto en spezial preschentar ils
-documents ch’ella posseda. Resalvà resta l’artitgel 51a PC43.44
+documents ch’ella posseda. Resalvà resta l’artitgel 51a PC44.45
+Art. 18
 
 5. Dretgs da
 las partidas
 
 1 Las partidas han il dretg d’assister a las interrogaziuns da perditgas e
-
-Art. 18
 da far dumondas cumplementaras.
 2 Per defender interess publics u privats essenzials pon las perditgas
-
 vegnir interrogadas en absenza da las partidas ed i po vegnir refusada a
 quellas l’invista dals protocols d’interrogaziun.
 3 Sche l’invista dals protocols d’interrogaziun las vegn refusada, vegn
-
 applitgà l’artitgel 28.
+
 Art. 19
 IV. Disposiziuns
 cumplementaras
 
-Per la procedura da cumprova vegnan applitgads cumplementarmain
-tenor il senn ils artitgels 37, 39–41 e 43–61 PC45; empè da las consequenzas penalas che la PC prevesa per partidas e terzas persunas negligentas, vegn applitgada la consequenza penala tenor l’artitgel 60 da
-questa lescha.
-
-E. Termins
-I. Calculaziun
-
-1 Sch’in termin vegn calculà en dis e sch’el sto vegnir communitgà a
-
-Art. 20
-las partidas, cumenza el il di suenter la communicaziun.
-2 Sch’il termin na sto betg vegnir communitgà a las partidas, cumenza
-
-el il di suenter l’eveniment che l’ha inizià.
 41
 42
-
 43
-44
 
+44
 45
 
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Abolì tras la cifra I 1 da la LF dals 23 da zercl. 2000 davart l’adattaziun da la legislaziun
+46
+
+Per la procedura da cumprova vegnan applitgads cumplementarmain
+tenor il senn ils artitgels 37, 39–41 e 43–61 PC46; empè da las consequenzas penalas che la PC prevesa per partidas e terzas persunas negligentas, vegn applitgada la consequenza penala tenor l’artitgel 60 da
+questa lescha.
+
+SR 273
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Abolì tras la cifra I 1 da la LF dals 23 da zer. 2000 davart l’adattaziun da la legislaziun
 federala a la garanzia dal secret da redacziun, em vigur dapi il 1. favr. 2001 (AS 2001 118;
 BBl 1999 7966).
 SR 273
@@ -659,84 +635,87 @@ SR 273
 
 Cussegl federal e administriaziun federala
 
+Art. 20
+E. Termins
+I. Calculaziun
+
+1 Sch’in termin vegn calculà en dis e sch’el sto vegnir communitgà a
+las partidas, cumenza el il di suenter la communicaziun.
+2 Sch’il termin na sto betg vegnir communitgà a las partidas, cumenza
+
+el il di suenter l’eveniment che l’ha inizià.
+
 2bis Ina communicaziun, che vegn mo surdada cunter la suttascripziun
+
 da l’adressat u d’ina autra persuna autorisada, vala sco fatga il pli tard
-il 7. di suenter l’emprima emprova da consegna senza success.46
+il 7. di suenter l’emprima emprova da consegna senza success.47
 3 Sche l’ultim di dal termin è ina sonda, ina dumengia u in firà ch’è
 
 renconuschì tras il dretg federal u chantunal, finescha il termin il
 proxim lavurdi. Decisiv è il dretg dal chantun, nua che la partida u sia
-represchentanza ha ses domicil u sia sedia.47
+represchentanza ha ses domicil u sia sedia.48
 Art. 21
 II. Observaziun
-1. En general48
+1. En general49
 
 1 Inoltraziuns en scrit ston vegnir fatgas il pli tard l’ultim di dal termin
 
-a l’autoritad ubain surdadas per mauns da quella a la posta svizra49 u
+a l’autoritad ubain surdadas per mauns da quella a la posta svizra50 u
 ad ina represchentanza diplomatica u consulara svizra.
-1bis Inoltraziuns en scrit a l’Institut federal da proprietad intellectuala50
+
+1bis Inoltraziuns en scrit a l’Institut federal da proprietad intellectuala51
+
 na pon betg vegnir surdadas en moda valaivla ad ina represchentanza
-diplomatica u consulara svizra.51
+diplomatica u consulara svizra.52
+
 2 Sche la partida fa l’inoltraziun a temp ad in’autoritad che n’è betg
 
 cumpetenta, vala il termin sco observà.
 3 Il termin per in pajament anticipà è observà, sche l’import è vegnì
 
 surdà a temp a la Posta svizra u pajà sin in conto da posta u da banca
-en Svizra a favur da l’autoritad.52
-Art. 21a53
-2. En cas
-d’ina consegna
-electronica
+en Svizra a favur da l’autoritad.53
 
-1 Las inoltraziuns pon vegnir consegnadas a l’autoritad sin via electro-
-
-nica.
-2 L’inoltraziun sto vegnir munida da la partida u da ses represchentant
-
-cun ina signatura electronica qualifitgada tenor la Lescha federala dals
-18 da mars 201654 davart la signatura electronica.
-46
 47
 48
 49
 50
 51
-
 52
-53
 
-54
+53
 
 10
 
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Ussa: Posta svizra (Posta)
 Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997. Questa midada è
 resguardada en l’entir decret.
-Integrà tras la cifra II da la LF dals 17 da dec. 1976 concernent la midada da la LF davart
-las patentas d’invenziun, en vigur dapi il 1. da schan. 1978 (AS 1977 1997;
+Integrà tras la cifra II da la LF dals 17 da dec. 1976 concernent la midada da la LF
+davart las patentas d’invenziun, en vigur dapi il 1. da schan. 1978 (AS 1977 1997;
 BBl 1976 II 1).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF
-(AS 2006 2197; BBl 2001 4202). Versiun tenor la cifra II 1 da l’agiunta tar la LF dals
-18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017
-(AS 2016 4651; BBl 2014 1001).
-SR 943.03
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Procedura administrativa. LF
 
 172.021
 
-3 Per l’observaziun d’in termin è decisiv il mument, il qual vegn emessa
+Art. 21a54
+2. En cas
+d’ina consegna
+electronica
 
+1 Las inoltraziuns pon vegnir consegnadas a l’autoritad sin via electronica.
+2 L’inoltraziun sto vegnir munida da la partida u da ses represchentant
+cun ina signatura electronica qualifitgada tenor la Lescha federala dals
+18 da mars 201655 davart la signatura electronica.
+3 Per l’observaziun d’in termin è decisiv il mument, il qual vegn emessa
 la quittanza che conferma che la partida u ses represchentant ha terminà tut ils pass ch’èn necessaris per la transmissiun.
 4 Il Cussegl federal regla:
 
@@ -758,16 +737,16 @@ III. Prolungaziun
 
 1 In termin legal na po betg vegnir prolungà.
 2 In termin fixà d’ina autoritad po vegnir prolungà, sch’i dat motivs
-
 suffizients e sche la partida fa la dumonda da prolungaziun avant la
 scadenza dal termin.
-Art. 22a55
+
+Art. 22a56
 IIIa. Suspensiun
 dals termins
 
 1 Ils termins legals u ils termins fixads d’ina autoritad, che vegnan
-
 calculads en dis, vegnan suspendids:
+
 a.
 
 dal 7. di avant Pasca fin e cun il 7. di suenter Pasca;
@@ -776,34 +755,29 @@ b.
 
 dals 15 da fanadur fin e cun ils 15 d’avust;
 
-c.56 dals 18 da december fin e cun ils 2 da schaner.
+c.57 dals 18 da december fin e cun ils 2 da schaner.
 2 L’alinea 1 na vala betg per proceduras concernent l’effect suspensiv
 
-ed autras mesiras preventivas.57
-Art. 23
-IV. Consequenzas da l’inobservanza
+ed autras mesiras preventivas.58
 
-L’autoritad che fixescha in termin, smanatscha a medem temp cun las
-consequenzas che l’inobservanza dal termin ha; en cas ch’il termin na
-vegn betg observà, vegnan applitgadas mo las consequenzas smanatschadas.
+54
 
-V. Restituziun
-
-1 En cas ch’il petent u ses represchentant è vegnì impedì senza culpa
-
-Art. 24
-d’agir entaifer il termin, vegn il termin restituì, sch’il petent u ses
-represchentant fa ina dumonda correspundenta, inditgond il motiv, e
 55
 56
 57
+58
 
-Integrà tras la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF
+(AS 2006 2197; BBl 2001 4202). Versiun tenor la cifra II 1 da l’agiunta da la LF dals
+18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017
+(AS 2016 4651; BBl 2014 1001).
+SR 943.03
+Integrà tras la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 11
 
@@ -811,11 +785,25 @@ dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Cussegl federal e administriaziun federala
 
+Art. 23
+IV. Consequenzas da l’inobservanza
+
+L’autoritad che fixescha in termin, smanatscha a medem temp cun las
+consequenzas che l’inobservanza dal termin ha; en cas ch’il termin na
+vegn betg observà, vegnan applitgadas mo las consequenzas smanatschadas.
+Art. 24
+
+V. Restituziun
+
+1 En cas ch’il petent u ses represchentant è vegnì impedì senza culpa
+
+d’agir entaifer il termin, vegn il termin restituì, sch’il petent u ses
+represchentant fa ina dumonda correspundenta, inditgond il motiv, e
 prenda suenter l’act giuridic tralaschà, e quai entaifer 30 dis suenter
-che l’impediment è scrudà. Resalvà resta l’artitgel 32 alinea 2.58
+che l’impediment è scrudà. Resalvà resta l’artitgel 32 alinea 2.59
 2 L’alinea 1 n’è betg applitgabel per termins che ston vegnir observads
 
-en fatgs da patentas envers l’Institut federal da proprietad intellectuala.59
+en fatgs da patentas envers l’Institut federal da proprietad intellectuala.60
 Art. 25
 F. Procedura da
 constataziun
@@ -824,13 +812,15 @@ constataziun
 
 monda ina disposiziun da constataziun davart l’existenza, l’inexistenza
 u la dimensiun da dretgs u d’obligaziuns da dretg public.
+
 2 La pretensiun d’ina disposiziun da constataziun sto vegnir appro-
 
 vada, sch’il petent cumprova in interess ch’è degn da vegnir protegì.
-3 Per naginas partidas na dastgan resultar dischavantatgs tras il fatg,
 
+3 Per naginas partidas na dastgan resultar dischavantatgs tras il fatg,
 ch’ellas han agì sa fidond giustifitgadamain d’ina disposiziun da constataziun.
-Art. 25a60
+
+Art. 25a61
 Fbis. Disposiziun
 davart acts reals
 
@@ -852,22 +842,34 @@ constateschia l’illegalitad d’acts.
 
 2 L’autoritad decida tras ina disposiziun.
 
+59
+60
+
+61
+
+12
+
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra II da la LF dals 17 da dec. 1976 concernent la midada da la LF
+davart las patentas d’invenziun, en vigur dapi il 1. da schan. 1978 (AS 1977 1997;
+BBl 1976 II 1).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Procedura administrativa. LF
+
+172.021
+
 Art. 26
 G. Invista da
 las actas
 I. Princip
 
-58
-59
-
-60
-
-12
-
 1 La partida u ses represchentant ha il dretg da prender invista – en sia
-
 chaussa – da las suandantas actas a la sedia da l’autoritad disponenta u
 d’ina autoritad chantunala che quella sto designar:
+
 a.
 
 inoltraziuns da partidas e consultaziuns d’autoritads;
@@ -880,24 +882,14 @@ c.
 
 protocols da disposiziuns communitgadas.
 
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra II da la LF dals 17 da dec. 1976 concernent la midada da la LF davart
-las patentas d’invenziun, en vigur dapi il 1. da schan. 1978 (AS 1977 1997;
-BBl 1976 II 1).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-Procedura administrativa. LF
-
-172.021
-
 1bis L’autoritad po trametter las actas sin via electronica per prender
-invista, sche la partida u ses represchentant va d’accord cun quai.61
-2 L’autoritad disponenta po pretender ina taxa per prender invista da
 
+invista, sche la partida u ses represchentant va d’accord cun quai.62
+
+2 L’autoritad disponenta po pretender ina taxa per prender invista da
 las actas d’ina chaussa liquidada; il Cussegl federal regla la fixaziun da
 la taxa.
+
 Art. 27
 II. Excepziuns
 
@@ -918,32 +910,24 @@ c.
 l’interess d’ina retschertga uffiziala anc betg terminada pretenda quai.
 
 2 La refusa da prender invista da las actas dastga vegnir applitgada mo
-
 per actas, per las qualas èn avant maun motivs da refusa.
 3 L’invista d’atgnas inoltraziuns da la partida, dals documents ch’ella
-
 ha inoltrà sco meds da cumprova e da las disposiziuns che l’èn vegnidas communitgadas na dastga betg vegnir refusada, l’invista da protocols davart atgnas decleraziuns da la partida dastga vegnir refusada mo
 fin che la retschertga è terminada.
+
 Art. 28
 III. Relevanza
 d’actas secretas
+
+62
 
 Sch’i vegn refusà ad ina partida da prender invista d’ina acta, dastga
 vegnir sa basà sin questa acta a disfavur da la partida mo, sche l’autoritad l’ha infurmà en scrit u a bucca davart il cuntegn essenzial per ils
 fatgs e sche l’autoritad ha dà a la partida la pussaivladad da s’exprimer
 en chaussa e d’inditgar cuntraprovas.
-Art. 29
 
-H. Attenziun
-giuridica
-I. Princip
-
-61
-
-Las partidas han il dretg sin attenziun giuridica.
-
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 13
 
@@ -951,10 +935,17 @@ dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Cussegl federal e administriaziun federala
 
+Art. 29
+H. Attenziun
+giuridica
+I. Princip
+
+Las partidas han il dretg sin attenziun giuridica.
+
 Art. 30
 II. Audiziun
 precedenta
-1. En general62
+1. En general63
 
 1 L’autoritad lascha vegnir a pled las partidas avant ch’ella dispona.
 2 Ella na sto betg laschar vegnir a pled las partidas avant che prender:
@@ -984,7 +975,7 @@ resulta in privel dal retard, sche las partidas èn autorisadas da
 far recurs cunter la disposiziun e sche naginas autras disposiziuns dal dretg federal na garanteschan a las partidas da vegnir
 tadladas ordavant.
 
-Art. 30a63
+Art. 30a64
 2. Proceduras
 d’objecziun
 spezialas
@@ -997,7 +988,6 @@ custs sproporziunads, po l’autoritad publitgar la dumonda u la disposiziun int
 prenda la disposiziun, exponer a medem temp publicamain la dumonda
 u la disposiziun intenziunada cun motivaziun e render enconuschent il
 lieu da l’exposiziun.
-
 2 Ella taidla las partidas, fixond in termin adequat per far objecziuns.
 3 En sia publicaziun fa l’autoritad attent las partidas a lur eventuala
 
@@ -1007,69 +997,59 @@ Art. 31
 III. Audiziun da
 la cuntrapartida
 
+63
+64
+
+14
+
 En ina chaussa cun interess cuntrastants da pliras partidas taidla l’autoritad mintga partida concernent ils arguments da las cuntrapartidas, ils
 quals paran dad esser relevants ed ils quals n’èn betg exclusivamain a
 favur da las autras partidas.
 
-IV. Examinaziun
-dals arguments
-da las partidas
-
-1 Avant che disponer tegna l’autoritad quint da tut ils arguments rele-
-
-Art. 32
-
-62
-63
-
-14
-
-vants che las partidas han inoltrà a temp.
-
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
-Integrà tras la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Integrà tras la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
 
 Procedura administrativa. LF
 
 172.021
 
-2 Arguments che las partidas han inoltrà memia tard e che paran dad
+Art. 32
+IV. Examinaziun
+dals arguments
+da las partidas
 
+1 Avant che disponer tegna l’autoritad quint da tut ils arguments relevants che las partidas han inoltrà a temp.
+2 Arguments che las partidas han inoltrà memia tard e che paran dad
 esser decisivs po ella resguardar, malgrà il retard.
+
 Art. 33
 V. Offerta da
 cumprovas
 
 1 L’autoritad examinescha las cumprovas che la vegnan offridas, sche
-
 quellas paran dad esser adattadas per sclerir ils fatgs.
-2 Sche l’examinaziun da las cumprovas è colliada cun custs relativa-
-
-main gronds, e sche la partida è obligada da surpigliar ils custs en cas
+2 Sche l’examinaziun da las cumprovas è colliada cun custs relativamain gronds, e sche la partida è obligada da surpigliar ils custs en cas
 d’ina disposiziun disfavuraivla per ella, po l’autoritad far dependenta
 l’examinaziun da las cumprovas da la cundiziun che la partida paja
 ordavant ils custs pretendibels entaifer il termin fixà; ina partida basegnusa è deliberada da l’obligaziun da pajar ina cauziun.
-Art. 33a64
+
+Art. 33a65
 Hbis. Lingua
 da procedura
 
 1 La procedura vegn manada en ina da las quatter linguas uffizialas,
-
 per regla en la lingua, en la quala las partidas han fatg u faschessan lur
 pretensiuns.
-2 En la procedura da recurs è decisiva la lingua da la decisiun contesta-
-
-da. Sche las partidas dovran in’autra lingua uffiziala, po la procedura
+2 En la procedura da recurs è decisiva la lingua da la decisiun contestada. Sche las partidas dovran in’autra lingua uffiziala, po la procedura
 vegnir manada en questa lingua.
 3 Sch’ina partida inoltrescha in document che n’è betg redigì en ina
-
 lingua uffiziala, po l’autoritad desister – cun il consentiment da las
 autras partidas – da pretender ina translaziun.
 4 Dal rest ordinescha l’autoritad ina translaziun, sch’igl è necessari.
 
-Art. 33b65
+Art. 33b66
 Hter. Cunvegna
 amicabla e
 mediaziun
@@ -1078,24 +1058,17 @@ mediaziun
 
 per che quellas possian sa cunvegnir davart il cuntegn da la disposiziun. La cunvegna duai includer che las partidas desistan da meds
 legals e co ch’ellas repartan ils custs.
+
 2 Per promover la cunvegna po l’autoritad nominar ina persuna natirala
-
 cumpetenta e neutrala sco mediatur.
-3 Il mediatur è lià sulettamain a la lescha ed al mandat da l’autoritad.
 
-El po examinar cumprovas; per inspecziuns, per expertisas e per
-interrogaziuns da perditgas dovra el ordavant in’autorisaziun da
-l’autoritad.
-4 L’autoritad declera la cunvegna sco cuntegn da sia disposiziun, nun
-
-che la cunvegna haja ina mancanza en il senn da l’artitgel 49.
-64
 65
+66
 
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 15
 
@@ -1103,11 +1076,22 @@ dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Cussegl federal e administriaziun federala
 
+3 Il mediatur è lià sulettamain a la lescha ed al mandat da l’autoritad.
+
+El po examinar cumprovas; per inspecziuns, per expertisas e per
+interrogaziuns da perditgas dovra el ordavant in’autorisaziun da
+l’autoritad.
+
+4 L’autoritad declera la cunvegna sco cuntegn da sia disposiziun, nun
+
+che la cunvegna haja ina mancanza en il senn da l’artitgel 49.
+
 5 Sche la cunvegna reussescha, n’incassescha l’autoritad nagins custs
 
 da procedura. En cas che la cunvegna na reussescha betg, po
 l’autoritad desister d’adossar las expensas per la mediaziun a las
 partidas, sche la situaziun d’interess giustifitgescha quai.
+
 6 Ina partida po pretender da tut temp che la sistida da la procedura
 
 vegnia abolida.
@@ -1117,9 +1101,10 @@ I. En scrit
 1. Princip
 
 1 L’autoritad communitgescha disposiziuns en scrit a las partidas.
-1bis Cun il consentiment da la partida pon disposiziuns vegnir communitgadas sin via electronica. Ellas ston vegnir munidas cun ina signatura electronica tenor la Lescha federala dals 18 da mars 201666 davart
-la signatura electronica. Il Cussegl federal regla:
+1bis Cun il consentiment da la partida pon disposiziuns vegnir commu-
 
+nitgadas sin via electronica. Ellas ston vegnir munidas cun ina signatura electronica tenor la Lescha federala dals 18 da mars 201667 davart
+la signatura electronica. Il Cussegl federal regla:
 a.
 
 la signatura che sto vegnir utilisada;
@@ -1134,67 +1119,65 @@ la moda e maniera da la transmissiun;
 
 d.
 
-il mument, il qual la disposiziun vala sco communitgada.67
+il mument, il qual la disposiziun vala sco communitgada.68
 
 2 L’autoritad po communitgar las disposiziuns intermediaras a bucca a
+
 partidas preschentas, las sto dentant confermar en scrit, sch’ina partida
 pretenda quai immediatamain. Il termin da recurs cumenza en quest
-cas pir cun la conferma en scrit.68
-
+cas pir cun la conferma en scrit.69
 Art. 35
 2. Motivaziun
 ed indicaziun
 dals meds legals
 
 1 Las disposiziuns en scrit ston, er sche l’autoritad las communitgescha
-
 en furma d’ina brev, vegnir designadas sco talas, vegnir motivadas e
 cuntegnair ina indicaziun dals meds legals.
 2 L’indicaziun dals meds legals sto numnar il med legal ordinari ch’è
-
 permess, l’instanza cumpetenta ed il termin per l’inoltrar.
-3 L’autoritad po desister d’ina motivaziun e da l’indicaziun dals meds
 
-legals, sch’ella approvescha dal tuttafatg las pretensiuns da las partidas
-e sche nagina partida na pretenda ina motivaziun.
-
-66
 67
-
 68
+
+69
 
 16
 
 SR 943.03
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF
-(AS 2006 2197; BBl 2001 4202). Versiun tenor la cifra II 1 da l’agiunta tar la LF dals
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF
+(AS 2006 2197; BBl 2001 4202). Versiun tenor la cifra II 1 da l’agiunta da la LF dals
 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017
 (AS 2016 4651; BBl 2014 1001).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Procedura administrativa. LF
 
 172.021
+
+3 L’autoritad po desister d’ina motivaziun e da l’indicaziun dals meds
+legals, sch’ella approvescha dal tuttafatg las pretensiuns da las partidas
+e sche nagina partida na pretenda ina motivaziun.
 
 Art. 36
 II. Publicaziun
 uffiziala
 
 L’autoritad po communitgar sias disposiziuns tras ina publicaziun en
-in fegl uffizial:69
+in fegl uffizial:70
 a.
 
 ad ina partida cun ina dimora nunenconuschenta e senza ina
 represchentanza cuntanschibla;
 
-b.70 ad ina partida che sa trategna a l’exteriur senza ina represchentanza cuntanschibla, sche la consegna a ses lieu da dimora è
+b.71 ad ina partida che sa trategna a l’exteriur senza ina represchentanza cuntanschibla, sche la consegna a ses lieu da dimora è
 nunpussaivel u sche la partida n’ha betg designà – cuntrari a
 l’artitgel 11b alinea 1 – in domicil da consegna en Svizra;
-c.71 en ina chaussa cun numerusas partidas;
-d.72 en ina chaussa, nua ch’i n’è betg pussaivel da determinar tut
+c.72 en ina chaussa cun numerusas partidas;
+d.73 en ina chaussa, nua ch’i n’è betg pussaivel da determinar tut
 las partidas senza custs sproporziunads.
-Art. 3773
+Art. 3774
 III. …
 
 Art. 38
@@ -1206,11 +1189,11 @@ Art. 39
 K. Execuziun
 I. Premissas
 
-69
 70
 71
 72
 73
+74
 
 L’autoritad po exequir sias disposiziuns, sche:
 a.
@@ -1227,16 +1210,16 @@ c.
 
 l’effect suspensiv che pervegn d’in med legal vegn retratg.
 
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
-Integrà tras la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Integrà tras la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
-Abolì tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Abolì tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 17
 
@@ -1244,23 +1227,22 @@ dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Cussegl federal e administriaziun federala
 
-Art. 4074
+Art. 4075
 II. Meds
 repressivs
 1. Scussiun
 
 Disposiziuns davart pajaments en daners u prestaziuns da segirezza
 ston vegnir exequidas sin la via da la scussiun tenor la Lescha federala
-dals 11 d’avrigl 188975 davart la scussiun ed il concurs.
+dals 11 d’avrigl 188976 davart la scussiun ed il concurs.
+Art. 41
 
 2. Auters meds
 repressivs
 
-1 Per
-
-Art. 41
-exequir autras disposiziuns, prenda l’autoritad las suandantas
+1 Per exequir autras disposiziuns, prenda l’autoritad las suandantas
 mesiras:
+
 a.
 
 execuziun d’uffizi tras l’autoritad disponenta sezza u tras ina
@@ -1279,13 +1261,14 @@ prevesa il chasti;
 d.
 
 persecuziun penala pervia da malobedientscha tenor l’artitgel
-292 dal Cudesch penal svizzer76, uschenavant ch’i manca
+292 dal Cudesch penal svizzer77, uschenavant ch’i manca
 in’autra disposiziun penala.
 
 2 Avant che l’autoritad applitgescha in med repressiv, avertescha ella
 
 la persuna obligada e la dat in termin d’adempliment adequat, – en cas
 da l’alinea 1 literas c e d – inditgond la smanatscha da chasti legala.
+
 3 En cas da l’alinea 1 literas a e b po ella desister d’avertir e da conce-
 
 der in termin d’adempliment, sch’in privel resulta dal retard.
@@ -1299,16 +1282,16 @@ Art. 43
 III. Assistenza
 giudiziala
 
-74
 75
 76
+77
 
 18
 
 Ils chantuns prestan a las autoritads federalas assistenza giudiziala tar
 l’execuziun.
 
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 16 da dec. 1994, en vigur dapi il
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 1994, en vigur dapi il
 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 SR 281.1
 SR 311.0
@@ -1319,10 +1302,10 @@ Procedura administrativa. LF
 
 Terz chapitel: La procedura da recurs en general
 Art. 44
-A. Princip77
+A. Princip78
 
 La disposiziun è suttamessa al recurs.
-Art. 4578
+Art. 4579
 
 B. Recurs cunter
 disposiziuns
@@ -1332,22 +1315,18 @@ intermediaras
 davart la cumpetenza e davart
 la recusaziun
 
-1 Cunter
-
-disposiziuns intermediaras ch’èn vegnidas communitgadas
+1 Cunter disposiziuns intermediaras ch’èn vegnidas communitgadas
 independentamain e che pertutgan la cumpetenza e dumondas da
 recusaziun èsi admissibel da far recurs.
+2 Questas disposiziuns na pon betg pli vegnir contestadas pli tard.
 
+Art. 4680
 II. Autras
 disposiziuns
 intermediaras
 
-1 Cunter autras disposiziuns intermediaras ch’èn vegnidas communi-
+1 Cunter autras disposiziuns intermediaras ch’èn vegnidas communitgadas independentamain èsi admissibel da far recurs:
 
-2 Questas disposiziuns na pon betg pli vegnir contestadas pli tard.
-
-Art. 4679
-tgadas independentamain èsi admissibel da far recurs:
 a.
 
 sch’ellas pon chaschunar in dischavantatg irreparabel; u
@@ -1358,10 +1337,10 @@ sche l’approvaziun dal recurs manass immediatamain ad ina
 decisiun finala che permetta da realisar in respargn considerabel da temp u da custs per ina vasta procedura da cumprova.
 
 2 Sch’il recurs tenor l’alinea 1 è inadmissibel u sch’i na vegn betg fatg
-
 diever d’el, pon las disposiziuns intermediaras respectivas vegnir contestadas cun in recurs cunter la disposiziun finala, uschenavant ch’ellas
 influenzeschan il cuntegn da la disposiziun finala.
-Art. 46a80
+
+Art. 46a81
 Bbis. Snegaziun
 da dretg e retardada da dretg
 
@@ -1371,10 +1350,10 @@ Art. 47
 C. Instanza
 da recurs
 
-77
 78
 79
 80
+81
 
 1 Las instanzas da recurs èn:
 
@@ -1382,14 +1361,14 @@ a.
 
 il Cussegl federal tenor ils artitgels 72 ss.;
 
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 19
 
@@ -1397,36 +1376,37 @@ dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Cussegl federal e administriaziun federala
 
-b.81 il Tribunal administrativ federal tenor ils artitgels 31–34 da la
-Lescha dals 17 da zercladur 200582 davart il Tribunal administrativ federal;
-c.83 autras instanzas ch’ina lescha federala numna sco instanzas da
+b.82 il Tribunal administrativ federal tenor ils artitgels 31–34 da la
+Lescha dals 17 da zercladur 200583 davart il Tribunal administrativ federal;
+c.84 autras instanzas ch’ina lescha federala numna sco instanzas da
 recurs;
-d.84 l’autoritad da surveglianza, sch’il recurs al Tribunal administrativ federal è inadmissibel ed il dretg federal na numna
+d.85 l’autoritad da surveglianza, sch’il recurs al Tribunal administrativ federal è inadmissibel ed il dretg federal na numna
 nagina autra instanza da recurs.
 2 Sch’ina instanza da recurs che na decida betg definitivamain ha, en il
 
 cas singul, prescrit ad ina instanza precedenta da prender ina disposiziun u ha dà a tala instrucziuns davart il cuntegn da la disposiziun, stoi
 directamain vegnir fatg recurs cunter la disposiziun a la proxima instanza da recurs; en l’indicaziun dals meds legals stoi vegnir rendì
-attent a quest fatg.85
-3 …86
+attent a quest fatg.86
+3 …87
+
 4 Directivas ch’ina instanza da recurs dat, sch’ella decida en chaussa e
 
 returna quella a l’instanza precedenta, na valan betg sco directivas en il
 senn da l’alinea 2.
-Art. 47a87
-Art. 4888
+Art. 47a88
+Art. 4889
 D. Legitimaziun
 da far recurs
 
-81
 82
 83
 84
 85
 86
 87
-
 88
+
+89
 
 20
 
@@ -1446,30 +1426,29 @@ c.
 ha in interess degn da vegnir protegì che la disposiziun vegnia
 abolida u midada.
 
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 173.32
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor l’art. 67 da la LF dals 19 da sett. 1978 davart l’organisaziun da l’administraziun, en vigur dapi il 1. da zercl. 1979 (AS 1979 114; BBl 1975 I 1453).
-Abolì tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 21 da mars 1997 davart l’organisaziun
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor l’art. 67 da la LF dals 19 da sett. 1978 davart l’organisaziun da l’administraziun, en vigur dapi il 1. da zer. 1979 (AS 1979 114; BBl 1975 I 1453).
+Abolì tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 1 da l’agiunta da la LF dals 21 da mars 1997 davart l’organisaziun
 da la regenza e da l’administraziun (AS 1997 2022; BBl 1996 V 1). Abolì tras la cifra 10
-da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur dapi il
-1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007
+(AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Procedura administrativa. LF
 
 172.021
 
-2 Il dretg da far recurs han plinavant persunas, organisaziuns ed autori-
+2 Il dretg da far recurs han plinavant persunas, organisaziuns ed autoritads, a las qualas in’autra lescha federala conceda quest dretg.
 
-tads, a las qualas in’autra lescha federala conceda quest dretg.
 Art. 49
 E. Motivs
 da recurs
@@ -1490,19 +1469,18 @@ c.
 l’inadequatezza; la contestaziun da l’inadequatezza è inadmissibla, sch’ina autoritad chantunala ha decidì sco instanza da
 recurs.
 
-Art. 5089
+Art. 5090
 F. Termin
 da recurs
 
 1 In recurs sto vegnir inoltrà entaifer 30 dis suenter la communicaziun
 
 da la disposiziun.
-2 Cunter
 
-la snegaziun u la retardada illegala d’ina disposiziun poi
+2 Cunter la snegaziun u la retardada illegala d’ina disposiziun poi
 vegnir fatg recurs da tut temp.
-Art. 5190
 
+Art. 5191
 G. Acta
 da recurs
 I. …
@@ -1512,33 +1490,30 @@ II. Cuntegn
 e furma
 
 1 L’acta da recurs sto cuntegnair las pretensiuns, lur motivaziuns cun
-
 l’indicaziun dals meds da cumprova e cun la suttascripziun dal recurrent u da ses represchentant; l’exemplar original da la disposiziun contestada ed ils documents che vegnan citads sco meds da cumprova ston
 vegnir agiuntads, uschenavant ch’il recurrent als ha a disposiziun.
-2 Sch’il recurs na satisfa betg a questas pretensiuns u sche las preten-
-
-siuns dal recurrent u lur motivaziuns n’han betg la clerezza necessaria
+2 Sch’il recurs na satisfa betg a questas pretensiuns u sche las pretensiuns dal recurrent u lur motivaziuns n’han betg la clerezza necessaria
 e sch’il recurs n’è evidentamain betg inadmissibel, conceda l’instanza
 da recurs al recurrent ina curta prolungaziun dal termin per curreger il
 recurs.
-3 Ella collia questa prolungaziun dal termin cun la smanatscha da deci-
 
-der sin basa da las actas, sche la prolungaziun saja scadida, senza ch’i
-saja vegnì fatg diever d’ella, ubain da betg entrar sin il recurs, sche las
-pretensiuns, lur motivaziuns u la suttascripziun mancan.
-89
 90
+91
 
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Abolì tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Abolì tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 21
 
 172.021
 
 Cussegl federal e administriaziun federala
+
+3 Ella collia questa prolungaziun dal termin cun la smanatscha da decider sin basa da las actas, sche la prolungaziun saja scadida, senza ch’i
+saja vegnì fatg diever d’ella, ubain da betg entrar sin il recurs, sche las
+pretensiuns, lur motivaziuns u la suttascripziun mancan.
 
 Art. 53
 III. Acta da
@@ -1560,8 +1535,8 @@ I. Princip
 
 Cun l’inoltraziun dal recurs passa il tractament da la chaussa, ch’è
 l’object da la disposiziun contestada, a l’instanza da recurs.
-Art. 55
 
+Art. 55
 II. Mesiras
 preventivas
 1. Effect
@@ -1572,105 +1547,81 @@ suspensiv
 
 po l’instanza precedenta retrair l’effect suspensiv d’in eventual recurs;
 l’instanza da recurs, ses president u il derschader d’instrucziun han il
-medem dretg suenter ch’il recurs è vegnì inoltrà.91
+medem dretg suenter ch’il recurs è vegnì inoltrà.92
 3 L’instanza da recurs, ses president u il derschader d’instrucziun po
 
 restabilir l’effect suspensiv d’in recurs ch’è vegnì retratg da l’instanza
 precedenta; davart ina dumonda da restabilir l’effect suspensiv sto
-vegnir decidì senza retardar.92
-4 Sche l’effect suspensiv d’in recurs vegn retratg en moda arbitrara u
+vegnir decidì senza retardar.93
 
+4 Sche l’effect suspensiv d’in recurs vegn retratg en moda arbitrara u
 sch’ina dumonda da restabilir l’effect suspensiv vegn arbitrarmain
 refusada u resguardada cun retard, sto la corporaziun u l’institut autonom, en il num da la quala u dal qual l’autoritad ha disponì, star bun
 per il donn che resulta da quai.
 5 Resalvadas restan las disposiziuns d’autras leschas federalas, tenor
+las qualas in recurs n’ha betg in effect suspensiv.94
 
-las qualas in recurs n’ha betg in effect suspensiv.93
-Art. 5694
-2. Autras mesiras
-
-91
 92
 93
 94
 
 22
 
-Sch’il recurs è inoltrà, po l’instanza da recurs, ses president u il derschader d’instrucziun prender – d’uffizi u sin dumonda d’ina partida –
-autras mesiras preventivas per mantegnair il stadi existent u per
-garantir per entant interess periclitads.
-
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 5 da l’agiunta tar la LF dals 23 da zercl. 1978 davart la surveglianza da
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 5 da l’agiunta da la LF dals 23 da zer. 1978 davart la surveglianza da
 las assicuranzas, en vigur dapi il 1. da schan. 1979 (AS 1978 1836; BBl 1976 II 873).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Procedura administrativa. LF
 
 172.021
 
+Art. 5695
+2. Autras mesiras
+
+Sch’il recurs è inoltrà, po l’instanza da recurs, ses president u il derschader d’instrucziun prender – d’uffizi u sin dumonda d’ina partida –
+autras mesiras preventivas per mantegnair il stadi existent u per
+garantir per entant interess periclitads.
 Art. 57
+
 III. Correspundenza
 
-1 L’instanza da recurs suttametta in recurs che n’è betg a priori inad-
-
-missibel u nunmotivà, senza retardar a l’instanza precedenta ed ad
+1 L’instanza da recurs suttametta in recurs che n’è betg a priori inadmissibel u nunmotivà, senza retardar a l’instanza precedenta ed ad
 eventualas cuntrapartidas dal recurrent u ad auters participads per
 prender enconuschientscha, fixescha per els in termin per prender
-posiziun ed envida il medem mument l’instanza precedenta da preschentar sias actas.95
-2 Ella
-
-po envidar las partidas en mintga stadi da la procedura ad
+posiziun ed envida il medem mument l’instanza precedenta da preschentar sias actas.96
+2 Ella po envidar las partidas en mintga stadi da la procedura ad
 in’ulteriura correspundenza u po fixar ina tractativa a bucca cun els.
-Art. 58
 
+Art. 58
 IV. Nova
 disposiziun
 
 1 L’instanza precedenta po ponderar la disposiziun contestada fin al
-
 mument ch’ella communitgescha sia posiziun.
-2 Ella communitgescha senza retardar ina nova disposiziun a las parti-
-
-das e la renda enconuschenta a l’instanza da recurs.
-3 L’instanza da recurs cuntinuescha cun il tractament dal recurs, usche-
-
-navant che quel n’ha betg pers ses object tras la nova disposiziun da
+2 Ella communitgescha senza retardar ina nova disposiziun a las partidas e la renda enconuschenta a l’instanza da recurs.
+3 L’instanza da recurs cuntinuescha cun il tractament dal recurs, uschenavant che quel n’ha betg pers ses object tras la nova disposiziun da
 l’instanza precedenta; l’artitgel 57 vegn applitgà, sche la nova disposiziun sa basa sin fatgs ch’èn sa midads considerablamain u stgaffescha
 ina situaziun giuridica ch’è sa midada considerablamain.
+
 Art. 59
 V. Recusaziun
+
+95
+96
 
 L’instanza da recurs na dastga incumbensar cun il tractament da la
 chaussa da recurs ni persunas en il servetsch da l’instanza precedenta
 ni autras persunas ch’èn sa participadas a la preparaziun da la disposiziun contestada; sche la disposiziun contestada sa basa sin ina directiva
 da l’instanza da recurs, vegn applitgà ultra da quai l’artitgel 47 alineas
 2–4.
-Art. 6096
 
-VI. Disciplina en 1 L’instanza da recurs po chastiar partidas u lur represchentants che
-la procedura
-
-violeschan las reglas da maniera u che disturban l’andament da las
-fatschentas cun ina reprimanda u cun ina multa disciplinara fin a 500
-francs.
-
-2 En cas da process che vegnan manads da mala fai u da levsenn pon la
-
-partida e ses represchentant vegnir chastiads cun ina multa disciplinara
-fin a 1000 francs ed en cas da repetiziun fin a 3000 francs.
-
-95
-96
-
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 23
 
@@ -1678,6 +1629,18 @@ vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Cussegl federal e administriaziun federala
 
+Art. 6097
+VI. Disciplina en
+la procedura
+
+1 L’instanza da recurs po chastiar partidas u lur represchentants che
+
+violeschan las reglas da maniera u che disturban l’andament da las
+fatschentas cun ina reprimanda u cun ina multa disciplinara fin a 500
+francs.
+2 En cas da process che vegnan manads da mala fai u da levsenn pon la
+partida e ses represchentant vegnir chastiads cun ina multa disciplinara
+fin a 1000 francs ed en cas da repetiziun fin a 3000 francs.
 3 Il parsura d’ina tractativa po spedir persunas, che na sa suttamettan
 
 betg a sias ordinaziuns, or da la sala da sesida e chastiar cun ina multa
@@ -1688,12 +1651,11 @@ da recurs
 I. Cuntegn
 e furma
 
-1 L’instanza da recurs decida en la chaussa sezza u returna tala – excep-
-
-ziunalmain cun directivas liantas – a l’instanza precedenta.
+1 L’instanza da recurs decida en la chaussa sezza u returna tala – excepziunalmain cun directivas liantas – a l’instanza precedenta.
 2 La decisiun da recurs cuntegna la resumaziun dals fatgs relevants, la
 
 motivaziun (consideraziuns) e la furmla da decisiun (dispositiv).
+
 3 Ella sto vegnir communitgada a las partidas ed a l’instanza precedenta.
 
 Art. 62
@@ -1710,13 +1672,11 @@ disfavur d’ina partida po ella midar la disposiziun contestada,
 uschenavant che quella violescha dretg federal u sa basa sin ina constataziun faussa u incumpletta dals fatgs; pervia d’inadequatezza na
 dastga la disposiziun contestada betg vegnir midada a disfavur d’ina
 partida, cun excepziun da la midada a favur d’ina cuntrapartida.
-
 3 Sche
 
 l’instanza da recurs ha l’intenziun da midar la disposiziun
 contestada a disfavur d’ina partida, infurmescha ella la partida davart
 questa intenziun e la conceda la pussaivladad da far ina replica.
-
 4 La motivaziun da las pretensiuns n’impegna en nagin cas l’instanza
 
 da recurs.
@@ -1724,35 +1684,35 @@ Art. 63
 III. Custs da
 procedura
 
+97
+
+24
+
 1 L’instanza da recurs adossescha en la furmla da decisiun per regla a
 
 la partida perdenta ils custs da procedura che consistan da la taxa da
 sentenzia, da las taxas da scriver e da las expensas en daner blut. Sche
 quella perda mo per part, vegnan ils custs da procedura reducids.
 Excepziunalmain pon els vegnir relaschads dal tut.
-2 Ad instanzas precedentas u ad autoritads federalas recurrentas e per-
 
-dentas na vegnan adossads nagins custs da procedura; sche l’autoritad
-recurrenta e perdenta n’è betg in’autoritad federala, la vegnan adossads
-ils custs da procedura, uschenavant che la dispita sa tracta d’interess da
-dretg da facultad da corporaziuns u d’instituts autonoms.
-3 Ad ina partida gudagnanta dastgan vegnir adossads mo custs da pro-
-
-cedura ch’ella ha chaschunà cun violar obligaziuns da procedura.
-4 L’instanza da recurs, ses president u il derschader d’instrucziun in-
-
-cassescha dal recurrent in pajament anticipà en l’autezza dals custs da
-procedura probabels. Per ch’il recurrent possia reglar quest pajament
-anticipà sto vegnir fixà in termin adequat, smanatschond da betg entrar
-24
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Procedura administrativa. LF
 
 172.021
 
+2 Ad instanzas precedentas u ad autoritads federalas recurrentas e perdentas na vegnan adossads nagins custs da procedura; sche l’autoritad
+recurrenta e perdenta n’è betg in’autoritad federala, la vegnan adossads
+ils custs da procedura, uschenavant che la dispita sa tracta d’interess da
+dretg da facultad da corporaziuns u d’instituts autonoms.
+3 Ad ina partida gudagnanta dastgan vegnir adossads mo custs da procedura ch’ella ha chaschunà cun violar obligaziuns da procedura.
+4 L’instanza da recurs, ses president u il derschader d’instrucziun incassescha dal recurrent in pajament anticipà en l’autezza dals custs da
+procedura probabels. Per ch’il recurrent possia reglar quest pajament
+anticipà sto vegnir fixà in termin adequat, smanatschond da betg entrar
 sin il recurs, sch’il pajament anticipà na vegn betg prestà. Sch’i èn
 avant maun motivs spezials, poi vegnir desistì dal tuttafatg u per part
-d’in pajament anticipà.97
+d’in pajament anticipà.98
 4bis La taxa da sentenzia sa drizza tenor la dimensiun e la difficultad da
 la chaussa en dispita, tenor la moda da manar il process e tenor la situaziun finanziala da las partidas. Ella importa:
 
@@ -1762,19 +1722,18 @@ en dispitas senza interess da facultad 100–5000 francs;
 
 b.
 
-en las ulteriuras dispitas 100–50 000 francs.98
+en las ulteriuras dispitas 100–50 000 francs.99
 
-5 Il Cussegl federal regla ils detagls da la fixaziun da las taxas.99
+5 Il Cussegl federal regla ils detagls da la fixaziun da las taxas.100
+
 Resalvads restan l’artitgel 16 alinea 1 litera a da la Lescha dals 17 da
-zercladur 2005100 davart il Tribunal administrativ federal e l’artitgel 73
-da la Lescha dals 19 da mars 2010101 davart l’organisaziun da las autoritads penalas.102
-
+zercladur 2005101 davart il Tribunal administrativ federal e l’artitgel 73
+da la Lescha dals 19 da mars 2010102 davart l’organisaziun da las autoritads penalas.103
 Art. 64
 IV. Indemnisaziun da las
 partidas
 
 1 L’instanza da recurs po conceder – d’uffizi u sin dumonda – a la
-
 partida, che ha gudagnà dal tuttafatg u per part, ina indemnisaziun per
 ils custs necessaris e relativamain gronds ch’èn resultads per ella.
 2 L’indemnisaziun vegn inditgada en la furmla da decisiun ed adossada
@@ -1782,6 +1741,32 @@ ils custs necessaris e relativamain gronds ch’èn resultads per ella.
 a la corporaziun u a l’institut autonom, en il num da la quala u dal qual
 l’instanza precedenta ha disponì, uschenavant che l’indemnisaziun na
 po betg vegnir adossada ad ina cuntrapartida perdenta.
+
+98
+99
+100
+101
+102
+103
+
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 173.32
+SR 173.71
+Versiun da la segunda frasa tenor la cifra II 3 da l’agiunta da la LF dals 19 da mars 2010
+davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011
+(AS 2010 3267; BBl 2008 8125).
+
+25
+
+172.021
+
+Cussegl federal e administriaziun federala
+
 3 Ad ina cuntrapartida perdenta po l’indemnisaziun vegnir adossada tut
 
 tenor sia capacitad finanziala, sche questa partida è sa participada a la
@@ -1791,41 +1776,12 @@ procedura cun pretensiuns independentas.
 l’instanza precedenta ha disponì, stat bun per l’indemnisaziun
 adossada a la cuntrapartida perdenta, uschenavant che questa
 indemnisaziun sa demussa dad esser nunincassabla.
-5 Il Cussegl federal regla la fixaziun da l’indemnisaziun.103 Resalvads
+5 Il Cussegl federal regla la fixaziun da l’indemnisaziun.104 Resalvads
+
 restan l’artitgel 16 alinea 1 litera a da la Lescha dals 17 da zercladur
-
-97
-98
-99
-100
-101
-102
-
-103
-
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-SR 173.32
-SR 173.71
-Versiun da la segunda frasa tenor la cifra II 3 da l’agiunta tar la LF dals 19 da mars 2010
-davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011
-(AS 2010 3267; BBl 2008 8125).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-25
-
-172.021
-
-Cussegl federal e administriaziun federala
-
-2005104 davart il Tribunal administrativ federal e l’artitgel 73 da la
-Lescha dals 19 da mars 2010105 davart l’organisaziun da las autoritads
-penalas.106
+2005105 davart il Tribunal administrativ federal e l’artitgel 73 da la
+Lescha dals 19 da mars 2010106 davart l’organisaziun da las autoritads
+penalas.107
 Art. 65
 V. Giurisdicziun
 gratuita
@@ -1834,72 +1790,69 @@ gratuita
 
 berescha – suenter l’inoltraziun dal recurs – ina partida, che na dispona
 betg dals meds finanzials necessaris, sin dumonda, da pajar ils custs da
-procedura, sche sia pretensiun na para betg d’esser invana.107
-2 Sche quai è necessari per defender ils dretgs da la partida, procura
+procedura, sche sia pretensiun na para betg d’esser invana.108
 
+2 Sche quai è necessari per defender ils dretgs da la partida, procura
 l’instanza da recurs, ses president u il derschader d’instrucziun in
-advocat per la partida.108
+advocat per la partida.109
 3 La responsabladad per ils custs e per l’onurari da l’advocat sa drizza
 
 tenor l’artitgel 64 alineas 2–4.
+
 4 Sche la partida basegnusa dispona pli tard da meds finanzials suffi-
 
 zients, è ella obligada d’indemnisar l’onurari ed ils custs da l’advocat a
 la corporaziun u a l’institut autonom che ha pajà quests custs.
-5 Il Cussegl federal regla la fixaziun da l’onurari e dals custs.109 Resalvads restan l’artitgel 16 alinea 1 litera a da la Lescha dals 17 da zercladur 2005110 davart il Tribunal administrativ federal e l’artitgel 73 da la
-Lescha dals 19 da mars 2010111 davart l’organisaziun da las autoritads
-penalas.112
 
-Art. 66113
-K. Revisiun
-I. Motivs
+5 Il Cussegl federal regla la fixaziun da l’onurari e dals custs.110 Resal-
+
+vads restan l’artitgel 16 alinea 1 litera a da la Lescha dals 17 da zercladur 2005111 davart il Tribunal administrativ federal e l’artitgel 73 da la
 
 104
 105
 106
-
 107
+
 108
 109
 110
 111
-112
-
-113
 
 26
+
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 173.32
+SR 173.71
+Versiun da la segunda frasa tenor la cifra II 3 da l’agiunta da la LF dals 19 da mars 2010
+davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011
+(AS 2010 3267; BBl 2008 8125).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 173.32
+
+Procedura administrativa. LF
+
+172.021
+
+Lescha dals 19 da mars 2010112 davart l’organisaziun da las autoritads
+penalas.113
+Art. 66114
+K. Revisiun
+I. Motivs
 
 1 L’instanza da recurs proceda d’uffizi u sin dumonda d’ina partida a la
 
 revisiun da sia decisiun, sche quella è vegnida influenzada d’in crim u
 d’in delict.
 
-SR 173.32
-SR 173.71
-Versiun da la segunda frasa tenor la cifra II 3 da l’agiunta tar la LF dals 19 da mars 2010
-davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011
-(AS 2010 3267; BBl 2008 8125).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-SR 173.32
-SR 173.71
-Versiun da la frasa tenor la cifra II 3 da l’agiunta tar la LF dals 19 da mars 2010
-davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011
-(AS 2010 3267; BBl 2008 8125).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-Procedura administrativa. LF
-
-172.021
-
 2 Ultra da quai proceda ella a la revisiun sin dumonda d’ina partida,
-
 sche:
+
 a.
 
 la partida preschenta novs fatgs relevants u meds da cumprova;
@@ -1919,45 +1872,40 @@ d.
 
 il Tribunal europeic dals dretgs umans ha constatà en ina
 sentenzia definitiva che la Convenziun per la protecziun dals
-dretgs umans e da las libertads fundamentalas dals 4 da november 1950114 u ses protocols115 sajan vegnids violads, uschenavant ch’ina indemnisaziun n’è betg adattada per gulivar las
+dretgs umans e da las libertads fundamentalas dals 4 da november 1950115 u ses protocols116 sajan vegnids violads, uschenavant ch’ina indemnisaziun n’è betg adattada per gulivar las
 consequenzas da la violaziun e la revisiun è necessaria per
 eliminar la violaziun.
 
 3 Ils motivs en il senn da l’alinea 2 literas a–c na valan betg sco motivs
-
 da revisiun, sche la partida als ha pudì far valair en il rom da la procedura, che ha precedì la decisiun da recurs, u sin la via d’in recurs, il
 qual ella ha pudì far cun dretg cunter questa decisiun da recurs.
+
 Art. 67
 II. Dumondas
 
-1 La dumonda da revisiun sto vegnir inoltrada en scrit a l’instanza da
+112
+113
 
-recurs entaifer 90 dis dapi la scuverta dal motiv da revisiun, il pli tard
-dentant entaifer 10 onns suenter la communicaziun da la decisiun da
-recurs.116
-1bis En cas da l’artitgel 66 alinea 2 litera d sto la dumonda da revisiun
-vegnir inoltrada entaifer 90 dis, suenter che la sentenzia dal Tribunal
-europeic dals dretgs umans tenor l’artitgel 44 da la Convenziun per la
-protecziun dals dretgs umans e da las libertads fundamentalas dals
-4 da november 1950117 è daventada definitiva.118
-2 Sche 10 onns èn passads dapi la communicaziun da la decisiun da re-
-
-curs, èsi admissibel da far ina dumonda da revisiun mo pli per il motiv
-da l’artitgel 66 alinea 1.
-3 Concernent il cuntegn, la furma, la correctura e l’amplificaziun da la
-
-dumonda da revisiun vegnan applitgads ils artitgels 52 e 53; la motivaziun sto explitgar oravant tut il motiv da revisiun e la punctualitad da
 114
 115
 116
+117
 
+1 La dumonda da revisiun sto vegnir inoltrada en scrit a l’instanza da
+recurs entaifer 90 dis dapi la scuverta dal motiv da revisiun, il pli tard
+dentant entaifer 10 onns suenter la communicaziun da la decisiun da
+recurs.117
+
+SR 173.71
+Versiun da la frasa tenor la cifra II 3 da l’agiunta da la LF dals 19 da mars 2010
+davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011
+(AS 2010 3267; BBl 2008 8125).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 0.101
-SR 0.101.06/.094
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-117 SR 0.101
-118 Integrà tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 0.101.06, 0.101.07, 0.101.09, 0.101.093, 0.101.094
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 27
 
@@ -1965,6 +1913,20 @@ dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Cussegl federal e administriaziun federala
 
+1bis En cas da l’artitgel 66 alinea 2 litera d sto la dumonda da revisiun
+
+vegnir inoltrada entaifer 90 dis, suenter che la sentenzia dal Tribunal
+europeic dals dretgs umans tenor l’artitgel 44 da la Convenziun per la
+protecziun dals dretgs umans e da las libertads fundamentalas dals
+4 da november 1950118 è daventada definitiva.119
+2 Sche 10 onns èn passads dapi la communicaziun da la decisiun da re-
+
+curs, èsi admissibel da far ina dumonda da revisiun mo pli per il motiv
+da l’artitgel 66 alinea 1.
+
+3 Concernent il cuntegn, la furma, la correctura e l’amplificaziun da la
+
+dumonda da revisiun vegnan applitgads ils artitgels 52 e 53; la motivaziun sto explitgar oravant tut il motiv da revisiun e la punctualitad da
 la dumonda da revisiun. Quella sto er cuntegnair las pretensiuns per il
 cas ch’i dettia ina nova decisiun da recurs.
 Art. 68
@@ -1985,41 +1947,23 @@ L. Interpretaziun
 dumonda d’ina partida interpretescha l’instanza da recurs la
 decisiun da recurs, sch’ella cuntegna intschertezzas u cuntradicziuns
 en sia furmla da decisiun ubain tranter quella e la motivaziun.
-
-2 In termin per meds legals cumenza a currer danovamain cun l’inter-
-
-pretaziun.
+2 In termin per meds legals cumenza a currer danovamain cun l’interpretaziun.
 3 Sbagls da redacziun u da calculaziun ubain svistas da la chanzlia che
 
 n’han nagina influenza sin la furmla da decisiun u sin il cuntegn relevant da la motivaziun po l’instanza da recurs rectifitgar da tut temp.
-Art. 70119
+Art. 70120
 M. Recurs
 spezials
 I. …
 
-Art. 71
-II. Recurs da
-surveglianza
-
-1 Mintgin po denunziar da tut temp a l’autoritad da surveglianza fatgs
-
-che pretendan – en l’interess public – ina intervenziun d’uffizi cunter
-in’autoritad.
-2 Il denunziader n’ha betg ils dretgs d’ina partida.
-
-Quart chapitel: Autoritads spezialas120
-Art. 71a–71d121
-A. …
-
+118
 119
 
-Abolì tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-120 Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi il
-1. da schan. 1994 (AS 1992 288, 1993 877 art. 2 al. 1; BBl 1991 II 465).
-121 Integrà tras la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991 (AS 1992 288, 1993 877 art.
-2 al. 1; BBl 1991 II 465). Abolì tras la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005
-davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 0.101
+Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+120 Abolì tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 28
 
@@ -2027,7 +1971,20 @@ Procedura administrativa. LF
 
 172.021
 
-Art. 72122
+Art. 71
+II. Recurs da
+surveglianza
+
+1 Mintgin po denunziar da tut temp a l’autoritad da surveglianza fatgs
+che pretendan – en l’interess public – ina intervenziun d’uffizi cunter
+in’autoritad.
+2 Il denunziader n’ha betg ils dretgs d’ina partida.
+
+Quart chapitel: Autoritads spezialas121
+Art. 71a–71d122
+A. …
+
+Art. 72123
 B. Cussegl
 federal
 I. Sco instanza
@@ -2048,7 +2005,7 @@ b.
 disposiziuns d’emprima instanza davart las parts dal salari dal
 persunal federal che dependan da las prestaziuns.
 
-Art. 73123
+Art. 73124
 b. Instanzas
 precedentas
 
@@ -2066,7 +2023,25 @@ c.
 
 da las autoritads chantunalas d’ultima instanza.
 
-Art. 74124
+121
+
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi il
+1. da schan. 1994 (AS 1992 288, 1993 877 art. 2 al. 1; BBl 1991 II 465).
+122 Integrà tras la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991 (AS 1992 288, 1993 877 art. 2
+al. 1; BBl 1991 II 465). Abolì tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005
+davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+123 Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+124 Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+29
+
+172.021
+
+Cussegl federal e administriaziun federala
+
+Art. 74125
 c. Subsidiaritad
 
 Il recurs al Cussegl federal è inadmissibel cunter disposiziuns ch’èn
@@ -2075,11 +2050,12 @@ protesta.
 Art. 75
 
 2. Instrucziun
-dal recurs125
+dal recurs126
 
 1 Il Departament federal da giustia e polizia procura per l’instrucziun
 
 dal recurs.
+
 2 Il Cussegl federal incarica in auter departament cun l’instrucziun dals
 
 recurs che sa drizzan cunter il Departament federal da giustia e polizia.
@@ -2088,103 +2064,75 @@ recurs che sa drizzan cunter il Departament federal da giustia e polizia.
 departament incaricà cun l’instrucziun preschenta al Cussegl
 federal ina proposta da decisiun ed exequescha fin a la decisiun las
 cumpetenzas ch’il Cussegl federal ha sco instanza da recurs.
-
-122
-
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-123 Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-124 Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-125 Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-29
-
-172.021
-
-Cussegl federal e administriaziun federala
-
-Art. 76126
-3. Recusaziun127
+Art. 76127
+3. Recusaziun128
 
 1 Il commember dal Cussegl federal, cunter il departament dal qual sa
 
 drizza il recurs, prenda recusaziun fin ch’il Cussegl federal ha prendì
 la decisiun.
 2 Ses departament po sa participar a la procedura dal Cussegl federal
-sco in recurrent e po ultra da quai prender part da la procedura da cunrapport tenor l’artitgel 54 da la Lescha dals 19 da settember 1978128
+sco in recurrent e po ultra da quai prender part da la procedura da cunrapport tenor l’artitgel 54 da la Lescha dals 19 da settember 1978129
 davart l’organisaziun da l’administraziun.
 3 Sch’i vegnan fatgs valair novs arguments effectivs u giuridics en la
 
 procedura da cunrapport, ston il recurrent, eventualas cuntrapartidas u
 auters participads vegnir tadlads davart quests arguments.
-Art. 77
-4. Disposiziuns
-da procedura
-cumplementaras129
 
-Dal rest vegnan applitgads ils artitgels 45–70.
-
-II. Sco giurisdicziun unica
-u d’emprima
-instanza130
-
-1 Sch’il Cussegl federal decida sco unica u sco emprima instanza, al
-
-Art. 78
-preschenta il departament ch’è cumpetent per la materia ina proposta
-da decisiun.
-2 Quest departament exequescha fin a la decisiun las cumpetenzas dal
-
-Cussegl federal.
-3 Dal rest vegnan applitgads ils artitgels 7–43.
-
-Art. 79
-C. Assamblea
-federala131
-
+125
 126
 127
 128
-
 129
-130
-131
 
 30
 
-1 Cunter decisiuns da recurs e cunter disposiziuns èsi admissibel da far
-
-recurs a l’Assamblea federala, sch’ina lescha federala prevesa quai.132
-
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi ils
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi ils
 15 da favr. 1992 (AS 1992 288 337 art. 2 al. 1 lit. b; BBl 1991 II 465).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [AS 1979 114, 1983 170 931 art. 59 cifra 2, 1985 699, 1987 226 cifra II 2 808, 1989 2116,
 1990 3 art. 1 1530 cifra II 1 1587 art. 1, 1991 362 cifra I, 1992 2 art. 1 288 agiunta cifra 2
 510 581 agiunta cifra 2, 1993 1770, 1995 978 4093 agiunta cifra 2 4362 art. 1 5050
 agiunta cifra 1, 1996 546 agiunta cifra 1 1486 1498 agiunta cifra 1 AS 1997 2022 art. 63].
-Vesair ussa la LF dals 21 da mars 1997 davart l’organisaziun da la regenza e
-da l’administraziun (SR 172.010).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi il
-1. da schan. 1994 (AS 1992 288, 1993 877 art. 2 al. 1; BBl 1991 II 465).
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 4 d’oct. 1991, en vigur dapi il
-1. da schan. 1994 (AS 1992 288, 1993 877 art. 2 al. 1; BBl 1991 II 465).
+Vesair ussa la LF dals 21 da mars 1997 davart l’organisaziun da la regenza e da l’administraziun (SR 172.010).
 
 Procedura administrativa. LF
 
 172.021
 
-2 Il recurs sto vegnir inoltrà a l’Assamblea federala entaifer 30 dis dapi
+Art. 77
+4. Disposiziuns
+da procedura
+cumplementaras130
 
+Dal rest vegnan applitgads ils artitgels 45–70.
+
+Art. 78
+II. Sco giurisdicziun unica
+u d’emprima
+instanza131
+
+1 Sch’il Cussegl federal decida sco unica u sco emprima instanza, al
+preschenta il departament ch’è cumpetent per la materia ina proposta
+da decisiun.
+2 Quest departament exequescha fin a la decisiun las cumpetenzas dal
+Cussegl federal.
+3 Dal rest vegnan applitgads ils artitgels 7–43.
+
+Art. 79
+C. Assamblea
+federala132
+
+1 Cunter decisiuns da recurs e cunter disposiziuns èsi admissibel da far
+recurs a l’Assamblea federala, sch’ina lescha federala prevesa quai.133
+2 Il recurs sto vegnir inoltrà a l’Assamblea federala entaifer 30 dis dapi
 la communicaziun da la decisiun da recurs u da la disposiziun.
 3 Senza ina disposiziun preventiva correspundenta dal Cussegl federal
-
 n’ha il recurs nagin effect suspensiv.
 
 Tschintgavel chapitel: Disposiziuns finalas e transitoricas
@@ -2193,16 +2141,40 @@ A. Aboliziun
 ed adattaziun
 da disposiziuns
 
+130
+131
+132
+133
+
+134
+
 Cun l’entrada en vigur da questa lescha èn abolids:
 a.
 
-l’artitgel 23bis da la Lescha federala dals 26 da mars 1914133
+l’artitgel 23bis da la Lescha federala dals 26 da mars 1914134
 davart l’organisaziun da l’administraziun federala;
+
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi il
+1. da schan. 1994 (AS 1992 288, 1993 877 art. 2 al. 1; BBl 1991 II 465).
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi il
+1. da schan. 1994 (AS 1992 288, 1993 877 art. 2 al. 1; BBl 1991 II 465).
+Versiun tenor la cifra I 1 da la LF dals 8 d’oct. 1999 davart las adattaziuns processualas a
+la nova Constituziun federala, en vigur dapi il 1. da mars 2000 (AS 2000 416;
+BBl 1999 7922).
+[BS 1 261.AS 1979 114 art. 72 lit. a]
+
+31
+
+172.021
+
+Cussegl federal e administriaziun federala
 
 b.
 
 ils artitgels 124–134, 158 e 164 da la Lescha federala dals
-16 december 1943 davart l’organisaziun giudiziala (OG)134;
+16 december 1943 davart l’organisaziun giudiziala (OG)135;
 
 c.
 
@@ -2223,16 +2195,13 @@ C. Entrada
 en vigur
 
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
-Data da l’entrada en vigur: 1. d’october 1969135
 
-132
+Data da l’entrada en vigur: 1. d’october 1969136
 
-Versiun tenor la cifra I 1 da la LF dals 8 d’oct. 1999 davart las adattaziuns processualas a
-la nova Constituziun federala, en vigur dapi il 1. da mars 2000 (AS 2000 416;
-BBl 1999 7922).
-133 [BS 1 261. AS 1979 114 art. 72 lit. a]
-134 [BS 3 531; AS 1948 485 art. 86, 1955 871 art. 118, 1959 902, 1969 767, 1977 237 cifra II
-3 862 art. 52 cifra 2 1323 cifra III, 1978 688 art. 88 cifra 3 1450, 1979 42, 1980 31 cifra
+135
+
+[BS 3 531; AS 1948 485 art. 86, 1955 871 art. 118, 1959 902, 1969 767, 1977 237 cifra
+II 3 862 art. 52 cifra 2 1323 cifra III, 1978 688 art. 88 cifra 3 1450, 1979 42, 1980 31 cifra
 IV 1718 art. 52 cifra 2 1819 art. 12 al. 1, 1982 1676 agiunta cifra 13, 1983 1886 art. 36
 cifra 1, 1986 926 art. 59 cifra 1, 1987 226 cifra II 1 1665 cifra II, 1988 1776 agiunta cifra
 II 1, 1989 504 art. 33 lit. a, 1990 938 cifra III al. 5, 1992 288, 1993 274 art. 75 cifra 1
@@ -2244,30 +2213,35 @@ cifra I 2, 2000 273 agiunta cifra 6 416 cifra I 2 505 cifra I 1 2355 agiunta cif
 1 2767 cifra II 3988 agiunta cifra 1, 2003 2133 agiunta cifra 7 3543 agiunta cifra II 4 lit. a
 4557 agiunta cifra II 1, 2004 1985 agiunta cifra II 1 4719 agiunta cifra II 1, 2005 5685
 agiunta cifra 7. AS 2006 1205 art. 131 al. 1]
+136 COCF dals 10 da sett. 1969
 
-31
+32
+
+Procedura administrativa. LF
 
 172.021
 
-Cussegl federal e administriaziun federala
-
-Disposiziun finala da la midada dals 18 da mars 1994136
+Disposiziun finala da la midada dals 18 da mars 1994137
 Il dretg nov vegn applitgà per tut ils recurs che vegnan inoltrads a
 l’instanza da recurs suenter l’entrada en vigur da la midada dals 18 da
 mars 1994.
 
 Disposiziun finala tar la midada dals
-17 da zercladur 2005137
+17 da zercladur 2005138
 Durant 10 onns suenter l’entrada en vigur da la midada dals 17 da zercladur 2005 po il Cussegl federal limitar a proceduras davant tschertas
 autoritads la pussaivladad da transferir a las autoritads inoltraziuns sin
 via electronica.
 
-135
-136
 137
+138
 
-32
-
-COCF dals 10 da sett. 1969
 AS 1994 1634 cifra I 8.2; BBl 1993 IV 293
 AS 2006 2197 agiunta cifra 10; BBl 2001 4202
+
+33
+
+172.021
+
+34
+
+Cussegl federal e administriaziun federala
