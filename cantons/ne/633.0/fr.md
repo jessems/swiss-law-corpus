@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "633.0"
 title: "Loi instituant un impôt sur les successions et sur les donations entre vifs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58799/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/58801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11114"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ octobre
 2002
 
 Loi
-instituant un impôt sur les successions
-et sur les donations entre vifs (LSucc)
+instituant un impôt sur les successions et sur les
+donations entre vifs (LSucc)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission fiscalité, du 15 janvier
@@ -474,10 +474,10 @@ a) Communication des
 officiers d'état
 civil
 
-Art. 27 1Les officiers d'état civil ont l'obligation d'aviser le président du tribunal
-du district et le département désigné par le Conseil d'Etat de tous les décès
-survenus dans leur arrondissement, ainsi que des décès survenus hors du
-canton de personnes domiciliées dans leur arrondissement. Ces avis sont
+Art. 274) 1Les officiers d'état civil ont l'obligation d'aviser le président du
+tribunal d’instance et le département désigné par le Conseil d'Etat de tous les
+décès survenus dans leur arrondissement, ainsi que des décès survenus hors
+du canton de personnes domiciliées dans leur arrondissement. Ces avis sont
 envoyés immédiatement après l'inscription du décès.
 2
 
@@ -539,15 +539,21 @@ Art. 31 Dès qu'il reçoit une réquisition de mutation immobilière résultant 
 dévolution à des héritiers hors du canton, ou de la délivrance d'un legs, le
 conservateur du registre foncier doit en informer l'autorité fiscale.
 
+4)
+
+er
+
+Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 janvier 2018
+
+7
+
+633.0
 f) Inventaire
 juridique
 
 Art. 32 1Lors d'un décès, l'autorité fiscale établit un inventaire juridique de la
 fortune nette du défunt, au jour du décès, ou, s'il s'agit d'un absent, au jour du
 jugement de déclaration d'absence.
-7
-
-633.0
 2
 
 L'inventaire doit comprendre toute la fortune successorale et mentionner tous
@@ -625,6 +631,7 @@ L'article 34 est applicable par analogie.
 8
 
 633.0
+
 Notification
 
 Art. 37 L'autorité fiscale établit, conformément aux dispositions de la présente
@@ -645,7 +652,7 @@ l'application de la présente loi.
 Renvoi
 
 Art. 40 Pour le surplus, les dispositions de la loi sur les contributions directes,
-du 21 mars 20004), concernant les autorités, les principes généraux de
+du 21 mars 20005), concernant les autorités, les principes généraux de
 procédure, la procédure de taxation, la procédure de recours et la modification
 des décisions entrées en force sont applicables par analogie.
 
@@ -685,6 +692,13 @@ Art. 46 Pour le surplus, les dispositions de la loi sur les contributions direct
 du 21 mars 2000, concernant la perception des impôts et les garanties sont
 applicables par analogie.
 
+5)
+
+RSN 631.0
+
+9
+
+633.0
 CHAPITRE 10
 Dispositions pénales
 Dissimulation ou
@@ -694,20 +708,10 @@ successoraux
 dans la procédure
 d'inventaire
 
-Art. 475) 1Celui qui dissimule ou distrait des biens successoraux dont il est
+Art. 476) 1Celui qui dissimule ou distrait des biens successoraux dont il est
 tenu d'annoncer l'existence dans la procédure d'inventaire, dans le dessein de
 les soustraire à l'inventaire, celui qui incite à un tel acte, y prête assistance ou
 le favorise, sera puni d'une amende.
-4)
-5)
-
-RSN 631.0
-er
-Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
-
-9
-
-633.0
 2
 
 L'amende est de 10.000 francs au plus; elle est de 50.000 francs au plus dans
@@ -744,9 +748,9 @@ transitoires
 1. Droit applicable
 
 Art. 49 1La loi concernant la perception d'un droit sur les successions et sur
-les donations entre vifs, du 21 mai 19126), et la loi concernant l'application de
+les donations entre vifs, du 21 mai 19127), et la loi concernant l'application de
 l'article 551 du code civil suisse et la perception d'un émolument en cas de
-dévolution d'hérédité, du 10 novembre 19207), sont applicables aux faits
+dévolution d'hérédité, du 10 novembre 19208), sont applicables aux faits
 générateurs de l'impôt qui se sont déroulés avant l'entrée en vigueur de la
 présente loi.
 2
@@ -761,6 +765,19 @@ présente loi aux instances encore pendantes.
 
 3. Voies de droit
 
+6)
+7)
+8)
+
+10
+
+er
+
+Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
+RLN I 288
+RLN I 398
+
+633.0
 Art. 51 1Les possibilités de recours et leur régime se déterminent en fonction
 des règles applicables à l'échéance du délai de recours calculé à partir de la
 notification de la décision attaquable.
@@ -770,25 +787,15 @@ Les recours pendants devant le Département des finances et des affaires
 sociales au moment de l'entrée en vigueur de la présente loi sont transmis
 d'office, en l'état et sans délai, à l'autorité fiscale afin qu'elle rende une
 décision sur réclamation.
-
-6)
-7)
-
-10
-
-RLN I 288
-RLN I 398
-
-633.0
 Abrogation du
 droit en vigueur
 
 Art. 52 Sont abrogées:
 a) la loi concernant la perception d'un droit sur les successions et sur les
-donations entre vifs, du 21 mai 19128);
+donations entre vifs, du 21 mai 19129);
 b) la loi concernant l'application de l'article 551 du code civil suisse et la
 perception d'un émolument en cas de dévolution d'hérédité, du 10
-novembre 19209).
+novembre 192010).
 
 Entrée en vigueur
 et exécution
@@ -809,8 +816,8 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 2 décembre 2002.
 
-8)
 9)
+10)
 
 RLN I 288
 RLN I 398
