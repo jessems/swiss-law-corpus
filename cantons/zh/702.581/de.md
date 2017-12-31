@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.581"
 title: "Verordnung zum Schutze des Landschaftsbildes beim Rheinfall"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130409/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/130416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23177"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Feld und Garten nötigen Vorkehrungen ausgenommen.
 3 Die Bewilligung ist, sofern nicht die Vorschriften über die einzelnen Zonen etwas anderes bestimmen, zu verweigern, wenn eine nachteilige Beeinflussung des Fluss-, Ufer-, Landschafts-, Orts- oder Strassenbildes oder eines im Interesse des Natur- und Heimatschutzes
 erhaltungswürdigen Objektes zu befürchten ist.
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 1
 
@@ -45,9 +45,9 @@ V zum Schutze des Landschaftsbildes beim Rheinfall
 
 § 4. Das Bewilligungsgesuch ist mit den nötigen Unterlagen (bei
 Bauten unter Beilage eines Situationsplanes, der Grundriss- und Fassadenpläne sowie eines Beschriebes der für die äussere Gestaltung zur
-Verwendung kommenden Materialien und Farben) dem Gemeinderat
-der Gemeinde, in deren Gebiet das fragliche Grundstück liegt, einzureichen, der es mit seinem Gutachten an die Direktion der öffentlichen
-Bauten weiterleitet.
+Verwendung kommenden Materialien und Farben) dem Gemeindevorstand6 der Gemeinde, in deren Gebiet das fragliche Grundstück
+liegt, einzureichen, der es mit seinem Gutachten an die Direktion der
+öffentlichen Bauten weiterleitet.
 § 5. Die geplanten Massnahmen dürfen erst in Angriff genommen werden, wenn die schriftliche Zustimmung der Direktion der
 öffentlichen Bauten vorliegt.
 § 6. Gesetze und Verordnungen des Bundes, des Kantons oder
@@ -101,7 +101,7 @@ notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu
 lassen.
 2 Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse5 bis auf Fr. 1000 bestraft werden, sofern nicht die
 Bestimmungen des Strafgesetzbuches3 zur Anwendung gelangen.
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 3
 
@@ -120,6 +120,8 @@ LS 230.
 1998.
 5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 812; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
+6 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 2
 
 4
@@ -129,8 +131,8 @@ V zum Schutze des Landschaftsbildes beim Rheinfall
 702.581
 
 Zonenplan1 zur Verordnung zum Schutze des Landschaftsbildes
-beim Rheinfall vom 25. März 1994
+beim Rheinfall vom 25. März 1954
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 5
