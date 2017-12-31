@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.022"
 title: "Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiments et terrains non agricoles)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54221/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/54223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10192"
 format: "pdf"
 ---
@@ -15,13 +15,11 @@ novembre
 2000
 
 Règlement
-concernant la détermination
-de l'estimation cadastrale des immeubles
-(bâtiments et terrains non agricoles) (REI)
+concernant la détermination de l'estimation cadastrale
+des immeubles (bâtiments et terrains non agricoles) (REI)
 
 Etat au
-er
-1 août 2013
+1er janvier 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -74,11 +72,9 @@ intrinsèque)/7
 
 L'estimation cadastrale doit correspondre au moins à la valeur du terrain non
 bâti (valeur du terrain affecté à un but étranger à l'économie rurale).
-o
 
-FO 2000 N 85
-1)
-RSN 631.0
+FO 2000 No 85
+1) RSN 631.0
 
 1
 
@@ -224,111 +220,110 @@ Valeur du terrain
 Art. 82) 1Le terrain servant d'assise et de dégagement à un bâtiment est
 estimé de la manière suivante:
 Lieu
+Auvernier
+Bevaix
+Bôle
+Boudevilliers
+2)
 
 Valeur au m2
 Fr.
+300.110.110.85.-
 
-District de Neuchâtel:
-Neuchâtel zone d'ancienne localité
-(délimité comme suit: quai Philippe-Godet, rue du
-Pommier, rue des Moulins, rue des Bercles, rue des
-2)
-
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 22 mai 2013 (Fo 2013 N° 21)
-avec effet immédiat
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58), A du 22 mai 2013 (FO 2013 N° 21)
+avec effet immédiat et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
 
 3
 
 631.022
-Terreaux, rue de l'Hôtel-de-Ville, quai Osterwald
-Centre de Neuchâtel (délimité comme suit: Lac,
-Université, Gare CFF, Château, Petit-Pontarlier, entrepôt
-des tramways)
-Autres quartiers de Neuchâtel
+Boudry
+Boveresse
+Brot-Dessous
+Brot-Plamboz
+Buttes
+Cernier
+Chézard-Saint-Martin
+Coffrane
+Colombier
+Corcelles-Cormondrèche
+Cornaux
+Cortaillod
+Couvet
+Cressier
+Dombresson
+Enges
+Engollon
+Fenin-Vilars-Saules
+Fleurier
+Fontainemelon
+Fontaines
+Fresens
+Gorgier
 Hauterive
-Saint-Blaise
-La Tène (localité de Marin-Epagnier)
-Cornaux, Cressier, Le Landeron, La Tène (localité de
-Thielle-Wavre)
-Enges, Lignières
-
-750.–
-500.–
-350.–
-200.–
-300.–
-150.–
-110.–
-50.–
-
-District de Boudry:
-Boudry, Cortaillod, Milvignes (localité de Colombier)
-Milvignes (localité d'Auvernier)
-Peseux, Corcelles-Cormondrèche
-Gorgier, Saint-Aubin-Sauges Bevaix, Milvignes (localité
-de Bôle), Rochefort, Vaumarcus
-Brot-Dessous, Fresens, Montalchez
-
-125.–
-300.–
-150.–
-110.–
-50.–
-
-District du Val-de-Travers:
-Val-de-Travers (localités de Môtiers, Couvet, Fleurier)
-Val-de-Travers (autres localités et communes du Val-deTravers)
-
-40.–
-35.–
-
-District du Val-de-Ruz:
-Val-de-Ruz (localités de Cernier, Les Geneveys-surCoffrane, Les Hauts-Geneveys, Fontainemelon, ChézardSaint-Martin, Dombresson et Fontaines)
-Val-de-Ruz (localités du Pâquier et d'Engollon)
-Val-de-Ruz (localités de Boudevilliers, Coffrane,
-Montmollin, Fenin-Vilars-Saules, Savagnier, Villiers),
-Valangin
-
-90.–
-
-50.–
-85.–
-
-District de La Chaux-de-Fonds:
-La Chaux-de-Fonds, avenue Léopold-Robert
-(délimité comme suit: rue de l'Arsenal, rue des ArmesRéunies)
-La Chaux-de-Fonds, avenue Léopold-Robert
-La Chaux-de-Fonds centre-ville
-(délimité comme suit: rue des Armes-Réunies, rue de la
-Serre, rue de la Balance, rue Jaquet-Droz, Gare CFF)
-Autres quartiers de La Chaux-de-Fonds
-Autres communes du district de La Chaux-de-Fonds
-
-750.–
-500.–
-
-300.–
-150.–
-40.–
-
-District du Locle:
-Le Locle centre ville (place du 1er-Août, place du 29Février, rue Andrié, rue Bournot, rue Henry Grandjean)
-Autres quartiers du Locle
+La Brévine
+La Chaux-de-Fonds, avenue Léopold–Robert (délimitée
+comme suit: jusqu’à la rue de l’Arsenal à l’est et jusqu’à la
+rue des Armes-Réunies à l’ouest)
+La Chaux-de-Fonds, avenue Léopold-Robert (délimitée
+comme suit: au-delà de la rue de l’Arsenal à l’est et audelà de la rue des Armes-Réunies à l’ouest)
+La Chaux-de-Fonds, centre-ville (délimité comme suit: rue
+des Armes-Réunies, rue de la Serre, rue de la Balance,
+rue Jaquet-Droz, Gare CFF)
+La Chaux-de-Fonds, autres quartiers
+La Chaux-du-Milieu
+La Côte-aux-Fées
+La Sagne
+Le Cerneux-Péquignot
+Le Landeron
+Le Locle, centre-ville (place du 1er Août, place du 29février, rue Andrié, rue Bournot, rue Henry Grandjean)
+Le Locle, autres quartiers
+Le Pâquier
+Les Bayards
 Les Brenets
-Autres communes des districts du Locle
-2
+4
 
-150.–
-60.–
-60.–
-40.–
+125.35.50.40.35.90.90.85.125.150.110.125.40.110.90.50.50.85.40.90.90.50.110.200.40.750.-
 
+500.-
+
+300.-
+
+150.40.35.40.40.110.150.60.50.35.60.-
+
+631.022
+Les Geneveys-sur-Coffrane
+90.Les Hauts-Geneveys
+90.Les Planchettes
+40.Les Ponts-de-Martel
+40.Les Verrières
+35.Lignières
+50.Marin-Epagnier
+150.Montalchez
+50.Montmollin
+85.Môtiers
+40.Neuchâtel, centre (délimité comme suit: Lac, Université,
+500.Gare CFF, Château, Petit-Pontarlier, entrepôt des
+tramways)
+Neuchâtel zone d’ancienne localité (délimitée comme suit:
+750.quai Philippe-Godet, rue du Pommier, rue des Moulins,
+rue des Bercles, rue des Terreaux, rue de l’Hôtel-de-Ville,
+quai Osterwald)
+Neuchâtel, autres quartiers
+350.Noiraigue
+35.Peseux
+150.Rochefort
+110.St-Aubin-Sauges
+110.Savagnier
+85.St-Blaise
+300.St-Sulpice
+35.Thielle-Wavre
+110.Valangin
+85.Vaumarcus
+110.Villiers
+85.2
 Les valeurs au mètre carré peuvent être réduites ou au contraire augmentées
 selon les conditions locales.
 
-4
-
-631.022
 CHAPITRE 3
 Valeur de rendement
 Principe
@@ -348,6 +343,10 @@ Lorsque le bâtiment est occupé par une personne à laquelle le propriétaire f
 des conditions de faveur, notamment en raison d'une aide des pouvoirs
 publics, des liens de parenté, d'amitié ou de rapport de service les unissant, le
 rendement brut est adapté au prix du marché.
+
+5
+
+631.022
 4
 
 Le rendement brut des locaux temporairement inoccupés est estimé sur la
@@ -422,10 +421,6 @@ Le taux pour la capitalisation du rendement brut des garages correspond à
 celui pris en compte pour le bâtiment principal; pour les garages indépendants
 ou les garages collectifs isolés, le taux correspond à celui qui est applicable
 pour les immeubles locatifs.
-
-5
-
-631.022
 Rendement brut
 des bâtiments
 occupés par leur
@@ -448,13 +443,18 @@ appartements
 en propriété par 2
 La salle de bains, la douche, les W.-C., la cave, le galetas, la buanderie et le
 étage et
-réduit ne sont pas considérés comme des pièces habitables.
+réduit
+ne sont pas considérés comme des pièces habitables.
 maisons de
 vacances
 3
 
 Le rendement brut annuel au mètre carré des pièces habitables est déterminé
 selon les barèmes suivants:
+
+6
+
+631.022
 a) Maisons familiales, villas et maisons de vacances
 Etat d'entretien
 Aménagement
@@ -580,12 +580,8 @@ en fonction de la location demandée pour les autres appartements.
 c) garages
 indépendants
 
-6
-
 Art. 14 1Le rendement brut annuel d'un garage indépendant se détermine
 selon le barème suivant:
-
-631.022
 Etat d'entretien
 Aménagement
 
@@ -663,19 +659,28 @@ bonne isolation
 Garage soigné:
 avec eau et électricité,
 chauffage, installations
+
 1 voiture
-annexes, bonne isolation 2 voitures
 
 865.–
-1150.–
 
 960.–
-1295.–
 
 1150.–
-1535.–
 
 1440.–
+
+7
+
+631.022
+annexes, bonne isolation 2 voitures
+
+1150.–
+
+1295.–
+
+1535.–
+
 1920.–
 
 2
@@ -744,9 +749,6 @@ Le rendement brut annuel par mètre carré de surface déterminante est fixé
 selon le barème II annexé au présent règlement, sous réserve d'une réduction
 éventuelle de 10% lorsque l'état d'entretien du bâtiment laisse à désirer.
 
-7
-
-631.022
 CHAPITRE 4
 Adaptation des estimations cadastrales
 Art. 17 Les estimations cadastrales des bâtiments sont adaptées lorsque
@@ -767,6 +769,10 @@ suisse (base octobre 2000), calculé par l'Office fédéral de la statistique;
 c) le taux de capitalisation de base de 4,5% ajusté dès que le taux
 hypothécaire de référence de la Banque cantonale neuchâteloise s'est
 écarté d'un demi-point.
+
+8
+
+631.022
 3
 
 Si la Banque cantonale neuchâteloise introduit des taux d'intérêts
@@ -813,9 +819,6 @@ Art. 20 Les terrains se répartissent selon les catégories suivantes:
 21. Terrains frappés d'interdiction
 22. Terrains en zone industrielle.
 
-8
-
-631.022
 TITRE III
 Exécution
 Estimation; champ
@@ -848,7 +851,9 @@ a) 80% du coût des transformations, si le bâtiment figure dans les catégories
 à 4, 17 et 18 de l'article 4, alinéa 1;
 b) 70% du coût des transformations, si le bâtiment figure dans les catégories 5
 à 16 et 19 de l'article 4, alinéa 1.
+9
 
+631.022
 Arrondi
 
 Art. 24 Lors de la fixation de l'estimation cadastrale, les fractions inférieures à
@@ -894,13 +899,12 @@ Recueil de la législation neuchâteloise.
 3)
 4)
 
+10
+
 RLN XVI 602
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-
-9
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 631.022
 BARÈME I
@@ -1068,7 +1072,6 @@ Simple
 Moyen
 Bon
 Soigné
-10
 
 Mauvais
 
@@ -1105,6 +1108,7 @@ Fr.
 535.–
 655.–
 765.–
+11
 
 631.022
 Très soigné
@@ -1281,6 +1285,8 @@ Bon
 Soigné
 Très soigné
 
+12
+
 Mauvais
 
 Moyen
@@ -1320,8 +1326,6 @@ Fr.
 395.–
 470.–
 585.–
-
-11
 
 631.022
 9. Bâtiments destinés à l'industrie moyenne
@@ -1488,8 +1492,6 @@ Bon
 Soigné
 Très soigné
 
-12
-
 Mauvais
 
 Moyen
@@ -1529,6 +1531,8 @@ Fr.
 690.–
 810.–
 1015.–
+
+13
 
 631.022
 13. Bâtiments ruraux qui ne sont plus affectés à l'agriculture ou la
@@ -1695,6 +1699,7 @@ Aménagement
 
 Primitif
 Simple
+14
 
 Mauvais
 
@@ -1719,7 +1724,6 @@ bon
 Fr.
 205.–
 290.–
-13
 
 631.022
 Moyen
@@ -1802,7 +1806,7 @@ Fr.
 La valeur au mètre cube correspond au prix de construction actuel, réduit, cas
 échéant, selon l'état d'entretien du bâtiment.
 
-14
+15
 
 631.022
 BARÈME II
@@ -1823,13 +1827,11 @@ Fr.
 Fr.
 Cabinet médical,
 dentaire, vétérinaire,
-1)
-etc.
+etc. 1)
 Bureau pour avocat,
 notaire, fiduciaire,
 gérant d'immeubles,
-1)
-architecte, etc.
+architecte, etc. 1)
 Supermarché
 
 Simple
@@ -1918,6 +1920,8 @@ chaussures, de
 lingerie, de mercerie,
 de boutique
 
+16
+
 Aménagement
 
 Campagne
@@ -1969,8 +1973,6 @@ Soigné
 
 Fr.
 
-15
-
 631.022
 Magasin d'appareils
 ménagers ou
@@ -2010,8 +2012,7 @@ Soigné ou au rezde-chaussée
 120.–
 
 Restaurant, café,
-1)
-hôtel
+hôtel 1)
 
 90.–
 
@@ -2055,8 +2056,7 @@ INDUSTRIE
 FINE
 (horlogerie,
 électronique,
-1)
-etc.)
+etc.) 1)
 
 1. Sous-sol ou rez-dechaussée
 a) Locaux industriels,
@@ -2140,7 +2140,7 @@ salles de réception,
 bureaux laboratoires,
 etc.
 
-16
+17
 
 631.022
 
@@ -2171,6 +2171,8 @@ etc.
 b) Ateliers
 
 1)
+
+18
 
 65.– à 110.–
 
@@ -2207,5 +2209,3 @@ b) Ateliers
 
 Le rendement brut annuel des caves et des combles utilisés pour le dépôt
 des archives correspond aux 40 à 50% des normes indiquées.
-
-17
