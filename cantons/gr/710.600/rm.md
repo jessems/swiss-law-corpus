@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.600"
 title: "Reglement für die Ausrichtung von Beiträgen aus der Spezialfinanzierung Landeslotterie"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/43511/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245029/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8120"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 710.600
 
 Reglament per pajar contribuziuns or da la finanziaziun
-speziala "lottaria naziunala" * (reglament davart la lottaria
-naziunala; RLN)
-dals 17-03-1998 (versiun dals 01-12-2012)
+speziala "lottaria naziunala" * (reglament davart la
+lottaria naziunala, RLN)
+dals 17-03-1998 (versiun dals 01-01-2018)
 
 Sa basond sin la cunvegna interchantunala dals 26 da matg 1937 / 18 da schaner
 1944 / 4 da settember 1976 davart l'execuziun collectiva da lottarias sco er sin
@@ -26,10 +26,10 @@ relaschà da la regenza ils 17 da mars 1998
 Art. 1 *
 Meds finanzials
 1
-La quota dal chantun Grischun al retgav net da la lottaria naziunala furma,
-ensemen cun ils tschains sin la facultad e cun ils ulteriurs retgavs, la finanziaziun
-speziala "lottaria naziunala". Ella vegn manada sco finanziaziun speziala en il senn
-da la lescha da finanzas dal chantun Grischun.
+70 pertschient da la part annuala dal chantun al gudogn net da la lottaria naziunala
+interchantunala furma, ensemen cun ils tschains sin la facultad e cun ils ulteriurs
+retgavs, la finanziaziun speziala "lottaria naziunala". Ella vegn manada sco
+finanziaziun speziala en il senn da la lescha da finanzas dal chantun Grischun. *
 2
 La facultad vegn tschainsida per la tariffa fixada dal departament da finanzas e
 vischnancas.
@@ -42,8 +42,7 @@ duvrads exclusivamain per intents d'utilitad publica e da beneficenza. *
 Exclusa è l'utilisaziun dals meds dal fond per accumplir obligaziuns da dretg
 public. *
 3
-Almain mintgamai 2/5 da la part annuala dal retgav net stattan a disposiziun per
-promover la cultura sco er per la protecziun da la natira e da la patria.
+…*
 
 1)
 
@@ -110,9 +109,10 @@ dumonda fatga.
 Art. 8
 Princips
 1
-Dumondas da contribuziun ston vegnir inoltradas en scrit e cun ils documents
-necessaris a la regenza u al departament mintgamai cumpetent avant che cumenzar
-cun eventuals projects e cun eventualas mesiras.
+Dumondas da contribuziun ston vegnir inoltradas cun ils documents necessaris al
+departament cumpetent avant che cumenzar cun eventuals projects e cun eventualas
+mesiras. Empustaziuns, lavurs sco er mesiras dastgan vegnir fatgas pir suenter la
+garanzia da survegnir contribuziuns. *
 2
 En cas d'exposiziuns publicas pon vegnir fixads termins per l'inoltraziun da la
 dumonda.
@@ -135,34 +135,21 @@ Sch'ils documents n'èn betg suffizients per giuditgar ina dumonda, pon vegnir
 pretendidas ulteriuras indicaziuns u ulteriurs documents.
 
 3. Procedura
-Art. 10
-Protecziun da la natira e da la patria
-1
-Per pajar contribuziuns a mesiras per la protecziun da la natira e da la patria valan
-las disposiziuns spezialas en il senn dals artitgels 9 e 10 da la lescha per promover la
-protecziun da la natira e da la patria en il chantun Grischun 1) sco er dals artitgels 2ss.
-dal reglament dals 19 da favrer 1991 2) per pajar contribuziuns a las mesiras per la
-protecziun da la natira e da la patria.
+Art. 10 *
+
+…
+
 Art. 11 *
 Examinaziun da la dumonda
 1
-Il secretariat dal departament examinescha la cumplettezza dals documents da
-dumonda sco er la concordanza da la dumonda cun ils princips d'utilisaziun da la
-finanziaziun speziala "lottaria naziunala".
+Il post cumpetent examinescha la cumplettezza dals documents da dumonda sco er
+la concordanza da la dumonda cun ils princips d'utilisaziun da la finanziaziun
+speziala "lottaria naziunala". *
 2
-El po refusar la dumonda, sche quella è incumpletta u na correspunda evidentamain
-betg als princips d'utilisaziun da la finanziaziun speziala. Sin giavisch da las petentas
-e dals petents decida il departament davart la refusaziun d'ina dumonda.
-
-1)
-2)
-
-DG 496.000
-DG 496.200
-
-3
-
-710.600
+Ina dumonda po vegnir refusada, sch'ella è incumpletta u na correspunda
+evidentamain betg als princips d'utilisaziun da la finanziaziun speziala. Sin giavisch
+da las petentas e dals petents decida il departament davart la refusaziun d'ina
+dumonda. *
 Art. 12
 
 Decisiun
@@ -172,13 +159,17 @@ Contribuziuns a la lavur culturala e scientifica da fin a 50 000 francs conceda 
 departament. *
 2
 Per conceder contribuziuns che surpassan quella summa è cumpetenta la regenza. *
+
+3
+
+710.600
 Art. 13
 2. ulteriuras contribuziuns
 1
 Davart l'utilisaziun dals ulteriurs meds finanzials da la finanziaziun speziala
 "lottaria naziunala" decida la regenza sin proposta dal departament. *
 2
-En il singul cas po il departament conceder contribuziuns fin a 10 000 francs. *
+En il singul cas po il departament conceder contribuziuns fin 50 000 francs. *
 Art. 14
 Pajament da la contribuziun
 1
@@ -213,6 +204,13 @@ Conclus
 25-09-2012
 25-09-2012
 25-09-2012
+04-12-2017
+04-12-2017
+04-12-2017
+04-12-2017
+04-12-2017
+04-12-2017
+04-12-2017
 
 Entrada en vigur
 01-01-1998
@@ -228,6 +226,13 @@ Entrada en vigur
 01-12-2012
 01-12-2012
 01-12-2012
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
@@ -243,6 +248,13 @@ Art. 4 al. 1
 Art. 7 al. 1, a)
 Art. 11
 Art. 13 al. 1
+Art. 1 al. 1
+Art. 2 al. 3
+Art. 8 al. 1
+Art. 10
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 13 al. 2
 
 Modificaziun
 emprima versiun
@@ -258,9 +270,22 @@ midada
 midada
 revisiun totala
 midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
 
 5
 
@@ -271,15 +296,22 @@ Element
 relasch
 titel dal relasch
 Art. 1
+Art. 1 al. 1
 Art. 2 al. 1
 Art. 2 al. 2
+Art. 2 al. 3
 Art. 3
 Art. 4 al. 1
 Art. 7 al. 1, a)
+Art. 8 al. 1
+Art. 10
 Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
 Art. 12 al. 1
 Art. 12 al. 2
 Art. 13 al. 1
+Art. 13 al. 2
 Art. 13 al. 2
 
 6
@@ -288,31 +320,45 @@ Conclus
 17-03-1998
 25-09-2012
 25-09-2012
+04-12-2017
+25-09-2012
+25-09-2012
+04-12-2017
 25-09-2012
 25-09-2012
 25-09-2012
+04-12-2017
+04-12-2017
 25-09-2012
-25-09-2012
-25-09-2012
+04-12-2017
+04-12-2017
 28-10-2008
 28-10-2008
 25-09-2012
 28-10-2008
+04-12-2017
 
 Entrada en vigur
 01-01-1998
 01-12-2012
 01-12-2012
+01-01-2018
+01-12-2012
+01-12-2012
+01-01-2018
 01-12-2012
 01-12-2012
 01-12-2012
+01-01-2018
+01-01-2018
 01-12-2012
-01-12-2012
-01-12-2012
+01-01-2018
+01-01-2018
 01-01-2009
 01-01-2009
 01-12-2012
 01-01-2009
+01-01-2018
 
 Modificaziun
 emprima versiun
@@ -320,14 +366,27 @@ midada
 revisiun totala
 midada
 midada
+midada
+aboliziun
 revisiun totala
 midada
 midada
+midada
+aboliziun
 revisiun totala
+midada
+midada
 midada
 integraziun
 midada
 midada
+midada
 
 Publicaziun en la CUL
--
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
