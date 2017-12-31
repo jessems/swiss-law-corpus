@@ -4,8 +4,8 @@ sr: "412.101.221.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/615"
 title: "Verordnung des SBFI vom 14. August 2013 über die berufliche Grundbildung Schreinerin/Schreiner mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2013-615-20140101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2013-615-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Schreinerin/Schreiner <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 14. August 2013 (Stand am 1. Januar 2014)
+vom 14. August 2013 (Stand am 1. Januar 2018)
 
 | 30513 | Schreinerin EFZ/Schreiner EFZ Ebéniste CFC/Menuisière/Menuisier CFC Falegname AFC |
 |---|---|
@@ -22,11 +22,11 @@ vom 14. August 2013 (Stand am 1. Januar 2014)
 | 30516 | Wagner |
 | 30517 | Skibau |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 
@@ -115,24 +115,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup>
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für:
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-- a. Arbeiten, welche die normale physische Leistungsfähigkeit von Jugendlichen objektiv übersteigen;
-- b. Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen verbunden sind, namentlich Arbeiten, die mit erheblichem Lärm oder Erschütterungen verbunden sind;
-- c. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien (Substanzen), die mit einem der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 2005[^4] versehen sind: R39, R40, R42, R43, R45, R46, R48, R60 und R61;
-- d. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- e. Arbeiten, bei denen eine erhebliche Brand-, Explosions- oder Unfallgefahr besteht;
-- f. Arbeiten in gefährlichen Höhen.
-
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -185,7 +178,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -277,7 +270,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
   - 2. Ausnahmsweise als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Die zuständige kantonale Behörde entscheidet im Einzelfall auf begründeten Antrag des Lehrbetriebs. Voraussetzung ist, dass die Prüfungsbehörde Aufgaben zur Verfügung stellt. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - c. Berufskenntnisse, im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
 - d. Produktionsunterlagen im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-- e. Allgemeinbildung. Dieser Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- e. Allgemeinbildung. Dieser Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -364,7 +357,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Schreinerinnen und Schreiner EFZ setzt sich zusammen aus:
 
 - a. 3–5 Vertreterinnen oder Vertretern des Verbandes Schweizerischer Schreinermeister und Möbelfabrikanten (VSSM);
-- b. 2–4 Vertreterinnen oder Vertretern der *Fédération suisse romande des**entreprises**de menuiserie ébénisterie et charpent**e**rie (FRM)*;
+- b. 2–4 Vertreterinnen oder Vertretern der *Fédération suisse romande des entreprises de menuiserie ébénisterie et charpent**e**rie (FRM)*;
 - c. 1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
 - d. 1–2 Vertreterinnen oder Vertretern der überbetrieblichen Kurse;
 - e. 1 Vertreterin oder 1 Vertreter der Arbeitnehmerschaft;
@@ -389,10 +382,10 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 20. Dezember 2001[^7] über die Ausbildung und die Lehrabschlussprüfung Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
-- b. der Lehrplan vom 20. Dezember 2001[^8] für den beruflichen Unterricht Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
-- c. das Reglement vom 11. Juni 1981[^9] über die Ausbildung und die Lehrabschlussprüfung Wagner;
-- d. der Lehrplan vom 28. Mai 1979[^10] für den beruflichen Unterricht Schreiner;
+- a. das Reglement vom 20. Dezember 2001[^8] über die Ausbildung und die Lehrabschlussprüfung Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
+- b. der Lehrplan vom 20. Dezember 2001[^9] für den beruflichen Unterricht Schreinerin oder Schreiner (Möbel/Innenausbau) und Schreinerin oder Schreiner (Bau/Fenster);
+- c. das Reglement vom 11. Juni 1981[^10] über die Ausbildung und die Lehrabschlussprüfung Wagner;
+- d. der Lehrplan vom 28. Mai 1979[^11] für den beruflichen Unterricht Schreiner;
 - e. das Reglement des Erziehungsrats des Kantons Luzern vom 4. Februar 1994 über die Ausbildung und die Lehrabschlussprüfung Skibauerin/Skibauer;
 - f. der Lehrplan des Erziehungsrats des Kantons Luzern vom 4. Februar 1994 für den beruflichen Unterricht Skibauerin/Skibauer.
 
@@ -423,10 +416,11 @@ Es werden aufgehoben:
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 813.11
-[^5]: SR 412.101.241
+[^4]: Fassung gemäss Ziff. I 143 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 143 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: BBl 2002 4679
+[^7]: SR 412.101.241
 [^8]: BBl 2002 4679
-[^9]: BBl 1981 1114
-[^10]: BBl 1991 1115
+[^9]: BBl 2002 4679
+[^10]: BBl 1981 1114
+[^11]: BBl 1991 1115
