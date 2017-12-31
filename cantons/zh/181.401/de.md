@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2016-09-01"
-source: "https://zh.odat.ch/cc/181.401-094.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/181.401-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -108,6 +108,10 @@ Der Kirchenrat überwacht die Einreihungsordnung und die Entwicklung des Persona
 
 <sup>2</sup> Die Anstellungsinstanz kann zusätzliche Nachweise verlangen. Sie kann die Anstellung vom Ergebnis einer Eignungsabklärung oder einer vertrauensärztlichen Untersuchung abhängig machen.
 
+<sup>3</sup> Pfarrerinnen und Pfarrer, die sich auf eine Pfarrstelle in einer Kirchgemeinde, in einem Pfarramt in Institutionen, in einem Pfarramt mit gemischter Trägerschaft oder in einem Pfarramt der Gesamtkirchlichen Dienste bewerben, sowie Angestellte, die sich auf eine Stelle bewerben, die einen regelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst, reichen der Anstellungsinstanz im Rahmen des Bewerbungsverfahrens einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister ein, die nicht älter als ein Jahr sind.[^5]
+
+<sup>4</sup> Die Verpflichtung gemäss Abs. 3 entfällt bei Pfarrerinnen und Pfarrer, in deren Personaldossier bei der Anstellungsinstanz sich ein Privatauszug und ein Sonderprivatauszug finden, die nicht älter als zwei Jahre sind.[^5]
+
 ###### § 10 Stellenbeschreibung (§ 19 PVO)
 
 <sup>1</sup> Die Anstellungsinstanz erlässt die Stellenbeschreibung gemäss § 19 PVO.
@@ -120,7 +124,7 @@ Der Kirchenrat überwacht die Einreihungsordnung und die Entwicklung des Persona
 
 <sup>2</sup> Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den Dienst einer Kirchgemeinde oder der Landeskirche angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer im Einzelfall insgesamt drei Monate übersteigt, wobei nur die diese Dauer übersteigende Zeit berücksichtigt wird.
 
-<sup>3</sup> Die Dauer der einzelnen anrechenbaren Arbeitsverhältnisse wird auf den Tag genau berechnet.[^5]
+<sup>3</sup> Die Dauer der einzelnen anrechenbaren Arbeitsverhältnisse wird auf den Tag genau berechnet.[^6]
 
 <sup>4</sup> Die Anstellungsinstanz berechnet das fiktive Eintrittsdatum. Weisen Pfarrerinnen, Pfarrer und Angestellte gleichzeitig mehrere Arbeitsverhältnisse bei Kirchgemeinden oder der Landeskirche auf, so ist diejenige Anstellungsinstanz zuständig, die das erste Arbeitsverhältnis begründete.
 
@@ -158,19 +162,19 @@ Bestehen für eine Pfarrerin, einen Pfarrer, eine Angestellte oder einen Angeste
 
 <sup>2</sup> Ein Anspruch auf Weiterbeschäftigung besteht nicht.
 
-###### § 16 b. Rahmenbedingungen
+###### § 16[^7] b. Rahmenbedingungen
 
-<sup>1</sup> Die Weiterbeschäftigung erfolgt durch Begründung eines neuen Arbeitsverhältnisses. Dessen Dauer beträgt höchstens ein Jahr. Es kann jeweils um dieselbe Dauer verlängert werden, längstens aber bis Ende des Monats, in dem Pfarrerinnen, Pfarrer und Angestellte das 70. Altersjahr vollenden. § 23 Abs. 2 PVO findet keine Anwendung.
+<sup>1</sup> Die Weiterbeschäftigung erfolgt durch Begründung eines neuen Arbeitsverhältnisses. Dessen Dauer beträgt höchstens ein Jahr. Es kann jeweils um dieselbe Dauer verlängert werden. § 23 Abs. 2 PVO findet keine Anwendung.
 
-<sup>2</sup> Die während der Weiterbeschäftigung geleisteten Dienstjahre werden nicht angerechnet. § 25 PVO findet keine Anwendung.
+<sup>2</sup> Eine Weiterbeschäftigung ist bis Ende des Monats zulässig, in dem Pfarrerinnen, Pfarrer und Angestellte das 70. Altersjahr vollenden. Sie kann im Interesse der Anstellungsinstanz in begründeten Fällen über diesen Zeitpunkt hinaus erfolgen, insbesondere für Stellvertretungen gemäss Art. 121 Abs. 1 der Kirchenordnung.
 
-<sup>3</sup> Der Lohn darf den von derselben Anstellungsinstanz vor der Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung und § 26 Abs. 2 lit. b PVO ausgerichteten Lohn nicht übersteigen.[^6]
+<sup>3</sup> Die während der Weiterbeschäftigung geleisteten Dienstjahre werden nicht angerechnet. § 25 PVO findet keine Anwendung.
 
-<sup>4</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wegen Krankheit wird der Lohn während eines Monats weiter ausgerichtet. Bei Unfall gelten die Bestimmungen des Bundesgesetzes über die Unfallversicherung[^7].
+<sup>4</sup> Der Lohn darf den von derselben Anstellungsinstanz vor der Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung und § 26 Abs. 2 lit. b PVO ausgerichteten Lohn nicht übersteigen.[^8]
 
-<sup>5</sup> Das Anstellungsverhältnis kann unter Einhaltung einer Frist von einem Monat jederzeit auf das Ende eines Monats gekündigt werden.
+<sup>5</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wegen Krankheit wird der Lohn während eines Monats weiter ausgerichtet. Bei Unfall gelten die Bestimmungen des Bundesgesetzes über die Unfallversicherung[^9].
 
-<sup>6</sup> Abs. 2–5 sind auf die Weiterbeschäftigung von Pfarrerinnen und weiblichen Angestellten erst ab Ende des Monats anwendbar, in dem diese das 65. Altersjahr vollenden, sofern nicht die zuständige Einrichtung der beruflichen Vorsorge die Entlassung altershalber auf einen früheren Zeitpunkt vorsieht.
+<sup>6</sup> Das Anstellungsverhältnis kann unter Einhaltung einer Frist von einem Monat jederzeit auf das Ende eines Monats gekündigt werden.
 
 ## B. Beendigung
 
@@ -210,9 +214,7 @@ Bestehen für eine Pfarrerin, einen Pfarrer, eine Angestellte oder einen Angeste
 
 <sup>1</sup> Die Abfindung nach § 43 PVO wird in Monatslöhnen berechnet. Als Monatslohn gilt ein Zwölftel des zuletzt bezahlten Jahres-Bruttolohnes zuzüglich ständiger Zulagen mit Lohncharakter.
 
-<sup>2</sup> Die Abfindung wird innerhalb des folgenden Rahmens anhand der persönlichen Verhältnisse festgesetzt:
-
-| Dienstjahre: | 10–14 | 15–19 | 20–24 | ab 25 |
+| 2 der persönlichen Verhältnisse festgesetzt: Dienstjahre: | 10–14 | Die Abfindung wird innerhalb 15–19 | 20–24 | des folgenden Rahmens anhand ab 25 |
 |---|---|---|---|---|
 | Alter: |  |  |  |  |
 | 45–50 | 1–2 | 2–3 | 3–4 | 4–6 |
@@ -281,17 +283,17 @@ Das Fach- und Evaluationsgespräch sowie die Standortbestimmung dienen der Begle
 
 <sup>3</sup> Ein Fach- und Evaluationsgespräch findet mindestens alle zwei Jahre statt.
 
-###### § 30 c. Standortbestimmung (§ 85 Abs. 2 PVO)
+<sup>4</sup> Bei Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 der Kirchenordnung tritt an die Stelle der Dekanin oder des Dekans in der Regel die vom Kirchenrat bezeichnete Stelle. Diese kann zum Gespräch die Präsidentin oder den Präsidenten der Kirchenpflege einer Kirchgemeinde beiziehen, in der die Stellvertreterin oder der Stellvertreter seit dem letzten Fach- und Evaluationsgespräch tätig war.[^5]
+
+###### § 30[^7] c. Standortbestimmung (§ 85 Abs. 2 PVO)
 
 <sup>1</sup> Die Standortbestimmung findet in Form eines Standortgesprächs statt. Dessen Gegenstand bilden die individuelle Arbeits- und Zusammenarbeitssituation in der Kirchgemeinde, die Arbeitsausführung und die Arbeitsergebnisse sowie die Zielerreichung und Zielvereinbarung.
 
-<sup>2</sup> Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern führt die Präsidentin oder der Präsident der Kirchenpflege die Standortbestimmung durch.
+<sup>2</sup> Eine Standortbestimmung findet alle zwei Jahre statt.[^8]
 
-<sup>3</sup> Eine Standortbestimmung findet alle zwei Jahre statt.[^6]
+<sup>3</sup> Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern nimmt einmal pro Amtsdauer die Dekanin oder der Dekan an der Standortbestimmung teil. Auf Wunsch der Präsidentin oder des Präsidenten der Kirchenpflege oder der Pfarrerin oder des Pfarrers kann die Dekanin oder der Dekan auch an den weiteren Standortbestimmungen teilnehmen.
 
-<sup>4</sup> Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern nimmt einmal pro Amtsdauer neben der Präsidentin oder dem Präsidenten der Kirchenpflege und der Pfarrerin oder dem Pfarrer die Dekanin oder der Dekan an der Standortbestimmung teil. Auf Wunsch der Präsidentin oder des Präsidenten der Kirchenpflege oder der Pfarrerin oder des Pfarrers kann die Dekanin oder der Dekan auch an den weiteren Standortbestimmungen teilnehmen.[^8]
-
-<sup>5</sup> Das Ergebnis der Standortbestimmung wird schriftlich festgehalten und von den Beteiligten unterzeichnet. Es bildet Bestandteil der Personalakten der Kirchenpflege. Die Pfarrerin oder der Pfarrer erhalten eine Kopie, die Dekanin oder der Dekan, sofern sie oder er am Gespräch teilgenommen hat.
+<sup>4</sup> Das Ergebnis der Standortbestimmung wird schriftlich festgehalten und von den Beteiligten unterzeichnet. Es bildet Bestandteil der Personalakten der Kirchenpflege. Die Pfarrerin oder der Pfarrer erhalten eine Kopie, die Dekanin oder der Dekan, sofern sie oder er am Gespräch teilgenommen hat.
 
 ###### § 31 d. Gemeinsame Bestimmungen
 
@@ -316,7 +318,7 @@ Das Fach- und Evaluationsgespräch sowie die Standortbestimmung dienen der Begle
 - e. Akten über Lohn und Versicherungen,
 - f. Akten über Ferien, Urlaube und andere Dienstaussetzungen sowie über Nebenbeschäftigungen und öffentliche Ämter,
 - g. Mitarbeiterbeurteilungen sowie Ergebnisse von Fach- und Evaluationsgesprächen und Standortbestimmungen,
-- h. Akten über Aus-, Fort- und Weiterbildungen sowie die Karriereplanung,
+- h. [^7] Akten über Aus- und Weiterbildungen sowie die Karriereplanung,
 - i. ärztliche Zeugnisse und Gutachten,
 - j. Jahresabrechnungen der persönlichen Zeitbuchhaltung,
 - k. Korrespondenzen zwischen der Anstellungsinstanz sowie Pfarrerinnen, Pfarrern und Angestellten,
@@ -328,7 +330,7 @@ Das Fach- und Evaluationsgespräch sowie die Standortbestimmung dienen der Begle
 
 <sup>1</sup> Die Anstellungsinstanz führt für Pfarrerinnen, Pfarrer und Angestellte ein Personaldossier. Die Kirchenpflege und die Dekanin oder der Dekan führen für die in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrer je ein eigenes Personaldossier. Der Vorstand eines Kirchgemeindeverbands kann für Pfarrerinnen, Pfarrer und Angestellte, die in einer dem Kirchgemeindeverband angehörenden Kirchgemeinde tätig sind, ein eigenes Personaldossier führen.
 
-<sup>2</sup> Das Personaldossier umfasst sämtliche Personalakten einer Person.
+<sup>2</sup> Das Personaldossier umfasst sämtliche Personalakten einer Person. Es kann elektronisch geführt werden.[^7]
 
 <sup>3</sup> Ausserhalb des Personaldossiers dürfen keine Personalakten geführt werden. Ausgenommen sind Aktennotizen, die ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe oder Gedächtnisstütze bestimmt sind und anderen Stellen nicht bekannt gegeben werden dürfen. Sie sind zu vernichten, wenn
 
@@ -381,7 +383,7 @@ Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Be
 - g. Stellenbeschreibung,
 - h. Stellenplan,
 - i. Ausbildung und berufliche Laufbahn,
-- j. Personalentwicklung und -förderung, insbesondere Aus-, Fort- und Weiterbildung,
+- j. [^7] Personalentwicklung und -förderung, insbesondere Aus- und Weiterbildung,
 - k. Daten zum Arbeitsverhältnis und zur Stelle, insbesondere Daten über Eintritt und Beschäftigungsdauer, Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten,
 - l. Absenzen und Urlaube,
 - m. Bezüge wie Amts- und Dienstwohnungen, Dienstkleider oder Schlüssel,
@@ -446,7 +448,7 @@ Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Be
 
 <sup>3</sup> Die Beträge dieser Lohnklassen und die Stufen sind im Anhang 3 zu dieser Verordnung festgelegt.
 
-###### § 44[^8] Anfangslohn (§ 63 Abs. 1 PVO)
+###### § 44[^10] Anfangslohn (§ 63 Abs. 1 PVO)
 
 <sup>1</sup> Die Anstellungsinstanz setzt den Anfangslohn unter Berücksichtigung von § 55 Abs. 1 und 2 PVO im unteren oder mittleren Bereich einer Lohnklasse fest.
 
@@ -489,7 +491,7 @@ Individuelle Lohnerhöhungen innerhalb einer Lohnklasse setzen eine Mitarbeiterb
 
 <sup>1</sup> Die Anstellungsinstanz legt im Rahmen des Budgets den prozentualen Anteil der Lohnsumme für individuelle Lohnerhöhungen fest.
 
-<sup>2</sup> Eine individuelle Lohnerhöhung innerhalb der Lohnklasse umfasst höchstens drei Stufen.[^6]
+<sup>2</sup> Eine individuelle Lohnerhöhung innerhalb der Lohnklasse umfasst höchstens drei Stufen.[^8]
 
 ###### § 51 c. Zusatzklasse
 
@@ -499,7 +501,7 @@ Individuelle Lohnerhöhungen innerhalb einer Lohnklasse setzen eine Mitarbeiterb
 
 <sup>3</sup> Eine individuelle Lohnerhöhung innerhalb der Zusatzklasse umfasst höchstens eine Stufe.
 
-###### § 51a[^5] d. Stellenneubewertung
+###### § 51a[^6] d. Stellenneubewertung
 
 <sup>1</sup> Bei der Neubewertung einer Stelle wird der Lohn der oder des betreffenden Angestellten neu festgesetzt.
 
@@ -513,9 +515,9 @@ Individuelle Lohnerhöhungen innerhalb einer Lohnklasse setzen eine Mitarbeiterb
 
 <sup>3</sup> Der Kirchenrat regelt die Einzelheiten. Er berücksichtigt dabei insbesondere das gemäss § 25 PVO anrechenbare Dienstalter.
 
-###### § 52a[^9] Fort- und Weiterbildungspflicht
+###### § 52a Weiterbildungspflicht
 
-<sup>1</sup> Die Anstellungsinstanz kann Pfarrerinnen und Pfarrern sowie Angestellten im kirchenmusikalischen, diakonischen und katechetischen Dienst, die ihre Fort- und Weiterbildungspflicht gemäss § 163 Abs. 4 nicht erfüllt haben, eine individuelle Lohnerhöhung ganz oder teilweise verweigern.
+<sup>1</sup> Die Anstellungsinstanz kann Pfarrerinnen und Pfarrern sowie Angestellten im kirchenmusikalischen, diakonischen und katechetischen Dienst, die ihre Weiterbildungspflicht gemäss § 163 Abs. 5 nicht erfüllt haben, eine individuelle Lohnerhöhung ganz oder teilweise verweigern.[^7]
 
 <sup>2</sup> Die Nachgewährung der verweigerten individuellen Lohnerhöhung ist ausgeschlossen.
 
@@ -541,7 +543,7 @@ Pfarrerinnen, Pfarrer und Angestellte mit einem teilzeitlichen Pensum werden ent
 
 ###### § 56 Auszahlung (§ 59 Abs. 2 PVO) – a. Im Allgemeinen
 
-<sup>1</sup> Der Lohn wird monatlich in der Regel am 25. Tag des Kalendermonats ausbezahlt.[^6]
+<sup>1</sup> Der Lohn wird monatlich in der Regel am 25. Tag des Kalendermonats ausbezahlt.[^8]
 
 <sup>2</sup> Bei einer Anstellung im Stundenlohn erfolgt die Auszahlung der Arbeitsstunden, die in der von der Anstellungsinstanz bezeichneten Zeitperiode geleistet worden sind, auf den Termin gemäss Abs. 1.
 
@@ -563,7 +565,7 @@ Der 13. Monatslohn wird zusammen mit dem Lohn für den Dezember ausgerichtet. Di
 
 Kein Anspruch auf den 13. Monatslohn besteht auf:
 
-- a. Entschädigungen und weitere Vergütungen gemäss dem Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen[^10],
+- a. Entschädigungen und weitere Vergütungen gemäss dem Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen[^11],
 - b. Zulagen gemäss §§ 63–65,
 - c. Ersatz von dienstlichen Auslagen,
 - e. Vergütungen für Bereitschaftsdienst.
@@ -586,7 +588,7 @@ Kein Anspruch auf den 13. Monatslohn besteht auf:
 
 <sup>3</sup> Die Dienstzeit während des Urlaubs wird angerechnet. Der Versicherungsschutz bleibt aufrechterhalten.
 
-<sup>4</sup> Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 der Kirchenordnung sowie Angestellten im katechetischen Dienst kann ein Dienstaltersgeschenk ausnahmsweise ausbezahlt werden, wenn ein Bezug als bezahlter Urlaub aus amtlichen, dienstlichen oder triftigen persönlichen Gründen nicht möglich ist und die Auszahlung im Interesse der Anstellungsinstanz sowie der betreffenden Kirchgemeinde liegt.[^5]
+<sup>4</sup> Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 der Kirchenordnung sowie Angestellten im katechetischen Dienst kann ein Dienstaltersgeschenk ausnahmsweise ausbezahlt werden, wenn ein Bezug als bezahlter Urlaub aus amtlichen, dienstlichen oder triftigen persönlichen Gründen nicht möglich ist und die Auszahlung im Interesse der Anstellungsinstanz sowie der betreffenden Kirchgemeinde liegt.[^6]
 
 ## E. Zulagen
 
@@ -787,7 +789,7 @@ Der Ferienanspruch von Angestellten im Stundenlohn wird durch einen Zuschlag zum
 
 <sup>4</sup> Ferien des laufenden Kalenderjahres können im Umfang von höchstens drei Ferienwochen auf das folgende Kalenderjahr übertragen werden. Weiter gehende Übertragungen sowie der ausnahmsweise Vorbezug von Ferien bedürfen bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern der Bewilligung der Kirchenpflege und im Übrigen der Anstellungsinstanz.
 
-###### § 88[^8] b. Pfarrerinnen und Pfarrer in Kirchgemeinden
+###### § 88[^10] b. Pfarrerinnen und Pfarrer in Kirchgemeinden
 
 <sup>1</sup> In einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer sorgen in Absprache mit der Präsidentin oder dem Präsidenten der Kirchenpflege für eine Stellvertretung während ihrer Ferien. Sie bedienen sich nach Möglichkeit der kollegialen Absprache mit anderen Pfarrerinnen und Pfarrern. In Kirchgemeinden mit mehreren Pfarrstellen vertreten sich Pfarrerinnen und Pfarrer gegenseitig.
 
@@ -891,9 +893,9 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>3</sup> Die Dauer der Beurlaubung wird den Dienstjahren gemäss § 25 PVO zugerechnet.
 
-###### § 99 h. Fort- und Weiterbildung
+###### § 99[^7] h. Weiterbildung
 
-Für den Besuch von Fort- und Weiterbildungsveranstaltungen und die individuelle Fort- oder Weiterbildung kann im Rahmen von §§ 163–166 Urlaub gewährt werden.
+Für den Besuch von Weiterbildungsveranstaltungen und die individuelle Weiterbildung kann im Rahmen von §§ 163 und 164– 166 Urlaub gewährt werden.
 
 ###### § 100 i. Besondere Fälle
 
@@ -915,7 +917,7 @@ Unbezahlter Urlaub kann gewährt werden, wenn die amtlichen oder dienstlichen Ve
 
 ###### § 103 Begriff
 
-<sup>1</sup> Als Abordnung gilt jede Delegation im amtlichen oder dienstlichen Interesse an eine Veranstaltung, namentlich an Konferenzen, Tagungen und Kongresse sowie als Referentin oder Referent an Fort- und Weiterbildungsveranstaltungen.
+<sup>1</sup> Als Abordnung gilt jede Delegation im amtlichen oder dienstlichen Interesse an eine Veranstaltung, namentlich an Konferenzen, Tagungen und Kongresse sowie als Referentin oder Referent an Weiterbildungsveranstaltungen.[^7]
 
 <sup>2</sup> Eine Abordnung bedarf der Bewilligung durch die Anstellungsinstanz, wenn sie im Einzelfall mehr als fünf Arbeitstage beansprucht. Der Kirchenrat nimmt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern vorgängig Rücksprache mit der Kirchenpflege.
 
@@ -925,9 +927,9 @@ Unbezahlter Urlaub kann gewährt werden, wenn die amtlichen oder dienstlichen Ve
 
 <sup>1</sup> Pfarrerinnen und Angestellte haben Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Kalenderwochen, der frühestens zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin beginnt. Müssen Pfarrerinnen und Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden früher niederlegen, so werden die letzten zwei Wochen vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
 
-<sup>2</sup> Beantragen Pfarrerinnen und Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im Sinn von Art. 16 c Abs. 2 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft[^11], so verschiebt sich der Beginn des bezahlten Mutterschaftsurlaubs entsprechend. Haben Pfarrerinnen und Angestellte ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder mussten sie ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden während der letzten zwei Wochen vor der Niederkunft niederlegen, so wird diese Zeit an den Mutterschaftsurlaub angerechnet.
+<sup>2</sup> Beantragen Pfarrerinnen und Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im Sinn von Art. 16 c Abs. 2 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft[^12], so verschiebt sich der Beginn des bezahlten Mutterschaftsurlaubs entsprechend. Haben Pfarrerinnen und Angestellte ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder mussten sie ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden während der letzten zwei Wochen vor der Niederkunft niederlegen, so wird diese Zeit an den Mutterschaftsurlaub angerechnet.
 
-<sup>3</sup> Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf Gesuch der Pfarrerin oder der Angestellten herabgesetzt werden, soweit die amtlichen oder dienstlichen Verhältnisse es zulassen. Gewählte Pfarrerinnen treten von ihrem Amt zurück. Sie können auf das reduzierte Pensum neu gewählt oder vom Kirchenrat als Stellvertreterinnen angestellt werden.[^8]
+<sup>3</sup> Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf Gesuch der Pfarrerin oder der Angestellten herabgesetzt werden, soweit die amtlichen oder dienstlichen Verhältnisse es zulassen. Gewählte Pfarrerinnen treten von ihrem Amt zurück. Sie können auf das reduzierte Pensum neu gewählt oder vom Kirchenrat als Stellvertreterinnen angestellt werden.[^10]
 
 ###### § 105 Vaterschaftsurlaub
 
@@ -939,7 +941,7 @@ Pfarrer und Angestellte haben im ersten Lebensjahr des Kindes Anspruch auf einen
 
 <sup>2</sup> Bei befristeten Anstellungsverhältnissen besteht der Anspruch auf Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsinstanz nachweist, dass keine Fortsetzung des Anstellungsverhältnisses vorgesehen war.
 
-<sup>3</sup> Für weitere Dienstaussetzungen gelten die Bestimmungen über Krankheit. Ergänzend sind die Bestimmungen des Arbeitsgesetzes betreffend schwangere Frauen und stillende Mütter[^12] sinngemäss anwendbar.
+<sup>3</sup> Für weitere Dienstaussetzungen gelten die Bestimmungen über Krankheit. Ergänzend sind die Bestimmungen des Arbeitsgesetzes betreffend schwangere Frauen und stillende Mütter[^13] sinngemäss anwendbar.
 
 ###### § 107 Urlaub bei Begründung eines Pflegekindverhältnisses
 
@@ -1008,9 +1010,9 @@ Als Lohn im Sinn der Bestimmungen dieses Abschnitts gelten der vereinbarte Lohn 
 
 ###### § 115 Lohnfortzahlung (§ 58 Abs. 3 PVO) – a. Grundsatz
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit oder wegen Unfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^7] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit oder wegen Unfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^9] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
-<sup>2</sup> Während der Dauer einer Dienstaussetzung wegen Krankheit oder wegen Unfalls bleibt der versicherte Lohn unabhängig vom Grad der Arbeitsfähigkeit der erkrankten oder verunfallten Person und von einer Lohnkürzung gemäss § 117 unverändert. Vorbehalten bleiben eine Änderung des Pensums der betreffenden Stelle, individuelle Lohnerhöhungen und Anpassungen des versicherten Lohns aufgrund der massgebenden Bestimmungen des Bundesrechts.[^5]
+<sup>2</sup> Während der Dauer einer Dienstaussetzung wegen Krankheit oder wegen Unfalls bleibt der versicherte Lohn unabhängig vom Grad der Arbeitsfähigkeit der erkrankten oder verunfallten Person und von einer Lohnkürzung gemäss § 117 unverändert. Vorbehalten bleiben eine Änderung des Pensums der betreffenden Stelle, individuelle Lohnerhöhungen und Anpassungen des versicherten Lohns aufgrund der massgebenden Bestimmungen des Bundesrechts.[^6]
 
 ###### § 116 b. Wiederholte Dienstaussetzung, Teilarbeitsfähigkeit
 
@@ -1037,7 +1039,7 @@ Als Lohn im Sinn der Bestimmungen dieses Abschnitts gelten der vereinbarte Lohn 
 
 <sup>2</sup> Taggelder der Invalidenversicherung und der Militärversicherung während Dienstaussetzungen wegen Krankheit und Unfalls werden auf den Lohn angerechnet.
 
-<sup>3</sup> Bezieht die erkrankte oder verunfallte Person gemäss § 58 Abs. 2 PVO Taggelder der Krankentaggeldversicherung oder der obligatorischen Unfallversicherung, so wird der Lohn für die Dauer des Taggeldbezugs auf 80% des bisherigen Lohns festgesetzt.[^5]
+<sup>3</sup> Bezieht die erkrankte oder verunfallte Person gemäss § 58 Abs. 2 PVO Taggelder der Krankentaggeldversicherung oder der obligatorischen Unfallversicherung, so wird der Lohn für die Dauer des Taggeldbezugs auf 80% des bisherigen Lohns festgesetzt.[^6]
 
 ###### § 119 b. Renten
 
@@ -1063,7 +1065,7 @@ Als Lohn im Sinn der Bestimmungen dieses Abschnitts gelten der vereinbarte Lohn 
 
 ###### § 122 Berufskrankheit und Berufsunfall – a. Grundsatz
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufskrankheit und Berufsunfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^7] wird Pfarrerinnen, Pfarrern und Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufskrankheit und Berufsunfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^9] wird Pfarrerinnen, Pfarrern und Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat der Arbeitsunfähigkeit an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
@@ -1077,7 +1079,7 @@ Als Lohn im Sinn der Bestimmungen dieses Abschnitts gelten der vereinbarte Lohn 
 
 ###### § 124 c. Nicht obligatorisch Versicherte
 
-Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz über die Unfallversicherung[^7] versichert sind, im Rahmen ihrer amtlichen oder dienstlichen Tätigkeit einen Berufsunfall, so erbringt die Anstellungsinstanz die Leistungen gemäss dem Bundesgesetz über die Unfallversicherung, wenn die amtliche oder dienstliche Tätigkeit bei der Anstellungsinstanz nicht durch eine Unfallversicherung aufgrund einer anderen beruflichen Tätigkeit versichert ist.
+Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz über die Unfallversicherung[^9] versichert sind, im Rahmen ihrer amtlichen oder dienstlichen Tätigkeit einen Berufsunfall, so erbringt die Anstellungsinstanz die Leistungen gemäss dem Bundesgesetz über die Unfallversicherung, wenn die amtliche oder dienstliche Tätigkeit bei der Anstellungsinstanz nicht durch eine Unfallversicherung aufgrund einer anderen beruflichen Tätigkeit versichert ist.
 
 ###### § 125 Krankentaggeld- und Unfallversicherung
 
@@ -1093,7 +1095,7 @@ Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz
 
 <sup>3</sup> Pfarrerinnen, Pfarrer und Angestellte tragen die Prämien der Nichtberufsunfallversicherung und einer Versicherung gemäss Abs. 2 zur Hälfte.
 
-<sup>4</sup> Die Anstellungsinstanzen schliessen für Pfarrerinnen, Pfarrer und Angestellte, die nach dem Bundesgesetz über die Unfallversicherung gegen Nichtberufsunfälle versichert sind, eine Krankentaggeldversicherung mit einer Leistungsdauer von 730 Tagen, einem Taggeld von 80% des versicherten Lohns und einer Wartefrist von mindestens 30 und längstens 90 Tagen ab. Sie legen die Beiträge von Pfarrerinnen, Pfarrern und Angestellten an die Krankentaggeldversicherung im Rahmen § 100 Abs. 2 PVO fest.[^6]
+<sup>4</sup> Die Anstellungsinstanzen schliessen für Pfarrerinnen, Pfarrer und Angestellte, die nach dem Bundesgesetz über die Unfallversicherung gegen Nichtberufsunfälle versichert sind, eine Krankentaggeldversicherung mit einer Leistungsdauer von 730 Tagen, einem Taggeld von 80% des versicherten Lohns und einer Wartefrist von mindestens 30 und längstens 90 Tagen ab. Sie legen die Beiträge von Pfarrerinnen, Pfarrern und Angestellten an die Krankentaggeldversicherung im Rahmen § 100 Abs. 2 PVO fest.[^8]
 
 ## B. Leistungen im Todesfall
 
@@ -1160,7 +1162,7 @@ Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz
 
 <sup>4</sup> Der Kirchenrat kann in einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer verpflichten, auf Vertrauensbasis eine persönliche Zeitbuchhaltung zu führen.
 
-###### § 132[^8] b. Freisonntage
+###### § 132[^10] b. Freisonntage
 
 <sup>1</sup> In einer Kirchgemeinde mit nur einer Pfarrstelle tätige Pfarrerinnen und Pfarrer haben Anspruch auf:
 
@@ -1173,7 +1175,7 @@ Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz
 
 <sup>3</sup> Die Kirchenpflege sorgt dafür, dass in einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer unter Einbezug des Ferienanspruchs gemäss § 78 PVO und des Anspruchs auf Freisonntage gemäss Abs. 1 und 2 die Möglichkeit haben, durchschnittlich einmal im Monat einen Freisonntag zu beziehen.
 
-<sup>4</sup> Die Stellvertretung bei Bezug eines Freisonntags richtet sich nach § 89 Abs. 2 PVO, § 88 Abs. 1 und 2 dieser Verordnung sowie §§ 76–80 der Verordnung über das Pfarramt in der Landeskirche[^13].
+<sup>4</sup> Die Stellvertretung bei Bezug eines Freisonntags richtet sich nach § 89 Abs. 2 PVO, § 88 Abs. 1 und 2 dieser Verordnung sowie §§ 76–80 der Verordnung über das Pfarramt in der Landeskirche[^14].
 
 <sup>5</sup> Die Kosten der Stellvertretung an Freisonntagen trägt die Kirchgemeinde. Vorbehalten bleibt § 88 Abs. 3.
 
@@ -1181,7 +1183,7 @@ Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz
 
 Für Arbeitszeit, die über die zeitliche Beanspruchung gemäss § 131 Abs. 2 hinaus geleistet wird, besteht kein Anspruch auf Zeitausgleich oder Vergütung.
 
-###### § 134[^14] Pfarrerinnen und Pfarrer in Institutionen – a. Im Allgemeinen
+###### § 134[^15] Pfarrerinnen und Pfarrer in Institutionen – a. Im Allgemeinen
 
 <sup>1</sup> Die Arbeitszeit von Pfarrerinnen und Pfarrern in Institutionen wird durch die Erfüllung des Seelsorgeauftrags gemäss der Verordnung über die Seelsorge in Institutionen bestimmt. Sie wird nach Massgabe der nachfolgenden Bestimmungen und der Interessen der betreffenden Institution flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse der Anstellungsinstanz.
 
@@ -1227,13 +1229,13 @@ Für Arbeitszeit, die über die zeitliche Beanspruchung gemäss § 131 Abs. 2 hi
 
 ###### § 137 Katechetinnen und Katecheten
 
-<sup>1</sup> Die Arbeitszeit von Angestellten im katechetischen Dienst richtet sich nach der ordnungsgemässen Erfüllung der Unterrichtsverpflichtung im Rahmen der religionspädagogischen Module, nach den weiteren Berufspflichten sowie nach der obligatorischen und freiwilligen Fort- und Weiterbildung.
+<sup>1</sup> Die Arbeitszeit von Angestellten im katechetischen Dienst richtet sich nach der ordnungsgemässen Erfüllung der Unterrichtsverpflichtung im Rahmen der religionspädagogischen Module, nach den weiteren Berufspflichten sowie nach der obligatorischen und freiwilligen Weiterbildung[^7].
 
 <sup>2</sup> Die Unterrichtsverpflichtung für ein volles Pensum umfasst 28 Wochenlektionen. Eine Lektion dauert 45 Minuten.
 
 <sup>3</sup> Die Unterrichtsvorbereitung, die Zusammenarbeit in der Kirchgemeinde, mit den Eltern und anderen Erziehungsberechtigten sowie mit der Kirchenpflege und die Erledigung administrativer Arbeiten finden unabhängig vom Pensum in der unterrichtsfreien Zeit statt und bilden Bestandteile der Lektionen gemäss Abs. 2.
 
-<sup>4</sup> Die Fort- und Weiterbildung ausserhalb der Unterrichtszeit im Umfang von bis zu vier Wochen pro Jahr berechtigt zu keinen zusätzlichen Lohnansprüchen.
+<sup>4</sup> Die Weiterbildung[^7] ausserhalb der Unterrichtszeit im Umfang von bis zu vier Wochen pro Jahr berechtigt zu keinen zusätzlichen Lohnansprüchen.
 
 <sup>5</sup> §§ 136, 139 Abs. 2–4 und 140–151 sind nicht anwendbar.
 
@@ -1306,11 +1308,11 @@ Bei bezahltem Urlaub gemäss §§ 92–100 wird die tatsächliche Abwesenheit, h
 
 <sup>1</sup> Der Arbeitszeitsaldo ist nach Möglichkeit innerhalb des Kalenderjahres auszugleichen. Mit dem Jahreswechsel darf ein positiver oder negativer Arbeitszeitsaldo im Umfang der Sollzeit von höchstens zwei Arbeitswochen übertragen werden.
 
-<sup>2</sup> Ein den Umfang gemäss Abs. 1 übersteigender positiver Arbeitszeitsaldo verfällt am Jahresende. Die Anstellungsinstanz kann dessen Übertragung oder Auszahlung bewilligen, wenn ein Ausgleich innerhalb des Kalenderjahres aus zwingenden dienstlichen oder triftigen persönlichen Gründen nicht möglich war. Angestellten ab Lohnklasse 15 wird ein positiver Arbeitszeitsaldo nur ausbezahlt, wenn er mehr als 120 Stunden beträgt.[^8]
+<sup>2</sup> Ein den Umfang gemäss Abs. 1 übersteigender positiver Arbeitszeitsaldo verfällt am Jahresende. Die Anstellungsinstanz kann dessen Übertragung oder Auszahlung bewilligen, wenn ein Ausgleich innerhalb des Kalenderjahres aus zwingenden dienstlichen oder triftigen persönlichen Gründen nicht möglich war. Angestellten ab Lohnklasse 15 wird ein positiver Arbeitszeitsaldo nur ausbezahlt, wenn er mehr als 120 Stunden beträgt.[^10]
 
 <sup>3</sup> Ein negativer Arbeitszeitsaldo wird am Jahresende mit dem Ferienguthaben oder geleisteten Überstunden verrechnet.
 
-<sup>4</sup> Bei Auflösung des Anstellungsverhältnisses ist der Arbeitszeitsaldo auf den Zeitpunkt des Austritts auszugleichen. Die Auszahlung eines positiven Arbeitszeitsaldos richtet sich nach Abs. 2. Sie erfolgt ohne Zuschlag. Die Anstellungsinstanz kann einen negativen Arbeitszeitsaldo mit dem Lohn verrechnen.[^8]
+<sup>4</sup> Bei Auflösung des Anstellungsverhältnisses ist der Arbeitszeitsaldo auf den Zeitpunkt des Austritts auszugleichen. Die Auszahlung eines positiven Arbeitszeitsaldos richtet sich nach Abs. 2. Sie erfolgt ohne Zuschlag. Die Anstellungsinstanz kann einen negativen Arbeitszeitsaldo mit dem Lohn verrechnen.[^10]
 
 ###### § 147 Überstunden – a. Begriff
 
@@ -1352,7 +1354,7 @@ Bei bezahltem Urlaub gemäss §§ 92–100 wird die tatsächliche Abwesenheit, h
 
 <sup>3</sup> Der am Arbeitsort geleistete Bereitschaftsdienst und die im Rahmen eines Bereitschaftsdienstes erbrachte dienstliche Tätigkeit gelten als Überstunden, sofern die Voraussetzungen gemäss § 147 erfüllt sind. Im Übrigen werden sie auf den Arbeitszeitsaldo angerechnet.
 
-<sup>4</sup> Die Anstellungsinstanz kann für Bereitschaftsdienste ausserhalb des Arbeitsortes eine Entschädigung ausrichten.[^14]
+<sup>4</sup> Die Anstellungsinstanz kann für Bereitschaftsdienste ausserhalb des Arbeitsortes eine Entschädigung ausrichten.[^15]
 
 ###### § 152 Öffnungszeiten
 
@@ -1360,7 +1362,7 @@ Bei bezahltem Urlaub gemäss §§ 92–100 wird die tatsächliche Abwesenheit, h
 
 <sup>2</sup> Die Kirchenpflegen und der Kirchenrat können die Dienste der Kirchgemeinde beziehungsweise die Gesamtkirchlichen Dienste während allgemeinen Festtagspausen, insbesondere über Weihnacht und Neujahr, oder in Ferienzeiten ganz oder teilweise schliessen. Die während solchen Schliessungen ausfallende Arbeitszeit unterliegt grundsätzlich dem Zeitausgleich.
 
-# 9. Abschnitt: Fort- und Weiterbildung
+# 9. Abschnitt: Weiterbildung[^7]
 
 ## A. Allgemeine Bestimmungen
 
@@ -1370,163 +1372,217 @@ Bei bezahltem Urlaub gemäss §§ 92–100 wird die tatsächliche Abwesenheit, h
 
 <sup>2</sup> Fortbildungsveranstaltungen umfassen in der Regel höchstens fünf Tage und führen zu einer Bestätigung.
 
-###### § 154 b. Weiterbildung
+###### § 154[^7] b. Zusatzausbildung
 
-<sup>1</sup> Im Rahmen der Weiterbildung erwerben Pfarrerinnen, Pfarrer und Angestellte bezüglich ihrer amtlichen oder dienstlichen Tätigkeit neue, ergänzende oder vertiefende fachliche Kompetenzen.
+<sup>1</sup> Im Rahmen der Zusatzausbildung erwerben Pfarrerinnen, Pfarrer und Angestellte bezüglich ihrer amtlichen oder dienstlichen Tätigkeit neue, ergänzende oder vertiefende fachliche Kompetenzen.
 
-<sup>2</sup> Weiterbildungsveranstaltungen umfassen in der Regel mindestens fünf Tage und führen zu einem Diplom.
+<sup>2</sup> Zusatzausbildungen umfassen in der Regel mindestens fünf Tage und führen zu einem qualifizierten Abschluss.
 
-###### § 155 Bewilligung
+###### § 155[^7] Bewilligung
 
-<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte benötigen für Fort- und Weiterbildungen, für die Arbeitszeit beansprucht wird oder an deren Kosten sich die Anstellungsinstanz beteiligt, eine Bewilligung der Anstellungsinstanz. Der Kirchenrat gibt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern der Kirchenpflege bei Bedarf vorgängig Gelegenheit zur Stellungnahme.
+<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte benötigen für Weiterbildungen, für die Arbeitszeit beansprucht wird oder an deren Kosten sich die Anstellungsinstanz beteiligt, eine Bewilligung der Anstellungsinstanz. Der Kirchenrat gibt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern der Kirchenpflege bei Bedarf vorgängig Gelegenheit zur Stellungnahme.
 
 <sup>2</sup> Die Bewilligungspflicht gemäss Abs. 1 gilt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern auch im Fall einer Kostenbeteiligung der Kirchgemeinde.
 
-<sup>3</sup> Fort- und Weiterbildungen werden in der Regel zwischen der Anstellungsinstanz sowie den Pfarrerinnen, Pfarrern und Angestellten vorgängig abgesprochen und schriftlich festgehalten.
+<sup>3</sup> Im Rahmen der Bewilligung gemäss Abs. 1 und 2 berücksichtigt die Anstellungsinstanz insbesondere,
 
-###### § 156 Verpflichtung, Nachweis
+- a. ob eine Weiterbildung im Zusammenhang mit der amtlichen oder dienstlichen Tätigkeit der gesuchstellenden Pfarrerinnen, Pfarrer und Angestellten steht, erforderlich ist und im Interesse der Anstellungsinstanz liegt oder ob an einer Weiterbildung aus anderen Gründen ein erhebliches amtliches oder dienstliches Interesse besteht,
+- b. den Leistungsausweis und die beruflichen Entwicklungsmöglichkeiten der gesuchstellenden Pfarrerinnen, Pfarrern und Angestellten sowie deren bisherige Inanspruchnahme von Weiterbildungen,
+- c. die Qualität eines Weiterbildungsangebots unter Einbezug von dessen Zielsetzungen, des Zeitbedarfs, der Kosten und der Art des Abschlusses.
 
-<sup>1</sup> Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und Angestellte zur Fort- oder Weiterbildung verpflichten sowie deren Art und Weise bestimmen. Der Kirchenrat kann den Besuch bestimmter Fort- und Weiterbildungsveranstaltungen für Pfarrerinnen und Pfarrer sowie für Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst als verbindlich erklären.
+<sup>4</sup> Weiterbildungen werden zwischen der Anstellungsinstanz sowie den Pfarrerinnen, Pfarrern und Angestellten vorgängig abgesprochen und in der Regel schriftlich festgehalten.
 
-<sup>2</sup> Der Nachweis der besuchten Fort- und Weiterbildungen obliegt den Pfarrerinnen, Pfarrern und Angestellten.
+###### § 156[^7] Verpflichtung
 
-###### § 157[^8] Zeitpunkt
+<sup>1</sup> Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und Angestellte zu einer bestimmten Weiterbildung verpflichten.
 
-Die Anstellungsinstanz legt den Zeitpunkt einer gemäss § 155 Abs. 1 und 2 bewilligungspflichtigen Fort- oder Weiterbildung oder eines Weiterbildungsurlaubs in Absprache mit den betreffenden Pfarrerinnen, Pfarrern und Angestellten fest. Der Kirchenrat gibt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern der Kirchenpflege bei Bedarf vorgängig Gelegenheit zur Stellungnahme.
+<sup>2</sup> Der Kirchenrat kann den Besuch einer Weiterbildungsveranstaltung für Pfarrerinnen und Pfarrer sowie für Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst als verbindlich erklären.
 
-###### § 157a[^9] Stellvertretung
+<sup>3</sup> Der Nachweis der besuchten Weiterbildungen obliegt den Pfarrerinnen, Pfarrern und Angestellten.
 
-<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte bedienen sich für die Stellvertretung während Fort- und Weiterbildungen der kollegialen Absprache mit anderen Pfarrerinnen, Pfarrern und Angestellten.
+###### § 157[^10] Zeitpunkt
 
-<sup>2</sup> Die Anstellungsinstanz regelt die Stellvertretung für Weiterbildungsurlaube von Pfarrerinnen und Pfarrern gemäss § 81 PVO und von Angestellten gemäss §§ 165 und 166. Die Stellvertretung erfolgt in erster Linie in kollegialer Absprache.
+Die Anstellungsinstanz legt den Zeitpunkt einer gemäss § 155 Abs. 1 und 2 bewilligungspflichtigen Weiterbildung[^7] oder eines Weiterbildungsurlaubs in Absprache mit den betreffenden Pfarrerinnen, Pfarrern und Angestellten fest. Der Kirchenrat gibt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern der Kirchenpflege bei Bedarf vorgängig Gelegenheit zur Stellungnahme.
 
-<sup>3</sup> Ist eine Stellvertretung in kollegialer Absprache nicht möglich, so trägt die Anstellungsinstanz die Kosten der Stellvertretung bei gemäss § 155 Abs. 1 und 2 bewilligungspflichtigen Fort- und Weiterbildungen.
+###### § 157a[^7] Stellvertretung
 
-###### § 158[^8] Kostenbeteiligung – a. Grundsatz
+<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte bedienen sich für die Stellvertretung während Weiterbildungen der kollegialen Absprache mit anderen Pfarrerinnen, Pfarrern und Angestellten.
 
-<sup>1</sup> Soweit Pfarrerinnen, Pfarrer und Angestellte gemäss § 156 Abs. 1 zu einer Fort- oder Weiterbildung verpflichtet sind, trägt die Anstellungsinstanz die Kosten.
+<sup>2</sup> Ist bei Pfarrerinnen und Pfarrern eine Stellvertretung in kollegialer Absprache nicht möglich, so ersuchen diese den Kirchenrat um die Abordnung einer Stellvertretung.
 
-<sup>2</sup> Im Übrigen kann die Anstellungsinstanz die Kosten einer Fort- oder Weiterbildung ganz oder teilweise übernehmen, wenn diese
+<sup>3</sup> Die Kosten einer Stellvertretung trägt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern die Kirchgemeinde, welche die Stellvertretung in Anspruch nimmt, und im Übrigen die Anstellungsinstanz.
 
-- a. direkt oder teilweise im Zusammenhang mit aktuellen oder künftigen amtlichen oder dienstlichen Tätigkeiten von Pfarrerinnen, Pfarrern und Angestellten steht, erforderlich ist und im Interesse der Anstellungsinstanz liegt,
-- b. aus anderen Gründen in einem erheblichen amtlichen oder dienstlichen Interesse liegt.
+###### § 158[^7] Kostenbeteiligung – a. Grundsatz
 
-<sup>3</sup> Die Kostenübernahme gemäss Abs. 2 umfasst insbesondere die Gewährung von bezahltem Urlaub oder Beiträgen.
+<sup>1</sup> Sind Pfarrerinnen, Pfarrer und Angestellte gemäss § 156 Abs. 1 und 2 zu einer Weiterbildung verpflichtet sind, so trägt die Anstellungsinstanz die Kosten. Im Übrigen richtet sich die Kostenbeteiligung für gemäss § 155 Abs. 1 und 2 bewilligungspflichtige Weiterbildungen nach §§ 160 und 160 a.
 
-<sup>4</sup> Kirchgemeinden, die ganz oder teilweise die Kosten einer Fort- oder Weiterbildung von Pfarrerinnen und Pfarrer übernehmen, ohne dass die Voraussetzungen für eine Kostenübernahme gemäss Abs. 1 und 2 erfüllt sind, holen hierfür vorgängig die Zustimmung des Kirchenrates ein.
+<sup>2</sup> Pfarrerinnen, Pfarrern und Angestellten wird keine Beteiligung an den Kosten von Weiterbildungen gewährt, wenn deren Arbeitsverhältnis gemäss Art. 132 Abs. 2 der Kirchenordnung oder § 26 Abs. 2 lit. b PVO endete.
 
-###### § 158a[^9] b. Ausnahmen
+###### § 158a[^7] b. Formen23
 
-<sup>1</sup> Pfarrerinnen, Pfarrern und Angestellten, deren Arbeitsverhältnis gemäss Art. 132 Abs. 2 KO oder §§ 26 Abs. 2 lit. b PVO endete, wird keine Beteiligung an den Kosten von Fort- und Weiterbildungen gewährt.
+<sup>1</sup> Die Beteiligung an den Kosten von Weiterbildungen erfolgt durch:
 
-<sup>2</sup> In begründeten Fällen kann Pfarrerinnen, Pfarrern und Angestellten eine Beteiligung an den Kosten von Fort- und Weiterbildungen gewährt werden, die nicht in einem Pfarramt der Landeskirche tätig sind oder im Dienst einer Kirchgemeinde oder der Landeskirche stehen.
+- a. Gewährung von bezahltem Urlaub,
+- b. Übernahme der Kosten für eine Stellvertretung gemäss § 157 a Abs. 2,
+- c. Übernahme insbesondere von Kursgeldern, Tagungsbeiträgen und Prüfungsgebühren,
+- d. Vergütung von Spesen gemäss § 161,
+- e. Gewährung von Sachleistungen, insbesondere die Benützung der Infrastruktur der Anstellungsinstanz.
 
-###### § 158b[^9] c. Gesuch
+<sup>2</sup> Ein Tag bezahlter Urlaub gemäss Abs. 1 lit. a entspricht <sup>1</sup>⁄<sub>260</sub> des Jahreslohns.
 
-<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte reichen ein Gesuch um Beteiligung der Anstellungsinstanz an den Kosten von Fort- und Weiterbildungen auf dem vom Kirchenrat zur Verfügung gestellten Formular so ein, dass der Entscheid gemäss § 158 c vor Beginn der Fort- oder Weiterbildung ergehen kann.
+###### § 158b[^7] c. Gesuch
 
-<sup>2</sup> Wird das Gesuch nachträglich eingereicht, so wird keine Beteiligung an den Kosten der betreffenden Fort- oder Weiterbildung gewährt.
+<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte ersuchen die Anstellungsinstanz auf dem vom Kirchenrat zur Verfügung gestellten Formular so rechtzeitig um eine Beteiligung an den Kosten einer Weiterbildung, dass der Entscheid gemäss § 158 c vor Beginn der Weiterbildung ergehen kann.
+
+<sup>2</sup> Wird das Gesuch nachträglich eingereicht, so wird keine Beteiligung an den Kosten der betreffenden Weiterbildung gewährt.
 
 <sup>3</sup> Pfarrerinnen, Pfarrer und Angestellte legen dem Gesuch bei:
 
-- a. eine Beschreibung des Fort- oder Weiterbildungsangebots, insbesondere dessen Inhalte, Ziele und Dauer,
-- b. das Programm des Fort- oder Weiterbildungsangebots,
+- a. eine Beschreibung des Weiterbildungsangebots, insbesondere dessen Inhalte, Ziele und Dauer,
+- b. das Programm des Weiterbildungsangebots,
 - c. eine Zusammenstellung der Kosten einschliesslich Unterkunft und Verpflegung.
 
-###### § 158c[^9] d. Entscheid
+<sup>4</sup> Bei Fortbildungen kann die Anstellungsinstanz anstelle eines Gesuchs gemäss Abs. 1 die vorgängige schriftliche Information auf dem vom Kirchenrat zur Verfügung gestellten Formular als ausreichend erklären. Abs. 2 und 3 gelten sinngemäss.
 
-<sup>1</sup> Die Anstellungsinstanz entscheidet über die Beteiligung an den Kosten von Fort- und Weiterbildungen.
+###### § 158c[^7] d. Entscheid
 
-<sup>2</sup> Die Beteiligung der Anstellungsinstanz an den Kosten richtet sich nach § 160.
+<sup>1</sup> Die Anstellungsinstanz entscheidet über die Beteiligung an den Kosten einer Weiterbildung.
 
-<sup>3</sup> Gewährte Beteiligungen an den Kosten von Fort- und Weiterbildung werden von der Anstellungsinstanz zuhanden des Personaldossiers der betreffenden Pfarrerinnen, Pfarrer und Angestellten erfasst.
+<sup>2</sup> Kirchgemeinden, welche die Kosten einer Zusatzausbildung von Pfarrerinnen und Pfarrer ganz oder teilweise übernehmen, holen vor der Beschlussfassung die Zustimmung des Kirchenrates ein.
 
-###### § 158d[^9] e. Abrechnung
+<sup>3</sup> Die Anstellungsinstanz regelt die Beteiligung an den Kosten einer Zusatzausbildung durch schriftliche Anordnung. Diese hält mindestens fest:
 
-<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte, die eine Fort- oder Weiterbildung besuchen, bezahlen die ihnen dafür in Rechnung gestellten Kosten.
+- a. die Bezeichnung, den Inhalt und die Dauer der Zusatzausbildung,
+- b. den gesamten Zeitaufwand der Zusatzausbildung und den in die Arbeitszeit fallenden Anteil,
+- c. die Gesamtkosten der Zusatzausbildung gemäss § 158 a,
+- d. die Beteiligung der Anstellungsinstanz an den Kosten gemäss §§ 160 und 160 a,
+- e. den Hinweis auf die Rückzahlungspflicht gemäss § 159,
+- f. die Folgen eines erfolglosen Abschlusses der Zusatzausbildung.
 
-<sup>2</sup> Sie reichen der Anstellungsinstanz binnen dreier Monate nach Abschluss der Fort- oder Weiterbildung eine Abrechnung ein, ansonsten der Anspruch auf Beteiligung der Anstellungsinstanz an den Kosten der Fort- oder Weiterbildung verfällt. Sie legen geeignete Zahlungsnachweise bei.
+<sup>4</sup> Die Anstellungsinstanz kann die Beteiligung an den Kosten einer Fortbildung in begründeten Fällen gemäss Abs. 2 und 3 regeln.
 
-<sup>3</sup> Die gemäss § 158 c gewährte Beteiligung der Anstellungsinstanz an den Kosten wird nach Beendigung der Fort- und Weiterbildung aufgrund der Abrechnung gemäss Abs. 2 ausbezahlt.
+<sup>5</sup> Gewährte Beteiligungen an den Kosten von Weiterbildungen werden von der Anstellungsinstanz zuhanden des Personaldossiers der betreffenden Pfarrerinnen, Pfarrer und Angestellten erfasst.
 
-###### § 159[^15] f. Rückzahlung
+###### § 158d[^7] e. Abrechnung
 
-<sup>1</sup> Beteiligt sich die Anstellungsinstanz an den Kosten einer Weiterbildung, die mindestens fünf Tage dauert, so sind Pfarrerinnen, Pfarrer und Angestellte zur Rückzahlung dieser Kostenbeteiligung verpflichtet:
+<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte, die eine Weiterbildung besuchen, bezahlen die ihnen dafür in Rechnung gestellten Kosten.
 
-- a. zu 100%, wenn sie vor Abschluss der Weiterbildung ihr Arbeitsverhältnis kündigen oder um dessen Beendigung ersuchen,
-- b. zu 50%, wenn sie binnen eines Jahres nach Abschluss der Weiterbildung ihr Arbeitsverhältnis kündigen oder um dessen Beendigung ersuchen,
-- c. zu 100%, wenn ihr Arbeitsverhältnis vor Abschluss oder binnen zweier Jahre nach Abschluss der Weiterbildung durch Kündigung gemäss §§ 31 und 34 PVO oder durch Abberufung gemäss Art. 133 der Kirchenordnung beendet wird.
+<sup>2</sup> Sie reichen der Anstellungsinstanz binnen dreier Monate nach Abschluss der Weiterbildung eine Abrechnung ein, ansonsten der Anspruch auf die Beteiligung der Anstellungsinstanz an den Kosten der Weiterbildung verfällt. Sie legen geeignete Zahlungsnachweise bei.
 
-<sup>2</sup> Der bezahlte Urlaub gemäss § 99 und die Kosten von Weiterbildungen gemäss § 156 Abs. 1 sind nicht rückzahlungspflichtig.
+<sup>3</sup> Die gewährte Kostenbeteiligung wird nach Beendigung der Weiterbildung aufgrund der Abrechnung gemäss Abs. 2 ausbezahlt, soweit im Entscheid gemäss § 158 c nichts anderes bestimmt wird.
 
-###### § 160[^15] g. Ansätze
+###### § 159[^7] f. Rückzahlung
 
-<sup>1</sup> Der Kirchenrat erlässt Richtlinien über die Beteiligung der Anstellungsinstanz an den Kosten von Fort- und Weiterbildungen.
+<sup>1</sup> Beteiligt sich die Anstellungsinstanz an den Kosten einer Zusatzausbildung, so sind Pfarrerinnen, Pfarrer und Angestellte zur Rückzahlung dieser Kostenbeteiligung verpflichtet:
 
-<sup>2</sup> Die Richtlinien gemäss Abs. 1 regeln insbesondere Tagesansätze und Höchstsummen sowie weitere Voraussetzungen einer Kostenbeteiligung der Anstellungsinstanz sowie die von Pfarrerinnen, Pfarrern und Angestellten zu erbringenden Eigenleistungen. Sie berücksichtigen die Art der amtlichen oder dienstlichen Tätigkeit, den Beschäftigungsgrad der antragstellenden Person und ob eine Fort- oder Weiterbildung ganz oder teilweise im Interesse der Anstellungsinstanz liegt.
+- a. zu 100%, wenn
+  - 1. sie die Zusatzausbildung vorzeitig aus Gründen beenden, die sie selber zu vertreten haben,
+  - 2. ihr Arbeitsverhältnis auf eigenes Begehren aufgrund eines bewilligten Entlassungsgesuchs oder durch Kündigung vor Abschluss der Zusatzausbildung endet,
+  - 3. ihr Arbeitsverhältnis vor Abschluss oder binnen zweier Jahre nach Abschluss der Zusatzausbildung durch Kündigung gemäss §§ 31 und 34 PVO oder durch Abberufung gemäss Art. 133 der Kirchenordnung beendet wird.
+- b. zu 50%, wenn ihr Arbeitsverhältnis binnen eines Jahres nach Abschluss der Zusatzausbildung auf eigenes Begehren aufgrund eines bewilligten Entlassungsgesuchs oder durch Kündigung endet.
 
-<sup>3</sup> Die massgebenden Kosten einer Fort- oder Weiterbildung umfassen insbesondere den für diese gewährten bezahlten Urlaub und die Kurskosten. Ein Kurstag entspricht <sup>1</sup>⁄<sub>260</sub> des Jahreslohns.
+<sup>2</sup> Keine Rückzahlung ist geschuldet:
 
-<sup>4</sup> Die Anstellungsinstanz beteiligt sich gemäss Abs. 2 an den Kosten einer Fort- oder Weiterbildung.
+- a. für die Kosten von Zusatzausbildungen gemäss § 156 Abs. 1 und 2,
+- b. für Kosten gemäss § 158 a Abs. 1 lit. a und e,
+- c. bei vorzeitiger Beendigung einer Zusatzausbildung auf Wunsch der Anstellungsinstanz oder aufgrund von Krankheit, Unfall oder Mutterschaft, die eine Fortsetzung der Zusatzausbildung verunmöglichen und durch ein ärztliches Zeugnis belegt sind.
 
-###### § 161 h. Spesen
+<sup>3</sup> Als Zeitpunkt des Abschlusses einer Zusatzausbildung gemäss Abs. 1 und 2 lit. c gilt der tatsächliche Abschluss einer Zusatzausbildung, insbesondere die Erteilung eines Abschlusszertifikats oder, soweit kein solches vorgesehen ist, die Abschlussprüfung oder der letzte Kurstag.
 
-Bei Fortbildungen und bei Weiterbildungen gemäss § 156 Abs. 1 werden Spesen gemäss §§ 68–77 vergütet, soweit sie nicht in den Kurskosten inbegriffen sind.
+<sup>4</sup> Die Anstellungsinstanz legt den Betrag der Rückzahlung durch schriftliche Anordnung fest.
+
+###### § 160[^7] g. Ansätze
+
+<sup>1</sup> Der Kirchenrat legt Tagesansätze und Höchstbeträge einer Beteiligung der Anstellungsinstanz an den Kosten gemäss § 158 a Abs. 1 lit. a–c fest.
+
+<sup>2</sup> Die Anstellungsinstanz legt im Einzelfall fest, welche Sachleistungen gemäss § 158 a Abs. 1 lit. e sie im Rahmen einer Weiterbildung gewährt.
+
+###### § 160a[^5] h. Umfang
+
+<sup>1</sup> Die Anstellungsinstanz beteiligt sich im Rahmen der Ansätze gemäss § 160 Abs. 1 an den Kosten einer Weiterbildung:
+
+- a. zu 100%, wenn
+  - 1. Pfarrerinnen, Pfarrer und Angestellte diese benötigen, um die von ihnen zu erfüllenden Aufgaben in wesentlichen Teilen und in der geforderten Qualität erfüllen zu können,
+  - 2. die Weiterbildung unmittelbar im Zusammenhang mit den amtlichen oder dienstlichen Tätigkeiten von Pfarrerinnen, Pfarrern und Angestellten steht und deshalb oder aus anderen Gründen im Interesse der Anstellungsinstanz liegt,
+- b. zu 50%, wenn die Weiterbildung teilweise im Zusammenhang mit den amtlichen oder dienstlichen Tätigkeiten von Pfarrerinnen, Pfarrern und Angestellten steht und deshalb oder aus anderen Gründen teilweise im Interesse der Anstellungsinstanz liegt,
+- c. zu 25%, wenn
+  - 1. die Weiterbildung es Pfarrerinnen, Pfarrern und Angestellten ermöglicht, grundlegende Kenntnisse und Befähigungen zu erwerben, die auf einen möglichen neuen Aufgabenbereich vorbereiten, und zugleich wesentlich der beruflichen oder persönlichen Weiterentwicklung dient,
+  - 2. die Voraussetzungen gemäss lit. a und b nicht erfüllt sind, damit aber ein wesentlicher Beitrag zur arbeitsplatzbezogenen Gesamtsituation geleistet wird.
+
+<sup>2</sup> Bei einem teilzeitlichen Pensum richten sich nach dem Beschäftigungsgrad:
+
+- a. die Gewährung von bezahltem Urlaub gemäss § 158 a Abs. 1 lit. a,
+- b. die Übernahme der Kosten für eine Stellvertretung in der amtlichen oder dienstlichen Tätigkeit gemäss § 158 a Abs. 1 lit. b.
+
+###### § 161[^7] i. Spesen
+
+<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte tragen unter Vorbehalt von Abs. 2 die im Zusammenhang mit einer Weiterbildung anfallenden Spesen selber.
+
+<sup>2</sup> Soweit sie nicht in den Tagungs- und Kurskosten inbegriffen sind, übernimmt die Anstellungsinstanz:
+
+- a. die Spesen bei Weiterbildungen gemäss § 156 Abs. 1 und 2,
+- b. bei Fortbildungen die Reisekosten öffentlicher Verkehrsmittel innerhalb der Schweiz sowie die Verpflegungs- und Übernachtungskosten.
+
+<sup>3</sup> Die Vergütung von Spesen gemäss Abs. 2 richtet sich nach §§ 68– 74 und 77.
 
 ###### § 162 Anspruch – a. Beginn
 
-<sup>1</sup> Ein Anspruch auf Fort- oder Weiterbildung besteht ab Beginn des Arbeitsverhältnisses.
+<sup>1</sup> Ein Anspruch auf Weiterbildung[^7] besteht ab Beginn des Arbeitsverhältnisses.
 
 <sup>2</sup> Für Pfarrerinnen, Pfarrer und Angestellte, die bereits während ihrer Ausbildung bei einer Kirchgemeinde oder der Landeskirche tätig sind, entsteht der Anspruch gemäss Abs. 1 ab Beginn des ersten Kalenderjahres nach Abschluss der Ausbildung. Vorbehalten bleibt die Weiterbildung in den ersten Amtsjahren für Pfarrerinnen und Pfarrer.
 
-###### § 163 b. Umfang
+###### § 163[^7] b. Umfang
 
-<sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte sind berechtigt, sich innerhalb von jeweils zwei Kalenderjahren während insgesamt 84 Stunden oder zehn Arbeitstagen der Fort- oder Weiterbildung zu widmen. Dieser Anspruch ist nicht auf die Folgejahre übertragbar.
+<sup>1</sup> Der Anspruch auf Weiterbildung beträgt innerhalb von jeweils zwei Kalenderjahren:
 
-<sup>2</sup> Bei Pfarrerinnen, Pfarrern und Angestellten mit einem teilzeitlichen Pensum besteht der Anspruch gemäss Abs. 1 entsprechend ihrem Beschäftigungsgrad.
+- a. zehn Arbeitstage bei Pfarrerinnen und Pfarrern,
+- b. 84 Stunden bei Angestellten.
 
-<sup>3</sup> Die Fort- oder Weiterbildung gemäss Abs. 1 gilt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern als zeitliche Beanspruchung gemäss § 131 Abs. 2, bei Pfarrerinnen und Pfarrern in Institutionen als Arbeitszeit gemäss § 134 Abs. 2 und bei Angestellten als Arbeitszeit gemäss § 136 Abs. 1. Vorbehalten bleibt für Angestellte im katechetischen Dienst § 137 Abs. 4.
+<sup>2</sup> Der Anspruch gemäss Abs. 1 ist nicht auf die Folgejahre übertragbar.
 
-<sup>4</sup> Pfarrerinnen und Pfarrer sowie Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst haben sich alle vier Jahre über den Besuch von Fort- und Weiterbildungen auszuweisen, die insgesamt mindestens 32 Stunden oder fünf Kurstage umfassen. Sie können von der Anstellungsinstanz in begründeten Fällen von dieser Verpflichtung entbunden werden.
+<sup>3</sup> Bei Pfarrerinnen, Pfarrern und Angestellten mit einem teilzeitlichen Pensum besteht der Anspruch gemäss Abs. 1 entsprechend ihrem Beschäftigungsgrad.
 
-<sup>5</sup> Fort- und Weiterbildungen gemäss Abs. 4 sowie bei Pfarrerinnen und Pfarrern die Weiterbildung in den ersten Amtsjahren werden auf den Anspruch gemäss Abs. 1 angerechnet. Keine Anrechnung auf den Anspruch gemäss Abs. 1 erfolgt für Fort- und Weiterbildungen gemäss § 156 Abs. 1 sowie für die Teilnahme an Retraiten der Pfarrkapitel und der Diakonatskapitel, sofern der Kirchenrat die Teilnahme an diesen als verbindlich erklärt.
+<sup>4</sup> Die Weiterbildung gemäss Abs. 1 gilt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern als zeitliche Beanspruchung gemäss § 131 Abs. 2, bei Pfarrerinnen und Pfarrern in Institutionen als Arbeitszeit gemäss § 134 Abs. 2 und bei Angestellten als Arbeitszeit gemäss § 136 Abs. 1. Vorbehalten bleibt für Angestellte im katechetischen Dienst § 137 Abs. 4.
 
-<sup>6</sup> ...[^16]
+<sup>5</sup> Pfarrerinnen und Pfarrer sowie Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst haben sich alle vier Jahre über den Besuch von Weiterbildungen auszuweisen, die insgesamt mindestens fünf Kurstage oder 32 Stunden umfassen. Sie können von der Anstellungsinstanz in begründeten Fällen von dieser Verpflichtung entbunden werden.
 
-###### § 163a[^9] c. Inhalt
+<sup>6</sup> Weiterbildungen gemäss Abs. 5 sowie bei Pfarrerinnen und Pfarrern die Weiterbildung in den ersten Amtsjahren werden auf den Anspruch gemäss Abs. 1 angerechnet. Keine Anrechnung auf den Anspruch gemäss Abs. 1 erfolgt für Weiterbildungen gemäss § 156 Abs. 1 und 2 sowie für die Teilnahme an Retraiten der Pfarrkapitel und der Diakonatskapitel, sofern der Kirchenrat die Teilnahme an diesen als verbindlich erklärt.
 
-<sup>1</sup> Die Fort- und Weiterbildungspflicht gemäss § 163 Abs. 4 kann namentlich erfüllt werden durch Besuch von:
+###### § 163a[^7] c. Inhalt
 
-- a. kirchlichen Angeboten zur Fort- und Weiterbildung für Pfarrerinnen und Pfarrer sowie für Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst,
+<sup>1</sup> Die Weiterbildungspflicht gemäss § 163 Abs. 5 kann namentlich erfüllt werden durch Besuch von:
+
+- a. kirchlichen Angeboten zur Weiterbildung für Pfarrerinnen und Pfarrer sowie für Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst,
 - b. geeigneten Angeboten an einer Universität, universitären Hochschule, Fachhochschule oder höheren Fachschule,
 - c. Angeboten im Blick auf besondere pfarramtliche oder dienstliche Aufgaben,
 - d. Fortbildungsangeboten der Pfarrkapitel und der Diakonatskapitel,
 - e. weiteren Angeboten, die vom Kirchenrat anerkannt sind.
 
-<sup>2</sup> Die Anstellungsinstanz kann in begründeten Fällen als Erfüllung der Fort- und Weiterbildungspflicht auch wissenschaftliche Arbeit anerkennen, sofern sie über längere Zeit betrieben und durch Vorlesungen oder Veröffentlichungen ausgewiesen wird.
+<sup>2</sup> Die Anstellungsinstanz kann in begründeten Fällen als Erfüllung der Weiterbildungspflicht auch wissenschaftliche Arbeit anerkennen, sofern sie über längere Zeit betrieben und durch Vorlesungen oder Veröffentlichungen ausgewiesen wird.
 
-<sup>3</sup> Pfarrerinnen und Pfarrer widmen sich unabhängig von Fort- und Weiterbildungspflicht gemäss § 163 Abs. 4 in einem angemessenen Umfang dem persönlichen Literaturstudium.
+<sup>3</sup> Pfarrerinnen und Pfarrer widmen sich unabhängig von der Weiterbildungspflicht gemäss § 163 Abs. 5 in einem angemessenen Umfang dem persönlichen Literaturstudium.
 
-###### § 163b[^9] Begleitung und Unterstützung
+###### § 163b[^7] Begleitung und Unterstützung
 
-Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte bei der Planung und Durchführung von Fort- und Weiterbildungen sowie Weiterbildungsurlauben unterstützt und begleitet. Die Stelle begutachtet zuhanden der Anstellungsinstanz insbesondere Plan und Inhalte von Weiterbildungsurlauben.
+Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte bei der Planung und Durchführung von Weiterbildungen sowie Weiterbildungsurlauben unterstützt und begleitet. Die Stelle begutachtet zuhanden der Anstellungsinstanz insbesondere Plan und Inhalte von Weiterbildungsurlauben.
 
 ## B. Weiterbildungsurlaub
 
-###### § 164[^8] Pfarrerinnen und Pfarrer (§ 81 Abs. 2 PVO)
+###### § 164[^10] Pfarrerinnen und Pfarrer (§ 81 Abs. 2 PVO)
 
 <sup>1</sup> Weiterbildungsurlaube werden nur im Rahmen des von der Kirchensynode bewilligten Budgets gewährt. Gesuche, die nicht berücksichtigt werden können, werden für das Folgejahr vorgemerkt.
 
-<sup>2</sup> Pfarrerinnen und Pfarrern wird ein Weiterbildungsurlaub gewährt, wenn
+<sup>2</sup> Pfarrerinnen und Pfarrern wird ein Weiterbildungsurlaub gewährt, wenn[^7]
 
 - a. ein Plan vorliegt, aus dem sich die Inhalte und der zeitliche Ablauf des Weiterbildungsurlaubs ergeben,
 - b. die Inhalte des Weiterbildungsurlaubs sich auf die Handlungsfelder gemäss Art. 29 Abs. 1 der Kirchenordnung beziehen,
-- c. die Erfüllung der Fort- und Weiterbildungspflicht gemäss § 163 Abs. 4 nachgewiesen ist,
-- d. das Einverständnis der Kirchenpflege zum beantragten Zeitpunkt des Weiterbildungsurlaubs vorliegt.
+- c. die Erfüllung der Weiterbildungspflicht gemäss § 163 Abs. 5 nachgewiesen ist,
+- d. Pfarrerinnen und Pfarrer, die über ein Wahlfähigkeitszeugnis gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^16] verfügen, die Weiterbildung in den ersten Amtsjahren besucht haben,
+- e. das Einverständnis der Kirchenpflege zum beantragten Zeitpunkt des Weiterbildungsurlaubs vorliegt.
 
 <sup>3</sup> Pfarrerinnen und Pfarrer legen dem Gesuch für einen Weiterbildungsurlaub neben den Unterlagen gemäss Abs. 2 einen Vorschlag für die Regelung der Stellvertretung bei.
 
-<sup>4</sup> Der Weiterbildungsurlaub gemäss § 81 Abs. 1 PVO umfasst in der Regel zusätzlich vier Wochen zulasten des Ferienanspruchs für das laufende Jahr. Die Stellvertretung während dieser vier Wochen richtet sich nach §§ 76–80 der Verordnung über das Pfarramt in der Landeskirche[^13].
+<sup>4</sup> Der Weiterbildungsurlaub gemäss § 81 Abs. 1 PVO umfasst in der Regel zusätzlich vier Wochen zulasten des Ferienanspruchs für das laufende Jahr. Die Stellvertretung während dieser vier Wochen richtet sich nach §§ 76–80 der Verordnung über das Pfarramt in der Landeskirche[^14].
 
 ###### § 165 Kirchenmusikerinnen und Kirchenmusiker, Sozialdiakoninnen und Sozialdiakone
 
@@ -1542,7 +1598,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>3</sup> § 164 Abs. 2 lit. a–c gilt in gleicher Weise.
 
-<sup>4</sup> Der Weiterbildungsurlaub kann ausnahmsweise tageweise bezogen werden.[^8]
+<sup>4</sup> Der Weiterbildungsurlaub kann ausnahmsweise tageweise bezogen werden.[^10]
 
 ###### § 166 Angestellte der Gesamtkirchlichen Dienste
 
@@ -1553,7 +1609,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>2</sup> §§ 164 Abs. 2 lit. a und b sowie 165 Abs. 2 und 4 gelten in gleicher Weise.
 
-###### § 167[^8] Gemeinsame Bestimmungen
+###### § 167[^10] Gemeinsame Bestimmungen
 
 <sup>1</sup> Auf die Gewährung eines Weiterbildungsurlaubs gemäss §§ 80 und 81 PVO besteht kein Anspruch.
 
@@ -1566,19 +1622,21 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>4</sup> Ein Weiterbildungsurlaub beginnt unter Vorbehalt des tageweisen Bezugs gemäss § 165 Abs. 4 am ersten Tag eines Monats.
 
-<sup>5</sup> Während des Weiterbildungsurlaubs wird die Lohnzahlung weitergeführt. Pfarrerinnen, Pfarrern und Angestellten bleiben Rechte und Pflichten in Bezug auf das Pfarrhaus, die Pfarrwohnung oder die Dienstwohnung gewahrt.
+<sup>5</sup> Die Anstellungsinstanz regelt die Stellvertretung während eines Weiterbildungsurlaubs. Diese erfolgt in erster Linie in kollegialer Absprache. Ist dies nicht möglich, so trägt die Anstellungsinstanz die Kosten der Stellvertretung.[^5]
 
-<sup>6</sup> Pfarrerinnen, Pfarrer und Angestellte verfassen zuhanden der Anstellungsinstanz einen schriftlichen Bericht über Verlauf und Ergebnisse des Weiterbildungsurlaubs und über gemachte Erfahrungen. Sie reichen den Bericht der Anstellungsinstanz und der Stelle gemäss § 163 b binnen eines Monats nach Abschluss des Weiterbildungsurlaubs ein.
+<sup>6</sup> Während des Weiterbildungsurlaubs wird die Lohnzahlung weitergeführt. Pfarrerinnen, Pfarrern und Angestellten bleiben Rechte und Pflichten in Bezug auf das Pfarrhaus, die Pfarrwohnung oder die Dienstwohnung gewahrt.
 
-###### § 168[^8] Kosten und Spesen
+<sup>7</sup> Pfarrerinnen, Pfarrer und Angestellte verfassen zuhanden der Anstellungsinstanz einen schriftlichen Bericht über Verlauf und Ergebnisse des Weiterbildungsurlaubs und über gemachte Erfahrungen. Sie reichen den Bericht der Anstellungsinstanz und der Stelle gemäss § 163 b binnen eines Monats nach Abschluss des Weiterbildungsurlaubs ein.
+
+###### § 168[^7] Kosten und Spesen
 
 <sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte, denen ein Weiterbildungsurlaub gewährt wird, tragen die im Zusammenhang mit dem Weiterbildungsurlaub anfallenden Kosten und Spesen.
 
-<sup>2</sup> Die Beteiligung an den Kosten von Fort- und Weiterbildungen im Rahmen oder während des Weiterbildungsurlaubs richtet sich nach §§ 158–160.
+<sup>2</sup> Die Beteiligung an den Kosten von Weiterbildungen im Rahmen oder während des Weiterbildungsurlaubs richtet sich nach §§ 158–160 a.
 
-<sup>3</sup> Spesen im Zusammenhang mit Fort- und Weiterbildungen im Rahmen oder während des Weiterbildungsurlaubs werden gemäss § 161 vergütet.
+<sup>3</sup> Spesen im Zusammenhang mit Weiterbildungen im Rahmen oder während des Weiterbildungsurlaubs werden gemäss § 161 vergütet.
 
-###### § 169[^16]
+###### § 169[^17]
 
 # 10. Abschnitt: Weitere Rechte und Pflichten
 
@@ -1592,7 +1650,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>3</sup> Wer eine sexuelle Belästigung geltend macht oder wem eine solche vorgeworfen wird, kann bei der Anstellungsinstanz die Einleitung einer Administrativuntersuchung beantragen.
 
-###### § 171[^8] Pfarrhaus, Pfarrwohnung und Dienstwohnung (§ 67 Abs. 3 PVO)
+###### § 171[^10] Pfarrhaus, Pfarrwohnung und Dienstwohnung (§ 67 Abs. 3 PVO)
 
 <sup>1</sup> Die Anstellungsinstanz kann zum Ausgleich der steuerlichen Belastung, die sich aufgrund des Unterschieds zwischen dem Mietwert gemäss § 47 Abs. 1 und der gemäss Steuerrecht als Einkommen anrechenbaren Nutzung der Dienstwohnung ergibt, eine Zulage leisten. Die Anstellungsinstanz bestimmt die Höhe der Zulage.
 
@@ -1603,7 +1661,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>3</sup> Der Kirchenrat erlässt Bestimmungen über die Nutzung von Pfarrhäusern und Pfarrwohnungen durch in einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer.
 
-<sup>4</sup> Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen durch ihre Angestellten. Soweit sie keine Regelungen treffen, sind die Bestimmungen die Bestimmungen des Obligationenrechts[^17] über die Miete anwendbar.
+<sup>4</sup> Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen durch ihre Angestellten. Soweit sie keine Regelungen treffen, sind die Bestimmungen die Bestimmungen des Obligationenrechts[^18] über die Miete anwendbar.
 
 ###### § 172 Betriebliches Vorschlagswesen
 
@@ -1617,7 +1675,7 @@ Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und Angestellten für Vorschl
 
 ## B. Pflichten
 
-###### § 174[^8] Nebenbeschäftigungen und öffentliche Ämter – a. Nebenbeschäftigungen (§ 93 ff. PVO)
+###### § 174[^10] Nebenbeschäftigungen und öffentliche Ämter – a. Nebenbeschäftigungen (§ 93 ff. PVO)
 
 <sup>1</sup> Erfordert die Ausübung einer Nebenbeschäftigung gemäss §§ 94 Abs. 2 oder 95 Abs. 1 PVO eine Bewilligung, so richten sich der Ausgleich von beanspruchter Arbeitszeit und die Ablieferung von Nebeneinkünften nach Abs. 2–4.
 
@@ -1627,7 +1685,7 @@ Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und Angestellten für Vorschl
 
 <sup>4</sup> Einkünfte aus Nebenbeschäftigungen, die abzüglich von Spesenentschädigungen den Betrag von insgesamt 8000 Franken im Jahr übersteigen, sind der Anstellungsinstanz abzuliefern, ausser wenn die beanspruchte Arbeitszeit ausgeglichen wird.
 
-###### § 175[^8] b. Öffentliche Ämter (§ 96 PVO)
+###### § 175[^10] b. Öffentliche Ämter (§ 96 PVO)
 
 <sup>1</sup> Erfordert die Ausübung eines öffentlichen Amtes gemäss § 96 Abs. 1 oder 3 PVO eine Bewilligung, so richtet sich der Ausgleich von beanspruchter Arbeitszeit und Ablieferung der Einkünfte aus einem öffentlichen Amt nach Abs. 2–4.
 
@@ -1635,7 +1693,7 @@ Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und Angestellten für Vorschl
 
 <sup>3</sup> Einkünfte aus öffentlichen Ämtern, die abzüglich von Spesenentschädigungen den Betrag von insgesamt 8000 Franken im Jahr übersteigen, sind der Anstellungsinstanz abzuliefern, ausser wenn die beanspruchte Arbeitszeit ausgeglichen wird.
 
-###### § 175a[^9] c. Abrechnung
+###### § 175a[^19] c. Abrechnung
 
 <sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte, die für die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes gemäss §§ 94 Abs. 2, 95 Abs. 1 sowie 96 Abs. 1 und 3 PVO eine Bewilligung benötigen, reichen der Anstellungsinstanz jährlich bis Ende Februar eine Abrechnung über die im Vorjahr aus Nebenbeschäftigungen und öffentlichen Ämtern je erzielten Einkünfte und bezogenen Spesenentschädigungen ein.
 
@@ -1647,6 +1705,10 @@ Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und Angestellten für Vorschl
 
 - a. den gemäss Abs. 2 abgelieferten Betrag,
 - b. den der Landeskirche direkt überwiesenen Betrag abzüglich des Anteils der Pfarrerin oder des Pfarrers an den Einkünften gemäss Abs. 3.
+
+###### § 175b[^5] Privatauszug und Sonderprivatauszug
+
+Pfarrerinnen und Pfarrer, die in einer Kirchgemeinde, in einem Pfarramt in Institutionen, in einem Pfarramt mit gemischter Trägerschaft oder in einem Pfarramt der Gesamtkirchlichen Dienste tätig sind, sowie Angestellte, die eine Tätigkeit ausüben, die einen regelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst, reichen der Anstellungsinstanz periodisch einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister ein. Die Anstellungsinstanz bestimmt den Zeitpunkt.
 
 ###### § 176 Vertrauensärztliche Untersuchung (§ 97 PVO) – a. Gründe
 
@@ -1765,13 +1827,11 @@ Leisten Pfarrerinnen, Pfarrer oder Angestellte der Einladung, sich einer vertrau
 
 Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern sowie bei Pfarrerinnen und Pfarrern in Institutionen, welche die technische Infrastruktur der Kirchgemeinde beziehungsweise der Institution nutzen, nimmt der Kirchenrat die Befugnisse gemäss §§ 184– 187 wahr. Er wird von sich aus oder aufgrund eines Gesuchs der betreffenden Kirchenpflege beziehungsweise Institution tätig.
 
-# 12. Abschnitt: Mitsprache in den Gesamtkirchlichen Diensten[^14]
+# 12. Abschnitt: Mitsprache in den Gesamtkirchlichen Diensten[^15]
 
 ###### § 188a[^4] Grundsatz
 
-Die Angestellten der Gesamtkirchlichen Dienste sowie die Pfarrerinnen und Pfarrer in Institutionen üben die Mitsprache gemäss
-
-§ 102 PVO[^2] durch die Urabstimmung, die Versammlung der Mitarbeiterinnen und Mitarbeiter sowie die Personalvertretung aus.
+Die Angestellten der Gesamtkirchlichen Dienste sowie die Pfarrerinnen und Pfarrer in Institutionen üben die Mitsprache gemäss § 102 PVO[^2] durch die Urabstimmung, die Versammlung der Mitarbeiterinnen und Mitarbeiter sowie die Personalvertretung aus.
 
 ###### § 188b[^4] Mitwirkungsstatut
 
@@ -1819,7 +1879,7 @@ Die Angestellten der Gesamtkirchlichen Dienste sowie die Pfarrerinnen und Pfarre
 
 <sup>2</sup> Beschlüsse des Kirchenrates und der Landeskirche betreffend die für die Angestellten der Gesamtkirchlichen Dienste sowie die Pfarrerinnen und Pfarrer in Institutionen zuständige Einrichtung der beruflichen Vorsorge bedürfen der Zustimmung der Personalvertretung.
 
-# 13.[^18] Abschnitt: Vollzug des Personalrechts
+# 13.[^20] Abschnitt: Vollzug des Personalrechts
 
 ###### § 189 Einheitliche Anwendung des Personalrechts
 
@@ -1828,7 +1888,7 @@ Dem Kirchenrat obliegen in Bezug auf den Vollzug des landeskirchlichen Personalr
 - a. der Erlass der für den rechtsgleichen und einheitlichen Vollzug erforderlichen Richtlinien und Weisungen,
 - b. die Sicherstellung der Auslegung und Anwendung des Personalrechts und der Lohnordnung der Landeskirche nach rechtsgleichen und wirtschaftlichen Grundsätzen, namentlich durch die Koordination der Praxis der Anstellungsinstanzen und durch die Abgabe von Empfehlungen,
 - c. die Planung und Entwicklung organisatorischer, administrativer und technischer Hilfsmittel für die Personalführung,
-- d. die Planung und Organisation der Aus-, Fort- und Weiterbildung sowie Durchführung von Schulungsmassnahmen,
+- d. [^7] die Planung und Organisation der Aus- und Weiterbildung sowie Durchführung von Schulungsmassnahmen,
 - e. die angemessene Information der Anstellungsinstanzen sowie der Pfarrerinnen, Pfarrer und Angestellten über personelle Angelegenheiten,
 - f. die Beratung der Anstellungsinstanzen sowie der Pfarrerinnen, Pfarrer und Angestellten in personellen Angelegenheiten.
 
@@ -1836,7 +1896,7 @@ Dem Kirchenrat obliegen in Bezug auf den Vollzug des landeskirchlichen Personalr
 
 Der Kirchenrat kann die Lohnadministration für andere Anstellungsinstanzen übernehmen. Er setzt die von diesen zu leistende Entschädigung fest.
 
-# 14.[^18] Abschnitt: Besondere Bestimmungen für einzelne Personalgruppen
+# 14.[^20] Abschnitt: Besondere Bestimmungen für einzelne Personalgruppen
 
 ## A. Angestellte in den Gemeindediensten
 
@@ -1862,17 +1922,17 @@ Der Kirchenrat kann die Lohnadministration für andere Anstellungsinstanzen übe
 
 ###### § 194 Lernende
 
-<sup>1</sup> Lehrstellen gemäss der Bundesgesetzgebung über die Berufsbildung[^19] werden mit dem Stellenplan festgesetzt.
+<sup>1</sup> Lehrstellen gemäss der Bundesgesetzgebung über die Berufsbildung[^21] werden mit dem Stellenplan festgesetzt.
 
 <sup>2</sup> Die Anstellung erfolgt durch die Anstellungsinstanz. Diese setzt die Löhne für die Lernenden nach ortsüblichen Ansätzen fest.
 
-<sup>3</sup> Der Lehrvertrag untersteht vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^17] dem öffentlichen Recht.
+<sup>3</sup> Der Lehrvertrag untersteht vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^18] dem öffentlichen Recht.
 
 ###### § 195 Gastwirtschaftsbetriebe
 
 Kirchgemeinden, die über einen Gastwirtschaftsbetrieb verfügen, können die im Gastwirtschaftsbereich tätigen Angestellten hinsichtlich Beginn und Beendigung des Arbeitsverhältnisses, Lohn, Arbeitszeit und Freizeit den Bestimmungen des Landes-Gesamtarbeitsvertrages für das Gastgewerbe unterstellen.
 
-# 15.[^18] Abschnitt: Übergangs- und Schlussbestimmungen
+# 15.[^20] Abschnitt: Übergangs- und Schlussbestimmungen
 
 ###### § 196 Anpassungen – a. Bestehende Arbeitsverhältnisse
 
@@ -1886,7 +1946,7 @@ Kirchgemeinden, die über einen Gastwirtschaftsbetrieb verfügen, können die im
 
 Die Anstellungsinstanzen passen bestehende Personalakten und Personaldossiers binnen dreier Jahre ab Inkrafttreten dieser Verordnung an die Bestimmungen gemäss §§ 32 und 33 an.
 
-###### § 197a[^9] Einkünfte aus Nebenbeschäftigungen und öffentlichen Ämtern
+###### § 197a[^19] Einkünfte aus Nebenbeschäftigungen und öffentlichen Ämtern
 
 <sup>1</sup> Die Abrechnung über Einkünfte aus Nebenbeschäftigungen und öffentlichen Ämtern erfolgt für die im Vorjahr erzielten Einkünfte erstmals im Jahr 2015 gemäss § 175 a.
 
@@ -1907,12 +1967,18 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 Es werden aufgehoben:
 
-- a. §§ 11 und 13 der Verordnung über die reformierte Spitalseelsorge vom 26. Juni 2002[^20],
-- b. § 41 der Verordnung über die religionspädagogischen Angebote vom 30. Januar 2008[^21].
+- a. §§ 11 und 13 der Verordnung über die reformierte Spitalseelsorge vom 26. Juni 2002,
+- b. § 41 der Verordnung über die religionspädagogischen Angebote vom 30. Januar 2008[^22].
 
 ###### § 200 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+# Übergangsbestimmung zur Änderung vom 20. September 2017
+
+(OS 72, 604)
+
+§ 160 a ist auf die im Zeitpunkt von dessen Inkrafttreten bereits bewilligten Weiterbildungen nicht anwendbar.
 
 # Anhang 1: Einreihungsplan
 
@@ -1992,7 +2058,7 @@ Hauswart/in
 
 Hauswart/in mbA
 
-Mitarbeiter/in Diakonie[^5]
+Mitarbeiter/in Diakonie[^6]
 
 Mitarbeiter/in Katechetik
 
@@ -2016,7 +2082,7 @@ Hauswart/in mbA
 
 Katechet/in in Ausbildung
 
-Mitarbeiter/in Diakonie[^5]
+Mitarbeiter/in Diakonie[^6]
 
 Mitarbeiter/in Katechetik
 
@@ -2048,7 +2114,7 @@ Sozialarbeiter/in HF
 
 Sozialdiakon/in HF
 
-# Klasse 10[^6]
+# Klasse 10[^8]
 
 Administrative/r Leiter/in
 
@@ -2078,7 +2144,7 @@ Administrative/r Leiter/in
 
 Betriebsleiter/in
 
-Chorleiter/in[^5]
+Chorleiter/in[^6]
 
 Chorleiter/in mbA
 
@@ -2088,7 +2154,7 @@ Katechet/in
 
 Kirchgemeindeverwalter/in
 
-Organist/in[^5]
+Organist/in[^6]
 
 Organist/in mbA
 
@@ -2100,7 +2166,7 @@ Sozialarbeiter/in FH
 
 Sozialdiakon/in FH
 
-Sozialdiakon/in HF[^5]
+Sozialdiakon/in HF[^6]
 
 Stabsmitarbeiter/in
 
@@ -2224,86 +2290,87 @@ Kirchenratspräsident/in
 
 # Anhang 2: Beträge der Lohnklassen
 
-| **LK** |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 9 10 |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| **36** | **B3 10** | **70 693** | **72 908** | **75 487** | **78 445** | **81 813** | **85 635** | **89 930** | **94 736** | **100 083** | **106 007** |
-| 35 | B3 9 | 70 090 | 72 286 | 74 844 | 77 777 | 81 116 | 84 905 | 89 164 | 93 928 | 99 230 | 105 103 |
-| 34 | B3 8 | 69 488 | 71 665 | 74 200 | 77 108 | 80 419 | 84 175 | 88 397 | 93 121 | 98 377 | 104 200 |
-| 33 | B3 7 | 68 885 | 71 044 | 73 557 | 76 440 | 79 721 | 83 445 | 87 631 | 92 314 | 97 525 | 103 297 |
-| 32 | B3 6 | 68 283 | 70 422 | 72 914 | 75 771 | 79 024 | 82 715 | 86 865 | 91 506 | 96 672 | 102 393 |
-| 31 | B3 5 | 67 680 | 69 801 | 72 270 | 75 102 | 78 327 | 81 985 | 86 098 | 90 699 | 95 819 | 101 490 |
-| 30 | B3 4 | 67 078 | 69 179 | 71 627 | 74 434 | 77 630 | 81 256 | 85 332 | 89 891 | 94 966 | 100 586 |
-| 29 | B3 3 | 66 475 | 68 558 | 70 984 | 73 765 | 76 932 | 80 526 | 84 565 | 89 084 | 94 113 | 99 683 |
-| 28 | B3 2 | 65 873 | 67 937 | 70 340 | 73 097 | 76 235 | 79 796 | 83 799 | 88 277 | 93 260 | 98 779 |
-| **27** | **B3 1** | **65 270** | **67 315** | **69 697** | **72 428** | **75 538** | **79 066** | **83 032** | **87 469** | **92 407** | **97 876** |
-| 26 | B2 10 | 64 668 | 66 694 | 69 054 | 71 760 | 74 841 | 78 336 | 82 266 | 86 662 | 91 554 | 96 972 |
-| 25 | B2 9 | 64 065 | 66 073 | 68 410 | 71 091 | 74 143 | 77 606 | 81 499 | 85 854 | 90 701 | 96 069 |
-| 24 | B2 8 | 63 463 | 65 451 | 67 767 | 70 422 | 73 446 | 76 876 | 80 733 | 85 047 | 89 848 | 95 165 |
-| 23 | B2 7 | 62 860 | 64 830 | 67 123 | 69 754 | 72 749 | 76 147 | 79 966 | 84 240 | 88 995 | 94 262 |
-| 22 | B2 6 | 62 258 | 64 208 | 66 480 | 69 085 | 72 051 | 75 417 | 79 200 | 83 432 | 88 142 | 93 358 |
-| 21 | B2 5 | 61 655 | 63 587 | 65 837 | 68 417 | 71 354 | 74 687 | 78 434 | 82 625 | 87 289 | 92 455 |
-| 20 | B2 4 | 61 053 | 62 966 | 65 193 | 67 748 | 70 657 | 73 957 | 77 667 | 81 817 | 86 436 | 91 551 |
-| 19 | B2 3 | 60 450 | 62 344 | 64 550 | 67 080 | 69 960 | 73 227 | 76 901 | 81 010 | 85 583 | 90 648 |
-| 18 | B2 2 | 59 848 | 61 723 | 63 907 | 66 411 | 69 262 | 72 497 | 76 134 | 80 203 | 84 730 | 89 744 |
-| **17** | **B2 1** | **59 245** | **61 102** | **63 263** | **65 743** | **68 565** | **71 768** | **75 368** | **79 395** | **83 877** | **88 841** |
-| 16 | B1 14 | 58 643 | 60 480 | 62 620 | 65 074 | 67 868 | 71 038 | 74 601 | 78 588 | 83 024 | 87 938 |
-| 15 | B1 13 | 58 040 | 59 859 | 61 977 | 64 405 | 67 171 | 70 308 | 73 835 | 77 780 | 82 171 | 87 034 |
-| 14 | B1 12 | 57 438 | 59 237 | 61 333 | 63 737 | 66 473 | 69 578 | 73 068 | 76 973 | 81 318 | 86 131 |
-| 13 | B1 11 | 56 835 | 58 616 | 60 690 | 63 068 | 65 776 | 68 848 | 72 302 | 76 165 | 80 465 | 85 227 |
-| 12 | B1 10 | 56 233 | 57 995 | 60 047 | 62 400 | 65 079 | 68 118 | 71 536 | 75 358 | 79 612 | 84 324 |
-| 11 | B1 9 | 55 630 | 57 373 | 59 403 | 61 731 | 64 381 | 67 389 | 70 769 | 74 551 | 78 759 | 83 420 |
-| 10 | B1 8 | 55 028 | 56 752 | 58 760 | 61 063 | 63 684 | 66 659 | 70 003 | 73 743 | 77 906 | 82 517 |
-| 9 | B1 7 | 54 425 | 56 131 | 58 116 | 60 394 | 62 987 | 65 929 | 69 236 | 72 936 | 77 053 | 81 613 |
-| 8 | B1 6 | 53 823 | 55 509 | 57 473 | 59 725 | 62 290 | 65 199 | 68 470 | 72 128 | 76 200 | 80 710 |
-| 7 | B1 5 | 53 220 | 54 888 | 56 830 | 59 057 | 61 592 | 64 469 | 67 703 | 71 321 | 75 347 | 79 806 |
-| 6 | B1 4 | 52 618 | 54 266 | 56 186 | 58 388 | 60 895 | 63 739 | 66 937 | 70 514 | 74 494 | 78 903 |
-| 5 | B1 3 | 52 015 | 53 645 | 55 543 | 57 720 | 60 198 | 63 010 | 66 170 | 69 706 | 73 641 | 77 999 |
-| 4 | B1 2 | 51 413 | 53 024 | 54 900 | 57 051 | 59 501 | 62 280 | 65 404 | 68 899 | 72 788 | 77 096 |
-| 3 | B1 1 | 50 810 | 52 402 | 54 256 | 56 383 | 58 803 | 61 550 | 64 637 | 68 091 | 71 935 | 76 192 |
-| **2** | **B1 0** | **50 208** | **51 781** | **53 613** | **55 714** | **58 106** | **60 820** | **63 871** | **67 284** | **71 082** | **75 289** |
-| 1 | AS | 49 003 | 50 538 | 52 326 | 54 377 | 56 711 | 59 360 | 62 338 | 65 669 | 69 376 | 73 482 |
+| **LK** |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| **36** **B3 10** **70 693** | **72 908** | **75 487** | **78 445** | **81 813** | **85 635** | **89 930** | **94 736** | **100 083** | **106 007** |
+| 35 B3 9 70 090 | 72 286 | 74 844 | 77 777 | 81 116 | 84 905 | 89 164 | 93 928 | 99 230 | 105 103 |
+| 34 B3 8 69 488 | 71 665 | 74 200 | 77 108 | 80 419 | 84 175 | 88 397 | 93 121 | 98 377 | 104 200 |
+| 33 B3 7 68 885 | 71 044 | 73 557 | 76 440 | 79 721 | 83 445 | 87 631 | 92 314 | 97 525 | 103 297 |
+| 32 B3 6 68 283 | 70 422 | 72 914 | 75 771 | 79 024 | 82 715 | 86 865 | 91 506 | 96 672 | 102 393 |
+| 31 B3 5 67 680 | 69 801 | 72 270 | 75 102 | 78 327 | 81 985 | 86 098 | 90 699 | 95 819 | 101 490 |
+| 30 B3 4 67 078 | 69 179 | 71 627 | 74 434 | 77 630 | 81 256 | 85 332 | 89 891 | 94 966 | 100 586 |
+| 29 B3 3 66 475 | 68 558 | 70 984 | 73 765 | 76 932 | 80 526 | 84 565 | 89 084 | 94 113 | 99 683 |
+| 28 B3 2 65 873 | 67 937 | 70 340 | 73 097 | 76 235 | 79 796 | 83 799 | 88 277 | 93 260 | 98 779 |
+| **27** **B3 1** **65 270** | **67 315** | **69 697** | **72 428** | **75 538** | **79 066** | **83 032** | **87 469** | **92 407** | **97 876** |
+| 26 B2 10 64 668 | 66 694 | 69 054 | 71 760 | 74 841 | 78 336 | 82 266 | 86 662 | 91 554 | 96 972 |
+| 25 B2 9 64 065 | 66 073 | 68 410 | 71 091 | 74 143 | 77 606 | 81 499 | 85 854 | 90 701 | 96 069 |
+| 24 B2 8 63 463 | 65 451 | 67 767 | 70 422 | 73 446 | 76 876 | 80 733 | 85 047 | 89 848 | 95 165 |
+| 23 B2 7 62 860 | 64 830 | 67 123 | 69 754 | 72 749 | 76 147 | 79 966 | 84 240 | 88 995 | 94 262 |
+| 22 B2 6 62 258 | 64 208 | 66 480 | 69 085 | 72 051 | 75 417 | 79 200 | 83 432 | 88 142 | 93 358 |
+| 21 B2 5 61 655 | 63 587 | 65 837 | 68 417 | 71 354 | 74 687 | 78 434 | 82 625 | 87 289 | 92 455 |
+| 20 B2 4 61 053 | 62 966 | 65 193 | 67 748 | 70 657 | 73 957 | 77 667 | 81 817 | 86 436 | 91 551 |
+| 19 B2 3 60 450 | 62 344 | 64 550 | 67 080 | 69 960 | 73 227 | 76 901 | 81 010 | 85 583 | 90 648 |
+| 18 B2 2 59 848 | 61 723 | 63 907 | 66 411 | 69 262 | 72 497 | 76 134 | 80 203 | 84 730 | 89 744 |
+| **17** **B2 1** **59 245** | **61 102** | **63 263** | **65 743** | **68 565** | **71 768** | **75 368** | **79 395** | **83 877** | **88 841** |
+| 16 B1 14 58 643 | 60 480 | 62 620 | 65 074 | 67 868 | 71 038 | 74 601 | 78 588 | 83 024 | 87 938 |
+| 15 B1 13 58 040 | 59 859 | 61 977 | 64 405 | 67 171 | 70 308 | 73 835 | 77 780 | 82 171 | 87 034 |
+| 14 B1 12 57 438 | 59 237 | 61 333 | 63 737 | 66 473 | 69 578 | 73 068 | 76 973 | 81 318 | 86 131 |
+| 13 B1 11 56 835 | 58 616 | 60 690 | 63 068 | 65 776 | 68 848 | 72 302 | 76 165 | 80 465 | 85 227 |
+| 12 B1 10 56 233 | 57 995 | 60 047 | 62 400 | 65 079 | 68 118 | 71 536 | 75 358 | 79 612 | 84 324 |
+| 11 B1 9 55 630 | 57 373 | 59 403 | 61 731 | 64 381 | 67 389 | 70 769 | 74 551 | 78 759 | 83 420 |
+| 10 B1 8 55 028 | 56 752 | 58 760 | 61 063 | 63 684 | 66 659 | 70 003 | 73 743 | 77 906 | 82 517 |
+| 9 B1 7 54 425 | 56 131 | 58 116 | 60 394 | 62 987 | 65 929 | 69 236 | 72 936 | 77 053 | 81 613 |
+| 8 B1 6 53 823 | 55 509 | 57 473 | 59 725 | 62 290 | 65 199 | 68 470 | 72 128 | 76 200 | 80 710 |
+| 7 B1 5 53 220 | 54 888 | 56 830 | 59 057 | 61 592 | 64 469 | 67 703 | 71 321 | 75 347 | 79 806 |
+| 6 B1 4 52 618 | 54 266 | 56 186 | 58 388 | 60 895 | 63 739 | 66 937 | 70 514 | 74 494 | 78 903 |
+| 5 B1 3 52 015 | 53 645 | 55 543 | 57 720 | 60 198 | 63 010 | 66 170 | 69 706 | 73 641 | 77 999 |
+| 4 B1 2 51 413 | 53 024 | 54 900 | 57 051 | 59 501 | 62 280 | 65 404 | 68 899 | 72 788 | 77 096 |
+| 3 B1 1 50 810 | 52 402 | 54 256 | 56 383 | 58 803 | 61 550 | 64 637 | 68 091 | 71 935 | 76 192 |
+| **2** **B1 0** **50 208** | **51 781** | **53 613** | **55 714** | **58 106** | **60 820** | **63 871** | **67 284** | **71 082** | **75 289** |
+| 1 AS 49 003 | 50 538 | 52 326 | 54 377 | 56 711 | 59 360 | 62 338 | 65 669 | 69 376 | 73 482 |
 
 # Beträge der Lohnklassen
 
-| **LK** |  |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| **36** **B3 10** **112 537** | **119 714** | **127 566** | **135 031** | **144 359** | **154 473** | **164 311** | **176 125** | **188 849** | **202 518** | **217 178** |
-| 35 B3 9 111 578 | 118 694 | 126 479 | 133 881 | 143 129 | 153 157 | 162 910 | 174 624 | 187 240 | 200 792 | 215 327 |
-| 34 B3 8 110 619 | 117 673 | 125 392 | 132 730 | 141 899 | 151 840 | 161 510 | 173 123 | 185 630 | 199 066 | 213 476 |
-| 33 B3 7 109 660 | 116 653 | 124 305 | 131 579 | 140 668 | 150 523 | 160 110 | 171 622 | 184 021 | 197 340 | 211 626 |
-| 32 B3 6 108 701 | 115 633 | 123 217 | 130 428 | 139 438 | 149 207 | 158 709 | 170 121 | 182 411 | 195 614 | 209 775 |
-| 31 B3 5 107 742 | 114 612 | 122 130 | 129 277 | 138 208 | 147 890 | 157 309 | 168 620 | 180 802 | 193 888 | 207 924 |
-| 30 B3 4 106 782 | 113 592 | 121 043 | 128 126 | 136 977 | 146 574 | 155 909 | 167 119 | 179 192 | 192 162 | 206 073 |
-| 29 B3 3 105 823 | 112 572 | 119 956 | 126 976 | 135 747 | 145 257 | 154 508 | 165 618 | 177 583 | 190 436 | 204 222 |
-| 28 B3 2 104 864 | 111 551 | 118 869 | 125 825 | 134 517 | 143 941 | 153 108 | 164 117 | 175 973 | 188 710 | 202 371 |
-| **27** **B3 1** **103 905** | **110 531** | **117 781** | **124 674** | **133 286** | **142 624** | **151 707** | **162 616** | **174 364** | **186 984** | **200 520** |
-| 26 B2 10 102 946 | 109 511 | 116 694 | 123 523 | 132 056 | 141 308 | 150 307 | 161 115 | 172 754 | 185 258 | 198 669 |
-| 25 B2 9 101 987 | 108 491 | 115 607 | 122 372 | 130 826 | 139 991 | 148 907 | 159 614 | 171 145 | 183 532 | 196 818 |
-| 24 B2 8 101 028 | 107 470 | 114 520 | 121 221 | 129 595 | 138 675 | 147 506 | 158 112 | 169 535 | 181 806 | 194 967 |
-| 23 B2 7 100 069 | 106 450 | 113 432 | 120 071 | 128 365 | 137 358 | 146 106 | 156 611 | 167 926 | 180 080 | 193 116 |
-| 22 B2 6 99 109 | 105 430 | 112 345 | 118 920 | 127 135 | 136 042 | 144 706 | 155 110 | 166 316 | 178 354 | 191 265 |
-| 21 B2 5 98 150 | 104 409 | 111 258 | 117 769 | 125 904 | 134 725 | 143 305 | 153 609 | 164 707 | 176 628 | 189 414 |
-| 20 B2 4 97 191 | 103 389 | 110 171 | 116 618 | 124 674 | 133 409 | 141 905 | 152 108 | 163 097 | 174 902 | 187 563 |
-| 19 B2 3 96 232 | 102 369 | 109 084 | 115 467 | 123 444 | 132 092 | 140 504 | 150 607 | 161 488 | 173 176 | 185 712 |
-| 18 B2 2 95 273 | 101 349 | 107 996 | 114 316 | 122 213 | 130 776 | 139 104 | 149 106 | 159 878 | 171 450 | 183 861 |
-| **17** **B2 1** **94 314** | **100 328** | **106 909** | **113 166** | **120 983** | **129 459** | **137 704** | **147 605** | **158 269** | **169 724** | **182 010** |
-| 16 B1 14 93 355 | 99 308 | 105 822 | 112 015 | 119 753 | 128 142 | 136 303 | 146 104 | 156 659 | 167 998 | 180 159 |
-| 15 B1 13 92 396 | 98 288 | 104 735 | 110 864 | 118 522 | 126 826 | 134 903 | 144 603 | 155 050 | 166 272 | 178 308 |
-| 14 B1 12 91 436 | 97 267 | 103 648 | 109 713 | 117 292 | 125 509 | 133 503 | 143 102 | 153 440 | 164 546 | 176 457 |
-| 13 B1 11 90 477 | 96 247 | 102 560 | 108 562 | 116 062 | 124 193 | 132 102 | 141 601 | 151 831 | 162 820 | 174 606 |
-| 12 B1 10 89 518 | 95 227 | 101 473 | 107 411 | 114 831 | 122 876 | 130 702 | 140 100 | 150 221 | 161 094 | 172 756 |
-| 11 B1 9 88 559 | 94 207 | 100 386 | 106 261 | 113 601 | 121 560 | 129 301 | 138 599 | 148 612 | 159 368 | 170 905 |
-| 10 B1 8 87 600 | 93 186 | 99 299 | 105 110 | 112 371 | 120 243 | 127 901 | 137 098 | 147 002 | 157 642 | 169 054 |
-| 9 B1 7 86 641 | 92 166 | 98 211 | 103 959 | 111 140 | 118 927 | 126 501 | 135 596 | 145 393 | 155 916 | 167 203 |
-| 8 B1 6 85 682 | 91 146 | 97 124 | 102 808 | 109 910 | 117 610 | 125 100 | 134 095 | 143 783 | 154 190 | 165 352 |
-| 7 B1 5 84 723 | 90 125 | 96 037 | 101 657 | 108 680 | 116 294 | 123 700 | 132 594 | 142 174 | 152 464 | 163 501 |
-| 6 B1 4 83 763 | 89 105 | 94 950 | 100 506 | 107 449 | 114 977 | 122 300 | 131 093 | 140 564 | 150 738 | 161 650 |
-| 5 B1 3 82 804 | 88 085 | 93 863 | 99 356 | 106 219 | 113 661 | 120 899 | 129 592 | 138 955 | 149 012 | 159 799 |
-| 4 B1 2 81 845 | 87 065 | 92 775 | 98 205 | 104 989 | 112 344 | 119 499 | 128 091 | 137 345 | 147 286 | 157 948 |
-| 3 B1 1 80 886 | 86 044 | 91 688 | 97 054 | 103 758 | 111 028 | 118 098 | 126 590 | 135 736 | 145 560 | 156 097 |
-| **2** **B1 0** **79 927** | **85 024** | **90 601** | **95 903** | **102 528** | **109 711** | **116 698** | **125 089** | **134 126** | **143 834** | **154 246** |
-| 1 AS 78 009 | 82 983 | 88 427 | 93 601 | 100 067 | 107 078 | 113 897 | 122 087 | 130 907 | 140 382 | 150 544 |
+| **LK** |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+| **36** | **B3 10** | **112 537** | **119 714** | **127 566** | **135 031** | **144 359** | **154 473** | **164 311** | **176 125** | **188 849** | **202 518** | **217 178** |
+| 35 | B3 9 | 111 578 | 118 694 | 126 479 | 133 881 | 143 129 | 153 157 | 162 910 | 174 624 | 187 240 | 200 792 | 215 327 |
+| 34 | B3 8 | 110 619 | 117 673 | 125 392 | 132 730 | 141 899 | 151 840 | 161 510 | 173 123 | 185 630 | 199 066 | 213 476 |
+| 33 | B3 7 | 109 660 | 116 653 | 124 305 | 131 579 | 140 668 | 150 523 | 160 110 | 171 622 | 184 021 | 197 340 | 211 626 |
+| 32 | B3 6 | 108 701 | 115 633 | 123 217 | 130 428 | 139 438 | 149 207 | 158 709 | 170 121 | 182 411 | 195 614 | 209 775 |
+| 31 | B3 5 | 107 742 | 114 612 | 122 130 | 129 277 | 138 208 | 147 890 | 157 309 | 168 620 | 180 802 | 193 888 | 207 924 |
+| 30 | B3 4 | 106 782 | 113 592 | 121 043 | 128 126 | 136 977 | 146 574 | 155 909 | 167 119 | 179 192 | 192 162 | 206 073 |
+| 29 | B3 3 | 105 823 | 112 572 | 119 956 | 126 976 | 135 747 | 145 257 | 154 508 | 165 618 | 177 583 | 190 436 | 204 222 |
+| 28 | B3 2 | 104 864 | 111 551 | 118 869 | 125 825 | 134 517 | 143 941 | 153 108 | 164 117 | 175 973 | 188 710 | 202 371 |
+| **27** | **B3 1** | **103 905** | **110 531** | **117 781** | **124 674** | **133 286** | **142 624** | **151 707** | **162 616** | **174 364** | **186 984** | **200 520** |
+| 26 | B2 10 | 102 946 | 109 511 | 116 694 | 123 523 | 132 056 | 141 308 | 150 307 | 161 115 | 172 754 | 185 258 | 198 669 |
+| 25 | B2 9 | 101 987 | 108 491 | 115 607 | 122 372 | 130 826 | 139 991 | 148 907 | 159 614 | 171 145 | 183 532 | 196 818 |
+| 24 | B2 8 | 101 028 | 107 470 | 114 520 | 121 221 | 129 595 | 138 675 | 147 506 | 158 112 | 169 535 | 181 806 | 194 967 |
+| 23 | B2 7 | 100 069 | 106 450 | 113 432 | 120 071 | 128 365 | 137 358 | 146 106 | 156 611 | 167 926 | 180 080 | 193 116 |
+| 22 | B2 6 | 99 109 | 105 430 | 112 345 | 118 920 | 127 135 | 136 042 | 144 706 | 155 110 | 166 316 | 178 354 | 191 265 |
+| 21 | B2 5 | 98 150 | 104 409 | 111 258 | 117 769 | 125 904 | 134 725 | 143 305 | 153 609 | 164 707 | 176 628 | 189 414 |
+| 20 | B2 4 | 97 191 | 103 389 | 110 171 | 116 618 | 124 674 | 133 409 | 141 905 | 152 108 | 163 097 | 174 902 | 187 563 |
+| 19 | B2 3 | 96 232 | 102 369 | 109 084 | 115 467 | 123 444 | 132 092 | 140 504 | 150 607 | 161 488 | 173 176 | 185 712 |
+| 18 | B2 2 | 95 273 | 101 349 | 107 996 | 114 316 | 122 213 | 130 776 | 139 104 | 149 106 | 159 878 | 171 450 | 183 861 |
+| **17** | **B2 1** | **94 314** | **100 328** | **106 909** | **113 166** | **120 983** | **129 459** | **137 704** | **147 605** | **158 269** | **169 724** | **182 010** |
+| 16 | B1 14 | 93 355 | 99 308 | 105 822 | 112 015 | 119 753 | 128 142 | 136 303 | 146 104 | 156 659 | 167 998 | 180 159 |
+| 15 | B1 13 | 92 396 | 98 288 | 104 735 | 110 864 | 118 522 | 126 826 | 134 903 | 144 603 | 155 050 | 166 272 | 178 308 |
+| 14 | B1 12 | 91 436 | 97 267 | 103 648 | 109 713 | 117 292 | 125 509 | 133 503 | 143 102 | 153 440 | 164 546 | 176 457 |
+| 13 | B1 11 | 90 477 | 96 247 | 102 560 | 108 562 | 116 062 | 124 193 | 132 102 | 141 601 | 151 831 | 162 820 | 174 606 |
+| 12 | B1 10 | 89 518 | 95 227 | 101 473 | 107 411 | 114 831 | 122 876 | 130 702 | 140 100 | 150 221 | 161 094 | 172 756 |
+| 11 | B1 9 | 88 559 | 94 207 | 100 386 | 106 261 | 113 601 | 121 560 | 129 301 | 138 599 | 148 612 | 159 368 | 170 905 |
+| 10 | B1 8 | 87 600 | 93 186 | 99 299 | 105 110 | 112 371 | 120 243 | 127 901 | 137 098 | 147 002 | 157 642 | 169 054 |
+| 9 | B1 7 | 86 641 | 92 166 | 98 211 | 103 959 | 111 140 | 118 927 | 126 501 | 135 596 | 145 393 | 155 916 | 167 203 |
+| 8 | B1 6 | 85 682 | 91 146 | 97 124 | 102 808 | 109 910 | 117 610 | 125 100 | 134 095 | 143 783 | 154 190 | 165 352 |
+| 7 | B1 5 | 84 723 | 90 125 | 96 037 | 101 657 | 108 680 | 116 294 | 123 700 | 132 594 | 142 174 | 152 464 | 163 501 |
+| 6 | B1 4 | 83 763 | 89 105 | 94 950 | 100 506 | 107 449 | 114 977 | 122 300 | 131 093 | 140 564 | 150 738 | 161 650 |
+| 5 | B1 3 | 82 804 | 88 085 | 93 863 | 99 356 | 106 219 | 113 661 | 120 899 | 129 592 | 138 955 | 149 012 | 159 799 |
+| 4 | B1 2 | 81 845 | 87 065 | 92 775 | 98 205 | 104 989 | 112 344 | 119 499 | 128 091 | 137 345 | 147 286 | 157 948 |
+| 3 | B1 1 | 80 886 | 86 044 | 91 688 | 97 054 | 103 758 | 111 028 | 118 098 | 126 590 | 135 736 | 145 560 | 156 097 |
+| **2** | **B1 0** | **79 927** | **85 024** | **90 601** | **95 903** | **102 528** | **109 711** | **116 698** | **125 089** | **134 126** | **143 834** | **154 246** |
+| 1 | AS | 78 009 | 82 983 | 88 427 | 93 601 | 100 067 | 107 078 | 113 897 | 122 087 | 130 907 | 140 382 | 150 544 |
 
 # Anhang 3: Beträge der Lohnklassen 15–17 für Pfarrerinnen und Pfarrer in den Kirchgemeinden und in Institutionen
 
@@ -2355,20 +2422,22 @@ Kirchenratspräsident/in
 [^2]: LS 181.40.
 [^3]: LS 181.10.
 [^4]: Eingefügt durch B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^5]: Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In Kraft seit 1. Januar 2014.
-[^6]: Fassung gemäss B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In Kraft seit 1. Januar 2014.
-[^7]: SR 832.20.
-[^8]: Fassung gemäss V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
-[^9]: Eingefügt durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
-[^10]: LS 181.25.
-[^11]: SR 834.1.
-[^12]: SR 822.11; Art. 35 ff.
-[^13]: LS 181.402.
-[^14]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^15]: Nummerierung gemäss V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
-[^16]: Aufgehoben durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
-[^17]: SR 220.
-[^18]: Nummerierung gemäss B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^19]: SR 412.10 ff.
-[^20]: LS 181.52. Aufgehoben seit 1. September 2016 (OS 71, 292).
-[^21]: LS 181.17.
+[^5]: Eingefügt durch B vom 20. September 2017 (OS 72, 604; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
+[^6]: Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In Kraft seit 1. Januar 2014.
+[^7]: Fassung gemäss B vom 20. September 2017 (OS 72, 604; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
+[^8]: Fassung gemäss B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In Kraft seit 1. Januar 2014.
+[^9]: SR 832.20.
+[^10]: Fassung gemäss V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
+[^11]: LS 181.25.
+[^12]: SR 834.1.
+[^13]: SR 822.11; Art. 35 ff.
+[^14]: LS 181.402.
+[^15]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^16]: LS 181.41.
+[^17]: Aufgehoben durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
+[^18]: SR 220.
+[^19]: Eingefügt durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
+[^20]: Nummerierung gemäss B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^21]: SR 412.10 ff.
+[^22]: LS 181.17.
+[^23]: Nummerierung gemäss V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
