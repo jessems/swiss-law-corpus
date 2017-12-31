@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2326/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Be
 
 (V Sonderschulung)
 
-Vom 08.11.2006 (Stand 01.01.2017)
+Vom 08.11.2006 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die integrative Schulung beziehungsweise deren Weiterführung.
 
-<sup>2</sup> Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
+<sup>2</sup> Der Schulpsychologische Dienst führt die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
 
 <sup>3</sup> … \*
 
@@ -185,7 +185,7 @@ beschliesst:
 
 ###### § 17 \* Abklärungen
 
-<sup>1</sup> Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
+<sup>1</sup> Der Schulpsychologische Dienst führt die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
 
 <sup>2</sup> … \*
 
@@ -504,6 +504,8 @@ Dr. Grünenfelder
 | 26.10.2016 | 01.01.2017 | § 6 Abs. 3<sup>bis</sup> | geändert | 2016/7-32 |
 | 26.10.2016 | 01.01.2017 | § 37 Abs. 2 | geändert | 2016/7-32 |
 | 26.10.2016 | 01.01.2017 | § 37 Abs. 3 | eingefügt | 2016/7-32 |
+| 03.05.2017 | 01.01.2018 | § 4 Abs. 2 | geändert | 2017/8-03 |
+| 03.05.2017 | 01.01.2018 | § 17 Abs. 1 | geändert | 2017/8-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -520,6 +522,7 @@ Dr. Grünenfelder
 | § 3 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 4 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 4 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 4 Abs. 2 | 03.05.2017 | 01.01.2018 | geändert | 2017/8-03 |
 | § 4 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 4 Abs. 3 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 5 | 27.04.2011 | 01.08.2011 | Titel geändert | 2011/3-22 |
@@ -557,6 +560,7 @@ Dr. Grünenfelder
 | § 16 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 17 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 475 |
 | § 17 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 17 Abs. 1 | 03.05.2017 | 01.01.2018 | geändert | 2017/8-03 |
 | § 17 Abs. 2 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 19 Abs. 1 | 19.08.2009 | 01.08.2010 | geändert | 2010 S. 55 |
 | § 19 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
