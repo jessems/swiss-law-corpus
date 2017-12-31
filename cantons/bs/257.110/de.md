@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/12138/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Mai 2017)
+Vom 21. Dezember 2010 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen
 Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober
@@ -316,8 +316,9 @@ Bundeserlasse
 
 AuG (SR 142.20)
 
-restliche Über- Stawa
-tretungen
+restliche
+Stawa
+Übertretungen
 BBG (SR 412.10)
 
 62 und 63
@@ -589,16 +590,15 @@ JSG (SR 922.0)
 
 18
 
-JSD
-
 BG betreffend die Lotterien
+und die gewerbsmässigen
+Wetten (SR 935.51)
+
 Übertretungen JSD
-und die gewerbsmässigen Wetten (SR 935.51)
+
 PsyG (SR 935.81)
 
 45
-
-GD
 
 Sprengstoffgesetz
 (SR 941.41)
@@ -607,6 +607,11 @@ Sprengstoffgesetz
 JSD
 Übertretungen
 und Ziff. 2
+
+JSD
+
+GD
+
 38 Ziff. 1
 JSD
 Übertretungen
@@ -667,7 +672,7 @@ Gesetz betreffend das
 Aufenthaltswesen
 (SG 122.200)
 
-283)
+28 3)
 
 JSD
 
@@ -895,11 +900,13 @@ BVD
 47 Niederlassung
 und Aufenthalt
 
-JSD, Gemeinden Bettingen und Riehen
+JSD, Gemeinden
+Bettingen und Riehen
 
 48 Amtliche Ausweise
 
-JSD, Gemeinden Bettingen und Riehen
+JSD, Gemeinden
+Bettingen und Riehen
 
 51 Namensführung
 
@@ -1174,14 +1181,16 @@ Chemikalienverordnung
 GD
 
 Vollziehungsverordnung zum
-BG über Lebensmittel und Gebrauchsgegenstände
+BG über Lebensmittel und
+Gebrauchsgegenstände
 (SG 351.100)
 
 12
 
 GD
 
-Verordnung betreffend die Bekämpfung von Tierseuchen
+Verordnung betreffend die
+Bekämpfung von Tierseuchen
 (SG 361.300)
 
 19
@@ -1200,15 +1209,17 @@ Hundegesetz (SG 365.100)
 
 21
 
-BVD, JSD, GD, Gemeinden Bettingen
+BVD, JSD, GD,
+Gemeinden Bettingen
 und Riehen
 
-Tierschutzverordnung4)
+Tierschutzverordnung 4)
 (SG 365.500)
 
 Verweis auf
 Strafbestimmung (§ 87
-ÜStG) im Ingress
+ÜStG) im
+Ingress
 
 GD
 
@@ -1292,6 +1303,13 @@ Massnahmen im Zivilschutz (SG
 
 JSD
 
+Gesetz betreffend die Erhebung
+einer Gasttaxe (SG 650.400)
+
+15
+
+WSU
+
 Gesetz über die Nutzung des
 öffentlichen Raums (NöRG,
 SG 724.100)
@@ -1303,10 +1321,8 @@ BVD
 Bau- und Planungsverordnung
 (SG 730.110)
 
-66 Abs. 1 lit. b
+66 Abs. 1 lit. b BVD
 und c
-
-BVD
 
 Baumschutzgesetz
 (SG 789.700)
@@ -1391,7 +1407,8 @@ Viehhandelskonkordat
 GD
 
 Interkantonale Vereinbarung
-über die Anerkennung von Ausbildungsabschlüssen
+über die Anerkennung von
+Ausbildungsabschlüssen
 (SG 419.900)
 
 11
@@ -1408,14 +1425,11 @@ schifffahrtsund hafenpolizeilichen Vorschriften
 WSU
 
 Interkantonalen Vereinbarung
-10 Abs. 2 lit. d
+10 Abs. 2 lit. d WSU
 zwischen den Kantonen BaselStadt, Basel-Landschaft und
 Aargau in Rheinschifffahrts- und
 Hafenangelegenheiten (SG
 955.700)
-
-WSU
-
 Kommunale Erlasse
 Ordnung betreffend Gartenarbei- Übertretungen
 ten mit motorisch
