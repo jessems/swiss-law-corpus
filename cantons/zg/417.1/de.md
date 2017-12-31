@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.1"
 title: "Sportgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/417.1/versions/708/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/417.1/versions/1726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20950"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Sportgesetz
 
-Vom 29. August 2002 (Stand 1. August 2006)
+Vom 29. August 2002 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -82,7 +82,7 @@ beschliesst:
 
 ###### § 11 Sportkommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Sportkommission als beratendes Organ.
+<sup>1</sup> Der Regierungsrat wählt eine Sportkommission als beratendes Organ.[^4] \*
 
 <sup>2</sup> Ihr Aufgabenbereich umfasst insbesondere:
 
@@ -107,7 +107,7 @@ beschliesst:
 
 ###### § 13 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Schulgesetz vom 27. September 1990[^4] wird wie folgt geändert:[^5]
+<sup>1</sup> Das Schulgesetz vom 27. September 1990[^5] wird wie folgt geändert:[^6]
 
 ###### § 14 Inkrafttreten
 
@@ -122,6 +122,7 @@ GS 27, 547
 | 29.08.2002 | 01.01.2003 | Erlass | Erstfassung | GS 27, 547 |
 | 02.06.2005 | 01.08.2006 | § 4 Abs. 2 | geändert | GS 28, 415 |
 | 02.06.2005 | 01.08.2006 | § 4 Abs. 3 | aufgehoben | GS 28, 415 |
+| 28.11.2017 | 01.01.2018 | § 11 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -130,9 +131,11 @@ GS 27, 547
 | Erlass | 29.08.2002 | 01.01.2003 | Erstfassung | GS 27, 547 |
 | § 4 Abs. 2 | 02.06.2005 | 01.08.2006 | geändert | GS 28, 415 |
 | § 4 Abs. 3 | 02.06.2005 | 01.08.2006 | aufgehoben | GS 28, 415 |
+| § 11 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
 [^1]: BGS 111.1
 [^2]: SR 415.0
 [^3]: SR 415.01
-[^4]: GS 23, 693 (BGS 412.11)
-[^5]: Die Änderung wurde im entsprechenden Erlass publiziert.
+[^4]: Delegation an die Direktion für Bildung und Kultur für die Wahl der Sportkommission (§ 12 Abs. 1 Ziff. 2 Bst. a der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^5]: GS 23, 693 (BGS 412.11)
+[^6]: Die Änderung wurde im entsprechenden Erlass publiziert.
