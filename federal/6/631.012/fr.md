@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er novembre 2017)
+du 4 avril 2007 (Etat le 1er janvier 2018)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -801,11 +801,11 @@ brut
 —.10
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). Mise à
-jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
-(RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
-(RO 2016 4035), du 24 mai 2017 (RO 2017 3233), du 21 juin 2017 (RO 2017 3573), du
-DFF du 11 août 2017 (RO 2017 4889) et de la DGD du 23 oct. 2017, en vigueur depuis le
-1er nov. 2017 (RO 2017 5585).
+jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016 (RO
+2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016 (RO 2016
+4035), du 21 juin 2017 (RO 2017 3573), du DFF du 11 août 2017 (RO 2017 4889), de la
+DGD du 23 oct. 2017 (RO 2017 5585), du DFF du 1er nov. 2017 (RO 2017 6665), de la
+DGD du 21 déc. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7659).
 
 11
 
@@ -835,13 +835,16 @@ mykiss) d’un poids unitaire
 de poissons de
 n’excédant pas 100 g et d’une lonconsommation
 gueur n’excédant pas 20 cm
-Lait concentré, conditionné en embal- pour la préparation de
-lages jusqu’à 2 litres spécialement
-spécialités de café comme
-conçus pour une utilisation dans des le cappuccino, le latte
-machines à café automatiques
+pour la préparation de
+Lait concentré, additionné de sucre
+ou d’autres édulcorants, conditionné spécialités de café comme
+en emballages jusqu’à 2 litres,
+le cappuccino, le latte
+spécialement conçus pour une
 macchiato ou le café au
+utilisation dans des machines à café
 lait
+automatiques
 Lactosérum en poudre, déminéralisé pour la fabrication de
 denrées alimentaires
 Lactosérum en poudre, déminéralisé comme aliment de complément pour les jeunes
@@ -894,7 +897,7 @@ numéro du tarif
 
 91 00
 
-91 10
+99 10
 
 10 00
 10 00
@@ -2730,7 +2733,6 @@ gluconique
 1701.
 
 1702.
-
 1702.
 
 90 62
@@ -2760,24 +2762,25 @@ gluconique
 
 Emploi
 
-Sucre brut, à l’état solide, non
-pour le raffinage
-travaillé, sans addition d’aromatisants
-ou de colorants
-
 Taux du droit
 Fr. par 100 kg
 brut
 
 exempt
 
+Sucre brut, à l’état solide, non
+pour le raffinage
+travaillé, sans addition d’aromatisants
+ou de colorants
+
 exempt
 
-Glucose, à l’état solide, chimiquement pur ou non
+Glucose, à l’état solide,
+chimiquement pur ou non
 
 pour usages techniques
 
-1.––
+––.60
 
 Sirop de glucose
 
@@ -2963,12 +2966,13 @@ pour la mise en œuvre
 
 2204.
 
-2207.
-
 2302.
 2309.
 
 2513.
+
+2915.
+3823.
 
 81 10
 89 89
@@ -2987,14 +2991,15 @@ pour la mise en œuvre
 22 42
 29 43
 29 44
-10 00
-
 30 10
 90 81
 90 82
 90 89
 
 20 90
+
+21 00
+11 90
 
 Sauces
 
@@ -3032,10 +3037,6 @@ de l’alcool
 
 4.—
 
-pour la dénaturation par
-alcosuisse, centre de
-profits de la Régie fédérale des alcools
-Sons de froment
 pour usages diététiques
 pour l’alimentation
 humaine
@@ -3056,14 +3057,21 @@ Sable de grenat naturel
 pour utilisation industrielle comme abrasif lors
 de la découpe au jet d’eau
 ou lors du sablage
+Acide acétique
+pour la fabrication de
+cétènes ou de dicétènes
 
-—.70
+70.—
 
 Vins industriels, blancs ou rouges
 
-Alcool éthylique, non dénaturé,
-d’un titre alcoométrique volumique
-de 80 % vol ou plus
+Sons de froment
+
+Acide stéarique
+
+pour la fabrication de
+produits auxiliaires
+pour l’industrie textile
 
 —.10
 —.10
@@ -3071,10 +3079,12 @@ de 80 % vol ou plus
 
 —.10
 
-70.—
 exempt
 
 —.16
+
+—.10
+1.—
 
 29
 
@@ -3088,29 +3098,15 @@ Désignation de la marchandise
 
 Emploi
 
-2915.
-
-Acide acétique
-
-pour la fabrication de
-cétènes ou de dicétènes
-
-—.10
+3823.
 
 Acide stéarique
 
-pour la fabrication de
-produits auxiliaires
-pour l’industrie textile
 pour l’enduction
 de papiers dits
 «autocopiants»
 pour la mise en œuvre
 
-1.—
-
-3823.
-3823.
 3824.
 3906.
 3920.
@@ -3127,11 +3123,10 @@ pour la mise en œuvre
 4810.
 
 4810.
+5007.
 
 30
 
-21 00
-11 90
 11 90
 99 99
 90 90
@@ -3151,8 +3146,8 @@ pour la mise en œuvre
 13 10
 
 39 10
+20 10
 
-Acide stéarique
 Préparations à base de kaolin (Slurry
 
 Taux du droit
@@ -3162,10 +3157,10 @@ brut
 1.—
 —.03
 
-pour la fabrication
 Copolymère par greffage
-de feuilles d’emballage
+pour la fabrication
 d’acrylonitrile-méthacrylate sur un
+de feuilles d’emballage
 élastomère de butadiène-acrylonitrile
 pour la fabrication
 Masse fibreuse formée de fibrilles
@@ -3204,19 +3199,23 @@ par traitement chimique, thermique et papiers et cartons,
 mécanique (CTMP = Chemical
 couches et similaires
 Thermo-Mecanical Pulp)
-pour la fabrication de
 Papiers et cartons Kraft
+pour la fabrication de
 cartons d’emballages
 ou de présentoirs
-Carton en cellulose, en rouleaux,
 pour la fabrication de
-d’un poids au m2 excédant 150 g
+Carton en cellulose, en rouleaux,
 découpages pour
+d’un poids au m2 excédant 150 g
 l’emballage de cigarettes
 (hinge lid/HL)
 Carton Kraft, couché sur une face
 pour la fabrication
 d’emballages
+Tissus de Honan et autres tissus simi- pour la teinture ou
+laires de l’Asie orientale, entièrement pour l’impression
+en soie sauvage, écrus, décreusés ou
+blanchis
 
 —.10
 
@@ -3236,6 +3235,7 @@ autres que la pâte à dissoudre
 6.—
 
 exempt
+200.—
 
 631.012
 
@@ -3245,13 +3245,17 @@ No du tarif
 
 Désignation de la marchandise
 
-5007.
+Emploi
 
-Tissus de Honan et autres tissus simi- pour la teinture ou
-laires de l’Asie orientale, entièrement pour l’impression
-en soie sauvage, écrus, décreusés ou
-blanchis
+5107.
+
 Fils de laine peignée
+
+—.10
+
+Tissus de coton, contenant au moins
+85 % en poids de coton
+
 pour la fabrication de fils
 et cordes de caoutchouc,
 recouverts de textiles du
@@ -3260,93 +3264,28 @@ numéro du tarif
 ficelles et cordages du
 numéro du tarif 5607
 pour la fabrication de fils
-Fils de coton, contenant au moins
 et cordes de caoutchouc,
-85 % en poids de coton
 recouverts de textiles du
 numéro du tarif
 5604.1000, ou de fils,
 ficelles et cordages du
 numéro du tarif 5607
 pour la fabrication de fils
-Fils de coton, contenant moins de
 et cordes de caoutchouc,
-85 % en poids de coton
 recouverts de textiles du
 numéro du tarif
 5604.1000, ou de fils,
 ficelles et cordages du
 numéro du tarif 5607
 pour la confection de
-Tissus de coton
 couvertures de lits (autres
 que les couvertures
 chauffantes électriques)
 du numéro du tarif 6301
 ou de linge de lit du
 numéro du tarif 6302
-Tissus de coton, contenant au moins pour la fabrication de
-85 % en poids de coton
+pour la fabrication de
 supports pour abrasifs
-
-5107.
-
-5205.
-
-5206.
-
-5208.
-
-5208.
-5209.
-5211.
-5402.
-5402.
-
-20 10
-
-20 92
-
-12 90
-24 90
-
-24 90
-44 90
-
-11 00
-22 00
-23 00
-
-12 00
-13 00
-11 00
-12 00
-11 00
-12 00
-11 00
-19 00
-11 00
-19 00
-45 00
-51 00
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-200.—
-
-—.10
-
-—.10
-
-—.10
-
-—.10
-
-––.10
 
 Tissus de coton, contenant au moins
 85 % en poids de coton
@@ -3374,14 +3313,88 @@ pour le guipage
 
 —.50
 
+5205.
+
+5206.
+
+5208.
+
+5208.
+5209.
+5211.
+5402.
+5402.
+
+5402.
+5402.
+
+20 92
+
+12 90
+24 90
+
+24 90
+44 90
+
+11 00
+22 00
+23 00
+
+12 00
+13 00
+11 00
+12 00
+11 00
+12 00
+11 00
+19 00
+11 00
+19 00
+45 00
+51 00
+20 00
+31 00
+
+Fils de coton, contenant au moins
+85 % en poids de coton
+
+Fils de coton, contenant moins de
+85 % en poids de coton
+
+Tissus de coton
+
 Fils de filaments synthétiques (autres
 que les fils à coudre), en polyamide,
 écrus, blanchis ou matés en blanc, non
 texturés, simples, de 16,7 décitex ou
 moins, non conditionnés pour la vente
 au détail
+Fils de multifilaments de polyester,
+pour la fabrication
+titrant de 220 à 5500 décitex
+de cordes, cordelettes,
+rubans et sangles
+Cordura, fils texturés de polyamide,
+pour le retordage ou
+titrant de 180 à 370 dtex
+le tissage
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+—.10
+
+—.10
+
+—.10
+
+––.10
 
 10.—
+
+—.50
+55.—
 
 31
 
@@ -3397,22 +3410,8 @@ Emploi
 
 5402.
 
-20 00
-
-Fils de multifilaments de polyester,
-titrant de 220 à 5500 décitex
-
-31 00
-
-Cordura, fils texturés de polyamide,
-titrant de 180 à 370 dtex
 Fils de filaments synthétiques
 
-pour la fabrication
-de cordes, cordelettes,
-rubans et sangles
-pour le retordage ou
-le tissage
 pour la fabrication de fils
 et cordes de caoutchouc,
 recouverts de textiles du
@@ -3427,9 +3426,6 @@ pour le guipage
 5402.
 5402.
 
-5402.
-5402.
-
 5403.
 
 5404.
@@ -3439,6 +3435,8 @@ pour le guipage
 5407.
 
 5509.
+
+5510.
 
 32
 
@@ -3463,6 +3461,8 @@ pour le guipage
 99 10
 99 20
 
+11 00
+
 Cordura, fils texturés de polyamide,
 titrant de 560 dtex
 Fils de filaments synthétiques
@@ -3470,7 +3470,7 @@ Fils de filaments synthétiques
 blanchis ou matés en blanc, simples,
 non texturés, non conditionnés pour
 la vente au détail
-Fils à haute ténacité en rayonne viscosepour la fabrication de fils
+Fils à haute ténacité en rayonne viscose pour la fabrication de fils
 et cordes de caoutchouc,
 recouverts de textiles du
 numéro du tarif
@@ -3491,9 +3491,9 @@ pour la fabrication de
 cordes, cordelettes, rubans
 et sangles
 Tissus obtenus à partir de fils à haute pour la confection de
-couvertures de lits (autres
-ténacité de nylon ou d’autres polyaque les couvertures
+ténacité de nylon ou d’autres polyacouvertures de lits (autres
 mides ou de polyester
+que les couvertures
 chauffantes électriques)
 du numéro du tarif 6301
 ou de linge de lit du
@@ -3506,13 +3506,18 @@ numéro du tarif
 5604.1000, ou de fils,
 ficelles et cordages du
 numéro du tarif 5607
+Fils de fibres artificielles discontinues pour la fabrication de fils
+et cordes de caoutchouc,
+recouverts de textiles du
+numéro du tarif
+5604.1000, ou de fils,
+ficelles et cordages du
+numéro du tarif 5607
 
 Taux du droit
 Fr. par 100 kg
 brut
 
-—.50
-55.—
 —.10
 
 40.—
@@ -3528,6 +3533,8 @@ brut
 
 —.10
 
+—.10
+
 631.012
 
 O sur les allégements douaniers
@@ -3536,24 +3543,17 @@ No du tarif
 
 Désignation de la marchandise
 
-5510.
+5512.
 
-Fils de fibres artificielles discontinues pour la fabrication de fils
-et cordes de caoutchouc,
-recouverts de textiles du
-numéro du tarif
-5604.1000, ou de fils,
-ficelles et cordages du
-numéro du tarif 5607
 Tissus de fibres synthétiques
 pour la fabrication de
 discontinues contenant au moins 85 % supports pour abrasifs
 en poids de fibres discontinues de
 polyester, écrus ou blanchis
-pour la confection de
 Tissus en fibres discontinues
-couvertures de lits (autres
+pour la confection de
 de polyester
+couvertures de lits (autres
 que les couvertures
 chauffantes électriques)
 du numéro du tarif 6301
@@ -3598,8 +3598,17 @@ Autres articles confectionnés
 pour utilisation dans les
 en non-tissés de polypropylène ou de hôpitaux et cliniques
 polyéthylène, à usage unique
-
-5512.
+Masques d’hygiène ou masques
+pour la prévention
+chirurgicaux de type II ou IIR
+des pandémies
+(norme européenne EN14683)
+Articles de friperie en matières texpour l’effilochage ou la
+tiles, portant des traces appréciables
+fabrication de chiffons
+d’usage et présentés en vrac ou en
+balles, sacs ou conditionnements
+similaires
 
 5513.
 
@@ -3613,8 +3622,8 @@ polyéthylène, à usage unique
 
 6210.
 6307.
-
-11 00
+6307.
+6309.
 
 11 00
 
@@ -3633,14 +3642,14 @@ polyéthylène, à usage unique
 
 10 00
 90 99
+90 99
+00 00
 
 Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
-
-—.10
 
 —.10
 
@@ -3656,6 +3665,8 @@ brut
 
 40.—
 40.—
+40.—
+—.03
 
 33
 
@@ -3669,26 +3680,9 @@ Désignation de la marchandise
 
 Emploi
 
-6307.
+6403.
 
-Masques d’hygiène ou masques
-chirurgicaux de type II ou IIR
-(norme européenne EN14683)
-Articles de friperie en matières textiles, portant des traces appréciables
-d’usage et présentés en vrac ou en
-balles, sacs ou conditionnements
-similaires
 Souliers
-
-pour la prévention
-des pandémies
-
-40.—
-
-pour l’effilochage ou la
-fabrication de chiffons
-
-—.03
 
 pour la fabrication
 de patins à glace ou
@@ -3717,17 +3711,11 @@ métaux précieux
 
 8.—
 
-6309.
-
-6403.
 7106.
 7108.
 7110.
 7110.
 7113.
-
-90 99
-00 00
 
 19 00
 92 90
@@ -3743,6 +3731,8 @@ métaux précieux
 7225.
 7226.
 7601.
+7605.
+8408.
 
 34
 
@@ -3778,6 +3768,8 @@ Argent, sous formes mi-ouvrées
 11 90
 19 90
 20 00
+21 00
+20 10
 
 pour la fonte et la
 récupération des
@@ -3811,6 +3803,16 @@ inférieure à 600 mm
 d’appareils
 Alliages d’aluminium sous forme brute pour matriçage, laminage
 ou étirage
+Fils en aluminium
+pour l’étirage et pour la
+mise en œuvre industrielle
+pour le montage dans des
+Moteurs à piston, à allumage par
+chariots de transport à
+compression (moteur diesel)
+moteur pour l’agriculture
+de la position du tarif
+8704
 
 Taux du droit
 Fr. par 100 kg
@@ -3830,6 +3832,8 @@ brut
 —.20
 —.20
 10.—
+—.60
+21.—
 
 631.012
 
@@ -3841,44 +3845,22 @@ Désignation de la marchandise
 
 Emploi
 
-7605.
-
-Fils en aluminium
-
-pour l’étirage et pour la
-mise en œuvre industrielle
-pour le montage dans des
-chariots de transport à
-moteur pour l’agriculture
-de la position du tarif
-8704
-pour le montage dans des
-machines, appareils et
-engins mécaniques
-du chap. 84
-
 8408.
-
-8408.
-
-21 00
-20 10
-
-Moteurs à piston, à allumage par
-compression (moteur diesel)
-
-20 90
 
 Moteurs diesel ou semi-diesel
 des types utilisés pour la propulsion
 de véhicules du chap. 87
 
+pour le montage dans des
+machines, appareils et
+engins mécaniques
+du chap. 84
+
+20 90
+
 Taux du droit
 Fr. par 100 kg
 brut
-
-—.60
-21.—
 
 21.—
 
