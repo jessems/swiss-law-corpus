@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2017-04-22"
-source: "https://www.lexfind.ch/tolv/180364/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/180365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -320,7 +320,7 @@ b) thème 2 – Cuisine et hygiène :
 8° cuisine;
 c) thème 3 – Protection des travailleurs :
 9° santé et sécurité au travail,
-10° connaissances de droit (titre 10 du code des obligations, CCNT),
+10° connaissances de droit (titre dixième du code des obligations, CCNT),
 11° salaires et assurances sociales;
 d) thème 4 – Gestion :
 12° comptabilité,
@@ -986,7 +986,7 @@ Surface utile
 
 jusqu’à 50 m 2 supérieure à 50 m 2 supérieure à 100 m 2 supérieure à 200 m 2
 
-a) cafés restaurants et bars
+1 cafés restaurants et bars
 
 1 050 F
 
@@ -996,7 +996,7 @@ a) cafés restaurants et bars
 
 2 700 F
 
-b) dancings et cabarets-dancings
+2 dancings et cabarets-dancings
 
 1 700 F
 
@@ -1006,7 +1006,7 @@ b) dancings et cabarets-dancings
 
 4 300 F
 
-c) buvettes permanentes
+3 buvettes permanentes
 
 550 F
 
@@ -1016,7 +1016,7 @@ c) buvettes permanentes
 
 1 250 F
 
-d) buvettes permanentes de service restreint
+4 buvettes permanentes de service restreint
 
 450 F
 
@@ -1027,19 +1027,28 @@ d) buvettes permanentes de service restreint
 900 F
 
 Nombre de chambres
-e) hôtels et autres établissements voués à l’hébergement
+5 hôtels et autres établissements voués à l’hébergement
+6 Gîtes ruraux et B&B à domicile
 
 jusqu’à 50
-850 F
 
 supérieur à 50
-1 050 F
+
+850 F
+300 F (4)
 
 supérieur à 100
-1 350 F
+
+1 050 F
+–
 
 supérieur à 200
+
+1 350 F
+–
+
 1 650 F
+–
 
 2 Le non-paiement entraîne la révocation de l’autorisation d’exploiter (art. 14 de la loi et 38, al. 2, du présent règlement).
 3 Les buvettes associatives au sens de l’article 3, lettre k, de la loi ne sont pas soumises à la taxe d'exploitation.
@@ -1047,11 +1056,12 @@ supérieur à 200
 assujettissement à la taxe sur la valeur ajoutée sont tenus de s’acquitter de la taxe annuelle d’exploitation avec effet rétroactif au 1 er janvier de ladite année.
 5 Les établissements voués au divertissement public ainsi que les buvettes d'événements au sens du titre III de la loi et du présent règlement ne sont pas soumis à la taxe annuelle
 d’exploitation.
-6 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés.
+6 Pour bénéficier de la taxe préférentielle, les solutions d'hébergement visées à l'alinéa 1, lettre b, chiffre 6, ne peuvent comporter plus de 50 chambres. A défaut, l'alinéa 1, lettre b,
+chiffre 5, s'applique.(4)
+7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés. (4)
 
 Titre V Mesures et sanctions administratives
 Art. 60 Procédure
-
 En cas de constat d’infraction, le service prononce les mesures et sanctions administratives visées aux articles 61 et suivants de la loi après avoir entendu l’administré. L’article 43 de la
 loi sur la procédure administrative, du 12 septembre 1985, est réservé.
 Art. 61 Obligation de suivre une formation complémentaire
@@ -1130,9 +1140,11 @@ Entrée en vigueur
 
 01.01.2017
 12.04.2017
+13.12.2017
 
 01.01.2017
 22.04.2017
+01.01.2018
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
@@ -1140,3 +1152,4 @@ n.t. : 4/4, 5/2, 5/3, 21/4, 33/16, 35/21, 49/1, 50/5, 56/2, 56/10;
 a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3-6 >> 53/2-5)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2, 5/2a)
 3. n.t. : 20/4a
+4. n. : (d. : 59/6 >> 59/7) 59/6; n.t. : 59/1b
