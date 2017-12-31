@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "756"
 title: "Strassenverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/59709/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/59712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11299"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 756
 Strassenverordnung *
 (StrV)
-vom 19. Januar 1996 (Stand 1. Januar 2014)
+vom 19. Januar 1996 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen
@@ -96,6 +96,26 @@ h.
 legt bei Kantonsstrassen Sichtzonen auf das angrenzende Land (§ 90 Abs. 4 des
 Strassengesetzes),
 i.* …
+5
+Die Dienststelle Umwelt und Energie *
+a.
+nimmt die im Einführungsgesetz zum Bundesgesetz über den Umweltschutz der
+Strassenverwaltungsbehörde übertragenen Aufgaben und Befugnisse für die Einhaltung der Vorschriften gegen den Lärm bei der Errichtung oder Änderung von
+Strassenverkehrsanlagen wahr (§ 18 des Einführungsgesetzes zum Bundesgesetz
+über den Umweltschutz, EGUSG, vom 30. März 19986),
+b.
+führt die Sanierung bestehender Verkehrsanlagen durch und vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden (§ 18 EGUSG).
+5
+
+6
+
+Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in
+den §§ 1 und 10a die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+SRL Nr. 700
+
+Nr. 756
+
+3
 
 2 Strassenklassen *
 § 1a *
@@ -104,15 +124,6 @@ Gemeindestrassen
 Die Gemeinden können die Gemeindestrassen in einem Reglement in höchstens drei
 Klassen einteilen.
 1
-
-5
-
-Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in
-den §§ 1 und 10a die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
-
-Nr. 756
-
-3
 
 2
 
@@ -155,6 +166,10 @@ oder Wälder.
 
 …
 
+4
+
+Nr. 756
+
 3 Gebühren für den gesteigerten Gemeingebrauch
 und die Sondernutzung der Kantonsstrassen
 § 4
@@ -169,16 +184,9 @@ Informations- und Reklametafeln, Geschäftsauslagen, je nach Lage: Fr. 20.– bi
 100.– pro m² und Jahr, mindestens jedoch Fr. 20.– ,
 c.
 Kehrichtcontainer: Fr. 100.– bis 300.– pro Container und Jahr,
-1
-
-4
-
-Nr. 756
-
 d.
-e.
-
 Schaukästen: Fr. 400.– bis 1400.– pro Jahr,
+e.
 Trottoirwirtschaften und Boulevardrestaurants, je nach Lage: Fr. 20.– bis 80.–
 pro m² und Jahr (Dieser Ansatz gilt für eine Fläche bis zu 100 m². Für zusätzlich
 genutzte m² beträgt die Gebühr 50 Prozent und ab 300 m² 25 Prozent des Ansatzes
@@ -193,6 +201,7 @@ alle übrigen Benutzungen von Kantonsstrassen, je nach Nutzungsintensität, Nutz
 pro m² und Tag.
 2
 Der Benützungsgebühr liegt der Landesindex der Konsumentenpreise von 102,8 Punkten im Dezember 1995 (Basis Mai 1993 = 100 Punkte) zugrunde. Erhöht sich dieser Index um mehr als 5 Punkte, wird die Gebühr ab 1. Januar des folgenden Jahres entsprechend angepasst.
+1
 
 § 5
 
@@ -210,11 +219,17 @@ für Erker pro m² beanspruchter Fläche 12 Prozent des Bezugswertes pro
 Geschoss,
 2.
 für alle übrigen Bauteile und baulichen Anlagen pro m² beanspruchter Fläche 4 Prozent des Bezugswertes pro Geschoss,
+1
+
+Nr. 756
+
+5
+
 d.
+
 für Spundwände, Baugrubenumfassungen, Pfähle, Anker, Mauern, Leitungen und
 dergleichen unter Niveau pro m² beanspruchter Fläche 10 Prozent des Bezugswertes,
 insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
-1
 
 § 6
 
@@ -233,10 +248,6 @@ Grundes besteht.
 Für Vordächer, Dachvorsprünge und Isolationen gegen Wärmeverlust werden keine
 Gebühren erhoben.
 1
-
-Nr. 756
-
-5
 
 4 Parkplätze für Gehbehinderte
 § 7
@@ -268,6 +279,10 @@ Mitteln der Gemeinden und der Grundeigentümer.
 
 Ein Staatsbeitrag wird nur ausgerichtet, wenn die Baukosten mindestens 20 000 Franken betragen.
 
+6
+
+Nr. 756
+
 § 8a *
 
 Beiträge aus Schwerverkehrsabgabe und Verkehrssteuer
@@ -286,16 +301,12 @@ Die Dienststelle Verkehr und Infrastruktur zahlt den Gemeinden ihre Anteile gest
 auf den von der zentralen Statistikstelle errechneten Teiler bis Ende März jenes Jahres
 aus, in dem der Bund dem Kanton den ihm zufallenden Anteil aus der leistungsabhängigen Schwerverkehrsabgabe des vorangehenden Rechnungsjahres zuweist.
 
-6
-
-Nr. 756
-
 6 Strassengenossenschaften
 § 9
 
 ... *
 Die interessierten Grundeigentümer haben sich zu einer Genossenschaft nach den
-§§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB)6 zusammenzuschliessen, soweit es für den Bau und Unterhalt
+§§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB)7 zusammenzuschliessen, soweit es für den Bau und Unterhalt
 einer Güterstrasse oder einer Privatstrasse erforderlich ist. Kommt ein freiwilliger Zusammenschluss nicht zustande, beschliesst die Gemeinde die Gründung einer Genossenschaft. *
 1
 
@@ -322,6 +333,16 @@ a.
 Übersichtsplan,
 b.
 Situationsplan,
+1
+
+7
+
+SRL Nr. 200
+
+Nr. 756
+
+7
+
 c.
 Längenprofil,
 d.
@@ -348,18 +369,7 @@ h.
 Massnahmen nach dem Umweltschutz- und dem Naturschutzrecht,
 i.
 Plan über die Kunstbauten.
-1
-
-6
-
-SRL Nr. 200
-
-Nr. 756
-
-7
-
 3
-
 Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen
 Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen
 Gemeinden und der interessierten kantonalen Dienststellen ein. *
@@ -380,7 +390,7 @@ Koordination
 Ist der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach
 § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in
 der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und
-Bauverordnung vom 27. November 20017 sinngemäss Anwendung.
+Bauverordnung vom 27. November 20018 sinngemäss Anwendung.
 1
 
 § 10c *
@@ -388,6 +398,14 @@ Bauverordnung vom 27. November 20017 sinngemäss Anwendung.
 Einsprachen
 Die Bewilligungsbehörde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
 1
+
+8
+
+SRL Nr. 736
+
+8
+
+Nr. 756
 
 § 10d *
 
@@ -410,14 +428,6 @@ Sind neben der Projektbewilligung nach dem Strassengesetz in der gleichen Sache 
 Koordination, ist auch für die in Absatz 1 angeführten Strassenprojekte ein ordentliches
 Projektbewilligungsverfahren durchzuführen.
 1
-
-7
-
-SRL Nr. 736
-
-8
-
-Nr. 756
 
 8 Technische Vorschriften
 § 11
@@ -445,6 +455,10 @@ Schweizerischer Strassenfachleute (VSS).
 
 Die Strassenverwaltungsbehörde kann Ausnahmen gestatten, wenn die Verkehrssicherheit nicht beeinträchtigt wird.
 
+Nr. 756
+
+9
+
 9 Übertragung von Aufgaben beim Bau von
 Kantonsstrassen *
 § 13 *
@@ -469,15 +483,11 @@ richtet sich nach den §§ 67–71 und 72 des Strassengesetzes.
 
 …
 
-Nr. 756
-
-9
-
 § 13b *
 
 Bauliche Massnahmen innerhalb von Projektierungszonen
-Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 19898, im Strassengesetz, im
-Weggesetz vom 23. Oktober 19909 oder im Wasserbaugesetz vom 30. Januar 197910
+Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 19899, im Strassengesetz, im
+Weggesetz vom 23. Oktober 199010 oder im Wasserbaugesetz vom 30. Januar 197911
 sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht
 unterstellten Verfügungen über das Grundeigentum.
 1
@@ -486,8 +496,22 @@ unterstellten Verfügungen über das Grundeigentum.
 
 Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt
 die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist,
-nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 11
+nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 12
 für die Wiederherstellung des rechtmässigen Zustandes.
+
+9
+10
+11
+12
+
+SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+10
+
+Nr. 756
 
 § 13c *
 
@@ -520,26 +544,12 @@ Bei widerrechtlichen baulichen Massnahmen innerhalb der Nationalstrassenbaulinie
 sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig
 ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
 
-8
-9
-10
-11
-
-SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-10
-
-Nr. 756
-
 § 13e *
 
 Landerwerb
 Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben,
 soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die
-Dienststelle Immobilien 12 arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
+Dienststelle Immobilien 13 arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
 1
 
 2
@@ -553,7 +563,17 @@ im Landumlegungsverfahren erworben werden kann, ist es zu enteignen.
 
 § 13f *
 
+13
+
 …
+
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+
+Nr. 756
+
+11
 
 § 13g *
 
@@ -575,16 +595,6 @@ Bundes und dieser Verordnung keine Bestimmung entnommen werden kann, findet das
 Strassengesetz sinngemäss Anwendung.
 1
 
-12
-
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
-2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
-
-Nr. 756
-
-11
-
 11 Schlussbestimmungen
 § 14
 
@@ -593,15 +603,15 @@ Folgende Erlasse werden aufgehoben:
 a.
 Verordnung über die Festlegung der Kantonsstrassen I. und II. Klasse und der
 Gemeindestrassen I. Klasse in der Stadt Luzern sowie die Staatsbeiträge an die
-Unterhaltskosten dieser Strassen vom 7. Juli 198713,
+Unterhaltskosten dieser Strassen vom 7. Juli 198714,
 b.
 Beschluss über die Neufestlegung des Netzes der Gemeindestrassen vom 12. Juni
-196714.
+196715.
 1
 
 § 15
 
-Änderung von Erlassen15
+Änderung von Erlassen16
 
 § 16
 
@@ -609,9 +619,9 @@ Inkrafttreten
 Die Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen.
 1
 
-13
 14
 15
+16
 
 G 1987 173 (SRL Nr. 756a)
 V XVII 353 (SRL Nr. 757)
@@ -632,6 +642,7 @@ Titel 1
 § 1 Abs. 1, b.
 § 1 Abs. 2, c .
 § 1 Abs. 4, i .
+§ 1 Abs. 5
 Titel 2
 § 1a
 § 1a Abs. 2
@@ -672,6 +683,7 @@ Beschlussdatum
 30.11.2007
 30.11.2007
 30.11.2007
+26.09.2017
 23.03.2004
 23.03.2004
 20.10.2009
@@ -712,6 +724,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2018
 01.04.2004
 01.04.2004
 01.01.2010
@@ -752,6 +765,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 geändert
 eingefügt
 geändert
@@ -792,6 +806,7 @@ G 2004 219
 G 2007 415
 G 2007 415
 G 2007 415
+G 2017-097
 G 2004 219
 G 2004 219
 G 2009 309
@@ -867,6 +882,7 @@ Beschlussdatum
 20.10.2009
 20.10.2009
 29.10.2013
+26.09.2017
 
 Inkrafttreten
 01.01.1996
@@ -907,6 +923,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2014
+01.01.2018
 
 Element
 Erlass
@@ -947,6 +964,7 @@ Titel 9
 § 1a Abs. 2
 § 1a Abs. 3
 § 5 Abs. 1, a.
+§ 1 Abs. 5
 
 Änderung
 Erstfassung
@@ -987,6 +1005,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 K 1996 163 | G 1996 19
@@ -1027,3 +1046,4 @@ G 2007 445
 G 2009 309
 G 2009 309
 G 2013 523
+G 2017-097
