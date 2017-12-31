@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.11/versions/1129/show_as_json"
+version: "2018-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.11/versions/1207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bauverordnung
 
 (BauV)
 
-vom 02.12.2003 (Stand 30.09.2016)
+vom 02.12.2003 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -269,7 +269,7 @@ verordnet:
 
 <sup>3</sup> Die Kosten für die Baulandumlegung tragen die beteiligten Grundeigentümerinnen und Grundeigentümer nach Massgabe der erhaltenen Vorteile. Die Gemeinde hat sich darüber hinaus an den Umlegungskosten zu beteiligen, wenn die Umlegung einem überwiegenden öffentlichen Interesse dient.
 
-<sup>4</sup> Für die Umlegungskosten und die Ausgleichszahlungen besteht ohne Eintrag im Grundbuch zugunsten der Gemeinschaft der beteiligten Grundeigentümerinnen und Grundeigentümer ein gesetzliches Grundpfandrecht, das allen anderen Pfandrechten vorgeht. Dieses Pfandrecht kann an eine andere Gläubigerin oder an einen anderen Gläubiger abgetreten werden.
+<sup>4</sup> Für die Umlegungskosten und die Ausgleichszahlungen besteht ohne Eintrag im Grundbuch zugunsten der Gemeinschaft der beteiligten Grundeigentümerinnen und Grundeigentümer ein gesetzliches Grundpfandrecht, das allen anderen Pfandrechten vorgeht. Dieses Pfandrecht kann an eine andere Gläubigerin oder an einen anderen Gläubiger abgetreten werden. Pfandrechte im Betrag von über 1'000 Franken stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB[^5]. \*
 
 <sup>5</sup> Die Betroffenen können innert der Auflagefrist bei der Vollzugskommission Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Obergericht.
 
@@ -313,7 +313,7 @@ verordnet:
 
 ###### Art. 35
 
-<sup>1</sup> Die kantonalen und kommunalen Behörden beugen möglichen Beeinträchtigungen schützenswerter Biotope[^5] und Verletzungen der Artenschutzbestimmungen von Art. 20 NHV vor.
+<sup>1</sup> Die kantonalen und kommunalen Behörden beugen möglichen Beeinträchtigungen schützenswerter Biotope[^6] und Verletzungen der Artenschutzbestimmungen von Art. 20 NHV vor.
 
 <sup>2</sup> Biotope werden entsprechend ihrer Dimension und Bedeutung entweder im Rahmen der kantonalen Schutzzonenplanung (Naturschutzzonen gemäss Art. 83 Baugesetz) oder aber im Rahmen des Einzelobjektschutzes gemäss Art. 86 Baugesetz in Verbindung mit Art. 34 dieser Verordnung geschützt.
 
@@ -321,7 +321,7 @@ verordnet:
 
 ###### Art. 36 Fachstellen
 
-<sup>1</sup> Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Natur und Landschaft[^6]. \*
+<sup>1</sup> Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Natur und Landschaft[^7]. \*
 
 ###### Art. 37 Zuständigkeiten
 
@@ -352,7 +352,7 @@ verordnet:
 
 <sup>2</sup> Betreffen Vorhaben nur Teile einer bestehenden Baute oder Anlage, sind sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren Auswirkungen auf die Umwelt erheblich sind. Die Bewilligungspflicht erstreckt sich grundsätzlich auch auf provisorische oder mit dem Baugrund nicht fest verbundene Bauten und Anlagen.
 
-<sup>3</sup> Häusergruppen und Weiler[^7] sind hinsichtlich der Baubewilligungspflicht den Ortsbildschutzzonen nationaler Bedeutung gleichgestellt.
+<sup>3</sup> Häusergruppen und Weiler[^8] sind hinsichtlich der Baubewilligungspflicht den Ortsbildschutzzonen nationaler Bedeutung gleichgestellt.
 
 ###### Art. 39 Nicht bewilligungspflichtige Vorhaben
 
@@ -394,7 +394,7 @@ verordnet:
 
 <sup>1</sup> Die auf dem Baugrundstück erforderlichen Bauplatzinstallationen (Baubaracken, Bautafeln bis zu einer Grösse von 5 m², Krane, Wasser-, Strom- und Telefonanschlüsse, Toilettenanlagen und dergleichen) gelten mit der Erteilung der Bewilligung für die Dauer der Bauausführung als bewilligt und sind somit von der selbständigen Bewilligungspflicht befreit.
 
-<sup>2</sup> Vorbehalten bleiben die Bewilligungspflicht nach dem Gesetz über die Staatsstrassen[^8] sowie eine allfällige Zustimmung für die Inanspruchnahme öffentlichen Grundes.
+<sup>2</sup> Vorbehalten bleiben die Bewilligungspflicht nach dem Gesetz über die Staatsstrassen[^9] sowie eine allfällige Zustimmung für die Inanspruchnahme öffentlichen Grundes.
 
 <sup>3</sup> Die Baubehörden können im Rahmen des Baubewilligungsverfahrens verlangen, dass ein Bauinstallationsplan zur Genehmigung eingereicht wird.
 
@@ -496,7 +496,7 @@ verordnet:
 
 ###### Art. 50 Durchführung der Koordination
 
-<sup>1</sup> Das Koordinationsorgan sorgt für die Einholung der notwendigen Entscheide und stellt sicher, dass die Entscheide widerspruchsfrei getroffen und mit einheitlicher Rechtsmittelbelehrung im Sinne von Art. 33 Abs. 4 des Bundesgesetzes über die Raumplanung[^9] versehen werden.
+<sup>1</sup> Das Koordinationsorgan sorgt für die Einholung der notwendigen Entscheide und stellt sicher, dass die Entscheide widerspruchsfrei getroffen und mit einheitlicher Rechtsmittelbelehrung im Sinne von Art. 33 Abs. 4 des Bundesgesetzes über die Raumplanung[^10] versehen werden.
 
 <sup>2</sup> Stellt das Koordinationsorgan Widersprüche fest, versucht sie, diese im direkten Kontakt mit den betroffenen Bewilligungsbehörden zu bereinigen. Sofern sich dies als notwendig erweist, lädt sie die entsprechenden Behörden zu einem Einigungsgespräch ein und sucht nach einer einvernehmlichen Lösung, die allen Vorschriften entspricht.
 
@@ -546,7 +546,7 @@ verordnet:
 
 ###### Art. 56 Durchführung des vereinfachten Verfahrens
 
-<sup>1</sup> Für das vereinfachte Baubewilligungsverfahren gelten die Erleichterungen gemäss Art. 104 Abs. 2 und 3 des Baugesetzes. Im Übrigen gelangen die allgemeinen Verfahrensbestimmungen zur Anwendung[^10].
+<sup>1</sup> Für das vereinfachte Baubewilligungsverfahren gelten die Erleichterungen gemäss Art. 104 Abs. 2 und 3 des Baugesetzes. Im Übrigen gelangen die allgemeinen Verfahrensbestimmungen zur Anwendung[^11].
 
 ###### Art. 57 Durchführung des Meldeverfahrens
 
@@ -609,17 +609,17 @@ verordnet:
 
 ###### Art. 64 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und -verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)[^11], wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und -verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)[^12], wird aufgehoben.
 
 ###### Art. 65 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^12]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^13]
 
 Lf. Nr. / Abl. 852
 
 # Anhänge
 
-- [Anhang 1: Technische Erläuterungen](https://ar.clex.ch/api/annex_document_dictionaries/1106)
+- [Anhang 1: Technische Erläuterungen](https://ar.clex.ch/api/annex_document_dictionaries/1247)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -644,6 +644,7 @@ Lf. Nr. / Abl. 852
 | 27.09.2016 | 30.09.2016 | Art. 20 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 27 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 36 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 12.12.2017 | 01.01.2018 | Art. 29 Abs. 4 | geändert | 1349 / 2017, S. 1544 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -657,6 +658,7 @@ Lf. Nr. / Abl. 852
 | Art. 28 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 28 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 28 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 29 Abs. 4 | 12.12.2017 | 01.01.2018 | geändert | 1349 / 2017, S. 1544 |
 | Art. 30 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 30 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 36 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -673,11 +675,12 @@ Lf. Nr. / Abl. 852
 [^2]: vgl. Art. 107 Baugesetz
 [^3]: Art. 30
 [^4]: Art. 802 ff. des Schweizerischen Zivilgesetzbuches (SR 210).
-[^5]: Art. 14 der V über den Natur- und Heimatschutz (NHV; SR 451.1)
-[^6]: Art. 26 Abs. 1 NHV
-[^7]: Art. 85 Baugesetz
-[^8]: heute: Strassengesetz (StrG; bGS 731.11)
-[^9]: RPG (SR 700)
-[^10]: Art. 47 ff.
-[^11]: bGS 721.11 (If. Nr. 206)
-[^12]: 1. Januar 2004
+[^5]: SR 210
+[^6]: Art. 14 der V über den Natur- und Heimatschutz (NHV; SR 451.1)
+[^7]: Art. 26 Abs. 1 NHV
+[^8]: Art. 85 Baugesetz
+[^9]: heute: Strassengesetz (StrG; bGS 731.11)
+[^10]: RPG (SR 700)
+[^11]: Art. 47 ff.
+[^12]: bGS 721.11 (If. Nr. 206)
+[^13]: 1. Januar 2004
