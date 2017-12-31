@@ -4,25 +4,25 @@ sr: "412.101.220.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/867"
 title: "Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale d'automaticienne/automaticien avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/867/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-867-20160101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/867/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-867-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.91
 
-Ordonnance du SEFRI**[^1]** <br>sur la formation professionnelle initiale <br>Automaticienne/Automaticien <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’automaticienne/automaticien avec certificat fédéral de capacité (CFC)[^1]*
 
-du 3 novembre 2008 (Etat le 1<sup>er</sup> janvier 2016)
+du 3 novembre 2008 (État le 1<sup>er</sup> janvier 2018)
 
 | 47416 | Automaticienne CFC/Automaticien CFC Automatikerin EFZ/Automatiker EFZ Operatrice in automazione AFC/ Operatore in automazione AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance 5 du 28 septembre 2007 relative à la loi <br>sur le travail (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -30,7 +30,7 @@ arrête:
 
 <sup>1</sup> La dénomination officielle de la profession est automaticienne CFC/automaticien CFC.
 
-<sup>2</sup> Les automaticiens CFC construisent, en collaboration avec d’autres professionnels, des commandes électriques, des appareils, des machines, des installations ou des systèmes automatisés, procèdent à leur mise en service ou effectuent des travaux d’entretien. Ils développent et programment des solutions aux problèmes de réglage et d’automatisation. Ils établissent les instructions et les documents techniques s’y rapportant. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^5].
+<sup>2</sup> Les automaticiens CFC construisent, en collaboration avec d’autres professionnels, des commandes électriques, des appareils, des machines, des installations ou des systèmes automatisés, procèdent à leur mise en service ou effectuent des travaux d’entretien. Ils développent et programment des solutions aux problèmes de réglage et d’automatisation. Ils établissent les instructions et les documents techniques s’y rapportant. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^6].
 
 Les automaticiens CFC se distinguent par une approche et une action économiques et écologiques. Ils exécutent les mandats et les projets qui leur ont été confiés de manière systématique et autonome. Ils ont l’habitude de travailler en groupe, ils sont flexibles et ouverts aux nouveautés. Ils respectent les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
 
@@ -38,7 +38,7 @@ Les automaticiens CFC se distinguent par une approche et une action économiques
 
 <sup>1</sup> La formation professionnelle initiale dure 4 ans.
 
-<sup>1bis</sup> Pour les titulaires d’un certificat fédéral de capacité de monteur-automaticien, la première année de la formation professionnelle initiale est prise en compte[^6].
+<sup>1bis</sup> Pour les titulaires d’un certificat fédéral de capacité de monteur-automaticien, la première année de la formation professionnelle initiale est prise en compte[^7].
 
 <sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec la formation dispensée par l’école professionnelle fréquentée.
 
@@ -59,7 +59,7 @@ La formation de base comprend les compétences opérationnelles suivantes:
 - b.1 usiner des pièces manuellement, les assembler et les contrôler;
 - b.2 fabriquer des commandes câblées, programmables ou électropneumatiques, les tester et les mettre en service;
 - b.3 mesurer et tester des composants et des sous-ensembles électriques;
-- b.4 programmer et adapter des systèmes automatisés[^7].
+- b.4 programmer et adapter des systèmes automatisés[^8].
 
 <sup>2</sup> Les personnes en formation doivent acquérir l’ensemble des compétences opérationnelles de la formation de base au plus tard à la fin de la deuxième année de formation.
 
@@ -77,14 +77,14 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 - a.6 fabriquer et tester des bobinages électriques;
 - a.7 tester, entretenir et mettre en service des machines électriques;
 - a.8 câbler et mettre en service des machines ou des installations;
-- a.9 projeter, programmer et mettre en service des systèmes automatisés pour bâtiments[^8];
+- a.9 projeter, programmer et mettre en service des systèmes automatisés pour bâtiments[^9];
 - a.10 surveiller la production de produits microtechniques;
 - a.11 planifier, programmer et mettre en service des commandes programmables;
 - a.12 localiser et réparer les pannes des machines ou des installations;
 - a.13 entretenir les installations d’exploitation;
 - a.14 planifier, animer et évaluer des séquences de formation;
-- a.15 projeter, programmer et mettre en service des systèmes de sécurité pour bâtiments[^9];
-- a.16 planifier des commandes électriques et établir les documents techniques s’y rapportant[^10].
+- a.15 projeter, programmer et mettre en service des systèmes de sécurité pour bâtiments[^10];
+- a.16 planifier des commandes électriques et établir les documents techniques s’y rapportant[^11].
 
 <sup>5</sup> Durant la formation approfondie, chaque personne en formation acquiert au moins deux compétences opérationnelles.
 
@@ -94,17 +94,21 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 <sup>2</sup> Tous les lieux de formation contribuent étroitement à l’acquisition des ressources par les personnes en formation et coordonnent leur contribution.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6
+###### Art. 6[^12]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 4, al. 1, OLT 5[^11], il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants: utilisation et entretien d’installations, telles que machines, dispositifs de mise en marche et engins de transport, maniement d’outils qui comportent un risque élevé d’accident, utilisation et entretien de récipients sous pression dont le contenu est nocif ou présente des risques d’incendie ou d’explosion. Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés au risque élevé pour la santé.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-# Section 4 Parts assumées par les différents lieux de formation et langue <br>d’enseignement
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 7 Parts assumées par les différents lieux de formation
 
@@ -124,7 +128,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 9 Plan de formation[^12]
+###### Art. 9 Plan de formation[^13]
 
 <sup>1</sup> Un plan de formation, édicté par les organisations compétentes du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
@@ -138,16 +142,11 @@ Le plan de formation:
 - d. présente la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
 - e. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup>
-
-Sont annexées au plan de formation:
-
-- a. la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
-- b. les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^14]
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^15].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -160,7 +159,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 - c. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux automaticiens CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
 - d. les personnes titulaires d’un titre correspondant du degré tertiaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
 
-###### Art. 12[^14] Nombre maximal de personnes en formation
+###### Art. 12[^16] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -178,9 +177,9 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
-<sup>2–3</sup> …[^15]
+<sup>2–3</sup> …[^17]
 
-###### Art. 13a[^16] Rapport de formation
+###### Art. 13a[^18] Rapport de formation
 
 <sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -228,7 +227,7 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 36 à 120 heures ou sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide de la forme de l’examen. L’examen comprend une compétence opérationnelle de la formation approfondie. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, les documents relatifs aux cours interentreprises et la littérature spécialisée peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 à 5 heures. La personne en formation subit un examen écrit;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^19].
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
@@ -251,7 +250,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - d. culture générale: 20 %;
 - e. note d’expérience: 15 %.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^18].
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^20].
 
 ###### Art. 19 Répétitions
 
@@ -278,7 +277,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi la procédure de qualification reçoit le certificat fédéral de capacité (CFC).
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«automaticienne CFC»/«automaticien CFC»[^19].
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«automaticienne CFC»/«automaticien CFC»[^21].
 
 <sup>3</sup>
 
@@ -289,7 +288,7 @@ Le bulletin de notes mentionne:
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité des formations initiales dans l’industrie des machines, des équipements électriques et des métaux
 
-###### Art. 22[^20]
+###### Art. 22[^22]
 
 <sup>1</sup>
 
@@ -302,7 +301,7 @@ La Commission suisse pour le développement professionnel et la qualité des for
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^21]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^23]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -322,15 +321,15 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 21 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage d’automaticien[^22];
-- b. le programme d’enseignement professionnel du 21 août 1997 pour les automaticiens[^23].
+- a. le règlement du 21 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage d’automaticien[^24];
+- b. le programme d’enseignement professionnel du 21 août 1997 pour les automaticiens[^25].
 
 <sup>2</sup> L’approbation du règlement du 22 décembre 1997 concernant les cours d’introduction pour les apprentis des professions d’automaticien, d’électronicien, de constructeur et de polymécanicien est révoquée.
 
 - [tab] <sup>3</sup> L’approbation des documents suivants est révoquée:
 - a. le plan de formation d’automaticien CFC du 8 novembre 2008;
 - b. le profil de qualification pour les automaticiens CFC du 4 août 2011;
-- c. les conditions de réussite pour les automaticiens CFC du 4 août 2011[^24].
+- c. les conditions de réussite pour les automaticiens CFC du 4 août 2011[^26].
 
 ###### Art. 24 Dispositions transitoires
 
@@ -338,7 +337,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2014 l’examen de fin d’apprentissage d’automaticien verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 24a[^25] Dispositions transitoires concernant la modification <br>du 9 novembre 2015
+###### Art. 24a[^27] Dispositions transitoires concernant la modification du 9 novembre 2015
 
 <sup>1</sup> La modification du 9 novembre 2015 s’applique à toutes les personnes qui ont commencé leur formation d’automaticien CFC après le 1<sup>er</sup> janvier 2016.
 
@@ -352,28 +351,30 @@ Sont abrogés:
 
 <sup>3</sup> Les dispositions relatives à l’examen partiel entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janvier 2013 en application de l’art. 16, al. 3, de l’ordonnance du 17 novembre 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le texte.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^6]: Introduit le 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^7]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^8]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^9]: Introduit le 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^10]: Introduit le 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^11]: RS 822.115.2
-[^12]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^13]: RS 412.101.241
-[^14]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^15]: Aufgehoben am 9 novembre 2015, in Kraft seit 1. Januar 2016
-[^16]: Introduit le 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^17]: RS 412.101.241
-[^18]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^19]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^20]: Version du 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^21]: RS 172.31
-[^22]: FF 1997 IV 875
-[^23]: FF 1997 IV 875
-[^24]: Introduit le 9 novembre 2015, en vigueur depuis le 1er janvier 2016
-[^25]: Introduit le 9 novembre 2015, en vigueur depuis le 1er janvier 2016
+[^5]: Nouvelle teneur selon le ch. I 63 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^7]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^8]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^9]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^10]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^11]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^12]: Nouvelle teneur selon le ch. II 63 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^13]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^14]: Nouvelle teneur selon le ch. III 22 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^15]: RS 412.101.241
+[^16]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^17]: Abrogé le 9 nov. 2015, avec effet au 1er janv. 2016.
+[^18]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^19]: RS 412.101.241
+[^20]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^21]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^22]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^23]: RS 172.31
+[^24]: FF 1997 IV 875
+[^25]: FF 1997 IV 875
+[^26]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^27]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
