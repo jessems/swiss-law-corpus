@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/412.311-097.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/412.311-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -639,7 +639,7 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 
 Bei einer Anstellung an Regelklassen der Kindergartenstufe vor Inkraftsetzung der Änderung vom 18. März 2015 der Lehrpersonalverordnung wird der Beschäftigungsgrad für das erste nach deren Inkraftsetzung fällige Dienstaltersgeschenk zu 87% berücksichtigt.
 
-# Anhang zur Lehrpersonalverordnung
+# Anhang zur Lehrpersonalverordnung[^37]
 
 ## A. Lohnskala
 
@@ -647,52 +647,52 @@ Bei einer Anstellung an Regelklassen der Kindergartenstufe vor Inkraftsetzung de
 
 |  | Stufe | Kategorie II<br>in Franken | Kategorie III<br>in Franken | Kategorie IV<br>in Franken | Kategorie V<br>in Franken |
 |---|---|---|---|---|---|
-| 2. Lohnmaximum | 27 | 136 402 | 145 735 | 155 881 | 166 892 |
-|  | 26 | 135 057 | 144 296 | 154 343 | 165 244 |
-|  | 25 | 133 711 | 142 858 | 152 806 | 163 596 |
-|  | 24 | 132 367 | 141 420 | 151 268 | 161 949 |
-| 1. Lohnmaximum | 23 | 131 022 | 139 980 | 149 730 | 160 302 |
-|  | 22 | 129 675 | 138 542 | 148 190 | 158 657 |
-|  | 21 | 128 329 | 137 106 | 146 652 | 157 010 |
-|  | 20 | 126 983 | 135 667 | 145 114 | 155 362 |
-|  | 19 | 125 635 | 134 228 | 143 573 | 153 714 |
-|  | 18 | 124 291 | 132 791 | 142 036 | 152 068 |
-|  | 17 | 122 946 | 131 351 | 140 498 | 150 421 |
-|  | 16 | 121 598 | 129 913 | 138 960 | 148 774 |
-|  | 15 | 120 252 | 128 474 | 137 422 | 147 127 |
-|  | 14 | 118 907 | 127 039 | 135 883 | 145 482 |
-|  | 13 | 117 559 | 125 600 | 134 346 | 143 834 |
-|  | 12 | 116 214 | 124 162 | 132 808 | 142 186 |
-|  | 11 | 114 868 | 122 723 | 131 270 | 140 538 |
-|  | 10 | 112 522 | 119 366 | 127 680 | 136 697 |
-|  | 9 | 109 380 | 116 010 | 124 089 | 132 852 |
-|  | 8 | 106 240 | 112 655 | 120 499 | 129 011 |
-|  | 7 | 103 097 | 110 095 | 116 911 | 125 169 |
-|  | 6 | 99 956 | 106 739 | 113 322 | 121 325 |
-|  | 5 | 96 818 | 103 382 | 110 527 | 117 482 |
-|  | 4 | 94 469 | 100 028 | 106 936 | 113 641 |
-|  | 3 | 91 327 | 96 672 | 103 350 | 110 590 |
-| Anlaufstufen | 2 | 88 185 | 94 109 | 99 758 | 106 749 |
-|  | 1 | 85 047 | 90 754 | 96 168 | 102 905 |
+| 2. Lohnmaximum | 27 | 137 084 | 146 464 | 156 660 | 167 726 |
+|  | 26 | 135 732 | 145 017 | 155 115 | 166 070 |
+|  | 25 | 134 380 | 143 572 | 153 570 | 164 414 |
+|  | 24 | 133 029 | 142 127 | 152 024 | 162 759 |
+| 1. Lohnmaximum | 23 | 131 677 | 140 680 | 150 479 | 161 104 |
+|  | 22 | 130 323 | 139 235 | 148 931 | 159 450 |
+|  | 21 | 128 971 | 137 792 | 147 385 | 157 795 |
+|  | 20 | 127 618 | 136 345 | 145 840 | 156 139 |
+|  | 19 | 126 263 | 134 899 | 144 291 | 154 483 |
+|  | 18 | 124 912 | 133 455 | 142 746 | 152 828 |
+|  | 17 | 123 561 | 132 008 | 141 200 | 151 173 |
+|  | 16 | 122 206 | 130 563 | 139 655 | 149 518 |
+|  | 15 | 120 853 | 129 116 | 138 109 | 147 863 |
+|  | 14 | 119 502 | 127 674 | 136 562 | 146 209 |
+|  | 13 | 118 147 | 126 228 | 135 018 | 144 553 |
+|  | 12 | 116 795 | 124 783 | 133 472 | 142 897 |
+|  | 11 | 115 442 | 123 337 | 131 926 | 141 241 |
+|  | 10 | 113 085 | 119 963 | 128 318 | 137 380 |
+|  | 9 | 109 927 | 116 590 | 124 709 | 133 516 |
+|  | 8 | 106 771 | 113 218 | 121 102 | 129 656 |
+|  | 7 | 103 612 | 110 645 | 117 496 | 125 795 |
+|  | 6 | 100 456 | 107 273 | 113 889 | 121 932 |
+|  | 5 | 97 302 | 103 899 | 111 080 | 118 069 |
+|  | 4 | 94 941 | 100 528 | 107 471 | 114 209 |
+|  | 3 | 91 784 | 97 155 | 103 867 | 111 143 |
+| Anlaufstufen | 2 | 88 626 | 94 580 | 100 257 | 107 283 |
+|  | 1 | 85 472 | 91 208 | 96 649 | 103 420 |
 
-## C. Vikariate, Lektionenansatz[^37]
+## C. Vikariate, Lektionenansatz[^38]
 
-<sup>1</sup> Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:[^7]
+<sup>1</sup> Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:[^37]
 
 | Anstellung | Lohn pro Unterrichtslektion in Franken |
 |---|---|
-| a. Lehrperson an Regelklassen auf der Kindergartenstufe | 83.98 |
-| b. Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik | 81.80 |
-| c. Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik | 87.29 |
-| d. . . .<sup>[^38]</sup> |  |
-| e. Lehrperson und Fachlehrperson an Regelklassen der Primarstufe | 87.29 |
-| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | 87.29 |
-| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | 87.29 |
-| h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 92.50 |
-| i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe | 92.50 |
-| j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 92.50 |
-| k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe | 92.50 |
-| l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 98.98 |
+| a. Lehrperson an Regelklassen auf der Kindergartenstufe | 84.40 |
+| b. Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik | 82.21 |
+| c. Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik | 87.73 |
+| d. . . .<sup>[^39]</sup> |  |
+| e. Lehrperson und Fachlehrperson an Regelklassen der Primarstufe | 87.73 |
+| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | 87.73 |
+| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | 87.73 |
+| h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 92.96 |
+| i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe | 92.96 |
+| j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 92.96 |
+| k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe | 92.96 |
+| l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 99.47 |
 
 <sup>2</sup> Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 1[^19]
 
@@ -740,11 +740,12 @@ Bei einer Anstellung an Regelklassen der Kindergartenstufe vor Inkraftsetzung de
 [^34]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
 [^35]: Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August 2001.
 [^36]: Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In Kraft seit 1. Dezember 2016.
-[^37]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^38]: Aufgehoben durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft seit 1. August 2017.
-[^39]: Vom Kantonsrat genehmigt am 25. September 2000.
-[^40]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
-[^41]: Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft seit 16. August 2008.
-[^42]: Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In Kraft seit 16. August 2008.
-[^43]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft seit 1. Januar 2011.
-[^44]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
+[^37]: Fassung gemäss RRB vom 1. November 2017 (OS 73, 20; ABl 2017-11-10). In Kraft seit 1. Januar 2018.
+[^38]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^39]: Aufgehoben durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^40]: Vom Kantonsrat genehmigt am 25. September 2000.
+[^41]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
+[^42]: Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft seit 16. August 2008.
+[^43]: Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^44]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^45]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
