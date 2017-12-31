@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20161001-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle finanze
 172.215.1
 
 (Org-DFF)
-del 17 febbraio 2010 (Stato 1° ottobre 2016)
+del 17 febbraio 2010 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale
@@ -174,8 +174,8 @@ mercati finanziari giusta l’articolo 1 LFINMA (art. 50 cpv. 1 LFINMA).
 responsabilità.
 3 Il DFF istruisce i ricorsi contro decisioni del Dipartimento federale di giustizia e
 
-polizia (DFGP) che non si fondano sul diritto in materia di personale federale
-(art. 75 cpv. 2 della LF del 20 dicembre 19686 sulla procedura amministrativa).
+polizia che non si fondano sul diritto in materia di personale federale (art. 75 cpv. 2
+della LF del 20 dicembre 19686 sulla procedura amministrativa).
 Art. 4
 
 Disposizioni comuni all’insieme delle unità amministrative
@@ -190,8 +190,8 @@ l’adempimento dei compiti loro affidati dalla legislazione federale.
 
 Capitolo 2:
 Unità amministrative dell’Amministrazione federale centrale
-Sezione 1: Segreteria generale, delegato federale al plurilinguismo
-e vigilanza interna7
+Sezione 1: Segreteria generale, delegato federale al plurilinguismo e
+vigilanza interna7
 Art. 5
 
 Segreteria generale8
@@ -236,8 +236,11 @@ d.9 mette a disposizione servizi logistici e coordina, d’intesa con gli uffici
 esigenze in materia di risorse all’interno del Dipartimento;
 dbis.10 decide in merito alla consegna degli averi non rivendicati che sono offerti
 alla Confederazione conformemente all’articolo 54 capoverso 2 dell’ordinanza del 30 aprile 201411 sulle banche;
-g.12 fornisce prestazioni amministrative alla Segreteria di Stato per le questioni
-finanziarie internazionali (SFI) e all’Organo strategia informatica della Confederazione;
+e.
+
+è competente per lo svolgimento dei compiti di cui all’articolo 3, per il disbrigo dei ricorsi del personale nel DFF (art. 35 della legge del 24 marzo
+200012 sul personale federale), nonché in generale per la consulenza giuridica a livello dipartimentale;
+
 f.
 
 fornisce alle unità amministrative del DFF prestazioni di sostegno in ambito
@@ -279,8 +282,7 @@ Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 201
 Introdotta dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta il n. I
 dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
 RS 952.02
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
+RS 172.220.1
 Nuovo testo giusta il n. 3 dell’all. all’O del 9 dic. 2011 sull’informatica
 nell’Amministrazione federale, in vigore dal 1° gen. 2012 (RU 2011 6093).
 Nuovo testo giusta il n. II 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014
@@ -316,8 +318,7 @@ in questioni doganali internazionali per quanto non siano oggetto di questioni d
 dell’economia (SECO);
 
 b.18 elabora le basi delle questioni finanziare, fiscali e monetarie internazionali,
-della politica dei mercati finanziari e della regolamentazione dei mercati
-finanziari;
+della politica dei mercati finanziari e della regolamentazione dei mercati finanziari;
 c.19 elabora atti normativi in ambito di questioni finanziarie, fiscali e monetarie
 internazionali, regolamentazione dei mercati finanziari e di assistenza amministrativa in materia fiscale;
 
@@ -479,7 +480,7 @@ a.
 24
 25
 
-l’Ufficio centrale di compensazione (UCC) comprese le seguenti unità:
+l’Ufficio centrale di compensazione comprese le seguenti unità:
 1. Finanze e registri centrali,
 2. Cassa federale di compensazione con la cassa di compensazione per gli
 assegni familiari,
@@ -857,7 +858,8 @@ obiettivi:
 a.
 
 provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 200835 sulla
-gestione immobiliare e la logistica della Confederazione (OILC), in particolare per gli spazi:
+gestione immobiliare e la logistica della Confederazione, in particolare per
+gli spazi:
 1. dell’Amministrazione federale,
 2. dell’Assemblea federale e dei Servizi del Parlamento,
 3. dei Tribunali federali,
@@ -942,10 +944,9 @@ offrire prestazioni anche a terzi.
 
 Sezione 9:38 Organo direzione informatica della Confederazione
 Art. 20a
-1 L’organo direzione informatica della Confederazione (ODIC) è un’unità ammini-
+1 L’ODIC è un’unità amministrativa secondo l’articolo 7 capoverso 1 lettera d in
 
-strativa secondo l’articolo 7 capoverso 1 lettera d in combinato disposto con
-l’articolo 7 capoverso 2 OLOGA.
+combinato disposto con l’articolo 7 capoverso 2 OLOGA.
 2 Esso è diretto dal delegato alla direzione informatica.
 3 Persegue i seguenti obiettivi:
 
@@ -964,6 +965,10 @@ b.
 promuovere, per mezzo delle tecnologie dell’informazione e della comunicazione, un’amministrazione efficiente, vicina ai cittadini ed economica nei
 governi e nelle amministrazioni pubbliche di tutta la Svizzera;
 
+c.
+
+sostenere l’esercizio sicuro di infrastrutture dell’informazione d’importanza
+vitale in Svizzera.
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
 (RU 2011 3787).
 [RU 2001 100, 2006 4291 IV, 2010 2631 all. n. 4. RU 2014 2887 art. 46]. Vedi ora l’O
@@ -975,12 +980,8 @@ dal 1° gen. 2012 (RU 2011 6093).
 13
 
 172.215.1
-c.
 
 Consiglio federale e Amministrazione federale
-
-sostenere l’esercizio sicuro di infrastrutture dell’informazione d’importanza
-vitale in Svizzera.
 
 4 Allo scopo di perseguire i suoi obiettivi, l’ODIC svolge in particolare i compiti e le
 
@@ -989,92 +990,21 @@ nell’Amministrazione federale.
 
 Capitolo 3:
 Unità amministrative dell’Amministrazione federale decentralizzata
-Sezione 1: Regìa federale degli alcool
-Art. 21
-
-Obiettivi e funzioni
-
-1 La Regìa federale degli alcool (RFA) persegue i seguenti obiettivi nel settore delle
-
-bevande distillate:
-a.
-
-procura alla Confederazione una parte delle entrate necessarie per finanziare
-i suoi compiti;
-
-b.
-
-garantisce l’approvvigionamento nazionale di alcol ad alta gradazione per
-scopi industriali o destinato alla produzione di bevande o di generi voluttuari;
-
-c.
-
-contribuisce alla promozione della salute, in particolare nel settore della tutela dei minori;
-
-2 Allo scopo di perseguire i suoi obiettivi, la RFA svolge in particolare le seguenti
-
-funzioni:
-a.
-
-rilascia concessioni a fabbricanti svizzeri;
-
-b.
-
-riscuote l’imposta sul consumo di bevande distillate destinate al consumo;
-
-c.
-
-applica le prescrizioni commerciali della legislazione sull’alcol;
-
-d.
-
-acquista, immagazzina e vende alcol ad alta gradazione;
-
-e. 40 …
-Art. 22
-
-Disposizioni particolari
-
-1 La RFA adempie i seguenti compiti particolari:
-
-39
-40
-
-14
-
-a.
-
-promuove, nell’applicazione della legislazione sull’alcol, lo scambio di informazioni e la collaborazione tra Uffici federali, Cantoni, economia e organizzazioni per la prevenzione;
-
-b.
-
-versa ai Cantoni la decima dell’alcol per scopi in ambito di prevenzione.
-
-RS 172.010.58
-Abrogata dal n. II 1 dell’O del 31 ago. 2011, con effetto dal 1° nov. 2011
-(RU 2011 4325).
-
-Organizzazione del DFF. O
-
-172.215.1
-
-2 Per il commercio dell’alcol ad alta gradazione gestisce il centro di profitto «Alco-
-
-suisse».
-3 Sotto il profilo amministrativo è aggregata all’AFD.41
+Sezione 1: ...
+Art. 21 e 2240
 
 Sezione 2: Autorità federale di vigilanza sui mercati finanziari
 Art. 23
 1 La FINMA è l’autorità che vigila sui mercati finanziari.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
-plinati nella LFINMA42.
+plinati nella LFINMA41.
 
 Sezione 3: Cassa pensioni della Confederazione PUBLICA
 Art. 24
 1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
 
-nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200643 su
+nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200642 su
 PUBLICA.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
@@ -1089,6 +1019,22 @@ Obiettivi e funzioni
 
 ria della Confederazione. Esso adempie i suoi compiti in modo autonomo e indipendente, nel quadro della legislazione.
 2 Mediante i suoi esami e pareri, esso coadiuva:
+39
+40
+41
+42
+
+14
+
+RS 172.010.58
+Abrogati dal n. II 4 dell’all. 2 all’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018
+(RU 2017 5161).
+RS 956.1
+RS 172.222.1
+
+Organizzazione del DFF. O
+
+172.215.1
 
 a.
 
@@ -1102,21 +1048,7 @@ il Parlamento nella sua alta vigilanza sull’Amministrazione e la giustizia.
 
 settore di controllo attribuitogli dalla legge con l’esame delle finanze a tutti i livelli
 dell’esecuzione del preventivo.
-
-41
-42
-43
-
-Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
-RS 956.1
-RS 172.222.1
-
-15
-
-172.215.1
 Art. 26
-
-Consiglio federale e Amministrazione federale
 
 Pareri all’attenzione del Consiglio federale
 
@@ -1133,25 +1065,59 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 200044 sull’organizzazione del Dipartimento federale
+Ordinanza dell’11 dicembre 200043 sull’organizzazione del Dipartimento federale
 delle finanze è abrogata.
 Art. 29
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
+Art. 29a44
+
+Disposizioni transitorie della modifica del 15 settembre 2017
+
+Fino all’entrata in vigore degli articoli 27, 38, 52, 71 e 76b della modifica del
+30 settembre 201645 della legge del 2 giugno 193246 sull’alcool (LAlc), l’AFD
+svolge tutti i compiti previsti nella legislazione sull’alcol, con le seguenti eccezioni:
+
+43
+44
+45
+46
+
+a.
+
+le autorizzazioni secondo l’articolo 27 capoverso 2 LAlc sono rilasciate dalla Regìa federale degli alcool (RFA);
+
+b.
+
+la RFA sorveglia l’impiego delle bevande distillate che essa vende ai titolari
+di licenze;
+
+c.
+
+la RFA gestisce l’azienda di Schachen, nel Cantone di Lucerna, e conclude
+tutti i negozi giuridici ad essa connessi.
+
+[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
+5363 all. n. 2]
+Introdotto dal n. II 4 dell’all. 2 all’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018
+(RU 2017 5161).
+RU 2017 777
+RS 680
+
+15
+
+172.215.1
 Art. 30
+
+Consiglio federale e Amministrazione federale
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
-44
-
 16
-
-[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
-5363 all. n. 2]
 
 Organizzazione del DFF. O
 
@@ -1160,10 +1126,9 @@ Allegato
 (art. 29)
 
 Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-…45
+…47
 
-45
+47
 
 Le mod. possono essere consultate alla RU 2010 635.
 
