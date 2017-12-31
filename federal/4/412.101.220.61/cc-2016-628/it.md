@@ -4,8 +4,8 @@ sr: "412.101.220.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/628"
 title: "Ordinanza della SEFRI del 18 ottobre 2016 sulla formazione professionale di base Macellaia-salumiera/Macellaio-salumiere con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-628-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-628-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale di base
 
 Macellaia-salumiera/Macellaio-salumiere
 con certificato federale di formazione pratica (CFP)
-del 18 ottobre 2016 (Stato 1° gennaio 2017)
+del 18 ottobre 2016 (Stato 1° gennaio 2018)
 
 21812
 
@@ -25,14 +25,12 @@ Fleischfachassistentin EBA/Fleischfachassistent EBA
 Bouchère-charcutière AFP/ Boucher-charcutier AFP
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con la Segreteria di Stato dell’economia,
-visto l’articolo 19 della legge federale del 13 dicembre 20021 sulla formazione
-professionale (LFPr);
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
 visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
 professionale (OFPr);
 visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
 dei giovani lavoratori (OLL 5),
-ordina:
+ordina:4
 
 Sezione 1: Oggetto, orientamenti e durata
 Art. 1
@@ -67,6 +65,9 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nuovo testo giusta il n. I 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
+delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 1
 
@@ -177,24 +178,24 @@ obbligatorio per tutte le persone in formazione. Inoltre, a seconda dell’orien
 
 Sezione 3:
 Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
-1 All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone
+Art. 55
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
 e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi
-tre settori.
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di forma-
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-zione e considerate nelle procedure di qualificazione.
+considerate nelle procedure di qualificazione.
 3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
 sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
 economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
 
-formazione in conformità con il loro stato di formazione per le attività qui di seguito
-elencate:
+5
+
+Nuovo testo giusta il n. II 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 3
 
@@ -202,44 +203,16 @@ elencate:
 
 Istruzione professionale
 
-a.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-lavori che superano obiettivamente le capacità fisiche o psichiche dei
-giovani;
-
-b.
-
-lavori che espongono i giovani ad agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio
-20054 sui prodotti chimici o frasi H secondo la versione del regolamento
-(CE) n. 1272/20085 citata nell’allegato 2 numero 1 dell’ordinanza del 5 giugno 20156 sui prodotti chimici: può provocare sensibilizzazione per contatto
-con la pelle (designazione «S» secondo la lista «Valori limite d’esposizione
-sui posti di lavoro»; R43 / H317);
-
-c.
-
-lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di
-infortuni che presumibilmente i giovani, per scarsa consapevolezza della
-sicurezza o per scarsa esperienza o formazione, non possono riconoscere o
-evitare;
-
-d.
-
-lavori che comportano un notevole pericolo d’incendio, di esplosione,
-d’infortunio, di malattia o d’intossicazione;
-
-e.
-
-lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori che implicano una forte esposizione al rumore;
-
-f.
-
-macellazione industriale di animali.
-
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro
-e la protezione della salute.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
 Sezione 4:
 Durata della formazione in ciascun luogo di formazione e lingua
@@ -251,27 +224,6 @@ di formazione equivalenti
 
 La formazione professionale pratica in azienda comprende in media quattro giornate
 alla settimana per tutta la durata della formazione professionale di base.
-
-4
-5
-
-6
-
-4
-
-[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91]
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
-16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
-sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e
-che reca modifica al regolamento (CE) n. 1907/2006.
-RS 813.11
-
-412.101.220.61
-
-Formazione professionale di base
-Macellaia-salumiera/Macellaio-salumiere con CFP. O della SEFRI
-
 Art. 7
 
 Scuola professionale
@@ -340,10 +292,18 @@ Totale delle lezioni
 
 tenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di
 formazione in un campo di competenze operative.
+
+4
+
+412.101.220.61
+
+Formazione professionale di base
+Macellaia-salumiera/Macellaio-salumiere con CFP. O della SEFRI
+
 3 Per
 
 gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
 la scuola professionale.
@@ -358,16 +318,6 @@ Corsi interaziendali
 
 1 I corsi interaziendali comprendono sette giornate di otto ore.
 2 Le giornate e i contenuti sono ripartiti in due corsi come segue:
-
-7
-
-RS 412.101.241
-
-5
-
-412.101.220.61
-
-Istruzione professionale
 
 Produzione e
 trasformazione
@@ -425,34 +375,32 @@ approvato dalla SEFRI.
 
 a.
 
+6
+
 contiene il profilo di qualificazione, che comprende:
 1. il profilo professionale,
-2. la tabella delle competenze operative e dei relativi campi,
-3. il livello richiesto per la professione;
 
+RS 412.101.241
+
+5
+
+412.101.220.61
+2.
+3.
 b.
+
+Istruzione professionale
+
+la tabella delle competenze operative e dei relativi campi,
+il livello richiesto per la professione;
 
 riporta i contenuti della formazione di base e le disposizioni relative alla
 sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun
 luogo di formazione.
 
-3 Al piano di formazione sono allegati:
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
-6
-
-a.
-
-l’elenco degli strumenti per la promozione della qualità della formazione
-professionale di base con indicazione del centro di distribuzione;
-
-b.
-
-le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
-
-Formazione professionale di base
-Macellaia-salumiera/Macellaio-salumiere con CFP. O della SEFRI
-
-412.101.220.61
+qualità della formazione professionale di base con indicazione del centro di distribuzione.7
 
 Sezione 6:
 Requisiti minimi per i formatori e numero massimo di persone
@@ -502,6 +450,18 @@ formazione in più.
 
 cato federale di formazione pratica o di una qualifica equivalente nel campo della
 persona in formazione.
+7
+
+6
+
+Nuovo testo giusta il n. III 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+Formazione professionale di base
+Macellaia-salumiera/Macellaio-salumiere con CFP. O della SEFRI
+
+412.101.220.61
+
 4 Nelle aziende che possono impiegare solo una persona in formazione una seconda
 
 persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
@@ -517,13 +477,6 @@ Documentazione dell’apprendimento
 
 una documentazione dell’apprendimento in cui annota regolarmente i principali
 lavori eseguiti in relazione alle competenze operative da acquisire.
-
-7
-
-412.101.220.61
-
-Istruzione professionale
-
 2 Il formatore controlla e firma la documentazione dell’apprendimento almeno una
 
 volta al semestre. La discute con la persona in formazione almeno una volta al
@@ -561,24 +514,193 @@ Documentazione delle prestazioni nei corsi interaziendali
 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
 formazione mediante controlli delle competenze.
 
-Sezione 8: Procedure di qualificazione
-Art. 16 a 218
+7
 
-Sezione 9: Attestazioni e titolo
-Art. 229
+412.101.220.61
+
+Istruzione professionale
+
+Sezione 8:8 Procedure di qualificazione
+Art. 16
+
+Ammissione
+
+È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+a.
+
+secondo le disposizioni della presente ordinanza;
+
+b.
+
+in un istituto di formazione riconosciuto dal Cantone; o
+
+c.
+
+al di fuori di un ciclo di formazione regolamentato, se:
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno due anni nel campo
+del macellaio-salumiere CFP, e
+3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
+qualificazione.
+
+Art. 17
+
+Oggetto
+
+Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze
+operative di cui all’articolo 4.
+Art. 18
+
+Durata e svolgimento della procedura di qualificazione
+con esame finale
+
+1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
+indicato, le competenze operative dei seguenti campi di qualificazione:
+
+a.
+
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di
+8 ore. L’esame per questo campo di qualificazione ha luogo verso la fine
+della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa
+come ausilio la consultazione della documentazione dell’apprendimento e
+dei corsi interaziendali. Il campo di qualificazione comprende le competenze
+operative e i relativi campi sottoelencati con le seguenti ponderazioni:
+Voce
+
+Campi di competenze operative
+
+Ponderazione
+
+1
+
+Trasformazione della carne
+Garanzia della sostenibilità e degli obiettivi di qualità
+Campo di competenze operative specifico dell’orientamento
+
+60 %
+
+2
+
+b.
 
 8
 9
 
 8
 
-In vigore dal 1° gen. 2019.
-In vigore dal 1° gen. 2019.
+40 %
+
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20069 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+Entra in vigore il 1° gennaio 2019
+RS 412.101.241
 
 Formazione professionale di base
 Macellaia-salumiera/Macellaio-salumiere con CFP. O della SEFRI
 
 412.101.220.61
+
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
+
+d’esame.
+Art. 19
+
+Superamento, calcolo e ponderazione delle note
+
+1 La procedura di qualificazione con esame finale è superata se:
+
+a.
+
+per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4; e
+
+b.
+
+la nota complessiva raggiunge almeno il 4.
+
+2 La nota complessiva è data dalla media, arrotondata a un decimale, della somma
+
+delle note ponderate dei singoli campi di qualificazione dell’esame finale e della
+nota ponderata dei luoghi di formazione.
+3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
+
+della somma delle quattro pagelle semestrali relative all’insegnamento delle conoscenze professionali.
+4 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+cultura generale: 20 per cento;
+
+c.
+
+nota dei luoghi di formazione: 30 per cento.
+
+Art. 20
+
+Ripetizioni
+
+1 La
+
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr.
+
+2 Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
+
+professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno
+due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di
+formazione fanno stato solo le nuove note.
+4 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazienda-
+
+li, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi
+interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato
+solo le nuove note.
+Art. 21
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
+viene meno la nota dei luoghi di formazione.
+2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 80 per cento;
+9
+
+412.101.220.61
+b.
+
+Istruzione professionale
+
+cultura generale: 20 per cento.
+
+Sezione 9:10 Attestazioni e titolo
+Art. 22
+1 Chi ha superato la procedura di qualificazione consegue il certificato federale di
+
+formazione pratica (CFP).
+2 Il certificato federale di formazione pratica conferisce il diritto di avvalersi del
+
+titolo legalmente protetto di «macellaia-salumiera CFP/macellaio-salumiere CFP».
+3 Se il certificato federale di formazione pratica è stato conseguito mediante proce-
+
+dura di qualificazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota dei luoghi di formazione.
 
 Sezione 10: Sviluppo della qualità e organizzazione
 Art. 23
@@ -610,7 +732,7 @@ almeno un rappresentante della Confederazione e uno dei Cantoni.
 3 Gli
 
 orientamenti e gli indirizzi professionali dell’ordinanza della SEFRI del
-18 ottobre 201610 sulla formazione professionale di base Macellaia-salumiera AFC/
+18 ottobre 201611 sulla formazione professionale di base Macellaia-salumiera AFC/
 Macellaio-salumiere con attestato federale di capacità (AFC) devono essere rappresentati.
 
 4 La Commissione si autocostituisce.
@@ -618,12 +740,24 @@ Macellaio-salumiere con attestato federale di capacità (AFC) devono essere rapp
 
 a.
 
+10
+11
+
+10
+
 verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla
 formazione professionale di base e il piano di formazione in relazione agli
+Entra in vigore il 1° gennaio 2019
+RS 412.101.220.62
+
+Formazione professionale di base
+Macellaia-salumiera/Macellaio-salumiere con CFP. O della SEFRI
+
+412.101.220.61
+
 sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene
 conto di eventuali nuovi aspetti organizzativi della formazione professionale
 di base;
-
 b.
 
 chiede alla competente organizzazione del mondo del lavoro di presentare
@@ -650,17 +784,6 @@ Organizzazione e responsabili dei corsi interaziendali
 1 È responsabile dei corsi interaziendali l’Unione professionale svizzera della carne
 
 (UPSC).
-
-10
-
-RS 412.101.220.62
-
-9
-
-412.101.220.61
-
-Istruzione professionale
-
 2 In collaborazione con le organizzazioni del mondo del lavoro competenti, i Can-
 
 toni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli
@@ -677,7 +800,7 @@ Art. 25
 
 Abrogazione di un altro atto normativo e revoca di un’approvazione
 
-1 È abrogata l’ordinanza della SEFRI del 22 agosto 200711 sulla formazione profes-
+1 È abrogata l’ordinanza della SEFRI del 22 agosto 200712 sulla formazione profes-
 
 sionale di base Addetta di macelleria/Addetto di macelleria con certificato federale
 di formazione pratica (CFP).
@@ -691,6 +814,16 @@ Disposizioni transitorie
 1 Le persone che hanno iniziato la formazione di addetto di macelleria prima del
 
 1° gennaio 2017 la portano a termine in base al diritto anteriore.
+12
+
+[RU 2007 7025]
+
+11
+
+412.101.220.61
+
+Istruzione professionale
+
 2 Chi ripete la procedura di qualificazione con esame finale per addetto di macelleria
 
 entro il 31 dicembre 2020 viene valutato, su richiesta, in base al diritto anteriore.
@@ -703,8 +836,4 @@ Entrata in vigore
 
 (art. 16–22) entrano in vigore il 1° gennaio 2019.
 
-11
-
-10
-
-[RU 2007 7025]
+12
