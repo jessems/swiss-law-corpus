@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/92538/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/92542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung
-vom 11. Dezember 2007 (Stand 1. Januar 2016)
+Invalidenversicherung (TG ELV) *
+vom 11. Dezember 2007 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -92,8 +92,8 @@ RRV Ergänzungsleistungen zur AHV/IV
 Anerkannte Heime
 1 Anerkannte Heime im Kanton Thurgau im Sinne von Artikel 25a Absatz 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)1) sind:
 1.
-Einrichtungen, die auf der Spitalliste gemäss § 29 KVG 2) und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die
-Krankenversicherung3) aufgeführt sind;
+Einrichtungen, die auf der Spitalliste gemäss § 29 TG KVG 2) und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über
+die Krankenversicherung3) aufgeführt sind;
 2.
 Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)4);
 3.
@@ -110,11 +110,11 @@ Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung,
 Spitalschulung und spezielle Unterstützungsangebote 6).
 § 6
 Maximal anrechenbare Tagestaxe *
-1a Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von
-Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu
-leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau
-geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages
-der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. *
+1a Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Altersoder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an
+die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im
+Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach
+Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden
+Kosten. *
 1 Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim
 werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: *
 1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
@@ -122,8 +122,7 @@ Fr. 205.–
 2. * andere Pflegefamilie:
 Fr. 85.–
 3. * …
-4. * von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot:
-Fr. 120.–
+
 1)
 2)
 3)
@@ -144,9 +143,11 @@ SR 211.222.338
 
 RRV Ergänzungsleistungen zur AHV/IV
 
-5. *
+4. *
 
-Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
+von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot:
+Fr. 120.–
+5. * Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
 Fr. 135.–
 6. * …
 7. * Frauen-/Männerhaus
@@ -172,12 +173,8 @@ Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Ver
 
 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
 § 9
-Spitexorganisationen
-1 Kosten von nach Artikel 51 KVV2) anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
-§ 9a *
-Eigenanteil an ambulante Pflegeleistungen
-1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags
-des Krankenversicherers verbleibenden Kosten.
+Anerkannte ambulante Organisationen *
+1 Bei den vom Kanton oder der Gemeinde anerkannten Organisationen der ambulanten Hilfe, Pflege und Betreuung zu Hause handelt es sich grundsätzlich um Organisationen gemäss § 22 TG KVG2). *
 
 1)
 2)
@@ -185,20 +182,24 @@ des Krankenversicherers verbleibenden Kosten.
 4
 
 SR 831.101
-SR 832.102
+832.1
 
 RRV Ergänzungsleistungen zur AHV/IV
 
 831.31
 
+§ 9a *
+Eigenanteil an ambulante Pflegeleistungen
+1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags
+des Krankenversicherers verbleibenden Kosten.
 § 10
 Direkt angestelltes Personal
 1 Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder
-schwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht
-durch eine anerkannte Spitexorganisation erbracht werden kann.
-2 Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten Fall nicht
-von einer anerkannten Spitexorganisation erbracht werden kann, sowie das Anforderungsprofil und den maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht
-vergütet. *
+schwere Hilflosigkeit nur für den Teil der Hilfe, Pflege und Betreuung vergütet, der
+nicht durch eine anerkannte ambulante Organisation erbracht werden kann. *
+2 Das Amt für Gesundheit nimmt Stellung zur Hilfe, Pflege und Betreuung, die im
+konkreten Fall nicht von einer anerkannten ambulanten Organisation erbracht werden kann, sowie zum Anforderungsprofil und maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person. Wird das
+Amt für Gesundheit nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. *
 3 Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig
 den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um
 Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle über
@@ -206,7 +207,10 @@ die Ablehnung des Assistenzbeitrages beizulegen. *
 § 11
 
 Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft *
-1 Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: *
+1 Kosten für Hilfe, Pflege und Betreuung von zu Hause wohnenden Bezügerinnen
+und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere
+Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in
+faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: *
 1.
 nicht in der EL-Berechnung eingeschlossen sind und
 2. * durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
@@ -215,10 +219,9 @@ AHV-Altersrente beziehen.
 2 Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit
 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 3 Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin
-oder den Partner in faktischer Lebensgemeinschaft, Spitexorganisationen oder Dritte
-werden nicht zusätzlich vergütet. *
-4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Gesundheitsamt die
-Kosten geprüft und genehmigt hat. *
+oder den Partner in faktischer Lebensgemeinschaft, anerkannte ambulante Organisationen oder Dritte werden nicht zusätzlich vergütet. *
+4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Amt für Gesundheit die
+Kosten geprüft und Stellung genommen hat. *
 
 5
 
@@ -227,39 +230,31 @@ Kosten geprüft und genehmigt hat. *
 RRV Ergänzungsleistungen zur AHV/IV
 
 § 12
-Tagesstrukturen
+Tagesstätten und andere anerkannte ambulante Organisationen *
 1 Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von
-Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen1) oder in Tagesstrukturen von anerkannten Heimen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25 Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
+Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50.– und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100.– pro Tag vergütet, sofern die Notwendigkeit der
+Beanspruchung im Einzelfall ärztlich bescheinigt ist. *
 2 Keine Kosten werden vergütet:
 1.
 bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro Monat;
 2.
 bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2).
+§ 12a * Anerkannte gemeinnützige Entlastungsdienste
+1 Kosten für Hilfe und Betreuung durch anerkannte gemeinnützige Entlastungsdienste werden höchstens für 32 Stunden pro Monat vergütet. Bei einem abgestuften Tarif
+wird nur der tiefste Tarif angerechnet, jedoch höchstens Fr. 35.– pro Stunde und
+Haushalt.
 § 13
 Haushaltshilfe
-1 Kosten für die notwendige Hilfe und Betreuung im Haushalt durch anerkannte Spitexorganisationen werden vergütet. Bei einem abgestuften Tarif wird nur der tiefste
-Tarif angerechnet, höchstens jedoch 25 Franken pro Stunde und Haushalt. *
-2 Kosten für die notwendige Hilfe und Betreuung im Haushalt werden mit höchstens
-25 Franken pro Stunde und Haushalt und 4 800 Franken pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person
-erbracht wird, welche: *
+1 Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich
+bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25.– pro Stunde und Haushalt. *
+2 Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der
+Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25.– pro
+Stunde und Haushalt und Fr. 4 800.– pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird,
+welche: *
 1.
 nicht im gleichen Haushalt lebt oder
-2.
-nicht über eine anerkannte Spitexorganisation eingesetzt wird.
-§ 14
-Begleitetes oder betreutes Wohnen
-1 Die Kosten für begleitetes oder betreutes Wohnen zu Hause werden mit höchstens
-25 Franken pro Stunde und 4 800 Franken pro Jahr vergütet, wenn die Begleitung
-oder Betreuung durch eine von der kantonalen Ausgleichskasse anerkannte Organi sation erfolgt.
-2 Die Kosten für die Bereitstellung von Grundleistungen für begleitetes oder betreutes Wohnen zu Hause werden zusätzlich mit höchstens 3 600 Franken pro Jahr und
-Wohnung vergütet, wenn: *
-1.
-die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
-2.
-das Heim die Richtlinien des Kantons für begleitetes oder betreutes Wohnen
-erfüllt und
-3.
-die Notwendigkeit im Einzelfall ärztlich bescheinigt ist.
+2. * nicht über eine anerkannte ambulante Organisation eingesetzt wird.
+
 1)
 2)
 
@@ -272,9 +267,24 @@ RRV Ergänzungsleistungen zur AHV/IV
 
 831.31
 
+§ 14
+Begleitetes Wohnen *
+1 Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50.– pro
+Stunde und Fr. 9 600.– pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. *
+2 … *
+§ 14a * Betreutes Wohnen
+1 Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu
+Hause werden mit höchstens Fr. 8 400.– pro Jahr und Wohnung vergütet, wenn:
+1.
+die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
+2.
+das Heim die Weisungen des Departementes für Finanzen und Soziales betreffend die Bewilligung und den Betrieb von Einrichtungen für pflegebedürftige
+Menschen (Pflegeheime) erfüllt und
+3.
+die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist.
 § 15
 Anrechnung der Hilflosenentschädigung
-1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG3), so
+1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG1), so
 wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den
 Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag
 nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
@@ -296,22 +306,7 @@ Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig
 ist;
 3.
 Nachtstühle bei zu Hause lebenden Personen.
-2 Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
-besteht zudem bei Hilfsmitteln:
-1.
-die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
-Altersversicherung aufgeführt sind und
-2.
-an welche die AHV einen Kostenbeitrag geleistet hat.
-§ 17
-Leihweise Abgabe
-1 Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
-von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
-§ 18
-Reparaturen, Anpassungen und Erneuerungen
-1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-
-3)
+1)
 
 SR 831.30
 
@@ -321,6 +316,22 @@ SR 831.30
 
 RRV Ergänzungsleistungen zur AHV/IV
 
+Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
+besteht zudem bei Hilfsmitteln:
+1.
+die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
+Altersversicherung aufgeführt sind und
+2.
+an welche die AHV einen Kostenbeitrag geleistet hat.
+2
+
+§ 17
+Leihweise Abgabe
+1 Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
+von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
+§ 18
+Reparaturen, Anpassungen und Erneuerungen
+1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
 § 19
 Verhältnis zu Leistungen anderer Versicherungen
 1 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
@@ -342,6 +353,12 @@ Diäten
 weder in einem Heim noch Spital leben, werden mit höchstens 2 400 Franken pro
 Jahr vergütet.
 
+8
+
+RRV Ergänzungsleistungen zur AHV/IV
+
+831.31
+
 6. Schlussbestimmung
 § 22
 Inkrafttreten
@@ -349,9 +366,9 @@ Inkrafttreten
 
 1)
 
-8
-
 vom Bund genehmigt am 10. März 2008.
+
+9
 
 831.31
 
@@ -360,6 +377,7 @@ RRV Ergänzungsleistungen zur AHV/IV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 3 Abs. 2
 § 4 Abs. 1, 3.
 § 4 Abs. 1, 3.
@@ -374,6 +392,7 @@ Erlass
 § 5a Abs. 2
 § 5b
 §6
+§ 6 Abs. 1a
 § 6 Abs. 1a
 § 6 Abs. 1
 § 6 Abs. 1
@@ -399,11 +418,12 @@ Erlass
 6.3.
 § 6 Abs. 1, 6.,
 6.3.
-§ 6 Abs. 1, 6.,
-6.4.
+
+10
 
 Beschluss
 11.12.2007
+05.12.2017
 28.10.2014
 27.11.2012
 03.12.2013
@@ -419,6 +439,7 @@ Beschluss
 28.10.2014
 28.10.2014
 10.11.2015
+05.12.2017
 27.11.2012
 10.11.2015
 14.12.2010
@@ -435,6 +456,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2008
+01.01.2018
 01.01.2015
 01.01.2013
 01.01.2014
@@ -450,6 +472,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2016
+01.01.2018
 01.01.2013
 01.01.2016
 01.01.2011
@@ -469,6 +492,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -487,6 +511,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -497,6 +522,7 @@ eingefügt
 
 Amtsblatt
 ABl. 50/2007
+49/2017
 44/2014
 48/2012
 49/2013
@@ -512,6 +538,7 @@ ABl. 50/2007
 44/2014
 44/2014
 46/2015
+49/2017
 48/2012
 46/2015
 50/2010
@@ -565,19 +592,14 @@ eingefügt
 geändert
 
 48/2012
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-50/2010
-
-9
 
 831.31
+
+RRV Ergänzungsleistungen zur AHV/IV
+
 Element
+§ 6 Abs. 1, 6.,
+6.4.
 § 6 Abs. 1, 6.,
 6.4.
 § 6 Abs. 1, 7.
@@ -588,34 +610,55 @@ Element
 § 6 Abs. 2
 § 6 Abs. 2
 § 7 Abs. 3
+§9
+§ 9 Abs. 1
 § 9a
+§ 10 Abs. 1
+§ 10 Abs. 2
 § 10 Abs. 2
 § 10 Abs. 3
 § 11
+§ 11 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 1, 2.
 § 11 Abs. 1, 3.
 § 11 Abs. 3
 § 11 Abs. 3
+§ 11 Abs. 3
 § 11 Abs. 4
+§ 11 Abs. 4
+§ 12
+§ 12 Abs. 1
+§ 12a
+§ 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 2, 2.
+§ 14
+§ 14 Abs. 1
 § 14 Abs. 2
-
-10
-
-RRV Ergänzungsleistungen zur AHV/IV
+§ 14 Abs. 2
+§ 14a
 
 Beschluss
-27.11.2012
+14.12.2010
 
 Inkrafttreten
-01.01.2013
+01.01.2011
 
 Änderung
-geändert
+eingefügt
 
 Amtsblatt
+50/2010
+
+27.11.2012
+
+01.01.2013
+
+geändert
+
 48/2012
 
 14.12.2010
@@ -641,67 +684,137 @@ eingefügt
 27.11.2012
 10.11.2015
 14.12.2010
+05.12.2017
+05.12.2017
 27.11.2012
+05.12.2017
 27.11.2012
+05.12.2017
 27.11.2012
 03.12.2013
 03.12.2013
+05.12.2017
 28.10.2014
 28.10.2014
 14.12.2010
 03.12.2013
+05.12.2017
 14.12.2010
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
 14.12.2010
+05.12.2017
 14.12.2010
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
 14.12.2010
+05.12.2017
+05.12.2017
 
 01.01.2013
 01.01.2016
 01.01.2011
+01.01.2018
+01.01.2018
 01.01.2013
+01.01.2018
 01.01.2013
+01.01.2018
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2015
 01.01.2015
 01.01.2011
 01.01.2014
+01.01.2018
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2011
+01.01.2018
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2011
+01.01.2018
+01.01.2018
 
 eingefügt
 geändert
 geändert
+Titel geändert
+geändert
 eingefügt
+geändert
+geändert
 geändert
 eingefügt
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 48/2012
 46/2015
 50/2010
+49/2017
+49/2017
 48/2012
+49/2017
 48/2012
+49/2017
 48/2012
 49/2013
 49/2013
+49/2017
 44/2014
 44/2014
 50/2010
 49/2013
+49/2017
 50/2010
+49/2017
+49/2017
+49/2017
+49/2017
 50/2010
+49/2017
 50/2010
+49/2017
+49/2017
+49/2017
+49/2017
 50/2010
+49/2017
+49/2017
+
+11
