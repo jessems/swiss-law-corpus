@@ -4,8 +4,8 @@ sr: "171.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 lang: "en"
-version: "2015-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20151130/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20151130-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Standing Orders of the National Council
 (SO-NC)
-of 3 October 2003 (Status as of 30 November 2015)
+of 3 October 2003 (Status as of 1 January 2018)
 
 The National Council,
 on the basis of Article 36 of the Parliament Act of 13 December 20021 (ParlA),
@@ -23,7 +23,7 @@ and having considered the report of the Political Institutions Committee of the
 National Council dated 10 April 20032,
 decrees:
 
-Chapter 1:
+Chapter 1
 
 Constitution
 
@@ -87,9 +87,9 @@ Federal Assembly
 
 Oldest member
 
-1 The Oldest Member is the council member who has served the longest uninterrup-
+1 The Oldest Member is the council member who has served the longest uninterrupt-
 
-ted term. If two or more members of the Council have served the same term, the
+ed term. If two or more members of the Council have served the same term, the
 older member shall take precedence.
 2 The Council Bureau for the previous legislative period shall designate the Oldest
 
@@ -161,8 +161,8 @@ promise”.
 
 Standing Orders of the National Council
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Organs
 President and Presiding College
@@ -211,9 +211,9 @@ represent the Council in its external dealings.
 
 2 If the President is unable to chair the meeting, or wishes by way of exception to
 participate in a debate, he or she shall be replaced provisionally by the First VicePresident, or if need be by the Second Vice-President.
-3 If neither Vice-President is able to chair the meeting, the presidency shall be assu-
+3 If neither Vice-President is able to chair the meeting, the presidency shall be as-
 
-med by the following persons in this order:
+sumed by the following persons in this order:
 a.
 
 a predecessor; if more than one is present in the Council, the council member who more recently exercised the office shall take precedence;
@@ -245,7 +245,7 @@ bers.
 
 Federal Assembly
 
-Section 2:
+Section 2
 
 The Bureau
 
@@ -328,7 +328,9 @@ members of the council if the Tellers and their replacements are impeded;
 
 i.
 
-examines whether incompatibilities exist under Article 14 ParlA, and, if necessary, proposes that the Council confirm the existence of any incompatibility;
+examines whether incompatibilities exist under Article 14 ParlA, and, if
+necessary, proposes that the Council confirm the existence of any incompatibility;
+
 SR 161.1
 
 171.13
@@ -343,7 +345,7 @@ handles all other issues of organisation and procedure in the Council.
 
 matters concerning paragraph 1 letters b, c, and e.
 
-Section 3:
+Section 3
 
 Committees and Delegations
 
@@ -456,7 +458,8 @@ a.8 the total number of seats on the standing committees under Article 10 sectio
 abis.9 the seats on further individual committees;
 b.
 
-the seats accorded to the National Council on a committee of the United Federal Assembly or on a joint committee of both Councils;
+the seats accorded to the National Council on a committee of the United
+Federal Assembly or on a joint committee of both Councils;
 
 c.
 
@@ -513,8 +516,8 @@ Term of office
 
 1 The term of office of all committee members is four years, subject to contrary
 
-provisions contained in the Parliament Act or in an ordinance of the Federal Assembly. It ends at the latest with the total renewal of the committees in the first
-session of the new legislative period. Re-election is possible.
+provisions contained in the Parliament Act or in an ordinance of the Federal Assembly. It ends at the latest with the total renewal of the committees in the first session
+of the new legislative period. Re-election is possible.
 2 The term of office for presidents and vice-presidents of the standing committees is
 
 two years. It ends at the latest with the total renewal of the committees in the first
@@ -580,8 +583,8 @@ also nominate additional members of a different language group to speak on the
 same subject. The committee president only acts as rapporteur in exceptional cases.
 2 If there are several rapporteurs for the same item of business, they shall divide the
 
-work by topic. A repetition of reports in a different official language shall be
-avoided unless the matter is of great importance or complex. The introductory speech is limited to the main points of the matter.
+work by topic. A repetition of reports in a different official language shall be avoided unless the matter is of great importance or complex. The introductory speech is
+limited to the main points of the matter.
 3 The committee may deliver a written report to the Council. A written report is
 
 required if no other official explanatory document exists, or if the written procedure
@@ -610,10 +613,10 @@ Standing Orders of the National Council
 
 171.13
 
-Chapter 3: Procedure
-Section 1:
-Preliminary Examination, Allocation and Examination of Items of
-Business
+Chapter 3 Procedure
+Section 1
+Preliminary Examination, Allocation and Examination
+of Items of Business
 Art. 21
 
 Preliminary examination
@@ -641,9 +644,9 @@ e.
 
 other items of business for consideration stipulated by law or by this order.
 
-2 A procedural request may be subjected to preliminary examination if the respon-
+2 A procedural request may be subjected to preliminary examination if the responsi-
 
-sible committee or the Council so decides.
+ble committee or the Council so decides.
 3 …13
 
 Art. 22
@@ -667,9 +670,9 @@ Examination of formal legality
 
 Council or parliamentary group shall be examined for its formal legality by the
 President on its submission.
-2 The evaluation of formal legality of further items of business submitted in ac-
+2 The evaluation of formal legality of further items of business submitted in accord-
 
-cordance with Article 71 ParlA is only conducted by the President if a corresponding
+ance with Article 71 ParlA is only conducted by the President if a corresponding
 proposal is made. If the item of business is pending in the Federal Assembly, the
 President of the Council of States shall be consulted.
 3 If an item of business is declared inadmissible by the President, the author may
@@ -700,7 +703,8 @@ before they are due to come before the Council; this rule does not apply to legi
 
 item of business from the session programme.
 
-Section 2: Items of Business and Procedure
+Section 2
+Items of Business and Procedure
 a. Parliamentary Initiatives and Procedural Requests
 Art. 25
 
@@ -729,9 +733,9 @@ Art. 28
 
 Procedure in the Council, General provisions15
 
-1 During every ordinary session at least eight hours shall be given over to the preli-
+1 During every ordinary session at least eight hours shall be given over to the prelim-
 
-minary examination of parliamentary initiatives and the consideration of procedural
+inary examination of parliamentary initiatives and the consideration of procedural
 requests (excluding procedural requests declared urgent). If in exceptional cases it is
 not possible to allot eight hours to these matters over the course of a session, the
 time dedicated to such matters shall be extended in the next session.16
@@ -784,15 +788,14 @@ Preliminary examination of parliamentary initiatives in the Council
 has been allocated to the committee for preliminary examination, the committee
 shall decide within a year whether it intends to endorse the initiative or propose that
 the Council should not endorse it.
-2 If the committee proposes that the Council should endorse a parliamentary initiati-
+2 If the committee proposes that the Council should endorse a parliamentary initia-
 
-ve, the Council shall consider the initiative at the latest in the second ordinary session following submission of the committee’s proposal.
-3 If
+tive, the Council shall consider the initiative at the latest in the second ordinary
+session following submission of the committee’s proposal.
+3 If the Council of States endorses a parliamentary initiative, the Council shall con-
 
-the Council of States endorses a parliamentary initiative, the Council shall
-consider the initiative no later than in the second ordinary session following the
-decision of the Council of States.
-
+sider the initiative no later than in the second ordinary session following the decision
+of the Council of States.
 4 ... 21
 
 17
@@ -845,8 +848,7 @@ Urgent treatment
 
 a.
 
-in the case of an interpellation, the Bureau, unless the Council decides
-otherwise;
+in the case of an interpellation, the Bureau, unless the Council decides otherwise;
 
 b.
 
@@ -962,9 +964,10 @@ Art. 33b
 
 Proposals
 
-1 When considering the legislature plan, the Council shall decide only on the propo-
+1 When considering the legislature plan, the Council shall decide only on the pro-
 
-sals and minority proposals of the committee responsible for the preliminary examination.
+posals and minority proposals of the committee responsible for the preliminary
+examination.
 2 Other entitled persons shall submit their proposals to the committee 24 hours at the
 
 latest before it begins to consider the Federal Decree in detail.
@@ -977,9 +980,9 @@ Art. 33c
 
 Organised debate
 
-1 An organised debate in accordance with Article 47 shall be held in order to consi-
+1 An organised debate in accordance with Article 47 shall be held in order to consid-
 
-der the legislature plan (general introductory statements from the representatives of
+er the legislature plan (general introductory statements from the representatives of
 the Federal Council and the parliamentary groups and detailed consideration of the
 committee proposals).30
 2 The time limit for the debate and the allocation of speaking rights shall be decided
@@ -988,12 +991,8 @@ before the committee responsible for the preliminary examination begins to consi
 the Federal Decree.
 3 Each group shall have a minimum of ten minutes speaking time.
 
-e.31 Annual Report of the Federal Council
-Art. 33cbis
-The members of the Federal Council and the Federal Chancellor shall normally
-present to the National Council those parts of the Annual Report of the Federal
-Council that relate to the area of responsibility of their Department or the Federal
-Chancellery.
+e. …
+Art. 33cbis 31
 
 27
 28
@@ -1011,8 +1010,10 @@ Repealed by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure)
 effect from 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
 Amended by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure), in
 force since 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Inserted by No I of the Decree of 19 Dec. 2008 (Annual Report of the Federal Council),
-in force since 1 March 2009 (AS 2009 699; BBl 2008 1095 1105).
+Inserted by No I of the Decree of 19 Dec. 2008 (Annual Report of the Federal Council)
+(AS 2009 699; BBl 2008 1095 1105). Repealed by No I of the Decree of 29 Sept. 2017
+(Annual Report of the Federal Council), with effect from 1 Jan. 2018 (AS 2017 5141; BBl
+2017 3419 3425).
 
 Standing Orders of the National Council
 
@@ -1023,7 +1024,7 @@ Art. 33cter
 The Immunity Committee is responsible for dealing with requests to lift the immunity of a Council member, a member of the Federal Council, the Federal Chancellor or
 federal judges, or similar requests.
 
-Section 3:
+Section 3
 
 Organisation of Council Sittings
 
@@ -1202,9 +1203,11 @@ b.
 
 by their conduct disrupt Council proceedings.
 
-2 If the call to order is disregarded, the President may order that disciplinary mea-
+2 If
 
-sures be taken in accordance with Article 13 paragraph 1 ParlA.
+the call to order is disregarded, the President may order that disciplinary
+measures be taken in accordance with Article 13 paragraph 1 ParlA.
+
 3 The Council shall decide without discussion on objections made by the person
 
 concerned.
@@ -1219,7 +1222,7 @@ session.
 
 the sitting, if they are unable to attend.
 
-Section 4:
+Section 4
 
 Deliberations in the Council
 
@@ -1239,9 +1242,9 @@ group spokespersons and the persons submitting formal proposals speak
 before the other members.
 
 5 No one may speak on the same matter more than twice.
-6 The committee rapporteurs and the representative of the Federal Council are allo-
+6 The committee rapporteurs and the representative of the Federal Council are al-
 
-wed to speak when they request to do so.
+lowed to speak when they request to do so.
 Art. 42
 
 Incidental questions
@@ -1254,9 +1257,9 @@ point of view.
 2 The incidental question may only be asked if the speaker consents in response to a
 
 corresponding request made by the President.
-3 The speaker shall provide an immediate and brief response to the incidental questi-
+3 The speaker shall provide an immediate and brief response to the incidental ques-
 
-on.
+tion.
 17
 
 171.13
@@ -1267,10 +1270,10 @@ Art. 43
 
 Personal statement and group statement
 
-1 Any member of the Council may make a brief personal statement in order to res-
+1 Any member of the Council may make a brief personal statement in order to re-
 
-pond to a comment relating to his or her person or in order to rectify a statement that
-he or she has made.
+spond to a comment relating to his or her person or in order to rectify a statement
+that he or she has made.
 2 A member who wishes to make a personal statement may speak immediately.
 3 The groups may give reasons for their voting intentions in a brief statement before
 
@@ -1353,10 +1356,9 @@ V: Written procedure
 2 When deciding on the session programme, the Office shall also decide on the form
 
 in which items of business should be considered.
-3 Irrespective of the form of consideration, the committee rapporteur and the re-
+3 Irrespective of the form of consideration, the committee rapporteur and the repre-
 
-presentative of the Federal Council may request the right to speak on an item of
-business.
+sentative of the Federal Council may request the right to speak on an item of business.
 4 Irrespective of the form of consideration, the author of a parliamentary initiative, a
 
 motion or a postulate may provide a verbal statement of reasons for the same. The
@@ -1386,9 +1388,9 @@ group a share of this time based on their size in the Council.41
 3 …42
 4 The groups shall give notice in good time of how the speaking time available to
 them will be allocated among the group members.
-5 The members of the Council that do not belong to a group shall receive an approp-
+5 The members of the Council that do not belong to a group shall receive an appro-
 
-riate allocation of the overall speaking time.
+priate allocation of the overall speaking time.
 Art. 48
 
 Group debate and short debate43
@@ -1460,10 +1462,10 @@ mittee responsible if the committee so requests or the Council so decides.
 5 Proposed amendments to items of business that will be considered in debate forms
 
 I–III may be justified verbally. Proposed amendments to items of business considered in debate forms IV and V may only be justified in writing. Article 46 paragraphs 3 and 4 is reserved.46
-6 If two or more identical proposals relating to items of business that will be consi-
+6 If two or more identical proposals relating to items of business that will be consid-
 
-dered in debate forms I–III, then the member who submitted the first proposal shall
-be given the right to speak. A member who submitted a proposal subsequently may
+ered in debate forms I–III, then the member who submitted the first proposal shall be
+given the right to speak. A member who submitted a proposal subsequently may
 make a brief additional declaration.
 Art. 51
 
@@ -1502,12 +1504,13 @@ Conclusion of the debate
 1 The President shall close the debate if there are no further requests to speak or the
 
 time limit for the debate (Art. 47) has expired.
-2 He or she may propose that the list of speakers be closed, after the group represen-
+2 He or she may propose that the list of speakers be closed, after the group repre-
 
-tatives have spoken and reasons have been given for all proposed amendments.
+sentatives have spoken and reasons have been given for all proposed amendments.
 3 After everyone on the list of speakers has spoken, the representative of the Federal
 
-Council and then the committee rapporteurs may make a brief response to the speeches given.
+Council and then the committee rapporteurs may make a brief response to the
+speeches given.
 Art. 53
 
 Second reading
@@ -1525,7 +1528,7 @@ floor of the Council shall be returned for editorial revision to the committee r
 so decides.
 2 The revised text shall be submitted to the Council for approval as a whole.
 
-Section 5:
+Section 5
 
 Voting
 
@@ -1557,8 +1560,7 @@ Publication of voting data
 
 1 The electronic voting system counts and stores data on the votes cast at each vote.
 
-The votes cast by the members of the Council and the result are shown on the
-scoreboards.
+The votes cast by the members of the Council and the result are shown on the scoreboards.
 2 The President announces the result of the vote.
 3 The result of the vote is published in the form of a list of names.47
 4 On the list of names, an indication is given for each member of the Council as to
@@ -1583,8 +1585,7 @@ d.
 did not participate in the vote; or
 
 e.48 is excused; a person is excused when he or she has given notice of his or her
-absence for the entire sitting by the start of the sitting at the latest due to
-being on business for the standing delegations in accordance with Article 60
+absence for the entire sitting by the start of the sitting at the latest due to being on business for the standing delegations in accordance with Article 60
 ParlA or due to the death of a close relative, maternity leave, accident or illness.49
 5 …50
 
@@ -1656,7 +1657,7 @@ provisional totals of votes.
 
 out counts.
 
-Chapter 4:
+Chapter 4
 
 House Rules
 
@@ -1713,9 +1714,9 @@ SR 101
 
 Federal Assembly
 
-5 The President may issue further regulations on access to the Chamber, its an-
+5 The President may issue further regulations on access to the Chamber, its ante-
 
-techambers and the galleries; in particular he or she may impose time limits on the
+chambers and the galleries; in particular he or she may impose time limits on the
 right to visit the gallery when there are large numbers of visitors.
 6 The President may issue regulations on the use of the rooms while the Council is
 
@@ -1736,7 +1737,7 @@ been warned, they continue to behave inappropriately or to cause a disturbance.
 
 galleries cannot be restored immediately.
 
-Chapter 5:
+Chapter 5
 
 Final Provisions
 
