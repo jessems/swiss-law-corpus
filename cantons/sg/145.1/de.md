@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.1"
 title: "Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/73708/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/73709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14587"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Vergütungen an Kommissionen und Experten der
 staatlichen Verwaltung
-vom 10. Februar 1970 (Stand 1. August 2013)
+vom 10. Februar 1970 (Stand 1. Januar 2018)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen*
@@ -49,6 +49,7 @@ a) Grundsatz
 Kommissionsmitglieder und Experten haben Anspruch auf Taggelder für ihre
 amtliche Tätigkeit einschliesslich Hin- und Rückreise, insbesondere für:
 a) Teilnahme an Sitzungen;
+b) Tätigkeit in Ausschüssen;
 1
 
 1
@@ -61,8 +62,10 @@ sich die Vergütungen nach SpesV, sGS 143.6.
 nGS 43–50
 
 145.1
-b) Tätigkeit in Ausschüssen;
-c) Sonderaufgaben.
+c)
+
+Sonderaufgaben.
+
 Für verschiedene amtliche Tätigkeiten am gleichen Tag wird zusammen nicht
 mehr als das Taggeld der höheren Stufe ausgerichtet.
 2
@@ -414,6 +417,7 @@ Gliederungstitel 2.2bis.
 Art. 19bis
 Gliederungstitel 2.3.
 Art. 20
+Anhang B
 Anhang C
 
 Änderungstyp
@@ -451,6 +455,7 @@ eingefügt
 aufgehoben
 aufgehoben
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 43–50
@@ -486,6 +491,7 @@ nGS-Fundstelle
 9, 111
 23-67
 23-67
+2018-019
 2013-002
 
 Erlassdatum
@@ -522,6 +528,7 @@ Erlassdatum
 12.06.1973
 16.08.1988
 16.08.1988
+23.01.2018
 11.06.2013
 
 Vollzugsbeginn
@@ -558,27 +565,199 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
 01.08.2013
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-43–50
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-10.02.1970
-01.03.1970
-
-Bestimmung
-Erlass
 
 7
 
 145.1
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+10.02.1970
+12.06.1973
+12.06.1973
+08.07.1975
+08.07.1975
+23.06.1981
+23.06.1981
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+16.08.1988
+19.11.1996
+19.11.1996
+19.11.1996
+19.11.1996
+22.01.2008
+22.01.2008
+28.08.2012
+28.08.2012
+11.06.2013
+11.06.2013
+23.01.2018
 
 8
+
+Vollzugsbeginn
+01.03.1970
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.09.2012
+01.08.2013
+01.08.2013
+01.01.2018
+
+Bestimmung
+Erlass
+Gliederungstitel 2.2bis.
+Art. 19bis
+Art. 1
+Art. 9
+Art. 5bis
+Art. 9
+Art. 2
+Art. 2bis
+Art. 3
+Art. 4
+Art. 5
+Art. 5bis
+Art. 11
+Art. 15
+Art. 15bis
+Art. 15ter
+Gliederungstitel 2.2.
+Art. 17
+Art. 18
+Art. 19
+Gliederungstitel 2.2bis.
+Gliederungstitel 2.3.
+Art. 20
+Ingress
+Art. 1
+Art. 15ter
+Art. 18
+Gliederungstitel 2.
+Gliederungstitel 2.1.
+Art. 16
+Art. 16, Abs. 1
+Art. 16, Abs. 1
+Anhang C
+Anhang B
+
+Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+43–50
+9, 111
+9, 111
+10-58
+10-58
+16-76
+16-76
+23-67
+23-67
+23-67
+23-67
+23-67
+23-67
+23–67
+23–67
+23–67
+23–67
+23-67
+23-67
+23-67
+23-67
+23-67
+23-67
+23-67
+31-114
+31-114
+31–114
+31–114
+43–49
+43–49
+47-112
+47–112
+2013-002
+2013-002
+2018-019
 
 145.1
 Anhang A1
@@ -628,26 +807,16 @@ Experten im Bereich des Bevölkerungsschutzes
 
 Volkswirtschaftsdepartement
 
-210.0
-210.3
+210.0 Aufsichtskommission für die landwirtschaftliche Berufsbildung
+210.3 Fachkommission für das Gastwirtschaftsgewerbe
 210
-211.5
-211.9
-212.3
-213.5
-216.0
-216.1
-
-Aufsichtskommission für die landwirtschaftliche Berufsbildung
-Fachkommission für das Gastwirtschaftsgewerbe
 Kantonale Bodenrechtskommission
-Kommission für den Arbeitsmarktfond
-Kommission für Fremdenverkehr
-Prüfungskommission für das Gastwirtschaftsgewerbe
-Vertreter des Kantons in der Kommission der Linthebene-Melioration
-Jägerprüfungskommission
-Wildschadenschätzer
-
+211.5 Kommission für den Arbeitsmarktfond
+211.9 Kommission für Fremdenverkehr
+212.3 Prüfungskommission für das Gastwirtschaftsgewerbe
+213.5 2 …
+216.0 Jägerprüfungskommission
+216.12 …
 22
 
 Departement des Innern
@@ -669,7 +838,7 @@ Kommission für Behindertenfragen
 Bildungsdepartement
 
 230.0 Aufsichtskommissionen und Prüfungsexperten für Mittelschulen
-230.52 Mitglieder der Rekursstellen Volksschule
+230.53 Mitglieder der Rekursstellen Volksschule
 230.9 …
 231.2 Fachexperten für Augenscheine bei Beendigung der Anlehre
 231.5 Kantonale Sonderschulkommission
@@ -677,10 +846,11 @@ Bildungsdepartement
 Berufsschulen
 231.7 Mitglieder von Berufsberatungskommissionen
 231.8 Kommission für Berufsbildung
-
 1	Geändert durch Abschnitt II Ziff. 4 des VI. Nachtrags zum GeschR vom 30. Oktober 2007,
 nGS 42–101 (sGS 141.3).
 2
+Aufgehoben durch XIV. Nachtrag vom 23. Januar 2018, nGS 2018-019.
+3
 Fassung gemäss XII. Nachtrag vom 28. August 2012, nGS 47–112.
 
 145.1
