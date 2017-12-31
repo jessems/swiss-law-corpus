@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.11"
 title: "Kantonale Jagdverordnung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/127320/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22743"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ angestellt werden.
 den Inhaber, als Jagdgast an der Jagd in anderen Revieren des Kantons Jagdaufseherpass
 teilzunehmen.
 
-1. 7. 16 - 93
+1. 1. 18 - 99
 
 1
 
@@ -121,7 +121,7 @@ Fläche und jagdlich ertraglose Fläche) Kenntnis.
 oder Aufhebung von Wildschonrevieren und Vogelschutzgehölzen unter
 Angabe der Grenzen mit.
 3 Die Gemeinden geben dem ALN10 von den Gebietsabtretungen
-Kenntnis, welche die Jagdpächter mit Zustimmung des Gemeinderates vorgenommen haben.
+Kenntnis, welche die Jagdpächter mit Zustimmung des Gemeindevorstands15 vorgenommen haben.
 § 18. 1 Die Jagdpächter sind verpflichtet, der Gemeinde von jedem f. Änderungen
 Wechsel im Bestand der Gesellschaft und der Person des Bevollmäch- der Gesellschaft
 der Bevolltigten unverzüglich Kenntnis zu geben. Die Gemeinde teilt diese Ände- und
@@ -150,7 +150,7 @@ und Munition
 2 Schrot- und Flintenlaufgeschosse sind für eine Höchstdistanz von
 30 m zulässig, Flintenlaufgeschosse jedoch nur für die Jagd auf Wildschweine.
 
-1. 7. 16 - 93
+1. 1. 18 - 99
 
 3
 
@@ -236,7 +236,7 @@ abschliessen.
 buch gemäss Vorgabe des ALN. Sie tragen sämtliche Wildabgänge innert
 24 Stunden nach Feststellung ein.
 
-1. 7. 16 - 93
+1. 1. 18 - 99
 
 5
 
@@ -295,9 +295,9 @@ Kantonale Jagdverordnung (JV)
 922.11
 
 § 30. 1 Zur Bewilligung des Abschusses wildernder Hunde, deren Wildernde
-Eigentümer nicht bekannt sind, ist der Gemeinderat derjenigen Ge- Hunde und
+Eigentümer nicht bekannt sind, ist der Gemeindevorstand15 derjenigen Hunde und
 verwilderte
-meinde zuständig, in deren Gebiet der Hund gewildert hat.
+Gemeinde zuständig, in deren Gebiet der Hund gewildert hat.
 Hauskatzen
 2 Verwilderte Hauskatzen dürfen nur vom Jagdpächter oder Jagdaufseher und nur in Waldungen, mindestens 300 m ausserhalb des nächsten Wohn- oder Wirtschaftsgebäudes, erlegt werden.
 § 31.14
@@ -321,21 +321,20 @@ Fr. 30
 § 38.6 Beiträge für die ökologische Verbesserung der Lebensräume Verbesserung
 der
 werden dem Wildschadenfonds belastet.
-
 Lebensräume
 
 § 39.7
 § 40.13 Das ALN zahlt den Gemeinden aus dem Wildschaden- Abschussfonds jährlich die Hälfte der Prämien zurück, die diese den Jagdgesell- prämien
 schaften für die Erlegung von Rabenkrähen, Elstern und Eichelhähern
 leisten, wenn die Prämien wenigstens Fr. 200 betragen.
-§ 41. 1 Bei starken Wildschäden kann der Gemeinderat zum Dachsabschuss;
+§ 41. 1 Bei starken Wildschäden kann der Gemeindevorstand15 zum Dachsabschuss;
 Schutze von wertvollen Kulturen den Abschuss von Dachsen während Befugnisse des
-Gemeinderates
-der offenen Jagdzeit auch zur Nachtzeit bewilligen.
-2 Der Gemeinderat gibt die von ihm erteilten Bewilligungen dem
-ALN10 und dem Statthalteramt bekannt.
+Gemeindeder offenen Jagdzeit auch zur Nachtzeit bewilligen.
+vorstands15
+2 Der Gemeindevorstand15 gibt die von ihm erteilten Bewilligungen
+dem ALN10 und dem Statthalteramt bekannt.
 
-1. 7. 16 - 93
+1. 1. 18 - 99
 
 7
 
@@ -426,7 +425,7 @@ ist nur mit Bewilligung des ALN10 zulässig.
 Vögeln aufgefundenen Ringe unter Angabe von Ort und Zeit des Fundes sofort der Schweizerischen Vogelwarte in Sempach einzusenden.
 § 57.11 Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Vollzug
 Jagdgesetzgebung dem ALN.
-1. 7. 16 - 93
+1. 1. 18 - 99
 
 9
 
@@ -468,6 +467,8 @@ seit 1. August 2016 (ABl 2016-05-20).
 seit 1. August 2016 (ABl 2016-05-20).
 14 Aufgehoben durch RRB vom 3. Juni 2015 (OS 71, 220; ABl 2015-06-12). In
 Kraft seit 1. August 2016 (ABl 2016-05-20).
+15 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 2
 
 10
