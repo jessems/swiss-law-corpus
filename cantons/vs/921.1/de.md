@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2210/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2283/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wald und die Naturgefahren
 
 (kGWNg)
 
-vom 14.09.2011 (Stand 01.01.2014)
+vom 14.09.2011 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -414,9 +414,11 @@ verordnet:
 
 ###### Art. 43 Schutzmassnahmen
 
-<sup>1</sup> Die Einwohnergemeinden oder die betroffenen Dritten planen und ergreifen in Zusammenarbeit mit der Dienststelle die geeigneten Schutzmassnahmen zur Gefahrenverminderung.
+<sup>1</sup> Die Einwohnergemeinden oder die betroffenen Dritten planen und ergreifen in Zusammenarbeit mit der Dienststelle die geeigneten Schutzmassnahmen zur Gefahrenverminderung. Die Schutzmassnahmen sind rechtsverbindlich in Ausführungsprojekten festzulegen. \*
 
-<sup>2</sup> Die Dienststelle kann, soweit notwendig, die erforderlichen Massnahmen anordnen.
+<sup>2</sup> Die Ausführungsprojekte werden vom Staatsrat genehmigt. Das Verfahren richtet sich nach der kantonalen Gesetzgebung über den Wasserbau zur Genehmigung von Ausführungsprojekten. \*
+
+<sup>3</sup> Die Dienststelle kann, soweit notwendig, die erforderlichen Massnahmen anordnen. \*
 
 # 6 Förderungsmassnahmen
 
@@ -594,6 +596,9 @@ CSW BO/Abl. 38/2011, 52/2011
 | 16.05.2013 | 01.01.2014 | Art. 57 Abs. 1 | geändert | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 60a | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 61 Abs. 1 | geändert | BO/Abl. 36/2013, 52/2013 |
+| 15.12.2016 | 01.01.2018 | Art. 43 Abs. 1 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 43 Abs. 2 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 43 Abs. 3 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -603,6 +608,9 @@ CSW BO/Abl. 38/2011, 52/2011
 | Art. 27 Abs. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 30 Abs. 3 | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 32 Abs. 4 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
+| Art. 43 Abs. 1 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 43 Abs. 2 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 43 Abs. 3 | 15.12.2016 | 01.01.2018 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 | Art. 57 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 60a | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 61 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |

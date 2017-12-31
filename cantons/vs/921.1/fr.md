@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2210/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2283/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les forêts et les dangers naturels
 
 (LcFDN)
 
-du 14.09.2011 (état 01.01.2014)
+du 14.09.2011 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -414,9 +414,11 @@ ordonne:
 
 ###### Art. 43 Mesures de protection
 
-<sup>1</sup> Les communes municipales ou les tiers concernés planifient et prennent, en collaboration avec le service, les mesures de protection appropriées visant à diminuer les dangers.
+<sup>1</sup> Les communes municipales ou les tiers concernés planifient et prennent, en collaboration avec le service, les mesures de protection qui s'imposent pour réduire le danger. Les mesures de protection font l'objet de projets d'exécution ayant force exécutoire. \*
 
-<sup>2</sup> Le service peut, en cas de nécessité, ordonner les mesures requises.
+<sup>2</sup> Les projets d'exécution sont approuvés par le Conseil d'Etat. La procédure est régie par la législation cantonale sur l'aménagement des cours d'eau pour l'approbation des projets d'exécution. \*
+
+<sup>3</sup> Le service peut, au besoin, ordonner les mesures nécessaires. \*
 
 # 6 Mesures d'encouragement
 
@@ -594,6 +596,9 @@ RCV BO/Abl. 38/2011, 52/2011
 | 16.05.2013 | 01.01.2014 | Art. 57 al. 1 | modifié | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 60a | introduit | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 61 al. 1 | modifié | BO/Abl. 36/2013, 52/2013 |
+| 15.12.2016 | 01.01.2018 | Art. 43 al. 1 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 43 al. 2 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 43 al. 3 | introduit | BO/Abl. 1/2017, 31/2017 |
 
 # Tableau des modifications par disposition
 
@@ -603,6 +608,9 @@ RCV BO/Abl. 38/2011, 52/2011
 | Art. 27 al. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 30 al. 3 | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 32 al. 4 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
+| Art. 43 al. 1 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 43 al. 2 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 43 al. 3 | 15.12.2016 | 01.01.2018 | introduit | BO/Abl. 1/2017, 31/2017 |
 | Art. 57 al. 1 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 60a | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 61 al. 1 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
