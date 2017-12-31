@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr)"
 short: "LAgr"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20170501-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agricoltura
 910.1
 
 (Legge sull’agricoltura, LAgr)
-del 29 aprile 1998 (Stato 1° maggio 2017)
+del 29 aprile 1998 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 45, 46 capoverso 1, 102–104, 120, 123 e 147 della Costituzione
@@ -2558,11 +2558,10 @@ accordi di programma.
 programma è retta dal diritto cantonale.
 Art. 98137
 
-Stanziamento dei mezzi finanziari
+Finanziamento
 
-L’Assemblea federale stabilisce di volta in volta nel preventivo l’importo massimo
-entro il quale i contributi secondo l’articolo 93 capoverso 1 possono essere assegnati
-per l’anno in questione.
+L’Assemblea federale stanzia con decreto federale semplice un credito d’impegno
+pluriennale per l’assegnazione dei contributi di cui all’articolo 93 capoverso 1.
 
 Sezione 2: Allacciamento di altre opere, ricomposizioni particellari
 Art. 99
@@ -2585,8 +2584,8 @@ Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 200
 136 Introdotto dal n. II 29 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-137 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6095; FF 2006 5815).
+137 Nuovo testo giusta il n. I 15 della LF del 17 mar. 2017 sul programma di stabilizzazione
+2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 
 36
 
@@ -3043,9 +3042,9 @@ Consiglio della ricerca agronomica
 
 Consiglio si compone di 15 membri al massimo. Le cerchie interessate, segnatamente il settore della produzione, i consumatori e la scienza, vi sono equamente
 rappresentate.168
-2 Il Consiglio della ricerca
+2 Il Consiglio della ricerca agronomica fornisce all’UFAG raccomandazioni concer-
 
-agronomica fornisce all’UFAG raccomandazioni concernenti la ricerca agronomica, segnatamente in merito alla pianificazione a lungo
+nenti la ricerca agronomica, segnatamente in merito alla pianificazione a lungo
 termine.
 
 Capitolo 2: …
@@ -3568,8 +3567,8 @@ L sull’agricoltura
 
 Art. 159a195
 
-Prescrizioni sull’importazione, l’immissione in commercio
-e l’utilizzazione
+Prescrizioni sull’importazione, l’immissione in commercio e
+l’utilizzazione
 
 Il Consiglio federale può emanare prescrizioni sull’importazione, l’immissione in
 commercio e l’utilizzazione di mezzi di produzione. Può in particolare limitare o
@@ -3699,10 +3698,8 @@ Art. 165a
 1 Se, in seguito a eventi radiologici, biologici, chimici, naturali o altro con conse-
 
 guenze a livello internazionale, nazionale o regionale, mezzi di produzione oppure
-materiale vegetale o animale presentano un potenziale rischio per la salute
-dell’uomo, degli animali o dei vegetali, per l’ambiente oppure per le condizioni
-quadro economiche dell’agricoltura, l’UFAG può, d’intesa con gli Uffici federali
-competenti, prendere misure preventive.
+materiale vegetale o animale presentano un potenziale rischio per la salute dell’uomo, degli animali o dei vegetali, per l’ambiente oppure per le condizioni quadro
+economiche dell’agricoltura, l’UFAG può, d’intesa con gli Uffici federali competenti, prendere misure preventive.
 2 Quali misure preventive l’UFAG può in particolare:
 
 a.
@@ -4184,8 +4181,8 @@ adempite o se oneri e condizioni non sono rispettati, i contributi devono essere
 compensati indipendentemente dall’applicazione delle disposizioni penali.
 Art. 171a216
 
-Operazioni di compensazione effettuate da imprese
-che dominano il mercato
+Operazioni di compensazione effettuate da imprese che dominano il
+mercato
 
 1 Sul mercato dei prodotti e dei mezzi di produzione agricoli, le operazioni di com-
 
@@ -4749,8 +4746,7 @@ d.
 quale contributo per la valutazione delle ripercussioni dell’agricoltura sulle
 basi esistenziali naturali e sulla cura del paesaggio rurale.
 
-1bis La Confederazione effettua un monitoraggio sulla situazione economica, ecologica e sociale dell’agricoltura e sulle prestazioni d’interesse generale fornite
-dall’agricoltura.255
+1bis La Confederazione effettua un monitoraggio sulla situazione economica, ecologica e sociale dell’agricoltura e sulle prestazioni d’interesse generale fornite dall’agricoltura.255
 1ter Valuta l’efficacia dei provvedimenti presi in virtù della presente legge.256
 2 Il Consiglio federale può adottare disposizioni allo scopo di armonizzare il rileva-
 
@@ -4845,8 +4841,7 @@ L sull’agricoltura
 
 Art. 187b264
 
-Disposizioni transitorie relative alla modifica
-del 20 giugno 2003
+Disposizioni transitorie relative alla modifica del 20 giugno 2003
 
 1 a 4 ...265
 5 L’articolo 138 entra in vigore soltanto con l’entrata in vigore della legge del
@@ -4885,6 +4880,7 @@ resistenza agli antibiotici, nonché alla riduzione del loro impiego.
 3 Nel formulare gli obiettivi e le strategie conformemente al capoverso 2, occorre
 tenere conto in particolare:
 
+a.
 264
 265
 266
@@ -4896,6 +4892,7 @@ tenere conto in particolare:
 271
 272
 
+degli obiettivi ambientali per l’agricoltura;
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217;
 FF 2002 4208 6458).
 Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463
@@ -4919,10 +4916,6 @@ RU 2013 3463
 910.1
 
 Promovimento dell’agricoltura in generale
-
-a.
-
-degli obiettivi ambientali per l’agricoltura;
 
 b.
 
