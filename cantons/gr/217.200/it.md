@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.200"
 title: "Verordnung über die Gebühren der Grundbuchämter"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48931/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/242148/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9234"
 format: "pdf"
 ---
@@ -12,17 +12,17 @@ format: "pdf"
 217.200
 
 Ordinanza sulle tasse degli uffici del registro fondiario
-del 5 dicembre 2000 (stato 1 gennaio 2015)
+del 5 dicembre 2000 (stato 1 gennaio 2018)
 
 emanata dal Governo il 5 dicembre 2000
 sulla base dell'art. 954 del Codice civile svizzero1) e dell'art. 140 della relativa legge
-cantonale d'introduzione 2)
+cantonale d'introduzione2)
 
 1. Disposizioni generali
 Art. 1
 Campo d'applicazione
 1
-Per l'iscrizione a registro fondiario nonché per altri servizi e spese gli uffici di regi stro fondiario riscuotono tasse.
+Per l'iscrizione a registro fondiario nonché per altri servizi e spese gli uffici di registro fondiario riscuotono tasse.
 2
 Le tasse per lo svolgimento delle operazioni d'ufficio dell'ufficiale del registro fondiario quale persona di notariato si conformano all'ordinanza sulle tasse di notariato3).
 Art. 2
@@ -33,7 +33,7 @@ Ogni circondario di registro fondiario è obbligato a tenere una contabilità.
 Le tasse spettano ai circondari di registro fondiario. Se il negozio giuridico concerne più circondari di registro fondiario, la tassa viene calcolata a parte d'intesa tra gli
 ufficiali del registro fondiario.
 3
-I circondari di registro fondiario possono assegnare agli ufficiali del registro fon diario un onorario fisso oppure lasciare loro le tasse a compenso delle loro operazioni d'ufficio (sistema delle sportule).
+I circondari di registro fondiario possono assegnare agli ufficiali del registro fondiario un onorario fisso oppure lasciare loro le tasse a compenso delle loro operazioni d'ufficio (sistema delle sportule).
 4
 Se le tasse per la compilazione e la scrittura, per la pubblica documentazione e per
 l'iscrizione di un negozio nel registro fondiario superano complessivamente l'importo di 1 000 franchi, l'ufficiale del registro fondiario che opera secondo il sistema delle sportule deve restituire l'eccedenza al circondario di registro fondiario.
@@ -101,8 +101,7 @@ Per quanto qui di seguito non vengano stabilite delle deroghe, le tasse devono e
 
 Se non vengono fissati importi contrattuali, il valore determinante per il calcolo
 delle tasse deve essere fissato d'intesa con le parti. Se non si riesce a giungere ad un
-accordo, le parti devono procurare a proprie spese una stima ufficiale del valore
-commerciale, secondo la quale va riscossa la tassa.
+accordo, le parti devono procurare a proprie spese una valutazione ufficiale del valore commerciale, secondo la quale va riscossa la tassa. *
 3
 Se un fondo viene ceduto al valore di reddito sulla base di un diritto stabilito dal diritto federale, la tassa va riscossa secondo questo valore.
 Art. 10
@@ -206,7 +205,7 @@ comproprietà o di proprietà comune di più persone, trasformazione di compropr
 minimo fr. 50.–
 2.
 massimo fr. 15 000.–
-dbis) * Modifica dell'iscrizione della proprietà a seguito di fattispecie secondo la legge sulla fusione1): Fusione, scissione, trasferimento di patrimonio per fondo
+dbis) * Modifica dell'iscrizione della proprietà a seguito di fattispecie secondo la legge sulla fusione4): Fusione, scissione, trasferimento di patrimonio per fondo
 1.
 fino a 5 fondi, ciascuno fr. 250.–
 2.
@@ -234,7 +233,7 @@ minimo fr. 50.–
 2.
 massimo fr. 15 000.–
 
-1)
+4)
 
 4
 
@@ -263,7 +262,7 @@ minimo fr. 50.–
 2.
 massimo fr. 5000.–
 Costituzione di proprietà per piani d'immobili e di diritti di superficie per sé
-stante e permanente (del valore complessivo: spese edilizie e valore del terre no in caso di nuove costruzioni, valore commerciale ufficiale più eventuali
+stante e permanente (del valore complessivo: spese edilizie e valore del terreno in caso di nuove costruzioni, valore commerciale ufficiale più eventuali
 spese edilizie in caso di edifici esistenti): 1‰
 1.
 minimo fr. 50.–
@@ -285,7 +284,7 @@ un'ipoteca massimale a un'ipoteca capitale e viceversa nonché rinnovo del dirit
 per il primo foglio fr. 50.–
 2.
 per ogni ulteriore foglio fr. 10.–
-Liberazione del pegno, consenso degli altri creditori pignoratizi, posti di pegno vacanti, pratica riservata, modifica del tasso massimo d'interesse, modifi ca del grado per ogni foglio fr. 10.–
+Liberazione del pegno, consenso degli altri creditori pignoratizi, posti di pegno vacanti, pratica riservata, modifica del tasso massimo d'interesse, modifica del grado per ogni foglio fr. 10.–
 1.
 minimo fr. 20.–
 2.
@@ -361,17 +360,7 @@ Altre prestazioni
 
 1
 
-a)
-
-a)'
-
-b)
-c)
-d)
-
-6
-
-Estratto del portale d'informazione elettronico (tassa del registro fondiario,
+a) * Estratto del portale d'informazione elettronico (tassa del registro fondiario,
 esclusi i costi di transazione esterni)
 1.
 estratto base fr. 2.–
@@ -382,26 +371,31 @@ Estratto autenticato elettronicamente fr. 50.–
 4.
 Estratto del registro fondiario in forma cartacea, per ogni pagina fr. 25.–
 (minimo fr. 50.–)
-Estratto sotto forma di fotocopia del foglio del libro mastro del registro fon diario cartaceo
+a)' * Estratto sotto forma di fotocopia del foglio del libro mastro del registro fon diario cartaceo
 1.
 prima pagina fr. 25.–
 2.
 per ogni altra pagina fr. 5.–
 3.
 minimo fr. 50.–
+b)
 Avviso al pubblico di trapasso di proprietà
 1.
 primo avviso fr. 30.–
 2.
 ogni altro avviso fr. 15.–
+c)
 Tenuta a giorno di cartelle ipotecarie (compr. nuovo rilascio)
 1.
 minimo fr. 20.–
 2.
 massimo fr. 100.–
+d)
 Rigetto di una notificazione di richiesta, dispendio di tempo per l'esame delle
 bozze prese in consegna, nonché dispendio di tempo per informazioni, ricerche e operazioni non enumerate nella presente tariffa: giusta aliquota oraria
 cantonale stabilita per la 20esima classe di stipendio
+
+6
 
 217.200
 e)
@@ -428,6 +422,12 @@ Decisione
 20.10.2014
 20.10.2014
 20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+26.09.2017
 
 8
 
@@ -436,39 +436,75 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2018
 
 Elemento
 atto normativo
 Art. 13 cpv. 1, d)
+Art. 13 cpv. 1, d)
+Art. 13 cpv. 1, dbis)
 Art. 13 cpv. 1, dbis)
 Art. 13 cpv. 1, dbis)'
+Art. 13 cpv. 1, dbis)'
+Art. 18 cpv. 1, a)
+Art. 18 cpv. 1, a)'
+Art. 9 cpv. 2
 
 Cambiamento
 prima versione
 modifica
+modifica
 introduzione
 introduzione
+introduzione
+introduzione
+modifica
+introduzione
+modifica
 
 Rimando AGS
--
+2017-035
 
 217.200
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 9 cpv. 2
+Art. 13 cpv. 1, d)
 Art. 13 cpv. 1, d)
 Art. 13 cpv. 1, dbis)
+Art. 13 cpv. 1, dbis)
 Art. 13 cpv. 1, dbis)'
+Art. 13 cpv. 1, dbis)'
+Art. 18 cpv. 1, a)
+Art. 18 cpv. 1, a)'
 
 Decisione
 05.12.2000
+26.09.2017
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
+20.10.2014
 20.10.2014
 20.10.2014
 20.10.2014
 
 Entrata in vigore
 01.01.2001
+01.01.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -476,10 +512,17 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
 introduzione
+introduzione
+introduzione
+introduzione
+modifica
 introduzione
 
 Rimando AGS
+2017-035
 -
 
 9
