@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2402/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.08.2017)
+Vom 17.03.1981 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -202,15 +202,23 @@ beschliesst:
 
 <sup>2</sup> Die Zuteilung in eine Spezialklasse ist eine vorübergehende Massnahme für Schülerinnen und Schüler, welche die Regelklasse kurzfristig nicht zu tragen vermag.
 
+<sup>2<sup>bis</sup></sup> Die Trägergemeinden erheben von den Aufenthaltsgemeinden der Schülerinnen und Schüler ein Schulgeld, das sich aus den Vollkosten berechnet. Der Kanton trägt ein allfälliges Defizit und erhält einen allfälligen Überschuss. \*
+
 <sup>3</sup> Der Regierungsrat regelt die Aufnahme, Schulung und Wiedereingliederung von Schülerinnen und Schülern in regionalen Spezialklassen durch Verordnung.
 
 ###### § 16 Lehrmittel
 
-<sup>1</sup> Die Gemeinden stellen den Schülern die Lehrmittel und das Schulmaterial unentgeltlich zur Verfügung.
+<sup>1</sup> Die Gemeinden stellen den Schülerinnen und Schülern die Lehrmittel und das Schulmaterial unentgeltlich zur Verfügung. \*
 
 <sup>2</sup> Sie stellen Musikinstrumente leihweise oder als Übungsgelegenheit zur Verfügung.
 
+<sup>2<sup>bis</sup></sup> Der Kanton kann die Gemeinden durch geeignete Massnahmen bei der Beschaffung von Lehrmitteln und Lernmedien unterstützen. Zu diesem Zweck kann er sich insbesondere an einem Verlag beteiligen oder selber einen Verlag führen. Der Regierungsrat ist im Rahmen der bewilligten Mittel zuständig für die Vornahme der dazu erforderlichen Rechtsgeschäfte. \*
+
 <sup>3</sup> Der Regierungsrat legt die obligatorischen Lehrmittel fest. \*
+
+###### § 16a \* Bibliothek
+
+<sup>1</sup> Die Gemeinden gewährleisten den Schülerinnen und Schülern den unentgeltlichen Zugang zu einer Bibliothek.
 
 ###### § 17 Besondere Einrichtungen \*
 
@@ -658,9 +666,18 @@ beschliesst:
 
 <sup>2</sup> Bestehen begründete Zweifel, ob die Bewilligungsvoraussetzungen weiterhin erfüllt werden, kann die Bewilligungsbehörde Anordnungen zur Klärung und Behebung von Missständen treffen. Sind die Bewilligungsvoraussetzungen nicht mehr oder nicht mehr vollständig erfüllt, kann die Bewilligungsbehörde die notwendigen Massnahmen treffen und allenfalls die Bewilligung entziehen.
 
-###### § 58b \* Instrumentalunterricht, Therapien und Schuldienste \*
+###### § 58b \* Zugang zu Angeboten und Dienstleistungen; Vorsorgeuntersuchungen \*
 
-<sup>1</sup> Schulpflichtige Kinder, die ihren Wohnsitz im Kanton Aargau haben und eine Privatschule besuchen oder privat geschult werden, haben zu den gleichen Bedingungen Zugang zum Instrumentalunterricht sowie zu den Therapien und Schuldiensten wie die Kinder an den öffentlichen Schulen. \*
+<sup>1</sup> Schulpflichtige Kinder, die ihren Aufenthalt im Kanton Aargau haben und eine Privatschule besuchen oder privat geschult werden, haben zu den gleichen Bedingungen wie die Kinder an den öffentlichen Schulen Zugang zu folgenden Angeboten und Dienstleistungen: \*
+
+- a) \* lehrplanmässiger Instrumentalunterricht (§ 13 Abs. 1),
+- b) \* Bibliothek (§ 16a),
+- c) \* pädagogisch-therapeutische Massnahmen (§ 29 Abs. 2),
+- d) \* Schulpsychologischer Dienst (§ 60a),
+- e) \* Berufs-, Studien- und Laufbahnberatung (§ 61 Abs. 2),
+- f) \* zahnärztliche Kontrolluntersuchungen (§ 63 Abs. 2).
+
+<sup>2</sup> Sie sind verpflichtet, sich den obligatorischen Vorsorgeuntersuchungen gemäss § 62 Abs. 3 zu unterziehen. \*
 
 ###### § 58c \* Lehrpersonen an Privatschulen; Weiterbildung
 
@@ -670,35 +687,77 @@ beschliesst:
 
 # 5. Schuldienste
 
-###### § 59 Organisation
+###### § 59 \* …
 
-<sup>1</sup> Der Grosse Rat ordnet die Schuldienste und regelt durch Dekret ihren Umfang und Betrieb, einschliesslich der Verpflichtungen der Eltern und der Schulträger.
+###### § 60 \* Kinder- und jugendpsychiatrische Dienstleistungen \*
 
-###### § 60 \* Jugendpsychiatrischer Dienst
+<sup>1</sup> Der Kanton sorgt für die Bereitstellung von psychiatrischen Dienstleistungen zu Gunsten der öffentlichen und privaten Schulen bis und mit Sekundarstufe I. Dazu gehören insbesondere die Beratung in kinder- und jugendpsychiatrischen Fragen sowie die psychiatrische Mitbeurteilung bei Abklärungen durch den Schulpsychologischen Dienst. \*
 
-<sup>1</sup> Der Kanton sorgt für die Bereitstellung eines Jugendpsychiatrischen Dienstes.
+<sup>2</sup> Der Regierungsrat kann mit öffentlichen und privaten Anbietenden von kinder- und jugendpsychiatrischen Dienstleistungen Leistungsverträge abschliessen. \*
 
-###### § 60a \* Schulpsychologische Dienste
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten zum Dienstleistungsangebot und zu den Modalitäten der Leistungsverträge durch Verordnung. \*
 
-<sup>1</sup> Der Kanton sorgt für ein genügendes Angebot an Schulpsychologischen Diensten.
+###### § 60a \* Schulpsychologischer Dienst \*
 
-<sup>2</sup> Er kann die Führung der Dienste mittels Leistungsvereinbarungen öffentlichen oder privaten Körperschaften übertragen.
+<sup>1</sup> Der Schulpsychologische Dienst ist ein kantonaler Dienst mit regionalen Standorten. \*
 
-<sup>3</sup> Der Regierungsrat legt die Leistungsvereinbarungsperioden, das Kontrollverfahren und die Finanzierungsgrundsätze fest.
+<sup>2</sup> Er ist tätig für Kinder und Jugendliche ab dem Kindergarten bis Ende der Sekundarstufe I. Er kann auch von den Bezugspersonen der Kinder und Jugendlichen, von Schulen und von Behörden beansprucht werden. \*
 
-###### § 61 \* Berufs-, Studien- und Laufbahnberatung
+<sup>3</sup> Er hat insbesondere folgende Aufgaben: \*
 
-<sup>1</sup> Der Kanton sorgt für ein genügendes Angebot an Berufs-, Studien- und Laufbahnberatungsdiensten für alle Jugendlichen ab dem 8. Schuljahr, für Erwachsene vor, während und nach einer Ausbildung sowie für die familiären und schulischen Bezugspersonen dieser Anspruchsgruppen.
+- a) \* Beurteilung, Beratung und Begleitung bei Lern- und Leistungsbesonderheiten sowie bei psychischen oder psychosozialen Schwierigkeiten, die sich im schulischen Umfeld zeigen oder sich darauf auswirken,
+- b) \* Beurteilung und Ermittlung des Bildungs- und Förderbedarfs bei bestimmten Laufbahnentscheiden,
+- c) \* Beratung und Unterstützung der Schulen, Bezugspersonen und Behörden insbesondere in Konflikt- und Krisensituationen und in Notfällen,
+- d) \* Öffentlichkeitsarbeit zu lern- und entwicklungspsychologischen Fragestellungen.
 
-<sup>2</sup> Er kann die Führung der Dienste mittels Leistungsvereinbarungen öffentlichen oder privaten Körperschaften übertragen.
+<sup>4</sup> Die Leistungen des Schulpsychologischen Dienstes sind grundsätzlich unentgeltlich. Der Regierungsrat bestimmt die Ausnahmen durch Verordnung. \*
 
-<sup>3</sup> Der Regierungsrat legt die Leistungsvereinbarungsperioden, das Kontrollverfahren und die Finanzierungsgrundsätze fest.
+<sup>5</sup> Die Inanspruchnahme des Schulpsychologischen Dienstes ist freiwillig. Vorbehalten sind die im Rahmen des zivilrechtlichen Kindesschutzes oder gestützt auf andere spezialgesetzliche Bestimmungen angeordneten Beratungen und Abklärungen. Der Regierungsrat kann bei bestimmten Laufbahnentscheiden durch Verordnung eine obligatorische Abklärung vorsehen. \*
+
+<sup>6</sup> Die Mitarbeitenden sind zur Verschwiegenheit verpflichtet. Die Schweigepflicht wird durch Einwilligung der dazu berechtigten Person oder mit schriftlicher Ermächtigung durch die zuständige Behörde aufgehoben. Vorbehalten sind gesetzliche Melde- und Mitwirkungsrechte und -pflichten sowie Absatz 7. \*
+
+<sup>7</sup> In Fällen von häuslicher Gewalt kann der Schulpsychologische Dienst die Anlaufstelle gegen häusliche Gewalt informieren und ihr gegenüber auch ohne Einwilligung der berechtigten Person Akten offen legen. \*
+
+<sup>8</sup> Der Regierungsrat regelt durch Verordnung die Einzelheiten zu den Zielgruppen, zu den einzelnen Aufgaben beziehungsweise zum Leistungsangebot und legt die regionalen Standorte fest. \*
+
+###### § 61 \* Beratungsangebote für Ausbildung und Beruf \*
+
+<sup>1</sup> Der Kanton sorgt für bedarfsgerechte Beratungsangebote für Ausbildung und Beruf. Dazu gehören \*
+
+- a) \* Berufs-, Studien- und Laufbahnberatung,
+- b) \* schul- und jugendpsychologische Beratung an der Sekundarstufe II,
+- c) \* Lehrpersonenberatung.
+
+<sup>2</sup> Die Berufs-, Studien- und Laufbahnberatung \*
+
+- a) \* unterstützt und berät Jugendliche in der Regel ab der 2. Klasse der Oberstufe, Erwachsene und beteiligte Bezugspersonen in Fragen der Bildungs-, Berufs- und Studienwahl, Weiterbildung, Neuorientierung, Laufbahngestaltung und Anrechnung von Bildungsleistungen,
+- b) \* informiert umfassend über das Bildungsangebot in sämtlichen Bildungsbereichen und sorgt für die Bereitstellung von Informationsmitteln,
+- c) \* arbeitet mit den Bildungsinstitutionen aller Stufen, den Betrieben und den Organisationen der Arbeitswelt zusammen,
+- d) \* stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden und anderer Institutionen im Bereich der beruflichen Integration ab.
+
+<sup>3</sup> Die schul- und jugendpsychologische Beratung an der Sekundarstufe II beinhaltet insbesondere folgende Aufgaben: \*
+
+- a) \* Beurteilung, Beratung und Begleitung bei Lern- und Leistungsbesonderheiten sowie bei psychischen oder psychosozialen Schwierigkeiten, die sich im schulischen oder beruflichen Umfeld zeigen oder sich darauf auswirken,
+- b) \* Beratung und Unterstützung der Schulen, Lehrbetriebe, Bezugspersonen und Behörden insbesondere in Konflikt- und Krisensituationen und in Notfällen,
+- c) \* Öffentlichkeitsarbeit zu lern- und entwicklungspsychologischen Fragestellungen.
+
+<sup>4</sup> Die Lehrpersonenberatung unterstützt Lehrpersonen und Schulleitende bei der Prävention und der Bewältigung von Schwierigkeiten, die im Berufsfeld auftreten oder sich darauf auswirken, durch \*
+
+- a) fach- und unterrichtsbezogene Beratung,
+- b) personenbezogene Beratung und Begleitung,
+- c) Beratung in Konflikt- und Krisensituationen.
+
+<sup>5</sup> Der Regierungsrat regelt durch Verordnung die Einzelheiten zu den Zielgruppen und zu den einzelnen Aufgaben beziehungsweise zum Leistungsangebot. Er kann die Standorte der Beratungsstellen festlegen. Weiter bestimmt er diejenigen Leistungen, die im Sinne eines Grundangebots unentgeltlich sind. Er kann den Bezug von Leistungen des Grundangebots begrenzen und für darüber hinausgehende Bezüge eine Kostenpflicht einführen. Leistungen, die nicht zum Grundangebot gehören, sind zu Vollkosten deckenden Preisen anzubieten. \*
+
+<sup>6</sup> Der Regierungsrat kann die Führung der Beratungsangebote durch Leistungsverträge öffentlichen und privaten Anbietenden übertragen. Die Form und Periodizität der Leistungsverträge, das Kontrollverfahren und die Finanzierungsgrundsätze werden durch Verordnung geregelt. \*
+
+<sup>7</sup> Bezüglich Verschwiegenheit der Mitarbeitenden und Vorgehen in Fällen von häuslicher Gewalt gilt § 60a Abs. 6 und 7. \*
 
 ###### § 61a \* Schulsozialarbeit
 
-<sup>1</sup> Die Schulträger können eine Schulsozialarbeiterin oder einen Schulsozialarbeiter bestellen.
+<sup>1</sup> Die Schulträger können eine oder mehrere Personen für die Schulsozialarbeit einsetzen. \*
 
-<sup>2</sup> Der Regierungsrat regelt die fachliche Unterstützung der Schulsozialarbeiterinnen und Schulsozialarbeiter sowie der Schulträger.
+<sup>2</sup> Der Kanton kann die fachliche Zusammenarbeit zwischen den Schulsozialarbeiterinnen und -arbeitern sowie den Schulen unterstützen. Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
 
 ###### § 62 Schularzt
 
@@ -710,13 +769,9 @@ beschliesst:
 
 <sup>2</sup> Die Schulgemeinden sind verpflichtet, die Schulzahnpflege durchzuführen.
 
-###### § 64 Lehrmittel
+###### § 64 \* …
 
-<sup>1</sup> Zur Beschaffung der Lehr- und Lernmittel unterhält der Kanton einen Lehrmittelverlag und ein didaktisches Zentrum.
-
-###### § 65 \* Mediotheken
-
-<sup>1</sup> Jede Standortgemeinde unterhält für ihre Schule eine Mediothek.
+###### § 65 \* …
 
 # 6. Schullasten
 
@@ -1202,6 +1257,59 @@ Bd. 10 S. 529
 | 13.09.2016 | 01.01.2017 | Titel 7.4. | geändert | 2016/7-07 |
 | 13.09.2016 | 01.01.2017 | § 86 Abs. 1 | geändert | 2016/7-07 |
 | 13.09.2016 | 01.01.2017 | § 88 Abs. 1 | aufgehoben | 2016/7-07 |
+| 22.11.2016 | 01.01.2018 | § 15a Abs. 2<sup>bis</sup> | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 16 Abs. 1 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 16 Abs. 2<sup>bis</sup> | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 16a | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b | Titel geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 1 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 1, lit. a) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 1, lit. b) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 1, lit. c) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 1, lit. d) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 1, lit. e) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 1, lit. f) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 58b Abs. 2 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 59 | aufgehoben | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60 | Titel geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60 Abs. 1 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60 Abs. 2 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60 Abs. 3 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a | Titel geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 1 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 2 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 3 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 3, lit. a) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 3, lit. b) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 3, lit. c) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 3, lit. d) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 4 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 5 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 6 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 7 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 60a Abs. 8 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 | Titel geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 1 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 1, lit. a) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 1, lit. b) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 1, lit. c) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 2 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 2, lit. a) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 2, lit. b) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 2, lit. c) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 2, lit. d) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 3 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 3, lit. a) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 3, lit. b) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 3, lit. c) | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 4 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 5 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 6 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61 Abs. 7 | eingefügt | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61a Abs. 1 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 61a Abs. 2 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 64 | aufgehoben | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 65 | aufgehoben | 2017/8-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1270,7 +1378,11 @@ Bd. 10 S. 529
 | § 15 Abs. 5 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 15 Abs. 6 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 15a | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-06 |
+| § 15a Abs. 2<sup>bis</sup> | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 16 Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 16 Abs. 2<sup>bis</sup> | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 16 Abs. 3 | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 390 |
+| § 16a | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 17 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
 | § 17 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 18 | 17.03.1998 | 01.08.1998 | aufgehoben | 1998 S. 175 |
@@ -1387,13 +1499,62 @@ Bd. 10 S. 529
 | § 58a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 58b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 58b | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
+| § 58b | 22.11.2016 | 01.01.2018 | Titel geändert | 2017/8-02 |
 | § 58b Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 58b Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 58b Abs. 1, lit. a) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 58b Abs. 1, lit. b) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 58b Abs. 1, lit. c) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 58b Abs. 1, lit. d) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 58b Abs. 1, lit. e) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 58b Abs. 1, lit. f) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 58b Abs. 2 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 58c | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 59 | 22.11.2016 | 01.01.2018 | aufgehoben | 2017/8-02 |
 | § 60 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 567 |
+| § 60 | 22.11.2016 | 01.01.2018 | Titel geändert | 2017/8-02 |
+| § 60 Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 60 Abs. 2 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60 Abs. 3 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 60a | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 567 |
+| § 60a | 22.11.2016 | 01.01.2018 | Titel geändert | 2017/8-02 |
+| § 60a Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 60a Abs. 2 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 60a Abs. 3 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 60a Abs. 3, lit. a) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 3, lit. b) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 3, lit. c) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 3, lit. d) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 4 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 5 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 6 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 7 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 60a Abs. 8 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 61 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 567 |
+| § 61 | 22.11.2016 | 01.01.2018 | Titel geändert | 2017/8-02 |
+| § 61 Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 61 Abs. 1, lit. a) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 1, lit. b) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 1, lit. c) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 2 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 61 Abs. 2, lit. a) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 2, lit. b) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 2, lit. c) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 2, lit. d) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 3 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 61 Abs. 3, lit. a) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 3, lit. b) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 3, lit. c) | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 4 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 5 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 6 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 61 Abs. 7 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 61a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 61a Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 61a Abs. 2 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 64 | 22.11.2016 | 01.01.2018 | aufgehoben | 2017/8-02 |
 | § 65 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
+| § 65 | 22.11.2016 | 01.01.2018 | aufgehoben | 2017/8-02 |
 | § 66 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 568 |
 | § 66 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 66 Abs. 5 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
