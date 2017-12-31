@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://zh.odat.ch/cc/711.1-085.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/711.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -138,7 +138,7 @@ Vor Erteilung einer Baubewilligung für ausserhalb der Bauzonen gelegene Bauten 
 
 <sup>2</sup> Bei Bauten und Anlagen, die aus zwingenden Gründen nicht an das öffentliche Kanalnetz und an zentrale Reinigungsanlagen angeschlossen werden können oder für deren Abwässer die zentrale Reinigung nicht geeignet ist, ordnet die Direktion[^1] die besondere Art der Behandlung an.
 
-<sup>3</sup> Die Direktion[^1] oder der Gemeinderat kann anordnen, dass private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
+<sup>3</sup> Die Direktion[^1] oder der Gemeindevorstand[^10] kann anordnen, dass private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
 
 ###### § 21 Sanierungspläne im Allgemeinen
 
@@ -184,7 +184,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>1</sup> Der Verursacher trägt die Kosten der zur Vermeidung, Eindämmung und Behebung von Gewässerverunreinigungen erforderlichen Massnahmen.
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> ...[^11]
 
 # V. Grundwasserschutz
 
@@ -192,13 +192,13 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>1</sup> Die Festlegung der Gewässerschutzbereiche, Zuströmbereiche sowie der Grundwasserschutzzonen und -areale richtet sich nach der Gewässerschutzgesetzgebung des Bundes.
 
-<sup>2</sup> Die Gewässerschutzbereiche Ao und Au, die Zuströmbereiche Zo und Zu sowie die Grundwasserschutzareale werden von der Direktion nach Anhören der interessierten Gemeinden und die Grundwasserschutzzonen vom Gemeinderat festgelegt.
+<sup>2</sup> Die Gewässerschutzbereiche Ao und Au, die Zuströmbereiche Zo und Zu sowie die Grundwasserschutzareale werden von der Direktion nach Anhören der interessierten Gemeinden und die Grundwasserschutzzonen vom Gemeindevorstand[^10] festgelegt.
 
 <sup>3</sup> Die Direktion erstellt eine Grundwasserkarte, eine Gewässerschutzkarte und eine Erdwärmesondenkarte, die laufend den neuen Erkenntnissen anzupassen sind.
 
 ###### § 35[^1] Grundwasserschutzzonen – a. Festsetzung
 
-<sup>1</sup> Die Eigentümer von Grundwasser- und Quellfassungen beschaffen die für die Zonenausscheidung erforderlichen Grundlagen. Auf Antrag der Fassungseigentümer setzt der Gemeinderat die erforderlichen Grundwasserschutzzonen fest und erlässt die zugehörigen Schutzvorschriften. Mit Zustimmung der Direktion kann die Behörde der Standortgemeinde die Grundwasserschutzzonen für Anlagen einer anderen Gemeinde festsetzen. In diesem Falle steht der Standortgemeinde für die Zonenausscheidung das Rückgriffsrecht auf die interessierte Gemeinde oder den betreffenden Anlageeigentümer zu.
+<sup>1</sup> Die Eigentümer von Grundwasser- und Quellfassungen beschaffen die für die Zonenausscheidung erforderlichen Grundlagen. Auf Antrag der Fassungseigentümer setzt der Gemeindevorstand[^10] die erforderlichen Grundwasserschutzzonen fest und erlässt die zugehörigen Schutzvorschriften. Mit Zustimmung der Direktion kann die Behörde der Standortgemeinde die Grundwasserschutzzonen für Anlagen einer anderen Gemeinde festsetzen. In diesem Falle steht der Standortgemeinde für die Zonenausscheidung das Rückgriffsrecht auf die interessierte Gemeinde oder den betreffenden Anlageeigentümer zu.
 
 <sup>2</sup> Die Pläne der Grundwasserschutzzonen und die Schutzvorschriften sind der Direktion nach deren Festsetzung zur Genehmigung einzureichen.
 
@@ -212,7 +212,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>1</sup> Die Schutzzonen sind in einen Fassungsbereich sowie in eine engere und eine weitere Schutzzone zu unterteilen. Die Schutzvorschriften richten sich nach der Gewässerschutzgesetzgebung des Bundes.
 
-<sup>2</sup> Der Gemeinderat ordnet die erforderlichen Schutzmassnahmen nach Massgabe der bundesrechtlichen Vorschriften sowie der örtlichen Bedürfnisse im Einzelfall an. Die Direktion erlässt die notwendigen Richtlinien. Rechtskräftig verfügte Anordnungen können im Grundbuch angemerkt werden.
+<sup>2</sup> Der Gemeindevorstand[^10] ordnet die erforderlichen Schutzmassnahmen nach Massgabe der bundesrechtlichen Vorschriften sowie der örtlichen Bedürfnisse im Einzelfall an. Die Direktion erlässt die notwendigen Richtlinien. Rechtskräftig verfügte Anordnungen können im Grundbuch angemerkt werden.
 
 ###### § 37 Grundwasserschutzareale
 
@@ -228,7 +228,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 ###### § 39 Bekanntmachung und Parteirechte
 
-<sup>1</sup> Die Pläne über die Ausscheidung von Schutzzonen und Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie den betroffenen Grundeigentümern mitzuteilen.[^11]
+<sup>1</sup> Die Pläne über die Ausscheidung von Schutzzonen und Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie den betroffenen Grundeigentümern mitzuteilen.[^12]
 
 <sup>2</sup> Wer durch die Festsetzung der Gewässerschutzbereiche Ao und Au oder der Zuströmbereiche Zo und Zu in seinen Rechten betroffen ist, kann im Bewilligungsverfahren den Beweis erbringen, dass die vorgenommene Abgrenzung der Bereiche den hydrogeologischen Verhältnissen des Einzelfalles nicht gerecht wird.
 
@@ -246,7 +246,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 # VI. Beiträge und Gebühren
 
-###### § 42[^12] Mehrwertsbeiträge – a. Leistungspflicht
+###### § 42[^13] Mehrwertsbeiträge – a. Leistungspflicht
 
 <sup>1</sup> Die Grundeigentümer, deren Liegenschaften durch den Bau öffentlicher Abwasserleitungen eine Wertvermehrung erfahren, haben der Gemeinde Beiträge an die Kosten zu leisten.
 
@@ -272,7 +272,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>2</sup> Die Gebühren decken die nach Abzug allfälliger Bundes- und Staatsbeiträge verbleibenden Kosten für Bau, Betrieb, Unterhalt, Verzinsung und Abschreibung der Anlagen sowie die übrigen Kosten der Abwasserbeseitigung.
 
-###### § 45a[^13] Kostenbeteiligungen von Gemeinwesen
+###### § 45a[^14] Kostenbeteiligungen von Gemeinwesen
 
 Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das aus einer Gewässerschutzmassnahme einen besonderen Nutzen zieht, angemessene Beiträge an seine Kosten verlangen. Der Beitrag bemisst sich vor allem nach den eingesparten Kosten eigener Schutzmassnahmen.
 
@@ -287,29 +287,29 @@ Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das aus ein
 
 <sup>2</sup> Es können insbesondere auch zinsgünstige Darlehen, Risikogarantien oder Bürgschaften gewährt werden.
 
-§§ 47–50.[^14]
+§§ 47–50.[^15]
 
 ###### § 51 Öffentlicherklärung
 
 <sup>1</sup> Der Regierungsrat kann private Unternehmungen zur Erstellung und zum Betrieb von Anlagen im Sinne von § 46 als öffentliche Unternehmungen erklären, insbesondere wenn sie einem grösseren Personenkreis dienen sollen.
 
-<sup>2</sup> Dem Bauherrn stehen die den öffentlichen Unternehmungen durch die kantonale Gesetzgebung über die Abtretung von Privatrechten[^8] eingeräumten Rechte zu.[^15]
+<sup>2</sup> Dem Bauherrn stehen die den öffentlichen Unternehmungen durch die kantonale Gesetzgebung über die Abtretung von Privatrechten[^8] eingeräumten Rechte zu.[^16]
 
 # VIII. Schlussbestimmungen
 
-###### § 52[^11] Rechtsschutz – a. Rekursinstanz
+###### § 52[^12] Rechtsschutz – a. Rekursinstanz
 
-<sup>1</sup> Anordnungen, die in Anwendung des Gewässerschutzgesetzes vom 24. Januar 1991[^16] und dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
+<sup>1</sup> Anordnungen, die in Anwendung des Gewässerschutzgesetzes vom 24. Januar 1991[^17] und dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
 
 <sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
-###### § 52a[^17] b. Behördenbeschwerde
+###### § 52a[^18] b. Behördenbeschwerde
 
 Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 
 ###### § 53 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich gegen dieses Gesetz oder ausführende Erlasse und gestützt darauf ergangene Verfügungen verstösst, wird unter Vorbehalt der Anwendung des Strafgesetzbuches[^18] und der Gewässerschutzgebung[^3] des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt. Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 20 000 bestraft.[^19]
+<sup>1</sup> Wer vorsätzlich gegen dieses Gesetz oder ausführende Erlasse und gestützt darauf ergangene Verfügungen verstösst, wird unter Vorbehalt der Anwendung des Strafgesetzbuches[^19] und der Gewässerschutzgebung[^3] des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt. Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 20 000 bestraft.[^20]
 
 <sup>2</sup> Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -321,15 +321,15 @@ Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder 
 
 ###### § 54 Aufhebung bisherigen Rechts
 
-Die mit diesem Gesetz in Widerspruch stehenden Bestimmungen früherer Gesetze werden aufgehoben, insbesondere: . . .[^20]
+Die mit diesem Gesetz in Widerspruch stehenden Bestimmungen früherer Gesetze werden aufgehoben, insbesondere: . . .[^21]
 
 ###### § 55 Änderung bisherigen Rechts – a. Wassergesetz
 
-Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. Dezember 1901 / 2. Juli 1967 wird wie folgt geändert: . . .[^20]
+Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. Dezember 1901 / 2. Juli 1967 wird wie folgt geändert: . . .[^21]
 
 ###### § 56 b. EG zum ZGB
 
-§ 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .[^20]
+§ 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .[^21]
 
 ###### § 57 Vollzug
 
@@ -339,7 +339,7 @@ Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. De
 
 ###### § 58 Inkrafttreten
 
-Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch den Bundesrat[^21] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^22].
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch den Bundesrat[^22] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^23].
 
 # Übergangsbestimmung zur Gesetzesänderung vom 15. März 2004
 
@@ -362,19 +362,20 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^7]: LS 711.11.
 [^8]: LS 781.
 [^9]: Eingefügt durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^10]: Aufgehoben durch G über die Anpassung des Feuerwehrwesens an das Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383). In Kraft seit 1. Juni 2009.
-[^11]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^12]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^13]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^14]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^15]: Fassung gemäss G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^16]: SR 814.20.
-[^17]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^18]: SR 311.0.
-[^19]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^20]: Text siehe OS 45, 458.
-[^21]: Vom Bundesrat am 5. Juni 1975 genehmigt.
-[^22]: In Kraft seit 1. Juli 1975.
-[^23]: LS 131.1.
-[^24]: LS 175.2.
-[^25]: LS 700.1.
+[^10]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^11]: Aufgehoben durch G über die Anpassung des Feuerwehrwesens an das Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383). In Kraft seit 1. Juni 2009.
+[^12]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^13]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^14]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^15]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
+[^16]: Fassung gemäss G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
+[^17]: SR 814.20.
+[^18]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^19]: SR 311.0.
+[^20]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^21]: Text siehe OS 45, 458.
+[^22]: Vom Bundesrat am 5. Juni 1975 genehmigt.
+[^23]: In Kraft seit 1. Juli 1975.
+[^24]: LS 131.1.
+[^25]: LS 175.2.
+[^26]: LS 700.1.
