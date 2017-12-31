@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/45458/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/191369/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -13,44 +13,41 @@ format: "pdf"
 
 Lescha per promover la tgira da persunas malsaunas e
 l'assistenza da persunas attempadas e da persunas che
-basegnan tgira * (lescha per promover la tgira da persunas
-malsaunas)
-dals 02-12-1979 (versiun dals 01-01-2017)
+basegnan tgira (lescha per promover la tgira da persunas
+malsaunas, LTM)
+dals 30-08-2017 (versiun dals 01-01-2018)
 
-acceptada dal pievel ils 2 da december 19791)
+Il cussegl grond dal chantun Grischun1),
+sa basond sin l'art. 87 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 16 da matg 2017 3),
 
-1. En general
-Art. 1 *
-Princip
+concluda:
+
+1. Disposiziuns generalas
+Art. 1
+Princips
 1
 Tras la planisaziun dal provediment staziunar da la populaziun e tras la concessiun
 da contribuziuns promova il chantun in tractament medicinal, ina tgira sco er
-in'assistenza medicinala da persunas malsaunas, da pazients da lunga durada sco er
-da persunas attempadas, e quai confurm al basegn, en moda adequata ed economica
-ed en la qualitad necessaria. *
+in'assistenza medicinala ambulanta e staziunara da persunas malsaunas, da pazientas
+e pazients da lunga durada sco er da persunas attempadas, e quai confurm al basegn,
+en moda adequata ed economica ed en la qualitad necessaria.
 2
-Il dretg dal pazient da tscherner libramain l'ospital e la chasa da tgira resta garantì.
-Art. 1a *
-Egualitad da las schlattainas
-1
-Las indicaziuns davart las persunas, davart las funcziuns e davart las professiuns en
-questa lescha ed en las ordinaziuns correspundentas sa refereschan ad omaduas
-schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da quests relaschs.
-Art. 2 *
-
-…
-
-Art. 3 *
-
-Furniturs da prestaziuns che han il dretg da survegnir
-contribuziuns *
+Il dretg da las pazientas e dals pazients da tscherner libramain l'ospital e la chasa da
+tgira resta garantì.
+Art. 2
+Furniturs da prestaziuns che han il dretg da survegnir contribuziuns
 1
 Il chantun sustegna:
-a) * ils ospitals e las chasas da parturir che figureschan sin ina glista d'ospitals;
+a)
+ils ospitals e las chasas da parturir che figureschan sin ina glista d'ospitals;
 1)
+2)
+3)
 
-M dals 6 da november 1978, 387; PCG 1978/79, 799 (1. lectura), PCG 1979/80, 51
-(2. lectura)
+PCG 2017/2018, 29
+DG 110.100
+pagina 5
 
 * tabellas da las modificaziuns a la fin dal relasch
 
@@ -60,117 +57,31 @@ M dals 6 da november 1978, 387; PCG 1978/79, 799 (1. lectura), PCG 1979/80, 51
 b)
 
 las chasas da persunas attempadas e da tgira e las gruppas da tgira che vegnan
-menziunadas sin la glista da las chasas da tgira;
+menziunadas sin ina glista da las chasas da tgira;
 c)
 ils servetschs da la tgira ed assistenza a chasa che han ina permissiun da
 manaschi;
 d)
-las tgirunzas diplomadas ch'èn renconuschidas da la regenza;
+las tgirunzas diplomadas ed ils tgirunzs diplomads che dastgan exequir
+activitads a quint da l'assicuranza obligatorica per la tgira da persunas
+malsaunas;
 e)
-ils servetschs da la cussegliaziun per mammas e per babs che han ina incarica
-da prestaziun communala;
-f) * las organisaziuns da salvament ch'èn renconuschidas da la regenza.
-g) * …
+las organisaziuns da salvament renconuschidas.
 2
-Sch'in basegn cumprovà è avant maun, po la regenza extender il sustegn sin
-ulteriurs furniturs da prestaziuns.
+Sch'in basegn è cumprovà, po la regenza extender il sustegn sin ulteriurs furniturs
+da prestaziuns.
 3
-…*
-4
-Tgirunzas diplomadas che pratitgeschan in'activitad da gudogn independenta
-vegnan renconuschidas sco tgirunzas che han il dretg da survegnir contribuziuns,
-sch'ellas adempleschan las pretensiuns a la qualitad da la structura che vegnan
-prescrittas da la regenza.
-5
-…*
-Art. 4 *
-Datas che ston vegnir inoltradas
-1
-Ils furniturs da prestaziuns che vegnan sustegnids dal chantun èn obligads d'inoltrar
-gratuitamain a l'uffizi cumpetent las datas dals custs e da las prestaziuns che sa
-refereschan als pazients e ch'èn necessarias per eruir las contribuziuns da gestiun. La
-regenza fixescha las datas che ston vegnir inoltradas, l'uffizi il termin, fin al qual
-questas datas ston vegnir furnidas.
-2
-Il chantun po publitgar datas dals furniturs da prestaziuns. Datas che sa refereschan
-a la gestiun pon vegnir publitgadas en furma betg anonimisada.
-Art. 5 *
-Regiuns d'ospital
-1
-Il chantun vegn dividì en las suandantas regiuns d'ospital:
-a) * regiun d'ospital da la Val dal Rain grischuna cun las vischnancas: Favugn,
-Flem, Tumein, Trin, Panaduz, Domat, Razén, Cuira, Churwalden,
-Tschiertschen-Praden, Haldenstein, Landquart, Trimmis, Vaz sut, Zizers,
-Fläsch, Jenins, Maiavilla, Malans, Arosa, Maladers, Vaz, Lantsch;
-b)
-regiun d'ospital da l'Engiadin'ota cun las vischnancas: Bever, Schlarigna,
-Madulain, Puntraschigna, La Punt-Chamues-ch, Samedan, San Murezzan,
-S-chanf, Segl, Silvaplauna, Zuoz;
-c) * regiun d'ospital da l'Engiadina bassa cun las vischnancas: Zernez, Samignun,
-Scuol, Valsot;
-d) * regiun d'ospital da Tavau cun las vischnancas: Tavau, Schmitten;
-e) * regiun d'ospital da la Surselva cun las vischnancas: Breil, Mustér, Medel
-(Lucmagn), Sumvitg, Tujetsch, Trun, Falera, Glion, Laax, Mundaun, Sagogn,
-Schluein, Lumnezia, Val S. Pieder, Andiast, Sursaissa, Vuorz, Val Stussavgia;
-
-2
-
-506.000
-f) *
-
-regiun d'ospital da la Mantogna/Tumleastga/Valragn/Alvra cun las
-vischnancas: Avras, Tumleastga, Farschno, Giuvaulta, Scharàns, Seglias,
-Valragn, Nufenen, Spleia, Sufers, Andeer, Casti-Vargistagn, Donat, Farera,
-Lon, Maton, Runtgaglia, Ziràn-Reschen, Cazas, Flearda, Masagn, Tusaun,
-Tschappina, Urmagn, Mut, Alvaschagn, Casti, Alvagni, Brinzauls, Surava,
-Bravuogn, Filisur;
-g)
-regiun d'ospital dal Surses cun las vischnancas: Beiva, Cunter, Mon, Mulegns,
-Murmarera, Riom-Parsonz, Salouf, Savognin, Sour, Stierva, Tinizong-Rona;
-h) * regiun d'ospital dal Partenz cun las vischnancas: Fideris, Furna, Jenaz,
-Claustra-Serneus, Cunter en il Partenz, Küblis, Saas en il Partenz, Luzein,
-St. Antönien, Grüsch, Schiers, Seewis;
-i) * regiun d'ospital da la Val Müstair cun la vischnanca da Val Müstair;
-k) * regiun d'ospital dal Puschlav cun las vischnancas: Brusio, Puschlav;
-l) * regiun d'ospital da la Bregaglia cun la vischnanca da Bregaglia;
-m) * regiun d'ospital da la Val Mesauc-Calanca cun las vischnancas: Lostallo,
-Mesauc, Soazza, Cama, Grono, Leggia, Roveredo, San Vittore, Verdabbio,
-Calanca, Buseno, Castaneda, Rossa, Sta. Maria i.C.
-Art. 6 *
-Ospitals publics
-1
-Sco ospitals acutsomatics publics en il senn da questa lescha valan l'ospital
-chantunal dal Grischun a Cuira, l'ospital d'Engiadin'ota a Samedan, l'ospital da
-Tavau a Tavau, l'ospital regiunal da la Surselva a Glion, l'ospital da Tusaun a
-Tusaun, l'ospital d'Engiadina bassa a Scuol, l'ospital regiunal dal Partenz a Schiers,
-l'ospital cirquital dal Surses a Savognin, l'ospital San Sisto a Puschlav, l'ospital-asil
-da la Bregaglia a Promontogno, l'ospital da la Val Müstair a Sta. Maria V.M.
-2
-Sco ospitals psichiatrics publics en il senn da questa lescha valan las clinicas
-Waldhaus e Beverin dals servetschs psichiatrics dal Grischun e la staziun d'uffants e
-da giuvenils da la psichiatria d'uffants e da giuvenils dal Grischun.
-Art. 6a *
-
-…
-
-Art. 7 *
-Organisaziun da las regiuns d'ospital e da planisaziun
-1
-Las vischnancas da las singulas regiuns d'ospital sco er da las regiuns da
-planisaziun concernent la tgira ed assistenza parzialmain staziunara e staziunara per
-pazients da lunga durada e da persunas attempadas, concernent la tgira ed assistenza
-a chasa sco er concernent la cussegliaziun per mammas e per babs ston s'organisar
-en moda cunvegnenta.
-
-3
-
-506.000
-Art. 8 *
-Restituziun
+Per controllar l'obligaziun dal maun public da pajar contribuziuns a prestaziuns
+dals furniturs da prestaziuns che han il dretg da survegnir contribuziuns ha l'uffizi
+cumpetent (uffizi) il dretg da verifitgar la vischnanca da domicil u da dimora da la
+persuna tractada respectivamain da la persuna che retira prestaziuns, e quai a maun
+d'ina procedura d'invista dal register central d'abitantas e d'abitants.
+Art. 3
+Restituziun da contribuziuns da construcziun
 1
 Sch'ina instituziun che vegn sustegnida dal chantun cun contribuziuns da
-construcziun vegn duvrada per in auter intent, ston vegnir restituids 4 pertschient da
-la contribuziun pajada, e quai per mintga onn che manca fin 25 onns, dapi che la
+construcziun vegn duvrada per in auter intent, ston vegnir restituids per mintga onn
+che manca 4 pertschient da la contribuziun pajada, e quai fin 25 onns, dapi che la
 contribuziun è vegnida concedida. La regenza fixescha l'import che sto vegnir
 restituì.
 2
@@ -178,63 +89,179 @@ Per dumondas da restituziun exista in dretg da pegn legal dal chantun che suonda
 las grevezzas inscrittas tenor l'artitgel 836 dal cudesch civil svizzer 1). Il dretg da
 pegn sto vegnir inscrit en il register funsil.
 3
-Tar midadas d'intent ch'èn en l'interess dal chantun, po la regenza desister da
-pretender ina restituziun.
+Tar midadas d'intent ch'èn en l'interess dal chantun, po la regenza desister d'ina
+pretensiun da restituziun.
+Art. 4
+Gestiun e rendaquint
+1
+La regenza po relaschar prescripziuns davart la gestiun, davart il rendaquint, davart
+la concepziun da las tariffas, davart ils plans da las plazzas da lavur e da la
+classificaziun sco er davart las cundiziuns d'engaschament per il persunal dals
+furniturs da prestaziuns che han il dretg da survegnir contribuziuns. Ella po
+examinar da tut temp ils cudeschs, laschar prender invista dals mussaments tras
+l'uffizi cumpetent e controllar la gestiun sco er far cumparegliaziuns tranter ils
+singuls furniturs da prestaziuns sin basa da las retschertgas.
+2
+Ella relascha prescripziuns davart l'autezza maximala da las reservas da las chasas
+da persunas attempadas e da tgira e dals servetschs da la tgira ed assistenza a chasa
+che han il dretg da survegnir contribuziuns.
 
-2. Planisaziun dals ospitals e glista dals ospitals *
-Art. 9 *
+1)
+
+2
+
+CS 210
+
+506.000
+Art. 5
+Datas che ston vegnir inoltradas
+1
+Ils furniturs da prestaziuns che vegnan sustegnids dal chantun èn obligads d'inoltrar
+gratuitamain a l'uffizi cumpetent las datas dals custs e da las prestaziuns che sa
+refereschan als pazients e ch'èn necessarias per eruir las contribuziuns da gestiun. La
+regenza fixescha las datas che ston vegnir inoltradas. L'uffizi determinescha il
+termin, entaifer il qual las datas ston vegnir inoltradas.
+2
+Il chantun po publitgar datas dals furniturs da prestaziuns. Datas che sa refereschan
+a la gestiun pon vegnir publitgadas en furma betg anonimisada.
+Art. 6
+Ospitals publics
+1
+Sco ospitals acutsomatics publics en il senn da questa lescha valan l'ospital
+chantunal dal Grischun a Cuira, l'ospital d'Engiadin'ota a Samedan, l'ospital da
+Tavau a Tavau, l'ospital regiunal da la Surselva a Glion, l'ospital da Tusaun a
+Tusaun, l'ospital d'Engiadina bassa a Scuol, l'ospital Schiers a Schiers, l'ospital
+Surses a Savognin, l'ospital San Sisto a Puschlav, il center da sanadad Bregaglia a
+Promontogno, l'ospital da la Val Müstair a Sta. Maria V.M.
+2
+Sco ospitals psichiatrics publics en il senn da questa lescha valan las clinicas
+Waldhaus e Beverin dals servetschs psichiatrics dal Grischun e la staziun d'uffants e
+da giuvenils da la psichiatria d'uffants e da giuvenils dal Grischun.
+Art. 7
+Regiuns d'ospital
+1
+Il chantun vegn dividì en las suandantas regiuns d'ospital:
+a)
+regiun d'ospital da la Val dal Rain grischuna cun las vischnancas dad Arosa,
+Churwalden, Cuira, Domat, Favugn, Fläsch, Flem, Haldenstein, Jenins,
+Landquart, Lantsch, Maiavilla, Maladers, Malans, Panaduz, Razén, Trimmis,
+Trin, Tumein, Tschiertschen-Praden, Vaz sut, Vaz, Zizers;
+b)
+regiun d'ospital da l'Engiadin'ota cun las vischnancas da Bever, La Punt
+Chamues-ch, Madulain, Puntraschigna, Samedan, San Murezzan, S-chanf,
+Schlarigna, Segl, Silvaplauna, Zuoz;
+c)
+regiun d'ospital da l'Engiadina bassa cun las vischnancas da Samignun, Scuol,
+Valsot, Zernez;
+d)
+regiun d'ospital da Tavau cun las vischnancas da Schmitten, Tavau;
+e)
+regiun d'ospital da la Surselva cun las vischnancas dad Andiast, Breil, Falera,
+Glion, Laax, Lumnezia, Medel (Lucmagn), Mustér, Sagogn, Schluein,
+Sumvitg, Sursaissa Mundaun, Trun, Tujetsch, Val S. Pieder, Val Stussavgia,
+Vuorz;
+f)
+regiun d'ospital da la Mantogna/Tumleastga/Valragn/Alvra cun las
+vischnancas dad Alvra, Andeer, Avras, Bravuogn, Casti-Vargistagn, Cazas,
+Donat, Farera, Farschno, Filisur, Flearda, Giuvaulta, Lon, Masagn, Maton,
+Mut, Nufenen, Runtgaglia, Scharàns, Seglias, Spleia, Sufers, Tschappina,
+Tumleastga, Tusaun, Urmagn, Valragn, Ziràn-Reschen;
+g)
+regiun d'ospital dal Surses cun la vischnanca da Surses;
+
+3
+
+506.000
+h)
+i)
+j)
+k)
+l)
+
+regiun d'ospital dal Partenz cun las vischnancas da Claustra-Serneus, Cunter
+en il Partenz, Fideris, Furna, Grüsch, Jenaz, Küblis, Luzein, Schiers, Seewis;
+regiun d'ospital da la Val Müstair cun la vischnanca da Val Müstair;
+regiun d'ospital dal Puschlav cun las vischnancas da Brusio, Puschlav;
+regiun d'ospital da la Bregaglia cun la vischnanca da Bregaglia;
+regiun d'ospital da la Val Mesauc-Calanca cun las vischnancas da Buseno,
+Calanca, Cama, Castaneda, Grono, Lostallo, Mesauc, Rossa, Roveredo, San
+Vittore, Soazza, Sta. Maria i.C.
+
+Art. 8
+Regiuns da planisaziun
+1
+Suenter avair tadlà las vischnancas po la regenza designar las regiuns da
+planisaziun per purschidas per la tgira ed assistenza staziunara da pazientas e
+pazients da lunga durada e da persunas attempadas e per ils servetschs da la tgira ed
+assistenza a chasa ed attribuir las vischnancas a las regiuns da planisaziun.
+Art. 9
+Organisaziun da las regiuns d'ospital e da planisaziun
+1
+Las vischnancas da las singulas regiuns d'ospital sco er da las regiuns da
+planisaziun concernent la tgira ed assistenza staziunara da pazientas e pazients da
+lunga durada e da persunas attempadas, sco er concernent la tgira ed assistenza a
+chasa ston s'organisar en moda cunvegnenta.
+2
+Ils purtaders dals furniturs da prestaziuns ston conceder in dretg da cogestiun
+commensurà a las vischnancas da lur regiun d'ospital respectivamain da lur regiun
+da planisaziun concernent la tgira ed assistenza staziunara da pazientas e pazients da
+lunga durada e da persunas attempadas sco er concernent la tgira ed assistenza a
+chasa.
+
+2. Planisaziun dals ospitals e glista dals ospitals
+Art. 10
 Planisaziun dals ospitals
 1
 Tenor las directivas da la legislaziun federala davart l'assicuranza da malsauns fa la
 regenza ina planisaziun per il provediment staziunar da la populaziun dal chantun e
-da las persunas che sa trategnan en il chantun en la medischina acuta, en la
+da las persunas, che sa trategnan en il chantun, en la medischina acuta, en la
 psichiatria ed en la reabilitaziun. La planisaziun dals ospitals sto vegnir controllada
 periodicamain.
 2
 Ella cuntegna en spezial:
 a)
-eruida dal basegn futur;
+l'eruida dal basegn futur;
 b)
-disposiziun da la purschida ch'è necessaria per il provediment;
+la disposiziun da la purschida ch'è necessaria per il provediment;
 c)
-attribuziun da las prestaziuns medicinalas a gruppas da prestaziun;
+l'attribuziun da las prestaziuns medicinalas a gruppas da prestaziun;
 d)
-disposiziun da las pretensiuns ch'èn specificas per las gruppas da prestaziun a
-la qualitad da la structura e dals ulteriurs criteris d'evaluaziun;
+la disposiziun da las pretensiuns ch'èn specificas per las gruppas da prestaziun
+a la qualitad da la structura e dals ulteriurs criteris d'evaluaziun;
 e)
-evaluaziun dals furniturs da prestaziuns.
-Art. 10 *
+l'evaluaziun dals furniturs da prestaziuns.
+
+4
+
+506.000
+Art. 11
 
 Glista dals ospitals
 1. cumpetenza e cuntegn
 1
 Sin basa da la planisaziun dals ospitals relascha la regenza ina glista dals ospitals.
 2
-La glista dals ospitals cuntegna ils ospitals chantunals ed extrachantunals sco er las
-chasas da parturir chantunalas ed extrachantunalas ch'èn necessaris per garantir il
-provediment staziunar da la populaziun dal chantun e da las persunas che sa
-trategnan en il chantun, las incaricas da prestaziun ch'èn vegnidas dadas a las
-singulas instituziuns sin basa da gruppas da prestaziun medicinalas sco er
-pretensiuns e cundiziuns che tutgan eventualmain tiers.
+La glista dals ospitals cuntegna:
+a)
+ils ospitals chantunals ed extrachantunals sco er las chasas da parturir
+chantunalas ed extrachantunalas ch'èn necessaris per garantir il provediment
+staziunar da la populaziun dal chantun e da las persunas che sa trategnan en il
+chantun;
+b)
+las incaricas da prestaziun ch'èn vegnidas dadas a las singulas instituziuns sin
+basa da gruppas da prestaziun medicinalas sco er pretensiuns e cundiziuns che
+tutgan eventualmain tiers.
 3
 Tar la concessiun d'incaricas da prestaziun per il provediment da basa sto vegnir
 resguardà er il temp, durant il qual l'ospital è cuntanschibel per la populaziun che sto
 vegnir provedida.
-1)
-
 4
-
-CS 210
-
-506.000
-4
-
 Per promover lur cumpetitivitad pon vegnir concedidas als ospitals dal Grischun
 incaricas da prestaziun che surpassan il basegn.
 5
 Entaifer l'incarica da prestaziun n'èsi betg permess als ospitals da furnir u da
 laschar furnir prestaziuns medicinalas ordaifer las localitads da l'ospital.
-Art. 10a *
+Art. 12
 2. pretensiuns per conceder incaricas da prestaziun
 1
 Incaricas da prestaziun pon vegnir concedidas ad ospitals che adempleschan las
@@ -244,12 +271,13 @@ a)
 prontezza da furnir il spectrum da prestaziuns ch'è definì da la regenza per
 garantir il provediment dal chantun u d'ina regiun fin ch'il termin da desditga è
 scadì respectivamain fin che la regenza mida u stritga l'incarica da prestaziun
-tenor l'artitgel 10d;
+tenor l'artitgel 14;
 b)
 infrastructura ch'è suffizienta per ademplir l'incarica da prestaziun;
 c)
 gestiun en l'agen num e sin agen quint da las capacitads da tractament e da
-visita ch'èn necessarias per furnir las prestaziuns medicinalas als pazients;
+visita ch'èn necessarias per furnir las prestaziuns medicinalas a las pazientas
+ed als pazients;
 d)
 utilisaziun da la quota d'investiziun da las tariffas per l'intent ch'è previs per
 quai;
@@ -258,16 +286,20 @@ participaziun a mesiraziuns naziunalas da la qualitad;
 f)
 accogliment da cas d'urgenza durant 24 uras al di;
 g)
-quota minimala da 60 pertschient da pazients dal Grischun, per il tractament
-staziunar dals quals èn vegnidas messas a quint mo prestaziuns da
-l'assicuranza obligatorica per la tgira da malsauns, vi dal total dals pazients dal
-Grischun da l'assicuranza obligatorica per la tgira da malsauns;
+quota minimala da 60 pertschient da pazientas e pazients dal Grischun, per il
+tractament staziunar da las qualas e dals quals èn vegnidas messas a quint mo
+prestaziuns da l'assicuranza obligatorica per la tgira da persunas malsaunas, vi
+dal total da las pazientas e dals pazients dal Grischun da l'assicuranza
+obligatorica per la tgira da persunas malsaunas;
 h)
 implementaziun d'in concept per il manaschament d'entrada e da relaschada;
 i)
 cumpilaziun e publicaziun dal quint annual tenor ils standards renconuschids
 en general da far rendaquints per ospitals;
-k)
+5
+
+506.000
+j)
 cundiziuns d'engaschament ch'èn usitadas en la branscha.
 2
 La concessiun d'incaricas da prestaziun po:
@@ -281,7 +313,7 @@ Per cuvrir il basegn pon vegnir inscrits sin la glista dals ospitals excepziunal
 er ospitals che n'adempleschan betg tut las pretensiuns tenor l'alinea 1. Sch'i resultan
 da quai avantatgs finanzials per l'ospital, sto el cumpensar quai cun ina taxa che
 vegn fixada da la regenza.
-Art. 10b *
+Art. 13
 3. obligaziun da furnir prestaziuns
 1
 Ospitals che han survegnì ina incarica da prestaziun èn obligads da furnir il
@@ -289,95 +321,48 @@ spectrum da prestaziuns ch'è cuntegnì en l'incarica da prestaziun.
 2
 La regenza po obligar ospitals en il chantun da furnir tschertas prestaziuns, sche
 quellas èn necessarias per garantir il provediment da la sanadad.
-
-5
-
-506.000
-Art. 10c *
+Art. 14
 4. desditga da l'incarica da prestaziun
 1
 La regenza ed ils ospitals pon desdir l'incarica da prestaziun per la fin da l'onn,
 resguardond in termin da desditga da 12 mais.
-Art. 10d *
+Art. 15
 5. sancziuns
 1
-L'uffizi responsabel po chastiar l'ospital da glista cun ina multa da fin a
-500 000 francs, sche quel:
+L'uffizi responsabel po chastiar l'ospital da glista cun ina multa da fin a 500 000
+francs, sche quel:
 a)
-n'ademplescha betg u betg pli u mo per part las pretensiuns tenor l'artitgel 10a
+n'ademplescha betg u betg pli u mo per part las pretensiuns tenor l'artitgel 11
 ch'èn decisivas per ch'el vegnia inscrit sin la glista dals ospitals;
 b)
 n'observa betg l'incarica da prestaziun u las pretensiuns e cundiziuns ch'èn
 colliadas cun tala;
 c)
 na furnescha betg las prestaziuns che la regenza al prescriva sin basa da
-l'artitgel 10b alinea 2 per garantir il provediment da la sanadad;
+l'artitgel 13 alinea 2 per garantir il provediment da la sanadad;
 d)
 n'observa betg las disposiziuns dal dretg da las acquisiziuns publicas.
 2
 Ultra da quai po la regenza stritgar l'ospital da la glista dals ospitals u adattar
 l'incarica da prestaziun concedida ad el.
-Art. 10e *
-Planisaziun da las chasas da tgira e glista da las chasas da tgira
+
+3. Contribuziuns ad ospitals ed a chasas da parturir
+Art. 16
+Contribuziuns d'investiziun
 1
-Tenor las directivas da la legislaziun davart l'assicuranza da malsauns fa la regenza
-ina planisaziun per la tgira e per l'assistenza da pazients da lunga durada e da
-persunas attempadas e relascha – sin basa da la planisaziun da las chasas da tgira –
-ina glista da las chasas da tgira.
-2
-En quest connex valan las disposiziuns davart la planisaziun dals ospitals e davart
-la glista dals ospitals confurm al senn.
-
-3. Contribuziuns a las investiziuns dals ospitals *
-Art. 11 *
-
-Contribuziuns chantunalas
-1. en general
-
-1
-
-…*
-…*
-3
-…*
-4
 Per investiziuns ch'èn d'in interess surregiunal po il cussegl grond fixar ina
 contribuziun d'investiziun supplementara ad in singul ospital.
-5
-…*
-2
-
-Art. 11a *
-
-…
-
-Art. 12 *
-
-…
 
 6
 
 506.000
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
-
-4. Contribuziuns ad ospitals ed a chasas da parturir *
-Art. 16 *
+Art. 17
 Cunvegnas da prestaziun
 1
-En ina cunvegna da prestaziun cun ils ospitals publics fixescha la regenza:
+En cunvegnas da prestaziun cun ils ospitals publics fixescha la regenza:
 a)
-las prestaziuns obligatoricas staziunaras da la LAA, da la LAI e da la LAM
-che han il dretg da survegnir contribuziuns;
+las prestaziuns obligatoricas staziunaras che han il dretg da survegnir
+contribuziuns tenor la lescha federala davart l'assicuranza d'invaliditad 1);
 b)
 l'incumbensa en ils secturs da l'instrucziun universitara e da la perscrutaziun;
 c)
@@ -388,88 +373,79 @@ d'ambulanza e che han il dretg da survegnir contribuziuns.
 2
 Per garantir il provediment po la regenza er far cunvegnas da prestaziun cun
 ospitals privats u cun ospitals extrachantunals.
-Art. 17 *
+Art. 18
 Part dal maun public
 1
 La regenza fixescha la part ch'il maun public sto pajar vi da las indemnisaziuns per
-prestaziuns obligatoricas staziunaras tenor la LAMal, las qualas èn vegnidas
-concludidas tranter las assicuranzas da malsauns, ils ospitals e las chasas da parturir
-u ch'èn vegnidas fixadas suveranamain. *
+prestaziuns obligatoricas staziunaras tenor la LAMal ch'èn vegnidas concludidas
+tranter las assicuranzas da malsauns, ils ospitals e las chasas da parturir u ch'èn
+vegnidas fixadas uffizialmain.
 2
-La decisiun da la regenza è definitiva.
-3
 La part fixada ch'il maun public sto pajar vala er per las clinicas da di dals ospitals
-psichiatrics publics. *
-Art. 18 *
-
-Contribuziuns chantunalas e communalas
-1. princip
+psichiatrics publics.
+Art. 19
+Contribuziuns da gestiun dal maun public
 1
 Las contribuziuns dal chantun e da las vischnancas sa cumponan:
-a) * da la part ch'il maun public sto pajar vi da las indemnisaziuns per prestaziuns
+a)
+da la part ch'il maun public sto pajar vi da las indemnisaziuns per prestaziuns
 obligatoricas staziunaras tenor la LAMal, las qualas èn vegnidas concludidas
 tranter las assicuranzas da malsauns, ils ospitals e las chasas da parturir u èn
-vegnidas fixadas suveranamain;
-b) * da las contribuziuns als ospitals publics per las prestaziuns medicinalas tenor
-l'artitgel 16 alinea 1 litera a, per las qualas ils pazients respectivamain lur
-assicuranzas na pajan – sin basa da prescripziuns legalas u sin basa d'ina
-tariffa ch'è vegnida fixada suveranamain – nagin pretsch che cuvra ils custs
-ch'èn necessaris dal puntg da vista da l'economia da manaschi;
-7
-
-506.000
-c) * …
-d)
+vegnidas fixadas uffizialmain;
+b)
+da las contribuziuns als ospitals publics per prestaziuns obligatoricas
+staziunaras tenor la lescha federala davart l'assicuranza d'invaliditad;
+c)
 da las contribuziuns als ospitals publics per il servetsch da transport en cas
 d'urgenza e d'ambulanza;
-e)
+d)
 da las contribuziuns als ospitals per l'instrucziun universitara e per la
 perscrutaziun;
-f)
+e)
 da las contribuziuns als ospitals acutsomatics publics per prestaziuns d'utilitad
 publica;
-g)
+f)
 da las contribuziuns als ospitals psichiatrics publics per prestaziuns d'utilitad
 publica;
-h)
+g)
 da las contribuziuns ad ospitals privats ed ad ospitals extrachantunals per
 garantir il provediment.
 2
 Contribuziuns per prestaziuns staziunaras vegnan pajadas mo, sch'il tractament
-staziunar è inditgà dal puntg da vista medicinal.
-3
-Las contribuziuns per prestaziuns tenor l'artitgel 16 alinea 1 litera a resultan da la
-differenza tranter la valur da basa pro cas da la LAA, da la LAI e da la LAM e
-tranter la valur da basa pro cas da la LAMal en il chantun. *
-4
-…*
-Art. 18a *
+staziunar è inditgà dal puntg da vista medicinal u social.
 
-2. repartiziun da las contribuziuns tranter il chantun e las
-vischnancas
+1)
+
+CS 831.20
+
+7
+
+506.000
+Art. 20
+Repartiziun da las contribuziuns tranter il chantun e las vischnancas
 1
 Il chantun e las vischnancas sa participeschan sco suonda vi da las contribuziuns
-tenor l'artitgel 18 alinea 1 literas a, b, c, d ed f:
+tenor l'artitgel 19 alinea 1 literas a, b, c, d ed e:
 a)
-chantun: 90 pertschient
+chantun: 90 pertschient;
 b)
-vischnanca: 10 pertschient
+vischnancas: 10 pertschient.
 2
-Obligadas da pajar las contribuziuns tenor l'artitgel 18 alinea 1 literas a e b èn las
+Obligadas da pajar las contribuziuns tenor l'artitgel 19 alinea 1 literas a e b èn las
 vischnancas da la regiun d'ospital, nua che la persuna tractada ha ses domicil civil.
-Per lavurants esters ch'èn assicurads tenor la LAMal sco er per lur confamigliars che
-n'han betg in domicil da dretg civil en Svizra èn las vischnancas da la regiun
-d'ospital, en la quala la vischnanca da dimora dal lavurant sa chatta, obligadas da
-pajar la contribuziun.
+Per lavurantas estras e lavurants esters ch'èn assicurads tenor la LAMal 1), sco er per
+lur confamigliars che n'han betg in domicil da dretg civil en Svizra èn las
+vischnancas da la regiun d'ospital, en la quala la vischnanca da dimora da la
+lavuranta u dal lavurant sa chatta, obligadas da pajar la contribuziun.
 3
-Obligadas da pajar las contribuziuns tenor l'artitgel 18 alinea 1 literas c, d ed f èn
-las vischnancas da la regiun d'ospital respectiva.
+Obligadas da pajar las contribuziuns tenor l'artitgel 19 alinea 1 literas c ed e èn las
+vischnancas da la regiun d'ospital respectiva.
 4
-Las contribuziuns tenor l'artitgel 18 alinea 1 literas e, g e h sco er las contribuziuns
-tenor l'artitgel 18 alinea 1 litera a per persunas dal sectur d'asil, uschenavant ch'ellas
+Las contribuziuns tenor l'artitgel 19 alinea 1 literas d, f e g sco er las contribuziuns
+tenor l'artitgel 19 alinea 1 litera a per persunas dal sectur d'asil, uschenavant ch'ellas
 sa trategnan en in alloschi collectiv e na pratitgeschan betg in'activitad da gudogn,
 van a 100 pertschient sin donn e cust dal chantun.
-Art. 18b *
+Art. 21
 Cussegl grond
 1
 Il cussegl grond fixescha annualmain en il preventiv en moda definitiva:
@@ -477,21 +453,16 @@ a)
 il credit global per la part dal chantun vi da las contribuziuns dal chantun e da
 las vischnancas als servetschs da transport en cas d'urgenza e d'ambulanza
 dals ospitals publics e da la regiun d'ospital da la Val Mesauc-Calanca;
-8
-
-506.000
 b)
-c)
-d)
-
 il credit global per las contribuziuns dal chantun als ospitals per l'instrucziun
 universitara e per la perscrutaziun;
+c)
 il credit global per la part dal chantun vi da las contribuziuns dal chantun e da
 las vischnancas als ospitals publics per prestaziuns d'utilitad publica;
+d)
 il credit global per las contribuziuns dal chantun ad ospitals privats ed ad
 ospitals extrachantunals per garantir il provediment.
-
-Art. 18c *
+Art. 22
 Servetsch da transport en cas d'urgenza e d'ambulanza
 1
 La regenza reparta il credit global per la part dal chantun a las contribuziuns dal
@@ -500,7 +471,15 @@ d'ambulanza sin ils ospitals e sin la regiun d'ospital da la Val Mesauc-Calanca,
 resguardond il concept da salvament sco er il grad da la cuvrida dals custs en cas
 ch'il servetsch da salvament vegn manà en moda economica ed ha in equipament
 adequat ed in'organisaziun adattada.
-Art. 18d *
+
+1)
+
+8
+
+CS 832.10
+
+506.000
+Art. 23
 Instrucziun universitara e perscrutaziun
 1
 La regenza reparta il credit global per las contribuziuns dal chantun a l'instrucziun
@@ -511,14 +490,15 @@ custs e las prestaziuns cumprovadas sco er il dumber da plazzas da l'onn
 precedent;
 b)
 ospitals extrachantunals: tenor la cunvegna interchantunala.
-Art. 18e *
+Art. 24
 Prestaziuns d'utilitad publica
 1
 La regenza reparta il credit global per la part dal chantun vi da las contribuziuns dal
 chantun e da las vischnancas a las prestaziuns d'utilitad publica sin ils singuls
 ospitals, e quai resguardond las cunvegnas da prestaziun, ils custs da las prestaziuns
 d'utilitad publica che n'èn betg cuvrids malgrà ina gestiun economica sco er las
-entradas dal tractament da pazients mez privats e privats e da pajaders autonoms.
+entradas dal tractament da pazientas e pazients mez privats e privats e da pajadras e
+pajaders autonoms.
 2
 Sco prestaziuns d'utilitad publica valan en spezial ils custs per:
 a)
@@ -537,19 +517,16 @@ g)
 la medischina legala;
 h)
 la gestiun d'in ospital protegì;
-i) * il provediment medicinal en situaziuns d'urgenza ed en cas da catastrofas;
-k) * las prestaziuns obligatoricas tenor l'artitgel 10b alinea 2, uschenavant che las
+i)
+il provediment medicinal en cas da situaziuns d'urgenza ed en cas da
+catastrofas;
+j)
+las prestaziuns obligatoricas tenor l'artitgel 13 alinea 2, uschenavant che las
 tariffas na cuvran betg ils custs da gestiun e d'investiziun.
-
-9
-
-506.000
-Art. 18f *
+Art. 25
 Reducziun da las contribuziuns
 1
-La regenza po reducir las contribuziuns dal chantun ad in ospital per il servetsch da
-transport en cas d'urgenza e d'ambulanza, per l'instrucziun universitara e per la
-perscrutaziun sco er per las prestaziuns d'utilitad publica, sche:
+Las contribuziuns dal chantun pon vegnir reducidas, sche:
 a)
 las prestaziuns da l'ospital na vegnan betg furnidas tenor las pretensiuns a la
 qualitad da la structura che furman la basa da la permissiun da manaschi;
@@ -560,85 +537,95 @@ c)
 las prescripziuns davart la gestiun e davart la contabilitad che la regenza ha
 relaschà na vegnan betg observadas da l'ospital;
 d)
-il dumber fixà da la regenza per plazzas da scolaziun per professiuns en il
-sectur da sanadad e dals fatgs socials na vegn betg mess a disposiziun da
-l'ospital.
+las prestaziuns da scolaziun fixadas da la regenza per professiuns en il sectur
+da sanadad na vegnan betg furnidas da l'ospital;
+e)
+il dumber fixà da la regenza per plazzas da scolaziun e da furmaziun
+supplementara per professiuns en il sectur da sanadad na vegn betg mess a
+disposiziun da l'ospital.
+
+9
+
+506.000
 2
-La reducziun na dastga betg esser pli gronda che 50 francs per abitant da la regiun
-d'ospital.
-Art. 18g *
-Approvaziun da la tariffa
+
+La reducziun na dastga betg esser pli gronda che 50 francs per abitanta u abitant da
+la regiun d'ospital.
+3
+Las contribuziuns che vegnan scursanidas en applicaziun da l'alinea 1 literas d ed e
+ston vegnir consegnadas proporziunalmain a quels ospitals che furneschan dapli
+prestaziuns da scolaziun per professiuns en il sectur da sanadad che fixadas da la
+regenza.
+Art. 26
+Contracts tariffars
 1
 Ils contracts tariffars che vegnan suttamess a la regenza per l'approvaziun ston
 cuntegnair supplementarmain a las pretensiuns prescrittas da la confederaziun:
 a)
-mecanissems ch'èn adattads per impedir augments da la quantitad betg
-giustifitgads;
+mecanissems ch'èn adattads per impedir in augment da la quantitad betg
+giustifitgà;
 b)
-regulaziuns per dar vinavant datas da pazients a las assicuranzas da malsauns
-che correspundan al dretg davart la protecziun da datas;
-c)
 mecanissems da correctura en cas che la qualitad da codaziun è insuffizienta.
-2
-Las pauschalas ston correspunder a la media dals custs pro cas dals ospitals e da las
-chasas da parturir che lavuran en moda economica e che ston avair la qualitad
-necessaria. *
-3
-Il pretsch da basa sto da princip vegnir fixà en moda unitara per tut ils ospitals e
-per tut las chasas da parturir dal chantun. *
-Art. 18h *
+Art. 27
 Contribuziuns d'innovaziun
 1
 Il chantun po finanziar durant maximalmain 2 onns ils custs supplementars ch'èn
 necessaris dal puntg da vista da l'economia da manaschi per novas metodas
-staziunaras da visita e da tractament ch'èn renconuschidas en general da la scienza e
-che n'èn betg cuvrids da contracts tariffars.
-Art. 19 *
+staziunaras da visita e da tractament, ch'èn renconuschidas en general da la scienza,
+e che n'èn betg cuvrids da contracts tariffars.
+
+4. Planisaziun da las chasas da tgira e glista da las chasas da
+tgira
+Art. 28
+Planisaziun da las chasas da tgira e glista da las chasas da tgira
+1
+Tenor las directivas da la legislaziun davart l'assicuranza da malsauns fa la regenza
+ina planisaziun per la tgira e per l'assistenza da pazientas e pazients da lunga durada
+e da persunas attempadas e relascha – sin basa da la planisaziun da las chasas da
+tgira – ina glista da las chasas da tgira.
+2
+Sch'i sa tracta da prender si ina instituziun sin la glista da las chasas da tgira po la
+regenza pretender che quai dependia dal consentiment da las vischnancas da la
+regiun da planisaziun.
+3
+En quest connex valan las disposiziuns davart la planisaziun dals ospitals e davart
+la glista dals ospitals confurm al senn.
 
 10
 
-…
-
 506.000
-5. Contribuziuns a purschidas per la tgira e per l'assistenza
-staziunara da pazients da lunga durada e da persunas
-attempadas *
-Art. 20 *
+5. Purschidas per la tgira ed assistenza staziunara da pazientas e
+pazients da lunga durada e da persunas attempadas
+Art. 29
 
 Cumpetenza
 1. vischnancas
 1
 Las vischnancas procuran per ina purschida suffizienta per la tgira ed assistenza
-parzialmain staziunara e staziunara da pazients stabels e da persunas attempadas. *
+parzialmain staziunara e staziunara da pazientas e pazients da lunga durada e da
+persunas attempadas.
 2
 Ellas fan ina planisaziun dal basegn accordada a la regiun.
 3
-Suenter avair consultà las vischnancas po la regenza designar regiuns da
-planisaziun. *
-4
-Sch'i sa tracta da prender si ina instituziun sin la glista da las chasas da tgira po la
-regenza pretender che quai dependia dal consentiment da las vischnancas da la
-regiun da planisaziun. *
-5
 La recepziun da persunas cun in domicil extrachantunal premetta ch'il chantun da
-domicil e/u che la vischnanca da domicil dettia ina garanzia per ils custs. *
-Art. 20a *
+domicil e/u che la vischnanca da domicil dettia ina garanzia per ils custs.
+Art. 30
 2. chantun
 1
 Ils servetschs psichiatrics dal Grischun èn cumpetents per la tgira ed assistenza da
-pazients psicogeriatrics, sch'il gener e la grevezza da lur malsogna e da lur
-impediment pretendan quai. *
+pazientas psicogeriatricas e da pazients psicogeriatrics, sch'il gener e la grevezza da
+lur malsogna e da lur impediment pretendan quai.
 2
 En il rom da l'assistenza ordaifer la clinica sustegnan ellas persunas cun disturbis
 psichics che basegnan tgira.
-Art. 21 *
+Art. 31
 
 Contribuziuns d'investiziun
 1. princip ed autezza
 1
-Per mintga letg da tgira ch'è vegnì stgaffì supplementarmain ed en concordanza
-cun la planisaziun generala chantunala concedan il chantun e las vischnancas a la
-regiun da planisaziun mintgamai la suandanta contribuziun d'investiziun:
+Per mintga letg da tgira ch'è vegnì stgaffì supplementarmain ed en concordanza cun
+la planisaziun generala chantunala concedan il chantun e las vischnancas a la regiun
+da planisaziun la suandanta contribuziun d'investiziun:
 a)
 chasas da persunas attempadas e da tgira: 160 000 francs;
 b)
@@ -647,23 +634,27 @@ gruppas da tgira: 120 000 francs.
 En cas da purschidas d'impurtanza chantunala po il chantun er surpigliar la
 contribuziun d'investiziun da las vischnancas.
 3
-Per transfurmar chombras da dus letgs en chombras d'in letg concedan il chantun e
-las vischnancas ina contribuziun d'investiziun da mintgamai 120 000 francs per
-mintga chombra ch'è vegnida stgaffida supplementarmain en chasas da persunas
-attempadas e da tgira, e quai en concordanza cun la planisaziun generala chantunala,
+Per transfurmar chombras da dus letgs en chombras d'in letg en chasas da persunas
+attempadas e da tgira concedan il chantun e las vischnancas ina contribuziun
+d'investiziun da 120 000 francs per mintga chombra ch'è vegnida stgaffida
+supplementarmain, e quai en concordanza cun la planisaziun generala chantunala,
 dentant mo fin ad ina quota maximala da chombras d'in letg da 90 pertschient.
 4
-La regenza po adattar las contribuziuns d'investiziun a la chareschia. *
-
-11
-
-506.000
-Art. 21a *
+La regenza po adattar las contribuziuns d'investiziun a la chareschia.
+5
+Mintga vischnanca d'ina regiun da planisaziun è obligada da sa participar a las
+contribuziuns d'investiziun tenor l'alinea 1 per purschidas en sia regiun. La
+repartiziun vegn fatga tenor ina clav che sto vegnir determinada da las vischnancas.
+Art. 32
 2. premissas per las contribuziuns
 1
 La premissa per conceder contribuziuns è la renconuschientscha da la purschida
 tras la regenza.
+11
+
+506.000
 2
+
 La renconuschientscha vegn concedida, sche:
 a)
 la purschida correspunda a la planisaziun generala chantunala;
@@ -675,38 +666,42 @@ il sustegn tras ina chasa da persunas attempadas e da tgira u tras in servetsch
 per la tgira ed assistenza a chasa è garantì tar gruppas da tgira;
 d)
 ina gestiun adequata ed economica è garantida.
-Art. 21b *
-Custs e participaziun als custs tras ils abitants
+Art. 33
+Custs e participaziun als custs tras las abitantas ed ils abitants
 1
 Per las chasas da persunas attempadas e da tgira e per las gruppas da tgira che
-vegnan menziunadas sin la glista da las chasas da tgira fixescha la regenza –
-graduads tenor la dimensiun da las prestaziuns – ils custs renconuschids e la
-participaziun maximala als custs tras ils abitants per:
+vegnan menziunadas sin la glista da las chasas da tgira fixescha la regenza ils custs
+renconuschids e la participaziun maximala als custs per:
 a)
 ils custs da pensiun;
 b)
-ils custs da reparaziun e da renovaziun;
-c)
 ils custs d'assistenza;
-d)
+c)
 ils custs da tgira.
 2
-La basa per fixar ils custs renconuschids e la participaziun maximala dals abitants
-furma la media dals custs da las chasas da persunas attempadas e da tgira sco er da
-las gruppas da tgira che lavuran en moda economica e che han ina permissiun da
-manaschi senza cundiziuns, e quai tenor la calculaziun dals custs da l'onn che
-preceda l'onn dal conclus. Tar la fixaziun resguarda la regenza las midadas dals custs
-ch'èn vegnidas chaschunadas – cumpareglià cun l'onn da basa – da facturs exogens e
-da la chareschia.
+La basa per fixar ils custs renconuschids e la participaziun maximala da las
+abitantas e dals abitants furma la media dals custs da las chasas da persunas
+attempadas e da tgira sco er da las gruppas da tgira che lavuran en moda economica
+tenor la calculaziun dals custs da l'onn che preceda l'onn dal conclus. Tar la fixaziun
+resguarda la regenza las midadas dals custs ch'èn vegnidas chaschunadas –
+cumpareglià cun l'onn da basa – da facturs exogens e da la chareschia.
 3
-Per fixar la participaziun maximala dals abitants als custs da tgira è decisiv l'import
-ch'è permess maximalmain tenor il dretg federal.
+Per fixar la participaziun maximala da las abitantas e dals abitants als custs da tgira
+è decisiv l'import ch'è permess maximalmain tenor il dretg federal.
 4
 Las chasas da persunas attempadas e da tgira sco er las gruppas da tgira che han il
 dretg da survegnir contribuziuns ston fixar lur tariffas, uschia che las reservas ch'èn
 permessas maximalmain tenor las directivas da la regenza na vegnan betg
 surpassadas.
-Art. 21c *
+5
+En cas d'abitantas e d'abitants che dovran extraordinariamain blera tgira u
+assistenza fixescha la regenza custs supplementars renconuschids per la tgira e per
+l'assistenza. La surpigliada dals custs tras il chantun e tras las vischnancas sa drizza
+tenor l'artitgel 34 alinea 2.
+6
+La regenza fixescha en tge cas ch'ina abitanta u in abitant tenor l'alinea 5 vala sco
+abitanta u abitant che dovra extraordinariamain blera tgira u assistenza.
+Art. 34
 Contribuziuns da gestiun dal maun public
 1
 Il chantun e las vischnancas concedan a las chasas da persunas attempadas e da
@@ -725,257 +720,132 @@ las prestaziuns da la tgira acuta e transitorica.
 La contribuziun dal chantun e da las vischnancas importa 25 pertschient
 respectivamain 75 pertschient dals custs da tgira renconuschids che n'èn betg cuvrids
 da l'assicuranza obligatorica per la tgira da persunas malsaunas e da la participaziun
-maximala als custs tras ils abitants.
+maximala als custs tras las abitantas ed ils abitants.
 3
 En cas d'ina dimora en ina chasa da persunas attempadas e da tgira extrachantunala
 u en ina gruppa da tgira extrachantunala vegnan ils custs da tgira betg cuvrids
 surpigliads maximalmain en la dimensiun che resultass tras ina dimora en ina
 instituziun chantunala.
 4
-Obligada da surpigliar quests custs da tgira è la vischnanca, en la quala l'abitant
-aveva ses domicil da dretg civil (domicil), avant ch'el è entrà en la chasa da persunas
-attempadas e da tgira u en la gruppa da tgira. Las vischnancas, en las qualas l'abitant
-aveva ses domicil ils ultims 10 onns avant ch'el è entrà en la chasa da persunas
-attempadas e da tgira u en la gruppa da tgira, han da sa participar proporziunalmain
-a la contribuziun.
+Obligada da surpigliar quests custs da tgira è la vischnanca, en la quala l'abitanta u
+l'abitant aveva il domicil da dretg civil (domicil), avant ch'ella u el è entrà en la
+chasa da persunas attempadas e da tgira u en la gruppa da tgira. Las vischnancas, en
+las qualas l'abitanta u l'abitant aveva ses domicil ils ultims 10 onns avant che entrar
+en la chasa da persunas attempadas e da tgira u en la gruppa da tgira, ston sa
+participar proporziunalmain a la contribuziun. Sch'i n'è betg pussaivel d'eruir il
+domicil d'ina abitanta u d'in abitant avant sia entrada en la chasa da persunas
+attempadas e da tgira, ston las vischnancas da la regiun da planisaziun, en la quala sa
+chatta la chasa da persunas attempadas e da tgira u la gruppa da tgira, sa participar
+proporziunalmain a la contribuziun, e quai en relaziun cun la populaziun residenta u
+tenor ina clav da repartiziun fixada da las vischnancas da la regiun da planisaziun.
 5
 Sch'ina persuna che sto vegnir tgirada ed assistida en moda staziunara suenter ina
 dimora en l'ospital na po betg vegnir assegnada da l'ospital tractant ad in furnitur da
-prestaziuns tenor l'artitgel 3 alinea 1 litera b, ha la vischnanca da domicil
+prestaziuns tenor l'artitgel 2 alinea 1 litera b, ha la vischnanca da domicil
 d'indemnisar a l'ospital la differenza tranter la contribuziun ch'è vegnida prestada da
-l'assicuranza da malsauns ed ils custs tenor l'artitgel 21b alinea 1 literas a fin d che
+l'assicuranza da malsauns ed ils custs tenor l'artitgel 33 alinea 1 literas a fin c che
 vegnan renconuschids da la regenza per il stgalim da basegn da tgira il pli aut.
-Art. 21d *
+Art. 35
 Contribuziuns d'innovaziun
 1
-Il chantun po finanziar models novs per la tgira ed assistenza ambulanta, staziunara
-e parzialmain staziunara da pazients stabels e da persunas attempadas durant ina fasa
-d'emprova limitada, sch'in giudicament qualifitgà da l'effect è garantì.
-Art. 21e *
+Il chantun po finanziar models novs per la tgira ed assistenza ambulanta e
+staziunara da pazientas e pazients da lunga durada e da persunas attempadas durant
+ina fasa d'emprova limitada, sch'in giudicament qualifitgà da l'effect è garantì.
+Art. 36
 Contribuziuns ad organisaziuns
 1
 Resguardond l'interess public po il chantun conceder contribuziuns ad
 organisaziuns privatas d'utilitad publica ch'èn activas sin plaun chantunal u regiunal
 per promover l'agid a persunas attempadas.
-Art. 21f *
-Part dal maun public
-1
-La regenza fixescha la part da las indemnisaziuns ch'il maun public sto pajar per
-prestaziuns da la tgira acuta e transitorica ch'èn vegnidas concludidas tranter las
-assicuranzas da malsauns e las chasas da persunas attempadas e da tgira sco er las
-gruppas da tgira u ch'èn vegnidas fixadas uffizialmain.
-2
-La decisiun da la regenza è definitiva.
-Art. 21g *
+Art. 37
 Reducziun da las contribuziuns
 1
 Las contribuziuns dal chantun pon vegnir reducidas per 5 fin 30 pertschient, sche:
 a)
 las prestaziuns na vegnan betg furnidas tenor las pretensiuns a la qualitad da la
 structura che la regenza ha fixà;
+b)
+las datas dals custs e da las prestaziuns vegnan inoltradas en moda
+incumpletta, incorrecta u memia tard;
 13
 
 506.000
-b)
 c)
-d)
-e)
-f)
-g)
 
-las datas dals custs e da las prestaziuns vegnan inoltradas en moda
-incumpletta, incorrecta u memia tard;
 i vegnan messas a quint a persunas che basegnan tgira u assistenza
 participaziuns als custs pli autas che quellas ch'èn vegnidas fixadas da la
 regenza sco maximum;
+d)
 las tariffas che vegnan messas a quint a las persunas che basegnan tgira ed
 assistenza chaschunan che las reservas, ch'èn maximalmain permessas tenor
 las directivas da la regenza, vegnan surpassadas;
+e)
 las prescripziuns davart la gestiun e davart la contabilitad che la regenza ha
 relaschà na vegnan betg observadas;
-il dumber fixà da la regenza per plazzas da scolaziun per professiuns dals
-fatgs da sanadad e socials na vegn betg mess a disposiziun;
+f)
+las prestaziuns da scolaziun fixadas da la regenza per professiuns en il sectur
+da sanadad na vegnan betg furnidas;
+g)
+il dumber fixà da la regenza per plazzas da scolaziun e da furmaziun
+supplementara per professiuns en il sectur da sanadad na vegn betg mess a
+disposiziun;
+h)
 persunas cun in domicil extrachantunal vegnan recepidas senza ina garanzia
 per ils custs.
-
-6. Plazzas da scolaziun per scolas dals fatgs da la sanadad e
-socials *
-Art. 22 *
-Plazzas da scolaziun
-1
-Ils furniturs da prestaziuns dals fatgs da sanadad e socials che han il dretg da
-survegnir contribuziuns èn obligads da metter a disposiziun a lieus da scolaziun
-chantunals ed a lieus da scolaziun extrachantunals ch'èn en l'interess dal chantun in
-tschert dumber da plazzas da scolaziun per professiuns dals fatgs da sanadad e
-socials, e quai en relaziun cun l'effectiv da lur collavuraturs. *
 2
-La regenza po fixar il dumber da las plazzas da scolaziun per mintga manaschi da
-scolaziun. *
-Art. 23 *
+Las contribuziuns che vegnan scursanidas en applicaziun da l'alinea 1 literas f e g
+ston vegnir consegnadas proporziunalmain a quellas chasas da persunas attempadas
+e da tgira che furneschan dapli prestaziuns da scolaziun per professiuns en il sectur
+da sanadad che fixadas da la regenza.
 
-…
-
-Art. 24 *
-Cumpensaziun da la prestaziun da lavur
-1
-Las prestaziuns da lavur da las persunas en scolaziun ston per regla vegnir
-indemnisadas da las instituziuns. *
-2
-La regenza po fixar il sistem e l'autezza da la cumpensaziun.
-3
-Sche las prestaziuns da lavur na vegnan betg indemnisadas da l'instituziun, mabain
-cun pajaments da salari da la scola, vegn l'indemnisaziun che l'instituziun sto pajar
-scuntrada cun las contribuziuns dal chantun a l'instituziun. *
-Art. 25 *
-
-…
-
-Art. 25bis *
-
-…
-
-14
-
-506.000
-7. Execuziun *
-Art. 26
-Dretg da cogestiun *
-1
-Las instituziuns ch'èn responsablas per ils ospitals acutsomatics publics ston
-conceder in dretg da cogestiun commensurà a las vischnancas da lur regiun
-d'ospital. *
-2
-…*
-3
-…*
-Art. 27 *
-Gestiun e rendaquint
-1
-La regenza po relaschar prescripziuns davart la gestiun, davart il rendaquint, davart
-la concepziun da las tariffas, davart ils plans da las plazzas da lavur e da la
-classificaziun sco er davart las cundiziuns d'engaschament per il persunal dals
-furniturs da prestaziuns che han il dretg da survegnir contribuziuns. Ella po
-examinar da tut temp ils cudeschs, laschar prender invista dals mussaments tras
-l'uffizi cumpetent e controllar la gestiun sco er far cumparegliaziuns tranter ils
-singuls furniturs da prestaziuns sin basa da las retschertgas.
-2
-Ella relascha las directivas davart l'autezza maximala da las reservas da las chasas
-da persunas attempadas e da tgira, dals servetschs da la tgira ed assistenza a chasa
-sco er dals servetschs da la cussegliaziun per mammas e per babs che han il dretg da
-survegnir contribuziuns. *
-Art. 28 *
-Obligaziun dal maun public da pajar contribuziuns
-1
-Per controllar l'obligaziun dal maun public da pajar contribuziuns a las prestaziuns
-obligatoricas tenor la LAMal ha l'uffizi da sanadad il dretg da verifitgar la
-vischnanca da domicil u da dimora da la persuna tractada, e quai a maun d'ina
-procedura d'invista dal register central d'abitantas e d'abitants.
-
-8. Instituziuns da l'abitar assistì *
-Art. 29 *
-
-…
-
-Art. 29a *
-Custs da l'assistenza da basa
-1
-Las instituziuns pon metter a quint als abitants ina taxa da di per ils custs da
-l'assistenza da basa tenor l'artitgel 29c alinea 2 litera c.
-Art. 29b *
-Custs supplementars per l'abitar adattà per persunas attempadas
-1
-Las instituziuns pon metter a quint als abitants ina taxa da di per ils custs
-supplementars per l'abitar adattà per persunas attempadas tenor l'artitgel 29c alinea 2
-litera a.
-15
-
-506.000
-Art. 29c *
-Renconuschientscha
-1
-Las instituziuns pon dumandar ina renconuschientscha chantunala.
-2
-La renconuschientscha vegn concedida da l'uffizi cumpetent, sche:
-a)
-ils edifizis correspundan a las normas spezialisadas renconuschidas per
-edifizis senza obstachels;
-b)
-l'instituziun ha almain 6 unitads d'abitar per lieu da domicil;
-c)
-i stat a disposiziun als abitants ina persuna d'assistenza incumbensada da
-l'instituziun per furnir l'assistenza da basa en la dimensiun definida da la
-regenza.
-3
-Il dumber minimal tenor l'alinea 2 litera b po vegnir sutpassà, sche l'instituziun è
-colliada cun ina purschida da la tgira e da l'assistenza staziunara per pazients da
-lunga durada sco er per persunas attempadas al medem lieu.
-Art. 29d *
-Indemnisaziun da las taxas da di cun prestaziuns supplementaras
-1
-Las premissas che las taxas da di imputablas per l'assistenza da basa e ch'ils custs
-supplementars per l'abitar adattà per persunas attempadas possian vegnir
-indemnisads cun las prestaziuns supplementaras èn:
-a)
-la renconuschientscha da l'instituziun tenor l'artitgel 29c;
-b)
-la furniziun da prestaziuns da tgira, d'assistenza e da tegnairchasa tras in
-servetsch da la tgira ed assistenza a chasa u tras ina tgirunza diplomada
-renconuschida.
-Art. 30 *
-
-…
-
-9. Contribuziuns als servetschs da la tgira ed assistenza a chasa
-sco er a las tgirunzas diplomadas renconuschidas *
-Art. 31
+6. Servetschs da la tgira ed assistenza a chasa sco er tgirunzas
+diplomadas renconuschidas e tgirunzs diplomads renconuschids
+Art. 38
 Cumpetenza
 1
 Las vischnancas procuran per ina purschida suffizienta da servetschs da la tgira ed
-assistenza a chasa. *
+assistenza a chasa.
 2
-L'artitgel 20 alineas 2 e 3 vala confurm al senn. *
-3
-…*
-4
-…*
-Art. 31a *
+Ellas fan ina planisaziun dal basegn accordada a la regiun.
+Art. 39
 Part dal maun public
 1
 La regenza fixescha la part ch'il maun public sto pajar vi da las indemnisaziuns
-ch'èn vegnidas concludidas tranter las assicuranzas da malsauns ed ils servetschs da
-la tgira ed assistenza a chasa e las tgirunzas diplomadas u ch'èn vegnidas fixadas
-uffizialmain per las prestaziuns da la tgira acuta e transitorica.
-
-16
-
-506.000
-Art. 31b *
-Custs e participaziun als custs tras ils clients
+ch'èn vegnidas concludidas u fixadas uffizialmain tranter las assicuranzas da
+malsauns, ils servetschs da la tgira ed assistenza a chasa e las tgirunzas diplomadas
+renconuschidas ed ils tgirunzs diplomads renconuschids a favur da las prestaziuns da
+la tgira acuta e transitorica.
+Art. 40
+Custs e participaziun als custs tras las clientas ed ils clients
 1
 Per ils servetschs da la tgira ed assistenza a chasa e per las tgirunzas diplomadas
-fixescha la regenza ils custs renconuschids e la participaziun maximala als custs tras
-ils clients per:
+renconuschidas ed ils tgirunzs diplomads renconuschids fixescha la regenza ils custs
+renconuschids e la participaziun maximala als custs tras las clientas ed ils clients
+per:
 a)
 las prestaziuns da tgira;
+14
+
+506.000
 b)
 las prestaziuns da la tgira acuta e transitorica.
 2
 Per ils servetschs da la tgira ed assistenza a chasa che han ina incarica da
 prestaziun communala fixescha ella supplementarmain ils custs renconuschids e la
-participaziun maximala als custs tras ils clients per:
+participaziun maximala als custs tras las clientas ed ils clients per:
 a)
 las prestaziuns da tegnairchasa e d'assistenza;
 b)
 il servetsch da pasts.
 3
-Per fixar la participaziun maximala dals clients als custs da tgira èn decisivs
-50 pertschient da l'import ch'è permess maximalmain tenor il dretg federal.
+Per fixar la participaziun maximala da las clientas e dals clients als custs da tgira èn
+decisivs 50 pertschient da l'import ch'è permess maximalmain tenor il dretg federal.
 4
 Ils servetschs da la tgira ed assistenza a chasa che han il dretg da survegnir
-contribuziuns ston fixar las participaziuns dals clients als custs, uschia che las
-reservas, ch'èn permessas maximalmain tenor las directivas da la regenza, na vegnan
-betg surpassadas.
-Art. 31c *
+contribuziuns ston fixar las participaziuns da las clientas e dals clients als custs,
+uschia che las reservas, ch'èn permessas maximalmain tenor las directivas da la
+regenza, na vegnan betg surpassadas.
+Art. 41
 
 Contribuziuns
 1. servetschs cun ina incarica da prestaziun communala
@@ -995,59 +865,73 @@ il servetsch da pasts.
 La contribuziun dal chantun e da las vischnancas importa 55 pertschient
 respectivamain 45 pertschient dals custs renconuschids che n'èn betg cuvrids da
 l'assicuranza obligatorica per la tgira da persunas malsaunas e da la participaziun
-maximala als custs tras ils clients.
+maximala als custs tras las clientas ed ils clients.
 3
 La basa per fixar las contribuziuns che sa drizzan tenor la prestaziun èn las datas
-dals custs e da las prestaziuns da la calculaziun dals custs dals servetschs economics
-che han ina permissiun da manaschi senza cundiziuns, e però las datas che preceda
-l'onn dal conclus. Tar la fixaziun resguarda la regenza las midadas dals custs ch'èn
-vegnidas chaschunadas – cumpareglià cun l'onn da basa – da facturs exogens e da la
-chareschia.
+dals custs e da las prestaziuns da la calculaziun dals custs dals servetschs economics,
+e però las datas dals 3 onns che precedan l'onn dal conclus. Tar la fixaziun resguarda
+la regenza las midadas dals custs ch'èn vegnidas chaschunadas – cumpareglià cun ils
+onns da basa – da facturs exogens e da la chareschia.
 4
-L'obligaziun da pajar la contribuziun ha quella vischnanca, nua ch'il client ha ses
-domicil.
+Obligada da pajar las contribuziuns è quella vischnanca, nua che la clienta u il
+client ha ses domicil.
 5
 La regenza po limitar il temp, durant il qual las prestaziuns da tegnairchasa e
 d'assistenza sco er il servetsch da pasts vegnan furnids.
 
-17
+15
 
 506.000
-Art. 31d *
+Art. 42
 
 2. servetschs senza ina incarica da prestaziun communala e tgirunzas
-diplomadas renconuschidas
+diplomadas admessas e tgirunzs diplomads admess
 1
 Il chantun e las vischnancas concedan als servetschs da la tgira ed assistenza a
-chasa senza ina incarica da prestaziun communala ed a las tgirunzas diplomadas
-renconuschidas contribuziuns che sa drizzan tenor la prestaziun per:
+chasa senza ina incarica da prestaziun communala ed a las tgirunzas diplomadas ed
+als tgirunzs diplomads, che dastgan exequir lur activitad a quint da l'assicuranza
+obligatorica per la tgira da persunas malsaunas, contribuziuns che sa drizzan tenor la
+prestaziun per:
 a)
 las prestaziuns da tgira;
 b)
 las prestaziuns da la tgira acuta e transitorica.
 2
-La contribuziun dal chantun e da las vischnancas importa 55 pertschient
-respectivamain 45 pertschient dals custs renconuschids per categoria da prestaziun
-che n'èn betg cuvrids da l'assicuranza obligatorica per la tgira da persunas malsaunas
-e da la participaziun maximala als custs tras ils clients.
+La contribuziun dal chantun e da las vischnancas importa per categoria da
+prestaziun 55 pertschient respectivamain 45 pertschient dals custs renconuschids che
+n'èn betg cuvrids da l'assicuranza obligatorica per la tgira da persunas malsaunas e
+da la participaziun maximala als custs tras las clientas ed ils clients.
 3
-L'artitgel 31c alinea 3 vala confurm al senn.
+L'artitgel 41 alinea 3 vala confurm al senn.
 4
-L'obligaziun da pajar la contribuziun ha quella vischnanca, nua ch'il client ha ses
-domicil.
-Art. 31e *
+Obligada da pajar las contribuziuns è quella vischnanca, nua che la clienta u il
+client ha ses domicil.
+5
+Tgirunzas diplomadas e tgirunzs diplomads dastgan exequir activitads a quint da
+l'assicuranza obligatorica per la tgira da persunas malsaunas, sch'ellas ed els:
+a)
+disponan d'in concept da tgira e d'assistenza;
+b)
+èn cuntanschibels per telefon ils lavurdis durant almain 5 uras;
+c)
+han reglà lur substituziun durant las vacanzas e durant autras absenzas;
+d)
+garanteschan ch'in servetsch da pichet da 24 uras vegnia mess a disposiziun a
+curta vista per clients, tar ils quals i sto vegnir fatg quint cun ina situaziun da
+crisa.
+Art. 43
 Dretg da survegnir prestaziuns
 1
 La premissa per avair il dretg da survegnir prestaziuns da tegnairchasa e
 d'assistenza sco er da profitar dal servetsch da pasts è in scleriment dal basegn
-standardisà che resguarda las resursas dals clients sco er las resursas da lur conturns
-socials.
+standardisà che resguarda las resursas da las clientas e dals clients sco er las resursas
+da lur conturns socials.
 2
 Servetschs da la tgira ed assistenza a chasa che han ina incarica da prestaziun
-communala han da furnir tut las prestaziuns tenor l'artitgel 31c alinea 1 a persunas
+communala han da furnir tut las prestaziuns tenor l'artitgel 41 alinea 1 a persunas
 cun domicil en lur territori che basegnan tgira ed assistenza e che han il dretg da
 survegnir questas prestaziuns.
-Art. 31f *
+Art. 44
 Reducziun da las contribuziuns
 1
 Las contribuziuns dal chantun pon vegnir reducidas per 5 fin 30 pertschient, sche:
@@ -1059,54 +943,122 @@ las datas dals custs e da las prestaziuns vegnan inoltradas en moda
 incumpletta, incorrecta u memia tard;
 c)
 prestaziuns vegnan refusadas a persunas che han il dretg da survegnir talas;
-d) * Per cuvrir il basegn pon vegnir inscrits sin la glista dals ospitals
-excepziunalmain er ospitals che n'adempleschan betg tut las pretensiuns tenor
-l'alinea 1;
-e) * las tariffas che vegnan messas a quint a las persunas che basegnan tgira ed
+16
+
+506.000
+d)
+
+i vegnan messas a quint a persunas che basegnan tgira u assistenza
+participaziuns als custs pli autas che quellas ch'èn vegnidas fixadas da la
+regenza sco maximum;
+e)
+las tariffas che vegnan messas a quint a las persunas che basegnan tgira ed
 assistenza chaschunan che las reservas, ch'èn maximalmain permessas tenor
 las directivas da la regenza, vegnan surpassadas;
-f) * las prescripziuns davart la gestiun e davart la contabilitad che la regenza ha
+f)
+las prescripziuns davart la gestiun e davart la contabilitad che la regenza ha
 relaschà na vegnan betg observadas;
-g) * il dumber fixà da la regenza per plazzas da scolaziun per professiuns dals
-fatgs da sanadad e socials na vegn betg mess a disposiziun.
+g)
+las prestaziuns da scolaziun fixadas da la regenza per professiuns en il sectur
+da sanadad na vegnan betg furnidas;
+h)
+il dumber fixà da la regenza per plazzas da scolaziun e da furmaziun
+supplementara per professiuns en il sectur da sanadad na vegn betg mess a
+disposiziun.
+2
+Las contribuziuns che vegnan scursanidas en applicaziun da l'alinea 1 literas g e h
+ston vegnir consegnadas proporziunalmain a quels servetschs che furneschan dapli
+prestaziuns da scolaziun per professiuns en il sectur da sanadad che fixadas da la
+regenza.
+
+7. Scolaziun e furmaziun supplementara
+Art. 45
+Prestaziuns da scolaziun e plazzas da furmaziun supplementara
+1
+Ils ospitals, las chasas da persunas attempadas e da tgira sco er ils servetschs da la
+tgira ed assistenza a chasa che han il dretg da survegnir contribuziuns èn obligads da
+furnir – en relaziun cun il dumber da collavuraturas e da collavuraturs – prestaziuns
+da scolaziun per professiuns dal sectur da sanadad e da metter a disposiziun plazzas
+da scolaziun e da furmaziun supplementara per professiuns dal sectur da sanadad a
+lieus da scolaziun intrachantunals ed a lieus da scolaziun extrachantunals ch'èn en
+l'interess dal chantun.
+2
+La regenza fixescha las prestaziuns da scolaziun che ston vegnir furnidas dals
+furniturs da prestaziuns che han il dretg da survegnir contribuziuns tenor l'alinea 1
+sco er il dumber da las plazzas da scolaziun e da furmaziun supplementara che ston
+vegnir messas a disposiziun dad els.
+3
+La regenza po fixar il sistem e l'autezza da la cumpensaziun.
+
+8. Instituziuns da l'abitar assistì
+Art. 46
+Custs da l'assistenza da basa
+1
+Las instituziuns pon metter a quint a las abitantas ed als abitants ina taxa da di per
+ils custs da l'assistenza da basa tenor l'artitgel 48 alinea 2 litera c.
+
+17
+
+506.000
+Art. 47
+Custs supplementars per l'abitar adattà per persunas attempadas
+1
+Las instituziuns pon metter a quint a las abitantas ed als abitants ina taxa da di per
+ils custs supplementars per l'abitar adattà per persunas attempadas tenor l'artitgel 48
+alinea 2 litera a.
+Art. 48
+Renconuschientscha
+1
+Las instituziuns pon dumandar ina renconuschientscha chantunala.
+2
+La renconuschientscha vegn concedida da l'uffizi, sche:
+a)
+ils edifizis correspundan a las normas spezialas renconuschidas per edifizis
+senza obstachels;
+b)
+l'instituziun ha almain 6 unitads d'abitar per lieu da domicil;
+c)
+i stat a disposiziun a las abitantas ed als abitants ina persuna d'assistenza
+incumbensada da l'instituziun per furnir l'assistenza da basa en la dimensiun
+definida da la regenza.
+3
+Il dumber minimal tenor l'alinea 2 litera b po vegnir sutpassà, sche l'instituziun è
+colliada cun ina purschida da la tgira e da l'assistenza staziunara da pazientas e
+pazients da lunga durada sco er per persunas attempadas al medem lieu.
+4
+En cas d'instituziuns ch'existivan gia avant il 1. da schaner 2017 po la
+renconuschientscha vegnir concedida er, sche las pretensiuns tenor l'alinea 2 litera a
+n'èn betg ademplidas cumplainamain.
+Art. 49
+Indemnisaziun da las taxas da di cun prestaziuns supplementaras
+1
+Las premissas che las taxas da di imputablas per l'assistenza da basa e ch'ils custs
+supplementars per l'abitar adattà per persunas attempadas possian vegnir
+indemnisads cun las prestaziuns supplementaras èn:
+a)
+la renconuschientscha da l'instituziun tenor l'artitgel 48;
+b)
+la furniziun da prestaziuns da tgira, d'assistenza e da tegnairchasa tras in
+servetsch da la tgira ed assistenza a chasa u tras ina tgirunza diplomada
+renconuschida u in tgirunz diplomà renconuschì.
+
+9. Servetsch da salvament
+9.1. EN GENERAL
+Art. 50
+Salvament da persunas
+1
+Cun coordinar, cun survegliar e cun conceder contribuziuns garantescha il chantun
+che persunas disgraziadas, malsaunas u en privel vegnian salvadas en moda uschè
+optimala e svelta sco pussaivel.
 
 18
 
 506.000
-10. … *
-Art. 31g *
-
-…
-
-Art. 31h *
-
-…
-
-Art. 31i *
-
-…
-
-Art. 31k *
-
-…
-
-Art. 31bis *
-
-…
-
-11. Servetsch da salvament *
-Art. 32 *
-Salvament da persunas
-1
-Cun coordinar, cun survegliar e cun conceder contribuziuns ad organisaziuns ed a
-persunas ch'èn activas en ils servetschs da salvament garantescha il chantun che
-persunas disgraziadas, malsaunas u en privel vegnian salvadas en moda uschè
-optimala e svelta sco pussaivel.
-Art. 33 *
+Art. 51
 Concept da salvament
 1
-La regenza relascha in concept davart l'organisaziun dal servetsch da salvament.
-Art. 34 *
+La regenza fixescha en in concept l'organisaziun dal servetsch da salvament.
+Art. 52
 Coordinaziun
 1
 In post da coordinaziun central garantescha di e notg l'alarmaziun en cas
@@ -1119,1823 +1071,145 @@ a terzas persunas.
 Persunas che vegnan transportadas d'in servetsch da transport en cas d'urgenza e
 d'ambulanza che appartegna ad in ospital public e ch'è vegnì alarmà dal post da
 coordinaziun central, ston sa participar als custs da gestiun dal post da coordinaziun.
-L'autezza da la participaziun vegn fixada da la regenza. L'import fixà sto vegnir
-mess a quint da l'ospital e tramess al post da coordinaziun. *
-Art. 35 *
-
-…
-
-19
-
-506.000
-Art. 36 *
-Servetschs da transport, permissiun
+L'autezza da la participaziun vegn fixada da la regenza ed importa maximalmain 200
+francs per acziun che vegn disponida dal post da coordinaziun. L'import fixà sto
+vegnir mess a quint da l'ospital e tramess al post da coordinaziun.
+Art. 53
+Elavuraziun e transmissiun da datas
+1
+Il post da coordinaziun central registrescha tut ils discurs d'alarm.
+2
+Las datas persunalas ch'èn specificas per la clamada en acziun dastga el barattar
+cun ils posts clamads en acziun.
+3
+L'uffizi ha il dretg da tadlar ils discurs ch'èn vegnids registrads dal post da
+coordinaziun central e da prender invista da las datas persunalas che quel ha
+transmess.
+4
+La regenza regla ils detagls da l'elavuraziun da las datas, en spezial areguard il
+gener, la dimensiun, l'autorisaziun d'access, la durada da conservaziun e la
+transmissiun da las datas sco er lur extincziun.
+Art. 54
+Servetschs da transport
 1
 Ils ospitals publics èn responsabels en lur regiun per ch'il servetsch da transport sin
 via en cas d'urgenza e d'ambulanza saja effizient. Per cuntanscher quai ston els sa
 coordinar cun ils servetschs d'urgenza medicinals regiunals e ston plinavant
-indemnisar ils medis che fan part dal servetsch da transport en cas d'urgenza e
-d'ambulanza.
+indemnisar las medias ed ils medis che fan part dal servetsch da transport en cas
+d'urgenza e d'ambulanza.
 2
 Il servetsch da transport en cas d'urgenza e d'ambulanza ordaifer la via e la
 localisaziun, il salvament e la deliberaziun da persunas en privel è chaussa da las
 instituziuns privatas e publicas dal servetsch da salvament renconuschidas da la
 regenza.
-3
-Il transport professiunal da persunas malsaunas e disgraziadas basegna ina
-permissiun.
-Art. 37 *
 
-…
+19
 
-Art. 38 *
+506.000
+Art. 55
 Cas spezials
 1
 Sch'i na sa chatta nagin ospital public en ina regiun d'ospital, sto la regiun d'ospital
 incumbensar in auter ospital u in'autra organisaziun da far il servetsch da transport
-sin via en cas d'urgenza e d'ambulanza. Ils artitgels 18a alinea 1 e 36 alinea 1 vegnan
+sin via en cas d'urgenza e d'ambulanza. Ils artitgels 20 alinea 1 e 54 alinea 1 vegnan
 applitgads confurm al senn.
 2
 La regenza po approvar l'access da regiuns d'ospital ad in post da coordinaziun
 extrachantunal, sche quai para d'esser cunvegnent per ademplir la finamira dal
 servetsch da salvament en il chantun. Ils custs correspundents van a quint dal
 chantun.
-Art. 39 *
-
-…
-
-Art. 40 *
-Indemnisaziun da disponibladad
-1
-…*
-2
-Il chantun po conceder ina indemnisaziun da disponibladad ad organisaziuns da
-salvament renconuschidas. *
-Art. 41 *
+Art. 56
 Assicuranza
 1
 Il chantun fa in'assicuranza da responsabladad ed in'assicuranza cumplementara
 cunter accidents per las persunas che sa participeschan ad acziuns da salvament u a
 curs da scolaziun.
-Art. 42 *
+
+9.2. CONTRIBUZIUNS
+Art. 57
+Renconuschientscha
+1
+La regenza renconuscha organisaziuns, sche:
+a)
+igl exista in basegn da la prestaziun ord vista dal chantun; e
+b)
+la necessitad d'in sustegniment finanzial è cumprovada.
+2
+Cun las organisaziuns renconuschidas fa la regenza ina cunvegna da prestaziun che
+regla las incumbensas e lur indemnisaziun.
+Art. 58
+Reducziun da las contribuziuns
+1
+L'uffizi po annullar u reducir las contribuziuns, sche la cunvegna da prestaziun na
+vegn betg observada.
+Art. 59
+Indemnisaziun da disponibladad
+1
+Il chantun po conceder ina indemnisaziun da disponibladad ad organisaziuns da
+salvament renconuschidas.
+Art. 60
 Custs nunincassabels
 1
 Sch'ils custs d'in transport en cas d'urgenza e d'ambulanza sin via ch'è vegnì fatg
 d'ina organisaziun renconuschida èn nunincassabels, van els a donn e cust dal quint
 da gestiun da l'ospital da la regiun d'ospital correspundenta.
+2
+Il chantun po surpigliar ils custs nunincassabels d'acziuns da tschertga, da
+deliberaziun e da salvament da las ulteriuras organisaziuns participadas.
+
 20
 
 506.000
-2
+10. Disposiziuns finalas
+Art. 61
 
-Il chantun po surpigliar ils custs nunincassabels d'acziuns da tschertga, da
-deliberaziun e da salvament da las ulteriuras organisaziuns participadas.
-Art. 43 *
-
-…
-
-12.a Instituziuns per la psichiatria d'uffants e da giuvenils *
-Art. 44 *
-
-…
-
-Art. 45 *
-
-…
-
-Art. 46 *
-
-…
-
-13. Disposiziuns finalas *
-Art. 47 *
-
-Midada ed aboliziun da relaschs1)
-
-Art. 48 *
-
-…
-
-Art. 49 *
-
-…
-
-Art. 49a *
-
-2. ospitals
-a) contribuziuns d'investiziun
+Contribuziuns d'investiziun e gulivaziun da las contribuziuns
+d'investiziun als ospitals
 1
-Tar la fixaziun da la contribuziun d'investiziun vegnan resguardadas – ils emprims
-diesch onns suenter l'entrada en vigur da la revisiun parziala – las contribuziuns
-ch'èn vegnidas fatgas ils ultims quindesch onns avant l'entrada en vigur da la
-revisiun parziala sco er las contribuziuns ch'èn vegnidas garantidas, ma betg anc
-pajadas da la regenza fin a l'entrada en vigur da la revisiun parziala, e quai
-graduadas tenor l'onn da concessiun.
+Il tractament da las contribuziuns garantidas avant il 1. da schaner 2005, ma anc
+betg pajadas sa drizza tenor l'artitgel 49a da la revisiun parziala dals 26 d'avust 2004.
 2
-Las contribuziuns ch'èn vegnidas garantidas, ma betg anc pajadas avant l'entrada en
-vigur da la revisiun parziala, vegnan pajadas tenor il dretg vertent. Sche las
-contribuziuns vegnan fixadas tenor l'artitgel 11 alinea 3, vegnan ellas messas a quint
-a 100 pertschient. La limitaziun da temp tenor l'alinea 1 na vegn betg applitgada.
-Art. 49b *
-
-1)
-
-…
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
+La gulivaziun da las contribuziuns d'investiziun dal chantun als ospitals sa drizza
+tenor l'artitgel 53 da la revisiun parziala dals 16 da zercladur 2011.
 
 21
-
-506.000
-Art. 49c *
-3. chasas da persunas attempadas e da tgira sco er gruppas da tgira
-1
-A projects da construcziun, per ils quals ina dumonda che correspunda a las
-prescripziuns dals posts da servetsch cumpetents è vegnida inoltrada avant l'entrada
-en vigur da la revisiun parziala, vegnan pajadas contribuziuns d'investiziun tenor il
-dretg vertent, sch'i vegn inoltrà in rendaquint entaifer sis onns suenter che la revisiun
-parziala è entrada en vigur. Durant ina procedura da meds legals è quest termin sistì.
-Art. 49d *
-
-…
-
-Art. 49e *
-1
-A projects da construcziun che han survegnì da la regenza ina garanzia definitiva
-da survegnir contribuziuns avant l'entrada en vigur da la revisiun parziala vegnan
-pajadas contribuziuns d'investiziun tenor il dretg vertent.
-Art. 50 *
-Entrada en vigur
-1
-La regenza fixescha il termin che questa lescha entra en vigur. 1) Sin quest termin è
-abolida la lescha per promover la tgira da malsauns dals 25 d'october 1964. 2)
-Art. 51 *
-
-…
-
-Art. 51a *
-Ospital chantunal dal Grischun
-1
-…*
-2
-La regenza garantescha ch'i sajan represchentadas tuttas duas schlattainas tar sia
-elecziun dals commembers da la fundaziun "ospital chantunal dal Grischun".
-
-1)
-
-2)
-
-22
-
-messa en vigur cun CR dals 10 da december 1979 per il 1. da schaner 1980; tar la revisiun
-parziala dals 24 da settember 1989 ch'è vegnida messa en vigur per il 1. da schaner 1990
-tutga la suandanta disposiziun transitorica: La regenza metta en vigur questa revisiun
-parziala suenter l'acceptaziun tras il pievel. Per projects ch'èn vegnids annunziads suenter ils
-31 da december 1985 e che na survegnan pli naginas contribuziuns federalas vala
-l'art. 20 al. 2 revedì, sch'ils projects n'èn anc betg terminads il mument da l'entrada en vigur
-da questa disposiziun.
-CUL 1964, 537
-
-506.000
-12. … *
-Art. 52 *
-
-Disposiziuns transitoricas tar la revisiun parziala dals 16 da
-zercladur 2011
-1. purschidas da prestaziuns dals ospitals e da las chasas da parturir
-che han il dretg da survegnir contribuziuns *
-1
-L'emprim onn suenter che questa revisiun parziala è entrada en vigur valan las
-prestaziuns tenor l'artitgel 6a alinea 2 en il rom d'enfin ussa sco prestaziuns che han
-il dretg da survegnir contribuziuns.
-2
-Il credit global, ch'il cussegl grond ha fixà per prestaziuns d'utilitad publica, vegn
-repartì sin ils singuls ospitals l'emprim onn suenter che questa revisiun parziala è
-entrada en vigur tenor la clav che vegn applitgada da la regenza l'onn 2011.
-Art. 53 *
-2. gulivaziun da las contribuziuns d'investiziun als ospitals
-1
-La gulivaziun da las contribuziuns d'investiziun dal chantun als ospitals tenor
-l'artitgel 49a alinea 1 vegn cuntinuada ils emprims 3 onns suenter l'entrada en vigur
-da la revisiun parziala. La gulivaziun vegn fatga pro rata temporis tras ina scuntrada
-cun la contribuziun ch'il chantun paja per prestaziuns d'utilitad publica
-respectivamain tras in supplement che vegn adossà a questa contribuziun.
-2
-Ospitals che han survegnì contribuziuns a norma da l'artitgel 49a alinea 2 han da
-restituir 75 pertschient da quellas al chantun, suenter che las contribuziuns
-d'investiziun annualas ch'èn vegnidas calculadas tenor l'artitgel 11 alinea 3 èn
-vegnidas deducidas. Il modus da restituziun vegn fixà tranter ils ospitals ed il
-chantun.
-3
-Las contribuziuns d'investiziun ch'èn vegnidas restituidas tenor l'alinea 2 vegnan
-repartidas sin ils ospitals somatics publics, e quai resguardond ils cas staziunars e la
-media da la grevezza pro cas dals onns 2005 fin 2009.
-Art. 54 *
-
-Disposiziuns transitoricas tar la revisiun parziala dals 31 d'avust
-20121)
-
-Art. 55 *
-
-Disposiziuns transitoricas tar la revisiun parziala dals 8 da december
-2015
-1
-En cas d'instituziuns ch'existan il mument da l'entrada en vigur da la revisiun
-parziala po la renconuschientscha er vegnir concedida, sche betg tut las pretensiuns
-tenor l'artitgel 29c alinea 2 litera a n'èn ademplidas.
-
-1)
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
-
-23
 
 506.000
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-02-12-1979
-19-06-1989
-28-09-1997
-28-09-1997
-28-09-1997
-28-09-1997
-28-09-1997
-28-09-1997
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-24-09-2002
-24-09-2002
-24-09-2002
-27-09-2002
-30-11-2003
-30-11-2003
-26-08-2004
-26-08-2004
-26-08-2004
-26-08-2004
-26-08-2004
-29-08-2005
-29-08-2005
-29-08-2005
-30-08-2005
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-13-06-2007
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
+30-08-2017
 
-24
+22
 
 Entrada en vigur
-01-01-1980
-01-01-1990
-01-01-1998
-01-01-1998
-01-01-1998
-01-01-1998
-01-01-1998
-01-01-1998
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2003
-01-01-2003
-01-01-2003
-01-01-2003
-01-01-2004
-01-01-2004
-01-01-2005
-01-01-2005
-01-01-2005
-01-01-2005
-01-01-2005
-01-01-2006
-01-01-2006
-01-01-2006
-01-01-2006
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
+01-01-2018
 
 Element
 relasch
-Art. 35
-Art. 32
-Art. 33
-Art. 34
-Art. 40
-Art. 41
-Art. 42
-titel dal relasch
-Art. 1
-Art. 1a
-Art. 15
-Art. 20
-Art. 20a
-Art. 21a
-Art. 21d
-Art. 21e
-Art. 50
-Art. 24
-Art. 25
-Art. 25bis
-Art. 22
-Art. 29
-Art. 30
-Art. 11
-Art. 14
-Art. 31 al. 4
-Art. 43
-Art. 49a
-Art. 5
-Art. 26 al. 2
-Art. 51
-Art. 51a
-Art. 20 al. 1
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 21 al. 4
-Art. 31 al. 2
-Art. 31 al. 3
-Art. 31f
-Art. 31bis
-Art. 48
-Art. 49
-Art. 49c
-Titel 12.
-Art. 3
-Art. 20 al. 5
-Art. 21
-Art. 21b
-Art. 21c
-Art. 21g
-Art. 22 al. 1
-Art. 27
-Art. 31 al. 1
-Art. 31b
-Art. 31c
-Art. 31d
-Art. 31e
-Art. 31f al. 1, d)
-Art. 31f al. 1, e)
-Art. 31f al. 1, f)
 
 Modificaziun
 emprima versiun
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-midada
-revisiun totala
-integraziun
-aboliziun
-revisiun totala
-integraziun
-integraziun
-integraziun
-integraziun
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-revisiun totala
-aboliziun
-aboliziun
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-integraziun
-revisiun totala
-aboliziun
-aboliziun
-integraziun
-midada
-midada
-integraziun
-midada
-midada
-aboliziun
-integraziun
-aboliziun
-aboliziun
-aboliziun
-integraziun
-aboliziun
-revisiun totala
-integraziun
-revisiun totala
-revisiun totala
-revisiun totala
-integraziun
-midada
-revisiun totala
-midada
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-midada
-midada
-integraziun
 
 Publicaziun en la CUL
--
-
-506.000
-Conclus
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-31-08-2012
-31-08-2012
-
-Entrada en vigur
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2013
-01-01-2013
-
-Element
-Art. 31f al. 1, g)
-Art. 31g
-Art. 31h
-Art. 31i
-Art. 31k
-Art. 49d
-Art. 49e
-Art. 2
-Art. 3
-Art. 3 al. 1, f)
-Art. 3 al. 1, g)
-Art. 3 al. 3
-Art. 3 al. 5
-Art. 4
-Art. 5 al. 1, d)
-Art. 5 al. 1, f)
-Art. 5 al. 1, h)
-Art. 5 al. 1, i)
-Art. 5 al. 1, k)
-Art. 5 al. 1, l)
-Art. 6
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 5
-Art. 11a
-Art. 12
-Art. 13
-Art. 17
-Art. 18
-Art. 18a
-Art. 18b
-Art. 18c
-Art. 18d
-Art. 18e
-Art. 18f
-Art. 18g
-Art. 18h
-Art. 19
-Art. 21f
-Art. 22 al. 2
-Art. 23
-Art. 24 al. 1
-Art. 24 al. 3
-Art. 26
-Art. 26 al. 1
-Art. 26 al. 3
-Art. 27 al. 2
-Art. 31a
-Art. 34 al. 3
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40 al. 1
-Art. 40 al. 2
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 49b
-Art. 51a al. 1
-Art. 52
-Art. 53
-Art. 1 al. 1
-Art. 3 al. 1, a)
-
-Modificaziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-aboliziun
-integraziun
-aboliziun
-midada dal titel
-midada
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-integraziun
-aboliziun
-revisiun totala
-midada
-aboliziun
-midada
-integraziun
-midada dal titel
-midada
-aboliziun
-midada
-revisiun totala
-integraziun
-revisiun totala
-aboliziun
-revisiun totala
-aboliziun
-aboliziun
-midada
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-aboliziun
-aboliziun
-revisiun totala
-integraziun
-midada
-midada
-
-Publicaziun en la CUL
--
-
-25
-
-506.000
-Conclus
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-28-08-2013
-28-08-2013
-18-11-2014
-18-11-2014
-18-11-2014
-18-11-2014
-18-11-2014
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-
-26
-
-Entrada en vigur
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2014
-01-01-2014
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-
-Element
-Art. 5 al. 1, a)
-Art. 5 al. 1, c)
-Art. 5 al. 1, e)
-Art. 6a
-Art. 7
-Art. 8
-Titel 2.
-Art. 9
-Art. 10
-Art. 10a
-Art. 10b
-Art. 10c
-Art. 10d
-Art. 10e
-Titel 3.
-Titel 4.
-Art. 16
-Art. 17 al. 1
-Art. 17 al. 3
-Art. 18 al. 1, a)
-Art. 18 al. 1, b)
-Art. 18 al. 1, c)
-Art. 18 al. 3
-Art. 18 al. 4
-Art. 18e al. 2, i)
-Art. 18e al. 2, k)
-Art. 18g al. 2
-Art. 18g al. 3
-Titel 5.
-Art. 20a al. 1
-Titel 6.
-Titel 8.
-Titel 9.
-Titel 10.
-Titel 11.
-Titel 12.a
-Titel 13.
-Art. 52
-Art. 54
-Titel 7.
-Art. 28
-Titel 10.
-Art. 31g
-Art. 31h
-Art. 31i
-Art. 31k
-Art. 5 al. 1, a)
-Art. 5 al. 1, c)
-Art. 5 al. 1, e)
-Art. 5 al. 1, f)
-Art. 5 al. 1, m)
-Titel 8.
-Art. 29a
-Art. 29b
-Art. 29c
-Art. 29d
-Art. 55
-
-Modificaziun
-midada
-midada
-midada
-aboliziun
-revisiun totala
-revisiun totala
-integraziun
-revisiun totala
-revisiun totala
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-midada
-revisiun totala
-midada
-integraziun
-midada
-midada
-aboliziun
-midada
-aboliziun
-midada
-integraziun
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada dal titel
-integraziun
-midada
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-midada
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-
-Publicaziun en la CUL
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
+2017-050
 
 506.000
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-titel dal relasch
-Art. 1
-Art. 1 al. 1
-Art. 1a
-Art. 2
-Art. 3
-Art. 3
-Art. 3 al. 1, a)
-Art. 3 al. 1, f)
-Art. 3 al. 1, g)
-Art. 3 al. 3
-Art. 3 al. 5
-Art. 4
-Art. 5
-Art. 5 al. 1, a)
-Art. 5 al. 1, a)
-Art. 5 al. 1, c)
-Art. 5 al. 1, c)
-Art. 5 al. 1, d)
-Art. 5 al. 1, e)
-Art. 5 al. 1, e)
-Art. 5 al. 1, f)
-Art. 5 al. 1, f)
-Art. 5 al. 1, h)
-Art. 5 al. 1, i)
-Art. 5 al. 1, k)
-Art. 5 al. 1, l)
-Art. 5 al. 1, m)
-Art. 6
-Art. 6a
-Art. 7
-Art. 8
-Titel 2.
-Art. 9
-Art. 10
-Art. 10a
-Art. 10b
-Art. 10c
-Art. 10d
-Art. 10e
-Titel 3.
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 5
-Art. 11a
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Titel 4.
-Art. 16
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 3
-Art. 18
-Art. 18 al. 1, a)
-Art. 18 al. 1, b)
-Art. 18 al. 1, c)
 
 Conclus
-02-12-1979
-04-03-2001
-04-03-2001
-31-08-2012
-04-03-2001
-16-06-2011
-27-08-2010
-16-06-2011
-31-08-2012
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-29-08-2005
-31-08-2012
-13-06-2016
-31-08-2012
-13-06-2016
-16-06-2011
-31-08-2012
-13-06-2016
-16-06-2011
-13-06-2016
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-13-06-2016
-16-06-2011
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-26-08-2004
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-26-08-2004
-04-03-2001
-31-08-2012
-31-08-2012
-16-06-2011
-31-08-2012
-31-08-2012
-16-06-2011
-31-08-2012
-31-08-2012
-31-08-2012
+30-08-2017
 
 Entrada en vigur
-01-01-1980
-01-01-2002
-01-01-2002
-01-01-2013
-01-01-2002
-01-01-2012
-01-01-2011
-01-01-2012
-01-01-2013
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2006
-01-01-2013
-01-01-2017
-01-01-2013
-01-01-2017
-01-01-2012
-01-01-2013
-01-01-2017
-01-01-2012
-01-01-2017
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2017
-01-01-2012
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2005
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2005
-01-01-2002
-01-01-2013
-01-01-2013
-01-01-2012
-01-01-2013
-01-01-2013
-01-01-2012
-01-01-2013
-01-01-2013
-01-01-2013
+01-01-2018
 
 Modificaziun
 emprima versiun
-midada
-revisiun totala
-midada
-integraziun
-aboliziun
-revisiun totala
-midada dal titel
-midada
-midada
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-revisiun totala
-aboliziun
-revisiun totala
-revisiun totala
-integraziun
-revisiun totala
-revisiun totala
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-revisiun totala
-revisiun totala
-midada
-integraziun
-revisiun totala
-midada
-midada
-aboliziun
 
 Publicaziun en la CUL
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
--
+2017-050
 
-27
-
-506.000
-Element
-Art. 18 al. 3
-Art. 18 al. 4
-Art. 18a
-Art. 18b
-Art. 18c
-Art. 18d
-Art. 18e
-Art. 18e al. 2, i)
-Art. 18e al. 2, k)
-Art. 18f
-Art. 18g
-Art. 18g al. 2
-Art. 18g al. 3
-Art. 18h
-Art. 19
-Titel 5.
-Art. 20
-Art. 20 al. 1
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 20 al. 5
-Art. 20a
-Art. 20a al. 1
-Art. 21
-Art. 21 al. 4
-Art. 21a
-Art. 21b
-Art. 21c
-Art. 21d
-Art. 21e
-Art. 21f
-Art. 21g
-Titel 6.
-Art. 22
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 23
-Art. 24
-Art. 24 al. 1
-Art. 24 al. 3
-Art. 25
-Art. 25bis
-Titel 7.
-Art. 26
-Art. 26 al. 1
-Art. 26 al. 2
-Art. 26 al. 3
-Art. 27
-Art. 27 al. 2
-Art. 28
-Titel 8.
-Titel 8.
-Art. 29
-Art. 29a
-Art. 29b
-Art. 29c
-Art. 29d
-Art. 30
-Titel 9.
-Art. 31 al. 1
-Art. 31 al. 2
-Art. 31 al. 3
-Art. 31 al. 4
-Art. 31a
-Art. 31b
-Art. 31c
-
-28
-
-Conclus
-31-08-2012
-31-08-2012
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-31-08-2012
-31-08-2012
-16-06-2011
-16-06-2011
-31-08-2012
-31-08-2012
-16-06-2011
-16-06-2011
-31-08-2012
-04-03-2001
-13-06-2007
-13-06-2007
-13-06-2007
-27-08-2010
-04-03-2001
-31-08-2012
-27-08-2010
-13-06-2007
-04-03-2001
-27-08-2010
-27-08-2010
-04-03-2001
-04-03-2001
-16-06-2011
-27-08-2010
-31-08-2012
-27-09-2002
-27-08-2010
-16-06-2011
-16-06-2011
-24-09-2002
-16-06-2011
-16-06-2011
-24-09-2002
-24-09-2002
-28-08-2013
-16-06-2011
-16-06-2011
-29-08-2005
-16-06-2011
-27-08-2010
-16-06-2011
-28-08-2013
-31-08-2012
-13-06-2016
-30-11-2003
-13-06-2016
-13-06-2016
-13-06-2016
-13-06-2016
-30-11-2003
-31-08-2012
-27-08-2010
-13-06-2007
-13-06-2007
-26-08-2004
-16-06-2011
-27-08-2010
-27-08-2010
-
-Entrada en vigur
-01-01-2013
-01-01-2013
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2013
-01-01-2013
-01-01-2012
-01-01-2012
-01-01-2013
-01-01-2013
-01-01-2012
-01-01-2012
-01-01-2013
-01-01-2002
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2011
-01-01-2002
-01-01-2013
-01-01-2011
-01-01-2008
-01-01-2002
-01-01-2011
-01-01-2011
-01-01-2002
-01-01-2002
-01-01-2012
-01-01-2011
-01-01-2013
-01-01-2003
-01-01-2011
-01-01-2012
-01-01-2012
-01-01-2003
-01-01-2012
-01-01-2012
-01-01-2003
-01-01-2003
-01-01-2014
-01-01-2012
-01-01-2012
-01-01-2006
-01-01-2012
-01-01-2011
-01-01-2012
-01-01-2014
-01-01-2013
-01-01-2017
-01-01-2004
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2004
-01-01-2013
-01-01-2011
-01-01-2008
-01-01-2008
-01-01-2005
-01-01-2012
-01-01-2011
-01-01-2011
-
-Modificaziun
-midada
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-midada
-integraziun
-revisiun totala
-revisiun totala
-midada
-midada
-integraziun
-aboliziun
-midada
-revisiun totala
-midada
-midada
-integraziun
-integraziun
-integraziun
-midada
-revisiun totala
-midada
-integraziun
-revisiun totala
-revisiun totala
-integraziun
-integraziun
-revisiun totala
-integraziun
-midada
-revisiun totala
-midada
-midada
-aboliziun
-revisiun totala
-midada
-integraziun
-aboliziun
-aboliziun
-midada
-midada dal titel
-midada
-aboliziun
-aboliziun
-revisiun totala
-midada
-revisiun totala
-midada
-midada
-aboliziun
-integraziun
-integraziun
-integraziun
-integraziun
-aboliziun
-midada
-midada
-midada
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-
-Publicaziun en la CUL
-2016-014
-2016-014
-2016-014
-2016-014
-2016-014
--
-
-506.000
-Element
-Art. 31d
-Art. 31e
-Art. 31f
-Art. 31f al. 1, d)
-Art. 31f al. 1, e)
-Art. 31f al. 1, f)
-Art. 31f al. 1, g)
-Titel 10.
-Titel 10.
-Art. 31g
-Art. 31g
-Art. 31h
-Art. 31h
-Art. 31i
-Art. 31i
-Art. 31k
-Art. 31k
-Art. 31bis
-Titel 11.
-Art. 32
-Art. 33
-Art. 34
-Art. 34 al. 3
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 40 al. 1
-Art. 40 al. 2
-Art. 41
-Art. 42
-Art. 43
-Titel 12.a
-Art. 44
-Art. 45
-Art. 46
-Titel 13.
-Art. 47
-Art. 48
-Art. 49
-Art. 49a
-Art. 49b
-Art. 49c
-Art. 49d
-Art. 49e
-Art. 50
-Art. 51
-Art. 51a
-Art. 51a al. 1
-Titel 12.
-Art. 52
-Art. 52
-Art. 53
-Art. 54
-Art. 55
-
-Conclus
-27-08-2010
-27-08-2010
-13-06-2007
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-31-08-2012
-18-11-2014
-27-08-2010
-18-11-2014
-27-08-2010
-18-11-2014
-27-08-2010
-18-11-2014
-27-08-2010
-18-11-2014
-13-06-2007
-31-08-2012
-28-09-1997
-28-09-1997
-28-09-1997
-16-06-2011
-19-06-1989
-16-06-2011
-16-06-2011
-16-06-2011
-16-06-2011
-28-09-1997
-16-06-2011
-16-06-2011
-28-09-1997
-28-09-1997
-26-08-2004
-31-08-2012
-16-06-2011
-16-06-2011
-16-06-2011
-31-08-2012
-16-06-2011
-13-06-2007
-13-06-2007
-26-08-2004
-16-06-2011
-13-06-2007
-27-08-2010
-27-08-2010
-04-03-2001
-29-08-2005
-30-08-2005
-16-06-2011
-13-06-2007
-16-06-2011
-31-08-2012
-16-06-2011
-31-08-2012
-13-06-2016
-
-Entrada en vigur
-01-01-2011
-01-01-2011
-01-01-2008
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2013
-01-01-2016
-01-01-2011
-01-01-2016
-01-01-2011
-01-01-2016
-01-01-2011
-01-01-2016
-01-01-2011
-01-01-2016
-01-01-2008
-01-01-2013
-01-01-1998
-01-01-1998
-01-01-1998
-01-01-2012
-01-01-1990
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-1998
-01-01-2012
-01-01-2012
-01-01-1998
-01-01-1998
-01-01-2005
-01-01-2013
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2013
-01-01-2012
-01-01-2008
-01-01-2008
-01-01-2005
-01-01-2012
-01-01-2008
-01-01-2011
-01-01-2011
-01-01-2002
-01-01-2006
-01-01-2006
-01-01-2012
-01-01-2008
-01-01-2012
-01-01-2013
-01-01-2012
-01-01-2013
-01-01-2017
-
-Modificaziun
-revisiun totala
-revisiun totala
-integraziun
-midada
-midada
-integraziun
-integraziun
-midada
-aboliziun
-integraziun
-aboliziun
-integraziun
-aboliziun
-integraziun
-aboliziun
-integraziun
-aboliziun
-aboliziun
-midada
-revisiun totala
-revisiun totala
-revisiun totala
-integraziun
-aboliziun
-revisiun totala
-aboliziun
-revisiun totala
-aboliziun
-revisiun totala
-aboliziun
-midada
-revisiun totala
-revisiun totala
-aboliziun
-midada
-aboliziun
-aboliziun
-aboliziun
-midada
-revisiun totala
-aboliziun
-aboliziun
-integraziun
-aboliziun
-integraziun
-aboliziun
-integraziun
-revisiun totala
-aboliziun
-integraziun
-aboliziun
-aboliziun
-revisiun totala
-midada dal titel
-integraziun
-integraziun
-integraziun
-
-Publicaziun en la CUL
-2014-031
-2014-031
-2014-031
-2014-031
-2014-031
-2016-014
-
-29
+23
