@@ -4,8 +4,8 @@ sr: "412.101.220.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/524"
 title: "Ordinanza della SEFRI del 19 agosto 2014 sulla formazione professionale di base Tecnologa/Tecnologo di chimica e chimica farmaceutica con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20150901/it/xml/fedlex-data-admin-ch-eli-cc-2014-524-20150901-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2014-524-20180101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,18 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Tecnologa/Tecnologo di chimica e chimica farmaceutica <br>con attestato federale di capacità (AFC)
 
-del 19 agosto 2014 (Stato 1° settembre 2015)
+del 19 agosto 2014 (Stato 1° gennaio 2018)
 
-| 37005 | Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC |
+| 37005 | Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ Technologue en production chimique et pharmaceutique CFC |
 |---|---|
-|  | Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ |
-|  | Technologue en production chimique et pharmaceutique CFC |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^4]
 
 # Sezione 1: Oggetto, orientamenti e durata
 
@@ -104,38 +102,21 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo, pittogrammi, segnaletica).
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> Tutti i luoghi di formazione educano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup>
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
-
-- a. lavori con agenti biologici pericolosi per la salute, segnatamente microorganismi dei gruppi 3 e 4 secondo l’ordinanza del 25 agosto 1999[^4] sulla protezione dei lavoratori dal pericolo derivante dai microorganismi;
-- b. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di infortuni che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
-- c. lavori che comportano un notevole pericolo d’incendio, di esplosione, di infortunio, di malattia o di intossicazione;
-- d. lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori in condizioni di sovrappressione;
-- e.
-  lavori che espongono i giovani ad agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 2005[^5] sui prodotti chimici:
-  - 1. pericolo di effetti irreversibili molto gravi (R 39),
-  - 2. possibile sensibilizzazione tramite inalazione (definizione «S» conformemente alla lista «Valori limite d’esposizione sui posti di lavoro»; R42),
-  - 3. possibile sensibilizzazione tramite contatto cutaneo (definizione «S» conformemente alla lista «Valori limite d’esposizione sui posti di lavoro»; R43),
-  - 4. può provocare il cancro (definizione «K» conformemente alla lista «Valori limite d’esposizione sui posti di lavoro»; R40, R45),
-  - 5. può provocare alterazioni genetiche ereditarie (R46),
-  - 6. pericolo di gravi danni per la salute in caso di esposizione prolungata (R48),
-  - 7. può ridurre la fertilità (R60),
-  - 8. può danneggiare i bambini non ancora nati (R61).
-
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento concernenti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
-###### Art. 6 Formazione professionale pratica in azienda e in luoghi <br>di formazione equivalenti
+###### Art. 6 Formazione professionale pratica in azienda e in luoghi di formazione equivalenti
 
 La formazione professionale pratica in azienda comprende in media 3,5 giorni alla settimana per tutta la durata della formazione professionale di base.
 
@@ -153,7 +134,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giorni all
 | Totale lezioni conoscenze professionali | 500 | 340 | 160 | **1000** |
 | b. cultura generale | 120 | 120 | 120 | 360 |
 | c. sport | 80 | 60 | 40 | 180 |
-| Totale delle lezioni | 700 | 520 | 320 | **1540** |
+| Totale delle lezioni | 700 | 520 | 320 | 1540 |
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
@@ -211,14 +192,9 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup>
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
 
-Al piano di formazione sono allegati:
-
-- a. l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione;
-- b. le misure di accompagnamento concernenti la sicurezza sul lavoro e la protezione della salute.
-
-# Sezione 6: Requisiti minimi per i formatori e numero massimo di persone <br>in formazione in azienda
+# Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
 ###### Art. 10 Requisiti professionali minimi richiesti ai formatori
 
@@ -242,7 +218,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione <br>e documentazione delle prestazioni
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
 ###### Art. 12 Documentazione dell’apprendimento
 
@@ -287,7 +263,7 @@ Le scuole professionali documentano le prestazioni delle persone in formazione n
 
 Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-###### Art. 18 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 18 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -297,7 +273,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 
 | Voce | Descrizione | Ponderazione |
 |---|---|---|
-| 1 | Esecuzione e risultato del lavoro[^7] | 70 % |
+| 1 | Esecuzione e risultato del lavoro[^8] | 70 % |
 | 2 | Documentazione | 10 % |
 | 3 | Presentazione | 10 % |
 | 4 | Colloquio professionale | 10 % |
@@ -312,7 +288,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 | 3. | Configurazione e riparazione di installazioni e apparecchiature | 60 min. |  | 25 % |
 | 4. | Svolgimento di processi chimici, biotecnologici e di tecnologia farmaceutica | 90 min. |  | 40 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -433,7 +409,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 25 Abrogazione di altri atti normativi
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 15 dicembre 2005[^9] sulla formazione professionale di base Tecnologo/Tecnologo di chimica e chimica farmaceutica con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 15 dicembre 2005[^10] sulla formazione professionale di base Tecnologo/Tecnologo di chimica e chimica farmaceutica con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione del 15 dicembre 2005 Tecnologa di chimica e chimica farmaceutica AFC/Tecnologo di chimica e chimica farmaceutica AFC.
 
@@ -452,9 +428,10 @@ Sono responsabili dei corsi interaziendali:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 832.321
-[^5]: RU 2005 2721
+[^4]: Nuovo testo giusta il n. I 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: Versione del 30 giugno 2015
-[^8]: RS 412.101.241
-[^9]: RU 2006 205
+[^7]: Nuovo testo giusta il n. III 3 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^8]: Versione del 30 giu. 2015.
+[^9]: RS 412.101.241
+[^10]: RU 2006 205
