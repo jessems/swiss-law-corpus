@@ -4,8 +4,8 @@ sr: "412.101.222.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/615"
 title: "Ordinanza della SEFRI dell' 11 ottobre 2016 sulla formazione professionale di base Impiegata in comunicazione alberghiera/Impiegato in comunicazione alberghiera (AFC)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-615-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-615-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale di base
 
 Impiegata in comunicazione alberghiera/
 Impiegato in comunicazione alberghiera (AFC)
-dell’11 ottobre 2016 (Stato 1° gennaio 2017)
+dell’11 ottobre 2016 (Stato 1° gennaio 2018)
 
 79200
 
@@ -27,14 +27,12 @@ Hotel-Kommunikationsfachmann EFZ
 Spécialiste en communication hôtelière CFC
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con la Segreteria di Stato dell’economia,
-visto l’articolo 19 della legge federale del 13 dicembre 20021 sulla formazione
-professionale (LFPr);
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
 visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
-professionale (OFPr),
+professionale (OFPr);
 visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
 dei giovani lavoratori (OLL 5),
-ordina:
+ordina:4
 
 Sezione 1: Oggetto e durata
 Art. 1
@@ -58,6 +56,9 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nuovo testo giusta il n. I 166 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 1
 
@@ -130,7 +131,8 @@ consulenza e assistenza agli ospiti e ai partner:
 5. registrare e analizzare i feedback, dare riscontri e attuare misure,
 6. interagire nella seconda lingua nazionale con ospiti e partner,
 
-Formazione professionale di base. O della SEFRI
+Formazione professionale di base Impiegata / Impiegato
+in comunicazione alberghiera con AFC. O della SEFRI
 
 7.
 
@@ -170,65 +172,41 @@ da un reparto all’altro,
 4. applicare i valori e le norme aziendali.
 
 Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
+Art. 55
 1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
 e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi
-tre settori.
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di forma-
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-zione e considerate nelle procedure di qualificazione.
-3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
+considerate nelle procedure di qualificazione.
 
-sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
-economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
+5
 
-formazione in conformità con il loro stato di formazione per le attività qui di seguito
-elencate:
+Nuovo testo giusta il n. II 166 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
 3
 
 412.101.222.23
 
 Istruzione professionale
 
-a.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-lavori che espongono i giovani ad agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio
-20054 sui prodotti chimici o frasi H secondo la versione del regolamento
-(CE) n. 1272/20085 citata nell’allegato 2 numero 1 dell’ordinanza del
-5 giugno 20156 sui prodotti chimici:
-1. pericolo di effetti irreversibili molto gravi (designazione «S» secondo la
-lista «Valori limite d’esposizione sui posti di lavoro»; R39 / H370),
-2. può provocare sensibilizzazione per inalazione (designazione «S»
-secondo la lista «Valori limite d’esposizione sui posti di lavoro»; R42 /
-H334),
-3. può provocare sensibilizzazione per contatto con la pelle (designazione
-«S» secondo la lista «Valori limite d’esposizione sui posti di lavoro»;
-R43 / H317);
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-b.
-
-lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di
-infortuni che presumibilmente i giovani, per scarsa consapevolezza della sicurezza o per scarsa esperienza o formazione, non possono riconoscere o
-evitare;
-
-c.
-
-lavori che comportano un notevole pericolo d’infortunio, di malattia o
-d’intossicazione;
-
-d.
-
-lavori che espongono i giovani a effetti fisici pericolosi per la salute.
-
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro
-e la protezione della salute.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
 Sezione 4:
 Durata della formazione in ciascun luogo di formazione e lingua
@@ -241,26 +219,6 @@ di formazione equivalenti
 1 La formazione professionale pratica in azienda comprende in media 3,5 giornate
 
 alla settimana per tutta la durata della formazione professionale di base.
-
-4
-5
-
-6
-
-4
-
-[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
-3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91]
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio del 16 dicembre
-2008 relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle
-miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica
-al regolamento (CE) n. 1907/2006.
-RS 813.11
-
-412.101.222.23
-
-Formazione professionale di base. O della SEFRI
-
 2 Se la formazione professionale pratica avviene nel quadro della formazione di base
 
 organizzata dalla scuola, essa deve essere disciplinata insieme alla competente
@@ -280,6 +238,19 @@ obbligatorio presso la scuola professionale comprende 1640
 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
 
 Insegnamento
+
+a. Conoscenze professionali
+– Consulenza e assistenza agli ospiti
+e ai partner
+Garanzia della sostenibilità e degli
+obiettivi di qualità
+– Ideazione e organizzazione di misure
+di marketing e cooperazioni
+Organizzazione e applicazione
+di processi amministrativi
+Totale conoscenze professionali
+
+4
 
 1° anno
 
@@ -305,8 +276,6 @@ Totale
 
 600
 
-Totale conoscenze professionali
-
 530
 
 380
@@ -314,6 +283,21 @@ Totale conoscenze professionali
 210
 
 1120
+
+412.101.222.23
+
+Formazione professionale di base Impiegata / Impiegato
+in comunicazione alberghiera con AFC. O della SEFRI
+
+Insegnamento
+
+1° anno
+
+2° anno
+
+3° anno
+
+Totale
 
 b. Cultura generale
 c. Educazione fisica
@@ -340,16 +324,6 @@ Totale delle lezioni
 
 1640
 
-a. Conoscenze professionali
-– Consulenza e assistenza agli ospiti
-e ai partner
-Garanzia della sostenibilità e degli
-obiettivi di qualità
-– Ideazione e organizzazione di misure
-di marketing e cooperazioni
-Organizzazione e applicazione
-di processi amministrativi
-
 2 D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro compe-
 
 tenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di
@@ -357,7 +331,7 @@ formazione in un campo di competenze operative.
 3 Per
 
 gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
 la scuola professionale.
@@ -371,16 +345,6 @@ Art. 8
 Corsi interaziendali
 
 1 I corsi interaziendali comprendono 15 giornate di otto ore.
-7
-
-RS 412.101.241
-
-5
-
-412.101.222.23
-
-Istruzione professionale
-
 2 Le giornate e i contenuti sono ripartiti in tre corsi come segue:
 
 a.
@@ -409,6 +373,15 @@ il corso III si tiene nel 3° anno di formazione, comprende due giornate e verte
 3 Nell’ultimo semestre della formazione professionale di base non si svolgono corsi
 
 interaziendali.
+6
+
+RS 412.101.241
+
+5
+
+412.101.222.23
+
+Istruzione professionale
 
 Sezione 5: Piano di formazione
 Art. 9
@@ -431,22 +404,9 @@ riporta i contenuti della formazione di base e le disposizioni relative alla
 sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo
 di formazione.
 
-3 Al piano di formazione sono allegati:
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
-6
-
-a.
-
-l’elenco degli strumenti per la promozione della qualità della formazione
-professionale di base con indicazione del centro di distribuzione;
-
-b.
-
-le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
-
-Formazione professionale di base. O della SEFRI
-
-412.101.222.23
+qualità della formazione professionale di base con indicazione del centro di distribuzione.7
 
 Sezione 6:
 Requisiti minimi per i formatori e numero massimo di persone
@@ -457,6 +417,11 @@ Requisiti professionali minimi richiesti ai formatori
 
 I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
 OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+
+7
+
+6
+
 a.
 
 attestato federale di capacità di impiegato in comunicazione alberghiera
@@ -478,7 +443,15 @@ d.
 diploma di scuola universitaria in ambito pertinente e almeno cinque anni di
 esperienza professionale nel campo d’insegnamento.
 
+Nuovo testo giusta il n. III 37 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+Formazione professionale di base Impiegata / Impiegato
+in comunicazione alberghiera con AFC. O della SEFRI
+
 Art. 11
+
+412.101.222.23
 
 Numero massimo di persone in formazione in azienda
 
@@ -498,12 +471,6 @@ persona può iniziare il tirocinio quando la prima arriva all’ultimo anno dell
 5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
 
 massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
-
-7
-
-412.101.222.23
-
-Istruzione professionale
 
 Sezione 7:
 Documentazione dell’apprendimento, rapporto di formazione
@@ -539,7 +506,12 @@ date e ne riporta l’esito nel successivo rapporto di formazione.
 4 Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della forma-
 
 zione, il formatore lo comunica per scritto alle parti contraenti e all’autorità cantonale.
+7
+
+412.101.222.23
 Art. 14
+
+Istruzione professionale
 
 Documentazione delle prestazioni nella scuola professionale
 
@@ -552,17 +524,250 @@ Documentazione delle prestazioni nei corsi interaziendali
 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
 formazione mediante controlli delle competenze per ogni corso interaziendale.
 
+Sezione 8:8 Procedure di qualificazione
+Art. 16
+
+Ammissione
+
+È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+a.
+
+secondo le disposizioni della presente ordinanza;
+
+b.
+
+in un istituto di formazione riconosciuto dal Cantone; o
+
+c.
+
+al di fuori di un ciclo di formazione regolamentato, se:
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+2. di tale esperienza professionale ha svolto almeno tre anni nel campo
+d’insegnamento dell’impiegato in comunicazione alberghiera AFC, e
+3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
+qualificazione.
+
+Art. 17
+
+Oggetto
+
+Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze
+operative di cui all’articolo 4.
+Art. 18
+
+Durata e svolgimento della procedura di qualificazione
+con esame finale
+
+1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
+indicato, le competenze operative dei seguenti campi di qualificazione:
+
+a.
+
 8
 
-Formazione professionale di base. O della SEFRI
+8
+
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di
+otto ore. L’esame per questo campo di qualificazione ha luogo verso la fine
+della formazione professionale di base. La persona in formazione deve
+dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa
+come ausilio la consultazione della documentazione dell’apprendimento e
+
+Entra in vigore il 1° gen. 2020.
+
+Formazione professionale di base Impiegata / Impiegato
+in comunicazione alberghiera con AFC. O della SEFRI
 
 412.101.222.23
 
-Sezione 8: Procedure di qualificazione
-Art. 16 a 218
+dei corsi interaziendali. Il campo di qualificazione comprende i campi di
+competenze operative sottoelencati con le seguenti ponderazioni:
+Voce
 
-Sezione 9: Attestazioni e titolo
-Art. 229
+Campi di competenze operative
+
+Ponderazione
+
+1
+
+Consulenza e assistenza agli ospiti e ai partner
+Garanzia della sostenibilità e degli obiettivi di qualità
+Ideazione e organizzazione di misure di marketing
+e cooperazioni
+Organizzazione e applicazione di processi amministrativi
+Colloquio professionale (comune a tutti i campi di competenze
+operative)
+
+40 %
+
+2
+3
+
+b.
+
+30 %
+
+«conoscenze professionali», della durata di tre ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di
+base. L’esame del campo di qualificazione «conoscenze professionali» avviene in forma scritta e comprende i campi di competenze operative sottoelencati con le seguenti ponderazioni:
+Voce
+
+Campi di competenze operative
+
+Durata
+
+Ponderazione
+
+1
+2
+
+Consulenza e assistenza agli ospiti e ai partner
+Ideazione e organizzazione di misure di marketing
+e cooperazioni
+Organizzazione e applicazione di processi
+amministrativi
+
+70 min.
+40 min.
+
+40 %
+20 %
+
+70 min.
+
+40 %
+
+3
+
+c.
+
+30 %
+
+«cultura generale». A questo campo di qualificazione si applica l’ordinanza
+della SEFRI del 27 aprile 20069 sulle prescrizioni minime in materia di
+cultura generale nella formazione professionale di base.
+
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
+
+d’esame.
+Art. 19
+
+Superamento, calcolo e ponderazione delle note
+
+1 La procedura di qualificazione con esame finale è superata se:
+
+a.
+
+per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4; e
+
+b.
+
+la nota complessiva raggiunge almeno il 4.
+
+2 La nota complessiva è data dalla media, arrotondata a un decimale, della somma
+delle note ponderate dei singoli campi di qualificazione dell’esame finale e della
+nota ponderata relativa all’insegnamento professionale.
+3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+
+punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative
+all’insegnamento delle conoscenze professionali.
+
+9
+
+RS 412.101.241
+
+9
+
+412.101.222.23
+
+Istruzione professionale
+
+4 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 40 per cento;
+
+b.
+
+conoscenze professionali: 20 per cento;
+
+c.
+
+cultura generale: 20 per cento;
+
+d.
+
+nota relativa all’insegnamento professionale: 20 per cento.
+
+Art. 20
+
+Ripetizioni
+
+1 La
+
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr.
+
+2 Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
+
+professionale, rimane valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota relativa all’insegnamento professionale fanno stato
+solo le nuove note.
+Art. 21
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
+viene meno la nota relativa all’insegnamento professionale.
+2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 30 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Sezione 9:10 Attestazioni e titolo
+Art. 22
+1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
+
+capacità (AFC).
+2 L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legal-
+
+mente protetto di «impiegata in comunicazione alberghiera AFC»/«impiegato in
+comunicazione alberghiera AFC».
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
+
+cazione con esame finale, nel certificato delle note sono riportate:
+10
+
+10
+
+Entra in vigore il 1° gen. 2020.
+
+Formazione professionale di base Impiegata / Impiegato
+in comunicazione alberghiera con AFC. O della SEFRI
+
+412.101.222.23
+
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale.
 
 Sezione 10: Sviluppo della qualità e organizzazione
 Art. 23
@@ -588,9 +793,6 @@ almeno un rappresentante della Confederazione e uno dei Cantoni.
 2 Le regioni linguistiche sono adeguatamente rappresentate.
 3 La Commissione si autocostituisce.
 4 Essa svolge in particolare i seguenti compiti:
-
-8
-9
 
 a.
 
@@ -618,15 +820,7 @@ e.
 esprime un parere riguardo agli strumenti per la promozione della qualità
 della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
 
-In vigore dal 1° gen. 2020.
-In vigore dal 1° gen. 2020.
-
-9
-
-412.101.222.23
 Art. 24
-
-Istruzione professionale
 
 Organizzazione e responsabili dei corsi interaziendali
 
@@ -635,6 +829,13 @@ Organizzazione e responsabili dei corsi interaziendali
 
 toni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli
 stessi.
+
+11
+
+412.101.222.23
+
+Istruzione professionale
+
 3 I Cantoni disciplinano con l’ente responsabile l’organizzazione e lo svolgimento
 
 dei corsi interaziendali.
@@ -649,4 +850,4 @@ Art. 25
 
 (art. 16–22) entrano in vigore il 1° gennaio 2020.
 
-10
+12
