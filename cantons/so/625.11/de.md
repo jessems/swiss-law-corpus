@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "625.11"
 title: "Fischereigesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/625.11/versions/3446/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/625.11/versions/4671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15092"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Fischereigesetz
 
 (FiG)
 
-Vom 12.03.2008 (Stand 01.01.2009)
+Vom 12.03.2008 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -167,13 +167,13 @@ beschliesst:
 
 <sup>1</sup> Der Kanton sorgt für die Erhaltung, Aufwertung und Funktionsfähigkeit der natürlichen Lebensräume. Er unterstützt insbesondere die Verbesserung und Wiederherstellung zerstörter und beeinträchtigter Lebensräume, indem er Massnahmen fördert, die der Fortpflanzung, dem Aufwachsen und der Wanderung von Fischen, Rundmäulern, Krebsen, Muscheln und Fischnährtieren dienen.
 
-<sup>2</sup> Für wasserbauliche Massnahmen, die ausschliesslich im Interesse der Fischerei sind, können Beiträge aus dem Jagd- und Fischereifonds gewährt werden.
+<sup>2</sup> Für wasserbauliche Massnahmen, die ausschliesslich im Interesse der Fischerei sind, können Beiträge gewährt werden.\*
 
 ###### § 18 Technische Eingriffe in Gewässer
 
 <sup>1</sup> Die Bewilligungspflicht für technische Eingriffe in Gewässer sowie die Anordnung von Massnahmen für Neuanlagen und bestehende Anlagen richten sich nach der Bundesgesetzgebung.
 
-<sup>2</sup> Die Erteilung der fischereirechtlichen Bewilligung obliegt der zuständigen Fachstelle des Departements.
+<sup>2</sup> Die Erteilung der fischereirechtlichen Bewilligung obliegt dem zuständigen Departement.\*
 
 <sup>3</sup> Die natürliche Fortpflanzung darf durch technische Eingriffe in Gewässer nicht beeinträchtigt werden. Vorbehalten bleiben Notmassnahmen bei Katastrophenereignissen.
 
@@ -189,20 +189,18 @@ beschliesst:
 
 <sup>3</sup> Pächter und Pächterinnen sind berechtigt, den ihnen entstandenen Schaden selbstständig einzufordern, falls der Kanton hierauf verzichtet.
 
-# 5. Fonds
+# 5. Finanzielles\*
 
-###### § 20 Jagd- und Fischereifonds
+###### § 20 Leistungsaufträge\*
 
-<sup>1</sup> Die Einnahmen aus
+<sup>1</sup> Leistungen, welche für den Vollzug notwendig sind, können teilweise oder ganz mittels Leistungsauftrag an Dritte übertragen werden.\*
 
-- a) dem Fischereiregal inklusive Gebühren nach Gebührentarif,
-- b) den Schadenersatzansprüchen bei Gewässerverunreinigungen in Patentgewässern,
-- c) den Aufwendungen der zuständigen Fischereiorgane zu Gunsten Dritter,
-- d) den zweckgebundenen Mitteln aus den Konzessionen der Kraftwerke
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
 
-fliessen in den Jagd- und Fischereifonds.
-
-<sup>2</sup> Die Verwendung des Jagd- und Fischereifonds richtet sich nach dem Jagdgesetz.
+<sup>2</sup> …\*
 
 # 6. Zuständigkeit
 
@@ -263,12 +261,32 @@ GS 103, 17
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 12.03.2008 | 01.01.2009 | Erlass | Erstfassung | GS 103, 17 |
+| 09.11.2016 | 01.01.2018 | § 17 Abs. 2 | geändert | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 18 Abs. 2 | geändert | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | Titel 5. | geändert | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 20 | Sachüberschrift geändert | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 20 Abs. 1 | geändert | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 20 Abs. 1, a) | aufgehoben | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 20 Abs. 1, b) | aufgehoben | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 20 Abs. 1, c) | aufgehoben | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 20 Abs. 1, d) | aufgehoben | GS 2016, 38 |
+| 09.11.2016 | 01.01.2018 | § 20 Abs. 2 | aufgehoben | GS 2016, 38 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.03.2008 | 01.01.2009 | Erstfassung | GS 103, 17 |
+| § 17 Abs. 2 | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 38 |
+| § 18 Abs. 2 | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 38 |
+| Titel 5. | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 38 |
+| § 20 | 09.11.2016 | 01.01.2018 | Sachüberschrift geändert | GS 2016, 38 |
+| § 20 Abs. 1 | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 38 |
+| § 20 Abs. 1, a) | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
+| § 20 Abs. 1, b) | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
+| § 20 Abs. 1, c) | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
+| § 20 Abs. 1, d) | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
+| § 20 Abs. 2 | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
 
 [^1]: SR 923.0.
 [^2]: BGS 111.1.
