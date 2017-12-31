@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.715"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Direktionssekretariat"
 lang: "de"
-version: "2013-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.715/versions/1218/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.715/versions/1758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20073"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Direktionssekretariat
 
-Vom 9. Dezember 2011 (Stand 1. September 2013)
+Vom 9. Dezember 2011 (Stand 1. Januar 2018)
 
 Die Direktion des Innern des Kantons Zug,
 
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz; OG) vom 29. Oktober 1998[^1], §§ 3 Abs. 3 und 4, 4 Abs. 1 Bst. p und t der Delegationsverordnung vom 23. November 1999[^2], § 36 Abs. 1 Ziff. 1 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 4. September 1980[^3] sowie § 6 Abs. 1 des Gesetzes über den Gebührentarif im Grundbuchwesen (Grundbuchgebührentarif) vom 27. September 2007[^4], \*
+gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz; OG) vom 29. Oktober 1998[^1], §§ 3 Abs. 3 und 4, 4 Abs. 1 Ziff. 9 und 13 der Delegationsverordnung (DelV) vom 28. November 2017[^2], § 36 Abs. 1 Ziff. 1 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 4. September 1980[^3] sowie § 6 Abs. 1 des Gesetzes über den Gebührentarif im Grundbuchwesen (Grundbuchgebührentarif) vom 27. September 2007[^4], \*
 
 verfügt:
 
@@ -59,6 +59,7 @@ GS 31, 341
 | 19.08.2013 | 01.09.2013 | Ziff. 1 Abs. 1, f) | geändert | GS 2013/050 |
 | 19.08.2013 | 01.09.2013 | Ziff. 1 Abs. 1, g) | eingefügt | GS 2013/050 |
 | 19.08.2013 | 01.09.2013 | Ziff. 1 Abs. 1, h) | eingefügt | GS 2013/050 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -66,6 +67,7 @@ GS 31, 341
 |---|---|---|---|---|
 | Erlass | 09.12.2011 | 01.01.2012 | Erstfassung | GS 31, 341 |
 | Ingress | 19.08.2013 | 01.09.2013 | geändert | GS 2013/050 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 | Ziff. 1 Abs. 1 | 19.08.2013 | 01.09.2013 | geändert | GS 2013/050 |
 | Ziff. 1 Abs. 1, c) | 19.08.2013 | 01.09.2013 | aufgehoben | GS 2013/050 |
 | Ziff. 1 Abs. 1, d) | 19.08.2013 | 01.09.2013 | aufgehoben | GS 2013/050 |
