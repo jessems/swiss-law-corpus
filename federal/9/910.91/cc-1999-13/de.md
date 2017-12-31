@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über landwirtschaftliche Begriffe und die Anerkennung
 von Betriebsformen
 (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2017)
+vom 7. Dezember 1998 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftgesetzes vom 29. April 19981
@@ -116,9 +116,8 @@ Nutztiere (Art. 27)
 c.7 Zuschläge in allen Zonen, mit Ausnahme des Sömmerungsgebiets, für:
 1. Hanglagen mit 18–35 % Neigung
 0,016 SAK pro ha
-2. Hanglagen mit mehr als 35 % und bis 50 %
-0,027 SAK pro ha
-Neigung
+2. Hanglagen mit mehr als 35 % und bis 50 % Nei0,027 SAK pro ha
+gung
 3. Hanglagen mit mehr als 50 % Neigung
 0,054 SAK pro ha
 4. den biologischen Landbau
@@ -1226,132 +1225,129 @@ Landwirtschaftliche Begriffsverordnung
 Anhang70
 (Art. 27 Abs. 1)
 
-Faktoren für die Umrechnung des Tierbestandes
-in Grossvieheinheiten
+Faktoren für die Umrechnung des Tierbestandes in
+Grossvieheinheiten
 Faktor
 je Tier
 
 1.
 
-Tiere der Rindergattung (Gattung Bos) und
-Wasserbüffel (Bubalus bubalis)
+Tiere der Rindergattung (Gattung Bos) und Wasserbüffel (Bubalus arnee)
 
 1.1
-
-Kühe
-
 1.1.1
 1.1.2
 
+Kühe
 Milchkühe
 andere Kühe
 
+1,00
+1,00
+
 1.2
-
-andere Tiere der Rindergattung
-
 1.2.1
 1.2.2
 1.2.3
 1.2.4
 
+andere Tiere der Rindergattung
 über 730 Tage alt
 über 365730 Tage alt
 über 160365 Tage alt
 bis 160 Tage alt
+
+0,60
+0,40
+0,33
+0,13
 
 2.
 
 Tiere der Pferdegattung
 
 2.1
-2.2
-2.3
-2.4
-2.5
-2.6
+2.1.1
+2.1.2
+2.1.3
 
-Säugende und trächtige Stuten
-Fohlen bei Fuss (im Faktor der Mutter eingerechnet)
-Andere Pferde über 30 Monate alt
-Andere Fohlen bis 30 Monate alt
-Maultiere und Maulesel jeden Alters
-Ponys, Kleinpferde und Esel jeden Alters
+Widerristhöhe 148 cm und höher
+über 900 Tage alt
+über 180 Tage bis 900 Tage alt
+bis 180 Tage alt
+
+0,70
+0,50
+0,30
+
+2.2
+2.2.1
+2.2.2
+2.2.3
+
+Widerristhöhe bis 148 cm
+über 900 Tage alt
+über 180 Tage bis 900 Tage alt
+bis 180 Tage alt
+
+0,35
+0,25
+0,15
 
 3.
-
-Schafe
-
 3.1
 3.2
 3.3
 
+Schafe
 Schafe gemolken
 Andere Schafe über 1-jährig
-Jungschafe unter 1-jährig (in den Faktoren der
-weiblichen Tiere eingerechnet)
-Weidelämmer (Mast) unter 1/2-jährig, welche nicht
-den Muttertieren anzurechnen sind (ganzjährige
-Weidelämmermast)
+Jungschafe unter 1-jährig (in den Faktoren der weiblichen Tiere
+eingerechnet)
+Weidelämmer (Mast) unter 1/2-jährig, welche nicht den Muttertieren
+anzurechnen sind (ganzjährige Weidelämmermast)
 
 3.4
-
 4.
-
-Ziegen
-
 4.1
 4.2
-4.3
-
-Ziegen gemolken
-Andere Ziegen über 1-jährig
-Jungziegen unter 1-jährig (im Faktor des weiblichen Tieres eingerechnet)
 
 70
 
-1,00
-1,00
-0,60
-0,40
-0,33
-0,13
-1,00
-0,00
-0,70
-0,50
-0,40
-0,25
+Ziegen
+Ziegen gemolken
+Andere Ziegen über 1-jährig
+
 0,25
 0,17
 0,00
 0,03
-
 0,20
 0,17
-0,00
 
 Fassung gemäss Ziff. II der V vom 23. Okt. 2013 (AS 2013 3901). Bereinigt gemäss
-Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016 (AS 2015 1753).
+Ziff. I der V vom 20. Mai 2015 (AS 2015 1753) und Ziff. II der V vom 16. Sept. 2016, in
+Kraft seit 1. Jan. 2018 (AS 2016 3315).
 
 17
 
 910.91
+
+4.3
+4.4
 
 Förderung der Landwirtschaft im Allgemeinen
 
 Faktor
 je Tier
 
-4.4
-
-Zwergziegen über 1-jährig: Nutztierhaltung (grössere Bestände
-zu Erwerbszwecken)
+Jungziegen unter 1-jährig (im Faktor des weiblichen Tieres eingerechnet)
+0,00
+Zwergziegen über 1-jährig: Nutztierhaltung (grössere Bestände zu
+Erwerbszwecken)
+0,085
 
 5.
-
-Andere Raufutter verzehrende Nutztiere
-
 5.1
 5.2
 5.3
@@ -1361,8 +1357,9 @@ Andere Raufutter verzehrende Nutztiere
 5.7
 5.8
 
-Bisons über 3-jährig (erwachsene Zuchttiere)
-Bisons unter 3-jährig (Aufzucht und Mast)
+Andere Raufutter verzehrende Nutztiere
+Bisons über 900 Tage alt (erwachsene Zuchttiere)
+Bisons bis 900 Tage alt (Aufzucht und Mast)
 Damhirsche jeden Alters
 Rothirsche jeden Alters
 Lamas über 2-jährig
@@ -1371,60 +1368,28 @@ Alpakas über 2-jährig
 Alpakas unter 2-jährig
 
 6.
-
-Kaninchen
-
 6.1
 
-Produzierende Zibben (= Zibben mit mind. 4 Würfen pro Jahr)
+Kaninchen
+Produzierende Zibben (= Zibben mit mind. 4 Würfen pro Jahr) ab 1.
+Wurf, inkl. Jungtiere bis zum Beginn der Mast bzw. Aufzucht (Alter:
+ca. 35 Tage)
 0,034
-ab 1. Wurf, inkl. Jungtiere bis zum Beginn der Mast bzw. Aufzucht
-(Alter: ca. 35 Tage)
-Jungtiere (Mast bzw. Aufzucht), Alter: ca. 35 bis 100
+Jungtiere (Mast bzw. Aufzucht), Alter: ca. 35 bis 100 Tage (5 Umtriebe pro Platz und Jahr)
 0,011
-Tage (5 Umtriebe pro Platz und Jahr)
 
 6.2
 7.
-
-Schweine
-
 7.1
-
-Säugende Zuchtsauen (4 bis 8 Wochen Säugedauer;
-5,7 bis 10,4 Umtriebe pro Platz)
-Saugferkel (im Faktor der Mutter eingerechnet)
-Nicht säugende Zuchtsauen über 6 Monate alt
-(ca. 3 Umtriebe pro Platz)
-Zuchteber
-Abgesetzte Ferkel (ausgestallt mit ca. 25 kg, 8 bis 12 Umtriebe
-pro Platz oder ausgestallt mit ca. 35 kg, 6 bis 8 Umtriebe
-pro Platz)
-Remonten und Mastschweine (ca. 3 Umtriebe pro Platz)
-
 7.2
 7.3
 7.4
 7.5
 7.6
 8.
-
-Nutzgeflügel
-
 8.1
 8.2
 8.3
-
-Zuchthennen, Zuchthähne und Legehennen
-Junghennen, Junghähne und Küken (ohne Mastpoulets)
-Mastpoulets jeden Alters (Mastdauer ca. 40 Tage; 6,5 bis
-7,5 Umtriebe pro Platz)
-Truten jeden Alters (ca. 3 Umtriebe pro Platz)
-Trutenvormast (ca. 6 Umtriebe pro Jahr)
-Trutenausmast
-Strausse bis 13 Monate
-Strausse älter als 13 Monate
-
 8.4
 8.5
 8.6
@@ -1433,7 +1398,25 @@ Strausse älter als 13 Monate
 
 18
 
-0,085
+Schweine
+Säugende Zuchtsauen (4 bis 8 Wochen Säugedauer; 5,7 bis 10,4
+Umtriebe pro Platz)
+Saugferkel (im Faktor der Mutter eingerechnet)
+Nicht säugende Zuchtsauen über 6 Monate alt (ca. 3 Umtriebe pro
+Platz)
+Zuchteber
+Abgesetzte Ferkel (ausgestallt mit ca. 25 kg, 8 bis 12 Umtriebe pro
+Platz oder ausgestallt mit ca. 35 kg, 6 bis 8 Umtriebe pro Platz)
+Remonten und Mastschweine (ca. 3 Umtriebe pro Platz)
+Nutzgeflügel
+Zuchthennen, Zuchthähne und Legehennen
+Junghennen, Junghähne und Küken (ohne Mastpoulets)
+Mastpoulets jeden Alters (Mastdauer ca. 40 Tage; 6,5 bis 7,5 Umtriebe pro Platz)
+Truten jeden Alters (ca. 3 Umtriebe pro Platz)
+Trutenvormast (ca. 6 Umtriebe pro Jahr)
+Trutenausmast
+Strausse bis 13 Monate
+Strausse älter als 13 Monate
 
 1,00
 0,40

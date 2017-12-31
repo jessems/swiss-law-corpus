@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm)"
 short: "OTerm"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle forme di azienda
 910.91
 
 (Ordinanza sulla terminologia agricola, OTerm)
-del 7 dicembre 1998 (Stato 1° gennaio 2017)
+del 7 dicembre 1998 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -1250,7 +1250,7 @@ animale
 
 1.
 
-Animali della specie bovina (specie bos) e bufali (bubalus bubalis)
+Animali della specie bovina (specie bos) e bufali (bubalus arnee)
 
 1.1
 
@@ -1281,20 +1281,29 @@ fino a 160 giorni di età
 Animali della specie equina
 
 2.1
+
+Altezza al garrese 148 cm e oltre
+
+2.1.1
+2.1.2
+2.1.3
+
+oltre 900 giorni di età
+oltre 180 fino a 900 giorni di età
+fino a 180 giorni di età
+
 2.2
 
-Giumente in lattazione e pregne
-Puledri accompagnati dalla giumenta (compresi nel coefficiente
-della madre)
-Altri cavalli oltre 30 mesi di età
-Altri puledri fino a 30 mesi di età
-Muli e bardotti di ogni età
-Pony, cavalli piccoli e asini di ogni età
+Altezza al garrese fino a 148 cm
 
-2.3
-2.4
-2.5
-2.6
+2.2.1
+2.2.2
+2.2.3
+
+oltre 900 giorni di età
+oltre 180 fino a 900 giorni di età
+fino a 180 giorni di età
+
 3.
 
 Ovini
@@ -1324,12 +1333,13 @@ dell’anno)
 0,40
 0,33
 0,13
-1,00
-0,00
+
 0,70
 0,50
-0,40
+0,30
+0,35
 0,25
+0,15
 0,25
 0,17
 0,00
@@ -1337,8 +1347,8 @@ dell’anno)
 0,03
 
 Nuovo testo giusta il n. II dell’O del 23 ott. 2013 (RU 2013 3901). Aggiornato dalla
-correzione dell’8 apr. 2014 (RU 2014 863) e dal n. I dell’O del 20 mag. 2015, in vigore
-dal 1° gen. 2016 (RU 2015 1753).
+correzione dell’8 apr. 2014 (RU 2014 863), dal n. I dell’O del 20 mag. 2015 (RU 2015
+1753) e dal n. II dell’O del 16 set. 2016, in vigore dal 1° gen. 2018 (RU 2016 3315).
 
 17
 
@@ -1378,8 +1388,8 @@ Altri animali da reddito che consumano foraggio grezzo
 5.7
 5.8
 
-Bisonti di oltre 3 anni (riproduttori adulti)
-Bisonti fino a 3 anni (allevamento e ingrasso)
+Bisonti di oltre 900 giorni di età (riproduttori adulti)
+Bisonti fino a 900 giorni di età (allevamento e ingrasso)
 Daini di ogni età
 Cervi di ogni età
 Lama di oltre 2 anni
@@ -1391,7 +1401,6 @@ Alpaca fino a 2 anni
 0,17
 0,00
 0,085
-
 1,00
 0,40
 0,10
@@ -1408,12 +1417,13 @@ Conigli
 6.1
 
 Coniglie riproduttrici (= coniglie con almeno 4 figliate all’anno)
-0,034
 dalla 1a figliata, compresi gli animali giovani fino all’inizio
 dell’ingrasso o fino al momento del loro uso per la riproduzione (età:
 circa 35 giorni)
-Animali giovani (ingrasso o allevamento), età: circa 35 a 100 giorni 0,011
+0,034
+Animali giovani (ingrasso o allevamento), età: circa 35 a 100 giorni
 (5 cicli per posta e anno)
+0,011
 
 6.2
 7.
@@ -1424,16 +1434,19 @@ Suini
 
 7.6
 
-Scrofe riproduttrici in lattazione (durata di lattazione 4–8 settimane, 0,55
+Scrofe riproduttrici in lattazione (durata di lattazione 4–8 settimane,
+0,55
 5,7–10,4 cicli per posta)
 Lattonzoli (compresi nel coefficiente della madre)
 0,00
-Scrofe riproduttrici non in lattazione di più di 6 mesi (ca. 3 cicli per 0,26
+Scrofe riproduttrici non in lattazione di più di 6 mesi (ca. 3 cicli per
 posta)
+0,26
 Verri riproduttori
 0,25
-Suinetti svezzati (trasferiti per l’ingrasso con ca. 25 kg, 8–12 cicli o 0,06
+Suinetti svezzati (trasferiti per l’ingrasso con ca. 25 kg, 8–12 cicli o
 trasferiti per l’ingrasso con ca. 35 kg, 6–8 cicli per posta)
+0,06
 Rimonte e suini da ingrasso (ca. 3 cicli per posta)
 0,17
 
@@ -1449,8 +1462,9 @@ Galline da allevamento, galli da allevamento e ovaiole
 0,010
 Pollastrelle, galletti o pulcini (senza i polli da ingrasso)
 0,004
-Polli da ingrasso di ogni età (durata d’ingrasso ca. 40 giorni; 6,5–7,5 0,004
+Polli da ingrasso di ogni età (durata d’ingrasso ca. 40 giorni; 6,5–7,5
 cicli per posta)
+0,004
 Tacchini di ogni età (ca. 3 cicli per posta)
 0,015
 Ingrasso preparatorio di tacchini (ca. 6 cicli l’anno)
