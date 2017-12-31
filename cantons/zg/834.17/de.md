@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "834.17"
 title: "Reglement über das kantonale Kontrollorgan im Bereich der Bekämpfung der Schwarzarbeit («Pflichtenheft»)"
 lang: "de"
-version: "2009-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/834.17/versions/826/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/834.17/versions/1773/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21220"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement<br>über das kantonale Kontrollorgan im Bereich der Bekämpfung der Schwarzarbeit («Pflichtenheft»)
 
-Vom 1. Juli 2009 (Stand 1. Juli 2009)
+Vom 1. Juli 2009 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kanton Zug,
 
-gestützt auf Art. 4 des Bundesgesetzes vom 17. Juni 2005 über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSA)[^1] und § 6 Bst. zk der Delegationsverordnung vom 23. November 1999[^2],
+gestützt auf Art. 4 des Bundesgesetzes vom 17. Juni 2005 über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSA)[^1] und § 6 Abs. 1 Ziff. 19 der Delegationsverordnung (DelV) vom 28. November 2017[^2], \*
 
 verfügt:
 
@@ -72,12 +72,14 @@ GS 30, 205
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 01.07.2009 | 01.07.2009 | Erlass | Erstfassung | GS 30, 205 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.2009 | 01.07.2009 | Erstfassung | GS 30, 205 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 
 [^1]: SR 822.41
 [^2]: BGS 153.3
