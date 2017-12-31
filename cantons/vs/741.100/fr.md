@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.100"
 title: "Reglement betreffend die Strassensignalisation und -reklamen"
 lang: "fr"
-version: "1999-02-08"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/2033/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/2282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19124"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant la signalisation routière et la publicité sur les routes
 
-du 08.11.1989 (état 08.02.1999)
+du 08.11.1989 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -87,13 +87,15 @@ arrête:
 
 ###### Art. 8 Autorités compétentes
 
-<sup>1</sup> A l'extérieur des localités, la pose de tout panneau-réclame ou annonce sur les voies publiques et à leurs abords jusqu'à une distance de 30 mètres du bord de la chaussée est soumise à une autorisation écrite délivrée par l'autorité cantonale compétente en matière de constructions sur préavis de la commission de signalisation et de la commune s'il s'agit de voies publiques communales.
+<sup>1</sup> La pose ou la modification de réclames routières sur les voies publiques et à leurs abords jusqu'à un distance de 30 mètres du bord de la chaussée est soumise à une autorisation de construire délivrée par le conseil municipal, laquelle fait également office d'autorisation au sens de l'ordonnance fédérale sur la signalisation routière. \*
 
-<sup>2</sup> En dehors de la zone des 30 mètres, les dispositions des règlements communaux et du droit cantonal des constructions sont applicables.
+<sup>2</sup> La commission cantonale en charge de la signalisation routière rend une décision spéciale concernant la sécurité routière. En outre, si le projet de réclame routière est situé à l'extérieur de la zone à bâtir, une décision spéciale est rendue par la commission cantonale des constructions. Ces décisions, qui lient le conseil municipal, sont intégrées dans l'autorisation. \*
 
-<sup>3</sup> A l'intérieur des localités, l'autorisation est donnée par l'autorité cantonale compétente en matière de constructions sur préavis de la commune et de la commission de signalisation.
+<sup>3</sup> Le Conseil d'Etat exerce la haute surveillance en matière de réclames routières par l'intermédiaire du département compétent lequel peut ordonner, et au besoin prendre, les mesures nécessaires à la cessation du danger après avoir fixé un délai aux autorités défaillantes. \*
 
-<sup>4</sup> La Police cantonale est compétente pour délivrer des autorisations temporaires (affiches, banderoles, etc.). Demeurent réservées les dispositions de la loi sur les affiches-réclames.
+<sup>4</sup> En dehors de la zone des 30 mètres, la législation sur l’aménagement du territoire et sur les constructions s’applique. \*
+
+<sup>5</sup> La Police cantonale est compétente pour délivrer des autorisations temporaires d'une durée maximale de 60 jours (affiches, banderoles, etc.). \*
 
 # 3 Dispositions communes
 
@@ -148,10 +150,20 @@ RCV RO/AGS 1989 f 285, 175 | d 289, 178
 |---|---|---|---|---|
 | 08.11.1989 | 01.01.1990 | Acte législatif | première version | RO/AGS 1989 f 285, 175 \| d 289, 178 |
 | 20.01.1999 | 08.02.1999 | Art. 10 | révisé totalement | BO/Abl. 6/1999 |
+| 15.12.2016 | 01.01.2018 | Art. 8 al. 1 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 al. 2 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 al. 3 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 al. 4 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 al. 5 | introduit | BO/Abl. 1/2017, 31/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 08.11.1989 | 01.01.1990 | première version | RO/AGS 1989 f 285, 175 \| d 289, 178 |
+| Art. 8 al. 1 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 al. 2 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 al. 3 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 al. 4 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 al. 5 | 15.12.2016 | 01.01.2018 | introduit | BO/Abl. 1/2017, 31/2017 |
 | Art. 10 | 20.01.1999 | 08.02.1999 | révisé totalement | BO/Abl. 6/1999 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.100"
 title: "Reglement betreffend die Strassensignalisation und -reklamen"
 lang: "de"
-version: "1999-02-08"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/2033/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/2282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19124"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend die Strassensignalisation und -reklamen
 
-vom 08.11.1989 (Stand 08.02.1999)
+vom 08.11.1989 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -87,13 +87,15 @@ beschliesst:
 
 ###### Art. 8 Zuständige Behörden
 
-<sup>1</sup> Ausserorts ist für sämtliches Aufstellen von Reklametafeln oder Ankündigungen auf öffentlichen Verkehrsadern und innerhalb 30 Metern von deren Rand eine schriftliche Bewilligung erforderlich. Diese wird durch die zuständige kantonale Behörde für das Bauwesen nach Anhörung der Kommission für Strassensignalisation oder durch die Gemeinde, wenn es sich um öffentliche Gemeindeverkehrsadern handelt, erteilt.
+<sup>1</sup> Das Aufstellen oder das Ändern von Strassenreklamen auf öffentlichen Verkehrsadern und innerhalb 30 Metern von deren Rand unterliegt der Baubewilligungspflicht. Die Baubewilligung wird vom Gemeinderat erteilt, die auch als Bewilligung gemäss der eidgenössischen Signalisationsverordnung gilt. \*
 
-<sup>2</sup> Ausserhalb der Zone von 30 Metern sind die Bestimmungen der Gemeindereglemente und das kantonale Baurecht anwendbar.
+<sup>2</sup> Die Kantonale Kommission für Strassensignalisation erteilt eine Spezialbewilligung aus Sicht der Strassensicherheit. Zusätzlich erteilt die Kantonale Baukommission eine Spezialbewilligung für Strassenreklamen ausserhalb der Bauzone. Diese Spezialbewilligungen, die für den Gemeinderat verbindlich sind, werden in die Bewilligung integriert. \*
 
-<sup>3</sup> Innerorts erteilt die zuständige kantonale Behörde für das Bauwesen die Bewilligung auf Vormeinung der Gemeinde und der Kommission für Strassensignalisation.
+<sup>3</sup> Der Staatsrat übt die Oberaufsicht über die Strassenreklamen durch das zuständige Departement aus, das Massnahmen zur Beseitigung der Gefährdung anordnen und bei Bedarf selber ergreifen kann, wenn die säumige Behörde trotz angemessener Frist ihrer Pflicht nicht nachkommt. \*
 
-<sup>4</sup> Die Kantonspolizei ist zuständig zur Erteilung von zeitlich begrenzten Bewilligungen (Plakate, Spruchbänder usw.). Vorbehalten bleiben die Bestimmungen des Gesetzes über die Plakatreklamen.
+<sup>4</sup> Ausserhalb der Zone von 30 Metern sind die Bestimmungen des Raumplanungsrechts und der Baugesetzgebung anwendbar. \*
+
+<sup>5</sup> Die Kantonspolizei ist für die Erteilung von zeitlich begrenzten Bewilligungen von maximal 60 Tagen zuständig (Plakate, Spruchbänder usw.). \*
 
 # 3 Allgemeine Bestimmungen
 
@@ -148,10 +150,20 @@ CSW RO/AGS 1989 f 285, 175 | d 289, 178
 |---|---|---|---|---|
 | 08.11.1989 | 01.01.1990 | Erlass | Erstfassung | RO/AGS 1989 f 285, 175 \| d 289, 178 |
 | 20.01.1999 | 08.02.1999 | Art. 10 | totalrevidiert | BO/Abl. 6/1999 |
+| 15.12.2016 | 01.01.2018 | Art. 8 Abs. 1 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 Abs. 2 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 Abs. 3 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 Abs. 4 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 8 Abs. 5 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 08.11.1989 | 01.01.1990 | Erstfassung | RO/AGS 1989 f 285, 175 \| d 289, 178 |
+| Art. 8 Abs. 1 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 Abs. 2 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 Abs. 3 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 Abs. 4 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 8 Abs. 5 | 15.12.2016 | 01.01.2018 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 | Art. 10 | 20.01.1999 | 08.02.1999 | totalrevidiert | BO/Abl. 6/1999 |
