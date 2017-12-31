@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/87336/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/184608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,17 +12,17 @@ format: "pdf"
 172.1
 
 Reglement des Regierungsrates (Geschäftsreglement)
-vom 19. Dezember 1989 (Stand 1. Juni 2016)
+vom 19. Dezember 1989 (Stand 1. Januar 2018)
 
 1. Regierungsrat
 1.1. Allgemeines
 § 1
 Präsidium
-1 Die Präsidentin oder der Präsident führt den Vorsitz an den Regierungsratssitzun gen, regelt den schriftlichen Verkehr des Kollegiums und beaufsichtigt die Staatskanzlei. *
+1 Die Präsidentin oder der Präsident führt den Vorsitz an den Regierungsratssitzungen, regelt den schriftlichen Verkehr des Kollegiums und beaufsichtigt die Staatskanzlei. *
 2 Ist die Präsidentin oder der Präsident verhindert, tritt das Vizepräsidium und nachfolgend das amtsälteste Mitglied des Regierungsrates an seine Stelle. *
 § 2
 Verteilung der Departemente
-1 Der Regierungsrat entscheidet über die Verteilung und Gliederung der Departemente sowie über die Stellvertretung unter seinen Mitgliedern. Keinem Mitglied soll
+1 Der Regierungsrat entscheidet über die Verteilung und Gliederung der Departe mente sowie über die Stellvertretung unter seinen Mitgliedern. Keinem Mitglied soll
 dabei das bisher geleitete Departement gegen seinen Willen entzogen werden. *
 2 Die Verteilung der Departemente und die Regelung der Stellvertretungen sind im
 Anhang 1 festgehalten.
@@ -53,7 +53,7 @@ Anträge
 1 Die Departemente und die Staatskanzlei unterbreiten dem Rat ihre Anträge formuliert als Regierungsratsbeschlüsse.
 2 Die Anträge mit den Akten sind für die Zirkulation im Rat bei der Staatskanzlei
 einzureichen.
-3 Die Staatskanzlei kann Weisungen erlassen und elektronische Vorlagen als verbindlich erklären. *
+3 Die Staatskanzlei kann Weisungen erlassen und elektronische Vorlagen als ver bindlich erklären. *
 § 6*
 Zirkulationsbeschlüsse
 1 In Angelegenheiten von Dringlichkeit erfolgt die Beschlussfassung auf dem Weg
@@ -66,15 +66,19 @@ Korrespondenzen
 die Staatskanzlei entgegen. Diese setzt sie in Zirkulation oder überweist sie an das
 zuständige Departement.
 § 8
+
 Unterzeichnung der Beschlüsse
-1 Rechtsetzende Erlasse des Regierungsrates, Botschaften an das Volk und an den
+
+Rechtsetzende Erlasse des Regierungsrates, Botschaften an das Volk und an den
 Grossen Rat sowie Missive werden von der Präsidentin oder vom Präsidenten und
 vom Staatsschreiber unterschrieben. Die übrigen Regierungsratsbeschlüsse unterzeichnet der Staatsschreiber allein. *
 2 Betroffene erhalten Kopien des Originalprotokolls.
+1
+
 § 9*
 Rechtsprechung
 1 Im Beschwerdeverfahren vor dem Regierungsrat instruiert die Staatskanzlei. Hat
-sie in einer Sache bereits gehandelt, erfolgt die Instruktion durch das jeweilige Präsi dialdepartement oder ausnahmsweise durch ein anderes Departement.
+sie in einer Sache bereits gehandelt, erfolgt die Instruktion durch das jeweilige Präsidialdepartement oder ausnahmsweise durch ein anderes Departement.
 2 Bis zum Entscheid des Regierungsrates übt die Staatskanzlei oder das instruierende
 Departement die gemäss Gesetz über die Verwaltungsrechtspflege 1) dem Regierungsrat zustehenden Befugnisse aus.
 3 Erledigt sich eine Streitsache durch Vergleich, Rückzug, Anerkennung oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
@@ -118,18 +122,21 @@ Interesse und zur Vorbereitung zukünftiger Entscheide. *
 Erledigung der Anträge
 1 Die Anträge werden unverändert oder mit Änderungen zum Beschluss erhoben, in
 weitere Zirkulation gesetzt oder zurückgewiesen. *
-2 Weist der Rat einen Antrag zurück, kann er Anweisungen erteilen, in welchem Sinn
-dieser zu überarbeiten ist.
+2 Weist der Rat einen Antrag zurück, kann er Anweisungen erteilen, in welchem
+Sinn dieser zu überarbeiten ist.
 
 3
 
 172.1
+§ 16
 
 Geschäftsreglement des Regierungsrates
 
-§ 16
 Behandlung der Korrespondenzen
-1 Die Korrespondenzen werden einem Departement oder der Staatskanzlei zur Erledigung oder Ablage überwiesen.
+
+Die Korrespondenzen werden einem Departement oder der Staatskanzlei zur Erledigung oder Ablage überwiesen.
+1
+
 § 17 *
 Beantwortung parlamentarischer Vorstösse
 1 Für die mündliche Beantwortung parlamentarischer Vorstösse unterbreiten das zuständige Departement oder die Staatskanzlei einen schriftlichen Entwurf. Der Regierungsrat legt die Grundzüge der Beantwortung verbindlich fest.
@@ -159,15 +166,18 @@ Aufgaben
 
 Geschäftsreglement des Regierungsrates
 
+§ 21
+
 172.1
 
-§ 21
 Staatsschreiber
-1 Der Staatsschreiber führt das Protokoll der Regierungsratssitzungen. Er bearbeitet
+
+Der Staatsschreiber führt das Protokoll der Regierungsratssitzungen. Er bearbeitet
 für den Regierungsrat Rechtsfragen.
 2 Der Staatsschreiber beglaubigt Unterschriften thurgauischer Urkundsbeamter sowie
 weiterer kantonaler Beglaubigungsinstanzen. Im Verhinderungsfall wird er von einem Generalsekretär oder einer von der Staatskanzlei bestimmten Stelle vertreten. *
 3 Er leitet die Konferenz der Generalsekretäre. *
+1
 
 3. Departemente
 § 22
@@ -227,6 +237,15 @@ Erlass
 § 21 Abs. 2
 § 21 Abs. 3
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+
+6
 
 Beschluss
 19.12.1989
@@ -247,8 +266,8 @@ Beschluss
 21.12.1993
 21.12.1993
 29.05.2012
-21.12.1993
-21.12.1993
+29.05.2012
+29.05.2012
 29.05.2012
 29.05.2012
 28.11.2000
@@ -256,6 +275,13 @@ Beschluss
 29.05.2012
 29.05.2012
 29.04.2014
+31.03.2015
+23.03.2016
+10.12.2013
+29.04.2014
+08.12.2015
+23.03.2016
+12.12.2017
 
 Inkrafttreten
 01.01.1990
@@ -277,7 +303,7 @@ Inkrafttreten
 01.01.1994
 01.06.2012
 01.01.1994
-01.01.1994
+01.06.2012
 01.06.2012
 01.06.2012
 01.01.2001
@@ -285,29 +311,13 @@ Inkrafttreten
 01.06.2012
 01.06.2012
 01.06.2014
-
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-
-31.03.2015
-23.03.2016
-10.12.2013
-29.04.2014
-
 01.06.2015
 01.06.2016
 01.01.2014
 01.06.2014
-
-Anhang 2
-
-08.12.2015
-
 01.01.2016
-
-6
+01.06.2016
+01.01.2018
 
 Änderung
 Erstfassung
@@ -336,13 +346,13 @@ geändert
 geändert
 geändert
 geändert
-Name und Inhalt
-geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
@@ -365,7 +375,7 @@ ABl. 51/1993
 ABl. 51/1993
 ABl. 22/2012
 ABl. 51/1993
-ABl. 51/1994
+ABl. 51/1993
 ABl. 22/2012
 ABl. 22/2012
 ABl. 48/2000
@@ -378,6 +388,8 @@ ABl. 13/2016
 ABl. 50/2013
 ABl. 19/2014
 ABl. 50/2015
+ABl. 13/2016
+ABl. 50/2017
 
 172.1
 
@@ -442,7 +454,7 @@ Inneres: Staatsarchiv; Amt für Informatik; Amt für Geoinformation.
 Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt inklusive Betrieb Bildungs- und Beratungszentrum Arenenberg; Veterinäramt.
 Das Departement verkehrt auch mit den Landeskirchen, übt die allgemeine Aufsicht
 über die Gemeinden aus, ist zuständig für die Rechtsetzung in Wahl- und Abstimmungsangelegenheiten, die Wirtschaftsförderung, den Öffentlichen Verkehr und den
-Tourismus, das Flurwesen sowie Energiefragen.
+Tourismus, das Flurwesen sowie Energiefragen. Es verkehrt mit der EKT AG.
 
 Departement für Erziehung und Kultur (DEK)
 Generalsekretariat;
@@ -450,14 +462,14 @@ Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen; Amt für Beru
 Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
 Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie
 für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädagogischen Hochschule Thurgau.
-1) Fassung gemäss RRB vom 8. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016.
+1) Fassung gemäss RRB vom 12. Dezember 2017, in Kraft gesetzt auf den 1. Januar 2018.
 
 1
 
 172.1
 Departement für Justiz und Sicherheit (DJS)
 Generalsekretariat;
-Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Amt für
+Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsverwaltung; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Amt für
 Justizvollzug; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung;
 Sicherheit: Kantonspolizei; Amt für Bevölkerungsschutz und Armee; Feuerschutzamt.
 Das Departement ist auch zuständig für die Justizverwaltung, das Bürgerrechts- und
@@ -475,9 +487,9 @@ Departement für Finanzen und Soziales (DFS)
 Generalsekretariat;
 Finanzen: Personalamt; Finanzkontrolle; Finanzverwaltung; Steuerverwaltung;
 Soziales: Sozialamt des Kantons Thurgau; Sozialversicherungszentrum Thurgau;
-Amt für Gesundheit; Kantonsapotheker; Kantonales Laboratorium.
-Der Kantonsärztliche Dienst, der Kantonszahnarzt und die Sanitätsnotrufzentrale
-144 sind Teil des Amtes für Gesundheit.
+Amt für Gesundheit; Kantonales Laboratorium.
+Der Kantonsärztliche Dienst, der Kantonszahnarzt, die Kantonsapothekerin und die
+Sanitätsnotrufzentrale 144 sind Teil des Amtes für Gesundheit.
 Das Departement verkehrt mit der Thurgauer Kantonalbank, der Spital Thurgau AG
 und der Pensionskasse Thurgau. Es ist für das Salzregal sowie für die Medienpolitik
 zuständig.
