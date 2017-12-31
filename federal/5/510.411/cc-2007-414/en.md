@@ -4,8 +4,8 @@ sr: "510.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Verordnung vom 4. Juli 2007 über den Schutz von Informationen des Bundes (Informationsschutzverordnung, ISchV)"
 lang: "en"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance on the
 Protection of Federal Information
 (Information Protection Ordinance, IPO)
-of 4 July 2007 (Status as of 1 July 2016)
+of 4 July 2007 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 on the basis of Articles 8 paragraph 1 and 43 paragraph 2 of the Government and
@@ -322,9 +322,9 @@ the regulations on information protection.
 
 4
 
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
+Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
 (AS 2010 3207).
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
+Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
 (AS 2010 3207).
 SR 120.4
 
@@ -461,13 +461,13 @@ b.
 
 It ensures a uniform information protection practice within the Confederation.
 
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
+Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
 (AS 2010 3207).
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
+Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
 (AS 2010 3207).
 Inserted by No I of the Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015
 (AS 2014 3543).
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
+Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
 (AS 2010 3207).
 
 Information Protection Ordinance
@@ -549,7 +549,7 @@ a.
 Ordinance of 10 December 199015 on the Classification and Handling of Information from the Civilian Administrative Sector;
 Amended by No I of the Ordinance of 1 May 2013, in force since 1 June 2013
 (AS 2013 1341).
-Inserted by let. I of the Ordinance of 30 June 2010, in force since 1 August. 2010
+Inserted by No I of the Ordinance of 30 June 2010, in force since 1 Aug.. 2010
 (AS 2010 3207).
 Amended by Annex No 2 of the Ordinance of 3 June 2016, in force since 1 July 2016
 (AS 2016 1785).
@@ -581,79 +581,57 @@ Art. 24
 
 Commencement
 
-1 This Ordinance comes into force on 1 August 2007 is valid until 31 December
+1 This Ordinance comes into force on 1 August 2007 and is valid until 31 December
 
 2011 at the latest.
-2 The validity of this Ordinance will be extended until 31 December 2014.18
-3 The validity of this Ordinance will be extended until 31 December 2017.19
+2 The period of validity of this Ordinance is extended until 31 December 2014.18
+3 The period of validity of this Ordinance is extended until 31 December 2017.19
+4 The period of validity of this Ordinance is extended until 31 December 2020.20
 
 16
 17
 18
 19
+20
 
 8
 
 [AS 1990 887, 1999 2424 Art. 27 No 3]
 These amendments may be consulted under AS 2007 3401.
-Inserted by No I of the Ordinance of 30 June 2010, in force since 1 August 2010
+Inserted by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
 (AS 2010 3207).
 Inserted by No I of the Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015
 (AS 2014 3543).
+Inserted by No I of the Ordinance of 1 Dec. 2017, in force since 1 Jan. 2018
+(AS 2017 7391).
 
-510.411
-
-Information Protection Ordinance
-
-Annex
-(Art. 18 para. 1)20
-
-Handling regulations
 SECRET
 
 CONFIDENTIAL
 
 INTERNAL
 
-Creation
-Electronically: only with resources Electronically: only with resources Arbitrary
-Resources
-authorised by the Coordination
-(the regulations agreed on implemen authorised by the Coordination
-Agency (exception: armed forces) Agency (exception: armed forces)
-ting the Ordinance of
-29 August 199021 on Classification
-Procedure for Assignments with
-Classified Military Content apply.
-Classification
-
-Mark every page with:
-«SECRET»
-
-Mark every page with:
-«CONFIDENTIAL»
-
-Mark every page with:
-«INTERNAL»
-
-Numbering
-
-Compulsory
-
-Optional
-
-None
+Coordination Agency’s forms
 
 Registration
 
-Coordination Agency’s forms
+9
+
+21
+22
 
 List of recipients
 
 Optional
 
-Storage or preservation
-Electronic
+Mark every page with:
+«CONFIDENTIAL»
+
+See also detailed processing regulations for the Coordination Agency (Art. 18, para 2).
+SR 510.413
+
+Keys are stored separately from the encrypted information and kept under
+lock and key
 
 Only on resources authorised by
 Encrypted on workplace systems
@@ -662,94 +640,66 @@ or encrypted on removable data
 encrypted on workplace systems or carriers
 encrypted on removable data
 carriers
-Keys are stored separately from the encrypted information and kept under
-lock and key
 
-20
-21
+Compulsory
 
-9
+Numbering
 
-See also detailed processing regulations for the Coordination Agency (Art. 18, para 2).
-SR 510.413
+Storage or preservation
+Electronic
+
+Mark every page with:
+«SECRET»
+
+Classification
 
 Accessible to authorised
 persons only
 
-Person Responsible
+Optional
 
-Author
+None
+
+Mark every page with:
+«INTERNAL»
+
+Creation
+Electronically: only with resources Electronically: only with resources Arbitrary
+Resources
+authorised by the Coordination
+(the regulations agreed on implemen authorised by the Coordination
+Agency (exception: armed forces) Agency (exception: armed forces)
+ting the Ordinance of
+29 August 199022 on Classification
+Procedure for Assignments with
+Classified Military Content apply.
+
+Handling regulations
+
+Information Protection Ordinance
 
 Author or
 confidant
 
+Author
+
+Person Responsible
+
+Annex
+(Art. 18 para. 1)21
+
 510.411
 
-Organisation and Administration
-
-SECRET
-
-CONFIDENTIAL
-
-INTERNAL
-
-Safe
-
-Secured container
-
-Accessible to authorised
-persons only
-
-Transfer or transmission and reception
-Telephone, mobile
-Encrypted or protected transfer
-pathway or security concept
-
-Encoded or encrypted
-
-Encoded or within federal
-network
-
-Fax
-
-Encryption or protected transfer
-pathway or security concept
-
-Encryption or protected transfer
-pathway or security concept
-
-Permitted
-
-E-mail (or annex thereof)
-
-Encrypted and reproducible
-
-Encrypted
-
-Permitted, protection
-necessary, e g. federal network
-
-Data transmission
-
 Encryption or protected transfer
 pathway
-
-Encryption or protected transfer
-pathway
-
-Permitted, protection
-necessary, e.g. federal network
-
-Oral statements
 
 Only to authorised persons, in areas where eavesdropping is impossible
 
-Physical
+Data transmission
 
-Transmission or dispatch and reception
-Personal hand-over
-Only permitted against receipt
-Postal system, courier
+Oral statements
+
+10
 
 Use
 Processing with IT applications
@@ -757,22 +707,39 @@ Processing with IT applications
 made pertaining to secrecy
 protection procedures)
 
-10
-
-Permitted, in the case of numbered Permitted
-editions against receipt only
-
-Restricted and only permitted by
-special federal courier
-
-Permitted in restricted cases, in the Permitted in restricted cases
-case of numbered editions by
-registered letter
+Postal system, courier
 
 Only with resources authorised by
 the Coordination Agency and with
 the use of security software that
 satisfies federal standards
+
+Restricted and only permitted by
+special federal courier
+
+Transmission or dispatch and reception
+Personal hand-over
+Only permitted against receipt
+
+Encrypted and reproducible
+
+E-mail (or annex thereof)
+
+Permitted, protection
+necessary, e.g. federal network
+
+Permitted, protection
+necessary, e g. federal network
+
+Permitted
+
+Encoded or within federal
+network
+
+Accessible to authorised
+persons only
+
+INTERNAL
 
 Only with resources authorised by Permitted
 the Coordination Agency
@@ -780,54 +747,88 @@ the Coordination Agency
 the use of security software that
 satisfies federal standards
 
-Person Responsible
+Permitted in restricted cases, in the Permitted in restricted cases
+case of numbered editions by
+registered letter
 
-Author or
-confidant
+Permitted, in the case of numbered Permitted
+editions against receipt only
 
-Author or
-confidant
+Encryption or protected transfer
+pathway
 
-Author or
-confidant
+Encrypted
 
-510.411
+Encryption or protected transfer
+pathway or security concept
 
-Information Protection Ordinance
+Encryption or protected transfer
+pathway or security concept
 
-SECRET
+Fax
+
+Secured container
 
 CONFIDENTIAL
 
-Printing
+Encoded or encrypted
 
+Safe
+
+SECRET
+
+Transfer or transmission and reception
+Telephone, mobile
+Encrypted or protected transfer
+pathway or security concept
+
+Physical
+
+Organisation and Administration
+
+Author or
+confidant
+
+Author or
+confidant
+
+Author or
+confidant
+
+Person Responsible
+
+510.411
+
+Destruction by author only and
 Permitted in restricted cases
 
-Permitted in restricted cases
+Destruction or deletion (as long as
+there is no deposit obligation under
+the archiving legislation)
+
+None
+
+Permitted in restricted cases, in the Permitted in restricted cases
+case of numbered editions by
+author only
+
+Obligation to offer under the archiving legislation (Art. 17).
+
+Archiving
+
+Compulsory if numbered
+
+Compulsory
+
+11
 
 Permitted
 
-Copying
-
-Restricted and exclusively
-permitted at the author’s consent
-
-Permitted in restricted cases
+Permitted
 
 Permitted
 
-Removal from permanent location
-
-Permitted in restricted cases
-
-Permitted in restricted cases
-
-Permitted
-
-At least every five years and
-always with due regard to
-obligation to offer to the Federal
-Archives (Art. 14)
+INTERNAL
 
 For numbered editions only: at
 None
@@ -836,50 +837,57 @@ with due regard to the obligation to
 offer to the Federal Archives
 (Art. 14)
 
-Author
+Permitted in restricted cases
+
+Permitted in restricted cases
+
+Permitted in restricted cases
+
+CONFIDENTIAL
 
 Withdrawal and withdrawal
 obligation
 
-Compulsory
+At least every five years and
+always with due regard to
+obligation to offer to the Federal
+Archives (Art. 14)
 
-Compulsory if numbered
-
-Author or
-confidant
-
-Archiving
-
-Obligation to offer under the archiving legislation (Art. 17).
-
-Destruction or deletion (as long as
-there is no deposit obligation under
-the archiving legislation)
-
-Destruction by author only and
 Permitted in restricted cases
+
+Removal from permanent location
 
 Information management
 Regular evaluation of classification
 and recipients
 
-11
+Permitted in restricted cases
 
-INTERNAL
+Restricted and exclusively
+permitted at the author’s consent
 
-None
+Copying
 
-Permitted in restricted cases, in the Permitted in restricted cases
-case of numbered editions by
-author only
+SECRET
 
-Person Responsible
+Printing
+
+Information Protection Ordinance
 
 author or
 confidant
 
-Organisation and Administration
+Author or
+confidant
+
+Author
+
+Person Responsible
+
+510.411
+
+510.411
 
 12
 
-510.411
+Organisation and Administration

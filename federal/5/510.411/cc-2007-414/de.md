@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Verordnung vom 4. Juli 2007 über den Schutz von Informationen des Bundes (Informationsschutzverordnung, ISchV)"
 short: "ISchV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.411
 
 (Informationsschutzverordnung, ISchV)
-vom 4. Juli 2007 (Stand am 1. Juli 2016)
+vom 4. Juli 2007 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absatz 1 und 43 Absatz 2 des Regierungs- und
@@ -422,8 +422,8 @@ Informationsträgern sind im Anhang geregelt.
 
 richtendienste und der Polizei nach deren Bedürfnissen; dabei wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.9
 4 Die Bearbeitung von als GEHEIM klassifizierten Informationen im Rahmen des
-Mitberichtsverfahrens nach Artikel 15 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199710 wird von der Bundeskanzlei geregelt; dabei
-wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.11
+Mitberichtsverfahrens nach Artikel 15 RVOG wird von der Bundeskanzlei geregelt;
+dabei wahrt sie einen hinreichenden Informationsschutz nach dieser Verordnung.10
 
 5. Abschnitt: Sicherheitsorgane
 Art. 19
@@ -438,35 +438,34 @@ beauftragte oder einen Informationsschutzbeauftragten.
 Informationsschutzbeauftragten nehmen insbesondere folgende Aufgaben
 
 wahr:
-a.
 
 8
 9
 10
-11
 
 6
 
+a.
+
 Sie sorgen für die Umsetzung des Informationsschutzes in ihrem Zuständigkeitsbereich.
+
+b.
+
+Sie kontrollieren periodisch das Vorhandensein und die Vollständigkeit der
+als GEHEIM klassifizierten Informationsträger.
 
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3207).
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3207).
-SR 172.010
 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3543).
 
 Informationsschutzverordnung
 
-b.
+Art. 2011
 
 510.411
-
-Sie kontrollieren periodisch das Vorhandensein und die Vollständigkeit der
-als GEHEIM klassifizierten Informationsträger.
-
-Art. 2012
 
 Koordinationsausschuss für den Informationsschutz im Bund
 
@@ -495,7 +494,7 @@ d.
 
 Er stellt die Information der Generalsekretärenkonferenz sicher.
 
-e.13 Er erstattet der Generalsekretärenkonferenz alle zwei Jahre über strategische
+e.12 Er erstattet der Generalsekretärenkonferenz alle zwei Jahre über strategische
 Belange des Informationsschutzes Bericht.
 f.
 
@@ -504,18 +503,13 @@ Er kann weitere Dienststellen beibeziehen.
 3 Er gibt sich und der Koordinationsstelle im Einvernehmen mit den Departementen
 
 und der Bundeskanzlei ein Geschäftsreglement.
-Art. 20a14
+Art. 20a13
 
 Koordinationsstelle für den Informationsschutz im Bund
 
 1 Der Koordinationsausschuss wird unterstützt von der Koordinationsstelle. Diese
 
 hat die folgenden Aufgaben:
-
-12
-13
-14
-
 a.
 
 Sie führt das Sekretariat des Koordinationsausschusses.
@@ -539,22 +533,29 @@ e.
 Sie kann die in völkerrechtlichen Verträgen vorgesehenen Sicherheitsinspektionen und im Einvernehmen mit den Departementen und der Bundeskanzlei
 weitere Kontrollen durchführen.
 
+2 Die Koordinationsstelle ist dem Generalsekretariat des Eidgenössischen Departe-
+
+ments für Verteidigung, Bevölkerungsschutz und Sport administrativ zugeordnet.14
+
+11
+12
+13
+14
+
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3207).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juni 2013
 (AS 2013 1341).
 Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3207).
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1785).
 
 7
 
 510.411
 
 Militärische Organisation und Verwaltung
-
-2 Die Koordinationsstelle ist dem Generalsekretariat des Eidgenössischen Departe-
-
-ments für Verteidigung, Bevölkerungsschutz und Sport administrativ zugeordnet.15
 
 6. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -570,13 +571,13 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 10. Dezember 199016 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
+die Verordnung vom 10. Dezember 199015 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
 
 b.
 
-die Verordnung vom 1. Mai 199017 über den Schutz militärischer Informationen (Informationsschutzverordnung).
+die Verordnung vom 1. Mai 199016 über den Schutz militärischer Informationen (Informationsschutzverordnung).
 
-2 …18
+2 …17
 
 Art. 23
 
@@ -598,8 +599,11 @@ Inkrafttreten
 31. Dezember 2011.
 2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2014 verlän-
 
-gert.19
+gert.18
 3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2017 verlän-
+
+gert.19
+4 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2020 verlän-
 
 gert.20
 
@@ -612,8 +616,6 @@ gert.20
 
 8
 
-Fassung gemäss Anhang Ziff. 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016
-(AS 2016 1785).
 [AS 1991 44, 1999 2424 Art. 27 Ziff. 1]
 [AS 1990 887, 1999 2424 Art. 27 Ziff. 3]
 Die Änderungen können unter AS 2007 3401 konsultiert werden.
@@ -621,6 +623,8 @@ Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3207).
 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3543).
+Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7391).
 
 510.411
 
