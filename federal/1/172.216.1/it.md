@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordinanza del 14 giugno 1999 sull'organizzazione del Dipartimento federale dell'economia, della formazione e della ricerca (Org-DEFR)"
 short: "Org-DEFR"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20150201-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’economia, della formazione e della ricerca
 172.216.1
 
 (Org-DEFR)1
-del 14 giugno 1999 (Stato 1° febbraio 2015)
+del 14 giugno 1999 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 55 della legge 21 marzo 19972 sull’organizzazione
@@ -110,8 +110,8 @@ Gli obiettivi di cui agli articoli 5 a 11 nonché 14 e 15 fungono, per le unità
 delle competenze stabilite dalla legislazione federale.
 
 Capitolo 2:
-Uffici e altre unità amministrative dell’Amministrazione
-federale centrale
+Uffici e altre unità amministrative dell’Amministrazione federale
+centrale
 Sezione 1: La Segreteria generale
 Art. 4
 1 La
@@ -149,13 +149,13 @@ Nuovo testo giusta il n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore da
 (RU 2010 3175).
 
 Oganizzazione del Dipartimento federale dell’economia, della formazione
-e della ricerca
+e della ricerca. O
 
 f.6
 
 172.216.1
 
-tutela, nei settori di competenza del dipartimento, degli interessi del proprietario nei confronti del settore dei politecnici federali (art. 15a–15c),
+tutela, nei settori di competenza del dipartimento, degli interessi del proprietario nei confronti del settore dei politecnici federali (art. 15a–c), dell’Agenzia svizzera per la promozione dell’innovazione (Innosuisse, art. 15d),
 dell’Istituto universitario federale per la formazione professionale (art. 15e),
 dell’Assicurazione svizzera contro i rischi delle esportazioni (art. 15f), di
 SIFEM SA (Swiss Investment Fund for Emerging Markets, art. 15i) e di
@@ -185,6 +185,7 @@ orientali.
 2 La SECO persegue in particolare i seguenti obiettivi:9
 
 6
+
 7
 8
 
@@ -199,15 +200,13 @@ b.
 vigilare su un sistema di concorrenza nell’ambito di una politica mirata in
 campo istituzionale e strutturale nonché in materia di concorrenza e di mercato del lavoro;
 
-c.
-
-migliorare l’attrattiva della piazza economica svizzera;
-Introdotta dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
-dal 1° gen. 2013 (RU 2012 3631).
+Introdotta dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti
+(RU 2012 3631). Nuovo testo giusta il n. 2 dell’all. all’O del 15 nov. 2017, in vigore dal
+1° gen. 2018 (RU 2017 6607).
 Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
 mod. è tenuto conto in tutto il testo.
 Nuovo testo giusta l’art. 15 dell’O del 8 dic. 2006 sul coordinamento della politica della
 Confederazione in favore delle piccole e medie imprese, in vigore dal 1° feb. 2007
@@ -218,6 +217,10 @@ Confederazione in favore delle piccole e medie imprese, in vigore dal 1° feb. 2
 172.216.1
 
 Consiglio federale e Amministrazione federale
+
+c.
+
+migliorare l’attrattiva della piazza economica svizzera;
 
 d.
 
@@ -252,10 +255,7 @@ j.
 
 favorire le relazioni fra le parti sociali;
 
-k.10
-
-…
-
+k.10 …
 1.11 facilitare l’adozione e l’attuazione di misure finalizzate a ridurre l’onere
 amministrativo e i costi della regolamentazione che gravano sulle piccole e
 medie imprese (PMI) come pure ad assicurare la coerenza della politica della
@@ -269,16 +269,12 @@ e con i Paesi dell’Est sono disciplinati da atti legislativi particolari13.
 fatti salvi i compiti di politica del mercato del lavoro del Dipartimento federale di
 giustizia e polizia (DFGP) in materia di stranieri e di rifugiati nonché la legislazione
 relativa al diritto privato.
-5 La SECO è legittimata a interporre ricorso davanti al Tribunale federale nel-
 
-l’ambito dell’assicurazione contro la disoccupazione.14
 10
 11
 
 12
 13
-
-14
 
 4
 
@@ -295,14 +291,13 @@ O del 6 mag. 1992 concernente i provvedimenti di rafforzamento della cooperazion
 gli Stati dell’Europa centrale e orientale (RS 974.11).
 O del 14 ago. 1991 sull’attuazione di programmi e progetti ecologici d’importanza
 globale nei Paesi in sviluppo (RS 172.018).
-Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
 
 Oganizzazione del Dipartimento federale dell’economia, della formazione
-e della ricerca
+e della ricerca. O
 
 172.216.1
 
+5 La SECO è legittimata a interporre ricorso davanti al Tribunale federale nell’ambito dell’assicurazione contro la disoccupazione.14
 6 Il Servizio di accreditamento svizzero (SAS) è subordinato alla SECO. Esso accre-
 
 dita in Svizzera gli organismi privati e pubblici di prova e di valutazione della conformità secondo le prescrizioni internazionali riconosciute.15
@@ -355,16 +350,13 @@ dell’utilizzazione dello spazio extra-atmosferico.
 
 mondo del lavoro, come pure le istituzioni e gli organi delle scuole universitarie e
 della promozione della ricerca e dell’innovazione.
-4 Nel suo settore di competenza è l’interlocutore delle autorità e istituzioni nazionali
 
-e internazionali; rappresenta la Confederazione in consessi nazionali e la Svizzera in
-consessi internazionali.
-5 La SEFRI è l’organo nazionale di riferimento per il riconoscimento di qualifiche
-
-professionali estere e garantisce il coordinamento fra i servizi competenti. È competente inoltre per il riconoscimento delle maturità cantonali e per la comparabilità
+14
 15
 16
 
+Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
 Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 Nuovo testo giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
@@ -376,6 +368,13 @@ vigore dal 1° gen. 2013 (RU 2012 3631).
 
 Consiglio federale e Amministrazione federale
 
+4 Nel suo settore di competenza è l’interlocutore delle autorità e istituzioni nazionali
+
+e internazionali; rappresenta la Confederazione in consessi nazionali e la Svizzera in
+consessi internazionali.
+5 La SEFRI è l’organo nazionale di riferimento per il riconoscimento di qualifiche
+
+professionali estere e garantisce il coordinamento fra i servizi competenti. È competente inoltre per il riconoscimento delle maturità cantonali e per la comparabilità
 delle qualifiche professionali come pure per il riconoscimento di diplomi e certificati
 esteri di formazione professionale o istruzione universitaria.
 Art. 7
@@ -432,7 +431,7 @@ Abrogato dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal 1° a
 RS 232.16
 
 Oganizzazione del Dipartimento federale dell’economia, della formazione
-e della ricerca
+e della ricerca. O
 
 172.216.1
 
@@ -480,7 +479,6 @@ e adempie i compiti connessi con la legislazione sulle pigioni ai sensi dell’a
 
 22
 23
-
 24
 25
 
@@ -496,9 +494,8 @@ confrontate con particolari problemi di approvvigionamento;
 
 Abrogato dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
 effetto dal 1° gen. 2013 (RU 2012 3631).
-Art. 53 della LF dell’8 ott. 1982 sull’approvvigionamento economico del Paese (RS 531);
-O del 6 lug. 1983 sull’organizzazione dell’approvvigionamento economico del Paese
-(RS 531.11).
+LF del 17 giu. 2016 sull’approvvigionamento del Paese (RS 531); O del 10 mag. 2017
+sull’approvvigionamento economico del Paese (RS 531.11).
 RS 101
 Nuovo testo giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
 vigore dal 1° gen. 2013 (RU 2012 3631).
@@ -578,7 +575,7 @@ Nuovo testo giusta il n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore da
 (RU 2010 3175).
 
 Oganizzazione del Dipartimento federale dell’economia, della formazione
-e della ricerca
+e della ricerca. O
 
 a.
 
@@ -691,16 +688,18 @@ delle acque (IFADPA).
 
 Art. 15d42
 
-Commissione per la tecnologia e l’innovazione
+Agenzia svizzera per la promozione dell’innovazione
 
-1 La Commissione per la tecnologia e l’innovazione (CTI) e la sua Segreteria sono il
+1 Innosuisse è l’organo della Confederazione incaricato di promuovere l’innovazione
 
-centro di competenza della Confederazione per la promozione dell’innovazione,
-nonché per il trasferimento delle conoscenze e delle tecnologie.
-2 L’organizzazione e i compiti della CTI sono disciplinati nella legge del 7 ottobre
+fondata sulla scienza in tutte le discipline presenti nei centri di ricerca universitari di
+cui all’articolo 4 lettera c della legge federale del 14 dicembre 201243 sulla promozione della ricerca e dell’innovazione (LPRI).
+2 L’organizzazione
 
-198343 sulla ricerca.
-Art. 15e44
+e i compiti di Innosuisse sono disciplinati nella legge del
+17 giugno 201644 su Innosuisse.
+
+Art. 15e45
 
 Istituto universitario federale per la formazione professionale
 
@@ -710,17 +709,18 @@ ricerca nei campi della pedagogia per la formazione professionale, della formazi
 professionale e dello sviluppo professionale.
 2 L’organizzazione e i compiti dell’Istituto universitario sono disciplinati nell’ordi-
 
-nanza IUFFP del 14 settembre 200545.
+nanza IUFFP del 14 settembre 200546.
 
 38
 39
 40
 41
 42
-43
 
+43
 44
 45
+46
 
 10
 
@@ -730,40 +730,39 @@ RS 414.110
 Introdotto dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
 dal 1° gen. 2013 (RU 2012 3631).
 RS 414.110
-Originario art. 15a. Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal
-1° gen. 2011 (RU 2010 3175).
-[RU 1984 28, 1992 1027 art. 19, 1993 901 all. n. 4 2080 all. n. 9, 1996 99, 2000 1858,
-2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 n. I 1,
-2012 3655 n. I 13, 2013 2639. RU 2013 4425 art. 57 cpv. 1] Vedi ora: la LF del 14 dic.
-2012 sulla promozione della ricerca e dell’innovazione (RS 420.1).
+Originario art. 15a. Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010 (RU 2010 3175).
+Nuovo testo giusta il n. 2 dell’all. all’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6607).
+RS 420.1
+RS 420.2
 Originario art. 15a poi 15b. Introdotto dal n. 1 dell’all. all’O del 14 set. 2005 sull’IUFFP,
 in vigore dal 1° gen. 2007 (RU 2005 4607).
 RS 412.106.1
 
 Oganizzazione del Dipartimento federale dell’economia, della formazione
-e della ricerca
+e della ricerca. O
 
-Art. 15f 46
+Art. 15f 47
 
 172.216.1
 
 Assicurazione svizzera contro i rischi delle esportazioni
 
-L’organizzazione e i compiti dell’Assicurazione svizzera contro i rischi delle esportazioni (ASRE) sono definiti dalla legge federale del 16 dicembre 200547 concernente l’Assicurazione contro i rischi delle esportazioni.
-Art. 15g 48
+L’organizzazione e i compiti dell’Assicurazione svizzera contro i rischi delle esportazioni (ASRE) sono definiti dalla legge federale del 16 dicembre 200548 concernente l’Assicurazione contro i rischi delle esportazioni.
+Art. 15g 49
 
 Svizzera Turismo
 
 L’organizzazione e i compiti di Svizzera Turismo (ST) sono disciplinati nella legge
-federale del 21 dicembre 195549 concernente Svizzera Turismo.
-Art. 15h50
+federale del 21 dicembre 195550 concernente Svizzera Turismo.
+Art. 15h51
 
 Società svizzera di credito alberghiero
 
 L’organizzazione e i compiti della Società svizzera di credito alberghiero (SCA)
-sono disciplinati nella legge federale del 20 giugno 200351 sulla promozione del
+sono disciplinati nella legge federale del 20 giugno 200352 sulla promozione del
 settore alberghiero.
-Art. 15i52
+Art. 15i53
 
 SIFEM SA
 
@@ -775,7 +774,7 @@ delle PMI nei Paesi in sviluppo e nei Paesi emergenti.
 
 2 I compiti e l’organizzazione di SIFEM SA sono disciplinati nell’ordinanza del
 
-12 dicembre 197753 sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali.
+12 dicembre 197754 sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali.
 
 Capitolo 4: Disposizioni finali
 Art. 16
@@ -785,15 +784,15 @@ Regolamento d’organizzazione
 Il dipartimento emana un regolamento d’organizzazione ai sensi dell’articolo 29
 OLOGA.
 
-46
-
 47
+
 48
 49
 50
 51
 52
 53
+54
 
 Originario art. 15b poi 15c. Introdotto dall’art. 30 n. 1 dell’O del 25 ott. 2006 concernente
 l’Assicurazione svizzera contro i rischi delle esportazioni, in vigore dal 1° gen. 2007
@@ -822,14 +821,14 @@ Modifica e abrogazione del diritto vigente
 
 a.
 
-il decreto del Consiglio federale del 15 gennaio 194654 sull’organizzazione
+il decreto del Consiglio federale del 15 gennaio 194655 sull’organizzazione
 dell’Ufficio federale dell’industria, delle arti e mestieri e del lavoro;
 
 b.
 
-l’ordinanza del 1° luglio 199255 concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
+l’ordinanza del 1° luglio 199256 concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
 
-2 a 4 …56
+2 a 4 …57
 
 Art. 18
 
@@ -837,9 +836,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-54
 55
 56
+57
 
 12
 
