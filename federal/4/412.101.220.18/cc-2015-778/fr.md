@@ -4,8 +4,8 @@ sr: "412.101.220.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/778"
 title: "Ordonnance du SEFRI du 10 septembre 2015 sur la formation professionnelle initiale de vernisseuse industrielle/vernisseur industriel avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/778/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-778-20160101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/778/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-778-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Vernisseuse industrielle/Vernisseur industriel <br>avec certificat fédéral de capacité (CFC)
 
-du 10 septembre 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 10 septembre 2015 (État le 1<sup>er</sup> janvier 2018)
 
 | 53304 | Vernisseuse industrielle CFC/Vernisseur industriel CFC Industrielackiererin EFZ/Industrielackierer EFZ Verniciatrice industriale AFC/Verniciatore industriale AFC |
 |---|---|
