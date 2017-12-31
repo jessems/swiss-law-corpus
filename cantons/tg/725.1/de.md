@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "725.1"
 title: "Gesetz über Strassen und Wege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/725.1/versions/614/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/725.1/versions/2218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17656"
 format: "lexwork"
 ---
@@ -13,17 +13,19 @@ format: "lexwork"
 
 Gesetz über Strassen und Wege
 
-vom 14.09.1992 (Stand 01.01.2013)
+(StrWG)
+
+vom 14.09.1992 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz gilt für öffentliche Strassen und Wege des Kantons sowie der Ortsgemeinden, eingeschlossen die Fuss- und Wanderwege gemäss Bundesgesetz über Fuss- und Wanderwege[^1].
+<sup>1</sup> Dieses Gesetz gilt für öffentliche Strassen und Wege des Kantons sowie der Ortsgemeinden[^1], eingeschlossen die Fuss- und Wanderwege gemäss Bundesgesetz über Fuss- und Wanderwege[^2].
 
 <sup>2</sup> Für die Flur- und Waldstrassen bleiben die Vorschriften des Flur- und Forstrechtes vorbehalten.
 
-<sup>3</sup> Privatstrassen und -wege gelten als Anlagen im Sinne des Baugesetzes[^2]. Im übrigen unterstehen sie dem Privatrecht.
+<sup>3</sup> Privatstrassen und -wege gelten als Anlagen im Sinne des Baugesetzes[^3]. Im übrigen unterstehen sie dem Privatrecht.
 
 <sup>4</sup> Der Vollzug des Bundesgesetzes über Fuss- und Wanderwege ist in bezug auf die Fusswege Sache der Gemeinden.
 
@@ -37,7 +39,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Kanton und Gemeinden planen ihre Strassen und Wege. Sie stimmen diese aufeinander ab.
 
-<sup>2</sup> Inhalt, Verfahren und Wirkung der Planung richten sich nach dem Baugesetz und dem Bundesgesetz über die Raumplanung[^3].
+<sup>2</sup> Inhalt, Verfahren und Wirkung der Planung richten sich nach dem Baugesetz und dem Bundesgesetz über die Raumplanung[^4].
 
 <sup>3</sup> Für Erschliessungsstrassen und Wege bleiben Baulinien- und Gestaltungspläne vorbehalten. \*
 
@@ -91,7 +93,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>3</sup> Der Beschluss über die Aufhebung von Strassen oder Wegen ist öffentlich bekanntzumachen.
 
-<sup>4</sup> Sind Fuss- oder Wanderwege gemäss Artikel 7 des Bundesgesetzes über Fuss- und Wanderwege[^4] zu ersetzen, ist der Verursacher ersatzpflichtig.
+<sup>4</sup> Sind Fuss- oder Wanderwege gemäss Art. 7 des Bundesgesetzes über Fuss- und Wanderwege[^5] zu ersetzen, ist der Verursacher ersatzpflichtig.
 
 # 3. Bau
 
@@ -105,7 +107,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 - 2. bauliche Massnahmen zur Verkehrsberuhigung oder Verkehrslenkung;
 - 3. die von Gesetzes wegen an Strassen oder ersatzweise an Gebäuden erforderlichen Umweltschutzmassnahmen;
 - 4. die Erstellung von Anlagen zum Betrieb, namentlich zur Beleuchtung oder Entwässerung von Strassen oder Wegen usw.;
-- 5. alle als Folge von Massnahmen nach den Ziffern 1 bis 4 notwendigen Anpassungen bei anstossenden Liegenschaften.
+- 5. alle als Folge von Massnahmen nach Ziff. 1 bis Ziff. 4 notwendigen Anpassungen bei anstossenden Liegenschaften.
 
 ###### § 13 Versuchsphasen
 
@@ -119,7 +121,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 ###### § 15 Kantonsstrassen und Kantonswege
 
-<sup>1</sup> Über den Bau von Kantonsstrassen und -wegen entscheidet der Grosse Rat unter Vorbehalt von § 27 Absatz 3 mit dem Voranschlag abschliessend. Vorhaben von besonderer Bedeutung können ihm separat unterbreitet werden.
+<sup>1</sup> Über den Bau von Kantonsstrassen und -wegen entscheidet der Grosse Rat unter Vorbehalt von § 27 Abs. 3 mit dem Voranschlag abschliessend. Vorhaben von besonderer Bedeutung können ihm separat unterbreitet werden.
 
 <sup>2</sup> Lässt sich ein beschlossenes Vorhaben nicht verwirklichen, kann der Regierungsrat im Rahmen des Voranschlages über nicht vorgesehene kleine Vorhaben entscheiden.
 
@@ -159,7 +161,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Für den Bau benötigte Rechte sind freihändig, im Landumlegungsverfahren oder nötigenfalls durch Enteignung zu erwerben.
 
-<sup>2</sup> Für Kantonsstrassen und -wege kann der Regierungsrat eine Landumlegung anordnen. Das Umlegungsverfahren richtet sich sinngemäss nach den §§ 42 bis 44 des Planungs- und Baugesetzes[^5]. \*
+<sup>2</sup> Für Kantonsstrassen und -wege kann der Regierungsrat eine Landumlegung anordnen. Das Umlegungsverfahren richtet sich sinngemäss nach § 42 bis § 44 des Planungs- und Baugesetzes[^6]. \*
 
 ###### § 21 Verfahren
 
@@ -185,7 +187,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 ###### § 24 Zuständigkeit
 
-<sup>1</sup> Kantonsstrassen und -wege werden vorbehältlich der Absätze 2 und 3 durch den Kanton, Gemeindestrassen und -wege durch die Gemeinde unterhalten.
+<sup>1</sup> Kantonsstrassen und -wege werden vorbehältlich Abs. 2 und Abs. 3 durch den Kanton, Gemeindestrassen und -wege durch die Gemeinde unterhalten.
 
 <sup>2</sup> Der betriebliche Unterhalt von Trottoirs, Parknischen, Radwegen und dergleichen sowie der Bepflanzungen von Verkehrsinseln ist innerorts Sache der Gemeinde.
 
@@ -201,7 +203,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 ###### § 26 Grundsätze
 
-<sup>1</sup> Der Kanton trägt grundsätzlich die Kosten für Bau und Unterhalt der Kantonsstrassen und -wege. Vorbehalten bleiben Absatz 2, § 24 Absätze 2 und 3 sowie § 27.
+<sup>1</sup> Der Kanton trägt grundsätzlich die Kosten für Bau und Unterhalt der Kantonsstrassen und -wege. Vorbehalten bleiben Abs. 2, § 24 Abs. 2 und Abs. 3 sowie § 27.
 
 <sup>2</sup> Die Betriebskosten für Beleuchtung und Verkehrsregelungsanlagen innerorts gehen zu Lasten der Gemeinde.
 
@@ -234,12 +236,12 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 - 1. die Planung, den Bau und den Unterhalt von Kantonsstrassen und -wegen;
 - 2. die Planung, den Bau und den Unterhalt kantonaler Werkhöfe;
-- 3. den Landerwerb gemäss den §§ 18 und 20;
+- 3. den Landerwerb gemäss § 18 und § 20;
 - 4. die Beiträge des Kantons an die Verbesserung von Objekten, die durch den Strassen- oder Wegbau beeinträchtigt worden sind;
 - 5. die Anlagen zur Verkehrsregelung sowie die Sicherungen von Niveauübergängen bei Kantonsstrassen und -wegen;
 - 6. die Beiträge des Kantons gemäss § 26a;
 - 7. die Deckung der Kosten für die Erfüllung der Verpflichtungen aus Verträgen oder Beteiligungen gemäss § 48a;
-- 8. die Beiträge an private Organisationen gemäss § 50 Absatz 1.
+- 8. die Beiträge an private Organisationen gemäss § 50 Abs. 1.
 
 <sup>2</sup> In die Spezialfinanzierung fliessen insbesondere: \*
 
@@ -250,7 +252,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 - 5. die Beiträge Dritter gemäss § 28;
 - 6. die Einnahmen aus den Verträgen oder Beteiligungen gemäss § 48a.
 
-<sup>3</sup> Der Grosse Rat kann über den Voranschlag allgemeine Mittel in die Spezialfinanzierung einlegen, wenn aufgrund unvorhergesehener Ereignisse die Einnahmen gemäss Absatz 2 den Aufwand mittelfristig nicht decken.
+<sup>3</sup> Der Grosse Rat kann über den Voranschlag allgemeine Mittel in die Spezialfinanzierung einlegen, wenn aufgrund unvorhergesehener Ereignisse die Einnahmen gemäss Abs. 2 den Aufwand mittelfristig nicht decken.
 
 ###### § 30 \* …
 
@@ -258,7 +260,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 ###### § 31 Kostenträger
 
-<sup>1</sup> Die Gemeinden tragen unter Vorbehalt von § 52 des Planungs- und Baugesetzes[^6] die Kosten für den Bau und Unterhalt der Gemeindestrassen und -wege. \*
+<sup>1</sup> Die Gemeinden tragen unter Vorbehalt von § 52 des Planungs- und Baugesetzes[^7] die Kosten für den Bau und Unterhalt der Gemeindestrassen und -wege. \*
 
 <sup>2</sup> Erfolgen der Ausbau oder die Korrektion einer Gemeindestrasse weitgehend im Interesse Dritter, können ihnen durch Entscheid der Gemeindebehörde zusätzliche Beiträge auferlegt werden.
 
@@ -276,7 +278,18 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Beschränkungen oder Anordnungen zur Regelung des Verkehrs richten sich nach der Gesetzgebung über den Strassenverkehr.
 
-<sup>2</sup> Vorübergehende Anordnungen verfügt bei Kantonsstrassen und -wegen das Departement, bei Gemeindestrassen und -wegen die Gemeindebehörde.
+<sup>2</sup> Das Departement ist zuständig für Erlass, Änderung oder Aufhebung der dauernden Verkehrsanordnungen auf: \*
+
+- 1. \* Kantonsstrassen und -wegen;
+- 2. \* Gemeindestrassen und -wegen;
+- 3. \* Flurstrassen und -wegen;
+- 4. \* öffentlichen Verkehrsflächen privater Eigentümer.
+
+<sup>3</sup> Vor dem Erlass von Verkehrsanordnungen nach Abs. 2 führt das Departement in der Regel ein Einwendungsverfahren durch. \*
+
+<sup>4</sup> Zu diesem Zweck werden die Entwürfe der vorgesehenen Verkehrsanordnungen mit dem Hinweis publiziert, dass dazu innert 20 Tagen ab Publikation beim Departement schriftliche Einwendungen eingereicht werden können. \*
+
+<sup>5</sup> Vorübergehende Anordnungen verfügt bei Kantonsstrassen und -wegen das Departement, bei Gemeindestrassen und -wegen die Gemeindebehörde. \*
 
 ###### § 34 Gesteigerter Gemeingebrauch
 
@@ -297,7 +310,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Die Sondernutzung von Kantonsstrassen und -wegen bedarf einer Konzession des Regierungsrates, von Gemeindestrassen und -wegen einer solchen der Gemeindebehörde.
 
-<sup>2</sup> Eine Konzession ist insbesondere nötig für bleibende Bauten oder Anlagen aller Art sowohl unter als auch auf oder über Strassen und Wegen mit Ausnahme der Fälle von § 34 Absatz 2 Ziffer 4.
+<sup>2</sup> Eine Konzession ist insbesondere nötig für bleibende Bauten oder Anlagen aller Art sowohl unter als auch auf oder über Strassen und Wegen mit Ausnahme der Fälle von § 34 Abs. 2 Ziff. 4.
 
 <sup>3</sup> Eine Konzession kann erteilt werden, sofern dafür ein Bedürfnis ausgewiesen ist und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
@@ -353,7 +366,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>2</sup> Überragende Äste sind im Fahrbahnbereich auf 4,5 m lichte Höhe, bei Wegen und Trottoirs auf 2,5 m lichte Höhe zu stutzen.
 
-<sup>3</sup> Lebhecken, Sträucher und ähnliche Pflanzen müssen unter Vorbehalt von § 41 Absatz 1 und § 47 Absatz 2 einen Stockabstand von 60 cm zur Strassen- oder Weggrenze einhalten. Sie sind so unter Schnitt zu halten, dass sie nicht in den Strassen- oder Wegraum hineinragen.
+<sup>3</sup> Lebhecken, Sträucher und ähnliche Pflanzen müssen unter Vorbehalt von § 41 Abs. 1 und § 47 Abs. 2 einen Stockabstand von 60 cm zur Strassen- oder Weggrenze einhalten. Sie sind so unter Schnitt zu halten, dass sie nicht in den Strassen- oder Wegraum hineinragen.
 
 <sup>4</sup> Landwirtschaftliche Kulturen von über 60 cm Höhe haben zur Strassengrenze als Abstand die halbe Endhöhe, mindestens jedoch 90 cm einzuhalten. Bei der Bewirtschaftung darf der Verkehr nicht beeinträchtigt werden.
 
@@ -361,7 +374,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 ###### § 43 Einfriedungen, Mauern, Terraingestaltung
 
-<sup>1</sup> Lichtdurchlässige, Durchsicht gewährende Einfriedungen bis 1,5 m Höhe dürfen an die Strassen- oder Weggrenze gestellt werden. Andere Einfriedungen, Mauern bis 1,5 m Höhe sowie Böschungen müssen einen Abstand von 60 cm zur Strassen- oder Weggrenze einhalten. Sie dürfen das Orts- oder Landschaftsbild nicht stören und müssen so beschaffen sein, dass die Verletzungsgefahr möglichst klein ist. Vorbehalten bleiben § 40 Absatz 3 und § 47 Absatz 2.
+<sup>1</sup> Lichtdurchlässige, Durchsicht gewährende Einfriedungen bis 1,5 m Höhe dürfen an die Strassen- oder Weggrenze gestellt werden. Andere Einfriedungen, Mauern bis 1,5 m Höhe sowie Böschungen müssen einen Abstand von 60 cm zur Strassen- oder Weggrenze einhalten. Sie dürfen das Orts- oder Landschaftsbild nicht stören und müssen so beschaffen sein, dass die Verletzungsgefahr möglichst klein ist. Vorbehalten bleiben § 40 Abs. 3 und § 47 Abs. 2.
 
 <sup>2</sup> Höhere Einfriedungen und Mauern müssen um das Mass ihrer Mehrhöhe zurückversetzt werden.
 
@@ -377,7 +390,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Kleinbauten oder kleinere Anlagen dürfen mit Bewilligung der Gemeindebehörde bis an die Strassen- und Weggrenze gestellt werden, soweit die Verkehrsübersicht nicht beeinträchtigt wird und keine anderen öffentlichen Interessen entgegenstehen. \*
 
-<sup>2</sup> Vorbehalten bleiben § 40 Absatz 3 und § 46 sowie Bestimmungen der Gemeinden über besondere Baulinien. \*
+<sup>2</sup> Vorbehalten bleiben § 40 Abs. 3 und § 46 sowie Bestimmungen der Gemeinden über besondere Baulinien. \*
 
 ###### § 46 Abstellplätze und Garagen
 
@@ -387,7 +400,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 ###### § 47 \* Ausnahmen, Sicherheit
 
-<sup>1</sup> Wo keine öffentlichen Interessen entgegenstehen und die Sicherheit es zulässt, kann die Gemeindebehörde Ausnahmen von den Vorschriften gemäss § 40 Absatz 3 sowie den Bestimmungen der §§ 42, 43, 44 und 46 bewilligen. Bewilligungen von Ausnahmen im Bereich von Kantonsstrassen oder -wegen bedürfen der Genehmigung durch den Kanton. \*
+<sup>1</sup> Wo keine öffentlichen Interessen entgegenstehen und die Sicherheit es zulässt, kann die Gemeindebehörde Ausnahmen von den Vorschriften gemäss § 40 Abs. 3 sowie den Bestimmungen von § 42 bis § 44 und § 46 bewilligen. Bewilligungen von Ausnahmen im Bereich von Kantonsstrassen oder -wegen bedürfen der Genehmigung durch den Kanton. \*
 
 <sup>2</sup> Wo die Sicherheit der Verkehrsteilnehmer es erfordert, namentlich in Kurven und bei Kreuzungen, kann bei Kantonsstrassen oder -wegen der Kanton oder bei Gemeindestrassen oder -wegen die Gemeindebehörde weitergehende Beschränkungen verfügen.
 
@@ -419,7 +432,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 <sup>2</sup> Das Departement oder die Gemeindebehörde können privaten Fachorganisationen einzelne Aufgaben wie Unterhalt oder Kennzeichnung übertragen.
 
-<sup>3</sup> Kanton und Gemeinden sorgen in ihrem Bereich für den Vollzug von Artikel 6 und allfälligen Ersatz nach Artikel 7 des Bundesgesetzes über Fuss- und Wanderwege[^7].
+<sup>3</sup> Kanton und Gemeinden sorgen in ihrem Bereich für den Vollzug von Art. 6 und allfälligen Ersatz nach Art. 7 des Bundesgesetzes über Fuss- und Wanderwege[^8].
 
 ###### § 51 Namen von Strassen und Wegen
 
@@ -427,7 +440,7 @@ vom 14.09.1992 (Stand 01.01.2013)
 
 ###### § 52 Strassenreklamen
 
-<sup>1</sup> Das Anbringen und Ändern von Strassenreklamen im Sinne von Artikel 6 des Bundesgesetzes über den Strassenverkehr[^8] bedarf der Bewilligung der Gemeindebehörde.
+<sup>1</sup> Das Anbringen und Ändern von Strassenreklamen im Sinne von Art. 6 des Bundesgesetzes über den Strassenverkehr[^9] bedarf der Bewilligung der Gemeindebehörde.
 
 ###### § 53 Oberflächenwasser
 
@@ -452,13 +465,13 @@ vom 14.09.1992 (Stand 01.01.2013)
 - 3. Strassen oder Wege beeinträchtigt oder beschädigt,
 - 4. ohne Bewilligung Zufahrten zu Strassen oder Wegen erstellt oder ändert.
 
-###### § 56 ...[^9]
+###### § 56 ...[^10]
 
-###### § 57 ...[^10]
+###### § 57 ...[^11]
 
 ###### § 58 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^11].
+<sup>1</sup> Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^12].
 
 ABl. 38/1992
 
@@ -481,6 +494,14 @@ ABl. 38/1992
 | § 29 Abs. 2 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 30 | 01.03.2006 | 01.07.2006 | aufgehoben | 10/2006 |
 | § 31 Abs. 1 | 21.11.2001 | 01.04.2002 | geändert | 48/2001 |
+| § 33 Abs. 2 | 30.08.2017 | 01.01.2018 | geändert | 36/2017 |
+| § 33 Abs. 2, 1. | 30.08.2017 | 01.01.2018 | eingefügt | 36/2017 |
+| § 33 Abs. 2, 2. | 30.08.2017 | 01.01.2018 | eingefügt | 36/2017 |
+| § 33 Abs. 2, 3. | 30.08.2017 | 01.01.2018 | eingefügt | 36/2017 |
+| § 33 Abs. 2, 4. | 30.08.2017 | 01.01.2018 | eingefügt | 36/2017 |
+| § 33 Abs. 3 | 30.08.2017 | 01.01.2018 | eingefügt | 36/2017 |
+| § 33 Abs. 4 | 30.08.2017 | 01.01.2018 | eingefügt | 36/2017 |
+| § 33 Abs. 5 | 30.08.2017 | 01.01.2018 | eingefügt | 36/2017 |
 | § 40 Abs. 1 | 16.08.1995 | 01.04.1996 | geändert | 34/1995 |
 | § 41 Abs. 2 | 16.08.1995 | 01.04.1996 | geändert | 34/1995 |
 | § 44 Abs. 2 | 21.11.2001 | 01.04.2002 | geändert | 48/2001 |
@@ -491,14 +512,15 @@ ABl. 38/1992
 | § 48a | 25.04.2007 | 01.01.2008 | eingefügt | 18/2007 |
 | § 55 | 25.04.2007 | 01.01.2008 | Titel geändert | 18/2007 |
 
-[^1]: SR 704
-[^2]: Jetzt Planungs- und Baugesetz vom 21. Dezember 2011; 700.
-[^3]: SR 700
-[^4]: SR 704
-[^5]: 700
-[^6]: vom 16. August 1995, jetzt § 43; 700
-[^7]: SR 704
-[^8]: SR 741.01
-[^9]: Ergänzung Änderung und Aufhebung bisherigen Rechtes, ABl. 1992, Seite 1600.
+[^1]: Jetzt Politische Gemeinden.
+[^2]: SR 704
+[^3]: Jetzt Planungs- und Baugesetz vom 21. Dezember 2011; RB 700.
+[^4]: SR 700
+[^5]: SR 704
+[^6]: RB 700
+[^7]: vom 16. August 1995, jetzt § 43; RB 700.
+[^8]: SR 704
+[^9]: SR 741.01
 [^10]: Ergänzung Änderung und Aufhebung bisherigen Rechtes, ABl. 1992, Seite 1600.
-[^11]: In Kraft gesetzt auf den 1. Januar 1993.
+[^11]: Ergänzung Änderung und Aufhebung bisherigen Rechtes, ABl. 1992, Seite 1600.
+[^12]: In Kraft gesetzt auf den 1. Januar 1993.
