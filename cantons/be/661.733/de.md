@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/109391/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/109396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 Inkasso übertragenen Forderungen, über Zahlungserleichterungen,
 Erlass sowie Abschreibungen infolge Uneinbringlichkeit *
 (Bezugsverordnung, BEZV)
-vom 18.10.2000 (Stand 01.01.2017)
+vom 18.10.2000 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 Gestützt auf Artikel 246 des Steuergesetzes vom 21. Mai 2000 (StG) 1),
@@ -776,13 +776,19 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 A1 Anhang 1: Art 12 Abs. 1
 Art. A1-1 *
 1
-In den Steuerjahren 1997 bis 2017 gelten für die Verzugs- und Vergütungszinsen und für den Vorauszahlungszins die Prozentsätze gemäss nachstehender
+In den Steuerjahren 1997 bis 2018 gelten für die Verzugs- und Vergütungszinsen und für den Vorauszahlungszins die Prozentsätze gemäss nachstehender
 Tabelle: *
 Steuerjahr
 
 Verzugs- und Vergütungszins (in Prozenten)
 
 Vorauszahlungszins (in Prozenten)
+
+2018 *
+
+3,00 bzw. 0,50
+
+0
 
 2017 *
 
@@ -856,12 +862,6 @@ Vorauszahlungszins (in Prozenten)
 
 –
 
-2005
-
-3,25
-
-–
-
 1)
 2)
 3)
@@ -885,6 +885,12 @@ Steuerjahr
 Verzugs- und Vergütungszins (in Prozenten)
 
 Vorauszahlungszins (in Prozenten)
+
+2005
+
+3,25
+
+–
 
 20041)
 
@@ -1231,6 +1237,12 @@ Inkrafttreten
 
 01.01.2017
 
+13.12.2017
+13.12.2017
+
+01.01.2018
+01.01.2018
+
 Element
 Art. 43
 Art. 45
@@ -1252,6 +1264,9 @@ Art. A1-1 Abs. 1,
 Tabelle, "2014"
 Art. A1-1 Abs. 1,
 Tabelle, "2013"
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+Tabelle, "2018"
 
 Änderung
 geändert
@@ -1294,6 +1309,12 @@ eingefügt
 umbenannt
 
 16-075
+
+geändert
+eingefügt
+
+17-073
+17-073
 
 19
 
@@ -1532,6 +1553,9 @@ Art. 51
 Art. 53
 Art. A1-1
 Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+Tabelle, "2018"
 Art. A1-1 Abs. 1,
 Tabelle, "2017"
 Art. A1-1 Abs. 1,
@@ -1555,7 +1579,8 @@ Beschluss
 02.06.2010
 28.11.2012
 09.11.2016
-09.11.2016
+13.12.2017
+13.12.2017
 
 Inkrafttreten
 01.01.2011
@@ -1568,7 +1593,8 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2017
-01.01.2017
+01.01.2018
+01.01.2018
 
 Änderung
 aufgehoben
@@ -1577,6 +1603,7 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1594,6 +1621,15 @@ BAG-Fundstelle
 10-49
 12-109
 16-075
+17-073
+17-073
+
+09.11.2016
+
+01.01.2017
+
+eingefügt
+
 16-075
 
 09.11.2016
