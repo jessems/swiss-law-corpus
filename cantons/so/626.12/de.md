@@ -1,121 +1,112 @@
 ---
 jurisdiction: "SO"
 number: "626.12"
-title: "Vollzugsverordnung zum Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
+title: "Jagdverordnung"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/77793/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15632"
 format: "pdf"
 ---
 
 626.12
-Vollzugsverordnung zum Gesetz über die
-Jagd und den Schutz wildlebender
-Säugetiere und Vögel
-Vom 24. April 1989 (Stand 1. November 2012)
+Jagdverordnung (JaV)
+Vom 26. September 2017 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 43 des Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Kantonales Jagdgesetz) vom 25. September 1988 1)*
+gestützt auf § 38 Absatz 1 des Jagdgesetzes (JaG) vom 9. November 20161)
 beschliesst:
 
-1. Reviere
+1. Revierjagd
+1.1 Jagdvereine
 § 1
-
-Einteilung
-(§ 3 JG)
+Vereinsstatuten
 1
-Die Aufteilung des Kantonsgebietes in Jagdreviere ist im Anhang 1 zu
-dieser Verordnung niedergelegt.
+Die Jagdvereine haben innert 30 Tagen nach erfolgtem Zuschlag für ein
+Jagdrevier dem Departement ihre Vereinsstatuten zur Genehmigung einzureichen.
 2
-Die Jagdpachtverträge enthalten die genaue Festlegung der Reviergebiete.*
-
-2. Verpachtung der Reviere
-§ 2
-
-Vergabe
-(§ 5 JG)
-1
-Die Reviere werden bis spätestens Ende September des letzten Pachtjahres vergeben.
-2
-Das zuständige Departement stellt für alle Pachtgesellschaften einen einheitlichen Pachtvertrag aus.*
-§ 3
-
-Pächter und Pachtgesellschaften
-(§ 6 JG)
-1
-Die Pächter haben innert 30 Tagen nach erfolgtem Zuschlag dem zuständigen Departement einen Gesellschaftsvertrag zu übergeben, der mindestens folgende Punkte regelt:*
+Die Vereinsstatuten müssen mindestens folgende Punkte regeln:
 a)
-Organisation der Gesellschaft und Bezeichnung eines Bevollmächtigten, der die Pachtgesellschaft gegenüber Behörden und Privaten
-rechtsgültig vertritt.
+Organisation des Jagdvereins;
 b)
-Erklärung, dass die Mitpächter dem Kanton gegenüber für alle aus
-der Pacht hervorgehenden Verpflichtungen solidarisch haften.
-
+Erklärung, dass die Mitglieder für alle sich aus dem Pachtverhältnis
+und der kantonalen Jagdgesetzgebung ergebenden Verpflichtungen solidarisch und unbeschränkt haften;
+c)
+Art und Weise der Erledigung von Streitigkeiten unter den Mitgliedern;
+d)
+Finanzielle Konsequenzen für die Mitglieder bei Ein- und Austritt
+aus dem Jagdverein;
+e)
+Verbot des Ausschlusses von Jagdaufsichtsorganen des Jagdvereins,
+welche im Rahmen ihrer gesetzlichen Pflichten und zum Nachteil
+von Vereinsmitgliedern strafrechtliche Handlungen verzeigen.
+3
+Die Jagdvereine bezeichnen eine bevollmächtigte Person mit Rechtsdomizil im Kanton Solothurn, welche sie gegenüber den Behörden rechtsgültig
+vertritt.
+4
+Änderungen der Statuten sind dem Departement innert 14 Tagen mitzuteilen und von diesem zu genehmigen.
+§ 2
+Mindestanzahl von Mitgliedern eines Jagdvereins
+1
+Jeder Jagdverein hat mindestens drei Mitglieder und benötigt pro 150
+Hektaren Waldfläche im Jagdrevier zusätzlich ein Mitglied.
+§ 3
+Mitgliederliste
+1
+Die Jagdvereine reichen der Fachstelle innert 30 Tagen nach erfolgtem
+Zuschlag die Mitgliederliste ein.
 1)
 
 BGS 626.11.
 
-GS 91, 296
+GS 2017, 46
 
 1
 
 626.12
-c)
-
-Art und Weise der Erledigung von Streitigkeiten unter den Pächtern.
-Das zuständige Departement gibt den Pachtgesellschaften auf
-Wunsch einen Muster-Gesellschaftsvertrag ab.
+Ein- und Austritte aus dem Jagdverein sowie Wohnsitzänderungen sind
+der Fachstelle innert 30 Tagen nach Bekanntwerden der Änderung zu melden.
 2
-Scheidet ein Mitglied einer Pachtgesellschaft aus, bleibt der Pachtvertrag
-mit den übrigen Mitgliedern in Kraft.
-3
-Als Reviere von geringem Flächeninhalt im Sinne von § 6 Absatz 3 JG gelten solche mit einem Waldanteil von weniger als 200 ha. Pächter solcher
-Reviere dürfen sich an einem weiteren Jagdrevier beteiligen.
+
+1.2 Verpachtung
 § 4
-
-Versteigerung
-(§ 7 JG)
+Revierschätzungskommission
 1
-Die Versteigerung der Jagdreviere ist unter Angabe der Steigerungs- und
-Pachtbedingungen im Amtsblatt bekanntzumachen.
-2
-Erfolgt bei der Steigerung eines Reviers kein Angebot, kann eine zweite
-Steigerung angeordnet werden. Wird auch hier kein Angebot gemacht,
-kann das Revier freihändig vergeben oder für die Jagd so lange geschlossen werden, bis eine Verpachtung möglich wird. In letzterem Fall regelt die
-Jagdverwaltung die Jagdaufsicht.
-3
-Das Forst-Departement kann Steigerungsangebote einer Interessengruppe auf mehr als zwei Reviere als rechtsmissbräuchlich zurückweisen.
+Die Revierschätzungskommission besteht aus sieben Mitgliedern und wird
+vor jeder Versteigerung der Jagdreviere für die Dauer der Revierbewertung durch den Regierungsrat neu gewählt.
 § 5
-
-Pachtzins und Ende der Pacht
-(§§ 8 und 9 JG)
+Öffentliche Versteigerung der Jagdreviere
 1
-Der Zuschlag für ausserkantonale Pächter wird pauschal für das ganze
-Pachtjahr erhoben. Bei vorzeitigem Austritt besteht kein Anspruch auf
-Rückvergütung.
-2
-Erlischt die Pacht aus einem in § 9 Absatz 2 JG genannten Grund, haften
-die Pächter dem Kanton für entstandenen Schaden (wie Kosten für neue
-Verpachtung, Ausfall an Pachtzins usw.).
-
-3. Jagdberechtigung
+Die öffentliche Versteigerung der Jagdreviere ist unter Angabe der Steigerungs- und Pachtbedingungen im Amtsblatt bekanntzumachen.
 § 6
-
-Jägerprüfung und Jagdausweise
-(§ 10 JG)
+Jagdpachtvertrag
 1
-Die Bestimmungen für die Jagdprüfung richten sich nach der Jagdprüfungsverordnung vom 11. Juni 20121).*
+Das Departement stellt für alle Jagdvereine einen einheitlichen Jagdpachtvertrag aus.
 2
-Jagdpässe und Jagdkarten enthalten die Personalien des Inhabers und die
-Angaben über Ort und Dauer der Gültigkeit. Auf den Jagdkarten ist zu
-vermerken, ob der Inhaber ermächtigt ist, die Jagd allein oder in Begleitung eines Pächters oder Jagdaufsehers auszuüben.
-3
-Jagdgästen, die in einem anderen Kanton oder im Ausland jagdberechtigt sind und die keinen Ausweis über eine bestandene anerkannte Jägerprüfung erbringen, können jährlich höchstens drei Tagesjagdpässe oder
-ein Wochenjagdpass abgegeben werden.
-4
-Für nicht oder nur teilweise benützte Jagdausweise besteht kein Anspruch auf Rückvergütung von Gebühren.
+Der Jagdpachtvertrag enthält die genaue Festlegung der Reviergrenze.
+§ 7
+Pachtzins
+1
+Der Pachtzins ist alljährlich bis 15. Dezember für das nachfolgende Kalenderjahr zu entrichten.
+2
+Der Pachtzins kann ermässigt werden, wenn die Jagd auf mindestens
+zehn Prozent der bejagdbaren Waldfläche eingeschränkt ist und diese Einschränkung mindestens drei Jahre anhält.
+
+2. Jagdberechtigung
+2.1 Jagdprüfung
+§ 8
+Jagdlehrgang und Jagdprüfung
+1
+Der Jagdlehrgang und die Jagdprüfung richten sich nach den Bestimmungen der Jagdprüfungsverordnung (JaPV) vom 2. Mai 20171).
+§ 9
+
+Anerkennung ausserkantonaler und ausländischer Jagdfähigkeitsausweise
+1
+Es werden alle Jagdfähigkeitsausweise aus der Schweiz anerkannt.
+2
+Jagdfähigkeitsausweise aus Deutschland, Österreich und dem Fürstentum
+Liechtenstein werden als gleichwertig anerkannt, sofern die betreffende
+Person den Nachweis erbringt, dass sie mindestens zwei Jahre im betreffenden Land Wohnsitz gehabt hat.
 
 1)
 
@@ -124,1265 +115,933 @@ Für nicht oder nur teilweise benützte Jagdausweise besteht kein Anspruch auf R
 BGS 626.15.
 
 626.12
-§ 7
-
-Versicherung
-(§ 14 JG)
-1
-Die Jagdberechtigten haben sich bei Bezug der Jagdausweise über genügenden Versicherungsschutz auszuweisen.
-2
-Das zuständige Departement schliesst für nichtversicherte Jagdausübende
-eine Kollektivversicherung ab. Die entsprechenden Versicherungsprämien
-und der mit diesem Aufwand verbundene Auslagenersatz werden bei der
-Abgabe der Jagdpässe erhoben.*
-3
-Der Kanton haftet nicht für fehlenden Versicherungsschutz.
-
-4. Ausübung der Jagd
-§ 8
-
-Grundsätze
-(§§ 2 und 15 JG)
-1
-Die Pachtgesellschaften und die Jagdberechtigten sind gehalten, durch
-jagdliche Eingriffe und hegerische Massnahmen zum Schutz ausreichender
-Lebensräume von Wildtieren und Vögeln, zum Schutz bedrohter Tierarten
-und zur Erhaltung der Artenvielfalt der einheimischen Tier- und Pflanzenwelt beizutragen. Dazu gehören insbesondere:1)
-a)
-die möglichst exakte Erfassung der Wildbestände in den Revieren;
-b)
-eine darauf abgestützte Jagdplanung, die die forstlichen, landwirtschaftlichen und naturschützerischen Anliegen einbezieht, den
-Schutz der nicht jagdbaren Tiere ermöglicht und eine angemessene
-jagdliche Nutzung der Wildbestände erlaubt;
-c)
-die kartographische Festlegung von besonders wertvollen Lebensräumen und Ruhezonen für Wildtiere und Vögel und von empfindlichen Waldstandorten und entsprechende Schutzmassnahmen von
-Störung;
-d)* Kirrungen, Wild- und Ablenkfütterungen sind möglichst zurückhaltend zu betreiben. Die Jagd und Fischerei kann Kirrungen, Wild- und
-Ablenkfütterungen einschränken oder ganz verbieten.
-Die Ausübung der Jagd und die Hegemassnahmen der Pachtgesellschaften
-sind auf diese Grundlagen auszurichten.
-2
-Pachtgesellschaften und Jagdberechtigte arbeiten in diesen Belangen mit
-der Jagdverwaltung, der Forst- und Landwirtschaft und dem Naturschutz
-zusammen. Sie unterstützen auf freiwilliger Basis entsprechende Bemühungen dieser Kreise und beteiligen sich an Erhebungen und Untersuchungen, die praxisorientierten, wildbiologischen und ornithologischen Forschungsarbeiten im Sinne von § 38 JG dienen.
-§ 9
-
-Jagdbetrieb
-(§ 15 JG)
-1
-Die Schussabgabe aus und ab Motorfahrzeugen und Booten ist untersagt.
-2
-Die Verwendung von Motorfahrzeugen zur Ausübung der Jagd ist auf ein
-Mindestmass zu beschränken. Ausserhalb der Jagdtage ist ihr Einsatz im
-Revier für Hegearbeiten, Wildzählungen , Abtransport von erlegtem Wild
-und Kontrollfahrten der Jagdaufsicht zulässig; für Kontrollfahrten ist das
-Motorfahrzeug zu kennzeichnen.
-1)
-
-Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-
+Das Departement kann die Jagdfähigkeitsausweise weiterer Länder anerkennen, wenn der Nachweis erbracht wird, dass der Ausbildungslehrgang
+und die Jagdprüfung vergleichbar sind.
 3
 
-626.12
-Die Ausübung der Beizjagd bedarf einer besonderen Bewilligung der
-Jagdverwaltung.
-3
-
+2.2. Jagdpässe
 § 10
-
-Jagdaufsicht
-(§ 16 JG)
+Jagdpass; Berechtigung
 1
-Jede Pachtgesellschaft hat mindestens einen Jagdaufseher anzustellen. In
-grossen Revieren oder bei besonderen Verhältnissen kann das zuständige
-Departement die Pachtgesellschaften verpflichten, mehrere Jagdaufseher
-zu bestellen. Diese können zugleich Revierpächter sein.*
+Der Jagdpass berechtigt zur Jagdausübung in den gepachteten Jagdrevieren oder auf Einladung von Jagdvereinen in deren Jagdrevieren.
 2
-Die Pachtgesellschaften regeln das Anstellungsverhältnis und die Entschädigung der Jagdaufseher. Die Jagd und Fischerei bestätigt die Anstellung
-der Jagdaufseher durch Abgabe eines Ausweises für die Jagdpolizei.*
+Berechtigt zum Bezug eines Jagdpasses sind Personen, die:
+a)
+handlungsfähig sind;
+b)
+einen anerkannten Jagdfähigkeitsausweis haben;
+c)
+eine Jagdhaftpflichtversicherung haben;
+d)
+einen gültigen Treffsicherheitsnachweis haben;
+e)
+nicht von der Jagd gemäss § 11 JaG1) ausgeschlossen sind.
 3
-Jagdaufseher, die ihren gesetzlichen Pflichten nicht nachkommen oder
-sich als ungeeignet erweisen, sind auf Weisung des zuständigen Departementes zu entlassen.*
+Der Jagdpass wird abgegeben als:
+a)
+Jagdpass für Mitglieder eines Jagdvereins;
+b)
+Jagdpass für Jagdaufsichtsorgane;
+c)
+Tages- oder Jahresjagdpass für Gäste;
+d)
+Jagdlehrpass.
 4
-Der Regierungsrat legt in einem Pflichtenheft Aufgaben und Befugnisse
-der Jagdaufseher für diejenigen Bereiche fest, in denen sie im staatlichen
-Auftrag jagdpolizeiliche Funktionen ausüben. Übernehmen sie freiwillig
-zusätzliche Aufgaben, z.B. im Interesse des Naturschutzes, sind sie vom
-Kanton zu entschädigen.
+Kandidierende für die Jagdprüfung mit bestandener praktischer Jagdprüfung können einen Jagdlehrpass beziehen. Er berechtigt zur begleiteten
+Ausübung der Jagd als Jagdgast in einem Jagdrevier.
 § 11
-
-Jagdbare Tierarten und Schonzeiten
-(§ 17 JG)
+Jagdpass; Bezug
 1
-Die jagdbaren Arten und Schonzeiten werden für das ganze Gebiet des
-Kantons wie folgt festgelegt:
-a)
-Rothirsch, Damhirsch, Sikahirsch und Mufflon: 1. Februar - 31. Juli.
-(Die Jagd darf nur mit der Kugel ausgeübt werden. Für den
-Rothirsch erstellt die Jagd und Fischerei einen jährlichen Abschussplan. Alle Abschüsse sind vor der Verwertung der Tiere meldepflichtig. Tiere, die nicht den Vorgaben im Abschussplan entsprechen,
-werden durch die Jagd und Fischerei entschädigungslos
-eingezogen);
-b)
-Wildschwein: 1. Februar - 30. Juni. (Die Jagd darf nur mit der Kugel
-oder Flintenlaufgeschoss ausgeübt werden);
-c)*
-Rehbock, Schmalreh und nicht laktierende Rehgeiss: 1. Januar 30. April. (Vom 1. Mai - 30. September und vom 16. - 31. Dezember
-darf die Jagd nur mit der Kugel und auf Ansitz und Pirsch ausgeübt
-werden);
-d)
-Rehgeiss und Rehkitz: 1. Januar - 30. September. (Vom 16.-31. Dezember darf die Jagd nur mit der Kugel und auf Ansitz und Pirsch
-ausgeübt werden);
-e)*
-Gamswild: 1. Januar - 31. Juli. (Die Jagd darf nur mit der Kugel und
-auf Ansitz und Pirsch ausgeübt werden);
-f)
-Feldhase und Wildkaninchen: 1. Januar - 30. September;
-g)
-Fuchs: 1. März - 15. Juni;
-h)
-Dachs: 16. Januar - 15. Juni;
-i)
-Edelmarder und Steinmarder: 16. Februar - 31. August;
-k)
-Ringeltaube, Türkentaube und Nebelkrähe: 16. Februar – 31. Juli;
-l)
-Kolkrabe: 1. Januar – 31. Juli;
-m)
-Fasanenhähne: 1. Februar – 31. August;
-4
-
-626.12
-n)*
-
-Stockente, Reiherente, Tafelente, Blässhuhn und Kormoran: 1. Januar - 31. August. (Die Verwendung von Bleischrot für die Wasservogeljagd ist verboten).
-o)* …
+Das Departement stellt die Jahresjagdpässe aus.
 2
-Während des ganzen Jahres dürfen gejagt werden:*
-a)
-Marderhund, Waschbär und verwilderte Hauskatze;
-b)
-Rabenkrähe, Elster, Eichelhäher und verwilderte Haustaube.
+Die Jagdvereine können bei der Fachstelle gebührenpflichtige Tagesjagdpässe beziehen und diese jagdberechtigten Gästen abgeben. Diese Tagesjagdpässe sind nur gültig, wenn vor Jagdbeginn alle verlangten Angaben
+mit Kugelschreiber wahrheitsgetreu eingetragen worden sind.
 3
-…*
+Beim Bezug eines Jagdpasses bestätigt der Inhaber oder die Inhaberin mit
+der Unterschrift auf dem Jagdpass, dass er oder sie alle Voraussetzungen
+für den Bezug eines Jagdpasses gemäss § 10 Absatz 2 erfüllt.
 § 12
-
-Jagdwaffen
-(§ 18 JG)
+Jagdpass; Gültigkeit
 1
-Als Jagdwaffen dürfen verwendet werden: ein- und mehrläufige Kugelgewehre, kombinierte Waffen mit ein oder zwei Kugelläufen, ein- und
-zweiläufige Flinten. Halbautomatische Waffen mit mehr als zwei Patronen,
-automatische sowie zum Zwecke der Verheimlichung konstruierte Schusswaffen sind verboten.
+Jagdpässe für Mitglieder und Jagdaufsichtsorgane eines Jagdvereins können für die Dauer einer Pachtperiode ausgestellt werden.
 2
-Für Jagdkugelpatronen gelten folgende Anforderungen:*
-Wildart
-
-Minimalenergie/E in
-Joule
-Hirsch- und Schwarzwild 2000
-Gamswild
-1500
-Rehwild
-1000
-Feldhase, Wildkanin450
-chen, Fuchs, Dachs,
-Waschbär, Marderhund
-und verwilderte Hauskatze
-Übrige jagdbare Tiere
-100
-
-bei Distanz in m
-200
-150
-100
-100
-
-50
-
-Gewehre mit Schrotläufen von grösserem Kaliber als 12 dürfen nicht verwendet werden.
+Inhaber und Inhaberinnen eines Jagdpasses gemäss Absatz 1 bestätigen
+mit der Bezahlung der jährlichen Jagdpassgebühr, dass sie die Voraussetzungen für den Bezug eines Jagdpasses im Folgejahr gemäss § 10 Absatz 2
+erfüllen.
+3
+Jagdlehrpässe werden für höchstens zwei Jahre ausgestellt und verlieren
+ihre Gültigkeit mit Bestehen der Jagdprüfung.
 4
-Für den Fangschuss aus naher Distanz auf verletztes oder krankes Wild
-sind Faustfeuerwaffen erlaubt. Für Wild, das nur mit der Kugel erlegt werden darf, ist der Fangschuss mit Schrot verboten. Für das Abfangen von
-Wild ist der Einsatz von geeigneten blanken Waffen erlaubt, sofern Sicherheits- und Tierschutzgründe dies erfordern. Das Abfangen ist nur mit Kammerstich erlaubt.*
-5
-Die Jagd und Fischerei kann die Verwendung von verbotenen Hilfsmitteln
-gemäss Artikel 3 JSG bewilligen, wenn die Voraussetzungen von Artikel 3
-JSV erfüllt sind.*
+Jahresjagdgäste der Jagdvereine müssen einen Solothurner Jahresjagdpass besitzen.
+
+1)
+
+BGS 626.11.
+
 3
 
+626.12
+Als Tagesjagdpass werden alle zum Zeitpunkt der Jagdausübung gültigen
+Jagdpässe und Jagdpatente aus der Schweiz anerkannt.
+6
+Der Jagdpass oder das Jagdpatent sowie der Treffsicherheitsnachweis
+müssen auf der Jagd mitgeführt und auf Verlangen den Jagdaufsichtsorganen vorgewiesen werden.
 5
 
-626.12
 § 13
-
-Hundehaltung und Verhaltensregeln
-(§ 19 JG)
+Begehungskarten für Jagdgäste
 1
-Jede Pachtgesellschaft hat der Jagd und Fischerei einen geprüften
-Schweisshund und dessen Führer bekannt zu geben. Ein geprüfter
-Schweisshund und dessen Führer dürfen bei höchstens drei Pachtgesellschaften als offizielles Gespann gemäss § 19 Absatz 1 JG gemeldet werden.
-Der gemeldete Schweisshundeführer muss im Kanton Solothurn jagdberechtigt sein. Anerkannt werden alle nach den Richtlinien der Schweizerischen Kynologischen Gesellschaft durchgeführten Schweisshundeprüfungen oder gleichwertige Prüfungen ausländischer Jagdhundeorganisationen.*
+Jagdgäste, die nicht in Begleitung eines Mitglieds des Jagdvereines jagen,
+müssen eine Begehungskarte des Jagdvereins mitführen.
 2
-Für Treibjagden in der Zeit vom 1. Oktober bis zum 15. Dezember dürfen
-ausser Stöberhunden, Laufhunden und Bracken nur Jagdhunde mit einer
-Widerristhöhe bis 42 cm verwendet werden. Für die Schweiss-, Apportierund Vorsteharbeit sowie für die Raubwildjagd dürfen alle geeigneten
-Jagdhunderassen verwendet werden.*
+Auf der Begehungskarte sind die berechtigte Person und die Zeitperiode
+zu vermerken, während welcher die Jagd ohne Begleitung ausgeübt werden darf.
 3
-…*
-4
-Herrenlos herumstreifende und wildernde Hunde, die nicht eingefangen
-werden können, dürfen von den Organen der Jagdaufsicht und den Jagdberechtigten ohne Entschädigungsfolgen abgeschossen werden,
-a)
-wenn sie für das Wild eine unmittelbare Gefahr darstellen, oder
-b)
-wenn deren Eigentümer nicht bekannt sind oder nicht sofort festgestellt und verwarnt werden können, oder wenn die Verwarnung der
-Eigentümer erfolglos geblieben ist.
-5
-Wildernde Katzen dürfen von den Organen der Jagdaufsicht und den
-Jagdberechtigten entschädigungslos abgeschossen werden.
-§ 14*
-
-Jagdstatistik
-(§ 20 JG)
+Begehungskarten werden den Jagdvereinen von der Fachstelle unentgeltlich abgegeben.
+§ 14
+Treffsicherheitsnachweis
 1
-Dem zuständigen Departement sind die jährlichen Abschuss- und Fallwildzahlen lückenlos auf den offiziellen Statistikformularen zu melden.
-Weitere Meldungen, insbesondere für die Bestandeserfassung, sind gemäss
-Weisungen der Jagd und Fischerei zu erstatten.
+Der Treffsicherheitsnachweis muss nach dem eidgenössischen Standard
+und in einer dafür anerkannten Jagdschiessanlage erfüllt werden.
+2
+Der Treffsicherheitsnachweis muss jedes Jahr erbracht werden. Er ist gültig bis Ende des folgenden Kalenderjahres.
+3
+Ausländische Treffsicherheitsnachweise können vom Departement anerkannt werden, sofern der Nachweis der Gleichwertigkeit erbracht wird.
 
-5. Einschränkungen in der Jagdausübung
+3. Jagdplanung, Jagdbetrieb und Jagdaufsicht
+3.1. Jagdbare Wildtierarten und Jagdzeiten
 § 15
-
-Jagdbanngebiete und Vogelschutzreservate
-(§ 22 JG)
+Jagdbare Wildtierarten und Jagdzeiten
 1
-Die ständigen Jagdbanngebiete sind im Anhang zu dieser Verordnung
-niedergelegt.
+Die jagdbaren Wildtierarten und Jagdzeiten sind im Anhang 1 aufgeführt.
 2
-Bezeichnet der Regierungsrat während der Pachtperiode weitere Jagdbanngebiete, kann das zuständige Departement den Pachtzins entsprechend reduzieren.*
+Erlegte laktierende Muttertiere, welche gemäss Anhang 1 geschützt sind,
+müssen innerhalb von 24 Stunden der Fachstelle gemeldet werden. Das Gesäuge ist unverändert am Tierkörper zu belassen.
 3
-Für die Jagdaufsicht in Jagdbanngebieten kann die Jagd und Fischerei geeignete Personen im Nebenamt bestellen und deren Rechte, Pflichten und
-Entschädigungen festlegen.*
+Mit Halsband markierte jagdbare Wildtiere sind gemäss § 17 Absatz 1
+Buchstabe d JaG1) geschützt und dürfen nicht erlegt werden.
 4
-Für Wildschäden im Sinne von § 35 JG, die in Jagdbanngebieten entstehen, haftet ausschliesslich der Kanton.
-
-6
-
-626.12
+Das Departement kann die Jagdzeiten für Rothirsch und Gämse bei der
+revierübergreifenden Jagdplanung ändern.
 § 16
-
-Schutz vor Störung
-(§ 23 JG)
+Verlängerte Jagdzeit
 1
-Die für den Schutz wildlebender Säugetiere und Vögel gültigen Vorkehren und Verhaltensmassregeln vor Störung werden vom Regierungsrat in
-einer besonderen Verordnung festgelegt.
-§ 17
-
-Einfangen ausgebrochener Tiere
-(§ 25 JG)
-1
-Tiere, welche aus Gehegen ausgebrochen sind und innerhalb von 5 Tagen
-nicht eingefangen werden können, dürfen von den Jagdberechtigten entschädigungslos abgeschossen werden.
-§ 18*
-
-Verbot der Sonntags- und Nachtjagd
-(§ 26 JG)
-1
-Die Jagdausübung zur Nachtzeit auf Schwarzwild, Dachs, Fuchs und Marder ist gestattet. Das zuständige Departement kann in besonderen Fällen
-die Verwendung von künstlichen Lichtquellen für die Nachtjagd gestatten.
-
-6. Verhütung von Wildschaden
-§ 19
-
-Grundsätze
-(§ 31 JG)
-1
-Wildschäden soll durch eine den örtlichen Verhältnissen angepasste waldbauliche Gestaltung der Lebensräume und einen diesen Lebensräumen
-entsprechenden Wildbestand verhütet werden.
-§ 20
-
-Schutz von Kulturen, Viehbeständen und Wald
-(§ 33 JG)
-1
-Einzäunungen in Wäldern werden auf Vorschlag der zuständigen Kreisförster vom Kantonsforstamt nach Anhörung der Pachtgesellschaften angeordnet. Gegen Verfügungen des Kantonsforstamtes kann Beschwerde
-beim zuständigen Departement erhoben werden.*
-2
-An die Kosten zur Verhütung von Wildschäden in Wäldern und Obstertragsanlagen werden aus dem Jagdfonds für ein Schutzobjekt nur einmalige Beiträge ausgerichtet.*
-§ 20bis* Beiträge an Massnahmen für Obstertragsanlagen
-(§ 33 Abs. 2 JG)
-1
-Beiträge werden zum Schutz von Nieder- und Halbstammanlagen geleistet, wenn
+Das Departement kann verlängerte Jagdzeiten verfügen, insbesondere:
 a)
-die Zentralstelle für Obst- und Gemüsebau die Anlage begutachtet
-und ihre Zustimmung vor Beginn der Arbeiten erteilt hat;
+wenn die Abschusspläne während der ordentlichen Jagd nicht erfüllt
+werden konnten;
 b)
-die rechtskräftige Baubewilligung der zuständigen Behörde für die
-Einzäunung vorliegt;
+für die Bekämpfung von Tierseuchen;
 c)
-die Obstertragsanlage eine Mindestgrösse von 20 a aufweist;
+zur Verhütung von grossen Wildschäden;
+1)
+
+4
+
+BGS 626.11.
+
+626.12
 d)
-das verwendete Einzäunungsmaterial für mindestens 20 Jahre
-Schutz bietet.
+e)
 
-7
+zugunsten des Arten- und Lebensraumschutzes;
+auf Antrag eines Jagdvereins.
 
-626.12
-Die Beitragsleistung umfasst die effektiven Materialkosten, maximal jedoch 8 Franken pro Laufmeter Einzäunung oder die Kosten für Einzelschutzmassnahmen.
+3.2. Jagd- und Abschussplanung
+§ 17
+Grundsätze der Jagdplanung
+1
+Die Jagd ist so zu planen, dass gesunde, den örtlichen Verhältnissen angepasste und natürlich strukturierte Wildtierbestände erhalten und eine
+nachhaltige Nutzung derselben sichergestellt sind.
+2
+Das Departement legt für alle jagdbaren Huftierarten die Grundsätze der
+Jagdplanung im Rahmen der bundesrechtlichen Vorgaben fest.
 3
-Einzelschutzmassnahmen werden nur vergütet, wenn die Kosten dafür
-geringer sind als die Beiträge an die Einzäunung der ganzen Anlage.
-2
-
-§ 20ter* Massnahmen im Wald (§ 33 Abs. 3 JG)
+Die Fachstelle koordiniert die Jagdplanung für die einzelnen Huftierarten
+soweit erforderlich mit den Nachbarkantonen.
+§ 18
+Abschussplan für Reh und Wildschwein
 1
-Beiträge für Wildschadenverhütungsmassnahmen aus dem Jagdfonds
-können geleistet werden, wenn die Massnahmen durch den kantonalen
-Forstdienst verfügt und kontrolliert werden und es sich ausschliesslich um
-standortgerechte einheimische Baumarten handelt.
+Die Jagdvereine erstellen jährlich einen Abschussplan für Reh und Wildschwein nach Geschlechts- und Altersklassen und reichen diesen der Fachstelle ein.
 2
-Für Einzäunungen im Wald werden pro Laufmeter 4 Franken geleistet.
-Für mechanische Einzelschutzmassnahmen werden pauschal 3 Franken pro
-Baum und für chemische Einzelschutzmassnahmen pauschal 1 Franken pro
-Baum vergütet.
+Befindet sich ein Jagdrevier in einer Zone mit problematischen oder untragbaren Wildschäden im Wald, muss der Abschussplan für das Reh in Zusammenarbeit mit dem zuständigen Revierförster oder der zuständigen
+Revierförsterin erstellt werden.
 3
-Zäune und Einzelschutzvorrichtungen sind nach erfolgter Genehmigung
-durch den kantonalen Forstdienst zu entfernen, wenn die forstlich erwünschten Baumarten nicht mehr gefährdet sind.
-§ 20quater* Unterhalt und Entfernen der Vorrichtungen
+Entspricht der eingereichte Abschussplan nicht den Vorgaben gemäss §
+17 Absatz 2 oder konnten sich der Jagdverein und der zuständige Revierförster oder die zuständige Revierförsterin über den Abschussplan für das
+Reh nicht einigen, verfügt das Departement den Abschussplan.
+§ 19
+Abschussplan für Rothirsch und Gämse
 1
-Die Eigentümer des Waldes und der Obstertragsanlagen sind für den Unterhalt von Einzäunungen und Einzelschutzmassnahmen sowie für das
-fachgerechte Entfernen der Vorrichtungen bei Wegfall der Schutzgründe
-verantwortlich.
-§ 20quinquies* Beitrag der Pachtgesellschaften
-(§ 33 Abs. 4 JG)
-1
-Die Pachtgesellschaften sind vorgängig anzuhören, wenn Schutzmassnahmen angeordnet werden müssen.
+Die Fachstelle teilt den Kanton in Wildräume für Rothirsch und Gämse
+ein.
 2
-Der Anteil der Pachtgesellschaften beträgt 50%.
+Die Jagdvereine organisieren sich innerhalb dieser Wildräume in Hegegemeinschaften.
 3
-Der Anteil kann herabgesetzt werden, wenn eine Jagdgesellschaft im
-Vergleich mit ähnlichen Fällen übermässig hohe Beiträge zu leisten hätte
-oder wenn Massnahmen wegen Naturereignissen, wie Schneedruck und
-Windfall, nötig sind.
-4
-Einzäunungen sind beitragspflichtige Schutzmassnahmen im Wald.*
-§ 21*
-
-Selbsthilfemassnahmen
-(§ 34 JG)
-1
-Selbsthilfemassnahmen sind zulässig gegen Dachse, Füchse, Marder, Rabenkrähen, Elstern, Eichelhäher, Feld- und Haussperlinge, Stare, Wacholderdrosseln und Amseln. Als Hilfsmittel dürfen die gemäss § 12 hievor erlaubten Jagdwaffen und die Kastenfalle verwendet werden.
-2
-Die Selbsthilfemassnahmen sind nur innerhalb von Gebäuden und im Umkreis von 50 Metern von Wohnhäusern oder landwirtschaftlich genutzten
-Gebäuden zulässig. Für Massnahmen ausserhalb von Gebäuden ist eine Bewilligung nötig.
-3
-Für Grundeigentümer und Pächter von landwirtschaftlich anerkannten
-Betrieben ist der Abschuss und der Fang von Vögeln gemäss Absatz 1 hievor auf den von ihnen bewirtschafteten landwirtschaftlichen Flächen mit
-Bewilligung erlaubt.
-4
-Sie dürfen die Sicherheit von Personen und Eigentum nicht gefährden.
-8
-
-626.12
-§ 21bis* Bewilligungen für Selbsthilfemassnahmen
-1
-Bewilligungen werden von der Jagd und Fischerei ausgestellt.
-2
-Sie sind maximal 3 Jahre gültig.
-§ 21ter* Haftung
-1
-Grundeigentümer und Pächter haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
-
-7. Vergütung von Wildschaden*
-§ 22
-
-Entschädigungspflicht von Kanton und Pachtgesellschaften
-(§ 36 JG)
-1
-Wildschäden an landwirtschaftlichen Kulturen und Wald werden zu
-100%, bei Nutztieren zu höchstens 80% entschädigt.
-2
-Für Schäden unter 200 Franken und für Schäden, die anderweitig (z.B.
-durch Versicherung) gedeckt sind, entfällt die Entschädigungspflicht.
-§ 23* Voraussetzung der Entschädigung
-1
-Wildschaden ist nur zu entschädigen, wenn dieser vorgängig der Jagd
-und Fischerei gemeldet und durch einen vom zuständigen Departement
-bezeichneten Sachverständigen eingeschätzt wurde.
-2
-Die Meldepflicht ist auch mit der direkten Benachrichtigung des Sachverständigen erfüllt.
-3
-Der Sachverständige entscheidet über den Zeitpunkt der obligatorischen
-Abschätzung des Schadens.
-§ 23bis* Ermittlung der Entschädigung
-1
-Die Schadenabschätzung erfolgt nach anerkannten Richtlinien der Verbände der Land- und Forstwirtschaft.
-2
-Sind Verhütungsmassnahmen nur unvollständig oder unzweckmässig getroffen worden, kann eine reduzierte Entschädigung ausgesprochen werden.
-3
-Unrechtmässig bezogene Vergütungen sind zurückzuerstatten.
-§ 23ter* Wildschadenprotokoll
-1
-Die Sachverständigen verfassen über jeden Schadenfall zuhanden der
-Jagd und Fischerei ein Protokoll. Darin sind alle relevanten Kenndaten für
-die Auszahlung eines Wildschadens enthalten.
-2
-Das Protokoll ist vom Geschädigten, dem Sachverständigen und wenn
-Rückgriff auf eine Pachtgesellschaft in Frage kommt, auch von einem Vertreter des Jagdreviers zu unterzeichnen.
-
-8. Information, Bildung und Forschung*
-§ 24*
-
-Massnahmen
-(§ 38 JG)
-1
-Beitragsgesuche sind bei der Jagd und Fischerei einzureichen.
-9
-
-626.12
-9. Finanzielles*
-§ 25*
-
-Verwendung des Jagdfonds
-(§ 40 JG)
-1
-Auf Leistungen aus dem Jagdfonds besteht kein Rechtsanspruch.
-2
-Beiträge aus dem Jagdfonds gemäss § 40 Absatz 3 JG werden einzig im
-nachstehenden Verfahren gewährt.
-§ 25bis* Beitragsgesuche
-1
-Leistungen aus dem Jagdfonds werden nur auf Gesuch hin bewilligt. Beitragsgesuche haben mindestens Angaben zu Zweck und Budget des
-Projektes zu enthalten, für welches Leistungen aus dem Jagdfonds beantragt werden.
-2
-Das zuständige Departement kann für die Beitragsgesuche Richtlinien erarbeiten.
-3
-Beitragsgesuche müssen bis Ende März des dem Rechnungsjahr vorausgehenden Jahres beim zuständigen Departement eingehen.
-§ 25ter* Beitragszusicherung
-1
-Die Prüfung der Beitragsgesuche erfolgt durch das zuständige Departement nach Massgabe von Artikel 1 Absatz 1 des Bundesgesetzes vom 20.
-Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel1).
-2
-Wird einem Gesuch entsprochen, so verfügt das zuständige Departement
-eine Beitragszusicherung. Diese Zusicherung kann mit Auflagen und Bedingungen verknüpft werden.
-3
-Kann einem Gesuch nicht entsprochen werden, so verfügt das zuständige
-Departement die Ablehnung mit summarischer Begründung.
-§ 25quater* Beitragszahlungen
-1
-Wer eine Beitragszusicherung erhalten hat, muss bis 1. Dezember des laufenden Rechnungsjahres dem zuständigen Departement einen Rechenschaftsbericht und die Schlussabrechnung des beitragsberechtigten
-Projektes einreichen. Werden diese Unterlagen nicht eingereicht, verwirkt
-die Beitragszusicherung nach einmaliger Anmahnung.
-2
-Die Auszahlung der zugesicherten Beiträge aus dem Jagdfonds erfolgt sofort nach Prüfung der Unterlagen gemäss Absatz 1 durch das zuständige
-Departement.*
-3
-Missbräuchlich oder für andere Zwecke verwendete Beiträge sind zurückzuerstatten.
-
-1)
-
-10
-
-SR 922.0.
-
-10. Strafbestimmungen*
-
-626.12
-
-§ 26
-
-Strafrahmen
-(§ 41 JG)
-1
-Widerhandlungen gegen diese Verordnung werden mit Haft oder Busse
-bis 20’000 Franken bestraft.
-
-11. Vollzug des Gesetzes*
-§ 27*
-
-Vollziehende Behörden
-(§ 43 JG)
-1
-Zuständiges Departement für den Vollzug der eidgenössischen und
-kantonalen Vorschriften über das Jagdwesen ist das Volkswirtschaftsdepartement, zuständige Dienststelle ist die Abteilung Jagd und Fischerei. Diese
-erteilt auch die in dieser Verordnung vorgesehenen Bewilligungen.
-§ 28
-
-Jagdkommission
-(§ 44 JG)
-1
-Die Jagdkommission besteht aus 7 Mitgliedern.
-2
-Der Vorsteher des Volkswirtschaftsdepartementes führt den Vorsitz.*
-3
-Bei der Wahl der Kommission sind die Interessen der Jagdberechtigten,
-der Land- und Forstwirtschaft und des Natur- und Vogelschutzes zu berücksichtigen.
-4
-Der Regierungsrat kann weitere fachbezogene Kommissionen ernennen.
-
-12. Übergangs- und Schlussbestimmungen*
-§ 29
-
-Inkrafttreten und Aufhebung bisherigen Rechts
-(§ 47 JG)
-1
-Diese Verordnung tritt mit Publikation im Amtsblatt in Kraft. Vorbehalten ist das Einspruchsrecht des Kantonsrates.
-2
-Die hievor genannten Anhänge über die Jagdreviere und die Jagdbanngebiete bilden integrierenden Bestandteil dieser Verordnung.
-3
-Mit dem Inkrafttreten dieser Verordnung ist die Vollziehungs-Verordnung zum Gesetz über Jagd und Vogelschutz vom 1. Dezember 1964 1) mit
-den seitherigen Änderungen sowie alle damit im Zusammenhang stehenden Verordnungen, Reglemente, Instruktionen und Regierungsratsbeschlüsse aufgehoben.
-4
-Aufgehoben sind insbesondere auch:
+Die Hegegemeinschaften sind insbesondere zuständig für:
 a)
-die Verordnung des Regierungsrates über die Jägerprüfung vom
-28. Februar 19732);
+die koordinierte Erfassung der Rothirsch- und Gämsbestände;
 b)
-die Verordnung des Regierungsrates über die Prüfung von Schweisshunden vom 28. Februar 19733);
-1)
-2)
-3)
-
-GS 83, 139.
-GS 86, 41.
-GS 86, 45.
-
-11
-
-626.12
+das Einreichen eines Antrages für den Abschussplan in ihrem
+Wildraum nach Tierart, Geschlechts- und Altersklassen an die Fachstelle zwecks Koordination gemäss Absatz 4;
 c)
-d)*
-e)*
-
-die Verordnung des Regierungsrates über die Vergütung von Wildschäden vom 16. April 19844);
-das Jagdverbot für Iltis vom 7. September 1979;
-Richtlinie des Regierungsrates betreffend Selbsthilfemassnahmen
-und Abschussbewilligungen für Grundeigentümer vom 10. Januar
-1998.
-
-Die Einspruchsfrist ist am 17. Juli 1989 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 20. Juli 1989.
-
-4)
-
-12
-
-GS 89, 461.
-
-626.12
-* Änderungstabelle - Nach Beschluss
-Beschluss
-13.07.1990
-13.07.1990
-13.07.1990
-13.07.1990
-24.06.1997
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-26.10.1999
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-
-Inkrafttreten
-25.10.1990
-25.10.1990
-25.10.1990
-25.10.1990
-01.09.1997
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.01.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-
-Element
-§ 20 Abs. 2
-§ 20bis
-§ 20quater
-§ 20quinquies
-§ 11 Abs. 1, e)
-§ 11 Abs. 1, n)
-§ 11 Abs. 1, o)
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 13 Abs. 2
-§ 25
-§ 25bis
-§ 25ter
-§ 25quater
-§ 25quater Abs. 2
-§ 1 Abs. 2
-§ 2 Abs. 2
-§ 3 Abs. 1
-§ 7 Abs. 2
-§ 8 Abs. 1, d)
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 11 Abs. 1, c)
-§ 12 Abs. 2
-§ 12 Abs. 5
-§ 13 Abs. 3
-§ 14
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 18
-§ 20 Abs. 1
-§ 20quinquies Abs.
+die Verteilung der Abschusskontingente für Rothirsch und Gämse
+auf die Jagdvereine;
+d)
+die Organisation einer möglichen verlängerten Jagdzeit auf
+Rothirsch und Gämse.
 4
-§ 21
-§ 21bis
-§ 21ter
-Titel 7.
-§ 23
-§ 23bis
-§ 23ter
-Titel 8.
-§ 24
-Titel 9.
-Titel 10.
-Titel 11.
-§ 27
-§ 28 Abs. 2
-Titel 12.
-§ 29 Abs. 4, d)
-
-Änderung
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-
-GS Fundstelle
--
-
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-
--
-
-13
-
-626.12
-Beschluss
-17.09.2002
-18.01.2005
-06.06.2006
-06.06.2006
-11.06.2012
-11.06.2012
-
-14
-
-Inkrafttreten
-01.01.2003
-01.05.2005
-01.08.2006
-01.08.2006
-01.11.2012
-01.11.2012
-
-Element
-§ 29 Abs. 4, e)
-§ 13 Abs. 1
-§ 12 Abs. 4
-§ 20ter
-Ingress
-§ 6 Abs. 1
-
-Änderung
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-
-GS Fundstelle
-GS 2012, 35
-GS 2012, 35
-
-626.12
-* Änderungstabelle - Nach Artikel
-Element
-Ingress
-§ 1 Abs. 2
-§ 2 Abs. 2
-§ 3 Abs. 1
-§ 6 Abs. 1
-§ 7 Abs. 2
-§ 8 Abs. 1, d)
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 11 Abs. 1, c)
-§ 11 Abs. 1, e)
-§ 11 Abs. 1, n)
-§ 11 Abs. 1, o)
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 12 Abs. 2
-§ 12 Abs. 4
-§ 12 Abs. 5
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 14
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 18
-§ 20 Abs. 1
-§ 20 Abs. 2
-§ 20bis
-§ 20ter
-§ 20quater
-§ 20quinquies
-§ 20quinquies Abs.
-4
-§ 21
-§ 21bis
-§ 21ter
-Titel 7.
-§ 23
-§ 23bis
-§ 23ter
-Titel 8.
-§ 24
-Titel 9.
-§ 25
-§ 25bis
-§ 25ter
-§ 25quater
-§ 25quater Abs. 2
-Titel 10.
-
-Beschluss
-11.06.2012
-17.09.2002
-17.09.2002
-17.09.2002
-11.06.2012
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-24.06.1997
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-17.09.2002
-06.06.2006
-17.09.2002
-18.01.2005
-25.05.1999
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-13.07.1990
-13.07.1990
-06.06.2006
-13.07.1990
-13.07.1990
-17.09.2002
-
-Inkrafttreten
-01.11.2012
-01.01.2003
-01.01.2003
-01.01.2003
-01.11.2012
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.09.1997
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.01.2003
-01.08.2006
-01.01.2003
-01.05.2005
-01.08.1999
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-25.10.1990
-25.10.1990
-01.08.2006
-25.10.1990
-25.10.1990
-01.01.2003
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2012, 35
-GS 2012, 35
--
-
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-25.05.1999
-25.05.1999
-25.05.1999
-25.05.1999
-26.10.1999
-17.09.2002
-
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.01.2000
-01.01.2003
-
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-
--
-
-15
-
-626.12
-Element
-Titel 11.
-§ 27
-§ 28 Abs. 2
-Titel 12.
-§ 29 Abs. 4, d)
-§ 29 Abs. 4, e)
-
-16
-
-Beschluss
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-17.09.2002
-
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-
-Änderung
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
--
-
-626.12
-
-Anhang 1
-Jagdreviere
-1
-2
-3
-4
+Die Fachstelle hört die zuständigen Forstdienste an und koordiniert die
+Abschusspläne und Jagdzeiten zuhanden der Jagdkommission.
 5
+Das Departement legt die Abschusspläne für Rothirsch und Gämse nach
+Anhörung der Jagdkommission fest.
 6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
+Alle Abschüsse von Rothirschen und Gämsen sind vor der Verwertung der
+Tiere bei der Fachstelle zu melden. Das Gesäuge ist unverändert am Tierkörper zu belassen.
+5
 
+626.12
+3.3. Jagdbetrieb
+§ 20
+Grundsätze des Jagdbetriebes
 1
+Die Jagd erfolgt nach weidmännischen Grundsätzen. Dazu gehören insbesondere:
+a)
+die gewissenhafte Beurteilung der Jagd- und Schussbarkeit der Wildtiere;
+b)
+der Verzicht auf die Schussabgabe bei ungünstiger Distanz, ungünstigem Winkel, ohne freie Sicht in das Zielgelände und ohne sicheren
+Kugelfang;
+c)
+die zeitgerechte und fachmännische Nachsuche auf verletzte Wildtiere;
+d)
+das rasche Töten von verletzten Wildtieren durch Fangschuss oder
+Abfangen;
+e)
+die Schonung der Wildtiere vor unnötiger Angst und unnötigem
+Schmerz;
+f)
+die Beachtung der fachgerechten Wildbrethygiene.
+§ 21
+Verfolgung von Wildtieren
+1
+Die Jagd ist innerhalb der Jagdreviergrenzen auszuüben.
+2
+Das Aufjagen und Anlocken von Wildtieren ausserhalb der Jagdreviergrenzen ist untersagt.
+3
+Die Nachsuche auf verletzte Wildtiere ist innerhalb des Kantons über die
+Jagdreviergrenzen hinaus erlaubt. Die Aneignung von Wildtieren über die
+Jagdreviergrenzen hinaus ist unter den Jagdvereinen zu regeln.
+§ 22
+Jagdleitung
+1
+Jeder Jagdverein bestimmt eine Person für die Jagdleitung.
+2
+Die Aufgaben der Jagdleitung sind insbesondere:
+a)
+Organisation und Durchführung von Bewegungsjagden;
+b)
+Durchsetzung der im Merkblatt über die Sicherheit und Unfallverhütung im Jagdbetrieb festgehaltenen Bestimmungen;
+c)
+Kontrolle der gültigen Jagdberechtigung;
+d)
+Entscheid über den Einsatz der Jagdhunde und Kontrolle der Prüfungsnachweise für Jagdhunde.
+§ 23
+Einsatz von jagdberechtigten Dritten in einem Jagdrevier
+1
+Das Departement kann zusätzlich jagdberechtigte Dritte mit der Regulation von Wildtieren im betroffenen Jagdrevier beauftragen, wenn:
+a)
+in einem Jagdrevier die Wildschadenschwelle gemäss § 22 Absatz 2
+JaG1) überschritten wird;
+b)
+die Abschusspläne auch nach einer bewilligten verlängerten Jagdzeit nicht erfüllt sind;
+c)
+wenn die Bekämpfung einer Tierseuche dies erfordert.
+2
+Die Jagdleitung des betroffenen Jagdreviers teilt den jagdberechtigten
+Dritten Ansitz- und Pirschgebiete zu und setzt sie bei Bewegungsjagden
+ein.
+1)
+
+6
+
+BGS 626.11.
+
+626.12
+Die jagdberechtigten Dritten haben auf den von ihnen erlegten Wildtieren das Vorkaufsrecht. Es gelten die Wildbretpreise des jeweiligen Jagdvereins.
+3
+
+3.4. Jagdmethoden
+§ 24
+Bewegungsjagd
+1
+Bewegungsjagden sind grundsätzlich vom 1. Oktober bis 15. Dezember,
+für die Jagd auf Wildschweine bis Ende Februar erlaubt.
+2
+Zur Wildschadenverhütung sind kleinräumige Bewegungsjagden auf
+Wildschweine in landwirtschaftlichen Kulturen ganzjährig erlaubt.
+3
+Gamswild darf nicht auf Bewegungsjagden erlegt werden.
+§ 25
+Wasservogeljagd
+1
+Wer die Wasservogeljagd ausüben will, muss einen geprüften Apportierhund mitführen.
+2
+Pro geprüften Apportierhund dürfen zwei Jagdberechtigte die Wasservogeljagd ausüben, wenn sie nicht weiter als 100 Meter voneinander entfernt jagen.
+§ 26
+Beizjagd
+1
+Wer die Beizjagd ausüben will, bedarf einer Bewilligung des Departements.
+2
+Voraussetzungen für die Erteilung der Bewilligung sind:
+a)
+ein gültiger Solothurner Jagdpass;
+b)
+eine bestandene eidgenössische Falknerprüfung oder gleichwertige
+Falknerprüfung im Ausland;
+c)
+eine gültige Haltebewilligung für Greifvögel;
+d)
+eine Bewilligung von mindestens einem Jagdverein zur Ausübung
+der Beizjagd in dessen Jagdrevier.
+3
+Das Departement entscheidet über die Anerkennung ausländischer Falknerprüfungen.
+
+3.5. Jagdliche Hilfsmittel
+§ 27
+Benutzung von Motorfahrzeugen
+1
+Die Schussabgabe aus Motorfahrzeugen ist untersagt.
+§ 28
+Jagdwaffen
+1
+Als Jagdwaffen dürfen verwendet werden:
+a)
+ein- oder mehrläufige Kugelgewehre;
+b)
+kombinierte Waffen mit einem oder zwei Kugeläufen;
+c)
+ein- oder zweiläufige Flinten;
+d)
+Selbstladewaffen mit einem Magazin für maximal zwei Patronen.
+
+7
+
+626.12
+§ 29
+Zugelassene Munition, Kaliber und Schussdistanzen
+1
+Jagdkugelpatronen müssen ein Zerlegungs-, Teilzerlegungs- oder Deformationsgeschoss aufweisen. Vollmantelgeschosse dürfen auf der Jagd weder verwendet noch mitgeführt werden. Im Übrigen gelten für den jagdlichen Einsatz von Jagdkugelpatronen, Schrotpatronen und Flintenlaufgeschosse die Anforderungen gemäss Anhang 2.
+
+3.6. Jagdhunde
+§ 30
+Zugelassene Jagdhunde
+1
+Für die Jagd dürfen alle geeigneten Jagdhunderassen und deren Kreuzungen verwendet werden, wenn sie insbesondere folgende Voraussetzungen erfüllen:
+a)
+Schweisshunde für die Nachsuchearbeit: bestandene 500 Meter
+Schweissprüfung;
+b)
+Apportierhunde für die der Wasserjagd: bestandene Apportierprüfung;
+c)
+Vorstehhunde für die Suchjagd: bestandene Vorstehprüfung;
+d)
+Jagdhunde für die Jagd auf Wildschweine: bestandene Prüfung für
+Jagdhunde im Wildschweingatter;
+e)
+Erdhunde für die Baujagd: bestandene Prüfung für Erdhunde;
+f)
+Jagdhunde für Bewegungsjagden: sicht- oder spurlautes Jagen.
+2
+Die im Absatz 1 erwähnten Hundeprüfungen müssen dem Standard der
+Arbeitsgemeinschaft für das Jagdhundewesen (AGJ) oder gleichwertigen
+Verbandsprüfungen entsprechen.
+3
+Als bestandene Hundeprüfung gemäss Absatz 1 Buchstaben a, d und e
+gelten auch von der AGJ anerkannte Prüfungsbescheinigungen von Leistungsrichtern oder Leistungsrichterinnen, welche aufgrund von Leistungen
+der Jagdhunde in der Jagdpraxis ausgestellt werden.
+4
+Die 500 Meter Schweissprüfung muss alle vier Jahre wiederholt und bestanden werden. Als gleichwertig zur Wiederholung der 500 Meter
+Schweissprüfung gilt auch eine einmalig absolvierte 1'000 Meter Schweissprüfung.
+5
+Werden Hundeprüfungen gemäss Absatz 1 Buchstaben d und e in der
+Schweiz nicht angeboten, entscheidet die Jagdleitung über den Einsatz geeigneter Jagdhunde im Jagdrevier.
+§ 31
+Einsatz von Jagdhunden
+1
+Der Einsatz von Jagdhunden ist erlaubt für:
+a)
+das Stöbern und Brackieren im Wald in der Zeit vom 1. Oktober bis
+15. Dezember;
+b)
+die Wildschweinjagd im Wald bis Ende Februar und in Maisfeldern
+während der Vegetationszeit;
+c)
+die Baujagd vom 1. Oktober bis 31. Januar.
+2
+Das Departement kann weitere Einsätze von Jagdhunden bewilligen,
+wenn besondere Umstände dies erfordern.
+
+8
+
+626.12
+3.7. Jagdaufsicht
+§ 32
+Jagdaufsichtsorgane der Jagdvereine
+1
+Die Jagdaufsichtsorgane der Jagdvereine haben in ihrem Jagdrevier insbesondere folgende Aufgaben zu erfüllen:
+a)
+Aufsicht über die Befolgung der bundes- und kantonalrechtlichen
+Vorschriften zur Jagd und zur Leinenpflicht der Hunde;
+b)
+Kontrolle der Jagdberechtigung und des Treffsicherheitsnachweises;
+c)
+Kontrolle der verwendeten Waffen und der zur Jagd zugelassenen
+Hunde;
+d)
+Tierseuchenpolizeiliche Spezialaufgaben gemäss der Tierseuchenund Tierschutzverordnung (TSSV) vom 23. Januar 19961);
+e)
+Beratung der Grundeigentümer und Grundeigentümerinnen beziehungsweise der für die Bewirtschaftung des Grundeigentums zuständigen Personen in der Anwendung von Verhütungs- und Selbsthilfemassnahmen gegen Wildschaden;
+f)
+Erlegung, Bergung und Entsorgung von verletzten und toten, jagdbaren und geschützten Wildtieren.
+2
+In der Ausübung der hoheitlichen Aufgaben unterstehen die Jagdaufseher und Jagdaufseherinnen der Aufsicht und dem Weisungsrecht der Fachstelle.
+§ 33
+Schutz der Jagdaufsichtsorgane vor dem Vereinsausschluss
+1
+Die Jagdaufsichtsorgane der Jagdvereine, die ihren gesetzlichen Pflichten
+nachkommen und zum Nachteil der Vereinsmitglieder strafrechtliche
+Handlungen verzeigen, dürfen vom Jagdverein nicht ausgeschlossen werden.
+§ 34
+Jagdaufsichtsorgane des Kantons
+1
+Die Jagdaufsichtsorgane des Kantons sind die jagdberechtigten Mitarbeitenden der Fachstelle und die vom Departement eingesetzten Personen.
+2
+Die Jagdaufsichtsorgane des Kantons haben insbesondere folgende Aufgaben zu erfüllen:
+a)
+Überwachung der eidgenössischen und kantonalen Wildtierschutzgebiete;
+b)
+Überwachung und Umsetzung von jagdplanerischen Massnahmen
+bei Grossraubtieren;
+c)
+Überwachung und Umsetzung von jagdplanerischen Massnahmen
+bei geschützten Wildtierarten.
+
+3.8. Zeitliche und örtliche Einschränkungen der
+Jagdausübung
+§ 35
+Nachtjagd
+1
+Als Nachtjagd gilt die Jagd in der Zeitspanne von einer Stunde nach Sonnenuntergang bis eine Stunde vor Sonnenaufgang.
+1)
+
+BGS 926.711.
+
+9
+
+626.12
+Die Nachtjagd ist, ausser auf Wildschwein, Dachs, Fuchs und Marder, verboten.
 2
 
-Grenchen-Nord
-Grenchen-Süd
-Bettlach
-Selzach-Stallfluh
-Selzach-Inseli
-Oberdorf-Hasenmatt
-Oberdorf-Weissenstein
-Feldbrunnen
-Günsberg
-Schnottwil
-Messen
-Aetingen-Lüterswil
-Bibern
-Aetingen
-Lüterkofen
-Nennigkofen
-Biberist
-Zuchwil
-Derendingen
-Wasseramt Nord1)
-...2)
-äusseres Wasseramt
-Recherswil
-Aufgehoben
-Steinhof
-Gänsbrunnen
-Welschenrohr
-Herbetswil
-Aedermannsdorf
-Laupersdorf-Sonnenberg
-Laupersdorf-Lebern
-Balsthal
-Holderbank
-Mümliswil-Guldenthal
+§ 36
+Jagd an Sonn- und staatlich anerkannten Feiertagen
+1
+An Sonn- und staatlich anerkannten Feiertagen ist die Jagdausübung unter Vorbehalt von Absatz 2 und 3 im ganzen Kanton verboten.
+2
+An Sonntagen ist die Einzeljagd auf Wildschweine bis 05.00 Uhr und im
+Winterhalbjahr (Winterzeit) ab 18.00 Uhr beziehungsweise im Sommerhalbjahr (Sommerzeit) ab 21.00 Uhr erlaubt.
+3
+Vorbehalten bleiben das Verfolgen und Erlegen kranker oder verletzter
+Tiere durch Jagdaufsichtsorgane und Mitglieder der Jagdvereine gemäss
+den §§ 32 und 38 sowie vom Departement bewilligte Ausnahmen.
+§ 37
+Örtliche Einschränkungen der Jagdausübung
+1
+In Wohn- und Ökonomiegebäuden und deren nächster Umgebung, in
+Friedhöfen, in Baumschulen, in Park- und Gartenanlagen sowie in eingezäunten Anlagen des Wein-, Obst-, Gemüse- und Beerenbaus ist die Jagd
+nur mit Zustimmung des Grundeigentümers oder der Grundeigentümerin
+beziehungsweise der für die Bewirtschaftung des Grundeigentums zuständigen Person erlaubt.
+2
+Auf Wildtierbrücken ist die Jagd verboten.
+3
+Die Jagd kann vom Departement örtlich eingeschränkt werden, wenn der
+Schutz von Menschen und Tieren dies erfordern.
 
-)
-)
+3.9. Tierschutz und Jagd
+§ 38
+Verletzte und kranke Wildtiere
+1
+Die jagdberechtigten Mitglieder der Jagdvereine sind während des ganzen Jahres berechtigt, erheblich verletzte und erkrankte jagdbare Wildtiere innerhalb des Kantons zu erlegen.
+2
+Seuchenverdächtige oder ausserhalb der Jagdzeit erlegte Wildtiere sind
+der Fachstelle unverzüglich zu melden.
+3
+Wird das Wildtier ausserhalb des Jagdreviers erlegt, ist der betroffene
+Jagdverein und in Nichtjagdgebieten die Fachstelle zu informieren.
+§ 39
+Fachgerechte Nachsuche
+1
+Auf jedes beschossene oder angefahrene Wildtier, welches nicht auf
+Sichtdistanz verendet ist, muss eine fachgerechte Nachsuche mit einem geprüften Schweiss- oder Apportierhund durchgeführt werden.
+§ 40
+Schweisshundegruppen
+1
+Die Jagdvereine organisieren den Einsatz der Schweisshundegespanne regional in Schweisshundegruppen.
+2
+Die Schweisshundegespanne sind je nach Wildart, Art der vermuteten
+Verletzung sowie nach der Beschaffenheit und dem Bewuchs des Geländes
+einzusetzen.
 
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
+10
 
-Mümliswil-Passwang
-Mümliswil-Ost
-Oensingen
-Egerkingen
-Kestenholz
-Wolfwil
-Hägendorf
-Härkingen
-Hauenstein-Ifenthal
-Olten-Born
-Dulliken-Engelberg
-Däniken
-Schönenwerd
-Trimbach-Frohburg
-Lostorf
-Niedererlinsbach-Buer
-Obererlinsbach-Gugen
-Kienberg
-Rodersdorf
-Metzerlen
-Flüh
-Dornach
-Nuglar
-Hochwald
-Seewen
-Himmelried
-Breitenbach
-Nunningen-Gilgenberg
-Meltingen
-Erschwil-Käsel
-Beinwil-West
-Beinwil-Ost
-Bärschwil
-Kleinlützel
+626.12
+4. Arten- und Lebensraumschutz
+4.1. Artenschutz
+§ 41
+Wildernde Hunde
+1
+Herrenlos herumstreifende und wildernde Hunde dürfen von den Organen der Jagdaufsicht und den Jagdberechtigten ohne Entschädigungsfolgen abgeschossen werden, wenn:
+a)
+sie für das Wild eine unmittelbare Gefahr darstellen;
+b)
+deren Halter nicht bekannt sind oder nicht sofort festgestellt und
+verwarnt werden können;
+c)
+die Verwarnung der Halter erfolglos geblieben ist.
+§ 42
+Fütterung von Wildtieren
+1
+Das Füttern von Wildtieren ist unter Vorbehalt von Absatz 2 und 3 verboten.
+2
+Vögel dürfen im ortsüblichen Rahmen gefüttert werden.
+3
+Kirrungen, Salzlecken und Luderplätze können für die Jagdausübung
+angelegt werden, sind aber möglichst zurückhaltend zu betreiben.
+4
+Kirrungen dürfen nur mit Mais, einheimischem Obst oder Waldbaumfrüchten bestückt werden.
+5
+Das Departement kann Kirrungen und Luderplätze einschränken oder
+ganz verbieten.
+§ 43
+Halten von Wildtieren
+1
+Bewilligungen für das Halten von einheimischen Wildtieren werden vom
+kantonalen Veterinärdienst nach Anhörung der Fachstelle ausgestellt.
+2
+Das Halten von Rothirschen in potentiellen Rothirschlebensräumen ist
+verboten.
+§ 44
+Mobile Weidenetze
+1
+Mobile Weidenetze dürfen nur installiert werden, wenn Nutztiere die
+eingezäunten Flächen auch beweiden. Sie sind spätestens drei Tage nach
+Beendigung des Weideganges zu entfernen.
+2
+Die Jagdvereine können, nach erfolgloser Mahnung des Bewirtschafters
+oder der Bewirtschafterin, mobile Weidenetze entschädigungslos entfernen, wenn diese näher als 200 Meter an einem Waldrand und länger als
+vierzehn Tage nach Beendigung des Weideganges aufgestellt sind.
 
-Jagdrevier gemäss RRB Nr. 2004/1677 vom 17. August 2004.
-aufgehoben am 17. August 2004.
+4.2 Lebensraumschutz
+§ 45
+Einschränkung von Freizeitaktivitäten
+1
+Das Departement kann nach Anhörung der Gemeinden und betroffenen
+Dritten Freizeitaktivitäten zeitlich und örtlich einschränken, wenn diese erheblich störende Auswirkungen auf den Lebensraum oder Lebensgemeinschaften der Wildtiere haben.
+11
+
+626.12
+Solche Einschränkungen sind insbesondere möglich, wenn Freizeitaktivitäten:
+a)
+während der Brut-, Setz- und Aufzuchtzeit der Wildtiere stattfinden;
+b)
+in strengen Wintern oder in der Nacht stattfinden;
+c)
+Wildtierkorridore oder wichtige Lebensräume der Wildtiere betreffen.
+2
+
+5. Wildschaden
+5.1. Wildschadenverhütung
+§ 46
+Zumutbare Verhütungsmassnahmen
+1
+Als zumutbare Verhütungsmassnahmen gegen Wildschäden gelten insbesondere:
+a)
+das fachgerechte und wirksame Einzäunen, insbesondere von Obst-,
+Reb- und Gemüsekulturen, Beerenpflanzungen, Baumschulen, Zierpflanzenanlagen und Gärtnereien;
+b)
+der fachgerechte Schutz von Kartoffel-, Mais- und Getreidekulturen
+in von der Fachstelle gemäss Absatz 2 bezeichneten besonders wildschadengefährdeten Gebieten, sofern diese näher als 50 Meter von
+einem Waldrand entfernt stehen;
+c)
+der fachgerechte Schutz von Nutztieren vor Angriffen durch Grossraubtiere gemäss den Richtlinien von Artikel 10 ter und 10quater der
+Verordnung über die Jagd und den Schutz wildlebender Säugetiere
+und Vögel (JSV) vom 29. Februar 19881);
+d)
+der fachgerechte Schutz von Baumarten, die gestützt auf die Ergebnisse der forstlichen Standortkartierung nicht empfohlen werden.
+2
+Die Fachstelle bezeichnet jährlich, nach Anhörung der Jagdkommission,
+die besonders wildschadengefährdeten Gebiete aufgrund der Schadenhäufigkeit und des Lebensraumpotentiales für Wildschweine.
+
+5.2. Selbsthilfemassnahmen
+§ 47
+Selbsthilfemassnahmen
+1
+Für Grundeigentümer und Grundeigentümerinnen sowie Bewirtschafter
+und Bewirtschafterinnen sind Selbsthilfemassnahmen ausserhalb des
+Waldes zulässig gegen:
+a)
+Dachs;
+b)
+Fuchs;
+c)
+Steinmarder;
+d)
+Marderhund;
+e)
+Waschbär;
+f)
+Raben- und Saatkrähe;
+1)
+
+12
+
+SR 922.01.
+
+626.12
+g)
+verwilderte Haustaube;
+h)
+Star.
+2
+Die Schonzeiten der Wildtiere gemäss Anhang 1 gelten auch für die
+Selbsthilfemassnahmen.
+3
+Für Bewirtschafter und Bewirtschafterinnen von landwirtschaftlichen
+Betrieben gemäss der Verordnung über landwirtschaftliche Begriffe und
+die Anerkennung von Betriebsformen (LBV) vom 7. Dezember 1998 1) ist der
+Abschuss und der Fang von Vögeln gemäss Absatz 1 auf den von ihnen bewirtschafteten landwirtschaftlichen Flächen erlaubt. Die Massnahmen sind
+vorgängig mit dem zuständigen Jagdverein abzusprechen.
+4
+In Wohn- und Ökonomiegebäuden und im Umkreis von 30 Metern dieser
+Liegenschaften sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel bewilligungspflichtig.
+5
+Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und Kastenfallen zulässig.
+§ 48
+Bewilligungen für Selbsthilfemassnahmen
+1
+Das Departement erteilt die Bewilligung für Selbsthilfemassnahmen gemäss § 47 Absatz 4.
+2
+Sie ist maximal drei Jahre gültig.
+
+5.3. Entschädigung von Wildschaden
+§ 49
+Zeitpunkt der Abschätzung
+1
+Die Abschätzung eines Wildschadens muss bei anstehenden Erntearbeiten
+spätestens vier Tage nach Eingang der Schadenmeldung erfolgen.
+2
+Wenn eine sachverständige Person beigezogen werden muss, entscheidet
+diese im Rahmen von Absatz 1 über den Zeitpunkt der obligatorischen
+Abschätzung des Wildschadens.
+§ 50
+Bagatellbetrag
+1
+Ein Wildschaden unter 200 Franken ist ein Bagatellschaden.
+§ 51
+Vertretung Jagdverein
+1
+Kommt eine Beteiligung des Jagdvereins in Frage, muss ein Vertreter
+oder eine Vertreterin des Jagdvereins bei der Abschätzung anwesend sein.
+2
+Die Jagdvereine melden der Fachstelle eine zuständige Person sowie eine
+Stellvertretung für das Abschätzen von Wildschaden.
+§ 52
+Ermittlung der Entschädigung
+1
+Die Schadenabschätzung erfolgt nach anerkannten Richtlinien der Landund Waldwirtschaftsverbände.
+2
+Das Departement erlässt eine Weisung für die Durchführung der Schadenabschätzung.
+
+1)
+
+SR 910.91.
+
+13
+
+626.12
+§ 53
+Wildschadenformular
+1
+Liegt ein entschädigungspflichtiger Wildschaden vor, ist zuhanden der
+Fachstelle ein Wildschadenformular einzureichen.
+§ 54
+Auszahlung der Entschädigung
+1
+Wurden Verhütungsmassnahmen nur unvollständig oder unzweckmässig
+getroffen, kann das Departement die Entschädigung angemessen reduzieren.
+2
+Unrechtmässig bezogene Entschädigungen sind zurückzuerstatten.
+
+6. Finanzielles
+§ 55
+Entschädigung bei Vorkommen von Grossraubtieren
+1
+Die Fachstelle berechnet anhand der nachgewiesenen Vorkommen und
+der Verbreitung der Grossraubtiere im Kanton die Belastung der einzelnen
+Jagdreviere durch Grossraubtiere.
+2
+Die Berechnungen bilden die Grundlage für eine allfällige Entschädigung
+an die Jagdvereine.
+
+7. Strafbestimmungen
+§ 56
+Ordnungsbussen
+1
+Das Departement ist für die Erhebung von Ordnungsbussen zuständig.
+2
+Die Übertretungstatbestände sowie die entsprechenden Ordnungsbussen
+sind in Anhang 3 geregelt.
+3
+Fehlabschüsse werden nur dann im Ordnungsbussenverfahren geahndet,
+wenn der betreffende Jäger oder die betreffende Jägerin innerhalb von 24
+Stunden Selbstanzeige bei der Fachstelle erstattet.
+4
+Erfüllt eine Person mehrere Übertretungstatbestände und übersteigt die
+Gesamtbusse den Betrag von 300 Franken, wird für alle Übertretungstatbestände das ordentliche Verfahren durchgeführt.
+5
+Wird die Busse nicht innert 30 Tagen bezahlt, wird das ordentliche Verfahren durchgeführt.
+6
+Das Ordnungsbussenverfahren ist kostenlos.
+
+8. Ausführungsbestimmungen
+§ 57
+Vollziehende Behörden
+1
+Der Vollzug der kantonalen Vorschriften über die Jagd obliegt der Fachstelle des Departements.
+§ 58
+Jagdkommission
+1
+Die Jagdkommission besteht aus maximal neun Mitgliedern.
+
+14
+
+626.12
+Der Vorsteher oder die Vorsteherin des Volkswirtschaftsdepartementes
+führt den Vorsitz.
+3
+Bei der Zusammensetzung der Jagdkommission sind die Interessen der
+Jagdberechtigten, der Wildtierbiologie, der Land- und Waldwirtschaft und
+des Natur- und Vogelschutzes zu berücksichtigen.
+2
+
+§ 59
+Aufgaben der Jagdkommission
+1
+Die Jagdkommission hat insbesondere beratende Aufgaben:
+a)
+bei der Festlegung der Abschusspläne für Rothirsch und Gämse;
+b)
+bei der Bestimmung von besonders wildschadensgefährdeten Gebieten;
+c)
+beim Erlass von Massnahmen zum Lebensraumschutz;
+d)
+bei Massnahmen zur Information und Forschung.
+RRB Nr. 2017/1672 vom 26. September 2017.
+Der gegen die Totalrevision der Verordnung erhobene Einspruch wurde
+vom Kantonsrat am 20. Dezember 2017 abgelehnt.
+Vom Bund genehmigt am 9. November 2017.
+Inkrafttreten am 1. Januar 2018.
+Publiziert im Amtsblatt vom 12. Januar 2018.
+
+15
+
+626.12
+Anhang 1
+Jagdbare Wildtierarten und Jagdzeiten (§ 15)
+Wildtierart
+
+Jagdzeit
+
+Reh
+Laktierende Rehgeissen und Rehkitze sind
+vom 1. Mai bis 30. September geschützt.
+Rothirsch
+Laktierende Rothirschkühe sind geschützt,
+wenn nicht vorgängig das sie begleitende
+Kalb erlegt werden konnte.
+Wildschwein
+Laktierende Bachen sind vom 1. März bis
+30. Juni geschützt, wenn nicht vorgängig
+die sie begleitenden Frischlinge erlegt werden konnten.
+Wildschweine, welche jünger als zweijährig
+sind, sind ausserhalb des Waldes ganzjährig
+jagdbar.
+Gämse
+Laktierende Gamsgeissen sind geschützt,
+wenn nicht vorgängig das sie begleitende
+Kitz erlegt werden konnte.
+Feldhase
+Fuchs
+Dachs
+Baum- und Steinmarder
+Ringeltaube, Türkentaube, Kolkrabe,
+Rabenkrähe, Saatkrähe, Elster und Eichelhäher
+Rabenkrähen, welche in Schwärmen auftreten, sind auf schadengefährdeten landwirtschaftlichen Flächen ganzjährig jagdbar.
+Stockente, Tafelente, Reiherente und
+Blässhuhn
+Kormoran
+Verwilderte Hauskatze und verwilderte
+Haustaube
+
+1. Mai bis 15. Dezember
+
+1. August bis 30. September
+
+1. Juli bis Ende Februar
+
+1. August bis 31. Oktober
+
+1. Oktober bis 31. Dezember
+16. Juni bis Ende Februar
+16. Juni bis 15. Januar
+1. September bis 15. Februar
+1. August bis 15. Februar
+
+1. September bis 31. Dezember
+1. September bis Ende Februar
+ganzjährig jagdbar
 
 1
 
 626.12
 Anhang 2
-Jagdbanngebiete (§ 22 JG)
-Zu Reservationen werden die folgenden Gebiete erklärt:
-1. Die Aare bei Solothurn, vom Einlauf des Hohbergbaches bis zur Einmündung des St.Katharinenbaches.
-2. Die Aare bei Olten von der Eisenbahnbrücke der Gäuer Linie bis zum
-Stauwehr des Elektrizitätswerkes Olten-Gösgen.
-3. Das Massiv der Balmflühe (Balmfluh und Balmköpfli) für die Vogelwelt.
-4. Das Gebiet zwischen Strackbach, Gewerbekanal und Weiher in Gerlafingen.
-5. Das Gebiet des Aeschisees (die ganze Wasserfläche) mit Einschluss des
-Erlenwaldes und dem anschliessenden Feld nördlich des Waldes bis
-zum nächsten Wassergraben sowie das Burgmoos, das Gebiet ist mit
-Pfählen markiert.
-6. Der solothurnische Teil des Inkwilersees und das Inseli.
-7. Pfaffenweiher, Sumpfgebiet im Wald nordöstlich von Subingen. Das
-Gebiet ist mit Pfählen markiert.
-8. Das Gebiet des Emmenschachens bei Luterbach, wie folgt:
-a) der Schachenstreifen zwischen Emme und Emmenkanal von der Eisenbahnlinie Solothurn-Luterbach an nordwärts bis zur Aare;
-b) der Schachenstreifen östlich des Emmenkanals, wobei die Grenzen
-wie folgt festgesetzt werden:
-Westen:
-der Emmenkanal
-Süden:
-die Strasse Luterbach-Solothurn
-Osten:
-die Schützenstrasse Luterbach bis zur Nordgrenze des
-Fussballplatzes, der Nordgrenze desselben entlang bis
-zum Schachenwaldrand, demselben entlang nach Norden bis zu dem der AEK gehörenden Stauwehr beim
-Einlauf des Aarekanals.
-9. Das Erlenwäldli in der Gemeinde Härkingen.
-10. Das Gebiet des Basler Weihers in der Gemeinde Seewen im Süden beginnend bei der äusseren Säge (Brücke über den Seebach), dem Westrande der Strasse Bretzwil-Seewen entlang bis zur markierten Stelle
-56,5 m nördlich des Weiherendes, von hier im rechten Winkel nach
-Westen abbiegend bis zum linksufrigen Mauerwerk des Überlaufkanals, dieser Mauer entlang zurück zu dem Weg, der von Seewen her
-dem Westufer des Weihers entlang führt, dem Ostrande dieses Weges
-folgend bis zur obgenannten Brücke bei der äussern Säge .
-11. Das Gebiet der Aktiengrube in Dornach, welches durch rot-weisse
-Markierungen an den Bäumen begrenzt ist.
-12. Die rechte Hälfte der Verenaschlucht, vom unteren bis zum oberen
-Schluchtweg, und der südöstliche Teil des Wohnquartiers SteingrubenRüttenen sowie die öffentlichen Anlagen Wengistein und Kreuzen in
-der Gemeinde Rüttenen.
-13. Das Schachen-Gebiet zwischen Kanal und Aare, zwischen der Staatsstrasse Obergösgen-Dulliken und dem Mülidorf bei Niedergösgen.
+Zugelassene Munition, Kaliber und Schussdistanzen (§ 29)
+Jagdkugelpatronen
+
+Wildtierart
+Hirsche, Wildschwein
+Gämse
+Reh
+Fuchs, Dachs, Waschbär, Marderhund und
+verwilderte Hauskatze
+übriges Wild
+
+minimale
+Energie in
+Joule / Meter
+
+minimales
+Kaliber in
+Millimeter
+
+maximale
+Schussdistanz
+in Meter
+
+2000 / 200
+1500 / 150
+1000 / 100
+450 / 100
+
+7
+6,5
+5,6
+5,6
+
+200
+200
+200
+150
+
+100 / 50
+
+5
+
+150
+
+Schrotpatronen
+
+Wildtierart
+Wildschwein bis 25 kg
+Reh
+Fuchs, Dachs, Waschbär, Marderhund und
+verwilderte Hauskatze
+Feldhase, Baum- und
+Steinmarder
+Wasservögel
+andere Vögel
+
+minimale Schrotkorngrösse in Millimeter
+
+maximale Schussdistanz in Meter
+
+3,5
+3,5
+3,5
+
+25
+35
+35
+
+3
+
+35
+
+3
+2,5
+
+35
+35
+
+Flintenlaufgeschosse
+Wildtierart
+
+maximale Schussdistanz in Meter
+
+Wildschwein
+
+45
+
 1
 
 626.12
-14. Das ganze Gebiet der Einwohnergemeinde Stadt Solothurn.
-15. Das besiedelte eingezonte Gebiet der Einwohnergemeinden Grenchen
-und Olten.
-16. Die Aare und das anschliessende Ufer mit den Bestockungen der Aarestrecke vom Werk Flumenthal bis auf die Höhe des Schützenhauses von
-Feldbrunnen.
-17. Das eingezonte Gebiet der Städte Olten, Solothurn und Grenchen.
+Anhang 3
+Liste der Ordnungsbussen (§ 56)
+Übertretungen
 
-2
+Betrag
+
+Allgemeines
+Nichtmitführen eines oder mehrerer für die Jagdausübung vorgeschriebenen Dokumente.
+(§ 12 Abs. 4 und § 13 Abs. 1, JaV)
+Nichtmelden von meldepflichtigen Abschüssen, pro Tier.
+(§§ 15 Abs. 2 und 19 Abs. 6, JaV)
+Widerrechtlicher Abschuss eines markierten Tieres.
+(§ 15 Abs. 3, JaV)
+Einsatz von Jagdhunden ohne entsprechende Eignungsprüfung.
+(§ 30 Abs. 1 bis 3, JaV)
+Jagdausübung an Sonn- und staatlich anerkannten Feiertagen oder
+in der Nacht.
+(§§ 35 und 36 Abs. 1, JaV)
+
+50.--
+
+150.-300.-150.-150.--
+
+Fehlabschüsse
+Abschuss einer laktierenden Rehgeiss oder Wildschweinbache.
+(§ 15 Abs. 1, JaV)
+Abschuss einer laktierenden Gamsgeiss oder Rothirschkuh.
+(§ 15 Abs. 1, JaV)
+Abschuss eines Kronenhirsches, wenn dieser nicht im Abschussplan
+des Departementes bewilligt wurde.
+(§ 13 Abs. 2 Bst. b, JaG und § 19 Abs. 5, JaV)
+Abschuss von anderem Gams- und Rotwild, wenn die betreffende
+Kategorie nicht im Abschussplan des Departementes bewilligt wurde.
+(§ 13 Abs. 2 Bst. b, JaG und § 19 Abs. 5, JaV)
+
+150.-200.-300.--
+
+150.--
+
+1
