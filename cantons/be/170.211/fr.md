@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/130888/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/130894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales (OCR)
-du 24.10.2007 (état au 01.01.2017)
+du 24.10.2007 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéa 1 de la loi du 16 mars 1998 sur les communes (LCo 1)),
@@ -257,12 +257,11 @@ de l'arrondissement administratif de Berne-Mittelland (région administrative de
 Berne-Mittelland) qui comprend les communes énumérées ci-dessous.
 2
 
-Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gelterfingen, Gerzensee, Golaten, Grosshöchstetten, Guggisberg, Gurbrü, Häutligen,
-Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Lohnstorf, Mattstetten, Meikirch, Mirchel, Moosseedorf,
-Mühleberg, Mühledorf (BE), Mühlethurnen, Münchenbuchsee, Münchenwiler,
-Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Noflen,
-Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen,
-Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil, Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
+Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gerzensee,
+Golaten, Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Lohnstorf, Mattstetten, Meikirch, Mirchel, Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg, Rubigen, Rüeggisberg,
+Rümligen, Rüschegg, Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl,
+Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen
+bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
 Art. A1-5 Conférence régionale de Thoune-Oberland occidental
 1
 Périmètre: La conférence régionale de Thoune-Oberland occidental englobe
@@ -323,6 +322,7 @@ Décision
 28.10.2015
 28.10.2015
 16.11.2016
+22.11.2017
 
 Entrée en vigueur
 01.01.2008
@@ -349,6 +349,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2018
 
 Elément
 
@@ -380,8 +381,10 @@ Art. A1-1 al. 2
 Art. A1-2 al. 2
 Art. A1-3 al. 2
 Art. A1-4 al. 2
+Art. A1-4 al. 2
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -430,6 +433,7 @@ modifié
 15-89
 15-89
 16-082
+17-063
 
 9
 
@@ -453,6 +457,7 @@ Art. A1-2 al. 2
 Art. A1-2 al. 2
 Art. A1-2 al. 2
 Art. A1-3 al. 2
+Art. A1-4 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
@@ -487,6 +492,7 @@ Art. A1-6 al. 2
 06.11.2013
 13.11.2013
 16.11.2016
+22.11.2017
 06.11.2013
 06.11.2013
 
@@ -504,8 +510,8 @@ Entrée en vigueur
 01.01.2011
 01.01.2016
 01.01.2016
-01.01.2009
 01.01.2010
+01.01.2009
 01.01.2010
 01.01.2011
 01.01.2012
@@ -513,6 +519,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2017
+01.01.2018
 01.01.2014
 01.01.2014
 
@@ -521,6 +528,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -567,5 +575,6 @@ modifié
 13-98
 13-101
 16-082
+17-063
 13-98
 13-98
