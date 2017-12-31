@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.143"
 title: "Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.143/versions/1329/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.143/versions/1494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18401"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau
 
-vom 27.06.2016 (Stand 01.01.2017)
+vom 27.06.2016 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -39,7 +39,7 @@ vom 27.06.2016 (Stand 01.01.2017)
 
 <sup>1</sup> Die anerkannten Kosten für die von Aufsichtskommission und Kirchenrat genehmigten Stellvertretungen bei einem Studienurlaub eines Pfarrers, einer Pfarrerin, eines Diakons oder einer Diakonin werden von der Landeskirche der betreffenden Kirchgemeinde zu 80 % erstattet.
 
-<sup>2</sup> Als anerkannte Kosten gelten maximal 75 % der Grundbesoldung, Stufe Null, der betreffenden Pfarr- oder Diakonatsstelle.
+<sup>2</sup> Als anerkannte Kosten gelten inkl. Sozialkosten maximal Fr. 9 500.– pro Monat bei einem 100%-Pfarramt beziehungsweise maximal Fr. 7 500.– pro Monat bei einem 100 %-Diakonat. \*
 
 ###### § 5 Beiträge an Kurskosten
 
@@ -165,9 +165,13 @@ Halbtagessitzungen sind Sitzungen, die weder länger als 4 Stunden dauern noch d
 
 ###### § 16 Praktikum im Diakonat
 
-<sup>1</sup> An die von Gemeinden ausgerichteten Entschädigungen zugunsten von Praktikanten und Praktikantinnen in diakonischen Diensten leistet die Landeskirche 50 %, höchstens jedoch Fr. 600.– pro Monat.
+<sup>1</sup> An Gemeinden, die Praktikanten oder Praktikantinnen beziehungsweise Auszubildende im diakonischen Dienst beschäftigen, zahlt die Landeskirche folgenden Anteil an die Praktikumsentschädigungen beziehungsweise Lohnkosten: \*
 
-<sup>2</sup> An Gemeinden, die für berufsbegleitend Studierende am TDS Aarau Ausbildungsplätze zur Verfügung stellen, werden 50 % des AHV-pflichtigen Jahreslohns, aber höchstens Fr. 15 600.– pro ganzes Jahr entrichtet.
+- 1. \* 50 %, höchstens jedoch Fr. 600.– pro Monat beziehungsweise maximal Fr. 7 200.– pro Jahr für Praktika, die in keinem direkten Zusammenhang mit einer kirchlichen diakonischen Ausbildung stehen;
+- 2. \* 50 %, höchstens jedoch Fr. 800.– pro Monat beziehungsweise maximal Fr. 9 600.– pro Jahr für Praktika, die im Zusammenhang mit einer vollzeitlichen kirchlichen diakonischen Ausbildung stehen;
+- 3. \* 50 %, höchstens jedoch Fr. 1 200.– pro Monat beziehungsweise maximal Fr. 15 600.– pro Jahr für Ausbildungsplätze von berufsbegleitend Studierenden am TDS Aarau.
+
+<sup>2</sup> An die Sozialkosten der Praktikumsentschädigungen gemäss Absatz 1 Ziffer 1 und 2 werden von der Landeskirche keine Anteile an die Gemeinden entrichtet. \*
 
 # 9. Reiseentschädigung
 
@@ -196,3 +200,9 @@ Halbtagessitzungen sind Sitzungen, die weder länger als 4 Stunden dauern noch d
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 27.06.2016 | 01.01.2017 | Erstfassung | 43/2016 |
+| § 4 Abs. 2 | 27.11.2017 | 01.01.2018 | geändert | 52/2017 |
+| § 16 Abs. 1 | 27.11.2017 | 01.01.2018 | geändert | 52/2017 |
+| § 16 Abs. 1, 1. | 27.11.2017 | 01.01.2018 | eingefügt | 52/2017 |
+| § 16 Abs. 1, 2. | 27.11.2017 | 01.01.2018 | eingefügt | 52/2017 |
+| § 16 Abs. 1, 3. | 27.11.2017 | 01.01.2018 | eingefügt | 52/2017 |
+| § 16 Abs. 2 | 27.11.2017 | 01.01.2018 | geändert | 52/2017 |
