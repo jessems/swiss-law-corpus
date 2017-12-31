@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833.11"
 title: "Verordnung zum Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/14625/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/14627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3492"
 format: "pdf"
 ---
@@ -15,9 +15,10 @@ format: "pdf"
 
 Verordnung
 zum Ergänzungsleistungsgesetz zur AHV und IV
-Vom 18. Dezember 2007 (Stand 1. Juli 2017)
+Vom 18. Dezember 2007 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf die §§ 2, 2a Absatz 1, 2c Absatz 1 sowie 16 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 19731) zur AHV und IV,
+gestützt auf die §§ 2, 2a Abs. 1, 2c Abs. 1 sowie 16 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 19731) zur AHV und IV,
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -26,7 +27,8 @@ Geltendmachung des Anspruchs
 1
 Der Anspruch auf eine Ergänzungsleistung wird durch Einreichung des ausgefüllten und unterschriebenen Anmeldeformulars und der erforderlichen Unterlagen und Ausweise bei der Gemeindezweigstelle der kantonalen Ausgleichskasse am Wohnsitz der anspruchsberechtigten Person geltend gemacht.
 2
-Zur Einreichung des Anmeldeformulars befugt sind die oder der Rentenberechtigte, die gesetzliche Vertreterin oder der gesetzliche Vertreter, die Ehegattin oder der Ehegatte, die eingetragene Partnerin oder der eingetragene Part ner, die Blutsverwandten in auf- und abstei-gender Linie, die Geschwister sowie die Sozialhilfebehörden und die Kindes- und Erwachsenenschutzbehörden. *
+Zur Einreichung des Anmeldeformulars befugt sind die oder der Rentenberechtigte, die gesetzliche Vertreterin oder der gesetzliche Vertreter, die Ehegattin oder der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, die Blutsverwandten in auf- und absteigender Linie, die Geschwister sowie
+die Sozialhilfebehörden und die Kindes- und Erwachsenenschutzbehörden. *
 3
 Die Gemeindezweigstellen leiten das Gesuch nach Prüfung der persönlichen
 und wirtschaftlichen Verhältnisse der versicherten Person an die kantonale
@@ -36,7 +38,7 @@ Die kantonale Ausgleichskasse entscheidet durch Verfügung.
 § 2
 Aufgaben der Gemeindezweigstellen
 1
-Die Gemeindezweigstelle hat derjenigen Person, die für sich oder einer Dritt person eine Ergänzungsleistung geltend macht, nötigenfalls beim Ausfüllen
+Die Gemeindezweigstelle hat derjenigen Person, die für sich oder einer Drittperson eine Ergänzungsleistung geltend macht, nötigenfalls beim Ausfüllen
 des Anmeldeformulars behilflich zu sein.
 
 1) GS 25.130, SGS 833
@@ -45,85 +47,98 @@ des Anmeldeformulars behilflich zu sein.
 
 GS 36.0471
 
-2
-
 833.11
+
+2
+2
 
 Erhält die Gemeindezweigstelle am Wohnsitz der anspruchsberechtigten Person Kenntnis von Änderungen der persönlichen Verhältnisse, von wesentlichen
 Änderungen der wirtschaftlichen Verhältnisse oder von Adressänderungen der
 anspruchsberechtigten Person oder derjenigen Familienglieder, die in die Berechnung der Ergänzungsleistung einbezogen werden, so hat sie diese von
 sich aus der kantonalen Ausgleichskasse zu melden.
-2
-
 § 3
 Publikationen, Formulare
 1
 Die kantonale Ausgleichskasse erlässt die für die Durchführung des Gesetzes
 erforderlichen Publikationen und erstellt die amtlichen Formulare.
 
-2 Heime
+2 Alters- und Pflegeheime sowie Spitäler *
 § 4*
 
-Anrechenbare Kosten in Alters- und Pflegeheimen sowie in
-Spitälern
+…
+
+§ 4a *
+Obergrenze
 1
-Bei Personen, welche in Alters- und Pflegeheimen, die auf der Pflegeheimliste des Kanton Basel-Landschaft aufgeführt sind und die mit einer oder mehreren Gemeinden einen Leistungsauftrag abgeschlossen haben, sowie bei Personen, die in den Kantonsspitälern und den Kantonalen Psychiatrischen Diensten leben, werden bei der Berechnung der Ergänzungsleistungen der Kostenanteil der versicherten Person für Pflegeleistungen sowie die jeweiligen Taxen
-für Unterbringung und Betreuung angerechnet.
-2
-Bei Personen, welche in anderen Einrichtungen leben, werden der Kostenanteil der versicherten Person für Pflegeleistungen sowie höchstens die nachfolgenden Beiträge pro Tag für Unterbringung und Betreuung angerechnet:
+Die anrechenbaren Heimkosten für Personen, die in einem Alters- und Pflegeheim leben, sind für Unterbringung und Betreuung wie folgt begrenzt:
 a.
-in der Pflegebedarfsstufe 1
-CHF 220
+im Jahr 2018
+auf CHF 200.– pro Tag;
 b.
-in der Pflegebedarfsstufe 2
-CHF 235
+im Jahr 2019
+auf CHF 190.– pro Tag;
 c.
-in der Pflegebedarfsstufe 3
-CHF 250
+im Jahr 2020
+auf CHF 180.– pro Tag;
 d.
-in der Pflegebedarfsstufe 4
-CHF 265
-e.
-in der Pflegebedarfsstufe 5
-CHF 275
-f.
-in der Pflegebedarfsstufe 6
-CHF 285
-g.
-in der Pflegebedarfsstufe 7
-CHF 295
-h.
-in der Pflegebedarfsstufe 8
-CHF 305
-i.
-in der Pflegebedarfsstufe 9
-CHF 315
-j.
-in der Pflegebedarfsstufe 10
-CHF 320
-k.
-in der Pflegebedarfsstufe 11
-CHF 325
-l.
-in der Pflegebedarfsstufe 12
-CHF 330
+ab dem Jahr 2021
+auf CHF 170.– pro Tag.
+2
+Der Kostenanteil der Personen gemäss Abs. 1 für Pflegeleistungen ist vollumfänglich anrechenbar.
+§ 4b *
+Zusatzbeiträge
+1
+Die Finanzierungslücke für die Zusatzbeiträge gemäss § 2abis ELG AHV/IV1)
+entspricht der Differenz zwischen einerseits den anerkannten Ausgaben ohne
+Berücksichtigung der Obergrenze und andererseits der Summe aus den anrechenbaren Einnahmen gemäss Art. 11 ELG2) und der verfügten Höhe der Ergänzungsleistungen gemäss Art. 9 Abs. 1 ELG3).
+2
+Die Datenmeldung gemäss § 6 Abs. 3 ELG AHV/IV4) der kantonalen Ausgleichskasse an die Einwohnergemeinden umfasst die Zusendung der Kopien
+der EL-Verfügungen an diese.
+
+1)
+2)
+3)
+4)
+
+GS 2017.046, SGS 833
+SR 831.30
+SR 831.30
+GS 2017.046, SGS 833
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
 
-3
-
 833.11
 
-Bei Personen, die in ausserkantonalen Einrichtungen leben, werden die Taxen für Pflegeleistungen einerseits sowie für Unterbringung und Betreuung
-andererseits nach den im Kanton Basel-Landschaft geltenden Regelungen aufgeteilt und gemäss Absatz 2 angerechnet.
 3
 
+§ 4c *
+Zusatzbeiträge, Gesuch und Verfügung
+1
+Das Gesuch um Zusatzbeiträge gemäss § 2abis ELG AHV/IV1) ist zusammen
+mit dem Antrag auf Ergänzungsleistungen der Gemeindezweigstelle einzureichen.
+2
+Die Gemeindezweigstelle leitet das Gesuch um Zusatzbeiträge im Falle von
+§ 2ater Abs. 1 ELG AHV/IV2) an den Gemeinderat weiter, im Falle von
+§ 2ater Abs. 3 ELG AHV/IV3) an die kantonale Ausgleichskasse.
+3
+Der Gemeinderat bzw. die kantonale Ausgleichskasse verfügt die Zusatzbeiträge auf der Grundlage der Ergänzungsleistungsverfügung der kantonalen
+Ausgleichskasse.
+§ 4d *
+Zusatzbeiträge, Auszahlung
+1
+Die Zusatzbeiträge werden an die Person ausbezahlt, die im Alters- und Pflegeheim bzw. im Spital lebt. Vorbehalten bleiben die Abs. 2 und 3.
+2
+Die Person kann die Gemeinde bzw. die kantonale Ausgleichskasse ermächtigen, die Zusatzbeiträge an das Alters- und Pflegeheim bzw. an das Spital
+auszubezahlen.
+3
+Die Gemeinden können im Reglement bestimmen, dass die Zusatzbeiträge
+direkt an das Alters- und Pflegeheim bzw. an das Spital ausbezahlt werden.
 § 5
 Persönliche Auslagen
 1
-Der anrechenbare Betrag für persönliche Auslagen der in Heimen oder Spitälern lebenden Personen beträgt 360 Franken pro Monat.
+Der anrechenbare Betrag für persönliche Auslagen der in Heimen oder Spitä lern lebenden Personen beträgt CHF 360.– pro Monat.
 
 3 Vergütung von Krankheits- und Behinderungskosten
 
@@ -131,12 +146,29 @@ Der anrechenbare Betrag für persönliche Auslagen der in Heimen oder Spitälern
 § 6
 Regelungsbereich und Zuständigkeit *
 1
-Die §§ 7 - 24 regeln die Kosten, die gemäss Artikel 14 Absatz 1 die Bundesgesetzes vom 6. Oktober 20061) über die Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELG) vergütet werden.
+Die §§ 7–24 regeln die Kosten, die gemäss Art. 14 Abs. 1 die Bundesgesetzes vom 6. Oktober 20064) über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vergütet werden.
 2
 Die kantonale Ausgleichskasse legt die Vergütungen fest und richtet sie aus. *
 3
 Sie führt vor der Festlegung eine Bedarfsabklärung durch und kann dazu externe Fachpersonen beiziehen. *
+1)
+2)
+3)
+4)
+
+GS 2017.046, SGS 833
+GS 2017.046, SGS 833
+GS 2017.046, SGS 833
+SR 831.30
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+4
+
+833.11
+
 § 7
 Zeitlich massgebende Kosten
 1
@@ -155,16 +187,6 @@ Höchstbeiträge für Krankheits- und Behinderungskosten
 Für die zusätzlich zur jährlichen Ergänzungsleistung vergütungsberechtigten
 Krankheits- und Behinderungskosten gelten die in der Bundesgesetzgebung
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vorgesehenen Ansätze als Höchstbeträge.
-1) SR 831.30
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-4
-
-833.11
-
 § 10
 Verhältnis zu Leistungen anderer Versicherungen
 1
@@ -172,38 +194,19 @@ Anspruch auf Vergütung der Kosten gemäss Art. 14 ELG1) besteht nur im
 Rahmen einer einfachen, wirtschaftlichen und zweckmässigen Leistungserbringung sowie unter der Voraussetzung, dass nicht andere Versicherungen für die
 Kosten aufkommen. *
 2
-Von den anerkannten Kosten für die Betreuung gemäss den §§ 19a bis 19d
-werden die monatlichen Hilfslosenentschädigungen der AHV/IV und der Unfallversicherung sowie der monatliche Assistenzbeitrag der IV abgezogen. *
+Von den anerkannten Kosten für die Betreuung gemäss den §§ 19a–19d werden die monatlichen Hilfslosenentschädigungen der AHV/IV und der Unfallversicherung sowie der monatliche Assistenzbeitrag der IV abgezogen. *
 2bis
-Kein Abzug gemäss Absatz 2 erfolgt, wenn die Hilflosenentschädigung an
-den Kantonsbeiträgen gemäss der Behindertenhilfegesetzgebung abgezogen
-worden ist. *
+Kein Abzug gemäss Abs. 2 erfolgt, wenn die Hilflosenentschädigung an den
+Kantonsbeiträgen gemäss der Behindertenhilfegesetzgebung abgezogen worden ist. *
 3
 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 4
-Bei Anwendung von Artikel 14 Absatz 5 ELG2) gilt Absatz 3 sinngemäss.
+Bei Anwendung von Art. 14 Abs. 5 ELG2) gilt Abs. 3 sinngemäss.
 § 11
 Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 1
 In der Schweiz entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten
 werden vergütet.
-2
-Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie
-während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
-3
-Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
-4
-Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so
-ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
-
-3.2 Kosten für Kostenbeteiligungen, Zahnarzt, Ernährung und Kuren *
-§ 12 *
-Kostenbeteiligungen *
-1
-Die Beteiligung gemäss Artikel 64 des Bundesgesetzes vom 18. März 1994
-über die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, sowie der Kostenanteil der
-versicherten Person für ambulante Pflegeleistungen gemäss Artikel 25a Absatz
-5 KVG wird vergütet.
 
 1) SR 831.30
 2) SR 831.30
@@ -216,57 +219,74 @@ GS 36.0471
 
 833.11
 
+2
+
+Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie
+während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
+3
+Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
+4
+Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so
+ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
+
+3.2 Kosten für Kostenbeteiligungen, Zahnarzt, Ernährung und Kuren *
+§ 12 *
+Kostenbeteiligungen *
+1
+Die Beteiligung gemäss Art. 64 des Bundesgesetzes vom 18. März 1994 über
+die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, sowie der Kostenanteil der versicherten Person für ambulante Pflegeleistungen gemäss Art. 25a Abs. 5 KVG
+wird vergütet.
 § 13
 Versicherung mit wählbaren Franchisen
 1
-Wird eine Versicherung mit höherer Franchise gemäss Artikel 93 der Verordnung vom 27. Juni 19951) über die Krankenversicherung (KVV) gewählt, so
+Wird eine Versicherung mit höherer Franchise gemäss Art. 93 der Verordnung vom 27. Juni 19951) über die Krankenversicherung (KVV) gewählt, so
 wird eine Kostenbeteiligung vergütet, die pro Jahr höchstens der Summe aus
-ordentlicher Franchise und Selbstbehalt gemäss Artikel 103 Absatz 2 KVV entspricht.
+ordentlicher Franchise und Selbstbehalt gemäss Art. 103 Abs. 2 KVV entspricht.
 § 14
 Zahnbehandlungskosten
 1
 Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen
-werden vergütet. Vorbehalten bleibt Absatz 3.
+werden vergütet. Vorbehalten bleibt Abs. 3.
 2
 Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif 2)
-(UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der
-UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
+(UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/
+MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 3
 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher
-als CHF 3'000, so ist der kantonalen Ausgleichskasse vor der Behandlung ein
-Kostenvoranschlag einzureichen.
+als CHF 3'000.–, so ist der kantonalen Ausgleichskasse vor der Behandlung
+ein Kostenvoranschlag einzureichen.
 4
 Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
+
+1) SR 832.102
+2) Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+6
+
+833.11
+
 § 15
 Diätkosten
 1
 Ausgewiesene Mehrkosten für ärztlich verordnete, lebensnotwendige Diät für
 Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten.
 2
-Sie werden als jährlicher Pauschalbetrag von CHF 2'100 vergütet.
+Sie werden als jährlicher Pauschalbetrag von CHF 2'100.– vergütet.
 § 16
 Kosten von Erholungskuren
 1
 Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines
-angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in ei nem Heim oder Spital durchgeführt worden ist.
+angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder Spital durchgeführt worden ist.
 2
-Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss Artikel 10 Absatz 2 Buchstabe a ELG3) begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
+Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss Art. 10 Abs. 2 Bst. a ELG2) begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
 § 17
 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
 1
 Kosten für ärztlich verordnete Badekuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt berücksichtigt, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle gestanden hat.
-1) SR 832.102
-2) Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
-3) SR 831.30
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-833.11
-
-6
-
 3.2a Kosten für Hilfe und Betreuung wegen Alters, Hinterbliebenenschaft
 oder Behinderung *
 § 18
@@ -279,27 +299,32 @@ b. * von einer direkt angestellten Person;
 c. * von einem anderen Leistungserbringer.
 2
 Die Vergütungen betragen pro Haushalt: *
-a. * im Falle von Absatz 1 Buchstabe a bis CHF 25 pro Stunde;
-b. * im Falle von Absatz 1 Buchstabe b bis CHF 25 pro Stunde zuzüglich der
-Kosten
-für
-die
-obligatorischen
-Sozialversicherungen
-(AHV/IV/EO/ALV/UVG);
-c. * im Falle von Absatz 1 Buchstabe c bis CHF 27.90 pro Stunde;
-d. * in allen Fällen höchstens CHF 5‘500 pro Kalenderjahr.
+a. * im Falle von Abs. 1 Bst. a bis CHF 25.– pro Stunde;
+b. * im Falle von Abs. 1 Bst. b bis CHF 25.– pro Stunde zuzüglich der Kosten
+für die obligatorischen Sozialversicherungen (AHV/IV/EO/ALV/UVG);
+c. * im Falle von Abs. 1 Bst. c bis CHF 27.90 pro Stunde;
+d. * in allen Fällen höchstens CHF 5‘500.– pro Kalenderjahr.
 3
-Im Falle von Absatz 2 Buchstabe b werden die Kosten für die obligatorischen
-Sozialversicherungen direkt an den entsprechenden Träger der Sozialversicherungen überwiesen. *
+Im Falle von Abs. 2 Bst. b werden die Kosten für die obligatorischen Sozialversicherungen direkt an den entsprechenden Träger der Sozialversicherungen überwiesen. *
 4
 …*
+2) SR 831.30
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+7
 5
+
 …*
-6
 …*
 7
 …*
+6
+
 § 18a *
 
 …
@@ -308,7 +333,7 @@ Sozialversicherungen direkt an den entsprechenden Träger der Sozialversicherung
 Kosten für die Betreuung zuhause *
 1
 Kosten für die Betreuung, die zuhause erbracht wird, werden nach Massgabe
-der §§ 19a bis 19c vergütet. *
+der §§ 19a–19c vergütet. *
 2
 …*
 § 19a * Betreuung durch Familienangehörige
@@ -319,21 +344,11 @@ nicht in der EL-Berechnung eingeschlossen ist; und
 b.
 durch die Betreuung eine länger dauernde, wesentliche Erwerbseinbusse
 erleidet.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-833.11
-
-7
-
-Die Kosten werden im Umfang des Erwerbsausfalls vergütet, jedoch höchstens nach Massgabe des anrechenbaren Höchstlohnes gemäss der Unfallversicherungsgesetzgebung1).
 2
-
+Die Kosten werden im Umfang des Erwerbsausfalls vergütet, jedoch höchstens nach Massgabe des anrechenbaren Höchstlohnes gemäss der Unfallversicherungsgesetzgebung1).
 § 19b * Betreuung durch direkt angestellte Betreuungspersonen
 1
-Wird die Betreuung gemäss § 19 durch eine direkt angestellte Betreuungsperson erbracht, werden Bezügerinnen und Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit die Kosten nach Angemes senheit vergütet, jedoch nur für denjenigen Teil der Betreuung, der nicht durch
+Wird die Betreuung gemäss § 19 durch eine direkt angestellte Betreuungsperson erbracht, werden Bezügerinnen und Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit die Kosten nach Angemessenheit vergütet, jedoch nur für denjenigen Teil der Betreuung, der nicht durch
 eine Spitex-Organisation erbracht werden kann.
 § 19c * Betreuung durch andere Leistungserbringer
 1
@@ -343,40 +358,39 @@ Wird die Betreuung gemäss § 19 durch einen anderen als in den §§ 19a oder
 1
 Kosten für die Betreuung, die in Tages- oder Nachtstrukturen erbracht wird,
 werden nach Angemessenheit vergütet.
+
+1) Art. 22 Abs. 1 UVV, SR 832.202
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+8
+
 3.2b Kosten für Betreuung und Pflege wegen Behinderung, spezielle
 Bestimmungen *
 § 20
 Kosten für die Betreuung *
 1
 Kosten für die Betreuung durch einen Leistungserbringer, der gemäss § 27
-des Behindertenhilfegesetzes 2) anerkannt ist, werden im Umfang der nicht personalen Leistungen vergütet. *
+des Behindertenhilfegesetzes1) anerkannt ist, werden im Umfang der nicht personalen Leistungen vergütet. *
 a. * …
 b. * …
 2
 Keine Vergütung erfolgt, wenn die Kosten durch Kantonsbeiträge gemäss der
 Behindertenhilfegesetzgebung vergütet werden. *
 3
-Der Höchstbetrag gemäss Art. 14 Absatz 3 Buchstabe a Ziffer 1 ELG3) beträgt
-CHF 60‘000. *
+Der Höchstbetrag gemäss Art. 14 Abs. 3 Bst. a Ziff. 1 ELG2) beträgt
+CHF 60‘000.–. *
 § 21 *
 
 …
 
-1) Art. 22 Abs. 1 UVV, SR 832.202
-2) Gesetz vom 29. September 2016 über die Behindertenhilfe, GS 2016,071, SGS 853.
-3) SR 831.30
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-8
-
-833.11
-
 § 21a * Kosten für die Pflege in IFEG-Institutionen
 1
-Kosten für die Pflege in Institutionen, die gemäss Bundesgesetz vom 6. Oktober 20061) über die Institutionen zur Förderung der Eingliederung von invaliden
+Kosten für die Pflege in Institutionen, die gemäss Bundesgesetz vom 6. Oktober 20063) über die Institutionen zur Förderung der Eingliederung von invaliden
 Personen (IFEG) anerkannt sind, werden vergütet, wenn:
 a.
 die Pflegeleistungen durch einen KVG-anerkannten Leistungserbringer
@@ -395,39 +409,50 @@ durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden
 sind.
 2
 Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den
-Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg ent sprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
-3
-Tagesstrukturen gemäss § 21 sind den medizinischen Behandlungsorten gemäss Absatz 2 gleichgestellt.
-4
-Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport
-zu und von Werkstätten und Tagesstätten auf private Anbieter für Behinderten transporte angewiesen sind, werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den Aufenthalt in der Werkoder Tagesstätte vorliegt. Der Höchstbetrag gemäss Artikel 14 Absatz 3 Buchstabe b ELG wird in diesen Fällen auf CHF 25'000 erhöht. *
-
-3.3 Kosten für Hilfsmittel und Hilfsgeräte *
-§ 23
-Anspruch
-1
-Bezüger von Ergänzungsleistungen haben im Rahmen vom Artikel 14 Absatz 1 Buchstabe f ELG2) Anspruch auf die Vergütung der Anschaffungskosten
-oder der Miete der im Anhang aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Für die im Anhang mit einem Stern (*) bezeichneten Hilfsmittel und Hilfsgeräte werden nur die Mietkosten vergütet.
-1) SR 831.26
+Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
+1) Gesetz vom 29. September 2016 über die Behindertenhilfe, GS 2016,071, SGS 853.
 2) SR 831.30
+3) SR 831.26
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
 
-833.11
-
 9
 
+833.11
+
+3
+
+Tagesstrukturen gemäss § 21 sind den medizinischen Behandlungsorten gemäss Abs. 2 gleichgestellt.
+4
+Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport
+zu und von Werkstätten und Tagesstätten auf private Anbieter für Behindertentransporte angewiesen sind, werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den Aufenthalt in der Werkoder Tagesstätte vorliegt. Der Höchstbetrag gemäss Art. 14 Abs. 3 Bst. b ELG
+wird in diesen Fällen auf CHF 25'000.– erhöht. *
+
+3.3 Kosten für Hilfsmittel und Hilfsgeräte *
+§ 23
+Anspruch
+1
+Bezüger
+von
+Ergänzungsleistungen
+haben
+im
+Rahmen
+vom
+Art. 14 Abs. 1 Bst. f ELG1) Anspruch auf die Vergütung der Anschaffungskosten oder der Miete der im Anhang aufgeführten Hilfsmittel oder Hilfsgeräte
+(Pflegehilfsgeräte und Behandlungsgeräte). Für die im Anhang mit einem Stern
+(*) bezeichneten Hilfsmittel und Hilfsgeräte werden nur die Mietkosten vergütet.
+2
 Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln,
 a.
-die im Anhang zur Verordnung vom 28. August 1978 1) über die Abgabe
+die im Anhang zur Verordnung vom 28. August 1978 2) über die Abgabe
 von Hilfsmitteln durch die Altersversicherung aufgeführt sind; und
 b.
 an welche die AHV einen Kostenbeitrag geleistet hat.
 3
-Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen
-eines chirurgischen Eingriffes eingesetzt werden.
+Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
 4
 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel
 nicht aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden. Die Hilfsgeräte gemäss Anhang werden nur für die
@@ -437,40 +462,14 @@ Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung
 des Hilfsmittels einfach und zweckmässig ist.
 6
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-2
-
 § 24
 Abklärung
 1
 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder
 dessen Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
-die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-2
-Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
-von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
-anerkannten Expertenperson bescheinigt sein.
-3
-Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14 Absatz 1 Buchstabe f ELG2).
-
-4 Schlussbestimmungen
-§ 25
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a.
-die Verordnung vom 23. Dezember 1997 3) über die Einführung eines Freibetrages für selbstbewohnte Liegenschaften bei der Vermögensanrechung bezüglich Abklärung des Ergänzungsleistungsanspruches,
-b.
-die Verordnung vom 2. März 1999 4) zum Ergänzungsleistungsgesetz zur
-AHV und IV.
-1)
-2)
-3)
-4)
-
-SR 831.135.1
-SR 831.30
-GS 32.1092, SGS 833.22
-GS 33.631, SGS 833.11
+die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invali denhilfe oder einer Beschäftigungstherapiestelle beizubringen.
+1) SR 831.30
+2) SR 831.135.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -480,10 +479,33 @@ GS 36.0471
 
 833.11
 
+2
+
+Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
+von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
+anerkannten Expertenperson bescheinigt sein.
+3
+Die Kosten für die Abklärungen gelten als Kosten im Sinne von
+Art. 14 Abs. 1 Bst. f ELG1).
+
+4 Schlussbestimmungen
+§ 25
+Aufhebung bisherigen Rechts
+1
+Es werden aufgehoben:
+a.
+die Verordnung vom 23. Dezember 1997 2) über die Einführung eines Freibetrages für selbstbewohnte Liegenschaften bei der Vermögensanrechung bezüglich Abklärung des Ergänzungsleistungsanspruches,
+b.
+die Verordnung vom 2. März 19993) zum Ergänzungsleistungsgesetz zur
+AHV und IV.
 § 26
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
+1) SR 831.30
+2) GS 32.1092, SGS 833.22
+3) GS 33.631, SGS 833.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1121,6 +1143,66 @@ geändert
 
 GS 2017.027
 
+29.08.2017
+
+01.01.2018
+
+Titel 2
+
+geändert
+
+GS 2017.047
+
+29.08.2017
+
+01.01.2018
+
+§4
+
+aufgehoben
+
+GS 2017.047
+
+29.08.2017
+
+01.01.2018
+
+§ 4a
+
+eingefügt
+
+GS 2017.047
+
+29.08.2017
+
+01.01.2018
+
+§ 4b
+
+eingefügt
+
+GS 2017.047
+
+29.08.2017
+
+01.01.2018
+
+§ 4c
+
+eingefügt
+
+GS 2017.047
+
+29.08.2017
+
+01.01.2018
+
+§ 4d
+
+eingefügt
+
+GS 2017.047
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
@@ -1160,6 +1242,16 @@ geändert
 
 wg. GS 37.1145
 
+Titel 2
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.047
+
 §4
 
 22.02.2011
@@ -1169,6 +1261,56 @@ wg. GS 37.1145
 totalrevidiert
 
 GS 37.393
+
+§4
+
+29.08.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.047
+
+§ 4a
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.047
+
+§ 4b
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.047
+
+§ 4c
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.047
+
+§ 4d
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.047
 
 §6
 
@@ -1460,6 +1602,23 @@ geändert
 
 GS 2016.072
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 18 Abs. 5, lit. c.
 
 06.12.2016
@@ -1519,23 +1678,6 @@ GS 2016.072
 aufgehoben
 
 GS 2017.027
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-833.11
-
-14
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18a
 
