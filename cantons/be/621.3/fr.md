@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.3"
 title: "Gesetz über den SNB-Gewinnausschüttungsfonds"
 lang: "fr"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/134465/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/134467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le Fonds des distributions du bénéfice de la BNS (LFBNS)
-du 17.11.2015 (état au 31.12.2015)
+du 17.11.2015 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -36,18 +36,14 @@ Alimentation
 Le Fonds est alimenté lorsque le montant de la part du bénéfice allouée au
 canton en vertu de la convention entre le Département fédéral des finances et
 la Banque nationale suisse (convention sur la distribution du bénéfice de la
-BNS) est en augmentation. La somme versée au Fonds correspond à la
-différence entre le montant ordinaire et le montant supérieur de la part du
-bénéfice distribuée.
+BNS) est en augmentation. La somme versée au Fonds correspond à la différence entre le montant ordinaire et le montant supérieur de la part du bénéfice
+distribuée.
 2
 
-Le Fonds n’est alimenté que si les exigences du frein à l’endettement
-appliqué au compte de fonctionnement et au compte des investissements sont
-respectées pour l’exercice au débit duquel l’alimentation est portée.
+Le Fonds n’est alimenté que si les exigences du frein à l’endettement appliqué au compte de fonctionnement et au compte des investissements sont respectées pour l’exercice au débit duquel l’alimentation est portée.
 3
 
-Toute avance au Fonds prélevée sur le compte de fonctionnement est
-proscrite.
+Toute avance au Fonds prélevée sur le compte de fonctionnement est proscrite.
 4
 
 Le montant maximal de la fortune du Fonds est fixé à 250 millions de francs.
@@ -63,10 +59,8 @@ Art. 3
 Prélèvement
 1
 Des ressources sont prélevées sur le Fonds lorsque le montant de la part du
-bénéfice allouée au canton en vertu de la convention sur la distribution du
-bénéfice de la BNS est en diminution. La somme prélevée sur le Fonds
-correspond à la différence entre le montant ordinaire et le montant inférieur de
-la part du bénéfice distribuée.
+bénéfice allouée au canton en vertu de la convention sur la distribution du bénéfice de la BNS est en diminution. La somme prélevée sur le Fonds correspond à la différence entre le montant ordinaire et le montant inférieur de la part
+du bénéfice distribuée.
 2
 
 Les prélèvements sont effectués en faveur du compte de fonctionnement,
@@ -76,11 +70,10 @@ Alimentation comptabilisée sur l’exercice 2015
 1
 Sur l’exercice 2015, le Fonds est alimenté à hauteur de la part du bénéfice
 que la BNS distribue au canton pour l’exercice 2014.
-Art. 5
-1
-Tant que des ressources sont disponibles dans le fonds, seule la moitié du
-bénéfice distribué au canton en vertu de la convention sur la distribution du
-bénéfice de la BNS est inscrite au budget et au plan intégré missionfinancement.
+Art. 5 *
+
+…
+
 Art. 6
 Entrée en vigueur, limitation de la durée de validité
 1
@@ -93,10 +86,6 @@ Au nom du Grand Conseil,
 le président: Jost
 le secrétaire général: Trees
 
-3
-
-621.3
-
 Extrait du procès-verbal du Conseil-exécutif du 27 avril 2016
 Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait
 usage du droit de demander le vote populaire contre la loi sur le Fonds des
@@ -105,17 +94,18 @@ La loi doit être insérée dans le Recueil officiel des lois bernoises.
 Certifié exact
 Le chancelier: Auer
 
-621.3
+3
 
-4
+621.3
 
 Tableau des modifications par date de décision
 Décision
 17.11.2015
+12.06.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 31.12.2015
+01.01.2018
 
 Elément
 
@@ -124,14 +114,17 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 5
 
 première version
+abrogé
 
 16-033
-
-5
+18-047
 
 621.3
+
+4
 
 Tableau des modifications par disposition
 Elément
@@ -139,17 +132,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 5
 
 17.11.2015
+12.06.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 31.12.2015
+01.01.2018
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
 
 16-033
+18-047
