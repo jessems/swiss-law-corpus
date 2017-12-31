@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordinanza del 7 novembre 2007 sulle strade nazionali (OSN)"
 short: "OSN"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sulle strade nazionali
 725.111
 
 (OSN)
-del 7 novembre 2007 (Stato 1° gennaio 2016)
+del 7 novembre 2007 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 7 capoverso 2, 21 capoverso 3, 41 capoverso 2, 44 capoverso 2, 49a
-capoverso 3, 60 e 62a capoversi 3, 5 e 7 della legge federale dell’8 marzo 19601
+visti gli articoli 7 capoverso 2, 7a capoverso 3, 21 capoverso 3, 41 capoverso 2,
+49a capoverso 3, 60 e 62a capoversi 3, 5 e 7 della legge federale dell’8 marzo 19601
 sulle strade nazionali (LSN);
 visti gli articoli 3 e 106 capoverso 1 della legge federale del 19 dicembre 19582
-sulla circolazione stradale (LCStr),
+sulla circolazione stradale (LCStr),3
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -67,6 +67,9 @@ RU 2007 5957
 RS 725.11
 2
 RS 741.01
+3
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6791).
 
 1
 
@@ -90,11 +93,11 @@ h.
 le installazioni per la circolazione quali segnali, impianti di segnalazione,
 segnaletica orizzontale, recinzioni e dispositivi antiabbaglianti;
 
-i.
+i.4
 
 le installazioni per dirigere, rilevare e influenzare il traffico e per la gestione
-del traffico, quali centrali di gestione del traffico, i sistemi di gestione e di
-rilevamento del traffico, comprese le necessarie banche dati;
+del traffico, quali centrali di gestione del traffico, aree di attesa e di stazionamento, sistemi di regolazione e di rilevamento del traffico, comprese le
+necessarie banche dati;
 
 j.
 
@@ -119,12 +122,51 @@ n.
 corsie e aree di parcheggio situate nelle immediate vicinanze delle strade
 nazionali, comprese le vie d’accesso e di uscita;
 
-o.3 gli impianti doganali, ad eccezione delle infrastrutture che servono allo sdoganamento.
+o.5 gli impianti doganali, ad eccezione delle infrastrutture che servono allo sdoganamento.
 Art. 3
 
 Iscrizione nel registro fondiario
 
 I fondi delle strade nazionali devono essere menzionati come tali nel registro fondiario.
+Art. 3a6
+
+Rapporto sul programma di sviluppo strategico
+
+Il rapporto di cui all’articolo 11a capoverso 2 LSN comprende in particolare:
+a.
+
+4
+5
+6
+
+2
+
+il piano generale per lo sviluppo della rete delle strade nazionali, pianificato
+a lungo termine, inclusa una rappresentazione grafica;
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6791).
+Introdotto dal il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
+
+Strade nazionali. O
+
+725.111
+
+b.
+
+dati sulle condizioni generali del traffico, in particolare scenari demografici,
+previsioni del traffico e criteri di valutazione;
+
+c.
+
+dati sull’evoluzione del traffico e dei problemi di capacità della rete delle
+strade nazionali nonché sullo stato di attuazione delle misure di potenziamento già decise e dei maggiori progetti sulla rete delle strade nazionali;
+
+d.
+
+un elenco delle misure di potenziamento e dei maggiori progetti sulla rete
+delle strade nazionali con l’indicazione di costi e benefici.
+
 Art. 4
 
 Programma di costruzione annuale
@@ -136,17 +178,7 @@ Provvedimenti preparatori
 
 Gli organi competenti per l’elaborazione dei piani, la progettazione, la costruzione,
 la sistemazione, la manutenzione e l’esercizio delle strade nazionali sono autorizzati,
-3
-
-2
-
-Introdotto dal il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-
-Strade nazionali. O
-
-725.111
-
-nell’ambito dell’articolo 15 della legge federale del 20 giugno 19304 sull’espropriazione (LEspr), ad adottare i provvedimenti preparatori indispensabili quali sopralluoghi, rilievi planimetrici, sondaggi, picchettamenti e misurazioni sul terreno.
+nell’ambito dell’articolo 15 della legge federale del 20 giugno 19307 sull’espropriazione (LEspr), ad adottare i provvedimenti preparatori indispensabili quali sopralluoghi, rilievi planimetrici, sondaggi, picchettamenti e misurazioni sul terreno.
 Art. 6
 
 Impianti accessori
@@ -174,56 +206,83 @@ fissa il momento in cui saranno realizzati.
 5 I contratti tra il Cantone e il gestore degli impianti accessori devono essere sotto-
 
 posti all’Ufficio federale delle strade (USTRA) per approvazione.
-Art. 7
-
-Aree di sosta
-
-1 Le aree di sosta sono zone destinate agli utenti della strada che desiderano fare una
-
-pausa di breve durata.
-2 Sulle aree di sosta l’USTRA può autorizzare contro rimunerazione impianti di
-
-rifornimento e di vitto quali chioschi, veicoli di venditori ambulanti o bancarelle. Le
-autorizzazioni vengono rilasciate per una durata massima di cinque anni.
-3 Prima del rilascio o del rinnovo di un’autorizzazione devono essere sentiti il Can-
-
-tone di stanza e il Cantone confinante se un’area di servizio si trova sul territorio di
-quest’ultimo dieci chilometri prima o dopo l’area di sosta interessata.
-4 L’attrezzatura degli impianti e i servizi offerti devono corrispondere alle esigenze
-
-degli utenti della strada. La mescita e la vendita di alcolici sono vietate.
-5 Gli
-
-impianti non devono essere installati in modo fisso. Essi vanno rimossi
-dall’area di sosta ogni sera; in casi giustificati l’USTRA può autorizzare eccezioni.
-
-4
+7
 
 RS 711
 
 3
 
 725.111
+Art. 78
 
 Strade e altre vie di trasporto e comunicazione
 
-6 Lungo la carreggiata continua è vietato collocare cartelli che segnalano le possibilità di ristoro.
+Aree di sosta
 
-Art. 7a5
+1 Chi intende gestire sulle aree di sosta impianti di distribuzione di vettori energetici
+
+alternativi, quali stazioni di ricarica veloce, oppure strutture per il rifornimento e il
+vitto, quali chioschi, veicoli di venditori ambulanti o bancarelle, necessita di
+un’autorizzazione da parte dell’USTRA. Le autorizzazioni vengono rilasciate:
+a.
+
+per una durata massima di 30 anni per gli impianti di distribuzione di vettori
+energetici alternativi;
+
+b.
+
+per una durata massima di cinque anni per le strutture per il rifornimento e il
+vitto.
+
+2 L’utilizzo dell’infrastruttura delle strade nazionali per l’esercizio di impianti di
+
+distribuzione di vettori energetici alternativi e di strutture per il rifornimento e il
+vitto è soggetto al versamento di un’indennità. Nel determinarne l’importo si deve
+tenere conto in particolare di eventuali prefinanziamenti sostenuti dalla Confederazione per la realizzazione delle condutture sino ai punti di erogazione nelle aree di
+sosta.
+3 Prima del rilascio o del rinnovo di un’autorizzazione per una struttura per il rifornimento e il vitto devono essere sentiti il Cantone di stanza e il Cantone confinante,
+se un’area di servizio si trova sul territorio di quest’ultimo a una distanza di dieci
+chilometri prima o dopo l’area di sosta interessata.
+4 L’attrezzatura delle strutture per il rifornimento e il vitto e i servizi offerti devono
+corrispondere alle esigenze degli utenti della strada. La mescita e la vendita di
+alcolici sono vietate.
+5 Le strutture per il rifornimento e il vitto non devono essere installate in modo fisso.
+6 Lungo la carreggiata continua è vietato collocare cartelli che segnalano le strutture
+
+per il rifornimento e il vitto.
+7 L’USTRA crea i presupposti tecnici necessari alla costruzione e all’esercizio di
+
+impianti di distribuzione di vettori energetici alternativi.
+Art. 7a9
 
 Interessi della protezione della natura e del paesaggio
 
 1 La Confederazione chiarisce in sede di pianificazione e progettazione se sono
 
 necessari provvedimenti a tutela degli interessi di cui all’articolo 3 capoverso 1 della
-legge federale del 1° luglio 19666 sulla protezione della natura e del paesaggio. Essa
-partecipa ai costi dei lavori di esecuzione dei provvedimenti che rientrano
+legge federale del 1° luglio 196610 sulla protezione della natura e del paesaggio.
+Essa partecipa ai costi dei lavori di esecuzione dei provvedimenti che rientrano
 nell’ambito di competenza dei Cantoni.
 2 I provvedimenti e la partecipazione ai costi sono definiti nell’ambito del progetto
 
 esecutivo.
-3 L’esecuzione dei provvedimenti e la partecipazione definitiva ai costi da parte
 
+8
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6791).
+Introdotto dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
+RS 451
+
+Strade nazionali. O
+
+725.111
+
+3 L’esecuzione dei provvedimenti e la partecipazione definitiva ai costi da parte
 della Confederazione sono disciplinate in una convenzione sulle prestazioni tra il
 Cantone compente e l’USTRA.
 4 Se durante la fase di costruzione si rendono necessari provvedimenti non previsti,
@@ -237,7 +296,7 @@ decide sulla partecipazione ai costi da parte della Confederazione.
 6 Dopo aver consultato i servizi cantonali, l’USTRA coordina i lavori nell’area
 
 permanentemente o temporaneamente necessaria per la costruzione di strade nazionali.
-Art. 7b7
+Art. 7b11
 
 Trasferimento della proprietà
 
@@ -250,20 +309,6 @@ mandati assegnati a imprese, ingegneri e architetti.
 
 sono ancora in corso operazioni di acquisto fondiario, la proprietà è trasmessa alla
 Confederazione soltanto dopo il regolamento delle procedure.
-
-5
-6
-7
-
-4
-
-Introdotto dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
-RS 451
-Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-
-Strade nazionali. O
-
-725.111
 
 Capitolo 2: Costruzione, sistemazione e utilizzazione delle strade
 nazionali
@@ -298,7 +343,17 @@ la stima dei costi.
 
 sull’economia, l’ambiente e la società. I provvedimenti proposti tengono conto della
 situazione territoriale e dei differenti modi di trasporto.
+
+11
+
+Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+
+5
+
+725.111
 Art. 9
+
+Strade e altre vie di trasporto e comunicazione
 
 Zone riservate
 
@@ -331,6 +386,10 @@ Stesura definitiva e approvazione del progetto generale
 
 1 I documenti del progetto generale devono comprendere:
 
+12
+
+6
+
 a.
 
 il piano della situazione in scala 1:5000;
@@ -343,11 +402,6 @@ altezze;
 c.
 
 il rapporto tecnico e le relative misure di accompagnamento;
-5
-
-725.111
-
-Strade e altre vie di trasporto e comunicazione
 
 d.
 
@@ -365,7 +419,7 @@ g.
 
 le proposte del Cantone e i pareri dei Comuni;
 
-h.8
+h.12
 
 i corapporti dei seguenti servizi:
 1. servizio cantonale della protezione dell’ambiente e della pianificazione
@@ -373,6 +427,13 @@ del territorio,
 2. servizio cantonale incaricato della protezione della natura e del paesaggio,
 3. servizio cantonale incaricato della tutela degli interessi archeologici, e
 4. servizio cantonale competente in materia di traffico lento.
+
+Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2263).
+
+Strade nazionali. O
+
+725.111
 
 2 Il DATEC sottopone al Consiglio federale per decisione il progetto generale entro
 
@@ -423,22 +484,10 @@ g.
 
 il rapporto tecnico comprese le misure complementari;
 
-gbis.9 breve rapporto sul traffico lento, se del caso;
+gbis.13 breve rapporto sul traffico lento, se del caso;
 h.
-8
-9
-
-6
 
 il piano di drenaggio;
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 2263).
-Introdotta dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-
-725.111
-
-Strade nazionali. O
 
 i.
 
@@ -457,11 +506,24 @@ l.
 la tabella dei fondi;
 
 m. i documenti relativi ad altre autorizzazioni di competenza della Confederazione;
-n.10 eventuale piano di protezione e scavo per il luogo di ritrovamento di reperti
+n.14 eventuale piano di protezione e scavo per il luogo di ritrovamento di reperti
 archeologici e paleontologici.
 2 Il DATEC esamina entro dieci giorni se l’incartamento è completo e lo trasmette al
 
 Cantone per parere e pubblicazione.
+
+13
+14
+
+Introdotta dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+Introdotta dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
+
+7
+
+725.111
+
+Strade e altre vie di trasporto e comunicazione
+
 3 Il DATEC approva il progetto esecutivo entro sei mesi dalla conclusione della
 
 procedura d’istruzione. Esso informa le parti della conclusione della procedura
@@ -472,24 +534,28 @@ Distanze degli allineamenti
 
 1 Le distanze degli allineamenti dagli assi stradali sono:
 
-a. per le strade nazionali di prima classe
+a.
+
+per le strade nazionali di prima classe
 
 25 m
 
-b. per le strade nazionali di seconda classe di cui è prevista una
-futura sistemazione:
+b.
+
+per le strade nazionali di seconda classe di cui è prevista una futura sistemazione:
 – a strada nazionale di prima classe
-– di cui non è prevista una tale sistemazione, secondo
-la sezione stradale
 
 25 m
+
+– di cui non è prevista una tale sistemazione, secondo la sezione
+stradale
+
 20–25 m
 
-c. per le strade nazionali di terza classe, secondo la sezione stradale
+c.15 per le strade nazionali di terza classe, secondo la sezione stradale 10–25 m
+d.
 
-15–25 m
-
-d. per le strade nazionali nelle regioni urbane
+per le strade nazionali nelle regioni urbane
 
 20–25 m
 
@@ -499,28 +565,19 @@ devono essere stabilite secondo le disposizioni del capoverso 1.
 3 Se le circostanze lo esigono, si può derogare a questa regola per stabilire distanze
 
 diverse o delimitare gli allineamenti verticalmente.
-Art. 13a11
+4 Per i nuovi tratti integrati nella rete delle strade nazionali secondo l’articolo 8a
+
+capoverso 1 LSN gli allineamenti e le linee di arretramento stabiliti secondo il diritto
+cantonale si applicano fino alla determinazione legale degli allineamenti delle strade
+nazionali.16
+Art. 13a17
 
 Pubblicazione degli allineamenti nel Catasto delle restrizioni
 di diritto pubblico della proprietà
 
 La pubblicazione degli allineamenti nel Catasto delle restrizioni di diritto pubblico
-della proprietà, secondo l’articolo 16 della legge del 5 ottobre 200712 sulla geoinformazione, deve considerarsi una pubblicazione ai sensi dell’articolo 29 LSN.
-
-10
-11
-12
-
-Introdotta dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4603).
-Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-RS 510.62
-
-7
-
-725.111
+della proprietà, secondo l’articolo 16 della legge del 5 ottobre 200718 sulla geoinformazione, deve considerarsi una pubblicazione ai sensi dell’articolo 29 LSN.
 Art. 14
-
-Strade e altre vie di trasporto e comunicazione
 
 Picchettamento
 
@@ -528,8 +585,25 @@ Le seguenti prescrizioni si applicano al picchettamento ai sensi dell’articolo
 LSN:
 a.
 
+15
+16
+17
+18
+
+8
+
 il perimetro delle proprietà fondiarie da acquistare deve essere evidenziato
 così come tutte le superfici collegate requisite per misure ecologiche sostitutive;
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6791).
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6791).
+Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+RS 510.62
+
+Strade nazionali. O
+
+725.111
 
 b.
 
@@ -553,7 +627,7 @@ Esame di impatto ambientale e collaudo ecologico
 
 1 Durante l’elaborazione del piano di sistemazione e la progettazione delle strade
 
-nazionali si deve procedere a un esame plurifase dell’impatto ambientale in conformità al numero 11.1 dell’allegato all’ordinanza del 19 ottobre 198813 concernente
+nazionali si deve procedere a un esame plurifase dell’impatto ambientale in conformità al numero 11.1 dell’allegato all’ordinanza del 19 ottobre 198819 concernente
 l’esame dell’impatto sull’ambiente.
 2 In ogni fase del progetto occorre verificare le basi tecniche e l’impatto sull’am-
 
@@ -578,27 +652,26 @@ costi di costruzione, di manutenzione e d’esercizio devono essere esposti sepa
 
 progetto avanzate da terzi, valutandole da un punto di vista tecnico e ambientale,
 nonché nell’ottica dei costi e dei benefici.
-
-13
-
-8
-
-RS 814.011
-
-Strade nazionali. O
-
-725.111
-
 4 Le indicazioni inerenti ai costi del progetto esecutivo devono essere adattate in
 
 funzione di eventuali modifiche dovute a decisioni su opposizioni o ricorsi.
+
+19
+
+RS 814.011
+
+9
+
+725.111
 Art. 18
+
+Strade e altre vie di trasporto e comunicazione
 
 Esame dei progetti dettagliati
 
 L’esame dei progetti dettagliati può essere affidato a un ingegnere verificatore.
 Questo esame non costituisce una consegna dell’opera e non esime l’ingegnere
-incaricato del progetto dalle sue responsabilità.14
+incaricato del progetto dalle sue responsabilità.20
 Art. 19
 
 Annuncio all’autorità di sorveglianza sulla misurazione ufficiale
@@ -639,27 +712,30 @@ Stima del valore venale e indennità
 
 Per la stima del valore venale del terreno che deve essere ceduto per la costruzione
 stradale nella procedura di rilottizzazione o per la stima degli inconvenienti non
-14
+rimunerabili in virtù della nuova ripartizione, i Cantoni possono prescrivere, nelle
+loro disposizioni d’esecuzione, l’applicazione della LEspr21.
+
+20
+21
+
+10
 
 Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4281).
+RS 711
 
-9
+Strade nazionali. O
+
+Art. 24
 
 725.111
-
-Strade e altre vie di trasporto e comunicazione
-
-rimunerabili in virtù della nuova ripartizione, i Cantoni possono prescrivere, nelle
-loro disposizioni d’esecuzione, l’applicazione della LEspr15.
-Art. 24
 
 Eccezioni al divieto di cambiare la destinazione dei fondi e
 all’obbligo di restituire i contributi
 
 Per le eccezioni al divieto di cambiare la destinazione dei fondi e di frazionamento
 nonché all’obbligo di restituire i contributi si applicano gli articoli 36 lettera d e 37
-capoverso 3 dell’ordinanza del 7 dicembre 199816 sui miglioramenti strutturali.
+capoverso 3 dell’ordinanza del 7 dicembre 199822 sui miglioramenti strutturali.
 Art. 25
 
 Eccezioni nella procedura di rilottizzazione
@@ -673,7 +749,7 @@ Espropriazione
 1 Se l’acquisto del terreno avviene per espropriazione, il DATEC trasmette al presi-
 
 dente della Commissione di stima competente i piani approvati. Questi valgono
-come piano dell’opera secondo l’articolo 27 capoverso 1 LEspr17. Al presidente
+come piano dell’opera secondo l’articolo 27 capoverso 1 LEspr23. Al presidente
 della Commissione di stima devono anche essere inviati il piano d’espropriazione e
 le tabelle dei fondi conformemente all’articolo 27 capoverso 2 LEspr.
 2 La procedura di deposito dei piani prevista dal diritto sull’espropriazione è intesa
@@ -694,7 +770,7 @@ Tasse
 
 zione nel perimetro di una strada nazionale, possono essere riscosse tasse secondo le
 aliquote corrispondenti delle tariffe cantonali del registro fondiario. Non è tuttavia
-riscossa alcuna tassa per le iscrizioni in questo registro (art. 954 Codice civile18),
+riscossa alcuna tassa per le iscrizioni in questo registro (art. 954 Codice civile24),
 tranne quando la loro causa risiede esclusivamente nella costruzione stradale oppure
 quando riguardano aziende non agricole.
 2 Le
@@ -704,21 +780,19 @@ necessarie alla costruzione di strade nazionali sono riscosse in conformità del
 disposizioni di diritto federale concernenti le tasse e le indennità nella procedura
 d’espropriazione.
 
-15
-16
-17
-18
+22
+23
+24
 
-10
-
-RS 711
 RS 913.1
 RS 711
 RS 210
 
-Strade nazionali. O
+11
 
 725.111
+
+Strade e altre vie di trasporto e comunicazione
 
 Sezione 3: Sistemazione e utilizzazione
 Art. 28
@@ -739,7 +813,7 @@ soggetta all’autorizzazione dell’USTRA.
 
 è soggetta al versamento di un’indennità. L’indennità deve di
 regola corrispondere al valore di mercato. L’utilizzazione da parte dei Cantoni per
-esigenze proprie è esente da indennità, a condizione che venga concessa la reciprocità.19
+esigenze proprie è esente da indennità, a condizione che venga concessa la reciprocità.25
 
 3 Le
 
@@ -749,7 +823,7 @@ un’utilizzazione molteplice sono a carico dei terzi.
 4 L’USTRA può adottare le misure necessarie al ripristino dello stato originario a
 
 spese del trasgressore, indipendentemente dall’avvio o dall’esito di un procedimento
-penale.20
+penale.26
 Art. 30
 
 Progetti di costruzione di terzi nel settore delle strade nazionali
@@ -778,18 +852,18 @@ le modifiche del terreno, per esempio le cave di sabbia.
 strada nazionale e per evitare pericoli alle persone e alle cose. Le spese sono a carico
 del titolare del permesso.
 
-19
-20
+25
+26
+
+12
 
 Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
 (RU 2015 2263).
 Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
 
-11
+Strade nazionali. O
 
 725.111
-
-Strade e altre vie di trasporto e comunicazione
 
 Capitolo 3: Completamento della rete delle strade nazionali approvata
 Sezione 1: In generale
@@ -841,11 +915,11 @@ Progetto esecutivo
 per l’approvazione. Entro tre mesi l’USTRA comunica al Cantone quali parti del
 progetto non sono finanziate dalla Confederazione.
 
-12
-
-Strade nazionali. O
+13
 
 725.111
+
+Strade e altre vie di trasporto e comunicazione
 
 2 Se l’USTRA e il Cantone non giungono a un accordo, quest’ultimo inoltra al
 
@@ -873,54 +947,31 @@ a.
 
 le commesse edili a partire da 2 milioni di franchi;
 
-b.21 le commesse per forniture e servizi a partire da 350 000 franchi.
+b.27
+
+le commesse per forniture e servizi a partire da 350 000 franchi.
+
 2 Possono essere deliberate su invito e, se possibile, sulla base di tre offerte almeno:
 
 a.
 
 le commesse edili a partire da 500 000 franchi;
 
-b.22
-
-le commesse per forniture e servizi a partire da 230 000 franchi.
-
+b.28 le commesse per forniture e servizi a partire da 230 000 franchi.
 3 Le altre commesse possono essere deliberate mediante trattative private.
 4 L’offerta più conveniente dal profilo economico ottiene l’appalto.
 5 D’intesa
 
 con il Dipartimento federale dell’economia, della formazione e della
-ricerca23 e il Dipartimento federale delle finanze, il DATEC adegua i valori soglia
-alle disposizioni dell’Accordo del 15 aprile 199424 sugli appalti pubblici (Accordo
-GATT).25
+ricerca29 e il Dipartimento federale delle finanze, il DATEC adegua i valori soglia
+alle disposizioni dell’Accordo del 15 aprile 199430 sugli appalti pubblici (Accordo
+GATT).31
 Art. 39
 
 Diritto applicabile
 
 Per il resto è applicabile il diritto cantonale.
-
-21
-22
-23
-
-24
-25
-
-Nuovo testo giusta il n. I dellO del 17 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4281).
-Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4281).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen. 2013.
-RS 0.632.231.422
-Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
-
-13
-
-725.111
 Art. 40
-
-Strade e altre vie di trasporto e comunicazione
 
 Approvazione dell’USTRA
 
@@ -928,14 +979,35 @@ Approvazione dell’USTRA
 
 dell’aggiudicazione i Cantoni devono sottoporre all’approvazione
 dell’USTRA le seguenti commesse:
+
+27
+28
+29
+
+30
+31
+
+14
+
+Nuovo testo giusta il n. I dellO del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4281).
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4281).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 2004 4937), con effetto
+dal 1° gen. 2013.
+RS 0.632.231.422
+Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
+
+Strade nazionali. O
+
 a.
+
+725.111
 
 le commesse edili a partire da 2 milioni di franchi;
 
-b.26
-
-le commesse per forniture e servizi a partire da 230 000 franchi.
-
+b.32 le commesse per forniture e servizi a partire da 230 000 franchi.
 2 L’USTRA decide dell’approvazione entro un mese.
 3 Le altre commesse devono essere rese note all’USTRA prima dell’inizio dei lavori
 
@@ -943,7 +1015,7 @@ di costruzione oppure prima della fornitura o della prestazione di servizi.
 4 Il
 
 DATEC adegua i valori del capoverso 1 alle disposizioni dell’Accordo
-GATT27.28
+GATT33.34
 
 Sezione 4: Esecuzione
 Art. 41
@@ -977,32 +1049,30 @@ Art. 43
 Conto finale e piani conformi ai lavori eseguiti
 
 I Cantoni devono presentare all’USTRA un conto finale per ogni opera costruita.
-Entro due anni dall’entrata in servizio provvedono alla stesura dei documenti con-
+Entro due anni dall’entrata in servizio provvedono alla stesura dei documenti conformi ai lavori eseguiti (piani, dati elettronici) di tutte le opere e le installazioni
+tecniche.
 
-26
-27
-28
-
-14
+32
+33
+34
 
 Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4281).
 RS 0.632.231.422
 Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
 
-Strade nazionali. O
+15
 
 725.111
-
-formi ai lavori eseguiti (piani, dati elettronici) di tutte le opere e le installazioni
-tecniche.
 Art. 44
+
+Strade e altre vie di trasporto e comunicazione
 
 Documentazione
 
 Al momento della consegna devono essere disponibili i documenti necessari
 all’esercizio, alla sorveglianza e alla manutenzione di tutte le opere e le installazioni
-tecniche.29 Essi vanno consegnati all’USTRA.
+tecniche.35 Essi vanno consegnati all’USTRA.
 
 Sezione 5: Trasmissione della proprietà
 Art. 45
@@ -1016,7 +1086,7 @@ regolare le operazioni d’acquisto fondiario non ancora concluse.
 3 Con la conclusione del progetto, gli impegni vincolati alla costruzione sono tra-
 
 smessi alla Confederazione per successione universale. Il progetto è considerato
-concluso non appena terminata la consegna dell’opera senza che siano state riscontrate importanti manchevolezze.30 La Confederazione è legittimata a far valere
+concluso non appena terminata la consegna dell’opera senza che siano state riscontrate importanti manchevolezze.36 La Confederazione è legittimata a far valere
 pretese da contratti d’opera e mandati conferiti a imprese, ingegneri e architetti.
 
 Capitolo 4: Manutenzione delle strade nazionali
@@ -1028,19 +1098,19 @@ tecnico e verifica periodicamente lo stato delle strade.
 
 coordinate in modo che sia garantita l’efficienza delle strade nazionali e che il numero dei cantieri su una sezione sia ridotto al minimo.
 
-29
-30
+35
+36
+
+16
 
 Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4281).
 Nuovo testo del per. giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4281).
 
-15
+Strade nazionali. O
 
 725.111
-
-Strade e altre vie di trasporto e comunicazione
 
 Capitolo 5: Esercizio delle strade nazionali
 Sezione 1:
@@ -1083,18 +1153,18 @@ Sezione 2: Sicurezza nelle gallerie
 Art. 50
 1 Il DATEC emana istruzioni sulla sicurezza nelle gallerie. A tal fine si attiene alla
 
-direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 200431,
+direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 200437,
 relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea, o a una regolamentazione successiva.
 
-31
-
-16
+37
 
 GU L 167 del 30.04.2004, pag. 39.
 
-Strade nazionali. O
+17
 
 725.111
+
+Strade e altre vie di trasporto e comunicazione
 
 Sezione 3: Gestione del traffico
 Art. 51
@@ -1124,8 +1194,8 @@ Piani cantonali di gestione del traffico
 
 tive sulle strade nazionali tali da richiedere misure nazionali di gestione del traffico,
 i Cantoni devono allestire piani di gestione del traffico. Queste strade sono indicate
-nell’allegato 3.32
-2 Se mutano le condizioni, l’USTRA può modificare l’allegato.33
+nell’allegato 3.38
+2 Se mutano le condizioni, l’USTRA può modificare l’allegato.39
 3I
 
 Cantoni allestiscono i piani di gestione del traffico secondo le istruzioni
@@ -1150,19 +1220,19 @@ Esecuzione
 1 Se l’esecuzione non è demandata al DATEC, l’USTRA esegue la presente ordi-
 
 nanza ed emana istruzioni.
-32
-33
+38
+39
+
+18
 
 Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
 (RU 2015 2263).
 Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
 (RU 2015 2263).
 
-17
+Strade nazionali. O
 
 725.111
-
-Strade e altre vie di trasporto e comunicazione
 
 2 Per quanto attiene ai fondi delle strade nazionali, sono in particolare di sua compe-
 
@@ -1179,9 +1249,9 @@ limitati;
 
 c.
 
-locazione e affitto.34
+locazione e affitto.40
 
-Art. 54a35
+Art. 54a41
 
 Rilevamento di immagini relative all’infrastruttura
 delle strade nazionali
@@ -1225,17 +1295,17 @@ compiti sulle strade nazionali.
 sono ancora in corso operazioni d’acquisto fondiario concernenti le strade
 nazionali già aperte al traffico al momento dell’entrata in vigore della presente
 
-34
-35
-
-18
+40
+41
 
 Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
 Introdotto dal n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
 
-Strade nazionali. O
+19
 
 725.111
+
+Strade e altre vie di trasporto e comunicazione
 
 ordinanza, la proprietà è trasmessa alla Confederazione soltanto dopo regolamento
 delle procedure.
@@ -1249,18 +1319,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-19
+20
 
 725.111
 
-Strade e altre vie di trasporto e comunicazione
+Strade nazionali. O
 
-Allegato 136
+Allegato 142
 (art. 32)
 
-Tratti realizzati dai Cantoni nel quadro del
-completamento della rete delle strade nazionali approvata
-(stato: 1° marzo 2015)
+Tratti realizzati dai Cantoni nel quadro del completamento della
+rete delle strade nazionali approvata (stato: 31 dicembre 2017)
 Legenda:
 N
 SN
@@ -1274,47 +1343,16 @@ Sez.
 = classe
 = sezione
 
-A) Elenco dei tratti in cantiere
+1. Elenco dei tratti in cantiere
 N
 
-Cl.
+Cl. Sez. Denominazione
 
-Sez.
+N09
+N09
 
-Denominazione
-
-N05 2
-N16 2
-
-09
-03
-
-Bern
-Biel Ost (Längfeld)–Biel Süd (Brüggmoos)
-Court–Loveresse
-
-N28 2/3 01
-
-Graubünden
-Landquart–Klosters Selfranga
-(Umfahrung Küblis und Anschluss Jenaz–Küblis)
-
-Numero
-di corsie
-
-Lunghezza
-(km) in
-cantiere
-
-2+2
-7.1
-2 / 2 + 2 8.8
 2
-
-3.3
-
-N09 2
-N09 2
+2
 
 55
 56
@@ -1323,55 +1361,65 @@ Valais
 Sierre–Gampel
 Gampel–Brig-Glis
 
+Numero di
+corsie
+
+Lunghezza (km) in
+cantiere
+
 2+2
 2+2
 
-15.5
-17.0
+8,0
+17,0
 
-N16 2
-
-08
-
-Jura
-Delémont Est–Frontière BE
-
-2/2 + 2
-
-4.9
-
-36
-
-20
-
-Nuovo testo giusta il n. II dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 2263).
-
-725.111
-
-Strade nazionali. O
-
-B) Elenco dei tratti in esercizio oggetto di lavori o pagamenti residui
+2. Elenco dei tratti in esercizio oggetto di lavori o pagamenti residui
 N
 
-Cl. Sez.
+Cl. Sez. Denominazione
 
-Denominazione
+N04
+N1c
 
-Numero
-di corsie
-
-Lunghezza
-(km)
-
-13.4
-5.2
-
-N04 1
-N1c 1
+1
+1
 
 06
 04
+
+N16
+N05
+N16
+
+2
+2
+2
+
+02
+09
+03
+
+N02
+N08
+
+2
+2
+
+02
+01
+
+N01
+
+2
+
+01
+
+42
+
+Numero di
+corsie
+
+Lunghezza (km)
 
 Zürich
 Fildern–Knonau
@@ -1380,105 +1428,149 @@ Bergermoos–Fildern
 2+2
 2+2
 
-N16 2
-
-02
+13,4
+5,2
 
 Bern
 Moutier Est–Court
+Biel Ost (Längfeld)–Biel Süd (Brüggmoos)
+Court–Loveresse
 
-2 / 2 + 2 7.8
+2/2+2
+2+2
+2/2+2
 
-N02 2
-N08 2
-
-02
-01
+7,8
+7,1
+8,8
 
 Nidwalden
 Obkirchen-Acheregg
 Loppertunnel/Kirchenwaldtunnel
 Verbindungstunnel N8 an N2
 
-2 / 2 + 2 1.8
+2/2+2
 2+2
-2.0
 2
 
-N01 2
-
-01
+1,8
+2,0
 
 Fribourg
 Cheyres–Cugy, y compris Domdidier,
-(mesure de compensation)
-
-N02 2
-
-08
-
-N1c
-
-00
 
 2+2
 
-11.8
+11,8
+
+Nuovo testo giusta il n. II dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6791).
+
+21
+
+725.111
+
+N
+
+Strade e altre vie di trasporto e comunicazione
+
+Cl. Sez. Denominazione
+
+Numero di
+corsie
+
+Lunghezza (km)
+
+(mesure de compensation)
+N02
+
+2
+
+08
 
 Basel-Stadt
 Wiese–Landesgrenze F
 
 SN 2 + 2
 
-2.8
+N1c
+
+–
+
+00
 
 Aargau
 Flankierende Massnahmen
 
 2
 
-N28 2/3 01
+N28
+
+2/3 01
+
+N28
+
+2/3 01
+
+N09
+N09
+
+2
+2
+
+54
+55
+
+N01
+N05
+
+2
+2
+
+N05
+N16
+N16
 
 Graubünden
-Landquart–Klosters Selfranga (Trasse Mezzasalva)
+Landquart–Klosters Selfranga
+(Trasse Mezzaselva)
+Landquart-Klosters Selfranga
+(Umfahrung Küblis und Anschluss Küblis)
+
+2,8
 
 2
 
-1.1
+1,1
 
-N09 2
+2
 
-54
+3,3
 
 Valais
 Sion–Sierre (mesure de compensation)
+Sierre-Gampel
 
 2+2
+2+2
 
-12.1
-
-N01 2
-N01 2
-N05 2
+12,1
+7,5
 
 07
-08
 02
 
 Vaud
 Yverdon–Arrissoules (Frontière FR)
-Payerne (Frontière FR)–Avenches
 Frontière NE–Arnon
 
 2+2
 2+2
-2+2
 
-12.2
-10.4
-8.6
+12,2
+8,6
 
-N05 2
+2
 
 04
 
@@ -1487,159 +1579,186 @@ Serrières–Areuse (Contournement de Serrières)
 
 2+2
 
-1.7
+1,7
+
+2
+2
 
 02
-06
+08
 
 Jura
 Frontière F–Porrentruy Ouest
-Glovelier–Delémont Ouest
+Delémont Est–Frontière BE
 
-2/2 + 2 13.7
-2+2
-10.0
+2/2 + 2
+2/2 + 2
 
--
+13,7
+4,9
 
-N16 2
-N16 2
+Numero di
+corsie
 
-21
+Lunghezza (km)
 
-725.111
-
-Strade e altre vie di trasporto e comunicazione
-
-C) Elenco dei tratti non ancora iniziati
+3. Elenco dei tratti non ancora iniziati
 N
 
-Cl. Sez.
+Cl. Sez. Denominazione
 
-N01 2
-N01 2
-N03 2
+N01
+N01
+N03
+
+2
+2
+2
 
 01
 02
 01
 
-N05 2 08
-N05 2 01
-N05 2/3 08
+N05
+N05
+N05
 
-Denominazione
+2
+2
+2
+
+08
+01
+08
+
+N05
+N08
+
+3 09
+2/3 09
+
+N04
+
+2
+
+22
+
+09
 
 Zürich
 Hardturm–Verkehrsdreieck Letten
 Stadttunnel Letten–Irchel
 Letten–Sihlhölzli
+
+SN 3 + 3
+SN 3 + 3
+SN 3 + 3
+
 Bern
 Biel Süd (Brüggmoos)–Biel West (See-Vorstadt)
-Zubringer Nidau (Porttunnel)
-Biel West–Schlössli (Umfahrung Biel,
-Tunnel Vingelz)
-Anschluss Biel Nord
-Brienzwiler Ost–Kantonsgrenze OW
-(Brünigtunnel/Passstrasse)
-
-Numero Lunghezza
-di corsie (km)
-
-SN 3 + 3
-SN 3 + 3
-SN 3 + 3
-
-2.8
-0.7
-2.6
-
 2+2
+Zubringer rechtes Bielerseeufer (Porttunnel)
 SN 2
-G 2
-
-5.2
-2.2
-1.7
-
-2+2
+Biel West–Rusel
 2
-
-0.3
-5.9
-
-N05 3
-N08 3
-
-09
-09
-
-N04 2
-
-09
-
+(Umfahrung Vingelz)
+Anschluss Biel Nord
+2+2
+Brienzwiler Ost–Kantonsgrenze OW
+G 2
+(Brünigtunnel/Passstrasse)
 Uri
 Neue Axenstrasse
-Kantonsgrenze SZ–Flüelen
-(Sisikoner- und Rophaien-Tunnel)
 
 2
 
-3.5
+2,8
+0,7
+2,6
+5,2
+2,2
+2,7
+0,3
+5,9
 
-N04 2
+3,5
 
-09
+725.111
 
+Strade nazionali. O
+
+N
+
+Cl. Sez. Denominazione
+
+Numero di
+corsie
+
+Lunghezza (km)
+
+2
+
+7,3
+
+2
+
+4,8
+
+2
+
+4,0
+
+SN 2 + 2
+
+2,0
+
+2
+
+2,9
+
+Kantonsgrenze SZ–Flüelen
+(Sisikoner-Tunnel)
 Schwyz
 Neue Axenstrasse
 Anschluss Brunnen–Kantonsgrenze UR
 (Morschacher- und Sisikoner-Tunnel)
 
+N04
+
 2
 
-7.3
+09
 
-N08 3
+N08
+
+3
 
 51
 
+N08
+
 2
-
-4.8
-
-N08 2
 
 53
 
 Obwalden
 Brünig
-Kantonsgrenz BE–Lungern Süd
+Kantonsgrenze BE–Lungern Süd
 (Brünigtunnel/Passstrasse)
 Lungern Nord–Giswil Süd
 
+N02
+
 2
-
-4.0
-
-N02 2
 
 07
 
 Basel-Stadt
 Zubringer Bahnhof SBB–Gellertdreieck
 
-SN 2 + 2
+N28
 
-2.0
-
-2
-
-2.9
-
-N28 2/3 01
-
-22
+2/3 01
 
 Graubünden
 Landquart–Klosters Selfranga
@@ -1647,11 +1766,11 @@ Landquart–Klosters Selfranga
 
 G
 
-G
+23
 
 725.111
 
-Strade nazionali. O
+Strade e altre vie di trasporto e comunicazione
 
 Allegato 2
 (art. 47)
@@ -1759,912 +1878,954 @@ N2: Portale sud della galleria San Gottardo
 N2: Anschluss Beckenried
 N4: Anschluss Küssnacht
 
-23
-
-725.111
-
-Strade e altre vie di trasporto e comunicazione
-
-Allegato 3
-(art. 52)
-
-Strade per le quali i Cantoni devono allestire piani di gestione
-del traffico
-Cantone Strada da
-
-via
-
-a
-
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-
-Zürich
-Anschluss Zürich-Affoltern
-Anschluss Urdorf-Nord
-Anschluss Urdorf-Nord
-Zürich
-Zürich
-Zürich
-Zürich
-Winterthur
-Winterthur
-Attikon
-Winterthur
-
-Brüttisellen
-Furttal
-Bergdietikon
-
-Anschluss Kleinandelfingen
-Verzweigung Brüttisellen
-Hinwil
-Zürich
-Anschluss Urdorf-Nord
-Sihlbrugg
-Anschluss Zürich-Seebach
-Anschluss Dietikon
-
-Ossingen
-Uster
-Forch
-Sihltal
-Affoltern a.A.
-Hirzel
-Glattbrugg
-Weiningen
-
-Winterthur
-Kantonsgrenze Aargau
-Kantonsgrenze Aargau
-Schlieren
-Kantonsgrenze Aargau
-Kantonsgrenze Aargau
-Birmensdorf
-Kantonsgrenze Schwyz
-Kantonsgrenze Thurgau
-Kantonsgrenze Thurgau
-Kantonsgrenze Thurgau
-Kantonsgrenze
-Schaffhausen
-Kantonsgrenze Thurgau
-Kantonsgrenze St. Gallen
-Zürich
-Kantonsgrenze Zug
-Kantonsgrenze Zug
-Anschluss Wädenswil
-Anschluss Flughafen
-Anschluss
-Zürich-Affoltern
-
-Bern
-Anschluss Kirchberg
-Kantonsgrenze Solothurn
-Biel
-Anschluss Schönbühl
-Schönbühl
-Kantonsgrenze Solothurn
-Rizenbach
-Bern
-Kantonsgrenze Freiburg
-(Müntschemier)
-Bern
-Anschluss Muri
-Anschluss Spiez
-Spiez
-Bern
-Bern
-Biel
-
-Schönbühl
-Herzogenbuchsee
-Niederbipp
-Pieterlen
-Lyss
-Jegenstorf
-Lyss
-
-Anschluss Emmen-Nord
-Luzern
-Emmen
-Anschluss Sursee
-Luzern
-Emmen, Seeplatz
-
-Nottwil, Dagmarsellen Kantonsgrenze Aargau
-Anschluss Emmen-Nord
-Seeplatz
-Anschluss Emmen-Süd
-Triengen
-Kantonsgrenze Aargau
-Ebikon
-Anschluss Gisikon-Root
-Inwil
-Kantonsgrenze Zug
-
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-ZH
-
-1
-1
-3
-3
-7
-1
-
-A53
-A52
-4
-
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-
-1
-1
-5
-5
-A6
-12
-22
-10
-10
-10
-
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-
-6
-223
-11
-12
-1
-6
-
-LU
-LU
-LU
-LU
-LU
-LU
-
 24
-
-2
-2
-24
-4
-
-Dietikon
-Geroldswil
-Uetikon-Waldegg
-Horgen
-Räterschen
-Attikon
-Bertschikon
-Andelfingen
-
-Muri
-Ins
-Belp, Seftigen
-Münsingen, Thun
-Kandersteg
-Interlaken
-Niederwangen
-Mühleberg
-Moutier
-
-Anschluss Kirchberg
-Kantonsgrenze Aargau
-Kantonsgrenze Solothurn
-Kantonsgrenze Solothurn
-Biel
-Kantonsgrenze Solothurn
-Kantonsgrenze Freiburg
-Kantonsgrenze Freiburg
-Anschluss Muri
-Kantonsgrenze
-Neuchâtel
-Anschluss Thun-Nord
-Spiez
-Kantonsgrenze Wallis
-Anschluss Brienz
-Kantonsgrenze Freiburg
-Kantonsgrenze Freiburg
-Limite cantonale Jura
 
 725.111
 
 Strade nazionali. O
 
-Cantone Strada da
+Allegato 343
+(art. 52 cpv. 1)
 
-LU
+Strade per le quali i Cantoni devono allestire piani di gestione
+del traffico
+N.
+
+Cantone
+
+Strada
+
+da
+
+Region Aargau / Solothurn
+1 AG, SO 2
+A1
+2 AG/ZH 1
+A3
+2 AG
+1
+A1
+2 AG
+1
+A1
+2 AG
+1
+A1
+2 AG
+1
+A1
+3 AG/SO 5
+A1
+4 AG
+3
+A1
+5 AG
+279/280
+5 AG
+279/280 A3
+6 AG
+279
+A1
+6 AG
+279
+A1
+7 AG
+24
+8 AG
+120
+Region Basel
+1 BL
+A22
+1 BL
+A22
+2 BL
+2/12
+2 BL
+2/12
+3 AG
+3/7
+3
+
+AG
+
+3/7
+
+3
+4
+
+BL
+BL
+
+3/7
+A18
+
+A2
+A22
+A2
+A2
+A3
 
 via
 
-Anschluss Luzern-Horw
+46 Rothrist
+27 Urdorf-Nord
+51 Lenzburg
+50 Aarau-Ost
+49 Aarau-West
+48 Oftringen
+50 Aarau-Ost
+54 Baden-West
+Brugg
+19 Brugg
+51 Lenzburg
+52 Mägenwil
+Aarau
+Otelfingen
+
+8 Liestal
+Liestal Süd
+5 Basel City
+7 Pratteln
+15 RheinfeldenOst
+A98 14a RheinfeldenWest
+A2 8 Liestal
+A18 Muttenz Süd
+
+Aarburg
+Wohlen
+Lenzburg
+Suhr
+Safenwil
+Oftringen
+Aarau, Olten
+Baden
+Windisch
+Birr
+Othmarsingen
+Mellingen
+Unterentfelden
+
+Pratteln
+Lausen
+Muttenz
 
 a
 
-Kantonsgrenze
-Nidwalden
-
-UR
-
-2
-
-Anschluss Flüelen
-
-Altdorf, Amsteg
-
-Anschluss Göschenen
-
-SZ
-SZ
-SZ
-SZ
-
-8
-3
-2
-
-Schübelbach
-Anschluss Pfäffikon
-Kantonsgrenze Zürich
-Brunnen
-
-Tuggen
-Seedamm
-Lachen
-Seewen, Arth
-
-Kantonsgrenze St.Gallen
-Kantonsgrenze St.Gallen
-Kantonsgrenze Glarus
-Kantonsgrenze Zug
-
-OW
-
-4
-
-Sarnen
-
-Alpnach
-
-Kantonsgrenze
-Nidwalden
-
-NW
-NW
-
-4
-
-Anschluss Beckenried
-Anschluss Stansstad
-
-Stans
-
-Kantonsgrenze Luzern
-Kantonsgrenze
-Obwalden
-
-GL
-
-3
-
-Kantonsgrenze Schwyz
-
-Niederurnen, Mollis
-
-Kantonsgrenze St. Gallen
-
-ZG
-ZG
-ZG
-ZG
-ZG
-ZG
-
-4
-4
-
-Zug
-Zug
-Cham
-Anschluss Zug-West
-Cham
-Rotkreuz
-
-Sihlbrugg
-
-Kantonsgrenze Zürich
-Anschluss Zug-West
-Kantonsgrenze Zürich
-Anschluss Cham
-Kantonsgrenze Luzern
-Kantonsgrenze Schwyz
-
-FR
-FR
-
-22
-10
-
-Galmiz, Kerzers
-Kerzers
-
-FR
-
-1
-
-Anschluss Murten
-Kantonsgrenze Bern
-(Müntschemier)
-Kantonsgrenze Bern
-
-FR
-FR
-FR
-FR
-
-1
-
-4
-4
-
-Friesencham
-Rotkreuz
-Risch
-
-12
-
-Limite cantonale Vaud
-Limite cantonale Vaud
-Jonction Matran
-Kantonsgrenze Bern
-
-Gempenach, Murten,
-Avenches
-Domdidier
-Estavayer-le-Lac
-Prez-Vers-Noréaz
-Fribourg, Bulle
-
-SO
-
-12
-
-Anschluss Oensingen
-
-Balsthal
-
-SO
-
-2
-
-Kantonsgrenze Aargau
+A1
+A1
+A1
+A2
+A1
+A3
+A1
+A1
+A1
+A1
 
 Olten
+51 Lenzburg
+50 Aarau-Ost
+49 Aarau-West
+48 Oftringen
+46 Rothrist
+14 Egerkingen
+55 Neuenhof
+19 Brugg
+52 Mägenwil
+52 Mägenwil
+54 Baden-West
+49 Aarau-West
+56 Wettingen-Ost
 
-SO
-SO
-SO
-SO
-SO
+Rheinfelden
 
+A22
+A2
+A2
+A2
+A98
+
+Liestal Süd
+11 Sissach
+7 Pratteln
+8 Liestal
+14a RheinfeldenWest
+8 Liestal
+
+Kaiseraugst
+
+A2
+
+Birsfelden
+
+A2 4 Basel Breite
+A18 Reinach Nord
+
+Region Bern
+1 BE
+6/10
+A1
+2 BE
+10
+A6
+3 BE
+221/221.2 A6
+
+12 Bern-Ostring
+Worb
+A12 12 Bern-Bümpliz
+
+4
+
+BE
+
+1
+
+A1
+
+4
+
+BE
+
+12/6
+
+4
 5
-12
-
-Kantonsgrenze Bern
-Solothurn
-Anschluss Kriegstetten
-Kantonsgrenze Bern
-Solothurn
-
-Oensingen, Olten
-Biberist
-Derendingen
-Solothurn, Grenchen
-Lüsslingen
-
-Liestal
-Sissach
-Anschluss Liestal
-Liestal
-Thürnen
-Basel Stadt
-Kantonsgrenze Aargau
-
-Waldenburg
-Läufelfingen
-Frenkendorf
-Arisdorf
-Umfahrung Sissach
-Pratteln
-Augst
-
-Anschluss Sissach
-
-Tenniken
-
-BL
-BL
-BL
-BL
-BL
-BL
-BL
-BL
-
 5
-22
-12
-2
-12/2
-12
+5
+5
 
-Kantonsgrenze Bern
-Kantonsgrenze Bern
-(Gurbrü)
-Limite cantonale Vaud
-Limite cantonale Vaud
-Limite cantonale Vaud
-Limite cantonale Vaud
-Limite cantonale Vaud
-Kantonsgrenze Basel
-Land
-Kantonsgrenze Basel
-Land
-Kantonsgrenze Aargau
-Kantonsgrenze Bern
-Solothurn
-Kantonsgrenze Bern
-Kantonsgrenze Bern
-Kantonsgrenze Solothurn
-Kantonsgrenze Solothurn
-Anschluss Sissach
-Augst
-Anschluss Sissach
-Anschluss Liestal
-Kantonsgrenze Basel
-Stadt
-Anschluss Diegten
+BE
+BE
+BE
+BE
+BE
+
+1
+6
+6
+6/221.2
+6/221.2
+
+43
+
+Nuovo testo giusta il n. II dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6791).
+
+35 Bern-Forsthaus Thunstrasse
+13 Muri
+14 Rubigen
+Kehrsatz–
+Wabern
+A1 35 Forsthaus
+Bremgartenstrasse
+A1 36 Bern-Neufeld Zollikofen
+37 Bern Wankdorf
+A22 38 Schönbühl
+Hindelbank
+A6 37 Bern-Wankdorf
+Muri
+A6 12 Bern-Ostring
+A6 13 Muri
+Allmendingen
+A6 14 Rubigen
+Münsingen
+
+A6
+
+36 Bern Neufeld
+
+A22 38 Schönbühl
+A1
+A6
+A6
+A6
+A6
+
+39 Kirchberg
+12 Bern-Ostring
+13 Muri
+14 Rubigen
+15 Kiesen
 
 25
 
 725.111
 
+N.
+
+Cantone
+
 Strade e altre vie di trasporto e comunicazione
 
-Cantone Strada da
+Strada
 
-via
+da
+
+Region Bern / Solothurn
+1 BE
+1/22
+A1
+1
+
+BE
+
+22/1/244 A1
+
+1
+
+BE
+
+1/244
+
+2
+
+BE, SO 5/12/22
+
+2
+
+BE, SO 12/22/244 A1
+
+2
+2
+
+BE, SO 12/244
+SO
+12
+
+Region Genève
+1 GE, VD 8
+1 GE
+8
+2 GE
+5-38
+3 GE
+6
+3 GE
+6
+4 GE
+7
+4 GE
+7
+5 GE
+29
+6 GE
+3
+
+39 Kirchberg
+
+A1
+
+42 Wangen an
+der Aare
+43 Niederbipp
+
+A5
+
+33 Solothurn-Ost
+
+A1
+A1
+
+42 Wangen an
+der Aare
+43 Niederbipp
+44 Oensingen
+
+A1 10 Coppet
+A1a 2 Genève-Lac
+A1 4 Vernier
+Meyrin
+A1 5 Meyrin
+Ferney
+A1 7 Gd Saconnex
+A1a 4 Etoile
+Carouge
+
+Region La Côte
+1 VD
+1/19/31 A1
+2 VD
+1/2/6/19 A1
+3 VD
+19/30/31 A1
+4 VD
+2/11/19 A1
 
 a
 
-SH
+Herzogenbuchsee
+Herzogenbuchsee, Langenthal
+Langenthal,
+Murgenthal
+Wiedlisbach
 
-Schaffhausen
+A1
 
-Mühlental
+Wiedlisbach
 
-SH
+A1
 
-Schaffhausen
+42 Wangen an
+der Aare
+43 Niederbipp
 
-Herblingen
+A1
 
-Landesgrenze
-Oberbargen
-Landesgrenze Thayngen
+46 Rothrist
 
-Sargans
+A1
+A1
 
-Bad Ragaz
+42 Wangen an
+der Aare
+43 Niederbipp
 
-SG
+Niederbipp
+Oberbuchsiten
 
-13
+A1
+A2
 
-SG
-SG
-SG
-SG
-SG
-SG
-SG
+44 Oensingen
+14 Egerkingen
 
-3
-13
-7
+Versoix
 
-GR
-GR
+A1a 2 Genève-Lac
+Genève-centre
+A1a 2 Lancy-Sud
+A1 5 Meyrin
+Genève-centre
+A1 7 Gd Saconnex
+Genève-centre
+Genève-centre
+A1a 2 Lancy-Sud
 
-28
-Landquart
-3/417 Thusis
+Lancy
 
-GR
+Nyon
+Founex
+Vinzel
+Cressier (FR)
 
-13
+A1
+A1
+A1
+A1
 
-Confine cantonale Ticino
+11 Nyon
+10 Coppet
+11 Nyon
+10 Coppet
 
-AG
-AG
+Region Centre Lausanne
+1 VD
+1
+E23 2 Lausanne-Malley Saint-Sulpice
+
+A1
+
+15 Morges-Ouest
+16 Morges-Est
+18 LausanneCrissier
+9 LausanneBlécherette
+10 LausanneVennes
+11 Belmont
+12 La Croix
+16 Morges-Est
+
+14 Aubonne
+
+A1
+
+15 Morges-Ouest
+16 Morges-Est
+13 Rolle
+
+Bussigny
+
+A1
+
+20 Cossonay
+
+Penthaz
+
+A1
+
+20 Cossonay
+
+Chesaux-surLausanne
+CossonayAclens
+
+A9
 
 1
 
-Anschluss Wettigen
-Kantonsgrenze Zürich
+VD
 
-AG
-AG
-AG
-AG
-AG
+1/47
 
-Sargans
-Sargans
-St.Gallen
-Anschluss Rorschach
-7
-St. Gallen
--/A53 Kantonsgrenze Schwyz
-Anschluss Rapperswil
-
-2
-5
-24
-3
-
-AG
-AG
-TG
-TG
-TG
-TG
-TG
-TG
-
-7
-1
-14
-
-Maienfeld
-Anschluss Chur-Süd
-Kantonsgrenze St. Gallen
-Kantonsgrenze Zürich
-Kantonsgrenze Bern
-
-Brugg
-Anschluss Baden
-Autobahnende Arbon-West
-Kantonsgrenze St. Gallen
-Wängi
-Konstanz
-Wellhausen
-Anschluss Frauenfeld-West
-
-Roggwil
-Wängi, Aadorf
-Matzingen
-Müllheim
-Hüttlingen
-Uesslingen
-
-Kantonsgrenze St. Gallen
-Kantonsgrenze Zürich
-Kantonsgrenze Zürich
-Kantonsgrenze Zürich
-Verzweigung Grüneck
-Kantonsgrenze Zürich
-
-Biasca
-
-Kantonsgrenze Luzern
-Anschluss Aarau-Ost
-Anschluss Aarau-West
-Anschluss Baden
-Kantonsgrenze Zürich
+A1
 
 2
 
-Airolo
-
-TI
-TI
-
-2
-2
-
-Raccordo Bellinzona Nord
-Mendrisio
-Mendrisio
-
-TI
-
-13
-
-Raccordo Bellinzona Nord
-
-VD
-VD
-VD
-VD
-VD
-VD
 VD
 
-1
 9
 
-Jonction Lausanne-Malley
-Lausanne
-Mies
-Jonction Coppet
-Jonction Rolle
-Jonction Cossonay
-Bussy-Chardonney
+A1
+
+3
+
+VD
+
+5
+
+A9
+
+4
+
+VD
+
+1
+
+A9
+
+5
+
+VD
+
+9
+
+A9
+
+6
+
+VD
+
+1/79/151 A1
+
+7
+
+VD
+
+8
+
+VD
+
+9
+
+VD
+
+317/313 A1
+251/179
+317/401 A1
+448/449
+251/173/ A1
+77
 
 26
 
-Tiefencastel,
-Lenzerheide
-Reichenau, Chur,
-Zizers
-Furttal
-Wohlen, Lenzburg,
-Oftrigen
-Zofingen
-Aarau
-Schöftland
-Wettingen
-Spreitenbach, Brugg,
-Frick
-Othmarsingen
-Mellingen
+12 Gland
+11 Nyon
+12 Gland
+11 Nyon
 
-TI
+via
 
-TI
+20 Cossonay
 
-Kantonsgrenze
-Graubünden
-Walenstadt
-Kantonsgrenze Glarus
-St. Margrethen
-Rorschach
-Rorschach
-Tübach
-Kantonsgrenze Thurgau
-Oberbüren, Wil
-Kantonsgrenze Thurgau
-Uznach, Schmerikon Kantonsgrenze Zürich
-Seedamm Rapperswil Kantonsgrenze Schwyz
+Prilly
 
-Kantonsgrenze Solothurn
-Kantonsgrenze Solothurn
-Kantonsgrenze Luzern
-Kantonsgrenze Zürich
-Kantonsgrenze Basel
-Land
-Anschluss Lenzburg
-Anschluss Mägenwil
+Lausanne
+Lausanne
+Lausanne
+Lausanne
 
-Raccordo Bellinzona
-Nord
-Monte Ceneri, Lugano Mendrisio
-Chiasso
-Confine nazionale,
-Chiasso
-Stabio
-Confine nazionale,
-Gaggiolo
-Confine cantonale con i
-Grigioni
-Rolle
-Montreux
-Crassier
-Vinzel
-Bussy-Chardonney
+A1
 
-Limite cantonale Genève
-Limite cantonale Valais
-Jonction Coppet
-Jonction Nyon
-Jonction Nyon
-Jonction Rolle
-Jonction Morges-Ouest
+18 LausanneCrissier
+18 Lausanne
+Crissier
+9 LausanneBlécherette
+15 Morges-Ouest
+16 Morges Est
 
 725.111
 
 Strade nazionali. O
 
-Cantone Strada da
+N.
+
+Cantone
+
+Strada
+
+da
 
 via
 
 a
 
-VD
+Region Lugano
+1 TI
+2
+1 TI
+2
+1 TI
+2
+1 TI
+2
+1 TI
+2
+2 TI
+2
+3 TI
 
-12
+A2
+A2
+A2
+A2
+A2
+A2
+A2
 
-Vevey
+48 Rivera
+49 Lugano-Nord Massagno
+Lugano
+Lugano
+Grancia
+51 Melide/Bissone Melano
+52 Mendrisio
+Chiasso
+52 Mendrisio
+Stabio
 
-Le Chaux
+A2
+A2
+A2
 
-VD
+49 Lugano-Nord
+Lugano
+50 Lugano-Sud
+51 Melide/Bissone
+52 Mendrisio
+53 Chiasso
+Confine nazionale,
+Gaggiolo
 
+Region Luzern
+1 LU
+2
+1 LU
+2
+1 LU
+2
+1 LU
+2/4
+1 LU
+4
+2 LU
+4
+3 LU
+4
+
+A2
+A2
+A2
+A2
+A2
+A2
+A2
+
+22 Rothenburg
+23 Emmen-Nord A2
+A2
+25 Emmen-Süd
+26 Luzern Zentrum
+A2
+27 Kriens
+Horw
+A2
+28 Horw
+A2
+25 Emmen-Süd
+Sedel
+A2
+26 Luzern Zentrum Ebikon
+A14
+
+25 Emmen-Süd
+26 Luzern Zentrum
+27 Kriens
+28 Horw
+29 Hergiswil
+26 Luzern Zentrum
+4 Gisikon-Root
+
+Region St. Gallen
+1 SG
+7
+1 SG
+7
+
+A1
+A1
+
+83 Neudorf
+82 St. Fiden
+
+82 St. Fiden
+81 Kreuzbleiche
+
+1
+
+SG
+
+7
+
+A1
+
+81 Kreuzbleiche
+
+1
+
+SG
+
+7
+
+A1
+
+2
+3
+
+SG/AR
+SG/AR 8
+
+80 St. GallenWinkeln
+Herisau
+Herisau
+
+4
 5
-
-Jonction Yverdon-Sud
-
-Grandson
-
-VD
-
-1
-
-Limite cantonale Fribourg
-
-Avenches
-
-VD
-
-1
-
-Jonction Lausanne-Vennes
-
-Lucens, Moudon
-
-VD
-
-Yverdon-les-Bains
-
-Yvonand
-
-VD
-
-Limite cantonale Fribourg
-
-Payerne,
-Vers-chez-Perrin
-Croy
-Chavornay
-Bussigny
-Savigny
-
-Limite cantonale
-Fribourg
-Limite cantonale
-Neuchâtel
-Limite cantonale
-Fribourg
-Limite cantonale
-Fribourg
-Limite cantonale
-Fribourg
-Limite cantonale
-Fribourg
-Frontière, Ballaigues
-Lausanne-Blécherette
-Jonction Morges-Est
-Jonction Chexbres
-
-VD
-VD
-VD
-VD
-
-9
-
-Cossonay
-Jonction Yverdon-Sud
-Jonction Lausanne-Crissier
-Jonction Lausanne-Vennes
-
-VS
-
-21
-
-Sembrancher
-
-VS
-VS
-VS
-
-9
-21/9
-509
-
-Echangeur Gd. St-Bernard
-(Martigny)
-Brig
-Martigny
-Jonctions Gampel/Steg
-
-Goppenstein
-
-Frontière, Tunnel du
-Gd. St-Bernard
-Martigny
-Limite cantonale Vaud
-Limite cantonale Berne
-
-NE
-
-5
-
-Limite cantonale Vaud
-
-Neuchâtel
-
-Limite cantonale Berne
-
-GE
-GE
-
-1
-
-Genève
-Jonctions Vernier/Meyrin
-
-Versoix
-Lancy
-
-Limite cantonale Vaud
-Frontière, Bardonnex
-
-JU
-
 6
 
-Porrentruy
+SG
+SG
+SG
 
-Delémont
+202
+204
 
-Limite cantonale Berne
+Region Zürich-Nord
+1 ZH
+17
+1 ZH
+17
+2 ZH
+4
+2 ZH
+348/584
 
-Sion
+Unterer Graben A1
+St. LeonhardA1
+strasse
+Winkeln
+A1
+Gossau
+
+A1
+
+Gossau
+Winkeln
+
+A1
+A1
+
+80 St. GallenWinkeln
+79 Gossau
+
+A1 86 St. Margrethen Zollamt CH-A
+Zollamt CH-A
+A13 2 Au
+A13 3 Widnau
+Zollamt CH-A
+
+79 Gossau
+80 St. GallenWinkeln
+Bregenz (A)
+Lustenau (A)
+Diepoldsau (A)
+
+A1
+A1
+A1
+A1
+
+Zürich
+Regensdorf
+Zürich
+Flughafen
+
+61 Zürich-Affoltern Affoltern
+61 Zürich-Affoltern
+62 Zürich-Seebach Seebach
+62 Zürich-Seebach Glattbrugg
+
+Region Aargau / Zürich Limmattal
+1 ZH
+3
+A1H 3 Zürich Hardturm Schlieren
+1 AG
+3
+A1 58 Dietikon
+Region Linkes Zürichseeufer
+1 ZH
+383
+A3 33 Wollishofen
+1 ZH
+383
+Adliswil
+2 ZH
+3
+Zürich
+2 ZH
+3
+Thalwil
+2 ZH
+341
+Horgen
+3 ZH
+384
+A3 34 Thalwil
+4 ZH/ZG 338
+Kreisel Sihlbrugg
+4 ZH
+338
+A3 36 Wädenswil
+
+Wollishofen
+
+A1
+A1
+
+A3
+A3
+
+Hirzel
+
+A3
+
+58 Dietikon
+57 Spreitenbach
+Zürich–Wollishofen
+33 Wollishofen
+Thalwil
+Horgen
+35 Horgen
+Thalwil
+36 Wädenswil
+Wädenswil
 
 27
 
 725.111
 
+N.
+
+Cantone
+
 Strade e altre vie di trasporto e comunicazione
 
+Strada
+
+da
+
+Region Winterthur
+1 ZH
+1
+2 ZH
+7
+
+A1
+A1
+
+3
+
+ZH
+
+15
+
+A1
+
+4
+
+ZH
+
+1
+
+A1
+
+via
+
+a
+
+68 Winterthur Töss Zürcherstrasse
+Wülflingerstrasse
+69 Winterthur
+Wülflingen
+Schaffhauser71 Winterthur
+Ohringen
+strasse
+72 Oberwinterthur Frauenfelderstrasse
+
+Winterthur
+Winterthur
+Winterthur
+Winterthur
+
+Region Glattal
+1 ZH
+1
+1 ZH
+1
+2 ZH
+1/340
+
+Dietlikon
+
+A1
+A1
+A1
+
+2
+3
+
+Dübendorf
+
+A53 2 Wangen
+A1 66 Brütisellen
+
+28
+
+ZH
+ZH
+
+A1 65 Wallisellen
+A1 66 Brütisellen
+A1L 3 ZürichSchwamendingen
+340/756 A1 65 Wallisellen
+A53
+Uster
+
+66 Brütisellen
+67 Effretikon
+65 Wallisellen
+
+Strade nazionali. O
+
+725.111
 Allegato 4
 (art. 55)
 
@@ -2673,24 +2834,30 @@ I
 Sono abrogati i seguenti atti normativi:
 1.
 
-ordinanza del 18 dicembre 199537 sulle strade nazionali;
+ordinanza del 18 dicembre 199544 sulle strade nazionali;
 
 2.
 
-decreto del Consiglio federale del 18 settembre 196138 concernente le spese
+decreto del Consiglio federale del 18 settembre 196145 concernente le spese
 per l’adattamento di opere militari cagionate dalla costruzione delle strade
 nazionali.
 
 II
 Le seguenti ordinanze sono modificate come segue:
-...39
+...46
 
-37
-38
-39
-
-28
+44
+45
+46
 
 [RU 1996 250, 1997 557, 2000 345 703 n. II 3, 2002 1177, 2004 5051]
 [RU 1961 796, 2000 762]
 Le mod. possono essere consultate alla RU 2007 5957.
+
+29
+
+725.111
+
+30
+
+Strade e altre vie di trasporto e comunicazione
