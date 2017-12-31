@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/554/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.100
 
 Gesundheitsgesetz (GesG)
-Vom 20. Januar 2009 (Stand 1. Januar 2016)
+Vom 20. Januar 2009 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 41 der Kantonsverfassung,
@@ -463,7 +463,6 @@ bei Abwesenheit der gesamtverantwortlichen Leitungsperson die Stellvertretung du
 2
 In Einrichtungen gemäss Art. 35 Abs. 2 lit. n des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) muss jede fachlich selbstständige
 Person über eine Berufsausübungsbewilligung gemäss § 4 verfügen.
-
 1)
 
 SR 832.10
@@ -538,9 +537,9 @@ oder zur Beseitigung einer schwerwiegenden Störung des Gemeinschaftslebens erfo
 2
 Für die Zuständigkeit und das Vorgehen bei Anordnung dieser Massnahme, ihre
 Protokollierung und die Information gelten die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen (Art. 383–384 des
-Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907 1), § 67t Abs. 1
-des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz [EG ZGB] vom 27. März 1911 2)) sinngemäss. § 67t Abs. 2 EG ZGB gilt
-auch für Spitäler. *
+Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907 1), § 62 Abs. 1
+des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom
+27. Juni 2017 2)) sinngemäss. § 62 Abs. 2 EG ZGB gilt auch für Spitäler. *
 3
 Die betroffene oder eine ihr nahe stehende Person kann gegen eine Massnahme zur
 Einschränkung der Bewegungsfreiheit jederzeit schriftlich die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen. Art. 385 Abs. 2 und 3 ZGB
@@ -565,21 +564,20 @@ b)
 die zuständige Behörde im Interesse der öffentlichen Gesundheit anordnet.
 4
 Vorbehalten bleibt die Gesetzgebung über die Strafrechtspflege.
+4bis
+…*
 
 1)
 2)
 
 SR 210
-SAR 210.100
+SAR 210.300
 
 11
 
 301.100
-4bis
-
-Die Staatsanwaltschaft ist berechtigt, Amtsärztinnen und Amtsärzten Einsicht in
-die Obduktionsgutachten der von diesen durchgeführten Leichenschauen zu geben. *
 5
+
 Absatz 1 und 2 gelten auch für die Entnahme von Organen, Geweben und Zellen
 nach dem Tod zu Forschungszwecken.
 § 32
@@ -617,13 +615,9 @@ Schutzimpfungen gegen übertragbare Krankheiten. Deren Durchführung erfolgt
 durch Dritte.
 2
 Er sorgt für die Information der Bevölkerung.
-
-12
-
-301.100
-
 § 36
 Suchtprävention und Suchthilfe
+1
 Mit einer bedarfsgerechten Suchtprävention und Suchthilfe sollen
 a)
 die Entstehung süchtigen Verhaltens verhindert und der Suchtmittelmissbrauch bekämpft,
@@ -631,11 +625,14 @@ b)
 der Ausstieg Betroffener aus der Suchtmittelabhängigkeit unterstützt und
 c)
 der Schutz Dritter vor gesundheitsschädigenden Auswirkungen durch Suchtmittelkonsum gewährleistet werden.
+
+12
+
+301.100
 2
+
 Der Kanton ist verantwortlich für die Suchtprävention, die ambulante Suchtberatung sowie den Zugang zur stationären Suchtmitteltherapie. Er sorgt zudem für die
 Koordination und Vernetzung der Angebote der Suchthilfe.
-1
-
 § 37
 Tabak- und Alkoholprävention; Jugendschutz
 1
@@ -659,6 +656,14 @@ Notfalldienst
 Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und Tierärzte
 sowie Apothekerinnen und Apotheker, die im Besitz einer Berufsausübungsbewilligung sind, sowie deren Stellvertretungen sind verpflichtet, ambulanten Notfalldienst
 zu leisten.
+2
+Die Organisation des ambulanten Notfalldiensts erfolgt für sämtliche notfalldienstpflichtigen Personen mit Ausnahme der Tierärztinnen und Tierärzte durch die betreffenden Berufsverbände. Die pflichtigen Personen haben sich dabei gemäss den
+vom jeweiligen Berufsverband in ihrer Dienstregion beschlossenen Modalitäten zu
+beteiligen. Die Berufsverbände können *
+a)
+bei Vorliegen wichtiger Gründe Personen vom ambulanten Notfalldienst befreien, sofern die ambulante Notfalldienstversorgung weiterhin sichergestellt
+ist,
+b) * von den vom ambulanten Notfalldienst befreiten Personen eine zweckgebundene Entschädigung gemäss den Absätzen 2bis und 2ter erheben.
 1
 
 1)
@@ -668,16 +673,8 @@ SAR 970.100
 13
 
 301.100
-2
-
-Die Organisation des ambulanten Notfalldiensts erfolgt für sämtliche notfalldienstpflichtigen Personen mit Ausnahme der Tierärztinnen und Tierärzte durch die betreffenden Berufsverbände. Die pflichtigen Personen haben sich dabei gemäss den
-vom jeweiligen Berufsverband in ihrer Dienstregion beschlossenen Modalitäten zu
-beteiligen. Die Berufsverbände können *
-a)
-bei Vorliegen wichtiger Gründe Personen vom ambulanten Notfalldienst befreien, sofern die ambulante Notfalldienstversorgung weiterhin sichergestellt
-ist,
-b) * von den vom ambulanten Notfalldienst befreiten Personen eine zweckgebundene Entschädigung gemäss den Absätzen 2bis und 2ter erheben.
 2bis
+
 Bei den vom Notfalldienst befreiten Ärztinnen und Ärzten sowie Zahnärztinnen
 und Zahnärzten beträgt die jährliche Ersatzabgabe 1,5 % des AHV-pflichtigen Einkommens aus ärztlicher Tätigkeit am Patienten, maximal Fr. 5'000.–. *
 2ter
@@ -718,9 +715,11 @@ c)
 weitere Anreizmassnahmen, die der Förderung der ärztlichen Grundversorgung dienen.
 3
 Der Regierungsrat regelt die Einzelheiten.
+
 14
 
 301.100
+
 § 40a * Elektronische Patientendossiers
 1
 Der Regierungsrat trifft im Hinblick auf die Etablierung eines elektronischen Patientendossiers geeignete Massnahmen zur Steuerung, Koordination und Förderung
@@ -903,7 +902,6 @@ Der Regierungsrat kann mit anderen Kantonen Verträge über die Zusammenarbeit
 im Bereich des Heilmittelwesens abschliessen.
 § 42
 Bewilligungen
-1
 Soweit die Heilmittel- und Betäubungsmittelgesetzgebung des Bundes eine kantonale Bewilligung vorsieht, wird diese auf schriftliches Gesuch hin von der zuständigen Behörde erteilt.
 2
 Die Bewilligung wird erteilt, wenn die gesuchstellende Person über
@@ -915,6 +913,7 @@ c)
 ein geeignetes Qualitätssicherungssystem verfügt und dieses anwendet.
 3
 Der Regierungsrat regelt die für die einzelnen Bewilligungen erforderlichen Voraussetzungen.
+1
 
 18
 
@@ -944,6 +943,7 @@ Er bestimmt zudem die Arzneimittel, welche angewendet werden dürfen.
 
 § 44
 Ärztinnen und Ärzte; Zahnärztinnen und Zahnärzte
+1
 Ärztinnen und Ärzten sowie Zahnärztinnen und Zahnärzten ist die unmittelbare
 Anwendung sowie in Notfällen die Abgabe von Arzneimitteln gestattet.
 2
@@ -953,8 +953,6 @@ Apotheke einer nahe gelegenen Ortschaft gewährleistet ist.
 3
 Patientinnen und Patienten dürfen bei der Ausübung ihres Rechts auf freie Wahl
 der zugelassenen Arzneimittelabgabestelle nicht beeinflusst werden.
-1
-
 § 45
 Tierärztinnen und Tierärzte
 Tierärztinnen und Tierärzte dürfen Tierarzneimittel anwenden und abgeben, wenn
@@ -969,9 +967,10 @@ Führen mehrere Tierärztinnen oder Tierärzte gemeinsam eine Praxis, wird die A
 
 § 46
 Spitäler und Heime
-1
 Die Abgabe von Arzneimitteln durch Spitäler und Heime steht unter der Verantwortung einer Apothekerin oder eines Apothekers mit Berufsausübungsbewilligung.
 Vorbehalten bleibt die Bewilligungspflicht gemäss § 25.
+
+1
 
 19
 
@@ -1210,6 +1209,8 @@ Beschluss
 23.06.2015
 23.06.2015
 23.06.2015
+27.06.2017
+27.06.2017
 
 Inkrafttreten
 01.01.2013
@@ -1238,6 +1239,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
+01.01.2018
 
 Element
 § 21 Abs. 2, lit. c)
@@ -1266,6 +1269,8 @@ Element
 § 40i
 § 56b
 § 56a
+§ 29 Abs. 2
+§ 31 Abs. 4bis
 
 Änderung
 geändert
@@ -1294,6 +1299,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2012/6-3
@@ -1322,6 +1329,8 @@ AGS 2015/6-6
 AGS 2015/6-6
 AGS 2015/6-6
 AGS 2015/6-4
+AGS 2017/9-9
+AGS 2017/9-9
 
 25
 
@@ -1333,12 +1342,14 @@ Element
 § 28a
 § 29 Abs. 1
 § 29 Abs. 2
+§ 29 Abs. 2
 § 29 Abs. 3
 § 30
 § 30 Abs. 1, lit. a)
 § 30 Abs. 1, lit. b)
 § 30 Abs. 1, lit. c)
 § 31 Abs. 2
+§ 31 Abs. 4bis
 § 31 Abs. 4bis
 § 38 Abs. 2
 § 38 Abs. 2, lit. b)
@@ -1363,6 +1374,7 @@ Beschluss
 23.06.2015
 06.12.2011
 06.12.2011
+27.06.2017
 06.12.2011
 23.06.2015
 06.12.2011
@@ -1370,6 +1382,7 @@ Beschluss
 06.12.2011
 06.12.2011
 23.06.2015
+27.06.2017
 23.06.2015
 23.06.2015
 23.06.2015
@@ -1391,6 +1404,7 @@ Inkrafttreten
 01.01.2016
 01.01.2013
 01.01.2013
+01.01.2018
 01.01.2013
 01.01.2016
 01.01.2013
@@ -1398,6 +1412,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1419,6 +1434,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1426,6 +1442,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -1447,6 +1464,7 @@ AGS 2012/6-3
 AGS 2015/6-5
 AGS 2012/6-3
 AGS 2012/6-3
+AGS 2017/9-9
 AGS 2012/6-3
 AGS 2015/6-8
 AGS 2012/6-3
@@ -1454,6 +1472,7 @@ AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2015/6-7
+AGS 2017/9-9
 AGS 2015/6-4
 AGS 2015/6-4
 AGS 2015/6-4
