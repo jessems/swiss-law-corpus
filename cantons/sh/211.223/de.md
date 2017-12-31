@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.223"
 title: "Verordnung über die Zusammenarbeit in der Jugendpolitik und Jugendhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/71981/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/71982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14248"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ und Jugendhilfe
 vom 4. Dezember 2007
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 44 des Gesetzes über die Einführung des Schwei3)
-zerischen Zivilgesetzbuches vom 27. Juni 1911,
+gestützt auf Art. 44 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Juni 1911, 3)
 verordnet:
 
 I.
@@ -90,14 +89,11 @@ Konstituierung
 Die politische Steuerungsgruppe wählt auf Amtsdauer eine aus
 höchstens 13 Mitgliedern bestehende kantonale Jugendkommission. Sie setzt sich zusammen aus:
 a) aktiv in der Jugendarbeit tätigen Fachpersonen aus den Bereichen Familie, Schule, Freizeit und Kultur;
-2)
-b) einer Vertretung des Departements des Innern;
+b) einer Vertretung des Departements des Innern; 2)
 c) mindestens einer Vertretung des Erziehungsdepartements und
-2)
-einer Vertretung der Schaffhauser Polizei.
+einer Vertretung der Schaffhauser Polizei. 2)
 2 Die kantonale Jugendkommission steht in der Regel unter dem
-2)
-Vorsitz des Erziehungsdepartements. Sie konstituiert sich selbst.
+Vorsitz des Erziehungsdepartements. Sie konstituiert sich selbst. 2)
 
 Schaffhauser Rechtsbuch 1997
 
@@ -133,10 +129,8 @@ Anlauf- und Koordinationsstelle Jugendhilfe
 
 §8
 1
-Der kantonale Sozialdienst des Erziehungsdepartementes (Abtei- Aufgaben
-lung Sonderpädagogik) führt zur Unterstützung und Sicherstellung
-einer einfachen, fallbezogenen Zusammenarbeit und Vernetzung
-der gesamten Jugendhilfe im Kanton Schaffhausen eine Anlaufund Koordinationsstelle Jugendhilfe.
+Der kantonale schulische Sozialdienst des Erziehungsdeparte- Aufgaben
+mentes (Dienststelle Sport, Familie und Jugend) führt zur Unterstützung und Sicherstellung einer einfachen, fallbezogenen Zusammenarbeit und Vernetzung der gesamten Jugendhilfe im Kanton Schaffhausen eine Anlauf- und Koordinationsstelle Jugendhilfe. 4)
 2 Sie steht grundsätzlich allen im Kanton wohnhaften Personen beratend zur Verfügung, erteilt Auskünfte und verweist an die zuständige Fachstelle oder Behörde. Es obliegt ihr keine Fallführung.
 3 Bei Vorliegen komplexer Zuständigkeitsfragen überweist sie die
 Angelegenheit der Interdisziplinären Fachgruppe Jugendhilfe.
@@ -146,7 +140,7 @@ die Einzelheiten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2018
 
 3
 
@@ -195,9 +189,12 @@ Jugendhilfe vom 17. Juni 2003 wird aufgehoben.
 
 Fussnoten:
 1) Amtsblatt 2007, S. 1923.
-2) Fassung gemäss RRB vom 9. März 2010, in Kraft getreten
-am 1. Mai 2010 (Amtsblatt 2010, S. 372).
-3) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1817).
+2) Fassung gemäss RRB vom 9. März 2010, in Kraft getreten am
+1. Mai 2010 (Amtsblatt 2010, S. 372).
+3) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S. 1817).
+4) Fassung gemäss RRB vom 14. November 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, S. 1815).
 
 4
 
