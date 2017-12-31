@@ -1,2066 +1,1213 @@
 ---
 jurisdiction: "VS"
 number: "340.100"
-title: "Verordnung über die Rechte und Pflichten von Gefangenen"
+title: "Verordnung über die Rechte und Pflichten von inhaftierten Personen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/100268/de"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/340.100/versions/2980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19569"
-format: "pdf"
+format: "lexwork"
 ---
 
 340.100
 
-Verordnung
-über die Rechte und Pflichten von
-Gefangenen
-vom 18.12.2013 (Stand 01.01.2015)
+Verordnung<br>über die Rechte und Pflichten von inhaftierten Personen \*
+
+vom 18.12.2013 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 3 und 123 Absatz 2 und 3 der Bundesverfassung;
+
 eingesehen die Artikel 74 bis 85, 91, 92 und 373 bis 380 des Schweizerischen Strafgesetzbuches;
-eingesehen das Konkordat über den Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen
-Schweiz vom 10. April 2006;
-eingesehen den Artikel 44 des Einführungsgesetzes zum Schweizerischen
-Strafgesetzbuch (EGStGB) vom 14. September 2006;
+
+eingesehen das Konkordat über den Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz vom 10. April 2006;
+
+eingesehen den Artikel 44 des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch (EGStGB) vom 14. September 2006;
+
 eingesehen die Schweizerische Strafprozessordnung vom 5. Oktober 2007;
+
 eingesehen das Einführungsgesetz zur Schweizerischen Strafprozessordnung vom 11. Februar 2009;
+
 auf Antrag des Departements für Bildung und Sicherheit,
-verordnet: 1)
 
-1 Allgemeine Bestimmungen
-Art. 1
+verordnet:[^1]
 
-Gegenstand
+# 1 Allgemeine Bestimmungen
 
-Die vorliegende Verordnung legt die Rechte und Pflichten der gefangenen
-Person fest.
-1
+###### Art. 1 Gegenstand
 
-Vorbehalten bleiben die einschlägigen Gesetzesbestimmungen des eidgenössischen und kantonalen Rechts.
-2
+<sup>1</sup> Die vorliegende Verordnung legt die Rechte und Pflichten der inhaftierten Person fest. \*
 
-1)
+<sup>2</sup> Vorbehalten bleiben die einschlägigen Gesetzesbestimmungen des eidgenössischen und kantonalen Rechts.
 
-Jede Bezeichnung der Person, des Status oder der Funktion in der vorliegenden Verordnung gilt in gleicher Weise für Mann oder Frau.
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Die Organisation der Dienststelle für den Straf- und Massnahmenvollzug (DSMV; nachfolgend: die Dienststelle) sowie die Rechte und Pflichten des Strafvollzugspersonals und der sozialpädagogischen Mitarbeiter werden in einer anderen Verordnung geregelt.
 
-1
+###### Art. 2 Anwendungsbereich
 
-340.100
-Die Organisation der Dienststelle für den Straf- und Massnahmenvollzug
-(DSMV; nachfolgend: die Dienststelle) sowie die Rechte und Pflichten des
-Strafvollzugspersonals und der sozialpädagogischen Mitarbeiter werden in
-einer anderen Verordnung geregelt.
-3
+<sup>1</sup> Diese Verordnung gilt:
 
-Art. 2
-1
+- a) für verurteilte, inhaftierte oder verwahrte Personen und für Personen im vorzeitigen Strafvollzug, die sich in den Haftanstalten des Kantons Wallis aufhalten; Entscheide für welche die Behörden des Urteilskantons oder des Bundes zuständig sind, bleiben vorbehalten;
+- b) auf die von Walliser Gerichten verurteilten, aber in Strafanstalten anderer Kantone inhaftierten oder verwahrten Personen; dies im Rahmen der dem urteilenden Kanton zustehenden Befugnisse und unter Vorbehalt der Kompetenzdelegation;
+- c) auf Personen, die sich in den Einrichtungen des Kantons Wallis in Untersuchungs- oder Sicherheitshaft befinden.
 
-Anwendungsbereich
+###### Art. 3 Minderjährige Angeschuldigte und Verurteilte
 
-Diese Verordnung gilt:
+<sup>1</sup> Vorbehalten sind die Untersuchungs- und Sicherheitshaft sowie der Straf- und Massnahmenvollzug betreffend die minderjährigen Täter im Sinne des Bundesgesetzes über das Jugendstrafrecht.
 
-a)
+###### Art. 4 Menschenwürde
 
-b)
+<sup>1</sup> Der Freiheitsentzug erfolgt unter materiellen und moralischen Bedingungen, welche die Wahrung der Menschenwürde in Übereinstimmung mit den Bestimmungen der Bundesverfassung, der Europäischen Menschenrechtskonvention (EMRK) und der vorliegenden Verordnung gewährleisten.
 
-c)
+###### Art. 5 Gleichbehandlung
 
-für verurteilte, inhaftierte oder verwahrte Personen und für Personen
-im vorzeitigen Strafvollzug, die sich in den Haftanstalten des Kantons
-Wallis aufhalten; Entscheide für welche die Behörden des Urteilskantons oder des Bundes zuständig sind, bleiben vorbehalten;
-auf die von Walliser Gerichten verurteilten, aber in Strafanstalten
-anderer Kantone inhaftierten oder verwahrten Personen; dies im Rahmen der dem urteilenden Kanton zustehenden Befugnisse und unter
-Vorbehalt der Kompetenzdelegation;
-auf Personen, die sich in den Einrichtungen des Kantons Wallis in Untersuchungs- oder Sicherheitshaft befinden.
+<sup>1</sup> Die vorliegende Verordnung muss unparteiisch angewendet werden.
 
-Art. 3
+<sup>2</sup> Rasse, Farbe, Geschlecht, Sprache, Religion, politische oder sonstige Überzeugung, nationale oder soziale Herkunft und Besitzstand dürfen nicht Anlass zu einer unterschiedlichen Behandlung geben.
 
-Minderjährige Angeschuldigte und Verurteilte
+###### Art. 6 Weibliche inhaftierte Person \*
 
-Vorbehalten sind die Untersuchungs- und Sicherheitshaft sowie der Strafund Massnahmenvollzug betreffend die minderjährigen Täter im Sinne des
-Bundesgesetzes über das Jugendstrafrecht.
-1
+<sup>1</sup> Bei allen Entscheidungen, die die Belange von weiblichen inhaftierten Personen betreffen, ist besonderes Augenmerk auf deren spezifische Bedürfnisse zu richten, zum Beispiel in körperlicher, beruflicher, sozialer und psychologischer Hinsicht. \*
 
-Art. 4
+###### Art. 7 Aufsicht
 
-Menschenwürde
+<sup>1</sup> Die Inspektion der Strafvollzugslokale sowie die Kontrolle, ob die persönlichen Rechte der inhaftierten Personen respektiert werden, untersteht der Justizkommission. \*
 
-Der Freiheitsentzug erfolgt unter materiellen und moralischen Bedingungen, welche die Wahrung der Menschenwürde in Übereinstimmung mit den
-Bestimmungen der Bundesverfassung, der Europäischen Menschenrechtskonvention (EMRK) und der vorliegenden Verordnung gewährleisten.
-1
+<sup>2</sup> Vorbehalten bleiben:
 
-Art. 5
-1
+- a) die nationale und internationale Gesetzgebung gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe sowie die Konkordatsgesetzgebung;
+- b) die in der vorliegenden Verordnung vorgesehenen Rechtsmittel.
 
-Gleichbehandlung
+###### Art. 8 Bekanntmachung
 
-Die vorliegende Verordnung muss unparteiisch angewendet werden.
+<sup>1</sup> Die vorliegende Verordnung wird dem Personal der Dienststelle zur Kenntnis gebracht.
 
-Rasse, Farbe, Geschlecht, Sprache, Religion, politische oder sonstige
-Überzeugung, nationale oder soziale Herkunft und Besitzstand dürfen nicht
-Anlass zu einer unterschiedlichen Behandlung geben.
-2
+<sup>2</sup> Sie muss den inhaftierten Personen schriftlich in einer der beiden Amtssprachen kommuniziert werden. Ausserdem muss ihr Inhalt den inhaftierten Personen in einer ihr verständlichen Sprache mitgeteilt werden. \*
 
-2
+###### Art. 9 Treu und Glauben und Rechtsmissbrauch
 
-340.100
-Art. 6
+<sup>1</sup> Jeder inhaftierte Person hat in der Ausübung seiner Rechte und in der Erfüllung seiner Pflichten gewissenhaft zu handeln. Dies verlangt von jedem inhaftierten Personen, dass er seine Rechte mit Rücksicht auf diejenigen anderer ausübt. \*
 
-Weibliche Gefangene
+<sup>2</sup> Der offenbare Missbrauch eines Rechtes findet keinen Rechtsschutz.
 
-Bei allen Entscheidungen, die die Belange von weiblichen Gefangenen
-betreffen, ist besonderes Augenmerk auf deren spezifische Bedürfnisse zu
-richten, zum Beispiel in körperlicher, beruflicher, sozialer und psychologischer Hinsicht.
-1
+<sup>3</sup> Rechtsmissbräuchliche Ausübung eines Rechtes liegt vor, wenn sie unvereinbar ist mit dem öffentlichen Interesse an einem normalen und nicht unverhältnismässig teuren Betrieb der Haftanstalt.
 
-Art. 7
+###### Art. 10 Gesetzeslücke
 
-Aufsicht
+<sup>1</sup> Bei Fehlen einer anwendbaren gesetzlichen Bestimmung handelt die Behörde gemäss den Regeln, die sie erlassen würde, wenn sie eine Gesetzgebungshandlung vorzunehmen hätte.
 
-Die Inspektion der Strafvollzugslokale sowie die Kontrolle, ob die persönlichen Rechte der Gefangenen respektiert werden, untersteht der Justizkommission.
-1
+<sup>2</sup> Sie hält sich dabei an die Lösungen der Rechtsprechung, die Grundsätze der vorliegenden Verordnung, die Bundes- und Konkordatsgesetzgebung und die Empfehlungen des Komitees der Minister des Europarates über die Regeln des Europäischen Strafvollzugs. Letztere gelten jedoch nur als Weisungen und sind weder zwingend, noch übertragen sie subjektive Rechte.
 
-2
+<sup>3</sup> Eine Einschränkung der persönlichen Freiheit, die nicht auf einer bestimmten Gesetzesbestimmung beruht, ist in Fällen ernster, unmittelbarer und nicht anders abwendbarer Gefahr, die das öffentliche Interesse bedroht, ausnahmsweise zulässig. Ausserdem muss das Eingreifen der Behörde dringend sein und die dazu in den geltenden Gesetzen vorgesehenen Mittel unzureichend.
 
-Vorbehalten bleiben:
+###### Art. 11 Rechte des Opfers
 
-a)
+<sup>1</sup> Auf begründetes Gesuch hin kann die Dienststelle das Opfer im Sinne der Gesetzgebung über die Hilfe an Opfer von Straftaten im Voraus über den Zeitpunkt und die Dauer von Hafterleichterungen, den Zeitpunkt einer Vollzugsunterbrechung sowie über die vorzeitige oder definitive Entlassung von inhaftierten Personen informieren. \*
 
-b)
+<sup>2</sup> Es wird von der gleichen Behörde über eine Flucht des inhaftierte Person und deren Ausgang in Kenntnis gesetzt. \*
 
-die nationale und internationale Gesetzgebung gegen Folter und
-andere grausame, unmenschliche oder erniedrigende Behandlung
-oder Strafe sowie die Konkordatsgesetzgebung;
-die in der vorliegenden Verordnung vorgesehenen Rechtsmittel.
+<sup>3</sup> Vorbehalten bleibt die diesbezügliche Bundesgesetzgebung.
 
-Art. 8
+# 2 Haftantritt und Freilassung
 
-Bekanntmachung
+## 2.1 Haftantritt
 
-Die vorliegende Verordnung wird dem Personal der Dienststelle zur
-Kenntnis gebracht.
-1
+###### Art. 12 Aufnahme
 
-Sie muss den Gefangenen schriftlich in einer der beiden Amtssprachen
-kommuniziert werden. Ausserdem muss ihr Inhalt den Gefangenen in einer
-ihr verständlichen Sprache mitgeteilt werden.
-2
+<sup>1</sup> Keine Person darf ohne einen schriftlichen, durch eine zuständige Behörde datierte und unterzeichnete Aufforderung zum Strafantritt in einer Strafanstalt aufgenommen werden.
 
-Art. 9
+<sup>2</sup> Die wichtigsten Angaben dieser Aufforderung müssen unverzüglich im von der Anstalt geführten Haftregister eingetragen werden, wo auf jeden Fall folgende Angaben angemerkt werden müssen:
 
-Treu und Glauben und Rechtsmissbrauch
+- a) die Identität der eingewiesenen Person;
+- b) der Grund der Haft und die Behörde, die sie angeordnet hat;
+- c) das Datum und die Uhrzeit der Aufnahme;
+- d) \* ein Verzeichnis der persönlichen Gegenstände des inhaftierte Person, die nach Artikel 21 an einem sicheren Ort in Verwahrung zu nehmen sind;
+- e) jede sichtbare Verletzung und Beschwerden über frühere Misshandlungen;
+- f) \* vorbehaltlich des Gebots der ärztlichen Schweigepflicht alle Angaben zur Gesundheit des inhaftierte Person, die für das körperliche und psychische Wohl dessen oder Dritter von Bedeutung sind.
 
-Jeder Gefangene hat in der Ausübung seiner Rechte und in der Erfüllung
-seiner Pflichten gewissenhaft zu handeln. Dies verlangt von jedem Gefangenen, dass er seine Rechte mit Rücksicht auf diejenigen anderer ausübt.
-1
+<sup>3</sup> Die betroffenen Behörden erhalten einen Auszug des Haftregisterblattes.
 
-2
+###### Art. 13 Einsichtnahme der Akten
 
-Der offenbare Missbrauch eines Rechtes findet keinen Rechtsschutz.
+<sup>1</sup> Unter Vorbehalt der im Gesetz vorgesehenen Fälle muss der inhaftierte Person jederzeit auf sein Dossier zugreifen können oder dieses in seiner Zelle aufbewahren dürfen, insbesondere was die Dokumente über seinen Gesundheitszustand und sein Gerichtsverfahren sowie seinen individuellen Vollzugsplan angeht. \*
 
-Rechtsmissbräuchliche Ausübung eines Rechtes liegt vor, wenn sie unvereinbar ist mit dem öffentlichen Interesse an einem normalen und nicht unverhältnismässig teuren Betrieb der Haftanstalt.
-3
+###### Art. 14 Eintrittsformalitäten a) Durchsuchung
 
-3
+<sup>1</sup> Jeder neu Eingewiesene hat sich einer Personen- und Effektendurchsuchung zu unterziehen, wobei die Leibesvisitation nur durch eine Person des gleichen Geschlechts vorgenommen werden darf. Ist sie mit einer Entkleidung verbunden, so ist sie in Abwesenheit der anderen inhaftierten Personen durchzuführen. \*
 
-340.100
-Art. 10
+<sup>2</sup> Ist eine gründliche Leibesvisitation notwendig, beschliesst die Dienststelle die Überweisung ins Gesundheitsnetz Wallis/Spital Wallis (nachstehend: GNW/HVS) und informiert den gefängnismedizinischen Dienst (nachstehend: GMD). Die Modalitäten werden in einem Leistungsvertrag zwischen dem für die Sicherheit und dem für die Gesundheit und das GNW/HVS zuständigen Departement geregelt.
 
-Gesetzeslücke
+###### Art. 15 b) Persönliche Hygiene
 
-Bei Fehlen einer anwendbaren gesetzlichen Bestimmung handelt die Behörde gemäss den Regeln, die sie erlassen würde, wenn sie eine Gesetzgebungshandlung vorzunehmen hätte.
-1
+<sup>1</sup> Jeder neu in eine der unter Artikel 14 Absatz 1 Buchstabe b und c des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch (EGStGB) aufgeführten Anstalten eintretende inhaftierte Person kann zu einer Dusche verpflichtet werden. \*
 
-Sie hält sich dabei an die Lösungen der Rechtsprechung, die Grundsätze
-der vorliegenden Verordnung, die Bundes- und Konkordatsgesetzgebung
-und die Empfehlungen des Komitees der Minister des Europarates über die
-Regeln des Europäischen Strafvollzugs. Letztere gelten jedoch nur als Weisungen und sind weder zwingend, noch übertragen sie subjektive Rechte.
-2
+<sup>2</sup> Aus Gründen der Hygiene kann er angehalten werden, sich die Haare schneiden zu lassen.
 
-Eine Einschränkung der persönlichen Freiheit, die nicht auf einer bestimmten Gesetzesbestimmung beruht, ist in Fällen ernster, unmittelbarer
-und nicht anders abwendbarer Gefahr, die das öffentliche Interesse bedroht, ausnahmsweise zulässig. Ausserdem muss das Eingreifen der Behörde dringend sein und die dazu in den geltenden Gesetzen vorgesehenen Mittel unzureichend.
-3
+###### Art. 16 c) Abgabe und Ausgabe von Kleidern
 
-Art. 11
+<sup>1</sup> Der inhaftierte Person gibt seine Privatkleider ab, die gemäss Artikel 21 inventarisiert werden. \*
 
-Rechte des Opfers
+<sup>2</sup> Gegen eine Quittung erhält er die Anstaltskleidung, die er sorgfältig zu benutzen hat.
 
-Auf begründetes Gesuch hin kann die Dienststelle das Opfer im Sinne der
-Gesetzgebung über die Hilfe an Opfer von Straftaten im Voraus über den
-Zeitpunkt und die Dauer von Hafterleichterungen, den Zeitpunkt einer
-Vollzugsunterbrechung sowie über die vorzeitige oder definitive Entlassung
-von Gefangenen informieren.
-1
+<sup>3</sup> Das Tragen von gewissen persönlichen Kleidern wird durch eine interne Weisung geregelt.
 
-Es wird von der gleichen Behörde über eine Flucht des Gefangenen und
-deren Ausgang in Kenntnis gesetzt.
-2
+<sup>4</sup> Absatz 1 ist nicht anwendbar bei Halbgefangenschaft, Arbeitsexternat sowie Arbeits- und Wohnexternat. \*
 
-3
+###### Art. 17 d) Arztbesuch bei Eintritt
 
-Vorbehalten bleibt die diesbezügliche Bundesgesetzgebung.
+<sup>1</sup> Jeder inhaftierte Person wird innerhalb von 24 Stunden nach seiner Inhaftierung vom GMD untersucht. \*
 
-2 Haftantritt und Freilassung
-2.1 Haftantritt
-Art. 12
+<sup>2</sup> Absatz 1 ist nicht anwendbar bei Halbgefangenschaft. In diesem Fall hat die verurteilte Person jedoch vorgängig ein Arztzeugnis beizubringen. \*
 
-Aufnahme
+###### Art. 18 e) Ausweisschriften
 
-Keine Person darf ohne einen schriftlichen, durch eine zuständige Behörde datierte und unterzeichnete Aufforderung zum Strafantritt in einer Strafanstalt aufgenommen werden.
-1
+<sup>1</sup> Die Identität des inhaftierte Person wird bei seiner Ankunft anhand von Dokumenten überprüft. Falls keine Dokumente vorhanden sind, muss der inhaftierte Person diese zu einem späteren Zeitpunkt vorweisen. \*
 
-4
+<sup>2</sup> Die Ausweispapiere werden gemäss Artikel 21 hinterlegt.
 
-340.100
-Die wichtigsten Angaben dieser Aufforderung müssen unverzüglich im von
-der Anstalt geführten Haftregister eingetragen werden, wo auf jeden Fall
-folgende Angaben angemerkt werden müssen:
-2
+<sup>3</sup> Diese Hinterlegung wird jener Behörde gemeldet, welche die Dokumente ausgestellt hat, damit diese die Information entsprechend eintragen kann.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>4</sup> Sind Ausweisschriften vorhanden, die aber nicht vorgelegt werden können, muss dies der Polizei gemeldet werden, damit diese die Dokumente als verloren ins automatisierte Fahndungssystem RIPOL eintragen kann.
 
-3
+###### Art. 19 Dem inhaftierten Person belassene Gegenstände \*
 
-die Identität der eingewiesenen Person;
-der Grund der Haft und die Behörde, die sie angeordnet hat;
-das Datum und die Uhrzeit der Aufnahme;
-ein Verzeichnis der persönlichen Gegenstände des Gefangenen, die
-nach Artikel 21 an einem sicheren Ort in Verwahrung zu nehmen sind;
-jede sichtbare Verletzung und Beschwerden über frühere Misshandlungen;
-vorbehaltlich des Gebots der ärztlichen Schweigepflicht alle Angaben
-zur Gesundheit des Gefangenen, die für das körperliche und psychische Wohl dessen oder Dritter von Bedeutung sind.
+<sup>1</sup> Zur Verfügung des inhaftierte Person bleiben: \*
 
-Die betroffenen Behörden erhalten einen Auszug des Haftregisterblattes.
+- a) seine persönlichen Effekten;
+- b) \* die Gegenstände, denen er eine besondere affektive Bedeutung beimisst und jene, die zur Gestaltung seiner Freizeit dienen, in dem Masse, als die Ordnung und die Sicherheit des Gefängnisses es gestatten und insofern sie nicht dazu angetan sind, die legitimen Interessen des Personals und der anderen inhaftierte Person zu beeinträchtigen.
 
-Art. 13
+<sup>2</sup> Trägt der inhaftierte Person Medikamente auf sich, so bestimmt der GMD den davon zu machenden Gebrauch. \*
 
-Einsichtnahme der Akten
+###### Art. 20 Tierhaltung
 
-Unter Vorbehalt der im Gesetz vorgesehenen Fälle muss der Gefangene
-jederzeit auf sein Dossier zugreifen können oder dieses in seiner Zelle aufbewahren dürfen, insbesondere was die Dokumente über seinen Gesundheitszustand und sein Gerichtsverfahren sowie seinen individuellen
-Vollzugsplan angeht.
-1
+<sup>1</sup> Die Haltung von Kleintieren wird durch eine allgemeine Weisung der Dienststelle unter Berücksichtigung folgender Grundsätze geregelt:
 
-Art. 14
+- a) \* in der Untersuchungs- oder Sicherheitshaft ist die Tierhaltung untersagt;
+- b) wer während des Strafvollzugs ein Kleintier in seiner Zelle halten will, muss nachweisen, dass dessen Haltung der Gesetzgebung über den Tierschutz entspricht;
+- c) \* der Entscheid des Verantwortlichen der Vollzugsanstalt richtet sich nach den Kriterien von Artikel 19 Absatz 1 Buchstabe b; bis zum Erlass des Entscheids kann das Kleintier nötigenfalls auf Kosten des inhaftierte Person in Obhut gegeben werden;
+- d) \* der inhaftierte Person trifft die nötigen Vorkehrungen zur Unterbringung des ihm verweigerten Kleintieres, ansonsten sorgt die Dienststelle auf Kosten des inhaftierten Persons dafür.
 
-Eintrittsformalitäten
-a) Durchsuchung
+###### Art. 21 Inventar der hinterlegten Effekten
 
-Jeder neu Eingewiesene hat sich einer Personen- und Effektendurchsuchung zu unterziehen, wobei die Leibesvisitation nur durch eine Person des
-gleichen Geschlechts vorgenommen werden darf. Ist sie mit einer Entkleidung verbunden, so ist sie in Abwesenheit der anderen Gefangenen durchzuführen.
-1
+<sup>1</sup> Die dem inhaftierten Person nicht überlassenen Werte, Gegenstände und Kleider werden von einem Angestellten inventarisiert und verwahrt. \*
 
-Ist eine gründliche Leibesvisitation notwendig, beschliesst die Dienststelle
-die Überweisung ins Gesundheitsnetz Wallis/Spital Wallis (nachstehend:
-GNW/HVS) und informiert den gefängnismedizinischen Dienst (nachstehend: GMD). Die Modalitäten werden in einem Leistungsvertrag zwischen
-dem für die Sicherheit und dem für die Gesundheit und das GNW/HVS zuständigen Departement geregelt.
-2
+<sup>2</sup> Das Inventar sowie sämtliche, zu einem späteren Zeitpunkt vorgenommene Anpassungen werden vom inhaftierten Person bestätigt und unterzeichnet; ein Angestellter der Anstalt unterschreibt das Dokument ebenfalls. Verweigert der inhaftierte Person die Unterschrift, wird dies im Inventar unter Angabe der Gründe vermerkt. Dieses wird in drei Exemplaren erstellt, wovon eines dem inhaftierten Personen zu übergeben ist. \*
 
-5
+<sup>3</sup> Die Anstalt gewährleistet die Erhaltung und die Aufbewahrung der inventarisierten Sachen.
 
-340.100
-Art. 15
+<sup>4</sup> Aus hygienischen Gründen können verwahrte und somit inventarisierte Effekten vernichtet werden, wobei der inhaftierte Person im Voraus darüber informiert wird. \*
 
-b) Persönliche Hygiene
+###### Art. 22 Flucht
 
-Jeder neu in eine der unter Artikel 21 Absatz 1 Buchstabe b bis e des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch (EGStGB) aufgeführten Anstalten eintretende Gefangene kann zu einer Dusche verpflichtet
-werden.
-1
+<sup>1</sup> Gegenstände, die einer geflüchteten Person gehören, werden nach einem Jahr verkauft. Der Erlös wird auf das Depotkonto dieser Person überwiesen. Gegenstände von geringem Wert werden vernichtet oder kommen einer karitativen Einrichtung zu.
 
-Aus Gründen der Hygiene kann er angehalten werden, sich die Haare
-schneiden zu lassen.
-2
+<sup>2</sup> Nach Ablauf einer Frist von 10 Jahren nach der Flucht wird der Betrag in einen Fonds zur Unterstützung von inhaftierten Personen einbezahlt, dessen Modalitäten in einem Reglement des Staatsrates geregelt sind. \*
 
-Art. 16
+<sup>3</sup> Die Effekte und das Bargeld der geflüchteten Person werden weder an den Geflüchteten, an seinen Anwalt noch an eine Drittperson gesandt oder überwiesen. Auf offizielles Gesuch können die amtlichen Dokumente einer schweizerischen oder einer ausländischen Behörde zugestellt werden.
 
-c) Abgabe und Ausgabe von Kleidern
+###### Art. 23 Depotkonto
 
-Der Gefangene gibt seine Privatkleider ab, die gemäss Artikel 21 inventa risiert werden.
-1
+<sup>1</sup> Für jeden inhaftierte Person wird ein Depotkonto eröffnet. \*
 
-Gegen eine Quittung erhält er die Anstaltskleidung, die er sorgfältig zu benutzen hat.
-2
+<sup>2</sup> Dieses Konto wird geäufnet durch:
 
-Das Tragen von gewissen persönlichen Kleidern wird durch eine interne
-Weisung geregelt.
-3
+- a) \* die beim Eintritt des inhaftierte Person in die Anstalt inventarisierten Werte;
+- b) die Zahlungen, welche er von auswärts erhalten hat, sofern diese vom Verantwortlichen der Vollzugsanstalt bewilligt werden;
+- c) der Erlös aus den Gegenständen, die nach seiner Flucht verkauft werden.
 
-Absatz 1 ist nicht anwendbar bei Halbgefangenschaft, Arbeitsexternat,
-Arbeits- und Wohnexternat sowie dem tageweisen Strafvollzug.
-4
+<sup>3</sup> Abhebungen müssen vom Verantwortlichen der Vollzugsanstalt bewilligt werden.
 
-Art. 17
+###### Art. 24 Einweisung und Unterkunft
 
-d) Arztbesuch bei Eintritt
+<sup>1</sup> Nach Abschluss der administrativen Formalitäten wird der neu Eingewiesene in die Sektion der Anstalt, die seinem Strafstatut entspricht, eingewiesen.
 
-Jeder Gefangene wird innerhalb von 24 Stunden nach seiner Inhaftierung
-vom GMD untersucht.
-1
+<sup>2</sup> Er wird in die Zelle oder das Zimmer eingewiesen. Mit dem Dienstangestellten unterzeichnet er das Inventar der Einrichtung oder der Gegenstände, die ihm zur Verfügung gestellt werden; verweigert er die Unterschrift, wird dies im Inventar vermerkt.
 
-Absatz 1 ist nicht anwendbar bei Halbgefangenschaft und tageweisem
-Strafvollzug, In diesen Fällen hat die verurteilte Person jedoch vorgängig
-ein Arztzeugnis beizubringen.
-2
+###### Art. 25 Eintrittsgespräch
 
-Art. 18
+<sup>1</sup> Der neu Eingewiesene wird kurzfristig durch den Verantwortlichen der Vollzugsanstalt einvernommen. Diese Einvernahme bezweckt insbesondere:
 
-e) Ausweisschriften
+- a) \* den Verantwortlichen der Vollzugsanstalt über die Persönlichkeit, die Fähigkeiten und die persönlichen Bedürfnisse des inhaftierte Person zu unterrichten, um einen Straf- oder Massnahmenvollzugsplan zu erstellen und die Betreuung zu organisieren;
+- b) \* den inhaftierte Person auf sein Gesuch hin über seine Rechte und Pflichten zu informieren;
+- c) \* die ausländische Vertretung, die für den inhaftierte Person zuständig ist, auf sein Gesuch hin zu informieren.
 
-Die Identität des Gefangenen wird bei seiner Ankunft anhand von Dokumenten überprüft. Falls keine Dokumente vorhanden sind, muss der Gefangene diese zu einem späteren Zeitpunkt vorweisen.
-1
+###### Art. 26 Benachrichtigung von Angehörigen
 
-2
+<sup>1</sup> Das Recht des verhafteten Angeschuldigten, eine ihm nahestehende Person umgehend über seine Lage zu unterrichten, ist in der Strafprozessordnung geregelt.
 
-Die Ausweispapiere werden gemäss Artikel 21 hinterlegt.
+<sup>2</sup> Nach seinem Eintrittsgespräch mit dem Verantwortlichen der Vollzugsanstalt kann der inhaftierte Person seine Angehörigen über seinen Inhaftierungsort unterrichten und ihnen die notwendigen Angaben in Bezug auf den Briefverkehr, die Besuche und die Telefonbenützung übermitteln. \*
 
-Diese Hinterlegung wird jener Behörde gemeldet, welche die Dokumente
-ausgestellt hat, damit diese die Information entsprechend eintragen kann.
-3
+<sup>3</sup> Der Verantwortliche der Vollzugsanstalt hat nach Ankunft des inhaftierte Person dessen gesetzlichen Vertreter zu benachrichtigen, sobald er erfährt, dass ein solcher vorhanden ist. \*
 
-Sind Ausweisschriften vorhanden, die aber nicht vorgelegt werden können, muss dies der Polizei gemeldet werden, damit diese die Dokumente
-als verloren ins automatisierte Fahndungssystem RIPOL eintragen kann.
-4
+## 2.2 Entlassung
 
-6
+###### Art. 27 Grundsätze
 
-340.100
-Art. 19
-1
+<sup>1</sup> Ohne einen schriftlichen, durch eine zuständige Behörde datierten und unterzeichneten Befehl kann kein inhaftierte Person freigelassen werden; es sei denn, die Strafe wurde vollständig verbüsst. \*
 
-Dem Gefangenen belassene Gegenstände
+<sup>2</sup> Bei Freilassung eines inhaftierte Person ist diese in das Haftregister einzutragen, wo auf jeden Fall folgende Angaben angemerkt werden müssen: \*
 
-Zur Verfügung des Gefangenen bleiben:
+- a) das Datum und die Uhrzeit der Freilassung oder der Verlegung an einen anderen Inhaftierungsort, der Zielort und die mit der Verlegung beauftragte Behörde;
+- b) die Angabe, dass die Strafe verbüsst, aufgehoben oder unterbrochen wurde respektive eine bedingte Entlassung ausgesprochen wurde.
 
-a)
-b)
+###### Art. 28 Hinschied des inhaftierte Person \*
 
-seine persönlichen Effekten;
-die Gegenstände, denen er eine besondere affektive Bedeutung beimisst und jene, die zur Gestaltung seiner Freizeit dienen, in dem
-Masse, als die Ordnung und die Sicherheit des Gefängnisses es gestatten und insofern sie nicht dazu angetan sind, die legitimen Inter essen des Personals und der anderen Gefangenen zu beeinträchtigen.
+<sup>1</sup> Verstirbt ein inhaftierte Person während des Freiheitsentzugs, müssen die Umstände und die Gründe des Todes sowie die Bestimmung des Leichnams ins Haftregister eingetragen werden. \*
 
-Trägt der Gefangene Medikamente auf sich, so bestimmt der GMD den
-davon zu machenden Gebrauch.
-2
+###### Art. 29 Rückerstattung der beschlagnahmten Gegenstände
 
-Art. 20
+<sup>1</sup> Beim Austritt aus der Anstalt werden dem inhaftierten Person die inventarisierten Sachen zurückerstattet, ausgenommen die Gegenstände oder Kleider, die er auswärts senden konnte oder die aus hygienischen Gründen vernichtet werden mussten; ebenfalls wird ihm der Rest seines Depotkontos zurückerstattet, der nicht an die für die Bewährungshilfe zuständige Behörde, die Erwachsenenschutzbehörde, die für die Sozialhilfe zuständige Behörde oder die für Migration zuständige Behörde überwiesen wird. Die Behörde, welche die Ausweisschriften ausgestellt hat, wird über deren Rückerstattung informiert. \*
 
-Tierhaltung
+<sup>2</sup> Der inhaftierte Person erteilt am Schluss des Inventars Entlastung. Verweigert er das, erwähnt es der Angestellte unter Angabe der Gründe. \*
 
-Die Haltung von Kleintieren wird durch eine allgemeine Weisung der
-Dienststelle unter Berücksichtigung folgender Grundsätze geregelt:
-1
+<sup>3</sup> Wird ein inhaftierte Person von einer Anstalt in eine andere verlegt, werden die inventarisierten Sachen gegen Entlastungserklärung dem Polizisten, der ihn begleitet, übergeben. Können diese Sachen infolge ihres Ausmasses nicht vom Begleitpersonal übernommen werden, so werden sie per Post oder Eisenbahn versandt; die diesbezüglichen Kosten gehen zulasten des inhaftierten Persons im Strafvollzug oder werden dem Angeschuldigten zu den Kosten für Untersuchungs- oder Sicherheitshaft hinzugezählt. \*
 
-a)
-b)
+###### Art. 30 Hilfsmassnahmen
 
-c)
+<sup>1</sup> Es werden Bestimmungen festgelegt, mit denen sichergestellt wird, dass der inhaftierte Person bei der Entlassung: \*
 
-d)
+- a) die erforderlichen Dokumente und Ausweispapiere, ausreichende, dem Klima und der Jahreszeit entsprechende Kleidung sowie die notwendigen Mittel, um seinen Zielort zu erreichen, erhält;
+- b) unmittelbar auf Strukturen zurückgreifen kann, die seinen besonderen Bedürfnissen entsprechen. Je nachdem wären dies die Sozialhilfe, die Beistandsschaft, Einrichtungen für Ausländer und Unterkünfte für Personen ohne festen Wohnsitz.
 
-die Haltung von Kleintieren wird durch eine allgemeine Weisung der
-Dienststelle unter Berücksichtigung folgender Grundsätze geregelt;
-wer während des Strafvollzugs ein Kleintier in seiner Zelle halten will,
-muss nachweisen, dass dessen Haltung der Gesetzgebung über den
-Tierschutz entspricht;
-der Entscheid des Verantwortlichen der Vollzugsanstalt richtet sich
-nach den Kriterien von Artikel 19 Absatz 1 Buchstabel b; bis zum Erlass des Entscheids kann das Kleintier nötigenfalls auf Kosten des
-Gefangenen in Obhut gegeben werden;
-der Gefangene trifft die nötigen Vorkehrungen zur Unterbringung des
-ihm verweigerten Kleintieres, ansonsten sorgt die Dienststelle auf
-Kosten des Gefangenen dafür.
+<sup>2</sup> Auf Ersuchen hin wird der inhaftierte Person vor seinem Austritt bei der Wohnungs- und Arbeitssuche unterstützt. \*
 
-Art. 21
+<sup>3</sup> Vorbehalten bleibt die im Strafgesetzbuch vorgesehene soziale Betreuung.
 
-Inventar der hinterlegten Effekten
+# 3 Haftlokale, Bettwäsche und Kleidung
 
-Die dem Gefangenen nicht überlassenen Werte, Gegenstände und Kleider werden von einem Angestellten inventarisiert und verwahrt.
-1
+###### Art. 31 Unterkunftsräume
 
-Das Inventar sowie sämtliche, zu einem späteren Zeitpunkt vorgenommene Anpassungen werden vom Gefangenen bestätigt und unterzeichnet; ein
-Angestellter der Anstalt unterschreibt das Dokument ebenfalls. Verweigert
-der Gefangene die Unterschrift, wird dies im Inventar unter Angabe der
-Gründe vermerkt. Dieses wird in drei Exemplaren erstellt, wovon eines dem
-Gefangenen zu übergeben ist.
-2
+<sup>1</sup> Räume, die zur Unterkunft von inhaftierten Personen dienen, müssen den Erfordernissen der Gesundheit und der Hygiene genügen, insbesondere in Bezug auf den Kubikinhalt an Luft, eine angemessene Bodenfläche, Beleuchtung, Heizung und Lüftung. \*
 
-7
+<sup>2</sup> Es muss eine Alarmanlage vorhanden sein, mit der inhaftierte Person jederzeit und unverzüglich das Personal kontaktieren können. \*
 
-340.100
-Die Anstalt gewährleistet die Erhaltung und die Aufbewahrung der inventarisierten Sachen.
-3
+###### Art. 32 Gemeinschafts- und Arbeitsräume
 
-Aus hygienischen Gründen können verwahrte und somit inventarisierte Effekten vernichtet werden, wobei der Gefangene im Voraus darüber informiert wird.
-4
+<sup>1</sup> In allen Räumen, in denen inhaftierten Personen gemeinsam zu leben oder zu arbeiten haben: \*
 
-Art. 22
+- a) \* müssen die Fenster gross genug sein, dass die inhaftierte Personen bei Tageslicht unter normalen Umständen lesen oder arbeiten können. Diese Fenster müssen so eingerichtet sein, dass frische Luft einströmen kann, ausser wenn eine geeignete künstliche Lüftung vorhanden ist. Im Übrigen sollen die Fenster unter Berücksichtigung der Sicherheitserfordernisse in ihrer Grösse, Lage und Konstruktion möglichst normal aussehen;
+- b) muss das künstliche Licht den anerkannten technischen Normen entsprechen;
+- c) \* muss es eine Gegensprech- und eine Alarmanlage geben, mit der inhaftierte Personen unverzüglich das Personal kontaktieren können.
 
-Flucht
+###### Art. 33 Sanitäre Anlagen
 
-Gegenstände, die einer geflüchteten Person gehören, werden nach einem
-Jahr verkauft. Der Erlös wird auf das Depotkonto dieser Person überwiesen. Gegenstände von geringem Wert werden vernichtet oder kommen einer karitativen Einrichtung zu.
-1
+<sup>1</sup> Die sanitären Anlagen müssen so beschaffen sein, dass jeder inhaftierte Person seine natürlichen Bedürfnisse zur notwendigen Zeit und unter sauberen und gehörigen Bedingungen verrichten kann. \*
 
-Nach Ablauf einer Frist von 10 Jahren nach der Flucht wird der Betrag in
-einen Fonds zur Unterstützung von Gefangenen eingezahlt.
-2
+###### Art. 34 Duschen
 
-Die Effekte und das Bargeld der geflüchteten Person werden weder an
-den Geflüchteten, an seinen Anwalt noch an eine Drittperson gesandt oder
-überwiesen. Auf offizielles Gesuch können die amtlichen Dokumente einer
-schweizerischen oder einer ausländischen Behörde zugestellt werden.
-3
+<sup>1</sup> Die Duschanlagen sind so vorzusehen, dass jeder inhaftierte Person die Möglichkeit hat und entsprechend auch von ihm verlangt werden kann, bei angemessener Temperatur zu duschen. \*
 
-Art. 23
+###### Art. 35 Zelle - Schlafsaal
 
-Depotkonto
+<sup>1</sup> In der Regel sind inhaftierte Personen bei Nacht in Zellen unterzubringen; es sei denn, die gemeinschaftliche Unterbringung mit anderen inhaftierten Personen wird als sinnvoller betrachtet. \*
 
-1
+<sup>2</sup> Ein Haftraum darf für die gemeinschaftliche Unterbringung nur genutzt werden, wenn er für diesen Zweck geeignet ist; dabei ist er mit inhaftierten Personen zu belegen, die sich für die gemeinsame Unterbringung eignen. \*
 
-Für jeden Gefangenen wird ein Depotkonto eröffnet.
+<sup>3</sup> Bei Bedarf können die inhaftierte Personen in Zellen mit mehreren Plätzen oder in Schlafsälen untergebracht werden. Soweit wie möglich ist inhaftierte Personen die Wahl zu lassen, ob sie nachts gemeinsam untergebracht werden wollen. \*
 
-2
+###### Art. 36 Interne Ordnung
 
-Dieses Konto wird geäufnet durch:
+<sup>1</sup> Unter Vorbehalt der Bestimmungen dieser Verordnung werden die Ordnung und Sauberkeit der Lokalitäten, die Benützung der Sanitäreinrichtungen und der Duschen in einer internen Weisung geregelt.
 
-a)
-b)
-c)
+###### Art. 37 Bettzeug
 
-die beim Eintritt des Gefangenen in die Anstalt inventarisierten Werte;
-die Zahlungen, welche er von auswärts erhalten hat, sofern diese
-vom Verantwortlichen der Vollzugsanstalt bewilligt werden;
-der Erlös aus den Gegenständen, die nach seiner Flucht verkauft
-werden.
+<sup>1</sup> Jeder inhaftierte Person muss über ein Einzelbett verfügen, das höher als das Bodenniveau angebracht ist, und über persönliche Bettwäsche, die mindestens alle 14 Tage zu wechseln ist. \*
 
-Abhebungen müssen vom Verantwortlichen der Vollzugsanstalt bewilligt
-werden.
-3
+###### Art. 38 Bekleidung
 
-Art. 24
+<sup>1</sup> Inhaftierte Personen, die nicht über angemessene eigene Kleidung verfügen, sind mit Kleidung auszustatten, die dem Klima angepasst ist. Diese Kleider dürfen auf keinen Fall erniedrigend oder entwürdigend sein. Sie müssen sauber und in gutem Zustand sein. \*
 
-Einweisung und Unterkunft
+<sup>2</sup> Von inhaftierten Personen, die die Erlaubnis erhalten, die Vollzugsanstalt zu verlassen, darf nicht verlangt werden, Kleidung zu tragen, die sie als inhaftierte Personen erkennbar macht. Im Bedarfsfall wird ihnen die Verwaltung für die Dauer der Erlaubnis solche abgeben. \*
 
-Nach Abschluss der administrativen Formalitäten wird der neu Eingewiesene in die Sektion der Anstalt, die seinem Strafstatut entspricht, eingewiesen.
-1
+# 4 Gesundheit, Medikation und Ernährung
 
-8
+###### Art. 39 Gefängnismedizinischer Dienst (nachfolgend: GMD)
 
-340.100
-Er wird in die Zelle oder das Zimmer eingewiesen. Mit dem Dienstangestellten unterzeichnet er das Inventar der Einrichtung oder der Gegenstände, die ihm zur Verfügung gestellt werden; verweigert er die Unterschrift,
-wird dies im Inventar vermerkt.
-2
+<sup>1</sup> Die für die Sicherheit und die Gesundheit zuständigen Departemente vereinbaren mit dem GNW/HVS, einen GMD einzurichten. Die Organisation und Dienstleistungen des GMD werden in einer Rahmenvereinbarung geregelt, ergänzt durch spezifische Leistungsverträge, in denen die Modalitäten für die Zusammenarbeit präzisiert werden.
 
-Art. 25
+<sup>2</sup> Die Dienstleistungen des GMD decken drei Tätigkeitsbereiche ab, nämlich die Krankenpflege, die psychiatrische Medizin einschliesslich forensische Pflege und die somatische Medizin.
 
-Eintrittsgespräch
+<sup>3</sup> Die für die Finanzierung des GMD nötigen Mittel werden von den Vorstehern der beiden betroffenen Departemente und dem GNW/HVS jährlich im Budget festgelegt.
 
-Der neu Eingewiesene wird kurzfristig durch den Verantwortlichen der
-Vollzugsanstalt einvernommen. Diese Einvernahme bezweckt insbesondere:
-1
+<sup>4</sup> Der GMD sorgt dafür, dass den inhaftierten Personen die gleiche qualitative medizinische Versorgung zukommt wie der Allgemeinbevölkerung, wobei natürlich Einschränkungen aufgrund von Sicherheitsmassnahmen vorbehalten sind. \*
 
-a)
+<sup>5</sup> Die freie Arzt- oder Therapeutenwahl ist grundsätzlich ausgeschlossen.
 
-b)
-c)
+###### Art. 40 Arztbesuch
 
-den Verantwortlichen der Vollzugsanstalt über die Persönlichkeit, die
-Fähigkeiten und die persönlichen Bedürfnisse des Gefangenen zu unterrichten, um einen Straf- oder Massnahmenvollzugsplan zu erstellen und die Betreuung zu organisieren;
-den Gefangenen auf sein Gesuch hin über seine Rechte und Pflichten
-zu informieren;
-die ausländische Vertretung, die für den Gefangenen zuständig ist,
-auf sein Gesuch hin zu informieren.
+<sup>1</sup> Der GMD führt regelmässig Arztbesuche durch. Eine interne Weisung regelt die Anmeldungsmodalitäten und die Zulassung zur ärztlichen Untersuchung.
 
-Art. 26
+<sup>2</sup> Das Personal und die inhaftierte Personen sind verpflichtet, alle Fälle zu melden, die eine sofortige ärztliche Untersuchung erfordern. \*
 
-Benachrichtigung von Angehörigen
+<sup>3</sup> Absatz 1 des vorliegenden Artikels ist nicht anwendbar bei Halbgefangenschaft, Arbeitsexternat sowie Arbeits- und Wohnexternat. Inhaftierte Personen für die solche Vollzugsregime gelten, lassen sich auf eigene Kosten vom Arzt ihrer Wahl behandeln. \*
 
-Das Recht des verhafteten Angeschuldigten, eine ihm nahestehende Person umgehend über seine Lage zu unterrichten, ist in der Strafprozessordnung geregelt.
-1
+###### Art. 41 Niederkunft
 
-Nach seinem Eintrittsgespräch mit dem Verantwortlichen der Vollzugsanstalt kann der Gefangene seine Angehörigen über seinen Inhaftierungsort
-unterrichten und ihnen die notwendigen Angaben in Bezug auf den Briefverkehr, die Besuche und die Telefonbenützung übermitteln.
-2
+<sup>1</sup> Weibliche inhaftierte Personen, die schwanger sind, werden für die Entbindung ins GNW/HVS überwiesen. Die Modalitäten werden in einem Leistungsvertrag zwischen den betroffenen Departementen und dem GNW/HVS geregelt. \*
 
-Der Verantwortliche der Vollzugsanstalt hat nach Ankunft des Gefangenen dessen gesetzlichen Vertreter zu benachrichtigen, sobald er erfährt,
-dass ein solcher vorhanden ist.
-3
+###### Art. 42 Hospitalisation, Fachärzte
 
-2.2 Entlassung
-Art. 27
+<sup>1</sup> Der Leistungsvertrag regelt die Modalitäten für Fälle, in denen die Einlieferung in ein Krankenhaus oder die Inanspruchnahme der Dienste eines Facharztes notwendig ist.
 
-Grundsätze
+###### Art. 43 Heilungs- und Spitalkosten
 
-Ohne einen schriftlichen, durch eine zuständige Behörde datierten und
-unterzeichneten Befehl kann kein Gefangener freigelassen werden; es sei
-denn, die Strafe wurde vollständig verbüsst.
-1
+<sup>1</sup> Wer die Heilungs- und Spitalkosten übernimmt, ist im EGStGB geregelt.
 
-9
+<sup>2</sup> Falls nötig ist der inhaftierte Person über die Dienststelle gegen das Unfall- und Berufskrankheitsrisiko versichert. \*
 
-340.100
-Bei Freilassung eines Gefangenen ist diese in das Haftregister einzutragen, wo auf jeden Fall folgende Angaben angemerkt werden müssen:
-2
+<sup>3</sup> Absatz 1 des vorliegenden Artikels ist nicht anwendbar bei Halbgefangenschaft, Arbeitsexternat sowie Arbeits- und Wohnexternat. \*
 
-a)
+###### Art. 44 Zahnmedizin
 
-b)
+<sup>1</sup> Der Zugang zur Zahnmedizin ist im Rahmen der Weisungen des Konkordates garantiert.
 
-das Datum und die Uhrzeit der Freilassung oder der Verlegung an
-einen anderen Inhaftierungsort, der Zielort und die mit der Verlegung
-beauftragte Behörde;
-die Angabe, dass die Strafe verbüsst, aufgehoben oder unterbrochen
-wurde respektive eine bedingte Entlassung ausgesprochen wurde.
+<sup>2</sup> Die Zahnarztkosten werden gemäss den Bestimmungen des Konkordats und des EGStGB übernommen; dies auch für Personen in Untersuchungshaft.
 
-Art. 28
+<sup>3</sup> Personen in Halbgefangenschaft, Arbeitsexternat oder Arbeits- und Wohnexternat tragen die Zahnarztkosten selbst. \*
 
-Hinschied des Gefangenen
+###### Art. 45 Unabhängigkeit der Ärzte, Patientenrechte
 
-Verstirbt ein Gefangener während des Freiheitsentzugs, müssen die Umstände und die Gründe des Todes sowie die Bestimmung des Leichnams
-ins Haftregister eingetragen werden.
-1
+<sup>1</sup> Im Rahmen des StGB und der StPO sowie ihrer Ausführungsbestimmungen wird die Unabhängigkeit der Ärzte und der anderen Gesundheitsfachpersonen garantiert und die Patientenrechte werden respektiert.
 
-Art. 29
+###### Art. 46 Persönliche Hygiene
 
-Rückerstattung der beschlagnahmten Gegenstände
+<sup>1</sup> Von jedem inhaftierten Person wird persönliche Hygiene verlangt. Zu diesem Zweck muss er: \*
 
-Beim Austritt aus der Anstalt werden dem Gefangenen die inventarisierten
-Sachen zurückerstattet, ausgenommen die Gegenstände oder Kleider, die
-er auswärts senden konnte oder die aus hygienischen Gründen vernichtet
-werden mussten; ebenfalls wird ihm der Rest seines Depotkontos zurückerstattet, der nicht an die für die Bewährungshilfe zuständige Behörde, die
-Erwachsenenschutzbehörde, die für die Sozialhilfe zuständige Behörde
-oder die für Migration zuständige Behörde überwiesen wird. Die Behörde,
-welche die Ausweisschriften ausgestellt hat, wird über deren Rückerstattung informiert.
-1
+- a) über die notwendigen Toilettenartikel verfügen (Seife, Rasierapparat, Zahnbürste); nötigenfalls werden diese von der Verwaltung zur Verfügung gestellt, wenn erforderlich, das erste Mal gratis;
+- b) wenigstens einmal pro Woche eine warme Dusche nehmen.
 
-Der Gefangene erteilt am Schluss des Inventars Entlastung. Verweigert er
-das, erwähnt es der Angestellte unter Angabe der Gründe.
-2
+<sup>2</sup> Jeder inhaftierte Person darf täglich duschen. \*
 
-Wird ein Gefangener von einer Anstalt in eine andere verlegt, werden die
-inventarisierten Sachen gegen Entlastungserklärung dem Polizisten, der ihn
-begleitet, übergeben. Können diese Sachen infolge ihres Ausmasses nicht
-vom Begleitpersonal übernommen werden, so werden sie per Post oder Eisenbahn versandt; die diesbezüglichen Kosten gehen zulasten des Gefangenen im Strafvollzug oder werden dem Angeschuldigten zu den Kosten für
-Untersuchungs- oder Sicherheitshaft hinzugezählt.
-3
+<sup>3</sup> Die Haar- und Bartpflege wird durch eine interne Weisung geregelt.
 
-10
+<sup>4</sup> Spezielle Vorkehrungen sind für die sanitären Bedürfnisse von Frauen zu treffen.
 
-340.100
-Art. 30
+<sup>5</sup> Ausserdem kommt die interne Ordnungsweisung (Art. 36) zur Anwendung.
 
-Hilfsmassnahmen
+###### Art. 47 Alkohol - Drogen - Medikamente - Tabak
 
-Es werden Bestimmungen festgelegt, mit denen sichergestellt wird, dass
-der Gefangene bei der Entlassung:
-1
+<sup>1</sup> Die Herstellung, der Konsum, das Einbringen, der Besitz, der Handel und der Schmuggel jeglicher alkoholischer Substanz und von Drogen im Sinne des Bundesgesetzes über die Betäubungsmittel sind verboten.
 
-a)
+<sup>2</sup> Das gleiche gilt für Medikamente, die vom Arzt weder verschrieben noch bewilligt worden sind.
 
-b)
+<sup>3</sup> Die Verwendung von Tabak wird durch eine interne Weisung geregelt.
 
-die erforderlichen Dokumente und Ausweispapiere, ausreichende,
-dem Klima und der Jahreszeit entsprechende Kleidung sowie die notwendigen Mittel, um seinen Zielort zu erreichen, erhält;
-unmittelbar auf Strukturen zurückgreifen kann, die seinen besonderen
-Bedürfnissen entsprechen. Je nachdem wären dies die Sozialhilfe, die
-Beistandsschaft, Einrichtungen für Ausländer und Unterkünfte für Personen ohne festen Wohnsitz.
+###### Art. 48 Ernährung
 
-Auf Ersuchen hin wird der Gefangene vor seinem Austritt bei der Wohnungs- und Arbeitssuche unterstützt.
-2
+<sup>1</sup> Die inhaftierte Personen sollen am Morgen, Mittag und Abend genügend und gesunde Nahrung erhalten. Jeder inhaftierte Person hat Zugang zu Trinkwasser. \*
 
-Vorbehalten bleibt die im Strafgesetzbuch vorgesehene soziale Betreuung.
-3
+<sup>2</sup> Diät- und Schonkost werden auf ärztliche Verordnung hin zubereitet.
 
-3 Haftlokale, Bettwäsche und Kleidung
-Art. 31
+<sup>3</sup> Zudem werden im Rahmen des Möglichen der Gesundheitszustand des inhaftierte Personen und dessen erwiesene kulturelle, philosophische oder religiöse Überzeugung berücksichtigt. \*
 
-Unterkunftsräume
+<sup>4</sup> Jede Verschwendung ist verboten.
 
-Räume, die zur Unterkunft von Gefangenen dienen, müssen den Erfordernissen der Gesundheit und der Hygiene genügen, insbesondere in Bezug auf den Kubikinhalt an Luft, eine angemessene Bodenfläche, Beleuchtung, Heizung und Lüftung.
-1
+###### Art. 49 Hungerstreik - Zwangsernährung
 
-Es muss eine Alarmanlage vorhanden sein, mit der Gefangene jederzeit
-und unverzüglich das Personal kontaktieren können.
-2
+<sup>1</sup> Eine Dienstanweisung, die vom für die Sicherheit zuständigen Departement in Zusammenarbeit mit dem für die Gesundheit zuständigen Departement erlassen wird, regelt folgende Aspekte im Falle eines Hungerstreiks:
 
-Art. 32
+- a) die jeweiligen Aufgaben der Dienststelle und des GMD;
+- b) \* die umzusetzenden Mittel, um den gegenseitigen Informationsaustausch zwischen inhaftierte Personen, Dienststelle und GMD sicherzustellen.
 
-Gemeinschafts- und Arbeitsräume
+<sup>2</sup> Der GMD respektive der behandelnde Arzt des Spitals, in dem der inhaftierte Person hospitalisiert ist, übernimmt folgende Aufgaben: \*
 
-In allen Räumen, in denen Gefangene gemeinsam zu leben oder zu arbeiten haben:
-1
+- a) er informiert den Hungerstreikenden objektiv und wiederholt über die Risiken der lang anhaltenden Nahrungsverweigerung;
+- b) er meldet der Dienststelle, sobald der Hungerstreikende Gefahr läuft, schwere und bleibende Schäden davonzutragen.
 
-a)
+<sup>3</sup> Der GMD respektive der behandelnde Arzt des Spitals, in dem der inhaftierte Person hospitalisiert ist, nimmt die Zwangsernährung des inhaftierte Person vor, sofern die Gefahr besteht, dass der Hungerstreikende schwere und bleibende Schäden davonträgt. Die Massnahme muss die Menschenwürde respektieren und für die Beteiligten zumutbar sein und darf nicht mit erheblicher Gefahr für das Leben oder die Gesundheit des inhaftierte Person verbunden sein. Sie darf nur bei inhaftierte Personen angewendet werden, die laut Bestätigung eines externen Arztes bei voller Urteilsunfähigkeit sind, und darf nicht entgegen der Patientenverfügung des inhaftierte Person durchgeführt werden, auch wenn damit der Tod des inhaftierte Person in Kauf genommen wird. \*
 
-müssen die Fenster gross genug sein, dass die Gefangenen bei Tageslicht unter normalen Umständen lesen oder arbeiten können. Diese Fenster müssen so eingerichtet sein, dass frische Luft einströmen
-kann, ausser wenn eine geeignete künstliche Lüftung vorhanden ist.
-Im Übrigen sollen die Fenster unter Berücksichtigung der Sicherheitserfordernisse in ihrer Grösse, Lage und Konstruktion möglichst normal aussehen;
+###### Art. 50 Behandlung ohne Einwilligung
 
-11
+<sup>1</sup> Die Bestimmungen des kantonalen Gesundheitsgesetzes zu den Zwangsmassnahmen und den Massnahmen in dringenden Fällen sowie die eidgenössischen und kantonalen Bestimmungen betreffend die fürsorgerische Unterbringung zu Betreuungs- und Behandlungszwecken sind anwendbar.
 
-340.100
-b)
-c)
+###### Art. 51 Behandlung basierend auf einem Gerichtsurteil
 
-muss das künstliche Licht den anerkannten technischen Normen entsprechen;
-muss es eine Gegensprech- und eine Alarmanlage geben, mit der
-Gefangene unverzüglich das Personal kontaktieren können.
+<sup>1</sup> Die ambulante Behandlung basierend auf einem Gerichtsurteil wird durch die Rahmenvereinbarung zwischen den betroffenen Departementen und dem GNW/HVS geregelt.
 
-Art. 33
+# 5 Ordnung, Disziplinarrecht, Sicherheitsmassnahmen und unmittelbarer Zwang
 
-Sanitäre Anlagen
+## 5.1 Ordnung
 
-Die sanitären Anlagen müssen so beschaffen sein, dass jeder Gefangene
-seine natürlichen Bedürfnisse zur notwendigen Zeit und unter sauberen
-und gehörigen Bedingungen verrichten kann.
-1
+###### Art. 52 Grundsatz
 
-Art. 34
+<sup>1</sup> Ordnung und Disziplin sind im Interesse der Sicherheit, eines geordneten Gemeinschaftslebens und der in der Anstalt verfolgten Haftziele aufrechtzuerhalten.
 
-Duschen
+###### Art. 53 Allgemeine Pflichten der inhaftierte Personen \*
 
-Die Duschanlagen sind so vorzusehen, dass jeder Gefangene die Möglichkeit hat und entsprechend auch von ihm verlangt werden kann, bei
-angemessener Temperatur zu duschen.
-1
+<sup>1</sup> Die inhaftierte Personen haben die Bestimmungen der vorliegenden Verordnung und alle damit in Zusammenhang stehenden allgemeinen und besonderen Weisungen zu befolgen. \*
 
-Art. 35
+<sup>2</sup> Sie sind der Disziplin der Anstalt unterstellt und haben den allgemeinen oder besonderen Anordnungen des Verantwortlichen der Vollzugsanstalt oder des Personals Folge zu leisten.
 
-Zelle - Schlafsaal
+<sup>3</sup> Inhaftierte Personen, die verdächtigt werden, in oder an ihrem Körper oder in nicht einsehbaren Körperöffnungen unerlaubte Gegenstände zu verbergen, haben sich zur Durchsuchung ihrer Person, ihrer Effekten oder ihrer Zelle und sogar einer gründlichen Leibesvisitation bereitzuerklären. Artikel 14 gilt analog. Die Zellen werden regelmässig kontrolliert; in der Regel wird der Betroffene nachfolgend davon unterrichtet. \*
 
-In der Regel sind Gefangene bei Nacht in Zellen unterzubringen; es sei
-denn, die gemeinschaftliche Unterbringung mit anderen Gefangenen wird
-als sinnvoller betrachtet.
-1
+<sup>4</sup> Verbotene Gegenstände und Substanzen werden beschlagnahmt. Der Verantwortliche der Vollzugsanstalt entscheidet, ob sie inventarisiert und aufbewahrt (Art. 21), vernichtet oder umgenutzt werden.
 
-Ein Haftraum darf für die gemeinschaftliche Unterbringung nur genutzt
-werden, wenn er für diesen Zweck geeignet ist; dabei ist er mit Gefangenen
-zu belegen, die sich für die gemeinsame Unterbringung eignen.
-2
+<sup>5</sup> Der Verantwortliche der Vollzugsanstalt kann Urinproben und Alkoholtests anordnen.
 
-Bei Bedarf können die Gefangenen in Zellen mit mehreren Plätzen oder in
-Schlafsälen untergebracht werden. Soweit wie möglich ist Gefangenen die
-Wahl zu lassen, ob sie nachts gemeinsam untergebracht werden wollen.
-3
+<sup>6</sup> Inhaftierte Personen, die absichtlich oder grobfahrlässig Schäden oder Massnahmen verursachen, sind zur Zahlung der entsprechenden Kosten verpflichtet. Der Verantwortliche der Vollzugsanstalt kann diese Beträge von ihrem Entgelt abziehen, sofern dadurch das erzieherische Ziel nicht kompromittiert wird. \*
 
-Art. 36
+## 5.2 Disziplin
 
-Interne Ordnung
+###### Art. 54 Disziplinarverstösse
 
-Unter Vorbehalt der Bestimmungen dieser Verordnung werden die Ordnung und Sauberkeit der Lokalitäten, die Benützung der Sanitäreinrichtungen und der Duschen in einer internen Weisung geregelt.
-1
+<sup>1</sup> Als Disziplinarverstösse gelten:
 
-Art. 37
+- a) der Ausbruch;
+- b) die Nichtbeachtung einer Urlaubsbedingung;
+- c) der Erwerb, Besitz oder Handel mit Waffen und gefährlichen Gegenständen;
+- d) \* die Veräusserung, absichtliche oder grobfahrlässige Zerstörung von Werkzeugen, Apparaten, Installationen oder anderem Eigentum der Anstalt, des Personals, der anderen inhaftierten Personen oder Dritter;
+- e) die Arbeitsverweigerung oder jeder andere offensichtliche schlechte Wille bei der Arbeit;
+- f) \* die verbotene Kontaktnahme mit anderen inhaftierten Personen oder mit anstaltsfremden Personen;
+- g) die Gewaltakte gegen Mitgefangene oder das Personal oder jede andere Handlung, die vom Strafgesetz geahndet wird;
+- h) die Nichtbeachtung einer allgemeinen oder speziellen Pflicht oder auch eines Verbotes, welches der vorliegenden Verordnung oder einer Weisung entspringt;
+- i) die Nichtbeachtung eines Befehls des Personals mit der ausdrücklichen Androhung einer Disziplinarsanktion im Falle der Verweigerung;
+- j) die Nichtbeachtung von gesetzlichen oder reglentarischen Vorschriften über die Haft;
+- k) die Nichtbeachtung des individuellen Vollzugsplans.
 
-Bettzeug
+<sup>2</sup> Der Versuch, die Anstiftung und die Beihilfe werden ebenfalls mit einer Disziplinarstrafe geahndet.
 
-Jeder Gefangene muss über ein Einzelbett verfügen, das höher als das
-Bodenniveau angebracht ist, und über persönliche Bettwäsche, die mindestens alle 14 Tage zu wechseln ist.
-1
+###### Art. 55 Disziplinarische Massnahmen
 
-12
+<sup>1</sup> Ein Disziplinarverstoss kann, falls er schuldhaft verursacht wurde, eine der folgenden Strafmassnahmen nach sich ziehen:
 
-340.100
-Art. 38
+- a) schriftlicher Verweis;
+- b) zeitweiser Entzug oder Beschränkung der Verfügung über Geldmittel, der Freizeitbeschäftigung oder der Aussenkontakte;
+- c) \* Geldbusse bis zu 1'000 Franken. Die Erträge aus Disziplinarbussen werden einem Fonds zur Unterstützung von inhaftierten oder freigelassenen Personen zugewiesen, dessen Modalitäten in einem Reglement des Staatsrates geregelt sind;
+- d) Einzelhaft nach der Arbeit;
+- e) Arrest.
 
-Bekleidung
+<sup>2</sup> Die Dauer des Entzugs, der Einzelhaft oder des Arrestes dürfen 20 Tage nicht übersteigen.
 
-Gefangene, die nicht über angemessene eigene Kleidung verfügen, sind
-mit Kleidung auszustatten, die dem Klima angepasst ist. Diese Kleider dürfen auf keinen Fall erniedrigend oder entwürdigend sein. Sie müssen sauber und in gutem Zustand sein.
-1
+<sup>3</sup> Unter Vorbehalt der Einzelhaft und des Arrestes dürfen zwei Entzüge nur im Falle von schweren und wiederholten Verstössen kumuliert werden.
 
-Von Gefangenen, die die Erlaubnis erhalten, die Vollzugsanstalt zu verlassen, darf nicht verlangt werden, Kleidung zu tragen, die sie als Gefangene
-erkennbar macht. Im Bedarfsfall wird ihnen die Verwaltung für die Dauer
-der Erlaubnis solche abgeben.
-2
+<sup>4</sup> Die Disziplinarmassnahme trägt der Art und der Schwere, der Schuld des Verursachers und seiner disziplinarischen Vergangenheit sowie seiner persönlichen Lage Rechnung.
 
-4 Gesundheit, Medikation und Ernährung
-Art. 39
+###### Art. 56 Einzelhaft
 
-Gefängnismedizinischer Dienst (nachfolgend: GMD)
+<sup>1</sup> Im Falle von Einzelhaft nach der Arbeit wird der inhaftierte Person von 18:30 Uhr bis 06:30 Uhr in der Sonderzelle untergebracht, wo er auch Samstage, Sonntage und Feiertage verbringt. \*
 
-Die für die Sicherheit und die Gesundheit zuständigen Departemente vereinbaren mit dem GNW/HVS, einen GMD einzurichten. Die Organisation
-und Dienstleistungen des GMD werden in einer Rahmenvereinbarung geregelt, ergänzt durch spezifische Leistungsverträge, in denen die Modalitäten
-für die Zusammenarbeit präzisiert werden.
-1
+<sup>2</sup> Für ihn gelten:
 
-Die Dienstleistungen des GMD decken drei Tätigkeitsbereiche ab, nämlich
-die Krankenpflege, die psychiatrische Medizin einschliesslich forensische
-Pflege und die somatische Medizin.
-2
+- a) die gewöhnliche Ordnung während der Arbeitszeit;
+- b) die Arrestordnung während den Samstagen, Sonntagen und Feiertagen, wobei ihm das Recht auf einen täglichen Spaziergang von einer Stunde an der frischen Luft gewährt wird.
 
-Die für die Finanzierung des GMD nötigen Mittel werden von den Vorstehern der beiden betroffenen Departemente und dem GNW/HVS jährlich im
-Budget festgelegt.
-3
+###### Art. 57 Arrest
 
-Der GMD sorgt dafür, dass den Gefangenen die gleiche qualitative medizinische Versorgung zukommt wie der Allgemeinbevölkerung, wobei natürlich Einschränkungen aufgrund von Sicherheitsmassnahmen vorbehalten
-sind.
-4
+<sup>1</sup> Der Arrest wird in einer dafür besonders bestimmten Zelle mit reduzierter Einrichtung vollzogen.
 
-5
+<sup>2</sup> Während des Vollzugs darf der inhaftierte Person nicht einkaufen, mit der Aussenwelt keine Korrespondenz führen, keine Radio-, Wiedergabe- oder Fernsehgeräte benützen und keinen Besuch empfangen; vorbehalten bleibt der Kontakt zu seinem Verteidiger, zu den Behörden, dem Gefängnisarzt und dem Seelsorger. \*
 
-Die freie Arzt- oder Therapeutenwahl ist grundsätzlich ausgeschlossen.
+<sup>3</sup> Ab dem zweiten Tag hat der inhaftierte Person in Arrest täglich Anrecht auf einen Spaziergang von mindestens einer Stunde an der frischen Luft. \*
 
-Art. 40
+<sup>4</sup> Der Dienstchef kann Abweichungen von den Vorschriften der Absätze 1 und 2 zulassen, wenn die Umstände dies erfordern.
 
-Arztbesuch
+<sup>5</sup> Vor dem Vollzug einer Arreststrafe von vier oder mehr Tagen wird der GMD um eine Vormeinung gebeten. Ausserdem hat der GMD den inhaftierten Personen im Arrest täglich zu besuchen und dem Verantwortlichen der Vollzugsanstalt einen Bericht zu unterbreiten, wenn es als notwendig erachtet wird, dass der Vollzug der Strafe aus Gründen der körperlichen oder geistigen Gesundheit aufgehoben oder abgeändert wird (Abs. 4). \*
 
-Der GMD führt regelmässig Arztbesuche durch. Eine interne Weisung regelt die Anmeldungsmodalitäten und die Zulassung zur ärztlichen Untersuchung.
-1
+###### Art. 58 Rechtsform der Disziplinarstrafen
 
-Das Personal und die Gefangenen sind verpflichtet, alle Fälle zu melden,
-die eine sofortige ärztliche Untersuchung erfordern.
-2
+<sup>1</sup> Die Disziplinarstrafen werden durch den Dienstchef oder in dessen Auftrag durch den Verantwortlichen der Vollzugsanstalt ausgesprochen; im Fall von Verhinderung oder Ausstand durch den Stellvertreter.
 
-13
+<sup>2</sup> Vor dem Erlass einer Disziplinarstrafe ist der inhaftierte Person mündlich oder schriftlich anzuhören. \*
 
-340.100
-Absatz 1 des vorliegenden Artikels ist nicht anwendbar bei Halbgefangenschaft, Arbeitsexternat, Arbeits- und Wohnexternat sowie dem tageweisen
-Strafvollzug. Gefangene, für die solche Vollzugsregime gelten, lassen sich
-auf eigene Kosten vom Arzt ihrer Wahl behandeln.
-3
+<sup>3</sup> Nötigenfalls werden Untersuchungen und Gegenüberstellungen durchgeführt, wobei ein Protokoll erstellt wird.
 
-Art. 41
+<sup>4</sup> Der Entscheid wird dem Betroffenen schriftlich in einer der beiden offiziellen Landessprachen eröffnet und erläutert, wenn dieser dessen Sinn nicht versteht. Der Entscheid muss tatsächlich und rechtlich begründet, datiert und unterschrieben sein und die Rechtsmittel und deren Fristen enthalten.
 
-Niederkunft
+<sup>5</sup> Gegen den Entscheid kann innert 30 Tage nach seiner Eröffnung beim Kantonsgericht eine Verwaltungsgerichtsbeschwerde eingereicht werden. Diese Frist gilt als eingehalten, wenn die Beschwerde rechtzeitig als verschlossener Brief mit dem Vermerk "Beschwerde" bei der Gefängnisverwaltung hinterlegt wird. Diese merkt sich das Datum der Hinterlegung und leitet die Beschwerde unverzüglich weiter.
 
-Weibliche Gefangene, die schwanger sind, werden für die Entbindung ins
-GNW/HVS überwiesen. Die Modalitäten werden in einem Leistungsvertrag
-zwischen den betroffenen Departementen und dem GNW/HVS geregelt.
-1
+<sup>6</sup> Die Beschwerde hat, unter Vorbehalt eines gegenteiligen Entscheids des befassten Richters, keine aufschiebende Wirkung.
 
-Art. 42
+<sup>7</sup> Die Verfolgung eines Disziplinarvergehens verjährt drei Monate nach seiner Begehung. Die Verjährung ruht, solange der inhaftierte Person anstaltsabwesend ist. Nach Ablauf eines Jahres kann ein Vergehen nicht mehr verfolgt werden. \*
 
-Hospitalisation, Fachärzte
+<sup>8</sup> Der Vollzug einer disziplinarischen Sanktion verjährt sechs Monate nach Rechtskraft der Verfügung.
 
-Der Leistungsvertrag regelt die Modalitäten für Fälle, in denen die Einlieferung in ein Krankenhaus oder die Inanspruchnahme der Dienste eines
-Facharztes notwendig ist.
-1
+<sup>9</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) kommt im Übrigen zur Anwendung.
 
-Art. 43
-1
+## 5.3 Sicherheitsmassnahmen und unmittelbarer Zwang
 
-Heilungs- und Spitalkosten
+###### Art. 59 Besondere Sicherheitsmassnahmen
 
-Wer die Heilungs- und Spitalkosten übernimmt, ist im EGStGB geregelt.
+<sup>1</sup> Bestehen bei einem inhaftierten Person in erhöhtem Masse Fluchtgefahr oder die Gefahr von Gewaltanwendung, verfügt der Verantwortliche der Vollzugsanstalt besondere Sicherheitsmassnahmen. \*
 
-Falls nötig ist der Gefangene über die Dienststelle gegen das Unfall- und
-Berufskrankheitsrisiko versichert.
-2
+<sup>2</sup> Als besondere Sicherheitsmassnahmen gelten:
 
-Absatz 1 des vorliegenden Artikels ist nicht anwendbar bei Halbgefangenschaft, Arbeitsexternat, Arbeits- und Wohnexternat sowie dem tageweisen
-Strafvollzug.
-3
+- a) der Einschluss in die eigene oder in eine leer stehende Zelle;
+- b) der Entzug von Einrichtungs- und Gebrauchsgegenständen oder von Kleidungsstücken, deren Missbrauch zu befürchten ist;
+- c) der Zellenwechsel;
+- d) \* die Verwendung von Handschellen während maximal 12 Stunden;
+- e) die Unterbringung in einer dafür eingerichteten Sicherheitszelle.
 
-Art. 44
+<sup>3</sup> In Handschellen gelegte oder in der Sicherheitszelle untergebrachte inhaftierte Personen sind angemessen, gegebenenfalls unter Beizug einer Ärztin oder eines Arztes des GMD, zu beobachten und zu betreuen. \*
 
-Zahnmedizin
+<sup>4</sup> Diese Massnahmen enden, sobald der Grund wegfällt, der sie gerechtfertigt hat.
 
-Der Zugang zur Zahnmedizin ist im Rahmen der Weisungen des Konkordates garantiert.
-1
+<sup>5</sup> Vorbehalten bleibt die Verlegung in eine andere Vollzugsanstalt, ein Gefängnis oder in eine Hochsicherheitsabteilung.
 
-Die Zahnarztkosten werden gemäss den Bestimmungen des Konkordats
-und des EGStGB übernommen; dies auch für Personen in Untersuchungshaft.
-2
+<sup>6</sup> In einer internen Weisung wird festgelegt, welches Personal besondere Sicherheitsmassnahmen anwenden darf und welche Berichte nach jeder solchen Intervention zu erstellen sind.
 
-Personen in Halbgefangenschaft, tageweisem Strafvollzug, Arbeitsexternat oder Arbeits- und Wohnexternat tragen die Zahnarztkosten selbst.
-3
+###### Art. 60 Zwangsmassnahmen innerhalb der Anstalt
 
-14
+<sup>1</sup> Zwangsmassnahmen gegen inhaftierte Person dürfen nur als letztes Mittel in Fällen der Notwehr, bei Fluchtversuchen oder bei aktivem oder passivem körperlichen Widerstand gegen eine rechtmässige Anordnung angewendet werden. \*
 
-340.100
-Art. 45
+<sup>2</sup> Sie sind ebenfalls zulässig gegen Personen, die sich widerrechtlich auf dem Areal der Vollzugseinrichtung aufhalten, einzudringen oder Insassen zu befreien versuchen.
 
-Unabhängigkeit der Ärzte, Patientenrechte
+<sup>3</sup> In einer internen Weisung wird festgelegt, welche verschiedenen Arten von Zwangsmassnahmen zulässig sind, welches Personal diese Massnahmen anwenden darf, welche Behörde eine solche Massnahme anordnen darf und welche Berichte nach jeder solchen Intervention zu erstellen sind.
 
-Im Rahmen des StGB und der StPO sowie ihrer Ausführungsbestimmungen wird die Unabhängigkeit der Ärzte und der anderen Gesundheitsfachpersonen garantiert und die Patientenrechte werden respektiert.
-1
+###### Art. 61 Zwangsmassnahmen ausserhalb der Anstalt
 
-Art. 46
+<sup>1</sup> Ausserhalb der Anstalt dürfen Zwangsmassnahmen im Falle eines Fluchtversuchs angewendet werden.
 
-Persönliche Hygiene
+<sup>2</sup> Zwangsmittel dürfen während Ausgang, Gefangenentransporten oder Verlegungen in Fällen der Notwehr, bei Fluchtversuchen oder bei aktivem oder passivem körperlichen Widerstand gegen eine rechtmässige Anordnung angewendet werden.
 
-Von jedem Gefangenen wird persönliche Hygiene verlangt. Zu diesem
-Zweck muss er:
-1
+<sup>3</sup> Die gestützt auf Artikel 60 Absatz 3 zu verfassende Weisung gilt analog für Zwangsmassnahmen ausserhalb der Anstalt.
 
-a)
+# 6 Arbeit, Ausbildung, Entschädigung
 
-b)
+###### Art. 62 Arbeitspflicht
 
-über die notwendigen Toilettenartikel verfügen (Seife, Rasierapparat,
-Zahnbürste); nötigenfalls werden diese von der Verwaltung zur Verfügung gestellt, wenn erforderlich, das erste Mal gratis;
-wenigstens einmal pro Woche eine warme Dusche nehmen.
+<sup>1</sup> Jeder inhaftierte Person ist zur Arbeit verpflichtet, die ihm zugewiesen wird. Er muss hingegen mindestens einen Ruhetag in der Woche sowie genügend Zeit für Ausbildung und andere Aktivitäten haben. \*
 
-2
+<sup>2</sup> Ausnahmen können nur aus besonderen, von der Dienststelle anerkannten Gründen oder aus gesundheitlichen Gründen, die durch ein Zeugnis des GMD bestätigt sind, gewährt werden.
 
-Jeder Gefangene darf täglich duschen.
+<sup>3</sup> Nach Möglichkeit berücksichtigt der Verantwortliche der Vollzugsanstalt bei der Zuteilung der Arbeit die Fähigkeiten und Wünsche der inhaftierte Person unter Berücksichtigung der Bedürfnisse und Möglichkeiten der Anstalt. Bei der Wahl der Beschäftigung kann auch die Sicherheit erwogen werden. \*
 
-3
+<sup>4</sup> Jeder inhaftierte Person hat gewissenhaft und mit Disziplin zu arbeiten. Es ist ihm nicht gestattet, sich von der Arbeitsgruppe zu entfernen oder seinen Arbeitsplatz ohne Erlaubnis zu verlassen. \*
 
-Die Haar- und Bartpflege wird durch eine interne Weisung geregelt.
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen über die Halbgefangenschaft, das Arbeitsexternat sowie das Arbeits- und Wohnexternat im Sinne des StGB. \*
 
-Spezielle Vorkehrungen sind für die sanitären Bedürfnisse von Frauen zu
-treffen.
-4
+###### Art. 63 Arbeitsmethoden
 
-Ausserdem kommt die interne Ordnungsweisung (Art. 36) zur Anwendung.
-5
+<sup>1</sup> Die Organisation und die Methoden der Strafanstaltsarbeit müssen soviel wie möglich jenen, welche eine analoge Arbeit ausserhalb der Anstalt regeln, entsprechen, um die inhaftierte Personen auf die Bedingungen des normalen Arbeitsalltags vorzubereiten. \*
 
-Art. 47
+###### Art. 64 Arbeitsorte
 
-Alkohol - Drogen - Medikamente - Tabak
+<sup>1</sup> Die Beschäftigung der inhaftierte Person muss durch die Verwaltung selbst gewährleistet werden und dies in ihren eigenen Werkstätten und Betrieben oder gegebenenfalls unter Mitwirkung der Privatunternehmer. \*
 
-Die Herstellung, der Konsum, das Einbringen, der Besitz, der Handel und
-der Schmuggel jeglicher alkoholischer Substanz und von Drogen im Sinne
-des Bundesgesetzes über die Betäubungsmittel sind verboten.
-1
+<sup>2</sup> Werden inhaftierte Personen mit ihrem Einverständnis Privatunternehmern zur Verfügung gestellt, müssen sie stets unter der Kontrolle der Strafanstaltsverwaltung bleiben. Diese wird vom Arbeitgeber eine Entlöhnung verlangen, die dieser Arbeit entspricht, wobei der Leistung der inhaftierten Personen allerdings Rechnung zu tragen ist. \*
 
-Das gleiche gilt für Medikamente, die vom Arzt weder verschrieben noch
-bewilligt worden sind.
-2
+###### Art. 65 Sicherheit und Hygiene
 
-3
+<sup>1</sup> Sicherheit und Arbeitshygiene der inhaftierte Person müssen so gewährleistet sein, dass sie den Vorschriften der diesbezüglichen Gesetzgebung entsprechen. \*
 
-Die Verwendung von Tabak wird durch eine interne Weisung geregelt.
+###### Art. 66 Grund- und Zusatzausbildung von inhaftierten Personen \*
 
-Art. 48
+<sup>1</sup> Inhaftierte Personen, die erwiesenermassen dazu fähig sind, grundlegende theoretische und praktische Kenntnisse zu erwerben, können je nach Möglichkeiten innerhalb der Anstalt dazu ermächtigt werden, eine Grund- oder Weiterbildung, eine Berufslehre oder eine Berufsbildung zu absolvieren. \*
 
-Ernährung
+<sup>2</sup> Der Verantwortliche der Vollzugsanstalt holt alle notwendigen Auskünfte ein. Er kann den Verurteilten Berufswahltests unterziehen und von ihm eine finanzielle Beteiligung an den Ausbildungskosten verlangen.
 
-Die Gefangenen sollen am Morgen, Mittag und Abend genügend und gesunde Nahrung erhalten. Jeder Gefangene hat Zugang zu Trinkwasser.
-1
+<sup>3</sup> Die diesbezüglichen Konkordatsentscheide und -weisungen bleiben vorbehalten. Der Dienstchef erteilt die Bewilligungen und gibt die Einverständnisse, welche diese Konkordatsnormen in den Kompetenzbereich der Behörde des Urteilskantons legen; dies gilt für die der Walliser Gerichtsbarkeit unterstellten inhaftierte Personen. \*
 
-2
+###### Art. 67 Entgelt
 
-Diät- und Schonkost werden auf ärztliche Verordnung hin zubereitet.
+<sup>1</sup> Die inhaftierte Personen erhalten für ihre Arbeit ein Entgelt. \*
 
-Zudem werden im Rahmen des Möglichen der Gesundheitszustand des
-Gefangenen und dessen erwiesene kulturelle, philosophische oder religiöse
-Überzeugung berücksichtigt.
-3
+<sup>2</sup> Inhaftierte Personen, die sich in einer Aus- oder Weiterbildung befinden, haben Anspruch auf eine angemessene, mit dem Entgelt für eine Arbeitsleistung vergleichbare Vergütung. \*
 
-15
+<sup>3</sup> Ausserdem gelten die Bestimmungen des Konkordats und des EGStGB.
 
-340.100
-4
+# 7 Rechte des inhaftierte Person \*
 
-Jede Verschwendung ist verboten.
+###### Art. 68 Subjektive Rechte
 
-Art. 49
+<sup>1</sup> Der inhaftierte Person kommt in den Genuss der subjektiven öffentlichen Rechte, die ihm die vorliegende Verordnung zugesteht durch: \*
 
-Hungerstreik - Zwangsernährung
+- a) die Verwendung der Ausdrücke "Recht haben", "Anspruch haben" und "können";
+- b) die Formulierung von Bedingungen zur Ausfällung eines Entscheides;
+- c) die Einleitung des Verfahrens.
 
-Eine Dienstanweisung, die vom für die Sicherheit zuständigen Departement in Zusammenarbeit mit dem für die Gesundheit zuständigen Departement erlassen wird, regelt folgende Aspekte im Falle eines Hungerstreiks:
-1
+<sup>2</sup> Ausserdem kann er geltend machen:
 
-a)
-b)
+- a) die Grundrechte eines jeden Individuums, jedoch mit den gesetzlich vorgeschriebenen Begrenzungen zur Gewährleistung des Haftzweckes, des ordentlichen Betriebs der Anstalt, der Sicherheit des Personals und der Mitgefangenen;
+- b) das Recht auf die Bekanntmachung der vorliegenden Verordnung (Art. 8 Abs. 2);
+- c) das Recht auf eine erste Anhörung durch den Verantwortlichen der Vollzugsanstalt (Art. 25);
+- d) das Recht auf Rückerstattung der beschlagnahmten Gegenstände bei seiner Freilassung (Art. 29 Abs. 1);
+- e) das Recht auf ein Einzelbett und auf ordnungsgemäss unterhaltene Bettwäsche (Art. 37);
+- f) das Recht auf geeignete Kleidung (Art. 38);
+- g) das Recht auf eine gesunde und ausreichende Ernährung sowie auf Trinkwasser (Art. 48 Abs. 1).
 
-die jeweiligen Aufgaben der Dienststelle und des GMD;
-die umzusetzenden Mittel, um den gegenseitigen Informationsaustausch zwischen Gefangenem, Dienststelle und GMD sicherzustellen.
+<sup>3</sup> Der inhaftierte Person kommt zudem in den Genuss der im vorliegenden Kapitel vorgesehenen subjektiven Rechte. \*
 
-Der GMD respektive der behandelnde Arzt des Spitals, in dem der Gefangene hospitalisiert ist, übernimmt folgende Aufgaben:
-2
+###### Art. 69 Spaziergänge - Körperliche Betätigung
 
-a)
-b)
+<sup>1</sup> Ab dem 1. Tag seiner Inhaftierung hat der inhaftierte Person, der nicht ausserhalb der Anstalt einer Arbeit nachgeht, Anrecht auf einen täglichen Spaziergang oder körperliche Bewegung an der frischen Luft während mindestens einer Stunde. \*
 
-er informiert den Hungerstreikenden objektiv und wiederholt über die
-Risiken der lang anhaltenden Nahrungsverweigerung;
-er meldet der Dienststelle, sobald der Hungerstreikende Gefahr läuft,
-schwere und bleibende Schäden davonzutragen.
+<sup>2</sup> Für inhaftierte Personen in Arrest gilt dieses Recht am ersten Tag der Massnahme nicht (Art. 57 Abs. 3). \*
 
-Der GMD respektive der behandelnde Arzt des Spitals, in dem der Gefangene hospitalisiert ist, nimmt die Zwangsernährung des Gefangenen vor,
-sofern die Gefahr besteht, dass der Hungerstreikende schwere und bleibende Schäden davonträgt. Die Massnahme muss die Menschenwürde respektieren und für die Beteiligten zumutbar sein und darf nicht mit erheblicher Gefahr für das Leben oder die Gesundheit des Gefangenen verbunden sein. Sie darf nur bei Gefangenen angewendet werden, die laut Bestätigung eines externen Arztes bei voller Urteilsfähigkeit sind, und darf nicht
-entgegen der Patientenverfügung des Gefangenen durchgeführt werden,
-auch wenn damit der Tod des Gefangenen in Kauf genommen wird.
-3
+###### Art. 70 Erwerb von Verpflegung
 
-Art. 50
+<sup>1</sup> Der inhaftierte Person kann sich entsprechend den Weisungen des Verantwortlichen der Vollzugsanstalt im Magazin der Anstalt verpflegen. \*
 
-Behandlung ohne Einwilligung
+<sup>2</sup> Einkäufe ausserhalb der Anstalt oder auf Bestellung dürfen nur mit der Einwilligung des Verantwortlichen der Vollzugsanstalt erfolgen.
 
-Die Bestimmungen des kantonalen Gesundheitsgesetzes zu den Zwangsmassnahmen und den Massnahmen in dringenden Fällen sowie die eidgenössischen und kantonalen Bestimmungen betreffend die fürsorgerische
-Unterbringung zu Betreuungs- und Behandlungszwecken sind anwendbar.
-1
+###### Art. 71 Freizeit a) Im Allgemeinen
 
-Art. 51
+<sup>1</sup> Die Freizeit dient der Ruhe, der Entspannung und der Bildung; sie wird grundsätzlich in der Zelle verbracht unter Vorbehalt der gemeinschaftlichen Freizeit und der individuellen Sportausübung.
 
-Behandlung basierend auf einem Gerichtsurteil
+<sup>2</sup> Sofern sie die Nachbarn stören, sind lärmige Tätigkeiten in der Zelle verboten, insbesondere zwischen 20:00 Uhr und 9:00 Uhr. Während seiner Freizeit kann ein inhaftierter Person: \*
 
-Die ambulante Behandlung basierend auf einem Gerichtsurteil wird durch
-die Rahmenvereinbarung zwischen den betroffenen Departementen und
-dem GNW/HVS geregelt.
-1
+- a) ein Musikinstrument spielen;
+- b) Musik und Radio hören, fernsehen; vorbehalten bleibt Artikel 74;
+- c) künstlerische Tätigkeiten ausführen oder basteln, sofern dabei keine gefährlichen Gegenstände verwendet werden;
+- d) sich weiterbilden.
 
-16
+###### Art. 72 b) Gemeinsame Freizeit
 
-340.100
-5 Ordnung, Disziplinarrecht, Sicherheitsmassnahmen und
-unmittelbarer Zwang
-5.1 Ordnung
-Art. 52
+<sup>1</sup> Fakultativ sind:
 
-Grundsatz
+- a) \* die Beteiligung an Freizeitanlässen, die durch den Verantwortlichen der Vollzugsanstalt oder durch die inhaftierte Personen mit Zustimmung des Verantwortlichen organisiert werden;
+- b) die Ausübung von Gruppensport gemäss den durch eine interne Weisung festgesetzten Modalitäten;
+- c) \* der Besuch von Kollektivunterricht, der durch den Verantwortlichen der Vollzugsanstalt oder durch die inhaftierte Personen mit Zustimmung des Verantwortlichen organisiert werden.
 
-Ordnung und Disziplin sind im Interesse der Sicherheit, eines geordneten
-Gemeinschaftslebens und der in der Anstalt verfolgten Haftziele aufrechtzuerhalten.
-1
+###### Art. 73 c) Lektüre
 
-Art. 53
+<sup>1</sup> Der inhaftierte Person kann Zeitungen lesen, die ihm durch die Anstalt oder andere Inhaftierte zur Verfügung gestellt werden; mit Bewilligung des Verantwortlichen der Vollzugsanstalt kann er, in Anwendung der Bestimmungen über die Meinungsfreiheit, auf seine Kosten Zeitungen oder Zeitschriften abonnieren. \*
 
-Allgemeine Pflichten der Gefangenen
+<sup>2</sup> Er kann Lektüre erhalten oder, wenn die Anstalt über eine Bibliothek verfügt, Bücher ausleihen; ist dies nicht der Fall, wird der Verantwortliche der Vollzugsanstalt dem inhaftierte Person die Dienste einer öffentlichen Bibliothek zugänglich machen. \*
 
-Die Gefangenen haben die Bestimmungen der vorliegenden Verordnung
-und alle damit in Zusammenhang stehenden allgemeinen und besonderen
-Weisungen zu befolgen.
-1
+<sup>3</sup> Der Verantwortliche der Vollzugsanstalt achtet darauf, dass die inhaftierte Personen Zugang zu Zeitungen und Büchern in verschiedenen Sprachen haben. \*
 
-Sie sind der Disziplin der Anstalt unterstellt und haben den allgemeinen
-oder besonderen Anordnungen des Verantwortlichen der Vollzugsanstalt
-oder des Personals Folge zu leisten.
-2
+###### Art. 74 d) Radio - Fernsehen
 
-Gefangene, die verdächtigt werden, in oder an ihrem Körper oder in nicht
-einsehbaren Körperöffnungen unerlaubte Gegenstände zu verbergen, haben sich zur Durchsuchung ihrer Person, ihrer Effekten oder ihrer Zelle und
-sogar einer gründlichen Leibesvisitation bereitzuerklären. Artikel 14 gilt analog. Die Zellen werden regelmässig kontrolliert; in der Regel wird der Betroffene nachfolgend davon unterrichtet.
-3
+<sup>1</sup> Jeder inhaftierte Person kann ein Radio, einen Fernsehapparat oder jedes andere Ton- und Bildwiedergabegerät benutzen, sofern seine Zelle über die nötigen technischen Anlagen verfügt. \*
 
-Verbotene Gegenstände und Substanzen werden beschlagnahmt. Der
-Verantwortliche der Vollzugsanstalt entscheidet, ob sie inventarisiert und
-aufbewahrt (Art. 21), vernichtet oder umgenutzt werden.
-4
+<sup>2</sup> Eine interne Weisung bestimmt die Grundsätze betreffend die Miete eines Radio- oder Fernsehgerätes und die Zulässigkeit der Fernsehsendungen in den Gemeinschaftsräumen.
 
-Der Verantwortliche der Vollzugsanstalt kann Urinproben und Alkoholtests
-anordnen.
-5
+<sup>3</sup> Der Verantwortliche der Vollzugsanstalt achtet darauf, dass die inhaftierte Personen Zugang zu Radio- und Fernsehsendern in verschiedenen Sprachen haben. \*
 
-Gefangene, die absichtlich oder grobfahrlässig Schäden oder Massnahmen verursachen, sind zur Zahlung der entsprechenden Kosten verpflichtet. Der Verantwortliche der Vollzugsanstalt kann diese Beträge von ihrem
-Entgelt abziehen, sofern dadurch das erzieherische Ziel nicht kompromittiert wird.
-6
+###### Art. 75 Benachrichtigung von Angehörigen
 
-17
+<sup>1</sup> Inhaftierte Personen haben das Recht, ihre Familien unverzüglich von ihrer Inhaftierung oder Verlegung in eine andere Anstalt und allen schweren Erkrankungen oder Verletzungen, die sie erleiden, zu unterrichten. \*
 
-340.100
-5.2 Disziplin
-Art. 54
-1
+<sup>2</sup> Bei Tod, schwerer Erkrankung oder Verletzung oder bei Verlegung in ein Krankenhaus haben die Behörden, sofern die betroffenen inhaftierte Personen sie nicht gebeten haben dies zu unterlassen, sofort die Ehegattin oder Lebenspartnerin des inhaftierte Person oder, wenn inhaftierte Personen alleinstehend sind, die nächsten Angehörigen und jede andere Person, die die inhaftierte Personen früher angegeben haben, zu benachrichtigen. \*
 
-Disziplinarverstösse
+###### Art. 76 Kontakte mit der Aussenwelt a) Korrespondenz
 
-Als Disziplinarverstösse gelten:
+<sup>1</sup> Grundsätzlich ist der Briefverkehr der inhaftierte Person nicht beschränkt; eine Beschränkung kann jedoch vom Verantwortlichen der Vollzugsanstalt beschlossen werden, wenn die Ordnung und der ordentliche Betrieb der Anstalt es erfordern. \*
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Die Korrespondenz ist der Zensur durch den Verantwortlichen der Vollzugsanstalt unterworfen, der, falls die Ordnung und Sicherheit der Anstalt gefährdet werden, entscheiden kann, dem Empfänger die Korrespondenz nicht auszuhändigen. Der Verantwortliche der Vollzugsanstalt kann hingegen auf die Kontrolle verzichten, wenn er davon ausgehen kann, dass sein Vertrauen nicht missbraucht wird; dies ist insbesondere der Fall bei Korrespondenz von einer Gerichtsbehörde oder dem Staatsanwalt sowie mit Stempel und Unterschrift versehene Briefe eines Anwaltes.
 
-e)
-f)
-g)
-h)
+<sup>3</sup> Grundsätzlich kann der inhaftierte Person frei und ohne Überwachung mit offiziellen nationalen und internationalen Organen, Seelsorgern, Ärzten, Anwälten, Notaren, Beiständen oder anderen Personen, die ähnliche Aufgaben übernehmen, korrespondieren. Vorbehalten sind Einschränkungen, die sich aus Sicherheits- oder Ordnungsgründen rechtfertigen lassen. \*
 
-i)
-j)
-k)
+<sup>4</sup> Im Falle von Missbrauch kann der Dienstchef die Korrespondenz zwischen dem inhaftierte Personen und seinem Anwalt einschränken oder verbieten. Nicht kontrolliert werden darf ihr Inhalt. \*
 
-der Ausbruch;
-die Nichtbeachtung einer Urlaubsbedingung;
-der Erwerb, Besitz oder Handel mit Waffen und gefährlichen Gegenständen;
-die Veräusserung, absichtliche oder grobfahrlässige Zerstörung von
-Werkzeugen, Apparaten, Installationen oder anderem Eigentum der
-Anstalt, des Personals, der anderen Gefangenen oder Dritter;
-die Arbeitsverweigerung oder jeder andere offensichtliche schlechte
-Wille bei der Arbeit;
-die verbotene Kontaktnahme mit anderen Gefangenen oder mit anstaltsfremden Personen;
-die Gewaltakte gegen Mitgefangene oder das Personal oder jede
-andere Handlung, die vom Strafgesetz geahndet wird;
-die Nichtbeachtung einer allgemeinen oder speziellen Pflicht oder
-auch eines Verbotes, welches der vorliegenden Verordnung oder einer Weisung entspringt;
-die Nichtbeachtung eines Befehls des Personals mit der ausdrücklichen Androhung einer Disziplinarsanktion im Falle der Verweigerung;
-die Nichtbeachtung von gesetzlichen oder reglentarischen Vorschriften über die Haft;
-die Nichtbeachtung des individuellen Vollzugsplans.
+<sup>5</sup> Der Verantwortliche der Vollzugsanstalt kann von einem zahlungsfähigen inhaftierte Personen einen Kostenvorschuss verlangen für die Übersetzung eines Schreibens, das nicht in einer offiziellen Sprache abgefasst ist, oder wenn dieser eine umfangreiche Korrespondenz erhält, die nicht von einem Angehörigen stammt oder zur Erhaltung eines Grundrechtes dient. \*
 
-Der Versuch, die Anstiftung und die Beihilfe werden ebenfalls mit einer
-Disziplinarstrafe geahndet.
-2
+###### Art. 77 b) Telefon
 
-Art. 55
+<sup>1</sup> In Notfällen kann der inhaftierte Person vom Verantwortlichen der Vollzugsanstalt zur Benutzung des Telefons ermächtigt werden. \*
 
-Disziplinarische Massnahmen
+<sup>2</sup> Nur dringende Mitteilungen von aussen werden an den inhaftierten Personen weitergeleitet. \*
 
-Ein Disziplinarverstoss kann, falls er schuldhaft verursacht wurde, eine
-der folgenden Strafmassnahmen nach sich ziehen:
-1
+<sup>3</sup> Die telefonischen Gespräche können überwacht und aufgezeichnet werden. Ausser in vom Gesetz vorgesehenen Ausnahmen wird der inhaftierte Personen darüber in Kenntnis gesetzt und seine Gesprächspartner werden im Voraus darüber informiert, sodass sie die Möglichkeit haben, das Gespräch abzulehnen. \*
 
-a)
-b)
+<sup>4</sup> Die Benutzung einer Telefonkabine in den Gemeinschaftsräumen einer Anstalt wird durch eine interne Weisung geregelt.
 
-18
+###### Art. 78 c) Pakete
 
-schriftlicher Verweis;
-zeitweiser Entzug oder Beschränkung der Verfügung über Geldmittel,
-der Freizeitbeschäftigung oder der Aussenkontakte;
+<sup>1</sup> Der inhaftierte Person kann wenigstens sechs Pakete pro Jahr erhalten; zusätzliche Sendungen können ihm vom Verantwortlichen der Vollzugsanstalt zugestellt werden, wenn der ordentliche Betrieb der Anstalt dadurch nicht gestört wird. \*
 
-340.100
-c)
+<sup>2</sup> Es ist untersagt, den inhaftierten Personen Medikamente, Alkohol und Drogen zuzustellen. \*
 
-d)
-e)
+<sup>3</sup> Die Pakete werden kontrolliert und den inhaftierten Personen offen übergeben. \*
 
-Geldbusse bis zu 1'000 Franken. Die Erträge aus Disziplinarbussen
-werden einem Fonds zur Unterstützung von Gefangenen oder Freigelassenen zugewiesen;
-Einzelhaft nach der Arbeit;
-Arrest.
+<sup>4</sup> Pakete, die nicht diesen Vorschriften entsprechen, werden nicht ausgehändigt und an den Absender zurückgesandt, ausser wenn dadurch übermässige Kosten entstehen. In diesem Falle werden sie vernichtet. Der inhaftierte Person wird darüber informiert. \*
 
-Die Dauer des Entzugs, der Einzelhaft oder des Arrestes dürfen 20 Tage
-nicht übersteigen.
-2
+###### Art. 79 d) Besuche - Grundsätze
 
-Unter Vorbehalt der Einzelhaft und des Arrestes dürfen zwei Entzüge nur
-im Falle von schweren und wiederholten Verstössen kumuliert werden.
-3
+<sup>1</sup> Der inhaftierte Person hat pro Woche Anspruch auf mindestens einen Besuch von einer Stunde. \*
 
-Die Disziplinarmassnahme trägt der Art und der Schwere, der Schuld des
-Verursachers und seiner disziplinarischen Vergangenheit sowie seiner persönlichen Lage Rechnung.
-4
+<sup>2</sup> Besuche dürfen nur nach vorausgegangener Ermächtigung des Verantwortlichen der Vollzugsanstalt stattfinden. Dieser kann Besuche, die Ordnung und die Disziplin stören könnten, untersagen.
 
-Art. 56
+<sup>3</sup> Tag, Stunde und Dauer der Besuche werden durch den Verantwortlichen der Vollzugsanstalt festgesetzt, wobei soweit wie möglich die Möglichkeiten der Besucher berücksichtigt werden.
 
-Einzelhaft
+<sup>4</sup> Der Verantwortliche der Vollzugsanstalt legt die pro Besuch maximal zugelassene Anzahl Besucher fest. Zugelassen werden mindestens zwei erwachsene Personen; handelt es sich um Angehörige (Art. 110 StGB) werden drei Personen zugelassen. Der Verantwortliche der Vollzugsanstalt entscheidet darüber, wie viele der Kinder des inhaftierte Personen pro Besuch zugelassen werden. \*
 
-Im Falle von Einzelhaft nach der Arbeit wird der Gefangene von 18:30 Uhr
-bis 06:30 Uhr in der Sonderzelle untergebracht, wo er auch Samstage,
-Sonntage und Feiertage verbringt.
-1
+<sup>5</sup> Nicht als Besuch gelten Gespräche des inhaftierte Personen mit einem Seelsorger, Arzt, Anwalt, Notar, Beistand oder einer anderen Person, die eine ähnliche Aufgabe übernimmt. \*
 
-2
+###### Art. 80 Besuche - Formalitäten
 
-Für ihn gelten:
+<sup>1</sup> Die Besuche finden in den durch den Verantwortlichen der Vollzugsanstalt bezeichneten Räumlichkeiten und unter Aufsicht eines Angestellten statt, vorbehalten bleiben durch den Verantwortlichen der Vollzugsanstalt beschlossene Ausnahmen.
 
-a)
-b)
+<sup>2</sup> Die Besucher müssen sich über ihre Identität ausweisen.
 
-die gewöhnliche Ordnung während der Arbeitszeit;
-die Arrestordnung während den Samstagen, Sonntagen und Feiertagen, wobei ihm das Recht auf einen täglichen Spaziergang von einer
-Stunde an der frischen Luft gewährt wird.
+<sup>3</sup> Der Verantwortliche der Vollzugsanstalt kann alle Sicherheitsmassnahmen anordnen, insbesondere die persönliche Durchsuchung des Besuchers, wenn eine solche Massnahme notwendig und verhältnismässig erscheint.
 
-Art. 57
+<sup>4</sup> Der Besucher übergibt dem Wärter alle Gegenstände, die für den inhaftierte Personen bestimmt sind. Es ist strikte untersagt, diesem direkt irgendetwas zu übergeben. \*
 
-Arrest
+<sup>5</sup> Jede Person, die sich ohne Bewilligung auf dem Gebiet einer Anstalt aufhält oder welche die Besuchsbedingungen nicht einhält, wird zurückgewiesen.
 
-Der Arrest wird in einer dafür besonders bestimmten Zelle mit reduzierter
-Einrichtung vollzogen.
-1
+###### Art. 81 e) Hafturlaube
 
-Während des Vollzugs darf der Gefangene nicht einkaufen, mit der Aussenwelt keine Korrespondenz führen, keine Radio-, Wiedergabe- oder
-Fernsehgeräte benützen und keinen Besuch empfangen; vorbehalten bleibt
-der Kontakt zu seinem Verteidiger, zu den Behörden, dem Gefängnisarzt
-und dem Seelsorger.
-2
+<sup>1</sup> Der Hafturlaub ist ein Mittel, über welches die Behörde verfügt, um die Rückkehr des inhaftierte Personen in die Freiheit vorzubereiten. \*
 
-Ab dem zweiten Tag hat der Gefangene in Arrest täglich Anrecht auf einen
-Spaziergang von mindestens einer Stunde an der frischen Luft.
-3
+<sup>2</sup> Die Urlaube werden in Übereinstimmung mit den Konkordatsnormen über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte gewährt.
 
-Der Dienstchef kann Abweichungen von den Vorschriften der Absätze 1
-und 2 zulassen, wenn die Umstände dies erfordern.
-4
+###### Art. 82 Seelsorge
 
-19
+<sup>1</sup> Seelsorge wird in jeder Anstalt gewährleistet und zwar durch die Mitarbeit eines katholischen und eines protestantischen Geistlichen, die durch den Staatsrat ernannt werden. Nötigenfalls zieht der Verantwortliche der Vollzugsanstalt Geistliche anderer Religionen bei; Absatz 2 zweiter Teil bleibt vorbehalten.
 
-340.100
-Vor dem Vollzug einer Arreststrafe von vier oder mehr Tagen wird der
-GMD um eine Vormeinung gebeten. Ausserdem hat der GMD den Gefangenen im Arrest täglich zu besuchen und dem Verantwortlichen der
-Vollzugsanstalt einen Bericht zu unterbreiten, wenn es als notwendig erachtet wird, dass der Vollzug der Strafe aus Gründen der körperlichen oder
-geistigen Gesundheit aufgehoben oder abgeändert wird (Abs. 4).
-5
+<sup>2</sup> Die Gottesdienste werden durch die zuständigen Anstaltsgeistlichen organisiert. Wenn die Umstände es erfordern, insbesondere die Organisation der Anstalt und die Verfügbarkeit der Lokalitäten, können die Angehörigen von ähnlichen Religionen zu interkonfessionellen Feiern angehalten werden.
 
-Art. 58
+<sup>3</sup> Die praktischen Modalitäten der Seelsorge und Gottesdienste werden in einer allgemeinen Weisung der Dienststelle festgesetzt.
 
-Rechtsform der Disziplinarstrafen
+<sup>4</sup> Die Besuche eines Seelsorgers bei einem inhaftierte Person sind dem Verantwortlichen der Vollzugsanstalt anzumelden, der deren Dauer und Häufigkeit festlegt. Die Unterredungen finden ohne Aufsicht statt. \*
 
-Die Disziplinarstrafen werden durch den Dienstchef oder in dessen Auftrag durch den Verantwortlichen der Vollzugsanstalt ausgesprochen; im Fall
-von Verhinderung oder Ausstand durch den Stellvertreter.
-1
+###### Art. 83 Soziale Betreuung
 
-Vor dem Erlass einer Disziplinarstrafe ist der Gefangene mündlich oder
-schriftlich anzuhören.
-2
+<sup>1</sup> Jede Anstalt organisiert für die inhaftierte Personen eine soziale Betreuung. \*
 
-Nötigenfalls werden Untersuchungen und Gegenüberstellungen durchgeführt, wobei ein Protokoll erstellt wird.
-3
+<sup>2</sup> Nötigenfalls fordert sie alle erforderliche Mithilfe an, namentlich beim Bewährungsnetz, bei den kantonalen oder kommunalen Verwaltungen und bei spezialisierten Institutionen.
 
-Der Entscheid wird dem Betroffenen schriftlich in einer der beiden offiziellen Landessprachen eröffnet und erläutert, wenn dieser dessen Sinn nicht
-versteht. Der Entscheid muss tatsächlich und rechtlich begründet, datiert
-und unterschrieben sein und die Rechtsmittel und deren Fristen enthalten.
-4
+# 8 Verfahren
 
-Gegen den Entscheid kann innert 30 Tage nach seiner Eröffnung beim
-Kantonsgericht eine Verwaltungsgerichtsbeschwerde eingereicht werden.
-Diese Frist gilt als eingehalten, wenn die Beschwerde rechtzeitig als verschlossener Brief mit dem Vermerk "Beschwerde" bei der Gefängnisverwaltung hinterlegt wird. Diese merkt sich das Datum der Hinterlegung und
-leitet die Beschwerde unverzüglich weiter.
-5
+###### Art. 84 Entscheid
 
-Die Beschwerde hat, unter Vorbehalt eines gegenteiligen Entscheids des
-befassten Richters, keine aufschiebende Wirkung.
-6
+<sup>1</sup> Als Entscheid gilt jede in einem besonderen Fall durch den Verantwortlichen der Vollzugsanstalt getroffene Massnahme in Anwendung der vorliegenden Verordnung und den Normen, auf die sie verweist und deren Gegenstand ist:
 
-Die Verfolgung eines Disziplinarvergehens verjährt drei Monate nach seiner Begehung. Die Verjährung ruht, solange der Gefangene anstaltsabwesend ist. Nach Ablauf eines Jahres kann ein Vergehen nicht mehr verfolgt
-werden.
-7
+- a) Begründung, Änderung oder Aufhebung von Rechten oder Pflichten;
+- b) Feststellung des Bestehens, Nichtbestehens oder Umfanges von Rechten oder Pflichten;
+- c) Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten, oder Nichteintreten auf solche Begehren.
 
-Der Vollzug einer disziplinarischen Sanktion verjährt sechs Monate nach
-Rechtskraft der Verfügung.
-8
+<sup>2</sup> Wenn die Dienststelle oder Anstalt zu Unrecht keinen oder keinen rechtzeitigen Entscheid fällt, wird ihr Schweigen einem Entscheid gleichgestellt.
 
-Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) kommt im Übrigen zur Anwendung.
-9
+<sup>3</sup> Die Dienststelle oder Anstalten entscheiden gestützt auf das VVRG.
 
-20
+###### Art. 85 Einsprache
 
-340.100
-5.3 Sicherheitsmassnahmen und unmittelbarer Zwang
-Art. 59
+<sup>1</sup> Gegen Verfügungen der Dienststelle oder des Verantwortlichen der Vollzugsanstalt können die Betroffenen im Sinne von Artikel 84 Absatz 1 der vorliegenden Verordnung innert 30 Tage schriftlich Beschwerde einreichen. Im Übrigen ist das VVRG anwendbar.
 
-Besondere Sicherheitsmassnahmen
+<sup>2</sup> Nur die aufgrund einer Einsprache gefällten Entscheide können mit Beschwerde angefochten werden.
 
-Bestehen bei einem Gefangenen in erhöhtem Masse Fluchtgefahr oder
-die Gefahr von Gewaltanwendung, verfügt der Verantwortliche der
-Vollzugsanstalt besondere Sicherheitsmassnahmen.
-1
+###### Art. 86 Beschwerde
 
-2
+<sup>1</sup> Der inhaftierte Person kann gegen Einspracheentscheide der Dienststelle oder der Anstalt bei einem Richter des Kantonsgerichts Beschwerde einreichen. \*
 
-Als besondere Sicherheitsmassnahmen gelten:
+<sup>2</sup> Der inhaftierte Person darf nicht durch einen anderen inhaftierten Personen vertreten oder verbeiständet werden. Im Übrigen gelten die Bestimmungen des VVRG. \*
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 86a \* Menschenunwürdige Behandlung
 
-der Einschluss in die eigene oder in eine leer stehende Zelle;
-der Entzug von Einrichtungs- und Gebrauchsgegenständen oder von
-Kleidungsstücken, deren Missbrauch zu befürchten ist;
-der Zellenwechsel;
-die Verwendung von Handschellen oder Fesseln während maximal 12
-Stunden;
-die Unterbringung in einer dafür eingerichteten Sicherheitszelle.
+<sup>1</sup> Der inhaftierte Person kann das Straf- und Massnahmenvollzugsgericht anrufen, um feststellen zu lassen, dass ihm eine unmenschliche oder erniedrigende Behandlung zugefügt wird oder er diese während seiner Haft erlitt. \*
 
-Gefesselte oder in der Sicherheitszelle untergebrachte Gefangene sind
-angemessen, gegebenenfalls unter Beizug einer Ärztin oder eines Arztes
-des GMD, zu beobachten und zu betreuen.
-3
+<sup>2</sup> Das Gericht führt eine rasche und unparteiische Untersuchung durch, wenn der inhaftierte Person glaubwürdige Angaben einer unzulässigen Behandlung geltend macht. \*
 
-Diese Massnahmen enden, sobald der Grund wegfällt, der sie gerechtfertigt hat.
-4
+<sup>3</sup> Gegen den Gerichtsentscheid kann bei einem Richter des Kantonsgerichts eine Beschwerde eingereicht werden. Die Artikel 379 bis 397 StPO sind sinngemäss anwendbar.
 
-Vorbehalten bleibt die Verlegung in eine andere Vollzugsanstalt, ein Gefängnis oder in eine Hochsicherheitsabteilung.
-5
+###### Art. 87 Aufsichtsbeschwerde - Klage
 
-In einer internen Weisung wird festgelegt, welches Personal besondere
-Sicherheitsmassnahmen anwenden darf und welche Berichte nach jeder
-solchen Intervention zu erstellen sind.
-6
+<sup>1</sup> Mittels Aufsichtsbeschwerde oder Klage kann der inhaftierte Person das Departement auf eine tatsächliche oder rechtliche Situation aufmerksam machen, für welche er eine Intervention als angebracht erachtet; dieses Mittel ist jeweils möglich, wenn der Beschwerdeweg nicht zulässig ist. \*
 
-Art. 60
+<sup>2</sup> Der Kläger oder Anzeiger gilt im Verfahren nicht als Partei und hat grundsätzlich kein Recht, dass seine Eingabe geprüft oder Gegenstand eines Sachentscheids wird.
 
-Zwangsmassnahmen innerhalb der Anstalt
+# 9 … \*
 
-Zwangsmassnahmen gegen Gefangene dürfen nur als letztes Mittel in
-Fällen der Notwehr, bei Fluchtversuchen oder bei aktivem oder passivem
-körperlichen Widerstand gegen eine rechtmässige Anordnung angewendet
-werden.
-1
+###### Art. 88 \* …
 
-Sie sind ebenfalls zulässig gegen Personen, die sich widerrechtlich auf
-dem Areal der Vollzugseinrichtung aufhalten, einzudringen oder Insassen
-zu befreien versuchen.
-2
+###### Art. 89 \* …
 
-21
+###### Art. 90 \* …
 
-340.100
-In einer internen Weisung wird festgelegt, welche verschiedenen Arten
-von Zwangsmassnahmen zulässig sind, welches Personal diese Massnahmen anwenden darf, welche Behörde eine solche Massnahme anordnen
-darf und welche Berichte nach jeder solchen Intervention zu erstellen sind.
-3
+###### Art. 91 \* …
 
-Art. 61
+###### Art. 92 \* …
 
-Zwangsmassnahmen ausserhalb der Anstalt
+# 10 Untersuchungshaft oder Sicherheitshaft
 
-Ausserhalb der Anstalt dürfen Zwangsmassnahmen im Falle eines Fluchtversuchs angewendet werden.
-1
+###### Art. 93 Grundsatz
 
-Zwangsmittel dürfen während Ausgang, Gefangenentransporten oder Verlegungen in Fällen der Notwehr, bei Fluchtversuchen oder bei aktivem oder
-passivem körperlichen Widerstand gegen eine rechtmässige Anordnung
-angewendet werden.
-2
+<sup>1</sup> Unter Vorbehalt der oben stehenden Vorschriften sind die Bestimmungen der vorliegenden Verordnung auf Personen in Untersuchungs- oder Sicherheitshaft anwendbar.
 
-Die gestützt auf Artikel 60 Absatz 3 zu verfassende Weisung gilt analog
-für Zwangsmassnahmen ausserhalb der Anstalt.
-3
+###### Art. 94 Bekleidung
 
-6 Arbeit, Ausbildung, Entschädigung
-Art. 62
+<sup>1</sup> Personen in Untersuchungs- oder Sicherheitshaft dürfen ihre Zivilkleider behalten.
 
-Arbeitspflicht
+###### Art. 95 Gesundheit
 
-Jeder Gefangene ist zur Arbeit verpflichtet, die ihm zugewiesen wird. Er
-muss hingegen mindestens einen Ruhetag in der Woche sowie genügend
-Zeit für Ausbildung und andere Aktivitäten haben.
-1
+<sup>1</sup> Die Verfahrensleitung ist über jeden Fall von Hospitalisierung zu benachrichtigen.
 
-Ausnahmen können nur aus besonderen, von der Dienststelle anerkannten Gründen oder aus gesundheitlichen Gründen, die durch ein Zeugnis
-des GMD bestätigt sind, gewährt werden.
-2
+###### Art. 96 Mahlzeiten
 
-Nach Möglichkeit berücksichtigt der Verantwortliche der Vollzugsanstalt
-bei der Zuteilung der Arbeit die Fähigkeiten und Wünsche der Gefangenen
-unter Berücksichtigung der Bedürfnisse und Möglichkeiten der Anstalt. Bei
-der Wahl der Beschäftigung kann auch die Sicherheit erwogen werden.
-3
+<sup>1</sup> Personen in Untersuchungs- oder Sicherheitshaft dürfen ihre Mahlzeiten von auswärts beziehen, wenn die Organisation der Anstalt dies gestattet. Diese müssen zu der von der Dienststelle festgesetzten Zeit an der Türe des Gefängnisses abgegeben werden, wo sie von dieser kontrolliert werden können.
 
-Jeder Gefangene hat gewissenhaft und mit Disziplin zu arbeiten. Es ist
-ihm nicht gestattet, sich von der Arbeitsgruppe zu entfernen oder seinen
-Arbeitsplatz ohne Erlaubnis zu verlassen.
-4
+###### Art. 97 Disziplinarverstoss
 
-Vorbehalten bleiben die Bestimmungen über die Halbgefangenschaft, das
-Arbeitsexternat, das Arbeits- und Wohnexternat sowie den tageweisen
-Strafvollzug im Sinne des StGB.
-5
+<sup>1</sup> Jeder unerlaubte Verkehr mit der Aussenwelt oder der Versuch dazu werden als Disziplinarvergehen angesehen.
 
-22
+###### Art. 98 Arbeit
 
-340.100
-Art. 63
+<sup>1</sup> Personen in Untersuchungs- oder Sicherheitshaft sind nicht zur Arbeit verpflichtet.
 
-Arbeitsmethoden
+<sup>2</sup> Mit ausdrücklicher Bewilligung der Verfahrensleitung und des Verantwortlichen der Vollzugsanstalt kann sich die Person in Untersuchungs- oder Sicherheitshaft eine Beschäftigung ihrer Wahl besorgen, jedoch unter der Bedingung, dass dies die Anstaltsordnung nicht stört und nicht den Gebrauch gefährlicher Werkzeuge erfordert.
 
-Die Organisation und die Methoden der Strafanstaltsarbeit müssen soviel
-wie möglich jenen, welche eine analoge Arbeit ausserhalb der Anstalt regeln, entsprechen, um die Gefangenen auf die Bedingungen des normalen
-Arbeitsalltags vorzubereiten.
-1
+<sup>3</sup> Sofern die Verfahrensleitung kein ausdrückliches Verbot ausgesprochen hat, können Personen in Untersuchungs- oder Sicherheitshaft auf ihr Verlangen hin arbeiten.
 
-Art. 64
+###### Art. 99 Kommunikation mit Dritten
 
-Arbeitsorte
+<sup>1</sup> Jeder Kontakt zwischen Personen in Untersuchungs- oder Sicherheitshaft und Dritten ist der Zustimmung der Verfahrensleitung unterstellt. Falls nötig werden die Besuche beaufsichtigt.
 
-Die Beschäftigung der Gefangenen muss durch die Verwaltung selbst
-gewährleistet werden und dies in ihren eigenen Werkstätten und Betrieben
-oder gegebenenfalls unter Mitwirkung der Privatunternehmer.
-1
+<sup>2</sup> Die Verfahrensleitung kontrolliert sämtliche ein- und ausgehende Post, mit Ausnahme der Korrespondenz von Aufsichts- oder Strafbehörden. Während der Sicherheitshaft kann sie diese Aufgabe an die Staatsanwaltschaft übertragen.
 
-Werden Gefangene mit ihrem Einverständnis Privatunternehmern zur Verfügung gestellt, müssen sie stets unter der Kontrolle der Strafanstaltsverwaltung bleiben. Diese wird vom Arbeitgeber eine Entlöhnung verlangen,
-die dieser Arbeit entspricht, wobei der Leistung der Gefangenen allerdings
-Rechnung zu tragen ist.
-2
+<sup>3</sup> Personen in Untersuchungs- oder Sicherheitshaft können frei mit ihrem Verteidiger kommunizieren, ohne dass der Inhalt ihrer Schreiben kontrolliert wird. Besteht ein begründeter Verdacht auf Missbrauch kann die Verfahrensleitung nach Absprache mit dem Zwangsmassnahmengericht den Austausch zwischen der Person in Untersuchungs- oder Sicherheitshaft und ihrem Verteidiger temporär einschränken, wobei sie die Parteien im Voraus darüber informiert.
 
-Art. 65
+###### Art. 100 Haftkosten
 
-Sicherheit und Hygiene
+<sup>1</sup> Zu den Kosten für Untersuchungs- oder Sicherheitshaft (nachfolgen: Haftkosten) gehören:
 
-Sicherheit und Arbeitshygiene der Gefangenen müssen so gewährleistet
-sein, dass sie den Vorschriften der diesbezüglichen Gesetzgebung entsprechen.
-1
+- a) das Kostgeld;
+- b) die medizinischen Kosten.
 
-Art. 66
+<sup>2</sup> Die Haftkosten für einen Angeschuldigten, für den der Bund zuständig ist, werden der Verfahrensleitung in Rechnung gestellt.
 
-Grund- und Zusatzausbildung von Gefangenen
+<sup>3</sup> Die Haftkosten für einen Angeschuldigten, für den die Strafverfolgungs- oder Gerichtsbehörde des Kantons Wallis zuständig ist, werden wie folgt verteilt:
 
-Gefangene, die erwiesenermassen dazu fähig sind, grundlegende theoretische und praktische Kenntnisse zu erwerben, können je nach Möglichkeiten innerhalb der Anstalt dazu ermächtigt werden, eine Grund- oder Weiterbildung, eine Berufslehre oder eine Berufsbildung zu absolvieren.
-1
+- a) das Kostgeld geht zulasten der Dienststelle;
+- b) die medizinischen Kosten werden analog den Bestimmungen über den ordentlichen Strafvollzug übernommen.
 
-Der Verantwortliche der Vollzugsanstalt holt alle notwendigen Auskünfte
-ein. Er kann den Verurteilten Berufswahltests unterziehen und von ihm eine
-finanzielle Beteiligung an den Ausbildungskosten verlangen.
-2
+###### Art. 100a \* Menschenunwürdige Behandlung
 
-Die diesbezüglichen Konkordatsentscheide und -weisungen bleiben vorbehalten. Der Dienstchef erteilt die Bewilligungen und gibt die Einverständnisse, welche diese Konkordatsnormen in den Kompetenzbereich der Behörde des Urteilskantons legen; dies gilt für die der Walliser Gerichtsbarkeit
-unterstellten Gefangenen.
-3
+<sup>1</sup> Der Angeschuldigte kann das Zwangsmassnahmengericht anrufen, um feststellen zu lassen, dass ihm eine unmenschliche oder erniedrigende Behandlung zugefügt wird oder er diese während seiner Haft erlitt.
 
-23
+<sup>2</sup> Das Gericht führt eine rasche und unparteiische Untersuchung durch, wenn der Angeschuldigte glaubwürdige Angaben einer unzulässigen Behandlung geltend macht.
 
-340.100
-Art. 67
-1
+<sup>3</sup> Gegen den Gerichtsentscheid kann bei einem Richter des Kantonsgerichts eine Beschwerde eingereicht werden. Die Artikel 379 bis 397 StPO sind sinngemäss anwendbar.
 
-Entgelt
+# 11 Schlussbestimmungen
 
-Die Gefangenen erhalten für ihre Arbeit ein Entgelt.
+###### Art. 101 Aufhebung
 
-Gefangene, die sich in einer Aus- oder Weiterbildung befinden, haben Anspruch auf eine angemessene, mit dem Entgelt für eine Arbeitsleistung vergleichbare Vergütung.
-2
+<sup>1</sup> Alle Bestimmungen, die der vorliegenden Verordnung widersprechen, sind aufgehoben.
 
-3
+###### Art. 102 Übergangsrecht
 
-Ausserdem gelten die Bestimmungen des Konkordats und des EGStGB.
+<sup>1</sup> Der vorliegenden Verordnung unterstellt sind der Straf- und Massnahmenvollzug sowie die Untersuchungs- und Sicherheitshaft.
 
-7 Rechte des Gefangenen
-Art. 68
+###### Art. 103 Inkrafttreten
 
-Subjektive Rechte
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2014 in Kraft, nachdem sie im Amtsblatt veröffentlich wurde.
 
-Der Gefangene kommt in den Genuss der subjektiven öffentlichen Rechte, die ihm die vorliegende Verordnung zugesteht durch:
-1
+# T1 Übergangsbestimmung der Änderung vom 27.09.2017 \*
 
-a)
-b)
-c)
-2
+###### Art. T1-1 \*
 
-a)
+<sup>1</sup> Die Freiheitsstrafen sowie die Ersatzfreiheitsstrafen für Bussen und Geldstrafen, welche vor Inkrafttreten des vorliegenden Rechtserlasses ausgesprochen wurden und deren Vollzug bereits begonnen hat, unterliegen den Artikeln 88 bis 92 der Verordnung über die Rechte und Pflichten von inhaftierten Personen in ihrem Wortlaut bevor sie aufgehoben wurden.
 
-b)
-c)
-d)
-e)
-f)
-g)
+CSW BO/Abl. 52/2013
 
-die Verwendung der Ausdrücke "Recht haben", "Anspruch haben" und
-"können";
-die Formulierung von Bedingungen zur Ausfällung eines Entscheides;
-die Einleitung des Verfahrens.
-Ausserdem kann er geltend machen:
-die Grundrechte eines jeden Individuums, jedoch mit den gesetzlich
-vorgeschriebenen Begrenzungen zur Gewährleistung des Haftzweckes, des ordentlichen Betriebs der Anstalt, der Sicherheit des
-Personals und der Mitgefangenen;
-das Recht auf die Bekanntmachung der vorliegenden Verordnung
-(Art. 8 Abs. 2);
-das Recht auf eine erste Anhörung durch den Verantwortlichen der
-Vollzugsanstalt (Art. 25);
-das Recht auf Rückerstattung der beschlagnahmten Gegenstände bei
-seiner Freilassung (Art. 29 Abs. 1);
-das Recht auf ein Einzelbett und auf ordnungsgemäss unterhaltene
-Bettwäsche (Art. 37);
-das Recht auf geeignete Kleidung (Art. 38);
-das Recht auf eine gesunde und ausreichende Ernährung sowie auf
-Trinkwasser (Art. 48 Abs. 1).
+# Änderungstabelle - Nach Beschluss
 
-Der Gefangene kommt zudem in den Genuss der im vorliegenden Kapitel
-vorgesehenen subjektiven Rechte.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 18.12.2013 | 01.01.2014 | Erlass | Erstfassung | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2018 | Art. 20 Abs. 1, a) | geändert | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2018 | Art. 20 Abs. 1, c) | geändert | BO/Abl. 52/2013 |
+| 19.11.2014 | 01.01.2015 | Art. 86a | eingefügt | BO/Abl. 49/2014 |
+| 19.11.2014 | 01.01.2015 | Art. 100a | eingefügt | BO/Abl. 49/2014 |
+| 27.09.2017 | 01.01.2018 | Erlasstitel | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 1 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 6 | Titel geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 6 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 7 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 8 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 9 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 11 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 11 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 12 Abs. 2, d) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 12 Abs. 2, f) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 13 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 14 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 15 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 16 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 16 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 17 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 17 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 18 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 | Titel geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 Abs. 1, b) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 20 Abs. 1, c) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 20 Abs. 1, d) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 21 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 21 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 21 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 22 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 23 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 23 Abs. 2, a) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 25 Abs. 1, a) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 25 Abs. 1, b) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 25 Abs. 1, c) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 26 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 26 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 27 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 27 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 28 | Titel geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 28 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 29 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 29 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 29 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 30 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 30 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 31 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 31 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 32 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 32 Abs. 1, a) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 32 Abs. 1, c) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 33 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 34 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 35 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 35 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 35 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 37 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 38 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 38 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 39 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 40 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 40 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 41 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 43 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 43 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 44 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 46 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 46 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 48 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 48 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 49 Abs. 1, b) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 49 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 49 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 | Titel geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 Abs. 6 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 54 Abs. 1, d) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 54 Abs. 1, f) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 55 Abs. 1, c) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 56 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 57 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 57 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 57 Abs. 5 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 58 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 58 Abs. 7 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 59 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 59 Abs. 2, d) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 59 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 60 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 Abs. 5 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 63 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 64 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 64 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 65 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 66 | Titel geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 66 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 66 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 67 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 67 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Titel 7 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 68 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 68 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 69 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 69 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 70 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 71 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 72 Abs. 1, a) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 72 Abs. 1, c) | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 73 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 73 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 73 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 74 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 74 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 75 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 75 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 Abs. 5 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 77 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 77 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 77 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 Abs. 3 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 79 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 79 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 79 Abs. 5 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 80 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 81 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 82 Abs. 4 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 83 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86 Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86a Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86a Abs. 2 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 87 Abs. 1 | geändert | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Titel 9 | aufgehoben | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 88 | aufgehoben | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 89 | aufgehoben | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 90 | aufgehoben | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 91 | aufgehoben | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 92 | aufgehoben | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Titel T1 | eingefügt | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. T1-1 | eingefügt | BO/Abl. 40/2017 |
 
-24
+# Änderungstabelle - Nach Artikel
 
-340.100
-Art. 69
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 18.12.2013 | 01.01.2014 | Erstfassung | BO/Abl. 52/2013 |
+| Erlasstitel | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 1 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 6 | 27.09.2017 | 01.01.2018 | Titel geändert | BO/Abl. 40/2017 |
+| Art. 6 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 7 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 8 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 9 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 11 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 11 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 12 Abs. 2, d) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 12 Abs. 2, f) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 13 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 14 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 15 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 16 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 16 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 17 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 17 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 18 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 19 | 27.09.2017 | 01.01.2018 | Titel geändert | BO/Abl. 40/2017 |
+| Art. 19 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 19 Abs. 1, b) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 19 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 20 Abs. 1, a) | 18.12.2013 | 01.01.2018 | geändert | BO/Abl. 52/2013 |
+| Art. 20 Abs. 1, c) | 18.12.2013 | 01.01.2018 | geändert | BO/Abl. 52/2013 |
+| Art. 20 Abs. 1, c) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 20 Abs. 1, d) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 21 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 21 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 21 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 22 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 23 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 23 Abs. 2, a) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 25 Abs. 1, a) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 25 Abs. 1, b) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 25 Abs. 1, c) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 26 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 26 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 27 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 27 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 28 | 27.09.2017 | 01.01.2018 | Titel geändert | BO/Abl. 40/2017 |
+| Art. 28 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 29 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 29 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 29 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 30 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 30 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 31 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 31 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 32 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 32 Abs. 1, a) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 32 Abs. 1, c) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 33 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 34 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 35 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 35 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 35 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 37 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 38 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 38 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 39 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 40 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 40 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 41 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 43 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 43 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 44 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 46 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 46 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 48 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 48 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 49 Abs. 1, b) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 49 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 49 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 53 | 27.09.2017 | 01.01.2018 | Titel geändert | BO/Abl. 40/2017 |
+| Art. 53 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 53 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 53 Abs. 6 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 54 Abs. 1, d) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 54 Abs. 1, f) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 55 Abs. 1, c) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 56 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 57 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 57 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 57 Abs. 5 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 58 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 58 Abs. 7 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 59 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 59 Abs. 2, d) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 59 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 60 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 62 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 62 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 62 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 62 Abs. 5 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 63 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 64 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 64 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 65 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 66 | 27.09.2017 | 01.01.2018 | Titel geändert | BO/Abl. 40/2017 |
+| Art. 66 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 66 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 67 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 67 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Titel 7 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 68 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 68 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 69 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 69 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 70 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 71 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 72 Abs. 1, a) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 72 Abs. 1, c) | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 73 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 73 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 73 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 74 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 74 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 75 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 75 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 76 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 76 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 76 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 76 Abs. 5 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 77 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 77 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 77 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 78 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 78 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 78 Abs. 3 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 78 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 79 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 79 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 79 Abs. 5 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 80 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 81 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 82 Abs. 4 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 83 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 86 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 86 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 86a | 19.11.2014 | 01.01.2015 | eingefügt | BO/Abl. 49/2014 |
+| Art. 86a Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 86a Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Art. 87 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | BO/Abl. 40/2017 |
+| Titel 9 | 27.09.2017 | 01.01.2018 | aufgehoben | BO/Abl. 40/2017 |
+| Art. 88 | 27.09.2017 | 01.01.2018 | aufgehoben | BO/Abl. 40/2017 |
+| Art. 89 | 27.09.2017 | 01.01.2018 | aufgehoben | BO/Abl. 40/2017 |
+| Art. 90 | 27.09.2017 | 01.01.2018 | aufgehoben | BO/Abl. 40/2017 |
+| Art. 91 | 27.09.2017 | 01.01.2018 | aufgehoben | BO/Abl. 40/2017 |
+| Art. 92 | 27.09.2017 | 01.01.2018 | aufgehoben | BO/Abl. 40/2017 |
+| Art. 100a | 19.11.2014 | 01.01.2015 | eingefügt | BO/Abl. 49/2014 |
+| Titel T1 | 27.09.2017 | 01.01.2018 | eingefügt | BO/Abl. 40/2017 |
+| Art. T1-1 | 27.09.2017 | 01.01.2018 | eingefügt | BO/Abl. 40/2017 |
 
-Spaziergänge - Körperliche Betätigung
-
-Ab dem 1. Tag seiner Inhaftierung hat der Gefangene, der nicht ausserhalb der Anstalt einer Arbeit nachgeht, Anrecht auf einen täglichen Spaziergang oder körperliche Bewegung an der frischen Luft während mindestens
-einer Stunde.
-1
-
-Für Gefangene in Arrest gilt dieses Recht am ersten Tag der Massnahme
-nicht (Art. 57 Abs. 3).
-2
-
-Art. 70
-
-Erwerb von Verpflegung
-
-Der Gefangene kann sich entsprechend den Weisungen des Verantwortlichen der Vollzugsanstalt im Magazin der Anstalt verpflegen.
-1
-
-Einkäufe ausserhalb der Anstalt oder auf Bestellung dürfen nur mit der
-Einwilligung des Verantwortlichen der Vollzugsanstalt erfolgen.
-2
-
-Art. 71
-
-Freizeit
-a) Im Allgemeinen
-
-Die Freizeit dient der Ruhe, der Entspannung und der Bildung; sie wird
-grundsätzlich in der Zelle verbracht unter Vorbehalt der gemeinschaftlichen
-Freizeit und der individuellen Sportausübung.
-1
-
-Sofern sie die Nachbarn stören, sind lärmige Tätigkeiten in der Zelle verboten, insbesondere zwischen 20:00 Uhr und 9:00 Uhr. Während seiner
-Freizeit kann ein Gefangener:
-2
-
-a)
-b)
-c)
-d)
-
-ein Musikinstrument spielen;
-Musik und Radio hören, fernsehen; vorbehalten bleibt Artikel 74;
-künstlerische Tätigkeiten ausführen oder basteln, sofern dabei keine
-gefährlichen Gegenstände verwendet werden;
-sich weiterbilden.
-
-Art. 72
-1
-
-b) Gemeinsame Freizeit
-
-Fakultativ sind:
-
-a)
-
-b)
-
-die Beteiligung an Freizeitanlässen, die durch den Verantwortlichen
-der Vollzugsanstalt oder durch die Gefangenen mit Zustimmung des
-Verantwortlichen organisiert werden;
-die Ausübung von Gruppensport gemäss den durch eine interne Weisung festgesetzten Modalitäten;
-25
-
-340.100
-c)
-
-der Besuch von Kollektivunterricht, der durch den Verantwortlichen
-der Vollzugsanstalt oder durch die Gefangenen mit Zustimmung des
-Verantwortlichen organisiert werden.
-
-Art. 73
-
-c) Lektüre
-
-Der Gefangene kann Zeitungen lesen, die ihm durch die Anstalt oder
-andere Inhaftierte zur Verfügung gestellt werden; mit Bewilligung des Verantwortlichen der Vollzugsanstalt kann er, in Anwendung der Bestimmungen über die Meinungsfreiheit, auf seine Kosten Zeitungen oder Zeitschriften abonnieren.
-1
-
-Er kann Lektüre erhalten oder, wenn die Anstalt über eine Bibliothek verfügt, Bücher ausleihen; ist dies nicht der Fall, wird der Verantwortliche der
-Vollzugsanstalt dem Gefangenen die Dienste einer öffentlichen Bibliothek
-zugänglich machen.
-2
-
-Der Verantwortliche der Vollzugsanstalt achtet darauf, dass die Gefangenen Zugang zu Zeitungen und Büchern in verschiedenen Sprachen haben.
-3
-
-Art. 74
-
-d) Radio - Fernsehen
-
-Jeder Gefangene kann ein Radio, einen Fernsehapparat oder jedes andere Ton- und Bildwiedergabegerät benutzen, sofern seine Zelle über die nötigen technischen Anlagen verfügt.
-1
-
-Eine interne Weisung bestimmt die Grundsätze betreffend die Miete eines Radio- oder Fernsehgerätes und die Zulässigkeit der Fernsehsendungen in den Gemeinschaftsräumen.
-2
-
-Der Verantwortliche der Vollzugsanstalt achtet darauf, dass die Gefangenen Zugang zu Radio- und Fernsehsendern in verschiedenen Sprachen haben.
-3
-
-Art. 75
-
-Benachrichtigung von Angehörigen
-
-Gefangene haben das Recht, ihre Familien unverzüglich von ihrer Inhaftierung oder Verlegung in eine andere Anstalt und allen schweren Erkrankungen oder Verletzungen, die sie erleiden, zu unterrichten.
-1
-
-26
-
-340.100
-Bei Tod, schwerer Erkrankung oder Verletzung oder bei Verlegung in ein
-Krankenhaus haben die Behörden, sofern die betroffenen Gefangenen sie
-nicht gebeten haben dies zu unterlassen, sofort die Ehegattin oder Lebenspartnerin des Gefangenen oder, wenn Gefangene alleinstehend sind, die
-nächsten Angehörigen und jede andere Person, die die Gefangenen früher
-angegeben haben, zu benachrichtigen.
-2
-
-Art. 76
-
-Kontakte mit der Aussenwelt
-a) Korrespondenz
-
-Grundsätzlich ist der Briefverkehr der Gefangenen nicht beschränkt; eine
-Beschränkung kann jedoch vom Verantwortlichen der Vollzugsanstalt beschlossen werden, wenn die Ordnung und der ordentliche Betrieb der Anstalt es erfordern.
-1
-
-Die Korrespondenz ist der Zensur durch den Verantwortlichen der
-Vollzugsanstalt unterworfen, der, falls die Ordnung und Sicherheit der Anstalt gefährdet werden, entscheiden kann, dem Empfänger die Korrespondenz nicht auszuhändigen. Der Verantwortliche der Vollzugsanstalt kann
-hingegen auf die Kontrolle verzichten, wenn er davon ausgehen kann, dass
-sein Vertrauen nicht missbraucht wird; dies ist insbesondere der Fall bei
-Korrespondenz von einer Gerichtsbehörde oder dem Staatsanwalt sowie
-mit Stempel und Unterschrift versehene Briefe eines Anwaltes.
-2
-
-Grundsätzlich kann der Gefangene frei und ohne Überwachung mit offiziellen nationalen und internationalen Organen, Seelsorgern, Ärzten, Anwälten, Notaren, Beiständen oder anderen Personen, die ähnliche Aufgaben
-übernehmen, korrespondieren. Vorbehalten sind Einschränkungen, die sich
-aus Sicherheits- oder Ordnungsgründen rechtfertigen lassen.
-3
-
-Im Falle von Missbrauch kann der Dienstchef die Korrespondenz zwischen dem Gefangenen und seinem Anwalt einschränken oder verbieten.
-Nicht kontrolliert werden darf ihr Inhalt.
-4
-
-Der Verantwortliche der Vollzugsanstalt kann von einem zahlungsfähigen
-Gefangenen einen Kostenvorschuss verlangen für die Übersetzung eines
-Schreibens, das nicht in einer offiziellen Sprache abgefasst ist, oder wenn
-dieser eine umfangreiche Korrespondenz erhält, die nicht von einem Angehörigen stammt oder zur Erhaltung eines Grundrechtes dient.
-5
-
-Art. 77
-
-b) Telefon
-
-In Notfällen kann der Gefangene vom Verantwortlichen der Vollzugsanstalt zur Benutzung des Telefons ermächtigt werden.
-1
-
-27
-
-340.100
-Nur dringende Mitteilungen von aussen werden an den Gefangenen weitergeleitet.
-2
-
-Die telefonischen Gespräche können überwacht und aufgezeichnet werden. Ausser in vom Gesetz vorgesehenen Ausnahmen wird der Gefangenen darüber in Kenntnis gesetzt und seine Gesprächspartner werden im
-Voraus darüber informiert, sodass sie die Möglichkeit haben, das Gespräch
-abzulehnen.
-3
-
-Die Benutzung einer Telefonkabine in den Gemeinschaftsräumen einer
-Anstalt wird durch eine interne Weisung geregelt.
-4
-
-Art. 78
-
-c) Pakete
-
-Der Gefangene kann wenigstens sechs Pakete pro Jahr erhalten; zusätzliche Sendungen können ihm vom Verantwortlichen der Vollzugsanstalt zugestellt werden, wenn der ordentliche Betrieb der Anstalt dadurch nicht gestört wird.
-1
-
-Es ist untersagt, den Gefangenen Medikamente, Alkohol und Drogen zuzustellen.
-2
-
-3
-
-Die Pakete werden kontrolliert und den Gefangenen offen übergeben.
-
-Pakete, die nicht diesen Vorschriften entsprechen, werden nicht ausgehändigt und an den Absender zurückgesandt, ausser wenn dadurch übermässige Kosten entstehen. In diesem Falle werden sie vernichtet. Der Gefangene wird darüber informiert.
-4
-
-Art. 79
-
-d) Besuche - Grundsätze
-
-Der Gefangene hat pro Woche Anspruch auf mindestens einen Besuch
-von einer Stunde.
-1
-
-Besuche dürfen nur nach vorausgegangener Ermächtigung des Verantwortlichen der Vollzugsanstalt stattfinden. Dieser kann Besuche, die Ordnung und die Disziplin stören könnten, untersagen.
-2
-
-Tag, Stunde und Dauer der Besuche werden durch den Verantwortlichen
-der Vollzugsanstalt festgesetzt, wobei soweit wie möglich die Möglichkeiten
-der Besucher berücksichtigt werden.
-3
-
-28
-
-340.100
-Der Verantwortliche der Vollzugsanstalt legt die pro Besuch maximal zugelassene Anzahl Besucher fest. Zugelassen werden mindestens zwei erwachsene Personen; handelt es sich um Angehörige (Art. 110 StGB) werden drei Personen zugelassen. Der Verantwortliche der Vollzugsanstalt entscheidet darüber, wie viele der Kinder des Gefangenen pro Besuch zugelassen werden.
-4
-
-Nicht als Besuch gelten Gespräche des Gefangenen mit einem Seelsorger, Arzt, Anwalt, Notar, Beistand oder einer anderen Person, die eine ähnliche Aufgabe übernimmt.
-5
-
-Art. 80
-
-Besuche - Formalitäten
-
-Die Besuche finden in den durch den Verantwortlichen der Vollzugsanstalt
-bezeichneten Räumlichkeiten und unter Aufsicht eines Angestellten statt,
-vorbehalten bleiben durch den Verantwortlichen der Vollzugsanstalt beschlossene Ausnahmen.
-1
-
-2
-
-Die Besucher müssen sich über ihre Identität ausweisen.
-
-Der Verantwortliche der Vollzugsanstalt kann alle Sicherheitsmassnahmen
-anordnen, insbesondere die persönliche Durchsuchung des Besuchers,
-wenn eine solche Massnahme notwendig und verhältnismässig erscheint.
-3
-
-Der Besucher übergibt dem Wärter alle Gegenstände, die für den Gefan genen bestimmt sind. Es ist strikte untersagt, diesem direkt irgendetwas zu
-übergeben.
-4
-
-Jede Person, die sich ohne Bewilligung auf dem Gebiet einer Anstalt aufhält oder welche die Besuchsbedingungen nicht einhält, wird zurückgewiesen.
-5
-
-Art. 81
-
-e) Hafturlaube
-
-Der Hafturlaub ist ein Mittel, über welches die Behörde verfügt, um die
-Rückkehr des Gefangenen in die Freiheit vorzubereiten.
-1
-
-Die Urlaube werden in Übereinstimmung mit den Konkordatsnormen über
-die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte gewährt.
-2
-
-29
-
-340.100
-Art. 82
-
-Seelsorge
-
-Seelsorge wird in jeder Anstalt gewährleistet und zwar durch die Mitarbeit
-eines katholischen und eines protestantischen Geistlichen, die durch den
-Staatsrat ernannt werden. Nötigenfalls zieht der Verantwortliche der
-Vollzugsanstalt Geistliche anderer Religionen bei; Absatz 2 zweiter Teil
-bleibt vorbehalten.
-1
-
-Die Gottesdienste werden durch die zuständigen Anstaltsgeistlichen organisiert. Wenn die Umstände es erfordern, insbesondere die Organisation
-der Anstalt und die Verfügbarkeit der Lokalitäten, können die Angehörigen
-von ähnlichen Religionen zu interkonfessionellen Feiern angehalten werden.
-2
-
-Die praktischen Modalitäten der Seelsorge und Gottesdienste werden in
-einer allgemeinen Weisung der Dienststelle festgesetzt.
-3
-
-Die Besuche eines Seelsorgers bei einem Gefangenen sind dem Verantwortlichen der Vollzugsanstalt anzumelden, der deren Dauer und Häufigkeit
-festlegt. Die Unterredungen finden ohne Aufsicht statt.
-4
-
-Art. 83
-1
-
-Soziale Betreuung
-
-Jede Anstalt organisiert für die Gefangenen eine soziale Betreuung.
-
-Nötigenfalls fordert sie alle erforderliche Mithilfe an, namentlich beim Bewährungsnetz, bei den kantonalen oder kommunalen Verwaltungen und bei
-spezialisierten Institutionen.
-2
-
-8 Verfahren
-Art. 84
-
-Entscheid
-
-Als Entscheid gilt jede in einem besonderen Fall durch den Verantwortli chen der Vollzugsanstalt getroffene Massnahme in Anwendung der vorliegenden Verordnung und den Normen, auf die sie verweist und deren Gegenstand ist:
-1
-
-a)
-b)
-c)
-
-30
-
-Begründung, Änderung oder Aufhebung von Rechten oder Pflichten;
-Feststellung des Bestehens, Nichtbestehens oder Umfanges von
-Rechten oder Pflichten;
-Abweisung von Begehren auf Begründung, Änderung, Aufhebung
-oder Feststellung von Rechten oder Pflichten, oder Nichteintreten auf
-solche Begehren.
-
-340.100
-Wenn die Dienststelle oder Anstalt zu Unrecht keinen oder keinen rechtzeitigen Entscheid fällt, wird ihr Schweigen einem Entscheid gleichgestellt.
-2
-
-3
-
-Die Dienststelle oder Anstalten entscheiden gestützt auf das VVRG.
-
-Art. 85
-
-Einsprache
-
-Gegen Verfügungen der Dienststelle oder des Verantwortlichen der
-Vollzugsanstalt können die Betroffenen im Sinne von Artikel 84 Absatz 1 der
-vorliegenden Verordnung innert 30 Tage schriftlich Beschwerde einreichen.
-Im Übrigen ist das VVRG anwendbar.
-1
-
-Nur die aufgrund einer Einsprache gefällten Entscheide können mit Beschwerde angefochten werden.
-2
-
-Art. 86
-
-Beschwerde
-
-Der Gefangene kann gegen Einspracheentscheide der Dienststelle oder
-der Anstalt bei einem Richter des Kantonsgerichts Beschwerde einreichen.
-1
-
-Der Gefangene darf nicht durch einen anderen Gefangenen vertreten
-oder verbeiständet werden. Im Übrigen gelten die Bestimmungen des
-VVRG.
-2
-
-Art. 86a * Menschenunwürdige Behandlung
-Der Gefangene kann das Straf- und Massnahmenvollzugsgericht anrufen,
-um feststellen zu lassen, dass ihm eine unmenschliche oder erniedrigende
-Behandlung zugefügt wird oder er diese während seiner Haft erlitt.
-1
-
-Das Gericht führt eine rasche und unparteiische Untersuchung durch,
-wenn der Gefangene glaubwürdige Angaben einer unzulässigen Behandlung geltend macht.
-2
-
-Gegen den Gerichtsentscheid kann bei einem Richter des Kantonsgerichts eine Beschwerde eingereicht werden. Die Artikel 379 bis 397 StPO
-sind sinngemäss anwendbar.
-3
-
-Art. 87
-
-Aufsichtsbeschwerde - Klage
-
-Mittels Aufsichtsbeschwerde oder Klage kann der Gefangene das Departement auf eine tatsächliche oder rechtliche Situation aufmerksam machen,
-für welche er eine Intervention als angebracht erachtet; dieses Mittel ist jeweils möglich, wenn der Beschwerdeweg nicht zulässig ist.
-1
-
-31
-
-340.100
-Der Kläger oder Anzeiger gilt im Verfahren nicht als Partei und hat grundsätzlich kein Recht, dass seine Eingabe geprüft oder Gegenstand eines
-Sachentscheids wird.
-2
-
-9 Tageweiser Strafvollzug und Halbgefangenschaft
-Art. 88
-1
-
-Grundsätze
-
-Unter erleichtertem Vollzug einer Freiheitsstrafe versteht man:
-
-a)
-b)
-
-den Vollzug der Strafe in Form von Halbgefangenschaft;
-den tageweisen Strafvollzug.
-
-Eine Freiheitsstrafe kann in Form eines erleichterten Vollzugs verbüsst
-werden, sofern ihre Dauer die laut Bundesrecht zulässige Höchstdauer
-nicht überschreitet.
-2
-
-Der tageweise Vollzug und die Halbgefangenschaft können nicht kumuliert
-werden.
-3
-
-Das Bestehen von Vorstrafen ist kein Hindernis zum erleichterten Vollzug
-einer Strafe.
-4
-
-Der Verurteilte kann jederzeit auf den erleichterten Strafvollzug verzichten; in diesem Fall wird die Reststrafe unverzüglich im ordentlichen Strafvollzug verbüsst.
-5
-
-Derjenige, welcher eine Strafe im erleichterten Vollzug verbüsst, ist gehalten, die Unterkunfts- und Pensionskosten spätestens zum Zeitpunkt seines
-Haftantritts gemäss dem im Konkordat beschlossenen Tarif zu entrichten.
-6
-
-Art. 89
-
-Verfahren
-
-Auf begründetes schriftliches Gesuch kann die Dienststelle einer Person
-erlauben, ihre Freiheitsstrafe im tageweisen Vollzug zu verbüssen. Das Gesuch muss der Dienststelle innert 30 Tage nach Zustellung der Aufforderung zum Strafantritt unterbreitet werden.
-1
-
-Der Verurteilte, der darum ersucht, dass seine Strafe in Form der Halbgefangenschaft vollzogen wird, muss innert 30 Tagen, nachdem ihm die
-Dienststelle die Einberufung zugestellt hat, den Beweis für eine berufliche
-Tätigkeit bzw. eine Bescheinigung über eine Ausbildung oder eine strukturierte und begleitete Tätigkeit vorlegen.
-2
-
-32
-
-340.100
-Der erleichterte Vollzug wird gestützt auf die im Bundesrecht vorgesehenen Bedingungen mittels Entscheid gewährt.
-3
-
-Die Dienststelle ist dafür zuständig festzulegen, in welcher Anstalt die
-Strafe zu verbüssen ist; dabei ist dem Arbeitsort eines Verurteilten nach
-Möglichkeit Rechnung zu tragen.
-4
-
-Wird dem Gesuch entsprochen, erhält der Verurteilte eine Anweisung,
-welche die Daten der Hafttage sowie die Zeiten des Eintritts ins Gefängnis
-und jene des Austritts angibt.
-5
-
-Art. 90
-
-Halbgefangenschaft
-
-Jede im Gefängnis verbrachte Nacht zählt als Hafttag, die Anzahl dieser
-Nächte muss der Dauer der ausgesprochenen Strafe entsprechen.
-1
-
-Grundsätzlich kann der Verurteilte das Gefängnis morgens um 6:00 Uhr
-verlassen und muss spätestens abends um 20:30 Uhr zurückkehren.
-2
-
-Der Vollzug im Nachtgefängnis erfordert, dass der Verurteilte jede Woche
-mindestens 95 Stunden verbüsst. Im Allgemeinen verbringt der Gefangene
-ausserdem während der ersten beiden Monate seiner Haft jede Woche
-mindestens 24 Stunden aufeinanderfolgend in Haft, dies grundsätzlich am
-Wochenende. Ab dem dritten Monat finden die Regeln zum Hafturlaub Anwendung.
-3
-
-Ausnahmsweise kann der Dienstchef durch begründeten Entscheid vom
-obigen Absatz abweichen, um den Distanzen vom Arbeitsort des Verurteilten zum Ort der Strafverbüssung oder den Eigenheiten dessen Berufes gebührend Rechnung zu tragen.
-4
-
-Selbstständigerwerbende, Handelsreisende und andere Verurteilte, welche keine genauen durch den Arbeitgeber vorgeschriebenen Arbeitszeiten
-haben, müssen dem Verantwortlichen der Vollzugsanstalt jede Woche ein
-detailliertes Tätigkeitsprogramm unterbreiten, dessen Nichtbeachtung ohne
-hinreichende Gründe den Vollzug des Restes der Strafe gemäss der üblichen Ordnung nach sich zieht, wobei Artikel 92 Absatz 4 vorbehalten bleibt.
-5
-
-Art. 91
-
-Tageweiser Strafvollzug
-
-Der tageweise Strafvollzug wird in Tranchen von mindestens 48 Stunden
-verbüsst und muss grundsätzlich innerhalb von sechs Monaten beendet
-werden.
-1
-
-Die Anzahl der im tageweisen Strafvollzug verbüssten Tage muss der
-Dauer der ausgesprochenen Strafe entsprechen.
-2
-
-33
-
-340.100
-Art. 92
-
-Gemeinsame Bestimmungen
-
-Die Transportkosten vom Gefängnis zum Arbeitsort gehen zulasten des
-Verurteilten.
-1
-
-Gegen Unfallrisiko ist der Verurteilte nur im Innern des Gefängnisses versichert.
-2
-
-Die Unterbrechung des Strafvollzugs aus gesundheitlichen Gründen ist
-nur aufgrund eines ärztlichen Zeugnisses möglich. Die Krankheits- und Invaliditätsdauer als Folge eines Unfalls wird bei der Berechnung des Strafvollzugs nicht mitgezählt.
-3
-
-Die Dienststelle kann den Rest des Strafvollzugs mit sofortiger Wirkung
-nach dem üblichen System anordnen, wenn der Verurteilte sich nicht gut
-aufführt oder die erhaltene Anweisung nicht strikte befolgt.
-4
-
-10 Untersuchungshaft oder Sicherheitshaft
-Art. 93
-
-Grundsatz
-
-Unter Vorbehalt der oben stehenden Vorschriften sind die Bestimmungen
-der vorliegenden Verordnung auf Personen in Untersuchungs- oder Sicherheitshaft anwendbar.
-1
-
-Art. 94
-
-Bekleidung
-
-Personen in Untersuchungs- oder Sicherheitshaft dürfen ihre Zivilkleider
-behalten.
-1
-
-Art. 95
-
-Gesundheit
-
-Die Verfahrensleitung ist über jeden Fall von Hospitalisierung zu benachrichtigen.
-1
-
-Art. 96
-
-Mahlzeiten
-
-Personen in Untersuchungs- oder Sicherheitshaft dürfen ihre Mahlzeiten
-von auswärts beziehen, wenn die Organisation der Anstalt dies gestattet.
-Diese müssen zu der von der Dienststelle festgesetzten Zeit an der Türe
-des Gefängnisses abgegeben werden, wo sie von dieser kontrolliert werden können.
-1
-
-34
-
-340.100
-Art. 97
-
-Disziplinarverstoss
-
-Jeder unerlaubte Verkehr mit der Aussenwelt oder der Versuch dazu werden als Disziplinarvergehen angesehen.
-1
-
-Art. 98
-
-Arbeit
-
-Personen in Untersuchungs- oder Sicherheitshaft sind nicht zur Arbeit verpflichtet.
-1
-
-Mit ausdrücklicher Bewilligung der Verfahrensleitung und des Verantwortlichen der Vollzugsanstalt kann sich die Person in Untersuchungs- oder Sicherheitshaft eine Beschäftigung ihrer Wahl besorgen, jedoch unter der Bedingung, dass dies die Anstaltsordnung nicht stört und nicht den Gebrauch
-gefährlicher Werkzeuge erfordert.
-2
-
-Sofern die Verfahrensleitung kein ausdrückliches Verbot ausgesprochen
-hat, können Personen in Untersuchungs- oder Sicherheitshaft auf ihr Verlangen hin arbeiten.
-3
-
-Art. 99
-
-Kommunikation mit Dritten
-
-Jeder Kontakt zwischen Personen in Untersuchungs- oder Sicherheitshaft
-und Dritten ist der Zustimmung der Verfahrensleitung unterstellt. Falls nötig
-werden die Besuche beaufsichtigt.
-1
-
-Die Verfahrensleitung kontrolliert sämtliche ein- und ausgehende Post, mit
-Ausnahme der Korrespondenz von Aufsichts- oder Strafbehörden. Während der Sicherheitshaft kann sie diese Aufgabe an die Staatsanwaltschaft
-übertragen.
-2
-
-Personen in Untersuchungs- oder Sicherheitshaft können frei mit ihrem
-Verteidiger kommunizieren, ohne dass der Inhalt ihrer Schreiben kontrolliert
-wird. Besteht ein begründeter Verdacht auf Missbrauch kann die Verfahrensleitung nach Absprache mit dem Zwangsmassnahmengericht den Austausch zwischen der Person in Untersuchungs- oder Sicherheitshaft und ihrem Verteidiger temporär einschränken, wobei sie die Parteien im Voraus
-darüber informiert.
-3
-
-Art. 100
-
-Haftkosten
-
-Zu den Kosten für Untersuchungs- oder Sicherheitshaft (nachfolgen: Haftkosten) gehören:
-1
-
-a)
-
-das Kostgeld;
-35
-
-340.100
-b)
-
-die medizinischen Kosten.
-
-Die Haftkosten für einen Angeschuldigten, für den der Bund zuständig ist,
-werden der Verfahrensleitung in Rechnung gestellt.
-2
-
-Die Haftkosten für einen Angeschuldigten, für den die Strafverfolgungsoder Gerichtsbehörde des Kantons Wallis zuständig ist, werden wie folgt
-verteilt:
-3
-
-a)
-b)
-
-das Kostgeld geht zulasten der Dienststelle;
-die medizinischen Kosten werden analog den Bestimmungen über
-den ordentlichen Strafvollzug übernommen.
-
-Art. 100a * Menschenunwürdige Behandlung
-Der Angeschuldigte kann das Zwangsmassnahmengericht anrufen, um
-feststellen zu lassen, dass ihm eine unmenschliche oder erniedrigende Behandlung zugefügt wird oder er diese während seiner Haft erlitt.
-1
-
-Das Gericht führt eine rasche und unparteiische Untersuchung durch,
-wenn der Angeschuldigte glaubwürdige Angaben einer unzulässigen Behandlung geltend macht.
-2
-
-Gegen den Gerichtsentscheid kann bei einem Richter des Kantonsgerichts eine Beschwerde eingereicht werden. Die Artikel 379 bis 397 StPO
-sind sinngemäss anwendbar.
-3
-
-11 Schlussbestimmungen
-Art. 101
-
-Aufhebung
-
-Alle Bestimmungen, die der vorliegenden Verordnung widersprechen, sind
-aufgehoben.
-1
-
-Art. 102
-
-Übergangsrecht
-
-Der vorliegenden Verordnung unterstellt sind der Straf- und Massnahmenvollzug sowie die Untersuchungs- und Sicherheitshaft.
-1
-
-Art. 103
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2014 in Kraft, nachdem sie im Amtsblatt veröffentlich wurde.
-1
-
-36
-
-340.100
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-18.12.2013
-19.11.2014
-19.11.2014
-
-Inkrafttreten
-01.01.2014
-01.01.2015
-01.01.2015
-
-Element
-Erlass
-Art. 86a
-Art. 100a
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 52/2013
-BO/Abl. 49/2014
-BO/Abl. 49/2014
-
-37
-
-340.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 86a
-Art. 100a
-
-38
-
-Beschluss
-18.12.2013
-19.11.2014
-19.11.2014
-
-Inkrafttreten
-01.01.2014
-01.01.2015
-01.01.2015
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 52/2013
-BO/Abl. 49/2014
-BO/Abl. 49/2014
+[^1]: Jede Bezeichnung der Person, des Status oder der Funktion in der vorliegenden Verordnung gilt in gleicher Weise für Mann oder Frau.
