@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/72011/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/72012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -530,7 +530,7 @@ Kantons und/oder der Gemeinden erbringen, stellen dem Gesund-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 11
 
@@ -561,7 +561,7 @@ Die Beiträge des Kantons an Leistungserbringer der Altersbetreuung und Pflege w
 2 Die Gemeinden bezeichnen die zuständigen Stellen für die Auszahlung der gesetzlichen Beiträge an Leistungserbringer ohne
 Leistungsauftrag.
 
-§ 29 8)
+§ 29 16)
 Heimtaxen zu
 Lasten der
 Bewohnerinnen
@@ -569,13 +569,12 @@ und Bewohner 8)
 
 12
 
-In den Taxpauschalen der Heime für Hotellerie und allgemeine
-Grundleistungen (Art. 9 Abs. 2 Bst. a des Gesetzes) können die
-kalkulatorischen Vollkosten der Anlagenutzung sowie angemessene Anteile der Vorhalteleistungen des Heimes mit einbezogen werden.
-2 Die pauschale Verrechnung von Betreuungsleistungen im Sinne
-von Art. 9 Abs. 2 Bst. c des Gesetzes ist im Rahmen der in der
-Kostenrechnung ausgewiesenen Kosten zulässig bis höchsten 40
-Franken pro Aufenthaltstag.
+In den zu Lasten der Heimbewohnerinnen und Heimbewohner
+verrechneten Pauschalen für Hotellerie und allgemeine Grundleistungen (Art. 9 Abs. 2 lit. a des Gesetzes) können die kalkulatorischen Vollkosten der Anlagenutzung sowie Betreuungs- und Vorhalteleistungen, die allen Heimbewohnern zugutekommen, mit einbezogen werden.
+2
+Betreuungsleistungen, die mit den Grundpauschalen gemäss
+Abs. 1 nicht gedeckt sind, können im Rahmen der nachgewiesenen
+Kosten im Sinne von Art. 9 Abs. 3 AbPG separat verrechnet werden.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -588,11 +587,26 @@ V zum Altersbetreuungs- und Pflegegesetz
 1
 Die Pflegeleistungen in Heimen sind aufgrund des Systems BESA Stationäre
 Heimpflege
-(Leistungskatalog 2010) zu erfassen.
+zu erfassen. 17)
 2 Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungs-Richtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes
-wie folgt festgesetzt (Beträge in Fr. pro Pflegetag): 14)
+wie folgt festgesetzt (Beträge in Fr. pro Pflegetag): 17)
 
 Pflegestufe
+
+Pflegebedarf
+Minuten
+
+Anrechenbare Pflegekosten
+
+Beiträge
+Versicherer
+
+Patientin /
+Patient
+
+Beitrag
+Gemeinden
+
 1
 2
 3
@@ -606,9 +620,7 @@ Pflegestufe
 11
 12
 
-Pflegebedarf
-Minuten
-1 -20
+1 - 20
 21 - 40
 41 - 60
 61 - 80
@@ -621,29 +633,11 @@ Minuten
 201 - 220
 über 220
 
-Anrechenbare Pflegekosten
-11.50
-34.50
-57.50
-80.50
-103.50
-126.50
-149.50
-172.50
-195.50
-218.50
-241.50
-264.50
+12.36.60.84.108.132.156.180.204.228.252.276.-
 
-Beiträge
-Versicherer
 9.18.27.36.45.54.63.72.81.90.99.108.-
 
-Patientin /
-Patient
-2.50
-16.50
-21.60
+3.18.21.60
 21.60
 21.60
 21.60
@@ -654,28 +648,28 @@ Patient
 21.60
 21.60
 
-Beitrag
-Gmeinden
-8.90
-22.90
-36.90
-50,90
-64.90
-78.90
-92.90
-106.90
-120.90
-134.90
+11.40
+26.40
+41.40
+56.40
+71.40
+86.40
+101.40
+116.40
+131.40
+146.40
 
-3 Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Absatz 2 nicht finanziert werden können, ist die Finanzierungslücke
+Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Absatz 2 nicht finanziert werden können, ist die Finanzierungslücke
 mit Zusatzbeiträgen der auftraggebenden Gemeinden zu schliessen. Die Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
 4 Bei Heimen mit ausserordentlich günstigen Betriebskosten können die Gemeindebeiträge an die Pflegekosten durch Beschluss
 der Standortgemeinde um maximal 5 Franken pro Tag unter die
 Werte gemäss Absatz 2 gesenkt werden, wenn bei angemessenen
 Taxen ein ausgeglichenes Rechnungsergebnis gleichwohl erwartet
 werden kann.
-5 Für Heime mit Leistungsauftrag des Kantons sowie für zugelassene Anbieter ohne öffentlichen Leistungsauftrag werden die Kantons- bzw. Gemeindebeiträge vom Regierungsrat im Sinne von Art.
+5
+Für Heime mit Leistungsauftrag des Kantons sowie für zugelassene Anbieter ohne öffentlichen Leistungsauftrag werden die Kantons- bzw. Gemeindebeiträge vom Regierungsrat im Sinne von Art.
 10b Abs. 1 des Gesetzes auf deren Antrag hin separat festgelegt.
+3
 
 § 29b 10)
 1 Die Gemeindebeiträge zur Restfinanzierung ambulanter PflegePflege zu
@@ -686,7 +680,7 @@ Leistungsauftrag
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 13
 
@@ -753,9 +747,9 @@ V zum Altersbetreuungs- und Pflegegesetz
 813.501
 
 3 Die ungetilgten Anlagewerte von Heimen, die über die Investitionsrechnung finanziert wurden (Buchwerte), sind in der Bestandesrechnung der Gemeinden gesondert auszuweisen. 10)
-4 Die Abschreibungen und die Zinskosten sind im Rahmen der
-Heimrechnungen auszuweisen. Der angerechnete Zins darf den für
-siebenjährige Bundesobligationen geltenden Satz nicht übersteigen. 10)
+4 Die Abschreibungen und die Zinsen sind in der Heimrechnung
+gesondert auszuweisen. Bei kommunalen Heimen, deren Mittel im
+Rahmen der Gemeinderechnung verwaltet werden, darf der angerechnete Zins den vom Bundesamt für das Wohnungswesen festgelegten hypothekarischen Referenzzinssatz nicht übersteigen. 16)
 
 § 33 8)
 Einlagen in Fonds für die bauliche Erneuerung kommunaler Heime Fonds8)
@@ -768,11 +762,11 @@ V. Übergangsbestimmungen
 Die Gemeinden bezeichnen die zuständigen Stellen gemäss § 4 Zuständigkeiten
 dieser Verordnung bis Ende 2009.
 § 35
-1
-Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser Ver- Betriebsbewilligungen
+1 Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser VerBetriebsbewilligungen
 ordnung erteilt wurden, behalten ihre Gültigkeit.
 für Heime
-2 Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung,
+2
+Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung,
 soweit sie die bisherigen Anforderungen übersteigen, sind spätestens Ende 2010 zu erfüllen. Das Departement des Innern kann in
 begründeten Fällen und auf Antrag Ausnahmen genehmigen.
 
@@ -792,7 +786,7 @@ nach den Normen des Branchenverbandes curaviva zu führen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 15
 
@@ -918,6 +912,19 @@ Fassung gemäss RRB vom 3. November 2015, in Kraft getreten am
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 17
+
+813.501
+
+V zum Altersbetreuungs- und Pflegegesetz
+
+16) Fassung gemäss RRB vom 15. August 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, S. 1419).
+17) Fassung gemäss RRB vom 28. November 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, S. 1883).
+
+18
+
+Schaffhauser Rechtsbuch 1997
