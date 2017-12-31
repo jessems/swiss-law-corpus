@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.200"
 title: "Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.200/versions/2253/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.200/versions/2464/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1731"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zum Bundesgesetz über die Krankenversicherung
 
 (KVGG)
 
-Vom 15.12.2015 (Stand 01.07.2016)
+Vom 15.12.2015 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -341,7 +341,7 @@ beschliesst:
 
 ###### § 28 Finanzierung
 
-<sup>1</sup> Zahlungspflichtig für den Anteil gemäss Art. 64a Abs. 4 KVG am Gesamtbetrag der Forderungen aus der obligatorischen Krankenpflegeversicherung (ausstehende Prämien und Kostenbeteiligungen sowie Verzugszinsen und Betreibungskosten) ist diejenige Gemeinde, in der die Schuldnerin oder der Schuldner bei Betreibungsanhebung zivilrechtlichen Wohnsitz hatte. Entscheidend ist das Datum der Betreibung.[^3]
+<sup>1</sup> Zahlungspflichtig für den Anteil gemäss Art. 64a Abs. 4 KVG am Gesamtbetrag der Forderungen aus der obligatorischen Krankenpflegeversicherung (ausstehende Prämien und Kostenbeteiligungen sowie Verzugszinsen und Betreibungskosten) ist diejenige Gemeinde, in der die Schuldnerin oder der Schuldner bei Betreibungsanhebung zivilrechtlichen Wohnsitz hatte. Entscheidend ist das Datum der Betreibung.[^3] \*
 
 ###### § 29 Zahlungsverkehr
 
@@ -466,7 +466,7 @@ beschliesst:
 
 ###### § 43 Finanzierung Verlustscheine
 
-<sup>1</sup> Die Gemeinden haben erstmals für Verlustscheine aus ausstehenden Krankenkassenforderungen gemäss Art. 64a Abs. 3 KVG aufzukommen, die ​ab dem 1. Januar nach Inkrafttreten dieses Gesetzes in Betreibung gesetzt wurden. Entscheidend ist das Datum der Betreibung.[^8]
+<sup>1</sup> Die Gemeinden haben erstmals für Verlustscheine aus ausstehenden Krankenkassenforderungen gemäss Art. 64a Abs. 3 KVG aufzukommen, die ​ab dem 1. Januar nach Inkrafttreten dieses Gesetzes in Betreibung gesetzt wurden. Entscheidend ist das Datum der Betreibung.[^8] \*
 
 ###### § 44 Vollzug
 
@@ -499,18 +499,22 @@ Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 15.12.2015 | 01.07.2016 | Erlass | Erstfassung | 2016/3-14 |
+| 15.12.2015 | 01.01.2018 | § 28 Abs. 1 | geändert | 2016/3-14 |
+| 15.12.2015 | 01.01.2018 | § 43 Abs. 1 | geändert | 2016/3-14 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.12.2015 | 01.07.2016 | Erstfassung | 2016/3-14 |
+| § 28 Abs. 1 | 15.12.2015 | 01.01.2018 | geändert | 2016/3-14 |
+| § 43 Abs. 1 | 15.12.2015 | 01.01.2018 | geändert | 2016/3-14 |
 
 [^1]: SR 832.10
 [^2]: SR 822.41
-[^3]: Tritt am 1. Januar des Folgejahrs des Inkrafttretens des Gesetzes über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft.
+[^3]: Tritt am 1. Januar des Folgejahrs des Inkrafttretens des Gesetzes über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft. Inkrafttreten AVBiG: 31. Dezember 2017.
 [^4]: SAR 271.200
 [^5]: SR 830.1
 [^6]: SR 311.0
 [^7]: SAR 221.200
-[^8]: Tritt am 1. Januar des Folgejahrs des Inkrafttretens des Gesetzes über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft.
+[^8]: Tritt am 1. Januar des Folgejahrs des Inkrafttretens des Gesetzes über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) in Kraft. Inkrafttreten AVBiG: 31. Dezember 2017.
