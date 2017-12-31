@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.31
 
 (VBPV)
-vom 6. Dezember 2001 (Stand am 1. Januar 2017)
+vom 6. Dezember 2001 (Stand am 1. Januar 2018)
 
 Das Eidgenössische Finanzdepartement (EFD),1
 gestützt auf Artikel 116 Absatz 1 der Bundespersonalverordnung
@@ -657,9 +657,7 @@ festgelegt werden. Die Anliegen der Angestellten werden im Rahmen der betrieblic
 3 Bei einer täglichen Arbeitszeit von mehr als sieben Stunden wird die Arbeit für
 
 mindestens 30 Minuten unterbrochen. Die Pause gilt als Arbeitszeit, wenn die angestellte Person ihren Arbeitsplatz nicht verlassen darf.
-4 Die Angestellten können je halben Arbeitstag eine Pause von 15 Minuten beziehen.
 
-Die Pausen gelten als Arbeitszeit.
 41
 42
 43
@@ -676,6 +674,9 @@ Bundespersonalverordnung. V des EFD
 
 172.220.111.31
 
+4 Die Angestellten können je halben Arbeitstag eine Pause von 15 Minuten beziehen.
+
+Die Pausen gelten als Arbeitszeit.
 5 Die wöchentliche Arbeitszeit darf im Durchschnitt innerhalb eines Kalenderjahres
 
 45 Stunden nicht übersteigen.
@@ -725,9 +726,6 @@ oder 4 Prozent zu senken.
 2 Eine um eine Stunde längere Wochenarbeitszeit oder 2 Prozent Lohnreduktion
 
 ergeben fünf zusätzliche Ausgleichstage.
-3 Die Ausgleichstage sind in dem Kalenderjahr zu beziehen, in dem der Anspruch
-
-entsteht. Ist dies wegen Krankheit, Unfall oder Mutterschaftsurlaub nicht möglich,
 44
 45
 46
@@ -751,6 +749,9 @@ Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 20
 
 Bundesrat und Bundesverwaltung
 
+3 Die Ausgleichstage sind in dem Kalenderjahr zu beziehen, in dem der Anspruch
+
+entsteht. Ist dies wegen Krankheit, Unfall oder Mutterschaftsurlaub nicht möglich,
 so sind sie im Folgejahr zu beziehen. Aus anderen Gründen nicht bezogene Ausgleichstage verfallen ohne Entschädigung.
 4 Wird
 
@@ -758,7 +759,7 @@ ein Bandbreitenmodell mit einer Lohnreduktion gewählt, so werden die
 Zulagen zum Lohn entsprechend der Lohnreduktion gekürzt.
 Art. 3349
 
-Telearbeit
+Mobile Arbeitsformen50
 (Art. 64 und 64a BPV)
 
 Die Angestellten können im Einvernehmen mit der zuständigen Stelle ihre Arbeit
@@ -766,13 +767,13 @@ ganz oder teilweise ausserhalb des Arbeitsplatzes leisten.
 Art. 34
 
 Sabbatical
-(Art. 64 und 64a BPV)50
+(Art. 64 und 64a BPV)51
 
 1 Die zuständige Stelle vereinbart mit der angestellten Person die Eröffnung eines
 
 Sabbaticalkontos und den Bezug des Sabbaticals (Auszeit), sofern es betrieblich und
-finanziell möglich ist.51
-1bis Für ein Sabbatical können insgesamt bis zu 100 Stunden Mehrarbeit oder Überzeit pro Jahr auf ein Sabbaticalkonto übertragen werden.52
+finanziell möglich ist.52
+1bis Für ein Sabbatical können insgesamt bis zu 100 Stunden Mehrarbeit oder Überzeit pro Jahr auf ein Sabbaticalkonto übertragen werden.53
 2 Ein Sabbatical können Angestellte ab der 24. Lohnklasse beziehen. In begründeten
 
 Fällen können tiefer eingereihte Angestellte ebenfalls eine Auszeit beziehen.
@@ -782,17 +783,7 @@ Auszeiten kann mit der angestellten Person vereinbart werden.
 4 Die Zeitguthaben verfallen fünf Jahre nach ihrem Übertrag auf das Sabbatical-
 
 Konto. Aus wichtigen Gründen kann diese Frist verlängert werden.
-5 …53
-
-Art. 3554
-
-Schichtarbeit
-(Art. 64 BPV)
-
-1 Für die Schichtarbeit gelten die Bestimmungen betreffend den Schutz der Arbeit-
-
-nehmenden des Arbeitsgesetzes vom 13. März 196455 und der Verordnung 1 vom
-10. Mai 200056 zum Arbeitsgesetz.
+5 …54
 
 49
 50
@@ -800,13 +791,13 @@ nehmenden des Arbeitsgesetzes vom 13. März 196455 und der Verordnung 1 vom
 52
 53
 54
-55
-56
 
 12
 
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6743).
 Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4515).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
@@ -815,25 +806,30 @@ Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2
 (AS 2013 1605).
 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
 1. Jan. 2014 (AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-SR 822.11
-SR 822.111
 
 Bundespersonalverordnung. V des EFD
 
+Art. 3555
+
 172.220.111.31
 
+Schichtarbeit
+(Art. 64 BPV)
+
+1 Für die Schichtarbeit gelten die Bestimmungen betreffend den Schutz der Arbeit-
+
+nehmenden des Arbeitsgesetzes vom 13. März 196456 und der Verordnung 1 vom
+10. Mai 200057 zum Arbeitsgesetz.
 2 Die Departemente sind zuständig für die Bewilligung von Schichtarbeit und die
 
 Genehmigung der Schichtpläne.
-Art. 35a57
+Art. 35a58
 
 Berechnung der Barvergütung bei Vertrauensarbeitszeit
 (Art. 64a BPV)
 
 Der Jahreslohn als Basis für die Berechnung der Barvergütung gemäss Artikel 64a
-Absatz 5 BPV umfasst:58
+Absatz 5 BPV umfasst:59
 a.
 
 den Lohn nach Artikel 36 BPV;
@@ -852,7 +848,7 @@ Freie Tage
 Dienstes fallen, gelten als bezogen.
 2 Feiertage nach Artikel 66 Absatz 2 BPV, die in die Ferien fallen, zählen nicht als
 
-Ferientage.59
+Ferientage.60
 Art. 37
 
 Unterbrechung von Ferien
@@ -870,6 +866,30 @@ Abgeltung von Ferien
 gen oder andere Vergünstigungen abgegolten werden.
 2 Ausnahmsweise können Ferien abgegolten werden, wenn:
 
+55
+56
+57
+58
+59
+60
+
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+SR 822.11
+SR 822.111
+Eingefügt durch Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 1605).
+
+13
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
 a.
 
 sie vor der Auflösung des Arbeitsverhältnisses aus betrieblichen Gründen
@@ -882,24 +902,7 @@ das Arbeitsverhältnis direkt im Anschluss an eine längere Abwesenheit aufgelö
 3 Wird das Arbeitsverhältnis infolge Todesfalles aufgelöst, so werden Ferien nicht
 
 abgegolten.
-
-57
-58
-59
-
-Eingefügt durch Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 1605).
-
-13
-
-172.220.111.31
-Art. 3960
-
-Bundesrat und Bundesverwaltung
+Art. 3961
 
 Ferien bei Änderung des Beschäftigungsgrads
 (Art. 67 BPV)
@@ -931,7 +934,7 @@ des Urlaubszwecks bezahlter, teilweise bezahlter oder unbezahlter Urlaub gewähr
 werden.
 2 Bezahlter Urlaub kann insbesondere für die folgenden Aktivitäten gewährt werden:
 
-60
+61
 
 14
 
@@ -946,7 +949,17 @@ Tätigkeit in Berufsverbänden des Bundespersonals:
 Zeit, bis 40 Arbeitstage pro Jahr,
 2. für die Mitglieder der Geschäftsleitung oder des Zentralvorstandes: die
 erforderliche Zeit, bis 20 Arbeitstage pro Jahr,
-3. für übrige Funktionäre und Funktionärinnen: die für die Tätigkeit in
+
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+
+Bundespersonalverordnung. V des EFD
+
+3.
+
+172.220.111.31
+
+für übrige Funktionäre und Funktionärinnen: die für die Tätigkeit in
 Organen des Verbandes erforderliche Zeit, bis 8 Arbeitstage pro Jahr;
 
 c.
@@ -957,13 +970,6 @@ d.
 
 Weiterbildung, insbesondere gewerkschaftlicher Natur: die erforderliche
 Zeit, bis 6 Arbeitstage innerhalb von 2 Jahren;
-
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-
-Bundespersonalverordnung. V des EFD
-
-172.220.111.31
 
 e.
 
@@ -977,14 +983,14 @@ Teilnahme an internationalen Sportwettkämpfen: die erforderliche Zeit, bis
 
 3 Für die folgenden Ereignisse wird bezahlter Urlaub gewährt:
 
-a.61 bei der eigenen Heirat, einschliesslich ziviler Trauung, oder bei Eintragung
+a.62 bei der eigenen Heirat, einschliesslich ziviler Trauung, oder bei Eintragung
 der Partnerschaft: 1 Arbeitstag;
-b.62 bei Geburt eines eigenen Kindes (Vaterschaftsurlaub) oder desjenigen des
+b.63 bei Geburt eines eigenen Kindes (Vaterschaftsurlaub) oder desjenigen des
 eingetragenen Partners oder der eingetragenen Partnerin: 10 Arbeitstage;
 diese sind in den ersten zwölf Monaten nach der Geburt eines oder mehrerer
 Kinder einzeln oder zusammen zu beziehen;
-c.63 im Fall einer Erkrankung oder eines Unfalls eines Familienmitglieds, des
-Lebenspartners oder der Lebenspartnerin für die erste Pflege und die Organisation der weiteren Pflege: die erforderliche Zeit, bis 2 Arbeitstage pro Ereignis;
+c.64 im Fall einer Erkrankung oder eines Unfalls eines Familienmitglieds, des
+Lebenspartners oder der Lebenspartnerin für die erste Pflege und die Organisation der weiteren Pflege: die erforderliche Zeit, bis 3 Arbeitstage pro Ereignis;
 d.
 
 beim Tod des Ehegatten oder der Ehegattin, des Lebenspartners oder der Lebenspartnerin, eines Elternteils oder Kindes: 3 Arbeitstage;
@@ -1003,25 +1009,20 @@ bei Vorladung durch Behörden: die erforderliche Zeit, soweit der Termin
 nicht ausserhalb der Arbeitszeit angesetzt werden kann und es sich nicht um
 eine private Angelegenheit handelt;
 
-h.64 für Kurzabsenzen wegen Arzt- oder Zahnarztbesuchen: die erforderliche Zeit
+h.65 für Kurzabsenzen wegen Arzt- oder Zahnarztbesuchen: die erforderliche Zeit
 für den Besuch und höchstens eine Stunde Reisezeit für Hin- und Rückweg,
 wobei die geleistete Arbeitszeit zusammen mit der Kurzabsenz die tägliche
-Sollarbeitszeit nicht überschreiten darf; werden planbare Arzt- oder Zahnarztbesuche ohne plausiblen Grund nicht auf Randzeiten oder freie Arbeitstage gelegt, so kann der Urlaub verweigert werden.
-4 Die Urlaube nach den Absätzen 2 und 3 werden an die Anstellungsdauer angerech-
-
-net.
-
-61
-62
+Sollarbeitszeit nicht überschreiten darf; werden planbare Arzt- oder Zahn62
 63
 64
+65
 
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4401).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6743).
 Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4515).
 
@@ -1031,6 +1032,10 @@ Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 20
 
 Bundesrat und Bundesverwaltung
 
+arztbesuche ohne plausiblen Grund nicht auf Randzeiten oder freie Arbeitstage gelegt, so kann der Urlaub verweigert werden.
+4 Die Urlaube nach den Absätzen 2 und 3 werden an die Anstellungsdauer angerech-
+
+net.
 5 Bei der Gewährung von Urlauben, insbesondere bei längeren unbezahlten Urlau-
 
 ben, wird die beurlaubte Person über die Beibehaltung der Sozialversicherung informiert und es werden mit ihr vereinbart:
@@ -1047,7 +1052,7 @@ c.
 ob und wie die berufliche Vorsorge sowie insbesondere die Beitragspflicht
 weitergeführt wird.
 
-Art. 40a65
+Art. 40a66
 
 Stillzeiten
 (Art. 68 BPV)
@@ -1082,14 +1087,10 @@ Spesen
 
 lichen Einsatzes ausserhalb eines Umkreises von zehn Kilometer Luftdistanz von
 ihrem Arbeits- und Wohnort entstehen, soweit nicht Dritte oder eine andere Abrechnungsstelle des Bundes dafür aufkommen oder sie durch den Arbeitgeber direkt
-beglichen werden.66
+beglichen werden.67
 1bis Die Auslagen für die Benützung der öffentlichen Verkehrsmittel bei beruflichen
 Einsätzen können auch dann geltend gemacht werden, wenn der Einsatz innerhalb
-eines Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der
-angestellten Person stattfindet.67
-2 Teilzeitbeschäftigte erhalten die gleichen Vergütungen wie Vollzeitbeschäftigte.
 
-65
 66
 67
 
@@ -1099,18 +1100,19 @@ Eingefügt durch Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2
 (AS 2016 4515).
 Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
 (AS 2015 2249).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung
-gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2249).
 
 Bundespersonalverordnung. V des EFD
 
-Art. 42
-
 172.220.111.31
 
+eines Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der
+angestellten Person stattfindet.68
+2 Teilzeitbeschäftigte erhalten die gleichen Vergütungen wie Vollzeitbeschäftigte.
+
+Art. 42
+
 Dienstreisen
-(Art. 72 Abs. 2 Bst. a und b BPV)68
+(Art. 72 Abs. 2 Bst. a und b BPV)69
 
 1 Für Dienstreisen sind grundsätzlich die öffentlichen Verkehrsmittel oder bunde-
 
@@ -1123,7 +1125,7 @@ Zeit oder Kosten eingespart werden und keine Bundesfahrzeuge zur Verfügung steh
 Benützung eines privaten Motorfahrzeugs für Dienstreisen erteilen. Die Bewilligung
 ist auf ein Jahr zu befristen. Ist die angestellte Person aus dienstlichen Gründen
 ständig auf die Benützung eines privaten Motorfahrzeugs angewiesen, so kann die
-Bewilligung auf einen längeren Zeitraum befristet werden.69
+Bewilligung auf einen längeren Zeitraum befristet werden.70
 Art. 43
 
 Vergütung von Mahlzeiten
@@ -1132,36 +1134,33 @@ Vergütung von Mahlzeiten
 1 Auslagen
 
 für Mahlzeiten ausserhalb des Arbeits- oder Wohnortes werden mit
-folgenden Pauschalbeträgen vergütet:70
+folgenden Pauschalbeträgen vergütet:71
 a.
 
 14.00 Franken für das Frühstück;
 
 b.
 
-27.50 Franken für das Mittag- oder das Nachtessen.71
+27.50 Franken für das Mittag- oder das Nachtessen.72
 
 2 Die zuständige Stelle kann mit diesen Pauschalbeträgen ebenfalls Auslagen für
 
 betrieblich notwendige Mahlzeiten am Arbeitsort vergüten.
 3 In begründeten Fällen können anstelle eines Pauschalbetrages die effektiven Aus-
 
-lagen vergütet werden.72
-Art. 4473
-
-Vergütung von Übernachtungen
-(Art. 72 Abs. 2 Bst. a BPV)
-
-Für auswärtiges Übernachten mit Frühstück werden die tatsächlichen Auslagen im
-Rahmen einer Mittelklasseunterkunft bis maximal 180 Franken vergütet; in begründeten Ausnahmefällen können bis maximal 250 Franken vergütet werden.
+lagen vergütet werden.73
 
 68
+
 69
 70
 71
 72
 73
 
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung
+gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
 Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4515).
 Eingefügt durch Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
@@ -1172,25 +1171,30 @@ Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2
 (AS 2008 6413).
 Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
 (AS 2015 2249).
-Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4515).
 
 17
 
 172.220.111.31
-Art. 45
+Art. 4474
 
 Bundesrat und Bundesverwaltung
+
+Vergütung von Übernachtungen
+(Art. 72 Abs. 2 Bst. a BPV)
+
+Für auswärtiges Übernachten mit Frühstück werden die tatsächlichen Auslagen im
+Rahmen einer Mittelklasseunterkunft bis maximal 180 Franken vergütet; in begründeten Ausnahmefällen können bis maximal 250 Franken vergütet werden.
+Art. 45
 
 Vergütung von Bahnbilletten
 (Art. 72 Abs. 2 Bst. a BPV)
 
-1 Die Angestellten haben Anspruch auf die Vergütung der Einzelbillettkosten.74
+1 Die Angestellten haben Anspruch auf die Vergütung der Einzelbillettkosten.75
 2 Angestellte
 
 ab der 16. Lohnklasse können in öffentlichen Verkehrsmitteln die
 1. Klasse benützen.
-Art. 4675
+Art. 4676
 
 Vergütung bei Benützung privater Motorfahrzeuge
 (Art. 72 Abs. 2 Bst. a BPV)
@@ -1206,23 +1210,13 @@ Flugreisen
 1 Für Flugreisen von der Schweiz ins Ausland, vom Ausland ins Ausland oder vom
 
 Ausland in die Schweiz gelten folgende Bedingungen:
-a.76 bis zu einer Reisedauer von 4 Stunden (ab Abflug bis zur Landung an der
+a.77 bis zu einer Reisedauer von 4 Stunden (ab Abflug bis zur Landung an der
 Enddestination): kostengünstigstes Arrangement in der Economy-Klasse einer IATA-Fluggesellschaft für alle Angestellten;
-b.77 bei einer Reisedauer von mehr als 4 Stunden (ab Abflug bis zur Landung an
+b.78 bei einer Reisedauer von mehr als 4 Stunden (ab Abflug bis zur Landung an
 der Enddestination): kostengünstigstes Arrangement in der Economy-Klasse
 oder mit Zustimmung der zuständigen Stelle in der Business-Klasse einer
 IATA-Fluggesellschaft für alle Angestellten;
 c.
-
-eine höhere Klasse kann durch die zuständige Stelle bewilligt werden, wenn
-zwingende Gründe dies erfordern.78
-
-2 Mit Zustimmung der zuständigen Stelle können die Angestellten ihre Flugreise von
-
-der Bundesreisezentrale auch bei einer Nicht-IATA-Fluggesellschaft buchen lassen.
-Dabei dürfen auf der Liste der EU über verbotene Fluggesellschaften vermerkte
-Fluggesellschaften79 nur berücksichtigt werden, wenn das Reiseziel mit keiner
-anderen Fluggesellschaft erreichbar ist.80
 
 74
 75
@@ -1231,10 +1225,13 @@ anderen Fluggesellschaft erreichbar ist.80
 78
 79
 
-80
-
 18
 
+eine höhere Klasse kann durch die zuständige Stelle bewilligt werden, wenn
+zwingende Gründe dies erfordern.79
+
+Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4515).
 Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4515).
 Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
@@ -1245,15 +1242,17 @@ Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 20
 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 8. Dez. 2005, in Kraft seit 1. Jan. 2006
 (AS 2006 17).
-Die aktuelle Fassung dieser Liste kann auf der Internetseite des Bundesamtes für Zivilluftfahrt eingesehen werden (www.bazl.admin.ch > Dienstleistungen > Fluggesellschaften
-mit Landeverbot).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
 
 Bundespersonalverordnung. V des EFD
 
 172.220.111.31
 
+2 Mit Zustimmung der zuständigen Stelle können die Angestellten ihre Flugreise von
+
+der Bundesreisezentrale auch bei einer Nicht-IATA-Fluggesellschaft buchen lassen.
+Dabei dürfen auf der Liste der EU über verbotene Fluggesellschaften vermerkte
+Fluggesellschaften80 nur berücksichtigt werden, wenn das Reiseziel mit keiner
+anderen Fluggesellschaft erreichbar ist.81
 3 Ist das von den Angestellten gewählte Flugarrangement an die Bedingung eines
 
 ein- oder mehrtägigen Aufenthaltes am Bestimmungsort geknüpft (Spezialarrangement) und gelten diese Tage nicht als Arbeitszeit, so können den Angestellten die
@@ -1262,10 +1261,15 @@ Bundesreisezentrale vorgeschlagenen Flugarrangements nicht übersteigen.
 4 Die Bundesreisezentrale kann ein durch die Angestellten vorgeschlagenes Spezial-
 
 arrangement aus Gründen der Sicherheit oder wegen ungenügenden Versicherungsschutzes verweigern.
+5 Die
+
+Angestellten dürfen auf Dienstreisen gesammelte Flugmeilen lediglich für
+dienstliche Flugreisen einlösen. Sie führen eine schriftliche Aufstellung der dienstlich gesammelten und eingelösten Flugmeilen und weisen die Aufstellung auf Verlangen ihren Vorgesetzten vor.82
+
 Art. 48
 
 Vergütung der Auslagen bei Dienstreisen im Ausland und Teilnahme
-an internationalen Konferenzen81
+an internationalen Konferenzen83
 (Art. 72 Abs. 2 Bst. b und c BPV)
 
 1 Die Vergütung der Mahlzeiten und Übernachtungen richtet sich nach den vor Ort
@@ -1273,12 +1277,41 @@ an internationalen Konferenzen81
 üblichen, vertretbaren Kosten.
 1bis Bei Dienstreisen im Ausland sind die Auslagen mit der Travelcard Bund (Fir-
 
-menkreditkarte für Bundesangestellte) zu bezahlen.82
+menkreditkarte für Bundesangestellte) zu bezahlen.84
 2 Vorbehalten bleiben die Kostenregelungen nach den Richtlinien des Bundesrates
 
-vom 7. Dezember 201283 für die Entsendung von Delegationen an internationale
-Konferenzen.84
+vom 7. Dezember 201285 für die Entsendung von Delegationen an internationale
+Konferenzen.86
+
+80
+
+81
+82
+83
+84
+85
+86
+
+Die aktuelle Fassung dieser Liste kann auf der Internetseite des Bundesamtes für Zivilluftfahrt eingesehen werden (www.bazl.admin.ch > Dienstleistungen > Fluggesellschaften
+mit Landeverbot).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6743).
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+Eingefügt durch Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4515).
+BBl 2012 9491
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+
+19
+
+172.220.111.31
 Art. 49
+
+Bundesrat und Bundesverwaltung
 
 Vergütung bei Umzug aus dienstlichen Gründen
 (Art. 72 Abs. 2 Bst. d BPV)
@@ -1305,28 +1338,7 @@ Pauschalen für Repräsentationsauslagen
 
 1 Direkt unterstellten Angestellten der Departementsvorsteher und -vorsteherinnen
 
-sowie des Bundeskanzlers oder der Bundeskanzlerin mit wiederkehrenden Reprä-
-
-81
-82
-83
-84
-
-Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2249).
-Eingefügt durch Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4515).
-BBl 2012 9491
-Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2249).
-
-19
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
-
-sentationsaufgaben kann das Departement Pauschalen bis zu 10 000 Franken pro
+sowie des Bundeskanzlers oder der Bundeskanzlerin mit wiederkehrenden Repräsentationsaufgaben kann das Departement Pauschalen bis zu 10 000 Franken pro
 Jahr ausrichten.
 2 Bei der Festlegung der Pauschale werden die Funktion, der Umfang der Repräsen-
 
@@ -1347,6 +1359,9 @@ Vergütung anderer Auslagen
 (Art. 72 BPV)
 
 Die Departemente regeln in ihrem Bereich die Vergütung von Auslagen:
+
+20
+
 a.
 
 externer Stellenbewerber und -bewerberinnen;
@@ -1359,7 +1374,11 @@ c.
 
 für die Wahrnehmung der Vertretung des Bundes.
 
-Art. 51a85
+Bundespersonalverordnung. V des EFD
+
+Art. 51a87
+
+172.220.111.31
 
 Unterstützung der familienergänzenden Kinderbetreuung
 durch die Departemente
@@ -1378,7 +1397,7 @@ b.
 
 in externen Kinderbetreuungsstätten Krippenplätze finanzieren und für Kinder ihrer Angestellten reservieren.
 
-Art. 51b86
+Art. 51b88
 
 Vergütung von Kosten der familienergänzenden Kinderbetreuung
 (Art. 75a Abs. 2 BPV)
@@ -1386,27 +1405,12 @@ Vergütung von Kosten der familienergänzenden Kinderbetreuung
 1 Die Höhe der Vergütung von Kosten für die familienergänzende Kinderbetreuung
 
 bemisst sich nach Anhang 2.
-
-85
-86
-
-20
-
-Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5967).
-Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5967).
-
-Bundespersonalverordnung. V des EFD
-
-172.220.111.31
-
 2 Für die familienergänzende Betreuung eines Kindes unter 18 Monaten werden
 monatlich höchstens 3600 Franken, für diejenige eines älteren Kindes monatlich
 höchstens 2400 Franken vergütet.
 3 Die Vergütung vermindert sich um:
 
-a.87 …
+a.89 …
 b.
 
 Vergütungen anderer Arbeitgeber; und
@@ -1417,7 +1421,7 @@ die von der Steuerverwaltung pauschal berechneten steuerlichen Einsparungen info
 
 4 Sind beide Partner einer Lebensgemeinschaft nach Artikel 75b Buchstabe a BPV
 erwerbstätig, so entspricht die anteilsmässige Vergütung pro Kind der Summe der
-Beschäftigungsgrade abzüglich 100 Prozent.88
+Beschäftigungsgrade abzüglich 100 Prozent.90
 
 Art. 52
 
@@ -1426,12 +1430,36 @@ Treueprämie
 
 1 Die Treueprämie wird am Tag der Vollendung der erforderlichen Anstellungsjahre
 
-fällig.89
+fällig.91
 2 Der bezahlte Urlaub ist ab Fälligkeit innerhalb von fünf Jahren zu beziehen.
+
+87
+88
+89
+90
+91
+
+Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5967).
+Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5967).
+Aufgehoben durch Ziff. I der V des EFD vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 6973).
+Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4401).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+
+21
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
 3 Der Barbetrag richtet sich nach den Bestandteilen des versicherbaren Lohnes nach
 Anhang 2 BPV, die am Tag der Fälligkeit von der angestellten Person bezogen
 werden. Die Leistungsprämie nach Anhang 2 Buchstabe h BPV wird dabei nicht
-berücksichtigt.90
+berücksichtigt.92
 4 Bei unregelmässiger Arbeit oder unterschiedlichem Beschäftigungsgrad wird die
 
 Treueprämie entsprechend dem durchschnittlichen Beschäftigungsgrad der letzten
@@ -1441,51 +1469,29 @@ fünf Jahre ausgerichtet. Basis für die Berechnung des Barbetrages ist der im Z
 richtung der Treueprämie tiefer als ihr durchschnittlicher Beschäftigungsgrad der
 letzten fünf Jahre, so kann höchstens die folgende Anzahl Tage bezahlter Urlaub
 gewährt werden:
-a.91 …
+a.93 …
 b.
-
-87
-88
-89
-90
-91
 
 11 Tage nach zehn oder fünfzehn Anstellungsjahren;
 
-Aufgehoben durch Ziff. I der V des EFD vom 30. Nov. 2012, mit Wirkung seit
-1. Jan. 2013 (AS 2012 6973).
-Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4401).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Aufgehoben durch Ziff. I der V des EFD vom 7. Sept. 2015, mit Wirkung seit
-1. Jan. 2016 (AS 2015 3157).
-
-21
-
-172.220.111.31
 c.
 
-Bundesrat und Bundesverwaltung
+22 Tage nach jeweils fünf weiteren Anstellungsjahren.94
 
-22 Tage nach jeweils fünf weiteren Anstellungsjahren.92
-
-6 Der Rest der Treueprämie nach Absatz 5 wird als Barbetrag ausgerichtet.93
+6 Der Rest der Treueprämie nach Absatz 5 wird als Barbetrag ausgerichtet.95
 7 Bei einer Änderung des Beschäftigungsgrads wird zur Berechnung der Urlaubstage
 
 die gesamte Sollarbeitszeit der noch nicht bezogenen Urlaubstage nach altem Beschäftigungsgrad durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad
 dividiert. Die Absätze 5 und 6 kommen betreffend maximal möglicher Anzahl
-Urlaubstage sinngemäss zur Anwendung.94
-Art. 5395
+Urlaubstage sinngemäss zur Anwendung.96
+Art. 5397
 
 Generalabonnement und Halbtaxabonnement der SBB
 (Art. 76 BPV)
 
 1 Ab einer vertraglichen Anstellungsdauer von mindestens drei Monaten haben die
 
-Angestellten Anspruch auf:96
+Angestellten Anspruch auf:98
 a.
 
 ein kostenloses Halbtaxabonnement der SBB; oder
@@ -1498,6 +1504,36 @@ ein vergünstigtes Generalabonnement «Erwachsene» der SBB.
 
 Vergünstigungen für das Generalabonnement «Erwachsene» betragen für
 Angestellte, die damit:
+
+92
+93
+94
+95
+96
+97
+98
+
+22
+
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Aufgehoben durch Ziff. I der V des EFD vom 7. Sept. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3157).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6575).
+Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4515).
+
+Bundespersonalverordnung. V des EFD
+
+172.220.111.31
+
 a.
 
 bis zu 29 Tagen pro Jahr dienstlich reisen: 15 Prozent;
@@ -1515,8 +1551,7 @@ d.
 90 Tage und mehr pro Jahr dienstlich reisen: 100 Prozent.
 
 2bis Als Dienstreisen gemäss Absatz 2 gelten berufliche Einsätze ausserhalb eines
-
-Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der Angestellten.97
+Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der Angestellten.99
 3 Ausnahmsweise können anstelle von Generalabonnementen nach Absatz 2 Buch-
 
 staben b–d Streckenabonnemente oder andere Fahrausweise abgegeben werden,
@@ -1525,36 +1560,9 @@ wenn dies für den Bund günstiger ist.
 5 Benützt die angestellte Person für Dienstreisen ein privat zu günstigeren Konditio-
 
 nen als in Absatz 2 erworbenes Generalabonnement, so werden ihr die Reisekosten
-
-92
-93
-94
-95
-96
-97
-
-22
-
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2249).
-Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6575).
-Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4515).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-
-Bundespersonalverordnung. V des EFD
-
-172.220.111.31
-
 bis jährlich maximal 5 Prozent des Preises des Generalabonnements «Erwachsene»
-erstattet.98
-Art. 5499
+erstattet.100
+Art. 54101
 
 7. Abschnitt: Ideenmanagement
 Art. 55
@@ -1575,6 +1583,23 @@ Wert einer Idee
 1 Als Ideen gelten Verbesserungsvorschläge im Produkte-, Verfahrens- und Sozial-
 
 bereich.
+
+99
+
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+100 Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung
+gemäss Ziff. I der V des EFD vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6743).
+101 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
+1. Juli 2013 (AS 2013 1605).
+
+23
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
 2 Der Wert einer Idee richtet sich nach dem wirtschaftlichen Nutzen, den erzielbaren
 
 Einsparungen, den damit verbundenen Vorteilen, der Anwendungsmöglichkeit, dem
@@ -1592,21 +1617,7 @@ Höchstbetrag nach Absatz 4 maximal verdoppelt werden.
 6 Die Prämien und Leistungen werden aus der Rubrik «Personalbezüge» bezahlt und
 
 gehen zu Lasten der Organisationseinheit, welcher die Idee zugute kommt.
-
-98
-99
-
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
-1. Juli 2013 (AS 2013 1605).
-
-23
-
-172.220.111.31
-Art. 57100
-
-Bundesrat und Bundesverwaltung
+Art. 57102
 
 Zuständigkeiten
 (Art. 74 BPV)
@@ -1615,7 +1626,7 @@ Die Departemente bestimmen den Teilnehmerkreis, die Organisation, die Zuständig
 die zu fördernden Innovationsbereiche.
 
 5. Kapitel: Pflichten des Personals
-Art. 58101
+Art. 58103
 Art. 59
 
 Dienstwohnung
@@ -1636,6 +1647,20 @@ Ablieferungspflicht
 1 Das für die Berechnung des abzuliefernden Betrages anrechenbare Einkommen aus
 
 Tätigkeiten zu Gunsten Dritter wird jährlich einmal ermittelt.
+
+102
+
+Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6575).
+103 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
+1. Juli 2013 (AS 2013 1605).
+
+24
+
+Bundespersonalverordnung. V des EFD
+
+172.220.111.31
+
 2 Es entspricht den einmaligen und wiederkehrenden Geldleistungen für Tätigkeiten
 
 zu Gunsten Dritter, vermindert um einen pauschalen Abzug von 40 Prozent für
@@ -1654,25 +1679,12 @@ oder Unfall der Arbeit fernbleiben müssen.
 2 Bei Abwesenheiten, die länger als fünf Arbeitstage dauern, reichen sie der zustän-
 
 digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
-100
-
-Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6575).
-101 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
-1. Juli 2013 (AS 2013 1605).
-
-24
-
-Bundespersonalverordnung. V des EFD
-
-172.220.111.31
-
 2bis Bei Pandemien, die eine Bedrohung für die öffentliche Gesundheit darstellen,
 wird die Frist nach Absatz 2 auf zehn Arbeitstage verlängert. Das EFD legt Anfang
-und Ende der Massnahme fest.102
+und Ende der Massnahme fest.104
 2ter Ist die angestellte Person an mindestens drei aufeinanderfolgenden Ferientagen
 
-infolge Krankheit oder Unfall arbeitsunfähig, so können die Ferientage gegen Vorlage eines ärztlichen Zeugnisses nachgeholt werden.103
+infolge Krankheit oder Unfall arbeitsunfähig, so können die Ferientage gegen Vorlage eines ärztlichen Zeugnisses nachgeholt werden.105
 3 Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt
 
 oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
@@ -1689,10 +1701,24 @@ Meldepflicht
 Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angaben, namentlich den Wohnort, das Alter der Kinder und allfällige bezahlte Tätigkeiten zu Gunsten Dritter.
 2 Ist die angestellte Person aus dem Arbeitsverhältnis ausgeschieden und bezieht sie
 
-Leistungen nach Artikel 63 BPV, so meldet sie anderweitige Renten oder Erwerbseinkommen der Organisationseinheit, bei der sie zuletzt angestellt war.104
+Leistungen nach Artikel 63 BPV, so meldet sie anderweitige Renten oder Erwerbseinkommen der Organisationseinheit, bei der sie zuletzt angestellt war.106
 3 Die Angestellten sind in geeigneter Form auf die Meldepflichten nach Absatz 1
 
 und 2 aufmerksam zu machen.
+104
+
+Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4771).
+105 Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+106 Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+
+25
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
 
 6. Kapitel: Mitwirkung und Sozialpartnerschaft
 Art. 63
@@ -1714,21 +1740,6 @@ c.
 der Wahrung einer gewissen Einheitlichkeit des Lohngefüges im Vergleich
 unter den Bundesämtern und den ihnen gleichzustellenden Organisationseinheiten;
 
-102
-
-Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4771).
-103 Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-104 Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
-(AS 2015 2249).
-
-25
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
-
 d.
 
 des zurückhaltenden Gebrauchs des Vorrangs der betrieblichen Bedürfnisse
@@ -1740,23 +1751,23 @@ der Anwendung des erweiterten Ermessensspielraums der Vorgesetzten bei
 der Gewährung von Urlaub.
 
 7. Kapitel: Schlussbestimmungen
-Art. 64 und 65105
-Art. 66106
-Art. 67107
+Art. 64 und 65107
+Art. 66108
+Art. 67109
 Art. 68
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-105
+107
 
 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
 2013 (AS 2013 1605).
-106 Aufgehoben durch Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
+108 Aufgehoben durch Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
 Bundesrechts infolge des Primatwechsels bei PUBLICA, mit Wirkung seit 1. Juli 2008
 (AS 2008 2739).
-107 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
+109 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
 1. Juli 2013 (AS 2013 1605).
 
 26
@@ -2505,13 +2516,13 @@ Bernex
 4722
 5150
 371
-6053 *
+6053
 2805
 5425
 603
 2063
 1602
-6054 *
+6054
 2806
 5151
 242
@@ -2525,8 +2536,8 @@ Bernex
 4471
 5154
 6173
-3531 *
-6192 *
+3531
+6192
 
 Beromünster
 Bertschikon
@@ -2613,6 +2624,13 @@ Blatten
 2
 
 30
+
+*
+
+*
+
+*
+*
 
 172.220.111.31
 
@@ -2850,6 +2868,7 @@ Brütten
 Bubendorf
 Bubikon
 Buch am Irchel
+
 *
 
 Stufe
@@ -3041,86 +3060,100 @@ Buttwil
 0
 
 2844
-Buus
 5161
-Cademario
 5162
-Cadempino
 5003
-Cadenazzo
 5163
-Cadro
 5164
-Cagiallo
-3922 *
-Calfreisen
-5066 *
-Calpiogna
+3922
+5066
 3831
-Cama
 5165
-Camignolo
 5004
-Camorino
-5067 *
-Campello
-5032 *
-Campo (Blenio)
-5307 *
-Campo (Vallemaggia)
-5307 A * Campo/Cimalmotto
-5307 B * Campo/Niva
+5067
+5032
+5307
+5307
+5307
 5167
-Canobbio
 5247
-Capolago
 5168
-Carabbia
 5169
-Carabietta
 5170
-Carona
 6608
-Carouge (GE)
 5782
-Carrouge (VD)
 6609
-Cartigny
 5171
-Caslano
-3773 *
-Castasegna
+3773
 5249
-Castel San Pietro
-5249 A * Castel/Monte Generoso
-3923 *
-Castiel
+5249
+3923
 5308
-Cavergno
 5099
-Cavigliano
 3661
-Cazis
 3782
-Celerina/Schlarigna
 6610
-Céligny
-5309 *
-Cerentino
+5309
 6434
-Le Cerneux-Péquignot
-6434 A Le Cerneux/Douane
+6434
 2126
-Cerniat (FR)
 6472
-Cernier
-6472 A * Cernier/Montagnes de
+6472
 5310
-Cevio
 
 32
 
 Arbeitsort
+
+Buus
+Cademario
+Cadempino
+Cadenazzo
+Cadro
+Cagiallo
+*
+Calfreisen
+*
+Calpiogna
+Cama
+Camignolo
+Camorino
+*
+Campello
+*
+Campo (Blenio)
+*
+Campo (Vallemaggia)
+A * Campo/Cimalmotto
+B * Campo/Niva
+Canobbio
+Capolago
+Carabbia
+Carabietta
+Carona
+Carouge (GE)
+Carrouge (VD)
+Cartigny
+Caslano
+*
+Castasegna
+Castel San Pietro
+A * Castel/Monte Generoso
+*
+Castiel
+Cavergno
+Cavigliano
+Cazis
+Celerina/Schlarigna
+Céligny
+*
+Cerentino
+Le Cerneux-Péquignot
+A Le Cerneux/Douane
+Cerniat (FR)
+Cernier
+A * Cernier/Montagnes de
+Cevio
 
 Stufe
 1989
@@ -5634,6 +5667,50 @@ Stufe
 Gemeinde
 Nr.
 
+4313
+6110
+6111
+4138
+388
+5407
+6135
+3374
+6033
+2269
+648
+2829
+5873
+5873
+740
+6456
+5253
+542
+176
+614
+5315
+1613
+1060
+5113
+6436
+5285
+3707
+2917
+2526
+2903
+4738
+2551
+5638
+5190
+5115
+3821
+2493
+331
+3842
+5675
+1614
+
+42
+
 Arbeitsort
 
 Bundesrat und Bundesverwaltung
@@ -5641,128 +5718,90 @@ Bundesrat und Bundesverwaltung
 Stufe
 1989
 
-4313
 Leuggern
 1
-6110
 Leuk
 1
-6111
 Leukerbad
 4
-4138
 Leutwil
 0
-388
 Leuzigen
 0
-5407
 Leysin
 7
-6135
 Leytron
 0
 0
-3374
 Lichtensteig
-6033
 Liddes
 2
-2269
 Liebistorf
 0
-648
 Liesberg
 0
-2829
 Liestal
 6
-5873
 Le Lieu
 2
-5873 A * Le Lieu/Charbonniéres-D.2
-740
+A * Le Lieu/Charbonniéres-D. 2
 Ligerz
 3
-6456
 Lignières
 0
 1
-5253
 Ligornetto
-542
 Limpach
 1
-176
 Lindau
 0
-614
 Linden
 1
-5315 *
+*
 Linescio
 1
-1613
 Linthal
 1
-1060 A Littau/Reussbühl
+A Littau/Reussbühl
 8
-5113
 Locarno
 8
-6436
 Le Locle
 6
-5285
 Lodrino
 2
-3707 *
+*
 Lohn (GR)
 3
-2917
 Lohn (SH)
 0
 1
-2526
 Lohn (SO)
-2903
 Löhningen
 0
-4738
 Lommis
 0
-2551
 Lommiswil
 1
-5638
 Lonay
 4
-5190
 Lopagno
 1
-5115
 Losone
 5
-3821
 Lostallo
 0
-2493
 Lostorf
 3
-331
 Lotzwil
 2
-3842 *
+*
 Lü
 4
-5675
 Lucens
 1
-1614
 Luchsingen
 1
-
-42
 
 Gemeinde
 Nr.
@@ -6316,20 +6355,20 @@ Stufe
 
 700
 6718
-5259 *
+5259
 4009
 4235
-6062 *
+6062
 668
 1618
 4278
 876
-3534 *
+3534
 4831
 4107
 2428
 4255
-546 A
+546
 
 Moutier
 Movelier
@@ -6390,6 +6429,14 @@ Muzzano
 0
 0
 12
+
+*
+
+*
+
+*
+
+A
 
 546
 2810
@@ -6865,9 +6912,9 @@ Arbeitsort
 4280
 5043
 5409
-5409 A
-5409 B
-5409 C
+5409
+5409
+5409
 4257
 2581
 2855
@@ -6879,7 +6926,7 @@ Arbeitsort
 5208
 2856
 5410
-5410 A
+5410
 
 Oekingen
 0
@@ -6962,14 +7009,14 @@ Pagig
 Pailly
 1
 
-5410 B
-5410 C
+5410
+5410
 5411
 5793
 744
 5121
 6034
-6034 A
+6034
 438
 5286
 37
@@ -6978,8 +7025,20 @@ Pailly
 4205
 11
 5529
-3928 *
+3928
 5530
+
+A
+B
+C
+
+A
+B
+C
+
+A
+
+*
 
 Stufe
 1989
@@ -6991,86 +7050,96 @@ Bundespersonalverordnung. V des EFD
 Gemeinde
 Nr.
 
+5122
+5795
+5209
+5494
+2145
+5210
+3913
+3634
+5588
+5822
+5211
+5320
+3929
+5495
+5496
+6632
+701
+5860
+5076
+439
+6412
+3294
+3294
+177
+1139
+1096
+2813
+224
+4837
+5014
+392
+3613
+2299
+6633
+2300
+6719
+6719
+5532
+5533
+5077
+5497
+
+*
+
 Arbeitsort
 
-5122 *
 Palagnedra
-5795
 Palézieux
-5209
 Pambio-Noranco
-5494
 Pampigny
-2145
 Le Pâquier (FR)
-5210
 Paradiso
-3913 *
+*
 Parpan
-3634
 Paspels
-5588
 Paudex
-5822
 Payerne
-5211
 Pazzallo
-5320 *
+*
 Peccia
-3929 *
+*
 Peist
-5495
 Penthalaz
-5496
 Penthaz
-6632
 Perly-Certoux
-701
 Perrefitte
-5860
 Perroy
-5076
 Personico
-439
 Péry
-6412
 Peseux
-3294
 Pfäfers
-3294 A Pfäfers-Margrethenberg
-177
+A Pfäfers-Margrethenberg
 Pfäffikon
-1139
 Pfaffnau
-1096
 Pfeffikon
-2813
 Pfeffingen
-224
 Pfungen
-4837
 Pfyn
-5014
 Pianezzo
-392
 Pieterlen
-3613 *
+*
 Pigniu/Panix
-2299 A Plaffeien/Schwarzsee
-6633
+A Plaffeien/Schwarzsee
 Plan-les-Ouates
-2300
 Plasselb
-6719
 Pleigne
-6719 A * Pleigne/Lucelle
-5532
+A * Pleigne/Lucelle
 Poliez-le-Grand
-5533
 Poliez-Pittet
-5077
 Pollegio
-5497
 Pompaples
 
 Stufe
@@ -7078,11 +7147,6 @@ Stufe
 
 Gemeinde
 Nr.
-
-Arbeitsort
-
-Stufe
-1989
 
 1
 2
@@ -7127,72 +7191,92 @@ Stufe
 0
 
 5926
-Pomy
 2147
-Pont-la-Ville
 5212
-Ponte Capriasca
 5213
-Ponte Tresa
 2217
-Ponthaux
 3784
-Pontresina
-3784 A * Pontresina/Bernina-Suot
+3784
 6437
-Les Ponts-de-Martel
 6800
-Porrentruy
 745
-Port
 6154
-Port-Valais
 5214
-Porza
 3561
-Poschiavo
-3561 A * Poschiavo-la Motta
-3561 B * Poschiavo-la Rösa
-3561 C * Poschiavo-Osp. Bernina
-3561 D * Poschiavo-Sfazu
+3561
+3561
+3561
+3561
 2219
-Posieux
 5725
-Prangins
 2220
-Praroman
 5078
-Prato (Leventina)
-5321 *
-Prato-Sornico
+5321
 2831
-Pratteln
 5215
-Pregassona
 6634
-Pregny-Chambesy
 725
-Prêles
 5015
-Preonzo
 6635
-Presinge
 5643
-Préverenges
 2221
-Prez-vers-Noréaz
 5589
-Prilly
 5607
-Puidoux
 5590
-Pully
 3785
-La Punt-Chamues-ch
 6636
-Puplinge
 5216
+
+Arbeitsort
+
+Pomy
+Pont-la-Ville
+Ponte Capriasca
+Ponte Tresa
+Ponthaux
+Pontresina
+A * Pontresina/Bernina-Suot
+Les Ponts-de-Martel
+Porrentruy
+Port
+Port-Valais
+Porza
+Poschiavo
+A * Poschiavo-la Motta
+B * Poschiavo-la Rösa
+C * Poschiavo-Osp. Bernina
+D * Poschiavo-Sfazu
+Posieux
+Prangins
+Praroman
+Prato (Leventina)
+*
+Prato-Sornico
+Pratteln
+Pregassona
+Pregny-Chambesy
+Prêles
+Preonzo
+Presinge
+Préverenges
+Prez-vers-Noréaz
+Prilly
+Puidoux
+Pully
+La Punt-Chamues-ch
+Puplinge
 Pura
+
+3295
+Quarten
+3295 A * Quarten-Quinten
+5079
+Quinto
+309
+Radelfingen
+
+Stufe
+1989
 
 0
 0
@@ -7230,15 +7314,6 @@ Pura
 3
 9
 1
-
-3295
-Quarten
-3295 A * Quarten-Quinten
-5079
-Quinto
-309
-Radelfingen
-
 2
 3
 2
@@ -7355,86 +7430,46 @@ Nr.
 6
 
 3723
-Rhäzüns
 38
-Rheinau
 3235
-Rheineck
 4258
-Rheinfelden
 2148
-Riaz
 1141
-Richenthal
 138
-Richterswil
 2857
-Rickenbach (BL)
 1097
-Rickenbach (LU)
 2582
-Rickenbach (SO)
 225
-Rickenbach (ZH)
 4751
-Rickenbach bei Wil
 6139
-Riddes
 6008
-Ried bei Brig
 2276
-Ried bei Kerzers
 3314
-Rieden
 1625
-Riedern
 2554
-Riedholz
 2703
-Riehen
-3579 *
-Riein
-1369 *
-Riemenstalden
+3579
+1369
 4316
-Rietheim
 12
-Rifferswil
 879
-Riggisberg
 590
-Ringgenberg (BE)
 4111
-Riniken
 3536
-Riom-Parsonz
 5726
-La Rippe
 1707
-Risch
-6068 *
-Ritzingen
+6068
 5263
-Riva San Vitale
 5609
-Rivaz
 5217
-Rivera
 2149
-La Roche
 5413
-Roche (VD)
-6802 *
-Roche-d’Or
+6802
 6413
-Rochefort
 2479
-Rodersdorf
 653
-Roggenburg
-653 A * Roggenburg-Neumühle
+653
 1142
-Roggliswil
 
 0
 5
@@ -7467,6 +7502,52 @@ Roggliswil
 1
 
 Arbeitsort
+
+Rhäzüns
+Rheinau
+Rheineck
+Rheinfelden
+Riaz
+Richenthal
+Richterswil
+Rickenbach (BL)
+Rickenbach (LU)
+Rickenbach (SO)
+Rickenbach (ZH)
+Rickenbach bei Wil
+Riddes
+Ried bei Brig
+Ried bei Kerzers
+Rieden
+Riedern
+Riedholz
+Riehen
+*
+Riein
+*
+Riemenstalden
+Rietheim
+Rifferswil
+Riggisberg
+Ringgenberg (BE)
+Riniken
+Riom-Parsonz
+La Rippe
+Risch
+*
+Ritzingen
+Riva San Vitale
+Rivaz
+Rivera
+La Roche
+Roche (VD)
+*
+Roche-d’Or
+Rochefort
+Rodersdorf
+Roggenburg
+A * Roggenburg-Neumühle
+Roggliswil
 
 Stufe
 1989
@@ -8266,7 +8347,7 @@ St. Antönien
 3892 *
 St. Antönien/Ascharina
 6459
-St. Blaise
+St-Blaise
 3203
 St. Gallen
 3337
@@ -8491,7 +8572,7 @@ Stufe
 3217
 1373
 1374
-6070 *
+6070
 1708
 101
 179
@@ -8499,22 +8580,22 @@ Stufe
 2919
 4606
 358
-3504 *
+3504
 4116
 4285
 749
 2499
 2532
-3695 *
+3695
 4012
 4510
 5501
 4178
 957
-3540 *
-3600 *
+3540
+3600
 1103
-3744 *
+3744
 750
 2306
 4077
@@ -8606,6 +8687,16 @@ Tamins
 4
 1
 
+*
+
+*
+
+*
+
+*
+*
+*
+
 172.220.111.31
 
 Bundespersonalverordnung. V des EFD
@@ -8620,8 +8711,6 @@ Stufe
 
 Gemeinde
 Nr.
-
-Arbeitsort
 
 5729
 3745 *
@@ -8750,83 +8839,96 @@ La Tour-de-Trême
 6
 
 958
-Trachselwald
 446
-Tramelan
-3641 *
-Trans
+3641
 2973
-Trasadingen
 6510
-Travers
 500
-Treiten
 5730
-Trélex
 5267
-Tremona
 2226
-Treyvaux
 1104
-Triengen
-6142 *
-Trient
+6142
 2500
-Trimbach
 3945
-Trimmis
 3734
-Trin
 3025
-Trogen
 6641
-Troinex
 6156
-Troistorrents
-6156 A * Troistorrents/Morgins
+6156
 908
-Trub
 909
-Trubschachen
 40
-Trüllikon
 3987
-Trun
 41
-Truttikon
-3669 *
-Tschappina
-3915 *
-Tschiertschen
-3845 *
-Tschierv
-3753 *
-Tschlin
-3753 A * Tschlin-Martina/Strada
+3669
+3915
+3845
+3753
+3753
 501
-Tschugg
 3218
-Tübach
 1347
-Tuggen
 3986
-Tujetsch
-3986 A * Tujetsch/Rueras
-3986 B * Tujetsch/
-Tscharmut-Selva
+3986
+3986
 228
-Turbenthal
 4042
-Turgi
 6114
-Turtmann
 752
-Tüscherz-Alfermée
 753
-Twann
 1067
-Udligenswil
 2308
+
+Arbeitsort
+
+Trachselwald
+Tramelan
+*
+Trans
+Trasadingen
+Travers
+Treiten
+Trélex
+Tremona
+Treyvaux
+Triengen
+*
+Trient
+Trimbach
+Trimmis
+Trin
+Trogen
+Troinex
+Troistorrents
+A * Troistorrents/Morgins
+Trub
+Trubschachen
+Trüllikon
+Trun
+Truttikon
+*
+Tschappina
+*
+Tschiertschen
+*
+Tschierv
+*
+Tschlin
+A * Tschlin-Martina/Strada
+Tschugg
+Tübach
+Tuggen
+Tujetsch
+A * Tujetsch/Rueras
+B * Tujetsch/
+Tscharmut-Selva
+Turbenthal
+Turgi
+Turtmann
+Tüscherz-Alfermée
+Twann
+Udligenswil
 Ueberstorf
 
 Stufe
@@ -9022,8 +9124,8 @@ Vacallo
 5228
 6157
 6485
-3846 *
-5229 *
+3846
+5229
 5933
 5763
 5764
@@ -9035,15 +9137,15 @@ Vacallo
 5765
 2155
 3506
-3506 A
-3506 B
+3506
+3506
 359
 4120
 6806
 6249
-5132 *
+5132
 6726
-6088 *
+6088
 5230
 6219
 6643
@@ -9144,6 +9246,15 @@ Vich
 0
 
 54
+
+*
+*
+
+A
+B
+
+*
+*
 
 Stufe
 1989
@@ -9559,85 +9670,47 @@ Winterthur-Sennhof
 6
 5
 
-230 D Winterthur-Stadel
+230
 2501
-Winznau
 2502
-Wisen (SO)
 4322
-Wislikofen
 3204
-Wittenbach
 2481
-Witterswil
 4181
-Wittnau
 4082
-Wohlen (AG)
 360
-Wohlen bei Bern
 4046
-Wohlenschwil
 1511
-Wolfenschiessen
 3038
-Wolfhalden
 4182
-Wölflinswil
 2408
-Wolfwil
 1107
-Wolhusen
 1323
-Wollerau
 627
-Worb
-627 A Worb-Rüfenacht
+627
 755
-Worben
 2309
-Wünnewil-Flamatt
 4791
-Wuppenau
 4047
-Würenlingen
 4048
-Würenlos
 345
-Wynau
 424
-Wynigen
 960
-Wyssachen
 5655
-Yens
 5938
-Yverdon-les-Bains
 5939
-Yvonand
 5415
-Yvorne
 628
-Zäziwil
 2868
-Zeglingen
 4183
-Zeihen
 4263
-Zeiningen
 1150
-Zell (LU)
 231
-Zell (ZH)
-6299 *
-Zeneggen
+6299
 6300
-Zermatt
 3746
-Zernez
-3746 A * Zernez-la Drossa
+3746
 4147
-Zetzwil
 
 56
 
@@ -9647,7 +9720,52 @@ A
 B
 C
 
+D
+
 Arbeitsort
+
+Winterthur-Stadel
+Winznau
+Wisen (SO)
+Wislikofen
+Wittenbach
+Witterswil
+Wittnau
+Wohlen (AG)
+Wohlen bei Bern
+Wohlenschwil
+Wolfenschiessen
+Wolfhalden
+Wölflinswil
+Wolfwil
+Wolhusen
+Wollerau
+Worb
+A Worb-Rüfenacht
+Worben
+Wünnewil-Flamatt
+Wuppenau
+Würenlingen
+Würenlos
+Wynau
+Wynigen
+Wyssachen
+Yens
+Yverdon-les-Bains
+Yvonand
+Yvorne
+Zäziwil
+Zeglingen
+Zeihen
+Zeiningen
+Zell (LU)
+Zell (ZH)
+*
+Zeneggen
+Zermatt
+Zernez
+A * Zernez-la Drossa
+Zetzwil
 
 Stufe
 1989
@@ -9872,7 +9990,7 @@ Der Zuschlag beträgt pro Jahr für Kinder bis zu 12 Jahren 1099 Franken. Für K
 
 Bundespersonalverordnung. V des EFD
 
-Anhang 2108
+Anhang 2110
 (Art. 51b Abs. 1)
 
 Tarifliste für die Vergütung von Kosten
@@ -9906,7 +10024,7 @@ unter 4 600
 95
 100
 
-108
+110
 
 Eingefügt durch Ziff. II der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5967).
