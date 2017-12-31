@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.20"
 title: "Verordnung über die Spitalplanung und Spitalfinanzierung"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.20/versions/1100/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.20/versions/2388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19531"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Spitalplanung und Spitalfinanzierung
 
-vom 01.10.2014 (Stand 01.01.2015)
+vom 01.10.2014 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -198,6 +198,16 @@ verordnet:
 
 <sup>2</sup> Das Departement präzisiert mittels Richtlinien die Modalitäten der Begleitmassnahmen.
 
+###### Art. 20a \* Förderung ambulanter Behandlungen
+
+<sup>1</sup> Der Staatsrat erstellt eine Liste mit Leistungen, deren ambulante Durchführung in der Regel wirksamer, zweckmässiger und wirtschaftlicher ist als die stationäre.
+
+<sup>2</sup> Der Kanton beteiligt sich nur dann an den Kosten der stationären Durchführung von Leistungen gemäss der Liste in Absatz 1, wenn diese begründet ist.
+
+<sup>3</sup> Für eine Beteiligung des Kantons muss der behandelnde Arzt oder der Spitalarzt ein Gesuch anhand eines offiziellen Formulars an den Kanton übermitteln.
+
+<sup>4</sup> Das Departement erlässt Richtlinien zum Verfahren über die Kostengutsprache.
+
 # 4 KVG-Finanzierung - Gesamtumfang der Vergütungen des Kantons und Globalbudget
 
 ###### Art. 21 Gesamtumfang der Vergütungen des Kantons
@@ -303,9 +313,11 @@ CSW BO/Abl. 41/2014, 43/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 01.10.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 41/2014, 43/2014 |
+| 22.11.2017 | 01.01.2018 | Art. 20a | eingefügt | BO/Abl. 48/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 01.10.2014 | 01.01.2015 | Erstfassung | BO/Abl. 41/2014, 43/2014 |
+| Art. 20a | 22.11.2017 | 01.01.2018 | eingefügt | BO/Abl. 48/2017 |
