@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.211"
 title: "Beurkundungs- und Beglaubigungsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6132/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/6136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1617"
 format: "pdf"
 ---
@@ -12,19 +12,17 @@ format: "pdf"
 295.211
 
 Beurkundungs- und Beglaubigungsverordnung (BeurV)
-Vom 4. Juli 2012 (Stand 1. Januar 2013)
+Vom 4. Juli 2012 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 7 Abs. 3 lit. b, 10 Abs. 6, 11 Abs. 4, 12 Abs. 2, 16 Abs. 2 lit. f, 24
-Abs. 3, 33 Abs. 2, 36 Abs. 3, 37 Abs. 4, 49 Abs. 3, 63 Abs. 2 und 82 Abs.1 des
-Beurkundungs- und Beglaubigungsgesetzes (BeurG) vom 30. August 2011 1),
+Abs. 3, 33 Abs. 2, 36 Abs. 3, 37 Abs. 4, 49 Abs. 3, 63 Abs. 2 und 82 Abs.1 des Beurkundungs- und Beglaubigungsgesetzes (BeurG) vom 30. August 2011 1),
 beschliesst:
 
 1. Urkunds- und Beglaubigungspersonen
 1.1. Beurkundungs- und Beglaubigungsbefugnis
 § 1
 Gesuch
-1
 Das Gesuch um Erteilung der Beurkundungsbefugnis ist schriftlich an das Departement Volkswirtschaft und Inneres (DVI) zu Handen der Notariatskommission zu
 richten.
 2
@@ -39,6 +37,7 @@ Erklärung über das Nichtvorliegen von Unvereinbarkeiten gemäss § 7 BeurG
 inkl. Angaben über ein allfälliges Anstellungsverhältnis,
 d)
 Anwältinnen und Anwälte: Auszug aus dem kantonalen Anwaltsregister,
+1
 
 1)
 
@@ -67,12 +66,12 @@ Die Unterlagen gemäss Absatz 2 lit. a–g sind im Original einzureichen und dü
 nicht älter als drei Monate sein.
 § 2
 Anstellung bei einer Kapitalgesellschaft
+1
 Die Urkundsperson kann sich bei einer Kapitalgesellschaft anstellen lassen, wenn
 folgende Voraussetzungen erfüllt sind:
 a)
 Sitz oder Zweigniederlassung der Gesellschaft befindet sich im Kanton,
-b)
-Erbringen von notariellen und anderen Rechtsdienstleistungen durch Urkundspersonen entweder alleine oder zusammen mit in der Schweiz registrierten Anwältinnen oder Anwälten als Hauptzweck der Gesellschaft,
+b) * Erbringen von notariellen und anderen Rechtsdienstleistungen als Hauptzweck der Gesellschaft,
 c)
 Aktien- oder Stammkapital ist mehrheitlich im Besitz von Urkundspersonen
 entweder alleine oder zusammen mit im Anwaltsregister des Kantons eingetragenen Anwältinnen oder Anwälten,
@@ -84,11 +83,9 @@ Aktien sind ausschliesslich als vinkulierte Namenaktien ausgestaltet,
 f)
 Statutenbestimmung, wonach Urkundspersonen fachlich keiner Person ohne
 Beurkundungsbefugnis unterstellt sind.
-
-1
-
 § 3
 Unterlagen
+1
 Wer beabsichtigt, sich als Urkundsperson bei einer Kapitalgesellschaft anstellen zu
 lassen, hat im Gesuch um Erteilung der Beurkundungsbefugnis zusätzlich Firma und
 Sitz der Gesellschaft anzugeben und folgende Unterlagen einzureichen:
@@ -105,14 +102,12 @@ Erklärung des Verwaltungsrats beziehungsweise der Geschäftsführung betreffend
 2
 Bereits praktizierende Urkundspersonen, die beabsichtigen, sich von einer juristischen Person anstellen zu lassen, haben der Notariatskommission ein Gesuch um
 Überprüfung der Beurkundungsbefugnis mit den Unterlagen gemäss Absatz 1 einzureichen.
-1
 
 2
 
 295.211
 § 4
 Berufshaftpflichtversicherung
-1
 Die Berufshaftpflichtversicherung der Urkundsperson ist bei einer Versicherungsgesellschaft, die über die Zulassung der zuständigen schweizerischen Aufsichtsbehörde verfügt und ihren Sitz in der Schweiz hat, abzuschliessen und muss folgende
 Anforderungen erfüllen:
 a)
@@ -131,8 +126,11 @@ e)
 Selbstbehalt von höchstens Fr. 50'000.– oder unwiderrufliche Erklärung der
 Versicherungsgesellschaft im Versicherungsvertrag mit Zustimmung der Versicherungsnehmerin oder des Versicherungsnehmers, an die geschädigte Person eine Ersatzleistung direkt auszurichten, die von einem Selbstbehalt von
 höchstens Fr. 50'000.– ausgeht.
+1
+
 § 5
 Gleichwertige Sicherheiten
+1
 Als gleichwertig mit einer Berufshaftpflichtversicherung gelten:
 a)
 eine Solidarbürgschaft oder Garantieerklärung einer schweizerischen Bank
@@ -144,28 +142,26 @@ Die Bank oder das Versicherungsunternehmen muss über die Zulassung der zuständ
 3
 Die Notariatskommission entscheidet, ob die Sicherheit die Anforderungen gemäss
 § 4 erfüllt.
-1
-
 § 6
 Inpflichtnahme
+1
 Vor Erteilung der Beurkundungsbefugnis nimmt die Präsidentin oder der Präsident
 der Notariatskommission die Gesuchstellerin oder den Gesuchsteller mündlich in
 Pflicht.
 2
 Die Gelöbnisformel lautet: «Ich gelobe, zum Wohl der Gemeinschaft Verfassung
 und Gesetz zu befolgen sowie die Pflichten meines Amtes gewissenhaft zu erfüllen.» Das Gelöbnis wird durch das Nachsprechen der Worte «Ich gelobe es.» abgelegt.
-1
 
 3
 
 295.211
 § 7
 Unterschrift
-1
 Die Gesuchstellerin oder der Gesuchsteller sowie die Beglaubigungsperson unterschreiben das amtliche Unterschriftsformular, das beim DVI zu hinterlegen ist.
 2
 Bei wesentlicher Änderung der Unterschrift reicht die Urkundsperson beim DVI
 ein Muster der neuen Unterschrift ein.
+1
 
 1.2. Berufliche Befähigung
 § 8
@@ -181,6 +177,7 @@ deutscher Sprache absolviert hat, hat den Nachweis erbracht, dass sie oder er di
 deutsche Sprache beherrscht.
 § 9
 Praktikum
+1
 Das Notariatspraktikum vermittelt im Rahmen einer zeitlich befristeten Anstellung
 eine praxisbezogene Ausbildung.
 2
@@ -200,20 +197,15 @@ teilweise beim Handelsregisteramt oder bei einer kantonalen Dienststelle, die
 einen direkt mit der notariellen Tätigkeit zusammenhängenden Aufgabenbereich hat, absolviert werden kann.
 5
 Die Praktikumsleiterin oder der Praktikumsleiter muss bestätigen, dass die Praktikantin oder der Praktikant während der anrechenbaren Praktikumsdauer ausschliesslich im notariellen Bereich tätig war.
-1
-
 § 10
 Anrechenbarkeit zurückliegender Praktika
-Praktika und Praktikumsteile, die bei Prüfungsbeginn mehr als fünf Jahre zurückliegen, werden nicht angerechnet.
-
 1
-
+Praktika und Praktikumsteile, die bei Prüfungsbeginn mehr als fünf Jahre zurückliegen, werden nicht angerechnet.
 4
 
 295.211
 § 11
 Zulassungsgesuch zur Notariatsprüfung
-1
 Wer die Notariatsprüfung absolvieren will, reicht dem DVI zu Handen der Notariatsprüfungskommission ein Gesuch um Prüfungszulassung mit folgenden Unterlagen ein:
 a)
 Handlungsfähigkeitszeugnis (nicht älter als drei Monate),
@@ -227,14 +219,15 @@ Universität oder Masterdiplom einer schweizerischen Fachhochschule mit
 Fachrichtung Notariat in beglaubigter Kopie.
 2
 Die Unterlagen gemäss Absatz 1 lit. a–c sind im Original einzureichen.
+1
+
 § 12
 Termine
+1
 Die Notariatsprüfung findet mindestens einmal jährlich statt. Das DVI legt die
 Prüfungstermine mindestens ein halbes Jahr im Voraus fest.
 2
 Die Termine werden im Amtsblatt publiziert.
-1
-
 § 13
 Prüfungsziel
 Die Notariatsprüfung ist praxisbezogen zu gestalten.
@@ -246,8 +239,7 @@ Schriftlicher Prüfungsteil
 1
 Der schriftliche Prüfungsteil umfasst zwei Klausurarbeiten von je vier Stunden und
 vier Klausurarbeiten von je zwei Stunden namentlich aus folgenden Rechtsgebieten:
-a)
-Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG 1), BGBB 2), EG ZGB 3),
+a) * Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG 1), BGBB 2), EG ZGB 3),
 b)
 Personen-, Familien- und Erbrecht,
 c)
@@ -257,21 +249,22 @@ d)
 Beurkundungs- und Beglaubigungsrecht.
 2
 In den Klausurarbeiten sind insbesondere öffentliche Urkunden abzufassen.
+§ 15
+Mündlicher Prüfungsteil
+Zum mündlichen Prüfungsteil wird zugelassen, wer den schriftlichen Prüfungsteil
+bestanden hat.
+1
 
 1)
-
 2)
 3)
-
 4)
-
 5)
 
 Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom
 16. Dezember 1983, SR 211.412.41
 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz vom
-27. März 1911, SAR 210.100
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. Juni 2017, SAR 210.300
 Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom
 3. Oktober 2011, SR 221.301
 Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411
@@ -279,23 +272,17 @@ Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411
 5
 
 295.211
-§ 15
-Mündlicher Prüfungsteil
-1
-Zum mündlichen Prüfungsteil wird zugelassen, wer den schriftlichen Prüfungsteil
-bestanden hat.
 2
+
 Der mündliche Prüfungsteil wird vor der gesamten Notariatsprüfungskommission
 abgelegt und ist öffentlich.
 3
 Er dauert in der Regel zwei Stunden und umfasst namentlich folgende Rechtsgebiete:
-a)
-Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG 1), BGBB 2), EG ZGB 3),
+a) * Sachen- und Grundbuchrecht mit Neben- und Ausführungserlassen, namentlich BewG, BGBB, EG ZGB,
 b)
 Personen-, Familien- und Erbrecht,
-c)
-Obligationenrecht mit Neben- und Ausführungserlassen, namentlich FusG 4),
-HRegV 5),
+c) * Obligationenrecht mit Neben- und Ausführungserlassen, namentlich FusG,
+HRegV,
 d)
 Beurkundungsrecht, Schuldbetreibungs- und Konkursrecht, Zivilprozessrecht,
 die für das Notariat relevanten Bereiche des Internationalen Privatrechts,
@@ -321,46 +308,27 @@ bricht sie oder er die Prüfung ohne triftige Gründe ab, gilt der betreffende P
 Der Entscheid über das Bestehen oder Nichtbestehen wird schriftlich eröffnet.
 1
 
-1)
-
-2)
-3)
-
-4)
-
-5)
-
-6
-
-Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom
-16. Dezember 1983, SR 211.412.41
-Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz vom
-27. März 1911, SAR 210.100
-Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom
-3. Oktober 2003, SR 221.301
-Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411
-
-295.211
 § 17
 Gebrauch unerlaubter Hilfsmittel
-1
 Werden unerlaubte Hilfsmittel verwendet oder andere Unredlichkeiten begangen,
 gilt der betreffende Prüfungsteil als nicht bestanden.
 2
 Bei einer Klausurarbeit hält die beaufsichtigende Person den Vorfall schriftlich fest
 und meldet ihn der Notariatsprüfungskommission. Die Notariatsprüfungskommission schliesst die Kandidatin oder den Kandidaten mindestens von der nächsten ordentlichen Prüfung aus. Je nach Schwere der Verfehlung kann sie auf einen längeren
 Ausschluss erkennen.
+1
+
 § 18
 Prüfungen auf Anordnung der Notariatskommission
 1
 Auf Anordnung der Notariatskommission führt die Notariatsprüfungskommission
 Prüfungen gemäss den §§ 10 Abs. 5 und 41 Abs. 1 lit. c BeurG durch.
+6
 
+295.211
 1.3. Register und Publikation
 § 19
 Register
-1
 Zusätzlich zu den Angaben gemäss § 16 Abs. 2 lit. a–e BeurG enthält das Register:
 a)
 die Registernummer der Urkundsperson, der Notarin oder des Notars und der
@@ -380,6 +348,8 @@ den Aufbewahrungsort der abgelieferten Notariatsakten.
 2
 Die Notariatskommission nimmt Eintragungen und Löschungen im Register von
 Amtes wegen vor.
+1
+
 § 20
 Publikation
 1
@@ -389,28 +359,30 @@ gewährleistet.
 Die Notariatskommission publiziert im Amtsblatt die Eintragung und Löschung im
 Register, sobald der entsprechende Entscheid rechtskräftig ist.
 
-7
-
-295.211
 2. Berufstätigkeit
 § 21
 Büroräumlichkeiten
-1
 Die Räume des Notariatsbüros müssen eine selbständige, unabhängige und einwandfreie Berufsausübung ermöglichen und dürfen nur für die berufliche und eine
 mit ihr vereinbare weitere Tätigkeit verwendet werden.
 2
 Die Räume müssen Gewähr bieten für die Wahrung des Berufsgeheimnisses und
 für die vertrauliche Aufbewahrung der Notariatsakten.
+1
+
 § 22
 Stempel und Siegel
 1
-Der Stempel und das Siegel der Urkundsperson enthalten Vornamen und Namen,
-den akademischen Titel, die Bezeichnung «Aargauische Urkundsperson» oder «Urkundsperson des Kantons Aargau» und das Kantonswappen mit dem eidgenössischen Kreuz darüber. Die Notariatskommission kann die Verwendung von Abkürzungen bewilligen.
+Stempel und Siegel der Urkundsperson enthalten Vornamen und Namen, den akademischen Titel, die Bezeichnung «Aargauische Urkundsperson» oder «Urkundsperson des Kantons Aargau» und das Kantonswappen mit dem eidgenössischen
+Kreuz darüber. Die Notariatskommission kann die Verwendung von Abkürzungen
+bewilligen. *
 2
 Stempel und Siegel müssen beim DVI zum Selbstkostenpreis bestellt werden. Die
 ausgegebenen Stempel und Siegel werden samt Abdruck registriert.
 3
 Stempel und Siegel dürfen nur im Rahmen der Beurkundungs- und Beglaubigungsverfahren verwendet werden.
+7
+
+295.211
 § 23
 Ablehnung der Beurkundung oder Beglaubigung
 Wesentliche Gründe, welche die Ablehnung einer Beurkundung oder Beglaubigung rechtfertigen, sind insbesondere Abwesenheit und Arbeitsüberlastung.
@@ -426,35 +398,30 @@ lehnen Begehren betreffend elektronische Beglaubigungen gemäss den §§ 48 Abs.
 
 § 24
 Berufsgeheimnis
-1
 Die Urkunds- oder Beglaubigungsperson muss sich vom Berufsgeheimnis nicht
 entbinden lassen, um die Gebührenforderung durchzusetzen.
+1
+
 § 25
 Aufbewahrung von fremdem Vermögen
+1
 Die Urkundsperson führt eine separate Buchhaltung für die Klientengelder.
 2
 Auf Verlangen der Partei, spätestens 60 Tage nach Abschluss des Geschäfts, rechnet die Urkundsperson über die Verwendung der Klientengelder ab.
-1
-
-8
-
-295.211
 3
-
 Wertschriften, Wertsachen, Versicherungspolicen und Barbeträge nimmt die Urkundsperson gegen Quittung entgegen und händigt sie gegen Empfangsbestätigung
 aus.
-
 § 26
 Weiterbildung
+1
 Die Urkundsperson bildet sich in den für die Beurkundungstätigkeit relevanten
 Gebieten in eigener Verantwortung weiter.
 2
 Die Weiterbildung ist so zu dokumentieren, dass sie der Notariatskommission
 nachgewiesen werden kann.
-1
-
 § 27
 Protokollbuch
+1
 Im Protokollbuch sind sämtliche öffentlichen Urkunden einzutragen, ausgenommen die Beglaubigungen.
 2
 Einzutragen sind:
@@ -467,18 +434,23 @@ c)
 der Gegenstand der Beurkundung,
 d)
 Ort und Datum der Beurkundung,
+
+8
+
+295.211
 e)
-Datum der Anmeldung oder Hinterlegung,
 f)
-Tagebuchnummer des Grundbuchamts,
 g)
-Anzahl Exemplare der öffentlichen Urkunde,
 h)
+
+Datum der Anmeldung oder Hinterlegung,
+Tagebuchnummer des Grundbuchamts,
+Anzahl Exemplare der öffentlichen Urkunde,
 Bemerkungen.
-1
 
 § 28
 Elektronisch geführtes Protokollbuch
+1
 Ein elektronisch geführtes Protokollbuch muss folgenden Anforderungen genügen:
 a)
 vollumfängliche und lückenlose Erfassung aller Geschäfte,
@@ -489,11 +461,8 @@ c)
 Verwendung einer Software, die nachträgliche Änderungen anzeigt.
 2
 Elektronisch geführte Protokollbücher sind per Ende jedes Kalenderjahres auszudrucken. Die einzelnen Seiten sind zu stempeln und zu unterzeichnen oder mit Siegel, Schnur und Unterschrift der Urkundsperson zu versehen.
-1
-
 § 29
 Aufbewahrung der Akten
-1
 Die öffentliche Urkunde ist als Exemplar (öffentliche Urkunde im Original) oder
 beglaubigte Kopie aufzubewahren.
 2
@@ -501,10 +470,8 @@ Akten gemäss § 37 Abs. 2 BeurG sind nach Protokollnummern und getrennt von
 den übrigen Akten aufzubewahren.
 3
 Elektronische Dokumente sind in geeigneter Form zu archivieren.
+1
 
-9
-
-295.211
 § 30
 Sicherstellung und Übergabe der Akten
 1
@@ -517,6 +484,9 @@ die Akten und Protokollbücher übergeben werden. Eine Kopie des Übergabeprotok
 Akten, die der Notariatskommission abgeliefert werden, sind geordnet und mit
 einem Ablieferungsprotokoll zu übergeben.
 
+9
+
+295.211
 3. Beurkundung und Beglaubigung
 3.1. Allgemeines
 § 31
@@ -533,25 +503,20 @@ Wenn Anlass besteht, an der Handlungsfähigkeit einer Urkundspartei zu zweifeln,
 holt die Urkundsperson ein Handlungsfähigkeitszeugnis ein und trifft weitere Abklärungen über die Urteilsfähigkeit.
 § 32
 Vertretung juristischer Personen
-Vertretende von Vereinen, Stiftungen und öffentlich-rechtlichen Körperschaften
-haben sich durch Vorlegung der Beschlüsse der zuständigen Organe über ihre Vertretungsbefugnis und bei fehlendem Eintrag ins Handelsregister über ihre Vertretereigenschaft auszuweisen.
 1
-
+Vertretende von Vereinen, Stiftungen und öffentlich-rechtlichen Körperschaften
+haben sich bei fehlendem Eintrag im Handelsregister über ihre Vertretungsbefugnis
+und über ihre Vertretereigenschaft auszuweisen. *
 § 33
 Änderungen
-Jede inhaltliche Änderung der öffentlichen Urkunde ist auf der gleichen Seite anzubringen, zu datieren, zu stempeln sowie von der Urkundsperson und den Urkundsparteien zu unterzeichnen. Sie muss lesbar und der zu ändernden Stelle klar
-zuordenbar sein.
+1
+Jede inhaltliche Änderung der öffentlichen Urkunde ist auf der gleichen Seite anzubringen, zu datieren, zu stempeln sowie von der Urkundsperson und den Urkundsparteien zu unterzeichnen. Sie muss lesbar und der zu ändernden Stelle klar zuordenbar sein.
 2
 Gestrichene Stellen müssen lesbar bleiben.
 3
 Änderungen nach der Beurkundung sind mittels Nachbeurkundung vorzunehmen.
 Die Urkundsperson verweist im zu korrigierenden Urkundentext an der betreffenden
 Stelle in allen Exemplaren auf die Nachbeurkundung.
-1
-
-10
-
-295.211
 § 34
 Korrekturen
 1
@@ -561,6 +526,9 @@ Jede Korrektur ist auf der gleichen Seite anzubringen, zu datieren, zu stempeln 
 von der Urkundsperson zu unterzeichnen. Sie muss lesbar und der zu ändernden
 Stelle klar zuordenbar sein.
 
+10
+
+295.211
 3.2. Gestaltung der öffentlichen Urkunde
 § 35
 Formelle Erfordernisse
@@ -570,9 +538,7 @@ a)
 das Kantonswappen und die Bezeichnung als öffentliche Urkunde,
 b)
 die Bezeichnung des Gegenstands der Beurkundung,
-c)
-Name, Vorname und Sitz der Urkundsperson sowie den Beurkundungsort bei
-Beurkundung ausserhalb des Büros,
+c) * Name, Vorname und Ort des Büros der Urkundsperson sowie den Beurkundungsort bei Beurkundung ausserhalb des Büros,
 d)
 die Personalien der Parteien gemäss bundesrechtlichen Vorschriften für das
 konkrete Rechtsgeschäft beziehungsweise wenn solche fehlen:
@@ -582,9 +548,8 @@ oder Staatsangehörigkeit, Wohnort und -adresse,
 2.
 bei juristischen Personen und Kollektiv- und Kommanditgesellschaften:
 Firma oder Name, Sitz, Domizil, Rechtsform, wenn diese nicht aus der
-Firma oder dem Namen hervorgeht, die UnternehmensIdentifikationsnummer (UID) und die für sie handelnden Personen
-(Name, Vorname, Funktion und Zeichnungsberechtigung) sowie die
-Angabe, wie die Vertretungsbefugnis nachgewiesen wurde,
+Firma oder dem Namen hervorgeht, die Unternehmens-Identifikationsnummer (UID) und die für sie handelnden Personen (Name, Vorname,
+Funktion und Zeichnungsberechtigung) sowie die Angabe, wie die Vertretungsbefugnis nachgewiesen wurde,
 e)
 die Personalien der Stellvertreterin oder des Stellvertreters:
 1.
@@ -602,43 +567,39 @@ die Personalien der Nebenpersonen: Name, Vorname, Geburtsdatum und
 Wohnort,
 g)
 die Angabe, wie die Identität der unter lit. d–f erwähnten Personen nachgewiesen wurde,
-
-11
-
-295.211
 h)
-i)
-k)
-l)
-m)
-
 den Urkundentext,
+i)
 Ort, Tag, Monat und Jahr der Beurkundung, die erforderlichen Kurzzeichen
 und Unterschriften,
+k)
 die Bescheinigung der Urkundsperson,
+l)
 Ort, Tag, Monat und Jahr der Beurkundung, Unterschrift, Stempel und allenfalls Siegel der Urkundsperson,
-die Protokollnummer.
-
+m) die Protokollnummer.
 § 36
 Ausfertigung
 Für die öffentliche Urkunde ist alterungsbeständiges Papier zu verwenden. Öffentliche Urkunden, die einem Grundbuch- oder Handelsregisteramt eingereicht werden,
 sind im Format DIN A4 zu erstellen.
+1
+
+11
+
+295.211
 2
+
 Die Urkunde muss in haltbarer, deutlicher Schrift geschrieben sein.
-3
 Wichtige Zahlen sind in Ziffern und in Worten zu schreiben.
 4
 Die Urkunde darf keine Lücken oder leeren Seiten enthalten. Leere Stellen sind
 auszustreichen.
-1
+3
 
 § 37
 Verbindung
+1
 Die Seiten einer öffentlichen Urkunde sind zu nummerieren, sie müssen auf der
 Vorderseite gestempelt und von den Urkundsparteien visiert werden.
-
-1
-
 § 38
 Siegel
 Öffentliche Urkunden können mit Schnur und Siegel gesiegelt werden.
@@ -654,22 +615,18 @@ werden, dürfen nicht gesiegelt werden.
 
 § 39
 Exemplare
-1
 Die Urkundsperson hält in der Urkunde fest, wie viele Exemplare für wen erstellt
 werden.
+1
 
 3.3. Grundstückgeschäfte
 § 40
 Angaben zum Grundstück
 1
 Bezieht sich eine öffentliche Urkunde auf ein Grundstück, muss dieses genau bezeichnet werden.
-
-12
-
-295.211
 2
-
-Bei Rechtsgrundausweisen für Eigentumsübertragungen muss die aktuelle grundbuchliche Beschreibung in der Urkunde enthalten sein.
+Bei Rechtsgrundausweisen für Eigentumsübertragungen muss die im Zeitpunkt der
+Eintragung aktuelle grundbuchliche Beschreibung in der Urkunde enthalten sein. *
 3
 Bei Pfandverträgen genügt die Bezeichnung des Pfandgrundstücks mit Angabe der
 Fläche, der Pfandstelle und des Vorgangs.
@@ -677,6 +634,14 @@ Fläche, der Pfandstelle und des Vorgangs.
 Bei Vermögensübertragungen gemäss dem Bundesgesetz über Fusion, Spaltung,
 Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG) vom 3. Oktober
 2003 1) genügt die genaue Bezeichnung des Grundstücks.
+
+1)
+
+12
+
+SR 221.301
+
+295.211
 § 41
 Hinweise
 1
@@ -696,52 +661,46 @@ f)
 die gesetzlichen Pfandrechte.
 § 42
 Rechtsgrundausweise für die Eintragung von Pfandrechten
+1
 Bei der Beurkundung des Rechtsgrundausweises für die Eintragung eines Pfandrechts ist die Anwesenheit der Gläubigerin oder des Gläubigers nicht erforderlich.
 2
 Die Mitwirkung der Gläubigerin oder des Gläubigers erfolgt in einer schriftlichen
-Erklärung, die der Urkundsperson bei der Beurkundung vorliegen muss.
-1
-
+Erklärung. *
 § 43
 Mehrsprachige Urkunden
+1
 Bei Anwendung des Übersetzungsverfahrens gemäss den §§ 63 und 64 BeurG
-kann die Urkundsperson oder die Übersetzerin beziehungsweise der Übersetzer darauf verzichten, Dienstbarkeiten und Grundlasten, Grundpfandrechte, Vormerkungen
-und Anmerkungen in der Urkunde zu übersetzen, sofern die Erwerberin oder der
+kann die Urkundsperson oder die Übersetzerin beziehungsweise der Übersetzer darauf verzichten, Dienstbarkeiten und Grundlasten, Grundpfandrechte, Vormerkungen und Anmerkungen in der Urkunde zu übersetzen, sofern die Erwerberin oder der
 Erwerber erklärt, dass sie oder er vom Grundbuch Kenntnis genommen hat und auf
 die Übersetzung der Dienstbarkeiten und Grundlasten, Grundpfandrechte, Vormerkungen und Anmerkungen verzichtet.
-
-1
-
 § 44
 Planbeilagen
+1
 Planbeilagen, die integrierender Bestandteil einer öffentlichen Urkunde bilden,
 sind grundsätzlich höchstens im Format DIN A3 und auf alterungsbeständigem Papier zu erstellen.
 2
 Farbliche Einzeichnungen in den Planbeilagen müssen in haltbarer Farbe vorgenommen werden.
-1
-
-1)
-
-SR 221.301
-
-13
-
-295.211
 3
-
 Planbeilagen sind zu datieren, zu stempeln und von den Urkundsparteien sowie der
 Urkundsperson zu unterzeichnen.
 § 45
 Beilagen zur Anmeldung
-1
 Vollmachten und Unterlagen gemäss § 32 müssen dem Grundbuchamt nicht eingereicht werden, wenn das Vertretungsverhältnis in der öffentlichen Urkunde bescheinigt wird. Das Gleiche gilt für Dokumente wie Handelsregisterauszüge oder Todesscheine, die gemäss Feststellung der Urkundsperson in der öffentlichen Urkunde
 vorliegen und bei einer Behörde oder einer Amtsstelle in der Schweiz wieder einverlangt werden können.
+
+1
+
+13
+
+295.211
 2
+
 Andere Dokumente wie Auszüge aus ausländischen Registern sind dem Grundbuchamt im Original oder in beglaubigter Kopie einzureichen.
 3
 Die Grundbuchverwalterin oder der Grundbuchverwalter kann zusätzliche Dokumente verlangen, wenn sie zur Beurteilung der Eintragungsfähigkeit notwendig sind.
 § 46
 Kostengutsprache
+1
 Die Urkundsperson kann gegenüber dem DVI unterschriftlich die solidarische
 Mithaftung für die Grundbuchabgaben und -gebühren aus allen Geschäften, die von
 ihr angemeldet werden, erklären (generelle Kostengutsprache).
@@ -759,25 +718,25 @@ Die Urkundsperson kann die generelle Kostengutsprache für ein konkretes Geschä
 des Geschäfts.
 6
 Die Kostengutsprache gilt als angemessene Sicherstellung.
-1
 
 3.4. Erbrecht
 § 47
 Hinterlegung von Verfügungen von Todes wegen
-1
 Die Urkundsperson hinterlegt Verfügungen von Todes wegen auf Ersuchen der
 Urkundsparteien bei der zuständigen Stelle. Sie händigt den Urkundsparteien den
 Empfangsschein aus.
+1
+
+3.5. Beglaubigungen
+§ 48
+Identitätsprüfung
+Bei der Beglaubigung von Unterschriften hält die Urkunds- oder Beglaubigungsperson fest, wie sie die Identität der Partei festgestellt hat oder dass die Partei ihr
+persönlich bekannt ist.
+1
 
 14
 
 295.211
-3.5. Beglaubigungen
-§ 48
-Identitätsprüfung
-1
-Bei der Beglaubigung von Unterschriften hält die Urkunds- oder Beglaubigungsperson fest, wie sie die Identität der Partei festgestellt hat oder dass die Partei ihr
-persönlich bekannt ist.
 § 49
 Abwesenheitsverfahren
 1
@@ -789,11 +748,13 @@ die Unterschrift anerkannt worden ist.
 4.1. Notariatskommission
 § 50
 Amtsperiode
-1
 Die Amtsperiode der Notariatskommission beginnt am 1. April desjenigen Jahres,
 in dem die Amtsperiode des Grossen Rats und des Regierungsrats beginnt.
+1
+
 § 51
 Organisation, Beschlussfassung und Entscheidungsbefugnisse
+1
 Jedes anwesende Mitglied der Notariatskommission ist zur Stimmabgabe verpflichtet. Die Notariatskommission entscheidet mit Stimmenmehrheit. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt.
 2
 Ist die Präsidentin oder der Präsident verhindert, so handelt die Vizepräsidentin
@@ -803,47 +764,44 @@ oder der Vizepräsident an ihrer beziehungsweise seiner Stelle.
 alleine entscheiden.
 4
 Beschlüsse können auf dem Zirkulationsweg gefasst werden, wenn innert der angesetzten Frist alle Mitglieder ausdrücklich zustimmen.
-1
-
 § 52
 Ausschluss der Öffentlichkeit
-Die Verhandlungen und Beratungen der Notariatskommission sind nicht öffentlich.
-
 1
-
+Die Verhandlungen und Beratungen der Notariatskommission sind nicht öffentlich.
 § 53
 Sekretariat
-Das DVI führt das Sekretariat der Notariatskommission.
-
 1
-
-15
-
-295.211
+Das DVI führt das Sekretariat der Notariatskommission.
 § 54
 Gebühren
 1
-Für Entscheide im Zusammenhang mit der Beurkundungsbefugnis und dem Registereintrag werden Gebühren von Fr. 500.– bis Fr. 1'000.– erhoben.
+Für Entscheide im Zusammenhang mit der Beurkundungsbefugnis und dem Registereintrag werden Gebühren von Fr. 100.– bis Fr. 1'000.– erhoben. *
 2
 Für Inspektionen wird eine Gebühr von Fr. 150.– pro Stunde erhoben.
 3
 Für die von der Notariatskommission durchgeführten Verfahren betreffend Disziplinarmassnahmen und weitere Massnahmen werden Gebühren von Fr. 1'000.– bis
 Fr. 10'000.– erhoben.
+
+15
+
+295.211
 4
+
 Für andere Verrichtungen der Notariatskommission beträgt die Gebühr Fr. 100.–
 bis Fr. 2'000.–.
 § 55
 Entschädigung
-Die nicht im kantonalen Staatsdienst stehenden Mitglieder der Notariatskommission erhalten eine Entschädigung von Fr. 150.– pro Stunde.
-
 1
+Die nicht im kantonalen Staatsdienst stehenden Mitglieder der Notariatskommission erhalten eine Entschädigung von Fr. 150.– pro Stunde.
 
 4.2. Notariatsprüfungskommission
 § 56
 Amtsperiode
-1
 Die Amtsperiode der Notariatsprüfungskommission beginnt am 1. Juli, der auf den
 Beginn der Amtsperiode der Notariatskommission folgt.
+
+1
+
 § 57
 Sekretariat
 Das DVI führt das Sekretariat der Notariatsprüfungskommission.
@@ -852,6 +810,7 @@ Das DVI führt das Sekretariat der Notariatsprüfungskommission.
 
 § 58
 Gebühren
+1
 Für Entscheide der Notariatsprüfungskommission und für die von ihr durchgeführten Prüfungen werden folgende Gebühren erhoben:
 a)
 Entscheid über die Nichtzulassung zur Notariatsprüfung
@@ -873,28 +832,24 @@ Fr. 1'000.– bis Fr. 2'000.–.
 2
 Für andere Verrichtungen der Notariatsprüfungskommission beträgt die Gebühr
 Fr. 100.– bis Fr. 2'000.–.
-1
-
 § 59
 Entschädigung
-1
 Die nicht im kantonalen Staatsdienst stehenden Mitglieder der Notariatsprüfungskommission erhalten eine Entschädigung von Fr. 150.– pro Stunde.
+2
+Dem kantonalen Staatsdienst angehörige Mitglieder der Notariatsprüfungskommission erhalten für die Korrektur der Klausurarbeiten ausserhalb der ordentlichen Arbeitszeit eine Entschädigung von Fr. 150.– pro Stunde.
+1
 
 16
 
 295.211
-2
-
-Dem kantonalen Staatsdienst angehörige Mitglieder der Notariatsprüfungskommission erhalten für die Korrektur der Klausurarbeiten ausserhalb der ordentlichen Arbeitszeit eine Entschädigung von Fr. 150.– pro Stunde.
-
 5. Übergangs- und Schlussbestimmungen
 § 60
 Prüfung für Notare
 1
 Wer vor Inkrafttreten des BeurG den ersten schriftlichen Teil der Prüfung zum
 ersten oder zum zweiten Mal nicht bestanden hat, kann die Notariatsprüfung nach
-neuem Recht als Wiederholungsprüfung absolvieren. Wer vor Inkrafttreten des
-BeurG den ersten schriftlichen Teil der Prüfung bestanden hat, wird zum mündlichen Prüfungsteil zugelassen.
+neuem Recht als Wiederholungsprüfung absolvieren. Wer vor Inkrafttreten des BeurG den ersten schriftlichen Teil der Prüfung bestanden hat, wird zum mündlichen
+Prüfungsteil zugelassen.
 2
 Wer vor Inkrafttreten des BeurG im mündlichen Teil der Prüfung ungenügend war,
 muss nur den mündlichen Prüfungsteil wiederholen.
@@ -906,15 +861,13 @@ Im Übrigen werden die Wiederholungsprüfungen nach neuem Recht durchgeführt.
 Stempel und Siegel
 Vor Inkrafttreten des BeurG ausgestellte Stempel und Siegel können weiterhin
 verwendet werden.
-
 1
 
 § 62
 Inkrafttreten
+1
 Diese Verordnung tritt mit Ausnahme der §§ 55 und 59 unter Vorbehalt der Genehmigung durch den Bund am 1. Januar 2013 in Kraft. Die §§ 55 und 59 treten
 unter Vorbehalt der Genehmigung durch den Bund am 1. August 2012 in Kraft.
-
-1
 
 Aarau, 4. Juli 2012
 
@@ -927,3 +880,143 @@ GRÜNENFELDER
 Vom Bund genehmigt: 10. Oktober 2012
 
 17
+
+295.211
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.09.2017
+27.09.2017
+27.09.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+
+18
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Element
+§ 14 Abs. 1, lit. a)
+§ 15 Abs. 3, lit. a)
+§ 15 Abs. 3, lit. c)
+§ 2 Abs. 1, lit. b)
+§ 22 Abs. 1
+§ 32 Abs. 1
+§ 35 Abs. 1, lit. c)
+§ 35 Abs. 1, lit. c)
+§ 40 Abs. 2
+§ 42 Abs. 2
+§ 54 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2017/9-15
+AGS 2017/9-15
+AGS 2017/9-15
+AGS 2017/9-16
+AGS 2017/9-16
+AGS 2017/9-16
+AGS 2017/9-16
+AGS 2018/1-6
+AGS 2017/9-16
+AGS 2017/9-16
+AGS 2017/9-16
+
+295.211
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 2 Abs. 1, lit. b)
+§ 14 Abs. 1, lit. a)
+§ 15 Abs. 3, lit. a)
+§ 15 Abs. 3, lit. c)
+§ 22 Abs. 1
+§ 32 Abs. 1
+§ 35 Abs. 1, lit. c)
+§ 35 Abs. 1, lit. c)
+§ 40 Abs. 2
+§ 42 Abs. 2
+§ 54 Abs. 1
+
+Beschluss
+18.10.2017
+27.09.2017
+27.09.2017
+27.09.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2017/9-16
+AGS 2017/9-15
+AGS 2017/9-15
+AGS 2017/9-15
+AGS 2017/9-16
+AGS 2017/9-16
+AGS 2017/9-16
+AGS 2018/1-6
+AGS 2017/9-16
+AGS 2017/9-16
+AGS 2017/9-16
+
+19
