@@ -3,409 +3,541 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/5775/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/5786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – September 2015
+Kanton Appenzell Innerrhoden
 
 800.011
 
-1
-
-Standeskommissionsbeschluss
-über die Pflegefinanzierung
-vom 30. November 20101
-
+Standeskommissionsbeschluss über die
+Pflegefinanzierung
+vom 30. November 2010 (Stand 1. Januar 2018)
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998 sowie
-Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März 2000,
+gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998
+sowie Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März
+2000,
 beschliesst:
 
 l. Kostenbeteiligung von Patienten und Kanton
-
 Art. 1
-1
-
-*
-
-Die Patienten beteiligen sich an den ambulanten Pflegeleistungen. Von der Patientenbeteiligung ausgenommen sind Leistungen der Akut- und Übergangspflege.
-2
-
-Die Patientenbeteiligung beträgt je Tag höchstens die Hälfte des bundesrechtlichen Maximums, gerundet auf 10 Rappen. Die Kostenbeteiligung bleibt auf eine
-Stunde pro Tag beschränkt und ist pro rata geschuldet.
 
 Patientenbeteiligung an ambulanter Pflege
 
-Art. 22
-Der Kanton legt für die Leistungen nach Art. 7 Abs. 2 der Verordnung des EDI über
-Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September
-1995 (KLV) die Restkosten und die Finanzierung im Sinne von Art. 25a Abs. 1 des
-Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG) wie folgt
-fest:
-a. für selbständig erwerbende Krankenpflegefachpersonen (Art. 7 Abs. 1 lit. a KLV):
-Art der Leistung
+Die Patienten1) beteiligen sich an den ambulanten Pflegeleistungen. Von
+der Patientenbeteiligung ausgenommen sind Leistungen der Akut- und
+Übergangspflege.
+1
 
-normativ anrechenbare Pflegekosten pro Stunde
+Die Patientenbeteiligung beträgt je Tag höchstens die Hälfte des bundesrechtlichen Maximums, gerundet auf 10 Rappen.
+2
 
-Anteil Krankenversicherer pro Stunde
-(Art. 7a KLV)
+Art. 2
 
-Anteil Patient (Art. 25a
-Abs. 5 KVG)
+Restkosten und Finanzierung
 
-Anteil
-Kanton
+Der Kanton legt für die Leistungen nach Art. 7 Abs. 2 der Verordnung des
+EDI über Leistungen in der obligatorischen Krankenpflegeversicherung vom
+29. September 1995 (KLV) die Restkosten und die Finanzierung im Sinne
+von Art. 25a Abs. 1 des Bundesgesetzes über die Krankenversicherung vom
+18. März 1994 (KVG) wie folgt fest:
+1
 
-Bedarfsabklärung
-(Art. 7 Abs. 2 lit. a KLV)
+a. für selbständig erwerbende Krankenpflegefachpersonen (Art. 7 Abs. 1 lit.
+a KLV):
+2
 
-79.80
+1)
 
-79.80
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
---
-
---
-
-Behandlungspflege
-(Art. 7 Abs. 2 lit. b KLV)
-
-65.40
-
-65.40
-
---
-
---
-
-Grundpflege
-
-54.60
-
-54.60
-
---
-
---
-
-1 Mit Revisionen vom 4. Dezember 2012 und 1. September 2015.
-2 Abgeändert (lit. c) durch StKB vom 4. Dezember 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert
-(lit. c) durch StKB vom 1. September 2015 (Inkrafttreten: 1. Januar 2016).
-
-Restkosten und
-Finanzierung
-
-Gesetzessammlung Appenzell I. Rh. – September 2015
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 800.011
 
-2
+Kanton Appenzell Innerrhoden
 
-(Art. 7 Abs. 2 lit. c KLV)
-
-b. für Spitexdienste (Art. 7 Abs. 1 lit. b KLV):
 Art der Leistung
 
-normativ anrechenbare
-Pflegekosten
+normativ anreAnteil Krankenchenbare Pflege- versicherer pro
+kosten pro Stun- Stunde (Art. 7a
+de
+KLV)
 
-Anteil Krankenversicherer
-pro Stunde
-(Art. 7a KLV)
+Anteil Patient
+(Art. 25a Abs. 5
+KVG)
 
-Anteil Patient für
-1. Stunde pro
+Anteil Kanton
+
+Bedarfsabklärung 79.80
+(Art. 7 Abs. 2 lit. a
+KLV)
+
+79.80
+
+--
+
+--
+
+Behandlungspfle- 65.40
+ge (Art. 7 Abs. 2
+lit. b KLV)
+
+65.40
+
+--
+
+--
+
+Grundpflege (Art.
+7 Abs. 2 lit. c
+KLV)
+
+54.60
+
+--
+
+--
+
+3
+
+54.60
+
+b) für Spitexdienste (Art. 7 Abs. 1 lit. b KLV):
+
+Art der Leistung
+
+normativ anreAnteil Krankenchenbare Pflege- versicherer pro
+kosten
+Stunde (Art. 7a
+KLV)
+
+Anteil Patient
+Anteil Kanton
+pro ganzen oder
+angebrochenen
 Tag (Art. 25a
 Abs. 5 KVG)
 
-Anteil
-Kanton
-
-Bedarfsabklärung
-(Art. 7 Abs. 2
-lit. a KLV)
-
-87.80 für 1. Std./Tag
+Bedarfsabklärung 87.80 für 1. Std./
+(Art. 7 Abs. 2 lit. a Tag 79.80 ab 2.
+KLV)
+Std./Tag
 
 79.80
 
-≤ 8.00
+8.00
 
 --
 
-Behandlungspflege
-
-73.40 für 1. Std./Tag
+Behandlungspfle- 73.40 für 1. Std./
+ge (Art. 7 Abs. 2
+Tag 65.40 ab 2.
+lit. b KLV)
+Std./Tag
 
 65.40
 
-≤ 8.00
+8.00
 
 --
 
-(Art. 7 Abs. 2
-lit. b KLV)
-
-65.40 für weitere Stunden
-
-Grundpflege
-
-62.60 für 1. Std./Tag
+Grundpflege (Art.
+7 Abs. 2 lit. c
+KLV)
 
 54.60
 
-≤ 8.00
+8.00
 
 --
 
-(Art. 7 Abs. 2
-lit. c KLV)
+4
 
-54.60 für weitere Stunden
+62.60 für 1. Std./
+Tag 54.60 ab 2.
+Std./Tag
 
-79.80 für weitere Stunden
-
-c. für Pflegeheime (Art. 7 Abs. 1 lit. c KLV):
+c) für Pflegeheime (Art. 7 Abs. 1 lit. c KLV): *
 
 Pflegestufe
+(BESA)
 
-Anteil
-Pflegebedarf Pflegebedarf Normativ anre- Patient (Art. Anteil
-pro Tag in BESAchenbare Pflege- 25a Abs. 5 Versicherung
-Minuten
-Punkte
-kosten pro Tag
+Anrechenbare Pflegekosten
+
+Kosten für
+Anteil KranMittel und Ge- kenversichegenstände
+rer (Art. 7a
+KLV)
+
+Maximaler
+Maximaler
+Anteil Patient Anteil Kanton
+(Art. 25a
 KVG)
-(Art. 7a KLV)
-
-Anteil
-Kanton
 
 1
 
-bis 20 1 - 6
+11.80
 
-Fr. 11.80
+1.00
 
-Fr. 2.80
+9.00
 
-Fr. 9.00
+3.80
 
 --
 
 2
 
-21 - 40 7 - 13
+34.20
 
-Fr. 34.20
+1.00
 
-Fr. 16.20
+18.00
 
-Fr. 18.00
+17.20
 
 --
 
 3
 
-41 - 60 14 - 19
+56.60
 
-Fr. 56.60
+1.00
 
-Fr. 21.60
+27.00
 
-Fr. 27.00
+21.60
 
-Fr. 8.00
+9.00
 
 4
 
-61 - 80 20 - 26
+79.00
 
-Fr. 79.00
+1.50
 
-Fr. 21.60
+36.00
 
-Fr. 36.00
+21.60
 
-Fr. 21.40
+22.90
 
 5
 
-81 - 100 27 - 32
+101.40
 
-Fr. 101.40
+2.00
 
-Fr. 21.60
+45.00
 
-Fr. 45.00
+21.60
 
-Fr. 34.80
+36.80
 
 6
 
-101 - 120 33 - 39
+123.80
 
-Fr. 123.80
+2.00
 
-Fr. 21.60
+54.00
 
-Fr. 54.00
+21.60
 
-Fr. 48.20
+50.20
 
 7
 
-121 - 140 40 - 46
+146.20
 
-Fr. 146.20
+2.50
 
-Fr. 21.60
+63.00
 
-Fr. 63.00
+21.60
 
-Fr. 61.60
+64.10
 
 8
 
-141 - 160 47 - 52
+168.60
 
-Fr. 168.60
+2.50
 
-Fr. 21.60
+72.00
 
-Fr. 72.00
+21.60
 
-Fr. 75.00
+77.50
 
 9
 
-161 - 180 53 - 58
+191.00
 
-Fr. 191.00
+3.00
 
-Fr. 21.60
+81.00
 
-Fr. 81.00
+21.60
 
-Fr. 88.40
+91.40
+
+2
+
+800.011
+
+Kanton Appenzell Innerrhoden
+Pflegestufe
+(BESA)
+
+Anrechenbare Pflegekosten
+
+Kosten für
+Anteil KranMittel und Ge- kenversichegenstände
+rer (Art. 7a
+KLV)
+
+Maximaler
+Maximaler
+Anteil Patient Anteil Kanton
+(Art. 25a
+KVG)
 
 10
 
-181 - 200 59 - 65
+213.40
 
-Fr. 213.40
+3.00
 
-Fr. 21.60
+90.00
 
-Fr. 90.00
+21.60
 
-Fr. 101.80
+104.80
 
 11
 
-201 - 220 66 - 71
+235.80
 
-Fr. 235.80
+3.00
 
-Fr. 21.60
+99.00
 
-Fr. 99.00
+21.60
 
-Fr. 115.20
+118.20
 
 12
 
-> 220 > 71
+258.20
 
-Fr. 258.20
+3.00
 
-Fr. 21.60
+108.00
 
-Fr. 108.00
+21.60
 
-Fr. 128.60
+131.60
 
 Art. 3
-Beiträge an
-Akut- und Übergangspflege
 
-Der Kanton beteiligt sich an den zwischen Krankenversicherern und Leistungserbringern vereinbarten Vergütungen für die Akut- und Übergangspflege mit 55 %.
-Die Restkosten gehen zu Lasten der Krankenversicherer.
+Beiträge an Akut- und Übergangspflege
 
-Gesetzessammlung Appenzell I. Rh. – September 2015
-3
-
-800.011
+Der Kanton beteiligt sich an den zwischen Krankenversicherern und Leistungserbringern vereinbarten Vergütungen für die Akut- und Übergangspflege mit 55%. Die Restkosten gehen zu Lasten der Krankenversicherer.
+1
 
 II. Organisationen mit Leistungsauftrag
-
 Art. 4
-An Organisationen mit einem Leistungsauftrag können weitere Beiträge zur Deckung von Vorhalteleistungen, Aufwendungen für rückwärtige Dienste, Qualitätssicherung, Aus-, Weiter- und Fortbildung usw. gewährt werden, soweit ihre Kosten
-nicht durch die Vergütungen gemäss Art. 2 und 3 sowie weitere Einnahmen und
-Beiträge gedeckt sind.
 
 Kantonsbeiträge
 
-III. Betriebsführung und Rechnungslegung
+An Organisationen mit einem Leistungsauftrag können weitere Beiträge zur
+Deckung von Vorhalteleistungen, Aufwendungen für rückwärtige Dienste,
+Qualitätssicherung, Aus-, Weiter- und Fortbildung usw. gewährt werden, soweit ihre Kosten nicht durch die Vergütungen gemäss Art. 2 und 3 sowie
+weitere Einnahmen und Beiträge gedeckt sind.
+1
 
+III. Betriebsführung und Rechnungslegung
 Art. 5
 1
 
+Gliederung der Kosten
+
 Die Kosten stationär erbrachter Leistungen gliedern sich nach:
+
 a)
-Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege;
 b)
-Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlungen, Arznei, Therapien, Therapie- und Pflegematerial;
 c)
-Kosten für Unterkunft und Verpflegung (Hotellerie);
 d)
-Kosten für Betreuung, die keine Pflegeleistung im Sinne des KVG darstellt;
 e)
+
+Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege;
+Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlungen, Arznei, Therapien, Therapie- und Pflegematerial;
+Kosten für Unterkunft und Verpflegung (Hotellerie);
+Kosten für Betreuung, die keine Pflegeleistung im Sinne des KVG
+darstellt;
 Kosten für andere Leistungen.
 
-Gliederung der
-Kosten
-
-2
-
-Die Kosten ambulant erbrachter Leistungen gliedern sich nach:
-a)
-Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege;
-b)
-Kosten für nicht-pflegerische Spitex-Leistungen.
-Art. 6
-1
-
-Die Leistungserbringer sind zu einer transparenten Rechnungsstellung gegenüber
-allen beteiligten Finanzierungspartnern verpflichtet.
-2
-
-Die Kostenanteile der einzelnen Leistungsbereiche gemäss Art. 5 sind separat
-auszuweisen, wobei die Kosten für Pflegeleistungen weiter zu unterteilen sind nach
-den Beträgen zulasten Versicherer, Leistungsbezüger und Kanton.
 3
 
-Die Kantonsbeiträge an die Kosten der Pflege werden direkt zwischen den Leistungserbringern und dem Kanton abgerechnet. Eine Verrechnung gegenüber den
-Versicherten oder den Versicherern ist ausgeschlossen.
-4
+800.011
+2
 
-Die Leistungsbezüger erhalten eine entsprechend reduzierte Rechnung, auf der
-jedoch die Beiträge von Kanton und Krankenversicherern ersichtlich sein müssen.
+Kanton Appenzell Innerrhoden
 
+Die Kosten ambulant erbrachter Leistungen gliedern sich nach:
+
+a)
+b)
+Art. 6
+
+Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege;
+Kosten für nicht-pflegerische Spitex-Leistungen.
 Leistungsverrechnung
 
-Gesetzessammlung Appenzell I. Rh. – September 2015
+Die Leistungserbringer sind zu einer transparenten Rechnungsstellung gegenüber allen beteiligten Finanzierungspartnern verpflichtet.
+1
 
-800.011
+Die Kostenanteile der einzelnen Leistungsbereiche gemäss Art. 5 sind separat auszuweisen, wobei die Kosten für Pflegeleistungen weiter zu unterteilen sind nach den Beträgen zulasten Versicherer, Leistungsbezüger und
+Kanton.
+2
 
+Die Kantonsbeiträge an die Kosten der Pflege werden direkt zwischen den
+Leistungserbringern und dem Kanton abgerechnet. Eine Verrechnung gegenüber den Versicherten oder den Versicherern ist ausgeschlossen.
+3
+
+Die Leistungsbezüger erhalten eine entsprechend reduzierte Rechnung,
+auf der jedoch die Beiträge von Kanton und Krankenversicherern ersichtlich
+sein müssen.
 4
 
 IV. Schlussbestimmung
-
 Art. 7
+1
+
+4
+
 Inkrafttreten
 
 Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
+
+800.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+30.11.2010
+
+01.01.2011
+
+Erlass
+
+Erstfassung
+
+-
+
+04.12.2012
+
+01.01.2013
+
+Art. 2 Abs. 4
+
+geändert
+
+-
+
+01.09.2015
+
+01.01.2016
+
+Art. 2 Abs. 4
+
+geändert
+
+-
+
+06.02.2018
+
+01.01.2018
+
+Art. 2 Abs. 4
+
+geändert
+
+-
+
+5
+
+800.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+30.11.2010
+
+01.01.2011
+
+Erstfassung
+
+-
+
+Art. 2 Abs. 4
+
+04.12.2012
+
+01.01.2013
+
+geändert
+
+-
+
+Art. 2 Abs. 4
+
+01.09.2015
+
+01.01.2016
+
+geändert
+
+-
+
+Art. 2 Abs. 4
+
+06.02.2018
+
+01.01.2018
+
+geändert
+
+-
+
+6
