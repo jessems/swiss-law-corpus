@@ -4,8 +4,8 @@ sr: "311.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 lang: "rm"
-version: "2017-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20171212/rm/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20171212-rm-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20180101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
