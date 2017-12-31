@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/52309/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/52314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über die Vergütung nicht
 versicherbarer Elementarschäden (VVE)
-Vom 26. Oktober 2010 (Stand 1. Januar 2015)
+Vom 26. Oktober 2010 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -57,9 +57,8 @@ Schätzungsstelle *
 1
 Zuständige Schätzungsstelle ist die Geschäftsstelle. *
 2
-Das Amt für Schätzungswesen unterstützt die Gebäudeversicherung bei mittleren
-und grossen Schadenereignissen. Es nimmt Meldungen von nicht versicherbaren
-Elementarschäden von der Gebäudeversicherung entgegen, ermittelt diese und bearbeitet die Schadenfälle. Die Entschädigung richtet sich nach den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte. *
+Das Amt für Immobilienbewertungen unterstützt die Gebäudeversicherung bei
+mittleren und grossen Schadenereignissen. Es nimmt Meldungen von nicht versicherbaren Elementarschäden von der Gebäudeversicherung entgegen, ermittelt diese und bearbeitet die Schadenfälle. Die Entschädigung richtet sich nach den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte. *
 3
 …*
 Art. 5
@@ -132,9 +131,6 @@ b)
 für nicht überbaute Grundstücke 1 Promille des Vermögenssteuerwertes, mindestens jedoch fünf Franken je Grundeigentümer und Standortgemeinde des
 Grundstückes.
 
-3
-
-835.120
 6. Schlussbestimmungen
 Art. 14
 Inkrafttreten
@@ -145,10 +141,10 @@ versicherbarer Elementarschäden vom 15. Juni 20101) in Kraft2).
 1)
 2)
 
-4
-
 BR 835.100
 1. Januar 2011
+
+3
 
 835.120
 
@@ -168,6 +164,9 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+26.09.2017
+
+4
 
 Inkrafttreten
 01.01.2011
@@ -184,6 +183,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
 
 Element
 Erlass
@@ -200,6 +200,7 @@ Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 10
 Art. 11 Abs. 3
+Art. 4 Abs. 2
 
 Änderung
 Erstfassung
@@ -216,6 +217,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 
 AGS Fundstelle
 2014-033
@@ -231,8 +233,7 @@ AGS Fundstelle
 2014-033
 2014-033
 2014-033
-
-5
+2017-035
 
 835.120
 
@@ -245,6 +246,7 @@ Art. 3a
 Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 8 Abs. 1
@@ -252,8 +254,6 @@ Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 10
 Art. 11 Abs. 3
-
-6
 
 Beschluss
 26.10.2010
@@ -263,6 +263,7 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+26.09.2017
 25.11.2014
 25.11.2014
 25.11.2014
@@ -279,6 +280,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
 01.01.2015
 01.01.2015
 01.01.2015
@@ -293,6 +295,7 @@ Titel geändert
 geändert
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -310,6 +313,7 @@ AGS Fundstelle
 2014-033
 2014-033
 2014-033
+2017-035
 2014-033
 2014-033
 2014-033
@@ -317,3 +321,5 @@ AGS Fundstelle
 2014-033
 2014-033
 2014-033
+
+5
