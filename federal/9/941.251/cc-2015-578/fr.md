@@ -5,1899 +5,625 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/578"
 title: "Ordonnance du DFJP du 26 août 2015 sur les instruments de mesure de l'énergie et de la puissance électriques (OIMepe)"
 short: "OIMepe"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/578/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-578-20151001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/578/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-578-20180101-fr-xml-6.xml"
+format: "akn"
 ---
 
-Ordonnance du DFJP
-sur les instruments de mesure de l’énergie et
-de la puissance électriques
-
 941.251
+
+Ordonnance du DFJP<br>sur les instruments de mesure de l’énergie et de la puissance électriques
 
 (OIMepe)
-du 26 août 2015 (Etat le 1er octobre 2015)
+
+du 26 août 2015 (État le 1<sup>er</sup> janvier 2018)
 
 Le Département fédéral de justice et police (DFJP),
-vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de
-l’ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)1,
+
+vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de l’ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Objet
+###### Art. 1 Objet
 
 La présente ordonnance fixe:
-a.
 
-les exigences afférentes aux compteurs d’électricité et aux transformateurs
-de mesure;
+- a. les exigences afférentes aux compteurs d’électricité et aux transformateurs de mesure;
+- b. les procédures de mise sur le marché de ces instruments de mesure;
+- c. les procédures destinées à maintenir la stabilité de mesure de ces instruments.
 
-b.
+###### Art. 2 Champ d’application
 
-les procédures de mise sur le marché de ces instruments de mesure;
+<sup>1</sup>
 
-c.
+Sont soumis aux dispositions de la présente ordonnance:
 
-les procédures destinées à maintenir la stabilité de mesure de ces instruments.
+- a. les compteurs d’électricité destinés à mesurer la consommation ou la livraison d’électricité dans les ménages privés, les arts et métiers et l’industrie légère;
+- b.
+  les transformateurs de mesure suivants avec une tension la plus élevée pour le matériel *U*<sub>m</sub> de 52 kV maximum destinés à être installés à l’entrée des compteurs d’électricité selon la let. a:
+  - 1. transformateurs de tension,
+  - 2. transformateurs de courant avec un courant primaire assigné *I*<sub>pr</sub> de 5 kA au maximum.
 
-Art. 2
+<sup>2</sup>
 
-Champ d’application
+Ne sont pas soumis à la présente ordonnance les compteurs d’électricité utilisés par des clients de passage:
 
-1 Sont soumis aux dispositions de la présente ordonnance:
+- a. aux bornes de recharge pour véhicules électriques;
+- b. sur les terrains de camping et les installations similaires.
 
-a.
-
-les compteurs d’électricité destinés à mesurer la consommation ou la livraison d’électricité dans les ménages privés, les arts et métiers et l’industrie
-légère;
-
-b.
-
-les transformateurs de mesure suivants avec une tension la plus élevée pour
-le matériel Um de 52 kV maximum destinés à être installés à l’entrée des
-compteurs d’électricité selon la let. a:
-1. transformateurs de tension,
-2. transformateurs de courant avec un courant primaire assigné Ipr de 5 kA
-au maximum.
-
-2 Ne sont pas soumis à la présente ordonnance les compteurs d’électricité utilisés par
-des clients de passage:
-
-a.
-
-aux bornes de recharge pour véhicules électriques;
-
-b.
-
-sur les terrains de camping et les installations similaires.
-
-RO 2015 3085
-1
-RS 941.210
-
-1
-
-941.251
-Art. 3
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-Définitions
+###### Art. 3 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
 
-compteur d’électricité: un instrument pour la mesure continue de l’énergie
-électrique dans un circuit;
+- a. *compteur d’électricité:* un instrument pour la mesure continue de l’énergie électrique dans un circuit;
+- b. *compteur d’énergie active:*un compteur d’électricité déterminant l’énergie active;
+- c. *transformateur de mesure:* un instrument opérant une réduction de courants et de tensions élevés, en des grandeurs de mesure qui peuvent être mesurées directement par le compteur d’électricité;
+- d. *transformateur de courant:* un transformateur de mesure qui mesure l’intensité du courant;
+- e. *transformateur de tension:*un transformateur de mesure qui mesure la tension.
 
-b.
+# Section 2 Compteurs d’électricité
 
-compteur d’énergie active: un compteur d’électricité déterminant l’énergie
-active;
+###### Art. 4 Exigences essentielles
 
-c.
+Les compteurs doivent répondre aux exigences essentielles fixées à l’annexe 1 OIMes. Les exigences essentielles suivantes doivent par ailleurs être remplies:
 
-transformateur de mesure: un instrument opérant une réduction de courants
-et de tensions élevés, en des grandeurs de mesure qui peuvent être mesurées
-directement par le compteur d’électricité;
+- a. pour les compteurs d’énergie active: les exigences fixées à l’annexe 1 de la présente ordonnance;
+- b.[^2] pour les compteurs d’électricité autres que les compteurs d’énergie active purs: les exigences fixées à l’annexe 2 de la présente ordonnance.
 
-d.
+###### Art. 5 Procédure de mise sur le marché
 
-transformateur de courant: un transformateur de mesure qui mesure l’intensité du courant;
+La conformité des compteurs avec les exigences essentielles mentionnées à l’art. 4 peut être évaluée et certifiée au choix du fabricant selon l’une des procédures suivantes prévues à l’annexe 2 OIMes:
 
-e.
+- a. examen de type (module B), complété par la déclaration de conformité au type sur la base d’une assurance de la qualité du procédé de fabrication (module D);
+- b. examen de type (module B), complété par la déclaration de conformité au type sur la base d’une vérification des produits (module F);
+- c. déclaration de conformité sur la base d’une assurance complète de la qualité et d’un contrôle de la conception (module H1).
 
-transformateur de tension: un transformateur de mesure qui mesure la tension.
+###### Art. 6 Procédure de maintien de la stabilité de mesure
 
-Section 2
+<sup>1</sup>
 
-Compteurs d’électricité
+Les compteurs doivent subir une vérification ultérieure selon l’annexe 7, ch. 1, OIMes, effectuée par l’Institut fédéral de métrologie (METAS) ou par un laboratoire de vérification habilité, de la manière suivante:
 
-Art. 4
+- a. les compteurs à dispositif mesureur électronique: tous les dix ans;
+- b. les compteurs à dispositif mesureur électromécanique: tous les quinze ans.
 
-Exigences essentielles
+<sup>2</sup> METAS peut dans des cas particuliers raccourcir les délais prévus à l’al. 1 lorsqu’il existe le soupçon que la stabilité de mesure n’est plus assurée déjà avant l’échéance du délai. Il peut ordonner des examens complémentaires.
 
-Les compteurs doivent répondre aux exigences essentielles fixées à l’annexe 1
-OIMes. Les exigences essentielles suivantes doivent par ailleurs être remplies:
-a.
+<sup>3</sup> Les compteurs peuvent, sur demande de l’utilisateur, être soumis à la procédure de contrôle statistique selon l’annexe 4. Les compteurs soumis à la procédure de contrôle statistique conservent leur validité de la vérification tant que les compteurs de l’échantillon remplissent les exigences fixées à l’annexe 4, let. F. Sont exclus de la procédure de contrôle statistique les compteurs ayant déjà subi une fois la procédure de contrôle statistique et transférés ensuite à la procédure de contrôle selon l’al. 1.
 
-pour les compteurs d’énergie active: les exigences fixées à l’annexe 1 de la
-présente ordonnance;
+###### Art. 7 Classes d’exactitude
 
-b.
+<sup>1</sup> Pour la mesure de la consommation d’énergie active dans les ménages privés, des compteurs d’énergie active de classe d’exactitude A, B ou C peuvent être utilisés.
 
-pour les compteurs d’électricité autres que les compteurs d’énergie active:
-les exigences fixées à l’annexe 2 de la présente ordonnance.
+<sup>2</sup> Pour la mesure de la consommation d’énergie active dans les arts et métiers ou l’industrie légère, seuls des compteurs d’énergie active des classes d’exactitude B ou C peuvent être utilisés.
 
-Art. 5
+# Section 3 Transformateurs de mesure
 
-Procédure de mise sur le marché
+###### Art. 8 Exigences essentielles
 
-La conformité des compteurs avec les exigences essentielles mentionnées à l’art. 4
-peut être évaluée et certifiée au choix du fabricant selon l’une des procédures suivantes prévues à l’annexe 2 OIMes:
+Les transformateurs doivent répondre aux exigences essentielles fixées à l’annexe 1 OIMes et à l’annexe 3 de la présente ordonnance.
 
-2
+###### Art. 9 Procédure de mise sur le marché
 
-a.
+Les transformateurs sont soumis à l’approbation ordinaire et à la vérification initiale prévues à l’annexe 5 OIMes.
 
-examen de type (module B), complété par la déclaration de conformité au
-type sur la base d’une assurance de la qualité du procédé de fabrication
-(module D);
+###### Art. 10 Procédure de maintien de la stabilité de mesure
 
-b.
+<sup>1</sup>
 
-examen de type (module B), complété par la déclaration de conformité au
-type sur la base d’une vérification des produits (module F);
+Les transformateurs doivent subir une vérification ultérieure selon l’annexe 7, ch. 1, OIMes effectuée par METAS ou par un laboratoire de vérification habilité, de la manière suivante:
 
-c.
+- a. les transformateurs inductifs à noyau indivisible: tous les 60 ans;
+- b. les transformateurs autres que ceux indiqués à la let. a: tous les deux ans.
 
-déclaration de conformité sur la base d’une assurance complète de la qualité
-et d’un contrôle de la conception (module H1).
+<sup>2</sup> Dans la mesure où le type le permet, METAS peut fixer un intervalle différent pour la vérification ultérieure des transformateurs selon l’al. 1, let. b.
 
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
+# Section 4 Obligations de l’utilisateur
 
-Art. 6
+###### Art. 11 Montage, mise en service et entretien des instruments de mesure
 
-941.251
+L’utilisateur assume la responsabilité précisée à l’art. 21, al. 1, OIMes, mais aussi celle:
 
-Procédure de maintien de la stabilité de mesure
+- a. de faire respecter les instructions du fabricant pour le montage et la mise en service de l’instrument de mesure et de confier le montage à des personnes disposant des compétences techniques requises;
+- b. de faire entretenir l’instrument de mesure et de faire réviser ou remplacer périodiquement les parties soumises à usure et à vieillissement.
 
-1 Les compteurs doivent subir une vérification ultérieure selon l’annexe 7, ch. 1,
+###### Art. 12 Groupes de mesure
 
-OIMes, effectuée par l’Institut fédéral de métrologie (METAS) ou par un laboratoire
-de vérification habilité, de la manière suivante:
-a.
+<sup>1</sup> Les groupes de mesure comprenant des compteurs et des transformateurs doivent être réglés de manière à ce que l’énergie nécessaire au fonctionnement du dispositif de mesure ne soit pas mesurée.
 
-les compteurs à dispositif mesureur électronique: tous les dix ans;
+<sup>2</sup> Si un groupe de mesure doit être connecté en dérogation à l’al. 1, sa seule consommation propre ne doit pas conduire à un affichage de la consommation d’énergie.
 
-b.
+<sup>3</sup> L’erreur supplémentaire causée par les câbles de connexion et les charges des transformateurs dans de groupes de mesure ne doit pas dépasser 20 % de l’erreur maximale tolérée du compteur.
 
-les compteurs à dispositif mesureur électromécanique: tous les quinze ans.
+###### Art. 13 Registre de contrôle
 
-2 METAS peut dans des cas particuliers raccourcir les délais prévus à l’al. 1 lorsqu’il
-existe le soupçon que la stabilité de mesure n’est plus assurée déjà avant l’échéance
-du délai. Il peut ordonner des examens complémentaires.
-3 Les compteurs peuvent, sur demande de l’utilisateur, être soumis à la procédure de
+<sup>1</sup> Les utilisateurs tiennent à jour un registre de contrôle des instruments de mesure utilisés dans leur domaine d’activité.
 
-contrôle statistique selon l’annexe 4. Les compteurs soumis à la procédure de contrôle statistique conservent leur validité de la vérification tant que les compteurs de
-l’échantillon remplissent les exigences fixées à l’annexe 4, let. F. Sont exclus de la
-procédure de contrôle statistique les compteurs ayant déjà subi une fois la procédure
-de contrôle statistique et transférés ensuite à la procédure de contrôle selon l’al. 1.
-Art. 7
+<sup>2</sup>
 
-Classes d’exactitude
+Le registre doit mentionner pour chaque instrument de mesure:
 
-1 Pour la mesure de la consommation d’énergie active dans les ménages privés, des
+- a. quelle procédure de maintien de la stabilité de mesure est utilisée;
+- b. quand la procédure de maintien de la stabilité de mesure a été appliquée pour la dernière fois;
+- c. où il est en service.
 
-compteurs d’énergie active de classe d’exactitude A, B ou C peuvent être utilisés.
-2 Pour la mesure de la consommation d’énergie active dans les arts et métiers ou
+<sup>3</sup> Les consommateurs d’énergie concernés et les organes chargés de l’exécution du contrôle ultérieur peuvent consulter le registre à tout moment.
 
-l’industrie légère, seuls des compteurs d’énergie active des classes d’exactitude B ou
-C peuvent être utilisés.
+<sup>4</sup> Les registres doivent être conservés après l’échéance de la validité de la dernière vérification aussi longtemps qu’il existe des créances ouvertes, mais au moins pendant cinq années civiles.
 
-Section 3
+# Section 5 Dispositions finales
 
-Transformateurs de mesure
+###### Art. 14 Abrogation d’un autre acte
 
-Art. 8
+L’ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de l’énergie et de la puissance électriques[^3] est abrogée.
 
-Exigences essentielles
+###### Art. 15 Dispositions transitoires
 
-Les transformateurs doivent répondre aux exigences essentielles fixées à l’annexe 1
-OIMes et à l’annexe 3 de la présente ordonnance.
-Art. 9
+<sup>1</sup> Les vérifications de compteurs d’électricité effectuées avant l’entrée en vigueur de la présente ordonnance restent valables pendant la période définie par le droit en vigueur au moment de la vérification.
 
-Procédure de mise sur le marché
+<sup>2</sup> Les vérifications de transformateurs de mesure effectuées avant l’entrée en vigueur de la présente ordonnance restent valables jusqu’au 31 décembre 2075.
 
-Les transformateurs sont soumis à l’approbation ordinaire et à la vérification initiale
-prévues à l’annexe 5 OIMes.
-Art. 10
+<sup>3</sup> Les compteurs d’électricité et les transformateurs de mesure qui ont été approuvés avant le 30 octobre 2006 peuvent être mis sur le marché et soumis à la vérification initiale prévue à l’annexe 5, ch. 2, OIMes jusqu’au 29 octobre 2016. Après la mise sur le marché, le maintien de la stabilité de mesure est régi par les dispositions de la présente ordonnance; les al. 1 et 2 demeurent réservés.
 
-Procédure de maintien de la stabilité de mesure
+<sup>4</sup> Les compteurs d’électricité et les transformateurs de mesure qui ont été approuvés entre le 30 octobre 2006 et l’entrée en vigueur de la présente ordonnance peuvent encore être mis sur le marché et soumis à la vérification initiale prévue à l’annexe 5, ch. 2, OIMes jusqu’à l’expiration de l’approbation. Après la mise sur le marché, le maintien de la stabilité de mesure est régi par les dispositions de la présente ordonnance; les al. 1 et 2 demeurent réservés.
 
-1 Les transformateurs doivent subir une vérification ultérieure selon l’annexe 7,
+<sup>5</sup> Les compteurs d’électricité équipés de la fonctionnalité de mesure de la puissance ou de la fonctionnalité d’établissement de la courbe de charge peuvent être mis sur le marché jusqu’au 31 décembre 2017, même s’ils ne sont pas conformes aux prescriptions de la présente ordonnance concernant ces fonctionnalités. A partir du 1<sup>er</sup> janvier 2018, le maintien de la stabilité de mesure de ces fonctionnalités est régi par les dispositions de la présente ordonnance. L’exécution de la procédure de maintien de la stabilité de mesure est effectuée pour ces fonctionnalités pour la première fois en même temps que la prochaine procédure de maintien de la stabilité de la mesure applicables aux autres fonctionnalités prévue à partir du 1<sup>er</sup> janvier 2018.
 
-ch. 1, OIMes effectuée par METAS ou par un laboratoire de vérification habilité, de
-la manière suivante:
-a.
+<sup>6</sup>
 
-les transformateurs inductifs à noyau indivisible: tous les 60 ans;
+Les classes d’exactitude des compteurs d’énergie active selon l’ancien droit correspondent aux classes suivantes selon le nouveau droit:
 
-b.
+- a. la classe 2, classe «compteur ordinaire» et classe «compteur avec transformateurs de mesure», correspond à la classe A;
+- b. la classe 1 et la classe «compteur de précision» correspondent à la classe B;
+- c. la classe 0,5 S et la classe 0,2 S correspondent à la classe C.
 
-les transformateurs autres que ceux indiqués à la let. a: tous les deux ans.
+<sup>7</sup> Pour la mesure de l’énergie réactive, la classe 1 selon l’ancien droit correspond à la classe 2 selon le nouveau droit.
 
-3
+<sup>8</sup>
 
-941.251
+S’agissant des compteurs d’énergie active soumis à la procédure de contrôle statistique déjà avant l’entrée en vigueur de la présente ordonnance:
 
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
+- a. les lots sont maintenus, même s’ils ne remplissent pas les exigences de l’annexe 4, let. B, ch. 2, de la présente ordonnance;
+- b. les points d’examen et les erreurs maximales tolérées définis selon l’ancien droit sont valables jusqu’avant le deuxième contrôle par échantillonnage après l’entrée en vigueur de la présente ordonnance; à partir du deuxième contrôle par échantillonnage, c’est la présente ordonnance qui s’applique.
 
-2 Dans la mesure où le type le permet, METAS peut fixer un intervalle différent pour
-la vérification ultérieure des transformateurs selon l’al. 1, let. b.
+<sup>9</sup> La première annonce de compteurs d’électricité pour la procédure de contrôle statistique est possible jusqu’au 31 octobre 2015 si la majorité des compteurs d’électricité annoncés a été fabriquée en 2011. L’al. 8 s’applique par analogie.
 
-Section 4
+###### Art. 16 Entrée en vigueur
 
-Obligations de l’utilisateur
+La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2015.
 
-Art. 11
-
-Montage, mise en service et entretien des instruments de mesure
-
-L’utilisateur assume la responsabilité précisée à l’art. 21, al. 1, OIMes, mais aussi
-celle:
-a.
-
-de faire respecter les instructions du fabricant pour le montage et la mise en
-service de l’instrument de mesure et de confier le montage à des personnes
-disposant des compétences techniques requises;
-
-b.
-
-de faire entretenir l’instrument de mesure et de faire réviser ou remplacer
-périodiquement les parties soumises à usure et à vieillissement.
-
-Art. 12
-
-Groupes de mesure
-
-1 Les groupes de mesure comprenant des compteurs et des transformateurs doivent
-
-être réglés de manière à ce que l’énergie nécessaire au fonctionnement du dispositif
-de mesure ne soit pas mesurée.
-2 Si un groupe de mesure doit être connecté en dérogation à l’al. 1, sa seule con-
-
-sommation propre ne doit pas conduire à un affichage de la consommation
-d’énergie.
-3 L’erreur supplémentaire causée par les câbles de connexion et les charges des
-
-transformateurs dans de groupes de mesure ne doit pas dépasser 20 % de l’erreur
-maximale tolérée du compteur.
-Art. 13
-
-Registre de contrôle
-
-1 Les utilisateurs tiennent à jour un registre de contrôle des instruments de mesure
-
-utilisés dans leur domaine d’activité.
-2 Le registre doit mentionner pour chaque instrument de mesure:
-
-a.
-
-quelle procédure de maintien de la stabilité de mesure est utilisée;
-
-b.
-
-quand la procédure de maintien de la stabilité de mesure a été appliquée pour
-la dernière fois;
-
-c.
-
-où il est en service.
-
-3 Les consommateurs d’énergie concernés et les organes chargés de l’exécution du
-
-contrôle ultérieur peuvent consulter le registre à tout moment.
-4 Les registres doivent être conservés après l’échéance de la validité de la dernière
-
-vérification aussi longtemps qu’il existe des créances ouvertes, mais au moins pendant cinq années civiles.
-
-4
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-Section 5
-
-Dispositions finales
-
-Art. 14
-
-Abrogation d’un autre acte
-
-941.251
-
-L’ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de l’énergie
-et de la puissance électriques2 est abrogée.
-Art. 15
-
-Dispositions transitoires
-
-1 Les vérifications de compteurs d’électricité effectuées avant l’entrée en vigueur de
-
-la présente ordonnance restent valables pendant la période définie par le droit en
-vigueur au moment de la vérification.
-2 Les vérifications de transformateurs de mesure effectuées avant l’entrée en vigueur
-
-de la présente ordonnance restent valables jusqu’au 31 décembre 2075.
-3 Les compteurs d’électricité et les transformateurs de mesure qui ont été approuvés
-
-avant le 30 octobre 2006 peuvent être mis sur le marché et soumis à la vérification
-initiale prévue à l’annexe 5, ch. 2, OIMes jusqu’au 29 octobre 2016. Après la mise
-sur le marché, le maintien de la stabilité de mesure est régi par les dispositions de la
-présente ordonnance; les al. 1 et 2 demeurent réservés.
-4 Les compteurs d’électricité et les transformateurs de mesure qui ont été approuvés
-
-entre le 30 octobre 2006 et l’entrée en vigueur de la présente ordonnance peuvent
-encore être mis sur le marché et soumis à la vérification initiale prévue à l’annexe 5,
-ch. 2, OIMes jusqu’à l’expiration de l’approbation. Après la mise sur le marché, le
-maintien de la stabilité de mesure est régi par les dispositions de la présente ordonnance; les al. 1 et 2 demeurent réservés.
-5 Les compteurs d’électricité équipés de la fonctionnalité de mesure de la puissance
-
-ou de la fonctionnalité d’établissement de la courbe de charge peuvent être mis sur
-le marché jusqu’au 31 décembre 2017, même s’ils ne sont pas conformes aux prescriptions de la présente ordonnance concernant ces fonctionnalités. A partir du
-1er janvier 2018, le maintien de la stabilité de mesure de ces fonctionnalités est régi
-par les dispositions de la présente ordonnance. L’exécution de la procédure de
-maintien de la stabilité de mesure est effectuée pour ces fonctionnalités pour la
-première fois en même temps que la prochaine procédure de maintien de la stabilité
-de la mesure applicables aux autres fonctionnalités prévue à partir du 1er janvier
-2018.
-6 Les classes d’exactitude des compteurs d’énergie active selon l’ancien droit cor-
-
-respondent aux classes suivantes selon le nouveau droit:
-
-2
-
-a.
-
-la classe 2, classe «compteur ordinaire» et classe «compteur avec transformateurs de mesure», correspond à la classe A;
-
-b.
-
-la classe 1 et la classe «compteur de précision» correspondent à la classe B;
-
-c.
-
-la classe 0,5 S et la classe 0,2 S correspondent à la classe C.
-
-[RO 2006 1613, 2012 7183]
-
-5
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-7 Pour la mesure de l’énergie réactive, la classe 1 selon l’ancien droit correspond à la
-classe 2 selon le nouveau droit.
-8 S’agissant des compteurs d’énergie active soumis à la procédure de contrôle statis-
-
-tique déjà avant l’entrée en vigueur de la présente ordonnance:
-a.
-
-les lots sont maintenus, même s’ils ne remplissent pas les exigences de
-l’annexe 4, let. B, ch. 2, de la présente ordonnance;
-
-b.
-
-les points d’examen et les erreurs maximales tolérées définis selon l’ancien
-droit sont valables jusqu’avant le deuxième contrôle par échantillonnage
-après l’entrée en vigueur de la présente ordonnance; à partir du deuxième
-contrôle par échantillonnage, c’est la présente ordonnance qui s’applique.
-
-9 La première annonce de compteurs d’électricité pour la procédure de contrôle
-
-statistique est possible jusqu’au 31 octobre 2015 si la majorité des compteurs
-d’électricité annoncés a été fabriquée en 2011. L’al. 8 s’applique par analogie.
-Art. 16
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2015.
-
-26 août 2015
-
-Département fédéral de justice et police:
-Simonetta Sommaruga
-
-6
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-941.251
 Annexe 1
+
 (art. 4)
 
-Exigences spécifiques afférentes aux compteurs d’énergie active
-A
+# Exigences spécifiques afférentes aux compteurs d’énergie active
 
-Définitions
+## A Définitions
 
-I
+| I | = | mesurande connecté à l’entrée du compteur, proportionnel à l’intensité <br>de courant traversant le circuit de courant; |
+|---|---|---|
+| I<sub>st</sub> | = | valeur de *I*déclarée la plus basse à laquelle le compteur enregistre l’énergie électrique active avec cos *φ* = 1 (compteurs polyphasés à charge équilibrée); |
+| I<sub>min</sub> | = | valeur de *I*, au-delà de laquelle l’erreur se situe dans les erreurs maximales tolérées correspondant à la classe d’exactitude du compteur (compteurs polyphasés à charge équilibrée); |
+| I<sub>tr</sub> | = | valeur de *I* au-delà de laquelle l’erreur se situe dans les erreurs maximales tolérées les plus faibles correspondant à la classe d’exactitude du compteur; |
+| I<sub>n</sub> | = | courant de référence spécifié pour lequel le compteur alimenté par un transformateur a été conçu; |
+| I<sub>b</sub> | = | courant de référence de *I* pour lequel le compteur à branchement direct a été conçu (*I*<sub>b</sub> = 10 *I*<sub>tr</sub>); |
+| I<sub>max</sub> | = | valeur maximale de *I* pour laquelle l’erreur se situe dans les erreurs maximales tolérées; |
+| U | = | mesurande connecté aux entrées du compteur, proportionnel à la tension électrique dans le circuit de courant; |
+| U<sub>n</sub> | = | tension de référence de *U*; |
+| f | = | fréquence de la tension fournie au compteur; |
+| f<sub>n</sub> | = | valeur de référence de *f*; |
+| φ | = | différence de phase *φ*, entre *I* et *U*. |
 
-= mesurande connecté à l’entrée du compteur, proportionnel à l’intensité
-de courant traversant le circuit de courant;
+## B Exigences spécifiques
 
-Ist
+### 1 Classes d’exactitude
 
-= valeur de I déclarée la plus basse à laquelle le compteur enregistre l’énergie
-électrique active avec cos φ = 1 (compteurs polyphasés à charge équilibrée);
+- Le fabricant doit spécifier la classe d’exactitude du compteur. Les classes d’exactitude sont les suivantes: A, B et C.
 
-Imin = valeur de I, au-delà de laquelle l’erreur se situe dans les erreurs maximales
-tolérées correspondant à la classe d’exactitude du compteur (compteurs
-polyphasés à charge équilibrée);
-Itr
+### 2 Conditions de fonctionnement nominales
 
-= valeur de I au-delà de laquelle l’erreur se situe dans les erreurs maximales
-tolérées les plus faibles correspondant à la classe d’exactitude du compteur;
+- Le fabricant doit spécifier en particulier les conditions de fonctionnement nominales du compteur suivantes:
+- 2.1 Les valeurs *f*<sub>n</sub>*, U*<sub>n</sub>*, I*<sub>n</sub>*, I*<sub>st</sub>*, I*<sub>min</sub>*, I*<sub>tr</sub> et *I*<sub>max</sub> qui s’appliquent au compteur. Pour les valeurs de courant spécifiées, le compteur doit remplir les conditions indiquées dans le tableau 1.
 
-In
-
-= courant de référence spécifié pour lequel le compteur alimenté par un transformateur a été conçu;
-
-Ib
-
-= courant de référence de I pour lequel le compteur à branchement direct a été
-conçu (Ib = 10 Itr);
-
-Imax = valeur maximale de I pour laquelle l’erreur se situe dans les erreurs maximales tolérées;
-U
-
-= mesurande connecté aux entrées du compteur, proportionnel à la tension
-électrique dans le circuit de courant;
-
-Un
-
-= tension de référence de U;
-
-f
-
-= fréquence de la tension fournie au compteur;
-
-fn
-
-= valeur de référence de f;
-
-φ
-
-= différence de phase φ, entre I et U.
-
-B
-1
-
-Exigences spécifiques
-Classes d’exactitude
-Le fabricant doit spécifier la classe d’exactitude du compteur. Les classes
-d’exactitude sont les suivantes: A, B et C.
-
-2
-
-Conditions de fonctionnement nominales
-Le fabricant doit spécifier en particulier les conditions de fonctionnement
-nominales du compteur suivantes:
-
-7
-
-941.251
-2.1
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-Les valeurs fn, Un, In, Ist, Imin, Itr et Imax qui s’appliquent au compteur. Pour
-les valeurs de courant spécifiées, le compteur doit remplir les conditions indiquées dans le tableau 1.
 Tableau 1
-Classe A
 
-Classe B
+|  |  | Classe A | Classe B | Classe C |
+|---|---|---|---|---|
+|  | Compteurs à branchement direct |  |  |  |
+|  | *I*<sub>st</sub> | ≤ 0,05 *I*<sub>tr</sub> | ≤ 0,04 *I*<sub>tr</sub> | ≤ 0,04 *I*<sub>tr</sub> |
+|  | *I*<sub>min</sub> | ≤ 0,5 *I*<sub>tr</sub> | ≤ 0,5 *I*<sub>tr</sub> | ≤ 0,3 *I*<sub>tr</sub> |
+|  | *I*<sub>max</sub> | ≥ 50 *I*<sub>tr</sub> | ≥ 50 *I*<sub>tr</sub> | ≥ 50 *I*<sub>tr</sub> |
+|  | Compteurs sur transformateur de mesure |  |  |  |
+|  | *I*<sub>st</sub> | ≤ 0,06 *I*<sub>tr</sub> | ≤ 0,04 *I*<sub>tr</sub> | ≤ 0,02 *I*<sub>tr</sub> |
+|  | *I*<sub>min</sub> | ≤ 0,4 *I*<sub>tr</sub> | ≤ 0,2 *I*<sub>tr</sub>*** | ≤ 0,2 *I*<sub>tr</sub> |
+|  | *I*<sub>n</sub> | = 20 *I*<sub>tr</sub> | = 20 *I*<sub>tr</sub> | = 20 *I*<sub>tr</sub> |
+|  | *I*<sub>max</sub> | ≥ 1,2 *I*<sub>n</sub> | ≥ 1,2 *I*<sub>n</sub> | ≥ 1,2 *I*<sub>n</sub> |
+| [tab] | * La condition *I*<sub>min</sub> ≤ 0,4 *I*<sub>tr</sub> s’applique aux compteurs électromécaniques de la classe B. |  |  |  |
 
-Classe C
+- 2.2 Il faut en outre indiquer les plages de tension, de fréquence et de facteur de puissance à l’intérieur desquelles le compteur doit satisfaire aux exigences en matière d’erreur maximale tolérée spécifiées au ch. 3 du tableau 2. Ces plages doivent tenir compte des caractéristiques typiques de l’électricité fournie par des systèmes de distribution publics.
+- 2.2.1 Les valeurs de tension et de fréquence doivent au moins se situer dans les limites suivantes:
+- 0,9 *U*<sub>n</sub> ≤ *U* ≤ 1,1 *U*<sub>n</sub>;
+- 0,98 *f*<sub>n</sub> ≤ *f* ≤ 1,02 *f*<sub>n</sub>.
+- 2.2.2 Le facteur de puissance se situe dans les limites de cos *φ* = 0,5 inductif à cos *φ* = 0,8 capacitif.
 
- 0,04 Itr
- 0,5 Itr
- 50 Itr
+### 3 Erreurs maximales tolérées (EMT)
 
- 0,04 Itr
- 0,3 Itr
- 50 Itr
+- 3.1 Les effets des différents mesurandes et grandeurs d’influence (*a*, *b*, *c*, …) sont évalués séparément, tous les autres mesurandes et grandeurs d’influence étant maintenus relativement constants à leur valeur de référence. L’écart de mesure, qui ne doit pas être supérieur à l’EMT indiquée dans le tableau 2, est calculé comme suit:
+- écart de mesure = <sub>[Bild]</sub>
+- 3.2 Lorsque le compteur fonctionne à des courants de charge variables, les erreurs en % ne doivent pas dépasser les limites indiquées dans le tableau 2. Lorsque le compteur fonctionne dans plusieurs plages de température, les valeurs pertinentes des EMT sont applicables.
+- Tableau 2: EMT en % dans les conditions de fonctionnement nominales, à courant de charge et à température de fonctionnement définis.
 
-Compteurs sur transformateur de mesure
-Ist
- 0,06 Itr
- 0,04 Itr
-Imin
- 0,4 Itr
- 0,2 Itr*
-In
-= 20 Itr
-= 20 Itr
-Imax
- 1,2 In
- 1,2 In
-
- 0,02 Itr
- 0,2 Itr
-= 20 Itr
- 1,2 In
-
-Compteurs à branchement direct
-Ist
- 0,05 Itr
-Imin
- 0,5 Itr
-Imax
- 50 Itr
-
-* La condition Imin  0,4 Itr s’applique aux compteurs électromécaniques de la
-classe B.
-
-2.2
-
-Il faut en outre indiquer les plages de tension, de fréquence et de facteur de
-puissance à l’intérieur desquelles le compteur doit satisfaire aux exigences
-en matière d’erreur maximale tolérée spécifiées au ch. 3 du tableau 2. Ces
-plages doivent tenir compte des caractéristiques typiques de l’électricité
-fournie par des systèmes de distribution publics.
-
-2.2.1
-
-Les valeurs de tension et de fréquence doivent au moins se situer dans les
-limites suivantes:
-0,9 Un  U  1,1 Un;
-0,98 fn  f  1,02 fn.
-
-2.2.2
-
-Le facteur de puissance se situe dans les limites de cos φ = 0,5 inductif à
-cos φ = 0,8 capacitif.
-
-3
-
-Erreurs maximales tolérées (EMT)
-
-3.1
-
-Les effets des différents mesurandes et grandeurs d’influence (a, b, c, …)
-sont évalués séparément, tous les autres mesurandes et grandeurs d’influence
-étant maintenus relativement constants à leur valeur de référence. L’écart de
-mesure, qui ne doit pas être supérieur à l’EMT indiquée dans le tableau 2,
-est calculé comme suit:
-écart de mesure =
-
-8
-
-a 2  b 2  c 2  .....
-
-941.251
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-3.2
-
-Lorsque le compteur fonctionne à des courants de charge variables, les
-erreurs en % ne doivent pas dépasser les limites indiquées dans le tableau 2.
-Lorsque le compteur fonctionne dans plusieurs plages de température, les
-valeurs pertinentes des EMT sont applicables.
-Tableau 2: EMT en % dans les conditions de fonctionnement nominales, à
-courant de charge et à température de fonctionnement définis.
 Tableau 2
-Températures de fonctionnement
 
-Classe de compteur
+|  | Températures de fonctionnement |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | +5 °C à +30 °C | –10 °C à +5 °C<br>ou<br>+30 °C à +40 °C | –25 °C à –10 °C<br>ou<br>+40 °C à +55 °C | –40 °C à –25 °C<br>ou<br>+55 °C à +70 °C |  |  |  |  |  |  |  |  |
+|  | Classe de compteur | A | B | C | A | B | C | A | B | C | A | B | C |
+|  | Compteur monophasé; compteur polyphasé s’il fonctionne à des charges équilibrées |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | *I*<sub>min</sub> ≤ *I* < *I*<sub>tr</sub> | 3,5 | 2 | 1 | 5 | 2,5 | 1,3 | 7 | 3,5 | 1,7 | 9 | 4 | 2 |
+|  | *I*<sub>tr</sub> ≤ *I* < *I*<sub>max</sub> | 3,5 | 2 | 0,7 | 4,5 | 2,5 | 1 | 7 | 3,5 | 1,3 | 9 | 4 | 1,5 |
+|  | Compteur polyphasé s’il fonctionne à une charge monophasée |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | *I*<sub>tr</sub> ≤ *I* < *I*<sub>max</sub>* | 4 | 2,5 | 1 | 5 | 3 | 1,3 | 7 | 4 | 1,7 | 9 | 4,5 | 2 |
+| [tab] | * Exception: pour les compteurs polyphasés électromécaniques, la plage de l’intensité de courant pour la charge monophasée est limitée à 5 *I*<sub>tr</sub> ≤ *I* ≤ *I*<sub>max</sub>. |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- 3.3 Le compteur ne doit ni exploiter les EMT ni favoriser systématiquement l’une des parties.
+
+### 4 Effet toléré des perturbations
+
+- 4.1 Généralités
+- 4.1.1 Pour les compteurs, des conditions d’environnement électromagnétique particulières doivent être remplies. Les compteurs doivent satisfaire aux conditions d’environnement électromagnétique E2 et aux exigences supplémentaires prévues aux ch. 4.2 et 4.3.
+- 4.1.2 Les perturbations de longue durée ne doivent pas affecter l’exactitude du compteur au-delà des valeurs limites du ch. 4.2. Les perturbations transitoires peuvent provoquer temporairement une dégradation ou perte de fonction ou de résultat, mais après la perturbation le compteur doit surmonter la dégradation ou perte de fonction ou de résultat et l’exactitude ne doit pas être affectée au-delà des valeurs limites selon le ch. 4.3.
+- 4.1.3 Lorsqu’il existe des risques prévisibles élevés liés à la foudre et en cas de prédominance des réseaux d’alimentation aériens, les caractéristiques métrologiques du compteur doivent être protégées.
+- 4.2 Effet de perturbations de longue durée
+- Tableau 3: Valeurs limites pour les perturbations de longue durée
 
-+5 °C à +30 °C
-
-–10 °C à +5 °C
-ou
-+30 °C à +40 °C
-
-–25 °C à –10 °C
-ou
-+40 °C à +55 °C
-
-–40 °C à –25 °C
-ou
-+55 °C à +70 °C
-
-A
-
-A
-
-A
-
-A
-
-B
-
-C
-
-B
-
-C
-
-B
-
-C
-
-B
-
-C
-
-Compteur monophasé; compteur polyphasé s’il fonctionne à des charges équilibrées
-Imin ≤ I < Itr
-
-3,5
-
-2
-
-1
-
-5
-
-2,5
-
-1,3
-
-7
-
-3,5
-
-1,7
-
-9
-
-4
-
-2
-
-Itr ≤ I < Imax
-
-3,5
-
-2
-
-0,7
-
-4,5
-
-2,5
-
-1
-
-7
-
-3,5
-
-1,3
-
-9
-
-4
-
-1,5
-
-1,7
-
-9
-
-4,5
-
-2
-
-Compteur polyphasé s’il fonctionne à une charge monophasée
-Itr ≤ I < Imax*
-
-4
-
-2,5
-
-1
-
-5
-
-3
-
-1,3
-
-7
-
-4
-
-* Exception: pour les compteurs polyphasés électromécaniques, la plage de
-l’intensité de courant pour la charge monophasée est limitée à 5 Itr  I  Imax.
-
-3.3
-
-Le compteur ne doit ni exploiter les EMT ni favoriser systématiquement
-l’une des parties.
-
-4
-
-Effet toléré des perturbations
-
-4.1
-
-Généralités
-
-4.1.1
-
-Pour les compteurs, des conditions d’environnement électromagnétique
-particulières doivent être remplies. Les compteurs doivent satisfaire aux
-conditions d’environnement électromagnétique E2 et aux exigences supplémentaires prévues aux ch. 4.2 et 4.3.
-
-4.1.2
-
-Les perturbations de longue durée ne doivent pas affecter l’exactitude du
-compteur au-delà des valeurs limites du ch. 4.2. Les perturbations transitoires peuvent provoquer temporairement une dégradation ou perte de fonction ou de résultat, mais après la perturbation le compteur doit surmonter la
-dégradation ou perte de fonction ou de résultat et l’exactitude ne doit pas
-être affectée au-delà des valeurs limites selon le ch. 4.3.
-
-4.1.3
-
-Lorsqu’il existe des risques prévisibles élevés liés à la foudre et en cas de
-prédominance des réseaux d’alimentation aériens, les caractéristiques métrologiques du compteur doivent être protégées.
-
-9
-
-941.251
-4.2
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-Effet de perturbations de longue durée
-Tableau 3: Valeurs limites pour les perturbations de longue durée
 Tableau 3
-Perturbations
 
-Valeurs limites en %
-pour les compteurs de la classe
-A
+|  | Perturbations | Valeurs limites en % <br>pour les compteurs de la classe |  |  |
+|---|---|---|---|---|
+|  |  | A | B | C |
+|  | Séquence de phase inversée | 1,5 | 1,5 | 0,3 |
+|  | Déséquilibre de tension (applicable uniquement aux compteurs polyphasés) | 4 | 2 | 1 |
+|  | Harmoniques dans les circuits de courant* | 1 | 0,8 | 0,5 |
+|  | Courant continu et harmoniques <br>dans les circuits de courant* | 6 | 3 | 1,5 |
+|  | Salves de transitoires rapides | 6 | 4 | 2 |
+|  | Champs magnétiques, champs électromagnétiques HF, perturbations par conduction <br>introduites par des champs aux fréquences radioélectriques et immunité aux ondes oscillatoires | 3 | 2 | 1 |
+| [tab] | * pour les compteurs d’électricité électromécaniques, aucune valeur limite n’est définie pour les harmoniques dans les circuits de courant. |  |  |  |
 
-B
+- 4.3 Effet toléré des phénomènes électromagnétiques transitoires
+- 4.3.1 L’effet d’une perturbation électromagnétique sur un compteur d’énergie électrique doit être tel que, durant et immédiatement après la perturbation, aucune sortie destinée à tester l’exactitude du compteur ne produise des impulsions ou des signaux correspondant à une énergie supérieure à la valeur de variation critique.
+- 4.3.2
+  Dans un délai raisonnable par rapport à la perturbation après la perturbation électromagnétique, le compteur:
+  - a. doit recommencer à fonctionner dans les limites des EMT;
+  - b. doit sauvegarder toutes les fonctions de mesurage;
+  - c. doit permettre la récupération de toutes les données de mesurage recueillies immédiatement avant la perturbation;
+  - d. ne doit pas indiquer de variation de l’énergie enregistrée supérieure à la valeur de variation critique; la valeur de variation critique exprimée en kilowatt-heure est: *m* × *U*<sub>n</sub> × *I*<sub>max</sub> × 10<sup>-6</sup>, où *m* est le nombre d’éléments de mesure du compteur; *U*<sub>n</sub> s’exprime en volt et *I*<sub>max</sub> en ampère.
+- 4.3.3 Pour la surintensité du courant, la valeur limite est de 1,5 %.
 
-C
+### 5 Adéquation
 
-Séquence de phase inversée
+- 5.1 Au-dessous de la tension de fonctionnement nominale, l’erreur positive du compteur ne doit pas dépasser 10 %.
+- 5.2 L’affichage de l’énergie totale doit comporter un nombre suffisant de chiffres pour que l’indication ne revienne pas à sa valeur initiale lorsque le compteur fonctionne pendant 4000 h à pleine charge (*I = I*<sub>max</sub>,*U = U*<sub>n</sub> et cos*φ* = 1); l’affichage ne doit pas pouvoir être remis à zéro en cours d’utilisation.
+- 5.3 En cas de coupure de courant dans le circuit, les quantités d’énergie électrique mesurées doivent pouvoir être lues pendant une période d’au moins quatre mois.
+- 5.4 Fonctionnement à vide
+- Si une tension est appliquée sans qu’un courant ne traverse le circuit, le compteur ne doit enregistrer aucune énergie, et ce pour n’importe quelle tension entre 0,8 *U*<sub>n</sub> et 1,1 *U*<sub>n</sub>.
+- 5.5 Démarrage de la mesure
+- Le compteur doit démarrer et continuer à enregistrer à *U* = *U*<sub>n</sub> et cos*φ**= 1* (compteur polyphasé avec charges équilibrées) et un courant égal à *I*<sub>st</sub>.
 
-1,5
+### 6 Unités de mesure
 
-1,5
-
-0,3
-
-Déséquilibre de tension (applicable uniquement
-aux compteurs polyphasés)
-
-4
-
-2
-
-1
-
-Harmoniques dans les circuits de courant*
-
-1
-
-0,8
-
-0,5
-
-Courant continu et harmoniques
-dans les circuits de courant*
-
-6
-
-3
-
-1,5
-
-Salves de transitoires rapides
-
-6
-
-4
-
-2
-
-Champs magnétiques, champs électromagné3
-tiques HF, perturbations par conduction
-introduites par des champs aux fréquences radioélectriques et immunité aux ondes oscillatoires
-
-2
-
-1
-
-* pour les compteurs d’électricité électromécaniques, aucune valeur limite n’est
-définie pour les harmoniques dans les circuits de courant.
-
-4.3
-
-Effet toléré des phénomènes électromagnétiques transitoires
-
-4.3.1
-
-L’effet d’une perturbation électromagnétique sur un compteur d’énergie
-électrique doit être tel que, durant et immédiatement après la perturbation,
-aucune sortie destinée à tester l’exactitude du compteur ne produise des impulsions ou des signaux correspondant à une énergie supérieure à la valeur
-de variation critique.
-
-4.3.2
-
-Dans un délai raisonnable par rapport à la perturbation après la perturbation
-électromagnétique, le compteur:
-a. doit recommencer à fonctionner dans les limites des EMT;
-b. doit sauvegarder toutes les fonctions de mesurage;
-c. doit permettre la récupération de toutes les données de mesurage
-recueillies immédiatement avant la perturbation;
-d. ne doit pas indiquer de variation de l’énergie enregistrée supérieure à la
-valeur de variation critique; la valeur de variation critique exprimée en
-kilowatt-heure est: m  Un  Imax  10-6, où m est le nombre d’éléments
-de mesure du compteur; Un s’exprime en volt et Imax en ampère.
-
-4.3.3
-
-Pour la surintensité du courant, la valeur limite est de 1,5 %.
-
-10
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-941.251
-
-5
-
-Adéquation
-
-5.1
-
-Au-dessous de la tension de fonctionnement nominale, l’erreur positive du
-compteur ne doit pas dépasser 10 %.
-
-5.2
-
-L’affichage de l’énergie totale doit comporter un nombre suffisant de
-chiffres pour que l’indication ne revienne pas à sa valeur initiale lorsque le
-compteur fonctionne pendant 4000 h à pleine charge (I = Imax, U = Un et
-cos φ = 1); l’affichage ne doit pas pouvoir être remis à zéro en cours
-d’utilisation.
-
-5.3
-
-En cas de coupure de courant dans le circuit, les quantités d’énergie électrique mesurées doivent pouvoir être lues pendant une période d’au moins
-quatre mois.
-
-5.4
-
-Fonctionnement à vide
-Si une tension est appliquée sans qu’un courant ne traverse le circuit, le
-compteur ne doit enregistrer aucune énergie, et ce pour n’importe quelle tension entre 0,8 Un et 1,1 Un.
-
-5.5
-
-Démarrage de la mesure
-Le compteur doit démarrer et continuer à enregistrer à U = Un et cos φ = 1
-(compteur polyphasé avec charges équilibrées) et un courant égal à Ist.
-
-6
-
-Unités de mesure
-L’énergie électrique mesurée doit être indiquée en kilowatt-heure ou en
-mégawatt-heure. Les symboles à utiliser pour ces unités sont «kWh», respectivement «MWh».
-
-11
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
+- L’énergie électrique mesurée doit être indiquée en kilowatt-heure ou en mégawatt-heure. Les symboles à utiliser pour ces unités sont «kWh», respectivement «MWh».
 
 Annexe 2
+
 (art. 4)
 
-Exigences spécifiques applicables aux compteurs d’électricité
-autres que les compteurs d’énergie active
-A
+# Exigences spécifiques applicables aux compteurs d’électricité autres que les compteurs d’énergie active purs
 
-Définitions
-Les définitions applicables sont celles énoncées à l’annexe 1, let. A.
+## A Définitions
 
-B
-1
+- Les définitions applicables sont celles énoncées à l’annexe 1, let. A.
 
-Généralités
-Affichage du résultat
+## B Généralités
 
-1.1
+### 1 Affichage du résultat
 
-S’agissant des instruments de mesure pouvant être lus à distance, il est
-possible de renoncer au système d’affichage prévu à l’annexe 1, ch. 10.5,
-OIMes lorsque les conditions énoncées à l’annexe 1, ch. 10.6, OIMes sont
-remplies.
+- 1.1 S’agissant des instruments de mesure pouvant être lus à distance, il est possible de renoncer au système d’affichage prévu à l’annexe 1, ch. 10.5, OIMes lorsque les conditions énoncées à l’annexe 1, ch. 10.6, OIMes sont remplies.
+- 1.2 S’il est renoncé au système d’affichage prévu à l’annexe 1, ch. 10.5, OIMes, le résultat de mesure avant la lecture à distance est valable en cas de différence pour déterminer le prix à payer.
 
-1.2
+### 2 Marque de conformité
 
-S’il est renoncé au système d’affichage prévu à l’annexe 1, ch. 10.5, OIMes,
-le résultat de mesure avant la lecture à distance est valable en cas de différence pour déterminer le prix à payer.
+- 2.1 La marque de conformité suivante, d’une hauteur minimum de 5 mm, remplace la marque prévue à l’annexe 4, ch. 1.1, OIMes:
 
-2
+[Bild]
 
-Marque de conformité
+- 2.2 Les autres dispositions de l’annexe 4 OIMes sont applicables.
 
-2.1
+## C Exigences spécifiques pour la mesure de l’énergie réactive
 
-La marque de conformité suivante, d’une hauteur minimum de 5 mm, remplace la marque prévue à l’annexe 4, ch. 1.1, OIMes:
+### 1 Classes d’exactitude
 
-2.2
+- Le fabricant doit spécifier la classe d’exactitude du compteur. Les classes d’exactitude pour la mesure de l’énergie réactive sont les suivantes: 3 et 2.
 
-Les autres dispositions de l’annexe 4 OIMes sont applicables.
+### 2 Conditions de fonctionnement nominales
 
-C
-1
+- Le fabricant doit spécifier en particulier les conditions de fonctionnement nominales du compteur suivantes:
+- 2.1 Il doit spécifier les valeurs *f*<sub>n</sub>, *U*<sub>n</sub>, *I*<sub>n</sub> ou *I*<sub>b</sub>,*I*<sub>st</sub>, *I*<sub>min</sub> et *I*<sub>max</sub> qui s’appliquent au compteur. Pour les valeurs de courant spécifiées, le compteur doit satisfaire aux conditions indiquées dans le tableau 1.
 
-Exigences spécifiques pour la mesure de l’énergie réactive
-Classes d’exactitude
-Le fabricant doit spécifier la classe d’exactitude du compteur. Les classes
-d’exactitude pour la mesure de l’énergie réactive sont les suivantes: 3 et 2.
-
-2
-
-Conditions de fonctionnement nominales
-Le fabricant doit spécifier en particulier les conditions de fonctionnement
-nominales du compteur suivantes:
-
-2.1
-
-12
-
-Il doit spécifier les valeurs fn, Un, In ou Ib, Ist, Imin et Imax qui s’appliquent au
-compteur. Pour les valeurs de courant spécifiées, le compteur doit satisfaire
-aux conditions indiquées dans le tableau 1.
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-941.251
 Tableau 1
 
-Classe 3
+|  |  | Classe 3 | Classe 2 |
+|---|---|---|---|
+|  | Compteur à branchement direct |  |  |
+|  | *I*<sub>st</sub> | ≤ 0,01 *I*<sub>b</sub> | ≤ 0,005 *I*<sub>b</sub> |
+|  | Compteur sur transformateur de mesure |  |  |
+|  | *I*<sub>st</sub> | ≤ 0,005 *I*<sub>n</sub> | ≤ 0,003 *I*<sub>n</sub> |
 
-Classe 2
+- 2.2 Il doit en outre indiquer les plages de tension, de fréquence et de facteur de puissance à l’intérieur desquelles le compteur doit satisfaire aux exigences en matière d’erreur maximale tolérée selon le ch. 3 du tableau 2. Ces plages doivent tenir compte des caractéristiques typiques de l’électricité fournie par des systèmes de distribution publics.
+- 2.2.1 Les valeurs de tension et de fréquence doivent au moins se situer dans les limites suivantes:
+- 0,9 *U*<sub>n</sub> ≤ *U*≤ 1,1 *U*<sub>n</sub>;
+- 0,98 *f*<sub>n</sub> ≤ *f*≤ 1,02 *f*<sub>n</sub>.
+- 2.2.2 Pour la mesure de l’énergie réactive, sin*φ* se situe dans les limites de sin*φ*= 1 à sin*φ*= 0,5 inductif et capacitif.
 
-Compteur à branchement direct
-Ist
-≤ 0,01 Ib
+### 3 Erreurs maximales tolérées (EMT)
 
-≤ 0,005 Ib
-
-Compteur sur transformateur de mesure
-Ist
-≤ 0,005 In
-
-≤ 0,003 In
-
-2.2
-
-Il doit en outre indiquer les plages de tension, de fréquence et de facteur de
-puissance à l’intérieur desquelles le compteur doit satisfaire aux exigences
-en matière d’erreur maximale tolérée selon le ch. 3 du tableau 2. Ces plages
-doivent tenir compte des caractéristiques typiques de l’électricité fournie par
-des systèmes de distribution publics.
-
-2.2.1
-
-Les valeurs de tension et de fréquence doivent au moins se situer dans les
-limites suivantes:
-0,9 Un ≤ U ≤ 1,1 Un;
-0,98 fn ≤ f ≤ 1,02 fn.
-
-2.2.2
-
-Pour la mesure de l’énergie réactive, sin φ se situe dans les limites de
-sin φ = 1 à sin φ = 0,5 inductif et capacitif.
-
-3
-
-Erreurs maximales tolérées (EMT)
-
-3.1
-
-Avec U = Un, f = fn, la température nominale, ou, si une telle température
-n’est pas définie, à 23 °C et en l’absence de perturbations, les erreurs maximales tolérées du tableau 2 ne peuvent pas être dépassées.
-Tableau 2: EMT en % dans les conditions de fonctionnement nominales, à
-courant de charge et à température de fonctionnement définis.
-
-13
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
+- 3.1 Avec *U = U*<sub>n</sub>, *f* = *f*<sub>n</sub>, la température nominale, ou, si une telle température n’est pas définie, à 23 °C et en l’absence de perturbations, les erreurs maximales tolérées du tableau 2 ne peuvent pas être dépassées.
+- Tableau 2: EMT en % dans les conditions de fonctionnement nominales, à courant de charge et à température de fonctionnement définis.
 
 Tableau 2
-I
 
-Compteur à branchement direct
+| *I* |  | sin *φ* (inductif <br>ou capacitif) | Valeurs limites en % pour les compteurs de la classe |  |
+|---|---|---|---|---|
+| Compteur à branchement direct | Compteur sur transformateur <br>de mesure |  | 3 | 2 |
+| Compteur monophasé; compteur polyphasé à charges équilibrées |  |  |  |  |
+| 0,05 *I*<sub>b</sub> ≤ *I* < 0,1 *I*<sub>b</sub> | 0,02 *I*<sub>n</sub> ≤ *I* < 0,05 *I*<sub>n</sub> | sin *φ* = 1 | 4,0 | 2,5 |
+| 0,1 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,05 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | sin *φ* = 1 | 3,0 | 2,0 |
+| 0,1 *I*<sub>b</sub> ≤ *I* < 0,2 *I*<sub>b</sub> | 0,05 *I*<sub>n</sub> ≤ *I* < 0,1 *I*<sub>n</sub> | 0,5 ≤ sin *φ* < 1 | 4,0 | 2,5 |
+| 0,2 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,1 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,5 ≤ sin *φ* < 1 | 3,0 | 2,0 |
+| 0,2 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,1 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,25 ≤ sin *φ*≤ 0,5 | 4,0 | 2,5 |
+| Compteur polyphasé fonctionnant à une charge monophasée |  |  |  |  |
+| 0,1 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,05 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | sin *φ* = 1 | 4,0 | 3,0 |
+| 0,2 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,1 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,5 ≤ sin *φ* < 1 | 4,0 | 3,0 |
 
-sin φ (inductif
-ou capacitif)
-Compteur sur transformateur
-de mesure
+- 3.2 Le compteur ne doit pas exploiter les EMT ou favoriser systématiquement l’une des parties.
 
-Valeurs limites en %
-pour les compteurs
-de la classe
-3
+### 4 Effets tolérés des perturbations
 
-2
+- 4.1 Des conditions d’environnement particulières sont applicables pour les compteurs d’électricité. Le compteur doit satisfaire aux conditions d’environnement électromagnétiques E2 et aux exigences supplémentaires des ch. 4.2 et 4.3.
+- 4.2 L’exactitude du compteur ne doit pas être altérée exagérément par les perturbations de longue durée.
+- 4.3 Les perturbations transitoires peuvent provoquer temporairement une dégradation ou perte de fonction ou de résultat du compteur. Après la perturbation, le compteur doit surmonter la dégradation ou perte de fonction ou de résultat et l’exactitude ne doit pas être altérée exagérément.
+- 4.4 Lorsqu’il existe des risques prévisibles élevés liés à la foudre et en cas de prédominance des réseaux d’alimentation aériens, les caractéristiques métrologiques du compteur doivent être protégées.
 
-Compteur monophasé; compteur polyphasé à charges équilibrées
-0,05 Ib ≤ I < 0,1 Ib
-0,02 In ≤ I < 0,05 In
-sin φ = 1
-0,1 Ib ≤ I ≤ Imax
-0,05 In ≤ I ≤ Imax
-sin φ = 1
-0,1 Ib ≤ I < 0,2 Ib
-0,05 In ≤ I < 0,1 In
-0,5 ≤ sin φ < 1
-0,2 Ib ≤ I ≤ Imax
-0,1 In ≤ I ≤ Imax
-0,5 ≤ sin φ < 1
-0,2 Ib ≤ I ≤ Imax
-0,1 In ≤ I ≤ Imax
-0,25 ≤ sin φ ≤ 0,5
+### 5 Adéquation
 
-4,0
-3,0
-4,0
-3,0
-4,0
+- 5.1 Le compteur ne doit pas être influencé exagérément lorsque la tension de fonctionnement s’écarte de la tension de fonctionnement nominale. Si la tension de fonctionnement est nettement inférieure à la tension de fonctionnement nominale, l’erreur positive du compteur ne doit pas dépasser 10 %.
+- 5.2 L’affichage de l’énergie totale doit comporter un nombre suffisant de chiffres pour que l’indication ne revienne pas à sa valeur initiale lorsque le compteur fonctionne pendant 1500 heures à pleine charge; l’affichage ne doit pas pouvoir être mis à zéro en cours d’utilisation. Est considéré comme un fonctionnement à pleine charge: *I = I*<sub>max</sub>,*U = U*<sub>n</sub> et sin *φ =*1.
+- 5.3 En cas de coupure de courant dans le circuit, les quantités d’énergie électrique mesurées doivent pouvoir être lues pendant une période d’au moins quatre mois.
+- 5.4 Fonctionnement à vide
+- Si une tension est appliquée sans qu’un courant ne traverse le circuit, le compteur ne doit enregistrer aucune énergie et ce pour n’importe quelle tension entre 0,8 *U*<sub>n</sub> et 1,1 *U*<sub>n</sub>.
+- 5.5 Démarrage de la mesure
+- Le compteur doit démarrer et continuer à enregistrer à *I* = *I*<sub>st</sub>, *U* = *U*<sub>n</sub> et sin*φ*= 1. Cela vaut pour les compteurs polyphasés à charges équilibrées.
 
-2,5
-2,0
-2,5
-2,0
-2,5
+### 6 Unités de mesure
 
-Compteur polyphasé fonctionnant à une charge monophasée
-0,1 Ib ≤ I ≤ Imax
-0,05 In ≤ I ≤ Imax
-sin φ = 1
-0,2 Ib ≤ I ≤ Imax
-0,1 In ≤ I ≤ Imax
-0,5 ≤ sin φ < 1
+- L’énergie électrique mesurée doit être indiquée en kilovar-heure ou en mégavar-heure. Les symboles à utiliser pour ces unités sont «kvarh», respectivement «Mvarh».
 
-4,0
-4,0
+## D Exigences spécifiques pour la mesure de la puissance
 
-3,0
-3,0
+### 1 Equipement des compteurs de la fonctionnalité de mesure de la puissance
 
-3.2
+- Les compteurs peuvent être équipés de la fonctionnalité de mesure de la puissance pour les types de puissance pour lesquels ils disposent aussi de la fonctionnalité de mesure de l’énergie. Les exigences afférentes à la mesure de l’énergie selon l’annexe 1 et la let. C de la présente annexe sont applicables par analogie aux exigences afférentes à la puissance.
 
-Le compteur ne doit pas exploiter les EMT ou favoriser systématiquement
-l’une des parties.
+### 2 Affichage
 
-4
+- La puissance électrique active mesurée doit être indiquée en watt, en kilowatt ou en mégawatt. Les symboles à utiliser pour ces unités sont «W», «kW», respectivement «MW». La puissance électrique réactive mesurée doit être indiquée en var, en kilovar ou en mégavar. Les symboles à utiliser pour ces unités sont «var», «kvar», respectivement «Mvar».
 
-Effets tolérés des perturbations
+## E Exigences spécifiques afférentes à l’établissement de la courbe de charge
 
-4.1
+### 1 Généralités
 
-Des conditions d’environnement particulières sont applicables pour les
-compteurs d’électricité. Le compteur doit satisfaire aux conditions d’environnement électromagnétiques E2 et aux exigences supplémentaires des
-ch. 4.2 et 4.3.
+- Les compteurs peuvent être équipés de la fonctionnalité d’établissement de la courbe de charge pour les types d’énergie et de puissance pour lesquels ils disposent aussi de la fonctionnalité de la mesure de l’énergie ou de la puissance. Un tel compteur détermine une série de mesures en continu dans des périodes de mesure se suivant de manière ininterrompue et enregistre les valeurs mesurées à la fin de chaque période de mesure. Les exigences afférentes à la mesure de l’énergie correspondante selon l’annexe 1 et la let. C de la présente annexe et à la mesure de la puissance correspondante selon la let. D de la présente annexe sont applicables par analogie à l’établissement de la courbe de charge. Les exigences suivantes doivent également être remplies.
 
-4.2
+### 2 Horloge
 
-L’exactitude du compteur ne doit pas être altérée exagérément par les perturbations de longue durée.
+- 2.1 Le compteur a besoin d’une horloge interne pour produire la période de mesure. La longueur de la période de mesure ne doit pas plus s’écarter de sa valeur de référence que ce qui est adéquat compte tenu de l’état actuel de la technique.
+- 2.2 Les horodatages apposés sur les valeurs de mesure doivent marquer l’ordre dans lequel sont effectuées les mesures. Le compteur, dans la mesure où l’heure de l’appareil est basée sur l’heure légale, doit disposer d’une fonction de synchronisation, qui permet de régler l’heure de l’appareil au maximum une fois par période de mesure. Pour la synchronisation, l’heure de l’appareil peut être modifiée de 30 s au maximum.
+- 2.3 Le réglage de l’heure de l’appareil doit être protégé métrologiquement. Les modifications dépassant 30 s sont considérées comme réglages.
+- 2.4 La valeur réglée de la durée des périodes de mesure doit être protégé métrologiquement. Lorsque l’heure de l’appareil est basée sur l’heure légale, la grille des périodes de mesure ne doit pas être modifiée de manière à ce que des périodes de mesure soient ajoutées ou supprimées.
+- 2.5 Si l’horloge de l’appareil fonctionne avec une tension externe, elle doit disposer d’une réserve, pendant laquelle l’horloge doit continuer de fonctionner sans alimentation de tension externe. Lorsque l’heure de l’appareil est basée sur l’heure légale, le compteur doit reconnaître si la durée d’une interruption de l’alimentation en tension externe a dépassé la réserve garantie. Tout dépassement doit être enregistré.
+- 2.6 Lorsque l’heure de l’appareil est basée sur l’heure légale et qu’elle dévie plus que ce qui est adéquat compte tenu de l’état de la technique, les valeurs mesurées de toutes les périodes de mesure concernées doivent être marquées comme erronées, de même que les valeurs mesurées des périodes de mesure qui ont été sautées à cause d’une synchronisation ou d’un réglage de l’heure de l’appareil. Les valeurs mesurées de périodes de mesure pendant lesquelles l’horloge de l’appareil a été réglée doivent également être marquées comme erronées.
 
-4.3
+### 3 Affichage
 
-Les perturbations transitoires peuvent provoquer temporairement une dégradation ou perte de fonction ou de résultat du compteur. Après la perturbation, le compteur doit surmonter la dégradation ou perte de fonction ou de
-résultat et l’exactitude ne doit pas être altérée exagérément.
+- 3.1 La définition des valeurs de courbe de charge doit être assez grande pour permettre de constater à *I ≥ I*<sub>n</sub> ou *I ≥ I*<sub>b</sub> et *U = U*<sub>n</sub> si les EMT pour la mesure de l’énergie et de la puissance sont respectées pendant une période de mesure. Même à pleine charge, l’affichage ne doit pas revenir à la valeur initiale et il ne doit pas pouvoir être remis à zéro en cours d’utilisation.
+- 3.2 Il doit être possible de choisir et d’afficher les valeurs mesurées de périodes de mesure qui servent de base pour le montant à acquitter. Il doit être possible de choisir et d’afficher des intervalles de décompte plus grands. Il doit surtout être possible d’additionner et d’indiquer les périodes de mesure entre le début et la fin de l’intervalle de décompte, les intervalles répétés pendant la période de décompte et les valeurs mesurées au-dessus d’une valeur limite.
+- 3.3 La somme de toutes les valeurs d’un mesurande doit donner la valeur du registre de somme du même mesurande.
+- 3.4 Le compteur doit afficher l’heure de l’appareil. Si l’heure de l’appareil est basée sur l’heure légale, et si un écart par rapport à l’heure légale est prévu, généralement en heures pleines comme lorsque on utilise toute l’année l’UTC ou l’HEC, cet écart doit être compréhensible pour les profanes ou expliqué dans la notice d’utilisation.
 
-4.4
+## F Exigences spécifiques applicables aux compteurs d’un système de mesure intelligent
 
-Lorsqu’il existe des risques prévisibles élevés liés à la foudre et en cas de
-prédominance des réseaux d’alimentation aériens, les caractéristiques métrologiques du compteur doivent être protégées.
+### 1 Généralités
 
-5
+- Les compteurs utilisés comme éléments d’un système de mesure intelligent selon l’art. 8*a* de l’ordonnance du 14 mars 2008 sur l’approvisionnement en électricité<sup>[^4]</sup> doivent répondre aux exigences prévues par la présente lettre.
 
-Adéquation
+### 2 Mesure de l’énergie
 
-5.1
+- 2.1 Les compteurs doivent être équipés de la fonctionnalité de mesure de l’énergie active prévue à l’annexe 1.
+- 2.2 Les compteurs doivent être équipés de la fonctionnalité de mesure de l’énergie réactive prévue à la let. C de la présente annexe.
 
-Le compteur ne doit pas être influencé exagérément lorsque la tension de
-fonctionnement s’écarte de la tension de fonctionnement nominale. Si la tension de fonctionnement est nettement inférieure à la tension de fonctionnement nominale, l’erreur positive du compteur ne doit pas dépasser 10 %.
+### 3 Établissement de la courbe de charge
 
-14
+- 3.1 Les compteurs doivent être équipés de la fonctionnalité d’établissement de la courbe de charge prévue à la let. E de la présente annexe pour la mesure de l’énergie active et pour la mesure de l’énergie réactive.
+- 3.2 Les courbes de charge selon le ch. 3.1 doivent être établies pour une période de mesure d’une durée de quinze minutes au moins. En outre, des courbes de charge peuvent être établies pour des périodes de mesure différentes.
+- 3.3 Les courbes de charge doivent être enregistrées au moins soixante jours dans les compteurs. Cette disposition s’applique également après une coupure de courant.
 
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
+### 4 Interfaces
 
-941.251
+- Les compteurs doivent être équipés d’au moins deux interfaces, dont une interface réservée à la communication bidirectionnelle avec le système de traitement des données, ainsi qu’une seconde interface permettant au consommateur de lire au moins les valeurs de mesure au moment de leur saisie ainsi que les courbes de charge visées au ch. 3.
 
-5.2
+### 5 Consignation des interruptions de l’approvisionnement en électricité
 
-L’affichage de l’énergie totale doit comporter un nombre suffisant de
-chiffres pour que l’indication ne revienne pas à sa valeur initiale lorsque le
-compteur fonctionne pendant 1500 heures à pleine charge; l’affichage ne
-doit pas pouvoir être mis à zéro en cours d’utilisation. Est considéré comme
-un fonctionnement à pleine charge: I = Imax, U = Un et sin φ = 1.
-
-5.3
-
-En cas de coupure de courant dans le circuit, les quantités d’énergie électrique mesurées doivent pouvoir être lues pendant une période d’au moins
-quatre mois.
-
-5.4
-
-Fonctionnement à vide
-Si une tension est appliquée sans qu’un courant ne traverse le circuit, le
-compteur ne doit enregistrer aucune énergie et ce pour n’importe quelle tension entre 0,8 Un et 1,1 Un.
-
-5.5
-
-Démarrage de la mesure
-Le compteur doit démarrer et continuer à enregistrer à I = Ist, U = Un et
-sin φ = 1. Cela vaut pour les compteurs polyphasés à charges équilibrées.
-
-6
-
-Unités de mesure
-L’énergie électrique mesurée doit être indiquée en kilovar-heure ou en
-mégavar-heure. Les symboles à utiliser pour ces unités sont «kvarh», respectivement «Mvarh».
-
-D
-1
-
-Exigences spécifiques pour la mesure de la puissance
-Equipement des compteurs de la fonctionnalité de mesure
-de la puissance
-Les compteurs peuvent être équipés de la fonctionnalité de mesure de la
-puissance pour les types de puissance pour lesquels ils disposent aussi de la
-fonctionnalité de mesure de l’énergie. Les exigences afférentes à la mesure
-de l’énergie selon l’annexe 1 et la let. C de la présente annexe sont applicables par analogie aux exigences afférentes à la puissance.
-
-2
-
-Affichage
-La puissance électrique active mesurée doit être indiquée en watt, en kilowatt ou en mégawatt. Les symboles à utiliser pour ces unités sont «W»,
-«kW», respectivement «MW». La puissance électrique réactive mesurée doit
-être indiquée en var, en kilovar ou en mégavar. Les symboles à utiliser pour
-ces unités sont «var», «kvar», respectivement «Mvar».
-
-15
-
-941.251
-
-E
-1
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-Exigences spécifiques afférentes à l’établissement de la courbe
-de charge
-Généralités
-Les compteurs peuvent être équipés de la fonctionnalité d’établissement de
-la courbe de charge pour les types d’énergie et de puissance pour lesquels ils
-disposent aussi de la fonctionnalité de la mesure de l’énergie ou de la puissance. Un tel compteur détermine une série de mesures en continu dans des
-périodes de mesure se suivant de manière ininterrompue et enregistre les
-valeurs mesurées à la fin de chaque période de mesure. Les exigences afférentes à la mesure de l’énergie correspondante selon l’annexe 1 et la let. C
-de la présente annexe et à la mesure de la puissance correspondante selon la
-let. D de la présente annexe sont applicables par analogie à l’établissement
-de la courbe de charge. Les exigences suivantes doivent également être remplies.
-
-2
-
-Horloge
-
-2.1
-
-Le compteur a besoin d’une horloge interne pour produire la période de
-mesure. La longueur de la période de mesure ne doit pas plus s’écarter de sa
-valeur de référence que ce qui est adéquat compte tenu de l’état actuel de la
-technique.
-
-2.2
-
-Les horodatages apposés sur les valeurs de mesure doivent marquer l’ordre
-dans lequel sont effectuées les mesures. Le compteur, dans la mesure où
-l’heure de l’appareil est basée sur l’heure légale, doit disposer d’une fonction de synchronisation, qui permet de régler l’heure de l’appareil au maximum une fois par période de mesure. Pour la synchronisation, l’heure de
-l’appareil peut être modifiée de 30 s au maximum.
-
-2.3
-
-Le réglage de l’heure de l’appareil doit être protégé métrologiquement. Les
-modifications dépassant 30 s sont considérées comme réglages.
-
-2.4
-
-La valeur réglée de la durée des périodes de mesure doit être protégé métrologiquement. Lorsque l’heure de l’appareil est basée sur l’heure légale, la
-grille des périodes de mesure ne doit pas être modifiée de manière à ce que
-des périodes de mesure soient ajoutées ou supprimées.
-
-2.5
-
-Si l’horloge de l’appareil fonctionne avec une tension externe, elle doit
-disposer d’une réserve, pendant laquelle l’horloge doit continuer de fonctionner sans alimentation de tension externe. Lorsque l’heure de l’appareil
-est basée sur l’heure légale, le compteur doit reconnaître si la durée d’une interruption de l’alimentation en tension externe a dépassé la réserve garantie.
-Tout dépassement doit être enregistré.
-
-2.6
-
-Lorsque l’heure de l’appareil est basée sur l’heure légale et qu’elle dévie
-plus que ce qui est adéquat compte tenu de l’état de la technique, les valeurs
-mesurées de toutes les périodes de mesure concernées doivent être marquées
-comme erronées, de même que les valeurs mesurées des périodes de mesure
-qui ont été sautées à cause d’une synchronisation ou d’un réglage de l’heure
-
-16
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-941.251
-
-de l’appareil. Les valeurs mesurées de périodes de mesure pendant lesquelles
-l’horloge de l’appareil a été réglée doivent également être marquées comme
-erronées.
-
-3
-
-Affichage
-
-3.1
-
-La définition des valeurs de courbe de charge doit être assez grande pour
-permettre de constater si les EMT pour la mesure de l’énergie et de la puissance sont respectées pendant une période de mesure. Même à pleine charge,
-l’affichage ne doit pas revenir à la valeur initiale et il ne doit pas pouvoir
-être remis à zéro en cours d’utilisation.
-
-3.2
-
-Il doit être possible de choisir et d’afficher les valeurs mesurées de périodes
-de mesure qui servent de base pour le montant à acquitter. Il doit être possible de choisir et d’afficher des intervalles de décompte plus grands. Il doit
-surtout être possible d’additionner et d’indiquer les périodes de mesure entre
-le début et la fin de l’intervalle de décompte, les intervalles répétés pendant
-la période de décompte et les valeurs mesurées au-dessus d’une valeur
-limite.
-
-3.3
-
-La somme de toutes les valeurs d’un mesurande doit donner la valeur du
-registre de somme du même mesurande.
-
-3.4
-
-Le compteur doit afficher l’heure de l’appareil. Si l’heure de l’appareil est
-basée sur l’heure légale, et si un écart par rapport à l’heure légale est prévu,
-généralement en heures pleines comme lorsque on utilise toute l’année
-l’UTC ou l’HEC, cet écart doit être compréhensible pour les profanes ou
-expliqué dans la notice d’utilisation.
-
-17
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
+- 5.1 Les compteurs doivent enregistrer et consigner les interruptions de l’approvisionnement en électricité.
+- 5.2 Il y a interruption lorsque la valeur efficace d’une tension entre phases au moins, établie sur une période de la tension d’alimentation, est inférieure à un seuil de 10 V maximum, durant au moins une seconde consécutive.
 
 Annexe 3
+
 (art. 8)
 
-Exigences spécifiques afférentes aux transformateurs de mesure
-A
+# Exigences spécifiques afférentes aux transformateurs de mesure
 
-Définitions
-1.
+## A Définitions
 
-Tension la plus élevée pour le matériel Um: La valeur efficace la plus
-élevée de la tension entre phases pour laquelle le matériel est spécifié
-en ce qui concerne notamment son isolement.
-2. Courant primaire Ip: Courant qui traverse l’enroulement primaire d’un
-transformateur de courant.
-3. Courant secondaire Is: Courant qui traverse l’enroulement secondaire
-d’un transformateur de courant lorsqu’un courant passe dans l’enroulement primaire.
-4. Courant primaire assigné Ipr: Valeur du courant primaire d’après
-laquelle sont déterminées les caractéristiques de fonctionnement d’un
-transformateur de courant.
-5. Courant secondaire assigné Isr: Valeur du courant secondaire d’après
-laquelle sont déterminées les caractéristiques de fonctionnement d’un
-transformateur de courant.
-6. Tension primaire Up: Tension qui est appliquée à l’enroulement primaire d’un transformateur de tension.
-7. Tension secondaire Us: Tension qui apparaît aux bornes de l’enroulement secondaire d’un transformateur de tension lorsqu’une tension est
-appliquée à l’enroulement primaire.
-8. Tension primaire assignée Upr: Valeur de la tension primaire d’après
-laquelle sont déterminées les conditions de fonctionnement d’un transformateur de tension.
-9. Tension primaire assignée Usr: Valeur de la tension secondaire d’après
-laquelle sont déterminées les conditions de fonctionnement d’un transformateur de tension.
-10. Rapport de transformation k: Rapport entre la tension primaire et la
-tension secondaire d’un transformateur de tension. Rapport entre le
-courant primaire et le courant secondaire d’un transformateur de courant.
-11. Déphasage φ: Différence de phase entre la tension primaire et la tension secondaire d’un transformateur de tension. Différence de phase
-entre le courant primaire et le courant secondaire d’un transformateur
-de courant.
-12. Puissance de sortie assignée Sr: Valeur de la puissance apparente à un
-facteur de puissance spécifié que le transformateur peut fournir au circuit secondaire à la tension ou au courant secondaire assigné lorsqu’il
-est raccordé à sa charge assignée.
+- 1. *Tension la plus élevée pour le matériel U*<sub>m</sub>*:* La valeur efficace la plus élevée de la tension entre phases pour laquelle le matériel est spécifié en ce qui concerne notamment son isolement.
+- 2. *Courant primaire I*<sub>p</sub>*:*Courant qui traverse l’enroulement primaire d’un transformateur de courant.
+- 3. *Courant secondaire I*<sub>s</sub>*:* Courant qui traverse l’enroulement secondaire d’un transformateur de courant lorsqu’un courant passe dans l’enroulement primaire.
+- 4. *Courant primaire assigné I*<sub>pr</sub>*:* Valeur du courant primaire d’après laquelle sont déterminées les caractéristiques de fonctionnement d’un transformateur de courant.
+- 5. *Courant secondaire assigné I*<sub>sr</sub>*:* Valeur du courant secondaire d’après laquelle sont déterminées les caractéristiques de fonctionnement d’un transformateur de courant.
+- 6. *Tension primaire U*<sub>p</sub>*:*Tension qui est appliquée à l’enroulement primaire d’un transformateur de tension.
+- 7. *Tension secondaire U*<sub>s</sub>*:* Tension qui apparaît aux bornes de l’enroulement secondaire d’un transformateur de tension lorsqu’une tension est appliquée à l’enroulement primaire.
+- 8. *Tension primaire assignée U*<sub>pr</sub>*:* Valeur de la tension primaire d’après laquelle sont déterminées les conditions de fonctionnement d’un transformateur de tension.
+- 9. *Tension primaire assignée U*<sub>sr</sub>*:* Valeur de la tension secondaire d’après laquelle sont déterminées les conditions de fonctionnement d’un transformateur de tension.
+- 10. *Rapport de transformation k:* Rapport entre la tension primaire et la tension secondaire d’un transformateur de tension. Rapport entre le courant primaire et le courant secondaire d’un transformateur de courant.
+- 11. *Déphasage φ:* Différence de phase entre la tension primaire et la tension secondaire d’un transformateur de tension. Différence de phase entre le courant primaire et le courant secondaire d’un transformateur de courant.
+- 12. *Puissance de sortie assignée S*<sub>r</sub>*:* Valeur de la puissance apparente à un facteur de puissance spécifié que le transformateur peut fournir au circuit secondaire à la tension ou au courant secondaire assigné lorsqu’il est raccordé à sa charge assignée.
+- 13. *Fréquence assignée f*<sub>R</sub>*:* Valeur de la fréquence sur laquelle sont basées les exigences de la présente annexe.
 
-18
+## B Exigences spécifiques
 
-941.251
+### 1 Classes d’exactitude
 
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
+- 1.1 Les classes d’exactitude pour les transformateurs de courant sont définies comme suit:
+- 0,5 0,5 S 0,2 0,2 S 0,1
+- 1.2 Les classes d’exactitude pour les transformateurs de tension sont définies comme suit:
+- 0,5 0,2 0,1
+- 1.3 Le fabricant doit faire mention de la classe d’exactitude. Si le transformateur comporte plusieurs enroulements, le fabricant doit indiquer pour chaque enroulement la classe d’exactitude correspondante ainsi que la correspondance univoque aux points de connexion. Les transformateurs peuvent disposer d’enroulements supplémentaires qui ne satisfont pas aux exigences de la présente ordonnance, dans la mesure où il est aisément reconnaissable que ces enroulements supplémentaires ne sont pas destinés à être branchés à un compteur d’électricité selon l’art. 2, al. 1, let. a.
 
-13. Fréquence assignée fR: Valeur de la fréquence sur laquelle sont basées
-les exigences de la présente annexe.
+### 2 Conditions de fonctionnement pour les transformateurs de courant
 
-B
-1
+- 2.1 Le fabricant doit spécifier les conditions de fonctionnement nominales pour lesquelles le transformateur est dimensionné. En particulier, les courants assignés primaires et secondaires (*I*<sub>pr</sub>, *I*<sub>sr</sub>), la puissance de sortie assignée (*S*<sub>r</sub>), la fréquence assignée (*f*<sub>R</sub>) et la classe d’exactitude doivent être visibles ou déterminables par un seul calcul dans l’une des quatre opérations de base. Le facteur de puissance spécifié doit être facilement déterminable.
+- 2.2 Le fabricant doit indiquer les conditions de fonctionnement sous lesquelles le transformateur de courant doit respecter les EMT définies au ch. 4.
+- 2.3
+  Pour l’intensité de courant primaire *I*<sub>pr</sub>, la plage de fonctionnement des transformateurs est limitée comme suit:
+  - a. transformateurs de courant des classes 0,5, 0,2 et 0,1: par la valeur minimale *I*<sub>min</sub> d’au maximum 5 % *I*<sub>pr</sub> et par la valeur maximale *I*<sub>max</sub> d’au minimum 120 % *I*<sub>pr</sub>, avec *I*<sub>max</sub> qui ne doit toutefois pas dépasser 6 kA;
+  - b. transformateurs de courant des classes 0,5 S et 0,2 S: par la valeur minimale *I*<sub>min</sub> d’au maximum 1 % *I*<sub>pr</sub> et par la valeur maximale *I*<sub>max</sub> d’au minimum 120 % *I*<sub>pr</sub>, avec *I*<sub>max</sub> qui ne doit toutefois pas dépasser 6 kA.
+- 2.4 Pour la puissance de sortie, la plage de fonctionnement des transformateurs de courant est limitée par la valeur minimale d’au maximum 25 % *S*<sub>r</sub> ou bien 1 VA, dans la mesure où 25 % *S*<sub>r</sub> est plus petite que 1 VA, et par la valeur maximale d’au minimum 100 % *S*<sub>r</sub>.
 
-Exigences spécifiques
-Classes d’exactitude
+### 3 Conditions de fonctionnement pour les transformateurs de tension
 
-1.1
+- 3.1 Le fabricant doit spécifier les conditions de fonctionnement nominales pour lesquelles le transformateur est dimensionné. En particulier, les tensions assignées primaires et secondaires (*U*<sub>pr</sub>,*U*<sub>sr</sub>), la puissance assignée (*S*<sub>r</sub>), la fréquence assignée (*f*<sub>R</sub>) et la classe d’exactitude doivent être visibles ou déterminables par un seul calcul exécuté dans l’une des quatre opérations mathématiques de base. Le facteur de puissance spécifié doit être facilement déterminable.
+- 3.2 Le fabricant doit spécifier les conditions de fonctionnement à l’intérieur desquelles le transformateur de tension doit satisfaire les erreurs maximales tolérées définies au ch. 4.
+- 3.3 Pour la tension primaire*U*<sub>p</sub>, la plage de fonctionnement du transformateur de tension est limitée par la valeur minimale *U*<sub>min</sub> d’au maximum 80 % *U*<sub>pr</sub> et par la valeur maximale *U*<sub>max</sub> d’au minimum 120 % *U*<sub>pr</sub>, qui ne doit toutefois pas dépasser *U*<sub>m</sub>.
+- 3.4 Pour la puissance de sortie, la plage de fonctionnement du transformateur de tension est limitée par la valeur minimale d’au maximum 25 % *S*<sub>r</sub> et par la valeur maximale d’au minimum 100 % *S*<sub>r</sub>.
 
-Les classes d’exactitude pour les transformateurs de courant sont définies
-comme suit:
-0,5
+### 4 Erreurs maximales tolérées (EMT)
 
-1.2
+- 4.1 Les transformateurs de courant doivent respecter les EMT des tableaux 1 et 2 correspondant à leur classe d’exactitude.
 
-0,5 S
-
-0,2
-
-0,2 S
-
-0,1
-
-Les classes d’exactitude pour les transformateurs de tension sont définies
-comme suit:
-0,5
-
-0,2
-
-0,1
-
-1.3
-
-Le fabricant doit faire mention de la classe d’exactitude. Si le transformateur
-comporte plusieurs enroulements, le fabricant doit indiquer pour chaque enroulement la classe d’exactitude correspondante ainsi que la correspondance
-univoque aux points de connexion. Les transformateurs peuvent disposer
-d’enroulements supplémentaires qui ne satisfont pas aux exigences de la
-présente ordonnance, dans la mesure où il est aisément reconnaissable que
-ces enroulements supplémentaires ne sont pas destinés à être branchés à un
-compteur d’électricité selon l’art. 2, al. 1, let. a.
-
-2
-
-Conditions de fonctionnement pour les transformateurs
-de courant
-
-2.1
-
-Le fabricant doit spécifier les conditions de fonctionnement nominales pour
-lesquelles le transformateur est dimensionné. En particulier, les courants
-assignés primaires et secondaires (Ipr, Isr), la puissance de sortie assignée
-(Sr), la fréquence assignée (fR) et la classe d’exactitude doivent être visibles
-ou déterminables par un seul calcul dans l’une des quatre opérations de base.
-Le facteur de puissance spécifié doit être facilement déterminable.
-
-2.2
-
-Le fabricant doit indiquer les conditions de fonctionnement sous lesquelles
-le transformateur de courant doit respecter les EMT définies au ch. 4.
-
-2.3
-
-Pour l’intensité de courant primaire Ipr, la plage de fonctionnement des
-transformateurs est limitée comme suit:
-a. transformateurs de courant des classes 0,5, 0,2 et 0,1: par la valeur
-minimale Imin d’au maximum 5 % Ipr et par la valeur maximale Imax
-d’au minimum 120 % Ipr, avec Imax qui ne doit toutefois pas dépasser
-6 kA;
-b. transformateurs de courant des classes 0,5 S et 0,2 S: par la valeur
-minimale Imin d’au maximum 1 % Ipr et par la valeur maximale Imax
-d’au minimum 120 % Ipr, avec Imax qui ne doit toutefois pas dépasser
-6 kA.
-
-19
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-2.4
-
-Pour la puissance de sortie, la plage de fonctionnement des transformateurs
-de courant est limitée par la valeur minimale d’au maximum 25 % Sr ou bien
-1 VA, dans la mesure où 25 % Sr est plus petite que 1 VA, et par la valeur
-maximale d’au minimum 100 % Sr.
-
-3
-
-Conditions de fonctionnement pour les transformateurs
-de tension
-
-3.1
-
-Le fabricant doit spécifier les conditions de fonctionnement nominales pour
-lesquelles le transformateur est dimensionné. En particulier, les tensions assignées primaires et secondaires (Upr, Usr), la puissance assignée (Sr), la fréquence assignée (fR) et la classe d’exactitude doivent être visibles ou déterminables par un seul calcul exécuté dans l’une des quatre opérations
-mathématiques de base. Le facteur de puissance spécifié doit être facilement
-déterminable.
-
-3.2
-
-Le fabricant doit spécifier les conditions de fonctionnement à l’intérieur
-desquelles le transformateur de tension doit satisfaire les erreurs maximales
-tolérées définies au ch. 4.
-
-3.3
-
-Pour la tension primaire Up, la plage de fonctionnement du transformateur
-de tension est limitée par la valeur minimale Umin d’au maximum 80 % Upr
-et par la valeur maximale Umax d’au minimum 120 % Upr, qui ne doit toutefois pas dépasser Um.
-
-3.4
-
-Pour la puissance de sortie, la plage de fonctionnement du transformateur de
-tension est limitée par la valeur minimale d’au maximum 25 % Sr et par la
-valeur maximale d’au minimum 100 % Sr.
-
-4
-
-Erreurs maximales tolérées (EMT)
-
-4.1
-
-Les transformateurs de courant doivent respecter les EMT des tableaux 1 et
-2 correspondant à leur classe d’exactitude.
 Tableau 1
 
-Plage de courant
-
-EMT pour le rapport de
-transformation k en %
-
-EMT pour le déphasage φ en
-minutes
-
-classe
-
-classe
-
-0,5 S
-
-0,2 S
-
-0,5 S
-
-0,2 S
-
-Imin ≤ Ip < 5 % In
-5 % In ≤ Ip < 20 % In
-
-1,5
-0,75
-
-0,75
-0,35
-
-90
-45
-
-30
-15
-
-20 % In ≤ Ip ≤ Imax
-
-0,5
-
-0,2
-
-30
-
-10
-
-20
-
-941.251
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
+| Plage de courant | EMT pour le rapport de <br>transformation *k* en % |  | EMT pour le déphasage *φ* en minutes |  |
+|---|---|---|---|---|
+|  | classe |  | classe |  |
+|  | 0,5 S | 0,2 S | 0,5 S | 0,2 S |
+| *I*<sub>min</sub> ≤ *I*<sub>p</sub> < 5 % *I*<sub>n</sub> | 1,5 | 0,75 | 90 | 30 |
+| 5 % *I*<sub>n</sub> ≤ *I*<sub>p</sub> < 20 % *I*<sub>n</sub> | 0,75 | 0,35 | 45 | 15 |
+| 20 % *I*<sub>n</sub> ≤ *I*<sub>p</sub> ≤ *I*<sub>max</sub> | 0,5 | 0,2 | 30 | 10 |
 
 Tableau 2
-Plage de courant
 
-Imin ≤ Ip < 20 % In
-20 % In ≤ Ip < 100 % In
-100 % In ≤ Ip ≤ Imax
+| Plage de courant | EMT pour le rapport <br>de transformation *k* en % |  |  | EMT pour le déphasage *φ* en minutes |  |  |
+|---|---|---|---|---|---|---|
+|  | classe |  |  | classe |  |  |
+|  | 0,5 | 0,2 | 0,1 | 0,5 | 0,2 | 0,1 |
+| *I*<sub>min</sub> ≤ *I*<sub>p</sub> < 20 % *I*<sub>n</sub> | 1,5 | 0,75 | 0,4 | 90 | 30 | 15 |
+| 20 % *I*<sub>n</sub> ≤ *I*<sub>p</sub> < 100 % *I*<sub>n</sub> | 0,75 | 0,35 | 0,2 | 45 | 15 | 8 |
+| 100 % *I*<sub>n</sub> ≤ *I*<sub>p</sub> ≤ *I*<sub>max</sub> | 0,5 | 0,2 | 0,1 | 30 | 10 | 5 |
 
-4.2
+- 4.2 Les transformateurs de tension doivent respecter les EMT du tableau 3 correspondant à leur classe d’exactitude
 
-EMT pour le rapport
-de transformation k en %
-
-EMT pour le déphasage φ en
-minutes
-
-classe
-
-classe
-
-0,5
-
-0,2
-
-0,1
-
-0,5
-
-0,2
-
-0,1
-
-1,5
-0,75
-0,5
-
-0,75
-0,35
-0,2
-
-0,4
-0,2
-0,1
-
-90
-45
-30
-
-30
-15
-10
-
-15
-8
-5
-
-Les transformateurs de tension doivent respecter les EMT du tableau 3
-correspondant à leur classe d’exactitude
 Tableau 3
 
-Plage de tension
+| Plage de tension | EMT pour le rapport <br>de transformation *k* en % |  |  | EMT pour le déphasage *φ*en minutes |  |  |
+|---|---|---|---|---|---|---|
+|  | classe |  |  | classe |  |  |
+|  | 0,5 | 0,2 | 0,1 | 0,5 | 0,2 | 0,1 |
+| *U*<sub>min</sub> ≤ *U*<sub>p</sub> ≤ *U*<sub>max</sub> | 0,5 | 0,2 | 0,1 | 20 | 10 | 5 |
 
-EMT pour le rapport
-de transformation k en %
+### 5 Effet toléré des perturbations
 
-EMT pour le déphasage φ
-en minutes
+- 5.1 L’exactitude du transformateur ne doit pas être influencée plus que ce qui est adéquat compte tenu de l’état de la technique par des perturbations de longue durée.
+- 5.2 Les perturbations transitoires peuvent provoquer temporairement une dégradation ou perte de fonction ou de résultat. Après la perturbation, le compteur doit surmonter la dégradation ou perte de fonction, et l’exactitude ne doit pas être plus affectée que ce qui est adéquat compte tenu de l’état de la technique.
 
-classe
+### 6 Adéquation
 
-Umin ≤ Up ≤ Umax
+- Le transformateur doit être conçu de manière à pouvoir être branché à un compteur qui satisfait aux exigences de la présente ordonnance et qui a été mis légalement sur le marché ou qui va l’être de façon imminente.
 
-classe
+### 7 Désignation
 
-0,5
+- 7.1 Toutes les données nécessaires à l’identification et à la caractérisation du transformateur doivent figurer sur le transformateur de manière indélébile, claire et intransférable.
+- 7.2 Les points de connexion du transformateur doivent être indiquées de manière durable et univoque.
 
-0,2
-
-0,1
-
-0,5
-
-0,2
-
-0,1
-
-0,5
-
-0,2
-
-0,1
-
-20
-
-10
-
-5
-
-5
-
-Effet toléré des perturbations
-
-5.1
-
-L’exactitude du transformateur ne doit pas être influencée plus que ce qui est
-adéquat compte tenu de l’état de la technique par des perturbations de
-longue durée.
-
-5.2
-
-Les perturbations transitoires peuvent provoquer temporairement une dégradation ou perte de fonction ou de résultat. Après la perturbation, le compteur
-doit surmonter la dégradation ou perte de fonction, et l’exactitude ne doit pas
-être plus affectée que ce qui est adéquat compte tenu de l’état de la technique.
-
-6
-
-Adéquation
-Le transformateur doit être conçu de manière à pouvoir être branché à un
-compteur qui satisfait aux exigences de la présente ordonnance et qui a été
-mis légalement sur le marché ou qui va l’être de façon imminente.
-
-21
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-7
-
-Désignation
-
-7.1
-
-Toutes les données nécessaires à l’identification et à la caractérisation du
-transformateur doivent figurer sur le transformateur de manière indélébile,
-claire et intransférable.
-
-7.2
-
-Les points de connexion du transformateur doivent être indiquées de
-manière durable et univoque.
-
-22
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-941.251
 Annexe 4
+
 (art. 6, al. 3)
 
-Procédure de contrôle statistique pour les compteurs d’électricité
-A
+# Procédure de contrôle statistique pour les compteurs d’électricité
 
-Définitions
-1.
+## A Définitions
 
-Lot: le nombre de compteurs homogènes qui est contrôlé au moyen de
-la procédure de contrôle statistique.
+- 1. *Lot:* le nombre de compteurs homogènes qui est contrôlé au moyen de la procédure de contrôle statistique.
+- 2. *Echantillon:* le sous-ensemble d’un lot qui est choisi pour être contrôlé par sondage.
 
-2.
+## B Exigences applicables aux lots
 
-Echantillon: le sous-ensemble d’un lot qui est choisi pour être contrôlé
-par sondage.
+- Les compteurs sont réunis pour former un lot selon les critères suivants:
+- 1 Un lot peut compter au maximum 5000 compteurs.
+- 2 Un lot ne peut contenir que des compteurs du même type, avec la même classe d’exactitude et la même plage de fonctionnement, provenant de deux années de fabrication consécutives au plus. Des compteurs de deux années de fabrication consécutives ne sont admis que lorsque le nombre de compteurs du lot fabriqués dans l’une des deux années n’est pas supérieur à 1000.
+- 3 Des combinaisons de compteurs différents ne sont pas autorisées à l’intérieur d’un même lot. Seules sont autorisées des différences de peu d’importance qui ne peuvent pas avoir d’influence sur le résultat du contrôle d’un échantillon.
+- 4 Un lot peut contenir des compteurs appartenant à plusieurs utilisateurs. Tous les utilisateurs au sein d’un lot sont concernés de manière solidaire par le résultat du contrôle par échantillonnage et par les mesures éventuelles. Les engagements visés à la let. D, ch. 5 notamment, ne peuvent être honorés qu’avec l’assentiment de tous les utilisateurs.
+- 5 METAS édicte des directives fixant les modalités administratives concernant en particulier l’annonce, la désignation, la gestion et les mutations de lots, ainsi que l’organisation des contrôles par échantillonnage et l’annonce des résultats des contrôles.
 
-B
+## C Préparation du contrôle par échantillonnage
 
-Exigences applicables aux lots
+- 1 L’utilisateur qui veut annoncer de nouveaux compteurs pour la procédure de contrôle statistique doit le faire jusqu’au 30 juin de la quatrième année qui suit la fabrication de la majorité des compteurs annoncés. Le premier contrôle par échantillonnage a lieu cinq ans après l’année de fabrication de la majorité des compteurs contenus dans le lot. Par la suite, les contrôles par échantillonnage sont effectués tous les cinq ans.
+- 2 Les lots sont administrés par METAS ou par un laboratoire de vérification habilité. METAS ou un laboratoire de vérification habilité tire les échantillons, basé sur les listes des lots, au cours du second semestre de l’année qui précède le contrôle par échantillonnage. Si le lot est administré par un laboratoire de vérification habilité celui-ci soumet la liste du lot à METAS. Le tirage des échantillons doit être effectué selon une procédure approuvée par METAS. Sont tirés deux échantillons de 46 compteurs par échantillon, dont six par échantillon servent de compteurs de réserve. Les compteurs de réserve ne peuvent être contrôlés que dans les cas exceptionnels définis à la let. E, ch. 2 et 3.
+- 3 L’utilisateur doit mettre à disposition le premier échantillon dans les quatre mois à compter de la notification du tirage des échantillons. Le deuxième échantillon doit, dans la mesure où cela est nécessaire selon la let. D, ch. 3, être mis à disposition dans les deux mois à compter de la notification des résultats du contrôle du premier échantillon. Si l’utilisateur décide de mettre à disposition le deuxième échantillon indépendamment des résultats du contrôle du premier échantillon, il doit mettre à disposition les deux échantillons dans les six mois à compter de la notification du tirage des échantillons.
 
-1
+## D Exigences applicables aux échantillons
 
-Un lot peut compter au maximum 5000 compteurs.
+- 1 Dans un premier temps, METAS ou un laboratoire de vérification habilité contrôle les 40 compteurs du premier échantillon. Les exigences applicables aux échantillons sont considérées comme remplies si au maximum un compteur ne remplie pas les exigences définies aux annexes 1 et 2.
+- 2 Si plus de quatre compteurs du premier échantillon ne remplissent pas les exigences définies aux annexes 1 et 2, tous les compteurs du lot doivent être mis hors service selon la let. F, ch. 2.
+- 3 Si deux, trois ou quatre compteurs du premier échantillon ne remplissent pas les exigences, les 40 compteurs du deuxième échantillon sont aussi contrôlés. Si plus de quatre compteurs des deux échantillons ne remplissent pas les exigences définies aux annexes 1 et 2, tous les compteurs du lot doivent être mis hors service selon la let. F, ch. 2.
+- 4 METAS peut ordonner des contrôles et investigations supplémentaires si des déviations par rapport au comportement normal des compteurs sont suspectées, notamment si on suppose pour certains types, certaines années de construction ou certains lots, que des compteurs de l’échantillon ne sont pas représentatifs pour tous les compteurs en service du lot concerné. METAS peut exclure certains types, années de construction ou lots de la procédure de contrôle statistique.
+- 5 Il peut être renoncé à l’exécution de contrôles selon les ch. 1 et 3 lorsque l’utilisateur s’engage, dans les délais prévus pour la mise à disposition des compteurs selon la let. C, ch. 3, à mettre hors service tous les compteurs du lot concerné selon la let. F, ch. 2.
 
-2
+## E Exécution du contrôle par échantillonnage
 
-Un lot ne peut contenir que des compteurs du même type, avec la même
-classe d’exactitude et la même plage de fonctionnement, provenant de deux
-années de fabrication consécutives au plus. Des compteurs de deux années
-de fabrication consécutives ne sont admis que lorsque le nombre de compteurs du lot fabriqués dans l’une des deux années n’est pas supérieur à 1000.
+- 1 Les compteurs de l’échantillon sont contrôlés à l’état plombé.
+- 2 Les compteurs portant des signes évidents de détérioration n’ont pas besoin d’être contrôlés. Ils doivent toutefois être signalés à METAS en indiquant la nature de la détérioration. METAS peut autoriser l’utilisation de compteurs de réserve.
+- Ne sont considérées comme évidentes que les détériorations décelables par des profanes sans moyen auxiliaire et sans démontage de pièces telles que dégâts d’incendie, dégâts d’eau, panne électronique durable ou défectuosité signalée par le compteur d’une telle manière qu’un profane puisse la déceler sans connaissance préalable de la notice d’utilisation.
+- 3 Si un compteur est introuvable ou non démontable l’utilisateur doit le signaler au laboratoire de vérification habilité en indiquant l’adresse d’installation du compteur. Si le lot correspondant est administré par METAS le compteur doit être signalé à METAS.
+- METAS peut fixer, pour un cas particulier, comment un compteur introuvable ou non démontable est compté lors de l’évaluation définie à la let. D, ch. 1 à 3. Il peut autoriser le recours à des compteurs de réserve.
+- 4 Les contrôles doivent être achevés au plus tard à la fin octobre de l’année du contrôle. Si le lot est administré par un laboratoire de vérification habilité celui-ci transmet les résultats du contrôle à METAS immédiatement après le contrôle de l’échantillon.
+- 5 Dans un délai de deux mois à partir de la réception des résultats du contrôle, METAS décide de la suite de la procédure. Jusqu’à la libération du lot par METAS, toute intervention sur les compteurs de l’échantillon est interdite et les plombs de scellage des compteurs de l’échantillon ne doivent pas être brisés. Pendant cette période, les compteurs restent à la disposition de METAS. METAS peut procéder à d’autres investigations soit en mandatant un laboratoire de vérification, soit en les exécutant lui-même.
+- 6 Si l’échantillon remplit les exigences, le lot est libéré par METAS dans la mesure où d’éventuels contrôles et investigations supplémentaires selon la let. D, ch. 4 n’ont pas relevé que le type, les années de construction représentées dans le lot ou le lot doivent être exclus de la procédure de contrôle statistique. La libération se fait par écrit.
+- 7 Les compteurs de l’échantillon qui ne remplissent pas les exigences doivent être réparés ou retirés de la circulation.
+- 8 L’utilisateur ne peut réviser les compteurs appartenant à des lots existants qu’avec une autorisation de METAS et que sur la base d’un programme approuvé par METAS.
 
-3
+## F Validité de la vérification
 
-Des combinaisons de compteurs différents ne sont pas autorisées à l’intérieur d’un même lot. Seules sont autorisées des différences de peu d’importance qui ne peuvent pas avoir d’influence sur le résultat du contrôle d’un
-échantillon.
+- 1 Si METAS libère le lot conformément à la let. E, ch. 6, les compteurs du lot libéré sont considérés comme vérifiés pour les cinq prochaines années, dans la mesure où ils restent soumis à la procédure de contrôle statistique.
+- 2 Lorsque les échantillons ne remplissent pas les exigences ou lorsqu’il est renoncé aux contrôles visés à la let. D, ch. 5, tous les compteurs du lot concerné doivent être mis hors service jusqu’à la fin de l’année suivant l’année du contrôle au plus tard.
+- 3 Une nouvelle mise sur le marché de compteurs retirés de la circulation requiert une vérification selon l’annexe 7, ch. 1, OIMes.
+- 4 Pour les compteurs qui malgré la prolongation de la validité de leur vérification selon le ch. 1 doivent être remplacés ou dont les lots sont supprimés, METAS peut décider, sur demande de l’utilisateur, que ces compteurs sont considérés comme vérifiés pour une durée maximum de cinq ans. Ces compteurs ne peuvent alors plus être admis dans la procédure de contrôle statistique.
 
-4
+## G Procédures équivalentes
 
-Un lot peut contenir des compteurs appartenant à plusieurs utilisateurs. Tous
-les utilisateurs au sein d’un lot sont concernés de manière solidaire par le
-résultat du contrôle par échantillonnage et par les mesures éventuelles. Les
-engagements visés à la let. D, ch. 5 notamment, ne peuvent être honorés
-qu’avec l’assentiment de tous les utilisateurs.
+- METAS peut dans des cas particuliers ordonner ou approuver d’autres procédures statistiquement au moins équivalentes.
 
-5
-
-METAS édicte des directives fixant les modalités administratives concernant
-en particulier l’annonce, la désignation, la gestion et les mutations de lots,
-ainsi que l’organisation des contrôles par échantillonnage et l’annonce des
-résultats des contrôles.
-
-C
-
-Préparation du contrôle par échantillonnage
-
-1
-
-L’utilisateur qui veut annoncer de nouveaux compteurs pour la procédure de
-contrôle statistique doit le faire jusqu’au 30 juin de la quatrième année qui
-suit la fabrication de la majorité des compteurs annoncés. Le premier contrôle par échantillonnage a lieu cinq ans après l’année de fabrication de la
-majorité des compteurs contenus dans le lot. Par la suite, les contrôles par
-échantillonnage sont effectués tous les cinq ans.
-
-Les compteurs sont réunis pour former un lot selon les critères suivants:
-
-23
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-2
-
-Les lots sont administrés par METAS ou par un laboratoire de vérification
-habilité. METAS ou un laboratoire de vérification habilité tire les échantillons, basé sur les listes des lots, au cours du second semestre de l’année qui
-précède le contrôle par échantillonnage. Si le lot est administré par un laboratoire de vérification habilité celui-ci soumet la liste du lot à METAS. Le
-tirage des échantillons doit être effectué selon une procédure approuvée par
-METAS. Sont tirés deux échantillons de 46 compteurs par échantillon, dont
-six par échantillon servent de compteurs de réserve. Les compteurs de réserve ne peuvent être contrôlés que dans les cas exceptionnels définis à la
-let. E, ch. 2 et 3.
-
-3
-
-L’utilisateur doit mettre à disposition le premier échantillon dans les quatre
-mois à compter de la notification du tirage des échantillons. Le deuxième
-échantillon doit, dans la mesure où cela est nécessaire selon la let. D, ch. 3,
-être mis à disposition dans les deux mois à compter de la notification des
-résultats du contrôle du premier échantillon. Si l’utilisateur décide de mettre
-à disposition le deuxième échantillon indépendamment des résultats du contrôle du premier échantillon, il doit mettre à disposition les deux échantillons
-dans les six mois à compter de la notification du tirage des échantillons.
-
-D
-
-Exigences applicables aux échantillons
-
-1
-
-Dans un premier temps, METAS ou un laboratoire de vérification habilité
-contrôle les 40 compteurs du premier échantillon. Les exigences applicables
-aux échantillons sont considérées comme remplies si au maximum un compteur ne remplie pas les exigences définies aux annexes 1 et 2.
-
-2
-
-Si plus de quatre compteurs du premier échantillon ne remplissent pas les
-exigences définies aux annexes 1 et 2, tous les compteurs du lot doivent être
-mis hors service selon la let. F, ch. 2.
-
-3
-
-Si deux, trois ou quatre compteurs du premier échantillon ne remplissent pas
-les exigences, les 40 compteurs du deuxième échantillon sont aussi contrôlés. Si plus de quatre compteurs des deux échantillons ne remplissent pas les
-exigences définies aux annexes 1 et 2, tous les compteurs du lot doivent être
-mis hors service selon la let. F, ch. 2.
-
-4
-
-METAS peut ordonner des contrôles et investigations supplémentaires si des
-déviations par rapport au comportement normal des compteurs sont suspectées, notamment si on suppose pour certains types, certaines années de construction ou certains lots, que des compteurs de l’échantillon ne sont pas
-représentatifs pour tous les compteurs en service du lot concerné. METAS
-peut exclure certains types, années de construction ou lots de la procédure de
-contrôle statistique.
-
-5
-
-Il peut être renoncé à l’exécution de contrôles selon les ch. 1 et 3 lorsque
-l’utilisateur s’engage, dans les délais prévus pour la mise à disposition des
-compteurs selon la let. C, ch. 3, à mettre hors service tous les compteurs du
-lot concerné selon la let. F, ch. 2.
-
-24
-
-Instruments de mesure de l’énergie et de la puissance électriques. O du DFJP
-
-941.251
-
-E
-
-Exécution du contrôle par échantillonnage
-
-1
-
-Les compteurs de l’échantillon sont contrôlés à l’état plombé.
-
-2
-
-Les compteurs portant des signes évidents de détérioration n’ont pas besoin
-d’être contrôlés. Ils doivent toutefois être signalés à METAS en indiquant la
-nature de la détérioration. METAS peut autoriser l’utilisation de compteurs
-de réserve.
-Ne sont considérées comme évidentes que les détériorations décelables par
-des profanes sans moyen auxiliaire et sans démontage de pièces telles que
-dégâts d’incendie, dégâts d’eau, panne électronique durable ou défectuosité
-signalée par le compteur d’une telle manière qu’un profane puisse la déceler
-sans connaissance préalable de la notice d’utilisation.
-
-3
-
-Si un compteur est introuvable ou non démontable l’utilisateur doit le signaler au laboratoire de vérification habilité en indiquant l’adresse d’installation
-du compteur. Si le lot correspondant est administré par METAS le compteur
-doit être signalé à METAS.
-METAS peut fixer, pour un cas particulier, comment un compteur introuvable ou non démontable est compté lors de l’évaluation définie à la let. D,
-ch. 1 à 3. Il peut autoriser le recours à des compteurs de réserve.
-
-4
-
-Les contrôles doivent être achevés au plus tard à la fin octobre de l’année du
-contrôle. Si le lot est administré par un laboratoire de vérification habilité
-celui-ci transmet les résultats du contrôle à METAS immédiatement après le
-contrôle de l’échantillon.
-
-5
-
-Dans un délai de deux mois à partir de la réception des résultats du contrôle,
-METAS décide de la suite de la procédure. Jusqu’à la libération du lot par
-METAS, toute intervention sur les compteurs de l’échantillon est interdite et
-les plombs de scellage des compteurs de l’échantillon ne doivent pas être
-brisés. Pendant cette période, les compteurs restent à la disposition de
-METAS. METAS peut procéder à d’autres investigations soit en mandatant
-un laboratoire de vérification, soit en les exécutant lui-même.
-
-6
-
-Si l’échantillon remplie les exigences, le lot est libéré par METAS dans la
-mesure où d’éventuelles contrôles et investigations supplémentaires selon la
-let. D, ch. 4 n’ont pas relevé que le type, les années de construction représentées dans le lot ou le lot doivent être exclus de la procédure de contrôle
-statistique. La libération se fait par écrit.
-
-7
-
-Les compteurs de l’échantillon qui ne remplissent pas les exigences doivent
-être réparés ou retirés de la circulation.
-
-8
-
-L’utilisateur ne peut réviser les compteurs appartenant à des lots existants
-qu’avec une autorisation de METAS et que sur la base d’un programme
-approuvé par METAS.
-
-25
-
-941.251
-
-Monnaie. Poids et mesure. Métaux précieux. Substances explosibles
-
-F
-
-Validité de la vérification
-
-1
-
-Si METAS libère le lot conformément à la let. E, ch. 6, les compteurs du lot
-libéré sont considérés comme vérifiés pour les cinq prochaines années, dans
-la mesure où ils restent soumis à la procédure de contrôle statistique.
-
-2
-
-Lorsque les échantillons ne remplissent pas les exigences ou lorsqu’il est
-renoncé aux contrôles visés à la let. D, ch. 5, tous les compteurs du lot concerné doivent être mis hors service jusqu’à la fin de l’année suivant l’année
-du contrôle au plus tard.
-
-3
-
-Une nouvelle mise sur le marché de compteurs retirés de la circulation
-requiert une vérification selon l’annexe 7, ch. 1, OIMes.
-
-4
-
-Pour les compteurs qui malgré la prolongation de la validité de leur vérification selon le ch. 1 doivent être remplacés ou dont les lots sont supprimés,
-METAS peut décider, sur demande de l’utilisateur, que ces compteurs sont
-considérés comme vérifiés pour une durée maximum de cinq ans. Ces compteurs ne peuvent alors plus être admis dans la procédure de contrôle statistique.
-
-G
-
-Procédures équivalentes
-METAS peut dans des cas particuliers ordonner ou approuver d’autres
-procédures statistiquement au moins équivalentes.
-
-26
+[^1]: RS 941.210
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFJP du 31 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7183).
+[^3]: [RO 2006 1613, 2012 7183]
+[^4]: RS 734.71
