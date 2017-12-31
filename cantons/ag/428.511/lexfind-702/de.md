@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2407/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.08.2017)
+Vom 08.11.2006 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und 33 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^1], § 55e Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^2], § 91 des Schulgesetzes vom 17. März 1981[^3], § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5], \*
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und 33 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^1], § 18 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2], § 91 des Schulgesetzes vom 17. März 1981[^3], § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5], \*
 
 beschliesst:
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7]. \*
 
-<sup>3</sup> Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altergrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr. \*
+<sup>3</sup> Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. \*
 
 ## 1.2. Einrichtungen für Erwachsene
 
@@ -89,7 +89,7 @@ beschliesst:
 
 ###### § 10 Zuständiges Departement
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport ist das zuständige Departement gemäss Betreuungsgesetz sowie die zuständige Behörde für die Einrichtungen der Heimpflege gemäss § 55e EG ZGB.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport ist das zuständige Departement gemäss Betreuungsgesetz sowie die zuständige Behörde für die Einrichtungen der Heimpflege gemäss § 18 Abs. 1 lit. a EG ZGB. \*
 
 # 2. Betriebsbewilligung, Anerkennung und Aufsicht
 
@@ -692,6 +692,9 @@ Dr. Grünenfelder
 | 14.09.2016 | 01.08.2017 | § 30 | aufgehoben | 2017/5-10 |
 | 14.09.2016 | 01.08.2017 | § 31 | aufgehoben | 2017/5-10 |
 | 14.09.2016 | 01.08.2017 | § 32 | aufgehoben | 2017/5-10 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 10 Abs. 1 | geändert | 2017/9-15 |
+| 25.10.2017 | 01.01.2018 | § 3 Abs. 3 | geändert | 2017/9-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -700,12 +703,15 @@ Dr. Grünenfelder
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 193 |
 | Ingress | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | Ingress | 14.09.2016 | 01.08.2017 | geändert | 2017/5-10 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 3 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 3 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-22 |
 | § 4 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 4 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 10 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 14 Abs. 2 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 14 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
@@ -813,7 +819,7 @@ Dr. Grünenfelder
 | § 63a | 17.12.2014 | 01.01.2015 | eingefügt | 2014/6-22 |
 
 [^1]: SAR 428.500
-[^2]: SAR 210.100
+[^2]: SAR 210.300
 [^3]: SAR 401.100
 [^4]: SAR 831.100
 [^5]: SAR 661.110
