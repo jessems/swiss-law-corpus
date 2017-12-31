@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordonnance de l'Assemblée fédérale du 13 décembre 2002 concernant les rapports de travail et le traitement des juges du Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal fédéral et des juges ordinaires du Tribunal fédéral des brevets (Ordonnance sur les juges)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20150701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,15 @@ Ordonnance de l’Assemblée fédérale
 
 173.711.2
 
-concernant les rapports de travail et le traitement
-des juges du Tribunal administratif fédéral, des juges
-ordinaires du Tribunal pénal fédéral et des juges ordinaires du
-Tribunal fédéral des brevets
+concernant les rapports de travail et le traitement des juges du
+Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal
+fédéral et des juges ordinaires du Tribunal fédéral des brevets
 (Ordonnance sur les juges)1
-du 13 décembre 2002 (Etat le 1er juillet 2015)
+du 13 décembre 2002 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 46, al. 3, de la loi du 19 mars 2010 sur l’organisation des autorités pénales2,3
+vu l’art. 46, al. 3, de la loi du 19 mars 2010 sur l’organisation des autorités
+pénales2,3
 vu l’art. 13, al. 3, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral4,
 vu l’art. 17 de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets5,
 vu le message du Conseil fédéral du 28 février 20016,
@@ -78,13 +78,13 @@ Art. 2
 
 Conclusion des rapports de travail
 
-1 Les rapports de travail d’un juge du Tribunal pénal fédéral se fondent sur son élec-
+1 Les rapports de travail d’un juge se fondent sur son élection par l’Assemblée
 
-tion par l’Assemblée fédérale, élection qu’il doit avoir acceptée.
+fédérale, élection qu’il doit avoir acceptée.
 2 Les détails des rapports de travail (début, taux d’occupation, traitement initial, pré-
 
-voyance professionnelle) sont en général fixés au préalable par la Commission judiciaire, sous réserve de l’élection par l’Assemblée fédérale.
-Art. 310
+voyance professionnelle) sont en général fixés au préalable par la Commission judiciaire, sous réserve de l’élection par l’Assemblée fédérale.10
+Art. 311
 
 Période des fonction
 
@@ -105,71 +105,75 @@ Section 3
 
 Traitement
 
-Art. 5
+Art. 512
 
 Traitement
 
-1 Le traitement des juges correspond à la classe 33 prévue à l’art. 36 de l’ordonnance
+1 Le traitement des juges s’élève au montant maximal de la classe de salaire 33 au
 
-du 3 juillet 2001 sur le personnel de la Confédération11.
-2 Lors de la détermination du traitement initial d’un juge, la Commission judiciaire
+sens de l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération13.
+2 Le montant maximal vaut pour les personnes qui:
 
-tient compte au premier chef de son âge. En outre, elle tient compte de manière
-appropriée de sa formation et de son expérience professionnelle et extraprofessionnelle ainsi que du marché de l’emploi. Le traitement initial correspond à 70 % au
-moins du montant maximal de la classe de traitement 33 au sens de l’art. 36 de
-l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération.12 13
-3 Au 1er janvier de chaque année, le traitement des juges augmente de 3 % du mon-
+a.
 
-tant maximal de la classe de traitement 33, jusqu’à atteindre ce montant.14
 10
 11
 12
+
 13
-14
 
 2
 
+ont atteint l’âge de 45 ans ou l’atteignent pendant l’année civile en cours, et
+
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 déc. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7315; FF 2017 3301 3691).
 Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du TFB, en vigueur
 depuis le 1er mars 2010 (RO 2010 529; FF 2008 373).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 déc. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7315; FF 2017 3301 3691). Voir aussi la disp. trans. de cette
+mod. à la fin du texte.
 RS 172.220.111.3
-Nouvelle teneur de la 3ème phrase selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en
-vigueur depuis le 1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 octobre 2006, en vigueur depuis
-le 1er janvier 2007 (RO 2006 4217; FF 2006 2115).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 
 173.711.2
 
 O sur les juges
 
-Art. 615
+b.
+
+ont exercé pendant au moins 48 mois la fonction de juge au sens de la présente ordonnance, de juge à titre principal auprès d’un tribunal cantonal supérieur ou une fonction dirigeante dans le domaine de la poursuite pénale.
+
+3 Le montant maximal est réduit de 7,5 pour cent pour les personnes qui ne remplis-
+
+sent pas l’un des deux critères au sens de l’al. 2. Il est réduit de 15 pour cent pour les
+personnes qui ne remplissent pas les deux critères.
+Art. 614
 
 Allocations présidentielles
 
 1 Le
 
 président du Tribunal pénal fédéral, le président du Tribunal administratif
-fédéral et le président du Tribunal fédéral des brevets reçoivent une allocation présidentielle non assurée de 30 000 francs par an. 16
+fédéral et le président du Tribunal fédéral des brevets reçoivent une allocation présidentielle non assurée de 30 000 francs par an. 15
 
 2 Le vice-président du Tribunal pénal fédéral et le vice-président du Tribunal admi-
 
 nistratif fédéral, ainsi que le vice-président du Tribunal fédéral des brevets, lorsqu’il
 est juge ordinaire, reçoivent une allocation présidentielle non assurée de 20 000
-francs par an. 17
+francs par an. 16
 3 Les présidents des cours du Tribunal pénal fédéral et les présidents des cours du
 
 Tribunal administratif fédéral reçoivent une allocation présidentielle non assurée de
 10 000 francs par an.
 4 Les présidents des chambres du Tribunal administratif fédéral reçoivent une allo-
 
-cation présidentielle non assurée de 5000 francs par année.18
+cation présidentielle non assurée de 5000 francs par année.17
 5 Le juge qui exerce plusieurs fonctions présidentielles ne reçoit que l’allocation la
-plus élevée.19
 
-Art. 6a20
+plus élevée.18
+Art. 6a19
 
-Indemnité de fonction21
+Indemnité de fonction20
 
 1 Les membres de la Commission administrative reçoivent une allocation non assu-
 
@@ -177,23 +181,19 @@ rée de 10 000 francs par année.
 2 Tout membre de la Commission administrative qui exerce également une fonction
 
 présidentielle ne reçoit que l’allocation la plus élevée.
-3 Les al. 1 et 2 s’appliquent par analogie aux juges ordinaires membres de la Com-
+3 3 Les al. 1 et 2 s’appliquent par analogie aux juges ordinaires membres de la direc-
 
-mission administrative22 du Tribunal fédéral des brevets.23
-
+tion du Tribunal fédéral des brevets.21
+14
 15
 16
 17
 18
 19
 20
-21
-22
-
-23
 
 Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2627, FF 2004 4481).
+depuis le 1er janv. 2007 (RO 2006 2627; FF 2004 4481).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
 1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
@@ -205,25 +205,22 @@ Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur dep
 Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
-1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
-La désignation de l’unité administrative a été adaptée en application de l’art. 12 al. 2 de la
-Loi du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
-cette mod. dans tout le texte.
-Introduit par le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
 1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
 
 3
 
 173.711.2
-Art. 7
+Art. 722
 
 Autorités judiciaires fédérales
 
 Indemnité de résidence, compensation du renchérissement,
-allocations pour charge d’assistance
+allocations
 
-L’indemnité de résidence, la compensation du renchérissement et les allocations
-pour charge d’assistance sont allouées selon les dispositions sur les rapports de travail du personnel de l’administration fédérale.
+L’indemnité de résidence, la compensation du renchérissement, l’allocation familiale, les allocations complétant l’allocation familiale, l’allocation pour assistance
+aux proches parents et le remboursement du coût de l’accueil extrafamilial d’enfants
+sont alloués selon les dispositions sur les rapports de travail du personnel de
+l’administration fédérale.
 Art. 8
 
 Traitement des juges à temps partiel
@@ -244,33 +241,33 @@ verser aux survivants en cas de décès d’un juge sont accordées selon les di
 sur les rapports de travail du personnel de l’administration fédérale.
 2 Les juges sont assurés auprès de la caisse de pensions PUBLICA (caisse de pré-
 
-voyance de la Confédération) jusqu’à l’âge de 65 ans contre les conséquences économiques de la vieillesse, de l’invalidité et du décès.24
+voyance de la Confédération) jusqu’à l’âge de 65 ans contre les conséquences économiques de la vieillesse, de l’invalidité et du décès.23
 3 Sur demande d’un juge, la prévoyance vieillesse est maintenue au-delà de l’âge de
 
-65 ans et jusqu’à l’âge légal de cessation d’activité. Dans ce cas, le tribunal compétent finance les cotisations d’épargne de l’employeur.25
+65 ans et jusqu’à l’âge légal de cessation d’activité. Dans ce cas, le tribunal compétent finance les cotisations d’épargne de l’employeur.24
 
 Section 5
 
 Temps de travail, vacances et congés
 
-Art. 1026
+Art. 1025
 
 Temps de travail
 
 1 L’horaire de travail fondé sur la confiance et les compensations correspondantes
 
-sont régis par les dispositions sur les rapports de travail du personnel de l’administration fédérale. Les exceptions à l’octroi d’une indemnité en espèces nécessitent
-l’approbation de la Commission administrative du tribunal ou de la direction du
-tribunal.
-2 Le taux d’occupation des postes à temps partiel est déterminé en fonction d’un
-
-temps complet de 42 heures par semaine.
+sont régis par les dispositions sur les rapports de travail du personnel de l’admi21
+22
+23
 24
 25
-26
 
 4
 
+Introduit par le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
+1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 déc. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7315; FF 2017 3301 3691).
 Introduit par le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
 1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 Introduit par le ch. I de l’O de lֹ’Ass. féd. du 16 mars 2012, en vigueur depuis le
@@ -282,6 +279,15 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vi
 
 O sur les juges
 
+nistration fédérale. Les exceptions à l’octroi d’une indemnité en espèces nécessitent
+l’approbation de la Commission administrative du tribunal ou de la direction du
+tribunal.
+2 Le taux d’occupation des postes à temps partiel est déterminé en fonction d’un
+
+temps complet de 41,5 heures par semaine.26
+3 Les jours fériés et leur comptabilisation comme congés payés sont régis par les
+
+dispositions sur les rapports de travail du personnel de l’administration fédérale.27
 Art. 11
 
 Vacances
@@ -310,7 +316,7 @@ Congés
 
 1 La Commission administrative du tribunal ou la direction du tribunal peut, sur
 
-demande, accorder un congé à un juge.27
+demande, accorder un congé à un juge.28
 2 Dans son appréciation de la demande, elle tient compte des dispositions relatives
 
 au congé qui s’appliquent au personnel de l’administration fédérale.
@@ -326,6 +332,11 @@ professionnelle.
 2 Les taux fixés par le Département fédéral des finances pour le personnel de la
 
 Confédération sont appliqués par analogie pour:
+
+26
+27
+28
+
 a.
 
 les repas, le logement et les frais de transport;
@@ -333,6 +344,19 @@ les repas, le logement et les frais de transport;
 b.
 
 les voyages de service à l’étranger;
+
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 déc. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7315; FF 2017 3301 3691).
+Introduit par le ch. I de l’O de l’Ass. féd. du 15 déc. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7315; FF 2017 3301 3691).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
+
+5
+
+173.711.2
+
+Autorités judiciaires fédérales
 
 c.
 
@@ -355,18 +379,7 @@ Art. 14
 Domicile
 
 Les juges doivent être domiciliés en Suisse.
-
-27
-
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
-
-5
-
-173.711.2
 Art. 15
-
-Autorités judiciaires fédérales
 
 Secret de fonction
 
@@ -376,9 +389,9 @@ connaissance dans l’exercice de leur fonction et qui sont, de par leur nature,
 2 La Commission administrative du tribunal ou la direction du tribunal fait office
 
 d’autorité supérieure compétente pour libérer du secret de fonction (art. 320, ch. 2,
-du code pénal28).29
+du code pénal29).30
 
-Section 7a30 Indemnité en cas de dissolution des rapports de travail
+Section 7a31 Indemnité en cas de dissolution des rapports de travail
 Art. 15a
 1 La Commission administrative ou la direction du tribunal peut octroyer au juge
 
@@ -390,6 +403,12 @@ circonstances de la dissolution des rapports de travail.
 
 Chambres fédérales.
 3 L’octroi d’une indemnité est exclu lorsque le juge:
+
+29
+30
+31
+
+6
 
 a.
 
@@ -403,26 +422,6 @@ fonction; ou
 c.
 
 de sa propre initiative, a résilié les rapports de travail ou ne se porte pas candidat à sa réélection.
-
-4 L’indemnité est allouée sous forme de prestation en capital.
-5 Le bénéficiaire doit restituer tout ou partie de l’indemnité:
-
-28
-29
-30
-
-6
-
-a
-
-s’il renoue des rapports de travail dans un délai d’une année après la dissolution des rapports de travail; et
-
-b.
-
-si la Commission administrative ou la direction du tribunal l’exige; celle-ci
-tient compte du montant de l’indemnité, du nombre de mois sans rapports de
-travail et du montant du nouveau salaire.
-
 RS 311.0
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
 1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
@@ -435,6 +434,19 @@ applicable pour la 1ère fois aux élections à partir de 2015 (RO 2015 2057; FF
 
 O sur les juges
 
+4 L’indemnité est allouée sous forme de prestation en capital.
+5 Le bénéficiaire doit restituer tout ou partie de l’indemnité:
+
+a
+
+s’il renoue des rapports de travail dans un délai d’une année après la dissolution des rapports de travail; et
+
+b.
+
+si la Commission administrative ou la direction du tribunal l’exige; celle-ci
+tient compte du montant de l’indemnité, du nombre de mois sans rapports de
+travail et du montant du nouveau salaire.
+
 Section 8
 
 Disposition finale
@@ -443,14 +455,21 @@ Art. 16
 La présente ordonnance de l’Assemblée fédérale entre en vigueur en même temps
 que la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral le 1er août 2003.
 
-Disposition transitoire concernant la modification du 6 octobre 200631
+Disposition transitoire concernant la modification du 6 octobre 200632
 L’art. 5, al. 3, dans sa teneur du 6 octobre 2006 ne s’applique par analogie aux juges
 du Tribunal pénal fédéral qui ont été élus par l’Assemblée fédérale le 1er octobre
 2003 qu’à compter du début de leur seconde période de fonction.
 
-31
+Disposition transitoire concernant la modification
+du 15 décembre 201733
+Les juges dont le traitement, au moment de l’entrée en vigueur de la présente modification, est supérieur au montant prévu à l’art. 5, continuent à percevoir leur traitement de manière inchangée. La compensation du renchérissement ne leur est pas
+allouée tant que le traitement dépasse ce montant.
+
+32
+33
 
 RO 2006 4217; FF 2006 2115
+RO 2017 7315; FF 2017 3301 3691
 
 7
 
