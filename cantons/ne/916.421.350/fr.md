@@ -1,32 +1,32 @@
 ---
 jurisdiction: "NE"
 number: "916.421.350"
-title: "Arrêté fixant les émoluments pour l’année 2017 en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
+title: "Arrêté fixant les émoluments pour l’année 2018 en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64386/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/64387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12338"
 format: "pdf"
 ---
 
 916.421.350
-1er
-novembre
-2017
+24
+octobre
+2018
 
 Arrêté
-fixant les émoluments pour l’année 2017 en matière de
+fixant les émoluments pour l’année 2018 en matière de
 lutte contre les épizooties et d’élimination des cadavres
 d’animaux
 
 État au
 er
-1 janvier 2017
+1 janvier 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661) ;
-vu l’ordonnance concernant l’élimination des sous-produits animaux (OESPA),
-du 25 mai 20112) ;
+vu l’ordonnance concernant les sous-produits animaux (OSPA), du 25 mai
+20112) ;
 vu la loi concernant l’élimination des déchets animaux, du 20 juin 19943) ;
 vu le règlement relatif aux émoluments en matière de lutte contre les
 épizooties et d’élimination des cadavres d’animaux, du 14 juin 20064) ;
@@ -38,39 +38,39 @@ Frais externes
 
 Article premier 1Les frais externes de la lutte contre les épizooties, au sens
 de l’article 10 du règlement relatif aux émoluments en matière de lutte contre
-les épizooties et d’élimination des cadavres d’animaux, du 14 juin 2006 (ciaprès : le règlement) déterminants pour le calcul des émoluments se montent
-à 137’429 francs.
+les épizooties et d’élimination des cadavres d’animaux, du 14 juin 2006, ciaprès le règlement, déterminants pour le calcul des émoluments se montent à
+140’327 francs.
 2
 
 Les frais externes d’élimination des cadavres, au sens de l’article 11 du
-règlement, déterminants pour le calcul des émoluments se montent à 111’447
+règlement, déterminants pour le calcul des émoluments se montent à 116’332
 francs.
 Nombre d’UGB
 
 Art. 2 1Le nombre d’UGB retenu pour le calcul des émoluments en matière de
-lutte contre les épizooties est de 30.178 (art. 13, let. c du règlement).
+lutte contre les épizooties est de 30.316 (art. 13, let. c du règlement).
 2
 
 Le nombre d’UGB retenu pour le calcul des émoluments en matière
-d’élimination de cadavres est de 29.976 (art. 13, let. c du règlement).
+d’élimination de cadavres est de 30.080 (art. 13, let. c du règlement).
 Taxe de base
 
-Art. 3 1La taxe de base au sens de l’article 14, alinéa 1 du règlement est de
+Art. 3 1La taxe de base au sens de l’article 14, alinéa 1, du règlement est de
 30 francs.
 2
 
-La taxe de base réduite au sens de l’article 14, alinéa 2 du règlement est de
+La taxe de base réduite au sens de l’article 14, alinéa 2, du règlement est de
 10 francs.
 Montant des
 émoluments
-1. Par UGB
+1. par UGB
 
 Art. 4 1Le montant annuel de l’émolument par UGB perçu en matière de lutte
-contre les épizooties est de 4 francs 46.
+contre les épizooties est de 4 fr. 57.
 
 o
 
-FO 2017 N 44
+FO 2018 N 43
 1)
 RS 916.40
 2)
@@ -86,8 +86,8 @@ RSN 916.421.35
 2
 
 Le montant annuel de l’émolument perçu par UGB en matière d’élimination
-des cadavres est de 3 francs 67.
-2. Cas particuliers
+des cadavres est de 3 fr. 81.
+2. cas particuliers
 
 Art. 5 1L’émolument pour les poissons d’élevage s’élève à 3 francs par 100
 kg de poissons.
@@ -95,19 +95,19 @@ kg de poissons.
 
 L’émolument spécial, y compris la taxe de base, prélevé conformément à
 l’article 15 du règlement est de :
-a) 121 francs pour les chevaux, les mulets et les bardots ;
-b) 60 francs pour les poulains, les ânes et les poneys.
+a) 125 francs pour les chevaux, les mulets et les bardots ;
+b) 61 francs pour les poulains, les ânes et les poneys.
 Abrogation
 
-Art. 6 L’arrêté fixant les émoluments pour l’année 2016 en matière de lutte
-contre les épizooties et d’élimination des cadavres d’animaux, du 31 octobre
-20165), est abrogé.
+Art. 6 L’arrêté fixant les émoluments pour l’année 2017 en matière de lutte
+contre les épizooties et d’élimination des cadavres d’animaux, du 1er novembre
+20175), est abrogé.
 
 Entrée en vigueur
 et publication
 
 Art. 7 1Le présent règlement entre en vigueur avec effet rétroactif au
-1er janvier 2017.
+1er janvier 2018.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -117,4 +117,4 @@ neuchâteloise.
 
 2
 
-FO 2016 N 44
+FO 2017 N° 44
