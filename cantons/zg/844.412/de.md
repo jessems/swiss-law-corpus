@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "844.412"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/844.412/versions/1039/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/844.412/versions/1660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21196"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen
 
-Vom 25. November 2008 (Stand 1. Januar 2013)
+Vom 25. November 2008 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -34,7 +34,7 @@ beschliesst:
 
 ###### § 2 Beitragssatz für Erwerbstätige \*
 
-<sup>1</sup> Der Beitragssatz der Familienausgleichskasse Zug für die Finanzierung der Familienzulagen für Erwerbstätige beträgt 1.6 Prozent des AHV-pflichtigen Einkommens (§ 11 Abs. 3 FamZG). \*
+<sup>1</sup> Der Beitragssatz der Familienausgleichskasse Zug für die Finanzierung der Familienzulagen für Erwerbstätige beträgt 1.7 Prozent des AHV-pflichtigen Einkommens (§ 11 Abs. 3 FamZG). \*
 
 ###### § 3 Nichterwerbstätige
 
@@ -76,6 +76,7 @@ GS 29, 985
 | 01.09.2009 | 05.09.2009 | § 4 Abs. 1 | geändert | GS 30, 251 |
 | 11.09.2012 | 01.01.2013 | § 2 | Titel geändert | GS 31, 619 |
 | 11.09.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 31, 619 |
+| 31.10.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | GS 2017/042 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -86,6 +87,7 @@ GS 29, 985
 | § 2 | 11.09.2012 | 01.01.2013 | Titel geändert | GS 31, 619 |
 | § 2 Abs. 1 | 01.09.2009 | 05.09.2009 | geändert | GS 30, 251 |
 | § 2 Abs. 1 | 11.09.2012 | 01.01.2013 | geändert | GS 31, 619 |
+| § 2 Abs. 1 | 31.10.2017 | 01.01.2018 | geändert | GS 2017/042 |
 | § 4 Abs. 1 | 01.09.2009 | 05.09.2009 | geändert | GS 30, 251 |
 
 [^1]: BGS 844.4
