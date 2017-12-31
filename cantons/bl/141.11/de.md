@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "141.11"
 title: "Geschäftsordnung des Regierungsrates"
 lang: "de"
-version: "1993-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/141.11/versions/1914/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/141.11/versions/2095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3178"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Geschäftsordnung des Regierungsrates
 
-Vom 15.12.1992 (Stand 01.01.1993)
+Vom 15.12.1992 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
-gestützt auf § 24 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^1],
+gestützt auf § 11 und § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -95,7 +95,7 @@ beschliesst:
 
 ###### § 11 Mitberichtsverfahren
 
-<sup>1</sup> Wenn ein Geschäft den Aufgabenbereich mehrerer Direktionen berührt oder wenn zentrale Dienste sich dazu zu äussern haben, hat das Mitberichtsverfahren Platz zu greifen.[^3]
+<sup>1</sup> Wenn ein Geschäft den Aufgabenbereich mehrerer Direktionen berührt oder wenn zentrale Dienste sich dazu zu äussern haben, hat das Mitberichtsverfahren Platz zu greifen.[^3] \*
 
 ###### § 12 Aktenauflage
 
@@ -107,15 +107,15 @@ beschliesst:
 
 <sup>4</sup> Geschäfte, die nach 9 Uhr auf der Landeskanzlei eintreffen, werden als Nachträge aufgelegt. Sie erscheinen nicht im Geschäftsverzeichnis.
 
-###### § 13 Amtsbericht, Rechnung, Budget, Jahresprogramm und Regierungsprogramm
+###### § 13 Regierungsprogramm \*
 
-<sup>1</sup> Die Direktionen und die Landeskanzlei unterbreiten ihre Amtsberichte bis spätestens Ende Februar des der Berichtsperiode folgenden Jahres.
+<sup>1</sup> Das Regierungsprogramm wird von den kantonalen Behörden gemäss § 2 Absatz 2 Buchstaben c-h des Finanzhaushaltsgesetzes vom 1. Juni 2017[^4] unter Federführung der Finanz- und Kirchendirektion erarbeitet und bis Ende Dezember des 1. Amtsjahres einer neuen Legislaturperiode zuhanden des Landrates verabschiedet. \*
 
-<sup>2</sup> Die Finanz- und Kirchendirektion unterbreitet die Jahresrechnung des Vorjahres jeweils bis spätestens Mitte April, den Entwurf des Budgets des nächsten Jahres zur 1. Lesung (Rohbudget) bis spätestens Ende Juni, das definitive Budget bis spätestens Ende September.
+<sup>2</sup> Bis Ende Dezember des letzten Amtsjahres einer Legislaturperiode wird der Bericht über die Ausführung des Regierungsprogramms zuhanden des Landrates verabschiedet. \*
 
-<sup>3</sup> Das Regierungsprogramm mit Finanzplan wird von den Direktionen und der Landeskanzlei unter Federführung der Finanz- und Kirchendirektion erarbeitet und bis Ende Dezember des ersten Amtsjahres einer neuen Legislaturperiode zuhanden des Landrates verabschiedet. Bis Ende Dezember des letzten Amtsjahres einer Legislaturperiode wird der Bericht über die Ausführung des Regierungsprogrammes zuhanden des Landrates verabschiedet.
+<sup>3</sup> … \*
 
-<sup>4</sup> Das Jahresprogramm des Regierungsrates wird von den Direktionen und der Landeskanzlei unter Federführung der Landeskanzlei erarbeitet und anfangs November zuhanden des Landrates verabschiedet.
+<sup>4</sup> … \*
 
 ###### § 14 Eingaben an den Regierungsrat
 
@@ -135,7 +135,7 @@ beschliesst:
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Geschäftsreglement für den Regierungsrat des Kantons Basel-Landschaft vom 6. Januar 1959[^4] wird aufgehoben.
+<sup>1</sup> Das Geschäftsreglement für den Regierungsrat des Kantons Basel-Landschaft vom 6. Januar 1959[^5] wird aufgehoben.
 
 ###### § 16 Inkrafttreten
 
@@ -148,14 +148,29 @@ GS 31.157
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.12.1992 | 01.01.1993 | Erlass | Erstfassung | GS 31.157 |
+| 14.11.2017 | 01.01.2018 | § 13 | Titel geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 13 Abs. 1 | geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 13 Abs. 2 | geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 13 Abs. 3 | aufgehoben | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 13 Abs. 4 | aufgehoben | GS 2017.064 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 11 Abs. 1 | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.12.1992 | 01.01.1993 | Erstfassung | GS 31.157 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 11 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 13 | 14.11.2017 | 01.01.2018 | Titel geändert | GS 2017.064 |
+| § 13 Abs. 1 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
+| § 13 Abs. 2 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
+| § 13 Abs. 3 | 14.11.2017 | 01.01.2018 | aufgehoben | GS 2017.064 |
+| § 13 Abs. 4 | 14.11.2017 | 01.01.2018 | aufgehoben | GS 2017.064 |
 
-[^1]: GS 28.436, SGS 140
+[^1]: GS 2017.083, SGS 140
 [^2]: Regierungsratsverordnung vom 20. Dezember 1977 (GS 26.638) in der Fassung vom 28. März 1978 (GS 26.728) über die Information.
-[^3]: Weisung über das Mitberichtsverfahren vom 13. Dezember 1977 (GS 26.638)
-[^4]: GS 21.378
+[^3]: Verordnung vom 16. Mai 2006 über das Mitberichtsverfahren und das Vernehmlassungsverfahren (GS 35.0929, SGS 140.31).
+[^4]: GS 2017.063, SGS 310
+[^5]: GS 21.378
