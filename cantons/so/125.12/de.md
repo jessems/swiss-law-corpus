@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4633/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4736/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.10.2017)
+Vom 13.03.1977 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 41 der Kantonsverfassung vom 23. Oktober 1887[^1]
+gestützt auf Artikel 41 der Verfassung des Kantons Solothurn (KV) vom 23. Oktober 1887[^1]
 
 beschliesst:
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>1</sup> …\*
 
-<sup>2</sup> Der Friedensrichter ahndet mit Strafbefehl die Übertretungen des Gemeindestrafrechts und kann Bussen bis zum Höchstbetrag von 300 Franken sowie Ersatzfreiheitsstrafen (Art. 106 Abs. 2 StGB) bis zu 5 Tagen aussprechen. Gemeinnützige Arbeit (Art. 107 StGB) kann er nicht anordnen.\*
+<sup>2</sup> Der Friedensrichter ahndet mit Strafbefehl die Übertretungen des Gemeindestrafrechts und kann Bussen bis zum Höchstbetrag von 300 Franken sowie Ersatzfreiheitsstrafen (Art. 106 Abs. 2 Schweizerisches Strafgesetzbuch (StGB) vom 21. Dezember 1937[^4]) bis zu 5 Tagen aussprechen.\*
 
 ## 3.2. …\*
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### § 9\* 2. Kompetenzen a) in Zivilsachen aa) Prozessleitung
 
-<sup>1</sup> Der Amtsgerichtspräsident ist Instruktionsrichter in Zivilsachen gemäss § 7 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EG ZPO)[^4].
+<sup>1</sup> Der Amtsgerichtspräsident ist Instruktionsrichter in Zivilsachen gemäss § 7 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EG ZPO)[^5].
 
 ###### § 10\* bb) als Einzelrichter
 
@@ -122,10 +122,10 @@ beschliesst:
 - a)\* …
 - b)\* Einsprachen gegen Strafbefehle der Staatsanwälte, der Untersuchungsbeamten der Staatsanwaltschaft, der Friedensrichter und weiterer Behörden;
 - b<sup>bis</sup>)\* …
-- c)\* alle Verbrechen und Vergehen sowie die damit zusammenhängenden Übertretungen, soweit der Staatsanwalt in der Anklage eine Geldstrafe, gemeinnützige Arbeit oder eine Freiheitsstrafe von nicht mehr als 18 Monaten sowie eine Massnahme mit Ausnahme jener nach Artikel 59, 60, 61, 64 und 65 StGB beantragt. Der Amtsgerichtspräsident beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person nach Artikel 112 Absatz 4 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^5] angeklagt ist, für welche der Staatsanwalt eine der vorgenannten Sanktionen beantragt.
+- c)\* alle Verbrechen und Vergehen sowie die damit zusammenhängenden Übertretungen, soweit der Staatsanwalt in der Anklage eine Geldstrafe oder eine Freiheitsstrafe von nicht mehr als 18 Monaten sowie eine Massnahme mit Ausnahme jener nach Artikel 59, 60, 61, 64 und 65 StGB[^6] beantragt. Der Amtsgerichtspräsident beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB[^7], wenn ausser dem Unternehmen eine natürliche Person nach Artikel 112 Absatz 4 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^8] angeklagt ist, für welche der Staatsanwalt eine der vorgenannten Sanktionen beantragt.
 - d)\* …
 
-<sup>2</sup> Überweist der Amtsgerichtspräsident den Fall in Anwendung von Artikel 334 der Schweizerischen Strafprozessordnung (StPO)[^6] dem Amtsgericht, so tritt er im Verfahren vor Amtsgericht in den Ausstand, falls die beschuldigte Person nicht ausdrücklich darauf verzichtet.\*
+<sup>2</sup> Überweist der Amtsgerichtspräsident den Fall in Anwendung von Artikel 334 der Schweizerischen Strafprozessordnung (StPO)[^9] dem Amtsgericht, so tritt er im Verfahren vor Amtsgericht in den Ausstand, falls die beschuldigte Person nicht ausdrücklich darauf verzichtet.\*
 
 <sup>3</sup> …\*
 
@@ -147,7 +147,7 @@ beschliesst:
 
 ###### § 15 b) in Strafsachen
 
-<sup>1</sup> Das Amtsgericht beurteilt als Strafgericht in Dreierbesetzung alle Verbrechen und Vergehen, für die keine andere Gerichtsbehörde zuständig ist. Es beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person nach Artikel 112 Absatz 4 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^7] angeklagt ist, für welche der Staatsanwalt eine Sanktion beantragt, deren Anordnung nicht in die Zuständigkeit des Amtsgerichtspräsidenten fällt.\*
+<sup>1</sup> Das Amtsgericht beurteilt als Strafgericht in Dreierbesetzung alle Verbrechen und Vergehen, für die keine andere Gerichtsbehörde zuständig ist. Es beurteilt auch Anklagen gegen Unternehmen nach Artikel 102 StGB, wenn ausser dem Unternehmen eine natürliche Person nach Artikel 112 Absatz 4 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^10] angeklagt ist, für welche der Staatsanwalt eine Sanktion beantragt, deren Anordnung nicht in die Zuständigkeit des Amtsgerichtspräsidenten fällt.\*
 
 <sup>2</sup> …\*
 
@@ -189,7 +189,7 @@ beschliesst:
 
 ###### § 20\* 2. Kompetenzen
 
-<sup>1</sup> Der Haftrichter nimmt die Aufgaben wahr, die die Schweizerische Strafprozessordnung und die Schweizerische Jugendstrafprozessordnung[^8] dem Zwangsmassnahmengericht zuweisen.\*
+<sup>1</sup> Der Haftrichter nimmt die Aufgaben wahr, die die Schweizerische Strafprozessordnung und die Schweizerische Jugendstrafprozessordnung[^11] dem Zwangsmassnahmengericht zuweisen.\*
 
 <sup>2</sup> …\*
 
@@ -273,9 +273,9 @@ beschliesst:
 - b) Streitigkeiten gemäss Artikel 5 ZPO;
 - c) direkte Klagen gemäss Artikel 8 ZPO;
 - d) Schiedssachen gemäss Artikel 356 Absatz 1 ZPO;
-- e) Beschwerden gegen Verfügungen des kantonalen Handelsregisteramtes gemäss Artikel 165 der Handelsregisterverordnung[^9].
+- e) Beschwerden gegen Verfügungen des kantonalen Handelsregisteramtes gemäss Artikel 165 der Handelsregisterverordnung[^12].
 - f)\* Beschwerden gegen Verfügungen der Grundbuchämter gemäss Artikel 956a-b ZGB;
-- g)\* Beschwerden gegen Entscheide des Amtschreibers gemäss § 224 und § 225 EG ZGB[^10] sowie Beschwerden gegen Entscheide des Amtsgerichtspräsidenten gemäss § 225<sup>bis</sup> EG ZGB[^11].
+- g)\* Beschwerden gegen Entscheide des Amtschreibers gemäss § 224 und § 225 EG ZGB[^13] sowie Beschwerden gegen Entscheide des Amtsgerichtspräsidenten gemäss § 225<sup>bis</sup> EG ZGB[^14].
 
 <sup>2</sup> In den Fällen von Absatz 1 Buchstaben b und c ist der Präsident der Zivilkammer auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage und für eine vorsorgliche Beweisführung (Art. 158 ZPO) zuständig.
 
@@ -294,7 +294,7 @@ beschliesst:
 <sup>1</sup> Die Beschwerdekammer beurteilt:\*
 
 - a)\* Beschwerden, die gemäss der Schweizerischen Strafprozessordnung sowie der Schweizerischen Jugendstrafprozessordnung in die Zuständigkeit der Beschwerdeinstanz fallen;
-- b)\* Beschwerden gemäss § 3 Absatz 1 Einführungsgesetz zum Bundesgesetz über den ausserprozessualen Zeugenschutz (EG ZeugSG) vom 16. Dezember 2015[^12].
+- b)\* Beschwerden gemäss § 3 Absatz 1 Einführungsgesetz zum Bundesgesetz über den ausserprozessualen Zeugenschutz (EG ZeugSG) vom 16. Dezember 2015[^15].
 
 ###### § 34\* 8. Verfahrensleitung und Prozessinstruktion
 
@@ -314,7 +314,7 @@ beschliesst:
 
 ###### § 34<sup>ter</sup>\* 2. Sachliche Zuständigkeit
 
-<sup>1</sup> Die kantonale Schlichtungsbehörde ist bei Streitigkeiten nach dem Gleichstellungsgesetz[^13] im Bereich der privatrechtlichen Arbeitsverhältnisse zuständig.
+<sup>1</sup> Die kantonale Schlichtungsbehörde ist bei Streitigkeiten nach dem Gleichstellungsgesetz[^16] im Bereich der privatrechtlichen Arbeitsverhältnisse zuständig.
 
 ###### § 34<sup>quater</sup>\* 3. Sekretariat
 
@@ -404,15 +404,15 @@ beschliesst:
 
 <sup>2</sup> Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der Kantonalen Schätzungskommission und ihres Präsidenten.\*
 
-<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^14] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^17] Beschwerde beim Verwaltungsgericht geführt werden.
 
-<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^15] Beschwerde beim Verwaltungsgericht geführt werden.
+<sup>4</sup> In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegesetzes[^18] Beschwerde beim Verwaltungsgericht geführt werden.
 
 ###### § 50\* c) Ausschluss
 
 <sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates, ausgenommen solche betreffend Disziplinarmassnahmen und Auflösung von Dienstverhältnissen.
 
-<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^16]
+<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über[^19]
 
 - a) Begnadigungen;
 - b) Behördenwahlen;
@@ -461,7 +461,7 @@ beschliesst:
 
 <sup>2</sup> Der Präsident kann Streitsachen von grundsätzlicher Bedeutung dem Gesamtgericht übertragen.
 
-<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen[^17], Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^18] und Klagen gegen die Staatliche Pensionskasse.\*
+<sup>3</sup> Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach der Gesetzgebung über die Familienzulagen[^20], Forderungen nach Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^21] und Klagen gegen die Staatliche Pensionskasse.\*
 
 ###### § 54<sup>ter</sup>\* 4. Verfahren
 
@@ -469,7 +469,7 @@ beschliesst:
 
 <sup>2</sup> Er bestimmt Organisation und Verfahren der Schiedsgerichte.
 
-## 3.14. Kantonales Steuergericht[^19]
+## 3.14. Kantonales Steuergericht[^22]
 
 ###### § 55 1. Bestand, Wahlart, Stellvertretung und Beschlussfähigkeit
 
@@ -484,13 +484,15 @@ beschliesst:
 <sup>1</sup> Das Kantonale Steuergericht beurteilt Beschwerden und Rekurse gegen Entscheide über öffentlich-rechtliche Abgaben an Bund, Kanton und Gemeinden, insbesondere\*
 
 - a) über direkte Staats- und Gemeindesteuer;
-- b) über Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer, Billettsteuer, Hundesteuer, Motorfahrzeugsteuer, Feuerwehrsteuer, Fronsteuer;
-- c) über direkte Bundessteuer, Militärpflichtersatz, Verrechnungssteuer und Arbeitsbeschaffungsreserven.
+- b)\* über Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer, Billettsteuer, Hundesteuer, Motorfahrzeugsteuer, Feuerwehrersatzabgabe;
+- c)\* über direkte Bundessteuer, Wehrpflichtersatzabgabe, Verrechnungssteuer und Arbeitsbeschaffungsreserven.
 - d)\* …
 
 <sup>2</sup> …\*
 
 <sup>3</sup> Ausgenommen sind die Gebühren- und Kostenentscheide des Kantonsrates, des Regierungsrates und der Gerichte sowie Entscheide über Konzessionsgebühren.
+
+<sup>3<sup>bis</sup></sup> Das Kantonale Steuergericht beurteilt zudem Anträge auf Schriftensperre der Verwaltung für die Wehrpflichtersatzabgabe.\*
 
 <sup>4</sup> Soweit bisher der Regierungsrat entscheidende Behörde war, hat das zuständige Departement den beschwerdefähigen Entscheid zu erlassen.
 
@@ -515,7 +517,7 @@ beschliesst:
 - a) Entschädigungen für Enteignungen und öffentlich-rechtliche Eigentumsbeschränkungen;
 - b) Beiträge und Gebühren der Grundeigentümer an öffentliche Anlagen;
 - c)\* …
-- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^20];
+- d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^23];
 - e) weitere durch Gesetz oder Beschluss des Kantonsrates bezeichnete Gegenstände.
 
 <sup>2</sup> Der Präsident beurteilt als Einzelrichter Streitfälle bis zu einem Streitwert von 6000 Franken.\*
@@ -794,8 +796,8 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 <sup>2</sup> Amtssitz für die Amtsgerichtspräsidenten und die Amtsgerichte ist für die Amteien\*
 
 - a) Solothurn-Lebern: Solothurn;
-- b) Bucheggberg-Wasseramt[^21]: Solothurn;
-- c) Thal-Gäu[^22]: Balsthal;
+- b) Bucheggberg-Wasseramt[^24]: Solothurn;
+- c) Thal-Gäu[^25]: Balsthal;
 - d) Olten-Gösgen: Olten;
 - e) Dorneck-Thierstein: Dornach.
 
@@ -908,7 +910,7 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 - a) wenn es gegen den Friedensrichter gerichtet ist, der Amtsgerichtspräsident;
 - b)\* …
 - b<sup>bis</sup>)\* …
-- c)\* wenn es gegen den Amtsgerichtspräsidenten als Instruktionsrichter oder als erkennenden Einzelrichter oder gegen den Jugendgerichtspräsidentn als erkennenden Einzelrichter, gegen den Präsidenten der Schätzungskommission oder den Präsidenten des Kantonalen Steuergerichtes gerichtet ist, deren Stellvertreter;
+- c)\* wenn es gegen den Amtsgerichtspräsidenten als Instruktionsrichter oder als erkennenden Einzelrichter oder gegen den Jugendgerichtspräsidenten als erkennenden Einzelrichter, gegen den Präsidenten der Schätzungskommission oder den Präsidenten des Kantonalen Steuergerichtes gerichtet ist, deren Stellvertreter;
 - d)\* wenn es gegen das Mitglied eines Gerichtes oder gegen den Gerichtsschreiber gerichtet ist, das betreffende Gericht in Abwesenheit der betroffenen Person und ohne Zuzug eines Ersatzrichters;
 - e)\* …
 - f)\* …
@@ -1394,6 +1396,11 @@ GS 87, 195
 | 16.12.2015 | 01.07.2016 | § 33<sup>bis</sup> Abs. 1, b) | eingefügt | GS 2015, 60 |
 | 17.05.2017 | 01.10.2017 | § 30 Abs. 1, f) | geändert | GS 2017, 25 |
 | 17.05.2017 | 01.10.2017 | § 30 Abs. 1, g) | eingefügt | GS 2017, 25 |
+| 05.07.2017 | 01.01.2018 | § 6 Abs. 2 | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 12 Abs. 1, c) | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 56 Abs. 1, b) | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 56 Abs. 1, c) | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 56 Abs. 3<sup>bis</sup> | eingefügt | GS 2017, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1410,6 +1417,7 @@ GS 87, 195
 | § 5 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 6 Abs. 1 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 6 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 6 Abs. 2 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | Titel 3.2. | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 7 | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 8 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
@@ -1421,6 +1429,7 @@ GS 87, 195
 | § 12 Abs. 1, b<sup>bis</sup>) | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 12 Abs. 1, c) | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 12 Abs. 1, c) | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
+| § 12 Abs. 1, c) | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 12 Abs. 1, d) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 12 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 12 Abs. 3 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
@@ -1528,8 +1537,11 @@ GS 87, 195
 | § 55 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 55 Abs. 3 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 56 Abs. 1 | 01.12.1985 | 01.01.1986 | geändert | - |
+| § 56 Abs. 1, b) | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
+| § 56 Abs. 1, c) | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 56 Abs. 1, d) | 01.12.1985 | 01.01.1986 | aufgehoben | - |
 | § 56 Abs. 2 | 05.04.1981 | 01.01.1982 | aufgehoben | - |
+| § 56 Abs. 3<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
 | § 57 | 24.09.1989 | 01.01.1990 | totalrevidiert | - |
 | § 58 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 58 Abs. 3 | 12.12.2012 | 01.08.2013 | eingefügt | GS 2012, 84 |
@@ -1672,22 +1684,25 @@ GS 87, 195
 [^1]: Aufgehoben. Es gilt die KV vom 8. Juni 1986.
 [^2]: BGS 113.111.
 [^3]: SR 272.
-[^4]: BGS 221.2.
-[^5]: SR 312.0.
-[^6]: SR 312.0.
-[^7]: SR 312.0.
-[^8]: SR 312.1.
-[^9]: SR 221.411.
-[^10]: BGS 211.1.
-[^11]: BGS 211.1.
-[^12]: BGS 323.1.
-[^13]: SR 151.1.
-[^14]: GS 93, 1060 (BGS 113.111).
-[^15]: GS 92, 325 (BGS 131.1).
-[^16]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^17]: SR 836.1 und SR 836.2.
-[^18]: SR 831.10.
-[^19]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
-[^20]: BGS 931.11.
-[^21]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
-[^22]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^4]: SR 311.0.
+[^5]: BGS 221.2.
+[^6]: SR 311.0.
+[^7]: SR 311.0.
+[^8]: SR 312.0.
+[^9]: SR 312.0.
+[^10]: SR 312.0.
+[^11]: SR 312.1.
+[^12]: SR 221.411.
+[^13]: BGS 211.1.
+[^14]: BGS 211.1.
+[^15]: BGS 323.1.
+[^16]: SR 151.1.
+[^17]: GS 93, 1060 (BGS 113.111).
+[^18]: GS 92, 325 (BGS 131.1).
+[^19]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^20]: SR 836.1 und SR 836.2.
+[^21]: SR 831.10.
+[^22]: Fassung im ganzen Erlass nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
+[^23]: BGS 931.11.
+[^24]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
+[^25]: Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
