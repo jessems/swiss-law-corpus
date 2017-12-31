@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/109391/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/109396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ sur la perception des redevances et autres créances transmises à
 l'encaissement, sur les facilités de paiement, sur la remise, sur les
 éliminations de créances irrécouvrables ainsi que sur les intérêts que
 portent les créances à recouvrer * (Ordonnance sur la perception, OPER)
-du 18.10.2000 (état au 01.01.2017)
+du 18.10.2000 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 246 de la loi du 21 mai 2000 sur les impôts (LI) 1),
@@ -789,13 +789,19 @@ A1 Annexe 1: art. 12, al. 1
 Art. A1-1 *
 1
 Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que
-portent les paiements anticipés des années fiscales 1997 à 2017 sont indiqués
+portent les paiements anticipés des années fiscales 1997 à 2018 sont indiqués
 dans le tableau ci-dessous: *
 Année fiscale
 
 Intérêt moratoire et intérêt
 Intérêt que portent les paierémunératoire (en pour cent) ments anticipés (en pour
 cent)
+
+2018 *
+
+3,00 et 0,50
+
+0
 
 2017 *
 
@@ -869,12 +875,6 @@ cent)
 
 –
 
-2005
-
-3,25
-
-–
-
 1)
 2)
 3)
@@ -898,6 +898,12 @@ Année fiscale
 Intérêt moratoire et intérêt
 Intérêt que portent les paierémunératoire (en pour cent) ments anticipés (en pour
 cent)
+
+2005
+
+3,25
+
+–
 
 20041)
 
@@ -1245,6 +1251,12 @@ Entrée en vigueur
 
 01.01.2017
 
+13.12.2017
+13.12.2017
+
+01.01.2018
+01.01.2018
+
 Elément
 
 Modification
@@ -1268,6 +1280,8 @@ Art. A1-1 al. 1, Tableau, "2016"
 Art. A1-1 al. 1, Tableau, "2015"
 Art. A1-1 al. 1, Tableau, "2014"
 Art. A1-1 al. 1, Tableau, "2013"
+Art. A1-1 al. 1
+Art. A1-1 al. 1, Tableau, "2018"
 
 abrogé
 abrogé
@@ -1312,6 +1326,12 @@ introduit
 renommé
 
 16-075
+
+modifié
+introduit
+
+17-073
+17-073
 
 19
 
@@ -1560,7 +1580,8 @@ Référence ROB
 02.06.2010
 28.11.2012
 09.11.2016
-09.11.2016
+13.12.2017
+13.12.2017
 
 Entrée en vigueur
 01.01.2011
@@ -1575,7 +1596,8 @@ Entrée en vigueur
 01.01.2011
 01.01.2013
 01.01.2017
-01.01.2017
+01.01.2018
+01.01.2018
 
 Art. 45
 Art. 46
@@ -1589,6 +1611,8 @@ Art. 51
 Art. 53
 Art. A1-1
 Art. A1-1 al. 1
+Art. A1-1 al. 1
+Art. A1-1 al. 1, Tableau, "2018"
 Art. A1-1 al. 1, Tableau, "2017"
 Art. A1-1 al. 1, Tableau, "2016"
 Art. A1-1 al. 1, Tableau, "2015"
@@ -1607,6 +1631,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 
 10-49
@@ -1621,6 +1646,15 @@ introduit
 10-49
 12-109
 16-075
+17-073
+17-073
+
+09.11.2016
+
+01.01.2017
+
+introduit
+
 16-075
 
 09.11.2016
