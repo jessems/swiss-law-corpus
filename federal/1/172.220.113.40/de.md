@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH)"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20170301-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des ETH-Rates
 über die Professorinnen und Professoren
 der Eidgenössischen Technischen Hochschulen
 (Professorenverordnung ETH)
-vom 18. September 2003 (Stand am 1. März 2017)
+vom 18. September 2003 (Stand am 1. Januar 2018)
 vom Bundesrat genehmigt am 26. November 2003
 
 Der ETH-Rat,
@@ -466,7 +466,7 @@ Lohn
 1 Bei der Anstellung wird der Anfangslohn zwischen dem Minimal- und dem Maxi-
 
 mallohn vereinbart, die für die betreffende Professorenkategorie massgebend sind.
-2 Die Minimal- und Maximallöhne betragen (Stand 2015):
+2 Die Minimal- und Maximallöhne betragen (Stand 2018):
 
 15
 16
@@ -474,13 +474,13 @@ mallohn vereinbart, die für die betreffende Professorenkategorie massgebend sin
 
 a.
 
-für ordentliche Professorinnen und Professoren 210 530 Franken und
-277 011 Franken;
+für ordentliche Professorinnen und Professoren: 211 793 Franken und
+278 673 Franken;
 
 b.
 
-für ausserordentliche Professorinnen und Professoren 180 070 Franken und
-246 550 Franken;
+für ausserordentliche Professorinnen und Professoren: 181 150 Franken und
+248 030 Franken;
 
 In der AS nicht veröffentlicht (siehe BBl 2008 6004).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
@@ -495,8 +495,8 @@ c.
 
 Bundesrat und Bundesverwaltung
 
-für Assistenzprofessorinnen und Assistenzprofessoren 149 574 Franken und
-216 056 Franken.18
+für Assistenzprofessorinnen und Assistenzprofessoren: 150 471 Franken und
+217 351 Franken.18
 
 3 Bei der Vereinbarung des Anfangslohnes werden die Berufserfahrung, die bishe-
 
@@ -551,8 +551,8 @@ dürfen bis zu 15 Prozent des Höchstbetrages nach Artikel 16 Absatz 2 betragen.
 
 8
 
-Fassung gemäss Ziff. I der V des ETH-Rates vom 18. Sept. 2014, vom BR genehmigt am
-25. März 2015 und in Kraft seit 1. Jan. 2015 (AS 2015 1041).
+Fassung gemäss Ziff. III der V des ETH-Rates vom 14. Dez. 2017, vom BR genehmigt
+am 21. März 2018 und in Kraft seit 1. Jan. 2018 (AS 2018 1265).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
@@ -793,15 +793,15 @@ Ergänzende Leistungen zur Familienzulage
 Familienzulage, sofern diese tiefer ist als jährlich:
 a.
 
-4435 Franken für das erste zulagenberechtigte Kind;
+4462 Franken für das erste zulagenberechtigte Kind;
 
 b.
 
-2864 Franken für jedes weitere zulagenberechtigte Kind;
+2881 Franken für jedes weitere zulagenberechtigte Kind;
 
 c.
 
-3237 Franken für jedes weitere zulagenberechtigte Kind, welches das
+3256 Franken für jedes weitere zulagenberechtigte Kind, welches das
 16. Altersjahr vollendet hat und in Ausbildung steht oder erwerbsunfähig
 ist.30
 
@@ -827,8 +827,8 @@ am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 SR 830.1
 Eingefügt durch Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt
 am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 18. Sept. 2014, vom BR genehmigt am
-25. März 2015 und in Kraft seit 1. Jan. 2015 (AS 2015 1041).
+Fassung gemäss Ziff. III der V des ETH-Rates vom 14. Dez. 2017, vom BR genehmigt
+am 21. März 2018 und in Kraft seit 1. Jan. 2018 (AS 2018 1265).
 SR 836.2
 
 Professorenverordnung ETH
