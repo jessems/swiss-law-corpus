@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "730"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/60329/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/60332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11409"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 730
 Enteignungsgesetz
 (EntG)
-vom 29. Juni 1970 (Stand 1. Januar 2016)
+vom 29. Juni 1970 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969 1, *
@@ -1312,6 +1312,10 @@ Kann keine gütliche Einigung erzielt werden, so entscheidet die Schätzungskomm
 2
 
 Zur Einleitung des Schätzungsverfahrens sind sowohl der von der Eigentumsbeschränkung Betroffene als auch das Gemeinwesen berechtigt.
+3
+
+Bei Entschädigungsansprüchen infolge der Reduktion überdimensionierter Bauzonen
+nach Artikel 15 Absatz 2 des Raumplanungsgesetzes 11 ist dem Kanton Luzern die Gelegenheit zu eröffnen, sich als Partei am Verfahren zu beteiligen. *
 
 § 79
 
@@ -1355,6 +1359,10 @@ VII. Aufhebung der Beschränkung
 Innert 6 Monaten, nachdem der Entscheid über die Entschädigung in Rechtskraft erwachsen ist, hat sich das Gemeinwesen darüber zu entscheiden, ob es die Entschädigung
 bezahlen oder die Eigentumsbeschränkung aufheben will.
 1
+
+11
+
+SR 700
 
 24
 
@@ -1443,25 +1451,25 @@ I. Aufgehobene, vorbehaltene und abgeänderte Gesetze
 Mit dem Inkrafttreten dieses Gesetzes werden alle damit in Widerspruch stehenden Bestimmungen aufgehoben, sofern sie nicht in Absatz 2 vorbehalten sind. Aufgehoben werden insbesondere:
 a.
 das Gesetz über Entschädigungsleistungen bei Abtretung von Grund und Boden
-oder Gebäulichkeiten vom 24. Wintermonat 183011;
+oder Gebäulichkeiten vom 24. Wintermonat 183012;
 b.
-die §§ 78 und 79 des Strassengesetzes vom 15. September 196412;
+die §§ 78 und 79 des Strassengesetzes vom 15. September 196413;
 c.
-die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 196613.
+die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 196614.
 2
 Vorbehalten bleiben:
-a. * die §§ 13, 14 und 62 bis 76 des Strassengesetzes14, ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3;
+a. * die §§ 13, 14 und 62 bis 76 des Strassengesetzes15, ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3;
 b. * …
 c. * § 29 des Weggesetzes 47 Eingefügt durch Weggesetz vom 23. Oktober 1990, in
 Kraft seit dem 1. Januar 1991 (G 1991 3). ;
 d. * § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003 48 Eingefügt durch Geoinformationsgesetz vom 8. September 2003, in Kraft seit dem 1. Januar 2004 (G 2003 321).
 1
 
-11
 12
 13
-
 14
+
+15
 
 Nullband 294
 SRL Nr. 755
@@ -1475,7 +1483,7 @@ SRL Nr. 755
 
 Nr. 730
 
-Das Strassengesetz15 wird wie folgt abgeändert:16
+Das Strassengesetz16 wird wie folgt abgeändert:17
 
 § 89 *
 
@@ -1504,7 +1512,7 @@ dieser Änderung neu gewählt. Ihre Amtsdauer endet vorzeitig am 31. Dezember 20
 § 90
 
 IV. Inkrafttreten
-Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen17.
+Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen18.
 1
 
 2
@@ -1512,10 +1520,10 @@ Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröff
 Es findet Anwendung auf alle Enteignungen, für die im Zeitpunkt des Inkrafttretens
 das Schätzungsverfahren noch nicht eingeleitet ist.
 
-15
 16
-
 17
+
+18
 
 SRL Nr. 755
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
@@ -1556,6 +1564,7 @@ Ingress
 § 58
 § 59
 § 59 Abs. 1
+§ 78 Abs. 3
 § 85 Abs. 2
 § 86
 § 87
@@ -1594,6 +1603,7 @@ Beschlussdatum
 03.07.1972
 03.07.1972
 16.06.2008
+19.06.2017
 19.03.2007
 03.07.1972
 23.11.1987
@@ -1632,6 +1642,7 @@ Inkrafttreten
 01.01.1973
 01.01.1973
 01.01.2009
+01.01.2018
 01.01.2008
 01.01.1973
 01.03.1988
@@ -1670,6 +1681,7 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1708,6 +1720,7 @@ G 2008 333
 G XVIII 193
 G XVIII 193
 G 2008 333
+G 2017-104
 G 2007 108
 G XVIII 193
 G 1988 21
@@ -1761,6 +1774,7 @@ Beschlussdatum
 16.03.2015
 16.03.2015
 16.03.2015
+19.06.2017
 
 Inkrafttreten
 01.01.1971
@@ -1799,6 +1813,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 
 Element
 Erlass
@@ -1837,6 +1852,7 @@ Ingress
 § 41
 § 89
 § 89b
+§ 78 Abs. 3
 
 Änderung
 Erstfassung
@@ -1874,6 +1890,7 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -1913,3 +1930,4 @@ G 2015 201
 G 2015 201
 G 2015 201
 G 2015 201
+G 2017-104
