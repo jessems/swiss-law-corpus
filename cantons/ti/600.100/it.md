@@ -3,29 +3,28 @@ jurisdiction: "TI"
 number: "600.100"
 title: "Legge sulla gestione e sul controllo finanziario dello Stato"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/107628/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/107635/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20355"
 format: "pdf"
 ---
 
-2.5.1.1
+600.100
 Legge
-sulla gestione e sul controllo finanziario dello Stato (LGF)1
+sulla gestione e sul controllo finanziario dello Stato
+(LGF)1
 (del 20 gennaio 1986)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 20 marzo 1985 n. 2910 del Consiglio di Stato,
 decreta:
 Capitolo I
-2
-Campo d’applicazione e principi della gestione e del controllo finanziario
+Campo d’applicazione e principi della gestione e del controllo finanziario2
 Campo d’applicazione
 1Questa legge disciplina, nell’ambito della pianificazione cantonale, la gestione
 Art. 1
 finanziaria dello Stato, in particolare la pianificazione finanziaria, il preventivo, il conto annuale, il
-3
-controlling e l’analisi finanziaria, nonché il controllo della gestione finanziaria e dei crediti.
+controlling e l’analisi finanziaria, nonché il controllo della gestione finanziaria e dei crediti.3
 2La legge si applica all’Amministrazione cantonale, comprese le sue aziende la cui autonomia non
 è disciplinata da una legislazione speciale federale o cantonale.
 Principi
@@ -37,8 +36,7 @@ c) della parsimonia;
 d) dell’economicità;
 e) della causalità;
 f) della compensazione dei vantaggi;
-4
-g) del divieto del vincolo delle entrate sia di conto economico sia di investimento.
+g) del divieto del vincolo delle entrate sia di conto economico sia di investimento.4
 Principio della legalità
 1Le spese necessitano di una base legale.
 Art. 3
@@ -59,24 +57,22 @@ Art. 5
 sopportabilità dei costi diretti e indiretti che ne derivano.
 2Le spese devono essere effettuate nell’ordine dettato dalle priorità definite dalla pianificazione, in
 particolare dalle linee direttive.
-3Le decisioni del Parlamento che comportano nuove spese superiori ai limiti previsti dall’art. 42
-della Costituzione cantonale devono essere approvate dalla maggioranza assoluta dei suoi
-6
-membri.
-1
 
 Titolo modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU
 2004, 251.
-2
-Titolo del capitolo modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-3
-Cpv. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
+2 Titolo del capitolo modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+3 Cpv. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
 2004, 251.
-4
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-5
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+4 Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+1
 
+1
+
+600.100
+3Le decisioni del Parlamento che comportano nuove spese superiori ai limiti previsti dall’art. 42
+
+della Costituzione cantonale devono essere approvate dalla maggioranza assoluta dei suoi
+membri.5
 Principio dell’economicità
 Art. 6
 Per ogni decisione deve essere scelta la variante che permetta di raggiungere gli
@@ -92,24 +88,17 @@ strutture pubbliche devono essere prelevati contributi.
 3La legislazione speciale fissa le modalità e l’importanza di questi contributi, che non devono però
 superare i costi effettivi.
 Principio del divieto del vincolo delle entrate
-7
-sia di conto economico sia di investimento
-8
-1
-Art. 8
-Per la copertura di singole spese attraverso finanziamenti speciali o per
+sia di conto economico sia di investimento6
+1Per la copertura di singole spese attraverso finanziamenti speciali o per
+Art. 87
 l’ammortamento immediato di determinate spese non possono essere prelevate quote fisse delle
 entrate di conto economico e di investimento.
 2Sono riservate le disposizioni speciali contenute nell’art. 13 della presente legge.
 Capitolo II
-9
-Principi e struttura dei conti
-10
-
-Principi di presentazione dei conti
-11
+Principi e struttura dei conti8
+Principi di presentazione dei conti9
 1La presentazione dei conti deve fornire un quadro fedele della situazione finanziaria,
-Art. 9
+Art. 910
 patrimoniale e reddituale dell’Amministrazione cantonale.
 2In particolare deve permettere di:
 a) …;
@@ -135,36 +124,31 @@ l’utilizzazione del credito è limitata sia all’importo autorizzato dal prev
 quantitativa) che al periodo di preventivo (specialità temporale);
 h) principio della comparabilità: i conti devono permettere il confronto tra gestioni di anni diversi
 e con dati di altri enti pubblici;
-i)
-principio della continuità operativa: nella presentazione dei conti occorre tenere conto della
-permanenza delle attività svolte dallo Stato;
-
-6
-
 Cpv. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
 Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-8
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-9
-Titolo del capitolo modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-10
-Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-11
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
+7 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+8 Titolo del capitolo modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+9 Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+10 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
 2004, 251.
-7
+5
+6
 
+2
+
+600.100
+i)
+
+principio della continuità operativa: nella presentazione dei conti occorre tenere conto della
+permanenza delle attività svolte dallo Stato;
 l)
-
 principio della rilevanza: indicazione delle informazioni necessarie per una valutazione rapida
 e completa dello stato della gestione finanziaria e del patrimonio tenendo conto della loro
 materialità;
 m) principio del mantenimento dei metodi contabili: i principi alla base della presentazione dei
 conti devono, se possibile, restare invariati nel lungo periodo.
 Principi di tenuta dei conti
-12
-Art. 9a
-La tenuta dei conti è retta dai seguenti principi:
+Art. 9a11 La tenuta dei conti è retta dai seguenti principi:
 a) principio dell’unità e della completezza: è tenuta un’unica contabilità generale per
 l’Amministrazione cantonale; essa contiene tutte le operazioni del periodo;
 b) principio della veridicità: le registrazioni contabili devono corrispondere ai fatti e devono
@@ -176,30 +160,21 @@ d) principio della tracciabilità: le operazioni devono essere registrate in mod
 comprensibile. Le correzioni devono essere annotate come tali e le registrazioni contabili
 devono essere attestate da pezze giustificative.
 Bilancio patrimoniale
-13
-1Il bilancio patrimoniale comprende i beni amministrativi e patrimoniali, gli impegni e il
-Art. 10
+Art. 1012 1Il bilancio patrimoniale comprende i beni amministrativi e patrimoniali, gli impegni e il
 capitale proprio.
 2Il bilancio patrimoniale è formato dagli attivi e dai passivi esistenti al momento della chiusura
 annuale dei conti.
 3Il bilancio patrimoniale è allestito secondo le direttive di armonizzazione contabile intercantonale.
 Attivi
-
-14
-
-1Gli attivi si compongono dei beni patrimoniali e di quelli amministrativi.
-Art. 11
+Art. 1113 1Gli attivi si compongono dei beni patrimoniali e di quelli amministrativi.
 2Sono definiti beni patrimoniali i beni che non servono direttamente all’esecuzione di compiti
 pubblici e che possono quindi essere alienati. Essi comprendono pure la liquidità, i crediti, i ratei e
 risconti attivi e gli anticipi ai finanziamenti speciali.
 3I beni amministrativi servono direttamente all’esecuzione di un compito pubblico. Si tratta in
 particolare degli investimenti e dei contributi per investimenti.
 4...
-
 Passivi
-15
-1I passivi si compongono del capitale di terzi e del capitale proprio.
-Art. 12
+Art. 1214 1I passivi si compongono del capitale di terzi e del capitale proprio.
 2Il capitale di terzi consiste nei debiti, negli accantonamenti, nei ratei e risconti passivi e negli
 impegni per finanziamenti speciali.
 3Il capitale proprio è composto dai fondi di capitale proprio, dalle riserve e dall’eccedenza attiva o
@@ -215,41 +190,32 @@ vincolate non coprono temporaneamente le uscite.
 4Sugli anticipi e gli impegni nei confronti dei finanziamenti speciali non sono calcolati gli interessi.
 5Il Consiglio di Stato stralcia i finanziamenti speciali il cui scopo è stato conseguito o non può più
 essere raggiunto convenientemente e ne informa il Gran Consiglio in sede di presentazione del
-16
-conto annuale.
-Impegni condizionali
-12
-
-17
+conto annuale.15
 
 Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-14
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-15
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-16
-Cpv. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
+13 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+14 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+15 Cpv. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
 2004, 251.
-17
-Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-13
+11
+12
 
+3
+
+600.100
+
+Impegni condizionali16
 1L’assunzione di impegni mediante fideiussioni o altre garanzie deve essere
 Art. 14
 autorizzata da leggi o decreti legislativi.
-2…18
-
+2…17
 Art. 14a
 
-19
-
-...
+...18
 
 Valutazione degli attivi
-20
-1Gli attivi sono registrati nel bilancio:
-Art. 15
+Art. 1519 1Gli attivi sono registrati nel bilancio:
 a) al valore venale per i beni patrimoniali;
 b) al valore d’acquisizione o di costruzione per i beni amministrativi, tenuto conto dei relativi
 ammortamenti.
@@ -260,22 +226,15 @@ trasferiti contabilmente nei beni patrimoniali.
 giustificati da provata utilità pubblica.
 5I prestiti e le partecipazioni vanno di regola valutati secondo criteri commerciali.
 Valutazione dei passivi
-21
-Art. 15a 1Il capitale di terzi è valutato di regola al valore nominale.
+Art. 15a20 1Il capitale di terzi è valutato di regola al valore nominale.
 2Gli accantonamenti sono costituiti al fine di coprire impegni probabili originati da eventi del
 passato e per i quali l’importo e/o la scadenza sono incerti ma stimabili.
 Art. 16
 
-22
+…21
 
-…
-
-23
-
-Conto economico
-24
-1Il conto economico contiene le spese e i ricavi del relativo periodo contabile. Essi
-Art. 17
+Conto economico22
+Art. 1723 1Il conto economico contiene le spese e i ricavi del relativo periodo contabile. Essi
 modificano il capitale proprio.
 2Il conto economico presenta:
 a) il risultato dell’attività ordinaria;
@@ -284,9 +243,7 @@ c) il risultato totale che modifica il capitale proprio.
 3Le spese ed i ricavi sono considerati straordinari qualora questi non possano essere previsti,
 influenzati o controllati e qualora non facciano parte dell’attività operativa.
 Ammortamenti
-25
-1Il valore residuo a bilancio dei beni amministrativi è ammortizzato in funzione della loro
-Art. 18
+Art. 1824 1Il valore residuo a bilancio dei beni amministrativi è ammortizzato in funzione della loro
 durata d’utilizzo. I tassi di ammortamento ordinari sono stabiliti nel regolamento.
 2Se la situazione finanziaria e quella congiunturale lo permettono, possono essere previsti a
 preventivo ammortamenti straordinari.
@@ -299,53 +256,42 @@ Contabilizzazioni interne
 Art. 19
 2Si deve procedere a contabilizzazioni interne in particolare se queste sono necessarie per una
 fatturazione più precisa delle prestazioni a terzi o ai finanziamenti speciali, per assicurare
+Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+Cpv. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+18 Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU 2004,
+251.
+19 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+20 Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+21 Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+22 Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+23 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+24 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+16
+17
+
+4
+
+600.100
 un’economica esecuzione dei compiti pubblici o per confrontare i costi tra diverse unità
 amministrative.
 3Contabilizzazioni interne, utilizzate esclusivamente a fini di calcolazione di costi, sono eseguite
-26
-unicamente nell’ambito della contabilità analitica.
-18
-
-Cpv. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU 2004,
-251.
-20
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-21
-Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-22
-Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-23
-Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-24
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-25
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-19
-
-27
-
-Conto degli investimenti
-28
-1Il conto degli investimenti considera i movimenti finanziari che servono alla creazione
-Art. 20
+unicamente nell’ambito della contabilità analitica.25
+Conto degli investimenti26
+Art. 2027 1Il conto degli investimenti considera i movimenti finanziari che servono alla creazione
 di importanti beni amministrativi propri o sussidiati, con una durata di utilizzazione di più anni.
 2Il conto degli investimenti deve indicare l’investimento lordo e netto, l’autofinanziamento e
 l’avanzo o il disavanzo totale.
 3Le uscite e le entrate per investimenti sono considerate straordinarie qualora queste non possano
-29
-essere previste, influenzate o controllate e qualora non facciano parte dell’attività operativa.
+essere previste, influenzate o controllate e qualora non facciano parte dell’attività operativa.28
 Conto dei flussi di mezzi liquidi
-30
-Art. 20a 1Il conto dei flussi di mezzi liquidi presenta l’origine e l’utilizzo dei fondi.
+Art. 20a29 1Il conto dei flussi di mezzi liquidi presenta l’origine e l’utilizzo dei fondi.
 2Il conto dei flussi di mezzi liquidi mostra:
 a) la variazione della liquidità proveniente da attività operative;
 b) la variazione della liquidità proveniente da attività d’investimento (saldo del conto degli
 investimenti);
 c) la variazione della liquidità proveniente da attività di finanziamento.
 Allegato
-31
-Art. 20b L’allegato ai conti annuali:
+Art. 20b30 L’allegato ai conti annuali:
 a) indica le regole di presentazione dei conti e le relative deroghe;
 b) offre una visione d’insieme dei principi di presentazione dei conti, compresi quelli di stesura e
 di valutazione del conto annuale;
@@ -356,63 +302,48 @@ f) contiene il dettaglio delle immobilizzazioni;
 g) fornisce delle indicazioni complementari ai fini della valutazione dello stato del patrimonio, dei
 ricavi e delle spese, delle entrate e delle uscite per investimenti, degli impegni, nonché dello
 stato dei rischi finanziari.
-32
-
-Contabilità analitica
-33
-1Per la determinazione del costo di specifiche prestazioni o di servizi fatturati
-Art. 21
+Contabilità analitica31
+Art. 2132 1Per la determinazione del costo di specifiche prestazioni o di servizi fatturati
 all’esterno e per l’ottenimento di una gestione più economica può essere elaborata una contabilità
 analitica a titolo complementare.
 2Sugli oggetti di calcolo vengono di regola rappresentati i costi pieni. I criteri di calcolo e di riparto
 dei costi dei servizi centrali sono centralizzati presso il Dipartimento competente.
 Art. 21a
 
-34
-
-…
-
+…33
 Capitolo III
 Crediti
+
 Credito di impegno
 1Il credito d’impegno autorizza l’assunzione di impegni finanziari fino all’importo di
 Art. 22
 spesa stabilito e per uno specifico scopo, la cui realizzazione è di durata limitata, e può coprire più
-35
-di un esercizio annuale.
-1bisL’istanza competente autorizza la spesa lorda, stanziando il relativo credito al netto di eventuali
-36
-entrate per contributi.
-2Il credito d’impegno va chiesto in particolare per investimenti propri, contributi a terzi di gestione e
-investimento, come pure per impegni condizionali (secondo l’art. 14).
-26
+di un esercizio annuale.34
 
 Cpv. introdotto dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
 Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-28
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-29
-Cpv. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-30
-Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-31
-Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-32
-Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-33
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-34
-Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU 2004,
+27 Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+28 Cpv. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+29 Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+30 Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+31 Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+32 Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+33 Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU 2004,
 251.
-35
-Cpv. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-36
-Cpv. introdotto dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 12.
-27
+34 Cpv. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+25
+26
 
+5
+
+600.100
+1bisL’istanza competente autorizza la spesa lorda, stanziando il relativo credito al netto di eventuali
+
+entrate per contributi.35
+2Il credito d’impegno va chiesto in particolare per investimenti propri, contributi a terzi di gestione e
+investimento, come pure per impegni condizionali (secondo l’art. 14).
 3Le quote annue di utilizzazione vanno iscritte al lordo nel preventivo.
 4La richiesta di crediti d’impegno di competenza del Gran Consiglio deve essere accompagnata
-
 da un messaggio esplicativo.
 5Modifiche sostanziali del progetto a cui è destinato un credito d’impegno devono essere
 sottoposte preventivamente all’istanza che l’ha concesso.
@@ -427,19 +358,13 @@ Crediti d’opera
 Art. 23
 Un credito d’impegno destinato a una singola opera è detto credito d’opera.
 Credito-quadro
-37
-1Un credito d’impegno che serve alla realizzazione di un programma articolato in più
-Art. 24
+Art. 2436 1Un credito d’impegno che serve alla realizzazione di un programma articolato in più
 interventi è detto credito quadro.
 2…
 3Con la decisione su un credito quadro va stabilita l’istanza competente per la sua suddivisione in
 singoli crediti d’impegno.
-38
-
-Credito aggiuntivo
-39
-1Il credito aggiuntivo è il complemento di un credito d’impegno.
-Art. 25
+Credito aggiuntivo37
+Art. 2538 1Il credito aggiuntivo è il complemento di un credito d’impegno.
 2Il credito aggiuntivo deve essere chiesto se il sorpasso prevedibile o accertato sarà di almeno il
 10% del credito originario e superiore a 100 000.-- franchi. Per sorpassi inferiori è sufficiente
 chiedere la ratifica ad opera terminata contestualmente alla presentazione del primo consuntivo
@@ -462,32 +387,31 @@ Art. 27
 procedere ad una determinata spesa sino a concorrenza dell’importo fissato.
 2I crediti di preventivo decadono con chiusura del periodo annuale per il quale furono concessi.
 Limiti di competenza
-40
-Art. 27a 1Salvo eccezioni previste dalla Legge, gli atti che comportano una nuova spesa unica
+Art. 27a39 1Salvo eccezioni previste dalla Legge, gli atti che comportano una nuova spesa unica
 fino a 500’000 franchi e ricorrente fino a 125’000 franchi sono di competenza del Consiglio di
 Stato.
+Cpv. introdotto dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 12.
+Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+37 Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+38 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
+2004, 251.
+39 Art. introdotto dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 12.
+35
+36
+
+6
+
+600.100
 2I limiti di cui al cpv. 1 si riferiscono alla spesa totale, dedotte eventuali entrate per contributi, nella
+
 misura in cui il loro versamento e la loro entità sono certi.
 Nuove spese in preventivo
-
-37
-
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-39
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
-2004, 251.
-40
-Art. introdotto dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 12.
-38
-
 1Per spese prevedibili per le quali al momento della decisione sul preventivo manca la
 Art. 28
 necessaria base legale, i crediti devono essere evidenziati in modo chiaro e restano bloccati fino a
 quando la relativa base legale entra in vigore.
-2…41
-3…42
-
+2…40
+3…41
 Sorpasso di crediti di preventivo
 1Il sorpasso di crediti di preventivo è consentito unicamente per le spese che:
 Art. 29
@@ -499,32 +423,24 @@ sono compensate da risparmi in voci di spesa simili.
 2Di questi sorpassi si deve riferire al Gran Consiglio in sede di consuntivo.
 Art. 29a
 
-43
-
-…
-
+…42
 Capitolo IV
-44
-Piano finanziario e conto annuale
+Piano finanziario e conto annuale43
+
 Piano finanziario
 1Il Consiglio di Stato allestisce periodicamente un piano finanziario, secondo la legge
 Art. 30
 sulla pianificazione cantonale.
 2Il piano finanziario deve fornire una visione su:
-45
-a) spese e ricavi del conto economico;
+a) spese e ricavi del conto economico;44
 b) uscite ed entrate del conto degli investimenti;
-46
-c) conseguente fabbisogno finanziario e indicazioni circa il suo finanziamento;
+c) conseguente fabbisogno finanziario e indicazioni circa il suo finanziamento;45
 d) evoluzione del patrimonio e dei debiti;
 e) ripercussioni finanziarie degli interventi indicati nelle Linee direttive.
 3Il Consiglio di Stato sottopone il piano finanziario e le relative modifiche al Gran Consiglio
-47
-secondo la procedura prevista dalla legge sulla pianificazione cantonale.
+secondo la procedura prevista dalla legge sulla pianificazione cantonale.46
 Preventivo
-48
-1Il preventivo deve rispecchiare la struttura organizzativa dell’Amministrazione e il
-Art. 31
+Art. 3147 1Il preventivo deve rispecchiare la struttura organizzativa dell’Amministrazione e il
 piano dei conti allestito secondo le direttive di armonizzazione contabile intercantonale.
 2Il preventivo è elaborato tenendo conto del piano finanziario, e deve essere accompagnato da un
 adeguato commento e da riassunti statistici.
@@ -537,35 +453,24 @@ crediti concessi nel preventivo dell’anno precedente. Le eccezioni ed i casi p
 nel Regolamento.
 5Il preventivo è stabilito secondo i principi descritti all’art. 9 cpv. 4.
 Vincolo di bilancio:
-preventivo
-49
-Art. 31a 1Di principio, il preventivo di gestione corrente deve essere presentato in equilibrio.
-
-41
-
 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 12; precedente modifica: BU 2004,
 251.
-42
-Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 12.
-43
-Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU 2004,
+41 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 12.
+42 Art. abrogato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU 2004,
 251.
-44
-Titolo del capitolo modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-45
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-46
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-47
-Cpv. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 573.
-48
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-49
-Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
+43 Titolo del capitolo modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+44 Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+45 Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+46 Cpv. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 573.
+47 Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+40
 
-2Tenuto
+7
 
-conto della situazione economica, il preventivo del conto di gestione corrente può
+600.100
+preventivo
+Art. 31a48 1Di principio, il preventivo di gestione corrente deve essere presentato in equilibrio.
+2Tenuto conto della situazione economica, il preventivo del conto di gestione corrente può
 presentare un disavanzo di esercizio, ma non superiore al 4% dei ricavi correnti, dedotti gli
 accrediti interni, i prelevamenti da finanziamenti speciali e i contributi da riversare.
 3Se le misure di contenimento della spesa e/o di aumento dei ricavi non sono sufficienti per
@@ -573,8 +478,7 @@ raggiungere l’obiettivo di cui al cpv. 2, interviene una modifica del coeffici
 sufficiente a contenere il disavanzo entro il limite indicato.
 Deroga:
 condizioni
-50
-Art. 31b 1In caso di grave crisi economica o di bisogni finanziari eccezionali, il limite di cui all’art.
+Art. 31b49 1In caso di grave crisi economica o di bisogni finanziari eccezionali, il limite di cui all’art.
 31a cpv. 2 può essere aumentato fino al 5%.
 2L’aumento del limite di cui al cpv. 1 deve essere approvato dalla maggioranza assoluta dei
 membri del Gran Consiglio.
@@ -589,13 +493,11 @@ Consiglio.
 6La deroga può essere applicata per al massimo due anni consecutivi, ritenuto il protrarsi delle
 condizioni di cui ai capoversi 3 e 4.
 Compensazione dei risultati di esercizio a consuntivo
-51
-Art. 31c 1I disavanzi e gli avanzi del conto di gestione corrente sono addebitati, rispettivamente
+Art. 31c50 1I disavanzi e gli avanzi del conto di gestione corrente sono addebitati, rispettivamente
 accreditati, a un conto di compensazione tenuto in modo distinto dal conto amministrativo.
 2I disavanzi del conto di compensazione devono essere compensati entro quattro anni.
 Piano di riequilibrio finanziario
-52
-Art. 31d 1Nel caso di un disavanzo del conto di compensazione che eccede il 9% dei ricavi
+Art. 31d51 1Nel caso di un disavanzo del conto di compensazione che eccede il 9% dei ricavi
 correnti, dedotti gli accrediti interni, i prelevamenti da finanziamenti speciali e i contributi da
 riversare, il Consiglio di Stato presenta al Gran Consiglio un piano di riequilibrio finanziario che
 permetta di riequilibrare il conto entro un periodo di quattro anni.
@@ -605,8 +507,7 @@ aumento dei ricavi.
 a condizione che l’equilibrio del conto di compensazione possa comunque essere garantito
 secondo quanto previsto dal cpv. 1.
 Votazione popolare su singole misure di risanamento
-53
-Art. 31e 1Se nell’ambito dell’esercizio del diritto di referendum una o più misure di riequilibrio
+Art. 31e52 1Se nell’ambito dell’esercizio del diritto di referendum una o più misure di riequilibrio
 adottate in virtù dell’art. 31d sono rifiutate in votazione popolare, il Consiglio di Stato presenta al
 Gran Consiglio delle nuove misure di pari effetto finanziario che permettono di ottemperare
 all’esigenza di cui all’art. 31d.
@@ -614,32 +515,27 @@ all’esigenza di cui all’art. 31d.
 3Il Gran Consiglio delibera tempestivamente sulle proposte del Consiglio di Stato; l’art. 31d cpv. 3
 si applica per analogia.
 Riduzione e aumento del coefficiente di imposta
-54
-Art. 31f 1Il Parlamento può decidere una riduzione o un aumento del coefficiente di imposta.
+Art. 31f53 1Il Parlamento può decidere una riduzione o un aumento del coefficiente di imposta.
 2Il Parlamento può decidere una riduzione del coefficiente di imposta soltanto se:
 a) il preventivo, dopo la riduzione del coefficiente di imposta, presenta un disavanzo di esercizio
 non superiore ai limiti previsti dall’articolo 31a cpv. 2;
+Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
+Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
+50 Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
+51 Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
+52 Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
+53 Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
+48
+49
+
+8
+
+600.100
 b) il conto di compensazione presenta un saldo almeno in equilibrio.
 3Il Parlamento può decidere un aumento del coefficiente di imposta se approvato dalla
 maggioranza qualificata di almeno 2/3 dei votanti.
-50
-
-Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
-Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
-52
-Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
-53
-Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
-54
-Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 312.
-51
-
-55
-
-Conto annuale
-56
-1Il conto annuale comprende i seguenti elementi:
-Art. 32
+Conto annuale54
+Art. 3255 1Il conto annuale comprende i seguenti elementi:
 a) il bilancio patrimoniale;
 b) il conto economico;
 c) il conto degli investimenti;
@@ -656,13 +552,11 @@ essere presentati al Gran Consiglio per confronto.
 5Il conto annuale e il rendiconto devono essere trasmessi al Gran Consiglio entro il 15 aprile
 dell’anno successivo.
 Indicatori finanziari
-57
-Art. 32a Per una valutazione della situazione finanziaria devono essere presi in considerazione
+Art. 32a56 Per una valutazione della situazione finanziaria devono essere presi in considerazione
 e presentati nell’allegato gli indicatori finanziari allestiti secondo le direttive di armonizzazione
 contabile intercantonale.
 Consolidamento
-58
-Art. 32b 1Le seguenti istituzioni fanno parte del perimetro di consolidamento:
+Art. 32b57 1Le seguenti istituzioni fanno parte del perimetro di consolidamento:
 a) Gran Consiglio;
 b) Consiglio di Stato;
 c) Organizzazioni giudiziarie;
@@ -677,57 +571,53 @@ c) lo Stato contribuisce in modo determinante al funzionamento e/o alle spese d�
 dell’organizzazione;
 d) lo Stato è in grado di influenzare in modo determinante l’attività dell’organizzazione;
 e) lo Stato ha degli impegni nei confronti dell’organizzazione.
+Art. 32c58 1Il Governo definisce degli obiettivi politici, strategici e operativi per ogni unità
+amministrativa, integrandoli nella pianificazione finanziaria e nel preventivo.
+2Il Governo attua un controllo di gestione nell’ambito del conto annuale valutando il
+raggiungimento degli obiettivi posti.
+3Il controllo di gestione avviene tramite indicatori.
+4Le modalità di attuazione del controllo di gestione sono definite nel Regolamento.
 Capitolo V
 Organi e competenze
 Consiglio di Stato
 Art. 33
 Il Consiglio di Stato ha segnatamente le seguenti competenze:
-a) l’elaborazione del progetto di preventivo e del conto annuale da trasmettere al Gran
-59
-Consiglio;
+
+Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+56 Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+57 Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+58 Art. introdotto dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
+54
+55
+
+9
+
+600.100
+a)
+
+l’elaborazione del progetto di preventivo e del conto annuale da trasmettere al Gran
+Consiglio;59
 b) l’elaborazione e l’aggiornamento annuale del piano finanziario;
 c) l’assunzione di impegni per l’esecuzione delle spese incluse nel preventivo, se non vi è una
 delega particolare ai dipartimenti;
 d) la concessione di sorpassi di credito entro i limiti dell’art. 29 di questa legge;
 e) l’acquisizione, l’alienazione e la gestione di beni immobili che non sono destinati
-60
-durevolmente all’adempimento di compiti pubblici (beni patrimoniali);
+durevolmente all’adempimento di compiti pubblici (beni patrimoniali);60
 f) il cambiamento di destinazione di beni amministrativi, in quanto ciò non implichi investimento
 in opere edili;
-55
-
-Nota marginale modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-Art. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-57
-Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-58
-Art. introdotto dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-59
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-60
-Lett. modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-56
-
-g)
-h)
+g) il trasferimento nei beni patrimoniali di beni amministrativi mobili non più necessari;
+h) …;61
 i)
-
-il trasferimento nei beni patrimoniali di beni amministrativi mobili non più necessari;
-61
-…;
 l’abbandono di crediti inesigibili o in manifesta sproporzione con i costi di esazione, se non vi
 è una delega esplicita ai dipartimenti.
-62
 l)
-…;
+…;62
 m) la stipulazione di contratti di prestazione annuali o su più periodi con la Confederazione,
 riservate le competenze definite da leggi speciali. Esso può delegare questa competenza ai
-63
-Dipartimenti competenti.
+Dipartimenti competenti.63
 Dipartimento delle finanze e dell’economia
-64
-Art. 34
-Al Dipartimento delle finanze e dell’economia sono affidati i seguenti compiti:
+Art. 3464 Al Dipartimento delle finanze e dell’economia sono affidati i seguenti compiti:
 a) l’organizzazione di tutto il sistema contabile, degli inventari e dell’archiviazione dei documenti
 contabili che devono essere comunque conservati per almeno 10 anni in originale oppure,
 ove la forza legale sia garantita, in copia o su altri supporti d’informazione;
@@ -735,11 +625,9 @@ b) la formulazione di progetti di regolamenti di applicazione sulla gestione fin
 richiesta di crediti;
 c) l’emanazione di direttive sulla gestione finanziaria;
 d) la preparazione del progetto di piano finanziario, di preventivo e di conto annuale
-65
-all’attenzione del Consiglio di Stato;
+all’attenzione del Consiglio di Stato;65
 e) l’esame periodico, all’indirizzo del Consiglio di Stato, dell’evoluzione delle spese e delle
-66
-entrate;
+entrate;66
 f) la presa di posizione sulle conseguenze finanziarie e la legalità delle proposte di messaggio e
 di risoluzione governativa, nonché sui sorpassi dei crediti di preventivo;
 g) la tenuta della contabilità;
@@ -749,20 +637,35 @@ l’acquisizione di mezzi finanziari a breve, medio e lungo termine;
 l)
 la gestione della tesoreria, in particolare la gestione e il piazzamento sicuro e a condizioni
 favorevoli dei beni patrimoniali mobili;
-67
-m) …;
+m) …;67
 n) l’autorizzazione ad altri servizi di tenere contabilità separate e ausiliarie, sentito il Controllo
 cantonale delle finanze;
 o) la consulenza agli altri dipartimenti in materia finanziaria;
 p) la gestione e l’organizzazione delle attività di controlling nonché la gestione dei dati, le
 informazioni finanziarie e l’analisi critica della spesa;
 q) la designazione dei servizi che sono oggetto di una contabilità analitica, ai sensi dell’art. 21
-68
-della presente legge;
+della presente legge;68
 r) la definizione delle direttive d’introduzione, l’implementazione e la gestione della contabilità
 analitica presso i servizi dell’Amministrazione che ne fanno richiesta, nel rispetto delle
 esigenze contabili del Cantone e delle direttive emanate.
 Dipartimenti
+Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+Lett. modificata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+61 Lett. abrogata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+62 Lett. abrogata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
+2004, 251.
+63 Lett. introdotta dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
+64 Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+65 Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+66 Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+67 Lett. abrogata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+68 Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+59
+60
+
+10
+
+600.100
 1I Dipartimenti sono responsabili:
 Art. 35
 a) di formulare le richieste di credito da inserire nel Piano finanziario e nel preventivo, e le
@@ -775,49 +678,21 @@ d) di utilizzare parsimoniosamente ed economicamente crediti e valori loro affid
 e) di far valere le pretese finanziarie dello Stato verso terzi;
 f) di tenere il controllo dei crediti quadro, d’impegno e di preventivo, nonché gli altri libri ed
 inventari loro prescritti;
-
-61
-
-Lett. abrogata dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-Lett. abrogata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79; precedente modifica: BU
-2004, 251.
-63
-Lett. introdotta dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
-64
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-65
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-66
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-67
-Lett. abrogata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-68
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-62
-
-g)
-
-di formulare le proposte di pagamento corredate da una decisione formale e relativa
-69
-documentazione;
+g) di formulare le proposte di pagamento corredate da una decisione formale e relativa
+documentazione;69
 h) di gestire le partecipazioni amministrative nei settori di loro competenza, sentito il
-70
-Dipartimento delle finanze e dell’economia.
+Dipartimento delle finanze e dell’economia.70
 2Una contabilizzazione può essere eseguita unicamente sulla base di una richiesta formale
-71
-effettuata dall’istanza competente.
+effettuata dall’istanza competente.71
 3Le funzioni di chi è competente ad ordinare una spesa e di chi è incaricato di liquidarla sono di
 regola sottoposte alla separazione personale.
 4Una proroga della riscossione di un credito può essere concessa unicamente se questo non
 viene ulteriormente messo in pericolo. Se possibile deve essere richiesta un’adeguata garanzia.
+
 Capitolo VI
 Controllo cantonale delle finanze72
-73
-
-Statuto
-74
-1Il Controllo cantonale delle finanze è l’organo amministrativo superiore del Cantone in
-Art. 36
+Statuto73
+Art. 3674 1Il Controllo cantonale delle finanze è l’organo amministrativo superiore del Cantone in
 materia di controllo della gestione finanziaria:
 a) del Gran Consiglio;
 b) del Consiglio di Stato;
@@ -831,8 +706,7 @@ finanziariamente o concede aiuti finanziari.
 Stato stabilisce a quale dei suoi membri, escluso il direttore del Dipartimento delle finanze e
 dell’economia, è attribuito amministrativamente.
 Competenze
-75
-Art. 36a 1Il Controllo cantonale delle finanze coadiuva il Consiglio di Stato per la sorveglianza in
+Art. 36a75 1Il Controllo cantonale delle finanze coadiuva il Consiglio di Stato per la sorveglianza in
 materia finanziaria e amministrativa. Il Consiglio di Stato può attribuirgli verifiche particolari.
 2Esso può ricevere mandati dalla Commissione della gestione e delle finanze del Gran Consiglio
 per l’esercizio dell’alta vigilanza o per esaminare questioni particolarmente importanti, previa
@@ -840,9 +714,26 @@ informazione al Consiglio di Stato che può completare il mandato.
 3Su specifico incarico del Consiglio di Stato o della Commissione della gestione e delle finanze del
 Gran Consiglio, il Controllo cantonale delle finanze può svolgere mandati:
 a) riguardanti i Comuni, in collaborazione con la Sezione degli enti locali;
-76
-b) di natura tecnico-finanziaria, in collaborazione con un perito esterno.
+b) di natura tecnico-finanziaria, in collaborazione con un perito esterno.76
+
+Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+Cpv. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+71 Cpv. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
+72 Titolo del capitolo modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+73 Nota marginale modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente
+modifica: BU 2004, 251.
+74 Art. modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU
+2004, 251.
+75 Art. introdotto dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+76 Cpv. modificato dalla L 24.11.2015; in vigore dal 1.1.2016 - BU 2016, 2.
+69
+70
+
+11
+
+600.100
 4Esso ha un potere illimitato di verifica e può effettuare in qualsiasi momento dei controlli con o
+
 senza preavviso, su sua propria iniziativa. Nei confronti degli enti privati che non sono soggetti a
 mandati di verifica specifici da parte del Controllo cantonale delle finanze e ai quali lo Stato
 concede aiuti finanziari, il controllo è limitato all’utilizzazione corretta dell’aiuto.
@@ -854,116 +745,75 @@ finanze può chiedere l’aiuto di esperti.
 consultazione della Commissione della gestione e delle finanze del Gran Consiglio.
 8Il Regolamento del Controllo cantonale delle finanze è emanato dal Consiglio di Stato con il
 preavviso della Commissione della gestione e delle finanze del Gran Consiglio.
-69
-
-Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-Cpv. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-71
-Cpv. modificato dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
-72
-Titolo del capitolo modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-73
-Nota marginale modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente
-modifica: BU 2004, 251.
-74
-Art. modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU
-2004, 251.
-75
-Art. introdotto dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
-76
-Cpv. modificato dalla L 24.11.2015; in vigore dal 1.1.2016 - BU 2016, 2.
-70
-
 9Il Controllo cantonale delle finanze tratta direttamente con il Consiglio di Stato, le autorità, i
-
 servizi, le aziende, gli enti sottoposti al suo controllo e con la Commissione della gestione e delle
 finanze del Gran Consiglio, previa informazione al Consiglio di Stato.
 10Il Controllo cantonale delle finanze elabora annualmente il proprio programma d’attività e il
 rapporto dell’attività svolta che trasmette per discussione al Consiglio di Stato e alla Commissione
-77
-della gestione del Gran Consiglio.
+della gestione del Gran Consiglio.77
 Principi
-78
-Art. 37
-Il Controllo cantonale delle finanze esercita la sua attività di controllo secondo i principi
+Art. 3778 Il Controllo cantonale delle finanze esercita la sua attività di controllo secondo i principi
 contenuti nella presente legge e secondo quelli generalmente applicati in materia di revisione.
 Art. 38
 
-79
-
-…
+…79
 
 Compiti
-80
-1Al Controllo cantonale delle finanze competono in particolare:
-Art. 39
+Art. 3980 1Al Controllo cantonale delle finanze competono in particolare:
 a) la verifica dal profilo legale, contabile ed economico della gestione finanziaria e della tenuta
 dei conti;
 b) il controllo dei libri contabili e della relativa documentazione tenuti dai servizi;
 c) il controllo dei valori e degli inventari del patrimonio statale;
 d) l’esame e la coordinazione delle attività dei servizi dell’amministrazione con compiti specifici
 di revisione e di controllo interni;
-e) …
+e) …;
 f) la partecipazione all’elaborazione di prescrizioni sulle procedure decisionali, il servizio dei
 pagamenti, la tenuta degli inventari e dei conti, il controllo e la revisione;
 g) l’esame dell’organizzazione del sistema contabile e delle casse, in modo da garantire
 l’efficacia delle misure di controllo interno;
-81
-h) la verifica del controllo interno;
+h) la verifica del controllo interno;81
 i)
 l’esame delle applicazioni informatiche sia in fase di sviluppo sia in fase di esercizio,
 nell’ambito del controllo interno e della gestione finanziaria;
 l)
 la verifica dei processi e della razionalità dell’organizzazione interna dei servizi
-82
-dell’Amministrazione.
+dell’Amministrazione.82
 2Al Controllo cantonale delle finanze non possono essere attribuite operazioni di natura contabile
 o finanziaria.
 Obbligo d’informazione
-83
-1Le decisioni di natura finanziaria e contabile del Gran Consiglio, del Consiglio di Stato
-Art. 40
+Art. 4083 1Le decisioni di natura finanziaria e contabile del Gran Consiglio, del Consiglio di Stato
 e dei dipartimenti, sono da trasmettere al Controllo cantonale delle finanze.
 1bisRiservati gli obblighi di legge, ai collaboratori del Controllo cantonale delle finanze è vietato
 divulgare qualsiasi informazione alla quale hanno accesso e di cui hanno preso conoscenza
 nell’esercizio delle loro funzioni. Questo obbligo sussiste anche dopo la cessazione della funzione.
-La trasgressione a questo obbligo è punita conformemente all’art. 320 del Codice penale
+
+Cpv. modificato dalla L 24.11.2015; in vigore dal 1.1.2016 - BU 2016, 2.
+Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+79 Art. abrogato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU 2004,
+251.
+80 Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+81 Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+82 Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+83 Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+77
+78
+
+12
+
+600.100
+La trasgressione a questo obbligo è punita conformemente all’art. 320 del Codice penale svizzero.
 84
-svizzero.
+
 2Gli organi sottoposti alla vigilanza del Controllo cantonale delle finanze devono prestare la loro
+
 collaborazione e mettere a disposizione di quest’ultimo tutte le informazioni, la documentazione, e
 gli accessi ai loro sistemi informatici, necessari all’esecuzione di suoi compiti. In tali ambiti, non
 possono invocare l’obbligo del segreto d’ufficio.
 3Gli organi amministrativi con compiti di vigilanza finanziaria trasmettono i loro rapporti di controllo
 al Controllo cantonale delle finanze. Questo può pronunciarsi sul seguito da dare a tali rapporti.
 Rapporti di revisione
-85
-1Il Controllo cantonale delle finanze redige in forma scritta i suoi rapporti di revisione.
-Art. 41
-77
-
-Cpv. modificato dalla L 24.11.2015; in vigore dal 1.1.2016 - BU 2016, 2.
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-79
-Art. abrogato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU 2004,
-251.
-80
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-81
-Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
-82
-Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
-83
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-84
-Cpv. introdotto dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
-85
-Art. modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU
-2004, 251.
-78
-
+Art. 4185 1Il Controllo cantonale delle finanze redige in forma scritta i suoi rapporti di revisione.
 2Sulle osservazioni contenute nei rapporti, il Dipartimento o il servizio interessato devono prendere
-
 posizione scritta entro due mesi.
 3In caso di divergenze il Consiglio di Stato decide in modo definitivo sui rapporti di revisione
 contestati.
@@ -986,20 +836,22 @@ La presente legge abroga la legge sulla gestione finanziaria e la contabilità d
 del 7 luglio 1975.
 Art. 43
 
-86
-
-…
+…86
 
 Entrata in vigore e pubblicazione
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è
 Art. 44
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data e le modalità dell’entrata in vigore 87.
+2Il Consiglio di Stato fissa la data e le modalità dell’entrata in vigore.87
 
 Pubblicata nel BU 1986, 225.
 
-86
-87
+Cpv. introdotto dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+Art. modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU
+2004, 251.
+86 Art. abrogato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+87 Entrata in vigore: 1° gennaio 1987 - BU 1986, 225.
+84
+85
 
-Art. abrogato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-Entrata in vigore: 1° gennaio 1987 - BU 1986, 225.
+13
