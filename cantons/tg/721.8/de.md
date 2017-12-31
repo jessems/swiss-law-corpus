@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2808/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2810/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Wassernutzungsgesetz
 
-vom 25.08.1999 (Stand 01.04.2016)
+(WNG)
+
+vom 25.08.1999 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -34,7 +36,7 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 <sup>1</sup> Oberflächengewässer wie Seen, Teiche, Flüsse, Bäche oder Kanäle umfassen das Bett mit Uferböschung, Vorland und Damm einschliesslich des darin stehenden oder fliessenden Wassers, das darunter liegende Erdreich und die Luftsäule darüber.
 
-<sup>2</sup> Das Gewässerbett besteht aus der dauernd oder regelmässig von Wasser überdeckten Landoberfläche; es reicht bis zum festgelegten Hochwasserprofil gemäss § 22 Absatz 2 des Gesetzes über den Wasserbau[^1] einschliesslich Freibord.
+<sup>2</sup> Das Gewässerbett besteht aus der dauernd oder regelmässig von Wasser überdeckten Landoberfläche; es reicht bis zum festgelegten Hochwasserprofil gemäss § 36 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren[^1]. \*
 
 <sup>3</sup> Der Kanton kann öffentliche Oberflächengewässer nach Massgabe der öffentlichen Interessen als selbständige Grundstücke ausscheiden.
 
@@ -42,7 +44,7 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 <sup>1</sup> Grundeigentümer haben jederzeit das schonende Befahren, Betreten oder vorübergehende Benützen ihrer Liegenschaften durch die zuständigen Organe des Kantons oder der Gemeinden sowie durch die von diesen Beauftragten zu dulden, soweit es für die Erfüllung der Aufgaben gemäss diesem Gesetz erforderlich ist.
 
-<sup>2</sup> Entstehen Grundeigentümern durch Handlungen gemäss Absatz 1 Schäden, ist angemessener Ersatz zu leisten, wenn die verursachende Handlung nicht überwiegend dem unmittelbaren Schutz des betroffenen Eigentums diente oder zu dessen Nutzen erfolgte.
+<sup>2</sup> Entstehen Grundeigentümern durch Handlungen gemäss Abs. 1 Schäden, ist angemessener Ersatz zu leisten, wenn die verursachende Handlung nicht überwiegend dem unmittelbaren Schutz des betroffenen Eigentums diente oder zu dessen Nutzen erfolgte.
 
 <sup>3</sup> Die Benützung ist rechtzeitig anzuzeigen.
 
@@ -111,7 +113,7 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 ###### § 13 Öffentliche Auflage
 
-<sup>1</sup> Unter Vorbehalt der Absätze 3 und 4 legt die Gemeindebehörde am Ort der gelegenen Sache auf Anordnung der zuständigen Behörde Konzessions- oder Bewilligungsgesuche während mindestens 20 Tagen öffentlich auf und macht die Planauflage bekannt.
+<sup>1</sup> Unter Vorbehalt von Abs. 3 und Abs. 4 legt die Gemeindebehörde am Ort der gelegenen Sache auf Anordnung der zuständigen Behörde Konzessions- oder Bewilligungsgesuche während mindestens 20 Tagen öffentlich auf und macht die Planauflage bekannt.
 
 <sup>2</sup> Soweit möglich visiert der Gesuchsteller das Vorhaben während der Dauer der Planauflage.
 
@@ -129,21 +131,23 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 ###### § 15 Bewilligung von Bauten oder Anlagen
 
-<sup>1</sup> Die Errichtung, Änderung oder Erweiterung von Bauten oder Anlagen, die für die Ausübung einer konzessions- oder bewilligungspflichtigen Nutzung erforderlich sind, bedarf einer Bewilligung des Kantons und wird ausschliesslich im Verfahren nach den §§ 13 und 14 beurteilt, wenn
+<sup>1</sup> Die Errichtung, Änderung oder Erweiterung von Bauten oder Anlagen, die für die Ausübung einer konzessions- oder bewilligungspflichtigen Nutzung erforderlich sind, bedarf einer Bewilligung des Kantons und wird ausschliesslich im Verfahren nach § 13 und § 14 beurteilt, wenn
 
 - 1. die Bauten oder Anlagen ganz oder teilweise innerhalb eines Oberflächengewässers gemäss § 2 liegen oder erstellt werden sollen oder
 - 2. die für die Erteilung der Baubewilligung gemäss Planungs- und Baugesetz[^3] zuständige Gemeindebehörde zustimmt.
 
 <sup>2</sup> Die Bewilligung enthält insbesondere die Beurteilung nach:
 
-- 1. Artikel 21 und 22 Absatz 2 des Bundesgesetzes über den Natur- und Heimatschutz[^4];
-- 2. Artikel 24 des Bundesgesetzes über die Raumplanung[^5];
-- 3. Artikel 39 des Bundesgesetzes über den Gewässerschutz[^6];
+- 1. Art. 21 und Art. 22 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz[^4];
+- 2. Art. 24 des Bundesgesetzes über die Raumplanung[^5];
+- 3. Art. 39 des Bundesgesetzes über den Gewässerschutz[^6];
 - 4. \* § 75 in Verbindung mit § 93 des Planungs- und Baugesetzes;
-- 5. § 23 des Gesetzes über den Wasserbau[^7];
-- 6. Artikel 8 des Bundesgesetzes über die Fischerei[^8].
+- 5. \* § 35 Abs. 2 und § 37 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren[^7];
+- 6. Art. 8 des Bundesgesetzes über die Fischerei[^8].
 
 <sup>3</sup> Die betroffenen Gemeinden und die kantonalen Fachstellen sind vorgängig anzuhören.
+
+<sup>4</sup> Mit der Beurteilung können Pflichtstrecken im Sinne von § 38 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren festgelegt werden. \*
 
 ###### § 16 Vorentscheid
 
@@ -159,13 +163,13 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 <sup>1</sup> Für die Verleihung von Nutzungsrechten an öffentlichem Wasser erhebt die Konzessions- oder Bewilligungsbehörde für jedes volle Jahr der konzessionierten oder bewilligten Nutzungsdauer folgende Gebühren:
 
-- 1. \* Fr. –.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trink- oder Brauchwasser;
-- 2. Fr. –.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und mit 150 kW und Fr. –.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
-- 3. \* Fr. 3.50 bis Fr. 13.– pro m² der beanspruchten Bruttofläche für die räumliche Nutzung von Oberflächengewässern durch Bauten oder Anlagen;
-- 4. \* Fr. 3.– pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde;
-- 5. \* Fr. 150.– pro Bojenplatz der Gemeinde.
+- 1. \* Fr. 0.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trink- oder Brauchwasser;
+- 2. Fr. 0.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und mit 150 kW und Fr. 0.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
+- 3. \* Fr. 3.50 bis Fr. 13 pro m² der beanspruchten Bruttofläche für die räumliche Nutzung von Oberflächengewässern durch Bauten oder Anlagen;
+- 4. \* Fr. 3 pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde;
+- 5. \* Fr. 150 pro Bojenplatz der Gemeinde.
 
-<sup>2</sup> Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.–.
+<sup>2</sup> Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.
 
 <sup>3</sup> Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^9] geschützt sind, werden lediglich Verfahrensgebühren erhoben. \*
 
@@ -193,7 +197,7 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 ###### § 21 Weitere Trägerschaften
 
-<sup>1</sup> Die Aufgaben der Gemeinden gemäss § 20 Absatz 1, 2 und 3 können durch Vertrag anderen öffentlich-rechtlichen Körperschaften oder privaten Unternehmen übertragen werden. Die Verträge bedürfen der Genehmigung des Departementes.
+<sup>1</sup> Die Aufgaben der Gemeinden gemäss § 20 Abs. 1 bis Abs. 3 können durch Vertrag anderen öffentlich-rechtlichen Körperschaften oder privaten Unternehmen übertragen werden. Die Verträge bedürfen der Genehmigung des Departementes.
 
 <sup>2</sup> Mit der Genehmigung können privaten Unternehmen hoheitliche Befugnisse übertragen werden.
 
@@ -260,7 +264,7 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 ###### § 29 Konzessionsnehmer
 
-<sup>1</sup> Konzessionen für Nutzungen gemäss § 25 Ziffer 1 werden nach Massgabe des Konzeptes gemäss § 28 in der Regel nur an Gemeinden erteilt.
+<sup>1</sup> Konzessionen für Nutzungen gemäss § 25 Ziff. 1 werden nach Massgabe des Konzeptes gemäss § 28 in der Regel nur an Gemeinden erteilt.
 
 <sup>2</sup> In Ausnahmefällen kann der Kanton für eine befristete Dauer Nutzungen ausserhalb des Konzeptes bewilligen, sofern dies im öffentlichen Interesse liegt.
 
@@ -274,16 +278,16 @@ vom 25.08.1999 (Stand 01.04.2016)
 
 ###### § 31 Strafen
 
-<sup>1</sup> Mit Haft oder Busse bis Fr. 20 000.– wird bestraft, wer vorsätzlich
+<sup>1</sup> Mit Haft oder Busse bis Fr. 20'000 wird bestraft, wer vorsätzlich
 
 - 1. die Pflicht zur Einholung einer Konzession oder Bewilligung oder Bestimmungen von Konzessionen oder Bewilligungen verletzt,
 - 2. Anordnungen gemäss § 12 nicht befolgt.
 
 <sup>2</sup> Bei Gewinnsucht ist die Höhe der Busse unbeschränkt.
 
-<sup>3</sup> Bei Fahrlässigkeit ist die Strafe Busse bis Fr. 5 000.–.
+<sup>3</sup> Bei Fahrlässigkeit ist die Strafe Busse bis Fr. 5'000.
 
-<sup>4</sup> Wer vorsätzlich die zuständigen Organe des Kantons oder der Gemeinden bei der Durchführung von Kontrollen oder Messungen behindert, wird mit Busse bis Fr. 1 000.– bestraft.
+<sup>4</sup> Wer vorsätzlich die zuständigen Organe des Kantons oder der Gemeinden bei der Durchführung von Kontrollen oder Messungen behindert, wird mit Busse bis Fr. 1'000 bestraft.
 
 ###### § 32 Befristung bisheriger Konzessionen oder Bewilligungen
 
@@ -306,24 +310,27 @@ ABl. 35/1999
 | Erlass | 25.08.1999 | 01.01.2000 | Erstfassung | ABl. 35/1999 |
 | § 1 Abs. 1, 4. | 27.03.2013 | 01.08.2013 | eingefügt | 14/2013 |
 | § 1 Abs. 1, 4. | 18.11.2015 | 01.04.2016 | aufgehoben | 48/2015 |
+| § 2 Abs. 2 | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
 | § 15 Abs. 2, 4. | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
+| § 15 Abs. 2, 5. | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
+| § 15 Abs. 4 | 19.04.2017 | 01.01.2018 | eingefügt | 17/2017 |
 | § 17 Abs. 1, 1. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 17 Abs. 1, 3. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 17 Abs. 1, 4. | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
 | § 17 Abs. 1, 5. | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
 | § 17 Abs. 3 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 
-[^1]: 721.1
+[^1]: RB 721.1
 [^2]: SR 721.80
-[^3]: 700
+[^3]: RB 700
 [^4]: SR 451
 [^5]: SR 700
 [^6]: SR 814.20
-[^7]: 721.1
+[^7]: RB 721.1
 [^8]: SR 923.0
-[^9]: 450.1
-[^10]: 700
-[^11]: 700
+[^9]: RB 450.1
+[^10]: RB 700
+[^11]: RB 700
 [^12]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
 [^13]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
 [^14]: In Kraft gesetzt auf den 1. Januar 2000.
