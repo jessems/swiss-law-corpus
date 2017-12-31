@@ -4,25 +4,25 @@ sr: "412.101.221.70"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/730"
 title: "Ordinanza della SEFRI del 5 settembre 2011 sulla formazione professionale di base Meccanica di biciclette/Meccanico di biciclette con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/730/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-730-20130101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/730/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2011-730-20180101-it-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.70
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Meccanica di biciclette/Meccanico di biciclette <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Meccanica di biciclette/Meccanico di biciclette <br>con attestato federale di capacità (AFC)
 
-del 5 settembre 2011 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+del 5 settembre 2011 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 | 46105 | Meccanica di biciclette AFC/Meccanico di biciclette AFC Fahrradmechanikerin EFZ/Fahrradmechaniker EFZ Mécanicienne en cycles CFC/Mécanicien en cycles CFC |
 |---|---|
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007<sup>[^4]</sup> sulla <br>protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto e durata
 
@@ -106,20 +106,17 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup>
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-- a. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
-- b. lavori che comportano un notevole pericolo d’incendio, di esplosione, d’infortunio, di malattia o d’intossicazione.
-
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -166,7 +163,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata all’azienda
 
@@ -233,7 +230,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-###### Art. 17 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 17 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -241,7 +238,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 12 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -342,14 +339,14 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 31 gennaio 2002[^7] concernente il tirocinio e l’esame finale di tirocinio – Meccanico/Meccanica di cicli (biciclette);
-- b. il programma del 31 gennaio 2002[^8] d’insegnamento professionale – Meccanico/Meccanica di cicli (biciclette).
+- a. il regolamento del 31 gennaio 2002[^8] concernente il tirocinio e l’esame finale di tirocinio – Meccanico/Meccanica di cicli (biciclette);
+- b. il programma del 31 gennaio 2002[^9] d’insegnamento professionale – Meccanico/Meccanica di cicli (biciclette).
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 9 ottobre 2002 concernente i corsi d’introduzione per meccanici di motocicli e per meccanici di cicli (biciclette) e meccanici di cicli (motoleggere) qualificati.
 
 ###### Art. 24 Disposizioni transitorie
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di meccanico di cicli (biciclette) prima del 1<sup>o</sup> gennaio 2012 la portano a termine in base al diritto anteriore.
+<sup>1</sup> Le persone che hanno iniziato la formazione di meccanico di cicli (biciclette) prima del 1° gennaio 2012 la portano a termine in base al diritto anteriore.
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per meccanico di cicli (biciclette) entro il 31 dicembre 2016 viene valutato, su richiesta, in base al diritto anteriore.
 
@@ -359,11 +356,12 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 15–17) entrano in vigore il 1° gennaio 2015.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 412.101.241
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 122 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 122 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: FF 2002 V 4173
+[^7]: RS 412.101.241
 [^8]: FF 2002 V 4173
+[^9]: FF 2002 V 4173
