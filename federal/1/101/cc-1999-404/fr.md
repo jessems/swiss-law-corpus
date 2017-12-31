@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 lang: "fr"
-version: "2017-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20170924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20170924-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la Confédération suisse
 
 101
 
-du 18 avril 1999 (Etat le 24 septembre 2017)
+du 18 avril 1999 (Etat le 1er janvier 2018)
 
 Préambule
 Au nom de Dieu Tout-Puissant!
@@ -53,12 +53,13 @@ But
 
 l’indépendance et la sécurité du pays.
 2 Elle favorise la prospérité commune, le développement durable, la cohésion interne
+
 et la diversité culturelle du pays.
 3 Elle veille à garantir une égalité des chances aussi grande que possible.
 
 RO 1999 2556
 1
-Accepté en votation populaire du 18 avril 1999, en vigueur depuis le 1er janv. 2000
+Accepté en votation populaire du 18 avr. 1999, en vigueur depuis le 1er janv. 2000
 (AF du 18 déc. 1998, ACF du 11 août 1999; RO 1999 2556; FF 1997 I 1, 1999 176 5306).
 
 1
@@ -87,13 +88,10 @@ Principes de l’activité de l’Etat régi par le droit
 
 1 Le droit est la base et la limite de l’activité de l’Etat.
 2 L’activité de l’Etat doit répondre à un intérêt public et être proportionnée au but
-
 visé.
-
 3 Les organes de l’Etat et les particuliers doivent agir de manière conforme aux
 
 règles de la bonne foi.
-
 4 La Confédération et les cantons respectent le droit international.
 
 Art. 5a2
@@ -143,8 +141,8 @@ De la Confédération suisse
 son sexe, de son âge, de sa langue, de sa situation sociale, de son mode de vie, de ses
 convictions religieuses, philosophiques ou politiques ni du fait d’une déficience
 corporelle, mentale ou psychique.
-
 3 L’homme et la femme sont égaux en droit. La loi pourvoit à l’égalité de droit et de
+
 fait, en particulier dans les domaines de la famille, de la formation et du travail.
 L’homme et la femme ont droit à un salaire égal pour un travail de valeur égale.
 4 La loi prévoit des mesures en vue d’éliminer les inégalités qui frappent les per-
@@ -162,9 +160,7 @@ Droit à la vie et liberté personnelle
 
 1 Tout être humain a droit à la vie. La peine de mort est interdite.
 2 Tout être humain a droit à la liberté personnelle, notamment à l’intégrité physique
-
 et psychique et à la liberté de mouvement.
-
 3 La torture et tout autre traitement ou peine cruels, inhumains ou dégradants sont
 
 interdits.
@@ -175,7 +171,6 @@ Protection des enfants et des jeunes
 1 Les enfants et les jeunes ont droit à une protection particulière de leur intégrité et à
 
 l’encouragement de leur développement.
-
 2 Ils exercent eux-mêmes leurs droits dans la mesure où ils sont capables de discer-
 
 nement.
@@ -193,7 +188,6 @@ Protection de la sphère privée
 1 Toute personne a droit au respect de sa vie privée et familiale, de son domicile, de
 
 sa correspondance et des relations qu’elle établit par la poste et les télécommunications.
-
 2 Toute personne a le droit d’être protégée contre l’emploi abusif des données qui la
 
 concernent.
@@ -214,17 +208,21 @@ Liberté de conscience et de croyance
 
 1 La liberté de conscience et de croyance est garantie.
 2 Toute personne a le droit de choisir librement sa religion ainsi que de se forger ses
+
 convictions philosophiques et de les professer individuellement ou en communauté.
 3 Toute personne a le droit d’adhérer à une communauté religieuse ou d’y appartenir
-et de suivre un enseignement religieux.
-4 Nul ne peut être contraint d’adhérer à une communauté religieuse ou d’y appartenir, d’accomplir un acte religieux ou de suivre un enseignement religieux.
 
+et de suivre un enseignement religieux.
+4 Nul ne peut être contraint d’adhérer à une communauté religieuse ou d’y apparte-
+
+nir, d’accomplir un acte religieux ou de suivre un enseignement religieux.
 Art. 16
 
 Libertés d’opinion et d’information
 
 1 La liberté d’opinion et la liberté d’information sont garanties.
 2 Toute personne a le droit de former, d’exprimer et de répandre librement son
+
 opinion.
 3 Toute personne a le droit de recevoir librement des informations, de se les procurer
 
@@ -282,7 +280,6 @@ Liberté d’association
 2 Toute personne a le droit de créer des associations, d’y adhérer ou d’y appartenir et
 
 de participer aux activités associatives.
-
 3 Nul ne peut être contraint d’adhérer à une association ou d’y appartenir.
 
 Art. 24
@@ -299,8 +296,8 @@ Protection contre l’expulsion, l’extradition et le refoulement
 1 Les Suisses et les Suissesses ne peuvent être expulsés du pays; ils ne peuvent être
 
 remis à une autorité étrangère que s’ils y consentent.
-
 2 Les réfugiés ne peuvent être refoulés sur le territoire d’un Etat dans lequel ils sont
+
 persécutés ni remis aux autorités d’un tel Etat.
 3 Nul ne peut être refoulé sur le territoire d’un Etat dans lequel il risque la torture ou
 
@@ -310,8 +307,9 @@ Art. 26
 Garantie de la propriété
 
 1 La propriété est garantie.
-2 Une pleine indemnité est due en cas d’expropriation ou de restriction de la propriété qui équivaut à une expropriation.
+2 Une pleine indemnité est due en cas d’expropriation ou de restriction de la proprié-
 
+té qui équivaut à une expropriation.
 Art. 27
 
 Liberté économique
@@ -327,7 +325,6 @@ Liberté syndicale
 1 Les travailleurs, les employeurs et leurs organisations ont le droit de se syndiquer
 
 pour la défense de leurs intérêts, de créer des associations et d’y adhérer ou non.
-
 2 Les conflits sont, autant que possible, réglés par la négociation ou la médiation.
 
 5
@@ -337,10 +334,8 @@ pour la défense de leurs intérêts, de créer des associations et d’y adhér
 Constitution fédérale
 
 3 La grève et le lock-out sont licites quand ils se rapportent aux relations de travail et
-
 sont conformes aux obligations de préserver la paix du travail ou de recourir à une
 conciliation.
-
 4 La loi peut interdire le recours à la grève à certaines catégories de personnes.
 
 Art. 29
@@ -350,7 +345,6 @@ Garanties générales de procédure
 1 Toute personne a droit, dans une procédure judiciaire ou administrative, à ce que sa
 
 cause soit traitée équitablement et jugée dans un délai raisonnable.
-
 2 Les parties ont le droit d’être entendues.
 3 Toute personne qui ne dispose pas de ressources suffisantes a droit, à moins que sa
 
@@ -370,15 +364,12 @@ Garanties de procédure judiciaire
 1 Toute personne dont la cause doit être jugée dans une procédure judiciaire a droit à
 
 ce que sa cause soit portée devant un tribunal établi par la loi, compétent, indépendant et impartial. Les tribunaux d’exception sont interdits.
-
 2 La personne qui fait l’objet d’une action civile a droit à ce que sa cause soit portée
 
 devant le tribunal de son domicile. La loi peut prévoir un autre for.
-
 3 L’audience et le prononcé du jugement sont publics. La loi peut prévoir des excep-
 
 tions.
-
 Art. 31
 
 Privation de liberté
@@ -386,7 +377,6 @@ Privation de liberté
 1 Nul ne peut être privé de sa liberté si ce n’est dans les cas prévus par la loi et selon
 
 les formes qu’elle prescrit.
-
 2 Toute personne qui se voit privée de sa liberté a le droit d’être aussitôt informée,
 
 dans une langue qu’elle comprend, des raisons de cette privation et des droits qui
@@ -395,7 +385,6 @@ le droit de faire informer ses proches.
 3 Toute personne qui est mise en détention préventive a le droit d’être aussitôt tra-
 
 duite devant un ou une juge, qui prononce le maintien de la détention ou la libération. Elle a le droit d’être jugée dans un délai raisonnable.
-
 3
 
 6
@@ -409,9 +398,9 @@ De la Confédération suisse
 101
 
 4 Toute personne qui se voit privée de sa liberté sans qu’un tribunal l’ait ordonné a le
+
 droit, en tout temps, de saisir le tribunal. Celui-ci statue dans les plus brefs délais sur
 la légalité de cette privation.
-
 Art. 32
 
 Procédure pénale
@@ -422,6 +411,7 @@ personne est présumée innocente jusqu’à ce qu’elle fasse l’objet d’un
 condamnation entrée en force.
 
 2 Toute personne accusée a le droit d’être informée, dans les plus brefs délais et de
+
 manière détaillée, des accusations portées contre elle. Elle doit être mise en état de
 faire valoir les droits de la défense.
 3 Toute personne condamnée a le droit de faire examiner le jugement par une juridic-
@@ -434,7 +424,6 @@ Droit de pétition
 1 Toute personne a le droit, sans qu’elle en subisse de préjudice, d’adresser des
 
 pétitions aux autorités.
-
 2 Les autorités doivent prendre connaissance des pétitions.
 
 Art. 34
@@ -453,7 +442,6 @@ Réalisation des droits fondamentaux
 2 Quiconque assume une tâche de l’Etat est tenu de respecter les droits fondamen-
 
 taux et de contribuer à leur réalisation.
-
 3 Les autorités veillent à ce que les droits fondamentaux, dans la mesure où ils s’y
 
 prêtent, soient aussi réalisés dans les relations qui lient les particuliers entre eux.
@@ -466,7 +454,6 @@ Restriction des droits fondamentaux
 restrictions graves doivent être prévues par une loi. Les cas de danger sérieux, direct
 et imminent sont réservés.
 2 Toute restriction d’un droit fondamental doit être justifiée par un intérêt public ou
-
 par la protection d’un droit fondamental d’autrui.
 3 Toute restriction d’un droit fondamental doit être proportionnée au but visé.
 4 L’essence des droits fondamentaux est inviolable.
@@ -488,7 +475,6 @@ Nationalité et droits de cité
 1 A la citoyenneté suisse toute personne qui possède un droit de cité communal et le
 
 droit de cité du canton.
-
 2 Nul ne doit être privilégié ou désavantagé en raison de son droit de cité. Il est
 
 possible de déroger à ce principe pour régler les droits politiques dans les bourgeoisies et les corporations ainsi que la participation aux biens de ces dernières si la
@@ -503,7 +489,6 @@ par filiation, par mariage ou par adoption. Elle règle également la perte de l
 2 Elle édicte des dispositions minimales sur la naturalisation des étrangers par les
 
 cantons et octroie l’autorisation de naturalisation.
-
 3 Elle facilite la naturalisation:
 
 a.
@@ -521,11 +506,9 @@ Exercice des droits politiques
 1 La Confédération règle l’exercice des droits politiques au niveau fédéral; les can-
 
 tons règlent ces droits aux niveaux cantonal et communal.
-
 2 Les droits politiques s’exercent au lieu du domicile. La Confédération et les can-
 
 tons peuvent prévoir des exceptions.
-
 3 Nul ne peut exercer ses droits politiques dans plus d’un canton.
 4 Les cantons peuvent prévoir que les personnes nouvellement établies ne jouiront
 
@@ -539,8 +522,8 @@ Suisses et Suissesses de l’étranger
 
 Suissesses de l’étranger entre eux et à la Suisse. Elle peut soutenir les organisations
 qui poursuivent cet objectif.
-
 2 Elle légifère sur les droits et les devoirs des Suisses et des Suissesses de l’étranger,
+
 notamment sur l’exercice des droits politiques au niveau fédéral, l’accomplissement
 
 4
@@ -599,15 +582,21 @@ les enfants et les jeunes soient encouragés à devenir des personnes indépenda
 sociale, culturelle et politique.
 
 2 La Confédération et les cantons s’engagent à ce que toute personne soit assurée
+
 contre les conséquences économiques de l’âge, de l’invalidité, de la maladie, de
 l’accident, du chômage, de la maternité, de la condition d’orphelin et du veuvage.
 3 Ils s’engagent en faveur des buts sociaux dans le cadre de leurs compétences
 
 constitutionnelles et des moyens disponibles.
-
 4 Aucun droit subjectif à des prestations de l’Etat ne peut être déduit directement des
 
 buts sociaux.
+
+9
+
+101
+
+Constitution fédérale
 
 Titre 3
 Chapitre 1
@@ -622,13 +611,6 @@ Art. 42
 Tâches de la Confédération
 
 1 La Confédération accomplit les tâches que lui attribue la Constitution.
-
-9
-
-101
-
-Constitution fédérale
-
 2 …5
 
 Art. 43
@@ -644,17 +626,15 @@ des tâches étatiques
 1 La Confédération n’assume que les tâches qui excèdent les possibilités des cantons
 
 ou qui nécessitent une réglementation uniforme par la Confédération.
-
 2 Toute collectivité bénéficiant d’une prestation de l’Etat prend en charge les coûts
+
 de cette prestation.
 3 Toute collectivité qui prend en charge les coûts d’une prestation de l’Etat décide de
 
 cette prestation.
-
 4 Les prestations de base doivent être accessibles à tous dans une mesure compa-
 
 rable.
-
 5 Les tâches de l’Etat doivent être accomplies de manière rationnelle et adéquate.
 
 Section 2
@@ -676,17 +656,6 @@ nistrative et l’entraide judiciaire.
 3 Les différends entre les cantons ou entre les cantons et la Confédération sont,
 
 autant que possible, réglés par la négociation ou par la médiation.
-Art. 45
-
-Participation au processus de décision sur le plan fédéral
-
-1 Les cantons participent, dans les cas prévus par la Constitution fédérale, au proces-
-
-sus de décision sur le plan fédéral, en particulier à l’élaboration de la législation.
-2 La Confédération informe les cantons de ses projets en temps utile et de manière
-
-détaillée; elle les consulte lorsque leurs intérêts sont touchés.
-
 5
 
 6
@@ -702,9 +671,19 @@ FF 2002 2155, 2003 6035, 2005 883).
 
 De la Confédération suisse
 
-Art. 46
+Art. 45
 
 101
+
+Participation au processus de décision sur le plan fédéral
+
+1 Les cantons participent, dans les cas prévus par la Constitution fédérale, au proces-
+
+sus de décision sur le plan fédéral, en particulier à l’élaboration de la législation.
+2 La Confédération informe les cantons de ses projets en temps utile et de manière
+
+détaillée; elle les consulte lorsque leurs intérêts sont touchés.
+Art. 46
 
 Mise en œuvre du droit fédéral
 
@@ -716,6 +695,7 @@ la loi.
 Confédération et les cantons peuvent convenir d’objectifs que les cantons
 réalisent lors de la mise en œuvre du droit fédéral; à cette fin, ils mettent en place
 des programmes soutenus financièrement par la Confédération.7
+
 3 La Confédération laisse aux cantons une marge de manœuvre aussi large que
 
 possible en tenant compte de leurs particularités.8
@@ -737,40 +717,22 @@ Conventions intercantonales
 et des institutions communes. Ils peuvent notamment réaliser ensemble des tâches
 d’intérêt régional.
 2 La Confédération peut y participer dans les limites de ses compétences.
-
 3 Les conventions intercantonales ne doivent être contraires ni au droit et aux intérêts
 
 de la Confédération, ni au droit des autres cantons. Elles doivent être portées à la
 connaissance de la Confédération.
+4 Les cantons peuvent, par une convention, habiliter un organe intercantonal à édic-
 
-4 Les cantons peuvent, par une convention, habiliter un organe intercantonal à édicter pour sa mise en œuvre des dispositions contenant des règles de droit, à condition
+ter pour sa mise en œuvre des dispositions contenant des règles de droit, à condition
 que cette convention:
-
 a.
-
-soit adoptée selon la procédure applicable aux lois;
-
-b.
-
-fixe les grandes lignes de ces dispositions.10
-
-5 Les cantons respectent le droit intercantonal.11
 7
 
 8
 
 9
 
-10
-
-11
-
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
+soit adoptée selon la procédure applicable aux lois;
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
 FF 2002 2155, 2003 6035, 2005 883).
@@ -787,21 +749,25 @@ FF 2002 2155, 2003 6035, 2005 883).
 
 Constitution fédérale
 
+b.
+
+fixe les grandes lignes de ces dispositions.10
+
+5 Les cantons respectent le droit intercantonal.11
+
 Art. 48a12
 
 Déclaration de force obligatoire générale et obligation
 d’adhérer à des conventions
 
-1 A la demande des cantons intéressés, la Confédération peut donner force obligatoire générale à des conventions intercantonales ou obliger certains cantons à adhérer à des conventions intercantonales dans les domaines suivants:
+1 A la demande des cantons intéressés, la Confédération peut donner force obliga-
 
+toire générale à des conventions intercantonales ou obliger certains cantons à adhérer à des conventions intercantonales dans les domaines suivants:
 a.
 
 exécution des peines et des mesures;
 
-b.13
-
-instruction publique pour les domaines visés à l’art. 62, al. 4;
-
+b.13 instruction publique pour les domaines visés à l’art. 62, al. 4;
 c.14 hautes écoles cantonales;
 d.
 
@@ -828,8 +794,9 @@ i.
 institutions d’intégration et de prise en charge des personnes handicapées.
 
 2 La déclaration de force obligatoire générale prend la forme d’un arrêté fédéral.
-3 La loi définit les conditions requises pour la déclaration de force obligatoire générale et l’obligation d’adhérer à des conventions et arrête la procédure.
+3 La loi définit les conditions requises pour la déclaration de force obligatoire géné-
 
+rale et l’obligation d’adhérer à des conventions et arrête la procédure.
 Art. 49
 
 Primauté et respect du droit fédéral
@@ -837,19 +804,9 @@ Primauté et respect du droit fédéral
 1 Le droit fédéral prime le droit cantonal qui lui est contraire.
 2 La Confédération veille à ce que les cantons respectent le droit fédéral.
 
-Section 3
+10
 
-Communes
-
-Art. 50
-1 L’autonomie communale est garantie dans les limites fixées par le droit cantonal.
-2 La Confédération tient compte des conséquences éventuelles de son activité pour
-
-les communes.
-
-3 Ce faisant, elle prend en considération la situation particulière des villes, des ag-
-
-glomérations urbaines et des régions de montagne.
+11
 
 12
 
@@ -862,6 +819,12 @@ glomérations urbaines et des régions de montagne.
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
 FF 2002 2155, 2003 6035, 2005 883).
+Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
+(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
+FF 2002 2155, 2003 6035, 2005 883).
+Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
+(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
+FF 2002 2155, 2003 6035, 2005 883).
 Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
 (AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
 2006 6391).
@@ -871,6 +834,21 @@ Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
 
 De la Confédération suisse
 
+Section 3
+
+101
+
+Communes
+
+Art. 50
+1 L’autonomie communale est garantie dans les limites fixées par le droit cantonal.
+2 La Confédération tient compte des conséquences éventuelles de son activité pour
+
+les communes.
+3 Ce faisant, elle prend en considération la situation particulière des villes, des ag-
+
+glomérations urbaines et des régions de montagne.
+
 Section 4
 
 Garanties fédérales
@@ -878,8 +856,6 @@ Garanties fédérales
 Art. 51
 
 Constitutions cantonales
-
-101
 
 1 Chaque canton se dote d’une constitution démocratique. Celle-ci doit avoir été
 
@@ -908,6 +884,7 @@ toire.
 modification du nombre des cantons ou de leur statut est soumise à
 l’approbation du corps électoral concerné et des cantons concernés ainsi qu’au vote
 du peuple et des cantons.
+
 3 Toute modification du territoire d’un canton est soumise à l’approbation du corps
 
 électoral concerné et des cantons concernés; elle est ensuite soumise à l’approbation
@@ -915,6 +892,12 @@ de l’Assemblée fédérale sous la forme d’un arrêté fédéral.
 4 La rectification de frontières cantonales se fait par convention entre les cantons
 
 concernés.
+
+13
+
+101
+
+Constitution fédérale
 
 Chapitre 2
 Section 1
@@ -928,16 +911,11 @@ Affaires étrangères
 
 1 Les affaires étrangères relèvent de la compétence de la Confédération.
 2 La Confédération s’attache à préserver l’indépendance et la prospérité de la Suisse;
+
 elle contribue notamment à soulager les populations dans le besoin et à lutter contre
 la pauvreté ainsi qu’à promouvoir le respect des droits de l’homme, la démocratie, la
 coexistence pacifique des peuples et la préservation des ressources naturelles.
 3 Elle tient compte des compétences des cantons et sauvegarde leurs intérêts.
-
-13
-
-101
-
-Constitution fédérale
 
 Art. 55
 
@@ -946,11 +924,9 @@ Participation des cantons aux décisions de politique extérieure
 1 Les cantons sont associés à la préparation des décisions de politique extérieure
 
 affectant leurs compétences ou leurs intérêts essentiels.
-
 2 La Confédération informe les cantons en temps utile et de manière détaillée et elle
 
 les consulte.
-
 3 L’avis des cantons revêt un poids particulier lorsque leurs compétences sont affec-
 
 tées. Dans ces cas, les cantons sont associés de manière appropriée aux négociations
@@ -962,14 +938,10 @@ Relations des cantons avec l’étranger
 1 Les cantons peuvent conclure des traités avec l’étranger dans les domaines relevant
 
 de leur compétence.
-
 2 Ces traités ne doivent être contraires ni au droit et aux intérêts de la Confédération,
 
 ni au droit d’autres cantons. Avant de conclure un traité, les cantons doivent informer la Confédération.
-
-3 Les cantons peuvent traiter directement avec les autorités étrangères de rang infé-
-
-rieur; dans les autres cas, les relations des cantons avec l’étranger ont lieu par
+3 Les cantons peuvent traiter directement avec les autorités étrangères de rang inférieur; dans les autres cas, les relations des cantons avec l’étranger ont lieu par
 l’intermédiaire de la Confédération.
 
 Section 2
@@ -985,41 +957,32 @@ Sécurité
 de la population dans les limites de leurs compétences respectives.
 2 Ils coordonnent leurs efforts en matière de sécurité intérieure.
 
+14
+
+De la Confédération suisse
+
 Art. 58
+
+101
 
 Armée
 
 1 La Suisse a une armée. Celle-ci est organisée essentiellement selon le principe de
 
 l’armée de milice.
-
 2 L’armée contribue à prévenir la guerre et à maintenir la paix; elle assure la défense
 
 du pays et de sa population. Elle apporte son soutien aux autorités civiles lorsqu’elles doivent faire face à une grave menace pesant sur la sécurité intérieure ou à
 d’autres situations d’exception. La loi peut prévoir d’autres tâches.
-
 3 La mise sur pied de l’armée relève de la compétence de la Confédération.15
 
-15
-
-14
-
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-
-De la Confédération suisse
-
 Art. 59
-
-101
 
 Service militaire et service de remplacement
 
 1 Tout homme de nationalité suisse est astreint au service militaire. La loi prévoit un
 
 service civil de remplacement.
-
 2 Les Suissesses peuvent servir dans l’armée à titre volontaire.
 3 Tout homme de nationalité suisse qui n’accomplit pas son service militaire ou son
 
@@ -1027,7 +990,6 @@ service de remplacement s’acquitte d’une taxe. Celle-ci est perçue par la C
 4 La Confédération légifère sur l’octroi d’une juste compensation pour la perte de
 
 revenu.
-
 5 Les personnes qui sont atteintes dans leur santé dans l’accomplissement de leur
 
 service militaire ou de leur service de remplacement ont droit, pour elles-mêmes ou
@@ -1053,6 +1015,23 @@ Protection civile
 la protection civile a pour tâche la protection des personnes et des biens en cas de
 conflit armé.
 
+15
+
+16
+
+Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
+(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
+FF 2002 2155, 2003 6035, 2005 883).
+Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008
+(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
+FF 2002 2155, 2003 6035, 2005 883).
+
+15
+
+101
+
+Constitution fédérale
+
 2 La Confédération légifère sur l’intervention de la protection civile en cas de catas-
 
 trophe et dans les situations d’urgence.
@@ -1068,18 +1047,6 @@ de protection civile ont droit, pour elles-mêmes ou pour leurs proches, à une 
 appropriée de la Confédération; si elles perdent la vie, leurs proches ont droit à une
 aide analogue.
 
-16
-
-Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-
-15
-
-101
-
-Constitution fédérale
-
 Section 3
 
 Formation, recherche et culture
@@ -1091,8 +1058,8 @@ Espace suisse de formation
 1 Dans les limites de leurs compétences respectives, la Confédération et les cantons
 
 veillent ensemble à la qualité et à la perméabilité de l’espace suisse de formation.
-
 2 Ils coordonnent leurs efforts et assurent leur coopération par des organes communs
+
 et en prenant d’autres mesures.
 3 Dans l’exécution de leurs tâches, ils s’emploient à ce que les filières de formation
 
@@ -1107,17 +1074,11 @@ Instruction publique*
 
 enfants. Cet enseignement est obligatoire et placé sous la direction ou la surveillance
 des autorités publiques. Il est gratuit dans les écoles publiques.18
-
 3 Les cantons pourvoient à une formation spéciale suffisante pour les enfants et
 adolescents handicapés, au plus tard jusqu’à leur 20e anniversaire.19
 4 Si les efforts de coordination n’aboutissent pas à une harmonisation de l’instruction
-publique concernant la scolarité obligatoire, l’âge de l’entrée à l’école, la durée et les
-objectifs des niveaux d’enseignement et le passage de l’un à l’autre, ainsi que la
-reconnaissance des diplômes, la Confédération légifère dans la mesure nécessaire.20
-5 La Confédération règle le début de l’année scolaire.21
-6 Les cantons sont associés à la préparation des actes de la Confédération qui affec-
 
-tent leurs compétences; leur avis revêt un poids particulier.22
+publique concernant la scolarité obligatoire, l’âge de l’entrée à l’école, la durée et les
 
 17
 
@@ -1125,12 +1086,6 @@ tent leurs compétences; leur avis revêt un poids particulier.22
 18
 
 19
-
-20
-
-21
-
-22
 
 16
 
@@ -1144,21 +1099,18 @@ Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
 FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
-(AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
-2006 6391).
-Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
-(AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
-2006 6391).
-Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
-(AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
-2006 6391).
 
 De la Confédération suisse
 
-Art. 6323
-
 101
+
+objectifs des niveaux d’enseignement et le passage de l’un à l’autre, ainsi que la
+reconnaissance des diplômes, la Confédération légifère dans la mesure nécessaire.20
+5 La Confédération règle le début de l’année scolaire.21
+6 Les cantons sont associés à la préparation des actes de la Confédération qui affec-
+
+tent leurs compétences; leur avis revêt un poids particulier.22
+Art. 6323
 
 Formation professionnelle
 
@@ -1173,7 +1125,6 @@ Hautes écoles
 
 prendre ou gérer d’autres hautes écoles et d’autres institutions du domaine des
 hautes écoles.
-
 2 Elle soutient les hautes écoles cantonales et peut verser des contributions à d’autres
 
 institutions du domaine des hautes écoles reconnues par elle.
@@ -1191,28 +1142,20 @@ l’organisation et à la procédure en matière de coordination.
 efforts de coordination, la Confédération légifère sur les niveaux d’enseignement et
 sur le passage de l’un à l’autre, sur la formation continue et sur la reconnaissance des
 institutions et des diplômes. De plus, la Confédération peut lier le soutien aux hautes
-écoles à des principes de financement uniformes et le subordonner à la répartition
-des tâches entre les hautes écoles dans les domaines particulièrement onéreux.
 
-Art. 64
+20
 
-Recherche
+21
 
-1 La Confédération encourage la recherche scientifique et l’innovation.25
-2 Elle peut subordonner son soutien notamment à l’assurance de la qualité et à la
-
-mise en place de mesures de coordination.26
-
-3 Elle peut gérer, créer ou reprendre des centres de recherche.
+22
 
 23
 
 24
 
-25
-
-26
-
+Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
+(AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
+2006 6391).
 Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
 (AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
 2006 6391).
@@ -1231,6 +1174,18 @@ Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
 101
 
 Constitution fédérale
+
+écoles à des principes de financement uniformes et le subordonner à la répartition
+des tâches entre les hautes écoles dans les domaines particulièrement onéreux.
+Art. 64
+
+Recherche
+
+1 La Confédération encourage la recherche scientifique et l’innovation.25
+2 Elle peut subordonner son soutien notamment à l’assurance de la qualité et à la
+
+mise en place de mesures de coordination.26
+3 Elle peut gérer, créer ou reprendre des centres de recherche.
 
 Art. 64a27
 
@@ -1260,33 +1215,19 @@ Aides à la formation
 à la formation destinées aux étudiants des hautes écoles et autres institutions
 d’enseignement supérieur. Elle peut encourager l’harmonisation entre les cantons en
 matière d’aides à la formation et fixer les principes applicables à leur octroi.29
-
 2 En complément des mesures cantonales et dans le respect de l’autonomie cantonale
 
 en matière d’instruction publique, elle peut, par ailleurs, prendre elle-même des
 mesures destinées à promouvoir la formation.
-Art. 67
+25
 
-Encouragement des enfants et des jeunes30
-
-1 Dans l’accomplissement de leurs tâches, la Confédération et les cantons tiennent
-
-compte des besoins de développement et de protection propres aux enfants et aux
-jeunes.
-
-2 En complément des mesures cantonales, la Confédération peut favoriser les activi-
-
-tés extra-scolaires des enfants et des jeunes.31
+26
 
 27
 
 28
 
 29
-
-30
-
-31
 
 18
 
@@ -1308,16 +1249,26 @@ Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
 
 De la Confédération suisse
 
-Art. 67a32
+Art. 67
 
 101
+
+Encouragement des enfants et des jeunes30
+
+1 Dans l’accomplissement de leurs tâches, la Confédération et les cantons tiennent
+
+compte des besoins de développement et de protection propres aux enfants et aux
+jeunes.
+2 En complément des mesures cantonales, la Confédération peut favoriser les activi-
+
+tés extra-scolaires des enfants et des jeunes.31
+Art. 67a32
 
 Formation musicale
 
 1 La Confédération et les cantons encouragent la formation musicale, en particulier
 
 des enfants et des jeunes.
-
 2 Dans les limites de leurs compétences respectives, la Confédération et les cantons
 
 s’engagent à promouvoir à l’école un enseignement musical de qualité. Si les efforts
@@ -1341,10 +1292,34 @@ Culture
 
 1 La culture est du ressort des cantons.
 2 La Confédération peut promouvoir les activités culturelles présentant un intérêt
+
 national et encourager l’expression artistique et musicale, en particulier par la promotion de la formation.
 3 Dans l’accomplissement de ses tâches, elle tient compte de la diversité culturelle et
 
 linguistique du pays.
+
+30
+
+31
+
+32
+
+Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
+(AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
+2006 6391).
+Accepté en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006
+(AF du 16 déc. 2005, ACF du 27 juil. 2006; RO 2006 3033; FF 2005 5159 5225 6793,
+2006 6391).
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 23 sept. 2012
+(AF du 15 mars 2012, ACF du 29 janv. 2013; RO 2013 435; FF 2009 507, 2010 1,
+2012 3205 6417, 2013 1053).
+
+19
+
+101
+
+Constitution fédérale
+
 Art. 70
 
 Langues
@@ -1358,23 +1333,9 @@ entre les communautés linguistiques, ils veillent à la répartition territoria
 3 La Confédération et les cantons encouragent la compréhension et les échanges
 
 entre les communautés linguistiques.
-
 4 La Confédération soutient les cantons plurilingues dans l’exécution de leurs tâches
 
 particulières.
-
-32
-
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 23 sept. 2012
-(AF du 15 mars 2012, ACF du 29 janv. 2013; RO 2013 435; FF 2009 507, 2010 1,
-2012 3205 6417, 2013 1053).
-
-19
-
-101
-
-Constitution fédérale
-
 5 La Confédération soutient les mesures prises par les cantons des Grisons et du
 
 Tessin pour sauvegarder et promouvoir le romanche et l’italien.
@@ -1385,7 +1346,6 @@ Cinéma
 1 La Confédération peut promouvoir la production cinématographique suisse ainsi
 
 que la culture cinématographique.
-
 2 Elle peut légiférer pour encourager une offre d’œuvres cinématographiques variée
 
 et de qualité.
@@ -1411,29 +1371,6 @@ Développement durable
 La Confédération et les cantons œuvrent à l’établissement d’un équilibre durable
 entre la nature, en particulier sa capacité de renouvellement, et son utilisation par
 l’être humain.
-Art. 74
-
-Protection de l’environnement
-
-1 La Confédération légifère sur la protection de l’être humain et de son environne-
-
-ment naturel contre les atteintes nuisibles ou incommodantes.
-
-2 Elle veille à prévenir ces atteintes. Les frais de prévention et de réparation sont à la
-
-charge de ceux qui les causent.
-
-3 L’exécution des dispositions fédérales incombe aux cantons dans la mesure où elle
-
-n’est pas réservée à la Confédération par la loi.
-Art. 75
-
-Aménagement du territoire
-
-1 La Confédération fixe les principes applicables à l’aménagement du territoire.
-
-Celui-ci incombe aux cantons et sert une utilisation judicieuse et mesurée du sol et
-une occupation rationnelle du territoire.
 
 33
 
@@ -1445,12 +1382,32 @@ Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 200
 
 De la Confédération suisse
 
+Art. 74
+
 101
 
+Protection de l’environnement
+
+1 La Confédération légifère sur la protection de l’être humain et de son environne-
+
+ment naturel contre les atteintes nuisibles ou incommodantes.
+2 Elle veille à prévenir ces atteintes. Les frais de prévention et de réparation sont à la
+
+charge de ceux qui les causent.
+3 L’exécution des dispositions fédérales incombe aux cantons dans la mesure où elle
+
+n’est pas réservée à la Confédération par la loi.
+Art. 75
+
+Aménagement du territoire
+
+1 La Confédération fixe les principes applicables à l’aménagement du territoire.
+
+Celui-ci incombe aux cantons et sert une utilisation judicieuse et mesurée du sol et
+une occupation rationnelle du territoire.
 2 La Confédération encourage et coordonne les efforts des cantons et collabore avec
 
 eux.
-
 3 Dans l’accomplissement de leurs tâches, la Confédération et les cantons prennent
 
 en considération les impératifs de l’aménagement du territoire.
@@ -1469,7 +1426,6 @@ Résidences secondaires*
 1 Les résidences secondaires constituent au maximum 20 % du parc des logements et
 
 de la surface brute au sol habitable de chaque commune.
-
 2 La loi oblige les communes à publier chaque année leur plan de quotas de rési-
 
 dences principales et l’état détaillé de son exécution.
@@ -1481,19 +1437,6 @@ Eaux
 
 les limites de ses compétences, la Confédération pourvoit à l’utilisation
 rationnelle des ressources en eau, à leur protection et à la lutte contre l’action dommageable de l’eau.
-2 Elle fixe les principes applicables à la conservation et à la mise en valeur des
-ressources en eau, à l’utilisation de l’eau pour la production d’énergie et le refroidissement et à d’autres interventions dans le cycle hydrologique.
-3 Elle légifère sur la protection des eaux, sur le maintien de débits résiduels appropriés, sur l’aménagement des cours d’eau, sur la sécurité des barrages et sur les
-interventions de nature à influencer les précipitations.
-4 Les cantons disposent des ressources en eau. Ils peuvent prélever, dans les limites
-
-prévues par la législation fédérale, une taxe pour leur utilisation. La Confédération a
-le droit d’utiliser les eaux pour ses entreprises de transport, auquel cas elle paie une
-taxe et une indemnité.
-5 Avec le concours des cantons concernés, elle statue sur les droits relatifs aux
-
-ressources en eau qui intéressent plusieurs Etats et fixe les taxes d’utilisation de ces
-ressources. Elle statue également sur ces droits lorsque les ressources en eau intéressent plusieurs cantons et que ces derniers ne s’entendent pas.
 
 34
 
@@ -1515,6 +1458,22 @@ avec disposition transitoire
 
 Constitution fédérale
 
+2 Elle fixe les principes applicables à la conservation et à la mise en valeur des
+
+ressources en eau, à l’utilisation de l’eau pour la production d’énergie et le refroidissement et à d’autres interventions dans le cycle hydrologique.
+3 Elle légifère sur la protection des eaux, sur le maintien de débits résiduels appro-
+
+priés, sur l’aménagement des cours d’eau, sur la sécurité des barrages et sur les
+interventions de nature à influencer les précipitations.
+4 Les cantons disposent des ressources en eau. Ils peuvent prélever, dans les limites
+
+prévues par la législation fédérale, une taxe pour leur utilisation. La Confédération a
+le droit d’utiliser les eaux pour ses entreprises de transport, auquel cas elle paie une
+taxe et une indemnité.
+5 Avec le concours des cantons concernés, elle statue sur les droits relatifs aux
+
+ressources en eau qui intéressent plusieurs Etats et fixe les taxes d’utilisation de ces
+ressources. Elle statue également sur ces droits lorsque les ressources en eau intéressent plusieurs cantons et que ces derniers ne s’entendent pas.
 6 Dans l’accomplissement de ses tâches, elle prend en considération les intérêts des
 
 cantons d’où provient l’eau.
@@ -1525,7 +1484,6 @@ Forêts
 1 La Confédération veille à ce que les forêts puissent remplir leurs fonctions protec-
 
 trice, économique et sociale.
-
 2 Elle fixe les principes applicables à la protection des forêts.
 3 Elle encourage les mesures de conservation des forêts.
 
@@ -1539,18 +1497,25 @@ Protection de la nature et du patrimoine
 objectifs de la protection de la nature et du patrimoine. Elle ménage les paysages, la
 physionomie des localités, les sites historiques et les monuments naturels et culturels; elle les conserve dans leur intégralité si l’intérêt public l’exige.
 3 Elle peut soutenir les efforts déployés afin de protéger la nature et le patrimoine et
+
 acquérir ou sauvegarder, par voie de contrat ou d’expropriation, les objets présentant
 un intérêt national.
 4 Elle légifère sur la protection de la faune et de la flore et sur le maintien de leur
 
 milieu naturel dans sa diversité. Elle protège les espèces menacées d’extinction.
-
 5 Les marais et les sites marécageux d’une beauté particulière qui présentent un
 
 intérêt national sont protégés. Il est interdit d’y aménager des installations ou d’en
 modifier le terrain. Font exception les installations qui servent à la protection de ces
 espaces ou à la poursuite de leur exploitation à des fins agricoles.
+
+22
+
+De la Confédération suisse
+
 Art. 79
+
+101
 
 Pêche et chasse
 
@@ -1564,8 +1529,6 @@ Protection des animaux
 2 Elle règle en particulier:
 
 a.
-
-22
 
 la garde des animaux et la manière de les traiter;
 
@@ -1588,10 +1551,6 @@ le commerce et le transport d’animaux;
 f.
 
 l’abattage des animaux.
-
-De la Confédération suisse
-
-101
 
 3 L’exécution des dispositions fédérales incombe aux cantons dans la mesure où elle
 
@@ -1625,39 +1584,12 @@ Art. 82
 Circulation routière
 
 1 La Confédération légifère sur la circulation routière.
-2 Elle exerce la haute surveillance sur les routes d’importance nationale; elle peut
-déterminer les routes de transit qui doivent rester ouvertes au trafic.
-3 L’utilisation des routes publiques est exempte de taxe. L’Assemblée fédérale peut
 
-autoriser des exceptions.
-Art. 83
-
-Routes nationales*
-
-1 La Confédération assure la création d’un réseau de routes nationales et veille à ce
-
-que ces routes soient utilisables.
-2 La Confédération construit, entretient et exploite les routes nationales. Elle en
-
-supporte les coûts. Elle peut confier ces tâches en partie ou en totalité à des organismes publics, privés ou mixtes.37
-3 …38
 36
-
-*
-37
-
-38
 
 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014;
 RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
-avec disposition transitoire
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
 
 23
 
@@ -1665,6 +1597,23 @@ FF 2002 2155, 2003 6035, 2005 883).
 
 Constitution fédérale
 
+2 Elle exerce la haute surveillance sur les routes d’importance nationale; elle peut
+
+déterminer les routes de transit qui doivent rester ouvertes au trafic.
+3 L’utilisation des routes publiques est exempte de taxe. L’Assemblée fédérale peut
+
+autoriser des exceptions.
+Art. 8337
+
+Infrastructure routière
+
+1 La Confédération et les cantons veillent à garantir l’existence d’une infrastructure
+
+routière suffisante dans toutes les régions du pays.
+2 La Confédération assure la création d’un réseau de routes nationales et veille à ce
+
+qu’il soit utilisable. Elle construit, entretient et exploite les routes nationales. Elle en
+supporte les coûts. Elle peut confier ces tâches en partie ou en totalité à des organismes publics, privés ou mixtes.
 Art. 84
 
 Transit alpin*
@@ -1673,15 +1622,14 @@ Transit alpin*
 
 transit. Elle limite les nuisances causées par le trafic de transit afin qu’elles ne portent pas atteinte aux êtres humains, aux animaux, aux plantes, ni à leurs espaces
 vitaux.
-
 2 Le trafic de marchandises à travers la Suisse sur les axes alpins s’effectue par rail.
 
 Le Conseil fédéral prend les mesures nécessaires. Les dérogations ne sont accordées
 que si elles sont inévitables. Elles doivent être précisées dans une loi.
 3 La capacité des routes de transit des régions alpines ne peut être augmentée. Les
+
 routes de contournement qui déchargent les localités du trafic de transit ne sont pas
 soumises à cette disposition.
-
 Art. 85
 
 Redevance sur la circulation des poids lourds*
@@ -1690,125 +1638,115 @@ Redevance sur la circulation des poids lourds*
 
 proportionnelle aux prestations ou à la consommation si ce trafic entraîne pour la
 collectivité des coûts non couverts par d’autres prestations ou redevances.
-
 2 Le produit net de la redevance sert à couvrir les frais liés aux transports ter-
 
-restres.39
+restres.38
 3 Les cantons reçoivent une part du produit net de cette redevance. Lors du calcul de
 
 ces parts, les conséquences particulières du prélèvement de la redevance pour les
 régions de montagne et les régions périphériques doivent être prises en considération.
-Art. 86
-
-Impôt à la consommation sur les carburants et autres redevances
-sur la circulation
-
-1 La Confédération peut prélever un impôt à la consommation sur les carburants.
-2 Elle prélève une redevance pour l’utilisation des routes nationales par les véhicules
-
-à moteur et leurs remorques qui ne sont pas soumis à la redevance sur la circulation
-des poids lourds.
-
-3 Elle affecte la moitié du produit net de l’impôt à la consommation sur les carbu-
-
-rants, à l’exception des carburants d’aviation, et le produit net de la redevance pour
-l’utilisation des routes nationales au financement des tâches et des dépenses suivantes, qui sont liées à la circulation routière:40
-a.
+37
 
 *
 *
-39
-
-40
+38
 
 24
 
-construction, entretien et exploitation des routes nationales;
-
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
 avec disposition transitoire
 avec disposition transitoire
 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014;
 RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
-Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009
-(AF du 3 oct. 2008, ACF du 5 mai 2010; RO 2010 2159; FF 2007 6023, 2008 7471,
-2010 3117).
 
 De la Confédération suisse
 
+Art. 85a39
+
 101
 
-b.41 mesures destinées à promouvoir le trafic combiné et le transport de véhicules
-routiers accompagnés;
-bbis.42 mesures destinées à améliorer les infrastructures de transport dans les villes
-et les agglomérations;
-c.43 contributions destinées aux routes principales;
-d.
+Redevance pour l’utilisation des routes nationales
 
-contributions pour la construction d’ouvrages de protection contre les sinistres dus aux éléments naturels et pour les mesures de protection de
-l’environnement et du paysage que la circulation routière rend nécessaires;
+La Confédération prélève une redevance pour l’utilisation des routes nationales par
+les véhicules automobiles et les remorques qui ne sont pas soumis à la redevance sur
+la circulation des poids lourds.
+Art. 8640
 
-e.44 participation générale au financement, par les cantons, des routes ouvertes à
-la circulation des véhicules à moteur;
-f.45 contributions aux cantons dépourvus de routes nationales.
-3bis Elle affecte la moitié du produit net de l’impôt à la consommation sur les carbu-
+Utilisation de redevances pour des tâches et des dépenses liées
+à la circulation routière*
 
-rants d’aviation au financement des tâches et des dépenses suivantes, qui sont liées
-au trafic aérien:
+1 Le financement des routes nationales et des contributions aux mesures visant à
+
+améliorer les infrastructures de transport dans les villes et les agglomérations, en lien
+avec la circulation routière, est assuré par un fonds.
+2 Le fonds est alimenté par les moyens suivants:
+
 a.
 
-contributions pour les mesures de protection de l’environnement que le trafic
-aérien rend nécessaires;
+le produit net de la redevance pour l’utilisation des routes nationales prévue
+à l’art. 85a;
 
 b.
 
-contributions pour des mesures de sûreté destinées à protéger le trafic aérien
-contre les infractions, notamment les attentats terroristes et les détournements d’avions, pour autant qu’elles ne relèvent pas des pouvoirs publics;
+le produit net de l’impôt à la consommation spécial prévu à l’art. 131, al. 1, let. d;
 
 c.
 
-contributions pour des mesures visant à promouvoir un niveau élevé de sécurité technique dans le trafic aérien.46
+le produit net de la surtaxe prévue à l’art. 131, al. 2, let. a;
 
-4 Si ces moyens ne suffisent pas au financement des tâches et des dépenses liées à la
+d.
 
-circulation routière et au trafic aérien, la Confédération prélève sur les carburants
-concernés un supplément sur l’impôt à la consommation.47
+le produit net de la redevance prévue à l’art. 131, al. 2, let. b;
 
+e.
+
+une part du produit net de l’impôt à la consommation prélevé sur tous les carburants, à l’exception des carburants d’aviation, conformément à l’art. 131,
+al. 1, let. e; la part correspond à 9 % des moyens prévus à la let. c et à 9 % de la
+moitié du produit net de l’impôt à la consommation prélevé sur tous les carburants, à l’exception des carburants d’aviation, mais au plus à 310 millions de
+francs par an; son indexation est régie par la loi;
+
+f.
+
+en règle générale 10 % du produit net de l’impôt à la consommation prélevé
+sur tous les carburants, à l’exception des carburants d’aviation, conformément
+à l’art. 131, al. 1, let. e;
+
+g.41 …
+h.
+
+d’autres moyens affectés par la loi et en lien avec la circulation routière.
+
+3 Un financement spécial est géré pour les tâches et les dépenses suivantes, qui sont
+
+liées à la circulation routière:
+
+39
+
+40
+
+*
 41
 
-42
+a.
 
-43
+contributions aux mesures destinées à promouvoir le trafic combiné et le
+transport de véhicules routiers accompagnés;
 
-44
+b.
 
-45
+contributions aux frais relatifs aux routes principales;
 
-46
-
-47
-
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009
-(AF du 3 oct. 2008, ACF du 5 mai 2010; RO 2010 2159; FF 2007 6023, 2008 7471,
-2010 3117).
-Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009
-(AF du 3 oct. 2008, ACF du 5 mai 2010; RO 2010 2159; FF 2007 6023, 2008 7471,
-2010 3117).
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+avec disposition transitoire
+Pas encore en vigueur.
 
 25
 
@@ -1816,23 +1754,59 @@ Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 200
 
 Constitution fédérale
 
+c.
+
+contributions aux ouvrages de protection contre les sinistres dus aux éléments naturels et aux mesures de protection de l’environnement et du paysage que la circulation routière rend nécessaires;
+
+d.
+
+contributions générales aux frais des cantons relatifs aux routes ouvertes à la
+circulation des véhicules automobiles;
+
+e.
+
+contributions aux cantons dépourvus de routes nationales;
+
+f.
+
+recherche et administration;
+
+g.42 …
+4 La moitié du produit net de l’impôt à la consommation prélevé sur tous les carbu-
+
+rants, à l’exception des carburants d’aviation, conformément à l’art. 131, al. 1, let. e,
+est créditée au financement spécial après déduction des moyens visés à l’al. 2, let. e.
+5 Si le besoin est avéré dans le financement spécial et en vue de constituer une provi-
+
+sion appropriée dans le cadre de ce financement, les revenus de l’impôt à la consommation selon l’art. 131, al. 1, let. d, sont à imputer sur le financement spécial au lieu
+d’être affectés au fonds.
 Art. 87
 
-Transports*
+Chemins de fer et autres moyens de transport43 *
 
 La législation sur le transport ferroviaire, les téléphériques, la navigation, l’aviation
 et la navigation spatiale relève de la compétence de la Confédération.
-Art. 87a48
+Art. 87a44
 
 Infrastructure ferroviaire*
 
 1 La Confédération prend à sa charge la part principale du financement de l’infra-
 
 structure ferroviaire.
-
 2 Le financement de l’infrastructure ferroviaire est assuré par un fonds. Celui-ci est
 
 alimenté par les ressources suivantes:
+
+42
+43
+
+*
+44
+
+*
+
+26
+
 a.
 
 deux tiers au plus du produit de la redevance sur la circulation des poids
@@ -1852,11 +1826,48 @@ d.
 2300 millions de francs par an provenant des finances fédérales; la loi règle
 l’indexation de ce montant.
 
+Pas encore en vigueur.
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+avec disposition transitoire
+Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
+(AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014;
+RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+avec disposition transitoire
+
+De la Confédération suisse
+
+101
+
 3 Les cantons participent de manière appropriée au financement de l’infrastructure
 
 ferroviaire. La loi règle les modalités.
-
 4 La loi peut prévoir un financement complémentaire provenant de tiers.
+
+Art. 87b45
+
+Utilisation de redevances pour des tâches et des dépenses liées
+au trafic aérien
+
+La moitié du produit net de l’impôt à la consommation sur les carburants d’aviation
+et la surtaxe sur l’impôt à la consommation prélevé sur les carburants d’aviation sont
+affectées aux tâches et aux dépenses suivantes, qui sont liées au trafic aérien:
+a.
+
+contributions aux mesures de protection de l’environnement que le trafic aérien
+rend nécessaires;
+
+b.
+
+contributions aux mesures de sûreté destinées à protéger le trafic aérien contre
+les infractions, notamment les attentats terroristes et les détournements d’avions,
+pour autant que ces mesures ne relèvent pas des pouvoirs publics;
+
+c.
+
+contributions aux mesures visant à promouvoir un niveau élevé de sécurité
+technique dans le trafic aérien.
 
 Art. 88
 
@@ -1883,29 +1894,25 @@ Politique énergétique
 1 Dans les limites de leurs compétences respectives, la Confédération et les cantons
 
 s’emploient à promouvoir un approvisionnement énergétique suffisant, diversifié,
-*
-48
-
-*
-
-26
-
-avec disposition transitoire
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
-(AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014;
-RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
-avec disposition transitoire
-
-De la Confédération suisse
-
-101
-
 sûr, économiquement optimal et respectueux de l’environnement, ainsi qu’une
 consommation économe et rationnelle de l’énergie.
 2 La Confédération fixe les principes applicables à l’utilisation des énergies indi-
 
 gènes et des énergies renouvelables et à la consommation économe et rationnelle de
 l’énergie.
+
+45
+
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+
+27
+
+101
+
+Constitution fédérale
+
 3 La Confédération légifère sur la consommation d’énergie des installations, des
 
 véhicules et des appareils. Elle favorise le développement des techniques énergétiques, en particulier dans les domaines des économies d’énergie et des énergies
@@ -1913,10 +1920,10 @@ renouvelables.
 4 Les mesures concernant la consommation d’énergie dans les bâtiments sont au
 
 premier chef du ressort des cantons.
+5 Dans sa politique énergétique, la Confédération tient compte des efforts des can-
 
-5 Dans sa politique énergétique, la Confédération tient compte des efforts des cantons, des communes et des milieux économiques; elle prend en considération les
+tons, des communes et des milieux économiques; elle prend en considération les
 réalités de chaque région et les limites de ce qui est économiquement supportable.
-
 Art. 90
 
 Energie nucléaire*
@@ -1928,8 +1935,8 @@ Transport d’énergie
 
 1 La Confédération légifère sur le transport et la livraison de l’électricité.
 2 La législation sur les installations de transport par conduites de combustible ou de
-carburant liquides ou gazeux relève de la compétence de la Confédération.
 
+carburant liquides ou gazeux relève de la compétence de la Confédération.
 Art. 92
 
 Services postaux et télécommunications
@@ -1937,7 +1944,6 @@ Services postaux et télécommunications
 1 Les services postaux et les télécommunications relèvent de la compétence de la
 
 Confédération.
-
 2 La Confédération veille à ce qu’un service universel suffisant en matière de ser-
 
 vices postaux et de télécommunications soit assuré à des prix raisonnables dans
@@ -1949,31 +1955,26 @@ Radio et télévision
 1 La législation sur la radio et la télévision ainsi que sur les autres formes de diffu-
 
 sion de productions et d’informations ressortissant aux télécommunications publiques relève de la compétence de la Confédération.
-
 2 La radio et la télévision contribuent à la formation et au développement culturel, à
-
 la libre formation de l’opinion et au divertissement. Elles prennent en considération
 les particularités du pays et les besoins des cantons. Elles présentent les événements
 de manière fidèle et reflètent équitablement la diversité des opinions.
+3 L’indépendance de la radio et de la télévision ainsi que l’autonomie dans la con-
 
-*
-
-avec disposition transitoire
-
-27
-
-101
-
-Constitution fédérale
-
-3 L’indépendance de la radio et de la télévision ainsi que l’autonomie dans la conception des programmes sont garanties.
+ception des programmes sont garanties.
 4 La situation et le rôle des autres médias, en particulier de la presse, doivent être
 
 pris en considération.
-
 5 Les plaintes relatives aux programmes peuvent être soumises à une autorité indé-
 
 pendante.
+*
+
+28
+
+avec disposition transitoire
+
+De la Confédération suisse
 
 Section 7
 
@@ -1983,6 +1984,8 @@ Art. 94
 
 Principes de l’ordre économique
 
+101
+
 1 La Confédération et les cantons respectent le principe de la liberté économique.
 2 Ils veillent à sauvegarder les intérêts de l’économie nationale et contribuent, avec
 
@@ -1991,10 +1994,9 @@ population.
 3 Dans les limites de leurs compétences respectives, ils veillent à créer un environ-
 
 nement favorable au secteur de l’économie privée.
-
 4 Les dérogations au principe de la liberté économique, en particulier les mesures
-menaçant la concurrence, ne sont admises que si elles sont prévues par la Constitution fédérale ou fondées sur les droits régaliens des cantons.
 
+menaçant la concurrence, ne sont admises que si elles sont prévues par la Constitution fédérale ou fondées sur les droits régaliens des cantons.
 Art. 95
 
 Activité économique lucrative privée*
@@ -2002,21 +2004,19 @@ Activité économique lucrative privée*
 1 La Confédération peut légiférer sur l’exercice des activités économiques lucratives
 
 privées.
-
 2 Elle veille à créer un espace économique suisse unique. Elle garantit aux personnes
 
 qui justifient d’une formation universitaire ou d’une formation fédérale, cantonale
 ou reconnue par le canton la possibilité d’exercer leur profession dans toute la
 Suisse.
 3 En vue de protéger l’économie, la propriété privée et les actionnaires et d’assurer
+
 une gestion d’entreprise durable, la loi oblige les sociétés anonymes suisses cotées
 en bourse en Suisse ou à l’étranger à respecter les principes suivants:
 
-a.
-
 *
 
-28
+a.
 
 l’assemblée générale vote chaque année la somme globale des rémunérations
 (argent et valeur des prestations en nature) du conseil d’administration, de la
@@ -2025,11 +2025,6 @@ conseil d’administration et, un par un, les membres du conseil
 d’administration et les membres du comité de rémunération ainsi que le représentant indépendant. Les caisses de pension votent dans l’intérêt de leurs
 assurés et communiquent ce qu’elles ont voté. Les actionnaires peuvent voter à distance par voie électronique; ils ne peuvent pas être représentés par un
 membre d’un organe de la société ou par un dépositaire;
-avec disposition transitoire
-
-De la Confédération suisse
-
-101
 
 b.
 
@@ -2041,16 +2036,23 @@ c.
 
 les statuts règlent le montant des rentes, des crédits et des prêts octroyés aux
 membres des organes, les plans de bonus et de participation et le nombre de
+
+avec disposition transitoire
+
+29
+
+101
+
+Constitution fédérale
+
 mandats externes de ces derniers, de même que la durée du contrat de travail
 des membres de la direction;
-
 d.
-
-toute violation des dispositions prévues aux let. a à c sera sanctionnée d’une
-peine privative de liberté de trois ans au plus et d’une peine pécuniaire pouvant atteindre six rémunérations annuelles.49
 
 Art. 96
 
+toute violation des dispositions prévues aux let. a à c sera sanctionnée d’une
+peine privative de liberté de trois ans au plus et d’une peine pécuniaire pouvant atteindre six rémunérations annuelles.46
 Politique en matière de concurrence
 
 1 La Confédération légifère afin de lutter contre les conséquences sociales et écono-
@@ -2074,7 +2076,6 @@ Protection des consommateurs et des consommatrices
 1 La Confédération prend des mesures destinées à protéger les consommateurs et les
 
 consommatrices.
-
 2 Elle légifère sur les voies de droit ouvertes aux organisations de consommateurs.
 
 Dans les domaines relevant de la législation sur la concurrence déloyale, ces organisations bénéficient des mêmes droits que les associations professionnelles et économiques.
@@ -2089,21 +2090,7 @@ Banques et assurances
 1 La Confédération légifère sur les banques et sur les bourses en tenant compte du
 
 rôle et du statut particuliers des banques cantonales.
-
 2 Elle peut légiférer sur les services financiers dans d’autres domaines.
-
-49
-
-Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013
-(ACF du 15 nov. 2012 et du 30 avril 2013; RO 2013 1303; FF 2006 8319, 2008 2325,
-2009 265, 2012 8503, 2013 2759).
-
-29
-
-101
-
-Constitution fédérale
-
 3 Elle légifère sur les assurances privées.
 
 Art. 99
@@ -2113,11 +2100,22 @@ Politique monétaire
 1 La monnaie relève de la compétence de la Confédération; le droit de battre mon-
 
 naie et celui d’émettre des billets de banque appartiennent exclusivement à la Confédération.
+46
+
+30
+
+Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013
+(ACF du 15 nov. 2012 et du 30 avr. 2013; RO 2013 1303; FF 2006 8319, 2008 2325,
+2009 265, 2012 8503, 2013 2759).
+
+De la Confédération suisse
+
+101
+
 2 En sa qualité de banque centrale indépendante, la Banque nationale suisse mène
 
 une politique monétaire servant les intérêts généraux du pays; elle est administrée
 avec le concours et sous la surveillance de la Confédération.
-
 3 La Banque nationale constitue, à partir de ses revenus, des réserves monétaires
 
 suffisantes, dont une part doit consister en or.
@@ -2130,7 +2128,6 @@ Politique conjoncturelle
 1 La Confédération prend des mesures afin d’assurer une évolution régulière de la
 
 conjoncture et, en particulier, de prévenir et combattre le chômage et le renchérissement.
-
 2 Elle prend en considération le développement économique propre à chaque région.
 
 Elle collabore avec les cantons et les milieux économiques.
@@ -2164,14 +2161,7 @@ l’étranger.
 
 des cas particuliers, elle peut prendre des mesures afin de protéger
 l’économie suisse. Elle peut, au besoin, déroger au principe de la liberté économique.
-
-30
-
-De la Confédération suisse
-
 Art. 102
-
-101
 
 Approvisionnement du pays*
 
@@ -2181,6 +2171,17 @@ Confédération assure l’approvisionnement du pays en biens et services de
 première nécessité afin de pouvoir faire face à une menace de guerre, à une autre
 manifestation de force ou à une grave pénurie à laquelle l’économie n’est pas en
 mesure de remédier par ses propres moyens. Elle prend des mesures préventives.
+
+*
+
+avec disposition transitoire
+
+31
+
+101
+
+Constitution fédérale
+
 2 Elle peut, au besoin, déroger au principe de la liberté économique.
 
 Art. 103
@@ -2213,14 +2214,9 @@ c.
 
 l’agriculture et en dérogeant, au besoin, au principe de la liberté économique, la
 Confédération encourage les exploitations paysannes cultivant le sol.
-
 3 Elle conçoit les mesures de sorte que l’agriculture réponde à ses multiples fonc-
 
 tions. Ses compétences et ses tâches sont notamment les suivantes:
-
-*
-*
-
 a.
 
 elle complète le revenu paysan par des paiements directs aux fins de rémunérer équitablement les prestations fournies, à condition que l’exploitant apporte la preuve qu’il satisfait à des exigences de caractère écologique;
@@ -2248,19 +2244,22 @@ octroyer des aides à l’investissement;
 f.
 
 elle peut légiférer sur la consolidation de la propriété foncière rurale.
-avec disposition transitoire
-avec disposition transitoire
-
-31
-
-101
-
-Constitution fédérale
 
 4 Elle engage à ces fins des crédits agricoles à affectation spéciale ainsi que des
 
 ressources générales de la Confédération.
-Art. 104a50
+
+*
+
+32
+
+avec disposition transitoire
+
+De la Confédération suisse
+
+Art. 104a47
+
+101
 
 Sécurité alimentaire
 
@@ -2295,42 +2294,30 @@ Alcool
 La législation sur la fabrication, l’importation, la rectification et la vente de l’alcool
 obtenu par distillation relève de la compétence de la Confédération. Celle-ci tient
 compte en particulier des effets nocifs de la consommation d’alcool.
-Art. 10651
+Art. 10648
 
 Jeux d’argent
 
 1 La Confédération légifère sur les jeux d’argent en tenant compte des intérêts des
 
 cantons.
-
 2 Une concession de la Confédération est nécessaire pour ouvrir et exploiter une
 
 maison de jeu. Lorsqu’elle octroie une concession, la Confédération prend en considération les réalités régionales. Elle prélève sur les recettes dégagées par
 l’exploitation des jeux un impôt qui ne doit pas dépasser 80 % du produit brut des
 jeux. Cet impôt est affecté à l’assurance-vieillesse, survivants et invalidité.
-
 3 L’autorisation et la surveillance des jeux d’argent suivants sont du ressort des
+
 cantons:
+
+47
+
+48
 
 a.
 
-50
-
-51
-
-32
-
 les jeux auxquels peuvent participer un nombre illimité de personnes en plusieurs endroits et dont le résultat est déterminé par un tirage au sort commun
 ou par un procédé analogue, à l’exception des systèmes de jackpot des maisons de jeu;
-
-Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 24 sept. 2017
-(AF du 14 mars 2017, ACF du 30 nov. 2017; RO 2017 6735; FF 2014 5919, 2015 5273,
-2017 2321 7399).
-Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012
-(AF du 29 sept. 2011, ACF du 20 juin 2012; RO 2012 3629; FF 2009 6357, 2010 7255,
-2012 6149).
-
-De la Confédération suisse
 
 b.
 
@@ -2340,7 +2327,18 @@ c.
 
 les jeux d’adresse.
 
+Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 24 sept. 2017
+(AF du 14 mars 2017, ACF du 30 nov. 2017; RO 2017 6735; FF 2014 5919, 2015 5273,
+2017 2321 7399).
+Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012
+(AF du 29 sept. 2011, ACF du 20 juin 2012; RO 2012 3629; FF 2009 6357, 2010 7255,
+2012 6149).
+
+33
+
 101
+
+Constitution fédérale
 
 4 Les al. 2 et 3 s’appliquent aussi aux jeux d’argent exploités par le biais d’un réseau
 
@@ -2354,7 +2352,6 @@ au mode d’exploitation de l’offre.
 
 soient intégralement affectés à des buts d’utilité publique, notamment dans les
 domaines culturel, social et sportif.
-
 7 La Confédération et les cantons coordonnent leurs efforts dans l’accomplissement
 
 de leurs tâches. La loi institue à cet effet un organe commun composé à parts égales
@@ -2367,9 +2364,8 @@ Armes et matériel de guerre
 
 Confédération légifère afin de lutter contre l’usage abusif d’armes,
 d’accessoires d’armes et de munitions.
-2 Elle
 
-légifère sur la fabrication, l’acquisition, la distribution, l’importation,
+2 Elle légifère sur la fabrication, l’acquisition, la distribution, l’importation,
 l’exportation et le transit de matériel de guerre.
 
 Section 8
@@ -2391,19 +2387,10 @@ de logements d’utilité publique.
 construction de logements, la rationalisation de la construction, l’abaissement de son
 coût et l’abaissement du coût du logement.
 3 Elle peut légiférer sur l’équipement de terrains pour la construction de logements et
-
 sur la rationalisation de la construction.
-
 4 Ce faisant, elle prend notamment en considération les intérêts des familles et des
 
 personnes âgées, handicapées ou dans le besoin.
-
-33
-
-101
-
-Constitution fédérale
-
 Art. 109
 
 Bail à loyer
@@ -2412,6 +2399,12 @@ Bail à loyer
 
 notamment les loyers abusifs, ainsi que sur l’annulabilité des congés abusifs et la
 prolongation du bail pour une durée déterminée.
+
+34
+
+De la Confédération suisse
+
+101
 
 2 Elle peut légiférer sur la force obligatoire générale des contrats-cadres de bail. Pour
 
@@ -2444,17 +2437,15 @@ sur l’extension du champ d’application des conventions collectives de travai
 
 que si cette convention tient compte équitablement des intérêts légitimes des minorités et des particularités régionales et qu’elle respecte le principe de l’égalité devant
 la loi et la liberté syndicale.
-
 3 Le 1er août est le jour de la fête nationale. Il est assimilé aux dimanches du point de
-vue du droit du travail; il est rémunéré.
 
+vue du droit du travail; il est rémunéré.
 Art. 111
 
 Prévoyance vieillesse, survivants et invalidité
 
-1 La
+1 La Confédération prend des mesures afin d’assurer une prévoyance vieillesse,
 
-Confédération prend des mesures afin d’assurer une prévoyance vieillesse,
 survivants et invalidité suffisante. Cette prévoyance repose sur les trois piliers que
 sont l’assurance-vieillesse, survivants et invalidité fédérale, la prévoyance professionnelle et la prévoyance individuelle.
 2 La Confédération veille à ce que l’assurance-vieillesse, survivants et invalidité
@@ -2462,25 +2453,26 @@ sont l’assurance-vieillesse, survivants et invalidité fédérale, la prévoya
 fédérale ainsi que la prévoyance professionnelle puissent remplir leur fonction de
 manière durable.
 3 Elle peut obliger les cantons à accorder des exonérations fiscales aux institutions
+
 relevant de l’assurance-vieillesse, survivants et invalidité fédérale ou de la prévoyance professionnelle, ainsi que des allégements fiscaux aux assurés et à leurs
 employeurs sur les cotisations versées et les sommes qui sont l’objet d’un droit
 d’expectative.
-
-*
-
-34
-
-avec disposition transitoire
-
-De la Confédération suisse
-
-101
-
 4 En
 
 collaboration avec les cantons, elle encourage la prévoyance individuelle,
 notamment par des mesures fiscales et par une politique facilitant l’accession à la
 propriété.
+
+*
+
+avec disposition transitoire
+
+35
+
+101
+
+Constitution fédérale
+
 Art. 112
 
 Assurance-vieillesse, survivants et invalidité
@@ -2492,7 +2484,7 @@ a.
 
 l’assurance est obligatoire;
 
-abis.52 elle accorde des prestations en espèces et en nature;
+abis.49 elle accorde des prestations en espèces et en nature;
 b.
 
 les rentes doivent couvrir les besoins vitaux de manière appropriée;
@@ -2512,15 +2504,15 @@ a.
 par les cotisations des assurés; lorsque l’assuré est salarié, l’employeur prend
 à sa charge la moitié du montant de la cotisation;
 
-b.53 par des prestations de la Confédération.
-4 Les prestations de la Confédération n’excèdent pas la moitié des dépenses.54
+b.50 par des prestations de la Confédération.
+4 Les prestations de la Confédération n’excèdent pas la moitié des dépenses.51
 5 Les prestations de la Confédération sont financées prioritairement par le produit
 
 net de l’impôt sur le tabac, de l’impôt sur les boissons distillées et de l’impôt sur les
 recettes des maisons de jeu.
-6 …55
+6 …52
 
-Art. 112a56
+Art. 112a53
 
 Prestations complémentaires
 
@@ -2528,18 +2520,22 @@ Prestations complémentaires
 
 Confédération et les cantons versent des prestations complémentaires si
 l’assurance-vieillesse, survivants et invalidité ne couvre pas les besoins vitaux.
+
 2 La loi fixe le montant des prestations complémentaires et définit les tâches et les
 
 compétences de la Confédération et des cantons.
+
+49
+
+50
+
+51
+
 52
 
 53
 
-54
-
-55
-
-56
+36
 
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
@@ -2557,13 +2553,11 @@ Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
 FF 2002 2155, 2003 6035, 2005 883).
 
-35
+De la Confédération suisse
+
+Art. 112b54
 
 101
-
-Constitution fédérale
-
-Art. 112b57
 
 Encouragement de l’intégration des invalides*
 
@@ -2576,17 +2570,15 @@ l’assurance-invalidité.
 2 Les cantons encouragent l’intégration des invalides, notamment par des contribu-
 
 tions destinées à la construction et à l’exploitation d’institutions visant à leur procurer un logement et un travail.
-
 3 La loi fixe les objectifs, les principes et les critères d’intégration des invalides.
 
-Art. 112c58
+Art. 112c55
 
 Aide aux personnes âgées et aux personnes handicapées*
 
 1 Les cantons pourvoient à l’aide à domicile et aux soins à domicile en faveur des
 
 personnes âgées et des personnes handicapées.
-
 2 La Confédération soutient les efforts déployés à l’échelle nationale en faveur des
 
 personnes âgées et des personnes handicapées. Elle peut utiliser à cette fin les ressources financières de l’assurance-vieillesse, survivants et invalidité.
@@ -2597,15 +2589,13 @@ Prévoyance professionnelle*
 1 La Confédération légifère sur la prévoyance professionnelle.
 2 Ce faisant, elle respecte les principes suivants:
 
-57
+54
 
 *
-58
+55
 
 *
 *
-
-36
 
 a.
 
@@ -2644,9 +2634,11 @@ FF 2002 2155, 2003 6035, 2005 883).
 avec disposition transitoire
 avec disposition transitoire
 
-De la Confédération suisse
+37
 
 101
+
+Constitution fédérale
 
 3 La prévoyance professionnelle est financée par les cotisations des assurés; lorsque
 
@@ -2679,11 +2671,9 @@ les personnes exerçant une activité indépendante peuvent s’assurer à titre
 3 L’assurance-chômage est financée par les cotisations des assurés; lorsque l’assuré
 
 est salarié, l’employeur prend à sa charge la moitié du montant de la cotisation.
-
 4 La Confédération et les cantons accordent des aides financières dans des circons-
 
 tances exceptionnelles.
-
 5 La Confédération peut édicter des dispositions sur l’aide sociale en faveur des
 
 chômeurs.
@@ -2699,11 +2689,9 @@ Allocations familiales et assurance-maternité
 1 Dans l’accomplissement de ses tâches, la Confédération prend en considération les
 
 besoins de la famille. Elle peut soutenir les mesures destinées à protéger la famille.
-
 2 Elle peut légiférer sur les allocations familiales et gérer une caisse fédérale de
 
 compensation en matière d’allocations familiales.
-
 3 Elle institue une assurance-maternité. Elle peut également soumettre à l’obligation
 
 de cotiser les personnes qui ne peuvent bénéficier des prestations d’assurance.
@@ -2718,16 +2706,17 @@ Assurance-maladie et assurance-accidents
 
 1 La Confédération légifère sur l’assurance-maladie et sur l’assurance-accidents.
 
-37
+38
+
+De la Confédération suisse
 
 101
 
-Constitution fédérale
+2 Elle
 
-2 Elle peut déclarer l’assurance-maladie et l’assurance-accidents obligatoires, de
+peut déclarer l’assurance-maladie et l’assurance-accidents obligatoires, de
 manière générale ou pour certaines catégories de personnes.
-
-Art. 117a59
+Art. 117a56
 
 Soins médicaux de base
 
@@ -2771,13 +2760,13 @@ c.
 
 la protection contre les rayons ionisants.
 
-Art. 118a60
+Art. 118a57
 
 Médecines complémentaires
 
 La Confédération et les cantons pourvoient, dans les limites de leurs compétences
 respectives, à la prise en compte des médecines complémentaires.
-Art. 118b61
+Art. 118b58
 
 Recherche sur l’être humain
 
@@ -2785,13 +2774,11 @@ Recherche sur l’être humain
 
 protection de la dignité humaine et de la personnalité l’exige. Ce faisant, elle veille à
 
-59
+56
 
-60
+57
 
-61
-
-38
+58
 
 Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 18 mai 2014
 (AF du 19 sept. 2013, ACF du 18 août 2014; RO 2014 2769; FF 2010 2679, 2011 6953,
@@ -2800,12 +2787,14 @@ Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 17 mai 2009
 (AF du 3 oct. 2008, ACF du 21 oct. 2009; RO 2009 5325; FF 2005 5631, 2006 7191,
 2008 7469, 2009 6833).
 Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 7 mars 2010
-(AF du 25 sept. 2009, ACF du 15 avril 2010; RO 2010 1569; FF 2007 6345, 2009 6005,
+(AF du 25 sept. 2009, ACF du 15 avr. 2010; RO 2010 1569; FF 2007 6345, 2009 6005,
 2010 2397).
 
-De la Confédération suisse
+39
 
 101
+
+Constitution fédérale
 
 la liberté de la recherche et tient compte de l’importance de la recherche pour la
 santé et la société.
@@ -2841,7 +2830,9 @@ Art. 119
 Procréation médicalement assistée et génie génétique
 dans le domaine humain
 
-1 L’être humain doit être protégé contre les abus en matière de procréation médicalement assistée et de génie génétique.
+1 L’être humain doit être protégé contre les abus en matière de procréation médica-
+
+lement assistée et de génie génétique.
 2 La Confédération légifère sur l’utilisation du patrimoine germinal et génétique
 
 humain. Ce faisant, elle veille à assurer la protection de la dignité humaine, de la
@@ -2856,7 +2847,7 @@ b.
 le patrimoine génétique et germinal non humain ne peut être ni transféré
 dans le patrimoine germinal humain ni fusionné avec celui-ci;
 
-c.62 le recours aux méthodes de procréation médicalement assistée n’est autorisé
+c.59 le recours aux méthodes de procréation médicalement assistée n’est autorisé
 que lorsque la stérilité ou le danger de transmission d’une grave maladie ne
 peuvent être écartés d’une autre manière, et non pour développer chez
 l’enfant certaines qualités ou pour faire de la recherche; la fécondation
@@ -2864,7 +2855,9 @@ d’ovules humains hors du corps de la femme n’est autorisée qu’aux conditi
 femme jusqu’au stade d’embryon que le nombre d’ovules humains nécessaire à la procréation médicalement assistée.
 d.
 
-62
+59
+
+40
 
 le don d’embryons et toutes les formes de maternité de substitution sont interdits;
 
@@ -2872,11 +2865,9 @@ Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 14 juin 201
 (AF du 12 déc. 2014, ACF du 21 août 2015; RO 2015 2887; FF 2013 5253, 2014 9451,
 2015 5777).
 
-39
+De la Confédération suisse
 
 101
-
-Constitution fédérale
 
 e.
 
@@ -2892,7 +2883,7 @@ g.
 
 toute personne a accès aux données relatives à son ascendance.
 
-Art. 119a63
+Art. 119a60
 
 Médecine de la transplantation
 
@@ -2900,7 +2891,6 @@ Médecine de la transplantation
 
 d’organes, de tissus et de cellules. Ce faisant, elle veille à assurer la protection de la
 dignité humaine, de la personnalité et de la santé.
-
 2 Elle veille à une répartition équitable des organes.
 3 Le
 
@@ -2913,7 +2903,6 @@ Génie génétique dans le domaine non humain*
 1 L’être humain et son environnement doivent être protégés contre les abus en ma-
 
 tière de génie génétique.
-
 2 La Confédération légifère sur l’utilisation du patrimoine germinal et génétique des
 
 animaux, des végétaux et des autres organismes. Ce faisant, elle respecte l’intégrité
@@ -2926,25 +2915,22 @@ Séjour et établissement des étrangers
 
 Art. 121
 
-Législation dans le domaine des étrangers et de l’asile* 64
+Législation dans le domaine des étrangers et de l’asile* 61
 
 1 La législation sur l’entrée en Suisse, la sortie, le séjour et l’établissement des
 
 étrangers et sur l’octroi de l’asile relève de la compétence de la Confédération.
-
 2 Les étrangers qui menacent la sécurité du pays peuvent être expulsés de Suisse.
 3 Ils sont privés de leur titre de séjour, indépendamment de leur statut, et de tous
 
 leurs droits à séjourner en Suisse:
 a.
 
-63
+60
 
 *
 *
-64
-
-40
+61
 
 s’ils ont été condamnés par un jugement entré en force pour meurtre, viol, ou
 tout autre délit sexuel grave, pour un acte de violence d’une autre nature tel
@@ -2958,33 +2944,32 @@ Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 201
 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO 2014 1391; FF 2011 5845, 2012 3611,
 2013 279 6575, 2014 3957).
 
-De la Confédération suisse
+41
 
 101
+
+Constitution fédérale
 
 que le brigandage, la traite d’êtres humains, le trafic de drogue ou
 l’effraction; ou
 b.
 
 s’ils ont perçu abusivement des prestations des assurances sociales ou de
-l’aide sociale.65
+l’aide sociale.62
 
 4 Le législateur précise les faits constitutifs des infractions visées à l’al. 3. Il peut les
-
-compléter par d’autres faits constitutifs.66
-
+compléter par d’autres faits constitutifs.63
 5 Les étrangers qui, en vertu des al. 3 et 4, sont privés de leur titre de séjour et de
 
 tous leurs droits à séjourner en Suisse doivent être expulsés du pays par les autorités
 compétentes et frappés d’une interdiction d’entrer sur le territoire allant de 5 à
 15 ans. En cas de récidive, l’interdiction d’entrer sur le territoire sera fixée à
-20 ans.67
-
+20 ans.64
 6 Les étrangers qui contreviennent à l’interdiction d’entrer sur le territoire ou qui y
 
 entrent illégalement de quelque manière que ce soit sont punissables. Le législateur
-édicte les dispositions correspondantes.68
-Art. 121a 69
+édicte les dispositions correspondantes.65
+Art. 121a 66
 
 Gestion de l’immigration*
 
@@ -2996,6 +2981,7 @@ les autorisations délivrées en vertu du droit des étrangers, domaine de l’a
 Le droit au séjour durable, au regroupement familial et aux prestations sociales peut
 être limité.
 3 Les plafonds et les contingents annuels pour les étrangers exerçant une activité
+
 lucrative doivent être fixés en fonction des intérêts économiques globaux de la
 Suisse et dans le respect du principe de la préférence nationale; ils doivent inclure
 les frontaliers. Les critères déterminants pour l’octroi d’autorisations de séjour sont
@@ -3003,17 +2989,19 @@ en particulier la demande d’un employeur, la capacité d’intégration et une
 revenus suffisante et autonome.
 4 Aucun traité international contraire au présent article ne sera conclu.
 
+62
+
+63
+
+64
+
 65
 
 66
 
-67
-
-68
-
-69
-
 *
+
+42
 
 Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010
 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571,
@@ -3032,11 +3020,9 @@ Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 201
 2013 279 6575, 2014 3957).
 avec disposition transitoire
 
-41
+De la Confédération suisse
 
 101
-
-Constitution fédérale
 
 5 La loi règle les modalités.
 
@@ -3044,7 +3030,7 @@ Section 10
 
 Droit civil, droit pénal, métrologie
 
-Art. 12270
+Art. 12267
 
 Droit civil
 
@@ -3054,7 +3040,7 @@ tence de la Confédération.
 2 L’organisation judiciaire et l’administration de la justice en matière de droit civil
 
 sont du ressort des cantons, sauf disposition contraire de la loi.
-Art. 12371
+Art. 12368
 
 Droit pénal
 
@@ -3078,65 +3064,63 @@ pour l’amélioration de l’exécution des peines et des mesures;
 
 c.
 
-pour le soutien des institutions où sont exécutées les mesures éducatives destinées aux enfants, aux adolescents ou aux jeunes adultes.72
+pour le soutien des institutions où sont exécutées les mesures éducatives destinées aux enfants, aux adolescents ou aux jeunes adultes.69
 
-Art. 123a73
+Art. 123a70
 1 Si un délinquant sexuel ou violent est qualifié d’extrêmement dangereux et non
 
 amendable dans les expertises nécessaires au jugement, il est interné à vie en raison
 du risque élevé de récidive. Toute mise en liberté anticipée et tout congé sont exclus.
-
 2 De
 
 nouvelles expertises ne sont effectuées que si de nouvelles connaissances
 scientifiques permettent d’établir que le délinquant peut être amendé et qu’il ne
 
+67
+
+68
+
+69
+
 70
-
-71
-
-72
-
-73
-
-42
 
 Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007
 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; RO 2002 3148,
 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
-Accepté en votation populaire du 12 mars 2000 et en vigueur depuis le 1er avril 2003
+Accepté en votation populaire du 12 mars 2000 et en vigueur depuis le 1er avr. 2003
 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002; RO 2002 3148;
 FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
 FF 2002 2155, 2003 6035, 2005 883).
 Accepté en votation populaire du 8 fév. 2004, en vigueur depuis le 8 fév. 2004
-(AF du 20 juin 2003, ACF du 21 avril 2004; RO 2004 2341; FF 2000 3124, 2001 3265,
+(AF du 20 juin 2003, ACF du 21 avr. 2004; RO 2004 2341; FF 2000 3124, 2001 3265,
 2003 3979, 2004 2045).
 
-De la Confédération suisse
+43
 
 101
+
+Constitution fédérale
 
 représente dès lors plus de danger pour la collectivité. L’autorité qui prononce la
 levée de l’internement au vu de ces expertises est responsable en cas de récidive.
 3 Toute expertise concernant le délinquant est établie par au moins deux experts
 
 indépendants qui prennent en considération tous les éléments pertinents.
-Art. 123b74
+Art. 123b71
 
 Imprescriptibilité de l’action pénale et de la peine pour les auteurs
 d’actes d’ordre sexuel ou pornographique sur des enfants impubères
 
 L’action pénale et la peine pour un acte punissable d’ordre sexuel ou pornographique sur un enfant impubère sont imprescriptibles.
-Art. 123c75
+Art. 123c72
 
 Mesure consécutive aux infractions sexuelles sur des enfants,
 des personnes incapables de résistance ou de discernement
 
 Quiconque est condamné pour avoir porté atteinte à l’intégrité sexuelle d’un enfant
 ou d’une personne dépendante est définitivement privé du droit d’exercer une activité professionnelle ou bénévole en contact avec des mineurs ou des personnes dépendantes.
-
 Art. 124
 
 Aide aux victimes
@@ -3154,17 +3138,22 @@ Chapitre 3
 
 Régime des finances
 
-Art. 12676
+Art. 12673
 
 Gestion des finances
 
 1 La Confédération équilibre à terme ses dépenses et ses recettes.
+2 Le plafond des dépenses totales devant être approuvées dans le budget est fixé en
 
-74
+fonction des recettes estimées, compte tenu de la situation conjoncturelle.
 
-75
+71
 
-76
+72
+
+73
+
+44
 
 Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008
 (AF du 13 juin 2008, ACF du 23 janv. 2009; RO 2009 471; FF 2006 3529, 2007 5099,
@@ -3176,21 +3165,14 @@ Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 200
 (AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295,
 2001 2255 2741, 2002 1156).
 
-43
+De la Confédération suisse
 
 101
-
-Constitution fédérale
-
-2 Le plafond des dépenses totales devant être approuvées dans le budget est fixé en
-
-fonction des recettes estimées, compte tenu de la situation conjoncturelle.
 
 3 Des besoins financiers exceptionnels peuvent justifier un relèvement approprié du
 
 plafond des dépenses cité à l’al. 2. L’Assemblée fédérale décide d’un tel relèvement
 conformément à l’art. 159, al. 3, let. c.
-
 4 Si les dépenses totales figurant dans le compte d’Etat dépassent le plafond fixé
 
 conformément aux al. 2 ou 3, les dépenses supplémentaires seront compensées les
@@ -3221,28 +3203,28 @@ a.
 
 d’un taux maximal de 11,5 % sur les revenus des personnes physiques;
 
-b.77
+b.74
 
 d’un taux maximal de 8,5 % sur le bénéfice net des personnes morales;
 
-c.78 …
+c.75 …
 2 Lorsqu’elle fixe les tarifs, elle prend en considération la charge constituée par les
+
 impôts directs des cantons et des communes.
 3 Les effets de la progression à froid frappant le revenu des personnes physiques sont
+
 compensés périodiquement.
 4 Les cantons effectuent la taxation et la perception. Au moins 17 % du produit brut
 
 de l’impôt leur sont attribués. Cette part peut être réduite jusqu’à 15 % pour autant
-que les effets de la péréquation financière l’exigent.79
+que les effets de la péréquation financière l’exigent.76
 
 *
-77
+74
 
-78
+75
 
-79
-
-44
+76
 
 avec disposition transitoire
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007
@@ -3255,11 +3237,13 @@ Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
 FF 2002 2155, 2003 6035, 2005 883).
 
-De la Confédération suisse
-
-Art. 129
+45
 
 101
+
+Constitution fédérale
+
+Art. 129
 
 Harmonisation fiscale
 
@@ -3267,16 +3251,15 @@ Harmonisation fiscale
 
 Confédération, des cantons et des communes; elle prend en considération les efforts
 des cantons en matière d’harmonisation.
-
 2 L’harmonisation s’étend à l’assujettissement, à l’objet et à la période de calcul de
 
 l’impôt, à la procédure et au droit pénal en matière fiscale. Les barèmes, les taux et
 les montants exonérés de l’impôt, notamment, ne sont pas soumis à l’harmonisation
 fiscale.
 3 La Confédération peut légiférer afin de lutter contre l’octroi d’avantages fiscaux
-injustifiés.
 
-Art. 13080
+injustifiés.
+Art. 13077
 
 Taxe sur la valeur ajoutée*
 
@@ -3287,11 +3270,13 @@ les prestations de services, y compris les prestations à soi-même, ainsi que s
 importations.
 2 Pour l’imposition des prestations du secteur de l’hébergement, la loi peut fixer un
 
-taux plus bas, inférieur au taux normal et supérieur au taux réduit.81
-3 Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurancevieillesse, survivants et invalidité n’est plus assuré, la Confédération peut, dans une
+taux plus bas, inférieur au taux normal et supérieur au taux réduit.78
+3 Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-
+
+vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut, dans une
 loi fédérale, relever de 1 point au plus le taux normal de la taxe sur la valeur ajoutée
-et de 0,3 point au plus son taux réduit.82
-3bis Les taux sont augmentés de 0,1 point pour financer l’infrastructure ferroviaire.83
+et de 0,3 point au plus son taux réduit.79
+3bis Les taux sont augmentés de 0,1 point pour financer l’infrastructure ferroviaire.80
 4 5 % du produit non affecté de la taxe sont employés à la réduction des primes de
 
 l’assurance-maladie en faveur des classes de revenus inférieures, à moins que la loi
@@ -3303,37 +3288,35 @@ Impôts à la consommation spéciaux*
 1 La Confédération peut percevoir un impôt à la consommation spécial sur les mar-
 
 chandises suivantes:
+77
+
+*
+78
+
+79
+
 80
 
 *
-81
 
-82
-
-83
-
-*
+46
 
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007
 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057;
 FF 2003 1388, 2004 1245, 2005 883).
 avec disposition transitoire
-Du 1er janv. 2011 au 31 déc. 2017, l’impôt grevant les prestations du secteur de
-l’hébergement est fixé à 3,8 % (art. 25 al. 4 de la LF du 12 juin 2009 sur la TVA;
+Du 1er janv. 2018 au 31 déc. 2030, l’impôt grevant les prestations du secteur de
+l’hébergement est fixé à 3,7 % (art. 25 al. 4 de la LF du 12 juin 2009 sur la TVA;
 RS 641.20).
-Du 1er janv. 2011 au 31 déc. 2017, le taux normal de la taxe sur la valeur ajoutée est fixé
-à 8 % et le taux réduit à 2,5 % (art. 25 al. 1 et 2 de la LF du 12 juin 2009 sur la TVA;
+Du 1er janv. 2018 au 31 déc. 2030, le taux normal de la taxe sur la valeur ajoutée est fixé
+à 7,7 % et le taux réduit à 2,5 % (art. 25 al. 1 et 2 de la LF du 12 juin 2009 sur la TVA;
 RS 641.20).
 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014;
 RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
 avec disposition transitoire
 
-45
-
-101
-
-Constitution fédérale
+De la Confédération suisse
 
 a.
 
@@ -3342,6 +3325,8 @@ tabac brut et tabac manufacturé;
 b.
 
 boissons distillées;
+
+101
 
 c.
 
@@ -3355,7 +3340,20 @@ e.
 
 pétrole, autres huiles minérales, gaz naturel, produits résultant de leur raffinage et carburants.
 
-2 Elle peut percevoir une surtaxe sur les carburants.
+2 Elle peut en outre percevoir:
+
+a.
+
+une surtaxe sur l’impôt à la consommation prélevé sur les carburants, à
+l’exception des carburants d’aviation;
+
+b.
+
+une redevance pour l’utilisation d’autres moyens de propulsion que les carburants prévus à l’al. 1, let. e, dans les véhicules automobiles.81
+
+2bis Si les moyens sont insuffisants pour l’accomplissement des tâches liées au trafic
+aérien qui sont prévues à l’art. 87b, la Confédération prélève sur les carburants
+d’aviation une surtaxe sur l’impôt à la consommation.82
 3 Un dixième du produit net de l’impôt sur les boissons distillées est versé aux
 
 cantons. Ils utilisent ces fonds pour combattre les causes et les effets de l’abus de
@@ -3369,17 +3367,39 @@ Droit de timbre et impôt anticipé
 les quittances de primes d’assurance et sur d’autres titres concernant des opérations
 commerciales; les titres concernant des opérations immobilières et hypothécaires
 sont exonérés du droit de timbre.
-
 2 La Confédération peut percevoir un impôt anticipé sur les revenus des capitaux
 
 mobiliers, sur les gains de loterie et sur les prestations d’assurance. Dix pour cent du
-produit de l’impôt anticipé est attribué aux cantons.84
+produit de l’impôt anticipé est attribué aux cantons.83
 Art. 133
 
 Droits de douane
 
 La législation sur les droits de douane et sur les autres redevances perçues à la
 frontière sur le trafic des marchandises relève de la compétence de la Confédération.
+
+81
+
+82
+
+83
+
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
+(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
+FF 2002 2155, 2003 6035, 2005 883).
+
+47
+
+101
+
+Constitution fédérale
+
 Art. 134
 
 Exclusion d’impôts cantonaux et communaux
@@ -3388,7 +3408,7 @@ Les objets que la législation fédérale soumet à la taxe sur la valeur ajout�
 impôts à la consommation spéciaux, au droit de timbre ou à l’impôt anticipé ou
 qu’elle déclare exonérés ne peuvent être soumis par les cantons et les communes à
 un impôt du même genre.
-Art. 13585
+Art. 13584
 
 Péréquation financière et compensation des charges
 
@@ -3398,24 +3418,7 @@ charges appropriées entre la Confédération et les cantons d’une part, et en
 cantons d’autre part.
 2 La péréquation financière et la compensation des charges ont notamment pour but:
 
-84
-
-85
-
-46
-
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
-FF 2002 2155, 2003 6035, 2005 883).
-
-De la Confédération suisse
-
 a.
-
-101
 
 de réduire les disparités entre cantons en ce qui concerne la capacité financière;
 
@@ -3459,7 +3462,20 @@ en matière fédérale. Tous ont les mêmes droits et devoirs politiques.
 
 et lancer et signer des initiatives populaires et des demandes de référendum en
 matière fédérale.
+
+84
+
+48
+
+Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
+(AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
+FF 2002 2155, 2003 6035, 2005 883).
+
+De la Confédération suisse
+
 Art. 137
+
+101
 
 Partis politiques
 
@@ -3476,22 +3492,10 @@ Initiative populaire tendant à la révision totale de la Constitution
 1 100 000 citoyens et citoyennes ayant le droit de vote peuvent, dans un délai de
 
 18 mois à compter de la publication officielle de leur initiative, proposer la révision
-totale de la Constitution.86
+totale de la Constitution.85
 2 Cette proposition est soumise au vote du peuple.
 
-86
-
-Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
-(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
-FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-
-47
-
-101
-
-Constitution fédérale
-
-Art. 13987
+Art. 13986
 
 Initiative populaire tendant à la révision partielle de la Constitution
 
@@ -3499,7 +3503,6 @@ Initiative populaire tendant à la révision partielle de la Constitution
 
 18 mois à compter de la publication officielle de leur initiative, demander la révision
 partielle de la Constitution.
-
 2 Les initiatives populaires tendant à la révision partielle de la Constitution peuvent
 
 revêtir la forme d’une proposition conçue en termes généraux ou celle d’un projet
@@ -3508,26 +3511,41 @@ rédigé.
 
 celui de l’unité de la matière ou les règles impératives du droit international,
 l’Assemblée fédérale la déclare totalement ou partiellement nulle.
-4 Si l’Assemblée fédérale approuve une initiative populaire conçue en termes géné-
-
-raux, elle élabore la révision partielle dans le sens de l’initiative et la soumet au vote
+4 Si l’Assemblée fédérale approuve une initiative populaire conçue en termes généraux, elle élabore la révision partielle dans le sens de l’initiative et la soumet au vote
 du peuple et des cantons. Si elle rejette l’initiative, elle la soumet au vote du peuple,
 qui décide s’il faut lui donner suite. En cas d’acceptation par le peuple, l’Assemblée
 fédérale élabore le projet demandé par l’initiative.
-
 5 Toute initiative revêtant la forme d’un projet rédigé est soumise au vote du peuple
 
 et des cantons. L’Assemblée fédérale en recommande l’acceptation ou le rejet. Elle
 peut lui opposer un contre-projet.
-Art. 139a88
 
-Art. 139b89
+85
+
+86
+
+Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
+(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
+FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
+(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
+2009 19 7889).
+
+49
+
+101
+
+Constitution fédérale
+
+Art. 139a87
+Art. 139b88
 
 Procédure applicable lors du vote sur une initiative et
 son contre-projet
 
 1 Les citoyens et citoyennes ayant le droit de vote se prononcent simultanément sur
-l’initiative et le contre-projet.90
+
+l’initiative et le contre-projet.89
 2 Ils peuvent approuver les deux projets à la fois. Ils peuvent indiquer, en réponse à
 
 la question subsidiaire, le projet auquel ils donnent la préférence au cas où les deux
@@ -3535,36 +3553,6 @@ seraient acceptés.
 3 S’agissant des modifications constitutionnelles qui ont été approuvées, si, en ré-
 
 ponse à la question subsidiaire, l’un des projets obtient la majorité des voix des
-87
-
-88
-
-89
-
-90
-
-48
-
-Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
-(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
-2009 19 7889).
-Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003;
-RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation
-populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du
-1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet art., dans la teneur
-de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
-Accepté en votation populaire du 9 fév. 2003, en vigueur pour les al. 2 et 3 depuis le
-1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003;
-RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-L’al. 1, dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
-Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
-(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
-2009 19 7889).
-
-De la Confédération suisse
-
-101
-
 votants, et l’autre la majorité des voix des cantons, le projet qui entre en vigueur est
 celui qui, en réponse à la question subsidiaire, a enregistré la plus forte somme des
 pourcentages des voix des votants et des voix des cantons.
@@ -3595,8 +3583,41 @@ a.
 
 les initiatives populaires tendant à la révision totale de la Constitution;
 
-abis.91 …
-b.92 les initiatives populaires conçues en termes généraux qui tendent à la révision partielle de la Constitution et qui ont été rejetées par l’Assemblée fédérale;
+abis.90 …
+
+87
+
+88
+
+89
+
+90
+
+50
+
+Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003;
+RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation
+populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du
+1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet art., dans la teneur
+de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
+Accepté en votation populaire du 9 fév. 2003, en vigueur pour les al. 2 et 3 depuis le
+1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003;
+RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+L’al. 1, dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
+Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
+(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
+2009 19 7889).
+Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003;
+RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation
+populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du
+1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cette let., dans la
+teneur de l’AF du 4 oct. 2002, n’est jamais entrée en vigueur.
+
+De la Confédération suisse
+
+101
+
+b.91 les initiatives populaires conçues en termes généraux qui tendent à la révision partielle de la Constitution et qui ont été rejetées par l’Assemblée fédérale;
 c.
 
 le principe d’une révision totale de la Constitution, en cas de désaccord entre
@@ -3609,14 +3630,7 @@ Référendum facultatif
 1 Si 50 000 citoyens et citoyennes ayant le droit de vote ou huit cantons le deman-
 
 dent dans les 100 jours à compter de la publication officielle de l’acte, sont soumis
-au vote du peuple:93
-
-91
-
-92
-
-93
-
+au vote du peuple:92
 a.
 
 les lois fédérales;
@@ -3633,43 +3647,56 @@ d.
 
 les traités internationaux qui:
 1. sont d’une durée indéterminée et ne sont pas dénonçables,
-
-Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003;
-RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation
-populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du
-1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cette let., dans la
-teneur de l’AF du 4 oct. 2002, n’est jamais entrée en vigueur.
-Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
-(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
-2009 19 7889).
-Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
-(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
-FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-
-49
-
-101
-
-Constitution fédérale
-
 2. prévoient l’adhésion à une organisation internationale,
-3.94 contiennent des dispositions importantes fixant des règles de droit ou
+3.93 contiennent des dispositions importantes fixant des règles de droit ou
 dont la mise en œuvre exige l’adoption de lois fédérales.
-2 …95
 
-Art. 141a96
+2 …94
+
+Art. 141a95
 
 Mise en œuvre des traités internationaux
 
 1 Lorsque l’arrêté portant approbation d’un traité international est soumis au référen-
 
 dum obligatoire, l’Assemblée fédérale peut y intégrer les modifications constitutionnelles liées à la mise en œuvre du traité.
-
 2 Lorsque l’arrêté portant approbation d’un traité international est sujet au référen-
 
 dum, l’Assemblée fédérale peut y intégrer les modifications de lois liées à la mise en
 œuvre du traité.
+
+91
+
+92
+
+93
+
+94
+
+95
+
+Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
+(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
+2009 19 7889).
+Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
+(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
+FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
+(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
+FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+Abrogé en votation populaire du 9 fév. 2003, avec effet au 1er août 2003
+(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
+FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
+(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
+FF 2001 4590 5783, 2002 6026, 2003 2784).
+
+51
+
+101
 Art. 142
+
+Constitution fédérale
 
 Majorités requises
 
@@ -3677,7 +3704,6 @@ Majorités requises
 2 Les actes soumis au vote du peuple et des cantons sont acceptés lorsque la majorité
 
 des votants et la majorité des cantons les approuvent.
-
 3 Le résultat du vote populaire dans un canton représente la voix de celui-ci.
 4 Les
 
@@ -3703,28 +3729,6 @@ Incompatibilités
 1 Les fonctions de membre du Conseil national, du Conseil des Etats, du Conseil
 
 fédéral et de juge au Tribunal fédéral sont incompatibles.
-94
-
-95
-
-96
-
-50
-
-Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
-(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
-FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-Abrogé en votation populaire du 9 fév. 2003, avec effet au 1er août 2003
-(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
-FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003
-(AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949;
-FF 2001 4590 5783, 2002 6026, 2003 2784).
-
-De la Confédération suisse
-
-101
-
 2 Les membres du Conseil fédéral, de même que les juges au Tribunal fédéral assu-
 
 mant une charge complète, ne peuvent revêtir aucune autre fonction au service de la
@@ -3752,6 +3756,10 @@ Les cantons, les partis politiques et les milieux intéressés sont invités à 
 sur les actes législatifs importants et sur les autres projets de grande portée lors des
 travaux préparatoires, ainsi que sur les traités internationaux importants.
 
+52
+
+De la Confédération suisse
+
 Chapitre 2
 Section 1
 
@@ -3762,10 +3770,11 @@ Art. 148
 
 Rôle de l’Assemblée fédérale et bicamérisme
 
+101
+
 1 L’Assemblée fédérale est l’autorité suprême de la Confédération, sous réserve des
 
 droits du peuple et des cantons.
-
 2 Elle se compose de deux Chambres, le Conseil national et le Conseil des Etats,
 
 dotées des mêmes compétences.
@@ -3778,7 +3787,6 @@ Composition et élection du Conseil national
 
 nel. Le Conseil national est renouvelé intégralement tous les quatre ans.
 3 Chaque canton forme une circonscription électorale.
-
 4 Les sièges sont répartis entre les cantons proportionnellement à leur population.
 
 Chaque canton a droit à un siège au moins.
@@ -3787,13 +3795,6 @@ Art. 150
 Composition et élection du Conseil des Etats
 
 1 Le Conseil des Etats se compose de 46 députés des cantons.
-
-51
-
-101
-
-Constitution fédérale
-
 2 Les
 
 cantons d’Obwald, de Nidwald, de Bâle-Ville, de Bâle-Campagne,
@@ -3824,10 +3825,16 @@ Commissions parlementaires
 
 1 Chaque conseil institue des commissions en son sein.
 2 La loi peut prévoir des commissions conjointes.
+
+53
+
+101
+
+Constitution fédérale
+
 3 La loi peut déléguer aux commissions certaines compétences, à l’exception des
 
 compétences législatives.
-
 4 Afin de pouvoir accomplir leurs tâches, les commissions ont le droit d’obtenir des
 
 renseignements, de consulter des documents et de mener des enquêtes. La loi définit
@@ -3857,23 +3864,16 @@ Délibérations séparées
 3 La loi prévoit de garantir, en cas de divergences entre les deux conseils, qu’un
 
 arrêté soit pris sur:
-
-52
-
-De la Confédération suisse
-
 a.
-
-101
 
 la validité ou la nullité partielle d’une initiative populaire;
 
-b.97 la mise en œuvre d’une initiative populaire conçue en termes généraux et
+b.96 la mise en œuvre d’une initiative populaire conçue en termes généraux et
 approuvée par le peuple;
-c.98 la mise en œuvre d’un arrêté fédéral approuvé par le peuple et visant une révision totale de la Constitution;
+c.97 la mise en œuvre d’un arrêté fédéral approuvé par le peuple et visant une révision totale de la Constitution;
 d.
 
-le budget ou ses suppléments.99
+le budget ou ses suppléments.98
 
 Art. 157
 
@@ -3883,8 +3883,28 @@ Délibérations communes
 
 direction du président ou de la présidente du Conseil national, pour:
 a.
+96
+
+97
+
+98
+
+54
 
 procéder à des élections;
+Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
+(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
+2009 19 7889).
+Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
+(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
+2009 19 7889).
+Accepté en votation populaire du 9 fév. 2003, en vigueur pour les let. a et d depuis le
+1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003;
+RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+
+De la Confédération suisse
+
+101
 
 b.
 
@@ -3909,8 +3929,9 @@ Quorum et majorité
 1 Les conseils ne peuvent délibérer valablement que si la majorité de leurs membres
 
 est présente.
+2 Les décisions sont prises à la majorité des votants, que les conseils siègent séparé-
 
-2 Les décisions sont prises à la majorité des votants, que les conseils siègent séparément ou en conseils réunis.
+ment ou en conseils réunis.
 3 Doivent cependant être adoptés à la majorité des membres de chaque conseil:
 
 a.
@@ -3924,32 +3945,9 @@ et les plafonds de dépenses, s’ils entraînent de nouvelles dépenses uniques
 de plus de 20 millions de francs ou de nouvelles dépenses périodiques de
 plus de 2 millions de francs;
 
-c.100 l’augmentation des dépenses totales en cas de besoins financiers exceptionnels aux termes de l’art. 126, al. 3.
-97
+c.99 l’augmentation des dépenses totales en cas de besoins financiers exceptionnels aux termes de l’art. 126, al. 3.
+4 L’Assemblée fédérale peut adapter les montants visés à l’al. 3, let. b, au renchérissement par une ordonnance.100
 
-98
-
-99
-
-Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
-(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
-2009 19 7889).
-Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009
-(AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565,
-2009 19 7889).
-Accepté en votation populaire du 9 fév. 2003, en vigueur pour les let. a et d depuis le
-1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003;
-RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-
-53
-
-101
-
-Constitution fédérale
-
-4 L’Assemblée fédérale peut adapter les montants visés à l’al. 3, let. b, au renchéris-
-
-sement par une ordonnance.101
 Art. 160
 
 Droit d’initiative et droit de proposition
@@ -3959,14 +3957,29 @@ Droit d’initiative et droit de proposition
 sion parlementaire et tout canton peuvent soumettre une initiative à l’Assemblée
 fédérale.
 2 Les membres de chacun des conseils et ceux du Conseil fédéral peuvent faire des
-propositions relatives à un objet en délibération.
 
+propositions relatives à un objet en délibération.
 Art. 161
 
 Interdiction des mandats impératifs
 
 1 Les membres de l’Assemblée fédérale votent sans instructions.
 2 Ils rendent publics les liens qu’ils ont avec des groupes d’intérêts.
+
+99
+
+Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 2001
+(AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295,
+2001 2255 2741, 2002 1156).
+100 Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 2001
+(AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295,
+2001 2255 2741, 2002 1156).
+
+55
+
+101
+
+Constitution fédérale
 
 Art. 162
 
@@ -3976,7 +3989,6 @@ Immunité
 
 chancelier ou la chancelière de la Confédération, n’encourent aucune responsabilité
 juridique pour les propos qu’ils tiennent devant les conseils et leurs organes.
-
 2 La loi peut prévoir d’autres formes d’immunité et les étendre à d’autres personnes.
 
 Section 3
@@ -4000,9 +4012,6 @@ Législation
 1 Toutes les dispositions importantes qui fixent des règles de droit doivent être
 
 édictées sous la forme d’une loi fédérale. Appartiennent en particulier à cette catégorie les dispositions fondamentales relatives:
-
-100
-
 a.
 
 à l’exercice des droits politiques;
@@ -4010,19 +4019,6 @@ a.
 b.
 
 à la restriction des droits constitutionnels;
-
-Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 2001
-(AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295,
-2001 2255 2741, 2002 1156).
-101 Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 2001
-(AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295,
-2001 2255 2741, 2002 1156).
-
-54
-
-De la Confédération suisse
-
-101
 
 c.
 
@@ -4058,10 +4054,18 @@ Législation d’urgence
 urgente et entrer immédiatement en vigueur par une décision prise à la majorité des
 membres de chacun des conseils. Sa validité doit être limitée dans le temps.
 2 Lorsque le référendum est demandé contre une loi fédérale déclarée urgente, cette
+
 dernière cesse de produire effet un an après son adoption par l’Assemblée fédérale si
 elle n’a pas été acceptée par le peuple dans ce délai.
 3 Lorsqu’une loi fédérale déclarée urgente est dépourvue de base constitutionnelle,
+
 elle cesse de produire effet un an après son adoption par l’Assemblée fédérale si elle
+56
+
+De la Confédération suisse
+
+101
+
 n’a pas été acceptée dans ce délai par le peuple et les cantons. Sa validité doit être
 limitée dans le temps.
 4 Une loi fédérale déclarée urgente qui n’a pas été acceptée en votation ne peut pas
@@ -4091,17 +4095,9 @@ Elections
 1 L’Assemblée fédérale élit les membres du Conseil fédéral, le chancelier ou la
 
 chancelière de la Confédération, les juges au Tribunal fédéral et le général.
-
 2 La loi peut attribuer à l’Assemblée fédérale la compétence d’élire d’autres per-
 
 sonnes ou d’en confirmer l’élection.
-
-55
-
-101
-
-Constitution fédérale
-
 Art. 169
 
 Haute surveillance
@@ -4111,6 +4107,7 @@ Haute surveillance
 fédérale exerce la haute surveillance sur le Conseil fédéral et
 l’administration fédérale, les tribunaux fédéraux et les autres organes ou personnes
 auxquels sont confiées des tâches de la Confédération.
+
 2 Le secret de fonction ne constitue pas un motif qui peut être opposé aux déléga-
 
 tions particulières des commissions de contrôle prévues par la loi.
@@ -4125,6 +4122,13 @@ Mandats au Conseil fédéral
 
 L’Assemblée fédérale peut confier des mandats au Conseil fédéral. La loi règle les
 modalités et définit notamment les instruments à l’aide desquels l’Assemblée fédérale peut exercer une influence sur les domaines relevant de la compétence du Conseil fédéral.
+
+57
+
+101
+
+Constitution fédérale
+
 Art. 172
 
 Relations entre la Confédération et les cantons
@@ -4132,7 +4136,6 @@ Relations entre la Confédération et les cantons
 1 L’Assemblée fédérale veille au maintien des relations entre la Confédération et les
 
 cantons.
-
 2 Elle garantit les constitutions cantonales.
 3 Elle approuve les conventions que les cantons entendent conclure entre eux et avec
 
@@ -4144,8 +4147,6 @@ Autres tâches et compétences
 1 L’Assemblée fédérale a en outre les tâches et les compétences suivantes:
 
 a.
-
-56
 
 elle prend les mesures nécessaires pour préserver la sécurité extérieure,
 l’indépendance et la neutralité de la Suisse;
@@ -4180,10 +4181,6 @@ h.
 
 elle statue sur des actes particuliers lorsqu’une loi fédérale le prévoit expressément;
 
-De la Confédération suisse
-
-101
-
 i.
 
 elle statue sur les conflits de compétence entre les autorités fédérales suprêmes;
@@ -4195,7 +4192,6 @@ elle statue sur les recours en grâce et prononce l’amnistie.
 2 L’Assemblée fédérale traite en outre tous les objets qui relèvent de la compétence
 
 de la Confédération et qui ne ressortissent pas à une autre autorité fédérale.
-
 3 La loi peut attribuer à l’Assemblée fédérale d’autres tâches et d’autres compé-
 
 tences.
@@ -4211,7 +4207,14 @@ Art. 174
 Rôle du Conseil fédéral
 
 Le Conseil fédéral est l’autorité directoriale et exécutive suprême de la Confédération.
+
+58
+
+De la Confédération suisse
+
 Art. 175
+
+101
 
 Composition et élection
 
@@ -4219,14 +4222,12 @@ Composition et élection
 2 Les membres du Conseil fédéral sont élus par l’Assemblée fédérale après chaque
 
 renouvellement intégral du Conseil national.
-
 3 Ils sont nommés pour quatre ans et choisis parmi les citoyens et citoyennes suisses
 
-éligibles au Conseil national.102
-
+éligibles au Conseil national.101
 4 Les diverses régions et les communautés linguistiques doivent être équitablement
-représentées au Conseil fédéral.103
 
+représentées au Conseil fédéral.102
 Art. 176
 
 Présidence
@@ -4234,29 +4235,13 @@ Présidence
 1 La présidence du Conseil fédéral est assurée par le président ou la présidente de la
 
 Confédération.
-
 2 L’Assemblée fédérale élit pour un an un des membres du Conseil fédéral à la
 
 présidence de la Confédération et un autre à la vice-présidence du Conseil fédéral.
-
 3 Ces mandats ne sont pas renouvelables pour l’année suivante. Le président ou la
+
 présidente sortants ne peut être élu à la vice-présidence.
-
-102
-
-Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er janv. 2000
-(AF du 9 oct. 1998, ACF du 2 mars 1999; RO 1999 1239; FF 1993 IV 566,
-1994 III 1358, 1998 4198, 1999 2278 7967).
-103 Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er janv. 2000
-(AF du 9 oct. 1998, ACF du 2 mars 1999; RO 1999 1239; FF 1993 IV 566,
-1994 III 1358, 1998 4198, 1999 2278 7967).
-
-57
-
-101
 Art. 177
-
-Constitution fédérale
 
 Principe de l’autorité collégiale et division en départements
 
@@ -4278,9 +4263,26 @@ nelle de celle-ci et veille à la bonne exécution des tâches qui lui sont conf
 
 fédérale est divisée en départements, dirigés chacun par un
 membre du Conseil fédéral.
-3 La loi peut confier des tâches de l’administration à des organismes et à des personnes de droit public ou de droit privé qui sont extérieurs à l’administration fédérale.
 
+3 La loi peut confier des tâches de l’administration à des organismes et à des per-
+
+sonnes de droit public ou de droit privé qui sont extérieurs à l’administration fédérale.
+
+101
+
+Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er janv. 2000
+(AF du 9 oct. 1998, ACF du 2 mars 1999; RO 1999 1239; FF 1993 IV 566,
+1994 III 1358, 1998 4198, 1999 2278 7967).
+102 Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er janv. 2000
+(AF du 9 oct. 1998, ACF du 2 mars 1999; RO 1999 1239; FF 1993 IV 566,
+1994 III 1358, 1998 4198, 1999 2278 7967).
+
+59
+
+101
 Art. 179
+
+Constitution fédérale
 
 Chancellerie fédérale
 
@@ -4317,21 +4319,13 @@ la mesure où la Constitution ou la loi l’y autorisent.
 2 Il veille à la mise en œuvre de la législation, des arrêtés de l’Assemblée fédérale et
 
 des jugements rendus par les autorités judiciaires fédérales.
-
-58
-
-De la Confédération suisse
-
 Art. 183
-
-101
 
 Finances
 
 1 Le Conseil fédéral élabore le plan financier ainsi que le projet du budget et établit
 
 le compte d’Etat.
-
 2 Il veille à une gestion financière correcte.
 
 Art. 184
@@ -4349,15 +4343,22 @@ rale.
 les ordonnances et prendre les décisions nécessaires. Les ordonnances doivent être
 limitées dans le temps.
 Art. 185
+1 Le
 
 Sécurité extérieure et sécurité intérieure
 
-1 Le
-
 Conseil fédéral prend des mesures pour préserver la sécurité extérieure,
 l’indépendance et la neutralité de la Suisse.
+
+60
+
+De la Confédération suisse
+
+101
+
 2 Il prend des mesures pour préserver la sécurité intérieure.
 3 Il peut s’appuyer directement sur le présent article pour édicter des ordonnances et
+
 prendre des décisions, en vue de parer à des troubles existants ou imminents menaçant gravement l’ordre public, la sécurité extérieure ou la sécurité intérieure. Ces
 ordonnances doivent être limitées dans le temps.
 4 Dans les cas d’urgence, il peut lever des troupes. S’il met sur pied plus de 4000
@@ -4378,8 +4379,8 @@ l’exige.
 
 conclure entre eux ou avec l’étranger.
 4 Il veille au respect du droit fédéral, des constitutions et des conventions cantonales,
-et prend les mesures nécessaires.
 
+et prend les mesures nécessaires.
 Art. 187
 
 Autres tâches et compétences
@@ -4389,11 +4390,6 @@ Autres tâches et compétences
 a.
 
 surveiller l’administration fédérale et les autres organes ou personnes auxquels sont confiées des tâches de la Confédération;
-59
-
-101
-
-Constitution fédérale
 
 b.
 
@@ -4411,13 +4407,26 @@ connaître des recours, dans la mesure où la loi le prévoit.
 
 2 La loi peut attribuer au Conseil fédéral d’autres tâches et d’autres compétences.
 
-Chapitre 4104 Tribunal fédéral et autres autorités judiciaires
+Chapitre 4103 Tribunal fédéral et autres autorités judiciaires
 Art. 188
 
 Rôle du Tribunal fédéral
 
 1 Le Tribunal fédéral est l’autorité judiciaire suprême de la Confédération.
 2 La loi règle l’organisation et la procédure.
+
+103
+
+Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007
+(AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; RO 2002 3148,
+2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+
+61
+
+101
+
+Constitution fédérale
+
 3 Le Tribunal fédéral s’administre lui-même.
 
 Art. 189
@@ -4450,36 +4459,18 @@ f.
 
 des dispositions fédérales et cantonales sur les droits politiques.
 
-1bis …105
+1bis …104
 2 Il connaît des différends entre la Confédération et les cantons ou entre les cantons.
 3 La loi peut conférer d’autres compétences au Tribunal fédéral.
 4 Les actes de l’Assemblée fédérale et du Conseil fédéral ne peuvent pas être portés
 
 devant le Tribunal fédéral. Les exceptions sont déterminées par la loi.
-
-104
-
-Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007
-(AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; RO 2002 3148,
-2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
-105 Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003;
-RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation
-populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du
-1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet al., dans la teneur
-de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
-
-60
-
-De la Confédération suisse
-
 Art. 190
-
-101
 
 Droit applicable
 
 Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois fédérales et
-le droit international.106
+le droit international.105
 Art. 191
 
 Accès au Tribunal fédéral
@@ -4493,7 +4484,22 @@ portent pas sur une question juridique de principe.
 
 dés.
 
-Art. 191a107
+104
+
+Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003;
+RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation
+populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du
+1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet al., dans la teneur
+de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
+105 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+62
+
+De la Confédération suisse
+
+Art. 191a106
+
+101
 
 Autres autorités judiciaires de la Confédération
 
@@ -4513,7 +4519,6 @@ Autorités judiciaires des cantons
 1 Les cantons instituent des autorités judiciaires pour connaître des contestations de
 
 droit civil et de droit public ainsi que des affaires pénales.
-
 2 Ils peuvent instituer des autorités judiciaires communes.
 
 Art. 191c
@@ -4534,21 +4539,6 @@ Art. 192
 Principe
 
 1 La Constitution peut être révisée en tout temps, totalement ou partiellement.
-106
-107
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le
-1er avr. 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du
-17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005; RO 2002 3148, 2005 1475;
-FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
-
-61
-
-101
-
-Constitution fédérale
-
 2 Lorsque la Constitution et la législation qui en découle n’en disposent pas autre-
 
 ment, la révision se fait selon la procédure législative.
@@ -4559,16 +4549,26 @@ Révision totale
 1 La révision totale de la Constitution peut être proposée par le peuple ou par l’un
 
 des deux conseils, ou décrétée par l’Assemblée fédérale.
-
 2 Si l’initiative émane du peuple ou en cas de désaccord entre les deux conseils, le
 
 peuple décide si la révision totale doit être entreprise.
-
 3 Si le peuple accepte le principe d’une révision totale, les deux conseils sont renou-
 
 velés.
-
 4 Les règles impératives du droit international ne doivent pas être violées.
+
+106
+
+Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le
+1er avr. 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du
+17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005; RO 2002 3148, 2005 1475;
+FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
+
+63
+
+101
+
+Constitution fédérale
 
 Art. 194
 
@@ -4577,8 +4577,8 @@ Révision partielle
 1 Une révision partielle de la Constitution peut être demandée par le peuple ou
 
 décrétée par l’Assemblée fédérale.
-
 2 Toute révision partielle doit respecter le principe de l’unité de la matière; elle ne
+
 doit pas violer les règles impératives du droit international.
 3 Toute initiative populaire tendant à la révision partielle de la Constitution doit en
 
@@ -4597,7 +4597,7 @@ Dispositions transitoires
 Art. 196
 
 Dispositions transitoires selon l’arrêté fédéral du 18 décembre 1998
-relatif à une mise à jour de la Constitution fédérale108
+relatif à une mise à jour de la Constitution fédérale107
 
 1. Disposition transitoire ad art. 84 (Transit alpin)
 Le trafic de transit des marchandises doit avoir été transféré de la route au rail dans
@@ -4608,19 +4608,6 @@ poids lourds)
 1 La Confédération perçoit une redevance annuelle sur les véhicules automobiles et
 
 les remorques immatriculés en Suisse ou à l’étranger dont le poids total est, pour
-
-108
-
-62
-
-Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002
-(AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473,
-2002 3452).
-
-101
-
-De la Confédération suisse
-
 chacune de ces deux catégories de véhicules, supérieur à 3,5 t, pour l’utilisation des
 routes ouvertes au trafic général.
 2 Cette redevance s’élève à:
@@ -4629,7 +4616,9 @@ a.
 
 b.
 
-c.
+107
+
+64
 
 Fr.
 
@@ -4647,14 +4636,28 @@ pour les camions et les véhicules articulés dont le tonnage
 pour les remorques dont le tonnage
 – est supérieur à 3,5 t et inférieur ou égal à 8 t
 – est supérieur à 8 t et inférieur ou égal à 10 t
-– est supérieur à 10 t
 
 650
 1500
-2000
+
+Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002
+(AF du 5 oct. 2001, ACF du 26 avr. 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473,
+2002 3452).
+
+101
+
+De la Confédération suisse
+
+Fr.
+
+–
+c.
+
+est supérieur à 10 t
 
 pour les autocars
 
+2000
 650
 
 3 Les montants de cette redevance peuvent être adaptés par une loi fédérale dans la
@@ -4663,12 +4666,13 @@ mesure où le coût du trafic routier le justifie.
 4 En outre, le Conseil fédéral peut, par voie d’ordonnance, adapter les montants de la
 
 redevance applicables au-dessus de 12 t, mentionnés à l’al. 2, en fonction
-d’éventuelles modifications des catégories de poids définies dans la loi du 19 décembre 1958 sur la circulation routière109.
+d’éventuelles modifications des catégories de poids définies dans la loi du 19 décembre 1958 sur la circulation routière108.
 5 Pour
 
 les véhicules qui ne sont mis en circulation en Suisse qu’une partie de
 l’année, le Conseil fédéral fixe les montants de la redevance en fonction de cette
 durée; il prend en considération le coût de la perception.
+
 6 Le Conseil fédéral règle l’exécution. Il peut établir pour des catégories de véhi-
 
 cules spéciaux les montants prévus à l’al. 2, exempter de la redevance certains
@@ -4679,37 +4683,50 @@ les véhicules immatriculés en Suisse.
 7 La perception de cette redevance peut être restreinte ou supprimée par une loi.
 8 Le présent article a effet jusqu’à l’entrée en vigueur de la loi du 19 décembre 1997
 
-relative à une redevance sur le trafic des poids lourds110.
-
-3. Disposition transitoire ad art. 87 (Transports)
+relative à une redevance sur le trafic des poids lourds109.
+3. Dispositions transitoires ad art. 86 (Utilisation de redevances pour des tâches
+et des dépenses liées à la circulation routière), 87 (Chemins de fer et autres moyens
+de transport) et 87a (Infrastructure ferroviaire)110
 1 Les grands projets ferroviaires comprennent la nouvelle ligne ferroviaire à travers
 
 les Alpes (NLFA), RAIL 2000, le raccordement de la Suisse orientale et occidentale
 au réseau européen des trains à haute performance et l’amélioration, au moyen de
 mesures actives et passives, de la protection contre le bruit le long des voies ferrées.
+2 Jusqu’à la fin du paiement des intérêts et du remboursement des avances faites au
+
+fonds visé à l’art. 87a, al. 2, les moyens prévus à l’art. 86, al. 2, let. e, seront crédités
+non pas au fonds conformément à l’art. 86, al. 2, mais au financement spécial pour la
+circulation routière selon l’art. 86, al. 4.111
+2bis Le Conseil fédéral peut affecter les moyens visés à l’al. 2 jusqu’au 31 décembre
+2018 au financement de l’infrastructure ferroviaire, et ensuite à la rémunération et au
+
+108
 109
 110
 
 RS 741.01
 RS 641.81. La loi est entrée en vigueur le 1er fév. 2000.
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+111 Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
 
-63
+65
 
 101
 
 Constitution fédérale
 
-2 Le
+remboursement des avances faites au fonds visé à l’art. 87a, al. 2. Les moyens sont
+calculés conformément à l’art. 86, al. 2, let. e.112
+2ter Le taux visé à l’art. 86, al. 2, let. f, s’applique deux ans après l’entrée en vigueur
 
-Conseil fédéral peut affecter au financement de l’infrastructure ferroviaire
-jusqu’au 31 décembre 2018, et ensuite à la rémunération et au remboursement des
-avances faites au fonds visé à l’art. 87a, al. 2, 9 % du produit net de l’impôt à la
-consommation au sens de l’art. 86, al. 1 et 4, mais au plus 310 millions de francs par
-année. La loi règle l’indexation de ce montant.111
+de cette disposition. Avant cette échéance, il s’élève à 5 %.113
 3 Les grands projets ferroviaires visés à l’al. 1 sont financés par le fonds selon
 
-l’art. 87a, al. 2.112
-
+l’art. 87a, al. 2.114
 4 Les quatre grands projets ferroviaires mentionnés à l’al. 1 sont régis par des lois
 
 fédérales. La nécessité de chaque grand projet doit être globalement établie, de
@@ -4735,78 +4752,71 @@ panifiables.
 2 La présente disposition transitoire a effet jusqu’au 31 décembre 2003 au plus tard.
 
 7. Disposition transitoire ad art. 103 (Politique structurelle)
-Les cantons peuvent continuer pendant dix ans au moins,113 dès l’entrée en vigueur
-de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer
-l’existence de parties importantes de ce secteur.
-111
+Les cantons peuvent continuer pendant dix ans au moins,115 dès l’entrée en vigueur
+de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établisse112
 
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
+Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+113 Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018
+(AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017;
+RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+114 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014;
 RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
-112 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016
-(AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014;
-RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
-113 Lire: «Les cantons peuvent continuer pendant dix ans au plus, dès l’entrée en vigueur ...»,
+115 Lire: «Les cantons peuvent continuer pendant dix ans au plus, dès l’entrée en vigueur ...»,
 conformément aux versions allemande et italienne, qui ont la teneur suivante:
 «Die Kantone können während längstens zehn Jahren ab Inkrafttreten ...»;
 «Per non oltre dieci anni dall’entrata in vigore ...».
 
-64
+66
 
 De la Confédération suisse
 
 101
 
-8. …114
+ments dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer
+l’existence de parties importantes de ce secteur.
+8. …116
 9. Disposition transitoire ad art. 110, al. 3 (Jour de la fête nationale)
 1 Le Conseil fédéral règle les modalités jusqu’à l’entrée en vigueur de la nouvelle
 
 législation fédérale.
-
 2 Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à
 
-l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail115.
-10. …116
-
+l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail117.
+10. …118
 11. Disposition transitoire ad art. 113 (Prévoyance professionnelle)
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne
 disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur
 revenu, la protection minimale accordée par la loi après une période dont la durée
 varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
-12. …117
-13.118 Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
+12. …119
+13.120 Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2020.
-14.119 Disposition transitoire ad art. 130 (Taxe sur la valeur ajoutée)120
+14.121 Disposition transitoire ad art. 130 (Taxe sur la valeur ajoutée)122
 1 La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2020.
 2 Pour garantir le financement de l’assurance-invalidité, le Conseil fédéral relève
 
 comme suit les taux de la taxe sur la valeur ajoutée, du 1er janvier 2011 au
 31 décembre 2017:
+a.
 
-114
-115
 116
-
 117
 118
 
 119
-
 120
 
 121
 
 122
 
-a.
+123
 
 de 0,4 point pour le taux normal visé à l’art. 36, al. 3, de la loi fédérale du
-2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)121;
-
-b.
-
-de 0,1 point pour le taux réduit visé à l’art. 36, al. 1,122 LTVA;
-
+2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)123;
 L’art. 106 ayant une nouvelle teneur depuis le 11 mars 2012, la disp. trans. est sans objet.
 RS 822.11
 Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008
@@ -4826,38 +4836,39 @@ FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
 actuellement l’art. 25 al. 1 de la LF du 12 juin 2009 (RS 641.20).
-Voir actuellement l’art. 25 al. 2 de la LF du 12 juin 2009 (RS 641.20).
 
-65
+67
 
 101
 
 Constitution fédérale
 
+b.
+
+de 0,1 point pour le taux réduit visé à l’art. 36, al. 1,124 LTVA;
+
 c.
 
-de 0,2 point pour le taux spécial prévu à l’art. 36, al. 2,123 LTVA pour les
-prestations du secteur de l’hébergement.124
+de 0,2 point pour le taux spécial prévu à l’art. 36, al. 2,125 LTVA pour les
+prestations du secteur de l’hébergement.126
 
 3 Le produit du relèvement prévu à l’al. 2 est entièrement affecté au Fonds de com-
 
-pensation de l’assurance-invalidité.125
-
+pensation de l’assurance-invalidité.127
 4 Pour
 
 garantir le financement de l’infrastructure ferroviaire, le Conseil fédéral
-relève de 0,1 point les taux visés à l’art. 25 de la loi du 12 juin 2009 sur la TVA126 à
+relève de 0,1 point les taux visés à l’art. 25 de la loi du 12 juin 2009 sur la TVA128 à
 partir du 1er janvier 2018 et jusqu’au 31 décembre 2030 au plus tard, pour autant que
-le délai visé à l’al. 1 soit prolongé.127
+le délai visé à l’al. 1 soit prolongé.129
 5 Le produit du relèvement prévu à l’al. 4 est entièrement affecté au fonds visé à
 
-l’art. 87a.128
-
+l’art. 87a.130
 15. Disposition transitoire ad art. 131 (Impôt sur la bière)
 L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une
-nouvelle loi fédérale129.
-16. …130
-Art. 197131
+nouvelle loi fédérale131.
+16. …132
+Art. 197133
 
 Dispositions transitoires après acceptation de la Constitution
 du 18 avril 1999
@@ -4865,28 +4876,28 @@ du 18 avril 1999
 1. Adhésion de la Suisse à l’ONU
 1 La Suisse adhère à l’Organisation des Nations Unies (ONU).
 2 Le Conseil fédéral est autorisé à adresser au Secrétaire général de l’ONU une
+
 demande d’admission de la Suisse et une déclaration d’acceptation des obligations
-de la Charte des Nations Unies132.
-
-123
+de la Charte des Nations Unies134.
 124
-
 125
-
 126
+
 127
 
 128
-
 129
+
 130
 
 131
-
 132
 
-66
+133
 
+68
+
+Voir actuellement l’art. 25 al. 2 de la LF du 12 juin 2009 (RS 641.20).
 Voir actuellement l’art. 25 al. 4 de la LF du 12 juin 2009 (RS 641.20).
 Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011
 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821;
@@ -4907,58 +4918,54 @@ Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765;
 FF 2002 2155, 2003 6035, 2005 883).
 Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002
-(AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473,
+(AF du 5 oct. 2001, ACF du 26 avr. 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473,
 2002 3452).
-RS 0.120
 
 De la Confédération suisse
 
 101
 
-2.133 Disposition transitoire ad art. 62 (Instruction publique)
+2.135 Disposition transitoire ad art. 62 (Instruction publique)
 Dès l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concernant la réforme
 de la péréquation financière et de la répartition des tâches entre la Confédération et
-les cantons134, les cantons assument les prestations actuelles de l’assuranceinvalidité en matière de formation scolaire spéciale (y compris l’éducation pédagothérapeutique précoce selon l’art. 19 de la LF du 19 juin 1959 sur l’assuranceinvalidité135) jusqu’à ce qu’ils disposent de leur propre stratégie en faveur de la
+les cantons136, les cantons assument les prestations actuelles de l’assuranceinvalidité en matière de formation scolaire spéciale (y compris l’éducation pédagothérapeutique précoce selon l’art. 19 de la LF du 19 juin 1959 sur l’assuranceinvalidité137) jusqu’à ce qu’ils disposent de leur propre stratégie en faveur de la
 formation scolaire spéciale, qui doit être approuvée, mais au minimum pendant trois
 ans.
-3.136 Disposition transitoire ad art. 83 (Routes nationales)
+3. Disposition transitoire ad art. 83 (Routes nationales)
 Les cantons achèvent le réseau des routes nationales classées dans l’arrêté fédéral du
-21 juin 1960 sur le réseau des routes nationales137 (état à l’entrée en vigueur de l’AF
+21 juin 1960 sur le réseau des routes nationales138 (état à l’entrée en vigueur de l’AF
 du 3 oct. 2003 concernant la réforme de la péréquation financière et de la répartition
-des tâches entre la Confédération et les cantons138) selon les directives de la Confédération et sous sa haute surveillance. Les coûts sont à la charge de la Confédération
+des tâches entre la Confédération et les cantons139) selon les directives de la Confédération et sous sa haute surveillance. Les coûts sont à la charge de la Confédération
 et des cantons. La part des cantons au financement des travaux dépend de la charge
 due aux routes nationales, de l’utilité qu’elles présentent pour eux et de la capacité
 de financement des cantons.
-4.139 Disposition transitoire ad art. 112b (Encouragement de l’intégration des
+4.140 Disposition transitoire ad art. 112b (Encouragement de l’intégration des
 invalides)
 Dès l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concernant la réforme
 de la péréquation financière et de la répartition des tâches entre la Confédération et
-les cantons140, les cantons assument les prestations actuelles de l’assuranceinvalidité en matière d’institutions, d’ateliers et de homes jusqu’à ce qu’ils disposent
+les cantons141, les cantons assument les prestations actuelles de l’assuranceinvalidité en matière d’institutions, d’ateliers et de homes jusqu’à ce qu’ils disposent
 de leur propre stratégie approuvée en faveur des invalides, stratégie comportant aussi
 l’octroi de contributions cantonales aux frais de construction et d’exploitation
 d’institutions accueillant des résidents hors canton, mais au minimum pendant trois
 ans.
 
-133
-
 134
 135
-136
 
+136
 137
 138
 139
-
 140
 
+141
+
+RS 0.120
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035,
 2005 883).
 RO 2007 5765
 RS 831.20
-Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
-(AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035,
-2005 883).
 RS 725.113.11
 RO 2007 5765
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
@@ -4966,19 +4973,19 @@ Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2
 2005 883).
 RO 2007 5765
 
-67
+69
 
 101
 
 Constitution fédérale
 
-5.141 Disposition transitoire ad art. 112c (Aides aux personnes âgées et aux personnes handicapées)
+5.142 Disposition transitoire ad art. 112c (Aides aux personnes âgées et aux personnes handicapées)
 Les cantons continuent de verser aux organisations d’aide et de soins à domicile les
 prestations destinées aux personnes âgées et aux personnes handicapées qui leur sont
 actuellement allouées en vertu de l’art. 101bis de la loi fédérale du 20 décembre 1946
-sur l’assurance-vieillesse et survivants142, jusqu’à ce qu’ils aient eux-mêmes mis en
+sur l’assurance-vieillesse et survivants143, jusqu’à ce qu’ils aient eux-mêmes mis en
 vigueur une réglementation en la matière.
-7.143 Disposition transitoire ad art. 120 (Génie génétique dans le domaine
+7.144 Disposition transitoire ad art. 120 (Génie génétique dans le domaine
 non humain)
 L’agriculture suisse n’utilise pas d’organismes génétiquement modifiés durant les
 cinq ans qui suivent l’adoption de la présente disposition constitutionnelle. Ne
@@ -4994,12 +5001,12 @@ b.
 les animaux génétiquement modifiés destinés à la production d’aliments et
 d’autres produits agricoles.
 
-8.144 Disposition transitoire ad art. 121 (Séjour et établissement des étrangers)
+8.145 Disposition transitoire ad art. 121 (Séjour et établissement des étrangers)
 Dans les cinq années qui suivent l’acceptation par le peuple et par les cantons de
 l’art. 121, al. 3 à 6, le législateur définit les faits constitutifs des infractions en vertu
 de l’art. 121, al. 3, il les complète et il édicte les dispositions pénales relatives à
 l’entrée illégale sur le territoire visée à l’art. 121, al. 6.
-9.145 Dispositions transitoires ad art. 75b (Résidences secondaires)
+9.146 Dispositions transitoires ad art. 75b (Résidences secondaires)
 1 Le Conseil fédéral édicte par voie d’ordonnance les dispositions d’exécution né-
 
 cessaires sur la construction, la vente et l’enregistrement au registre foncier si la
@@ -5009,16 +5016,16 @@ de l’art. 75b par le peuple et les cantons.
 
 1er janvier de l’année qui suivra l’acceptation de l’art. 75b par le peuple et les cantons et la date d’entrée en vigueur de ses dispositions d’exécution seront nuls.
 
-141
-
 142
-143
 
+143
 144
 
 145
 
-68
+146
+
+70
 
 Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008
 (AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035,
@@ -5038,10 +5045,10 @@ De la Confédération suisse
 
 101
 
-10.146 Disposition transitoire ad. art. 95, al. 3
+10.147 Disposition transitoire ad. art. 95, al. 3
 D’ici à l’entrée en vigueur des dispositions légales, le Conseil fédéral édictera, dans
 un délai d’une année après l’acceptation de l’art. 95, al. 3, par le peuple et les cantons, les dispositions d’exécution nécessaires.
-11.147 Disposition transitoire ad art. 121a (Gestion de l’immigration)
+11.148 Disposition transitoire ad art. 121a (Gestion de l’immigration)
 1 Les traités internationaux contraires à l’art. 121a doivent être renégociés et adaptés
 
 dans un délai de trois ans à compter de l’acceptation dudit article par le peuple et les
@@ -5051,34 +5058,63 @@ cantons.
 à compter de l’acceptation de l’art. 121a par le peuple et les cantons, le Conseil
 fédéral édicte provisoirement les dispositions d’application nécessaires par voie
 d’ordonnance.
-Date de l’entrée en vigueur: 1er janvier 2000148
-
-Dispositions finales de l’arrêté fédéral du 18 décembre 1998
-II
-1 La Constitution fédérale de la Confédération suisse du 29 mai 1874149 est abrogée.
-2 Les dispositions constitutionnelles suivantes, qui doivent être converties en normes
-
-légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
-a. Art. 32quater, al. 6150
-Le colportage et les autres modes de vente ambulante des boissons spiritueuses sont
-interdits.
-
-146
+Date de l’entrée en vigueur: 1er janvier 2000149
 
 147
 
-148
-149
+Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013
+(ACF du 15 nov. 2012 et du 30 avr. 2013; RO 2013 1303; FF 2006 8319, 2008 2325,
+2009 265, 2012 8503, 2013 2759).
+148 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 2014
+(AF du 27 sept. 2013, ACF du 13 mai 2014; RO 2014 1391; FF 2011 5845, 2012 3611,
+2013 279 6575, 2014 3957).
+149 AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
+
+71
+
+101
+
+Constitution fédérale
+
+Dispositions finales de l’arrêté fédéral du 18 décembre 1998
+II
+1 La Constitution fédérale de la Confédération suisse du 29 mai 1874150 est abrogée.
+2 Les dispositions constitutionnelles suivantes, qui doivent être converties en normes
+
+légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
+a. Art. 32quater, al. 6151
+Le colportage et les autres modes de vente ambulante des boissons spiritueuses sont
+interdits.
+b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase152
+1 La Confédération perçoit pour l’utilisation des routes nationales de première et de
+deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles
+et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. …
+2 … Le Conseil fédéral peut exempter certains véhicules de la redevance et établir,
+
+notamment pour les déplacements dans les zones frontalières, une réglementation
+particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger
+au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en
+cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
+4 … La loi pourra aussi étendre la perception de la redevance à d’autres catégories
+
+de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
+c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2153
+1 Lorsque
+
+l’Assemblée fédérale élabore un contre-projet, trois questions seront
+soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer
+sans réserve:
 
 150
 
-Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013
-(ACF du 15 nov. 2012 et du 30 avril 2013; RO 2013 1303; FF 2006 8319, 2008 2325,
-2009 265, 2012 8503, 2013 2759).
-Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 2014
-(AF du 27 sept. 2013, ACF du 13 mai 2014; RO 2014 1391; FF 2011 5845, 2012 3611,
-2013 279 6575, 2014 3957).
-AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
+1.
+
+S’il préfère l’initiative populaire au régime en vigueur;
+
+2.
+
+S’il préfère le contre-projet au régime en vigueur;
+
 [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2
 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858,
 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905
@@ -5089,44 +5125,17 @@ art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 105
 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040
 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2,
 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-Art. 105
+151 Art. 105
+152 Art. 86 al. 2
+153 Voir actuellement l’art. 139b.
 
-69
+72
 
-101
-
-Constitution fédérale
-
-b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase151
-1 La Confédération perçoit pour l’utilisation des routes nationales de première et de
-
-deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles
-et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. …
-
-2 … Le Conseil fédéral peut exempter certains véhicules de la redevance et établir,
-notamment pour les déplacements dans les zones frontalières, une réglementation
-particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger
-au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en
-cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
-4 … La loi pourra aussi étendre la perception de la redevance à d’autres catégories
-
-de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
-c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2152
-
-1 Lorsque
-
-l’Assemblée fédérale élabore un contre-projet, trois questions seront
-soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer
-sans réserve:
-1.
-
-S’il préfère l’initiative populaire au régime en vigueur;
-
-2.
-
-S’il préfère le contre-projet au régime en vigueur;
+De la Confédération suisse
 
 3.
+
+101
 
 Lequel des deux textes devrait entrer en vigueur au cas où le peuple et les
 cantons préféreraient les deux textes au régime en vigueur.
@@ -5134,14 +5143,12 @@ cantons préféreraient les deux textes au régime en vigueur.
 2 La majorité absolue est déterminée séparément pour chacune des questions. Les
 
 questions sans réponse ne sont pas prises en considération.
-
 3 Lorsque tant l’initiative populaire que le contre-projet sont acceptés, c’est le résul-
 
 tat donné par les réponses à la troisième question qui emporte la décision. Entre en
 vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus
 de voix de cantons. …
 III
-
 Les modifications de la Constitution fédérale du 29 mai 1874 sont adaptées par
 l’Assemblée fédérale à la nouvelle Constitution quant à la forme. L’arrêté y relatif
 n’est pas sujet au référendum.
@@ -5149,17 +5156,11 @@ IV
 1 Le présent arrêté est soumis au vote du peuple et des cantons.
 2 L’Assemblée fédérale fixe la date de l’entrée en vigueur.
 
-151
-152
-
-70
-
-Art. 86 al. 2
-Voir actuellement l’art. 139b.
-
-De la Confédération suisse
+73
 
 101
+
+Constitution fédérale
 
 Index des matières
 Les chiffres arabes se rapportent aux articles, les chiffres romains aux dispositions finales de
@@ -5211,6 +5212,8 @@ Adaptation de projets de révision ch. III
 Adhésion à des organisations ou à des
 communautés 140
 
+74
+
 Administration fédérale 178–179
 Adoption 38
 Adultes, buts sociaux 41
@@ -5246,20 +5249,18 @@ Approbation
 – des conventions conclues par les cantons 172
 – des traités internationaux 184
 Approvisionnement
-– de la population en denrées alimentaires
-104a
 – de la population par les produits de
 l’agriculture 104
 – du pays 102, 196 ch. 6
 Aptitude au travail, buts sociaux 41
 Arbitraire, interdiction de l’ 9
 Argovie 1
-
-71
+Armée 58, 59, 60, 173
 
 101
 
-Armée 58, 59, 60, 173
+De la Confédération suisse
+
 Armes 107
 Arrêté fédéral
 – forme des actes 163
@@ -5312,12 +5313,8 @@ Autonomie
 – communale 50, 189
 – dans la conception des programmes 93
 – des cantons 3, 43, 46, 47
-
-72
-
-Constitution fédérale
-
 – en matière d’instruction publique 62, 66
+
 Autorisation
 – de naturalisation 38
 – des jeux d’argent 106
@@ -5366,7 +5363,9 @@ Bilan 126
 Billets de banque 99
 Biologie, recherche sur l’être humain 118b
 
-De la Confédération suisse
+75
+
+101
 
 Boissons alcoolisées 105, 131, 196 ch. 15,
 ch. II
@@ -5417,7 +5416,10 @@ Catégories de véhicules
 – pour la redevance sur le trafic des poids
 lourds 196 ch. 2
 
-101
+76
+
+Constitution fédérale
+
 – pour la redevance pour l’utilisation des
 routes nationales ch. II
 Censure 17
@@ -5468,9 +5470,7 @@ Commission
 – parlementaire 153
 Commissions de contrôle 169
 
-73
-
-101
+De la Confédération suisse
 
 Communautés
 – supranationales 140
@@ -5525,10 +5525,7 @@ Conjoncture, évolution de la 100
 Conseil des Etats
 – composition et élection 150
 
-74
-
-Constitution fédérale
-
+101
 – incompatibilités 144
 – procédure 156–162
 – système bicaméral 148
@@ -5554,9 +5551,9 @@ Constitution fédérale du 29 mai 1874,
 abrogation ch. II
 Constitutions cantonales 51, 172, 186
 Construction
-– de logements, encouragement de la 108
-– de minarets 72
-– des routes nationales 83
+– infrastructure routière 83
+– logements, encouragement de la 108
+– minarets 72
 Constructions d’ouvrages de protection
 contre les sinistres dus aux éléments naturels 86
 Consultation, procédure de 147
@@ -5579,7 +5576,9 @@ Coordination
 Corporations 37
 Corps électoral 51, 143
 
-De la Confédération suisse
+77
+
+101
 
 Correspondance
 – établie par télécommunication 13
@@ -5588,8 +5587,8 @@ Cotisation, temps de 196 ch. 11
 Coûts
 – circulation des poids lourds 85
 – circulation routière 85, 86, 196 ch. 2
-– du logement 108
-– des routes nationales 83
+– infrastructure routière 83
+– logement 108
 – protection de l’environnement 74
 Création (Préambule)
 Création d’emplois 100
@@ -5628,7 +5627,9 @@ Départ de Suisse 24, 121
 Départements 177–178
 Dépendance, lutte contre la 131
 
-101
+78
+
+Constitution fédérale
 
 Dépenses
 – en général 126, 167
@@ -5681,9 +5682,9 @@ Domaine
 – non humain du génie génétique 120, 197
 ch. 7
 
-75
-
 101
+
+De la Confédération suisse
 
 Domicile, canton de 115
 – soins à - 112c, 197 ch. 5
@@ -5741,10 +5742,6 @@ Droits fondamentaux
 – réalisation 35
 Durée de fonction
 
-76
-
-Constitution fédérale
-
 – conseiller national, conseiller fédéral,
 chancelier fédéral, juge fédéral, 145
 – présidents des conseils 152
@@ -5795,8 +5792,9 @@ Enfant
 – buts sociaux 41
 – enseignement de base 62
 
-De la Confédération suisse
+79
 
+101
 – interdiction d’exercer une activité
 professionnelle ou bénévole avec des
 enfants 123c
@@ -5827,7 +5825,7 @@ Entreprises
 eaux 76
 – dominantes sur le marché 96
 Entretien 41
-– des routes nationales 83
+– infrastructure routière 83
 Environnement
 – compétence de la Confédération 73–80
 – contributions pour la protection de l’ 86
@@ -5850,7 +5848,9 @@ Espèces
 – végétales 120, 197 ch. 7
 Essence des droits fondamentaux 36
 
-101
+80
+
+Constitution fédérale
 
 Etablissement
 – en général 24, 121
@@ -5898,9 +5898,9 @@ Extinction, protection des espèces
 menacées d’- 78
 Extradition 25
 
-77
-
 101
+
+De la Confédération suisse
 
 F
 Fabrication
@@ -5954,10 +5954,6 @@ handicapés 62
 – universitaire 95, 196 ch. 5
 Formes d’exploitation 104
 
-78
-
-Constitution fédérale
-
 Français 4, 70
 Fribourg 1
 Frontières cantonales, rectification des 53
@@ -6004,7 +6000,9 @@ Harmonisation
 – fiscale 129
 – registres officiels 65
 
-De la Confédération suisse
+81
+
+101
 
 Haute surveillance
 – de l’Assemblée fédérale 169
@@ -6058,7 +6056,9 @@ Indépendance
 – des autorités judiciaires 30, 190, 191c
 – des cantons 3, 43, 47
 
-101
+82
+
+Constitution fédérale
 
 Inégalités 8
 Information
@@ -6067,7 +6067,9 @@ Information
 – par la radio et la télévision 93
 – par le Conseil fédéral 180
 Information des proches 31
-Infrastructures ferroviaires 87a, 130
+Infrastructures
+– ferroviaires 87a, 130
+– routière 83
 Initiative
 – de membres de l’Assemblée fédérale, de
 groupes parlementaires, de commissions
@@ -6109,13 +6111,11 @@ Intérêt, public 5, 36
 Intérêts des cantons 45, 54, 55
 Intermédiaire de la Confédération 56
 Internement à vie 123a
+
+De la Confédération suisse
+
 Invalides, intégration des, 112b, 197 ch. 4
 Invalidité 41
-
-79
-
-101
-
 Invalidité d’une initiative 139, 156
 Italien 4, 70
 
@@ -6127,6 +6127,7 @@ Jeunes
 – mesures éducatives 123
 – musique 67a
 – protection 11
+
 Jeux
 – d’argent, réseau de communication
 électronique, développement
@@ -6159,15 +6160,12 @@ Langues
 – communautés linguistiques 70
 – dans les procédures judiciaires 31
 – discrimination 8
+
+101
 – liberté de la langue 18
 – minorités linguistiques 70
 – nationales 4
 – officielles 70
-
-80
-
-Constitution fédérale
-
 Légalité de la privation de liberté 31
 Législation
 – du Conseil fédéral 182
@@ -6218,12 +6216,13 @@ Loi
 – mise en œuvre 182
 – urgente 165
 Loteries 132
-Loyer 109
-Lucerne 1
+
+83
 
 101
 
-De la Confédération suisse
+Loyer 109
+Lucerne 1
 
 M
 Maintien de la paix 58
@@ -6268,13 +6267,17 @@ intercantonale 48a
 – soins médicaux de base 117a
 Médecines complémentaires 118a
 Médias 93
+
+84
+
+Constitution fédérale
+
 Membre de l’Assemblée fédérale, droit de
 soumettre une initiative ou une proposition
 160
 Menace 58, 102
 Mensuration 75a
 Mesures
-
 – d’entraide 103
 – d’entraide de l’agriculture 104
 – éducatives 123
@@ -6316,21 +6319,17 @@ Navigation 87
 Navigation spatiale 87
 Négociations internationales 55
 Neuchâtel 1
+
+101
+
+De la Confédération suisse
+
 Neutralité 173, 185
 Nidwald 1
 Niveau de vie, antérieur 113, 196 ch. 11
 NLFA 196 ch. 3
 
-81
-
-101
-
-Constitution fédérale
-
 O
-
-P
-
 Obligations
 – des cantons, dispositions fondamentales
 relatives aux 164
@@ -6376,12 +6375,14 @@ marché 96
 – œuvrant à la construction de logements
 d’utilité publique 108
 Organismes 118, 120, 197 ch. 7
+
 Origine 8
 Orphelin 41
 Oui, double 139b
 Ouvrages de protection, construction d’ 86
 Ovules 119
 
+P
 Paiements directs 104
 Paix
 – en général (Préambule), 58
@@ -6422,6 +6423,10 @@ Pêche 79
 Pédophilie 123c
 Peine
 – cruelle, inhumaine ou dégradante 10, 25
+
+85
+
+101
 – de mort 10
 Peines et mesures, exécution et amélioration
 des 123
@@ -6430,11 +6435,6 @@ Péréquation financière intercantonale
 – dans le domaine de la circulation
 routière 86
 – en général 128, 135
-
-82
-
-De la Confédération suisse
-
 Personne 6, 9
 Personne en quête d’un logement 41
 Personnes
@@ -6477,6 +6477,11 @@ Population
 – protection de la 57, 58
 – statistique 65
 Pornographie enfantine 123b
+
+86
+
+Constitution fédérale
+
 Pratique du sport par les jeunes 68
 Précipitations 76
 Présidence du Conseil national et du Conseil
@@ -6484,9 +6489,6 @@ des Etats 152
 Président du Conseil national 152, 157
 Président de la Confédération 176
 Présomption d’innocence 32
-
-101
-
 Presse 17, 93
 Prestations
 – complémentaires 112a
@@ -6532,6 +6534,9 @@ Procréation, médicalement assistée 119
 Produits chimiques 104, 118
 Profession
 – choix de la 27, 123c
+
+De la Confédération suisse
+
 – en général 95, 196 ch. 5
 – promotion 103, 196 ch. 7
 Programmes
@@ -6540,11 +6545,6 @@ Programmes
 – des cantons pour la mise en œuvre du
 droit fédéral 46
 Progression, à froid 128
-
-83
-
-101
-
 Projet
 – du Conseil fédéral 181
 – rédigé 139
@@ -6587,6 +6587,9 @@ Radio 17, 93
 Rail 87a
 – 2000 196 ch. 3
 Rapport de gestion du Conseil fédéral 187
+
+101
+
 Rapports de bail 109
 Ratification 184
 Rationalisation de la construction 108
@@ -6594,11 +6597,6 @@ Rayons ionisants 118
 Réalisation
 – de travaux publics 81
 – des droits fondamentaux, 35
-
-84
-
-Constitution fédérale
-
 Recettes 126
 Recherche
 – agricole 104
@@ -6625,13 +6623,14 @@ l’obligation de servir) 59
 – dispositions fondamentales sur les 164
 – impôts 127–134
 – maisons de jeu 106
-– pour l’utilisation des routes nationales 86,
-ch. II
+– pour l’utilisation des routes nationales
+85a
 – suppléments prélevés afin de stabiliser la
 conjoncture 100
 – sur la circulation des poids lourds 85, 86,
 196 ch. 2 et 3
 – utilisation des ressources en eau 76
+– Utilisation pour des tâches et des dépenses liées au trafic aérien 87b
 Réduction des primes de l’assurancemaladie 130
 Réélection
 – des présidents des conseils 152
@@ -6641,6 +6640,11 @@ Référendum
 – facultatif 141, 141a
 – majorités 142
 – obligatoire 140, 141a
+
+87
+
+101
+
 Refoulement 25
 Refroidissement, utilisation de l’eau pour le
 76
@@ -6651,11 +6655,6 @@ Régions
 – alpines, protection contre le trafic de
 transit 84, 196 ch. 1
 – de montagne 50, 85
-
-101
-
-De la Confédération suisse
-
 – économiquement menacées 103, 196
 ch. 7
 – périphériques 85
@@ -6688,7 +6687,7 @@ Répartition des tâches entre la
 Confédération et les cantons 3, 54–125
 Représentation de la Suisse à l’étranger 184
 Réseau
-– de routes nationales 83
+– infrastructure routière 83
 – de sentiers pédestres 88
 Réserves
 – en or 99
@@ -6697,6 +6696,11 @@ Résidences secondaires 75b, 197 ch. 9
 Respect
 – du droit intercantonal 48
 – du droit fédéral 49, 186
+
+88
+
+Constitution fédérale
+
 – en général (Préambule)
 – réciproque de la Confédération et des
 cantons 44
@@ -6707,7 +6711,6 @@ Responsabilité de la Confédération 146
 Ressources
 – naturelles 2, 54, 104
 – péréquation 135
-
 Restauration 196 ch. 7
 Restriction
 – de la propriété 26
@@ -6747,9 +6750,13 @@ Secret
 – de fonction face aux commissions 169
 – de rédaction 17
 Sécurité
-– alimentaire 104a
 – de l’être humain, de l’animal et de
 l’environnement 120
+
+101
+
+De la Confédération suisse
+
 – économique 94
 – en général 2, 57, 121, 173, 185
 – intérieure 52, 57, 58, 173, 185
@@ -6759,21 +6766,11 @@ Séjour 121, 121a
 Sentiers pédestres 88
 Service
 – actif 173, 185
-
-85
-
-101
-–
-–
-–
-–
-–
-
-de placement 110
-de protection civile 61
-de remplacement, civil 40, 59
-militaire 40, 59
-universel et suffisant en matière de
+– de placement 110
+– de protection civile 61
+– de remplacement, civil 40, 59
+– militaire 40, 59
+– universel et suffisant en matière de
 services postaux et de télécommunications 92
 Services
 – de première nécessité 102
@@ -6809,6 +6806,7 @@ Stupéfiants 118
 Subsidiarité 5a
 Subventions 159
 Suisse
+
 – interdiction de l’expulsion 25
 – service militaire 59
 Suisses de l’étranger 40
@@ -6818,11 +6816,6 @@ Surveillance
 – de l’administration fédérale 187
 – des écoles 62
 – des jeux d’argent 106
-
-86
-
-Constitution fédérale
-
 Système
 – bicaméral 148
 – proportionnel 149
@@ -6863,6 +6856,10 @@ Train 196 ch. 3
 Traitement, cruel, inhumain ou dégradant
 10, 25
 Traités internationaux
+
+89
+
+101
 – applicabilité 190
 – compétence de l’Assemblée fédérale 166
 – compétence du Conseil fédéral 184
@@ -6872,11 +6869,6 @@ Traités internationaux
 – référendum obligatoire 141a
 – violation 189
 Transmission de maladies 118, 119
-
-101
-
-De la Confédération suisse
-
 Transit
 – alpin 84, 196 ch. 1
 – de matériel de guerre 107
@@ -6904,17 +6896,6 @@ Troisième génération 383
 Trouble de l’ordre dans un canton 52
 Troupes, levée dans les cas d’urgence 185
 
-Véhicules
-– à moteur 82–86
-– articulés 196 ch. 2
-– catégories de 196 ch. 2, ch. II
-– consommation d’énergie des 89
-Vente d’alcool 105
-Veuvage 41
-Vie
-– familiale 13
-– privée 13
-
 U
 Unité
 – de la forme 139, 194
@@ -6930,17 +6911,26 @@ Utilisation
 Utilisation des routes nationales 85, 86, 196
 ch. 2, ch. II
 
+90
+
+Constitution fédérale
+
 V
 Valais 1
 Valeur litigieuse 97
 Validité des initiatives populaires 156, 173
 Vaud 1
-
-87
-
-101
-
-Vie, droit à la 10
+Véhicules
+– à moteur 82–86
+– articulés 196 ch. 2
+– catégories de 196 ch. 2, ch. II
+– consommation d’énergie des 89
+Vente d’alcool 105
+Veuvage 41
+Vie
+– familiale 13
+– privée 13
+– droit à la 10
 Vieillesse 8, 41
 Vignette autoroutière 86, ch. II
 Villes 50
@@ -6965,283 +6955,282 @@ Z
 Zoug 1
 Zurich 1
 
-88
-
-Constitution fédérale
-
 De la Confédération suisse
 
 101
 
 Table des matières
-............................................................................................... Préambule
+................................................................................................ Préambule
 
 Titre 1 Dispositions générales
-Confédération suisse ..................................................................... Art. 1
-But ................................................................................................ Art. 2
-Cantons ......................................................................................... Art. 3
-Langues nationales........................................................................ Art. 4
-Principes de l’activité de l’Etat régi par le droit............................ Art. 5
-Subsidiarité ................................................................................. Art. 5a
-Responsabilité individuelle et sociale ........................................... Art. 6
+Confédération suisse .......................................................................Art. 1
+But ..................................................................................................Art. 2
+Cantons ...........................................................................................Art. 3
+Langues nationales .........................................................................Art. 4
+Principes de l’activité de l’Etat régi par le droit .............................Art. 5
+Subsidiarité ...................................................................................Art. 5a
+Responsabilité individuelle et sociale ............................................Art. 6
 
 Titre 2 Droits fondamentaux, citoyenneté et buts
 sociaux
 Chapitre 1 Droits fondamentaux
-Dignité humaine............................................................................ Art. 7
-Egalité ........................................................................................... Art. 8
-Protection contre l’arbitraire et protection de la bonne foi............ Art. 9
-Droit à la vie et liberté personnelle ............................................. Art. 10
-Protection des enfants et des jeunes ............................................ Art. 11
-Droit d’obtenir de l’aide dans des situations de détresse ............ Art. 12
-Protection de la sphère privée ..................................................... Art. 13
-Droit au mariage et à la famille................................................... Art. 14
-Liberté de conscience et de croyance .......................................... Art. 15
-Libertés d’opinion et d’information ............................................ Art. 16
-Liberté des médias ...................................................................... Art. 17
-Liberté de la langue .................................................................... Art. 18
-Droit à un enseignement de base................................................. Art. 19
-Liberté de la science ................................................................... Art. 20
-Liberté de l’art ............................................................................ Art. 21
-Liberté de réunion ....................................................................... Art. 22
-Liberté d’association ................................................................... Art. 23
-Liberté d’établissement ............................................................... Art. 24
+Dignité humaine .............................................................................Art. 7
+Egalité .............................................................................................Art. 8
+Protection contre l’arbitraire et protection de la bonne foi .............Art. 9
+Droit à la vie et liberté personnelle...............................................Art. 10
+Protection des enfants et des jeunes .............................................Art. 11
+Droit d’obtenir de l’aide dans des situations de détresse..............Art. 12
+Protection de la sphère privée.......................................................Art. 13
+Droit au mariage et à la famille ....................................................Art. 14
+Liberté de conscience et de croyance ...........................................Art. 15
+Libertés d’opinion et d’information .............................................Art. 16
+Liberté des médias ........................................................................Art. 17
+Liberté de la langue ......................................................................Art. 18
+Droit à un enseignement de base ..................................................Art. 19
+Liberté de la science .....................................................................Art. 20
+Liberté de l’art ..............................................................................Art. 21
+Liberté de réunion.........................................................................Art. 22
+Liberté d’association ....................................................................Art. 23
+Liberté d’établissement ................................................................Art. 24
 Protection contre l’expulsion, l’extradition et le
-refoulement ................................................................................. Art. 25
-Garantie de la propriété............................................................... Art. 26
-Liberté économique .................................................................... Art. 27
-Liberté syndicale ......................................................................... Art. 28
-89
-
-101
-
-Constitution fédérale
-
-Garanties générales de procédure ................................................Art. 29
-Garantie de l’accès au juge ........................................................Art. 29a
-Garanties de procédure judiciaire ................................................Art. 30
-Privation de liberté.......................................................................Art. 31
-Procédure pénale..........................................................................Art. 32
-Droit de pétition ...........................................................................Art. 33
-Droits politiques ..........................................................................Art. 34
-Réalisation des droits fondamentaux ...........................................Art. 35
-Restriction des droits fondamentaux ............................................Art. 36
-
-Chapitre 2 Nationalité, droits de cité et
-droits politiques
-Nationalité et droits de cité ..........................................................Art. 37
-Acquisition et perte de la nationalité et des droits de cité ............Art. 38
-Exercice des droits politiques ......................................................Art. 39
-Suisses et Suissesses de l’étranger ...............................................Art. 40
-
-Chapitre 3 Buts sociaux
-.....................................................................................................Art. 41
-
-Titre 3 Confédération, cantons et communes
-Chapitre 1 Rapports entre la Confédération
-et les cantons
-Section 1 Tâches de la Confédération et des cantons
-Tâches de la Confédération..........................................................Art. 42
-Tâches des cantons ......................................................................Art. 43
-Principes applicables lors de l’attribution et de
-l’accomplissement des tâches étatiques .....................................Art. 43a
-
-Section 2 Collaboration entre la Confédération
-et les cantons
-Principes ......................................................................................Art. 44
-Participation au processus de décision sur le plan fédéral ...........Art. 45
-Mise en œuvre du droit fédéral ....................................................Art. 46
-Autonomie des cantons ................................................................Art. 47
-Conventions intercantonales ........................................................Art. 48
-Déclaration de force obligatoire générale et obligation
-d’adhérer à des conventions .......................................................Art. 48a
-Primauté et respect du droit fédéral .............................................Art. 49
-
-90
-
-De la Confédération suisse
-
-101
-
-Section 3 Communes
-.................................................................................................... Art. 50
-
-Section 4 Garanties fédérales
-Constitutions cantonales ............................................................. Art. 51
-Ordre constitutionnel .................................................................. Art. 52
-Existence, statut et territoire des cantons .................................... Art. 53
-
-Chapitre 2 Compétences
-Section 1 Relations avec l’étranger
-Affaires étrangères ...................................................................... Art. 54
-Participation des cantons aux décisions de politique
-extérieure .................................................................................... Art. 55
-Relations des cantons avec l’étranger ......................................... Art. 56
-
-Section 2 Sécurité, défense nationale, protection civile
-Sécurité ....................................................................................... Art. 57
-Armée ......................................................................................... Art. 58
-Service militaire et service de remplacement .............................. Art. 59
-Organisation, instruction et équipement de l’armée .................... Art. 60
-Protection civile .......................................................................... Art. 61
-
-Section 3 Formation, recherche et culture
-Espace suisse de formation ....................................................... Art. 61a
-Instruction publique .................................................................... Art. 62
-Formation professionnelle .......................................................... Art. 63
-Hautes écoles ............................................................................ Art. 63a
-Recherche ................................................................................... Art. 64
-Formation continue ................................................................... Art. 64a
-Statistique ................................................................................... Art. 65
-Aides à la formation.................................................................... Art. 66
-Encouragement des enfants et des jeunes ................................... Art. 67
-Formation musicale .................................................................. Art. 67a
-Sport ........................................................................................... Art. 68
-Culture ........................................................................................ Art. 69
-Langues....................................................................................... Art. 70
-Cinéma ........................................................................................ Art. 71
-Eglise et Etat ............................................................................... Art. 72
-
-Section 4 Environnement et aménagement du territoire
-Développement durable .............................................................. Art. 73
-
+refoulement ...................................................................................Art. 25
+Garantie de la propriété ................................................................Art. 26
+Liberté économique ......................................................................Art. 27
+Liberté syndicale ..........................................................................Art. 28
 91
 
 101
 
 Constitution fédérale
 
-Protection de l’environnement .....................................................Art. 74
-Aménagement du territoire ..........................................................Art. 75
-Mensuration ...............................................................................Art. 75a
-Résidences secondaires ..............................................................Art. 75b
-Eaux .............................................................................................Art. 76
-Forêts ...........................................................................................Art. 77
-Protection de la nature et du patrimoine ......................................Art. 78
-Pêche et chasse ............................................................................Art. 79
-Protection des animaux ................................................................Art. 80
+Garanties générales de procédure ................................................ Art. 29
+Garantie de l’accès au juge ........................................................ Art. 29a
+Garanties de procédure judiciaire ................................................ Art. 30
+Privation de liberté ....................................................................... Art. 31
+Procédure pénale .......................................................................... Art. 32
+Droit de pétition ........................................................................... Art. 33
+Droits politiques........................................................................... Art. 34
+Réalisation des droits fondamentaux ........................................... Art. 35
+Restriction des droits fondamentaux ........................................... Art. 36
 
-Section 5 Travaux publics et transports
-Travaux publics ...........................................................................Art. 81
-Transports publics......................................................................Art. 81a
-Circulation routière ......................................................................Art. 82
-Routes nationales .........................................................................Art. 83
-Transit alpin .................................................................................Art. 84
-Redevance sur la circulation des poids lourds .............................Art. 85
-Impôt à la consommation sur les carburants et autres
-redevances sur la circulation ........................................................Art. 86
-Transports ....................................................................................Art. 87
-Infrastructure ferroviaire ............................................................Art. 87a
-Chemins et sentiers pédestres ......................................................Art. 88
+Chapitre 2 Nationalité, droits de cité et
+droits politiques
+Nationalité et droits de cité .......................................................... Art. 37
+Acquisition et perte de la nationalité et des droits de cité ........... Art. 38
+Exercice des droits politiques ...................................................... Art. 39
+Suisses et Suissesses de l’étranger ............................................... Art. 40
 
-Section 6 Energie et communications
-Politique énergétique ...................................................................Art. 89
-Energie nucléaire .........................................................................Art. 90
-Transport d’énergie......................................................................Art. 91
-Services postaux et télécommunications......................................Art. 92
-Radio et télévision .......................................................................Art. 93
+Chapitre 3 Buts sociaux
+..................................................................................................... Art. 41
 
-Section 7 Economie
-Principes de l’ordre économique .................................................Art. 94
-Activité économique lucrative privée ..........................................Art. 95
-Politique en matière de concurrence ............................................Art. 96
-Protection des consommateurs et des consommatrices ................Art. 97
-Banques et assurances..................................................................Art. 98
-Politique monétaire ......................................................................Art. 99
-Politique conjoncturelle .............................................................Art. 100
-Politique économique extérieure................................................Art. 101
-Approvisionnement du pays ......................................................Art. 102
-Politique structurelle ..................................................................Art. 103
+Titre 3 Confédération, cantons et communes
+Chapitre 1 Rapports entre la Confédération
+et les cantons
+Section 1 Tâches de la Confédération et des cantons
+Tâches de la Confédération ......................................................... Art. 42
+Tâches des cantons ...................................................................... Art. 43
+Principes applicables lors de l’attribution et de
+l’accomplissement des tâches étatiques ..................................... Art. 43a
+
+Section 2 Collaboration entre la Confédération
+et les cantons
+Principes ...................................................................................... Art. 44
+Participation au processus de décision sur le plan fédéral ........... Art. 45
+Mise en œuvre du droit fédéral .................................................... Art. 46
+Autonomie des cantons ................................................................ Art. 47
+Conventions intercantonales ........................................................ Art. 48
+Déclaration de force obligatoire générale et obligation
+d’adhérer à des conventions....................................................... Art. 48a
+Primauté et respect du droit fédéral ............................................. Art. 49
+
 92
 
 De la Confédération suisse
 
 101
 
-Agriculture ................................................................................ Art. 104
-Sécurité alimentaire ................................................................ Art. 104a
-Alcool ....................................................................................... Art. 105
-Jeux d’argent............................................................................. Art. 106
-Armes et matériel de guerre ...................................................... Art. 107
+Section 3 Communes
+......................................................................................................Art. 50
 
-Section 8 Logement, travail, sécurité sociale et santé
-Encouragement de la construction de logements et de
-l’accession à la propriété........................................................... Art. 108
-Bail à loyer................................................................................ Art. 109
-Travail....................................................................................... Art. 110
-Prévoyance vieillesse, survivants et invalidité .......................... Art. 111
-Assurance-vieillesse, survivants et invalidité............................ Art. 112
-Prestations complémentaires ................................................... Art. 112a
-Encouragement de l’intégration des invalides ........................ Art. 112b
-Aide aux personnes âgées et aux personnes handicapées ........ Art. 112c
-Prévoyance professionnelle ...................................................... Art. 113
-Assurance-chômage .................................................................. Art. 114
-Assistance des personnes dans le besoin ................................... Art. 115
-Allocations familiales et assurance-maternité ........................... Art. 116
-Assurance-maladie et assurance-accidents................................ Art. 117
-Soins médicaux de base .......................................................... Art. 117a
-Protection de la santé ................................................................ Art. 118
-Médecines complémentaires ..............................................................Art. 118a
-Recherche sur l’être humain ................................................... Art. 118b
-Procréation médicalement assistée et génie génétique dans
-le domaine humain .................................................................... Art. 119
-Médecine de la transplantation ............................................... Art. 119a
-Génie génétique dans le domaine non humain .......................... Art. 120
+Section 4 Garanties fédérales
+Constitutions cantonales ...............................................................Art. 51
+Ordre constitutionnel ....................................................................Art. 52
+Existence, statut et territoire des cantons .....................................Art. 53
 
-Section 9 Séjour et établissement des étrangers
-Législation dans le domaine des étrangers et de l’asile............. Art. 121
-Gestion de l’immigration ........................................................ Art. 121a
+Chapitre 2 Compétences
+Section 1 Relations avec l’étranger
+Affaires étrangères........................................................................Art. 54
+Participation des cantons aux décisions de politique
+extérieure ......................................................................................Art. 55
+Relations des cantons avec l’étranger...........................................Art. 56
 
-Section 10 Droit civil, droit pénal, métrologie
-Droit civil.................................................................................. Art. 122
-Droit pénal ................................................................................ Art. 123
-................................................................................................ Art. 123a
-Imprescriptibilité de l’action pénale et de la peine pour les
-auteurs d’actes d’ordre sexuel ou pornographique sur des
-enfants impubères ................................................................... Art. 123b
+Section 2 Sécurité, défense nationale, protection civile
+Sécurité .........................................................................................Art. 57
+Armée ...........................................................................................Art. 58
+Service militaire et service de remplacement ...............................Art. 59
+Organisation, instruction et équipement de l’armée .....................Art. 60
+Protection civile ............................................................................Art. 61
+
+Section 3 Formation, recherche et culture
+Espace suisse de formation .........................................................Art. 61a
+Instruction publique ......................................................................Art. 62
+Formation professionnelle ............................................................Art. 63
+Hautes écoles ..............................................................................Art. 63a
+Recherche .....................................................................................Art. 64
+Formation continue .....................................................................Art. 64a
+Statistique .....................................................................................Art. 65
+Aides à la formation .....................................................................Art. 66
+Encouragement des enfants et des jeunes .....................................Art. 67
+Formation musicale ....................................................................Art. 67a
+Sport .............................................................................................Art. 68
+Culture ..........................................................................................Art. 69
+Langues.........................................................................................Art. 70
+Cinéma ..........................................................................................Art. 71
+Eglise et Etat .................................................................................Art. 72
+
+Section 4 Environnement et aménagement du territoire
+Développement durable ................................................................Art. 73
+
 93
 
 101
 
 Constitution fédérale
 
+Protection de l’environnement ..................................................... Art. 74
+Aménagement du territoire .......................................................... Art. 75
+Mensuration ............................................................................... Art. 75a
+Résidences secondaires .............................................................. Art. 75b
+Eaux ............................................................................................. Art. 76
+Forêts ........................................................................................... Art. 77
+Protection de la nature et du patrimoine ...................................... Art. 78
+Pêche et chasse ............................................................................ Art. 79
+Protection des animaux ................................................................ Art. 80
+
+Section 5 Travaux publics et transports
+Travaux publics ........................................................................... Art. 81
+Transports publics ...................................................................... Art. 81a
+Circulation routière ...................................................................... Art. 82
+Infrastructure routière .................................................................. Art. 83
+Transit alpin ................................................................................. Art. 84
+Redevance sur la circulation des poids lourds ............................. Art. 85
+Redevance pour l’utilisation des routes nationales .................... Art. 85a
+Utilisation de redevances pour des tâches et des dépenses
+liées à la circulation routière ........................................................ Art. 86
+Chemins de fer et autres moyens de transport ............................. Art. 87
+Infrastructure ferroviaire ............................................................ Art. 87a
+Utilisation de redevances pour des tâches et des dépenses
+liées au trafic aérien ................................................................... Art. 87b
+Chemins et sentiers pédestres ...................................................... Art. 88
+
+Section 6 Energie et communications
+Politique énergétique ................................................................... Art. 89
+Energie nucléaire ......................................................................... Art. 90
+Transport d’énergie ...................................................................... Art. 91
+Services postaux et télécommunications ..................................... Art. 92
+Radio et télévision ....................................................................... Art. 93
+
+Section 7 Economie
+Principes de l’ordre économique ................................................. Art. 94
+Activité économique lucrative privée .......................................... Art. 95
+Politique en matière de concurrence ............................................ Art. 96
+Protection des consommateurs et des consommatrices ............... Art. 97
+Banques et assurances.................................................................. Art. 98
+Politique monétaire ...................................................................... Art. 99
+Politique conjoncturelle ............................................................. Art. 100
+94
+
+De la Confédération suisse
+
+101
+
+Politique économique extérieure ................................................Art. 101
+Approvisionnement du pays .......................................................Art. 102
+Politique structurelle ...................................................................Art. 103
+Agriculture ..................................................................................Art. 104
+Sécurité alimentaire ..................................................................Art. 104a
+Alcool .........................................................................................Art. 105
+Jeux d’argent ..............................................................................Art. 106
+Armes et matériel de guerre .......................................................Art. 107
+
+Section 8 Logement, travail, sécurité sociale et santé
+Encouragement de la construction de logements et de
+l’accession à la propriété ............................................................Art. 108
+Bail à loyer .................................................................................Art. 109
+Travail.........................................................................................Art. 110
+Prévoyance vieillesse, survivants et invalidité ...........................Art. 111
+Assurance-vieillesse, survivants et invalidité .............................Art. 112
+Prestations complémentaires ....................................................Art. 112a
+Encouragement de l’intégration des invalides ..........................Art. 112b
+Aide aux personnes âgées et aux personnes handicapées......... Art. 112c
+Prévoyance professionnelle ........................................................Art. 113
+Assurance-chômage ....................................................................Art. 114
+Assistance des personnes dans le besoin ....................................Art. 115
+Allocations familiales et assurance-maternité ............................Art. 116
+Assurance-maladie et assurance-accidents .................................Art. 117
+Soins médicaux de base ............................................................Art. 117a
+Protection de la santé ..................................................................Art. 118
+Médecines complémentaires ..............................................................Art. 118a
+Recherche sur l’être humain .....................................................Art. 118b
+Procréation médicalement assistée et génie génétique dans
+le domaine humain .....................................................................Art. 119
+Médecine de la transplantation .................................................Art. 119a
+Génie génétique dans le domaine non humain ...........................Art. 120
+
+Section 9 Séjour et établissement des étrangers
+Législation dans le domaine des étrangers et de l’asile ..............Art. 121
+Gestion de l’immigration ..........................................................Art. 121a
+
+Section 10 Droit civil, droit pénal, métrologie
+Droit civil....................................................................................Art. 122
+Droit pénal ..................................................................................Art. 123
+..................................................................................................Art. 123a
+95
+
+101
+
+Constitution fédérale
+
+Imprescriptibilité de l’action pénale et de la peine pour les
+auteurs d’actes d’ordre sexuel ou pornographique sur des
+enfants impubères .................................................................... Art. 123b
 Mesure consécutive aux infractions sexuelles sur des
 enfants, des personnes incapables de résistance ou de
-discernement ............................................................................ Art. 123c
-Aide aux victimes ......................................................................Art. 124
-Métrologie .................................................................................Art. 125
+discernement .............................................................................Art. 123c
+Aide aux victimes ...................................................................... Art. 124
+Métrologie.................................................................................. Art. 125
 
 Chapitre 3 Régime des finances
-Gestion des finances ..................................................................Art. 126
-Principes régissant l’imposition .................................................Art. 127
-Impôts directs ............................................................................Art. 128
-Harmonisation fiscale ................................................................Art. 129
-Taxe sur la valeur ajoutée ..........................................................Art. 130
-Impôts à la consommation spéciaux ..........................................Art. 131
-Droit de timbre et impôt anticipé ...............................................Art. 132
-Droits de douane ........................................................................Art. 133
-Exclusion d’impôts cantonaux et communaux ..........................Art. 134
-Péréquation financière et compensation des charges .................Art. 135
+Gestion des finances .................................................................. Art. 126
+Principes régissant l’imposition ................................................. Art. 127
+Impôts directs............................................................................. Art. 128
+Harmonisation fiscale ................................................................ Art. 129
+Taxe sur la valeur ajoutée .......................................................... Art. 130
+Impôts à la consommation spéciaux .......................................... Art. 131
+Droit de timbre et impôt anticipé ............................................... Art. 132
+Droits de douane ........................................................................ Art. 133
+Exclusion d’impôts cantonaux et communaux .......................... Art. 134
+Péréquation financière et compensation des charges................. Art. 135
 
 Titre 4 Peuple et cantons
 Chapitre 1 Dispositions générales
-Droits politiques ........................................................................Art. 136
-Partis politiques .........................................................................Art. 137
+Droits politiques......................................................................... Art. 136
+Partis politiques ......................................................................... Art. 137
 
 Chapitre 2 Initiative et référendum
 Initiative populaire tendant à la révision totale de la
-Constitution ...............................................................................Art. 138
+Constitution................................................................................ Art. 138
 Initiative populaire tendant à la révision partielle de la
-Constitution ...............................................................................Art. 139
-Abrogé .....................................................................................Art. 139a
+Constitution................................................................................ Art. 139
+Abrogé...................................................................................... Art. 139a
 Procédure applicable lors du vote sur une initiative et son
-contre-projet ............................................................................Art. 139b
-Référendum obligatoire .............................................................Art. 140
-Référendum facultatif ................................................................Art. 141
-Mise en œuvre des traités internationaux .................................Art. 141a
-Majorités requises ......................................................................Art. 142
+contre-projet ............................................................................. Art. 139b
+Référendum obligatoire ............................................................. Art. 140
+Référendum facultatif ................................................................ Art. 141
+Mise en œuvre des traités internationaux ................................ Art. 141a
+Majorités requises ...................................................................... Art. 142
 
-94
+96
 
 De la Confédération suisse
 
@@ -7249,91 +7238,91 @@ De la Confédération suisse
 
 Titre 5 Autorités fédérales
 Chapitre 1 Dispositions générales
-Eligibilité .................................................................................. Art. 143
-Incompatibilités ........................................................................ Art. 144
-Durée de fonction ..................................................................... Art. 145
-Responsabilité de la Confédération........................................... Art. 146
-Procédure de consultation ......................................................... Art. 147
+Eligibilité ....................................................................................Art. 143
+Incompatibilités ..........................................................................Art. 144
+Durée de fonction .......................................................................Art. 145
+Responsabilité de la Confédération ............................................Art. 146
+Procédure de consultation...........................................................Art. 147
 
 Chapitre 2 Assemblée fédérale
 Section 1 Organisation
-Rôle de l’Assemblée fédérale et bicamérisme .......................... Art. 148
-Composition et élection du Conseil national............................. Art. 149
-Composition et élection du Conseil des Etats ........................... Art. 150
-Sessions .................................................................................... Art. 151
-Présidence ................................................................................. Art. 152
-Commissions parlementaires .................................................... Art. 153
-Groupes..................................................................................... Art. 154
-Services du parlement ............................................................... Art. 155
+Rôle de l’Assemblée fédérale et bicamérisme............................Art. 148
+Composition et élection du Conseil national ..............................Art. 149
+Composition et élection du Conseil des Etats ............................Art. 150
+Sessions ......................................................................................Art. 151
+Présidence ...................................................................................Art. 152
+Commissions parlementaires ......................................................Art. 153
+Groupes.......................................................................................Art. 154
+Services du parlement.................................................................Art. 155
 
 Section 2 Procédure
-Délibérations séparées .............................................................. Art. 156
-Délibérations communes........................................................... Art. 157
-Publicité des séances................................................................. Art. 158
-Quorum et majorité ................................................................... Art. 159
-Droit d’initiative et droit de proposition ................................... Art. 160
-Interdiction des mandats impératifs .......................................... Art. 161
-Immunité................................................................................... Art. 162
+Délibérations séparées ................................................................Art. 156
+Délibérations communes ............................................................Art. 157
+Publicité des séances ..................................................................Art. 158
+Quorum et majorité.....................................................................Art. 159
+Droit d’initiative et droit de proposition .....................................Art. 160
+Interdiction des mandats impératifs............................................Art. 161
+Immunité.....................................................................................Art. 162
 
 Section 3 Compétences
-Forme des actes édictés par l’Assemblée fédérale .................... Art. 163
-Législation ................................................................................ Art. 164
-Législation d’urgence ............................................................... Art. 165
-Relations avec l’étranger et traités internationaux .................... Art. 166
-Finances .................................................................................... Art. 167
-Elections ................................................................................... Art. 168
-Haute surveillance .................................................................... Art. 169
-Evaluation de l’efficacité .......................................................... Art. 170
-Mandats au Conseil fédéral....................................................... Art. 171
-Relations entre la Confédération et les cantons ........................ Art. 172
+Forme des actes édictés par l’Assemblée fédérale .....................Art. 163
+Législation ..................................................................................Art. 164
+Législation d’urgence .................................................................Art. 165
+Relations avec l’étranger et traités internationaux .....................Art. 166
+Finances ......................................................................................Art. 167
+Elections .....................................................................................Art. 168
+Haute surveillance ......................................................................Art. 169
+Evaluation de l’efficacité ............................................................Art. 170
+Mandats au Conseil fédéral ........................................................Art. 171
+Relations entre la Confédération et les cantons ..........................Art. 172
 
-95
+97
 
 101
 
 Constitution fédérale
 
-Autres tâches et compétences ....................................................Art. 173
+Autres tâches et compétences .................................................... Art. 173
 
 Chapitre 3 Conseil fédéral et administration fédérale
 Section 1 Organisation et procédure
-Rôle du Conseil fédéral .............................................................Art. 174
-Composition et élection .............................................................Art. 175
-Présidence ..................................................................................Art. 176
+Rôle du Conseil fédéral ............................................................. Art. 174
+Composition et élection ............................................................. Art. 175
+Présidence .................................................................................. Art. 176
 Principe de l’autorité collégiale et division en
-départements ..............................................................................Art. 177
-Administration fédérale .............................................................Art. 178
-Chancellerie fédérale .................................................................Art. 179
+départements .............................................................................. Art. 177
+Administration fédérale ............................................................. Art. 178
+Chancellerie fédérale ................................................................. Art. 179
 
 Section 2 Compétences
-Politique gouvernementale ........................................................Art. 180
-Droit d’initiative ........................................................................Art. 181
-Législation et mise en œuvre .....................................................Art. 182
-Finances .....................................................................................Art. 183
-Relations avec l’étranger ...........................................................Art. 184
-Sécurité extérieure et sécurité intérieure ....................................Art. 185
-Relations entre la Confédération et les cantons .........................Art. 186
-Autres tâches et compétences ....................................................Art. 187
+Politique gouvernementale ........................................................ Art. 180
+Droit d’initiative ........................................................................ Art. 181
+Législation et mise en œuvre ..................................................... Art. 182
+Finances ..................................................................................... Art. 183
+Relations avec l’étranger ........................................................... Art. 184
+Sécurité extérieure et sécurité intérieure.................................... Art. 185
+Relations entre la Confédération et les cantons ......................... Art. 186
+Autres tâches et compétences .................................................... Art. 187
 
 Chapitre 4 Tribunal fédéral et autres autorités
 judiciaires
-Rôle du Tribunal fédéral ............................................................Art. 188
-Compétences du Tribunal fédéral ..............................................Art. 189
-Droit applicable .........................................................................Art. 190
-Accès au Tribunal fédéral ..........................................................Art. 191
-Autres autorités judiciaires de la Confédération ......................Art. 191a
-Autorités judiciaires des cantons .............................................Art. 191b
-Indépendance des autorités judiciaires ..................................... Art. 191c
+Rôle du Tribunal fédéral ............................................................ Art. 188
+Compétences du Tribunal fédéral .............................................. Art. 189
+Droit applicable ......................................................................... Art. 190
+Accès au Tribunal fédéral .......................................................... Art. 191
+Autres autorités judiciaires de la Confédération ...................... Art. 191a
+Autorités judiciaires des cantons ............................................. Art. 191b
+Indépendance des autorités judiciaires .....................................Art. 191c
 
 Titre 6 Révision de la Constitution et dispositions
 transitoires
 Chapitre 1 Révision
-Principe ......................................................................................Art. 192
-Révision totale ...........................................................................Art. 193
-Révision partielle .......................................................................Art. 194
-Entrée en vigueur .......................................................................Art. 195
+Principe ...................................................................................... Art. 192
+Révision totale ........................................................................... Art. 193
+Révision partielle ....................................................................... Art. 194
+Entrée en vigueur ....................................................................... Art. 195
 
-96
+98
 
 De la Confédération suisse
 
@@ -7342,17 +7331,17 @@ De la Confédération suisse
 Chapitre 2 Dispositions transitoires
 Dispositions transitoires selon l’arrêté fédéral du 18
 décembre 1998 relatif à une mise à jour de la Constitution
-fédérale ..................................................................................... Art. 196
+fédérale .......................................................................................Art. 196
 Dispositions transitoires après acceptation de la
-Constitution du 18 avril 1999 ................................................... Art. 197
+Constitution du 18 avril 1999 .....................................................Art. 197
 
 Dispositions finales de l’arrêté fédéral
 du 18 décembre 1998
 
-97
+99
 
 101
 
-98
+100
 
 Constitution fédérale
