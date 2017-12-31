@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "404.150"
 title: "Regolamento dell’assicurazione scolastica"
 lang: "it"
-version: "2016-10-28"
-source: "https://www.lexfind.ch/tolv/121577/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121583/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21970"
 format: "pdf"
 ---
 
-5.1.2.6.1
+404.150
+
 Regolamento
 dell’assicurazione scolastica
 (del 12 luglio 2016)
@@ -37,8 +38,8 @@ a) per gli allievi, limitatamente alla copertura assicurativa per la responsabil
 infortuni;
 b) per i docenti, limitatamente alla copertura assicurativa per la responsabilità civile.
 5La domanda di cui al cpv. 4 va inoltrata all’ufficio prima dell’inizio dell’anno scolastico ed è
-sottoposta per preavviso al competente ufficio dell’insegnamento del Dipartimento
-dell’educazione, della cultura e dello sport.
+sottoposta per preavviso dalla competente sezione dell’insegnamento del Dipartimento
+dell’educazione, della cultura e dello sport.1
 6L’assicurazione entra in vigore per ogni allievo a partire dal giorno in cui comincia a frequentare
 la scuola e cessa al termine della scuola o quando egli è prosciolto dall’obbligo di frequenza; per i
 direttori, i vicedirettori, i docenti e gli operatori scolastici specializzati fa stato il periodo in cui essi
@@ -61,10 +62,14 @@ Limiti della copertura
 Art. 3
 L’assicurazione risponde per gli infortuni che l’assicurato subisce:
 a) durante le ore d’insegnamento impartite entro e fuori dell’area della scuola;
-b) durante gli intervalli tra le ore d’insegnamento. Gli allievi al cui vitto provvede la scuola sono
-assicurati anche durante il trasferimento per raggiungere il ristorante scolastico e durante
-l’intervallo di mezzogiorno entro l’area della scuola o negli spazi assegnati loro dalla scuola;
 
+1
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+1
+
+404.150
+b)
 c)
 d)
 e)
@@ -75,6 +80,9 @@ i)
 j)
 k)
 
+durante gli intervalli tra le ore d’insegnamento. Gli allievi al cui vitto provvede la scuola sono
+assicurati anche durante il trasferimento per raggiungere il ristorante scolastico e durante
+l’intervallo di mezzogiorno entro l’area della scuola o negli spazi assegnati loro dalla scuola;
 in caso di uscite o commissioni per ordine del docente o dell’operatore scolastico
 specializzato durante le ore d’insegnamento e gli intervalli;
 come pattugliatore della circolazione per ordine della scuola immediatamente prima e dopo le
@@ -97,15 +105,13 @@ Casi non assicurati
 Art. 4
 a) terremoti, inondazioni, scoscendimenti e altri cataclismi;
 b) fatti di guerra, torbidi;
-3
-c) uso di motoveicoli con una cilindrata superiore a 50 cm , sia come conducente che come
+c) uso di motoveicoli con una cilindrata superiore a 50 cm3, sia come conducente che come
 passeggero e uso di automobili come conducente;
 d) partecipazione a risse, giochi o altre azioni che rivestono pericolo, salvo che l’allievo frequenti
 le scuole dell’infanzia, elementari o speciali;
 e) esecuzione o partecipazione intenzionali a crimini e delitti;
 f) uso di qualsiasi mezzo di trasporto aereo, del paracadute e simili, sia come conducente che
-1
-come passeggero, ad eccezione dei voli civili autorizzati dalle direzioni di istituto;
+come passeggero, ad eccezione dei voli civili autorizzati dalle direzioni di istituto;2
 g) grave negligenza da parte dell’assicurato, salvo che l’allievo frequenti le scuole dell’infanzia,
 elementari o speciali;
 h) stato di ubriachezza dell’assicurato.
@@ -124,8 +130,8 @@ perdita delle due braccia o delle due mani, delle due gambe o
 dei due piedi, perdita simultanea di un braccio o di una mano e
 di una gamba o di un piede, paralisi completa, alienazione
 mentale inguaribile e che esclude ogni attività lucrativa, cecità
-totale
 100%
+totale
 perdita della facoltà visiva di un occhio
 30%
 perdita dell’udito di ambedue le orecchie
@@ -142,22 +148,21 @@ perdita di un indice
 14%
 perdita di un altro dito della mano
 8%
+2
+
+2
+
+Lett. modificata dal R 26.10.2016; in vigore dal 28.10.2016 - BU 2016, 432.
+
+404.150
 perdita di una gamba all’altezza o al disopra del ginocchio
 60%
 perdita di una gamba al disotto del ginocchio
 50%
-
-1
-
-Lett. modificata dal R 26.10.2016; in vigore dal 28.10.2016 - BU 2016, 432.
-
 perdita di un piede
-
 40%
-
 2L’incapacità funzionale assoluta di un arto o di un organo equivale alla sua perdita.
 3In caso di perdita parziale o d’incapacità funzionale parziale, il grado di invalidità e la relativa
-
 indennità sono ridotti proporzionalmente.
 4In caso di pregiudizio alla salute non elencato qui sopra, il grado d’invalidità si determina secondo
 le constatazioni mediche alla stregua delle percentuali precedenti.
@@ -213,11 +218,14 @@ a) per danni provocati intenzionalmente o scientemente, oppure causati nell’es
 intenzionale di crimini o delitti;
 b) fatte valere reciprocamente da direttori, vicedirettori, docenti e operatori scolastici
 specializzati nei confronti di figure analoghe;
-c) per danno corporale fatto valere da allievi nei confronti di altri allievi;
+3
 
+404.150
+c)
 d)
 e)
 
+per danno corporale fatto valere da allievi nei confronti di altri allievi;
 fatte valere nei confronti dell’assicurato dai membri della sua famiglia conviventi in comunione
 domestica;
 nei casi in cui la responsabilità civile sia già regolata dal diritto federale.
@@ -265,3 +273,5 @@ responsabilità civile e sugli infortuni scolastici del 7 ottobre 1998 è abroga
 agosto 2016.
 
 Pubblicato nel BU 2016, 341.
+
+4
