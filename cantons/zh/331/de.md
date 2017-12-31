@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125210/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/182991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "pdf"
 ---
@@ -35,22 +35,29 @@ des Jugendstrafgesetzes7 über dessen Verhältnis zu den Vorschriften
 anderer Bundesgesetze gelten sinngemäss für das kantonale Strafrecht.
 3 Der Regierungsrat kann durch Verordnung Bestimmungen über
 die Gegenstände erlassen, für die das Strafgesetzbuch6 eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine Vorschriften erlässt.
+§ 2 a.20 Die Gemeinden sind befugt, in ihren Erlassen Bussen bis Übertretungsstrafrecht der
+zu Fr. 500 vorzusehen.
+Gemeinden
+
 § 3. Direktion im Sinne dieses Gesetzes ist die für den Justiz- Zuständige
 Direktion
 vollzug zuständige Direktion des Regierungsrates.
 
-2. Abschnitt: Kantonales Übertretungsstrafrecht
-§ 4. Wer in Notwehr oder in einem Notstand einen Menschen Unterlassung
-getötet oder schwer verletzt hat und es unterlässt, den Vorfall sofort von Anzeigen
-einer Behörde anzuzeigen, wird mit Busse bestraft.
-
-1. 1. 17 - 95
+1. 4. 20 - 108
 
 1
 
 331
 
 Straf- und Justizvollzugsgesetz (StJVG)
+
+2. Abschnitt: Kantonales Übertretungsstrafrecht
+Unterlassung
+von Anzeigen
+
+§ 4. Wer in Notwehr oder in einem Notstand einen Menschen
+getötet oder schwer verletzt hat und es unterlässt, den Vorfall sofort
+einer Behörde anzuzeigen, wird mit Busse bestraft.
 
 Ausbeutung der
 Leichtgläubigkeit
@@ -101,7 +108,6 @@ Vermummungsverbot
 § 10. 1 Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen auf öffentlichem Grund unkenntlich macht, wird mit Busse bestraft. Die Untersuchung und Beurteilung der Übertretung steht dem Statthalteramt
 zu.
 2 Es können Ausnahmen bewilligt werden.
-
 2
 
 Straf- und Justizvollzugsgesetz (StJVG)
@@ -134,23 +140,20 @@ Gerichts nach Art. 363–365 StPO8 kommt Parteistellung zu:11
 a. der Staatsanwaltschaft,
 b. der Jugendanwaltschaft, wenn sie ein Verfahren gemäss Art. 3
 Abs. 2 JStG7 geführt hat.
-§ 15.12 Der Regierungsrat regelt unter Vorbehalt von §§ 92 und Besondere
-170 Abs. 4 GOG5 die Zuständigkeit für den Bezug von Bussen und Zuständigkeiten
-Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem a. Geldstrafen
+§ 15.21 Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 173 Besondere
+GOG5 die Zuständigkeit für den Bezug von Bussen und Geldstrafen in Zuständigkeiten
+einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen. a. Geldstrafen
 und Bussen
-Bezug betrauen.
+
 § 16. Das Gericht, das eine Massnahme im Sinne von Art. 68–73 b. Massnahmen
 im Sinne von
 StGB6 verhängt, ist für deren Vollzug zuständig.
 
 Art. 68 ff. StGB
 
-16
-
-§ 16 a.
-Die für das Ausländerrecht zuständige Direktion des c. LandesRegierungsrates vollzieht die Landesverweisungen. Ihr obliegen die in verweisungen
+§ 16 a.16 Die für das Ausländerrecht zuständige Direktion des c. LandesRegierungsrates vollzieht die Landesverweisungen. Ihr obliegen die in verweisungen
 diesem Zusammenhang anfallenden Aufgaben und Entscheide.
-1. 1. 17 - 95
+1. 4. 20 - 108
 
 3
 
@@ -236,7 +239,7 @@ b. um die Flucht von im Straf- und Massnahmenvollzug befindlichen
 Personen zu verhindern oder um flüchtige Personen wieder zu
 ergreifen.
 
-1. 1. 17 - 95
+1. 4. 20 - 108
 
 5
 
@@ -327,7 +330,7 @@ werden.
 3 Wenn es das bisherige Verhalten der eingewiesenen Person rechtfertigt, kann der Vollzug der Disziplinarmassnahme unter Ansetzung
 einer Probezeit bis zu sechs Monaten aufgeschoben werden.
 
-1. 1. 17 - 95
+1. 4. 20 - 108
 
 7
 
@@ -414,7 +417,7 @@ und Umfang
 zur Erforschung des Aufenthaltsortes von Personen.
 des Zugriffs
 
-1. 1. 17 - 95
+1. 4. 20 - 108
 
 9
 
@@ -500,7 +503,7 @@ werden.
 nahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharr- Sanktionenlich, kann die Jugendanwältin oder der Jugendanwalt sie vorüber- vollzugs
 gehend in Haft setzen.
 
-1. 1. 17 - 95
+1. 4. 20 - 108
 
 11
 
@@ -600,7 +603,7 @@ ABl 2005, 1483.
 5 LS 211.1.
 2
 
-1. 1. 17 - 95
+1. 4. 20 - 108
 
 13
 
@@ -635,6 +638,9 @@ seit 1. Januar 2017.
 1. Januar 2017.
 19 Aufgehoben durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft
 seit 1. Januar 2017.
+20 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+21 Fassung gemäss Berichtigung vom 24. Februar 2020 (OS 75, 31). In Kraft seit
+24. Februar 2020.
 7
 
 14
