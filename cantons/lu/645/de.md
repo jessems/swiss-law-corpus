@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "645"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/645/versions/2343/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/645/versions/3166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9766"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Handänderungssteuer
 
 (HStG)
 
-vom 28.06.1983 (Stand 01.07.2014)
+vom 28.06.1983 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -45,8 +45,8 @@ beschliesst:
 <sup>1</sup> Steuerfreie Handänderungen sind:
 
 - 1. \* der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes[^3] und im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen[^4], des Gesetzes betreffend Güterzusammenlegungen und Siedlungen[^5] und des Forstgesetzes[^6].
-- 2. \* Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird,
-- 3. \* der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2,
+- 2. \* Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern, zwischen Lebenspartnern, die während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt haben, sowie zwischen Verwandten in auf- und absteigender Linie einschliesslich ihrer Partner (Ehegatten, eingetragene Partner oder Lebenspartner),
+- 3. \* der Erbgang (Erbfolge, Erbteilung, Vermächtnis),
 - 4. die Umwandlung von Gesamteigentum in Miteigentum und umgekehrt, soweit die Beteiligungsverhältnisse nicht ändern, sowie die Realteilung von Gemeinschaftsgut, soweit die zugeteilten Grundstücke den bisherigen Anteilen entsprechen. Vorbehalten bleiben die Fälle, wo die Umwandlung oder Realteilung im Rahmen einer Erbteilung erfolgt,
 - 5. \* der Übergang eines Grundstücks bei Umstrukturierungen im Sinn der §§ 26 und 75 des Steuergesetzes,
 - 6. Rechtsgeschäfte mit einem Handänderungswert von weniger als Fr. 20 000.–.
@@ -277,7 +277,9 @@ G 1983 151
 | § 2 Abs. 1, 3., a. | 23.01.1995 | 01.07.1995 | geändert | G 1995 64 |
 | § 3 Abs. 1, 1. | 07.03.1989 | 01.01.1990 | geändert | G 1989 97 |
 | § 3 Abs. 1, 2. | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
+| § 3 Abs. 1, 2. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 3 Abs. 1, 3. | 22.11.1999 | 01.01.2001 | geändert | G 2000 1 |
+| § 3 Abs. 1, 3. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 3 Abs. 1, 5. | 13.09.2004 | 01.01.2005 | geändert | G 2004 513 |
 | § 5 Abs. 1, 3. | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
 | § 7 Abs. 2 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
@@ -350,6 +352,8 @@ G 1983 151
 | 17.06.2013 | 01.07.2014 | § 11 Abs. 1 | geändert | G 2014 41 |
 | 17.06.2013 | 01.07.2014 | § 18 Abs. 2 | geändert | G 2014 41 |
 | 17.06.2013 | 01.07.2014 | § 25 | geändert | G 2014 41 |
+| 12.12.2016 | 01.01.2018 | § 3 Abs. 1, 2. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 3 Abs. 1, 3. | geändert | G 2017-035 |
 
 [^1]: GR 1982 905
 [^2]: SR 210
