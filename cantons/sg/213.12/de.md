@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/75739/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/75740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Volksschulunterricht
-vom 11. Juni 1996 (Stand 1. August 2017)
+vom 11. Juni 1996 (Stand 1. Januar 2018)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -48,6 +48,13 @@ b) werden auf der Oberstufe zusammengefasst, wenn während mehrerer Jahre
 keine Jahrgangsklassen gebildet werden können.5
 1
 
+Art. 3
+
+Übergangsklassen
+
+Der Schulrat kann fremdsprachige Schüler aus sprachlichen Gründen für beschränkte Zeit Übergangsklassen zuteilen.
+1
+
 1
 2
 3
@@ -63,13 +70,6 @@ Art. 29 Abs. 1 VSG, sGS 213.1.
 nGS 43–88
 
 213.12
-Art. 3
-
-Übergangsklassen
-
-Der Schulrat kann fremdsprachige Schüler aus sprachlichen Gründen für beschränkte Zeit Übergangsklassen zuteilen.
-1
-
 Art. 3bis*
 1
 
@@ -120,17 +120,6 @@ Art. 8*
 
 …
 
-6
-7
-
-2
-
-Art. 12 Bst. d Satz 2 und Art. 13 Bst. a Satz 2 dieses Erlasses.
-Art. 30 Abs. 1 Satz 2 VSG, sGS 213.1.
-
-(3.)
-
-213.12
 Art. 9*
 
 …
@@ -143,6 +132,18 @@ Art. 11*
 
 …
 
+6
+7
+
+2
+
+Art. 12 Bst. d Satz 2 und Art. 13 Bst. a Satz 2 dieses Erlasses.
+Art. 30 Abs. 1 Satz 2 VSG, sGS 213.1.
+
+(3.)
+
+213.12
+
 IIIbis. Besuch einer Schule für Hochbegabte*
 Art. 11bis*
 
@@ -152,13 +153,12 @@ Sport
 
 Der Schulrat gestattet den Besuch einer Sportschule, wenn:
 a) der Schüler:
-1. nach der durch die Swiss Olympic Association8 anerkannten Kaderstruktur der Sportart wenigstens auf der lokalen Förderstufe von Jugend+Sport
-gefördert wird;
+1.* gemäss Nachwuchsförderkonzept des nationalen Sportverbandes wenigstens als Lokales Talent bei der Swiss Olympic Association registriert ist;
 2. an den Schultagen der Schulwoche wenigstens zehn Stunden trainiert;
 3. die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht
 für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
 b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte
-vom 20. Februar 20039 anerkannt ist.
+vom 20. Februar 20038 anerkannt ist.
 1
 
 2
@@ -176,23 +176,12 @@ besitzt;
 2. die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht
 für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
 b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte
-vom 20. Februar 200310 Kunst anerkannt ist.
+vom 20. Februar 20039 Kunst anerkannt ist.
 1
 
 Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der Vereinbarung anerkennen.
 2
 
-8
-9
-10
-
-http://www.swissolympic.ch/desktopdefault.aspx/tabid-3516/.
-sGS 211.83.
-sGS 211.83.
-
-3
-
-213.12
 Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom Bildungsdepartement im besonderen Fall festgesetzten Beitrag an das Schulgeld.
 3
 
@@ -204,7 +193,17 @@ Schule für Hochbegabte zu gestatten.
 
 2
 
+8
+9
+
 Es bestimmt den Beitrag der Schulgemeinde an das Schulgeld.
+
+sGS 211.83.
+sGS 211.83.
+
+3
+
+213.12
 
 IV. Disziplinarordnung
 Art. 12*
@@ -245,18 +244,22 @@ a) schriftliche Beanstandung an die Eltern auf Antrag des Lehrers. Er kann anord
 b) Ausschluss von einer mehrtägigen besonderen Veranstaltung;
 bbis) Ausschluss vom Unterricht bis drei Wochen. Er kann den Schüler sinnvoll beschäftigen lassen;
 c) Androhung des Ausschlusses von der Schule;
+d) Ausschluss von der Schule mit Benachrichtigung der Kindes- und Erwachsenenschutzbehörde und des Bildungsdepartementes.
 1
 
-4
-
-213.12
-d) Ausschluss von der Schule mit Benachrichtigung der Kindes- und Erwachsenenschutzbehörde und des Bildungsdepartementes.
 Anstelle einer Disziplinarmassnahme kann er den Schüler einer Kleinklasse mit
 einer beschränkten Aufenthaltszeit zuweisen. Das Verfahren richtet sich nach den
-Vorschriften des Volksschulgesetzes vom 13. Januar 198311 über die Zuweisung zur
+Vorschriften des Volksschulgesetzes vom 13. Januar 198310 über die Zuweisung zur
 Kleinklasse.
 2
 
+10
+
+4
+
+sGS 213.1.
+
+213.12
 Art. 13bis*
 
 Verfahren
@@ -278,7 +281,7 @@ Art. 13ter*
 b) Beaufsichtigung und Transport
 
 Wird der Schüler zu Arbeit ausserhalb der Unterrichtszeit verpflichtet, aus der
-Lektion oder aus der besonderen Veranstaltung weggewiesen oder für den laufenden Tag vom Unterricht ausgeschlossen, richten sich Beaufsichtigung und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983.12
+Lektion oder aus der besonderen Veranstaltung weggewiesen oder für den laufenden Tag vom Unterricht ausgeschlossen, richten sich Beaufsichtigung und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983.11
 1
 
 Art. 14*
@@ -304,6 +307,21 @@ Unterrichts vorsorgliche Massnahmen verfügen.
 
 Die Eltern werden so rasch als möglich angehört.
 
+V. Abwesenheit
+Art. 16
+
+(5.)
+
+Grundsätze
+
+Voraussehbare Abwesenheit bedarf der vorgängigen Bewilligung. Vorbehalten
+bleibt die Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes.12
+1
+
+2
+
+Nicht voraussehbare Abwesenheit ist durch die Eltern nachträglich zu begründen.
+
 11
 12
 
@@ -313,25 +331,9 @@ sGS 213.1.
 5
 
 213.12
-
-V. Abwesenheit
-Art. 16
-
-(5.)
-
-Grundsätze
-
-Voraussehbare Abwesenheit bedarf der vorgängigen Bewilligung. Vorbehalten
-bleibt die Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes.13
-1
-
-2
-
-Nicht voraussehbare Abwesenheit ist durch die Eltern nachträglich zu begründen.
-
 Der Schulrat regelt das Verfahren für:
 a) vorgängige Bewilligung von Abwesenheit;
-b) Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes;14
+b) Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes;13
 c) nachträgliche Begründung nicht voraussehbarer Abwesenheit.
 3
 
@@ -375,19 +377,10 @@ als drei Tage oder sechs Halbtage für schulfrei erklärt werden.
 Art. 20
 1
 
-Über die Ferien werden keine Hausaufgaben erteilt.
-
-13
-14
-
-6
-
 Hausaufgaben
 
-sGS 213.1.
-sGS 213.1.
+Über die Ferien werden keine Hausaufgaben erteilt.
 
-213.12
 Art. 21
 
 Besondere Veranstaltungen
@@ -400,7 +393,15 @@ Besondere Veranstaltungen können sich auf öffentliche Ruhetage erstrecken.
 
 Die Teilnahme ist an diesen Tagen freiwillig.
 
-VII. Eltern15
+13
+
+6
+
+sGS 213.1.
+
+213.12
+
+VII. Eltern14
 Art. 22
 1
 
@@ -436,27 +437,35 @@ Die Verpflichtung ist nicht übertragbar.
 VIII. Schlussbestimmungen
 Art. 24
 
-16
+15
 
 Art. 25
 
-17
+16
 
 Art. 26
 
-18
+17
 
 Art. 27
 
-19
+18
 
+Art. 28
+
+Vollzugsbeginn
+
+1
+
+(8.)
+
+Diese Verordnung wird ab 1. August 1996 angewendet.
+
+14
 15
 16
 17
 18
-19
-
-(8.)
 
 Art. 92 ff. VSG, sGS 213.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -467,28 +476,22 @@ Art. 92 ff. VSG, sGS 213.1.
 7
 
 213.12
-Art. 28
-1
 
-Vollzugsbeginn
-
-Diese Verordnung wird ab 1. August 1996 angewendet.
-
-Übergangsbestimmung des V. Nachtrags vom 30. Oktober 200720
+Übergangsbestimmung des V. Nachtrags vom 30. Oktober 200719
 II.
 Wer im Schuljahr 2007/08 das fünfte Altersjahr vollendet und den Kindergarten
 nicht besucht, besucht im Schuljahr 2008/09 nach der Wahl der Eltern das erste
 oder das zweite Schuljahr im Kindergarten.
 Wählen die Eltern das erste Schuljahr, besucht das Kind im Schuljahr 2009/10 das
 zweite Schuljahr im Kindergarten. Vorbehalten sind die Vorschriften über die Beförderung und das Überspringen einer Klasse.
-Übergangsbestimmung des VI. Nachtrags vom 13. Dezember 201121
+Übergangsbestimmung des VI. Nachtrags vom 13. Dezember 201120
 II.
 Schülern, denen der Besuch einer Sportschule nach der Verordnung über den
 Volksschulunterricht vom 11. Juni 1996 vor Erlass des VI. Nachtrags gestattet
 wurde und welche die Voraussetzungen nach Art. 11bis in der Fassung nach diesem Nachtrag nicht erfüllen, können den Schulbesuch nach bisherigem Recht abschliessen.
 
+19
 20
-21
 
 8
 
@@ -517,6 +520,7 @@ Gliederungstitel 3bis.
 Art. 11bis
 Art. 11bis
 Art. 11bis
+Art. 11bis, Abs. 1, a), 1.
 Art. 11ter
 Art. 11ter
 Art. 11ter
@@ -551,6 +555,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -589,6 +594,7 @@ nGS-Fundstelle
 42-7
 42-101
 47-68
+2018-004
 42-7
 42-101
 47-68
@@ -625,6 +631,7 @@ Erlassdatum
 19.12.2006
 30.10.2007
 13.12.2011
+05.12.2017
 19.12.2006
 30.10.2007
 13.12.2011
@@ -661,6 +668,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
@@ -717,6 +725,7 @@ Erlassdatum
 03.02.2015
 12.09.2017
 12.09.2017
+05.12.2017
 
 10
 
@@ -755,6 +764,7 @@ keine Angabe
 01.01.2015
 01.08.2017
 01.08.2017
+01.01.2018
 
 Bestimmung
 Erlass
@@ -791,6 +801,7 @@ Art. 10
 Art. 11
 Art. 4, Abs. 1, a)
 Art. 4, Abs. 2
+Art. 11bis, Abs. 1, a), 1.
 
 Änderungstyp
 Grunderlass
@@ -825,6 +836,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -863,3 +875,4 @@ nGS-Fundstelle
 2015-020
 2017-057
 2017-057
+2018-004
