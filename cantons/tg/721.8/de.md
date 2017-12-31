@@ -3,16 +3,16 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/86166/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "pdf"
 ---
 
 721.8
 
-Wassernutzungsgesetz
-vom 25. August 1999 (Stand 1. April 2016)
+Wassernutzungsgesetz (WNG)
+vom 25. August 1999 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -41,13 +41,13 @@ Oberflächengewässer
 Bett mit Uferböschung, Vorland und Damm einschliesslich des darin stehenden oder
 fliessenden Wassers, das darunter liegende Erdreich und die Luftsäule darüber.
 2 Das Gewässerbett besteht aus der dauernd oder regelmässig von Wasser überdeckten Landoberfläche; es reicht bis zum festgelegten Hochwasserprofil gemäss
-§ 22 Absatz 2 des Gesetzes über den Wasserbau1) einschliesslich Freibord.
+§ 36 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren1). *
 3 Der Kanton kann öffentliche Oberflächengewässer nach Massgabe der öffentlichen
 Interessen als selbständige Grundstücke ausscheiden.
 
 1)
 
-721.1
+RB 721.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -55,16 +55,16 @@ Interessen als selbständige Grundstücke ausscheiden.
 
 721.8
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 § 3
 Duldungspflichten
 1 Grundeigentümer haben jederzeit das schonende Befahren, Betreten oder vorübergehende Benützen ihrer Liegenschaften durch die zuständigen Organe des Kantons
 oder der Gemeinden sowie durch die von diesen Beauftragten zu dulden, soweit es
 für die Erfüllung der Aufgaben gemäss diesem Gesetz erforderlich ist.
-2 Entstehen Grundeigentümern durch Handlungen gemäss Absatz 1 Schäden, ist
-angemessener Ersatz zu leisten, wenn die verursachende Handlung nicht überwiegend dem unmittelbaren Schutz des betroffenen Eigentums diente oder zu dessen
-Nutzen erfolgte.
+2 Entstehen Grundeigentümern durch Handlungen gemäss Abs. 1 Schäden, ist angemessener Ersatz zu leisten, wenn die verursachende Handlung nicht überwiegend
+dem unmittelbaren Schutz des betroffenen Eigentums diente oder zu dessen Nutzen
+erfolgte.
 3 Die Benützung ist rechtzeitig anzuzeigen.
 4 Grundeigentümer haben die Einrichtung kleiner Messanlagen auf ihren Grundstücken zu dulden. Entsteht ihnen dadurch ein wesentlicher Nachteil, ist eine Entschädigung auszurichten.
 
@@ -83,8 +83,8 @@ Inhalt der Konzession oder Bewilligung
 1 Die Konzession oder Bewilligung bestimmt mindestens Umfang, Art und Dauer
 des Nutzungsrechtes, allfällige Auflagen und Bedingungen sowie die Verhältnisse
 und Verpflichtungen bei deren Beendigung.
-2 Der Mindestinhalt von Konzessionen zur Wasserkraftnutzung richtet sich nach dem
-Bundesgesetz über die Nutzbarmachung der Wasserkräfte 1).
+2 Der Mindestinhalt von Konzessionen zur Wasserkraftnutzung richtet sich nach
+dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte1).
 
 1)
 
@@ -92,15 +92,14 @@ Bundesgesetz über die Nutzbarmachung der Wasserkräfte 1).
 
 SR 721.80
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 721.8
 
 § 6
 Geltungsdauer
 1 Die Geltungsdauer richtet sich insbesondere nach dem öffentlichen Interesse an der
-Nutzung, ihrer voraussichtlichen Unbedenklichkeit innerhalb des wasserwirtschaftlichen Systems sowie nach dem Stand der Technik der Anlage und einer wirtschaftlich
-vertretbaren Amortisationsdauer.
+Nutzung, ihrer voraussichtlichen Unbedenklichkeit innerhalb des wasserwirtschaftlichen Systems sowie nach dem Stand der Technik der Anlage und einer wirtschaftlich vertretbaren Amortisationsdauer.
 § 7
 Erneuerung oder Änderung
 1 Für die Erneuerung oder die wesentliche Änderung einer Konzession oder Bewilligung gelten die Bestimmungen über die erstmalige Erteilung des Rechtes.
@@ -139,7 +138,7 @@ die Konzessionsnehmer vertraglich oder in einer Körperschaft zusammenschliessen
 
 721.8
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 Verträge oder Statuten sind der Konzessionsbehörde zur Genehmigung vorzulegen.
 Der Regierungsrat kann Mindestinhalte festlegen.
@@ -147,7 +146,8 @@ Der Regierungsrat kann Mindestinhalte festlegen.
 
 § 12
 Wasserknappheit
-1 Bei Wasserknappheit kann der Kanton die notwendigen Anordnungen erlassen. Dabei können bestehende Nutzungsrechte entschädigungslos beschränkt werden.
+1 Bei Wasserknappheit kann der Kanton die notwendigen Anordnungen erlassen.
+Dabei können bestehende Nutzungsrechte entschädigungslos beschränkt werden.
 2 Rechtsmittel gegen solche Anordnungen haben keine aufschiebende Wirkung. Die
 Rechtsmittelinstanz kann auf Gesuch die aufschiebende Wirkung erteilen, sofern die
 privaten Interessen offensichtlich überwiegen.
@@ -155,7 +155,7 @@ privaten Interessen offensichtlich überwiegen.
 2.2. Verfahren
 § 13
 Öffentliche Auflage
-1 Unter Vorbehalt der Absätze 3 und 4 legt die Gemeindebehörde am Ort der gelegenen Sache auf Anordnung der zuständigen Behörde Konzessions- oder Bewilligungsgesuche während mindestens 20 Tagen öffentlich auf und macht die Planauflage bekannt.
+1 Unter Vorbehalt von Abs. 3 und Abs. 4 legt die Gemeindebehörde am Ort der gelegenen Sache auf Anordnung der zuständigen Behörde Konzessions- oder Bewilligungsgesuche während mindestens 20 Tagen öffentlich auf und macht die Planauflage bekannt.
 2 Soweit möglich visiert der Gesuchsteller das Vorhaben während der Dauer der
 Planauflage.
 3 Ein Konzessions- oder Bewilligungsgesuch wird ohne Durchführung eines Auflage- und Einspracheverfahrens abgewiesen, wenn das Vorhaben offensichtlich gegen die öffentlichen Interessen verstösst.
@@ -169,7 +169,7 @@ Gesuches oder der Einsprache. Diese Rechtsfolgen sind in der Vorladung anzukünd
 
 4
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 721.8
 
@@ -178,7 +178,7 @@ Bewilligung von Bauten oder Anlagen
 1 Die Errichtung, Änderung oder Erweiterung von Bauten oder Anlagen, die für die
 Ausübung einer konzessions- oder bewilligungspflichtigen Nutzung erforderlich
 sind, bedarf einer Bewilligung des Kantons und wird ausschliesslich im Verfahren
-nach den §§ 13 und 14 beurteilt, wenn
+nach § 13 und § 14 beurteilt, wenn
 1.
 die Bauten oder Anlagen ganz oder teilweise innerhalb eines Oberflächengewässers gemäss § 2 liegen oder erstellt werden sollen oder
 2.
@@ -186,17 +186,19 @@ die für die Erteilung der Baubewilligung gemäss Planungs- und Baugesetz 1)
 zuständige Gemeindebehörde zustimmt.
 2 Die Bewilligung enthält insbesondere die Beurteilung nach:
 1.
-Artikel 21 und 22 Absatz 2 des Bundesgesetzes über den Natur- und Heimatschutz2);
+Art. 21 und Art. 22 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz2);
 2.
-Artikel 24 des Bundesgesetzes über die Raumplanung 3);
+Art. 24 des Bundesgesetzes über die Raumplanung3);
 3.
-Artikel 39 des Bundesgesetzes über den Gewässerschutz 4);
+Art. 39 des Bundesgesetzes über den Gewässerschutz4);
 4. * § 75 in Verbindung mit § 93 des Planungs- und Baugesetzes;
-5.
-§ 23 des Gesetzes über den Wasserbau5);
+5. * § 35 Abs. 2 und § 37 Abs. 1 des Gesetzes über den Wasserbau und den Schutz
+vor gravitativen Naturgefahren5);
 6.
-Artikel 8 des Bundesgesetzes über die Fischerei6).
+Art. 8 des Bundesgesetzes über die Fischerei6).
 3 Die betroffenen Gemeinden und die kantonalen Fachstellen sind vorgängig anzuhören.
+4 Mit der Beurteilung können Pflichtstrecken im Sinne von § 38 des Gesetzes über
+den Wasserbau und den Schutz vor gravitativen Naturgefahren festgelegt werden. *
 § 16
 Vorentscheid
 1 Über grundlegende Fragen der Nutzung von öffentlichem Wasser können bei der
@@ -212,34 +214,34 @@ höchstens fünf Jahre.
 5)
 6)
 
-700
+RB 700
 SR 451
 SR 700
 SR 814.20
-721.1
+RB 721.1
 SR 923.0
 
 5
 
 721.8
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 2.3. Gebühren
 § 17
 Verleihungsgebühren
 1 Für die Verleihung von Nutzungsrechten an öffentlichem Wasser erhebt die Konzessions- oder Bewilligungsbehörde für jedes volle Jahr der konzessionierten oder
 bewilligten Nutzungsdauer folgende Gebühren:
-1 * Fr. –.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trinkoder Brauchwasser;
+1 * Fr. 0.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als
+Trink- oder Brauchwasser;
 2.
-Fr. –.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und
-mit 150 kW und Fr. –.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
-3. * Fr. 3.50 bis Fr. 13.– pro m² der beanspruchten Bruttofläche für die räumliche
+Fr. 0.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und
+mit 150 kW und Fr. 0.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
+3. * Fr. 3.50 bis Fr. 13 pro m² der beanspruchten Bruttofläche für die räumliche
 Nutzung von Oberflächengewässern durch Bauten oder Anlagen;
-4. * Fr. 3.– pro m² der beanspruchten Bruttofläche für Bootsstationierungen und
-zugehörige Anlagen der Gemeinde;
-5. * Fr. 150.– pro Bojenplatz der Gemeinde.
-2 Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.–.
+4. * Fr. 3 pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde;
+5. * Fr. 150 pro Bojenplatz der Gemeinde.
+2 Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.
 3 Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach
 § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat 1) geschützt
 sind, werden lediglich Verfahrensgebühren erhoben. *
@@ -259,10 +261,10 @@ und das Wasser gegen Beiträge und Gebühren abgeben.
 
 6
 
-450.1
-700
+RB 450.1
+RB 700
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 721.8
 
@@ -280,7 +282,7 @@ Genehmigung des zuständigen Departementes des Regierungsrates.
 die Verordnung diese Aufgabe nicht anderen Stellen überträgt.
 § 21
 Weitere Trägerschaften
-1 Die Aufgaben der Gemeinden gemäss § 20 Absatz 1, 2 und 3 können durch Vertrag
+1 Die Aufgaben der Gemeinden gemäss § 20 Abs. 1 bis Abs. 3 können durch Vertrag
 anderen öffentlich-rechtlichen Körperschaften oder privaten Unternehmen übertragen werden. Die Verträge bedürfen der Genehmigung des Departementes.
 2 Mit der Genehmigung können privaten Unternehmen hoheitliche Befugnisse übertragen werden.
 § 22
@@ -303,13 +305,14 @@ Nachteil entsteht.
 
 721.8
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 § 24
 Finanzierung
-1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die Trä ger der Wasserversorgungen Beiträge und Gebühren.
+1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die
+Träger der Wasserversorgungen Beiträge und Gebühren.
 2 Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich
-nach den Bestimmungen des Planungs- und Baugesetzes 1).
+nach den Bestimmungen des Planungs- und Baugesetzes1).
 
 4. Räumliche Nutzung der Oberflächengewässer
 4.1. Allgemeines
@@ -331,7 +334,7 @@ Marktpreise der zu entnehmenden Materialart massgebend.
 § 27
 Neues Land und öffentlicher Grund
 1 Neu gewonnenes Land bleibt im Eigentum des Kantons.
-2 Soweit die Landgewinnung überwiegend im Interesse der Standortgemeinde erfolgte, ist die entsprechende Fläche der Gemeinde unter Wahrung allfälliger gesamt kantonaler Interessen zu Eigentum zu übertragen. Die Gemeinde trägt die Kosten
+2 Soweit die Landgewinnung überwiegend im Interesse der Standortgemeinde erfolgte, ist die entsprechende Fläche der Gemeinde unter Wahrung allfälliger gesamtkantonaler Interessen zu Eigentum zu übertragen. Die Gemeinde trägt die Kosten
 der Übertragung.
 3 Die durch Bauten und Anlagen beanspruchten Oberflächengewässer bleiben öffentlich.
 
@@ -339,9 +342,9 @@ der Übertragung.
 
 8
 
-700
+RB 700
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 721.8
 
@@ -362,35 +365,34 @@ der Gemeinde.
 3 Die Gemeinden regeln die Bootsstationierung auf ihrem Gebiet durch ein Reglement.
 § 29
 Konzessionsnehmer
-1 Konzessionen für Nutzungen gemäss § 25 Ziffer 1 werden nach Massgabe des
-Konzeptes gemäss § 28 in der Regel nur an Gemeinden erteilt.
+1 Konzessionen für Nutzungen gemäss § 25 Ziff. 1 werden nach Massgabe des Konzeptes gemäss § 28 in der Regel nur an Gemeinden erteilt.
 2 In Ausnahmefällen kann der Kanton für eine befristete Dauer Nutzungen ausserhalb des Konzeptes bewilligen, sofern dies im öffentlichen Interesse liegt.
 § 30
 Reglemente privater Konzessionsnehmer
 1 Private Konzessionsnehmer, welche Liegeplätze weitervergeben, haben ein Reglement über die Liegeplatzbenutzung und die Gebührenerhebung zu erstellen, das vom
 Konzessionsgeber zu genehmigen ist.
-2 Die Gebührenhöhe muss in einem angemessenen Verhältnis zu dem für die Erstel lung und den Betrieb der konzessionierten Anlagen erforderlichen Aufwand stehen.
+2 Die Gebührenhöhe muss in einem angemessenen Verhältnis zu dem für die Erstellung und den Betrieb der konzessionierten Anlagen erforderlichen Aufwand stehen.
 
 5. Straf-, Übergangs- und Schlussbestimmungen
 § 31
 Strafen
-1 Mit Haft oder Busse bis Fr. 20 000.– wird bestraft, wer vorsätzlich
+1 Mit Haft oder Busse bis Fr. 20'000 wird bestraft, wer vorsätzlich
 1.
 die Pflicht zur Einholung einer Konzession oder Bewilligung oder Bestimmungen von Konzessionen oder Bewilligungen verletzt,
 2.
 Anordnungen gemäss § 12 nicht befolgt.
 2 Bei Gewinnsucht ist die Höhe der Busse unbeschränkt.
-3 Bei Fahrlässigkeit ist die Strafe Busse bis Fr. 5 000.–.
+3 Bei Fahrlässigkeit ist die Strafe Busse bis Fr. 5'000.
 
 9
 
 721.8
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 Wer vorsätzlich die zuständigen Organe des Kantons oder der Gemeinden bei der
 Durchführung von Kontrollen oder Messungen behindert, wird mit Busse bis
-Fr. 1 000.– bestraft.
+Fr. 1'000 bestraft.
 4
 
 § 32
@@ -421,14 +423,17 @@ In Kraft gesetzt auf den 1. Januar 2000.
 
 721.8
 
-Wassernutzungsgesetz (WNG)
+WNG
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 § 1 Abs. 1, 4.
 § 1 Abs. 1, 4.
+§ 2 Abs. 2
 § 15 Abs. 2, 4.
+§ 15 Abs. 2, 5.
+§ 15 Abs. 4
 § 17 Abs. 1, 1
 § 17 Abs. 1, 3.
 § 17 Abs. 1, 4.
@@ -439,7 +444,10 @@ Beschluss
 25.08.1999
 27.03.2013
 18.11.2015
+19.04.2017
 21.12.2011
+19.04.2017
+19.04.2017
 22.04.2015
 22.04.2015
 22.04.2015
@@ -450,7 +458,10 @@ Inkrafttreten
 01.01.2000
 01.08.2013
 01.04.2016
+01.01.2018
 01.01.2013
+01.01.2018
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -465,6 +476,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 
@@ -472,7 +486,10 @@ Amtsblatt
 ABl. 35/1999
 14/2013
 48/2015
+17/2017
 1/2012
+17/2017
+17/2017
 18/2015
 18/2015
 18/2015
