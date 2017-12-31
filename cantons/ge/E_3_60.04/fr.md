@@ -1,22 +1,22 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2017"
+title: "Normes d’insaisissabilité pour l’année 2018"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/172462/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/172463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-Normes d’insaisissabilité pour l’année 2017
-(NI-2017)
+Normes d’insaisissabilité pour l’année 2018
+(NI-2018)
 
 E 3 60.04
 
 Tableau historique
-du 20 octobre 2016
-(Entrée en vigueur : 1 er janvier 2017)
+du 20 novembre 2017
+(Entrée en vigueur : 1 er janvier 2018)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon l’article 93 LP » établies le 1 er juillet 2009 par la Conférence des
@@ -25,7 +25,7 @@ indice de 103.4 points, compensant le renchérissement jusqu'à l'indice de 110 
 s'établit en-dessous de 95 points (BlSchK 2009 p. 192 et ss);
 vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2017 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2018 sont les suivantes :
 
 I. Montant de base mensuel
 Les frais pour l’alimentation, les vêtements et le linge y compris leur entretien, les soins corporels et de santé, l’entretien du logement, les assurances privées, les frais culturels ainsi
@@ -149,7 +149,7 @@ examen de toutes les circonstances.
 
 VII. Saisie des gains
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes normes sont aussi applicables par analogie.
-Genève, le 20 octobre 2016
+Genève, le 20 novembre 2017
 Chambre de surveillance des
 Offices des poursuites et des faillites
 La présidente : Valérie Laemmel-Juillard
@@ -160,12 +160,12 @@ Intitulé
 
 E 3 60.04
 
-Normes d'insaisissabilité pour l'année 2017
+Normes d'insaisissabilité pour l'année 2018
 
 Modification : néant
 
 Date d'adoption
-20.10.2016
+20.11.2017
 
 Entrée en vigueur
-01.01.2017
+01.01.2018
