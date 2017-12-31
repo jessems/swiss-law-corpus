@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/38130/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/38134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII A/1/1
 Gesetz über das Gesundheitswesen *
 (Gesundheitsgesetz, GesG)
-Vom 6. Mai 2007 (Stand 1. Januar 2017)
+Vom 6. Mai 2007 (Stand 1. Januar 2018)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -206,8 +206,7 @@ Gesundheitsförderung und Prävention
 
 1
 
-Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes der Bevölkerung. Die Prävention dient der Verhütung und der
-Früherkennung von Krankheiten und Gesundheitsgefährdungen.
+Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes der Bevölkerung. Die Prävention dient der Verhütung und der Früherkennung von Krankheiten und Gesundheitsgefährdungen.
 2
 Der Regierungsrat erlässt ein Konzept über Gesundheitsförderung und
 Prävention. Er kann Massnahmen zur Gesundheitsförderung und Prävention
@@ -264,10 +263,11 @@ Badewasser
 
 Die zuständige Verwaltungsbehörde prüft periodisch das Wasser in Badeanstalten und an allgemein zugänglichen Badestränden.
 2
-Sie ordnet geeignete Massnahmen an, wenn die erforderliche Badewasserqualität nicht eingehalten wird oder wenn die öffentliche Gesundheit auf andere Weise gefährdet ist.
+Sie ordnet geeignete Massnahmen an, wenn die erforderliche Badewasserqualität nicht eingehalten wird oder wenn die öffentliche Gesundheit auf
+andere Weise gefährdet ist.
 3
-Der Regierungsrat regelt die Einzelheiten. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung
-auf ausserkantonale Organe beschliessen. *
+Der Regierungsrat regelt die Einzelheiten. Er kann Vereinbarungen mit
+anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung auf ausserkantonale Organe beschliessen. *
 
 4. Einrichtungen der Gesundheitsversorgung
 4.1. Leistungen von Kanton und Gemeinden
@@ -309,9 +309,7 @@ Er kann die Führung des Spitalbetriebs auf juristische Personen des öffentlich
 4
 Die Rechtsbeziehungen zwischen Kantonsspital und Patienten unterstehen
 dem öffentlichen Recht. Die Haftung richtet sich nach dem Staatshaftungsgesetz; dies gilt auch bei Leistungen ausserhalb der Grundversorgung (Art.
-16 Abs. 4) und bei zugelassener ärztlicher Tätigkeit ausserhalb eines Anstellungsverhältnisses zum Kantonsspital. Wird das Kantonsspital oder die
-Führung des Betriebs auf eine Organisation des Privatrechts übertragen, so
-haftet dieselbe wie das Gemeinwesen. *
+16 Abs. 4) und bei zugelassener ärztlicher Tätigkeit ausserhalb eines Anstellungsverhältnisses zum Kantonsspital. Wird das Kantonsspital oder die Führung des Betriebs auf eine Organisation des Privatrechts übertragen, so haftet dieselbe wie das Gemeinwesen. *
 Art. 16b * Spitalverordnung
 1
 
@@ -385,8 +383,9 @@ Art. 22a * Wohnortnahe oder innovative Angebote und Versorgungsmodelle
 Um den Zugang der Bevölkerung zu versorgungspolitisch sinnvollen medizinischen Leistungen sicherzustellen, kann der Regierungsrat für innovative
 oder wohnortnahe ambulante Angebote beziehungsweise Versorgungsmodelle mit anderen Kantonen oder Dritten Vereinbarungen abschliessen.
 2
-Der Regierungsrat kann Beiträge an die ungedeckten Kosten für Leistungen gemäss Absatz 1 gewähren, sofern die Tarife die Kosten einer wirtschaftlichen Leistungserbringung nicht decken und die ungedeckten Kosten
-nicht durch Gewinne aus Zusatzleistungen gedeckt werden.
+Der Regierungsrat kann Beiträge an die ungedeckten Kosten für Leistungen gemäss Absatz 1 gewähren, sofern die Tarife die Kosten einer
+wirtschaftlichen Leistungserbringung nicht decken und die ungedeckten
+Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt werden.
 
 4.2. Gesundheitspolizeiliche Aufsicht
 Art. 23
@@ -421,11 +420,10 @@ VIII A/1/1
 Die Bewilligung wird erteilt, wenn die medizinische Betreuung sichergestellt ist, die Räumlichkeiten und Einrichtungen zweckmässig sind und eine
 einwandfreie Betriebsführung gewährleistet ist. *
 4
-Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Ein richtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und
+Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Einrichtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und
 Weiterbildungen zur Verfügung stellt.
 5
-Die Betriebsbewilligung wird entzogen, wenn eine der Bedingungen
-gemäss Absatz 3 nicht mehr erfüllt ist.
+Die Betriebsbewilligung wird entzogen, wenn eine der Bedingungen gemäss Absatz 3 nicht mehr erfüllt ist.
 6
 Der Regierungsrat regelt die Einzelheiten 1). Er kann weitere Einrichtungen
 der Gesundheitspflege der Bewilligungspflicht unterstellen, wenn dies zum
@@ -452,8 +450,8 @@ Bewilligungspflicht
 
 1
 
-Einer Berufsausübungsbewilligung des Departements bedarf, wer bei der
-selbstständigen Berufsausübung (Art. 30 Abs. 1):
+Einer Bewilligung des Departements bedarf, wer bei privatwirtschaftlicher
+Berufsausübung in eigener fachlicher Verantwortung (Art. 29 Abs. 1): *
 a.
 den Titel eines medizinischen Berufes gemäss Artikel 26 verwendet;
 b.
@@ -478,18 +476,15 @@ VIII A/1/1
 übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt
 oder behandelt.
 2
-Wer eine Tätigkeit gemäss Absatz 1 Buchstaben b-h in unselbstständigem
-Status (Art. 30 Abs. 2) ausübt, bedarf hierfür einer Bewilligung des Departementes, wenn:
-a.
-die Ausübung des betreffenden Berufes einen Hochschulabschluss
-auf Lizentiats- oder Masterstufe voraussetzt;
-b.
-die unselbstständige Tätigkeit länger als ein Jahr dauert und
-c.
-die unselbstständige Tätigkeit nicht in einer Einrichtung gemäss Artikel 23 erfolgt.
+Wer sonst ausserhalb einer Einrichtung gemäss Artikel 23 eine Tätigkeit
+gemäss Absatz 1 Buchstaben b–h ausübt, bedarf hierfür einer Bewilligung
+des Departementes, wenn: *
+a. * die Ausübung des betreffenden Berufes einen Hochschulabschluss
+auf Lizentiats- oder Masterstufe voraussetzt und
+b. * die Tätigkeit länger als ein Jahr dauert.
+c. * ……
 3
-Unselbstständige Tätigkeiten gemäss Absatz 2 von weniger als einem Jahr
-sind vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
+Tätigkeiten gemäss Absatz 2 von bis zu einem Jahr sind vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden. *
 h.
 
 Art. 26
@@ -520,8 +515,8 @@ einen guten Leumund hat;
 c.
 nicht an einer körperlichen oder geistigen Krankheit leidet, die ihr die
 Berufsausübung verunmöglicht;
-d.
-über eine geeignete Infrastruktur verfügt.
+d. * über eine geeignete Infrastruktur und
+e. * über ausreichende Kenntnisse der deutschen Sprache verfügt.
 2
 Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
 Namentlich kann sie zeitlich, örtlich oder fachlich beschränkt werden.
@@ -543,9 +538,8 @@ Bewilligungsvoraussetzungen bei universitären Medizinalberufen und beim Psychot
 1
 
 Die Bewilligung zur Ausübung eines universitären Medizinalberufes oder
-des Psychotherapieberufes wird unter den Voraussetzungen des eidgenössischen Medizinalberufegesetzes respektive des eidgenössischen Psychologieberufegesetzes erteilt, sofern die gesuchstellende Person im Besitze
-des Schweizer Bürgerrechts oder des Niederlassungsrechts in der Schweiz
-ist. *
+des Psychotherapieberufes wird unter den Voraussetzungen des eidgenössischen Medizinalberufegesetzes respektive des eidgenössischen Psychologieberufegesetzes erteilt, sofern die gesuchstellende Person im Besitze des
+Schweizer Bürgerrechts oder des Niederlassungsrechts in der Schweiz ist. *
 2
 Ausländern ohne Niederlassungsrecht in der Schweiz kann unter den gleichen fachlichen Voraussetzungen die Berufsausübungsbewilligung erteilt
 werden, wenn die Gesundheitsversorgung nicht durch Inhaber von Bewilligungen gemäss Absatz 1 sichergestellt werden kann. Vorbehalten bleiben
@@ -557,32 +551,26 @@ Das Departement kann bei Vorliegen besonderer Umstände Ausnahmebewilligungen er
 5.2. Berufsausübung
 Art. 29
 
-Persönliche Berufsausübung
+Privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung; Stellvertretung *
 
 1
 
-Der Inhaber der Bewilligung hat die bewilligte Tätigkeit persönlich und
-grundsätzlich unmittelbar am Patienten auszuüben. Er darf nur solche Tätigkeiten ausüben, für die er die Bewilligung erhalten hat.
+Privatwirtschaftlich in eigener fachlicher Verantwortung übt den Beruf aus,
+wer einer privaten Erwerbstätigkeit nachgeht, ohne einer weisungsbefugten
+Aufsicht unterstellt zu sein. *
 2
-Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die
-Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
-Art. 30
-1
-
-Selbstständige und unselbstständige Tätigkeit
-
-Selbstständig übt den Beruf aus, wer für Leistungen einer Praxis, einer
-Apotheke oder eines ähnlichen Betriebes Verantwortung trägt. Ausgenommen sind Einrichtungen gemäss Artikel 23.
-2
-Unselbstständig übt den Beruf aus, wer unter Aufsicht und Verantwortung
-einer Person gemäss Absatz 1 arbeitet. Die unselbstständig Tätigen müssen
-über eine ihrem Aufgabenkreis entsprechende fachliche Ausbildung verfügen.
+Personen gemäss Absatz 1 haben die bewilligte Tätigkeit persönlich und
+grundsätzlich unmittelbar am Patienten auszuüben. Sie dürfen nur solche
+Tätigkeiten ausüben, für die sie die Bewilligung erhalten haben und nur jene
+Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt sind
+und die nicht ihre persönliche Berufsausübung erfordern. *
 3
-Selbstständig Tätige dürfen nur Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt sind und die nicht ihre persönliche Berufsausübung erfordern.
+Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die
+Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden. *
+Art. 30 *
 
-10
+……
 
-VIII A/1/1
 Art. 31
 
 Pflichten im Allgemeinen
@@ -598,12 +586,19 @@ c.
 die erforderliche Weiter- und Fortbildung zu betreiben;
 d.
 nach Massgabe der Artikel 40 ff. die Rechte der Patienten zu achten;
+10
+
+VIII A/1/1
 e.
+
 sich an die Grenzen ihrer Kompetenzen zu halten.
+
 Art. 31a * Berufspflichten gemäss Medizinal- und Psychologieberufegesetz; Anwendung auf die Berufsausübung gemäss Artikel 25 Absatz 2 *
 1
 
-Die Bestimmungen der eidgenössischen Gesetzgebung über die Berufspflichten bleiben vorbehalten. Sie gelangen sinngemäss auch für jene Personen zur Anwendung, die ihren Beruf gemäss Artikel 25 Absatz 2 ausüben. *
+Die Bestimmungen der eidgenössischen Gesetzgebung über die
+Berufspflichten bleiben vorbehalten. Sie gelangen sinngemäss auch für jene
+Personen zur Anwendung, die ihren Beruf gemäss Artikel 25 Absatz 2 ausüben. *
 Art. 32
 
 Aufzeichnungspflicht
@@ -626,8 +621,7 @@ ausgehändigt oder an eine von ihnen bezeichnete Person mit einer Berufsausübun
 Stirbt eine Person mit einer Berufsausübungsbewilligung, so gelangen die
 von ihr geführten Dossiers unter die Verantwortung des Kantonsarztes.
 6
-Die Absätze 1–4 gelten für Einrichtungen gemäss Artikel 23 Absatz 1
-sinngemäss. *
+Die Absätze 1–4 gelten für Einrichtungen gemäss Artikel 23 Absatz 1 sinngemäss. *
 Art. 33
 
 Beistandspflicht
@@ -637,12 +631,7 @@ Beistandspflicht
 Ärzte haben in dringenden Fällen Beistand zu leisten, sofern damit Leben
 gerettet oder schwere körperliche Leiden gelindert werden können. Darüber
 hinaus besteht keine Verpflichtung zur Annahme von Patienten.
-
-11
-
-VIII A/1/1
 2
-
 Bewilligungsinhaber gemäss Artikel 25 Absatz 1, die ambulante ärztliche
 Versorgung anbieten, sind zu Hausbesuchen verpflichtet, soweit den Patienten das Aufsuchen der Praxis aus medizinischen Gründen nicht zumutbar
 ist. *
@@ -651,15 +640,16 @@ Bei besonderen Vorkommnissen, wie Katastrophen und Notlagen, kann
 das Departement oder die den Ersteinsatz leitende Stelle die Angehörigen
 sämtlicher Berufe im Gesundheitswesen sowie die Mitarbeiter der Einrichtungen der Gesundheitsversorgung gemäss Artikel 23 so lange zum Einsatz
 verpflichten, bis die medizinische Versorgung sichergestellt ist.
+11
+
+VIII A/1/1
 Art. 34
 
 Notfalldienst
 
 1
 
-Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und
-Zahnärzte gemäss Artikel 25 Absatz 1 sind grundsätzlich zum Notfalldienst
-verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind. *
+Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte gemäss Artikel 25 Absatz 1 sind grundsätzlich zum Notfalldienst verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind. *
 2
 Die Pflichtigen sorgen gemeinsam für eine zweckmässige Organisation des
 Notfalldienstes; sie können Ausnahmen von der Notfalldienstpflicht vorsehen.
@@ -689,10 +679,7 @@ Art. 34b * Ärztliche Notfalldienstorganisation
 Die kantonale Standesorganisation organisiert den Notfalldienst für sämtliche Ärztinnen und Ärzte. Sie regelt insbesondere
 a.
 die Zusammenarbeit mit dem Kantonsspital und
-
-12
-
-VIII A/1/1
+b.
 die Rechte und Pflichten der Notfalldienstpflichtigen in Übereinstimmung mit diesem Gesetz und den übrigen anwendbaren Normen.
 2
 Sie entscheidet über die Befreiung der Notfalldienstpflicht sowie die Höhe
@@ -701,8 +688,10 @@ und Verwendung der Ersatzabgabe. Sie regelt die Einzelheiten.
 Ärztinnen und Ärzte, die nicht Mitglied der Standesorganisation sind, steht
 in Fragen des Notfalldienstes ein gleiches Stimmrecht wie den Mitgliedern
 zu.
-b.
 
+12
+
+VIII A/1/1
 Art. 35
 
 Anzeigepflicht und Anzeigerecht
@@ -730,7 +719,8 @@ Weitere Bestimmungen
 
 1
 
-Der Regierungsrat kann weitere Bestimmungen über die Ausübung von Berufen im Gesundheitswesen erlassen, die nach diesem Gesetz bewilligungspflichtig sind. Insbesondere kann er Tätigkeitsbereiche, fachliche Anforderungen und Pflichten im Sinne dieses Gesetzes näher regeln.
+Der Regierungsrat kann weitere Bestimmungen über die Ausübung von
+Berufen im Gesundheitswesen erlassen, die nach diesem Gesetz bewilligungspflichtig sind. Insbesondere kann er Tätigkeitsbereiche, fachliche Anforderungen und Pflichten im Sinne dieses Gesetzes näher regeln.
 2
 Er kann zu diesem Zweck interkantonalen Vereinbarungen beitreten oder
 Regelungen schweizerischer oder kantonaler Fachorganisationen für verbindlich erklären.
@@ -744,9 +734,6 @@ Der Regierungsrat kann Vorschriften über die hygienischen Anforderungen
 an gewerbsmässige Körper- und Schönheitspflege, an die Ausübung nicht
 bewilligungspflichtiger Berufe des Gesundheitswesens und ähnliche Tätigkeiten erlassen.
 
-13
-
-VIII A/1/1
 5.3. Erlöschen der Bewilligung, Bewilligungsentzug und
 Berufsausübungsverbot
 Art. 38
@@ -760,6 +747,10 @@ Bei vorübergehender Einstellung der Tätigkeit erlischt sie nach fünf Jahren.
 2
 Stellt ein Bewilligungsinhaber seine Tätigkeit ganz oder vorübergehend ein,
 hat er dies dem Departement zu melden.
+
+13
+
+VIII A/1/1
 Art. 39
 
 Voraussetzungen des Bewilligungsentzugs und des Berufsausübungsverbots
@@ -806,14 +797,8 @@ Grundsatz
 Die Patienten haben Anrecht auf Information, Selbstbestimmung sowie auf
 persönliche Freiheit und Würde.
 2
-Vorbehalten bleiben die Zwangsmassnahmen, die dieses Gesetz oder andere Gesetze ausdrücklich vorsehen.
-1)
-
-14
-
-GS VIII E/21/3
-
-VIII A/1/1
+Vorbehalten bleiben die Zwangsmassnahmen, die dieses Gesetz oder
+andere Gesetze ausdrücklich vorsehen.
 Art. 42
 
 Aufklärung
@@ -830,6 +815,13 @@ b.
 die Art, den Zweck, die Risiken und die Alternativen der in Frage kommenden diagnostischen oder therapeutischen Massnahmen;
 c.
 die Folgen einer Unterlassung derartiger Massnahmen;
+1)
+
+14
+
+GS VIII E/21/3
+
+VIII A/1/1
 d.
 die Übernahme der Kosten durch die Versicherung.
 3
@@ -863,8 +855,7 @@ Geheimhaltung
 
 1
 
-Dritten darf Auskunft über gesundheitliche Belange der Patienten
-grundsätzlich nur mit deren Einwilligung erteilt werden.
+Dritten darf Auskunft über gesundheitliche Belange der Patienten grundsätzlich nur mit deren Einwilligung erteilt werden.
 2
 Sofern aus den Umständen nicht auf einen Geheimhaltungswillen des Patienten geschlossen werden muss, wird die Einwilligung vermutet für
 a.
@@ -872,12 +863,9 @@ Auskünfte an die nächsten Bezugspersonen und die gesetzliche Vertretung;
 b.
 medizinisch notwendige Auskünfte an Personen, die zuweisen, mitbehandeln, nachbehandeln oder an der Therapie beteiligt sind.
 3
-Die Auskunftserteilung ist zulässig, wenn die vorgesetzte Verwaltungsbehörde einer Einrichtung der Gesundheitsversorgung oder das Departement die schriftliche Einwilligung erteilt. *
-15
-
-VIII A/1/1
+Die Auskunftserteilung ist zulässig, wenn die vorgesetzte Verwaltungsbehörde einer Einrichtung der Gesundheitsversorgung oder das Departement
+die schriftliche Einwilligung erteilt. *
 4
-
 Vorbehalten bleiben gesetzliche Bestimmungen betreffend Anzeige-,
 Melde- und Zeugnispflichten oder -rechte.
 Art. 45
@@ -888,7 +876,12 @@ Zustimmung zur Behandlung im Allgemeinen
 
 Sämtliche medizinischen und pflegerischen Massnahmen, insbesondere
 körperliche Eingriffe, Untersuchungen und Behandlungen bedürfen der Zustimmung des urteilsfähigen Patienten oder der Zustimmung gemäss Artikel 46.
+
+15
+
+VIII A/1/1
 2
+
 Auf die Zustimmung kann verzichtet werden, wenn Gefahr droht, eine solche nicht mehr rechtzeitig zu erhalten.
 3
 Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille des Patienten
@@ -899,7 +892,7 @@ Zustimmung zur Behandlung bei nicht urteilsfähigen Patienten
 
 1
 
-Ist der Patient nicht urteilsfähig, so bedarf es für Massnahmen gemäss Ar tikel 45 Absatz 1 der Zustimmung des gesetzlichen Vertreters. Verweigert
+Ist der Patient nicht urteilsfähig, so bedarf es für Massnahmen gemäss Artikel 45 Absatz 1 der Zustimmung des gesetzlichen Vertreters. Verweigert
 dieser die Zustimmung, so kann die behandelnde Person an die KESB gelangen, die über die Zustimmung entscheidet. *
 2
 Haben nicht urteilsfähige Patienten keine gesetzliche Vertretung, entschei den die behandelnden Ärzte in deren Interesse und entsprechend deren
@@ -910,7 +903,7 @@ Ablehnung von medizinischen Massnahmen; Patientenverfügung
 
 1
 
-Lehnen Patienten, die gesetzliche Vertretung oder die KESB eine medizini sche Massnahme ab, so haben sie dies auf Verlangen der behandelnden
+Lehnen Patienten, die gesetzliche Vertretung oder die KESB eine medizinische Massnahme ab, so haben sie dies auf Verlangen der behandelnden
 Person schriftlich zu bestätigen. *
 2
 Eine vom Patienten verfasste Verfügung, mit welcher lebensverlängernde
@@ -918,21 +911,17 @@ Massnahmen abgelehnt werden, ist grundsätzlich verbindlich.
 3
 Die Patientenverfügung ist unbeachtlich, soweit Anordnungen mit geltendem Recht unvereinbar sind oder soweit konkrete Anhaltspunkte dafür bestehen, dass Anordnungen nicht mehr dem Willen des Patienten entsprechen.
 Art. 48
-1
 
 Eintritt in eine psychiatrische Klinik
 
+1
+
 Der freiwillige Eintritt in eine Klinik für psychisch Kranke bedarf eines ärztlichen Zeugnisses und der Zustimmung des Patienten, oder, wenn dieser zur
 Erteilung nicht in der Lage ist, des gesetzlichen Vertreters.
-
-16
-
-VIII A/1/1
 Art. 49
+1
 
 Fürsorgerische Unterbringung und Zwangsbehandlung *
-
-1
 
 Zwangsmassnahmen im Sinne dieses Gesetzes sind Massnahmen, die gegen den Willen oder gegen den Widerstand der betroffenen Person erfolgen.
 2
@@ -947,6 +936,9 @@ b.
 Ausgangslimitierung;
 c.
 Isolierung;
+16
+
+VIII A/1/1
 d.
 Anbindung;
 e.
@@ -968,7 +960,6 @@ Sterben
 1
 
 Sterbende haben Anrecht auf angemessene Behandlung und Begleitung.
-2
 Den nächsten Bezugspersonen werden eine würdevolle Sterbebegleitung
 und ein würdevolles Abschiednehmen von Verstorbenen ermöglicht.
 3
@@ -976,6 +967,8 @@ Die bewilligungspflichtigen Einrichtungen der Gesundheitsversorgung
 (Art. 23), welche Sterbende betreuen, schaffen die Bedingungen für ein Sterben in Ruhe und für die Begleitung von Sterbenden. Sie sind verpflichtet,
 eine Behandlung, Pflege und Betreuung anzubieten, die nicht Heilung,
 sondern umfassende Linderung nach dem jeweiligen Stand der Erkenntnisse zum Ziel haben. *
+2
+
 Art. 51
 
 Obduktion
@@ -992,18 +985,17 @@ ohne Zustimmung anordnen, insbesondere wenn Verdacht auf eine übertragbare Kran
 …… *
 4
 Die gesetzliche Vertretung und die nächsten Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
+Art. 51a * Transplantationen von Organen, Gewebe und Zellen
+1
+
+Das Departement ernennt einen lokalen Koordinator am Kantonsspital gemäss Artikel 56 Absatz 3 des eidgenössischen Transplantationsgesetzes.
+2
+Der Regierungsrat bezeichnet die unabhängige Instanz, die zuständig ist,
+ausnahmsweise der Entnahme von regenerierbarem Gewebe oder regenerierbaren Zellen von minderjährigen oder urteilsunfähigen Personen zuzustimmen. Er regelt das Verfahren.
 
 17
 
 VIII A/1/1
-Art. 51a * Transplantationen von Organen, Gewebe und Zellen
-1
-
-Das Departement ernennt einen lokalen Koordinator am Kantonsspital
-gemäss Artikel 56 Absatz 3 des eidgenössischen Transplantationsgesetzes.
-2
-Der Regierungsrat bezeichnet die unabhängige Instanz, die zuständig ist,
-ausnahmsweise der Entnahme von regenerierbarem Gewebe oder regenerierbaren Zellen von minderjährigen oder urteilsunfähigen Personen zuzustimmen. Er regelt das Verfahren.
 Art. 52
 
 Kommissionen
@@ -1048,13 +1040,6 @@ Art. 57 *
 
 ……
 
-1)
-
-18
-
-GS VIII A/4/1
-
-VIII A/1/1
 8. Bestattungswesen
 Art. 58
 
@@ -1070,9 +1055,15 @@ Die Benutzung der Friedhöfe steht den Angehörigen aller Glaubensrichtungen off
 3
 Die Bestattungskosten gehen zulasten der Gemeinde, falls die Nachlassenschaft nachweislich nicht in der Lage ist, für die Kosten aufzukommen. *
 Art. 59 *
+1)
+
+18
 
 ……
 
+GS VIII A/4/1
+
+VIII A/1/1
 Art. 60 *
 
 ……
@@ -1111,15 +1102,7 @@ Rechtsschutz
 
 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Absätze
 nach dem Verwaltungsrechtspflegegesetz 1).
-1)
-
-GS III G/1
-
-19
-
-VIII A/1/1
 2
-
 Wird der Spitalbetrieb durch eine öffentlich-rechtliche Organisation geführt, kann gegen Rechnungsstellungen des Kantonsspitals beim zuständigen Spitalorgan Einsprache erhoben werden. *
 3
 Wird der Spitalbetrieb durch eine juristische Person des Privatrechts geführt, entscheidet das Departement über Streitigkeiten zwischen Spitalbetreiberin und Patienten. Der Entscheid des Departements unterliegt unmittelbar der Beschwerde an das Verwaltungsgericht. Das Beschwerderecht
@@ -1127,7 +1110,16 @@ steht auch der Spitalbetreiberin zu. *
 3bis
 Gegen Entscheide der Standesorganisation über die Befreiung von der
 Notfalldienstpflicht und die Leistung von Ersatzabgaben kann beim Departement Beschwerde erhoben werden. *
+
+1)
+
+GS III G/1
+
+19
+
+VIII A/1/1
 4
+
 Gegen die Anordnung von Zwangsmassnahmen gemäss Artikel 49 kann
 unmittelbar Beschwerde beim Verwaltungsgericht erhoben werden. Bei notfallmässig durchgeführten Zwangsmassnahmen kann mittels Beschwerde
 die nachträgliche Überprüfung durch das Verwaltungsgericht verlangt werden; die Beschwerdefrist beginnt nach Wegfall der Zwangsmassnahme zu
@@ -1150,8 +1142,7 @@ der Beschluss der Landsgemeinde vom 5. Mai 1918 über die Unentgeltlichkeit des 
 c.
 das Gesetz vom 5. Mai 1957 über die Änderung des Gesetzes betreffend Errichtung einer kantonalen Irrenanstalt;
 d.
-der Beschluss der Landsgemeinde vom 2. Mai 1965 über die
-Gewährung von Ruhegehältern an Hebammen;
+der Beschluss der Landsgemeinde vom 2. Mai 1965 über die Gewährung von Ruhegehältern an Hebammen;
 e.
 die Vollziehungsverordnung vom 28. März 1989 zur Verordnung des
 Bundesrates über den Handel mit Wein.
@@ -1160,25 +1151,23 @@ Die übrigen Erlasse betreffend das Gesundheitswesen gelten bis zu ihrer
 formellen Aufhebung oder ihrer Anpassung weiter, soweit sie mit diesem
 Gesetz nicht in Widerspruch stehen.
 Art. 65
-1
 
 Inkrafttreten
+
+1
 
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es
 gestaffelt in Kraft setzen.
 
-20
-
-VIII A/1/1
 Datum des Inkrafttretens:1) 1. Juli 2008; bereits per 1. Januar 2008 die Bestimmungen über die Patientenrechte (Art. 40–52); erst per 1. Januar 2011
 die Bestimmungen über die Spitex (Art. 5 Bst. c, 19), bis zu diesem Datum
 bleiben die Artikel 31a–31c bisher in Kraft.
 
 1)
 
-B des RR vom 18. Dezember 2007
+20
 
-21
+B des RR vom 18. Dezember 2007
 
 VIII A/1/1
 
@@ -1563,7 +1552,7 @@ eingefügt
 
 SBE 2014 28
 
-22
+21
 
 VIII A/1/1
 Beschluss
@@ -1986,7 +1975,7 @@ geändert
 
 SBE 2014 28
 
-23
+22
 
 VIII A/1/1
 Beschluss
@@ -2139,6 +2128,136 @@ aufgehoben
 
 SBE 2014 29
 
+04.05.2014
+
+01.01.2018
+
+Art. 25 Abs. 1
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 25 Abs. 2
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 25 Abs. 2, a.
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 25 Abs. 2, b.
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 25 Abs. 2, c.
+
+aufgehoben
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 25 Abs. 3
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 27 Abs. 1, d.
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 27 Abs. 1, e.
+
+eingefügt
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 29
+
+Sachüberschrift geänd.
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 29 Abs. 1
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 29 Abs. 2
+
+geändert
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 29 Abs. 3
+
+eingefügt
+
+SBE 2017 33
+
+04.05.2014
+
+01.01.2018
+
+Art. 30
+
+aufgehoben
+
+SBE 2017 33
+
 01.05.2016
 
 01.01.2017
@@ -2159,7 +2278,7 @@ geändert
 
 SBE 2016 14
 
-24
+23
 
 VIII A/1/1
 
@@ -2544,7 +2663,7 @@ geändert
 
 SBE 2014 29
 
-25
+24
 
 VIII A/1/1
 Element
@@ -2607,6 +2726,86 @@ geändert
 
 SBE 2014 28
 
+Art. 25 Abs. 1
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 25 Abs. 2
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 25 Abs. 2, a.
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 25 Abs. 2, b.
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 25 Abs. 2, c.
+
+04.05.2014
+
+01.01.2018
+
+aufgehoben
+
+SBE 2017 33
+
+Art. 25 Abs. 3
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 27 Abs. 1, d.
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 27 Abs. 1, e.
+
+04.05.2014
+
+01.01.2018
+
+eingefügt
+
+SBE 2017 33
+
 Art. 28
 
 03.05.2009
@@ -2646,6 +2845,56 @@ Art. 28 Abs. 1
 geändert
 
 SBE 2014 28
+
+Art. 29
+
+04.05.2014
+
+01.01.2018
+
+Sachüberschrift geänd.
+
+SBE 2017 33
+
+Art. 29 Abs. 1
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 29 Abs. 2
+
+04.05.2014
+
+01.01.2018
+
+geändert
+
+SBE 2017 33
+
+Art. 29 Abs. 3
+
+04.05.2014
+
+01.01.2018
+
+eingefügt
+
+SBE 2017 33
+
+Art. 30
+
+04.05.2014
+
+01.01.2018
+
+aufgehoben
+
+SBE 2017 33
 
 Art. 31a
 
@@ -2837,6 +3086,19 @@ geändert
 
 SBE XII/4 282
 
+25
+
+VIII A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 47 Abs. 1
 
 06.05.2012
@@ -2966,19 +3228,6 @@ Art. 53 Abs. 1
 geändert
 
 SBE 2014 28
-
-26
-
-VIII A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 55
 
@@ -3140,4 +3389,4 @@ geändert
 
 SBE XI/3 185
 
-27
+26
