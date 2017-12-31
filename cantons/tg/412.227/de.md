@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.227"
 title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/861/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/1475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18558"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF
 
-vom 30.08.2010 (Stand 01.08.2012)
+vom 30.08.2010 (Stand 01.01.2018)
 
 # 1. Allgemeines
 
@@ -31,9 +31,11 @@ vom 30.08.2010 (Stand 01.08.2012)
 
 <sup>4</sup> Die Ausbildung kann in Teilzeit absolviert werden.
 
-###### § 3 \* Beginn
+###### § 3 \* Organisation \*
 
-<sup>1</sup> Die Ausbildung beginnt jeweils im September.
+<sup>1</sup> Die Ausbildung beginnt jeweils im September und verläuft in Blockkursen während drei beziehungsweise sechs Monaten. \*
+
+<sup>2</sup> Der Betrieb läuft ganzjährig, mit Ausnahme der unterrichtsfreien Kalenderwochen 1, 11, 37 und 52. \*
 
 ###### § 4 \* Ausbildungsvereinbarung
 
@@ -195,6 +197,9 @@ ABl. 36/2010
 | § 1 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 2 Abs. 2 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 3 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
+| § 3 | 08.12.2017 | 01.01.2018 | Titel geändert | 50/2017 |
+| § 3 Abs. 1 | 08.12.2017 | 01.01.2018 | geändert | 50/2017 |
+| § 3 Abs. 2 | 08.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
 | § 4 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 7 Abs. 1, 1. | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 11 Abs. 2 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
