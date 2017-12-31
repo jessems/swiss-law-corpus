@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Bundesgesetz vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer (UIDG)"
 short: "UIDG"
 lang: "de"
-version: "2017-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20171015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20171015-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 431.03
 
 (UIDG)
-vom 18. Juni 2010 (Stand am 15. Oktober 2017)
+vom 18. Juni 2010 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 59 Absatz 4, 61 Absatz 4, 65 Absatz 2, 77 Absatz 2,
@@ -119,7 +119,7 @@ zur Aufgabenerfüllung identifiziert werden müssen;
 
 f.
 
-UID-Register: zentrales Register aller UID-Einheiten und Administrativeinheiten;
+UID-Register: zentrales Register aller UID-Einheiten und Administrativeinheiten.
 
 g.4 LEI: einheitliche, nichtsprechende Nummer gemäss den Vorgaben des
 «Global Legal Entity Identifier System» (GLEIS), die eine UID-Einheit so-
@@ -192,7 +192,7 @@ Kernmerkmale:
 2. Name, Firma oder Bezeichnung und Adresse,
 3. Status des Eintrags im Handelsregister,
 4. Status des Eintrags im Mehrwertsteuerregister mit Beginn und Ende der
-Mehrwertsteuerpflicht;
+Mehrwertsteuerpflicht,
 5.5 LEI zu einer UID-Einheit und Status des Eintrags im Register der Stiftung «Global Legal Entity Identifier Foundation» (GLEIF-Register);
 
 Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
@@ -220,12 +220,25 @@ das UID-Register.
 rung der Administrativeinheiten erforderlich sind.
 4 Der Bundesrat bezeichnet die Zusatz- und Systemmerkmale der UID-Einheiten.
 
+Art. 6a6
+
+Personenidentifikator im UID-Register
+
+1 Das BFS kann die Versichertennummer der AHV nach Artikel 50c des Bundes-
+
+gesetzes vom 20. Dezember 19467 über die Alters- und Hinterlassenenversicherung
+systematisch verwenden, wenn dies zur Identifizierung von natürlichen Personen im
+UID-Register erforderlich ist.
+2 Es kann die Versichertennummer UID-Stellen, welche die Versichertennummer
+ebenfalls systematisch verwenden dürfen, bekannt geben, wenn die Bekanntgabe zur
+Identifizierung der betroffenen Person im Register erforderlich ist.
+
 Art. 7
 
 Rechtswirkung der UID
 
 Die UID entfaltet keine Wirkungen nach dem Bundesgesetz vom 19. Dezember
-20036 über die elektronische Signatur.
+20038 über die elektronische Signatur.
 Art. 8
 
 Beschaffung, Aktualisierung und Verwendung der UID-Daten
@@ -234,7 +247,7 @@ Beschaffung, Aktualisierung und Verwendung der UID-Daten
 
 a.
 
-erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19927;
+erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19929;
 
 b.
 
@@ -246,7 +259,26 @@ Stellen die Aktualisierungen in geeigneter Form zugänglich.
 3 Es kann die UID-Daten zur Nachführung des Betriebs- und Unternehmensregisters
 
 verwenden.
+
+6
+7
+8
+9
+
+4
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 3575; BBl 2015 2615).
+SR 831.10
+[AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das
+BG vom 18. März 2016 (SR 943.03).
+SR 431.01
+
+Unternehmens-Identifikationsnummer. BG
+
 Art. 9
+
+431.03
 
 Meldung und Berichtigung von UID-Daten
 
@@ -270,21 +302,7 @@ die Beendigung der wirtschaftlichen Tätigkeit einer UID-Einheit.
 
 Bundesrat kann weitere UID-Stellen bestimmen, deren Daten unverändert
 übernommen werden.
-
-6
-7
-
-4
-
-[AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das
-BG vom 18. März 2016 (SR 943.03).
-SR 431.01
-
-Unternehmens-Identifikationsnummer. BG
-
 Art. 10
-
-431.03
 
 Administrativnummer
 
@@ -299,7 +317,7 @@ nur den UID-Stellen zugänglich, die sie zur Aufgabenerfüllung benötigen.
 und bezeichnet die zur Identifizierung der Administrativeinheiten erforderlichen
 Merkmale.
 
-2a. Abschnitt:8 LEI
+2a. Abschnitt:10 LEI
 Art. 10a
 
 Zuweisung der LEI
@@ -319,6 +337,18 @@ Art. 10c
 Kosten
 
 1 Die Zuweisung und die Erneuerung der LEI sind kostenpflichtig.
+
+10
+
+Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
+(AS 2017 5155; BBl 2017 1).
+
+5
+
+431.03
+
+Statistik
+
 2 Das BFS erbringt seine Dienstleistungen auf der Grundlage einer Kosten- und
 
 Leistungsrechnung; die Preise müssen kostendeckend sein.
@@ -337,18 +367,6 @@ einzelnen UID-Einheiten.
 2 Der Bundesrat kann die UID ohne weitere Merkmale für Sammelabfragen öffent-
 
 lich zugänglich machen. Er regelt die Modalitäten der Abfrage.
-
-8
-
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
-(AS 2017 5155; BBl 2017 1).
-
-5
-
-431.03
-
-Statistik
-
 3 Die Daten zu den Kernmerkmalen einer UID-Einheit werden nur mit deren Einwil-
 
 ligung veröffentlicht, soweit keine andere bundesgesetzliche Regelung die Veröffentlichung vorschreibt.
@@ -356,6 +374,7 @@ ligung veröffentlicht, soweit keine andere bundesgesetzliche Regelung die Verö
 
 werden.
 5 Daten zu den Systemmerkmalen sind nur dem BFS zugänglich.
+6 Die Versichertennummer der AHV ist nicht öffentlich.11
 
 Art. 12
 
@@ -382,6 +401,17 @@ und Verwendung der UID-Daten verantwortlich.
 um den Datenschutz und die Datensicherheit bei der Führung und Verwendung des
 UID-Registers zu gewährleisten.
 
+11
+
+6
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 3575; BBl 2015 2615).
+
+Unternehmens-Identifikationsnummer. BG
+
+431.03
+
 4. Abschnitt: Schlussbestimmungen
 Art. 14
 
@@ -407,13 +437,6 @@ Art. 17
 
 dieses Gesetzes nach Artikel 5 Absatz 1 oder 2 zu verwenden und die UID-Daten
 nach Artikel 9 Absatz 1 dem BFS zu melden.
-
-6
-
-Unternehmens-Identifikationsnummer. BG
-
-431.03
-
 2 Der Bundesrat bestimmt diejenigen UID-Stellen, die die Pflichten nach Absatz 1
 
 bereits innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen müssen.
@@ -445,6 +468,12 @@ nicht erforderlich.
 Schweizerischen Handelsamtsblatt publiziert. Die neue Nummer wird mit dieser
 Publikation rechtswirksam.
 
+7
+
+431.03
+
+Statistik
+
 3 Wird einem Rechtsträger eine neue Nummer zugeteilt und ist dieser Rechtsträger
 
 samt Nummer in irgendeiner Form in Einträgen anderer Rechtsträger erwähnt, so
@@ -459,27 +488,32 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 20119
+Datum des Inkrafttretens: 1. Januar 201112
 
-9
+12
+
+8
 
 BRB vom 27. Okt. 2010
 
-7
+Unternehmens-Identifikationsnummer. BG
 
 431.03
-
-Statistik
-
 Anhang
 (Art. 16)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…10
+…13
+
+13
+
+Die Änderungen können unter AS 2010 4989 konsultiert werden.
+
+9
+
+431.03
 
 10
 
-8
-
-Die Änderungen können unter AS 2010 4989 konsultiert werden.
+Statistik
