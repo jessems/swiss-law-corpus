@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20170401-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 1° aprile 2017)
+del 16 dicembre 1985 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -688,13 +688,15 @@ numero del certificato di conformità;
 conformità per il fabbricante o l’importatore.
 
 c.29 un contrassegno secondo l’allegato 4 cifra 23.
-
+1bis Per gli apparecchi secondo l’allegato 1.15 o 1.16 dell’ordinanza del
+1° novembre 201730 sull’efficienza energetica, la prova di conformità può essere
 24
 25
 26
 27
 28
 29
+30
 
 10
 
@@ -707,13 +709,14 @@ Nuovo testo giusta il n. III 1 dell’O del 22 giu. 2016, in vigore dal 1° ago.
 2479).
 RS 946.51
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5163).
+RS 730.02
 
 Inquinamento atmosferico. O
 
 814.318.142.1
 
-1bis Per gli apparecchi secondo l’appendice 2.1 o 2.25 dell’ordinanza del 7 dicembre
-199830 sull’energia, la prova di conformità può essere svolta anche secondo il numero 4 delle appendici summenzionate.31
+svolta anche secondo le prescrizioni di cui all’articolo 5 capoverso 2 e all’articolo 7
+capoverso 2 dell’ordinanza summenzionata.31
 2 Il fabbricante o l’importatore deve conservare la dichiarazione di conformità per
 
 dieci anni a decorrere dalla messa in commercio dell’impianto.
@@ -750,15 +753,16 @@ che il tipo di strumento di lavoro soddisfa le esigenze di cui all’allegato 4 
 denominazione commerciale del costruttore e il nome dell’organismo di valutazione
 della conformità.
 
-30
 31
+
 32
 33
 34
 35
 
-RS 730.01
-Introdotto dal n. III 1 dell’O del 22 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2479).
+Introdotto dal n. III 1 dell’O del 22 giu. 2016 (RU 2016 2479). Nuovo testo giusta il n. 3
+dell’all. 5 all’O del 1° nov. 2017 sull’efficienza energetica, in vigore dal 1° gen. 2018
+(RU 2017 6951).
 Introdotta dal n. I dell’O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015
 (RU 2015 4171).
@@ -2554,8 +2558,6 @@ l
 
 C3H4O
 
-l
-
 Solfuro di carbonio
 
 CS2
@@ -2567,6 +2569,8 @@ Stirolo
 C8H8
 
 2
+
+l
 
 1,1,2,2-tetracloroetano
 
@@ -2749,7 +2753,7 @@ C3H4N
 
 3
 
-Triossido d’antimonio (in forma respirabile), indicato come SbSb
+Triossido d’antimonio (in forma respirabile), indicato come Sb Sb
 
 2
 
@@ -4859,8 +4863,8 @@ l'80 per cento all'anno con tali sostanze
 – in caso di alimentazione con combustibili
 o carburanti liquidi
 – Ossidi d’azoto (NOx), indicati come
-diossido d’azoto (NO2)
 mg/m3
+diossido d’azoto (NO2)
 – in caso di alimentazione con combustibili
 o carburanti gassosi ai sensi dell’allegato
 5 cifra 41 capoverso 1
@@ -7088,6 +7092,7 @@ c In deroga alla presente tabella, il valore RON per la benzina normale deve rag
 almeno 91 e il valore MON almeno 81.
 d Vale per le benzine utilizzate dal 1° mag. al 30 set.
 e Altri monoalcoli ed eteri con punto di ebollizione non superiore a 210 °C.
+
 a
 
 1bis Se la benzina per motori è miscelata con bioetanolo, fino al 30 settembre 2020 la
@@ -7652,7 +7657,7 @@ aritmetica)
 
 Osservazioni:
 mg = milligrammo: 1 mg = 0,001 g
-µg = microgrammo:1 µg = 0,001 mg
+µg = microgrammo: 1 µg = 0,001 mg
 ng = nanogrammo: 1 ng = 0,001 µg
 d = giorno
 Il segno «» significa «inferiore o uguale».
