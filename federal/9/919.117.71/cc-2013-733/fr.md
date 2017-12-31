@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/733"
 title: "Ordonnance du 23 octobre 2013 sur les systèmes d'information dans le domaine de l'agriculture (OSIAgr)"
 short: "OSIAgr"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20160101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ de l’agriculture
 919.117.71
 
 (OSIAgr)
-du 23 octobre 2013 (Etat le 1er janvier 2016)
+du 23 octobre 2013 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 165c, al. 3, let. d, 165g, 177, al. 1, 181, al. 1bis, et 185, al. 2, de la loi
-du 29 avril 1998 sur l’agriculture (LAgr)1,
+vu les art. 165c, al. 3, let. d, 165g, 177, al. 1, 181, al. 1bis, et 185, al. 2, de la loi du
+29 avril 1998 sur l’agriculture (LAgr)1,
 vu l’art. 25 de la loi du 9 octobre 1992 sur la statistique fédérale2
 vu l’art. 54a de la loi du 1er juillet 1966 sur les épizooties3,
 arrête:
@@ -85,8 +85,8 @@ RS 916.40
 Exécution de la loi sur l’agriculture
 
 Section 2
-Système d’information pour les données sur les exploitations, les
-structures et les contributions
+Système d’information pour les données sur les exploitations,
+les structures et les contributions
 Art. 2
 
 Données
@@ -111,9 +111,7 @@ Art. 3
 Acquisition des données
 
 1 Les cantons acquièrent les données.
-2 Ils peuvent déléguer l’acquisition aux exploitants, aux communes ou à des organi-
-
-sations appropriées pour autant que la protection des données soit garantie.
+2 Ils peuvent déléguer l’acquisition aux exploitants, aux communes ou à des organisations appropriées pour autant que la protection des données soit garantie.
 3 Ils acquièrent les données selon la fréquence suivante:
 
 a.
@@ -175,8 +173,8 @@ les données sur la contribution d’estivage et la contribution de transition: 
 plus tard le 31 décembre.
 
 2 Les données visées aux let. b, ch. 3, d, ch. 2, et e doivent être livrées en même
-
 temps.
+
 Art. 5
 
 Transmission des données à d’autres services de la Confédération
@@ -199,9 +197,9 @@ d.
 
 Administration fédérale des douanes;
 
-e.
+e.4
 
-Régie fédérale des alcools;
+…
 
 f.
 
@@ -221,6 +219,9 @@ Données
 
 Le système d’information pour les données de contrôle (Acontrol) contient les
 données suivantes:
+
+4
+
 a.
 
 informations sur l’exploitant et informations sur l’exploitation, visées à
@@ -240,35 +241,34 @@ d.
 données de base des contrôles et résultats des contrôles visés à l’annexe 2,
 ch. 1 et 2;
 
-e.
+Abrogée par le ch. II 10 de l’annexe 2 à l’O du 15 sept. 2017 sur l’alcool, avec effet au
+1er janv. 2018 (RO 2017 5161).
 
-informations concernant les mesures générales d’exécution et les procédures
-pénales visées à l’annexe 2, ch. 3;
-
-f.
-
-informations sur les réductions ou sur le refus de paiements directs visées à
-l’annexe 2, ch. 4.
 3
 
 919.117.71
-Art. 7
 
 Exécution de la loi sur l’agriculture
 
+e.5 informations sur les mesures administratives et les procédures pénales visées
+à l’annexe 2, ch. 3.
+f.6
+Art. 7
+
+…
 Acquisition des données
 
-1 Les cantons relèvent les données visées à l’art. 6, let. d à f, sur la base des contrôles
+1 Les cantons relèvent les données visées à l’art. 6, let. d et e, sur la base des con-
 
-effectués.
+trôles effectués.7
+
 2 Ils saisissent les données directement ou les transfèrent dans Acontrol à partir de
-
 leurs propres systèmes informatiques.
 3 Ils peuvent déléguer l’acquisition des données aux organes qu’ils ont mandatés
 
 pour la réalisation de contrôles conformément à l’art. 6 de l’ordonnance du
 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles
-(OCCEA)4.
+(OCCEA)8.
 Art. 8
 
 Délais de saisie des données
@@ -290,19 +290,37 @@ données visées à l’art. 6, let. d, dans les domaines de l’environnement, 
 paiements directs et autres contributions: dans un délai d’un mois après le
 contrôle;
 
-c.
+c.9 données visées à l’art. 6, let. e: dans un délai d’un mois à compter du
+moment où les indications sont disponibles.
+2 Ils complètent toutes les données d’une année civile visées à l’art. 6, let. d et e, au
 
-données visées à l’art. 6, let. e et f: dans un délai d’un mois à compter du
-moment où elles sont disponibles.
-
-2 Ils complètent toutes les données d’une année civile, visées à l’art. 6, let. d à f, au
-
-plus tard le 31 janvier de l’année suivante.
+plus tard le 31 janvier de l’année suivante.10
 Art. 9
 
 Lien avec d’autres systèmes d’information
 
 Les données visées à l’art. 6, let. a à c, peuvent être obtenues à partir de SIPA.
+5
+6
+7
+8
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6157).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+RS 910.15
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+
+Systèmes d’information dans le domaine de l’agriculture. O
 
 Section 4
 
@@ -312,12 +330,9 @@ Art. 10
 
 Données
 
+919.117.71
+
 Le système d’information géographique (SIG) comprend les géodonnées suivantes:
-
-4
-
-4
-
 a.
 
 géodonnées sur les limites de zones agricoles et les terrains en pente selon
@@ -328,13 +343,7 @@ b.
 géodonnées sur les surfaces agricoles cultivées et le cadastre viticole selon
 les modèles de géodonnées minimaux visés à l’annexe 3, ch. 2;
 
-RS 910.15
-
-Systèmes d’information dans le domaine de l’agriculture. O
-
 c.
-
-919.117.71
 
 autres données géographiques nécessaires à l’exécution de la LAgr, visées à
 l’annexe 3, ch. 3.
@@ -346,9 +355,9 @@ Acquisition des données
 1 L’OFAG acquiert périodiquement les données visées à l’art. 10, let. a et c.
 2 Les cantons acquièrent une fois par année les données visées à l’art. 10, let. b.
 3 Les cantons peuvent déléguer l’acquisition des données visées à l’art. 10, let. b,
-
 aux exploitants, aux communes ou à des organisations appropriées pour autant que
 la protection des données soit garantie.
+
 Art. 12
 
 Saisie et transmission des données
@@ -356,12 +365,14 @@ Saisie et transmission des données
 1 Les cantons saisissent et traitent les géodonnées visées à l’art. 10, let. b, dans le
 
 système d’information géographique cantonal.
+
 2 Ils transmettent les géodonnées définitives à l’OFAG au plus tard le 31 décembre
 
 de l’année de contributions.
+
 3 La transmission des données se fait conformément aux modèles de géodonnées
 
-valables et aux prescriptions techniques de l’OFAG.5
+valables et aux prescriptions techniques de l’OFAG.11
 Art. 13
 
 Lien avec d’autres systèmes d’information
@@ -377,7 +388,17 @@ Données
 
 Le système d’information centralisé relatif aux flux d’éléments fertilisants
 (HODUFLU) comprend les données suivantes:
+11
+
+Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4581).
+
+5
+
+919.117.71
 a.
+
+Exécution de la loi sur l’agriculture
 
 informations sur l’exploitant ou sur l’exploitation, visées à l’annexe 1, ch.
 1.1 et 1.2;
@@ -397,17 +418,6 @@ Traitement des données
 1 Les données visées à l’art. 14, let. b et c, sont directement saisies et mises à jour
 
 par l’exploitant au moyen de l’application en ligne HODUFLU.
-5
-
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4581).
-
-5
-
-919.117.71
-
-Exécution de la loi sur l’agriculture
-
 2 L’autorité cantonale compétente acquiert, rectifie ou complète les données visées à
 l’art. 14, let. a et c, dans le cadre de sa compétence d’exécution.
 
@@ -430,6 +440,7 @@ crédits agricoles
 
 cières et de crédits agricoles (eMapis). Ce système sert aux autorités chargées de
 l’exécution à octroyer des aides financières dans le domaine des mesures d’accompagnement social (titre 4 LAgr) et des améliorations des structures (titre 5 LAgr).
+
 2 Le système eMAPIS comprend les données suivantes:
 
 a.
@@ -463,19 +474,20 @@ Portail Internet Agate
 1 L’OFAG exploite le portail Internet Agate. Celui-ci sert:
 
 a.
+6
 
 à informer le public sur des questions liées au portail;
 
+Systèmes d’information dans le domaine de l’agriculture. O
+
 b.
 
+919.117.71
+
 à authentifier les utilisateurs, à réglementer l’accès aux systèmes participants
-et à fournir des informations sur questions s’adressant aux utilisateurs.6
+et à fournir des informations sur questions s’adressant aux utilisateurs.12
 
 2 Le portail Internet Agate comprend les données suivantes sur ses utilisateurs:
-
-6
-
-6
 
 a.
 
@@ -484,11 +496,6 @@ numéros d’identification visé à l’annexe 4, ch. 1;
 b.
 
 données sur les adresses visées à l’annexe 4, ch. 2;
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4581).
-
-Systèmes d’information dans le domaine de l’agriculture. O
 
 c.
 
@@ -506,15 +513,14 @@ f.
 
 droits d’accès visés à l’annexe 4, ch. 6.
 
-Art. 21
-
-919.117.71
+Art. 2113
 
 Acquisition des données pour Agate
 
-Les données qui ne peuvent pas être obtenues à partir de SIPA doivent être saisies
-par l’utilisateur directement dans le portail Internet Agate.
-Art. 227
+Les données sont en principe obtenues à partir de SIPA. Les données qui ne peuvent
+pas être obtenues à partir de SIPA doivent être saisies par l’utilisateur directement
+dans le portail Internet Agate ou peuvent être fournies à Agate par le système participant concerné.
+Art. 2214
 
 Couplage d’Agate et d’autres systèmes d’information
 
@@ -524,6 +530,51 @@ SIPA.
 2 Avec l’accord de l’OFAG, les systèmes participants à Agate peuvent obtenir les
 
 données visées à l’art. 20, al. 2.
+Art. 22a15
+
+Authentification pour les systèmes d’information externes via
+le système de gestion des identités du portail Internet Agate
+
+1 L’OFAG peut, sur demande, autoriser l’exploitant d’un système d’information
+
+externe à authentifier les personnes pour ce système d’information par l’intermédiaire du système de gestion des identités (système IAM16) du portail Internet Agate.
+Le système d’information externe doit:
+
+12
+13
+14
+15
+16
+
+a.
+
+viser le même groupe cible que le portail Internet Agate, et
+
+b.
+
+fournir un soutien substantiel aux utilisateurs dans le cadre de l’exploitation
+ou de l’élevage.
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4581).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4581).
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+IAM = Identity and Access Management
+
+7
+
+919.117.71
+
+Exécution de la loi sur l’agriculture
+
+2 Sur demande, il peut autoriser l’exploitant du système d’information externe à
+
+obtenir les données visées à l’art. 20, al. 2, qui concernent les utilisateurs du système
+d’information, à condition que les personnes concernées aient donné leur accord.
 Art. 23
 
 Système de soutien à la décision
@@ -575,18 +626,6 @@ les formats utilisés pour la transmission des données.
 2 Dans les domaines pour lesquels l’OFAG n’est pas responsable, les offices fédé-
 
 raux compétents mettent à disposition en ligne leurs instructions.
-
-7
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4581).
-
-7
-
-919.117.71
-
-Exécution de la loi sur l’agriculture
-
 3 Si les cantons ou les autres organes ou personnes qui acquièrent des données
 
 utilisent leurs propres catalogues de données ou formulaires d’enquête, le contenu de
@@ -599,18 +638,25 @@ Qualité et rectification des données
 
 cantonaux et fédéraux peuvent obliger les organes et les personnes qui acquièrent les
 données à les rectifier si la qualité de ces dernières est insuffisante.
+
 2 Les organes et personnes qui saisissent les données dans les systèmes d’informa-
 
 tion veillent à rectifier suffisamment tôt les données erronées pendant la période de
 traitement en cours.
 Art. 26
 
-Développement et exploitation des systèmes et responsabilités
-
 1 La
+
+Développement et exploitation des systèmes et responsabilités
 
 Confédération développe, en collaboration avec les cantons, les systèmes
 d’informations mentionnés à l’art. 1 et en assume la responsabilité métier.
+
+8
+
+Systèmes d’information dans le domaine de l’agriculture. O
+
+919.117.71
 
 2 Le fournisseur de prestations informatiques du Département fédéral de l’économie,
 
@@ -618,14 +664,15 @@ de la formation et de la recherche, l’Office fédéral de l’informatique et 
 fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) pour ce qui est
 des exigences techniques liées au développement des systèmes. Ils mettent à disposition l’infrastructure nécessaire et sont responsables de la sécurité de l’exploitation
 des systèmes d’information et du service de calcul des contributions (SCC) visé à
-l’art. 114 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)8.
+l’art. 114 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)17.
 Art. 27
 1 L’OFAG
+
+public.
 
 Publication des données
 peut rendre accessible ou transmettre des données anonymisées au
 
-public.
 2 L’OFAG peut transmettre les données visées aux art. 2, 6, let. a à d, 10 et 14 de la
 
 présente ordonnance sous forme pseudonymisée à des hautes écoles situées en
@@ -639,36 +686,64 @@ monitoring au sens de l’art. 185, al. 1bis et 1ter LAgr. La transmission de do
 des tiers est possible si ces derniers travaillent sous mandat de l’OFAG.
 4 Avec l’accord de l’OFAG, les données d’Agate visées à l’art. 20, al. 2 peuvent être
 
-transmises aux autorités cantonales compétentes à des fins d’exécution.9
-8
-9
-
-8
-
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4581).
-
-Systèmes d’information dans le domaine de l’agriculture. O
-
-919.117.71
+transmises aux autorités cantonales compétentes à des fins d’exécution.18
 
 5 L’OFAG et l’OSAV peuvent, avec l’accord des exploitants, mettre à disposition
 
 les données sur les exploitations, les données sur les structures visées à l’annexe 1,
 les données des contrôles visées aux annexes 2.1, 2.2 et 2.4 et les géodonnées visées
 à l’annexe 3, pour des contrôles relevant du droit privé.
-6 Les autorités qui, dans le cadre de leurs tâches légales, traitent des données prove-
-
-nant des systèmes d’information dans le domaine de l’agriculture visées à l’art. 1,
+6 Les autorités qui, dans le cadre de leurs tâches légales, traitent des données provenant des systèmes d’information dans le domaine de l’agriculture visées à l’art. 1,
 al. 1, let. a à d, peuvent rendre accessibles ou transmettre des données qui ne sont
-pas sensibles si cela est prévu dans le droit fédéral ou dans un accord international.10
-7 En ce qui concerne la diffusion des données de contrôle visées à l’art. 6, let. d et e,
+pas sensibles si cela est prévu dans le droit fédéral ou dans un accord international.19
+7 En ce qui concerne la diffusion des données de contrôle visées à l’art. 6, let. d,
 
 appartenant aux domaines de la sécurité des aliments, de la santé des animaux et de
-la protection des animaux, pour lesquels l’OSAV est compétent, les art. 15 à 17 de
-l’ordonnance du 29 octobre 2008 concernant le Système d’information du Service
-vétérinaire public11 s’appliquent.
+la protection des animaux, pour lesquels l’OSAV est compétent, les art. 22 à 24 de
+l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service
+vétérinaire public20 s’appliquent.21
+17
+18
+19
+20
+21
+
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4581).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4581).
+RS 916.408
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+
+9
+
+919.117.71
+
+Exécution de la loi sur l’agriculture
+
+8 L’OFAG peut rendre accessible de manière appropriée l’adresse de l’exploitant, les
+
+numéros d’identification et la région à laquelle appartient l’exploitation aux services
+chargés de l’exécution de l’ordonnance du 25 mai 2011 sur les dénominations
+«montagne» et «alpage»22, notamment aux organes de certification visés dans
+l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation23.24
+
+9 Il peut, sur demande, rendre accessibles en ligne aux tiers mentionnés ci-dessous
+
+les données visées aux art. 2, 6 – à l’exception des données visées à l’art. 6, let. e –
+et 14, à condition que la personne concernée ait donné son accord:
+a.
+
+les personnes, organisations ou entreprises qui soutiennent les exploitants ou
+détenteurs d’animaux pour ce qui est de la création de valeur ajoutée pour
+leurs produits;
+
+b.
+
+les exploitants d’autres systèmes d’information non accessibles par l’intermédiaire du portail Agate qui fournissent aux exploitants et détenteurs d’animaux un accès électronique aux données qui les concernent et qui les soutiennent ainsi dans le cadre de leur exploitation ou de leur élevage.25
+
 Art. 28
 
 Conservation et destruction des données
@@ -704,32 +779,35 @@ Art. 29
 
 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les données agricoles12 est abrogée.
+L’ordonnance du 7 décembre 1998 sur les données agricoles26 est abrogée.
+22
+23
+24
+25
+26
+
+10
+
+RS 910.19
+RS 946.512
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
+[RO 1999 540, 2000 1492, 2001 3554, 2003 3687 annexe ch. II 5 4963, 2006 897,
+2007 141 art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 annexe 2 ch. 9 5453
+annexe 2 ch. II 5, 2012 6859 annexe ch. 3]
+
+Systèmes d’information dans le domaine de l’agriculture. O
+
 Art. 30
+
+919.117.71
 
 Modification d’autres actes
 
-…13
-10
-11
-12
-
-13
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4581).
-RS 916.408
-[RO 1999 540, 2000 1492, 2001 3554, 2003 3687 annexe ch. II 5 4963, 2006 897,
-2007 141 art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 annexe 2 ch. 9
-5453 annexe 2 ch. II 5, 2012 6859 annexe ch. 3]
-Les mod. peuvent être consultées au RO 2013 4009.
-
-9
-
-919.117.71
+…27
 Art. 31
-
-Exécution de la loi sur l’agriculture
 
 Dispositions transitoires
 
@@ -739,7 +817,7 @@ est fixé au 30 septembre 2014.
 2 Les données visées aux art. 11, al. 2 et 3, doivent être acquises à partir de la date de
 
 la mise en œuvre des modèles de géodonnées dans chaque canton conformément à
-l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)14, mais au plus tard le
+l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)28, mais au plus tard le
 1er juin 2017.
 Art. 32
 
@@ -748,17 +826,19 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2014, sous réserve de l’al. 2.
 2 Les art. 17 à 19 entrent en vigueur le 1er juillet 2015.
 
-14
+27
+28
 
-10
-
+Les mod. peuvent être consultées au RO 2013 4009.
 RS 510.620
 
-Systèmes d’information dans le domaine de l’agriculture. O
+11
 
 919.117.71
 
-Annexe 115
+Exécution de la loi sur l’agriculture
+
+Annexe 129
 (art. 2, 6, let. a à c, 13, 14, let. a, et 27, al. 5)
 
 1.
@@ -854,16 +934,16 @@ Surfaces de cultures pérennes
 
 Surfaces cultivées toute l’année sous abri
 
-15
+29
+
+12
 
 Mise à jour selon le ch. II de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4581).
 
-11
+Systèmes d’information dans le domaine de l’agriculture. O
 
 919.117.71
-
-Exécution de la loi sur l’agriculture
 
 2.1.5
 
@@ -886,7 +966,7 @@ Informations sur les animaux
 
 Animaux gardés par catégorie d’animaux (selon les classes d’âge ou de
 poids), y compris abeilles et animaux aquatiques (effectif moyen et effectifs
-le jour de référence conformément à l’art. 108 OPD16)
+le jour de référence conformément à l’art. 108 OPD30)
 
 2.2.2
 
@@ -959,24 +1039,26 @@ réduction en vertu de l’OPD
 Demandes de restitution et versements supplémentaires de contributions des
 années précédentes en francs
 
-16
-
-12
+30
 
 RS 910.13
 
+13
+
 919.117.71
 
-Systèmes d’information dans le domaine de l’agriculture. O
+Exécution de la loi sur l’agriculture
 
-Annexe 2
+Annexe 231
 (art. 6, let. d à f, et 27, al. 5)
 
 Données de contrôle
 1
 
 Données de base des contrôles relevant du champ d’application
-de l’OCCEA17
+de l’OCCEA32 et des ordonnances visées à l’art. 2, al. 4, de
+l’ordonnance du 16 décembre 2016 sur le plan de contrôle
+national de la chaîne alimentaire et des objets usuels (OPCN)33
 
 1.1
 
@@ -1009,11 +1091,12 @@ Statut du contrôle (statut de la saisie des résultats et des mesures)
 2
 
 Résultats des contrôles relevant du champ d’application de
-l’OCCEA
+l’OCCEA et des ordonnances visées à l’art. 2, al. 4, OPCN
 
 2.1
 
-Manquements constatés avec description (ampleur, récidive, etc.)
+Manquements constatés avec description et informations complémentaires
+(ampleur, récidive et degré de gravité)
 
 2.2
 
@@ -1021,65 +1104,50 @@ Eléments non contrôlés et non pertinents d’une rubrique de contrôle
 
 3
 
-Informations concernant les mesures d’exécution générales et les
-procédures pénales
+Informations sur les mesures administratives et les procédures
+pénales relevant du champ d’application de l’OCCEA et sur la
+production primaire végétale relevant de l’ordonnance du
+23 novembre 2005 sur la production primaire34
 
 3.1
 
-Mesures administratives, telles que l’élimination des manquements, l’interdiction de garder des animaux, la confiscation, le séquestre (législation sur
-les épizooties), le séquestre (législation sur les denrées alimentaires), le
-retrait d’autorisation, le contrôle de suivi
+Mesures administratives générales
 
 3.2
 
-Autres mesures, telles que le remboursement et l’exclusion des aides financières, la facturation des coûts
+Réductions des contributions en CHF ou en points et demandes de remboursement des contributions en CHF
 
-3.3
+31
+32
+33
+34
 
-Procédure pénale engagée
+14
 
-4
-
-Informations relatives aux réductions ou au refus de paiements
-directs
-
-4.1
-
-Type de réduction (réduction du total des paiements directs ou de certains
-types de paiements directs)
-
-4.2
-
-Catégories concernées par la réduction, selon le type de réduction
-
-4.3
-
-Réduction en CHF ou en points
-
-17
-
+Mise à jour selon le ch. II de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6157).
 RS 910.15
-
-13
+RS 817.032
+RS 916.020
 
 919.117.71
 
-Exécution de la loi sur l’agriculture
+Systèmes d’information dans le domaine de l’agriculture. O
 
-Annexe 318
+Annexe 335
 (art. 10 et 27, al. 5)
 
 Géodonnées
 1
 
 Géodonnées sur les limites de zones agricoles et sur les terrains
-en pente selon l’annexe 1 de l’OGéo19 et les modèles de
+en pente selon l’annexe 1 de l’OGéo36 et les modèles de
 géodonnées minimaux
 
 1.1
 
 Limites de zones agricoles en vertu de l’ordonnance du 7 décembre 1998 sur
-les zones agricoles20 (149.1)
+les zones agricoles37 (149.1)
 
 1.2
 
@@ -1159,21 +1227,22 @@ topographie
 
 Carte des risques d’érosion
 
-18
-19
-20
-
-14
+35
+36
+37
 
 Mise à jour selon le ch. II de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4581).
 RS 510.620
 RS 912.1
 
-Systèmes d’information dans le domaine de l’agriculture. O
+15
 
 919.117.71
-Annexe 421
+
+Exécution de la loi sur l’agriculture
+
+Annexe 438
 (art. 20, al. 2)
 
 Données d’utilisateur dans Agate
@@ -1239,17 +1308,12 @@ Organisation ou service
 
 6
 
-Droits d’accès en général ou spécifiques selon le système d’information
+Droits d’accès en général ou spécifiques selon le système
+d’information
 
-21
-
-Mise à jour selon le ch. II de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4581).
-
-15
-
-919.117.71
+38
 
 16
 
-Exécution de la loi sur l’agriculture
+Mise à jour selon le ch. II de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4581).
