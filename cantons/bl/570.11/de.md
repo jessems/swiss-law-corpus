@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "570.11"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/7800/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/252501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2133"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Kantonale Waldverordnung (kWaV)
-Vom 22. Dezember 1998 (Stand 1. November 2017)
+Vom 22. Dezember 1998 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -23,15 +23,13 @@ Vollzug übergeordneten Rechts
 1
 Diese Verordnung vollzieht namentlich:
 a.
-das Kantonale Waldgesetz (kWaG) vom 11. Juni 1998 1);
+das Kantonale Waldgesetz (kWaG) vom 11. Juni 19981);
 b.
-das Dekret vom 11. Juni 1998 2) über die Bewilligung für Veranstaltungen
-im Wald;
+das Dekret über die Bewilligung für Veranstaltungen im Wald vom 11. Juni 19982);
 c.
-das Bundesgesetz vom 4. Oktober 1991 3) über den Wald (Waldgesetz,
-WaG);
+das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 19913);
 d.
-die Verordnung vom 30. November 1992 4) über den Wald (Waldverordnung, WaV).
+die Verordnung über den Wald (Waldverordnung, WaV) vom 30. November 19924).
 § 2
 Forstamt beider Basel
 1
@@ -40,7 +38,7 @@ Befugnisse der Waldgesetzgebungen wahr, die nicht ausdrücklich einer anderen Be
 2
 Es ist zuständig für die Koordinierung aller Ansprüche an den Wald.
 
-2 Rodung (Art. 4-9 WaG)
+2 Rodung (Art. 4–9 WaG)
 § 3
 Rodungsgesuch
 1
@@ -53,8 +51,8 @@ Der Rodungsersatz ist im Rodungsgesuch auszuweisen.
 3)
 4)
 
-GS 33.0486, SGS 570
-GS 33.0496, SGS 570.1
+SGS 570
+SGS 570.1
 SR 921.0
 SR 921.01
 
@@ -67,7 +65,7 @@ GS 33.0505
 570.11
 
 § 4
-Auflage und Einsprache (Art. 5 WaV, § 3 Absatz 3 kWaG)
+Auflage und Einsprache (Art. 5 WaV, § 3 Abs. 3 kWaG)
 1
 Das Forstamt legt das Rodungsgesuch während 30 Tagen in der Einwohnergemeinde öffentlich auf. Die Auflage ist im Amtsblatt und durch die Einwohnergemeinde in geeigneter Weise bekanntzumachen.
 2
@@ -91,9 +89,9 @@ den allfälligen Vorteilsausgleich;
 d.
 die unerledigten Einsprachen.
 § 6
-Sicherheitsleistung (§ 3 Absatz 1 kWaG)
+Sicherheitsleistung (§ 3 Abs. 1 kWaG)
 1
-Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für den Rodungsersatz sowie für die Wiederherstellung des ordnungsgemässen Zustandes. Privatrechtliche Entschädigungsansprüche dürfen zur Bestimmung der
+Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für den Rodungsersatz sowie für die Wiederherstellung des ordnungsgemässen Zustands. Privatrechtliche Entschädigungsansprüche dürfen zur Bestimmung der
 Höhe nicht berücksichtigt werden.
 2
 Die Sicherheitsleistung ist in Form einer Garantie der Basellandschaftlichen
@@ -101,9 +99,9 @@ Kantonalbank zu leisten.
 3
 Die Sicherheitsleistung ist für die Kosten der Ersatzvornahme bei ordnungswidrigem Vollzug der Rodungsbewilligung zu verwenden.
 § 7*
-Vorteilsausgleich (§ 3 Absatz 2 kWaG)
+Vorteilsausgleich (§ 3 Abs. 2 kWaG)
 1
-Der Ausgleich von erheblichen Vorteilen erfolgt bei definitiven und vorübergehenden Rodungen. Er entspricht der Differenz zwischen dem neuen bzw. potentiellen Verkehrswert der gerodeten Waldfläche und jenem des Bodenwertes
+Der Ausgleich von erheblichen Vorteilen erfolgt bei definitiven und vorübergehenden Rodungen. Er entspricht der Differenz zwischen dem neuen bzw. potentiellen Verkehrswert der gerodeten Waldfläche und jenem des Bodenwerts
 des Waldes.
 2
 Für die Berechnungen des Vorteilsausgleichs sind die Richtlinien im Anhang
@@ -126,11 +124,10 @@ GS 33.0505
 Die Ausgleichsabgaben sind einem gesonderten Bilanzkonto zuzuweisen, so
 dass die Zweckbindung an Walderhaltungsmassnahmen gewahrt bleibt. *
 6
-Die Vergabe der Mittel erfolgt nach Massgabe des Gesetzes vom
-3. Juni 19991) über öffentliche Beschaffungen. *
+Die Vergabe der Mittel erfolgt nach Massgabe des Gesetzes vom 3. Juni 19995) über öffentliche Beschaffungen. *
 7
 Die Vergabe der Mittel erfolgt im Sinne der Projektfinanzierung und nicht im
-Sinne einer Finanzierung von Daueraufgaben. Im Sinne der Projektfinanzierung können z.B. sein: Provenienzenversuche, Erstellen von Waldwiesen und
+Sinne einer Finanzierung von Daueraufgaben. Im Sinne der Projektfinanzierung können z. B. sein: Provenienzenversuche, Erstellen von Waldwiesen und
 -buchten, Ausweitung des Meteorologiemessnetzes, Forschungsprojekte, Soforthilfe nach Waldkatastrophen. *
 5
 
@@ -138,10 +135,9 @@ Sinne einer Finanzierung von Daueraufgaben. Im Sinne der Projektfinanzierung kö
 § 8
 Waldrandlinie
 1
-Die Waldrandlinie verläuft in 3 m Abstand zur Verbindungslinie von Stockmitte
-zu Stockmitte der äussersten Bäume oder Stöcke. Sind den äussersten Bäumen Sträucher vorgelagert, verläuft die Waldrandlinie in 60 cm Abstand zur
-Verbindungslinie von Stock zu Stock der äussersten Sträucher. Im Zweifelsfalle
-gilt die äussere der beiden Waldrandlinien.
+Die Waldrandlinie verläuft in 3 m Abstand zur Verbindungslinie von Stockmitte zu Stockmitte der äussersten Bäume oder Stöcke. Sind den äussersten
+Bäumen Sträucher vorgelagert, verläuft die Waldrandlinie in 60 cm Abstand zur
+Verbindungslinie von Stock zu Stock der äussersten Sträucher. Im Zweifelsfalle gilt die äussere der beiden Waldrandlinien.
 2
 Besteht innerhalb des 3 m bzw. 60 cm breiten Streifens eine Abgrenzung, gilt
 die Abgrenzung als Waldrandlinie. Als Abgrenzung gelten insbesondere Mauern, Fahrwege, Strassen und Parzellengrenzen.
@@ -149,7 +145,7 @@ die Abgrenzung als Waldrandlinie. Als Abgrenzung gelten insbesondere Mauern, Fah
 Beidseitige Wegbestockungen oder beidseitige Uferbestockungen gelten als
 zusammenhängende Bestockung, wenn der Weg bzw. die offene Wasserfläche nicht breiter als 4 m ist.
 § 9
-Waldfeststellungsverfügung (Art. 10 Absätze 1 und 3 WaG)
+Waldfeststellungsverfügung (Art. 10 Abs. 1 und 3 WaG)
 1
 Das Begehren um Waldfeststellung ist dem Forstamt einzureichen.
 2
@@ -159,14 +155,12 @@ Die Direktion ist zuständig für die kantonalen Waldfeststellungsverfügungen.
 § 10
 Grundsätze (§ 4 kWaG)
 1
-Die Waldgrenzenkarten geben die vermessene Waldgrenze wieder. Sie sind
-Bestandteil der amtlichen Vermessung.
+Die Waldgrenzenkarten geben die statische Waldgrenze wieder. Sie sind Bestandteil des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen. *
 2
 Die Direktion ist zuständig für den Erlass der Waldgrenzenkarten.
 3
 Die Einwohnergemeinde trägt die Vermessungskosten der Waldgrenzenkarte.
-
-1) GS 33.1062, SGS 420
+5) SGS 420
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -177,7 +171,7 @@ GS 33.0505
 570.11
 
 § 11
-Entwurf und Auflage (§ 4 Absatz 3 kWaG)
+Entwurf und Auflage (§ 4 Abs. 3 kWaG)
 1
 Das Forstamt entwirft zusammen mit der Nachführungsgeometerin oder dem
 Nachführungsgeometer die Waldgrenzenkarte und legt sie während 30 Tagen
@@ -186,7 +180,7 @@ in der Einwohnergemeinde öffentlich auf.
 Die Auflage ist im Amtsblatt und durch die Einwohnergemeinde in geeigneter
 Weise bekanntzumachen.
 § 12
-Einsprache (§ 4 Absatz 3 kWaG)
+Einsprache (§ 4 Abs. 3 kWaG)
 1
 Gegen den Entwurf der Waldgrenzenkarte kann innert der Auflagefrist schriftlich und begründet beim Forstamt Einsprache erhoben werden.
 2
@@ -219,11 +213,11 @@ forstliche Bauten und Anlagen.
 Für folgende Bauvorhaben richtet sich das Bewilligungsverfahren nach dieser
 Verordnung:
 a.
-forstliche Waldstrassen und Maschinenwege,
+forstliche Waldstrassen und Maschinenwege;
 b.
-nicht-forstliche Kleinbauten und Kleinanlagen. 1)
+nicht-forstliche Kleinbauten und Kleinanlagen.6)
 
-1) Vom Bund genehmigt am 2. August 2000.
+6) Vom Bund genehmigt am 2. August 2000.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -235,7 +229,7 @@ GS 33.0505
 
 § 15
 
-Bewilligungen für nicht-forstliche Kleinbauten und Kleinanlagen2)
+Bewilligungen für nicht-forstliche Kleinbauten und Kleinanlagen7)
 1
 Der Bau nicht-forstlicher Kleinbauten und Kleinanlagen bedarf der Baubewilligung gemäss der kantonalen Raumplanungs- und Baugesetzgebung sowie der
 Ausnahmebewilligung gemäss der eidgenössischen Raumplanungsgesetzgebung.
@@ -255,11 +249,11 @@ Gemeinderat einzureichen.
 2
 Der Gemeinderat veröffentlicht die Entscheide über Baugesuche in geeigneter Weise.
 3
-Entscheide des Gemeinderates können durch Beschwerde beim Regierungsrat angefochten werden.
+Entscheide des Gemeinderats können durch Beschwerde beim Regierungsrat angefochten werden.
 
 6 Begehen und Befahren des Waldes
 § 17
-Einzäunungsbewilligung (§ 7 Absatz 3 kWaG)
+Einzäunungsbewilligung (§ 7 Abs. 3 kWaG)
 1
 Das Forstamt ist zuständig für die Bewilligung von Einzäunungen von Wald.
 2
@@ -276,7 +270,7 @@ andere wichtige, im öffentlichen Interesse liegende Gründe.
 Die Beschaffenheit der Einzäunung darf Menschen und Tiere nicht gefährden
 und das Waldbild nicht übermässig beeinträchtigen.
 
-2) Vom Bund genehmigt am 8. Oktober 2009.
+7) Vom Bund genehmigt am 8. Oktober 2009.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -294,10 +288,10 @@ Als Veranstaltung gilt jede Gruppierung von Personen, die sich aus sportlichen, 
 Zur Bestimmung der Personenzahl sind alle Personen einzubeziehen, die an
 der Veranstaltung anwesend sind.
 § 19
-Veranstaltungsbewilligung (§ 8 Absatz 2 kWaG, § 3 Dekret)
+Veranstaltungsbewilligung (§ 8 Abs. 2 kWaG, § 3 Dekret)
 1
 Kann eine Veranstaltungsbewilligung erteilt werden, ist das wichtige private
-Interesse für eine Fahrbewilligung gemäss § 9 Absatz 2 kWaG gegeben.
+Interesse für eine Fahrbewilligung gemäss § 9 Abs. 2 kWaG gegeben.
 2
 Mögliche Auflagen und Bedingungen einer Veranstaltungsbewilligung sind
 insbesondere:
@@ -320,7 +314,7 @@ Wiederinstandstellung.
 
 7 Schutz vor Beeinträchtigungen
 § 20
-Schutzmassnahmen (§ 13 Absätze 2 und 3 kWaG)
+Schutzmassnahmen (§ 13 Abs. 2 und 3 kWaG)
 1
 Die Direktion ist zuständig für
 a.
@@ -335,9 +329,9 @@ Das Forstamt führt die Gefahrenkarte über Rutsch-, Erosions- und Steinschlagge
 Umweltgefährdende Stoffe (Art. 18 WaG, Art. 25 WaV)
 1
 Das Amt für Wald beider Basel ist zuständig für die Bewilligung der Verwendung umweltgefährdender Stoffe im Wald gemäss Art. 25 WaV und
-Art. 4 Buchstabe c der Verordnung zur Reduktion von Risiken beim Umgang
-mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen vom 18. Mai 2005 (ChemRRV)1).
-1) SR 814.81
+Art. 4 Bst. c der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen
+(ChemRRV) vom 18. Mai 20058).
+8) SR 814.81
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -361,8 +355,8 @@ a.
 Personen des Forstdienstes, die im Besitze der Fachbewilligung Wald
 sind;
 b.
-Holzkäuferinnen und Holzkäufer, die im Besitze der Fachbewilligung Wald
-oder der Fachbewilligung Holzschutz sind;
+Holzkäuferinnen und Holzkäufer, die im Besitze der Fachbewilligung
+Wald oder der Fachbewilligung Holzschutz sind;
 c.
 private Waldeigentümerinnen und Waldeigentümer, die im Besitze der
 Fachbewilligung Wald oder der Fachbewilligung Holzschutz sind.
@@ -376,28 +370,27 @@ nach den einschlägigen Bestimmungen des Bundes.
 
 8 Waldentwicklungsplanung (§ 16 kWaG)
 § 24
-Umfang des Waldentwicklungsplanes 1)
+Umfang des Waldentwicklungsplanes9)
 1
 Der Waldentwicklungsplan umfasst mindestens das Waldareal eines Forstreviers.
 2
 Dem Waldentwicklungsplan sind die Planungsgrundlagen vorangestellt.
 § 25
-Planungsgrundlagen (Art. 18 Absatz 1 Buchstabe d WaV) *
+Planungsgrundlagen (Art. 18 Abs. 1 Bst. d WaV) *
 1
 Die Planungsgrundlagen umfassen insbesondere:
 a.
 die Eigentumsverhältnisse am Wald sowie deren Beschränkungen;
 b.
-die Schutzzonen und die schützenswerten Einzelobjekte sowie die Wald reservate;
+die Schutzzonen und die schützenswerten Einzelobjekte sowie die Waldreservate;
 c.
 die kantonalen und eidgenössischen Inventare;
 d.
-die Rad-, Reit- und Wanderwegnetze sowie weitere, der Freizeit dienende
-Karten und Verzeichnisse;
+die Rad-, Reit- und Wanderwegnetze sowie weitere, der Freizeit dienende Karten und Verzeichnisse;
 e. * den Ereigniskataster und die Gefahrenhinweiskarte;
 f.
 die Bestandeskarte;
-1) §§ 24 bis 37 vom Bund genehmigt am 2. August 2000.
+9) §§ 24–37 vom Bund genehmigt am 2. August 2000.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -424,7 +417,8 @@ erbrachten Leistungen gemäss §§ 29 und 30 kWaG.
 2
 Das Forstamt stellt die Planungsgrundlagen zusammen und führt sie nach.
 3
-Die zuständigen kantonalen Stellen liefern dem Forstamt die notwendigen Angaben.
+Die zuständigen kantonalen Stellen liefern dem Forstamt die notwendigen
+Angaben.
 § 26
 Waldentwicklungsplan
 1
@@ -442,8 +436,10 @@ die Beschreibung der anzustrebenden Vervollständigung von Rad-, Reitund Wanderw
 f.
 Angaben zur Überprüfung der nachhaltigen Erfüllung der Waldfunktionen.
 2
-Die Beschreibung und Gewichtung der Waldfunktionen nehmen Bezug auf die
-vom Wald verlangten und zu erbringenden Wirkungen und Leistungen und berücksichtigen Interessen und Aufgaben des Waldes auch ausserhalb des Planungsperimeters.
+Die Beschreibung und Gewichtung der Waldfunktionen nehmen Bezug auf
+die vom Wald verlangten und zu erbringenden Wirkungen und Leistungen und
+berücksichtigen Interessen und Aufgaben des Waldes auch ausserhalb des
+Planungsperimeters.
 3
 Der Waldentwicklungsplan ist bei grundlegend veränderten Verhältnissen
 ganz oder teilweise zu revidieren.
@@ -465,11 +461,9 @@ GS 33.0505
 570.11
 
 § 28
-
-Erlass des Waldentwicklungsplanes (§ 16 Absatz 3 Satz 2
-kWaG)
+Erlass des Waldentwicklungsplanes (§ 16 Abs. 3 Satz 2 kWaG)
 1
-Vor dem Erlass des Waldentwicklungsplanes durch den Regierungsrat ist den
+Vor dem Erlass des Waldentwicklungsplans durch den Regierungsrat ist den
 Waldeigentümerinnen und Waldeigentümern, die durch den Waldentwicklungsplan in ihren Rechten betroffen sind, sowie den beschwerdeberechtigten Verbänden das rechtliche Gehör zu gewähren.
 2
 Dies gilt auch vor dem Erlass ganz- oder teilrevidierter Waldentwicklungspläne.
@@ -525,7 +519,7 @@ Betriebsplanperiode zur Genehmigung einzureichen.
 2
 
 § 33
-Genehmigung (§ 18 Absatz 3 kWaG)
+Genehmigung (§ 18 Abs. 3 kWaG)
 1
 Das Forstamt ist zuständig für die Genehmigung der Betriebspläne.
 2
@@ -557,7 +551,7 @@ zur Vegetationskarte, zur Entwicklungsstufe sowie zu besonderen Naturschutzmassn
 3
 Die Programme enthalten Angaben über den Vollzug der letztjährigen.
 § 37
-Genehmigung (§ 19 Absatz 2 kWaG)
+Genehmigung (§ 19 Abs. 2 kWaG)
 1
 Die Revierförsterin oder der Revierförster bespricht mit der Kreisforstingenieurin oder dem Kreisforstingenieur die im Entwurf zum Nutzungsprogramm
 oder zum Pflegeprogramm beabsichtigten Schläge.
@@ -570,8 +564,7 @@ GS 33.0505
 
 570.11
 
-Die Kreisforstingenieurin oder der Kreisforstingenieur ist zuständig für die Genehmigung der Programme. Diese hat die Wirkung einer Holzschlagbewilligung
-gemäss Art. 21 WaG.
+Die Kreisforstingenieurin oder der Kreisforstingenieur ist zuständig für die Genehmigung der Programme. Diese hat die Wirkung einer Holzschlagbewilligung gemäss Art. 21 WaG.
 3
 Die Revierförsterin oder der Revierförster nimmt aufgrund des genehmigten
 Programms die Anzeichnung der Bäume vor.
@@ -593,7 +586,8 @@ Kreisforstingenieur die Schlagbewilligung zur Kenntnisnahme zu.
 Veräusserung und Teilung von Wald (Art. 25 WaG)
 1
 Das Forstamt ist zuständig für die Bewilligung von Veräusserung und Teilung
-von Wald. Ist ein Gesamtentscheid im Sinne von Art. 25 Absatz 2 WaG erforderlich, ist das Landwirtschaftliche Zentrum Ebenrain zuständig.
+von Wald. Ist ein Gesamtentscheid im Sinne von Art. 25 Abs. 2 WaG erforderlich, ist das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («der
+Ebenrain») zuständig.
 
 10 Forstliche Pflanzen
 § 40
@@ -606,7 +600,7 @@ Forstgärten unterstützen oder beiziehen.
 3
 Es bezeichnet die Genreservate sowie die Samenerntebestände.
 § 41
-Forstlicher Pflanzenschutzdienst (Art. 26 Absatz 3 WaG)
+Forstlicher Pflanzenschutzdienst (Art. 26 Abs. 3 WaG)
 1
 Das Forstamt nimmt die Aufgaben des forstlichen Pflanzenschutzdienstes
 wahr.
@@ -653,10 +647,7 @@ Die Kurse für Waldarbeiterinnen und Waldarbeiter vermitteln Kenntnisse über
 die Grundregeln der Holzhauerei (Holzernte und Holzbringung).
 2
 Das Schwergewicht ist auf Unfallverhütung, Erste Hilfe und Gesundheitsvorsorge sowie auf waldschonende Arbeitsausführung zu legen.
-§ 47a *
-
-Nachweis von Ausbildung oder Erfahrung (§ 25 Absatz 2
-kWaG)
+§ 47a * Nachweis von Ausbildung oder Erfahrung (§ 25 Abs. 2 kWaG)
 1
 Die fachliche Ausbildung der im Arbeits- oder Auftragsverhältnis stehenden
 Waldarbeiterinnen und Waldarbeiter umfasst zumindest:
@@ -684,7 +675,7 @@ einen gültigen Nothelferausweis.
 3
 Sämtliche Nachweise verfallen, wenn während 6 Jahren keine Holzhauereiarbeiten ausgeführt werden.
 § 48
-Praktikantinnen und Praktikanten (§ 24 Absatz 1 kWaG)
+Praktikantinnen und Praktikanten (§ 24 Abs. 1 kWaG)
 1
 Das Forstamt bietet Praktikantenplätze für angehende Forstingenieurinnen
 und Forstingenieure sowie für angehende Försterinnen und Förster an.
@@ -698,7 +689,7 @@ Art. 38 WaV und die Voraussetzungen des kantonalen Rechtes erfüllt sind. *
 2
 Beitragsgesuche sind dem Forstamt einzureichen. Es erlässt die Beitragsverfügungen.
 3
-Dritte, die Nutzniesser oder Schadenverursacher sind, haben für Massnahmen gemäss Art. 36 und 37 WaG von den subventionsberechtigten Gesamtkosten mindestens 20% zu übernehmen. *
+Dritte, die Nutzniesser oder Schadenverursacher sind, haben für Massnahmen gemäss Art. 36 und 37 WaG von den subventionsberechtigten Gesamtkosten mindestens 20 % zu übernehmen. *
 § 50
 Beitragsplanung
 1
@@ -706,13 +697,20 @@ Das Forstamt führt eine mittelfristige Planung über die Beiträge, die vorauss
 beantragen sind. Es bringt dem Regierungsrat die Planung jährlich zur Kenntnis.
 § 51
 
-Vergütungen des Kantons an die Revierverbände (§ 28 Absatz 2 kWaG)
+Vergütungen des Kantons an die Revierverbände (§ 28 Abs. 2
+kWaG)
 1
 Die Vergütungen des Kantons an die Revierverbände für die Ausübung der
 Forstaufsicht im Forstrevier sowie für die Erteilung der Holzschlagbewilligungen für die nicht-betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer und deren Beratung erfolgen jährlich und pauschal.
 2
 Die übrigen Vergütungen des Kantons an die Revierverbände erfolgen jährlich und nach den aufgewändeten Selbstkosten.
-
+§ 52
+Pauschale für die Forstaufsicht (§ 28 Abs. 2 Bst. a kWaG)
+1
+Durch die Pauschale für die Forstaufsicht im Forstrevier sind abgegolten:
+a.
+die Sicherstellung einer nachhaltigen und naturnahen Waldbewirtschaftung sowie die Umsetzung der in der forstlichen Planung festgehaltenen
+Ziele und Massnahmen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0505
@@ -721,17 +719,9 @@ GS 33.0505
 
 570.11
 
-§ 52
-
-Pauschale für die Forstaufsicht (§ 28 Absatz 2 Buchstabe a
-kWaG)
-1
-Durch die Pauschale für die Forstaufsicht im Forstrevier sind abgegolten:
-a.
-die Sicherstellung einer nachhaltigen und naturnahen Waldbewirtschaftung sowie die Umsetzung der in der forstlichen Planung festgehaltenen
-Ziele und Massnahmen;
 b.
-die Aufsicht, Koordination und Beratung in den Bereichen Rodung, Wald feststellung, Bauwesen, Forstschutz, nachteilige Nutzungen, allgemeine
+
+die Aufsicht, Koordination und Beratung in den Bereichen Rodung, Waldfeststellung, Bauwesen, Forstschutz, nachteilige Nutzungen, allgemeine
 Forstpolizei und Strafverfolgung;
 c.
 die Beratung der Waldeigentümerinnen und Waldeigentümer sowie die
@@ -747,14 +737,14 @@ CHF 6.15 pro ha Waldfläche;
 b.
 CHF 2.80 pro Silve Hiebsatz, jedoch höchstens 5 Silven pro ha Waldfläche;
 c.
-CHF 0.55 pro Einwohnerin oder Einwohner, jedoch mindestens CHF
-2'200 oder höchstens CHF 6'600.
+CHF 0.55 pro Einwohnerin oder Einwohner, jedoch mindestens
+CHF 2'200.– oder höchstens CHF 6'600.–.
 § 53 *
 
-Pauschale für die Holzschlagbewilligungen (§ 28 Absatz 2 Buchstabe b kWaG)
+Pauschale für die Holzschlagbewilligungen (§ 28 Abs. 2 Bst. b
+kWaG)
 1
-Die Pauschale für die Erteilung der Holzschlagbewilligungen für die nichtbetriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer sowie deren
-Beratung wird wie folgt berechnet:
+Die Pauschale für die Erteilung der Holzschlagbewilligungen für die nichtbetriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer sowie deren Beratung wird wie folgt berechnet:
 a.
 CHF 7.85 pro nicht-betriebsplanpflichter Waldeigentümerin oder Waldeigentümer;
 b.
@@ -782,9 +772,7 @@ GS 33.0505
 
 13 Hoheitliche Forstorganisation
 § 56 *
-
-Forstreviere und Forstkreise (§§ 31 Absatz 2 und 32 Absatz 1
-kWaG)
+Forstreviere und Forstkreise (§§ 31 Abs. 2 und 32 Abs. 1 kWaG)
 1
 Der Forstkreis 1 (Birs) umfasst die wie folgt gebildeten Forstreviere:
 a.
@@ -840,6 +828,7 @@ h.
 Einwohnergemeinden Laufen und Wahlen;
 i.
 Einwohnergemeinden Liesberg und Roggenburg.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0505
@@ -849,40 +838,40 @@ GS 33.0505
 570.11
 
 § 57 *
-Gebühren (§ 24 Absatz 2 VwVG)
+Gebühren (§ 24 Abs. 2 VwVG)
 1
 Der Kanton erhebt folgende Gebühren:
 a.
-für einen Rodungsentscheid CHF 1'000 bis 5'000;
+für einen Rodungsentscheid CHF 1'000–5'000.–;
 b.
-für einen Waldfeststellungsentscheid gestützt auf Art 10 Abs. 1 WaG CHF
-5'00 bis 2'000;
+für einen Waldfeststellungsentscheid gestützt auf Art 10 Abs. 1 WaG
+CHF 500–2'000.–;
 c.
-für eine Einzäunungsbewilligung CHF 100 bis 500;
+für eine Einzäunungsbewilligung CHF 100–500.–;
 d.
-für eine Veranstaltungsbewilligung CHF 100 bis 1'000;
+für eine Veranstaltungsbewilligung CHF 100–1'000.–;
 e.
-für die Bewilligung einer nachteiligen Nutzung CHF 500 bis 2'000;
+für die Bewilligung einer nachteiligen Nutzung CHF 500–2'000.–;
 f.
 für eine Bewilligung zur Verwendung umweltgefährdender Stoffe im Wald
 oder für eine Bewilligung zur Gewinnung von forstlichem Vermehrungsgut
-CHF 100;
+CHF 100.–;
 g.
-für eine Kahlschlagbewilligung CHF 100 bis 1'000;
+für eine Kahlschlagbewilligung CHF 100–1'000.–;
 h.
 für eine Bewilligung zur Teilung von Wald oder Veräusserung von Wald
-im öffentlichen Eigentum von Wald CHF 100 bis 1'000;
+im öffentlichen Eigentum von Wald CHF 100–1'000.–;
 i.
-für das Ausstellen eines Pflanzenschutzzeugnisses CHF 100 im Einzelfall, CHF 300 für die periodische Kontrolle als Voraussetzung für das
+für das Ausstellen eines Pflanzenschutzzeugnisses CHF 100.– im Einzelfall, CHF 300.– für die periodische Kontrolle als Voraussetzung für das
 administrative Ausstellen von Pflanzenschutzzeugnissen;
 j.
 für Einspracheentscheide im Zusammenhang mit Rodungsverfahren,
 Waldfeststellungsverfahren im Einzelfall oder im Rahmen von Nutzungsplanverfahren und Bewilligungen zur Durchführung von Veranstaltungen
-im Wald CHF 100 bis 2'000.
+im Wald CHF 100–2'000.–.
 
 14 Betriebliche Forstorganisation
 § 58
-Revierverbandsvertrag (§ 34 Absätze 1 und 2 kWaG)
+Revierverbandsvertrag (§ 34 Abs. 1 und 2 kWaG)
 1
 Der Revierverband hat durch den Verbandsvertrag eine gemeinsame und effiziente Bewirtschaftung anzustreben.
 2
@@ -917,13 +906,11 @@ die Rechnungsführung und die Rechnungsprüfung im Revierverband.
 Der Verbandsvertrag und seine Änderungen bedürfen der Zustimmung aller
 Verbandsmitglieder sowie der Genehmigung der Direktion.
 § 59
-Staatswälder ohne Revierverbandspflicht (§ 34 Absatz 1 kWaG)
+Staatswälder ohne Revierverbandspflicht (§ 34 Abs. 1 kWaG)
 1
 Für die Staatswälder Wildenstein und Arxhof besteht keine Revierverbandspflicht.
 § 60
-
-Bildung der Revierkommission (§ 34 Absatz 3 Buchstabe a
-kWaG)
+Bildung der Revierkommission (§ 34 Abs. 3 Bst. a kWaG)
 1
 Die Vertreterinnen und Vertreter der im Revierverband beteiligten Körperschaften bilden die Revierkommission.
 2
@@ -936,18 +923,18 @@ Aufgaben der Revierkommission
 Die Revierkommission regelt und organisiert den gesamten Revierforstbetrieb.
 2
 Für die Sitzungen der Revierkommission gelten die Bestimmungen des
-Gemeindegesetzes1).
+Gemeindegesetzes10).
 3
 Die Revierförsterin oder der Revierförster nimmt von Amtes wegen an den
 Sitzungen der Revierkommission teil. Die Kreisforstingenieurin oder der Kreisforstingenieur ist zur Sitzungsteilnahme berechtigt. Sie haben beratende Stimme.
 § 62
-Rechnungsführung (§ 34 Absatz 3 Buchstabe b kWaG)
+Rechnungsführung (§ 34 Abs. 3 Bst. b kWaG)
 1
 Die Rechnungsführung des Revierverbandes hat mittels einer Betriebsbuchhaltung nach kaufmännischen Grundsätzen zu erfolgen.
 2
 Der Revierverband reicht dem Forstamt die Betriebsabrechnung zur Kenntnisnahme ein.
 
-1) GS 24.293, SGS 180
+10) SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -959,9 +946,9 @@ GS 33.0505
 15 Revierförsterin, Revierförster
 
 § 63
-Genehmigung (§ 35 Absatz 2 kWaG)
+Genehmigung (§ 35 Abs. 2 kWaG)
 1
-Die Direktion ist zuständig für die Genehmigung der Bestimmung der Revier försterin oder des Revierförsters.
+Die Direktion ist zuständig für die Genehmigung der Bestimmung der Revierförsterin oder des Revierförsters.
 § 64
 Berichterstattungspflicht
 1
@@ -973,42 +960,35 @@ jährlich Bericht über die ausgeübte Forstaufsicht im Forstrevier.
 
 16 Schlussbestimmungen
 § 65
-Beschwerderecht des Kantons (Art. 46 Absatz 3 WaG)
+Beschwerderecht des Kantons (Art. 46 Abs. 3 WaG)
 1
 Die Direktion ist zuständig für die Ausübung des Beschwerderechts des
 Kantons.
 § 66
 Änderung der Genehmigungsverordnung
 1
-Die Verordnung vom 17. Februar 1987 1) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ... 2)
+Die Verordnung vom 17. Februar 1987 11) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...12)
 § 67
 Änderung der Jagdverordnung
 1
-Die Jagdverordnung vom 30. März 19933) wird wie folgt geändert: ... 4)
+Die Jagdverordnung vom 30. März 199313) wird wie folgt geändert: ...14)
 § 68
 
 Änderung der Verordnung über Förderungsbeiträge nach dem
 Energiegesetz
 1
-Die Verordnung vom 28. März 19955) über die Förderungsbeiträge nach dem
-Energiegesetz wird wie folgt geändert: ... 6)
+Die Verordnung vom 28. März 199515) über die Förderungsbeiträge nach dem
+Energiegesetz wird wie folgt geändert: ...16)
 § 69
-
-1)
-2)
-3)
-4)
-5)
-6)
 
 Aufhebung bisherigen Rechts
 
-GS 29.397, SGS 140.25
-GS 33.520
-GS 31.211, SGS 520.11
-GS 33.521
-GS 32.161, SGS 490.10
-GS 33.521
+11) GS 29.397, SGS 140.25
+12) GS 33.520
+13) GS 31.211, SGS 520.11
+14) GS 33.521
+15) GS 32.161, SGS 490.10
+16) GS 33.521
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1021,10 +1001,10 @@ GS 33.0505
 § 70
 Übergangsrecht
 1
-Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen Waldwirtschaftspläne.1)
+Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen Waldwirtschaftspläne.17)
 2
 Innerhalb von 2 Jahren nach Erlass des Waldentwicklungsplanes ist der
-Betriebsplan dem Forstamt zur Genehmigung einzureichen. 2)
+Betriebsplan dem Forstamt zur Genehmigung einzureichen.18)
 3
 Solange die Revierverbände nicht gebildet sind, werden die Pauschalen für
 die Forstaufsicht gemäss § 52, die Pauschalen für die Holzschlagbewilligungen
@@ -1035,8 +1015,8 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-1) Vom Bund genehmigt am 2. August 2000.
-2) Vom Bund genehmigt am 2. August 2000.
+17) Vom Bund genehmigt am 2. August 2000.
+18) Vom Bund genehmigt am 2. August 2000.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1046,8 +1026,8 @@ GS 33.0505
 
 20
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1081,7 +1061,7 @@ GS 35.429
 
 01.01.2005
 
-§ 25 Abs. 1, lit. e.
+§ 25 Abs. 1, Bst. e.
 
 geändert
 
@@ -1161,7 +1141,7 @@ GS 36.913
 
 01.02.2009
 
-§ 44 Abs. 1, lit. b.
+§ 44 Abs. 1, Bst. b.
 
 geändert
 
@@ -1181,7 +1161,7 @@ GS 36.913
 
 01.02.2009
 
-§ 45 Abs. 3, lit. b.
+§ 45 Abs. 3, Bst. b.
 
 aufgehoben
 
@@ -1361,7 +1341,7 @@ GS 2015.047
 
 01.11.2017
 
-§ 25 Abs. 1, lit. l.
+§ 25 Abs. 1, Bst. l.
 
 geändert
 
@@ -1371,7 +1351,7 @@ GS 2017.048
 
 01.11.2017
 
-§ 25 Abs. 1, lit. m.
+§ 25 Abs. 1, Bst. m.
 
 eingefügt
 
@@ -1386,6 +1366,16 @@ GS 2017.048
 eingefügt
 
 GS 2017.048
+
+12.12.2017
+
+01.01.2018
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.074
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1395,10 +1385,10 @@ GS 33.0505
 
 21
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1476,6 +1466,16 @@ eingefügt
 
 GS 2015.047
 
+§ 10 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.074
+
 § 15 Abs. 2 bis
 
 20.01.2009
@@ -1526,7 +1526,7 @@ Titel geändert
 
 GS 36.913
 
-§ 25 Abs. 1, lit. e.
+§ 25 Abs. 1, Bst. e.
 
 21.12.2004
 
@@ -1536,7 +1536,7 @@ geändert
 
 GS 35.429
 
-§ 25 Abs. 1, lit. l.
+§ 25 Abs. 1, Bst. l.
 
 12.09.2017
 
@@ -1546,7 +1546,7 @@ geändert
 
 GS 2017.048
 
-§ 25 Abs. 1, lit. m.
+§ 25 Abs. 1, Bst. m.
 
 12.09.2017
 
@@ -1596,7 +1596,7 @@ aufgehoben
 
 GS 2015.013
 
-§ 44 Abs. 1, lit. b.
+§ 44 Abs. 1, Bst. b.
 
 20.01.2009
 
@@ -1626,7 +1626,7 @@ geändert
 
 GS 36.913
 
-§ 45 Abs. 3, lit. b.
+§ 45 Abs. 3, Bst. b.
 
 20.01.2009
 
@@ -1740,109 +1740,69 @@ GS 35.429
 
 GS 33.0505
 
-1
+SGS 570.11 – Anhang 1
 
-Anhang zu SGS 570.11, Stand 01.09.2012
-
-2
-
-Anhang zu SGS 570.11, Stand 01.09.2012
-
-Anhang: 1
-Richtlinien für die Bem essung der Ausgleichsabgaben bei
-Rodungsbewilligungen
-
-2.4 Aufwändungen
-Die Bewilligungsgebühren gemäss § 57 kW aV können als Aufwändungen gemäss § 7 kW aV von der Ausgleichsabgabe abgezogen werden.
-
-1.
-Ausgangslage
-In Art. 9 des Bundesgesetzes über den W ald vom 4. Oktober 1991 (WaG) werden die Kantone aufgefordert, dafür zu sorgen, dass durch Rodungsbewilligungen entstehende erhebliche Vorteile angemessen ausgeglichen werden. In § 3
-des kantonalen W aldgesetzes vom 11. Juni 1998 (kW aG) wird festgehalten, dass
-diese Vorteile zur Hälfte auszugleichen und zweckgebunden für W alderhaltungsmassnahmen zu verwenden sind.
-
-3.
-
+Richtlinien für die Bemessung der Ausgleichsabgaben bei Rodungsbewilligungen 1
+1. Ausgangslage
+In Art. 9 des Bundesgesetzes über den Wald (WaG) vom 4. Oktober 1991 werden die
+Kantone aufgefordert, dafür zu sorgen, dass durch Rodungsbewilligungen entstehende
+erhebliche Vorteile angemessen ausgeglichen werden. In § 3 des kantonalen Waldgesetzes (kWaG) vom 11. Juni 1998 wird festgehalten, dass diese Vorteile zur Hälfte auszugleichen und zweckgebunden für Walderhaltungsmassnahmen zu verwenden sind.
 Diese Richtlinie:
-– definiert für die einzelnen Rodungstatbestände, ob und wenn ja, welcher
-erhebliche Vorteil entsteht
-– ermöglicht eine einfache und für alle Betroffenen nachvollziehbare Umsetzung der gesetzlichen Vorgaben von Bund und Kanton.
-– erläutert die Grundsätze für die Bemessung der Ausgleichsabgabe
-Sie dient als verwaltungsinterne Weisung und ist verbindlich für die zuständigen
-kantonalen Fachbehörden. Sie dient der rechtsgleichen Behandlung aller Empfänger von Rodungsbewilligungen.
-2.
-
-Definitionen
-
+definiert für die einzelnen Rodungstatbestände, ob und, wenn ja, welcher erhebliche Vorteil entsteht;
+ermöglicht eine einfache und für alle Betroffenen nachvollziehbare Umsetzung
+der gesetzlichen Vorgaben von Bund und Kanton;
+erläutert die Grundsätze für die Bemessung der Ausgleichsabgabe.
+Sie dient als verwaltungsinterne Weisung und ist verbindlich für die zuständigen kantonalen Fachbehörden. Sie dient der rechtsgleichen Behandlung aller Empfänger von
+Rodungsbewilligungen.
+2. Definitionen
 2.1 Erheblicher Vorteil
-W ird W aldareal zweckentfremdet, können Vorteile in Form von Wertsteigerungen
-des Bodens entstehen. Diese ergeben sich
-– bei dauernden Rodungen, wenn W ald in Bau- /Gewerbe- / OeW - / Siedlungsoder in Landwirtschaftsland umgewandelt wird.
-– bei vorübergehenden Rodungen, wenn ein Vorteil aus einer Zwischennutzung von Waldboden entsteht
-
-Bemessungsgrundsätze
-
-3.1 Erheblicher Vorteil
-Der Unterschied der Bodenpreise für den W ald im Vergleich zu allen übrigen
-Zonen ist in der Regel immer erheblich (s. Kapitel 3.2). Damit erwachsen den
-Nutzniessern von Rodungen grundsätzlich erhebliche Vorteile wirtschaftlicher Art.
-3.2 1 Angewendete Bodenpreise zur Schätzung des neuen bzw. potentiellen
-Verkehrswertes (Nutzungswert)
-Die Ermittlung der W ertsteigerung des Bodens aufgrund einer Nutzungsänderung
-erfolgt mittels Vergleich der Bodenpreise. Für Waldboden gilt ein Einheitspreis
-von 1 Fr./m2 . Im übrigen Gebiet werden die Bodenpreise als Durchschnittswerte
-der letzten 4 Jahre (Quelle: Statistisches Amt des Kantons Basel-Landschaft)
-nach folgenden Kriterien aufgeteilt:
-– Lage im Bezirk:
-Arlesheim / Laufen / Liestal / Sissach / W aldenburg
-– Notwendige Zone: Bauzone (W ohnzone / Gewerbezone / Industriezone /
-OEW -Zone) / Landwirtschaftszone
-4.
-Bemessung der Ausgleichsabgaben
-Die Ausgleichsabgabe gemäss Art. 9 W aG und § 3 kW aG entspricht 50% des
-Mehrwertes.
-Bei der Berechnung des erheblichen Vorteiles kommen folgende Bemessungsverfahren zum Einsatz:
-W ald wird dauernd zu Bau- / Industrie- / Gewerbe-/OeW - / Landwirtschafts-Land:
-– Der erhebliche Vorteil ergibt sich aus den Bodenpreis-Differenzen zwischen
-dem neu entstandenen Bauland / Gewerbeland / etc. und dem W aldbodenwert.
-
+Wird Waldareal zweckentfremdet, können Vorteile in Form von Wertsteigerungen des
+Bodens entstehen. Diese ergeben sich
+bei dauernden Rodungen, wenn Wald in Bau- /Gewerbe- / OeW- / Siedlungsoder in Landwirtschaftsland umgewandelt wird.
+bei vorübergehenden Rodungen, wenn ein Vorteil aus einer Zwischennutzung
+von Waldboden entsteht
 2.2 Mehrwert
-Der Mehrwert ist die Differenz zwischen dem ursprünglichen W ert des W aldbodens und dem neuen W ert des Grundstückes bzw. dem W ert des W aldbodens
-und dem Wert eines vergleichbaren Grundstückes ausserhalb des W aldes.
-
-W ald wird kurz- oder langfristig vorübergehend zu Deponieraum / Abbaugebiet
-oder Durchleistungsgebiet.
-– Der erhebliche Vorteil ergibt sich aus den Bodenpreis-Differenzen zwischen
-dem Wert eines geeigneten, aber nicht zur Verfügung stehenden Grundstückes ausserhalb des W aldareales und dem ursprünglichen W ert des
-W aldbodens.
-
+Der Mehrwert ist die Differenz zwischen dem ursprünglichen Wert des Waldbodens und
+dem neuen Wert des Grundstückes bzw. dem Wert des Waldbodens und dem Wert
+eines vergleichbaren Grundstückes ausserhalb des Waldes.
 2.3 Ausgleichsabgabe
-Die Ausgleichsabgabe entspricht 50% des Mehrwertes. Sie ist gemäss § 3 kW aG
-für W alderhaltungsmassnahmen zu entrichten.
+Die Ausgleichsabgabe entspricht 50 % des Mehrwerts. Sie ist gemäss § 3 kWaG für
+Walderhaltungsmassnahmen zu entrichten.
+2.4 Aufwendungen
+Die Bewilligungsgebühren gemäss § 57 kWaV können als Aufwendungen gemäss § 7
+kWaV von der Ausgleichsabgabe abgezogen werden.
+3. Bemessungsgrundsätze
+1 Ergänzung vom 21. Dezember 2004 (GS 35.429), in Kraft seit 1. Januar 2005.
 
-Kann eine Baute oder Anlage keiner Zone zugeordnet werden, ist der Mehrwert
-auf der Basis des landwirtschaftlichen Bodenpreises zu berechnen.
-Bei den Umlagerungen von W ald zur besseren Ausnutzung von Bauland ist für
+SGS 570.11 – Anhang 1
+3.1 Erheblicher Vorteil
+Der Unterschied der Bodenpreise für den Wald im Vergleich zu allen übrigen Zonen ist
+in der Regel immer erheblich (s. Kapitel 3.2). Damit erwachsen den Nutzniessern von
+Rodungen grundsätzlich erhebliche Vorteile wirtschaftlicher Art.
+3.2 2 Angewendete Bodenpreise zur Schätzung des neuen bzw. potentiellen Verkehrswertes (Nutzungswert)
+Die Ermittlung der Wertsteigerung des Bodens aufgrund einer Nutzungsänderung erfolgt mittels Vergleich der Bodenpreise. Für Waldboden gilt ein Einheitspreis von CHF
+1.–/m2. Im übrigen Gebiet werden die Bodenpreise als Durchschnittswerte der letzten
+4 Jahre (Quelle: Amt für Daten und Statistik) nach folgenden Kriterien aufgeteilt:
+Lage im Bezirk: Arlesheim / Laufen / Liestal / Sissach / Waldenburg
+notwendige Zone: Bauzone (Wohnzone / Gewerbezone / Industriezone / OEWZone) / Landwirtschaftszone
+4. Bemessung der Ausgleichsabgaben
+Die Ausgleichsabgabe gemäss Art. 9 WaG und § 3 kWaG entspricht 50 % des Mehrwerts.
+Bei der Berechnung des erheblichen Vorteils kommen folgende Bemessungsverfahren
+zum Einsatz:
+Wald wird dauernd zu Bau-/ Industrie-/ Gewerbe-/ OeW-/ Landwirtschaftsland
+ Der erhebliche Vorteil ergibt sich aus den Bodenpreisdifferenzen zwischen
+dem neu entstandenen Bauland / Gewerbeland / etc. und dem Waldbodenwert.
+Wald wird kurz- oder langfristig vorübergehend zu Deponieraum / Abbaugebiet
+oder Durchleistungsgebiet
+ Der erhebliche Vorteil ergibt sich aus den Bodenpreisdifferenzen zwischen
+dem Wert eines geeigneten, aber nicht zur Verfügung stehenden Grundstücks
+ausserhalb des Waldareals und dem ursprünglichen Wert des Waldbodens.
+Kann eine Baute oder Anlage keiner Zone zugeordnet werden, ist der Mehrwert auf der
+Basis des landwirtschaftlichen Bodenpreises zu berechnen.
+Bei den Umlagerungen von Wald zur besseren Ausnutzung von Bauland ist für die Berechnung ein um die verbesserte Ausnutzungsziffer erhöhter Bodenpreis einzusetzen.
+5. Vollzug
+Die ermittelte Ausgleichsabgabe wird im Rodungsentscheid der VGD festgehalten. Der
+Gesuchsteller oder die Gesuchstellerin wird vorgängig auf die Höhe der zu erwartenden
+Ausgleichsabgabe hingewiesen.
 
-1
-
-1
-
-Ergänzung vom 21. Dezember 2004 (GS 35.429), in Kraft seit 1. Januar 2005.
-
-89 - 1.9.2012
-
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-
-3
-
-Anhang zu SGS 570.11, Stand 01.09.2012
-
-die Berechnung ein um die verbesserte Ausnutzungsziffer erhöhter Bodenpreis
-einzusetzen.
-5.
-Vollzug
-Die ermittelte Ausgleichsabgabe wird im Rodungsentscheid der VSD festgehalten. Der Gesuchsteller oder die Gesuchstellerin wird vorgängig auf die Höhe der
-zu erwartenden Ausgleichsabgabe hingewiesen.
-
-89 - 1.9.2012
+2 Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
