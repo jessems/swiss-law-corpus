@@ -1,0 +1,507 @@
+---
+jurisdiction: "CH"
+sr: "0.748.710.21"
+eli: "https://fedlex.data.admin.ch/eli/cc/2018/42"
+title: "Protocole additionnel du 10 septembre 2010 à la Convention pour la répression de la capture illicite d'aéronefs"
+lang: "fr"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-42-20180101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Texte original
+
+0.748.710.21
+
+Protocole additionnel
+à la Convention pour la répression
+de la capture illicite d’aéronefs
+Conclu à Pékin le 10 septembre 2010
+Approuvé par l’Assemblée fédérale le 20 juin 20141
+Instrument d’adhésion déposé par la Suisse le 11 décembre 2014
+Entré en vigueur pour la Suisse le 1er janvier 2018
+
+(Etat le 1er janvier 2018)
+
+Les Etats parties au présent Protocole,
+profondément préoccupés par l’escalade mondiale des actes illicites contre l’aviation
+civile,
+reconnaissant que les nouveaux types de menace contre l’aviation civile exigent de
+nouveaux efforts concertés et de nouvelles politiques de coopération de la part des
+Etats, et
+estimant que, pour mieux faire face à ces menaces, il est nécessaire d’adopter des
+dispositions complémentaires à celles de la Convention pour la répression de la
+capture illicite d’aéronefs, signée à La Haye le 16 décembre 19702, en vue de réprimer les actes illicites de capture ou d’exercice du contrôle d’aéronefs et d’améliorer
+l’efficacité de la Convention,
+sont convenus des dispositions suivantes:
+Art. I
+Le présent Protocole complète la Convention pour la répression de la capture illicite
+d’aéronefs, signée à La Haye le 16 décembre 1970 (ci-après appelée «la Convention»).
+Art. II
+L’art. 1 de la Convention est remplacé par le suivant:
+«Art. 1
+1. Commet une infraction pénale toute personne qui, illicitement et intentionnellement, s’empare d’un aéronef en service ou en exerce le contrôle par violence ou
+menace de violence, ou par contrainte, ou par toute autre forme d’intimidation, ou
+par tout moyen technologique.
+2. Commet également une infraction pénale toute personne qui:
+
+RO 2018 259; FF 2013 7653
+1
+Art. 1 al. 1 let b de l’AF du 20 juin 2014 (RO 2018 257).
+2
+RS 0.748.710.2
+
+1
+
+0.748.710.21
+
+Aviation
+
+(a) menace de commettre une des infractions visées au par. 1 du présent article;
+ou
+(b) fait en sorte, illicitement et intentionnellement, qu’une personne reçoive une
+telle menace, dans des circonstances qui indiquent la crédibilité de la
+menace.
+3. Commet également une infraction pénale toute personne qui:
+(a) tente de commettre une infraction visée au par. 1 du présent article; ou
+(b) organise ou fait commettre par d’autres personnes une infraction visée aux
+par. 1, 2 ou 3, al. (a), du présent article; ou
+(c) participe comme complice à une infraction visée aux par. 1, 2 ou 3, al. (a),
+du présent article; ou
+(d) illicitement et intentionnellement, aide une personne à se soustraire à une
+enquête, à des poursuites ou à une peine, en sachant que cette personne a
+commis un acte qui constitue une infraction visée aux par. 1, 2, 3 al. (a),
+3, al. (b) ou 3, al. (c) du présent article, ou qu’elle est recherchée en vue de
+poursuites pénales pour une telle infraction par les autorités chargées de
+l’application de la loi, ou qu’elle a été condamnée pour une telle infraction.
+4. Chaque Etat partie confère aussi le caractère d’infraction pénale à l’un ou l’autre
+des actes suivants ou aux deux, lorsqu’ils sont commis intentionnellement, que les
+infractions visées aux par. 1 ou 2 du présent article soient ou non effectivement
+commises ou tentées:
+(a) s’entendre avec une ou plusieurs autres personnes en vue de commettre une
+infraction visée aux par. 1 ou 2 du présent article et qui, lorsque le droit
+interne l’exige, implique un acte commis par un des participants en vertu de
+cette entente; ou
+(b) contribuer de toute autre manière à la perpétration d’une ou plusieurs des
+infractions visées aux par. 1 ou 2 du présent article par un groupe de personnes agissant de concert et:
+(i) soit pour faciliter l’activité criminelle générale du groupe ou servir le
+but de celui-ci, lorsque cette activité suppose la perpétration d’une infraction visée aux par. 1 ou 2 du présent article;
+(ii) soit en sachant que le groupe a l’intention de commettre une infraction
+visée aux par. 1 ou 2 du présent article.»
+Art. III
+L’art. 2 de la Convention est remplacé par le suivant:
+«Art. 2
+Tout Etat partie s’engage à réprimer de peines sévères les infractions visées à
+l’art. 1.»
+
+2
+
+Répression de la capture illicite d’aéronefs. Prot. add.
+
+0.748.710.21
+
+Art. IV
+L’art. 2bis suivant est ajouté à la Convention:
+«Art. 2bis
+1. Chaque Etat partie, conformément aux principes de son droit interne, peut prendre les mesures nécessaires pour que la responsabilité d’une personne morale située
+sur son territoire ou constituée sous l’empire de sa législation soit engagée lorsqu’une personne responsable de la direction ou du contrôle de cette personne morale
+a, en cette qualité, commis une infraction visée à l’art. 1. Cette responsabilité peut
+être pénale, civile ou administrative.
+2. Ladite responsabilité est engagée sans préjudice de la responsabilité pénale des
+personnes physiques qui ont commis les infractions.
+3. Si un Etat partie prend les mesures nécessaires pour que soit engagée la responsabilité d’une personne morale en vertu du par. 1 du présent article, il s’efforce de
+veiller à ce que les sanctions pénales, civiles ou administratives applicables soient
+efficaces, proportionnées et dissuasives. Ces sanctions peuvent être notamment
+d’ordre pécuniaire.»
+Art. V
+1. A l’art. 3 de la Convention, le par. 1 est remplacé par le suivant:
+«Art. 3
+1. Aux fins de la présente Convention, un aéronef est considéré comme étant en
+service depuis le moment où le personnel au sol ou l’équipage commence à le préparer en vue d’un vol déterminé jusqu’à l’expiration d’un délai de vingt-quatre heures
+suivant tout atterrissage; en cas d’atterrissage forcé, le vol est censé se poursuivre
+jusqu’à ce que les autorités compétentes prennent en charge l’aéronef ainsi que les
+personnes et les biens à bord.»
+2. Art. 3, par. 3: modification du texte anglais sans objet en français.
+3. Art. 3, par. 4: modification du texte anglais sans objet en français.
+4. A l’art. 3 de la Convention, le par. 5 est remplacé par le suivant:
+«5. Nonobstant les dispositions des par. 3 et 4 du présent article, les art. 6, 7, 7bis, 8,
+8bis, 8ter et 10 s’appliquent quels que soient le lieu du décollage ou le lieu d’atterrissage effectif de l’aéronef si l’auteur ou l’auteur présumé de l’infraction est découvert sur le territoire d’un Etat autre que l’Etat d’immatriculation dudit aéronef.»
+Art. VI
+L’art. 3bis suivant est ajouté à la Convention:
+«Art. 3bis
+1. Aucune disposition de la présente Convention ne porte atteinte aux autres droits,
+obligations et responsabilités qui découlent, pour les Etats et les individus, du droit
+3
+
+0.748.710.21
+
+Aviation
+
+international, et en particulier des buts et principes de la Charte des Nations Unies3,
+de la Convention relative à l’aviation civile internationale4 et du droit international
+humanitaire.
+2. Les activités des forces armées en période de conflit armé, au sens donné à ces
+termes en droit international humanitaire, qui sont régies par ce droit, ne sont pas
+régies par la présente Convention, et les activités accomplies par les forces armées
+d’un Etat dans l’exercice de leurs fonctions officielles, dans la mesure où elles sont
+régies par d’autres règles de droit international, ne sont pas régies non plus par la
+présente Convention.
+3. Les dispositions du par. 2 du présent article ne peuvent être interprétées comme
+excusant ou rendant licites des actes par ailleurs illicites, ni comme excluant l’exercice de poursuites sous l’empire d’autres lois.»
+Art. VII
+L’art. 4 de la Convention est remplacé par le suivant:
+«Art. 4
+1. Tout Etat partie prend les mesures nécessaires pour établir sa compétence aux
+fins de connaître des infractions visées à l’art. 1, ainsi que de tout autre acte de violence dirigé contre les passagers ou l’équipage et commis par l’auteur présumé des
+infractions en relation directe avec celles-ci, dans les cas suivants:
+(a) si l’infraction est commise sur le territoire de cet Etat;
+(b) si l’infraction est commise à l’encontre ou à bord d’un aéronef immatriculé
+dans cet Etat;
+(c) si l’aéronef à bord duquel l’infraction est commise atterrit sur son territoire
+avec l’auteur présumé de l’infraction encore à bord;
+(d) si l’infraction est commise à l’encontre ou à bord d’un aéronef donné en
+location sans équipage à une personne qui a son principal établissement, ou à
+défaut sa résidence permanente, dans ledit Etat;
+(e) si l’infraction est commise par un ressortissant de cet Etat.
+2. Tout Etat partie peut également établir sa compétence aux fins de connaître de
+ces infractions dans les cas suivants:
+(a) si l’infraction est commise contre un ressortissant de cet Etat;
+(b) si l’infraction est commise par un apatride qui a sa résidence habituelle sur le
+territoire de cet Etat.
+3. Tout Etat partie prend également les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions visées à l’art. 1 dans le cas où l’auteur
+présumé de l’une d’elles se trouve sur son territoire et où ledit Etat ne l’extrade pas
+conformément à l’art. 8 vers l’un des Etats parties qui ont établi leur compétence aux
+3
+4
+
+4
+
+RS 0.120
+RS 0.748.0
+
+Répression de la capture illicite d’aéronefs. Prot. add.
+
+0.748.710.21
+
+fins de connaître de ces infractions conformément aux paragraphes applicables du
+présent article.
+4. La présente Convention n’écarte aucune compétence pénale exercée conformément au droit interne.»
+Art. VIII
+L’art. 5 de la Convention est remplacé par le suivant:
+«Art. 5
+Les Etats parties qui constituent, pour le transport aérien, des organisations d’exploitation en commun ou des organismes internationaux d’exploitation qui exploitent
+des aéronefs faisant l’objet d’une immatriculation commune ou internationale désignent pour chaque aéronef, suivant les modalités appropriées, l’Etat qui exercera la
+compétence et aura les attributions de l’Etat d’immatriculation aux fins de la présente Convention; ils aviseront de cette désignation le Secrétaire général de l’Organisation de l’aviation civile internationale, qui en informera tous les Etats parties à la
+présente Convention.»
+Art. IX
+A l’art. 6 de la Convention, le par. 4 est remplacé par le suivant:
+«Art. 6
+4. Lorsqu’un Etat partie a placé une personne en détention conformément aux dispositions du présent article, il avise immédiatement de cette détention, ainsi que des
+circonstances qui la justifient, les Etats parties qui ont établi leur compétence en
+vertu du par. 1 de l’art. 4 et établi leur compétence et informé le dépositaire en vertu
+du par. 2 de l’art. 4, et, s’il le juge opportun, tous autres Etats intéressés. L’Etat
+partie qui procède à l’enquête préliminaire visée au par. 2 du présent article en
+communique rapidement les conclusions auxdits Etats parties et leur indique s’il
+entend exercer sa compétence.»
+Art. X
+L’art. 7bis suivant est ajouté à la Convention:
+«Art. 7bis
+Toute personne placée en détention ou contre laquelle toute autre mesure est prise ou
+une procédure est engagée en vertu de la présente Convention se voit garantir un
+traitement équitable et tous les droits et garanties conformes au droit interne de
+l’Etat sur le territoire duquel elle se trouve et aux dispositions applicables du droit
+international, y compris celles qui ont trait aux droits de l’homme.»
+Art. XI
+L’art. 8 de la Convention est remplacé par le suivant:
+
+5
+
+0.748.710.21
+
+Aviation
+
+«Art. 8
+1. Les infractions visées à l’art. 1 sont de plein droit comprises comme cas d’extradition dans tout traité d’extradition conclu entre Etats parties. Les Etats parties
+s’engagent à comprendre ces infractions comme cas d’extradition dans tout traité
+d’extradition à conclure entre eux.
+2. Si un Etat partie qui subordonne l’extradition à l’existence d’un traité est saisi
+d’une demande d’extradition par un autre Etat partie avec lequel il n’est pas lié par
+un traité d’extradition, il a la latitude de considérer la présente Convention comme
+constituant la base juridique de l’extradition en ce qui concerne les infractions visées
+à l’art. 1. L’extradition est subordonnée aux autres conditions prévues par le droit de
+l’Etat requis.
+3. Les Etats parties qui ne subordonnent pas l’extradition à l’existence d’un traité
+reconnaissent les infractions visées à l’art. 1 comme cas d’extradition entre eux dans
+les conditions prévues par le droit de l’Etat requis.
+4. Chacune des infractions est considérée, aux fins d’extradition entre Etats parties,
+comme ayant été commise tant au lieu de sa perpétration que sur le territoire des
+Etats parties tenus d’établir leur compétence en vertu du par. 1, al. (b), (c), (d) et (e),
+de l’art. 4, et qui ont établi leur compétence en vertu du par. 2 de l’art. 4.
+5. Les infractions visées aux al. (a) et (b) du par. 4 de l’art. 1 sont, aux fins d’extradition entre Etats parties, traitées comme équivalentes.»
+Art. XII
+L’art. 8bis suivant est ajouté à la Convention:
+«Art. 8bis
+Aucune des infractions visées à l’art. 1 ne sera considérée, aux fins d’extradition ou
+d’entraide judiciaire, comme une infraction politique, comme une infraction liée à
+une infraction politique ou comme une infraction inspirée par des motifs politiques.
+En conséquence, une demande d’extradition ou d’entraide judiciaire fondée sur une
+telle infraction ne peut être refusée au seul motif qu’elle concerne une infraction
+politique, une infraction liée à une infraction politique ou une infraction inspirée par
+des motifs politiques.»
+Art. XIII
+L’art. 8ter suivant est ajouté à la Convention:
+«Art. 8ter
+Aucune disposition de la présente Convention ne sera interprétée comme impliquant
+une obligation d’extradition ou d’entraide judiciaire si l’Etat partie requis a des
+raisons sérieuses de croire que la demande d’extradition concernant les infractions
+visées à l’art. 1 ou la demande d’entraide judiciaire concernant de telles infractions a
+été présentée aux fins de poursuivre ou de punir une personne pour des raisons de
+race, de religion, de nationalité, d’origine ethnique, d’opinions politiques ou de sexe,
+
+6
+
+Répression de la capture illicite d’aéronefs. Prot. add.
+
+0.748.710.21
+
+ou que donner suite à cette demande porterait préjudice à la situation de cette personne pour l’une quelconque de ces raisons.»
+Art. XIV
+A l’art. 9 de la Convention, le par. 1 est remplacé par le suivant:
+«Art. 9
+1. Lorsque l’un des actes visés au par. 1 de l’art. 1 est accompli ou sur le point
+d’être accompli, les Etats parties prennent toutes mesures appropriées pour restituer
+ou conserver le contrôle de l’aéronef à son commandant légitime.»
+Art. XV
+A l’art. 10 de la Convention, le par. 1 est remplacé par le suivant:
+«Art. 10
+1. Les Etats parties s’accordent l’entraide judiciaire la plus large possible dans toute
+procédure pénale relative aux infractions visées à l’art. 1 et aux autres actes visés à
+l’art. 4. Dans tous les cas, le droit applicable est celui de l’Etat requis.»
+Art. XVI
+L’art. 10bis suivant est ajouté à la Convention:
+«Art. 10bis
+Tout Etat partie qui a lieu de croire que l’une des infractions visées à l’art. 1 sera
+commise fournit, en conformité avec les dispositions de son droit interne, tous
+renseignements utiles en sa possession aux Etats parties qui à son avis seraient les
+Etats visés aux par. 1 et 2 de l’art. 4.»
+Art. XVII
+1. Toutes les mentions «Etat contractant» et «Etats contractants» figurant dans la
+Convention sont remplacées par «Etat partie» et «Etats parties», respectivement.
+2. Modification du texte anglais sans objet en français.
+Art. XVIII
+Les textes de la Convention rédigés en arabe et en chinois qui sont annexés au
+présent Protocole, conjointement avec les textes de la Convention rédigés en français, en anglais, en espagnol et en russe, font également foi.
+Art. XIX
+Entre les Etats Parties au présent Protocole, la Convention et le présent Protocole
+sont considérés et interprétés comme un seul et même instrument, qui porte le titre
+«Convention de La Haye amendée par le Protocole de Pékin de 2010».
+7
+
+0.748.710.21
+
+Aviation
+
+Art. XX
+Le présent Protocole est ouvert à Pékin le 10 septembre 2010 à la signature des Etats
+participant à la Conférence diplomatique sur la sûreté de l’aviation tenue à Pékin du
+30 août au 10 septembre 2010. Après le 27 septembre 2010, le Protocole sera ouvert
+à la signature de tous les Etats au siège de l’Organisation de l’aviation civile internationale à Montréal jusqu’à ce qu’il entre en vigueur conformément à l’art. XXIII.
+Art. XXI
+1. Le présent Protocole est soumis à ratification, acceptation ou approbation. Les
+instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du
+Secrétaire général de l’Organisation de l’aviation civile internationale, qui est désignée par les présentes comme dépositaire.
+2. La ratification, l’acceptation ou l’approbation du présent Protocole par tout Etat
+qui n’est pas un Etat partie à la Convention a l’effet d’une ratification, d’une acceptation ou d’une approbation de la Convention de La Haye amendée par le Protocole
+de Pékin de 2010.
+3. Tout Etat qui ne ratifie, n’accepte ou n’approuve pas le présent Protocole conformément au par. 1 du présent article peut y adhérer à tout moment. L’instrument
+d’adhésion sera déposé auprès du dépositaire.
+Art. XXII
+Au moment de ratifier, d’accepter ou d’approuver le présent Protocole, ou d’y adhérer, tout Etat partie:
+(a) informera le dépositaire de la compétence qu’il a établie en vertu de son
+droit interne conformément au par. 2 de l’art. 4 de la Convention de La Haye
+amendée par le Protocole de Pékin de 2010, et informera immédiatement le
+dépositaire de tout changement;
+(b) pourra déclarer qu’il appliquera les dispositions de l’al. (d) du par. 3 de
+l’art. 1 de la Convention de La Haye amendée par le Protocole de Pékin de
+2010, conformément aux principes de son droit pénal concernant les exemptions de responsabilité pour raisons familiales.
+Art. XXIII
+1. Le présent Protocole entrera en vigueur le premier jour du deuxième mois suivant
+la date du dépôt du vingt-deuxième instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion.
+2. Pour tout Etat qui ratifie, accepte ou approuve le présent Protocole, ou qui y
+adhère, après le dépôt du vingt-deuxième instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion, le Protocole entrera en vigueur le premier jour du
+deuxième mois suivant la date du dépôt par cet Etat de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+
+8
+
+Répression de la capture illicite d’aéronefs. Prot. add.
+
+0.748.710.21
+
+3. Dès que le présent Protocole entrera en vigueur, il sera enregistré auprès des
+Nations Unies par le dépositaire.
+Art. XXIV
+1. Tout Etat partie peut dénoncer le présent Protocole par notification écrite adressée au dépositaire.
+2. La dénonciation prendra effet un an après la date à laquelle le dépositaire aura
+reçu la notification.
+Art. XXV
+Le dépositaire informera rapidement tous les Etats parties au présent Protocole et
+tous les Etats signataires ou qui adhéreront au présent Protocole de la date de chaque
+signature, de la date du dépôt de chaque instrument de ratification, d’approbation,
+d’acceptation ou d’adhésion, de la date d’entrée en vigueur du présent Protocole et
+d’autres renseignements pertinents.
+En foi de quoi les plénipotentiaires soussignés, dûment autorisés, ont signé le présent
+Protocole.
+Fait à Pékin le 10 septembre 2010 en langues française, anglaise, arabe, chinoise,
+espagnole et russe, tous les textes faisant également foi après la vérification effectuée par le Secrétariat de la Conférence, sous l’autorité du Président de la Conférence, dans les quatre-vingt-dix jours suivant cette date, pour ce qui est de la concordance des textes entre eux. Le présent Protocole sera déposé aux archives de
+l’Organisation de l’aviation civile internationale, et le dépositaire en transmettra des
+copies certifiées conformes à tous les Etats contractants au présent Protocole.
+(Suivent les signatures)
+
+9
+
+0.748.710.21
+
+Aviation
+
+Champ d’application le 10 janvier 2018
+Entrée en vigueur
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Bahreïn
+Bénin
+Congo (Brazzaville)
+Cuba*
+Côte d’Ivoire*
+France
+Gambie
+Guyana
+Koweït
+Mali
+Malte
+Mozambique
+Myanmar
+Ouganda
+Panama
+Pays-Bas*
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)*
+République dominicaine
+République tchèque*
+Sainte-Lucie*
+Sierra Leone
+Suisse
+Swaziland
+
+26 octobre
+27 octobre
+1er octobre
+20 décembre
+20 mars
+15 décembre
+30 novembre
+26 février
+28 juillet
+14 novembre
+26 septembre
+17 août
+20 mars
+28 novembre
+9 octobre
+17 mars
+
+2017 A
+2017
+2014 A
+2012 A
+2015 A
+2016
+2015
+2013 A
+2014 A
+2012
+2016 A
+2016 A
+2013 A
+2017
+2015
+2016
+
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+
+17 mars
+22 mars
+2 juillet
+12 septembre
+25 novembre
+11 décembre
+23 novembre
+
+2016
+2013
+2013
+2012
+2015
+2014 A
+2016 A
+
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+
+* Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
+de l’aviation civile internationale (OACI): www.icao.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+10
