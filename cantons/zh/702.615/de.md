@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.615"
 title: "Verordnung zum Schutze des Eigentales"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/702.615-071.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/702.615-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22032"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -117,7 +117,7 @@ Nicht bewilligungspflichtig sind die für die herkömmliche Bestellung von Wald,
 
 ###### § 11
 
-<sup>1</sup> Bewilligungsgesuche sind mit den nötigen Unterlagen, bei Bauten unter Beilage eines Situationsplanes, der Grundriss- und Fassadenpläne sowie eines Beschriebes der für die äussere Gestaltung zur Verwendung kommenden Materialien und Farben, dem Gemeinderat einzureichen.
+<sup>1</sup> Bewilligungsgesuche sind mit den nötigen Unterlagen, bei Bauten unter Beilage eines Situationsplanes, der Grundriss- und Fassadenpläne sowie eines Beschriebes der für die äussere Gestaltung zur Verwendung kommenden Materialien und Farben, dem Gemeindevorstand[^3] einzureichen.
 
 <sup>2</sup> Dieser leitet sie mit seiner Stellungnahme an die Direktion der öffentlichen Bauten weiter.
 
@@ -133,7 +133,7 @@ In diese Zone fallen alle Waldparzellen ohne Rücksicht auf die Eigentumsverhäl
 
 <sup>1</sup> Rodungsbewilligungen dürfen nur vom Regierungsrat und nur dann erteilt werden, wenn weder durch die Rodung noch durch die geplanten Massnahmen eine Beeinträchtigung des Landschaftsbildes eintritt.
 
-<sup>2</sup> Kahlschläge dürfen nur mit Zustimmung des kantonalen Forstdienstes[^3] und nur dann bewilligt werden, wenn sie keine Beeinträchtigung des Landschaftsbildes bewirken.
+<sup>2</sup> Kahlschläge dürfen nur mit Zustimmung des kantonalen Forstdienstes[^4] und nur dann bewilligt werden, wenn sie keine Beeinträchtigung des Landschaftsbildes bewirken.
 
 # V. Schlussbestimmungen
 
@@ -149,7 +149,7 @@ Gegen alle gestützt auf die Verordnung erlassenen Verfügungen der Direktion de
 
 <sup>1</sup> Bei Übertretung der Vorschriften dieser Verordnung kann die Direktion der öffentlichen Bauten Wiederherstellung des früheren Zustandes verlangen. Wird einem solchen Befehl keine Folge gegeben, so ist die Direktion der öffentlichen Bauten berechtigt, die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
 
-<sup>2</sup> Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse[^4] bis auf Fr. 1000 bestraft werden, sofern nicht die Bestimmungen des Strafgesetzbuches[^5] zur Anwendung gelangen.
+<sup>2</sup> Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse[^5] bis auf Fr. 1000 bestraft werden, sofern nicht die Bestimmungen des Strafgesetzbuches[^6] zur Anwendung gelangen.
 
 ###### § 17
 
@@ -163,6 +163,7 @@ Zonenplan zur Verordnung zum Schutze des Eigentales vom 16. Marz 1967
 
 [^1]: OS 42, 661 und GS V, 256.
 [^2]: LS 230.
-[^3]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 640). In Kraft seit 1. August 1998.
-[^4]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 813; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^5]: SR 311.0.
+[^3]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^4]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 640). In Kraft seit 1. August 1998.
+[^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 813; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^6]: SR 311.0.
