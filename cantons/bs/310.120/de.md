@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2016-05-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/3796/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/4276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 12. Mai 2016)
+Vom 6. Dezember 2011 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -603,7 +603,7 @@ beschliesst:
 
 ###### § 55
 
-<sup>1</sup> Während sechs Jahren nach Wirksamkeit dieses Erlasses können Stellvertretungen in Drogerien während 40% der allgemein üblichen Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. \*
+<sup>1</sup> Während sieben Jahren nach Wirksamkeit dieses Erlasses können Stellvertretungen in Drogerien während 40% der allgemein üblichen Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. \*
 
 <sup>2</sup> Während dieser Zeit muss die fachliche Rücksprache mit der Bewilligungsinhaberin oder dem Bewilligungsinhaber, der fachlichen Leitung oder einer Stellvertretung gemäss § 29 gewährleistet werden.
 
@@ -714,6 +714,7 @@ KB 10.12.2011
 | 22.12.2015 | 01.01.2016 | § 61 | eingefügt | KB 22.12.2015 |
 | 03.05.2016 | 12.05.2016 | Titel X.9. | eingefügt | KB 11.05.2016 |
 | 03.05.2016 | 12.05.2016 | § 53a | eingefügt | KB 11.05.2016 |
+| 14.11.2017 | 01.01.2018 | § 55 Abs. 1 | geändert | KB 18.11.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -762,6 +763,7 @@ KB 10.12.2011
 | § 53a | 03.05.2016 | 12.05.2016 | eingefügt | KB 11.05.2016 |
 | § 54 | 22.10.2013 | 27.10.2013 | aufgehoben | - |
 | § 55 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 55 Abs. 1 | 14.11.2017 | 01.01.2018 | geändert | KB 18.11.2017 |
 | § 56 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 57 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 58 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
