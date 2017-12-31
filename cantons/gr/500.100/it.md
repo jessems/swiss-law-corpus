@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "it"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/45774/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45779/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.100
 
 Ordinanza sulle tasse in campo sanitario
-del 12 aprile 2011 (stato 1 aprile 2017)
+del 12 aprile 2011 (stato 1 gennaio 2018)
 
 emanata dal Governo il 12 aprile 2011
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 75 cpv. 3 della legge sulla
@@ -133,11 +133,10 @@ b)
 15 franchi a partire dal secondo blocco per invio;
 c)
 25 franchi in caso di ripetizione dell'invio di un blocco.
-Art. 6
-Settore delle sepolture
-1
-Per il rilascio di autorizzazioni per l'esumazione di cadaveri si riscuote una tassa di
-300 franchi.
+Art. 6 *
+
+…
+
 Art. 7
 Esperimenti clinici
 1
@@ -155,6 +154,8 @@ Per l'adeguamento di autorizzazioni esistenti, nei seguenti casi viene riscossa 
 tassa da 80 a 300 franchi: *
 a) * rilevamento da parte di un nuovo ente responsabile o di una nuova istituzione;
 b) * cambiamento del nome dell'ente responsabile o dell'istituzione;
+c) * cambiamento dell'ente responsabile o dell'istituzione;
+d) * nuovo proprietario;
 1)
 
 www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
@@ -162,15 +163,8 @@ www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
 3
 
 500.100
-c) *
-d) *
-e) *
-f) *
-
-cambiamento dell'ente responsabile o dell'istituzione;
-nuovo proprietario;
-cambiamento del nome del titolare dell'autorizzazione;
-cambiamento della persona responsabile o del direttore oppure del farmacista
+e) * cambiamento del nome del titolare dell'autorizzazione;
+f) * cambiamento della persona responsabile o del direttore oppure del farmacista
 consulente;
 g) * nuova sede o cambiamento di indirizzo.
 Art. 9
@@ -245,6 +239,7 @@ Decisione
 21.03.2017
 21.03.2017
 21.03.2017
+20.06.2017
 
 Entrata in vigore
 01.05.2011
@@ -285,6 +280,7 @@ Entrata in vigore
 01.04.2017
 01.04.2017
 01.04.2017
+01.01.2018
 
 Elemento
 atto normativo
@@ -325,6 +321,7 @@ Art. 8 cpv. 1, d)
 Art. 8 cpv. 1, e)
 Art. 8 cpv. 1, f)
 Art. 8 cpv. 1, g)
+Art. 6
 
 Cambiamento
 prima versione
@@ -365,6 +362,7 @@ introduzione
 introduzione
 introduzione
 introduzione
+abrogazione
 
 Rimando AGS
 2016-012
@@ -386,6 +384,7 @@ Rimando AGS
 2017-013
 2017-013
 2017-013
+2017-024
 
 5
 
@@ -420,6 +419,7 @@ Art. 4 cpv. 3
 Art. 5 cpv. 1
 Art. 5 cpv. 2
 Art. 5 cpv. 3
+Art. 6
 Art. 7 cpv. 3
 Art. 8
 Art. 8 cpv. 1
@@ -462,6 +462,7 @@ Decisione
 01.07.2014
 01.07.2014
 01.07.2014
+20.06.2017
 21.03.2017
 21.03.2017
 21.03.2017
@@ -502,6 +503,7 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2018
 01.04.2017
 01.04.2017
 01.04.2017
@@ -542,6 +544,7 @@ introduzione
 modifica
 modifica
 introduzione
+abrogazione
 introduzione
 modifica titolo
 modifica
@@ -564,6 +567,7 @@ Rimando AGS
 2017-013
 2017-013
 2017-013
+2017-024
 2017-013
 2017-013
 2017-013
