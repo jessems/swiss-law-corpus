@@ -3,140 +3,90 @@ jurisdiction: "AG"
 number: "730.111"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Enteignung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/2376/de"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/730.111/versions/2538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/810"
-format: "pdf"
+format: "lexwork"
 ---
 
 730.111
 
-Vollziehungsverordnung zum Bundesgesetz über die
-Enteignung
-Vom 18. Dezember 1931 (Stand 1. Januar 2013)
+Vollziehungsverordnung zum Bundesgesetz über die Enteignung
+
+Vom 18.12.1931 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
-in Vollziehung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung 1) und
-der Verordnung des Bundesgerichts vom 22. Mai 1931 über die Beurteilung von
-Schadenersatzansprüchen nach Art. 15 des Enteignungsgesetzes 2),
+
+in Vollziehung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung[^1] und der Verordnung des Bundesgerichts vom 22. Mai 1931 über die Beurteilung von Schadenersatzansprüchen nach Art. 15 des Enteignungsgesetzes[^2],
+
 beschliesst:
-§ 1
-Zur Beurteilung von Forderungen auf Ersatz des Schadens, der entsteht:
-1.
-aus Handlungen zur Vorbereitung eines Unternehmens, für das die Enteignung beansprucht wird, und
-2.
-im Verlaufe des Betriebes von elektrischen Stark- und Schwachstromanlagen
-infolge von Änderungen und Reparaturen an den elektrischen Leitungen,
-ist der Bezirksgerichtspräsident, in dessen Bezirk sich die geschädigte Sache oder
-bei Grenzgrundstücken der überwiegende Teil des vom Schaden betroffenen Abschnittes derselben befindet, als Einzelrichter zuständig.
-2
-Der Gerichtspräsident ist befugt, den Bezirksgerichtsschreiber als Protokollführer
-beizuziehen.
-1
 
-§ 2
-1
-Das Beschwerdeverfahren gemäss Art. 12 der bundesgerichtlichen Verordnung
-richtet sich nach dem Zivilprozessrecht. *
-2
-Die Erteilung aufschiebender Wirkung gemäss Art. 11 derselben Verordnung ist
-Sache des Obergerichtspräsidenten.
+###### § 1
 
-1)
-2)
+<sup>1</sup> Zur Beurteilung von Forderungen auf Ersatz des Schadens, der entsteht: \*
 
-SR 711
-SR 711.2
+- 1. aus Handlungen zur Vorbereitung eines Unternehmens, für das die Enteignung beansprucht wird, und
+- 2. im Verlaufe des Betriebes von elektrischen Stark- und Schwachstromanlagen infolge von Änderungen und Reparaturen an den elektrischen Leitungen,
 
-* Änderungstabellen am Schluss des Erlasses
-AGS Bd. 2 S. 451
+ist die Bezirksgerichtspräsidentin beziehungsweise der Bezirksgerichtspräsident, in deren beziehungsweise dessen Bezirk sich die geschädigte Sache oder bei Grenzgrundstücken der überwiegende Teil des vom Schaden betroffenen Abschnittes derselben befindet, als Einzelrichterin beziehungsweise Einzelrichter zuständig.
 
-1
+<sup>2</sup> Die Bezirksgerichtspräsidentin beziehungsweise der Bezirksgerichtspräsident ist befugt, die Bezirksgerichtsschreiberin beziehungsweise den Bezirksgerichtsschreiber zur Protokollführung beizuziehen. \*
 
-730.111
-§ 3
-1
-Zur Verteilung der Entschädigung an die Berechtigten gemäss den Art. 96–100 des
-Gesetzes sind die Grundbuchämter mit dem Vorbehalte zuständig, dass die Anweisung der Auszahlungen nach den Vorschriften über die Finanzverwaltung (§ 13 der
-Grossratsverordnung vom 4. Oktober 1915) durch die Staatsbuchhaltung und die
-Finanzkontrolle erfolgt.
-2
-Besondere Weisungen des Departements Finanzen und Ressourcen über die rechnungsmässige Behandlung dieser Geschäfte bleiben vorbehalten. *
-§ 4*
-Als kantonale Depositenanstalt im Sinne von Art. 100 Abs. 3 des Gesetzes gilt die
-Aargauische Kantonalbank. Das Departement Finanzen und Ressourcen ist ermächtigt, auch andere Geldinstitute zu bezeichnen, bei welchen Depositen gemacht werden dürfen.
-1
+###### § 2
 
-§ 5
-1
-Die gegenwärtige Verordnung tritt am 1. Januar 1932 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+<sup>1</sup> Das Beschwerdeverfahren gemäss Art. 12 der bundesgerichtlichen Verordnung richtet sich nach dem Zivilprozessrecht. \*
+
+<sup>2</sup> Die Erteilung aufschiebender Wirkung gemäss Art. 11 derselben Verordnung ist Sache des Obergerichtspräsidenten.
+
+###### § 3
+
+<sup>1</sup> Zur Verteilung der Entschädigung an die Berechtigten gemäss den Art. 96–100 des Gesetzes sind die Grundbuchämter mit dem Vorbehalte zuständig, dass die Anweisung der Auszahlungen nach den Vorschriften über die Finanzverwaltung (§ 13 der Grossratsverordnung vom 4. Oktober 1915) durch die Staatsbuchhaltung und die Finanzkontrolle erfolgt.
+
+<sup>2</sup> Besondere Weisungen des Departements Finanzen und Ressourcen über die rechnungsmässige Behandlung dieser Geschäfte bleiben vorbehalten. \*
+
+###### § 4 \*
+
+<sup>1</sup> Als kantonale Depositenanstalt im Sinne von Art. 100 Abs. 3 des Gesetzes gilt die Aargauische Kantonalbank. Das Departement Finanzen und Ressourcen ist ermächtigt, auch andere Geldinstitute zu bezeichnen, bei welchen Depositen gemacht werden dürfen.
+
+###### § 5
+
+<sup>1</sup> Die gegenwärtige Verordnung tritt am 1. Januar 1932 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 
 Aarau, den 18. Dezember 1931
 
 Im Namen des Regierungsrates
+
 Der Landammann
-ZAUGG
+
+Zaugg
+
 Der Staatsschreiber
-DR. W. HEUBERGER
 
-2
+Dr. W. Heuberger
 
-730.111
+Bd. 2 S. 451
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.08.2005
-10.08.2005
-27.06.2012
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
-01.09.2005
-01.09.2005
-01.01.2013
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 18.12.1931 | 01.01.1932 | Erlass | Erstfassung | Bd. 2 S. 451 |
+| 10.08.2005 | 01.09.2005 | § 3 Abs. 2 | geändert | 2005 S. 428 |
+| 10.08.2005 | 01.09.2005 | § 4 | totalrevidiert | 2005 S. 428 |
+| 27.06.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/5-09 |
+| 27.09.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 1 Abs. 2 | geändert | 2017/9-15 |
 
-Element
-§ 3 Abs. 2
-§4
-§ 2 Abs. 1
+# Änderungstabelle - Nach Paragraph
 
-Änderung
-geändert
-totalrevidiert
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.12.1931 | 01.01.1932 | Erstfassung | Bd. 2 S. 451 |
+| § 1 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 1 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 3 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 428 |
+| § 4 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 428 |
 
-AGS Fundstelle
-AGS 2005 S. 428
-AGS 2005 S. 428
-AGS 2012/5-9
-
-3
-
-730.111
-
-Änderungstabelle - Nach Paragraph
-Element
-§ 2 Abs. 1
-§ 3 Abs. 2
-§4
-
-4
-
-Beschluss
-27.06.2012
-10.08.2005
-10.08.2005
-
-Inkrafttreten
-01.01.2013
-01.09.2005
-01.09.2005
-
-Änderung
-geändert
-geändert
-totalrevidiert
-
-AGS Fundstelle
-AGS 2012/5-9
-AGS 2005 S. 428
-AGS 2005 S. 428
+[^1]: SR 711
+[^2]: SR 711.2
