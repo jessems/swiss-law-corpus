@@ -3,25 +3,28 @@ jurisdiction: "TI"
 number: "946.110"
 title: "Regolamento sulla metrologia"
 lang: "it"
-version: "2017-08-08"
-source: "https://www.lexfind.ch/tolv/114390/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/114397/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21049"
 format: "pdf"
 ---
 
-11.1.1.1.1
+946.110
+
 Regolamento
-sulla metrologia (Rmetro)
+sulla metrologia
+(Rmetro)
 (del 3 agosto 2017)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge federale sulla metrologia del 17 giugno 2011 (LMetr),
 decreta:
 Autorità competente
-1Il Dipartimento delle istituzioni, Polizia cantonale, Sezione polizia amministrativa (in
-Art. 1
-seguito: Sezione) è l’autorità competente ad applicare la legge.
-2Essa procede di regola per il tramite dei verificatori.
+1Il Dipartimento delle istituzioni, Polizia cantonale, Servizi generali, Servizio
+Art. 11
+autorizzazioni, commercio e giochi (di seguito Servizio) è l’autorità competente ad applicare la
+legge.
+2Esso procede di regola per il tramite dei verificatori.
 Designazione dei verificatori
 1I verificatori di circondario sono designati dal Dipartimento delle istituzioni.
 Art. 2
@@ -41,7 +44,7 @@ verificazione e le indennità previste dall’Ordinanza sugli emolumenti di veri
 novembre 2005.
 2Il verificatore è tenuto a rilasciare per ogni operazione eseguita una fattura e conservarne copia
 per 10 anni.
-3L’elenco delle fatture è inviato ogni anno alla Sezione.
+3L’elenco delle fatture è inviato ogni anno al Servizio.2
 Indennità per lavori eseguiti fuori dagli
 Uffici circondariali
 1Per i lavori eseguiti fuori dagli Uffici circondariali i verificatori possono addebitare le
@@ -62,34 +65,44 @@ Compensi e indennità
 1A compenso delle attività di competenza cantonale prescritte dalla legislazione sulla
 Art. 7
 metrologia, i verificatori percepiscono dal Cantone un’indennità globale giornaliera di fr. 1000.–.
-2I verificatori eseguono le attività di spettanza cantonale entro i seguenti limiti:
-a) per il controllo dei prodotti preimballati dei produttori industriali massimo 15 giorni all’anno;
-b) per il controllo dei prodotti preimballati dei produttori con punti di vendita massimo 15 giorni
-all’anno;
+1
+2
 
+Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+Cpv. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+1
+
+946.110
+2I verificatori eseguono le attività di spettanza cantonale entro i seguenti limiti:
+
+a)
+b)
 c)
 
+per il controllo dei prodotti preimballati dei produttori industriali massimo 15 giorni all’anno;
+per il controllo dei prodotti preimballati dei produttori con punti di vendita massimo 15 giorni
+all’anno;
 per l’ispezione generale, che deve essere effettuata almeno una volta ogni 4 anni, massimo
 20 giorni.
 
 Rapporti
-1Entro il 31 gennaio di ogni anno la Sezione, sentiti i verificatori, fissa gli obiettivi
-Art. 8
+1Entro il 31 gennaio di ogni anno il Servizio, sentiti i verificatori, fissa gli obiettivi
+Art. 83
 d’attività dell’anno.
-2Entro il 31 dicembre di ogni anno i verificatori presentano alla Sezione un rapporto dei controlli
+2Entro il 31 dicembre di ogni anno i verificatori presentano al Servizio un rapporto dei controlli
 eseguiti fornendo in particolare i seguenti dati: denominazione delle ditte controllate, luoghi e date
 dei controlli, numero dei test statistici eseguiti, totale dei giorni impiegati.
-3Essi inviano alla Sezione copia del rapporto di attività allestito per l’Ufficio federale di metrologia e
+3Essi inviano al Servizio copia del rapporto di attività allestito per l’Ufficio federale di metrologia e
 accreditamento (Metas).
 Devoluzione al Cantone
-Art. 9
-Entro il 31 marzo di ogni anno i verificatori versano al Cantone, previa fattura della
-Sezione, quanto previsto dall’articolo 8 dell’Ordinanza sugli emolumenti di verificazione del 23
+Art. 94
+Entro il 31 marzo di ogni anno i verificatori versano al Cantone, previa fattura del
+Servizio, quanto previsto dall’articolo 8 dell’Ordinanza sugli emolumenti di verificazione del 23
 novembre 2005.
 Reclamo
-1Contro le decisioni inerenti le tasse e i provvedimenti dei verificatori è dato reclamo
+1Contro le decisioni inerenti le tasse e i provvedimenti dei verificatori è dato reclamo al
 Art. 10
-alla Sezione entro il termine di 30 giorni.
+Servizio entro il termine di 30 giorni.5
 2Le persone interessate sono informate direttamente dai verificatori circa la possibilità del reclamo.
 Abrogazione
 Art. 11
@@ -99,11 +112,15 @@ Art. 11
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra
-1
-immediatamente in vigore.
+immediatamente in vigore.6
 
 Pubblicato nel BU 2017, 285.
 
-1
+Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+5 Cpv. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+6 Entrata in vigore: 8 agosto 2017 - BU 2017, 285.
+3
+4
 
-Entrata in vigore: 8 agosto 2017 - BU 2017, 285.
+2
