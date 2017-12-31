@@ -3,246 +3,273 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/3130/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/3132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-1
+Kanton Appenzell Innerrhoden
 
 412.011
 
-Standeskommissionsbeschluss
-zur Gymnasialverordnung
-vom 12. April 20161
-
+Standeskommissionsbeschluss zur
+Gymnasialverordnung
+vom 12. April 2016 (Stand 1. Januar 2018)
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 3, Art. 12 und Art. 15 der Gymnasialverordnung vom 30. November
-1998 (GymV),
+gestützt auf Art. 3, Art. 12 und Art. 15 der Gymnasialverordnung vom
+30. November 1998 (GymV),
 beschliesst:
 
 I. Organisation
-
 Art. 1
-1
-
-Die Schulleitung besteht aus dem Rektor, zwei Prorektoren und dem Verwalter.
 
 Schulleitung
 
-2
-
-Der Verwalter nimmt bei Geschäften, die seinen Aufgabenbereich berühren, an
-den Schulleitungssitzungen teil.
-3
-
-Die Schulleitung erlässt für alle Mitglieder Pflichtenhefte und kann für Kommissionen und Konferenzen Pflichtenhefte erlassen.
-4
-
-Die Pflichtenhefte der Schulleitung bedürfen der Genehmigung durch das Erziehungsdepartement.
-Art. 2
+Die Schulleitung besteht aus dem Rektor, zwei Prorektoren und dem Verwalter.
 1
 
-Die Prorektoren nehmen Aufgaben der Schulleitung wahr. Sie sind dem Rektor
-unterstellt.
+Der Verwalter nimmt bei Geschäften, die seinen Aufgabenbereich berühren, an den Schulleitungssitzungen teil.
+2
+
+Die Schulleitung erlässt für alle Mitglieder Pflichtenhefte und kann für
+Kommissionen und Konferenzen Pflichtenhefte erlassen.
+3
+
+Die Pflichtenhefte der Schulleitung bedürfen der Genehmigung durch das
+Erziehungsdepartement.
+4
+
+Art. 2
 
 Prorektoren
 
-2
-
-Ein Prorektor wird als Vertreter des Rektors bestimmt. Untereinander sind die Prorektoren gegenseitig Vertreter.
-Art. 3
+Die Prorektoren nehmen Aufgaben der Schulleitung wahr. Sie sind dem
+Rektor unterstellt.
 1
 
-Der Verwalter ist im Rahmen der Vorgaben der Schulleitung für die administrativen
-Belange der Schule verantwortlich.
+Ein Prorektor wird als Vertreter des Rektors bestimmt. Untereinander sind
+die Prorektoren gegenseitig Vertreter.
 2
 
-Er ist dem Rektor unterstellt.
-
-1 Mit Revision vom 20. Dezember 2016.
+Art. 3
 
 Verwalter
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-412.011
-
-2
-
-Art. 4
-Koordinationskommission
-
+Der Verwalter ist im Rahmen der Vorgaben der Schulleitung für die
+administrativen Belange der Schule verantwortlich.
 1
 
-Die Koordinationskommission dient der Verbindung zwischen Schulleitung und
-Lehrkörper sowie der gegenseitigen Abstimmung der Arbeiten. Sie behandelt pädagogische Themen, welche die ganze Schule betreffen.
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+412.011
 2
 
+Kanton Appenzell Innerrhoden
+
+Er ist dem Rektor unterstellt.
+
+Art. 4
+
+Koordinationskommission
+
+Die Koordinationskommission dient der Verbindung zwischen Schulleitung
+und Lehrkörper sowie der gegenseitigen Abstimmung der Arbeiten. Sie behandelt pädagogische Themen, welche die ganze Schule betreffen.
+1
+
 Sie setzt sich aus dem Rektor, den Prorektoren sowie einer durch das Departement festzulegenden Anzahl von Vertretern der Lehrerschaft und weiterer Schulbeteiligten zusammen.
+2
+
 3
 
 Sie wird vom Rektor oder einem Prorektor geführt.
+
 Art. 5
 
 Lehrpersonenkonferenz
 
+Die Lehrpersonenkonferenz dient dem Austausch unter allen Personen,
+die mit einem pädagogischen Auftrag an der Schule arbeiten. Sie behandelt
+Fragen der Schul- und Unterrichtsentwicklung sowie der beruflichen Weiterentwicklung.
 1
 
-Die Lehrpersonenkonferenz dient dem Austausch unter allen Personen, die mit
-einem pädagogischen Auftrag an der Schule arbeiten. Sie behandelt Fragen der
-Schul- und Unterrichtsentwicklung sowie der beruflichen Weiterentwicklung.
+Sie setzt sich aus der Schulleitung, allen Lehrpersonen sowie der
+Bibliotheksleitung zusammen. Sie kann weitere Personen als stimmberechtigte Mitglieder aufnehmen.
 2
 
-Sie setzt sich aus der Schulleitung, allen Lehrpersonen sowie der Bibliotheksleitung zusammen. Sie kann weitere Personen als stimmberechtigte Mitglieder aufnehmen.
+Die Schülerorganisation ist mit zwei nicht stimmberechtigten Vertretern in
+der Konferenz vertreten.
 3
 
-Die Schülerorganisation ist mit zwei nicht stimmberechtigten Vertretern in der Konferenz vertreten.
+Die Konferenz wird von einer Lehrperson, welche der Koordinationskommission angehört, geführt.
 4
 
-Die Konferenz wird von einer Lehrperson, welche der Koordinationskommission
-angehört, geführt.
 Art. 6
+
 Promotionskonferenz
 
+Die Promotionskonferenz dient dem Austausch und der Entscheidfindung
+in Fragen, welche die Entwicklung und die Leistungen der einzelnen Schüler betreffen. Sie entscheidet über die Promotion der Schüler.
 1
 
-Die Promotionskonferenz dient dem Austausch und der Entscheidfindung in Fragen, welche die Entwicklung und die Leistungen der einzelnen Schüler betreffen.
-Sie entscheidet über die Promotion der Schüler.
+Ihr gehören der Rektor, der die Konferenz leitet, die Prorektoren und alle
+Lehrpersonen, welche in der jeweiligen Klasse unterrichten, an. Sie kann
+weitere Personen aufnehmen.
 2
 
-Ihr gehören der Rektor, der die Konferenz leitet, die Prorektoren und alle Lehrpersonen, welche in der jeweiligen Klasse unterrichten, an. Sie kann weitere Personen
-aufnehmen.
+2
+
+Kanton Appenzell Innerrhoden
 Art. 7
-Fachehrpersonenkonferenz
-
-1
-
-Die Konferenz der Fachlehrpersonen dient der Koordination der Lehrarbeit auf der
-Klassenebene sowie dem Austausch unter den Beteiligten.
-2
-
-Sie setzt sich aus den an einer Klasse beteiligten Lehrpersonen zusammen. Sie
-kann weitere Personen beiziehen und wird durch die jeweilige Klassenlehrperson
-geführt.
-Art. 8
-Weitere Gremien
-
-Die Schulleitung kann weitere Gremien zur fachlichen Kooperation und zur Vernetzung einrichten, insbesondere Fachschaften oder Verwaltungsgremien.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-3
 
 412.011
 
-Art. 9
+Fachehrpersonenkonferenz
+
+Die Konferenz der Fachlehrpersonen dient der Koordination der Lehrarbeit auf der Klassenebene sowie dem Austausch unter den Beteiligten.
 1
 
-Eine Klasse soll im Regelfall mindestens 15 und höchstens 26 Schüler umfassen.
+Sie setzt sich aus den an einer Klasse beteiligten Lehrpersonen zusam men. Sie kann weitere Personen beiziehen und wird durch die jeweilige
+Klassenlehrperson geführt.
+2
+
+Art. 8
+
+Weitere Gremien
+
+Die Schulleitung kann weitere Gremien zur fachlichen Kooperation und
+zur Vernetzung einrichten, insbesondere Fachschaften oder Verwaltungsgremien.
+1
+
+Art. 9
 
 Klassen
 
+Eine Klasse soll im Regelfall mindestens 15 und höchstens 26 Schüler
+umfassen.
+1
+
+Über Ausnahmen entscheidet das Departement, wobei der Schulleitung
+ein Antragsrecht zusteht.
 2
 
-Über Ausnahmen entscheidet das Departement, wobei der Schulleitung ein Antragsrecht zusteht.
+Das Erziehungsdepartement legt jeweils im Frühjahr aufgrund der zu erwartenden Schülerzahlen die Klassenzahlen für das nächste Schuljahr fest.
 3
 
-Das Erziehungsdepartement legt jeweils im Frühjahr aufgrund der zu erwartenden
-Schülerzahlen die Klassenzahlen für das nächste Schuljahr fest.
 II. Stellenplan
-
 Art. 10
 1
 
-Der Stellenplan umfasst sämtliche Stellen am Gymnasium St. Antonius.
-
 Stellenplan
 
+Der Stellenplan umfasst sämtliche Stellen am Gymnasium St. Antonius.
+
+Er ist unterteilt in einen Stellenplan für das Lehrpersonal und einen für das
+Verwaltungspersonal.
 2
 
-Er ist unterteilt in einen Stellenplan für das Lehrpersonal und einen für das Verwaltungspersonal.
-2
-
-Er wird jährlich durch das Erziehungsdepartement überprüft.
 Art. 11
-
 1
-
-Eine Klasse umfasst 1.8 volle Lehrpersonenstellen.
-
-2
-
-Auf Antrag der Schulleitung kann das Departement die Anzahl der Lehrpersonenstellen zeitlich begrenzt verändern.
 
 Stellen pro Klasse
 
-3
+Eine Klasse umfasst 1.8 volle Lehrpersonenstellen.
 
-Schulassistenten und Begleitpersonen werden nicht bei den Lehrpersonen angerechnet, sondern als Verwaltungspersonal angestellt.
-Art. 12
-1
-
-Das Pensum der pädagogischen Schulleitung umfasst insgesamt höchstens
-35 Lektionen (35/23), davon entfallen in der Regel 17 Lektionen auf den Rektor.
-
-Schulleitungspensen
-
+Auf Antrag der Schulleitung kann das Departement die Anzahl der Lehrpersonenstellen zeitlich begrenzt verändern.
 2
 
-Die Aufteilung auf die einzelnen Mitglieder wird durch das Departement vorgenommen.
-III. Lehrpersonen
-
-Art. 13
-Die Arbeitszeit für Lehrpersonen am Gymnasium gliedert sich in die Hauptelemente
-Unterrichtszeit und unterrichtsfreie Zeit.
-
-Arbeitszeit
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+3
 
 412.011
 
-4
+Kanton Appenzell Innerrhoden
 
-Art. 14
-Unterrichtszeit
+Schulassistenten und Begleitpersonen werden nicht bei den Lehrpersonen
+angerechnet, sondern als Verwaltungspersonal angestellt.
+3
 
+Art. 12
+
+Schulleitungspensen
+
+Das Pensum der pädagogischen Schulleitung umfasst insgesamt höchstens 35 Lektionen (35/23), davon entfallen in der Regel 17 Lektionen auf
+den Rektor.
 1
 
-Die Unterrichtszeit beträgt für Lehrpersonen mit akademischen Fächern bei einem
-Vollpensum 23 Lektionen à 45 Minuten pro Woche.
+Die Aufteilung auf die einzelnen Mitglieder wird durch das Departement
+vorgenommen.
 2
 
-Für die übrigen Lehrpersonen beträgt sie bei einem Vollpensum 28 Lektionen à
-45 Minuten pro Woche.
+III. Lehrpersonen
+Art. 13
+
+Arbeitszeit
+
+Die Arbeitszeit für Lehrpersonen am Gymnasium gliedert sich in die
+Hauptelemente Unterrichtszeit und unterrichtsfreie Zeit.
+1
+
+Art. 14
+
+Unterrichtszeit
+
+Die Unterrichtszeit beträgt für Lehrpersonen mit akademischen Fächern
+bei einem Vollpensum 23 Lektionen à 45 Minuten pro Woche.
+1
+
+Für die übrigen Lehrpersonen beträgt sie bei einem Vollpensum 28 Lektionen à 45 Minuten pro Woche.
+2
+
 Art. 15
-Unterrichtsfreie
-Zeit
+1
 
 Die unterrichtsfreie Zeit dient der
-a) Unterrichts- und Semesterplanung;
-b) Vor- und Nachbearbeitung der Lektionen;
-c) Vorbereitung und Organisation von Projekten;
-d) Betreuung und Beratung der Schüler und Zusammenarbeit mit den Eltern;
-e) Fortbildung;
-f) Erledigung administrativer Aufgaben;
-g) Erledigung von Gemeinschaftsaufgaben.
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+4
+
+Unterrichtsfreie Zeit
+
+Unterrichts- und Semesterplanung;
+Vor- und Nachbearbeitung der Lektionen;
+Vorbereitung und Organisation von Projekten;
+Betreuung und Beratung der Schüler und Zusammenarbeit mit den
+Eltern;
+Fortbildung;
+Erledigung administrativer Aufgaben;
+Erledigung von Gemeinschaftsaufgaben.
+
+Kanton Appenzell Innerrhoden
 Art. 16
+
+412.011
 
 Präsenzverpflichtung
 
+Die Schulleitung kann Lehrpersonen für Arbeitsbereiche ausserhalb des
+Unterrichts zur Präsenz verpflichten:
 1
 
-Die Schulleitung kann Lehrpersonen für Arbeitsbereiche ausserhalb des Unterrichts zur Präsenz verpflichten:
-a) während der Unterrichtswochen für durchschnittlich höchstens fünf Stunden pro
-Woche;
-b) während der unterrichtsfreien Zeit für höchstens fünf Tage pro Semester.
-2
+a)
+b)
+
+während der Unterrichtswochen für durchschnittlich höchstens fünf
+Stunden pro Woche;
+während der unterrichtsfreien Zeit für höchstens fünf Tage pro Semester.
 
 Die Schulleitung kann Lehrpersonen mit Teilpensen die Präsenzverpflichtung angemessen kürzen.
+2
+
 Art. 17
+
 Ferienanspruch
 
 1
@@ -256,88 +283,153 @@ Der Ferienbezug ist mit der Schulleitung abzusprechen.
 3
 
 Die Schulleitung kann für den Bezug Weisungen erlassen.
+
 Art. 18
 
 Gehaltseinstufung
 
+Lehrpersonen in akademischen Fächern werden in die Klasse 16 oder 17
+gemäss Anhang eingereiht.
 1
 
-Lehrpersonen in akademischen Fächern werden in die Klasse 16 oder 17 gemäss
-Anhang eingereiht.
+Lehrpersonen in gestalterischen und musischen Fächern werden in die
+Klassen 15 bis 17 gemäss Anhang eingereiht.
 2
 
-Lehrpersonen in gestalterischen und musischen Fächern werden in die Klassen 15
-bis 17 gemäss Anhang eingereiht.
+Lehrpersonen für Sport werden in die Klasse 15 oder 16 gemäss Anhang
+eingereiht.
 3
 
-Lehrpersonen für Sport werden in die Klasse 15 oder 16 gemäss Anhang eingereiht.
+Die Standeskommission kann in besonderen Fällen eine andere Einstufung vornehmen oder die Ausrichtung von Funktionszulagen beschliessen.
 4
 
-Die Standeskommission kann in besonderen Fällen eine andere Einstufung vornehmen oder die Ausrichtung von Funktionszulagen beschliessen.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-5
-
-412.011
-
 Art. 19
-1
-
-Das Gehalt gemäss Anhang bezieht sich auf ein ganzes Jahr und ein volles Pensum. Es wird unter Einbezug allfälliger Funktionszulagen in 13 Monatsraten ausbezahlt.
 
 Jahresgehalt
 
+Das Gehalt gemäss Anhang bezieht sich auf ein ganzes Jahr und ein volles Pensum. Es wird unter Einbezug allfälliger Funktionszulagen in 13 Monatsraten ausbezahlt.
+1
+
+Das Gehalt für Über- und Unterpensen wird im Verhältnis der erteilten
+Lektionen zum vollen Pensum berechnet.
 2
 
-Das Gehalt für Über- und Unterpensen wird im Verhältnis der erteilten Lektionen
-zum vollen Pensum berechnet.
+5
+
+412.011
 Art. 20
 1
 
+Kanton Appenzell Innerrhoden
+Zusätzliche Entschädigungen
+
 Nebenaufgaben gelten mit dem ordentlichen Lohn als abgegolten.
 
+Für besonders zeitaufwendige Nebenaufgaben kann das Departement separate Entschädigungen bewilligen.
 2
-
-Für besonders zeitaufwendige Nebenaufgaben kann das Departement separate
-Entschädigungen bewilligen.
-
-Zusätzliche Entschädigungen
 
 3
 
 Die notwendigen und ausgewiesenen Spesen werden separat ersetzt.
+
 Art. 21
 
-Ergänzend und sinngemäss gilt für die Lehrpersonen am Gymnasium das Personalrecht für das Staatspersonal.
+Ergänzendes Recht
 
-Ergänzendes
-Recht
+Ergänzend und sinngemäss gilt für die Lehrpersonen am Gymnasium das
+Personalrecht für das Staatspersonal.
+1
 
 IV. Schlussbestimmungen
-
 Art. 22
-Der Standeskommissionsbeschluss zur Gymnasialverordnung vom 14. August 2006
-wird aufgehoben.
 
-Aufhebung bestehenden
-Rechts
+Aufhebung bestehenden Rechts
+
+Der Standeskommissionsbeschluss
+14. August 2006 wird aufgehoben.
+1
 
 Art. 23
-Dieser Beschluss tritt sofort in Kraft.
+1
+
+6
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Dieser Beschluss tritt sofort in Kraft.
+
+zur
+
+Gymnasialverordnung
+
+vom
 
 412.011
 
-6
-Anhang1
+Kanton Appenzell Innerrhoden
 
-Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die nachstehende Einstufungstabelle massgebend:
+Änderungstabelle – Nach Beschluss
+Beschluss
 
-Gehaltsskala 2017
-Beschluss der Standeskommission vom 20. Dezember 2016
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+12.04.2016
+
+12.04.2016
+
+Erlass
+
+Erstfassung
+
+-
+
+7
+
+412.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+12.04.2016
+
+12.04.2016
+
+Erstfassung
+
+-
+
+8
+
+412.011-A1
+
+Kanton Appenzell Innerrhoden
+
+Anhang 1: Einstufungstabelle
+(Stand 1. Januar 2018)
+Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die
+nachstehende Einstufungstabelle massgebend:
+
+Gehaltsskala 2018
+Beschluss der Standeskommission vom 19. Dezember 2017
+
 Kl.
 
 1
@@ -360,6 +452,300 @@ Kl.
 
 10
 
+5
+
+55'088
+
+56'794
+
+58'499
+
+60'205
+
+61'910
+
+63'615
+
+65'320
+
+67'026
+
+68'731
+
+70'437
+
+6
+
+58'697
+
+60'509
+
+62'321
+
+64'133
+
+65'945
+
+67'757
+
+69'568
+
+71'381
+
+73'192
+
+75'004
+
+7
+
+62'032
+
+63'833
+
+65'868
+
+67'788
+
+69'706
+
+71'624
+
+73'542
+
+75'461
+
+77'380
+
+79'298
+
+8
+
+65'792
+
+67'802
+
+69'813
+
+72'218
+
+73'832
+
+75'842
+
+77'852
+
+79'862
+
+81'871
+
+83'881
+
+9
+
+69'127
+
+71'259
+
+73'391
+
+75'522
+
+77'654
+
+79'786
+
+81'918
+
+84'048
+
+86'180
+
+88'312
+
+10
+
+73'344
+
+75'598
+
+77'852
+
+80'105
+
+82'359
+
+84'612
+
+86'866
+
+89'120
+
+91'373
+
+93'626
+
+11
+
+77'243
+
+79'633
+
+82'023
+
+84'414
+
+86'805
+
+89'196
+
+91'586
+
+93'976
+
+96'367
+
+98'757
+
+12
+
+81'339
+
+83'912
+
+86'485
+
+89'058
+
+91'631
+
+94'204
+
+96'778
+
+99'352
+
+101'925
+
+104'498
+
+13
+
+85'313
+
+88'008
+
+90'702
+
+93'398
+
+96'082
+
+98'788
+
+101'483
+
+104'178
+
+106'873
+
+109'568
+
+14
+
+91'723
+
+94'570
+
+97'418
+
+100'265
+
+103'112
+
+105'959
+
+108'806
+
+111'654
+
+114'502
+
+117'349
+
+15
+
+96'489
+
+99'473
+
+102'457
+
+105'442
+
+108'426
+
+111'410
+
+114'395
+
+117'379
+
+120'363
+
+123'348
+
+16
+
+101'285
+
+104'437
+
+107'588
+
+110'740
+
+113'892
+
+117'044
+
+120'196
+
+123'348
+
+126'500
+
+129'651
+
+17
+
+105'899
+
+109'233
+
+112'567
+
+115'902
+
+119'236
+
+122'571
+
+125'906
+
+129'240
+
+132'575
+
+135'910
+
+1
+
+412.011-A1
+
+Kanton Appenzell Innerrhoden
+
+Kl.
+
 11
 
 12
@@ -380,6 +766,294 @@ Kl.
 
 20
 
+5
+
+71'716
+
+72'994
+
+74'273
+
+75'552
+
+76'832
+
+77'281
+
+77'745
+
+78'209
+
+78'673
+
+79'137
+
+6
+
+76'375
+
+77'745
+
+79'116
+
+80'486
+
+81'856
+
+82'334
+
+82'829
+
+83'323
+
+83'817
+
+84'312
+
+7
+
+80'760
+
+82'221
+
+83'683
+
+85'465
+
+86'607
+
+87'113
+
+87'636
+
+88'159
+
+88'682
+
+89'205
+
+8
+
+85'449
+
+87'018
+
+88'586
+
+90'154
+
+91'723
+
+92'259
+
+92'812
+
+93'366
+
+93'920
+
+94'474
+
+9
+
+89'987
+
+91'662
+
+93'337
+
+95'012
+
+96'687
+
+97'252
+
+97'836
+
+98'420
+
+99'004
+
+99'588
+
+10
+
+95'423
+
+97'220
+
+99'016
+
+100'813
+
+102'609
+
+103'209
+
+103'828
+
+104'448
+
+105'068
+
+105'687
+
+11
+
+100'737
+
+102'716
+
+104'696
+
+106'675
+
+108'655
+
+109'289
+
+109'946
+
+110'602
+
+111'258
+
+111'914
+
+12
+
+106'583
+
+108'670
+
+110'756
+
+112'842
+
+114'928
+
+115'599
+
+116'293
+
+116'987
+
+117'681
+
+118'376
+
+13
+
+111'791
+
+114'014
+
+116'237
+
+118'461
+
+120'684
+
+121'389
+
+122'118
+
+122'847
+
+123'575
+
+124'304
+
+14
+
+119'739
+
+122'130
+
+124'520
+
+126'911
+
+129'301
+
+130'057
+
+130'837
+
+131'618
+
+132'399
+
+133'180
+
+15
+
+125'951
+
+128'555
+
+131'159
+
+133'763
+
+136'367
+
+137'163
+
+137'987
+
+138'810
+
+139'634
+
+140'458
+
+16
+
+132'392
+
+135'133
+
+137'873
+
+140'615
+
+143'355
+
+144'193
+
+145'059
+
+145'924
+
+146'790
+
+147'656
+
+17
+
+138'787
+
+141'665
+
+144'543
+
+147'421
+
+150'299
+
+151'177
+
+152'084
+
+152'992
+
+153'900
+
+154'807
+
+Kl.
+
 21
 
 22
@@ -392,678 +1066,158 @@ Kl.
 
 5
 
-54'814
+79'601
 
-56'512
+80'065
 
-58'208
+80'529
 
-59'905
+80'993
 
-61'602
-
-63'299
-
-64'995
-
-66'693
-
-68'389
-
-70'086
-
-71'359
-
-72'631
-
-73'904
-
-75'176
-
-76'450
-
-76'896
-
-77'358
-
-77'820
-
-78'282
-
-78'743
-
-79'205
-
-79'667
-
-80'128
-
-80'590
-
-81'052
+81'457
 
 6
 
-58'405
+84'806
 
-60'208
+85'300
 
-62'011
+85'795
 
-63'814
+86'289
 
-65'617
-
-67'420
-
-69'222
-
-71'026
-
-72'828
-
-74'631
-
-75'995
-
-77'359
-
-78'722
-
-80'085
-
-81'449
-
-81'925
-
-82'417
-
-82'908
-
-83'400
-
-83'892
-
-84'384
-
-84'876
-
-85'368
-
-85'860
-
-86'352
+86'783
 
 7
 
-61'723
-
-63'516
-
-65'541
-
-67'450
-
-69'359
-
-71'268
-
-73'177
-
-75'085
-
-76'995
-
-78'904
-
-80'358
-
-81'812
-
-83'267
-
-85'040
-
-86'176
-
-86'680
-
-87'200
-
-87'721
-
-88'241
-
-88'762
-
-89'282
-
-89'802
-
-90'323
-
-90'843
-
-91'364
-
-8
-
-65'465
-
-67'465
-
-69'465
-
-71'859
-
-73'465
-
-75'464
-
-77'465
-
-79'465
-
-81'464
-
-83'464
-
-85'024
-
-86'585
-
-88'145
-
-89'706
-
-91'266
-
-91'800
-
-92'351
-
-92'902
-
-93'453
-
-94'004
-
-94'555
-
-95'106
-
-95'658
-
-96'209
-
-96'760
-
-9
-
-68'783
-
-70'904
-
-73'025
-
-75'147
-
-77'268
-
-79'389
-
-81'510
-
-83'630
-
-85'751
-
-87'873
-
-89'539
-
-91'206
-
-92'873
-
-94'539
-
-96'206
-
-96'768
-
-97'349
-
-97'930
-
-98'511
-
-99'092
-
-99'673
-
-100'254
-
-100'835
-
-101'416
-
-101'997
-
-10
-
-72'979
-
-75'222
-
-77'465
-
-79'707
-
-81'949
-
-84'191
-
-86'434
-
-88'676
-
-90'918
-
-93'161
-
-94'948
-
-96'736
-
-98'523
-
-100'312
-
-102'099
-
-102'695
-
-103'312
-
-103'929
-
-104'545
-
-105'162
-
-105'778
-
-106'395
-
-107'011
-
-107'628
-
-108'245
-
-11
-
-76'858
-
-79'237
-
-81'615
-
-83'994
-
-86'373
-
-88'752
-
-91'130
-
-93'509
-
-95'887
-
-98'266
-
-100'236
-
-102'205
-
-104'175
-
-106'144
-
-108'114
-
-108'746
-
-109'399
-
-110'052
-
-110'704
-
-111'357
-
-112'010
-
-112'663
-
-113'316
-
-113'969
-
-114'622
-
-12
-
-80'934
-
-83'494
-
-86'055
-
-88'615
-
-91'175
-
-93'736
-
-96'297
-
-98'857
-
-101'418
-
-103'978
-
-106'053
-
-108'129
-
-110'205
-
-112'281
-
-114'356
-
-115'024
-
-115'715
-
-116'405
-
-117'096
-
-117'787
-
-118'477
-
-119'168
-
-119'858
-
-120'549
-
-121'240
-
-13
-
-84'888
-
-87'570
+89'728
 
 90'251
 
-92'933
+90'774
 
-95'604
+91'297
 
-98'297
+91'820
 
-100'978
+8
 
-103'659
+95'028
 
-106'341
+95'582
 
-109'023
+96'136
 
-111'235
+96'690
 
-113'447
+97'244
 
-115'659
+9
 
-117'871
+100'172
 
-120'083
+100'756
 
-120'785
+101'339
 
-121'510
+101'923
 
-122'235
+102'507
 
-122'961
+10
 
-123'686
+106'307
 
-124'411
+106'927
 
-125'136
+107'546
 
-125'861
+108'166
 
-126'586
+108'786
 
-127'312
+11
+
+112'570
+
+113'227
+
+113'883
+
+114'539
+
+115'195
+
+12
+
+119'070
+
+119'764
+
+120'458
+
+121'152
+
+121'846
+
+13
+
+125'033
+
+125'762
+
+126'491
+
+127'219
+
+127'948
 
 14
 
-91'266
+133'961
 
-94'099
+134'742
 
-96'933
+135'523
 
-99'766
+136'303
 
-102'599
-
-105'432
-
-108'265
-
-111'098
-
-113'932
-
-116'765
-
-119'144
-
-121'522
-
-123'901
-
-126'279
-
-128'658
-
-129'410
-
-130'186
-
-130'963
-
-131'740
-
-132'517
-
-133'294
-
-134'071
-
-134'848
-
-135'625
-
-136'402
+137'084
 
 15
 
-96'009
+141'281
 
-98'978
+142'105
 
-101'948
+142'928
 
-104'917
+143'752
 
-107'886
-
-110'856
-
-113'826
-
-116'795
-
-119'765
-
-122'734
-
-125'324
-
-127'915
-
-130'506
-
-133'097
-
-135'688
-
-136'481
-
-137'300
-
-138'120
-
-138'939
-
-139'759
-
-140'578
-
-141'398
-
-142'217
-
-143'036
-
-143'856
+144'575
 
 16
 
-100'781
+148'521
 
-103'918
+149'387
 
-107'053
+150'253
 
-110'189
+151'119
 
-113'326
-
-116'462
-
-119'598
-
-122'734
-
-125'871
-
-129'006
-
-131'734
-
-134'461
-
-137'187
-
-139'915
-
-142'642
-
-143'475
-
-144'337
-
-145'198
-
-146'060
-
-146'921
-
-147'783
-
-148'644
-
-149'505
-
-150'367
-
-151'228
+151'984
 
 17
 
-105'372
+155'715
 
-108'690
+156'623
 
-112'007
+157'530
 
-115'325
+158'438
 
-118'643
+159'346
 
-121'961
-
-125'279
-
-128'598
-
-131'916
-
-135'234
-
-138'096
-
-140'960
-
-143'824
-
-146'687
-
-149'551
-
-150'425
-
-151'328
-
-152'231
-
-153'134
-
-154'037
-
-154'940
-
-155'844
-
-156'747
-
-157'650
-
-158'553
-
-1 Abgeändert durch StKB vom 20. Dezember 2016 (Inkrafttreten 1. Januar 2017).
+2
