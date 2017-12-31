@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales dans l’agriculture
 836.1
 
 (LFA)1
-du 20 juin 1952 (Etat le 1er janvier 2017)
+du 20 juin 1952 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 3, let. b, et 64bis de la constitution2,3
@@ -526,9 +526,7 @@ agricoles et aux agriculteurs indépendants
 aux agriculteurs indépendants est constituée par un tiers du fonds prévu à l’art. 1,
 al. 1, let. c, de l’arrêté fédéral du 24 mars 194752 constituant des fonds spéciaux
 prélevés sur les recettes des fonds centraux de compensation.
-2 La réserve est alimentée par un versement annuel fixé par le Conseil fédéral mais
-
-s’élevant au moins à 4 % du montant atteint au début de l’année.53
+2 La réserve est rémunérée.53
 3 …54
 
 Art. 2155
@@ -562,6 +560,7 @@ LAVS58 est applicable par analogie.59
 
 52
 53
+
 54
 
 55
@@ -575,8 +574,9 @@ LAVS58 est applicable par analogie.59
 8
 
 [RS 5 851; RO 1954 578. RO 2008 3455 ch. I 14]
-Nouvelle teneur selon le ch. I de la LF du 10 oct. 1969, en vigueur depuis le
-1er janv. 1970 (RO 1970 73 74; FF 1969 I 1089).
+Nouvelle teneur selon le ch. I 14 de la LF du 17 mars 2017 sur le programme de
+stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
+FF 2016 4519).
 Abrogé par le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641)
