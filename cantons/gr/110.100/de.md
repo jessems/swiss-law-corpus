@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/50704/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. Januar 2017)
+Vom 14. September 2003 (Stand 1. Januar 2018)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -120,7 +120,7 @@ Art. 10
 Wahl- und Abstimmungsgrundsätze
 1
 Das allgemeine, gleiche, freie, direkte und geheime Wahl- und Stimmrecht ist
-gewährleistet. Vorbehalten bleiben offene Abstimmungen in Kreis- und Gemeindeversammlungen.
+gewährleistet. Vorbehalten bleiben offene Abstimmungen in Gemeindeversammlungen. *
 2
 Abstimmungsvorlagen sollen einfach und verständlich sein. Eine unverfälschte
 Willensbildung und Willenskundgabe ist zu gewährleisten.
@@ -623,9 +623,8 @@ Das Verwaltungsgericht beurteilt als Verfassungsgericht: *
 1.
 Beschwerden wegen Verletzung von verfassungsmässigen und politischen
 Rechten sowie des Grundsatzes des Vorrangs von übergeordnetem Recht;
-2.
-Beschwerden wegen Verletzung der Autonomie der Gemeinden, der Kreise
-und anderer öffentlichrechtlicher Körperschaften sowie der Landeskirchen.
+2. * Beschwerden wegen Verletzung der Autonomie der Gemeinden und anderer
+öffentlichrechtlicher Körperschaften sowie der Landeskirchen.
 3
 Im verfassungsgerichtlichen Verfahren können Gesetze und Verordnungen sowohl
 unmittelbar angefochten als auch im Anwendungsfall überprüft werden.
@@ -776,35 +775,18 @@ Die Organisation der Regionen sowie die politischen Rechte richten sich nach dem
 Gesetz. *
 3
 Die Regionen bilden die Gerichtssprengel für die Regionalgerichte. *
-Art. 72
-Regionalverbände
-1
-Regionalverbände sind Körperschaften des kantonalen öffentlichen Rechts mit
-eigener Rechtspersönlichkeit.
-2
-Sie erfüllen die Aufgaben, die ihnen durch den Kanton, die Kreise oder die
-Gemeinden übertragen werden.
+Art. 72 *
+
+…
+
+5.2.3. Organisation und Aufsicht
+Art. 73 *
 
 16
 
+…
+
 110.100
-5.2.3. Organisation und Aufsicht
-Art. 73
-Organe
-1
-Die obligatorischen Organe der Kreise und Regionalverbände sind:
-1.
-die Gesamtheit der Stimmberechtigten, welche ihre politischen Rechte an der
-Urne oder an der Landsgemeinde ausüben;
-2.
-der Kreisrat beziehungsweise die Delegierten des Regionalverbandes;
-3.
-die Präsidentin oder der Präsident des Kreises beziehungsweise des Regionalverbandes;
-4.
-weitere Organe nach Massgabe der Gesetzgebung.
-2
-Das Gesetz stellt sicher, dass Kreise und Regionalverbände die politischen Rechte
-gewährleisten.
 Art. 74
 Aufsicht
 1
@@ -835,9 +817,6 @@ und Gesetz.
 2
 Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben
 zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben. *
-17
-
-110.100
 Art. 77
 Dezentrale Aufgabenerfüllung
 1
@@ -848,6 +827,9 @@ Aufgabenüberprüfung
 1
 Öffentliche Aufgaben sind periodisch auf ihre Notwendigkeit, Wirksamkeit und Finanzierbarkeit zu prüfen.
 
+17
+
+110.100
 6.2. GEWÄHRLEISTUNG DER ÖFFENTLICHEN ORDNUNG
 Art. 79
 Öffentliche Ordnung und Sicherheit
@@ -879,11 +861,7 @@ Art. 82
 Infrastruktur
 1
 Kanton und Gemeinden sorgen für die angemessene Versorgung des Kantonsgebietes bezüglich Wasser und Energie, Verkehrsverbindungen sowie Telekommunikation.
-18
-
-110.100
 2
-
 Sie fördern die sichere, ausreichende und umweltschonende Versorgung mit Energie, deren sparsame und rationelle Verwendung sowie die Nutzung erneuerbarer
 Energien.
 3
@@ -891,6 +869,10 @@ Sie sorgen für eine bedarfsgerechte, umweltschonende und wirtschaftliche Verkeh
 4
 Der Kanton fördert die interkommunale und die regionale Zusammenarbeit und
 stellt den Finanzausgleich sicher.
+
+18
+
+110.100
 Art. 83
 Gewässer
 1
@@ -931,12 +913,7 @@ das Jagdregal;
 das Fischereiregal.
 2
 Das Bergregal ist ein Regalrecht der Gemeinden.
-
-19
-
-110.100
 3
-
 Die Regalrechte geben das ausschliessliche Recht zur Nutzung. Der Kanton beziehungsweise die Gemeinde kann das Nutzungsrecht selbst wahrnehmen oder auf
 Dritte übertragen.
 4
@@ -944,6 +921,9 @@ Der Kanton kann durch Gesetz Monopole begründen und ausüben, wenn es das öffe
 5
 Bestehende Privatrechte bleiben vorbehalten.
 
+19
+
+110.100
 6.5. SOZIALES, GESUNDHEIT UND FAMILIE
 Art. 86
 Integration
@@ -977,15 +957,14 @@ Der Unterricht an den öffentlichen Schulen beruht auf einer christlich-humanist
 2
 Kanton und Gemeinden sorgen dafür, dass Kinder und Jugendliche einen ihren Fähigkeiten entsprechenden Grundschulunterricht erhalten. Sie fördern durch ein angemessenes Bildungsangebot die Eingliederung von Kindern mit Behinderungen in die
 Gesellschaft.
+3
+Der Kanton sorgt für den Mittelschulunterricht, die berufliche Aus- und Weiterbildung sowie den Zugang zu höheren Fachschulen und Hochschulen. Zu diesem
+Zweck kann er Schulen führen oder unterstützen. Er achtet auf ein dezentrales Mittel- und Berufsschulangebot und fördert höhere Fachschulen und Hochschulen im
+Kanton.
 
 20
 
 110.100
-3
-
-Der Kanton sorgt für den Mittelschulunterricht, die berufliche Aus- und Weiterbildung sowie den Zugang zu höheren Fachschulen und Hochschulen. Zu diesem
-Zweck kann er Schulen führen oder unterstützen. Er achtet auf ein dezentrales Mittel- und Berufsschulangebot und fördert höhere Fachschulen und Hochschulen im
-Kanton.
 Art. 90
 Kultur und Forschung
 1
@@ -1023,10 +1002,6 @@ Die Kompetenzen des Kantons und der Gemeinden zur Erhebung von Steuern werden du
 2
 Die Steuerkompetenzen der Landeskirchen und der Kirchgemeinden richten sich
 nach den Bestimmungen über Staat und Kirchen.
-
-21
-
-110.100
 Art. 95
 Grundsätze der Besteuerung
 1
@@ -1035,8 +1010,14 @@ Grundsätze der Allgemeinheit, der Gleichheit und der wirtschaftlichen Leistungs
 2
 Die Steuern sind so zu bemessen, dass die wirtschaftlich Schwachen geschont werden, der Leistungswille erhalten bleibt, die Selbstvorsorge gefördert wird und die
 Wettbewerbsfähigkeit gewahrt bleibt.
+
+21
+
+110.100
 3
+
 Die interkommunale Doppelbesteuerung ist untersagt.
+
 Art. 96
 Finanzausgleich
 1
@@ -1068,12 +1049,7 @@ Die Landeskirchen und ihre Kirchgemeinden regeln ihre Angelegenheiten im Rahmen 
 Sie sind berechtigt, von ihren Mitgliedern Steuern nach den für die Gemeinden geltenden Grundsätzen zu erheben.
 3
 Den Kirchgemeinden steht das Recht zu, ihre Geistlichen zu wählen und zu entlassen.
-
-22
-
-110.100
 4
-
 Der Kanton hat die Oberaufsicht über die rechtmässige Verwendung der finanziellen Mittel und die Einhaltung der Rechtsordnung.
 5
 Er kann durch Gesetz von juristischen Personen eine Kultussteuer erheben.
@@ -1082,6 +1058,9 @@ Religionsgemeinschaften des Privatrechts
 1
 Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht.
 
+22
+
+110.100
 9. Änderung der Kantonsverfassung
 Art. 101
 Total- und Teilrevision
@@ -1112,18 +1091,9 @@ Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem nicht mehr
 zulässigen Verfahren beschlossen worden sind, bleiben in Kraft.
 2
 Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
-
-1)
-
-aRB 1 und Änderungen gemäss Register zur AGS
-
-23
-
-110.100
 3
-
 Bis zum In-Kraft-Treten entsprechender gesetzlicher Bestimmungen gelten folgende Bestimmungen der Verfassung für den Kanton Graubünden vom 2. Oktober 1892
-weiter:1)
+weiter:2)
 1.
 Art. 27 Abs. 1 und 2
 2.
@@ -1132,7 +1102,21 @@ Art. 39 Abs. 4
 Art. 40 Abs. 5 Satz 2 und 3 sowie Abs. 6
 4
 Bis längstens 31. Dezember 2008 gilt Artikel 38 Absatz 2 der Verfassung für den
-Kanton Graubünden vom 2. Oktober 1892 weiter: 2)
+Kanton Graubünden vom 2. Oktober 1892 weiter: 3)
+1)
+2)
+
+3)
+
+aRB 1 und Änderungen gemäss Register zur AGS
+Die Wortlaute werden vorliegend nicht wiedergegeben, sondern finden sich in
+AGS 2003 S. 4002 f.
+Der Wortlaut wird vorliegend nicht wiedergegeben, sondern findet sich in
+AGS 2003 S. 4003.
+
+23
+
+110.100
 Art. 104
 Anpassung der Gesetzgebung
 1
@@ -1162,19 +1146,6 @@ das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine 
 4
 Für das verfassungsgerichtliche Verfahren sind bis zum Erlass entsprechender gesetzlicher Bestimmungen die Vorschriften über das Verwaltungsgerichtsverfahren
 sinngemäss anwendbar.
-
-1)
-
-2)
-
-24
-
-Die Wortlaute werden vorliegend nicht wiedergegeben, sondern finden sich in
-AGS 2003 S. 4002 f.
-Der Wortlaut wird vorliegend nicht wiedergegeben, sondern findet sich in
-AGS 2003 S. 4003.
-
-110.100
 Art. 106
 Politische Rechte
 1
@@ -1191,7 +1162,11 @@ Art. 107
 Regionalverbände
 1
 Regionale Organisationen der interkommunalen Zusammenarbeit, die beim InKraft-Treten der neuen Verfassung noch keine Regionalverbände im Sinne der Verfassung sind, werden bis 31. Dezember 2006 wie Regionalverbände behandelt.
+24
+
+110.100
 2
+
 Dem Vorstand der Regionalverbände obliegt es, den zuständigen Organen und
 Gemeinden bis 31. Dezember 2004 Vorschläge für die künftige Ausgestaltung eines
 Regionalverbandes zu unterbreiten.
@@ -1227,6 +1202,10 @@ Beschluss
 17.05.2009
 29.01.2012
 11.03.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
 23.09.2012
 23.09.2012
 03.03.2013
@@ -1278,7 +1257,11 @@ Inkrafttreten
 01.01.2011
 29.01.2012
 01.01.2013
+01.01.2018
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
 01.03.2014
 01.05.2013
 01.01.2016
@@ -1327,7 +1310,11 @@ Art. 55 Abs. 2
 Art. 54 Abs. 1, 3.
 Art. 84 Abs. 4
 Art. 9 Abs. 2
+Art. 10 Abs. 1
 Art. 54 Abs. 1, 2.
+Art. 55 Abs. 2, 2.
+Art. 72
+Art. 73
 Art. 108 Abs. 1
 Art. 16 Abs. 1, 6.
 Art. 3 Abs. 3
@@ -1377,6 +1364,10 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 aufgehoben
 geändert
@@ -1415,6 +1406,10 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-001
+2015-001
+2015-001
+2015-001
 2015-001
 2015-001
 2015-001
@@ -1458,6 +1453,7 @@ Element
 Erlass
 Art. 3 Abs. 3
 Art. 9 Abs. 2
+Art. 10 Abs. 1
 Art. 11 Abs. 1, 4.
 Art. 11 Abs. 1, 5.
 Art. 11 Abs. 1, 6.
@@ -1472,6 +1468,7 @@ Art. 51a
 Art. 54 Abs. 1, 2.
 Art. 54 Abs. 1, 3.
 Art. 55 Abs. 2
+Art. 55 Abs. 2, 2.
 Titel 5.2.
 Art. 68
 Art. 68 Abs. 1
@@ -1493,6 +1490,8 @@ Art. 71
 Art. 71 Abs. 1
 Art. 71 Abs. 2
 Art. 71 Abs. 3
+Art. 72
+Art. 73
 Art. 74 Abs. 1
 Art. 74 Abs. 2
 Art. 76 Abs. 2
@@ -1507,6 +1506,7 @@ Beschluss
 14.09.2003
 13.01.2015
 11.03.2012
+23.09.2012
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1521,6 +1521,7 @@ Beschluss
 23.09.2012
 17.05.2009
 26.11.2006
+23.09.2012
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1542,6 +1543,8 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+23.09.2012
+23.09.2012
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1556,6 +1559,7 @@ Inkrafttreten
 01.01.2004
 01.01.2016
 01.01.2013
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1570,6 +1574,7 @@ Inkrafttreten
 01.01.2017
 01.01.2011
 01.01.2007
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1591,6 +1596,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1606,6 +1613,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1618,6 +1626,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 Titel geändert
@@ -1640,6 +1649,8 @@ Titel geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1651,6 +1662,10 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-001
+2015-001
+2015-001
+2015-001
 2015-001
 2015-001
 2015-001

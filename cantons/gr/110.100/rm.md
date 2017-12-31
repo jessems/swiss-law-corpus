@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/50704/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50709/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-dals 14-09-2003 (versiun dals 01-01-2017)
+dals 14-09-2003 (versiun dals 01-01-2018)
 
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la
@@ -124,7 +124,7 @@ Art. 10
 Princips d'elecziun e da votaziun
 1
 Il dretg d'eleger e da votar general, egual, liber, direct e secret è garantì. Resalvadas
-restan votaziuns cun tegnair si il maun en radunanzas cirquitalas e communalas.
+restan votaziuns cun tegnair si il maun en radunanzas communalas. *
 2
 Ils projects da votaziun duain esser simpels ed enclegentaivels. I sto vegnir
 garantida ina furmaziun ed ina manifestaziun nunfalsifitgada da la voluntad.
@@ -692,9 +692,8 @@ La dretgira administrativa giuditgescha sco dretgira constituziunala: *
 1.
 recurs pervia da violaziun da dretgs constituziunals e politics sco er dal
 princip da la precedenza dal dretg surordinà;
-2.
-recurs pervia da violaziun da l'autonomia da las vischnancas, dals circuls e
-d'autras corporaziuns da dretg public sco er da las baselgias chantunalas.
+2. * recurs pervia da violaziun da l'autonomia da las vischnancas e d'autras
+corporaziuns da dretg public sco er da las baselgias chantunalas.
 3
 En la procedura dal dretg constituziunal pon leschas ed ordinaziuns vegnir
 contestadas directamain sco er vegnir examinadas en il cas d'applicaziun.
@@ -853,39 +852,18 @@ las incumbensas che las vegnan delegadas dal chantun u da las vischnancas. *
 L'organisaziun da las regiuns sco er ils dretgs politics sa drizzan tenor la lescha. *
 3
 Las regiuns furman ils circuls da dretgira per las dretgiras regiunalas. *
-Art. 72
-Corporaziuns regiunalas
-1
-Las corporaziuns regiunalas èn corporaziuns dal dretg public chantunal cun atgna
-persunalitad giuridica.
+Art. 72 *
 
 16
 
+…
+
 110.100
-2
-
-Ellas adempleschan las incumbensas che las vegnan surdadas dal chantun, dals
-circuls u da las vischnancas.
-
 5.2.3. Organisaziun e surveglianza
-Art. 73
-Organs
-1
-Ils organs obligatorics dals circuls e da las corporaziuns regiunalas èn:
-1.
-la totalitad da las persunas cun dretg da votar ch'exerciteschan lur dretgs
-politics a l'urna u a la tschentada da cumin;
-2.
-il cussegl cirquital respectivamain las delegadas ed ils delegads da la
-corporaziun regiunala;
-3.
-la presidenta cirquitala u il president cirquital respectivamain la presidenta u il
-president da la corporaziun regiunala;
-4.
-ulteriurs organs a norma da la legislaziun.
-2
-La lescha dat la segirezza ch'ils circuls e las corporaziuns regiunalas garanteschan
-ils dretgs politics.
+Art. 73 *
+
+…
+
 Art. 74
 Surveglianza
 1
@@ -911,10 +889,6 @@ Els sustegnan l'iniziativa privata cun bunas cundiziuns da basa.
 4
 Cun ademplir incumbensas publicas sto vegnir schanegiada la basa da viver
 natirala.
-
-17
-
-110.100
 Art. 76
 Cumpetenza e collavuraziun
 1
@@ -931,6 +905,10 @@ Adempliment decentral da las incumbensas
 Il chantun ademplescha incumbensas publicas a moda decentrala, oravant tut sch'il
 gener da l'incumbensa, il diever economic dals meds u l'adempliment efficazi da las
 incumbensas permettan quai.
+
+17
+
+110.100
 Art. 78
 Examinaziun da las incumbensas
 1
@@ -963,12 +941,7 @@ eliminar tals eveniments portan las chaschunadras ed ils chaschunaders.
 2
 Il chantun e las vischnancas procuran per il mantegniment e per la protecziun da la
 fauna e da la flora sco er da lur spazis da viver.
-
-18
-
-110.100
 3
-
 Els prendan mesiras per mantegnair e per proteger cuntradas e maletgs da vitgs,
 lieus istorics sco er objects natirals e bains culturals da valur.
 Art. 82
@@ -986,6 +959,10 @@ promovan il traffic public.
 4
 Il chantun promova la collavuraziun intercommunala e regiunala e garantescha la
 gulivaziun da finanzas.
+
+18
+
+110.100
 Art. 83
 Auas
 1
@@ -1018,10 +995,6 @@ famiglia.
 Els prendan mesiras per limitar tant sco pussaivel il dumber da regulaziuns e la
 chargia administrativa per interpresas, en spezial per las interpresas pitschnas e
 mesaunas (IPM). *
-
-19
-
-110.100
 Art. 85
 Regals e monopols
 1
@@ -1043,6 +1016,9 @@ publicitad pretenda quai.
 5
 Dretgs privats existents restan resalvads.
 
+19
+
+110.100
 6.5. FATGS SOCIALS, SANADAD E FAMIGLIA
 Art. 86
 Integraziun
@@ -1074,9 +1050,6 @@ Famiglia
 1
 Il chantun e las vischnancas creeschan bunas cundiziuns da basa per famiglias.
 
-20
-
-110.100
 6.6. FURMAZIUN, CULTURA E TEMP LIBER
 Art. 89
 Furmaziun
@@ -1094,6 +1067,10 @@ furmaziun supplementara professiunala sco er per l'access a scolas spezialisadas
 superiuras ed a scolas autas. Per quest intent po el manar u sustegnair scolas. El fa
 attenziun d'avair ina purschida decentrala da scolas medias e professiunalas e
 promova scolas spezialisadas superiuras e scolas autas en il chantun.
+
+20
+
+110.100
 Art. 90
 Cultura e perscrutaziun
 1
@@ -1127,9 +1104,6 @@ Mintga expensa premetta ina basa legala, in conclus da credit ed ina permissiun 
 pajament.
 4
 Ils custs han da purtar da princip las chaschunadras ed ils chaschunaders.
-21
-
-110.100
 Art. 94
 Cumpetenzas fiscalas
 1
@@ -1149,6 +1123,10 @@ vegnan schanegiadas, che la voluntad da prestar resta, che l'atgna prevenziun ve
 promovida e che la capacitad da concurrer vegn mantegnida.
 3
 L'imposiziun dubla da taglia intercommunala è scumandada.
+
+21
+
+110.100
 Art. 96
 Gulivaziun da finanzas
 1
@@ -1179,10 +1157,6 @@ public.
 3
 Tras la lescha pon ulteriuras cuminanzas religiusas vegnir renconuschidas dal dretg
 public.
-
-22
-
-110.100
 Art. 99
 Autonomia
 1
@@ -1203,6 +1177,9 @@ Cuminanzas religiusas dal dretg privat
 1
 Las ulteriuras cuminanzas religiusas èn suttamessas al dretg privat.
 
+22
+
+110.100
 9. Midada da la constituziun chantunala
 Art. 101
 Revisiun totala e parziala
@@ -1232,14 +1209,6 @@ Midadas da la constituziun chantunala dals 2 d'october 1892 che succedan tranter
 conclus dal cussegl grond davart la constituziun e l'entrada en vigur da quella,
 vegnan integradas dal cussegl grond en la nova constituziun chantunala. Il conclus
 correspundent n'è betg suttamess al referendum.
-
-1)
-
-vDG 1 e midadas tenor il register da la CUL
-
-23
-
-110.100
 Art. 103
 Valaivladad limitada dal dretg vertent
 1
@@ -1250,7 +1219,7 @@ La midada da quests decrets sa drizza tenor questa constituziun.
 3
 Fin che las disposiziuns legalas correspundentas entran en vigur, valan vinavant las
 suandantas disposiziuns da la constituziun per il chantun Grischun dals 2 d'october
-1892:1)
+1892:2)
 1.
 artitgel 27 alinea 1 e 2;
 2.
@@ -1259,7 +1228,21 @@ artitgel 39 alinea 4;
 artitgel 40 alinea 5 frasas 2 e 3 sco er alinea 6.
 4
 Fin il pli tard ils 31 da december 2008 vala vinavant l'artitgel 38 alinea 2 da la
-constituziun chantunala dal Grischun dals 2 d'october 1892. 2)
+constituziun chantunala dal Grischun dals 2 d'october 1892. 3)
+1)
+2)
+
+3)
+
+vDG 1 e midadas tenor il register da la CUL
+Ils texts na vegnan betg citads en quest lieu, mabain pon vegnir consultads en la
+CUL 2003, p. 4002 s. (en tudestg).
+Il text na vegn betg cità en quest lieu, mabain po vegnir consultà en la CUL 2003, p. 4002
+(en tudestg).
+
+23
+
+110.100
 Art. 104
 Adattaziun da la legislaziun
 1
@@ -1289,21 +1272,7 @@ grischuns dal cussegl dals chantuns vegn prolungada fin ils 25 da november
 2
 Per novas elecziuns e per elecziuns cumplementaras valan las disposiziuns da
 questa constituziun.
-
-1)
-
-2)
-
-24
-
-Ils texts na vegnan betg citads en quest lieu, mabain pon vegnir consultads en la
-CUL 2003, p. 4002 s. (en tudestg).
-Il text na vegn betg cità en quest lieu, mabain po vegnir consultà en la CUL 2003, p. 4002
-(en tudestg).
-
-110.100
 3
-
 Commembras e commembers en uffizi cumplain d'ina autoritad giudiziala
 basegnan fin al decret da disposiziuns legalas respectivas la permissiun da la
 cumissiun da giustia dal cussegl grond per tut exercizi d'ina occupaziun accessorica.
@@ -1326,7 +1295,12 @@ tenor il dretg vertent.
 2
 Ils projects deliberads dal cussegl grond fin a l'entrada en vigur da questa
 constituziun èn suttamess a la votaziun dal pievel tenor il dretg vertent.
+
+24
+
+110.100
 3
+
 Iniziativas dal pievel per ina revisiun parziala da la constituziun vertenta che
 vegnan inoltradas fin a l'acceptaziun da la nova constituziun, transfurma il cussegl
 grond en projects per ina revisiun parziala da la nova constituziun.
@@ -1355,17 +1329,13 @@ giurisdicziun civila e penala. Lur posiziun giuridica sa drizza tenor la lescha.
 A partir dal mument che la divisiun dal chantun en regiuns è entrada en vigur na
 dastgan vegnir delegadas pli naginas incumbensas als circuls ed a las corporaziuns
 regiunalas. *
-25
-
-110.100
 4
-
 La responsabladad dal stadi per ils circuls, per ils districts e per las corporaziuns
 regiunalas sco er lur surveglianza èn garantidas durant lur entira existenza en la
 dimensiun ch'era previsa en la constituziun dal chantun Grischun dals 18 da matg
 2003 / 14 da settember 2003. *
 
-26
+25
 
 110.100
 
@@ -1383,6 +1353,10 @@ Conclus
 11-03-2012
 23-09-2012
 23-09-2012
+23-09-2012
+23-09-2012
+23-09-2012
+23-09-2012
 03-03-2013
 13-01-2015
 13-01-2015
@@ -1419,6 +1393,8 @@ Conclus
 13-01-2015
 14-06-2015
 
+26
+
 Entrada en vigur
 01-01-2004
 01-01-2005
@@ -1430,7 +1406,11 @@ Entrada en vigur
 01-01-2011
 29-01-2012
 01-01-2013
+01-01-2018
 01-01-2017
+01-01-2018
+01-01-2018
+01-01-2018
 01-03-2014
 01-05-2013
 01-01-2016
@@ -1479,7 +1459,11 @@ Art. 55 al. 2
 Art. 54 al. 1, 3.
 Art. 84 al. 4
 Art. 9 al. 2
+Art. 10 al. 1
 Art. 54 al. 1, 2.
+Art. 55 al. 2, 2.
+Art. 72
+Art. 73
 Art. 108 al. 1
 Art. 16 al. 1, 6.
 Art. 3 al. 3
@@ -1529,6 +1513,10 @@ aboliziun
 integraziun
 midada
 midada
+midada
+midada
+aboliziun
+aboliziun
 integraziun
 aboliziun
 midada
@@ -1601,9 +1589,11 @@ Publicaziun en la CUL
 2015-001
 2015-001
 2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 2016-023
-
-27
 
 110.100
 
@@ -1612,6 +1602,7 @@ Element
 relasch
 Art. 3 al. 3
 Art. 9 al. 2
+Art. 10 al. 1
 Art. 11 al. 1, 4.
 Art. 11 al. 1, 5.
 Art. 11 al. 1, 6.
@@ -1626,6 +1617,7 @@ Art. 51a
 Art. 54 al. 1, 2.
 Art. 54 al. 1, 3.
 Art. 55 al. 2
+Art. 55 al. 2, 2.
 Titel 5.2.
 Art. 68
 Art. 68 al. 1
@@ -1647,6 +1639,8 @@ Art. 71
 Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 3
+Art. 72
+Art. 73
 Art. 74 al. 1
 Art. 74 al. 2
 Art. 76 al. 2
@@ -1657,12 +1651,11 @@ Art. 108 al. 2
 Art. 108 al. 3
 Art. 108 al. 4
 
-28
-
 Conclus
 14-09-2003
 13-01-2015
 11-03-2012
+23-09-2012
 13-01-2015
 13-01-2015
 13-01-2015
@@ -1677,6 +1670,7 @@ Conclus
 23-09-2012
 17-05-2009
 26-11-2006
+23-09-2012
 13-01-2015
 13-01-2015
 13-01-2015
@@ -1698,6 +1692,8 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+23-09-2012
+23-09-2012
 13-01-2015
 13-01-2015
 13-01-2015
@@ -1712,6 +1708,7 @@ Entrada en vigur
 01-01-2004
 01-01-2016
 01-01-2013
+01-01-2018
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1726,6 +1723,7 @@ Entrada en vigur
 01-01-2017
 01-01-2011
 01-01-2007
+01-01-2018
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1747,6 +1745,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2018
+01-01-2018
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1762,6 +1762,7 @@ emprima versiun
 midada
 midada
 midada
+midada
 aboliziun
 aboliziun
 aboliziun
@@ -1774,6 +1775,7 @@ integraziun
 integraziun
 midada
 aboliziun
+midada
 midada
 midada
 midada dal titel
@@ -1796,6 +1798,8 @@ midada dal titel
 midada
 midada
 integraziun
+aboliziun
+aboliziun
 midada
 midada
 midada
@@ -1838,7 +1842,13 @@ Publicaziun en la CUL
 2015-001
 2015-001
 2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 2016-023
 2015-001
 2015-001
 2015-001
+
+27
