@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "841.120"
 title: "Beschluss über die Wohnbauhilfe"
 lang: "de"
-version: "2010-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/841.120/versions/2160/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/841.120/versions/2362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19441"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die Wohnbauhilfe
 
-vom 03.03.2010 (Stand 01.03.2010)
+vom 03.03.2010 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -27,9 +27,9 @@ beschliesst:
 
 ###### Art. 1 Finanzielle Bedingungen
 
-<sup>1</sup> Grundsätzlich werden nur Gesuche behandelt, bei welchen sich die Investitionskosten auf mindestens 200'000 Franken belaufen.
+<sup>1</sup> Es wird nur auf Gesuche eingetreten, bei welchen sich die Investitionskosten auf mindestens 200'000 Franken belaufen. \*
 
-<sup>2</sup> Grundsätzlich werden Gesuche, bei welchen der Anteil der Eigenmittel an den Investitionskosten die Grenze von 33 Prozent überschreitet, abgelehnt.
+<sup>2</sup> Gesuche, bei welchen der Anteil der Eigenmittel an den Investitionskosten die Grenze von 33 Prozent überschreitet, werden abgelehnt. \*
 
 <sup>3</sup> Als Investitionskosten werden Kosten betrachtet, die in Zusammenhang mit folgenden Elementen stehen:
 
@@ -43,19 +43,19 @@ beschliesst:
 
 ###### Art. 2 Höhe der Subvention
 
-<sup>1</sup> Grundsätzlich wird eine Subvention von sechs Prozent der Investitionskosten, aber maximal 25'000 Franken beim Kauf, Bau oder Renovation in den Gebieten gewährt, die spezifische Problemstellungen des Berggebiets und des ländlichen Raums aufweisen gemäss dem Anhang der Verordnung.
+<sup>1</sup> Es wird eine Subvention von sechs Prozent der Investitionskosten, aber maximal 25'000 Franken beim Kauf, Bau oder Renovation in den Gebieten gewährt, die spezifische Problemstellungen des Berggebiets und des ländlichen Raums aufweisen gemäss dem Anhang der Verordnung. \*
 
-<sup>2</sup> Grundsätzlich wird eine Subvention von zehn Prozent der Investitionskosten, aber maximal 50'000 Franken bei Renovation oder bei Kauf und Renovation innerhalb von alten Dorfteilen gewährt.
+<sup>2</sup> Es wird eine Subvention von zehn Prozent der Investitionskosten, aber maximal 50'000 Franken beim Kauf, Bau oder Renovation innerhalb von alten Dorfteilen gewährt. \*
 
 <sup>3</sup> Die Subvention entspricht einer Beteiligung an der finanziellen Belastung der ersten 20 Jahre. Aus Gründen der administrativen Vereinfachung wird diese einmalig beim Abschluss der Arbeiten ausbezahlt. \*
 
-<sup>4</sup> Bei der Berechnung der Subventionen werden allfällige andere Subventionen miteinbezogen. Diese werden von der zugesprochenen Subvention abgezogen. \*
+<sup>4</sup> … \*
 
 ###### Art. 3 Frist zur Einreichung der Gesuche
 
-<sup>1</sup> Beim Bau oder bei einer Renovation dürfen die Arbeiten solange nicht begonnen werden bis ein Subventionsentscheid vorliegt oder bis die Dienststelle für Wirtschaftsentwicklung ausnahmsweise eine schriftliche Bewilligung für den vorzeitigen Baubeginn erteilt hat.
+<sup>1</sup> Beim Bau oder bei einer Renovation darf mit den Arbeiten erst begonnen werden, nachdemein rechtskräftiger Subventionsentscheid vorliegt oder die Dienststelle für Wirtschaftsentwicklung ausnahmsweise eine schriftliche Bewilligung für den vorzeitigen Baubeginn erteilt hat. \*
 
-<sup>2</sup> Beim Kauf einer Wohnung oder eines bestehenden oder sich im Bau befindenden Wohnhauses darf der Kaufakt solange nicht ins Grundbuch eingetragen werden, bis ein Subventionsentscheid vorliegt oder bis die Dienststelle für Wirtschaftsentwicklung ausnahmsweise eine schriftliche Bewilligung für den vorzeitigen Eintrag ins Grundbuch erteilt hat.
+<sup>2</sup> Beim Kauf einer Wohnung oder eines bestehenden oder sich im Bau befindenden Wohnhauses darf der Kaufakt erst ins Grundbuch eingetragen werden, nachdem ein rechtskräftiger Subventionsentscheid vorliegt oder die Dienststelle für Wirtschaftsentwicklung ausnahmsweise eine schriftliche Bewilligung für den vorzeitigen Eintrag ins Grundbuch erteilt hat. \*
 
 <sup>3</sup> Eine neuerliche Subvention für das gleiche Objekt darf während den nächsten 20 Jahren nicht ausgerichtet werden.
 
@@ -71,7 +71,8 @@ beschliesst:
 - f) \* im Falle eines Umbaus: Fotos aller bestehenden Fassaden, sowie Pläne mit allen in rot und gelb eingetragenen geplanten Änderungen;
 - g) \* im Falle eines Kaufes: eine Kopie des Kaufvertrages oder Kaufvertragsentwurf, welcher noch nicht im Grundbuch eingetragen ist;
 - h) \* im Falle eines Baus sowie bei Renovationen: eine Auflistung der Kosten für jede Branche oder einen Vertrag im Falle einer Generalunternehmung;
-- i) \* im Falle einer Renovation: Verkehrswertschatzung der Wohnung oder des Gebäudes, gemäss Beilage, vom Ortschätzer der Gemeinde ausgefüllt und von diesem und dem Gesuchsteller unterzeichnet.
+- i) \* im Falle einer Renovation: Verkehrswertschatzung der Wohnung oder des Gebäudes, gemäss Beilage, vom Ortschätzer der Gemeinde ausgefüllt und von diesem und dem Gesuchsteller unterzeichnet;
+- j) \* bei ausländischen Staatsangehörigen eine Kopie der Niederlassungsbewilligung (Permis C).
 
 ###### Art. 5 Eintrag ins Grundbuch
 
@@ -90,6 +91,12 @@ beschliesst:
 
 <sup>1</sup> Der vorliegende Beschluss tritt am 1. März 2010 in Kraft.
 
+# T1 Übergangsbestimmung der Änderung vom 06.12.2017 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzgebungsaktes hängigen Gesuche werden nach altem Recht behandelt.
+
 CSW RO/AGS 2010 f 359 | d 376
 
 # Änderungstabelle - Nach Beschluss
@@ -103,15 +110,37 @@ CSW RO/AGS 2010 f 359 | d 376
 | 20.04.2011 | 01.03.2010 | Art. 4 Abs. 1, g) | geändert | BO/Abl. 29/2011 |
 | 20.04.2011 | 01.03.2010 | Art. 4 Abs. 1, h) | geändert | BO/Abl. 29/2011 |
 | 20.04.2011 | 01.03.2010 | Art. 4 Abs. 1, i) | eingefügt | BO/Abl. 29/2011 |
+| 06.12.2017 | 01.01.2018 | Art. 1 Abs. 1 | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 1 Abs. 2 | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 2 Abs. 1 | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 2 Abs. 2 | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 2 Abs. 4 | aufgehoben | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 3 Abs. 1 | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 3 Abs. 2 | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 4 Abs. 1, i) | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 4 Abs. 1, j) | eingefügt | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Titel T1 | eingefügt | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. T1-1 | eingefügt | BO/Abl. 50/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 03.03.2010 | 01.03.2010 | Erstfassung | RO/AGS 2010 f 359 \| d 376 |
+| Art. 1 Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 1 Abs. 2 | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 2 Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 2 Abs. 2 | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
 | Art. 2 Abs. 3 | 20.04.2011 | 01.03.2010 | geändert | BO/Abl. 29/2011 |
 | Art. 2 Abs. 4 | 20.04.2011 | 01.03.2010 | eingefügt | BO/Abl. 29/2011 |
+| Art. 2 Abs. 4 | 06.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 50/2017 |
+| Art. 3 Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 3 Abs. 2 | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
 | Art. 4 Abs. 1, f) | 20.04.2011 | 01.03.2010 | geändert | BO/Abl. 29/2011 |
 | Art. 4 Abs. 1, g) | 20.04.2011 | 01.03.2010 | geändert | BO/Abl. 29/2011 |
 | Art. 4 Abs. 1, h) | 20.04.2011 | 01.03.2010 | geändert | BO/Abl. 29/2011 |
 | Art. 4 Abs. 1, i) | 20.04.2011 | 01.03.2010 | eingefügt | BO/Abl. 29/2011 |
+| Art. 4 Abs. 1, i) | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 4 Abs. 1, j) | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
+| Titel T1 | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
+| Art. T1-1 | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
