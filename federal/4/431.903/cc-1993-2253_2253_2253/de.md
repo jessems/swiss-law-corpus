@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20141215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20141215-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 431.903
 
 (BURV)1
-vom 30. Juni 1993 (Stand am 15. Dezember 2014)
+vom 30. Juni 1993 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19922,
@@ -52,7 +52,9 @@ c.
 
 andere Amtsstellen, die Aufgaben im öffentlichen Interesse vollziehen;
 
-d.4 die Statistikstelle der Europäischen Kommission (Eurostat) für die Statistik
+d.4
+
+die Statistikstelle der Europäischen Kommission (Eurostat) für die Statistik
 der multinationalen Unternehmensgruppen und ihrer Einheiten.
 
 AS 1993 2253
@@ -127,19 +129,18 @@ k.6 für Betriebe, die dem Landwirtschaftsgesetz vom 29. April 19987, dem Tierse
 Name und Adresse des Betriebs und des Bewirtschafters oder der Bewirtschafterin beziehungsweise des Tierhalters oder der Tierhalterin sowie Name, Beruf und Geburtsjahr der verantwortlichen Person;
 kbis.11 für Landwirtschaftsbetriebe zusätzlich zu den Daten nach Buchstabe k: Betriebsstruktur, Zahl der Grossvieheinheiten sowie Angaben über die Bodennutzung;
 l.
-
 5
 6
 7
 8
 9
 10
+
 11
 
 2
 
 für die öffentlichen Forstbetriebe: die Waldfläche;
-
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3945).
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
@@ -147,7 +148,9 @@ Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 SR 910.1
 SR 916.40
 SR 455
-SR 817.0
+[AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94
+2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249
+Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3945).
 
@@ -443,6 +446,9 @@ das BFS Eurostat die nach den Artikeln 5 Absatz 1 und 11 Absatz 1 der Verordnung
 ten, die das BFS Eurostat bekannt gibt, gelten die Artikel 11 Absatz 3, 12 und 13 der
 Verordnung (EG) Nr. 177/2008 sowie die Verordnungen (EG) Nr.192/200937 und
 (EU) Nr. 1097/201038.
+4 Das BFS kann Amtsstellen und Privaten folgende Daten von Unternehmen und
+
+Betrieben bekannt geben:
 
 35
 36
@@ -452,6 +458,14 @@ Verordnung (EG) Nr. 177/2008 sowie die Verordnungen (EG) Nr.192/200937 und
 38
 
 6
+
+a.
+
+Name und Adresse;
+
+b.
+
+Identifikationsnummer;
 
 Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
@@ -471,17 +485,6 @@ Zwecke im Hinblick auf den Austausch vertraulicher Daten zwischen der Kommission
 Betriebs- und Unternehmensregister. V
 
 431.903
-
-4 Das BFS kann Amtsstellen und Privaten folgende Daten von Unternehmen und
-
-Betrieben bekannt geben:
-a.
-
-Name und Adresse;
-
-b.
-
-Identifikationsnummer;
 
 c.
 
@@ -542,10 +545,6 @@ wirtschaftlichen Tätigkeit, die Grössenklasse, die Zugehörigkeit zu Zonen des
 Statusangaben zur Aktivität, die Unternehmensstruktur, die Rechtsform von Unternehmen und Betrieben, den Betriebs- und Unternehmenstyp, Mutationen im BUR,
 Registerführungsdaten sowie öffentlich zugängliche Daten an Amtsstellen und
 Private für personenbezogene Zwecke im öffentlichen Interesse weitergeben, wenn:
-
-39
-40
-
 a.
 
 die Daten für diese Zwecke notwendig sind und ausschliesslich dafür verwendet werden;
@@ -554,16 +553,6 @@ b.
 
 die Daten nicht an Dritte weitergegeben werden;
 
-Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1703).
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 4145).
-
-7
-
-Statistik
-
-431.903
 c.
 
 die organisatorischen und technischen Massnahmen zur Gewährleistung des
@@ -572,6 +561,24 @@ Datenschutzes getroffen worden sind.41
 3 Die dauerhafte Verwendung der Daten nach Absatz 2 sowie die Zugriffsmodalitä-
 
 ten sind im Anhang geregelt.
+
+39
+40
+41
+
+Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 4145).
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3945).
+
+7
+
+Statistik
+
+431.903
+
 4 Im Übrigen gelten für das Bearbeiten der Daten die Bestimmungen des Bundes-
 
 gesetzes vom 19. Juni 199242 über den Datenschutz (DSG).
@@ -585,7 +592,7 @@ a.43 BFS;
 b.44 Staatssekretariat für Wirtschaft (SECO);
 c.
 
-Bundesamt für Migration (BFM)45;
+Staatssekretariat für Migration (SEM)45;
 
 d.
 
@@ -604,8 +611,8 @@ h.49 regionale und kommunale Wirtschafts- und Arbeitsämter (WAA);
 i.50 ESTV;
 j.51 Eidgenössische Zollverwaltung (EZV);
 k.52 kantonale Landwirtschaftsämter (KLA);
-
-41
+1.53 …
+m.54 Schweizerische Nationalbank (SNB).
 42
 43
 44
@@ -619,21 +626,22 @@ k.52 kantonale Landwirtschaftsämter (KLA);
 50
 51
 52
+53
+
+54
 
 8
 
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 3945).
 SR 235.1
 Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1735).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Erlass vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung
 wurde im ganzen Erlass vorgenommen.
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
@@ -646,13 +654,16 @@ Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Aufgehoben durch
+Anhang 2 Ziff. II 5 der Alkoholverordnung vom 15. Sept. 2017, mit Wirkung seit
+1. Jan. 2018 (AS 2017 5161).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 
 Betriebs- und Unternehmensregister. V
 
 431.903
 
-1.53 Eidgenössische Alkoholverwaltung (EAV);
-m.54 Schweizerische Nationalbank (SNB).
 n.55 Bundesamt für Raumentwicklung (ARE);
 o.56 Bundesamt für Umwelt (BAFU).
 2 Folgende Amtsstellen sind für andere Zwecke an das System angeschlossen:
@@ -661,7 +672,7 @@ a.57 SECO;
 abis.58 BFS für die Führung des UID-Registers;
 b.
 
-BFM;
+SEM;
 
 c.
 
@@ -677,8 +688,8 @@ g.61 KWAA;
 h.62 WAA;
 i.63 Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)64;
 j.65 Institut für Virologie und Immunologie66 (IVI);
-53
-54
+k.67 Bundeseinheit für die Lebensmittelkette (BLK);
+1.68 KLA;
 55
 56
 57
@@ -693,10 +704,9 @@ j.65 Institut für Virologie und Immunologie66 (IVI);
 65
 66
 
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+67
+68
+
 Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
@@ -715,11 +725,15 @@ Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995
 (AS 1995 3502).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 1779).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Mai 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 27. Juni 1995 (AS 1995 3502). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2274).
 
 9
 
@@ -727,8 +741,6 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Mai 2013 ange
 
 Statistik
 
-k.67 Bundeseinheit für die Lebensmittelkette (BLK);
-1.68 KLA;
 m.69 Kantonale Veterinärämter (KVA);
 n.70 EAV;
 o.71 EZV;
@@ -741,9 +753,9 @@ u.77 kantonale IV-Stellen;
 v.78 Bundesamt für Gesundheit (BAG);
 w.79 anerkannte Arbeitslosenkassen (ALK);
 x.80 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)81;
+y.82 RBKG;
+z.83 Bundesamt für Zivilluftfahrt (BAZL);
 
-67
-68
 69
 70
 71
@@ -758,12 +770,11 @@ x.80 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)81;
 80
 81
 
+82
+83
+
 10
 
-Eingefügt durch Ziff. I der V vom 27. Juni 1995 (AS 1995 3502). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
-(AS 1996 2274).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2274).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
@@ -789,14 +800,16 @@ der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
 der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 
 Betriebs- und Unternehmensregister. V
 
 431.903
 
-y.82 RBKG;
-z.83 Bundesamt für Zivilluftfahrt (BAZL);
 zbis.84 Bundesamt für Kommunikation (BAKOM);
 zter.85 ARE;
 zquater.86 die Eidgenössische Postkommission (PostCom).
@@ -825,36 +838,6 @@ ist kostenlos.
 
 die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
-82
-83
-84
-85
-86
-87
-88
-
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 18. Aug. 2010 (AS 2010 3945). Fassung gemäss Ziff. I
-der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
-(AS 2014 3677).
-Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1735).
-[AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197
-Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen
-für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
-
-11
-
-Statistik
-
-431.903
-
 4. Abschnitt: Datenschutz und -sicherheit, Strafbestimmungen
 Art. 14
 
@@ -868,6 +851,32 @@ Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
 
 2 Unrichtige Daten sind zu berichtigen.
 
+84
+85
+86
+87
+88
+
+89
+
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2010 (AS 2010 3945). Fassung gemäss Ziff. I
+der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
+(AS 2014 3677).
+Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+[AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197
+Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen
+für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
+SR 235.1
+
+11
+
+Statistik
+
+431.903
 Art. 1590
 
 Datensicherheit
@@ -894,7 +903,6 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1993 in Kraft.
 
-89
 90
 91
 92
@@ -903,7 +911,6 @@ Diese Verordnung tritt am 1. August 1993 in Kraft.
 
 12
 
-SR 235.1
 Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 26. Sept. 2003,
 in Kraft seit 1. Okt. 2003 (AS 2003 3687).
 SR 235.11
@@ -922,61 +929,105 @@ Inhalt und Zugriff zum BUR
 Abkürzungen und Erklärungen
 In der jeweiligen Sprache alphabetisch aufgenommen:
 ALK
+
 anerkannte Arbeitslosenkassen
+
 ARE
+
 Bundesamt für Raumentwicklung
+
 BAFU
+
 Bundesamt für Umwelt
+
 BAG
+
 Bundesamt für Gesundheit
+
 BAKOM
+
 Bundesamt für Kommunikation
+
 BAZL
+
 Bundesamt für Zivilluftfahrt
+
 BFE
+
 Bundesamt für Energie
-BFM
-Bundesamt für Migration
+
 BFS
+
 Bundesamt für Statistik
+
 BLK
+
 Bundeseinheit für die Lebensmittelkette
+
 BLV
+
 Bundesamt für Lebensmittelsicherheit und Veterinärwesen
+
 BLW
+
 Bundesamt für Landwirtschaft
+
 BSV
+
 Bundesamt für Sozialversicherungen
+
 BWL
+
 Bundesamt für wirtschaftliche Landesversorgung
+
 EAV
+
 Eidgenössische Alkoholverwaltung
+
 EBG
+
 Eidgenössisches Büro für die Gleichstellung von Frau und Mann
+
 EKAS
+
 Eidgenössische Koordinationskommission für Arbeitssicherheit
+
 ESTV
+
 Eidgenössische Steuerverwaltung
+
 EZV
+
 Eidgenössische Zollverwaltung
+
 IV
+
 kantonale IV-Stellen
+
 IVI
+
 Institut für Virologie und Immunologie
+
 KAK
+
 kantonale Ausgleichskassen
+
 KAS
+
 statistische Ämter (kantonale und kommunale)
+
 KC
+
 Kantonschemiker, Kantonschemikerin
+
 KLA
+
 kantonale Landwirtschaftsämter
+
 KUW
+
 kantonale Umweltfachstellen
-KVA
-kantonale Veterinärämter
-KWAA
-kantonale Wirtschafts- und Arbeitsämter
+
 94
 
 Fassung gemäss Ziff. II der V vom 4. April 2012 (AS 2012 1779). Bereinigt gemäss
@@ -988,70 +1039,129 @@ Anhang 3 Ziff. II 1 der V vom 6. Juni 2014 über die Informationssysteme für de
 Statistik
 
 431.903
+KVA
+
+kantonale Veterinärämter
+
+KWAA
+
+kantonale Wirtschafts- und Arbeitsämter
+
 PostCom
-RBKG
-SBFI
-SECO
-SNB
-SUVA
-VAK
-WAA
 
 Eidgenössische Postkommission
+
+RBKG
+
 Register des Bundes, der Kantone und der Gemeinden
+
+SBFI
+
 Staatsekretariat für Bildung, Forschung und Innovation
+
+SECO
+
 Staatssekretariat für Wirtschaft
+
+SEM
+
+Staatssekretariat für Migration
+
+SNB
+
 Schweizerische Nationalbank
+
+SUVA
+
 Schweizerische Unfallversicherungsanstalt
+
+VAK
+
 Verbandsausgleichskassen
+
+WAA
+
 Wirtschafts- und Arbeitsämter (regionale und kommunale)
 
 1
 
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
 Informationssystem für Betriebs-, Struktur- und Beitragsdaten
 (AGIS) des BLW
+
+2
+
 System ASAN, Informationssystem für Vollzugsdaten des
 öffentlichen Veterinärdienstes (BLV)
+
+3
+
 System AVAM Arbeitsvermittlung und Arbeitsmarktstatistik
 (SECO)
-System ZEMIS Zentrales Ausländerregister (BFM)
+
+4
+
+System ZEMIS Zentrales Ausländerregister (SEM)
+
+5
+
 –
+
+6
+
 System MOLIS (ESTV)
+
+7
+
 System STOLIS (ESTV)
-System ASAL Auszahlungssystem der Arbeitslosenkassen (SECO)
+
+8
+
+System ASAL Auszahlungssystem der Arbeitslosenkassen
+(SECO)
+
+9
+
 kantonale und kommunale Register
+
+10
+
 KAK- und VAK-Register
+
+11
+
 UID-Register
+
+12
+
 EuroGroup Register (EGR)
 
 X
-F
-–
-A
-B
-C
-D
 
 obligatorischer Inhalt
-fakultativer Inhalt
-kein Inhalt
-Direktzugriff, Sichten und Mutationsmeldungen möglich
-Direktzugriff, Sichten und Erfassen von Mutationen
-Zugriff via gemeinsamen Schlüssel (BUR-Nummer)
-Zugriff auf andere Formen (Listen, Kopien und Datenträger)
 
-2
-3
+F
+
+fakultativer Inhalt
+
+–
+
+kein Inhalt
+
+A
+
+Direktzugriff, Sichten und Mutationsmeldungen möglich
+
+B
+
+Direktzugriff, Sichten und Erfassen von Mutationen
+
+C
+
+Zugriff via gemeinsamen Schlüssel (BUR-Nummer)
+
+D
+
+Zugriff auf andere Formen (Listen, Kopien und Datenträger)
 
 14
 
@@ -1101,10 +1211,6 @@ Rechtsform
 
 X
 
-Statusangaben zur Aktivität
-
-X
-
 15
 
 X
@@ -1141,14 +1247,12 @@ B
 1,2,3,4,5,6,
 B
 7,8,9,10,11,12
-1,2,3,4,5,6,7, B
-8,9,10,11,12
 
 ARE,
 ALK, BAKOM, BAZL, BFE,
-BAFU, BFM, EAV, EKAS, ESTV, EZV,
+BAFU, EAV, EKAS, ESTV, EZV,
 SECO IV, IVI, KWAA, PostCom, RBKG,
-SBFI, WAA
+SBFI, SEM, WAA
 
 BSV,
 KAK,
@@ -1301,20 +1405,6 @@ A
 
 A,C,D
 
-A,C,D A,C,D
-
-A,C,D
-
-D
-
-A,C,D
-
-A,C,D
-
-A
-
-A,C,D
-
 Statistik
 
 Zugriffsart und Inhalt
@@ -1329,9 +1419,9 @@ BFS
 
 ARE,
 ALK, BAKOM, BAZL, BFE,
-BAFU, BFM, EAV, EKAS, ESTV, EZV,
+BAFU, EAV, EKAS, ESTV, EZV,
 SECO IV, IVI, KWAA, PostCom, RBKG,
-SBFI, WAA
+SBFI, SEM, WAA
 
 BSV,
 KAK,
@@ -1348,6 +1438,26 @@ BLV, BLW,
 BWL, KC,
 KLA, KVA,
 KUW
+
+Statusangaben zur Aktivität
+
+X
+
+B
+
+A,C,D A,C,D
+
+A,C,D
+
+D
+
+A,C,D
+
+A,C,D
+
+A
+
+A,C,D
 
 Quellenangabe
 
@@ -1455,8 +1565,6 @@ F
 8,9,10,11
 1,2,3,4,5,6,7, B
 8,9,10,11
-1,2,3,4,5,6,7 B
-8,9,10,11,12
 
 Für Landwirtschaftsbetriebe: Zahl der
 Grossvieheinheiten, Angaben über die
@@ -1466,20 +1574,17 @@ Für die öffentlichen Forstbetriebe:
 Angaben über die Waldfläche und
 die Holzabgaben
 Telefonnummer
-
-X
-X
-
 E-Mail-Adresse
-
-F
-
-Gebäudekoordinaten
-
-F
 
 16
 
+X
+X
+
+F
+
+1,2,3,4,5,6,7,
+8,9,10,11,12
 1,2,3,4,5,6,7,
 8,9,1011,12
 1,2,3,4,5,6,7,
@@ -1517,27 +1622,11 @@ A
 
 A,C,D
 
-A,C,D A,C,D
-
-A,C,D
-
-A,C,D
-
-A
-
-A,C,D
-
 431.903
 
 Betriebs- und Unternehmensregister. V
 
 Zugriffsart und Inhalt
-
-Zugehörigkeit zu Zonen des landwirtschaftlichen Produktionskatasters
-und Planungszonen
-Zahl der Lehrlinge
-Institutioneller Sektor
-Struktur der Unternehmen
 
 Inhalt Austausch
 BUR mit anderen
@@ -1548,9 +1637,29 @@ BFS
 
 ARE,
 ALK, BAKOM, BAZL, BFE,
-BAFU, BFM, EAV, EKAS, ESTV, EZV,
+BAFU, EAV, EKAS, ESTV, EZV,
 SECO IV, IVI, KWAA, PostCom, RBKG,
-SBFI, WAA
+SBFI, SEM, WAA
+
+BSV,
+KAK,
+VAK
+
+Gebäudekoordinaten
+
+F
+
+B
+
+A,C,D A,C,D
+
+A,C,D
+
+Zugehörigkeit zu Zonen des landwirtschaftlichen Produktionskatasters
+und Planungszonen
+Zahl der Lehrlinge
+Institutioneller Sektor
+Struktur der Unternehmen
 
 F
 
@@ -1600,10 +1709,13 @@ des Bewirtschafters/der Bewirtschafterin
 bzw. des Tierhalters/der Tierhalterin
 sowie Name, Beruf und Geburtsjahr
 der verantwortlichen Person
-–
 Daten für Registerführung
+–
 
 17
+
+1,2,3,4,5,6,7
+8,9,10,11,12
 
 1,2,3,4,5,6,7
 8,9,10,11,12
@@ -1618,17 +1730,15 @@ Daten für Registerführung
 8,9,10
 1,2,9,11
 
-BSV,
-KAK,
-VAK
-
 A,C,D
 
 SUVA KAS
 
-D
-
 SNB
+
+A,C,D
+
+D
 
 EBG
 
@@ -1638,6 +1748,9 @@ BWL, KC,
 KLA, KVA,
 KUW
 
+A
+
+A,C,D
 A,C,D
 
 A,C,D
