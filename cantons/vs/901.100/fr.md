@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2191/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la loi sur la politique régionale
 
-du 09.12.2009 (état 01.01.2014)
+du 09.12.2009 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -200,18 +200,18 @@ ordonne:
 
 ###### Art. A1-1
 
-<sup>1</sup> En qualité de zones au sens de l’article 3 alinéa 2 et 15 de l’ordonnance sont valables:
+<sup>1</sup> En qualité de zones au sens de l'article 3 alinéa 2 et de l'article 15 de l'ordonnance sont valables: \*
 
-- a) Conches: Bellwald, Binn, Blitzingen, Ernen, Grafschaft, Münster-Geschinen, Niederwald, Obergoms, Reckingen-Gluringen;
-- b) Rarogne oriental: Bettmeralp, Bister, Gregniols;
+- a) \* Conches: Bellwald, Lax, Binn, Obergoms, Ernen, Goms;
+- b) \* Rarogne oriental: Bister, Bettmeralp, Grengiols;
 - c) Brigue: Simplon, Zwischbergen;
-- d) Viège: Eisten, Embd, Randa, Saas Almagell, Saas Balen, Saas Grund, Staldenried, Törbel, Visperterminen;
-- e) Rarogne occidental: Blatten, Bürchen, Eischoll, Ferden, Kippel, Unterbäch;
-- f) Loèche: Albinen, Ergisch, Guttet-Feschel, Oberems;
-- g) Hérens: Evolène, Hérémence, Mont-Noble, Saint-Martin;
+- d) \* Viège: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas Almagell, Visperterminen, Saas Balen;
+- e) \* Rarogne occidental: Blatten, Ferden, Eischoll, Kippel;
+- f) \* Loèche: Albinen, Oberems, Ergisch, Guttet-Feschel, Inden;
+- g) \* Herens: Evolène, Saint-Martin, Hérémence, Mont-Noble;
 - h) Martigny: Isérables, Trient;
-- i) Entremont: Bourg-St-Pierre, Liddes;
-- j) Saint-Maurice: Finhaut.
+- i) \* Entremont: Bourg-Saint-Pierre, Liddes;
+- j) \* St-Maurice: Finhaut.
 
 RCV BO/Abl. 51/2009
 
@@ -225,6 +225,15 @@ RCV BO/Abl. 51/2009
 | 18.12.2013 | 01.01.2014 | Art. 3 al. 4 | introduit | BO/Abl. 3/2014 |
 | 18.12.2013 | 01.01.2014 | Art. 3 al. 5 | introduit | BO/Abl. 3/2014 |
 | 18.12.2013 | 01.01.2014 | Art. 3 al. 6 | introduit | BO/Abl. 3/2014 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1 | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, a) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, b) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, d) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, e) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, f) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, g) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, i) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, j) | modifié | BO/Abl. 52/2017 |
 
 # Tableau des modifications par disposition
 
@@ -236,3 +245,12 @@ RCV BO/Abl. 51/2009
 | Art. 3 al. 6 | 18.12.2013 | 01.01.2014 | introduit | BO/Abl. 3/2014 |
 | Art. 14 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 14 al. 3 | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 52/2011 |
+| Art. A1-1 al. 1 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, a) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, b) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, d) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, e) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, f) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, g) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, i) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A1-1 al. 1, j) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
