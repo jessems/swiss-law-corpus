@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.351.3"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/76794/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/76796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15385"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ausführungsbestimmungen über die Fischerei im Zürichsee und
 Obersee
-vom 13. Juli 2007 (Stand 1. Januar 2008)
+vom 13. Juli 2007 (Stand 1. Januar 2018)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und
@@ -81,7 +81,7 @@ a) Forellen: 01.10.–25.12.
 b) Seesaibling: 01.10.–25.12.
 c) Äsche: 01.01.–30.04.
 d) Felchen (alle Rassen): 20.11.–31.12.
-e) Hecht: 01.03.–30.04.
+e)* …
 1
 
 § 5
@@ -93,7 +93,7 @@ a) Forellen: 40 cm
 b) Seesaibling: 25 cm
 c) Äsche: 32 cm
 d) Felchen (alle Rassen): 25 cm
-e) Hecht: 45 cm
+e)* …
 1
 
 § 6
@@ -202,15 +202,17 @@ Beschränkung der Fanggeräte
 Für die patentpflichtige Fischerei dürfen verwendet werden (pro Fischereiberechtigten):
 a) Für die Uferfischerei: Zwei Ruten oder Schnüre (keine zusätzliche Freiangel).
 b) Vom stehenden Boot: Drei Ruten oder Schnüre.
-c) Bei der Schleppangelfischerei: Acht Köder. Der Abstand von seitlichen Auslegern (Seehunde u. ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen
-nur vom 1. November bis 31. März erlaubt. Die Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt.
+c)* Bei der Schleppangelfischerei: Zehn Köder. Der Abstand von seitlichen Auslegern (Seehunde u. ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen
+nur vom 1. November bis 31. März erlaubt. Die Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt. Gemäss Art. 53 Abs. 1
+und 2 Bst. c der Binnenschifffahrtsverordnung4 dürfen Schiffe, die mit der
+Schleppangel fischen, in der inneren Uferzone parallel zum Ufer fahren.
 1
 
 § 14
 
 Fangzahlbeschränkung
 
-Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen: 4
+Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen: 5
 a) Forellen: 4 Stück
 b) Felchen (alle Arten): 10 Stück
 c) Seesaibling: 10 Stück
@@ -230,16 +232,17 @@ sind sofort sorgfältig und mit nassen Händen ins Gewässer zurückzusetzen.
 
 Fischereizeiten
 
-Die Angelfischerei ist erlaubt: 5
+Die Angelfischerei ist erlaubt: 6
 a) während der Sommerzeit von 4.00 bis 23.00 Uhr;
-b) während der Winterzeit von 5.00 bis 22.00 Uhr.
 1
 
 4
 5
+6
 
 4
 
+SR 747.201.1.
 Im ursprünglichen Erlasstext war die tabellarische Auflistung nicht mit Aufzählungszeichen
 versehen. Die Buchstaben wurden im September 2013 aus technischen Gründen hinzugefügt.
 Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
@@ -247,6 +250,7 @@ Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus techni
 Gründen hinzugefügt.
 
 854.351.3
+b) während der Winterzeit von 5.00 bis 22.00 Uhr.
 § 17
 
 Ausweispflicht
@@ -284,7 +288,7 @@ Bewerber für eine Bewilligung zur Netzfischerei müssen einen Sachkundenachweis
 
 Zahl der Bewilligungen
 
-Die Kantone erteilen höchstens folgende Berufsfischerei-Bewilligungen: 6
+Die Kantone erteilen höchstens folgende Berufsfischerei-Bewilligungen: 7
 a) Zürich: 12
 b) Schwyz: 8
 c) St.Gallen: 4
@@ -302,7 +306,7 @@ Die Berufsfischer führen gemäss Weisung der Kantone eine tägliche Fangstatist
 Die Formulare sind jeden Monat an den zuständigen Fischereiaufseher abzuliefern.
 1
 
-6
+7
 
 Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
 Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
@@ -331,7 +335,7 @@ der Geräte gestatten.
 
 Fischereizeiten
 
-Das Heben und Setzen der Reusen und Netze ist vorbehältlich besonderer Einschränkungen erlaubt:7
+Das Heben und Setzen der Reusen und Netze ist vorbehältlich besonderer Einschränkungen erlaubt:8
 a) während der Sommerzeit von 03.00 bis 23.00 Uhr
 b) während der Winterzeit von 05.00 bis 22.00 Uhr
 1
@@ -365,7 +369,7 @@ Weitere Bestimmungen zum Einsatz der Geräte werden durch die Sachbearbeiter
 der Konkordatskantone besonders geregelt.
 3
 
-7
+8
 
 6
 
@@ -415,7 +419,7 @@ auf den 1. Januar 2008 in Kraft.
 
 Aufhebung
 
-Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November 1994 8
+Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November 1994 9
 aufgehoben.
 1
 
@@ -427,7 +431,7 @@ Die Ausführungsbestimmungen werden in den Gesetzessammlungen der
 Kantone Zürich, Schwyz und St.Gallen veröffentlicht.
 1
 
-8
+9
 
 nGS 29–96 (sGS 854.351.3).
 
@@ -438,32 +442,66 @@ nGS 29–96 (sGS 854.351.3).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+§ 4, Abs. 1, e)
+§ 5, Abs. 1, e)
+§ 13, Abs. 1, c)
 
 Änderungstyp
 Grunderlass
+aufgehoben
+aufgehoben
+geändert
 
 nGS-Fundstelle
 43–43
+2017-069
+2017-069
+2017-069
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 13.07.2007
+16.06.2017
+16.06.2017
+16.06.2017
+
+Vollzugsbeginn
 01.01.2008
+01.01.2018
+01.01.2018
+01.01.2018
+
+Änderungstyp
+Grunderlass
+aufgehoben
+aufgehoben
+geändert
+
+nGS-Fundstelle
+43–43
+2017-069
+2017-069
+2017-069
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 13.07.2007
-01.01.2008
+16.06.2017
+16.06.2017
+16.06.2017
 
 8
 
+Vollzugsbeginn
+01.01.2008
+01.01.2018
+01.01.2018
+01.01.2018
+
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-43–43
+§ 4, Abs. 1, e)
+§ 5, Abs. 1, e)
+§ 13, Abs. 1, c)
 
 854.351.3
 Anhang I
