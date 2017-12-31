@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/118877/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/118879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Dekret
 über die Wahl der Abgeordneten in die evangelisch-reformierte
 Kirchensynode
-vom 11.12.1985 (Stand 01.01.2014)
+vom 11.12.1985 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 64 des Gesetzes vom 6. Mai 1945 über die Organisation
@@ -36,7 +36,8 @@ KG. *
 2
 
 Artikel 2 der Übereinkunft vom 23. Dezember 1958 zwischen den Ständen
-Bern und Solothurn betreffend die kirchlichen Verhältnisse in den evangelisch-reformierten Kirchgemeinden des Bucheggberges und der Bezirke Solothurn, Lebern und Kriegstetten (Übereinkunft Bern-Solothurn 2) bleibt vorbehalten.
+Bern und Solothurn betreffend die kirchlichen Verhältnisse in den evangelischreformierten Kirchgemeinden des Bucheggberges und der Bezirke Solothurn,
+Lebern und Kriegstetten (Übereinkunft Bern-Solothurn 2) bleibt vorbehalten.
 3
 
 Die Umschreibung der Wahlkreise wird im Anhang 1 zu diesem Dekret wiedergegeben.
@@ -48,6 +49,7 @@ in der Kirchenverfassung festgelegt.
 2
 
 Die Verteilung der Sitze auf die einzelnen Wahlkreise richtet sich nach der Anzahl der Konfessionsangehörigen. *
+
 1)
 
 BSG 410.11
@@ -89,7 +91,8 @@ Artikel 2 der Übereinkunft Bern-Solothurn1) bleibt vorbehalten.
 Art. 6
 Anordnung der Wahlen
 1
-Wahlen in die Kirchensynode werden durch Verordnung des Synodalrates angeordnet. Die Verordnung wird mindestens sechzig Tage vor dem Wahlgang
+Wahlen in die Kirchensynode werden durch Verordnung des Synodalrates
+angeordnet. Die Verordnung wird mindestens sechzig Tage vor dem Wahlgang
 den Kirchgemeinden und den kirchlichen Bezirken eröffnet und durch die Justiz-, Gemeinde- und Kirchendirektion in den kantonalen Amtsblättern veröffentlicht. *
 2
 
@@ -329,12 +332,12 @@ Thun), Wattenwil-Forst *
 
 10. Obersimmental-Saanen
 
-Boltigen, Gsteig b. Gstaad, Lauenen, Lenk,
-Saanen, St. Stephan, Zweisimmen
+Boltigen, Lauenen, Lenk, Saanen-Gsteig, St.
+Stephan, Zweisimmen *
 
 11. Frutigen-Niedersimmental
 
-Adelboden, Aeschi-Krattigen, Därstetten, Diemtigen, Erlenbach i.S., Frutigen, Kandergrund-Kandersteg, Oberwil im Simmental, Reichenbach im Kandertal, Spiez, Wimmis
+Adelboden, Aeschi-Krattigen, Därstetten, Diemtigen, Erlenbach i.S., Frutigen, KandergrundKandersteg, Oberwil im Simmental, Reichenbach im Kandertal, Spiez, Wimmis
 
 12. Interlaken-Oberhasli
 
@@ -462,6 +465,7 @@ Inkrafttreten
 04.09.2012
 04.09.2012
 04.09.2012
+22.11.2017
 
 15.12.1992
 15.12.1992
@@ -490,6 +494,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
 
 Element
 Erlass
@@ -523,6 +528,9 @@ Titel T1
 Art. T1-1
 Art. A1-1
 Art. A2-1
+Art. A1-1 Abs. 1,
+Tabelle, "10.
+ObersimmentalSaanen" / "Kirchgemeinden"
 
 Änderung
 Erstfassung
@@ -559,6 +567,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
 1992 d 332 | f 346
 1992 d 332 | f 346
@@ -587,6 +596,7 @@ geändert
 13-13
 13-13
 13-13
+17-062
 
 410.211
 
@@ -623,6 +633,9 @@ Art. A1-1
 Art. A1-1 Abs. 1,
 Tabelle, "9.
 Thun" / "Kirchgemeinden"
+Art. A1-1 Abs. 1,
+Tabelle, "10.
+ObersimmentalSaanen" / "Kirchgemeinden"
 Art. A2-1
 Art. A2-1
 
@@ -741,6 +754,14 @@ BAG-Fundstelle
 12-7
 13-13
 1987 d 175 | f 180
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062
 
 28.03.2006
 04.09.2012
