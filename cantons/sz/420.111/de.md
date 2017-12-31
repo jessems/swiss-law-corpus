@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/84882/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/84884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -270,11 +270,11 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 <sup>4</sup> Der Regierungsrat kann die Gesuchsprüfung Dritten übertragen.
 
-###### § 32[^5] Beitragsberechtigung – a) Gebäudehülle
+###### § 32[^5] Beitragsberechtigung – a) Gebäudehülle und erneuerbare Energien
 
-<sup>1</sup> Beitragsberechtigt sind die Wärmedämmung von Fassade, Dach, Wand und Boden gegen Erdreich (HFM 2015, M-01) gemäss Anhang 11.
+<sup>1</sup> Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12) gemäss Anhang 11.
 
-<sup>2</sup> Der Aktionsbonus wird nach Massgabe der zur Verfügung stehenden Mittel aus der Teilzweckbindung der CO[^2]-Abgabe ausbezahlt.
+<sup>2</sup> Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen höchstens 15% der jährlichen Mittel zur Verfügung.
 
 ###### § 33[^6] b) Energieberatung
 
@@ -284,7 +284,7 @@ Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) m
 
 <sup>1</sup> Förderberechtigt sind Gebäude, welche vor dem 1. Januar 2000 rechtskräftig bewilligt worden sind.
 
-<sup>2</sup> Kleinstprojekte mit einem resultierenden Förderbeitrag unter Fr. 3 000.-- werden nicht gefördert. Ausgenommen sind Energieberatungen.
+<sup>2</sup> Kleinstprojekte mit einem resultierenden Förderbeitrag unter Fr. 3000.-- werden nicht gefördert. Ausgenommen sind Energieberatungen und Beiträge an Luft/Wasser-Wärmepumpen.
 
 <sup>3</sup> Vermieter sind zur Weitergabe der durch die Förderbeiträge erzielten Reduktion der Liegenschaftskosten infolge Ermässigung der Investitionskosten an die Mieterschaft verpflichtet.
 
@@ -321,7 +321,8 @@ Als massgebenden Stand der Technik gelten:
 | SIA-Norm 380/1 | Thermische Energie im Hochbau | Ausgabe 2009 |
 | SIA-Norm 382/1 | Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen | Ausgabe 2007 |
 | SIA-Norm 384/1 | Heizungsanlagen in Gebäuden – Grundlagen und Anforderungen | Ausgabe 2009 |
-| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – Verfahren zur Berechnung der Norm-Heizlast | Ausgabe 2003 |
+| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – | Ausgabe 2003 |
+|  | Verfahren zur Berechnung der Norm-Heizlast |  |
 | SIA-Merkblatt 2024 | Standard-Nutzungsbedingungen für Energie- und Gebäudetechnik | Ausgabe 2007 |
 | SIA-Merkblatt 2028 | Klimadaten für Bauphysik, Energie- und Gebäudetechnik | Ausgabe 2009 |
 
@@ -506,9 +507,9 @@ Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren B
 
 UR-Werte für erdverlegte Leitungen gemäss § 19 Abs. 2
 
-| Durchmesser 20 | 25 | 32 40 50 65 80 100 125 150 175 200 |
-|---|---|---|
-| 3/4’’ | 1’’ | 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’ |
+| Durchmesser 20 | 25 32 40 50 65 80 100 125 150 175 200 |
+|---|---|
+| 3/4’’ | 1’’ 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’ |
 
 Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
 
@@ -524,19 +525,27 @@ Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanla
 
 # Anhang 11[^10]
 
-Förderbeiträge an Gebäudesanierung mit Einzelmassnahmen gemäss § 32
+Förderbeiträge an Gebäude- und Gebäudetechniksanierungen mit Einzelmassnahmen sowie umfassende Gesamtsanierungen ohne Etappierung gemäss § 32
 
-Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich (HFM 2015, M-01) Fr. 40.--/m<sup>2</sup> wärmegedämmtes Bauteil
+Die Förderbeiträge entsprechen den Minimalfördersätzen gemäss HFM 2015.
 
-Fr. 20.--/m<sup>2</sup> Aktionsbonus pro wärmegedämmtes Bauteil
+M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich
 
-Es gelten folgende Förderbeitragsbedingungen:
+M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter
 
-- - Förderberechtigt sind nur bereits im Ausgangszustand beheizte Gebäudeteile. Neue Auf‐ und Anbauten sowie Aufstockungen sind nicht förderberechtigt;
-- - Grenze für den U‐Wert geförderter Bauteile: U ≤ 0,20 W/m<sup>2</sup>K (Ausnahme bei Wand, Boden mehr als 2 m im Erdreich: U ≤ 0,25 W/m<sup>2</sup>K);
-- - U‐Wert‐Verbesserung geförderter Bauteile muss mindestens 0,07 W/m<sup>2</sup>K betragen;
-- - Für „geschützte“ Bauten oder Bauteile können gegen Nachweis, dass die geforderten U‐Werte nicht realisierbar sind, Erleichterungen gewährt werden;
-- - GEAK Plus ab Fr. 10 000.-- Förderbeitrag pro Antrag.
+M-03: Automatische Holzfeuerung bis 70 kWFL Feuerwärmeleistung
+
+M-04: Automatische Holzfeuerung über 70 kWFL Feuerwärmeleistung
+
+M-05: Luft/Wasser-Wärmepumpe
+
+M-06: Sole/Wasser-, Wasser/Wasser-Wärmepumpe
+
+M-07: Anschluss an ein Wärmenetz
+
+M-08: Solarkollektoranlage
+
+M-12: Umfassende Gesamtsanierung mit Minergie-Zertifikat (ohne Etappierung)
 
 # Anhang 12[^11]
 
@@ -544,17 +553,18 @@ Förderbeitrag Energieberatung gemäss § 33
 
 Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
 
-| für alle Gebäudekategorien | Fr. 300.-- |
+| für Gebäudekategorie EFH | Fr. 800.-- |
 |---|---|
+| für alle anderen Gebäudekategorien | Fr. 1100.-- |
 
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128) und vom 20. Dezember 2016 (GS 24-94).
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94) und vom 12. Dezember 2017 (GS 25-14).
 [^2]: SRSZ 420.100.
 [^3]: Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
 [^4]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
-[^5]: Fassung vom 20. Dezember 2016.
+[^5]: Überschrift, Abs. 1 und 2 in der Fassung vom 12. Dezember 2017.
 [^6]: Fassung vom 20. Dezember 2016.
-[^7]: Fassung vom 20. Dezember 2016.
+[^7]: Abs. 1 und 3 in der Fassung vom 20. Dezember 2016; Abs. 2 in der Fassung vom 12. Dezember 2017.
 [^8]: SRSZ 420.111.
-[^9]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720) und vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011) in Kraft getreten.
-[^10]: Fassung vom 20. Dezember 2016.
-[^11]: Fassung vom 20. Dezember 2016.
+[^9]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011) und vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852) in Kraft getreten.
+[^10]: Fassung vom 12. Dezember 2017.
+[^11]: Fassung vom 12. Dezember 2017.
