@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ Schweizerische Nationalbank
 951.131
 
 (Nationalbankverordnung, NBV)
-vom 18. März 2004 (Stand am 1. Januar 2016)
+vom 18. März 2004 (Stand am 1. Januar 2018)
 
 Die Schweizerische Nationalbank (SNB),
-gestützt auf die Artikel 15 Absatz 3, 17 Absatz 2, 18 Absatz 5, 20 Absatz 3
-und 23 Absatz 1 des Nationalbankgesetzes vom 3. Oktober 20031 (NBG),
+gestützt auf die Artikel 15 Absatz 3, 17 Absatz 2, 18 Absatz 5, 20 Absatz 31
+und 23 Absatz 1 des Nationalbankgesetzes vom 3. Oktober 20032 (NBG),
 verordnet:
 
 1. Kapitel: Gemeinsame Bestimmungen
@@ -38,7 +38,7 @@ b.
 
 die Pflicht der Banken, Mindestreserven zu halten;
 
-c.2 die Überwachung von systemisch bedeutsamen Finanzmarktinfrastrukturen.
+c.3 die Überwachung von systemisch bedeutsamen Finanzmarktinfrastrukturen.
 Art. 2
 
 Begriffe
@@ -48,35 +48,33 @@ Begriffe
 a.
 
 Bank: jede Person und Gesellschaft, die über eine Bewilligung im Sinne von
-Artikel 3 des Bankengesetzes vom 8. November 19343 verfügt;
+Artikel 3 des Bankengesetzes vom 8. November 19344 verfügt;
 
 b.
 
 Effektenhändler: jede Person und Gesellschaft, die über eine Bewilligung im
-Sinne von Artikel 10 des Börsengesetzes vom 24. März 19954 verfügt;
+Sinne von Artikel 10 des Börsengesetzes vom 24. März 19955 verfügt;
 
-c.5 Fondsleitung eines Anlagefonds: jede Gesellschaft im Sinne von Artikel 28
-des Kollektivanlagengesetzes vom 23. Juni 20066;
-d.7 Vertreter eines ausländischen Anlagefonds: jede Person und Gesellschaft im
-Sinne von Artikel 123 des Kollektivanlagengesetzes vom 23. Juni 2006;
+c.6 Fondsleitung eines Anlagefonds: jede Gesellschaft im Sinne von Artikel 28
+des Kollektivanlagengesetzes vom 23. Juni 20067;
+
 AS 2004 2033
 1
-SR 951.11
+Seit 1. Jan. 2016: Art. 20 Abs. 5.
 2
+SR 951.11
+3
 Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5307).
-3
-SR 952.0
 4
-SR 954.1
+SR 952.0
 5
-Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2791).
+SR 954.1
 6
-SR 951.31
-7
 Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2791).
+7
+SR 951.31
 
 1
 
@@ -84,11 +82,13 @@ Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 
 
 Kreditinstitute
 
-e.8 Versicherung: jede Einrichtung im Sinne von Artikel 2 des Versicherungsaufsichtsgesetzes vom 17. Dezember 20049;
+d.8 Vertreter eines ausländischen Anlagefonds: jede Person und Gesellschaft im
+Sinne von Artikel 123 des Kollektivanlagengesetzes vom 23. Juni 2006;
+e.9 Versicherung: jede Einrichtung im Sinne von Artikel 2 des Versicherungsaufsichtsgesetzes vom 17. Dezember 200410;
 f.
 
 Einrichtung der beruflichen Vorsorge: jede Vorsorgeeinrichtung, die gemäss
-Artikel 48 des Bundesgesetzes vom 25. Juni 198210 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge bei der Aufsichtsbehörde in das
+Artikel 48 des Bundesgesetzes vom 25. Juni 198211 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge bei der Aufsichtsbehörde in das
 Register über die berufliche Vorsorge eingetragen ist;
 
 g.
@@ -97,16 +97,15 @@ Anlage- und Holdinggesellschaft: jede juristische Person, Gesellschaft und
 öffentlich-rechtliche Körperschaft, deren Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und welche die im Anhang zu
 dieser Verordnung festgelegten Voraussetzungen erfüllt;
 
-h.11 systemisch bedeutsame Finanzmarktinfrastruktur: ein Zahlungssystem,
-ein Zentralverwahrer oder eine zentrale Gegenpartei im Sinne von Artikel 22 Absatz 1 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201512
+h.12 systemisch bedeutsame Finanzmarktinfrastruktur: ein Zahlungssystem,
+ein Zentralverwahrer oder eine zentrale Gegenpartei im Sinne von Artikel 22 Absatz 1 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201513
 (FinfraG);
-i.13 Zahlungssystem: eine Einrichtung im Sinne von Artikel 81 FinfraG;
-j.14 ...
-k.15 Zentralverwahrer: ein Betreiber im Sinne von Artikel 61 Absatz 1 FinfraG;
-l.16 zentrale Gegenpartei: eine Einrichtung im Sinne von Artikel 48 FinfraG;
-m.17 Betreiber: ein Zentralverwahrer sowie jede Person und Gesellschaft, die ein
+i.14 Zahlungssystem: eine Einrichtung im Sinne von Artikel 81 FinfraG;
+j.15 ...
+k.16 Zentralverwahrer: ein Betreiber im Sinne von Artikel 61 Absatz 1 FinfraG;
+l.17 zentrale Gegenpartei: eine Einrichtung im Sinne von Artikel 48 FinfraG;
+m.18 Betreiber: ein Zentralverwahrer sowie jede Person und Gesellschaft, die ein
 Zahlungssystem oder eine zentrale Gegenpartei betreibt;
-n.18 indirekter Teilnehmer: jede Person im Sinne von Artikel 2 Buchstabe e FinfraG;
 
 8
 9
@@ -116,7 +115,6 @@ n.18 indirekter Teilnehmer: jede Person im Sinne von Artikel 2 Buchstabe e Finfr
 13
 14
 15
-
 16
 
 17
@@ -125,6 +123,8 @@ n.18 indirekter Teilnehmer: jede Person im Sinne von Artikel 2 Buchstabe e Finfr
 
 2
 
+Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2791).
 Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1987).
 SR 961.01
@@ -134,33 +134,31 @@ Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2
 SR 958.1
 Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5307).
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013 (AS 2013 1987). Fassung
-gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015
-5307).
+gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013 (AS 2013 1987). Fassung
-gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015
-5307).
+gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013 (AS 2013 1987). Fassung
-gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015
-5307).
-Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013 (AS 2013 1987). Fassung
-gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015
-5307).
+gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
 
 Nationalbankverordnung
 
 951.131
 
-o.19 operationelles Risiko: das Risiko, dass infolge der Unangemessenheit oder
+n.19 indirekter Teilnehmer: jede Person im Sinne von Artikel 2 Buchstabe e FinfraG;
+o.20 operationelles Risiko: das Risiko, dass infolge der Unangemessenheit oder
 des Versagens von internen Verfahren, Menschen oder Systemen oder infolge von externen Ereignissen die Funktionsweise der Finanzmarktinfrastruktur beeinträchtigt wird oder finanzielle Verluste entstehen;
-p.20 allgemeines Geschäftsrisiko: das Risiko, dass ein Betreiber einer Finanzmarktinfrastruktur Verluste erleidet, die nicht in direktem Zusammenhang
+p.21 allgemeines Geschäftsrisiko: das Risiko, dass ein Betreiber einer Finanzmarktinfrastruktur Verluste erleidet, die nicht in direktem Zusammenhang
 mit dem Ausfall eines Teilnehmers oder mit anderweitigen Kredit- und Liquiditätsrisiken stehen. Allgemeine Geschäftsrisiken umfassen auch das Risiko, dass aus operationellen oder strategischen Risiken finanzielle Verluste
 entstehen;
-q.21 Eigenmittel: hartes Kernkapital gemäss den Artikeln 21–26 der Eigenmittelverordnung vom 1. Juni 201222;
-r.23 Nettoliquidität: kurzfristig verwertbare Vermögenswerte abzüglich kurzfristiger Verbindlichkeiten;
-s.24 extreme, aber plausible Marktbedingungen: für deren Ermittlung sind die
+q.22 Eigenmittel: hartes Kernkapital gemäss den Artikeln 21–26 der Eigenmittelverordnung vom 1. Juni 201223;
+r.24 Nettoliquidität: kurzfristig verwertbare Vermögenswerte abzüglich kurzfristiger Verbindlichkeiten;
+s.25 extreme, aber plausible Marktbedingungen: für deren Ermittlung sind die
 grössten Preisschwankungen, die in den letzten dreissig Jahren beobachtet
 wurden oder die künftig als möglich erachtet werden, zu berücksichtigen.
 2 Die Nationalbank definiert weitere Begriffe im Anhang zu dieser Verordnung und
@@ -168,33 +166,30 @@ wurden oder die künftig als möglich erachtet werden, zu berücksichtigen.
 im Meldeformular.
 3 Ergänzend sind die in den Vorschriften der Eidgenössischen Finanzmarktaufsicht
 
-(FINMA) über die Rechnungslegung der Banken25 verwendeten Begriffe massgebend.26
+(FINMA) über die Rechnungslegung der Banken26 verwendeten Begriffe massgebend.27
 
-2. Kapitel: Statistische Erhebungen
-1. Abschnitt: Geltungsbereich
-Art. 3
-
-Gegenstand
-
-Die Schweizerische Nationalbank führt die erforderlichen statistischen Erhebungen
-durch:
 19
+
 20
 21
-
 22
+
 23
 24
 25
 26
+27
 
+Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013 (AS 2013 1987). Fassung
+gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1987).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1987).
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013 (AS 2013 1987). Fassung
-gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015
-5307).
+gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
 SR 952.03
 Eingefügt durch Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1987).
@@ -208,13 +203,22 @@ Fassung gemäss Ziff. I der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2
 3
 
 951.131
-a.
 
 Kreditinstitute
 
+2. Kapitel: Statistische Erhebungen
+1. Abschnitt: Geltungsbereich
+Art. 3
+
+Gegenstand
+
+Die Schweizerische Nationalbank führt die erforderlichen statistischen Erhebungen
+durch:
+a.
+
 zur Erfüllung ihrer geld- und währungspolitischen Aufgaben;
 
-b.27 zur Erfüllung ihrer Aufgaben im Bereich der Überwachung von systemisch
+b.28 zur Erfüllung ihrer Aufgaben im Bereich der Überwachung von systemisch
 bedeutsamen Finanzmarktinfrastrukturen;
 c.
 
@@ -255,7 +259,7 @@ Erhebungen
 
 1 Der Anhang zu dieser Verordnung legt für jede Erhebung fest:
 
-27
+28
 
 4
 
@@ -277,10 +281,16 @@ die auskunftspflichtigen Personen;
 
 e.
 
-ob sie bei einer Person, die in mehrere organisatorisch selbstständige Einheiten gegliedert ist, sich auf die Geschäftsstelle (einschliesslich Filialen im Inland), die ganze Unternehmung (einschliesslich Filialen im Ausland) oder
+ob sie bei einer Person, die in mehrere organisatorisch selbstständige Einheiten gegliedert ist, sich auf die Geschäftsstelle (einschliesslich Filialen im InFassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+Nationalbankverordnung
+
+951.131
+
+land), die ganze Unternehmung (einschliesslich Filialen im Ausland) oder
 den ganzen Konzern (einschliesslich Filialen und Tochtergesellschaften im
 Inland und im Ausland) erstreckt;
-
 f.
 
 die zeitlichen Abstände, in denen sie durchgeführt wird (Periodizität);
@@ -293,18 +303,11 @@ h.
 
 deren weitere Modalitäten.
 
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-951.131
-
 2 Ist die Nationalbank zur Erfüllung einer gesetzlichen Aufgabe dringend auf die
 
 Daten einer bestimmten Erhebung angewiesen, so legt sie für diese während eines
 begrenzten Zeitraums die Einreichefrist und die Periodizität abweichend vom Anhang fest.
-3 …28
+3 …29
 
 Art. 6
 
@@ -343,6 +346,9 @@ Anhörung der Auskunftspflichtigen
 
 Die Nationalbank gibt den auskunftspflichtigen Personen und ihren Verbänden
 Gelegenheit zur Stellungnahme, bevor sie mittels Anpassung dieser Verordnung:
+
+29
+
 a.
 
 die Organisation und das Verfahren einer Erhebung festlegt oder ändert;
@@ -350,6 +356,15 @@ die Organisation und das Verfahren einer Erhebung festlegt oder ändert;
 b.
 
 eine Erhebung neu einführt oder eine bestehende Erhebung massgeblich erweitert.
+
+Aufgehoben durch Ziff. I der V der SNB vom 10. Juni 2013, mit Wirkung seit
+1. Juli 2013 (AS 2013 1987).
+
+5
+
+951.131
+
+Kreditinstitute
 
 2. Abschnitt: Durchführung der Erhebungen
 Art. 8
@@ -362,18 +377,7 @@ der Erhebung eingeladen.
 2 Sie müssen die Auskünfte wahrheitsgetreu, fristgemäss, unentgeltlich und in der
 
 vorgeschriebenen Form erteilen.
-
-28
-
-Aufgehoben durch Ziff. I der V der SNB vom 10. Juni 2013, mit Wirkung seit
-1. Juli 2013 (AS 2013 1987).
-
-5
-
-951.131
 Art. 9
-
-Kreditinstitute
 
 Beizug von Dritten
 
@@ -399,7 +403,7 @@ der Nationalbank.
 3 Die
 
 Dritten haben nachzuweisen, dass sie die erforderlichen technischen und
-organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Verordnung vom 14. Juni 199329 zum Bundesgesetz über den Datenschutz getroffen haben.
+organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Verordnung vom 14. Juni 199330 zum Bundesgesetz über den Datenschutz getroffen haben.
 
 Art. 10
 
@@ -419,8 +423,20 @@ die erhobenen Daten vertraulich zu behandeln. Sie sorgen dafür, dass die erhobe
 Daten an einem sicheren Ort aufbewahrt werden.
 2 Die Aufbewahrung der Meldungen der auskunftspflichtigen Personen nach ihrer
 
-Auswertung bestimmt sich nach dem Bundesgesetz vom 26. Juni 199830 über die
+Auswertung bestimmt sich nach dem Bundesgesetz vom 26. Juni 199831 über die
 Archivierung.
+
+30
+31
+
+6
+
+SR 235.11
+SR 152.1
+
+Nationalbankverordnung
+
+951.131
 
 3. Kapitel: Mindestreserven
 Art. 12
@@ -431,19 +447,6 @@ Geltungsbereich
 2 Bankengruppen
 
 mit kollektiver Liquiditätshaltung erfüllen die Mindestreservepflicht auf Gruppenebene.
-
-29
-30
-
-6
-
-SR 235.11
-SR 152.1
-
-951.131
-
-Nationalbankverordnung
-
 Art. 13
 
 Anrechenbare Aktiven
@@ -467,7 +470,7 @@ Giroguthaben bei der Nationalbank
 
 zu 100 Prozent
 
-Art. 1431
+Art. 1432
 
 Massgebliche Verbindlichkeiten
 
@@ -509,7 +512,18 @@ die selber aufgrund der Artikel 17 und 18 NBG mindestreservepflichtig sind.
 2 Für die Berechnung nicht massgeblich sind monetäre Verpflichtungen aus Repo-
 
 Geschäften mit Banken und mit der Nationalbank.
+
+32
+
+Fassung gemäss Ziff. I der V der SNB vom 7. Mai 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3023).
+
+7
+
+951.131
 Art. 15
+
+Kreditinstitute
 
 Höhe der Mindestreserve und Erfüllung des
 Mindestreserveerfordernisses
@@ -524,18 +538,7 @@ periode vom 20. eines Monats bis zum 19. des Folgemonats erfüllt werden.
 3 Der Durchschnitt gemäss Absatz 2 wird auf Grund des Verhältnisses zwischen der
 
 Summe der täglichen, jeweils bei Geschäftsabschluss vorhandenen Bestände an
-Aktiven gemäss Artikel 13 einerseits und der Anzahl der Kalendertage der Unter31
-
-Fassung gemäss Ziff. I der V der SNB vom 7. Mai 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3023).
-
-7
-
-951.131
-
-Kreditinstitute
-
-legungsperiode andererseits berechnet. Für Samstage, Sonntage und Feiertage sind
+Aktiven gemäss Artikel 13 einerseits und der Anzahl der Kalendertage der Unterlegungsperiode andererseits berechnet. Für Samstage, Sonntage und Feiertage sind
 die Bestände des letzten vorangegangenen Werktages einzusetzen.
 Art. 16
 
@@ -552,17 +555,28 @@ legungsperiode nicht, so hat sie der Nationalbank den Fehlbetrag für die Anzahl
 Tage der jeweiligen Unterlegungsperiode zu verzinsen. Der Zinssatz liegt 4 Prozentpunkte über dem Zinssatz für Tagesgeld für Frankenanlagen, der im Durchschnitt
 der jeweiligen Unterlegungsperiode zu bezahlen war. Als Basis gilt der SARON
 (Tagesendfixing). Bei Nichterfüllung ist ein Betrag von mindestens 500 Franken
-geschuldet.32
+geschuldet.33
 2 Die Nationalbank fordert die Bank zur Einzahlung des Zinsbetrags bis zum Ende
 
 des 2. Monats nach Abschluss der Unterlegungsperiode auf. Ist die Bank mit der
 Zinszahlung nicht einverstanden, so kann sie innert 30 Tagen den Erlass einer beschwerdefähigen Verfügung im Sinne von Artikel 52 des Nationalbankgesetzes
 verlangen.
 
+33
+
+8
+
+Fassung gemäss Ziff. I der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6373).
+
+Nationalbankverordnung
+
+951.131
+
 4. Kapitel:
 Überwachung von systemisch bedeutsamen
-Finanzmarktinfrastrukturen33
-1. Abschnitt:34
+Finanzmarktinfrastrukturen34
+1. Abschnitt:35
 Bestimmung der systemisch bedeutsamen Finanzmarktinfrastrukturen
 und Geschäftsprozesse
 Art. 18
@@ -570,12 +584,6 @@ Art. 18
 Offenlegungspflicht
 
 1 Die Offenlegungspflicht nach Artikel 20 Absatz 1 NBG gilt für:
-
-32
-33
-34
-
-8
 
 a.
 
@@ -589,17 +597,6 @@ c.
 
 zentrale Gegenparteien.
 
-Fassung gemäss Ziff. I der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6373).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-951.131
-
 2 Die Offenlegungspflicht gilt bereits, bevor das Zahlungssystem, der Zentralver-
 
 wahrer oder die zentrale Gegenpartei ihren Betrieb aufnimmt; für Zahlungssysteme
@@ -610,7 +607,7 @@ Verfahren
 
 1 Die Nationalbank stellt die systemisch bedeutsamen Finanzmarktinfrastrukturen
 
-und deren systemisch bedeutsame Geschäftsprozesse im Sinne von Artikel 22 FinfraG35 durch Verfügung fest.
+und deren systemisch bedeutsame Geschäftsprozesse im Sinne von Artikel 22 FinfraG36 durch Verfügung fest.
 2 Sie verlangt vom Betreiber die erforderlichen Angaben und Unterlagen, setzt ihm
 
 eine Frist zu deren Einreichung und legt das Format der Meldung fest.
@@ -625,15 +622,28 @@ Kriterien für systemisch bedeutsame Finanzmarktinfrastrukturen
 
 Für die Feststellung, ob ein Zahlungssystem, ein Zentralverwahrer oder eine zentrale
 Gegenpartei für die Stabilität des schweizerischen Finanzsystems gemäss Artikel 22
-Absatz 1 FinfraG36 bedeutsam ist, berücksichtigt die Nationalbank insbesondere:
-
-35
-36
-
+Absatz 1 FinfraG37 bedeutsam ist, berücksichtigt die Nationalbank insbesondere:
 a.
 
-die Geschäfte, die über die Finanzmarktinfrastruktur abgerechnet oder abgewickelt werden, namentlich ob es sich um Devisen-, Geldmarkt-, Kapitalmarkt- oder Derivatgeschäfte handelt oder um Geschäfte, welche die Umsetzung der Geldpolitik unterstützen;
+34
+35
+36
+37
 
+die Geschäfte, die über die Finanzmarktinfrastruktur abgerechnet oder abgewickelt werden, namentlich ob es sich um Devisen-, Geldmarkt-, KapiFassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+SR 958.1
+SR 958.1
+
+9
+
+951.131
+
+Kreditinstitute
+
+talmarkt- oder Derivatgeschäfte handelt oder um Geschäfte, welche die Umsetzung der Geldpolitik unterstützen;
 b.
 
 die Transaktionsvolumina und -beträge, die über die Finanzmarktinfrastruktur abgerechnet oder abgewickelt werden;
@@ -658,15 +668,7 @@ g.
 
 die Möglichkeit der Teilnehmer der Finanzmarktinfrastruktur, für die Abrechnung und Abwicklung von Geschäften kurzfristig auf eine andere Finanzmarktinfrastruktur oder alternative Abrechnungs- und Abwicklungsverfahren auszuweichen und die damit verbundenen Risiken;
 
-SR 958.1
-SR 958.1
-
-9
-
-951.131
 h.
-
-Kreditinstitute
 
 die mit dem Betrieb der Finanzmarktinfrastruktur verbundenen Kredit- und
 Liquiditätsrisiken.
@@ -674,16 +676,16 @@ Liquiditätsrisiken.
 Art. 20a und 21
 Aufgehoben
 
-2. Abschnitt:37
+2. Abschnitt:38
 Besondere Anforderungen für systemisch bedeutsame
-Finanzmarktinfrastrukturen38
-Art. 21a39
+Finanzmarktinfrastrukturen39
+Art. 21a40
 
 Anwendbarkeit der besonderen Anforderungen
 
 1 Für
 
-systemisch bedeutsame Finanzmarktinfrastrukturen, die nicht der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG40
+systemisch bedeutsame Finanzmarktinfrastrukturen, die nicht der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG41
 unterstehen, gelten die nachfolgenden besonderen Anforderungen.
 
 2 Für
@@ -691,7 +693,26 @@ unterstehen, gelten die nachfolgenden besonderen Anforderungen.
 systemisch bedeutsame Finanzmarktinfrastrukturen, die der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG unterstehen, gelten die Anforderungen nach den Artikeln 23, 24 Absätze 4–6, 24a, 25c, 27
 Absätze 1 und 2, 28–28d, 29, 30 Absätze 1 und 3, 32–32c und 34 sowie die Pflichten gemäss dem 3. Abschnitt mit Ausnahme von Artikel 36 Absatz 1 Buchstabe h.
 
+38
+39
+40
+41
+
+10
+
+Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1987).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Eingefügt durch Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+SR 958.1
+
+Nationalbankverordnung
+
 Art. 22
+
+951.131
 
 Unternehmensführung und Organisation
 
@@ -715,27 +736,7 @@ ein internes Kontrollsystem, welches unter anderem die Einhaltung der gesetzlich
 
 Teilnehmer in Bezug auf die Dienstleistungen der Finanzmarktinfrastruktur zu
 erheben.
-
-37
-38
-39
-40
-
-10
-
-Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1987).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Eingefügt durch Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-SR 958.1
-
-Nationalbankverordnung
-
-951.131
-
-3 und 4 ... 41
+3 und 4 ... 42
 
 Art. 22a
 
@@ -759,7 +760,7 @@ die Pläne nach den Artikeln 26 und 31 Absatz 4 sowie die Geschäftskontinuität
 Verwaltungsrat oder einem seiner Ausschüsse Bericht. Sie verfügt über ausreichend
 Ressourcen und hat ein unbeschränktes Prüfrecht sowie ein uneingeschränktes
 Recht, auf sämtliche Unterlagen sowie Datenträger und Informationsverarbeitungssysteme zuzugreifen.
-5 ... 42
+5 ... 43
 
 Art. 22b
 
@@ -769,7 +770,21 @@ Dokumentation und Aufbewahrung
 
 ten Tätigkeiten auf und bewahrt sämtliche Aufzeichnungen für einen Zeitraum von
 zehn Jahren auf.
-2 und 3 ... 43
+42
+43
+
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
+
+11
+
+951.131
+
+Kreditinstitute
+
+2 und 3 ... 44
 
 Art. 23
 1 Die
@@ -779,11 +794,6 @@ Vertragliche Grundlagen
 vertraglichen Grundlagen der Finanzmarktinfrastruktur legen insbesondere
 
 fest:
-
-41
-42
-43
-
 a.
 
 die Voraussetzungen für die Teilnahme und die Kriterien zur Suspendierung
@@ -804,19 +814,8 @@ die Regeln und Verfahren beim Ausfall eines Teilnehmers;
 e.
 
 die gegenseitigen Rechte und Pflichten bei Verbindungen mit anderen Finanzmarktinfrastrukturen;
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
 
-11
-
-951.131
 f.
-
-Kreditinstitute
 
 die Verpflichtungen hinsichtlich der Lieferung von physischen Instrumenten
 oder Rohstoffen.
@@ -835,6 +834,13 @@ Transparenz
 
 Betreiber veröffentlicht regelmässig in Grundzügen alle wesentlichen die
 Finanzmarktinfrastruktur betreffenden Informationen, insbesondere:
+
+44
+45
+46
+
+12
+
 a.
 
 die Funktionsweise der Finanzmarktinfrastruktur;
@@ -856,7 +862,7 @@ e.
 
 die Regeln und Verfahren beim Ausfall eines Teilnehmers;
 
-f.44
+f.45
 
 ...
 
@@ -864,11 +870,22 @@ g.
 
 die aggregierten Transaktionsvolumina und -beträge;
 
-h.45
+h.46
 
 ...
 
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
+
+Nationalbankverordnung
+
 i.
+
+951.131
 
 die Preise und Gebühren für die von der Finanzmarktinfrastruktur erbrachten
 Dienstleistungen, einschliesslich der Bedingungen für die Gewährung von
@@ -893,20 +910,6 @@ abhängig machen.
 
 so hört die Nationalbank im Rahmen ihrer Beurteilung die Wettbewerbskommission
 an.
-44
-45
-
-12
-
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
-
-Nationalbankverordnung
-
-951.131
-
 4 Der Betreiber überwacht laufend die Einhaltung der Teilnahmevoraussetzungen.
 5 Er legt Kriterien fest und regelt das Verfahren für die Suspendierung und den
 
@@ -947,7 +950,13 @@ zur Deckung von Verlusten oder von Liquiditätsengpässen nach einem Teilnehmera
 
 3 Der Betreiber überprüft und testet diese Regeln und Verfahren mindestens jährlich.
 
-Art. 24b46
+13
+
+951.131
+
+Kreditinstitute
+
+Art. 24b47
 Art. 25
 
 Zahlungsmittel
@@ -966,27 +975,17 @@ Finalität
 
 a.
 
-46
-
 eine Weisung eines Teilnehmers für eine Zahlung nicht mehr abgeändert
 oder widerrufen werden kann;
 
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
-
-13
-
-951.131
 b.
 
-Kreditinstitute
-
-eine Zahlung abgewickelt ist.47
+eine Zahlung abgewickelt ist.48
 
 2 Die Finanzmarktinfrastruktur wickelt Zahlungen und Effektenüberträge in Echtzeit
-ab, längstens aber bis zum Ende des Valutatages.
 
-Art. 25b48
+ab, längstens aber bis zum Ende des Valutatages.
+Art. 25b49
 
 Abwicklung wechselseitiger Verpflichtungen
 
@@ -994,7 +993,7 @@ Der Betreiber einer Finanzmarktinfrastruktur ermöglicht den Teilnehmern, ihre
 Erfüllungsrisiken zu vermeiden, indem er sicherstellt, dass bei wechselseitigen
 Verpflichtungen die Abwicklung der einen Verpflichtung nur dann erfolgt, wenn
 auch die Abwicklung der anderen Verpflichtung sichergestellt ist.
-Art. 25c49
+Art. 25c50
 
 Zentralverwahrer
 
@@ -1005,7 +1004,28 @@ net sind, die Risiken aus der Verwahrung und Übertragung von Effekten zu minimi
 
 Zentralverwahrer ermöglicht es seinen Teilnehmern, die Effekten in einer
 immobilisierten oder dematerialisierten Form durch Verbuchung in einem Effektenkonto zu halten.
+
+47
+48
+49
+50
+
+14
+
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+Nationalbankverordnung
+
 Art. 26
+
+951.131
 
 Aufrechterhaltung und Beendigung systemisch bedeutsamer
 Geschäftsprozesse
@@ -1033,26 +1053,8 @@ Grundsätze des Risikomanagements
 1 Der Betreiber verfügt über ein Konzept zur integrierten Identifizierung, Messung,
 
 Steuerung und Überwachung der wesentlichen Risiken, insbesondere rechtlicher
-
-47
-48
-49
-
-14
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-951.131
-
 Risiken, der Kredit- und Liquiditätsrisiken, Geschäftsrisiken sowie operationeller
-Risiken.50
+Risiken.51
 2 Er berücksichtigt bei der Ausgestaltung der Verfahren und Instrumente zur Steue-
 
 rung der Kredit- und Liquiditätsrisiken deren Auswirkungen auf die Teilnehmer und
@@ -1082,6 +1084,17 @@ Sicherheiten
 Betreiber akzeptiert zur Absicherung von Risiken ausschliesslich liquide
 Sicherheiten, die geringe Kredit- und Marktrisiken aufweisen.
 
+51
+
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+15
+
+951.131
+
+Kreditinstitute
+
 2 Er bewertet die Sicherheiten vorsichtig. Er wendet auch für extreme, aber plausible
 
 Marktbedingungen angemessene Sicherheitsabschläge an und validiert diese regelmässig.
@@ -1090,7 +1103,7 @@ Marktbedingungen angemessene Sicherheitsabschläge an und validiert diese regelm
 vermeidet Klumpenrisiken bei den Sicherheiten. Zur Diversifizierung der
 Sicherheiten legt er Konzentrationslimiten fest und überwacht deren Einhaltung.
 Er stellt zudem sicher, dass kein Teilnehmer Sicherheiten liefert, welche bei seinem
-Ausfall stark an Wert verlieren.51
+Ausfall stark an Wert verlieren.52
 
 4 Er stellt sicher, dass er rechtzeitig über die Sicherheiten verfügen kann. Dies gilt
 
@@ -1113,21 +1126,7 @@ Finanzmittel und Wasserfallprinzip einer zentralen Gegenpartei
 
 1 Eine zentrale Gegenpartei begrenzt ihre Kreditrisiken gegenüber ihren Teilneh-
 
-mern, indem sie von diesen Sicherheiten gemäss Artikel 28a in Form von Erstein50
-51
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-15
-
-951.131
-
-Kreditinstitute
-
-schusszahlungen (Initial Margins), Nachschusszahlungen (Variation Margins) und
+mern, indem sie von diesen Sicherheiten gemäss Artikel 28a in Form von Ersteinschusszahlungen (Initial Margins), Nachschusszahlungen (Variation Margins) und
 Ausfallfondsbeiträgen (Default Fund) einzieht.
 2 Eine zentrale Gegenpartei bewertet die Sicherheiten sowie Forderungen und Ver-
 
@@ -1144,6 +1143,11 @@ sämtliche Teilnehmer, die demselben Konzern angehören.
 4 Um beim Ausfall eines Teilnehmers die allfälligen Verluste zu decken, greift eine
 
 zentrale Gegenpartei in folgender Reihenfolge auf Sicherheiten und Eigenmittel zu:
+
+52
+
+16
+
 a.
 
 Einschusszahlungen des ausgefallenen Teilnehmers;
@@ -1162,7 +1166,14 @@ d.
 
 Ausfallfondsbeiträge der nicht ausgefallenen Teilnehmer.
 
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+Nationalbankverordnung
+
 Art. 28c
+
+951.131
 
 Berechnung der Einschusszahlungen einer zentralen Gegenpartei
 
@@ -1171,30 +1182,16 @@ Berechnung der Einschusszahlungen einer zentralen Gegenpartei
 ken, die sich bei dessen Ausfall für eine zentrale Gegenpartei aufgrund der erwarteten Marktpreisveränderungen über einen angemessenen Zeithorizont ergeben, mit
 einem Konfidenzniveau von mindestens 99 Prozent. Für ausserbörslich gehandelte
 Derivate beträgt das Konfidenzniveau mindestens 99,5 Prozent, es sei denn die
-ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.52
+ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.53
 2 Der angemessene
 
 Zeithorizont gemäss Absatz 1 entspricht der Dauer von der
 letzten Nachschusszahlung bis zur erwarteten Liquidierung oder Absicherung der
-Forderungen und Verpflichtungen bei einem Teilnehmerausfall. Er beträgt mindestens zwei Arbeitstage. Für ausserbörslich gehandelte Derivate beträgt der Zeithorizont mindestens fünf Arbeitstage, es sei denn die ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.53
+Forderungen und Verpflichtungen bei einem Teilnehmerausfall. Er beträgt mindestens zwei Arbeitstage. Für ausserbörslich gehandelte Derivate beträgt der Zeithorizont mindestens fünf Arbeitstage, es sei denn die ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.54
 
 3 Eine zentrale Gegenpartei verwendet für die Berechnung der Ersteinschusszahlun-
 
-gen die Marktpreisveränderungen der den Forderungen und Verpflichtungen zu52
-53
-
-16
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-951.131
-
-grunde liegenden Finanzinstrumente über mindestens die letzten zwölf Monate. Sie
+gen die Marktpreisveränderungen der den Forderungen und Verpflichtungen zugrunde liegenden Finanzinstrumente über mindestens die letzten zwölf Monate. Sie
 kann andere und zusätzliche Zeitperioden wählen, falls daraus höhere Ersteinschusszahlungen resultieren.
 4 Eine zentrale Gegenpartei, die für die Berechnung der Ersteinschusszahlungen
 
@@ -1211,6 +1208,9 @@ Art. 28d
 Risikokontrolle einer zentralen Gegenpartei
 
 1 Eine zentrale Gegenpartei prüft:
+
+53
+54
 
 a.
 
@@ -1231,7 +1231,17 @@ d.
 
 monatlich die den Stresstests zugrunde liegenden Szenarien, Modelle, Annahmen und Parameter;
 
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+17
+
+951.131
 e.
+
+Kreditinstitute
 
 mindestens jährlich umfassend ihr Modell für das Management der Kreditrisiken und dessen Umsetzung.
 
@@ -1258,12 +1268,6 @@ a.
 
 den Ausfall des Teilnehmers oder der Teilnehmergruppe, der für die Finanzmarktinfrastruktur die grösste aggregierte Zahlungsverpflichtung auslösen würde;
 
-17
-
-951.131
-
-Kreditinstitute
-
 b.
 
 für eine zentrale Gegenpartei zusätzlich den Ausfall der zwei Teilnehmer
@@ -1278,12 +1282,18 @@ aufweist.
 
 4 Als Liquidität in einer Währung nach Absatz 2 gelten Barguthaben, Kreditlinien
 
-und Sicherheiten nach den Artikeln 50 Absatz 1 und 58 Absatz 1 der Finanzmarktinfrastrukturverordnung vom 25. November 201554 (FinfraV).55
+und Sicherheiten nach den Artikeln 50 Absatz 1 und 58 Absatz 1 der Finanzmarktinfrastrukturverordnung vom 25. November 201555 (FinfraV).56
 5 Der Betreiber diversifiziert seine Liquiditätsgeber und vermeidet Klumpenrisiken
 
 bei Sicherheiten und Vermögenswerten gemäss den Artikeln 50 Absatz 1 Buchstaben d
-und e sowie 58 Absatz 1 Buchstaben d und e FinfraV.56
+und e sowie 58 Absatz 1 Buchstaben d und e FinfraV.57
 6 Der Betreiber:
+
+55
+56
+57
+
+18
 
 a.
 
@@ -1295,7 +1305,17 @@ b.
 überprüft mindestens quartalsweise die Kreditwürdigkeit und die Fähigkeit
 der Liquiditätsgeber, ihren Verpflichtungen nachzukommen.
 
+SR 958.11
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+Nationalbankverordnung
+
 Art. 30
+
+951.131
 
 Management der Verwahrungs- und Anlagerisiken
 
@@ -1323,28 +1343,12 @@ schäftsrisiken mittels geeigneter Verfahren und Instrumente.
 2 Um Verluste aus allgemeinen Geschäftsrisiken zu decken, hält der Betreiber Ei-
 
 genmittel und Nettoliquidität. Diese reichen aus, um den Plan gemäss Artikel 26
-54
-55
-56
-
-18
-
-SR 958.11
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-951.131
-
 umzusetzen, wobei mindestens die laufenden Betriebsausgaben während sechs
 Monaten zu decken sind.
 3 Sicherheiten und andere zugeordnete Finanzmittel, welche verwendet werden, um
 
 Verluste aus Teilnehmerausfällen oder aus anderweitigen Kredit- und Liquiditätsrisiken gemäss den Artikeln 28 und 29 zu decken, sind für die Erfüllung der
-Anforderung nach Absatz 2 nicht anrechenbar.57
+Anforderung nach Absatz 2 nicht anrechenbar.58
 4 Der Betreiber verfügt über einen Plan, um zusätzliche Eigenmittel zu beschaffen,
 
 falls diese der Anforderung nach Absatz 2 nicht mehr genügen.
@@ -1364,6 +1368,18 @@ Informationssicherheit
 Organisationsstruktur, um das Management der auf die Informationssicherheit
 ausgerichteten Aufgaben und Aktivitäten zu planen, durchzuführen, zu überwachen
 und zu verbessern (Informationssicherheitsmanagement).
+
+58
+
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+19
+
+951.131
+
+Kreditinstitute
+
 2 Er
 
 legt angemessene Ziele fest hinsichtlich der Verfügbarkeit, Integrität, Vertraulichkeit, Nachvollziehbarkeit, Authentizität, Zurechenbarkeit und Nichtabstreitbarkeit von Informationen, insbesondere der Daten von Geschäften, die über die
@@ -1373,9 +1389,6 @@ Finanzmarktinfrastruktur abgerechnet oder abgewickelt werden (Informationssicher
 
 tionssicherheitsziele zu erfüllen, und zwar sowohl im Normalbetrieb als auch während Entwicklungs- und Unterhaltsarbeiten und bei erhöhten Transaktionsvolumen.
 Insbesondere trifft er Vorkehrungen, um:
-
-57
-
 a.
 
 unternehmensinterne und externe Bedrohungen für die Informationssicherheit zu identifizieren, zu analysieren und zu bewerten sowie bei Bedarf
@@ -1394,15 +1407,6 @@ d.
 
 Zugriffe auf Informationen und Einrichtungen der Informationsverarbeitung
 zu regeln, zu protokollieren und auszuwerten;
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-19
-
-951.131
-
-Kreditinstitute
 
 e.
 
@@ -1427,7 +1431,7 @@ i.
 Eingriffe in das Informationsverarbeitungssystem wie Softwareänderungen
 oder Änderungen der Parameter aufzuzeichnen und zu überwachen;
 
-j.58 Fehler in der Verarbeitung und Störungen des Informationsverarbeitungssystems zeitnah und standardisiert aufzuzeichnen, auszuwerten, zu beheben
+j.59 Fehler in der Verarbeitung und Störungen des Informationsverarbeitungssystems zeitnah und standardisiert aufzuzeichnen, auszuwerten, zu beheben
 und eine Wiederholung zu vermeiden.
 4 Er überprüft regelmässig die Angemessenheit und die Einhaltung der Informati-
 
@@ -1439,6 +1443,18 @@ Geschäftskontinuität
 1 Der Betreiber verfügt über einen unternehmensweiten Ansatz, um die Geschäfts-
 
 prozesse, insbesondere die systemisch bedeutsamen Geschäftsprozesse, bei Eintreten
+
+59
+
+20
+
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+Nationalbankverordnung
+
+951.131
+
 von Schadenereignissen aufrechterhalten oder zeitgerecht wiederherstellen zu können.
 2 Er bestimmt die notwendigen Ressourcen (Gebäude, Mitarbeitende, technische
 
@@ -1459,17 +1475,6 @@ eines betriebswichtigen Gebäudes inklusive Mitarbeitende) zwei Stunden.
 gemäss Absatz 3 erreichen will (Geschäftskontinuitätsstrategie) und erstellt Pläne,
 welche die Vorgehensweise und die Verantwortlichkeiten detailliert beschreiben
 (Geschäftskontinuitätspläne).
-58
-
-20
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-951.131
-
 5 Er überprüft und testet die Geschäftskontinuitätspläne hinsichtlich deren Aktuali-
 
 tät, Umsetzung und Wirksamkeit im Anschluss an wesentliche Änderungen, mindestens aber jährlich. Für diese Tests bezieht er bei Bedarf Teilnehmer und wichtige
@@ -1491,7 +1496,13 @@ die Informationssicherheitsziele und Wiederherstellungsziele nach den Artikeln 3
 und 32b einzuhalten. Fällt ein Rechenzentrum aus, so muss der Betreiber insbesondere die systemisch bedeutsamen Geschäftsprozesse innerhalb von zwei Stunden in
 einem anderen Rechenzentrum weiterführen können, ohne Verlust von gegenüber
 den Teilnehmern bestätigten Verarbeitungsschritten.
-Art. 32d59
+
+21
+
+951.131
+Art. 32d60
+
+Kreditinstitute
 
 Auslagerung
 
@@ -1522,18 +1533,7 @@ Management der Risiken aus indirekter Teilnahme
 Sofern die Finanzmarktinfrastruktur über indirekte Teilnehmer verfügt und diese für
 den Betreiber ersichtlich sind, so identifiziert, misst, steuert und überwacht der
 Betreiber die von indirekten Teilnehmern für die Finanzmarktinfrastruktur ausgehenden Risiken.
-
-59
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-21
-
-951.131
 Art. 34
-
-Kreditinstitute
 
 Management der Risiken aus Verbindungen
 zwischen Finanzmarktinfrastrukturen
@@ -1544,6 +1544,11 @@ Verbindungen mit anderen Finanzmarktinfrastrukturen ergeben.
 2 Geht ein Zentralverwahrer eine Verbindung mit einem anderen Zentralverwahrer
 
 ein, so:
+
+60
+
+22
+
 a.
 
 deckt der Zentralverwahrer die Kreditrisiken, die bei einer Kreditgewährung
@@ -1562,10 +1567,17 @@ d.
 
 gleicht der Zentralverwahrer täglich die bei ihm zwischenverwahrten Bestände mit denjenigen ab, die er bei anderen Zentralverwahrern und Depotstellen hält;
 
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+Nationalbankverordnung
+
 e.
 
+951.131
+
 ermöglicht der Zentralverwahrer die Abwicklung von Geschäften zwischen
-Teilnehmern der miteinander verbundenen Zentralverwahrer durch «Lieferung gegen Zahlung», sofern dies praktikabel ist.60
+Teilnehmern der miteinander verbundenen Zentralverwahrer durch «Lieferung gegen Zahlung», sofern dies praktikabel ist.61
 
 3 Geht eine zentrale Gegenpartei eine Verbindung mit einer anderen zentralen Ge-
 
@@ -1574,37 +1586,24 @@ Kreditrisiken mit einem hohen Konfidenzniveau durch den Einzug von Sicherheiten
 gemäss Artikel 28a von der anderen zentralen Gegenpartei.
 
 3. Abschnitt:
-Beurteilung der Einhaltung der besonderen Anforderungen61
-Art. 3562
+Beurteilung der Einhaltung der besonderen Anforderungen62
+Art. 3563
 
 Auskunftspflicht
 
 Der Betreiber hat der Nationalbank oder von ihr bestimmten Dritten alle Auskünfte
 zu erteilen und Unterlagen zur Verfügung zu stellen, die diese für die Beurteilung
 der Einhaltung der besonderen Anforderungen nach diesem Kapitel benötigt.
-
-60
-61
-62
-
-22
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-Art. 3663
-
-951.131
+Art. 3664
 
 Berichterstattungs- und Informationspflicht
 
 1 Der Betreiber reicht der Nationalbank folgende Unterlagen und Informationen ein:
+
+61
+62
+63
+64
 
 a.
 
@@ -1646,6 +1645,20 @@ die Risikokontrollergebnisse gemäss den Artikeln 27–32a, 33 und 34;
 j.
 
 Angaben über die Verfügbarkeit des Informationsverarbeitungssystems sowie über Ausfälle und Störungen einschliesslich der Ursachen und der getroffenen Massnahmen (Betriebsstatistik und Produktionsbericht);
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1987).
+
+23
+
+951.131
+
+Kreditinstitute
 
 k.
 
@@ -1659,14 +1672,10 @@ Absatz 5;
 
 m. bei einem Ausfall eines Teilnehmers einen Bericht über den Verlauf des
 Ausschlussverfahrens;
-n.64 einen Bericht über die Einhaltung der besonderen Anforderungen nach diesem Kapitel.
+n.65 einen Bericht über die Einhaltung der besonderen Anforderungen nach diesem Kapitel.
 2 Der Betreiber informiert die Nationalbank frühzeitig über geplante wesentliche
 
 Änderungen in Bezug auf:
-
-63
-64
-
 a.
 
 die Eigentumsverhältnisse;
@@ -1688,17 +1697,6 @@ e.
 
 die Voraussetzungen für die Teilnahme an der Finanzmarktinfrastruktur;
 
-Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1987).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-23
-
-951.131
-
-Kreditinstitute
-
 f.
 
 das Risikomanagement, insbesondere die Verfahren und Instrumente für das
@@ -1719,7 +1717,7 @@ a.
 
 wesentliche Rechtsstreitigkeiten;
 
-b.65 Ereignisse, welche die Erreichung der Informationssicherheitsziele gemäss
+b.66 Ereignisse, welche die Erreichung der Informationssicherheitsziele gemäss
 Artikel 32a und der Geschäftskontinuitätsziele gemäss Artikel 32b wesentlich beeinträchtigen;
 c.
 
@@ -1733,13 +1731,27 @@ Teilnehmers.
 5 Die Nationalbank legt in Absprache mit dem Betreiber die Frequenzen, die Termi-
 
 ne und die Formate für die Einreichung der Unterlagen und die Erstattung der Meldungen gemäss den Absätzen 1–4 fest.
-Art. 3766
+65
+66
+
+24
+
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+
+Nationalbankverordnung
+
+Art. 3767
+
+951.131
 
 Prüfungen vor Ort
 
 1 Für die Beurteilung der Einhaltung der besonderen Anforderungen nach diesem
 
-Kapitel kann die Nationalbank vor Ort Prüfungen bei der Finanzmarktinfrastruktur durchführen oder einen Dritten damit beauftragen.67
+Kapitel kann die Nationalbank vor Ort Prüfungen bei der Finanzmarktinfrastruktur durchführen oder einen Dritten damit beauftragen.68
 2 Der Betreiber lässt die Zweckmässigkeit und Wirksamkeit des Risikomanagements
 
 regelmässig durch eine befähigte interne oder externe Stelle überprüfen. Die Nationalbank kann Vorgaben bezüglich des Prüfumfangs und der Prüftiefe machen.
@@ -1748,25 +1760,7 @@ regelmässig durch eine befähigte interne oder externe Stelle überprüfen. Die
 fahren und Instrumente für das Management der operationellen Risiken jährlich
 durch eine befähigte externe Stelle überprüfen. Die Nationalbank legt in Absprache
 mit dem Betreiber den Prüfumfang und die Prüftiefe fest.
-
-65
-66
-67
-
-24
-
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1987).
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-
-Nationalbankverordnung
-
-Art. 3868
-
-951.131
+Art. 3869
 
 Verfahren bei Nichteinhalten von besonderen Anforderungen
 
@@ -1780,51 +1774,35 @@ nach Absatz 1 nicht befolgt.
 3 Sie gibt dem Betreiber jeweils Gelegenheit zur Stellungnahme, bevor sie eine
 
 Empfehlung nach Absatz 1 an den Betreiber richtet oder eine Verfügung nach Absatz 2 erlässt. Untersteht die Finanzmarktinfrastruktur der Bewilligungspflicht und
-der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG69, so hört sie vorgängig die FINMA an.
-Art. 3970
+der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG70, so hört sie vorgängig die FINMA an.
+Art. 3971
 
 5. Kapitel: Kontrolle
-Art. 4071
+Art. 4072
 1 Die
 
 Prüfgesellschaften prüfen die Einhaltung der statistischen Meldepflichten
 und der Mindestreservepflicht und erstatten der Nationalbank darüber gesondert
 Bericht.
 
-2 Die Prüfung erfolgt in der Regel gleichzeitig mit der Prüfung nach Artikel 24 des
-
-Finanzmarktaufsichtsgesetzes vom 22. Juni 200772. Doppelspurigkeiten bei der
-Prüfung sind soweit möglich zu vermeiden. Der Bericht ist der Nationalbank jedoch
-spätestens 6 Monate nach Abschluss des Geschäftsjahres einzureichen
-
-6. Kapitel: Schlussbestimmungen
-Art. 4173
-
-Übergangsbestimmungen
-
-1 Die besonderen Anforderungen gemäss den Artikeln 21a-34 und die Pflichten
-
-gemäss Artikel 36 finden für Finanzmarktinfrastrukturen, die der Bewilligungspflicht und der Aufsicht durch die FINMA unterstehen, erstmals Anwendung mit
-Eintreten der Rechtskraft der Bewilligungsverfügung nach Artikel 25 FinfraG74. Bis
+67
 68
 69
 70
 71
 72
-73
-74
 
+Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1987).
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
 Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5307).
 SR 958.1
-Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan.
-2016 (AS 2015 5307).
+Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5307).
 Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5307).
-SR 956.1
-Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5307).
-SR 958.1
 
 25
 
@@ -1832,6 +1810,21 @@ SR 958.1
 
 Kreditinstitute
 
+2 Die Prüfung erfolgt in der Regel gleichzeitig mit der Prüfung nach Artikel 24 des
+
+Finanzmarktaufsichtsgesetzes vom 22. Juni 200773. Doppelspurigkeiten bei der
+Prüfung sind soweit möglich zu vermeiden. Der Bericht ist der Nationalbank jedoch
+spätestens 6 Monate nach Abschluss des Geschäftsjahres einzureichen.
+
+6. Kapitel: Schlussbestimmungen
+Art. 4174
+
+Übergangsbestimmungen
+
+1 Die besonderen Anforderungen gemäss den Artikeln 21a-34 und die Pflichten
+
+gemäss Artikel 36 finden für Finanzmarktinfrastrukturen, die der Bewilligungspflicht und der Aufsicht durch die FINMA unterstehen, erstmals Anwendung mit
+Eintreten der Rechtskraft der Bewilligungsverfügung nach Artikel 25 FinfraG75. Bis
 zu diesem Zeitpunkt gelten die diesbezüglichen Anforderungen und Pflichten nach
 bisherigem Recht.
 2 Für
@@ -1845,13 +1838,23 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 
+73
+74
+75
+
 26
+
+SR 956.1
+Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5307).
+SR 958.1
 
 951.131
 
 Nationalbankverordnung
 
-Anhang75
+Anhang76
+(Art. 5 Abs. 1)
 
 Erhebungen
 Bezeichnung der Erhebung:
@@ -1860,21 +1863,20 @@ Ausführliche Monatsbilanz
 
 Erhebungsgegenstand:
 
-Bilanzpositionen und Treuhandgeschäfte auf Grundlage der Vorschriften des Bundesrates76 und der
-FINMA über die Rechnungslegung der Banken77;
+Bilanzpositionen und Treuhandgeschäfte auf Grundlage der Vorschriften des Bundesrates77 und der
+FINMA über die Rechnungslegung der Banken78;
 Untergliederung nach Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen),
 nach Sitz oder Wohnsitz der Kunden im Inland oder
 im Ausland und nach Wirtschaftssektoren; Erfassung
-der bilanzierten monetären Forderungen und Verpflichtungen aus Repogeschäften sowie aus Barhinterlagen zur Sicherung von Leih- und übrigen
-Geschäften; Kredite, die in Kooperation mit Banken
-im Ausland vergeben werden, wobei die Kredite von
+der bilanzierten monetären Forderungen und Verpflichtungen aus Repogeschäften sowie aus Barhinterlagen zur Sicherung von Leih- und übrigen Geschäften; Kredite, die in Kooperation mit Banken im
+Ausland vergeben werden, wobei die Kredite von
 den Banken im Ausland bilanziert werden
 
 Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Banken, deren Total aus Bilanzsumme und Treuhandgeschäften 150 Millionen Franken übersteigt
+Auskunftspflichtige Institute: Banken deren Total aus Bilanzsumme und Treuhandgeschäften 150 Millionen Franken übersteigt
 und deren Bilanzsumme mindestens 100 Millionen
 Franken beträgt
 Gliederung nach Wirtschaftssektoren: Banken, deren
@@ -1889,25 +1891,25 @@ Monatlich
 
 Einreichefrist nach Stichtag:
 
-15 Tage
-17 Tage (Banken, die Daten im Rahmen der Erhebung ausgewählter Bilanzpositionen für die Geldmengenstatistik einreichen)
+17 Tage
 
 Besondere Bestimmungen:
 
-75
+Banken im Fürstentum Liechtenstein sind unabhängig vom Erreichen der oben genannten Schwellenwerte auskunftspflichtig
 
 76
-77
 
-–
+77
+78
 
 Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009 (AS 2009 6373). Bereinigt gemäss Ziff. I der V der SNB vom 23. Juni 2011 (AS 2011 5043), Ziff. II der V der SNB
 vom 10. Juni 2013 (AS 2013 1987), vom 7. Mai 2014 (AS 2014 3023), Berichtigungen
-vom 24. Febr. 2015 (AS 2015 643) und vom 10. März 2015 (AS 2015 767) sowie Ziff. II
-der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02).
-FINMA Rundschreiben RS 2015/1 vom 27. März 2014 betreffend Rechnungslegung
-Banken.
+vom 24. Febr. 2015 (AS 2015 643) und vom 10. März 2015 (AS 2015 767), Ziff. II der V
+der SNB vom 26. Nov. 2015 (AS 2015 5307) und Ziff. I der V der SNB vom
+8. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6495).
+4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02)
+FINMA-Rundschreiben RS 2015/1 vom 27. März 2014 betreffend Rechnungslegung
+Banken
 
 27
 
@@ -1958,8 +1960,8 @@ Ausführliche Jahresendstatistik
 Erhebungsgegenstand:
 
 Bilanzpositionen und Ausserbilanzgeschäfte auf
-Grundlage der Vorschriften des Bundesrates78 und
-der FINMA über die Rechnungslegung der Banken79; Untergliederung nach Restlaufzeiten, nach
+Grundlage der Vorschriften des Bundesrates79 und
+der FINMA über die Rechnungslegung der Banken80; Untergliederung nach Restlaufzeiten, nach
 Währungen (Schweizer Franken, US-Dollar, Euro,
 Yen), nach Sitz oder Wohnsitz der Kunden im Inland
 oder im Ausland; Erfolgsrechnung und ergänzende
@@ -1992,8 +1994,8 @@ Besondere Bestimmungen:
 
 –
 
-78
 79
+80
 
 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02).
 FINMA Rundschreiben RS 2015/1 vom 24. März 2014 betreffend Rechnungslegung
@@ -2167,13 +2169,56 @@ Kreditinstitute
 
 Bezeichnung der Erhebung:
 
+Neue Hypotheken
+
+Erhebungsgegenstand:
+
+Neu abgeschlossene Kredite zur Finanzierung von
+Immobilien in der Schweiz für die folgenden drei
+Geschäftsfälle:
+(i) Finanzierung des Erwerbs einer Immobilie,
+(ii) Ablösung eines Kredits bei einem anderen Kreditgeber oder (iii) Finanzierung des Baus einer
+Immobilie. Angaben zu allgemeinen Eigenschaften
+des Kredits (z.B. Kreditnehmer, Geschäftsfall, Limiten, Benützung, Sicherheiten, Einkommen), Eigenschaften der einzelnen Tranchen (z.B. Zinsprodukt,
+Zinssatz, Zins- und Kapitalbindung) sowie Eigenschaften der einzelnen Immobilien (z.B. Art, Ort und
+Wert der Immobilie, Nettomietzinsen)
+
+Art der Erhebung:
+
+Teilerhebung
+
+Auskunftspflichtige Institute: Banken, deren inländisches Hypothekarkreditvolumen 6 Mrd. Franken übersteigt
+Erhebungsstufe:
+
+Geschäftsstelle
+
+Periodizität:
+
+Quartalsweise
+
+Einreichefrist nach Stichtag:
+
+40 Tage
+
+Besondere Bestimmungen:
+
+–
+
+34
+
+951.131
+
+Nationalbankverordnung
+
+Bezeichnung der Erhebung:
+
 Zinssatzstatistik
 
 Erhebungsgegenstand:
 
 Publizierte Zinssätze am Monatsende für Neugeschäfte; Zinssätze zu variablen Hypotheken, zu
-Hypotheken mit fester Verzinsung sowie zu Hypotheken mit Bindung an den Libor-Zinssatz; Zinssätze
-zu Spareinlagen, Sichteinlagen, Termingeldanlagen
+Hypotheken mit fester Verzinsung, zu Hypotheken
+mit Bindung an den Libor-Zinssatz sowie zu Konsumkrediten; Zinssätze zu Kundeneinlagen (gegliedert nach Produktmerkmalen), zu Termingeldanlagen
 sowie zu Kassenobligationen
 
 Art der Erhebung:
@@ -2201,11 +2246,11 @@ Besondere Bestimmungen:
 
 –
 
-34
+35
 
 951.131
 
-Nationalbankverordnung
+Kreditinstitute
 
 Bezeichnung der Erhebung:
 
@@ -2242,13 +2287,13 @@ Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
 
-–
+36
 
-35
+–
 
 951.131
 
-Kreditinstitute
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -2285,11 +2330,11 @@ Besondere Bestimmungen:
 
 –
 
-36
+37
 
 951.131
 
-Nationalbankverordnung
+Kreditinstitute
 
 Bezeichnung der Erhebung:
 
@@ -2311,7 +2356,7 @@ Art der Erhebung:
 Vollerhebung
 
 Auskunftspflichtige Institute: Fondsleitungen schweizerischer Fonds, schweizerische Gesellschaften für kollektive Kapitalanlagen
-gemäss Kollektivanlagengesetz vom 23. Juni 200680
+gemäss Kollektivanlagengesetz vom 23. Juni 200681
 Erhebungsstufe:
 
 –
@@ -2328,15 +2373,15 @@ Besondere Bestimmungen:
 
 –
 
-80
+81
+
+38
 
 SR 951.31
 
-37
-
 951.131
 
-Kreditinstitute
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -2371,7 +2416,47 @@ Wenn die Voraussetzungen von Artikel 5 Absatz 2
 NBV erfüllt sind, kann die Einreichefrist auf
 24 Stunden verkürzt werden
 
-38
+39
+
+951.131
+
+Kreditinstitute
+
+Bezeichnung der Erhebung:
+
+Ausführliche Erhebung zu global systemrelevanten Banken (FSB Survey on Granular
+Institution-to-Aggregate Assets and Liabilities)
+
+Erhebungsgegenstand:
+
+Länderweise Gliederung der Aktiv- und Passivpositionen sowie von Ausserbilanzpositionen, Finanzderivaten und Fremdwährungsderivaten; Gliederung
+nach Sektoren, Währungen und Restlaufzeiten;
+Angaben zu unterschiedlichen Konsolidierungskreisen. Die Erhebung folgt den Empfehlungen des
+Financial Stability Board
+
+Art der Erhebung:
+
+Teilerhebung
+
+Auskunftspflichtige Institute: Global systemrelevante Banken gemäss Definition
+des Financial Stability Board
+Erhebungsstufe:
+
+Konzern
+
+Periodizität:
+
+Quartalsweise
+
+Einreichefrist nach Stichtag:
+
+40 Tage
+
+Besondere Bestimmungen:
+
+–
+
+40
 
 951.131
 
@@ -2410,7 +2495,7 @@ Besondere Bestimmungen:
 
 –
 
-39
+41
 
 951.131
 
@@ -2453,7 +2538,7 @@ Besondere Bestimmungen:
 
 –
 
-40
+42
 
 951.131
 
@@ -2467,7 +2552,8 @@ Eurodevisenstatistik
 Erhebungsgegenstand:
 
 Länderweise Gliederung der Aktiv- und Passivpositionen sowie der Treuhandgeschäfte; Gliederung
-nach Sektoren, Währungen und Restlaufzeiten entsprechend den Vorschriften der Bank für Internationalen Zahlungsausgleich
+nach Sektoren, Währungen und Restlaufzeiten. Die
+Erhebung folgt den Vorschriften der Bank für Internationalen Zahlungsausgleich
 
 Art der Erhebung:
 
@@ -2475,7 +2561,7 @@ Teilerhebung
 
 Auskunftspflichtige Institute: Banken, deren Summe aus den Aktiven und Treuhandaktiven gegenüber dem Ausland oder deren
 Summe aus den Passiven und Treuhandpassiven
-gegenüber dem Ausland 1 Milliarde Franken übersteigen
+gegenüber dem Ausland 1 Milliarde Franken übersteigt
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -2492,7 +2578,7 @@ Besondere Bestimmungen:
 
 –
 
-41
+43
 
 951.131
 
@@ -2534,7 +2620,7 @@ Besondere Bestimmungen:
 
 –
 
-42
+44
 
 951.131
 
@@ -2554,7 +2640,7 @@ Produktion im Ausland, grenzüberschreitende
 Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen
 Währungsfonds (IWF) sowie den Anforderungen der
 Europäischen Union (EU) gemäss dem Abkommen
-vom 26. Oktober 200481 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+vom 26. Oktober 200482 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Zusammenarbeit im Bereich
 der Statistik. Gliederung nach Ländern, Art der
 Transaktionen sowie nach Wirtschaftssektoren
@@ -2580,7 +2666,7 @@ Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
 
-81
+82
 
 Die Auskunftspflicht ist ebenfalls erfüllt, wenn die
 am Zahlungsverkehr beteiligte Bank die Transaktion
@@ -2588,7 +2674,7 @@ meldet
 
 SR 0.431.026.81
 
-43
+45
 
 951.131
 
@@ -2604,7 +2690,7 @@ Erhebungsgegenstand:
 Grenzüberschreitende Kapitalflüsse (Transaktionen),
 Kapitalbestände (Auslandaktiven und -passiven) und
 Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem
-Abkommen vom 26. Oktober 200482 zwischen der
+Abkommen vom 26. Oktober 200483 zwischen der
 Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im
 Bereich der Statistik. Die Erhebung umfasst sowohl
 konzerninterne Beziehungen (Direktinvestitionen)
@@ -2635,9 +2721,9 @@ Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
 
-82
+83
 
-44
+46
 
 SR 0.431.026.81
 
@@ -2680,7 +2766,7 @@ Besondere Bestimmungen:
 
 –
 
-45
+47
 
 951.131
 
@@ -2730,7 +2816,7 @@ Besondere Bestimmungen:
 
 –
 
-46
+48
 
 951.131
 
@@ -2743,15 +2829,18 @@ Kundenzahlungsverkehr
 Erhebungsgegenstand:
 
 Kundenzahlungen bei Banken, welche innerhalb
-eines Quartals ausgelöst respektive empfangen werden. Unterteilung nach Zahlungseingängen und Zahlungsausgängen; Gliederung nach inländischen und
-grenzüberschreitenden Zahlungen und nach Währungen. Zusätzliche Unterteilung der Zahlungsausgänge in Schweizer Franken nach Art der Auftragserteilung
+eines Quartals ausgelöst respektive empfangen
+werden. Unterteilung nach Zahlungseingängen und
+Zahlungsausgängen; Gliederung nach inländischen
+und grenzüberschreitenden Zahlungen und nach
+Währungen. Zusätzliche Unterteilung der Zahlungsausgänge in Schweizer Franken nach Art der Auftragserteilung
 
 Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Die 26 bedeutendsten Banken im schweizerischen
-Zahlungsverkehr
+Auskunftspflichtige Institute: Banken, deren Anzahl Transaktionen im Swiss
+Interbank Clearing pro Jahr 5 Millionen übersteigt
 Erhebungsstufe:
 
 Geschäftsstelle
@@ -2768,7 +2857,7 @@ Besondere Bestimmungen:
 
 –
 
-47
+49
 
 951.131
 
@@ -2803,4 +2892,4 @@ Besondere Bestimmungen:
 
 –
 
-48
+50
