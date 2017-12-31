@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/133854/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ A. Kindes- und Erwachsenenschutzkreise
 das Gebiet einer oder mehrerer politischer Gemeinden, die in der
 Regel im gleichen Bezirk liegen.
 
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 1
 
@@ -56,10 +56,9 @@ c. die Voraussetzungen für eine wirtschaftliche und fachlich bestmögliche Aufg
 Zusammenarbeit unter den
 Gemeinden
 
-§ 3.3 1 Schaffen mehrere Gemeinden mittels Anschlussvertrag
-eine gemeinsame KESB, ist für den Entscheid über diesen Vertrag die
-Gemeindevorsteherschaft zuständig. Bei anderen Formen der interkommunalen Zusammenarbeit richtet sich die Zuständigkeit nach dem
-Gemeindegesetz6.
+§ 3.3 1 Schaffen mehrere Gemeinden mittels Anschlussvertrag eine
+gemeinsame KESB, ist für den Entscheid über diesen Vertrag der Gemeindevorstand20 zuständig. Bei anderen Formen der interkommunalen
+Zusammenarbeit richtet sich die Zuständigkeit nach dem Gemeindegesetz6.
 2 Zu regeln sind insbesondere:
 a. Zweck der Zusammenarbeit,
 b. organisationsrechtlicher Sitz und Name der KESB,
@@ -108,9 +107,8 @@ unvereinbar.
 § 8.3 1 Folgende Organe ernennen die Präsidentin oder den Präsi- Ernennung
 denten sowie die übrigen Mitglieder und die Ersatzmitglieder der
 KESB
-a. die Gemeindevorsteherschaft, wenn eine Gemeinde einen Kreis
-bildet,
-b. die Gemeindevorsteherschaft der Sitzgemeinde bei einem Anschlussvertrag,
+a. der Gemeindevorstand20, wenn eine Gemeinde einen Kreis bildet,
+b. der Gemeindevorstand20 der Sitzgemeinde bei einem Anschlussvertrag,
 c. das Exekutivorgan des Zweckverbandes oder der anderen interkommunalen Zusammenschlüsse.
 2 Sie regeln die Arbeitsverhältnisse der Mitglieder und Ersatzmitglieder.
 § 9. 1 Entscheidet die KESB als Kollegium, muss je ein Mitglied Besetzung
@@ -123,7 +121,8 @@ keine Weisungen gebunden.
 § 11.3 1 Die Mitglieder und Ersatzmitglieder der KESB bilden Weiterbildung
 sich regelmässig weiter.
 2 Die Aufsichtsbehörde gemäss § 13 sorgt für Weiterbildungsangebote. Der Kanton trägt die Kosten.
-1. 4. 17 - 96
+
+1. 1. 18 - 99
 
 3
 
@@ -225,7 +224,7 @@ Wohnsitz hat.
 2 Kommt die betroffene Person nachträglich in günstige wirtschaftliche Verhältnisse, kann die Gemeinde sie zur Nachzahlung der Kosten
 verpflichten.
 
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 5
 
@@ -317,7 +316,7 @@ der Zuständigkeit für die Entlassung aus der Einrichtung.
 3 Beruht die Unterbringung auf einem Entscheid der KESB, teilt
 ihr die ärztliche Leitung der Einrichtung die Verlegung mit.
 
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 7
 
@@ -425,7 +424,7 @@ Massnahmen.
 2 Sie hebt diese auf, wenn
 a. ihr Zweck erreicht ist oder nicht erreicht werden kann,
 b. eine fürsorgerische Unterbringung notwendig ist.
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 9
 
@@ -518,7 +517,7 @@ l. Feststellung der Wirksamkeit, Auslegung und Ergänzung des Vorsorgeauftrags s
 beauftragten Person (Art. 363, 364 und 366 ZGB),
 m. Prüfung der Kündigung des Vorsorgeauftrags (Art. 367 ZGB),
 
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 11
 
@@ -612,7 +611,7 @@ von Zeuginnen
 die Befragung an ein Mitglied delegieren.
 und Zeugen
 
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 13
 
@@ -718,7 +717,7 @@ Abs. 1 ZGB
 a. die Bezirksratspräsidentin oder der Bezirksratspräsident bei Entscheiden, die ein einzelnes Mitglied der KESB getroffen hat,
 b. der Bezirksrat in den übrigen Fällen; er entscheidet in Dreierbesetzung.
 
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 15
 
@@ -816,7 +815,8 @@ darüber macht.
 2 Beiständinnen und Beistände sowie Vormundinnen und Vormunde, welche die Fristen gemäss §§ 17 Abs. 2 und 18 Abs. 1 ungenutzt verstreichen lassen, werden mit Busse bis Fr. 1000 bestraft.
 
 8. Abschnitt: Übergangsbestimmungen
-§ 77.3 Bis Ende 2012 ist die Gemeindevorsteherschaft zuständig für Zusammenunter
+§ 77.3 Bis Ende 2012 ist der Gemeindevorstand20 zuständig für
+Zusammenunter
 a. die Vereinbarung der interkommunalen Zusammenarbeit gemäss arbeit
 Gemeinden
 § 3 Abs. 1 Satz 2,
@@ -828,7 +828,7 @@ Ersatzglieder und Ersatzmitglieder der KESB ernannt werden. Die Personen und
 mitglieder
 müssen eine mindestens fünfjährige Tätigkeit im Bereich des Kindesund Erwachsenenschutzrechts nachweisen.
 2 § 9 Abs. 1 bleibt vorbehalten.
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 17
 
@@ -887,6 +887,7 @@ Inkrafttreten: 1. Januar 2013.
 seit 1. März 2017.
 19 Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft
 seit 1. März 2017.
+20 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 2
 
 18
@@ -938,6 +939,6 @@ Gesetz über Jagd und Vogelschutz vom 12. Mai 1929
 (LS 922.1): . . .16
 Gesetz über die Fischerei vom 5. Dezember 1976 (LS 923.1): . . .16
 
-1. 4. 17 - 96
+1. 1. 18 - 99
 
 19
