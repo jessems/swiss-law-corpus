@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "959.111"
 title: "Verordnung über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/3865/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/3866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1130"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 Verordnung
 über Lotterien und gewerbsmässige Wetten *
 (Lotterieverordnung)
-Vom 27. September 1976 (Stand 1. Januar 2016)
+Vom 27. September 1976 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die
-gewerbsmässigen Wetten 1) und § 18 des Einführungsgesetzes vom 27. Dezember
-1911 zum Schweizerischen Obligationenrecht 2),
+gestützt auf das Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
+Wetten vom 8. Juni 1923 1) und § 1b Abs. 2 des Gesetzes über Lotterien und Glücksspiele vom 8. Mai 1838 2), *
 beschliesst:
 
 1. Lotterien des kantonalen Rechts
@@ -44,7 +43,7 @@ andern Kantonen kann die Durchführung im ganzen Kantonsgebiet bewilligt werden.
 2)
 
 SR 935.51
-SAR 210.200
+SAR 959.100
 
 * Änderungstabellen am Schluss des Erlasses
 AGS Bd. 9 S. 330
@@ -71,7 +70,7 @@ Ort, Zeit, Dauer und Art der Veranstaltung,
 d)
 Verwendungszweck des Ertrages der Lotterie,
 e)
-Nennung allfälliger im laufenden Kalenderjahr bereits gestellter Lotterie-Bewilligungsgesuche.
+Nennung allfälliger im laufenden Kalenderjahr bereits gestellter LotterieBewilligungsgesuche.
 2
 Die Bewilligungsbehörde kann weitere zweckdienliche Auskünfte verlangen.
 § 4
@@ -96,9 +95,8 @@ c) * …
 d)
 wenn für den gleichen Anlass bereits eine Lotterie bewilligt worden ist.
 2
-Gegen den Entscheid des Departements Finanzen und Ressourcen kann innert 30
-Tagen seit der Zustellung schriftlich und begründet beim Regierungsrat Beschwerde
-geführt werden. *
+Gegen den Entscheid des Departements Finanzen und Ressourcen kann innert
+30 Tagen seit der Zustellung schriftlich und begründet beim Regierungsrat Beschwerde geführt werden. *
 § 6
 Bewilligungsgebühr; Ausfall der Lotterie
 1
@@ -377,10 +375,7 @@ Die in dieser Verordnung verwendeten Funktions-, Berufs- und Personenbezeichnung
 Strafen; Massnahmen
 1
 Widerhandlungen gegen diese Verordnung und die sich darauf stützenden Verfügungen oder Entscheide werden, soweit nicht das Bundesgesetz vom 8. Juni 1923
-betreffend die Lotterien und die gewerbsmässigen Wetten 1) Anwendung findet,
-gemäss kantonalem Gesetz vom 8. Mai 1838 über Lotterien und Glücksspiele 2) mit
-einer Busse von Fr. 30.– bis Fr. 150.–, von doppelter Höhe im Wiederholungsfalle,
-bestraft.
+betreffend die Lotterien und die gewerbsmässigen Wetten 1) Anwendung findet, gemäss kantonalem Gesetz vom 8. Mai 1838 über Lotterien und Glücksspiele 2) mit einer Busse von Fr. 30.– bis Fr. 150.–, von doppelter Höhe im Wiederholungsfalle, bestraft.
 2
 Die Bewilligungsbehörde kann Organisationen, deren Vertreter oder Beauftragte
 gegen Bestimmungen dieser Verordnung und der sich darauf stützenden Verfügungen und Entscheide verstossen haben, die Erteilung einer Lotteriebewilligung nach
@@ -472,6 +467,7 @@ Beschluss
 29.08.2012
 29.08.2012
 09.12.2015
+27.09.2017
 
 10
 
@@ -517,6 +513,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2016
+01.01.2018
 
 Element
 § 26
@@ -560,6 +557,7 @@ Erlasstitel
 § 10 Abs. 2
 § 21 Abs. 1
 § 6 Abs. 1
+Ingress
 
 Änderung
 totalrevidiert
@@ -599,6 +597,7 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -646,12 +645,14 @@ AGS 2012/6-12
 AGS 2012/6-12
 AGS 2012/6-12
 AGS 2015/6-37
+AGS 2017/9-15
 
 959.111
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlasstitel
+Ingress
 § 1 Abs. 3
 §4
 § 4 Abs. 1
@@ -695,6 +696,7 @@ Erlasstitel
 
 Beschluss
 26.03.2008
+27.09.2017
 26.03.2008
 29.08.2012
 29.08.2012
@@ -738,6 +740,7 @@ Beschluss
 
 Inkrafttreten
 23.06.2008
+01.01.2018
 23.06.2008
 01.01.2013
 01.01.2013
@@ -780,6 +783,7 @@ Inkrafttreten
 01.09.2005
 
 Änderung
+geändert
 geändert
 eingefügt
 Titel geändert
@@ -824,6 +828,7 @@ totalrevidiert
 
 AGS Fundstelle
 AGS 2008 S. 114
+AGS 2017/9-15
 AGS 2008 S. 114
 AGS 2012/6-12
 AGS 2012/6-12
