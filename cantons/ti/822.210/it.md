@@ -3,136 +3,102 @@ jurisdiction: "TI"
 number: "822.210"
 title: "Regolamento sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti"
 lang: "it"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/100174/it"
+version: "2018-01-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/301"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19554"
-format: "pdf"
+format: "portal-html"
 ---
 
-6.1.3.3.5
 Regolamento
+
 sulla coltivazione della canapa e sulla vendita al dettaglio
-dei suoi prodotti (Rcan)
+
+dei suoi prodotti
+
+(Rcan)
+
 (del 17 febbraio 2004)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti del
-24 giugno 2002 (Lcan);
+
+richiamata la legge sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti del 24 giugno 2002 (Lcan);
+
 decreta:
-Autorità competente (art. 12 cpv. 1, art. 13 cpv. 4)
-1
-Art. 1
-Il Dipartimento delle istituzioni, Polizia cantonale, Sezione polizia amministrativa (in
-seguito: Sezione), è l’autorità competente per l’applicazione della legge sulla coltivazione della
-canapa e sulla vendita al dettaglio dei suoi prodotti.
-Campo di applicazione (art. 1)
-2
-1Non sottostanno alle disposizioni della legge i prodotti e i derivati a base di canapa
-Art. 2
-comprovati essere conformi alla legislazione federale sulle derrate alimentari.
-1bisLa comprovata conformità può essere richiesta in ogni momento o verificata d’ufficio dalla
-polizia.
-2In caso di dubbio decide la Sezione, 3 sentito il preavviso del Laboratorio cantonale e/o dell’Ufficio
-del farmacista cantonale.
-3La legge si applica a tutte le coltivazioni di canapa, indipendentemente dal prodotto che si
-intende ricavare.
-Notifica di coltivazione (art. 13)
-1La notifica dell’inizio della coltivazione deve essere inoltrata alla Sezione4 con almeno
-Art. 3
-30 giorni di anticipo dalle persone fisiche o dai responsabili delle persone giuridiche che coltivano
-5
-o raccolgono canapa.
-2La notifica contiene i seguenti dati:
-a) la varietà che si intende coltivare;
-b) la provenienza della semente o del materiale di moltiplicazione;
-c) le procedure di coltivazione;
-d) l’esatta ubicazione e l’ampiezza della superficie destinata alla coltivazione;
-e) i produttori responsabili;
-f) l’ubicazione e la modalità di deposito del raccolto;
-g) l’utilizzazione prevista di tutte le componenti del raccolto;
-h) gli acquirenti conosciuti (contratti da allegare indicanti l’utilizzo previsto) e i canali di smercio
-in caso di vendita diretta;
-i)
-la dichiarazione del Municipio che attesti l’inesistenza di impedimenti alla coltivazione di
-canapa nelle normative comunali.
-3Ogni modifica dei dati indicati nel cpv. 2 deve essere immediatamente notificata.
-Dati circa il momento della raccolta
-e l’utilizzazione (art. 13)
-1La data prevista per il raccolto dev’essere comunicata per iscritto alla Sezione6
-Art. 4
-7
-almeno 30 giorni prima.
-1
 
-Art. modificato dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456; precedente modifica: BU
-2009, 196.
-2
-Art. modificato dal R 25.10.2017; in vigore dal 1.11.2017 - BU 2017, 383.
-3
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456;
-precedente modifica: BU 2009, 196.
-4
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456;
-precedente modifica: BU 2009, 196.
-5
-Cpv. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 196.
-6
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
+###### Art. 1[^1] Autorità competente (art. 12 cpv. 1, art. 13 cpv. 4)
 
-2Nel caso in cui il produttore non lavora in proprio il raccolto, egli deve notificare il nome della
+Il Dipartimento delle istituzioni, Polizia cantonale, Servizi generali, Servizio armi, esplosivi e sicurezza privata (di seguito Servizio), è l’autorità competente per l’applicazione della legge sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti del 24 giugno 2001.
 
-persona che si occupa della lavorazione.
-Controllo del contenuto di THC (art. 13 cpv. 3)
-1La Sezione8, se del caso in collaborazione con la Sezione dell’agricoltura o il
-Art. 5
-Laboratorio cantonale, può controllare in qualsiasi momento i dati riguardanti la semente, i valori di
-THC (9-tetraidrocannabinolo) e l’utilizzazione indicata.
-2La Sezione9, può prelevare campioni di canapa da sottoporre per analisi al Laboratorio cantonale
-o ad altro istituto analogo, per stabilirne il contenuto di THC.
-3I cpv. 1 e 2 si applicano per analogia anche ai controlli dei prodotti posti in vendita (art. 9 Lcan).
-Segnalazione al Ministero pubblico
-10
-Art. 6
-Se ci sono indizi che il raccolto delle coltivazioni può essere utilizzato per estrarre
-sostanze stupefacenti o che vengono offerti prodotti con un tenore di THC superiore al 1.0%, la
-Sezione segnala il caso al Ministero Pubblico.
-Spese (art. 12 cpv. 2, art. 13 cpv. 2)
-11
-1Qualora dai controlli risulti che il tenore di THC è superiore al 1.0%, le spese di analisi
-Art. 7
-vengono addossate ai responsabili.
-2Al momento del prelievo per le analisi la Sezione è autorizzata ad incassare una cauzione a
-copertura delle presumibili spese.
-Informazione
-12
-13
-Art. 8
-I Municipi comunicano alla Sezione l’esistenza di coltivazioni di canapa sul loro
-territorio.
-Entrata in vigore
-Art. 9
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-14
-esecutivi e entra immediatamente in vigore.
+###### Art. 2[^2] Campo di applicazione (art. 1)
 
-Pubblicato nel BU 2004, 98.
+<sup>1</sup> Non sottostanno alle disposizioni della legge i prodotti e i derivati a base di canapa comprovati essere conformi alla legislazione federale sulle derrate alimentari.
 
-7
+<sup>1bis</sup> La comprovata conformità può essere richiesta in ogni momento o verificata d’ufficio dalla polizia.
 
-Cpv. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 196.
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
-9
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
-10
-Art. modificato dal R 1.2.2017; in vigore dal 3.2.2017 - BU 2017, 7; precedenti modifiche: BU 2009,
-196; BU 2014, 456.
-11
-Art. modificato dal R 1.2.2017; in vigore dal 3.2.2017 - BU 2017, 7; precedente modifica: BU 2014,
-456.
-12
-Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 196.
-13
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
-14
-Entrata in vigore: 20 febbraio 2004 - BU 2004, 93.
-8
+<sup>2</sup> In caso di dubbio decide il Servizio, sentito il preavviso del Laboratorio cantonale e/o dell’Ufficio del farmacista cantonale.
+
+<sup>3</sup> La legge si applica a tutte le coltivazioni di canapa, indipendentemente dal prodotto che si intende ricavare.
+
+###### Art. 3 Notifica di coltivazione (art. 13)
+
+<sup>1</sup> La notifica dell’inizio della coltivazione deve essere inoltrata al Servizio con almeno 30 giorni di anticipo dalle persone fisiche o dai responsabili delle persone giuridiche che coltivano o raccolgono canapa.[^3]
+
+<sup>2</sup> La notifica contiene i seguenti dati:
+
+- a) la varietà che si intende coltivare;
+- b) la provenienza della semente o del materiale di moltiplicazione;
+- c) le procedure di coltivazione;
+- d) l’esatta ubicazione e l’ampiezza della superficie destinata alla coltivazione;
+- e) i produttori responsabili;
+- f) l’ubicazione e la modalità di deposito del raccolto;
+- g) l’utilizzazione prevista di tutte le componenti del raccolto;
+- h) gli acquirenti conosciuti (contratti da allegare indicanti l’utilizzo previsto) e i canali di smercio in caso di vendita diretta;
+- i) la dichiarazione del Municipio che attesti l’inesistenza di impedimenti alla coltivazione di canapa nelle normative comunali.
+
+<sup>3</sup> Ogni modifica dei dati indicati nel cpv. 2 deve essere immediatamente notificata.
+
+###### Art. 4 Dati circa il momento della raccolta – e l’utilizzazione (art. 13)
+
+<sup>1</sup> La data prevista per il raccolto dev’essere comunicata per iscritto al Servizio almeno 30 giorni prima.[^4]
+
+<sup>2</sup> Nel caso in cui il produttore non lavora in proprio il raccolto, egli deve notificare il nome della persona che si occupa della lavorazione.
+
+###### Art. 5[^5] Controllo del contenuto di THC (art. 13 cpv. 3)
+
+<sup>1</sup> Il Servizio, se del caso in collaborazione con la Sezione dell’agricoltura o il Laboratorio cantonale, può controllare in qualsiasi momento i dati riguardanti la semente, i valori di THC (<sup>9</sup>-tetraidrocannabinolo) e l’utilizzazione indicata.
+
+<sup>2</sup> Il Servizio, può prelevare campioni di canapa da sottoporre per analisi al Laboratorio cantonale o ad altro istituto analogo, per stabilirne il contenuto di THC.
+
+<sup>3</sup> I cpv. 1 e 2 si applicano per analogia anche ai controlli dei prodotti posti in vendita (art. 9 Lcan).
+
+###### Art. 6[^6] Segnalazione al Ministero pubblico
+
+Se ci sono indizi che il raccolto delle coltivazioni può essere utilizzato per estrarre sostanze stupefacenti o che vengono offerti prodotti con un tenore di THC superiore al 1.0%, il Servizio segnala il caso al Ministero Pubblico.
+
+###### Art. 7[^7] Spese (art. 12 cpv. 2, art. 13 cpv. 2)
+
+<sup>1</sup> Qualora dai controlli risulti che il tenore di THC è superiore al 1.0%, le spese di analisi vengono addossate ai responsabili.
+
+<sup>2</sup> Al momento del prelievo per le analisi il Servizio è autorizzato ad incassare una cauzione a copertura delle presumibili spese.
+
+###### Art. 8[^8] Informazione
+
+I Municipi comunicano al Servizio l’esistenza di coltivazioni di canapa sul loro territorio.
+
+###### Art. 9 Entrata in vigore
+
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi e entra immediatamente in vigore.[^9]
+
+Pubblicato nel BU **2004**, 98.
+
+[^1]: Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precendenti modifiche: BU 2014, 456; BU 2009, 196.
+[^2]: Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precedenti modifiche: BU 2009, 196; BU 2014, 456; BU 2017, 383.
+[^3]: Cpv. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precedenti modifiche: BU 2009, 196; BU 2014, 456.
+[^4]: Cpv. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precedenti modifiche: BU 2009, 196; BU 2014, 456.
+[^5]: Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precedente modifica: BU 2014, 456.
+[^6]: Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 – BU 2017, 442; precedenti modifiche: BU 2009, 196; BU 2014, 456; BU 2017, 7.
+[^7]: Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precedenti modifiche: BU 2014, 456; BU 2017, 7.
+[^8]: Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442; precedenti modifiche: BU 2009, 196; BU 2014, 456.
+[^9]: Entrata in vigore: 20 febbraio 2004 - BU 2004, 93.
