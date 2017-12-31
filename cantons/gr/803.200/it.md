@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.200"
 title: "Perimetergesetz des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42163/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245049/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7974"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 803.200
 
 Legge sui comprensori del Cantone dei Grigioni
-del 28 settembre 1980 (stato 1 gennaio 2011)
+del 28 settembre 1980 (stato 1 gennaio 2018)
 
 accettata dal Popolo il 28 settembre 19801)
-ai sensi dell'art. 40 cpv. 5 della Costituzione cantonale 2) e dell'art. 7 della legge federale sulla polizia delle acque3)
+ai sensi dell'art. 40 cpv. 5 della Costituzione cantonale2) e dell'art. 7 della legge federale sulla polizia delle acque3)
 
 1. Generalità
 Art. 1
@@ -26,8 +26,7 @@ La presente legge è applicabile ai comprensori, per i quali il Cantone o una co
 I comuni politici possono emanare, ai sensi degli articoli 2 e 3 e da 5 a 10 di questa
 legge, proprie disposizioni materiali e norme di procedura. Se mancano tali disposizioni è applicabile la presente legge.
 3
-Nel caso di disposizioni incomplete dei comuni le presenti norme di procedura
-sono applicabili a titolo sussidiario.
+Nel caso di disposizioni incomplete dei comuni le presenti norme di procedura sono applicabili a titolo sussidiario.
 4
 Per il finanziamento di urbanizzazioni realizzate dai comuni o da enti da essi incaricati giusta il diritto cantonale sulla pianificazione territoriale valgono esclusivamente le disposizioni della legislazione sulla pianificazione territoriale. *
 Art. 2
@@ -62,8 +61,8 @@ Calcolo
 a) Principio
 1
 I contributi dei proprietari fondiari devono venir calcolati per principio secondo
-schemi che permettano per quanto possibile una precisa considerazione dei vari van taggi e svantaggi. Nel calcolo dei contributi bisogna considerare tutte le spese neces sarie per l'opera pubblica, in particolar modo anche i costi di progettazione, per
-l'acquisto del terreno, per la direzione dei lavori e per gli interessi del periodo di co struzione, e così pure le spese della procedura di comprensorio. Bisogna tener conto
+schemi che permettano per quanto possibile una precisa considerazione dei vari vantaggi e svantaggi. Nel calcolo dei contributi bisogna considerare tutte le spese necessarie per l'opera pubblica, in particolar modo anche i costi di progettazione, per
+l'acquisto del terreno, per la direzione dei lavori e per gli interessi del periodo di costruzione, e così pure le spese della procedura di comprensorio. Bisogna tener conto
 adeguato degli interessi pubblici e di quelli dei proprietari fondiari.
 2
 La somma dei contributi dei proprietari fondiari può, comprese eventuali prestazioni pubbliche o di terzi, corrispondere al massimo al totale dei costi e ogni contributo
@@ -76,10 +75,10 @@ dei fondi, per la stima degli stessi con riserva al capoverso 2 va considerato l
 2
 Per fondi che vengono sfruttati a scopo agricolo dal proprietario o da un locatario o
 che non si trovano in una zona edificabile, i contributi di comprensorio devono venir
-calcolati in base al valore di reddito, in tutti gli altri casi in base al valore commer ciale. Se un fondo sfruttato a scopo agricolo viene sottratto allo sfruttamento agricolo entro 20 anni dalla conclusione della procedura di comprensorio, si deve pagare
-posticipatamente la differenza del contributo calcolato secondo il valore commercia le al tempo dell'esecuzione della procedura di comprensorio.
+calcolati in base al valore di reddito, in tutti gli altri casi in base al valore commerciale. Se un fondo sfruttato a scopo agricolo viene sottratto allo sfruttamento agricolo entro 20 anni dalla conclusione della procedura di comprensorio, si deve pagare
+posticipatamente la differenza del contributo calcolato secondo il valore commerciale al tempo dell'esecuzione della procedura di comprensorio.
 3
-Nel caso di fondi sopraedificati fa stato il valore corrispondente delle stime ufficiali.
+Nel caso di fondi edificati fa stato il valore corrispondente della valutazione ufficiale. *
 Art. 5
 Obbligo di rimborso
 1
@@ -110,7 +109,7 @@ Art. 8 *
 Ipoteca legale; pagamento
 1
 Per i contributi esiste un diritto d'ipoteca legale ai sensi degli articoli 130 sgg.
-LICC1) che prevale su tutti gli altri pegni.
+LICC4) che prevale su tutti gli altri pegni.
 2
 Il pagamento può essere rinviato al massimo per 15 anni in casi di rigore, specialmente per fondi che costituiscono per il proprietario o per un suo erede legittimo un
 elemento essenziale della sua esistenza agricola, con o senza pagamento totale o parziale degli interessi.
@@ -139,7 +138,7 @@ E' competente ad eseguire la procedura di comprensorio quell'ente pubblico che c
 Se più enti pubblici risultano organizzatori responsabili dell'opera pubblica, devono
 eseguire insieme la procedura di comprensorio. Ove non riescano ad accordarsi, decide il Governo.
 
-1)
+4)
 
 CSC 210.100
 
@@ -150,7 +149,7 @@ Art. 12
 Inizio, tempo dell'esecuzione
 1
 La procedura di comprensorio dev'essere cominciata prima dell'inizio dei lavori di
-costruzione e terminata con la prima esposizione pubblica entro due anni dall'ultima zione dell'opera.
+costruzione e terminata con la prima esposizione pubblica entro due anni dall'ultimazione dell'opera.
 2
 Se uno di questi termini non è osservato, il diritto di addebitare contributi diviene
 caduco.
@@ -174,7 +173,7 @@ Commissione di comprensorio
 Su proposta dei committenti il Governo nomina la commissione di comprensorio,
 composta del presidente, di due membri e di due supplenti. Può anche essere istituita
 una commissione stabile di comprensorio per la durata di quattro anni. Per l'esclusione e la ricusazione sono applicabili per analogia le prescrizioni della legge
-sull'organizzazione giudiziaria 1), rispettivamente della legge sulla giustizia amministrativa2). *
+sull'organizzazione giudiziaria5), rispettivamente della legge sulla giustizia amministrativa6). *
 2
 La commissione di comprensorio dispone di tutti gli atti necessari e può prender visione dei pubblici registri. I proprietari fondiari, i superficiari, gli affittuari e i locatari sono obbligati a fornire le informazioni del caso alla commissione, a mettere a di sposizione atti e permettere l'accesso al fondo.
 3
@@ -185,8 +184,8 @@ Essa può far menzionare nel registro fondiario l'esecuzione della procedura di 
 5
 Essa è un organo di quell'ente pubblico che costruisce o migliora le opere pubbliche o ne cura la manutenzione.
 
-1)
-2)
+5)
+6)
 
 4
 
@@ -208,14 +207,14 @@ di altri sussidi promessi,
 4.
 l'ammontare della partecipazione pubblica sotto il titolo di cointeressenza pubblica,
 5.
-la completa tabella di comprensorio con i singoli contributi calcolati, le singo le aliquote in percento e in per mille e i relativi piani,
+la completa tabella di comprensorio con i singoli contributi calcolati, le singole aliquote in percento e in per mille e i relativi piani,
 6.
 se venne fatta una valutazione secondo l'articolo 4 capoverso 2, l'indicazione
 dei valori commerciali dei fondi tassati al valore di reddito.
 Art. 16
 Esposizione pubblica
 1
-La decisione della commissione di comprensorio deve essere esposta pubblicamente per trenta giorni con i relativi documenti in ogni comune toccato dall'opera pub blica.
+La decisione della commissione di comprensorio deve essere esposta pubblicamente per trenta giorni con i relativi documenti in ogni comune toccato dall'opera pubblica.
 2
 L'esposizione viene ordinata dall'ente dell'opera pubblica.
 3
@@ -250,21 +249,21 @@ L'esecuzione della presente legge spetta al Governo, che stabilisce direttive pe
 commissioni di comprensorio da esso designate.
 Art. 20
 
-Abrogazioni e modifiche 1)
+Abrogazioni e modifiche7)
 
 Art. 21
 Disposizioni transitorie
 1
-La presente legge deve venir applicata a tutte le procedure di comprensorio non an cora iniziate alla sua entrata in vigore.
+La presente legge deve venir applicata a tutte le procedure di comprensorio non ancora iniziate alla sua entrata in vigore.
 Art. 22
 Entrata in vigore
 1
-Il Governo stabilisce la data d'entrata in vigore della presente legge 2) dopo la sua
-approvazione da parte del Consiglio Federale. 3)
+Il Governo stabilisce la data d'entrata in vigore della presente legge 8) dopo la sua
+approvazione da parte del Consiglio Federale.9)
 
-1)
-2)
-3)
+7)
+8)
+9)
 
 6
 
@@ -285,6 +284,7 @@ Decisione
 31.08.2006
 31.08.2006
 16.06.2010
+07.12.2016
 
 Entrata in vigore
 01.01.1981
@@ -296,6 +296,7 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2018
 
 Elemento
 atto normativo
@@ -307,6 +308,7 @@ Art. 17
 Art. 17 cpv. 3
 Art. 17 cpv. 4
 Art. 14 cpv. 1
+Art. 4 cpv. 3
 
 Cambiamento
 prima versione
@@ -318,6 +320,7 @@ modifica titolo
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2006, 3324
@@ -326,6 +329,7 @@ Rimando AGS
 2006, 3324
 2006, 3324
 2010, 2554
+2017-034
 
 7
 
@@ -335,6 +339,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1 cpv. 4
+Art. 4 cpv. 3
 Art. 8
 Art. 9
 Art. 13 cpv. 2
@@ -348,6 +353,7 @@ Art. 17 cpv. 4
 Decisione
 28.09.1980
 06.12.2004
+07.12.2016
 31.08.2006
 31.08.2006
 31.08.2006
@@ -359,6 +365,7 @@ Decisione
 Entrata in vigore
 01.01.1981
 01.11.2005
+01.01.2018
 01.01.2007
 01.01.2007
 01.01.2007
@@ -370,6 +377,7 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+modifica
 revisione totale
 revisione totale
 modifica
@@ -379,6 +387,7 @@ modifica
 modifica
 
 Rimando AGS
+2017-034
 2006, 3324
 2006, 3324
 2010, 2554

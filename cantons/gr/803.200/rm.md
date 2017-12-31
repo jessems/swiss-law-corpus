@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.200"
 title: "Perimetergesetz des Kantons Graubünden"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42163/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245049/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7974"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 803.200
 
 Lescha da perimeter dal chantun Grischun
-dals 28-09-1980 (versiun dals 01-01-2011)
+dals 28-09-1980 (versiun dals 01-01-2018)
 
-sa basond sin l'art. 40 al. 5 da la constituziun chantunala 1) e sin l'art. 7 da la lescha
-federala davart la polizia da construcziuns idraulicas 2)
+sa basond sin l'art. 40 al. 5 da la constituziun chantunala1) e sin l'art. 7 da la lescha
+federala davart la polizia da construcziuns idraulicas2)
 acceptada dal pievel ils 28 da settember 19803)
 
 1. Disposiziuns generalas
@@ -101,8 +101,8 @@ suenter che la procedura da perimeter è finida, sto vegnir pajada suenter la
 differenza a l'import calculà sin fundament da la valur commerziala il mument che la
 procedura da perimeter è vegnida realisada.
 3
-Per bains immobigliars surbajegiads vala la valur correspundenta da las stimaziuns
-uffizialas.
+Per bains immobigliars surbajegiads vala la valur correspundenta da la valitaziun
+uffiziala. *
 Art. 5
 Obligaziun da restituziun
 1
@@ -139,7 +139,7 @@ Art. 8 *
 Dretg da pegn legal, pajament
 1
 Per las contribuziuns exista in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS
-che ha la preferenza vers tut ils auters dretgs da pegn. 1)
+che ha la preferenza vers tut ils auters dretgs da pegn.4)
 2
 En cas gravants po il pajament vegnir suspendì per part u cumplettamain, cun u
 senza tschains per maximalmain 15 onns, cunzunt per bains immobigliars ch'èn ina
@@ -164,7 +164,7 @@ vegnir messas a quint senza tschains e senza indexaziun.
 3
 Las contribuziuns ston vegnir pajadas suenter u restituidas tenor la nova repartiziun
 dals custs.
-1)
+4)
 
 DG 210.100
 
@@ -215,10 +215,10 @@ president, da duas commembras u da dus commembers e da duas substitutas u da
 dus substituts. I dastga er vegnir numnada ina cumissiun da perimeter permanenta
 per la durada da 4 onns. Per l'exclusiun e per la recusaziun pon vegnir applitgadas
 tenor il senn las prescripziuns da la lescha davart l'organisaziun
-giudiziala1) respectivamain da la lescha davart la giurisdicziun administrativa 2). *
+giudiziala5) respectivamain da la lescha davart la giurisdicziun administrativa6). *
 
-1)
-2)
+5)
+6)
 
 4
 
@@ -313,13 +313,9 @@ Execuziun
 1
 L'execuziun da questa lescha è chaussa da la regenza. Ella fixescha directivas per
 las cumissiuns da perimeter ch'ella ha numnà.
-
-6
-
-803.200
 Art. 20
 
-Aboliziun e midada dal dretg vertent 1)
+Aboliziun e midada dal dretg vertent7)
 
 Art. 21
 Disposiziuns transitoricas
@@ -329,18 +325,18 @@ introducidas il mument ch'ella entra en vigur.
 Art. 22
 Entrada en vigur
 1
-La regenza fixescha il termin che questa lescha entra en vigur 2) suenter ch'ella è
-vegnida approvada dal cussegl federal.3)
+La regenza fixescha il termin che questa lescha entra en vigur 8) suenter ch'ella è
+vegnida approvada dal cussegl federal.9)
 
-1)
-2)
-3)
+7)
+8)
+9)
+
+6
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 22 da december 1980 per il 1. da schaner 1981
 approvada dal cussegl federal ils 5 da december 1980
-
-7
 
 803.200
 
@@ -355,8 +351,7 @@ Conclus
 31-08-2006
 31-08-2006
 16-06-2010
-
-8
+07-12-2016
 
 Entrada en vigur
 01-01-1981
@@ -368,6 +363,7 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-01-2011
+01-01-2018
 
 Element
 relasch
@@ -379,6 +375,7 @@ Art. 17
 Art. 17 al. 3
 Art. 17 al. 4
 Art. 14 al. 1
+Art. 4 al. 3
 
 Modificaziun
 emprima versiun
@@ -390,6 +387,7 @@ midada dal titel
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2006, 3324
@@ -398,6 +396,9 @@ Publicaziun en la CUL
 2006, 3324
 2006, 3324
 2010, 2554
+2017-034
+
+7
 
 803.200
 
@@ -405,6 +406,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 4
+Art. 4 al. 3
 Art. 8
 Art. 9
 Art. 13 al. 2
@@ -413,9 +415,12 @@ Art. 17
 Art. 17 al. 3
 Art. 17 al. 4
 
+8
+
 Conclus
 28-09-1980
 06-12-2004
+07-12-2016
 31-08-2006
 31-08-2006
 31-08-2006
@@ -427,6 +432,7 @@ Conclus
 Entrada en vigur
 01-01-1981
 01-11-2005
+01-01-2018
 01-01-2007
 01-01-2007
 01-01-2007
@@ -438,6 +444,7 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
 revisiun totala
 revisiun totala
 midada
@@ -447,11 +454,10 @@ midada
 midada
 
 Publicaziun en la CUL
+2017-034
 2006, 3324
 2006, 3324
 2010, 2554
 2006, 3324
 2006, 3324
 2006, 3324
-
-9
