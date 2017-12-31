@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.60"
 title: "Règlement d'exécution de la loi sur la statistique cantonale"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/64727/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/64728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12458"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi sur la statistique cantonale (RELStat)
 
 État au
 er
-1 juillet 2016
+1 janvier 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la statistique cantonale (LStat), du 25 janvier 20111) ;
@@ -108,10 +108,10 @@ Données
 statistiques
 géolocalisées
 
-Art. 7 Les données statistiques peuvent être publiées ou transmises sans
+Art. 72) Les données statistiques peuvent être publiées ou transmises sans
 restriction lorsqu'elles se rapportent à une zone géographique de caractère
-officiel (district, commune, quartier, rue, etc.) et à tout autre découpage
-géographique moyennant le respect de l'article 19, alinéa 2 LStat.
+officiel (commune, quartier, rue, etc.) et à tout autre découpage géographique
+moyennant le respect de l'article 19, alinéa 2 LStat.
 
 Transmission de
 Art. 8 1Les données statistiques qui résultent de dénombrements, sans
@@ -137,7 +137,7 @@ individuelles
 Art. 9 Lorsqu'elle porte sur des données individuelles, la transmission à des
 tiers se fait, dans le respect des articles 53 ou 54 de la convention
 intercantonale des 8 et 9 mai 2012 relative à la protection des données et à la
-transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE)2), sur
+transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE)3), sur
 demande écrite dûment motivée auprès du service. Elle fait l'objet d'un contrat
 écrit qui en interdit tout autre usage que celui mentionné, qui engage
 notamment le demandeur à ne pas les retransmettre à des tiers, à prendre les
@@ -147,9 +147,13 @@ de secret statistique et qui peut exiger la transmission au service des résulta
 fondés sur les données transmises.
 
 2)
+3)
 
 2
 
+er
+
+Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 janvier 2018
 RSN 150.30
 
 150.60
