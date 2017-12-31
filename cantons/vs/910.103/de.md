@@ -3,27 +3,33 @@ jurisdiction: "VS"
 number: "910.103"
 title: "Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft"
 lang: "de"
-version: "2017-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/2285/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/2896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19674"
 format: "lexwork"
 ---
 
 910.103
 
-Reglement<br>zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft
+Reglement<br>zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft \*
 
-vom 11.01.2017 (Stand 01.02.2017)
+(RTLSL)
+
+vom 11.01.2017 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen das Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes vom 8. Februar 2007 (kLwG);
+eingesehen das kantonale Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes vom 8. Februar 2007 (kLwG);
 
-eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
+eingesehen das kantonale Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
 
-eingesehen die Verordnung zum Inkasso- und Eintreibungsverfahren vom 28. Juni 2006;
+eingesehen die kantonale Verordnung zum Inkasso- und Eintreibungsverfahren vom 28. Juni 2006 (VIEV);
 
-auf Antrag des Departements für Volkswirtschaft, Energie und Rau-mentwicklung,
+eingesehen die kantonale Weisung über die Erhebung der Kosten in Verwaltungs-angelegenheiten vom 17. Dezember 2015 (WEK);
+
+eingesehen den kantonalen Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten vom 2. November 2016 (BSGGF);
+
+auf Antrag des Departements für Volkswirtschaft und Bildung, \*
 
 beschliesst:
 
@@ -137,14 +143,20 @@ beschliesst:
 
 <sup>2</sup> Sollte die Bearbeitung eines Beitragsgesuchs namentlich wegen unvollständigen oder ungenauen Angaben, verspätet eingereichten Gesuchen oder Änderungen des Anfangsprojekts weitere administrative Schritte nach sich ziehen, wird eine Sondergebühr von 50 Franken bis 500 Franken erhoben, um diese zusätzlichen administrativen Kosten zu decken.
 
+<sup>3</sup> Für das Verfahren von brachliegenden, vernachlässigten oder aufgegebenen Obstkulturen, die ein Pflanzenschutzrisiko für andere Kulturen darstellen, werden folgende Gebühren erhoben: \*
+
+- a) Eigentumsfläche bis 1'000m²
+- b) Eigentumsfläche von 1'001m² bis 5'000m²
+- c) Eigentumsfläche über 5'000m²
+
 ###### Art. 8 Gebühren für Schätzungen und Gutachten BGBB
 
 <sup>1</sup> Handelt es sich beim Gegenstand des Verfahrens um eine Schätzung oder Genehmigung des Ertragswerts und der Höchstbelastung eines Gebäudes oder eines Landwirtschaftsbetriebs, werden die Entscheidskosten wie folgt berechnet:
 
 | a) Kategorie | Festtarif | Stempelgebühr | Auslagen | Kosten für Gutachten |
 |---|---|---|---|---|
-| A (Einfacher Fall - nur landwirtschaftliche Parzellen) | Fr. 120 pro Seite | Fr. 7 pro Entscheid | Fr. 10 pro Seite | Fr. 200 für die 1. Parzelle, danach Fr. 30 zusätzlich pro Registerblattnummer für alle weiteren Parzellen |
-| B (Komplexer Fall - landwirtschaftliche Parzellen mit Gebäuden) | Fr. 120 pro Seite | Fr. 7 pro Entscheid | Fr. 20 pro Seite | Fr. 400 für die 1. Parzelle, danach Fr. 30 zusätzlich pro Registerblattnummer für alle weiteren Parzellen |
+| A (Einfacher Fall - nur landwirtschaftliche Parzellen) | Fr. 120 pro Seite | Fr. 8 pro Entscheid \* | Fr. 10 pro Seite | Fr. 200 für die 1. Parzelle, danach Fr. 30 zusätzlich pro Registerblattnummer für alle weiteren Parzellen |
+| B (Komplexer Fall - landwirtschaftliche Parzellen mit Gebäuden) | Fr. 120 pro Seite | Fr. 8 pro Entscheid \* | Fr. 20 pro Seite | Fr. 400 für die 1. Parzelle, danach Fr. 30 zusätzlich pro Registerblattnummer für alle weiteren Parzellen |
 
 ###### Art. 9 Gebühren für Direktzahlungen
 
@@ -163,6 +175,26 @@ beschliesst:
   -  Betreffend Sömmerungen: Fr. 20 pro Hektare, mindestens jedoch Fr. 300 und höchstens Fr. 2'000 pro Betrieb;
 - b) Kategorie B (andere zusätzliche Gutachten): bis zu 500 Franken pro Betrieb.
 
+<sup>6</sup> Die elektronische Erfassung der Flächendeklaration zum Erhalt von Direktzahlungen ist für alle Bewirtschafter obligatorisch. Die Erfassung der Flächen auf dem alten Papierformular ist nicht mehr gültig. Das Amt kann auf Anfrage des Bewirtschafters gegen eine Gebühr von 150 Franken pro Stunde die Daten elektronisch erfassen. \*
+
+###### Art. 9a \* Gebühren für Strukturverbesserungen
+
+<sup>1</sup> Folgende Gebühren werden bei der Zustellung eines Entscheids betreffend eine Baubewilligung erhoben:
+
+- a) Bau, Umwandlung, Renovation oder Umnutzung eines Gebäudes gemäss Baukosten (BKP2):
+  -  bis zu einer Million Franken (inkl.)
+  -  mehr als eine Million Franken
+- b) Kulturtechnische Arbeiten gemäss effektiven Kosten:
+  -  bis zu einer Million Franken (inkl.)
+  -  mehr als eine Million Franken
+- c) kleinere Bauarbeiten gemäss effektiven Kosten
+
+<sup>2</sup> Für Entscheide betreffend Baubewilligungen, die im Sinne von Artikel 53 Absatz 3 GLER nicht öffentlich aufgelegt werden müssen, namentlich periodische Instandsetzungen, werden keine Gebühren erhoben.
+
+<sup>3</sup> Entscheide betreffend Rückerstattung von Beiträgen wegen Umnutzung, profitbringender Übertragung oder Aufteilung einer Liegenschaft mit dem Vermerk "Bodenverbesserung" werden in Höhe von 120 Franken in Rechnung gestellt.
+
+<sup>4</sup> Die Gebühren für Sonderinterventionen von staatlichen Ingenieuren, die vom Bauherrn verlangt werden, hängen von der Schwierigkeit des Mandats und den Grundsätzen der Kostendeckung und des Leistungsausgleichs ab. Sie werden zum Stundentarif von 150 bis 300 Franken berechnet.
+
 ###### Art. 10 Gebühren für die Weiterbildung
 
 <sup>1</sup> Folgende Preise gelten für den Unterricht im Rahmen der Weiterbildung (Kurse und Informationstage):
@@ -176,12 +208,14 @@ beschliesst:
 | Weiterbildung = 5-10 Tage | - | Fr. 90 |
 | Weiterbildung > 10 Tage | - | Fr. 80 |
 | Kurs "Direktzahlungsverordnung" (Pauschale) | Fr. 3'200 | - |
-| Diplom und Meisterprüfung halbtags ohne spezifisches Material | Fr. 20 | - |
-| Diplom und Meisterprüfung ganztags ohne spezifisches Material | Fr. 40 | - |
-| Diplom und Meisterprüfung halbtags mit spezifischem Material oder spezifischem Modul | Fr. 45 | - |
-| Diplom und Meisterprüfung ganztags mit spezifischem Material oder spezifischem Modul | Fr. 90 | - |
+| Diplom und Meisterprüfung halbtags ohne spezifisches Material \* | … | … |
+| Diplom und Meisterprüfung ganztags ohne spezifisches Material \* | … | … |
+| Diplom und Meisterprüfung halbtags mit spezifischem Material oder spezifischem Modul \* | … | … |
+| Diplom und Meisterprüfung ganztags mit spezifischem Material oder spezifischem Modul \* | … | … |
 
 Ein- oder mehrtägige Weiterbildungskurse enthalten das Mittagessen. Können die Mahlzeiten aus organisatorischen Gründen nicht von der Einrichtung organisiert werden, wird der Preis um 20 Franken pro Tag herabgesetzt.
+
+<sup>2</sup> Beträge im Zusammenhang mit der Ausbildung für den Fachausweis und die Meisterprüfung werden von der Schulleitungskonferenz Landwirtschaft der Westschweiz und des Tessins festgelegt und von der "Conférence des chefs de service de l’agriculture romande" (Konferenz der Chefs der Westschweizer Dienststellen für Landwirtschaft) validiert. \*
 
 ###### Art. 11 Gebühren für Rechtsgutachten und technische Expertisen
 
@@ -210,9 +244,33 @@ CSW BO/Abl. 3/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 11.01.2017 | 01.02.2017 | Erlass | Erstfassung | BO/Abl. 3/2017 |
+| 06.12.2017 | 01.01.2018 | Erlasstitel | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Ingress | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 7 Abs. 3 | eingefügt | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 8 Abs. 1, Tabelle, "A (Einfacher Fall - nur landwirtschaftliche Parzellen)" / "Stempelgebühr" | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 8 Abs. 1, Tabelle, "B (Komplexer Fall - landwirtschaftliche Parzellen mit Gebäuden)" / "Stempelgebühr" | geändert | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 6 | eingefügt | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 9a | eingefügt | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung halbtags ohne spezifisches Material" | aufgehoben | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung ganztags ohne spezifisches Material" | aufgehoben | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung halbtags mit spezifischem Material oder spezifischem Modul" | aufgehoben | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung ganztags mit spezifischem Material oder spezifischem Modul" | aufgehoben | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 2 | eingefügt | BO/Abl. 50/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 11.01.2017 | 01.02.2017 | Erstfassung | BO/Abl. 3/2017 |
+| Erlasstitel | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Ingress | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 7 Abs. 3 | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
+| Art. 8 Abs. 1, Tabelle, "A (Einfacher Fall - nur landwirtschaftliche Parzellen)" / "Stempelgebühr" | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 8 Abs. 1, Tabelle, "B (Komplexer Fall - landwirtschaftliche Parzellen mit Gebäuden)" / "Stempelgebühr" | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 9 Abs. 6 | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
+| Art. 9a | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
+| Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung halbtags ohne spezifisches Material" | 06.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 50/2017 |
+| Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung ganztags ohne spezifisches Material" | 06.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 50/2017 |
+| Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung halbtags mit spezifischem Material oder spezifischem Modul" | 06.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 50/2017 |
+| Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung ganztags mit spezifischem Material oder spezifischem Modul" | 06.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 50/2017 |
+| Art. 10 Abs. 2 | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
