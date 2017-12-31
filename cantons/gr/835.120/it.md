@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/52309/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/52314/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge sull'indennizzo dei danni
 causati dalla natura non assicurabili (OIDN)
-del 26 ottobre 2010 (stato 1 gennaio 2015)
+del 26 ottobre 2010 (stato 1 gennaio 2018)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 della Costituzione cantonale1)
@@ -56,10 +56,10 @@ Ufficio competente per le stime *
 1
 L'ufficio competente per le stime è la segreteria. *
 2
-L'Ufficio delle stime sostiene l'Assicurazione fabbricati in caso di sinistri medi e
-gravi. Esso accetta notifiche dall'Assicurazione fabbricati per danni causati dalla natura non assicurabili, le verifica ed elabora i sinistri. L'indennizzo si conforma alle
-aliquote di compensazione per prestazioni dell'Amministrazione cantonale a favore
-di terzi. *
+L'Ufficio per le valutazioni immobiliari sostiene l'Assicurazione fabbricati in caso
+di sinistri medi e gravi. Esso accetta notifiche dall'Assicurazione fabbricati per danni
+causati dalla natura non assicurabili, le verifica ed elabora i sinistri. L'indennizzo si
+conforma alle aliquote di compensazione per prestazioni dell'Amministrazione cantonale a favore di terzi. *
 3
 …*
 Art. 5
@@ -133,9 +133,6 @@ per fondi non sopraedificati: l'1 per mille del valore fiscale della sostanza, a
 minimo comunque cinque franchi per ciascun proprietario di fondi e comune
 d'ubicazione del fondo.
 
-3
-
-835.120
 6. Disposizioni finali
 Art. 14
 Entrata in vigore
@@ -146,10 +143,10 @@ sull'indennizzo dei danni causati dalla natura non assicurabili del 15 giugno 20
 1)
 2)
 
-4
-
 1° gennaio 2011
 CSC 835.100
+
+3
 
 835.120
 
@@ -169,6 +166,9 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
+26.09.2017
+
+4
 
 Entrata in vigore
 01.01.2011
@@ -185,6 +185,7 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
 
 Elemento
 atto normativo
@@ -201,6 +202,7 @@ Art. 8 cpv. 2
 Art. 9 cpv. 1
 Art. 10
 Art. 11 cpv. 3
+Art. 4 cpv. 2
 
 Cambiamento
 prima versione
@@ -217,6 +219,7 @@ modifica
 modifica
 abrogazione
 introduzione
+modifica
 
 Rimando AGS
 2014-033
@@ -232,8 +235,7 @@ Rimando AGS
 2014-033
 2014-033
 2014-033
-
-5
+2017-035
 
 835.120
 
@@ -246,6 +248,7 @@ Art. 3a
 Art. 4
 Art. 4 cpv. 1
 Art. 4 cpv. 2
+Art. 4 cpv. 2
 Art. 4 cpv. 3
 Art. 5 cpv. 1
 Art. 8 cpv. 1
@@ -253,8 +256,6 @@ Art. 8 cpv. 2
 Art. 9 cpv. 1
 Art. 10
 Art. 11 cpv. 3
-
-6
 
 Decisione
 26.10.2010
@@ -264,6 +265,7 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
+26.09.2017
 25.11.2014
 25.11.2014
 25.11.2014
@@ -280,6 +282,7 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
 01.01.2015
 01.01.2015
 01.01.2015
@@ -294,6 +297,7 @@ modifica titolo
 modifica
 introduzione
 modifica titolo
+modifica
 modifica
 modifica
 abrogazione
@@ -311,6 +315,7 @@ Rimando AGS
 2014-033
 2014-033
 2014-033
+2017-035
 2014-033
 2014-033
 2014-033
@@ -318,3 +323,5 @@ Rimando AGS
 2014-033
 2014-033
 2014-033
+
+5
