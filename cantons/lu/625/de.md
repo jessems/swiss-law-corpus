@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "625"
 title: "Mietwertverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51727/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9789"
 format: "pdf"
 ---
 
 Nr. 625
 Mietwertverordnung
-vom 31. Oktober 2000 (Stand 1. Januar 2017)
+vom 31. Oktober 2000 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999 1,
@@ -120,6 +120,7 @@ Erlass
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 
@@ -131,6 +132,7 @@ Beschlussdatum
 26.09.2014
 20.10.2015
 23.08.2016
+04.07.2017
 20.11.2012
 20.10.2015
 
@@ -142,6 +144,7 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2013
 01.01.2016
 
@@ -152,6 +155,7 @@ geändert
 geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
@@ -164,6 +168,7 @@ G 2011 382
 G 2014 357
 G 2015 301
 G 2016-36
+G 2017-081
 G 2012 281
 G 2015 301
 
@@ -182,6 +187,7 @@ Beschlussdatum
 20.10.2015
 20.10.2015
 23.08.2016
+04.07.2017
 
 Inkrafttreten
 01.01.2001
@@ -193,6 +199,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2018
 
 Element
 Erlass
@@ -203,6 +210,7 @@ Anhang 2
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 1
 Anhang 1
 
 Änderung
@@ -215,6 +223,7 @@ Name und Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2000 335
@@ -226,12 +235,13 @@ G 2014 357
 G 2015 301
 G 2015 301
 G 2016-36
+G 2017-081
 
 Nr. 625-A1
 
 1
 Anhang 1
-(Stand 01.01.2017)
+(Stand 01.01.2018)
 
 Zuordnung der Gemeinden zu den Gemeindegruppen 1 bis 11
 Gruppe
@@ -446,16 +456,16 @@ Römerswil
 Nr. 625-A1
 
 Mietwertansätze Einfamilienhäuser und Eigentumswohnungen
-ab 2017 (§ 1 Absatz 1)
+ab 2018 (§ 1 Absatz 1)
 Gemeinden Gruppe 1:
 Luzern, Sursee
 Gebäude erstellt:
 
-1988 oder früher
+1989 oder früher
 
-zwischen 1989 und 2004
+zwischen 1990 und 2005
 
-2005 oder später
+2006 oder später
 
 von Grund auf
 neu geschätzt:
@@ -488,178 +498,73 @@ Wertes
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-129,1
-127,9
-124,5
-120,6
-119,4
-118,2
-115,6
-115,0
-112,4
-110,0
-106,9
-105,2
-104,4
-103,0
-101,7
-101,5
-100,0
-
-120,8
-119,7
-116,9
-113,7
-113,8
-115,6
-115,3
-116,3
-112,2
-110,5
-107,6
-105,1
-104,4
-103,0
-101,7
-101,5
-100,0
-
-–
-–
-–
-–
-–
-–
-–
+131,2
+129,9
+126,5
+122,5
+121,4
+120,1
 117,5
-115,3
-113,5
-111,4
-106,5
-105,3
-103,0
-102,0
-101,3
+116,9
+114,2
+111,7
+108,6
+106,9
+106,1
+104,6
+103,4
+103,2
+101,6
+100,0
+
+122,7
+121,6
+118,7
+115,5
+115,6
+117,5
+117,2
+118,1
+114,0
+112,3
+109,3
+106,8
+106,1
+104,6
+103,4
+103,2
+101,6
+100,0
+
+116,0
+114,1
+112,0
+107,1
+105,8
+103,5
+102,6
+101,9
+100,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
+
+Nr. 625-A1
+
+3
 
 Gemeinden Gruppe 2:
 Ebikon, Horw, Kriens
 Gebäude erstellt:
 
-1988 oder früher
+1989 oder früher
 
-zwischen 1989 und 2004
+zwischen 1990 und 2005
 
-2005 oder später
-
-von Grund auf
-neu geschätzt:
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-1995/1996
-1997/1998
-1999/2000
-2001
-2002
-
-130,2
-129,1
-125,4
-121,5
-120,3
-
-121,5
-120,5
-117,6
-114,2
-114,4
-
-–
-–
-–
-–
-–
-
-Nr. 625-A1
-2003
-2004
-2005
-2006
-2007
-2008
-2009
-2010
-2011
-2012
-2013
-ab 2014
-
-3
-118,9
-116,3
-115,6
-113,0
-110,5
-107,3
-105,5
-104,7
-103,2
-102,6
-101,2
-100,0
-
-116,2
-115,9
-116,8
-112,8
-110,9
-108,0
-105,5
-104,7
-103,2
-102,6
-101,2
-100,0
-
-–
-–
-118,2
-116,0
-113,9
-111,8
-106,6
-105,4
-103,0
-102,0
-101,3
-100,0
-
-Von den Mietwerten sind 70 Prozent steuerbar.
-
-Gemeinden Gruppe 3:
-Buchrain, Dierikon, Emmen, Root, Rothenburg
-Gebäude erstellt:
-
-1988 oder früher
-
-zwischen 1989 und 2004
-
-2005 oder später
+2006 oder später
 
 von Grund auf
 neu geschätzt:
@@ -692,60 +597,56 @@ Wertes
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-130,6
-129,5
-125,8
-121,9
-120,6
-119,3
-116,7
-116,0
-113,4
-110,8
-107,6
-105,8
-105,0
-103,5
-102,4
-101,6
-100,0
-
-121,9
-120,8
-117,9
-114,5
-114,7
-116,6
-116,3
+131,0
+130,0
+126,3
+122,3
+121,1
+119,7
 117,1
-113,2
+116,4
+113,8
 111,2
-108,3
-105,8
-105,0
-103,5
-102,4
-101,6
+108,0
+106,2
+105,4
+103,9
+103,3
+101,8
+100,7
 100,0
 
-–
-–
-–
-–
-–
-–
-–
-118,2
-116,0
-113,9
-111,8
-106,6
+122,3
+121,3
+118,4
+114,9
+115,1
+117,0
+116,7
+117,5
+113,6
+111,6
+108,7
+106,2
 105,4
-103,0
-102,0
-101,3
+103,9
+103,3
+101,8
+100,7
+100,0
+
+116,6
+114,5
+112,4
+107,2
+105,9
+103,5
+102,6
+101,9
+100,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
@@ -754,15 +655,15 @@ Von den Mietwerten sind 70 Prozent steuerbar.
 
 Nr. 625-A1
 
-Gemeinden Gruppe 4:
-Adligenswil, Udligenswil
+Gemeinden Gruppe 3:
+Buchrain, Dierikon, Emmen, Root, Rothenburg
 Gebäude erstellt:
 
-1988 oder früher
+1989 oder früher
 
-zwischen 1989 und 2004
+zwischen 1990 und 2005
 
-2005 oder später
+2006 oder später
 
 von Grund auf
 neu geschätzt:
@@ -795,9 +696,208 @@ Wertes
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-132,2
+130,2
+129,2
+125,4
+121,5
+120,3
+118,9
+116,4
+115,6
+113,1
+110,5
+107,3
+105,5
+104,7
+103,3
+102,1
+101,3
+99,7
+100,0
+
+121,5
+120,5
+117,6
+114,2
+114,4
+116,3
+115,9
+116,8
+112,9
+110,9
+108,0
+105,5
+104,7
+103,3
+102,1
+101,3
+99,7
+100,0
+
+116,6
+114,5
+112,4
+107,2
+105,9
+103,5
+102,6
+101,9
+100,5
+100,0
+
+Von den Mietwerten sind 70 Prozent steuerbar.
+
+Nr. 625-A1
+
+5
+
+Gemeinden Gruppe 4:
+Adligenswil, Udligenswil
+Gebäude erstellt:
+
+1989 oder früher
+
+zwischen 1990 und 2005
+
+2006 oder später
+
+von Grund auf
+neu geschätzt:
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+1995/1996
+1997/1998
+1999/2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+ab 2015
+
+133,1
+132,0
+128,3
+124,4
+123,0
+121,6
+118,6
+117,8
+114,9
+112,0
+108,4
+106,5
+105,6
+103,9
+103,3
+101,8
+100,7
+100,0
+
+121,0
+119,8
+116,8
+113,4
+113,5
+115,5
+115,1
+116,1
+112,5
+110,9
+108,3
+105,9
+105,3
+103,9
+103,3
+101,8
+100,7
+100,0
+
+116,0
+114,1
+112,0
+107,1
+105,8
+103,5
+102,6
+101,9
+100,5
+100,0
+
+Von den Mietwerten sind 70 Prozent steuerbar.
+
+6
+
+Nr. 625-A1
+
+Gemeinden Gruppe 5:
+Gisikon, Honau
+Gebäude erstellt:
+
+1989 oder früher
+
+zwischen 1990 und 2005
+
+2006 oder später
+
+von Grund auf
+neu geschätzt:
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+1995/1996
+1997/1998
+1999/2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+ab 2015
+
+132,3
 131,1
 127,5
 123,6
@@ -810,163 +910,57 @@ ab 2014
 107,7
 105,8
 104,9
-103,2
-102,6
-101,2
+103,3
+102,1
+101,3
+99,7
 100,0
 
 120,2
 119,0
-116,0
+116,1
 112,6
 112,7
 114,8
 114,4
 115,3
 111,8
-110,1
+110,2
 107,6
 105,2
 104,6
-103,2
-102,6
-101,2
+103,3
+102,1
+101,3
+99,7
 100,0
 
-–
-–
-–
-–
-–
-–
-–
-117,5
-115,3
-113,5
-111,4
-106,5
-105,3
-103,0
-102,0
-101,3
+116,0
+114,1
+112,0
+107,1
+105,8
+103,5
+102,6
+101,9
+100,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
-
-Gemeinden Gruppe 5:
-Gisikon, Honau
-Gebäude erstellt:
-
-1988 oder früher
-
-zwischen 1989 und 2004
-
-2005 oder später
-
-von Grund auf
-neu geschätzt:
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-1995/1996
-1997/1998
-1999/2000
-2001
-2002
-2003
-2004
-2005
-2006
-
-132,6
-131,5
-127,9
-123,9
-122,6
-121,1
-118,1
-117,4
-114,5
-
-120,5
-119,4
-116,4
-113,0
-113,1
-115,1
-114,7
-115,6
-112,1
-
-–
-–
-–
-–
-–
-–
-–
-117,5
-115,3
 
 Nr. 625-A1
-2007
-2008
-2009
-2010
-2011
-2012
-2013
-ab 2014
 
-5
-111,6
-108,0
-106,1
-105,2
-103,5
-102,4
-101,6
-100,0
-
-110,5
-107,9
-105,5
-104,9
-103,5
-102,4
-101,6
-100,0
-
-113,5
-111,4
-106,5
-105,3
-103,0
-102,0
-101,3
-100,0
-
-Von den Mietwerten sind 70 Prozent steuerbar.
+7
 
 Gemeinden Gruppe 6:
 Eich, Greppen, Meierskappel, Oberkirch, Schenkon, Sempach
 Gebäude erstellt:
 
-1988 oder früher
+1989 oder früher
 
-zwischen 1989 und 2004
+zwischen 1990 und 2005
 
-2005 oder später
+2006 oder später
 
 von Grund auf
 neu geschätzt:
@@ -999,65 +993,61 @@ Wertes
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-131,2
-130,1
-126,5
-122,6
-121,3
-120,0
+132,1
+130,9
+127,3
+123,4
+122,1
+120,7
+117,9
 117,2
-116,4
-113,7
-110,9
-107,5
-105,7
-104,8
-103,2
-102,6
-101,2
-100,0
-
-122,5
-121,5
-118,4
-114,9
-115,0
-116,8
-116,5
-117,4
-113,1
-111,2
+114,4
+111,6
 108,2
+106,4
 105,5
-104,8
-103,2
-102,6
-101,2
+103,9
+103,3
+101,8
+100,7
 100,0
 
-–
-–
-–
-–
-–
-–
-–
-120,1
+123,3
+122,3
+119,2
+115,7
+115,8
 117,5
-115,2
-112,9
-107,0
-105,6
-103,0
-102,0
-101,3
+117,3
+118,1
+113,9
+111,9
+108,9
+106,2
+105,5
+103,9
+103,3
+101,8
+100,7
+100,0
+
+118,1
+115,9
+113,5
+107,6
+106,1
+103,5
+102,6
+101,9
+100,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
-6
+8
 
 Nr. 625-A1
 
@@ -1065,11 +1055,11 @@ Gemeinden Gruppe 7:
 Ballwil, Eschenbach, Hochdorf, Inwil, Neuenkirch, Nottwil
 Gebäude erstellt:
 
-1988 oder früher
+1989 oder früher
 
-zwischen 1989 und 2004
+zwischen 1990 und 2005
 
-2005 oder später
+2006 oder später
 
 von Grund auf
 neu geschätzt:
@@ -1102,63 +1092,63 @@ Wertes
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-132,8
-131,4
-127,3
-122,8
-121,4
-120,1
-117,3
-116,6
-113,9
-111,1
-107,8
-105,9
-105,1
-103,5
-102,4
-101,6
-100,0
-
-123,2
-122,1
-119,0
-115,6
-115,7
-117,5
-117,2
-117,9
-113,7
-111,7
-108,6
-105,9
-105,1
-103,5
-102,4
-101,6
-100,0
-
-–
-–
-–
-–
-–
-–
-–
-120,8
-118,1
-115,7
-113,3
-107,2
-105,7
-103,0
-102,0
+132,5
+131,0
+127,0
+122,5
+121,1
+119,8
+117,0
+116,3
+113,6
+110,8
+107,5
+105,6
+104,8
+103,3
+102,1
 101,3
+99,7
+100,0
+
+122,9
+121,7
+118,6
+115,3
+115,4
+117,2
+116,9
+117,6
+113,4
+111,4
+108,3
+105,6
+104,8
+103,3
+102,1
+101,3
+99,7
+100,0
+
+118,7
+116,3
+113,9
+107,8
+106,2
+103,5
+102,6
+101,9
+100,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
+
+Nr. 625-A1
+
+9
 
 Gemeinden Gruppe 8:
 Aesch, Alberswil, Altbüron, Altishofen, Altwis, Beromünster, Büron, Buttisholz,
@@ -1170,11 +1160,11 @@ Schüpfheim, Schwarzenberg, Triengen, Wauwil, Werthenstein, Wikon, Willisau,
 Wolhusen, Zell
 Gebäude erstellt:
 
-1988 oder früher
+1989 oder früher
 
-zwischen 1989 und 2004
+zwischen 1990 und 2005
 
-2005 oder später
+2006 oder später
 
 von Grund auf
 neu geschätzt:
@@ -1194,20 +1184,6 @@ Wertes
 1995/1996
 1997/1998
 1999/2000
-
-131,5
-130,0
-126,0
-
-121,9
-120,8
-117,7
-
-–
-–
-–
-
-Nr. 625-A1
 2001
 2002
 2003
@@ -1221,168 +1197,73 @@ Nr. 625-A1
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-7
-121,5
-120,2
-118,9
-116,1
+132,4
+131,0
+126,9
+122,4
+121,1
+119,7
+116,9
+116,2
+113,5
+110,7
+107,4
+105,6
+104,7
+103,2
+101,8
+100,9
+100,7
+100,0
+
+122,8
+121,7
+118,6
+115,3
 115,4
-112,7
-110,0
-106,7
-104,8
-104,0
-102,5
-101,1
-100,2
-100,0
-
-114,5
-114,6
-116,3
-116,0
-116,7
-112,5
-110,6
-107,5
-104,8
-104,0
-102,5
-101,1
-100,2
-100,0
-
-–
-–
-–
-–
-120,8
-118,1
-115,7
+117,1
+116,8
+117,5
 113,3
-107,2
-105,7
-103,0
-102,0
-101,3
+111,4
+108,3
+105,6
+104,7
+103,2
+101,8
+100,9
+100,7
+100,0
+
+118,7
+116,3
+113,9
+107,8
+106,2
+103,5
+102,6
+101,9
+100,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
+
+10
+
+Nr. 625-A1
 
 Gemeinden Gruppe 9:
 Ebersecken, Hergiswil, Luthern, Romoos, Schongau, Ufhusen
 Gebäude erstellt:
 
-1988 oder früher
+1989 oder früher
 
-zwischen 1989 und 2004
+zwischen 1990 und 2005
 
-2005 oder später
-
-von Grund auf
-neu geschätzt:
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-1995/1996
-1997/1998
-1999/2000
-2001
-2002
-2003
-2004
-2005
-2006
-2007
-2008
-2009
-2010
-2011
-2012
-2013
-ab 2014
-
-130,0
-128,5
-124,1
-119,3
-118,0
-116,9
-114,6
-113,9
-111,5
-109,1
-106,2
-104,6
-103,8
-102,5
-101,1
-100,2
-100,0
-
-123,4
-122,3
-119,1
-115,6
-115,7
-117,3
-117,0
-117,7
-113,2
-111,1
-107,8
-104,9
-104,1
-102,5
-101,1
-100,2
-100,0
-
-–
-–
-–
-–
-–
-–
-–
-121,7
-119,0
-116,4
-113,8
-107,4
-105,9
-103,0
-102,0
-101,3
-100,0
-
-Von den Mietwerten sind 70 Prozent steuerbar.
-
-8
-
-Nr. 625-A1
-
-Gemeinden Gruppe 10:
-Vitznau, Weggis
-Gebäude erstellt:
-
-1988 oder früher
-
-zwischen 1989 und 2004
-
-2005 oder später
+2006 oder später
 
 von Grund auf
 neu geschätzt:
@@ -1415,130 +1296,98 @@ Wertes
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-130,8
-129,5
-126,0
-122,2
-120,9
-119,5
-117,0
-116,1
-113,4
-110,8
-107,4
-105,6
-104,8
+131,0
+129,4
+125,0
+120,1
+118,9
+117,8
+115,4
+114,8
+112,3
+109,9
+106,9
+105,4
+104,5
 103,2
-102,6
-101,2
+101,8
+100,9
+100,7
 100,0
 
-125,1
-124,0
-120,8
-117,1
-117,2
-118,8
-118,4
-119,2
-114,5
-112,2
-108,8
-105,8
-104,9
-103,2
-102,6
-101,2
-100,0
-
-–
-–
-–
-–
-–
-–
-–
-122,6
-119,6
-116,9
-114,2
-107,5
-106,0
-103,0
-102,0
-101,3
-100,0
-
-Von den Mietwerten sind 70 Prozent steuerbar.
-
-Gemeinden Gruppe 11:
-Meggen
-Gebäude erstellt:
-
-1988 oder früher
-
-zwischen 1989 und 2004
-
-2005 oder später
-
-von Grund auf
-neu geschätzt:
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-aktueller Mietwert in %
-des amtlich geschätzten
-Wertes
-
-1995/1996
-1997/1998
-1999/2000
-2001
-2002
-2003
-2004
-2005
-2006
-
-130,4
-129,2
-125,7
-121,9
-120,7
-119,3
-116,6
-115,9
-113,2
-
-124,1
-123,1
+124,3
+123,2
 119,9
 116,4
 116,5
 118,2
 117,9
 118,6
-114,1
+114,0
+111,9
+108,6
+105,7
+104,9
+103,2
+101,8
+100,9
+100,7
+100,0
 
-–
-–
-–
-–
-–
-–
-–
-119,3
-116,8
+119,6
+117,0
+114,4
+108,0
+106,4
+103,5
+102,6
+101,9
+100,5
+100,0
+
+Von den Mietwerten sind 70 Prozent steuerbar.
 
 Nr. 625-A1
+
+11
+
+Gemeinden Gruppe 10:
+Vitznau, Weggis
+Gebäude erstellt:
+
+1989 oder früher
+
+zwischen 1990 und 2005
+
+2006 oder später
+
+von Grund auf
+neu geschätzt:
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+1995/1996
+1997/1998
+1999/2000
+2001
+2002
+2003
+2004
+2005
+2006
 2007
 2008
 2009
@@ -1546,37 +1395,158 @@ Nr. 625-A1
 2011
 2012
 2013
-ab 2014
+2014
+ab 2015
 
-9
-110,6
-107,3
-105,6
-104,8
-103,2
-102,6
-101,2
+131,7
+130,3
+126,9
+123,0
+121,7
+120,3
+117,7
+116,9
+114,2
+111,5
+108,1
+106,3
+105,5
+103,9
+103,3
+101,8
+100,7
 100,0
 
-111,9
-108,6
-105,7
-104,9
-103,2
+125,9
+124,8
+121,6
+117,8
+117,9
+119,6
+119,2
+120,0
+115,2
+113,0
+109,5
+106,5
+105,6
+103,9
+103,3
+101,8
+100,7
+100,0
+
+120,2
+117,5
+114,8
+108,1
+106,5
+103,5
 102,6
-101,2
+101,9
+100,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
-114,6
-112,5
-106,8
+12
+
+Nr. 625-A1
+
+Gemeinden Gruppe 11:
+Meggen
+Gebäude erstellt:
+
+1989 oder früher
+
+zwischen 1990 und 2005
+
+2006 oder später
+
+von Grund auf
+neu geschätzt:
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+1995/1996
+1997/1998
+1999/2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+ab 2015
+
+131,2
+130,1
+126,6
+122,7
+121,5
+120,1
+117,4
+116,7
+114,0
+111,3
+108,0
+106,3
 105,5
-103,0
-102,0
-101,3
+103,9
+103,3
+101,8
+100,7
 100,0
+
+124,9
+123,9
+120,6
+117,2
+117,3
+119,0
+118,7
+119,4
+114,8
+112,6
+109,3
+106,4
+105,6
+103,9
+103,3
+101,8
+100,7
+100,0
+
+117,4
+115,2
+113,1
+107,4
+106,0
+103,5
+102,6
+101,9
+100,5
+100,0
+
+Von den Mietwerten sind 70 Prozent steuerbar.
 
 Nr. 625-A2
 
