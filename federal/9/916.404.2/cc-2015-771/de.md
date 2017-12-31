@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Verordnung vom 28. Oktober 2015 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.404.2
 
 (GebV-TVD)
-vom 28. Oktober 2015 (Stand am 1. Januar 2016)
+vom 28. Oktober 2015 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -84,6 +84,7 @@ Aufhebung und Änderung anderer Erlasse
 1 Die Verordnung vom 16. Juni 20065 über die Gebühren für den Tierverkehr wird
 
 aufgehoben.
+
 2 …6
 
 Art. 8
@@ -105,7 +106,7 @@ Die Änderung kann unter AS 2015 4577 konsultiert werden.
 
 Gebühren für den Tierverkehr. V
 
-Anhang
+Anhang7
 (Art. 3 und 4 Abs. 1)
 
 Gebühren
@@ -121,34 +122,34 @@ Ohrmarken mit einer Lieferfrist von drei Wochen, pro Stück:
 
 1.1.1
 
-für Tiere der Rindergattung einschliesslich Büffel und Bisons
-(Doppelohrmarke)
+für Tiere der Rindergattung, Büffel und Bisons (Doppelohrmarke)
 
-5.—
+4.75
 
 1.1.2
 
 für Tiere der Schaf- und der Ziegengattung
 
-–.60
+–.57
 
 1.1.3
 
 für Tiere der Schweinegattung
 
-–.35
+–.33
 
 1.1.4
 
 für in Gehege gehaltenes Wild der Ordnung Paarhufer
 
-–.35
+–.33
 
 1.2
 
-Ersatz von Ohrmarken mit einer Lieferfrist von fünf Arbeitstagen für Tiere der Rinder-, Schaf- und Ziegengattung einschliesslich Büffel und Bisons, pro Stück
+Ersatz von Ohrmarken mit einer Lieferfrist von fünf Arbeitstagen für Tiere der Rinder-, Schaf- und Ziegengattung,
+für Büffel und Bisons, pro Stück
 
-2.50
+2.40
 
 1.3
 
@@ -166,37 +167,34 @@ Porto
 
 Zuschlag für die Zustellung innerhalb von 24 Stunden
 
+1.50
+nach Posttarif
+7.50
+
 2
 
 Registrierung von Equiden
 
 2.1
 
-Registrierung eines Equiden bei der Meldung der Geburt oder
-der erstmaligen Einfuhr
+Registrierung eines Equiden bei der Meldung der Geburt oder der erstmaligen Einfuhr
 
-40.—
+38.—
+
+2.2
 
 Nachregistrierung eines Equiden, der vor dem 1. Januar 2011
 geboren oder erstmalig eingeführt worden ist
 
-60.—
+57.—
 
-2.2
 3
 
-1.50
-nach Posttarif
-7.50
-
 Meldung geschlachteter Tiere
-Meldung eines geschlachteten Tiers:
 
 3.1
 
-bei Tieren der Rindergattung
-
-5.—
+bei Tieren der Rindergattung, Büffeln und Bisons
 
 3.2
 
@@ -208,26 +206,16 @@ bei Tieren der Schweinegattung
 
 bei Equiden
 
-5.—
+4.75
 
-4
-
-Fehlende Meldungen oder fehlende oder mangelhafte Angaben
-
-4.1
-
-Bei Tieren der Rindergattung:
-
-4.1.1
-
-fehlende Meldung nach Artikel 5 Absatz 2 der TVD-Verordnung
-vom 26. Oktober 20117
+Meldung eines geschlachteten Tiers:
 
 7
 
-5.—
+4.75
 
-SR 916.404.1
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6153).
 
 3
 
@@ -237,19 +225,35 @@ Landwirtschaftliche Produktion
 
 Franken
 
-4.1.2
+4
 
-4.1.3
+Fehlende Meldungen oder fehlende oder mangelhafte Angaben
+
+4.1
+
+Bei Tieren der Rindergattung, Büffeln und Bisons:
+
+4.1.1
+
+fehlende Meldung nach Artikel 5 Absätze 2 und 4
+der TVD-Verordnung vom 26. Oktober 20118
+
+5.—
+
+4.1.2
 
 fehlende oder mangelhafte Angabe der Rasse, der Farbe oder
 des Geschlechtes des Tiers, der TVD-Nummer der Herkunftstierhaltung oder der Abgangsart des Tiers, pro Meldekarte
 
 2.—
 
-fehlende oder mangelhafte Angabe der TVD-Nummer der Tierhaltung, der Identifikationsnummer des Tiers, der Identifikationsnummer des Muttertiers, der Identifikationsnummer des Vatertiers, des Geburtsdatums, des Zugangsdatums, des Abgangsdatums, des Verendungsdatums oder des Schlachtdatums des
-Tiers, pro Meldekarte
+fehlende oder mangelhafte Angabe der TVD-Nummer der Tierhaltung, der Identifikationsnummer des Tiers, der Identifikationsnummer des Muttertiers, der Identifikationsnummer
+des Vatertiers, des Geburtsdatums, des Zugangsdatums,
+des Abgangsdatums, des Verendungsdatums oder des Schlachtdatums des Tiers, pro Meldekarte
 
 5.—
+
+4.1.3
 
 4.2
 
@@ -257,15 +261,15 @@ Bei Tieren der Schweinegattung:
 
 4.2.1
 
-fehlende Meldung nach Artikel 6 Absatz 2 der TVD-Verordnung
-vom 26. Oktober 2011
+fehlende Meldung nach Artikel 6 Absätze 2 und 3
+der TVD-Verordnung
 
 5.—
 
 4.2.2
 
-fehlende oder mangelhafte Angabe des Zugangsdatums, des
-Schlachtdatums oder der Zahl der Tiere, pro Meldekarte
+fehlende oder mangelhafte Angabe des Zugangsdatums,
+des Schlachtdatums oder der Zahl der Tiere, pro Meldekarte
 
 5.—
 
@@ -275,7 +279,8 @@ Bei Equiden:
 
 4.3.1
 
-fehlende Meldung nach Artikel 8 Absätze 2–5 der TVDVerordnung vom 26. Oktober 2011
+fehlende Meldung nach Artikel 8 Absätze 2–5 der
+TVD-Verordnung
 
 5.—
 
@@ -293,27 +298,45 @@ Datenabgabe
 
 5.1
 
-Auflistung der Identifikationsnummern der Tiere eines Tierbestands zuhanden von Zucht-, Produzenten- und Labelorganisationen sowie Gesundheitsdiensten nach Artikel 14 der TVDVerordnung vom 26. Oktober 2011; Pauschale pro Kalenderjahr,
-Tierhaltung und Tiergattung; die Gebühren werden bis zu einem
-Gesamtbetrag von weniger als 20 Franken pro Kalenderjahr
-nicht in Rechnung gestellt
+Auflistung der Identifikationsnummern der Tiere eines Tierbestands zuhanden von Zucht-, Produzenten- und Labelorganisationen sowie Gesundheitsdiensten nach Artikel 14
+der TVD-Verordnung; Pauschale pro Kalenderjahr, Tierhaltung
+und Tiergattung; die Gebühren werden bis zu einem Gesamtbetrag von weniger als 20 Franken pro Kalenderjahr nicht in
+Rechnung gestellt
+
+8
+
+4
+
+SR 916.404.1
+
+2.—
+
+Gebühren für den Tierverkehr. V
+
+916.404.2
+
+Franken
 
 5.2
 
-Spezielle Datenauszüge oder Datenauswertungen, die durch
-die Betreiberin erstellt werden müssen; den Amtsstellen und den
-von ihnen beigezogenen Firmen und Organisationen wird von
-der Gesamtsumme pro Datenauszug oder Datenauswertung
-nach Zeitein Betrag von 500 Franken abgezogen
-aufwand
-
 6
+
+Spezielle Datenauszüge oder Datenauswertungen, die durch
+die Betreiberin erstellt werden müssen; den Amtsstellen und
+den von ihnen beigezogenen Firmen, Organisationen und Kontrollorganen wird von der Gesamtsumme pro Datenauszug oder
+Datenauswertung ein Betrag von 500 Franken abgezogen
+
+nach Zeitaufwand
 
 Mahngebühren
 Mahngebühr pro ausstehende Zahlung
 
-4
-
-2.—
-
 20.—
+
+5
+
+916.404.2
+
+6
+
+Landwirtschaftliche Produktion
