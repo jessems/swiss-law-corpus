@@ -3,426 +3,202 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/23368/de"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/5563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
-format: "pdf"
+format: "lexwork"
 ---
 
 834.2.41
-Verordnung
-vom 3. Juli 2007
 
-über die Liste der Pflegeheime des Kantons Freiburg
+Verordnung über die Liste der Pflegeheime des Kantons Freiburg
+
+vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2018)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 39 des Bundesgesetzes vom 18. März 1994 über
-die Krankenversicherung (KVG);
-gestützt auf den Artikel 2 des Ausführungsgesetzes vom 24. November
-1995 zum KVG (KVGG);
-gestützt auf das Gesetz vom 23. März 2000 über Pflegeheime für Betagte
-(PflHG);
-nach Einsicht in den Bericht der Direktion für Gesundheit und Soziales
-vom 27. November 2001 über die Änderung der Liste der Pflegeheime im
-Jahr 2002;
-auf Antrag der Direktion für Gesundheit und Soziales,
+
+gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung;
+
+gestützt auf Artikel 2 des Ausführungsgesetzes vom 24. November 1995 zum Bundesgesetz über die Krankenversicherung;
+
+gestützt auf das Gesetz vom 12. Mai 2016 über die sozialmedizinischen Leistungen;
+
+in Erwägung:
+
+Die Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) zugelassen sind, können eine Anerkennung des Staates erhalten, die den Anspruch auf eine Beitragsleistung der öffentlichen Hand für die Betreuung begründet. Die Anerkennung bezieht sich auf einen Teil oder die Gesamtheit der vom Heim angebotenen Leistungen. Man unterscheidet daher zwischen anerkannten Pflegeheimbetten und OKP-Pflegeheimbetten.
+
+Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
-Liste der Pflegeheime des Kantons Freiburg:
-Name des Heims
 
-1
+###### Art. 1 Pflegeheime des Saanebezirks
+
+<sup>1</sup> Liste der Pflegeheime des Saanebezirks:
+
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 110 Betten;
+  -  EMS La Providence, 1700 Freiburg: 92 Betten;
+  -  Résidence des Chênes, 1700 Freiburg: 70 Betten;
+  -  Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg: 87 Betten;
+  -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 Betten;
+  -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 Betten;
+  -  Résidence Les Epinettes, 1723 Marly: 50 Betten;
+  -  Résidence Saint-Martin, 1741 Cottens: 102 Betten;
+  -  Home du Gibloux, 1726 Farvagny: 71 Betten;
+  -  Résidence Le Manoir, 1762 Givisiez: 87 Betten;
+  -  Villa Beausite, 1700 Freiburg: 80 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+  -  Résidence Les Epinettes, 1723 Marly: 2 Betten;
+  -  Home du Gibloux, 1726 Farvagny: 3 Betten;
+  -  Foyer Les Peupliers, 1724 Le Mouret: 17 Betten;
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 4 Betten;
+  -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 3 Betten;
+  -  Résidence Saint-Martin, 1741 Cottens: 2 Betten;
+  -  Villa Beausite, 1700 Freiburg; 5 Betten.
+- d) Betreuungsplätze im Tagesheim
+  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 8 Plätze;
+  -  Home du Gibloux, 1726 Farvagny: 8 Plätze.
+
+###### Art. 2 Pflegeheime des Sensebezirks
+
+<sup>1</sup> Liste der Pflegeheime des Sensebezirks:
+
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  Pflegeheim Maggenberg, 1712 Tafers: 90 Betten;
+  -  Pflegeheim Aergera, 1735 Giffers: 34 Betten;
+  -  Pflegeheim Bachmatte, 1716 Oberschrot: 45 Betten;
+  -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 46 Betten;
+  -  Stiftung St. Wolfgang, 3186 Düdingen: 160 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  Pflegeheim Maggenberg, 1712 Tafers: 2 Betten;
+  -  Pflegeheim Aergera, 1735 Giffers: 1 Bett;
+  -  Pflegeheim Bachmatte, 1716 Oberschrot: 2 Betten;
+  -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 3 Betten;
+  -  Stiftung St. Wolfgang, 3186 Düdingen: 6 Betten.
+- d) Betreuungsplätze im Tagesheim
+  -  Stiftung St. Wolfgang, 3186 Düdingen: 15 Plätze.
+
+###### Art. 3 Pflegeheime des Greyerzbezirks
+
+<sup>1</sup> Liste der Pflegeheime des Greyerzbezirks:
+
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  EMS d'Humilimont, 1633 Marsens: 33 Betten;
+  -  Foyers de la Ville de Bulle, 1630 Bulle: 132 Betten;
+  -  Home Vallée de la Jogne, 1637 Charmey: 48 Betten;
+  -  Foyer La Rose des Vents, 1636 Broc: 44 Betten;
+  -  Foyer Saint-Joseph, 1634 La Roche: 47 Betten;
+  -  Home de la Vallée de l'Intyamon, 1666 Villars- sous-Mont: 44 Betten;
+  -  Foyer Saint-Vincent, 1628 Vuadens: 40 Betten;
+  -  Foyer Saint-Germain, 1663 Gruyères: 31 Betten;
+  -  Foyer Saint-Joseph, 1625 Sâles: 31 Betten;
+  -  Foyer Saint-Joseph, 1642 Sorens: 25 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+  -  Foyer Saint-Germain, 1663 Gruyères: 5 Betten;
+  -  Foyer Saint-Joseph, 1642 Sorens: 15 Betten;
+  -  Foyer Saint-Joseph, 1638 Morlon: 26 Betten.
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  Home Vallée de la Jogne, 1637 Charmey: 2 Betten;
+  -  Foyer Saint-Joseph, 1625 Sâles: 3 Betten.
+- d) Betreuungsplätze im Tagesheim
+  -  Home Vallée de la Jogne, 1637 Charmey: 7 Plätze.
+
+###### Art. 4 Pflegeheime des Seebezirks
+
+<sup>1</sup> Liste der Pflegeheime des Seebezirks:
+
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
+  -  Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
+  -  Home médicalisé Saint-François, 1784 Courtepin: 44 Betten;
+  -  Home du Vully, 1786 Sugiez: 32 Betten;
+  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 34 Betten;
+  -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 Betten;
+  -  Stiftung Résidence Beaulieu, 3280 Murten: 20 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+  -  Home du Vully, 1786 Sugiez: 4 Betten;
+  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 4 Betten;
+  -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 10 Betten.
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  Pflegeheim des Seebezirks, 3280 Murten: 3 Betten;
+  -  Pflegeheim Jeuss, 1793 Jeuss: 3 Betten.
+- d) Betreuungsplätze im Tagesheim
+  -  Pflegeheim Jeuss, 1793 Jeuss: 8 Plätze.
+
+###### Art. 5 Pflegeheime des Glanebezirks
+
+<sup>1</sup> Liste der Pflegeheime des Glanebezirks:
+
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  Réseau Santé Glâne, 1681 Billens: 206 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  Réseau Santé Glâne, 1681 Billens: 5 Betten.
+- d) Betreuungsplätze im Tagesheim: Kein Platz.
 
-Anzahl Betten oder Plätze
+###### Art. 6 Pflegeheime des Broyebezirks
 
-SAANE
+<sup>1</sup> Liste der Pflegeheime des Broyebezirks:
 
-Betten für Langzeitaufenthalte
-1.1 Home médicalisé de la Sarine, 1752 Villars-sur-Glâne
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 32 Betten;
+  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 Betten.
+- d) Betreuungsplätze im Tagesheim
+  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 5 Plätze.
 
-110
+###### Art. 7 Pflegeheime des Vivisbachbezirks
 
-1.2 EMS La Providence, 1700 Freiburg
+<sup>1</sup> Liste der Pflegeheime des Vivisbachbezirks:
 
-92
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 81 Betten;
+  -  EMS Le Châtelet, 1616 Attalens: 68 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 3 Betten;
+  -  EMS Le Châtelet, 1616 Attalens: 1 Bett.
+- d) Betreuungsplätze im Tagesheim
+  -  Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 10 Plätze.
 
-1.3 Résidence des Chênes, 1700 Freiburg
+###### Art. 8 Pflegeheime mit kantonalem Auftrag
 
-70
+<sup>1</sup> Liste der Pflegeheime des Kantons Freiburg mit einem kantonalen Auftrag:
 
-1.4 Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+  -  EMS Les Camélias, 1633 Marsens: 15 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+  -  Institution de santé pour religieux de Fribourg, 1700 Freiburg: 70 Betten.
+- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+  -  La Famille au Jardin, 1717 St. Ursen: 2 Betten;
+  -  EMS La Providence, 1700 Freiburg: 19 Betten.
+- d) Betreuungsplätze im Tagesheim
+  -  La Famille au Jardin, 1717 St. Ursen: 11 Plätze.
 
-87
+###### Art. 9 Aufhebung bisherigen Rechts
 
-1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
+<sup>1</sup> Die Verordnung vom 3. Juli 2007 über die Liste der Pflegeheime des Kantons Freiburg (SGF 834.2.41) wird aufgehoben.
 
-32
+###### Art. 10 Inkrafttreten
 
-1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
+<sup>1</sup> Diese Verordnung wird rückwirkend auf 1. Januar 2018 in Kraft gesetzt.
 
-100
+<sup>2</sup> Sie kann innert 30 Tagen nach ihrer Veröffentlichung mit Beschwerde beim Bundesverwaltungsgericht angefochten werden.
 
-1.7 Résidence Les Epinettes, 1723 Marly
+2018_007
 
-50
-1
+# Änderungstabelle – Nach Beschlussdatum
 
-Liste der Pflegeheime – V
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 30.01.2018 | Erlass | Grunderlass | 01.01.2018 | 2018_007 |
 
-834.2.41
+# Änderungstabelle – Nach Artikel
 
-1.8 Résidence Saint-Martin, 1741 Cottens
-
-102
-
-1.9 Home du Gibloux, 1726 Farvagny
-
-71
-
-1.10 Résidence Le Manoir, 1762 Givisiez
-
-87
-
-1.11 Villa Beausite, 1700 Freiburg
-
-80
-
-1.12 …
-Betten für Kurzaufenthalte
-1.2 EMS La Providence, 1700 Freiburg
-
-19
-
-1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
-
-4
-
-1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
-
-3
-
-1.8 Résidence Saint-Martin, 1741 Cottens
-
-2
-
-1.11 Villa Beausite, 1700 Freiburg
-
-5
-
-Betreuungsplätze im Tagesheim
-1.1 Home médicalisé de la Sarine,
-1752 Villars-sur-Glâne
-1.9 Home du Gibloux, 1726 Farvagny
-(Foyer de jour du Gibloux, 1726 Farvagny)
-2
-
-8
-8
-
-SENSE
-
-Betten für Langzeitaufenthalte
-2.1 Pflegeheim Maggenberg, 1712 Tafers
-
-90
-
-2.2 …
-2.3 …
-2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
-
-34
-
-2.5 Pflegeheim Bachmatte, 1716 Oberschrot
-
-45
-
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
-
-46
-
-2.7 …
-2.9 …
-2.10 Stiftung St. Wolfgang, 3186 Düdingen
-(Pflegeheim Sonnmatt, 3185 Schmitten; Pflegeheim Wolfacker,
-3186 Düdingen; Pflegeheim Auried, 3175 Flamatt;
-Pflegeheim Bachtela, 3178 Bösingen)
-
-160
-
-Betten für Kurzaufenthalte
-2
-
-Liste der Pflegeheime – V
-
-834.2.41
-
-2.1 Pflegeheim Maggenberg, 1712 Tafers
-
-2
-
-2.2 …
-2.3 …
-2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
-
-1
-
-2.5 Pflegeheim Bachmatte, 1716 Oberschrot
-
-2
-
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
-
-3
-
-2.7 …
-2.8 La Famille au Jardin, 1717 St. Ursen
-2.10 Stiftung St. Wolfgang, 3186 Düdingen
-(Pflegeheim Sonnmatt, 3185 Schmitten; Pflegeheim Wolfacker,
-3186 Düdingen; Pflegeheim Auried, 3175 Flamatt;
-Pflegeheim Bachtela, 3178 Bösingen)
-
-2
-6
-
-Betreuungsplätze im Tagesheim
-2.3 …
-2.8 La Famille au Jardin, 1717 St. Ursen
-2.10 Stiftung St. Wolfgang, 3186 Düdingen
-(Tagesheim St. Wolfgang, 3186 Düdingen)
-3
-
-11
-15
-
-GREYERZ
-
-Betten für Langzeitaufenthalte
-3.1 EMS d’Humilimont, 1633 Marsens
-
-33
-
-3.2 …
-3.3 Home de la Vallée de la Jogne, 1637 Charmey
-
-48
-
-3.4 Foyer La Rose des Vents, 1636 Broc
-
-44
-
-3.5 Foyer Saint-Joseph, 1634 La Roche
-
-47
-
-3.6 …
-3.7 Home de la Vallée de l’Intyamon, 1666 Villars-sous-Mont
-
-44
-
-3.8 Foyer Saint-Vincent, 1628 Vuadens
-
-40
-
-3.9 Foyer Saint-Germain, 1663 Gruyères
-
-31
-
-3.10 Foyer Saint-Joseph, 1625 Sâles
-
-31
-
-3.11 …
-3.12 Foyer Saint-Joseph, 1642 Sorens
-
-25
-3
-
-834.2.41
-
-Liste der Pflegeheime – V
-
-3.13 Foyers de la Ville de Bulle, 1630 Bulle
-(Foyer de Bouleyres, 1630 Bulle;
-Bourgeoisiale, 1630 Bulle)
-
-Maison
-
-132
-
-Betten für Kurzaufenthalte
-3.3 Home de la Vallée de la Jogne, 1637 Charmey
-
-2
-
-3.10 Foyer Saint-Joseph, 1625 Sâles
-
-3
-
-Betreuungsplätze im Tagesheim
-3.3 Home de la Vallée de la Jogne, 1637 Charmey
-4
-
-7
-
-SEE
-
-Betten für Langzeitaufenthalte
-4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Murten
-
-65
-
-4.2 Pflegeheim Jeuss, 1793 Jeuss
-
-46
-
-4.3 Home médicalisé Saint-François, 1784 Courtepin
-
-44
-
-4.4 Home pour personnes âgées du Vully, 1786 Sugiez
-
-32
-
-4.5 Alters- und Pflegeheim Kerzers, 3210 Kerzers
-
-34
-
-4.6 Altersheim Ulmiz, 3214 Ulmiz
-
-18
-
-4.7 Résidence Beaulieu, 3280 Murten
-
-20
-
-Betten für Kurzaufenthalte
-4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Murten
-
-3
-
-4.2 Pflegeheim Jeuss, 1793 Jeuss
-
-3
-
-Betreuungsplätze im Tagesheim
-4.2 Pflegeheim Jeuss, 1793 Jeuss
-(Tagesstätte «Les Platanes», 1793 Jeuss)
-5
-
-8
-
-GLANE
-
-Betten für Langzeitaufenthalte
-5.1 …
-5.2 …
-5.3 …
-5.4 Réseau Santé de la Glâne, 1681 Billens
-(EMS de Billens, 1681 Billens; Foyer de Notre-Dame
-
-206
-
-4
-
-Liste der Pflegeheime – V
-
-834.2.41
-
-Auxiliatrice, 1678 Siviriez; Foyer Sainte-Marguerite,
-1687 Vuisternens-devant-Romont)
-Betten für Kurzaufenthalte
-5.1 …
-5.3 …
-5.4 Réseau Santé de la Glâne, 1681 Billens
-5
-(EMS de Billens, 1681 Billens; Foyer de Notre-Dame Auxiliatrice,
-1678 Siviriez; Foyer Sainte-Marguerite, 1687 Vuisternens-devantRomont)
-6
-
-BROYE
-
-Betten für Langzeitaufenthalte
-6.1 …
-6.2 …
-6.3 Les Grèves du Lac, 1544 Gletterens
-6.4 …
-6.5 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac
-(Résidence Les Mouettes, 1470 Estavayer-le-Lac;
-Résidence Les Lilas, 1564 Domdidier;
-EMS Les Fauvettes, 1776 Montagny-la-Ville)
-
-32
-162
-
-Betten für Kurzaufenthalte
-6.1 …
-6.4 …
-6.5 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac
-(Résidence Les Mouettes, 1470 Estavayer-le-Lac;
-Résidence Les Lilas, 1564 Domdidier;
-EMS Les Fauvettes, 1776 Montagny-la-Ville)
-
-11
-
-Betreuungsplätze im Tagesheim
-6.1 …
-6.5 Homes médicalisés de la Broye, 1470 Estavayer-leLac
-(Foyer de jour Les Mouettes, 1470 Estavayer-le-Lac)
-
-5
-
-5
-
-Liste der Pflegeheime – V
-
-7
-
-834.2.41
-
-VIVISBACH
-
-Betten für Langzeitaufenthalte
-7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-
-81
-
-7.2 Le Châtelet, 1616 Attalens
-
-68
-
-Betten für Kurzaufenthalte
-7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-
-3
-
-7.2 Le Châtelet, 1616 Attalens
-
-1
-
-Betreuungsplätze im Tagesheim
-7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-(Foyer de jour Maison Saint-Joseph,
-1618 Châtel-Saint-Denis)
-
-10
-
-8 ANDERE EINRICHTUNGEN
-Betten für Langzeitaufenthalte
-8.1 EMS Les Camélias, Freiburger Netzwerk
-für psychische Gesundheit, 1633 Marsens
-8.2 Institution de santé pour les religieuses
-et religieux, 1700 Freiburg
-
-15
-50
-
-Art. 2
-Der Beschluss vom 4. Dezember 2001 über die Liste der Pflegeheime des
-Kantons Freiburg (SGF 834.2.41) wird aufgehoben.
-Art. 3
-1 Diese Verordnung wird rückwirkend auf den 1. Juli 2007 in Kraft gesetzt.
-2 Sie kann innert 30 Tagen nach ihrer Veröffentlichung mit Beschwerde
-
-beim Bundesverwaltungsgericht angefochten werden.
-
-6
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 30.01.2018 | 01.01.2018 | 2018_007 |
