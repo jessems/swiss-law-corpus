@@ -1,145 +1,205 @@
 ---
 jurisdiction: "BL"
 number: "761.111"
-title: "Reglement über den Kaminfegedienst"
+title: "Reglement über Beiträge an freiwillige Schutzmassnahmen"
 lang: "de"
-version: "2003-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/761.111/versions/150/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/761.111/versions/2137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3604"
 format: "lexwork"
 ---
 
 761.111
 
-Reglement über den Kaminfegedienst
+Reglement über Beiträge an freiwillige Schutzmassnahmen
 
-Vom 19.11.1997 (Stand 01.01.2003)
+Vom 20.09.2017 (Stand 01.01.2018)
 
-Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung (BGV), gestützt auf § 2 des Gesetzes vom 12. Januar 1981[^1] über den Feuerschutz und § 14 der Verordnung vom 1. Dezember 1981[^2] über den Feuerschutz, beschliesst:
+Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 
-###### § 1 Pflichten der Kreisinhabenden
+gestützt auf § 18 Absatz 3 des Gesetzes vom 12. Januar 2017[^1] über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren (Brand- und Naturgefahrenpräventionsgesetz, BNPG),
 
-<sup>1</sup> Die Kreisinhabenden sind dafür verantwortlich, dass alle in Gebrauch stehenden wärmetechnischen Anlagen ihrer Kreise fachgerecht kontrolliert und gereinigt werden. Sie überwachen die Einhaltung der Brandschutzvorschriften.
+beschliesst:
 
-<sup>2</sup> Alle nicht in Betrieb stehenden wärmetechnischen Anlagen sind periodisch zu kontrollieren.
+# 1 Allgemeine Bestimmungen
 
-<sup>3</sup> Werden bei der Reinigung und der Kontrolle vorschriftswidrige oder feuergefährliche Einrichtungen angetroffen, so haben die Kreisinhabenden die Mängel den Gebäudeeigentümerinnen bzw. Gebäudeeigentümern oder Benützerinnen bzw. Benützern schriftlich zu melden und ihnen eine Frist für die Behebung anzusetzen. Nach Ablauf der Frist halten die Kreisinhabenden Nachschau. Mängel, die dann noch nicht behoben sind, sind dem Brandschutz-Inspektorat der BGV zu melden.
+###### § 1 Regelungsbereich
 
-<sup>4</sup> In besonders brandgefährlichen Situationen sind die Kreisinhabenden verpflichtet, die Weiterbenutzung der wärmetechnischen Anlage mit sofortiger Wirkung zu verbieten und das Brandschutz-Inspektorat der BGV zu benachrichtigen.
+<sup>1</sup> Dieses Reglement regelt die Leistung von Beiträgen der Basellandschaftlichen Gebäudeversicherung (BGV) an freiwillige Schutzmassnahmen zur Verhütung von Brand- und Elementarschäden gemäss § 18 BNPG.
 
-<sup>5</sup> Die Kreisinhabenden dürfen nur Personen beschäftigen, die eine Lehre als Kaminfegerin bzw. Kaminfeger bestanden haben. Die BGV kann Ausnahmen bewilligen.
+<sup>2</sup> Brandschäden im Sinne dieses Reglementes sind Schäden, die aufgrund von Feuer, Rauch, Hitze, Blitzschlag oder Explosion entstehen.
 
-<sup>6</sup> Die Auszubildenden dürfen nur unter Anleitung der Kreisinhabenden oder gelernten Kaminfegerinnen bzw. Kaminfeger, bis Ende des 2. Lehrjahres nur unter Aufsicht derselben, an den Anlagen arbeiten.
+<sup>3</sup> Elementarschäden im Sinne dieses Reglementes sind Schäden, die aufgrund von gravitativen Naturgefahren (Hochwasser, Überschwemmung, Steinschlag und Erdrutsch), meteorologischen Naturgefahren (Sturmwind, Hagel und Schnee) oder tektonischen Naturgefahren (Erdbeben) entstehen.
 
-<sup>7</sup> Sind Kreisinhabende für länger als 2 Wochen abwesend oder arbeitsunfähig, ist eine Stellvertretung zu bestimmen und dies dem Brandschutz-Inspektorat der BGV zu melden.
+###### § 2 Beitragsberechtigung
 
-<sup>8</sup> Soweit nötig, sind die Kreisinhabenden verpflichtet, sich bei den Reinigungsarbeiten gegenseitig auszuhelfen.
+<sup>1</sup> Zweckgebunde Beiträge können nur an Versicherungsnehmer oder Versicherungsnehmerinnen der BGV gewährt werden.
 
-###### § 2 Rechte der Kreisinhabenden
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Beiträge.
 
-<sup>1</sup> Die Kreisinhabenden haben ein Kontrollrecht und das alleinige Reinigungsrecht sämtlicher wärmetechnischen Anlagen in ihren Kreisen. Ausnahmen können durch die BGV bewilligt werden.
+###### § 3 Grundlagen
 
-###### § 3 Versicherung
+<sup>1</sup> Für die Beurteilung der präventiven Schutzmassnahmen gegen Brandschäden sind die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) massgebend (§ 4 Absatz 1 BNPG).
 
-<sup>1</sup> Die Kreisinhabenden sind während ihrer beruflichen Tätigkeit auf Kosten der BGV gegen Unfall versichert.
+<sup>2</sup> Für die Beurteilung der präventiven Schutzmassnahmen gegen gravitative Naturgefahren sind die in der «Wegleitung über Schutzmassnahmen gegen Schäden durch gravitative Naturgefahren (Wegleitung Objektschutz Naturgefahren)» (§ 9 BNPV) aufgeführten Regelwerke massgebend.
 
-<sup>2</sup> Die Versicherung der Angestellten und Auszubildenden ist Sache der Kreisinhabenden.
+###### § 4 Voraussetzungen
 
-###### § 4 \* Reinigungsfristen
+<sup>1</sup> Damit eine Schutzmassnahme («Massnahme») beitragsberechtigt ist, muss sie folgende Voraussetzungen kumulativ erfüllen:
 
-<sup>1</sup> Wärmetechnische Anlagen sind periodisch zu kontrollieren und zu reinigen. Kontrollen und Reinigungen sind in zweckmässigen Zeitabständen vorzunehmen. Bei zweimaliger Reinigung pro Jahr ist mindestens eine Reinigung in der Heizperiode vorzunehmen.
+- a. Die Massnahme muss die Baute und Anlage vor den Auswirkungen von Brand- oder Elementarereignissen, welche durch die BGV versichert sind, schützen.
+- b. Die Massnahme muss permanent oder automatisch im Ereignisfall wirksam sein.
+- c. Die Massnahme muss den jeweils aktuellen und geltenden Stand der Technik erfüllen und mindestens für die in §§ 7 und 8 aufgeführte Lebensdauer ausgelegt sein. Sie muss während dieser Zeit wirksam sein und dauernd in Stand gehalten werden.
+- d. Die Massnahme muss freiwillig ergriffen werden. Als freiwillig ergriffen gelten Massnahmen, welche:
+  -  ausserhalb eines Baubewilligungsverfahrens oder eines arbeitsgesetzlichen Plangenehmigungsverfahren ergriffen werden oder
+  -  im Rahmen eines Baubewilligungsverfahrens nicht angeordnet wurden oder deren Schutzwirkung jene der angeordneten Massnahme übersteigt;
+  -  nicht im Zusammenhang mit einem Schadenfall gefordert wurde, damit nicht ein Deckungsvorbehalt ausgesprochen werden muss.
+- e. Manuell bedienbare Schutzmassnahmen gegen Überschwemmungsschäden, welche bei permanent oder automatisch im Ereignisfall wirkenden Massnahmen die Schutzwirkung gegen Ereignisse mit einer Wiederkehrperiode bis 100 Jahre auf eine Wiederkehrperiode bis 300 Jahre erhöhen, sind zulässig, wenn diese nachweislich und jederzeit rasch und sicher sowie ohne besondere Kenntnisse von einer Person ergriffen bzw. bedient werden können.
+- f. Die Massnahme darf nicht zu einer wesentlichen Erhöhung der Gefährdung ausserhalb ihres direkten Wirkungsbereiches führen. Allfällige Nachweise sind durch den Gesuchsteller zu erbringen.
 
-<sup>2</sup> Die angegebenen Reinigungsfristen basieren auf einem störungsfreien Funktionieren der wärmetechnischen Anlage bei normaler Betriebszeit sowie auf einer daraus zu erwartenden Verschmutzung. Bei übermässiger oder geringer Verschmutzung ist nach Rücksprache mit der Gebäudeeigentümerin bzw. dem Gebäudeeigentümer, deren Vertretung oder den Benützenden ein dem Verschmutzungsgrad angepasster Reinigungstermin zu vereinbaren.
+<sup>2</sup> Keine Beiträge werden insbesondere ausgerichtet für:
 
-<sup>3</sup> Die Reinigungsfristen stützen sich auf die Ergebnisse der wissenschaftlichen Studie in den Jahren 2000 bis 2002, in Auftrag gegeben von
+- a. Massnahmen, für deren Wirksamkeit ein manuelles Eingreifen von Personen erforderlich ist («organisatorische Massnahmen»); vorbehalten bleibt § 4 Absatz 1 Buchstabe e;
+- b. nicht wirtschaftliche oder unwirksame Massnahmen;
+- c. Massnahmen, für welche wirksamere oder effizientere Alternativen bekannt sind;
+- d. Massnahmen, welche von der BGV nicht als zweckdienlich erachtet werden;
+- e. Massnahmen zum Schutz von Bauten und Anlagen, welche für die entsprechende Gefahr von der Versicherungsdeckung bei der BGV ausgeschlossen sind;
+- f. die Behebung von Baumängeln oder Mängel infolge von vernachlässigtem Unterhalt;
+- g. Unterhalt, Reparatur oder Ersatz von Massnahmen während der in §§ 7 und 8 aufgeführten Lebensdauer;
+- h. Massnahmen in Gebieten, wo gestützt auf die Naturgefahrenkarte Basel-Landschaft keine Gefährdung (weiss) oder eine Restgefährdung (gelb-weiss schraffiert) und gestützt auf die Gefahrenhinweiskarte oder die schweizerische Gefährdungskarte Oberflächenabfluss keine Gefahrenhinweise ausgewiesen werden; davon ausgenommen sind Massnahmen in Gebieten, in welchen eine Gefährdung glaubhaft und nachvollziehbar dargelegt werden kann;
+- i. kollektive Massnahmen, welche in der Verantwortung von Bund, Kanton oder Gemeinde liegen und dem Schutz von mehreren Parzellen dienen;
+- j. Massnahmen gegen meteorologische Naturgefahren;
+- k. Massnahmen gegen tektonische Naturgefahren;
+- l. Massnahmen, welche die Bebaubarkeit oder die Nutzungserhöhung eines Grundstückes erst ermöglichen.
 
-- 1. der Vereinigung Kantonaler Feuerversicherungen (VKF)
-- 2. dem Bundesamt für Umwelt, Wald und Landschaft (BUWAL)
-- 3. dem Bundesamt für Energie (BFE)
-- 4. dem Schweizerischen Kaminfegermeister-Verband (SKMV)
+# 2 Beiträge
 
-und umfasst die Aspekte des Brandschutzes, des Umweltschutzes und der Energieeinsparung.
+###### § 5 Beitragsberechtigte Kosten
 
-<sup>4</sup> Mindeste Anzahl Kontrollen und Reinigungen
+<sup>1</sup> Die beitragsberechtigten Kosten umfassen die für die Erstellung der Massnahme erforderlichen und angemessenen Leistungen und Materialien einschliesslich Honorare und MWST, nach Abzug von Rabatten und Skonti. Massgebend sind die Konkurrenzpreise des Marktes. Allfällige Beiträge Dritter, insbesondere von der öffentlichen Hand, sind anzugeben und werden abgezogen.
 
-- a. Wärmetechnische Anlagen für Raumheizung, Warmwasseraufbereitung und Kochzwecke
-  -  Anlagen mit flüssigen Brennstoffen
-  -  Anlagen mit Ölverdampferbrenner (Ölöfen): 2 x pro Jahr
-  -  Anlagen mit Gebläsebrenner:Anlagen < 70 kW (60'000 kcal/h): 1 x pro JahrAnlagen > 70 kW (60'000 kcal/h): 2 x pro Jahr
-  -  Anlagen mit festen Brennstoffen:
-  -  Naturzugfeuerungen: 2 x pro Jahr
-  -  Gebläsegestützte Feuerungen: 2 x pro Jahr
-  -  Anlagen als Zusatzheizung (Cheminée, Cheminéeofen, usw.): 1 x pro JahrSofern nur gelegentlich in Betrieb : Nach Absprache mit der Gebäudeeigentümerin bzw. dem Gebäudeeigentümer, deren Vertretung oder den Benützenden.
-  -  Anlagen mit gasförmigen Brennstoffen:
-  -  Anlagen mit Gebläsebrenner < 70 kW (60'000 kcal/h): 1 x pro 2 Jahre
-  -  Anlagen mit Gebläsebrenner > 70 kW (60'000 kcal/h): 1 x pro Jahr
-  -  Anlagen mit atmosphärischem Brenner: 1 x pro 3 Jahre
-- b. Gewerbliche und industrielle wärmetechnische AnlagenBei wärmetechnischen Anlagen, die nicht unter die vorerwähnten Kategorien fallen, wie Rauchkammern, Dampfkessel, Einbrennanlagen, Trocknungsanlagen, Abfallverbrennungsanlagen und dergleichen, sind die Kontroll- und Reinigungsintervalle mit der Betriebsleitung abzusprechen.
+<sup>2</sup> Bei Massnahmen im Zusammenhang mit Baubewilligungsverfahren oder arbeitsgesetzlichen Plangenehmigungsverfahren ist nur der die angeordneten Massnahmen übersteigende Teil der Kosten beitragsberechtigt.
 
-###### § 5 Reinigungskosten und Kontrollgebühren
+<sup>3</sup> Kosten für Landerwerb, Rechte, Provisorien, Bauzinsen, Versicherungsprämien, Gebühren, Anstösserbeiträge, Serviceleistungen, Betriebs- und Unterhaltskosten etc. sind nicht beitragsberechtigt.
 
-<sup>1</sup> Für ihre Dienstleistungen haben die Kreisinhabenden Anspruch auf eine Vergütung gemäss dem vom Regierungsrat festgelegten Kaminfegetarif.
+<sup>4</sup> Ohnehin anfallende Kosten für Baugerüste, Umgebungsgestaltung, Belags-, Maler- und Reparaturarbeiten etc. sind nicht beitragsberechtigt.
 
-<sup>2</sup> Die Rechnungsstellung erfolgt an die Benützenden der wärmetechnischen Anlagen. Die Gebäudeeigentümerin bzw. der Gebäudeeigentümer haftet subsidiär für die Bezahlung der Vergütung.
+<sup>5</sup> Fundamenterder und Potentialausgleichsleitungen, welche nicht ausschliesslich für eine beitragsberechtigte Blitzschutzanlage erstellt werden, sind nicht beitragsberechtigt.
 
-###### § 6 Pflichten der Anlageeigentümerinnen bzw. Anlageeigentümer und der Benützenden
+<sup>6</sup> Erstellen von für die Alarmübermittlung notwendigen Internet- und Kommunikationsanschlüsse sind nicht beitragsberechtigt.
 
-<sup>1</sup> Die Eigentümerinnen bzw. Eigentümer oder Benützenden sind verpflichtet, die wärmetechnischen Anlagen periodisch kontrollieren und reinigen zu lassen und zu diesem Zweck der Kaminfegerin bzw. dem Kaminfeger ungehinderten Zutritt zu gewähren.
+###### § 6 Eigenleistungen
 
-<sup>2</sup> Sie haben dafür zu sorgen, dass zur Ermöglichung von Kontrolle und Reinigung die wärmetechnischen Anlagen genügend ausgekühlt sind.
+<sup>1</sup> Die Abgeltung von Eigenleistungen der gesuchstellenden Person richtet sich nach den Richtlinien der BGV für Eigenleistungen im Schadenfall.
 
-###### § 7 Reinigungsanzeige
+###### § 7 Beitragsberechtigte Massnahmen im Brandschutz
 
-<sup>1</sup> Die Kreisinhabenden sind verpflichtet, den Kontroll- und Reinigungstermin den Anlagebenützenden mündlich oder schriftlich mindestens drei Werktage im voraus anzukündigen.
+<sup>1</sup> Die BGV leistet nachstehende prozentuale Anteile an die beitragsberechtigten Kosten folgender Massnahmen:
 
-<sup>2</sup> Eine kürzere Ankündigungsfrist ist in gegenseitiger Absprache möglich.
+- a. Blitzschutzanlagen (Lebensdauer ≥20 Jahre):
+  -  Blitzschutzanlagen ohne Überspannungsschutz
+  -  Blitzschutzanlagen mit Überspannungsschutz
+  -  Überspannungsschutz bei bestehenden Blitzschutzanlagen ohne Überspannungsschutz
+- b. automatische Brand- und Gasmeldeanlagen mit Aufschaltung auf die öffentliche Feuermeldestelle (Lebensdauer ≥15 Jahre):
+  -  Vollüberwachung
+  -  Vollüberwachung bei Bauten und Anlagen mit Pflicht einer Teilüberwachung (nur für Differenz Teilüberwachung zu Vollüberwachung)
+  -  Teilüberwachung
+- c. automatisch auslösende, VKF-anerkannte, stationäre Löschanlagen für den Schutz der Baute und Anlage mit Aufschaltung auf die öffentliche Feuermeldestelle (Lebensdauer ≥20 Jahre):
+  -  Vollschutz
+  -  Vollschutz bei Bauten und Anlagen mit Pflicht eines Teilschutzes (nur für Differenz Teilschutz zu Vollschutz)
+  -  Teilschutz
 
-###### § 8 Glanzruss
+###### § 8 Beitragsberechtigte Massnahmen der Elementarschadenprävention
 
-<sup>1</sup> Die Kreisinhabenden bestimmen und überwachen in ihrer Verantwortung die Beseitigung von Glanzruss in Rauchabzugsanlagen. Sie orientieren die zuständige Einsatzzentrale der Feuerwehr über Beginn und Ende der Arbeiten.
+<sup>1</sup> An folgende Massnahmen leistet die BGV Pauschalbeiträge, sofern nach deren Einbau der Schutz der Baute und Anlage gesamthaft gegen Überschwemmungen infolge Hochwassers mit einer Wiederkehrperiode bis 300 Jahre und gegen Überschwemmungen infolge Oberflächenabflusses gewährleistet ist:
 
-###### § 9 Beanstandungen und Beschwerden
+- a. Lichtschachterhöhungen (Lebensdauer ≥50 Jahre), pro Stück pauschal (exkl. MWST)
+- b. Hochwasserschutzfenster im Lichtschacht (Lebensdauer ≥25 Jahre), pro Öffnung pauschal (exkl. MWST)
+- c. Hochwasserschutztüren (Lebensdauer ≥25 Jahre), pro Öffnung pauschal (exkl. MWST)
+- d. Hochwasserschutz-Garagentore (Lebensdauer ≥25 Jahre), pro Öffnung pauschal (exkl. MWST)
 
-<sup>1</sup> Bei Meinungsverschiedenheiten zwischen Betroffenen und Kreisinhabenden über Reinigungsturnus, Arbeitsausführung, Rechnungsstellung und dergleichen können beide Parteien an die BGV gelangen. Kommt keine gütliche Einigung zustande, so entscheidet die BGV nach Anhörung beider Parteien.
+<sup>2</sup> An andere Massnahmen zum Schutz vor gravitativen Naturgefahren leistet die BGV:
 
-<sup>2</sup> Aus triftigen Gründen können Anlagebenützende bei der BGV das Gesuch auf Umteilung zu einer anderen Kreisinhabenden bzw. einem anderen Kreisinhabenden stellen. Die BGV entscheidet darüber und über die Tragung allfällig daraus entstehender Mehrkosten.
+- a. mit einer Wiederkehrperiode bis 300 Jahre
+- b. mit einer Wiederkehrperiode bis 100 Jahre
+- c. mit einer Wiederkehrperiode bis 30 Jahre
 
-<sup>3</sup> Bei Gefahrensituationen (z.B. Russbrand im Kamin) darf den örtlichen Kreisinhabenden der Zutritt zu den wärmetechnischen Anlagen nicht verwehrt werden.
+<sup>3</sup> Beiträge an Massnahmen zum Schutz vor gravitativen Naturgefahren mit einer Wiederkehrperiode bis 100 Jahre dürfen nur geleistet werden, sofern Massnahmen zum Schutz vor Naturgefahren mit einer Wiederkehrperiode bis 300 Jahre nicht wirtschaftlich sind.
 
-###### § 10 Verzeichnis
+<sup>4</sup> Beiträge an Massnahmen zum Schutz vor gravitativen Naturgefahren mit einer Wiederkehrperiode bis 30 Jahre dürfen nur geleistet werden, sofern Massnahmen zum Schutz vor Naturgefahren mit einer Wiederkehrperiode bis 100 Jahre nicht wirtschaftlich sind.
 
-<sup>1</sup> Die Kreisinhabenden führen ein Verzeichnis über ihren Kreis. Dieses enthält Aufzeichnungen über die Planung und Durchführung von Reinigungen und Kontrollen. Das Verzeichnis ist laufend nachzuführen.
+###### § 9 Minimalkosten, Rückleistung
 
-<sup>2</sup> Das Verzeichnis ist so anzulegen, dass der BGV jederzeit eine Einsichtnahme möglich ist.
+<sup>1</sup> Die beitragsberechtigten Kosten einer Massnahme müssen mindestens CHF 2‘000 (inkl. MWST) betragen.
 
-###### § 11 Rechtspflege
+<sup>2</sup> Werden Massnahmen, an welche die BGV Beiträge geleistet hat, vor Ablauf der in §§ 7 und 8 aufgeführten Lebensdauer stillgelegt oder rückgebaut, sind die ausbezahlten Beiträge anteilsmässig zurückzuerstatten.
 
-<sup>1</sup> Gegen eine Verfügung von Kreisinhabenden oder des Brandschutz-Inspektorates der BGV kann bei der Direktion der BGV innert 10 Tagen Beschwerde geführt werden.
+<sup>3</sup> Werden Massnahmen nach Ablauf der in §§ 7 und 8 aufgeführten Lebensdauer ersetzt, so kann dafür erneut ein Gesuch eingereicht werden. Die Kosten reiner Unterhaltsarbeiten sind davon ausgenommen.
 
-<sup>2</sup> Gegen Entscheide der Direktion der BGV kann innert 10 Tagen Beschwerde bei der Verwaltungskommission der BGV erhoben werden.
+# 3 Verfahren
 
-<sup>3</sup> Entscheide der Verwaltungskommission können innert 10 Tagen beim Regierungsrat angefochten werden.
+###### § 10 Vorabklärung
 
-###### § 12 Inkrafttreten
+<sup>1</sup> Zur Klärung der Schutzziele und möglicher Massnahmen bietet die BGV eine kostenlose und unverbindliche Erstberatung an.
 
-<sup>1</sup> Dieses Reglement tritt am 1. Januar 1998 in Kraft[^3].
+<sup>2</sup> Umfangreiche, aufwendige und kostenintensive Projekte sind mit der BGV in der Vorprojektphase zu besprechen.
 
-GS 32.1034
+###### § 11 Beitragsgesuch
+
+<sup>1</sup> Beitragsgesuche sind schriftlich unter Verwendung der offiziellen Gesuchsformulare der BGV und unter Beilage aller geforderten Unterlagen vor Baubeginn einzureichen.
+
+<sup>2</sup> Für Arbeiten, die vor der schriftlichen Zusicherung durch die BGV ausgeführt wurden, können die Beiträge gekürzt oder abgelehnt werden.
+
+###### § 12 Beitragszusicherung
+
+<sup>1</sup> Die BGV sichert die Beiträge schriftlich zu. Vorbehalten bleibt § 14 Absatz 2.
+
+<sup>2</sup> Beitragszusicherungen sind auf maximal 3 Jahre befristet. Wird die Massnahme nicht innerhalb dieser Frist ausgeführt oder wird die Schlussrechnung nicht spätestens 6 Monate nach der Fertigstellung der Massnahme eingereicht, erlischt der Anspruch auf die zugesicherten Beiträge.
+
+<sup>3</sup> Ablehnende Entscheide werden schriftlich begründet.
+
+###### § 13 Fertigstellung
+
+<sup>1</sup> Die Gesuchsteller informieren die BGV schriftlich über die Fertigstellung der Massnahme. Sie bestätigen damit, dass die Massnahme gemäss Beitragsgesuch und unter Einhaltung der in der Beitragszusicherung festgehaltenen Schutzziele ausgeführt wurde und während der Lebensdauer in betriebsbereitem Zustand gehalten wird.
+
+<sup>2</sup> Die BGV kann die fertig gestellten Massnahmen erstmalig und wiederholt kontrollieren.
+
+###### § 14 Abrechnung
+
+<sup>1</sup> Die Schlussrechnung muss der BGV spätestens 6 Monate nach der Fertigstellung eingereicht werden. Diese muss prüf- und nachvollziehbar sein und hat die tatsächlich aufgewendeten beitragsberechtigten Kosten einschliesslich der allfälligen Eigenleistungen zu enthalten.
+
+<sup>2</sup> Für die definitive Höhe des Beitrages sind die tatsächlich aufgewendeten beitragsberechtigten Kosten massgebend. Der zugesicherte Beitrag zuzüglich 10% stellt dabei den Maximalbetrag dar. Pauschalbeiträge gemäss § 8 Absatz 1 dürfen zudem nur bis zur Höhe der effektiv angefallenen Kosten ausbezahlt werden.
+
+<sup>3</sup> Nach Prüfung der Massnahme gemäss § 13 und der Abrechnung erfolgt die Auszahlung des Beitrages. Ergibt die Prüfung, dass die Massnahme Mängel aufweist, erfolgt die Auszahlung erst nach der Behebung der Mängel.
+
+# 4 Schlussbestimmungen
+
+###### § 15 Aufhebung des bisherigen Rechts
+
+<sup>1</sup> Unter Vorbehalt von § 16 wird die Richtlinie vom 1. Dezember 1989 über Beiträge an Brandschutzmassnahmen aufgehoben.
+
+###### § 16 Übergangsrecht
+
+<sup>1</sup> Beitragsgesuche an Schutzmassnahmen, welche von der BGV im Rahmen von Baugesuchen bis und mit Baugesuchsjahrgang 2017 gefordert wurden, werden gestützt auf die Richtlinie vom 1. Dezember 1989 behandelt.
+
+<sup>2</sup> Beitragsgesuche an freiwillige Schutzmassnahmen, welche der BGV vor dem 1. Januar 2018 eingereicht wurden, werden gestützt auf die Richtlinie vom 1. Dezember 1989 behandelt.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2018 in Kraft.
+
+GS 2017.090
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| 19.11.1997 | 01.01.1998 | Erlass | Erstfassung | GS 32.1034 |
-| 26.11.2002 | 01.01.2003 | § 4 | totalrevidiert | GS 34.713 |
+| 20.09.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.090 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| Erlass | 19.11.1997 | 01.01.1998 | Erstfassung | GS 32.1034 |
-| § 4 | 26.11.2002 | 01.01.2003 | totalrevidiert | GS 34.713 |
+| Erlass | 20.09.2017 | 01.01.2018 | Erstfassung | GS 2017.090 |
 
-[^1]: GS 27.704, SGS 761
-[^2]: GS 27.854, SGS 761.1
-[^3]: Aufgehoben wird damit das Regelement vom 25. August 1982 (GS 28.182, SGS 761.111)
+[^1]: GS 2017.043, SGS 761
