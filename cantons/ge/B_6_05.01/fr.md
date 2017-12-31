@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2017-08-05"
-source: "https://www.lexfind.ch/tolv/173982/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/173983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -16,28 +16,29 @@ l’administration des communes
 B 6 05.01
 
 Tableau historique
-du 31 octobre 1984
-(Entrée en vigueur : 1 er janvier 1985)
+du 26 avril 2017
+(Entrée en vigueur : 1 er janvier 2018)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département présidentiel (18) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci-après : la loi), et du présent
+1 Le département présidentiel (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci‑après : la loi), et du présent
 règlement.
 2 Il assure les relations entre le Conseil d’Etat et les autorités municipales par l’intermédiaire du conseil administratif ou du maire.
 3 Sur délégation du Conseil d’Etat, le département est compétent pour approuver :
 a) les règlements adoptés par l’Association des communes genevoises;
 b) les décisions prises par l’Association des communes genevoises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le
-développement de l’intercommunalité, du 3 avril 2009;(15)
-c) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève; (22)
-d) l'exercice d'un droit de préemption; (22)
-e) la clause d’urgence; (22)
-f) le règlement du conseil municipal fixant la procédure des délibérations; (22)
-g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune; (22)
-h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune; (22)
-i) le titre des délibérations. (23)
+développement de l’intercommunalité, du 3 avril 2009;
+c) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève;
+d) l'exercice d'un droit de préemption;
+e) la clause d’urgence;
+f) le règlement du conseil municipal fixant la procédure des délibérations;
+g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune;
+h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune;
+i) le titre des délibérations. (1)
 
 Chapitre II Conseil municipal
 Art. 2 Séance d’installation
@@ -52,9 +53,8 @@ Art. 5 Séance extraordinaire
 Le conseil administratif ou le maire informe le département lorsque le conseil municipal est convoqué en séance extraordinaire. Il lui fait parvenir l’ordre du jour de la séance dans le
 délai prévu par la loi.
 Art. 6 Règlement du conseil municipal
-1 Le conseil administratif ou le maire transmet au département le règlement fixant la procédure des délibérations du conseil municipal.
-2 Ce règlement est soumis à l’approbation du Conseil d’Etat.
-Art. 6A (23) Titre des délibérations
+Le conseil administratif ou le maire transmet au département le règlement fixant la procédure des délibérations du conseil municipal.
+Art. 6A (1) Titre des délibérations
 1 Le titre d’une délibération, selon l’article 30, alinéa 4, de la loi contient au minimum l’objet de la délibération (achat, vente, n° de plan localisé de quartier, but du crédit voté, etc.).
 2 En fonction des délibérations, le titre contient également :
 a) le montant global du crédit brut voté;
@@ -62,9 +62,8 @@ b) une indication relative à la localisation géographique.
 3 Dans la mesure du possible, le titre d’une délibération est concis et aisément compréhensible; il ne doit pas dépasser 400 caractères, espaces compris.
 Art. 7 Vote
 1 En règle générale, les membres du conseil municipal votent à main levée.
-2 Le règlement précise les conditions dans lesquelles le vote par appel nominal peut être requis.
-3 (7)
-4 Les élections peuvent avoir lieu au bulletin secret, lorsque le règlement du conseil municipal le prévoit. Elles ont lieu au premier tour de scrutin à la majorité absolue et ensuite à la
+2 Le règlement du conseil municipal précise les conditions dans lesquelles le vote par appel nominal peut être requis.
+3 Les élections peuvent avoir lieu au bulletin secret, lorsque le règlement du conseil municipal le prévoit. Elles ont lieu au premier tour de scrutin à la majorité absolue et ensuite à la
 majorité simple des membres présents.
 Art. 8 Vote du président
 Le règlement du conseil municipal fixe les modalités du vote de son président.
@@ -89,70 +88,271 @@ Art. 14 Désignation du maire
 2 Le président du conseil prend le titre de maire.
 Art. 15 Délégation de compétences
 Dans les communes jusqu’à 3 000 habitants, le maire transmet au département le procès-verbal fixant la répartition des fonctions entre lui-même et ses adjoints.
-
 Art. 16 Absence
-1 Le maire d’une commune de moins de 3 000 habitants, informe le département s’il s’absente de sa commune pour une durée dépassant 1 mois ou s’il est momentanément empêché
+1 Le maire d’une commune de moins de 3 000 habitants informe le département s’il s’absente de sa commune pour une durée dépassant 1 mois ou s’il est momentanément empêché
 d’exercer ses fonctions.
+
 2 Il indique le nom de l’adjoint à qui il a délégué ses fonctions.
 3 Cette délégation de compétences doit être approuvée par le Conseil d’Etat.
 Art. 17 Démission ou décès
 Le conseil administratif, le maire ou son adjoint, informe dès que possible le département de la démission ou du décès d’un membre des autorités municipales.
 
-Chapitre IV Dispositions comptables
-Section 1(2) Dispositions générales
-Art. 18(2) Champ d’application
-1 Les dispositions comptables s’appliquent à l’établissement du budget de fonctionnement et du plan d’investissement, à la tenue des comptes, au contrôle des crédits d’engagement, à
-la statistique financière, au contrôle de la comptabilité des communes.
-2 Le présent règlement s’applique également aux groupements intercommunaux.
-Art. 19(2) Base légale
-Aucune dépense ne peut être engagée sans avoir fait l’objet préalablement d’une délibération en application de l’article 30 de la loi.
-Art. 20(2) Principes et tenue de la comptabilité
-La comptabilité est tenue selon les principes suivants :
-a) le budget et le compte de fonctionnement, le plan et le compte d’investissement ainsi que le bilan sont établis pour l’année civile;
-b) toutes les opérations financières et comptables doivent figurer dans la comptabilité;
-c) les recettes et les dépenses ne peuvent être compensées;
-d) les opérations doivent être comptabilisées au moment de l’origine effective des droits et des obligations;
-e) les crédits budgétaires ne peuvent être utilisés à d’autres fins que celles prévues au budget;
-f) un crédit budgétaire non utilisé est périmé à la fin de l’exercice.
-Art. 21(2) Tenue de la comptabilité
-1 Les communes tiennent une comptabilité conforme au présent règlement, ainsi qu’aux directives d’application du département.
-2 A cet effet, elles appliquent le plan comptable adopté par le Conseil d’Etat.
-3 La comptabilité communale doit être tenue de sorte que les recettes et les dépenses soient présentées dans l’ordre chronologique et qu’elles figurent dans les rubriques comptables
-correspondantes.
+Chapitre IV Comptes annuels
+Section 1 Référentiel comptable
+Art. 18 Référentiel comptable
+1 Les comptes annuels suivent la classification fonctionnelle et la classification par nature du plan comptable du modèle comptable harmonisé 2 (ci-après : plan comptable MCH2).
+2 Lors du vote, les comptes annuels doivent être approuvés en présentant des rubriques à 2 positions de fonction et 2 positions de nature, au minimum.
 
-Section 2(2) Budget de fonctionnement
-Art. 22(2) Equilibre budgétaire
-Le budget de fonctionnement des communes doit être équilibré.
-Art. 23(10) Informations aux communes
-1 Le département des finances (5) transmet aux communes les informations de nature fiscale nécessaires à l’établissement du budget.
-2 Les communes demeurent responsables de leurs évaluations budgétaires en matière fiscale.
-3 Le département et le département des finances coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences. (10)
-Art. 24(2) Présentation du budget
-1 Le budget est réparti selon la classification administrative ou fonctionnelle des communes genevoises et d’après le plan comptable par nature.
-2 Le projet de budget comprend les postes du budget de l’année en cours et ceux du dernier compte annuel, les différences importantes entre le budget en vigueur et le projet doivent
-être justifiées.
-3 Le budget comprend toutes les charges et tous les revenus courants, y compris les amortissements économiques.
-4 Le budget fait l’objet d’un commentaire et comprend les tableaux demandés par le département.
-5 Le budget des groupements intercommunaux est présenté pour information conjointement au budget communal. (4)
-Art. 25(2) Transmission au département
-Après avoir été approuvés par le conseil municipal, les tableaux demandés par le département sont transmis avec le budget.
-Art. 26(17)
-Art. 27(2) Crédit budgétaire
+Section 2 Contenu des comptes
+Art. 19 Contenu des comptes annuels
+1 Les comptes annuels comprennent les éléments suivants :
+a) le bilan;
+b) le compte de résultats;
+c) le compte des investissements;
+d) le tableau des flux de trésorerie;
+e) l'annexe.
+2 Les chiffres du bilan et du compte de résultats de l'exercice précédent ainsi que le budget de l'exercice doivent également être présentés au conseil municipal pour comparaison.
+Art. 20 Présentation des comptes annuels
+1 Les communes présentent chaque année des comptes annuels.
+2 Le rapport de l'organe de révision est joint aux comptes annuels.
+3 Les comptes des entités intercommunales sont présentés pour information conjointement aux comptes annuels communaux.
+4 La délibération approuvant les comptes annuels doit indiquer :
+a) l’approbation des comptes annuels qui figurent dans leur intégralité en annexe de la délibération;
+b) les soldes du compte de résultats à 2 niveaux;
+c) les soldes du compte des investissements;
+d) le total du bilan;
+e) l'ouverture des crédits budgétaires supplémentaires pour les comptes de charge présentant des dépassements.
+Art. 21 Bilan
+1 Le bilan reflète la situation financière de l'entité. Il présente les actifs en regard des passifs.
+2 Les actifs comprennent le patrimoine financier et le patrimoine administratif.
+3 Les passifs sont répartis en capitaux de tiers et capital propre.
+Art. 22 Patrimoine administratif et patrimoine financier
+1 Le patrimoine administratif est composé des actifs détenus par les communes pour l'accomplissement direct des tâches publiques.
+2 Le patrimoine financier est composé des actifs détenus par les communes pour en retirer des revenus ou pour valoriser le capital et qui peuvent être aliénés sans porter préjudice à
+l'accomplissement des tâches publiques.
+Art. 23 Compte de résultats
+Le compte de résultats indique, à un premier niveau, le résultat opérationnel (comprenant le résultat provenant des activités d'exploitation et le résultat provenant de financements) et, à
+un deuxième niveau, le résultat extraordinaire, avec l’excédent de charges ou de revenus respectifs, ainsi que le résultat total qui modifie le capital propre.
+Art. 24 Contenu du compte de résultats
+Le contenu du compte de résultats comprend les natures fixées par le plan comptable MCH2.
+Art. 25 Compte des investissements
+1 Un investissement est une dépense destinée à des biens dont l’existence et l’usage doivent être garantis pendant une certaine durée, soit :
+a) sous l'angle quantitatif, par une mise à disposition ou par un accroissement substantiel d'un équipement;
+b) sous l'angle qualitatif, par une sensible augmentation de la durée d'existence d'un bien, liée à l'accroissement de sa valeur.
+2 Le compte des investissements reflète les mouvements du patrimoine administratif.
+3 Le compte des investissements présente les dépenses d'investissement en regard des recettes d'investissement.
+Art. 26 Contenu du compte des investissements
+1 Le compte des investissements comprend les natures fixées par le plan comptable MCH2.
+2 Le solde du compte des investissements (investissements nets) modifie l'actif du patrimoine administratif au bilan.
+3 Le compte des investissements constitue la base du calcul du flux de trésorerie provenant des investissements et des désinvestissements dans le tableau des flux de trésorerie.
+Art. 27 Tableau des flux de trésorerie
+1 Le tableau des flux de trésorerie renseigne sur l'origine et l’utilisation des fonds.
+2 Le tableau des flux de trésorerie présente par tranches détaillées le flux de trésorerie provenant des activités d’exploitation (compte de résultats), le flux de trésorerie provenant de
+l’activité d’investissement (compte des investissements) et le flux de trésorerie provenant de l’activité de financement.
+3 Le flux de trésorerie provenant des activités d'exploitation est établi selon la méthode indirecte.
+Art. 28 Annexe aux comptes annuels
+L’annexe aux comptes annuels :
+a) indique les règles régissant la présentation des comptes et justifie les dérogations à ces règles;
+b) offre une vue d'ensemble des principes relatifs à la présentation des comptes, y compris des principes les plus importants régissant l’établissement du bilan et l'évaluation (en
+particulier les méthodes et taux d’amortissement);
+c) contient l'état du capital propre;
+d) contient le tableau des provisions;
+e) contient le tableau des participations et des garanties;
+f) présente, dans un tableau des immobilisations, des informations détaillées sur les placements de capitaux;
+g) fournit des indications supplémentaires permettant d'apprécier l'état de la fortune et des revenus, les engagements et les risques financiers;
+h) fournit, pour les crédits d'engagement ouverts depuis plus de 5 ans et non encore clôturés, une explication sur leur maintien;
+i) justifie l’utilisation et les dépassements de crédits budgétaires.
+Art. 29 Etat du capital propre
+Le tableau des capitaux propres indique les causes du changement du capital propre.
+Art. 30 Tableau des provisions
+1 Toutes les provisions existantes doivent être indiquées dans le tableau des provisions.
+2 Les provisions doivent être classées par catégories.
+3 Le tableau des provisions comprend :
+a) une description du type de provision;
+b) une présentation de l'état de la provision en francs à la fin de l’année précédente;
+c) une présentation de l'état de la provision en francs à la fin de l’année en cours;
+d) un commentaire sur la variation de la provision.
+4 Les provisions peuvent être présentées par compte de 2 positions de fonction et de 2 positions de nature.
+Art. 31 Tableau des participations
+
+1 Les participations en capital, ainsi que les organisations que la commune influence de façon déterminante, doivent être inscrites dans le tableau des participations.
+2 Le tableau des participations indique pour chaque organisation :
+a) le nom et la forme juridique de l’organisation;
+b) les activités et les tâches publiques que l’organisation doit effectuer;
+c) l’ensemble du capital de l'organisation et la part que détient la commune;
+d) la valeur d’acquisition et la valeur comptable de la participation;
+e) les principaux autres détenteurs de participations;
+f) les participations que l'organisation détient en propre;
+g) les flux financiers pendant l’année de référence entre la commune et l'organisation et les prestations fournies par l’organisation;
+h) les risques spécifiques, y compris les engagements conditionnels et engagements de garantie de l'organisation;
+i) le bilan et le compte de résultats consolidés des derniers comptes annuels de l’organisation, avec indication sur les normes de présentation des comptes appliquées.
+Art. 32 Tableau des garanties
+1 Doivent être inscrites dans le tableau des garanties toutes les activités entraînant à l’avenir un engagement important de la commune. Le tableau des garanties présente notamment :
+a) les engagements conditionnels par lesquels la commune s'engage au profit de tiers, en particulier les cautionnements, les garanties et les garanties de déficit;
+b) d'autres états de fait ayant un caractère conditionnel, à condition qu'ils ne soient pas encore pris en considération en tant que provisions, tels que les peines conventionnelles,
+les dédits, etc.
+2 Le tableau des garanties indique pour chaque engagement :
+a) le nom du bénéficiaire ou du cocontractant;
+b) les propriétaires ou copropriétaires les plus importants de l’unité destinataire;
+c) la typologie du rapport juridique;
+d) les flux financiers pendant l’année de référence entre la commune et l'entité destinataire;
+e) les prestations couvertes par la garantie;
+f) selon l’étendue et la nature de la garantie, des données spécifiques supplémentaires sur l’entité destinataire ou le cocontractant.
+Art. 33 Tableau des immobilisations
+1 Le tableau des immobilisations répertorie tous les biens enregistrés dans la comptabilité des immobilisations listés à l'article 35. Pour chaque bien, il indique la somme des valeurs
+comptables des dépenses et des recettes, ainsi que les amortissements cumulés (agrégés avec les pertes de valeur cumulées) au début et à la fin de la période. La date de la
+délibération approuvant la dépense ainsi que le montant du crédit brut voté doivent également être indiqués.
+2 Les valeurs comptables brutes doivent tenir compte des mouvements suivants :
+a) entrées;
+b) sorties et aliénations;
+c) augmentations ou diminutions pendant la période qui résultent de retraitements, d’augmentations de valeur ou de pertes de valeur;
+d) amortissements;
+e) différences de change;
+f) autres mouvements.
+3 Les dépassements sur les crédits d'engagement doivent être indiqués et expliqués dans le tableau des immobilisations.
+
+Section 3 Tenue des comptes
+Art. 34 Définition
+La tenue des comptes est un enregistrement chronologique et systématique des transactions effectuées avec l’extérieur et des imputations internes.
+Art. 35 Comptabilité des immobilisations
+1 Les actifs (biens d'investissement) sont inscrits dans la comptabilité des immobilisations. Entrent exclusivement dans ces actifs :
+a) les biens du patrimoine administratif;
+b) les immobilisations corporelles du patrimoine financier (terrains et bâtiments).
+2 Des informations complémentaires (données d’inventaire, données de base, etc.) et l’historique des objets (par ex. réparations, maintenances, etc.) peuvent également être inscrits
+par objet dans la comptabilité des immobilisations.
+Art. 36 Imputations internes
+Les imputations internes sont des facturations créditées ou débitées entre les unités administratives d'une commune ou des répartitions de charges globales dans les fonctions
+concernées.
+
+Section 4 Etablissement du bilan, évaluation et amortissements
+Art. 37 Etablissement du bilan
+1 Les actifs du patrimoine financier et du patrimoine administratif sont portés au bilan.
+2 Les engagements sont portés au bilan lorsqu'ils entraînent vraisemblablement une sortie de fonds et que leur valeur peut être déterminée de manière fiable.
+3 Des provisions sont constituées en vue de couvrir des engagements existants dont la date d'exécution ou le montant des sorties de fonds qu'ils entraînent sont incertains.
+Art. 38 Evaluation du patrimoine financier
+1 Les immobilisations corporelles du patrimoine financier sont évaluées au coût d'acquisition lors de l'entrée au bilan. En l’absence d'un coût d'acquisition, l'établissement du bilan se fait
+à la juste valeur. Les évaluations s'effectuent en application de la méthode de la valeur de remplacement.
+2 Tous les 5 ans, les immobilisations corporelles du patrimoine financier doivent être réévaluées à la valeur vénale lors de la clôture du bilan. Cette réévaluation s'effectue en
+appliquant la méthode de la valeur de remplacement.
+3 Les placements financiers sont réévalués systématiquement chaque année.
+4 Les autres éléments du patrimoine financier sont portés au bilan à la valeur nominale.
+5 Si une diminution durable de la valeur est prévisible sur un poste du patrimoine financier, notamment en cas d'un crédit d'étude non suivi de réalisation ou de travaux de rénovation
+n'apportant pas de plus-value, la valeur portée au bilan est dépréciée.
+Art. 39 Seuil d'activation des investissements du patrimoine administratif
+1 Un investissement tel que défini à l'article 25 doit être inscrit à l'actif dans le patrimoine administratif, en transitant par le compte des investissements.
+2 Une dépense d'investissement jusqu'à 100 000 F pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
+réalisation d’installations de vidéosurveillance.
+Art. 40 Evaluation et amortissement du patrimoine administratif
+1 Les biens du patrimoine administratif sont inscrits au bilan au coût d'acquisition ou de production.
+2 En l’absence de coûts ou si aucun prix n’a été payé, la juste valeur est portée au bilan à titre de coût d'acquisition.
+3 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement.
+4 La première annuité d’amortissement doit être comptabilisée lors de la première année d'utilisation de l'investissement, sur la base du crédit net réel. L'année de début
+d'amortissement doit être estimée et mentionnée dans la délibération ouvrant le crédit d'engagement.
+5 La durée d’amortissement des actifs est basée sur leur durée d’utilisation fixée à l'alinéa 7. Les amortissements sont linéaires.
+6 Si une diminution durable de la valeur est prévisible sur un poste du patrimoine administratif, sa valeur nominale doit être dépréciée.
+7 L’amortissement des investissements du patrimoine administratif portés à l’actif du bilan doit être effectué dans les délais suivants :
+a) 40 ans pour les terrains non bâtis, soit les parcs publics, les cimetières et les forêts;
+b) 40 ans pour les ouvrages d'assainissement, les canalisations et les corrections des cours d'eau;
+c) 30 ans pour les travaux de génie civil, notamment les routes;
+d) 30 ans pour les bâtiments et les constructions neufs y compris la valeur du terrain ainsi que les rénovations lourdes;
+e) 15 ans pour les véhicules spéciaux;
+f) 10 ans pour les aménagements divers;
+g) 10 ans pour les rénovations légères du génie civil;
+h) 10 ans pour les installations fixes telles que les équipements et les installations techniques;
+i) 8 ans pour les biens meubles, les véhicules et les machines;
+j) 5 ans pour les immobilisations incorporelles telles que les brevets, les logiciels et les licences perpétuelles;
+k) 5 ans pour les planifications locales ou régionales ainsi que les frais de concours pour un secteur;
+l) 5 ans pour les subventions d'investissement versées à des entités privées;
+m) 4 ans pour les systèmes informatiques et de communication;
+n) 1 an pour les crédits d'étude non suivis de réalisation et les frais de concours liés à un objet non suivis de réalisation;
+
+o) les crédits d'étude suivis de réalisation et les frais de concours liés à un objet suivis de réalisation doivent être amortis avec le crédit principal correspondant;
+p) les subventions d'investissement versées à des entités publiques doivent être amorties par analogie selon les durées d'amortissement prévues aux lettres a à o;
+q) les prêts et les participations permanentes du patrimoine administratif ne sont amortissables que si la solvabilité des débiteurs ou le rendement l’exigent.
+Art. 41 Amortissements complémentaires du patrimoine administratif
+1 Des amortissements complémentaires sont possibles, à condition, soit qu’ils figurent au budget de fonctionnement et soient expressément mentionnés dans la délibération du conseil
+municipal approuvant le budget, soit qu'ils soient acceptés dans une délibération ouvrant un crédit budgétaire supplémentaire votée avant le 31 décembre de l'année en cours.
+2 Des amortissements complémentaires liés à la conjoncture et destinés à détériorer la clôture des comptes à des fins tactiques ne sont pas tolérés.
+3 Les amortissements complémentaires sont comptabilisés dans le compte de résultats sous la catégorie des charges extraordinaires.
+Art. 42 Préfinancements propres du patrimoine administratif
+Des préfinancements propres sont possibles, aux conditions cumulatives suivantes :
+a) soit ils figurent au budget de fonctionnement et sont expressément mentionnés dans la délibération du conseil municipal approuvant le budget, soit ils sont acceptés dans une
+délibération ouvrant un crédit budgétaire supplémentaire votée avant le 31 décembre;
+b) l'objet du préfinancement est clairement défini;
+c) l'attribution annuelle ne peut excéder une annuité d'amortissement;
+d) la dissolution des préfinancements est effectuée de la même manière que la durée d'utilité (soit en même temps que l'amortissement de l'investissement);
+e) ils ne peuvent être constitués que s'il n'y a pas de découvert du bilan et que si les amortissements sont couverts au terme de la durée d'utilité;
+f) l'attribution à un préfinancement ne peut pas être effectuée s'il y a un excédent de charges au budget ou aux comptes;
+g) si le projet d'investissement ne se réalise pas, le préfinancement doit être dissous aussitôt;
+h) il n'est pas possible de modifier l'affectation d'un préfinancement;
+i) aucun intérêt n'est dû sur les préfinancements propres.
+Art. 43 Evaluation des capitaux de tiers
+Les capitaux de tiers sont évalués à la valeur nominale.
+Art. 44 Evaluation des ducroires fiscaux et des recettes fiscales
+1 Les recettes fiscales sont comptabilisées selon le principe de la délimitation des impôts. A cet effet, le département des finances remet chaque année les résultats des recettes
+fiscales, des charges liées à la fiscalité et des créances fiscales qui doivent être intégralement enregistrées dans les comptes par les communes.
+2 La comptabilisation d'une provision sur les estimations fiscales est tolérée à condition qu'elle respecte les normes fixées par le département.
+3 Les ducroires sur les créances fiscales doivent respecter les normes fixées par le département.
+
+Section 5 Indicateurs financiers
+Art. 45 Indicateurs financiers
+1 La situation financière est présentée à l’aide des indicateurs financiers suivants :
+a) taux d'endettement net;
+b) degré d’autofinancement;
+c) part des charges d'intérêts;
+d) dette brute par rapport aux revenus;
+e) proportion des investissements;
+f) part du service de la dette;
+g) dette nette par habitant en francs;
+h) taux d’autofinancement.
+2 Le département est chargé de calculer ces indicateurs financiers.
+
+Chapitre V Budget, crédits budgétaires et plan d'investissement
+Section 1 Budget
+Art. 46 Présentation du budget
+1 Le budget suit la classification fonctionnelle et la classification par nature du plan comptable MCH2.
+2 Lors du vote par le conseil municipal, le budget doit être approuvé en présentant des rubriques à 2 positions de fonction et 2 positions de nature, au minimum.
+3 Le projet de budget comprend les postes du budget de l’année en cours et ceux des derniers comptes annuels; les différences importantes entre le budget en vigueur et le projet
+doivent être justifiées.
+Art. 47 Contenu
+1 Le budget comprend toutes les charges devant être approuvées et les revenus estimés dans le compte de résultats.
+2 Le budget fait l’objet d’un commentaire, notamment d’une explication sur les postes présentant des changements importants par rapport à l’année précédente.
+3 Le budget des entités intercommunales est présenté pour information conjointement au budget communal.
+
+Section 2 Crédits budgétaires
+Art. 48 Crédit budgétaire
 Définition
 
 Un crédit budgétaire est une autorisation annuelle d’utiliser, dans un but précis, un certain montant inscrit au budget de fonctionnement.
-Art. 28(2) Crédit supplémentaire
-Définition
-
+Art. 49 Crédit supplémentaire
 1 Si un crédit budgétaire est insuffisant pour remplir la tâche prévue, un crédit supplémentaire doit être demandé.
-2 L’article 29 demeure réservé.
-Art. 29(2) Dépassement du crédit budgétaire
-1 Si l’engagement d’une dépense, non prévue au budget de fonctionnement ou dépassant la somme budgétisée revêt un caractère d’urgence et est commandé par les intérêts de la
-commune, le conseil administratif, le maire ou un adjoint dans le cadre de ses fonctions déléguées au sens de l’article 44 de la loi, peut autoriser l’utilisation anticipée d’un crédit.
-2 Les charges liées qui doivent être engagées jusqu’à la décision du conseil municipal ne nécessitent pas de crédit supplémentaire; il en est de même pour toute charge découlant,
-durant la même année, d’un revenu correspondant.
-3 L’utilisation anticipée d’un crédit et les dépassements de crédits doivent être justifiés dans le compte annuel et approuvés par le conseil municipal.
-Art. 29A(20) Douzièmes provisionnels
+2 L’article 51 demeure réservé.
+Art. 50 Charges liées
+Une charge est considérée comme liée lorsqu'il n'existe aucune liberté d'action quant à son montant, au moment de son engagement ou à d'autres circonstances essentielles.
+Art. 51 Dépassement du crédit budgétaire
+1 Lorsqu’un crédit budgétaire est insuffisant, un crédit budgétaire supplémentaire doit, en principe, être demandé avant de pouvoir engager des dépenses supplémentaires.
+2 Selon les circonstances et l’importance du dépassement, une information doit être faite au conseil municipal ou à la commission concernée. Dans ce cas, une demande de crédit
+budgétaire supplémentaire est présentée au moment du bouclement des comptes annuels.
+3 Un dépassement est considéré comme important notamment dès qu'il atteint 5% de la ligne budgétaire.
+4 Les charges liées qui doivent être engagées jusqu’à la décision du conseil municipal ne nécessitent pas de crédit supplémentaire.
+5 L’utilisation anticipée d’un crédit et les dépassements de crédits doivent être justifiés dans les comptes annuels et approuvés par le conseil municipal.
+
+Section 3 Plan d’investissement
+Art. 52 Présentation
+1 Le plan d’investissement doit être établi chaque année et présenté au conseil municipal en même temps que le budget; il n’est pas soumis au vote.
+2 Le plan d'investissement suit la classification fonctionnelle et la classification par nature du plan comptable MCH2 édité par le département.
+3 Il comprend :
+a) les tranches de dépenses et de recettes de l’année à valoir sur les crédits d’engagement du patrimoine administratif déjà votés par le conseil municipal selon le principe du
+produit brut;
+b) les tranches de dépenses et de recettes de l’année à valoir sur les crédits d’engagement du patrimoine administratif à voter par le conseil municipal selon le principe du produit
+brut;
+c) le mode de financement, c’est-à-dire l'insuffisance ou l'excédent de financement des investissements nets.
+Art. 53 Transmission au département
+Le plan d’investissement est transmis au département pour information.
+
+Section 4 Douzièmes provisionnels
+
+Art. 54 Douzièmes provisionnels
 1 Lorsque le budget de fonctionnement n’est pas approuvé par le conseil municipal avant le 31 décembre, les charges de fonctionnement sont engagées sur la base et en proportion
 des montants figurant au budget de l'année précédente.
 2 L’ensemble des natures budgétaires constitue le périmètre d’application des douzièmes provisionnels, à l’exception :
@@ -164,230 +364,114 @@ e) des intérêts financiers;
 f) des autres charges découlant de l’application des normes comptables.
 3 Les crédits supplémentaires de l’année précédente sont ajoutés aux crédits budgétaires de l’année pour toutes les natures du périmètre d’application.
 4 Les dépassements de budgets attribués sous forme de douzièmes provisionnels doivent faire l'objet d'une autorisation du conseil municipal ou de la commission des finances.
-Art. 29B(20) Exécution budgétaire sous le régime des douzièmes provisionnels
+Art. 55 Exécution budgétaire sous le régime des douzièmes provisionnels
 1 Le conseil administratif ou le maire peut engager les montants relevant de l’accomplissement de son activité ordinaire en respectant les budgets mensuels provisoires prévus.
 2 Tout dépassement des budgets attribués sous forme de douzièmes provisionnels doit faire l’objet d’une autorisation de crédit supplémentaire, en application du présent règlement.
-Art. 29C(20) Vote du budget
-
+Art. 56 Vote du budget
 1 Le vote du budget par le conseil municipal rend caduc le budget temporaire construit sur le principe des douzièmes provisionnels.
 2 Les crédits supplémentaires octroyés sont annulés à la fin de la période des douzièmes provisionnels.
 
-Section 3(2) Crédit d’engagement
-Art. 30(2) Définition
-1 Un crédit d’engagement est une autorisation d’investir dans un but précis un montant fixé qui ne figure pas au budget de fonctionnement.
-2 Un crédit d’engagement doit être demandé pour toute dépense d’investissement excédant 100 000 F pour un seul objet, notamment pour :
-a) les dépenses pour l’achat, la réalisation et l’amélioration de biens du patrimoine administratif;
-b) les prestations fournies par l’administration communale pour la création et l’amélioration de tels biens;
-c) l’octroi de subventions uniques pour l’achat, la création et l’amélioration de ces biens par des tiers;
-d) l’octroi de prêts et l’acquisition de participations dans le cadre de l’accomplissement de tâches publiques;
-e) les transferts du patrimoine financier dans le patrimoine administratif.
-3 Un investissement est une dépense destinée à des biens dont l’existence et l’usage doivent être garantis pendant une certaine durée.
-4 Une dépense d’investissement jusqu’à 100 000 F pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
-réalisation d’installation de vidéosurveillance.(14)
-5 Un crédit doit également être demandé au conseil municipal pour tout placement du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi qui donne la compétence au
-conseil administratif, au maire après consultation de ses adjoints ou à un adjoint dans le cadre de ses fonctions déléguées, d’opérer des placements financiers.
-Art. 31(2) Montant brut
-1 Le crédit d’engagement doit être voté sous la forme d’un montant brut.
+Chapitre VI Crédits d'engagement
+Art. 57 Définition
+1 Un crédit d’engagement doit être demandé pour toute dépense d’investissement, l'article 39, alinéa 2, du présent règlement demeurant réservé.
+2 Un crédit doit également être demandé au conseil municipal pour tout placement du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi.
+3 Sont visés par l'article 48, lettre j, de la loi les placements financiers opérés sous les formes suivantes :
+a) montants en espèces;
+b) créances libellées en un montant fixe en francs suisses, notamment des avoirs sur compte de chèque postal ou en banque;
+c) bons de caisse ou obligations d'emprunts suisses;
+d) lettres de gage suisses;
+e) reconnaissances de dettes auprès d'autres collectivités publiques en Suisse.
+4 La délibération portant sur les placements du patrimoine financier peut spécifier les modalités de gestion et de valorisation à mettre en œuvre par l'exécutif.
+5 Les biens qui ne sont plus utilisés à des fins d'utilité publique sont transférés du patrimoine administratif au patrimoine financier à leur valeur comptable, par une délibération du conseil
+municipal.
+6 Les transferts d'éléments du patrimoine financier dans le patrimoine administratif s'effectuent à la valeur comptable, par le biais d'une délibération du conseil municipal.
+Art. 58 Montant brut
+1 Le crédit d’engagement doit être voté sous la forme d’un montant brut de la dépense.
 2 Les subventions et participations de tiers éventuelles doivent être indiquées avec l’estimation de leur montant.
-3 Le crédit net à charge de la commune doit être mentionné dans la délibération.
-Art. 32(2) Exposé des motifs et mode de financement
-Tout crédit d’engagement fait l’objet d’un exposé des motifs indiquant son but et le mode de financement.
-Art. 33(2) Crédit complémentaire
-Définition
-
-1 Lorsqu’un crédit d’engagement est insuffisant, un crédit complémentaire doit, en principe, être demandé avant de pouvoir engager des dépenses supplémentaires; selon les
-circonstances et l’importance du crédit, une information peut être faite au conseil municipal ou à la commission concernée.
-2 Dans ce cas, une demande de crédit complémentaire est présentée au moment du bouclement du crédit d’engagement.
-Art. 34(2) Amortissement
-1 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement. (19)
-2 La durée d’amortissement des actifs est fixée en fonction de leur dépréciation effective ou selon leur durée d’utilisation. (8)
-3 Un crédit d’engagement en cours doit être amorti selon la méthode linéaire sur la base du crédit net voté, pour autant que les annuités ne dépassent pas le montant total engagé à la
-fin de l’exercice concerné.(8)
-4 L’amortissement doit être réajusté dès que le crédit est bouclé, sur les annuités restant à courir.
-5 En règle générale, la première annuité d’amortissement doit être inscrite au budget qui suit le vote du crédit d’engagement.
-6 L’amortissement des investissements portés à l’actif du bilan doit être effectué dans les délais suivants :
-a) 50 ans, soit 2% par an pour les réalisations majeures, telles que les parcs publics à l’exception des terrains de réserve, les cimetières et les ouvrages d’art et assimilés y
-compris la valeur du terrain;
-b) 30 ans, soit 3,33% par an pour les réalisations importantes, telles que les bâtiments et constructions neufs y compris la valeur du terrain, les écoles, les rénovations lourdes
-(gros oeuvre, toiture), les ouvrages d’assainissement, les aménagements et réaménagements routiers importants;
-c) 20 ans, soit 5% par an pour les autres réalisations, telles que les aménagements de parcelles, les autres rénovations de bâtiments et les aménagements routiers de surface
-(pistes cyclables, chemins piétonniers, etc.);
-d) 10 ans, soit 10% par an pour les installations fixes, telles que les équipements, les installations techniques et les aménagements divers;
-e) 10 ans, soit 10% par an pour les véhicules lourds, tels que les camions, les véhicules spéciaux et les remorques;
-f) 8 ans, soit 12,5% par an pour le mobilier, ainsi que pour les infrastructures informatiques lourdes;
-g) 5 ans, soit 20% par an pour les machines, le matériel et les véhicules;
-h) 5 ans, soit 20% par an pour les subventions d’investissements à des entités privées;
-i) 4 ans, soit 25% par an pour les équipements informatiques ou bureautiques;
-j) de 1 à 5 ans pour les cas exceptionnels concernant des crédits d’études non suivis de réalisation; (8)
-k) les subventions d'investissement versées à des entités publiques doivent être amorties par analogie selon les durées d'amortissement prévues aux lettres a à j. (17)
-7 Les autres amortissements sur les avoirs au bilan doivent également répondre aux prescriptions suivantes :
-a) les prêts et participations permanentes du patrimoine administratif ne sont amortissables que si la solvabilité des débiteurs ou le rendement l’exigent;
-b) des amortissements complémentaires restent possibles, à condition qu’ils figurent au budget de fonctionnement et soient expressément mentionnés dans la délibération du
-conseil municipal approuvant le budget.(8)
-c) un préfinancement est possible pour un investissement clairement identifié, à condition qu’il figure au budget de fonctionnement et soit expressément mentionné dans la
-délibération du conseil municipal approuvant le budget.(8)
-8 L’amortissement du découvert éventuel au bilan doit être effectué dans le délai de 5 ans au plus. (4)
-9 Les cas particuliers non prévus par le présent règlement sont réglés conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et ses dispositions
-d’exécution.(19)
-Art. 35(2) Bouclement
-1 Un crédit d’engagement doit être bouclé immédiatement après l’achèvement d’un projet.
-2 Un crédit d’engagement est périmé dès que son but est atteint ou qu’il est devenu sans objet.
-3 Le crédit d’engagement est soumis à la même procédure d’examen et d’approbation que le compte annuel communal.
-Art. 36(2) Rescriptions, avances et bons de caisse
+3 Le montant net de la dépense à charge de la commune doit être mentionné dans la délibération.
+Art. 59 But et mode de financement
+La délibération ouvrant un crédit d’engagement doit faire mention du but de celui-ci et de son mode de financement dans le dispositif.
+Art. 60 Crédit complémentaire
+1 Lorsqu’un crédit d’engagement est insuffisant, un crédit complémentaire doit être demandé avant de pouvoir engager des dépenses supplémentaires.
+2 Selon les circonstances et l’importance du dépassement, le crédit complémentaire peut être appouvé par le conseil municipal au moment du bouclement du crédit d’engagement si
+une information a été faite au préalable au conseil municipal ou à la commission concernée.
+3 Un crédit d'engagement est considéré comme dépassé lorsque le montant brut voté de la dépense est inférieur au montant brut de la dépense effective.
+4 Un dépassement est considéré comme important notamment dès qu'il atteint 10% du crédit brut voté.
+Art. 61 Bouclement
+1 Un crédit d’engagement est périmé dès que son but est atteint ou qu’il est devenu sans objet.
+2 Un crédit d’engagement doit être bouclé après l’achèvement d’un projet mais au plus tard au moment du bouclement des comptes.
+3 Tout crédit qui n'est pas bouclé dans un délai de 5 ans à compter de son ouverture doit faire l'objet d'une justification figurant dans l'annexe aux comptes annuels.
+Art. 62 Emprunts
 Pour permettre la réalisation de projets financés par des crédits d’engagement, le conseil administratif, le maire après consultation de ses adjoints ou un adjoint dans le cadre de ses
-fonctions déléguées, peut émettre à titre provisoire auprès d’établissements de crédits, des emprunts à court terme à concurrence des crédits votés.
+fonctions déléguées, peuvent émettre à titre provisoire auprès d’établissements de crédits, des emprunts à court terme à concurrence des crédits votés, pour autant que le conseil
+municipal ait approuvé le recours à l'emprunt en application de l'article 30, alinéa 1, lettre g, de la loi.
 
-Section 4(2) Plan d’investissement
-Art. 37(2) Présentation
-1 Le plan d’investissement doit être établi chaque année et présenté au conseil municipal en même temps que le budget de fonctionnement; il n’est pas soumis au vote.
-2 Il comprend :
-a) les tranches de dépenses et de recettes de l’année à valoir sur les crédits d’engagement du patrimoine administratif déjà votés par le conseil municipal selon le principe du
-produit brut;
-b) les tranches de dépenses et de recettes de l’année à valoir sur les crédits d’engagement du patrimoine administratif à voter par le conseil municipal selon le principe du produit
-brut;
-c) le mode de financement.
-Art. 38(2) Transmission au département
-Le plan d’investissement est transmis au département, après approbation de son mode de financement par le conseil municipal; le département en prend acte.
-
-Section 5(2) Comptes
-Art. 39(2) Définition
-1 Le compte administratif comprend le compte de fonctionnement et le compte d’investissement.
-
-2 Le compte administratif a la même structure que le budget; il est soumis par analogie aux mêmes principes.
-3 Le compte administratif comprend les chiffres du budget et ceux des comptes de l’exercice précédent.
-4 Les différences importantes par rapport au budget de fonctionnement doivent être justifiées.
-5 Les comptes sont commentés dans le rapport financier annuel.
-Art. 40(2) Bouclement des comptes
-Le département élabore à l’intention des communes les directives relatives au bouclement des comptes.
-Art. 41(2) Informations des départements concernés
-Le département des finances, (5) de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au
-bouclement des comptes.
-Art. 42(2) Comptes tenus par le département des finances (5)
-1 Le département des finances (5) tient les comptes relatifs aux opérations financières que les communes effectuent avec l’Etat de Genève.
-2 En fin d’exercice un relevé des comptes communaux et des avances consenties par l’Etat est envoyé aux communes.
-Art. 43(2) Comptes communaux
-Contenu
-
-Les comptes communaux se composent :
-a) du compte administratif;
-b) du bilan;
-c) des modes de financement;
-d) des engagements conditionnels;
-e) des tableaux demandés par le département;
-f) des comptes des groupements intercommunaux présentés pour information conjointement aux comptes communaux. (4)
-Art. 44(2) Forme de la comptabilité
-1 La comptabilité de la commune comprend notamment :
-a) un journal en partie double consignant chronologiquement toutes les opérations comptables;
-b) des comptes classés conformément à l’article 24, alinéa 1;
-c) tous les livres, registres, fichiers, pièces et autres supports nécessaires à la tenue et à la vérification de la comptabilité.
-2 Ces documents sont conservés et classés dans les archives communales.
-Art. 45(2) Compte de fonctionnement
-Contenu
-
-Le compte de fonctionnement comprend :
-a) les charges et revenus d’un exercice;
-b) l’amortissement économique des investissements;
-c) les attributions et les prélèvements aux financements spéciaux;
-d) les imputations internes;
-e) le solde du compte de fonctionnement qui modifie exclusivement la fortune nette ou le découvert.
-Art. 46(2) Compte d’investissement
-Contenu
-
-1 Le compte d’investissement comprend les opérations financières ou comptables qui créent ou modifient le patrimoine administratif.
-2 La durée d’utilisation des biens propres et des objets subventionnés s’étend sur plusieurs années.
-3 Le compte fait apparaître l’investissement brut, l’investissement net, l’autofinancement ainsi que l’insuffisance ou l’excédent de financement.
-Art. 47(2) Bilan
-Définition
-
-1 Le bilan contient les actifs et les passifs, soit les patrimoines, les engagements, ainsi que la fortune nette ou le découvert.
-2 Il est établi au 31 décembre de chaque année et présenté selon le plan comptable par nature.
-Art. 48(2) Actif du bilan
-1 L’actif se compose des patrimoines financier et administratif, des avances aux financements spéciaux ainsi que d’un éventuel découvert.
-2 Le patrimoine financier comprend les valeurs qui peuvent être aliénées sans nuire à l’exécution de tâches publiques.
-3 Le patrimoine administratif comprend les valeurs indispensables à l’accomplissement de tâches publiques.
-Art. 49(2) Passif du bilan
-Le passif est constitué par les fonds de tiers, les engagements envers les financements spéciaux et éventuellement par la fortune nette.
-Art. 50(2) Transmission au département
-Après avoir été approuvés par le conseil municipal, le rapport financier et les tableaux demandés par le département lui sont transmis avec le compte administratif et le bilan.
-Art. 51(17)
-
-Section 6(2) Plan financier
-Art. 52(2) Présentation
-1 Un plan financier doit, en principe, être établi périodiquement et communiqué au conseil municipal à titre d’information.
-2 L’établissement d’un plan financier est obligatoire pour les communes qui présentent un budget comportant un excédent de charges, selon l’article 98 (21) de la loi. (4)
-3 Dans ce cas, le plan financier est transmis pour approbation au département. (4)
-Art. 53(2) Plan financier
-Contenu
-
-1 Le plan financier contient notamment :
-a) une vue d’ensemble sur les charges et les revenus du compte de fonctionnement;
-b) une récapitulation des investissements;
-c) une estimation des besoins financiers et des possibilités de financement;
-d) une vue d’ensemble sur l’évolution du patrimoine et de l’endettement.
-2 Pour les communes qui présentent un budget comportant un excédent de charges, selon l’article 98 (21) de la loi, le plan financier doit en outre démontrer un retour à l’équilibre
-budgétaire dans un délai de 4 ans.(4)
-3 Pour les communes visées à l’alinéa 2 du présent article et dont le budget de fonctionnement excède 500 millions de francs, le Conseil d’Etat peut proroger le délai de retour à
-l’équilibre budgétaire de 4 ans au plus.(6)
-
-Chapitre V(2) Dispositions sur le contrôle
-Section 1(2) Contrôle interne
-Art. 54(2) Signature collective à deux
+Chapitre VII Dispositions sur le contrôle
+Art. 63 Signature collective à deux
 1 Les ordres relatifs aux opérations financières que la commune effectue auprès des établissements dans lesquels elle détient un compte doivent comporter la signature collective à
 deux.
-2 La liste des personnes autorisées à signer collectivement à deux, sur laquelle figure un modèle de signatures, est adressée au département.
+2 La liste des personnes autorisées à signer collectivement à deux, sur laquelle figure un modèle de signatures, est adressée au département pour information ainsi qu'au département
+des finances dans le cadre de la tenue des comptes.
 
-Section 2(2) Contrôle par le conseil municipal
-Art. 55(2) Commission des finances
-1 Au début de chaque période administrative, le conseil municipal nomme, en principe, une commission des finances dont les compétences sont les suivantes :
-a) le budget;
-b) les crédits supplémentaires;
-c) les crédits d’engagement et les crédits complémentaires;
-d) les comptes.
+Section 1 Contrôles par le conseil municipal
+Art. 64 Commission des finances
+1 Au début de chaque période législative, le conseil municipal nomme une commission des finances dont les compétences sont les suivantes :
+a) l'examen du budget;
+b) l'examen des crédits supplémentaires;
+c) l'examen des crédits d’engagement et des crédits complémentaires;
+d) l'examen des comptes annuels.
 2 La commission a accès à toutes les pièces nécessaires à l’exercice du contrôle, à l’exception des documents relatifs aux salaires.
 3 La commission propose au conseil municipal l’approbation ou le refus des délibérations portant sur les objets mentionnés à l’alinéa 1.
 
-Section 3(2) Contrôle fiduciaire
-Art. 56(2) Organe de contrôle
-1 Le conseil administratif ou le maire désigne un organe de contrôle fiduciaire, soit :
-a) le service du contrôle financier de la Ville de Genève, pour les comptes de la Ville de Genève;
-b) les membres de l’un des groupes affiliés à la Chambre suisse des sociétés fiduciaires et des experts-comptables, ainsi que les membres de l’Association suisse des expertscomptables universitaires;
-c) les fiduciaires ou les personnes qui, au vu de leurs activités antérieures dans le domaine de la révision des comptabilités communales, sont autorisées par le département à
-fonctionner comme organe de contrôle fiduciaire.(12)
-2 Le conseil administratif ou le maire doit fournir à l’organe de contrôle fiduciaire, sur demande, tout renseignement ou document nécessaire à l’accomplissement de ses tâches.
-3 L’organe de contrôle fiduciaire établit à l’intention du conseil municipal le rapport de révision qui doit lui être transmis.
-Art. 57(2) Directives pour le contrôle fiduciaire
-Le département élabore des directives de contrôle à l’intention des organes de contrôle fiduciaire.
-Art. 58(2) Transmission au département
-Le conseil administratif ou le maire transmet au département le rapport de l’organe de contrôle fiduciaire.
-Art. 59(2) Remarques de l’organe de contrôle fiduciaire
-1 Si, lors de ses vérifications, l’organe de contrôle fiduciaire constate des irrégularités, il invite le conseil administratif ou le maire à régulariser la situation dans un délai approprié.
-2 Si ce délai n’est pas observé, l’organe de contrôle fiduciaire doit en informer le département.
-Art. 60(2) Opérations délictueuses
-Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
-département.
-Art. 61(2) Contrôle par le département
-Le contrôle effectué par le département, conformément à l’article 94 (21), alinéa 4, de la loi, est facturé annuellement aux communes.
-
-Section 4(2) Contrôles par le département
-Art. 62(2) Contenu du contrôle
+Section 2 Contrôles par le département
+Art. 65 Contenu du contrôle
 1 Le département est compétent pour contrôler si les charges, les dépenses et les placements du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi, sont couverts par le
-budget de fonctionnement ou par des crédits d’engagement votés par le conseil municipal.
+budget ou par des crédits d’engagement votés par le conseil municipal.
 2 Le département peut procéder à des contrôles comptables dans les communes.
-Art. 63(2) Constat d’irrégularité
-Si le département constate une irrégularité dans la gestion ou la tenue des comptes d’une commune, il informe immédiatement le conseil administratif ou le maire et, le cas échéant, la
-fiduciaire par un rapport écrit.
-Art. 64(2) Délai
+Art. 66 Constat d’irrégularité
+Si le département constate une irrégularité dans la gestion ou la tenue des comptes d’une commune, il informe immédiatement le conseil administratif ou le maire et, le cas échéant,
+l'entreprise de révision par un rapport écrit.
+Art. 67 Délai
 Le département impartit au conseil administratif ou au maire un délai pour régulariser la situation.
-Art. 65(2) Décision du Conseil d’Etat
+
+Art. 68 Décision du Conseil d’Etat
 Si, à l’échéance de ce délai, la régularisation n’est pas intervenue, le département informe le Conseil d’Etat qui prend les mesures légales appropriées.
 
-Chapitre VI(2) Dispositions finales et transitoires
-Art. 66(2) Clause abrogatoire
-Sont abrogés :
-a) le règlement sur l’orthographe officielle des noms des communes, du 3 juin 1902;
-b) le règlement relatif à la tenue et au contrôle de la comptabilité des communes à l’exception de la Ville de Genève, du 2 octobre 1954.
-Art. 67(2) Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 1985.
+Section 3 Contrôles par les entreprises de révision
+Art. 69 Organe de révision
+1 Le conseil administratif ou le maire doit fournir à l’entreprise de révision, sur demande, tout renseignement ou document nécessaire à l’accomplissement de ses tâches.
+2 L'entreprise de révision établit à l’intention du conseil municipal le rapport de révision qui doit lui être transmis.
+3 La reconnaissance « MCH2 » au sens de l'article 126 de la loi est obtenue par la participation annuelle à une formation continue reconnue par le département.
+Art. 70 Contenu du rapport
+L'entreprise de révision établit un rapport basé sur un contrôle ordinaire conformément à l'article 728b, alinéa 1, du code des obligations comprenant notamment :
+a) les conclusions dont l’opinion d’audit signée proposant l’approbation ou non des comptes annuels dans leur intégralité avec ou sans réserves;
+b) une copie des comptes annuels de la commune dans leur intégralité sur lesquels s’est basé le contrôle de l'entreprise de révision.
+Art. 71 Contrôle
+1 Le contrôle effectué par une entreprise de révision a pour but d’exprimer une opinion permettant de s’assurer que la comptabilité et les états financiers sont conformes aux
+prescriptions de la loi et du présent règlement, ainsi qu’au référentiel comptable MCH2.
+2 L'entreprise de révision atteste qu'il existe un système de contrôle interne qui comprend également la gestion de la taxe professionnelle communale.
+3 Les critères de contrôle sont définis par les normes et pratiques professionnelles en vigueur, en particulier les Normes d’audit suisses (NAS) et le Manuel suisse d’audit (MSA).
+Art. 72 Transmission au département
+L'entreprise de révision doit transmettre un exemplaire de son rapport de révision au département au plus tard le 15 mai. Ce délai est fixé au 30 septembre pour les communes de plus
+de 50 000 habitants.
+Art. 73 Opérations délictueuses
+Si l'entreprise de révision découvre des opérations délictueuses, au sens du droit pénal, elle l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
+département.
+
+Chapitre VIII Statistique financière
+Art. 74 Publication
+Le département publie une statistique financière sur les comptes annuels des communes genevoises basée sur le plan comptable MCH2 édité par le département.
+Art. 75 Structure
+La statistique financière destinée à la Confédération est établie par le département selon le plan comptable MCH2 édité par le département.
+
+Chapitre IX Dispositions finales et transitoires
+Art. 76 Clause abrogatoire
+Le règlement d’application de la loi sur l’administration des communes, du 31 octobre 1984, est abrogé.
+Art. 77 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 2018.
+Art. 78 Dispositions transitoires
+1 Les dispositions du présent règlement sont applicables au budget 2018.
+2 Les dispositions du présent règlement ne sont pas applicables aux comptes annuels 2017.
 
 RSG
 
@@ -397,96 +481,17 @@ B 6 05.01
 
 R d’application de la loi sur l’administration des communes
 
-Date
-d'adoption
+Date d'adoption
 
-Entrée en
-vigueur
+Entrée en vigueur
 
-31.10.1984
+26.04.2017
 
-01.01.1985
+01.01.2018
 
-16.07.1986
-25.10.1989
-
-01.08.1986
-01.01.1990
-
-20.12.1989
-05.05.1993
-
-30.12.1989
-22.05.1993
-
-22.12.1993
-08.12.1997
-22.04.1998
-22.12.1999
-
-01.01.1994
-18.12.1997
-30.04.1998
-01.01.2000
-
-03.12.2001
-26.02.2003
-28.02.2006
-20.12.2006
-18.05.2010
-21.12.2011
-11.01.2012
-03.09.2012
-08.05.2013
-15.05.2014
-20.08.2014
-02.12.2015
-15.02.2016
-29.06.2016
 26.07.2017
 
-03.12.2001
-06.03.2003
-28.02.2006
-01.06.2007
-18.05.2010
-29.12.2011
-18.01.2012
-03.09.2012
-15.05.2013
-15.05.2014
-27.08.2014
-09.12.2015
-15.02.2016
-06.07.2016
 05.08.2017
 
 Modifications :
-1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
-2. n. : section 1 du chap. IV, section 2 du chap. IV, 22, 25-26, 29, section 3 du chap. IV, section 4 du chap. IV (37-38), section 5 du chap. IV (39-51), section 6 du
-chap. IV (52-53),
-(d. : chap. V (34-35) >> chap. VI (66-67) ) chap. V (section 1-4, 54-65);
-n.t. : 18-21, 23-24, 27-28, 30-36
-3. n.t. : dénomination du département (1/1)
-4. n. : 34/7-8, 52/2-3, 53/2;
-n.t. : 24/5, 34/6, 43/f
-5. n.t. : dénomination du département (1/1, 23 note, 23/1, 41, 42 note, 42/1)
-6. n. : 53/3
-7. a. : 7/3
-8. n. : 34/c, 34/9;
-n.t. : 34/1-3, 34/6, 34/7b
-9. n. : 1/3-5
-10. n. : 23/3; n.t. : 23 (note); a. : 1/3-5
-11. n.t. : rectification selon 7C/1, B 2 05 (1)
-12. a. : 56/1c (d. : 56/1d >> 56/1c)
-13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-14. n.t. : 30/4
-15. n. : 1/3
-16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-17. n. : 34/6k; a. : 26, 51
-18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-19. n.t. : 34/1, 34/9
-20. n. : 29A, 29B, 29C
-21. n.t. : rectification selon 7C/1, B 2 05 (52/2, 53/2, 61)
-22. n. : 1/3c, 1/3d, 1/3e, 1/3f, 1/3g, 1/3h
-23. n. : 1/3i, 6A
+1. n. : 1/3i, 6A
