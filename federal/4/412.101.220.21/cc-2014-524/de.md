@@ -4,27 +4,25 @@ sr: "412.101.220.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/524"
 title: "Verordnung des SBFI vom 19. August 2014 über die berufliche Grundbildung Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20150901/de/xml/fedlex-data-admin-ch-eli-cc-2014-524-20150901-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2014-524-20180101-de-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.21
 
-Verordnung des SBFI<br>über die berufliche Grundbildung <br>Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 19. August 2014 (Stand am 1. September 2015)
+vom 19. August 2014 (Stand am 1. Januar 2018)
 
-| 37005 | Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ |
+| 37005 | Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ Technologue en production chimique et pharmaceutique CFC Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC |
 |---|---|
-|  | Technologue en production chimique et pharmaceutique CFC |
-|  | Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG), <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Verordnung 5 vom 28. September 2007[^3] <br>zum Arbeitsgesetz (Jugendarbeitsschutzverordnung ArGV 5)
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
 
@@ -103,34 +101,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup>
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-
-- a. Arbeiten mit gesundheitsgefährdenden biologischen Agenzien, namentlich Mikroorganismen der Gruppen 3 und 4 nach der Verordnung vom 25. August 1999[^4] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen;
-- b. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- c. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-- d. Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen verbunden sind, namentlich Arbeiten bei Überdruck;
-- e.
-  Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 2005[^5] versehen sind:
-  - 1. Ernste Gefahr irreversiblen Schadens (R39),
-  - 2. Sensibilisierung durch Einatmen möglich (Bezeichnung «S» gemäss der Liste «Grenzwerte am Arbeitsplatz»; R42),
-  - 3. Sensibilisierung durch Hautkontakt möglich (Bezeichnung «S» gemäss der Liste «Grenzwerte am Arbeitsplatz»; R43),
-  - 4. Kann Krebs erzeugen (Bezeichnung «K» gemäss der Liste «Grenzwerte am Arbeitsplatz»; R40, R45),
-  - 5. Kann vererbbare Schäden verursachen (R46),
-  - 6. Gefahr ernster Gesundheitsschäden bei längerer Exposition (R48),
-  - 7. Kann die Fortpflanzungsfähigkeit beeinträchtigen (R60),
-  - 8. Kann das Kind im Mutterleib schädigen (R61);
-
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten <br>und Unterrichtssprache
 
@@ -152,7 +133,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | Total Lektionen Berufskenntnisse | 500 | 340 | 160 | **1000** |
 | b. Allgemeinbildung | 120 | 120 | 120 | 360 |
 | c. Sport | 80 | 60 | 40 | 180 |
-| Total Lektionen | 700 | 520 | 320 | **1540** |
+| Total Lektionen | 700 | 520 | 320 | 1540 |
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
@@ -210,12 +191,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden;
 
-<sup>3</sup>
-
-Dem Bildungsplan angefügt sind:
-
-- a. das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung (mit Angabe der Bezugsquelle);
-- b. die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -297,7 +273,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 | Position | Beschreibung | Gewichtung |
 |---|---|---|
-| 1 | Ausführung und Resultat der Arbeit[^7] | 70 % |
+| 1 | Ausführung und Resultat der Arbeit[^8] | 70 % |
 | 2 | Dokumentation | 10 % |
 | 3 | Präsentation | 10 % |
 | 4 | Fachgespräch | 10 % |
@@ -312,7 +288,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3. | Konfigurieren und Reparieren von Anlagen und Apparaten | 60 Min. |  | 25 % |
 | 4. | Durchführen von chemischen, biotechnologischen und pharmatechnologischen Prozessen | 90 Min. |  | 40 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -433,7 +409,7 @@ Träger für die überbetrieblichen Kurse sind:
 
 ###### Art. 25 Aufhebung anderer Erlasse
 
-<sup>1</sup> Die Verordnung des SBFI vom 15. Dezember 2005[^9] über die berufliche Grundbildung Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 15. Dezember 2005[^10] über die berufliche Grundbildung Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Chemie- und Pharmatechnologin EFZ/ Chemie und Pharmatechnologe EFZ vom 15. Dezember 2005 wird widerrufen.
 
@@ -452,9 +428,10 @@ Träger für die überbetrieblichen Kurse sind:
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 832.321
-[^5]: AS 2005 2721
+[^4]: Fassung gemäss Ziff. I 14 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 14 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: Fassung vom 30. Juni 2015
-[^8]: SR 412.101.241
-[^9]: AS 2006 205
+[^7]: Fassung gemäss Ziff. III 3 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^8]: Fassung vom 30. Juni 2015
+[^9]: SR 412.101.241
+[^10]: AS 2006 205
