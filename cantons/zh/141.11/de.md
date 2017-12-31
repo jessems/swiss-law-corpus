@@ -1,429 +1,366 @@
 ---
 jurisdiction: "ZH"
 number: "141.11"
-title: "Bürgerrechtsverordnung"
+title: "Kantonale Bürgerrechtsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/141.11-087.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/141.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22298"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Bürgerrechtsverordnung (BüV)[^1]
+Kantonale Bürgerrechtsverordnung (KBüV)
 
-(vom 25. Oktober 1978)[^2]
+(vom 23. August 2017)[^1][^2]
 
-Der Regierungsrat beschliesst:
+Der Regierungsrat,
 
-# A. Einbürgerung von Schweizerinnen und Schweizern[^3]
+gestützt auf § 31 des Gesetzes über das Bürgerrecht vom 6. Juni 1926[^3],
 
-###### § 1[^3] Gesuch – a. Form
+beschliesst:
 
-<sup>1</sup> Verlangt eine Person mit Schweizer Bürgerrecht die Einbürgerung in einer Zürcher Gemeinde, reicht sie der Gemeinde ein schriftliches Gesuch ein. Ein Ehepaar oder ein Paar in eingetragener Partnerschaft kann das Gesuch gemeinsam einreichen.
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-<sup>2</sup> Kinder, die unter der elterlichen Sorge der gesuchstellenden Person stehen, sind in das Gesuch einzubeziehen. Ausnahmen sind zu begründen. Übt die gesuchstellende Person die elterliche Sorge nicht allein aus, reicht sie die schriftliche Zustimmungserklärung der anderen sorgeberechtigten Person ein. Stimmt diese der Einbürgerung nicht zu oder fehlt ihre Zustimmungserklärung, entscheidet die Behörde.
+###### § 1 Gegenstand
 
-<sup>3</sup> Für Personen, die unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden, und für Bevormundete reicht die gesetzliche Vertreterin oder der gesetzliche Vertreter bzw. die vorsorgebeauftragte Person das Einbürgerungsgesuch ein. Urteilsfähige Personen haben das Gesuch mitzuunterzeichnen.
+<sup>1</sup> Diese Verordnung regelt den Erwerb und den Verlust des Kantonsbürgerrechts und des Gemeindebürgerrechts
 
-###### § 2[^3] b. Beilagen
+- a. von Ausländerinnen und Ausländern, die im ordentlichen Verfahren gemäss dem Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (BüG)[^4] eingebürgert werden,
+- b. von Schweizerinnen und Schweizern.
 
-Dem Gesuch sind beizulegen:
+<sup>2</sup> Sie regelt das Verfahren der erleichterten Einbürgerung, soweit der Kanton dafür zuständig ist.
 
-- a. zum Nachweis des Personenstands
-  - 1. von ledigen Personen ohne Nachkommen: Personenstandsausweis (nicht älter als sechs Monate),
-  - 2. von andern Personen: Familien- bzw. Partnerschaftsausweis (nicht älter als sechs Monate),
-  - 3. von geschiedenen oder gerichtlich getrennten Personen, die mit ihren minderjährigen Kindern eingebürgert werden wollen: zusätzlich das Scheidungs- oder Trennungsurteil (Dispositiv) mit Rechtskraftbescheinigung,
-- b. Strafregisterauszug für Personen, die das 18. Altersjahr vollendet haben,
-- c. detaillierte Auszüge aus dem Betreibungsregister für die letzten fünf Jahre für Personen, die das 16. Altersjahr vollendet haben,
-- d. Bescheinigungen des Gemeindesteueramtes über die Erfüllung der steuerlichen Verpflichtungen für die letzten fünf Jahre,
-- e. [^4] Erklärung, ob auf das bisherige Bürgerrecht verzichtet wird.
+###### § 2 Aufsicht
 
-###### § 3[^3] Voraussetzungen – a. Allgemein
+<sup>1</sup> Kantonale Aufsichtsbehörde ist die Direktion der Justiz und des Innern.
 
-<sup>1</sup> Eine Person mit Schweizer Bürgerrecht wird ins Gemeindebürgerrecht aufgenommen, wenn sie
+<sup>2</sup> Die Voraussetzungen und Massnahmen der Aufsicht sowie die Kostentragung richten sich nach den §§ 167–169 des Gemeindegesetzes vom 20. April 2015 (GG)[^5].
 
-- a. seit mindestens zwei Jahren in der Gemeinde wohnt,
-- b. für sich und ihre Familie aufzukommen vermag und
-- c. die Rechtsordnung beachtet.
+###### § 3 Datenbekanntgabe
 
-<sup>2</sup> Ist die gesuchstellende Person bei der Einreichung des Einbürgerungsgesuchs zwischen 16 und 25 Jahre alt, genügen neben den übrigen Voraussetzungen zwei Jahre Wohnsitz im Kanton.
+Die Bekanntgabe von Personendaten zwischen den Behörden richtet sich nach Art. 45 BüG.
 
-###### § 4 b. Wohnsitz
+# 2. Abschnitt: Ordentliche Einbürgerung von Ausländerinnen und Ausländern
 
-<sup>1</sup> Wohnen im Sinne dieser Verordnung bedeutet ständiger, auf die Dauer hin angelegter Aufenthalt in Übereinstimmung mit den polizeilichen Vorschriften. Vorübergehende Abwesenheit bewirkt keine Unterbrechung.[^5]
+## A. Einbürgerungsvoraussetzungen
 
-<sup>2</sup> Die Wohndauer muss bei der Gesuchstellung erfüllt sein. Sie muss bis zum Entscheid fortbestehen, wenn dies für die gesuchstellende Person nicht unzumutbar ist. Diese darf zur Zeit des Entscheides jedoch nicht im Ausland wohnen.[^3]
+###### § 4 Grundsatz
 
-###### § 5[^3] c. Wirtschaftliche Erhaltungsfähigkeit
+Ausländerinnen und Ausländer erhalten auf Gesuch das Kantons- und das Gemeindebürgerrecht, wenn sie die Voraussetzungen für die Erteilung der Einbürgerungsbewilligung des Bundes und die zusätzlichen Voraussetzungen des kantonalen Rechts erfüllen.
 
-<sup>1</sup> Die gesuchstellende Person muss in der Lage sein, für sich und ihre Familie aufzukommen.
+###### § 5 Aufenthaltsdauer in der Gemeinde oder im Kanton
 
-<sup>2</sup> Diese Voraussetzung ist erfüllt, wenn
+<sup>1</sup> Die Bewerberin oder der Bewerber muss im Zeitpunkt der Gesuchstellung nachweisen, dass sie oder er sich seit zwei Jahren in der Gemeinde aufhält.
 
-- a. Lebenskosten und Unterhaltsverpflichtungen der gesuchstellenden Person im Zeitpunkt der Einreichung des Gesuchs und auf absehbare Zeit durch Einkommen, Vermögen und Rechtsansprüche gegen Dritte gedeckt sind,
-- b. das Betreibungsregister für den Zeitraum von fünf Jahren vor Einreichung des Gesuchs bis zum Abschluss des Einbürgerungsverfahrens in der Gemeinde keine der folgenden Einträge aufweist:
-  - 1. Verlustscheine,
-  - 2. Betreibungen von öffentlich-rechtlichen Körperschaften,
-  - 3. Betreibungen wegen ausstehenden Krankenkassenprämien,
-- c. die Verpflichtungen gegenüber den Steuerbehörden während des Zeitraums gemäss lit. b erfüllt wurden.
+<sup>2</sup> Ist die Bewerberin oder der Bewerber im Zeitpunkt der Gesuchstellung zwischen 16 und 25 Jahre alt, genügen zwei Jahre Aufenthalt im Kanton, wenn sie oder er
 
-###### § 6[^3] d. Beachtung der Rechtsordnung
+- a. in der Schweiz geboren ist,
+- b. nicht in der Schweiz geboren ist, jedoch während mindestens fünf Jahren den Unterricht auf Volks- oder Mittelschulstufe in einer Landessprache besucht hat.
 
-<sup>1</sup> Die gesuchstellende Person muss die schweizerische Rechtsordnung beachten.
+###### § 6 Kantonale Integrationskriterien – a. Vertrautsein mit den hiesigen Verhältnissen
 
-<sup>2</sup> Bei Erwachsenen ist diese Voraussetzung erfüllt, wenn
+<sup>1</sup> Die Bewerberin oder der Bewerber gilt als mit den hiesigen Verhältnissen vertraut, wenn sie oder er zusätzlich zu den Voraussetzungen gemäss Art. 2 Abs. 1 der Verordnung vom 17. Juni 2016 über das Schweizer Bürgerrecht (BüV)[^6] über Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse im Kanton und in der Gemeinde verfügt.
 
-- a. der Strafregisterauszug für Privatpersonen keinen Eintrag aufweist,
-- b. kein Strafverfahren hängig ist.
+<sup>2</sup> Der Nachweis der Grundkenntnisse gemäss Abs. 1 gilt als erbracht, wenn die Bewerberin oder der Bewerber
 
-<sup>3</sup> Bei Jugendlichen ist diese Voraussetzung erfüllt, wenn
+- a. während mindestens fünf Jahren die obligatorische Schule in der Schweiz besucht hat oder
+- b. eine Ausbildung auf Sekundarstufe II oder Tertiärstufe in der Schweiz abgeschlossen hat.
 
-- a. Strafen gemäss dem Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz) vom 20. Juni 2003[^6] vollzogen sind,
-- b. Schutzmassnahmen gemäss Jugendstrafgesetz aufgehoben sind,
-- c. kein Strafverfahren hängig ist.
+###### § 7 b. Erfüllung von Zahlungsverpflichtungen
 
-###### § 7 e. Ausnahmen
+Die Einbürgerung setzt voraus, dass die Bewerberin oder der Bewerber wichtige öffentlich-rechtliche und privatrechtliche Zahlungsverpflichtungen erfüllt. Diese Voraussetzung ist nicht erfüllt, wenn
 
-Auf die Erfüllung dieser Voraussetzungen kann im Einzelfall ganz oder teilweise verzichtet werden. Die Gemeinde kann diese Möglichkeit durch Verordnung einschränken oder ausschliessen.
+- a. das Betreibungsregister für den Zeitraum von fünf Jahren vor Einreichung des Gesuchs bis zum Abschluss des Einbürgerungsverfahrens in der Gemeinde Einträge über nicht bezahlte betriebene Forderungen aufweist,
+- b. Steuerschulden aus definitiven Schlussrechnungen bestehen, die im Zeitraum gemäss lit. a zugestellt wurden.
 
-###### § 8[^7]
+###### § 8 c. Besondere Anforderungen für Jugendliche
 
-###### § 9[^8] Abklärungen
+Bei Jugendlichen ist zusätzlich zu den Anforderungen gemäss Art. 4 Abs. 2–5 BüV erforderlich, dass
 
-Die gesuchstellende Person hat den Nachweis für die Erfüllung der Voraussetzungen zu erbringen, soweit es ihr zuzumuten ist. Die Behörden ergänzen die Akten von Amtes wegen. Die Abklärungen dürfen nicht weiter gehen, als es sachlich erforderlich ist.
+- a. allfällige Strafen gemäss dem Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz)[^7] vollzogen sind,
+- b. allfällige Schutzmassnahmen gemäss Jugendstrafgesetz aufgehoben sind.
 
-###### § 10[^7]
+###### § 9 d. Sprachnachweis
 
-###### § 11[^3] Veröffentlichung der Gesuche
+<sup>1</sup> Die Bewerberin oder der Bewerber muss Kompetenzen in deutscher Sprache gemäss Art. 6 Abs. 1 BüV nachweisen.
 
-<sup>1</sup> Die Gemeinden können festlegen, dass Bürgerrechtsgesuche innert 20 Tagen seit Eingang des Gesuchs veröffentlicht werden.
+<sup>2</sup> Der Nachweis für die Sprachkompetenzen gilt als erbracht, wenn die Bewerberin oder der Bewerber
 
-<sup>2</sup> Sie können festlegen, dass jede Person innert 30 Tagen seit der Veröffentlichung eine schriftliche Eingabe zum Gesuch einreichen kann. Diese Person hat keine Parteistellung.
+- a. Deutsch als Muttersprache spricht und schreibt,
+- b. während mindestens fünf Jahren die obligatorische Schule in deutscher Sprache besucht hat,
+- c. eine Ausbildung auf Sekundarstufe II oder Tertiärstufe in deutscher Sprache abgeschlossen hat oder
+- d. über einen Sprachnachweis verfügt, der die Sprachkompetenzen nach Abs. 1 bescheinigt und der sich auf einen Sprachtest abstützt, der den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren entspricht.
 
-###### § 12[^3] Zuständigkeit
+<sup>3</sup> Bewerberinnen oder Bewerber, die nicht über einen Sprachnachweis gemäss Abs. 2 verfügen, müssen den kantonalen Deutschtest im Einbürgerungsverfahren (KDE) bestehen.
 
-<sup>1</sup> Die Gemeindeordnung regelt, welches der folgenden Organe für die Erteilung des Gemeindebürgerrechts zuständig ist:
+<sup>4</sup> Das Gemeindeamt sorgt für die Weiterentwicklung und Qualitätssicherung des KDE und regelt die Durchführung des Tests.
 
-- a. Gemeindeversammlung,
-- b. Grosser Gemeinderat,
-- c. Gemeinderat,
-- d. Bürgerrechtskommission.
+<sup>5</sup> Der KDE darf nur von Prüfungsexpertinnen und -experten durchgeführt werden, die folgende Voraussetzungen erfüllen:
 
-<sup>2</sup> Besteht eine Pflicht zur Aufnahme der gesuchstellenden Person gemäss § 21 des Gemeindegesetzes vom 6. Juni 1926[^9], ist der Gemeinderat oder die Bürgerrechtskommission zuständig.
+- a. Zertifikat der Stufe 1 des Schweizerischen Verbands für Weiterbildung für Zweitsprachkursleitende oder eine gleichwertige Qualifikation im Sinne des Sprachförderungskonzeptes fide des Bundes, und
+- b. vier Jahre Unterrichtspraxis in Deutsch als Zweitsprache für Erwachsene im Umfang von mindestens 300 Stunden.
 
-###### § 13[^7]
+## B. Einbürgerungsverfahren
 
-###### § 14[^3] Sistierung
+###### § 10 Eintrag im Zivilstandsregister
 
-Sind einzelne Voraussetzungen für die Einbürgerung nicht oder nur unvollständig gegeben, ist aber ihre Erfüllung in nützlicher Frist zu erwarten, so stellt die zuständige Behörde das Verfahren einstweilen ein, unter Fristansetzung an die gesuchstellende Person zur Erfüllung bestimmter Auflagen.
+Wer nicht im Zivilstandsregister erfasst ist, muss vor Einreichung des Einbürgerungsgesuchs seinen Personenstand beim Zivilstandsamt registrieren lassen.
 
-###### § 15 Form der Entscheide
+###### § 11 Gesuch
 
-Für die Form der Entscheide und die Rechtsmittelbelehrung gilt das Verwaltungsrechtspflegegesetz[^10].
+<sup>1</sup> Bewerberinnen und Bewerber reichen das Einbürgerungsgesuch beim Gemeindeamt ein.
 
-###### § 16 Kantonsbürgerrecht
+<sup>2</sup> Für jede vom Gesuch erfasste Person sind folgende Unterlagen beizulegen:
 
-Mit dem Gemeindebürgerrecht erwirbt der Angehörige eines andern Kantons ohne weiteres das zürcherische Kantonsbürgerrecht.
+- a. Dokument des Zivilstandsamtes über den Personenstand,
+- b. Fotokopie des Ausländerausweises und des ausländischen Passes,
+- c. Nachweis über die Aufenthaltsdauer gemäss Art. 9 Abs. 1 Bst. b BüG und § 5,
+- d. Erklärung über die Erfüllung der Einbürgerungsvoraussetzungen,
+- e. Auszug aus dem Betreibungsregister für den Nachweis gemäss § 7 lit. a für Personen, die das 16. Altersjahr vollendet haben,
+- f. Bescheinigung des Gemeindesteueramtes für den Nachweis gemäss § 7 lit. b,
+- g. Nachweis über die Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung gemäss Art. 7 Abs. 1 und 2 BüV,
+- h. Bescheinigung über Sozialhilfebezüge gemäss Art. 7 Abs. 3 BüV.
 
-###### § 17 Veröffentlichung der Entscheide
+###### § 12 Wohnsitzwechsel
 
-<sup>1</sup> Jede Einbürgerung wird im amtlichen Publikationsorgan der Gemeinde veröffentlicht.
+Zieht die Bewerberin oder der Bewerber während des Verfahrens in eine andere Gemeinde oder in einen anderen Kanton um, bleibt die mit dem Gesuch befasste Gemeinde bzw. das Gemeindeamt zuständig, wenn die Gemeinde die für die Einbürgerung notwendigen Abklärungen gemäss § 15 abgeschlossen hat.
 
-<sup>2</sup> Die Gemeinden geben bei der Veröffentlichung der Entscheide der Gemeinde über Einbürgerungen folgende Personendaten der gesuchstellenden Person bekannt:[^11]
+###### § 13 Sistierung des Verfahrens
+
+<sup>1</sup> Die zuständige Behörde kann das Verfahren sistieren, wenn einzelne Voraussetzungen für die Einbürgerung nicht erfüllt sind und sie deren Erfüllung in längstens einem Jahr erwartet. Sie hört die Bewerberin oder den Bewerber vorgängig an.
+
+<sup>2</sup> Sie verbindet die Sistierung mit Auflagen und setzt eine Frist zu deren Erfüllung.
+
+###### § 14 Prüfung durch das Gemeindeamt
+
+<sup>1</sup> Das Gemeindeamt prüft nach der Einreichung des Gesuchs, ob die Bewerberin oder der Bewerber
+
+- a. die Niederlassungsbewilligung besitzt (Art. 9 Abs. 1 Bst. a BüG),
+- b. die Anforderungen des Bundes (Art. 9 f. und 33 BüG) und des Kantons (§ 5) an den Aufenthalt erfüllt,
+- c. gesetzliche Vorschriften oder behördliche Verfügungen nicht erheblich oder wiederholt missachtet (Art. 4 Abs. 1 Bst. a BüV),
+- d. die Strafrechtsordnung beachtet (Art. 4 Abs. 2–5 BüV, § 8),
+- e. die Unterlagen vollständig eingereicht hat (§ 11 Abs. 2).
+
+<sup>2</sup> Sprechen Hinweise gegen die Erteilung des Bürgerrechts, führt das Gemeindeamt weitere Abklärungen durch. Es kann die Kantonspolizei oder die kommunalen Polizeien für die Sachverhaltsabklärung beiziehen.
+
+<sup>3</sup> Sind die Voraussetzungen von Abs. 1 erfüllt, überweist das Gemeindeamt das Einbürgerungsgesuch der Wohnsitzgemeinde.
+
+###### § 15 Prüfung durch die Gemeinde – a. Inhalt
+
+<sup>1</sup> Die Gemeinde prüft, ob die Bewerberin oder der Bewerber
+
+- a. über Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse in der Schweiz, im Kanton und in der Gemeinde verfügt (§ 6),
+- b. am sozialen und kulturellen Leben der Gesellschaft in der Schweiz teilnimmt (Art. 2 Abs. 1 Bst. b BüV),
+- c. Kontakte zu Schweizerinnen und Schweizern pflegt (Art. 2 Abs. 1 Bst. c BüV),
+- d. wichtige öffentlich-rechtliche oder privatrechtliche Verpflichtungen erfüllt (Art. 4 Abs. 1 Bst. b BüV, § 7),
+- e. die Werte der Bundesverfassung respektiert (Art. 5 BüV),
+- f. über Sprachkompetenzen gemäss § 9 verfügt,
+- g. am Wirtschaftsleben oder am Erwerb von Bildung teilnimmt (Art. 7 BüV),
+- h. die Integration von Familienmitgliedern fördert (Art. 8 BüV).
+
+<sup>2</sup> Die Gemeinde hält die Ergebnisse ihrer Erhebungen im Bericht gemäss den Bestimmungen des Bundesrechts fest.
+
+###### § 16 b. Prüfung der Grundkenntnisse
+
+<sup>1</sup> Die Gemeinde prüft die Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse in der Schweiz, im Kanton und in der Gemeinde von den Bewerberinnen oder Bewerbern, die nicht über einen Nachweis gemäss § 6 Abs. 2 verfügen,
+
+- a. im Rahmen eines Einbürgerungsgesprächs anhand einen standardisierten Fragebogens oder
+- b. durch einen Test.
+
+<sup>2</sup> Der Test muss anerkannten Qualitätskriterien genügen und die Anforderungen von Art. 2 Abs. 2 BüV erfüllen.
+
+<sup>3</sup> Die Gemeinde informiert die Bewerberinnen oder Bewerber über die verlangten Kenntnisse und stellt ihnen geeignete Hilfsmittel für die Vorbereitung zur Verfügung.
+
+###### § 17 c. Prüfung der Sprachkompetenzen
+
+Die Gemeinden sind zuständig für die Durchführung des KDE. Sie können die Durchführung des KDE Testanbietern übertragen, die über ein schweizerisches Qualitätszertifikat für Weiterbildungsinstitutionen verfügen.
+
+###### § 18 d. Berücksichtigung der persönlichen Verhältnisse
+
+<sup>1</sup> Die Gemeinde berücksichtigt die Situation von Personen, welche die Integrationskriterien gemäss § 15 Abs. 1 lit. f und g aufgrund einer Behinderung, einer Krankheit oder anderer gewichtigen persönlichen Umständen nicht oder nur unter erschwerten Bedingungen erfüllen können, angemessen. Massgebend sind die Kriterien gemäss Art. 9 BüV.
+
+<sup>2</sup> Die Bewerberin oder der Bewerber weist nach, dass eine Situation gemäss Abs. 1 vorliegt. Sie oder er trägt die Kosten für diesen Nachweis.
+
+<sup>3</sup> Die Gemeinde kann die Bewerberin oder den Bewerber verpflichten, sich einer Begutachtung durch eine von ihr bezeichnete Fachperson zu unterziehen. Die Gemeinde trägt die Kosten.
+
+###### § 19 Gemeindebürgerrecht – a. Entscheid
+
+<sup>1</sup> Das in der Gemeindeordnung bezeichnete Organ entscheidet über die Erteilung des Gemeindebürgerrechts.
+
+<sup>2</sup> Für die Erteilung des Bürgerrechts an Personen, welche die Voraussetzungen gemäss § 21 des Gesetzes über das Bürgerrecht[^3] erfüllen, ist der Gemeindevorstand oder die Bürgerrechtskommission zuständig.
+
+<sup>3</sup> Ist die Gemeindeversammlung oder das Gemeindeparlament für die Erteilung des Gemeindebürgerrechts zuständig, stellt der Gemeindevorstand Antrag.
+
+<sup>4</sup> Will der Gemeindevorstand einen ablehnenden Antrag stellen, teilt er dies der Bewerberin oder dem Bewerber unter Angabe der Gründe mit. Er leitet den Antrag nur weiter, wenn die Bewerberin oder der Bewerber dies ausdrücklich verlangt.
+
+<sup>5</sup> Die Gemeinde teilt dem Gemeindeamt ihre Entscheide nach Eintritt der Rechtskraft mit.
+
+<sup>6</sup> Die Erteilung des Gemeindebürgerrechts steht unter dem Vorbehalt der Erteilung des Kantonsbürgerrechts und der Einbürgerungsbewilligung des Bundes.
+
+###### § 20 b. Veröffentlichung
+
+<sup>1</sup> Die Gemeinde veröffentlicht jede Einbürgerung in ihrem amtlichen Publikationsorgan.
+
+<sup>2</sup> Sie gibt folgende Personendaten der Bewerberin oder des Bewerbers bekannt:
 
 - a. Name und Vorname,
 - b. Geschlecht,
-- c. Bürgerorte oder Staatsangehörigkeiten,
+- c. bisherige Bürgerorte oder Staatsangehörigkeiten,
 - d. Geburtsjahr.
 
-###### § 18 Vollzug
+<sup>3</sup> Veröffentlicht die Gemeinde Personendaten der Bewerberin oder des Bewerbers im Internet, löscht sie diese, sobald über die Einbürgerung endgültig entschieden ist.
 
-<sup>1</sup> Nach Eintritt der Rechtskraft stellt der Gemeinderat der eingebürgerten Person eine Bescheinigung aus. Er teilt die Einbürgerung und das Datum ihrer Rechtskraft dem Zivilstandsamt mit.[^3]
+###### § 21 Kantonsbürgerrecht
 
-<sup>2</sup> Die Verzichterklärung gemäss § 2 Ziff. 4 wird an die frühere Heimatgemeinde weitergeleitet.[^5]
-
-# B. Ordentliche Einbürgerung von Ausländerinnen und Ausländern[^3]
-
-###### § 19[^3] Allgemeines
-
-Für die ordentliche Einbürgerung von Ausländerinnen und Ausländern gelten die Bestimmungen des ersten Abschnittes, mit den nachstehenden Änderungen und Ergänzungen.
-
-###### § 20[^8] Gesuch
-
-<sup>1</sup> Ausländische Personen richten zunächst auf einem Formular des Bundes ein Gesuch um Erteilung der eidgenössischen Einbürgerungsbewilligung an die Direktion der Justiz und des Innern.
-
-<sup>2</sup> Für jede vom Gesuch erfasste Person legen sie insbesondere folgende Unterlagen bei:[^3]
-
-- a. ausgefülltes Formular «Lebenslauf»,
-- b. Zivilstandsdokumente gemäss Richtlinien des Gemeindeamtes,
-- c. Wohnsitzzeugnisse über die nach kantonalem und Bundesrecht geforderte Dauer,
-- d. Fotokopie des Ausländerausweises,
-- e. Unterlagen gemäss § 2 lit. b–d.
-
-<sup>3</sup> Dieses Gesuch gilt auch als Begehren um Aufnahme in das Kantons- und Gemeindebürgerrecht.
-
-###### § 21[^3] Voraussetzungen – a. Allgemeines
-
-Die Erteilung des Kantons- und Gemeindebürgerrechts an Ausländerinnen und Ausländer setzt voraus, dass diese
-
-- a. die Voraussetzungen für die Einbürgerungsbewilligung des Bundes erfüllen,
-- b. die Voraussetzungen gemäss §§ 3–6 erfüllen,
-- c. zusätzliche Anforderungen der Wohnsitzgemeinde gemäss § 22 erfüllen.
-
-###### § 21a[^11] b. Integration
-
-Die gesuchstellende Person muss integriert sein. Sie erfüllt diese Voraussetzung, wenn sie
-
-- a. in die schweizerischen und örtlichen Verhältnisse eingegliedert ist,
-- b. mit den Verhältnissen und Lebensformen in der Schweiz, im Kanton und in der Gemeinde vertraut ist,
-- c. über angemessene mündliche und schriftliche Kenntnisse der deutschen Sprache verfügt,
-- d. über Grundkenntnisse der gesellschaftlichen und politischen Verhältnisse in der Schweiz, im Kanton und in der Gemeinde verfügt.
-
-###### § 21b[^11] c. Sprachkenntnisse
-
-Die gesuchstellende Person muss über Kenntnisse der deutschen Sprache gemäss den folgenden Niveaustufen des Gemeinsamen europäischen Referenzrahmens für Sprachen (GER) verfügen:
-
-- a. im mündlichen Ausdruck (Sprechen, Hörverstehen): Niveaustufe B1.1,
-- b. im schriftlichen Ausdruck: Niveaustufe A2.1,
-- c. im Lesen: die Niveaustufe A2.2.
-
-###### § 22 d. Anforderungen der Gemeinden
-
-<sup>1</sup> In der Schweiz geborene Ausländer sind, abgesehen vom Nachweis der Eignung und den Wohnsitzanforderungen des Bundes, gleich zu behandeln wie Schweizer Bürger. Dies gilt auch für nicht in der Schweiz geborene Ausländer zwischen 16 und 25 Jahren, sofern sie nachweisen können, dass sie in der Schweiz während mindestens fünf Jahren den Unterricht auf Volks- oder Mittelschulstufe in einer der Landessprachen besucht haben.[^12]
-
-<sup>2</sup> Bei den andern Ausländern mit Geburtsort im Ausland können die Gemeinden an die wirtschaftlichen Verhältnisse und die Dauer und die Art des Wohnsitzes strengere Anforderungen stellen.[^12]
-
-<sup>3</sup> Diese dürfen nicht den vollständigen Ausschluss bestimmter Gruppen von Gesuchstellern bewirken.[^5]
-
-<sup>4</sup> Die Wohnsitzanforderungen der Gemeinden dürfen nicht dazu führen, dass der Wohnsitz des Gesuchstellers in der Schweiz mehr als drei Jahre länger dauern muss, als es das Bundesrecht vorschreibt, es sei denn, dass die gesetzliche Mindestwohnsitzdauer von zwei Jahren in der Gemeinde noch nicht erfüllt ist.[^5]
-
-###### § 22a[^11] e. Ausnahmen
-
-<sup>1</sup> Bei der Beurteilung der Integration und der wirtschaftlichen Erhaltungsfähigkeit ist den Fähigkeiten der gesuchstellenden Person angemessen Rechnung zu tragen, wenn sie
-
-- a. unter einer körperlichen, geistigen oder psychischen Behinderung oder einer chronischen Krankheit leidet und
-- b. als Folge davon die Anforderungen nicht oder nur unter erschwerten Bedingungen erfüllen kann.
-
-<sup>2</sup> Bei der Beurteilung der Integration und der Sprachkenntnisse von Kindern, die das 16. Altersjahr noch nicht vollendet haben, ist dem Alter und Entwicklungsstand Rechnung zu tragen.
-
-§§ 23 und 24.[^7]
-
-###### § 25[^13]
-
-###### § 26 Verfahren – a. Abklärungen durch die Direktion
-
-<sup>1</sup> Die Direktion der Justiz und des Innern prüft, ob die gesuchstellende Person die Wohnsitzerfordernisse des Bundes erfüllt und die Rechtsordnung beachtet.[^3]
-
-<sup>2</sup> Dabei stützt sie sich
-
-- a. auf die eingereichten Unterlagen,
-- b. auf eigene Abklärungen und Registerauszüge, insbesondere über laufende Strafuntersuchungen gegen die gesuchstellende Person,
-- c. im Übrigen und soweit erforderlich auf Sachverhaltserhebungen durch die Kantonspolizei oder, mit Zustimmung des Gemeinderates, durch die Gemeindepolizei.
-
-<sup>3</sup> Sind die Voraussetzungen von Abs. 1 erfüllt, überweist die Direktion das Einbürgerungsgesuch der Wohnsitzgemeinde.
-
-<sup>4</sup> Sind die Voraussetzungen nicht erfüllt, weist die Direktion das Gesuch ab. Vorgängig gibt sie der gesuchstellenden Person Gelegenheit zu mündlicher oder schriftlicher Stellungnahme.[^3]
-
-###### § 27[^13]
-
-###### § 28[^3] b. Abklärungen durch die Gemeinde
-
-Die Gemeinde prüft, ob die gesuchstellende Person
-
-- a. integriert ist und über Sprachkenntnisse gemäss § 21 b verfügt,
-- b. für sich und ihre Familie aufkommen kann,
-- c. die Wohnsitzerfordernisse gemäss kantonalem Recht und allfällige kommunale Wohnsitzerfordernisse erfüllt.
-
-###### § 28a[^11] Sprachprüfung – a. Allgemeines
-
-Die gesuchstellende Person legt im Rahmen des Einbürgerungsverfahrens eine Sprachprüfung ab. Davon befreit sind Personen,
-
-- a. deren Muttersprache Deutsch ist,
-- b. die in der Schweiz während mindestens fünf Jahren den Unterricht auf Volksschulstufe oder Sekundarstufe II in deutscher Sprache besucht haben,
-- c. die über ein Sprachdiplom oder ein Ausbildungszeugnis verfügen, das deutsche Sprachkenntnisse gemäss den Anforderungen von § 21 b nachweist, oder
-- d. die zum Zeitpunkt der Einreichung des Gesuchs das 16. Altersjahr noch nicht vollendet haben.
-
-###### § 28b[^11] b. Anforderungen an die Prüfung
-
-<sup>1</sup> Die Sprachprüfung muss anerkannten Qualitätskriterien genügen und von Fachleuten durchgeführt werden. Diese müssen folgende Voraussetzungen erfüllen:
-
-- a. Zertifikat der Stufe 1 des Schweizerischen Verbands für Weiterbildung für Zweitsprachkursleitende oder eine gleichwertige Qualifikation im Sinne des Sprachförderungskonzeptes «fide» des Bundes und
-- b. vier Jahre Unterrichtspraxis in Deutsch als Zweitsprache für Erwachsene im Umfang von mindestens 300 Stunden.
-
-<sup>2</sup> Die Gemeinde kann die Durchführung der Sprachprüfung öffentlichen oder privaten Anbieterinnen oder Anbietern übertragen, die über ein schweizerisches Qualitätszertifikat für Weiterbildungsinstitutionen verfügen.
-
-<sup>3</sup> Der Kanton stellt den Gemeinden einen Test für die Prüfung der Sprachkenntnisse gemäss § 21 b zur Verfügung.
-
-###### § 28c[^11] c. Prüfungsbestätigung und Kosten
-
-<sup>1</sup> Über die abgelegte Sprachprüfung wird eine Bestätigung ausgestellt. Sie gibt über die Sprachkenntnisse im mündlichen und schriftlichen Bereich Auskunft.
-
-<sup>2</sup> Die gesuchstellende Person trägt die Kosten der Prüfung.
-
-###### § 29[^3] Antrag und Entscheid
-
-<sup>1</sup> Ist die Gemeindeversammlung oder der Grosse Gemeinderat für die Erteilung des Gemeindebürgerrechts zuständig, stellt der Gemeinderat Antrag.
-
-<sup>2</sup> Beabsichtigt der Gemeinderat, einen ablehnenden Antrag zu stellen, teilt er dies der gesuchstellenden Person unter Angabe der Gründe mit. Er leitet den Antrag nur weiter, wenn die gesuchstellende Person dies ausdrücklich verlangt.
-
-<sup>3</sup> Die Erteilung des kommunalen Bürgerrechts steht unter dem Vorbehalt der Erteilung des Kantonsbürgerrechts und der eidgenössischen Einbürgerungsbewilligung. § 29 a.23
-
-###### § 30[^3] Mitteilung
-
-Der Gemeinderat teilt der Direktion der Justiz und des Innern die Entscheide der Gemeinde mit unter Angabe des Eintritts der Rechtskraft.
-
-###### § 31[^3] c. Kantonsbürgerrecht, Vorbereitung
-
-Liegen Hinweise vor, die gegen die Erteilung des Kantonsbürgerrechts sprechen, führt die Direktion der Justiz und des Innern weitere Abklärungen durch. § 26 Abs. 2 gilt sinngemäss.
-
-###### § 32[^8] Zuständigkeit
-
-Die Direktion der Justiz und des Innern entscheidet, ob das Kantonsbürgerrecht erteilt oder verweigert wird.
-
-###### § 33[^3] Voraussetzungen
-
-<sup>1</sup> Das Kantonsbürgerrecht wird erteilt, wenn
+<sup>1</sup> Das Gemeindeamt erteilt das Kantonsbürgerrecht, wenn
 
 - a. das Gemeindebürgerrecht erteilt ist,
-- b. allfällige weitere Abklärungen der Direktion der Justiz und des Innern keine Ablehnungsgründe ergeben haben,
-- c. der Aufnahmebeschluss der Gemeinde sachlich vertretbar ist,
-- d. das Zivilstandsamt die Daten im Personenstandsregister erfasst hat und
-- e. die Abklärung beim kantonalen Migrationsamt ergibt, dass ein stabiler schweizerischer Wohnsitz gegeben ist.
+- b. die Voraussetzungen gemäss § 14 Abs. 1 erfüllt sind,
+- c. weitere Abklärungen des Gemeindeamtes gemäss § 14 Abs. 2 keine Ablehnungsgründe ergeben haben.
 
-<sup>2</sup> Keinen stabilen Wohnsitz haben gesuchstellende Personen, die
+<sup>2</sup> Die Erteilung des Kantonsbürgerrechts steht unter dem Vorbehalt der Erteilung der Einbürgerungsbewilligung des Bundes.
 
-- a. sich im Rahmen eines laufenden Asylverfahrens in der Schweiz aufhalten,
-- b. denen das Aufenthaltsrecht entzogen wurde,
-- c. die sich nur aufgrund eines Rechtsmittelverfahrens gegen den Entzug des Aufenthaltsrechts in der Schweiz aufhalten.
+<sup>3</sup> Nach Erteilung des Kantonsbürgerrechts stellt das Gemeindeamt dem Staatssekretariat für Migration Antrag auf Erteilung der Einbürgerungsbewilligung des Bundes.
 
-<sup>3</sup> Die Erteilung des Kantonsbürgerrechts steht unter dem Vorbehalt der Erteilung der eidgenössischen Einbürgerungsbewilligung.
+###### § 22 Kantonaler Einbürgerungsentscheid
 
-###### § 33a[^14] d. Eidgenössische Einbürgerungsbewilligung
+<sup>1</sup> Das Gemeindeamt trifft den Einbürgerungsentscheid gemäss Art. 14 BüG, wenn die Bewerberin oder der Bewerber die kantonalen und kommunalen Gebühren bezahlt hat.
 
-<sup>1</sup> Nach Erteilung des Kantonsbürgerrechts stellt die Direktion der Justiz und des Innern dem Eidgenössischen Justiz- und Polizeidepartement Antrag auf Erteilung der eidgenössischen Einbürgerungsbewilligung.
+<sup>2</sup> Sie teilt den Einbürgerungsentscheid der eingebürgerten Person, dem Gemeindevorstand, dem Zivilstandsamt, dem Migrationsamt, dem Amt für Militär und Zivilschutz sowie dem Eidgenössischen Justiz- und Polizeidepartement mit.
 
-<sup>2</sup> Verlangen die Bundesbehörden ergänzende Abklärungen, führt die Direktion Erhebungen nach § 26 Abs. 2 durch.
+# 3. Abschnitt: Einbürgerung von Schweizerinnen und Schweizern
 
-###### § 34[^3] e. Vollzug
+###### § 23 Einbürgerungsvoraussetzungen
 
-<sup>1</sup> Liegt die eidgenössische Einbürgerungsbewilligung vor und hat die gesuchstellende Person die kantonalen und kommunalen Gebühren bezahlt, stellt die Direktion der Justiz und des Innern die Rechtskraft der Kantons- und Gemeindebürgerrechtserteilung durch Verfügung fest.[^8]
+<sup>1</sup> Die Gemeinde nimmt Schweizer Bürgerinnen und Bürger auf Gesuch hin in ihr Bürgerrecht auf, wenn diese
 
-<sup>2</sup> Die Verfügung wird der eingebürgerten Person, dem Gemeinderat, dem Zivilstandsamt, dem Migrationsamt, dem Amt für Militär und Zivilschutz sowie dem Eidgenössischen Justiz- und Polizeidepartement mitgeteilt.
+- a. seit mindestens zwei Jahren in der Gemeinde Wohnsitz haben,
+- b. in der Lage sind, für sich und ihre Familie aufzukommen,
+- c. die Voraussetzungen gemäss § 7 erfüllen,
+- d. keinen Eintrag im Strafregisterauszug für Privatpersonen aufweisen.
 
-# C.[^3] Erleichterte Einbürgerung und Wiedereinbürgerung
+<sup>2</sup> Ist die Bewerberin oder der Bewerber zwischen 16 und 25 Jahre alt, genügen neben den übrigen Voraussetzungen zwei Jahre Wohnsitz im Kanton.
 
-###### § 35
+<sup>3</sup> Die Gemeinde kann im Einzelfall auf die Erfüllung der Voraussetzungen ganz oder teilweise verzichten.
 
-<sup>1</sup> Die Direktion der Justiz und des Innern prüft, ob die Anforderungen des Bundes und die Voraussetzungen der §§ 3–6 erfüllt sind. Sie stützt sich dabei auf Erhebungen gemäss § 26 Abs. 2.[^8]
+###### § 24 Einbürgerungsverfahren – a. Gesuch
 
-<sup>2</sup> Die Direktion der Justiz und des Innern informiert die Wohngemeinde über Einbürgerungsgesuche von ausländischen Ehegatten von Schweizerinnen und Schweizern. Die Wohngemeinde kann sich zur Integration der gesuchstellenden Person äussern.[^3]
+<sup>1</sup> Bewerberinnen und Bewerber reichen das Einbürgerungsgesuch bei der Gemeinde ein.
 
-# D.[^3] Bürgerrechtsentlassung
+<sup>2</sup> Für jede vom Gesuch erfasste Person sind folgende Unterlagen beizulegen:
 
-###### § 36 Zuständigkeit
+- a. Nachweis des Personenstands,
+- b. Strafregisterauszug für Personen, die das 18. Altersjahr vollendet haben,
+- c. Auszug aus dem Betreibungsregister für den Nachweis gemäss § 7 lit. a für Personen, die das 16. Altersjahr vollendet haben,
+- d. Bescheinigung des Gemeindesteueramtes für den Nachweis gemäss § 7 lit. b,
+- e. Erklärung, ob auf bisherige Bürgerrechte verzichtet wird.
 
-Soll lediglich ein zürcherisches Gemeindebürgerrecht aufgegeben werden, so ist der Gemeinderat für die Entlassung zuständig; wird gleichzeitig auf das Kantons- oder das Schweizer Bürgerrecht[^3] verzichtet, so entscheidet die Direktion der Justiz und des Innern[^8]
+###### § 25 b. Verfahren in der Gemeinde
 
-nach Anhörung der Gemeinde.
+§§ 13, 18, 19 Abs. 2 und 20 sind anwendbar.
 
-###### § 37 Gesuch – a. Einreichung
+###### § 26 c. Kantonsbürgerrecht
 
-Das Gesuch ist bei der entscheidenden Behörde einzureichen; falls die Entlassung aus dem Schweizer Bürgerrecht[^3] verlangt wird, jedoch beim Eidgenössischen Justiz- und Polizeidepartement.
+Mit dem Gemeindebürgerrecht erwirbt die Bürgerin oder der Bürger eines anderen Kantons auch das Bürgerrecht des Kantons Zürich.
 
-###### § 38[^3] b. Beilagen
+###### § 27 d. Vollzug
 
-Dem Entlassungsgesuch sind beizulegen:
+<sup>1</sup> Der Gemeindevorstand stellt der eingebürgerten Person nach Eintritt der Rechtskraft eine Bescheinigung aus. Er teilt die Einbürgerung und das Datum ihrer Rechtskraft dem Zivilstandsamt mit.
 
-- a. bei blossem Verzicht auf das Gemeinde- und das Kantonsbürgerrecht: Wohnsitzbescheinigung,
-- b. bei gleichzeitigem Verzicht auf das Schweizer Bürgerrecht: Nachweis des ausländischen Wohnsitzes und Nachweis über den Besitz oder den mit Sicherheit bevorstehenden Erwerb einer andern Staatsangehörigkeit.
+<sup>2</sup> Er leitet die Verzichterklärung gemäss § 24 Abs. 2 lit. e an die frühere Heimatgemeinde weiter.
 
-###### § 39 Voraussetzungen
+# 4. Abschnitt: Entlassung aus dem Bürgerrecht
 
-Aus einem Bürgerrecht wird nur entlassen, wer ein anderes Bürgerrecht gleicher Stufe oder die feste Zusicherung einer ausländischen Staatszugehörigkeit besitzt und nicht im Gebiet des Gemeinwesens wohnt, dessen Bürgerrecht er aufgeben will.
+###### § 28 Zuständige Behörde
 
-###### § 40[^3] Familie
+<sup>1</sup> Das Gemeindeamt entscheidet über Gesuche um
 
-Die Voraussetzungen müssen bei allen in die Entlassung einbezogenen Familienangehörigen erfüllt sein. § 1 gilt sinngemäss.
+- a. Entlassung aus dem Schweizer Bürgerrecht gemäss Art. 37 BüG,
+- b. Entlassung aus dem Kantonsbürgerrecht.
 
-###### § 40a[^7]
+<sup>2</sup> Der Gemeindevorstand entscheidet über Gesuche um Entlassung aus dem Gemeindebürgerrecht.
 
-###### § 41 Mitteilungen
+###### § 29 Einreichung des Gesuchs
 
-Die Mitteilungen im Sinne von §§ 18 und 34 erfolgen nach Rechtskraft des Entlassungsbeschlusses. Die Entlassung aus dem Schweizer Bürgerrecht[^3] wird dem Gesuchsteller durch Vermittlung des Eidgenössischen Justiz- und Polizeidepartementes mitgeteilt; die Rechtskraft tritt schon mit dieser Zustellung ein.
+<sup>1</sup> Das Gesuch ist bei der für die Entscheidung zuständigen Behörde einzureichen.
 
-###### § 42 Abgabe der Schriften
+<sup>2</sup> Dem Entlassungsgesuch sind beizulegen:
 
-Der Entlassene hat seine Ausweisschriften abzugeben oder berichtigen zu lassen.
+- a. bei Verzicht auf das Gemeinde- und Kantonsbürgerrecht: Wohnsitzbescheinigung und Nachweis des Personenstands,
+- b. bei gleichzeitigem Verzicht auf das Schweizer Bürgerrecht: Nachweis des ausländischen Wohnsitzes und Nachweis über den Besitz oder den mit Sicherheit bevorstehenden Erwerb einer anderen Staatsangehörigkeit.
 
-# E.[^3] Gebühren
+# 5. Abschnitt: Gebühren
 
-###### § 43[^15] Allgemeines – a. Festsetzung
+###### § 30 Kantonale Gebühr – a. Ausländerinnen und Ausländer
 
-<sup>1</sup> Entscheide in Bürgerrechtsangelegenheiten sind gebührenpflichtig. Die Gebühren dürfen höchstens die Verfahrenskosten decken.
+<sup>1</sup> Die Gebühr für die Aufnahme einer Ausländerin oder eines Ausländers in das Kantonsbürgerrecht beträgt Fr. 500.
 
-<sup>2</sup> Für mit eingebürgerte Kinder werden keine Gebühren erhoben.
+<sup>2</sup> Wer das 25. Altersjahr noch nicht zurückgelegt hat, bezahlt die halbe Gebühr.
 
-<sup>3</sup> Aus besonderen Gründen können die Gebühren ganz oder teilweise erlassen werden.
+###### § 31 b. Schweizerinnen und Schweizer
 
-<sup>4</sup> Für die Berechnung sind die Verhältnisse im Zeitpunkt der Gebührenfestsetzung massgebend.
+Die Aufnahme von Schweizerinnen und Schweizern in das Kantonsbürgerrecht und ihre Entlassung aus dem Kantonsbürgerrecht sind gebührenfrei.
 
-###### § 43a[^16]
+###### § 32 Gemeindegebühr – a. Gegenstand
 
-###### § 44 b. Bezug
+<sup>1</sup> Die Gemeinden regeln die Gebühren
 
-Die Gebühren werden mit dem Bürgerrechtsentscheid festgesetzt. Es kann verlangt werden, dass der ungefähre Betrag vor dem Entscheid hinterlegt wird. Andernfalls wird dem Bewerber nach dem gutheissenden Entscheid eine kurze Frist zur Zahlung angesetzt, unter der Androhung, dass der Entscheid bei Säumnis dahinfalle.
+- a. für die Erteilung des Gemeindebürgerrechts,
+- b. für den KDE gemäss § 9 Abs. 3 und den Test über die Grundkenntnisse gemäss § 16 Abs. 1 lit. b.
 
-###### § 45[^15] Gemeindegebühren – a. Grundsatz
+<sup>2</sup> Sie können die Gebühren für die Entlassung aus dem Gemeindebürgerrecht regeln.
 
-Die Gebühren für Bewerber, zu deren Aufnahme die Gemeinden verpflichtet sind, dürfen die Ansätze der §§ 47 und 48 nicht übersteigen.
+###### § 33 b. Kantonale Vorgaben
 
-###### § 46[^15] b. Ausnahmen
+<sup>1</sup> Erfüllt eine Bewerberin oder ein Bewerber die Voraussetzungen gemäss § 21 des Gesetzes über das Bürgerrecht[^3], darf die Gebühr für die Erteilung des Gemeindebürgerrechts Fr. 500 nicht übersteigen.
 
-<sup>1</sup> Die Gemeinden können diese Gebühren allgemein, für bestimmte Arten von Bewerbern oder im Einzelfall nach Ermessen herabsetzen oder erlassen.
+<sup>2</sup> Wer das 25. Altersjahr noch nicht zurückgelegt hat, bezahlt die halbe Gebühr.
 
-<sup>2</sup> Für alle Bewerber, die das 25. Altersjahr noch nicht zurückgelegt haben, sind angemessene Ermässigungen vorzusehen.
+###### § 34 Befreiung von der Gebühr
 
-###### § 47[^15] Kantonsgebühr – a. Grundsatz
+<sup>1</sup> Für minderjährige Kinder, die in die Einbürgerung oder die Entlassung aus dem Bürgerrecht der Eltern oder eines Elternteils einbezogen sind, erheben der Kanton und die Gemeinden keine Gebühr.
 
-Die Aufnahme von Schweizern ins Kantonsbürgerrecht ist gebührenfrei. Ausländer bezahlen eine Gebühr von Fr. 500 pro Person.
+<sup>2</sup> Aus besonderen Gründen können der Kanton und die Gemeinden die Gebühr ganz oder teilweise erlassen.
 
-###### § 48[^15] b. Ermässigung
+###### § 35 Abweisung oder Abschreibung des Gesuchs
 
-Ausländer, die das 25. Altersjahr noch nicht zurückgelegt haben, bezahlen die halbe Gebühr.
+<sup>1</sup> Weist das Gemeindeamt ein Gesuch ab oder schreibt es ein Gesuch wegen Rückzug oder Gegenstandslosigkeit ab, beträgt die Gebühr Fr. 200 pro Person.
 
-# F.[^3] Schluss- und Übergangsbestimmungen
+<sup>2</sup> Erfolgt der Rückzug des Gesuchs vor der Erteilung des Gemeindebürgerrechts, können das Gemeindeamt und die Gemeindebehörde auf die Erhebung einer Gebühr verzichten.
 
-###### § 49
+<sup>3</sup> Die Sistierung eines Gesuchs durch das Gemeindeamt oder die Gemeindebehörde ist gebührenfrei.
 
-Diese Verordnung tritt am 1. Januar 1979 in Kraft. Anordnungen in laufenden Verfahren unterstehen nach dem Inkrafttreten dem neuen Recht.
+###### § 36 Vorauszahlung
 
-###### § 50
+Kanton und Gemeinden können die Vorauszahlung der Gebühren verlangen. Wird diese nicht innert Frist geleistet, treten sie auf das Einbürgerungsgesuch nicht ein.
 
-Die Verordnung über das Gemeindebürgerrecht und das Landrecht vom 3. Juli 1926 wird auf diesen Zeitpunkt aufgehoben.
+# 6. Abschnitt: Erleichterte Einbürgerung von Ausländerinnen und Ausländern
 
-# Anhang[^16]
+###### § 37 Erhebungen durch die Polizei
 
-[^1]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 482; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^2]: OS 46, 912 und GS I, 133.
-[^3]: Fassung gemäss RRB vom 11. Juni 2014 (OS 69, 353; ABl 2014-06-27). In Kraft seit 1. Januar 2015.
-[^4]: Fassung gemäss RRB vom 4. Dezember 1991 (OS 51, 889). In Kraft seit 1. Januar 1992.
-[^5]: Fassung gemäss RRB vom 1. Dezember 1993 (OS 52, 585). In Kraft seit 1. Januar 1994.
-[^6]: SR 311.1.
-[^7]: Aufgehoben durch RRB vom 11. Juni 2014 (OS 69, 353; ABl 2014-06-27). In Kraft seit 1. Januar 2015.
-[^8]: Fassung gemäss RRB vom 11. August 1999 (OS 55, 369). In Kraft seit 1. September 1999.
-[^9]: LS 131.1.
-[^10]: LS 175.2.
-[^11]: Eingefügt durch RRB vom 11. Juni 2014 (OS 69, 353; ABl 2014-06-27). In Kraft seit 1. Januar 2015.
-[^12]: Fassung gemäss RRB vom 3. September 1997 (OS 54, 192). In Kraft seit 1. Dezember 1997.
-[^13]: Aufgehoben durch RRB vom 4. Dezember 1991 (OS 51, 889). In Kraft seit 1. Januar 1992.
-[^14]: Eingefügt durch RRB vom 11. August 1999 (OS 55, 369). In Kraft seit 1. September 1999.
-[^15]: Fassung gemäss RRB vom 29. Juni 2005 (OS 60, 266; ABl 2005, 824). In Kraft seit 1. Januar 2006.
-[^16]: Aufgehoben durch RRB vom 29. Juni 2005 (OS 60, 266; ABl 2005, 824). In Kraft seit 1. Januar 2006.
-[^17]: SR 210.
-[^18]: Eingefügt durch RRB vom 18. November 1987 (OS 50, 233). In Kraft seit 1. Januar 1988.
-[^19]: Fassung gemäss RRB vom 18. November 1987 (OS 50, 233). In Kraft seit 1. Januar 1988.
-[^20]: Eingefügt durch RRB vom 1. Dezember 1993 (OS 52, 585). In Kraft seit 1. Januar 1994.
-[^21]: Eingefügt durch RRB vom 3. September 1997 (OS 54, 192). In Kraft seit 1. Dezember 1997.
-[^22]: Fassung gemäss RRB vom 21. Juli 2004 (OS 59, 196). In Kraft seit 1. August 2004.
-[^23]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 597; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+<sup>1</sup> Bei Gesuchen um erleichterte Einbürgerung holt das Gemeindeamt von der Kantonspolizei oder den kommunalen Polizeien einen Bericht ein insbesondere über das Bestehen einer ehelichen Gemeinschaft gemäss Art. 10 BüV.
+
+<sup>2</sup> Bestehen Zweifel am Bestehen einer ehelichen Gemeinschaft, trifft das Gemeindeamt zusätzliche Erhebungen. Sie kann die Kantonspolizei oder die kommunalen Polizeien damit beauftragen.
+
+###### § 38 Erhebungen durch die Gemeinden
+
+<sup>1</sup> Das Gemeindeamt beauftragt die Gemeinde, in der die Bewerberin oder der Bewerber Wohnsitz hat, mit den erforderlichen Erhebungen.
+
+<sup>2</sup> Die Gemeinde hält die Ergebnisse ihrer Erhebungen im Bericht gemäss den Bestimmungen des Bundesrechts fest.
+
+<sup>3</sup> Die Gemeinde kann sich zum Gesuch um erleichterte Einbürgerung äussern.
+
+# 7. Abschnitt: Übergangsbestimmung
+
+###### § 39 Nichtrückwirkung
+
+Vor dem Inkrafttreten dieser Verordnung eingereichte Gesuche werden nach bisherigem Recht behandelt.
+
+[^1]: OS 72, 435; Begründung siehe ABl 2017-09-01.
+[^2]: Inkrafttreten: 1. Januar 2018.
+[^3]: LS 141.1.
+[^4]: SR 141.0.
+[^5]: LS 131.1.
+[^6]: SR 141.01.
+[^7]: SR 311.1.
