@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.200"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/5738/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/5740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1510"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EG ZPO)
-Vom 23. März 2010 (Stand 1. Juli 2015)
+Vom 23. März 2010 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung und Art. 3 der Schweizerischen
@@ -194,7 +194,15 @@ c) * als Rechtsmittelinstanz über Berufungen (Art. 308 ff. ZPO) und Beschwerden
 Einzelrichter am Zivilgericht zugewiesen ist,
 d)
 in Schiedssachen gemäss Art. 356 Abs. 1 lit. a und Abs. 2 lit. a ZPO.
-
+§ 11
+Einzelrichterin oder Einzelrichter
+1
+Ein hauptamtliches Mitglied des Zivilgerichts entscheidet als Einzelrichterin oder
+Einzelrichter über *
+a) * die im summarischen Verfahren zu entscheidenden Angelegenheiten und
+Streitigkeiten, für die in der Hauptsache das Zivilgericht gemäss § 10 lit. a zuständig ist,
+b)
+Massnahmen gemäss Art. 315 Abs. 2 und 5 sowie 325 Abs. 2 ZPO,
 1)
 2)
 3)
@@ -210,22 +218,13 @@ SR 0.211.230.01
 SR 211.222.32
 
 221.200
-
-§ 11
-Einzelrichterin oder Einzelrichter
-Ein hauptamtliches Mitglied des Zivilgerichts entscheidet als Einzelrichterin oder
-Einzelrichter über *
-a) * die im summarischen Verfahren zu entscheidenden Angelegenheiten und
-Streitigkeiten, für die in der Hauptsache das Zivilgericht gemäss § 10 lit. a zuständig ist,
-b)
-Massnahmen gemäss Art. 315 Abs. 2 und 5 sowie 325 Abs. 2 ZPO,
 c)
-Beschwerden gegen Entscheide gemäss Art. 212 ZPO,
 d)
-Schiedssachen gemäss Art. 356 Abs. 1 lit. b sowie Abs. 2 lit. b und c ZPO,
 e)
+
+Beschwerden gegen Entscheide gemäss Art. 212 ZPO,
+Schiedssachen gemäss Art. 356 Abs. 1 lit. b sowie Abs. 2 lit. b und c ZPO,
 vorsorgliche Massnahmen im Schiedsverfahren gemäss Art. 374 ZPO.
-1
 
 § 12
 Handelsgericht; Kollegialgericht
@@ -255,6 +254,14 @@ Fachrichter beratend beiziehen.
 Versicherungsgericht; Kollegialgericht
 1
 Das Versicherungsgericht entscheidet als einzige kantonale Instanz über Streitigkeiten gemäss Art. 7 ZPO.
+§ 15
+Einzelrichterin oder Einzelrichter
+1
+Ein hauptamtliches Mitglied des Versicherungsgerichts entscheidet als Einzelrichterin oder Einzelrichter über die im summarischen Verfahren zu entscheidenden
+Angelegenheiten und Streitigkeiten.
+§ 15a * Verwaltungsgericht; Kollegialgericht
+1
+Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über Beschwerden gemäss § 59 Abs. 1 EG ZGB. *
 
 1)
 
@@ -263,18 +270,9 @@ SR 221.411
 5
 
 221.200
-§ 15
-Einzelrichterin oder Einzelrichter
-Ein hauptamtliches Mitglied des Versicherungsgerichts entscheidet als Einzelrichterin oder Einzelrichter über die im summarischen Verfahren zu entscheidenden
-Angelegenheiten und Streitigkeiten.
-1
-
-§ 15a * Verwaltungsgericht; Kollegialgericht
-1
-Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über Beschwerden gemäss § 67q Abs. 1 EG ZGB.
 § 15b * Einzelrichterin oder Einzelrichter
-1
 Ein hauptamtliches Mitglied des Verwaltungsgerichts entscheidet als Einzelrichterin oder Einzelrichter über vorsorgliche Massnahmen im Beschwerdeverfahren.
+1
 
 3. Verfahrensbestimmungen
 § 16
@@ -308,28 +306,25 @@ f)
 die Vereinfachung des Prozesses (Art. 125 ZPO), Sistierungsbegehren
 (Art. 126 ZPO), die Überweisung bei zusammenhängenden Verfahren
 (Art. 127 ZPO) und Anordnungen gemäss Art. 128 ZPO,
-1
-
-6
-
-221.200
 g)
-h)
-i)
-k) *
-
 die vorsorgliche Beweisführung (Art. 158 ZPO),
+h)
 Bewilligung und Entzug der unentgeltlichen Mediation (Art. 218 ZPO),
+i)
 die Delegation der Anhörung des Kindes (Art. 298 Abs. 1 ZPO),
-die Anordnung einer Vertretung des Kindes oder der betroffenen Person
+k) * die Anordnung einer Vertretung des Kindes oder der betroffenen Person
 (Art. 314abis, 449a ZGB und Art. 299 Abs. 1 ZPO).
 3
 Sie oder er führt die Anhörung nach Art. 287 Abs. 1 ZPO und die Einigungsverhandlung nach Art. 291 ZPO durch.
 4
 Fällt ein Verfahren wegen Vergleich, Klageanerkennung, Klagerückzug oder Gegenstandslosigkeit dahin, schreibt es die Instruktionsrichterin oder der Instruktionsrichter ab.
+1
+
+6
+
+221.200
 § 17
 Unterschriftsregelung
-1
 Verfügungen der Instruktionsrichterin oder des Instruktionsrichters werden durch
 sie oder ihn unterzeichnet. Die Instruktionsrichterin oder der Instruktionsrichter
 kann eine Gerichtsmitarbeiterin oder einen Gerichtsmitarbeiter ermächtigen, eine
@@ -344,6 +339,8 @@ durch sie oder ihn unterzeichnet.
 4
 Beschlüsse und Entscheide der Kollegialgerichte werden durch die Präsidentin
 oder den Präsidenten und die protokollführende Person des Spruchkörpers unterzeichnet.
+1
+
 § 18
 Besondere Vertretung
 1
@@ -352,13 +349,9 @@ Im Verfahren gemäss den §§ 8 und 9 ist die berufsmässige Vertretung durch Ve
 Vor den Schlichtungsbehörden für Miete und Pacht und im erstinstanzlichen
 Mietausweisungsverfahren ist die Vertretung durch Verbandsfunktionärinnen oder
 Verbandsfunktionäre sowie die Liegenschaftsverwaltung zulässig.
-
-7
-
-221.200
-
 § 19
 Ausstand
+1
 Wird der geltend gemachte Ausstandsgrund gemäss Art. 50 Abs. 1 ZPO bestritten,
 entscheiden über den Ausstand
 a)
@@ -369,7 +362,12 @@ der Mitglieder einer Schlichtungsbehörde gemäss § 4 lit. c und d: die Schlich
 Gesamtheit ihrer Mitglieder die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident, und im Fall der Schlichtungsstelle für Gleichstellungsfragen: die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident des Bezirksgerichts Aarau,
 c) * der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten als Einzelrichterin oder Einzelrichter, der Einzelrichterin oder des Einzelrichters am
 Obergericht: das Obergericht,
+
+7
+
+221.200
 d)
+
 der Präsidentin oder des Präsidenten und einzelner Mitglieder eines Kollegialgerichts: das Gericht unter Ausschluss des betreffenden Mitglieds,
 e) * einer Abteilung des Bezirksgerichts in der Mehrheit oder Gesamtheit seiner
 Mitglieder: das Obergericht,
@@ -378,8 +376,6 @@ g)
 der Gerichtsschreiberin oder des Gerichtsschreibers in Einzelrichterverfahren:
 die Einzelrichterin oder der Einzelrichter und in den übrigen Verfahren: das
 Gericht selbst.
-1
-
 § 20
 
 Amtliche Feststellungen durch die Betreibungsbeamtin oder den Betreibungsbeamten
@@ -398,6 +394,21 @@ Fristenlauf
 1
 Als Feiertage gemäss Art. 142 Abs. 3 ZPO gelten Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä
 Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachtstag und Stephanstag.
+§ 21a * Vorgehen bei Kindesanhörung gemäss Art. 298 ZPO
+1
+Das Gericht lädt das Kind zur Anhörung ein, orientiert es in altersgerechter Weise
+über seine Rechte und hört es an.
+2
+Das Kind wird in der Regel durch ein einzelnes Mitglied des Gerichts angehört.
+3
+Verzichtet das Gericht entgegen dem Wunsch des Kindes auf die Anhörung, eröffnet es dies dem urteilsfähigen Kind in einem Entscheid.
+
+4. Kosten und Inkasso
+§ 22
+Unentgeltliche Rechtspflege und Nachzahlung
+Über die Gewährung und den Entzug der unentgeltlichen Rechtspflege entscheidet
+das in der Hauptsache zuständige Gericht.
+1
 
 1)
 
@@ -406,24 +417,9 @@ Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachtstag und Stephanstag.
 SR 281.35
 
 221.200
-§ 21a * Vorgehen bei Kindesanhörung gemäss Art. 298 ZPO
-Das Gericht lädt das Kind zur Anhörung ein, orientiert es in altersgerechter Weise
-über seine Rechte und hört es an.
 2
-Das Kind wird in der Regel durch ein einzelnes Mitglied des Gerichts angehört.
-3
-Verzichtet das Gericht entgegen dem Wunsch des Kindes auf die Anhörung, eröffnet es dies dem urteilsfähigen Kind in einem Entscheid.
-1
 
-4. Kosten und Inkasso
-§ 22
-Unentgeltliche Rechtspflege und Nachzahlung
-Über die Gewährung und den Entzug der unentgeltlichen Rechtspflege entscheidet
-das in der Hauptsache zuständige Gericht.
-2
 Das Gericht, das erstinstanzlich in der Sache entschieden hat, ordnet die Nachzahlung an (Art. 123 ZPO).
-1
-
 § 23
 Unentgeltliche Mediation
 1
@@ -454,14 +450,6 @@ Für die Nachzahlung gilt § 22 Abs. 2.
 5
 Der Regierungsrat regelt die Einzelheiten der Entschädigung für die unentgeltliche
 Mediation durch Verordnung.
-
-1)
-
-SR 935.61
-
-9
-
-221.200
 § 24
 Kostentragung durch den Staat
 1
@@ -476,6 +464,13 @@ Fr. 30'000.– keine Parteikosten ersetzt.
 2
 Bei bös- oder mutwilliger Prozessführung kann das Gericht einer Partei die Parteikosten der Gegnerin oder des Gegners ganz oder teilweise auferlegen.
 
+1)
+
+SR 935.61
+
+9
+
+221.200
 5. Schlussbestimmung
 § 26
 Publikation und Inkrafttreten
@@ -533,6 +528,7 @@ Beschluss
 02.06.2015
 02.06.2015
 02.06.2015
+27.06.2017
 
 Inkrafttreten
 01.01.2013
@@ -564,6 +560,7 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2018
 
 Element
 § 3 Abs. 1, lit. c)
@@ -595,6 +592,7 @@ Titel 2.4.
 § 13 Abs. 1, lit. a)
 § 13 Abs. 1, lit. b)
 § 16 Abs. 2, lit. k)
+§ 15a Abs. 1
 
 Änderung
 aufgehoben
@@ -623,6 +621,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -657,6 +656,7 @@ AGS 2015/3-20
 AGS 2015/3-20
 AGS 2015/3-20
 AGS 2015/3-19
+AGS 2017/9-9
 
 11
 
@@ -682,6 +682,7 @@ Titel 2.4.
 § 13 Abs. 1, lit. a)
 § 13 Abs. 1, lit. b)
 § 15a
+§ 15a Abs. 1
 § 15b
 § 16 Abs. 1, lit. b)
 § 16 Abs. 1, lit. c)
@@ -715,6 +716,7 @@ Beschluss
 02.06.2015
 02.06.2015
 06.12.2011
+27.06.2017
 06.12.2011
 06.12.2011
 06.12.2011
@@ -746,6 +748,7 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.01.2013
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -777,6 +780,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -808,6 +812,7 @@ AGS 2015/3-20
 AGS 2015/3-20
 AGS 2015/3-20
 AGS 2012/5-2
+AGS 2017/9-9
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
