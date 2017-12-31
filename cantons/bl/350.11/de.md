@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.11"
 title: "Verordnung zum Sachversicherungsgesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/9722/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/221956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2721"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Sachversicherungsgesetz *
-Vom 1. Dezember 1981 (Stand 1. April 2011)
+Vom 1. Dezember 1981 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5 Absatz 1 des Sachversicherungsgesetzes vom 12. Januar
 19811),
@@ -133,8 +133,7 @@ Eigentümer schriftlich zu melden.
 Hitzeschäden
 1
 Nicht als Hitzeschäden (G § 13) im Sinne der Versicherungsbestimmungen
-gelten Betriebs- oder Gebrauchsschäden an versicherten Gebäudeteilen oder
--einrichtungen, die bestimmungsgemäss der Wirkung von Feuer, Hitze oder
+gelten Betriebs- oder Gebrauchsschäden an versicherten Gebäudeteilen oder einrichtungen, die bestimmungsgemäss der Wirkung von Feuer, Hitze oder
 elektrischem Strom ausgesetzt sind.
 § 11
 Sturmwinde
@@ -182,7 +181,7 @@ die begangen werden:
 a.
 durch eine erhebliche Zahl von Menschen anlässlich von Aufruhr, Aufstand, Ausschreitungen, Krawall, Rebellion, Tumult und dergleichen;
 b.
-durch einzelne im Rahmen der Tätigkeit einer in- oder ausländischen Organisation, die durch Terror oder andere Gewaltmassnahmen politische
+durch einzelne im Rahmen der Tätigkeit einer in- oder ausländischen Or ganisation, die durch Terror oder andere Gewaltmassnahmen politische
 oder andere Ziele zu verwirklichen sucht.
 1.3 Berechnung der Entschädigung
 § 15
@@ -200,9 +199,8 @@ Besteht für ein Objekt eine wesentliche Unterversicherung, so ist bei Teilschä
 § 17
 Wiederherstellung
 1
-Ein Gebäude gilt als wiederhergestellt, wenn es vom geschädigten Eigentümer am Schadenort im gleichen Umfang oder Ausbau und zum gleichen Zweck
-wiederaufgebaut worden ist. In begründeten Fällen kann der Wiederaufbau
-auch andernorts erfolgen.
+Ein Gebäude gilt als wiederhergestellt, wenn es vom geschädigten Eigentümer am Schadenort im gleichen Umfang oder Ausbau und zum gleichen
+Zweck wiederaufgebaut worden ist. In begründeten Fällen kann der Wiederaufbau auch andernorts erfolgen.
 2
 Dem geschädigten Eigentümer sind gleichzustellen dessen Ehegatte, dessen
 eingetragener Partner bzw. deren eingetragene Partnerin, Blutsverwandte und
@@ -247,15 +245,14 @@ Kleinbauten gemäss § 1 Absatz 4;
 c.
 Gartenzäune und Einfriedigungen aller Art.
 2
-Sie sind versicherbar, wenn sie den anerkannten Regeln der Baukunde ent sprechen.
+Sie sind versicherbar, wenn sie den anerkannten Regeln der Baukunde entsprechen.
 
 2 Grundstückversicherung
 § 20
 Umfang der Grundstückversicherung
 1
 Zu den versicherten Grundstücken (G § 25) gehören Land, Wald, Kulturen,
-Obst- und Zierbäume, Gärten (inklusive Böschungen und Biotope), Hausplätze,
-Hofräume sowie Wege. *
+Obst- und Zierbäume, Gärten (inklusive Böschungen und Biotope), Hausplätze, Hofräume sowie Wege. *
 2
 Nicht versichert sind:
 a.
@@ -268,9 +265,10 @@ Kantons, der Einwohnergemeinden, der Bürgergemeinden, der Burgergemeinden oder 
 
 GS 27.847
 
+6
+
 350.11
 
-6
 d.
 
 Leitungen aller Art, wie ober- und unterirdische Leitungsanlagen, Eindolungen, Drainagen und Kanäle;
@@ -297,24 +295,29 @@ dem Grundeigentümer dem Pächter ausbezahlt werden.
 § 23
 Besonders grosse Schadengefahr
 1
-Als besonders gross ist die Schadengefahr (G § 39) zu betrachten, wenn wesentliche feuerpolizeiliche Vorschriften missachtet worden sind oder aus anderen Gründen eine besonders grosse Brand- und Explosionsgefahr besteht.
+Als besonders gross ist die Schadengefahr (G § 39) zu betrachten, wenn: *
+a. * geltende Vorschriften missachtet worden sind,
+b. * angeordnete Schutzmassnahmen gegen Brandschäden oder Schäden
+durch gravitative Naturgefahren nicht oder nicht vollständig umgesetzt
+worden sind,
+c. * das Ausmass oder die Häufigkeit eines möglichen Brand- oder Elementarschadens besonders hoch ist oder
+d. * aus anderen Gründen eine besonders grosse Brand- und Explosionsgefahr besteht.
 § 24
 Schadenminderungskosten
 1
 Die BGV hat die Auslagen für die Schadenminderung (G § 42) nur anteilsmässig zu vergüten, wenn aus den getroffenen Massnahmen weitere Versicherer oder Personen Nutzen ziehen.
 
-4 Versicherung der Fahrhabe
-§ 25 *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.847
 
-7
-
 350.11
+
+7
+4 Versicherung der Fahrhabe
+§ 25 *
+
+…
 
 5 Schlussbestimmungen
 § 26
@@ -330,18 +333,18 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-das Geschäftsreglement vom 19. Juli 19461) für die Aufsichtskommission
+das Geschäftsreglement vom 19. Juli 1946 2) für die Aufsichtskommission
 der Basellandschaftlichen Gebäudeversicherungsanstalt,
 b.
-die Weisung vom 30. Oktober 1968 2) betreffend die Bauzeitversicherung
+die Weisung vom 30. Oktober 1968 3) betreffend die Bauzeitversicherung
 von Gebäuden.
 § 28
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1982 in Kraft.
 
-1) GS 19.459
-2) GS 23.744
+2) GS 19.459
+3) GS 23.744
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -351,8 +354,8 @@ GS 27.847
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -432,6 +435,56 @@ aufgehoben
 
 GS 37.412
 
+29.08.2017
+
+01.01.2018
+
+§ 23 Abs. 1
+
+geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 23 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 23 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 23 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 23 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2017.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.847
@@ -443,7 +496,7 @@ GS 27.847
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -510,6 +563,56 @@ GS 34.442
 geändert
 
 GS 34.442
+
+§ 23 Abs. 1
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
+
+§ 23 Abs. 1, lit. a.
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.045
+
+§ 23 Abs. 1, lit. b.
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.045
+
+§ 23 Abs. 1, lit. c.
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.045
+
+§ 23 Abs. 1, lit. d.
+
+29.08.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.045
 
 § 25
 
