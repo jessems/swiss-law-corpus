@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/121201/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ d. Sie überwacht die Erfüllung der den Gemeinden und den Privaten
 gemäss den Gewässerschutzbestimmungen des Bundes und des
 Kantons auferlegten Verpflichtungen.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 1
 
@@ -113,7 +113,7 @@ Kosten von Schadenfällen abhängig machen. Im Übrigen kann der
 Pflichtige auch zu angemessener Sicherheitsleistung verhalten werden,
 wenn für die Durchführung von Ersatzvornahmen mit verhältnismässig hohen Kosten zu rechnen ist.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 3
 
@@ -189,8 +189,9 @@ der Bewilligung der Direktion21.
 2 Bei Bauten und Anlagen, die aus zwingenden Gründen nicht an
 das öffentliche Kanalnetz und an zentrale Reinigungsanlagen angeschlossen werden können oder für deren Abwässer die zentrale Reinigung nicht geeignet ist, ordnet die Direktion21 die besondere Art der
 Behandlung an.
-3 Die Direktion21 oder der Gemeinderat kann anordnen, dass private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
-1. 7. 14 - 85
+3 Die Direktion21 oder der Gemeindevorstand26 kann anordnen, dass
+private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
+1. 1. 18 - 99
 
 5
 
@@ -263,18 +264,17 @@ V. Grundwasserschutz
 nach der Gewässerschutzgesetzgebung des Bundes.
 2 Die Gewässerschutzbereiche A
 o und Au, die Zuströmbereiche
-Zo und Zu sowie die Grundwasserschutzareale werden von der Direktion nach Anhören der interessierten Gemeinden und die Grundwasserschutzzonen vom Gemeinderat festgelegt.
+Zo und Zu sowie die Grundwasserschutzareale werden von der Direktion nach Anhören der interessierten Gemeinden und die Grundwasserschutzzonen vom Gemeindevorstand26 festgelegt.
 3 Die Direktion erstellt eine Grundwasserkarte, eine Gewässerschutzkarte und eine Erdwärmesondenkarte, die laufend den neuen
 Erkenntnissen anzupassen sind.
 § 35.21 1 Die Eigentümer von Grundwasser- und Quellfassungen Grundwasserbeschaffen die für die Zonenausscheidung erforderlichen Grundlagen. schutzzonen
-Auf Antrag der Fassungseigentümer setzt der Gemeinderat die erfor- a. Festsetzung
-derlichen Grundwasserschutzzonen fest und erlässt die zugehörigen
-Schutzvorschriften. Mit Zustimmung der Direktion kann die Behörde
-der Standortgemeinde die Grundwasserschutzzonen für Anlagen einer
-anderen Gemeinde festsetzen. In diesem Falle steht der Standortgemeinde für die Zonenausscheidung das Rückgriffsrecht auf die interessierte Gemeinde oder den betreffenden Anlageeigentümer zu.
+Auf Antrag der Fassungseigentümer setzt der Gemeindevorstand26 die a. Festsetzung
+erforderlichen Grundwasserschutzzonen fest und erlässt die zugehörigen Schutzvorschriften. Mit Zustimmung der Direktion kann die Behörde der Standortgemeinde die Grundwasserschutzzonen für Anlagen
+einer anderen Gemeinde festsetzen. In diesem Falle steht der Standortgemeinde für die Zonenausscheidung das Rückgriffsrecht auf die
+interessierte Gemeinde oder den betreffenden Anlageeigentümer zu.
 2 Die Pläne der Grundwasserschutzzonen und die Schutzvorschriften sind der Direktion nach deren Festsetzung zur Genehmigung einzureichen.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 7
 
@@ -298,10 +298,9 @@ b. Schutzvorschriften
 § 36.21 1 Die Schutzzonen sind in einen Fassungsbereich sowie in
 eine engere und eine weitere Schutzzone zu unterteilen. Die Schutzvorschriften richten sich nach der Gewässerschutzgesetzgebung des
 Bundes.
-2 Der Gemeinderat ordnet die erforderlichen Schutzmassnahmen
-nach Massgabe der bundesrechtlichen Vorschriften sowie der örtlichen
-Bedürfnisse im Einzelfall an. Die Direktion erlässt die notwendigen
-Richtlinien. Rechtskräftig verfügte Anordnungen können im Grundbuch angemerkt werden.
+2 Der Gemeindevorstand26 ordnet die erforderlichen Schutzmassnahmen nach Massgabe der bundesrechtlichen Vorschriften sowie der
+örtlichen Bedürfnisse im Einzelfall an. Die Direktion erlässt die notwendigen Richtlinien. Rechtskräftig verfügte Anordnungen können im
+Grundbuch angemerkt werden.
 
 Grundwasserschutzareale
 
@@ -357,7 +356,7 @@ Privatrechten6 vorgeschriebenen Verfahren erhoben.
 2 Hat der Grundeigentümer für die Ausführung der Anlagen Rechte
 abzutreten, so wird die ihm zu leistende Entschädigung mit dem Mehrwertsbeitrag verrechnet.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 9
 
@@ -449,7 +448,7 @@ Rechts
 
 a. Wassergesetz
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 11
 
@@ -535,8 +534,9 @@ Kraft seit 1. Juni 2009.
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 25 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+26 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 8
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 13
