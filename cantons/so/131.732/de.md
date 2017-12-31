@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2017"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2018"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4572/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "lexwork"
 ---
 
 131.732
 
-Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2017\*
+Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2018\*
 
-Vom 01.09.2015 (Stand 01.01.2017)
+Vom 01.09.2015 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Die Prozentanteile der einzelnen Städte betragen:
 
-- a)\* für Solothurn: 65.00 Prozent;
-- b) für Grenchen: 4.00 Prozent;
-- c)\* für Olten: 31.00 Prozent.
+- a)\* für Solothurn: 68.00 Prozent;
+- b)\* für Grenchen: 5.00 Prozent;
+- c)\* für Olten: 27.00 Prozent.
 
 ###### § 6 Dotation der Mittel
 
@@ -118,6 +118,10 @@ GS 2015, 44
 | 30.08.2016 | 01.01.2017 | § 4 Abs. 2 | geändert | GS 2016, 28 |
 | 30.08.2016 | 01.01.2017 | § 5 Abs. 1, a) | geändert | GS 2016, 28 |
 | 30.08.2016 | 01.01.2017 | § 5 Abs. 1, c) | geändert | GS 2016, 28 |
+| 05.09.2017 | 01.01.2018 | Erlasstitel | geändert | GS 2017, 42 |
+| 05.09.2017 | 01.01.2018 | § 5 Abs. 1, a) | geändert | GS 2017, 42 |
+| 05.09.2017 | 01.01.2018 | § 5 Abs. 1, b) | geändert | GS 2017, 42 |
+| 05.09.2017 | 01.01.2018 | § 5 Abs. 1, c) | geändert | GS 2017, 42 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -125,13 +129,17 @@ GS 2015, 44
 |---|---|---|---|---|
 | Erlass | 01.09.2015 | 01.01.2016 | Erstfassung | GS 2015, 44 |
 | Erlasstitel | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
+| Erlasstitel | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 3 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 3 Abs. 3 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 4 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 4 Abs. 2 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 5 Abs. 1, a) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
+| § 5 Abs. 1, a) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
+| § 5 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, c) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
+| § 5 Abs. 1, c) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 
 [^1]: BGS 131.73.
 [^2]: BGS 413.111.
