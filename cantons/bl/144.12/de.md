@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/12655/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -15,68 +15,45 @@ format: "pdf"
 
 Dienstordnung
 der Bau- und Umweltschutzdirektion
-Vom 11. Juni 2013 (Stand 1. Juli 2013)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und § 6 des Dekrets vom
-6. Juni 19832), beschliesst:
+Vom 11. Juni 2013 (Stand 1. Januar 2018)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 20171)
+über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
+beschliesst:
 
 1 Die Direktion
 § 1
-Dienststellen der Direktion
+Gliederung der Direktion *
 1
-Die Bau- und Umweltschutzdirektion untersteht der Direktionsvorsteherin oder
-dem Direktionsvorsteher und gliedert sich in folgende Dienststellen:
-a.
-Generalsekretariat;
-b.
-Amt für Industrielle Betriebe;
-c.
-Amt für Raumplanung;
-d.
-Amt für Umweltschutz und Energie;
-e.
-Bauinspektorat;
-f.
-Hochbauamt;
-g.
-Lufthygieneamt beider Basel;
-h.
-Sicherheitsinspektorat;
-i.
-Tiefbauamt.
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 7 der Verordnung vom 19. Dezember 20172) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
+i. * …
 § 2
 Bereiche der Direktion
 1
-Die Dienststellen sind folgenden Bereichen zugeordnet:
-a.
-Bereich Generalsekretariat;
-b.
-Bereich Umwelt und Energie, umfassend das Amt für Umweltschutz und
-Energie, das Sicherheitsinspektorat und das Lufthygieneamt beider Basel;
-c.
-Bereich Infrastruktur und Mobilität, umfassend das Tiefbauamt und das
-Amt für Industrielle Betriebe;
-d.
-Bereich Immobilien, umfassend das Hochbauamt;
-e.
-Bereich Raumentwicklung und Baubewilligung, umfassend das Amt für
-Raumplanung und das Bauinspektorat.
-1) GS 28.436, SGS 140
-2) GS 28.448, SGS 140.1
+…*
+2
+Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Stellenbeschriebe für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung im Sinn von § 4 Absatz 4. *
+1) GS 2017.083, SGS 140
+2) GS 2017.086, SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0172
 
-2
-
 144.12
 
-Die Bereichsleiterinnen und Bereichsleiter werden vom Regierungsrat auf Antrag der Direktionsvorsteherin oder des Direktionsvorstehers gewählt, die Stellvertreterinnen und Stellvertreter werden von der Direktionsvorsteherin oder
-dem Direktionsvorsteher bezeichnet.
-3
-Die Bereichsleiterinnen und Bereichsleiter sind zugleich Leiterin oder Leiter
-einer Dienststelle.
 2
+3
+
+…*
 
 § 3
 Führung der Direktion
@@ -115,6 +92,10 @@ Führung der Bereiche
 Die Bereichsleiterinnen und Bereichsleiter führen als Beauftragte der Direktionsvorsteherin oder des Direktionsvorstehers ihren Bereich im Rahmen dieser
 Dienstordnung in betrieblicher, organisatorischer, fachlicher, finanzieller und
 personeller Hinsicht.
+2
+Die Bereichsleiterinnen und Bereichsleiter stellen die Koordination und den
+Ablauf der Geschäfte zwi-schen der Direktion und den Dienststellen des Bereichs sicher.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0172
@@ -123,15 +104,12 @@ GS 38.0172
 
 144.12
 
-Die Bereichsleiterinnen und Bereichsleiter stellen die Koordination und den
-Ablauf der Geschäfte zwi-schen der Direktion und den Dienststellen des Bereichs sicher.
-3
 Die Bereichsleiterinnen und Bereichsleiter setzen sich für eine einheitliche
 Haltung der Direktion gegen aussen ein, stimmen diese Haltung mit der Direktionsvorsteherin oder dem Direktionsvorsteher ab und setzen sie in ihrem Bereich durch.
 4
 Die Bereichsleiterinnen und Bereichsleiter bestimmen in Absprache mit der
 Direktionsvorsteherin oder dem Direktionsvorsteher eine Stellvertretung, welche sie bei Abwesenheiten und in spezifischen, von der Direktion zu genehmigenden Geschäften, Geschäftsfeldern oder Aufgabenbereichen in ihrer Funktion vertritt.
-2
+3
 
 2 Die Dienststellen
 § 5
@@ -442,7 +420,7 @@ Natur- und Heimatschutz sowie den Lärmschutz.
 4
 Für die Geschäftsstelle Agglomerationsprogramm Basel gilt insbesondere die
 Vereinbarung über die Organisation der Geschäftsstelle der Trägerschaft für
-das Agglomerationsprogramm der Agglomeration Basel 2).
+das Agglomerationsprogramm der Agglomeration Basel 1).
 § 17
 Aufgaben
 1
@@ -472,7 +450,7 @@ Vorbereitung und Vollzug von Massnahmen zum Schutz und zur Pflege
 von Kulturdenkmälern sowie zur Erhaltung und Förderung von Ortsbildern;
 f.
 Vorbereitung und Vollzug von Massnahmen zum Schutz und zur Förderung von Natur und Landschaft;
-2) Landratsbeschluss vom 9. September 2010 zur Landratsvorlage 2010-138 vom 30. März 2010.
+1) Landratsbeschluss vom 9. September 2010 zur Landratsvorlage 2010-138 vom 30. März 2010.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1001,6 +979,156 @@ Erstfassung
 
 GS 38.0172
 
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§1
+
+Titel geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 3
+
+aufgehoben
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0172
@@ -1029,6 +1157,156 @@ Erlass
 Erstfassung
 
 GS 38.0172
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+§1
+
+19.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.086
+
+§ 1 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. a.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. b.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. c.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. d.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. e.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. f.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. g.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. h.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 1 Abs. 1, lit. i.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 2
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+§ 2 Abs. 3
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
