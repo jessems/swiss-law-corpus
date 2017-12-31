@@ -1,439 +1,187 @@
 ---
 jurisdiction: "UR"
 number: "20.3221"
-title: "GESETZ über das Kantonsspital Uri"
+title: "Gesetz über das Kantonsspital Uri"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/89710/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.3221/versions/993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18098"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.3221
-Gesetz
-über das Kantonsspital Uri (KSG)
-(vom 12. März 20001; Stand am 1. Januar 2007)
+
+Gesetz<br>über das Kantonsspital Uri
+
+(KSUG)
+
+Vom 24.09.2017 (Stand 01.01.2018)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung2,
+
+gestützt auf Artikel 46 Absatz 2 und Artikel 90 Absatz 1 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz regelt die Rechtsform, die Aufgaben und die Finanzierung des Kantonsspitals Uri.
 
-Dieses Gesetz regelt die Aufgaben und die Organisation des Kantonsspitals
-Uri.
-Artikel 2
+###### Artikel 2 Rechtsform
 
-Rechtsform
+<sup>1</sup> Das Kantonsspital Uri (Kantonsspital) ist eine selbstständige Anstalt des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit. Der Sitz der Anstalt ist Altdorf.
 
-Das Kantonsspital Uri (Kantonsspital) ist eine selbstständige Anstalt des
-kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit. Der Sitz
-der Anstalt ist Altdorf.
-Artikel 3
+# 2 Aufgaben
 
-Aufgaben
+###### Artikel 3 Leistungsprogramm
 
-1 Als Akutspital der erweiterten Grundversorgung hat das Kantonsspital für
+<sup>1</sup> Das Kantonsspital hat für die Bevölkerung des Kantons Uri eine bedarfsgerechte und qualitativ gute Spitalversorgung sicherzustellen. Es ist nach betriebswirtschaftlichen Grundsätzen zu führen.
 
-die Urner Bevölkerung:
-a) die stationäre erweiterte medizinische Grundversorgung sicherzustellen;
-b) ambulante und teilstationäre Patientinnen und Patienten zu betreuen;
-c) eine ständige Notfallversorgung sicherzustellen;
-d) im Bedarfsfall eine geschützte Operationsstelle zu betreiben.
-2 Das Nähere regelt der Leistungsauftrag nach diesem Gesetz.
-Artikel 4
+<sup>2</sup> Das Kantonsspital hat für die Urner Bevölkerung:
 
-Betriebsführung
+- a) stationäre Patientinnen und Patienten zu behandeln
+- b) ambulante Patientinnen und Patienten zu behandeln
+- c) eine ständige Notfallversorgung zu gewährleisten
+- d) Aus- und Weiterbildung für das benötigte Spitalpersonal zu leisten
+- e) im Bedarfsfall eine geschützte Operationsstelle zu betreiben
 
-Das Kantonsspital erfüllt seine Aufgaben wirksam, zweckmässig, rechtmässig und wirtschaftlich. Die Wirksamkeit der Behandlungsmethoden muss
-wissenschaftlich nachgewiesen sein.
-___________
-1
-2
+<sup>3</sup> Im Auftrag mit eingeschlossen sind die Begleitung und die Betreuung sterbender Patientinnen und Patienten und ihrer Bezugspersonen.
 
-AB vom 4. Februar 2000.
-RB 1.1101
+<sup>4</sup> Der Landrat genehmigt das Leistungsprogramm für das Kantonsspital. Er kann dem Kantonsspital weitere Aufgaben übertragen.
 
-1
+###### Artikel 4 Unternehmerische Tätigkeit
 
-20.3221
-Artikel 5
+<sup>1</sup> Das Kantonsspital ist in seiner unternehmerischen Tätigkeit frei, soweit sich das mit den Aufgaben nach diesem Gesetz und mit dem Leistungsprogramm verträgt.
 
-Unternehmerische Tätigkeit
+<sup>2</sup> Das Kantonsspital kann namentlich:
 
-1 Soweit es sich mit den Aufgaben und dem Leistungsauftrag nach diesem
+- a) in allen Bereichen Dienstleistungen für Dritte erbringen
+- b) mit anderen Leistungserbringern zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen
+- c) sich an Unternehmungen beteiligen
+- d) einzelne Aufgaben gemäss Artikel 3 und dem Leistungsprogramm durch andere Leistungserbringer erfüllen lassen, sofern dadurch die bedarfsgerechte und qualitativ gute Spitalversorgung gemäss Artikel 3 Absatz 1 nicht gemindert wird
 
-Gesetz verträgt, ist das Kantonsspital in seiner unternehmerischen Tätigkeit
-frei.
-2 Es kann namentlich:
-a) seine Dienstleistungen ausserkantonalen Institutionen und Einzelpersonen anbieten;
-b) mit Dritten zusammenarbeiten;
-c) sich mit Dritten zu Organisationseinheiten zusammenschliessen und gemeinsame Dienstleistungsbetriebe führen;
-d) sich an Unternehmungen beteiligen.
-2. Kapitel:
+<sup>3</sup> Die mit der unternehmerischen Tätigkeit ausserhalb des Leistungsprogramms verbundenen Kosten und Erträge sind separat zu erfassen und auszuweisen. Sie muss betriebswirtschaftlich begründet sein.
 
-ORGANISATION UND ZUSTÄNDIGKEIT
+###### Artikel 5 Verordnung
 
-1. Abschnitt:
+<sup>1</sup> Der Landrat regelt die weiteren Belange des Kantonsspitals durch Verordnung, namentlich:
 
-Grundsatz
+- a) die Organisation und Zuständigkeit
+- b) die Finanzen
+- c) das Berichtswesen und Controlling
+- d) den Zugang zu den Leistungen
 
-Artikel 6
-Im Rahmen dieses Gesetzes bestimmt das Kantonsspital seine Organisation und Betriebsführung.
-2. Abschnitt:
+# 3 Vergütung
 
-Politische Behörden
+###### Artikel 6 Leistungsabgeltung
 
-Artikel 7
+<sup>1</sup> Der Kanton trägt die Kosten der Spitalversorgung, soweit dafür nicht Versicherer im Rahmen des Bundesrechts oder Dritte aufzukommen haben.
 
-Landrat
+###### Artikel 7 Gemeinwirtschaftliche Leistungen
 
-Der Landrat:
-a) genehmigt den Grobleistungsauftrag für das Kantonsspital;
-b) bewilligt mit dem Staatsvoranschlag einen Globalkredit für das Kantonsspital zur Erfüllung des Leistungsauftrags;
-c) nimmt den Rechenschaftsbericht und die Jahresrechnung des Kantonsspitals zur Kenntnis;
-d) beschliesst im Rahmen der verfassungsmässigen Finanzkompetenzen
-bauliche Vorhaben und technische Einrichtungen, soweit diese nicht Bestandteil des Globalkredits sind.
-Artikel 8
+<sup>1</sup> Der Kanton vergütet dem Kantonsspital die ungedeckten Kosten für gemeinwirtschaftliche Leistungen. Dazu gehören namentlich Kosten zur Aufrechterhaltung der Spitalkapazitäten aus regionalpolitischen Gründen.
 
-Regierungsrat
+<sup>2</sup> Der Kanton kann Investitionsbeiträge an Betriebseinrichtungen gewähren, die für die Erfüllung von gemeinwirtschaftlichen Leistungen notwendig sind.
 
-Der Regierungsrat:
-a) vereinbart mit dem Kantonsspital, unter Vorbehalt der Genehmigung
-durch den Landrat, den Grobleistungsauftrag für das Kantonsspital;
-b) genehmigt den Detailleistungsauftrag;
-2
+<sup>3</sup> Die Kosten für gemeinwirtschaftliche Leistungen sind separat zu erfassen und auszuweisen. Die Vergütung kann leistungsbezogen oder mittels Pauschalen erfolgen.
 
-20.3221
-c) unterbreitet dem Landrat mit dem Staatsvoranschlag einen Globalkredit
-für das Kantonsspital zur Erfüllung des Leistungsauftrages;
-d) bringt dem Landrat den Rechenschaftsbericht und die Jahresrechnung
-des Kantonsspitals zur Kenntnis;
-e) wählt das Präsidium und die Mitglieder des Spitalrates und setzt deren
-Entschädigung fest. Aus wichtigen Gründen kann der Regierungsrat den
-Spitalrat oder einzelne Mitglieder während der Amtsdauer abwählen;
-f) wählt die Revisionsstelle.
-Artikel 9
+<sup>4</sup> Der Landrat ist abschliessend zuständig, die gemeinwirtschaftlichen Leistungen zu bestimmen und über deren Vergütung zu befinden.
 
-Zuständige Direktion
+# 4 Anlagen und Eigentum
 
-Die zuständige Direktion3:
-a) unterstützt den Regierungsrat bei der Vereinbarung des Grobleistungsauftrages;
-b) vereinbart mit dem Kantonsspital, unter Vorbehalt der Genehmigung
-durch den Regierungsrat, den Detailleistungsauftrag;
-c) prüft das vom Kantonsspital erarbeitete Globalbudget;
-d) erfüllt alle Aufgaben im Zusammenhang mit den vom Kanton beim Kantonsspital bestellten Leistungen, soweit die Gesetzgebung nicht ausdrücklich etwas anderes bestimmt.
-3. Abschnitt:
+###### Artikel 8 Spitalbauten
 
-Organe des Kantonsspitals
+<sup>1</sup> Der Kanton ist Eigentümer der Liegenschaft und der Gebäulichkeiten des Kantonsspitals.
 
-Artikel 10
+<sup>2</sup> Der Kanton stellt dem Kantonsspital die erforderlichen Gebäulichkeiten zur Erfüllung des Leistungsprogramms gegen Verrechnung einer Nutzungsgebühr zur Verfügung. Sie besteht aus den Investitionskosten (Amortisation und Verzinsung) und den Kosten für den baulichen Unterhalt. Er erstellt in Zusammenarbeit mit dem Spitalrat Neu-, Um- und Erweiterungsbauten und führt wertvermehrende Unterhaltsarbeiten aus.
 
-Spitalrat
-a) Zusammensetzung
+<sup>3</sup> Der Regierungsrat vereinbart mit dem Kantonsspital den Vertrag zur Nutzung und Überlassung der Gebäulichkeiten.
 
-1 Der Spitalrat besteht aus dem Präsidium und aus vier Mitgliedern. Diese
+<sup>4</sup> Flächen und Gebäulichkeiten der Spitalliegenschaft, die zur Erfüllung des Leistungsprogramms nicht unmittelbar notwendig sind, kann der Kanton selber nutzen oder gegen marktübliche Entschädigung dem Kantonsspital oder Dritten zum Gebrauch überlassen. Der Regierungsrat schliesst die erforderlichen Vereinbarungen ab. Er kann dazu ein Baurecht im Sinne des Schweizerischen Zivilgesetzbuchs (SR 210) errichten.
 
-sollen insgesamt unternehmerische und medizinische Fähigkeiten haben.
+###### Artikel 9 Betriebseinrichtungen
 
-2 Die Amtsdauer beträgt vier Jahre.
+<sup>1</sup> Das Kantonsspital ist Eigentümer der Betriebseinrichtungen. Es beschafft und unterhält diese eigenverantwortlich.
 
-Artikel 11
+<sup>2</sup> Zu den Betriebseinrichtungen gehören alle mobilen Sachanlagen, Maschinen, Mobilien, Gegenstände, Apparate, Geräte und Fahrzeuge sowie die immobilen technischen, medizinischen und administrativen Einrichtungen, soweit sie nicht Bestandteil der technischen Gebäudeausrüstung sind.
 
-b) Aufgaben
+# 5 Mittel
 
-1 Der Spitalrat ist das oberste Organ des Kantonsspitals. Er ist verantwort-
+###### Artikel 10 Anlagefinanzierung
 
-lich für dessen Gesamtleitung und strategische Führung.
+<sup>1</sup> Der Kanton kann dem Kantonsspital Darlehen gewähren für die Beschaffung von Betriebseinrichtungen, die für die Erfüllung des Leistungsprogramms notwendig sind.
 
-2 Der Spitalrat hat insbesondere:
+<sup>2</sup> Ein Darlehen wird nur gewährt, wenn:
 
-a) die Verantwortung dafür zu tragen, dass der Leistungsauftrag erfüllt und
-der bewilligte Globalkredit eingehalten wird;
-b) zuhanden der politischen Behörden den Rechenschaftsbericht und die
-nach kaufmännischen Grundsätzen geführte Jahresrechnung zu verabschieden;
-___________
-3
+- a) das Spital die erforderlichen Mittel nicht selbst aufbringen oder zu angemessenen Bedingungen von Dritten beschaffen kann
+- b) der Darlehensbetrag mindestens 500'000 Franken beträgt
 
-Gesundheits-, Sozial- und Umweltdirektion; vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322).
+<sup>3</sup> Anstelle von Darlehen kann der Kanton die Aufnahme von Fremdkapital bei privaten Geldgebern mit Bürgschaften erleichtern.
 
-3
+<sup>4</sup> Darlehen sind zu verzinsen und Bürgschaften zu entschädigen.
 
-20.3221
-c) bei der Erarbeitung des Detailleistungsauftrags und des Globalbudgets
-mitzuwirken;
-d) im Rahmen des Gesetzes die Organisation, Verantwortlichkeiten und Zuständigkeiten im Kantonsspital zu bestimmen;
-e) im Rahmen des Bundesrechts4 Tarifverträge mit den Versicherern abzuschliessen;
-f) die Spitalleitung, die Spitaldirektorin bzw. den Spitaldirektor zu wählen;
-g) die Anstellungs- und Arbeitsbedingungen des Spitalpersonals zu bestimmen;
-h) die Chefärztinnen und Chefärzte sowie das übrige Spitalpersonal zu
-wählen;
-i) über die Zusammenarbeit mit Dritten zu befinden;
-k) alle Aufgaben zu erfüllen, die mit dem Betrieb des Kantonsspitals zusammenhängen und die weder dem Kanton vorbehalten noch der Spitalleitung oder der Spitaldirektion zugewiesen sind.
-3 Der Spitalrat kann Mitglieder der Spitalleitung oder der Spitaldirektion beratend zu seinen Sitzungen beiziehen. Er kann Aufgaben ganz oder teilweise der Spitalleitung oder der Spitaldirektion delegieren, unter Wahrung seiner Gesamtverantwortung für das Kantonsspital.
-4 Der Spitalrat erlässt hiefür die erforderlichen Reglemente.
-Artikel 12
+<sup>5</sup> Der Landrat ist abschliessend zuständig, über Darlehen und Bürgschaften zu befinden.
 
-Spitalleitung
-a) Zusammensetzung
+# 6 Rechtspflege
 
-1 Der Spitalrat bestimmt die Mitgliederzahl und die Zusammensetzung der
+###### Artikel 11 Verfahren und Zuständigkeiten
 
-Spitalleitung. Er berücksichtigt dabei namentlich die Bereiche Medizin, Pflege und Verwaltung.
-2 Die Spitaldirektorin bzw. der Spitaldirektor führt den Vorsitz.
-Artikel 13
+<sup>1</sup> Der Spitalrat regelt die erstinstanzliche Entscheidbefugnis des Spitalrats und der Spitalleitung.
 
-b) Aufgaben
+<sup>2</sup> Verfügungen der Spitalleitung können mit Beschwerde beim Spitalrat angefochten werden.
 
-Die Spitalleitung erfüllt die Aufgaben, die der Spitalrat ihr allgemein oder im
-Einzelfall zuweist.
-Artikel 14
+<sup>3</sup> Verfügungen und Beschwerdeentscheide des Spitalrats können mit Beschwerde beim Verwaltungsgericht angefochten werden. Die Beschwerde an den Regierungsrat ist ausgeschlossen.
 
-Spitaldirektion
+<sup>4</sup> Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-1 Die Spitaldirektion ist das geschäftsführende Organ des Kantonsspitals.
+# 7 Weitere Bestimmungen
 
-Sie vertritt das Spital nach aussen.
+###### Artikel 12 Personalrecht und Personalvorsorge
 
-2 Soweit der Spitalrat nichts anderes bestimmt, hat die Spitaldirektion:
+<sup>1</sup> Das Spitalpersonal wird mit einem privatrechtlichen Arbeitsvertrag angestellt. Soweit die geltenden Reglemente des Kantonsspitals keine abweichende Regelung enthalten, gelten die Bestimmungen des Schweizerischen Obligationenrechts (SR 220).
 
-a) den Spitalrat bei der Einhaltung und Umsetzung des Leistungsauftrages
-und des Globalkredits zu unterstützen;
-___________
-4
+<sup>2</sup> Das Spitalpersonal untersteht der Verordnung über die Pensionskasse Uri (RB 2.4221). Für Assistenz- und Oberärztinnen und ‑ärzte, die nur vorübergehend im Kantonsspital beschäftigt sind und die sich über eine andere genügende Versicherung ausweisen, sind Ausnahmen zulässig.
 
-SR 832.10; 832.101
+###### Artikel 13 Rechtsbeziehungen und Rechte der Patientinnen und Patienten
 
-4
+<sup>1</sup> Die Rechtsbeziehungen zwischen dem Kantonsspital und den Patientinnen und Patienten unterstehen öffentlichem Recht.
 
-20.3221
-b) dafür zu sorgen, dass die zur Verfügung stehenden Mittel wirtschaftlich
-und zweckmässig eingesetzt werden;
-c) die Qualitätssicherung und das spitalinterne Controlling sicherzustellen;
-d) die zentralen personellen, administrativen, wirtschaftlichen und technischen Dienste des Kantonsspitals zu leiten;
-e) die Arbeit des Spitalrates und der Spitalleitung vorzubereiten, zu unterstützen und deren Beschlüsse zu vollziehen.
-Artikel 15
+<sup>2</sup> Die Rechte der Patientinnen und Patienten richten sich nach dem Erwachsenenschutzrecht des Zivilgesetzbuchs (SR 210, Artikel 360 ff.) und dem Gesundheitsgesetz (RB 30.2111, Artikel 47 ff.).
 
-Revisionsstelle
+###### Artikel 14 Medizinische Akten
 
-1 Die gewählte Revisionsstelle hat ihre Aufgabe nach anerkannten revisi-
+<sup>1</sup> Das Recht an medizinischen Akten richtet sich nach dem Gesundheitsgesetz (RB 30.2111, Artikel 35).
 
-onstechnischen Grundsätzen zu erfüllen.
-Revisionsstelle prüft die Buchführung und die Jahresrechnung des
-Kantonsspitals. Sie erstattet darüber dem Spitalrat und der zuständigen Direktion5 jährlich einen Revisionsbericht.
+###### Artikel 15 Haftung
 
-2 Die
+<sup>1</sup> Die Haftung des Kantonsspitals und dessen Organen richtet sich nach den Bestimmungen der Kantonsverfassung (RB 1.1101, Artikel 4 und 5).
 
-3. Kapitel:
+# 8 Schlussbestimmungen
 
-LEISTUNGSAUFTRAG UND GLOBALKREDIT
+###### Artikel 16 Ausführungsrecht
 
-1. Abschnitt:
+<sup>1</sup> Der Landrat ergänzt dieses Gesetz durch Verordnung und führt es näher aus.
 
-Leistungsauftrag und Controlling
+###### Artikel 17 Aufhebung bisherigen Rechts
 
-Artikel 16
+<sup>1</sup> Das Gesetz vom 12. März 2000 über das Kantonsspital Uri wird aufgehoben.
 
-Grobleistungsauftrag
+###### Artikel 18 Inkrafttreten
 
-1 Der Kanton erteilt dem Kantonsspital einen Grobleistungsauftrag. Dieser:
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Es tritt am 1. Januar 2018 in Kraft.
 
-a) umfasst und verdeutlicht die gemeinwirtschaftlichen Leistungen, die das
-Kantonsspital nach Artikel 3 dieses Gesetzes zu erbringen hat;
-b) bestimmt, welche zusätzlichen Leistungen der Kanton beim Kantonsspital bestellt.
-2 Der Grobleistungsauftrag gilt in der Regel für die Dauer von vier Jahren.
-Artikel 17
+AB 10.02.2017
 
-Detailleistungsauftrag
+# Änderungstabelle - Nach Beschluss
 
-Der Detailleistungsauftrag verfeinert den Grobleistungsauftrag. Er bestimmt
-die Leistungen, die der Kanton beim Kantonsspital für das kommende Jahr
-bestellt und äussert sich auch zu den mutmasslichen exogenen Einflüssen.
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 24.09.2017 | 01.01.2018 | Erlass | Erstfassung | AB 10.02.2017 |
 
-___________
-5
+# Änderungstabelle - Nach Artikel
 
-Gesundheits-, Sozial- und Umweltdirektion; vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322).
-
-5
-
-20.3221
-Artikel 18
-
-Controlling
-
-1 Die zuständige Direktion6 hat die Einhaltung des vereinbarten Leistungs-
-
-auftrages zuhanden des Regierungsrates bzw. des Landrates zu begleiten,
-zu überwachen und auszuwerten.
-2 Sie kann das Controlling selber vornehmen oder Dritte damit beauftragen.
-3 Das Kantonsspital ist verpflichtet, alle erforderlichen Unterlagen für das
-Controlling vorzulegen.
-2. Abschnitt:
-
-Globalkredit
-
-Artikel 19
-
-Grundsatz
-
-1 Der Landrat gewährt dem Kantonsspital mit dem Staatsvoranschlag einen
-
-Globalkredit, um die ungedeckten Kosten aus dem Leistungsauftrag abzugelten.
-2 Der Globalkredit gilt als Voranschlagskredit.
-Artikel 20
-
-Kreditübertretung und Betriebsgewinne
-
-1 Reicht der Globalkredit nicht aus, um eine ausgeglichene Spitalrechnung
-
-zu erreichen, wird der Fehlbetrag:
-a) zulasten der Staatsrechnung übernommen, sofern die Kreditübertretung
-nachweisbar auf Einflüsse zurückzuführen ist, die das Kantonsspital
-nicht beeinflussen konnte (exogene Einflüsse);
-b) auf die neue Rechnung des Kantonsspitals übertragen, sofern dieses die
-Kreditübertretung hätte vermeiden können (endogene Einflüsse).
-2 Wird der Globalkredit nicht voll beansprucht, fällt der Betriebsgewinn in die
-Staatskasse, soweit er auf exogene Einflüsse zurückzuführen ist. Ist er auf
-endogene Einflüsse zurückzuführen, wird der Betriebsgewinn je zur Hälfte
-dem Kanton und dem Kantonsspital zugeteilt.
-3 Im Streitfall entscheidet der Regierungsrat endgültig.
-4. Kapitel:
-
-BETRIEBSEINRICHTUNGEN
-
-Artikel 21
-1 Zur Erfüllung des Leistungsauftrages sowie im Rahmen der verfügbaren
-
-Kredite und der verfassungsmässigen Finanzkompetenzen stellt der Kanton
-dem Kantonsspital die erforderlichen Gebäulichkeiten und grössere technische, medizinische und administrative Einrichtungen kostendeckend zur
-Verfügung.
-___________
-
-6
-
-Gesundheits-, Sozial- und Umweltdirektion; vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322).
-
-6
-
-20.3221
-2 Der bauliche und betriebliche Unterhalt, Ersatzinvestitionen sowie kleinere
-
-technische, medizinische und administrative Einrichtungen sind Sache des
-Kantonsspitals. Sie werden, unter Berücksichtigung allfälliger Leistungen
-Dritter, mit einem Pauschalbetrag abgegolten, der Bestandteil des Globalkredits ist.
-3 Der nicht beanspruchte Teil des Pauschalbetrages nach Absatz 2 verfällt
-am Ende des Budgetjahres.
-5. Kapitel:
-
-WEITERE BESTIMMUNGEN
-
-Artikel 227
-
-Personalvorsorge für das Spitalpersonal
-
-Das Spitalpersonal untersteht der Verordnung über die Pensionskasse Uri8.
-Für Assistenz- und Oberärztinnen und -ärzte, die nur vorübergehend im
-Kantonsspital beschäftigt sind und die sich über eine andere genügende
-Versicherung ausweisen, sind Ausnahmen zulässig.
-Artikel 23
-
-Rechte der Patientinnen und Patienten
-
-Die Rechte der Patientinnen und Patienten richten sich nach dem Gesetz
-über das Gesundheitswesen9.
-Artikel 24
-
-Medizinische Akten
-
-Das Recht an medizinischen Akten richtet sich nach dem Gesetz über das
-Gesundheitswesen10.
-Artikel 25
-
-Haftung
-
-Die Haftung des Kantonsspitals und dessen Organe richtet sich nach den
-Bestimmungen der Kantonsverfassung11.
-6. Kapitel:
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Artikel 26
-
-Übergangsbestimmung
-
-1 Der Regierungsrat bestimmt, wann das System des Globalkredits einge-
-
-führt wird. Solange dieses System nicht in Kraft ist, richtet sich die Finanzie___________
-
-7
-
-Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 25. November 2005).
-8
-RB 2.4221
-9
-RB 30.2111
-10
-RB 30.2111
-11
-RB 1.1101, Art. 4 und 5
-
-7
-
-20.3221
-rung des Kantonsspitals nach dem bisherigen Recht12. Während dieser Zeit
-sind die Spitalorgane verpflichtet, zusammen mit dem Kanton die Spitalfinanzierung nach dem neuen System zu erproben.
-2 Gewählte Beamtinnen und Beamte bleiben bis zum Ablauf der laufenden
-Amtsdauer im Amt, sofern der Wahlbeschluss nichts anderes bestimmt.
-3 Behörden, die nach bisherigem Recht gewählt worden sind, werden auf
-das Ende der laufenden Amtsdauer aufgelöst, sofern der Wahlbeschluss
-nichts anderes bestimmt.
-Artikel 27
-...
-
-Änderung bisherigen Rechts
-
-13
-
-Artikel 28
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-das Gesetz vom 3. Dezember 1978 über das Kantonsspital Uri14;
-die Vollziehungsverordnung vom 2. Mai 1979 über das Kantonsspital Uri15.
-Artikel 29
-
-Inkrafttreten
-
-1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Der Regierungsrat bestimmt, wann es in Kraft tritt16.
-
-Im Namen des Volkes
-Der Landammann: Peter Mattli
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-12
-
-Gesetz vom 3. Dezember 1978 über des Kantonsspital Uri und Vollziehungsverordnung
-vom 2. Mai 1979 über das Kantonsspital Uri.
-13
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-14
-RB 20.3221
-15
-RB 20.3222
-16
-Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 2000 (AB vom 26. Mai 2000).
-
-8
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.09.2017 | 01.01.2018 | Erstfassung | AB 10.02.2017 |
