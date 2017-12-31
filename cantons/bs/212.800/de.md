@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.800"
 title: "Verordnung zur Einführung des Bundesgesetzes zum Haager Adoptionsübereinkommen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.800/versions/2561/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.800/versions/4327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2868"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Einführung des Bundesgesetzes zum Haager Adoptionsübereinkommen
 
-Vom 11. Februar 2003 (Stand 1. Januar 2013)
+Vom 11. Februar 2003 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,17 +27,17 @@ beschliesst:
 
 <sup>2</sup> Die Zentrale Behörde stellt die nötigen Informationen bereit, erteilt die Bewilligungen für die Aufnahme von Kindern zwecks Adoption, begleitet das Adoptionsverfahren und übt die Aufsicht über Pflegeverhältnisse, die im Hinblick auf eine spätere Adoption entstanden sind, gemäss Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^3] aus.
 
-###### § 2 \* Kenntnis der Abstammung ZGB Art. 268c
+###### § 2 Kenntnis der Abstammung ZGB Art. 268d \*
 
-<sup>1</sup> Gesuche um Auskunft über die Personalien der leiblichen Eltern sowie um Beratung sind bei der Kindes- und Erwachsenenschutzbehörde (KESB) schriftlich einzureichen. Die oder der Gesuchstellende hat sich durch einen Personalausweis zu legitimieren.
+<sup>1</sup> Gesuche um Auskunft über die Personalien der leiblichen Eltern, deren direkte Nachkommen und des Kindes sowie um Beratung sind bei der Zentralen Behörde schriftlich einzureichen. Die oder der Gesuchstellende hat sich durch einen Personalausweis zu legitimieren. \*
 
 ###### § 3 Gebühren
 
 <sup>1</sup> Das Erziehungsdepartement erhebt für seine Tätigkeiten als Zentrale Behörde Gebühren. Diese betragen für Einzelpersonen und für Ehepaare für eine vollständige Eignungsabklärung CHF 1'500, für einen Sozialbericht CHF 500 und für das Ausstellen sowie Ändern und Erneuern von Bewilligungen, Dokumenten und Berichten je CHF 50 bis CHF 300. Die Kosten für Übersetzungen, Gutachten Dritter und das Übermitteln von Dokumenten berechnen sich nach dem effektiven Aufwand. In verwickelten Fällen können die Gebühren bis zu 100% erhöht werden. Ehepaare haften solidarisch. In Härtefällen können die Gebühren reduziert oder erlassen werden. \*
 
-<sup>2</sup> Die Aufsicht über Pflegeverhältnisse erfolgt gemäss Verordnung über die Aufnahme von Kindern in Familien- und Heimpflege grundsätzlich unentgeltlich.
+<sup>2</sup> Die Aufsicht über Pflegeverhältnisse erfolgt gemäss Verordnung über die Aufnahme, Betreuung und Förderung von Kindern und Jugendlichen in Familienpflege (Pflegefamilienverordnung, PFVO) vom 6. Dezember 2016 grundsätzlich unentgeltlich. \*
 
-<sup>3</sup> Die KESB kann für die Behandlung von Gesuchen gemäss Art. 268c ZGB, die über die blosse Bekanntgabe der Personalien der leiblichen Eltern hinausgehen, Gebühren erheben. Die Höhe der Gebühren richtet sich nach dem Gebührenrahmen der KESB gemäss § 23 Ziff. 1 lit. f der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG). \*
+<sup>3</sup> Die Zentrale Behörde kann für die Behandlung von Gesuchen gemäss Art. 268d ZGB, die über die blosse Bekanntgabe der Personalien der leiblichen Eltern, deren direkte Nachkommen und des Kindes hinausgehen, Gebühren erheben. Die Höhe der Gebühren richtet sich nach dem effektiven Aufwand. \*
 
 Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4]
 
@@ -50,8 +50,10 @@ KB 19.02.2003
 | 11.02.2003 | 20.02.2003 | Erlass | Erstfassung | KB 19.02.2003 |
 | 09.12.2008 | 01.01.2009 | § 1 Abs. 1 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 3 Abs. 1 | geändert | - |
-| 16.04.2013 | 01.01.2013 | § 2 | totalrevidiert | - |
-| 16.04.2013 | 01.01.2013 | § 3 Abs. 3 | geändert | - |
+| 21.11.2017 | 01.01.2018 | § 2 | Titel geändert | KB 25.11.2017 |
+| 21.11.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | KB 25.11.2017 |
+| 21.11.2017 | 01.01.2018 | § 3 Abs. 2 | geändert | KB 25.11.2017 |
+| 21.11.2017 | 01.01.2018 | § 3 Abs. 3 | geändert | KB 25.11.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -59,9 +61,11 @@ KB 19.02.2003
 |---|---|---|---|---|
 | Erlass | 11.02.2003 | 20.02.2003 | Erstfassung | KB 19.02.2003 |
 | § 1 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 2 | 16.04.2013 | 01.01.2013 | totalrevidiert | - |
+| § 2 | 21.11.2017 | 01.01.2018 | Titel geändert | KB 25.11.2017 |
+| § 2 Abs. 1 | 21.11.2017 | 01.01.2018 | geändert | KB 25.11.2017 |
 | § 3 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 3 Abs. 3 | 16.04.2013 | 01.01.2013 | geändert | - |
+| § 3 Abs. 2 | 21.11.2017 | 01.01.2018 | geändert | KB 25.11.2017 |
+| § 3 Abs. 3 | 21.11.2017 | 01.01.2018 | geändert | KB 25.11.2017 |
 
 [^1]: SR 211.221.31.
 [^2]: SR 210.
