@@ -3,1797 +3,684 @@ jurisdiction: "OW"
 number: "122.11"
 title: "Vollziehungsverordnung zum Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/69084/de"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/122.11/versions/1648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13498"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.11
-Vollziehungsverordnung
-zum Gesetz über die Ausübung der politischen
-Rechte *
-(Abstimmungsverordnung)
-vom 1. März 1974 (Stand 1. Februar 2010)
+
+Vollziehungsverordnung<br>zum Gesetz über die Ausübung der politischen Rechte \*
+
+(Abstimmungsverordnung, AV)
+
+vom 01.03.1974 (Stand 01.01.2018)
+
 Der Kantonsrat des Kantons Obwalden erlässt,
-gestützt auf das
-17. Februar 19741),
 
-Gesetz
-
-über
-
-die
-
-Volksabstimmungen
-
-vom
+gestützt auf das Gesetz über die Volksabstimmungen vom 17. Februar 1974[^1],
 
 auf Antrag des Regierungsrates,
+
 als Verordnung:
-1. Stimmregister
-Art. 1
 
-Allgemeines und besonderes Stimmregister
+# 1. Stimmregister
 
-1
+###### Art. 1 Allgemeines und besonderes Stimmregister
 
-Die Einwohnergemeinde führt ein allgemeines Stimmregister, in das sie
-alle Einwohner aufnimmt, die in eidgenössischen oder kantonalen
-Angelegenheiten stimmberechtigt sind.
-2
+<sup>1</sup> Die Einwohnergemeinde führt ein allgemeines Stimmregister, in das sie alle Einwohner aufnimmt, die in eidgenössischen oder kantonalen Angelegenheiten stimmberechtigt sind.
 
-Zwischen eidgenössisch und kantonal Stimmberechtigten ist im
-allgemeinen Stimmregister deutlich zu unterscheiden.
-3
+<sup>2</sup> Zwischen eidgenössisch und kantonal Stimmberechtigten ist im allgemeinen Stimmregister deutlich zu unterscheiden.
 
-Das allgemeine Stimmregister dient den andern öffentlich-rechtlichen
-Körperschaften der Gemeinde als Grundlage bei der Führung ihrer
-besonderen Stimmregister.
-4
+<sup>3</sup> Das allgemeine Stimmregister dient den andern öffentlich-rechtlichen Körperschaften der Gemeinde als Grundlage bei der Führung ihrer besonderen Stimmregister.
 
-Der Stimmregisterführer prüft, wer gemäss Verfassung stimmberechtigt
-und ins Stimmregister aufzunehmen ist, und sorgt für laufende
-Nachführung.
-5
+<sup>4</sup> Der Stimmregisterführer prüft, wer gemäss Verfassung und Gesetz stimmberechtigt und ins Stimmregister aufzunehmen ist und sorgt für laufende Nachführung. \*
 
-Für Abschriften des allgemeinen Stimmregisters und zusätzliche
-Angaben können die Einwohnergemeinden eine Gebühr beziehen.
+<sup>5</sup> Für Abschriften des allgemeinen Stimmregisters und zusätzliche Angaben können die Einwohnergemeinden eine Gebühr beziehen.
 
-1
+###### Art. 2 \* Bereinigung
 
-GDB 122.1
+<sup>1</sup> Das Stimmregister steht den stimmberechtigten Gemeindeeinwohnern zur Einsicht und Abschrift offen.
 
-OGS 1976, 5
+<sup>2</sup> Vor einer Wahl oder Abstimmung sind Eintragungen bis zum fünften Vortag des Wahl- oder Abstimmungstages vorzunehmen, wenn feststeht, dass die Voraussetzungen zur Teilnahme am Abstimmungstag erfüllt sind. Nachher gilt das Stimmregister als geschlossen.
 
-122.11
-Art. 2 *
+<sup>3</sup> Beschwerden wegen Aufnahme oder Nichtaufnahme ins Stimmregister sind beim Gemeinderat einzureichen.
 
-Bereinigung
+###### Art. 3 \* Stimmregister für Auslandschweizer
 
-1
+<sup>1</sup> Der Regierungsrat kann die elektronische Stimmabgabe von Auslandschweizern in Zusammenarbeit mit andern Kantonen sicherstellen; er kann insbesondere den Vollzug der elektronischen Stimmabgabe durch eine Vereinbarung einem andern Kanton übertragen (sogenannte Beherbergungslösung).
 
-Das Stimmregister steht den stimmberechtigten Gemeindeeinwohnern
-zur Einsicht und Abschrift offen.
-2
+<sup>2</sup> Er erlässt die erforderlichen Ausführungsbestimmungen und regelt darin insbesondere:
 
-Vor einer Wahl oder Abstimmung sind Eintragungen bis zum fünften
-Vortag des Wahl- oder Abstimmungstages vorzunehmen, wenn feststeht,
-dass die Voraussetzungen zur Teilnahme am Abstimmungstag erfüllt
-sind. Nachher gilt das Stimmregister als geschlossen.
-3
+- a. die für die elektronische Stimmabgabe nötigen Einzelheiten und Abweichungen von der Abstimmungsgesetzgebung;
+- b. ob das Stimmregister für Auslandschweizer zentral bei der kantonalen Verwaltung, bei der Verwaltung der Einwohnergemeinde Sarnen oder dezentral geführt wird.
 
-Beschwerden wegen Aufnahme oder Nichtaufnahme ins Stimmregister
-sind beim Gemeinderat einzureichen.
-Art. 3 *
+###### Art. 4 \* …
 
-Stimmregister für Auslandschweizer
+###### Art. 5 Aufsicht
 
-1
+<sup>1</sup> Der Gemeinderat übt die Aufsicht über die Führung des Stimmregisters aus.
 
-Der Regierungsrat kann die elektronische Stimmabgabe von
-Auslandschweizern in Zusammenarbeit mit andern Kantonen
-sicherstellen; er kann insbesondere den Vollzug der elektronischen
-Stimmabgabe durch eine Vereinbarung einem andern Kanton übertragen
-(sogenannte Beherbergungslösung).
-2
+# 2. Durchführung der Abstimmung
 
-Er erlässt die erforderlichen Ausführungsbestimmungen und regelt darin
-insbesondere:
-a.
-die für die elektronische Stimmabgabe nötigen Einzelheiten und
-Abweichungen von der Abstimmungsgesetzgebung;
-b.
-ob das Stimmregister für Auslandschweizer zentral bei der
-kantonalen Verwaltung, bei der Verwaltung der Einwohnergemeinde
-Sarnen oder dezentral geführt wird.
-Art. 4 *
+## 2.1. Allgemeines
 
-…
+### 2.1.1. Offene Abstimmungen
 
-Art. 5
+###### Art. 6 Bekanntgabe
 
-Aufsicht
+<sup>1</sup> Die erste Bekanntgabe einer Gemeindeversammlung hat mindestens drei Wochen vor dem Versammlungstag im Amtsblatt zu erfolgen. Die Gemeinden können durch Verordnung weitergehende Vorschriften erlassen, insbesondere über wiederholte und zusätzliche Publikation sowie über weitere Publikationsmittel.
 
-1
+<sup>2</sup> Die dreiwöchige Frist ist eingehalten, wenn die Bekanntgabe einer Gemeindeversammlung, die an einem Freitag stattfindet, im drei Wochen vorher erscheinenden Amtsblatt erfolgt.
 
-Der Gemeinderat übt die Aufsicht über die Führung des Stimmregisters
-aus.
+###### Art. 7 Hinweis auf Stimmrecht
 
-2
+<sup>1</sup> Der Versammlungsleiter hat zu Beginn einer Gemeindeversammlung auf die Vorschriften über das Stimmrecht hinzuweisen.
 
-122.11
-2. Durchführung der Abstimmung
-2.1. Allgemeines
-2.1.1. Offene Abstimmungen
-Art. 6
+###### Art. 8 Stimmenzähler
 
-Bekanntgabe
+<sup>1</sup> Der Versammlungsleiter bestimmt die Anzahl der Stimmenzähler und das Verfahren der Abzählung.
 
-1
+<sup>2</sup> Bei jeder Art von Abstimmung haben die Stimmenzähler ihre Ergebnisse einzeln dem Versammlungsleiter zu melden.
 
-Die erste Bekanntgabe einer Gemeindeversammlung hat mindestens
-drei Wochen vor dem Versammlungstag im Amtsblatt zu erfolgen. Die
-Gemeinden können durch Verordnung weitergehende Vorschriften
-erlassen, insbesondere über wiederholte und zusätzliche Publikation
-sowie über weitere Publikationsmittel.
-2
+###### Art. 9 Rückkommensanträge
 
-Die dreiwöchige Frist ist eingehalten, wenn die Bekanntgabe einer
-Gemeindeversammlung, die an einem Freitag stattfindet, im drei Wochen
-vorher erscheinenden Amtsblatt erfolgt.
-Art. 7
+<sup>1</sup> Nach Erledigung eines Geschäftes können keine Rückkommensanträge mehr gestellt werden.
 
-Hinweis auf Stimmrecht
+<sup>2</sup> Ein Geschäft gilt nach Bekanntgabe des Ergebnisses der Schlussabstimmung oder mit der Feststellung des Versammlungsleiters, dass keine Abstimmung erforderlich ist, als erledigt.
 
-1
+###### Art. 10 Schluss der Debatte
 
-Der Versammlungsleiter hat zu Beginn einer Gemeindeversammlung auf
-die Vorschriften über das Stimmrecht hinzuweisen.
-Art. 8
+<sup>1</sup> Die Gemeindeversammlung kann auf einen Ordnungsantrag hin beschliessen, die freie Diskussion über ein Geschäft abzubrechen.
 
-Stimmenzähler
+<sup>2</sup> Kommt ein solcher Beschluss zustande, haben noch die Antragsteller in der Reihenfolge ihrer Anträge das Wort.
 
-1
+### 2.1.2. Urnenabstimmungen
 
-Der Versammlungsleiter bestimmt die Anzahl der Stimmenzähler und
-das Verfahren der Abzählung.
-2
+###### Art. 11 Stimmrechtsausweis a. Inhalt
 
-Bei jeder Art von Abstimmung haben die Stimmenzähler ihre Ergebnisse
-einzeln dem Versammlungsleiter zu melden.
-Art. 9
+<sup>1</sup> Der Stimmrechtsausweis enthält folgende zur Identifizierung erforderlichen Angaben über die Person des Stimmberechtigten: Name, Vorname, AHV-Nummer oder Jahrgang und Adresse. \*
 
-Rückkommensanträge
+<sup>2</sup> Bei einer Gesamterneuerungswahl kann der Stimmrechtsausweis im Hinblick auf weitere Wahlgänge mit perforierten Talons versehen werden, von denen jeder zur Teilnahme an einem bestimmten Wahlgang berechtigt.
 
-1
+###### Art. 12 b. Nichterhalt
 
-Nach Erledigung eines Geschäftes können keine Rückkommensanträge
-mehr gestellt werden.
-2
+<sup>1</sup> Beschwerden wegen Nichterhalt des Stimmrechtsausweises sind bis spätestens eine Woche vor dem Abstimmungssonntag beim Stimmregisterführer des Stimmortes anzubringen.
 
-Ein Geschäft gilt nach Bekanntgabe des Ergebnisses der Schlussabstimmung oder mit der Feststellung des Versammlungsleiters, dass
-keine Abstimmung erforderlich ist, als erledigt.
+<sup>2</sup> Der Stimmregisterführer erledigt die Beschwerde unter Vorbehalt des Weiterzuges an den Gemeinderat.
 
-3
+<sup>3</sup> Nach Weiterzug an den Gemeinderat erlässt der Gemeindepräsident vorsorgliche Verfügungen.
 
-122.11
-Art. 10
+###### Art. 13 c. Verlust
 
-Schluss der Debatte
+<sup>1</sup> Bei Verlust des Stimmrechtsausweises darf kein Ersatz ausgestellt werden.
 
-1
+###### Art. 14 \* Stimmmaterial
 
-Die Gemeindeversammlung kann auf einen Ordnungsantrag hin
-beschliessen, die freie Diskussion über ein Geschäft abzubrechen.
-2
+<sup>1</sup> Das amtliche Stimmmaterial besteht aus: \*
 
-Kommt ein solcher Beschluss zustande, haben noch die Antragsteller in
-der Reihenfolge ihrer Anträge das Wort.
-2.1.2. Urnenabstimmungen
-Art. 11
+- a. \* dem Stimmkuvert;
+- b. \* dem Stimmrechtsausweis;
+- c. \* …
+- d. \* dem Stimm- oder Wahlzettel;
+- e. \* der Abstimmungsvorlage und der erläuternden Botschaft.
 
-Stimmrechtsausweis
-a. Inhalt
+<sup>2–3</sup> … \*
 
-1
+<sup>4</sup> In der Gemeindekanzlei sind genügend weitere Botschaften zum Nachbezug bereitzuhalten. \*
 
-Der Stimmrechtsausweis enthält folgende zur Identifizierung
-erforderlichen Angaben über die Person des Stimmberechtigten: Name,
-Vorname, AHV-Nummer oder Jahrgang und Adresse. *
-2
+<sup>5</sup> In den Abstimmungslokalen sind Stimm- und Wahlzettel in genügender Anzahl zum Nachbezug bereitzuhalten.
 
-Bei einer Gesamterneuerungswahl kann der Stimmrechtsausweis im
-Hinblick auf weitere Wahlgänge mit perforierten Talons versehen werden,
-von denen jeder zur Teilnahme an einem bestimmten Wahlgang
-berechtigt.
-Art. 12
+###### Art. 15 \* Kostentragung
 
-b. Nichterhalt
+<sup>1</sup> Die Kosten der Herstellung von Stimmrechtsausweisen, Stimm- oder Wahlzetteln und Stimmkuverts trägt in kantonalen Angelegenheiten der Kanton. \*
 
-1
+<sup>2</sup> … \*
 
-Beschwerden wegen Nichterhalt des Stimmrechtsausweises sind bis
-spätestens eine Woche vor dem Abstimmungssonntag beim Stimmregisterführer des Stimmortes anzubringen.
-2
+###### Art. 16 \* Ausgestaltung des Stimmkuverts \*
 
-Der Stimmregisterführer erledigt die Beschwerde unter Vorbehalt des
-Weiterzuges an den Gemeinderat.
-3
+<sup>1</sup> Das Stimmkuvert dient gleichzeitig für die Zustellung des Stimmmaterials sowie als amtliches und von der Gemeinde frankiertes Rücksendekuvert für die Stimmabgabe. Es enthält keine Angaben über die Stimmberechtigung. \*
 
-Nach Weiterzug an den Gemeinderat erlässt der Gemeindepräsident
-vorsorgliche Verfügungen.
-Art. 13
+<sup>2</sup> Die Herstellung wird durch den Kanton veranlasst. \*
 
-c. Verlust
+<sup>3</sup> Der Regierungsrat kann Ausführungsbestimmungen über die Stimmkuverts und die darauf abgestimmten Stimmrechtsausweise erlassen. \*
 
-1
+###### Art. 17 \* …
 
-Bei Verlust des Stimmrechtsausweises darf kein Ersatz ausgestellt
-werden.
-Art. 14 *
-1
+###### Art. 18 b. Unterzeichnung des Wahlvorschlages
 
-Stimmmaterial
+<sup>1</sup> Ein schriftlicher Wahlvorschlag ist zu unterzeichnen.
 
-Das Stimmmaterial besteht aus: *
-a.
-dem amtlichen Zustell- und vorfrankierten Rücksendekuvert samt
-Stimmrechtsausweis;
-4
+<sup>2</sup> Nebst der Unterschrift haben die Unterzeichner ihren Namen, Vornamen und ihre Adresse in Block- oder Maschinenschrift auf dem Wahlvorschlag anzugeben.
 
-122.11
-b. * dem Stimm- oder Wahlzettel;
-c. * …
-d. * der Abstimmungsvorlage und erläuternden Botschaft.
-2
+###### Art. 19 c. Ersatzvorschläge
 
-…*
+<sup>1</sup> Ersatzvorschläge werden an die Stelle amtlich gestrichener Kandidaten gesetzt.
 
-3
+###### Art. 20 d. Stimmabgabe bei Gesamterneuerungswahlen
 
-Es ist zulässig, die Abstimmungsvorlage und erläuternde Botschaft
-jedem Haushalt nur einmal zuzustellen, es sei denn, ein
-Haushaltsmitglied verlange die persönliche Zustellung.
-4
+<sup>1</sup> Kandidaten, denen man die Stimme geben will, sind auf dem Wahlzettel mit einem Kreuz (x) zu bezeichnen.
 
-In der Gemeindekanzlei sind genügend weitere Botschaften zum
-Nachbezug bereitzuhalten. Die Möglichkeit zum Nachbezug ist im
-Amtsblatt zu veröffentlichen.
-5
+<sup>2</sup> Das Kreuz wird in das Rechteck geschrieben, das vor jedem Namen gedruckt ist.
 
-In den Abstimmungslokalen sind Stimm- und Wahlzettel in genügender
-Anzahl zum Nachbezug bereitzuhalten.
-Art. 15 *
+<sup>3</sup> Wahlzettel, auf denen Namen deutlich gestrichen sind, sind gültig. \*
 
-Kostentragung
+###### Art. 21 e. zweiter Wahlgang
 
-1
+<sup>1</sup> Der Gemeinderat lässt die Namen der nicht gewählten Kandidaten, welche nicht auf ihre Kandidatur verzichten, in der Reihenfolge der erzielten Stimmen auf den Wahlzettel des zweiten Wahlganges drucken. Neue Wahlvorschläge werden in der Reihenfolge der Einreichung am Schluss angefügt. \*
 
-Die Kosten der Herstellung von Stimmrechtsausweisen, Stimm- oder
-Wahlzetteln und Stimmkuverts trägt in kantonalen Angelegenheiten der
-Kanton. *
-2
+<sup>2</sup> Haben mehrere Kandidaten gleich viele Stimmen erhalten, so richtet sich die Reihenfolge nach dem Alphabet. \*
 
-…*
+<sup>3</sup> Der Wahlzettel sowie der Stimmrechtsausweis, sofern dieser nicht bereits im Besitze des Stimmberechtigten ist, wird den Stimmbürgern spätestens eine Woche vor dem Wahlsonntag zugestellt.
 
-Art. 16 *
+###### Art. 22 \* …
 
-Ausgestaltung von Zustell- und Rücksendekuvert
+###### Art. 23 \* Stimmlokal a. Einrichtung
 
-1
+<sup>1</sup> Die Urnenabstimmungen finden in geeigneten Lokalen statt.
 
-Das Zustell- und Rücksendekuvert dient gleichzeitig für die Zustellung
-des Stimmmaterials sowie als amtliches und von der Gemeinde
-frankiertes Rücksendekuvert für die Stimmabgabe. Es enthält keine
-Angaben über die Stimmberechtigung.
-2
+<sup>2</sup> Das Lokal soll so beschaffen sein, dass die Stimmenden bequem und ohne Gefährdung des Stimmgeheimnisses ihr Stimmrecht ausüben können.
 
-Der Stimmrechtsausweis in Kartenform wird in eine auf das Zustell- und
-Rücksendekuvert aufgeklebte Sichttasche gesteckt.
-3
+###### Art. 24 b. freier Zugang
 
-Der Druck wird durch den Kanton veranlasst.
+<sup>1</sup> An den Zugängen zum Stimmlokal, welche die Stimmenden in und vor dem Gebäude zu begehen pflegen, darf keine Propaganda getrieben werden; insbesondere ist es verboten, Werbesachen zu verteilen oder Gaben und Unterschriften zu sammeln.
 
-Art. 17 *
+###### Art. 25 c. Ordnung
 
-…
+<sup>1</sup> Das Stimmbüro sorgt für Ruhe und Ordnung im Stimmlokal.
 
-Art. 18
+<sup>2</sup> Diskussion und Propaganda im Stimmlokal sind untersagt.
 
-b. Unterzeichnung des Wahlvorschlages
+<sup>3</sup> Die Stimmenden dürfen sich im Stimmlokal nicht länger als nötig aufhalten.
 
-1
+<sup>4</sup> Das Stimmbüro kann zur Wahrung der Ordnung polizeiliche Hilfe anfordern.
 
-Ein schriftlicher Wahlvorschlag ist zu unterzeichnen.
+###### Art. 26 Mithilfe des Stimmbüros
 
-2
+<sup>1</sup> Ist der Stimmende des Schreibens nicht fähig oder sonstwie körperlich ausserstande, die Stimmabgabe persönlich zu vollziehen, so hat an seiner Stelle ein Mitglied des Stimmbüros nach seinen Weisungen zu handeln; andern Personen ist die Mitwirkung bei der Stimmabgabe untersagt.
 
-Nebst der Unterschrift haben die Unterzeichner ihren Namen, Vornamen
-und ihre Adresse in Block- oder Maschinenschrift auf dem Wahlvorschlag
-anzugeben.
-5
+<sup>2</sup> Das zur Hilfeleistung zugezogene Mitglied des Stimmbüros hat über den Inhalt der Stimmabgabe zu schweigen.
 
-122.11
-Art. 19
+###### Art. 27 Überwachung der Urne
 
-c. Ersatzvorschläge
+<sup>1</sup> Zwei Mitglieder des Stimmbüros haben sich zu überzeugen, dass die Urne bei Beginn der Abstimmung leer ist.
 
-1
+<sup>2</sup> … \*
 
-Ersatzvorschläge werden an die Stelle amtlich gestrichener Kandidaten
-gesetzt.
-Art. 20
+###### Art. 28 \* Urnenöffnung
 
-d. Stimmabgabe bei Gesamterneuerungswahlen
+<sup>1</sup> Hauptabstimmungstag ist der Sonntag.
 
-1
+<sup>2</sup> Der Gemeinderat setzt den Standort und die Öffnungszeiten der Urnen so an, dass möglichst alle Stimmberechtigten an der Abstimmung teilnehmen können.
 
-Kandidaten, denen man die Stimme geben will, sind auf dem Wahlzettel
-mit einem Kreuz (x) zu bezeichnen.
-2
+###### Art. 29 \* Abstimmungsbriefkasten
 
-Das Kreuz wird in das Rechteck geschrieben, das vor jedem Namen
-gedruckt ist.
-3
+<sup>1</sup> Der Gemeinderat bestimmt Anzahl und Standort der Abstimmungsbriefkasten und deren letzte Leerung.
 
-Wahlzettel, auf denen Namen deutlich gestrichen sind, sind gültig. *
+###### Art. 30 \* …
 
-Art. 21
+###### Art. 31 Urnenschluss
 
-e. zweiter Wahlgang
+<sup>1</sup> Am Abstimmungssonntag werden die Urnen um 12.00 Uhr mittags geschlossen. \*
 
-1
+<sup>2</sup> Die Urnen dürfen vor diesem Zeitpunkt zur Auszählung der Stimmen nicht geöffnet werden. Vorbehalten bleibt die Möglichkeit des vorzeitigen Auszählens der brieflich abgegebenen Stimmen gemäss Art. 43 Abs. 3 dieser Verordnung. \*
 
-Der Gemeinderat lässt die Namen der nicht gewählten Kandidaten,
-welche nicht auf ihre Kandidatur verzichten, in der Reihenfolge der
-erzielten Stimmen auf den Wahlzettel des zweiten Wahlganges drucken.
-Neue Wahlvorschläge werden in der Reihenfolge der Einreichung am
-Schluss angefügt. *
-2
+###### Art. 31a \* …
 
-Haben mehrere Kandidaten gleich viele Stimmen erhalten, so richtet
-sich die Reihenfolge nach dem Alphabet. *
-3
+## 1.2. Vorgang der Stimmabgabe
 
-Der Wahlzettel sowie der Stimmrechtsausweis, sofern dieser nicht
-bereits im Besitze des Stimmberechtigten ist, wird den Stimmbürgern
-spätestens eine Woche vor dem Wahlsonntag zugestellt.
-Art. 22 *
+###### Art. 32 \* Stimmabgabe an der Urne
 
-…
+<sup>1</sup> Die Stimmberechtigten geben den Stimmrechtsausweis den Stimmbüromitgliedern ab, welche im Zweifelsfall die Stimmberechtigung überprüfen dürfen.
 
-Art. 23 *
+<sup>2</sup> Die Stimmberechtigten lassen durch ein Mitglied des Stimmbüros ihren Stimm- oder Wahlzettel auf der Rückseite mit dem Kontrollstempelaufdruck der Gemeinde versehen und legen den abgestempelten Stimm- oder Wahlzettel in die Urne.
 
-Stimmlokal
-a. Einrichtung
+<sup>3</sup> Die Stimmabgaben an der Urne sind bis zur gemeinsamen Auszählung unter Wahrung des Stimmgeheimnisses sicher und getrennt von den brieflichen Stimmabgaben aufzubewahren. \*
 
-1
-2
+###### Art. 33–34 \* …
 
-Die Urnenabstimmungen finden in geeigneten Lokalen statt.
+###### Art. 35 \* Briefliche Stimmabgabe a. Vorgehen der Stimmberechtigten
 
-Das Lokal soll so beschaffen sein, dass die Stimmenden bequem und
-ohne Gefährdung des Stimmgeheimnisses ihr Stimmrecht ausüben
-können.
+<sup>1</sup> Wer brieflich stimmen will:
 
-6
+- a. \* legt den persönlich ausgefüllten Stimm- oder Wahlzettel in das Stimmkuvert;
+- b. \* unterschreibt den Stimmrechtsausweis;
+- c. \* klebt das Stimmkuvert zu;
+- d. \* sendet das Stimmkuvert rechtzeitig per Post an die Gemeindekanzlei, gibt es während der Schalteröffnungszeit der Gemeindekanzlei ab oder wirft es in den Abstimmungsbriefkasten der Gemeinde.
 
-122.11
-Art. 24
+###### Art. 36 \* b. Vorarbeiten der Gemeindekanzlei und des Stimmbüros
 
-b. freier Zugang
+<sup>1</sup> Der Abstimmungsbriefkasten der Gemeinde ist regelmässig zu leeren. Die entnommenen Stimmkuverts sind zusammen mit denen, die bei der Gemeindekanzlei eingegangen sind, in einem Protokoll zu erfassen, in einer verschlossenen Urne oder in einem anderen gesicherten Behältnis aufzubewahren und spätestens am Abstimmungstag ungeöffnet zusammen mit dem Protokoll dem Stimmbüro zu übergeben. \*
 
-1
+<sup>2</sup> Ein Mitglied des Stimmbüros trennt unter Mitwirkung von mindestens einem weiteren Mitglied die Stimmrechtsausweise von den Stimmkuverts und prüft die Stimmberechtigung. \*
 
-An den Zugängen zum Stimmlokal, welche die Stimmenden in und vor
-dem Gebäude zu begehen pflegen, darf keine Propaganda getrieben
-werden; insbesondere ist es verboten, Werbesachen zu verteilen oder
-Gaben und Unterschriften zu sammeln.
-Art. 25
+<sup>3</sup> Ein anderes Mitglied des Stimmbüros öffnet unter Mitwirkung von mindestens einem weiteren anderen Mitglied die Stimmkuverts. Die darin enthaltenen Stimm- und Wahlzettel sind sofort uneingesehen und unkontrolliert in eine Urne oder in ein gesichertes Behältnis zu legen. \*
 
-c. Ordnung
+###### Art. 36a \* c. verspätet eingegangene Stimmkuverts
 
-1
+<sup>1</sup> Verspätet eingegangene Stimmkuverts werden nicht in die Auszählung einbezogen. Sie werden mit einem Eingangsvermerk versehen und sind ungeöffnet bis zur Erwahrung bzw. bis zum Ablauf der Beschwerdefrist aufzubewahren.
 
-Das Stimmbüro sorgt für Ruhe und Ordnung im Stimmlokal.
+###### Art. 37–42 \* …
 
-2
+# 3. Ermittlung und Erwahrung der Abstimmungsergebnisse \*
 
-Diskussion und Propaganda im Stimmlokal sind untersagt.
+###### Art. 43 \* Gemeinsame Auszählung
 
-3
+<sup>1</sup> Die Mitglieder des Stimmbüros zählen die Stimm- und Wahlzettel gemeinsam aus. Die Verwendung technischer Hilfsmittel zur Beschleunigung der Zählarbeit im Rahmen des Bundesrechts und der Beizug von Dritten für zudienende Arbeiten sind erlaubt. \*
 
-Die Stimmenden dürfen sich im Stimmlokal nicht länger als nötig aufhalten.
-4
+<sup>2</sup> Die Mitglieder des Stimmbüros öffnen bei Beginn der Auszählung die Urne oder das gesicherte Behältnis mit den brieflich abgegebenen Stimmen. \*
 
-Das Stimmbüro kann zur Wahrung der Ordnung polizeiliche Hilfe
-anfordern.
-Art. 26
+<sup>3</sup> Mit der Auszählung der brieflich abgegebenen Stimm- und Wahlzettel darf erst am Abstimmungssonntag begonnen werden. Teilergebnisse sind geheim zu halten. Das Präsidium des Stimmbüros sorgt durch geeignete Massnahmen für die Einhaltung der Geheimhaltung, insbesondere dass während der Auszählung keine Kontakte zu Dritten hergestellt werden. \*
 
-Mithilfe des Stimmbüros
+<sup>4</sup> Nach Urnenschluss werden die Stimm- und Wahlzettel in verschlossener Urne sowie die Stimmrechtsausweise von je zwei Mitgliedern des Stimmbüros zum gemeinsamen Zähllokal gebracht, wo die Stimm- und Wahlzettel der verschiedenen Urnen vermengt und ausgezählt werden. \*
 
-1
+<sup>5</sup> Das Stimmbüro ermittelt das Ergebnis gesondert nach persönlichen und brieflichen Stimmabgaben. \*
 
-Ist der Stimmende des Schreibens nicht fähig oder sonstwie körperlich
-ausserstande, die Stimmabgabe persönlich zu vollziehen, so hat an
-seiner Stelle ein Mitglied des Stimmbüros nach seinen Weisungen zu
-handeln; andern Personen ist die Mitwirkung bei der Stimmabgabe
-untersagt.
-2
+###### Art. 44 Behandlung ungültiger Stimm- und Wahlzettel \*
 
-Das zur Hilfeleistung zugezogene Mitglied des Stimmbüros hat über den
-Inhalt der Stimmabgabe zu schweigen.
-Art. 27
+<sup>1</sup> Der Entscheid über die Gültigkeit eines Stimm- und Wahlzettels ist vom Stimmbüro zu fällen. \*
 
-Überwachung der Urne
+<sup>2</sup> Bei ungültig erklärten Stimm- und Wahlzetteln ist der Grund auf deren Rückseite anzugeben. \*
 
-1
+###### Art. 45 \* Nachzählung
 
-Zwei Mitglieder des Stimmbüros haben sich zu überzeugen, dass die
-Urne bei Beginn der Abstimmung leer ist.
-2
+<sup>1</sup> Liegen konkrete Anhaltspunkte für eine fehlerhafte Auszählung oder ein gesetzwidriges Verhalten beim Auszählvorgang vor, so zählt das Stimmbüro das Ergebnis nach.
 
-Wird die Vorurne auch als Haupturne verwendet, hat die Überprüfung
-durch den Präsidenten des Stimmbüros bereits bei Eröffnung der Vorurne
-stattzufinden.
-Art. 28 *
-1
+###### Art. 46 Absolutes Mehr
 
-Urnenöffnung
+<sup>1</sup> Das absolute Mehr wird wie folgt berechnet: Von der Zahl der abgegebenen Stimm- oder Wahlzettel werden die ungültigen und leeren abgezogen; die so ermittelte Stimmenzahl wird durch zwei geteilt; die nächsthöhere ganze Zahl ist das absolute Mehr. \*
 
-Hauptabstimmungstag ist der Sonntag.
+###### Art. 46a \* Losziehung
 
-2
+<sup>1</sup> Die Ziehung des Loses bei gleicher Stimmenzahl ist öffentlich und erfolgt manuell. Zur Losziehung sind die Kandidierenden mit gleicher Stimmenzahl einzuladen.
 
-Der Gemeinderat setzt den Standort und die Öffnungszeiten der Urnen
-so an, dass möglichst alle Stimmberechtigten an der Abstimmung
-teilnehmen können.
-7
+<sup>2</sup> Sind in der gleichen Gemeinde Kandidaten gewählt, die aus verwandtschaftlichen Gründen nicht gleichzeitig derselben Behörde angehören dürfen, so gilt jener mit der höheren Stimmenzahl als gewählt. Bei Stimmengleichheit entscheidet der Gemeinderat durch Losziehung.
 
-122.11
-Art. 29 *
+<sup>3</sup> Wohnen die Kandidaten in verschiedenen Gemeinden, so entscheidet der Regierungsrat unabhängig von der erreichten Stimmenzahl durch Losziehung.
 
-Abstimmungsbriefkasten
+###### Art. 47 Protokoll
 
-1
+<sup>1</sup> Das Stimmbüro hat über die Abstimmung ein Protokoll auszufertigen.
 
-Der Gemeinderat bestimmt Anzahl und Standort der Abstimmungsbriefkasten und deren letzte Leerung.
-Art. 30 *
+<sup>2</sup> Dies enthält insbesondere: \*
 
-…
+- a. \* den Gegenstand, das Datum und den Ort der Abstimmung;
+- b. \* die Zahl der Stimmberechtigten;
+- c. \* die Zahl der brieflichen Stimmabgaben;
+- d. \* die Zahl der abgegebenen Stimm- und Wahlzettel;
+- e. \* die Zahl der ungültigen und leeren Stimm- und Wahlzettel;
+- f. \* die Zahl der in Betracht fallenden Stimm- und Wahlzettel;
+- g. \* die Aufteilung der in Betracht fallenden Stimmen nach JA und NEIN bzw. nach den Namen der Kandidaten, auf welche sie gefallen sind;
+- h. \* die Unterschriften des Präsidenten und eines Mitglieds des Stimmbüros.
 
-Art. 31
+<sup>3</sup> Ein Doppel des Protokolls ist im Gemeindearchiv niederzulegen.
 
-Urnenschluss
+###### Art. 48 Mitteilung und Veröffentlichung \*
 
-1
+<sup>1</sup> Bei eidgenössischen und kantonalen Abstimmungen meldet das Stimmbüro das Gemeindeergebnis sofort der Staatskanzlei. \*
 
-Am Abstimmungssonntag werden die Urnen um 12 Uhr mittags
-geschlossen.
-2
+<sup>2</sup> Die Staatskanzlei veröffentlicht die gemeldeten Gemeindeergebnisse am Abstimmungssonntag als provisorisches Kantonsergebnis. Sie kann sie zudem als kantonale Zwischenergebnisse bekannt geben. \*
 
-Die Urnen dürfen vor diesem Zeitpunkt zur Auszählung der Stimmen
-nicht geöffnet werden. Vorbehalten bleibt die Möglichkeit des vorzeitigen
-Auszählens der brieflich abgegebenen Stimmen gemäss Art. 43 Abs. 3
-dieser Verordnung. *
-Art. 31a *
+<sup>3</sup> Das Stimmbüro überbringt das Protokoll entweder persönlich oder stellt es mit der Post zu. \*
 
-Losziehung
+<sup>4</sup> Die Staatskanzlei veröffentlicht das definitive Kantonsergebnis im nächsten Amtsblatt (amtliche Veröffentlichung). \*
 
-1
+<sup>5</sup> Bei Gemeindeabstimmungen sorgt das Stimmbüro für die Veröffentlichung des Gemeindeergebnisses am Abstimmungssonntag und die Gemeindekanzlei für die Veröffentlichung im nächsten Amtsblatt. \*
 
-Sind in der gleichen Gemeinde Kandidaten gewählt, die aus
-verwandtschaftlichen Gründen nicht gleichzeitig derselben Behörde
-angehören dürfen, so gilt jener mit der höheren Stimmenzahl als gewählt.
-Bei Stimmengleichheit entscheidet der Gemeinderat durch Losziehung.
-2
+<sup>6</sup> Gewählte werden bei eidgenössischen und kantonalen Wahlen durch den Regierungsrat, bei Gemeindewahlen durch den Gemeinderat schriftlich benachrichtigt. \*
 
-Wohnen die Kandidaten in verschiedenen Gemeinden, so entscheidet
-der Regierungsrat unabhängig von der erreichten Stimmenzahl durch
-Losziehung.
-1.2. Vorgang der Stimmabgabe
-Art. 32 *
+###### Art. 49 Aufbewahrung
 
-Stimmabgabe an der Urne
+<sup>1</sup> Das Stimmbüro bewahrt die Stimmrechtsausweise sowie die eingelegten Stimm- und Wahlzettel der persönlichen Stimmabgaben gesondert von denjenigen der brieflichen auf. \*
 
-1
+<sup>2</sup> Auf Verlangen sind sie der Staatskanzlei zuzustellen. \*
 
-Die Stimmberechtigten geben den Stimmrechtsausweis den Stimmbüromitgliedern ab, welche im Zweifelsfall die Stimmberechtigung überprüfen
-dürfen.
-2
+<sup>3</sup> Die Stimm- und Wahlzettel sowie Stimmrechtsausweise sind bis zur Erwahrung bzw. bis zum Ablauf der Beschwerdefrist aufzubewahren. \*
 
-Die Stimmberechtigten lassen durch ein Mitglied des Stimmbüros ihren
-Stimmoder
-Wahlzettel
-auf
-der
-Rückseite
-mit
-dem
-Kontrollstempelaufdruck der Gemeinde versehen und legen den
-abgestempelten Stimm- oder Wahlzettel in die Urne.
-Art. 33 *
-8
+<sup>4</sup> Bei eidgenössischen und kantonalen Abstimmungen ordnet die Staatskanzlei, bei Gemeindeabstimmungen die Gemeindekanzlei, die Vernichtung an. \*
 
-…
+<sup>5</sup> Der Regierungsrat kann zum Zwecke der statistischen Auswertung weitergehende Vorschriften erlassen. \*
 
-122.11
-Art. 34 *
+###### Art. 49a \* Erwahrung
 
-…
+<sup>1</sup> Bei kantonalen Abstimmungen stellt der Regierungsrat nach Ablauf der Beschwerdefrist das Abstimmungsergebnis verbindlich fest (Erwahrung).
 
-Art. 35 *
+<sup>2</sup> Der Erwahrungsbeschluss ist im Amtsblatt zu veröffentlichen.
 
-Briefliche Stimmabgabe
-a. Vorgehen der Stimmberechtigten
+# 4. Schluss- und Übergangsbestimmungen \*
 
-1
+###### Art. 50 Ausführungsbestimmungen
 
-Wer brieflich stimmen will:
-a. * legt den persönlich ausgefüllten Stimm- oder Wahlzettel in das
-amtliche Rücksendekuvert;
-b.
-unterschreibt den Stimmrechtsausweis und steckt diesen umgekehrt
-(Adresse der Gemeindekanzlei sichtbar) in die Sichttasche auf dem
-Rücksendekuvert und klebt dieses zu;
-c.
-sendet das amtliche Rücksendekuvert rechtzeitig per Post an die
-Gemeindekanzlei, gibt es während der Schalteröffnungszeit der
-Gemeindekanzlei ab oder wirft es in den Abstimmungsbriefkasten
-der Gemeinde.
-Art. 36 *
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieser Verordnung erforderlichen Ausführungsbestimmungen.
 
-b. Vorarbeiten der Gemeindekanzlei und des Stimmbüros
+###### Art. 51 Aufhebung bisherigen Rechts
 
-1
+<sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, insbesondere: \*
 
-Der Abstimmungsbriefkasten der Gemeinde ist regelmässig zu leeren.
-Die entnommenen Rücksendekuverts sind zusammen mit denen, die bei
-der Gemeindekanzlei eingegangen sind, in einem Protokoll zu erfassen,
-in einer verschlossenen Urne oder in einem anderen gesicherten
-Behältnis aufzubewahren und spätestens am Abstimmungstag ungeöffnet
-zusammen mit dem Protokoll dem Stimmbüro zu übergeben.
-2
+- a. die Verordnung über die Ausübung des Stimmrechts an der Landsgemeinde und bei kantonalen Urnenabstimmungen vom 9. April 1934[^2] , soweit sie die Urnenabstimmungen betrifft;
+- b. die Verordnung über die Stimmabgabe bei kantonalen Abstimmungen und eidgenössischen Wahlen und Abstimmungen vom 6. April 1967[^3];
+- c. \* die Vollziehungsverordnung zum Bundesbeschluss betreffend die öffentlichrechtlichen Folgen der fruchtlosen Pfändung und des Konkurses vom 6. März 1926[^4].
 
-Ein Mitglied des Stimmbüros trennt unter Mitwirkung von mindestens
-einem weiteren Mitglied die Stimmrechtsausweise von den
-Rücksendekuverts und prüft die Stimmberechtigung. Kann die Stimme
-entgegengenommen
-werden,
-so
-wird
-das
-anonymisierte
-Rücksendekuvert wiederum in eine Urne oder in ein gesichertes Behältnis
-gelegt.
-3
+###### Art. 51a–51c \* …
 
-Ein Mitglied des Stimmbüros öffnet unter Mitwirkung von mindestens
-einem weiteren Mitglied die Urne oder das gesicherte Behältnis mit den
-anonymisierten Rücksendekuverts und anschliessend diese selbst. Die
-darin enthaltenen Stimm- und Wahlzettel sind auf der Rückseite
-abzustempeln und sofort uneingesehen und unkontrolliert wieder in eine
-Urne oder in ein gesichertes Behältnis zu legen.
-Art. 37 *
+###### Art. 51d \* Übergangsbestimmungen zum Nachtrag vom 30. Juni 2017
 
-…
+<sup>1</sup> Die Gemeinden können mit Zustimmung der Staatskanzlei ihre Vorräte an bisherigen Zustell- und Rücksendekuverts aufbrauchen.
 
-Art. 38 *
+<sup>2</sup> Sobald die Vorräte aufgebraucht sind, haben die Gemeinden das neue Stimmkuvert zu verwenden.
 
-…
-9
+<sup>3</sup> Soweit die Gemeinden bisherige Zustell- und Rücksendekuverts verwenden, sind diesbezüglich weiterhin die entsprechenden Vorschriften des bisherigen Rechts anwendbar.
 
-122.11
-Art. 39 *
+###### Art. 52 Inkrafttreten
 
-…
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^5]
 
-Art. 40 *
+<sup>2</sup> Sie ist in bezug auf die Artikel 33 bis 41 dem Bundesrat zur Genehmigung zu unterbreiten.[^6]
 
-…
+<sup>3</sup> Sie unterliegt dem fakultativen Referendum.
 
-Art. 41 *
+**Informationen zum Erlass:**
 
-…
-
-Art. 42 *
-
-…
-
-3. Erwahrung der Abstimmungsergebnisse
-Art. 43 *
-
-Gemeinsame Auszählung
-
-1
-
-Die Mitglieder des Stimmbüros zählen die Stimmzettel gemeinsam aus.
-Die Verwendung technischer Hilfsmittel zur Beschleunigung der
-Zählarbeit im Rahmen des Bundesrechts und der Beizug von Dritten für
-zudienende Arbeiten sind erlaubt.
-2
-
-Die Mitglieder des Stimmbüros öffnen bei Beginn der Auszählung die
-Urne oder das gesicherte Behältnis mit den brieflich abgegebenen
-Stimmen. *
-3
-
-Mit der Auszählung der brieflich abgegebenen Stimm- und Wahlzettel
-darf erst am Abstimmungssonntag begonnen werden. Teilergebnisse sind
-geheim zu halten. Das Präsidium des Stimmbüros sorgt durch geeignete
-Massnahmen für die Einhaltung der Geheimhaltung, insbesondere dass
-während der Auszählung keine Kontakte zu Dritten hergestellt werden. *
-4
-
-Nach Urnenschluss werden die Stimmzettel in verschlossener Urne
-sowie die Stimmrechtsausweise von je zwei Mitgliedern des Stimmbüros
-zum gemeinsamen Zähllokal gebracht, wo die Stimmzettel der
-verschiedenen Urnen vermengt und ausgezählt werden. *
-Art. 44
-
-Behandlung ungültiger Stimmzettel
-
-1
-
-Der Entscheid über die Gültigkeit eines Stimmzettels ist vom Stimmbüro
-zu fällen.
-2
-
-Bei ungültig erklärten Stimmzetteln ist der Grund auf deren Rückseite
-anzugeben.
-
-10
-
-122.11
-Art. 45 *
-
-Nachzählung
-
-1
-
-Liegen konkrete Anhaltspunkte für eine fehlerhafte Auszählung oder ein
-gesetzwidriges Verhalten beim Auszählvorgang vor, so zählt das
-Stimmbüro das Ergebnis nach.
-Art. 46
-
-Absolutes Mehr
-
-1
-
-Das absolute Mehr wird wie folgt errechnet: Von der Zahl der
-abgegebenen Stimmzettel werden die ungültigen und leeren abgezogen;
-die so ermittelte Stimmenzahl wird durch zwei geteilt; die nächsthöhere
-ganze Zahl ist das absolute Mehr.
-Art. 47
-1
-
-Protokoll
-
-Das Stimmbüro hat über die Abstimmung ein Protokoll auszufertigen.
-
-2
-
-Dies enthält:
-a.
-Gegenstand, Datum und Ort der Abstimmung;
-b.
-Zahl der Stimmberechtigten;
-c.
-Zahl der abgegebenen Stimmzettel;
-d.
-die Zahl der ungültigen und leeren Stimmzettel;
-e.
-die Zahl der in Betracht fallenden Stimmzettel;
-f.
-die Aufteilung der in Betracht fallenden Stimmen nach JA und NEIN,
-bzw. nach den Namen der Kandidaten, auf welche sie gefallen sind;
-g. * die Unterschriften des Präsidenten und eines Mitglieds des
-Stimmbüros.
-3
-
-Ein Doppel des Protokolls ist im Gemeindearchiv niederzulegen.
-
-Art. 48
-
-Mitteilung
-
-1
-
-Das Ergebnis kantonaler und eidgenössischer Abstimmungen ist sofort
-der Staatskanzlei mitzuteilen. *
-2
-
-Gewählte werden vom Gemeinderat schriftlich benachrichtigt.
-
-3
-
-Die Stimmzettel und die Stimmrechtsausweise sind bei kantonalen und
-eidgenössischen Abstimmungen durch das Stimmbüro zu versiegeln und
-bei der Gemeindekanzlei aufzubewahren. Auf Verlangen sind sie der
-Staatskanzlei zuzustellen. Die Vernichtung wird durch die Staatskanzlei
-angeordnet. Das Protokoll ist entweder persönlich zu überbringen oder in
-versiegeltem Umschlag mit der Post zuzustellen. *
-11
-
-122.11
-4
-
-Das Ergebnis kantonaler und eidgenössischer Abstimmungen wird
-durch die Staatskanzlei, jenes von Gemeindeabstimmungen durch die
-Gemeindekanzlei im nächsten Amtsblatt veröffentlicht.
-5
-
-Ein Doppel des Protokolls ist durch Anschlag zu veröffentlichen.
-
-Art. 49
-
-Aufbewahrung
-
-1
-
-Stimmzettel und Stimmrechtsausweise sind bis zur Erwahrung der
-Abstimmung durch die zuständige Behörde bzw. bis zum Ablauf der
-Einsprachefrist aufzubewahren.
-2
-
-Der Regierungsrat kann zum Zwecke der statistischen Auswertung der
-Stimmrechtsausweise weitergehende Vorschriften erlassen.
-4. Schlussbestimmungen
-Art. 50
-
-Ausführungsbestimmungen
-
-1
-
-Der Regierungsrat erlässt die zum Vollzug dieser Verordnung
-erforderlichen Ausführungsbestimmungen.
-Art. 51
-
-Aufhebung bisherigen Rechts
-
-1
-
-Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, insbesondere: *
-a.
-die Verordnung über die Ausübung des Stimmrechts an der
-Landsgemeinde und bei kantonalen Urnenabstimmungen vom
-9. April 19342) , soweit sie die Urnenabstimmungen betrifft;
-b.
-die Verordnung über die Stimmabgabe bei kantonalen
-Abstimmungen und eidgenössischen Wahlen und Abstimmungen
-vom 6. April 19673);
-c. * die Vollziehungsverordnung zum Bundesbeschluss betreffend die
-öffentlichrechtlichen Folgen der fruchtlosen Pfändung und des
-Konkurses vom 6. März 19264).
-Art. 51a *
-
-2
-3
-4
-
-12
-
-…
-
-OGS 1943, 16
-OGS 1971, 6
-OGS 1932, 34
-
-122.11
-Art. 51b *
-
-…
-
-Art. 51c *
-
-…
-
-Art. 52
-
-Inkrafttreten
-
-1
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 5)
-
-2
-
-Sie ist in bezug auf die Artikel 33 bis 41 dem Bundesrat zur
-Genehmigung zu unterbreiten.6)
-3
-
-5
-6
-
-Sie unterliegt dem fakultativen Referendum.
-
-Vom Regierungsrat auf 1. April 1974 in Kraft gesetzt
-Vom Bundesrat genehmigt am 20. August 1974
-13
-
-122.11
-Informationen zum Erlass:
 Ursprüngliche Fundstelle: OGS 1976, 5
+
 geändert durch
-- Nachtrag vom 16. Dezember 1977, vom Bundesrat genehmigt am 9.
-Februar 1978, in Kraft seit 1. März 1978 (OGS 1978, 25),
-- Gesetz über die Wahl des Kantonsrates vom 26. Februar 1984, in Kraft
-seit 1. Januar 1986 (OGS 1986, 2),
-- Nachtrag vom 8. September 1995, von der Bundeskanzlei genehmigt
-am 3. März 1995, in Kraft seit 1. Dezember 1995 (OGS 1995, 85),
-- Nachtrag vom 14. November 1997, von der Bundeskanzlei genehmigt
-am 21. November 1997, in Kraft seit 1. Januar 1998 (OGS 1997, 107),
-- Nachtrag vom 22. April 1999, von der Bundeskanzlei genehmigt am 4.
-Mai 1999, in Kraft seit 1. Juni 1999 bzw. Art. 14 Abs. 1 Bst. c und Art. 35
-Bst. a seit 1. Januar 2000 (OGS 1999, 76),
-- Nachtrag vom 15. März 2001, von der Bundeskanzlei genehmigt am 27.
-April 2001, in Kraft seit 1. Mai 2001 (OGS 2001, 21),
-- Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden
-(Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(OGS 2001, 83),
-- Nachtrag vom 23. Oktober 2003, von der Bundeskanzlei genehmigt am
-2. Dezember 2003, in Kraft seit 1. Januar 2004 (OGS 2003, 38),
-- Gesetz über die Harmonisierung der amtlichen Register (kantonales
-Registerharmonisierungsgesetz) vom 4. Dezember 2008, von der
-Bundeskanzlei genehmigt am 14. Januar 2009, in Kraft seit 15. Januar
-2009 (OGS 2008, 109),
-- Nachtrag zum Abstimmungsgesetz vom 3. Dezember 2009, von der
-Bundeskanzlei genehmigt am 13. Januar 2010, in Kraft seit 1. Februar
-2010 (OGS 2009, 53)
 
-14
-
-122.11
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-01.03.1974
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-
-01.04.1974
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-
-Erstfassung
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
+- Nachtrag vom 16. Dezember 1977, vom Bundesrat genehmigt am 9. Februar 1978, in Kraft seit 1. März 1978 (OGS 1978, 25),
+- Gesetz über die Wahl des Kantonsrates vom 26. Februar 1984, in Kraft seit 1. Januar 1986 (OGS 1986, 2),
+- Nachtrag vom 8. September 1995, von der Bundeskanzlei genehmigt am 3. März 1995, in Kraft seit 1. Dezember 1995 (OGS 1995, 85),
+- Nachtrag vom 14. November 1997, von der Bundeskanzlei genehmigt am 21. November 1997, in Kraft seit 1. Januar 1998 (OGS 1997, 107),
+- Nachtrag vom 22. April 1999, von der Bundeskanzlei genehmigt am 4. Mai 1999, in Kraft seit 1. Juni 1999 bzw. Art. 14 Abs. 1 Bst. c und Art. 35 Bst. a seit 1. Januar 2000 (OGS 1999, 76),
+- Nachtrag vom 15. März 2001, von der Bundeskanzlei genehmigt am 27. April 2001, in Kraft seit 1. Mai 2001 (OGS 2001, 21),
+- Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83),
+- Nachtrag vom 23. Oktober 2003, von der Bundeskanzlei genehmigt am 2. Dezember 2003, in Kraft seit 1. Januar 2004 (OGS 2003, 38),
+- Gesetz über die Harmonisierung der amtlichen Register (kantonales Registerharmonisierungsgesetz) vom 4. Dezember 2008, von der Bundeskanzlei genehmigt am 14. Januar 2009, in Kraft seit 15. Januar 2009 (OGS 2008, 109),
+- Nachtrag zum Abstimmungsgesetz vom 3. Dezember 2009, von der Bundeskanzlei genehmigt am 13. Januar 2010, in Kraft seit 1. Februar 2010 (OGS 2009, 53),
+- Nachtrag zum Abstimmungsgesetz vom 30. Juni 2017, Botschaft und Vorlage des Regierungsrats vom 4. April 2017, Kantonsratssitzungen vom 31. Mai und 30. Juni 2017 (22.17.02), von der Bundeskanzlei genehmigt am 15. August 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 42 und 56)
 
 OGS 1976, 5
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
 
-16.12.1977
-16.12.1977
-16.12.1977
-26.02.1984
-08.09.1995
-08.09.1995
-08.09.1995
-08.09.1995
-08.09.1995
-08.09.1995
-08.09.1995
-
-01.03.1978
-01.03.1978
-01.03.1978
-01.01.1986
-01.12.1995
-01.12.1995
-01.12.1995
-01.12.1995
-01.12.1995
-01.12.1995
-01.12.1995
-
-Erlass
-Art. 2
-Art. 3
-Art. 4
-Art. 14
-Art. 15
-Art. 16
-Art. 17 Abs. 3
-Art. 20 Abs. 3
-Art. 23
-Art. 28
-Art. 29
-Art. 31a
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 51 Abs. 1
-Art. 51 Abs. 1,
-c.
-Art. 51a
-Art. 51b
-Art. 51c
-Art. 17
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 29
-Art. 30
-Art. 32
-Art. 33
-Art. 34
-
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1986, 2
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-15
-
-122.11
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-08.09.1995
-08.09.1995
-08.09.1995
-08.09.1995
-08.09.1995
-14.11.1997
-14.11.1997
-14.11.1997
-14.11.1997
-14.11.1997
-14.11.1997
-22.04.1999
-22.04.1999
-22.04.1999
-22.04.1999
-
-01.12.1995
-01.12.1995
-01.12.1995
-01.12.1995
-01.12.1995
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.06.1999
-01.06.1999
-01.06.1999
-01.06.1999
-
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-OGS 1995, 85
-OGS 1997, 107
-OGS 1997, 107
-OGS 1997, 107
-OGS 1997, 107
-OGS 1997, 107
-OGS 1997, 107
-OGS 1999, 76
-OGS 1999, 76
-OGS 1999, 76
-OGS 1999, 76
-
-22.04.1999
-
-01.01.2000
-
-geändert
-
-OGS 1999, 76
-
-22.04.1999
-
-01.06.1999
-
-geändert
-
-OGS 1999, 76
-
-22.04.1999
-22.04.1999
-
-01.06.1999
-01.01.2000
-
-aufgehoben
-geändert
-
-OGS 1999, 76
-OGS 1999, 76
-
-22.04.1999
-15.03.2001
-15.03.2001
-15.03.2001
-15.03.2001
-15.03.2001
-15.03.2001
-20.09.2001
-23.10.2003
-
-01.01.2000
-01.05.2001
-01.05.2001
-01.05.2001
-01.05.2001
-01.05.2001
-01.05.2001
-01.01.2002
-01.01.2004
-
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-OGS 1999, 76
-OGS 2001, 21
-OGS 2001, 21
-OGS 2001, 21
-OGS 2001, 21
-OGS 2001, 21
-OGS 2001, 21
-OGS 2001, 83
-OGS 2003, 38
-
-23.10.2003
-23.10.2003
-23.10.2003
-23.10.2003
-23.10.2003
-23.10.2003
-23.10.2003
-
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-
-Art. 35
-Art. 36
-Art. 51a
-Art. 51b
-Art. 51c
-Art. 21 Abs. 2
-Art. 28
-Art. 31 Abs. 2
-Art. 36
-Art. 43 Abs. 3
-Art. 43 Abs. 4
-Erlasstitel
-Art. 3
-Art. 11 Abs. 1
-Art. 14 Abs. 1,
-b.
-Art. 14 Abs. 1,
-c.
-Art. 14 Abs. 1,
-d.
-Art. 22
-Art. 35 Abs. 1,
-a.
-Art. 36
-Art. 14
-Art. 15 Abs. 2
-Art. 35
-Art. 43 Abs. 3
-Art. 48 Abs. 1
-Art. 48 Abs. 3
-Art. 15 Abs. 1
-Art. 14 Abs. 1,
-c.
-Art. 14 Abs. 2
-Art. 16
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 35
-Art. 36
-Art. 43
-
-aufgehoben
-eingefügt
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-
-OGS 2003, 38
-OGS 2003, 38
-OGS 2003, 38
-OGS 2003, 38
-OGS 2003, 38
-OGS 2003, 38
-OGS 2003, 38
-
-16
-
-122.11
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-23.10.2003
-
-01.01.2004
-
-geändert
-
-OGS 2003, 38
-
-04.12.2008
-03.12.2009
-03.12.2009
-03.12.2009
-
-15.01.2009
-01.02.2010
-01.02.2010
-01.02.2010
-
-Art. 47 Abs. 2,
-g.
-Art. 3
-Art. 36
-Art. 43 Abs. 2
-Art. 45
-
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-
-OGS 2008, 109
-OGS 2009, 53
-OGS 2009, 53
-OGS 2009, 53
-
-17
-
-122.11
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Erlasstitel
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 4
-Art. 11 Abs. 1
-Art. 14
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1,
-b.
-Art. 14 Abs. 1,
-c.
-Art. 14 Abs. 1,
-c.
-Art. 14 Abs. 1,
-d.
-Art. 14 Abs. 2
-Art. 14 Abs. 2
-Art. 15
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 16
-Art. 16
-Art. 17
-Art. 17 Abs. 3
-Art. 20 Abs. 3
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 2
-Art. 22
-Art. 23
-Art. 28
-Art. 28
-Art. 29
-Art. 29
-
-01.03.1974
-22.04.1999
-16.12.1977
-16.12.1977
-22.04.1999
-04.12.2008
-16.12.1977
-22.04.1999
-16.12.1977
-15.03.2001
-08.09.1995
-22.04.1999
-
-01.04.1974
-01.06.1999
-01.03.1978
-01.03.1978
-01.06.1999
-15.01.2009
-01.03.1978
-01.06.1999
-01.03.1978
-01.05.2001
-01.12.1995
-01.06.1999
-
-Erstfassung
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-
-OGS 1976, 5
-OGS 1999, 76
-OGS 1978, 25
-OGS 1978, 25
-OGS 1999, 76
-OGS 2008, 109
-OGS 1978, 25
-OGS 1999, 76
-OGS 1978, 25
-OGS 2001, 21
-OGS 1995, 85
-OGS 1999, 76
-
-22.04.1999
-
-01.01.2000
-
-geändert
-
-OGS 1999, 76
-
-23.10.2003
-
-01.01.2004
-
-aufgehoben
-
-OGS 2003, 38
-
-22.04.1999
-
-01.06.1999
-
-geändert
-
-OGS 1999, 76
-
-08.09.1995
-23.10.2003
-16.12.1977
-20.09.2001
-15.03.2001
-16.12.1977
-23.10.2003
-26.02.1984
-16.12.1977
-16.12.1977
-23.10.2003
-14.11.1997
-23.10.2003
-22.04.1999
-16.12.1977
-16.12.1977
-14.11.1997
-16.12.1977
-08.09.1995
-
-01.12.1995
-01.01.2004
-01.03.1978
-01.01.2002
-01.05.2001
-01.03.1978
-01.01.2004
-01.01.1986
-01.03.1978
-01.03.1978
-01.01.2004
-01.01.1998
-01.01.2004
-01.06.1999
-01.03.1978
-01.03.1978
-01.01.1998
-01.03.1978
-01.12.1995
-
-geändert
-aufgehoben
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-
-OGS 1995, 85
-OGS 2003, 38
-OGS 1978, 25
-OGS 2001, 83
-OGS 2001, 21
-OGS 1978, 25
-OGS 2003, 38
-OGS 1986, 2
-OGS 1978, 25
-OGS 1978, 25
-OGS 2003, 38
-OGS 1997, 107
-OGS 2003, 38
-OGS 1999, 76
-OGS 1978, 25
-OGS 1978, 25
-OGS 1997, 107
-OGS 1978, 25
-OGS 1995, 85
-
-18
-
-122.11
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 30
-Art. 31 Abs. 2
-Art. 31a
-Art. 32
-Art. 32
-Art. 33
-Art. 33
-Art. 34
-Art. 34
-Art. 35
-Art. 35
-Art. 35
-Art. 35
-Art. 35 Abs. 1,
-a.
-Art. 36
-Art. 36
-Art. 36
-Art. 36
-Art. 36
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 43 Abs. 2
-Art. 43 Abs. 3
-Art. 43 Abs. 3
-Art. 43 Abs. 4
-Art. 45
-Art. 47 Abs. 2,
-g.
-Art. 48 Abs. 1
-Art. 48 Abs. 3
-Art. 51 Abs. 1
-Art. 51 Abs. 1,
-c.
-Art. 51a
-
-08.09.1995
-14.11.1997
-16.12.1977
-16.12.1977
-08.09.1995
-16.12.1977
-08.09.1995
-16.12.1977
-08.09.1995
-16.12.1977
-08.09.1995
-15.03.2001
-23.10.2003
-22.04.1999
-
-01.12.1995
-01.01.1998
-01.03.1978
-01.03.1978
-01.12.1995
-01.03.1978
-01.12.1995
-01.03.1978
-01.12.1995
-01.03.1978
-01.12.1995
-01.05.2001
-01.01.2004
-01.01.2000
-
-aufgehoben
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-
-OGS 1995, 85
-OGS 1997, 107
-OGS 1978, 25
-OGS 1978, 25
-OGS 1995, 85
-OGS 1978, 25
-OGS 1995, 85
-OGS 1978, 25
-OGS 1995, 85
-OGS 1978, 25
-OGS 1995, 85
-OGS 2001, 21
-OGS 2003, 38
-OGS 1999, 76
-
-16.12.1977
-08.09.1995
-14.11.1997
-22.04.1999
-23.10.2003
-03.12.2009
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-16.12.1977
-23.10.2003
-03.12.2009
-14.11.1997
-15.03.2001
-14.11.1997
-03.12.2009
-23.10.2003
-
-01.03.1978
-01.12.1995
-01.01.1998
-01.01.2000
-01.01.2004
-01.02.2010
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.03.1978
-01.01.2004
-01.02.2010
-01.01.1998
-01.05.2001
-01.01.1998
-01.02.2010
-01.01.2004
-
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-
-OGS 1978, 25
-OGS 1995, 85
-OGS 1997, 107
-OGS 1999, 76
-OGS 2003, 38
-OGS 2009, 53
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 1978, 25
-OGS 2003, 38
-OGS 2009, 53
-OGS 1997, 107
-OGS 2001, 21
-OGS 1997, 107
-OGS 2009, 53
-OGS 2003, 38
-
-15.03.2001
-15.03.2001
-16.12.1977
-16.12.1977
-
-01.05.2001
-01.05.2001
-01.03.1978
-01.03.1978
-
-geändert
-geändert
-geändert
-eingefügt
-
-OGS 2001, 21
-OGS 2001, 21
-OGS 1978, 25
-OGS 1978, 25
-
-16.12.1977
-
-01.03.1978
-
-eingefügt
-
-OGS 1978, 25
-19
-
-122.11
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 51a
-Art. 51b
-Art. 51b
-Art. 51c
-Art. 51c
-
-08.09.1995
-16.12.1977
-08.09.1995
-16.12.1977
-08.09.1995
-
-01.12.1995
-01.03.1978
-01.12.1995
-01.03.1978
-01.12.1995
-
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-
-OGS 1995, 85
-OGS 1978, 25
-OGS 1995, 85
-OGS 1978, 25
-OGS 1995, 85
-
-20
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.03.1974 | 01.04.1974 | Erlass | Erstfassung | OGS 1976, 5 |
+| 16.12.1977 | 01.03.1978 | Art. 2 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 3 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 4 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 14 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 15 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 16 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 17 Abs. 3 | geändert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 20 Abs. 3 | eingefügt | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 23 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 28 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 29 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 31a | eingefügt | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 32 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 33 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 34 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 35 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 36 | totalrevidiert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 37 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 38 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 39 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 40 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 41 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 42 | aufgehoben | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 51 Abs. 1 | geändert | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 51 Abs. 1, c. | eingefügt | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 51a | eingefügt | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 51b | eingefügt | OGS 1978, 25 |
+| 16.12.1977 | 01.03.1978 | Art. 51c | eingefügt | OGS 1978, 25 |
+| 26.02.1984 | 01.01.1986 | Art. 17 | aufgehoben | OGS 1986, 2 |
+| 08.09.1995 | 01.12.1995 | Art. 14 Abs. 1 | geändert | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 14 Abs. 2 | geändert | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 29 | totalrevidiert | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 30 | aufgehoben | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 32 | totalrevidiert | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 33 | aufgehoben | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 34 | aufgehoben | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 35 | totalrevidiert | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 36 | totalrevidiert | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 51a | aufgehoben | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 51b | aufgehoben | OGS 1995, 85 |
+| 08.09.1995 | 01.12.1995 | Art. 51c | aufgehoben | OGS 1995, 85 |
+| 14.11.1997 | 01.01.1998 | Art. 21 Abs. 2 | geändert | OGS 1997, 107 |
+| 14.11.1997 | 01.01.1998 | Art. 28 | totalrevidiert | OGS 1997, 107 |
+| 14.11.1997 | 01.01.1998 | Art. 31 Abs. 2 | geändert | OGS 1997, 107 |
+| 14.11.1997 | 01.01.1998 | Art. 36 | totalrevidiert | OGS 1997, 107 |
+| 14.11.1997 | 01.01.1998 | Art. 43 Abs. 3 | geändert | OGS 1997, 107 |
+| 14.11.1997 | 01.01.1998 | Art. 43 Abs. 4 | geändert | OGS 1997, 107 |
+| 22.04.1999 | 01.06.1999 | Erlasstitel | geändert | OGS 1999, 76 |
+| 22.04.1999 | 01.06.1999 | Art. 3 | aufgehoben | OGS 1999, 76 |
+| 22.04.1999 | 01.06.1999 | Art. 11 Abs. 1 | geändert | OGS 1999, 76 |
+| 22.04.1999 | 01.06.1999 | Art. 14 Abs. 1, b. | geändert | OGS 1999, 76 |
+| 22.04.1999 | 01.01.2000 | Art. 14 Abs. 1, c. | geändert | OGS 1999, 76 |
+| 22.04.1999 | 01.06.1999 | Art. 14 Abs. 1, d. | geändert | OGS 1999, 76 |
+| 22.04.1999 | 01.06.1999 | Art. 22 | aufgehoben | OGS 1999, 76 |
+| 22.04.1999 | 01.01.2000 | Art. 35 Abs. 1, a. | geändert | OGS 1999, 76 |
+| 22.04.1999 | 01.01.2000 | Art. 36 | totalrevidiert | OGS 1999, 76 |
+| 15.03.2001 | 01.05.2001 | Art. 14 | totalrevidiert | OGS 2001, 21 |
+| 15.03.2001 | 01.05.2001 | Art. 15 Abs. 2 | aufgehoben | OGS 2001, 21 |
+| 15.03.2001 | 01.05.2001 | Art. 35 | totalrevidiert | OGS 2001, 21 |
+| 15.03.2001 | 01.05.2001 | Art. 43 Abs. 3 | geändert | OGS 2001, 21 |
+| 15.03.2001 | 01.05.2001 | Art. 48 Abs. 1 | geändert | OGS 2001, 21 |
+| 15.03.2001 | 01.05.2001 | Art. 48 Abs. 3 | geändert | OGS 2001, 21 |
+| 20.09.2001 | 01.01.2002 | Art. 15 Abs. 1 | geändert | OGS 2001, 83 |
+| 23.10.2003 | 01.01.2004 | Art. 14 Abs. 1, c. | aufgehoben | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 14 Abs. 2 | aufgehoben | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 16 | eingefügt | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 21 Abs. 1 | geändert | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 21 Abs. 2 | geändert | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 35 | totalrevidiert | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 36 | totalrevidiert | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 43 | totalrevidiert | OGS 2003, 38 |
+| 23.10.2003 | 01.01.2004 | Art. 47 Abs. 2, g. | geändert | OGS 2003, 38 |
+| 04.12.2008 | 15.01.2009 | Art. 3 | eingefügt | OGS 2008, 109 |
+| 03.12.2009 | 01.02.2010 | Art. 36 | totalrevidiert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 43 Abs. 2 | geändert | OGS 2009, 53 |
+| 03.12.2009 | 01.02.2010 | Art. 45 | totalrevidiert | OGS 2009, 53 |
+| 30.06.2017 | 01.01.2018 | Art. 1 Abs. 4 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 14 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 14 Abs. 1, a. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 14 Abs. 1, b. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 14 Abs. 1, d. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 14 Abs. 1, e. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 14 Abs. 3 | aufgehoben | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 14 Abs. 4 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 16 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 16 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 16 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 16 Abs. 3 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 27 Abs. 2 | aufgehoben | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31a | aufgehoben | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 32 Abs. 3 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 35 Abs. 1, a. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 35 Abs. 1, b. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 35 Abs. 1, c. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 35 Abs. 1, d. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 36 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 36 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 36 Abs. 3 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 36a | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Titel 3. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 43 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 43 Abs. 4 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 43 Abs. 5 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 44 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 44 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 44 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 46 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 46a | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, a. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, b. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, c. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, d. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, e. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, f. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, g. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 47 Abs. 2, h. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 48 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 48 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 48 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 48 Abs. 3 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 48 Abs. 4 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 48 Abs. 5 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 48 Abs. 6 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 49 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 49 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 49 Abs. 3 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 49 Abs. 4 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 49 Abs. 5 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 49a | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Titel 4. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 51d | eingefügt | OGS 2017, 42 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.03.1974 | 01.04.1974 | Erstfassung | OGS 1976, 5 |
+| Erlasstitel | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 76 |
+| Art. 1 Abs. 4 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 2 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 3 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 3 | 22.04.1999 | 01.06.1999 | aufgehoben | OGS 1999, 76 |
+| Art. 3 | 04.12.2008 | 15.01.2009 | eingefügt | OGS 2008, 109 |
+| Art. 4 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Art. 11 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 76 |
+| Art. 14 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 14 | 15.03.2001 | 01.05.2001 | totalrevidiert | OGS 2001, 21 |
+| Art. 14 Abs. 1 | 08.09.1995 | 01.12.1995 | geändert | OGS 1995, 85 |
+| Art. 14 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 14 Abs. 1, a. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 14 Abs. 1, b. | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 76 |
+| Art. 14 Abs. 1, b. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 14 Abs. 1, c. | 22.04.1999 | 01.01.2000 | geändert | OGS 1999, 76 |
+| Art. 14 Abs. 1, c. | 23.10.2003 | 01.01.2004 | aufgehoben | OGS 2003, 38 |
+| Art. 14 Abs. 1, d. | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 76 |
+| Art. 14 Abs. 1, d. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 14 Abs. 1, e. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 14 Abs. 2 | 08.09.1995 | 01.12.1995 | geändert | OGS 1995, 85 |
+| Art. 14 Abs. 2 | 23.10.2003 | 01.01.2004 | aufgehoben | OGS 2003, 38 |
+| Art. 14 Abs. 3 | 30.06.2017 | 01.01.2018 | aufgehoben | OGS 2017, 42 |
+| Art. 14 Abs. 4 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 15 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 15 Abs. 1 | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
+| Art. 15 Abs. 2 | 15.03.2001 | 01.05.2001 | aufgehoben | OGS 2001, 21 |
+| Art. 16 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Art. 16 | 23.10.2003 | 01.01.2004 | eingefügt | OGS 2003, 38 |
+| Art. 16 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 16 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 16 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 16 Abs. 3 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 17 | 26.02.1984 | 01.01.1986 | aufgehoben | OGS 1986, 2 |
+| Art. 17 Abs. 3 | 16.12.1977 | 01.03.1978 | geändert | OGS 1978, 25 |
+| Art. 20 Abs. 3 | 16.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 25 |
+| Art. 21 Abs. 1 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 38 |
+| Art. 21 Abs. 2 | 14.11.1997 | 01.01.1998 | geändert | OGS 1997, 107 |
+| Art. 21 Abs. 2 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 38 |
+| Art. 22 | 22.04.1999 | 01.06.1999 | aufgehoben | OGS 1999, 76 |
+| Art. 23 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 27 Abs. 2 | 30.06.2017 | 01.01.2018 | aufgehoben | OGS 2017, 42 |
+| Art. 28 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 28 | 14.11.1997 | 01.01.1998 | totalrevidiert | OGS 1997, 107 |
+| Art. 29 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 29 | 08.09.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 85 |
+| Art. 30 | 08.09.1995 | 01.12.1995 | aufgehoben | OGS 1995, 85 |
+| Art. 31 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 31 Abs. 2 | 14.11.1997 | 01.01.1998 | geändert | OGS 1997, 107 |
+| Art. 31a | 16.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 25 |
+| Art. 31a | 30.06.2017 | 01.01.2018 | aufgehoben | OGS 2017, 42 |
+| Art. 32 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 32 | 08.09.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 85 |
+| Art. 32 Abs. 3 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 33 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 33 | 08.09.1995 | 01.12.1995 | aufgehoben | OGS 1995, 85 |
+| Art. 34 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 34 | 08.09.1995 | 01.12.1995 | aufgehoben | OGS 1995, 85 |
+| Art. 35 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 35 | 08.09.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 85 |
+| Art. 35 | 15.03.2001 | 01.05.2001 | totalrevidiert | OGS 2001, 21 |
+| Art. 35 | 23.10.2003 | 01.01.2004 | totalrevidiert | OGS 2003, 38 |
+| Art. 35 Abs. 1, a. | 22.04.1999 | 01.01.2000 | geändert | OGS 1999, 76 |
+| Art. 35 Abs. 1, a. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 35 Abs. 1, b. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 35 Abs. 1, c. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 35 Abs. 1, d. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 36 | 16.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 25 |
+| Art. 36 | 08.09.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 85 |
+| Art. 36 | 14.11.1997 | 01.01.1998 | totalrevidiert | OGS 1997, 107 |
+| Art. 36 | 22.04.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 76 |
+| Art. 36 | 23.10.2003 | 01.01.2004 | totalrevidiert | OGS 2003, 38 |
+| Art. 36 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 36 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 36 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 36 Abs. 3 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 36a | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 37 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Art. 38 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Art. 39 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Art. 40 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Art. 41 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Art. 42 | 16.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 25 |
+| Titel 3. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 43 | 23.10.2003 | 01.01.2004 | totalrevidiert | OGS 2003, 38 |
+| Art. 43 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 43 Abs. 2 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 43 Abs. 3 | 14.11.1997 | 01.01.1998 | geändert | OGS 1997, 107 |
+| Art. 43 Abs. 3 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 21 |
+| Art. 43 Abs. 4 | 14.11.1997 | 01.01.1998 | geändert | OGS 1997, 107 |
+| Art. 43 Abs. 4 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 43 Abs. 5 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 44 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 44 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 44 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 45 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 46 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 46a | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 47 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, a. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, b. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, c. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, d. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, e. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, f. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, g. | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 38 |
+| Art. 47 Abs. 2, g. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 47 Abs. 2, h. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 48 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 48 Abs. 1 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 21 |
+| Art. 48 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 48 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 48 Abs. 3 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 21 |
+| Art. 48 Abs. 3 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 48 Abs. 4 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 48 Abs. 5 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 48 Abs. 6 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 49 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 49 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 49 Abs. 3 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 49 Abs. 4 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 49 Abs. 5 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 49a | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Titel 4. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 51 Abs. 1 | 16.12.1977 | 01.03.1978 | geändert | OGS 1978, 25 |
+| Art. 51 Abs. 1, c. | 16.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 25 |
+| Art. 51a | 16.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 25 |
+| Art. 51a | 08.09.1995 | 01.12.1995 | aufgehoben | OGS 1995, 85 |
+| Art. 51b | 16.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 25 |
+| Art. 51b | 08.09.1995 | 01.12.1995 | aufgehoben | OGS 1995, 85 |
+| Art. 51c | 16.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 25 |
+| Art. 51c | 08.09.1995 | 01.12.1995 | aufgehoben | OGS 1995, 85 |
+| Art. 51d | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+
+[^1]: GDB 122.1
+[^2]: OGS 1943, 16
+[^3]: OGS 1971, 6
+[^4]: OGS 1932, 34
+[^5]: Vom Regierungsrat auf 1. April 1974 in Kraft gesetzt
+[^6]: Vom Bundesrat genehmigt am 20. August 1974
