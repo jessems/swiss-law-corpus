@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordonnance du 23 octobre 2013 sur les contributions à des cultures particulières dans la production végétale et sur le supplément pour les céréales (Ordonnance sur les contributions à des cultures particulières, OCCP)"
 short: "OCCP"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans la production végétale
 910.17
 
 (Ordonnance sur les contributions à des cultures particulières, OCCP)
-du 23 octobre 2013. (Etat le 1er janvier 2017)
+du 23 octobre 2013. (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 54, al. 2, 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998
@@ -315,7 +315,7 @@ Nouvelle teneur selon le ch. II 10 de l’annexe à l’O du 23 nov. 2016 sur la
 
 O sur les contributions à des cultures particulières
 
-Art. 8
+Art. 818
 
 910.17
 
@@ -324,25 +324,36 @@ Délais de dépôt des demandes et échéances
 1 La
 
 demande de contributions à des cultures particulières doit être adressée à
-l’autorité désignée par le canton compétent entre le 15 janvier et le 28 février.
-2 Les cantons peuvent fixer un délai de demande dans les limites du délai prévu à
-l’al. 1.
+l’autorité désignée par le canton compétent entre le 15 janvier et le 15 mars. En cas
+d’adaptation des systèmes informatiques ou dans d’autres situations particulières, le
+canton peut prolonger le délai jusqu’au 1er mai.
+2 Le canton peut fixer un délai de demande dans les limites du délai prévu à l’al. 1.
 
 Art. 9
 
-Obligation d’annoncer
+Modification de la demande19
 
 1 S’il s’avère que les indications figurant dans la demande doivent être modifiées
 
 après le dépôt de la demande, l’exploitant doit l’annoncer par écrit à l’autorité désignée par le canton compétent. L’annonce doit avoir lieu avant les changements
 d’exploitation.
-1bis Si l’exploitant n’est pas en mesure de remplir les exigences relatives aux contri-
+1bis…20
+2 Les changements concernant les surfaces et les cultures principales ainsi que les
 
-butions à des cultures particulières qu’il a demandées, il doit le signaler immédiatement au service cantonal compétent.18
-2 Les
+changements d’exploitant qui sont intervenus après coup doivent être annoncés le
+1er mai au plus tard.21
+3 Si l’exploitant n’est pas en mesure de remplir les exigences relatives aux contribu-
 
-changements de surfaces et de cultures principales intervenus après coup
-doivent être annoncés au plus tard le 1er mai.
+tions à des cultures particulières qu’il a demandées, il doit l’annoncer immédiatement au service cantonal compétent. L’annonce est prise en compte si elle a lieu au
+plus tard:
+a.
+
+un jour avant la réception de l’annonce d’un contrôle;
+
+b.
+
+un jour avant le contrôle dans le cas de contrôles non annoncés.22
+
 Art. 10
 
 Fixation des contributions
@@ -354,7 +365,32 @@ données relevées.
 2 Le canton saisit les données concernant l’exploitation, l’exploitant, les surfaces et
 
 les cultures entre le 15 janvier et le 28 février. Les cantons saisissent les changements intervenus avant le 1er mai.
+
+17
+18
+19
+20
+21
+22
+
+RS 943.03
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6079).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6079).
+Introduit par le ch. I de l’O du 29 oct. 2014 (RO 2014 3963). Abrogé par le ch. I de l’O du
+18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6079).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6079).
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6079).
+
+5
+
+910.17
 Art. 11
+
+Promotion de l’agriculture en général
 
 Versement des contributions aux exploitants
 
@@ -378,24 +414,10 @@ traitement ultérieur de la demande est possible jusqu’au 20 novembre.
 20 novembre. Il requiert le montant total correspondant à l’OFAG au plus tard le
 25 novembre en indiquant le détail des contributions.
 
-17
-18
-
-RS 943.03
-Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3963).
-
-5
-
-910.17
-
-Promotion de l’agriculture en général
-
 3 Le canton fournit les données électroniques relatives au versement concernant les
 
 contributions à des cultures particulières à l’OFAG au plus tard le 31 décembre. Les
 données doivent correspondre aux versements selon les al. 1 et 2.
-
 4 L’OFAG contrôle les listes de versement établies par le canton et lui verse le
 
 montant total.
@@ -406,6 +428,7 @@ Notification des décisions
 1 Les cantons notifient à l’OFAG les décisions relatives à l’octroi de contributions
 
 sur demande uniquement.
+
 2 Les cantons notifient à l’OFAG leurs décisions sur recours.
 
 Section 4
@@ -422,19 +445,27 @@ tation et apprécie l’état des cultures avant la récolte.
 
 2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles19.
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles23.
 
 3 Les contrôles sont en partie effectués sans préavis.
 
-Art. 15
+23
+
+6
+
+RS 910.15
+
+O sur les contributions à des cultures particulières
+
+Art. 1524
+
+910.17
 
 Recours à des tiers
 
-1 Le canton peut associer des organismes présentant toutes garanties de compétence
-
-et d’indépendance à l’exécution des contrôles.
-2 Il supervise par sondage l’activité de contrôle des organismes associés.
-
+Le canton peut déléguer les tâches à effectuer visées à l’art. 14. Il règle les modalités
+de la rémunération des tâches déléguées et effectue une surveillance par sondage de
+l’activité de contrôle.
 Art. 16
 
 Procédure lorsque des irrégularités sont constatées
@@ -444,27 +475,9 @@ Procédure lorsque des irrégularités sont constatées
 inexactes, que l’état des cultures n’est pas satisfaisant ou que le mode d’exploitation
 ou d’utilisation indiqué n’est pas respecté, ou si les acquéreurs lui signalent de tels
 faits, il en informe immédiatement l’exploitant.
-2 Si l’exploitant conteste les résultats du contrôle, il peut, dans les trois jours ou-
-
-vrables qui suivent, exiger que le canton procède à un nouveau contrôle de
-l’exploitation ou des champs dans les 48 heures.
-
-3 La
-
-récolte ne peut avoir lieu dans le champ concerné qu’après ce deuxième
-contrôle.
-
-19
-
-6
-
-RS 910.15
-
-O sur les contributions à des cultures particulières
+2 et 3 …25
 
 Art. 17
-
-910.17
 
 Enregistrement des données de contrôle et rapport
 
@@ -472,23 +485,22 @@ Enregistrement des données de contrôle et rapport
 
 soient saisies ou transférées dans le système d’information centralisé visé à
 l’art. 165d de la loi du 29 avril 1998 sur l’agriculture.
-2 Le canton établit, selon les instructions de l’OFAG, un rapport annuel sur les
+2 Le canton établit, selon les instructions de l’OFAG, un rapport annuel sur son
 
-contrôles effectués sur son territoire et sur son activité de surveillance.
+activité de surveillance au sens de l’art. 15.26
 
 Section 5
 
 Sanctions administratives
 
-Art. 1820
+Art. 1827
 
 Réduction et refus des contributions
 
 1 Les cantons réduisent ou refusent les contributions conformément à l’annexe.
-2 Ils établissent un rapport annuel relatif aux décisions de réduction ou de refus de
-contributions qu’ils ont prises. L’enregistrement complet dans le système d’information pour les données de contrôles visées à l’art. 165d LAgr tient lieu de rapport.
+2 …28
 
-Art. 1921
+Art. 1929
 
 Force majeure
 
@@ -499,8 +511,30 @@ renoncer à la réduction ou au refus des contributions à des cultures particul
 2 Sont notamment considérés comme cas de force majeure:
 
 a
+24
+25
+26
+27
+28
+29
 
 le décès de l’exploitant;
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6079).
+Abrogés par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6079).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6079).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3963).
+Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6079).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3963).
+
+7
+
+910.17
+
+Promotion de l’agriculture en général
 
 b.
 
@@ -519,23 +553,7 @@ surface de l’exploitation.
 où ils ont été constatés.
 4 Les cantons règlent la procédure.
 
-Art. 20 à 2422
-
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3963).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3963).
-Abrogés par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3963).
-
-7
-
-910.17
-
-Promotion de l’agriculture en général
+Art. 20 à 2430
 
 Section 6
 
@@ -555,7 +573,7 @@ Art. 26
 
 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs23 est
+L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs31 est
 abrogée.
 Art. 27
 
@@ -563,8 +581,9 @@ Dispositions transitoires
 
 1 Les dispositions de l’ordonnance du 7 décembre 1998 sur les contributions à la
 
-culture des champs24 s’appliquent pour les délais des relevés de données et les jours
+culture des champs32 s’appliquent pour les délais des relevés de données et les jours
 de référence en 2014.
+
 2 En ce qui concerne les sociétés de personnes qui ont obtenu en 2013 des contribu-
 
 tions en vertu de l’ordonnance du 7 décembre 1998 sur les contributions à la culture
@@ -575,11 +594,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-23
-24
+30
+31
+32
 
 8
 
+Abrogés par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3963).
 [RO 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175,
 2008 3809 5821, 2009 2575 ch. II 2, 2010 5855 ch. II 2, 2011 5297 annexe 2 ch. 5]
 [RO 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175,
@@ -589,7 +610,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 O sur les contributions à des cultures particulières
 
-Annexe25
+Annexe33
 (art. 18, al. 1)
 
 Réduction des contributions à des cultures particulières
@@ -629,7 +650,8 @@ en raison du manque d’informations.
 
 1.5
 
-Le canton ou l’organe de contrôle peut facturer à l’exploitant les frais supplémentaires engendrés par la présentation tardive des documents.
+Le canton ou l’organe de contrôle peut facturer à l’exploitant les frais supplémentaires engendrés par la présentation tardive des documents et ceux
+liés aux ch. 2.4 et 2.7.
 
 1.6
 
@@ -642,11 +664,11 @@ réductions de 25 % au maximum. Il notifie ces décisions à l’OFAG.
 Si les infractions ont lieu de manière intentionnelle ou répétée, les cantons
 peuvent refuser le versement des contributions pendant cinq ans au maximum.
 
-25
+33
 
 Introduite par le ch. II de l’O du 29 oct. 2014 (RO 2014 3963). Mise à jour selon le ch. II
 des O du 20 mai 2015 (RO 2015 1745) et du 18 oct. 2017, en vigueur depuis le
-1er janv. 2017 (RO 2017 6079).
+1er janv. 2018, sauf le ch. 2.1 en vigueur depuis le 1er janv. 2017 (RO 2017 6079).
 
 9
 
@@ -661,7 +683,7 @@ Réduction des contributions
 2.1
 
 Les dispositions selon l’annexe 8, ch. 2.2.1 à 2.2.6, de l’ordonnance du
-23 octobre 2013 sur les paiements directs (OPD)26 s’appliquent pour autant
+23 octobre 2013 sur les paiements directs (OPD)34 s’appliquent pour autant
 que les réductions ne concernent pas ou pas complètement les paiements
 directs. Si le nombre de points dus à des cas de récidive selon l’annexe 8,
 ch. 2.2 ou 2.3, OPD est de 110 ou plus, aucune contribution aux cultures particulières n’est versée au cours de l’année de contributions.
@@ -718,7 +740,7 @@ Manquement relatif au point de contrôle
 a. Cultures donnant droit à
 des contributions aux cultures particulières
 
-26
+34
 
 10
 
@@ -758,12 +780,7 @@ sucre
 
 Le contrat pour la livrai- 100 % de la contribution
 son de sucre fait défaut aux cultures particulières
-pour les betteraves
-sucrières
-Quantité contractuelle
-Correction tenant compte
-divergente
-de l’indication correcte
+pour les betteraves sucrières
 
 c. Surface contractuelle de
 production de semences
@@ -819,11 +836,20 @@ ou les menaces proférées
 dans le domaine des
 entrainent un surcroît de
 PER ou de la protection
+travail
 des animaux
+Autres domaines en
+relation avec les
+contributions aux
+cultures particulières
 
 10 % du total des contributions aux cultures
 particulières, au min.
 500 fr., au max. 10 000 fr.
+10 % des contributions
+aux cultures particulières
+concernées, au min.
+200 fr., au max. 2000 fr.
 
 11
 
@@ -833,8 +859,6 @@ Promotion de l’agriculture en général
 
 Manquement relatif au point de contrôle
 
-travail
-
 b. entrave aux contrôles
 
 2.8
@@ -842,16 +866,6 @@ b. entrave aux contrôles
 12
 
 Réduction
-
-Autres domaines en
-relation avec les
-contributions aux
-cultures particulières
-
-10 % des contributions
-aux cultures particulières
-concernées, au min.
-200 fr., au max. 2000 fr.
 
 Entrave dans le domaine
 des PER ou de la protection des animaux
