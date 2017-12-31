@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordinanza del 5 dicembre 2003 sull'equipaggiamento personale dei militari (OEPM)"
 short: "OEPM"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20150101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’equipaggiamento personale dei militari
 514.10
 
 (OEPM)
-del 5 dicembre 2003 (Stato 1° gennaio 2015)
+del 5 dicembre 2003 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 110 capoverso 3, 114 capoverso 3 e 150 capoverso 1
@@ -70,7 +70,7 @@ Nuovo testo giusta il n. I 12 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2
 
 514.10
 
-Equipaggiamento
+Equipaggiamento militare
 
 Sezione 2: Manutenzione, deposito e ritiro
 Art. 2
@@ -223,7 +223,7 @@ Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 201
 
 514.10
 
-Equipaggiamento
+Equipaggiamento militare
 
 indizi giusta il capoverso 1, possono informarne lo Stato maggiore di condotta
 dell’esercito o il Servizio medico militare. I militari possono comunicare le pertinenti informazioni al loro comandante. In casi giustificati, quest’ultimo avvia immediatamente i provvedimenti necessari.11
@@ -308,12 +308,15 @@ hanno diritto all’equipaggiamento o a parti di esso (art. 10);
 b.15 negli ultimi tre anni hanno effettuato due volte il programma obbligatorio a
 300 m e due volte il tiro in campagna a 300 m e li hanno fatti iscrivere nel
 libretto di tiro o nel libretto delle prestazioni militari;
+bbis.16 in virtù del diritto militare in vigore dal 1° gennaio 2018, negli anni 2018–
+2020 lasciano l’esercito da uno a tre anni prima e di conseguenza non adempiono o non adempiono interamente le condizioni di cui all’articolo 11 capoverso 1 lettera b e possono presentare una domanda di cessione del fucile
+d’assalto approvata dalla Base logistica dell’esercito;
 c.
 
 non vi sono motivi medici d’inabilità al servizio che si oppongono alla cessione del fucile d’assalto. Il DDPS designa i pertinenti motivi d’inabilità al
 servizio;
 
-d.16 presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 199717 sulle armi.
+d.17 presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 199718 sulle armi.
 2 Chi adempie le condizioni di cui al capoverso 1, contro pagamento di un contributo
 riceve in proprietà il fucile d’assalto con il quale è stato equipaggiato nella scuola
 reclute. Il contributo ammonta a:
@@ -328,8 +331,33 @@ b.
 
 3 Prima della cessione, il fucile d’assalto è trasformato dalla BLEs in un’arma da
 
-fuoco semiautomatica per il tiro colpo per colpo.18
-4 ...19
+fuoco semiautomatica per il tiro colpo per colpo.19
+4 ...20
+
+14
+15
+16
+17
+18
+19
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005, in vigore il 1° apr. 2005
+(RU 2005 1413).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2010
+(RU 2006 4791).
+Introdotta dal n. II 5 dell’all. 7 all’O del 22 nov. 2017 concernente l’obbligo di prestare
+servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6503).
+RS 514.54
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4791).
+
+5
+
+514.10
+
+Equipaggiamento militare
 
 Art. 12
 
@@ -339,39 +367,14 @@ Cessione della pistola
 
 a.
 
-14
-15
-16
-17
-18
-19
-
 hanno diritto all’equipaggiamento o a parti di esso (art. 10);
 
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2005, in vigore il 1° apr. 2005
-(RU 2005 1413).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2010
-(RU 2006 4791).
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6503).
-RS 514.54
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4791).
-Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4791). Abrogato dal n. I
-dell’O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
+b.21 non vi sono motivi medici d’inabilità al servizio che si oppongono alla cessione della pistola. Il DDPS designa i pertinenti motivi d’inabilità al servizio;
+c.22 presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 della legge del 20 giugno 199723 sulle armi.
+2 La pistola è ceduta ai militari contro pagamento di un contributo di 30 franchi.24
+3 ...25
 
-5
-
-514.10
-
-Equipaggiamento
-
-b.20 non vi sono motivi medici d’inabilità al servizio che si oppongono alla cessione della pistola. Il DDPS designa i pertinenti motivi d’inabilità al servizio;
-c.21 presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 della legge del 20 giugno 199722 sulle armi.
-2 La pistola è ceduta ai militari contro pagamento di un contributo di 30 franchi.23
-3 ...24
-
-Art. 1325
+Art. 1326
 Art. 14
 
 Registrazione
@@ -383,7 +386,7 @@ a.
 
 cognome e nome dell’avente diritto;
 
-b.26 numero d’assicurato AVS;
+b.27 numero d’assicurato AVS;
 c.
 
 indirizzo;
@@ -406,7 +409,6 @@ Diritto applicabile
 Dal momento della cessione in proprietà dell’arma personale sono applicabili le
 disposizioni della legislazione sulle armi. I militari sono informati al riguardo dalla
 BLEs.
-
 20
 21
 22
@@ -414,9 +416,12 @@ BLEs.
 24
 25
 26
+27
 
 6
 
+Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4791). Abrogato dal n. I
+dell’O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005, in vigore il 1° apr. 2005
 (RU 2005 1413).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
@@ -451,7 +456,7 @@ c.
 
 il deposito dell’equipaggiamento;
 
-d.27 ...
+d.28 ...
 e.
 
 la vendita di oggetti d’equipaggiamento ai militari.
@@ -460,15 +465,15 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 ottobre 199528 sull’equipaggiamento personale (OEper) è abrogata.
+L’ordinanza del 25 ottobre 199529 sull’equipaggiamento personale (OEper) è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º gennaio 2004.
 
-27
 28
+29
 
 Abrogata dal n. I dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4493).
 [RU 1995 5194, 1997 2626, 2002 8]
@@ -479,4 +484,4 @@ Abrogata dal n. I dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2
 
 8
 
-Equipaggiamento
+Equipaggiamento militare
