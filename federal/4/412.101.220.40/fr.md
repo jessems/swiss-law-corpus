@@ -4,27 +4,25 @@ sr: "412.101.220.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/54"
 title: "Ordonnance du SEFRI du 14 décembre 2006 sur la formation professionnelle initiale d'assistante en pharmacie/assistant en pharmacie avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/54/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-54-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/54/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-54-20180101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.40
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Assistante en pharmacie/Assistant en pharmacie <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’assistante en pharmacie/assistant en pharmacie avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 14 décembre 2006 (Etat le 1<sup>er</sup> janvier 2013)
+du 14 décembre 2006 (Etat le 1<sup>er</sup> janvier 2018)
 
-| 70610 | Assistante en pharmacie CFC/Assistant en pharmacie CFC |
+| 70610 | Assistante en pharmacie CFC/Assistant en pharmacie CFC Pharma-Assistentin EFZ/Pharma-Assistent EFZ Assistente di farmacia AFC |
 |---|---|
-|  | Pharma-Assistentin EFZ/Pharma-Assistent EFZ |
-|  | Assistente di farmacia AFC |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -77,22 +75,19 @@ Il comprend les douze compétences suivantes:
 - 11. professionnalité de l’assistant en pharmacie CFC;
 - 12. l’assistant en pharmacie CFC dans le contexte socioculturel.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 4
+###### Art. 4[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation donnent aux personnes en formation des directives et des recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et ils les leur expliquent.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup>
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants[^5]:
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-- a. les travaux exposant les jeunes à des agents chimiques dangereux pour la santé visés à l’art. 1, let. f, de l’ordonnance du DFE du 4 décembre 2007 sur les travaux dangereux pour les jeunes[^6];
-- b. les travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement.
-
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans le plan de formation sous les connaissances et les compétences relatives à la sécurité au travail et à la protection de la santé[^7].
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -135,13 +130,13 @@ En outre, le plan de formation fixe:
 - c. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
 - d. les domaines de qualification énoncés dans le bulletin de notes selon l’art. 19, al. 3, et susceptibles de répétition au sens de l’art. 17;
 - e. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
-- f. …[^8]
+- f.[^7] …
 
 <sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale d’assistant en pharmacie CFC avec indication des titres, des dates et des organes de diffusion.
 
 ###### Art. 8 Culture générale
 
-<sup>1</sup> Pour l’enseignement de la culture générale, les contenus et les objectifs de la culture générale définis dans l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9] sont applicables.
+<sup>1</sup> Pour l’enseignement de la culture générale, les contenus et les objectifs de la culture générale définis dans l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8] sont applicables.
 
 <sup>2</sup> L’enseignement de la culture générale prend en compte le profil professionnel spécifique aux assistants en pharmacie CFC, leurs besoins et leurs expériences professionnels; les contenus sont formulés en conséquence dans le plan de formation.
 
@@ -312,7 +307,7 @@ Le bulletin de notes mentionne:
 - a. la note globale;
 - b. chaque note constituant la note globale.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité<br>de la formation des assistants en pharmacie CFC
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation des assistants en pharmacie CFC
 
 ###### Art. 20
 
@@ -327,7 +322,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission se constitue elle-même[^10].
+<sup>3</sup> La commission se constitue elle-même[^9].
 
 <sup>4</sup>
 
@@ -344,8 +339,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 22 juin 1990 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistante en pharmacie/assistant en pharmacie[^11];
-- b. le programme d’enseignement professionnel du 22 juin 1990 pour les assistants en pharmacie[^12].
+- a. le règlement du 22 juin 1990 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistante en pharmacie/assistant en pharmacie[^10];
+- b. le programme d’enseignement professionnel du 22 juin 1990 pour les assistants en pharmacie[^11].
 
 <sup>2</sup> L’approbation du règlement du 22 juin 1990 concernant l’organisation des cours d’introduction destinés aux assistants en pharmacie est révoquée.
 
@@ -361,15 +356,14 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 14 à 19) entrent en vigueur le 1<sup>er</sup> janvier 2010.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: Version du 30 avril 2010
-[^6]: RS 822.115.2
-[^7]: Version du 30 avril 2010
-[^8]: Abrogation par la modification du 30 avril 2010
-[^9]: RS 412.101.241
-[^10]: Version du 30 avril 2010
+[^5]: Nouvelle teneur selon le ch. I 28 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 28 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Abrogé par la mod. du 30 avr. 2010.
+[^8]: RS 412.101.241
+[^9]: Version du 30 avr. 2010.7
+[^10]: FF 1990 III 471
 [^11]: FF 1990 III 471
-[^12]: FF 1990 III 471
