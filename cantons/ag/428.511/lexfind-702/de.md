@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/1855/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/1858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "pdf"
 ---
@@ -14,15 +14,17 @@ format: "pdf"
 Verordnung
 über die Einrichtungen für Menschen mit besonderen
 Betreuungsbedürfnissen (Betreuungsverordnung)
-Vom 8. November 2006 (Stand 1. August 2017)
+Vom 8. November 2006 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 19 Abs. 5,
-21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und 33 Abs. 2
-des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006 1), § 55e Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB)
-vom 27. März 1911 2), § 91 des Schulgesetzes vom 17. März 1981 3), § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994 4)
-sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
-23. November 1977 5), *
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2,
+19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und
+33 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006 1), § 18 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni
+2017 2), § 91 des Schulgesetzes vom 17. März 1981 3), § 3 des Einführungsgesetzes
+zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die
+Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994 4) sowie § 2 des
+Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November
+1977 5), *
 beschliesst:
 
 1)
@@ -32,7 +34,7 @@ beschliesst:
 5)
 
 SAR 428.500
-SAR 210.100
+SAR 210.300
 SAR 401.100
 SAR 831.100
 SAR 661.110
@@ -95,7 +97,7 @@ SR 211.222.338
 428.511
 3
 
-Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altergrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr. *
+Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. *
 
 1.2. Einrichtungen für Erwachsene
 § 4
@@ -131,7 +133,6 @@ Erwachsene Menschen mit Behinderungen
 1
 Erwachsene Menschen mit Behinderungen sind volljährige Personen, die nach den
 Bestimmungen des Sozialversicherungsrechts des Bundes als invalid gelten.
-
 3
 
 428.511
@@ -145,7 +146,7 @@ Jugendliche, die nach den Bestimmungen des Sozialversicherungsrechts des Bundes 
 Zuständiges Departement
 1
 Das Departement Bildung, Kultur und Sport ist das zuständige Departement gemäss Betreuungsgesetz sowie die zuständige Behörde für die Einrichtungen der
-Heimpflege gemäss § 55e EG ZGB.
+Heimpflege gemäss § 18 Abs. 1 lit. a EG ZGB. *
 
 2. Betriebsbewilligung, Anerkennung und Aufsicht
 2.1. Einrichtungen mit Betriebsbewilligung
@@ -288,7 +289,6 @@ Rechnungswesens der Gemeinden.
 Sämtliche Einrichtungen führen eine Kostenrechnung nach den Vorgaben des Departements Bildung, Kultur und Sport.
 
 1)
-
 2)
 
 6
@@ -332,7 +332,6 @@ Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
 
 § 22
 Gesuche bestehender Einrichtungen
-1
 Gesuche von bestehenden Einrichtungen müssen zusätzlich zu § 21 folgende Angaben und Unterlagen enthalten:
 a)
 Personalien und Qualifikation der Mitarbeitenden,
@@ -343,6 +342,9 @@ letzte vollständige Jahresrechung,
 d)
 Nachweis der gesetzlichen Kontrollen durch das Lebensmittelinspektorat und
 die Feuerpolizei.
+
+1
+
 § 23
 Gesuche von Sonderschulen und Ambulatorien mit privater Trägerschaft
 Betriebsbewilligungsgesuche von Sonderschulen mit privater Trägerschaft müssen
@@ -467,13 +469,10 @@ Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr beziehungsweise
 immobile Sachanlagen mit einem Anschaffungswert von Fr. 50'000.– oder mehr
 sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist der gesamte Anschaffungswert für die Aktivierung massgebend. *
 4
-Für die Verzinsung von Eigenkapital ohne den Rücklagenfonds gemäss § 39 Abs.
-1, das für den Betrieb der Einrichtung eingesetzt wird, kann maximal der Zinssatz
-für öffentlichrechtliche Kredite der Aargauischen Kantonalbank angerechnet werden. Zinsen für Darlehen der Gemeinden und Gemeindeverbände als Trägerschaften
-von Tagessonderschulen und Ambulatorien werden nach dem durchschnittlichen
-Zinssatz aller langfristigen Schulden der betreffenden Körperschaft angerechnet.
-Massgebend ist der Zinssatz am 1. Januar desjenigen Kalenderjahres, welches dem
-Kalenderjahr bei Beginn des Leistungsvertrags vorangeht. *
+Für die Verzinsung von Eigenkapital ohne den Rücklagenfonds gemäss § 39
+Abs. 1, das für den Betrieb der Einrichtung eingesetzt wird, kann maximal der Zinssatz für öffentlichrechtliche Kredite der Aargauischen Kantonalbank angerechnet
+werden. Zinsen für Darlehen der Gemeinden und Gemeindeverbände als Trägerschaften von Tagessonderschulen und Ambulatorien werden nach dem durchschnittlichen Zinssatz aller langfristigen Schulden der betreffenden Körperschaft angerechnet. Massgebend ist der Zinssatz am 1. Januar desjenigen Kalenderjahres, welches
+dem Kalenderjahr bei Beginn des Leistungsvertrags vorangeht. *
 5
 Nicht als anrechenbare Aufwendungen gelten
 a) * Abschreibungen auf bebautem und unbebautem Land,
@@ -622,14 +621,13 @@ Das Departement Bildung, Kultur und Sport überprüft die ihm eingereichten Anga
 Die Genehmigung eines Bauprojekts setzt voraus, dass die dazu erforderlichen
 Mittel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. *
 § 43 * Anrechenbare Anlagekosten
+1
 Mit der Genehmigung des angemeldeten Bauvorhabens legt das Departement Bildung, Kultur und Sport einen Kostenrahmen für die anrechenbaren Anlagekosten
 fest. Die definitiv anrechenbaren Anlagekosten werden mit der Genehmigung des
 Bauprojekts festgelegt. *
 2
 Wird bei Projektänderungen vorgängig keine Genehmigung eingeholt oder wird sie
 abgelehnt, kann das Departement die anrechenbaren Anlagekosten kürzen. *
-1
-
 § 43a * Eigenmittel und Fremdnutzung
 1
 Wenn die Trägerschaft ein Bauvorhaben über die festgelegten anrechenbaren Anlagekosten hinaus mit Eigenmitteln oder mit einer Fremdnutzung realisieren will,
@@ -834,11 +832,10 @@ Die SVA teilt der betroffenen Einrichtung die Höhe des individuellen Beitrags u
 einer allfälligen Hilflosenentschädigung der behinderten Person mit.
 § 58
 Abgeltung der Dienstleistungen der SVA
+1
 Die Abgeltung der von der SVA erbrachten Dienstleistungen durch den Kanton
 erfolgt mittels Leistungsvertrag zwischen der SVA und dem Departement Bildung,
 Kultur und Sport.
-1
-
 1)
 
 18
@@ -1294,6 +1291,9 @@ Beschluss
 14.09.2016
 14.09.2016
 14.09.2016
+27.09.2017
+27.09.2017
+25.10.2017
 
 22
 
@@ -1349,6 +1349,9 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 62
@@ -1402,6 +1405,9 @@ Titel 3.
 § 30
 § 31
 § 32
+Ingress
+§ 10 Abs. 1
+§ 3 Abs. 3
 
 Änderung
 aufgehoben
@@ -1455,6 +1461,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2010/5-18
@@ -1508,6 +1517,9 @@ AGS 2017/5-10
 AGS 2017/5-10
 AGS 2017/5-10
 AGS 2017/5-10
+AGS 2017/9-15
+AGS 2017/9-15
+AGS 2017/9-22
 
 428.511
 
@@ -1515,12 +1527,15 @@ AGS 2017/5-10
 Element
 Ingress
 Ingress
+Ingress
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 3
+§ 3 Abs. 3
 § 4 Abs. 1
 § 4 Abs. 2
+§ 10 Abs. 1
 § 13 Abs. 4
 § 14 Abs. 2
 § 14 Abs. 2
@@ -1572,19 +1587,19 @@ Titel 3.
 § 39 Abs. 6
 § 40 Abs. 1
 § 41 Abs. 1, lit. a)
-§ 41 Abs. 1, lit. b)
-§ 41 Abs. 1, lit. c)
-§ 41 Abs. 1, lit. d)
 
 Beschluss
 30.05.2012
 14.09.2016
+27.09.2017
 15.09.2010
 07.11.2012
 07.11.2012
 07.11.2007
+25.10.2017
 15.09.2010
 15.09.2010
+27.09.2017
 07.11.2007
 07.11.2007
 15.09.2010
@@ -1636,19 +1651,19 @@ Beschluss
 07.11.2012
 07.11.2012
 07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
 
 Inkrafttreten
 01.01.2013
 01.08.2017
+01.01.2018
 01.01.2011
 01.01.2013
 01.01.2013
 01.01.2008
+01.01.2018
 01.01.2011
 01.01.2011
+01.01.2018
 01.01.2008
 01.01.2008
 01.01.2011
@@ -1700,11 +1715,11 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1764,19 +1779,19 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
 
 AGS Fundstelle
 AGS 2012/6-7
 AGS 2017/5-10
+AGS 2017/9-15
 AGS 2010/5-18
 AGS 2012/7-30
 AGS 2012/7-30
 AGS 2007 S. 519
+AGS 2017/9-22
 AGS 2010/5-18
 AGS 2010/5-18
+AGS 2017/9-15
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2010/5-18
@@ -1828,14 +1843,14 @@ AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
-AGS 2012/7-30
-AGS 2012/7-30
-AGS 2012/7-30
 
 23
 
 428.511
 Element
+§ 41 Abs. 1, lit. b)
+§ 41 Abs. 1, lit. c)
+§ 41 Abs. 1, lit. d)
 § 41 Abs. 1, lit. e)
 § 41 Abs. 1, lit. f)
 § 41 Abs. 2
@@ -1897,6 +1912,9 @@ Beschluss
 07.11.2012
 07.11.2012
 07.11.2012
+07.11.2012
+07.11.2012
+07.11.2012
 07.11.2007
 07.11.2012
 07.11.2007
@@ -1950,6 +1968,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2008
 01.01.2013
 01.01.2008
@@ -1997,6 +2018,9 @@ Inkrafttreten
 01.01.2015
 
 Änderung
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -2050,6 +2074,9 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+AGS 2012/7-30
+AGS 2012/7-30
+AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
