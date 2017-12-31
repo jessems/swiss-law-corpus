@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "223.1"
 title: "Gesetz über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen"
 lang: "de"
-version: "2015-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/223.1/versions/1418/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/223.1/versions/1722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen
 
 (Beurkundungsgesetz; BeurkG)
 
-Vom 3. Juni 1946 (Stand 1. April 2015)
+Vom 3. Juni 1946 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -59,9 +59,9 @@ beschliesst:
 
 ###### § 4 Gemeindeschreiberinnen und Gemeindeschreiber \*
 
-<sup>1</sup> Die Gemeindeschreiberin und der Gemeindeschreiber sind mit der Einschränkung gemäss Abs. 2 zu allen öffentlichen Beurkundungen in Zivilsachen befugt, sofern sie das zugerische Anwaltspatent oder ein gleichwertiges Patent auf dem Gebiete des Beurkundungsrechtes besitzen oder sich gegenüber der Aufsichtsbehörde in einer Prüfung über hinreichende theoretische und praktische Kenntnisse im Beurkundungsrecht ausgewiesen haben. \*
+<sup>1</sup> Die Gemeindeschreiberin und der Gemeindeschreiber sind mit der Einschränkung gemäss Abs. 2 zu allen öffentlichen Beurkundungen in Zivilsachen befugt, sofern sie das zugerische Anwaltspatent oder ein gleichwertiges Patent auf dem Gebiete des Beurkundungsrechtes besitzen oder sich gegenüber der Aufsichtsbehörde in einer Prüfung über hinreichende theoretische und praktische Kenntnisse im Beurkundungsrecht ausgewiesen haben.[^4] \*
 
-<sup>2</sup> Für die öffentliche Beurkundung von Verträgen über dingliche Rechte erstreckt sich ihre Zuständigkeit nur auf die in ihrer Gemeinde gelegenen Grundstücke. Bezieht sich jedoch der nämliche Vertrag nicht nur auf dingliche Rechte an Grundstücken ihrer eigenen Gemeinde, sondern auch auf solche anderer Gemeinden, ist die Zuständigkeit zur Beurkundung des ganzen Vertrages gegeben; die Gemeindeschreiberin oder der Gemeindeschreiber hat in diesem Falle von Amtes wegen je ein Vertragsexemplar den Gemeindekanzleien[^4] der andern beteiligten Gemeinden zur Kenntnisnahme zuzustellen. \*
+<sup>2</sup> Für die öffentliche Beurkundung von Verträgen über dingliche Rechte erstreckt sich ihre Zuständigkeit nur auf die in ihrer Gemeinde gelegenen Grundstücke. Bezieht sich jedoch der nämliche Vertrag nicht nur auf dingliche Rechte an Grundstücken ihrer eigenen Gemeinde, sondern auch auf solche anderer Gemeinden, ist die Zuständigkeit zur Beurkundung des ganzen Vertrages gegeben; die Gemeindeschreiberin oder der Gemeindeschreiber hat in diesem Falle von Amtes wegen je ein Vertragsexemplar den Gemeindekanzleien[^5] der andern beteiligten Gemeinden zur Kenntnisnahme zuzustellen. \*
 
 <sup>3</sup> Die Zulassung zur Prüfung erfolgt auf Antrag des Gemeinderates. \*
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>1</sup> Den vom Gemeinderat bezeichneten Stellvertretungen der Gemeindeschreiberin und des Gemeindeschreibers steht die vollumfängliche Beurkundungsbefugnis in Zivilsachen unter den in § 4 Abs. 1 genannten Voraussetzungen und mit der dort erwähnten Einschränkung zu.
 
-<sup>2</sup> Zur öffentlichen Beurkundung von öffentlichen letztwilligen Verfügungen und von Verträgen über dingliche Rechte können Stellvertretungen der Gemeindeschreiberin oder des Gemeindeschreibers von der Aufsichtsbehörde ermächtigt werden, sofern sie sich in einer Prüfung über hinreichende theoretische und praktische Kenntnisse auf den entsprechenden Gebieten des Beurkundungsrechtes ausgewiesen haben.
+<sup>2</sup> Zur öffentlichen Beurkundung von öffentlichen letztwilligen Verfügungen und von Verträgen über dingliche Rechte können Stellvertretungen der Gemeindeschreiberin oder des Gemeindeschreibers von der Aufsichtsbehörde ermächtigt werden, sofern sie sich in einer Prüfung über hinreichende theoretische und praktische Kenntnisse auf den entsprechenden Gebieten des Beurkundungsrechtes ausgewiesen haben.[^6] \*
 
 <sup>3</sup> Die Zulassung zu den Prüfungen gemäss Abs. 1 oder Abs. 2 erfolgt auf Antrag des Gemeinderates.
 
@@ -79,9 +79,9 @@ beschliesst:
 
 ###### § 6 Grundbuchverwalterin oder Grundbuchverwalter
 
-<sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter sowie deren bzw. dessen Stellvertretung sind zur öffentlichen Beurkundung von Verträgen über dingliche Rechte zuständig, unabhängig davon, in welcher Gemeinde das fragliche Grundstück liegt.
+<sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter sowie deren bzw. dessen Stellvertretung sind zur öffentlichen Beurkundung von Verträgen über dingliche Rechte zuständig, unabhängig davon, in welcher Gemeinde das fragliche Grundstück liegt.[^7] \*
 
-<sup>2</sup> Beurkundungen von Verträgen auf Eigentumsübertragung dürfen sie jedoch nur ausnahmsweise vornehmen, sofern sie im einzelnen Fall von der Gemeindepräsidentin oder vom Gemeindepräsidenten[^5] der Gemeinde, deren Gemeindeschreiberin oder Gemeindeschreiber zur Beurkundung sachlich zuständig wäre, hiezu schriftlich ermächtigt werden. \*
+<sup>2</sup> Beurkundungen von Verträgen auf Eigentumsübertragung dürfen sie jedoch nur ausnahmsweise vornehmen, sofern sie im einzelnen Fall von der Gemeindepräsidentin oder vom Gemeindepräsidenten[^8] der Gemeinde, deren Gemeindeschreiberin oder Gemeindeschreiber zur Beurkundung sachlich zuständig wäre, hiezu schriftlich ermächtigt werden. \*
 
 <sup>3</sup> Die gleiche Beurkundungsbefugnis steht während der Dauer der Bereinigung der Bereinigungsbeamtin oder dem Bereinigungsbeamten zu.
 
@@ -107,7 +107,7 @@ beschliesst:
 - a) Eheverträgen;
 - b) Verfügungen von Todes wegen;
 - c) Sacheinlage- und Sachübernahmeverträgen;
-- d) Rechtsgeschäften gemäss dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003 (Art. 20, 44, 65, 70 Abs. 2, 79 Abs. 3, 104 Abs. 3 FusG)[^6].
+- d) Rechtsgeschäften gemäss dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003 (Art. 20, 44, 65, 70 Abs. 2, 79 Abs. 3, 104 Abs. 3 FusG)[^9].
 
 ###### § 7<sup>bis</sup> \* …
 
@@ -185,9 +185,9 @@ beschliesst:
 
 ###### § 10d \* Verantwortlichkeit
 
-<sup>1</sup> Die Urkundspersonen, mit Ausnahme der Rechtsanwältinnen und Rechtsanwälte, unterstehen in Bezug auf die Beurkundungstätigkeit dem kantonalen Verantwortlichkeitsgesetz.[^7]
+<sup>1</sup> Die Urkundspersonen, mit Ausnahme der Rechtsanwältinnen und Rechtsanwälte, unterstehen in Bezug auf die Beurkundungstätigkeit dem kantonalen Verantwortlichkeitsgesetz.[^10]
 
-<sup>2</sup> Die Rechtsanwältinnen und Rechtsanwälte haften für ihre Beurkundungstätigkeit gemäss den Bestimmungen des Schweizerischen Obligationenrechts.[^8]
+<sup>2</sup> Die Rechtsanwältinnen und Rechtsanwälte haften für ihre Beurkundungstätigkeit gemäss den Bestimmungen des Schweizerischen Obligationenrechts.[^11]
 
 ## 1.7. … \*
 
@@ -284,7 +284,7 @@ beschliesst:
 
 <sup>2</sup> Stempel und Siegel der Rechtsanwältinnen und Rechtsanwälte haben den Namen, die Bezeichnung «Urkundsperson» oder «Notarin» bzw. «Notar» und das Kantonswappen zu enthalten. \*
 
-<sup>3</sup> Die Urkundspersonen haben ihre Unterschrift nebst Abdruck der von ihnen verwendeten Stempel und Siegel auf der Staatskanzlei[^9] zu hinterlegen.
+<sup>3</sup> Die Urkundspersonen haben ihre Unterschrift nebst Abdruck der von ihnen verwendeten Stempel und Siegel auf der Staatskanzlei[^12] zu hinterlegen.
 
 ###### § 25 Mehrteilige Urkunden
 
@@ -292,7 +292,7 @@ beschliesst:
 
 ###### § 26 Verzeichnis der Urkundspersonen
 
-<sup>1</sup> Die Staatskanzlei[^10] führt ein Verzeichnis sämtlicher Urkundspersonen, getrennt nach der sachlichen Zuständigkeit.
+<sup>1</sup> Die Staatskanzlei[^13] führt ein Verzeichnis sämtlicher Urkundspersonen, getrennt nach der sachlichen Zuständigkeit.
 
 <sup>2</sup> Diese liegt zur öffentlichen Einsichtnahme auf und ist im Staatskalender zu veröffentlichen.
 
@@ -308,9 +308,9 @@ beschliesst:
 
 ###### § 26b \* Elektronische öffentliche Beurkundung und Beglaubigung
 
-<sup>1</sup> Die Urkundspersonen sind zur Erstellung von elektronischen Ausfertigungen der von ihnen errichteten öffentlichen Urkunden ermächtigt (Art. 55a Abs. 1 SchlT ZGB).[^11]
+<sup>1</sup> Die Urkundspersonen sind zur Erstellung von elektronischen Ausfertigungen der von ihnen errichteten öffentlichen Urkunden ermächtigt (Art. 55a Abs. 1 SchlT ZGB).[^14]
 
-<sup>2</sup> Die Urkundspersonen sind ermächtigt, die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen (Art. 55a Abs. 2 SchlT ZGB).[^12]
+<sup>2</sup> Die Urkundspersonen sind ermächtigt, die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen (Art. 55a Abs. 2 SchlT ZGB).[^15]
 
 <sup>3</sup> Der Regierungsrat bestimmt in Absprache mit dem Obergericht den Zeitpunkt, ab dem Ausfertigungen öffentlicher Urkunden und Beglaubigungen in elektronischer Form erstellt werden dürfen, und regelt die Einzelheiten.
 
@@ -320,7 +320,7 @@ beschliesst:
 
 ###### § 28 Gebühren
 
-<sup>1</sup> Die Gebühren für die öffentliche Beurkundung richten sich nach dem Verwaltungsgebührentarif[^13].
+<sup>1</sup> Die Gebühren für die öffentliche Beurkundung richten sich nach dem Verwaltungsgebührentarif[^16].
 
 <sup>2</sup> Das Obergericht erlässt einen Tarif für die öffentlichen Beurkundungen und Beglaubigungen der hierzu ermächtigten Rechtsanwältinnen und Rechtsanwälte. \*
 
@@ -332,7 +332,7 @@ beschliesst:
 
 ###### § 29 Zuständigkeit
 
-<sup>1</sup> Die Staatskanzlei[^14], die Urkundspersonen sowie die Gerichtsschreiberinnen und Gerichtsschreiber sind zur Beglaubigung von Unterschriften, Handzeichen, Kopien usw. zuständig. \*
+<sup>1</sup> Die Staatskanzlei[^17], die Urkundspersonen sowie die Gerichtsschreiberinnen und Gerichtsschreiber sind zur Beglaubigung von Unterschriften, Handzeichen, Kopien usw. zuständig. \*
 
 <sup>2</sup> Der Gemeinderat kann besonders befähigte Mitarbeiterinnen und Mitarbeiter bezeichnen, die unter der Aufsicht der Gemeindeschreiberin oder des Gemeindeschreibers oder deren Stellvertretungen Unterschriften, Handzeichen und Kopien beglaubigen können. Er teilt den Beschluss der Aufsichtsbehörde mit. \*
 
@@ -417,7 +417,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufsichtsbehörde stellt den Sachverhalt von Amtes wegen fest.
 
-<sup>2</sup> Die Aufsichtsbehörde oder eine von ihr bezeichnete Person kann Beweise erheben. Für das Verfahren finden die entsprechenden Vorschriften der Schweizerischen Strafprozessordnung[^15] sinngemäss Anwendung. Ausgeschlossen sind die Verhaftung, Durchsuchung und Beschlagnahme. Die Urkundspersonen sind verpflichtet, in Disziplinarfällen der Aufsichtsbehörde auf Verlangen Bücher und Belege vorzulegen.
+<sup>2</sup> Die Aufsichtsbehörde oder eine von ihr bezeichnete Person kann Beweise erheben. Für das Verfahren finden die entsprechenden Vorschriften der Schweizerischen Strafprozessordnung[^18] sinngemäss Anwendung. Ausgeschlossen sind die Verhaftung, Durchsuchung und Beschlagnahme. Die Urkundspersonen sind verpflichtet, in Disziplinarfällen der Aufsichtsbehörde auf Verlangen Bücher und Belege vorzulegen.
 
 <sup>3</sup> Für das Disziplinarverfahren gelten die strafprozessualen Verfahrensgarantien sinngemäss.
 
@@ -451,9 +451,9 @@ beschliesst:
 
 <sup>2</sup> Entscheide über Prüfungsergebnisse der gemeindlichen Urkundspersonen werden nur auf Ermessensmissbrauch und die Verletzung wesentlicher Form- oder Verfahrensvorschriften überprüft.
 
-<sup>3</sup> Der Rechtsschutz gegen Entscheide der Aufsichtskommission und des Obergerichts richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 25. April 2002[^16].
+<sup>3</sup> Der Rechtsschutz gegen Entscheide der Aufsichtskommission und des Obergerichts richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 25. April 2002[^19].
 
-<sup>4</sup> Der Weiterzug von Entscheiden des Obergerichts richtet sich nach dem Bundesgesetz über das Bundesgericht (Bundesgerichtsgesetz, BGG) vom 17. Juni 2005[^17].
+<sup>4</sup> Der Weiterzug von Entscheiden des Obergerichts richtet sich nach dem Bundesgesetz über das Bundesgericht (Bundesgerichtsgesetz, BGG) vom 17. Juni 2005[^20].
 
 # 5. Schlussbestimmungen \*
 
@@ -463,27 +463,27 @@ beschliesst:
 
 ###### § 34a \* Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^18] wird wie folgt geändert:[^19]
+<sup>1</sup> Das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^21] wird wie folgt geändert:[^22]
 
-<sup>2</sup> Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 1974[^20] wird wie folgt geändert:[^21]
+<sup>2</sup> Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 1974[^23] wird wie folgt geändert:[^24]
 
 ###### § 35 Aufhebung widersprechender Bestimmungen
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Vorschriften aufgehoben, insbesondere:
 
-- a) § 15 Ziff. 1, §§ 20, 21 und 153 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^22];
-- b) von Ziff. II Abs. 2 des Gesetzes betreffend Abänderung des Einführungsgesetzes zum Zivilgesetzbuch vom 7. März 1940[^23] die Worte: «und im Bereinigungsverfahren wie der Grundbuchverwalter zur öffentlichen Beurkundung befugt ist»;
-- c) § 4 des Gesetzes betreffend die Ausübung des Rechtsanwaltsberufes im Kanton Zug vom 12. Juli 1928[^24];
-- d) § 6 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Obligationenrechtes für den Kanton Zug vom 30. Juni 1938[^25];
-- e) §§ 2 und 3 der Vollziehungsverordnung zum Bundesgesetz über die Revision des XX. Titels des Obligationenrechts: Die Bürgschaft vom 30. Mai 1942[^26].
+- a) § 15 Ziff. 1, §§ 20, 21 und 153 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^25];
+- b) von Ziff. II Abs. 2 des Gesetzes betreffend Abänderung des Einführungsgesetzes zum Zivilgesetzbuch vom 7. März 1940[^26] die Worte: «und im Bereinigungsverfahren wie der Grundbuchverwalter zur öffentlichen Beurkundung befugt ist»;
+- c) § 4 des Gesetzes betreffend die Ausübung des Rechtsanwaltsberufes im Kanton Zug vom 12. Juli 1928[^27];
+- d) § 6 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Obligationenrechtes für den Kanton Zug vom 30. Juni 1938[^28];
+- e) §§ 2 und 3 der Vollziehungsverordnung zum Bundesgesetz über die Revision des XX. Titels des Obligationenrechts: Die Bürgschaft vom 30. Mai 1942[^29].
 
 ###### § 36 Vollzug und Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt, soweit es nicht das Obergericht als zuständig erklärt.
 
-<sup>2</sup> Das Gesetz untersteht dem fakultativen Referendum und der Genehmigung durch den Bundesrat[^27].
+<sup>2</sup> Das Gesetz untersteht dem fakultativen Referendum und der Genehmigung durch den Bundesrat[^30].
 
-<sup>3</sup> Der Regierungsrat setzt dessen Inkrafttreten[^28] fest.
+<sup>3</sup> Der Regierungsrat setzt dessen Inkrafttreten[^31] fest.
 
 GS 15, 387
 
@@ -594,6 +594,9 @@ GS 15, 387
 | 11.12.2014 | 01.04.2015 | § 33h | eingefügt | GS 2015/006 |
 | 11.12.2014 | 01.04.2015 | Titel 5. | eingefügt | GS 2015/006 |
 | 11.12.2014 | 01.04.2015 | § 34a | eingefügt | GS 2015/006 |
+| 28.11.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 2 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -609,12 +612,15 @@ GS 15, 387
 | § 2 Abs. 4 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
 | § 4 | 04.09.1980 | 01.01.1982 | Titel geändert | GS 22, 95 |
 | § 4 Abs. 1 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 95 |
+| § 4 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 4 Abs. 2 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 95 |
 | § 4 Abs. 3 | 04.09.1980 | 01.01.1982 | eingefügt | GS 22, 95 |
 | § 4 Abs. 4 | 04.09.1980 | 01.01.1982 | eingefügt | GS 22, 95 |
 | § 4 Abs. 4 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
 | § 5 | 04.09.1980 | 01.01.1982 | Titel geändert | GS 22, 95 |
+| § 5 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 5 Abs. 4 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 6 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 6 Abs. 2 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 95 |
 | § 7 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 7 Abs. 1, a) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
@@ -706,28 +712,31 @@ GS 15, 387
 [^1]: BGS 111.1
 [^2]: SR 210
 [^3]: Gemeindeschreiber und Gemeindeschreiber-Stellvertreter, denen im Zeitpunkt des Inkrafttretens des Gemeindegesetzes vom 4. Sept. 1980 die Beurkundungsbefugnis in Zivilsachen nach dem bisherigen Recht zusteht, bleiben im bisherigen Umfange beurkundungsberechtigt (GS 22, 135).
-[^4]: Terminologie in Anpassung an Gemeindegesetz vom 4. Sept. 1980.
+[^4]: Delegation an die Direktion des Innern für die Wahl der Kommission für die Prüfung der Gemeindeschreiberinnen und Gemeindeschreiber und deren Stellvertreterinnen und Stellvertreter im Beurkundungsrecht (§ 12 Abs. 1 Ziff. 1 Bst. a der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 [^5]: Terminologie in Anpassung an Gemeindegesetz vom 4. Sept. 1980.
-[^6]: SR 221.301
-[^7]: BGS 154.11
-[^8]: SR 220
-[^9]: Bezeichnung gemäss § 143 Ziff. 3 des Gemeindegesetzes vom 4. Sept. 1980 (BGS 171.1), angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
-[^10]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^11]: SR 210
-[^12]: SR 210
-[^13]: BGS 641.1
-[^14]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^15]: SR 312.0
-[^16]: BGS 163.1
-[^17]: SR 173.110
-[^18]: BGS 211.1
-[^19]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
-[^20]: BGS 641.1
-[^21]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
-[^22]: GS 10, 21
-[^23]: GS 14, 145
-[^24]: GS 12, 353
-[^25]: GS 13, 577
-[^26]: GS 14, 527; heute ganzer Erlass materiell aufgehoben.
-[^27]: Vom Bundesrat genehmigt am 18. Juni 1946 (GS 15, 398).
-[^28]: In Kraft seit 1. Jan. 1947 (GS 15, 398).
+[^6]: Delegation an die Direktion des Innern für die Wahl der Kommission für die Prüfung der Gemeindeschreiberinnen und Gemeindeschreiber und deren Stellvertreterinnen und Stellvertreter im Beurkundungsrecht (§ 12 Abs. 1 Ziff. 1 Bst. a der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^7]: Delegation an die Direktion des Innern für die Ernennung der Grundbuchverwalterin oder des Grundbuchverwalters (§ 4 Abs. 1 Ziff. 17 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^8]: Terminologie in Anpassung an Gemeindegesetz vom 4. Sept. 1980.
+[^9]: SR 221.301
+[^10]: BGS 154.11
+[^11]: SR 220
+[^12]: Bezeichnung gemäss § 143 Ziff. 3 des Gemeindegesetzes vom 4. Sept. 1980 (BGS 171.1), angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
+[^13]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^14]: SR 210
+[^15]: SR 210
+[^16]: BGS 641.1
+[^17]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^18]: SR 312.0
+[^19]: BGS 163.1
+[^20]: SR 173.110
+[^21]: BGS 211.1
+[^22]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
+[^23]: BGS 641.1
+[^24]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
+[^25]: GS 10, 21
+[^26]: GS 14, 145
+[^27]: GS 12, 353
+[^28]: GS 13, 577
+[^29]: GS 14, 527; heute ganzer Erlass materiell aufgehoben.
+[^30]: Vom Bundesrat genehmigt am 18. Juni 1946 (GS 15, 398).
+[^31]: In Kraft seit 1. Jan. 1947 (GS 15, 398).
