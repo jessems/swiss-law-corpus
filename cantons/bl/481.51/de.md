@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.51"
 title: "Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/8644/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/235864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2375"
 format: "pdf"
 ---
@@ -15,26 +15,24 @@ format: "pdf"
 
 Vereinbarung über die Gebühren der
 Motorfahrzeugprüfstation beider Basel
-Vom 9. November 1993 (Stand 1. April 2010)
+Vom 9. November 1993 (Stand 1. Januar 2018)
 Die Regierungsräte der Kantone Basel-Stadt und Basel-Landschaft,
-gestützt auf Art. 1 Absatz 2 der Vereinbarung vom 3./17. Dezember 19741)
-betreffend die Motorfahrzeugprüfstation beider Basel,
+gestützt auf Art. 1 Abs. 2 der Vereinbarung betreffend die Motorfahrzeugprüfstation beider Basel vom 3./17. Dezember 19741),
 beschliessen:
 § 1
 1
-Die Gebühren für die Dienstleistungen der amtlichen Verkehrsexperten werden nach dem zeitlichen Aufwand festgesetzt. Der Ansatz pro Zeiteinheit à 20
-Minuten beträgt:
-a.
-für Fahrzeugprüfungen und technische Expertisen
-CHF 60;
+Die Gebühren für die Dienstleistungen der amtlichen Verkehrsexperten und expertinnen werden nach dem zeitlichen Aufwand festgesetzt. Der Ansatz pro
+Zeiteinheit à 20 Minuten beträgt: *
+a. * für Fahrzeugprüfungen und technische Expertisen
+CHF 65;
 b.
 für Prüfungen der Motorfahrräder
 CHF 40;
-c. * für praktische Führerprüfungen und alle übrigen Dienstleistungen, soweit
-diese Vereinbarung nichts anderes bestimmt
+c. * für praktische Führerprüfungen und alle übrigen Dienstleistungen, soweit diese Vereinbarung nichts anderes bestimmt
 CHF 40.
 2
-Der mindestverrechenbare Zeitaufwand der Gebühren gemäss Absatz 1 Buchstaben a und b beträgt 1/4 Zeiteinheit.
+Der mindestverrechenbare Zeitaufwand der Gebühren gemäss Abs. 1 Bst. a
+und b beträgt 1/4 Zeiteinheit.
 § 2
 1
 Die Betriebskommission der Motorfahrzeugprüfstation beider Basel setzt die
@@ -52,7 +50,7 @@ CHF 40;
 CHF 40;
 CHF 60.
 
-1) GS 27.3, SGS 481.5
+1) SGS 481.5
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -67,7 +65,7 @@ GS 31.403
 Bei auswärtigen Prüfungen sind die ordentlichen Prüfungsgebühren um folgende Zuschläge zu erhöhen:
 a.
 Kilometerzuschlag entsprechend der Kilometerentschädigung gemäss
-§ 7 Absatz 3 der basellandschaftlichen Spesenverordnung vom 13. Dezember 19831);
+§ 7 Abs. 3 der basellandschaftlichen Spesenverordnung vom 13. Dezember 19832);
 *
 b.
 Wegezeit nach Zeitaufwand pro Zeiteinheit
@@ -78,18 +76,18 @@ CHF 15.
 § 5
 1
 Kann eine Prüfung nicht durchgeführt werden, so beträgt die Ausfallsentschädigung:
-a. * 50% der ordentlichen Gebühr, wenn die Abmeldung nicht spätestens 5
-Arbeitstage bei Führerprüfungen und 3 Arbeitstage bei Fahrzeugprüfungen vor dem festgesetzten Termin erfolgt ist;
+a. * 50 % der ordentlichen Gebühr, wenn die Abmeldung nicht spätestens
+5 Arbeitstage bei Führerprüfungen und 3 Arbeitstage bei Fahrzeugprüfungen vor dem festgesetzten Termin erfolgt ist;
 b.
-100% der ordentlichen Gebühr bei unentschuldigtem Nichterscheinen;
+100 % der ordentlichen Gebühr bei unentschuldigtem Nichterscheinen;
 c.
-bis 100% der ordentlichen Gebühr, maximal jedoch CHF 120 bei Verspätung von mehr als 5 Minuten sowie bei Erscheinen ohne bzw. mit ungültigern Ausweis oder fehlenden Unterlagen.
+bis 100 % der ordentlichen Gebühr, maximal jedoch CHF 120 bei Verspätung von mehr als 5 Minuten sowie bei Erscheinen ohne bzw. mit ungültigern Ausweis oder fehlenden Unterlagen.
 § 6
 1
 Die Gebühr für die erstmalige Erteilung der Bewilligung zur Selbstabnahme
 neuer, typengeprüfter Motorfahrzeuge einschliesslich Prüfung des Gesuchs
 und der Garageeinrichtungen wird nach Zeitaufwand gemäss den Ansätzen
-von § 1 Absatz 1 Buchstabe c und § 4 berechnet.
+von § 1 Abs. 1 Bst. c und § 4 berechnet.
 2
 Die Gebühr beträgt für:
 a.
@@ -101,15 +99,15 @@ CHF 30.
 § 7
 1
 Die Gebühr für die erstmalige oder wiederholte Überprüfung der Einrichtungen einer Fahrschule oder eines Gesuchstellers von Händlerschildern sowie
-die Oberprüfung einer Beanstandung wird nach Zeitaufwand gemäss den Ansätzen von § 1 Absatz 1 Buchstabe c und § 4 berechnet.
+die Überprüfung einer Beanstandung wird nach Zeitaufwand gemäss den Ansätzen von § 1 Abs. 1 Bst. c und § 4 berechnet.
 2
 Die Gebühr für die erstmalige oder wiederholte Überprüfung: *
 a.
-des Verkehrskunde-Unterrichts
+des Verkehrskunde-Unterrichts,
 b.
 der praktischen Motorrad-Grundschulung
 beträgt pauschal CHF 300.
-1) GS 28.428
+2) GS 28.428
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -136,8 +134,9 @@ für schwere Motorwagen und ihre Anhänger
 CHF 12.
 § 9
 1
-Waagegebühren werden entsprechend den Ansätzen gemäss § 6 Absätze 2
-und 3 des Dekrets vom 21. März 19851) zum Bundesgesetz über das Messwesen erhoben. *
+Waagegebühren werden entsprechend den Ansätzen gemäss § 6 Abs. 2 und
+3 des Dekrets zum Bundesgesetz über das Messwesen vom 21. März 19853)
+erhoben. *
 § 10
 1
 Die Mahngebühr beträgt CHF 20.
@@ -149,14 +148,14 @@ Angebrochene Frankenbeträge werden auf- oder abgerundet.
 Die Betriebskommission regelt den Gebührenerlass.
 § 13
 1
-Die Vereinbarung vom 3. Dezember 19912) über die Gebühren der
-Motorfahrzeug-Prüfstation beider Basel wird aufgehoben.
+Die Vereinbarung über die Gebühren der Motorfahrzeug-Prüfstation beider
+Basel vom 3. Dezember 19914) wird aufgehoben.
 § 14
 1
 Diese Vereinbarung tritt am 1. Januar 1994 in Kraft.
 
-1) GS 29.44, SGS 563.1
-2) GS 30.720, SGS 481.51
+3) SGS 563.1
+4) GS 30.720
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -257,6 +256,26 @@ eingefügt
 
 GS 37.41
 
+05.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2017.071
+
+05.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a.
+
+geändert
+
+GS 2017.071
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.403
@@ -285,6 +304,26 @@ Erlass
 Erstfassung
 
 GS 31.403
+
+§ 1 Abs. 1
+
+05.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.071
+
+§ 1 Abs. 1, lit. a.
+
+05.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.071
 
 § 1 Abs. 1, lit. c.
 
