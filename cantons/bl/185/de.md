@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/2234/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/2236/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsgesetz
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2016)
+Vom 25.06.2009 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -175,7 +175,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der Kanton den Einwohnergemeinden jährlich CHF 14,3 Millionen.
 
-<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen Verhältnissen. Der Regierungsrat regelt die Einzelheiten. \*
 
 # 5 Schlussbestimmungen
 
@@ -216,7 +216,7 @@ GS 36.1176
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4299)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4304)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -265,6 +265,8 @@ GS 36.1176
 | 24.09.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2015.081 |
 | 28.01.2016 | 01.01.2016 | § 15c | eingefügt | GS 2016.003 |
 | 28.01.2016 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2016.003 |
+| 15.06.2017 | 01.01.2018 | § 15c Abs. 2 | geändert | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.046 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -309,10 +311,12 @@ GS 36.1176
 | § 15a Abs. 1<sup>bis</sup> | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
 | § 15b | 18.09.2014 | 01.01.2015 | eingefügt | GS 2014.119 |
 | § 15c | 28.01.2016 | 01.01.2016 | eingefügt | GS 2016.003 |
+| § 15c Abs. 2 | 15.06.2017 | 01.01.2018 | geändert | GS 2017.046 |
 | § 21 | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
 | Anhang 1 | 18.09.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.119 |
 | Anhang 1 | 24.09.2015 | 01.01.2016 | Inhalt geändert | GS 2015.081 |
 | Anhang 1 | 28.01.2016 | 01.01.2016 | Inhalt geändert | GS 2016.003 |
+| Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.046 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
