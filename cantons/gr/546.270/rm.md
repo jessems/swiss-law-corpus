@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/44463/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44469/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala da
 sustegn * (DEtLS)
-dals 08-11-2005 (versiun dals 01-01-2017)
+dals 08-11-2005 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
@@ -372,19 +372,20 @@ da dretg civil;
 b)
 l'assistenza e la collocaziun temporara da fugitivas e fugitivs renconuschids en
 il rom da la recolonisaziun duraivla (resettlement) da la confederaziun;
-c)
-l'intermediaziun d'abitaziuns per fugitivas e fugitivs renconuschids ed admess
-provisoricamain.
+c) * l'intermediaziun d'abitaziuns per fugitivas e fugitivs renconuschids ed admess
+provisoricamain;
+d) * la finanziaziun da custs da viadi en cas da mesiras d'integraziun per fugitivas e
+fugitivs renconuschids ed admess provisoricamain.
+
+6
+
+546.270
 Art. 12d *
 Controlla periodica
 1
 L'uffizi chantunal dal servetsch social controlla periodicamain il grad da la cuvrida
 dals custs da las contribuziuns pajadas a las vischnancas sco er las incumbensas
 surordinadas ed ils custs da talas.
-
-6
-
-546.270
 Art. 13
 Disposiziun finala e transitorica *
 1
@@ -463,6 +464,8 @@ Entrada en vigur
 24-01-2017
 24-01-2017
 24-01-2017
+06-02-2018
+06-02-2018
 
 01-01-2016
 01-01-2016
@@ -481,6 +484,8 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2018
+01-01-2018
 
 8
 
@@ -527,6 +532,8 @@ Art. 12a
 Art. 12b
 Art. 12c
 Art. 12d
+Art. 12c al. 1, c)
+Art. 12c al. 1, d)
 
 Modificaziun
 emprima versiun
@@ -578,6 +585,8 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada
+integraziun
 
 2015-048
 2015-048
@@ -596,6 +605,8 @@ integraziun
 2017-001
 2017-001
 2017-001
+2018-001
+2018-001
 
 546.270
 
@@ -640,6 +651,8 @@ Titel 2.
 Art. 12a
 Art. 12b
 Art. 12c
+Art. 12c al. 1, c)
+Art. 12c al. 1, d)
 Art. 12d
 Art. 13
 Art. 13 al. 2
@@ -713,6 +726,8 @@ integraziun
 24-01-2017
 24-01-2017
 24-01-2017
+06-02-2018
+06-02-2018
 24-01-2017
 15-12-2015
 15-12-2015
@@ -744,6 +759,8 @@ integraziun
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2018
+01-01-2018
 01-01-2017
 01-01-2016
 01-01-2016
@@ -775,6 +792,8 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada
+integraziun
 integraziun
 midada dal titel
 midada
@@ -793,6 +812,8 @@ midada
 2017-001
 2017-001
 2017-001
+2018-001
+2018-001
 2017-001
 2015-048
 2015-048
