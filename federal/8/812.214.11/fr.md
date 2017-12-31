@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er juillet 2017)
+du 9 novembre 2001 (Etat le 1er janvier 2018)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -36,8 +36,9 @@ a.
 
 la Pharmacopoea Europaea, 9e édition7 (Ph. Eur. 9), de novembre 2015, le
 supplément 9.1 à la Pharmacopoea Europaea de mars 2016, la modification
-urgente de la monographie Érythromycine (éthylsuccinate d’) à la Pharmacopoea Europaea de mars 20178 et le supplément 9.2 à la Pharmacopoea
-Europaea de juin 2016;
+urgente de la monographie Érythromycine (éthylsuccinate d’) à la Pharmacopoea Europaea de mars 20178, le supplément 9.2 à la Pharmacopoea
+Europaea de juin 2016 et le supplément 9.3 à la Pharmacopoea Europaea
+de novembre 2016;
 
 RO 2001 3008
 1
@@ -54,8 +55,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 24 mars 2017, en vigueur
-depuis le 1er juil. 2017 (RO 2017 3329).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 15 sept. 2017, en vigueur
+depuis le 1er janv. 2018 (RO 2017 5233).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -102,7 +103,7 @@ www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
 
 Ediction de la pharmacopée et reconnaissance d’autres pharmacopées.
-O du Conseil l’Institut
+O de l’Institut suisse des produits thérapeutiques
 
 812.214.11
 
