@@ -4,27 +4,27 @@ sr: "412.101.221.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/4"
 title: "Ordinanza della SEFRI del 27 novembre 2012 sulla formazione professionale di base Formatrice di fonderia/Formatore di fonderia con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/4/20130201/it/xml/fedlex-data-admin-ch-eli-cc-2013-4-20130201-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/4/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2013-4-20180101-it-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.91
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Formatrice di fonderia/Formatore di fonderia <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Formatrice di fonderia/Formatore di fonderia <br>con attestato federale di capacità (AFC)
 
-del 27 novembre 2012 (Stato 1° febbraio 2013)
+del 27 novembre 2012 (Stato 1° gennaio 2018)
 
-| 41208 | Formatrice di fonderia AFC/Formatore di fonderia AFC Gussformerin EFZ/Gussformer EFZ Mouleuse de fonderie CFC/Mouleur de fonderie/ CFC |
+| 41208 | Formatrice di fonderia AFC/Formatore di fonderia AFC Gussformerin EFZ/Gussformer EFZ Mouleuse de fonderie CFC/Mouleur de fonderie CFC |
 |---|---|
 | 41209 | Forme permanenti |
 | 41210 | Forme perse |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla <br>protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto, indirizzi professionali e durata
 
@@ -83,20 +83,17 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup>
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-- a. l’utilizzo e la manutenzione di impianti aziendali come macchine, motori d’avviamento, impianti di trasporto, e la manipolazione di utensili che comportano un notevole pericolo d’infortunio;
-- b. il servizio e la manutenzione di recipienti a pressione con contenuto nocivo, infiammabile o esplosivo.
-
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato rischio per la salute (art. 1 lett. a-l dell’ordinanza del DEFR[^5] del 4 dicembre 2007[^6] sui lavori pericolosi per i giovani); esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -140,8 +137,6 @@ Il piano di formazione specifica le competenze operative di cui all’articolo 4
 - c. precisa le competenze operative mediante obiettivi di valutazione concreti;
 - d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup>
-
 Il piano di formazione stabilisce inoltre:
 
 - a. la struttura curricolare della formazione professionale di base;
@@ -152,13 +147,13 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
-###### Art. 10 Requisiti professionali minimi richiesti ai formatori
+###### Art. 10 Requisiti professionali richiesti ai formatori[^7]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^8]
 
 - a. attestato federale di capacità di formatrice di fonderia AFC/formatore di fonderia AFC con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di formatrice di fonderia qualificata/formatore di fonderia qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
@@ -169,36 +164,41 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - g. diploma di una scuola universitaria professionale in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento;
 - h. titolo accademico in ambito pertinente con almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11 Numero massimo di persone in formazione
+###### Art. 11[^9] Numero massimo di persone in formazione in azienda
 
-<sup>1</sup>
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
-- a. vi opera al 100 per cento un formatore qualificato; oppure
-- b. vi operano due formatori qualificati, ciascuno almeno al 60 per cento.
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+# Sezione 7: Documentazione dell’apprendimento, rapporto sul periodo di pratica, rapporto di formazione e documentazione delle prestazioni[^10]
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
-
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
-
-###### Art. 12 Formazione in azienda
+###### Art. 12 Documentazione dell’apprendimento e rapporto sul periodo di pratica[^11]
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
 <sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+<sup>3</sup> ...[^12]
 
 <sup>4</sup> Al termine della pratica l’azienda redige un rapporto relativo al periodo di pratica.
 
-###### Art. 13 Formazione scolastica e formazione di base organizzata dalla scuola
+###### Art. 12a[^13] Rapporto di formazione
+
+<sup>1</sup> Alla fine di ogni semestre il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
+
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per iscritto.
+
+<sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e ne riporta l’esito nel successivo rapporto di formazione.
+
+<sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
+
+###### Art. 13 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^14]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -220,7 +220,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-###### Art. 16 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 16 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -228,7 +228,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 16 a 24 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di 3 a 4 ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^15] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -243,7 +243,12 @@ La procedura di qualificazione con esame finale è superata se:
 
 <sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali relative all’insegnamento professionale.
+<sup>3</sup>
+
+Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto delle seguenti note:
+
+- a. la media arrotondata al punto o al mezzo punto delle sei note delle pagelle semestrali della materia «tecnica di fusione»;
+- b. la media arrotondata al punto o al mezzo punto delle sei note delle pagelle semestrali della materia «meccanica».[^16]
 
 <sup>4</sup>
 
@@ -330,17 +335,32 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per formatore di fonderia entro il 31 dicembre 2017 viene valutato, su richiesta, in base al diritto anteriore.
 
+###### Art. 23a[^17] Disposizioni transitorie della modifica del 12 ottobre 2017
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di formatore di fonderia prima dell’entrata in vigore della modifica del 12 ottobre 2017 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2021.
+
+<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per Formatrice di fonderia AFC/Formatore di fonderia AFC entro il 31 dicembre 2023 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+
 ###### Art. 24 Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° febbraio 2013.
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 14–20) entrano in vigore il 1° gennaio 2016.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^6]: RS 822.115.2
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 140 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 140 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: RS 412.101.241
+[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^12]: Abrogato dal n. I dell’O della SEFRI del 12 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5815).
+[^13]: Introdotto dal n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^15]: RS 412.101.241
+[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^17]: Introdotto dal n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
