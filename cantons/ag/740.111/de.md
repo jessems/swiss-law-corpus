@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/5940/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/5941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Juli 2017)
+Vom 16. November 2011 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 19 Abs. 3,
-20 Abs. 5, 21 Abs. 4, 23 und 30 Abs. 3 des Gesetzes über die Geoinformation im
-Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24. Mai 2011 1)
-und auf die §§ 13 und 27 des Gesetzes über die Organisation des Regierungsrates
-und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2),
+gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 16 Abs. 3,
+17, 19 Abs. 3, 20 Abs. 5, 21 Abs. 4, 23 und 30 Abs. 3 des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom
+24. Mai 2011 1) und auf die §§ 13 und 27 des Gesetzes über die Organisation des
+Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom
+26. März 1985 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -70,7 +70,6 @@ Identifikator zugeordnet. Der Identifikator wird im Anhang festgehalten.
 
 § 3
 Bezugssystem, Bezugsrahmen
-1
 Der Lage- und Höhenbezug der Geobasisdaten des kantonalen Rechts richtet sich
 nach den für die Geobasisdaten des Bundesrechts geltenden Vorschriften und technischen Normen.
 2
@@ -79,6 +78,8 @@ ausdrücklichen Ermächtigung in einer Verordnung.
 3
 Wer für Geobasisdaten räumliche Bezugssysteme im Sinne von Absatz 2 verwendet, muss die Transformation in die Bezugssysteme und Bezugsrahmen gemäss
 Absatz 1 gewährleisten.
+1
+
 § 4
 Geodatenmodelle
 1
@@ -374,6 +375,7 @@ SR 510.620
 Sie stellt die Koordination und den Informationsaustausch zwischen den Fachstellen und dem AGIS-Servicecenter sicher. *
 3
 Sie erarbeitet die kantonale GIS-Strategie zuhanden des AGIS-Boards. *
+
 § 25
 AGIS-Board *
 1
@@ -420,6 +422,43 @@ der Gemeinden und meldet diese dem Bundesamt für Landestopografie. *
 8
 
 740.111
+3bis. Kataster der öffentlich-rechtlichen
+Eigentumsbeschränkungen *
+§ 29a * Für den Kataster verantwortliche Stelle
+1
+Das Vermessungsamt ist die für den Kataster verantwortliche Stelle.
+2
+Das Vermessungsamt erlässt unter Beizug des AGIS-Servicecenters und der zuständigen Fachstellen des Kantons verbindliche technische und organisatorische
+Weisungen für den Betrieb des Katasters.
+§ 29b * Kataster-Infrastruktur
+1
+Das AGIS-Servicecenter stellt die Kataster-Infrastruktur bereit, gewährleistet die
+Verfügbarkeit der Daten und macht den Kataster zugänglich.
+§ 29c * Informationstiefe
+1
+Die zuständigen Fachstellen des Kantons legen unter Beizug des Vermessungsamts
+die Informationstiefe des Inhalts des Katasters fest und ergänzen die gemäss den
+§§ 4 und 5 vorgegebenen Daten- und Darstellungsmodelle bezüglich der Katasteranforderungen.
+§ 29d * Aufnahmeverfahren
+1
+Das Vermessungsamt legt unter Beizug des AGIS-Servicecenters und der zuständigen Fachstellen des Kantons den Bearbeitungsablauf für die Aufnahme von Daten
+in den Kataster fest.
+§ 29e * Nachführung
+Die zuständige Fachstelle hat umgehend nach Erlass einer öffentlich-rechtlichen
+Eigentumsbeschränkung beim Vermessungsamt deren Eintrag in den Kataster zu
+veranlassen.
+1
+
+§ 29f * Auszüge und Beglaubigungen
+1
+Auszüge aus dem Kataster werden mittels Darstellungsdienst zugänglich gemacht.
+2
+Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für die Erstellung und Abgabe beglaubigter Auszüge aus
+dem Kataster. Das Verfahren richtet sich nach § 39.
+
+9
+
+740.111
 4. Amtliche Vermessung
 4.1 Ergänzendes kantonales Vermessungsrecht
 § 30
@@ -464,7 +503,7 @@ Grenzzeichen.
 Der Kanton und die Gemeinden sind Eigentümer der Grenzsteine ihrer Gebietsgrenzen. Sie tragen die Kosten für deren Beschaffung, Unterhalt und Ersatz.
 1
 
-9
+10
 
 740.111
 § 35
@@ -511,10 +550,10 @@ Stempel „Beglaubigt“, das Datum, den Amtsstempel und die eigenhändige Unter
 1)
 2)
 
-10
-
 SR 211.432.21
 SR 211.432.2
+
+11
 
 740.111
 2
@@ -559,7 +598,6 @@ Es ist für alle Arbeiten und Entscheidungen in der amtlichen Vermessung zustän
 oder Stelle bezeichnet.
 § 42
 Nachführungsgeometerinnen und Nachführungsgeometer
-1
 Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für
 a)
 die laufende Nachführung der amtlichen Vermessung, einschliesslich der
@@ -570,8 +608,9 @@ c)
 die Gewährleistung des Meldewesens der Nachführung,
 d)
 den Geschäftsverkehr mit dem Grundbuch betreffend die Nachführung,
+1
 
-11
+12
 
 740.111
 e)
@@ -632,7 +671,7 @@ Das Departement Volkswirtschaft und Inneres schliesst die Leistungsvereinbarung
 namens des Kantons ab.
 1
 
-12
+13
 
 740.111
 § 45
@@ -686,7 +725,7 @@ Strassen- und Gewässerkorrektionen geht.
 3
 Die zum Zeitpunkt der Rechnungsstellung im Grundbuch eingetragenen Grundeigentümerinnen und Grundeigentümer tragen alle übrigen Nachführungskosten.
 
-13
+14
 
 740.111
 § 48
@@ -730,7 +769,7 @@ Die Tragung der Kosten der amtlichen Vermessung richtet sich nach dem beim
 Beginn der Vermessungsvorhaben geltenden Recht.
 1
 
-14
+15
 
 740.111
 
@@ -747,7 +786,7 @@ DR. HOFMANN
 Staatsschreiber
 DR. GRÜNENFELDER
 
-15
+16
 
 740.111
 
@@ -829,6 +868,16 @@ Anhang 01
 19.10.2016
 26.10.2016
 17.05.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+18.10.2017
+18.10.2017
 
 01.01.2014
 01.01.2015
@@ -838,6 +887,16 @@ Anhang 01
 01.01.2017
 01.01.2017
 01.07.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Anhang 03
 Anhang 01
@@ -847,8 +906,16 @@ Anhang 02
 Anhang 03
 Anhang 01
 Anhang 01
-
-16
+Ingress
+Titel 3bis.
+§ 29a
+§ 29b
+§ 29c
+§ 29d
+§ 29e
+§ 29f
+Anhang 01
+Anhang 02
 
 Änderung
 geändert
@@ -881,6 +948,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/7-27
@@ -911,11 +988,24 @@ AGS 2016/7-24
 AGS 2016/7-24
 AGS 2016/7-35
 AGS 2017/5-30
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/9-18
+AGS 2017/9-18
+
+17
 
 740.111
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 21 Abs. 1, lit. b)
 § 21 Abs. 1, lit. c)
 § 21 Abs. 1, lit. d)
@@ -930,11 +1020,19 @@ Element
 § 25 Abs. 2
 § 27 Abs. 1
 § 29 Abs. 1
+Titel 3bis.
+§ 29a
+§ 29b
+§ 29c
+§ 29d
+§ 29e
+§ 29f
 § 52 Abs. 2
 § 52 Abs. 4
 Anhang 01
 
 Beschluss
+13.09.2017
 31.10.2012
 31.10.2012
 31.10.2012
@@ -949,11 +1047,19 @@ Beschluss
 31.10.2012
 31.10.2012
 31.10.2012
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
+13.09.2017
 31.10.2012
 31.10.2012
 31.10.2012
 
 Inkrafttreten
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -968,6 +1074,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -982,6 +1095,8 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
+Anhang 02
 Anhang 02
 Anhang 02
 Anhang 02
@@ -993,9 +1108,11 @@ Anhang 03
 19.10.2016
 26.10.2016
 17.05.2017
+18.10.2017
 31.10.2012
 05.11.2014
 19.10.2016
+18.10.2017
 31.10.2012
 06.11.2013
 19.10.2016
@@ -1004,34 +1121,48 @@ Anhang 03
 01.01.2017
 01.01.2017
 01.07.2017
+01.01.2018
 01.01.2013
 01.01.2015
 01.01.2017
+01.01.2018
 01.01.2013
 01.01.2014
 01.01.2017
+
+18
 
 Änderung
 geändert
 geändert
 geändert
-Titel geändert
 geändert
 Titel geändert
-geändert
-geändert
 geändert
 Titel geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 Name und Inhalt
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1044,6 +1175,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2017/8-5
 AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
@@ -1058,6 +1190,13 @@ AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
+AGS 2017/8-5
 AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
@@ -1066,17 +1205,17 @@ AGS 2014/6-16
 AGS 2016/7-24
 AGS 2016/7-35
 AGS 2017/5-30
+AGS 2017/9-18
 AGS 2012/7-27
 AGS 2014/6-16
 AGS 2016/7-24
+AGS 2017/9-18
 AGS 2012/7-27
 AGS 2013/7-27
 AGS 2016/7-24
 
-17
-
 740.111
-Anhang 1 1 (Stand 1. Juli 2017)
+Anhang 1 1 (Stand 1. Januar 2018)
 Katalog der Geobasisdaten nach kantonalem Recht
 
 3-AG Kantonales Objektregister
@@ -1335,7 +1474,8 @@ B
 •
 
 740.111
-29-AG Schutzdekrete (kantonale
+29-AG Landschaftsschutzdekrete
+(kantonale
 Nutzungsplanung, Teil
 ALG)
 30-AG Fahrende (kantonale
@@ -1344,7 +1484,7 @@ ARE)
 31-AG Nutzungsplanung (kommunal), Erweiterungen
 nach Kantonsrecht
 
-SAR 713.100 § 10
+SAR 713.100 §§ 10, 27
 
 BVU ALG
 
@@ -2005,23 +2145,37 @@ Abs. 4, 23 Abs. 3
 SAR 773.211 § 31 Abs. 1
 SAR 773.200 §§ 21
 Abs. 4, 23 Abs. 3
+
+BVU AE
+
+B
+
+BVU AE
+
+B
+
+BVU AE
+B
+
 SAR 773.211 § 31 Abs. 1
+96-AG
 
-BVU AE
+Genereller Entwässerungsplan (GEP)
 
-BVU AE
+SAR 781.200 § 17
 
-B
+[BVU AfU]
 
-B
+•
 
-BVU AE
-B
+A
+
+•
 
 13
 
 740.111
-Anhang 2 1 (Stand 1. Januar 2017)
+Anhang 2 1 (Stand 1. Januar 2018)
 Kantonale Zuständigkeiten für die Geobasisdaten nach Bundesrecht
 
 Identifikator
@@ -2034,12 +2188,9 @@ Bezeichnung
 8
 14
 17
-
 23
 26
-
 27
-
 28
 
 1
@@ -2167,23 +2318,25 @@ BVU ARE
 740.111
 73A
 
-BVU ALG
-
-73C
-
 Nutzungsplanung (kantonal, Teil
 ALG)
 Nutzungsplanung (kantonal, Teil
 ARE)
 Nutzungsplanung (kommunal)
 
+BVU ALG
+
+BVU AfU
+
 74
 75
 
+Nutzungsplanung (kantonal, Teil
+AfU)
+Nutzungsplanung (kantonal, Teil
+AVK)
 Stand der Erschliessung
 Aufgehoben.
-
-BVU ARE
 
 76A
 76B
@@ -2202,6 +2355,12 @@ Fusswegnetze
 
 79B
 81
+
+BVU AVK
+BVU ALG WB
+
+130
+131
 
 Wanderwegnetze
 Hochwasserschutz und -sicherheit
@@ -2225,19 +2384,18 @@ Kommunale Entwässerungsplanung GEP
 Gewässerschutzbereiche
 Grundwasserschutzzonen
 
-BVU AVK
-BVU ALG WB
+132
+134
 
 Grundwasserschutzareale
 Aufgehoben.
-Wasserqualität (weitere
-Erhebungen)
-Wasserqualität (weitere
-Erhebungen)
 
 BVU AfU
 
 73B
+73C
+73D
+73E
 
 83
 84
@@ -2250,17 +2408,14 @@ BVU AfU
 125
 128
 129
-130
-131
-132
-134
-134A
-134B
 
 BVU ARE
 [BVU ARE]
 
 •
+
+BVU AVK
+BVU ARE
 
 •
 •
@@ -2281,20 +2436,17 @@ BVU AfU
 
 •
 
-BVU AfU
-BVU ALG
-
 3
 
 740.111
+134A
+134B
 134C
 136
 138
 139
-
 140
 141
-
 144
 145
 146
@@ -2310,11 +2462,13 @@ BVU ALG
 161
 162
 166A
-166B
-166C
 
 4
 
+Wasserqualität (weitere
+Erhebungen)
+Wasserqualität (weitere
+Erhebungen)
 Wasserqualität (weitere
 Erhebungen)
 Hydrologische Verhältnisse
@@ -2345,19 +2499,15 @@ Forstliche Planung (Standortverhältnisse, Waldfunktionen)
 Aufgehoben.
 Gefahrenkarten: Prozesse Sturz,
 Rutschung
-Gefahrenkarten: Prozess
-Hochwasser
-Gefahrenkarten: Synoptische
-Karte
 
+BVU AfU
+BVU ALG
 DGS AVS
 BVU ALG GN
 BVU AfU
 BVU AfU
-
 BVU ALG GN
 BVU AfU
-
 BVU ATB
 [BVU ARE]
 
@@ -2373,12 +2523,12 @@ BVU AW
 BVU AW
 
 BVU AW
-BVU ALG WB
-BVU ALG WB
 
 •
 
 740.111
+166B
+166C
 167A
 167B
 168
@@ -2391,15 +2541,17 @@ BVU ALG WB
 185
 187
 188
-
 189
-
 190
 191
 192
 194
 195
 
+Gefahrenkarten: Prozess
+Hochwasser
+Gefahrenkarten: Synoptische
+Karte
 Gefahrenkataster: Prozesse Sturz,
 Rutschung
 Gefahrenkataster: Prozess
@@ -2429,6 +2581,8 @@ Aufsicht
 Ruhezonen für Wildtiere (inkl.
 Routennetz)
 
+BVU ALG WB
+BVU ALG WB
 BVU AW
 BVU ALG WB
 BVU AW SJF
@@ -2444,7 +2598,6 @@ BVU ALG NL
 •
 
 BVU ALG NL
-
 BVU ALG WB
 BVU ALG WB
 BVU ALG WB
