@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.11"
 title: "Einführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.11/versions/1564/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.11/versions/2355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15185"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsverordnung<br>zum Schweizerischen Zivilgesetzbuch
 
-vom 14.12.1945 (Stand 01.03.2014)
+vom 14.12.1945 (Stand 01.01.2018)
 
 Landammann und Regierungsrat des Kantons St.Gallen,
 
@@ -43,21 +43,21 @@ verordnen:[^2]
 
 # (2.) II. Familienrecht
 
-###### Art. 4\* I. Adoption
+###### Art. 4\* I. Adoption und Herkunftssuche\*
 
-<sup>1</sup> Das Gesuch ist mit dem Familienschein der adoptierenden Person, dem Geburtsschein der zu adoptierenden Person und allfällig weiteren Akten beim Departement für Inneres und Militär einzureichen.
+<sup>1</sup> Das Departement des Innern ist zuständige kantonale Behörde für die Adoption und die Herkunftssuche.\*
 
-<sup>2</sup> Das Departement für Inneres und Militär führt die Untersuchung im Sinne von Art. 268 a des Zivilgesetzbuches[^4] und holt die für die Aussprechung der Adoption erforderlichen Zustimmungen ein.
+<sup>2</sup> …\*
 
 ###### Art. 4<sup>bis</sup>\* Ibis. Eheungültigkeitsklage und Klage auf Ungültigerklärung der eingetragenen Partnerschaft
 
-<sup>1</sup> Das Departement des Innern erhebt die Klage auf Ungültigerklärung der Ehe[^5] und der eingetragenen Partnerschaft.
+<sup>1</sup> Das Departement des Innern erhebt die Klage auf Ungültigerklärung der Ehe[^4] und der eingetragenen Partnerschaft.
 
 ###### Art. 5 II. Güterrechtsregister a) Behörden\*
 
 <sup>1</sup> Das Handelsregisteramt verwahrt das Güterrechtsregister.\*
 
-<sup>2</sup> Die kantonale Aufsichtsbehörde für Schuldbetreibung und Konkurs[^6] führt die Aufsicht über das Güterrechtsregister.[^7]
+<sup>2</sup> Die kantonale Aufsichtsbehörde für Schuldbetreibung und Konkurs[^5] führt die Aufsicht über das Güterrechtsregister.[^6]
 
 ###### Art. 6\* …
 
@@ -98,13 +98,13 @@ verordnen:[^2]
 
 ###### Art. 15\* 2. Vermögensverwaltung a) Inventar
 
-<sup>1</sup> Das bei der Übernahme der Beistandschaft erstellte Inventar (Art. 405 ZGB[^8]) wird zu den Akten der Kindes- und Erwachsenenschutzbehörde genommen. Die Beiständin oder der Beistand erhält eine Kopie.
+<sup>1</sup> Das bei der Übernahme der Beistandschaft erstellte Inventar (Art. 405 ZGB[^7]) wird zu den Akten der Kindes- und Erwachsenenschutzbehörde genommen. Die Beiständin oder der Beistand erhält eine Kopie.
 
 <sup>2</sup> Ist die verbeiständete Person urteilsfähig, so wird ihr eine Kopie zugestellt und Gelegenheit zur Stellungnahme gegeben.
 
 ###### Art. 16\* b) Anlage
 
-<sup>1</sup> Die Anlage und Aufbewahrung des Vermögens einer verbeiständeten Person richten sich nach den Bestimmungen der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^9].
+<sup>1</sup> Die Anlage und Aufbewahrung des Vermögens einer verbeiständeten Person richten sich nach den Bestimmungen der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^8].
 
 <sup>2</sup> …
 
@@ -132,7 +132,7 @@ verordnen:[^2]
 
 <sup>4</sup> Die Rechnungsablegung erstreckt sich nicht auf das freie Vermögen der verbeiständeten Person nach Art. 409 des Zivilgesetzbuches.\*
 
-<sup>5</sup> Die Rechnungsablegung erstreckt sich nicht auf das freie Vermögen des Bevormundeten gemäss Art. 414 des Zivilgesetzbuches.[^10]
+<sup>5</sup> Die Rechnungsablegung erstreckt sich nicht auf das freie Vermögen des Bevormundeten gemäss Art. 414 des Zivilgesetzbuches.[^9]
 
 <sup>6</sup> Die Rechnungen sind nach Massgabe von Art. 411 Abs. 2 des Zivilgesetzbuches auch von der verbeiständeten Person zu unterzeichnen.
 
@@ -174,7 +174,7 @@ verordnen:[^2]
 
 ###### Art. 31\* II. Siegelung 1. Behörde
 
-<sup>1</sup> Die Siegelung wird in den durch Art. 83 des Einführungsgesetzes[^11] vorgesehenen Fällen vom Amtsnotariat des letzten Wohnsitzes des Erblassers[^12] und, wenn dieser nicht im Kanton wohnhaft war, vom Amtsnotariat des Ortes, wo die zu sichernden Gegenstände sich befinden, angeordnet und vollzogen.
+<sup>1</sup> Die Siegelung wird in den durch Art. 83 des Einführungsgesetzes[^10] vorgesehenen Fällen vom Amtsnotariat des letzten Wohnsitzes des Erblassers[^11] und, wenn dieser nicht im Kanton wohnhaft war, vom Amtsnotariat des Ortes, wo die zu sichernden Gegenstände sich befinden, angeordnet und vollzogen.
 
 ###### Art. 32 2. Gegenstände
 
@@ -200,11 +200,11 @@ verordnen:[^2]
 
 ###### Art. 36 6. Entsiegelung
 
-<sup>1</sup> Bei der Entsiegelung haben, wenn tunlich, die gleichen Beamten mitzuwirken wie bei der Siegelung. Sie haben sich davon zu überzeugen, dass die Siegel unverletzt sind. Sind die Siegel nicht unverletzt gefunden worden, so ist hierüber ein genaues Protokoll aufzunehmen und Strafanzeige[^13] zu erstatten.
+<sup>1</sup> Bei der Entsiegelung haben, wenn tunlich, die gleichen Beamten mitzuwirken wie bei der Siegelung. Sie haben sich davon zu überzeugen, dass die Siegel unverletzt sind. Sind die Siegel nicht unverletzt gefunden worden, so ist hierüber ein genaues Protokoll aufzunehmen und Strafanzeige[^12] zu erstatten.
 
 ###### Art. 37\* III. Erbbescheinigung
 
-<sup>1</sup> Vor der Ausstellung der Erbbescheinigung hat das Amtsnotariat von Amtes wegen die zur Feststellung der Erben erforderlichen Erhebungen zu machen. Insbesondere hat es die nötigen Auszüge aus dem Zivilstandsregister zu beschaffen und bei den in Betracht kommenden Amtsstellen zu ermitteln, ob nicht letztwillige Verfügungen oder Erbverträge des Erblassers oder Ausschlagungserklärungen von Erben, allenfalls Annahme- oder Ausschlagungserklärungen der Kindes- und Erwachsenenschutzbehörde (Art. 416 Abs. 1 Ziff. 3 ZGB[^14]), vorliegen.
+<sup>1</sup> Vor der Ausstellung der Erbbescheinigung hat das Amtsnotariat von Amtes wegen die zur Feststellung der Erben erforderlichen Erhebungen zu machen. Insbesondere hat es die nötigen Auszüge aus dem Zivilstandsregister zu beschaffen und bei den in Betracht kommenden Amtsstellen zu ermitteln, ob nicht letztwillige Verfügungen oder Erbverträge des Erblassers oder Ausschlagungserklärungen von Erben, allenfalls Annahme- oder Ausschlagungserklärungen der Kindes- und Erwachsenenschutzbehörde (Art. 416 Abs. 1 Ziff. 3 ZGB[^13]), vorliegen.
 
 <sup>2</sup> Wo eine Ausschlagung in Betracht kommt, wird die Erbbescheinigung nicht vor Ablauf von drei Monaten nach dem Tod des Erblassers ausgestellt, es sei denn, dass die Erben vorher ausdrücklich die Annahme der Erbschaft erklären.
 
@@ -228,27 +228,27 @@ verordnen:[^2]
 
 ###### Art. 41 I. Eigentumsvorbehalt
 
-<sup>1</sup> Die Register über Eigentumsvorbehalte[^15] werden von den Betreibungsbeamten geführt nach der Verordnung des Bundesgerichtes betreffend die Eintragung der Eigentumsvorbehalte vom 19. Dezember 1910.[^16]\*
+<sup>1</sup> Die Register über Eigentumsvorbehalte[^14] werden von den Betreibungsbeamten geführt nach der Verordnung des Bundesgerichtes betreffend die Eintragung der Eigentumsvorbehalte vom 19. Dezember 1910.[^15]\*
 
-<sup>2</sup> Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs[^17] führen die Aufsicht über die Registerführung.[^18]
+<sup>2</sup> Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs[^16] führen die Aufsicht über die Registerführung.[^17]
 
 ###### Art. 42 II. Viehverpfändung EG 173 1. Verschreibungsprotokoll
 
-<sup>1</sup> Die Verpfändung von Vieh ohne Übertragung des Besitzes durch Eintragung in ein Verschreibungsprotokoll[^19] geschieht nach den Vorschriften der Verordnung des Bundesrates betreffend die Viehverpfändung vom 30. Oktober 1917.[^20]
+<sup>1</sup> Die Verpfändung von Vieh ohne Übertragung des Besitzes durch Eintragung in ein Verschreibungsprotokoll[^18] geschieht nach den Vorschriften der Verordnung des Bundesrates betreffend die Viehverpfändung vom 30. Oktober 1917.[^19]
 
 ###### Art. 43 2. Verschreibungsbehörden
 
 <sup>1</sup> Die Viehverschreibungsprotokolle werden vom Betreibungsbeamten geführt.
 
-<sup>2</sup> Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs[^21] führen die Aufsicht über die Geschäftsführung der Verschreibungsämter und die Tätigkeit der Viehinspektoren als Viehverschreibungsorgane. Die obere Aufsichtsbehörde erstattet auf Grund der Berichte der untern Aufsichtsbehörden über die Geschäftsführung der Verschreibungsämter dem eidgenössischen Justiz- und Polizeidepartement den jährlichen Bericht (Art. 4 und 32 eidgV betreffend die Viehverpfändung).[^22]
+<sup>2</sup> Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und Konkurs[^20] führen die Aufsicht über die Geschäftsführung der Verschreibungsämter und die Tätigkeit der Viehinspektoren als Viehverschreibungsorgane. Die obere Aufsichtsbehörde erstattet auf Grund der Berichte der untern Aufsichtsbehörden über die Geschäftsführung der Verschreibungsämter dem eidgenössischen Justiz- und Polizeidepartement den jährlichen Bericht (Art. 4 und 32 eidgV betreffend die Viehverpfändung).[^21]
 
 ###### Art. 44 3. Bewilligungsbehörden
 
-<sup>1</sup> Die Erteilung und der Entzug der Ermächtigung zum Abschlusse von Viehverschreibungen sind Sache des zuständigen Departementes. Ihm bleibt die Genehmigung der von den Geldinstituten und Genossenschaften für die Viehverschreibungen aufgestellten Geschäftsbedingungen vorbehalten.[^23]\*
+<sup>1</sup> Die Erteilung und der Entzug der Ermächtigung zum Abschlusse von Viehverschreibungen sind Sache des zuständigen Departementes. Ihm bleibt die Genehmigung der von den Geldinstituten und Genossenschaften für die Viehverschreibungen aufgestellten Geschäftsbedingungen vorbehalten.[^22]\*
 
 ###### Art. 44<sup>bis</sup>\* Meldestelle für gefundene Tiere
 
-<sup>1</sup> Der Fund eines Tieres wird angezeigt:[^24]
+<sup>1</sup> Der Fund eines Tieres wird angezeigt:[^23]
 
 - a) der Stadtpolizei St.Gallen, wenn das Tier auf dem Gebiet der Stadt St.Gallen gefunden wurde;
 - b) der Kantonspolizei, wenn das Tier auf dem übrigen Kantonsgebiet gefunden wurde.
@@ -271,13 +271,13 @@ verordnen:[^2]
 
 <sup>1</sup> Das Amt für Raumentwicklung und Geoinformation bezeichnet die Gebiete mit dauernden Bodenverschiebungen.
 
-<sup>2</sup> Es meldet die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet zur Anmerkung im Grundbuch an.[^25]
+<sup>2</sup> Es meldet die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet zur Anmerkung im Grundbuch an.[^24]
 
 ###### Art. 47\* …
 
 ###### Art. 48 IV. Betreten von Wald und Weide
 
-<sup>1</sup> Wird die Befugnis nach Art. 699 ZGB[^26], in ortsüblichem Umfange Wald und Weide zu betreten und wildwachsende Beeren, Pilze und dergleichen sich anzueignen, missbraucht oder erfordert das Interesse der Kulturen eine Einschränkung der Befugnis, so erlässt der Gemeinderat auf Verlangen von Grundeigentümern, Nutzniessern oder Pächtern die erforderlichen einschränkenden Verbote.[^27] Wird der Entscheid des Richters angerufen, so kann der Gemeinderat ein von ihm verfügtes Verbot als einstweilen vollziehbar erklären.
+<sup>1</sup> Wird die Befugnis nach Art. 699 ZGB[^25], in ortsüblichem Umfange Wald und Weide zu betreten und wildwachsende Beeren, Pilze und dergleichen sich anzueignen, missbraucht oder erfordert das Interesse der Kulturen eine Einschränkung der Befugnis, so erlässt der Gemeinderat auf Verlangen von Grundeigentümern, Nutzniessern oder Pächtern die erforderlichen einschränkenden Verbote.[^26] Wird der Entscheid des Richters angerufen, so kann der Gemeinderat ein von ihm verfügtes Verbot als einstweilen vollziehbar erklären.
 
 <sup>2</sup> Gewerbsmässiges Ausgraben von Wurzeln auf fremdem Boden ist ohne Bewilligung des Bewirtschafters des Grundstücks nicht gestattet.
 
@@ -287,13 +287,13 @@ verordnen:[^2]
 
 ###### Art. 49\* I. Zuständigkeit 1. Sachliche Zuständigkeit
 
-<sup>1</sup> Unter den Begriff «Grundbuchsachen»[^28], für die der Grundbuchverwalter zur öffentlichen Beurkundung zuständig ist, fallen im Grundbuch eintragungsfähige oder vormerkbare Rechtsverhältnisse, Vorverträge zu eintragungsfähigen oder vormerkbaren Rechtsverhältnissen sowie Verträge und Erklärungen, die in einem unmittelbaren Zusammenhang mit einem grundbuchlichen Vorgang stehen.
+<sup>1</sup> Unter den Begriff «Grundbuchsachen»[^27], für die der Grundbuchverwalter zur öffentlichen Beurkundung zuständig ist, fallen im Grundbuch eintragungsfähige oder vormerkbare Rechtsverhältnisse, Vorverträge zu eintragungsfähigen oder vormerkbaren Rechtsverhältnissen sowie Verträge und Erklärungen, die in einem unmittelbaren Zusammenhang mit einem grundbuchlichen Vorgang stehen.
 
 <sup>2</sup> Bildet eine Eigentumsänderung an einem Grundstück Gegenstand eines Ehevertrages mit Änderung des Güterstandes, einer Stiftungserrichtung, einer Sacheinlage oder Sachübernahme bei einer Gesellschaftsgründung oder Kapitalerhöhung, kann die öffentliche Beurkundung der Eigentumsänderung am Grundstück auch von jeder für die genannten Fälle zuständigen Urkundsperson vorgenommen werden. In die Urkunde ist ein vollständiger Grundbuchauszug aufzunehmen.
 
 <sup>3</sup> ...
 
-<sup>4</sup> Findet die Übertragung von dinglichen Rechten und vormerkbaren Rechtsverhältnissen im Rahmen des Bundesgesetzes über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003[^29] statt, ist der Grundbuchverwalter für die öffentliche Beurkundung nicht zuständig.
+<sup>4</sup> Findet die Übertragung von dinglichen Rechten und vormerkbaren Rechtsverhältnissen im Rahmen des Bundesgesetzes über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003[^28] statt, ist der Grundbuchverwalter für die öffentliche Beurkundung nicht zuständig.
 
 ###### Art. 50 2. Örtliche Zuständigkeit a) im allgemeinen
 
@@ -311,33 +311,33 @@ verordnen:[^2]
 
 ###### Art. 52\* c) im interkantonalen Verkehr aa) Ein Grundstück in verschiedenen Kantonen
 
-<sup>1</sup> Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte an einem Grundstück, das in zwei oder mehreren Kantonen liegt, erfolgt durch die Urkundsperson desjenigen Kantons, in deren Gebiet die grössere Fläche liegt, nach den dort geltenden Vorschriften.[^30]
+<sup>1</sup> Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte an einem Grundstück, das in zwei oder mehreren Kantonen liegt, erfolgt durch die Urkundsperson desjenigen Kantons, in deren Gebiet die grössere Fläche liegt, nach den dort geltenden Vorschriften.[^29]
 
 ###### Art. 53 bb) Mehrere Grundstücke in verschiedenen Kantonen
 
-<sup>1</sup> Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte an mehreren Grundstücken, die getrennt in zwei oder mehreren Kantonen liegen, erfolgt nach den interkantonalen Übereinkommen.[^31]
+<sup>1</sup> Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte an mehreren Grundstücken, die getrennt in zwei oder mehreren Kantonen liegen, erfolgt nach den interkantonalen Übereinkommen.[^30]
 
 <sup>2</sup> Bestehen keine Übereinkommen, so erfolgt die öffentliche Beurkundung des ganzen Rechtsgeschäfts in jedem Kanton. Der Vorbehalt der mehrfachen Beurkundung wird in die Urkunde aufgenommen.\*
 
 ###### Art. 54\* d) Beurkundung ausser Grundbuchkreis
 
-<sup>1</sup> Zur Beurkundung von Rechtsgeschäften über dingliche Rechte an Grundstücken darf sich die örtlich zuständige Urkundsperson in jedem Falle auf das Gebiet einer anderen st.gallischen Gemeinde und, soweit interkantonale Übereinkommen[^32] es vorsehen, auch in einen andern Kanton begeben.
+<sup>1</sup> Zur Beurkundung von Rechtsgeschäften über dingliche Rechte an Grundstücken darf sich die örtlich zuständige Urkundsperson in jedem Falle auf das Gebiet einer anderen st.gallischen Gemeinde und, soweit interkantonale Übereinkommen[^31] es vorsehen, auch in einen andern Kanton begeben.
 
 ###### Art. 55 II. Verfahren 1. Allgemeine Regel
 
-<sup>1</sup> Die öffentliche Beurkundung erfolgt nach dem in Art. 17 ff. EG zum ZGB[^33] vorgeschriebenen Verfahren und nach folgenden Vorschriften.
+<sup>1</sup> Die öffentliche Beurkundung erfolgt nach dem in Art. 17 ff. EG zum ZGB[^32] vorgeschriebenen Verfahren und nach folgenden Vorschriften.
 
 ###### Art. 56\* 2. Ausweise a) fehlende
 
-<sup>1</sup> Beim Fehlen der in Art. 18 Abs. 2 und 3 EG zum ZGB[^34] vorgeschriebenen Ausweise über die Vertretungsbefugnis, die Rechts- und Handlungsfähigkeit oder die notwendige Zustimmung eines Dritten oder Bewilligung einer Behörde kann die öffentliche Beurkundung gleichwohl vorgenommen werden, wenn die Parteien dies verlangen. In der Urkunde ist jedoch der Mangel zu erwähnen unter Nennung der fehlenden Ausweise.
+<sup>1</sup> Beim Fehlen der in Art. 18 Abs. 2 und 3 EG zum ZGB[^33] vorgeschriebenen Ausweise über die Vertretungsbefugnis, die Rechts- und Handlungsfähigkeit oder die notwendige Zustimmung eines Dritten oder Bewilligung einer Behörde kann die öffentliche Beurkundung gleichwohl vorgenommen werden, wenn die Parteien dies verlangen. In der Urkunde ist jedoch der Mangel zu erwähnen unter Nennung der fehlenden Ausweise.
 
-<sup>2</sup> Wird die öffentliche Beurkundung mit einer Partei vorgenommen, bei der Zweifel hinsichtlich der Urteilsfähigkeit bestehen, ist in der Urkunde zu erwähnen, dass die Erklärung eines Sachverständigen über die Urteilsfähigkeit beizubringen ist.[^35]
+<sup>2</sup> Wird die öffentliche Beurkundung mit einer Partei vorgenommen, bei der Zweifel hinsichtlich der Urteilsfähigkeit bestehen, ist in der Urkunde zu erwähnen, dass die Erklärung eines Sachverständigen über die Urteilsfähigkeit beizubringen ist.[^34]
 
 <sup>3</sup> Bevor die erforderlichen Ausweise über die Identität der Parteien und ihrer Vertreter erbracht sind, darf die öffentliche Beurkundung nicht stattfinden.
 
 ###### Art. 57\* b) Form, Urschrift, Kopie
 
-<sup>1</sup> Die Ausweise nach Art. 56 sind in der Regel in Urschrift vorzulegen. Die Urkundsperson kann nach ihrem Ermessen die amtliche Beglaubigung der Unterschriften[^36] verlangen.
+<sup>1</sup> Die Ausweise nach Art. 56 sind in der Regel in Urschrift vorzulegen. Die Urkundsperson kann nach ihrem Ermessen die amtliche Beglaubigung der Unterschriften[^35] verlangen.
 
 <sup>2</sup> Kopien von Ausweisen nach Abs. 1 dieser Bestimmung können verwendet werden, wenn sie amtlich beglaubigt sind.
 
@@ -353,11 +353,11 @@ verordnen:[^2]
 
 <sup>1</sup> In die Urkunde betreffend Übertragung von Grundstücken, Begründung von Stockwerkeigentum, einer Nutzniessung, eines Wohnrechts, eines selbständigen und dauernden Baurechts, eines Kaufs- und Rückkaufsrechts sowie eines limitierten Vorkaufsrechts ist ein vollständiger Grundbuchauszug aufzunehmen.
 
-<sup>2</sup> Sind Grundstücke ausserhalb des Kreises der zuständigen Urkundsperson Gegenstand des Rechtsgeschäfts[^37], ist vor der Beurkundung ein entsprechender Grundbuchauszug einzuholen.
+<sup>2</sup> Sind Grundstücke ausserhalb des Kreises der zuständigen Urkundsperson Gegenstand des Rechtsgeschäfts[^36], ist vor der Beurkundung ein entsprechender Grundbuchauszug einzuholen.
 
 ###### Art. 61\* 6. Belastungsgrenze
 
-<sup>1</sup> Muss bei der Errichtung von Grundpfandrechten eine gesetzliche Belastungsgrenze[^38] eingehalten werden, ist diese in den Anmeldungsbelegen anzugeben.
+<sup>1</sup> Muss bei der Errichtung von Grundpfandrechten eine gesetzliche Belastungsgrenze[^37] eingehalten werden, ist diese in den Anmeldungsbelegen anzugeben.
 
 ###### Art. 62\* 7. Zustimmung eines Dritten, behördliche Bewilligung
 
@@ -381,7 +381,7 @@ verordnen:[^2]
 
 ###### Art. 65<sup>ter</sup>\* 12. Nicht eingetragene Geschäftsurkunden
 
-<sup>1</sup> Die öffentlich beurkundeten Rechtsgeschäfte, die nicht zur Eintragung gelangen und nicht unter die Grundbuchbelege[^39] eingereiht werden, werden geordnet in einem besonderen, für nicht eingetragene Beurkundungsgeschäfte bestimmten Ordner aufbewahrt.
+<sup>1</sup> Die öffentlich beurkundeten Rechtsgeschäfte, die nicht zur Eintragung gelangen und nicht unter die Grundbuchbelege[^38] eingereiht werden, werden geordnet in einem besonderen, für nicht eingetragene Beurkundungsgeschäfte bestimmten Ordner aufbewahrt.
 
 ### (4.2.3.) …\*
 
@@ -589,9 +589,9 @@ verordnen:[^2]
 
 ###### Art. 146 III. Gantkommission
 
-<sup>1</sup> Die gemeinderätliche Gantkommission (Gantamt) ist die zuständige Behörde für die Durchführung der amtlichen öffentlichen Versteigerungen.[^40] Ausgenommen sind die Zwangsversteigerungen im Betreibungs- und Konkursverfahren, ebenso die vom Staate, von Gemeinden oder andern Körperschaften des öffentlichen Rechtes ausgehenden Versteigerungen zur Verpachtung von Liegenschaften, zur Überlassung von Bodenerträgnissen und dergleichen und zur Vergebung von Lieferungen und Arbeiten. Die Durchführung dieser Versteigerungen kann der Gantkommission übertragen werden.
+<sup>1</sup> Die gemeinderätliche Gantkommission (Gantamt) ist die zuständige Behörde für die Durchführung der amtlichen öffentlichen Versteigerungen.[^39] Ausgenommen sind die Zwangsversteigerungen im Betreibungs- und Konkursverfahren, ebenso die vom Staate, von Gemeinden oder andern Körperschaften des öffentlichen Rechtes ausgehenden Versteigerungen zur Verpachtung von Liegenschaften, zur Überlassung von Bodenerträgnissen und dergleichen und zur Vergebung von Lieferungen und Arbeiten. Die Durchführung dieser Versteigerungen kann der Gantkommission übertragen werden.
 
-<sup>2</sup> Die Versteigerung eines Versatzpfandes (Gesetz über das Pfandleihgewerbe vom 1. Juli 1912)[^41] findet durch das Betreibungsamt nach den Vorschriften über das betreibungsrechtliche Steigerungsverfahren (Art. 125 ff. SchKG[^42]) statt.[^43]
+<sup>2</sup> Die Versteigerung eines Versatzpfandes (Gesetz über das Pfandleihgewerbe vom 1. Juli 1912)[^40] findet durch das Betreibungsamt nach den Vorschriften über das betreibungsrechtliche Steigerungsverfahren (Art. 125 ff. SchKG[^41]) statt.[^42]
 
 <sup>3</sup> Für die freiwillige öffentliche Liegenschaftssteigerung bleibt Art. 78 vorbehalten.
 
@@ -599,9 +599,9 @@ verordnen:[^2]
 
 ###### Art. 147<sup>bis</sup>\* IVbis. Berufsmässige Ehe- oder Partnervermittlung
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement erteilt die Bewilligung zur berufsmässigen Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland.[^44]
+<sup>1</sup> Das Sicherheits- und Justizdepartement erteilt die Bewilligung zur berufsmässigen Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland.[^43]
 
-###### Art. 148 V. Gemeinderschaftsvertreter, Veröffentlichung ihrer Eintragung[^45]
+###### Art. 148 V. Gemeinderschaftsvertreter, Veröffentlichung ihrer Eintragung[^44]
 
 <sup>1</sup> Die Veröffentlichung der Eintragungen über die Gemeinderschaftsvertreter nach Art. 108 der bundesrätlichen Verordnung über das Handelsregister vom 7. Juni 1937 findet im kantonalen Amtsblatt statt.
 
@@ -627,6 +627,9 @@ nGS GS 18, 357
 | Art. 3 | aufgehoben | 30–32 | 13.12.1994 | *keine Angabe* |
 | Art. 3<sup>bis</sup> | aufgehoben | 35–58 | 14.11.2000 | *keine Angabe* |
 | Art. 4 | geändert | 35–43 | 13.06.2000 | *keine Angabe* |
+| Art. 4 | Artikeltitel geändert | 2018-017 | 05.12.2017 | 01.01.2018 |
+| Art. 4, Abs. 1 | geändert | 2018-017 | 05.12.2017 | 01.01.2018 |
+| Art. 4, Abs. 2 | aufgehoben | 2018-017 | 05.12.2017 | 01.01.2018 |
 | Art. 4<sup>bis</sup> | geändert | 42–54 | 13.02.2007 | *keine Angabe* |
 | Art. 5 | Artikeltitel geändert | 22–89 | 08.09.1987 | *keine Angabe* |
 | Art. 5, Abs. 1 | geändert | 24–44 | 20.06.1989 | *keine Angabe* |
@@ -1148,49 +1151,51 @@ nGS GS 18, 357
 | 07.01.2014 | 01.03.2014 | Art. 140 | aufgehoben | 2014-041 |
 | 07.01.2014 | 01.03.2014 | Art. 142 | aufgehoben | 2014-041 |
 | 07.01.2014 | 01.03.2014 | Art. 143 | aufgehoben | 2014-041 |
+| 05.12.2017 | 01.01.2018 | Art. 4 | Artikeltitel geändert | 2018-017 |
+| 05.12.2017 | 01.01.2018 | Art. 4, Abs. 1 | geändert | 2018-017 |
+| 05.12.2017 | 01.01.2018 | Art. 4, Abs. 2 | aufgehoben | 2018-017 |
 
 [^1]: sGS 911.1.
 [^2]: GS 18, 357; bGS 5, 69; nGS 13–77; nGS 24–52; nGS 36–71. Vom Bundesrat genehmigt am 26. Dezember 1945; in Vollzug ab 26. Dezember 1945.
 [^3]: ZStV, sGS 912.1.
-[^4]: SR 210.
-[^5]: Art. 106 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^6]: Art. 13 EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
-[^7]: Art. 2 des G über die Führung des Handelsregisters, sGS 915.1.
-[^8]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^9]: SR 211.223.11.
-[^10]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^11]: sGS 911.1.
-[^12]: Art. 76 des EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^13]: Art. 166 StP, sGS 962.1, in Verbindung mit Art. 290 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
-[^14]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^15]: Art. 715 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^16]: eidgV betreffend die Eintragung der Eigentumsvorbehalte vom 19. Dezember 1910, SR 211.413.1.
-[^17]: Art. 12 ff. EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
-[^18]: Art. 21 der eidgV betreffend die Eintragung der Eigentumsvorbehalte vom 19. Dezember 1910, SR 211.413.1.
-[^19]: Art. 885 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^20]: SR 211.423.1.
-[^21]: Art. 12 ff. EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
-[^22]: eidgV betreffend die Viehverpfändung vom 30. Oktober 1917, SR 211.423.1.
-[^23]: Sicherheits- und Justizdepartement; Art. 26 lit. b GeschR, sGS 141.3.
-[^24]: Art. 720a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^25]: Art. 660a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^26]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^27]: Art. 5 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; Art. 10 UeStG, sGS 921.1.
-[^28]: Art. 15 Bst. c EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^29]: SR 221.301.
-[^30]: Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
+[^4]: Art. 106 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^5]: Art. 13 EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
+[^6]: Art. 2 des G über die Führung des Handelsregisters, sGS 915.1.
+[^7]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^8]: SR 211.223.11.
+[^9]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^10]: sGS 911.1.
+[^11]: Art. 76 des EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+[^12]: Art. 166 StP, sGS 962.1, in Verbindung mit Art. 290 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
+[^13]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^14]: Art. 715 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^15]: eidgV betreffend die Eintragung der Eigentumsvorbehalte vom 19. Dezember 1910, SR 211.413.1.
+[^16]: Art. 12 ff. EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
+[^17]: Art. 21 der eidgV betreffend die Eintragung der Eigentumsvorbehalte vom 19. Dezember 1910, SR 211.413.1.
+[^18]: Art. 885 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^19]: SR 211.423.1.
+[^20]: Art. 12 ff. EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
+[^21]: eidgV betreffend die Viehverpfändung vom 30. Oktober 1917, SR 211.423.1.
+[^22]: Sicherheits- und Justizdepartement; Art. 26 lit. b GeschR, sGS 141.3.
+[^23]: Art. 720a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^24]: Art. 660a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^25]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^26]: Art. 5 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; Art. 10 UeStG, sGS 921.1.
+[^27]: Art. 15 Bst. c EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+[^28]: SR 221.301.
+[^29]: Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
+[^30]: Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
 [^31]: Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
-[^32]: Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.371; Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen, sGS 914.372.
+[^32]: EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 [^33]: EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^34]: EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^35]: Art. 18 Abs. 4 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^36]: V über die öffentliche Beurkundnung und die Beglaubigung, sGS 151.51.
-[^37]: Art. 51 bis 53 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^38]: Art. 73 Abs. 1 des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-[^39]: Art. 37 Abs. 1 GBV, SR 211.432.1.
-[^40]: Art. 189a EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^41]: Art. 907 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^42]: BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-[^43]: sGS 555.1.
-[^44]: Art. 406c Abs. 1 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^45]: Überholt; siehe Art. 150 der eidg Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411.
+[^34]: Art. 18 Abs. 4 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+[^35]: V über die öffentliche Beurkundnung und die Beglaubigung, sGS 151.51.
+[^36]: Art. 51 bis 53 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+[^37]: Art. 73 Abs. 1 des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+[^38]: Art. 37 Abs. 1 GBV, SR 211.432.1.
+[^39]: Art. 189a EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+[^40]: Art. 907 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^41]: BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
+[^42]: sGS 555.1.
+[^43]: Art. 406c Abs. 1 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+[^44]: Überholt; siehe Art. 150 der eidg Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411.
