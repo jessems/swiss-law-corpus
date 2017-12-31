@@ -3,27 +3,33 @@ jurisdiction: "VS"
 number: "910.103"
 title: "Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft"
 lang: "fr"
-version: "2017-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/2285/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/2896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19674"
 format: "lexwork"
 ---
 
 910.103
 
-Règlement<br>fixant le tarif des prestations cantonales en matière agricole
+Règlement<br>fixant le tarif des prestations cantonales en matière agricole \*
 
-du 11.01.2017 (état 01.02.2017)
+(RTPMA)
+
+du 11.01.2017 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la loi sur l'agriculture et le développement rural du 8 février 2007 (LcAgr);
+vu la loi cantonale sur l’agriculture et le développement rural du 8 février 2007 (LcAgr);
 
-vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009 (LTar);
+vu la loi cantonale fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009 (LTar);
 
-vu l'ordonnance concernant les procédures d'encaissement et de recouvrement du 28 juin 2006;
+vu l’ordonnance cantonale concernant les procédures d’encaissement et de recouvrement du 28 juin 2006 (OPER);
 
-sur la proposition du Département de l'économie, de l'énergie et du territoire,
+vu la directive cantonale relative à la perception des frais dans les affaires administratives du 17 décembre 2015 (DPF);
+
+vu l’arrêté cantonal fixant le barème du droit spécial perçu pour la promotion de la santé et la prévention des maladies du 2 novembre 2016 (ADSPS);
+
+sur proposition du Département de l’économie et de la formation, \*
 
 ordonne:
 
@@ -84,7 +90,7 @@ ordonne:
   -  surfaces en propriété jusqu'à 1'000 m²
   -  surfaces en propriété de 1'001 m² jusqu'à 5'000 m²
   -  surfaces en propriété supérieures à 5'000 m²
-- d) pour la procédure de reconnaissance de dénominations spécifiques telles que: "Clos", "Château", "Domaie" ou "Lieu-di":
+- d) pour la procédure de reconnaissance de dénominations spécifiques telles que: "Clos", "Château", "Domaine" ou "Lieu-dit":
   -  surfaces jusqu'à 1'000 m²
   -  surfaces de 1'001 m² jusqu'à 5'000 m²
   -  surfaces supérieures à 5'000 m²
@@ -137,14 +143,20 @@ ordonne:
 
 <sup>2</sup> Lorsque le traitement d'une demande de contributions nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou inexactes, de dépôt de requête tardif ou de modifications par rapport au projet initial, un émolument additionnel de 50 francs à 500 francs est perçu afin de couvrir les frais administratifs supplémentaires.
 
+<sup>3</sup> Pour la procédure des vergers en friches, mal entretenus ou laissés à l'abandon et qui présentent un risque phytosanitaire pour d'autres cultures, l'émolument suivant est prélevé: \*
+
+- a) surfaces en propriété jusqu'à 1'000m²
+- b) surfaces en propriété de 1'001m² jusqu’à 5'000m²
+- c) surfaces en propriété supérieures à 5'000m²
+
 ###### Art. 8 Emoluments pour les estimations et expertises LDFR
 
 <sup>1</sup> Lorsque l'objet de la procédure a trait à une estimation ou approbation de la valeur de rendement et de la charge maximale d'un immeuble ou d'une entreprise agricole, les frais de décision perçus se calculent comme suit:
 
 | Catégorie | Emolument fixe | TBC (timbre) fixe | Débours | Frais d'expertise |
 |---|---|---|---|---|
-| A (cas simple - uniquement des parcelles agricoles) | Fr. 120 par page | Fr. 7 par décision | Fr. 10 par page | Fr. 200 la 1<sup>re</sup> parcelle, puis Fr. 30 supplémentaires par No de folio pour les parcelles suivantes |
-| B (cas complexe - parcelles agricoles avec bâtiments) | Fr. 120 par page | Fr. 7 par décision | Fr. 20 par page | Fr. 400 la 1<sup>re</sup> parcelle, puis Fr. 30 supplémentaires par No de folio pour les parcelles suivantes |
+| A (cas simple - uniquement des parcelles agricoles) | Fr. 120 par page | Fr. 8 par décision \* | Fr. 10 par page | Fr. 200 la 1<sup>re</sup> parcelle, puis Fr. 30 supplémentaires par No de folio pour les parcelles suivantes |
+| B (cas complexe - parcelles agricoles avec bâtiments) | Fr. 120 par page | Fr. 8 par décision \* | Fr. 20 par page | Fr. 400 la 1<sup>re</sup> parcelle, puis Fr. 30 supplémentaires par No de folio pour les parcelles suivantes |
 
 ###### Art. 9 Emoluments pour les paiements directs
 
@@ -163,6 +175,26 @@ ordonne:
   -  sur les estivages: Fr. 20 par hectare, mais au minimum Fr. 300 et au maximum Fr. 2'000 par exploitation;
 - b) catégorie B (autres expertises supplémentaires): jusqu’à Fr. 500 par exploitation.
 
+<sup>6</sup> La saisie informatique des déclarations de surfaces pour l'obtention des paiements directs est obligatoire pour tous les exploitants. Le recensement des surfaces sur l'ancien formulaire papier n'est plus valable. L'autorité peut effectuer la saisie informatique à la demande de l'exploitant moyennant un émolument de 150 francs de l'heure. \*
+
+###### Art. 9a \* Emoluments pour les améliorations structurelles
+
+<sup>1</sup> Les émoluments suivants sont perçus lors de la notification d'une décision relative à une autorisation de construire:
+
+- a) construction, transformation, rénovation ou changement d'affectation d'un bâtiment, selon les coûts de construction (CFC2):
+  -  jusqu'à un million y compris
+  -  plus d'un million
+- b) travaux de génie rural, selon les coûts effectifs:
+  -  jusqu'à un million y compris
+  -  plus d'un million
+- c) petite construction, selon les coûts effectifs
+
+<sup>2</sup> Il n'est pas prélevé d'émolument pour les décisions d'autorisation de construire des projets exemptés de mise à l'enquête publique au sens de l’article 53 alinéa 3 LcAgr, notamment les remises en état périodiques.
+
+<sup>3</sup> Les décisions de restitution des contributions en raison de désaffectation, d'aliénation avec profit ou de morcellement d'un immeuble frappé d'une mention AF sont facturées à raison de 120 francs.
+
+<sup>4</sup> L'émolument pour les interventions spéciales des ingénieurs de l'Etat requises par le maître de l'ouvrage dépend de la difficulté du mandat et des principes de la couverture des frais et de l'équivalence des prestations. Il se calcule à un tarif horaire de 150 à 300 francs.
+
 ###### Art. 10 Emoluments pour la formation continue
 
 <sup>1</sup> Les enseignements dans le cadre de la formation continue (cours et journées d’information) sont dispensés aux prix de:
@@ -176,12 +208,14 @@ ordonne:
 | Formation continue pour plus de 5 jours à 10 jours | - | Fr. 90 |
 | Formation continue pour plus de 10 jours | - | Fr. 80 |
 | Cours ordonnance sur les paiements directs (forfait) | Fr. 3'200 | - |
-| Brevet et maîtrise pour 1/2 journée sans matériel spécifique | Fr. 20 | - |
-| Brevet et maîtrise pour 1 journée sans matériel spécifique | Fr. 40 | - |
-| Brevet et maîtrise pour 1/2 journée avec matériel spécifique ou module spécifique | Fr. 45 | - |
-| Brevet et maîtrise pour 1 journée avec matériel spécifique ou module spécifique | Fr. 90 | - |
+| Brevet et maîtrise pour 1/2 journée sans matériel spécifique \* | … | … |
+| Brevet et maîtrise pour 1 journée sans matériel spécifique \* | … | … |
+| Brevet et maîtrise pour 1/2 journée avec matériel spécifique ou module spécifique \* | … | … |
+| Brevet et maîtrise pour 1 journée avec matériel spécifique ou module spécifique \* | … | … |
 
 Pour la formation continue, les cours d’une journée ou de plus d’une journée comprennent le repas de midi. Si pour des raisons d’organisation, les repas ne peuvent pas être organisés par l’établissement, le prix est réduit de 20 francs par jour.
+
+<sup>2</sup> Les montants liés aux formations de brevet et de maîtrise sont définis par la Conférence des directeurs des écoles des métiers de la terre et de la nature de Suisse romande et du Tessin et validés par la Conférence des chefs de service de l'agriculture romande. \*
 
 ###### Art. 11 Emoluments pour les avis de droit et expertises techniques
 
@@ -210,9 +244,33 @@ RCV BO/Abl. 3/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 11.01.2017 | 01.02.2017 | Acte législatif | première version | BO/Abl. 3/2017 |
+| 06.12.2017 | 01.01.2018 | Titre de l'acte législatif | modifié | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Préambule | modifié | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 7 al. 3 | introduit | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 8 al. 1, Tableau, "A (cas simple - uniquement des parcelles agricoles)" / "TBC (timbre) fixe" | modifié | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 8 al. 1, Tableau, "B (cas complexe - parcelles agricoles avec bâtiments)" / "TBC (timbre) fixe" | modifié | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 9 al. 6 | introduit | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 9a | introduit | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1/2 journée sans matériel spécifique" | abrogé | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1 journée sans matériel spécifique" | abrogé | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1/2 journée avec matériel spécifique ou module spécifique" | abrogé | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1 journée avec matériel spécifique ou module spécifique" | abrogé | BO/Abl. 50/2017 |
+| 06.12.2017 | 01.01.2018 | Art. 10 al. 2 | introduit | BO/Abl. 50/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 11.01.2017 | 01.02.2017 | première version | BO/Abl. 3/2017 |
+| Titre de l'acte législatif | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
+| Préambule | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
+| Art. 7 al. 3 | 06.12.2017 | 01.01.2018 | introduit | BO/Abl. 50/2017 |
+| Art. 8 al. 1, Tableau, "A (cas simple - uniquement des parcelles agricoles)" / "TBC (timbre) fixe" | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
+| Art. 8 al. 1, Tableau, "B (cas complexe - parcelles agricoles avec bâtiments)" / "TBC (timbre) fixe" | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
+| Art. 9 al. 6 | 06.12.2017 | 01.01.2018 | introduit | BO/Abl. 50/2017 |
+| Art. 9a | 06.12.2017 | 01.01.2018 | introduit | BO/Abl. 50/2017 |
+| Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1/2 journée sans matériel spécifique" | 06.12.2017 | 01.01.2018 | abrogé | BO/Abl. 50/2017 |
+| Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1 journée sans matériel spécifique" | 06.12.2017 | 01.01.2018 | abrogé | BO/Abl. 50/2017 |
+| Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1/2 journée avec matériel spécifique ou module spécifique" | 06.12.2017 | 01.01.2018 | abrogé | BO/Abl. 50/2017 |
+| Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1 journée avec matériel spécifique ou module spécifique" | 06.12.2017 | 01.01.2018 | abrogé | BO/Abl. 50/2017 |
+| Art. 10 al. 2 | 06.12.2017 | 01.01.2018 | introduit | BO/Abl. 50/2017 |
