@@ -3,464 +3,224 @@ jurisdiction: "VS"
 number: "800.100"
 title: "Verordnung über das Spital Wallis"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/100022/de"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.100/versions/2420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19533"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.100
 
-Verordnung
-über das Spital Wallis
-vom 01.10.2014 (Stand 01.01.2015)
+Verordnung<br>über das Spital Wallis
+
+vom 01.10.2014 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz über die Krankenanstalten und -institutionen vom
-13. März 2014 (GKAI);
+
+eingesehen das Gesetz über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI);
+
 auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck und Anwendungsbereich
+###### Art. 1 Zweck und Anwendungsbereich
 
-Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des
-Gesetzes über die Krankenanstalten und -institutionen vom 13. März 2014
-(nachstehend: GKAI), namentlich das zweite Kapitel betreffend das Spital
-Wallis.
-1
+<sup>1</sup> Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des Gesetzes über die Krankenanstalten und -institutionen vom 13. März 2014 (nachstehend: GKAI), namentlich das zweite Kapitel betreffend das Spital Wallis.
 
-Sie findet Anwendung auf die Krankenanstalten und -institutionen, die das
-Spital Wallis bilden.
-2
+<sup>2</sup> Sie findet Anwendung auf die Krankenanstalten und -institutionen, die das Spital Wallis bilden.
 
-Die Verordnung über die Spitalplanung und -finanzierung vom 1. Oktober
-2014 bleibt vorbehalten.
-3
+<sup>3</sup> Die Verordnung über die Spitalplanung und -finanzierung vom 1. Oktober 2014 bleibt vorbehalten.
 
-2 Honorar und Gehälter
-Art. 2
+# 2 Honorar und Gehälter
 
-Verwaltungsrat und Direktion Spital Wallis
+###### Art. 2 Verwaltungsrat und Direktion Spital Wallis
 
-Der Staatsrat legt die Honorare für die Mitglieder des Verwaltungsrats von
-Spital Wallis und die Richtlinien über die Abgeltung der Mitglieder der Generaldirektion und der Spitalzentrumsdirektionen fest.
-1
+<sup>1</sup> Der Staatsrat legt die Honorare für die Mitglieder des Verwaltungsrats von Spital Wallis und die Richtlinien über die Abgeltung der Mitglieder der Generaldirektion und der Spitalzentrumsdirektionen fest.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Kaderärztinnen und Kaderärzte
 
-1
+<sup>1</sup> Zu den Kaderärztinnen und Kaderärzte von Spital Wallis gehören die medizinischen Direktoren, die Chefärzte eines Departements, die Chefärzte einer Abteilung, die Chefärzte, die leitenden Ärzte, die Belegärzte und die Konsiliarärzte.
 
-800.100
-Art. 3
+<sup>2</sup> Die Schaffung von ärztlichen Kaderstellen obliegt den zuständigen Organen von Spital Wallis unter Vorbehalt der vorgängigen Genehmigung durch das Gesundheitsdepartement (nachfolgend: das Departement) im Hinblick auf die Einhaltung der Gesundheitsplanung. Für die Erneuerung von ärztlichen Kaderstellen kann das Departement ein vereinfachtes Verfahren vorsehen. Das Departement erlässt bei Bedarf Richtlinien über das Verfahren für die Schaffung und die Erneuerung von ärztlichen Kaderstellen.
 
-Kaderärztinnen und Kaderärzte
+<sup>3</sup> Die Altersgrenze für die Berufsausübung der Kaderärzte wird grundsätzlich auf 65 Jahre festgesetzt.
 
-Zu den Kaderärztinnen und Kaderärzte von Spital Wallis gehören die medizinischen Direktoren, die Chefärzte eines Departements, die Chefärzte einer Abteilung, die Chefärzte, die leitenden Ärzte, die Belegärzte und die
-Konsiliarärzte.
-1
+<sup>4</sup> Spital Wallis übermittelt dem Departement jährlich die detaillierte Liste der Kaderärzte, der Oberärzte und der Assistenzärzte. Diese Liste wird nach medizinischen Departementen und Abteilungen erstellt und enthält insbesondere den Beschäftigungsgrad der Ärztinnen und Ärzte.
 
-Die Schaffung von ärztlichen Kaderstellen obliegt den zuständigen Organen von Spital Wallis unter Vorbehalt der vorgängigen Genehmigung durch
-das Gesundheitsdepartement (nachfolgend: das Departement) im Hinblick
-auf die Einhaltung der Gesundheitsplanung. Für die Erneuerung von ärztlichen Kaderstellen kann das Departement ein vereinfachtes Verfahren vorsehen. Das Departement erlässt bei Bedarf Richtlinien über das Verfahren
-für die Schaffung und die Erneuerung von ärztlichen Kaderstellen.
-2
+<sup>5</sup> Vorbehalten bleibt die besondere Stellung der Kaderärzte, die in Einrichtungen oder in Disziplinen tätig sind, die interkantonalen Vereinbarungen unterstehen.
 
-Die Altersgrenze für die Berufsausübung der Kaderärzte wird grundsätzlich auf 65 Jahre festgesetzt.
-3
+###### Art. 4 Kaderärztinnen und Kaderärzte: maximal zugelassene Besoldungen
 
-Spital Wallis übermittelt dem Departement jährlich die detaillierte Liste der
-Kaderärzte, der Oberärzte und der Assistenzärzte. Diese Liste wird nach
-medizinischen Departementen und Abteilungen erstellt und enthält insbesondere den Beschäftigungsgrad der Ärztinnen und Ärzte.
-4
+<sup>1</sup> Die Gesamtbesoldung für Kaderärzte für alle Tätigkeiten, unter Einschluss der Privat- oder Halbprivatabteilung, sowie der Oberärzte und Assistenzärzte darf 22 Prozent der Lohnmasse, einschliesslich der Soziallasten, nicht übersteigen. In der Gesamtbesoldung für Kaderärzte und in der Lohnmasse sind die von Dritten erbrachten Leistungen inbegriffen. Eine Richtlinie des Departements präzisiert die Berechnungsmodalitäten. \*
 
-Vorbehalten bleibt die besondere Stellung der Kaderärzte, die in Einrichtungen oder in Disziplinen tätig sind, die interkantonalen Vereinbarungen
-unterstehen.
-5
+<sup>2</sup> Spital Wallis legt eine Gehaltshöchstgrenze für Kaderärztinnen und Kaderärzte fest, die dem Staatsrat zur Genehmigung vorgelegt wird.
 
-Art. 4
+<sup>3</sup> Übersteigt die Lohnsumme den vom Departement bewilligten Gesamtbetrag, wird die Differenz den nicht berücksichtigten Ausgaben angerechnet, die von der kantonalen Subventionierung abgezogen werden.
 
-Kaderärztinnen und Kaderärzte: maximal zugelassene Besoldungen
+<sup>4</sup> In diesem Rahmen erlässt das Spital Wallis die Richtlinien und Reglemente über die Gehälter der Kaderärztinnen und Kaderärzte und übermittelt sie dem Departement.
 
-Die Gesamtbesoldung für Kaderärzte für alle Tätigkeiten, unter Einschluss
-der Privat- oder Halbprivatabteilung, sowie der Oberärzte und Assistenzärzte darf 19 Prozent der Lohnmasse, einschliesslich der Soziallasten, nicht
-übersteigen. In der Gesamtbesoldung für Kaderärzte und in der Lohnmasse sind die von Dritten erbrachten Leistungen inbegriffen. Eine Richtlinie
-des Departements präzisiert die Berechnungsmodalitäten.
-1
+# 3 Kontrolle und Aufsicht über das Spital Wallis
 
-Spital Wallis legt eine Gehaltshöchstgrenze für Kaderärztinnen und Kaderärzte fest, die dem Staatsrat zur Genehmigung vorgelegt wird.
-2
+###### Art. 5 Kontrolle des Staatsrates
 
-Übersteigt die Lohnsumme den vom Departement bewilligten Gesamtbetrag, wird die Differenz den nicht berücksichtigten Ausgaben angerechnet,
-die von der kantonalen Subventionierung abgezogen werden.
-3
+<sup>1</sup> Der Staatsrat übt via Departement die Aufsicht über das Spital Wallis aus, indem er insbesondere die Umsetzung der Planung, die Ausführung der Leistungsaufträge und -verträge, die Versorgungsqualität und die finanzielle Beteiligung des Staates kontrolliert. Er kann auswärtige Expertinnen und Experten beiziehen.
 
-In diesem Rahmen erlässt das Spital Wallis die Richtlinien und Reglemente über die Gehälter der Kaderärztinnen und Kaderärzte und übermittelt sie
-dem Departement.
-4
+<sup>2</sup> Der Staatsrat legt jährlich im Rahmen des Budgets die personellen und finanziellen Mittel fest, die für die Aufsicht über das Spital Wallis erforderlich sind.
 
-2
+###### Art. 6 Verwaltungsrat
 
-800.100
-3 Kontrolle und Aufsicht über das Spital Wallis
-Art. 5
+<sup>1</sup> Der Verwaltungsrat erstattet dem Departement regelmässig Bericht, insbesondere zur Ausübung der unveräusserlichen Kompetenzen gemäss Artikel 30 GKAI.
 
-Kontrolle des Staatsrates
+###### Art. 7 Geschäftsbericht und Jahresrechnungen
 
-Der Staatsrat übt via Departement die Aufsicht über das Spital Wallis aus,
-indem er insbesondere die Umsetzung der Planung, die Ausführung der
-Leistungsaufträge und -verträge, die Versorgungsqualität und die finanzielle
-Beteiligung des Staates kontrolliert. Er kann auswärtige Expertinnen und
-Experten beiziehen.
-1
+<sup>1</sup> Spital Wallis legt auf den 30. April jedes Kalenderjahres einen Geschäftsbericht und die Gesamtheit seiner Jahresrechnungen, konsolidiert und pro Zentrum, sowie die Kostenrechnung vor.
 
-Der Staatsrat legt jährlich im Rahmen des Budgets die personellen und finanziellen Mittel fest, die für die Aufsicht über das Spital Wallis erforderlich
-sind.
-2
+###### Art. 8 Revisionsstelle
 
-Art. 6
+<sup>1</sup> Die Revisionsstelle wird vom Staatsrat auf Antrag von Spital Wallis bezeichnet.
 
-Verwaltungsrat
+<sup>2</sup> Sie nimmt eine Prüfung der Finanzen des Spital Wallis vor mit dem Ziel, ihre Wahrheit, Genauigkeit und Relevanz aufgrund der geltenden Normen über die ordentliche Revision sowie der vorliegenden Verordnung zu überprüfen.
 
-Der Verwaltungsrat erstattet dem Departement regelmässig Bericht, insbesondere zur Ausübung der unveräusserlichen Kompetenzen gemäss Artikel 30 GKAI.
-1
+<sup>3</sup> Sie erstellt jährlich einen eingehenden Bericht zuhanden des Verwaltungsrates des Spital Wallis, der insbesondere die Feststellungen zur Rechnungsführung, zum internen Kontrollsystem sowie zur Durchführung und zum Ergebnis der Kontrolle enthält.
 
-Art. 7
+<sup>4</sup> Sie erstellt jährlich einen schriftlichen Bericht zuhanden des Staatsrates, der das Ergebnis der Revision zusammenfasst und der ihre Meinung zur Führung des Spital Wallis sowie zu den Finanzen und zu ihrer Gesetzmässigkeit hinsichtlich der geltenden Gesetzgebung zum Ausdruck bringt. Sie empfiehlt die Genehmigung ohne oder mit Vorbehalt, oder die Rückweisung der Jahresrechnung.
 
-Geschäftsbericht und Jahresrechnungen
+###### Art. 9 Interne Revision
 
-Spital Wallis legt auf den 30. April jedes Kalenderjahres einen Geschäfts bericht und die Gesamtheit seiner Jahresrechnungen, konsolidiert und pro
-Zentrum, sowie die Kostenrechnung vor.
-1
+<sup>1</sup> Spital Wallis verfügt über eine interne Revisionsstelle, die insbesondere den Auftrag hat, mittels eines systematischen und methodischen Vorgehens seine Verfahren des Risikomanagements, der Kontrolle und der Unternehmensführung zu beurteilen, sowie Vorschläge zur Erhöhung ihrer Wirksamkeit auszuarbeiten.
 
-Art. 8
+<sup>2</sup> Spital Wallis informiert das Departement regelmässig über die Feststellungen und Vorschläge der internen Revisionsstelle.
 
-Revisionsstelle
+###### Art. 10 Qualitätskontrolle
 
-Die Revisionsstelle wird vom Staatsrat auf Antrag von Spital Wallis bezeichnet.
-1
+<sup>1</sup> Die Abteilung für Qualitätssicherung von Spital Wallis, die gemäss Artikel 33 GKAI vorhanden sein muss, erstattet dem Departement einen jährlichen Tätigkeitsbericht.
 
-Sie nimmt eine Prüfung der Finanzen des Spital Wallis vor mit dem Ziel,
-ihre Wahrheit, Genauigkeit und Relevanz aufgrund der geltenden Normen
-über die ordentliche Revision sowie der vorliegenden Verordnung zu überprüfen.
-2
+<sup>2</sup> Der Verwaltungsrat von Spital Wallis erlässt die Richtlinien über die Qualitätssicherung, namentlich betreffend die interne Kommunikation zu den Ergebnissen in Zusammenhang mit den Qualitätsindikatoren, die Kommunikation im Falle eines erwiesenen Missstandes und die Koordination der zu vollziehenden Massnahmen und legt diese dem Departement zur Genehmigung vor.
 
-Sie erstellt jährlich einen eingehenden Bericht zuhanden des Verwaltungsrates des Spital Wallis, der insbesondere die Feststellungen zur Rechnungsführung, zum internen Kontrollsystem sowie zur Durchführung und
-zum Ergebnis der Kontrolle enthält.
-3
+###### Art. 11 Genehmigung der Rechnung und der Verwendung der Ergebnisse
 
-3
+<sup>1</sup> Das Spital Wallis unterbreitet dem Staatsrat jährlich seine Rechnung zusammen mit dem detaillierten Bericht der Revisionsstelle zur Genehmigung.
 
-800.100
-Sie erstellt jährlich einen schriftlichen Bericht zuhanden des Staatsrates,
-der das Ergebnis der Revision zusammenfasst und der ihre Meinung zur
-Führung des Spital Wallis sowie zu den Finanzen und zu ihrer Gesetzmässigkeit hinsichtlich der geltenden Gesetzgebung zum Ausdruck bringt. Sie
-empfiehlt die Genehmigung ohne oder mit Vorbehalt, oder die Rückweisung
-der Jahresrechnung.
-4
+<sup>2</sup> Es unterbreitet dem Departement die Verwendung der Betriebsgewinne zur Genehmigung.
 
-Art. 9
+<sup>3</sup> Falls das Geschäftsjahr defizitär ausfällt, schlägt das Spital Wallis dem Departement Massnahmen zur Deckung der Betriebsverluste zur Genehmigung vor. Wenn die in die Bilanz übertragenen Verluste drei Prozent des jährlichen Betriebsbudgets übersteigen, muss die Überschreitung ab dem nächstfolgenden Jahr finanziert werden.
 
-Interne Revision
+# 4 Zurverfügungstellung der unbeweglichen Infrastrukturen
 
-Spital Wallis verfügt über eine interne Revisionsstelle, die insbesondere
-den Auftrag hat, mittels eines systematischen und methodischen Vorgehens seine Verfahren des Risikomanagements, der Kontrolle und der Unternehmensführung zu beurteilen, sowie Vorschläge zur Erhöhung ihrer
-Wirksamkeit auszuarbeiten.
-1
+###### Art. 12 Zurverfügungstellung der Infrastrukturen
 
-Spital Wallis informiert das Departement regelmässig über die Feststellungen und Vorschläge der internen Revisionsstelle.
-2
+<sup>1</sup> Der Kanton als Eigentümer stellt Spital Wallis die jetzigen oder zukünftigen unbeweglichen Infrastrukturen zur Verfügung, die für seine Tätigkeiten nach Artikel 41 GKAI notwendig sind.
 
-Art. 10
+<sup>2</sup> Spital Wallis hält dem Departement das Inventar der ihm zur Verfügung gestellten Infrastrukturen bereit.
 
-Qualitätskontrolle
+###### Art. 13 Verpflichtungen von Spital Wallis
 
-Die Abteilung für Qualitätssicherung von Spital Wallis, die gemäss Artikel
-33 GKAI vorhanden sein muss, erstattet dem Departement einen jährlichen
-Tätigkeitsbericht.
-1
+<sup>1</sup> Spital Wallis sorgt für die Verwaltung, den Unterhalt, den Umbau und die Renovierung der vom Kanton zur Verfügung gestellten Infrastrukturen. Im Hinblick darauf hält es jährlich die erforderlichen finanziellen Mittel bereit. In diesem Rahmen trägt es ganz und ausschliesslich alle Lasten und Verpflichtungen, die dem Eigentümer obliegen. Es handelt als Bauherr für alle Arbeiten an den Infrastrukturen, die ihm zur Verfügung gestellt wurden. Die Artikel 18 und 19 der vorliegenden Verordnung bleiben vorbehalten.
 
-Der Verwaltungsrat von Spital Wallis erlässt die Richtlinien über die Qualitätssicherung, namentlich betreffend die interne Kommunikation zu den Ergebnissen in Zusammenhang mit den Qualitätsindikatoren, die Kommunikation im Falle eines erwiesenen Missstandes und die Koordination der zu
-vollziehenden Massnahmen und legt diese dem Departement zur Genehmigung vor.
-2
+<sup>2</sup> Es schliesst die erforderlichen Versicherungen ab, insbesondere im Rahmen der Haftpflicht.
 
-Art. 11
+<sup>3</sup> Das Spital Wallis erneuert regelmässig oder auf Verlangen des Departements die Studie über den Zustand der vom Kanton zur Verfügung gestellten Infrastrukturen und über die vorzunehmenden Investitionen, um die Gebäulichkeiten zu erhalten. Diese Studie kann vom Kanton subventioniert werden.
 
-Genehmigung der Rechnung und der Verwendung der Ergebnisse
+<sup>4</sup> Unter Vorbehalt besonderer Bestimmungen finanziert das Spital Wallis die Gesamtheit der Kosten für Unterhalt, Umbau und Renovation der vom Kanton zur Verfügung gestellten Infrastrukturen.
 
-Das Spital Wallis unterbreitet dem Staatsrat jährlich seine Rechnung zusammen mit dem detaillierten Bericht der Revisionsstelle zur Genehmigung.
-1
+###### Art. 14 Fakturierung der Zurverfügungstellung der Infrastrukturen an das Spital Wallis
 
-Es unterbreitet dem Departement die Verwendung der Betriebsgewinne
-zur Genehmigung.
-2
+<sup>1</sup> Der Kanton fakturiert die Kosten, die mit den Infrastrukturen verbunden sind, welche dem Spital Wallis zur Verfügung gestellt werden.
 
-4
+<sup>2</sup> Die Berechnung der Kosten, die mit den zur Verfügung gestellten Infrastrukturen (Investitionen) verbunden sind, beruht auf den Bestimmungen des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG) betreffend die Spitalfinanzierung. Die Grundstücke stellt der Kanton kostenlos zur Verfügung.
 
-800.100
-Falls das Geschäftsjahr defizitär ausfällt, schlägt das Spital Wallis dem
-Departement Massnahmen zur Deckung der Betriebsverluste zur Genehmigung vor. Wenn die in die Bilanz übertragenen Verluste drei Prozent des
-jährlichen Betriebsbudgets übersteigen, muss die Überschreitung ab dem
-nächstfolgenden Jahr finanziert werden.
-3
+<sup>3</sup> Der fakturierte Betrag wird von den monatlichen Akontozahlungen abgezogen, die mit der Finanzierung des Spital Wallis durch den Kanton verbunden sind und wird gemäss der budgetären Verfügbarkeit und den Tarifen festgelegt.
 
-4 Zurverfügungstellung der unbeweglichen Infrastrukturen
-Art. 12
+###### Art. 15 Vermietung der zur Verfügung gestellten Infrastrukturen an Dritte
 
-Zurverfügungstellung der Infrastrukturen
+<sup>1</sup> Nach der vorgängigen Bewilligung des Departements ist das Spital Wallis berechtigt, Infrastrukturen an Dritte zu vermieten.
 
-Der Kanton als Eigentümer stellt Spital Wallis die jetzigen oder zukünftigen unbeweglichen Infrastrukturen zur Verfügung, die für seine Tätigkeiten
-nach Artikel 41 GKAI notwendig sind.
-1
+<sup>2</sup> Die Mieteinnahmen werden in die Erfolgsrechnung des Spital Wallis aufgenommen.
 
-Spital Wallis hält dem Departement das Inventar der ihm zur Verfügung
-gestellten Infrastrukturen bereit.
-2
+# 5 Investitionen des Spital Wallis
 
-Art. 13
+###### Art. 16 Investitionsaufwand und Investitionsertrag
 
-Verpflichtungen von Spital Wallis
+<sup>1</sup> Alle Investitionen des Spital Wallis werden in der Bilanz aktiviert.
 
-Spital Wallis sorgt für die Verwaltung, den Unterhalt, den Umbau und die
-Renovierung der vom Kanton zur Verfügung gestellten Infrastrukturen. Im
-Hinblick darauf hält es jährlich die erforderlichen finanziellen Mittel bereit. In
-diesem Rahmen trägt es ganz und ausschliesslich alle Lasten und Verpflichtungen, die dem Eigentümer obliegen. Es handelt als Bauherr für alle
-Arbeiten an den Infrastrukturen, die ihm zur Verfügung gestellt wurden. Die
-Artikel 18 und 19 der vorliegenden Verordnung bleiben vorbehalten.
-1
+<sup>2</sup> Die mit den Investitionen verbundenen Aufwendungen umfassen die Zinsen und Abschreibungen auf den Investitionen, unter Einschluss der Abzahlungs- und Mietgeschäfte, wie sie in der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung vom 3. Juli 2002 (VKL) festgelegt sind. Sie sind grundsätzlich durch einen gleichwertigen Ertrag gedeckt.
 
-Es schliesst die erforderlichen Versicherungen ab, insbesondere im Rahmen der Haftpflicht.
-2
+<sup>3</sup> Der entsprechende Anteil der Vergütung wird zur Deckung des Investitionsaufwandes verwendet.
 
-Das Spital Wallis erneuert regelmässig oder auf Verlangen des Departements die Studie über den Zustand der vom Kanton zur Verfügung gestellten Infrastrukturen und über die vorzunehmenden Investitionen, um die Gebäulichkeiten zu erhalten. Diese Studie kann vom Kanton subventioniert
-werden.
-3
+<sup>4</sup> Wenn der Anteil der Vergütung der mit den Investitionen verbundenen Leistungen die Aufwendungen im Sinne von Absatz 2 übersteigen, kann die Differenz in einem Fonds für Investitionen auf der Passivseite der Bilanz verbucht werden.
 
-Unter Vorbehalt besonderer Bestimmungen finanziert das Spital Wallis die
-Gesamtheit der Kosten für Unterhalt, Umbau und Renovation der vom
-Kanton zur Verfügung gestellten Infrastrukturen.
-4
+###### Art. 17 Strategischer Investitionsplan
 
-5
+<sup>1</sup> Das Spital Wallis unterbreitet dem Staatsrat mindestens alle zwei Jahre seine Vierjahresplanung der Investitionen zur Genehmigung. Dieser strategische Plan, der die Planung des Staatsrates einhalten muss, wird durch technische Berichte ergänzt, die insbesondere die Notwendigkeit der vorzusehenden Investitionen begründen.
 
-800.100
-Art. 14
+<sup>2</sup> Der strategische Plan muss von einem strategischen Investitionsausschuss beurteilt werden, der aus Vertreterinnen und Vertretern von Spital Wallis und des Kantons besteht und er vom Verwaltungsrat genehmigt werden.
 
-Fakturierung der Zurverfügungstellung der Infrastrukturen an
-das Spital Wallis
+<sup>3</sup> Er muss bis zum 30. August jedes geraden Kalenderjahres eingereicht werden.
 
-Der Kanton fakturiert die Kosten, die mit den Infrastrukturen verbunden
-sind, welche dem Spital Wallis zur Verfügung gestellt werden.
-1
+###### Art. 18 Investitionsbudget des Spital Wallis
 
-Die Berechnung der Kosten, die mit den zur Verfügung gestellten Infrastrukturen (Investitionen) verbunden sind, beruht auf den Bestimmungen
-des Bundesgesetzes über die Krankenversicherung vom 18. März 1994
-(KVG) betreffend die Spitalfinanzierung. Die Grundstücke stellt der Kanton
-kostenlos zur Verfügung.
-2
+<sup>1</sup> Das Spital Wallis unterbreitet dem Staatsrat bis zum 30. August ein detailliertes Investitionsbudget für das kommende Jahr zur Genehmigung.
 
-Der fakturierte Betrag wird von den monatlichen Akontozahlungen abgezogen, die mit der Finanzierung des Spital Wallis durch den Kanton verbunden sind und wird gemäss der budgetären Verfügbarkeit und den Tarifen
-festgelegt.
-3
+<sup>2</sup> Das Investitionsbudget achtet auf die Einhaltung der jährlichen Investitionskapazität des Spital Wallis.
 
-Art. 15
+<sup>3</sup> Das Budget beruht auf dem strategischen Investitionsplan. Die Elemente, die vom Plan abweichen, der von der Behörde genehmigt wurde, müssen gerechtfertigt werden.
 
-Vermietung der zur Verfügung gestellten Infrastrukturen an
-Dritte
+<sup>4</sup> Die beträchtlichen Änderungen des Budgets nach Artikel 44 GKAI, das heisst die Investitionen, die durch Ausnahmeereignisse gerechtfertigt sind, die nicht im strategischen Plan genehmigt sind und die einen Gesamtbetrag von mehr als 200'000 Franken ausmachen, werden dem Staatsrat vorgängig zur Genehmigung vorgelegt.
 
-Nach der vorgängigen Bewilligung des Departements ist das Spital Wallis
-berechtigt, Infrastrukturen an Dritte zu vermieten.
-1
+<sup>5</sup> Die kumulierten Investitionen des Jahres dürfen den vom Staatsrat bestimmten Gesamtbetrag nicht überschreiten.
 
-Die Mieteinnahmen werden in die Erfolgsrechnung des Spital Wallis aufgenommen.
-2
+<sup>6</sup> Die Aufträge für Studien zu den unbeweglichen Infrastrukturen, welche die Bewertung, den Umbau, die Renovierung und die Anpassung der Infrastrukturen behandeln, müssen dem Departement vorgängig zur Genehmigung vorgelegt werden.
 
-5 Investitionen des Spital Wallis
-Art. 16
-1
+<sup>7</sup> Das Departement erlässt nötigenfalls die erforderlichen Richtlinien zu den Investitionsbudgets.
 
-Investitionsaufwand und Investitionsertrag
+# 6 Finanzverwaltung
 
-Alle Investitionen des Spital Wallis werden in der Bilanz aktiviert.
+###### Art. 19 Grundsätze der Finanzverwaltung
 
-Die mit den Investitionen verbundenen Aufwendungen umfassen die Zinsen und Abschreibungen auf den Investitionen, unter Einschluss der Abzahlungs- und Mietgeschäfte, wie sie in der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung vom 3. Juli 2002 (VKL) festgelegt sind.
-Sie sind grundsätzlich durch einen gleichwertigen Ertrag gedeckt.
-2
+<sup>1</sup> Der Verwaltungsrat legt die Zuständigkeiten für die Vornahme von Ausgaben und für die Beschaffungen innerhalb des Spital Wallis fest, wobei er die Gesetzgebung über das Beschaffungswesen berücksichtigt.
 
-Der entsprechende Anteil der Vergütung wird zur Deckung des Investitionsaufwandes verwendet.
-3
+<sup>2</sup> Die Delegation wird vom Spital Wallis in Richtlinien formalisiert, welche die Zuständigkeiten für jede Hierarchieebene festlegen, und die insbesondere die allgemeinen Grundsätze des finanziellen Gleichgewichts, der wirtschaftlichen und sinnvollen Verwendung der Gelder sowie der Dringlichkeit präzisieren.
 
-6
+<sup>3</sup> Für die Investitionen können die Verpflichtungen aufgrund von Ausgaben oder Beschaffungen, die eine Million Franken übersteigen, nicht delegiert werden und verbleiben in der Zuständigkeit des Verwaltungsrates.
 
-800.100
-Wenn der Anteil der Vergütung der mit den Investitionen verbundenen
-Leistungen die Aufwendungen im Sinne von Absatz 2 übersteigen, kann die
-Differenz in einem Fonds für Investitionen auf der Passivseite der Bilanz
-verbucht werden.
-4
+###### Art. 20 Laufendes Betriebskapital
 
-Art. 17
+<sup>1</sup> Das Spital Wallis verfolgt die Entwicklung des laufenden Betriebskapitals mit der gebotenen Sorgfalt und erstellt regelmässig einen Liquiditätsplan, den es dem Departement zur Verfügung hält.
 
-Strategischer Investitionsplan
+<sup>2</sup> Das Spital Wallis informiert den Kanton regelmässig und mindestens zweimal pro Jahr über die Entwicklung des laufenden Betriebskapitals.
 
-Das Spital Wallis unterbreitet dem Staatsrat mindestens alle zwei Jahre
-seine Vierjahresplanung der Investitionen zur Genehmigung. Dieser strategische Plan, der die Planung des Staatsrates einhalten muss, wird durch
-technische Berichte ergänzt, die insbesondere die Notwendigkeit der vorzusehenden Investitionen begründen.
-1
+###### Art. 21 Verwaltung der Fonds und der Schenkungen
 
-Der strategische Plan muss von einem strategischen Investitionsausschuss beurteilt werden, der aus Vertreterinnen und Vertretern von Spital
-Wallis und des Kantons besteht und er vom Verwaltungsrat genehmigt werden.
-2
+<sup>1</sup> Alle Fonds und Schenkungen, die sich aus der Tätigkeit des Spital Wallis ergeben, werden in seine Buchhaltung aufgenommen.
 
-Er muss bis zum 30. August jedes geraden Kalenderjahres eingereicht
-werden.
-3
+<sup>2</sup> Das Spital Wallis präzisiert in Richtlinien, zu welchen Bedingungen und nach welchen Modalitäten Fonds geschaffen und finanziert werden können.
 
-Art. 18
+# 7 Schlussbestimmungen
 
-Investitionsbudget des Spital Wallis
+###### Art. 22 Aufhebung
 
-Das Spital Wallis unterbreitet dem Staatsrat bis zum 30. August ein detailliertes Investitionsbudget für das kommende Jahr zur Genehmigung.
-1
+<sup>1</sup> Alle Bestimmungen, die der vorliegenden Verordnung zuwiderlaufen, sind aufgehoben, insbesondere die Verordnung über das Gesundheitsnetz Wallis vom 30. Mai 2012 (VGNW).
 
-Das Investitionsbudget achtet auf die Einhaltung der jährlichen Investitionskapazität des Spital Wallis.
-2
+###### Art. 23 Inkrafttreten
 
-Das Budget beruht auf dem strategischen Investitionsplan. Die Elemente,
-die vom Plan abweichen, der von der Behörde genehmigt wurde, müssen
-gerechtfertigt werden.
-3
+<sup>1</sup> Das Departement wird mit dem Vollzug dieser Verordnung beauftragt, die im Amtsblatt veröffentlicht wird und gleichzeitig mit dem Gesetz über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI) in Kraft tritt.
 
-Die beträchtlichen Änderungen des Budgets nach Artikel 44 GKAI, das
-heisst die Investitionen, die durch Ausnahmeereignisse gerechtfertigt sind,
-die nicht im strategischen Plan genehmigt sind und die einen Gesamtbetrag
-von mehr als 200'000 Franken ausmachen, werden dem Staatsrat vorgängig zur Genehmigung vorgelegt.
-4
+<sup>2</sup> Es erlässt die entsprechenden Richtlinien.
 
-Die kumulierten Investitionen des Jahres dürfen den vom Staatsrat bestimmten Gesamtbetrag nicht überschreiten.
-5
+CSW BO/Abl. 39/2014, 41/2014
 
-Die Aufträge für Studien zu den unbeweglichen Infrastrukturen, welche die
-Bewertung, den Umbau, die Renovierung und die Anpassung der Infrastrukturen behandeln, müssen dem Departement vorgängig zur Genehmigung vorgelegt werden.
-6
+# Änderungstabelle - Nach Beschluss
 
-7
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 01.10.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 39/2014, 41/2014 |
+| 21.03.2018 | 01.01.2018 | Art. 4 Abs. 1 | geändert | BO/Abl. 13/2018 |
 
-800.100
-Das Departement erlässt nötigenfalls die erforderlichen Richtlinien zu den
-Investitionsbudgets.
-7
+# Änderungstabelle - Nach Artikel
 
-6 Finanzverwaltung
-Art. 19
-
-Grundsätze der Finanzverwaltung
-
-Der Verwaltungsrat legt die Zuständigkeiten für die Vornahme von Ausgaben und für die Beschaffungen innerhalb des Spital Wallis fest, wobei er die
-Gesetzgebung über das Beschaffungswesen berücksichtigt.
-1
-
-Die Delegation wird vom Spital Wallis in Richtlinien formalisiert, welche die
-Zuständigkeiten für jede Hierarchieebene festlegen, und die insbesondere
-die allgemeinen Grundsätze des finanziellen Gleichgewichts, der wirtschaftlichen und sinnvollen Verwendung der Gelder sowie der Dringlichkeit präzisieren.
-2
-
-Für die Investitionen können die Verpflichtungen aufgrund von Ausgaben
-oder Beschaffungen, die eine Million Franken übersteigen, nicht delegiert
-werden und verbleiben in der Zuständigkeit des Verwaltungsrates.
-3
-
-Art. 20
-
-Laufendes Betriebskapital
-
-Das Spital Wallis verfolgt die Entwicklung des laufenden Betriebskapitals
-mit der gebotenen Sorgfalt und erstellt regelmässig einen Liquiditätsplan,
-den es dem Departement zur Verfügung hält.
-1
-
-Das Spital Wallis informiert den Kanton regelmässig und mindestens zweimal pro Jahr über die Entwicklung des laufenden Betriebskapitals.
-2
-
-Art. 21
-
-Verwaltung der Fonds und der Schenkungen
-
-Alle Fonds und Schenkungen, die sich aus der Tätigkeit des Spital Wallis
-ergeben, werden in seine Buchhaltung aufgenommen.
-1
-
-Das Spital Wallis präzisiert in Richtlinien, zu welchen Bedingungen und
-nach welchen Modalitäten Fonds geschaffen und finanziert werden können.
-2
-
-8
-
-800.100
-7 Schlussbestimmungen
-Art. 22
-
-Aufhebung
-
-Alle Bestimmungen, die der vorliegenden Verordnung zuwiderlaufen, sind
-aufgehoben, insbesondere die Verordnung über das Gesundheitsnetz Wallis vom 30. Mai 2012 (VGNW).
-1
-
-Art. 23
-
-Inkrafttreten
-
-Das Departement wird mit dem Vollzug dieser Verordnung beauftragt, die
-im Amtsblatt veröffentlicht wird und gleichzeitig mit dem Gesetz über die
-Krankenanstalten und -institutionen vom 13. März 2014 (GKAI) in Kraft tritt.
-1
-
-2
-
-Es erlässt die entsprechenden Richtlinien.
-
-9
-
-800.100
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-01.10.2014
-
-10
-
-Inkrafttreten
-01.01.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 39/2014,
-41/2014
-
-800.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-01.10.2014
-
-Inkrafttreten
-01.01.2015
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 39/2014,
-41/2014
-
-11
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 01.10.2014 | 01.01.2015 | Erstfassung | BO/Abl. 39/2014, 41/2014 |
+| Art. 4 Abs. 1 | 21.03.2018 | 01.01.2018 | geändert | BO/Abl. 13/2018 |
