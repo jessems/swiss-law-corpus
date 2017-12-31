@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.860"
 title: "Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.860/versions/4250/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.860/versions/4302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3076"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel
 
-Vom 9. November 1993 (Stand 1. April 2010)
+Vom 9. November 1993 (Stand 1. Januar 2018)
 
 Die Regierungsräte der Kantone Basel-Stadt und Basel-Landschaft,
 
@@ -25,7 +25,7 @@ beschliessen:
 
 <sup>1</sup> Die Gebühren für die Dienstleistungen der amtlichen Verkehrsexperten werden nach dem zeitlichen Aufwand festgesetzt. Der Ansatz pro Zeiteinheit à 20 Minuten beträgt:
 
-- a) Für Fahrzeugprüfungen und technische Expertisen
+- a) \* Für Fahrzeugprüfungen und technische Expertisen
 - b) Für Prüfungen der Motorfahrräder
 - c) \* Für praktische Führerprüfungen und alle übrigen Dienstleistungen, soweit diese Vereinbarung nichts anderes bestimmt
 
@@ -142,12 +142,14 @@ KB 17.11.1993
 | 18.05.2004 | 01.06.2004 | § 4 Abs. 1, lit. b) | geändert | - |
 | 14.12.2004 | 01.01.2005 | § 7 Abs. 2 | eingefügt | - |
 | 16.03.2010 | 01.04.2010 | § 3 Abs. 1, lit. c) | eingefügt | - |
+| 28.11.2017 | 01.01.2018 | § 1 Abs. 1, lit. a) | geändert | KB 13.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.11.1993 | 01.01.1994 | Erstfassung | KB 17.11.1993 |
+| § 1 Abs. 1, lit. a) | 28.11.2017 | 01.01.2018 | geändert | KB 13.12.2017 |
 | § 1 Abs. 1, lit. c) | 18.05.2004 | 01.06.2004 | geändert | - |
 | § 3 Abs. 1, lit. a) | 18.05.2004 | 01.06.2004 | geändert | - |
 | § 3 Abs. 1, lit. b) | 18.05.2004 | 01.06.2004 | geändert | - |
