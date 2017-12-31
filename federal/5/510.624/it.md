@@ -5,510 +5,246 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Ordinanza del 21 maggio 2008 sulla geologia nazionale (OGN)"
 short: "OGN"
 lang: "it"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20130901-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-391-20180101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulla geologia nazionale
-
 510.624
+
+Ordinanza<br>sulla geologia nazionale
 
 (OGN)
-del 21 maggio 2008 (Stato 1° settembre 2013)
+
+del 21 maggio 2008 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 5, 6, 9 capoverso 2, 12 capoverso 2, 15 capoverso 3, 19 capoverso 1,
-26 e 27 capoverso 3 della legge federale del 5 ottobre 20071 sulla geoinformazione
-(LGI);
-visto l’articolo 13 capoverso 3 della legge federale del 21 giugno 19912
-sulla sistemazione dei corsi d’acqua;
-visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 20033
-sull’energia nucleare;
-visto l’articolo 52 capoverso 2 numero 1 della legge del 4 ottobre 19634
-sugli impianti di trasporto in condotta;
-visto l’articolo 57 capoverso 4 della legge federale del 24 gennaio 19915
-sulla protezione delle acque,
+
+visti gli articoli 5, 6, 9 capoverso 2, 12 capoverso 2, 15 capoverso 3, 19 capoverso 1, 26 e 27 capoverso 3 della legge federale del 5 ottobre 2007[^1] sulla geoinformazione (LGI);<br>visto l’articolo 13 capoverso 3 della legge federale del 21 giugno 1991[^2]<br>sulla sistemazione dei corsi d’acqua;<br>visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 2003[^3] <br>sull’energia nucleare;<br>visto l’articolo 52 capoverso 2 numero 1 della legge del 4 ottobre 1963[^4]<br>sugli impianti di trasporto in condotta;<br>visto l’articolo 57 capoverso 4 della legge federale del 24 gennaio 1991[^5]<br>sulla protezione delle acque,
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto e campo d’applicazione
+###### Art. 1 Oggetto e campo d’applicazione
 
-1 La presente ordinanza disciplina i compiti e le attività della Confederazione nel
+<sup>1</sup> La presente ordinanza disciplina i compiti e le attività della Confederazione nel campo della geologia nazionale.
 
-campo della geologia nazionale.
-2 Sono fatte salve le disposizioni particolari del diritto federale concernenti la siste-
+<sup>2</sup> Sono fatte salve le disposizioni particolari del diritto federale concernenti la sistemazione dei corsi d’acqua, la protezione delle acque e l’energia nucleare.
 
-mazione dei corsi d’acqua, la protezione delle acque e l’energia nucleare.
-3 Salvo disposizioni particolari della presente ordinanza, si applica l’ordinanza del
+<sup>3</sup> Salvo disposizioni particolari della presente ordinanza, si applica l’ordinanza del 21 maggio 2008[^6] sulla geoinformazione (OGI).
 
-21 maggio 20086 sulla geoinformazione (OGI).
-
-RU 2008 2849
-1
-RS 510.62
-2
-RS 721.100
-3
-RS 732.1
-4
-RS 746.1
-5
-RS 814.20
-6
-RS 510.620
-
-1
-
-510.624
-Art. 2
-
-Organizzazione e amministrazione
-
-Definizioni
+###### Art. 2 Definizioni
 
 Ai sensi della presente ordinanza si intendono per:
-a.
 
-informazioni geologiche: i dati e le informazioni sul substrato geologico,
-segnatamente sulla struttura, la natura e le proprietà, l’utilizzazione precedente e attuale, il valore economico, sociale e scientifico, nonché i processi
-geologici passati, presenti e potenziali;
+- a. *informazioni geologiche:* i dati e le informazioni sul substrato geologico, segnatamente sulla struttura, la natura e le proprietà, l’utilizzazione precedente e attuale, il valore economico, sociale e scientifico, nonché i processi geologici passati, presenti e potenziali;
+- b. *substrato geologico:* la parte della terra, con i suoi componenti (segnatamente le rocce e le terre, i minerali metalliferi, i minerali, il petrolio, il gas naturale, la falda freatica, il calore geotermico), che la superficie terrestre separa dall’atmosfera e dalle acque di superficie;
+- c. *processi geologici:* le modifiche del substrato geologico, segnatamente l’alterazione meteorica, l’erosione, la sedimentazione, i movimenti di massa o i terremoti;
+- d. *utilizzazione del substrato geologico:* gli interventi nel substrato geologico, segnatamente le costruzioni di ogni genere, le opere sotterranee, l’esecuzione di sondaggi, l’estrazione di materie prime minerali, gli spostamenti di materiale, l’immagazzinamento di sostanze, le modifiche del livello, delle linee di scorrimento, della portata e della temperatura della falda freatica, nonché gli influssi sul campo geotermico terrestre;
+- e.[^7] *dati geologici primari:* dati nel senso di misurazioni o descrizioni dirette, rilievi, documentazione delle proprietà geologiche, in particolare segnali e valori misurati non processati, descrizioni litologiche e geotecniche delle carote e detriti di perforazione, cartografia degli affioramenti, analisi di laboratorio;
+- f.[^8] *dati geologici primari processati:*dati geologici primari elaborati in vista di un’interpretazione, in particolare dati geofisici processati, profili di perforazione;
+- g.[^9] *dati geologici e informazioni secondari:* dati e informazioni geologici ricavati dall’interpretazione di dati geologici primari o di dati geologici primari processati, in particolare interpretazione di dati geofisici, carte geologiche, sezioni geologiche, modelli geologici.
 
-b.
+# Sezione 2: Compiti della geologia nazionale
 
-substrato geologico: la parte della terra, con i suoi componenti (segnatamente le rocce e le terre, i minerali metalliferi, i minerali, il petrolio, il gas naturale, la falda freatica, il calore geotermico), che la superficie terrestre separa
-dall’atmosfera e dalle acque di superficie;
+###### Art. 3 Obiettivi della geologia nazionale
 
-c.
+<sup>1</sup>
 
-processi geologici: le modifiche del substrato geologico, segnatamente
-l’alterazione meteorica, l’erosione, la sedimentazione, i movimenti di massa
-o i terremoti;
+I servizi specializzati in materia di geologia nazionale mettono a disposizione degli altri servizi della Confederazione, dei servizi specializzati dei Cantoni e di terzi informazioni geologiche in vista:
 
-d.
+- a. dell’utilizzazione sostenibile del substrato geologico;
+- b. della considerazione delle condizioni geologiche nelle procedure di pianificazione, concessione e autorizzazione;
+- c. della prevenzione degli effetti nocivi o molesti di processi geologici su persone e beni.
 
-utilizzazione del substrato geologico: gli interventi nel substrato geologico,
-segnatamente le costruzioni di ogni genere, le opere sotterranee, l’esecuzione di sondaggi, l’estrazione di materie prime minerali, gli spostamenti di
-materiale, l’immagazzinamento di sostanze, le modifiche del livello, delle
-linee di scorrimento, della portata e della temperatura della falda freatica,
-nonché gli influssi sul campo geotermico terrestre.
+<sup>2</sup> I servizi specializzati in materia di geologia nazionale informano il pubblico sulle loro attività e sui loro compiti.
 
-Sezione 2: Compiti della geologia nazionale
-Art. 3
+###### Art. 4 Rilevamento geologico nazionale
 
-Obiettivi della geologia nazionale
+<sup>1</sup>
 
-1 I servizi specializzati in materia di geologia nazionale mettono a disposizione degli
+Il rilevamento geologico nazionale comprende:
 
-altri servizi della Confederazione, dei servizi specializzati dei Cantoni e di terzi
-informazioni geologiche in vista:
-a.
+- a. l’acquisizione di informazioni geologiche mediante rilevamenti propri e l’utilizzazione dei rilevamenti di terzi;
+- b. la selezione e la catalogazione di informazioni geologiche;
+- c. l’analisi scientifica di informazioni geologiche.
 
-dell’utilizzazione sostenibile del substrato geologico;
+<sup>2</sup> Il rilevamento, l’aggiornamento e la gestione delle informazioni avvengono secondo principi unitari.
 
-b.
-
-della considerazione delle condizioni geologiche nelle procedure di pianificazione, concessione e autorizzazione;
-
-c.
-
-della prevenzione degli effetti nocivi o molesti di processi geologici su persone e beni.
-
-2 I servizi specializzati in materia di geologia nazionale informano il pubblico sulle
-
-loro attività e sui loro compiti.
-Art. 4
-
-Rilevamento geologico nazionale
-
-1 Il rilevamento geologico nazionale comprende:
-
-2
-
-a.
-
-l’acquisizione di informazioni geologiche mediante rilevamenti propri e
-l’utilizzazione dei rilevamenti di terzi;
-
-b.
-
-la selezione e la catalogazione di informazioni geologiche;
-
-c.
-
-l’analisi scientifica di informazioni geologiche.
-
-Geologia nazionale
-
-510.624
-
-2 Il rilevamento, l’aggiornamento e la gestione delle informazioni avvengono secon-
-
-do principi unitari.
-Art. 5
-
-Dati e informazioni geologici di interesse nazionale
+###### Art. 5 Dati e informazioni geologici di interesse nazionale
 
 La geologia nazionale prepara i dati e le informazioni geologici di interesse nazionale seguenti:
-a.
 
-dati di base per l’utilizzazione sostenibile del substrato geologico e lo sviluppo territoriale della Svizzera;
+- a. dati di base per l’utilizzazione sostenibile del substrato geologico e lo sviluppo territoriale della Svizzera;
+- b. presenza e natura delle falde freatiche;
+- c. condizioni geologiche nell’ambito di infrastrutture d’interesse nazionale esistenti o pianificate (per es. collegamenti principali per il traffico ferroviario e stradale, cavi sotterranei, condotte per il trasporto di petrolio e gas, grandi centrali elettriche, centri delle agglomerazioni);
+- d. presenza e natura delle formazioni rocciose idonee per l’immagazzinamento di sostanze e rifiuti;
+- e. giacimenti di materie prime minerali (segnatamente rocce e terre, metalli, petrolio e gas naturale);
+- f. basi per l’estrazione di energia geotermica;
+- g. basi per la determinazione dei pericoli e dei rischi per le persone, i beni, l’ambiente e il territorio risultanti da processi geologici o dall’utilizzazione del substrato geologico.
 
-b.
+###### Art. 6 Consulenza e assistenza alle autorità federali
 
-presenza e natura delle falde freatiche;
+<sup>1</sup> I servizi specializzati in materia di geologia nazionale forniscono consulenza e assistenza nelle questioni geologiche all’Amministrazione federale e a terzi ai quali sono delegati compiti della Confederazione.
 
-c.
+<sup>2</sup> Accompagnano le indagini geologiche relative a progetti dell’Amministrazione federale.
 
-condizioni geologiche nell’ambito di infrastrutture d’interesse nazionale esistenti o pianificate (per es. collegamenti principali per il traffico ferroviario e
-stradale, cavi sotterranei, condotte per il trasporto di petrolio e gas, grandi
-centrali elettriche, centri delle agglomerazioni);
+<sup>3</sup> Su richiesta, forniscono consulenza agli organi dell’Assemblea federale e ai tribunali federali.
 
-d.
+###### Art. 7 Ricerca
 
-presenza e natura delle formazioni rocciose idonee per l’immagazzinamento
-di sostanze e rifiuti;
+<sup>1</sup> I servizi specializzati in materia di geologia nazionale possono partecipare a progetti di ricerca nazionali e internazionali.
 
-e.
+<sup>2</sup> Il competente servizio specializzato in materia di geologia nazionale dirige e gestisce il laboratorio sotterraneo del Mont Terri.[^10]
 
-giacimenti di materie prime minerali (segnatamente rocce e terre, metalli,
-petrolio e gas naturale);
+###### Art. 8 Archiviazione
 
-f.
+<sup>1</sup>
 
-basi per l’estrazione di energia geotermica;
+I servizi specializzati in materia di geologia nazionale archiviano segnatamente:
 
-g.
+- a. dati e informazioni rilevati o analizzati sulla base del diritto federale;
+- b. dati e informazioni loro comunicati sulla base del diritto federale;
+- c. dati del substrato geologico accessibili soltanto temporaneamente (affioramenti) che presentano un interesse nazionale o un elevato interesse scientifico;
+- d. campioni di roccia e carotaggi.
 
-basi per la determinazione dei pericoli e dei rischi per le persone, i beni,
-l’ambiente e il territorio risultanti da processi geologici o dall’utilizzazione
-del substrato geologico.
+<sup>2</sup> I Cantoni possono delegare l’archiviazione delle loro informazioni geologiche al competente servizio specializzato in materia di geologia nazionale concludendo un contratto di diritto pubblico.
 
-Art. 6
+###### Art. 9 Servizio d’informazione geologica
 
-Consulenza e assistenza alle autorità federali
+<sup>1</sup> L’Ufficio federale di topografia gestisce il servizio d’informazione geologica della Confederazione.
 
-1 I servizi specializzati in materia di geologia nazionale forniscono consulenza e
+<sup>2</sup> Rende accessibili i dati e le informazioni geologici mediante geoservizi.
 
-assistenza nelle questioni geologiche all’Amministrazione federale e a terzi ai quali
-sono delegati compiti della Confederazione.
-2 Accompagnano le indagini geologiche relative a progetti dell’Amministrazione
+###### Art. 10 Prestazioni ufficiali
 
-federale.
-3 Su richiesta, forniscono consulenza agli organi dell’Assemblea federale e ai tribu-
+<sup>1</sup>
 
-nali federali.
-Art. 7
+Le prestazioni ufficiali dei servizi specializzati in materia di geologia nazionale sono:
 
-Ricerca
+- a. gli atlanti e le carte nazionali giusta l’articolo 23 dell’ordinanza del 21 maggio 2008[^11] sulla misurazione nazionale;
+- b. le carte generali e speciali geologiche, geofisiche, geochimiche, geotecniche e idrogeologiche;
+- c. le carte delle materie prime (situazione e flussi delle materie prime);
+- d. le carte del potenziale geotermico della Svizzera;
+- e. le carte tematiche generali e speciali relative ai processi geologici e geomorfologici;
+- f. le carte d’idoneità in materia di immagazzinamento di sostanze e rifiuti;
+- g. i commenti alle carte tematiche;
+- h. i rapporti geologici.
 
-1 I servizi specializzati in materia di geologia nazionale possono partecipare a pro-
+<sup>2</sup> Le prestazioni sono fornite in forma digitale o analogica conformemente alle possibilità tecniche e finanziarie, nonché alle esigenze degli utenti.
 
-getti di ricerca nazionali e internazionali.
-2 Il
+# Sezione 3: Prestazioni commerciali
 
-competente servizio specializzato in materia di geologia nazionale dirige e
-gestisce il laboratorio sotterraneo del Mont Terri.7
+###### Art. 11 Principio
 
-7
+<sup>1</sup>
 
-Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 1° set. 2013 (RU 2013 2317).
+I servizi specializzati in materia di geologia nazionale possono fornire le prestazioni commerciali seguenti:
 
-3
+- a. eseguire mandati di altri servizi dell’Amministrazione federale e di terzi nel campo della geologia e dell’idrogeologia;
+- b. eseguire lavori di cooperazione allo sviluppo nel campo della geologia e dell’idrogeologia;
+- c. offrire dati e informazioni geologici della geologia nazionale in forma particolare.
 
-510.624
-Art. 8
+<sup>2</sup> Nell’ambito della fornitura di tali prestazioni, i servizi specializzati in materia di geologia nazionale possono collaborare con terzi.
 
-Organizzazione e amministrazione
+###### Art. 12 Base di calcolo per le prestazioni commerciali
 
-Archiviazione
+Per i calcoli relativi alle proprie prestazioni commerciali, l’Ufficio federale di topografia si basa sulle tariffe che applica agli offerenti privati per un’utilizzazione commerciale.
 
-1 I servizi specializzati in materia di geologia nazionale archiviano segnatamente:
+# Sezione 4: Accesso e utilizzazione
 
-a.
+###### Art. 13 Accesso e utilizzazione da parte di terzi
 
-dati e informazioni rilevati o analizzati sulla base del diritto federale;
+<sup>1</sup> Gli articoli 20–33 OGI[^12] si applicano per analogia all’accesso e all’utilizzazione di dati e informazioni geologici della Confederazione.
 
-b.
+<sup>2</sup>
 
-dati e informazioni loro comunicati sulla base del diritto federale;
+Le informazioni geologiche sono attribuite ai livelli di autorizzazione all’accesso secondo l’articolo 21 OGI nel modo seguente:
 
-c.
+- a. dati e informazioni geologici rilevati da terzi e comunicati al servizio specializzato in materia di geologia nazionale sulla base di obblighi di diritto federale: livello di autorizzazione all’accesso B;
+- a<sup>bis</sup>.[^13] i dati geologici primari, i dati geologici primari processati così come i dati tecnici direttamente accessori e i metadati rilevati da terzi e comunicati al servizio specializzato in materia di geologia nazionale in base alla regolamentazione concernente i contributi per l’esplorazione geotermica e le garanzie per la geotermia dell’ordinanza del 1° novembre 2017[^14] sull’energia o in base alla regolamentazione concernente l’impiego diretto della geotermia per la produzione di calore dell’ordinanza del 30 novembre 2012[^15] sul CO<sub>2</sub>: livello di autorizzazione all’accesso A;
+- b. tutti i dati e tutte le informazioni geologici rimanenti: livello di autorizzazione all’accesso A.
 
-dati del substrato geologico accessibili soltanto temporaneamente (affioramenti) che presentano un interesse nazionale o un elevato interesse scientifico;
+<sup>3</sup> I servizi specializzati della Confederazione competenti in materia di geologia nazionale decidono in merito all’accesso e all’utilizzazione.
 
-d.
+# Sezione 5: Organizzazione
 
-campioni di roccia e carotaggi.
+###### Art. 14[^16] Commissione federale di geologia
 
-2 I Cantoni possono delegare l’archiviazione delle loro informazioni geologiche al
+<sup>1</sup> Il Consiglio federale istituisce la Commissione federale di geologia (CFG) su proposta congiunta del Dipartimento federale della difesa, della protezione della popolazione e dello sport e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni. Si tratta di una commissione consultiva secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^17] sull’organizzazione del Governo e dell’Amministrazione.
 
-competente servizio specializzato in materia di geologia nazionale concludendo un
-contratto di diritto pubblico.
-Art. 9
+<sup>2</sup> La CFG fornisce consulenza al Consiglio federale e all’Amministrazione federale nelle questioni geologiche.
 
-Servizio d’informazione geologica
+<sup>3</sup> Il Consiglio federale stabilisce i suoi compiti in dettaglio nella decisione istitutiva.
 
-1 L’Ufficio federale di topografia gestisce il servizio d’informazione geologica della
+###### Art. 15 Organo di coordinamento
 
-Confederazione.
-2 Rende accessibili i dati e le informazioni geologici mediante geoservizi.
+<sup>1</sup> Per il coordinamento nell’ambito della geologia nazionale è istituito un organo di coordinamento giusta l’articolo 55 della legge del 21 marzo 1997[^18] sull’organizzazione del Governo e dell’Amministrazione (LOGA).
 
-Art. 10
+<sup>2</sup>
 
-Prestazioni ufficiali
+Tale organo ha i compiti seguenti:
 
-1 Le prestazioni ufficiali dei servizi specializzati in materia di geologia nazionale
+- a. coordina le indagini geologiche nazionali tra i servizi specializzati in materia di geologia nazionale, i rimanenti servizi della Confederazione, i servizi specializzati dei Cantoni, le scuole superiori e le associazioni professionali;
+- b. coordina le indagini geologiche della Confederazione e le sue attività di monitoraggio del substrato geologico;
+- c. sviluppa strategie della Confederazione;
+- d. partecipa allo sviluppo di norme tecniche e della geoinformazione;
+- e. pianifica e coordina la ricerca della Confederazione.
 
-sono:
-a.
+<sup>3</sup> Ha il diritto di impartire istruzioni ai servizi della Confederazione.
 
-gli atlanti e le carte nazionali giusta l’articolo 23 dell’ordinanza del 21 maggio 20088 sulla misurazione nazionale;
+<sup>4</sup> Comprende rappresentanti dell’Ufficio federale di topografia, dell’Ufficio federale dell’energia, dell’Ufficio federale dell’ambiente, dell’Ufficio federale dei trasporti, dell’Ufficio federale delle strade e dell’Ufficio federale dell’agricoltura.
 
-b.
+<sup>5</sup> Sotto il profilo amministrativo, è aggregato all’Ufficio federale di topografia.
 
-le carte generali e speciali geologiche, geofisiche, geochimiche, geotecniche
-e idrogeologiche;
+###### Art. 16 Servizi specializzati in materia di geologia nazionale
 
-c.
+<sup>1</sup> L’Ufficio federale di topografia è il servizio specializzato della Confederazione in materia di geologia nazionale.
 
-le carte delle materie prime (situazione e flussi delle materie prime);
+<sup>2</sup> L’Ufficio federale dell’ambiente è il servizio specializzato competente per i compiti idrogeologici della geologia nazionale.
 
-d.
+###### Art. 17 Partecipazione del servizio specializzato
 
-le carte del potenziale geotermico della Svizzera;
+Se un progetto di un servizio della Confederazione riguarda il substrato geologico, in occasione dell’accentramento delle procedure decisionali giusta l’articolo 62*a* LOGA[^19] tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
 
-e.
+###### Art. 18 Partecipazione dei Cantoni
 
-le carte tematiche generali e speciali relative ai processi geologici e geomorfologici;
+<sup>1</sup> Il competente servizio specializzato in materia di geologia nazionale garantisce la partecipazione dei Cantoni nel campo della geologia nazionale.
 
-f.
+<sup>2</sup> Può partecipare a conferenze specialistiche intercantonali o convocare conferenze specialistiche proprie.
 
-le carte d’idoneità in materia di immagazzinamento di sostanze e rifiuti;
+###### Art. 19 Collaborazione internazionale
 
-g.
+Il competente servizio specializzato in materia di geologia nazionale rappresenta la Svizzera negli organi specializzati internazionali e nelle conferenze specialistiche internazionali.
 
-i commenti alle carte tematiche;
+# Sezione 6: Disposizioni finali
 
-h.
+###### Art. 20 Disposizione transitoria
 
-i rapporti geologici.
+Fino all’entrata in vigore di un nuovo disciplinamento in materia di emolumenti per le geoinformazioni, ma al più tardi fino al 31 dicembre 2009, gli emolumenti per le prestazioni della geologia nazionale sono calcolati conformemente alle disposizioni dell’ordinanza del 3 luglio 2001[^20] sugli emolumenti dell’Ufficio federale delle acque e della geologia, nonché ai listini dei prezzi emanati su tale base dall’Ufficio federale di topografia e vigenti al momento dell’entrata in vigore della presente ordinanza.
 
-2 Le
-
-prestazioni sono fornite in forma digitale o analogica conformemente alle
-possibilità tecniche e finanziarie, nonché alle esigenze degli utenti.
-
-8
-
-4
-
-RS 510.626
-
-Geologia nazionale
-
-510.624
-
-Sezione 3: Prestazioni commerciali
-Art. 11
-
-Principio
-
-1 I servizi specializzati in materia di geologia nazionale possono fornire le prestazio-
-
-ni commerciali seguenti:
-a.
-
-eseguire mandati di altri servizi dell’Amministrazione federale e di terzi nel
-campo della geologia e dell’idrogeologia;
-
-b.
-
-eseguire lavori di cooperazione allo sviluppo nel campo della geologia e
-dell’idrogeologia;
-
-c.
-
-offrire dati e informazioni geologici della geologia nazionale in forma particolare.
-
-2 Nell’ambito della fornitura di tali prestazioni, i servizi specializzati in materia di
-
-geologia nazionale possono collaborare con terzi.
-Art. 12
-
-Base di calcolo per le prestazioni commerciali
-
-Per i calcoli relativi alle proprie prestazioni commerciali, l’Ufficio federale di topografia si basa sulle tariffe che applica agli offerenti privati per un’utilizzazione
-commerciale.
-
-Sezione 4: Accesso e utilizzazione
-Art. 13
-
-Accesso e utilizzazione da parte di terzi
-
-1 Gli articoli 20–33 OGI9 si applicano per analogia all’accesso e all’utilizzazione di
-
-dati e informazioni geologici della Confederazione.
-2 Le informazioni geologiche sono attribuite ai livelli di autorizzazione all’accesso
-
-secondo l’articolo 21 OGI nel modo seguente:
-a.
-
-dati e informazioni geologici rilevati da terzi e comunicati al servizio specializzato in materia di geologia nazionale sulla base di obblighi di diritto federale: livello di autorizzazione all’accesso B;
-
-b.
-
-tutti i dati e tutte le informazioni geologici rimanenti: livello di autorizzazione all’accesso A.
-
-3I
-
-servizi specializzati della Confederazione competenti in materia di geologia
-nazionale decidono in merito all’accesso e all’utilizzazione.
-
-9
-
-RS 510.620
-
-5
-
-510.624
-
-Organizzazione e amministrazione
-
-Sezione 5: Organizzazione
-Art. 1410
-
-Commissione federale di geologia
-
-1 Il Consiglio federale istituisce la Commissione federale di geologia (CFG) su
-
-proposta congiunta del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport e del Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni. Si tratta di una commissione consultiva secondo
-l’articolo 8a capoverso 2 dell’ordinanza del 25 novembre 199811 sull’organizzazione
-del Governo e dell’Amministrazione.
-2 La CFG fornisce consulenza al Consiglio federale e all’Amministrazione federale
-
-nelle questioni geologiche.
-3 Il Consiglio federale stabilisce i suoi compiti in dettaglio nella decisione istitutiva.
-
-Art. 15
-
-Organo di coordinamento
-
-1 Per il coordinamento nell’ambito della geologia nazionale è istituito un organo di
-
-coordinamento giusta l’articolo 55 della legge del 21 marzo 199712 sull’organizzazione del Governo e dell’Amministrazione (LOGA).
-2 Tale organo ha i compiti seguenti:
-
-a.
-
-coordina le indagini geologiche nazionali tra i servizi specializzati in materia
-di geologia nazionale, i rimanenti servizi della Confederazione, i servizi specializzati dei Cantoni, le scuole superiori e le associazioni professionali;
-
-b.
-
-coordina le indagini geologiche della Confederazione e le sue attività di
-monitoraggio del substrato geologico;
-
-c.
-
-sviluppa strategie della Confederazione;
-
-d.
-
-partecipa allo sviluppo di norme tecniche e della geoinformazione;
-
-e.
-
-pianifica e coordina la ricerca della Confederazione.
-
-3 Ha il diritto di impartire istruzioni ai servizi della Confederazione.
-4 Comprende rappresentanti dell’Ufficio federale di topografia, dell’Ufficio federale
-
-dell’energia, dell’Ufficio federale dell’ambiente, dell’Ufficio federale dei trasporti,
-dell’Ufficio federale delle strade e dell’Ufficio federale dell’agricoltura.
-5 Sotto il profilo amministrativo, è aggregato all’Ufficio federale di topografia.
-
-Art. 16
-
-Servizi specializzati in materia di geologia nazionale
-
-1 L’Ufficio federale di topografia è il servizio specializzato della Confederazione in
-
-materia di geologia nazionale.
-
-10
-11
-12
-
-6
-
-Nuovo testo giusta il n. I 4.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-RS 172.010.1
-RS 172.010
-
-Geologia nazionale
-
-510.624
-
-2 L’Ufficio federale dell’ambiente è il servizio specializzato competente per i compi-
-
-ti idrogeologici della geologia nazionale.
-Art. 17
-
-Partecipazione del servizio specializzato
-
-Se un progetto di un servizio della Confederazione riguarda il substrato geologico, in
-occasione dell’accentramento delle procedure decisionali giusta l’articolo 62a
-LOGA13 tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
-Art. 18
-
-Partecipazione dei Cantoni
-
-1 Il competente servizio specializzato in materia di geologia nazionale garantisce la
-
-partecipazione dei Cantoni nel campo della geologia nazionale.
-2 Può partecipare a conferenze specialistiche intercantonali o convocare conferenze
-
-specialistiche proprie.
-Art. 19
-
-Collaborazione internazionale
-
-Il competente servizio specializzato in materia di geologia nazionale rappresenta la
-Svizzera negli organi specializzati internazionali e nelle conferenze specialistiche
-internazionali.
-
-Sezione 6: Disposizioni finali
-Art. 20
-
-Disposizione transitoria
-
-Fino all’entrata in vigore di un nuovo disciplinamento in materia di emolumenti per
-le geoinformazioni, ma al più tardi fino al 31 dicembre 2009, gli emolumenti per le
-prestazioni della geologia nazionale sono calcolati conformemente alle disposizioni
-dell’ordinanza del 3 luglio 200114 sugli emolumenti dell’Ufficio federale delle acque
-e della geologia, nonché ai listini dei prezzi emanati su tale base dall’Ufficio federale di topografia e vigenti al momento dell’entrata in vigore della presente ordinanza.
-Art. 21
-
-Entrata in vigore
+###### Art. 21 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
-13
-14
-
-RS 172.010
-[RU 2001 2133, 2003 3677, 2006 4705 n. II 58 4889 all. 2 n. 1. RU 2009 6189 n. II 5]
-
-7
-
-510.624
-
-8
-
-Organizzazione e amministrazione
+[^1]: RS 510.62
+[^2]: RS 721.100
+[^3]: RS 732.1
+[^4]: RS 746.1
+[^5]: RS 814.20
+[^6]: RS 510.620
+[^7]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6745).
+[^8]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6745).
+[^9]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6745).
+[^10]: Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 1° set. 2013 (RU 2013 2317).
+[^11]: RS 510.626
+[^12]: RS 510.620
+[^13]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6745).
+[^14]: RS 730.01
+[^15]: RS 641.711
+[^16]: Nuovo testo giusta il n. I 4.4 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^17]: RS 172.010.1
+[^18]: RS 172.010
+[^19]: RS 172.010
+[^20]: [RU 2001 2133, 2003 3677, 2006 4705 n. II 58 4889 all. 2 n. 1. RU 2009 6189 n. II 5]
