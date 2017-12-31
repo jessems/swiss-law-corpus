@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.221"
 title: "Verordnung über die Gebühren im Strassenverkehr"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/1492/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/1776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20262"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren im Strassenverkehr
 
-Vom 13. Dezember 2005 (Stand 1. Januar 2016)
+Vom 13. Dezember 2005 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -93,7 +93,7 @@ beschliesst:
 - 5.16. Waaggebühren: Fr. 20.–
 - 5.17. Kilometerentschädigung (Expertisen etc.) Fr. 1.50
 - 5.18. Abtretung von Kontrollschildern bzw. Gebühr bei Verweigerung: Fr. 150.– bis Fr. 400.–
-- 5.19. Gebührenfrei ist die Übertragung der Kontrollschilder im Todesfall auf den/die überlebende/n Ehe- rsp. registrierte/n Partner/in, auf die Kinder oder auf die Eltern der verstorbenen Person
+- 5.19. \* …
 - 5.20. Mitteilung Aussetzen der Haftpflichtversicherung: Fr. 35.–
 - 5.21. Übrige, nicht ausdrücklich erwähnte Verfügungen und Dienstleistungen aller Art: Fr. 50.– bis Fr. 400.–
 - 5.22. \* Rückzug eines Betreibungsbegehrens: Fr. 30.–
@@ -237,6 +237,7 @@ GS 28, 571
 | 06.11.2012 | 01.01.2013 | Ziff. 11 Abs. 1, 11.3. | aufgehoben | GS 31, 667 |
 | 06.11.2012 | 01.01.2013 | Ziff. 11 Abs. 1, 11.4. | aufgehoben | GS 31, 667 |
 | 25.08.2015 | 01.01.2016 | Ziff. 6 Abs. 1, 6.1., b) | geändert | GS 2015/055 |
+| 12.12.2017 | 01.01.2018 | Ziff. 5 Abs. 1, 5.19. | aufgehoben | GS 2017/078 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -255,6 +256,7 @@ GS 28, 571
 | Ziff. 4 Abs. 1, 4.5., a) | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
 | Ziff. 4 Abs. 1, 4.5., b) | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
 | Ziff. 5 Abs. 1, 5.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 5 Abs. 1, 5.19. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017/078 |
 | Ziff. 5 Abs. 1, 5.22. | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
 | Ziff. 6 Abs. 1, 6.1., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 6 Abs. 1, 6.1., b) | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
