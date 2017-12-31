@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/56519/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/56520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -20,21 +20,25 @@ des automobiles et de la navigation
 
 Etat au
 er
-1 janvier 2016
+1 janvier 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
 vu la loi d'introduction des prescriptions fédérales sur la circulation routière, du
-1er octobre 19682);
-vu la loi fédérale sur la navigation intérieure (LNI), du 3 octobre 19753);
+1er octobre 1968;
+vu la loi fédérale sur la navigation intérieure (LNI), du 3 octobre 19752);
 vu la loi d'introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 19864);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
-arrête:
+intérieure, du 14 octobre 19863);
+vu la loi sur le service cantonal des automobiles et de la navigation (LSCAN),
+du 24 juin 20084);
+sur la proposition du conseiller d'État, chef du Département du développement
+territorial et de l'environnement,
+arrête :
 
 Article premier5) Le service cantonal des automobiles et de la navigation
 perçoit les émoluments suivants:
+Fr.
+
 1.
 
 Demande pour l'obtention d'un permis de conduire
@@ -42,24 +46,21 @@ Demande pour l'obtention d'un permis de conduire
 1.1.
 
 Etude de la demande
-- toutes catégories ..........................................................................
+30.- toutes catégories ..........................................................................
 Examen théorique de base des catégories,
 sous-catégories et catégories spéciales
 - A-A1-B-B1-F-G ................................................................
-Etablissement du permis d'élève, duplicata, changement
+40.Etablissement du permis d'élève, duplicata, changement
 de nom
-- toutes catégories .............................................................
+40.- toutes catégories .............................................................
 Examen théorique complémentaire
 - catégories C-C1-D-D1-TPP .............................................
-Examen théorique assisté des catégories
+40.Examen théorique assisté des catégories
 - toutes catégories, sauf M .................................................
-- M .....................................................................................
-Examen pratique, catégories
+120.- M .....................................................................................
+70.Examen pratique, catégories
 -A
-- A1-M................................................................................
-- B-B1-BE-D1-F-G-TPP .....................................................
-- C-CE-C1-C1E-D1-D1E ....................................................
-- D-Trolleybus ....................................................................
+100.-
 
 1.2.
 
@@ -70,40 +71,37 @@ Examen pratique, catégories
 
 1.6.
 
-Fr.
-
-30.-
-
-40.40.40.120.70.100.80.120.180.240.-
-
 o
 
 FO 2010 N 26
 1)
-RS 741.01
+er
+RS 741.01 ; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier 2018
 2)
-RSN 761.10
+er
+RS 747.201; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier
+2018
 3)
-RS 747.201
+er
+RSN 766.10; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier
+2018
 4)
-RSN 766.10
+er
+RSN 761.400; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier
+2018
 5)
 er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014, A du
+Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015, A du
 er
-17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015 et A du 16 décembre 2015
+16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016 et A du 4 octobre 2017
 er
-(FO 2015 N° 50) avec effet au 1 janvier 2016
+(FO 2017 N° 40) avec effet au 1 janvier 2018
 
 1
 
 761.43
+
 1.7.
-
-- D-Trolleybus ....................................................................
-Les examens supplémentaires lors d’échec théorique ou
-pratique sont facturés selon ch. 1.2 à 1.6
-
 2.
 
 Dispositions concernant les conducteurs
@@ -111,6 +109,9 @@ Dispositions concernant les conducteurs
 2.1.
 
 Permis de conduire (PCC) format carte de crédit:
+
+80.120.180.240.240.-
+
 - Établissement, ajout, suppression de catégorie ...............
 
 55.-
@@ -120,7 +121,7 @@ de code ou de date d'échéance .......................................
 
 45.-
 
-Échange d'un permis de conduire étranger contre un
+Echange d'un permis de conduire étranger contre un
 permis de conduire suisse, sans examen ..........................
 
 120.-
@@ -219,19 +220,27 @@ Permis de circulation
 Permis de circulation, toutes catégories, sauf pour
 cyclomoteurs
 - Etablissement ..................................................................
-65.- Duplicata, changement de nom, d'assurance, reprise
-plaques interchangeables, etc.........................................
-40.- Ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.-
+- Duplicata, changement de nom, d'assurance, reprise
 
 3.2.
 3.3.
 
 2
 
-240.-
+- A1-M................................................................................
+- B-B1-BE-D1-F-G-TPP .....................................................
+- C-CE-C1-C1E-D1-D1E ....................................................
+- D-Trolleybus ....................................................................
+- D-Trolleybus ....................................................................
+Les examens supplémentaires lors d’échec théorique ou
+pratique sont facturés selon ch. 1.2 à 1.6
+
+65.40.20.-
 
 761.43
-4.2.
+
+plaques interchangeables, etc.........................................
+- Ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.4.2.
 
 4.3.
 
@@ -239,8 +248,7 @@ Permis de circulation pour cyclomoteurs
 - Établissement ..................................................................
 30.- Duplicata .........................................................................
 20.- Pour véhicules contrôlés par groupe, par unité Fr. 5.-,
-mais au minimum, par liste .............................................................. 50.Permis court terme (taxes et assurances non comprises)
-60.-
+mais au minimum, par liste .............................................................. 50.Supprimé ...........................................................................
 
 4.4.
 
@@ -354,16 +362,12 @@ Attribution de plaques professionnelles
 - Enquête partielle pour changement de situation et
 demande d'attribution supplémentaire.............................
 Autres expertises, contrôles, enquêtes, renseignements,
-étude de dossier, non mentionnés expressément. Selon
-temps consacré, recherches effectuées et appareils
 
-20.à 200.300.100.-
-
-180.-
-
-3
+20.à 200.300.100.180.3
 
 761.43
+étude de dossier, non mentionnés expressément. Selon
+temps consacré, recherches effectuées et appareils
 utilisés (frais de déplacement non compris) par heure .......
 5.17.
 
@@ -498,11 +502,11 @@ Examen théorie, toutes catégories .....................................
 
 Examen pratique, catégories
 - A et D ..............................................................................
-- B, C et E ..........................................................................
 
-120.240.-
+120.-
 
 761.43
+- B, C et E ..........................................................................
 8.4.
 
 Les examens supplémentaires lors d’échec théorique ou
@@ -521,8 +525,10 @@ Disposition concernant les bateaux
 Etablissement d'un permis de navigation
 - lors de l'immatriculation, toutes catégories.......................
 - duplicata, changement de nom ou raison sociale,
-changement de canton, changement de moteur, etc.
-sans inspection ...............................................................
+changement de moteur, changement de lieu de
+stationnement, etc. sans inspection ................................
+
+240.-
 
 60.-
 
@@ -534,60 +540,60 @@ sans inspection ...............................................................
 
 Remise ou échange de plaques de contrôle, la paire .........
 
+60.-
+
 9.3.
 
 Mesure de bruit, de la pollution, de la stabilité, essais
 divers, selon le genre de bateau, le temps consacré et les
-appareils utilisés ................................................................ 100.- à 1.000.Contrôle des bateaux
+appareils utilisés ................................................................
+
+100.- à
+1.000.-
+
+Contrôle des bateaux
 inspection périodique)
-
 9.4.
-9.5
-9.6.
-9.7.
-
-9.8.
 
 (inspection
 
 d'admission
 
-60.-
-
 ou
 
-Bateaux de sport et de plaisance pour la conduite
-desquels aucun permis de conduire n'est exigé .................
+9.5
 
-50.-
+Bateaux de sport et de plaisance
+L’émolument du contrôle est calculé selon deux critères:
+- part variable facturée selon temps du contrôle par heure
+- part fixe pour la gestion administrative du contrôle et le
+déplacement de l’inspecteur............................................
+Supprimé ...........................................................................
 
-Bateaux de sport et de plaisance pour la conduite
-desquels un permis de conduire est exigé .........................
+9.6.
 
-70.-
+Supprimé ...........................................................................
 
-Bateaux de sport et de plaisance équipés d'un moteur
-fixe, en plus .......................................................................
+9.7.
 
-30.-
+Supprimé ...........................................................................
 
-Supplément pour:
-- contrôle des installations électrique à faible courant ........
-30.- contrôle des installations pour le combustible ..................
-30.- contrôle de la protection des eaux ...................................
-30.- calcul de la surface vélique ..............................................
-50.Bateaux servant aux transports de marchandises ou de
+9.8.
+
+Bateaux servant aux transports de marchandises ou de
 personnes, bateaux et engins de travail ou de
 construction particulière
 Selon temps consacré et appareils utilisés. Frais de
-déplacement en sus ........................................................... 100.- à 1.000.-
+déplacement en sus ...........................................................
+
+15.-
+
+100.- à
+1.000.-
 
 9.9.
 
-Lors d'un contrôle après renvoi, un émolument de base
-sera encaissé.
-Lors d'un contrôle après renvoi partiel, la moitié de
-l'émolument de base sera encaissé.
+Supprimé ...........................................................................
 
 9.10.
 
@@ -619,15 +625,8 @@ l'étranger (assurance non comprise) ..................................
 9.13.
 10
 
-180.-
-
 Dispositions concernant le louage de bateaux et les
-5
-
-761.43
 écoles de navigation
-
-6
 
 10.1.
 
@@ -635,10 +634,14 @@ Autorisation d'exploiter une entreprise de louage ...............
 
 10.2.
 
-Contrôle périodique des bateaux de location, par
-bateau ...............................................................................
+Contrôle périodique des bateaux de location, par bateau ..
 minimum ............................................................................
 
+180.-
+
+300.30.60.5
+
+761.43
 11.
 
 Dispositions concernant les mesures administratives
@@ -648,10 +651,51 @@ des conducteurs de véhicules et de bateaux
 
 11.1.
 
-Avertissement, retrait du permis d'élève conducteur ou du
-permis de conduire, refus de délivrance d'un permis
-d'élève conducteur, interdiction de conduire en Suisse,
-non reconnaissance d'un permis étranger .........................
+Mesures administratives selon type de décision ou de
+prestation:
+-°Avertissement .................................................................
+- Retrait du permis de conduire ou interdiction de
+conduire ..........................................................................
+- Restitution anticipée du droit de conduire suite au suivi
+d’un cours d’éducation routière .......................................
+- Annulation du permis de conduire à l’essai ......................
+- Retrait du permis ou interdiction de conduire à titre
+préventif ..........................................................................
+- Supplément en cas de saisie provisoire du permis de
+conduire ou d’interdiction provisoire de conduire.............
+- Refus de délivrer un permis de conduire ou un permis
+d’élève ............................................................................
+- Prolongation d’un délai d’attente ......................................
+
+200.150.200.150.50.200.150.-
+
+- Supplément pour l’obtention de la sentence pénale .........
+
+30.-
+
+- Décision de restitution du droit de conduire .....................
+
+200.-
+
+- Fixation de conditions au maintien du droit de conduire ...
+
+100.-
+
+- Supplément en cas de préavis du médecin-conseil .........
+
+60.-
+
+- Révocation d’un permis de conduire délivré sur la base
+de faux renseignements ..................................................
+- Ordre à la police de saisir un permis de conduire ............
+
+200.-
+
+- Autres décisions ..............................................................
+
+6
+
+120.-
 
 11.2.
 
@@ -695,17 +739,15 @@ Transports spéciaux avec poids ou dimensions
 dépassant les limites légales sans excéder les normes
 fixées par l'article 79 OCR
 
+300.50.- à 300.-
+
+50.- à 300.-
+
+761.43
 12.6.
 
 Transports exceptionnels dont les poids et dimensions
 excèdent les normes fixées par l'article 79 OCR
-
-300.30.60.-
-
-50.- à 500.-
-
-50.- à 300.-
-
 Autorisation unique
 
 Validité jusqu'à
@@ -769,12 +811,10 @@ Fr.
 
 150.-
 
-250.-
-
-761.43
-Poids total en
+250.Poids total en
 kg de 36.000
 à 56.000
+
 150.-
 
 200.-
@@ -801,17 +841,16 @@ d'utilisation de la voie publique
 Courses automobiles, courses de motocycles, courses en
 circuit, selon le genre et la durée .......................................
 
-13.2.
-13.3.
-
-Rallyes, moto-cross, karting, etc., selon le genre et la
-durée .................................................................................
-
 de
 
 150.- à 500.-
 
-30.- à 200.-
+13.2.
+
+Rallyes, moto-cross, karting, etc., selon le genre et la
+durée .................................................................................
+
+13.3.
 
 Manifestations sportives nautiques, fêtes nautiques, etc.,
 selon le genre et la durée ..................................................
@@ -830,6 +869,8 @@ Autres demandes d'autorisations .......................................
 
 50.- à 500.-
 
+30.- à 200.-
+
 Le cas échéant, les frais de déplacement et d'enquête, selon chiffre 15 du
 présent ACE, seront perçus en sus des émoluments ci-dessus.
 14.
@@ -842,13 +883,6 @@ compris, assurance non comprise)
 Pour véhicules automobiles légers et remorques
 qui peuvent y être attelés, permis à court terme
 compris
-
-14.2.
-
-14.3.
-
-15.
-
 24 h
 
 70.-
@@ -860,6 +894,16 @@ compris
 72 h
 
 110.-
+
+7
+
+761.43
+
+14.2.
+
+14.3.
+
+15.
 
 96 h
 
@@ -894,10 +938,6 @@ Frais de déplacement, d'enquête et travaux divers
 Les frais de déplacement et d'enquête sont supportés par les intéressés.
 En ce qui concerne les contrôles hors des locaux ou installations du service
 cantonal des automobiles et de la navigation, le tarif suivant est appliqué.
-
-7
-
-761.43
 15.1.
 
 Déplacement:
@@ -938,11 +978,11 @@ temps consacré, par heure ................................................
 
 16.2.
 
+8
+
 16.3.
 
-Les frais d'enquête ou d'expertise entraînés par une
-décision ou une mesure administrative sont à la charge
-de l'administré.
+Supprimé……………………………………………………….
 
 16.4.
 
@@ -960,7 +1000,7 @@ temps consacré et moyens utilisés ....................................
 
 16.5.
 
-Ventes d'imprimés, publications officielles et fournitures .... selon tarif fixé par
+Ventes d'imprimés, publications officielles et fournitures .... selon tarif fixé
 
 16.6.
 
@@ -976,26 +1016,34 @@ Carte de parcage pour personnes handicapées:
 
 40.20.-
 
+par l'autorité
+compétente ou
+l'éditeur
+
 16.8.
 
 Carte de dispense du port de la ceinture de sécurité .........
-
-40.-
 
 16.9.
 
 Certificat de capacité (carte 95) pour chauffeur
 professionnel .....................................................................
 
-35.-
+40.35.-
 
+761.43
 16.10. Facturation – Frais de rappel .............................................
+16.11 Travaux de balisage des plans d'eau ou autres activités
+avec un bateau du SCAN
+Facturation à l’heure selon les tarifs suivants :
+- bateau avec grue, par heure............................................
+- bateau sans grue, par heure............................................
+- pilote, par heure ..............................................................
+- aide-pilote, par heure ......................................................
 
 20.- à 50.-
 
-l'autorité
-compétente ou
-l'éditeur
+70.40.180.100.-
 
 Art. 26) 1La décision de séquestre des plaques, signes distinctifs, permis de
 circulation ou de navigation est assujettie à un émolument de 50 francs.
@@ -1013,16 +1061,6 @@ satisfait à ses obligations.
 
 Lorsqu’un séquestre n’a pu être exécuté, l’annonce dans le système de
 recherche informatisé de police RIPOL est facturé 50 francs.
-
-6)
-
-8
-
-er
-
-Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1 janvier 2012
-
-761.43
 5
 
 La notification d'une décision de retrait du permis de conduire par la police est
@@ -1057,6 +1095,15 @@ réclamés d’avance, comptant ou contre remboursement.
 Art. 57) 1Le délai de paiement des factures est de 30 jours. Des frais sont
 prélevés pour les rappels. Les frais de poursuite sont à la charge de
 l’administré.
+6)
+
+er
+
+Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1 janvier 2012
+
+9
+
+761.43
 2
 
 Des frais de 10 francs à 30 francs sont facturés en cas de paiement
@@ -1070,18 +1117,6 @@ Art. 9 Les plaques de contrôle déposées restent à la disposition du détente
 durant une période limitée d’une année.
 Art. 108) 1L'usager qui ne se présente pas pour une prestation sur rendezvous doit s'acquitter de l'émolument y relatif à moins qu'il n'ait informé le
 service par écrit dans les délais suivants:
-7)
-8)
-
-er
-
-Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 janvier 2012
-er
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-
-9
-
-761.43
 - pour les examens pratiques: 10 jours ouvrables à l'avance;
 - pour les autres prestations: 3 jours ouvrables à l'avance.
 2
@@ -1104,13 +1139,20 @@ septembre 2010.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+7)
+
+er
+
+Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 janvier 2012
+er
+Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
 9)
-10)
-
-10
-
 FO 2003 N° 28
+10)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+8)
+
+10
