@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/119577/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/119583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les amendes d'ordre (OCAO)
-du 18.09.2002 (état au 01.05.2017)
+du 18.09.2002 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 4 de la loi fédérale du 24 juin 1970 sur les amendes d'ordre (LAO) 1)
@@ -31,8 +31,7 @@ Les organes de police du canton sont habilités, lorsqu’ils portent l’unifor
 service, à infliger des amendes d’ordre pour les infractions mentionnées dans
 l’annexe à la présente ordonnance, des amendes d’ordre relevant de la police
 de la circulation selon la LAO, ainsi que l’amende d’ordre prévue à l’article 28b
-de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances
-psychotropes (loi sur les stupéfiants, LStup)3). *
+de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (loi sur les stupéfiants, LStup)3). *
 2
 
 Les organes de police des communes n’ont la compétence d’infliger des
@@ -43,8 +42,7 @@ militaires un contrat au sens de l’article 8 de la loi du 8 juin 1997 sur la p
 3
 
 Les dispositions de l’ordonnance du 17 octobre 2007 sur la police (OPol) 5)
-sont également applicables à la perception d’amendes d’ordre par les
-communes dans le domaine de la circulation routière. *
+sont également applicables à la perception d’amendes d’ordre par les communes dans le domaine de la circulation routière. *
 
 1)
 
@@ -69,8 +67,7 @@ RSB 551.111
 Dans la mesure où l'on inflige des amendes d'ordre en matière de chasse, de
 protection du gibier, de pêche et de protection de la nature en vertu de la loi du
 25 mars 2002 sur la chasse et la protection de la faune sauvage 1), de la loi du
-21 juin 1995 sur la pêche (LPê)2) et de la loi du 15 septembre 1992 sur la
-protection de la nature3), les personnes chargées d'exercer la surveillance dans
+21 juin 1995 sur la pêche (LPê)2) et de la loi du 15 septembre 1992 sur la protection de la nature3), les personnes chargées d'exercer la surveillance dans
 ces domaines, hormis les gardes-chasse volontaires, sont également habilitées
 à le faire. Ces personnes agissent alors en tant qu'organes de police.
 Art. 2
@@ -79,8 +76,7 @@ Exclusion de la procédure de l'amende d'ordre
 La procédure de l'amende d'ordre est exclue lorsque l'infraction
 a
 
-a causé la mise en danger ou la blessure de tiers ou un dommage
-matériel;
+a causé la mise en danger ou la blessure de tiers ou un dommage maté riel;
 b
 n'a pas été constatée par des organes de police autorisés, sous réserve
 de l'article 2, lettre b LAO4); ou
@@ -98,10 +94,9 @@ le montant total de plusieurs amendes dépasse 600 francs.
 Art. 3
 Concours de plusieurs contraventions
 1
-Lorsqu'une personne commet une ou plusieurs infractions réprimées par
-plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une
-amende globale. Les dispositions de l'article 2 de l'ordonnance fédérale du 4
-mars 1996 sur les amendes d'ordre (OAO)5) sont réservées.
+Lorsqu'une personne commet une ou plusieurs infractions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende
+globale. Les dispositions de l'article 2 de l'ordonnance fédérale du 4 mars 1996
+sur les amendes d'ordre (OAO)5) sont réservées.
 2
 
 Si la personne en question refuse la procédure de l'amende d'ordre pour une
@@ -130,31 +125,27 @@ RS 312.0; FF2007 6583
 Art. 4
 Refus, dénonciation
 1
-Les organes de police habilités à infliger des amendes d'ordre sont tenus
-d'informer la personne qui a commis l'infraction qu'il lui est loisible de refuser la
+Les organes de police habilités à infliger des amendes d'ordre sont tenus d'informer la personne qui a commis l'infraction qu'il lui est loisible de refuser la
 procédure de l'amende d'ordre. En cas de refus, une dénonciation est établie
 et la procédure ordinaire est appliquée.
 Art. 5
 Paiement, quittance, délai de réflexion
 1
-La personne qui a commis l'infraction peut payer l'amende d'ordre
-immédiatement ou dans les 30 jours.
+La personne qui a commis l'infraction peut payer l'amende d'ordre immédiatement ou dans les 30 jours.
 2
 
 En cas de paiement immédiat, l'organe de police établit une quittance qui ne
 porte pas le nom de la personne en question.
 3
 
-Si la personne qui a commis l'infraction ne paie pas l'amende d'ordre
-immédiatement, elle reçoit une formule de délai de réflexion. Si elle paie dans
-les délais, la formule est détruite. Sinon, l'organe de police engage la
-procédure ordinaire.
+Si la personne qui a commis l'infraction ne paie pas l'amende d'ordre immédiatement, elle reçoit une formule de délai de réflexion. Si elle paie dans les
+délais, la formule est détruite. Sinon, l'organe de police engage la procédure
+ordinaire.
 Art. 6
 Personnes sans domicile en Suisse
 1
-Si la personne qui a commis l'infraction ne paie pas l'amende d'ordre
-immédiatement et qu'elle n'a pas de domicile en Suisse, elle doit en consigner
-le montant ou fournir une sûreté appropriée.
+Si la personne qui a commis l'infraction ne paie pas l'amende d'ordre immédiatement et qu'elle n'a pas de domicile en Suisse, elle doit en consigner le
+montant ou fournir une sûreté appropriée.
 Art. 7
 Formules, coût
 1
@@ -168,8 +159,7 @@ Art. 8
 Administration
 1
 Les travaux administratifs liés au prononcé et à l'encaissement des amendes
-d'ordre sont effectués par la centrale des amendes d'ordre de la police
-cantonale ou par les communes.
+d'ordre sont effectués par la centrale des amendes d'ordre de la police canto nale ou par les communes.
 2
 
 Si les travaux administratifs sont effectués par la commune, c'est elle qui en
@@ -178,8 +168,7 @@ assume les frais.
 
 Si la commune n'effectue pas elle-même les travaux administratifs liés aux
 amendes d'ordre, elle peut les confier à la centrale des amendes d'ordre de la
-police cantonale; dans ce cas, la commune verse un montant assurant la
-couverture des frais.
+police cantonale; dans ce cas, la commune verse un montant assurant la couverture des frais.
 
 324.111
 
@@ -193,15 +182,13 @@ provenant des amendes d'ordre infligées en vertu de l'article 1, alinéas 2 et 
 lui sont acquises.
 2
 
-Les recettes provenant des amendes infligées selon la procédure pénale
-ordinaire, de même que des amendes d'ordre infligées par la police cantonale
-ou les organes de surveillance en matière de chasse, de protection du gibier,
-de pêche et de protection de la nature sont acquises au canton.
+Les recettes provenant des amendes infligées selon la procédure pénale ordinaire, de même que des amendes d'ordre infligées par la police cantonale ou
+les organes de surveillance en matière de chasse, de protection du gibier, de
+pêche et de protection de la nature sont acquises au canton.
 Art. 10
 Disposition transitoire
 1
-Les communes déjà habilitées par la Direction de la police et des affaires
-militaires à infliger certaines amendes d'ordre le restent jusqu'à conclusion d'un
+Les communes déjà habilitées par la Direction de la police et des affaires militaires à infliger certaines amendes d'ordre le restent jusqu'à conclusion d'un
 contrat au sens de l'article 8 LPol1).
 Art. 11
 Abrogation d'un acte législatif
@@ -225,8 +212,7 @@ Police du commerce
 Ne pas être porteur de la carte 150
 de voyageur de commerce (art.
 14, al. 1, lit. f de la loi fédérale
-du 23 mars 2001 sur le
-commerce itinérant2))
+du 23 mars 2001 sur le commerce itinérant2))
 
 2
 
@@ -234,9 +220,8 @@ En tant que client ou cliente, ne 40
 pas quitter un établissement
 d'hôtellerie ou de restauration
 à l'heure de fermeture (art. 49,
-al. 1, lit. f, de la loi du 11
-novembre 1993 sur l'hôtellerie
-et la restauration [LHR]3)) *
+al. 1, lit. f, de la loi du 11 novembre 1993 sur l'hôtellerie et
+la restauration [LHR]3)) *
 
 1)
 2)
@@ -264,16 +249,14 @@ fumer (art. 49, al. 1, lit. f, de la
 loi du 11 novembre 1993 sur
 l'hôtellerie et la restauration
 [LHR]1) et art. 5 de la loi du 10
-septembre 2008 sur la
-protection contre le tabagisme
-passif [LPTP]2))
+septembre 2008 sur la protection contre le tabagisme passif
+[LPTP]2))
 
 3
 
 Admettre une personne plus
 jeune que la limite d'âge dans
-un salon de jeu (art. 20 de
-l'ordonnance du 20 décembre
+un salon de jeu (art. 20 de l'ordonnance du 20 décembre
 1995 sur les appareils de jeu
 [OAJ]3))
 
@@ -281,8 +264,7 @@ l'ordonnance du 20 décembre
 
 B
 
-Loi sur le droit pénal
-cantonal
+Loi sur le droit pénal cantonal
 
 CHF
 
@@ -291,8 +273,7 @@ CHF
 Légers cas de tapage nocturne
 et de conduite inconvenante
 (art. 12 de la loi du 9 avril 2009
-sur le droit pénal cantonal
-[LDPén]4)), *
+sur le droit pénal cantonal [LDPén]4)), *
 
 2
 
@@ -328,20 +309,15 @@ tapage nocturne *
 
 C
 
-Affaires vétérinaires et
-canines
-
-CHF
+Affaires vétérinaires et canines
 
 5
 
-Ne pas être porteur de la
-40
-patente de commerce du bétail
+Ne pas être porteur de la pa40
+tente de commerce du bétail
 (art. 20 et 26, al. 2 de la
 Convention intercantonale du
-13 septembre 1943 sur le
-commerce du bétail1))
+13 septembre 1943 sur le commerce du bétail5))
 
 6
 
@@ -382,6 +358,22 @@ Ne pas tenir de contrôle du
 commerce de bétail (art. 37, lit.
 a OFE)
 
+5)
+
+RSB 916.71
+
+CHF
+
+7
+
+324.111
+
+C
+
+Affaires vétérinaires et canines
+
+CHF
+
 11 *
 
 …
@@ -397,26 +389,11 @@ CHF
 12
 
 Ne pas respecter l'interdiction
-de circuler sur des routes
-forestières (art. 43, al. 1 de la
-loi fédérale du 4 octobre 1991
-sur les forêts [LFo]2))
+de circuler sur des routes forestières (art. 43, al. 1 de la loi
+fédérale du 4 octobre 1991 sur
+les forêts [LFo]1))
 
 100
-
-4
-
-5
-
-1)
-2)
-
-RSB 916.71
-RS 921.0
-
-7
-
-324.111
 
 E
 
@@ -426,24 +403,17 @@ CHF
 
 13
 
-Jeter un objet depuis un
-véhicule (art. 60, al. 6 de
-l'ordonnance du 13 novembre
-1962 sur les règles de la
-circulation routière [OCR]3))
-
-100 *
+Jeter un objet depuis un véhi200 *
+cule (art. 60, al. 6 de l'ordonnance fédérale du 13 novembre 1962 sur les règles de
+la circulation routière [OCR]2)) *
 
 14
 
 Abandonner, jeter ou stocker
 hors installations de traitement
-des déchets ou centres de
-collecte les petits déchets
-suivants (art. 37, al. 1, let. a de
-la loi du 18 juin 2003 sur les
-déchets [LD]4), art. 10 et 15 de
-la loi sur les chiens):
+des déchets ou centres de collecte les petits déchets suivants (art. 37, al. 1, lit. a de la
+loi du 18 juin 2003 sur les déchets [LD]3), art. 10 et 15 de la
+loi sur les chiens): *
 
 *
 
@@ -451,13 +421,13 @@ la loi sur les chiens):
 
 crottes de chiens
 
-80
+150 *
 
 14.2
 
 contenu d'un cendrier
 
-80
+150 *
 
 14.3
 
@@ -465,11 +435,17 @@ petits déchets isolés tels que
 canettes, bouteilles, papiers,
 emballages, mégots, chewinggums, restes de repas
 
-40
+80 *
 
+4
+
+5
+
+1)
+2)
 3)
-4)
 
+RS 921.0
 RS 741.11
 RSB 822.1
 
@@ -485,13 +461,9 @@ CHF
 
 14.4
 
-petits déchets tels que
-canettes, bouteilles, papiers,
-emballages, mégots, chewinggums, restes de repas d'un
-volume égal ou inférieur à cinq
+petits déchets tels que ca120 *
+nettes, bouteilles, papiers, emballages, mégots, chewinggums, restes de repas d'un volume égal ou inférieur à cinq
 litres
-
-80
 
 14.5
 
@@ -500,15 +472,15 @@ diverses natures en quantités
 suivantes:
 a de 5 à 17 litres
 
-100
+150 *
 
 b de 17 à 35 litres
 
-150
+200 *
 
 c de 35 à 60 litres
 
-220
+250 *
 
 d de 60 à 110 litres
 
@@ -525,24 +497,21 @@ CHF
 
 Ne pas observer l'obligation de 50
 déclarer en cas de défense
-personnelle (art. 8, al. 5 de
-l'ordonnance du 26 février
-2003 sur la chasse [OCh]1) en
-relation avec l'art. 31, al. 1, lit.
-a de la loi du 25 mars 2002 sur
-la chasse et la faune sauvage
+personnelle (art. 8, al. 5 de l'ordonnance du 26 février 2003
+sur la chasse [OCh]1) en relation avec l'art. 31, al. 1, lit. a de
+la loi du 25 mars 2002 sur la
+chasse et la faune sauvage
 [LCh]2))
 
 16
 
-Ne pas avoir déclaré
-50
-immédiatement une recherche
-de gibier qui a lieu dans le
-cadre des restrictions de temps
-ou de lieu fixées pour la
-chasse (art. 16 OCh en relation
-avec l'art. 31, al. 1, lit. a LCh)
+Ne pas avoir déclaré immédia- 50
+tement une recherche de gibier
+qui a lieu dans le cadre des
+restrictions de temps ou de lieu
+fixées pour la chasse (art. 16
+OCh en relation avec l'art. 31,
+al. 1, lit. a LCh)
 
 6
 
@@ -566,29 +535,22 @@ faune sauvage
 Manquement à l'obligation
 100
 d'établir la sûreté du tir ou de
-fournir une attestation ou
-ommission de l'inscription dans
-le carnet de contrôle des
-animaux tirés (art. 17a OCh) *
+fournir une attestation ou ommission de l'inscription dans le
+carnet de contrôle des animaux
+tirés (art. 17a OCh) *
 
 17
 
 Outrepasser de 11 à 30% la
-100
-distance maximale de tir
-admise (art. 18 OCh en relation
+distance maximale de tir admise (art. 18 OCh en relation
 avec l'art. 31, al. 1, lit. a LCh)
 
 18
 
-Exercice de la chasse pendant
-la même période après
-l'utilisation d'un véhicule à
-moteur privé (art. 21, al. 1 et 2
-OCh en relation avec l'art. 31,
-al. 1, lit. a LCh)
-
-100
+Exercice de la chasse pendant 100
+la même période après l'utilisation d'un véhicule à moteur privé (art. 21, al. 1 et 2 OCh en
+relation avec l'art. 31, al. 1, lit.
+a LCh)
 
 19
 
@@ -599,23 +561,15 @@ a LCh)
 
 20
 
-20
-
 Ne pas être porteur des pièces 20
-de légitimation ou autres
-documents prescrits pour les
-invités, en particulier de
-l'attestation qu'un examen de
-chasse reconnu a été passé
-(art. 4, al. 1 et 2 de
-l'ordonnance de Direction du
-27 mars 2003 sur la chasse
-[ODCh]1) en relation avec l'art.
-18, al. 4 de la loi fédérale du 20
-juin 1986 sur la chasse et la
-protection des mammifères et
-oiseaux sauvages [loi sur la
-chasse, LChP]2)) *
+de légitimation ou autres documents prescrits pour les invités, en particulier de l'attestation qu'un examen de chasse
+reconnu a été passé (art. 4, al.
+1 et 2 de l'ordonnance de Direction du 27 mars 2003 sur la
+chasse [ODCh]1) en relation
+avec l'art. 18, al. 4 de la loi fédérale du 20 juin 1986 sur la
+chasse et la protection des
+mammifères et oiseaux sauvages [loi sur la chasse,
+LChP]2)) *
 
 1)
 2)
@@ -624,6 +578,10 @@ RSB 922.111.1
 RS 922.
 
 CHF
+
+100
+
+20
 
 324.111
 
@@ -637,11 +595,9 @@ faune sauvage
 21
 
 Ne pas être porteur des pièces 20
-de légitimation ou autres
-documents prescrits pour les
-chasseurs et les chasseuses,
-en particulier d'une autorisation
-de chasse personnelle valable
+de légitimation ou autres documents prescrits pour les chasseurs et les chasseuses, en
+particulier d'une autorisation de
+chasse personnelle valable
 (art. 18, al. 4 LChP)
 
 22
@@ -679,16 +635,14 @@ de la loi fédérale du 1er juillet
 
 25
 
-Inscription incomplète ou
-30 *
-incorrecte, ou omission
-d'inscription, avant la prise de
-possession, d'un animal tiré qui
-peut être chassé avec la seule
-patente de base ou avec la
-patente E (art. 17, al. 1 ODCh
-en relation avec l'art. 31, al. 1,
-lit. a LCh)
+Inscription incomplète ou incor- 30 *
+recte, ou omission d'inscription,
+avant la prise de possession,
+d'un animal tiré qui peut être
+chassé avec la seule patente
+de base ou avec la patente E
+(art. 17, al. 1 ODCh en relation
+avec l'art. 31, al. 1, lit. a LCh)
 
 1)
 
@@ -705,37 +659,35 @@ faune sauvage
 
 26
 
-Inscription incomplète ou
-30 *
-incorrecte d'un animal tiré qui
-peut être chassé avec la
-patente A, B, C ou D, dans la
-mesure où l'inscription
-entachée d'erreur ne concerne
-ni l'espèce, ni le sexe, ni l'âge
-pour les chamois, ni la zone de
-gestion du gibier (art. 17 ODCh
-en relation avec l'art. 31, al. 1,
-lit. a LCh)
+Inscription incomplète ou incor- 30 *
+recte d'un animal tiré qui peut
+être chassé avec la patente A,
+B, C ou D, dans la mesure où
+l'inscription entachée d'erreur
+ne concerne ni l'espèce, ni le
+sexe, ni l'âge pour les chamois,
+ni la zone de gestion du gibier
+(art. 17 ODCh en relation avec
+l'art. 31, al. 1, lit. a LCh)
 
 27
 
 Non-indication du jour et/ou du 30 *
-mois du tir résultant du nondétachement des languettes
-correspondantes sur la marque
-à gibier (art. 17, al. 2 ODCh en
+mois du tir résultant du non-détachement des languettes correspondantes sur la marque à
+gibier (art. 17, al. 2 ODCh en
 relation avec l'art. 31, al. 1, lit.
 a LCh)
 
 28
 
-Non-respect de l'obligation de 100
+Non-respect de l'obligation de
 tenir les chiens en laisse (art.
 3, al. 1, lit. e de l'ordonnance
-du 26 février 2003 sur la
-protection de la faune sauvage
+du 26 février 2003 sur la protection de la faune sauvage
 [OPFS]1) en relation avec l'art.
 31, al. 1, lit. c LCh)
+
+100
 
 29
 
@@ -767,39 +719,32 @@ CHF
 
 12
 
-F
+G
 
 Circulation hors de la voie
 publique
 
-CHF
-
 31 *
 
-Circuler sur des espaces verts
-ou d'autres surfaces non
-destinées à la circulation
-motorisée (art. 58a de
-l'ordonnance cantonale du 20
-octobre 2004 sur la circulation
-routière [OCCR]2))
-
-120
+Circuler sur des espaces verts 120
+ou d'autres surfaces non destinées à la circulation motorisée
+(art. 58a de l'ordonnance cantonale du 20 octobre 2004 sur
+la circulation routière [OCCR]2))
 
 32 *
 
 Stationner sur des espaces
-verts ou d'autres surfaces non
-destinées à la circulation
-motorisée (art. 58a OCCR)
-
 120
+verts ou d'autres surfaces non
+destinées à la circulation motorisée (art. 58a OCCR)
 
 Berne, le 18 septembre 2002
 
 2)
 
 RSB 761.111
+
+CHF
 
 Au nom du Conseil-exécutif,
 la présidente: Zölch
@@ -814,8 +759,7 @@ Décision
 18.09.2002
 11.02.2004
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2003
 01.06.2004
 
@@ -878,45 +822,29 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. A1-1 al. 5,
-Tableau, "13" /
+Art. A1-1 al. 5, Tableau, "13" /
 "CHF"
 Art. A1-1
-Art. A1-1 al. 3,
-Tableau, "10" /
+Art. A1-1 al. 3, Tableau, "10" /
 "CHF"
-Art. A1-1 al. 3,
-Tableau, "11"
-Art. A1-1 al. 6,
-Tableau, "25" /
+Art. A1-1 al. 3, Tableau, "11"
+Art. A1-1 al. 6, Tableau, "25" /
 "CHF"
-Art. A1-1 al. 6,
-Tableau, "26" /
+Art. A1-1 al. 6, Tableau, "26" /
 "CHF"
-Art. A1-1 al. 6,
-Tableau, "27" /
+Art. A1-1 al. 6, Tableau, "27" /
 "CHF"
 Art. A1-1 al. 7
-Art. A1-1 al. 7,
-Tableau, "31"
-Art. A1-1 al. 7,
-Tableau, "32"
+Art. A1-1 al. 7, Tableau, "31"
+Art. A1-1 al. 7, Tableau, "32"
 Art. 1 al. 2
 Art. 1 al. 3
-Art. A1-1 al. 1,
-Tableau, "2" /
-"Police du
-commerce"
-Art. A1-1 al. 1,
-Tableau, "2a"
-Art. A1-1 al. 2,
-Tableau, "" / "Loi
-sur le droit pénal
-cantonal"
-Art. A1-1 al. 2,
-Tableau, "" / "Loi
-sur le droit pénal
-cantonal"
+Art. A1-1 al. 1, Tableau, "2" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "2a"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
 
 première version
 modifié
@@ -983,8 +911,7 @@ Décision
 
 01.04.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.07.2009
 
 27.10.2010
@@ -1029,50 +956,51 @@ vigueur
 
 01.05.2017
 
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
 Elément
 
 Modification
 
 Référence ROB
 
-Art. A1-1 al. 2,
-Tableau, "" / "Loi
-sur le droit pénal
-cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
 Art. 3 al. 2
-Art. A1-1 al. 2,
-Tableau, "4" / "Loi
+Art. A1-1 al. 2, Tableau, "4" / "Loi
 sur le droit pénal
 cantonal"
-Art. A1-1 al. 6,
-Tableau, "16a"
+Art. A1-1 al. 6, Tableau, "16a"
 Art. A1-1 al. 3
-Art. A1-1 al. 3,
-Tableau, "6" /
-"CHF"
-Art. A1-1 al. 3,
-Tableau, "7" /
-"CHF"
-Art. A1-1 al. 3,
-Tableau, "8" /
-"CHF"
-Art. A1-1 al. 3,
-Tableau, "9" /
-"CHF"
-Art. A1-1 al. 5,
-Tableau, "14" /
+Art. A1-1 al. 3, Tableau, "6" / "CHF"
+Art. A1-1 al. 3, Tableau, "7" / "CHF"
+Art. A1-1 al. 3, Tableau, "8" / "CHF"
+Art. A1-1 al. 3, Tableau, "9" / "CHF"
+Art. A1-1 al. 5, Tableau, "14" /
 "CHF"
 Art. 1 al. 1
-Art. A1-1 al. 6,
-Tableau, "16a" /
-"Chasse et
-protection de la
+Art. A1-1 al. 6, Tableau, "16a" /
+"Chasse et protection de la
 faune sauvage"
-Art. A1-1 al. 6,
-Tableau, "20" /
-"Chasse et
-protection de la
+Art. A1-1 al. 6, Tableau, "20" /
+"Chasse et protection de la
 faune sauvage"
+Art. A1-1 al. 5, Tableau, "13" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "13" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14" /
+"Gestion des déchets"
 
 modifié
 
@@ -1120,9 +1048,101 @@ modifié
 
 16-049
 
+modifié
+
+17-050
+
+modifié
+
+17-050
+
+modifié
+
+17-050
+
 15
+Décision
 
 324.111
+
+16.08.2017
+
+Entrée en vigueur
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 5, Tableau, "14.1" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.2" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.3" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.4" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "" / "CHF"
+Art. A1-1 al. 5, Tableau, "" / "CHF"
+Art. A1-1 al. 5, Tableau, "" / "CHF"
+
+modifié
+
+17-050
+
+modifié
+
+17-050
+
+modifié
+
+17-050
+
+modifié
+
+17-050
+
+modifié
+
+17-050
+
+modifié
+
+17-050
+
+modifié
+
+17-050
+
+324.111
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -1141,8 +1161,7 @@ Référence ROB
 19.05.2004
 01.04.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2003
 01.02.2014
 01.01.2008
@@ -1157,41 +1176,25 @@ Art. 1 al. 2
 Art. 1 al. 3
 Art. 3 al. 2
 Art. A1-1
-Art. A1-1 al. 1,
-Tableau, "2" /
-"Police du
-commerce"
-Art. A1-1 al. 1,
-Tableau, "2a"
-Art. A1-1 al. 2,
-Tableau, "4" / "Loi
+Art. A1-1 al. 1, Tableau, "2" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "2a"
+Art. A1-1 al. 2, Tableau, "4" / "Loi
 sur le droit pénal
 cantonal"
-Art. A1-1 al. 2,
-Tableau, "" / "Loi
-sur le droit pénal
-cantonal"
-Art. A1-1 al. 2,
-Tableau, "" / "Loi
-sur le droit pénal
-cantonal"
-Art. A1-1 al. 2,
-Tableau, "" / "Loi
-sur le droit pénal
-cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
 Art. A1-1 al. 3
-Art. A1-1 al. 3,
-Tableau, "6" /
+Art. A1-1 al. 3, Tableau, "6" / "CHF"
+Art. A1-1 al. 3, Tableau, "7" / "CHF"
+Art. A1-1 al. 3, Tableau, "8" / "CHF"
+Art. A1-1 al. 3, Tableau, "9" / "CHF"
+Art. A1-1 al. 3, Tableau, "10" /
 "CHF"
-Art. A1-1 al. 3,
-Tableau, "7" /
-"CHF"
-Art. A1-1 al. 3,
-Tableau, "8" /
-"CHF"
-Art. A1-1 al. 3,
-Tableau, "9" /
-"CHF"
+Art. A1-1 al. 3, Tableau, "11"
 
 première version
 modifié
@@ -1285,61 +1288,9 @@ modifié
 
 12-92
 
-324.111
-
-16
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
 17.05.2006
 
-Entrée en
-vigueur
 01.08.2006
-
-Art. A1-1 al. 3,
-Tableau, "10" /
-"CHF"
-Art. A1-1 al. 3,
-Tableau, "11"
-Art. A1-1 al. 5,
-Tableau, "13" /
-"CHF"
-Art. A1-1 al. 5,
-Tableau, "14" /
-"CHF"
-Art. A1-1 al. 6,
-Tableau, "16a"
-Art. A1-1 al. 6,
-Tableau, "16a" /
-"Chasse et
-protection de la
-faune sauvage"
-Art. A1-1 al. 6,
-Tableau, "20" /
-"Chasse et
-protection de la
-faune sauvage"
-Art. A1-1 al. 6,
-Tableau, "25" /
-"CHF"
-Art. A1-1 al. 6,
-Tableau, "26" /
-"CHF"
-Art. A1-1 al. 6,
-Tableau, "27" /
-"CHF"
-Art. A1-1 al. 7
-Art. A1-1 al. 7,
-Tableau, "31"
-Art. A1-1 al. 7,
-Tableau, "32"
 
 modifié
 
@@ -1353,6 +1304,53 @@ abrogé
 
 06-64
 
+17
+
+324.111
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+16.08.2017
+
+Entrée en vigueur
+01.01.2018
+
+Art. A1-1 al. 5, Tableau, "13" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "13" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "13" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "14" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.1" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.2" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.3" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.4" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "" / "CHF"
+Art. A1-1 al. 5, Tableau, "" / "CHF"
+Art. A1-1 al. 5, Tableau, "" / "CHF"
+Art. A1-1 al. 6, Tableau, "16a"
+Art. A1-1 al. 6, Tableau, "16a" /
+"Chasse et protection de la
+faune sauvage"
+
+modifié
+
+17-050
+
 11.02.2004
 
 01.06.2004
@@ -1361,6 +1359,22 @@ modifié
 
 04-21
 
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
 19.09.2012
 
 01.01.2013
@@ -1368,6 +1382,62 @@ modifié
 modifié
 
 12-92
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
 
 13.04.2011
 
@@ -1385,9 +1455,35 @@ modifié
 
 16-049
 
+324.111
+
+18
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 29.06.2016
 
+Entrée en vigueur
 01.05.2017
+
+Art. A1-1 al. 6, Tableau, "20" /
+"Chasse et protection de la
+faune sauvage"
+Art. A1-1 al. 6, Tableau, "25" /
+"CHF"
+Art. A1-1 al. 6, Tableau, "26" /
+"CHF"
+Art. A1-1 al. 6, Tableau, "27" /
+"CHF"
+Art. A1-1 al. 7
+Art. A1-1 al. 7, Tableau, "31"
+Art. A1-1 al. 7, Tableau, "32"
 
 modifié
 
