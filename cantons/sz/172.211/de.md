@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.211"
 title: "Vollzugsverordnung zum Steuergesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/83317/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/83321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16868"
 format: "pdf-layout"
 ---
@@ -268,19 +268,19 @@ Die Akteneinsicht wird in der Regel durch Auflage der verlangten Akten bei der k
 
 ###### § 39a[^26]
 
-###### § 40 9. Steuererklärung im ordentlichen Veranlagungsverfahren – a) Aufforderung zur Einreichung der Steuererklärung (§ 142 Abs. 1 StG)
+###### § 40[^27] 9. Steuererklärung im ordentlichen Veranlagungsverfahren – a) Aufforderung zur Einreichung der Steuererklärung (§ 142 Abs. 1 StG)
 
 <sup>1</sup> Das Steuererklärungsverfahren wird sowohl durch persönliche Zustellung der Steuererklärungsformulare an die steuerpflichtigen Personen als auch durch öffentliche Aufforderung zur Einreichung der Steuererklärung im kantonalen Amtsblatt eingeleitet.
 
-<sup>2</sup> Die kantonale Steuerverwaltung stellt die Formulare und Wegleitungen zur Verfügung. Sie besorgt die Zustellung der Formulare an die juristischen Personen und die Amtsblattpublikation.
+<sup>2</sup> Die kantonale Steuerverwaltung stellt die Formulare und Wegleitungen zur Verfügung. Sie besorgt die Zustellung der Formulare unter Vorbehalt von Abs. 3 an die steuerpflichtigen natürlichen Personen und an die juristischen Personen sowie die Amtsblattpublikation.
 
-<sup>3</sup> Die Gemeinden besorgen die Zustellung an die natürlichen Personen. Die Zustellung erfolgt durch diejenige Gemeinde, in welcher die steuerpflichtige Person am Ende der Steuerperiode ihren steuerrechtlichen Wohnsitz oder Aufenthalt hatte. Für Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton ist diejenige Gemeinde zuständig, in der sich am Ende der Steuerperiode der grösste Teil der steuerbaren Werte befand. Im Übrigen erlässt die kantonale Steuerverwaltung die notwendigen Weisungen.
+<sup>3</sup> Die Gemeinden besorgen die Zustellung an die natürlichen Personen, deren Steuerpflicht im ordentlichen Veranlagungsverfahren vor dem 31. Dezember endet. Im Falle des Todes erfolgt die Zustellung an den überlebenden Ehegatten oder die Erben.
 
 ###### § 41 b) Fehlende Zustellung der Steuererklärung (§ 142 Abs. 1 StG)
 
 Wer kein Steuererklärungsformular erhält, hat ein solches zu verlangen.
 
-###### § 42[^27] c) Amtliche Steuererklärung (§ 142 Abs. 2 StG)
+###### § 42[^28] c) Amtliche Steuererklärung (§ 142 Abs. 2 StG)
 
 <sup>1</sup> Personen, die im Kanton nur auf Grund wirtschaftlicher Zugehörigkeit steuerpflichtig sind, können an Stelle der amtlichen Steuererklärung eine Kopie der Steuererklärung des Wohnsitz- oder Sitzkantons einreichen.
 
@@ -292,15 +292,15 @@ Wer kein Steuererklärungsformular erhält, hat ein solches zu verlangen.
 
 <sup>5</sup> Vertretungsvollmachten auf ausserkantonalen Steuererklärungen, die auf der im Kanton Schwyz eingereichten Kopie nicht durchgestrichen werden, gelten bis zu einem allfälligen Widerruf auch für das Verfahren vor den Schwyzer Steuerbehörden.
 
-###### § 43 d) Einreichungsstelle (§ 142 Abs. 2 StG)
+###### § 43[^29] d) Einreichungsstelle (§ 142 Abs. 2 StG)
 
-Natürliche Personen haben ihre Steuererklärung bei der Gemeinde, juristische Personen bei der kantonalen Steuerverwaltung einzureichen. Vorbehalten bleiben abweichende Regelungen durch die kantonale Steuerverwaltung.
+Natürliche und juristische Personen haben ihre Steuererklärung bei der kantonalen Steuerverwaltung einzureichen.
 
-###### § 44[^28] e) Einreichungsfrist (§ 142 Abs. 3 StG) – aa) Für die reguläre Deklaration natürlicher Personen
+###### § 44[^30] e) Einreichungsfrist (§ 142 Abs. 3 StG) – aa) Für die reguläre Deklaration natürlicher Personen
 
 Natürliche Personen haben ihre Steuererklärung für die vorangegangene Steuerperiode jeweils bis zum 31. März einzureichen.
 
-###### § 45[^29] bb) Für die Deklaration natürlicher Personen in Sonderfällen
+###### § 45[^31] bb) Für die Deklaration natürlicher Personen in Sonderfällen
 
 <sup>1</sup> Innert 30 Tagen seit Zustellung der Steuerformulare haben eine Steuererklärung einzureichen:
 
@@ -312,7 +312,7 @@ Natürliche Personen haben ihre Steuererklärung für die vorangegangene Steuerp
 - a) Steuerpflichtige, die ins Ausland wegziehen, für die laufende Steuerperiode bis zum Wegzugstag;
 - b) Steuerpflichtige mit steuerrechtlichem Wohnsitz oder Aufenthalt im Ausland, die ihre wirtschaftliche Steuerpflicht im Kanton Schwyz beenden, für die laufende Steuerperiode bis zur Beendigung der Steuerpflicht.
 
-###### § 46[^30]
+###### § 46[^32]
 
 ###### § 47 dd) Für die Deklaration juristischer Personen
 
@@ -320,7 +320,7 @@ Natürliche Personen haben ihre Steuererklärung für die vorangegangene Steuerp
 
 <sup>2</sup> Bei Konkurs und bei Beendigung der Steuerpflicht infolge Wegzugs ins Ausland oder Wegfalls der wirtschaftlichen Steuerpflicht einer juristischen Person mit steuerrechtlichem Sitz im Ausland ist unverzüglich eine Steuererklärung einzureichen. Das Gleiche gilt für juristische Personen mit Handelsregistereintrag bei Antragstellung auf Löschung und für solche ohne Handelsregistereintrag bei Abschluss der Liquidation.
 
-###### § 48[^31] f) Fristerstreckung
+###### § 48[^33] f) Fristerstreckung
 
 <sup>1</sup> Die Frist zur Einreichung der Steuererklärung und der Beilagen kann auf Gesuch hin erstreckt werden. Das Gesuch ist vor Ablauf der Frist zu stellen.
 
@@ -330,11 +330,11 @@ Natürliche Personen haben ihre Steuererklärung für die vorangegangene Steuerp
 
 <sup>4</sup> Fristerstreckungen für die Deklaration natürlicher und juristischer Personen über den 31. Dezember des auf das Steuerjahr folgenden Kalenderjahres sind nur in besonders begründeten Härtefällen zulässig.
 
-###### § 49[^32] g) Mahnverfahren (§ 142 Abs. 4 StG)
+###### § 49[^34] g) Mahnverfahren (§ 142 Abs. 4 StG)
 
-<sup>1</sup> Steuerpflichtige, welche die Steuererklärung oder die Beilagen nicht rechtzeitig einreichen, werden von der Amtsstelle, bei welcher die Steuererklärung einzureichen ist, vorerst mit gewöhnlicher Post gemahnt. Wird der Mahnung nicht Folge gegeben, erfolgt unter Ansetzung einer Frist von acht Tagen und unter Hinweis auf die Folgen der Unterlassung eine weitere Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
+<sup>1</sup> Steuerpflichtige, welche die Steuererklärung oder die Beilagen nicht rechtzeitig einreichen, werden vorerst mit gewöhnlicher Post gemahnt. Wird der Mahnung nicht Folge geleistet, erfolgt unter Ansetzung einer Frist von acht Tagen und unter Hinweis auf die Folgen der Unterlassung eine weitere Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
 
-<sup>2</sup> Mangelhaft ausgefüllte Formulare oder Beilagen werden von der Amtsstelle, der die Steuererklärung einzureichen ist, unter Ansetzung einer Frist von acht Tagen zur Ergänzung an die steuerpflichte Person zurückgesandt. Wird diese Frist nicht beachtet, erfolgt unter gleicher Fristansetzung und unter Hinweis auf die Folgen der Unterlassung eine Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
+<sup>2</sup> Mangelhaft ausgefüllte Formulare oder mangelhafte Beilagen werden unter Ansetzung einer Frist von acht Tagen zur Ergänzung oder Verbesserung an die steuerpflichtige Person zurückgesandt. Wird diese Frist nicht beachtet, erfolgt unter gleicher Fristansetzung und unter Hinweis auf die Folgen der Unterlassung eine Mahnung mit Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
 
 <sup>3</sup> Steuererklärungen, die entgegen dem Erfordernis gemeinsamer Unterzeichnung gemäss § 133 Abs. 2 StG nur mit der Unterschrift eines Ehegatten eingereicht werden, sind dem nichtunterzeichnenden Ehegatten unter Zustellungsnachweis zurückzusenden. Dabei ist ihm eine Frist von acht Tagen zur Nachholung der Unterschrift und Wiedereinreichung der Formulare anzusetzen. Die steuerpflichtige Person ist auf die Folgen einer allfälligen Unterlassung hinzuweisen.
 
@@ -346,11 +346,9 @@ Die kantonale Steuerverwaltung entscheidet über Gesuche um Wiederherstellung de
 
 Die Aufzeichnungs- und Aufbewahrungspflicht natürlicher Personen mit selbstständiger Erwerbstätigkeit richtet sich nach den Ausführungsvorschriften des Bundessteuerrechts.
 
-###### § 52 k) Prüfung durch die Gemeinden
+###### § 52[^35]
 
-Die eingegangenen Steuererklärungen und Beilagen werden durch die Gemeinden auf Vollständigkeit und formelle Richtigkeit geprüft und an die kantonale Steuerverwaltung weitergeleitet.
-
-###### § 53[^33] 10. Eröffnung der Veranlagung (§ 150 StG)
+###### § 53[^36] 10. Eröffnung der Veranlagung (§ 150 StG)
 
 <sup>1</sup> Die Veranlagungsbehörde setzt in der Veranlagungsverfügung nebst dem in § 150 Abs. 1 StG genannten Verfügungsinhalt fest:
 
@@ -367,7 +365,7 @@ Die eingegangenen Steuererklärungen und Beilagen werden durch die Gemeinden auf
 
 ###### § 55 b) Parteientschädigung (§ 154 StG)
 
-Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale Steuerkommission ist das Ergebnis des Vorverfahrens mit zu berücksichtigen. Insbesondere besteht kein Anspruch auf Parteientschädigung, wenn eine Teilgutheissung der Einsprache nicht über das Ergebnis des Vorverfahrens hinausgeht. Im Übrigen findet § 74 des Verwaltungsrechtspflegegesetzes[^34] Anwendung.
+Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale Steuerkommission ist das Ergebnis des Vorverfahrens mit zu berücksichtigen. Insbesondere besteht kein Anspruch auf Parteientschädigung, wenn eine Teilgutheissung der Einsprache nicht über das Ergebnis des Vorverfahrens hinausgeht. Im Übrigen findet § 74 des Verwaltungsrechtspflegegesetzes[^37] Anwendung.
 
 ###### § 56 12. Besondere Verfahren – a) Haftungsverfügungen (§§ 125 Abs. 2 und 190 StG)
 
@@ -385,31 +383,31 @@ Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale Steu
 
 ###### § 58 13. Inventar (§§ 178 ff. StG)
 
-<sup>1</sup> Für die Aufnahme des Inventars nach den §§ 178 bis 183 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^35] sinngemäss.
+<sup>1</sup> Für die Aufnahme des Inventars nach den §§ 178 bis 183 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^38] sinngemäss.
 
-<sup>2</sup> Die Frist zur Aufnahme des Inventars richtet sich nach Art. 154 Abs. 1 des Bundesgesetzes über die direkte Bundessteuer.[^36]
+<sup>2</sup> Die Frist zur Aufnahme des Inventars richtet sich nach Art. 154 Abs. 1 des Bundesgesetzes über die direkte Bundessteuer.[^39]
 
 # V. Steuerstrafrecht
 
-###### § 59[^37] 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
+###### § 59[^40] 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
 
-<sup>1</sup> Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung.[^38] Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
+<sup>1</sup> Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung.[^41] Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
 
 <sup>2</sup> Die angeklagte Person hat ihre Beweisanträge innert zehn Tagen seit Aufforderung durch das Verwaltungsgericht zu stellen und zu begründen.
 
-###### § 60[^39] 2. Parteientschädigung
+###### § 60[^42] 2. Parteientschädigung
 
 <sup>1</sup> Anspruch auf Parteientschädigung besteht im Verfahren vor Steuerkommission und Verwaltungsgericht.
 
 <sup>2</sup> Im Verfahren vor Steuerkommission findet § 55 sinngemäss Anwendung. Wird im Falle der direkten gerichtlichen Beurteilung das Strafverfahren auf Grund eines Anklagerückzugs innert der Frist zur Anklageergänzung nach § 59 Abs. 1 eingestellt oder wird die Busse auf Grund eines innert derselben Frist gestellten Antrages der Steuerverwaltung herabgesetzt, wird hiefür keine Parteientschädigung ausgerichtet.
 
-<sup>3</sup> Im Übrigen findet § 74 Abs. 1 des Verwaltungsrechtspflegegesetzes (VRP)[^40] sinngemäss Anwendung.
+<sup>3</sup> Im Übrigen findet § 74 Abs. 1 des Verwaltungsrechtspflegegesetzes (VRP)[^43] sinngemäss Anwendung.
 
-###### § 61[^41] 3. Revisionsverfahren
+###### § 61[^44] 3. Revisionsverfahren
 
 Ein rechtskräftig erledigtes Steuerstrafverfahren betreffend Verfahrenspflichtverletzung oder Steuerhinterziehung kann in sinngemässer Anwendung der §§ 61 ff. VRP in Revision gezogen werden. Das weitere Verfahren richtet sich nach den Bestimmungen über das Steuerstrafverfahren.
 
-###### § 62[^42] 4. Vertretung bei Steuervergehen und weiteren Delikten
+###### § 62[^45] 4. Vertretung bei Steuervergehen und weiteren Delikten
 
 Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhängenden Strafverfahren die geschädigten Gemeinwesen.
 
@@ -421,7 +419,7 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 <sup>2</sup> Ausschliesslich neues Recht gilt hinsichtlich Organisation der kantonalen Steuerkommission (§ 33), Steuerausweis (§ 35), Akteneinsicht (§ 38) und Haftungsverfügungen (§ 56).
 
-###### § 64[^43]
+###### § 64[^46]
 
 ###### § 65 c) Strafuntersuchungen
 
@@ -429,7 +427,7 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 <sup>2</sup> Auf Strafuntersuchungen, die nach dem 31. Dezember 2000 eingeleitet werden, ist ausschliesslich neues Recht anwendbar.
 
-###### § 65a[^44] d) Teilrevision 2006
+###### § 65a[^47] d) Teilrevision 2006
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2007 zu Ende gehende Steuerperiode Anwendung.
 
@@ -441,7 +439,7 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 <sup>5</sup> § 53 Abs. 2 findet Anwendung für den Versand von Veranlagungsverfügungen ab dem 1. Januar 2008.
 
-###### § 65b[^45] e) Teilrevision 2009
+###### § 65b[^48] e) Teilrevision 2009
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals Anwendung:
 
@@ -450,25 +448,29 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 <sup>2</sup> Die übrigen Bestimmungen finden periodenunabhängig ab sofort Anwendung.
 
-###### § 65c[^46] f) Teilrevision 2016
+###### § 65c[^49] f) Teilrevision 2016
 
 §§ 12 Abs. 2, 14 Abs. 4 und 14a finden erstmals auf die im Kalenderjahr 2017 zu Ende gehende Steuerperiode Anwendung.
 
+###### § 65d[^50] g) Teilrevision 2017
+
+§§ 40 Abs. 2 und 3, 43, 49 Abs. 1 und 2 finden erstmals auf die im Kalenderjahr 2017 zu Ende gehende Steuerperiode Anwendung.
+
 ###### § 66 2. Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.[^47]
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.[^51]
 
 <sup>2</sup> Auf den gleichen Zeitpunkt werden aufgehoben:
 
-- a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;[^48]
-- b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;[^49]
-- c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom 23. April 1958.[^50]
+- a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;[^52]
+- b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;[^53]
+- c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom 23. April 1958.[^54]
 
 ###### § 67 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-77 mit Änderungen vom 16. Dezember 2003 (GS 20-478), vom 21. Dezember 2004 (GS 20-637), vom 21. November 2006 (GS 21-97), vom 15. Dezember 2009 (GS 22-85a), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131i), vom 10. Dezember 2013 (GS 23-96a), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19a) und vom 13. Dezember 2016 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz und der Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika, GS 24-86a).
+[^1]: GS 20-77 mit Änderungen vom 16. Dezember 2003 (GS 20-478), vom 21. Dezember 2004 (GS 20-637), vom 21. November 2006 (GS 21-97), vom 15. Dezember 2009 (GS 22-85a), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131i), vom 10. Dezember 2013 (GS 23-96a), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19a), vom 13. Dezember 2016 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz und der Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika, GS 24-86a) und vom 12. Dezember 2017 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 25-12a).
 [^2]: SRSZ 172.200.
 [^3]: Überschrift und Absatz in der Fassung vom 21. Oktober 2014 (vorher § 2a).
 [^4]: SR 211.231.
@@ -494,27 +496,31 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung auf
 [^24]: Abs. 2 Bst. c in der Fassung vom 21. November 2006.
 [^25]: Überschrift und Abs. 3 (neu) in der Fassung vom 21. November 2006.
 [^26]: Aufgehoben am 13. Dezember 2016.
-[^27]: Abs. 1 und 2 in der Fassung vom 16. Dezember 2003; Abs. 5 (neu) in der Fassung vom 21. Dezember 2004.
-[^28]: Fassung vom 21. November 2006.
-[^29]: Fassung vom 21. November 2006; bisheriger Abs. 3 aufgehoben.
-[^30]: Aufgehoben am 21. November 2006.
-[^31]: Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 13. Dezember 2016.
-[^32]: Fassung vom 10. Dezember 2013.
-[^33]: Abs. 2 in der Fassung vom 10. Dezember 2013.
-[^34]: SRSZ 234.110.
-[^35]: SR 642.113.
-[^36]: SR 642.11.
-[^37]: Abs. 1 in der Fassung vom 7. Dezember 2010.
-[^38]: SR 312.
-[^39]: Abs. 3 in der Fassung vom 21. Oktober 2014.
-[^40]: SRSZ 234.110.
-[^41]: Fassung vom 21. Oktober 2014.
-[^42]: Fassung vom 15. Dezember 2009.
-[^43]: Aufgehoben am 15. Dezember 2009.
-[^44]: Neu eingefügt am 21. November 2006.
-[^45]: Neu eingefügt am 15. Dezember 2009.
-[^46]: Neu eingefügt am 13. Dezember 2016.
-[^47]: Änderungen vom 16. Dezember 2003 am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) und vom 13. Dezember 2016 am 1. Januar 2017 (Abl 2016 2869) in Kraft getreten.
-[^48]: GS 17-281.
-[^49]: GS 17-132.
-[^50]: GS 14-117.
+[^27]: Abs. 2 und 3 in der Fassung vom 12. Dezember 2017.
+[^28]: Abs. 1 und 2 in der Fassung vom 16. Dezember 2003; Abs. 5 (neu) in der Fassung vom 21. Dezember 2004.
+[^29]: Fassung vom 12. Dezember 2017.
+[^30]: Fassung vom 21. November 2006.
+[^31]: Fassung vom 21. November 2006; bisheriger Abs. 3 aufgehoben.
+[^32]: Aufgehoben am 21. November 2006.
+[^33]: Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 13. Dezember 2016.
+[^34]: Abs. 3 in der Fassung vom 10. Dezember 2013, Abs. 1 und 2 in der Fassung vom 12. Dezember 2017.
+[^35]: Aufgehoben am 12. Dezember 2017.
+[^36]: Abs. 2 in der Fassung vom 10. Dezember 2013.
+[^37]: SRSZ 234.110.
+[^38]: SR 642.113.
+[^39]: SR 642.11.
+[^40]: Abs. 1 in der Fassung vom 7. Dezember 2010.
+[^41]: SR 312.
+[^42]: Abs. 3 in der Fassung vom 21. Oktober 2014.
+[^43]: SRSZ 234.110.
+[^44]: Fassung vom 21. Oktober 2014.
+[^45]: Fassung vom 15. Dezember 2009.
+[^46]: Aufgehoben am 15. Dezember 2009.
+[^47]: Neu eingefügt am 21. November 2006.
+[^48]: Neu eingefügt am 15. Dezember 2009.
+[^49]: Neu eingefügt am 13. Dezember 2016.
+[^50]: Neu eingefügt am 12. Dezember 2017.
+[^51]: Änderungen vom 16. Dezember 2003 am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) vom 13. Dezember 2016 am 1. Januar 2017 (Abl 2016 2869) und vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2856) in Kraft getreten.
+[^52]: GS 17-281.
+[^53]: GS 17-132.
+[^54]: GS 14-117.
