@@ -4,12 +4,12 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accordo multilaterale del 29 ottobre 2014 tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari (con all.)"
 lang: "it"
-version: "2017-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170504-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.653.1
 
@@ -17,10 +17,10 @@ Accordo multilaterale
 tra autorità competenti concernente lo scambio
 automatico di informazioni relative a conti finanziari
 Concluso il 29 ottobre 2014
-Approvato dall’Assemblea federale il 18 dicembre 20152
+Approvato dall’Assemblea federale il 18 dicembre 20151
 Entrato in vigore il 1° gennaio 2017
 
-(Stato 4 maggio 2017)
+(Stato 1° gennaio 2018)
 
 Considerato che le giurisdizioni dei firmatari dell’Accordo multilaterale tra Autorità
 competenti concernente lo scambio automatico di informazioni relative a conti
@@ -49,8 +49,6 @@ Giurisdizione, la definizione dello Standard comune di comunicazione di informaz
 
 RU 2016 4721; FF 2015 4467
 1
-Dal testo originale francese.
-2
 RU 2016 4717
 
 1
@@ -1676,18 +1674,19 @@ della clientela di un’Istituzione finanziaria tenuta alla comunicazione in con
 Per «Entità» si intende una persona giuridica o un dispositivo giuridico quale
 una società di capitali, una società di persone, un trust o una fondazione.
 
-4.
-
-Un’Entità è un’«Entità collegata» a un’altra Entità se una delle due Entità
-controlla l’altra Entità o se le due Entità sono soggette a controllo comune.
 35
 
 0.653.1
 
 Scambio automatico di informazioni in materia fiscale
 
+4.
+
+Un’Entità è un’«Entità collegata» a un’altra Entità se una delle due Entità
+controlla l’altra Entità o se le due Entità sono soggette a controllo comune.
 A tal fine, il controllo comprende il possesso diretto o indiretto di più
 del 50 per cento dei diritti di voto e del valore in un’Entità.
+
 5.
 
 Per «NIF» si intende un codice di identificazione fiscale (o equivalente funzionale in assenza di un codice di identificazione fiscale).
@@ -1735,15 +1734,15 @@ conti non documentati;
 
 procedure amministrative intese a garantire che le Entità e i conti definiti nel
 diritto nazionale come Istituzioni finanziarie non tenute alla comunicazione
-e Conti esclusi continuino a presentare un rischio ridotto di essere utilizzati a
-fini di evasione fiscale; e
 
 Scambio automatico di informazioni relative a conti finanziari.
 Acc. multilaterale tra autorità competenti
 
-5.
-
 0.653.1
+
+e Conti esclusi continuino a presentare un rischio ridotto di essere utilizzati a
+fini di evasione fiscale; e
+5.
 
 efficaci disposizioni di attuazione per affrontare i casi di non conformità.
 
@@ -1754,7 +1753,7 @@ efficaci disposizioni di attuazione per affrontare i casi di non conformità.
 Scambio automatico di informazioni in materia fiscale
 
 Notifica della Svizzera del 4 maggio 2017 conformemente alla Sezione 7
-(1) (d)3
+(1) (d)2
 Con la presente l’Autorità competente della Svizzera notifica al Segretariato
 dell’Organo di coordinamento che, conformemente alla legislazione sulla protezione
 dei dati della Svizzera, essa deve trasmettere le informazioni menzionate nella
@@ -1763,7 +1762,7 @@ sezione 2 del presete Accordo alle seguenti condizioni:
 
 le informazioni trasmesse possono essere utilizzate solo ai fini previsti dalla
 Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa
-in materia fiscale, emendata dal Protocollo del 27 maggio 20104, e dall’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari. Tali dati possono essere
+in materia fiscale, emendata dal Protocollo del 27 maggio 20103, e dall’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari. Tali dati possono essere
 utilizzati per fini diversi soltanto previa autorizzazione dell’autorità competente della Svizzera;
 
 –
@@ -1776,7 +1775,7 @@ dell’uomo, quali la tortura; e
 
 –
 
-in caso di Giurisdizioni il cui regime di protezione dei dati non è stato giudicato adeguato dalla Svizzera o, per analogia, dall’Unione europea5, le seguenti garanzie sono in vigore per quanto attiene ai dati personali trasmessi
+in caso di Giurisdizioni il cui regime di protezione dei dati non è stato giudicato adeguato dalla Svizzera o, per analogia, dall’Unione europea4, le seguenti garanzie sono in vigore per quanto attiene ai dati personali trasmessi
 dall’Autorità competente della Svizzera:
 
 Diritto di accesso, rettifica e cancellazione dei dati
@@ -1797,10 +1796,10 @@ che riceve le informazioni.
 Se provano la loro identità, le persone fisiche possono esigere di far rettificare,
 modificare o cancellare i loro dati personali che si rivelano inesatti. In caso vi siano
 
-3
+2
 
+3
 4
-5
 
 38
 
@@ -1872,23 +1871,46 @@ www.edoeb.admin.ch/datenschutz/00626/00753/index.html?lang=it
 https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/71#ad
 equacy_decision
 
-Campo d’applicazione il 1° gennaio 2017
+Campo d’applicazione il 1° gennaio 20185
 La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità
 competenti concernente lo scambio automatico di informazioni relative a conti
+5
+
+40
+
+RU 2016 4721, 2017 767 e 2018 75. Una versione aggiornata del campo d’applicazione è
+pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
+
+Scambio automatico di informazioni relative a conti finanziari.
+Acc. multilaterale tra autorità competenti
+
+0.653.1
+
 finanziari verso gli Stati e i territori seguenti conformemente al paragrafo 2.1 della
 sezione 7 del presente Accordo:
 Con effetto dal
 
-Australia6
-Canada7
-Corea8
-Giappone9
-Guernesey10
-Isola di Man11
-Islanda12
-Jersey13
-Norvegia14
-
+Andorra6
+Arabia Saudita7
+Argentina8
+Australia9
+Barbados10
+Belize11
+Bermuda12
+Brasile13
+Canada14
+Cayman, Isole15
+Cile16
+Cina17
+Colombia18
+Cook, Isole19
+Corea20
+Costa Rica21
+Curaçao22
+Faeröer, Isole23
+Giappone24
+Groenlandia25
+Guernesey26
 6
 7
 8
@@ -1898,25 +1920,197 @@ Norvegia14
 12
 13
 14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
 
-40
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018*
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018*
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2017
 
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2017
-
+DF del 7 dic. 2017 (RU 2017 7675).
+DF del 7 dic. 2017 (RU 2017 7745).
+DF del 7 dic. 2017 (RU 2017 7679).
 DF del 31 mag. 2016 (RU 2016 4795).
+DF del 7 dic. 2017 (RU 2017 7683).
+DF del 7 dic. 2017 (RU 2017 7685).
+DF del 7 dic. 2017 (RU 2017 7687).
+DF del 7 dic. 2017 (RU 2017 7689).
 DF del 12 dic. 2016 (RU 2016 5307).
+DF del 7 dic. 2017 (RU 2017 7693).
+DF del 7 dic. 2017 (RU 2017 7695).
+DF del 7 dic. 2017 (RU 2017 7697).
+DF del 7 dic. 2017 (RU 2017 7717).
+DF del 7 dic. 2017 (RU 2017 7699).
 DF del 12 dic. 2016 (RU 2016 5309).
+DF del 5 dic. 2017 (RU 2017 7701).
+DF del 7 dic. 2017 (RU 2017 7703).
+DF del 7 dic. 2017 (RU 2017 7705).
 DF del 12 dic. 2016 (RU 2016 5317).
+DF del 7 dic. 2017 (RU 2017 7709).
+
+41
+
+0.653.1
+
+Scambio automatico di informazioni in materia fiscale
+
+Con effetto dal
+
+India27
+Indonesia28
+Islanda29
+Isola di Man30
+Israele31
+Jersey32
+Liechtenstein33
+Malaysia34
+Maurizio35
+Messico36
+Monaco37
+Montserrat38
+Norvegia39
+Nuova Zelanda40
+Russia41
+Saint Kitts e Nevis42
+Saint Vincent e Grenadine43
+San Marino44
+Santa Lucia45
+
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+
+Seicelle46
+Sudafrica47
+Turks e Caicos, Isole48
+
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018*
+
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+
+42
+
 DF del 12 dic. 2016 (RU 2016 5311).
-DF del 12 dic. 2016 (RU 2016 5313).
+DF del 7 dic. 2017 (RU 2017 7711).
+DF del 7 dic. 2017 (RU 2017 7713).
 DF del 12 dic. 2016 (RU 2016 5315).
+DF del 12 dic. 2016 (RU 2016 5313).
+DF del 7 dic. 2017 (RU 2017 7715).
 DF del 12 dic. 2016 (RU 2016 5319).
+DF del 7 dic. 2017 (RU 2017 7719).
+DF del 7 dic. 2017 (RU 2017 7721).
+DF del 5 dic. 2017 (RU 2017 7725).
+DF del 7 dic. 2017 (RU 2017 7727).
+DF del 7 dic. 2017 (RU 2017 7729).
+DF del 7 dic. 2017 (RU 2017 7731).
 DF del 12 dic. 2016 (RU 2016 5321).
+DF del 7 dic. 2017 (RU 2017 7733).
+DF del 7 dic. 2017 (RU 2017 7735).
+DF del 7 dic. 2017 (RU 2017 7737).
+DF del 7 dic. 2017 (RU 2017 7741).
+DF del 7 dic. 2017 (RU 2017 7743).
+DF del 7 dic. 2017 (RU 2017 7739).
+DF del 7 dic. 2017 (RU 2017 7747).
+DF del 7 dic. 2017 (RU 2017 7749).
+
+Scambio automatico di informazioni relative a conti finanziari.
+Acc. multilaterale tra autorità competenti
+
+0.653.1
+
+Con effetto dal
+
+Uruguay49
+Vergini Britanniche, Isole50
+
+1° gennaio 2018
+1° gennaio 2018*
+
+* Questi Stati e territori applicano sistematicamente lo
+scambio automatico di informazioni in modo non reciproco,
+sulla base di una notifica secondo la sezione 7 punto 1 lett. b
+dell’Acc. multilaterale. Questo significa che non ricevono
+dati relativi a conti finanziari da parte della Svizzera, ma le
+trasmettono tali informazioni.
+
+48
+49
+50
+
+DF del 7 dic. 2017 (RU 2017 7751).
+DF del 7 dic. 2017 (RU 2017 7753).
+DF del 7 dic. 2017 (RU 2017 7691).
+
+43
+
+0.653.1
+
+44
+
+Scambio automatico di informazioni in materia fiscale

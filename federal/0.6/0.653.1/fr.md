@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accord multilatéral du 29 octobre 2014 entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers (avec annexe)"
 lang: "fr"
-version: "2017-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170504-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 29 octobre 2014
 Approuvé par l’Assemblée fédérale le 18 décembre 20151
 Entré en vigueur le 1er janvier 2017
 
-(Etat le 4 mai 2017)
+(Etat le 1er janvier 2018)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux
 comptes financiers (l’«Accord») sont des Parties à la Convention concernant
@@ -1993,22 +1993,37 @@ www.edoeb.admin.ch/datenschutz/00626/00753/index.html
 https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/
 71#adequacy_decision
 
-Champ d’application le 1er janvier 2017
+39
+
+0.653.1
+
+Echange automatique de renseignements en matière fiscale
+
+Champ d’application le 1er janvier 20187
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes
 financiers à l’égard des Etats et territoires suivants en vertu de la section 7, par. 2.1,
 de cet accord:
 Effectif dès le
 
-Australie7
-Canada8
-Corée9
-Guernesey10
-Ile de Man11
-Islande12
-Japon13
-Jersey14
-Norvège15
-
+Afrique du Sud8
+Andorre9
+Arabie saoudite10
+Argentine11
+Australie12
+Barbade13
+Belize14
+Bermudes15
+Brésil16
+Canada17
+Chili18
+Chine19
+Colombie20
+Corée21
+Costa Rica22
+Curaçao23
+Groenland24
+Guernesey25
+Îles Caïman26
 7
 8
 9
@@ -2018,31 +2033,193 @@ Norvège15
 13
 14
 15
-
-1er janvier 2017
-1er janvier 2017
-1er janvier 2017
-1er janvier 2017
-1er janvier 2017
-1er janvier 2017
-1er janvier 2017
-1er janvier 2017
-1er janvier 2017
-
-AF du 31 mai 2016 (RO 2016 4795)
-AF du 12 déc. 2016 (RO 2016 5307)
-AF du 12 déc. 2016 (RO 2016 5309)
-AF du 12 déc. 2016 (RO 2016 5311)
-AF du 12 déc. 2016 (RO 2016 5313)
-AF du 12 déc. 2016 (RO 2016 5315)
-AF du 12 déc. 2016 (RO 2016 5317)
-AF du 12 déc. 2016 (RO 2016 5319)
-AF du 12 déc. 2016 (RO 2016 5321)
-
-39
-
-0.653.1
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
 
 40
 
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2017
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018*
+1er janvier 2018
+1er janvier 2017
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2017
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2017
+1er janvier 2018*
+
+RO 2016 4721, 2017 7673, 2018 75. Une version du champ d’application mise à jour est
+publiée sur le site web du AFAE (www.dfae.admin.ch/traites).
+AF du 7 déc. 2017 (RO 2017 7749).
+AF du 7 déc. 2017 (RO 2017 7675).
+AF du 7 déc. 2017 (RO 2017 7745).
+AF du 7 déc. 2017 (RO 2017 7679).
+AF du 31 mai 2016 (RO 2016 4795)
+AF du 7 déc. 2017 (RO 2017 7683).
+AF du 7 déc. 2017 (RO 2017 7685).
+AF du 7 déc. 2017 (RO 2017 7687).
+AF du 7 déc. 2017 (RO 2017 7689).
+AF du 12 déc. 2016 (RO 2016 5307)
+AF du 7 déc. 2017 (RO 2017 7695).
+AF du 7 déc. 2017 (RO 2017 7697).
+AF du 7 déc. 2017 (RO 2017 7717).
+AF du 12 déc. 2016 (RO 2016 5309)
+AF du 5 déc. 2017 (RO 2017 7701)
+AF du 7 déc. 2017 (RO 2017 7703).
+AF du 7 déc. 2017 (RO 2017 7709).
+AF du 12 déc. 2016 (RO 2016 5311)
+
+Echange automatique de renseignements relatifs aux comptes financiers.
+Ac. multilatéral entre autorités compétentes
+
+0.653.1
+
+Effectif dès le
+
+Îles Cook27
+Îles Féroé28
+Ile de Man29
+Îles Turques-et-Caïques30
+Îles Vierges britanniques31
+Inde32
+Indonésie33
+Islande34
+Israël35
+Japon36
+Jersey37
+Liechtenstein38
+Malaisie39
+Maurice40
+Mexique41
+Monaco42
+Montserrat43
+Norvège44
+Nouvelle-Zélande45
+Russie46
+Saint-Kitts-et-Nevis47
+Sainte-Lucie48
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+
+1er janvier 2018
+1er janvier 2018
+1er janvier 2017
+1er janvier 2018*
+1er janvier 2018*
+1er janvier 2018
+1er janvier 2018
+1er janvier 2017
+1er janvier 2018
+1er janvier 2017
+1er janvier 2017
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2017
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+
+AF du 7 déc. 2017 (RO 2017 7693).
+AF du 7 déc. 2017 (RO 2017 7699).
+AF du 7 déc. 2017 (RO 2017 7705).
+AF du 12 déc. 2016 (RO 2016 5313)
+AF du 7 déc. 2017 (RO 2017 7751).
+AF du 7 déc. 2017 (RO 2017 7691).
+AF du 7 déc. 2017 (RO 2017 7711).
+AF du 7 déc. 2017 (RO 2017 7713).
+AF du 12 déc. 2016 (RO 2016 5315)
+AF du 7 déc. 2017 (RO 2017 7715).
+AF du 12 déc. 2016 (RO 2016 5317)
+AF du 12 déc. 2016 (RO 2016 5319)
+AF du 7 déc. 2017 (RO 2017 7719).
+AF du 7 déc. 2017 (RO 2017 7721).
+AF du 5 déc. 2017 (RO 2017 7725)
+AF du 7 déc. 2017 (RO 2017 7727).
+AF du 7 déc. 2017 (RO 2017 7729).
+AF du 7 déc. 2017 (RO 2017 7731).
+AF du 12 déc. 2016 (RO 2016 5321)
+AF du 7 déc. 2017 (RO 2017 7733).
+AF du 7 déc. 2017 (RO 2017 7735).
+AF du 7 déc. 2017 (RO 2017 7737).
+
+41
+
+0.653.1
+
 Echange automatique de renseignements en matière fiscale
+
+Effectif dès le
+
+Saint-Vincent-et-les-Grenadines49
+Saint-Marin50
+Seychelles51
+Uruguay52
+
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+1er janvier 2018
+
+* Ces Etats et territoires appliquent l’échange automatique de
+renseignements de manière non-réciproque permanente sur
+la base d’une notification selon la section 7(1)(b) de
+l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas
+de données relatives aux comptes financiers de la part de la
+Suisse, mais lui transfèrent de tels renseignements.
+
+48
+49
+50
+51
+52
+
+42
+
+AF du 7 déc. 2017 (RO 2017 7739).
+AF du 7 déc. 2017 (RO 2017 7741).
+AF du 7 déc. 2017 (RO 2017 7743).
+AF du 7 déc. 2017 (RO 2017 7747).
+AF du 7 déc. 2017 (RO 2017 7753).
