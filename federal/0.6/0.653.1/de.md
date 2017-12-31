@@ -4,12 +4,12 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage)"
 lang: "de"
-version: "2017-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170504-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.653.1
 
@@ -17,17 +17,17 @@ Multilaterale Vereinbarung
 der zuständigen Behörden über den automatischen
 Informationsaustausch über Finanzkonten
 Abgeschlossen am 29. Oktober 2014
-Von der Bundesversammlung genehmigt am 18. Dezember 20152
+Von der Bundesversammlung genehmigt am 18. Dezember 20151
 In Kraft getreten am 1. Januar 2017
 
-(Stand am 4. Mai 2017)
+(Stand am 1. Januar 2018)
 
 In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über
 Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die
 gegenseitige Amtshilfe in Steuersachen beziehungsweise des Übereinkommens über
 die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll zur Änderung
 des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen geänderten
-Fassung («Amtshilfeübereinkommen»)3 oder darunter fallende Hoheitsgebiete sind
+Fassung («Amtshilfeübereinkommen»)2 oder darunter fallende Hoheitsgebiete sind
 oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht
 bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem ersten
 Austausch von Informationen über Finanzkonten für sie in Kraft und wirksam sein
@@ -46,12 +46,11 @@ Erfüllung der Melde- und Sorgfaltspflichten vorgesehen ist, Informationen über
 bestimmte Konten zu melden und entsprechende Verfahren zur Erfüllung der Sorgfaltspflichten einzuhalten;
 in der Erwägung, dass das Recht der Staaten voraussichtlich von Zeit zu Zeit geändert wird, um Aktualisierungen des gemeinsamen Meldestandards Rechnung zu
 tragen, und dass, sobald diese Änderungen von einem Staat in Kraft gesetzt wurden,
+
 AS 2016 4721; BBl 2015 5437
 1
-Übersetzung des französischen Originaltextes
-2
 AS 2016 4717
-3
+2
 SR 0.652.1
 
 1
@@ -157,7 +156,7 @@ nach dem sonstigen Recht dieses Staates zukommt.
 
 Automatischer Informationsaustausch in Steuersachen
 
-Abschnitt 2:4
+Abschnitt 2:3
 Austausch von Informationen in Bezug auf meldepflichtige Konten
 1.1 Gemäss den Artikeln 6 und 22 des Amtshilfeübereinkommens und vorbehaltlich
 der geltenden Melde- und Sorgfaltsvorschriften nach dem gemeinsamen Meldestandard wird jede zuständige Behörde die gemäss diesen Vorschriften beschafften und
@@ -170,7 +169,7 @@ Anhang A aufgeführten Staaten übermitteln.
 2. Die für jedes meldepflichtige Konto eines anderen Staates auszutauschenden
 Informationen sind:
 
-4
+3
 
 4
 
@@ -1709,18 +1708,18 @@ beziehungsweise ausgenommene Konten gelten, weiterhin ein geringes Risiko besteh
 wirksamen Durchsetzungsbestimmungen bei Nichteinhaltung der Vorschriften.
 
 Notifikation der Schweiz vom 4. Mai 2017 nach Abschnitt 7 Absatz 1
-Buchstabe d5
+Buchstabe d4
 Die zuständige Behörde der Schweiz notifiziert hiermit dem Sekretariat des Koordinierungsgremiums, dass sie die in Abschnitt 2 dieser Vereinbarung festgelegten
 Informationen gemäss der Datenschutzgesetzgebung der Schweiz übermittelt, vorausgesetzt:
 
-5
+4
 
-6
+5
 
 –
 
 die übermittelten Informationen werden ausschliesslich für die im Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25. Januar
-1988 in der mit dem Protokoll vom 27. Mai 2010 revidierten Fassung6 und
+1988 in der mit dem Protokoll vom 27. Mai 2010 revidierten Fassung5 und
 in der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten festgelegten Zwecke
 verwendet, für welche die Übermittlung dieser Daten vorgesehen ist. Die
 Verwendung dieser Daten zu anderen Zwecken ist nur mit vorgängiger Zustimmung der zuständigen Behörde der Schweiz möglich;
@@ -1742,7 +1741,7 @@ Automatischer Informationsaustausch in Steuersachen
 erhält, in Verfahren verwendet oder veröffentlicht werden, welche die Verhängung oder Vollstreckung der Todesstrafe oder eine andere schwere Verletzung der Menschenrechte wie Folter zur Folge hätten; und
 –
 
-für einen anderen als von der Schweiz oder analogieweise von der Europäischen Union7 hinsichtlich der Datenschutzregelung als angemessen erachteten Staat gelten folgende Garantien bezüglich der von der Schweiz übermittelten Personendaten:
+für einen anderen als von der Schweiz oder analogieweise von der Europäischen Union6 hinsichtlich der Datenschutzregelung als angemessen erachteten Staat gelten folgende Garantien bezüglich der von der Schweiz übermittelten Personendaten:
 
 Recht auf Auskunft, Berichtigung und Löschung der Daten
 Jede natürliche Person, die ihre Identität ausweist, hat das Recht auf Auskunft über
@@ -1773,8 +1772,11 @@ Jede natürliche Person muss das Recht haben, bei Schäden aus der fehlerhaften
 Verwendung von der zuständigen Behörde der Schweiz übermittelter Personendaten
 durch die zuständige Behörde, welche die Informationen erhält, in geeigneter Weise
 Beschwerde einzulegen.
+Datensicherheit
+Die zuständige Behörde, welche die Informationen von der zuständigen Behörde der
+Schweiz erhält, muss Massnahmen zum Schutz der übermittelten Informationen
 
-7
+6
 
 38
 
@@ -1785,9 +1787,6 @@ Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
-Datensicherheit
-Die zuständige Behörde, welche die Informationen von der zuständigen Behörde der
-Schweiz erhält, muss Massnahmen zum Schutz der übermittelten Informationen
 ergreifen, so insbesondere gegen den unbefugten Zugriff auf diese Daten sowie
 gegen jegliche unbefugte Änderung und Weitergabe dieser Daten.
 Datenaufbewahrung
@@ -1828,22 +1827,81 @@ dequacy_decision
 
 Automatischer Informationsaustausch in Steuersachen
 
-Geltungsbereich am 1. Januar 2017
+Geltungsbereich am 1. Januar 20187
 Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den
 automatischen Informationsaustausch über Finanzkonten in Bezug auf die folgenden
 Staaten und Gebiete gebunden, gemäss Abschnitt 7 Absatz 2.1 dieser Vereinbarung:
 Wirksam ab
 
-Australien8
-Kanada9
-Korea10
-Guernsey11
-Insel Man12
-Island13
-Japan14
-Jersey15
-Norwegen16
+Andorra8
 
+1. Januar 2018
+
+Argentinien9
+
+1. Januar 2018
+
+Australien10
+
+1. Januar 2017
+
+Barbados11
+
+1. Januar 2018
+
+Belize12
+
+1. Januar 2018
+
+Bermuda13
+
+1. Januar 2018*
+
+Brasilien14
+
+1. Januar 2018
+
+Britische Jungferninseln15
+
+1. Januar 2018*
+
+Kaimaninseln16
+
+1. Januar 2018*
+
+Chile17
+
+1. Januar 2018
+
+China18
+
+1. Januar 2018
+
+Cookinseln19
+
+1. Januar 2018
+
+Costa Rica20
+
+1. Januar 2018
+
+Curaçao21
+
+1. Januar 2018
+
+Färöer-Inseln22
+
+1. Januar 2018
+
+Grönland23
+
+1. Januar 2018
+
+Guernsey24
+
+1. Januar 2017
+
+7
 8
 9
 10
@@ -1853,25 +1911,229 @@ Norwegen16
 14
 15
 16
+17
+18
+19
+20
+21
+22
+23
+24
 
 40
 
-1. Januar 2017
-1. Januar 2017
-1. Januar 2017
-1. Januar 2017
-1. Januar 2017
-1. Januar 2017
-1. Januar 2017
-1. Januar 2017
+AS 2016 4721, 2017 7673, 2018 75. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+BB vom 5. Dez. 2017 (AS 2017 7675)
+BB vom 5. Dez. 2017 (AS 2017 7679)
+BB vom 31. Mai 2016 (AS 2016 4795)
+BB vom 5. Dez. 2017 (AS 2017 7683)
+BB vom 5. Dez. 2017 (AS 2017 7685)
+BB vom 5. Dez. 2017 (AS 2017 7687)
+BB vom 5. Dez. 2017 (AS 2017 7689)
+BB vom 5. Dez. 2017 (AS 2017 7691)
+BB vom 5. Dez. 2017 (AS 2017 7693)
+BB vom 5. Dez. 2017 (AS 2017 7695)
+BB vom 5. Dez. 2017 (AS 2017 7697)
+BB vom 5. Dez. 2017 (AS 2017 7699)
+BB vom 5. Dez. 2017 (AS 2017 7701)
+BB vom 5. Dez. 2017 (AS 2017 7703)
+BB vom 5. Dez. 2017 (AS 2017 7705)
+BB vom 5. Dez. 2017 (AS 2017 7709)
+BB vom 12. Dez. 2016 (AS 2016 5311)
+
+Automatischer Informationsaustausch über Finanzkonten.
+Multilaterale Vereinb. der zuständigen Behörden
+
+0.653.1
+
+Wirksam ab
+
+Indien25
+
+1. Januar 2018
+
+Indonesien26
+
+1. Januar 2018
+
+Insel Man27
+
 1. Januar 2017
 
-BB vom 31. Mai 2016 (AS 2016 4795)
-BB vom 12. Dez. 2016 (AS 2016 5307)
-BB vom 12. Dez. 2016 (AS 2016 5309)
-BB vom 12. Dez. 2016 (AS 2016 5311)
+Island28
+
+1. Januar 2017
+
+Israel29
+
+1. Januar 2018
+
+Japan30
+
+1. Januar 2017
+
+Jersey31
+
+1. Januar 2017
+
+Kanada32
+
+1. Januar 2017
+
+Kolumbien33
+
+1. Januar 2018
+
+Korea34
+
+1. Januar 2017
+
+Liechtenstein35
+
+1. Januar 2018
+
+Malaysia36
+
+1. Januar 2018
+
+Mauritius37
+
+1. Januar 2018
+
+Mexiko38
+
+1. Januar 2018
+
+Monaco39
+
+1. Januar 2018
+
+Montserrat40
+
+1. Januar 2018
+
+Neuseeland41
+
+1. Januar 2018
+
+Norwegen42
+
+1. Januar 2017
+
+Russland43
+
+1. Januar 2018
+
+Saint Kitts und Nevis44
+
+1. Januar 2018
+
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+
+BB vom 5. Dez. 2017 (AS 2017 7711)
+BB vom 5. Dez. 2017 (AS 2017 7713)
 BB vom 12. Dez. 2016 (AS 2016 5313)
 BB vom 12. Dez. 2016 (AS 2016 5315)
+BB vom 5. Dez. 2017 (AS 2017 7715)
 BB vom 12. Dez. 2016 (AS 2016 5317)
 BB vom 12. Dez. 2016 (AS 2016 5319)
+BB vom 12. Dez. 2016 (AS 2016 5307)
+BB vom 5. Dez. 2017 (AS 2017 7715)
+BB vom 12. Dez. 2016 (AS 2016 5309)
+BB vom 5. Dez. 2017 (AS 2017 7719)
+BB vom 5. Dez. 2017 (AS 2017 7721)
+BB vom 5. Dez. 2017 (AS 2017 7725)
+BB vom 5. Dez. 2017 (AS 2017 7727)
+BB vom 5. Dez. 2017 (AS 2017 7729)
+BB vom 5. Dez. 2017 (AS 2017 7731)
+BB vom 12. Dez. 2017 (AS 2017 7733)
 BB vom 12. Dez. 2016 (AS 2016 5321)
+BB vom 5. Dez. 2017 (AS 2017 7735)
+BB vom 5. Dez. 2017 (AS 2017 7737)
+
+41
+
+0.653.1
+
+Automatischer Informationsaustausch in Steuersachen
+
+Wirksam ab
+
+Saint Lucia45
+
+1. Januar 2018
+
+Saint Vincent und die Grenadinen46
+
+1. Januar 2018
+
+San Marino47
+
+1. Januar 2018
+
+Saudi-Arabien48
+
+1. Januar 2018
+
+Seychellen49
+
+1. Januar 2018
+
+Südafrika50
+
+1. Januar 2018
+
+Turks- und Caicos-Inseln51
+
+1. Januar 2018*
+
+Uruguay52
+
+1. Januar 2018
+
+* Diese Staaten und Territorien wenden den automatischen
+Informationsaustausch gestützt auf eine Notifikation gemäss
+Abschnitt 7 (1)(b) der Multilateralen Vereinbarung ständig
+in nichtreziproker Weise an. Dies bedeutet, dass sie keine
+Daten über Finanzkonten von der Schweiz erhalten, der
+Schweiz aber solche Informationen übermitteln werden.
+
+45
+46
+47
+48
+49
+50
+51
+52
+
+42
+
+BB vom 5. Dez. 2017 (AS 2017 7739)
+BB vom 5. Dez. 2017 (AS 2017 7741)
+BB vom 5. Dez. 2017 (AS 2017 7743)
+BB vom 6. Dez. 2017 (AS 2017 7745)
+BB vom 5. Dez. 2017 (AS 2017 7747)
+BB vom 5. Dez. 2017 (AS 2017 7749)
+BB vom 5. Dez. 2017 (AS 2017 7751)
+BB vom 5. Dez. 2017 (AS 2017 7753)
