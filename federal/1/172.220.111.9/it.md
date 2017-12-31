@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA)"
 short: "OPers-PRA"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale impiegato per la promozione
 della pace, il rafforzamento dei diritti dell’uomo
 e l’aiuto umanitario
 (OPers-PRA)
-del 2 dicembre 2005 (Stato 1° gennaio 2017)
+del 2 dicembre 2005 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 capoverso 1 della legge del 24 marzo 20001 sul personale
@@ -65,7 +65,7 @@ RS 974.0
 RS 193.9
 7
 Nuovo testo giusta il n. I 1 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5971).
+(RU 2010 5971)
 
 1
 
@@ -227,97 +227,18 @@ Art. 8
 Documenti di viaggio e di legittimazione
 
 Il servizio competente, in collaborazione con il DFAE, procura i documenti di viaggio e di legittimazione necessari.
-Art. 9
+Art. 916
 
 Conferimento di grado per una determinata durata
 
-Nell’ambito delle loro competenze, i dipartimenti possono conferire alle persone in
-missione, per la durata dell’impiego, un determinato grado, se ciò è necessario
-all’esercizio della loro funzione.
-Art. 10
-
-Elaborazione di dati personali
-
-1 Per la gestione del personale il servizio competente istituisce una banca dei dati
-
-elettronica o manuale.
-2 Può trattare i seguenti dati:
-
-a.
-
-cognome, nome e data di nascita;
-
-b.
-
-attinenza e nazionalità;
-
-c.
-
-religione;
-
-d.
-
-stato civile;
-
-e.
-
-numero AVS;
-
-f.
-
-numero di passaporto;
-
-g.
-
-curriculum professionale e militare;
-
-h.
-
-indirizzo del luogo di residenza e a cui rivolgersi in caso di emergenza;
-
-i.
-
-indicazioni relative al rapporto di lavoro, come il contratto di lavoro, la
-descrizione del posto di lavoro o le decisioni fondate su una valutazione della persona in questione;
-
-j.
-
-qualifiche assegnate da organizzazioni partner alle persone che prendono
-parte a un impiego.
-
-3 Il servizio competente può organizzare la collezione di dati elettronica sotto forma
-
-di sistema chiuso non collegato ad altre collezioni o sistemi, oppure può prevedere
-un collegamento con il sistema BV Plus ai sensi dell’articolo 29 capoverso 3
-dell’ordinanza del 3 luglio 200116 concernente la protezione dei dati personali
-nell’Amministrazione federale.
-16
-
-4
-
-[RU 2001 2251, 2009 5101 art. 17. RU 2011 5589 art 42 cpv. 2]. Vedi ora l’O del 26 ott.
-2011 sulla protezione dei dati personali del personale federale (RS 172.220.111.4).
-
-Personale impiegato per la promozione della pace,
-il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
-
-172.220.111.9
-
-4 Tranne i dati personali e i profili di personalità degni di particolare protezione, il
-
-servizio competente può inoltre rendere noti agli altri servizi competenti dati personali mediante procedura di richiamo, nonché concedere loro il diritto di immettere
-dati.
-5 Per il rimanente si applica l’ordinanza del 3 luglio 2001 concernente la protezione
-
-dei dati personali nell’Amministrazione federale, in particolare per quanto concerne
-il diritto d’accesso, la rettifica e la trasmissione di dati a terzi, i dati relativi ai candidati a un posto di lavoro, i dati raccolti su supporto cartaceo e i dati relativi alla
-salute.
+Il conferimento di grado per la durata dell’impiego è retto dall’articolo 75 dell’ordinanza del 22 novembre 201717 concernente l’obbligo di prestare servizio militare.
+Art. 1018
 Art. 11
 
 Visita medica
 
 La persona in via d’assunzione deve compilare un questionario medico. Deve sottoporsi alle visite mediche e ai trattamenti profilattici e terapeutici ritenuti necessari
-dal servizio medico dell’Amministrazione federale17 o dal servizio competente per
+dal servizio medico dell’Amministrazione federale19 o dal servizio competente per
 l’impiego.
 
 Capitolo 3: Inizio del rapporto di lavoro
@@ -340,20 +261,29 @@ Condizioni particolari
 
 candidato rinunci a farsi accompagnare dai famigliari durante l’impiego. Esso tiene
 conto delle condizioni di vita e di lavoro e delle opportunità di formazione per i
+16
+17
+18
+19
+
+4
+
+Nuovo testo giusta il n. II 1 dell’all. 7 all’O del 22 nov. 2017 concernente l’obbligo di
+prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+RS 512.21
+Abrogato dal n. II 3 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati personali
+del personale federale, con effetto dal 1° gen. 2018 (RU 2017 7271).
+MedicalService (AeD)
+
+Personale impiegato per la promozione della pace,
+il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
+
+172.220.111.9
+
 bambini nel luogo d’impiego. La possibilità di operare un ricongiungimento famigliare è menzionata esplicitamente nel contratto.
 2 Se necessario all’adempimento di compiti di sovranità nazionale, il servizio com-
 
 petente può riservare l’assunzione alle persone di nazionalità svizzera.
-
-17
-
-MedicalService (AeD)
-
-5
-
-172.220.111.9
-
-Consiglio federale e Amministrazione federale
 
 Capitolo 4: Prestazioni del datore di lavoro
 Sezione 1: Stipendio
@@ -401,26 +331,19 @@ Aumenti di stipendio
 
 un anno d’impiego oppure se la persona assume una funzione attribuita a una classe
 di stipendio superiore.
-2 Gli aumenti di stipendio non possono superare l’evoluzione prevista dall’artico-
 
-lo 39 capoverso 3 OPers18 per il livello di valutazione 3. Quando la persona assume
-una funzione attribuita a una classe di stipendio superiore, il servizio competente
-può derogare a questa regola se lo stipendio non corrisponde al valore effettivo della
-funzione.19
-18
-19
-
-6
-
-RS 172.220.111.3
-Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-
-Personale impiegato per la promozione della pace,
-il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
+5
 
 172.220.111.9
 
+Consiglio federale e Amministrazione federale
+
+2 Gli aumenti di stipendio non possono superare l’evoluzione prevista dall’artico-
+
+lo 39 capoverso 3 OPers20 per il livello di valutazione 3. Quando la persona assume
+una funzione attribuita a una classe di stipendio superiore, il servizio competente
+può derogare a questa regola se lo stipendio non corrisponde al valore effettivo della
+funzione.21
 3 Lo stipendio degli impiegati della Confederazione ai sensi dell’articolo 12 capo-
 
 verso 2 viene aumentato conformemente al capoverso 2 solo se l’impiego si protrae
@@ -468,31 +391,35 @@ altri dipartimenti. L’importo non deve superare gli 800 franchi al mese.
 3 Esso fa rapporto ogni anno al DFF sull’ammontare delle indennità di rischio corri-
 
 sposte per luogo d’impiego.
+20
+21
+
+6
+
+RS 172.220.111.3
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+
+Personale impiegato per la promozione della pace,
+il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
+
 Art. 20
+
+172.220.111.9
 
 Indennità versate da terzi
 
 Le indennità versate da un Paese, da un’organizzazione internazionale o da terzi
-devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers20.
-
-20
-
-RS 172.220.111.3
-
-7
-
-172.220.111.9
-
-Consiglio federale e Amministrazione federale
+devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers22.
 
 Sezione 3: Prestazioni sociali
 Art. 21
 
-Cassa pensione21
+Cassa pensione23
 
 1 Per la durata del rapporto di lavoro, il personale è assicurato presso la Cassa pen-
 
-sioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 200722 per gli impiegati e gli aventi diritto alle
+sioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 200724 per gli impiegati e gli aventi diritto alle
 rendite della cassa di previdenza della Confederazione.
 2 Se il salario annuo determinante di un dipendente della Confederazione subisce
 
@@ -513,11 +440,30 @@ Assicurazione
 
 1 Il personale è assicurato contro le malattie e gli incidenti secondo la legge federale
 
-del 19 giugno 199223 sull’assicurazione militare.
+del 19 giugno 199225 sull’assicurazione militare.
 2 Il DFAE coordina, d’intesa con il DFF, la conclusione di eventuali assicurazioni
 
 complementari adeguate per i rischi relativi ai costi di cura, invalidità e morte non
 compresi nelle prestazioni dell’assicurazione militare.
+
+22
+23
+
+24
+25
+
+RS 172.220.111.3
+Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug.
+2008 (RU 2008 2181).
+RS 172.220.141.1
+RS 833.1
+
+7
+
+172.220.111.9
+
+Consiglio federale e Amministrazione federale
 
 Sezione 4: Orario di lavoro, vacanze, congedi
 Art. 23
@@ -534,25 +480,6 @@ Vacanze
 
 sentono, il servizio competente può concedere eccezionalmente una settimana di
 vacanza supplementare a partire dal compimento del 50° anno di età.
-
-21
-
-22
-23
-
-8
-
-Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto
-federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug.
-2008 (RU 2008 2181).
-RS 172.220.141.1
-RS 833.1
-
-Personale impiegato per la promozione della pace,
-il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
-
-172.220.111.9
-
 2 Con questo diritto sono compensati i giorni festivi nel luogo d’impiego. I giorni
 
 festivi ufficiali svizzeri che cadono in un giorno lavorativo possono essere compensati mediante tempo libero, sempre che le esigenze di servizio lo consentano.
@@ -592,7 +519,16 @@ viaggi di vacanza pagati, il diritto ai viaggi di vacanza pagati viene ridotto i
 corrispondente.
 7 Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul
 
-luogo d’impiego, il servizio competente può decidere di pagare, al posto di un viaggio di vacanza per la persona assunta, il viaggio di un familiare in visita nel luogo
+luogo d’impiego, il servizio competente può decidere di pagare, al posto di un viag-
+
+8
+
+Personale impiegato per la promozione della pace,
+il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
+
+172.220.111.9
+
+gio di vacanza per la persona assunta, il viaggio di un familiare in visita nel luogo
 d’impiego. Il servizio assume al massimo i costi di cui al capoverso 4.
 Art. 26
 
@@ -611,12 +547,6 @@ due giorni lavorativi per il proprio matrimonio, compreso il matrimonio civile;
 c.
 
 due giorni lavorativi per la nascita di un figlio proprio (padre);
-
-9
-
-172.220.111.9
-
-Consiglio federale e Amministrazione federale
 
 d.
 
@@ -668,34 +598,25 @@ Equipaggiamento personale
 Confederazione.
 2 Esso organizza il trasporto e ne copre le spese effettive.
 
+9
+
+172.220.111.9
 Art. 29
+
+Consiglio federale e Amministrazione federale
 
 Spese di viaggio
 
 1 Il servizio competente assume i costi del viaggio diretto andata e ritorno. Questi
 
 costi sono calcolati in conformità degli articoli 45, 46 e 47 capoversi 1 e 2
-dell’ordinanza del DFF del 6 dicembre 200124 concernente l’ordinanza sul personale
-federale (O-OPers).25
+dell’ordinanza del DFF del 6 dicembre 200126 concernente l’ordinanza sul personale
+federale (O-OPers).27
 2 Se i costi effettivi di un viaggio autorizzato con il proprio veicolo superano, per-
 
 nottamenti e pasti compresi, i costi del volo diretto, il servizio competente versa al
 massimo l’importo corrispondente al prezzo del biglietto d’aereo conformemente al
 capoverso 1.
-24
-25
-
-10
-
-RS 172.220.111.31
-Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1631).
-
-Personale impiegato per la promozione della pace,
-il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
-
-172.220.111.9
-
 3 Il servizio competente non assume costi di viaggio quando è data la possibilità di
 
 viaggiare gratuitamente.
@@ -734,7 +655,22 @@ d’impiego.
 4 Il servizio competente non assume o assume solo una parte dei costi di vitto e
 
 alloggio delle persone assunte che prendono domicilio nel luogo d’impiego.
+
+26
+27
+
+10
+
+RS 172.220.111.31
+Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1631).
+
+Personale impiegato per la promozione della pace,
+il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
+
 Art. 32
+
+172.220.111.9
 
 Costi dei viaggi di servizio ordinati
 
@@ -747,25 +683,11 @@ Costi di formazione dei figli
 1 Il servizio competente assume i costi del viaggio diretto andata e ritorno. Questi
 
 costi sono calcolati in conformità degli articoli 45, 46 e 47 capoversi 1 e 2
-dell’ordinanza del DFF del 6 dicembre 200126 concernente l’ordinanza sul personale
-federale (O-OPers).27
-
-26
-27
-
-RS 172.220.111.31
-Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1631).
-
-11
-
-172.220.111.9
-
-Consiglio federale e Amministrazione federale
-
+dell’ordinanza del DFF del 6 dicembre 200128 concernente l’ordinanza sul personale
+federale (O-OPers).29
 2 Si applicano per analogia gli articoli 128 e 129 dell’ordinanza del DFAE del
 
-20 settembre 200228 concernente l’ordinanza sul personale federale (O-OPersDFAE).
+20 settembre 200230 concernente l’ordinanza sul personale federale (O-OPersDFAE).
 Art. 34
 
 Costi accessori
@@ -782,7 +704,7 @@ Altre indennità
 
 perdita di oggetti appartenenti alla persona assunta, senza che questa ne abbia colpa
 alcuna, fino a un importo di 5000 franchi se i danni non sono coperti dall’assicurazione militare, da un’assicurazione privata o dalla responsabilità civile di terzi.
-2 ...29
+2 ...31
 3 Su richiesta il servizio competente può rifondere a chi esercita un’attività indipen-
 
 dente le spese comprovate derivanti dal mantenimento del proprio ufficio o studio
@@ -795,6 +717,23 @@ Se un altro Paese, un’organizzazione internazionale o terzi assumono una parte
 costi di cui agli articoli 28–35, il servizio competente va informato senza indugio.
 Queste indennità vengono compensate con le prestazioni previste dalla presente
 ordinanza.
+28
+29
+30
+31
+
+RS 172.220.111.31
+Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1631).
+RS 172.220.111.343.3
+Abrogato dal n. III 2 dell’O del 2 dic. 2016 sul personale federale, con effetto dal 1° gen.
+2017 (RU 2016 4507).
+
+11
+
+172.220.111.9
+
+Consiglio federale e Amministrazione federale
 
 Capitolo 5: Obblighi del personale
 Art. 37
@@ -802,28 +741,9 @@ Art. 37
 Responsabilità
 
 La responsabilità per danni e quella penale sono rette dalla legge del 14 marzo
-195830 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
-legge militare del 3 febbraio 1995 e dal codice penale militare del 13 giugno 192731.
-
-28
-29
-30
-31
-
-12
-
-RS 172.220.111.343.3
-Abrogato dal n. III 2 dell’O del 2 dic. 2016 sul personale federale, con effetto dal 1° gen.
-2017 (RU 2016 4507).
-RS 170.32
-RS 321.0
-
-Personale impiegato per la promozione della pace,
-il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
-
+195832 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
+legge militare del 3 febbraio 1995 e dal codice penale militare del 13 giugno 192733.
 Art. 38
-
-172.220.111.9
 
 Segreto d’ufficio
 
@@ -861,13 +781,28 @@ Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 aprile 199632 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
+L’ordinanza del 24 aprile 199634 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
+
+32
+33
+34
+
+12
+
+RS 170.32
+RS 321.0
+[RU 1996 1343, 1999 2449, 2001 121]
+
+Personale impiegato per la promozione della pace,
+il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
 
 Art. 42
 
+172.220.111.9
+
 Modifica del diritto vigente
 
-…33
+…35
 Art. 43
 
 Disposizioni transitorie
@@ -878,18 +813,6 @@ stato il diritto anteriore.
 2 Le persone che hanno concluso un contratto di lavoro a tempo indeterminato prima
 
 del 1° gennaio 2006 sottostanno alle nuove disposizioni a partire dal 1° luglio 2006.
-32
-33
-
-[RU 1996 1343, 1999 2449, 2001 121]
-Le mod. possono essere consultate alla RU 2005 5607.
-
-13
-
-172.220.111.9
-
-Consiglio federale e Amministrazione federale
-
 Il servizio competente in virtù delle nuove disposizioni sottopone a queste persone
 un contratto di lavoro in forma scritta ai sensi dell’articolo 12 e impartisce loro un
 termine di almeno due settimane affinché possano firmarlo entro il 1° luglio 2006.
@@ -904,12 +827,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-14
+35
 
-Personale impiegato per la promozione della pace,
-il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
+Le mod. possono essere consultate alla RU 2005 5607.
+
+13
 
 172.220.111.9
+
+Consiglio federale e Amministrazione federale
 
 Allegato 1
 (art. 30 cpv. 3)
@@ -921,20 +847,15 @@ persona
 
 fino a tre mesi
 
-più di tre mesi
-e fino a un anno
-
-più di un anno
-e fino a due anni
-
-più di due anni
-
 per ogni
+persona adulta
+
 25 kg trasporto 100 kg
 250 kg
 500 kg
-persona adulta aereo
+aereo
 trasporto aereo trasporto aereo trasporto aereo
+
 oppure –
 
 per ogni
@@ -943,7 +864,15 @@ bambino
 –
 oppure –
 
+più di tre mesi
+e fino a un anno
+
 –
+
+più di un anno
+e fino a due anni
+
+più di due anni
 
 1000 kg
 500 kg
@@ -993,6 +922,8 @@ bambino
 –
 oppure –
 
+14
+
 –
 
 500 kg
@@ -1016,11 +947,10 @@ marittimo o
 terrestre + 50 kg terrestre + 50 kg
 trasporto aereo trasporto aereo
 
-15
+Personale impiegato per la promozione della pace,
+il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
 
 172.220.111.9
-
-Consiglio federale e Amministrazione federale
 
 Allegato 2
 (art. 14 cpv. 2)
@@ -1051,13 +981,11 @@ Impiegati con formazione ed esperienza necessarie e con formazione specifica, ai
 quali sono affidati compiti tecnici o dirigenziali qualificati in ambito militare, scientifico, tecnico, logistico o amministrativo, che svolgono in modo indipendente in un
 contesto internazionale.
 Ne fanno parte ad esempio osservatori elettorali, consulenti di polizia, periti doganali, supervisori allo sminamento 1, ufficiali di riparazioni, ufficiali automobilisti.
-
-16
-
-Personale impiegato per la promozione della pace,
-il rafforzamento dei diritti dell’uomo e l’aiuto umanitario. O
+15
 
 172.220.111.9
+
+Consiglio federale e Amministrazione federale
 
 Fascia di funzione 5
 Classi di stipendio di riferimento 22–25
@@ -1089,10 +1017,4 @@ settore in seno a un’organizzazione a una missione internazionale, o che inter
 Ne fanno parte ad esempio rappresentanti speciali del Segretario generale dell’ONU,
 scienziati, esperti di polizia, capi di polizia, periti doganali.
 
-17
-
-172.220.111.9
-
-18
-
-Consiglio federale e Amministrazione federale
+16
