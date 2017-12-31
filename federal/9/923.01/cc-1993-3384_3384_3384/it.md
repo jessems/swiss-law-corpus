@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordinanza del 24 novembre 1993 concernente la legge federale sulla pesca (OLFP)"
 short: "OLFP"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20170501-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge federale sulla pesca
 923.01
 
 (OLFP)
-del 24 novembre 1993 (Stato 1° maggio 2017)
+del 24 novembre 1993 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoversi 1 e 2, 5 capoverso 1, 6 capoverso 3 e 21 capoverso 1
@@ -153,11 +153,11 @@ Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 201
 Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
 (RU 2017 2613).
 
-923.01
-
-LF sulla pesca. O
+Legge federale sulla pesca. O
 
 Art. 2a12
+
+923.01
 
 Divieti di pesca
 
@@ -290,11 +290,11 @@ Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 201
 (RU 2014 473).
 Introdotto dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3951).
 
-923.01
-
-LF sulla pesca. O
+Legge federale sulla pesca. O
 
 Art. 5d23
+
+923.01
 
 Disposizione penale
 
@@ -446,9 +446,9 @@ Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
 (RU 2006 3951).
 
-923.01
+Legge federale sulla pesca. O
 
-LF sulla pesca. O
+923.01
 
 3 Nei casi secondo il capoverso 2 lettere a–c, i Cantoni possono emanare prescrizioni
 
@@ -553,7 +553,9 @@ dell’attuazione della pianificazione.
 
 essere stabilite in via definita nella pianificazione, l’autorità consulta l’Ufficio
 federale prima di prendere una decisione in merito al progetto di risanamento. In
-vista della domanda di cui all’articolo 17d capoverso 1 dell’ordinanza del 7 dicembre 199838 sull’energia (OEn), l’Ufficio federale verifica l’adempimento dei requisiti di cui all’appendice 1.7 numero 2 OEn.
+vista della domanda di cui all’articolo 30 capoverso 1 dell’ordinanza del
+1° novembre 201738 sull’energia (OEn), l’Ufficio federale verifica l’adempimento
+dei requisiti di cui all’allegato 3 numero 2 OEn.39
 3 Su richiesta dell’autorità, i detentori di centrali idroelettriche esaminano l’efficacia
 
 delle misure adottate.
@@ -574,6 +576,7 @@ pesci e gamberi che godono del grado di protezione 1–3.
 immissioni di pesci e di gamberi dell’anno precedente. I dati vanno suddivisi secondo:
 
 38
+39
 
 8
 
@@ -588,16 +591,17 @@ specie di pesci e di gamberi;
 c.
 
 pesca professionale e pesca con la lenza.
-
 RS 730.01
+Nuovo testo del per. giusta il n. II 3 dell’all. 7 all’O del 1° nov. 2017 sull’energia, in
+vigore dal 1° gen. 2018 (RU 2017 6889).
+
+Legge federale sulla pesca. O
 
 923.01
 
-LF sulla pesca. O
-
 3 Inoltre comunicano all’Ufficio federale i risultati dei loro rilevamenti sulla compo-
 
-sizione delle popolazioni di pesci e di gamberi, nonché delle misure adottate secondo l’articolo 9a.39
+sizione delle popolazioni di pesci e di gamberi, nonché delle misure adottate secondo l’articolo 9a.40
 Art. 11
 
 Rilevamenti sulle popolazioni di pesci e di gamberi
@@ -632,12 +636,12 @@ le modalità di valutazione dei risultati.
 2 L’Ufficio federale emana d’intesa con l’Ufficio federale della sicurezza alimentare
 
 e di veterinaria direttive sui metodi di marcatura che non sottostanno all’obbligo di
-autorizzazione ai sensi dell’articolo 18 della legge federale del 16 dicembre 200540
-sulla protezione degli animali.41
+autorizzazione ai sensi dell’articolo 18 della legge federale del 16 dicembre 200541
+sulla protezione degli animali.42
 3 Per i rilevamenti possono essere impiegati soltanto apparecchi di cattura elettrici
 
 che funzionano a corrente continua o a impulsi.
-Art. 1242
+Art. 1243
 
 Aiuti finanziari
 
@@ -665,10 +669,10 @@ l’informazione dell’intera popolazione o di un’intera regione linguistica.
 
 a.
 
-39
 40
 41
 42
+43
 
 40 per cento per l’adempimento di convenzioni internazionali sulla pesca;
 
@@ -715,7 +719,7 @@ sulla data di realizzazione. Le domande presentate da terzi devono inoltre esser
 corredate da una presa di posizione del servizio cantonale della pesca.
 5 Gli aiuti finanziari sono concessi dall’Ufficio federale.
 
-Sezione 4:43 Acque internazionali
+Sezione 4:44 Acque internazionali
 Art. 13
 
 Rappresentanza della Svizzera in organi internazionali
@@ -725,29 +729,29 @@ Rappresentanza della Svizzera in organi internazionali
 zere di confine secondo l’articolo 25 della legge (accordi sulla pesca), la Svizzera è
 rappresentata come segue:
 
-43
 44
 45
-
 46
+
+47
 
 10
 
 a.
 
-Lago Lemano44:
+Lago Lemano45:
 nella Commissione consultiva, da una persona nominata dalla Confederazione e, per ciascuno dei Cantoni Vaud, Vallese e Ginevra, da una persona
 da essi nominata;
 
 b.
 
-Doubs45:
+Doubs46:
 nella Commissione mista, da una persona nominata dalla Confederazione e,
 per ciascuno dei Cantoni Neuchâtel e Giura, da una persona da essi nominata;
 
 c.
 
-Lago Superiore di Costanza46:
+Lago Superiore di Costanza47:
 nella Conferenza internazionale dei plenipotenziari, da una persona nominata dalla Confederazione e, per ciascuno dei Cantoni San Gallo e Turgovia,
 da una persona da essi nominata;
 Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 15 nov. 1997 (RU 1997 2278).
@@ -760,20 +764,20 @@ Conv. del 5 lug.1893 tra il Consiglio federale svizzero e i Governi del Baden, d
 Baviera, del Liechtenstein, dell’Austria-Ungheria e del Württemberg che stabilisce
 disposizioni uniformi per la pesca nel Lago di Costanza (Conv. di Bregenz, RS 0.923.31).
 
-LF sulla pesca. O
+Legge federale sulla pesca. O
 
 923.01
 
 d.
 
-Lago Inferiore di Costanza e Reno lacustre47:
+Lago Inferiore di Costanza e Reno lacustre48:
 1. da una persona nominata dalla Confederazione,
 2. nella Commissione sulla pesca, da una persona competente per la vigilanza cantonale sulla pesca nominata dal Cantone Turgovia e dalle altre
-persone secondo il § 33 dell’Accordo48:
+persone secondo il § 33 dell’Accordo49:
 
 e.
 
-Alto Reno49:
+Alto Reno50:
 1. da una persona nominata dalla Confederazione,
 2. nella Commissione sulla pesca nell’Alto Reno, da una persona nominata dalla Confederazione e, per ciascuno dei Cantoni Zurigo, Basilea
 Città, Basilea Campagna, Argovia, Sciaffusa e Turgovia, da una persona da essi nominata,
@@ -783,7 +787,7 @@ Cantone Sciaffusa;
 
 f.
 
-Lago Maggiore, Lago di Lugano e Tresa50:
+Lago Maggiore, Lago di Lugano e Tresa51:
 1. nella Commissione italo-svizzera per la pesca, da una persona nominata
 dalla Confederazione e da due persone nominate dal Cantone Ticino,
 2. nella sottocommissione, dalle persone nominate dal rappresentante
@@ -791,7 +795,7 @@ della Confederazione.
 
 2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
-cazioni (Dipartimento)51 nomina il rappresentante della Confederazione e comunica
+cazioni (Dipartimento)52 nomina il rappresentante della Confederazione e comunica
 la nomina alle Parti alle Convenzioni. Il rappresentante della Confederazione comunica alle Parti alle Convenzioni i nominativi delle persone nominate dai Cantoni.
 3 Il rappresentante della Confederazione ha pieni poteri in materia di trattative e
 
@@ -802,12 +806,12 @@ legge è di competenza normativa dei Cantoni, nella votazione, il rappresentante
 Confederazione è tenuto a rispettare il parere unanime dei rappresentanti dei Cantoni. Se dette persone non riescono a raggiungere un parere unanime e se esistono
 motivi importanti, il rappresentante della Confederazione può decidere circa il voto.
 
-47
 48
 49
-
 50
+
 51
+52
 
 Acc. del 2 nov. 1977 tra la Confederazione Svizzera e il Paese del Baden-Württemberg
 sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre (RS 0.923.411).
@@ -859,7 +863,7 @@ Art. 15
 Applicazione del diritto federale
 
 La legge e la presente ordinanza sono applicabili nella misura in cui non contraddicano gli accordi sulla pesca e le loro disposizioni d’esecuzione.
-Art. 1652
+Art. 1653
 Art. 17
 
 Disposizioni penali
@@ -873,7 +877,7 @@ legge.
 
 2 Il perseguimento penale incombe ai Cantoni.
 
-52
+53
 
 12
 
@@ -881,14 +885,14 @@ Abrogato dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul 
 e la semplificazione delle procedure d’approvazione dei piani, con effetto dal
 1° mar. 2000 (RU 2000 703).
 
+Legge federale sulla pesca. O
+
 923.01
 
-LF sulla pesca. O
-
-Sezione 4a:53 Esecuzione
+Sezione 4a:54 Esecuzione
 Art. 17a
 
-Esecuzione da parte dei Cantoni e della Confederazione54
+Esecuzione da parte dei Cantoni e della Confederazione55
 
 1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attri-
 
@@ -909,8 +913,8 @@ pesca, le autorità federali consultano l’Ufficio federale.
 
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
-del 21 maggio 200855 sulla geoinformazione.56
-Art. 17b57
+del 21 maggio 200856 sulla geoinformazione.57
+Art. 17b58
 
 Informazione
 
@@ -924,12 +928,12 @@ dati necessari.
 torio; a tal fine danno indicazioni sulle misure adottate a favore dei pesci e dei
 gamberi e sulla relativa efficacia.
 
-53
-
 54
+
 55
 56
 57
+58
 
 Introdotto dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sulcoordinamento
 e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
@@ -948,8 +952,8 @@ Introdotto dal n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 
 
 Pesca
 
-Sezione 558: Disposizioni finali
-Art. 1859
+Sezione 559: Disposizioni finali
+Art. 1860
 
 Abrogazione e modificazione del diritto vigente
 
@@ -957,30 +961,29 @@ Abrogazione e modificazione del diritto vigente
 
 a.
 
-l’ordinanza dell’8 dicembre 197560 concernente la legge federale sulla
+l’ordinanza dell’8 dicembre 197561 concernente la legge federale sulla
 pesca;
 
 b.
 
-l’ordinanza del 27 settembre 197661 concernente l’immissione di pesci erbivori nelle acque svizzere;
+l’ordinanza del 27 settembre 197662 concernente l’immissione di pesci erbivori nelle acque svizzere;
 
 c.
 
-l’ordinanza dell’11 novembre 197662 del DFI concernente il perfezionamento dei pescatori professionisti;
+l’ordinanza dell’11 novembre 197663 del DFI concernente il perfezionamento dei pescatori professionisti;
 
 d.
 
-l’ordinanza del 7 novembre 197763 del DFI sulla pesca elettrica.
+l’ordinanza del 7 novembre 197764 del DFI sulla pesca elettrica.
 
-2 …64
+2 …65
 
-Art. 1965
+Art. 1966
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
-58
 59
 60
 61
@@ -988,6 +991,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1994.
 63
 64
 65
+66
 
 14
 
@@ -1003,9 +1007,9 @@ Originario art. 14.
 
 923.01
 
-LF sulla pesca. O
+Legge federale sulla pesca. O
 
-Allegato 166
+Allegato 167
 (art. 2a, 5, 5b, 6–8)
 
 Specie indigene di pesci e di gamberi
@@ -1066,7 +1070,7 @@ Triotto
 Pigo
 Gardon
 Scardola
-66
+67
 
 Bacini imbriferi naturalia
 
@@ -1377,7 +1381,7 @@ Giura, Lago di Costanza
 
 923.01
 
-LF sulla pesca. O
+Legge federale sulla pesca. O
 
 Nome italiano/locale
 
@@ -1429,7 +1433,7 @@ fortemente protetto a livello europeo secondo la Convenzione di Berna.
 
 Pesca
 
-Allegato 267
+Allegato 268
 (art. 7 e 8)
 
 Pesci per i quali non è necessaria l’autorizzazione per
@@ -1449,6 +1453,9 @@ Impianti di piscicoltura e di soggiorno;
 laghi di montagna e d’accumulazione
 alpini senza libera migrazione dei pesci
 a monte e a valle; acque ferme artificiali appositamente allestite per la pesca
+
+Trota di lago canadese Salvelinus namaycush
+
 Impianti di piscicoltura e di soggiorno;
 laghi di montagna e bacini
 d’accumulazione alpini
@@ -1460,8 +1467,9 @@ sulla flora
 Impianti di piscicoltura e di soggiorno;
 biotopi in cui oggi il lucioperca è
 presente senza creare effetti indesiderati sulla fauna e sulla flora
+Impianti di piscicoltura e di soggiorno;
+piccoli specchi d’acqua artificiali
 
-Trota di lago canadese Salvelinus namaycush
 Salmerino di fonte
 
 Salvelinus fontinalis
@@ -1471,37 +1479,45 @@ Lucioperca, sandra
 Sander lucioperca
 
 Carpa a specchio e
-varietà d’allevamento
+Cyprinus carpio
+varietà d’allevamento (varietà d’allevamento)
 simili
 Carassio
+Carassius carassius
 Carassio dorato
+
+Carassius auratus
+
 Carassio gibelio
+
+Carassius gibelio
+
 Ido
 
-Cyprinus carpio
-(varietà d’allevamento)
-
-67
-
-18
-
-Carassius carassius
-Carassius auratus
-Carassius gibelio
 Leuciscus idus
 (varietà d’allevamento)
 
-Impianti di piscicoltura e di soggiorno; piccoli specchi d’acqua
-artificiali
+68
+
+18
+
+Impianti di piscicoltura e di soggiorno;
+piccoli specchi d’acqua artificiali
+Impianti di piscicoltura e di soggiorno;
+piccoli specchi d’acqua artificiali
+Impianti di piscicoltura e di soggiorno;
+piccoli specchi d’acqua artificiali
+Impianti di piscicoltura e di soggiorno;
+piccoli specchi d’acqua artificiali
 
 Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
 
 923.01
 
-LF sulla pesca. O
+Legge federale sulla pesca. O
 
-Allegato 368
+Allegato 369
 (art. 7, 8 e 9a)
 
 Specie, razze e varietà di pesci e di gamberi la cui presenza
@@ -1543,7 +1559,7 @@ Neogobius gymnotrachelus
 Proterorhinus semilunaris
 Reptantia senza Astacus astacus, Austropotamobius pallipes e Austropotamobius torrentium
 
-68
+69
 
 Nuovo testo giusta il n. II dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
 (RU 2017 2613).
@@ -1554,7 +1570,7 @@ Nuovo testo giusta il n. II dell’O del 22 mar. 2017, in vigore dal 1° mag. 20
 
 Pesca
 
-Allegato 469
+Allegato 470
 (art. 9b)
 
 Pianificazione delle misure concernenti centrali idroelettriche
@@ -1579,7 +1595,7 @@ indicazioni sulla presunta necessità di adottare misure di risanamento in funzi
 
 zione definitiva contenente:
 
-69
+70
 
 20
 
