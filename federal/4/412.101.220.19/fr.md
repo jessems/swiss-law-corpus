@@ -4,27 +4,25 @@ sr: "412.101.220.19"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/36"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale d'aide-menuisière/aide-menuisier avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-36-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-36-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.19
 
-Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale<br>Aide-menuisière/Aide-menuisier <br>avec attestation fédérale de formation <br>professionnelle (AFP)**[^2]**
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’aide‑menuisière/aide-menuisier avec attestation fédérale de formation professionnelle (AFP)[^1]* [^2]
 
-du 1<sup>er</sup> décembre 2005 (Etat le 1<sup>er</sup> janvier 2013)
+du 1<sup>er</sup> décembre 2005 (État le 1<sup>er</sup> janvier 2018)
 
-| 30506 | Aide-menuisière AFP/Aide-menuisier AFP |
+| 30506 | Aide-menuisière AFP/Aide-menuisier AFP Schreinerpraktikerin EBA/Schreinerpraktiker EBA Falegname CFP |
 |---|---|
-|  | Schreinerpraktikerin EBA/Schreinerpraktiker EBA |
-|  | Falegname CFP |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^3],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^4],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs[^5] (OLT 5)[^6],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^4], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:
+arrête:[^6]
 
 # Section 1 Objet, domaines spécifiques et durée<sup>2</sup>
 
@@ -36,11 +34,11 @@ arrête:
 
 Les aides-menuisiers se distinguent notamment par les activités et les comportements suivants:
 
-- a. Ils effectuent des travaux simples dans des domaines d’activités limités, en atelier ou sur les chantiers, seuls ou en équipe.
-- b. Ils connaissent les matériaux les plus importants et les propriétés de ces derniers dans leur domaine d’activités propre.
-- c. Ils utilisent avec compétence les outils ainsi que les machines portatives et stationnaires dans le respect de la sécurité au travail et de la protection de la santé.
-- d. Ils comprennent les dessins professionnels simples, les réalisent et effectuent des travaux de montage simples.
-- e. Ils respectent les normes et les prescriptions en vigueur dans la branche, ainsi que les principes écologiques.
+- a. ils effectuent des travaux simples dans des domaines d’activités limités, en atelier ou sur les chantiers, seuls ou en équipe;
+- b. ils connaissent les matériaux les plus importants et les propriétés de ces derniers dans leur domaine d’activités propre;
+- c. ils utilisent avec compétence les outils ainsi que les machines portatives et stationnaires dans le respect de la sécurité au travail et de la protection de la santé;
+- d. ils comprennent les dessins professionnels simples, les réalisent et effectuent des travaux de montage simples;
+- e. ils respectent les normes et les prescriptions en vigueur dans la branche, ainsi que les principes écologiques.
 
 <sup>3</sup>
 
@@ -101,21 +99,19 @@ Les compétences sociales et personnelles concernent les domaines suivants:
 - d. approche et action axées sur la qualité;
 - e. comportement écologique.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^8]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation donnent aux personnes en formation des directives et des recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et ils les leur expliquent.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
-<sup>2</sup> Ces directives et recommandations sont dispensées dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup>
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-- a. travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir[^8].
-
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé<sup>7</sup>.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -271,7 +267,7 @@ Pour les personnes qui ont suivi la formation préalable hors du cadre de la for
 
 <sup>3</sup> Le bulletin de notes mentionne la note globale et les notes de chaque domaine de qualification.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation des aides-menuisiers
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation des aides-menuisiers
 
 ###### Art. 22
 
@@ -311,15 +307,15 @@ La commission est chargée des tâches suivantes:
 
 <sup>3</sup> La présente modification du 15 novembre 2012 entre en vigueur le 1<sup>er</sup> janvier 2013[^12].
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: Version du 15 novembre 2012, entrée en vigueur au 1er janvier 2013
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: Version du 15 nov. 2012, en vigueur depuis le 1er janv. 2013
 [^3]: RS 412.10
 [^4]: RS 412.101
 [^5]: RS 822.115
-[^6]: Version du 15 novembre 2012, entrée en vigueur au 1er janvier 2013
-[^7]: Introduit suite à la modification du 15 novembre 2012, entrée en vigueur au 1er janvier 2013
-[^8]: Version du 15 novembre 2012, entrée en vigueur au 1er janvier 2013
-[^9]: Version du 15 novembre 2012, entrée en vigueur au 1er janvier 2013
+[^6]: Nouvelle teneur selon le ch. I 12 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
+[^8]: Nouvelle teneur selon le ch. II 12 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: Version du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
 [^10]: RS 172.31
-[^11]: Introduit suite à la modification du 15 novembre 2012, entrée en vigueur au 1er janvier 2013
-[^12]: Introduit suite à la modification du 15 novembre 2012, entrée en vigueur au 1er janvier 2013
+[^11]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
+[^12]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.

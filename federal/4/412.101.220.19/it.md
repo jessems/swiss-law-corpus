@@ -4,27 +4,27 @@ sr: "412.101.220.19"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/36"
 title: "Ordinanza della SEFRI del 1° dicembre 2005 sulla formazione professionale di base Falegname con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2006-36-20130101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2006-36-20180101-it-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.19
 
-Ordinanza della SEFRI**[^1]**<br>sulla formazione professionale di base <br>Falegname CFP con certificato federale <br>di formazione pratica (CFP)**[^2]**
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Falegname CFP con certificato federale <br>di formazione pratica (CFP)[^1]
 
-del 1° dicembre 2005 (Stato 1° gennaio 2013)
+del 1° dicembre 2005 (Stato 1° gennaio 2018)
 
 | 30506 | Falegname CFP |
 |---|---|
 |  | Schreinerpraktikerin EBA/Schreinerpraktiker EBA |
 |  | Aide-menuisière AFP/Aide-menuisier AFP |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^3] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^4] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^5] sulla protezione dei giovani lavoratori (OLL 5)[^6],
+visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^5]
 
 # Sezione 1: Oggetto, orientamenti e durata<sup>1</sup>
 
@@ -47,7 +47,7 @@ I falegnami CFP svolgono, in particolare, le seguenti attività e si contraddist
 La professione di falegname di livello CFP prevede i seguenti orientamenti:
 
 - a. falegnameria;
-- b. costruzione di finestre[^7].
+- b. costruzione di finestre[^6].
 
 <sup>4</sup> L’orientamento viene riportato nel contratto di tirocinio prima dell’inizio della formazione professionale di base<sup>5</sup>.
 
@@ -103,19 +103,17 @@ La competenza sociale e personale comprende:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^7]
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup>
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-- a. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire[^8].
-
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione<sup>6</sup>.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -255,7 +253,7 @@ Per il calcolo della nota complessiva valgono i campi di qualificazione con la s
 
 <sup>3</sup> Se si ripetono due semestri di insegnamento professionale, fa stato la nuova nota scolastica.
 
-<sup>4</sup> Se si ripetono i corsi interaziendali durante due semestri, fa stato la nuova nota scolastica dei corsi 5 e 7 oppure la nota di un esame sostituivo[^9].
+<sup>4</sup> Se si ripetono i corsi interaziendali durante due semestri, fa stato la nuova nota scolastica dei corsi 5 e 7 oppure la nota di un esame sostituivo[^8].
 
 ###### Art. 20 Casi particolari
 
@@ -280,13 +278,13 @@ Le persone che hanno assolto la formazione precedente diversamente da quanto dis
 La Commissione svizzera per lo sviluppo professionale e la qualità per falegnami CFP ha la seguente composizione:
 
 - a. tre rappresentanti dell’Associazione svizzera fabbricanti mobili e serramenti (ASFMS);
-- b. due rappresentanti della *Fédération romande des entr**e**prises de menuiserie, ébénisterie et charpenterie*(*FRM*);
+- b. due rappresentanti della *Fédération romande des entreprises de menuiserie, ébénisterie et charpenterie*(*FRM*);
 - c. un rappresentante dei docenti di materie professionali;
 - d. un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^10] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^9] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -301,7 +299,7 @@ La Commissione ha i seguenti compiti:
 
 <sup>1</sup> L’autorità cantonale competente decide in merito al riconoscimento dell’equipollenza delle formazioni pilota precedenti o di titoli a livello del certificato federale di formazione pratica (CFP).
 
-<sup>2</sup> La modifica del 15 novembre 2012 si applica a tutte le persone che hanno cominciato la formazione dopo il 1° gennaio 2013[^11].
+<sup>2</sup> La modifica del 15 novembre 2012 si applica a tutte le persone che hanno cominciato la formazione dopo il 1° gennaio 2013[^10].
 
 ###### Art. 24 Entrata in vigore
 
@@ -311,14 +309,13 @@ La Commissione ha i seguenti compiti:
 
 <sup>3</sup> La presente modifica del 15 novembre 2012 entra in vigore il 1° gennaio 2013<sup>9</sup>.
 
-[^1]: RU 2006 201 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: Versione del 15 novembre 2012, in vigore dal 1° gennaio 2013
-[^3]: RS 412.10
-[^4]: RS 412.101
-[^5]: RS 822.115
-[^6]: Versione del 15 novembre 2012, in vigore dal 1° gennaio 2013
-[^7]: Aggiunto mediante modifica del 15 novembre 2012, in vigore dal 1° gennaio 2013
+[^1]: RU 2006 201 Versione del 15 novembre 2012, in vigore dal 1° gennaio 2013
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 12 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Aggiunto mediante modifica del 15 novembre 2012, in vigore dal 1° gennaio 2013
+[^7]: Nuovo testo giusta il n. II 12 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^8]: Versione del 15 novembre 2012, in vigore dal 1° gennaio 2013
-[^9]: Versione del 15 novembre 2012, in vigore dal 1° gennaio 2013
-[^10]: RS 172.31
-[^11]: Aggiunto mediante modifica del 15 novembre 2012, in vigore dal 1° gennaio 2013.
+[^9]: RS 172.31
+[^10]: Aggiunto mediante modifica del 15 novembre 2012, in vigore dal 1° gennaio 2013.
