@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/2237/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/2454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufs- und Weiterbildung
 
 (GBW)
 
-Vom 06.03.2007 (Stand 01.08.2016)
+Vom 06.03.2007 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -366,7 +366,9 @@ beschliesst:
 
 ###### § 42 Kantonales Angebot
 
-<sup>1</sup> Neben der Wahrnehmung der im Schulgesetz vom 17. März 1981[^4] festgehaltenen Aufgaben können die Beratungsdienste für Ausbildung und Beruf Interessierte bei der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Unterstützung ist eine Zusatzleistung im Sinne von § 1 Abs. 2 des Dekrets über die Schuldienste vom 29. April 1986[^5].
+<sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung ist in § 61 des Schulgesetzes vom 17. März 1981[^4] geregelt. \*
+
+<sup>2</sup> Zusätzlich zu den dort festgehaltenen Aufgaben kann sie Interessierte bei der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Dienstleistung ist kostenpflichtig. \*
 
 # 8. Finanzierung
 
@@ -440,7 +442,7 @@ beschliesst:
 
 <sup>6</sup> Für kantonale Angebote in der beruflichen Grundbildung kann der Regierungsrat Gemeindebeiträge bestimmen, die sich aus dem Durchschnitt der Gemeindebeiträge der nichtkantonalen Berufsfachschulen per 30. Juni 2007 ergeben. \*
 
-<sup>7</sup> Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^6] an. \*
+<sup>7</sup> Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^5] an. \*
 
 ###### § 50 Gemeindebeiträge bei ausserkantonalem Schulbesuch
 
@@ -600,7 +602,7 @@ beschliesst:
 
 <sup>1</sup> Können sich das Departement Bildung, Kultur und Sport und Dritte bei bestehendem Rahmenvertrag über Inhalt und Modalitäten des Leistungsvertrags nicht einigen, erlässt das Departement eine Verfügung, die mit Beschwerde an das Verwaltungsgericht weitergezogen werden kann.
 
-<sup>2</sup> Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Departements ist ausgeschlossen. Der Entscheid des Verwaltungsgerichts ist abschliessend. Das übrige Verfahren richtet sich sinngemäss nach den Bestimmungen des Dekrets über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG) vom 2. Dezember 2003[^7].
+<sup>2</sup> Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Departements ist ausgeschlossen. Der Entscheid des Verwaltungsgerichts ist abschliessend. Das übrige Verfahren richtet sich sinngemäss nach den Bestimmungen des Dekrets über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG) vom 2. Dezember 2003[^6].
 
 ###### § 68 Strafverfolgung
 
@@ -652,7 +654,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 16. Juli 2007*
 
-*Inkrafttreten: 1. Januar 2008*[^8]
+*Inkrafttreten: 1. Januar 2008*[^7]
 
 2007 S. 289
 
@@ -703,6 +705,8 @@ i.V. Ommerli
 | 20.10.2015 | 01.08.2016 | § 70 | aufgehoben | 2016/3-02 |
 | 20.10.2015 | 01.08.2016 | § 71 Abs. 4<sup>bis</sup> | eingefügt | 2016/3-02 |
 | 20.10.2015 | 01.08.2016 | § 72 | aufgehoben | 2016/3-02 |
+| 22.11.2016 | 01.01.2018 | § 42 Abs. 1 | geändert | 2017/8-02 |
+| 22.11.2016 | 01.01.2018 | § 42 Abs. 2 | eingefügt | 2017/8-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -713,6 +717,8 @@ i.V. Ommerli
 | § 5b | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
 | § 20 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 20 Abs. 1<sup>bis</sup> | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 42 Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 42 Abs. 2 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 44 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 47 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 332 |
 | § 47 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
@@ -756,7 +762,6 @@ i.V. Ommerli
 [^2]: SR 412.101
 [^3]: SAR 713.100
 [^4]: SAR 401.100
-[^5]: SAR 405.110
-[^6]: SAR 411.210
-[^7]: SAR 331.210
-[^8]: RRB vom 7. November 2007
+[^5]: SAR 411.210
+[^6]: SAR 331.210
+[^7]: RRB vom 7. November 2007
