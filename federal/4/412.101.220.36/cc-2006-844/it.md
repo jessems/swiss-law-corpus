@@ -4,354 +4,698 @@ sr: "412.101.220.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/844"
 title: "Ordinanza della SEFRI del 1° dicembre 2006 sulla formazione professionale di base Selvicoltrice/Selvicoltore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/844/20150801/it/xml/fedlex-data-admin-ch-eli-cc-2006-844-20150801-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/844/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-844-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
+
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Selvicoltrice/Selvicoltore con
+attestato federale di capacità (AFC)
 
 412.101.220.36
 
-Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Selvicoltrice/Selvicoltore con <br>attestato federale di capacità (AFC)
+del 1° dicembre 2006 (Stato 1° gennaio 2018)
 
-del 1° dicembre 2006 (Stato 1° agosto 2015)
+19102
 
-| 19102 | Selvicoltrice AFC/Selvicoltore AFC |
-|---|---|
-|  | Forstwartin EFZ/Forstwart EFZ |
-|  | Forestière-bûcheronne CFC/Forestier-bûcheron CFC |
+Selvicoltrice AFC/Selvicoltore AFC
+Forstwartin EFZ/Forstwart EFZ
+Forestière-bûcheronne CFC/Forestier-bûcheron CFC
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5)[^5],
+Sezione 1: Oggetto e durata
+Art. 1
 
-ordina:
+Denominazione e profilo professionale
 
-# Sezione 1: Oggetto e durata
+1 La denominazione professionale è selvicoltrice AFC/selvicoltore AFC.
+2 I selvicoltori attendono a lavori specifici nel bosco e negli ecosistemi limitrofi. Il
 
-###### Art. 1 Denominazione e profilo professionale
+loro profilo professionale implica in particolare i seguenti comportamenti e attività:
+a.
 
-<sup>1</sup> La denominazione professionale è selvicoltrice AFC/selvicoltore AFC.
+adempimento di compiti e risoluzione di problemi nella raccolta del legname, nella rinnovazione e cura del bosco, di bordi di bosco, siepi e altri biotopi, nel campo della protezione del bosco, delle costruzioni forestali e dell’ingegneria naturalistica;
 
-<sup>2</sup>
+b.
 
-I selvicoltori attendono a lavori specifici nel bosco e negli ecosistemi limitrofi. Il loro profilo professionale implica in particolare i seguenti comportamenti e attività:
+rispetto nel lavoro a contatto con la natura e utilizzo in modo professionale e
+autonomo delle tecniche e degli strumenti di lavoro appropriati;
 
-- a. adempimento di compiti e risoluzione di problemi nella raccolta del legname, nella rinnovazione e cura del bosco, di bordi di bosco, siepi e altri biotopi, nel campo della protezione del bosco, delle costruzioni forestali e dell’ingegneria naturalistica;
-- b. rispetto nel lavoro a contatto con la natura e utilizzo in modo professionale e autonomo delle tecniche e degli strumenti di lavoro appropriati;
-- c. forte consapevolezza dell’importanza della sicurezza, capacità di lavorare in gruppo e comunicativa.
+c.
 
-###### Art. 2 Durata, ammissione e inizio
+forte consapevolezza dell’importanza della sicurezza, capacità di lavorare in
+gruppo e comunicativa.
 
-<sup>1</sup> La formazione professionale di base dura tre anni.
+RU 2006 5687
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 25 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
+delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+1
 
-<sup>3</sup> Per iniziare la formazione di base è necessario presentare preventivamente alle autorità cantonali un certificato medico. Detto certificato considera esclusivamente aspetti della medicina del lavoro e attesta l’idoneità del candidato a svolgere, con o senza riserva, i lavori descritti nella presente ordinanza.
+412.101.220.36
+Art. 2
 
-<sup>4</sup> L’autorità cantonale approva il contratto di tirocinio tenendo conto del certificato medico.
+Istruzione professionale
 
-# Sezione 2: Obiettivi ed esigenze
+Durata, ammissione e inizio
 
-###### Art. 3 Competenze
+1 La formazione professionale di base dura tre anni.
+2 L’inizio della formazione professionale di base segue il calendario scolastico della
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative secondo gli articoli 4–7.
+relativa scuola professionale.
+3 Per iniziare la formazione di base è necessario presentare preventivamente alle
 
-<sup>2</sup> Essi valgono per tutti i luoghi di formazione.
+autorità cantonali un certificato medico. Detto certificato considera esclusivamente
+aspetti della medicina del lavoro e attesta l’idoneità del candidato a svolgere, con o
+senza riserva, i lavori descritti nella presente ordinanza.
+4 L’autorità cantonale approva il contratto di tirocinio tenendo conto del certificato
 
-###### Art. 4 Competenza professionale
+medico.
+
+Sezione 2: Obiettivi ed esigenze
+Art. 3
+
+Competenze
+
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
+
+sotto forma di competenze operative secondo gli articoli 4–7.
+2 Essi valgono per tutti i luoghi di formazione.
+
+Art. 4
+
+Competenza professionale
 
 La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. raccolta del legname;
-- b. rinnovazione e cura del bosco e di altri ecosistemi;
-- c. protezione del bosco;
-- d. costruzioni forestali;
-- e. impiego e manutenzione di strumenti di lavoro;
-- f. protezione della salute e sicurezza sul lavoro;
-- g. mansioni aziendali.
+raccolta del legname;
 
-###### Art. 5 Competenza metodologica
+b.
+
+rinnovazione e cura del bosco e di altri ecosistemi;
+
+c.
+
+protezione del bosco;
+
+d.
+
+costruzioni forestali;
+
+e.
+
+impiego e manutenzione di strumenti di lavoro;
+
+f.
+
+protezione della salute e sicurezza sul lavoro;
+
+g.
+
+mansioni aziendali.
+
+Art. 5
+
+Competenza metodologica
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
 
-- a. tecniche di lavoro;
-- b. approccio reticolare a livello teorico e operativo;
-- c. modo ecologico di pensare e operare nell’utilizzo di strumenti di lavoro e installazioni aziendali;
-- d. strategie d’apprendimento.
+2
 
-###### Art. 6 Competenza sociale
+a.
+
+tecniche di lavoro;
+
+b.
+
+approccio reticolare a livello teorico e operativo;
+
+c.
+
+modo ecologico di pensare e operare nell’utilizzo di strumenti di lavoro e
+installazioni aziendali;
+
+d.
+
+strategie d’apprendimento.
+
+Formazione professionale di base Selvicoltrice/Selvicoltore con AFC.
+O della SEFRI
+
+Art. 6
+
+412.101.220.36
+
+Competenza sociale
 
 La competenza sociale comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. capacità di lavorare in gruppo;
-- b. capacità di gestire le situazioni conflittuali e collaborazione;
-- c. comunicazione e informazione;
-- d. consapevolezza nei confronti della salute e della sicurezza.
+capacità di lavorare in gruppo;
 
-###### Art. 7 Competenza personale
+b.
+
+capacità di gestire le situazioni conflittuali e collaborazione;
+
+c.
+
+comunicazione e informazione;
+
+d.
+
+consapevolezza nei confronti della salute e della sicurezza.
+
+Art. 7
+
+Competenza personale
 
 La competenza personale comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. senso di responsabilità;
-- b. capacità di lavorare sotto pressione;
-- c. forme comportamentali;
-- d. flessibilità e apprendimento continuo.
+senso di responsabilità;
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+b.
 
-###### Art. 8[^6]
+capacità di lavorare sotto pressione;
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi tre settori.
+c.
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+forme comportamentali;
 
-<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+d.
 
-<sup>4</sup>
+flessibilità e apprendimento continuo.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 85
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-- a. lavori che superano obiettivamente le capacità fisiche o psichiche dei giovani;
-- b. lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori che implicano una forte esposizione al rumore, agli urti e alle vibrazioni;
-- c. lavori che espongono i giovani ad agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 2005[^7] sui prodotti chimici: R40, R45 e R46;
-- d. lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di infortuni che presumibilmente i giovani, per scarsa consapevolezza della sicurezza o per scarsa esperienza o formazione, non possono riconoscere o evitare;
-- e. lavori che comportano un notevole pericolo d’incendio o di esplosione;
-- f. lavori che si effettuano ad altezze pericolose.
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-<sup>4</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-###### Art. 9 Parti svolte dai luoghi di formazione
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
+5
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1080 lezioni[^8]. Esso include 120 lezioni per l’insegnamento dello sport.
+Nuovo testo giusta il n. II 25 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>3</sup> I corsi interaziendali hanno una durata minima di 47 e massima di 52 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+3
 
-###### Art. 10 Lingua d’insegnamento
+412.101.220.36
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+Istruzione professionale
 
-<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 9
 
-<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+Parti svolte dai luoghi di formazione
 
-# Sezione 5: Piano di formazione e cultura generale
+1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
 
-###### Art. 11 Piano di formazione[^9]
+mana per tutta la durata della formazione professionale di base.
+2 L’insegnamento scolastico obbligatorio comprende 1080 lezioni6. Esso include
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+120 lezioni per l’insegnamento dello sport.
+3 I corsi interaziendali hanno una durata minima di 47 e massima di 52 giornate di
 
-<sup>2</sup>
+otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+Art. 10
 
-Il piano di formazione:
+Lingua d’insegnamento
 
-- a. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione;
-- b. riporta la griglia delle lezioni della scuola professionale;
-- c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-<sup>3</sup>
+la scuola professionale.
+2 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
 
-Al piano di formazione sono allegati:
+lingua nazionale o in inglese.
+3 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-- a. l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione;
-- b. le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+Sezione 5: Piano di formazione e cultura generale
+Art. 11
 
-###### Art. 12 Cultura generale
+Piano di formazione7
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
 
-# Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
+di formazione emanato dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione:
 
-###### Art. 13 Requisiti professionali minimi richiesti ai formatori
+6
+7
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore è titolare dell’attestato federale di capacità di selvicoltore, ha almeno due anni di pratica professionale e svolge lavori pratici in azienda.
+4
 
-###### Art. 14 Numero massimo di persone in formazione[^11]
+a.
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+riporta i contenuti della formazione di base e le disposizioni relative alla
+sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo
+di formazione;
 
-<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+b.
 
-<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.
+riporta la griglia delle lezioni della scuola professionale;
 
-<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
+c.
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+d.
 
-###### Art. 15 Azienda
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento sotto forma di libro di lavoro, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+Versione del 1° novembre 2009.
+Versione del 6 luglio 2015, in vigore dal 1° agosto 2015.
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione almeno una volta al semestre e la discute con la persona in formazione.
+Formazione professionale di base Selvicoltrice/Selvicoltore con AFC.
+O della SEFRI
 
-<sup>3</sup> Il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in formazione e attribuisce una nota alle prestazioni della persona in formazione alla fine di ogni semestre.
+412.101.220.36
 
-###### Art. 16 Corsi interaziendali
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
-Gli operatori dei corsi interaziendali documentano e attribuiscono una nota alle prestazioni delle persone in formazione per i corsi previsti nel piano di formazione.
+qualità della formazione professionale di base con indicazione del centro di distribuzione.8
+Art. 12
 
-###### Art. 17 Formazione scolastica e formazione di base organizzata dalla scuola
+Cultura generale
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento sotto forma di erbario.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20069 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-<sup>2</sup> Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+Sezione 6:
+Requisiti per gli operatori della formazione nell’azienda di tirocinio
+Art. 13
 
-# Sezione 8: Procedura di qualificazione
+Requisiti professionali minimi richiesti ai formatori
 
-###### Art. 18 Ammissione
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore è titolare dell’attestato federale di capacità di
+selvicoltore, ha almeno due anni di pratica professionale e svolge lavori pratici in
+azienda.
+Art. 14
 
-<sup>1</sup>
+Numero massimo di persone in formazione10
 
-È ammesso alla procedura di qualificazione chi ha assolto la formazione professionale di base:
+1 Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascu-
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; oppure
-- c. al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+no almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+2 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
 
-<sup>2</sup> Dell’esperienza professionale richiesta per l’ammissione a una procedura di qualificazione di cui all’articolo 32 OFPr devono essere stati svolti almeno tre anni nel campo del selvicoltore.
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+3 È considerato specialista il titolare di un attestato federale di capacità, di un certifi-
 
-###### Art. 19 Oggetto, durata e svolgimento
+cato federale di formazione pratica o di una qualifica equivalente nel campo della
+persona in formazione.
+4 Nelle aziende che possono impiegare solo una persona in formazione una seconda
 
-<sup>1</sup> Nella procedura di qualificazione si deve dimostrare di aver acquisito le competenze di cui agli articoli 4–7.
+persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
 
-<sup>2</sup>
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+8
 
-- a. lavoro pratico «raccolta del legname» della durata di otto ore. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla situazione. La documentazione dell’apprendimento e dei corsi interaziendali può essere consultata come ausilio;
-- b. lavoro pratico «selvicoltura e altri lavori forestali» della durata di otto ore. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla situazione. La documentazione dell’apprendimento e dei corsi interaziendali può essere consultata come ausilio;
-- c. conoscenze professionali, della durata di tre ore. L’esame è scritto oppure sia scritto sia orale. Se l’esame si svolge in forma orale, la durata massima è di un’ora;
-- d. cultura generale. Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+9
+10
 
-###### Art. 20 Superamento, calcolo e ponderazione delle note
+Nuovo testo giusta il n. III 8 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
+delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+RS 412.101.241
+Versione del 6 luglio 2015, in vigore dal 1° agosto 2015.
 
-<sup>1</sup>
+5
 
-L’esame finale è superato se:
+412.101.220.36
 
-- a. per il campo di qualificazione «raccolta del legname» e per il campo di qualificazione «selvicoltura e altri lavori forestali» viene attribuito il 4 o una nota superiore; e
-- b. la nota complessiva raggiunge o supera il 4.
+Istruzione professionale
 
-<sup>2</sup>
+Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Art. 15
 
-La nota complessiva è data dalla media delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota dei luoghi di formazione ed è arrotondata a un decimale. Vale la seguente ponderazione:
+Azienda
 
-- a. campo di qualificazione «raccolta del legname»: conta una volta sola;
-- b. campo di qualificazione «selvicoltura e altri lavori forestali»: conta una volta sola;
-- c. conoscenze professionali: conta una volta sola;
-- d. nota dei luoghi di formazione: conta una volta sola;
-- e. cultura generale: conta una volta sola.
+1 La
 
-<sup>3</sup> Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative
+persona in formazione tiene una documentazione dell’apprendimento sotto
+forma di libro di lavoro, in cui annota regolarmente i principali lavori eseguiti, le
+capacità acquisite e le esperienze fatte in azienda.
 
-- a. all’insegnamento professionale;
-- b. ai corsi interaziendali;
-- c. alla formazione professionale pratica.
+2 Il formatore controlla e firma tale documentazione almeno una volta al semestre e
 
-<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le sei note semestrali relative all’insegnamento professionale (<sup>6</sup>/<sub>7</sub>) e della nota relativa all’erbario (<sup>1</sup>/<sub>7</sub>).
+la discute con la persona in formazione.
+3 Il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in forma-
 
-<sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto di tutte le prestazioni valutate.
+zione e attribuisce una nota alle prestazioni della persona in formazione alla fine di
+ogni semestre.
+Art. 16
 
-<sup>6</sup> Per nota relativa alla formazione professionale pratica si intende la media arrotondata al punto o al mezzo punto delle note dei rapporti di formazione dei primi cinque semestri.
+Corsi interaziendali
 
-###### Art. 21 Ripetizioni
+Gli operatori dei corsi interaziendali documentano e attribuiscono una nota alle
+prestazioni delle persone in formazione per i corsi previsti nel piano di formazione.
+Art. 17
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+Formazione scolastica e formazione di base organizzata dalla scuola
 
-<sup>2</sup> Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente l’insegnamento professionale o i corsi interaziendali, restano valide le note scolastiche conseguite in precedenza. Se si ripetono almeno due semestri di insegnamento professionale o gli ultimi due corsi interaziendali, fanno stato le nuove note.
+1 La
 
-###### Art. 22 Caso particolare
+persona in formazione tiene una documentazione dell’apprendimento sotto
+forma di erbario.
 
-Per le persone che hanno assolto la formazione diversamente da quanto disciplinato dalla presente ordinanza, invece della nota dei luoghi di formazione si tiene in considerazione quella del campo di qualificazione «conoscenze professionali» raddoppiata.
+2 Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-# Sezione 9: Attestato federale di capacità
+Sezione 8: Procedura di qualificazione
+Art. 18
 
-###### Art. 23
+Ammissione
 
-<sup>1</sup> Chi ha superato la procedura di qualificazione, riceve l’attestato federale di capacità (AFC).
+1 È ammesso alla procedura di qualificazione chi ha assolto la formazione professio-
 
-<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «selvicoltrice AFC/selvicoltore AFC».
+nale di base:
+a.
 
-<sup>3</sup>
+secondo le disposizioni della presente ordinanza;
 
-Nel certificato delle note figurano:
+b.
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e la nota dei luoghi di formazione.
+in un istituto di formazione autorizzato dal Cantone; oppure
 
-# Sezione 10: Sviluppo della qualità e organizzazione[^13]
+c.
 
-###### Art. 24 Commissione svizzera per lo sviluppo professionale e la qualità della formazione delle professioni forestali
+al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
 
-<sup>1</sup>
+2 Dell’esperienza professionale richiesta per l’ammissione a una procedura di quali-
 
-La Commissione svizzera per lo sviluppo professionale e la qualità della formazione delle professioni forestali è composta da:
+ficazione di cui all’articolo 32 OFPr devono essere stati svolti almeno tre anni nel
+campo del selvicoltore.
+Art. 19
 
-- a. quattro rappresentanti dell’Oml forestale Svizzera;
-- b. un rappresentante dei docenti di materie professionali;
-- c. almeno un rappresentante della Confederazione e uno dei Cantoni.
+Oggetto, durata e svolgimento
 
-<sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
+1 Nella procedura di qualificazione si deve dimostrare di aver acquisito le competen-
 
-<sup>3</sup> La Commissione si autocostituisce.
+ze di cui agli articoli 4–7.
+6
 
-<sup>4</sup>
+Formazione professionale di base Selvicoltrice/Selvicoltore con AFC.
+O della SEFRI
 
-Essa svolge in particolare i seguenti compiti:
+412.101.220.36
 
-- a. verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
-- b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
-- c. chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di formazione, qualora gli sviluppi osservati lo rendano necessario;
-- d. esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
-- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
+2 Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel
 
-# Sezione 11: Disposizioni finali
+modo seguente:
+a.
 
-###### Art. 25 Diritto previgente: abrogazione
+lavoro pratico «raccolta del legname» della durata di otto ore. La persona in
+formazione deve dimostrare di essere in grado di eseguire le attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla
+situazione. La documentazione dell’apprendimento e dei corsi interaziendali
+può essere consultata come ausilio;
 
-<sup>1</sup>
+b.
 
-Sono abrogati:
+lavoro pratico «selvicoltura e altri lavori forestali» della durata di otto ore.
+La persona in formazione deve dimostrare di essere in grado di eseguire le
+attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla situazione. La documentazione dell’apprendimento e dei corsi
+interaziendali può essere consultata come ausilio;
 
-- a. il regolamento del 14 febbraio 1983[^14] concernente il tirocinio e l’esame finale di tirocinio per selvicoltori;
-- b. il programma del 5 luglio 1993[^15] per l’insegnamento professionale dei selvicoltori.
+c.
 
-<sup>2</sup> L’approvazione del regolamento del 15 giugno 1993[^16] concernente i corsi d’introduzione per selvicoltori è revocata.
+conoscenze professionali, della durata di tre ore. L’esame è scritto oppure sia
+scritto sia orale. Se l’esame si svolge in forma orale, la durata massima è di
+un’ora;
 
-###### Art. 26 Disposizioni transitorie
+d.
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di selvicoltore prima del 1<sup>o</sup> gennaio 2007 la portano a termine in base al diritto previgente.
+cultura generale. Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 200611 sulle prescrizioni minime in materia di cultura generale nella formazione professionale
+di base.
 
-<sup>2</sup> Fino al 31 dicembre 2011, chi ripete l’esame finale di tirocinio per selvicoltore viene valutato, su richiesta, in base al diritto previgente.
+Art. 20
 
-###### Art. 27 Entrata in vigore
+Superamento, calcolo e ponderazione delle note
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2007.
+1 L’esame finale è superato se:
 
-<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 18–23) entrano in vigore il 1° gennaio 2010.
+a.
 
-<sup>3</sup> Le modifiche del 6 luglio 2015 entrano in vigore il 1° agosto 2015.[^17]
+per il campo di qualificazione «raccolta del legname» e per il campo di qualificazione «selvicoltura e altri lavori forestali» viene attribuito il 4 o una
+nota superiore; e
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Versione del 6 luglio 2015.
-[^6]: Versione del 6 luglio 2015, in vigore dal 1° agosto 2015.
-[^7]: RS 813.11
-[^8]: Versione del 1° novembre 2009.
-[^9]: Versione del 6 luglio 2015, in vigore dal 1° agosto 2015.
-[^10]: RS 412.101.241
-[^11]: Versione del 6 luglio 2015, in vigore dal 1° agosto 2015.
-[^12]: RS 412.101.241
-[^13]: Versione del 6 luglio 2015, in vigore dal 1° agosto 2015.
-[^14]: FF 1983 II 285
-[^15]: FF 1993 III 557
-[^16]: FF 1993 III 557
-[^17]: Inserito il 6 luglio 2015.
+b.
+
+la nota complessiva raggiunge o supera il 4.
+
+2 La nota complessiva è data dalla media delle note ponderate dei singoli campi di
+
+qualificazione dell’esame finale e della nota dei luoghi di formazione ed è arrotondata a un decimale. Vale la seguente ponderazione:
+a.
+
+campo di qualificazione «raccolta del legname»: conta una volta sola;
+
+b.
+
+campo di qualificazione «selvicoltura e altri lavori forestali»: conta una volta
+sola;
+
+c.
+
+conoscenze professionali: conta una volta sola;
+
+d.
+
+nota dei luoghi di formazione: conta una volta sola;
+
+e.
+
+cultura generale: conta una volta sola.
+
+3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
+
+delle note relative
+a.
+11
+
+all’insegnamento professionale;
+RS 412.101.241
+
+7
+
+412.101.220.36
+
+Istruzione professionale
+
+b.
+
+ai corsi interaziendali;
+
+c.
+
+alla formazione professionale pratica.
+
+4 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+
+punto o al mezzo punto di tutte le sei note semestrali relative all’insegnamento
+professionale (6/7) e della nota relativa all’erbario (1/7).
+5 Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al
+
+mezzo punto di tutte le prestazioni valutate.
+6 Per nota relativa alla formazione professionale pratica si intende la media arroton-
+
+data al punto o al mezzo punto delle note dei rapporti di formazione dei primi cinque
+semestri.
+Art. 21
+
+Ripetizioni
+
+1 La
+
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
+interamente.
+
+2 Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente
+
+l’insegnamento professionale o i corsi interaziendali, restano valide le note scolastiche conseguite in precedenza. Se si ripetono almeno due semestri di insegnamento
+professionale o gli ultimi due corsi interaziendali, fanno stato le nuove note.
+Art. 22
+
+Caso particolare
+
+Per le persone che hanno assolto la formazione diversamente da quanto disciplinato
+dalla presente ordinanza, invece della nota dei luoghi di formazione si tiene in
+considerazione quella del campo di qualificazione «conoscenze professionali»
+raddoppiata.
+
+Sezione 9: Attestato federale di capacità
+Art. 23
+1 Chi ha superato la procedura di qualificazione, riceve l’attestato federale di capa-
+
+cità (AFC).
+2 L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della
+
+designazione legalmente protetta di «selvicoltrice AFC/selvicoltore AFC».
+3 Nel certificato delle note figurano:
+
+8
+
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e la nota dei luoghi
+di formazione.
+
+Formazione professionale di base Selvicoltrice/Selvicoltore con AFC.
+O della SEFRI
+
+412.101.220.36
+
+Sezione 10: Sviluppo della qualità e organizzazione12
+Art. 24
+
+Commissione svizzera per lo sviluppo professionale e la qualità della
+formazione delle professioni forestali
+
+1 La Commissione svizzera per lo sviluppo professionale e la qualità della formazio-
+
+ne delle professioni forestali è composta da:
+a.
+
+quattro rappresentanti dell’Oml forestale Svizzera;
+
+b.
+
+un rappresentante dei docenti di materie professionali;
+
+c.
+
+almeno un rappresentante della Confederazione e uno dei Cantoni.
+
+2 Le regioni linguistiche sono adeguatamente rappresentate.
+3 La Commissione si autocostituisce.
+4 Essa svolge in particolare i seguenti compiti:
+
+a.
+
+verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto
+di eventuali nuovi aspetti organizzativi della formazione professionale di
+base;
+
+b.
+
+chiede alla competente organizzazione del mondo del lavoro di presentare
+alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
+
+c.
+
+chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di
+formazione, qualora gli sviluppi osservati lo rendano necessario;
+
+d.
+
+esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
+
+e.
+
+esprime un parere riguardo agli strumenti per la promozione della qualità
+della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
+
+Sezione 11: Disposizioni finali
+Art. 25
+
+Diritto previgente: abrogazione
+
+1 Sono abrogati:
+
+12
+13
+
+a.
+
+il regolamento del 14 febbraio 198313 concernente il tirocinio e l’esame finale di tirocinio per selvicoltori;
+
+b.
+
+il programma del 5 luglio 199314 per l’insegnamento professionale dei selvicoltori.
+
+Versione del 6 luglio 2015, in vigore dal 1° agosto 2015.
+FF 1983 II 285
+
+9
+
+412.101.220.36
+
+Istruzione professionale
+
+2 L’approvazione del regolamento del 15 giugno 199315 concernente i corsi d’intro-
+
+duzione per selvicoltori è revocata.
+Art. 26
+
+Disposizioni transitorie
+
+1 Le persone che hanno iniziato la formazione di selvicoltore prima del 1o gennaio
+
+2007 la portano a termine in base al diritto previgente.
+2 Fino al 31 dicembre 2011, chi ripete l’esame finale di tirocinio per selvicoltore
+
+viene valutato, su richiesta, in base al diritto previgente.
+Art. 27
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° gennaio 2007.
+2 Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo
+
+(art. 18–23) entrano in vigore il 1° gennaio 2010.
+3 Le modifiche del 6 luglio 2015 entrano in vigore il 1° agosto 2015.16
+
+14
+15
+16
+
+10
+
+FF 1993 III 557
+FF 1993 III 557
+Inserito il 6 luglio 2015.
