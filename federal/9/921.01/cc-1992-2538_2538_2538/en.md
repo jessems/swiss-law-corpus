@@ -4,8 +4,8 @@ sr: "921.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20170101-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Forest
 (Forest Ordinance, ForO)
-of 30 November 1992 (Status as of 1 January 2017)
+of 30 November 1992 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 on the basis of Article 49 of the Forest Act of 4 October 19911 (ForA),
@@ -132,13 +132,13 @@ contents of a deforestation application.
 2
 
 SR 700
-Amended by No II 17 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures of 18 June 1999, in force since
-1 March 2000 (AS 2000 703).
+Amended by No II 17 of the O of 2 Feb. 2000 to the FA on the Coordination and Simplification of Decision-Making Procedures of 18 June 1999, in force since 1 March 2000
+(AS 2000 703).
 The designation of the administrative entity was amended according to Art. 16 para. 3 of
-the Publication Ordinance of 17 Nov. 2004 (AS 2004 4937).
-Name in accordance with No I 5 of the Ordinance of 28 Jan. 2015 on the Amendment of
-Ordinance Law on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
-This change has been made throughout the text.
+the Publication O of 17 Nov. 2004 (AS 2004 4937).
+Name in accordance with No I 5 of the O of 28 Jan. 2015 on the Amendment of O Law
+on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427). This change has
+been made throughout the text.
 
 921.01
 
@@ -208,28 +208,24 @@ location offering qualitatively similar conditions to the deforested area.
 2 Compensation in kind includes the acquisition of the land, the planting and all of
 
 the measures necessary for the long-term safeguarding of the compensatory area.
+3 Areas in which forest is expanding and voluntarily afforested areas which have not
 
+yet become forest may be recognised as compensation in kind.
 8
-
 9
 
 10
 
-Amended by No II 17 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
+Amended by No II 17 of the O of 2 Feb. 2000 to the FA on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+Inserted by No II 17 of the O of 2 Feb. 2000 to the FA on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
 (AS 2000 703).
-Inserted by No II 17 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
-(AS 2000 703).
-Amended by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
+Amended by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
 
 3
 
 921.01
 
 Forestry
-
-3 Areas in which forest is expanding and voluntarily afforested areas which have not
-yet become forest may be recognised as compensation in kind.
 
 Art. 8a11
 
@@ -262,16 +258,6 @@ SPA15.
 
 3 Areas of particular landscape value are, in particular:
 
-11
-12
-13
-14
-15
-16
-17
-
-4
-
 a.
 
 Objects of national importance in accordance with the Ordinance of 10 August 197716 on the Federal Inventory of Landscapes and Natural Monuments
@@ -287,22 +273,6 @@ c.
 Areas designated as landscape protection zones in accordance with Article
 17 SPA.
 
-Inserted by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-Amended by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-Amended by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-SR 451
-SR 700
-SR 451.11
-[BS 1 3; AS 1988 352]. The specified provision now corresponds to Art. 78 para. 5 of the
-Federal Constitution of the Swiss Confederation of 18 April 1999 (SR 101).
-
-921.01
-
-Forest Ordinance
-
 Art. 9a18
 
 Dispensing with compensation for deforestation
@@ -311,6 +281,32 @@ Dispensing with compensation for deforestation
 Compensation for deforestation may be dispensed with in the case of projects to
 guarantee flood protection and the rehabilitation of waters in particular in the case of
 areas that can no longer be stocked as forest.
+
+11
+12
+13
+14
+15
+16
+17
+18
+
+4
+
+Inserted by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+Amended by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+Amended by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+SR 451
+SR 700
+SR 451.11
+[BS 1 3; AS 1988 352]. The specified provision now corresponds to Art. 78 para. 5 of the
+Federal Constitution of the Swiss Confederation of 18 April 1999 (SR 101).
+Inserted by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+
+921.01
+
+Forest Ordinance
+
 Art. 1019
 Art. 11
 
@@ -348,33 +344,6 @@ forest or not and specifies its coordinates.
 2 It specifies on a map the location and size of the forest and the location of the
 
 affected plots.
-
-18
-19
-20
-21
-22
-23
-
-Inserted by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-Repealed by No I of the Ordinance of 14 June 2013, with effect from 1 July 2013
-(AS 2013 1983).
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Amended by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-Amended by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-Inserted by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-
-5
-
-921.01
-
-Forestry
-
 Art. 12a24
 
 Specification of static forest boundaries outside development zones
@@ -392,6 +361,14 @@ Art. 13
 1 Forest roads may be accessed by motorised vehicular traffic for the following
 
 purposes:
+
+19
+20
+21
+22
+23
+24
+
 a.
 
 for rescue and recovery purposes;
@@ -399,6 +376,19 @@ for rescue and recovery purposes;
 b.
 
 for police controls;
+
+Repealed by No I of the O of 14 June 2013, with effect from 1 July 2013 (AS 2013 1983).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Amended by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+Amended by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+Inserted by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+Inserted by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+
+5
+
+921.01
+
+Forestry
 
 c.
 
@@ -431,28 +421,8 @@ wood fuel stores and forest roads may be constructed or altered with official pe
 2 A requirement for permission is that:
 
 a.
-24
-25
-26
-27
-28
-
-6
 
 the structures and installations facilitate regional forest management;
-Inserted by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-Amended by No II 61 of the Ordinance of 1 Dec. 1997, in force since 1 Jan. 1998
-(AS 1997 2779).
-Amended by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-Inserted by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-SR 700
-
-921.01
-
-Forest Ordinance
 
 b.
 
@@ -477,6 +447,27 @@ competent cantonal forestry authority.
 2 Exceptional permission for the construction of small structures and installations in
 the forest that are not used for forestry purposes in accordance with Article 24 SPA
 may only be granted in agreement with the competent cantonal forestry authority.
+
+25
+26
+27
+28
+29
+30
+
+6
+
+Amended by No II 61 of the O of 1 Dec. 1997, in force since 1 Jan. 1998
+(AS 1997 2779).
+Amended by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+Inserted by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+SR 700
+Inserted by No I of the O of 14 June 2013, in force since 1 July 2013 (AS 2013 1983).
+SR 700
+
+921.01
+
+Forest Ordinance
 
 Chapter 3
 
@@ -513,30 +504,6 @@ spatial impact, in particular structural and land-use planning.
 4 They shall make this documentation available to the FOEN on request and make
 
 then accessible to the general public in a suitable form.32
-
-29
-30
-31
-
-32
-
-Inserted by No I of the Ordinance of 14 June 2013, in force since 1 July 2013
-(AS 2013 1983).
-SR 700
-Amended by No I 5 of the Ordinance of 28 Jan. 2015 on the Amendment of Ordinance
-Law on the Environment, in particular with regard to the programme agreements for the
-Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
-Inserted by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons
-(AS 2007 5823). Amended by Annex 2 No 13 of the Ordinance of 21 May 2008 on
-Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-
-7
-
-921.01
-
-Forestry
-
 Art. 16
 
 Early warning services
@@ -558,6 +525,25 @@ Securing of hazard areas
 (Art. 19)
 
 1 The securing of hazard areas includes:
+31
+
+32
+
+33
+
+Amended by No I 5 of the O of 28 Jan. 2015 on the Amendment of O Law on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
+Inserted by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation
+and Division of Tasks between the Confederation and the Cantons
+(AS 2007 5823). Amended by Annex 2 No 13 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+Inserted by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation
+and Division of Tasks between the Confederation and the Cantons
+(AS 2007 5823). Amended by Annex 2 No 13 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+
+7
+
+921.01
+
+Forestry
 
 a.
 
@@ -594,19 +580,6 @@ tural measures.
 
 shall balance the interests of forest management, nature and landscape protection,
 hydraulic engineering, agriculture and spatial planning.
-
-33
-
-8
-
-Inserted by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons
-(AS 2007 5823). Amended by Annex 2 No 13 of the Ordinance of 21 May 2008 on
-Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-
-921.01
-
-Forest Ordinance
 
 Chapter 4
 Section 1
@@ -652,6 +625,9 @@ well as the forest functions and their importance.
 3 In the case of interoperational planning, the cantons shall ensure that the popula-
 
 tion:
+
+8
+
 a.
 
 is informed of the goals and progress of the planning;
@@ -663,6 +639,10 @@ may be involved in a suitable manner;
 c.
 
 may inspect it.
+
+921.01
+
+Forest Ordinance
 
 4 They shall take account of the spatial impact of forestry planning in their structural
 
@@ -679,11 +659,6 @@ the stability and the quality of a stand are classified as silvicultural measure
 
 a.35 young growth maintenance, thicket maintenance and stem thinning in order
 to create resistant and adaptable stands suitable to the location
-
-34
-
-35
-
 b.
 
 specific measures to maintain regrowth in selection forests, in other multilayered forests, in coppices with standards and coppice forests as well as in
@@ -692,18 +667,8 @@ multi-layered forest margins;
 c.
 
 protective measures against damage caused by game;
-Inserted by No I 5 of the Ordinance of 28 Jan. 2015 on Amendments to the Ordinance
-Law on the Environment, in particular in relation to the programme agreements for the
-programme period 2016–2019, in force since 1 March 2015 (AS 2015 427).
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
 
-9
-
-921.01
 d.
-
-Forestry
 
 the creation of paths in areas of difficult access.
 
@@ -733,6 +698,20 @@ causes serious detrimental effects to it or to the nearby stands.
 2 Clearcutting does not arise, if the old stand is cleared following sufficient and
 
 secured regeneration.
+
+34
+
+35
+
+Inserted by No I 5 of the O of 28 Jan. 2015 on Amendments to the O Law on the Environment, in particular in relation to the programme agreements for the programme period
+2016–2019, in force since 1 March 2015 (AS 2015 427).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+
+9
+
+921.01
+
+Forestry
 
 Section 2
 
@@ -774,13 +753,6 @@ Import and export
 (Art. 24)
 
 1 The import of forest reproductive material requires the authorisation of the FOEN.
-
-10
-
-921.01
-
-Forest Ordinance
-
 2 The authorisation is granted if:
 
 a.
@@ -800,6 +772,28 @@ of the present Ordinance are also applicable.37
 
 tions38 (DETEC39) shall enact regulations on the issuing of export documents for
 forest reproductive material.
+36
+37
+
+38
+39
+
+10
+
+SR 814.911
+Inserted by Art. 51 No 3 of the Plant Protection O of 28 Feb. 2001
+(AS 2001 1191). Amended by Annex 5 No 16 of the Release O of 10 Sept. 2008, in force
+since 1 Oct. 2008 (AS 2008 4377).
+The designation of the administrative entity was amended according to Art. 16 para. 3 of
+the Publications O of 17 Nov. 2004 (AS 2004 4937).
+Name in accordance with No I 5 of the O of 28 Jan. 2015 on the Amendment of O Law
+on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427). This change has
+been made throughout the text.
+
+921.01
+
+Forest Ordinance
+
 Art. 23
 
 Business management
@@ -825,28 +819,6 @@ section.
 
 material, the suitability and origin of which are not proven.
 
-36
-37
-
-38
-39
-
-SR 814.911
-Inserted by Art. 51 No 3 of the Plant Protection Ordinance of 28 Feb. 2001
-(AS 2001 1191). Amended by Annex 5 No 16 of the Release Ordinance of 10 Sept. 2008,
-in force since 1 Oct. 2008 (AS 2008 4377).
-The designation of the administrative entity was amended according to Art. 16 para. 3 of
-the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
-Name in accordance with No I 5 of the Ordinance of 28 Jan. 2015 on the Amendment of
-Ordinance Law on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
-This change has been made throughout the text.
-
-11
-
-921.01
-
-Forestry
-
 Section 3
 
 Use of Environmentally Hazardous Substances
@@ -869,9 +841,28 @@ Principles
 forest and that is caused by:
 a.
 
+40
+
+41
+42
+
+43
+
 natural events such as storms, forest fires or drought;
 
+Amended by No II 21 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act, in force since
+1 Aug. 2005 (AS 2005 2695).
+SR 814.81
+Repealed by No II 21 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act, with effect from
+1. Aug. 2005 (AS 2005 2695).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+
+11
+
+921.01
 b.
+
+Forestry
 
 harmful organisms such as certain viruses, bacteria, larvae, insects, fungi or
 plants.
@@ -885,18 +876,6 @@ Prevention and remediation of forest damage
 (Art. 27 para. 1)
 
 The cantons shall take measures to prevent and remediate forest damage, in particular:
-
-40
-
-41
-42
-
-43
-44
-45
-
-12
-
 a.
 
 technical and silvicultural measures to prevent and combat fire;
@@ -908,23 +887,6 @@ measures to reduce the physical load applied to the soil;
 c.
 
 measures to monitor and combat harmful organisms with the aim of eradicating or curbing them or restricting the damage they cause.
-
-Amended by No II 21 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 Aug. 2005 (AS 2005 2695).
-SR 814.81
-Repealed by No II 21 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, with effect
-from 1. Aug. 2005 (AS 2005 2695).
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-SR 916.20
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-
-921.01
-
-Forest Ordinance
 
 Art. 3046
 
@@ -961,6 +923,21 @@ Art. 31
 1 Where game damage arises despite the regulation of game populations, a plan shall
 
 be developed for its prevention.
+
+44
+45
+46
+
+12
+
+SR 916.20
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+
+921.01
+
+Forest Ordinance
+
 2 The plan shall include forestry measures, hunting measures, measures to improve
 
 and protect habitats against disturbance, and a performance review.47
@@ -972,39 +949,34 @@ Section 1
 Training and Basic Data48
 Basic Training and Continuing Education and Training
 
-Art. 32
+Art. 3249
 
-Forestry engineers
-(Art. 29 para. 2)
+Theoretical and practical basic and continuing education and training
+(Art. 29 para. 1 and 2)
 
-1 The Federal Institutes of Technology (ETH) shall offer courses of study that build
+1 The FOEN shall ensure, together with the universities, the cantons and other or-
 
-on the basic training of forestry engineers and lead to new qualifications (continuing
-education and training).
-2 The FOEN shall ensure, together with the ETH, the cantons and the forestry organ-
+ganisations, institutions, and professional associations concerned, that the
+knowledge and skills acquired during education and training are maintained, and
+that forestry engineers are introduced to new theoretical and practical advances.
+2 The cantons shall offer sufficient places for practical continuing education and
+training and coordinate this offer with each other. Practical continuing education and
+training shall in particular:
 
-isations, institutions, and professional associations that the knowledge and skills
+a.
 
-46
-47
-48
+focus on forest planning, forest management and forest conservation in the
+context of all forest functions;
 
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Amended by Annex 2 No 13 of the Ordinance of 21 May 2008 on Geoinformation, in
-force since 1 July 2008 (AS 2008 2809).
+b.
 
-13
+aim to improve management skills and administrative knowledge;
 
-921.01
+c.
 
-Forestry
+be attested by a certificate detailing the acquired skills and knowledge.
 
-acquired during education and training is maintained, and that forestry engineers are
-introduced to new theoretical and practical advances (further training).
-Art. 3349
+Art. 3350
 
 Forestry personnel
 (Art. 29 para. 4 and 51 para. 2)
@@ -1023,10 +995,31 @@ continuing professional education and training of forestry personnel.
 
 2 In accordance with Articles 19 paragraph 1, 28 paragraph 2 and 29 paragraph 3 of
 
-the Vocational and Professional Education and Training Act of 13 December 200250
+the Vocational and Professional Education and Training Act of 13 December 200251
 (VPETA), the enactment or approval of regulations in the field of forestry education
 and training shall be subject to a hearing of the FOEN.
-Art. 3451
+
+47
+48
+49
+50
+51
+
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Amended by Annex 2 No 13 of the O of 21 May 2008 on Geoinformation, in force since
+1 July 2008 (AS 2008 2809).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2018 (AS 2016 3215).
+Amended by Annex No II 2 of the Vocational and Professional Education and Training O
+of 19 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5047).
+SR 412.10
+
+13
+
+921.01
+
+Forestry
+
+Art. 3452
 
 Worker safety
 (Art. 21a and 30)
@@ -1044,97 +1037,19 @@ Art. 35
 Coordination and documentation
 (Art. 29 para. 1)
 
-1 …52
+1 …53
 2 The FOEN shall operate a central coordination and documentation agency for
 
 measures concerning forestry education and training.
 
-49
-50
-51
-52
+Section 2 …
+Art. 36 and 3754
 
-14
-
-Amended by Annex No II 2 of the Vocational and Professional Education and Training
-Ordinance of 19 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5047).
-SR 412.10
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-AS 2016 3215).
-Repealed by No I 7.4 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
-Commissions), with effect from 1 Jan. 2012 (AS 2011 5227).
-
-921.01
-
-Forest Ordinance
-
-Section 2
-Eligibility for a Senior Position in the Public Forestry Service
-Art. 36
-
-Requirements
-(Art. 29 para. 3 and 51 para. 2)
-
-Eligible for appointment as the manager of a forest district or another senior position
-in the federal and cantonal forestry services are persons who can provide proof of:
-a.53 possession of a degree in forestry from a Swiss university or a foreign degree that is recognised as equivalent;
-b.
-
-successful completion of a forestry internship.
-
-Art. 37
-
-Forestry internship
-
-1 The Federal Council shall appoint a Commission that shall organise the forestry
-
-internship and assess the professional skills of the graduates.54
-2 DETEC shall issue regulations on:55
-
-a.
-
-admission to the forestry internship, its organisation and duration, the training objectives and the requirements for achievement of the internship certificate;
-
-b.56 …
-c.
-
-the qualifications and tasks of the teaching staff.
-
-3 The cantons shall provide the required number of internship positions and ensure
-
-that interns receive appropriate remuneration.
-
-Section 357 Surveys
-Art. 37a58
+Section 355 Surveys
+Art. 37a56
 (Art. 33 and 34)
 1 The FOEN is responsible for the collection of survey data on the forest.
 2 In cooperation with the WSL, it surveys:
-
-53
-54
-55
-56
-57
-58
-
-Amended by No I of the Ordinance of 13 Sept. 2006, in force since 1 Oct. 2006
-(AS 2006 3865).
-Amended by No I 7.4 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
-Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-Amended by No I 7.4 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
-Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-Repealed by No I 7.4 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
-Commissions), with effect from 1 Jan. 2012 (AS 2011 5227).
-Inserted by Annex 2 No 13 of the Ordinance of 21 May 2008 on Geoinformation, in force
-since 1 July 2008 (AS 2008 2809).
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-
-15
-
-921.01
-
-Forestry
 
 a.
 
@@ -1149,7 +1064,27 @@ the long-term development processes in natural forest reserves.
 to survey the pressure on the forest ecosystem.
 4 The FOEN shall inform the authorities and the general public about these surveys.
 
-Section 459 Timber Production
+52
+53
+54
+55
+56
+
+14
+
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Repealed by No I 7.4 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Commissions), with effect from 1 Jan. 2012 (AS 2011 5227).
+Repealed by No I 7.4 of the O of 17 Aug. 2016, with effect from 1 Jan. 2018
+(AS 2016 3215).
+Inserted by Annex 2 No 13 of the O of 21 May 2008 on Geoinformation, in force since 1
+July 2008 (AS 2008 2809).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+
+921.01
+
+Forest Ordinance
+
+Section 457 Timber Production
 Art. 37b
 
 Marketing and use of sustainably produced timber
@@ -1177,22 +1112,11 @@ the use of timber and timber products shall be promoted.
 
 with existing guidelines and recommendations such as those issued by the Coordination Coordination Group for Construction and Property Services.
 
-59
-
-16
-
-Inserted by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-
-921.01
-
-Forest Ordinance
-
-Chapter 660
+Chapter 658
 Financial Assistance (excluding Investment Credits) and Compensatory
 Payments
 Section 1
-General Provisions61
+General Provisions59
 (Art. 35)
 
 Art. 38
@@ -1201,6 +1125,12 @@ General precondition for awarding federal aid
 (Art. 35 para. 2)
 
 Financial assistance and compensatory payments are only provided by the Confederation if:
+
+57
+58
+
+59
+
 a.
 
 the measures comply with the forestry planning;
@@ -1212,6 +1142,17 @@ the measures are necessary and appropriate;
 c.
 
 the measures satisfy the applicable technical, economic and ecological requirements;
+
+Inserted by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Amended by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1
+Jan. 2008 (AS 2007 5823).
+Amended by No 1 5 of the O of 28 Jan. 2015 on the Amendment of O Law on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
+
+15
+
+921.01
+
+Forestry
 
 d.
 
@@ -1225,7 +1166,7 @@ f.
 
 further maintenance is guaranteed.
 
-Art. 38a62
+Art. 38a60
 
 Attributable costs
 
@@ -1239,33 +1180,11 @@ marking costs.
 
 to third parties who are significant beneficiaries or originators of damage.
 
-60
-
-61
-
-62
-
-Amended by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons, in force
-since 1 Jan. 2008 (AS 2007 5823).
-Amended by No 1 5 of the Ordinance of 28 Jan. 2015 on the Amendment of Ordinance
-Law on the Environment, in particular with regard to the programme agreements for the
-Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
-Inserted by No 1 5 of the Ordinance of 28 Jan. 2015 on the Amendment of Ordinance
-Law on the Environment, in particular with regard to the programme agreements for the
-Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
-
-17
-
-921.01
-
-Forestry
-
 Section 2
 
 Measures
 
-Art. 3963
+Art. 3961
 
 Protection against natural events
 (Art. 36)
@@ -1304,6 +1223,13 @@ were unforeseeable.
 3 The contribution to the costs of the measures in accordance with paragraph 2
 
 amounts to 35 to 45 per cent of the cost of the measures and is based on:
+
+60
+
+61
+
+16
+
 a.
 
 the hazard and damage potential;
@@ -1315,35 +1241,26 @@ the degree of implementation of a comprehensive risk assessment;
 c.
 
 the scope and the quality of the measures and of their planning.
+Inserted by No 1 5 of the O of 28 Jan. 2015 on the Amendment of O Law on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
+Amended by No I 3 of the O of 2 Feb. 2011 (Development of Programme Agreements in
+the Environment Sector), in force since 1 March 2011 (AS 2011 649).
+
+921.01
+
+Forest Ordinance
 
 4 If a canton incurs considerable expenses due to exceptional protective measures, in
-
 particular following damage caused by bad weather, the contribution under paragraph 3 may be increased exceptionally to a maximum of 65 per cent of the cost of
 the measures.
 5 No compensatory payments are awarded for:
 
-a.64 measures required for the protection of buildings and installations which at
+a.62 measures required for the protection of buildings and installations which at
 the time of construction:
 1. were in already designated hazard zones or known hazard areas, and
 2. are not necessarily attached to that location;
 b.
 
-63
-64
-
-18
-
 measures for the protection of tourist buildings and installations, such as cableways, ski lifts, ski runs or hiking trails, that are situated outside of the inhabited area.
-
-Amended by No I 3 of the Ordinance of 2 Feb. 2011 (Development of Programme
-Agreements in the Environment Sector), in force since 1 March 2011 (AS 2011 649).
-Amended by No 1 5 of the Ordinance of 28 Jan. 2015 on the Amendment of Ordinance
-Law on the Environment, in particular with regard to the programme agreements for the
-Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
-
-921.01
-
-Forest Ordinance
 
 Art. 40
 
@@ -1373,8 +1290,8 @@ the quality of the services provided.
 2 The amount is negotiated between the FOEN and the canton concerned.
 3 The contribution awarded by ruling to the costs of projects resulting from excep-
 
-tional natural events shall not exceed 40 per cent of the costs and shall be in accordance with paragraph 1 letters a, c and d.65
-Art. 40a66
+tional natural events shall not exceed 40 per cent of the costs and shall be in accordance with paragraph 1 letters a, c and d.63
+Art. 40a64
 
 Measures against forest damage outside the protective forest
 (Art. 37a)
@@ -1382,6 +1299,12 @@ Measures against forest damage outside the protective forest
 1 The amount of global financial assistance for measures to prevent and mitigate
 
 forest damage outside the protective forest is determined by:
+
+62
+
+63
+64
+
 a.
 
 the degree of threat to forest functions;
@@ -1393,13 +1316,23 @@ the number of hectares over which measures are taken;
 c.
 
 the quality of the services.
+Amended by No 1 5 of the O of 28 Jan. 2015 on the Amendment of O Law on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
+Inserted by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Inserted by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+See also the transitional provisions to these amendments at the end of this text.
+
+17
+
+921.01
+
+Forestry
 
 2 The FOEN and the cantons concerned shall negotiate the amount.
 3 Financial assistance may be awarded in individual cases in which the measures
 
 were unforeseeable and particularly costly. The amount shall not exceed 40 per cent
 of the costs and is determined in accordance with paragraph 1 letters a and c.
-Art. 40b67
+Art. 40b65
 
 Compensation of costs
 (Art. 37b)
@@ -1411,26 +1344,6 @@ badly effected and cannot be expected to meet the cost of the damage themselves.
 
 damage has been ascertained but no later than one year after the measures have been
 put in place by the competent cantonal authorities.
-
-65
-66
-
-67
-
-Inserted by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Inserted by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215). See also the transitional provisions to these amendments at the end of
-this text.
-Inserted by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-
-19
-
-921.01
-
-Forestry
-
 3 No compensation is paid for loss of yield or immaterial damage.
 4 The Confederation shall reimburse the cantons between 35 and 50 per cent of the
 
@@ -1439,7 +1352,7 @@ assistance in Article 40a
 Art. 41
 
 Biological diversity of the forest
-(Art. 38 para. 1)68
+(Art. 38 para. 1)66
 
 1 The level of global financial assistance for measures that contribute to the mainte-
 
@@ -1448,7 +1361,7 @@ a.
 
 the number of hectares of forest reserves that are to be designated and maintained;
 
-b.69 …
+b.67 …
 c.
 
 the number of hectares of habitats to be maintained, in particular the forest
@@ -1459,13 +1372,30 @@ d.
 the extent and quality of the measures for the promotion of animal and plant
 species, the conservation of which is a matter of priority for biological diversity;
 
-e.70 the number of hectares outside forest reserves to be designated as areas with
+e.68 the number of hectares outside forest reserves to be designated as areas with
 a high proportion of old wood and deadwood or with sufficient trees demonstrating characteristics that are of particular value to biological diversity (biotope tree);
 f.
+
+65
+66
+67
+68
+
+18
 
 the number of hectares of the forms of forest cultivation to be maintained,
 such as wooded pastures, coppices with standards and coppice forests and
 chestnut or walnut groves;
+Inserted by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Amended by No 1 5 of the O of 17 Aug. 2016, with effect from 1 Jan. 2017
+(AS 2016 3215).
+Repealed by No 1 5 of the O of 17 Aug. 2016, with effect from 1 Jan. 2017
+(AS 2016 3215).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+
+921.01
+
+Forest Ordinance
 
 g.
 
@@ -1476,40 +1406,20 @@ the quality of the services provided.
 
 as listed under paragraph 1 letters a and c–f is guaranteed contractually or in any
 other suitable way.
-4 ... 71
+4 ... 69
 
-68
-69
-70
-71
-
-20
-
-Amended by No 1 5 of the Ordinance of 17 Aug. 2016, with effect from 1 Jan. 2017
-(AS 2016 3215).
-Repealed by No 1 5 of the Ordinance of 17 Aug. 2016, with effect from 1 Jan. 2017
-(AS 2016 3215).
-Fassung gemäss No. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3215).
-Repealed by No 1 5 of the Ordinance of 17 Aug. 2016, with effect from 1 Jan. 2017
-(AS 2016 3215).
-
-921.01
-
-Forest Ordinance
-
-Art. 4272
+Art. 4270
 Art. 43
 
-Forest management73
+Forest management71
 (Art. 38a)
 
 1 The
 
 level of global financial assistance for measures improve the costeffectiveness of forest management is determined:
-a.74 for cantonal planning bases: by the size of the forest area in the canton and
+a.72 for cantonal planning bases: by the size of the forest area in the canton and
 the size of forest area included in the plan or an impact assessment;
-b.75 for the improvement of management conditions in forestry operations: by
+b.73 for the improvement of management conditions in forestry operations: by
 the scale and quality of the optimisation measures planned and implemented
 by the canton;
 c.
@@ -1521,55 +1431,50 @@ d.
 
 by the quality of the services provided;
 
-e.76 for promoting the training of forest workers: by the number of days attended
-on courses run by federally certified course providers;
-f.77 for the practical training of forestry specialists at university level: by the
-number of training days attended;
-g.78 for young forest maintenance: by the number of hectares of young forest requiring maintenance;
-h.79 for adapting forest stands specifically to changing climatic conditions: by
-the number of hectares over which measures are taken;
-i.80 for obtaining forest reproductive material: by the infrastructure and level of
-mechanisation in seed extractories and the number of tree species necessary
-for maintaining genetic diversity in the seed harvesting plantations;
+e.74
 
+for promoting the training of forest workers: by the number of days attended
+on courses run by federally certified course providers;
+
+f.75 for the practical training of forestry specialists at university level: by the
+number of training days attended;
+g.76 for young forest maintenance: by the number of hectares of young forest requiring maintenance;
+h.77 for adapting forest stands specifically to changing climatic conditions: by
+the number of hectares over which measures are taken;
+
+69
+70
+71
 72
 73
+
 74
 75
-
 76
 77
-78
-79
-80
 
-Repealed by No 1 5 of the Ordinance of 17 Aug. 2016, with effect from 1 Jan. 2017
+Repealed by No 1 5 of the O of 17 Aug. 2016, with effect from 1 Jan. 2017
 (AS 2016 3215).
-Amended by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
+Repealed by No 1 5 of the O of 17 Aug. 2016, with effect from 1 Jan. 2017
 (AS 2016 3215).
-Amended by No I of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Amended by No 1 5 of the Ordinance of 28 Jan. 2015 on the Amendment of Ordinance
-Law on the Environment, in particular with regard to the programme agreements for the
-Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215).
+Amended by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Amended by No I of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Amended by No 1 5 of the O of 28 Jan. 2015 on the Amendment of O Law on the Environment, in particular with regard to the programme agreements for the Programme Period 2016–2019, in force since 1 Jan. 2016 (AS 2015 427).
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
 
-21
+19
 
 921.01
 
 Forestry
 
-j.81 for adapting or reconstituting public infrastructure facilities: by the number
+i.78 for obtaining forest reproductive material: by the infrastructure and level of
+mechanisation in seed extractories and the number of tree species necessary
+for maintaining genetic diversity in the seed harvesting plantations;
+j.79 for adapting or reconstituting public infrastructure facilities: by the number
 of hectares of forest served by them.
 2 The amount is negotiated between the FOEN and the canton concerned.
 3 Global financial assistance for the improvement of the management conditions in
@@ -1590,17 +1495,17 @@ business accounts are kept.
 4 Global financial assistance for young forest maintenance and for adapting forest
 
 stands specifically to changing climatic conditions shall only be awarded if the
-measures are in accordance with near-natural silviculture methods.82
+measures are in accordance with near-natural silviculture methods.80
 5 Global financial assistance for obtaining forest reproductive material shall only be
 
 afforded if a construction project or operating concept including cost proposals and
-proof of funding has been approved by the canton.83
+proof of funding has been approved by the canton.81
 Art. 44
 
 Promotion of education and training
 (Art. 39)
 
-1 …84
+1 …82
 2 The Confederation shall award financial assistance in compensation for the occu-
 
 pation-specific costs arising from the on-site practical training of forestry personnel
@@ -1609,28 +1514,26 @@ for forest wardens and of the courses.
 3 The Confederation shall award financial assistance for the creation of teaching
 
 material for forestry personnel, on a case by case basis and amounting to a maximum of 50 per cent of the recognised costs.
-4 …85
+4 …83
 
+78
+79
+80
 81
-
 82
 83
-84
-85
 
-22
+20
 
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 3215). See also the transitional provisions to these amendments at the end of
-this text.
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016
-3215).
-Inserted by No 1 5 of the Ordinance of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016
-3215).
-Repealed by No 1 5 of the Ordinance of 17 Aug. 2016, with effect from 1 Jan. 2017 (AS
-2016 3215).
-Repealed by No 1 5 of the Ordinance of 17 Aug. 2016, with effect from 1 Jan. 2017 (AS
-2016 3215).
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+See also the transitional provisions to these amendments at the end of this text.
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Inserted by No 1 5 of the O of 17 Aug. 2016, in force since 1 Jan. 2017 (AS 2016 3215).
+Repealed by No 1 5 of the O of 17 Aug. 2016, with effect from 1 Jan. 2017
+(AS 2016 3215).
+Repealed by No 1 5 of the O of 17 Aug. 2016, with effect from 1 Jan. 2017
+(AS 2016 3215).
 
 921.01
 
@@ -1708,7 +1611,7 @@ controlling.
 on the information and documents required in connection with the subject matter of
 the programme agreement.
 
-23
+21
 
 921.01
 
@@ -1762,7 +1665,7 @@ may require the canton to arrange for the non-intended use to be stopped or reve
 within a reasonable period.
 4 If the defects are not rectified or the non-intended use is not stopped or reversed,
 
-the recovery of the payments made is governed by Articles 28 and 29 of the Subsidies Act of 5 October 199086.
+the recovery of the payments made is governed by Articles 28 and 29 of the Subsidies Act of 5 October 199084.
 
 Section 4
 Procedure for Granting Compensatory Payments or Financial
@@ -1779,9 +1682,9 @@ applications must be submitted to the canton.
 
 FOEN with a justified proposal, the cantonal authorisations already available and the
 cantonal decision on the subsidy.
-86
+84
 
-24
+22
 
 SR 616.1
 
@@ -1815,7 +1718,7 @@ assistance shall not be paid out or shall be reduced.
 
 receiving a warning, the recipient fails to carry out the measures or carries them out
 in a substandard manner, the recovery of the payments made is governed by Article
-28 of the Subsidies Act of 5 October 199087.
+28 of the Subsidies Act of 5 October 199085.
 3 If installations or equipment for which compensatory payments or financial assis-
 
 tance have been paid out are not used for the intended purpose, the FOEN may
@@ -1842,7 +1745,7 @@ Requirements
 
 1 Investment credits shall be granted if:
 
-87
+85
 
 a.
 
@@ -1855,7 +1758,7 @@ the investment is required due to the applicant's financial circumstances.
 
 SR 616.1
 
-25
+23
 
 921.01
 
@@ -1867,10 +1770,10 @@ Forestry
 tributions available from third parties.
 4 Investment credits may not be accumulated with credits granted under the Federal
 
-Act of 23 March 196288 on Agricultural Investment Credits and Business Subsidies
-or the Federal Act of 28 June 197489 on Investment Subsidies for Mountain Regions.
+Act of 23 March 196286 on Agricultural Investment Credits and Business Subsidies
+or the Federal Act of 28 June 197487 on Investment Subsidies for Mountain Regions.
 5 The cantons are not entitled to credits for their own investments.
-6 …90
+6 …88
 
 Art. 61
 
@@ -1882,7 +1785,7 @@ credits. The loans shall be interest free and repayable over 20 years.
 2 The canton shall notify the FOEN each year of its probable borrowing require-
 
 ments for the coming year.
-3 The available funds are allocated according to demand.91
+3 The available funds are allocated according to demand.89
 
 Art. 62
 
@@ -1915,24 +1818,23 @@ Amount of credit and rate of interest
 
 1 Investment credits shall be granted:
 
+86
+87
+
 88
+
 89
 
-90
-
-91
-
-26
+24
 
 [AS 1962 1273, 1972 2699, 1977 2249 No I 961, 1991 362 No II 52 857
 Annex No 27, 1992 288 Annex No 47 2104. AS 1998 3033 Annex let. f]
 [AS 1975 392, 1980 1798, 1985 387, 1991 857 Annex No 24, 1992 288
-Annex No 43. AS 1997 2995 Art. 25]. See now: the Federal Act of 6 Oct. 2006 on Regional Policy (SR 901.0).
-Repealed by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons, with effect from 1 Jan. 2008 (AS 2007 5823).
-Amended by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons, in force
-since 1 Jan. 2008 (AS 2007 5823).
+Annex No 43. AS 1997 2995 Art. 25]. See now: the FA of 6 Oct. 2006 on Regional Policy (SR 901.0).
+Repealed by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons, with effect from 1
+Jan. 2008 (AS 2007 5823).
+Amended by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1
+Jan. 2008 (AS 2007 5823).
 
 921.01
 
@@ -1942,7 +1844,7 @@ a.
 
 as construction credits to cover up to 80 per cent of the construction costs;
 
-b.92 to fund the remaining costs of measures in accordance with the Articles 39,
+b.90 to fund the remaining costs of measures in accordance with the Articles 39,
 40 and 43;
 c.
 
@@ -1980,7 +1882,7 @@ b.
 for other investments, in the year following that in which the credit is paid.
 
 4 The borrower may repay all or part of the credit without notice at any time.
-5 …93
+5 …91
 6 Interest of 5 per cent shall be charged on arrears of credits or repayment instal-
 
 ments.
@@ -2000,17 +1902,16 @@ Implementation by the Confederation
 
 plementation of the ForA.
 
-92
+90
 
-93
+91
 
-Amended by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons, in force
-since 1 Jan. 2008 (AS 2007 5823).
-Repealed by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons, with effect from 1 Jan. 2008 (AS 2007 5823).
+Amended by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1
+Jan. 2008 (AS 2007 5823).
+Repealed by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons, with effect from 1
+Jan. 2008 (AS 2007 5823).
 
-27
+25
 
 921.01
 
@@ -2019,7 +1920,7 @@ Forestry
 2 If the federal authorities apply other federal acts or agreements or decisions under
 
 international law which relate to the subject matter of this Ordinance, they also
-implement this Ordinance. Cooperation between the FOEN and the cantons is governed by Article 49 paragraph 2 ForA; statutory duties of confidentiality are reserved.94
+implement this Ordinance. Cooperation between the FOEN and the cantons is governed by Article 49 paragraph 2 ForA; statutory duties of confidentiality are reserved.92
 Art. 66
 
 Implementation by the cantons
@@ -2028,15 +1929,15 @@ Implementation by the cantons
 1 The cantons shall issue the implementing provisions to the ForA and to this Ordi-
 
 nance within five years of the Act coming into force.
-2 They shall inform the FOEN of any rulings and decisions on deforestation.95
+2 They shall inform the FOEN of any rulings and decisions on deforestation.93
 
-Art. 66a96
+Art. 66a94
 
 Geoinformation
 
 The FOEN shall determine the minimum geodata models and modelling for geobasis
 data in accordance with this Ordinance for which it is designated the competent
-federal authority in Annex 1 to the Ordinance on Geoinformation of 21 May 200897.
+federal authority in Annex 1 to the Ordinance on Geoinformation of 21 May 200895.
 
 Section 2
 
@@ -2048,45 +1949,49 @@ Repeal of current legislation
 
 The following are repealed:
 
+92
+
+93
+
 94
+95
+96
+97
+98
+99
+
+26
 
 a.
 
-the Ordinance of 1 October 196598 on the Federal Supervision of the Forest
+the Ordinance of 1 October 196596 on the Federal Supervision of the Forest
 Police;
 
 b.
 
-the Ordinance of 23 May 197399 on the Appointment of Senior Forestry Officers;
+the Ordinance of 23 May 197397 on the Appointment of Senior Forestry Officers;
 
 c.
 
-the Ordinance of 28 November 1988100 on Extraordinary Measures for the
+the Ordinance of 28 November 198898 on Extraordinary Measures for the
 Conservation of Forest;
 
 d.
 
-Articles 2–5 the Ordinance of 16 October 1956101 on the Forest Plant Protection;
+Articles 2–5 the Ordinance of 16 October 195699 on the Forest Plant Protection;
 
-Inserted by No II 17 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
+Inserted by No II 17 of the O of 2 Feb. 2000 to the FA on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
 (AS 2000 703).
-95
-Inserted by No II 17 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
+Inserted by No II 17 of the O of 2 Feb. 2000 to the FA on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
 (AS 2000 703).
-96
-Inserted by Annex 2 No 13 of the Ordinance of 21 May 2008 on Geoinformation, in force
-since 1 July 2008 (AS 2008 2809).
-97
+Inserted by Annex 2 No 13 of the O of 21 May 2008 on Geoinformation, in force since 1
+July 2008 (AS 2008 2809).
 SR 510.620
-98
 [AS 1965 861, 1971 1192, 1977 2273 No I 18.1, 1985 670 No I 3 685 No I 6 2022]
-99
 [AS 1973 964, 1987 608 Art. 16 para. 1 let. e]
-100 [AS 1988 2057, 1990 874]
-101 [AS 1956 1220, 1959 1626, 1977 2325 No I 19, 1986 1254 Art. 70 No 3, 1987 2529,
+[AS 1988 2057, 1990 874]
+[AS 1956 1220, 1959 1626, 1977 2325 No I 19, 1986 1254 Art. 70 No 3, 1987 2529,
 1989 1124 Art. 2 No 2, 1992 1749 No II 4. AS 1993 104 Art. 42 let. a]
-
-28
 
 921.01
 
@@ -2094,19 +1999,19 @@ Forest Ordinance
 
 e.
 
-the Federal Council Decree of 16 October 1956102 on the Origin and Use of
+the Federal Council Decree of 16 October 1956100 on the Origin and Use of
 Forest Reproductive Material and Forest Plants;
 
 f.
 
-the Ordinance of 22 June 1970103 on Investment Credits for the Forestry
+the Ordinance of 22 June 1970101 on Investment Credits for the Forestry
 Sector in the Mountain Region.
 
 Art. 68
 
 Amendment of Current Legislation
 
-…104
+…102
 
 Section 3
 
@@ -2118,11 +2023,11 @@ Art. 69
 force on 1 January 1993.
 2 Articles 60–64 and 67 letter f come into force on 1 January 1994.
 
-Transitional Provision to the Amendment of 2 February 2000105
+Transitional Provision to the Amendment of 2 February 2000103
 Deforestation applications for works that are the responsibility of the cantons and
 which are pending on 1 January 2000 shall be governed by the previous law.
 
-Transitional Provision on the Amendment of 17 August 2016106
+Transitional Provision on the Amendment of 17 August 2016104
 1 Instead of the criterion stated in Article 40a paragraph 1, the amount of financial
 
 assistance awarded for measures to deal with forest damage outside the protective
@@ -2134,11 +2039,11 @@ cial assistance awarded for public infrastructure facilities adapted or reconsti
 before 31 December 2019 may be assessed according to the scope and quality of the
 measures.
 
+100
+101
 102
 103
 104
-105
-106
 
 [AS 1956 1227, 1959 1628, 1975 402 No I 15, 1987 2531]
 [AS 1970 765, 1978 1819]
@@ -2146,17 +2051,17 @@ The amendments can be consulted under AS 1992 2538.
 AS 2000 703
 AS 2016 3215
 
-29
+27
 
 921.01
 
 Forestry
 
-Annex107
+Annex105
 
-107
+105
 
-30
+28
 
-Repealed by No I 21 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons, with effect from 1 Jan. 2008 (AS 2007 5823).
+Repealed by No I 21 of the O of 7 Nov. 2007 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons, with effect from 1
+Jan. 2008 (AS 2007 5823).
