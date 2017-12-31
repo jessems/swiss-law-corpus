@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "522"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2013-12-01"
-source: "https://zh.odat.ch/cc/522-083.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/522-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22261"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -229,7 +229,7 @@ Der Regierungsrat behandelt Schadenersatzansprüche und Rückgriffsforderungen i
 
 <sup>1</sup> Die Statthalterämter untersuchen und beurteilen Übertretungen im Sinne von Art. 69 und 70 BZG[^3].
 
-<sup>2</sup> Die zuständige Direktion des Regierungsrates und der Gemeinderat sind für Verwarnungen zuständig.
+<sup>2</sup> Die zuständige Direktion des Regierungsrates und der Gemeindevorstand[^7] sind für Verwarnungen zuständig.
 
 <sup>3</sup> Strafentscheide und Einstellungsverfügungen sind der für den Zivilschutz zuständigen Stelle des Kantons unentgeltlich zuzustellen.
 
@@ -245,3 +245,4 @@ Das Gesetz über den Zivilschutz vom 16. März 1986 wird aufgehoben.
 [^4]: Fassung gemäss G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft seit 1. Dezember 2013.
 [^5]: Eingefügt durch G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft seit 1. Dezember 2013.
 [^6]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^7]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
