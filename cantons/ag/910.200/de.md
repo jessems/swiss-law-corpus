@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/6023/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/6025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 910.200
 
 Landwirtschaftsgesetz des Kantons Aargau (LwG AG)
-Vom 13. Dezember 2011 (Stand 1. August 2013)
+Vom 13. Dezember 2011 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 178 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998 1) sowie auf § 51 Abs. 1 lit. a der Kantonsverfassung,
@@ -30,6 +30,14 @@ Die kantonale Agrarpolitik leistet ihren Beitrag zu einer wirtschaftlich und nac
 2
 Sie trägt den gesamtwirtschaftlichen, ökologischen und gesellschaftlichen Herausforderungen Rechnung.
 
+2. Bildung und Beratung
+§ 3
+
+Kompetenzzentrum
+a) Grundsatz
+1
+Der Kanton unterhält ein Kompetenzzentrum für Landwirtschaft, Hauswirtschaft
+und Ernährung.
 1)
 
 SR 910.1
@@ -40,14 +48,6 @@ AGS 2012/4-3
 1
 
 910.200
-2. Bildung und Beratung
-§ 3
-
-Kompetenzzentrum
-a) Grundsatz
-1
-Der Kanton unterhält ein Kompetenzzentrum für Landwirtschaft, Hauswirtschaft
-und Ernährung.
 § 4
 b) Aufgaben
 Das Kompetenzzentrum hat namentlich folgende Aufgaben:
@@ -78,17 +78,24 @@ Der Regierungsrat kann dem Kompetenzzentrum durch Verordnung weitere Aufgaben zu
 
 § 5
 c) Kostenbeteiligung
+1
 Nutzniessende von Leistungen gemäss § 4 Abs. 1 lit. d–h sind an den Kosten zu
 beteiligen. Der Regierungsrat regelt deren Kostenanteil durch Verordnung; er berücksichtigt dabei den Anteil des öffentlichen Interesses an der Leistung.
 2
 Die Kostenbeteiligung in der beruflichen Grundbildung, der höheren Berufsbildung und der Weiterbildung gemäss § 4 Abs. 1 lit. a–c richtet sich nach den Bestimmungen des GBW.
-1
-
 § 6
 d) Organisation
 Der Regierungsrat regelt in Abstimmung mit dem GBW Organisation, Aufgaben
 und Zuständigkeiten des Kompetenzzentrums durch Verordnung.
 1
+
+3. Strukturverbesserungen
+3.1. Allgemeine Bestimmungen
+§ 7
+Grundsatz
+1
+Der Kanton fördert in Zusammenarbeit mit betroffenen Gemeinden sowie Grundeigentümerinnen und -eigentümern die gemäss Bundesrecht beitragsberechtigten
+Strukturverbesserungen, soweit sie auf die kantonalen Verhältnisse anwendbar sind.
 
 1)
 
@@ -97,20 +104,15 @@ und Zuständigkeiten des Kompetenzzentrums durch Verordnung.
 SAR 422.200
 
 910.200
-3. Strukturverbesserungen
-3.1. Allgemeine Bestimmungen
-§ 7
-Grundsatz
-1
-Der Kanton fördert in Zusammenarbeit mit betroffenen Gemeinden sowie Grundeigentümerinnen und -eigentümern die gemäss Bundesrecht beitragsberechtigten
-Strukturverbesserungen, soweit sie auf die kantonalen Verhältnisse anwendbar sind.
 2
+
 Strukturverbesserungen können in einem öffentlich-rechtlichen oder privatrechtlichen Verfahren auf einzelbetrieblicher oder gemeinschaftlicher Basis durchgeführt
 werden.
 3
 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 § 8
 Höhe der Beiträge
+1
 Der Kanton gewährt an Strukturverbesserungsprojekte die gleich hohen Beiträge
 wie der Bund, jedoch ohne Zusatzbeiträge gemäss Art. 17 der Verordnung über die
 Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung,
@@ -124,22 +126,12 @@ der ihnen erwachsenen Vor- und Nachteile.
 4
 Grundeigentümerinnen und -eigentümer inner- und ausserhalb des Beizugsgebiets
 können zu Beitragsleistungen verpflichtet werden, wenn ihnen aus den Projekten besondere Vorteile erwachsen.
-1
-
 § 9
 Rückerstattungspflicht bei Zweckentfremdung
 Die bundesrechtlichen Vorschriften bezüglich Zweckentfremdungs- und Zerstückelungsverbot sowie die daraus folgende Rückerstattungspflicht gelten sinngemäss
 auch für die vom Kanton und von den Gemeinden geleisteten Beiträge.
-
 1
 
-1)
-
-SR 913.1
-
-3
-
-910.200
 3.2. Bodenverbesserungen
 § 10
 Definition und Zweck
@@ -153,7 +145,16 @@ c)
 der periodische Unterhalt von der Landwirtschaft dienender Infrastruktur,
 d)
 die Wiederherstellung von Kulturland und Infrastruktur.
+
+1)
+
+SR 913.1
+
+3
+
+910.200
 2
+
 Sie haben zum Zweck,
 a)
 die Lebens- und Wirtschaftsverhältnisse im ländlichen Raum zu verbessern,
@@ -176,22 +177,14 @@ vom 19. Januar 1993 1).
 2
 In Abweichung von § 78 Abs. 2 BauG können Einspracheentscheide mit Beschwerde an das Verwaltungsgericht weitergezogen werden. *
 
-1)
-
-4
-
-SAR 713.100
-
-910.200
 3.2.1.2. Übrige Bodenverbesserungen
 3.2.1.2.1. Einleitung und Durchführung
 § 12
 Einleitung
-1
 Gesamtmeliorationen und weitere Bodenverbesserungen können eingeleitet werden
 durch:
 a)
-Beschluss der Grundeigentümerinnen und -eigentümer nach den Bestimmungen des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1)
+Beschluss der Grundeigentümerinnen und -eigentümer nach den Bestimmungen des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 2)
 (Art. 703 ZGB),
 b)
 Beschluss der Gemeindeversammlung beziehungsweise des Einwohnerrats
@@ -201,6 +194,17 @@ Verfügung des zuständigen Departements.
 2
 Die Durchführung der Bodenverbesserung gemäss Litera a ist auch beschlossen,
 wenn die Eigentümerinnen und Eigentümer von wenigstens zwei Dritteln der einbezogenen Fläche zustimmen.
+1
+
+1)
+2)
+
+4
+
+SAR 713.100
+SR 210
+
+910.200
 § 13
 Durchführung
 Die Durchführung bei Einleitung gemäss § 12 Abs. 1 lit. a obliegt der Gemeinschaft der Grundeigentümerinnen und -eigentümer. Sie gründen zu diesem Zweck
@@ -220,13 +224,6 @@ Haftung
 1
 Die Genossenschaft haftet mit ihrem Vermögen und schliesst angemessene Versicherungen ab.
 
-1)
-
-SR 210
-
-5
-
-910.200
 3.2.1.2.3. Gemeinsame Bestimmungen
 § 16
 Vorplanung
@@ -242,19 +239,23 @@ Kommt kein Projekt zustande, übernimmt der Kanton 80 % der Kosten. Ist er Initi
 Das zuständige Departement legt in einem Vorentscheid fest, unter welchen Bedingungen und Auflagen die Einleitung beschlossen und mit der Projektierung begonnen werden kann.
 § 17
 Generelles Projekt
+1
 Auf Basis der Vorplanung und nach Einbezug der interessierten Amtsstellen sind
 die für die Ausarbeitung des Generellen Projekts erforderlichen Kredite zu beschliessen.
 2
 Im Rahmen des Generellen Projekts sind alle für das Gesamtwerk wesentlichen
 Interessen zu berücksichtigen und sämtliche Verfahren zu koordinieren. Die voraussichtlichen Kosten sowie die Höhe der zu sprechenden Beiträge sind zu beziffern.
+
+5
+
+910.200
 3
+
 Bauprojekte, Veränderungen der Landschaft, Änderungen im Gewässerhaushalt
 oder andere bewilligungspflichtige Teile sind den ordentlichen Bewilligungsverfahren bei den zuständigen Behörden zu unterziehen.
 4
 Vorbringen, die bereits im Einspracheverfahren gegen das Generelle Projekt hätten
 geltend gemacht werden können, sind im Rahmen eines Rechtsmittels gemäss Absatz 3 nicht mehr zulässig.
-1
-
 § 18
 Ausführungskredit
 Nach Genehmigung des Generellen Projekts durch den Regierungsrat sind die für
@@ -273,13 +274,9 @@ an den Gemeinderat zu richten.
 
 § 20
 b) Einleitungsbeschluss
+1
 Gegen den Einleitungsbeschluss kann während einer Frist von 30 Tagen nach der
 Publikation oder innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erhoben werden. *
-1
-
-6
-
-910.200
 § 21
 c) übrige öffentliche Auflagen
 1
@@ -299,15 +296,17 @@ die Kostenverteilung.
 Im Rahmen von Einsprachen gegen das Generelle Projekt versucht das durchführende Organ eine Einigung herbeizuführen. Über unerledigte Einsprachen entscheidet der Regierungsrat.
 § 22
 Änderung des Beizugsgebiets
-Das durchführende Organ verfügt Änderungen des Beizugsgebiets.
-
 1
-
+Das durchführende Organ verfügt Änderungen des Beizugsgebiets.
 § 23
 Grundsätze der Neuzuteilung
 1
 Die Neuzuteilung und die Nutzungsplanung sind aufeinander abzustimmen.
+6
+
+910.200
 2
+
 Die Grundeigentümerinnen und -eigentümer haben Anspruch auf neue Grundstücke, deren Wert im gleichen Verhältnis zum Gesamtwert des entsprechenden Perimeters steht wie derjenige der eingeworfenen Grundstücke.
 3
 Geringfügige Mehr- und Minderzuteilungen können in Geld ausgeglichen werden.
@@ -318,32 +317,28 @@ die eingeworfenen.
 Mehr- und Minderwerte sind in Geld auszugleichen.
 § 24
 Landabzug
+1
 Für gemeinschaftliche Bauten und Anlagen der Bodenverbesserung haben die
 Grundeigentümerinnen und -eigentümer anteilsmässig Land abzutreten.
 2
 Wird für öffentliche Werke mehr Land benötigt, als dem Gemeinwesen nach seinem Anspruch zugeteilt werden kann, ist auf die formelle Enteignung zu verweisen.
-1
-
 § 25
 Änderungen an Grundstücken
+1
 Nach Einleitung des Verfahrens bedürfen tatsächliche und rechtliche Änderungen
 an den einbezogenen Grundstücken der Bewilligung des durchführenden Organs.
 2
 Die Bewilligung kann verweigert oder unter Auflagen erteilt werden, wenn die
 Durchführung des Unternehmens wesentlich erschwert würde.
-1
-
-7
-
-910.200
 § 26
 Besitzantritt
-1
 Das zuständige Departement verfügt den Besitzantritt auf Antrag des durchführenden Organs. Einer dagegen erhobenen Beschwerde kommt keine aufschiebende
 Wirkung zu.
 2
 Es kann auf Antrag des durchführenden Organs den Besitzantritt vorzeitig verfügen, wenn erhebliche öffentliche oder private Interessen bestehen. Die Betroffenen
 sind vorgängig anzuhören und allfällige Entschädigungen sind festzusetzen.
+1
+
 § 27
 Eigentumsübergang
 Das zuständige Departement genehmigt die rechtskräftige Neuzuteilung. Die Genehmigung gilt als Rechtsgrundausweis für den Grundbucheintrag.
@@ -353,20 +348,26 @@ Es kann auf Antrag des durchführenden Organs über eine vorzeitige Grundbuchanm
 
 § 28
 Übernahme zu Eigentum und Unterhalt
+1
 Die Gemeinden übernehmen die subventionierten gemeinschaftlichen Bodenverbesserungswerke zu Eigentum und Unterhalt.
+
+7
+
+910.200
 2
+
 Für den Unterhalt von Bodenverbesserungswerken können sie die Grundeigentümerinnen und -eigentümer gemäss deren Interesse zu Beitragsleistungen verpflichten.
 3
 Für den Unterhalt von Bewässerungsanlagen können sie die Nutzungsberechtigten
 gemäss deren Interesse zu Beitragsleistungen verpflichten.
-1
 
 3.2.2. Privatrechtliche Projekte
 § 29
 Vertragliche Landumlegungen
-1
 Vertragliche Landumlegungen gemäss Art. 101 LwG werden durch das zuständige
 Departement genehmigt.
+1
+
 § 30
 
 Pachtlandarrondierungen und weitere Massnahmen zur Verbesserung der
@@ -375,25 +376,25 @@ Bewirtschaftungsstruktur
 Vereinbarungen über Pachtlandarrondierungen und weitere Massnahmen
 zur Verbesserung der Bewirtschaftungsstruktur sind durch das zuständige Departement zu genehmigen, wenn Strukturverbesserungsbeiträge geleistet werden.
 
-8
-
-910.200
 3.3. Landwirtschaftlicher Hochbau
 § 31
 Koordination
-1
 Bei der Unterstützung landwirtschaftlicher Hochbauten und betrieblicher Investitionen sorgt der Kanton dafür, dass Hoch- und Tiefbaumassnahmen aufeinander abgestimmt sind.
+1
 
 3.4. Projekte zur regionalen Entwicklung sowie zur Förderung von
 einheimischen und regionalen Produkten
 § 32
 Unterstützung
-1
 In Abweichung vom Grundsatz in § 7 Abs. 1 steht es dem Kanton frei, durch den
 Bund subventionierte Projekte zur regionalen Entwicklung sowie zur Förderung von
 einheimischen und regionalen Produkten, an denen die Landwirtschaft vorwiegend
 beteiligt ist, zu unterstützen.
+1
 
+8
+
+910.200
 3.5. Kantonale Investitionshilfen
 § 33
 Darlehen Landwirtschaft *
@@ -415,17 +416,9 @@ Mittel werden Rücklagen gemäss § 15 Abs. 2 des Gesetzes über die wirkungsori
 Der Regierungsrat regelt Voraussetzungen, Einsatzmöglichkeiten und Verwaltung
 der Darlehen an die Landwirtschaft durch Verordnung. *
 
-1)
-
-SAR 612.300
-
-9
-
-910.200
 4. Produktion, Absatz und Innovation
 § 34
 Grundsätze
-1
 Die Produzentinnen und Produzenten sowie deren Organisationen sind in erster
 Linie selbst für Produktion und Absatz verantwortlich.
 2
@@ -434,6 +427,16 @@ Der Kanton unterstützt unter Berücksichtigung erbrachter Eigenleistungen Anstr
 Der Regierungsrat regelt Verfahren, Voraussetzungen und Beitragshöhe für die
 Unterstützung der von der Landwirtschaft erbrachten Eigenleistungen gemäss den
 §§ 35–37 durch Verordnung.
+1
+
+1)
+
+SAR 612.300
+
+9
+
+910.200
+
 § 35
 Produktion
 1
@@ -455,10 +458,8 @@ f)
 schulische Angebote auf dem Bauernhof.
 § 36
 Absatz
-Gemeinschaftliche Marketingprojekte können unterstützt werden.
-
 1
-
+Gemeinschaftliche Marketingprojekte können unterstützt werden.
 § 37
 Innovation
 1
@@ -470,19 +471,14 @@ Der Regierungsrat kann durch Verordnung Massnahmen zur Qualitätssicherung,
 Kennzeichnung und Rückverfolgbarkeit einheimischer Produkte treffen.
 § 39
 Schutz von Kulturen
+1
 Der Kanton trifft Massnahmen zur Vorbeugung beziehungsweise Bekämpfung von
 seuchenhaft auftretenden Krankheiten und Schädlingen. Die Gemeinden können
 nach Absprache mit dem Kanton unabhängig davon oder in Ergänzung dazu eigene
 Massnahmen ergreifen.
 2
 Der Regierungsrat errichtet gestützt auf das Bundesrecht den kantonalen Pflanzenschutzdienst und legt dessen Aufgaben durch Verordnung fest.
-1
-
-10
-
-910.200
 3
-
 Er bestimmt die kantonalen Massnahmen; insbesondere kann er die Bekämpfung
 von besonders gefährlichen Schadorganismen für obligatorisch erklären. Im Weiteren regelt er die Finanzierung und legt die vom Kanton zu leistenden Abfindungen
 durch Verordnung fest.
@@ -493,8 +489,12 @@ Gebiet.
 Eigentümerinnen und Eigentümer beziehungsweise Bewirtschafterinnen und Bewirtschafter landwirtschaftlicher Grundstücke sind verpflichtet, die Kulturen vor
 dem Befall durch Schadorganismen so zu schützen, dass die Kulturen benachbarter
 Grundstücke nicht gefährdet oder beeinträchtigt werden.
+10
+
+910.200
 § 40
 Ausserordentliche Schadenfälle
+1
 Der Kanton kann sich in Abstimmung zu anderen Versicherungsleistungen mit
 maximal 25 % an den anrechenbaren Kosten für Massnahmen zur Verhütung von
 Hagel-, Frost-, Trockenheits- und anderen Elementarschäden beteiligen.
@@ -505,7 +505,6 @@ ausserordentliche Schadenfälle leisten, an die der Elementarschädenfonds keine
 Zahlungen entrichtet.
 3
 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
-1
 
 5. Natürliche Ressourcen
 § 41
@@ -531,9 +530,6 @@ besonderer Weise Rücksicht nehmen.
 3
 Die besonderen Anforderungen oder Leistungen, die Auflagen und die Höhe der
 Abgeltung sind in einem mehrjährigen Vertrag festzulegen.
-11
-
-910.200
 § 42
 b) Restkosten Objektbeiträge
 1
@@ -541,18 +537,19 @@ Ausserhalb der Vorranggebiete gemäss kantonalem Richtplan wird die Übernahme
 der Restkosten für Objektbeiträge nach Abzug der Bundes- und allfälliger Kantonsbeiträge durch die Standortgemeinde oder eine andere Trägerschaft vorausgesetzt.
 § 43
 c) Programmleitung
+1
 Die Umsetzung der §§ 41 und 42 wird einer Programmleitung übertragen. Der
 Regierungsrat regelt deren Aufgaben und Organisation durch Verordnung.
 
-1
+11
 
+910.200
 § 44
 Gewässer, Boden, Luft
 Die Gemeinden können zur qualitativen Verbesserung von Grundwasservorkommen, Oberflächengewässern oder Böden, die besondere Einschränkungen der Bewirtschaftung oder besonders belastende Betriebsumstellungen erfordert, Massnahmen für ein zusammenhängendes Gebiet vorsehen.
 2
 Der Kanton kann sich im Rahmen mehrjähriger Vereinbarungen an den Kosten
-solcher Massnahmen nach Abzug allfälliger Bundesbeiträge mit maximal 50 %
-beteiligen.
+solcher Massnahmen nach Abzug allfälliger Bundesbeiträge mit maximal 50 % beteiligen.
 3
 Er kann in Nitratgebieten bodenschonende Bewirtschaftungsformen mit Beiträgen
 unterstützen.
@@ -563,6 +560,7 @@ mit finanziellen Beiträgen unterstützen.
 
 § 45
 Beiträge
+1
 Der Regierungsrat regelt Anforderungen, Berechtigungen, Ansätze und Bedingungen gemäss den §§ 41–44 durch Verordnung. Die Beiträge sind so zu bemessen,
 dass die besonderen Leistungen beziehungsweise Einschränkungen im Vergleich zu
 anderen Bewirtschaftungsformen angemessen abgegolten werden und ein wirtschaftlicher Anreiz entsteht.
@@ -575,25 +573,21 @@ berücksichtigen.
 4
 Bei Nicht- oder Schlechterfüllung der Anforderungen und Bedingungen werden
 die Beiträge verweigert oder gekürzt. Zu Unrecht ausbezahlte Beiträge sind zurückzuerstatten.
-1
-
 § 46
 Invasive Organismen
+1
 Der Kanton trifft situativ Massnahmen gegen bedrohliche invasive Organismen.
 Die Gemeinden können nach Absprache mit dem Kanton unabhängig davon oder in
 Ergänzung dazu eigene Massnahmen ergreifen.
-1
-
-12
-
-910.200
 2
-
 Die Gemeinden beteiligen sich am Vollzug der kantonalen Massnahmen auf ihrem
 Gebiet.
 3
 Der Regierungsrat bestimmt die kantonalen Massnahmen und regelt die Zuständigkeiten und die Finanzierung durch Verordnung.
 
+12
+
+910.200
 6. Bäuerliches Bodenrecht und landwirtschaftliche Pacht
 § 47
 Übersetzter Erwerbspreis
@@ -606,13 +600,17 @@ Für landwirtschaftliche Grundstücke gilt der Erwerbspreis als übersetzt, wenn
 die Preise für vergleichbare Objekte in der betreffenden Gegend im Mittel der letzten fünf Jahre um mehr als 5 % übersteigt. Im Fall einer mit dem Erwerb erzielbaren
 Nutzungsverbesserung, namentlich hinsichtlich Arrondierung des Betriebs oder von
 Grundstücken, kann sich dieser Prozentsatz auf maximal 15 % erhöhen.
+§ 47a * Zerstückelung
+Landwirtschaftliche Grundstücke mit Ausnahme von Rebgrundstücken dürfen
+nicht in Teilstücke unter 36 Aren aufgeteilt werden.
+1
+
 § 48
 Ausführungsbestimmungen
+1
 Der Regierungsrat erlässt die Ausführungsbestimmungen zu den Bundesgesetzen
 über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 1) sowie über die
 landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985 2) durch Verordnung.
-1
-
 § 49
 Duldungspflicht
 1
@@ -645,19 +643,20 @@ Betriebshelferdienste
 Der Kanton unterstützt unter Berücksichtigung erbrachter Eigenleistungen krankheits- oder unfallbedingte Einsätze von Betriebshelferdiensten.
 § 52
 Härtefälle
+1
 Das zuständige Departement kann Massnahmen zur Vermeidung oder Überwindung von Härtefällen als Folge des landwirtschaftlichen Strukturwandels ergreifen.
 Darunter fallen namentlich Früherkennungssysteme, die Begleitung existenzgefährdeter Betriebe und Umschulungsbeihilfen.
-1
 
 8. Vollzug und Organisation
 § 53
 Koordination und Aufsicht
-1
 Der Regierungsrat sorgt für einen koordinierten Vollzug der agrarpolitischen und
 der landwirtschaftsrelevanten Massnahmen anderer Politikbereiche von Bund und
 Kanton.
 2
 Das zuständige Departement übt die Aufsicht über den Vollzug des Landwirtschaftsrechts aus.
+1
+
 § 54
 Zusammenarbeit mit Dritten
 1
@@ -689,10 +688,12 @@ SR 919.117.71
 910.200
 § 56
 Verrechnung obligatorischer Beiträge
-1
 Von Landwirtinnen und Landwirten zu leistende gesetzliche oder allgemeinverbindlich erklärte Beiträge, namentlich Beiträge für die Berufsbildung oder für den
 Tierseuchenfonds, können mit Finanzhilfen, insbesondere mit Direktzahlungen,
 verrechnet werden.
+
+1
+
 § 57
 ALK
 Die Aargauische Landwirtschaftliche Kreditkasse (ALK) unterstützt die Landwirtschaft bei der Finanzierung von Investitionen und zur Überbrückung von Liquiditätsengpässen. Sie ist als öffentlich-rechtliche Stiftung konstituiert.
@@ -702,11 +703,10 @@ Der Regierungsrat regelt durch Verordnung die Organisation und die ihr übertrag
 
 § 58
 Wiederherstellung
+1
 Wird in Verletzung einer Vorschrift des Landwirtschaftsrechts des Bundes, des
 vorliegenden Gesetzes oder eines zugehörigen Ausführungserlasses oder in Missachtung einer auf eine solche Vorschrift gestützten Verfügung oder Entscheidung
 ein unrechtmässiger Zustand geschaffen, ordnet die zuständige Behörde dessen Beseitigung an.
-
-1
 
 9. Rechtsschutz
 § 59
@@ -727,8 +727,8 @@ soweit das dafür zuständige Departement mit dem Vollzug der Landwirtschaftsges
 10. Übergangs- und Schlussbestimmungen
 § 61
 Übergangsrecht
-1
 Für Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits eingeleitet sind, gelten die Vorschriften des bisherigen Rechts.
+1
 
 15
 
@@ -766,6 +766,7 @@ Beschluss
 05.06.2012
 05.06.2012
 05.06.2012
+27.06.2017
 
 Inkrafttreten
 01.01.2013
@@ -778,6 +779,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2018
 
 Element
 § 11 Abs. 2
@@ -790,6 +792,7 @@ Element
 § 33 Abs. 4
 § 33 Abs. 5
 § 33 Abs. 6
+§ 47a
 
 Änderung
 geändert
@@ -801,6 +804,7 @@ Titel geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -814,6 +818,7 @@ AGS 2013/1-9
 AGS 2013/1-9
 AGS 2013/1-9
 AGS 2013/1-9
+AGS 2017/9-9
 
 17
 
@@ -828,6 +833,7 @@ Element
 § 33 Abs. 4
 § 33 Abs. 5
 § 33 Abs. 6
+§ 47a
 § 59 Abs. 1
 § 59 Abs. 1bis
 § 60
@@ -842,6 +848,7 @@ Beschluss
 05.06.2012
 05.06.2012
 05.06.2012
+27.06.2017
 06.12.2011
 06.12.2011
 06.12.2011
@@ -854,6 +861,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -865,6 +873,7 @@ Titel geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -878,6 +887,7 @@ AGS 2013/1-9
 AGS 2013/1-9
 AGS 2013/1-9
 AGS 2013/1-9
+AGS 2017/9-9
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
