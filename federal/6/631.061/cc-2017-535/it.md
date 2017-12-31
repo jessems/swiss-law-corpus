@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordinanza del 23 agosto 2017 sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini (Ordinanza sul trattamento dei dati nell’UDSC, OTDD)"
 short: "OTDD"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20171001-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sul trattamento dei dati personali nell’Amministrazione
 federale delle dogane
 (Ordinanza sul trattamento dei dati nell’AFD, OTDD)
-del 23 agosto 2017 (Stato 1° ottobre 2017)
+del 23 agosto 2017 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 110 capoverso 3 e 112 capoverso 5 della legge
@@ -780,7 +780,7 @@ spese accessorie.
 
 Ordinamento generale delle dogane
 
-Allegato 7
+Allegato 717
 
 Sistema d’informazione «Perizoll»
 1. Scopo
@@ -830,8 +830,9 @@ numero dei giorni di lavoro a squadre.
 dei dati
 3.1
 
-La ripresa dal sistema «BV Plus» di dati relativi a gestione dell’organizzazione, amministrazione del personale, contabilità del personale, rilevazione
-presenze del personale e gestione delle indennità è ammessa.
+La ripresa dal sistema d’informazione per la gestione dei dati del personale
+(SIGDP) di dati relativi a gestione dell’organizzazione, amministrazione del
+personale, contabilità del personale, rilevazione presenze del personale e gestione delle indennità è ammessa.
 
 3.2
 
@@ -839,7 +840,12 @@ I dati relativi al conteggio degli assegni e delle indennità dei collaboratori
 dell’AFD possono essere comunicati all’UFPER e al CPS Pers DFF ai fini
 del versamento mensile degli assegni e delle indennità.
 
+17
+
 16
+
+Aggiornato dal n. II 6 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati personali
+del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
 
 O sul trattamento dei dati nell’AFD
 
@@ -1106,7 +1112,7 @@ relativo alle dichiarazioni d’origine rilasciate da esportatori
 autorizzati
 1. Scopo
 Il sistema d’informazione serve come strumento di lavoro al fine di adempiere
-l’obbligo di sorveglianza secondo l’ordinanza del 23 maggio 201217 sul rilascio di
+l’obbligo di sorveglianza secondo l’ordinanza del 23 maggio 201218 sul rilascio di
 prove dell’origine.
 
 2. Contenuto
@@ -1124,7 +1130,7 @@ fornita volontariamente dall’esportatore autorizzato, dati relativi allo stato
 trasmissione nonché documento caricato dall’esportatore autorizzato con la
 dichiarazione d’origine.
 
-17
+18
 
 RS 946.32
 
@@ -1397,13 +1403,13 @@ data della domanda;
 
 indicazioni relative all’adempimento delle condizioni per la concessione
 della franchigia doganale ai sensi degli articoli 19, 20 e 21 dell’ordinanza del
-1° novembre 200618 sulle dogane;
+1° novembre 200619 sulle dogane;
 
 2.4
 
 numero d’incarto.
 
-18
+19
 
 RS 631.01
 
@@ -2716,7 +2722,7 @@ Allegato 48
 Sistema d’informazione per la procedura di riporto
 1. Scopo
 Il sistema d’informazione serve a controllare se gli importatori registrati come
-contribuenti in Svizzera hanno ottenuto dall’Amministrazione federale delle contribuzioni un’autorizzazione per il riporto del pagamento dell’imposta sull’importazione secondo l’articolo 63 della legge del 12 giugno 200919 sull’IVA.
+contribuenti in Svizzera hanno ottenuto dall’Amministrazione federale delle contribuzioni un’autorizzazione per il riporto del pagamento dell’imposta sull’importazione secondo l’articolo 63 della legge del 12 giugno 200920 sull’IVA.
 
 2. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
@@ -2737,7 +2743,7 @@ autorizzazioni;
 
 data del rilascio e durata di validità dell’autorizzazione.
 
-19
+20
 
 RS 641.20
 
@@ -3014,7 +3020,7 @@ d’affari superiore a 100 000 franchi svizzeri;
 1.2
 
 la prestazione dell’assistenza amministrativa ai sensi dell’articolo 75a della
-legge del 12 giugno 200920 sull’IVA.
+legge del 12 giugno 200921 sull’IVA.
 
 2. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
@@ -3035,7 +3041,7 @@ ammontare della cifra d’affari realizzata;
 
 ufficio doganale che ha effettuato la notifica e data della notifica.
 
-20
+21
 
 RS 641.20
 
@@ -3076,8 +3082,8 @@ sugli oli minerali;
 2.3
 
 indicazioni relative al deposito, al commercio e all’imposizione delle merci
-che soggiacciono alla legge del 21 giugno 199621 sull’imposizione degli oli
-minerali e alla legge del 23 dicembre 201122 sul CO2;
+che soggiacciono alla legge del 21 giugno 199622 sull’imposizione degli oli
+minerali e alla legge del 23 dicembre 201123 sul CO2;
 
 2.4
 
@@ -3102,8 +3108,8 @@ prodotti a base di oli minerali autorizzati nel rispettivo deposito.
 4. Termine di conservazione
 I dati sono distrutti al più tardi dieci anni dopo il rilevamento.
 
-21
 22
+23
 
 70
 
@@ -3400,7 +3406,7 @@ merci, come pure sui fabbricanti o sui fornitori delle merci;
 2.5
 
 data della comunicazione del numero della prova secondo l’articolo 19g
-capoverso 4 dell’ordinanza del 20 novembre 199623 sull’imposizione degli
+capoverso 4 dell’ordinanza del 20 novembre 199624 sull’imposizione degli
 oli minerali;
 
 2.6
@@ -3421,7 +3427,7 @@ L’AFD comunica regolarmente i dati all’Ufficio federale dell’ambiente.
 4. Termine di conservazione
 I dati sono distrutti al più tardi dieci anni dopo il rilevamento.
 
-23
+24
 
 76
 
@@ -3461,7 +3467,7 @@ informazioni sulla procedura di fabbricazione e sull’azienda;
 2.5
 
 in caso di agevolazione fiscale ai sensi dell’articolo 19b dell’ordinanza del
-20 novembre 199624 sull’imposizione degli oli minerali:
+20 novembre 199625 sull’imposizione degli oli minerali:
 a. numero della prova,
 b. data della comunicazione del numero della prova secondo l’articolo 19g
 capoverso 4 dell’ordinanza sull’imposizione degli oli minerali,
@@ -3481,7 +3487,7 @@ L’AFD comunica regolarmente i dati all’Ufficio federale dell’energia.
 4. Termine di conservazione
 I dati sono distrutti al più tardi dieci anni dopo il rilevamento.
 
-24
+25
 
 RS 641.611
 
@@ -3533,7 +3539,7 @@ I sistemi d’informazione servono per:
 1.1
 
 la registrazione e il controllo delle autorizzazioni ai sensi dell’articolo 21
-capoverso 1bis dell’ordinanza del 12 novembre 199725 relativa alla tassa
+capoverso 1bis dell’ordinanza del 12 novembre 199726 relativa alla tassa
 d’incentivazione sui composti organici volatili (OCOV);
 
 1.2
@@ -3560,7 +3566,7 @@ numero dell’autorizzazione;
 data del rilascio e durata di validità dell’autorizzazione nonché osservazioni
 relative all’autorizzazione.
 
-25
+26
 
 RS 814.018
 
@@ -3604,7 +3610,7 @@ la gestione degli apparecchi di rilevazione TTPCP consegnati;
 1.6
 
 in caso di informazioni fornite ai sensi dell’articolo 36a dell’ordinanza del
-6 marzo 200026 sul traffico pesante (OTTP): la registrazione, la gestione e il
+6 marzo 200027 sul traffico pesante (OTTP): la registrazione, la gestione e il
 controllo dei dati personali delle persone solidalmente responsabili;
 
 1.7
@@ -3642,7 +3648,7 @@ numeri degli apparecchi di rilevazione TTPCP;
 
 imposizioni e fatture relative al veicolo;
 
-26
+27
 
 80
 
