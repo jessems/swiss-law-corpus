@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.370"
 title: "Verordnung über die Notariatsgebühren"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49128/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/192223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9270"
 format: "pdf"
 ---
 
 210.370
 
-Verordnung über die Notariatsgebühren
-Vom 5. Dezember 2000 (Stand 1. Januar 2013)
+Verordnung über die Notariatsgebühren * (NotGebV)
+Vom 5. Dezember 2000 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 49 des Notariatsgesetzes1) *
 von der Regierung erlassen am 5. Dezember 2000
@@ -47,7 +47,7 @@ Partei innert 30 Tagen seit Erhalt der Verfügung bei der Notariatskommission Be
 2
 Auf Verlangen der Notariatsperson und der zahlungspflichtigen Partei setzt der Präsident der Notariatskommission die Gebühr abschliessend fest.
 3
-Für die Verfahren gemäss Absatz 1 und 2 ist das Gesetz über das Verwaltungsrechtspflegegesetz 1) sinngemäss anwendbar.
+Für die Verfahren gemäss Absatz 1 und 2 ist das Gesetz über die Verwaltungsrechtspflege1) sinngemäss anwendbar.
 Art. 3
 Sicherstellung
 1
@@ -94,7 +94,7 @@ Art. 7
 1
 Sind für die Errichtung und Beurkundung eines Geschäftes in dieser Verordnung
 keine Gebühren vorgesehen, bemessen sich die Gebühren nach der Bedeutung und
-Schwierigkeit des Geschäftes sowie dem Arbeitsaufwand und der zeitlichen Inan spruchnahme der Notariatsperson.
+Schwierigkeit des Geschäftes sowie dem Arbeitsaufwand und der zeitlichen Inanspruchnahme der Notariatsperson.
 2
 Diese Bemessungsfaktoren sind auch anwendbar, wo die Verordnung einen Gebührenrahmen festlegt.
 Art. 8
@@ -127,6 +127,10 @@ Beglaubigung der Sicherung eines Datums: Fr. 30.–
 2
 Sind Beglaubigungen von Urkunden in fremden Sprachen vorzunehmen, sind Zeugen oder Übersetzer beizuziehen, oder ist eine besondere Form zu beachten, kann
 die Gebühr bis auf den doppelten Betrag erhöht werden.
+
+3
+
+210.370
 Art. 11
 
 Beurkundungen
@@ -135,15 +139,11 @@ Beurkundungen
 1
 
 a)
-
-Errichtung von Stiftungen unter Lebenden: Fr. 500.– bis 1000.–, bei einem
-Stiftungswert über 200 000 Franken vom Mehrwert über 200 000 Franken zusätzlich: 1‰
-3
-
-210.370
 b)
 c)
 
+Errichtung von Stiftungen unter Lebenden: Fr. 500.– bis 1000.–, bei einem
+Stiftungswert über 200 000 Franken vom Mehrwert über 200 000 Franken zusätzlich: 1‰
 Wird das Stiftungskapital durch periodische Leistungen geäufnet, ist der Stiftungswert der zwanzigfache Betrag der Jahresleistung.
 Abänderung einer Stiftungsurkunde: Fr. 500.– bis 1000.–
 
@@ -164,7 +164,7 @@ Mehrwert über 200 000 Franken zusätzlich: 1‰, höchstens: Fr. 15 000.–
 c)
 Abschluss oder Abänderung eines Gemeinderschaftsvertrages: Fr. 500.–, bei
 einem Vertragswert über 200 000 Franken vom Mehrwert über 200 000 Franken zusätzlich: 1‰, höchstens: Fr. 15 000.–
-d) * Errichtung oder Widerruf eines Vorsorgeauftrages: Fr. 100.–. Bei besonderem
+d) * Errichtung oder Widerruf eines Vorsorgeauftrages: Fr. 200.–, bei besonderem
 Aufwand für Beratung und Errichtung erfolgt ein Zuschlag gemäss Zeitaufwand.
 e) * Litera a und b gelten für die eingetragene Partnerschaft sinngemäss.
 Art. 13
@@ -179,7 +179,8 @@ c)
 d)
 
 e)
-f)
+
+4
 
 Errichtung oder Widerruf einer öffentlichen letztwilligen Verfügung:
 Fr. 300.–, bei einem Verfügungswert über 200 000 Franken vom Mehrwert
@@ -191,6 +192,10 @@ Arbeitsstunde: Fr. 100.– bis 200.–. Bei einem Wert der Hinterlassenschaft vo
 über 100 000 Franken kann neben dem Honorar nach Zeitaufwand ein Zu schlag von 1‰ vom Mehrwert höchstens aber Fr. 15 000.– berechnet werden.
 Aufnahme und öffentliche Beurkundung eines öffentlichen Inventars: gleiche
 Gebühr wie Litera d
+
+210.370
+f)
+
 Errichtung eines Erbverpfründungsvertrages: Fr. 500.–, bei einem Vertragswert über 200 000 Franken vom Mehrwert über 200 000 Franken zusätzlich:
 1‰, höchstens: Fr. 15 000.–
 
@@ -201,13 +206,9 @@ a) Bemessungsgrundlage
 1
 Die Gebühren sind, soweit nachstehend keine Abweichungen festgelegt werden,
 nach den Vertragssummen zu berechnen.
-4
-
-210.370
 2
-
 Werden keine Vertragssummen festgelegt, so ist der für die Gebührenerhebung
-festzulegende Wert in Absprache mit den Parteien zu ermitteln. Kommt keine Einigung zustande, haben die Parteien auf ihre Kosten eine aktuelle amtliche Verkehrs wertschätzung beizubringen.
+festzulegende Wert in Absprache mit den Parteien zu ermitteln. Kommt keine Einigung zustande, haben die Parteien auf ihre Kosten eine aktuelle amtliche Verkehrswertbewertung beizubringen. *
 3
 Wird ein Grundstück gestützt auf einen bundesrechtlich festgesetzten Anspruch
 zum Ertragswert übertragen, ist die Gebühr nach diesem Wert zu erheben.
@@ -231,7 +232,6 @@ d)
 e)
 f)
 g)
-h)
 
 Eigentumsübertragung (soweit nachstehend keine Abweichungen festgelegt
 werden): 1‰, Minimum: Fr. 100.–, Maximum: Fr. 15 000.–. Bei Tauschverträgen der Wert nur eines der beiden Tauschobjekte und bei unterschiedlichen
@@ -247,20 +247,15 @@ die im Miteigentum oder Gesamteigentum mehrerer Personen stehen (vom gesamten Gr
 in Gesamteigentum und umgekehrt (vom gesamten Grundstückswert): 1‰,
 Minimum: Fr. 100.–, Maximum: Fr. 15 000.–
 Änderung des Aufhebungsanspruchs der Miteigentümer: Fr. 50.–
+5
+
+210.370
+h)
+
 Vereinbarungen über den Anrechnungswert und die Aufhebung oder die Abänderung des Zuweisungsanspruches bei gemeinschaftlichem Eigentum an landwirtschaftlichen Gewerben und Grundstücken: Minimum: Fr. 100.–, Maximum: Fr. 1000.–
 
 i)
 1.
-2.
-
-Grundpfandrecht (von der Pfandsumme): 1‰, Minimum: Fr. 100.–,
-Maximum: Fr. 15 000.–
-Vereinbarung über das Nachrückungsrecht: Fr. 50.–
-
-5
-
-210.370
-3.
 
 k)
 l)
@@ -273,6 +268,13 @@ p)
 q)
 r)
 
+6
+
+Grundpfandrecht (von der Pfandsumme): 1‰, Minimum: Fr. 100.–,
+Maximum: Fr. 15 000.–
+2.
+Vereinbarung über das Nachrückungsrecht: Fr. 50.–
+3.
 Umwandlung einer Grundpfandverschreibung in einen Schuldbrief und
 umgekehrt: 0.5‰, Minimum: Fr. 100.–, Maximum: Fr. 7500.–
 4.
@@ -280,6 +282,8 @@ Umwandlung einer Maximal- in eine Kapitalgrundpfandverschreibung
 und umgekehrt: 0.5‰, Minimum: Fr. 100.–, Maximum: Fr. 7500.–
 5.
 Separate Pfandrechtserneuerung: 0.5‰, Minimum: Fr. 100.–, Maximum: Fr. 7500.–
+6. * Umwandlung eines Papier-Schuldbriefs in einen Register-Schuldbrief:
+0.5‰, Minimum: Fr. 100.–, Maximum: Fr. 7500.–
 Erhöhung des Maximalzinsfusses: Fr. 50.–
 Pfandwechsel
 1.
@@ -309,6 +313,7 @@ Vorvertrag: 1‰, Minimum: Fr. 100.–, Maximum: Fr. 15 000.–
 Feststellungen zur Bewilligungspflicht für den Erwerb von Grundstücken
 durch Personen im Ausland: Fr. 100.– bis 5000.–
 
+210.370
 Art. 17
 
 5. Aktienrecht
@@ -316,38 +321,27 @@ Art. 17
 1
 
 a)
-b)
-c)
-
-6
 
 Öffentliche Urkunde über die Errichtung einer Aktiengesellschaft (auch Kommanditaktiengesellschaft): Fr. 1000.–, bei einem Aktienkapital über 200 000
 Franken vom Mehrwert über 200 000 Franken zusätzlich: 1‰
+b)
 Errichtung und Beurkundung eines Sacheinlagevertrages: gleiche Gebühr wie
 Artikel 15 und 16 Litera a dieser Verordnung
+c)
 Öffentliche Urkunden betreffend die Beschlüsse der Generalversammlung und
 des Verwaltungsrates über die Erhöhung des Gesellschaftskapitals von Aktiengesellschaften je: Fr. 500.–, bei einer Erhöhung über 200 000 Franken vom
 Mehrwert über 200 000 Franken zusätzlich je: 1‰
-
-210.370
 d)
-
-e)
-f)
-g)
-h)
-
 Öffentliche Urkunden über die Herabsetzung des Gesellschaftskapitals von
 Aktiengesellschaften: gleiche Gebühr wie für die Beschlüsse gemäss Litera c.
 Bei Herabsetzung und gleichzeitiger Wiedererhöhung des Aktienkapitals ist
 die Gebühr nur einmal, allenfalls vom höheren Betrag, zu berechnen.
+e)
 Feststellungsurkunde über das durchgeführte Verfahren betreffend die Aufforderung an die Gläubiger bei Kapitalherabsetzung: Fr. 500.– bis 2000.–
+f)
 Öffentliche Urkunde über Beschlüsse einer Aktiengesellschaft (Statutenrevision, Nachliberierung Auflösung usw.), sofern nicht Litera a, c, d oder h zur Anwendung kommen: Fr. 500.– bis 2000.–
-Öffentliche Beurkundung eines Fusionsvertrages: Gebühr gemäss Litera b
-Öffentliche Urkunde betreffend Übernahme einer Aktiengesellschaft durch
-eine andere Aktiengesellschaft oder durch eine Kommanditaktiengesellschaft:
-Gebühr gemäss Litera a
-
+g) * …
+h) * …
 Art. 18
 
 6. GmbH-Recht
@@ -355,43 +349,55 @@ Art. 18
 1
 
 a)
+
+Öffentliche Urkunde über die Gründung einer Gesellschaft mit beschränkter
+Haftung: Fr. 500.–, bei einem Stammkapital über 100 000 Franken vom Mehrwert über 100 000 Franken zusätzlich: 1‰
+b)
+Errichtung und Beurkundung eines Sacheinlagevertrages: gleiche Gebühr wie
+Artikel 15 und 16 Litera a dieser Verordnung
+c)
+Öffentliche Urkunde über die Erhöhung oder Herabsetzung des Stammkapitals einer Gesellschaft mit beschränkter Haftung: Gebühr gemäss Litera a
+d)
+Feststellungsurkunde über das durchgeführte Verfahren betreffend die Aufforderung an die Gläubiger bei Kapitalherabsetzung: Fr. 500.– bis 1000.–
+e)
+Öffentliche Urkunde über Beschlüsse einer Gesellschaft mit beschränkter Haftung (Statutenrevision, Auflösung usw.), sofern nicht Litera a, c oder g zur Anwendung kommen: Fr. 500.– bis 1000.–
+f) * …
+g) * …
+Art. 18a *
+
+7. Fusionsrecht
+
+1
+
+a)
+
+Öffentliche Urkunde über einen Fusionsbeschluss: Fr. 500.– bis 2000.–
+7
+
+210.370
 b)
 c)
 d)
 e)
 f)
 
-g)
-
-Öffentliche Urkunde über die Gründung einer Gesellschaft mit beschränkter
-Haftung: Fr. 500.–, bei einem Stammkapital über 100 000 Franken vom Mehrwert über 100 000 Franken zusätzlich: 1‰
-Errichtung und Beurkundung eines Sacheinlagevertrages: gleiche Gebühr wie
-Artikel 15 und 16 Litera a dieser Verordnung
-Öffentliche Urkunde über die Erhöhung oder Herabsetzung des Stammkapitals einer Gesellschaft mit beschränkter Haftung: Gebühr gemäss Litera a
-Feststellungsurkunde über das durchgeführte Verfahren betreffend die Aufforderung an die Gläubiger bei Kapitalherabsetzung: Fr. 500.– bis 1000.–
-Öffentliche Urkunde über Beschlüsse einer Gesellschaft mit beschränkter Haftung (Statutenrevision, Auflösung usw.), sofern nicht Litera a, c oder g zur Anwendung kommen: Fr. 500.– bis 1000.–
-Öffentliche Urkunde über die Abtretung eines Anteils oder Teilanteils der Gesellschaft mit beschränkter Haftung sowie über die Verpflichtung zur Abtretung des Gesellschafteranteils: Fr. 500.– bis 1000.–. Vom Nominalwert der
-Stammeinlage ab 100 000 Franken, bzw. von der Gegenleistung, wenn diese
-höher ist, zusätzlich: 1‰
-Öffentliche Urkunde über die Umwandlung einer Aktiengesellschaft in eine
-Gesellschaft mit beschränkter Haftung: Gebühr gemäss Litera a
+Öffentliche Urkunde über einen Spaltungsbeschluss: Fr. 500.– bis 2000.–
+Öffentliche Urkunde über einen Umwandlungsbeschluss: Fr. 500.– bis 2000.–
+Errichtung und Beurkundung eines Vermögensübertragungsvertrags: gleiche
+Gebühr wie Artikel 15 und 16 Litera a dieser Verordnung, Minimum:
+Fr. 500.–
+Öffentliche Urkunde über den Fusionsvertrag von Familien- und kirchlichen
+Stiftungen: Fr. 500.– bis 1000.–, bei einem Stiftungswert über 200 000 Franken vom Mehrwert über 200 000 Franken zusätzlich: 1‰
+Öffentliche Urkunde über die Feststellung betreffend einer Grundstücksübertragung: Fr. 200.– bis 2000.–
 
 Art. 19
 
-7. übriges Obligationenrecht
+8. Übriges Obligationenrecht *
 
 1
 
 a)
 b)
-
-Beurkundung der Ersetzung einer Unterschrift nach Artikel 15 Obligationenrecht: Fr. 100.– bis 300.–
-Beurkundung einer Erklärung nach Artikel 90 Obligationenrecht: Fr. 100.– bis
-300.–
-
-7
-
-210.370
 c)
 
 d)
@@ -400,6 +406,11 @@ e)
 f)
 g)
 
+8
+
+Beurkundung der Ersetzung einer Unterschrift nach Artikel 15 Obligationenrecht: Fr. 100.– bis 300.–
+Beurkundung einer Erklärung nach Artikel 90 Obligationenrecht: Fr. 100.– bis
+300.–
 Beurkundung von Bürgschaftserklärungen, Vollmacht zur Eingehung einer
 Bürgschaft, Erhöhung der Haftungssumme, Umwandlung einer einfachen in
 eine Solidarbürgschaft: Fr. 100.–; bei einem Haftungsbetrag über 50 000 Franken vom Mehrwert über 50 000 Franken zusätzlich: 1‰, höchstens:
@@ -420,6 +431,22 @@ Taxispesen berechnet werden.
 Beurkundung einer Verlosung: Fr. 100.– bis 1000.–
 Beurkundung einer eidesstattlichen Erklärung: Fr. 100.– bis 300.–
 
+210.370
+Art. 19a *
+
+9. Vollstreckbare öffentliche Urkunde
+
+1
+
+a)
+b)
+c)
+
+Errichtung einer vollstreckbaren öffentlichen Urkunde: Fr. 200.–
+Zustellung einer vollstreckbaren öffentlichen Urkunde, einschliesslich deren
+Beglaubigung, durch die Notariatsperson, welche die zuzustellende vollstreckbare öffentliche Urkunde errichtet hat: Fr. 100.–
+Zustellung einer vollstreckbaren öffentlichen Urkunde durch eine Notariatsperson, welche die zuzustellende vollstreckbare öffentliche Urkunde nicht errichtet hat: Fr. 100.– bis 200.–
+
 3. Schlussbestimmungen
 Art. 20
 In-Kraft-Treten
@@ -430,10 +457,10 @@ Verordnung über die Notariatsgebühren vom 8. Februar 19822) aufgehoben.
 1)
 2)
 
-8
-
 Im KA vom 14. Dezember 2000 publiziert
 AGS 1982, 953 und AGS 1994, 3106
+
+9
 
 210.370
 
@@ -445,6 +472,19 @@ Beschluss
 12.12.2006
 11.12.2012
 11.12.2012
+26.09.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+
+10
 
 Inkrafttreten
 01.01.2001
@@ -453,6 +493,17 @@ Inkrafttreten
 01.01.2007
 01.01.2013
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -461,6 +512,17 @@ Art. 1 Abs. 1
 Art. 2
 Art. 12 Abs. 1, d)
 Art. 12 Abs. 1, e)
+Art. 14 Abs. 2
+Erlasstitel
+Art. 12 Abs. 1, d)
+Art. 16 Abs. 1, i), 6.
+Art. 17 Abs. 1, g)
+Art. 17 Abs. 1, h)
+Art. 18 Abs. 1, f)
+Art. 18 Abs. 1, g)
+Art. 18a
+Art. 19
+Art. 19a
 
 Änderung
 Erstfassung
@@ -469,48 +531,121 @@ geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+eingefügt
 
 AGS Fundstelle
--
-
-9
+2017-035
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
 
 210.370
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Ingress
 Art. 1 Abs. 1
 Art. 2
 Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, d)
 Art. 12 Abs. 1, e)
-
-10
+Art. 14 Abs. 2
+Art. 16 Abs. 1, i), 6.
+Art. 17 Abs. 1, g)
+Art. 17 Abs. 1, h)
+Art. 18 Abs. 1, f)
+Art. 18 Abs. 1, g)
+Art. 18a
+Art. 19
+Art. 19a
 
 Beschluss
 05.12.2000
+07.11.2017
 26.04.2005
 26.04.2005
 12.12.2006
 11.12.2012
+07.11.2017
 11.12.2012
+26.09.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
 
 Inkrafttreten
 01.01.2001
+01.01.2018
 01.05.2005
 01.05.2005
 01.01.2007
 01.01.2013
+01.01.2018
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
 eingefügt
 
 AGS Fundstelle
--
+2017-038
+2017-038
+2017-035
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+2017-038
+
+11
