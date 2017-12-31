@@ -3,833 +3,542 @@ jurisdiction: "TI"
 number: "173.300"
 title: "Legge sugli stipendi degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/114543/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/114560/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21059"
 format: "pdf"
 ---
 
-2.5.4.4
+173.300
+
 Legge
 sugli stipendi degli impiegati dello Stato e dei docenti
-(del 5 novembre 1954)
+(LStip)
+(del 23 gennaio 2017)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 16 febbraio 1954 n. 472 del Consiglio di Stato,
+–
+–
+
+visto il messaggio 11 aprile 2016 n. 7181 del Consiglio di Stato;
+visto il rapporto 15 novembre 2016 n. 7181 R della Commissione della gestione e delle
+finanze,
 decreta:
-Norma generale
+CAPITOLO I
+Campo di applicazione, funzioni e retribuzione
+
 Campo di applicazione
 Art. 1
-Agli impiegati e ai docenti sottoposti alla legge del 24 novembre 1987 sull’ordinamento
-degli impiegati dello Stato e dei docenti sono applicabili le norme di questa legge.
-Pianta e classificazione dei dipendenti
-1
-1La pianta e la classificazione degli impiegati dello Stato e dei docenti e le relative
-Art. 1a
-modificazioni sono stabilite dal Consiglio di Stato con decreto esecutivo, sulla base della
-descrizione e della valutazione di ogni singola funzione o categoria di funzioni.
-2Sui cambiamenti significativi della classificazione dei dipendenti, il Consiglio di Stato discute con i
-rappresentanti del personale e informa il Gran Consiglio attraverso il rendiconto.
-Retribuzione
+La presente legge regola le remunerazioni dei dipendenti sottoposti alla legge
+sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD).
+Elenco e classificazione delle funzioni
+1L’elenco delle funzioni e la relativa classificazione degli impiegati dello Stato e dei
 Art. 2
+docenti sono stabiliti dal Consiglio di Stato, d’intesa con le autorità di nomina competenti ai sensi
+dell’art. 2 cpv. 1 della Legge sull’ordinamento degli impiegati dello Stato e dei docenti (LORD) per
+quanto attiene il loro personale, mediante regolamento basato, di principio, sulla valutazione
+analitica di ogni singola funzione.
+2La valutazione analitica delle funzioni avviene in modo trasparente e non discriminatorio.
+3Una nuova valutazione delle funzioni viene elaborata se gli elementi che ne determinano la
+classificazione esistente si sono modificati in maniera significativa e durevole.
+4Il Consiglio di Stato consulta le organizzazioni del personale e informa il Gran Consiglio sui
+cambiamenti di contenuto della classificazione dei dipendenti attraverso il rendiconto.
+Elementi della retribuzione
+Art. 3
 Gli impiegati e i docenti percepiscono annualmente gli stipendi, i supplementi e le
 indennità stabiliti negli articoli seguenti.
-CAPITOLO I
+CAPITOLO II
 Stipendi e indennità
 Scala degli stipendi
-2
-1Le classi di stipendio dei dipendenti statali sono stabilite come segue:
-Art. 3
-Classe Minimo
-Aumento annuo Massimo
-B
-fino al massimo previsto dalla legge
-onorari dei magistrati
-A
-39.
-89 622.-2636.-127 169.-38.
-86 645.-2389.-122 483.-37.
-83 664.-2275.-117 796.-36.
-80 686.-2161.-113 112.-35.
-76 796.-2048.-107 514.-34.
-74 227.-1934.-103 239.-33.
-71 659.-1820.-98 967.-32.
-67 598.-1707.-93 197.-31.
-65 280.-1707.-89 173.-30.
-63 831.-1593.-84 537.-29.
-61 609.-1593.-80 724.-28.
-59 390.-1593.-76 910.-27.
-58 577.-1593.-74 505.-26.
-57 247.-1545.-72 697.-25.
-54 240.-1424.-68 483.-24.
-52 034.-1343.-65 471.-23.
-48 616.-1324.-61 859.-22.
-46 813.-1204.-58 850.-21.
-44 811.-1123.-56 041.-20.
-43 743.-949.-53 232.-19.
-43 058.-797.-51 023.-18.
-41 218.-740.-48 613.-17.
-39 015.-740.-46 410.-1
-
-Numero dell’art. modificato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; BU 1987,
-376.
-2
-Art. modificato dalla L 17.12.1990; in vigore dal 1.1.1991 - BU 1991, 33.
-
-16.
-36 805.-740.-44 201.-15.
-35 197.-740.-42 593.-14.
-33 819.-740.-41 213.-13.
-32 400.-740.-39 795.-12.
-31 034.-740.-38 429.-11.
-29 668.-740.-37 065.-10.
-28 303.-740.-35 698.-2Gli stipendi del cpv. 1 del presente articolo e l’indennità dell’art. 13 sono stabiliti in base all’indice
-nazionale dei prezzi al consumo di 117.6 punti (dicembre 1982=100) e sono adeguati al rincaro
-secondo la legge speciale.
-3In caso di orario ridotto lo stipendio e le indennità previste dalla presente legge sono calcolati in
-proporzione dell’attività prestata.
-3
-
-Art. 3bis ...
-
-Supplementi di stipendio
-1Il Consiglio di Stato può stabilire nel regolamento supplementi di stipendio per
+1Le classi di stipendio dei dipendenti cantonali sono stabilite come segue:
 Art. 4
+Classe
+Minimo
+Massimo
+1
+40’610
+62’133
+2
+45’963
+70’692
+3
+51’213
+79’175
 4
-remunerare compiti assegnati temporaneamente e che eccedono quelli normalmente previsti.
+56’369
+87’598
 5
-2I supplementi di stipendio non sono assicurabili a cassa pensioni.
-3...6
-4Le indennità annuali di CHF 1’120.– e di CHF 2’240.– per le funzioni manuali, non soggette al
-rincaro, sono versate in dodici mensilità con lo stipendio mensile e sono prese in considerazione
-per stabilire lo stipendio assicurato conformemente a quanto previsto dal regolamento di
+61’446
+96’278
+6
+66’454
+104’332
 7
-previdenza dell’Istituto di previdenza del Cantone Ticino.
-Art. 5
-Art. 6
-
+71’405
+112’677
 8
-
-...
+76’312
+121’031
 9
-...
-
-Stipendio iniziale
+81’187
+129’412
 10
-1Lo stipendio iniziale è fissato all’atto di nomina e corrisponde al minimo della classe
-Art. 7
-prevista per la rispettiva funzione.
-2Il Consiglio di Stato può stabilire uno stipendio iniziale maggiore, quando ciò è giustificato da
-circostanze speciali, come l’esercizio di una funzione analoga in un altro posto, preparazione
-speciale, capacità e condizioni particolari.
-3Nel caso di candidati di giovane età, con scarsa esperienza o previsti per compiti che richiedono
-un periodo di introduzione, il Consiglio di Stato può stabilire, per due anni al massimo, uno
-stipendio fino a due classi inferiore rispetto a quello minimo previsto per la funzione.
-4Per il Tribunale di appello, il Ministero pubblico e le altre Magistrature permanenti, le competenze
+86’041
+137’838
 11
-di cui ai capoversi 2 e 3 vengono esercitate dall’autorità di nomina.
-Aumenti straordinari dei limiti di stipendio
+90’887
+146’328
 12
-1Agli impiegati particolarmente meritevoli non iscritti nelle classi A o B il Consiglio di
-Art. 7a
-Stato può:
-a) aumentare lo stipendio fino ad un massimo del 10% oltre i limiti stabiliti dall’art. 3;
-b) concedere l’anticipo di uno o più aumenti annuali;
-c) accordare una gratificazione straordinaria compresa tra il 2% e il 5% dello stipendio annuo,
-non assicurabile a cassa pensioni, oppure da 4 a 10 giorni di congedo pagato se le condizioni
-di servizio lo permettono.
+95’737
+154’349
+13
+100’602
+162’416
+14
+105’495
+170’550
+15
+110’427
+178’769
+16
+115’411
+187’095
+17
+120’459
+195’545
+1
+
+173.300
+18
+125’583
+204’142
+19
+130’794
+212’903
+20
+136’105
+221’851
+2Ogni classe è composta di 24 aumenti, suddivisi in 4 livelli:
+–
+il primo contiene 4 aumenti,
+–
+il secondo contiene 5 aumenti,
+–
+il terzo contiene 6 aumenti,
+–
+il quarto contiene 9 aumenti.
+3È garantito il principio di considerare il minimo salariale della rispettiva categoria professionale
+tenendo conto delle specificità del pubblico impiego.
+4Il Regolamento rispetta quale soglia d’entrata per la prima classe di regola un lordo annuo di fr.
+43’000.–.
+5A ogni aumento corrisponde uno stipendio di riferimento prefissato.
+Adeguamento al rincaro
+1Gli stipendi dei dipendenti sottoposti alla LORD e lo stipendio di riferimento per la
+Art. 5
+definizione degli onorari dei Consiglieri di Stato sono adeguati all’evoluzione dell’indice nazionale
+dei prezzi al consumo.
+2L’adeguamento degli stipendi è stabilito dal Consiglio di Stato al 1° gennaio di ogni anno, sulla
+base dell’indice nazionale mensile effettivo dei prezzi al consumo di novembre dell’anno
+precedente.
+3Dopo consultazione delle organizzazioni del personale il Consiglio di Stato può decidere di
+adeguare interamente o parzialmente gli stipendi al rincaro oppure può stabilire il pagamento di
+una indennità completiva parziale o totale.
+Stipendio e indennità in caso di occupazione parziale
+Art. 6
+In caso di grado d’occupazione parziale lo stipendio e le indennità previste dalla
+presente legge sono calcolati in proporzione all’attività prestata.
+Supplementi di stipendio
+1L’autorità di nomina può stabilire supplementi di stipendio per remunerare compiti
+Art. 7
+assegnati temporaneamente e che eccedono quelli normalmente previsti.
+2Questi supplementi di stipendio non sono assicurabili ai fini della previdenza professionale.
+Diritto allo stipendio
+1Il diritto allo stipendio e ad eventuali indennità decorre dal giorno dell’entrata in
+Art. 8
+funzione effettiva e si estingue al momento della cessazione del rapporto d’impiego.
+2Lo stipendio è corrisposto in tredici mensilità.
+Stipendio iniziale
+1Lo stipendio iniziale è fissato dall’autorità di nomina e corrisponde, per impiegati senza
+Art. 9
+esperienza, allo stipendio minimo previsto per la rispettiva funzione.
+2Il Consiglio di Stato stabilisce nel regolamento lo stipendio iniziale dei docenti senza esperienza.
+3L’autorità di nomina stabilisce nel regolamento i criteri che determinano lo stipendio iniziale nel
+caso di candidati con esperienza.
+4L’autorità di nomina può stabilire uno stipendio iniziale maggiore, quando ciò è giustificato da
+circostanze speciali, quali l’esercizio di una funzione analoga in un altro posto, preparazione
+speciale, capacità e condizioni particolari.
+Riduzione dello stipendio iniziale
+1Nel caso in cui, a titolo eccezionale, si debba ricorrere a candidati che non dispongono
+Art. 10
+di tutti i requisiti o per i quali è previsto un periodo di introduzione, l’autorità di nomina può stabilire,
+per due anni al massimo, uno stipendio fino a due classi inferiore rispetto a quello minimo previsto
+per la funzione.
+2Trascorso il periodo d’introduzione, il dipendente viene inserito nella classe corrispondente alla
+sua funzione con il riconoscimento degli aumenti annuali maturati.
+Contratti speciali e casi eccezionali
+1Per funzioni particolari che esigono delle conoscenze altamente specializzate, il
+Art. 11
+Consiglio di Stato, e per funzioni particolari di spettanza di diversa autorità di nomina sentiti
+l’Ufficio presidenziale del Gran Consiglio o la relativa autorità giudiziaria competente, può
+2
+
+173.300
+derogare alla classificazione della funzione e al massimo di stipendio previsto dalla presente
+legge.
+2Deroga analoga può essere applicata in casi eccezionali, allo scopo di assicurarsi la
+collaborazione di persone di capacità eminenti o di mantenerle al servizio dello Stato.
+Aumenti annuali
+1I dipendenti hanno diritto a un aumento annuale di stipendio corrisposto secondo la
+Art. 12
+scala stipendi, riservata l’applicazione dell’art. 13, fino al massimo della classe della funzione
+occupata.
+2Gli aumenti annuali vengono corrisposti all’inizio dell’anno civile per gli impiegati o all’inizio
+dell’anno scolastico per i docenti.
+3L’impiegato matura l’aumento se all’inizio dell’anno civile ha compiuto almeno 6 mesi di servizio:
+se ne ha prestati meno l’aumento è computato solo a contare dall’anno successivo. Questa regola
+fa stato anche per le interruzioni di servizio non pagate.
+4Il docente matura l’aumento all’inizio dell’anno scolastico se nel precedente anno scolastico ha
+compiuto ininterrottamente almeno 4 mesi di servizio. Questa regola fa stato anche per le
+interruzioni di servizio non pagate.
+Aumenti annuali: mancata concessione
+per inadempienza
+1Se le prestazioni del dipendente sono insufficienti, l’autorità di nomina può bloccare
+Art. 13
+l’aumento annuale mediante decisione formale.
+2Il dipendente dev’essere sentito.
+3Restano riservate le norme per il trasferimento o la disdetta.
+Aumenti annuali nel periodo di prova
+Art. 14
+Durante il periodo di prova non vengono concessi aumenti salariali.
+Promozioni
+1La promozione consiste nel passaggio individuale da una funzione ad un’altra di grado
+Art. 15
+superiore.
+2La promozione può avvenire in seguito a:
+a) occupazione di una funzione superiore resasi vacante;
+b) mutamento significativo dei compiti, sostanziato mediante una nuova valutazione analitica
+della funzione.
+3In caso di promozione il dipendente riceve lo stipendio calcolato secondo l’art. 9; il nuovo
+stipendio non deve essere inferiore a quello precedente maggiorato di un aumento annuo.
+Trasferimento a funzione inferiore
+1In caso di trasferimento a funzione di classe inferiore, lo stipendio deve corrispondere
+Art. 16
+almeno allo stipendio della classe della nuova funzione con gli aumenti maturati.
+2Il regolamento precisa le condizioni.
+3Il dipendente dev’essere sentito.
+Riclassificazione della funzione
+1La riclassificazione consiste nell’assegnazione di una nuova classe di stipendio a una
+Art. 17
+determinata funzione.
+2La riclassificazione avviene a fronte di modifiche sostanziali nei compiti attribuiti a una funzione
+oppure a seguito di una modifica sostanziale dei requisiti richiesti per l’esercizio della funzione.
+3Essa impone l’esecuzione di una nuova valutazione analitica.
+4Gli stipendi modificati a seguito di una riclassificazione vengono calcolati seguendo i medesimi
+principi applicati per le promozioni o per i trasferimenti a funzione inferiore.
+Premio per prestazioni eccezionali
+1Ai dipendenti che si sono distinti per prestazioni particolarmente elevate e
+Art. 18
+straordinarie l’autorità di nomina può:
+a) accordare una gratificazione straordinaria unica, non assicurabile all’Istituto di previdenza del
+Cantone Ticino (in seguito Istituto di previdenza);
+b) accordare dei giorni di congedo pagato;
+c) autorizzare la partecipazione a particolari corsi di formazione o di perfezionamento
+professionali;
 3
 
-Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376 (v. anche BU 1987, 384 e BU
-1988, 263).
-4
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376 (v. anche BU 1987, 384 e
-BU 1988, 263); precedenti modifiche: BU 1958, 4; BU 1962, 183; BU 1965, 79; BU 1971, 63; BU 1974,
-129; BU 1980, 165; BU 1987, 238.
-5
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedenti modifiche: BU
-1965, 79; BU 1971, 63; BU 1974, 129.
-6
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-7
-Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 638; precedente modifica: BU
-2005, 53.
-8
-Art. abrogato dalla L 4.2.1969; in vigore dal 1.1.1969 - BU 1969, 49.
-9
-Art. abrogato dalla L 21.12.1970; in vigore dal 1.1.1971 - BU 1971, 63.
-10
-Art. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-11
-Cpv. introdotto dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 318.
-12
-Numero dell’art. modificato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; precedenti
-modifiche: BU 1960, 205; BU 1962, 183; BU 1965, 79; BU 1971, 63; BU 1973, 21; BU 1987, 376 e 384;
-BU 1988, 263; BU 1993, 49.
+173.300
+d)
 
-2Le relative decisioni devono essere motivate segnatamente con i risultati delle qualificazioni
-
-periodiche che devono essere compilate per ogni dipendente.
-3Il numero degli impiegati al beneficio degli aumenti di stipendio previsti dalla lettera a) non può
-superare il 25% del totale.
-4Gli aumenti previsti al cpv. 1 lett. a) sono revocati quando l’impiegato è trasferito ad altre funzioni,
-riservato l’art. 11 della presente legge, o quando vengono meno i presupposti che li hanno
-giustificati.
-Casi eccezionali
-13
-1In casi eccezionali, allo scopo di assicurarsi la collaborazione di persone di capacità
-Art. 7b
-eminenti o di conservarle al servizio dello Stato, il Consiglio di Stato può derogare alla
-14
-classificazione della funzione e al massimo di stipendio previsto dalla presente legge.
-15
-2...
-Aumenti annuali
-16
-1I dipendenti hanno diritto all’aumento annuale di stipendio previsto dall’art. 3. 17
-Art. 8
-2Tale aumento è concesso al 1° gennaio per gli impiegati e al 1° settembre per i docenti.18
-3L’impiegato matura l’aumento al 1° gennaio se nell’anno precedente ha compiuto almeno 6 mesi
-19
-di servizio.
-4Il docente matura l’aumento al 1° settembre se nel precedente anno scolastico ha compiuto
-20
-ininterrottamente almeno 4 mesi di servizio.
-21
-
-Art. 8bis ...
-22
-Art. 9
-...
-Promozione nei casi di funzioni alternative
-23
-Art. 10
-Il Consiglio di Stato elabora le norme di promozione nei casi di funzioni per le quali
-sono previste classi alternative di stipendio.
-Stipendio:
-a) nei casi di promozione, avanzamento
-o riclassificazione
-1In caso di promozione, avanzamento o riclassificazione della funzione, il dipendente
-Art. 11
-riceve lo stipendio calcolato secondo l’art. 7 della presente legge. Il nuovo stipendio non deve
-24
-comunque essere inferiore a quello complessivo precedente, maggiorato di un aumento annuo.
-b) in caso di trasferimento
-2In caso di trasferimento a funzione di classe inferiore, lo stipendio è stabilito dai servizi centrali.
-Esso deve essere al minimo quello risultante dalla nuova classe con gli aumenti maturati nella
-25
-classe precedente.
-26
-3...
-Art. 12
-Art. 13
-
-13
-
-27
-
-...
-28
-…
-
-Numero dell’art. modificato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; precedenti
-modifiche: BU 1960, 205; BU 1971, 63.
-14
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-15
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-16
-Art. sospeso per l’anno 2005 - BU 2005, 58; fanno eccezione i direttori, i vicedirettori e i docenti
-delle scuole cantonali. Precedenti sospensioni: BU 1997, 61 e 405.
-17
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-18
-Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 63; precedenti modifiche: BU
-1962, 183; BU 1965, 79; BU 1969, 49; BU 1976, 19, BU 1987, 376.
-19
-Cpv. reintrodotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 63; precedente modifica: BU
-1987, 376.
-20
-Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 63.
-21
-Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-22
-Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-23
-Art. modificato dalla L 21.12.1970; in vigore dal 1.1.1971 - BU 1971, 63; precedente modifica: BU
-1960, 205.
-24
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedente modifica: BU
-1958, 46.
-25
-Cpv. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297; precedente modifica: BU 1987, 376.
-26
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-27
-Art. abrogato dalla L 10.9.1962; in vigore dal 1.7.1962- BU 1962, 183.
-
-Indennità per i figli
-1Il dipendente ha diritto agli assegni di famiglia previsti dalla legge sugli assegni di
-Art. 14
-29
-famiglia dell'11 giugno 1996.
-30
-2…
-3...31
-4...32
-5...33
-6...34
-35
-
-Art. 14bis ...
-
-Gratificazioni per anzianità di servizio
+valutare la possibilità di concedere modalità più flessibili di svolgere il lavoro in funzione del
+compito e della funzione.
+2Le relative proposte formulate dai rispettivi funzionari dirigenti devono essere motivate con un
+rapporto esaustivo che dimostri la prestazione eccezionale e superiore agli obiettivi fissati.
+3Il premio può essere accordato a gruppi di dipendenti; il premio può essere utilizzato anche per il
+finanziamento di manifestazioni o eventi comuni.
+Modalità di pagamento
+1I dodici tredicesimi dello stipendio e le indennità per i figli sono pagati mensilmente.
+Art. 19
+2Il Consiglio di Stato stabilisce i modi e la scadenza mensile di pagamento dello stipendio, come
+pure la scadenza del pagamento della tredicesima mensilità.
+3Per stabilire il diritto alla tredicesima mensilità dello stipendio si tiene conto dell’entrata in servizio,
+nonché delle modificazioni e delle riduzioni di stipendio intervenute nel corso dell’anno.
+Conversione della tredicesima in giorni di congedo
+Art. 20
+Compatibilmente con le esigenze di servizio, l’autorità di nomina può concedere la
+facoltà agli impiegati di chiedere la conversione parziale o totale della tredicesima mensilità in
+congedo.
+Calcolo degli anni di servizio
+1Vengono riconosciuti come anni di servizio gli anni in cui il dipendente ha avuto un
+Art. 21
+rapporto d’impiego con lo Stato.
+2I periodi di congedo non pagato che superano trenta giorni all’interno di un anno civile non
+vengono computati negli anni di servizio.
+3Gli anni di apprendistato o praticantato non vengono computati quali anni di servizio presso lo
+Stato.
+4Gli anni di servizio prestati come docente delle scuole comunali elementari e dell’infanzia del
+Cantone Ticino sono di regola riconosciuti come anni di servizio in caso di assunzione nelle scuole
+cantonali.
+Gratifiche per anzianità di servizio
 1Dopo venti anni di servizio e successivamente ogni cinque anni, al dipendente può
-Art. 15
-essere accordata una gratificazione pari a 4 settimane di congedo pagato; tale gratificazione può
-36
-essere corrisposta anche se gli anni di servizio non sono stati prestati ininterrottamente.
-37
-2…
-3…38
-4Per stabilire l’anzianità di servizio i congedi non pagati concessi secondo gli art. 49 e 50 della
-Legge sull’ordinamento degli impiegati dello Stato e dei docenti non sono computabili se in un
-39
-anno civile ne vengono effettuati complessivamente meno di 30 giorni.
-5Tenuto conto delle esigenze di servizio, la gratificazione, su richiesta del dipendente, può essere
-40
-distribuita al massimo sui 4 anni successivi all’anno di maturazione del diritto.
-6La supplenza dei docenti comunali in seguito alla concessione della gratificazione è a carico dello
-41
-Stato nella misura stabilita per il sussidio scolastico.
+Art. 22
+essere accordata una gratifica pari a 20 giorni lavorativi di congedo pagato; la gratifica può essere
+corrisposta anche se gli anni di servizio non sono stati prestati ininterrottamente.
+2I periodi di congedo non pagati superiori a 30 giorni non vengono computati.
+3La gratifica può essere distribuita al massimo sui 4 anni successivi all’anno di maturazione del
+diritto.
+4Su richiesta del dipendente la gratifica può essere sostituita con il pagamento; è determinante lo
+stipendio riconosciuto al dipendente al momento della nascita del diritto.
+Compenso per lavoro straordinario
+Art. 23
+Le ore di lavoro straordinario vengono recuperate con un uguale numero di ore di
+congedo, entro i sei mesi successivi. Quando il recupero non è possibile, esse danno diritto ad
+un’indennità pari al compenso orario calcolato sulla base dello stipendio mensile x 12, nei limiti
+consentiti dall’art. 71 cpv. 3 LORD.
+Trasferte e picchetti per servizio festivo e notturno
+Art. 24
+Le norme che regolano il diritto e l’ammontare delle indennità di trasferta, di picchetto,
+di servizio festivo e notturno sono stabilite in un apposito regolamento.
+Assegni per i figli
+Art. 25
+Il dipendente ha diritto agli assegni per i figli previsti dalla legislazione federale e
+cantonale sugli assegni familiari.
 Indennità per supplenze
-42
-1Il dipendente può essere incaricato dal Consiglio di Stato di supplire un altro di
-Art. 16
-categoria superiore. Egli ha diritto, a contare dal primo giorno, a una indennità che non può
-superare tuttavia la differenza tra la classe di stipendio del supplente e quella del supplito secondo
-l’anzianità di servizio del supplente.
-2L’indennità per supplenza inizia a decorrere dal settimo mese per le funzioni che implicano un
-onere di supplenza.
-3Per gli impiegati la supplenza per il congedo annuale e per il servizio militare obbligatorio del
-supplito non dà diritto a compenso.
+1L’impiegato che, su incarico dell’autorità di nomina, supplisce un dipendente di
+Art. 26
+categoria superiore, ha diritto, a contare dal primo giorno, per una supplenza effettiva di durata
+superiore a 3 mesi, a un’indennità nei limiti stabiliti dal regolamento.
+2Per i docenti sono applicabili le norme del regolamento specifico per le supplenze docenti.
 
-28
+4
 
-Art. abrogato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedenti modifiche: BU
-1965, 79; BU 1969, 49; BU 1971, 63; BU 1973, 21; BU 1976, 19; BU 1977, 15; BU 1981, 177 e 178; BU
-1987, 376; BU 1988, 345; BU 1989, 207; BU 1993, 49; BU 1995, 237 e 297; BU 1997, 61.
-29
-Cpv. modificato dalla L 11.6.1996; in vigore dal 1.1.1998 - BU 1997, 13; precedenti modifiche: BU
-1965, 79; BU 1969, 49; BU 1971, 63; BU 1973, 21; BU 1976, 19; BU 1977, 15; BU 1981, 178; BU 1982,
-317; BU 1987, 376.
-30
-Cpv. abrogato dal DL 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 113; precedenti modifiche: BU
-1965, 79; BU 1976, 19; BU 1987, 376.
-31
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-32
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-33
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-34
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-35
-Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-36
-Cpv. modificato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 44; precedenti modifiche: BU
-1962, 183; BU 1969, 49; BU 1973, 21; BU 1976, 19; BU 1987, 376; BU 1988, 58.
-37
-Cpv. abrogato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 44; precedenti modifiche: BU
-1962, 183; BU 1969, 49; BU 1976, 19.
-38
-Cpv. abrogato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 44; precedenti modifiche: BU
-1965, 79; BU 1969, 49; BU 1976, 19.
-39
-Cpv. modificato dalla L 17.12.1998; in vigore dal 1°.1.1999 - BU 1999, 44; precedenti modifiche: BU
-1969, 49; BU 1976, 19.
-40
-Cpv. modificato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 44; precedenti modifiche: BU
-1981, 117; BU 1987, 376.
-41
-Cpv. modificato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 44; introdotto dalla L 20.4.1998 BU 1998, 183.
-42
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297; precedenti modifiche: BU 1962, 183; BU 1965, 79.
-
-Compenso per sorpasso di orario
-1Le ore di lavoro straordinario vengono recuperate con un uguale numero di ore di
-Art. 17
-congedo, di regola entro il mese successivo. Quando il recupero non è possibile, esse danno
-43
-diritto ad un’indennità pari al compenso orario calcolato sulla base dello stipendio mensile x 12.
-2Le ore di missione eccedenti l’orario normale di servizio si ritengono compensate con le diarie
-normali.
-3Il Consiglio di Stato stabilisce norme particolari che regolano il diritto e l’ammontare delle
-44
-indennità di picchetto, di servizio festivo e notturno.
+173.300
 Indennità d’uscita in caso di scioglimento
 del rapporto d’impiego
-45
-a) Principio
-46
-1In caso di scioglimento del rapporto d’impiego per disdetta secondo l’art. 60 LORD, il
-Art. 18
-dipendente ha diritto ad un’indennità d’uscita.
-2Sino allo scadere del 49° anno di età, l’indennità riconosciuta al dipendente è calcolata secondo
-la formula seguente:
-18 mensilità x anni interi di servizio prestati
-30 anni di servizio
-47
-Determinante ai fini del conteggio è l’ultimo stipendio mensile percepito.
-3Dal 50° al 59° anno di età compreso, il dipendente, anziché alle prestazioni del precedente
-capoverso, ha diritto ad una rendita corrispondente all’1,5% dello stipendio assicurato presso
-l’Istituto di previdenza del Cantone Ticino per ogni anno di servizio prestato.
-La rendita è aumentata del supplemento figli corrispondente al 10% della pensione d’invalidità, e
-del supplemento sostitutivo AVS/AI corrispondente all’80% della rendita AVS massima,
-48
-conformemente al regolamento di previdenza dell’Istituto di previdenza del Cantone Ticino.
-4Dal 60° anno di età sono applicabili le norme previste dal regolamento di previdenza dell’Istituto
-49
-di previdenza del Cantone Ticino.
-4bisIn caso di disdetta secondo l’art. 60 cpv. 3 lett. h) LORD, il direttore di Divisione e il funzionario
-che dipende direttamente dal collegio governativo hanno diritto ad un’indennità d’uscita pari a una
-volta e mezzo quella prevista dal capoverso 2. Nei casi cui si riferiscono i capoversi 3 e 4, questi
-dipendenti hanno diritto al versamento di un’indennità supplementare unica pari a 6 mesi di
-50
-stipendio.
-5Le indennità per i docenti delle scuole elementari e delle scuole dell’infanzia sono suddivise fra lo
-Stato, il Comune o il Consorzio di Comuni nella proporzione in cui è fra essi suddiviso l’onere dello
-stipendio.
-b) Rifiuto, riduzione e sospensione
-51
-Art. 18a 1Se la disdetta è dovuta a colpa del dipendente, le prestazioni previste dall’art. 18 della
-presente legge possono essere rifiutate o ridotte. A tal fine si deve tener conto del grado di colpa,
-delle condizioni personali e dell’anzianità di servizio del dipendente.
-2Tali prestazioni possono inoltre essere rifiutate, sospese o ridotte, secondo le modalità definite
-dal regolamento, quando il dipendente beneficia di prestazioni assicurative adeguate o trova un
-posto di lavoro adeguato nel settore pubblico o nel settore privato o rifiuta, senza motivi validi, un
-simile posto di lavoro. In questi casi il rifiuto o la sospensione della rendita di cui all’art. 18 cpv. 3
-della presente legge possono essere compensati con un’indennità unica stabilita dal regolamento.
-3Il dipendente deve essere sentito e può farsi assistere da un procuratore.
-4La decisione di rifiuto, di riduzione o di sospensione delle prestazioni deve essere comunicata per
-iscritto e debitamente motivata.
-4bis...52
-
-43
-
-Cpv. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297; precedente modifica: BU 1987, 376.
-44
-Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
-45
-Nota marginale modificata dalla L 15.3.1995; in vigore dal 1°.9.1995 (docenti) e 1.1.1996 (impiegati) BU 1995, 237 e 297.
-46
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297; precedente modifica: BU 1987, 376.
-47
-Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
-48
-Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 638.
-49
-Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 638.
-50
-Cpv. introdotto dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015, 242.
-51
-Art. introdotto dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297.
-52
-Cpv. abrogato dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015; precedente modifica: BU 2012,
-308.
-
-Trasferte
-53
-Art. 19
-Le indennità di trasferta sono stabilite in un apposito regolamento, che può escludere il
-rimborso delle spese di viaggio nel caso di trasferte a corto raggio.
-Esclusione dalla partecipazione a tasse e diritti
-Art. 20
-È esclusa ogni partecipazione del dipendente a tasse di cancelleria, sportule, tasse di
-certificati, multe, diritti di bollo, gratificazioni di ogni natura, ivi compresi i contributi che per
-qualsiasi titolo sono corrisposti da altre amministrazioni.
-Trattenute sullo stipendio
-54
-1Lo stipendio, esclusa l’indennità per i figli, può essere trattenuto in compenso di
-Art. 21
-quanto dovuto dal dipendente al datore di lavoro o alle istituzioni di previdenza per imposte, tasse,
-55
-multe, ecc.
-2Se non richiesta dall’interessato, la trattenuta deve essere preceduta da una diffida
-raccomandata al dipendente a voler procedere al pagamento di quanto dovuto entro un termine di
-60 giorni, pena la trattenuta diretta dello stipendio.
-Modalità di pagamento
-1I dodici tredicesimi dello stipendio e l’indennità per i figli sono pagati mensilmente. 56
-Art. 22
-2Il Consiglio di Stato stabilisce i modi e la scadenza mensile di pagamento dello stipendio, come
-57
-pure la scadenza del pagamento della tredicesima mensilità.
-58
-3...
-4Per stabilire il diritto alla tredicesima mensilità dello stipendio si tiene conto dell’entrata in servizio,
-59
-nonché delle modificazioni e delle riduzioni di stipendio intervenute nel corso dell’anno.
-5Le riduzioni di stipendio dovute ad assenza per malattia od infortunio o per servizio militare
-60
-obbligatorio, non sono considerate per il calcolo della tredicesima mensilità di stipendio.
-CAPITOLO II
-Stipendio in caso di assenza
-a) Assenza per malattia o infortunio
-1. diritto allo stipendio
-61
-1In caso di malattia o infortunio non professionale, anche discontinui, comprovati da
-Art. 23
-certificato medico, il dipendente percepisce l’intero stipendio per i primi 360 giorni di assenza e il
-62
-90% per i successivi 360 giorni di assenza. In tal caso l’indennità per figli non subisce riduzioni.
-2Lo Stato ha la facoltà di far eseguire visite di controllo e può subordinare il diritto allo stipendio ad
-una visita medica da parte del medico cantonale o di un medico di fiducia dell’amministrazione.
-3…63
-4In caso di assenza per infortunio o malattia professionali o per evento di cui risponde
-l’assicurazione militare il dipendente percepisce l’intero stipendio per due anni.
-5Le assenze dovute a tubercolosi sono equiparate a quelle causate da infortunio professionale se
-la malattia è stata contratta dopo l’inizio del rapporto di lavoro.
-6Se dopo almeno due anni dall’inizio della prima assenza per malattia il dipendente riprende il
-lavoro in modo continuato per più di tre mesi, egli riacquista il diritto di ricevere lo stipendio in caso
-di assenza secondo i capoversi precedenti.
-7Lo stipendio dei docenti per tutte le assenze durante l’anno scolastico, è calcolato in proporzione
-alla durata della scuola.
-8Il diritto allo stipendio secondo i precedenti cpv. può essere ridotto o soppresso se il dipendente
-ha cagionato la malattia o l’infortunio intenzionalmente o per grave negligenza, si è
-53
-
-Art. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297; precedente modifica: BU 1987, 376.
-55
-Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
-56
-Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedenti modifiche: BU
-1973, 21; BU 1976, 19.
-57
-Cpv. modificato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19; introdotto dalla L 19.12.1972 BU 1973, 21.
-58
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-59
-Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
-60
-Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
-61
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297; precedenti modifiche: BU 1958, 46; BU 1971, 63; BU 1972, 217; BU 1976, 19; BU 1987, 376.
-62
-Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedente modifica: BU
-2013, 225.
-63
-Cpv. abrogato dalla L 11.3.2013; in vigore dal 1.1.2013 - BU 2013, 225; precedente modifica: BU
-2012, 638.
-54
-
-consapevolmente esposto a un pericolo straordinario, ha compiuto un’azione temeraria, oppure se
-ha commesso un crimine o un delitto. Sono inoltre applicabili i principi enunciati negli art. 37 LAINF
-e 7 della Legge federale sull’assicurazione militare.
-64
-
-Art. 23bis ...
-
-Surrogazione
-65
-1Le indennità giornaliere o le rendite dell’assicurazione federale per l’invalidità spettano
-Art. 24
-allo Stato rispettivamente al Comune o all’Amministrazione della Casa dei bambini ritenuto che lo
-stipendio previsto dall’art. 23 cpv. 1 sia pagato integralmente.
-2Le indennità versate dall’assicurazione obbligatoria contro gli infortuni e dall’assicurazione
-militare spettano allo Stato rispettivamente al Comune o all’Amministrazione della Casa dei
-bambini sino alla copertura dello stipendio corrisposto. Se essi sono superiori l’eccedenza spetta
-al dipendente.
-3Le rendite (indennità uniche) versate dall’assicurazione obbligatoria contro gli infortuni o
-dall’assicurazione militare federale sono computabili sul salario secondo lo speciale regolamento.
-4Lo Stato subentra fino a copertura dello stipendio corrisposto nei diritti del dipendente contro il
-66
-terzo responsabile.
-Diritto alle indennità ai superstiti
-1Alla morte del dipendente i suoi superstiti, oltre alle eventuali prestazioni della Cassa
-Art. 25
-pensioni, ricevono un’indennità unica pari a 1/4 dello stipendio annuo, compresi eventuali
-67
-indennità di rincaro, supplementi e indennità per i figli.
-68
-2Secondo questo articolo sono considerati superstiti.
-a) il coniuge;
-b) i figli, nelle medesime condizioni stabilite dall’art. 14, primo capoverso;
-69
-c) ....;
-b) Assenza per servizio militare
-1. diritto allo stipendio
-1Durante le assenze per servizio militare obbligatorio, protezione civile obbligatoria e
-Art. 26
-70
-servizio civile, i dipendenti hanno diritto:
-a. allo stipendio intero durante i corsi di ripetizione e per la durata di 30 giorni nel corso di un
-anno, durante la scuola reclute o altri corsi;
-e in seguito:
-b. al 75% dello stipendio se celibi, vedovi, separati o divorziati senza obblighi di assistenza;
-c. al 90% dello stipendio se sposati oppure se celibi, vedovi, separati o divorziati con obblighi di
-assistenza;
-71
-d. ...
-2...72
-3...73
-
-2. Riduzioni speciali
-74
+1In caso di scioglimento del rapporto d’impiego per disdetta secondo l’art. 60 cpv. 3 lett.
 Art. 27
-...
-3. Eccezione
+a) e b) LORD, il dipendente ha diritto ad un’indennità d’uscita.
+2L’indennità riconosciuta al dipendente è calcolata secondo la formula seguente:
+18 mensilità x anni interi di servizio prestati
+30
+3Determinante ai fini del conteggio è l’ultimo stipendio mensile.
+4Dal 58° anno di età sono applicabili le norme riguardanti l’Istituto di previdenza.
+5In caso di disdetta secondo l’art. 60 cpv. 3 lett. h) LORD, il dipendente ha diritto a un’indennità di
+uscita pari a una volta e mezzo quella prevista dal cpv. 2.
+6Per i docenti delle scuole elementari e delle scuole dell’infanzia lo scioglimento del rapporto
+d’impiego di cui al cpv. 1, è da intendere presso lo stesso datore di lavoro.
+Rifiuto dell’indennità di uscita
 Art. 28
-
-64
-
-75
-
-...
-
-Art. abrogato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297.
-65
-Art. modificato dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177; precedente modifica: BU
-1962, 183.
-66
-Cpv. introdotto dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-67
-Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedenti modifiche: BU
-1973, 21; BU 1976, 19.
-68
-Cpv. modificato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19; introdotto dalla L 25.3.1965 BU 1965, 79.
-69
-Lett. abrogata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-70
-Cpv. modificato dalla L 5.12.2000; in vigore dal 9.2.2001- BU 2001, 31; precedenti modifiche: BU
-1976, 19; BU 1987, 376.
-71
-Lett. abrogata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-72
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-73
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-74
-Art. abrogato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19.
-75
-Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-
-4. Indennità per perdita di guadagno
-1L’indennità per perdita di guadagno spetta al datore di lavoro nella misura in cui questi
+L’indennità d’uscita non è concessa nei casi in cui il dipendente rifiuti senza motivi
+validi un posto di lavoro adeguato.
+Prestazioni ai superstiti
+1Alla morte del dipendente in servizio i suoi superstiti ricevono lo stipendio del mese in
 Art. 29
-76
-versa lo stipendio al dipendente.
-77
-2...
-3...78
-5. Ripartizione della spesa
-Art. 30
-La maggior spesa che i comuni sopportano per la supplenza dei docenti chiamati in
-servizio militare è rimborsata dallo Stato nella stessa misura stabilita per il versamento del sussidio
-sugli stipendi.
-6. Servizio obbligatorio: definizione
-79
-1Per servizio militare obbligatorio si intende il servizio prestato nell’esercito svizzero,
-Art. 31
-segnatamente la scuola reclute, i corsi di ripetizione, di complemento e della Landsturm, corsi per
-il conseguimento di un grado e gli altri previsti dall’Ordinanza federale concernente i servizi di
-istruzione per ufficiali, gli altri corsi d’istruzione in genere, nonché i corsi del servizio femminile.
-2Per servizio di protezione civile obbligatorio si intendono i corsi obbligatori previsti dalla legge
-federale sulla protezione civile.
-3Per servizio civile si intende quello previsto dalla legge federale sul servizio civile sostitutivo. 80
-7. Servizio attivo
-81
-Art. 31a Le norme circa lo stipendio in caso di servizio attivo sono stabilite da uno speciale
-decreto legislativo.
+corso cui si aggiunge un’indennità unica pari a 1/4 dello stipendio annuo, compresi gli assegni per
+i figli.
+2Sono considerati superstiti:
+a) il coniuge o partner registrato;
+b) i figli, per i quali il dipendente percepisce assegni per figli come da art. 25.
 CAPITOLO III
-82
-Contestazioni di natura pecuniaria
-83
-
-1Il Consiglio di Stato decide sulle pretese di natura pecuniaria derivanti dal rapporto di
+Stipendio in caso di assenza
+Diritto allo stipendio in caso di assenza per malattia
+o infortunio non professionali
+1In caso di assenza per malattia o per infortunio non professionali, anche discontinui,
+Art. 30
+comprovati da certificato medico, il dipendente percepisce lo stipendio calcolato in base al proprio
+grado d’occupazione per i primi 365 giorni di durata dell’inabilità lavorativa parziale o totale e il
+90% per i successivi 365 giorni di durata dell’inabilità lavorativa parziale o totale all’interno di un
+periodo di osservazione di 900 giorni.
+2Lo Stato ha la facoltà di far eseguire visite di controllo e può subordinare il diritto allo stipendio ad
+una visita medica da parte del medico del personale o di un medico di fiducia.
+3Allo scadere dei 730 giorni di durata dell’inabilità lavorativa parziale o totale all’interno di un
+periodo di osservazione di 900 giorni, oppure a fronte di una decisione dell’Istituto di previdenza di
+riconoscimento di una rendita intera di invalidità, il pagamento dello stipendio cessa in ogni caso.
+4Lo stipendio dei docenti, per tutte le inabilità lavorative durante l’anno scolastico, è calcolato in
+proporzione alla durata della scuola.
+Diritto allo stipendio in caso di assenza per malattia
+o infortunio professionali
+1In caso di assenza per malattia o infortunio professionali o per evento di cui risponde
+Art. 31
+l’assicurazione militare, il dipendente percepisce lo stipendio calcolato in base al suo grado
+d’occupazione per la durata di 730 giorni di inabilità lavorativa parziale o totale all’interno di un
+periodo di osservazione di 900 giorni.
+2Allo scadere dei 730 giorni di durata dell’inabilità lavorativa parziale o totale all’interno di un
+periodo di osservazione di 900 giorni, oppure a fronte di una decisione dell’Istituto di previdenza di
+riconoscimento di una rendita intera di invalidità, il pagamento dello stipendio cessa in ogni caso.
+3Lo stipendio dei docenti, per tutte le inabilità lavorative durante l’anno scolastico, è calcolato in
+proporzione alla durata della scuola.
+Annuncio all’assicurazione invalidità
+1Il dipendente che presenta un’inabilità lavorativa dovuta a malattia o infortunio, deve
 Art. 32
-impiego dei dipendenti cantonali.
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
-84
+presentare una domanda di prestazioni all’assicurazione invalidità al più tardi dopo sei mesi
+dall’inizio dell’inabilità lavorativa.
 
-Art. 32a 1Il Municipio decide sulle pretese di natura pecuniaria derivanti dal rapporto di impiego
-dei direttori, dei vicedirettori e di docenti delle scuole comunali.
-2Contro le decisioni del Municipio è dato ricorso al Consiglio di Stato, le cui decisioni sono
-impugnabili davanti al Tribunale cantonale amministrativo.
-CAPITOLO IV
-Disposizioni penali
+5
+
+173.300
+2Il servizio medico del personale comunica in ogni tempo le situazioni di inabilità lavorativa con
+
+decorso negativo o incerto al servizio di rilevamento tempestivo dell’assicurazione invalidità.
+Retribuzione in caso di rendimento ridotto
+1Qualora la capacità di rendimento del dipendente sia ridotta a causa di problemi di
 Art. 33
-
-85
-
-...
-
-CAPITOLO V
-Sussidi cantonali per le scuole elementari comunali e per le case dei bambini
-86
-
-Art. 34-36 …
-
-CAPITOLO VI
-Disposizioni transitorie e finali
-
-76
-
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedente modifica: BU
-1976, 19.
-77
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-78
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-79
-Art. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedente modifica: BU
-1976, 19.
-80
-Cpv. introdotto dalla L 5.12.2000; in vigore dal 9.2.2001 - BU 2001, 31.
-81
-Numero dell’art. modificato dalla L 15.3.1995; in vigore 1.1.1996 - BU 1995, 237; introdotto dalla L
-9.12.1975 - BU 1976, 19.
-82
-Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
-83
-Art. reintrodotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24; precedente modifica: BU
-1971, 63.
-84
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
-85
-Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-86
-Art. abrogati dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69; precedenti modifiche: BU 1958,
-187; BU 1965, 79; BU 1982, 191; BU 1986, 105; BU 1994, 151 e 152; BU 1996, 132; BU 1997, 401; BU
-1999, 45; BU 2000, 35; BU 2002, 444; BU 2009, 447.
-
-Determinazione dei nuovi stipendi
-1...87
+salute certificati da una decisione dell’assicurazione invalidità l’autorità di nomina modifica il
+rapporto d’impiego, indipendentemente dal diritto alla rendita d’invalidità, ricercando quando
+possibile una funzione confacente alla nuova situazione.
+2Per i casi di rendimento ridotto con diritto a rendita d’invalidità, qualora l’assicurazione invalidità
+riveda la propria decisione, l’autorità di nomina modifica il rapporto d’impiego secondo le nuove
+condizioni.
+3Per i casi di rendimento ridotto senza diritto a rendita d’invalidità, l’autorità di nomina riesamina
+periodicamente l’evoluzione del rendimento; allorquando esso risulti essere nuovamente conforme
+alle prestazioni richieste per la funzione, l’autorità di nomina modifica il rapporto d’impiego
+secondo le nuove condizioni.
+4Restano riservate le norme per il trasferimento a funzione inferiore.
+Riduzione dello stipendio in periodo di malattia
+o infortunio causati da colpa
+1Il diritto allo stipendio può essere ridotto o soppresso se il dipendente ha cagionato la
+Art. 34
+malattia o l’infortunio intenzionalmente o per grave negligenza, si è consapevolmente esposto a
+un pericolo straordinario, ha compiuto un’azione temeraria, oppure se ha commesso un crimine o
+un delitto.
+2Sono inoltre applicabili i principi enunciati nella legislazione federale in materia di assicurazione
+infortuni e di assicurazione militare.
+Diritto allo stipendio in caso di assenza per
+servizio obbligatorio
+1Durante le assenze per servizio militare o simili, di tipo obbligatorio, i dipendenti hanno
+Art. 35
+diritto allo stipendio intero per la durata di 35 giorni nel corso di un anno.
+2Trascorsi trentacinque giorni essi hanno diritto:
+a) all’80% dello stipendio se celibi, vedovi, separati, divorziati o partner di un’unione domestica
+sciolta senza obblighi di assistenza;
+b) al 90% dello stipendio se sposati o partner registrati, celibi, vedovi, separati, divorziati o
+partner di un’unione domestica sciolta con obblighi di assistenza.
+Servizio obbligatorio: definizione
+Art. 36
+È considerato servizio obbligatorio:
+a) la scuola reclute;
+b) il servizio di avanzamento;
+c) i corsi di ripetizione;
+d) il servizio della Croce rossa;
+e) la protezione civile obbligatoria;
+f) il servizio civile sostitutivo.
+Surrogazione
+1Le indennità giornaliere o le rendite dell’assicurazione federale per l’invalidità, le
 Art. 37
-2A nessun dipendente può essere ridotto lo stipendio percepito al momento dell’entrata in vigore
-88
-della presente legge per effetto dell’applicazione della stessa.
-3Per gli impiegati in carica al momento dell’entrata in vigore della presente legge resta applicabile
-89
-l’attuale art. 8 cpv. 1 e 3.
+rendite (indennità uniche) versate dall’assicurazione obbligatoria contro gli infortuni o
+dall’assicurazione militare federale spettano al datore di lavoro ritenuto che lo stipendio previsto
+dagli art. 30 o 31 sia pagato integralmente.
+2Lo Stato subentra fino a copertura dello stipendio corrisposto nei diritti del dipendente contro il
+terzo responsabile.
+Compensazione
+1Lo stipendio, esclusi gli assegni per i figli o per l’aiuto allo studio, può essere trattenuto
 Art. 38
+a compensazione di quanto dovuto dal dipendente al datore di lavoro per imposte, tasse, multe,
+danni arrecati al datore di lavoro.
+2La compensazione per pretese dello Stato sullo stipendio del dipendente può avvenire solo
+previa diffida.
+
+6
+
+173.300
+3Al
+
+dipendente è in ogni caso garantito il minimo vitale previsto dalla legislazione federale
+sull’esecuzione e sul fallimento; restano riservate le compensazioni a seguito di danni causati
+intenzionalmente o per negligenza grave.
+
+Recupero in caso di compensi non dovuti
+1Nel caso in cui un dipendente abbia beneficiato di compensi salariali oppure indennità
 Art. 39
-
-90
-
-...
-91
-...
-
-Disposizioni abrogate
+ai quali non aveva diritto, tale importo in eccesso deve essere reso al datore di lavoro.
+2Nel caso di difficoltà economica del dipendente e se ne è dimostrata la buona fede, l’autorità di
+nomina può rinunciare totalmente o parzialmente al recupero.
+3Il recupero è esigibile entro e non oltre cinque anni dal momento in cui il datore di lavoro ha preso
+conoscenza dell’esistenza di compensi salariali non dovuti.
+CAPITOLO IV
+Contestazioni di natura pecuniaria
+Contestazioni di natura pecuniaria
+1L’autorità di nomina decide sulle pretese di natura pecuniaria derivanti dal rapporto di
 Art. 40
-Con l’entrata in vigore di questa legge sono abrogati:
-a) il decreto legislativo del 6 ottobre 1947 che regola il pagamento degli stipendi durante il
-servizio militare;
-b) il decreto legislativo del 20 maggio 1952 concernente l’assegnazione di una indennità di
-carovita ai dipendenti dello Stato e ai docenti;
-c) il decreto legislativo 18 luglio 1949 che regola le indennità per viaggi di servizio;
-92
-d) ...
-Entrata in vigore
+impiego dei dipendenti cantonali.
+2Contro le decisioni dell’autorità di nomina è dato ricorso ai sensi degli art. 65 e 66 LORD.
+CAPITOLO V
+Disposizioni finali
+Norma transitoria:
+a) adeguamento dei salari alle nuove classi
+1Ai dipendenti viene garantito lo stipendio percepito al momento dell’entrata in vigore
 Art. 41
-Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio
-1955.
+della presente legge.
+2Ai dipendenti con uno stipendio determinante inferiore a quello minimo della classe previsto per
+la funzione, lo stipendio sarà adeguato fino al raggiungimento di questo minimo.
+3Ai dipendenti con uno stipendio determinante compreso tra il minimo e il massimo della classe
+prevista per la funzione e per i quali le disposizioni vigenti nel 2016 prevedevano un aumento o un
+avanzamento all’1.1.2017 per gli impiegati e all’1.9.2017 per i docenti, lo stesso sarà riconosciuto
+a tale data secondo il modello precedente. All’1.1.2018 per gli impiegati e all’1.9.2018 per i docenti
+lo stipendio sarà poi adeguato all’aumento immediatamente superiore della nuova classe salariale
+ove questo sia previsto.
+4Agli impiegati con uno stipendio determinante compreso tra il minimo e il massimo della classe
+prevista per la funzione e per i quali le disposizioni vigenti nel 2016 avrebbero consentito un
+aumento o un avanzamento dall’1.1.2018, lo stesso sarà riconosciuto a tale data secondo il
+modello precedente.
+Per essi all’1.1.2019 lo stipendio sarà poi adeguato all’aumento immediatamente superiore della
+nuova classe salariale ove questo sia previsto.
+5Qualora da un confronto eseguito per ogni dipendente dal 2017 tra l’applicazione del modello
+salariale precedente e l’applicazione dei cpv. 3 e 4 risultasse che il modello precedente fosse più
+favorevole al dipendente in modo significativo, il Consiglio di Stato potrebbe considerare il
+riconoscimento di uno scatto supplementare secondo il modello precedente. Per tali correttivi si
+pone un limite massimo complessivo di fr. 300’ - 400’000.--.
+6I dipendenti al massimo della carriera, in classe speciale o con contratto speciale nel 2016,
+mantengono il medesimo stipendio nel 2017. Per essi all’1.1.2018 lo stipendio sarà adeguato
+all’aumento immediatamente superiore ove questo sia previsto.
+1È istituita una commissione paritetica, formata da sei membri, tre in rappresentanza
+Art. 42
+del Consiglio di Stato e tre rappresentanti dei dipendenti, allo scopo di valutare eventuali
+divergenze nella fase introduttiva della nuova classificazione delle funzioni.
+2Il Consiglio di Stato e l’insieme delle organizzazioni sindacali definiscono i casi che devono
+essere sottoposti all’esame della commissione, che rassegnerà un rapporto all’indirizzo del
+Consiglio di Stato.
+3L’organizzazione della commissione è disciplinata da un apposito regolamento approvato dal
+Consiglio di Stato.
+4I membri della commissione sono tenuti al segreto d’Ufficio.
+5Essa viene sciolta a conclusione della fase introduttiva della nuova classificazione delle funzioni,
+di regola al più tardi a conclusione del primo anno di entrata in vigore della legge.
 
-Pubblicata nel BU 1954, 255.
+7
 
-N.B. Norme transitorie
-BU 1971, 63 (21 dicembre 1970)
-1Il datore di lavoro assume l’onere totale, fissato con il 100%, del finanziamento a Cassa
-pensioni degli aumenti di guadagni assicurati determinati dall’entrata in vigore delle modifiche
-precedenti. Il versamento avverrà globalmente, senza accreditamento sui singoli conti degli
-assicurati.
-2Il datore di lavoro accredita sui singoli conti degli iscritti a Cassa risparmio un importo pari al
-50% dell’aumento di stipendio intervenuto.
-3Le pensioni di funzionari collocati a riposo nel periodo 2 luglio / 31 dicembre 1970 sono
-calcolate sul guadagno assicurato determinato dalla nuova scala stipendi e dalla nuova
-classificazione.
-4I funzionari dimissionari o licenziati nel secondo semestre del 1970 non hanno diritto ad
-alcuna retroattività.
-5La percentuale d’aumento straordinario di stipendio attualmente concessa a norma dell’art. 7
-bis LS decade con l’entrata in vigore della nuova scala stipendi, ritenuto che l’importo
-complessivo dello stipendio sin qui acquisito non deve subire decurtazioni.
+173.300
 
-87
+b) calcolo dei giorni di malattia o di infortunio
+1Per i dipendenti che presentano un biennio di malattia o infortunio non professionale
+Art. 43
+aperto secondo la legge previgente, viene riportato nel nuovo sistema il numero di giorni di
+malattia o infortunio non professionale accumulati fino a quel momento e vengono
+successivamente applicati i nuovi disposti.
+2Per i dipendenti che presentano un’inabilità lavorativa al momento dell’entrata in vigore della
+presente legge, ma non sono in riduzione di stipendio, viene riportato nel nuovo sistema il numero
+di giorni di malattia o infortunio non professionale o infortunio professionale accumulati fino a quel
+momento e vengono successivamente applicati i nuovi disposti.
+3Per i dipendenti che presentano un’inabilità lavorativa, come da art. 30, al momento dell’entrata in
+vigore della presente legge e che nel contempo sono in riduzione di stipendio, si applicano le
+disposizioni della legge previgente.
+c) rincaro
+Art. 44
+L’adeguamento al rincaro di cui all’art. 5 della presente legge è sospeso finché l’indice
+nazionale dei prezzi al consumo (base tabella 2010) non supera un indice di 100 punti.
+Disposizioni abrogative
+Art. 45
+La legge concernente l’adeguamento degli stipendi statali al rincaro del 10 giugno 1985
+e la legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre 1954 sono
+abrogate.
+Entrata in vigore
+1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge è pubblicata
+Art. 46
+nel Bollettino ufficiale delle leggi.
+2Il Consiglio di Stato ne stabilisce l’entrata in vigore.1
 
--
+Pubblicata nel BU 2017, 81.
 
-BU 1973, 21 (19 dicembre 1972)
-L’onere del finanziamento a Cassa pensioni degli aumenti di guadagni assicurati determinati
-dall’entrata in vigore delle presenti modifiche, fissato con il 100%, è a carico dello Stato e dei
-dipendenti nella misura del 50% ciascuno.
+1
 
--
+8
 
-BU 1985, 300 (10 giugno 1985)
-Norme transitorie: finanziamento aumento salario assicurato attivi
-Il datore di lavoro si assume l’onere totale per il finanziamento alla Cassa pensioni
-dell’aumento determinato dall’entrata in vigore della presente modificazione.
-Il finanziamento unico è pari all’1% del salario assicurato annuo al 1° luglio 1985.
-
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-Cpv. introdotto dalla L 25.3.1965; in vigore dal 1.9.1964 - BU 1965, 79.
-89
-Cpv. introdotto dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-90
-Art. divenuto privo d’oggetto, siccome il suo disposto è stato trasferito al cpv. 2 dell’art. 37 - BU 1965,
-79.
-91
-Art. abrogato dalla L 25.3.1965; in vigore dal 1.1.1964 - BU 1965, 79.
-92
-Lett. abrogata dalla L 15.3.1995; in vigore dal 1.9. 1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297.
-88
-
--
-
-BU 1988, 345 (25 ottobre 1988)
-1. Il datore di lavoro si assume l’onere totale per il finanziamento della Cassa pensioni
-determinato dall’entrata in vigore della presente modificazione come pure dall’integrazione
-dell’organico docenti nella scala degli stipendi unificata.
-2. Il finanziamento unico è pari al 111% dell’aumento dello stipendio assicurato.
-3. Agli impiegati che svolgono delle funzioni manuali per le quali la pianta e classificazione
-dei dipendenti dello Stato prevede l’attribuzione ad una classe inferiore o uguale alla 21a è
-concessa un’indennità fissa e straordinaria non assicurabile a Cassa pensioni dell’importo
-di fr. 1000.-- annui per gli anni 1988, 1989 e 1990. Tale supplemento sarà versato in
-aggiunta alla 13a mensilità. Il Consiglio di Stato determinerà le funzioni manuali che
-beneficeranno di tale supplemento.
-
--
-
-BU 1994, 152 (19 aprile 1994)
-Il passaggio dall’insegnamento delle attività manuali e tessili all’insegnamento delle attività
-creative nella scuola elementare avverrà in modo graduale secondo un piano elaborato dal
-Dipartimento.
-
--
-
-BU 2014, 158 (29 gennaio 2014)
-Quanto previsto in materia di indennità per economia domestica prima dell’entrata in vigore
-della presente modifica rimane in vigore per l’anno 2014 limitatamente ai dipendenti con uno
-stipendio annuo, rapportato ad un grado di occupazione del 100%, minore o uguale a fr.
-65’000.--.
-
--
-
-BU 2016, 63 (16 dicembre 2015)
-1. Per gli impiegati gli aumenti annuali maturati tra il 1° gennaio 2016 e il 30 giugno 2016
-sono riconosciuti dal 1° gennaio 2017.
-2. Per gli impiegati gli aumenti annuali maturati tra il 1° luglio 2016 e il 31 dicembre 2016
-sono riconosciuti dal 1° gennaio 2018.
-3. Per i docenti gli aumenti maturati al 1° settembre 2016 sono riconosciuti dal 1° settembre
-2017.
+Entrata in vigore: 1° gennaio 2018 - BU 2017, 81.
