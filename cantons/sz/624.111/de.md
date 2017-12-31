@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.111"
 title: "Reglement über die Aufnahme in die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/85432/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/85434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17369"
 format: "pdf"
 ---
@@ -20,7 +20,6 @@ Der Erziehungsrat des Kantons Schwyz, 3
 gestützt auf §§ 13 und 16 des Mittelschulgesetzes vom 20. Mai 2009, 4
 
 beschliesst:
-
 I. Allgemeine Bestimmungen
 Vorbemerkung
 Die Weisungen verzichten auf eine Verwendung der weiblichen Begriffsbezeichnungen. Selbstverständlich beziehen sie sich gleicherweise auf beide Geschlechter.
@@ -58,23 +57,21 @@ Aufnahmeverfahren
 Sämtliche Bewerber haben sich einem Aufnahmeverfahren zu unterziehen. Das
 Verfahren besteht im Wesentlichen aus einer Beurteilung der abgebenden Stufe
 sowie einer Aufnahmeprüfung. Es ist in § 9 detailliert geregelt.
-
-1
-
-SRSZ 1.2.2016
-
-1
-
-624.111
+2
 Mit dem Aufnahmeverfahren wird festgestellt, ob der Bewerber die Voraussetzungen für den Besuch der gymnasialen Maturitätsschule mitbringt.
 3
 Der Bewerber hat mit der Anmeldung ein Bewerbungsschreiben einzureichen,
 aus dem seine Motivation für den Besuch einer gymnasialen Maturitätsschule
+1
+
+SRSZ 1.2.2018
+
+1
+
+624.111
 hervorgeht. Dieses Schreiben hat keinen direkten Einfluss auf die Aufnahme. Es
 dient als Gesprächsgrundlage der persönlichen Evaluation nach dem ersten
 Ausbildungsjahr.
-2
-
 §59
 
 Prüfungstermine, Gebühren
@@ -94,12 +91,12 @@ verzichtet, wird gemäss § 9 Abs. 3 der Vollzugsverordnung zum Mittelschulgeset
 
 Organisation der Prüfungen
 
+1
 Die Schulleiter sind Prüfungsleiter. Sie informieren die Öffentlichkeit über die
 Prüfungstermine und stellen den Prüfungsplan auf.
 2
 Die Lehrer der Abgeberschulen können für die Durchführung und Beurteilung
 der Prüfungen beigezogen werden. Sie bezeichnen ihre Delegierten selber.
-1
 
 § 6a 10
 
@@ -125,9 +122,6 @@ Aufnahmekompetenz
 Der Entscheid über die Aufnahme von Schülern liegt unter Vorbehalt von § 16
 des Mittelschulgesetzes bei der Schulleitung.
 
-2
-
-624.111
 II. Aufnahme in die Eintrittsklassen
 § 9 12
 
@@ -136,6 +130,10 @@ Ermittlung der Teilpunktzahlen
 1
 Im Aufnahmeverfahren sind aus folgenden zwei Bereichen Teilpunktzahlen zu
 ermitteln:
+
+2
+
+624.111
 a) Beurteilung abgebende Stufe: Übernahme der Durchschnittsnote im Zeugnis.
 Diese setzt sich wie folgt zusammen:
 - Deutsch (Durchschnitt schriftlich/mündlich)
@@ -161,16 +159,15 @@ b) Aufnahmeprüfung:
 Teilpunktzahl max. 18.
 2
 Die Gesamtpunktzahl beträgt max. 36.
-
 § 10 13
 
 Prüfungsausschuss
 
+1
 Die Planung, Aufgabenstellung, Zeitvorgaben und Formulierung der Beurteilungskriterien der schriftlichen und mündlichen Prüfungen gemäss § 9 Abs. 1
 Bst. b obliegen einem kantonalen Prüfungsausschuss. Dieser wird, unter Berücksichtigung der in Abs. 2 definierten Rahmenvorgaben im Auftrag des Erziehungsrates durch das Bildungsdepartement bestimmt.
 2
 Der Prüfungsausschuss setzt sich aus Fachvertretern zusammen, wobei Fachlehrpersonen der Prüfungsfächer von Abgeber- und Abnehmerschulen zu gleichen Teilen vertreten sind.
-1
 
 § 11 14
 
@@ -178,12 +175,6 @@ Zulassungsbedingungen
 
 Für die Zulassung zum Prüfungsteil ist eine Minimalpunktzahl von 13.5 Punkten
 bei der abgebenden Stufe erforderlich.
-
-SRSZ 1.2.2016
-
-3
-
-624.111
 § 12 15
 
 Aufnahme
@@ -191,11 +182,18 @@ Aufnahme
 Wer mindestens 27 Punkte erreicht, wird definitiv aufgenommen.
 Bei einer Abweichung von höchstens 0.5 Punkten nach unten und beim Vorliegen einer positiven Empfehlung der Abgeberschule kann die Schulleitung
 einen Kandidaten zulassen, um besonderen Umständen Rechnung zu tragen.
-3
-Eine Aufnahme gilt in der Regel für den Eintritt in das nächste Schuljahr. In
-Ausnahmefällen verlängert sich die Gültigkeit der Aufnahme bis zum übernächsten Schuljahr.
+
 1
 2
+
+SRSZ 1.2.2018
+
+3
+
+624.111
+Eine Aufnahme gilt in der Regel für den Eintritt in das nächste Schuljahr. In
+Ausnahmefällen verlängert sich die Gültigkeit der Aufnahme bis zum übernächsten Schuljahr.
+3
 
 § 13
 
@@ -205,18 +203,19 @@ Die Aufnahme von Schülern aus der 2. Klasse eines privaten Untergymnasiums
 in den Maturitätslehrgang an der gleichen Schule wird durch die entsprechende
 private Mittelschule separat geregelt. Die Anforderungen müssen denjenigen des
 Aufnahmeverfahrens gemäss § 9 entsprechen.
-§ 14
+§ 14 16
 
 Anerkennung
 
-Ein erfolgreich durchlaufenes Aufnahmeverfahren oder eine bestandene Aufnahmeprüfung an Mittelschulen mit eidgenössisch anerkannter Matura wird
-anerkannt.
-§ 15 16
+Ein an Mittelschulen mit anerkannter Matura erfolgreich durchlaufenes Aufnahmeverfahren oder eine bestandene Aufnahmeprüfung von Schülern aus andern
+Kantonen wird anerkannt. § 12 Abs. 3 gilt sinngemäss.
+§ 15 17
 
 Promotionsbestimmungen
 
 Alle aufgenommenen Schüler unterliegen nach der definitiven Aufnahme dem
 Reglement über die Notengebung und die Promotion an den Maturitätsschulen.
+
 III. Übertritt und Wiedereintritt
 § 16
 
@@ -235,30 +234,29 @@ Wiedereintritt
 Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem
 Wiedereintritt eine Aufnahmeprüfung bestehen, wenn der Unterbruch mehr als
 ein Jahr gedauert hat.
+
 IV. Schlussbestimmungen
-§ 18 17
+§ 18 18
 
 Rechtsmittel
 
+1
 Entscheide, die aufgrund dieses Reglements gefällt werden, können nach den
 Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 des Mittelschulgesetzes).
-1
+2
+Die Bewerber sind mit der Mitteilung über den Prüfungsausgang auf die Beschwerdemöglichkeit aufmerksam zu machen.
 
 4
 
 624.111
-Die Bewerber sind mit der Mitteilung über den Prüfungsausgang auf die Beschwerdemöglichkeit aufmerksam zu machen.
-
-2
-
 § 19
 
 Inkrafttreten
 
 Die erlassenen Weisungen über die Aufnahme in die Gymnasien vom 20. März
-1990 18 werden aufgehoben.
+1990 19 werden aufgehoben.
 2
-Diese Weisungen treten am 1. Oktober 1997 in Kraft 19 und finden erstmals
+Diese Weisungen treten am 1. Oktober 1997 in Kraft 20 und finden erstmals
 Anwendung für die Eintritte ins Schuljahr 1998/99.
 3
 Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
@@ -266,11 +264,15 @@ Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
 
-GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und vom 18. Februar 2015 (GS 24-41).
+GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. Februar 2015 (GS 24-41) und vom 1. Dezember 2017 (ERB Änderung
+der Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS
+25-17b).
 2
 Titel in der Fassung vom 11. September 2009.
 3
+
 Ingress in der Fassung vom 11. September 2009.
+
 4
 
 SRSZ 623.110.
@@ -282,39 +284,59 @@ Fassung vom 11. September 2009.
 6
 
 Fassung vom 11. September 2009.
+
+7
+
 Abs. 1 in der Fassung vom 11. September 2009 und Abs. 2 in der Fassung vom 4. September
 2002.
 8
 Abs. 2 und 3 in der Fassung vom 11. September 2009.
 9
+
 Abs. 1 und 2 in der Fassung vom 11. September 2009; Abs. 3 in der Fassung vom 12. Dezember 2013.
 10
 Neu eingefügt am 11. September 2009.
 11
+
 Fassung vom 12. Dezember 2013.
+
 12
+
 Abs. 2 in der Fassung vom 11. September 2006; Abs. 1 in der Fassung vom 18. Februar 2015.
+
 13
+
 Abs. 1 in der Fassung vom 11. September 2009.
+
 14
+
 Fassung vom 11. September 2006.
+
 15
+
 Abs. 2 in der Fassung vom 11. September 2009; Abs. 3 neu eingefügt am 18. Februar 2015.
-7
 
 16
 
+Fassung vom 1. Dezember 2017.
+
+17
+
 Fassung vom 11. September 2009.
-Abs. 1 in der Fassung vom 12. Dezember 2013.
+
 18
+
+Abs. 1 in der Fassung vom 12. Dezember 2013.
 GS 18-45.
+
 19
+20
+
 Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002
 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr
 2003/2004, vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 12. Dezember 2013 am 1. Januar 2014
-(Abl 2014 10) und vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187) in Kraft getreten.
-17
+(Abl 2014 10), vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187) und vom 1. Dezember 2017 am 1. Januar 2018 (Abl 2018 16) in Kraft getreten.
 
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 5
