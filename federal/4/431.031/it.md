@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordinanza del 26 gennaio 2011 sul numero d'identificazione delle imprese (OIDI)"
 short: "OIDI"
 lang: "it"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20151201-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul numero d’identificazione delle imprese
 431.031
 
 (OIDI)
-del 26 gennaio 2011 (Stato 1° dicembre 2015)
+del 26 gennaio 2011 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 giugno 20101 sul numero d’identificazione
@@ -114,14 +114,6 @@ devono essere ripresi nel registro IDI.
 
 doppioni, l’UST comunica l’IDI esistente ai servizi IDI interessati.
 
-Sezione 2: IDI e complemento IDI
-Art. 5
-
-Struttura dell’IDI
-(art. 3 cpv. 1 lett. a LIDI)
-
-L’IDI è composto da:
-
 5
 6
 7
@@ -136,6 +128,15 @@ RS 832.20
 
 Numero d’identificazione delle imprese. O
 
+431.031
+
+Sezione 2: IDI e complemento IDI
+Art. 5
+
+Struttura dell’IDI
+(art. 3 cpv. 1 lett. a LIDI)
+
+L’IDI è composto da:
 a.
 
 il prefisso «CHE»;
@@ -150,15 +151,13 @@ una cifra di controllo.
 
 Art. 6
 
-431.031
-
 Attribuzione dell’IDI
 (art. 4 cpv. 1 LIDI)
 
 1 L’UST attribuisce l’IDI senza indugio alle nuove unità IDI.
-2 L’UST o un servizio IDI da lui designato comunica all’unità IDI per scritto l’IDI
+2 L’UST o un servizio IDI da lui designato comunica all’unità IDI l’IDI che le è
+stato attribuito, la sua rilevanza e i diritti e gli obblighi che ne derivano.8
 
-che le è stato attribuito, la sua rilevanza e i diritti e obblighi che ne derivano.
 Art. 7
 
 Continuità dell’IDI
@@ -207,6 +206,18 @@ c.
 «IVA» in italiano.
 
 3 Il complemento IDI è posposto all’IDI.
+
+8
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6651).
+
+3
+
+431.031
+
+Statistica
+
 4 L’iscrizione del complemento IDI nelle raccolte di dati dei servizi IDI è facolta-
 
 tiva.
@@ -214,11 +225,74 @@ tiva.
 
 complemento IDI da parte delle unità IDI è facoltativa.
 
-3
+Sezione 2a:9 Numero d’identificazione internazionale unico
+Art. 8a
+
+Struttura del numero d’identificazione internazionale unico
+(art. 2 lett. d LIDI)
+
+Il numero d’identificazione internazionale unico (Legal Entity Identifier, LEI)
+contiene 20 caratteri ed è composto dagli elementi seguenti:
+a.
+
+il prefisso di quattro caratteri attribuito in modo univoco a ogni emittente
+LEI;
+
+b.
+
+due caratteri di riserva;
+
+c.
+
+la parte alfanumerica di 12 caratteri, che identifica univocamente le unità di
+cui all’articolo 3 capoverso 1 lettera g LIDI;
+
+d.
+
+due cifre di controllo.
+
+Art. 8b
+
+Attribuzione e comunicazione
+(art. 10a e 10b LIDI)
+
+1 L’UST attribuisce il LEI su richiesta di un’unità IDI.
+2 Comunica il LEI attribuito:
+
+a.
+
+all’unità IDI;
+
+b.
+
+alla fondazione «Global Legal Entity Identifier Foundation» (GLEIF).
+
+Art. 8c
+
+Costi
+(art. 10c LIDI)
+
+1 L’UST calcola annualmente gli importi fatturati per l’attribuzione e il rinnovo del
+
+LEI in funzione della quota annuale che deve versare alla GLEIF, del numero di
+richieste di attribuzione e di rinnovo di un LEI e dei costi di gestione del sistema.
+2 La
+
+somma degli introiti annuali, senza imposta sul valore aggiunto, percepiti
+dall’UST per l’attribuzione e il rinnovo del LEI deve essere equivalente alla somma
+della quota annuale versata alla GLEIF e dei costi di gestione del sistema.
+
+3 L’UST pubblica le tariffe nel suo sito Internet.
+
+9
+
+4
+
+Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6651).
+
+Numero d’identificazione delle imprese. O
 
 431.031
-
-Statistica
 
 Sezione 3: Registro IDI
 Art. 9
@@ -241,7 +315,7 @@ c.
 
 categoria di unità IDI;
 
-d.8 i seguenti numeri d’identificazione:
+d.10 i seguenti numeri d’identificazione:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (numero D-U-N-S),
 3. Global Location Number (GLN),
@@ -282,9 +356,7 @@ servizi IDI che hanno notificato dati sull’unità IDI;
 m. IDI determinante in caso di soppressione di un doppione.
 2 Nel registro IDI sono iscritte le seguenti caratteristiche del sistema:
 
-8
-
-4
+10
 
 a.
 
@@ -317,9 +389,11 @@ blocco dell’accesso ai dati IDI;
 Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014
 (RU 2014 3675).
 
-Numero d’identificazione delle imprese. O
+5
 
 431.031
+
+Statistica
 
 h.
 
@@ -392,12 +466,13 @@ gestione del registro.
 
 l’indirizzo dell’unità amministrativa.
 
-5
+6
 
-431.031
+Numero d’identificazione delle imprese. O
+
 Art. 13
 
-Statistica
+431.031
 
 Conversione di un’unità amministrativa in un’unità IDI
 (art. 4 cpv. 1 LIDI)
@@ -454,13 +529,12 @@ propri dati al registro di commercio cantonale competente.
 
 darne la rettifica al servizio IDI che gestisce i loro dati nel suo registro.
 
-6
-
-Numero d’identificazione delle imprese. O
-
-Art. 18
+7
 
 431.031
+Art. 18
+
+Statistica
 
 Diritto di consultazione delle unità IDI
 
@@ -478,7 +552,7 @@ Diritto di consultazione dei servizi IDI
 zionali di tutte le unità IDI.
 2 Il servizio IDI del Principato del Liechtenstein può accedere esclusivamente ai dati
 
-delle unità IDI del proprio territorio.9
+delle unità IDI del proprio territorio.11
 Art. 20
 
 Comunicazione dell’IDI in caso di interrogazioni collettive
@@ -500,7 +574,7 @@ camente gli IDI accessibili pubblicamente.
 5 Per le interrogazioni collettive da parte di privati sono riscossi emolumenti. Questi
 
 ultimi sono stabiliti conformemente all’articolo 1 lettera h dell’ordinanza del
-25 giugno 200310 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+25 giugno 200312 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 Art. 21
 
 Protezione dei dati
@@ -519,18 +593,19 @@ tate.
 
 della Confederazione.
 
-9
-10
+11
+12
+
+8
 
 Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
 RS 431.09
 
-7
+Numero d’identificazione delle imprese. O
 
-431.031
 Art. 22
 
-Statistica
+431.031
 
 Conservazione dei dati delle unità IDI e amministrative cancellate
 (art. 12 LIDI)
@@ -599,13 +674,13 @@ Disposizione transitoria relativa al servizio di coordinamento
 Il servizio di coordinamento cantonale di cui all’articolo 18 LIDI assicura l’informazione, il coordinamento e la pianificazione e informa l’UST sull’avanzamento
 dell’introduzione.
 
-8
-
-Numero d’identificazione delle imprese. O
-
-Art. 26
+9
 
 431.031
+
+Statistica
+
+Art. 26
 
 Disposizioni transitorie relative alla modifica del numero del registro
 di commercio
@@ -626,21 +701,25 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2011.
 
-9
+10
+
+Numero d’identificazione delle imprese. O
 
 431.031
-
-Statistica
-
 Allegato
 (art. 23)
 
 Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
-…11
+…13
+
+13
+
+Le mod. possono essere consultate alla RU 2011 533.
 
 11
 
-10
+431.031
 
-Le mod. possono essere consultate alla RU 2011 533.
+12
+
+Statistica
