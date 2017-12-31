@@ -4,27 +4,27 @@ sr: "412.101.220.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/42"
 title: "Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Disegnatrice-metalcostruttrice/Disegnatore-metalcostruttore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-42-20130101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2007-42-20180101-it-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.42
 
-Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Disegnatrice-metalcostruttrice/<br>Disegnatore-metalcostruttore con <br>attestato federale di capacità (AFC)
+Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Disegnatrice-metalcostruttrice/ <br>Disegnatore-metalcostruttore con <br>attestato federale di capacità (AFC)
 
-del 20 dicembre 2006 (Stato 1° gennaio 2013)
+del 20 dicembre 2006 (Stato 1° gennaio 2018)
 
 | 64404 | Disegnatrice-metalcostruttrice AFC/ Disegnatore-metalcostruttore AFC |
 |---|---|
 |  | Metallbaukonstrukteurin EFZ/Metallbaukonstrukteur EFZ |
 |  | Dessinatrice-constructrice sur métal CFC/ Dessinateur-constructeur sur métal CFC |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 50 dell’ordinanza 1 del 10 maggio 2000[^4] concernente la legge <br>sul lavoro (OLL 1),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^4]
 
 # Sezione 1: Oggetto e durata
 
@@ -98,13 +98,17 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> In deroga all’articolo 47 lettere a e d OLL 1, le persone in formazione possono essere coinvolte, a dipendenza del loro stato di formazione, per il servizio e la manutenzione di impianti, come macchine, motori d’avviamento, impianti di trasporto e la manipolazione di utensili che comportano un notevole pericolo d’infortunio, nonché per il servizio e la manutenzione di recipienti a pressione con contenuto nocivo, infiammabile o esplosivo. Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio.
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -159,7 +163,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
 
@@ -292,7 +296,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità nel campo de
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^6] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^7] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -309,8 +313,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 27 novembre 1998[^7] concernente il tirocinio e l’esame finale di tirocinio per disegnatori-metalcostruttori;
-- b. il programma del 27 novembre 1998[^8] per l’insegnamento professionale dei disegnatori-metalcostruttori.
+- a. il regolamento del 27 novembre 1998[^8] concernente il tirocinio e l’esame finale di tirocinio per disegnatori-metalcostruttori;
+- b. il programma del 27 novembre 1998[^9] per l’insegnamento professionale dei disegnatori-metalcostruttori.
 
 <sup>2</sup> L’approvazione del regolamento del 1° dicembre 1998 concernente i corsi d’introduzione per disegnatori-metalcostruttori è revocata.
 
@@ -318,7 +322,7 @@ Sono abrogati:
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di disegnatore-metalcostruttore prima del 1<sup>o</sup> gennaio 2007 la portano a termine in base al diritto previgente.
 
-<sup>2</sup> Fino al 31 dicembre 2012, chi ripete l’esame finale di tirocinio per disegnatore-metalcostruttore viene valutato, su richiesta, in base al diritto previgente
+<sup>2</sup> Fino al 31 dicembre 2012, chi ripete l’esame finale di tirocinio per disegnatore-metalcostruttore viene valutato, su richiesta, in base al diritto previgente.
 
 ###### Art. 25 Entrata in vigore
 
@@ -326,11 +330,12 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. da 16 a 21) entrano in vigore il 1° gennaio 2011.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.111
-[^5]: RS 412.101.241
-[^6]: RS 172.31
-[^7]: FF 1999 II 1232
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 30 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 30 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: RS 412.101.241
+[^7]: RS 172.31
 [^8]: FF 1999 II 1232
+[^9]: FF 1999 II 1232
