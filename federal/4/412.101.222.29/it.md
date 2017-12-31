@@ -4,8 +4,8 @@ sr: "412.101.222.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/710"
 title: "Ordinanza della SEFRI del 27 luglio 2016 sulla formazione professionale di base Costruttrice di plastici architettonici AFC/Costruttore di plastici architettonici AFC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale di base
 
 Costruttrice di plastici architettonici AFC/Costruttore di plastici
 architettonici AFC
-del 27 luglio 2016 (Stato 1° gennaio 2017)
+del 27 luglio 2016 (Stato 1° gennaio 2018)
 
 54603
 
@@ -26,14 +26,12 @@ Architekturmodellbauerin EFZ/Architekturmodellbauer EFZ
 Maquettiste d’architecture CFC
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con la Segreteria di Stato dell’economia,
-visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale
-(LFPr);
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
 visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
 professionale (OFPr);
 visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
 dei giovani lavoratori (OLL 5),
-ordina:
+ordina:4
 
 Sezione 1: Oggetto e durata
 Art. 1
@@ -61,6 +59,9 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nuovo testo giusta il n. I 170 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 1
 
@@ -128,63 +129,29 @@ Formazione professionale di base Costruttrice di plastici
 architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
 
 Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
+Art. 55
 1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
 e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi
-tre settori.
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazio-
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-ne e considerate nelle procedure di qualificazione.
+considerate nelle procedure di qualificazione.
 3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
 sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
 economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-formazione in conformità con il loro stato di formazione per le attività qui di seguito
-elencate:
-a.
-
-lavori con agenti chimici pericolosi per la salute (sostanze) contrassegnati
-con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 20054 sui
-prodotti chimici o una delle seguenti frasi H secondo la versione del regolamento (CE) n. 1272/20085 citata nell’allegato 2 numero 1 dell’ordinanza del
-5 giugno 20156 sui prodotti chimici: R39/H370, R40/H351, R42/H334,
-R43/H317, R45/H350, R46/H340, R48/H372 e H373, R60/H360F e
-R61/H360D;
-
-b.
-
-lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di
-infortuni che presumibilmente i giovani, per scarsa consapevolezza della sicurezza o per scarsa esperienza o formazione, non possono riconoscere o
-evitare.
-
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la
-protezione della salute.
-
-4
-5
-
-6
-
-RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041, 2014 2073 3857
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
-2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle
-miscele, che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica
-al regolamento (CE) n. 1907/2006.
-RS 813.11
-
-3
-
-412.101.222.29
-
-Istruzione professionale
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
 Sezione 4:
 Durata della formazione in ciascun luogo di formazione e lingua
@@ -204,6 +171,17 @@ Scuola professionale
 
 obbligatorio presso la scuola professionale comprende 1440
 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
+
+5
+
+Nuovo testo giusta il n. II 170 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+3
+
+412.101.222.29
+
+Istruzione professionale
 
 Insegnamento
 
@@ -290,7 +268,7 @@ formazione in un campo di competenze operative.
 3 Per
 
 gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
 la scuola professionale.
@@ -299,21 +277,16 @@ la scuola professionale.
 lingua nazionale o in inglese.
 6 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-7
-
-4
-
-RS 412.101.241
-
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
 Art. 8
 
 Corsi interaziendali
 
 1 I corsi interaziendali comprendono 29 giornate di otto ore.
 2 Le giornate e i contenuti sono ripartiti in cinque corsi come segue:
+
+6
+
+4
 
 a.
 
@@ -332,6 +305,11 @@ tre giornate e verte sulle seguenti competenze operative:
 3. garantire la sicurezza sul lavoro e la protezione della salute,
 4. garantire la protezione dell’ambiente;
 
+RS 412.101.241
+
+412.101.222.29
+Formazione professionale di base Costruttrice di plastici
+architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
 c.
 
 il corso III (sostanze coloranti) si tiene nel 2° anno di formazione, comprende due giornate e verte sulle seguenti competenze operative:
@@ -360,12 +338,6 @@ giornate e verte sulle seguenti competenze operative:
 
 interaziendali.
 
-5
-
-412.101.222.29
-
-Istruzione professionale
-
 Sezione 5: Piano di formazione
 Art. 9
 1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
@@ -387,16 +359,15 @@ riporta i contenuti della formazione di base e le disposizioni relative alla sic
 quali competenze operative vengono trasmesse e apprese in ciascun luogo di
 formazione.
 
-3 Al piano di formazione sono allegati:
+5
 
-a.
+412.101.222.29
 
-l’elenco degli strumenti per la promozione della qualità della formazione
-professionale di base con indicazione del centro di distribuzione;
+Istruzione professionale
 
-b.
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
-le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+qualità della formazione professionale di base con indicazione del centro di distribuzione.7
 
 Sezione 6:
 Requisiti minimi per i formatori e numero massimo di persone
@@ -407,9 +378,6 @@ Requisiti professionali minimi richiesti ai formatori
 
 I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
 OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
-
-6
-
 a.
 
 attestato federale di capacità di costruttore di plastici architettonici AFC e
@@ -428,9 +396,6 @@ d.
 
 diploma di una scuola universitaria professionale in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
 Art. 11
 
 Numero massimo di persone in formazione in azienda
@@ -451,6 +416,17 @@ persona può iniziare il tirocinio quando la prima arriva all’ultimo anno dell
 5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
 
 massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+7
+
+6
+
+Nuovo testo giusta il n. III 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+412.101.222.29
+Formazione professionale di base Costruttrice di plastici
+architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
 
 Sezione 7:
 Documentazione dell’apprendimento, rapporto di formazione e
@@ -486,23 +462,280 @@ te e ne riporta l’esito nel successivo rapporto di formazione.
 4 Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della forma-
 
 zione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
-7
-
-412.101.222.29
 Art. 14
-
-Istruzione professionale
 
 Documentazione delle prestazioni nella scuola professionale
 
 Le scuole professionali documentano le prestazioni delle persone in formazione nei
 campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e consegnano alle persone in formazione una pagella alla fine di ogni semestre.
 
-Sezione 8: Procedure di qualificazione
-Art. 15 a 208
+Sezione 8:8 Procedure di qualificazione
+Art. 15
 
-Sezione 9: Attestazioni e titolo
-Art. 219
+Ammissione
+
+È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+
+8
+
+a.
+
+secondo le disposizioni della presente ordinanza,
+
+b.
+
+in un istituto di formazione riconosciuto dal Cantone, o
+
+Entra in vigore il 1° gen. 2021.
+
+7
+
+412.101.222.29
+c.
+
+Istruzione professionale
+
+al di fuori di un ciclo di formazione regolamentato, se:
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+2. di tale esperienza professionale ha svolto almeno tre anni nel campo del
+costruttore di plastici architettonici AFC, e
+3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
+qualificazione.
+
+Art. 16
+
+Oggetto
+
+Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze
+operative di cui all’articolo 4.
+Art. 17
+
+Durata e svolgimento della procedura di qualificazione
+con esame finale
+
+1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
+indicato, le competenze operative dei seguenti campi di qualificazione:
+
+a.
+
+«lavoro pratico». L’autorità cantonale competente decide in quale delle seguenti forme deve essere svolto il lavoro:
+1. sotto forma di lavoro pratico prestabilito (LPP) della durata di 32 ore.
+L’esame per questo campo di qualificazione ha luogo verso la fine della
+formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione comprende i campi di competenze operative sottoelencati con le seguenti
+ponderazioni:
+
+2.
+
+8
+
+Voce
+
+Campi di competenze operative
+
+Ponderazione
+
+1
+2
+
+Gestione degli incarichi e organizzazione dei lavori
+Disegno e realizzazione di plastici architettonici
+
+30 %
+70 %
+
+sotto forma di lavoro pratico individuale (LPI) della durata di 40–120
+ore. L’esame per questo campo di qualificazione ha luogo verso la fine
+della formazione professionale di base. La persona in formazione deve
+dimostrare di essere in grado di svolgere le attività richieste in modo
+professionalmente corretto e adeguato alle necessità e alla situazione.
+È ammessa come ausilio la consultazione della documentazione
+dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione
+include tutti i campi di competenze operative e comprende le voci sottoelencate con le seguenti ponderazioni:
+Voce
+
+Campi di competenze operative
+
+Ponderazione
+
+1
+2
+3
+
+Svolgimento e risultato del lavoro
+Documentazione
+Presentazione
+
+60 %
+10 %
+10 %
+
+412.101.222.29
+Formazione professionale di base Costruttrice di plastici
+architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
+
+b.
+
+c.
+
+Voce
+
+Campi di competenze operative
+
+Ponderazione
+
+4
+
+Colloquio professionale
+
+20 %
+
+«conoscenze professionali», della durata di quattro ore. L’esame per questo
+campo di qualificazione ha luogo verso la fine della formazione professionale di base. Il campo di qualificazione «conoscenze professionali» comprende
+i campi di competenze operative sottoelencati, valutati tramite un esame
+scritto della durata sotto indicata con la seguente ponderazione:
+Voce
+
+Campi di competenze operative
+
+Durata
+
+1
+2
+
+Gestione degli incarichi e organizzazione dei lavori
+Disegno e realizzazione di plastici architettonici
+
+90 min. 35 %
+150 min. 65 %
+
+Ponderazione
+
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20069 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
+
+d’esame.
+Art. 18
+
+Superamento, calcolo e ponderazione delle note
+
+1 La procedura di qualificazione con esame finale è superata se:
+
+a.
+
+per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4; e
+
+b.
+
+la nota complessiva raggiunge almeno il 4.
+
+2 La nota complessiva è data dalla media, arrotondata a un decimale, della somma
+delle note ponderate dei singoli campi di qualificazione dell’esame finale e della
+nota ponderata relativa all’insegnamento professionale.
+3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+
+punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative
+all’insegnamento delle conoscenze professionali.
+4 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+
+9
+
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 15 per cento;
+
+c.
+
+cultura generale: 20 per cento;
+
+d.
+
+nota relativa all’insegnamento professionale: 15 per cento.
+
+RS 412.101.241
+
+9
+
+412.101.222.29
+Art. 19
+
+Istruzione professionale
+
+Ripetizioni
+
+1 La
+
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr.
+
+2 Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
+
+professionale, resta valida la nota relativa all’insegnamento professionale conseguita
+in precedenza. Se si ripetono almeno due semestri di insegnamento professionale,
+per il calcolo della nota relativa all’insegnamento professionale fanno stato solo le
+nuove note.
+Art. 20
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
+viene meno la nota relativa all’insegnamento professionale.
+2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 30 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Sezione 9:10 Attestazioni e titolo
+Art. 21
+1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
+
+capacità (AFC).
+2 L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmen-
+
+te protetto di «costruttrice di plastici architettonici AFC»/«costruttore di plastici
+architettonici AFC».
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
+
+cazione con esame finale, nel certificato delle note sono riportate:
+
+10
+
+10
+
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 20 capoverso 1, la nota relativa all’insegnamento professionale.
+
+Entra in vigore il 1° gen. 2021.
+
+412.101.222.29
+Formazione professionale di base Costruttrice di plastici
+architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
 
 Sezione 10: Sviluppo della qualità e organizzazione
 Art. 22
@@ -529,11 +762,6 @@ almeno un rappresentante della Confederazione e uno dei Cantoni.
 3 La Commissione si autocostituisce.
 4 Essa svolge in particolare i seguenti compiti:
 
-8
-9
-
-8
-
 a.
 
 verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto
@@ -544,12 +772,6 @@ b.
 chiede alla competente organizzazione del mondo del lavoro di presentare
 alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
 
-Entrano in vigore il 1° gennaio 2021.
-Entra in vigore il 1° gennaio 2021.
-
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
 c.
 
 chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di
@@ -584,6 +806,13 @@ ni possono delegare a un altro ente responsabile lo svolgimento dei corsi intera
 3 I Cantoni disciplinano con l’ente responsabile l’organizzazione e lo svolgimento
 
 dei corsi interaziendali.
+
+11
+
+412.101.222.29
+
+Istruzione professionale
+
 4 Le autorità cantonali competenti hanno il diritto di accedere ai corsi in qualsiasi
 
 momento.
@@ -597,12 +826,12 @@ Abrogazione di altri atti normativi e revoca di un’approvazione
 
 a.
 
-il regolamento del 17 gennaio 199510 concernente il tirocinio e l’esame
+il regolamento del 17 gennaio 199511 concernente il tirocinio e l’esame
 finale di tirocinio – Costruttore di plastici architettonici/Costruttrice di plastici architettonici;
 
 b.
 
-il programma d’insegnamento professionale del 17 gennaio 199511 –
+il programma d’insegnamento professionale del 17 gennaio 199512 –
 Costruttore di plastici architettonici/Costruttrice di plastici architettonici.
 
 2 È revocata l’approvazione del regolamento del 9 ottobre 2001 concernente i corsi
@@ -615,19 +844,6 @@ Disposizioni transitorie
 1 Le persone che hanno iniziato la formazione di costruttori di plastici architettonici
 
 prima del 1° gennaio 2017 la portano a termine in base al diritto anteriore.
-
-10
-11
-
-FF 1995 III 423
-FF 1995 III 423
-
-9
-
-412.101.222.29
-
-Istruzione professionale
-
 2 Chi ripete la procedura di qualificazione con esame finale per costruttori di plastici
 
 architettonici entro il 31 dicembre 2022 viene valutato, su richiesta, in base al diritto
@@ -641,4 +857,10 @@ Entrata in vigore
 
 (art. 15–21) entrano in vigore il 1° gennaio 2021.
 
-10
+11
+12
+
+12
+
+FF 1995 III 423
+FF 1995 III 423
