@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG)"
 short: "WRG"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20120701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 721.80
 
 (Wasserrechtsgesetz, WRG)1
-vom 22. Dezember 1916 (Stand am 1. Juli 2012)
+vom 22. Dezember 1916 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Anwendung der Artikel 23 und 24bis der Bundesverfassung2,
@@ -65,7 +65,7 @@ BBl 1912 II 669, 1916 III 411
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 Art. 3
 2. Befugnisse
@@ -131,14 +131,14 @@ für Umwelt, Verkehr, Energie und Kommunikation8 (Departement).
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
-Nutzbarmachung der Wasserkräfte
+Wasserrechtsgesetz
 
 721.80
 
@@ -209,7 +209,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 Art. 912
 5. Ableitung
@@ -286,7 +286,7 @@ Fassung gemäss Ziff. I des BG vom 21. Juni 1985, in Kraft seit 1. Jan. 1986
 Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 
-Nutzbarmachung der Wasserkräfte
+Wasserrechtsgesetz
 
 721.80
 
@@ -353,7 +353,7 @@ Eingefügt durch Ziff. I des BG vom 21. Dez. 1967, in Kraft seit 1. Juli 1968
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 2 Befinden sich die benutzten Wasserstrecken auf dem Gebiete mehre-
 
@@ -414,12 +414,12 @@ Nutzungsrechte nicht verletzt werden.
 
 6
 
-Aufgehoben durch Anhang Ziff. 29 der BG vom 4. Okt. 1991, mit Wirkung seit 1. Jan.
-1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
+Aufgehoben durch Anhang Ziff. 29 der BG vom 4. Okt. 1991, mit Wirkung seit
+1. Jan. 1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
 Zweiter Satz aufgehoben durch Anhang Ziff. 29 der BG vom 4. Okt. 1991, mit Wirkung
 seit 1. Jan. 1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
 
-Nutzbarmachung der Wasserkräfte
+Wasserrechtsgesetz
 
 721.80
 
@@ -484,7 +484,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 Zweiter Abschnitt: Die Benützung der Gewässer
 Art. 2127
@@ -548,9 +548,9 @@ BBl 2005 6029).
 Eingefügt durch Art. 75 Ziff. 6 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft
 seit 1. Nov. 1992 (AS 1992 1860; BBl 1987 II 1061).
 
-Nutzbarmachung der Wasserkräfte
-
 721.80
+
+Wasserrechtsgesetz
 
 Art. 2431
 IV. Wahrung
@@ -619,7 +619,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 Art. 2735
 4. Entscheid
@@ -683,9 +683,9 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 SR 814.20
 
-Nutzbarmachung der Wasserkräfte
-
 721.80
+
+Wasserrechtsgesetz
 
 Art. 29a39
 2. Statistiken
@@ -762,7 +762,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 sern liegen, an der Regelung beteiligt sind, vom Departement geordnet.41
 3 Lässt sich bei Wahrung der bestehenden Rechte ein zweckmässiger
@@ -823,7 +823,7 @@ Fassung des Satzes gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Ma
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 
-Nutzbarmachung der Wasserkräfte
+Wasserrechtsgesetz
 
 721.80
 
@@ -887,7 +887,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 Dritter Abschnitt: Die Verleihung von Wasserrechten
 Art. 38
@@ -947,7 +947,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 
-Nutzbarmachung der Wasserkräfte
+Wasserrechtsgesetz
 
 721.80
 
@@ -1018,7 +1018,7 @@ Fassung gemäss Anhang Ziff. 29 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 spruch auf Schadenersatz, es sei denn, dass die Arbeiten unnötig
 verzögert werden.56
@@ -1083,7 +1083,7 @@ Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
 BBl 1998 2591).
 
-Nutzbarmachung der Wasserkräfte
+Wasserrechtsgesetz
 
 721.80
 
@@ -1162,7 +1162,7 @@ Kraft seit 1. Jan. 2011 (AS 2010 5061; BBl 2009 1229 1255, 2010 351).
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 1bis Der Bundesrat unterbreitet der Bundesversammlung rechtzeitig
 einen Erlassentwurf für die Festlegung der Maximalhöhe des Wasserzinses für die Zeit nach dem 1. Januar 2020.70
@@ -1226,9 +1226,9 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 
-Nutzbarmachung der Wasserkräfte
-
 721.80
+
+Wasserrechtsgesetz
 
 4 Der Bundesrat wird die nähern Vorschriften für die Berechnung auf-
 
@@ -1304,7 +1304,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 f.
 
@@ -1385,7 +1385,7 @@ Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996 (AS 1997 991; BBl 1995 IV 991)
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 
-Nutzbarmachung der Wasserkräfte
+Wasserrechtsgesetz
 
 721.80
 
@@ -1448,7 +1448,7 @@ Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
 Art. 59
 H. Aufnahme in
@@ -1477,6 +1477,11 @@ angemeldete Rechte verwirkt seien, nicht verbunden werden.
 
 Verleihung hat in einem diskriminierungsfreien und transparenten
 Verfahren zu erfolgen.84
+3ter Für örtlich begrenzte Vorhaben mit wenigen eindeutig bestimm-
+
+baren Betroffenen und insgesamt nur geringen Auswirkungen ist ein
+vereinfachtes Verfahren vorzusehen. Verzichten die Kantone auf eine
+Veröffentlichung nach Absatz 2, so stellen sie sicher, dass die Betroffenen ihre Rechte trotzdem wahren können.85
 4 Der Bundesrat kann weitere Vorschriften über das Verfahren auf-
 
 stellen.
@@ -1487,9 +1492,26 @@ Gewässern
 1 Werden mehrere Kantone durch die Verleihung berührt, so ist das
 
 Verfahren in jedem nach dessen Vorschriften durchzuführen.
-2 Die Anstände, die hieraus entstehen, entscheidet das Departement.85
+2 Die Anstände, die hieraus entstehen, entscheidet das Departement.86
 
-Art. 6286
+84
+85
+86
+
+22
+
+Eingefügt durch Ziff. I 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Jul 2012
+(AS 2012 3229; BBl 2011 2901 3907).
+Eingefügt durch Anhang Ziff. II 6 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+
+Wasserrechtsgesetz
+
+721.80
+
+Art. 6287
 III. Bei Bundeskonzessionen
 1. Zuständigkeit
 
@@ -1499,31 +1521,11 @@ III. Bei Bundeskonzessionen
 Anlagen erforderlichen Pläne.
 2 Das Konzessionsverfahren richtet sich nach diesem Gesetz und sub-
 
-sidiär nach dem EntG87.
+sidiär nach dem EntG88.
+2bis Die
 
-84
-85
-86
-
-87
-
-22
-
-Eingefügt durch Ziff. I 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Jul 2012 (AS 2012
-3229; BBl 2011 2901 3907).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-Fassung gemäss Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-SR 711
-
-Nutzbarmachung der Wasserkräfte
-
-721.80
-
-2bis Die Konzession kann ohne Ausschreibung erteilt werden. Die
-Erteilung hat in einem diskriminierungsfreien und transparenten Verfahren zu erfolgen.88
+Konzession kann ohne Ausschreibung erteilt werden. Die
+Erteilung hat in einem diskriminierungsfreien und transparenten Verfahren zu erfolgen.89
 3 Mit der Konzession werden sämtliche nach Bundesrecht erforder-
 
 lichen Bewilligungen erteilt.
@@ -1532,7 +1534,7 @@ lichen Bewilligungen erteilt.
 Bewilligungen und Pläne sind nicht erforderlich. Das
 kantonale Recht ist zu berücksichtigen, soweit es den Konzessionär in
 der Erfüllung seiner Aufgaben nicht unverhältnismässig einschränkt.
-Art. 62a89
+Art. 62a90
 
 2. Ordentliches
 Verfahren
@@ -1540,7 +1542,7 @@ a. Einleitung
 
 Das Konzessionsgesuch ist mit den erforderlichen Unterlagen beim
 Bundesamt einzureichen. Dieses prüft die Unterlagen auf ihre Vollständigkeit und verlangt allenfalls Ergänzungen.
-Art. 62b90
+Art. 62b91
 
 b. Aussteckung
 
@@ -1552,30 +1554,21 @@ er Profile aufzustellen.
 2 Einwände gegen die Aussteckung oder die Aufstellung von Profilen
 
 sind sofort, jedenfalls aber vor Ablauf der Auflagefrist beim Bundesamt vorzubringen.
-Art. 62c91
-c. Anhörung,
-Publikation
-und Auflage
 
-1 Das Bundesamt übermittelt das Gesuch den betroffenen Kantonen
-
-und fordert sie auf, innerhalb von drei Monaten dazu Stellung zu nehmen. Es kann die Frist in begründeten Fällen ausnahmsweise verlängern.
-2 Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen
-
-Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
+87
 
 88
 89
-
 90
 
 91
 
-Eingefügt durch Ziff. I 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Jul 2012 (AS 2012
-3229; BBl 2011 2901 3907).
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Fassung gemäss Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
 BBl 1998 2591).
+SR 711
+Eingefügt durch Ziff. I 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Jul 2012
+(AS 2012 3229; BBl 2011 2901 3907).
 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
 BBl 1998 2591).
@@ -1587,25 +1580,36 @@ BBl 1998 2591).
 
 721.80
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
 
+Art. 62c92
+c. Anhörung,
+Publikation
+und Auflage
+
+1 Das Bundesamt übermittelt das Gesuch den betroffenen Kantonen
+
+und fordert sie auf, innerhalb von drei Monaten dazu Stellung zu nehmen. Es kann die Frist in begründeten Fällen ausnahmsweise verlängern.
+2 Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen
+
+Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
 3 Die öffentliche Auflage hat den Enteignungsbann nach den Arti-
 
-keln 42–44 EntG92 zur Folge.
-Art. 62d93
+keln 42–44 EntG93 zur Folge.
+Art. 62d94
 d. Persönliche
 Anzeige
 
 Spätestens mit der öffentlichen Auflage des Gesuchs muss der Konzessionsbewerber den Entschädigungsberechtigten nach Artikel 31
-EntG94 eine persönliche Anzeige über die zu enteignenden Rechte
+EntG95 eine persönliche Anzeige über die zu enteignenden Rechte
 zustellen.
-Art. 62e95
+Art. 62e96
 
 e. Einsprache
 
 1 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember
 
-196896 über das Verwaltungsverfahren oder des EntG97 Partei ist, kann
+196897 über das Verwaltungsverfahren oder des EntG98 Partei ist, kann
 während der Auflagefrist beim Bundesamt Einsprache erheben. Wer
 keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2 Innerhalb der Auflagefrist sind auch sämtliche enteignungsrechtli-
@@ -1615,53 +1619,51 @@ geltend zu machen. Nachträgliche Einsprachen und Begehren nach den
 Artikeln 39–41 EntG sind beim Bundesamt einzureichen.
 3 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
-Art. 62f98
+92
+
+93
+94
+
+95
+96
+
+97
+98
+
+24
+
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 172.021
+SR 711
+
+721.80
+
+Wasserrechtsgesetz
+
+Art. 62f99
 f. Bereinigung
 in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach
 Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 199799.
-Art. 62g100
+vom 21. März 1997100.
+Art. 62g101
 
 3. Entscheid
 
-92
-93
-
 Mit der Erteilung der Konzession entscheidet das Departement gleichzeitig auch über die enteignungsrechtlichen Einsprachen.
+Art. 62h102
 
-SR 711
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-94
-SR 711
-95
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-96
-SR 172.021
-97
-SR 711
-98
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-99
-SR 172.010
-100 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-
-24
-
-Nutzbarmachung der Wasserkräfte
-
-721.80
-
-Art. 62h101
 4. Vereinfachtes
 Verfahren
 
@@ -1691,14 +1693,34 @@ nicht publiziert und nicht öffentlich aufgelegt. Das Bundesamt unterbreitet die
 4 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren.
 
 Im Zweifelsfall wird dieses durchgeführt.
-Art. 62i102
+
+99
+
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+100 SR 172.010
+101 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+102 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+25
+
+721.80
+
+Wasserbau und Wasserwirtschaft
+
+Art. 62i103
 5. Schätzungsverfahren;
 vorzeitige
 Besitzeinweisung
 
 1 Nach Abschluss des Konzessionsverfahrens wird, soweit erforderlich,
 
-das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG103
+das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG104
 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
 2 Das Bundesamt übermittelt dem Präsidenten der Schätzungskommis-
 
@@ -1708,24 +1730,7 @@ sion die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und di
 vollstreckbaren Konzessionsentscheid die vorzeitige Besitzeinweisung
 bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im Übrigen
 gilt Artikel 76 EntG.
-
-101
-
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-102 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-103 SR 711
-
-25
-
-721.80
-
-Öffentliche Werke
-
-Art. 62k104
+Art. 62k105
 6. Mitwirkung
 der Kantone
 
@@ -1739,7 +1744,7 @@ ligung des betroffenen Kantons vor, so kann das Departement den
 Standort für ein Zwischenlager bezeichnen und dessen Nutzung mit
 Bedingungen und Auflagen verbinden. Es gelten die Verfahrensbestimmungen dieses Gesetzes. Der Kanton bezeichnet innerhalb von
 fünf Jahren die Standorte für die Entsorgung des Materials.
-Art. 63105
+Art. 63106
 K. Ende der
 Konzession
 I. Durch Rückkauf
@@ -1752,14 +1757,32 @@ der Konzession das Recht zum Rückkauf vorbehalten.
 sionsdauer erfolgen; er ist mindestens fünf Jahre zum voraus anzukündigen.
 3 Sofern die Konzession und das darin vorbehaltene kantonale Recht
 
-nichts anderes bestimmen, gehen die Anlagen nach Artikel 67 Absatz 1 beim Rückkauf gegen volle Entschädigung auf das verfügungsberechtigte Gemeinwesen über.
+nichts anderes bestimmen, gehen die Anlagen nach Artikel 67 Ab103
+
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+104 SR 711
+105 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+106 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+
+26
+
+721.80
+
+Wasserrechtsgesetz
+
+satz 1 beim Rückkauf gegen volle Entschädigung auf das verfügungsberechtigte Gemeinwesen über.
 4 Artikel 67 Absatz 4 ist sinngemäss anwendbar.
 
 Art. 64
 II. Durch
 Erlöschung
 
-Die Konzession erlischt ohne weiteres:106
+Die Konzession erlischt ohne weiteres:107
 a.
 
 durch Ablauf ihrer Dauer;
@@ -1768,31 +1791,12 @@ b.
 
 durch ausdrücklichen Verzicht.
 
-Art. 65107
+Art. 65108
 III. Durch
 Verwirkung
 
-104
-
 Die Konzession kann durch die Verleihungsbehörde als verwirkt
 erklärt werden:
-
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-105 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-106 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-107 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-
-26
-
-Nutzbarmachung der Wasserkräfte
-
-721.80
-
 a.
 
 wenn der Konzessionär die ihm durch die Konzession auferlegten Fristen, namentlich für den Finanzausweis, den Bau und
@@ -1809,7 +1813,7 @@ c.
 wenn der Konzessionär wichtige Pflichten trotz Mahnung
 gröblich verletzt.
 
-Art. 66108
+Art. 66109
 IV. Folgen der
 Erlöschung
 1. Im
@@ -1819,7 +1823,7 @@ Sofern die Konzession nichts anderes bestimmt, ist der Konzessionär,
 dessen Anlagen nach Ablauf oder Hinfall der Konzession nicht weiter
 benutzt werden, verpflichtet, die Sicherungsarbeiten vorzunehmen, die
 durch das Eingehen des Werkes nötig werden.
-Art. 67109
+Art. 67110
 
 2. Infolge Heim- 1 Beim Heimfall der Werke ist, sofern die Konzession nichts anderes
 falls
@@ -1832,8 +1836,25 @@ a.
 die auf öffentlichem oder privatem Boden errichteten Anlagen
 zum Stauen oder Fassen, Zu- oder Ableiten des Wassers, die
 Wassermotoren mit den Gebäuden, in denen sie sich befinden,
-und den zum Betriebe des Wasserwerks dienenden Boden unentgeltlich an sich zu ziehen;
 
+107
+
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+108 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+109 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+110 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+
+27
+
+721.80
+
+Wasserbau und Wasserwirtschaft
+
+und den zum Betriebe des Wasserwerks dienenden Boden unentgeltlich an sich zu ziehen;
 b.
 
 Anlagen zum Erzeugen und Fortleiten elektrischer Energie gegen eine billige Entschädigung zu übernehmen.
@@ -1851,19 +1872,6 @@ fall dem Konzessionär vergütet, sofern er die Modernisierung oder
 Erweiterung in Absprache mit dem heimfallberechtigten Gemeinwesen
 vorgenommen hat. Die Vergütung entspricht höchstens dem Restwert
 der Investition bei branchenüblicher Abschreibung unter Berücksichtigung der Veränderung des Geldwertes.
-108
-
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-109 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-
-27
-
-721.80
-
-Öffentliche Werke
-
 5 Das heimfallberechtigte Gemeinwesen kann den Wert des Heimfall-
 
 rechts mit Zustimmung des Konzessionärs als Beteiligungsquote in das
@@ -1884,56 +1892,55 @@ Kanton zur Gewinnung der Wasserkraft beiträgt.
 2 Können sich die Kantone über die weitere Benutzung und den Anteil
 
 jedes Kantons daran nicht einigen, so entscheidet das Departement
-(Art. 6).110
-Art. 69111
+(Art. 6).111
+Art. 69112
 3. Infolge
 Ablaufs,
 Verwirkung
 oder Verzichts
+
+111
 
 1 Findet die Konzession ihr Ende durch Ablauf ohne Heimfall oder
 
 durch Verwirkung oder Verzicht, so bleiben mangels anderer Vorschrift der Konzession die auf privatem Boden errichteten Anlagen
 ihrem bisherigen Eigentümer, während die auf öffentlichem Boden
 stehenden Anlagen an das verleihungsberechtigte Gemeinwesen übergehen.
+
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+112 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+
+28
+
+Wasserrechtsgesetz
+
+721.80
+
 2 Sollten die Anlagen auf öffentlichem Boden weiter benutzt werden,
 
 so hat das Gemeinwesen dem Konzessionär eine nach billiger Erwägung aller Umstände zu bemessende Vergütung zu leisten.
 3 Bei Verwirkung oder Verzicht bleibt dem Gemeinwesen das Recht
 
 vorbehalten, das Werk nach Massgabe der Vorschriften der Konzession über Rückkauf oder Heimfall zu erwerben, unter Berücksichtigung der vorzeitigen Geltendmachung dieser Rechte.
-Art. 69a112
+Art. 69a113
 V. Umbaumassnahmen
 vor Ablauf der
 Konzession
-
-110
 
 In den letzten zehn Jahren vor Ablauf der Konzession hat der Konzessionär gegen volle Schadloshaltung alle Umbaumassnahmen, insbesondere solche zur Modernisierung und Erweiterung der Anlage,
 durchzuführen, die von der Verleihungs- oder Genehmigungsbehörde
 im Hinblick auf den Übergang des Werkes an einen anderen Betreiber
 verlangt werden.
+Art. 70114
 
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-111 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-112 Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-
-28
-
-Nutzbarmachung der Wasserkräfte
-
-721.80
-
-Art. 70113
 L. Streitigkeiten
 I. Zwischen
 Nutzungsberechtigten
 
 Entsteht zwischen dem Konzessionär und andern Nutzungsberechtigten Streit über den Umfang ihrer Nutzungsrechte, so entscheiden darüber die Gerichte.
-Art. 71114
+Art. 71115
 
 1 Entsteht zwischen dem Konzessionär und der Verleihungsbehörde
 II. Zwischen
@@ -1945,7 +1952,24 @@ nichts anderes bestimmt, in erster Instanz die zuständige kantonale
 Gerichtsbehörde und in zweiter das Bundesgericht.
 2 Ist die Konzession von mehreren Kantonen, vom Bundesrat oder
 
-vom Departement erteilt worden, so erlässt das Departement im Streitfall eine Verfügung. Gegen diese kann nach den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.115
+vom Departement erteilt worden, so erlässt das Departement im Streitfall eine Verfügung. Gegen diese kann nach den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.116
+
+113
+
+Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+114 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+115 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+116 Fassung gemäss Anhang Ziff. 67 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+29
+
+721.80
+
+Wasserbau und Wasserwirtschaft
 
 Vierter Abschnitt:
 Ausführungs- und Übergangsbestimmungen
@@ -1960,49 +1984,23 @@ er erlässt alle dazu erforderlichen eidgenössischen Ausführungsbestimmungen.
 2 Er bezeichnet auf dem Wege der Verordnung die Bestimmungen des
 
 Gesetzes, die auf kleinere Wasserwerke keine Anwendung finden.
-3
+3 …117
 
-…116
-
-Art. 73117
+Art. 73118
 II. Wasserwirtschaftskommission
-
-113
-114
-115
-116
-117
 
 Das Departement ernennt zur Vorbereitung und Begutachtung von
 Fragen und Geschäften aus dem Gebiet der Wasserwirtschaft eine
 Kommission; deren Befugnisse und Organisation sind durch Verordnung zu bestimmen.
-
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-Fassung gemäss Anhang Ziff. 67 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 67 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Anh. Ziff. II 4 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187; BBl 2001 3845).
-
-29
-
-721.80
-
-Öffentliche Werke
-
 Art. 74
+
 B. Übergangsbestimmungen
 I. Rückwirkende
 Kraft
 
 1 Die Artikel 7a, 8, 9 und 12–16 sowie der zweite Abschnitt gelten für
 
-alle bestehenden Wasserrechte.118
+alle bestehenden Wasserrechte.119
 2 Vom dritten Abschnitte gelten für die vor dem 25. Oktober 1908
 
 begründeten Wasserrechte nur die Bestimmungen über die Störung
@@ -2010,15 +2008,34 @@ eines Wasserwerkes durch öffentliche Bauten (Art. 44), über das Enteignungsrec
 Wasserwerkes nach diesem Zeitpunkt neue Wasserkräfte verliehen
 worden sind oder noch verliehen werden, so gilt bezüglich der für
 diese neuen Wasserkräfte zu entrichtenden wiederkehrenden Leistungen ebenfalls das gegenwärtige Gesetz.
-3 …119
-3bis Artikel 49 Absatz 1 gilt, soweit keine wohlerworbenen Rechte verletzt werden.120
+3 …120
+3bis Artikel 49 Absatz 1 gilt, soweit keine wohlerworbenen Rechte verletzt werden.121
+
+117
+
+Aufgehoben durch Anhang Ziff. 67 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+118 Fassung gemäss Anh. Ziff. II 4 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187; BBl 2001 3845).
+119 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+120 Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996, mit Wirkung seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+
+30
+
+721.80
+
+Wasserrechtsgesetz
+
 4 Artikel
 
 50 findet nicht Anwendung auf Wasserrechte, die vom
 25. Oktober 1908 an bis zum Inkrafttreten dieses Gesetzes gegeben
 worden sind.
 
-5 …121
+5 …122
 
 Art. 75
 II. Ausführungsmassnahmen
@@ -2034,25 +2051,7 @@ Wasserrechtsverzeichnis für ihr Gebiet anzulegen.
 ermitteln, mit dem die Wirkung verbunden werden kann, dass nicht
 angemeldete Rechte untergehen oder als nicht bestehend vermutet
 werden.
-
-118
-
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-119 Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996, mit Wirkung seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-120 Eingefügt durch Ziff. I des BG vom 8. Okt. 1976 (AS 1977 171; BBl 1975 II 2138).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-121 Gegenstandslose UeB.
-
-30
-
-Nutzbarmachung der Wasserkräfte
-
-721.80
-
-Art. 75a122
+Art. 75a123
 III. Übergangsbestimmungen
 zur Änderung
 vom 18. Juni
@@ -2070,14 +2069,18 @@ hängige Beschwerden.
 
 Art. 76
 Der Bundesrat setzt den Beginn der Wirksamkeit dieses Gesetzes fest.
-Datum des Inkrafttretens: 1. Januar 1918123
+Datum des Inkrafttretens: 1. Januar 1918124
 
-122
+121
 
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1976 (AS 1977 171; BBl 1975 II 2138).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+122 Gegenstandslose UeB.
+123 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
 BBl 1998 2591).
-123 BRB vom 20. April 1917
+124 BRB vom 20. April 1917
 
 31
 
@@ -2085,4 +2088,4 @@ BBl 1998 2591).
 
 32
 
-Öffentliche Werke
+Wasserbau und Wasserwirtschaft
