@@ -4,22 +4,22 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2016-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20161005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20161005-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.916.113.1
 
-Übersetzung1
+Übersetzung
 
 Internationales Zucker-Übereinkommen von 1992
 Abgeschlossen in Genf am 20. März 1992
-Von der Bundesversammlung genehmigt am 28. September 19932
+Von der Bundesversammlung genehmigt am 28. September 19931
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 5. Oktober 2016)
+(Stand am 1. Januar 2018)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -68,11 +68,15 @@ Im Sinne dieses Übereinkommens bedeutet
 
 «Mitglied» eine Vertragspartei dieses Übereinkommens;
 
+4.
+
+«Besondere Abstimmung» eine Abstimmung, für die eine Mehrheit von
+mindestens zwei Dritteln der von den anwesenden und abstimmenden Mitgliedern abgegebenen Stimmen erforderlich ist, vorausgesetzt, dass die Zahl
+der auf diese Weise abgegebenen Stimmen mindestens zwei Dritteln der
+Zahl der anwesenden und abstimmenden Mitglieder entspricht;
+
 AS 1994 1804; BBl 1993 II 365
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1994 1803
 
 1
@@ -80,13 +84,6 @@ AS 1994 1803
 0.916.113.1
 
 Landwirtschaftliche Produktion
-
-4.
-
-«Besondere Abstimmung» eine Abstimmung, für die eine Mehrheit von
-mindestens zwei Dritteln der von den anwesenden und abstimmenden Mitgliedern abgegebenen Stimmen erforderlich ist, vorausgesetzt, dass die Zahl
-der auf diese Weise abgegebenen Stimmen mindestens zwei Dritteln der
-Zahl der anwesenden und abstimmenden Mitglieder entspricht;
 
 5.
 
@@ -126,21 +123,11 @@ Art. 3
 Fortführung, Sitz und Aufbau der Internationalen ZuckerOrganisation
 
 1. Die Internationale Zucker-Organisation, die aufgrund des Zucker-Übereinkommens von 1968 errichtet und aufgrund der Internationalen Zucker-Übereinkommen
-von 1973, 1977, 1984 und 19873 fortgeführt wurde, bleibt zur Anwendung dieses
+von 1973, 1977, 1984 und 19872 fortgeführt wurde, bleibt zur Anwendung dieses
 Übereinkommens und zur Überwachung seiner Durchführung mit den in diesem
 Übereinkommen genannten Bestimmungen über Mitgliedschaft, Befugnisse und
 Aufgaben weiterhin tätig.
 2. Die Organisation hat ihren Sitz in London, sofern der Rat durch besondere Abstimmung nichts anderes beschliesst.
-3
-
-2
-
-AS 1991 454
-
-Internationales Zucker-Übereinkommen von 1992
-
-0.916.113.1
-
 3. Die Organisation übt ihre Tätigkeit durch den Internationalen Zuckerrat, ihren
 Exekutivausschuss sowie ihren Exekutivdirektor und ihr Personal aus.
 Art. 4
@@ -148,7 +135,17 @@ Art. 4
 Mitgliedschaft in der Organisation
 
 Jede Vertragspartei ist Einzelmitglied der Organisation.
+2
+
+2
+
+AS 1991 454
+
+Internationales Zucker-Übereinkommen von 1992
+
 Art. 5
+
+0.916.113.1
 
 Mitgliedschaft zwischenstaatlicher Organisationen
 
@@ -185,11 +182,6 @@ Beamten nicht Staatsangehörige des Gastlandes sind, sowie
 b)
 
 für die Guthaben, Einkünfte und sonstigen Vermögenswerte der Organisation.
-3
-
-0.916.113.1
-
-Landwirtschaftliche Produktion
 
 6. Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes
 die schriftliche Zusicherung zu erwirken,
@@ -198,7 +190,12 @@ a)
 dass es so bald wie möglich mit der Organisation ein Abkommen gemäss
 Absatz 4 abschliesst und
 
+3
+
+0.916.113.1
 b)
+
+Landwirtschaftliche Produktion
 
 dass es bis zum Abschluss eines solchen Abkommens die in Absatz 5 genannten Befreiungen gewährt.
 
@@ -221,7 +218,7 @@ Befugnisse und Aufgaben des Rates
 
 1. Der Rat übt alle Befugnisse aus und übernimmt oder veranlasst die Wahrnehmung aller Aufgaben, die zur Durchführung der Bestimmungen dieses Übereinkommens und zur Vornahme der Liquidation des aufgrund von Artikel 49 des Internationalen Zucker-Übereinkommens von 1977 eingerichteten Fonds zur Bestandesfinanzierung erforderlich sind, so wie sie der Rat nach dem Übereinkommen von
 1977 dem Rat nach dem Internationalen Zucker-Übereinkommen von 1984 und dem
-Internationalen Zucker-Übereinkommen von 19874 aufgrund von Artikel 8 Absatz 1
+Internationalen Zucker-Übereinkommen von 19873 aufgrund von Artikel 8 Absatz 1
 des letztgenannten Übereinkommens übertragen hat.
 2. Der Rat beschliesst durch besondere Abstimmung die zur Durchführung dieses
 Übereinkommens notwendigen und mit diesem in Einklang stehenden Vorschriften
@@ -231,7 +228,13 @@ ohne Sitzung entscheiden kann.
 3. Der Rat führt die Unterlagen, die zur Wahrnehmung seiner Aufgaben nach diesem Übereinkommen erforderlich sind, sowie alle sonstigen Unterlagen, die er für
 zweckdienlich hält.
 4. Der Rat veröffentlicht einen Jahresbericht sowie weitere sachdienliche Informationen.
-4
+Art. 9
+
+Präsident und Vizepräsident des Rates
+
+1. Der Rat wählt für jedes Jahr aus der Mitte der Delegierten einen Präsidenten und
+einen Vizepräsidenten, die wieder gewählt werden können und nicht von der Organisation besoldet werden.
+3
 
 4
 
@@ -239,14 +242,8 @@ zweckdienlich hält.
 
 Internationales Zucker-Übereinkommen von 1992
 
-Art. 9
-
 0.916.113.1
 
-Präsident und Vizepräsident des Rates
-
-1. Der Rat wählt für jedes Jahr aus der Mitte der Delegierten einen Präsidenten und
-einen Vizepräsidenten, die wieder gewählt werden können und nicht von der Organisation besoldet werden.
 2. In Abwesenheit des Präsidenten übernimmt der Vizepräsident die Amtsführung.
 Bei vorübergehender Abwesenheit des Präsidenten und des Vizepräsidenten oder bei
 ständiger Abwesenheit von einem oder beider kann der Rat aus der Mitte der Delegierten neue Vorstandsmitglieder wählen, die ihr Amt je nach Bedarf vorübergehend
@@ -290,13 +287,7 @@ Stimmen
 Stimmrecht entzogen, werden seine Stimmen auf die übrigen Mitglieder verteilt, und
 zwar entsprechend deren nach Artikel 25 festgelegten Anteilen. Dasselbe Verfahren
 gilt, wenn das Mitglied sein Stimmrecht wiedererlangt, wobei es dann in die Verteilung einbezogen wird.
-
-5
-
-0.916.113.1
 Art. 12
-
-Landwirtschaftliche Produktion
 
 Abstimmungsverfahren des Rates
 
@@ -305,6 +296,12 @@ zustehenden Stimmen abzugeben. Es kann seine Stimmen nicht teilen.
 2. Durch schriftliche Notifikation an den Präsidenten des Rates kann jedes Mitglied
 ein anderes Mitglied ermächtigen, auf einer Sitzung oder auf Sitzungen des Rates
 seine Interessen zu vertreten und seine Stimmen abzugeben. Eine Kopie dieser
+5
+
+0.916.113.1
+
+Landwirtschaftliche Produktion
+
 Ermächtigung wird von einem Vollmachtenprüfungsausschuss geprüft, der gegebenenfalls nach den Verfahrensregeln des Rates eingesetzt wird.
 3. Ein Mitglied, das von einem anderen Mitglied ermächtigt worden ist, die Stimmen des ermächtigenden Mitglieds nach Artikel 11 abzugeben, gibt diese im Rahmen der Ermächtigung und gemäss Absatz 2 dieses Artikels ab.
 Art. 13
@@ -331,14 +328,7 @@ in Betracht kommenden Sonderorganisationen der Vereinten Nationen und zwischenst
 und seine Arbeitsprogramme.
 3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Zuckererzeugern, -händlern und
 -verarbeitern zu unterhalten.
-
-6
-
-Internationales Zucker-Übereinkommen von 1992
-
 Art. 15
-
-0.916.113.1
 
 Verhältnis zum Gemeinsamen Fonds für Rohstoffe
 
@@ -347,7 +337,14 @@ Verhältnis zum Gemeinsamen Fonds für Rohstoffe
 Organisation weder als ausführendes Organ auf, noch haftet sie finanziell für Zusicherungen einzelner Mitglieder oder anderer Stellen. Kein Mitglied ist kraft seiner
 Organisationsmitgliedschaft für Darlehens- oder Kreditverbindlichkeiten anderer
 Mitglieder oder Stellen in Verbindung mit solchen Vorhaben haftbar.
+
+6
+
+Internationales Zucker-Übereinkommen von 1992
+
 Art. 16
+
+0.916.113.1
 
 Zulassung von Beobachtern
 
@@ -380,12 +377,6 @@ berufen werden möchten, können die vakanten Ausschusssitze mit Mitgliedern
 besetzt werden, die den jeweils nächstkleineren Finanzbeitrag leisten bzw. mit
 Mitgliedern, die sich der Wahl stellen. Nach Benennung dieser zehn Exekutivausschussmitglieder werden aus der Mitte der verbleibenden Ratsmitglieder weitere
 acht Ausschussmitglieder gewählt.
-7
-
-0.916.113.1
-
-Landwirtschaftliche Produktion
-
 3. Die Wahl der zusätzlichen acht Mitglieder erfolgt jährlich mit den Stimmen
 gemäss Artikel 11 und Artikel 25. Die gemäss den Absätzen 1 und 2 dieses Artikels
 bestellten Exekutivausschussmitglieder sind bei dieser Wahl nicht stimmberechtigt.
@@ -394,6 +385,12 @@ gemäss Artikel 26 seinen Beitrag entrichtet hat.
 5. Jedes Exekutivausschussmitglied benennt einen Vertreter und gegebenenfalls
 zusätzlich einen oder mehrere Stellvertreter und Berater. Ferner können alle Ratsmitglieder an den Sitzungen des Exekutivausschusses als Beobachter teilnehmen
 und geniessen Rederecht.
+7
+
+0.916.113.1
+
+Landwirtschaftliche Produktion
+
 6. Der Exekutivausschuss wählt aus seiner Mitte einen Präsidenten und einen Vizepräsidenten für jeweils ein Jahr. Der Präsident ist nicht stimmberechtigt; Wiederwahl ist zulässig. Bei Abwesenheit des Präsidenten übernimmt der Vizepräsident die
 Amtsführung.
 7. Der Exekutivausschuss tritt in der Regel dreimal jährlich zusammen.
@@ -423,19 +420,19 @@ durch Neuwahl ersetzt. Jedes Mitglied, das seine Stimme für das nicht mehr der
 Organisation angehörende Ausschussmitglied abgegeben oder diesem übertragen hat
 und nicht für das zur Besetzung der freien Stelle gewählte Mitglied stimmt, kann
 seine Stimme einem anderen Mitglied des Ausschusses übertragen.
-
-8
-
-Internationales Zucker-Übereinkommen von 1992
-
-0.916.113.1
-
 5. Unter besonderen Umständen kann ein Mitglied nach Konsultierung des Exekutivausschussmitglieds, dem es seine Stimme gegeben oder gemäss diesem Artikel
 übertragen hat, diesem Mitglied für die übrige Zeit des Jahres seine Stimmen entziehen. Es kann diese Stimmen einem anderen Exekutivausschussmitglied übertragen,
 dem es sie jedoch für die restliche Zeit des Jahres nicht mehr entziehen kann. Das
 Exekutivausschussmitglied, dem die Stimmen entzogen worden sind, behält für die
 restliche Zeit des betreffenden Jahres seinen Sitz im Exekutivausschuss. Massnahmen aufgrund dieses Absatzes werden wirksam, sobald der Präsident des Exekutivausschusses davon schriftlich unterrichtet worden ist.
+
+8
+
+Internationales Zucker-Übereinkommen von 1992
+
 Art. 20
+
+0.916.113.1
 
 Übertragung von Befugnissen durch den Rat
 auf den Exekutivausschuss
@@ -484,12 +481,6 @@ Beschlussfähigkeit des Exekutivausschusses
 Der Exekutivausschuss ist auf allen Sitzungen beschlussfähig, wenn die Mehrheit
 der Mitglieder des Ausschusses anwesend ist; jedoch müssen diese Mitglieder mindestens zwei Drittel der Gesamtstimmen aller Mitglieder des Ausschusses innehaben.
 
-9
-
-0.916.113.1
-
-Landwirtschaftliche Produktion
-
 Kapitel VI
 Exekutivdirektor und Personal
 Art. 23
@@ -497,6 +488,13 @@ Art. 23
 Exekutivdirektor und Personal
 
 1. Der Rat ernennt den Exekutivdirektor durch besondere Abstimmung. Die Anstellungsbedingungen für den Exekutivdirektor werden vom Rat festgelegt.
+
+9
+
+0.916.113.1
+
+Landwirtschaftliche Produktion
+
 2. Der Exekutivdirektor ist der oberste Verwaltungsbeamte der Organisation; er ist
 für die Erfüllung aller Aufgaben verantwortlich, die ihm bei der Durchführung dieses Übereinkommens zufallen.
 3. Der Rat ernennt nach Konsultierung des Exekutivdirektors zu noch von ihm festzulegenden Bedingungen durch besondere Abstimmung die Führungskräfte.
@@ -527,26 +525,23 @@ Mitgliedern getragen.
 dieses Mitglied auffordern, die Kosten selbst zu übernehmen.
 3. Zur Anwendung dieses Übereinkommens wird eine geeignete Rechnungslegung
 geführt.
-
-10
-
-Internationales Zucker-Übereinkommen von 1992
-
 Art. 25
-
-0.916.113.1
 
 Genehmigung des Verwaltungsbudgets und die Mitgliedsbeiträge
 
 1. Für die Zwecke dieses Artikels verfügen die Mitglieder über 2000 Stimmen.
 2. a)
+b)
+
+10
 
 Jedes Mitglied verfügt über die im Anhang aufgeführte Stimmenzahl, die
 nach Massgabe von Buchstabe d dieses Artikels angepasst wird.
-
-b)
-
 Kein Mitglied verfügt über weniger als sechs Stimmen.
+
+Internationales Zucker-Übereinkommen von 1992
+
+0.916.113.1
 
 c)
 
@@ -585,12 +580,7 @@ b)
 Ab dem zweiten Jahr des Inkrafttretens dieses Übereinkommens werden die
 Stimmen jedes Mitglieds alljährlich entsprechend der Veränderung ihres Anteils an der Gesamtmenge aller Mitglieder gegenüber dem jeweiligen Vorjahresanteil angepasst.
 
-11
-
-0.916.113.1
 c)
-
-Landwirtschaftliche Produktion
 
 Für Mitglieder mit nur sechs Stimmen erfolgt erst dann eine Anpassung gemäss Buchstabe b, wenn ihr Anteil an der Gesamtmenge aller Mitglieder
 0,3 Prozent übersteigt.
@@ -599,6 +589,12 @@ Für Mitglieder mit nur sechs Stimmen erfolgt erst dann eine Anpassung gemäss B
 3 angepassten Anhangs bestimmt. Sind die beitretenden Mitglieder nicht im Anhang
 dieses Übereinkommens aufgeführt, so bestimmt der Rat die ihnen zustehenden
 Stimmen. Haben die nicht im Anhang aufgeführten neu beitretenden Mitglieder die
+11
+
+0.916.113.1
+
+Landwirtschaftliche Produktion
+
 ihnen vom Rat zugestandene Stimmenzahl angenommen, werden die Stimmen der
 Mitglieder so neu berechnet, dass die Gesamtstimmenzahl von 2000 Stimmen erhalten bleibt.
 5. Bei Ausscheiden eines Mitglieds werden seine Stimmen auf die verbleibenden
@@ -608,7 +604,7 @@ umgelegt, dass die Gesamtstimmenzahl von 2000 erhalten bleibt.
 a)
 
 Die folgenden Bestimmungen gelten nur für Mitglieder des Internationalen
-Zucker-Übereinkommens von 19875 in der Fassung vom 31. Dezember 1992
+Zucker-Übereinkommens von 19874 in der Fassung vom 31. Dezember 1992
 und sind auf die beiden ersten Kalenderjahre nach dem Inkrafttreten dieses
 Übereinkommens, also bis zum 31. Dezember 1994 beschränkt.
 
@@ -636,15 +632,9 @@ durch Multiplikation des Beitrags je Stimme mit der Anzahl der Stimmen, über di
 das betreffende Mitglied nach Massgabe dieses Artikels verfügt und die sich wie
 folgt ergibt:
 
-5
+4
 
 12
-
-[AS 1991 454]
-
-Internationales Zucker-Übereinkommen von 1992
-
-0.916.113.1
 
 a)
 
@@ -655,6 +645,12 @@ b)
 für die Länder, die nach der Verabschiedung des Verwaltungsbudgets Mitglieder werden, gilt die Stimmenzahl, die ihnen mit Erlangung der Mitgliedschaft zugeteilt wird, wobei für die Berechnung des Beitrags lediglich der
 Rest der Laufzeit des oder der Verwaltungsbudgets berücksichtigt wird; die
 für die übrigen Mitglieder festgesetzten Beträge bleiben davon unberührt.
+
+[AS 1991 454]
+
+Internationales Zucker-Übereinkommen von 1992
+
+0.916.113.1
 
 10. Tritt dieses Übereinkommen mehr als acht Monate vor Beginn des ersten vollen
 Anwendungsjahres in Kraft, so verabschiedet der Rat auf seiner ersten Tagung ein
@@ -680,13 +676,13 @@ Art. 27
 Prüfung und Veröffentlichung der Rechnungslegung
 
 Nach Abschluss jedes Jahres wird dem Rat so bald wie möglich eine von einem
-unabhängigen Bücherrevisor geprüfte Aufstellung über die Einnahmen und Ausga13
+unabhängigen Bücherrevisor geprüfte Aufstellung über die Einnahmen und Ausgaben der Organisation während des betreffenden Jahres zur Genehmigung und Veröffentlichung vorgelegt.
+
+13
 
 0.916.113.1
 
 Landwirtschaftliche Produktion
-
-ben der Organisation während des betreffenden Jahres zur Genehmigung und Veröffentlichung vorgelegt.
 
 Kapitel VIII
 Allgemeine Verpflichtungen der Mitglieder
@@ -728,17 +724,17 @@ Informationen und Studien
 und Einfuhren, Verbrauch und Vorräte von Zucker – einschliesslich Roh- und raffiniertem Zucker, soweit zweckdienlich – und anderen Süssstoffen sowie die Besteuerung von Zucker und anderen Süssstoffen.
 2. Die Mitglieder verpflichten sich, innerhalb der in der Geschäftsordnung vorgeschriebenen Frist alle darin gegebenenfalls aufgeführten verfügbaren statistischen
 Angaben und Informationen vorzulegen, die für die Tätigkeit der Organisation nach
-diesem Übereinkommen als notwendig erachtet werden. Erforderlichenfalls verwen14
-
-Internationales Zucker-Übereinkommen von 1992
-
-0.916.113.1
-
-det die Organisation auch Informationen, die sie aus anderen Quellen erhält. Die
+diesem Übereinkommen als notwendig erachtet werden. Erforderlichenfalls verwendet die Organisation auch Informationen, die sie aus anderen Quellen erhält. Die
 Organisation veröffentlicht keine Informationen, die dazu geeignet sein können, die
 Massnahmen von Personen oder Gesellschaften, die Zucker erzeugen, verarbeiten
 oder vermarkten, offenzulegen.
+14
+
+Internationales Zucker-Übereinkommen von 1992
+
 Art. 33
+
+0.916.113.1
 
 Marktevaluierung, Verbrauch und Statistik
 
@@ -781,12 +777,6 @@ Entwicklung in der Zuckerwirtschaft als auch die Verbreitung ihrer Ergebnisse
 unterstützen. Hierzu kann der Rat mit internationalen Organisationen und Forschungseinrichtungen zusammenarbeiten, ohne dabei jedoch weitere finanzielle
 Verpflichtungen einzugehen.
 
-15
-
-0.916.113.1
-
-Landwirtschaftliche Produktion
-
 Kapitel XI
 Vorbereitung eines neuen Übereinkommens
 Art. 35
@@ -795,6 +785,13 @@ Vorbereitung eines neuen Übereinkommens
 
 1. Der Rat kann die Grundlagen und den Rahmen für ein neues Zucker-Übereinkommen und gegebenenfalls ein Übereinkommen mit wirtschaftlichen Bestimmungen prüfen und den Mitgliedern darüber Bericht erstatten sowie Empfehlungen
 unterbreiten, die er für angezeigt hält.
+
+15
+
+0.916.113.1
+
+Landwirtschaftliche Produktion
+
 2. Der Rat kann, sobald er dies für angezeigt hält, den Generalsekretär der
 UNCTAD auffordern, eine Verhandlungskonferenz einzuberufen.
 
@@ -833,12 +830,6 @@ vorläufig anwenden will, entweder wenn es nach Artikel 40 in Kraft tritt oder �
 wenn es bereits in Kraft getreten ist – von einem bestimmten Zeitpunkt an.
 2. Eine Regierung, die nach Absatz 1 mitgeteilt hat, dass sie dieses Übereinkommen
 entweder ab dem Inkrafttreten oder – wenn es bereits in Kraft getreten ist – von
-16
-
-Internationales Zucker-Übereinkommen von 1992
-
-0.916.113.1
-
 einem bestimmten Zeitpunkt an anwenden wird, ist von diesem Zeitpunkt an so
 lange vorläufiges Mitglied, bis sie ihre Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde hinterlegt und somit Mitglied wird.
 Art. 40
@@ -847,6 +838,13 @@ Inkrafttreten
 
 1. Dieses Übereinkommen tritt endgültig am 1. Januar 1993 oder zu einem späteren
 Zeitpunkt in Kraft, sobald Regierungen, die 60 Prozent der Stimmen gemäss der im
+
+16
+
+Internationales Zucker-Übereinkommen von 1992
+
+0.916.113.1
+
 Anhang zu diesem Übereinkommen festgesetzten Verteilung auf sich vereinen, ihre
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt haben.
 2. Ist dieses Übereinkommen nicht am 1. Januar 1993 nach Absatz 1 in Kraft getreten, so tritt es vorläufig in Kraft, sobald Regierungen, die die erforderlichen Prozentsätze nach Absatz 1 auf sich vereinen, ihre Ratifikations-, Annahme- oder Genehmigungsurkunde oder ihre Notifikation der vorläufigen Anwendung hinterlegt haben.
@@ -874,12 +872,6 @@ Rücktritt
 
 1. Jedes Mitglied kann jederzeit nach Inkrafttreten dieses Übereinkommens durch
 eine an den Depositar gerichtete schriftliche Rücktrittsanzeige von diesem Übereinkommen zurücktreten. Das Mitglied setzt gleichzeitig den Rat von seiner Entscheidung in Kenntnis.
-17
-
-0.916.113.1
-
-Landwirtschaftliche Produktion
-
 2. Der Rücktritt nach diesem Artikel wird 30 Tage nach Eingang der Anzeige beim
 Depositar wirksam.
 Art. 43
@@ -887,6 +879,13 @@ Art. 43
 Kontenabrechnung
 
 1. Der Rat regelt in einer von ihm für angemessen erachteten Weise die Kontenabrechnung mit einem Mitglied, das von diesem Übereinkommen zurückgetreten oder
+
+17
+
+0.916.113.1
+
+Landwirtschaftliche Produktion
+
 sonst an diesem Übereinkommen nicht mehr beteiligt ist. Die Organisation behält
 die von einem solchen Mitglied bereits eingezahlten Beiträge zurück. Ein solches
 Mitglied bleibt zur Zahlung der Beiträge verpflichtet, die es der Organisation schuldet.
@@ -930,7 +929,7 @@ Internationales Zucker-Übereinkommen von 1992
 
 2. Der Rat kann dieses Übereinkommen durch besondere Abstimmung über den
 31. Dezember 1995 hinaus um weitere Zeiträume von jeweils höchstens zwei Jahren
-verlängern.6 Ein Mitglied, das eine Verlängerung dieses Übereinkommens nicht billigt, unterrichtet den Rat schriftlich davon und scheidet vom Beginn des Verlängerungszeitraums von der Teilnahme an diesem Übereinkommen aus.
+verlängern.5 Ein Mitglied, das eine Verlängerung dieses Übereinkommens nicht billigt, unterrichtet den Rat schriftlich davon und scheidet vom Beginn des Verlängerungszeitraums von der Teilnahme an diesem Übereinkommen aus.
 3. Der Rat kann durch besondere Abstimmung jederzeit beschliessen, dieses Übereinkommen ab einem von ihm festzusetzenden Zeitpunkt und nach von ihm festzulegenden Bedingungen ausser Kraft zu setzen.
 4. Nach der Ausserkraftsetzung dieses Übereinkommens bleibt die Organisation so
 lange weiterbestehen, wie es für die Durchführung der Auflösung der Organisation
@@ -940,7 +939,7 @@ Art. 46
 
 Übergangsbestimmungen
 
-1. Massnahmen, die im Rahmen der Anwendung des Übereinkommens von 19877
+1. Massnahmen, die im Rahmen der Anwendung des Übereinkommens von 19876
 vollzogen, vorgesehen oder nicht vollzogen wurden und die gemäss dem Internationalen Zucker-Übereinkommen von 1987 jeweils im folgenden Jahr wirksam wurden,
 werden sich unter diesem Übereinkommen so auswirken, als befänden sich die diesbezüglichen Bestimmungen des Übereinkommens von 1987 weiterhin in Kraft.
 2. Das Verwaltungsbudget der Organisation für 1993 wird vom Rat gemäss dem
@@ -948,9 +947,9 @@ Internationalen Zucker-Übereinkommen von 1992 auf seiner letzten ordentlichen
 Tagung 1987, vorbehältlich der endgültigen Genehmigung durch den Rat gemäss
 diesem Übereinkommen auf seiner ersten Tagung 1993 vorläufig genehmigt.
 
-6
+5
 
-7
+6
 
 Verlängert vom Internationalen Zuckerrat bis 31. Dez. 1997 mit der Resolution vom
 1. Dez. 1995 (AS 1996 1116),
@@ -961,8 +960,9 @@ bis 31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451),
 bis 31. Dez. 2007 mit der Resolution vom 26. Mai 2005 (AS 2005 2643),
 bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435),
 bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197),
-bis 31. Dez. 2015 mit der Resolution vom 6. Juni 2013 (AS 2013 2105) und
-bis 31. Dez. 2017 mit der Resolution vom 25. Juni 2015 (AS 2015 2643).
+bis 31. Dez. 2015 mit der Resolution vom 6. Juni 2013 (AS 2013 2105),
+bis 31. Dez. 2017 mit der Resolution vom 25. Juni 2015 (AS 2015 2643) und
+bis 31. Dez. 2019 mit der Resolution vom 1. Dez. 2017 (AS 2017 7767).
 [AS 1991 454]
 
 19
@@ -1114,7 +1114,7 @@ als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internationalen Zu
 
 Landwirtschaftliche Produktion
 
-Geltungsbereich am 5. Oktober 20168
+Geltungsbereich am 5. Oktober 20167
 Vertragsstaaten
 
 Ratifikation
@@ -1290,7 +1290,7 @@ Nigeria
 19. Oktober
 1999
 
-8
+7
 
 22
 

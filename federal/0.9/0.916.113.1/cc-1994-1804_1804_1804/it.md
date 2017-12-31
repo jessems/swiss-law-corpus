@@ -4,23 +4,23 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.)"
 lang: "it"
-version: "2016-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20161005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20161005-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.916.113.1
 
-Traduzione1
+Traduzione
 
 Accordo internazionale
 sullo zucchero del 1992
 Fatto a Ginevra il 20 marzo 1992
-Approvato dall’Assemblea federale il 28 settembre 19932
+Approvato dall’Assemblea federale il 28 settembre 19931
 Applicato a titolo provvisorio dalla Svizzera dal 20 gennaio 1993
 Ratificato dalla Svizzera con strumento depositato il 27 gennaio 1994
 
-(Stato 5 ottobre 2016)
+(Stato 1° gennaio 2018)
 
 Capitolo I:
 Obiettivi
@@ -72,8 +72,6 @@ Per «membro» s’intende una Parte al presente Accordo;
 
 RU 1994 1804 ; FF 1993 II 317
 1
-Dal testo originale francese.
-2
 RU 1994 1803
 
 1
@@ -129,12 +127,12 @@ Continuazione, sede e struttura dell’Organizzazione internazionale
 dello zucchero
 
 1. L’Organizzazione internazionale dello zucchero, istituita con l’Accordo internazionale sullo zucchero del 1968 e prorogata in virtù degli accordi internazionali sullo
-zucchero del 1973, del 1977, del 1984 e del 19873, continua ad esistere allo scopo di
+zucchero del 1973, del 1977, del 1984 e del 19872, continua ad esistere allo scopo di
 garantire l’attuazione del presente Accordo e di sorvegliarne l’applicazione. La sua
 composizione, i suoi poteri e le sue funzioni sono definiti nel presente Accordo.
 2. L’Organizzazione ha sede a Londra, salvo diversa decisione del Consiglio adottata con votazione speciale.
 3. L’Organizzazione esercita le sue funzioni per il tramite del Consiglio internazionale dello zucchero, del comitato amministrativo, del direttore esecutivo e del personale.
-3
+2
 
 2
 
@@ -967,13 +965,13 @@ Durata, proroga e risoluzione
 sia prorogato giusta il paragrafo 2 del presente articolo o non vi si ponga fine prima
 conformemente al paragrafo 3 del presente articolo.
 2. Il Consiglio può, con votazione speciale, prorogare il presente Accordo oltre il 31
-dicembre 1995, per periodi successivi non superiori a due anni.4 I Membri che non
+dicembre 1995, per periodi successivi non superiori a due anni.3 I Membri che non
 accettino la proroga decisa ne informano il Consiglio per scritto e cessano di essere
 parte al presente Accordo a contare dall’inizio del periodo di proroga.
 3. Il Consiglio può in qualsiasi momento, con votazione speciale, decidere di porre
 fine al presente Accordo alla data e alle condizioni da esso decise.
 
-4
+3
 
 18
 
@@ -984,8 +982,8 @@ Questo Acc. è stato prorogato dalle Ris. del Consiglio internazionale dello zuc
 (RU 2003 1451), del 26 mag. 2005 fino al 31 dic. 2007 (RU 2005 2643), del 31 mag.
 2007 fino al 31 dic. 2009 (RU 2007 3625), del 28 mag. 2009 fino al 31 dic. 2011
 (RU 2009 3435), del 2 giu. 2011 fino al 31 dic. 2013 (RU 2013 197), del 6 giu. 2013
-fino al 31 dic. 2015 (RU 2013 2105) e del 25 giu. 2015 fino al 31 dic. 2017 (RU 2015
-2643).
+fino al 31 dic. 2015 (RU 2013 2105), del 25 giu. 2015 fino al 31 dic. 2017 (RU 2015
+2643) e del 1° dic. 2017 fino al 31 dic. 2019 (RU 2017 7767).
 
 Acc. internazionale del 1992 sullo zucchero
 
@@ -1000,7 +998,7 @@ Art. 46
 
 Misure transitorie
 
-1. Qualora, in conformità dell’Accordo internazionale sullo zucchero del 19875, le
+1. Qualora, in conformità dell’Accordo internazionale sullo zucchero del 19874, le
 conseguenze derivanti da qualsiasi misura presa, da prendere o omessa si ripercuotano, ai fini del funzionamento del predetto Accordo, in un anno successivo, esse
 avranno lo stesso effetto, nell’ambito del presente Accordo, come se al riguardo
 vigessero ancora le disposizioni dell’Accordo del 1987.
@@ -1014,7 +1012,7 @@ I testi del presente Accordo in inglese, arabo, cinese, spagnolo, francese e rus
 fanno tutti egualmente fede.
 (Seguono le firme)
 
-5
+4
 
 [RU 1991 454]
 
@@ -1159,7 +1157,7 @@ dell’Acc. internazionale sullo zucchero del 1987.
 
 Acc. internazionale del 1992 sullo zucchero
 
-Campo d’applicazione il 5 ottobre 20166
+Campo d’applicazione il 5 ottobre 20165
 Stati partecipanti
 
 Ratifica
@@ -1245,7 +1243,7 @@ Mozambico
 9 giugno
 18 gennaio
 
-6
+5
 
 Entrata in vigore
 
