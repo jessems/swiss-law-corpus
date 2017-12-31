@@ -3,463 +3,729 @@ jurisdiction: "VS"
 number: "641.5"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/94758/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/94760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18776"
 format: "pdf"
 ---
 
 641.5
--1-
 
 Loi
 sur l'imposition des véhicules automobiles
-du 16 septembre 2004
+du 16.09.2004 (état 01.01.2018)
+
 Le Grand Conseil du canton du Valais
 vu l'article 105 de la loi fédérale sur la circulation routière du 19 décembre
 1958;
 vu les articles 24, 31 et 42 alinéa 1 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
 ordonne:
-Article premier
+Art. 1
+
 Assujettissement
+
 Le canton perçoit un impôt sur les véhicules automobiles et les remorques
 immatriculés en Valais.
-Art. 2
-Autorité compétente
 1
-Le service de la circulation routière et de la navigation, ci-après service, est
-chargé de l'application de la présente loi, sous réserve des compétences
-attribuées au département et au Conseil d'Etat.
+
+Art. 2
+
+Autorité compétente
+
+Le service de la circulation routière et de la navigation, ci-après service,
+est chargé de l'application de la présente loi, sous réserve des compétences attribuées au département et au Conseil d'Etat.
+1
+
+Le service est compétent pour déterminer la catégorie dans laquelle
+chaque véhicule doit être classé pour son imposition.
 2
-Le service est compétent pour déterminer la catégorie dans laquelle chaque
-véhicule doit être classé pour son imposition.
-3
+
 Le service est également compétent pour fixer par analogie l'impôt des
 nouvelles catégories de véhicules qui pourraient être mis sur le marché.
-Art. 3
-Sujet - Exonération
-1
-L'impôt est dû par le détenteur de véhicule dès la délivrance des plaques de
-contrôle et jusqu'à leur restitution.
-2
-Sont exonérés de l'impôt:
-a) les véhicules appartenant à la Confédération, à l'Etat, aux communes et
-aux organismes intercommunaux;
-b) les véhicules appartenant à des personnes indigentes souffrant d'un
-handicap qui doivent avoir recours à un tel moyen de transport pour leurs
-déplacements.
 3
-Sur demande, le département compétent peut accorder d'autres exonérations
-partielles ou totales de l'impôt à des institutions ou entreprises d'utilité
-publique.
-4
-Le Conseil d'Etat exonère totalement ou partiellement, pour une période
-déterminée, des véhicules répondant à des normes particulièrement favorables
-à l'environnement.
-5
-Les dispositions du droit international concernant les privilèges et immunités
-diplomatiques et consulaires sont réservées.
+
+Art. 3
+
+Sujet - Exonération
+
+L'impôt est dû par le détenteur de véhicule dès la délivrance des plaques
+de contrôle et jusqu'à leur restitution.
+1
+
+2
+
+Sont exonérés de l'impôt:
+
+a)
+
+les véhicules appartenant à la Confédération, à l'Etat, aux communes
+et aux organismes intercommunaux;
+
+* Tableaux des modifications à la fin du document
+
+1
 
 641.5
--2Art. 4
-Taxation
-1
-Le montant de l'impôt est fixé pour chaque genre de véhicule selon le barème
-fixé à l'article 5 de la présente loi.
-2
-La classification des genres de véhicule est faite conformément à
-l'ordonnance concernant les exigences techniques requises pour les véhicules
-routiers.
+b)
+
+les véhicules appartenant à des personnes indigentes souffrant d'un
+handicap qui doivent avoir recours à un tel moyen de transport pour
+leurs déplacements.
+
+Sur demande, le département compétent peut accorder d'autres exonérations partielles ou totales de l'impôt à des institutions ou entreprises d'utilité
+publique.
 3
-Le détenteur d'un véhicule est tenu d'annoncer au service toute circonstance
-pouvant influer sur son imposition en vertu de la présente loi.
-Art. 5 1,2
 
-Barème de l'impôt
+Le Conseil d'Etat exonère totalement ou partiellement, pour une période
+déterminée, des véhicules répondant à des normes particulièrement favorables à l'environnement.
+4
 
+Les dispositions du droit international concernant les privilèges et immunités diplomatiques et consulaires sont réservées.
+5
+
+Art. 4
+
+Taxation
+
+Le montant de l'impôt est fixé pour chaque genre de véhicule selon le barème fixé à l'article 5 de la présente loi.
+1
+
+La classification des genres de véhicule est faite conformément à l'ordonnance concernant les exigences techniques requises pour les véhicules
+routiers.
+2
+
+Le détenteur d'un véhicule est tenu d'annoncer au service toute circonstance pouvant influer sur son imposition en vertu de la présente loi.
+3
+
+Art. 5 *
 1
 
 Le montant annuel de l'impôt est le suivant:
+
+a)
+
+2
+
+Barème de l'impôt
+
+voitures automobiles de transport ou de travail:
 1.
-Voitures automobiles de transport ou de travail
-1.1.
-véhicules automobiles destinés au transport de
-personnes jusqu'à 9 places au plus (y compris
-celle du conducteur) et au transport de marchandises
-jusqu'à 3'500 kg de poids total
-- jusqu'à 1'000 cm3 de cylindrée
-puis, supplément pour chaque tranche entière ou
-entamée de 100 cm3 de cylindrée jusqu'à 1'300 cm3
-- de 1'301 cm3 à 1'400 cm3
-puis, supplément pour chaque tranche entière ou
-entamée de 100 cm3 de cylindrée jusqu'à 2'900 cm3
-- de 2'901 cm3 à 3'000 cm3
-puis, supplément pour chaque tranche entière ou
-entamée de 100 cm3 de cylindrée
-1.2.
-véhicules automobiles destinés au transport de
-marchandises de plus de 3'500 kg de poids total
-- jusqu'à 4'000 kg de poids total
-puis, supplément pour chaque tranche entière ou
-entamée de 1'000 kg de poids total en plus,
-jusqu'à 15'000 kg
-- de 15'001 kg à 23'000 kg
-- de 23'001 kg à 32'000 kg
-- dès 32'001 kg
-1.3.
-véhicules automobiles destinés au transport de
-personnes et comportant 10 places et plus (y
-compris celle du conducteur)
-- par place assise (deux places debout comptent
-pour une place assise)
-1.4.
-machines de travail, chariots de travail
-- jusqu'à 3'500 kg de poids total
-- de plus de 3'500 kg de poids total
-1.5.
-chariots à moteur
-
-Fr.
-Fr.
-
-145.-11.50
-
-Fr.
-Fr.
-
-200.-11.50
-
-Fr.
-Fr.
-
-400.-11.50
-
-Fr.
-Fr.
-
-400.-57.50
-
-Fr. 1'500.-Fr. 1'750.-Fr. 2'000.--
-
-Fr.
-
-24.--
-
-Fr.
-Fr.
-
-60.-115.--
+véhicules automobiles destinés au transport de personnes jusqu'à 9 places au plus (y compris celle du conducteur) et au
+transport de marchandises jusqu'à 3'500kg de poids total:
+1.1. jusqu'à 1'000cm³ de cylindrée
+Fr. 145
+1.1.1.
+puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
+jusqu'à 1'300cm³
+Fr. 11.50
+1.2. de 1'301cm³ à 1'400cm³
+Fr. 200
+1.2.1.
+puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
+jusqu'à 2'900cm³
+Fr. 11.50
+1.3. de 2'901cm³ à 3'000cm³
+Fr. 400
 
 641.5
--3Fr.
-Fr.
-Fr.
 
-115.-230.-460.--
+b)
 
-Fr.
-Fr.
-
-575.-920.--
-
-Fr.
-Fr.
-Fr.
-Fr.
-
-40.-50.-65.-75.--
-
-2.3.
-
-Motocycles de tous genres, quadricycles à
-moteur et monoaxes industriels
-motocycles légers ou quadricycles légers à moteur
-motocycles ou quadricycles à moteur jusqu'à 125 cm3
-motocycles ou quadricycles à moteur de 126 à 500 cm3
-motocycles ou quadricycles à moteur de plus de 500
-cm3
-monoaxes industriels
-
-Fr.
-
-65.--
-
-3.
-
-Cyclomoteurs
-
-Fr.
-
-17.--
-
-4.
-4.1.
-4.2.
-4.3.
-
-Véhicules agricoles
-tracteurs
-chariots à moteur, chariots de travail, remorques
-monoaxes
-
-Fr.
-Fr.
-Fr.
-
-60.-35.-25.--
-
-5.
-5.1.
-
-Remorques
-remorques et semi-remorques servant au transport
-de personnes ou de choses
-- jusqu'à 2'000 kg de poids total
-- de 2'001 kg à 10'000 kg de poids total
-- de plus de 10'000 kg de poids total
-remorques à bagages
-remorques servant au transport de choses et attelées
-à un motocycle
-caravanes et remorques pour engins de sport
-- jusqu'à 3'500 kg de poids total
-- de plus de 3'500 kg de poids total
-remorques dont la carrosserie sert de local (atelier,
-bureau, vestiaire)
-- jusqu'à 3'500 kg de poids total
-- de plus de 3'500 kg de poids total
-remorques de travail
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-90.-240.-370.-65.-17.--
-
-Fr.
-Fr.
-
-92.-240.--
-
-Fr.
-Fr.
-Fr.
-
-90.-240.-65.--
-
-1.6.
-1.7.
-
+1.3.1.
+puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
+Fr. 11.50
 2.
-2.1.
-2.2.
-
-5.2.
-5.3.
-5.4.
-5.5.
-
-5.6.
+véhicules automobiles destinés au transport de marchandises
+de plus de 3'500kg de poids total:
+2.1. jusqu'à 4'000kg de poids total
+Fr. 400
+2.1.1.
+puis, supplément pour chaque tranche entière ou entamée de 1'000kg de poids total
+en plus, jusqu'à 15'000kg
+Fr. 57.50
+2.2. de 15'001kg à 23'000kg
+Fr. 1'500
+2.3. de 23'001kg à 32'000kg
+Fr. 1'750
+2.4. dès 32'001kg
+Fr. 2'000
+3.
+véhicules automobiles destinés au transport de personnes et
+comportant 10 places et plus (y compris celle du conducteur):
+3.1. par place assise (deux places debout
+comptent pour une place assise)
+Fr. 24
+4.
+machines de travail, chariots de travail:
+4.1. jusqu'à 3'500kg de poids total
+Fr. 60
+4.2. de plus de 3'500kg de poids total
+Fr. 115
+5.
+chariots à moteur:
+5.1. jusqu'à 3'500kg de poids total
+Fr. 115
+5.2. de plus de 3'500kg de poids total
+Fr. 230
 6.
-
-- jusqu'à 3'500 kg de poids total
-- de plus de 3'500 kg de poids total
 tracteurs industriels avec une remorque
-voitures automobiles lourdes servant d'habitation
-ou dont la carrosserie sert de local
-- jusqu'à 10'000 kg de poids total
-- de plus de 10'000 kg de poids total
+Fr. 460
+7.
+voitures automobiles lourdes servant d'habitation ou dont la carrosserie sert de local:
+7.1. jusqu'à 10'000kg de poids total
+Fr. 575
+7.2. de plus de 10'000kg de poids total
+Fr. 920
+motocycles de tous genres, quadricycles à moteur et monoaxes industriels:
+1.
+motocycles légers ou quadricycles légers à
+moteur
+Fr. 40
+2.1. motocycles ou quadricycles à moteur jusqu'à 125cm³
+Fr. 50
+2.2. motocycles ou quadricycles à moteur de
+126 à 500cm³
+Fr. 65
 
-Véhicules mus par des moteurs électriques et
-véhicules hybrides
+3
 
 641.5
--46.1.
-6.2.
-6.3.
 
-6.4.
+c)
+d)
 
+e)
+
+f)
+
+4
+
+2.3. motocycles ou quadricycles à moteur de
+plus de 500cm³
+Fr. 75
+3.
+monoaxes industriels
+Fr. 65
+cyclomoteurs
+Fr. 17
+véhicules agricoles:
+1.
+tracteurs
+Fr. 60
+2.
+chariots à moteur, chariots de travail, remorques
+Fr. 35
+3.
+monoaxes
+Fr. 25
+remorques:
+1.
+remorques et semi-remorques servant au transport de personnes ou de choses:
+1.1. jusqu'à 2'000kg de poids total
+Fr. 90
+1.2. de 2'001kg à 10'000kg de poids total
+Fr. 240
+1.3. de plus de 10'000kg de poids total
+Fr. 370
+2.
+remorques à bagages
+Fr. 65
+3.
+remorques servant au transport de choses
+et attelées à un motocycle
+Fr. 17
+4.
+caravanes et remorques pour engins de sport:
+4.1. jusqu'à 3'500kg de poids total
+Fr. 92
+4.2. de plus de 3'500kg de poids total
+Fr. 240
+5.
+remorques dont la carrosserie sert de local (atelier, bureau, vestiaire):
+5.1. jusqu'à 3'500kg de poids total
+Fr. 90
+5.2. de plus de 3'500kg de poids total
+Fr. 240
+6.
+remorques de travail
+Fr. 65
+véhicules mus par des moteurs électriques et véhicules hybrides:
+1.
 motocycles
-Fr.
-autocars, par place (deux places debout comptent
-Fr.
-pour une place assise)
-autres véhicules automobiles
-- jusqu'à 10 kW
-Fr.
-- supplément pour chaque tranche ou fraction de 30 kW Fr.
-en plus
-- plus de 70 kW
-Fr.
-Les véhicules à mode de propulsion hybride sont
-imposés sur la base du chiffre 1
+Fr. 35
+2.
+autocars, par place (deux places debout
+comptent pour une place assise)
+Fr. 11.50
+3.
+autres véhicules automobiles:
+3.1. jusqu'à 10kW
+Fr. 90
+3.1.1. *
+supplément pour chaque tranche ou fraction de 30kW en plus
+Fr. 23
+3.2. * plus de 70kW
+Fr. 160
 
-35.-11.50
-90.-23.-160.--
+641.5
+4.
+g)
 
-7.
-7.1.
-7.2.
-
-Plaques professionnelles
+les véhicules à mode de propulsion hybride sont imposés sur la
+base de la lettre a
+plaques professionnelles:
+1.
 pour motocycles de tous genres
-Fr.
-80.-pour voitures automobiles légères et lourdes de
-Fr. 400.-tous genres
-7.3.
-pour voitures automobiles agricoles de tous genres
-Fr.
-80.-7.4.
+Fr. 80
+2.
+pour voitures automobiles légères et
+lourdes de tous genres
+Fr. 400
+3.
+pour voitures automobiles agricoles de
+tous genres
+Fr. 80
+4.
 pour remorques de tous genres
-Fr.
-80.-2
-Chaque fois que l'indice des prix à la consommation augmente de cinq pour
-cent, le Conseil d'Etat peut adapter le montant de l'impôt dans cette même
-proportion. Les fractions négligées de l'indexation précédente seront reprises
-en considération pour la suivante. Les fractions inférieures à un franc sont
-abandonnées.
-Art. 6 1
+Fr. 80
+
+Chaque fois que l'indice des prix à la consommation augmente de cinq
+pour cent, le Conseil d'Etat peut adapter le montant de l'impôt dans cette
+même proportion. Les fractions négligées de l'indexation précédente seront
+reprises en considération pour la suivante. Les fractions inférieures à un
+franc sont abandonnées.
+2
+
+Art. 6
 
 Période d'imposition
 
+L’impôt est perçu pour l’année civile entière. Il est payable en une seule
+fois et doit être acquitté au 31 janvier de l’année en cours. *
 1
 
-L’impôt est perçu pour l’année civile entière. Il est payable en une seule fois
-et doit être acquitté au 31 janvier de l’année en cours.
+Si les plaques de contrôle sont délivrées en cours d’année, l’impôt est dû
+dès le jour de la délivrance et calculé jusqu’au 31 décembre. *
 2
-Si les plaques de contrôle sont délivrées en cours d’année, l’impôt est dû dès
-le jour de la délivrance et calculé jusqu’au 31 décembre.
-3
+
 Si les plaques de contrôle sont déposées en cours d’année, l’impôt cesse
-d’être dû dès le jour suivant leur restitution.
-Art. 7 1
+d’être dû dès le jour suivant leur restitution. *
+3
+
+Art. 7
+
 Transfert du lieu de stationnement
+
 Les périodes d’imposition des véhicules dont le lieu de stationnement est
-transféré d’un canton à un autre sont régies par la loi fédérale sur la circulation
-routière.
-Art. 8 1
+transféré d’un canton à un autre sont régies par la loi fédérale sur la circulation routière. *
 1
+
+Art. 8
 
 Changement de véhicules
 
-En cas de changement de véhicule, l’impôt est calculé sur le nouveau
-véhicule à partir du jour où il est mis en circulation et l’impôt sur l’ancien
-véhicule cesse d’être dû dès ce jour-là.
+En cas de changement de véhicule, l’impôt est calculé sur le nouveau véhicule à partir du jour où il est mis en circulation et l’impôt sur l’ancien véhicule cesse d’être dû dès ce jour-là. *
+1
+
+En cas de remplacement d’un véhicule au sens des prescriptions fédérales, le véhicule remplacé reste soumis à l’impôt. Le véhicule de remplacement n’est pas assujetti.
 2
-En cas de remplacement d’un véhicule au sens des prescriptions fédérales, le
-véhicule remplacé reste soumis à l’impôt. Le véhicule de remplacement n’est
-pas assujetti.
+
+5
 
 641.5
--5Art. 9
-
-1
+Art. 9
 
 Dépôt des plaques
 
+Le détenteur qui veut mettre un véhicule hors circulation peut le faire en
+demandant l’annulation de son permis de circulation. *
 1
 
-Le détenteur qui veut mettre un véhicule hors circulation peut le faire en
-demandant l’annulation de son permis de circulation.
+Il peut également déposer les plaques de contrôle de son véhicule auprès
+du dépositaire désigné par le service ou les faire annuler définitivement. *
 2
-Il peut également déposer les plaques de contrôle de son véhicule auprès du
-dépositaire désigné par le service ou les faire annuler définitivement.
+
+L’impôt payé en trop par le détenteur qui dépose les plaques avant la fin
+de l’année est remboursé à l’intéressé. *
 3
-L’impôt payé en trop par le détenteur qui dépose les plaques avant la fin de
-l’année est remboursé à l’intéressé.
+
 Art. 10
+
 Plaques interchangeables
-Lorsque plusieurs véhicules du même genre sont immatriculés sous le même
-numéro de plaques et au nom du même détenteur, conformément aux
-prescriptions fédérales sur la responsabilité civile et l'assurance en matière de
-circulation routière, l'impôt du véhicule le plus fortement imposé est perçu
-dans sa totalité.
+
+Lorsque plusieurs véhicules du même genre sont immatriculés sous le
+même numéro de plaques et au nom du même détenteur, conformément
+aux prescriptions fédérales sur la responsabilité civile et l'assurance en matière de circulation routière, l'impôt du véhicule le plus fortement imposé est
+perçu dans sa totalité.
+1
+
 Art. 11
+
 Carrosserie interchangeable
-Lorsqu'un véhicule automobile est muni d'une carrosserie interchangeable,
-l'impôt dû est celui afférent à la catégorie la plus fortement imposée.
+
+Lorsqu'un véhicule automobile est muni d'une carrosserie interchangeable, l'impôt dû est celui afférent à la catégorie la plus fortement imposée.
+1
+
 Art. 12
+
 Retrait du permis de circulation et des plaques de contrôle
+
+Lorsque l'impôt n'a pas été payé dans le délai fixé par le service, ce dernier prononce après un rappel le retrait du permis de circulation et des
+plaques de contrôle du véhicule.
 1
-Lorsque l'impôt n'a pas été payé dans le délai fixé par le service, ce dernier
-prononce après un rappel le retrait du permis de circulation et des plaques de
-contrôle du véhicule.
-2
+
 Si la situation n'est pas régularisée dans le délai imparti par la décision de
-retrait, la police procède au séquestre des plaques et du permis de circulation
-du véhicule.
+retrait, la police procède au séquestre des plaques et du permis de circulation du véhicule.
+2
+
 Art. 13
+
 Taxation ultérieure et demande de restitution de l'impôt
+
+Si l'impôt n'a pas été perçu ou s'il a été fixé trop bas, le service procède
+au rappel de l'impôt dû pour l'année fiscale en cours et les cinq périodes
+fiscales précédentes.
 1
-Si l'impôt n'a pas été perçu ou s'il a été fixé trop bas, le service procède au
-rappel de l'impôt dû pour l'année fiscale en cours et les cinq périodes fiscales
-précédentes.
+
+Si l'impôt a été perçu par erreur, l'assujetti peut demander le rembourse ment du montant payé pour l'année fiscale en cours et les cinq périodes fiscales précédentes.
 2
-Si l'impôt a été perçu par erreur, l'assujetti peut demander le remboursement
-du montant payé pour l'année fiscale en cours et les cinq périodes fiscales
-précédentes.
-Art. 14
-Voies de droit
-1
-Le détenteur peut déposer auprès du service une réclamation écrite contre le
-bordereau d'impôt qui lui a été adressé dans les 30 jours dès sa notification.
-2
-La réclamation doit être motivée et contenir des conclusions ainsi que les
-moyens de preuve invoqués.
-3
-La décision sur réclamation du service peut ensuite faire l'objet d'un recours
-auprès du Conseil d'Etat selon les règles de la loi sur la procédure et la
-juridiction administratives.
+
+6
 
 641.5
--6Art. 15
-Dispositions pénales
+Art. 14
+
+Voies de droit
+
+Le détenteur peut déposer auprès du service une réclamation écrite
+contre le bordereau d'impôt qui lui a été adressé dans les 30 jours dès sa
+notification.
 1
+
+La réclamation doit être motivée et contenir des conclusions ainsi que les
+moyens de preuve invoqués.
+2
+
+La décision sur réclamation du service peut ensuite faire l'objet d'un recours auprès du Conseil d'Etat selon les règles de la loi sur la procédure et
+la juridiction administratives.
+3
+
+Art. 15
+
+Dispositions pénales
+
 Les contrevenants aux dispositions de la présente loi sont passibles d'une
 amende de 50 à 1'000 francs prononcée par le service.
+1
+
+Les procédures de première instance et d'appel sont régies par les dispositions de la loi sur la procédure et la juridiction administratives.
 2
-Les procédures de première instance et d'appel sont régies par les
-dispositions de la loi sur la procédure et la juridiction administratives.
+
 Art. 16
+
 Dispositions finales
+
+Sont abrogées toutes les dispositions contraires à la présente loi, notam ment la loi sur l'imposition des véhicules à moteur du 15 novembre 1950.
 1
-Sont abrogées toutes les dispositions contraires à la présente loi, notamment
-la loi sur l'imposition des véhicules à moteur du 15 novembre 1950.
+
 2
+
 La présente loi est soumise au référendum facultatif.
+
+Le Conseil d'Etat édicte toutes les dispositions nécessaires à l'application
+de la présente loi et fixe la date de son entrée en vigueur.
 3
-Le Conseil d'Etat édicte toutes les dispositions nécessaires à l'application de
-la présente loi et fixe la date de son entrée en vigueur.
-Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 16
-septembre 2004.
-Le président du Grand Conseil: Patrice Clivaz
-Le chef du Service parlementaire: Claude Bumann
-Intitulé et modifications
-Loi sur l'imposition des véhicules
-automobiles du 16 septembre 2004
-1
-Modification du 17.03.2011
 
-Publication
-RO/VS 2004, 121
+7
 
-BO No 15/2011; BO
-No 46/2011
-Modification du 16 décembre 2014 (Décret
-BO No 4/2015; BO
-concernant l'application des dispositions sur le No 18/2015; BO No
-frein aux dépenses et à l'endettement dans le
-50/2015
-cadre du budget 2015, ch. 4)
-2
+641.5
 
-Powered by TCPDF (www.tcpdf.org)
+Tableau des modifications par date de décision
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+16.09.2004
 
 Entrée en
 vigueur
 01.01.2005
+
+Acte législatif
+
+17.03.2011
+
 01.01.2012
+
+17.03.2011
+
+01.01.2012
+
+Art. 5 al. 1, f),
+3.1.1.
+Art. 5 al. 1, f), 3.2.
+
+première
+version
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 6 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 6 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 6 al. 3
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 7 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 8 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 9 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 9 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 9 al. 3
+
+modifié
+
+16.12.2014
+
 01.01.2015
+
+Art. 5
+
+10.11.2016
+
+01.01.2018
+
+Art. 5
+
+révisé
+totalement
+révisé
+totalement
+
+BO/Abl. 39/2004,
+53/2004
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 4/2015
+
+8
+
+introduit
+
+BO/Abl. 49/2016,
+34/2017
+
+641.5
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+16.09.2004
+
+Entrée en
+vigueur
+01.01.2005
+
+Modification
+
+Source publication
+BO/Abl. 39/2004,
+53/2004
+BO/Abl. 4/2015
+
+01.01.2012
+
+première
+version
+révisé
+totalement
+révisé
+totalement
+modifié
+
+Art. 5
+
+16.12.2014
+
+01.01.2015
+
+Art. 5
+
+10.11.2016
+
+01.01.2018
+
+Art. 5 al. 1, f),
+3.1.1.
+Art. 5 al. 1, f), 3.2.
+
+17.03.2011
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 6 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 6 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 6 al. 3
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 7 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 8 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 9 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 9 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 9 al. 3
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+BO/Abl. 15/2011,
+46/2011
+
+9
