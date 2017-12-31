@@ -3,16 +3,17 @@ jurisdiction: "TI"
 number: "415.120"
 title: "Regolamento della maturità professionale"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/112177/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/112186/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20806"
 format: "pdf"
 ---
 
-5.2.2.2.1
+415.120
+
 Regolamento
 della maturità professionale
-(del 1 luglio 2015)
+(del 1° luglio 2015)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti:
@@ -50,7 +51,6 @@ alla formazione professionale (MP1) o dopo aver conseguito un attestato federale
 nella quale essi sono offerti e i diversi indirizzi è decisa dal Dipartimento.
 3Oltre che a tempo pieno, la Divisione può autorizzare un’organizzazione dei corsi che favorisca la
 frequenza scolastica parallela all’esercizio di un’attività lavorativa.
-
 Capitolo secondo
 Ammissione e promozione
 Ammissione ai corsi di maturità professionale MP1
@@ -69,11 +69,14 @@ persone in formazione che non dispongono dei requisiti indicati al cpv. 1; gli e
 prove scritte in italiano, tedesco e matematica.
 3L’esame di ammissione è superato quando la media dei risultati ottenuti nelle prove è almeno di 4
 e vi è al massimo un’insufficienza non inferiore a 3.
+1
 
+415.120
 4Il Consiglio di Stato può prevedere ulteriori condizioni particolari per l’ammissione alle scuole
 
 professionali a tempo pieno.
 5I regolamenti degli studi elaborati per singole scuole o gruppi di scuole definiscono, sulla scorta
+
 delle condizioni di cui al cpv. 1, le modalità di ammissione su graduatoria.
 Ammissione ai corsi di maturità professionale MP2
 1Per essere ammessi ai corsi di maturità professionale MP2 le persone in formazione
@@ -103,7 +106,6 @@ momento che è stata concessa, viene indicata su tutte le pagelle.
 4La ripetizione dell’anno è ammessa una sola volta.
 5Se la persona in formazione non supera l’ultimo semestre del ciclo di formazione, è comunque
 ammessa agli esami.
-
 Capitolo terzo
 Insegnamento
 Articolazione e programmi
@@ -115,7 +117,6 @@ gli indirizzi di maturità professionale.
 3Il Dipartimento può accordare alle scuole la facoltà di ampliare l’offerta nelle singole discipline.
 4L’insegnamento della civica e dell’educazione alla cittadinanza sono compresi nella disciplina
 «storia e politica».
-
 Capitolo quarto
 Approccio interdisciplinare
 Principi
@@ -130,10 +131,12 @@ Valutazione
 Art. 9
 nota scolastica specifica, che si compone in parti uguali delle note finali delle sue due componenti.
 
-2La
+2
 
-nota dell’approccio interdisciplinare non è considerata ai fini della promozione, ma è
+415.120
+2La nota dell’approccio interdisciplinare non è considerata ai fini della promozione, ma è
 determinante ai fini del superamento dell’esame di maturità professionale.
+
 Approccio interdisciplinare tematico
 1L’approccio interdisciplinare tematico è dedicato allo sviluppo di competenze
 Art. 10
@@ -193,14 +196,16 @@ Valutazione del progetto didattico interdisciplinare
 1La valutazione del progetto didattico interdisciplinare è concordata tra i docenti
 Art. 14
 coinvolti.
+3
 
+415.120
 2Per la valutazione si applicano i criteri definiti nel programma quadro d’insegnamento per la
 
 maturità professionale, segnatamente menzionati nell’allegato 3 dello stesso.
 3La nota del progetto comprende per almeno 2/3 la valutazione del processo di elaborazione e del
+
 prodotto e per al massimo 1/3 la valutazione della presentazione orale.
 4La nota 4 è raggiunta con il 60% dei punti ottenibili.
-
 Capitolo quinto
 Esami di maturità professionale
 Esami finali
@@ -255,6 +260,9 @@ cultura generale prima dell’ultimo anno di formazione professionale di base de
 procedura di qualificazione. La nota scolastica concerne il periodo durante il quale sono stati
 seguiti corsi di cultura generale presso la scuola professionale.
 
+4
+
+415.120
 2Se il passaggio avviene durante l’ultimo anno di formazione, la nota del lavoro interdisciplinare
 
 conta come nota del lavoro di approfondimento. Se manca tale valutazione, la nota finale di
@@ -267,7 +275,6 @@ durante la formazione professionale di base consegue l’attestato federale di c
 condizioni per il suo ottenimento siano soddisfatte.
 5La Divisione disciplina la portata e lo svolgimento degli esami sostitutivi necessari e emana
 disposizioni sulle situazioni particolari.
-
 Capitolo sesto
 Organi della maturità professionale
 Commissione cantonale di maturità professionale
@@ -275,16 +282,15 @@ Commissione cantonale di maturità professionale
 Art. 19
 maturità professionale, alla quale compete l’esame di tutte le questioni connesse con la maturità
 professionale.
-2La Commissione si compone di un membro della direzione della Divisione, dei direttori degli uffici
-di formazione, di un rappresentante dei tre collegi dei direttori e del coordinatore cantonale della
-maturità professionale.
+2La Commissione si compone di un membro della direzione della Divisione, dei direttori delle
+sezioni della formazione, di un rappresentante dei tre collegi dei direttori e del coordinatore
+cantonale della maturità professionale.1
 3La Commissione può avvalersi di altre collaborazioni, in particolare degli esperti di materia e dei
 rappresentanti cantonali in seno alla Commissione federale di maturità professionale; essa si
 riunisce periodicamente con i direttori di istituto della maturità professionale.
 4In aggiunta alla Commissione possono essere istituiti altri organismi di coordinamento settoriali,
 segnatamente con la Scuola universitaria professionale della Svizzera italiana o con altre scuole o
 enti che organizzano formazioni di grado terziario non universitario.
-
 Capitolo settimo
 Norme finali
 Reclamo
@@ -304,3 +310,8 @@ Art. 22
 Cantone Ticino ed entra in vigore il 1° agosto 2015.
 
 Pubblicato nel BU 2015, 396, 426.
+
+1
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+5
