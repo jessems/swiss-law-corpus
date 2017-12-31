@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20170501-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agriculture
 910.1
 
 (Loi sur l’agriculture, LAgr)
-du 29 avril 1998 (Etat le 1er mai 2017)
+du 29 avril 1998 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 45, 46, al. 1, 102 à 104, 120, 123 et 147 de la Constitution1,2
@@ -2672,10 +2672,9 @@ conventions-programmes.
 cadre de conventions-programmes relève du droit cantonal.
 Art. 98137
 
-Fonds disponibles
+Financement
 
-L’Assemblée fédérale inscrit au budget le montant global maximal des contributions
-qui peuvent être allouées durant l’année budgétaire en vertu de l’art. 93, al. 1.
+L’Assemblée fédérale approuve par voie d’arrêté fédéral simple un crédit d’engagement pluriannuel pour les contributions octroyées en vertu de l’art. 93, al. 1.
 
 Section 2
 Raccordement à d’autres ouvrages, remaniements parcellaires
@@ -2716,8 +2715,9 @@ foncier par l’art. 954, al. 2, du code civil139.
 
 137
 
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+Nouvelle teneur selon le ch. I 15 de la LF du 17 mars 2017 sur le programme de
+stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
+FF 2016 4519).
 138 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 139 RS 210
@@ -5187,6 +5187,7 @@ Promotion de l’agriculture en général
 Annexe
 
 Abrogation et modification du droit en vigueur
+Abrogation du droit en vigueur
 Sont abrogés:
 
 278
