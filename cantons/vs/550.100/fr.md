@@ -3,531 +3,520 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/1503/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
 
 550.100
 
-Ordonnance<br>de la loi sur la police cantonale \*
+Ordonnance<br>de la loi sur la police cantonale
 
-(OPolCant)
+(OPol)
 
-du 01.10.1986 (état 01.01.2017)
+du 20.12.2017 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 8 et 29 de la loi sur la police cantonale du 20 janvier 1953;
+vu la loi sur la police cantonale du 11 novembre 2016 (LPol);
 
-sur la proposition du Département de la sécurité et des institutions,
+vu l'article 89 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-ordonne:
+sur la proposition du Département de la sécurité, des institutions et du sport,
 
-# 1 Attributions de la police cantonale
+ordonne:[^1]
 
-###### Art. 1 Missions générales
+# 1 Dispositions générales
 
-<sup>1</sup> La police cantonale a les missions définies par la loi sur la police cantonale et le Code de procédure pénale. \*
+###### Art. 1 Objet
 
-- a) \* …
-- b) \* …
-- c) \* …
-- d) \* …
+<sup>1</sup> La présente ordonnance définit:
 
-<sup>2</sup> En outre, elle a pour tâches: \*
+- a) l'organisation générale des unités de la police cantonale, leur implantation territoriale, leur désignation et leurs missions;
+- b) l'échelle des grades;
+- c) l'effectif du corps en policiers;
+- d) la durée de conservation des données de police;
+- e) le statut et les conditions d'admission du policier, de l'auxiliaire et de l'aspirant de police;
+- f) les émoluments forfaitaires perçus en cas d'engagement à titre préventif de la police cantonale, de son intervention lors d'une manifestation ou en cas de prestation en faveur d'un tiers.
 
-- a) \* de prévenir ou d'empêcher autant que possible tout acte punissable;
-- b) \* de rechercher les infractions et leurs auteurs, d'exécuter les tâches de police judiciaire et d'escorter les prévenus;
-- c) \* d'organiser et de coordonner les forces et moyens d'intervention dans le cadre de ses missions primaires et des mesures d'urgence.
+###### Art. 2 Organisation générale
 
-<sup>3</sup> Chaque membre de la police cantonale peut être appelé à remplir l’une ou l’autre de ces missions. \*
+<sup>1</sup> La police cantonale forme un seul corps, organisé militairement, dirigé par un commandant, comprenant:
 
-###### Art. 2 Tâches spéciales
+- a) deux unités opérationnelles: la gendarmerie et la police judiciaire;
+- b) cinq unités d'appui: les unités direction et controlling, communication et prévention, planification, administration et affaires juridiques et logistique.
 
-<sup>1</sup> La police cantonale veille au respect de la législation en vigueur et pourvoit, cas échéant, à son exécution lorsque son concours est expressément prévu par la loi.
+<sup>2</sup> Chaque unité est dirigée par un officier d'état-major.
 
-<sup>2</sup> Elle prête son concours pour l'exécution des décisions et jugements en force.
+<sup>3</sup> Le commandant et les officiers d'état-major forment le commandement.
 
-###### Art. 3 \* Collaboration avec les polices communales
+<sup>4</sup> Les unités collaborent et s'appuient réciproquement.
 
-<sup>1</sup> Les polices cantonale et communale(s) recherchent une collaboration réciproque dans le maintien de l'ordre public.
+###### Art. 3 Missions générales
 
-<sup>2</sup> Sous réserve des dispositions légales contraires, la police cantonale peut déléguer à la police communale, par convention, une partie de ses attributions.
+<sup>1</sup> La police cantonale a les missions définies par la loi sur la police cantonale.
 
-<sup>3</sup> …
+<sup>2</sup> Chaque membre de la police cantonale peut être appelé à remplir l'une ou l'autre de ces missions.
 
-<sup>4</sup> …
+# 2 Organisation générale des unités de la police cantonale, désignation et missions
 
-# 2 Organisation
+## 2.1 Unités opérationnelles
 
-###### Art. 4 Organisation structurelle
-
-<sup>1</sup> La police cantonale forme un seul corps comprenant la gendarmerie, la police de sûreté et les services généraux. \*
-
-<sup>2</sup> La gendarmerie assure le maintien de l’ordre, veille à la sécurité et à la tranquillité publiques, prévient et empêche autant que possible tout acte punissable, surveille les personnes et les véhicules empruntant la voie publique, aide les usagers de la route, établit les constats en cas d’accident et effectue les enquêtes judiciaires de sa compétence. \*
-
-<sup>3</sup> La police de sûreté recherche les infractions, recueille les indices et les preuves, établit l’identité des auteurs, les recherche et les met à la disposition de la justice.
-
-<sup>4</sup> Les services généraux assument notamment la gestion administrative et financière, l’informatique, les télécommunications, le recrutement, la formation, l’information, ainsi que la planification des interventions et fournissent au commandant les dossiers de base nécessaires au commandement. \*
-
-<sup>5</sup> … \*
-
-<sup>6</sup> … \*
-
-<sup>7</sup> … \*
-
-###### Art. 5 \* Gendarmerie
+###### Art. 4 Gendarmerie a) Organisation
 
 <sup>1</sup> La gendarmerie comprend:
 
-- a) trois unités régionales, à savoir:
-  -  l'arrondissement I, regroupant les districts du Haut-Valais,
-  -  l'arrondissement II, regroupant les districts du Valais central,
-  -  l'arrondissement III, regroupant les districts du Bas-Valais;
-- b) des unités spécialisées, notamment:
-  -  la section d'intervention, comprenant un groupe interventions et un groupe recherches.
+- a) trois arrondissements régionaux, soit l'arrondissement du Haut-Valais, du Valais central et du Bas-Valais;
+- b) des sections spécialisées, soit:
+  -  la section unités spéciales,
+  -  la section circulation.
 
-<sup>2</sup> Chaque arrondissement comprend des bases territoriales A, à Brigue et Viège pour l'arrondissement I, à Sierre et Sion pour l'arrondissement II et à Martigny et Monthey pour l'arrondissement III.
+###### Art. 5 b) Arrondissements régionaux
 
-<sup>3</sup> En outre, chaque arrondissement comprend des bases territoriales B et des postes décentralisés dont le nombre, l'importance et l'emplacement sont fixés selon les besoins du service.
+<sup>1</sup> Chaque arrondissement régional comprend:
 
-<sup>4</sup> La base territoriale A dispose d'un piquet de réserve et d'intervention pour l'arrondissement en offrant un service de guichet régulier avec l'effectif renforcé y relatif. La base territoriale B intervient dans le cadre de son secteur, n'effectue en principe aucun service de piquet et offre un service de guichet restreint. Le poste intervient dans son rayon et n'offre pas de service de guichet, sauf besoins temporaires reconnus.
+- a) une unité mobile qui assure principalement la présence policière et la permanence de l'intervention 24 heures sur 24 dans tous les secteurs de l'arrondissement, y compris sur les routes nationales;
+- b) des bases territoriales A, des bases territoriales B et des postes, qui assurent principalement les tâches de la police de proximité, de la police administrative et effectuent les constats et enquêtes judiciaires de leur compétence. Les bases territoriales A offrent un service de guichet régulier. Les bases territoriales B et les postes offrent un service de guichet restreint;
+- c) un bureau de conduite d'arrondissement qui assure la planification, la coordination opérationnelle ainsi que la supervision administrative de l'arrondissement.
 
-<sup>5</sup> L'unité mobile assure la permanence d'intervention dans tous les secteurs d'un arrondissement, y compris sur la route nationale. Les différents groupes qui la composent se répartissent, en principe, dans les bases territoriales A.
+###### Art. 6 c) Section unités spéciales
 
-<sup>6</sup> Le chef d'arrondissement de gendarmerie prend son service dans l'une et l'autre base territoriale A de son arrondissement, en fonction des besoins du service.
+<sup>1</sup> La section unités spéciales comprend:
 
-###### Art. 6 \* Police de sûreté
+- a) un groupe d'intervention;
+- b) un groupe canin;
+- c) un groupe renvois;
 
-<sup>1</sup> La police de sûreté comprend:
+<sup>2</sup> La section unités spéciales appuie les unités opérationnelles lors d'interventions à risques. Elle coordonne également les renvois en matière de migrations.
 
-- a) trois unités régionales, à savoir:
-  -  l'arrondissement I pour les districts du Haut-Valais, à Viège,
-  -  l'arrondissement II pour les districts du Valais central, à Sion,
-  -  l'arrondissement III pour les districts du Bas-Valais, à Saint- Maurice;
-- b) des unités spécialisées, notamment:
-  -  la section d'identité judiciaire, comprenant le groupe d'identification et le groupe de coordination,
-  -  la section financière couvrant notamment les domaines de la criminalité économique et le blanchiment d'argent,
-  -  la section stupéfiants chargée en priorité de la répression du trafic illicite des stupéfiants,
-  -  la section observation effectuant la recherche du renseignement en matière de police judiciaire,
-  -  le groupe d'investigations spéciales exécutant les mandats du Ministère public de la Confédération.
+###### Art. 7 d) Section circulation
 
-###### Art. 7 \* Services généraux
+<sup>1</sup> La section circulation comprend:
 
-<sup>1</sup> Les services généraux comprennent des unités spécialisées, notamment:
+- a) des groupes techniques;
+- b) un groupe chargé du centre de compétences du trafic lourd;
+- c) un groupe de prévention routière;
+- d) un groupe chargé du bureau de la circulation.
 
-- a) \* la centrale d'engagement et l'état-major de crise de la Police cantonale;
-- b) la section formation et prévention;
-- c) la section administration générale;
-- d) la section technique/intendance/matériel;
-- e) la section informatique et documentation;
-- f) la section information.
+<sup>2</sup> La section circulation appuie les arrondissements de gendarmerie lors de contrôles spécifiques et techniques liés à la circulation routière. Elle coordonne également les activités d'éducation et de prévention routière et gère les tâches administratives liées notamment aux constats d'accident et d'infractions.
 
-###### Art. 8 \* Coordination judiciaire
+###### Art. 8 Police judiciaire a) Organisation
 
-<sup>1</sup> La coordination judiciaire incombe au groupe coordination de la section d'identification, qui recueille, exploite et diffuse les renseignements dans les arrondissements et les unités spécialisées.
+<sup>1</sup> La police judiciaire comprend:
 
-<sup>2</sup> Les chefs d'arrondissement de la police de sûreté et de la gendarmerie sont chargés d'effectuer la synthèse des enquêtes et opérations de lutte contre la criminalité qui se déroulent dans leur secteur et d'en informer le groupe coordination.
+- a) trois arrondissements régionaux, soit l'arrondissement du Haut-Valais, du Valais central et du Bas-Valais;
+- b) des sections spécialisées, soit:
+  -  la section d'identité judiciaire,
+  -  la section financière,
+  -  la section stupéfiants,
+  -  la section d'appui opérationnel,
+  -  la section mineurs et moeurs,
+  -  la section renseignement, analyse et documentation.
 
-###### Art. 9 \* …
+###### Art. 9 b) Arrondissements régionaux
 
-###### Art. 10 Compétences
+<sup>1</sup> Chaque arrondissement régional prévient les infractions, les recherche, les constate et enquête. Il recueille les indices et les preuves, recherche les auteurs, établit leur identité et les met à disposition de la justice.
 
-<sup>1</sup> Sous réserve des dispositions légales contraires, le Conseil d'Etat exerce une compétence générale en matière de police; il édicte les dispositions nécessaires à l'application de la présente ordonnance et décide, sur proposition du chef du Département dont relève la police, notamment:
+<sup>2</sup> Dans les limites de ses compétences, il coordonne les enquêtes menées sur son territoire.
 
-- a) de l'approbation du règlement de service réglant le détail de l'organisation;
-- b) des missions données à la police cantonale;
-- c) de la création des unités spécialisées et des postes de police pour autant que celle-ci ne soit pas arrêtée dans la présente ordonnance;
-- d) de l'armement et de l'équipement;
-- e) de l'instruction, des nominations et des promotions;
-- f) du montant des indemnités à verser aux membres de la police cantonale;
-- g) des frais et émoluments perçus pour les interventions de police;
-- h) des conventions de collaboration avec les communes.
+###### Art. 10 c) Section d'identité judiciaire
 
-<sup>2</sup> Pour les questions administratives, le corps de la police cantonale dépend du chef du Département.
+<sup>1</sup> La section d'identité judiciaire recherche les traces et indices sur les lieux des infractions et les exploite. Elle identifie les personnes vivantes et mortes.
 
-<sup>3</sup> En matière de police judiciaire, le corps de la police cantonale est fonctionnellement subordonné à la direction de la procédure. Si un membre de la police cantonale est impliqué dans une affaire pénale, le premier procureur désigne les personnes chargées de l'enquête. \*
+###### Art. 11 d) Section financière
 
-<sup>4</sup> Le commandant est chargé de la direction, de l'organisation et de la surveillance de l'ensemble de la police cantonale dans le cadre des structures arrêtées.
+<sup>1</sup> La section financière effectue les enquêtes importantes et complexes dans le domaine de la criminalité économique.
 
-###### Art. 11 Commandement
+<sup>2</sup> Dans les affaires de blanchiment d'argent et de crime organisé, elle conduit et coordonne l'action dans les différentes régions du canton.
 
-<sup>1</sup> Le commandant est assisté d'un état-major de cinq officiers: le chef de la gendarmerie, le chef de la police de sûreté, le chef des services généraux, le chef opérations, le chef d'état-major. Leurs tâches sont définies dans le règlement de service et le cahier des charges établi pour chaque officier. \*
+###### Art. 12 e) Section stupéfiants
 
-<sup>2</sup> Le commandant et son état-major forment le commandement de la police cantonale.
+<sup>1</sup> La section stupéfiants mène les enquêtes prioritairement inhérentes au trafic des stupéfiants.
 
-<sup>3</sup> La permanence est assurée par un des officiers: l'officier de service.
+<sup>2</sup> Elle contrôle régulièrement les lieux fréquentés par les toxicomanes et collabore à la prévention, notamment avec les institutions spécialisées dans la lutte contre les addictions.
 
-<sup>4</sup> Le commandant désigne son remplaçant pour les cas d'absence ou d'empêchement.
+###### Art. 13 f) Section d'appui opérationnel
 
-###### Art. 12 Grades
+<sup>1</sup> La section d'appui opérationnel comprend:
 
-<sup>1</sup> Les grades des policiers portant l'uniforme, sont capitaine, lieutenant, adjudant, sergent-major, sergent, caporal, appointé, gendarme. \*
+- a) un groupe d'observation;
+- b) un groupe technique.
 
-<sup>2</sup> A la police de sûreté, les grades sont: commissaire, inspecteur-chef, inspecteur principal, inspecteur I, inspecteur II, inspecteur III, agent de sûreté. \*
+<sup>2</sup> Elle seconde les unités dans la recherche du renseignement et dans la recherche ciblée de personnes ainsi que dans la mise en oeuvre de moyens techniques.
 
-<sup>3</sup> L'arrondissement et l'unité spécialisée sont dirigés par un lieutenant ou un adjudant, respectivement un inspecteur-chef ou un inspecteur principal selon les responsabilités et les exigences liées à la fonction. En vertu des mêmes critères, les bases territoriales et les groupes sont dirigés par un sergent-major ou un sergent, respectivement par un inspecteur principal ou un inspecteur I. \*
+###### Art. 14 g) Section mineurs et moeurs
 
-<sup>4</sup> Demeure réservé l'engagement des fonctionnaires administratifs et scientifiques de police à ces différents postes lorsque la nécessité en est établie. \*
+<sup>1</sup> La section mineurs et moeurs traite les affaires concernant la délinquance juvénile et assure la coordination de la prévention.
 
-###### Art. 13 Effectif
+<sup>2</sup> Elle prend en charge les affaires de moeurs et procède aux auditions en application des mesures spéciales du code de procédure pénale suisse visant à protéger les victimes et les enfants.
 
-<sup>1</sup> L'effectif de la police cantonale est déterminé par le Conseil d'Etat. Il est au maximum de un policier pour 650 habitants. \*
+<sup>3</sup> Elle coordonne les tâches confiées à la police cantonale selon la législation sur la prostitution et les enquêtes en matière de traite des êtres humains.
 
-<sup>2</sup> La dotation intervient en fonction des disponibilités budgétaires. \*
+###### Art. 15 h) Section renseignement, analyse et documentation
 
-<sup>3</sup> Ne sont pas comptabilisés dans l'effectif du corps: \*
+<sup>1</sup> La section renseignement, analyse et documentation comprend:
 
-- a) \* les fonctionnaires administratifs de police qui, par la nature de leurs fonctions, secondent de manière étroite et permanente les membres du corps dans l'accomplissement des missions ne requérant pas la formation de policier;
-- b) \* le personnel civil qui assure l'intendance.
+- a) un groupe d'investigations spéciales et de lutte contre la violence lors de manifestations sportives;
+- b) un groupe de coordination et de documentation;
+- c) un groupe investigation numérique.
 
-<sup>4</sup> … \*
+<sup>2</sup> Elle collecte, traite et exploite de manière permanente le renseignement et les statistiques au profit des unités opérationnelles et du commandement.
 
-###### Art. 14 Délégation de compétence - Voie de service - Ordre de service
+###### Art. 16 Bureau de conduite
 
-<sup>1</sup> Sauf instruction contraire du commandant, chaque officier est investi d'une délégation générale de compétence pour toutes les affaires ordinaires dévolues à son service. Il peut déléguer, sous sa responsabilité, une partie de ses pouvoirs au lieutenant/adjudant, respectivement à l'inspecteur-chef. \*
+<sup>1</sup> Les unités opérationnelles disposent d'un bureau de conduite, qui fournit un appui direct au chef d'unité concernant la gestion stratégique, opérationnelle et la planification de l'unité.
 
-<sup>2</sup> La voie de service est la règle.
+<sup>2</sup> Le bureau de conduite est dirigé par le remplaçant du chef de l'unité.
 
-<sup>3</sup> Le commandant élabore le règlement de service et édicte les ordres de service nécessaires à la bonne marche du corps de police.
+###### Art. 17 Structures opérationnelles additionnelles
 
-# 3 Recrutement, admission, avancement et mutation des policiers
+<sup>1</sup> La police cantonale dispose de structures opérationnelles additionnelles, mobilisées par le commandant en cas de nécessité et dont la responsabilité incombe à un officier.
 
-###### Art. 15 Recrutement
+###### Art. 18 Service de piquet
 
-<sup>1</sup> L'accès à l'apprentissage de police, à l'école d'aspirants gendarmes ou à l'école d'aspirants inspecteurs de sûreté intervient en fonction des aptitudes spécifiques que requiert la profession et sur la base d'examens.
+<sup>1</sup> Les unités opérationnelles disposent de piquets d'intervention et de commandement dont le nombre et l'organisation sont définis par le commandant.
 
-<sup>2</sup> Un règlement du Conseil d'Etat arrêtera les conditions d'admission à ces épreuves, l'organisation de l'apprentissage de police et des écoles d'aspirants, ainsi que la formation continue.
+## 2.2 Unités d'appui
 
-<sup>3</sup> Sur demande de l'autorité compétente, les agents des polices municipales peuvent être admis à suivre les cours organisés par la police.
+###### Art. 19 Direction et controlling
 
-###### Art. 16 Admission - Nomination - Démission
+<sup>1</sup> L'unité direction et controlling fournit un appui direct au commandant, notamment dans les domaines de la gestion des ressources humaines, du suivi des dossiers stratégiques du corps de police et du controlling du service.
 
-<sup>1</sup> Peut être admis dans les rangs de la police cantonale:
+<sup>2</sup> Le chef de l'unité fonctionne en qualité d'adjoint du commandant.
 
-- a) celui qui a fréquenté avec succès l'apprentissage ou l'une des écoles d'aspirants mentionnées à l'article 15;
-- b) celui qui est au bénéfice d'une formation jugée équivalente.
+###### Art. 20 Communication et prévention
 
-<sup>2</sup> En outre, la nomination aux fonctions de commandant, de chef de service et de chef d'une unité territoriale ou spécialisée doit être précédée d'une mise au concours au Bulletin officiel. Demeurent réservées les possibilités de mutation avec un collaborateur du même rang. A qualités égales, la préférence est donnée aux candidats faisant déjà partie du corps. \*
+<sup>1</sup> L'unité communication et prévention est chargée de la communication interne et externe au corps de police ainsi que de la prévention de la criminalité. Elle informe la population par l'intermédiaire des médias et de l'Internet.
 
-<sup>3</sup> Un agent nommé à titre définitif peut démissionner en tout temps, moyennant six mois de préavis; le Conseil d'Etat est compétent pour abréger ce délai. Si les rapports de service sont résiliés à la demande de l'agent ou consécutivement à une faute de sa part avant l'expiration d'un délai de cinq ans, les frais de formation professionnelle assumés par le canton devront être remboursés à concurrence de 10'000 francs dont il y a lieu de déduire 2'000 francs par année effective de service. \*
+###### Art. 21 Planification
 
-<sup>4</sup> Tout aspirant démissionnaire ou licencié par sa faute est redevable d'une indemnité fixée par le règlement du Conseil d'Etat sur l'école d'aspirants. \*
+<sup>1</sup> L'unité planification gère la centrale d'engagement de la police cantonale, qui fonctionne également comme centrale cantonale d'alerte et d'alarme, et sa redondance. Elle est également chargée de la formation de base et continue, ainsi que de la planification de la gestion de crises.
 
-###### Art. 17 Formation continue
+<sup>2</sup> Le chef de l'unité fonctionne comme chef d'état-major de crise de la police cantonale en cas de nécessité.
 
-<sup>1</sup> La formation continue est assurée par la section formation et prévention. Le personnel désigné par le commandant est tenu de participer aux cours dispensés par cette section et à ceux qui pourraient être organisés par d'autres autorités ou institutions. \*
+###### Art. 22 Administration et affaires juridiques
 
-###### Art. 18 Avancement
+<sup>1</sup> L'unité administration et affaires juridiques est chargée des dossiers juridiques et législatifs, de la gestion financière, des séquestres et de la chancellerie. Elle gère également le bureau cantonal des armes et veille à l'application de la législation sur les entreprises de sécurité.
 
-<sup>1</sup> L'avancement des policiers relève de la compétence du Conseil d'Etat. Sa décision se fonde:
+###### Art. 23 Logistique
 
-- a) sur la qualité de la prestation fournie dans la fonction occupée, et
-- b) sur le résultat d'examens établissant l'aptitude des postulants, et
-- c) \* sur la base des années de service, soit en principe au plus tôt après:
-  -  trois ans pour le grade d'appointé ou d'inspecteur III,
-  -  neuf ans pour le grade de caporal ou d'inspecteur II,
-  -  treize ans pour le grade de sergent ou d'inspecteur I.
+<sup>1</sup> L'unité logistique est chargée du soutien matériel, informatique et technique (télécommunications) du corps, de la gestion des locaux, de l'intendance, du garage et de l'entretien des véhicules.
 
-<sup>2</sup> L'accession à une fonction de sergent-major, d'inspecteur principal, d'adjudant, de lieutenant, d'inspecteur-chef ou d'officier doit répondre à un besoin structurel. \*
+###### Art. 24 Organisation
 
-###### Art. 19 Mutation
+<sup>1</sup> Les unités d'appui sont organisées en sections ou en groupes.
 
-<sup>1</sup> La durée d'affectation à un poste ou à une fonction est dépendante des exigences du service et de la situation familiale de l'intéressé.
+<sup>2</sup> Elles peuvent disposer d'un bureau de conduite, chargé de la gestion administrative, de l'engagement et de la planification de l'unité.
 
-<sup>2</sup> Les mutations sont de la compétence du commandant.
+###### Art. 25 Service de piquet
 
-# 4 Modes d'intervention
+<sup>1</sup> Les unités d'appui peuvent disposer de piquets de réserve et d'intervention dont le nombre et l'organisation sont définis par le commandant.
 
-###### Art. 20 Principes
+## 2.3 Fanfare et service d'honneur
 
-<sup>1</sup> Les interventions de police doivent être dictées par un motif d'intérêt public et respecter le principe de proportionnalité.
+###### Art. 26 Fanfare
 
-<sup>2</sup> L'uniforme sert de légitimation. Les membres de la police en civil se légitiment au moyen de leur carte de police lors de leurs interventions officielles sauf si des circonstances exceptionnelles les en empêchent.
+<sup>1</sup> La police cantonale dispose d'une fanfare composée en particulier de membres du corps et d'autres collaborateurs de l'Etat du Valais.
 
-###### Art. 21 Contrôle d'identité
+<sup>2</sup> Le Conseil d'Etat est compétent pour autoriser les répétitions et les productions de la fanfare ainsi que les séances du comité sur le temps de service. Cette compétence peut être déléguée au commandant.
 
-<sup>1</sup> Les policiers ont le droit d'exiger de toute personne qu'ils interpellent dans l'exercice de leur fonction qu'elle justifie de son identité.
+<sup>3</sup> Le commandant règle l'organisation et les modalités d'engagement par une instruction de service et des ordres de service spécifiques.
 
-<sup>2</sup> Si la personne n'est pas en mesure de justifier de son identité et qu'un contrôle supplémentaire se révèle nécessaire, elle peut être conduite dans un poste ou un bureau de police pour y être identifiée.
+###### Art. 27 Service d'honneur
 
-<sup>3</sup> Cette identification doit être menée sans délai; une fois cette formalité accomplie, la personne quitte immédiatement les locaux de la police.
+<sup>1</sup> La police cantonale dispose d'un service d'honneur, en habit de cérémonie, dont les membres proviennent de l'ensemble de ses unités.
 
-###### Art. 22 Mesures sur la personne
+<sup>2</sup> Le détachement d'honneur est mis sur pied notamment lors d'obsèques de personnalités et de manifestations cantonales.
 
-<sup>1</sup> La personne prévenue ou, s'il y a péril en la demeure, celle suspectée d'avoir commis un crime ou un délit peut être soumise à des mesures d'identification telles que prise de photographie ou d'empreintes, propres à établir son identité ou sa culpabilité.
+<sup>3</sup> Le commandant règle l'organisation, les modalités d'engagement et les différentes évolutions par une instruction de service.
 
-<sup>2</sup> Il en est de même en cas de besoin et sur décision d'un officier pour la personne dont l'identité est douteuse et ne peut être établie par aucun autre moyen, en particulier lorsqu'elle est soupçonnée de donner des indications inexactes.
+## 2.4 Echelle des grades et effectif du corps en policiers
 
-<sup>3</sup> Le matériel photographique, dactylographique ou autre recueilli sera détruit conformément à la loi concernant les dossiers de police judiciaire.
+###### Art. 28 Echelle des grades
 
-###### Art. 23 Contrôle des véhicules et contenants
+<sup>1</sup> Le chef de la police cantonale porte le grade de commandant.
 
-<sup>1</sup> S'il y a péril en la demeure, les policiers peuvent fouiller les véhicules et contenants susceptibles de renfermer des objets de provenance délictueuse ainsi que des objets ayant servi ou devant servir à commettre des infractions.
+<sup>2</sup> Les officiers d'état-major portent le grade de lieutenant-colonel.
 
-###### Art. 24 Fouille des personnes
+<sup>3</sup> Les autres grades de la police cantonale, respectivement de la police judiciaire, sont les suivants:
 
-<sup>1</sup> Les policiers peuvent fouiller, conformément au code de procédure pénale suisse, pour des raisons de sécurité, les personnes qui: \*
+- a) officiers: major, capitaine et lieutenant;
+- b) sous-officiers supérieurs: adjudant, sergent-major; inspecteur principal;
+- c) sous-officiers: sergent, caporal; inspecteur principal adjoint, inspecteur I;
+- d) agents: appointé, gendarme; inspecteur II, inspecteur III;
+- e) agents en formation: aspirants.
 
-- a) \* sont arrêtées ou appréhendées en vue d'être amenées devant la direction de la procédure;
-- b) \* sont soupçonnées d'avoir commis un crime ou un délit et de détenir le produit de leur infraction ou les instruments de sa commission;
-- c) sont soupçonnées de porter des armes;
-- d) sont retenues, par suite d'échec du contrôle d'identité, pour vérification complémentaire.
+<sup>4</sup> Les remplaçants des chefs d'unités opérationnelles portent le grade de majors.
 
-<sup>2</sup> Pour des motifs de recherche, ils peuvent fouiller les personnes inconscientes, en état de détresse ou décédées et, s'il y a péril en la demeure, toute autre personne.
+<sup>5</sup> Les arrondissements et les sections spécialisées des unités opérationnelles sont dirigés par un capitaine dont le remplaçant est un lieutenant.
 
-<sup>3</sup> Lorsqu'elle s'avère nécessaire, la fouille doit être adaptée aux circonstances et aussi prévenante que possible. Sauf si la sécurité immédiate l'exige impérativement, les personnes fouillées ne doivent l'être que par des policiers du même sexe.
+<sup>6</sup> L'officier d'état-major en charge d'une unité d'appui désigne son remplaçant parmi ses subordonnés. Les chefs de section des unités d'appui portent le grade de capitaine.
 
-###### Art. 25 Arrestation
+###### Art. 29 Effectif du corps en policiers
 
-<sup>1</sup> En dehors des cas de flagrant délit, les policiers notifient le mandat d'arrêt à l'intéressé lors de l'arrestation.
+<sup>1</sup> L'effectif du corps en policiers est déterminé par le Conseil d'Etat. Il est au maximum d'un policier pour 650 habitants.
 
-<sup>2</sup> Si le mandat d'arrêt n'est pas en mains du policier, il est donné connaissance à l'intéressé du motif de son arrestation.
+<sup>2</sup> La dotation intervient en fonction des disponibilités budgétaires.
 
-###### Art. 25a \* …
+# 3 Conservation des données de police
 
-###### Art. 25b \* …
+###### Art. 30 Principe
 
-###### Art. 25c \* …
+<sup>1</sup> Les données recueillies par la police cantonale dans l'accomplissement de ses tâches sont conservées en vue de les réutiliser à des fins de police.
 
-# 5 Statut des membres de la police cantonale
+###### Art. 31 Durée de conservation
 
-###### Art. 26 Principe
+<sup>1</sup> La durée de conservation des données:
 
-<sup>1</sup> Sous réserve de la loi sur la police cantonale, de la présente ordonnance et des dispositions spéciales, et en application de l'article 8 de la loi précitée, la législation fixant le statut des fonctionnaires et employés de l'Etat du Valais s'applique aux membres de la police cantonale, aux aspirants et aux apprentis. \*
+- a) de police judiciaire est réglementée par la législation concernant les dossiers de police judiciaire;
+- b) de police routière ou de police administrative est fixée à 7 ans;
+- c) de sécurité publique est fixée à 10 ans.
 
-<sup>2</sup> Le statut des apprentis est, en outre, réglé par les dispositions impératives du droit fédéral et cantonal.
+<sup>2</sup> Les données relatives à la disparition d'une personne sont conservées tant que la personne disparue n'a pas été retrouvée. Cette durée ne peut toutefois excéder 50 ans.
 
-###### Art. 27 Comportement hors service
+<sup>3</sup> Les délais de conservation fixés par le droit fédéral sont réservés.
 
-<sup>1</sup> Les membres de la police cantonale adopteront en tout temps un comportement compatible avec leur fonction.
+<sup>4</sup> Lorsque des fichiers contiennent des données de types différents, le délai de conservation le plus long s'applique.
 
-<sup>2</sup> Ils signaleront tous les faits de nature à intéresser les autorités administratives ou judiciaires, et, au besoin, interviendront.
+###### Art. 32 Prolongation
 
-###### Art. 28 Réprimande
+<sup>1</sup> A l'échéance du délai de conservation, le commandant peut décider, sur la base des circonstances d'un cas d'espèce, de prolonger la conservation des données échues pour une durée qu'il détermine. Celle-ci ne peut toutefois excéder le délai maximal prévu par la loi.
 
-<sup>1</sup> La réprimande, infligée sous forme de blâme oral ou écrit, est de la compétence du commandant; la commission disciplinaire n'est pas saisie du cas.
+<sup>2</sup> La prolongation est admise notamment:
 
-<sup>2</sup> La décision est susceptible de recours au Conseil d'Etat.
+- a) lorsque la conservation des données échues demeure nécessaire pour la prévention ou la poursuite d'infractions pénales graves;
+- b) lorsque la conservation se justifie pour des motifs particuliers, entre autres d'ordre scientifique, didactique ou statistique.
 
-###### Art. 29 Domicile
+# 4 Statut des membres de la police cantonale
 
-<sup>1</sup> Sauf circonstance exceptionnelle, les membres de la police cantonale doivent être domiciliés à un endroit leur permettant de se rendre à leur lieu habituel de travail dans un délai fixé par le commandant selon les impératifs de la fonction.
+## 4.1 Policiers
 
-<sup>2</sup> Pour les besoins du service, ils peuvent être tenus d'occuper les logements de service.
+###### Art. 33 Conditions d'admission
 
-###### Art. 30 Durée du travail, congés et vacances
+<sup>1</sup> Pour être admis en qualité de policier, il faut:
 
-<sup>1</sup> Les membres de la police cantonale sont tenus d'effectuer les heures de service supplémentaires que requiert la bonne marche du service.
+- a) être citoyen suisse;
+- b) avoir un casier judiciaire vierge et jouir d'une excellente réputation;
+- c) avoir une bonne condition physique et une bonne santé;
+- d) être au bénéfice d'une formation académique, professionnelle ou militaire reconnue;
+- e) être titulaire du brevet fédéral d'aptitude ou d'un titre jugé équivalent;
+- f) ne pas faire l'objet de poursuites pour dettes et faillite, ni faire l'objet d'un acte de défaut de biens.
 
-<sup>2</sup> Ils ont droit, au minimum, à un dimanche de congé par mois.
+<sup>2</sup> L'autorité d'engagement statue sur les cas particuliers.
 
-<sup>3</sup> Si les circonstances l'exigent, le commandant peut exceptionnellement suspendre provisoirement les congés et les vacances.
+###### Art. 34 Affectation et mutation
 
-###### Art. 31 Assistance judiciaire
+<sup>1</sup> Les affectations et les mutations sont de la compétence du commandant et répondent aux exigences de service.
 
-<sup>1</sup> Lorsqu'un membre de la police cantonale est impliqué dans une procédure civile, pénale ou administrative en raison d'un acte survenu dans l'exercice de ses fonctions, l'Etat lui garantit, en principe, l'assistance d'un avocat.
+<sup>2</sup> Il peut être tenu compte de la situation familiale de l'intéressé lors d'affectation ou de mutation.
 
-###### Art. 32 Armement, équipement et habillement
+###### Art. 35 Avancement et promotion
 
-<sup>1</sup> Les membres de la police cantonale sont armés, équipés et habillés (uniformes) aux frais de l'Etat; ils sont tenus à restitution en cas de démission, de renvoi ou de départ à la retraite. \*
+<sup>1</sup> L'avancement relève du chef de département et a lieu en tenant compte:
 
-<sup>2</sup> L'habillement est renouvelé périodiquement selon les besoins dûment motivés et contrôlés.
+- a) des états de service;
+- b) de la réussite d'examens d'aptitudes;
+- c) des années de service.
 
-<sup>3</sup> … \*
+<sup>2</sup> Peut prétendre au grade:
 
-###### Art. 33 Assurances
+- a) d'appointé ou d'inspecteur II, l'agent ayant au moins trois années de service révolus;
+- b) de caporal ou d'inspecteur I, l'agent ayant au moins neuf années de service révolus;
+- c) de sergent ou d'inspecteur principal adjoint, l'agent ayant au moins treize années de service révolus.
 
-<sup>1</sup> L'Etat assure les membres de la police cantonale contre les accidents professionnels et non professionnels.
+<sup>3</sup> La promotion ou l'engagement à un grade d'officier d'Etat-major, d'officier et de sous-officier supérieurs doit répondre à un besoin structurel, se fait par voie de mise au concours interne ou externe et relève des dispositions de la législation sur le personnel de l'Etat.
 
-<sup>2</sup> Il assure également contre les accidents et les conséquences de la responsabilité civile les personnes qui prêtent assistance à la police.
+###### Art. 36 Tir, sécurité personnelle et condition physique
 
-<sup>3</sup> … \*
+<sup>1</sup> Les policiers doivent être, en tout temps, aptes à remplir leur mission. Dans ce sens, ils doivent se maintenir en bonne condition physique.
 
-# 6 Dispositions finales et transitoires
+<sup>2</sup> Le commandant prescrit, par des instructions ou des ordres de service, des entraînements obligatoires, notamment dans le domaine du tir, de la sécurité personnelle et du sport.
 
-###### Art. 34 Abrogation et modification du droit antérieur
+###### Art. 37 Equipement
 
-<sup>1</sup> Toutes les dispositions contraires à la présente ordonnance sont abrogées, en particulier: le règlement d'exécution de la loi sur la police cantonale du 4 juin 1969.
+<sup>1</sup> Selon leur mission et leur affectation, les policiers peuvent être tenus de porter un uniforme et des insignes.
 
-<sup>2</sup> Sont notamment modifiées et adoptées les dispositions suivantes:
+<sup>2</sup> En service, les policiers sont armés.
 
-- a) \* …
-- b) l'article 7 de l'arrêté concernant la perception de la taxe sur les chiens du 13 décembre 1976;
-- c) l'article 3 du règlement d'exécution, modifié le 28 octobre 1966, de la loi sur les affiches-réclame du 21 janvier 1930;
-- d) l'article 18 du règlement d'exécution du 21 avril 1954 de la loi sur le timbre du 14 novembre 1953;
-- e) l'article 27 du règlement d'exécution du 3 mai 1937 de la loi du 11 novembre 1926 concernant l'exécution de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels;
-- f) sans objet par l'approbation de la loi sur les représentations cinématographiques et autres spectacles analogues;
-- g) sans objet par l'abrogation de la loi sur les contraventions de la police;
-- h) l'article 6 alinéa 1 de l'arrêté concernant la protection des plantes sauvages du 3 avril 1936;
-- i) l'article 3 de l'arrêté concernant la protection de la vallée de la Borgne du 25 avril 1984;
-- j) l'article 3 de l'arrêté concernant la protection du site paléontologique du Vieux-Emosson du 9 novembre 1983;
-- k) l'article 9 alinéa 1 de l'ordonnance concernant l'établissement et l'exploitation de téléphériques et skilifts sans concession fédérale du 5 février 1958.
+<sup>3</sup> Ils sont équipés aux frais de l'Etat selon les directives du commandant. Ils sont tenus à la restitution en cas de démission, de licenciement ou de départ à la retraite. Le chef du département est compétent pour décider sur le rachat d'une pièce d'équipement, sur préavis du commandant.
 
-###### Art. 35 Disposition transitoire
+<sup>4</sup> Le commandant délivre une carte de police aux policiers.
 
-<sup>1</sup> Les avoirs constitués sous les dénominations "Masse de police" ainsi que "Caisse au décès et de secours" seront transférés aux ayants droit et soumis au droit privé.
+###### Art. 38 Obligation d'intervenir
 
-###### Art. 36 Droits acquis
+<sup>1</sup> En cas d'urgence, de flagrant délit ou de péril en la demeure, les policiers sont tenus d'intervenir ou, en raison du danger, de signaler les faits, même en dehors de leur temps de travail.
 
-<sup>1</sup> La situation matérielle et le grade des membres de la police cantonale actuellement en service ne sont pas modifiés du fait de l'entrée en vigueur de la présente ordonnance.
+<sup>2</sup> Dans ce cas, ils sont considérés comme étant en service.
 
-###### Art. 37 Entrée en vigueur
+###### Art. 39 Domicile
 
-<sup>1</sup> Le Conseil d'Etat veillera à l'exécution de la présente ordonnance dont il fixe l'entrée en vigueur.
+<sup>1</sup> Les policiers doivent être domiciliés en Valais, sauf circonstance exceptionnelle et pour autant qu'ils puissent se rendre à leur lieu habituel de travail dans un délai fixé par le commandant.
 
-RCV RO/AGS 1987 f 211, 116 | d 215, 119
+<sup>2</sup> Selon les besoins du service et leur fonction, ils peuvent être tenus d'élire domicile dans un secteur défini.
+
+###### Art. 40 Service militaire
+
+<sup>1</sup> Les policiers sont exemptés du service militaire conformément à la loi fédérale sur l'armée et l'administration militaire. Ils ne peuvent dès lors pas prétendre à une école d'avancement (école de sous-officier ou d'officier).
+
+<sup>2</sup> Demeurent réservées des affectations dans des unités militaires spécifiques. Le commandant est compétent pour statuer sur les exceptions.
+
+###### Art. 41 Indemnité lors de la cessation des rapports de service
+
+<sup>1</sup> Les policiers qui démissionnent ou sont licenciés par leur faute avant d'avoir accompli cinq années de service sont en principe redevables d'un montant de 50'000 francs, correspondant à une participation aux frais de formation professionnelle assumés par le canton. Ce montant est réduit proportionnellement aux années effectives de service.
+
+###### Art. 42 Congés, vacances et heures supplémentaires
+
+<sup>1</sup> Si des circonstances exceptionnelles l'exigent, le commandant peut interdire la prise de vacances et de congés pendant une durée limitée. Il peut également imposer des vacances, les déplacer, voire ordonner le retour des policiers de leurs vacances. Dans ces cas, l'Etat prend à sa charge les frais éventuels encourus par les policiers.
+
+<sup>2</sup> Les policiers sont tenus d'effectuer les heures supplémentaires requises par les impératifs du Service.
+
+###### Art. 43 Comportement
+
+<sup>1</sup> Les policiers éviteront, y compris hors service, tout comportement de nature à porter atteinte au crédit de leur fonction.
+
+###### Art. 44 Procédure disciplinaire relative au blâme
+
+<sup>1</sup> Les dispositions de la loi sur le personnel de l'Etat du Valais s'appliquent lors d'une procédure disciplinaire relative au blâme.
+
+## 4.2 Auxiliaires de police
+
+###### Art. 45 Définition
+
+<sup>1</sup> Les auxiliaires de police sont:
+
+- a) les collaborateurs civils;
+- b) les assistants de sécurité publique.
+
+<sup>2</sup> Ils peuvent être appelés à prêter serment.
+
+###### Art. 46 Conditions d'admission
+
+<sup>1</sup> Pour être admis en qualité d'auxiliaire de police, il faut:
+
+- a) être majeur;
+- b) avoir un casier judiciaire vierge et justifier d'une excellente réputation;
+- c) ne pas faire l'objet de poursuites pour dettes et faillite, ni faire l'objet d'un acte de défaut de biens.
+
+<sup>2</sup> La mission attribuée au sein du corps définit la formation professionnelle souhaitée.
+
+###### Art. 47 Collaborateurs civils
+
+<sup>1</sup> Les collaborateurs civils assermentés sont notamment les analystes financiers, les spécialistes en investigations criminelles, les collaborateurs techniques du centre de compétences du trafic lourd, les porte-paroles.
+
+<sup>2</sup> Les collaborateurs civils qui fournissent un soutien au corps de police, notamment le personnel administratif, les employés du garage de la police, les intendants et le personnel de conciergerie, ne sont pas assermentés.
+
+###### Art. 48 Assistant de sécurité publique a) Conditions d'admission
+
+<sup>1</sup> Pour être admis en qualité d'assistant de sécurité publique, il faut:
+
+- a) remplir les conditions pour être admis comme auxiliaire de police;
+- b) jouir d'une bonne condition physique et d'une excellente santé;
+- c) être au bénéfice du permis de conduire des catégories nécessaires à la fonction;
+- d) être titulaire d'un certificat fédéral de capacité ou d'une formation jugée équivalente, et
+- e) avoir suivi une formation d'assistant de sécurité publique et obtenu le diplôme ou un titre équivalent.
+
+###### Art. 49 b) Tâches
+
+<sup>1</sup> Les assistants de sécurité publique effectuent notamment les tâches suivantes:
+
+- a) soutenir les agents de la gendarmerie;
+- b) transporter les détenus;
+- c) travailler comme opérateur au sein des centrales d'engagement.
+
+<sup>2</sup> Selon leur fonction et le type de mission attribuée, ils peuvent être formés et autorisés à faire usage des moyens de contrainte prévus par l'ordonnance sur l'usage des moyens de contrainte par la police cantonale, dont l'arme à feu.
+
+<sup>3</sup> Les assistants de sécurité publique portent un uniforme distinct de celui des policiers, qui leur sert de légitimation.
+
+###### Art. 50 c) Tir, sécurité personnelle et condition physique
+
+<sup>1</sup> Les assistants de sécurité publique doivent être, en tout temps, aptes à remplir leur mission. Ce faisant, ils doivent se maintenir en bonne condition physique.
+
+<sup>2</sup> Le commandant prescrit, par des instructions ou des ordres de service, des entraînements obligatoires, notamment dans le domaine de la sécurité personnelle et du sport, ainsi que dans le domaine du tir pour les assistants de sécurité armés.
+
+###### Art. 51 Droit applicable
+
+<sup>1</sup> Sous réserve de dispositions contraires, les articles 34, 35 alinéa 3, 37 alinéas 1 et 3, 39 et 42 à 44 s'appliquent par analogie aux auxiliaires de police.
+
+## 4.3 Aspirants de police
+
+###### Art. 52 Définition
+
+<sup>1</sup> L'aspirant est le membre de la police cantonale en formation auprès d'une école de police ou en stage pratique, dans le but d'obtenir le brevet fédéral de policier compte tenu des directives de l'Institut suisse de police et du Secrétariat d'Etat à la formation, à la recherche et à l'innovation.
+
+<sup>2</sup> L'aspirant ne fait pas partie de l'effectif du corps de police.
+
+###### Art. 53 Conditions d'admission à l'école d'aspirants
+
+<sup>1</sup> Les conditions d'admission à l'école d'aspirants sont les suivantes:
+
+- a) être citoyen suisse ou engagé dans une procédure de naturalisation qui doit être terminée au plus tard à la fin de la formation;
+- b) avoir un casier judiciaire vierge et justifier d'une excellente réputation;
+- c) jouir d'une bonne condition physique et d'une excellente santé;
+- d) être âgé de 18 ans au minimum au moment du dépôt de la candidature;
+- e) être au bénéfice d'une formation achevée conforme aux exigences requises pour la présentation aux examens du brevet fédéral de policier;
+- f) ne pas faire l'objet de poursuites pour dettes et faillite, ni faire l'objet d'un acte de défaut de biens.
+- g) avoir en principe une taille minimale de 160 centimètres pour les femmes et 170 centimètres pour les hommes;
+- h) être titulaire d'un permis de conduire de la catégorie B.
+
+<sup>2</sup> Sont réservées les conditions d'admission complémentaires prévues par le centre de formation.
+
+###### Art. 54 Examen et sélection
+
+<sup>1</sup> Les candidats qui satisfont aux conditions d'admission sont convoqués à un examen. Celui-ci comprend notamment des tests de langues, de sport, des tests psychologiques et psychométriques ainsi que des entretiens d'embauche.
+
+<sup>2</sup> La sélection se déroule par phases éliminatoires.
+
+###### Art. 55 Droit applicable
+
+<sup>1</sup> Les aspirants sont soumis aux mêmes règles que les policiers, applicables par analogie, sous réserve des dispositions qui suivent.
+
+<sup>2</sup> Sont réservées les règles relatives au centre de formation.
+
+###### Art. 56 Heures supplémentaires et indemnités
+
+<sup>1</sup> Durant la période de formation, les aspirants doivent tout leur temps à leur formation. Les heures supplémentaires ne sont pas compensées; les heures de nuit et les activités hors du plan de formation font partie intégrante de la formation.
+
+<sup>2</sup> Sauf directives particulières du commandant, les aspirants n'ont droit à aucune indemnité au sens de l'ordonnance sur le traitement et les indemnités.
+
+###### Art. 57 Rapports de travail
+
+<sup>1</sup> L'engagement des aspirants est de durée déterminée.
+
+<sup>2</sup> Sauf convention contraire, l'engagement peut être résilié par chaque partie moyennant un délai de congé de sept jours durant les trois premiers mois. Après ce terme, le délai de résiliation est d'un mois jusqu'à la fin de la formation.
+
+<sup>3</sup> Les aspirants qui démissionnent ou qui sont licenciés pendant leur formation par leur faute sont redevables d'une indemnité maximale de 50'000 francs, fixée proportionnellement à la durée de la formation suivie.
+
+<sup>4</sup> La réussite de la période de formation ne donne pas droit à un engagement d'office.
+
+# 5 Emoluments forfaitaires
+
+###### Art. 58 Service d'ordre lors de manifestation
+
+<sup>1</sup> Un émolument forfaitaire horaire de 250 francs par agent est perçu en cas:
+
+- a) d'engagement du service d'ordre de la police cantonale lors d'une manifestation non autorisée ou d'une manifestation autorisée pour laquelle les prescriptions de sécurité n'ont pas été observées;
+- b) d'engagement à titre préventif de la police cantonale lors d'un événement organisé dans un but économique, sportif, culturel ou autre;
+- c) d'intervention de la police cantonale, rendue nécessaire principalement par le comportement d'un particulier, ou par les actes de violence commis par des participants à une manifestation.
+
+# T1 Disposition transitoire
+
+###### Art. T1-1 Droit transitoire
+
+<sup>1</sup> La situation salariale des membres de la police cantonale actuellement en service n'est pas péjorée du fait de changements structurels liés à l'entrée en vigueur de la présente ordonnance.
+
+RCV BO/Abl. 52/2017
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 01.10.1986 | 01.01.1987 | Acte législatif | première version | RO/AGS 1987 f 211, 116 \| d 215, 119 |
-| 31.01.1992 | 01.07.1992 | Art. 34 al. 2, a) | abrogé | RO/AGS 1992 f 173 \| d 184 |
-| 27.09.1995 | 01.05.1996 | Titre de l'acte législatif | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 1, a) | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 1, b) | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 1, c) | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 1, d) | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 2 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 2, a) | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 2, b) | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 2, c) | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 al. 3 | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 3 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 al. 2 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 al. 4 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 al. 5 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 al. 6 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 al. 7 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 5 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 6 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 7 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 8 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 9 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 11 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 al. 2 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 al. 3 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 al. 4 | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 14 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 16 al. 2 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 17 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 al. 1, c) | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 al. 1, c), 2. | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 al. 1, c), 3. | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 al. 2 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 24 al. 1, a) | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 26 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 32 al. 1 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 32 al. 3 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 33 al. 3 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 20.12.1995 | 01.01.1997 | Art. 26 al. 1 | modifié | RO/AGS 1996 f 217, 268 \| d 223, 276 |
-| 06.07.2001 | 01.01.2002 | Art. 13 al. 1 | modifié | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 al. 2 | modifié | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 al. 3 | modifié | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 al. 3, a) | introduit | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 al. 3, b) | introduit | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 al. 4 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 16 al. 3 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 16 al. 4 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| 23.03.2005 | 01.01.2005 | Art. 33 al. 3 | abrogé | BO/Abl. 20/2005 |
-| 15.02.2006 | 01.01.2006 | Art. 18 al. 1, c), 1. | modifié | BO/Abl. 17/2006 |
-| 14.03.2007 | 01.07.2007 | Art. 25a | introduit | BO/Abl. 28/2007 |
-| 14.03.2007 | 01.07.2007 | Art. 25b | introduit | BO/Abl. 28/2007 |
-| 14.03.2007 | 01.07.2007 | Art. 25c | introduit | BO/Abl. 28/2007 |
-| 16.12.2008 | 01.06.2009 | Art. 13 al. 1 | modifié | BO/Abl. 20/2009 |
-| 16.12.2008 | 01.06.2009 | Art. 13 al. 2 | modifié | BO/Abl. 20/2009 |
-| 16.12.2008 | 01.06.2009 | Art. 13 al. 3, a) | modifié | BO/Abl. 20/2009 |
-| 16.12.2008 | 01.06.2009 | Art. 13 al. 4 | abrogé | BO/Abl. 20/2009 |
-| 11.02.2009 | 01.01.2011 | Art. 10 al. 3 | modifié | BO/Abl. 13/2009, 26/2010 |
-| 11.02.2009 | 01.01.2011 | Art. 24 al. 1 | modifié | BO/Abl. 13/2009, 26/2010 |
-| 11.02.2009 | 01.01.2011 | Art. 24 al. 1, a) | modifié | BO/Abl. 13/2009, 26/2010 |
-| 11.02.2009 | 01.01.2011 | Art. 24 al. 1, b) | modifié | BO/Abl. 13/2009, 26/2010 |
-| 15.02.2013 | 01.01.2014 | Art. 1 al. 2, a) | modifié | BO/Abl. 9/2013, 52/2013 |
-| 15.02.2013 | 01.01.2014 | Art. 1 al. 2, c) | modifié | BO/Abl. 9/2013, 52/2013 |
-| 15.02.2013 | 01.01.2014 | Art. 4 al. 4 | modifié | BO/Abl. 9/2013, 52/2013 |
-| 15.02.2013 | 01.01.2014 | Art. 7 al. 1, a) | modifié | BO/Abl. 9/2013, 52/2013 |
-| 14.09.2016 | 01.01.2017 | Art. 25a | abrogé | BO/Abl. 39/2016 |
-| 14.09.2016 | 01.01.2017 | Art. 25b | abrogé | BO/Abl. 39/2016 |
-| 14.09.2016 | 01.01.2017 | Art. 25c | abrogé | BO/Abl. 39/2016 |
+| 20.12.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 52/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 01.10.1986 | 01.01.1987 | première version | RO/AGS 1987 f 211, 116 \| d 215, 119 |
-| Titre de l'acte législatif | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 1, a) | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 1, b) | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 1, c) | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 1, d) | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 2 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 2, a) | 27.09.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 2, a) | 15.02.2013 | 01.01.2014 | modifié | BO/Abl. 9/2013, 52/2013 |
-| Art. 1 al. 2, b) | 27.09.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 2, c) | 27.09.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 al. 2, c) | 15.02.2013 | 01.01.2014 | modifié | BO/Abl. 9/2013, 52/2013 |
-| Art. 1 al. 3 | 27.09.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 3 | 27.09.1995 | 01.05.1996 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 al. 2 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 al. 4 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 al. 4 | 15.02.2013 | 01.01.2014 | modifié | BO/Abl. 9/2013, 52/2013 |
-| Art. 4 al. 5 | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 al. 6 | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 al. 7 | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 5 | 27.09.1995 | 01.05.1996 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 6 | 27.09.1995 | 01.05.1996 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 7 | 27.09.1995 | 01.05.1996 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 7 al. 1, a) | 15.02.2013 | 01.01.2014 | modifié | BO/Abl. 9/2013, 52/2013 |
-| Art. 8 | 27.09.1995 | 01.05.1996 | révisé totalement | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 9 | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 10 al. 3 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
-| Art. 11 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 al. 2 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 al. 3 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 al. 4 | 27.09.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 13 al. 1 | 06.07.2001 | 01.01.2002 | modifié | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 al. 1 | 16.12.2008 | 01.06.2009 | modifié | BO/Abl. 20/2009 |
-| Art. 13 al. 2 | 06.07.2001 | 01.01.2002 | modifié | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 al. 2 | 16.12.2008 | 01.06.2009 | modifié | BO/Abl. 20/2009 |
-| Art. 13 al. 3 | 06.07.2001 | 01.01.2002 | modifié | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 al. 3, a) | 06.07.2001 | 01.01.2002 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 al. 3, a) | 16.12.2008 | 01.06.2009 | modifié | BO/Abl. 20/2009 |
-| Art. 13 al. 3, b) | 06.07.2001 | 01.01.2002 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 al. 4 | 06.07.2001 | 01.01.2002 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 al. 4 | 16.12.2008 | 01.06.2009 | abrogé | BO/Abl. 20/2009 |
-| Art. 14 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 16 al. 2 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 16 al. 3 | 06.07.2001 | 01.01.2002 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| Art. 16 al. 4 | 06.07.2001 | 01.01.2002 | introduit | RO/AGS 2001 f 163 \| d 169 |
-| Art. 17 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 al. 1, c) | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 al. 1, c), 1. | 15.02.2006 | 01.01.2006 | modifié | BO/Abl. 17/2006 |
-| Art. 18 al. 1, c), 2. | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 al. 1, c), 3. | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 al. 2 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 24 al. 1 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
-| Art. 24 al. 1, a) | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 24 al. 1, a) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
-| Art. 24 al. 1, b) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
-| Art. 25a | 14.03.2007 | 01.07.2007 | introduit | BO/Abl. 28/2007 |
-| Art. 25a | 14.09.2016 | 01.01.2017 | abrogé | BO/Abl. 39/2016 |
-| Art. 25b | 14.03.2007 | 01.07.2007 | introduit | BO/Abl. 28/2007 |
-| Art. 25b | 14.09.2016 | 01.01.2017 | abrogé | BO/Abl. 39/2016 |
-| Art. 25c | 14.03.2007 | 01.07.2007 | introduit | BO/Abl. 28/2007 |
-| Art. 25c | 14.09.2016 | 01.01.2017 | abrogé | BO/Abl. 39/2016 |
-| Art. 26 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 26 al. 1 | 20.12.1995 | 01.01.1997 | modifié | RO/AGS 1996 f 217, 268 \| d 223, 276 |
-| Art. 32 al. 1 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 32 al. 3 | 27.09.1995 | 01.05.1996 | abrogé | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 33 al. 3 | 27.09.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 33 al. 3 | 23.03.2005 | 01.01.2005 | abrogé | BO/Abl. 20/2005 |
-| Art. 34 al. 2, a) | 31.01.1992 | 01.07.1992 | abrogé | RO/AGS 1992 f 173 \| d 184 |
+| Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
