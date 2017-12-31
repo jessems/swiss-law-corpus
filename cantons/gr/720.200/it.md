@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51172/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51177/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Legge sulle imposte comunali e di culto (LImpCC)
-del 31 agosto 2006 (stato 1 gennaio 2017)
+del 31 agosto 2006 (stato 1 gennaio 2018)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 31 e 94 della Costituzione cantonale2),
@@ -23,9 +23,11 @@ decide:
 Art. 1
 Oggetto della legge
 1
-La presente legge disciplina la riscossione delle imposte dei comuni politici, nonché delle Chiese riconosciute dallo Stato e dei loro comuni parrocchiali.
+La presente legge disciplina la riscossione delle imposte dei comuni politici,
+nonché delle Chiese riconosciute dallo Stato e dei loro comuni parrocchiali.
 2
-Per quanto la presente legge non preveda una regolamentazione diversa, si applicano per analogia le disposizioni della legge cantonale sulle imposte.
+Per quanto la presente legge non preveda una regolamentazione diversa, si
+applicano per analogia le disposizioni della legge cantonale sulle imposte.
 Art. 2
 Imposte comunali
 1
@@ -37,7 +39,8 @@ un'imposta sugli utili da sostanza immobiliare;
 c)
 un ricupero d'imposta e un'imposta penale, nonché multe disciplinari.
 2
-Il comune può riscuotere le seguenti imposte, secondo le disposizioni della presente legge:
+Il comune può riscuotere le seguenti imposte, secondo le disposizioni della
+presente legge:
 a)
 un'imposta sul trapasso di proprietà;
 b)
@@ -82,13 +85,16 @@ Art. 4
 Imposte sul reddito e sulla sostanza
 1
 Il comune riscuote un'imposta sul reddito e sulla sostanza calcolata in per cento
-sull'imposta cantonale semplice. Il comune stabilisce al più tardi nel mese di dicembre il tasso fiscale per l'anno fiscale successivo.
+sull'imposta cantonale semplice. Il comune stabilisce al più tardi nel mese di
+dicembre il tasso fiscale per l'anno fiscale successivo.
 2
 Il soggetto fiscale, l'oggetto fiscale, l'aliquota d'imposta e la determinazione
 dell'imposta si conformano alle disposizioni della legge cantonale sulle imposte 1).
 3
 La tassazione viene eseguita dalle autorità insieme a quella dell'imposta cantonale
-secondo la legge cantonale sulle imposte. Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni. Sono fatti salvi quei casi, in cui viene eseguita soltanto una tassazione comunale.
+secondo la legge cantonale sulle imposte. Lo stesso vale per decisioni su
+opposizione, su ricorso e altre decisioni. Sono fatti salvi quei casi, in cui viene
+eseguita soltanto una tassazione comunale.
 4
 La riscossione delle imposte compete al comune.
 5
@@ -97,11 +103,13 @@ nella competenza del Cantone. *
 Art. 5
 Imposta di frazione
 1
-Per facilitare le aggregazioni di comuni il comune può delegare alle frazioni confi gurate quali enti territoriali la riscossione delle imposte sul reddito e sulla sostanza
-per la durata di dieci anni.
+Per facilitare le aggregazioni di comuni il comune può delegare alle frazioni
+configurate quali enti territoriali la riscossione delle imposte sul reddito e sulla
+sostanza per la durata di dieci anni.
 2
-Frazioni esistenti configurate quali enti territoriali che al 1° gennaio 2009 riscuotono un'imposta sul reddito e sulla sostanza possono continuare a farlo per la durata di
-dieci anni.
+Frazioni esistenti configurate quali enti territoriali che al 1° gennaio 2009
+riscuotono un'imposta sul reddito e sulla sostanza possono continuare a farlo per la
+durata di dieci anni.
 3
 L’articolo 4 si applica per analogia.
 1)
@@ -124,7 +132,8 @@ La compensazione delle perdite e la determinazione dell'aliquota sono limitate a
 territorio comunale.
 4
 La tassazione e la riscossione delle imposte vengono eseguite dall'Amministrazione
-cantonale delle imposte insieme all'imposta cantonale sugli utili da sostanza immobiliare. Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni.
+cantonale delle imposte insieme all'imposta cantonale sugli utili da sostanza
+immobiliare. Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni.
 5
 Il comune decide su domande di condono e sugli stralci amministrativi.
 
@@ -134,14 +143,16 @@ Art. 7
 Imposta sul trapasso di proprietà
 1. In generale
 1
-Il comune riscuote un'imposta sul trapasso di proprietà secondo le disposizioni della presente legge.
+Il comune riscuote un'imposta sul trapasso di proprietà secondo le disposizioni
+della presente legge.
 2
 L'imposta sul trapasso di proprietà viene riscossa in caso di trapasso di proprietà di
 un fondo o di una parte di un fondo situato nel comune.
 Art. 8
 2. Concetto del trapasso di proprietà
 1
-Per trapasso di proprietà si intende ogni trasferimento del potere di disporre effettivamente ed economicamente di un fondo.
+Per trapasso di proprietà si intende ogni trasferimento del potere di disporre
+effettivamente ed economicamente di un fondo.
 2
 Per trapasso economico si intende in particolare:
 a)
@@ -151,8 +162,9 @@ b) * il trasferimento di partecipazioni ad una società immobiliare, se con ciò
 l'acquirente da solo o insieme al coniuge e ai figli minorenni acquisisce la
 maggioranza dei diritti di voto;
 c)
-la costituzione a titolo oneroso su fondi di servitù di diritto privato o di restrizioni di diritto pubblico della proprietà se diminuiscono in modo duraturo ed
-importante il valore di alienazione dei fondi;
+la costituzione a titolo oneroso su fondi di servitù di diritto privato o di
+restrizioni di diritto pubblico della proprietà se diminuiscono in modo
+duraturo ed importante il valore di alienazione dei fondi;
 d)
 la concessione di un diritto di superficie dietro indennità unica.
 3
@@ -171,30 +183,39 @@ Art. 9
 1
 Sono esenti dall'imposta sul trapasso di proprietà:
 a)
-trapassi di proprietà in seguito a successione, divisione ereditaria, legato, anticipo ereditario e donazione;
-b) * trapassi di proprietà tra genitori e discendenti rispettivamente tra suoceri e generi e nuore. Figliastri e figli affiliati sono equiparati ai figli naturali;
+trapassi di proprietà in seguito a successione, divisione ereditaria, legato,
+anticipo ereditario e donazione;
+b) * trapassi di proprietà tra genitori e discendenti rispettivamente tra suoceri e
+generi e nuore. Figliastri e figli affiliati sono equiparati ai figli naturali;
 c)
-trapassi di proprietà tra coniugi e tra partner registrati, nonché sulla base di liquidazioni del regime dei beni;
+trapassi di proprietà tra coniugi e tra partner registrati, nonché sulla base di
+liquidazioni del regime dei beni;
 d)
-trapassi di proprietà ai fini di un raggruppamento di terreni, di un arrotondamento, di uno sfruttamento più razionale delle aziende agricole, di un piano di
-quartiere, di una rettifica dei confini o di un raggruppamento di terreni da costruzione;
+trapassi di proprietà ai fini di un raggruppamento di terreni, di un
+arrotondamento, di uno sfruttamento più razionale delle aziende agricole, di
+un piano di quartiere, di una rettifica dei confini o di un raggruppamento di
+terreni da costruzione;
 e)
 trapassi di proprietà in seguito a espropriazione o cessione volontaria di fondi
 gravati da un diritto di espropriazione;
 f)
-trapassi di proprietà in caso di edificazioni, se un artigiano deve rilevare proprietà fondiaria che rivende entro due anni dalla stipulazione del contratto
+trapassi di proprietà in caso di edificazioni, se un artigiano deve rilevare
+proprietà fondiaria che rivende entro due anni dalla stipulazione del contratto
 d'acquisto senza averla prima utilizzata;
 g)
-trapassi di proprietà che con l'acquisto del fondo da parte del creditore pignoratizio, del fideiussore o del debitore solidale conducono a una perdita;
+trapassi di proprietà che con l'acquisto del fondo da parte del creditore
+pignoratizio, del fideiussore o del debitore solidale conducono a una perdita;
 h)
-trapassi di proprietà in caso di una ristrutturazione che costituisce una fattispecie di dilazione fiscale secondo la legge cantonale sulle imposte.
+trapassi di proprietà in caso di una ristrutturazione che costituisce una
+fattispecie di dilazione fiscale secondo la legge cantonale sulle imposte.
 Art. 10
 4. Soggetto fiscale
 1
 È soggetto all'imposta l'acquirente del fondo.
 2
-In caso di permuta di fondi ogni parte contraente è soggetta all'imposta per l'ogget to di permuta da essa acquistato. Le imposte su un eventuale sovrapprezzo devono
-essere pagate dall'acquirente del fondo di maggiore valore.
+In caso di permuta di fondi ogni parte contraente è soggetta all'imposta per
+l'oggetto di permuta da essa acquistato. Le imposte su un eventuale sovrapprezzo
+devono essere pagate dall'acquirente del fondo di maggiore valore.
 3
 Vengono presi in considerazione accordi contrattuali diversi se l'alienante non è
 soggettivamente esente da imposte.
@@ -203,12 +224,14 @@ Art. 11
 1
 Sono esentati dall'imposta sul trapasso di proprietà
 a)
-la Confederazione ed i suoi istituti nella misura in cui il diritto federale lo preveda;
+la Confederazione ed i suoi istituti nella misura in cui il diritto federale lo
+preveda;
 b)
 il Cantone ed i suoi istituti dipendenti;
 c)
 gli istituti autonomi cantonali per fondi destinati direttamente a scopi pubblici;
-d) * le regioni, i comuni (con i loro istituti) e i comuni patriziali per fondi nel pro prio territorio;
+d) * le regioni, i comuni (con i loro istituti) e i comuni patriziali per fondi nel
+proprio territorio;
 e)
 le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali, nonché le
 fondazioni ecclesiastiche per fondi nel proprio territorio destinati direttamente
@@ -219,7 +242,10 @@ a scopi ecclesiastici e per case parrocchiali;
 720.200
 f)
 
-le persone giuridiche che in base all'articolo 78 capoverso 1 lettera f della legge sulle imposte1) sono esenti dall'assoggettamento, per fondi destinati direttamente, esclusivamente ed irrevocabilmente allo scopo che dà diritto all'esenzione.
+le persone giuridiche che in base all'articolo 78 capoverso 1 lettera f della
+legge sulle imposte 1) sono esenti dall'assoggettamento, per fondi destinati
+direttamente, esclusivamente ed irrevocabilmente allo scopo che dà diritto
+all'esenzione.
 
 Art. 12
 6. Determinazione dell'imposta
@@ -231,7 +257,8 @@ La base di calcolo è costituita dal valore venale del fondo trasferito.
 3
 Al momento dell'acquisto, quale valore venale vale il prezzo d'acquisto con tutte le
 altre prestazioni dell'acquirente. Se non è stato pattuito un prezzo d'acquisto o se
-questo è manifestamente inferiore al valore venale, l'imposta sul trapasso di proprie tà viene riscossa sul valore venale.
+questo è manifestamente inferiore al valore venale, l'imposta sul trapasso di
+proprietà viene riscossa sul valore venale.
 4
 Se viene trasferito un diritto di superficie, i canoni del diritto di superficie a carico
 dell'acquirente devono essere dedotti dal valore venale.
@@ -241,14 +268,16 @@ di tutti i fondi di permuta più la mezza imposta su un eventuale sovrapprezzo.
 Art. 13
 7. Comunicazione
 1
-Se il trapasso di proprietà avviene senza iscrizione nel registro fondiario, il contribuente deve comunicarlo entro 30 giorni all'Ufficio fiscale comunale.
+Se il trapasso di proprietà avviene senza iscrizione nel registro fondiario, il
+contribuente deve comunicarlo entro 30 giorni all'Ufficio fiscale comunale.
 Art. 14
 8. Tassazione e esigibilità
 1
 L'imposta sul trapasso di proprietà viene notificata dal comune con la decisione di
 tassazione.
 2
-Il credito fiscale nasce con il trapasso di proprietà e diventa esigibile con la fattura zione.
+Il credito fiscale nasce con il trapasso di proprietà e diventa esigibile con la
+fatturazione.
 3
 La riscossione delle imposte compete al comune.
 4
@@ -279,12 +308,15 @@ le disposizioni della presente legge.
 Art. 17
 2. Soggetto fiscale
 1
-Sono soggette all'imposta le persone fisiche e giuridiche che alla fine dell'anno civile sono proprietarie o utenti del fondo.
+Sono soggette all'imposta le persone fisiche e giuridiche che alla fine dell'anno
+civile sono proprietarie o utenti del fondo.
 2
-Le comunioni ereditarie, le società semplici, le società in nome collettivo e in accomandita, nonché altre società di persone senza personalità giuridica possono venire
-tassate autonomamente.
+Le comunioni ereditarie, le società semplici, le società in nome collettivo e in
+accomandita, nonché altre società di persone senza personalità giuridica possono
+venire tassate autonomamente.
 3
-Esiste una responsabilità solidale del proprietario nei confronti dell'utente e tra i titolari di una società di persone.
+Esiste una responsabilità solidale del proprietario nei confronti dell'utente e tra i
+titolari di una società di persone.
 4
 L'esenzione soggettiva si conforma alle disposizioni sull'imposta sul trapasso di
 proprietà (articolo 11).
@@ -292,19 +324,23 @@ Art. 18
 3. Determinazione dell'imposta
 1
 Il comune stabilisce l'aliquota d'imposta in una legge formale. Questa ammonta al
-massimo al due permille del valore imponibile della sostanza alla fine dell'anno civile.
+massimo al due permille del valore imponibile della sostanza alla fine dell'anno
+civile.
 Art. 19
 4. Tassazione e riscossione
 1
 L'imposta sugli immobili viene tassata insieme all'imposta comunale sul reddito e
-sulla sostanza rispettivamente insieme all'imposta sugli utili e sul capitale dall'autorità che secondo la legge sulle imposte è competente per le imposte dirette. Nella leg ge fiscale comunale il comune può adottare una regolamentazione diversa.
+sulla sostanza rispettivamente insieme all'imposta sugli utili e sul capitale
+dall'autorità che secondo la legge sulle imposte è competente per le imposte dirette.
+Nella legge fiscale comunale il comune può adottare una regolamentazione diversa.
 2
 Laddove non vengono riscosse imposte cantonali o comunali dirette, la tassazione
 viene eseguita dal comune.
 3
 La riscossione delle imposte compete al comune.
 4
-L'esigibilità e la pagabilità si conformano alle imposte dirette se l'imposta sugli im mobili viene riscossa insieme a queste. Se l'imposta sugli immobili viene riscossa
+L'esigibilità e la pagabilità si conformano alle imposte dirette se l'imposta sugli
+immobili viene riscossa insieme a queste. Se l'imposta sugli immobili viene riscossa
 separatamente, essa diventa esigibile con la tassazione e la fatturazione e deve essere
 pagata entro 30 giorni.
 Art. 20
@@ -333,7 +369,8 @@ La posizione dei partner registrati corrisponde a quella dei coniugi.
 È autorizzato alla riscossione delle imposte il comune di domicilio o di soggiorno
 permanente del testatore rispettivamente del donatore. Per i fondi la sovranità fiscale
 spetta al comune del luogo in cui si trova l'oggetto. Per premi e doni d'onore del
-Cantone, la sovranità fiscale spetta al comune di domicilio del beneficiario. Se è do miciliato fuori Cantone, è autorizzata a riscuotere le imposte la Città di Coira. *
+Cantone, la sovranità fiscale spetta al comune di domicilio del beneficiario. Se è
+domiciliato fuori Cantone, è autorizzata a riscuotere le imposte la Città di Coira. *
 5
 Le aliquote d'imposta non possono superare le seguenti aliquote massime
 a)
@@ -348,8 +385,15 @@ Tassa di soggiorno
 Il comune può riscuotere una tassa di soggiorno.
 2
 L'oggetto fiscale è il pernottamento e il soggetto fiscale l'ospite che pernotta.
+All'ospite che pernotta sono equiparate le persone assoggettate in misura illimitata
+all'imposizione nel relativo comune e che vi dispongono di un immobile di vacanza
+adibito a uso proprio, salvo che il comune fornisca un contributo sostanziale allo
+sviluppo del turismo attingendo alle imposte sul reddito e sulla sostanza delle
+persone assoggettate in misura illimitata all'imposizione. *
 3
-Le entrate derivanti dalla tassa di soggiorno devono essere utilizzate per il finanzia mento di infrastrutture e manifestazioni turistiche. Esse non possono venire impiegate per il finanziamento di compiti comunali ordinari.
+Le entrate derivanti dalla tassa di soggiorno devono essere utilizzate per il
+finanziamento di infrastrutture e manifestazioni turistiche. Esse non possono venire
+impiegate per il finanziamento di compiti comunali ordinari.
 4
 La riscossione, l'incasso e l'utilizzo della tassa di soggiorno possono venire delegati
 ad un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni
@@ -363,14 +407,18 @@ La tassa di promozione turistica viene riscossa dalle persone fisiche e giuridic
 che lavorano sul territorio comunale e traggono vantaggi dal turismo.
 3
 Le entrate devono venire utilizzate nell'interesse dei contribuenti ed in particolare
-per un'attività di marketing efficace, nonché per eventi. Esse non possono venire impiegate per il finanziamento di compiti comunali ordinari.
-4
-La riscossione, l'incasso e l'utilizzo della tassa di promozione turistica possono venire delegati ad un'organizzazione turistica comunale o regionale. Per le opposizioni
-deve in ogni caso essere stabilito un organo comunale.
+per un'attività di marketing efficace, nonché per eventi. Esse non possono venire
+impiegate per il finanziamento di compiti comunali ordinari.
 
 7
 
 720.200
+4
+
+La riscossione, l'incasso e l'utilizzo della tassa di promozione turistica possono
+venire delegati ad un'organizzazione turistica comunale o regionale. Per le
+opposizioni deve in ogni caso essere stabilito un organo comunale.
+
 3. Le imposte di culto
 Art. 24
 Imposte di culto
@@ -381,14 +429,20 @@ semplice. La Chiesa riconosciuta dallo Stato rispettivamente il comune parrocchi
 stabilisce al più tardi nel mese di dicembre il tasso fiscale per l'anno successivo.
 2
 L'obbligo fiscale si basa sull'appartenenza alla Chiesa dei singoli contribuenti alla
-fine del periodo fiscale o dell'obbligo fiscale e sulle disposizioni della legge cantonale sulle imposte1). In caso di coniugi appartenenti a Chiese diverse i fattori comples sivi devono essere ripartiti in ragione della metà ciascuno su entrambi i coniugi.
+fine del periodo fiscale o dell'obbligo fiscale e sulle disposizioni della legge
+cantonale sulle imposte1). In caso di coniugi appartenenti a Chiese diverse i fattori
+complessivi devono essere ripartiti in ragione della metà ciascuno su entrambi i
+coniugi.
 3
-L'oggetto fiscale, l'aliquota d'imposta e la determinazione dell'imposta si conforma no alle disposizioni della legge cantonale sulle imposte. Il termine generale di esigi bilità corrisponde a quello delle imposte comunali.
+L'oggetto fiscale, l'aliquota d'imposta e la determinazione dell'imposta si
+conformano alle disposizioni della legge cantonale sulle imposte. Il termine generale
+di esigibilità corrisponde a quello delle imposte comunali.
 4
 La tassazione viene eseguita dall'autorità competente insieme a quella dell'imposta
 comunale. Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni.
 5
-Per la valutazione dell'obbligo fiscale soggettivo è competente il comune parrocchiale.
+Per la valutazione dell'obbligo fiscale soggettivo è competente il comune
+parrocchiale.
 6
 La riscossione delle imposte compete al comune.
 
@@ -397,18 +451,17 @@ Art. 25
 Ricuperi d'imposta e multe
 1
 I comuni, nonché le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali
-procedono al ricupero d'imposta e riscuotono un'imposta penale secondo le disposizioni della legge cantonale sulle imposte 2).
+procedono al ricupero d'imposta e riscuotono un'imposta penale secondo le
+disposizioni della legge cantonale sulle imposte 2).
 2
 In caso di imposte che essi stessi esigono, i comuni riscuotono multe disciplinari in
 base alle disposizioni della legge cantonale sulle imposte.
 3
-La tassazione e la riscossione rientrano nella sfera di competenza dell'autorità competente per l'esecuzione della relativa imposta.
+La tassazione e la riscossione rientrano nella sfera di competenza dell'autorità
+competente per l'esecuzione della relativa imposta.
 4
 La tassazione dei ricuperi d'imposta e delle imposte penali concernenti imposte sul
 reddito e sulla sostanza rientra nella sfera di competenza dell'autorità cantonale.
-5
-Laddove la tassazione viene eseguita insieme a quella dell'imposta cantonale, le
-procedure per il ricupero d'imposta e per l'imposta penale vengono riunite.
 
 1)
 2)
@@ -419,13 +472,21 @@ CSC 720.000
 CSC 720.000
 
 720.200
+5
+
+Laddove la tassazione viene eseguita insieme a quella dell'imposta cantonale, le
+procedure per il ricupero d'imposta e per l'imposta penale vengono riunite.
+
 5. Esecuzione e procedura
 Art. 26
 Base legale
 1
-I comuni disciplinano i principi della riscossione delle imposte ai sensi dell'articolo 2, le competenze e l'esigibilità delle imposte in una legge in senso formale.
+I comuni disciplinano i principi della riscossione delle imposte ai sensi
+dell'articolo 2, le competenze e l'esigibilità delle imposte in una legge in senso
+formale.
 2
-Le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali disciplinano la riscossione delle imposte e le competenze in una legge in senso formale.
+Le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali disciplinano la
+riscossione delle imposte e le competenze in una legge in senso formale.
 3
 Le leggi secondo i capoversi 1 e 2 devono essere approvate dal Governo con effetto
 costitutivo.
@@ -441,7 +502,8 @@ La delega della tassazione necessita di un'esplicita regolamentazione legislativ
 L'autorità di tassazione è autorità di opposizione. Se la tassazione viene delegata,
 deve essere stabilità un'autorità comunale quale autorità di opposizione.
 4
-L'esecutivo del comune è competente per le agevolazioni fiscali. Esso non può essere designato né quale autorità di tassazione né quale autorità di opposizione.
+L'esecutivo del comune è competente per le agevolazioni fiscali. Esso non può
+essere designato né quale autorità di tassazione né quale autorità di opposizione.
 5
 Il comune stabilisce un'autorità per la decisione relativa all'esenzione e allo stralcio
 amministrativo.
@@ -449,29 +511,34 @@ Art. 28
 2. Autorità parrocchiali
 1
 Le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali stabiliscono
-un'autorità per la determinazione del tasso fiscale e per la valutazione dell'obbligo fiscale soggettivo.
+un'autorità per la determinazione del tasso fiscale e per la valutazione dell'obbligo
+fiscale soggettivo.
 Art. 29
 Rimedi giuridici
 1
 Contro le decisioni il contribuente può presentare opposizione scritta all'autorità di
 tassazione entro 30 giorni dal recapito.
 2
-Contro decisioni su opposizione e di revisione il contribuente può presentare ricorso scritto al Tribunale amministrativo entro 30 giorni dal recapito.
+Contro decisioni su opposizione e di revisione il contribuente può presentare
+ricorso scritto al Tribunale amministrativo entro 30 giorni dal recapito.
 Art. 30
 Indennizzo del Cantone
 1
 I comuni indennizzano l'Amministrazione cantonale delle imposte per la tassazione
-dell'imposta sugli utili da sostanza immobiliare con una forfettaria per caso. Il Governo stabilisce l'ammontare.
-2
-Le Chiese riconosciute dallo Stato ed i comuni parrocchiali indennizzano l'Ammi nistrazione cantonale delle imposte con l'1 per cento e il comune con al massimo il 2
-per cento delle imposte riscosse.
-
+dell'imposta sugli utili da sostanza immobiliare con una forfettaria per caso. Il
+Governo stabilisce l'ammontare.
 9
 
 720.200
-3
+2
 
-Se nello stesso comune politico esistono più comuni parrocchiali, questi devono indennizzare l'Amministrazione cantonale delle imposte con l'1,5 per cento e il comune con al massimo il 2,5 per cento delle imposte riscosse.
+Le Chiese riconosciute dallo Stato ed i comuni parrocchiali indennizzano
+l'Amministrazione cantonale delle imposte con l'1 per cento e il comune con al
+massimo il 2 per cento delle imposte riscosse.
+3
+Se nello stesso comune politico esistono più comuni parrocchiali, questi devono
+indennizzare l'Amministrazione cantonale delle imposte con l'1,5 per cento e il
+comune con al massimo il 2,5 per cento delle imposte riscosse.
 
 6. Disposizioni finali
 Art. 31
@@ -486,7 +553,8 @@ presente legge, le quali derogano regolamentazioni diverse dei comuni, delle Chi
 riconosciute dallo Stato e dei comuni parrocchiali.
 3
 Le leggi sulla tassa di soggiorno, sulla tassa di promozione turistica e sulle imposte
-speciali delle enclavi doganali che sono già state approvate dal Governo non neces sitano né di una revisione né di una nuova approvazione.
+speciali delle enclavi doganali che sono già state approvate dal Governo non
+necessitano né di una revisione né di una nuova approvazione.
 Art. 32
 
 Modifica del diritto previgente1)
@@ -494,8 +562,9 @@ Modifica del diritto previgente1)
 Art. 33
 Disposizione transitoria
 1
-Anticipi ereditari non ancora tassati a coniugi e a discendenti diretti vengono tassati al 1° gennaio 2008. Per la tassazione dell'anticipo sono determinanti le condizioni
-al momento del versamento.
+Anticipi ereditari non ancora tassati a coniugi e a discendenti diretti vengono
+tassati al 1° gennaio 2008. Per la tassazione dell'anticipo sono determinanti le
+condizioni al momento del versamento.
 Art. 34
 Referendum ed entrata in vigore
 1
@@ -504,7 +573,9 @@ La presente legge è soggetta a referendum facoltativo 2).
 Essa entra in vigore il 1° gennaio 2007 e viene applicata a partire dal 1° gennaio
 2009 fatto salvo il capoverso 3.
 3
-L'esenzione dei coniugi e dei discendenti diretti conformemente all'articolo 21 capoversi 2 e 3 dall'imposta sulle successioni e sulle donazioni si applica obbligatoriamente già a partire dal 1° gennaio 2008 per tutti i comuni.
+L'esenzione dei coniugi e dei discendenti diretti conformemente
+all'articolo 21 capoversi 2 e 3 dall'imposta sulle successioni e sulle donazioni si
+applica obbligatoriamente già a partire dal 1° gennaio 2008 per tutti i comuni.
 
 1)
 2)
@@ -525,6 +596,7 @@ Decisione
 31.08.2012
 13.01.2015
 02.02.2016
+05.12.2017
 
 Entrata in vigore
 01.01.2007
@@ -534,6 +606,7 @@ Entrata in vigore
 01.01.2013
 01.01.2016
 01.01.2017
+01.01.2018
 
 Elemento
 atto normativo
@@ -543,6 +616,7 @@ Art. 9 cpv. 1, b)
 Art. 21 cpv. 4
 Art. 11 cpv. 1, d)
 Art. 11 cpv. 1, d)
+Art. 22 cpv. 2
 
 Cambiamento
 prima versione
@@ -552,10 +626,12 @@ modifica
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2015-005
 2016-001
+2018-005
 
 11
 
@@ -570,6 +646,7 @@ Art. 9 cpv. 1, b)
 Art. 11 cpv. 1, d)
 Art. 11 cpv. 1, d)
 Art. 21 cpv. 4
+Art. 22 cpv. 2
 
 12
 
@@ -581,6 +658,7 @@ Decisione
 13.01.2015
 02.02.2016
 31.08.2012
+05.12.2017
 
 Entrata in vigore
 01.01.2007
@@ -590,6 +668,7 @@ Entrata in vigore
 01.01.2016
 01.01.2017
 01.01.2013
+01.01.2018
 
 Cambiamento
 prima versione
@@ -599,8 +678,9 @@ modifica
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2015-005
 2016-001
--
+2018-005
