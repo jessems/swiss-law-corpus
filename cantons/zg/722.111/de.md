@@ -1,451 +1,172 @@
 ---
 jurisdiction: "ZG"
 number: "722.111"
-title: "Vollziehungsverordnung zum Gesetz über die Gebäudeversicherung"
+title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/110290/de"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.111/versions/2559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20626"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 722.111
 
-Verordnung
-zum Gesetz über die Gebäudeversicherung
-Vom 29. Januar 1980 (Stand 1. Januar 2013)
+Verordnung<br>zum Gesetz über die Gebäudeversicherung
+
+(VO GebVG)
+
+Vom 21. November 2017 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
-in Vollziehung des Gesetzes über die Gebäudeversicherung vom 20. Dezember 19791),
+
+gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^1] und § 6 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 25. August 2016[^2],
+
 beschliesst:
 
-1. Versicherungspflicht
-§ 1
-Gebäudebegriff
-1
-Als Gebäude gilt jedes unbewegliche Erzeugnis der Bautätigkeit, das einen
-umbauten und benutzbaren Raum birgt und für einen dauernden Zweck erstellt ist.
-2
-Gebäude, deren Versicherungswert Fr. 5000.– nicht übersteigt, werden
-nicht in die Versicherung aufgenommen.
-3
-Kein Gebäude im Sinne des Gebäudeversicherungsgesetzes sind Fahrnisbauten, wie Bau- und Verkaufsbaracken, Messebuden sowie Garten- und
-Schrebergartenhäuschen, sofern sie nicht Zubehör zu einem versicherbaren
-Gebäude bilden. Nichtversicherbare Bauten sind ferner Festungen, Brücken,
-Passerellen, Unterführungen usw.
-4
-Die Gebäude sind von der Gebäudeversicherung gemeindeweise fortlaufend zu nummerieren. Die Nummern werden dem Eigentümer abgegeben,
-der sie nach Weisung der Gebäudeversicherung anzuschlagen hat.
+# 1. Organisation
 
-1)
+###### § 1 Rechnungslegung
 
-BGS 722.11
+<sup>1</sup> Die Rechnungslegung der Gebäudeversicherung Zug erfolgt gemäss den von der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER) erlassenen Grundsätzen für Gebäudeversicherer.
 
-GS 21, 393
+# 2. Versicherungspflicht
 
-1
+###### § 2 Gebäudebegriff
 
-722.111
-§ 2
-Mit dem Gebäude versicherte Einrichtungen
-1
-Mit dem Gebäude sind, sofern dem Gebäudeeigentümer gehörend, versichert:
-a) in Wohnhäusern und Wohnungen: alle Einrichtungen, die mit dem Gebäude fest verbunden oder so eingepasst sind, dass sie ohne erhebliche
-Einbusse ihres Wertes oder ohne Beschädigung des Gebäudes nicht
-entfernt werden können, sowie die zur Grundausstattung gehörenden
-Einrichtungsgegenstände, selbst wenn sie ohne wesentliche Beeinträchtigung des Gebäudes entfernt werden können.
-b) in allen anderen Gebäuden: die gebäudevollendenden, ortsgebundenen
-und alle mit dem Gebäude festverbundenen Einrichtungen, mit Ausnahme ausschliesslich betrieblichen Zwecken dienender Anlagen.
-Für Wohnungen in derartigen Gebäuden gilt Bst. a sinngemäss.
-2
-Die Ausscheidung von mitversicherten und nicht mitversicherten Einrichtungen ordnet die Sicherheitsdirektion in einem Reglement zu dieser Verordnung. *
-§ 3
-Bauversicherung
-1
-Als wesentliche bauliche Änderung des Gebäudes im Sinne von § 4 des
-Gesetzes gelten Bauvorhaben, deren voraussichtliche Kosten Fr. 20 000.–
-übersteigen.
-2
-Für Bauvorhaben, die diesen Betrag nicht erreichen, kann der Eigentümer
-eine Bauversicherung abschliessen.
-3
-Die Bauversicherung ist schriftlich zu beantragen. Die Gebäudeversicherung bestimmt, welche Unterlagen mit dem Antrag einzureichen sind.
-4
-Der Antragsteller erhält von der Gebäudeversicherung eine Deckungszusage.
+<sup>1</sup> Keine Gebäude im Sinne des Gebäudeversicherungsgesetzes sind Fahrnisbauten wie Bau- und Verkaufsbaracken, Messebuden sowie Garten- und Schrebergartenhäuschen, sofern sie nicht Zubehör zu einem versicherbaren Gebäude bilden.
 
-2. Versicherungswerte
-§ 4
-Ausnahmen von der Neuwertversicherung
-1
-Wichtige Gründe, die gemäss § 8 des Gesetzes Ausnahmen von der Neuwertversicherung gestatten, liegen insbesondere vor, wenn ein Gebäude
-nach einem Schadenfall nicht oder für einen ganz anderen Zweck wiederhergestellt wird. Desgleichen können Ausnahmen von der Neuwertversicherung gemacht werden für Gebäude, deren historischer oder künstlerischer
-Wert im Schadenfall nicht oder nur mit unverhältnismässig grossem Aufwand wieder geschaffen werden kann.
-2
+<sup>2</sup> Nicht versicherbar sind Festungen, Kunstbauten oder Tiefbauten wie z.B. Brücken, Passerellen, Unterführungen.
 
-722.111
-2
+<sup>3</sup> Die Gebäude sind von der Gebäudeversicherung Zug gemeindeweise fortlaufend zu nummerieren. Die Nummern werden der Eigentümerschaft abgegeben, die sie nach Weisung der Gebäudeversicherung Zug anzuschlagen hat.
 
-Mit einer Zusatzversicherung kann der Eigentümer mit der Gebäudeversicherung vereinbaren, dass auch bei von der Neuwertversicherung ausgenommenen Gebäuden Teilschäden bis 10 Prozent des Versicherungswertes
-voll zu vergüten sind.
-§ 5
-Ermittlung der Versicherungswerte
-1
-Die Sicherheitsdirektion stellt die fachkundigen hauptamtlichen Schätzer
-bei der Gebäudeversicherung an und bestimmt die nebenamtlichen Schätzer. *
-2
-Der Eigentümer hat das Gebäude nach dessen Vollendung zur Schätzung
-anzumelden. Ein Gebäude gilt als vollendet, wenn es bezugsbereit ist.
-3
-Die Schätzung soll womöglich innert vier Monaten nach der Anmeldung
-stattfinden. Die Schätzungskosten gehen zu Lasten der Gebäudeversicherung.
-4
-Der Eigentümer ist zur Schätzung einzuladen. Die Schätzer sind berechtigt, soweit dies für die Bewertung erforderlich ist, alle Räume des Gebäudes zu begehen.
-5
-Für den Ausstand und die Ablehnung der Schätzer gelten die einschlägigen
-Bestimmungen der Personalverordnung für die hauptamtlichen Beamten
-und Angestellten des Kantons1).
-6
-Das Vorgehen zur Ermittlung der Versicherungswerte wird in einem Reglement2) festgelegt.
-7
-Die ermittelten Versicherungswerte sind auf die nächsten tausend Franken
-aufzurunden.
-§ 6
-Überprüfung der Versicherungswerte
-1
-Der Gebäudeeigentümer und die Gebäudeversicherung können jederzeit
-die Überprüfung des Versicherungswertes eines Gebäudes verlangen.
-2
-Verlangt der Eigentümer eine Neuschätzung, ohne dass das Gebäude seit
-der letzten Bewertung wertvermehrende Ausbauten erfahren hat, so hat der
-Eigentümer die Kosten zu tragen. Diese werden nach Aufwand berechnet,
-betragen aber mindestens Fr. 50.–.
+# 3. Nicht versicherte Gefahren
 
-1)
-2)
+###### § 3 Nicht versicherte Gefahren in der Elementarschadenversicherung
 
-BGS 154.211
-Siehe R vom 16. Sept. 1980 betr. Ermittlung der Versicherungswerte und Schadenabschätzung von Gebäuden (BGS 722.112).
+<sup>1</sup> Keine Elementarschäden sind insbesondere Schäden:
 
-3
+- a) die nicht auf eine Einwirkung von aussergewöhnlicher Heftigkeit oder auf fortdauerndes Einwirken zurückzuführen sind wie beispielsweise Bergdruck, Bodensetzungen und -hebungen, Feuchtigkeitseinwirkung, Frost, Verwitterung oder Trockenheit sowie Eindringen von Regen, Schnee- und Schmelzwasser durch undichte Gebäude- oder Bauteile, offene oder geschlossene Türen, Tore oder Fenster;
+- b) die voraussehbar waren und deren Entstehung durch rechtzeitige zumutbare Massnahmen hätte verhindert werden können wie beispielsweise Schäden infolge schlechten Baugrunds, ungeeigneter Fundamente, fehlerhafter Ausführung von Bauarbeiten oder Konstruktionen, Missachtung anerkannter Regeln der Baukunst oder mangelhaftem Gebäudeunterhalt;
+- c) die durch ungenügend dimensionierte Kanalisationsleitungen, generellen Rückstau durch Abwasserleitungen in- und ausserhalb des Gebäudes, Leitungsbruch in- und ausserhalb des Gebäudes, Wasserinfiltration durch Dächer und Umfassungswände, Grundwasser, Rückschwallwasser, Frostschäden, Eisbildung auf Dächern verursacht wurden;
+- d) die durch künstliche Erdbewegungen und andere direkte oder indirekte menschliche Einwirkungen, fehlerhafte Arbeiten oder Konstruktionen, ungeeignete Fundamente, Abrutschen von Schnee und Eis von Dächern ohne geeignete Rückhaltevorrichtungen verursacht wurden;
+- e) die darüber hinaus im jeweils aktuellen Referenzprodukt des Interkantonalen Rückversicherungsverbands (IRV) als nicht rückversichert aufgeführt werden.
 
-722.111
-3. Finanzierung
-§ 7
-Massgebende Werte für die Prämienberechnung
-1
-Bemessungsgrundlage für die Prämien bildet jeweils der auf tausend Franken aufgerundete Versicherungswert.
-2
-Für die Berechnung der Bauversicherungsprämie wird auf den bei Bauvollendung ermittelten Versicherungswert abgestellt. Liegt jedoch die vom
-Gebäudeeigentümer beantragte Deckungssumme unter diesem Wert, so
-wird für die Berechnung der Prämie auf die beantragte Deckungssumme abgestellt.
-3
-Die eidgenössische Stempelabgabe auf Versicherungsprämien ist in der
-Grundprämie, der Bauversicherungsprämie und in der Prämie für die Zusatzversicherung nicht enthalten und wird separat ausgewiesen und in Rechnung gestellt. *
-§ 8*
-Grundprämie mit Feuerschutzabgabe
-1
-Die einheitliche Grundprämie beträgt 0,6 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch 10
-Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet. *
-2
-Von der Grundprämie sind 0.1 Promille des jeweiligen auf tausend Franken aufgerundeten Versicherungswertes für die Schadensverhütung und
--bekämpfung bestimmt. *
-§ 9*
-Bauversicherungsprämie mit Feuerschutzabgabe
-1
-Die Prämie für die Bauversicherung beträgt 50 Prozent der Grundprämie,
-im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen aufoder abgerundet.
-2
-Fünf Rappen der Prämie für die Bauversicherung sind für die Schadensverhütung und -bekämpfung bestimmt. *
-§ 10 *
-Prämie für die Zusatzversicherung mit Feuerschutzabgabe
-1
-Die Prämie für die Zusatzversicherung gemäss § 4 Abs. 2 dieser Verordnung beträgt 0,6 Promille des jeweiligen auf tausend Franken aufgerundeten
-Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet. *
-2
-Von der Prämie für die Zusatzversicherung sind 0.1 Promille des jeweiligen auf tausend Franken aufgerundeten Zusatzversicherungswertes für die
-Schadensverhütung und -bekämpfung bestimmt. *
-4
+###### § 4 Nicht versicherte Gefahren in der Feuerschadenversicherung
 
-722.111
-§ 11
-Prämienbezug
-1
-Die Prämien werden von der Gebäudeversicherung erhoben.
-2
-Die Prämien werden mit der Rechnungstellung fällig und sind innert 30
-Tagen zu bezahlen.
-3
-Bei der Bauversicherung erfolgt der Prämienbezug nach der Einschätzung
-bei Bauvollendung. Die Prämie wird erhoben für den Zeitraum zwischen
-der Deckungszusage und der Einschätzung. Angebrochene Monate werden
-voll berechnet. Die Gebäudeversicherung kann in besonderen Fällen angemessene Vorauszahlungen verlangen.
+<sup>1</sup> Keine Feuer-, Rauch-, Hitze- oder Explosionsschäden sind insbesondere Schäden:
 
-4. Leistungen
-§ 12
-Wiederherstellung
-1
-Ein Gebäude gilt als wiederhergestellt, wenn es vom geschädigten Eigentümer oder dessen Rechtsnachfolgern am Schadenort mit der gleichen
-Zweckbestimmung und mindestens zum gleichen Wert wiederaufgebaut
-worden ist.
-2
-Ist die vollständige Erfüllung dieser Voraussetzungen dem Eigentümer
-nicht möglich oder zumutbar, so wird das Gebäude dennoch als wiederhergestellt betrachtet. In diesem Falle setzt sie die Entschädigung unter billiger
-Berücksichtigung der gesamten Umstände fest.
-3
-Wird ein beschädigtes Gebäude veräussert, so gehen die Entschädigungsansprüche des Veräusserers nur durch Forderungsabtretung auf den Erwerber über. Zur Wirkung gegenüber der Gebäudeversicherung bedarf die Forderungsabtretung der schriftlichen Anzeige des Veräusserers.
-§ 13
-Bagatellschäden
-1
-Ein Feuerschaden im Sinne von § 21 des Gesetzes, der gesamthaft den Betrag von Fr. 200.– nicht übersteigt, wird nicht vergütet. *
-§ 14
-Selbstbehalt
-1
-Bei Elementarschäden hat der Eigentümer zehn Prozent des Schadens,
-mindestens aber Fr. 400.– und höchstens Fr. 4000.– je Gebäude und Ereignis selbst zu tragen. *
+- a) durch innere Unruhen wie Aufruhr, Aufstand, Krawall, Rebellion und Tumult, sofern dabei Gewalttätigkeiten gegen Personen und Sachen begangen werden und eine erhebliche Anzahl Personen beteiligt ist.
+- b) durch nicht unfallmässiges Feuer wie Rauchschäden oder Geruchsbeeinträchtigung durch Kerzen, Cheminées oder Kochgut;
+- c) durch Inkaufnahme eines Schadens wie das Ausdrücken von Raucherwaren an einem Bauteil eines Gebäudes oder dergleichen;
+- d) die darüber hinaus im jeweils aktuellen Referenzprodukt des Interkantonalen Rückversicherungsverbands (IRV) als nicht rückversichert aufgeführt werden.
 
-5
+# 4. Umfang der Versicherung
 
-722.111
-§ 15
-Verzinsung
-1
-Versicherungsleistungen werden zum jeweiligen Zinssatz der Zuger
-Kantonalbank für Namensparhefte verzinst.
-2
-Bei Wiederherstellung endigt die Verzinsung spätestens nach drei Jahren.
-Bei Verlängerung der Wiederherstellungsfrist gemäss § 29 Abs. 1 des Gesetzes läuft die Verzinsung entsprechend weiter.
-3
-Bei Nichtwiederherstellung endigt die Verzinsung spätestens nach einem
-Jahr. Zeigt sich erst nach Ablauf eines Jahres, dass ein Wiederaufbau entgegen der Absicht des Versicherten und aus Gründen, die er nicht zu vertreten
-hat, nicht möglich ist, so läuft die Verzinsung entsprechend weiter; Abs. 2
-ist sinngemäss anzuwenden.
+###### § 5 Ausschluss
 
-5. Verfahren im Schadenfalle
-§ 16
-Ermittlung der Schadenursache
-1
-Wird die Ermittlung der Schadenursache und allfälliger Verantwortlichkeiten durch andere Amtsstellen durchgeführt, so ist die Gebäudeversicherung
-anzuhören.
-§ 17
-Schadenaufnahme und -schätzung
-1
-Die Schadenaufnahme und -abschätzung ist vorzunehmen, sobald es die
-Verhältnisse am Schadenort zulassen.
-2
-Der geschädigte Eigentümer ist zur Schadenaufnahme und -schätzung einzuladen.
-3
-Das Ergebnis ist dem Eigentümer schriftlich mitzuteilen.
-4
-Das Vorgehen bei der Schadenaufnahme und -abschätzung wird in einem
-Reglement festgehalten1).
+<sup>1</sup> Ist die Beseitigung einer besonders grossen Gefährdung zumutbar, darf ein Ausschluss erst verfügt werden, nachdem die Eigentümerschaft erfolglos aufgefordert worden ist, den Gefahrenzustand innert angemessener Frist zu beheben.
 
-6. Schlussbestimmungen
-§ 18
-Anpassung der festen Beträge
-1
-Die in dieser Verordnung betragsmässig festgesetzten Ansätze sind periodisch zu überprüfen und werden vom Regierungsrat den veränderten Verhältnissen angepasst.
-1)
+<sup>2</sup> In besonderen Fällen mit erheblicher Gefahr kann der Ausschluss sofort verfügt werden.
 
-6
+<sup>3</sup> Der Ausschluss eines Gebäudes von der Versicherungsdeckung ist der Eigentümerschaft und den Grundpfandgläubigern mittels Verfügung zu eröffnen. Der rechtskräftige Ausschluss ist im Grundbuch anzumerken.
 
-Siehe R vom 16. Sept. 1980 betr. Ermittlung der Versicherungswerte und die Schadenabschätzung von Gebäuden (BGS 722.112).
+# 5. Versicherungsverhältnis
 
-722.111
-§ 19
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 1980 in Kraft.
+###### § 6 Versicherung während der Bauzeit
 
-7
+<sup>1</sup> Die Versicherungsdeckung beginnt:
 
-722.111
+- a) für bewilligungspflichtige Neubauten in der Regel mit Aufnahme der Arbeiten an der Bodenplatte;
+- b) für bewilligungspflichtige An-, Aus- und Umbauten oder Erneuerungen mit Aufnahme der Abbruch- oder allgemeinen Bauarbeiten.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-29.01.1980
-22.12.1998
-18.12.2001
-22.06.2004
-22.06.2004
-19.09.2007
-19.09.2007
-19.09.2007
-19.09.2007
-25.10.2011
-25.10.2011
-25.10.2011
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
+<sup>2</sup> Für nicht bewilligungspflichtige Bauvorhaben muss eine Deckungszusage bei der Gebäudeversicherung abgeschlossen werden, sofern diese einen vom Verwaltungsrat festgelegten Betrag übersteigen.
 
-8
+###### § 7 Änderung des Versicherungswerts
 
-Inkrafttreten
-01.01.1980
-keine Angabe
-01.01.2002
-01.01.2005
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+<sup>1</sup> Der An-, Aus- und Umbau sowie die Erneuerung eines Gebäudes sind wesentlich, wenn sich dadurch der Versicherungswert um mindestens 20 000 Franken verändert.
 
-Element
-Erlass
-§ 2 Abs. 2
-§ 5 Abs. 1
-§ 13 Abs. 1
-§ 14 Abs. 1
-§ 7 Abs. 3
-§8
-§9
-§ 10
-§ 8 Abs. 2
-§ 9 Abs. 2
-§ 10 Abs. 2
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 10 Abs. 1
-§ 10 Abs. 2
+<sup>2</sup> Ändert sich der Versicherungswert um weniger als 20 000 Franken, kann die Eigentümerschaft eine Deckungszusage mit der Gebäudeversicherung Zug abschliessen.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+<sup>3</sup> Für nicht bewilligungspflichtige oder ohne Baubewilligung erstellte Bauten ist die Deckungszusage schriftlich bei der Gebäudeversicherung Zug zu beantragen. Die Gebäudeversicherung Zug bestimmt, welche Unterlagen mit dem Antrag einzureichen sind.
 
-GS Fundstelle
-GS 21, 393
-GS 26, 191
-GS 27, 293, Ziff. II
-GS 28, 117
-GS 28, 117
-GS 29, 339
-GS 29, 339
-GS 29, 339
-GS 29, 339
-GS 31, 273
-GS 31, 273
-GS 31, 273
-GS 31, 705
-GS 31, 705
-GS 31, 705
-GS 31, 705
+###### § 8 Ermittlung des Versicherungswerts
 
-722.111
+<sup>1</sup> Die Eigentümerschaft hat das Gebäude nach Vollendung der Bauarbeiten zur Schätzung anzumelden. Ein Gebäude gilt als vollendet, wenn es bezugsbereit ist oder der An-, Aus- und Umbau in Betrieb genommen werden kann.
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 2 Abs. 2
-§ 5 Abs. 1
-§ 7 Abs. 3
-§8
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 2
-§9
-§ 9 Abs. 2
-§ 10
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 2
-§ 13 Abs. 1
-§ 14 Abs. 1
+<sup>2</sup> Die Eigentümerschaft ist zur Schätzung einzuladen. Die Schätzerinnen und Schätzer sind berechtigt, alle Räume des Gebäudes zu begehen, soweit dies im Einvernehmen mit der Eigentümerschaft erfolgt und für die Bewertung erforderlich erscheint.
 
-Beschluss
-29.01.1980
-22.12.1998
-18.12.2001
-19.09.2007
-19.09.2007
-18.12.2012
-25.10.2011
-18.12.2012
-19.09.2007
-25.10.2011
-19.09.2007
-18.12.2012
-25.10.2011
-18.12.2012
-22.06.2004
-22.06.2004
+<sup>3</sup> Der Versicherungswert wird nach Ermessen geschätzt, wenn die Eigentümerschaft die Begehung der Räume des Gebäudes untersagt.
 
-Inkrafttreten
-01.01.1980
-keine Angabe
-01.01.2002
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2005
-01.01.2005
+###### § 9 Überprüfung des Versicherungswerts
 
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
+<sup>1</sup> Die Eigentümerschaft und die Gebäudeversicherung können jederzeit die Überprüfung des Versicherungswerts eines Gebäudes verlangen.
 
-GS Fundstelle
-GS 21, 393
-GS 26, 191
-GS 27, 293, Ziff. II
-GS 29, 339
-GS 29, 339
-GS 31, 705
-GS 31, 273
-GS 31, 705
-GS 29, 339
-GS 31, 273
-GS 29, 339
-GS 31, 705
-GS 31, 273
-GS 31, 705
-GS 28, 117
-GS 28, 117
+<sup>2</sup> Verlangt die Eigentümerschaft eine Neuschätzung, ohne dass das Gebäude seit der letzten Bewertung wertvermehrende An-, Aus- und Umbauten oder Investitionen erfahren hat, kann die Gebäudeversicherung ihre Aufwendungen in Rechnung stellen.
 
-9
+###### § 10 Indexierung
+
+<sup>1</sup> Massgebend für die Anpassung der Versicherungswerte an die Entwicklung der Baukosten ist der Index der Stadt Zürich, «Zürcher Index für Wohnbaupreise».
+
+###### § 11 Nebenamtliche Schätzerinnen und Schätzer
+
+<sup>1</sup> Der Verwaltungsrat bestimmt die nebenamtlichen Schätzerinnen und Schätzer auf Antrag der Geschäftsleitung.
+
+# 6. Finanzierung
+
+###### § 12 Prämien
+
+<sup>1</sup> Die Prämien werden einmal im Jahr erhoben. Wer zu Beginn des Jahres Eigentümerin oder Eigentümer eines Gebäudes ist, schuldet der Gebäudeversicherung die Prämie für das ganze Jahr.
+
+<sup>2</sup> Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
+
+<sup>3</sup> Bei einem Eigentümerschaftswechsel unter dem Jahr wird keine Rückvergütung geleistet. Die Aufteilung der Prämie hat zwischen den Parteien zu erfolgen.
+
+###### § 13 Prämien für die Versicherung während der Bauzeit
+
+<sup>1</sup> Die Prämien für die Versicherung während der Bauzeit sind vom Beginn der Deckung bis zur Vollendung zu entrichten.
+
+<sup>2</sup> Nach Abschluss der Bauarbeiten wird bis Ende Jahr eine Teilprämie erhoben.
+
+# 7. Schadenfall
+
+###### § 14 Ermittlung der Schadenursache
+
+<sup>1</sup> Wird die Ermittlung der Schadenursache und der allfälligen Verantwortlichkeiten durch andere Amtsstellen durchgeführt, so ist die Gebäudeversicherung Zug anzuhören.
+
+###### § 15 Schadenaufnahme
+
+<sup>1</sup> Die Schadenaufnahme und -schätzung ist vorzunehmen, sobald es die Verhältnisse am Schadenort zulassen.
+
+<sup>2</sup> Die geschädigte Eigentümerschaft ist zur Schadenaufnahme und -schätzung einzuladen.
+
+<sup>3</sup> Das Ergebnis ist der Eigentümerschaft schriftlich mitzuteilen.
+
+###### § 16 Schadenablehnung
+
+<sup>1</sup> Die Gebäudeversicherung kann ein Entschädigungsbegehren ganz oder teilweise abweisen, wenn der Schaden erst nach seiner Behebung gemeldet wird.
+
+# 8. Schlussbestimmungen
+
+###### § 17 Übergangsrecht
+
+<sup>1</sup> Das bisherige Recht betreffend die Bemessung der Prämien, das Reglement betreffend Ermittlung der Versicherungswerte und Schadenabschätzung von Gebäuden vom 16. September 1980[^3] mit Anhang[^4] sowie das Reglement über die Abgrenzung zwischen mitversicherten und nicht mitversicherten Einrichtungen vom 29. Februar 1980[^5] bleiben anwendbar, bis der Verwaltungsrat der Gebäudeversicherung Zug die entsprechenden Ausführungsreglemente erlassen hat.
+
+GS 2017/071
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 21.11.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017/071 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | GS 2017/071 |
+
+[^1]: BGS 111.1
+[^2]: BGS 722.11
+[^3]: BGS 722.112
+[^4]: BGS 722.112-A1
+[^5]: BGS 722.113
