@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/81824/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/81827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
@@ -118,16 +118,9 @@ Im Sinne von § 3 FHG bedeuten:
 - b) das laufende Rechnungsjahr;
 - c) die vier auf das laufende Rechnungsjahr folgenden Planjahre.
 
-###### § 12 2. Schwankungsreserve
+###### § 12[^5]
 
-Nicht in die Schwankungsreserve gemäss § 7 Abs. 1 FHG eingerechnet wird das Eigenkapital der Sonderrechnungen.
-
-###### § 13 3. Steuerertrag
-
-Nicht zum Ertrag der einfachen Einkommens- und Vermögenssteuern von natürlichen Personen im Sinne von § 7 Abs. 1 FHG zählen:
-
-- a) der Ertrag der Quellensteuer für natürliche Personen gemäss §§ 87 ff. des Steuergesetzes vom 9. Februar 2000 (StG);[^5]
-- b) die Nachsteuern gemäss §§ 175 ff. StG.
+###### § 13[^6]
 
 ## C. Aufgaben- und Finanzplan
 
@@ -256,7 +249,7 @@ Ausgaben, die in einem sachlichen und zeitlichen Zusammenhang stehen oder sich g
 
 <sup>2</sup> Das Finanzdepartement ist rechtzeitig zum Mitbericht einzuladen.
 
-###### § 31[^6] 7. Zuständigkeiten für die Ausgabenbewilligung – a) Im Allgemeinen
+###### § 31[^7] 7. Zuständigkeiten für die Ausgabenbewilligung – a) Im Allgemeinen
 
 <sup>1</sup> Die Departemente und die Staatskanzlei beschliessen in ihrem Zuständigkeitsbereich über Ausgaben bis einmalig Fr. 1 000 000.-- oder jährlich wiederkehrend Fr. 100 000.--. Sie können den ihnen unterstellten Verwaltungseinheiten ihre Kompetenzen ganz oder teilweise übertragen.
 
@@ -264,7 +257,7 @@ Ausgaben, die in einem sachlichen und zeitlichen Zusammenhang stehen oder sich g
 
 <sup>3</sup> Spezialgesetzliche Ausgabekompetenzen sind vorbehalten.
 
-###### § 32[^7] b) Rechtsgeschäfte betreffend Grundstücke
+###### § 32[^8] b) Rechtsgeschäfte betreffend Grundstücke
 
 Das Baudepartement bewilligt Ausgaben im Zusammenhang mit Rechtsgeschäften betreffend Grundstücke bis einmalig Fr. 10 000.--.
 
@@ -292,7 +285,7 @@ Der Regierungsrat entscheidet über die Verwendung einzelner untrennbarer Bestan
 
 Die Kontrolle über die Einhaltung der Ausgabenbewilligungen obliegt den durch die Bewilligung ermächtigten Verwaltungseinheiten.
 
-###### § 37[^8] 12. Abrechnung und Rechenschaftsablage – a) Abrechnung
+###### § 37[^9] 12. Abrechnung und Rechenschaftsablage – a) Abrechnung
 
 <sup>1</sup> Die Abrechnung der vom Kantonsrat bewilligten Ausgaben wird durch die Finanzkontrolle geprüft und dem Regierungsrat zur Genehmigung vorgelegt.
 
@@ -300,7 +293,7 @@ Die Kontrolle über die Einhaltung der Ausgabenbewilligungen obliegt den durch d
 
 <sup>3</sup> Die Abrechnung von Ausgabenbewilligungen, die nicht in die Zuständigkeit des Kantonsrates fallen, wird im Rahmen des Zahlungsanweisungsverfahrens vorgenommen.
 
-###### § 38[^9] b) Rechenschaftsablage
+###### § 38[^10] b) Rechenschaftsablage
 
 <sup>1</sup> Das Amt für Finanzen führt ein Verzeichnis der vom Kantonsrat bewilligten Ausgaben, die noch nicht abgerechnet worden sind.
 
@@ -479,53 +472,53 @@ Elektronische Belege und elektronische Unterschriften sind den schriftlichen gle
 
 ###### § 61 1. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt vom 23. Dezember 1986[^10] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt vom 23. Dezember 1986[^11] aufgehoben.
 
 ###### § 62 2. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-# a) Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^11]
+# a) Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^12]
 
-Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^12] beschliesst:
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^13] beschliesst:
 
 § 1 Abs. 1
 
 <sup>1</sup> Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds im Sinne von § 44 FHG.
 
-# b) Verordnung über den Fonds zur Förderung des Sports vom 29. November 1994[^13]
+# b) Verordnung über den Fonds zur Förderung des Sports vom 29. November 1994[^14]
 
-Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^14] beschliesst:
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^15] beschliesst:
 
 § 1 Abs. 1
 
 <sup>1</sup> Es besteht ein „Fonds zur Förderung des Sports“ als Spezialfonds im Sinne von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
 
-# c) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^15]
+# c) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^16]
 
 Ersatz von Ausdrücken In § 14 Bst. b wird der Ausdruck „Finanzverwaltung“ durch „Amt für Finanzen“ ersetzt.
 
-# d) Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994[^16]
+# d) Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994[^17]
 
 Ersatz von Ausdrücken In §§ 1, 4 Ziff. 2, 7 Normüberschrift und Einleitungssatz sowie 9 Abs. 1 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
 
-# e) Steuerbezugsverordnung vom 19. Dezember 2000[^17]
+# e) Steuerbezugsverordnung vom 19. Dezember 2000[^18]
 
 Ersatz von Ausdrücken In §§ 5 Abs. 2 und 6 Abs. 3 wird der Ausdruck „Finanzverwaltung“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
 
-# f) Grundstückgewinnsteuerverordnung (GGStV) vom 29. Mai 2001[^18]
+# f) Grundstückgewinnsteuerverordnung (GGStV) vom 29. Mai 2001[^19]
 
 Ersatz von Ausdrücken In §§ 13 Abs. 3, 20, 26 Abs. 1 und 2, 27 Abs. 1 sowie 28 Abs. 1 und 2 werden die Ausdrücke „Kantonale Finanzverwaltung“ und „Finanzverwaltung des Kantons Schwyz“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
 
-# g) Verordnung zum Enteignungsgesetz vom 30. Dezember 2010[^19]
+# g) Verordnung zum Enteignungsgesetz vom 30. Dezember 2010[^20]
 
 Ersatz von Ausdrücken In § 21 wird der Ausdruck „Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
 
-# h) Mittelschulverordnung (MSV) vom 11. August 2009[^20]
+# h) Mittelschulverordnung (MSV) vom 11. August 2009[^21]
 
 Ersatz von Ausdrücken In § 9 Abs. 2 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
 
-# i) Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport vom 4. August 1975[^21]
+# i) Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport vom 4. August 1975[^22]
 
 Ersatz von Ausdrücken In § 4 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
 
@@ -533,9 +526,9 @@ Ersatz von Ausdrücken In § 4 wird der Ausdruck „Kantonale Finanzverwaltung�
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 2016 in Kraft.[^22]
+<sup>2</sup> Sie tritt am 1. Januar 2016 in Kraft.[^23]
 
-# Anhang 1
+# Anhang 1[^24]
 
 Es gelten folgende Fachempfehlungen des harmonisierten Rechnungslegungsmodells (§ 39):
 
@@ -543,18 +536,19 @@ Es gelten folgende Fachempfehlungen des harmonisierten Rechnungslegungsmodells (
 |---|---|---|---|
 | 1 | Elemente des Rechnungsmodells | 25.01.2008 |  |
 | 2 | Grundsätze | 25.01.2008 |  |
-| 3 | Kontenrahmen und funktionale Gliederung | 25.01.2008 | Investitionsbeiträge werden nicht in der Bilanz aktiviert und über eine definierte Nutzungsdauer abgeschrieben. Die Investitionsbeiträge werden im Jahr der Ausrichtung direkt über die Erfolgsrechnung verbucht. Einkommen- und Vermögenssteuern sowie Ertrags- und Kapitalsteuern werden nicht getrennt ausgewiesen. |
-| 4 | Erfolgsrechnung | 25.01.2008 |  |
+| 3 | Kontenrahmen und | 25.01.2008 | Investitionsbeiträge |
+|  | funktionale Gliederung |  | werden nicht in der Bilanz aktiviert und über eine definierte Nutzungsdauer abgeschrieben. Die Investitionsbeiträge werden im Jahr der Ausrichtung direkt über die Erfolgsrechnung verbucht. Einkommen- und Vermögenssteuern sowie Ertrags- und Kapitalsteuern werden nicht getrennt ausgewiesen. |
+| 4 | Erfolgsrechnung | 25.01.2015 |  |
 | 5 | Aktive und passive Rechnungsabgrenzung | 25.01.2008 |  |
 | 6 | Wertberichtigungen | 25.01.2008 |  |
 | 7 | Steuererträge | 25.01.2008 | In den Steuerteilbereichen Direkte Bundessteuern, Quellensteuern, Verrechnungssteuern und Steuern auf Lotteriegewinnen wird das Kassaprinzip angewendet. |
 | 8 | Spezialfinanzierungen und Vorfinanzierung | 25.01.2008 | Aufwände und Erträge bzw. Ausgaben und Einnahmen der Spezialfonds werden ausserhalb der Erfolgs- und Investitionsrechnung erfasst. Der Ausweis erfolgt im Anhang zur Jahresrechnung in komprimierter Form. |
-| 9 | Rückstellungen und Eventualverbindlichkeiten | 25.01.2008 | Für künftige Arbeitgeber-Sanierungsbeiträge im Fall einer Unterdeckung an die Pensionskasse des Kantons Schwyz gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 2014[^23] werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanierungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
-| 10 | Investitionsrechnung | 25.01.2008 |  |
-| 11 | Bilanz | 25.01.2008 |  |
+| 9 | Rückstellungen und Eventualverbindlichkeiten | 25.01.2008 | Für künftige Arbeitgeber-Sanierungsbeiträge im Fall einer Unterdeckung an die Pensionskasse des Kantons Schwyz gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 2014[^25] werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanierungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
+| 10 | Investitionsrechnung | 30.01.2015 |  |
+| 11 | Bilanz | 12.05.2016 |  |
 | 12 | Anlagegüter und Anlagebuchhaltung | 25.01.2008 | Investitionen der Spezialfinanzierung Strassenwesen werden im Jahr der Aktivierung zu 100% abgeschrieben. |
 | 13 | Konsolidierte Betrachtungsweise | 25.01.2008 |  |
-| 14 | Geldflussrechnung | 25.01.2008 |  |
+| 14 | Geldflussrechnung | 30.01.2015 |  |
 | 15 | Eigenkapitalnachweis | 25.01.2008 |  |
 | 16 | Anhang zur Jahresrechnung | 25.01.2008 |  |
 | 17 | Finanzpolitische Zielgrössen und Instrumente | 25.01.2008 |  |
@@ -594,9 +588,7 @@ Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell der Konferenz der
 | 31 | Sach- und übriger Betriebsaufwand | 41 | Regalien und Konzessionen |
 | 33 | Abschreibungen Verwaltungsvermögen | 42 | Entgelte |
 | 34 | Finanzaufwand | 43 | Verschiedene Erträge |
-
 | 35 | Einlagen in Fonds und Spezialfinanzierungen | 44 | Finanzertrag |
-|---|---|---|---|
 | 36 | Transferaufwand | 45 | Entnahmen aus Fonds und Spezialfinanzierungen |
 | 37 | Durchlaufende Beiträge | 46 | Transferertrag |
 | 38 | Ausserordentlicher Aufwand | 47 | Durchlaufende Beiträge |
@@ -624,26 +616,28 @@ Kosten- und Leistungsrechnungen der Verwaltungseinheiten (§ 23):
 |---|---|
 | Keine |  |
 
-[^1]: GS 24-60 mit Änderungen vom 29. November 2016 (GS 24-84).
+[^1]: GS 24-60 mit Änderungen vom 29. November 2016 (GS 24-84) und vom 20. Februar 2018 (GS 25-19).
 [^2]: SRSZ 144.110.
 [^3]: SRSZ 231.110.
 [^4]: SRSZ 143.111.
-[^5]: SRSZ 172.200.
-[^6]: Abs. 2 neu eingefügt am 29. November 2016, bisheriger Abs. 2 wird zu Abs. 3.
-[^7]: Fassung vom 29. November 2016.
+[^5]: Aufgehoben am 20. Februar 2018.
+[^6]: Aufgehoben am 20. Februar 2018.
+[^7]: Abs. 2 neu eingefügt am 29. November 2016, bisheriger Abs. 2 wird zu Abs. 3.
 [^8]: Fassung vom 29. November 2016.
 [^9]: Fassung vom 29. November 2016.
-[^10]: GS 17-633.
-[^11]: SRSZ 671.111.
-[^12]: SRSZ 144.110.
-[^13]: SRSZ 681.211.
-[^14]: SRSZ 144.110.
-[^15]: SRSZ 143.111.
-[^16]: SRSZ 171.111.
-[^17]: SRSZ 172.212.
-[^18]: SRSZ 172.213.
-[^19]: SRSZ 470.111.
-[^20]: SRSZ 623.111.
-[^21]: SRSZ 681.111.
-[^22]: Abl 2015 2849; Änderungen vom 29. November 2016 am 1. Dezember 2016 (Abl 2016 2743) in Kraft getreten.
-[^23]: SRSZ 145.210.
+[^10]: Fassung vom 29. November 2016.
+[^11]: GS 17-633.
+[^12]: SRSZ 671.111.
+[^13]: SRSZ 144.110.
+[^14]: SRSZ 681.211.
+[^15]: SRSZ 144.110.
+[^16]: SRSZ 143.111.
+[^17]: SRSZ 171.111.
+[^18]: SRSZ 172.212.
+[^19]: SRSZ 172.213.
+[^20]: SRSZ 470.111.
+[^21]: SRSZ 623.111.
+[^22]: SRSZ 681.111.
+[^23]: Abl 2015 2849; Änderungen vom 29. November 2016 am 1. Dezember 2016 (Abl 2016 2743) und vom 20. Februar 2018 am 1. Januar 2018 (Abl 2018 501) in Kraft getreten.
+[^24]: Nrn. 10 und 11 in der Fassung vom 20. Februar 2018.
+[^25]: SRSZ 145.210.
