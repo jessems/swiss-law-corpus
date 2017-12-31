@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50175/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50179/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 novembre 2016)
+del 8 dicembre 2005 (stato 1 gennaio 2018)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti l'art. 32 cpv. 1 della Costituzione cantonale2) e l'art. 69 della legge sul Gran
@@ -617,7 +617,10 @@ Art. 37
 Diaria
 1
 I deputati al Gran Consiglio hanno diritto per ogni giorno di presenza alle sedute ad
-una diaria di 300 franchi.
+una diaria di 300 franchi. La diaria indennizza la presenza alle sedute e l'attività di
+preparazione e di postelebaroazione che un deputato al Gran Consiglio svolge al di
+fuori della sessione e delle sedute nel luogo di domicilio, nel luogo in cui esercita la
+propria attività professionale principale o in un altro luogo. *
 2
 Il presidente del Gran Consiglio riceve inoltre un'indennità unica di 12'000 franchi
 a titolo di presidenza e di rappresentanza, il vicepresidente un'indennità unica di rappresentanza di 4000 franchi.
@@ -647,17 +650,16 @@ Se durante la sessione un deputato viene convocato a sedute che danno diritto ad
 una diaria del Cantone, ma che non fanno parte della sfera delle attività del Gran
 Consiglio, la diaria viene versata solo una volta; se le diarie sono differenti, quella
 più alta. Questa regolamentazione vale anche per il rimborso viaggi.
+
+12
+
+170.140
 Art. 40
 Indennità per spese e tempo di trasferta
 1
 Per la trasferta alle sedute del Gran Consiglio, a ogni deputato in Gran Consiglio
 viene corrisposta un'indennità per spese di viaggio pari a 70 centesimi per chilometro di strada per la distanza tra il domicilio e il luogo della seduta e ritorno. *
-
-12
-
-170.140
 2
-
 Oltre all'indennità per spese di viaggio conformemente al capoverso 1, ai deputati
 in Gran Consiglio viene corrisposta un'indennità per tempo di trasferta dello stesso
 ammontare. *
@@ -697,13 +699,15 @@ I membri della Commissione della gestione, che partecipano ad almeno due terzi
 delle sedute sull'arco di un anno di carica, hanno inoltre diritto ad un fisso di 4000
 franchi all'anno. II presidente percepisce in più un'indennità a titolo di presidenza di
 1000 franchi all'anno.
-2
-Per i rimborsi spese e viaggio dovuti a sedute è applicabile la regolamentazione vigente per le altre commissioni. Fanno eccezione i sopralluoghi e le ispezioni, per i
-quali vengono rimborsate le spese effettive.
 
 13
 
 170.140
+2
+
+Per i rimborsi spese e viaggio dovuti a sedute è applicabile la regolamentazione vigente per le altre commissioni. Fanno eccezione i sopralluoghi e le ispezioni, per i
+quali vengono rimborsate le spese effettive.
+
 2.6.3. Frazioni
 Art. 43
 Indennità
@@ -743,15 +747,15 @@ mediante iscrizione nella lista delle presenze. Questa viene chiusa un'ora dopo 
 I deputati che fino a quel momento non sono presenti perdono l'indennità di seduta,
 a meno che in precedenza abbiano annunciato e motivato l'assenza al presidente del
 Gran Consiglio. Anche chi è assente tutto il giorno perde l'indennità di seduta.
+14
+
+170.140
 3
+
 In caso di frequente assenza ingiustificata da parte di un membro durante le sedute,
 la Conferenza dei presidenti decide dopo un unico ammonimento circa il diritto al
 versamento della diaria. In caso di malattia durante la seduta non vi è perdita della
 diaria.
-
-14
-
-170.140
 Art. 46
 Abbigliamento
 1
@@ -789,14 +793,14 @@ Entrata in materia
 In caso di progetti concernenti oggetti il Gran Consiglio discute innanzitutto se si
 debba entrare in materia. Qualora non vi sia una proposta motivata del Governo oppure della competente commissione preparatoria, in caso di progetti riguardanti proposte di decreto diretto e in caso di iniziative parlamentari, l'entrata in materia può
 essere decisa solo con la maggioranza dei due terzi.
-Art. 50
-Deliberazione di dettaglio
-1
-Una volta decisa l'entrata in materia, il Gran Consiglio delibera su ogni singolo articolo o sezione. Di regola non avviene una lettura.
 
 15
 
 170.140
+Art. 50
+Deliberazione di dettaglio
+1
+Una volta decisa l'entrata in materia, il Gran Consiglio delibera su ogni singolo articolo o sezione. Di regola non avviene una lettura.
 Art. 51
 Nuovo esame
 1
@@ -831,12 +835,13 @@ Prima di ogni votazione il presidente apre la discussione sull'oggetto presentat
 Egli dà la parola ai relatori e ai membri delle commissioni prima di avviare la discussione generale. Nella discussione generale che segue, gli oratori si succedono
 nell'ordine in cui hanno chiesto la parola, fatta eccezione soltanto per i relatori e per
 i membri del Governo.
-2
-Se il presidente del Gran Consiglio vuole partecipare alla discussione, il vicepresidente assume la direzione.
 
 16
 
 170.140
+2
+
+Se il presidente del Gran Consiglio vuole partecipare alla discussione, il vicepresidente assume la direzione.
 Art. 55
 Decoro parlamentare
 1
@@ -877,15 +882,15 @@ Dibattito organizzato
 Per la trattazione di un affare il Gran Consiglio può, su richiesta della Conferenza
 dei presidenti, limitare il dibattito e le richieste di parola.
 
+17
+
+170.140
 3.3. VOTAZIONI
 Art. 59
 Introduzione
 1
 Prima della votazione il presidente comunica al Gran Consiglio il testo delle proposte presentate e ordina in quale modo si debba votare. Obiezioni al riguardo sono
 evase immediatamente dal Consiglio.
-17
-
-170.140
 Art. 60
 Pluralità di proposte
 1
@@ -925,6 +930,10 @@ Non si vota in merito a proposte incontestate. *
 Il presidente del Gran Consiglio comunica il risultato della votazione. *
 7
 …*
+
+18
+
+170.140
 Art. 62a *
 2. Voto elettronico
 1
@@ -932,10 +941,6 @@ Il dispositivo per il voto elettronico conta e registra i voti emessi e le asten
 2
 I risultati delle votazioni vengono salvati sotto forma di elenco nominativo. Questi
 elenchi nominativi sono pubblicati sulla pagina internet del Cantone. *
-
-18
-
-170.140
 Art. 62b *
 3. Votazione per alzata e seduta
 1
@@ -961,6 +966,9 @@ maggioranza semplice.
 4
 Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai sensi del capo verso 1, possono essere modificate solo con una procedura legislativa ordinaria.
 
+19
+
+170.140
 4. Oggetti in deliberazione
 4.1. INTERVENTI PARLAMENTARI
 4.1.1. In generale
@@ -978,9 +986,6 @@ non soddisfano i requisiti formali;
 b)
 l'oggetto dell'intervento è già stato discusso una volta nel corso del periodo di
 legislatura e la situazione non è cambiata nel frattempo;
-19
-
-170.140
 c)
 l'istanza non può essere oggetto di un intervento.
 3
@@ -1008,7 +1013,12 @@ venire modificato.
 Con decisione a maggioranza i firmatari possono:
 a)
 ritirare l'incarico fino alla conclusione delle deliberazioni in Gran Consiglio;
+
+20
+
+170.140
 b)
+
 richiedere un confronto, in una votazione, del testo originario dell'incarico e di
 un eventuale testo modificato. Un seguente ritiro dell'incarico è in questo caso
 escluso.
@@ -1026,10 +1036,6 @@ Se al momento della deliberazione in Gran Consiglio un incarico é stato attuato
 con la sua trasmissione l'incarico può essere stralciato in quanto realizzato.
 4
 Alla fine della deliberazione il Gran Consiglio decide se l'intervento sia da trasmettere al Governo o da respingere.
-
-20
-
-170.140
 Art. 69 *
 Rapporto, stralcio e disbrigo
 1
@@ -1052,6 +1058,9 @@ durata massima di quattro minuti.
 3
 Una discussione ha luogo soltanto se decisa dal Gran Consiglio. In questo caso fanno stato per analogia le regole generali circa la durata degli interventi.
 
+21
+
+170.140
 4.1.4. Ora delle domande
 Art. 71
 Procedura
@@ -1072,11 +1081,7 @@ dell'esame preliminare una commissione.
 2
 Se viene incaricata una commissione, il Gran Consiglio fissa un termine entro il
 quale essa dovrà riferire e formulare la proposta.
-21
-
-170.140
 3
-
 Le proposte di decreto diretto devono essere trasmesse al Governo per la presa di
 posizione. Il Gran Consiglio può fissare un termine al Governo per la presa di posizione.
 
@@ -1099,6 +1104,10 @@ Qualora il rigetto non venga accettato, decide definitivamente il Gran Consiglio
 5
 A deliberazione avvenuta il presidente del Gran Consiglio accerta con votazione se
 l'iniziativa parlamentare è dichiarata rilevante dalla maggioranza dei deputati presenti. Se è il caso, l'iniziativa viene trasmessa ad una commissione per l'esame preliminare. *
+
+22
+
+170.140
 Art. 74
 Esame preliminare in seno alla commissione
 1
@@ -1117,9 +1126,6 @@ Trattazione in Gran Consiglio
 1
 Il Gran Consiglio discute il progetto e le proposte della commissione come un pro getto del Governo.
 
-22
-
-170.140
 4.2. ELEZIONI
 Art. 76
 Preparazione delle elezioni
@@ -1145,6 +1151,14 @@ Se nel primo turno la maggioranza assoluta non viene raggiunta da nessun candida
 3
 In caso di parità di voti il presidente del Gran Consiglio designa l'eletto mediante
 sorteggio.
+
+1)
+
+CSC 110.100
+
+23
+
+170.140
 Art. 78
 Consegna del voto
 1
@@ -1159,14 +1173,6 @@ scrutinio.
 Le schede di voto per elezioni che si svolgono contemporaneamente, vengono distribuite e raccolte insieme.
 3
 La maggioranza assoluta viene calcolata separatamente per ogni elezione.
-
-1)
-
-CSC 110.100
-
-23
-
-170.140
 Art. 80
 Diritto applicabile
 1
@@ -1195,13 +1201,6 @@ Art. 83
 Presidenti dei tribunali
 1
 I presidenti del Tribunale cantonale e del Tribunale amministrativo prestano il giuramento prescritto o la promessa prescritta al cospetto del Gran Consiglio.
-Art. 84
-Eccezioni
-1
-Qualora un membro delle autorità, tenuto a prestare giuramento o promessa dinanzi
-al Gran Consiglio, non possa presentarsi, il presidente del Gran Consiglio lo farà
-giurare o promettere davanti a questa autorità al momento della sua entrata in carica.
-
 1)
 
 24
@@ -1209,6 +1208,13 @@ giurare o promettere davanti a questa autorità al momento della sua entrata in 
 CSC 150.100
 
 170.140
+Art. 84
+Eccezioni
+1
+Qualora un membro delle autorità, tenuto a prestare giuramento o promessa dinanzi
+al Gran Consiglio, non possa presentarsi, il presidente del Gran Consiglio lo farà
+giurare o promettere davanti a questa autorità al momento della sua entrata in carica.
+
 5. Disposizioni finali
 Art. 85
 Abrogazione del diritto previgente
@@ -1287,6 +1293,7 @@ Decisione
 19.10.2016
 19.10.2016
 19.10.2016
+04.12.2018
 
 26
 
@@ -1332,6 +1339,7 @@ Entrata in vigore
 01.11.2016
 01.11.2016
 01.11.2016
+01.01.2018
 
 Elemento
 atto normativo
@@ -1375,6 +1383,7 @@ Art. 16 cpv. 1
 Art. 40 cpv. 1
 Art. 40 cpv. 2
 Art. 40 cpv. 3
+Art. 37 cpv. 1
 
 Cambiamento
 prima versione
@@ -1418,6 +1427,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2007, 1043
@@ -1428,6 +1438,7 @@ Rimando AGS
 2016-024
 2016-024
 2016-024
+2018-018
 
 170.140
 
@@ -1449,6 +1460,7 @@ Art. 32 cpv. 1, b)
 Art. 32 cpv. 2
 Art. 32 cpv. 3
 Art. 36 cpv. 1
+Art. 37 cpv. 1
 Art. 38 cpv. 3
 Art. 40 cpv. 1
 Art. 40 cpv. 2
@@ -1492,6 +1504,7 @@ Decisione
 29.05.2007
 29.05.2007
 18.04.2012
+04.12.2018
 18.04.2012
 19.10.2016
 19.10.2016
@@ -1535,6 +1548,7 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.08.2012
+01.01.2018
 01.08.2012
 01.11.2016
 01.11.2016
@@ -1578,6 +1592,7 @@ modifica
 modifica
 introduzione
 modifica
+modifica
 abrogazione
 modifica
 modifica
@@ -1609,6 +1624,7 @@ Rimando AGS
 2007, 1043
 2016-020
 2010, 4820
+2018-018
 2016-024
 2016-024
 2016-024

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50175/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. November 2016)
+Vom 8. Dezember 2005 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung 2) und Art. 69 des Gesetzes über
@@ -617,7 +617,10 @@ FRAKTIONEN
 Art. 37
 Taggeld
 1
-Die Mitglieder des Grossen Rates haben für jeden Tag ihrer Anwesenheit bei Sitzungen Anspruch auf ein Taggeld von 300 Franken.
+Die Mitglieder des Grossen Rates haben für jeden Tag ihrer Anwesenheit bei Sitzungen Anspruch auf ein Taggeld von 300 Franken. Das Taggeld entschädigt die Anwesenheit bei Sitzungen und die Tätigkeit, welche ein Mitglied des Grossen Rates
+ausserhalb der Session und der Sitzungen am Wohnsitz, am Ort seiner beruflichen
+Hauptbeschäftigung oder an einem anderen Ort für die Vor- und Nachbearbeitung
+verrichtet. *
 2
 Die Standespräsidentin oder der Standespräsident erhält ausserdem eine einmalige
 Präsidial- und Repräsentationszulage von 12 000 Franken, die Standesvizepräsidentin oder der Standesvizepräsident eine einmalige Repräsentationszulage von 4000
@@ -638,16 +641,15 @@ Als Wohnsitz gilt der Ort, wo die Ausweisschriften hinterlegt sind.
 Die Standespräsidentin oder der Standespräsident und die Standesvizepräsidentin
 oder der Standesvizepräsident haben Anspruch auf Entschädigung der effektiven
 Auslagen, die ihnen aus Repräsentationspflichten entstehen.
-Art. 39
-Sonderfälle
-1
-Während der Dauer der Session werden die Entschädigungen gemäss Artikel 37 Absatz 1 und Artikel 38 auch für die Sonn- und Feiertage ausgerichtet.
 
 12
 
 170.140
+Art. 39
+Sonderfälle
+1
+Während der Dauer der Session werden die Entschädigungen gemäss Artikel 37 Absatz 1 und Artikel 38 auch für die Sonn- und Feiertage ausgerichtet.
 2
-
 Wird ein Ratsmitglied während der Session zu Sitzungen einberufen, die den Anspruch auf ein Taggeld des Kantons begründen, aber nicht zum Geschäftskreis des
 Grossen Rats gehören, so wird das Taggeld nur einmal, bei ungleichen Taggeldern
 zum höheren Ansatz, ausgerichtet. Diese Regelung gilt auch für die Reiseentschädigung.
@@ -680,15 +682,15 @@ erscheinen kann.
 4
 Die Präsidentenkonferenz kann Kommissionspräsidenten oder allenfalls auch
 andern Kommissionsmitgliedern bei besonders starker Inanspruchnahme ausnahmsweise eine zusätzliche Entschädigung zusprechen.
+
+13
+
+170.140
 Art. 41a *
 2. Redaktionskommission
 1
 Die Mitglieder der Redaktionskommission des Grossen Rates erhalten für ihre Anwesenheit bei Sitzungen, die nicht während der Session stattfinden, ein Taggeld von
 600 Franken.
-
-13
-
-170.140
 Art. 42
 3. Geschäftsprüfungskommission *
 1
@@ -725,12 +727,12 @@ a)
 Vormittag von 08.15 bis 12.00 Uhr;
 b)
 Nachmittag von 14.00 bis 18.00 Uhr.
-4
-Je nach Geschäftslast können Nachmittagssitzungen verlängert oder Abendsitzungen durchgeführt werden.
-
 14
 
 170.140
+4
+
+Je nach Geschäftslast können Nachmittagssitzungen verlängert oder Abendsitzungen durchgeführt werden.
 Art. 45
 Präsenzpflicht
 1
@@ -1309,6 +1311,7 @@ Beschluss
 19.10.2016
 19.10.2016
 19.10.2016
+04.12.2018
 
 Inkrafttreten
 01.08.2006
@@ -1352,6 +1355,7 @@ Inkrafttreten
 01.11.2016
 01.11.2016
 01.11.2016
+01.01.2018
 
 Element
 Erlass
@@ -1395,6 +1399,7 @@ Art. 16 Abs. 1
 Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 40 Abs. 3
+Art. 37 Abs. 1
 
 Änderung
 Erstfassung
@@ -1438,6 +1443,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2007, 1043
@@ -1448,6 +1454,7 @@ AGS Fundstelle
 2016-024
 2016-024
 2016-024
+2018-018
 
 27
 
@@ -1471,6 +1478,7 @@ Art. 32 Abs. 1, b)
 Art. 32 Abs. 2
 Art. 32 Abs. 3
 Art. 36 Abs. 1
+Art. 37 Abs. 1
 Art. 38 Abs. 3
 Art. 40 Abs. 1
 Art. 40 Abs. 2
@@ -1516,6 +1524,7 @@ Beschluss
 29.05.2007
 29.05.2007
 18.04.2012
+04.12.2018
 18.04.2012
 19.10.2016
 19.10.2016
@@ -1559,6 +1568,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2012
+01.01.2018
 01.08.2012
 01.11.2016
 01.11.2016
@@ -1602,6 +1612,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1633,6 +1644,7 @@ AGS Fundstelle
 2007, 1043
 2016-020
 2010, 4820
+2018-018
 2016-024
 2016-024
 2016-024
