@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2016-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/1864/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/2189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.10.2016)
+Vom 17.05.1984 (Stand 01.01.2018)
 
 Das Baselbieter Volk,
 
@@ -305,8 +305,9 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 <sup>1</sup> Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unterbreitet:
 
 - a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung,
-- b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken,
-- c. \* Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen.
+- b. \* Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als CHF 1 Million oder über neue jährlich wiederkehrende Ausgaben von mehr als CHF 200'000;
+- c. \* Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen;
+- d. \* als Ausnahme zu § 63 Absatz 3 die mittels Dekret beschlossene Festlegung des kantonalen Einkommenssteuerfusses für das folgende Steuerjahr bei einem anderen Wert als 100% der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
 <sup>2</sup> Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
 
@@ -353,7 +354,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Die Befugnis zum Erlass grundlegender und wichtiger Bestimmungen darf vom Gesetzgeber nicht auf andere Organe übertragen werden.
 
-<sup>2</sup> Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermächtigt werden, Ausgaben endgültig zu beschliessen. Davon ausgenommen sind Ausgaben für Investitionen, die den Betrag von einer Million Franken übersteigen.
+<sup>2</sup> Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermächtigt werden, neue Ausgaben endgültig zu beschliessen. \*
 
 ###### § 37 Gerichtliche Kontrolle
 
@@ -430,7 +431,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter zu wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten. \*
 
-<sup>2</sup> Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden. Der Gesetzgeber gewährt ihnen möglichst grosse Handlungsfreiheit.
+<sup>2</sup> Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden. \*
 
 <sup>3</sup> Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
@@ -454,15 +455,26 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>3</sup> Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwaltung.
 
+###### § 47a \* Aufgabenzuordnung
+
+<sup>1</sup> Die Erlassgeber ordnen den Gemeinden die Aufgaben nach dem Grundsatz der Vorrangigkeit der Gemeinde zu (Subsidiarität). Sie tragen nach Möglichkeit dem Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen (fiskalische Äquivalenz).
+
+<sup>2</sup> Sie gewähren den Gemeinden grösstmögliche Regelungs- und Vollzugsfreiheit (Gemeindeautonomie) und können für sie unterschiedliche Regelungen vorsehen (Variabilität).
+
+<sup>3</sup> Sie können vorsehen, dass den Gemeinden oder Gemeindeverbünden auf deren Begehren kantonale Vollzugsaufgaben übertragen werden.
+
 ###### § 48 Zusammenarbeit
 
-<sup>1</sup> Der Kanton fördert die Zusammenarbeit der Gemeinden.
+<sup>1</sup> Die Gemeinden streben die Zusammenarbeit an. Der Kanton unterstützt sie dabei. \*
 
-<sup>2</sup> Die Gemeinden können zur Erfüllung bestimmter Aufgaben mit anderen Gemeinden innerhalb und ausserhalb des Kantons Verträge abschliessen, Zweckverbände bilden sowie Anstalten und Amtsstellen gemeinsam führen. Gründung und Satzungen von Zweckverbänden und Anstalten bedürfen der Genehmigung des Regierungsrates.
+<sup>2</sup> Die Zusammenarbeit hat zum Ziel, die Aufgaben wirksamer zu erfüllen. \*
 
-<sup>3</sup> Ausnahmsweise kann der Landrat Gemeinden verpflichten, bestehenden Zweckverbänden beizutreten oder neue zu bilden.
+<sup>3</sup> Das Gesetz: \*
 
-<sup>4</sup> Die Mitwirkungsrechte der Stimmberechtigten in den Zweckverbänden sind zu wahren.
+- a. \* kann den Gemeinden auftragen, bestimmte Aufgaben gemeinsam zu erfüllen;
+- b. \* regelt die Formen der Zusammenarbeit sowie die Mitwirkungsrechte der Stimmberechtigten.
+
+<sup>4</sup> … \*
 
 ###### § 49 Mitwirkung im Kanton
 
@@ -597,25 +609,25 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 ###### § 65 Planung
 
-<sup>1</sup> Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, insbesondere das Regierungsprogramm und den Finanzplan. Er erlässt die kantonalen Richtpläne.
+<sup>1</sup> Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, insbesondere den mehrjährigen Aufgaben- und Finanzplan. Er erlässt die kantonalen Richtpläne. \*
 
 <sup>2</sup> Die erteilte Genehmigung bindet den Landrat und alle angesprochenen Behörden. Abweichungen vom Plan bedürfen einer Planänderung.
 
-<sup>3</sup> Der Landrat nimmt Kenntnis vom Jahresprogramm des Regierungsrates.
+<sup>3</sup> Der Landrat nimmt Kenntnis vom Regierungsprogramm. \*
 
 ###### § 66 Finanzbeschlüsse
 
 <sup>1</sup> Der Landrat:
 
-- a. beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue Ausgaben,
-- b. setzt im Rahmen des Finanzplanes den jährlichen Voranschlag fest,
-- c. nimmt die Staatsrechnung ab.
+- a. \* beschliesst das Budget als 1. Jahr des Aufgaben- und Finanzplans;
+- b. \* beschliesst über neue einmalige Ausgaben von mehr als CHF 1 Million sowie über neue jährlich wiederkehrende Ausgaben von mehr als CHF 200‘000;
+- c. \* genehmigt die Jahresrechnung.
 
 ###### § 67 Weitere Zuständigkeiten
 
 <sup>1</sup> Der Landrat:
 
-- a. genehmigt die jährlichen Amtsberichte des Regierungsrates, der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe,
+- a. \* genehmigt den Jahresbericht des Regierungsrates über seine Geschäftstätigkeit sowie die Jahresberichte der kantonalen Gerichte;
 - b. übt die Mitwirkungsrechte aus, die den Kantonen in der Bundesverfassung eingeräumt werden,
 - c. entscheidet Kompetenzkonflikte, soweit nicht ein Gericht dafür zuständig ist,
 - d. regelt die vom Kanton ausgerichteten Besoldungen, Pensionen und Ruhegehälter,
@@ -661,9 +673,9 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Der Regierungsrat bestimmt die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 
-<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen Finanzplan und berichtet am Ende der Amtsperiode über die Ausführung.
+<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und berichtet am Ende der Amtsperiode über dessen Umsetzung. \*
 
-<sup>3</sup> Er hält die jährlichen Ziele und Hauptaufgaben von Regierungsrat und Verwaltung im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem Voranschlag zur Kenntnisnahme vor.
+<sup>3</sup> Er erstellt jährlich den Entwurf des Aufgaben- und Finanzplans. \*
 
 <sup>4</sup> Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
 
@@ -677,11 +689,17 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 ###### § 75 Finanzbeschlüsse
 
-<sup>1</sup> Der Regierungsrat ist befugt, neue einmalige Ausgaben bis zum Betrag von 50'000 Franken zu beschliessen sowie fremde Gelder im Rahmen von Finanzplan und Voranschlag aufzunehmen.
+<sup>1</sup> Der Regierungsrat: \*
 
-<sup>2</sup> Er verfügt über das Finanzvermögen.
+- a. \* beschliesst über neue einmalige Ausgaben bis CHF 1 Million sowie über neue jährlich wiederkehrende Ausgaben bis CHF 200‘000;
+- b. \* beschliesst über gebundene Ausgaben;
+- c. \* nimmt fremde Gelder im Rahmen des Aufgaben- und Finanzplans auf;
+- d. \* verfügt über das Finanzvermögen;
+- e. \* erstellt die Jahresrechnung.
 
-<sup>3</sup> Finanzielle Beteiligungen an privatrechtlichen Unternehmungen unterstehen den Regeln über die Ausgabenbefugnisse, sofern sie nicht ausschliesslich der Kapitalanlage dienen.
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
 
 ###### § 76 Leitung und Verwaltung
 
@@ -1156,7 +1174,11 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 ###### § 129 Finanzhaushalt und Finanzplanung
 
-<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. Auf die Dauer soll er ausgeglichen sein.
+<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. \*
+
+<sup>1<sup>bis</sup></sup> Die Erfolgsrechnung ist mittelfristig auszugleichen. \*
+
+<sup>1<sup>ter</sup></sup> Unterschreitet das Eigenkapital den im Gesetz genannten Betrag, ist der Fehlbetrag mittelfristig zu beseitigen. \*
 
 <sup>2</sup> Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte Finanzplanung.
 
@@ -1383,7 +1405,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3222)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4206)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1461,6 +1483,40 @@ GS 29.276
 | 15.01.2015 | 01.10.2016 | § 3 Abs. 4 | eingefügt | GS 2016.053 |
 | 15.01.2015 | 01.10.2016 | § 3 Abs. 5 | eingefügt | GS 2016.053 |
 | 15.01.2015 | 01.10.2016 | Anhang 1 | Inhalt geändert | GS 2016.053 |
+| 21.05.2017 | 01.01.2018 | § 45 Abs. 2 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 47a | eingefügt | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 1 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 2 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 3 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 3, Bst. a. | eingefügt | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 3, Bst. b. | eingefügt | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 4 | aufgehoben | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.091 |
+| 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. b. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 36 Abs. 2 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 65 Abs. 1 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 65 Abs. 3 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 66 Abs. 1, Bst. a. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 66 Abs. 1, Bst. b. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 66 Abs. 1, Bst. c. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 67 Abs. 1, Bst. a. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 73 Abs. 2 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 73 Abs. 3 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. a. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. b. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. c. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. d. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. e. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 2 | aufgehoben | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 3 | aufgehoben | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 129 Abs. 1 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 129 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 129 Abs. 1<sup>ter</sup> | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. c. | geändert | GS 2017.093 |
+| 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. d. | eingefügt | GS 2017.093 |
+| 24.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.093 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1478,14 +1534,26 @@ GS 29.276
 | § 26 Abs. 3 | 12.11.1998 | 01.09.2000 | geändert | GS 33.1308 |
 | § 29 Abs. 2 | 21.06.2001 | 01.01.2002 | geändert | GS 34.404 |
 | § 30 | 12.03.1998 | 01.01.2000 | totalrevidiert | GS 33.749 |
+| § 31 Abs. 1, Bst. b. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 31 Abs. 1, Bst. c. | 12.03.1998 | 01.01.2000 | eingefügt | GS 33.749 |
+| § 31 Abs. 1, Bst. c. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.093 |
+| § 31 Abs. 1, Bst. d. | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.093 |
+| § 36 Abs. 2 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 40 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.158 |
 | § 41 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1056 |
 | § 42 | 22.03.2012 | 01.04.2014 | totalrevidiert | GS 38.109 |
 | § 43 | 22.03.2012 | 01.04.2014 | totalrevidiert | GS 38.109 |
 | § 45 Abs. 1 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
+| § 45 Abs. 2 | 21.05.2017 | 01.01.2018 | geändert | GS 2017.091 |
 | § 46 Abs. 1 | 22.09.2011 | 01.01.2012 | geändert | GS 38.111 |
 | § 46 Abs. 1<sup>bis</sup> | 22.09.2011 | 01.01.2012 | eingefügt | GS 38.111 |
+| § 47a | 21.05.2017 | 01.01.2018 | eingefügt | GS 2017.091 |
+| § 48 Abs. 1 | 21.05.2017 | 01.01.2018 | geändert | GS 2017.091 |
+| § 48 Abs. 2 | 21.05.2017 | 01.01.2018 | geändert | GS 2017.091 |
+| § 48 Abs. 3 | 21.05.2017 | 01.01.2018 | geändert | GS 2017.091 |
+| § 48 Abs. 3, Bst. a. | 21.05.2017 | 01.01.2018 | eingefügt | GS 2017.091 |
+| § 48 Abs. 3, Bst. b. | 21.05.2017 | 01.01.2018 | eingefügt | GS 2017.091 |
+| § 48 Abs. 4 | 21.05.2017 | 01.01.2018 | aufgehoben | GS 2017.091 |
 | § 49a | 25.09.1997 | 01.04.1998 | eingefügt | GS 32.1032 |
 | § 50 | 25.09.1997 | 01.04.1998 | totalrevidiert | GS 32.1032 |
 | § 51 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.158 |
@@ -1498,7 +1566,23 @@ GS 29.276
 | § 58 Abs. 1 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 60 Abs. 1 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 61 Abs. 2 | 19.10.1989 | 01.01.1994 | geändert | GS 31.488 |
+| § 65 Abs. 1 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 65 Abs. 3 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 66 Abs. 1, Bst. a. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 66 Abs. 1, Bst. b. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 66 Abs. 1, Bst. c. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 67 Abs. 1, Bst. a. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 68 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.098 |
+| § 73 Abs. 2 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 73 Abs. 3 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 75 Abs. 1 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 75 Abs. 1, Bst. a. | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
+| § 75 Abs. 1, Bst. b. | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
+| § 75 Abs. 1, Bst. c. | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
+| § 75 Abs. 1, Bst. d. | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
+| § 75 Abs. 1, Bst. e. | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
+| § 75 Abs. 2 | 24.09.2017 | 01.01.2018 | aufgehoben | GS 2017.092 |
+| § 75 Abs. 3 | 24.09.2017 | 01.01.2018 | aufgehoben | GS 2017.092 |
 | § 79 Abs. 1 | 22.03.2012 | 01.01.2014 | geändert | GS 37.1056 |
 | § 81 Abs. 1, Bst. b. | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 82 Abs. 2 | 22.02.2001 | 01.04.2002 | eingefügt | GS 34.158 |
@@ -1529,6 +1613,9 @@ GS 29.276
 | § 121 Abs. 4 | 05.06.2005 | 06.06.2005 | eingefügt | GS 35.892 |
 | § 124 | 11.06.1998 | 01.01.1999 | totalrevidiert | GS 33.498 |
 | § 127a | 30.03.1992 | 01.08.1993 | eingefügt | GS 31.322 |
+| § 129 Abs. 1 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
+| § 129 Abs. 1<sup>bis</sup> | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
+| § 129 Abs. 1<sup>ter</sup> | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
 | § 131 Abs. 1, Bst. h. | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1371 |
 | § 131 Abs. 1, Bst. i. | 29.11.2012 | 01.01.2014 | geändert | GS 38.137 |
 | § 133a | 27.01.2011 | 28.11.2011 | eingefügt | GS 37.720 |
@@ -1538,6 +1625,9 @@ GS 29.276
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.059 |
 | Anhang 1 | 10.04.2014 | 01.07.2015 | Inhalt geändert | GS 2014.098 |
 | Anhang 1 | 15.01.2015 | 01.10.2016 | Inhalt geändert | GS 2016.053 |
+| Anhang 1 | 21.05.2017 | 01.01.2018 | Inhalt geändert | GS 2017.091 |
+| Anhang 1 | 24.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.092 |
+| Anhang 1 | 24.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.093 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
