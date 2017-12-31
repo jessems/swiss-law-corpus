@@ -4,27 +4,27 @@ sr: "412.101.220.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/54"
 title: "Verordnung des SBFI vom 14. Dezember 2006 über die berufliche Grundbildung Pharma-Assistentin/Pharma-Assistent mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/54/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-54-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/54/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2007-54-20180101-de-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.40
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Pharma-Assistentin/Pharma-Assistent <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Pharma-Assistentin/Pharma-Assistent <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 14. Dezember 2006 (Stand am 1. Januar 2013)
+vom 14. Dezember 2006 (Stand am 1. Januar 2018)
 
 | 70610 | Pharma-Assistentin EFZ/Pharma-Assistent EFZ |
 |---|---|
 |  | Assistante en pharmacie CFC/Assistant en pharmacie CFC |
 |  | Assistente di farmacia AFC |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG),<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),<br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007<sup>[^4]</sup> (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -79,20 +79,17 @@ Es umfasst folgende 12 Kompetenzen:
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 4
+###### Art. 4[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup>
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden[^5]:
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-- a. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, gemäss Artikel 1 Buchstabe f der Verordnung des EVD über gefährliche Arbeiten für Jugendliche vom 4. Dezember 2007[^6];
-- b. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht.
-
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden in den Kenntnissen und Fähigkeiten zur Arbeitssicherheit und zum Gesundheitsschutz im Bildungsplan festgelegt[^7].
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -135,13 +132,13 @@ Der Bildungsplan legt überdies fest:
 - c. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
 - d. die Qualifikationsbereiche, die im Notenausweis nach Artikel 19 Absatz 3 genannt werden und für die Wiederholungen nach Artikel 17 zählen;
 - e. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
-- f. …[^8]
+- f. …[^6]
 
 <sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung für Pharma-Assistentinnen und Pharma-Assistenten EFZ mit Titel, Datum und Bezugsquelle.
 
 ###### Art. 8 Allgemeinbildung
 
-<sup>1</sup> Für den allgemein bildenden Unterricht gelten die Inhalte und Ziele der Allgemeinbildung gemäss der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>1</sup> Für den allgemein bildenden Unterricht gelten die Inhalte und Ziele der Allgemeinbildung gemäss der Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> Der allgemein bildende Unterricht berücksichtigt das spezifische Berufsbild der Pharma-Assistentinnen und Pharma-Assistenten EFZ und ihre beruflichen Bedürfnisse und Erfahrungen; die Inhalte werden im Bildungsplan entsprechend konkretisiert.
 
@@ -327,7 +324,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Pharma-A
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission konstituiert sich selbst[^10].
+<sup>3</sup> Die Kommission konstituiert sich selbst[^8].
 
 <sup>4</sup>
 
@@ -344,8 +341,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 22. Juni 1990[^11] über die Ausbildung und die Lehrabschlussprüfung der Pharma-Assistentin/des Pharma-Assistenten;
-- b. der Lehrplan vom 22. Juni 1990[^12] für den beruflichen Unterricht der Pharma-Assistentin/des Pharma-Assistenten.
+- a. das Reglement vom 22. Juni 1990[^9] über die Ausbildung und die Lehrabschlussprüfung der Pharma-Assistentin/des Pharma-Assistenten;
+- b. der Lehrplan vom 22. Juni 1990[^10] für den beruflichen Unterricht der Pharma-Assistentin/des Pharma-Assistenten.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 22. Juni 1990 über die Einführungskurse für Pharma-Assistentinnen/Pharma-Assistenten wird widerrufen.
 
@@ -361,15 +358,13 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–19) treten am 1. Januar 2010 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: Fassung vom 30. April 2010
-[^6]: SR 822.115.2
-[^7]: Fassung vom 30. April 2010
-[^8]: Aufgehoben durch Änderung vom 30. April 2010
-[^9]: SR 412.101.241
-[^10]: Fassung vom 30. April 2010
-[^11]: BBl 1990 III 188
-[^12]: BBl 1990 III 188
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 28 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 28 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Aufgehoben durch Änderung vom 30. April 2010
+[^7]: SR 412.101.241
+[^8]: Fassung vom 30. April 2010
+[^9]: BBl 1990 III 188
+[^10]: BBl 1990 III 188
