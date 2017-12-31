@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.150"
 title: "Dekret über die Verfahrenskosten"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/2195/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/2825/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1142"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Verfahrenskosten
 
 (Verfahrenskostendekret, VKD)
 
-Vom 24.11.1987 (Stand 01.01.2016)
+Vom 24.11.1987 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -115,7 +115,7 @@ beschliesst:
 
 ###### § 11 5. Rechtsmittelverfahren
 
-<sup>1</sup> Die Entscheidgebühr für das Berufungsverfahren und das Beschwerdeverfahren vor dem Obergericht bemisst sich unter Vorbehalt von Absatz 1bis nach den für das erstinstanzliche Verfahren geltenden Vorschriften.
+<sup>1</sup> Die Entscheidgebühr für das Berufungsverfahren und das Beschwerdeverfahren vor dem Obergericht bemisst sich unter Vorbehalt von Absatz 1<sup>bis</sup> nach den für das erstinstanzliche Verfahren geltenden Vorschriften.
 
 <sup>1<sup>bis</sup></sup> Die Entscheidgebühr für das Beschwerdeverfahren vor dem Obergericht gegen ein Urteil der Schlichtungsbehörde beträgt Fr. 200.– bis Fr. 1'800.–.
 
@@ -142,7 +142,7 @@ beschliesst:
 <sup>2</sup> Vorbehalten bleiben folgende Gebührenansätze:
 
 - a) \* Behandlung von öffentlichen Inventaren:
-- b) \* Hinterlegung, Wiederaushändigung oder Übermittlung an eine andere Behörde einer letztwilligen Verfügung, eines Erbvertrages, eines Vorsorgeauftrages oder einer Patientenverfügung einmalig:
+- b) \* Hinterlegung einer letztwilligen Verfügung, eines Erbvertrags, eines Ehevertrags, eines Vermögensvertrags bei eingetragener Partnerschaft, eines Vorsorgeauftrags oder einer Patientenverfügung:
 - c) \* gerichtliche Aufzeichnung einer letztwilligen Verfügung:
 - d) \* Ausstellung eines Handlungsfähigkeitszeugnisses:
 
@@ -213,7 +213,7 @@ beschliesst:
 <sup>1</sup> In der Verwaltungsrechtspflege betragen die Staatsgebühren: \*
 
 - a) \* in den Beschwerdeverfahren vor Verwaltungsbehörden: Fr. 200.– bis Fr. 5'000.–
-- b) \* für das Verfahren vor dem Spezialverwaltungsgericht: Fr. 200.– bis Fr.15'000.–
+- b) \* für das Verfahren vor dem Spezialverwaltungsgericht: Fr. 200.– bis Fr. 15'000.–
 - c) \* für das Verfahren vor dem Verwaltungsgericht sowie für das sozialversicherungsrechtliche Schiedsgerichtsverfahren: Fr. 500.– bis Fr. 30'000.–
 - d) \* …
 - e) \* für das Verfahren vor dem Versicherungsgericht: Fr. 200.– bis Fr. 1'000.–
@@ -403,6 +403,7 @@ Bd. 12 S. 473
 | 08.12.2015 | 01.01.2016 | § 22 Abs. 1, lit. d) | aufgehoben | 2015/6-32 |
 | 08.12.2015 | 01.01.2016 | § 22 Abs. 1, lit. e) | geändert | 2015/6-32 |
 | 08.12.2015 | 01.01.2016 | § 24 Abs. 1 | geändert | 2015/6-32 |
+| 27.06.2017 | 01.01.2018 | § 14 Abs. 2, lit. b) | geändert | 2017/9-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -435,6 +436,7 @@ Bd. 12 S. 473
 | § 14 Abs. 2, lit. a) | 08.12.2015 | 01.01.2016 | geändert | 2015/6-32 |
 | § 14 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 14 Abs. 2, lit. b) | 08.12.2015 | 01.01.2016 | geändert | 2015/6-32 |
+| § 14 Abs. 2, lit. b) | 27.06.2017 | 01.01.2018 | geändert | 2017/9-11 |
 | § 14 Abs. 2, lit. c) | 08.12.2015 | 01.01.2016 | geändert | 2015/6-32 |
 | § 14 Abs. 2, lit. d) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-04 |
 | § 14 Abs. 2, lit. d) | 08.12.2015 | 01.01.2016 | geändert | 2015/6-32 |
