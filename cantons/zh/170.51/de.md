@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.51"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/128348/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22886"
 format: "pdf"
 ---
@@ -13,38 +13,40 @@ Publikationsverordnung (PublV)
 
 170.51
 
-Publikationsverordnung (PublV)6
-(vom 2. Dezember 1998)1
-I. Amtliche Publikationsorgane
-A. Zuständigkeit7
-§ 1.8 Die Staatskanzlei ist besorgt für die Herausgabe der Offiziellen Gesetzessammlung, der Loseblattsammlung sowie des Amtsblattes des Kantons Zürich.
+Publikationsverordnung (PublV)
+(vom 25. Oktober 2017)1, 2
+Der Regierungsrat,
+gestützt auf §§ 4, 11 Abs. 4, 12, 14 Abs. 2, 15 Abs. 4, 20 Abs. 2, 21 Abs. 2,
+22, 23 Abs. 3, 25 Abs. 3 und 26 des Publikationsgesetzes (PublG) vom
+30. November 20154,
+beschliesst:
 
-B. Gesetzessammlungen7
-§ 2. 1 In die Offizielle Gesetzessammlung werden aufgenommen: Offizielle
-Gesetzesa. die Verfassung2,
+1. Abschnitt: Amtliche Publikationsorgane
+A. Gesetzessammlungen
+§ 1. 1 Soll ein Beschluss oder eine Vereinbarung im Sinne von § 6 Veröffentlichung
+Abs. 3 PublG in der Offiziellen Gesetzessammlung (OS) veröffentlicht in der OffizielGesetzeswerden, teilt das Organ, das den Beschluss gefasst oder die Verein- len
 sammlung
-b. die Gesetze,
-c. die rechtsetzenden Abkommen (Konkordate) mit dem Bund, anderen Kantonen oder Staaten,
-d.6 die rechtsetzenden Erlasse, wie Verordnungen und Reglemente
-des Kantonsrates, des Regierungsrates und seiner Direktionen, der
-obersten kantonalen Gerichte sowie die Normalarbeitsverträge,
-die allgemeinverbindlichen Gesamtarbeitsverträge und die allgemeinverbindlichen Mietverträge,
-e. die rechtsetzenden Erlasse interkantonaler Kommissionen,
-f. die rechtsetzenden Erlasse des Bildungsrates, des Verkehrsrates,
-der kirchlichen Behörden, der selbstständigen öffentlichrechtlichen
-Anstalten und anderer kantonaler Organe,
-g. weitere Erlasse und Beschlüsse, soweit ein Interesse an der Veröffentlichung vorausgesetzt werden kann.
+barung abgeschlossen hat, dies der Staatskanzlei unter Darlegung des
+öffentlichen Interesses mit.
 2 Die Staatskanzlei entscheidet über die Veröffentlichung eines
-Erlasses in der Gesetzessammlung gemäss lit. g.
-3 Die Offizielle Gesetzessammlung erscheint in der Regel einmal
-monatlich.
-§ 3. 1 Die Loseblattsammlung wird in der Regel auf die Stichtage Loseblattsammlung
-1. Januar, 1. April, 1. Juli und 1. Oktober nachgeführt.
-2 Wird die Entfernung eines Erlasses vom Regierungsrat aus der
-Loseblattsammlung angeordnet, wird der Beschluss in der Offiziellen
-Gesetzessammlung veröffentlicht.
+Beschlusses oder einer Vereinbarung gemäss § 6 Abs. 3 PublG.
+§ 2. Erlasse, rechtsetzende Vereinbarungen und andere Texte ge- Zeitpunkt
+mäss § 6 Abs. 2 und 3 PublG werden in der OS veröffentlicht, sobald der
+der Zeitpunkt des gesamten oder teilweisen Inkrafttretens feststeht Veröffentlichung
+und sie rechtskräftig oder zumindest anwendbar sind.
+§ 3. 1 Die Staatskanzlei macht die Internetseite, auf der die Ge- Form der
+Veröffentlichung
+setzessammlungen veröffentlicht werden, bekannt.
+2 Die elektronische Fassung der OS wird ordentlicherweise monat- a. OS
+lich nachgeführt. Für unaufschiebbare Veröffentlichungen erfolgt eine
+zusätzliche Nachführung.
+3 Auf den 1. Januar wird eine gedruckte Fassung der Nachführungen des Vorjahres erstellt.
+§ 4. 1 Die elektronische Fassung der Loseblattsammlung (LS) wird b. LS
+laufend nachgeführt.
+2 Die gedruckte Fassung wird in der Regel auf den 1. Januar, 1. April,
+1. Juli und 1. Oktober nachgeführt.
 
-1. 7. 12 - 77
+1. 1. 18 - 99
 
 1
 
@@ -54,317 +56,349 @@ Publikationsverordnung (PublV)
 
 Register
 
-§ 4.5 Das Register zur Offiziellen Gesetzessammlung wird jährlich auf den Stichtag 1. Januar herausgegeben. Es enthält ein Sachregister, ein systematisches Register und eine Liste der Erlasse, bei denen
-die Rechtskraft festgestellt worden ist, die aber weder ganz noch teilweise in Kraft gesetzt worden sind.
+§ 5. 1 Das Register zu den Gesetzessammlungen enthält ein Sachregister, ein systematisches Register und eine Liste der Erlasse, bei denen die Rechtskraft festgestellt worden ist, die aber weder ganz noch
+teilweise in Kraft gesetzt worden sind.
+2 Es wird jährlich auf den 1. Januar herausgegeben.
+3 Es wird im Internet veröffentlicht und ist Teil der gedruckten Fassung der OS.
 
 Separatdrucke
 
-§ 5. Die Staatskanzlei gibt Separatdrucke von Erlassen heraus,
-soweit es die Nachfrage rechtfertigt.
+§ 6. Die Staatskanzlei gibt Separatdrucke von Erlassen heraus,
+soweit dafür eine Nachfrage besteht.
 
-C. Amtsblatt7
-Zweck und
-Erscheinungsrhythmus
-
-§ 6.8 1 Das Amtsblatt dient der Veröffentlichung amtlicher Meldungen.
-2 Es erscheint in der Regel einmal wöchentlich.
-
+B. Amtsblatt
 Meldestelle
 
-§ 6 a.7 1 Amtliche Meldungen gemäss § 5 des Gesetzes über die
-Gesetzessammlungen und das Amtsblatt (PublG)3 werden im Auftrag
-der verantwortlichen Amtsstelle (Meldestelle) veröffentlicht.
-2 Meldestellen sind die schweizerischen, kantonalen und kommunalen Behörden und Verwaltungsstellen sowie die öffentlich-rechtlichen
-Anstalten und Körperschaften.
-3 Die Meldestelle trägt die Verantwortung für die inhaltliche und
-formelle Richtigkeit der amtlichen Meldung.
+§ 7. 1 Amtsstellen, die amtliche Texte gemäss § 11 PublG im Amtsblatt veröffentlichen lassen können (Meldestellen), sind die schweizerischen, kantonalen und kommunalen Behörden und Verwaltungsstellen, die öffentlich-rechtlichen Anstalten und Körperschaften sowie die
+Dritten, die mit der Erfüllung öffentlicher Aufgaben betraut sind.
+2 Die Meldestelle ist für die inhaltliche und formelle Richtigkeit der
+amtlichen Texte verantwortlich.
 
-Zustellung
-der amtlichen
-Meldungen
+Zustellung der
+amtlichen Texte
 
-§ 6 b.7 1 Die Meldestelle reicht die amtliche Meldung an die von
-der Staatskanzlei bezeichnete Stelle elektronisch ein. Die Staatskanzlei stellt dazu elektronische Formulare bereit.
-2 Die Staatskanzlei kann mit Meldestellen, die wiederkehrend grössere Datenvolumen anliefern, Schnittstellen zwischen den elektronischen Systemen einrichten.
-
-Rechtsgrundlage und Wirkung der Veröffentlichung
-
-§ 6 c.7 1 Amtliche Meldungen werden im Amtsblatt veröffentlicht,
-wenn
-a. die Rechtsordnung dies vorsieht oder
-b. dies durch die zuständige Behörde oder Verwaltungsstelle angeordnet wird.
-2 Mit der Veröffentlichung gilt der Inhalt der Meldung als bekannt.
+§ 8. 1 Die Meldestelle reicht die amtlichen Texte an die von der
+Staatskanzlei bezeichnete Stelle elektronisch ein. Sie nutzt dazu die
+von der Staatskanzlei bereitgestellten elektronischen Formulare.
+2 Die Staatskanzlei kann mit Meldestellen, die wiederkehrend grössere Datenvolumen anliefern, Schnittstellen zwischen den elektronischen Systemen errichten.
 
 Rubriken
-a. Im
+a. im
 Allgemeinen
 
-§ 7.8 1 Das Amtsblatt führt für amtliche Meldungen folgende Rubriken:
-a. Rechtsetzung und politische Rechte,
-b. Submissionen,
-c. Bauten und baurechtliche Planungen,
+§ 9. Das Amtsblatt führt für die amtlichen Texte die Rubrik
+«Rechtsetzung und politische Rechte» und die weiteren Rubriken,
+welche die Staatskanzlei in Absprache mit dem Betreiber der Publikationsplattform festlegt.
+
+b. Rubrik
+«Rechtsetzung
+und politische
+Rechte» im
+Besonderen
+
+§ 10. 1 In der Rubrik «Rechtsetzung und politischen Rechte» werden insbesondere veröffentlicht:
+a. Anträge an den Kantonsrat mit den begleitenden Weisungen der
+antragsberechtigten Stellen, wobei Anträge der Kommissionen des
+Kantonsrates nur auf deren besonderen Beschluss hin veröffentlicht werden,
+b. Beschlüsse des Kantonsrates und der kirchlichen Behörden, die
+dem obligatorischen oder fakultativen Referendum unterstehen,
+
 2
 
 Publikationsverordnung (PublV)
 
 170.51
 
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-
-Bürgerrechts- und Vormundschaftswesen,
-Steuerwesen,
-abhanden gekommene Werttitel,
-Nachlassverfahren,
-Schuldbetreibungen,
-Konkurse,
-andere gesetzliche Publikationen.
-2 Die Staatskanzlei kann die einzelnen Rubriken weiter gliedern
-und Rubriken vereinigen.
-§ 7 a.7 1 In der Rubrik Rechtsetzung und politische Rechte werden b. Rechtsetzung
-und politische
-insbesondere veröffentlicht:
-Rechte im
-a. Anträge an den Kantonsrat mit den begleitenden Weisungen der Besonderen
-antragsberechtigten Stellen, wobei Anträge der Kommissionen des
-Kantonsrates nur auf deren besonderen Beschluss hin veröffentlicht werden,
-b. Beschlüsse des Kantonsrates und der kirchlichen Behörden, die
-dem obligatorischen oder fakultativen Referendum unterstehen,
-c. Beschlüsse und Verfügungen der Meldestellen gemäss § 6 a Abs. 2
-einschliesslich der Organe der Rechtspflege, soweit der Gegenstand
-der Veröffentlichung die Rechtsetzung, die politischen Rechte oder
-die Konstituierung von Organen betrifft.
-2 Die Beschlüsse und Verfügungen sind unmittelbar nach ihrem
-Erlass der Staatskanzlei zu übermitteln.
-§ 8. 1 Private Inserate werden in das Amtsblatt aufgenommen, Private Inserate
-wenn
-a. der Inhalt weder rechts- noch sittenwidrig ist,
-b. sie die politischen Rechte nicht verletzen.
-2 Die Staatskanzlei kann die Aufnahme von privaten Inseraten ohne
-Angabe von Gründen verweigern.
-§ 9.8 1 Das Amtsblatt wird in elektronischer und gedruckter Form Form und Zeitpunkt der Ververöffentlicht.
-öffentlichung
-2 Amtliche Meldungen, die sich aus drucktechnischen Gründen
-nicht für die Veröffentlichung in der gedruckten Form eignen, werden
-nur elektronisch veröffentlicht. In der gedruckten Form wird auf die
-Bezugs- und Einsichtsstellen hingewiesen.
-3 Die Veröffentlichung in elektronischer Form erfolgt gleichentags,
-aber vor der gedruckten Fassung.
-
-1. 7. 12 - 77
+c. Beschlüsse und Verfügungen der Meldestellen gemäss § 7 Abs. 1
+einschliesslich der Organe der Rechtspflege, soweit es um die Rechtsetzung, die politischen Rechte oder die Konstituierung von Organen geht.
+2 Zur Veröffentlichung vorgesehene Beschlüsse und Verfügungen
+sind unmittelbar nach ihrem Erlass der Staatskanzlei zu übermitteln.
+§ 11. 1 Ist das öffentliche Interesse an der Aufnahme eines wei- Weitere amtteren amtlichen Textes ins Amtsblatt nicht offensichtlich, fordert die liche Texte und
+amtliche
+Staatskanzlei die Amtsstelle auf, das öffentliche Interesse darzulegen. nicht
+Anzeigen
+2 Nicht amtliche Anzeigen können in das Amtsblatt aufgenommen
+werden, wenn sie weder rechts- noch sittenwidrig sind und überdies
+keine politische Werbung enthalten.
+3 Die Staatskanzlei entscheidet über die Aufnahme.
+§ 12.3 1 Das Amtsblatt erscheint in elektronischer Form.
+Erscheinungs2 Es erscheint Montag bis Freitag und trägt das Datum der Veröf- weise
+fentlichung. Es erscheint nicht an den allgemeinen Feiertagen gemäss
+Verordnung vom 15. Februar 2006 über das Schweizerische Handelsamtsblatt (VSHAB)6.
+3 Aus wichtigen Gründen kann an einzelnen Tagen auf das Erscheinen des Amtsblattes verzichtet werden.
+4 Amtliche Texte, die auch im Schweizerischen Handelsamtsblatt
+(SHAB) erscheinen, werden gleichentags im Amtsblatt veröffentlicht.
+5 Andere amtliche Texte werden an dem Tag veröffentlicht, den die
+Meldestelle festgelegt hat.
+6 Amtliche Texte in der Rubrik «Rechtsetzung und politische
+Rechte» werden in der Regel am Freitag veröffentlicht. Für dringliche
+Fälle ist eine zusätzliche Veröffentlichung an einem anderen Tag möglich.
+§ 13. 1 Die amtlichen Texte werden mit einer Suchfunktion er- Datenschutz
+schlossen, die eine Suche insbesondere nach Rubrik, Meldestelle und
+Stichworten ermöglicht.
+2 Der Zugriff auf einzelne amtliche Texte mittels Suchfunktion ist
+für eine unbestimmte Zeitdauer möglich, sofern die Meldestelle die
+Zeitdauer nicht einschränkt.
+3 Die Meldestelle schränkt die Zeitdauer bei amtlichen Texten mit
+besonderen Personendaten ein. Der Zugriff mittels Suchfunktion ist so
+lange zulässig, bis der Zweck der Veröffentlichung erfüllt ist.
+4 Wird ein amtlicher Text sowohl im SHAB als auch im Amtsblatt
+veröffentlicht, richtet sich der Zeitraum des Zugriffs mittels Suchfunktion nach Art. 11 Abs. 2 VSHAB6.
+1. 1. 18 - 99
 
 3
 
 170.51
+Automatische
+Zustellung
+von amtlichen
+Texten
 
 Publikationsverordnung (PublV)
 
-4 Die Amtsblatt-Daten werden von der Herausgeberin mit einer
-elektronischen Signatur versehen. Die Signatur beruht auf einem qualifizierten Zertifikat gemäss Bundesgesetz vom 19. Dezember 2003
-über Zertifizierungsdienste im Bereich der elektronischen Signatur4.
+§ 14. 1 Die Staatskanzlei ermöglicht die automatische Zustellung
+amtlicher Texte zu bestimmten Rubriken (Push-Service).
+2 Die Nutzung dieses Dienstes ist unentgeltlich.
 
-Massgebende
-Fassung
+C. Schulblatt
+§ 15. 1 Das kantonale Schulblatt ist amtliches Publikationsorgan
+für nicht rechtsetzende Beschlüsse des Bildungsrates.
+2 Es wird von der Bildungsdirektion herausgegeben.
+3 Die Bildungsdirektion bestimmt den Herausgaberhythmus und
+legt den Abonnementspreis für die gedruckte Fassung fest.
 
-§ 9 a.7 Für den Fristenlauf und den Inhalt ist die elektronische
-Fassung massgebend.
+D. Ausserordentliche Veröffentlichung
+Formen
 
-Veröffentlichung im
-Internet
+§ 16. 1 Die ausserordentliche Veröffentlichung gemäss § 13 PublG
+kann insbesondere in einer oder mehreren der folgenden Formen erfolgen:
+a. auf einer anderen Internetseite des Kantons als derjenigen der
+Gesetzessammlung und des Amtsblattes,
+b. über Radio und Fernsehen nationaler und lokaler konzessionierter
+Radio- und Fernsehveranstalter,
+c. durch Medienmitteilungen,
+d. durch Rundschreiben und andere Formen der Mitteilung an die
+vom Text Betroffenen, sofern diese persönlich bestimmbar sind,
+e. durch öffentlichen Anschlag in den betreffenden Gebieten, sofern
+der Text nur örtliche Geltung hat,
+f. durch direkte Eröffnung gegenüber den Adressatinnen und Adressaten des Textes.
+2 Die ausserordentliche Veröffentlichung gibt den ganzen Text oder
+dessen wesentlichen Inhalt wieder.
 
-§ 9 b.7 1 Die Staatskanzlei veröffentlicht das Amtsblatt im Internet. Die amtlichen Meldungen werden mit einer Suchfunktion erschlossen, die eine Suche insbesondere nach Rubrik, Meldestelle und Stichworten ermöglicht.
-2 Die Suchfunktion steht ab der Veröffentlichung während folgender Zeiträume zur Verfügung:
-a. drei Monate bei Meldungen mit besonderen Personendaten,
-b. zwölf Monate bei Meldungen, die gleichzeitig im Schweizerischen
-Handelsamtsblatt veröffentlicht werden,
-c. drei Jahre bei Meldungen, die eine allgemein-verbindliche Anordnung zum Gegenstand haben,
-d. unbeschränkt bei Meldungen der Rubrik Rechtsetzung und politische Rechte,
-e. zwölf Monate bei allen anderen Meldungen.
-3 In besonderen Fällen kann die Meldestelle die Zeiträume gemäss
-Abs. 2 lit. a und e auf mindestens einen Monat verkürzen oder höchstens zwölf Monate ausdehnen.
-4 Die Einsichtnahme in Amtsblatt-Ausgaben, die nicht oder nicht
-mehr online zugänglich sind, wird von der Staatskanzlei in Zusammenarbeit mit dem Staatsarchiv geregelt.
+E. Veröffentlichung durch Verweisung
+Voraussetzungen
 
-D. Gemeinsame Bestimmungen7
-Bezug
-
-a.
-b.
-c.
-a.
-b.
+§ 17. 1 Eignet sich ein amtlicher Text aus technischen Gründen,
+namentlich wegen des Formats, oder wegen anderer besonderer Umstände nicht für die Veröffentlichung in einem amtlichen Publikationsorgan, kann sich diese auf die Bekanntgabe der Fundstelle dieses Textes beschränken.
 
 4
-
-§ 10.8 1 In gedruckter Form sind im Jahresabonnement erhältlich:
-die laufenden Nachträge zur Offiziellen Gesetzessammlung in losen
-Blättern und gebunden,
-die Loseblattsammlung als vollständige Sammlung mit regelmässigen Nachträgen,
-das Amtsblatt.
-2 In elektronischer Form sind im Jahresabonnement erhältlich:
-die im Amtsblatt veröffentlichten amtlichen Meldungen,
-eine Auswahl der Meldungen gemäss lit. a.
-3 Die Staatskanzlei bezeichnet die Bezugsstellen.
 
 Publikationsverordnung (PublV)
 
 170.51
 
-§ 10 a.7 1 Die Verwertung von Daten amtlicher Meldungen ist Verwertung
-von amtlichen
-unter folgenden Voraussetzungen zulässig:
-Meldungen
-a. Die Daten dürfen inhaltlich nicht verändert werden.
-b. Die Daten sind so darzustellen, dass sie sich deutlich von Kommentaren oder anderen Zusätzen unterscheiden.
-c. Angaben, welche die Staatskanzlei zur Qualität der gelieferten
-Daten macht, sind ebenfalls zu veröffentlichen.
-2 Bei Daten ohne qualifizierte elektronische Signatur gilt überdies:
-a. Die Daten sind mit folgendem Hinweis zu versehen: «Dies ist keine
-amtliche Veröffentlichung. Massgebend sind die mit einer elektronischen Signatur versehenen Amtsblatt-Daten.»
-b. Weder in der Werbung noch auf der Verpackung, dem Datenträger
-oder dem elektronischen Medium darf der Eindruck erweckt werden, es handle sich um eine amtliche Veröffentlichung.
-§ 10 b.7 1 Eine Gebühr hat zu bezahlen, wer
-Gebührenpflicht
-a. amtliche Meldungen im Amtsblatt veröffentlicht,
-b. die Gesetzessammlungen und das Amtsblatt in gedruckter Form
-abonniert,
-c. elektronisch aufbereitete Daten aus dem Amtsblatt im Abonnement bezieht,
-d. im Sinne von § 12 Abs. 2 PublG3 elektronische Daten der amtlichen
-Publikationsorgane übernimmt und verwertet.
-2 Für Veröffentlichungen in der Rubrik Rechtsetzung und politische
-Rechte des Amtsblatts werden keine Gebühren erhoben.
-3 Veröffentlicht eine Meldestelle gleichzeitig mehrere amtliche Meldungen, ist für jede sach- oder personenbezogene Meldung die Gebühr
-zu entrichten.
-§ 11.8 1 Die Gebühren für die amtlichen Publikationsorgane betra- Gebührenansätze
-gen:
-a. für das Amtsblatt
-Fr.
-1. Jahresabonnement in gedruckter Form
-120
-2. Jahresabonnement in elektronischer Form
-60
-3. Veröffentlichung einer amtlichen Meldung
-30
-b. für die Offizielle Gesetzessammlung
-1. Jahresabonnement
-125
-2. gebundene Ausgabe, pro Band
-200
-c. für die Loseblattsammlung
-680
-Die Gebühr für die Nachträge der Loseblattsammlung
-wird jährlich aufgrund der Kosten des Vorjahres neu
-festgelegt.
-1. 7. 12 - 77
+2 Die Verweisung erfolgt auf eine Internetseite eines öffentlichen
+Organs. Ist die Veröffentlichung in elektronischer Form nicht möglich,
+wird angegeben, wo der amtliche Text eingesehen werden kann.
+
+§ 18. 1 Will ein Organ einen amtlichen Text durch Verweisung Zuständigkeit
+veröffentlichen, reicht es ihn bei der Staatskanzlei ein. Diese entscheidet über die Veröffentlichung durch Verweisung.
+2 Das zuständige Organ stellt sicher, dass
+a. die Verweisung auf die Fundstelle aktuell ist,
+b. der verwiesene amtliche Text stets zugänglich ist,
+c. die Datensicherheit gewährleistet ist.
+§ 19. Richtet sich ein Erlass an einen kleinen Kreis von Personen, Gedruckte
+kann er in der gedruckten Fassung der LS nur mit dem Titel, der An- Fassung der LS
+gabe der Fundstelle in der OS und der Bezugsstelle für einen Separatdruck veröffentlicht werden.
+
+2. Abschnitt: Behördenverzeichnis
+§ 20. 1 Das Behördenverzeichnis wird von der Staatskanzlei heraus- Zuständigkeit
+gegeben.
+2 Die Staatskanzlei gibt den Staatskalender jährlich in gedruckter
+Form heraus.
+§ 21. Nicht amtliche Anzeigen können in den Staatskalender auf- Nicht amtliche
+genommen werden, wenn sie weder rechts- noch sittenwidrig sind und Anzeigen
+überdies keine politische Werbung enthalten.
+
+3. Abschnitt: Betrieb der amtlichen Publikationsorgane und
+des Behördenverzeichnisses
+§ 22. Die Staatskanzlei sorgt für den sicheren Betrieb der amt- Zuständigkeit
+lichen Publikationsorgane und des Behördenverzeichnisses.
+§ 23. 1 Die Staatskanzlei stellt sicher, dass die veröffentlichten Datensicherheit
+Texte
+a. tatsächlich von den aufgebenden Stellen stammen (Authentizität)
+und
+b. nach der Veröffentlichung nicht unberechtigt oder unbeabsichtigt
+verändert wurden (Integrität).
+
+1. 1. 18 - 99
 
 5
 
 170.51
 
 Publikationsverordnung (PublV)
-Fr.
 
-d. für Separatdrucke je nach Umfang
-5 bis 20
-Die Staatskanzlei legt die Höhe im Einzelfall fest.
-2 In den Gebühren gemäss Abs. 1 lit. a ist eine allfällige Mehrwertsteuer enthalten, zu denjenigen gemäss lit. b–d wird sie hinzugerechnet.
-3 Für die Übernahme von Daten eines amtlichen Publikationsorgans
-und deren Verwertung in unveränderter Form erhebt die Staatskanzlei
-eine Gebühr, welche die ihr anfallenden Kosten deckt. Die Staatskanzlei kann mit dem Datenbezüger eine Nutzungsvereinbarung abschliessen.
-Einsichtnahme
-auf Gemeindekanzleien
+2 Sie ergreift die technischen und organisatorischen Massnahmen,
+die notwendig sind, um den sicheren Betrieb der amtlichen Publikationsorgane und des Behördenverzeichnisses sicherzustellen.
 
-§ 12.8 Die Gemeinden gewährleisten das Recht zur Einsichtnahme gemäss § 14 Abs. 2 PublG3 durch Auflage einer Papierausgabe
-oder einen Internetzugang.
+Aufbewahrung
+und
+Berichtigung
 
-II. Arten und Zeitpunkt der Veröffentlichung
-Zeitpunkt der
-Veröffentlichung
+§ 24. 1 Von den in den amtlichen Publikationsorganen veröffentlichten Texten werden alle Daten aufbewahrt, die notwendig sind, um
+die Texte wiederherzustellen, wie sie erstmals dort veröffentlicht worden sind (abgeschlossene Daten).
+2 Die abgeschlossenen Daten werden getrennt von den Publikationsplattformen der amtlichen Publikationsorgane an einem sicheren
+Ort aufbewahrt.
+3 Stellt die Staatskanzlei eine Abweichung zwischen den abgeschlossenen Daten und dem veröffentlichten Text fest, bereinigt sie den Text
+umgehend. Die Berichtigung wird gekennzeichnet.
 
-§ 13. 1 Erlasse gemäss § 2 Abs. 1 werden in der Offiziellen Gesetzessammlung vollständig veröffentlicht, sobald sie rechtskräftig sind
-und der Zeitpunkt des gesamten oder teilweisen Inkrafttretens feststeht.6
-2 Wird ein Erlass vorerst nur teilweise in Kraft gesetzt, wird in der
-Loseblattsammlung angemerkt, welche Teile noch nicht in Kraft sind.5
-3 Erlasse gemäss § 2 Abs. 1 lit. d–g sind unmittelbar nach ihrer
-Verabschiedung der Staatskanzlei zu übermitteln.5
+4. Abschnitt: Bezug und Gebühren
+Bezug
 
-Ausserordentliche Bekanntmachung
+§ 25. Bei der Kantonalen Drucksachen- und Materialzentrale können als Jahresabonnement bezogen werden:
+a. die OS als gebundene Jahresausgabe,
+b. die LS als vollständige Sammlung und ihre regelmässigen Nachträge,
+c. Separatdrucke gemäss § 6,
+d. der Staatskalender.
 
-§ 14. 1 Die ausserordentliche Bekanntmachung nach § 8 PublG8, 3
-erfolgt insbesondere als:
-a. Bekanntmachung über Radio und Fernsehen durch die Schweizerische Radio- und Fernsehgesellschaft (SRG) und die lokalen
-Fernseh- und Rundfunkveranstalter,
-b. Abgabe entsprechender Pressemitteilungen,
-c. Zustellung von Zirkularen, Rundschreiben usw. an die vom Erlass
-betroffenen Personen, sofern sie persönlich bestimmbar sind,
-d. öffentlicher Anschlag in den betreffenden Gebieten, sofern der
-Erlass nur örtliche Geltung hat,
-e. direkte Eröffnung bei der unmittelbaren Anwendung des Erlasses.
-2 Die ausserordentliche Bekanntmachung gibt den ganzen Erlass
-oder dessen wesentlichen Inhalt wieder.
+Gebührenpflicht
+
+§ 26. 1 Die Staatskanzlei erhebt Gebühren für
+a. die Veröffentlichung amtlicher Texte im Amtsblatt,
+b. den Bezug einer Gesetzessammlung in gedruckter Form,
+c. den Bezug von Separatdrucken oder des Staatskalenders,
+d. die Veröffentlichung von nicht amtlichen Anzeigen im Amtsblatt
+oder im Staatskalender.
+2 Für Veröffentlichungen in der Rubrik «Rechtsetzung und politische Rechte» des Amtsblattes werden keine Gebühren erhoben.
+3 Veröffentlicht eine Meldestelle gleichzeitig mehrere amtliche Texte
+im Amtsblatt, ist für jeden sach- oder personenbezogenen Text die Gebühr zu entrichten.
 
 6
 
-Publikationsverordnung (PublV)
-
 170.51
 
-§ 15. Die Staatskanzlei gibt bekannt, wo rechtsetzende Erlasse Veröffentund Teile von ihnen, die gemäss § 9 PublG8, 3 nur durch Verweisung lichung durch
-Verweisung
-publiziert werden, bezogen werden können.
-§ 16.8 1 Die Veröffentlichung auf informatikunterstützten Infor- Informatikmationssystemen gemäss § 11 PublG8, 3 erfolgt durch die Staatskanzlei. unterstützte
-Informations2 Sie beschränkt sich auf die Publikation der Rechtsdaten, einsysteme
-schliesslich der wesentlichen Zugriffshilfen wie Register, Indexe und
-Volltextsuche, und auf die Veröffentlichung von Texten, welche Rechtsdaten der breiten Öffentlichkeit erläutern.
-3 Mit Ausnahme des Amtsblatts ist für die amtlichen Publikationsorgane die gedruckte Fassung massgebend.
-§ 17. 1 Die Staatskanzlei gibt die Rechtsdaten, die sie elektronisch Abgabe von
-Rechtsdaten
-veröffentlicht, Drittanbietern zu besonderen Konditionen ab.
-an Drittanbieter
-2 Auf eine Aufbereitung der Rechtsdaten für besondere Bedürfnisse besteht kein Anspruch.
-3 Drittanbieter müssen ihre Angebote deutlich als inoffizielle Publikation bezeichnen.
-§ 18. 1 Die Staatskanzlei kann bei der Herausgabe der amtlichen VeröffentPublikationsorgane mit Dritten zusammenarbeiten oder Dritte damit lichung
-durch Dritte
-beauftragen.
-2 Sie entscheidet über die Bewilligung gemäss § 12 PublG8, 3.
+Publikationsverordnung (PublV)
 
-III. Schlussbestimmungen
-§ 19. Die Verordnung über das Amtsblatt und die Gesetzes- Aufhebung
-sammlung vom 17. Dezember 1980 wird aufgehoben.
-§ 20. Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-Inkrafttreten
+§ 27.
 
 1
 
-OS 54, 906.
-LS 101.
-3 LS 170.5.
-4 SR 943.03.
-2
+Die Gebühren betragen:
 
-1. 7. 12 - 77
+Gebührenansätze
+
+Fr.
+a. Veröffentlichung einer amtlichen Meldung
+oder einer amtlichen Anzeige im Amtsblatt
+b. gebundene Ausgabe der OS, pro Jahresband
+c. Loseblattsammlung
+d. Nachträge der Loseblattsammlung
+
+30
+200
+680
+Gebühr gemäss
+den Kosten
+e. Staatskalender
+25
+f. Separatdrucke, nach Umfang
+5 bis 20
+2 Sofern die Leistung mehrwertsteuerpflichtig ist, ist die Mehrwertsteuer in der Gebühr gemäss Abs. 1 lit. a enthalten, während sie zu
+denjenigen gemäss lit. b–f hinzugerechnet wird.
+3 Für nicht amtliche Anzeigen richtet sich die Gebühr nach dem
+aktuellen Marktpreis für Inserate in anderen Druckerzeugnissen.
+
+5. Abschnitt: Verwertung durch Dritte
+§ 28. Die Verwertung amtlicher Texte der amtlichen Publikations- Verwertung
+organe und des Behördenverzeichnisses sind unter folgenden Voraus- der amtlichen
+Publikationssetzungen zulässig:
+organe und des
+Behördena. Die Texte dürfen inhaltlich nicht verändert werden.
+verzeichnisses
+b. Die Texte sind so darzustellen, dass sie sich deutlich von Kommen- durch Dritte
+taren oder anderen Zusätzen unterscheiden.
+c. Die Texte sind mit folgendem Hinweis zu versehen: «Dies ist keine
+amtliche Veröffentlichung. Massgebend ist einzig die Veröffentlichung durch die Staatskanzlei des Kantons Zürich.»
+d. Weder in der Werbung noch auf der Verpackung, dem Datenträger
+oder im elektronischen Medium darf der Eindruck erweckt werden,
+es handle sich um eine amtliche Veröffentlichung.
+e. Texte mit besonderen Personendaten dürfen nur während des Suchzeitraums gemäss § 13 Abs. 3 und 4 der Öffentlichkeit zugänglich
+gemacht werden. Danach sind sie zu entfernen.
+
+1. 1. 18 - 99
 
 7
 
 170.51
 
-5
+Publikationsverordnung (PublV)
+
+6. Abschnitt: Einsichtnahmestelle
+§ 29. Die Staatskanzlei ist Einsichtnahmestelle gemäss Art. 18 des
+Bundesgesetzes vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt5 und gemäss § 21 Abs. 2 PublG.
+
+7. Abschnitt: Übergangsbestimmung
+§ 30. Bis zur Inbetriebnahme der vom Staatssekretariat für Wirtschaft betriebenen neuen Publikationsplattform richtet sich der Rhythmus der Erscheinung des Amtsblattes nach der Publikationsverordnung
+vom 2. Dezember 1998.
+
+1
+
+OS 72, 537; Begründung siehe ABl 2017-11-03.
+Inkrafttreten: 1. Januar 2018 (ABl 2017-12-22).
+3 Noch nicht in Kraft.
+4 LS 170.5.
+5 SR 170.512.
+6 SR 221.415.
+2
+
+8
 
 Publikationsverordnung (PublV)
 
-Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 508; ABl 2005, 1569). In
-Kraft seit 1. Januar 2006.
-6 Fassung gemäss RRB vom 3. November 2010 (OS 65, 768; ABl 2010, 2429). In
-Kraft seit 1. Januar 2011.
-7 Eingefügt durch RRB vom 18. April 2012 (OS 67, 182; ABl 2012, 809). In
-Kraft seit 1. Juli 2012.
-8 Fassung gemäss RRB vom 18. April 2012 (OS 67, 182; ABl 2012, 809). In Kraft
+170.51
+
+Anhang
+
+Publikationsverordnung (PublV)1
+(vom 2. Dezember 1998)
+C. Amtsblatt
+§ 6.2 1 . . .
+2 Es erscheint in der Regel einmal wöchentlich.
+
+Zweck und
+Erscheinungsrhythmus
+
+§ 9.2 1 Das Amtsblatt wird in elektronischer und gedruckter Form Form und Zeitpunkt der Ververöffentlicht.
+öffentlichung
+2. . .
+3. . .
+4. . .
+§ 11.2 1 Die Gebühren für die amtlichen Publikationsorgane betra- Gebührenansätze
+gen:
+a. für das Amtsblatt
+Fr.
+1. Jahresabonnement in gedruckter Form
+120
+2. . . .
+3. . . .
+b. . . .
+1. . . .
+2. . . .
+c. . . .
+...
+d. . . .
+...
+2. . .
+3. . .
+
+1
+2
+
+Weitergeltung gemäss (OS 72, 536).
+Fassung gemäss RRB vom 18. April 2012 (OS 67, 182; ABl 2012, 809). In Kraft
 seit 1. Juli 2012.
 
-8
+1. 1. 18 - 99
+
+9
