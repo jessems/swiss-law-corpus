@@ -3,31 +3,32 @@ jurisdiction: "TI"
 number: "941.120"
 title: "Decreto esecutivo sulle tasse turistiche"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/116278/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/116282/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21233"
 format: "pdf"
 ---
 
-7.5.1.1.2
+941.120
+
 Decreto esecutivo
 sulle tasse turistiche
 (del 14 settembre 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-– visti gli art. 13 lett. g e h, 18 cpv. 2, 21 cpv. 4, 23 cpv. 3 e 4, 24 cpv. 3 della legge sul turismo del
+visti gli art. 13 lett. g e h, 18 cpv. 2, 21 cpv. 4, 23 cpv. 3 e 4, 24 cpv. 3 della legge sul turismo del
 25 giugno 2014 (LTur);
 decreta:
-Art. 1
+Art. 11
 Le aliquote per pernottamento applicabili per il calcolo della tassa di soggiorno di cui
 all’art. 21 cpv. 4 LTur sono le seguenti:
-a) fr. 4.10 negli esercizi alberghieri o alloggi turistici simili, classificati con quattro o cinque stelle
+a) fr. 4.40 negli esercizi alberghieri o alloggi turistici simili, classificati con quattro o cinque stelle
 o con una qualità dell’offerta equivalente;
-b) fr. 3.10 negli esercizi alberghieri o alloggi turistici simili, classificati da una a tre stelle o non
+b) fr. 3.30 negli esercizi alberghieri o alloggi turistici simili, classificati da una a tre stelle o non
 classificati;
 c) fr. 2.– nelle camere, appartamenti e residenze di vacanza o alloggi turistici simili;
-d) fr. 2.10 nei campeggi, «motorhomes» o alloggi turistici simili;
-e) fr. 2.10 negli ostelli della gioventù o alloggi turistici simili;
+d) fr. 2.20 nei campeggi, «motorhomes» o alloggi turistici simili;
+e) fr. 2.20 negli ostelli della gioventù o alloggi turistici simili;
 f) fr. 0.50 nelle capanne, alloggi collettivi o alloggi turistici simili.
 Art. 2
 Le aliquote per pernottamento applicabili per il calcolo della tassa di promozione di cui
@@ -63,3 +64,8 @@ Art. 6
 2Esso abroga il decreto esecutivo sulle tasse turistiche del 17 dicembre 2014.
 
 Pubblicato nel BU 2016, 405.
+Art. modificato dal DE 15.11.2017; in vigore dal 1.1.2018 - BU 2017, 415; precedente modifica: BU
+2017, 348.
+1
+
+1
