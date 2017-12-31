@@ -4,8 +4,8 @@ sr: "412.101.220.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/628"
 title: "Verordnung des SBFI vom 18. Oktober 2016 über die berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-628-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-628-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des SBFI
 
 Fleischfachassistentin/Fleischfachassistent
 mit eidgenössischem Berufsattest (EBA)
-vom 18. Oktober 2016 (Stand am 1. Januar 2017)
+vom 18. Oktober 2016 (Stand am 1. Januar 2018)
 
 21812
 
@@ -25,12 +25,11 @@ Bouchère-charcutière AFP / Boucher-charcutier AFP
 Macellaia-salumiera CFP / Macellaio-salumiere CFP
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
 auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom
-28. September 20073 (ArGV 5),
-verordnet:
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
 1. Abschnitt: Gegenstand Schwerpunkte und Dauer
 Art. 1
@@ -52,7 +51,7 @@ und regulatorischen Vorgaben.
 
 c.
 
-Sie setzen bei ihren Arbeiten die Vorschriften und Standards der Arbeitssicherheit, des Gesundheitsschutzes, der Nachhaltigkeit, des Umweltschutzes und der Hygiene sowie die Vorgaben für Cleantech engagiert und korrekt um.
+Sie setzen bei ihren Arbeiten die Vorschriften und Standards der Arbeitssicherheit, des Gesundheitsschutzes, der Nachhaltigkeit, des Umweltschut-
 
 AS 2016 3723
 1
@@ -61,13 +60,19 @@ SR 412.10
 SR 412.101
 3
 SR 822.115
+4
+Fassung gemäss Ziff. I 40 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
 412.101.220.61
-d.
 
 Berufsbildung
+
+zes und der Hygiene sowie die Vorgaben für Cleantech engagiert und korrekt um.
+d.
 
 Sie verfügen über spezifische Handlungskompetenzen in ihrem jeweiligen
 Schwerpunkt.
@@ -133,11 +138,11 @@ und deklarieren;
 b.
 
 Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben:
-1. Trends und Entwicklungen beurteilen,
 
 Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
 mit EBA. V des SBFI
 
+1.
 2.
 3.
 4.
@@ -145,6 +150,7 @@ mit EBA. V des SBFI
 
 412.101.220.61
 
+Trends und Entwicklungen beurteilen,
 Hygiene und Lebensmittelsicherheitsstandards nach Vorgaben sicherstellen,
 Arbeitssicherheit und Gesundheitsschutz nach Vorgaben sicherstellen,
 Umweltschutz nach Vorgaben sicherstellen,
@@ -176,7 +182,7 @@ zudem der Aufbau der Handlungskompetenzen im Handlungskompetenzbereich c
 oder d verbindlich.
 
 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
@@ -185,10 +191,11 @@ ihnen.
 2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
 den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+5
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
+Fassung gemäss Ziff. II 40 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 3
 
@@ -196,44 +203,18 @@ wirtschaftlichen Interessen, vermittelt.
 
 Berufsbildung
 
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entspre-
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-chend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-a.
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-Arbeiten, welche die physische oder psychische Leistungsfähigkeit von Jugendlichen objektiv übersteigen;
-
-b.
-
-Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem
-der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 20054
-bzw. einem der folgenden H-Sätze nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 20155 genannten Fassung der Verordnung
-(EG) Nr. 1272/20086 versehen sind: Sensibilisierung durch Hautkontakt
-möglich (Bezeichnung «S» gemäss der Liste «Grenzwerte am Arbeitsplatz»;
-R43 / H317);
-
-c.
-
-Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung
-oder Ausbildung nicht erkennen oder nicht abwenden können;
-
-d.
-
-Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-
-e.
-
-Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen
-verbunden sind, namentlich Arbeiten mit erheblichem Lärm;
-
-f.
-
-industrielles Schlachten von Tieren.
-
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
 5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
 chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt:
 Umfang der Bildung an den einzelnen Lernorten
@@ -245,26 +226,6 @@ Lernorten
 
 Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der
 beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
-
-4
-5
-6
-
-4
-
-[AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91]
-SR 813.11
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
-1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006.
-
-412.101.220.61
-
-Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
-mit EBA. V des SBFI
-
 Art. 7
 
 Berufsfachschule
@@ -337,10 +298,17 @@ Abweichungen von der vorgegebenen Anzahl der Lektionen pro
 Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den
 zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
+4
+
+412.101.220.61
+
+Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
+mit EBA. V des SBFI
+
 3 Für
 
 den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
@@ -354,16 +322,6 @@ Art. 8
 
 1 Die überbetrieblichen Kurse umfassen sieben Tage zu acht Stunden.
 2 Die Tage und die Inhalte sind wie folgt auf zwei Kurse aufgeteilt:
-
-7
-
-SR 412.101.241
-
-5
-
-412.101.220.61
-
-Berufsbildung
 
 Produktion und
 Verarbeitung
@@ -420,33 +378,29 @@ zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
 
 a.
 
+6
+
 Er enthält das Qualifikationsprofil; dieses besteht aus:
 1. dem Berufsbild;
 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
-3. dem Anforderungsniveau des Berufes.
+SR 412.101.241
 
+5
+
+412.101.220.61
+3.
 b.
+
+Berufsbildung
+
+dem Anforderungsniveau des Berufes.
 
 Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
 und gelernt werden.
 
-3 Dem Bildungsplan angefügt sind:
+3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
 
-6
-
-a.
-
-das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
-Grundbildung mit Angabe der Bezugsquelle;
-
-b.
-
-die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
-
-Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
-mit EBA. V des SBFI
-
-412.101.220.61
+Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
 
 6. Abschnitt:
 Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner
@@ -492,18 +446,26 @@ zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäft
 
 zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
 Betrieb ausgebildet werden.
+
+7
+
+6
+
+Fassung gemäss Ziff. III 14 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
+mit EBA. V des SBFI
+
+412.101.220.61
+
 3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
 
 sches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
 4 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
 Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
-
-7
-
-412.101.220.61
-
-Berufsbildung
 
 7. Abschnitt:
 Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
@@ -546,24 +508,199 @@ Leistungsdokumentation in der Berufsfachschule
 
 Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
 ihnen am Ende jedes Semesters ein Zeugnis aus.
+
+7
+
+412.101.220.61
 Art. 15
+
+Berufsbildung
 
 Leistungsdokumentation in den überbetrieblichen Kursen
 
 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form eines Kompetenznachweises.
 
+8. Abschnitt:8 Qualifikationsverfahren
+Art. 16
+
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+absolviert hat:
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens zwei Jahre im Bereich der
+Fleischfachassistentin EBA oder des Fleischfachassistenten EBA erworben hat, und
+3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+
+Art. 17
+
+Gegenstand
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 18
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
+
+tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+a.
+
 8
+
+8
+
+Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
+acht Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
+Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist,
+die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den
+nachstehenden Gewichtungen:
+
+In Kraft ab 1. Jan. 2019.
 
 Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
 mit EBA. V des SBFI
 
+Position
+
+Handlungskompetenzbereiche
+
+Gewichtung
+
+1
+
+Verarbeiten von Fleisch
+Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben
+schwerpunktspezifischer Handlungskompetenzbereich
+
+60 %
+
+2
+
+b.
+
 412.101.220.61
 
-8. Abschnitt: Qualifikationsverfahren
-Art. 16-218
+40 %
 
-9. Abschnitt: Ausweise und Titel
-Art. 229
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 19
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
+bewertet wird; und
+
+b.
+
+die Gesamtnote mindestens 4 beträgt.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
+der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe der vier Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
+4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Allgemeinbildung: 20 %;
+
+c.
+
+Erfahrungsnote: 30 %.
+
+Art. 20
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
+
+zu wiederholen.
+3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
+
+kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
+Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+4 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
+
+wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewer9
+
+SR 412.101.241
+
+9
+
+412.101.220.61
+
+Berufsbildung
+
+teten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 21
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 80 %;
+
+b.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt:10 Ausweise und Titel
+Art. 22
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Berufsattest (EBA).
+2 Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Fleischfachassisten-
+
+tin EBA» oder «Fleischfachassistent EBA» zu führen.
+3 Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erwor-
+
+ben worden, so werden im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
 
 10. Abschnitt: Qualitätsentwicklung und Organisation
 Art. 23
@@ -572,6 +709,10 @@ Schweizerische Kommission für Berufsentwicklung und Qualität
 für Fleischberufe
 
 1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Fleischberufe setzt sich zusammen aus:
+
+10
+
+10
 
 a.
 
@@ -586,20 +727,23 @@ c.
 
 einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
 
+In Kraft ab 1. Jan. 2019.
+
+Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
+mit EBA. V des SBFI
+
 d.
+
+412.101.220.61
 
 je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
 Kantone.
 
 2 Die Sprachregionen müssen gebührend vertreten sein.
 3 Die Schwerpunkte und die Fachrichtungen gemäss der Verordnung des SBFI vom
-18. Oktober 201610 über die berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) müssen vertreten sein.
+18. Oktober 201611 über die berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) müssen vertreten sein.
 4 Die Kommission konstituiert sich selbst.
 5 Sie hat insbesondere folgende Aufgaben:
-
-8
-9
-10
 
 a.
 
@@ -609,16 +753,6 @@ und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organi
 b.
 
 Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
-
-In Kraft ab 1. Jan. 2019.
-In Kraft ab 1. Jan. 2019.
-SR 412.101.220.62
-
-9
-
-412.101.220.61
-
-Berufsbildung
 
 c.
 
@@ -647,13 +781,23 @@ kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
 überbetrieblichen Kurse.
 4 Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
+11
+
+SR 412.101.220.62
+
+11
+
+412.101.220.61
+
+Berufsbildung
+
 11. Abschnitt: Schlussbestimmungen
 Art. 25
 
 Aufhebung eines anderen Erlasses und Widerrufung
 einer Genehmigung
 
-1 Die Verordnung des SBFI vom 22. August 200711 über die berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent mit eidgenössischem Berufsattest
+1 Die Verordnung des SBFI vom 22. August 200712 über die berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent mit eidgenössischem Berufsattest
 (EBA) wird aufgehoben.
 2 Die Genehmigung des Bildungsplans Fleischfachassistentin EBA / Fleischfach-
 
@@ -669,19 +813,7 @@ dem 1. Januar 2017 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
 oder Fleischfachassistent bis zum 31. Dezember 2020 wiederholt, kann verlangen,
 nach bisherigem Recht beurteilt zu werden.
-
-11
-
-10
-
-[AS 2007 7025]
-
-Berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent
-mit EBA. V des SBFI
-
 Art. 27
-
-412.101.220.61
 
 Inkrafttreten
 
@@ -689,10 +821,8 @@ Inkrafttreten
 2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22)
 treten am 1. Januar 2019 in Kraft.
 
-11
-
-412.101.220.61
+12
 
 12
 
-Berufsbildung
+[AS 2007 7025]
