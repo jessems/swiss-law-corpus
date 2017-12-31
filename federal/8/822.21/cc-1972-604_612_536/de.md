@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/604_612_536"
 title: "Bundesgesetz vom 8. Oktober 1971 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Arbeitszeitgesetz, AZG)"
 short: "AZG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des öffentlichen Verkehrs
 822.21
 
 (Arbeitszeitgesetz, AZG)1
-vom 8. Oktober 1971 (Stand am 1. Januar 2016)
+vom 8. Oktober 1971 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24ter, 26, 34ter, 36 und 64bis der Bundesverfassung2,
@@ -112,9 +112,9 @@ selber konzessionspflichtige Fahrten ausführen.11
 
 in einem Unternehmen nach Artikel 1 beschäftigt werden, und auf Arbeitnehmer, die
 von Postagenturen beschäftigt werden, wird in einer Verordnung geregelt.12
-4 Das Gesetz ist nicht anwendbar auf Arbeitnehmer im Verwaltungsdienst, die in
+4 Dieses Gesetz ist nicht anwendbar auf Arbeitnehmerinnen und Arbeitnehmer im
 
-einem öffentlich-rechtlichen Dienstverhältnis stehen.
+Verwaltungsdienst.13
 
 II. Arbeits- und Ruhezeit
 1. Arbeitnehmer im Betriebsdienst
@@ -124,10 +124,10 @@ Arbeitstag
 
 Der Arbeitstag im Sinne des Gesetzes besteht aus der Dienstschicht und aus der
 Ruheschicht.
-
 10
 11
 12
+13
 
 2
 
@@ -137,6 +137,8 @@ Fassung gemäss Ziff. II 21 des BG vom 20. März 2009 über die Bahnreform 2, in
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Fassung gemäss Ziff. II 21 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 3595; BBl 2015 3999).
 
 822.21
 
@@ -146,7 +148,7 @@ Art. 4
 
 Arbeitszeit
 
-1 Die tägliche Arbeitszeit beträgt im Jahresdurchschnitt höchstens sieben Stunden.13
+1 Die tägliche Arbeitszeit beträgt im Jahresdurchschnitt höchstens sieben Stunden.14
 2 Für Dienste, deren Arbeitszeit mehr als 2 Stunden Präsenzzeit umfasst, kann die
 
 durchschnittliche tägliche Arbeitszeit um höchstens 40 Minuten verlängert werden.
@@ -155,7 +157,7 @@ Diese Dienste sind in der Verordnung zu bezeichnen.
 
 sie darf jedoch im Durchschnitt von 7 aufeinander folgenden Arbeitstagen 9 Stunden
 nicht überschreiten.
-Art. 4bis 14
+Art. 4bis 15
 
 Gewährung eines Zeitzuschlages
 
@@ -187,9 +189,13 @@ Dienstschicht
 
 schnitt von 28 Tagen 12 Stunden nicht überschreiten. An einzelnen Tagen kann die
 Dienstschicht bis auf 13 Stunden verlängert werden.
+2 Wo besondere, durch Verordnung festzustellende Verhältnisse vorliegen, kann die
 
-13
+Dienstschicht bis auf 15 Stunden verlängert werden, doch darf sie im Durchschnitt
+von 3 aufeinander folgenden Arbeitstagen 12 Stunden nicht überschreiten.
+
 14
+15
 
 Fassung gemäss Ziff. II 21 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
@@ -202,10 +208,6 @@ Eingefügt durch Ziff. I des BG vom 19. März 1993, in Kraft seit 1. Jan. 1994
 
 Arbeitnehmerschutz
 
-2 Wo besondere, durch Verordnung festzustellende Verhältnisse vorliegen, kann die
-
-Dienstschicht bis auf 15 Stunden verlängert werden, doch darf sie im Durchschnitt
-von 3 aufeinander folgenden Arbeitstagen 12 Stunden nicht überschreiten.
 3 Erfordern zwingende Gründe, wie höhere Gewalt oder Betriebsstörungen, eine
 Überschreitung der in Absatz 2 festgelegten Höchstdienstschicht um mehr als zehn
 Minuten, so hat innerhalb der nächsten 3 Arbeitstage ein Ausgleich stattzufinden.
@@ -223,7 +225,7 @@ schreibende, aussergewöhnliche Verhältnisse vorliegen, kann diese Zahl auf vie
 3 Pausen ausserhalb des Dienstortes sind zu wenigstens 30 Prozent als Arbeitszeit
 
 anzurechnen. Pausen am Dienstort sind zu wenigstens 20 Prozent anzurechnen,
-sofern in einer Dienstschicht mehr als zwei Pausen zugeteilt werden.15
+sofern in einer Dienstschicht mehr als zwei Pausen zugeteilt werden.16
 4 Auf die Gewährung einer Pause kann nach Anhören der Arbeitnehmer oder ihrer
 
 Vertreter verzichtet werden, wenn die Dienstschicht neun Stunden nicht überschreitet und der Arbeitnehmer die Möglichkeit hat, eine Zwischenverpflegung einzunehmen; dafür ist eine Arbeitsunterbrechung von 20 Minuten einzuräumen, die als
@@ -248,25 +250,27 @@ Art. 9
 Nachtarbeit
 
 1 Als Nachtarbeit gilt die Beschäftigung zwischen 24 und 4 Uhr.
-
-15
-
-4
-
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juni 1987
-(AS 1987 735; BBl 1986 II 549).
-
-822.21
-
-Arbeitszeitgesetz
-
-2 …16
+2 …17
 3 Nachtarbeit darf dem Arbeitnehmer nicht mehr als siebenmal hintereinander und
 
 innerhalb von 28 Tagen an höchstens 14 Tagen zugeteilt werden.
 4 Die Vorschriften von Absatz 3 sind nicht anwendbar auf Arbeitnehmer, die nur für
 
 Nachtarbeit angestellt sind.
+16
+17
+
+4
+
+Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juni 1987
+(AS 1987 735; BBl 1986 II 549).
+Aufgehoben durch Ziff. I des BG vom 19. März 1993, mit Wirkung seit 1. Jan. 1994
+(AS 1993 2916; BBl 1991 II 1285).
+
+822.21
+
+Arbeitszeitgesetz
+
 5 Für Bauarbeiten, die aus betrieblichen Gründen nur nachts ausgeführt werden kön-
 
 nen, darf ausnahmsweise von Absatz 3 abgewichen werden.
@@ -278,7 +282,7 @@ Ruhetage
 
 sind angemessen auf das Jahr zu verteilen. Mindestens 20 Ruhetage müssen auf
 einen Sonntag fallen. Als Sonntage gelten auch Neujahr, Auffahrt und Weihnachten,
-ferner bis zu fünf kantonale Feiertage.17
+ferner bis zu fünf kantonale Feiertage.18
 2 Für einzelne Gruppen von Arbeitnehmern der Nebenbahnen, Luftseilbahnen sowie
 
 Schifffahrts- und Automobilunternehmen kann die Zahl der Ruhesonntage durch
@@ -305,25 +309,8 @@ als Wagenführer von Strassenbahnen wird in der Verordnung geregelt.
 2 Für
 
 Motorfahrzeugführer, die ausser den Fahrten im konzessionierten Verkehr
-noch andere Transporte besorgen, können durch Verordnung im Rahmen der Bundesgesetzgebung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer besondere Bestimmungen erlassen werden.18
-
-16
-17
-18
-
-Aufgehoben durch Ziff. I des BG vom 19. März 1993, mit Wirkung seit 1. Jan. 1994
-(AS 1993 2916; BBl 1991 II 1285).
-Fassung gemäss Ziff. I des BG vom 20. März 1981, in Kraft seit 1. Jan. 1981
-(AS 1981 1120; BBl 1980 III 417).
-Fassung gemäss Ziff. II 21 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-
-5
-
-822.21
+noch andere Transporte besorgen, können durch Verordnung im Rahmen der Bundesgesetzgebung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer besondere Bestimmungen erlassen werden.19
 Art. 12
-
-Arbeitnehmerschutz
 
 Dienstpläne und Diensteinteilungen
 
@@ -335,51 +322,44 @@ festzulegen.
 
 Dienstpläne und der Diensteinteilungen anzuhören.
 
-2. Arbeitnehmer im Verwaltungsdienst
-Art. 13
+18
+19
 
-Arbeitnehmer im Verwaltungsdienst
+Fassung gemäss Ziff. I des BG vom 20. März 1981, in Kraft seit 1. Jan. 1981
+(AS 1981 1120; BBl 1980 III 417).
+Fassung gemäss Ziff. II 21 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
-Für Arbeitnehmer im Verwaltungsdienst gilt, unter Vorbehalt von Artikel 2 Absatz 4, sinngemäss die Ordnung der Arbeits- und Ruhezeit der Bundesgesetzgebung
-über die Arbeit in Industrie, Gewerbe und Handel. Das Nähere bestimmt die Verordnung.
+5
+
+822.21
+
+Arbeitnehmerschutz
+
+2. …
+Art. 1320
 
 III. Ferien
 Art. 14
 
-Ferien
+…21
 
 1 Der
 
 Arbeitnehmer hat je Kalenderjahr Anspruch auf mindestens vier Wochen
 bezahlte Ferien. Die Verordnung bestimmt, ab welchem Alter sich dieser Anspruch
-auf fünf, beziehungsweise sechs Wochen erhöht.19
+auf fünf, beziehungsweise sechs Wochen erhöht.22
 
 2 Für
 
 Arbeitnehmer im Betriebsdienst ist auf je sieben Ferientage ein bezahlter
 Ruhetag anzurechnen.
 
-3 Den Arbeitnehmern im Verwaltungsdienst sind Feiertage, die in die Ferien fallen,
-
-als Ferientage nachzugewähren.
+3 …23
 4 Die Verordnung regelt die Anrechnung von Dienstaussetzungen als Folge von
 
 Krankheit, Unfall, Militär-, Zivil- und Zivilschutzdienst, Urlaub oder aus andern
-Gründen auf die Ferien.20
-
-19
-20
-
-6
-
-Fassung gemäss Ziff. I des BG vom 20. März 1981, in Kraft seit 1. Jan. 1981
-(AS 1981 1120; BBl 1980 III 417).
-Fassung gemäss Anhang Ziff. 10 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-
-822.21
-
-Arbeitszeitgesetz
+Gründen auf die Ferien.24
 
 IV. Gesundheitsvorsorge und Unfallverhütung
 Art. 15
@@ -395,21 +375,44 @@ Berufskrankheiten geregelt.
 
 durch Verordnung abweichende oder ergänzende Vorschriften erlassen werden.
 
-V. Sonderschutz21
-Art. 1622
+20
+21
+22
+23
+24
+
+6
+
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2016, mit Wirkung seit 1. Jan. 2018
+(AS 2017 3595; BBl 2015 3999).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2016, mit Wirkung seit 1. Jan. 2018
+(AS 2017 3595; BBl 2015 3999).
+Fassung gemäss Ziff. I des BG vom 20. März 1981, in Kraft seit 1. Jan. 1981
+(AS 1981 1120; BBl 1980 III 417).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2016, mit Wirkung seit 1. Jan. 2018
+(AS 2017 3595; BBl 2015 3999).
+Fassung gemäss Anhang Ziff. 10 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
+
+822.21
+
+Arbeitszeitgesetz
+
+V. Sonderschutz25
+Art. 1626
 
 Jugendliche
 
 Für Jugendliche gelten die Sonderschutzvorschriften des Arbeitsgesetzes vom
-13. März 196423.
-Art. 1724
+13. März 196427.
+Art. 1728
 
 Weitere Gruppen von Arbeitnehmern
 
 1 Für den Gesundheitsschutz, die Beschäftigung, die Ersatzarbeit und die Lohnfort-
 
 zahlung bei Mutterschaft gelten die Bestimmungen des Arbeitsgesetzes vom
-13. März 196425.
+13. März 196429.
 2 Der Bundesrat kann den Einsatz Schwangerer oder anderer Gruppen von Arbeit-
 
 nehmern für bestimmte Arbeiten aus gesundheitlichen Gründen untersagen oder von
@@ -418,19 +421,27 @@ besonderen Voraussetzungen abhängig machen.
 VI. Durchführung des Gesetzes
 Art. 18
 
-Aufsicht26
+Aufsicht30
 
 1 Aufsicht und Vollzug des Gesetzes obliegen den in der Verordnung zu bezeichnen-
 
 den Amtsstellen des Eidgenössischen Departements für Umwelt, Verkehr, Energie
-und Kommunikation27.
-21
-22
-23
-24
+und Kommunikation31.
+2 Die Aufsichtsbehörden entscheiden über die Unterstellung einzelner Unternehmen,
+
+Unternehmensteile oder Nebenbetriebe unter das Gesetz und die Anwendung des
+Gesetzes auf einzelne Arbeitnehmer sowie über Anstände zwischen Unternehmen
+und Arbeitnehmern über die Befolgung des Gesetzes, der dazu erlassenen Verordnung und der gestützt auf diese Bestimmungen getroffenen Verfügungen. Antragsberechtigt sind die Unternehmen und die Arbeitnehmer sowie deren Vertreter.
+3 …32
+
 25
 26
 27
+28
+29
+30
+31
+32
 
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juni 1987
 (AS 1987 735; BBl 1986 II 549).
@@ -444,6 +455,8 @@ Fassung gemäss Anhang Ziff. 99 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
+Aufgehoben durch Anhang Ziff. 99 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 7
 
@@ -451,14 +464,7 @@ ganzen Erlass berücksichtigt.
 
 Arbeitnehmerschutz
 
-2 Die Aufsichtsbehörden entscheiden über die Unterstellung einzelner Unternehmen,
-
-Unternehmensteile oder Nebenbetriebe unter das Gesetz und die Anwendung des
-Gesetzes auf einzelne Arbeitnehmer sowie über Anstände zwischen Unternehmen
-und Arbeitnehmern über die Befolgung des Gesetzes, der dazu erlassenen Verordnung und der gestützt auf diese Bestimmungen getroffenen Verfügungen. Antragsberechtigt sind die Unternehmen und die Arbeitnehmer sowie deren Vertreter.
-3 …28
-
-Art. 1929
+Art. 1933
 
 Massnahmen gegen rechtswidrige Beschlüsse und Anordnungen
 
@@ -500,21 +506,6 @@ Arbeitszeitgesetzkommission
 und Arbeitnehmer die Eidgenössische Arbeitszeitgesetzkommission, bestehend aus
 einem Präsidenten und aus Vertretern der Unternehmen und der Arbeitnehmer in
 gleicher Zahl.
-
-28
-29
-
-8
-
-Aufgehoben durch Anhang Ziff. 99 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 19. März 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 2916; BBl 1991 III 1285).
-
-822.21
-
-Arbeitszeitgesetz
-
 2 Die Arbeitszeitgesetzkommission begutachtet zuhanden der Bundesbehörden Fra-
 
 gen des Arbeitszeitgesetzes und seines Vollzugs. Sie ist befugt, von sich aus Anregungen zu machen.
@@ -523,6 +514,11 @@ Art. 23
 Verordnung
 
 Der Bundesrat erlässt Verordnungsbestimmungen
+
+33
+
+8
+
 a.
 
 in den vom Gesetz ausdrücklich bezeichneten Fällen;
@@ -530,6 +526,13 @@ in den vom Gesetz ausdrücklich bezeichneten Fällen;
 b.
 
 zum Vollzug des Gesetzes.
+
+Fassung gemäss Ziff. I des BG vom 19. März 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 2916; BBl 1991 III 1285).
+
+822.21
+
+Arbeitszeitgesetz
 
 VII. Strafbestimmungen
 Art. 24
@@ -552,52 +555,57 @@ c.
 
 Gesundheitsvorsorge und Unfallverhütung;
 
-d.30
-
-den Sonderschutz
+d.34 den Sonderschutz
 vorsätzlich oder fahrlässig zuwiderhandeln.
-
 2 Der Arbeitnehmer ist strafbar, wenn er den Vorschriften des Gesetzes, der Verord-
 
 nung oder einer gestützt darauf erlassenen Verfügung der zuständigen Behörden
 über Arbeits- und Ruhezeit sowie Gesundheitsvorsorge und Unfallverhütung vorsätzlich oder fahrlässig zuwiderhandelt.
-3 Die Strafe ist Busse.31
+3 Die Strafe ist Busse.35
 4 Begeht ein Arbeitnehmer eine nach diesem Gesetz strafbare Handlung auf Veran-
 
 lassung seines Arbeitgebers oder Vorgesetzten oder haben diese die Widerhandlung
 nicht nach ihren Möglichkeiten verhindert, so unterstehen Arbeitgeber und Vorgesetzte der gleichen Strafandrohung wie der Arbeitnehmer. Der Arbeitnehmer kann
 milder oder nicht bestraft werden, wenn die Umstände es rechtfertigen.
-
-30
-31
-
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juni 1987
-(AS 1987 735; BBl 1986 II 549).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-
-9
-
-822.21
 Art. 25
-
-Arbeitnehmerschutz
 
 Strafverfolgung. Vorbehalt des Strafgesetzbuches
 
 1 Ist das Unrecht oder die Schuld gering, so sieht die zuständige Behörde von der
 
-Strafverfolgung, der Überweisung an das Gericht oder der Bestrafung ab.32
-2 Die besonderen Bestimmungen des Strafgesetzbuches33 bleiben vorbehalten.
+Strafverfolgung, der Überweisung an das Gericht oder der Bestrafung ab.36
+2 Die besonderen Bestimmungen des Strafgesetzbuches37 bleiben vorbehalten.
 3 Die Strafverfolgung ist Sache der Kantone.
 
 VIII. Schluss- und Übergangsbestimmungen
-Art. 2634
+Art. 2638
+
+34
+35
+36
+37
+38
+
+Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juni 1987
+(AS 1987 735; BBl 1986 II 549).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Ziff. I des BG vom 19. März 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 2916; BBl 1991 III 1285).
+SR 311.0
+Aufgehoben durch Ziff. I des BG vom 20. März 1981, mit Wirkung seit 1. Jan. 1981
+(AS 1981 1120; BBl 1980 III 417).
+
+9
+
+822.21
 Art. 27
+
+Arbeitnehmerschutz
 
 Übergangsbestimmungen
 
-1 …35
+1 …39
 2 Die Anwendung des Gesetzes darf für den Arbeitnehmer keine Verminderung des
 
 gesamten bisherigen Jahresverdienstes zur Folge haben.
@@ -607,33 +615,25 @@ Aufhebung und Änderung von Vorschriften
 
 1 Mit dem Inkrafttreten des Gesetzes sind alle ihm widersprechenden Bestimmungen
 
-aufgehoben, namentlich das Bundesgesetz vom 6. März 192036 betreffend die Arbeitszeit beim Betriebe der Eisenbahnen und anderer Verkehrsanstalten;
+aufgehoben, namentlich das Bundesgesetz vom 6. März 192040 betreffend die Arbeitszeit beim Betriebe der Eisenbahnen und anderer Verkehrsanstalten;
 Artikel 66 des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie,
 Gewerbe und Handel.
-2 …37
+2 …41
 
 Art. 29
 
 Inkrafttreten
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 28. Mai 197238
+Datum des Inkrafttretens: 28. Mai 197242
 
-32
-33
-34
-35
-36
-37
-38
+39
+40
+41
+42
 
 10
 
-Fassung gemäss Ziff. I des BG vom 19. März 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 2916; BBl 1991 III 1285).
-SR 311.0
-Aufgehoben durch Ziff. I des BG vom 20. März 1981, mit Wirkung seit 1. Jan. 1981
-(AS 1981 1120; BBl 1980 III 417).
 Aufgehoben durch Ziff. I des BG vom 20. März 1981, mit Wirkung seit 1. Jan. 1981
 (AS 1981 1120; BBl 1980 III 417).
 [BS 8 154; AS 1948 969, 1956 1247, 1966 57 Art. 66]
