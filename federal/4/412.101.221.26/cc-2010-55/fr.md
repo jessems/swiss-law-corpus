@@ -4,332 +4,735 @@ sr: "412.101.221.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/55"
 title: "Ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale de mécatronicienne/mécatronicien de remontées mécaniques avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/55/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-55-20130101-fr-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/55/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-55-20180101-fr-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.26
+Ordonnance du SEFRI
+sur la formation professionnelle initiale
+de mécatronicienne de remontées mécaniques/
+mécatronicien de remontées mécaniques
+avec certificat fédéral de capacité (CFC)*
+du 18 décembre 2009 (Etat le 1er janvier 2018)
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Mécatronicienne de remontées mécaniques/<br>Mécatronicien de remontées mécaniques <br>avec certificat fédéral de capacité (CFC)
+56502
 
-du 18 décembre 2009 (Etat le 1<sup>er</sup> janvier 2013)
+Mécatronicienne de remontées mécaniques CFC/
+Mécatronicien de remontées mécaniques CFC
+Seilbahn-Mechatronikerin EFZ/Seilbahn-Mechatroniker EFZ
+Meccatronica degli impianti di trasporto a fune AFC/
+Meccatronico degli impianti di trasporto a fune AFC
 
-| 56502 | Mécatronicienne de remontées mécaniques CFC/ Mécatronicien de remontées mécaniques CFC Seilbahn-Mechatronikerin EFZ/Seilbahn-Mechatroniker EFZ Meccatronica degli impianti di trasporto a fune AFC/ Meccatronico degli impianti di trasporto a fune AFC |
-|---|---|
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
+vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
+(OFPr)2,
+vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
+travailleurs (OLT 5)3,
+arrête:4
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Section 1
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)<sup>[^4]</sup>,
+Objet et durée
 
-arrête:
+Art. 1
 
-# Section 1 Objet et durée
+Profil de la profession
 
-###### Art. 1 Profil de la profession
+Les mécatroniciens de remontées mécaniques de niveau CFC disposent des compétences nécessaires à l’exécution autonome de tâches en tenant compte des prescriptions de sécurité en vigueur. Ils savent utiliser les outils, les machines et les installations correspondants de manière appropriée et consciencieuse. Les mécatroniciens
+de remontées mécaniques sont en mesure de participer à la conception des processus
+de travail et de mettre à profit de manière productive le savoir-faire et les connaissances acquis dans différents domaines d’activité en se responsabilisant.
+Ils portent une part de responsabilité dans l’exploitation sûre des installations et
+agissent systématiquement en fonction des besoins des clients et de l’exécution
+RO 2010 443
+* Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nouvelle teneur selon le ch. I 94 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
-Les mécatroniciens de remontées mécaniques de niveau CFC disposent des compétences nécessaires à l’exécution autonome de tâches en tenant compte des prescriptions de sécurité en vigueur. Ils savent utiliser les outils, les machines et les installations correspondants de manière appropriée et consciencieuse. Les mécatroniciens de remontées mécaniques sont en mesure de participer à la conception des processus de travail et de mettre à profit de manière productive le savoir-faire et les connaissances acquis dans différents domaines d’activité en se responsabilisant.
+1
 
-Ils portent une part de responsabilité dans l’exploitation sûre des installations et agissent systématiquement en fonction des besoins des clients et de l’exécution techniquement irréprochable, économiquement efficace et écologiquement judicieuse des processus de l’entreprise formatrice.
+412.101.221.26
 
-###### Art. 2 Durée et début
+Formation professionnelle
 
-<sup>1</sup> La formation professionnelle initiale dure 4 ans.
+techniquement irréprochable, économiquement efficace et écologiquement judicieuse des processus de l’entreprise formatrice.
+Art. 2
 
-<sup>2</sup> Pour les titulaires d’une attestation fédérale de formation professionnelle d’employée/employé de remontées mécaniques de niveau AFP, la première année de la formation professionnelle initiale est prise en compte.
+Durée et début
 
-<sup>3</sup> Pour les titulaires d’un certificat fédéral de capacité (CFC) dans une profession mécanique et électrotechnique, deux années de la formation professionnelle initiale sont prises en compte.
+1 La formation professionnelle initiale dure 4 ans.
+2 Pour
 
-<sup>4</sup> Le début de la formation professionnelle initiale est coordonné avec la formation dispensée par l’école professionnelle fréquentée.
+les titulaires d’une attestation fédérale de formation professionnelle
+d’employée/employé de remontées mécaniques de niveau AFP, la première année de
+la formation professionnelle initiale est prise en compte.
 
-# Section 2 Objectifs et exigences
+3 Pour les titulaires d’un certificat fédéral de capacité (CFC) dans une profession
 
-###### Art. 3 Compétences opérationnelles
+mécanique et électrotechnique, deux années de la formation professionnelle initiale
+sont prises en compte.
+4 Le début de la formation professionnelle initiale est coordonné avec la formation
 
-<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont présentés en termes de compétences opérationnelles aux art. 4 à 6.
+dispensée par l’école professionnelle fréquentée.
 
-<sup>2</sup> Ils s’appliquent à tous les lieux de formation.
+Section 2
 
-###### Art. 4 Compétences professionnelles
+Objectifs et exigences
 
-Les compétences professionnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
+Art. 3
 
-- a. connaissance et traitement des matériaux ainsi que lecture de plans, de dessins et de schémas;
-- b. calcul professionnel, physique et informatique;
-- c. exploitation, administration et tourisme;
-- d. mécanique, technique des fluides et moteurs à combustion;
-- e. électrotechnique;
-- f. étude de la construction;
-- g. entretien.
+Compétences opérationnelles
 
-###### Art. 5 Compétences méthodologiques
+1 Les objectifs et les exigences de la formation professionnelle initiale sont présentés
 
-Les compétences méthodologiques concernent les connaissances et les aptitudes relatives aux domaines suivants:
+en termes de compétences opérationnelles aux art. 4 à 6.
+2 Ils s’appliquent à tous les lieux de formation.
 
-- a. techniques de travail et résolution de problèmes;
-- b. approche et action interdisciplinaires axées sur les processus;
-- c. stratégies d’information et de communication;
-- d. pensée systématique;
-- e. stratégies d’apprentissage;
-- f. techniques de créativité.
+Art. 4
 
-###### Art. 6 Compétences sociales et personnelles
+Compétences professionnelles
+
+Les compétences professionnelles concernent les connaissances et les aptitudes
+relatives aux domaines suivants:
+a.
+
+connaissance et traitement des matériaux ainsi que lecture de plans, de dessins et de schémas;
+
+b.
+
+calcul professionnel, physique et informatique;
+
+c.
+
+exploitation, administration et tourisme;
+
+d.
+
+mécanique, technique des fluides et moteurs à combustion;
+
+e.
+
+électrotechnique;
+
+f.
+
+étude de la construction;
+
+g.
+
+entretien.
+
+Art. 5
+
+Compétences méthodologiques
+
+Les compétences méthodologiques concernent les connaissances et les aptitudes
+relatives aux domaines suivants:
+
+2
+
+a.
+
+techniques de travail et résolution de problèmes;
+
+b.
+
+approche et action interdisciplinaires axées sur les processus;
+
+Formation professionnelle initiale de mécatronicienne de remontées
+mécaniques/mécatronicien de remontées mécaniques avec CFC.
+O du SEFRI
+
+c.
+
+stratégies d’information et de communication;
+
+d.
+
+pensée systématique;
+
+e.
+
+stratégies d’apprentissage;
+
+f.
+
+techniques de créativité.
+
+Art. 6
+
+412.101.221.26
+
+Compétences sociales et personnelles
 
 Les compétences sociales et personnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
+a.
 
-- a. autonomie et responsabilité;
-- b. flexibilité et apprentissage la vie durant;
-- c. aptitude à la communication;
-- d. capacité à gérer des conflits;
-- e. aptitude au travail en équipe;
-- f. civilité;
-- g. résistance physique et psychique;
-- h. conscience écologique.
+autonomie et responsabilité;
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+b.
 
-###### Art. 7
+flexibilité et apprentissage la vie durant;
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+c.
 
-<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+aptitude à la communication;
 
-<sup>3</sup>
+d.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+capacité à gérer des conflits;
 
-- a. travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- b. travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement.
+e.
 
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+aptitude au travail en équipe;
 
-# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
+f.
 
-###### Art. 8 Parts assumées par les différents lieux de formation
+civilité;
 
-<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3,5 jours par semaine.
+g.
 
-<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1920 périodes d’enseignement. Parmi celles-ci, 320 périodes sont consacrées à l’enseignement du sport.
+résistance physique et psychique;
 
-<sup>3</sup> Les cours interentreprises comprennent au total 60 jours de cours, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+h.
 
-###### Art. 9 Langue d’enseignement
+conscience écologique.
 
-<sup>1</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
+Section 3
+Sécurité au travail, protection de la santé et protection
+de l’environnement
+Art. 75
+1 Dès le début de la formation, les prestataires de la formation remettent et expli-
 
-<sup>2</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale.
+quent aux personnes en formation les directives et les recommandations en matière
+de sécurité au travail, de protection de la santé et de protection de l’environnement,
+en particulier celles relatives à la communication des dangers (symboles de danger,
+pictogrammes, signes d’interdiction) dans ces trois domaines.
+2 Les directives et les recommandations précitées font partie intégrante de la forma-
 
-<sup>3</sup> Les cantons peuvent admettre d’autres langues d’enseignement.
+tion dispensée dans tous les lieux de formation et elles sont prises en considération
+dans les procédures de qualification.
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-# Section 5 Plan de formation et culture générale
+5
 
-###### Art. 10 Plan de formation
+Nouvelle teneur selon le ch. II 94 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
-<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+3
 
-<sup>2</sup>
+412.101.221.26
 
-Le plan de formation détaille les compétences opérationnelles décrites aux art. 4 à 6 de la manière suivante:
+Formation professionnelle
 
-- a. il justifie l’importance de ces compétences pour la formation professionnelle initiale;
-- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
-- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
-- d. il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-<sup>3</sup>
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+5 La dérogation visée à l’al. 4 présuppose que les personnes en formation soient
 
-En outre, le plan de formation fixe:
+formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces
+dispositions particulières sont définies dans l’annexe du plan de formation à titre de
+mesures d’accompagnement en matière de sécurité au travail et de protection de la
+santé.
 
-- a. la structure curriculaire de la formation professionnelle initiale;
-- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
-- c. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+Section 4
+Parts assumées par les différents lieux de formation et
+langue d’enseignement
+Art. 8
 
-<sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion.
+Parts assumées par les différents lieux de formation
 
-###### Art. 11 Culture générale
+1 La formation à la pratique professionnelle s’étend sur toute la durée de la forma-
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+tion professionnelle initiale, en moyenne à raison de 3,5 jours par semaine.
+2 L’enseignement
 
-# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+obligatoire dispensé à l’école professionnelle comprend 1920
+périodes d’enseignement. Parmi celles-ci, 320 périodes sont consacrées à l’enseignement du sport.
 
-###### Art. 12 Exigences minimales posées aux formateurs
+3 Les cours interentreprises comprennent au total 60 jours de cours, à raison de
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+Art. 9
 
-- a. les chefs techniques reconnus par l’Office fédéral des transports ou leurs remplaçants;
-- b. les spécialistes des installations de transport à câbles avec brevet fédéral disposant d’au moins 2 ans d’expérience dans le service technique d’une société de remontées mécaniques;
-- c. les mécatroniciens de remontées mécaniques CFC disposant d’au moins 3 ans d’expérience dans le service technique d’une société de remontées mécaniques;
-- d. les personnes de professions apparentées titulaires d’un CFC et disposant d’au moins 5 ans d’expérience professionnelle dans la branche des remontées mécaniques.
+Langue d’enseignement
 
-###### Art. 13 Nombre maximal de personnes en formation
+1 La
 
-<sup>1</sup>
+langue d’enseignement est en règle générale la langue nationale du lieu
+d’implantation de l’école.
 
-Une personne peut être formée dans une entreprise si:
+2 L’enseignement
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+bilingue est recommandé dans la langue nationale du lieu
+d’implantation de l’école et dans une autre langue nationale.
 
-<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
+3 Les cantons peuvent admettre d’autres langues d’enseignement.
 
-<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
+Section 5
 
-<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+Plan de formation et culture générale
 
-<sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+Art. 10
 
-# Section 7 Dossier de formation et dossier des prestations
+Plan de formation
 
-###### Art. 14 Entreprise formatrice
+1 Un plan de formation, élaboré par l’organisation compétente du monde du travail
 
-<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la
+présente ordonnance.
+2 Le plan de formation détaille les compétences opérationnelles décrites aux art. 4
 
-<sup>2</sup> Une fois par trimestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+à 6 de la manière suivante:
 
-<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+4
 
-###### Art. 15 Formation scolaire et formation initiale en école
+Formation professionnelle initiale de mécatronicienne de remontées
+mécaniques/mécatronicien de remontées mécaniques avec CFC.
+O du SEFRI
 
-Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
+412.101.221.26
 
-###### Art. 16 Cours interentreprises
+a.
 
-<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
+il justifie l’importance de ces compétences pour la formation professionnelle
+initiale;
 
-<sup>2</sup> Les contrôles de compétence sont sanctionnés par des notes qui sont prises en compte pour le calcul de la note d’expérience au sens de l’art. 20, al. 3.
+b.
 
-# Section 8 Procédures de qualification
+il détermine les comportements attendus sur le lieu de travail dans des situations données;
 
-###### Art. 17 Admission
+c.
 
-Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
+il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
 
-- a. conformément à la présente ordonnance;
-- b. dans une institution de formation autorisée par le canton, ou
-- c.
-  dans un autre cadre que celui d’une filière de formation réglementée et qui:
-  - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des mécatroniciens de remontées mécaniques CFC,
-  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 19).
+d.
 
-###### Art. 18 Objet des procédures de qualification
+il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+
+3 En outre, le plan de formation fixe:
+
+a.
+
+la structure curriculaire de la formation professionnelle initiale;
+
+b.
+
+la répartition et l’organisation des cours interentreprises sur toute la durée de
+la formation initiale;
+
+c.
+
+les directives et les recommandations en matière de sécurité au travail, de
+protection de la santé et de protection de l’environnement.
+
+4 Le plan de formation est assorti de la liste des documents relatifs à la mise en
+
+œuvre de la formation professionnelle initiale avec indication des titres, des dates et
+des organes de diffusion.
+Art. 11
+
+Culture générale
+
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
+27 avril 2006 concernant les conditions minimales relatives à la culture générale
+dans la formation professionnelle initiale6.
+
+Section 6
+Exigences posées aux prestataires de la formation initiale en entreprise
+Art. 12
+
+Exigences minimales posées aux formateurs
+
+Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b,
+OFPr, sont remplies par:
+
+6
+
+a.
+
+les chefs techniques reconnus par l’Office fédéral des transports ou leurs
+remplaçants;
+
+b.
+
+les spécialistes des installations de transport à câbles avec brevet fédéral disposant d’au moins 2 ans d’expérience dans le service technique d’une société de remontées mécaniques;
+
+c.
+
+les mécatroniciens de remontées mécaniques CFC disposant d’au moins
+3 ans d’expérience dans le service technique d’une société de remontées
+mécaniques;
+RS 412.101.241
+
+5
+
+412.101.221.26
+d.
+
+Formation professionnelle
+
+les personnes de professions apparentées titulaires d’un CFC et disposant
+d’au moins 5 ans d’expérience professionnelle dans la branche des remontées mécaniques.
+
+Art. 13
+
+Nombre maximal de personnes en formation
+
+1 Une personne peut être formée dans une entreprise si:
+
+a.
+
+un formateur qualifié à cette fin est occupé à 100 %, ou
+
+b.
+
+deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+
+2 Lorsqu’une personne entre dans sa dernière année de formation professionnelle
+
+initiale, une seconde personne peut commencer sa formation.
+3 Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou
+
+pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans
+l’entreprise.
+4 Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le
+
+domaine de la personne en formation ou d’une qualification équivalente.
+5 Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise
+
+ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le
+nombre maximal de personnes en formation.
+
+Section 7
+
+Dossier de formation et dossier des prestations
+
+Art. 14
+
+Entreprise formatrice
+
+1 La personne en formation constitue un dossier de formation dans lequel elle inscrit
+
+au fur et à mesure les travaux importants accomplis ainsi que les compétences et
+l’expérience acquises dans l’entreprise.
+2 Une fois par trimestre, le formateur contrôle et signe le dossier de formation. Il en
+
+discute avec la personne en formation au moins une fois par semestre.
+3 Le formateur établit à la fin de chaque semestre un rapport attestant le niveau
+
+atteint par la personne en formation.
+Art. 15
+
+Formation scolaire et formation initiale en école
+
+Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils
+établissent un bulletin à son intention au terme de chaque semestre.
+Art. 16
+
+Cours interentreprises
+
+1 Les prestataires des cours interentreprises documentent les prestations de la per-
+
+sonne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
+
+6
+
+Formation professionnelle initiale de mécatronicienne de remontées
+mécaniques/mécatronicien de remontées mécaniques avec CFC.
+O du SEFRI
+
+412.101.221.26
+
+2 Les contrôles de compétence sont sanctionnés par des notes qui sont prises en
+
+compte pour le calcul de la note d’expérience au sens de l’art. 20, al. 3.
+
+Section 8
+
+Procédures de qualification
+
+Art. 17
+
+Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation
+professionnelle initiale:
+a.
+
+conformément à la présente ordonnance;
+
+b.
+
+dans une institution de formation autorisée par le canton, ou
+
+c.
+
+dans un autre cadre que celui d’une filière de formation réglementée et qui:
+1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
+2. a effectué 3 ans au minimum de cette expérience professionnelle dans
+le domaine d’activité des mécatroniciens de remontées mécaniques
+CFC,
+3. rend crédible son aptitude à satisfaire aux exigences de l’examen final
+(art. 19).
+
+Art. 18
+
+Objet des procédures de qualification
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
+Art. 19
 
-###### Art. 19 Etendue et organisation de la procédure de qualification <br>avec examen final
+Etendue et organisation de la procédure de qualification avec
+examen final
 
-<sup>1</sup>
+1 La procédure de qualification avec examen final porte sur les domaines de qualifi-
 
-La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
+cation ci-après selon les modalités suivantes:
+a.
 
-- a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 120 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
-- b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
-- [tab] <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
+travail pratique sous la forme d’un travail pratique individuel (TPI) d’une
+durée de 24 à 120 heures. Ce domaine de qualification est évalué vers la fin
+de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de
+l’art et en fonction des besoins et de la situation. Le dossier de formation et
+les documents relatifs aux cours interentreprises peuvent être utilisés comme
+aides;
 
-###### Art. 20 Conditions de réussite, calcul et pondération des notes
+b.
 
-<sup>1</sup>
+connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La
+personne en formation subit un examen écrit ou des examens écrit et oral. Si
+un examen oral est organisé, il dure 1 heure au maximum;
 
-La procédure de qualification avec examen final est réussie si:
+7
 
-- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
-- b. la note globale est supérieure ou égale à 4.
+412.101.221.26
+c.
 
-<sup>2</sup>
+Formation professionnelle
 
-La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée. Ces notes sont pondérées de la manière suivante:
+culture générale. Ce domaine de qualification est régi par l’ordonnance du
+SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
+culture générale dans la formation professionnelle initiale7.
 
-- a. travail pratique: 40 %;
-- b. connaissances professionnelles: 20 %;
-- c. culture générale: 20 %;
-- d. note d’expérience: 20 %.
+2 Dans chaque domaine de qualification, deux experts aux examens au moins éva-
 
-<sup>3</sup>
+luent les prestations.
+Art. 20
 
-La note d’expérience correspond à la moyenne, arrondie à la première décimale, des notes concernant:
+Conditions de réussite, calcul et pondération des notes
 
-- a. l’enseignement des connaissances professionnelles;
-- b. les cours interentreprises.
+1 La procédure de qualification avec examen final est réussie si:
 
-<sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des notes correspondantes des bulletins semestriels.
+a.
 
-<sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des contrôles de compétence.
+la note du domaine de qualification «travail pratique» est supérieure ou égale
+à 4, et
 
-###### Art. 21 Répétitions
+b.
 
-<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+la note globale est supérieure ou égale à 4.
 
-<sup>2</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+2 La note globale correspond à la moyenne, arrondie à la première décimale, des
 
-<sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+notes pondérées des domaines de qualification de l’examen final ainsi que de la note
+d’expérience pondérée. Ces notes sont pondérées de la manière suivante:
+a.
 
-###### Art. 22 Cas particuliers
+travail pratique: 40 %;
 
-<sup>1</sup> Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
+b.
 
-<sup>2</sup>
+connaissances professionnelles: 20 %;
 
-Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+c.
 
-- a. travail pratique: 40 %;
-- b. connaissances professionnelles: 40 %;
-- c. culture générale: 20 %.
+culture générale: 20 %;
 
-# Section 9 Certificat et titre
+d.
 
-###### Art. 23 Certificat fédéral de capacité
+note d’expérience: 20 %.
 
-<sup>1</sup> La personne qui a réussi une procédure de qualification reçoit le certificat fédéral de capacité (CFC).
+3 La note d’expérience correspond à la moyenne, arrondie à la première décimale,
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «mécatronicienne de remontées mécaniques CFC»/«mécatronicien de remontées mécaniques CFC».
+des notes concernant:
+a.
 
-<sup>3</sup>
+l’enseignement des connaissances professionnelles;
 
-Si le CFC a été obtenu par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
+b.
 
-- a. la note globale;
-- b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 22, al. 1, la note d’expérience.
+les cours interentreprises.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité
+4 La
 
-###### Art. 24
+note de l’enseignement des connaissances professionnelles résulte de la
+moyenne, arrondie à une note entière ou à une demi-note, des notes correspondantes
+des bulletins semestriels.
 
-<sup>1</sup>
+5 La note des cours interentreprises correspond à la moyenne, arrondie à une note
 
-La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+entière ou à une demi-note, des notes des contrôles de compétence.
+Art. 21
 
-- a. quatre représentants des Remontées Mécaniques Suisses (RMS);
-- b. un représentant du Syndicat du personnel des transports (SEV) et un représentant de l’Union des cadres techniques des transports à câbles suisses (UCT);
-- c. deux représentants du corps des enseignants spécialisés;
-- d. au moins un représentant de la Confédération et au moins un représentant des cantons.
+Répétitions
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+1 La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^7]. Elle s’auto-constitue.
+domaine de qualification doit être répété, il doit l’être dans sa globalité.
+2 Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école
 
-<sup>4</sup>
+professionnelle, l’ancienne note est prise en compte. Pour les personnes qui suivent
+à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres
+au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la
+note d’expérience.
+3 Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours
 
-La commission est chargée des tâches suivantes:
+interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent
+7
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
-- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites aux art. 4 à 6.
+8
 
-# Section 11 Dispositions finales
+RS 412.101.241
 
-###### Art. 25 Abrogation du droit en vigueur
+Formation professionnelle initiale de mécatronicienne de remontées
+mécaniques/mécatronicien de remontées mécaniques avec CFC.
+O du SEFRI
 
-L’ordonnance du 9 décembre 2005 sur la formation professionnelle initiale d’employée/employé de remontées mécaniques avec certificat fédéral de capacité (CFC)[^8] est abrogée.
+412.101.221.26
 
-###### Art. 26 Entrée en vigueur
+à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes
+sont prises en compte pour le calcul de la note d’expérience.
+Art. 22
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2010.
+Cas particuliers
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 172.31
-[^8]: RO 2006 211
+1 Pour les personnes qui ont suivi la formation préalable hors du cadre de la forma-
+
+tion professionnelle initiale réglementée et subi l’examen final régi par la présente
+ordonnance, il n’y a pas de note d’expérience.
+2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+a.
+
+travail pratique: 40 %;
+
+b.
+
+connaissances professionnelles: 40 %;
+
+c.
+
+culture générale: 20 %.
+
+Section 9
+
+Certificat et titre
+
+Art. 23
+
+Certificat fédéral de capacité
+
+1 La personne qui a réussi une procédure de qualification reçoit le certificat fédéral
+
+de capacité (CFC).
+2 Le CFC autorise ses titulaires à porter le titre légalement protégé de «mécatroni-
+
+cienne de remontées mécaniques CFC»/«mécatronicien de remontées mécaniques
+CFC».
+3 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen
+
+final, le bulletin de notes mentionne:
+a.
+
+la note globale;
+
+b.
+
+les notes de chaque domaine de qualification de l’examen final et, sous
+réserve de l’art. 22, al. 1, la note d’expérience.
+
+Section 10
+Commission suisse pour le développement professionnel et la qualité
+Art. 24
+1 La Commission suisse pour le développement professionnel et la qualité (commis-
+
+sion) comprend:
+a.
+
+quatre représentants des Remontées Mécaniques Suisses (RMS);
+
+b.
+
+un représentant du Syndicat du personnel des transports (SEV) et un représentant de l’Union des cadres techniques des transports à câbles suisses
+(UCT);
+
+9
+
+412.101.221.26
+
+Formation professionnelle
+
+c.
+
+deux représentants du corps des enseignants spécialisés;
+
+d.
+
+au moins un représentant de la Confédération et au moins un représentant
+des cantons.
+
+2 Les régions linguistiques sont représentées équitablement.
+3 La commission ne relève pas du champ d’application de l’ordonnance du 3 juin
+
+1996 sur les commissions8. Elle s’auto-constitue.
+4 La commission est chargée des tâches suivantes:
+
+a.
+
+adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à
+l’art. 10 aux développements économiques, technologiques et didactiques.
+Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part,
+l’approbation du SEFRI;
+
+b.
+
+proposer au SEFRI toute modification de la présente ordonnance induite par
+des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites aux art. 4 à 6.
+
+Section 11
+
+Dispositions finales
+
+Art. 25
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 9 décembre 2005 sur la formation professionnelle initiale
+d’employée/employé de remontées mécaniques avec certificat fédéral de capacité
+(CFC)9 est abrogée.
+Art. 26
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er février 2010.
+
+8
+9
+
+10
+
+[RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
+RO 2006 211
