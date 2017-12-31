@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz, EleG)"
 short: "EleG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20080801-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ betreffend die elektrischen Schwachund Starkstromanlagen
 734.0
 
 (Elektrizitätsgesetz, EleG)1
-vom 24. Juni 1902 (Stand am 1. August 2008)
+vom 24. Juni 1902 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Anwendung der Artikel 23, 26, 36, 64 und 64bis der Bundesverfassung2,
@@ -43,7 +43,7 @@ das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
 AS 19 259 und BS 4 766
 1
 Eingefügt durch Anhang Ziff. 11 des Telekommunikationsunternehmungsgesetzes vom
-30. April 1997, in Kraft seit 1. Jan. 1998 (SR 784.11).
+30. April 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2480; BBl 1996 III 1306).
 2
 [BS 1 3]. Den erwähnten Bestimmungen entsprechen heute die Art. 13, 81, 87, 122 und
 123 der BV vom 18. April 1999 (SR 101).
@@ -51,14 +51,14 @@ Eingefügt durch Anhang Ziff. 11 des Telekommunikationsunternehmungsgesetzes vom
 BBl 1899 III 786
 4
 Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
 1
 
 734.0
 
-Energie
+Elektrische Anlagen
 
 Art. 3
 1 Der Bundesrat erlässt Vorschriften zur Vermeidung von Gefahren und Schäden,
@@ -86,7 +86,61 @@ den Schutz des Fernmeldeverkehrs und des Rundfunks (Art. 37 des Fernmeldegesetze
 3 Der Bundesrat hat bei Aufstellung und Ausführung dieser Vorschriften auf Wah-
 
 rung des Fabrikgeheimnisses Bedacht zu nehmen.
-4 ...9
+4 …9
+
+Art. 3a10
+1 Der Bundesrat erlässt Bestimmungen über die Erhebung angemessener Gebühren
+
+für Verfügungen, Kontrollen und Dienstleistungen der Bundesverwaltung und des
+Eidgenössischen Starkstrominspektorates (Inspektorat).
+2 Er regelt die Erhebung von Gebühren, insbesondere:
+
+a.
+
+das Verfahren zur Erhebung von Gebühren;
+
+b.
+
+die Höhe der Gebühren;
+
+c.
+
+die Haftung im Falle einer Mehrheit von Gebührenpflichtigen;
+
+d.
+
+die Verjährung von Gebührenforderungen.
+
+3 Bei der Regelung der Gebühren beachtet er das Äquivalenzprinzip und das Kosten-
+
+deckungsprinzip.
+4 Er kann Ausnahmen von der Gebührenerhebung vorsehen, soweit dies durch ein
+
+überwiegendes öffentliches Interesse an der Verfügung oder Dienstleistung gerechtfertigt ist.
+5
+6
+7
+8
+9
+10
+
+2
+
+Fassung gemäss Anhang Ziff. 4 zum Fernmeldegesetz vom 21. Juni 1991, in Kraft seit
+1. Mai 1992 (AS 1992 581; BBl 1988 I 1311).
+Fassung gemäss Anhang Ziff. 4 zum Fernmeldegesetz vom 21. Juni 1991, in Kraft seit
+1. Mai 1992 (AS 1992 581; BBl 1988 I 1311).
+Eingefügt durch Anhang Ziff. 4 zum Fernmeldegesetz vom 21. Juni 1991, in Kraft seit
+1. Mai 1992 (AS 1992 581; BBl 1988 I 1311).
+[AS 1992 581, 1993 901 Anhang Ziff. 18. AS 1997 2187 Art. 65]. Siehe heute das Fernmeldegesetz vom 30. April 1997 (SR 784.10).
+Aufgehoben durch Ziff. II 30 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Eingefügt durch Anhang Ziff. II 8 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+
+Elektrizitätsgesetz
+
+734.0
 
 II. Schwachstromanlagen
 Art. 4
@@ -100,35 +154,8 @@ geben können.
 der öffentlichen Telefonleitungen, sofern zufolge Vorhandenseins von Starkstromanlagen Störungen des Telefonbetriebes oder Gefährdungen eintreten können.
 3 Der Bundesrat bezeichnet die Schwachstromanlagen, die der Plangenehmigungs-
 
-pflicht unterstellt sind.10
-
-5
-6
-7
-8
-9
-10
-
-2
-
-Fassung gemäss Anhang Ziff. 4 zum Fernmeldegesetz vom 21. Juni 1991, in Kraft seit
-1. Mai 1992 [AS 1992 581].
-Fassung gemäss Anhang Ziff. 4 zum Fernmeldegesetz vom 21. Juni 1991, in Kraft seit
-1. Mai 1992 [AS 1992 581].
-Eingefügt durch Anhang Ziff. 4 zum Fernmeldegesetz vom 21. Juni 1991, in Kraft seit
-1. Mai 1992 [AS 1992 581].
-[AS 1992 581, 1993 901 Anhang Ziff. 18. SR 784.10 Art. 65]. Siehe heute das Fernmeldegesetz vom 30. April 1997 (SR 784.10).
-Aufgehoben durch Ziff. II 30 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-Elektrische Schwach- und Starkstromanlagen
-
-734.0
-
-Art. 5–1211
+pflicht unterstellt sind.11
+Art. 5–1212
 
 III. Starkstromanlagen
 Art. 13
@@ -137,10 +164,30 @@ Art. 13
 
 zulässige Maximalspannung nicht überschreiten und die nicht zufolge der Nähe
 anderer elektrischer Anlagen Betriebsstörungen oder Gefährdungen veranlassen können, werden den Hausinstallationen (Art. 15, 16, 17, 26 und 41) gleichgehalten.
-Art. 1412
+Art. 1413
 Hausinstallationen im Sinne dieses Gesetzes sind elektrische Einrichtungen in Häusern, zugehörigen Räumen und Nebengebäuden, bei denen nicht höhere als die vom
 Bundesrat als zulässig erklärten elektrischen Spannungen verwendet werden.
-Art. 1513
+
+11
+
+12
+13
+
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Aufgehoben durch Anhang Ziff. 3 des Fernmeldegesetzes vom 30. April 1997, mit Wirkung seit 1. Jan. 1998 (AS 1997 2187; BBl 1996 III 1405).
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+3
+
+734.0
+
+Elektrische Anlagen
+
+Art. 1514
 1 Die in Artikel 3 vorgesehenen Vorschriften bezeichnen insbesondere die beim
 
 Zusammentreffen von Starkstromleitungen und Schwachstromleitungen oder von
@@ -148,7 +195,7 @@ Starkstromleitungen unter sich erforderlichen technischen Sicherungsmassnahmen.
 2 Die Durchführung der letzteren soll im einzelnen Falle in der für die Gesamtheit
 
 der zusammentreffenden Anlagen zweckmässigsten Weise erfolgen. Wird keine
-Verständigung über die zu treffenden Massnahmen erzielt, so entscheidet das Departement.14
+Verständigung über die zu treffenden Massnahmen erzielt, so entscheidet das Departement.15
 3 Die zur Ausführung dieser Sicherungsmassnahmen aufzuwendenden Kosten sind
 
 von den zusammentreffenden Unternehmungen gemeinsam zu tragen.
@@ -157,64 +204,32 @@ von den zusammentreffenden Unternehmungen gemeinsam zu tragen.
 Verhältnis der wirtschaftlichen Bedeutung der Anlagen verteilt, unabhängig davon,
 welche Leitung zuerst bestanden hat und welche Leitung von den Massnahmen
 betroffen ist.
-
-11
-12
-
-13
-
-14
-
-Aufgehoben durch Anhang Ziff. 3 des Fernmeldegesetzes vom 30. April 1997
-(SR 784.10).
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. Jan. 2008 (SR 734.7).
-
-3
-
-734.0
-
-Energie
-
 5 Wenn unter den Beteiligten eine Verständigung über den Umfang der gemeinsam
 
 zu tragenden Kosten und über deren Verteilung nicht erzielt wird, so erlässt die
 zuständige Bundesbehörde eine Verfügung. Vorbehalten bleibt die verwaltungsrechtliche Klage nach Artikel 116 Buchstabe a oder b des Bundesrechtspflegegesetzes
-vom 16. Dezember 194315 bei Streitigkeiten über das Verhältnis zwischen Bund und
+vom 16. Dezember 194316 bei Streitigkeiten über das Verhältnis zwischen Bund und
 Kantonen oder zwischen Kantonen.
 6 Die Bestimmungen dieses Artikels beziehen sich nicht auf Hausinstallationen.
 
-Art. 15a16
+Art. 15a17
 Leitungen mit den erforderlichen Nebenanlagen zur Übertragung und Verteilung von
 Elektrizität stehen im Eigentum der Unternehmen der Energiewirtschaft, die sie
 erstellt oder von Dritten erworben haben.
-
-IIIa. Plangenehmigungsverfahren17
-Art. 1618
-1 Wer Starkstromanlagen oder Schwachstromanlagen nach Artikel 4 Absatz 3 erstel-
-
-len oder ändern will, benötigt eine Plangenehmigung.
-2 Genehmigungsbehörde ist:
-
-a.
+14
 
 15
-
 16
-17
 
-18
+17
 
 4
 
-das Eidgenössische Starkstrominspektorat (Inspektorat);
-
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in
+Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -230,18 +245,20 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
 AS 2006 1205 Art. 131 Abs. 1]
 Eingefügt durch Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. Jan. 2008 (SR 734.7).
-Titel eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
+Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
 
-Elektrische Schwach- und Starkstromanlagen
+Elektrizitätsgesetz
 
 734.0
 
+IIIa. Plangenehmigungsverfahren18
+Art. 1619
+1 Wer Starkstromanlagen oder Schwachstromanlagen nach Artikel 4 Absatz 3 erstel-
+
+len oder ändern will, benötigt eine Plangenehmigung.
+2 Genehmigungsbehörde ist:
+
+a.20 das Inspektorat;
 b.
 
 das Bundesamt für Energie für Anlagen, bei denen das Inspektorat Einsprachen nicht erledigen oder Differenzen mit den beteiligten Bundesbehörden
@@ -263,42 +280,54 @@ zu berücksichtigen, soweit es die Betreiberin von Stark- oder Schwachstromanlag
 (Unternehmung) in der Erfüllung ihrer Aufgaben nicht unverhältnismässig einschränkt.
 5 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum und Umwelt
 
-auswirken, setzt grundsätzlich einen Sachplan nach dem Bundesgesetz vom 22. Juni
-197919 über die Raumplanung voraus.
+auswirken, setzt grundsätzlich einen Sachplan nach dem Raumplanungsgesetz vom
+22. Juni 197921 voraus. Dieser ist innert zwei Jahren zu erarbeiten. Der Bundesrat
+setzt für die einzelnen Verfahrensschritte Fristen fest.22
 6 Das Plangenehmigungsverfahren für Gemeinschaftsanlagen wird von der Genehmigungsbehörde durchgeführt, die für den hauptsächlichen Teil der Anlage zuständig ist.
 7 Der Bundesrat kann Hausinstallationen, Niederspannungsverteilnetze und Nieder-
 
 spannungs-Energieerzeugungsanlagen von der Plangenehmigungspflicht befreien
 oder bestimmte Verfahrenserleichterungen vorsehen.
-Art. 16a20
-Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und subsidiär nach
-dem Bundesgesetz vom 20. Juni 193021 über die Enteignung (EntG).
-Art. 16b22
-Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen bei der Genehmigungsbehörde einzureichen. Diese prüft die Unterlagen auf ihre Vollständigkeit
-und verlangt allenfalls Ergänzungen.
+
+18
 
 19
-20
 
+20
 21
 22
 
+Titel eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Anhang Ziff. II 8 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 SR 700
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
+Fassung gemäss Anhang Ziff. II 8 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 
 5
 
 734.0
 
-Energie
+Elektrische Anlagen
 
-Art. 16c23
+Art. 16a23
+Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und subsidiär nach
+dem Bundesgesetz vom 20. Juni 193024 über die Enteignung (EntG).
+Art. 16abis 25
+1 Die Bearbeitungsfrist für ein Plangenehmigungsverfahren darf zwei Jahre nicht
+
+überschreiten.
+2 Der Bundesrat setzt für die einzelnen Verfahrensschritte Fristen fest.
+
+Art. 16b26
+Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen bei der Genehmigungsbehörde einzureichen. Diese prüft die Unterlagen auf ihre Vollständigkeit
+und verlangt allenfalls Ergänzungen.
+Art. 16c27
 1 Vor der öffentlichen Auflage des Gesuchs muss die Unternehmung die Verände-
 
 rungen, die das geplante Werk im Gelände bewirkt, sichtbar machen, indem sie diese
@@ -306,7 +335,7 @@ aussteckt; bei Hochbauten hat sie Profile aufzustellen.
 2 Einwände gegen die Aussteckung oder die Aufstellung von Profilen sind sofort,
 
 jedenfalls aber vor Ablauf der Auflagefrist mit Einsprache beim Inspektorat vorzubringen.
-Art. 16d24
+Art. 16d28
 1 Die Genehmigungsbehörde übermittelt das Gesuch den betroffenen Kantonen und
 
 fordert sie auf, innerhalb von drei Monaten dazu Stellung zu nehmen. Sie kann die
@@ -314,73 +343,106 @@ Frist in begründeten Fällen ausnahmsweise verlängern.
 2 Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen Kantone und
 
 Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
-3 Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG25
-
-zur Folge.
-Art. 16e26
-Spätestens mit der öffentlichen Auflage des Gesuchs muss die Unternehmung den
-Entschädigungsberechtigten nach Artikel 31 EntG27 eine persönliche Anzeige über
-die zu enteignenden Rechte zustellen.
-Art. 16f28
-1 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968 über das
-
-Verwaltungsverfahren29 oder des EntG30 Partei ist, kann während der Auflagefrist
-bei der Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache erhebt, ist
-vom weiteren Verfahren ausgeschlossen.
 
 23
 
 24
-
 25
 26
 
 27
-28
 
-29
-30
+28
 
 6
 
 Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 SR 711
+Eingefügt durch Anhang Ziff. II 8 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-SR 711
 Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-SR 172.021
-SR 711
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
 
-Elektrische Schwach- und Starkstromanlagen
+Elektrizitätsgesetz
 
 734.0
 
+3 Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG29
+zur Folge.
+
+Art. 16e30
+Spätestens mit der öffentlichen Auflage des Gesuchs muss die Unternehmung den
+Entschädigungsberechtigten nach Artikel 31 EntG31 eine persönliche Anzeige über
+die zu enteignenden Rechte zustellen.
+Art. 16f32
+1 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968 über das
+
+Verwaltungsverfahren33 oder des EntG34 Partei ist, kann während der Auflagefrist
+bei der Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache erhebt, ist
+vom weiteren Verfahren ausgeschlossen.
 2 Innerhalb der Auflagefrist sind auch sämtliche enteignungsrechtlichen Einwände
 
 sowie Begehren um Entschädigung oder Sachleistung geltend zu machen. Nachträgliche Einsprachen und Begehren nach den Artikeln 39–41 EntG sind bei der Genehmigungsbehörde einzureichen.
 3 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
-Art. 16g31
+Art. 16g35
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 20. März 199732.
-Art. 16h33
+des Regierungs- und Verwaltungsorganisationsgesetzes vom 20. März 199736.
+Art. 16h37
 1 Mit der Plangenehmigung entscheidet die Genehmigungsbehörde gleichzeitig auch
 
 über die enteignungsrechtlichen Einsprachen.
 2 Das Inspektorat erteilt die Plangenehmigung, wenn es bei Einsprachen oder bei
 
 Differenzen unter den beteiligten Bundesbehörden eine Einigung herbeiführen
+29
+30
+
+31
+32
+
+33
+34
+35
+
+36
+37
+
+SR 711
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 172.021
+SR 711
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 172.010
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+7
+
+734.0
+
+Elektrische Anlagen
+
 konnte. Andernfalls übermittelt es die Unterlagen dem Bundesamt für Energie. Dieses führt das Verfahren weiter und entscheidet.
-Art. 16i34
+Art. 16i38
 1 Die Plangenehmigung erlischt, wenn drei Jahre nach ihrer rechtskräftigen Erteilung
 
 mit der Ausführung des Bauvorhabens nicht begonnen worden ist.
@@ -390,42 +452,13 @@ Genehmigungsbehörde kann die Geltungsdauer der Plangenehmigung aus
 wichtigen Gründen angemessen verlängern. Die Verlängerung ist ausgeschlossen,
 wenn sich die massgebenden tatsächlichen oder rechtlichen Verhältnisse seit der
 rechtskräftigen Erteilung der Plangenehmigung wesentlich verändert haben.
-Art. 1735
+Art. 1739
 
 1 Das vereinfachte Plangenehmigungsverfahren wird angewendet bei:
 
 a.
 
-31
-
-32
-33
-
-34
-
-35
-
 örtlich begrenzten Vorhaben mit wenigen, eindeutig bestimmbaren Betroffenen;
-
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 172.010
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-7
-
-734.0
-
-Energie
 
 b.
 
@@ -449,10 +482,31 @@ Frist.
 4 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren. Im Zweifels-
 
 fall wird dieses durchgeführt.
-Art. 1836
+Art. 1840
+
+38
+
+39
+
+40
+
+8
+
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Aufgehoben durch Art. 62 Ziff. 3 des Fernmeldegesetzes vom 21. Juni 1991, mit Wirkung
+seit 1. Mai 1992 (AS 1992 581; BBl 1988 I 1311).
+
+Elektrizitätsgesetz
+
+734.0
 
 IV. Kontrolle
-Art. 1937
+Art. 1941
 Art. 20
 1 Die Beaufsichtigung der elektrischen Anlagen und die Überwachung ihres guten
 
@@ -462,27 +516,9 @@ Zustandes ist Sache der Betriebsinhaber (Eigentümer, Pächter usw.).
 sich auf Bahngebiet befinden, sind vom Betriebsinhaber zu besorgen, und es ist
 daher ihm und seinen Beauftragten zu diesem Zwecke das Betreten des Bahngebietes
 unter Voranzeige an die Bahnorgane gestattet.
-Art. 2138
+Art. 2142
 Die Kontrolle über die Ausführung der in Artikel 3 erwähnten Vorschriften wird
 übertragen:
-
-36
-37
-38
-
-8
-
-Aufgehoben durch Art. 62 Ziff. 3 des Fernmeldegesetzes vom 21. Juni 1991
-[AS 1992 581].
-Aufgehoben durch Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007,
-mit Wirkung seit 1. Jan. 2008 (SR 734.7).
-Fassung gemäss Anhang Ziff. 11 des Telekommunikationsunternehmungsgesetzes vom
-30. April 1997, in Kraft seit 1. Jan. 1998 (SR 784.11).
-
-Elektrische Schwach- und Starkstromanlagen
-
-734.0
-
 1.
 
 für die elektrischen Eisenbahnen mit Inbegriff der Bahnkreuzungen durch
@@ -491,55 +527,53 @@ dem Bundesamt für Verkehr;
 
 2.
 
-für die übrigen Schwachstrom- und Starkstromanlagen mit Inbegriff der elektrischen Maschinen einem vom Bundesrat zu bezeichnenden Inspektorat39.
+für die übrigen Schwachstrom- und Starkstromanlagen mit Inbegriff der
+elektrischen Maschinen einem vom Bundesrat zu bezeichnenden Inspektorat43.
 
-Art. 2240
+Art. 2244
 Der Bundesrat kann anstelle der beiden Kontrollstellen nach Artikel 21 ein einziges
 Inspektorat einsetzen.
-Art. 2341
+Art. 2345
 Gegen die Verfügungen der Genehmigungsbehörden nach Artikel 16 und der Kontrollstellen nach Artikel 21 kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
-Art. 2442
-Bei Differenzen zwischen den Kontrollstellen nach Artikel 21 entscheidet das Departement.
-Art. 25
-Die Starkstromanlagen haben dem Inspektorat das statistische Material technischer
-Natur zu liefern, welches für die Erstellung einer einheitlichen Statistik erforderlich
-ist.
-Art. 25a43
-1 Die mit dem Vollzug betrauten Stellen bearbeiten die für die Anwendung dieses
-
-Gesetzes erforderlichen Personendaten einschliesslich der Daten über administrative
-und strafrechtliche Verfolgung und Sanktionen nach den Artikeln 55 ff.
-
-39
-
-40
 
 41
 42
-
 43
 
+44
+
+45
+
+Aufgehoben durch Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007,
+mit Wirkung seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
+Fassung gemäss Anhang Ziff. 11 des Telekommunikationsunternehmungsgesetzes vom
+30. April 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2480; BBl 1996 III 1306).
 Ausdruck gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Anhang Ziff. 72 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 9
 
 734.0
 
-Energie
+Elektrische Anlagen
 
+Art. 2446
+Bei Differenzen zwischen den Kontrollstellen nach Artikel 21 entscheidet das Departement.
+Art. 25
+Die Starkstromanlagen haben dem Inspektorat das statistische Material technischer
+Natur zu liefern, welches für die Erstellung einer einheitlichen Statistik erforderlich
+ist.
+Art. 25a47
+1 Die mit dem Vollzug betrauten Stellen bearbeiten die für die Anwendung dieses
+
+Gesetzes erforderlichen Personendaten einschliesslich der Daten über administrative
+und strafrechtliche Verfolgung und Sanktionen nach den Artikeln 55 ff.
 2 Sie können die Daten elektronisch aufbewahren und, soweit dies für den einheit-
 
 lichen Vollzug dieses Gesetzes erforderlich ist, untereinander austauschen.
@@ -547,7 +581,7 @@ Art. 26
 Die in Abschnitt IV vorgesehene Kontrolle erstreckt sich nicht auf die Hausinstallationen. Dagegen wird derjenige, welcher elektrische Kraft an Hausinstallationen
 abgibt, verpflichtet, sich über die Ausübung einer solchen Kontrolle beim Inspektorat auszuweisen, und es kann diese Kontrolle einer Nachprüfung unterzogen werden.
 
-V. Haftpflichtbestimmungen44
+V. Haftpflichtbestimmungen48
 Art. 27
 1 Wenn durch den Betrieb einer privaten oder öffentlichen Schwach- oder Stark-
 
@@ -557,6 +591,28 @@ Verschulden des Getöteten oder Verletzten verursacht wurde.
 2 In gleicher Weise besteht die Haftpflicht für Schädigung an Sachen, jedoch nicht
 
 für Störungen im Geschäftsbetrieb.
+46
+
+47
+
+48
+
+10
+
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Soweit sie das Verhältnis des Betriebsinhabers zu seinen obligatorisch versicherten
+Arbeitnehmern betreffen, sind diese Bestimmungen aufgehoben durch Art. 128 Ziff. 2 des
+Krankenversicherungsgesetzes [BS 8 281] und Art. 44 Abs. 2 des Unfallversicherungsgesetzes (SR 832.20).
+
+Elektrizitätsgesetz
+
+734.0
+
 Art. 28
 1 Besteht die elektrische Anlage aus mehreren Teilen mit verschiedenen Betriebs-
 
@@ -577,24 +633,7 @@ belangt, so hat er das Rückgriffsrecht auf den Inhaber des Teiles der Anlage, w
 den Schaden verursacht hat.
 Art. 29
 In Fällen von Sachbeschädigung infolge eines durch den Betrieb einer elektrischen
-Anlage verursachten Brandes gelten die Bestimmungen des Obligationenrechtes45.
-
-44
-
-45
-
-10
-
-Soweit sie das Verhältnis des Betriebsinhabers zu seinen obligatorisch versicherten
-Arbeitnehmern betreffen, sind diese Bestimmungen aufgehoben durch Art. 128 Ziff. 2 des
-Krankenversicherungsgesetzes [BS 8 281] und Art. 44 Abs. 2 des Unfallversicherungsgesetzes (SR 832.20).
-[AS 5 635, 11 490, 24 719 Art. 103 Abs. 1. AS 27 317 UeB I, 53 185 am Schluss, Art. 18
-Schl- und UeB zu den Tit. XXIV–XXXIII]. Heute: die Bestimmungen des OR (SR 220).
-
-Elektrische Schwach- und Starkstromanlagen
-
-734.0
-
+Anlage verursachten Brandes gelten die Bestimmungen des Obligationenrechtes49.
 Art. 30
 Wenn Schädigungen zufolge des Zusammentreffens von verschiedenen elektrischen
 Leitungen entstehen, so haben die beteiligten Unternehmungen den Schaden gegenüber dem Geschädigten unter Solidarhaft zu tragen; unter sich, soweit nicht das Verschulden der einen Anlage nachgewiesen werden kann oder anderweitige Verständigungen getroffen werden, zu gleichen Teilen. Solche Verständigungen können auch
@@ -606,13 +645,29 @@ Art. 32
 1 Der Betriebsinhaber der Stark- oder Schwachstromanlage ist verpflichtet, von jeder
 
 vorgefallenen erheblichen Personenbeschädigung, sowie von jeder erheblichen
-Sachenbeschädigung gegenüber Dritten, sofort der nach Artikel 4 des Bundesgesetzes vom 23. März 187746 betreffend die Arbeit in den Fabriken zuständig
+Sachenbeschädigung gegenüber Dritten, sofort der nach Artikel 4 des Bundesgesetzes vom 23. März 187750 betreffend die Arbeit in den Fabriken zuständig
 erklärten Lokalbehörde Anzeige zu machen.
+
+49
+50
+
+[AS 5 635, 11 490, 24 719 Art. 103 Abs. 1. AS 27 317 UeB I, 53 185 am Schluss, Art. 18
+Schl- und UeB zu den Tit. XXIV–XXXIII]. Heute: die Bestimmungen des OR (SR 220).
+[AS 3 241, 21 386. BS 8 3 Art. 95 Abs. 1]. Obschon das bestehende Bundesrecht keine
+der genannten Vorschrift entsprechende Bestimmung enthält, finden die Vorschriften
+dieses Art. 32 noch weiter Anwendung.
+
+11
+
+734.0
+
+Elektrische Anlagen
+
 2 Diese leitet über die Ursache und die Folgen der ihr bekannt gewordenen erheb-
 
 lichen Unfälle unverzüglich eine amtliche Untersuchung ein; in wichtigeren Fällen
 kann sie Sachverständige beiziehen. Sie gibt der kantonalen Regierung zu Handen
-des Departements vom Vorfall Kenntnis.47
+des Departements vom Vorfall Kenntnis.51
 Art. 33
 Die Einrede der höhern Gewalt im Sinne dieses Gesetzes kann nicht geltend gemacht
 werden bei Schädigungen, die durch Einrichtungen, welche den gemäss Artikel 3 zu
@@ -624,24 +679,6 @@ sich zum Betrieb der elektrischen Anlagen bedienen.
 2 Das Rückgriffsrecht auf diese Personen bleibt im Falle deren Verschuldens den
 
 haftpflichtigen Betriebsinhabern elektrischer Anlagen vorbehalten.
-
-46
-
-47
-
-[AS 3 241, 21 386. BS 8 3 Art. 95 Abs. 1]. Obschon das bestehende Bundesrecht keine
-der genannten Vorschrift entsprechende Bestimmung enthält, finden die Vorschriften
-dieses Art. 32 noch weiter Anwendung.
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-11
-
-734.0
-
-Energie
-
 Art. 35
 Wenn nachgewiesen werden kann, dass der Getötete oder Verletzte oder der an seinem Eigentum Geschädigte sich durch eine widerrechtliche Handlung oder mit wissentlicher Übertretung von bekannt gegebenen Schutzvorschriften, Warnungen
 u. dgl. mit der elektrischen Anlage in Berührung gebracht hat, so kann kein Schadenersatz im Sinne der Artikel 27 und 28 dieses Gesetzes gefordert werden, selbst wenn
@@ -649,7 +686,7 @@ der Unfall auch ohne Verschulden des Geschädigten eingetreten ist.
 Art. 36
 1 Für die Bemessung der Entschädigungen sind die Bestimmungen des Obligationen-
 
-rechtes48 massgebend.
+rechtes52 massgebend.
 2 Bei
 
 Personenbeschädigungen ist als Ersatz für den zukünftigen Unterhalt oder
@@ -663,9 +700,25 @@ Fall des nachfolgenden Todes oder einer Verschlimmerung als auch im Falle einer
 Verbesserung des Gesundheitszustandes des Verletzten eine spätere Berichtigung
 des Urteils vorbehalten. Ein bezügliches Begehren muss längstens innert Jahresfrist
 nach Ausfällung des Urteils gestellt werden.
+
+51
+
+52
+
+12
+
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Heute: die Bestimmungen des OR (SR 220).
+
+Elektrizitätsgesetz
+
+734.0
+
 Art. 37
 Die in diesem Gesetze erwähnten Schadenersatzansprüche für Personen und Sachen
-verjähren in zwei Jahren von dem Tage an, an welchem die Schädigung stattgefunden hat. Für die Unterbrechung der Verjährung gelten die Bestimmungen des Obligationenrechtes49.
+verjähren in zwei Jahren von dem Tage an, an welchem die Schädigung stattgefunden hat. Für die Unterbrechung der Verjährung gelten die Bestimmungen des Obligationenrechtes53.
 Art. 38
 Bei Streitigkeiten über solche Schadenersatzansprüche haben die Gerichte über die
 Wahrheit der tatsächlichen Behauptungen und über die Höhe des Schadenersatzes
@@ -674,75 +727,55 @@ ohne an die Beweisgrundsätze der einschlagenden Prozessgesetze gebunden zu sein
 Art. 39
 Reglemente, Publikationen oder spezielle Vereinbarungen, durch welche die Haftpflicht nach den Bestimmungen dieses Gesetzes zum voraus wegbedungen oder
 beschränkt wird, haben keine rechtliche Wirkung.
-
-48
-49
-
-12
-
-Heute: die Bestimmungen des OR (SR 220).
-Heute: die Bestimmungen des OR (SR 220).
-
-Elektrische Schwach- und Starkstromanlagen
-
-734.0
-
-Art. 4050
+Art. 4054
 Art. 41
 Die Haftpflichtbestimmungen des Abschnitts V finden keine Anwendung auf elektrische Hausinstallationen.
 
-VI. Enteignung51
-Art. 4252
-Art. 4353
+VI. Enteignung55
+Art. 4256
+Art. 4357
 1 Der Unternehmung, die um eine Plangenehmigung nachsucht, steht das Enteig-
 
 nungsrecht zu.
-2 Das Departement kann den Bezügern von elektrischer Energie das Enteignungs-
 
-recht erteilen.
-Art. 4454
-Das Enteignungsrecht kann für die Erstellung und Änderung von Einrichtungen zur
-Fortleitung und Verteilung elektrischer Energie und der für deren Betrieb notwendigen Schwachstromanlagen im Einzelfall geltend gemacht werden.
-Art. 4555
-1 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
-
-Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG56 durchgeführt. Es werden nur
-angemeldete Forderungen behandelt.
-
-50
-51
-
-52
 53
-
 54
 55
 
 56
 
-Aufgehoben (Art. 128 des BG vom 13. Juni 1911 über die Krankenversicherung –
-BS 8 281).
+57
+
+Heute: die Bestimmungen des OR (SR 220).
+Aufgehoben durch Art. 128 des BG vom 13. Juni 1911 über die Krankenversicherung, mit
+Wirkung seit 1. April 1918 (BS 8 281).
 Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071 3124; BBl 1998 2591).
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-Fassung gemäss Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. Jan. 2008 (SR 734.7).
 Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-SR 711
 
 13
 
 734.0
 
-Energie
+Elektrische Anlagen
 
+2 Das Departement kann den Bezügern von elektrischer Energie das Enteignungs-
+
+recht erteilen.
+Art. 4458
+Das Enteignungsrecht kann für die Erstellung und Änderung von Einrichtungen zur
+Fortleitung und Verteilung elektrischer Energie und der für deren Betrieb notwendigen Schwachstromanlagen im Einzelfall geltend gemacht werden.
+Art. 4559
+1 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
+
+Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG60 durchgeführt. Es werden nur
+angemeldete Forderungen behandelt.
 2 Die Genehmigungsbehörde übermittelt dem Präsidenten der Schätzungskommis-
 
 sion die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die
@@ -752,17 +785,48 @@ angemeldeten Forderungen.
 Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird
 vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende
 Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
-Art. 46–5057
-Art. 51–5258
-Art. 5359
-Art. 53bis 60
-Art. 5461
+Art. 46–5061
+Art. 51–5262
+Art. 5363
+
+58
+59
+
+60
+61
+
+62
+63
+
+14
+
+Fassung gemäss Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in
+Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Aufgehoben durch Art. 121 Bst. c des Enteignungsgesetzes vom 20. Juni 1930, mit
+Wirkung seit 1. Jan. 1932 (AS 47 689; BBl 1926 II 1).
+Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+Elektrizitätsgesetz
+
+734.0
+
+Art. 53bis 64
+Art. 5465
 
 VII. Strafbestimmungen
-Art. 5562
+Art. 5566
 1 Mit Busse bis zu 100 000 Franken wird bestraft, sofern nicht nach dem Straf-
 
-gesetzbuch63 eine schwerere Strafe verwirkt ist, wer vorsätzlich:
+gesetzbuch67 eine schwerere Strafe verwirkt ist, wer vorsätzlich:
 a.
 
 eine elektrische Anlage, für welche die Vorlagepflicht besteht, zu erstellen
@@ -775,41 +839,12 @@ eine elektrische Anlage, die auf Weisung der zuständigen Kontrollstelle wegen g
 Betrieb setzt oder setzen lässt.
 
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
-
-57
-58
-59
-60
-
-61
-62
-63
-
-14
-
-Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071 3124; BBl 1998 2591).
-Aufgehoben durch Art. 121 Bst. c des Enteignungsgesetzes (SR 711).
-Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071 3124; BBl 1998 2591).
-Eingefügt durch Art. 121 Bst. e des Enteignungsgesetzes (SR 711). Aufgehoben durch
-Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von
-Entscheidverfahren (AS 1999 3071 3124; BBl 1998 2591).
-Aufgehoben durch Art. 121 Bst. f des Enteignungsgesetzes (SR 711).
-Aufgehoben (Art. 398 Abs. 2 Bst. e StGB - BS 3 203). Fassung gemäss Anhang Ziff. 1
-des Stromversorgungsgesetzes vom 23. März 2007, in Kraft seit 1. Jan. 2008 (SR 734.7).
-SR 311.0
-
-Elektrische Schwach- und Starkstromanlagen
-
-734.0
-
 3 Der
 
 Bundesrat kann Widerhandlungen gegen Ausführungsvorschriften, durch
 welche bestimmte Tätigkeiten bewilligungspflichtig erklärt werden, mit den gleichen
 Strafen bedrohen.
-Art. 5664
+Art. 5668
 
 1 Wer trotz Mahnung und Hinweis auf die Strafdrohung dieses Artikels einer Vor-
 
@@ -818,88 +853,111 @@ einer solchen Vorschrift getroffenen amtlichen Verfügung nicht nachkommt, wird
 mit Ordnungsbusse bis zu 5000 Franken bestraft.
 2 Vorbehalten bleibt die Überweisung an den Strafrichter auf Grund von Artikel 285
 
-oder 286 des Strafgesetzbuches65.
-Art. 5766
-1 Das Bundesgesetz vom 22. März 197467 über das Verwaltungsstrafrecht findet
-
-Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist unter Vorbehalt der Absätze 2 und 3 das Bundesamt für Energie68.
-2 Das Departement kann die Untersuchung und in Abstufungen auch die Beurteilung
-
-von Widerhandlungen dem Inspektorat übertragen.69
-3 Wird beim Bau oder Betrieb von Eisenbahnen oder andern öffentlichen konzessio-
-
-nierten Transportunternehmen eine in den Aufsichtsbereich der Eisenbahnaufsichtsbehörde fallende Widerhandlung im Sinne von Artikel 55 oder 56 begangen, so wird
-die Strafverfolgung auf Anzeige dieser Behörde eingeleitet. Die Zuständigkeit zur
-Strafverfolgung und das Verfahren richten sich nach Artikel 88 Absatz 4 des Eisenbahngesetzes vom 20. Dezember 195770.
-Art. 58–5971
+oder 286 des Strafgesetzbuches69.
 
 64
+
 65
 66
 67
 68
 69
 
-70
-71
-
-Aufgehoben (Art. 398 Abs. 2 Bst. e StGB - BS 3 203). Fassung gemäss Ziff. 12 des
-Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Eingefügt durch Art. 121 Bst. e des Enteignungsgesetzes vom 20. Juni 1930 (AS 47 689;
+BBl 1926 II 1). Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000
+(AS 1999 3071; BBl 1998 2591).
+Aufgehoben durch Art. 121 Bst. f des Enteignungsgesetzes vom 20. Juni 1930, mit Wirkung seit 1. Jan. 1932 (AS 47 689; BBl 1926 II 1).
+Fassung gemäss Anhang Ziff. 1 des Stromversorgungsgesetzes vom 23. März 2007, in
+Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
 SR 311.0
-Aufgehoben (Art. 398 Abs. 2 Bst. e StGB - BS 3 203). Fassung gemäss Ziff. 12 des
-Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 742.101
-Aufgehoben (Art. 398 Abs. 2 Bst. e StGB - BS 3 203). Siehe heute Art. 146 StGB
-(SR 311.0).
+Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+SR 311.0
 
 15
 
 734.0
 
-Energie
+Elektrische Anlagen
 
-Art. 6072
+Art. 5770
+1 Das Bundesgesetz vom 22. März 197471 über das Verwaltungsstrafrecht findet
+
+Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist unter Vorbehalt der Absätze 2 und 3 das Bundesamt für Energie72.
+2 Das Departement kann die Untersuchung und in Abstufungen auch die Beurteilung
+
+von Widerhandlungen dem Inspektorat übertragen.73
+3 Wird beim Bau oder Betrieb von Eisenbahnen oder andern öffentlichen konzessio-
+
+nierten Transportunternehmen eine in den Aufsichtsbereich der Eisenbahnaufsichtsbehörde fallende Widerhandlung im Sinne von Artikel 55 oder 56 begangen, so wird
+die Strafverfolgung auf Anzeige dieser Behörde eingeleitet. Die Zuständigkeit zur
+Strafverfolgung und das Verfahren richten sich nach Artikel 88 Absatz 4 des Eisenbahngesetzes vom 20. Dezember 195774.
+Art. 58–5975
+Art. 6076
 
 VIII. Schlussbestimmungen
 Art. 61
-Das Bundesgesetz vom 26. Juni 188973 betreffend die Erstellung von Telegraphenund Telephonlinien und der Artikel 66 des Bundesstrafrechtes der Schweizerischen
-Eidgenossenschaft vom 4. Februar 185374 werden mit dem Inkrafttreten des gegenwärtigen Gesetzes aufgehoben.
-Art. 6275
-Art. 6376
+Das Bundesgesetz vom 26. Juni 188977 betreffend die Erstellung von Telegraphenund Telephonlinien und der Artikel 66 des Bundesstrafrechtes der Schweizerischen
+Eidgenossenschaft vom 4. Februar 185378 werden mit dem Inkrafttreten des gegenwärtigen Gesetzes aufgehoben.
+Art. 6279
+
+70
+71
+72
+73
+
+74
+75
+76
+77
+78
+79
+
+16
+
+Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+SR 313.0
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 742.101
+Aufgehoben (Art. 398 Abs. 2 Bst. e StGB – BS 3 203). Siehe heute Art. 146 StGB
+(SR 311.0).
+Aufgehoben durch Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[AS 11 251]
+[AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6, 50 685 Art. 342 Abs. 2
+Ziff. 3. AS 54 757 Art. 398 Abs. 2 Bst. a]
+Aufgehoben durch Ziff. II 30 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+
+Elektrizitätsgesetz
+
+734.0
+
+Art. 6380
 1 Gesuche, die bei Inkrafttreten der Änderung vom 18. Juni 1999 dieses Gesetzes
 
 hängig sind, werden nach neuem Verfahrensrecht beurteilt. Bei Enteignungen ist
 nötigenfalls das Einspracheverfahren nachzuholen.
 2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
-Datum des Inkrafttretens: 1. Februar 190377
-Art. 19: 17. Oktober 190278
+Datum des Inkrafttretens:81 1. Februar 1903
+Art. 19: 17. Oktober 1902
 
-72
-73
-74
-75
-76
+80
 
-77
-78
+81
 
-16
-
-Aufgehoben durch Ziff. 12 des Anhangs zum VStrR (SR 313.0).
-[AS 11 251]
-[AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6, 50 685 Art. 342 Abs. 2
-Ziff. 3. AS 54 757 Art. 398 Abs. 2 Bst. a]
-Aufgehoben durch Ziff. II 30 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-BRB vom 17. Okt. 1902 (AS 19 278)
-BRB vom 17. Okt. 1902 (AS 19 278)
+BRB vom 17. Okt. 1902
+
+17
+
+734.0
+
+18
+
+Elektrische Anlagen
