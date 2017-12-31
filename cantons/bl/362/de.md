@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2015-03-16"
-source: "https://www.lexfind.ch/tolv/9627/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/9630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung (EG KVG)
-Vom 25. März 1996 (Stand 16. März 2015)
-
+Vom 25. März 1996 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Allgemeine Bestimmungen
@@ -64,7 +63,7 @@ GS 32.474
 
 …
 
-2 bis Zahlungsverzug der Versicherten *
+2bis Zahlungsverzug der Versicherten *
 § 6*
 Zahlungsverzug der Versicherten
 1
@@ -114,10 +113,9 @@ GS 32.474
 
 362
 
-2
-
 Der Regierungsrat beschliesst den Beitritt und legt den Beitrag an den Betrieb
 dieser Institution abschliessend fest.
+2
 
 4 Prämienverbilligung
 § 8*
@@ -127,7 +125,7 @@ Obligatorisch Krankenpflegeversicherte mit unteren und mittleren Einkommen
 haben Anspruch auf Prämienverbilligung.
 1bis
 Junge Erwachsene bis 25 Jahre haben keinen Anspruch auf Prämienverbilligung, wenn ihre Eltern in günstigen wirtschaftlichen Verhältnissen leben und
-wenn für sie eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen1) ausgerichtet wird. Dies gilt nicht für Personen, die verheiratet sind
+wenn für sie eine Ausbildungszulage nach dem Bundesgesetz über die Famili enzulagen1) ausgerichtet wird. Dies gilt nicht für Personen, die verheiratet sind
 oder in eingetragener Partnerschaft leben oder denen bei der Staatssteuer ein
 Kinderabzug gewährt wird oder die Sozialhilfe beziehen. *
 2
@@ -272,7 +270,7 @@ Die im Kanton Basel-Landschaft tätigen Krankenversicherer erteilen der Ausgleic
 KVG einer Person mit Anspruch auf Prämienverbilligung.
 2
 Die im Kanton Basel-Landschaft tätigen Krankenversicherer melden der Ausgleichskasse auf Anfrage den gesamten Versichertenbestand nach KVG für
-den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung1).
+den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung 1).
 1) SR 832.102.2
 
 * Änderungstabellen am Schluss des Erlasses
@@ -282,10 +280,11 @@ GS 32.474
 362
 
 6
-3
 
 Die Ausgleichskasse meldet einem im Kanton Basel-Landschaft tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem
 Krankenversicherer nach KVG versicherten Personen für den Abgleich der Datenbestände.
+3
+
 § 12c * Mitwirkung der kantonalen Steuerverwaltung
 1
 Die kantonale Steuerverwaltung stellt der Ausgleichskasse kostenlos die für
@@ -334,8 +333,9 @@ GS 32.474
 5 Finanzierung von Pflegeleistungen *
 § 15a * Finanzierung von Pflegeleistungen durch die Gemeinde
 1
-Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Wohngemeinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des
-Anteils der versicherten Person.
+Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Niederlassungsgemeinde die Differenz zwischen den anrechenbaren Kosten der
+Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung
+abzüglich des Anteils der versicherten Person. *
 2
 Die Beiträge der Gemeinde werden an den Leistungserbringer ausgerichtet
 und können pauschaliert werden.
@@ -346,15 +346,40 @@ stationäre Pflegeleistungen, welche zur Deckung des Bedarfs der Bevölkerung
 erforderlich sind.
 2
 Die Gemeinde finanziert die Pflegeleistungen von:
-a.
-Spitex-Organisationen und Pflegefachpersonen, mit welchen die Gemeinde eine Leistungsvereinbarung abgeschlossen hat oder die im Einzelfall
-mit Einwilligung der Gemeinde beigezogen wurden;
+a. * Spitex-Organisationen mit Betriebsbewilligung und Pflegefachpersonen
+mit Bewilligung zur selbständigen Berufsausübung des Kantons;
+a.bis * Spitex-Organisationen und Pflegefachpersonen mit Bewilligung eines
+anderen Kantons, wenn sich die versicherte Person vorübergehend dort
+aufhält;
 b.
 Pflegeheimen und Spitälern, die auf der Pflegeheimliste des Kantons aufgeführt sind;
 c.
 anderen Pflegeheimen und Spitälern, jedoch höchstens mit demjenigen
 Betrag, den die Gemeinde bei einem Aufenthalt in einem Pflegeheim oder
 Spital, welches auf der Pflegeheimliste des Kantons aufgeführt ist, ausrichten würde.
+3
+Bei Personen, die in Heimen leben, welche über eine Anerkennung nach dem
+Behindertenhilfegesetz verfügen, werden die Beiträge nach § 15a durch den
+Kanton übernommen. *
+§ 15bbis * Pflegerischer Mehrbedarf
+1
+Übersteigt der Pflegebedarf einer Bewohnerin oder eines Bewohners eines
+Pflegeheims in medizinisch begründeten Einzelfällen denjenigen der höchsten
+Pflegestufe, wird der Mehrbedarf durch den Kanton abgegolten.
+2
+Der Pflegebedarf ist vorgängig durch die zuständige Direktion überprüfen zu
+lassen.
+3
+Der Regierungsrat regelt die Einzelheiten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+8
+
+362
+
 § 15c * Anrechenbare Normkosten der Pflegeleistungen
 1
 Der Regierungsrat legt periodisch, mindestens alle 4 Jahre, nach Anhörung
@@ -366,15 +391,6 @@ welche die obligatorische Krankenpflegeversicherung nach der Bundesgesetzgebung 
 3
 Die zuständige Direktion kann zum Zweck der Ermittlung der anrechenbaren
 Normkosten bei den Leistungserbringern Daten erheben und Betriebsvergleiche durchführen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-362
-
-8
-
 § 15d * Kostenanteil der versicherten Person
 1
 Der Kostenanteil der versicherten Person entspricht
@@ -405,29 +421,6 @@ Akut- und Übergangspflege sicher und übernimmt die daraus entstehenden
 Kosten anteilmässig nach der Krankenversicherungsgesetzgebung. Er kann
 mit entsprechenden Leistungserbringern Leistungsvereinbarungen abschliessen.
 
-6 Übergangs- und Schlussbestimmungen
-§ 16
-Änderung bisherigen Rechts
-1
-Die Verwaltungsprozessordnung vom 16. Dezember 1993 1) wird wie folgt geändert: ...2)
-2
-Das Spitalgesetz vom 24. Juni 19763) wird wie folgt geändert: ...4)
-3
-Das Schulgesetz vom 26. April 19795) wird wie folgt geändert: ...6)
-1)
-2)
-3)
-4)
-5)
-6)
-
-GS 31.847, SGS 271
-GS 32.477
-GS 26.187, SGS 930
-GS 32.477
-GS 27.169, SGS 640
-GS 32.478
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -435,7 +428,16 @@ GS 32.474
 362
 
 9
+6 Übergangs- und Schlussbestimmungen
 
+§ 16
+Änderung bisherigen Rechts
+1
+Die Verwaltungsprozessordnung vom 16. Dezember 1993 1) wird wie folgt geändert: ...2)
+2
+Das Spitalgesetz vom 24. Juni 19763) wird wie folgt geändert: ... 4)
+3
+Das Schulgesetz vom 26. April 19795) wird wie folgt geändert: ... 6)
 § 17
 Aufhebung bisherigen Rechts
 1
@@ -461,9 +463,25 @@ Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 19849).
 
-7) GS 30.160, SGS 362
-8) GS 30.166, SGS 362.1
-9) GS 29.276, SGS 100
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+GS 31.847, SGS 271
+GS 32.477
+GS 26.187, SGS 930
+GS 32.477
+GS 27.169, SGS 640
+GS 32.478
+GS 30.160, SGS 362
+GS 30.166, SGS 362.1
+GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1031,6 +1049,66 @@ Inhalt geändert
 
 GS 2015.016
 
+16.11.2017
+
+01.01.2018
+
+§ 15a Abs. 1
+
+geändert
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+§ 15b Abs. 2, lit. a.
+
+geändert
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+§ 15b Abs. 2, lit. a.bis
+
+eingefügt
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+§ 15b Abs. 3
+
+eingefügt
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+§ 15bbis
+
+eingefügt
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -1517,6 +1595,16 @@ eingefügt
 
 GS 37.481
 
+§ 15a Abs. 1
+
+16.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2018.005
+
 § 15b
 
 09.12.2010
@@ -1526,6 +1614,46 @@ GS 37.481
 eingefügt
 
 GS 37.481
+
+§ 15b Abs. 2, lit. a.
+
+16.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2018.005
+
+§ 15b Abs. 2, lit. a.bis
+
+16.11.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2018.005
+
+§ 15b Abs. 3
+
+16.11.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2018.005
+
+§ 15bbis
+
+16.11.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2018.005
 
 § 15c
 
@@ -1597,6 +1725,16 @@ Inhalt geändert
 
 GS 2015.016
 
+Anhang 1
+
+16.11.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2018.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -1630,6 +1768,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.11.2017
+
+2018.005
+
+01.01.2018
+
+LRV 2017-139
 
 23.10.2014
 
