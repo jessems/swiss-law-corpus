@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Bundesgesetz vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG)"
 short: "SpoFöG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20130101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 415.0
 
 (Sportförderungsgesetz, SpoFöG)
-vom 17. Juni 2011 (Stand am 1. Januar 2013)
+vom 17. Juni 2011 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 68 der Bundesverfassung1,
@@ -73,7 +73,9 @@ Zusammenarbeit mit Kantonen, Gemeinden und Privaten
 1 Der Bund arbeitet mit Kantonen und Gemeinden zusammen. Er berücksichtigt
 
 deren Massnahmen zur Förderung von Sport und Bewegung.
+2 Er fördert die Privatinitiative und arbeitet insbesondere mit den schweizerischen
 
+Sportverbänden zusammen.
 AS 2012 3953
 1
 SR 101
@@ -85,10 +87,6 @@ BBl 2009 8189
 415.0
 
 Sport und Bewegung
-
-2 Er fördert die Privatinitiative und arbeitet insbesondere mit den schweizerischen
-
-Sportverbänden zusammen.
 
 2. Kapitel: Unterstützung von Programmen und Projekten
 1. Abschnitt: Allgemeine Sport- und Bewegungsförderung
@@ -309,10 +307,9 @@ b.
 
 Er unterstützt die Aus- und Weiterbildung von Trainerinnen und Trainern.
 
-c.
-
-Er schafft für Spitzensportlerinnen und –sportler die Möglichkeit, den Militär- und den Zivilschutzdienst für die Leistungsentwicklung zu nutzen.
-
+c.3 Er schafft für Spitzensportlerinnen und -sportler sowie für Angehörige der
+Armee oder des Zivilschutzes, die als Trainerinnen und Trainer, Betreuerinnen und Betreuer oder Funktionärinnen und Funktionäre zugunsten von
+Spitzensportlerinnen und -sportlern eingesetzt werden, die Möglichkeit, obligatorischen und freiwilligen Militär- oder Schutzdienst für die Leistungsentwicklung und Wettkämpfe der Spitzensportlerinnen und -sportler zu nutzen.
 3 Er kann Angebote fördern, die es ermöglichen, Sport und Ausbildung zu verein-
 
 baren.
@@ -328,6 +325,11 @@ angemessen an den Kosten beteiligen.
 
 sen fördern und koordinieren. Er arbeitet dabei mit den betroffenen Kantonen und
 Gemeinden sowie mit den organisierenden Sportverbänden zusammen.
+
+3
+
+Fassung gemäss Anhang Ziff. 6 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
 
 5
 
@@ -386,15 +388,16 @@ nimmt die weiteren Abklärungen vor und trifft die erforderlichen Massnahmen.
 4 Die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle kann unab-
 
 hängig von einem allfälligen Strafverfahren die Einziehung und Vernichtung von
-Dopingmitteln oder von Gegenständen, die der unmittelbaren Entwicklung und
-Anwendung von Dopingmethoden dienen, verfügen.
+
 6
 
 Sportförderungsgesetz
 
-Art. 21
-
 415.0
+
+Dopingmitteln oder von Gegenständen, die der unmittelbaren Entwicklung und
+Anwendung von Dopingmethoden dienen, verfügen.
+Art. 21
 
 Dopingkontrollen
 
@@ -467,17 +470,16 @@ d.
 
 durch gewerbsmässiges Handeln einen grossen Umsatz oder einen erheblichen Gewinn erzielt.
 
-4 Erfolgen
-
-Herstellung, Erwerb, Einfuhr, Ausfuhr, Durchfuhr oder Besitz ausschliesslich zum Zweck des eigenen Konsums, so bleibt die Täterin oder der Täter
-straflos.
-
 7
 
 415.0
 
 Sport und Bewegung
 
+4 Erfolgen
+
+Herstellung, Erwerb, Einfuhr, Ausfuhr, Durchfuhr oder Besitz ausschliesslich zum Zweck des eigenen Konsums, so bleibt die Täterin oder der Täter
+straflos.
 Art. 23
 
 Strafverfolgung
@@ -493,7 +495,7 @@ zuständigen Strafverfolgungsbehörden und leitet sämtliche Unterlagen an diese
 weiter.
 3 Der nach Artikel 19 für Massnahmen gegen Doping zuständigen Stelle stehen im
 
-Sinne von Artikel 104 Absatz 2 der Strafprozessordnung3 die folgenden Parteirechte
+Sinne von Artikel 104 Absatz 2 der Strafprozessordnung4 die folgenden Parteirechte
 zu:
 a.
 
@@ -537,12 +539,7 @@ zur Meldung von Resultaten von Dopingkontrollen an die zuständige ausländische
 
 2 In den Fällen nach Absatz 1 Buchstabe a dürfen nur die für die Beurteilung der
 
-Anträge und Bewilligungen notwendigen Daten weitergegeben werden. Die Weitergabe bedarf der ausdrücklichen Einwilligung der betroffenen Sportlerin oder des
-betroffenen Sportlers.
-3 In den Fällen nach Absatz 1 Buchstabe b dürfen nur die folgenden Daten weiterge-
-
-geben werden:
-3
+Anträge und Bewilligungen notwendigen Daten weitergegeben werden. Die Weiter4
 
 8
 
@@ -552,6 +549,11 @@ Sportförderungsgesetz
 
 415.0
 
+gabe bedarf der ausdrücklichen Einwilligung der betroffenen Sportlerin oder des
+betroffenen Sportlers.
+3 In den Fällen nach Absatz 1 Buchstabe b dürfen nur die folgenden Daten weiterge-
+
+geben werden:
 a.
 
 Personalien;
@@ -578,7 +580,7 @@ BASPO
 erwachsen, soweit nicht andere Bundesstellen damit befasst sind.
 2 Es ist verantwortlich für die Informationssysteme nach dem Bundesgesetz vom
 
-17. Juni 20114 über die Informationssysteme des Bundes im Bereich Sport.
+17. Juni 20115 über die Informationssysteme des Bundes im Bereich Sport.
 3 Es führt die Eidgenössische Hochschule für Sport sowie je ein Kurs- und Ausbil-
 
 dungszentrum in Magglingen und in Tenero.
@@ -600,6 +602,18 @@ Finanzierung von Programmen und Projekten
 1 Der Bund kann für die Bestellung und Finanzierung von Mehrjahresprogrammen
 
 und Projekten Leistungsaufträge abschliessen.
+
+5
+
+[AS 2012 4639. AS 2016 3541 Art. 37]. Siehe heute: das BG vom 19. Juni 2015 (SR
+415.1).
+
+9
+
+415.0
+
+Sport und Bewegung
+
 2 Sofern dieses Gesetz nichts anderes vorsieht, beteiligen sich Kantone und Private
 
 angemessen an der Finanzierung. Der Bund strebt partnerschaftliche Lösungen an.
@@ -608,16 +622,7 @@ angemessen an der Finanzierung. Der Bund strebt partnerschaftliche Lösungen an.
 mehrere Jahre mit einfachem Bundesbeschluss.
 4 Der Bund gewährt Finanzhilfen im Rahmen der bewilligten Kredite.
 
-4
-
-SR 415.1
-
-9
-
-415.0
 Art. 29
-
-Sport und Bewegung
 
 Gewerbliche Leistungen
 
@@ -686,7 +691,11 @@ c.
 
 legt die Voraussetzungen für den Materialverleih fest und regelt die Kostenbeteiligung;
 
+Sportförderungsgesetz
+
 d.
+
+415.0
 
 legt die Studiengänge und die Studien- und Prüfungsgebühren an der Eidgenössischen Hochschule für Sport fest;
 
@@ -698,11 +707,7 @@ f.
 
 entscheidet über die Gewährung von Bundesbeiträgen für sportwissenschaftliche Forschungsvorhaben.
 
-Sportförderungsgesetz
-
 Art. 32
-
-415.0
 
 Verweigerung oder Rückforderung von Finanzhilfen
 
@@ -732,7 +737,7 @@ nachkommen.
 Organisationen können von der weiteren Förderung ausgeschlossen
 
 werden.
-3 Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 19905 sind in Fällen
+3 Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 19906 sind in Fällen
 
 nach Absatz 1 Buchstabe c nicht anwendbar.
 
@@ -741,23 +746,33 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 19726 über die Förderung von Turnen und Sport
+Das Bundesgesetz vom 17. März 19727 über die Förderung von Turnen und Sport
 wird aufgehoben.
 Art. 34
 
 Änderung bisherigen Rechts
 
-…7
+…8
 Art. 35
 
 Übergangsbestimmungen
 
 Bis zum Inkrafttreten der Gesetzgebung über die Förderung der Hochschulen und
 die Koordination im schweizerischen Hochschulbereich gelten für die Eidgenössische Hochschule für Sport folgende Bestimmungen:
-
-5
 6
 7
+8
+
+SR 616.1
+[AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 Ziff. V 2, 2001 2790 Anhang
+Ziff. 1, 2007 5779 Ziff. II 6]
+Die Änderungen können unter AS 2012 3953 konsultiert werden.
+
+11
+
+415.0
+
+Sport und Bewegung
 
 a.
 
@@ -768,23 +783,15 @@ b.
 Das VBS ist zuständig für die Akkreditierung der Studiengänge; es kann
 Richtlinien erlassen.
 
-SR 616.1
-[AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 Ziff. V 2, 2001 2790 Anhang
-Ziff. 1, 2007 5779 Ziff. II 6]
-Die Änderungen können unter AS 2012 3953 konsultiert werden.
-
-11
-
-415.0
 Art. 36
 
-Sport und Bewegung
+Koordination von Artikel 367 Absatz 2quinquies StGB mit der
+Änderung vom 19. März 2010 des Militärgesetzes
 
-Koordination von Artikel 367 Absatz 2quinquies des Strafgesetzbuchs
-mit der Änderung vom 19. März 2010 des Militärgesetzes
-
-Unabhängig davon, ob die Änderung vom 19. März 20108 des Militärgesetzes vom
-3. Februar 19959 oder die vorliegende Änderung zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2quinquies StGB10 zu Artikel 367 Absatz 2sexies StGB.
+Unabhängig davon, ob die Änderung vom 19. März 20109 des Militärgesetzes vom
+3. Februar 199510 oder die vorliegende Änderung zuerst in Kraft tritt, wird mit
+Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2quinquies des Strafgesetzbuchs (StGB)11 zu Artikel 367
+Absatz 2sexies StGB.
 Art. 37
 
 Referendum und Inkrafttreten
@@ -792,12 +799,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 201211
+Datum des Inkrafttretens: 1. Oktober 201212
 
-8
 9
 10
 11
+12
 
 12
 
