@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171201-de-pdf-a.pdf"
+version: "2018-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Dezember 2017)
+vom 18. November 2015 (Stand am 4. Januar 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -39,7 +39,6 @@ Zusätzliche Gesundheitsgarantien
 1 Für die Einfuhr sind die folgenden zusätzlichen Gesundheitsgarantien zu erbrin-
 
 gen:
-
 a.
 
 für Tiere der Rindergattung: eine Garantie, dass die Tiere frei von Infektiöser boviner Rhinotracheitis und Infektiöser pustulöser Vulvovaginitis
@@ -59,9 +58,6 @@ d.
 für Bruteier von Tieren nach Buchstabe c: eine Garantie, dass diese aus Herden stammen, deren Tiere:
 1. nicht geimpft worden sind,
 2. mit einem inaktivierten Impfstoff geimpft worden sind, oder
-3. mindestens 30 Tage vor der Gewinnung der Bruteier geimpft worden
-sind, falls die Impfung mit einem lebenden Impfstoff vorgenommen
-wurde.
 
 AS 2015 5251
 1
@@ -70,8 +66,13 @@ SR 916.443.10
 1
 
 916.443.106
+3.
 
 Landwirtschaftliche Produktion
+
+mindestens 30 Tage vor der Gewinnung der Bruteier geimpft worden
+sind, falls die Impfung mit einem lebenden Impfstoff vorgenommen
+wurde.
 
 2 Die Gesundheitsgarantien nach Absatz 1 Buchstaben a und b werden nur aner-
 
@@ -261,8 +262,8 @@ vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2
 vom 24. März 2017 (AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265), vom
 30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017
 (AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 17. Okt. 2017
-(AS 2017 5247), vom 28. Nov. 2017 (AS 2017 6511) und vom 27. Nov. 2017, in Kraft
-seit 1. Dez. 2017 (AS 2017 6507).
+(AS 2017 5247), vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017
+(AS 2017 6507) und vom 29. Dez. 2017, in Kraft seit 4. Jan. 2018 (AS 2018 1).
 
 4
 
@@ -548,7 +549,7 @@ Nr. 2073/2005
 Verordnung (EG) Nr. 2073/2005 der Kommission vom 15. November
 2005 über mikrobiologische Kriterien für Lebensmittel, ABl. L 338
 vom 22.12.2005, S. 1; zuletzt geändert durch Verordnung (EU)
-2015/2285, ABl. L 323 vom 9.12.2015, S. 2.
+2017/1495, ABl. L 218 vom 24.8.2017, S. 1.
 
 34. Verordnung (EG)
 Nr. 2074/2005
@@ -635,7 +636,8 @@ Entscheidung 2007/25/EG der Kommission vom 22. Dezember 2006
 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch
 pathogene Aviäre Influenza und zur Regelung der Verbringung von
 Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
-werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/2225, ABl. L 316 vom 2.12.2015, S. 14.
+werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/2410, ABl. L 342 vom 21.12.2017,
+S. 13.
 
 42. Entscheidung
 2007/82/EG
@@ -940,7 +942,7 @@ Nr. 743/2013
 Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom
 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die Einfuhr von
 zum menschlichen Verzehr bestimmten Muscheln aus der Türkei,
-ABl. L 205 vom 1.8.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2017/129, ABl. L 21 vom 25.01.2017, S. 99.
+ABl. L 205 vom 1.8.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2017/2369, ABl. L 337 vom 19.12.2017, S. 26.
 
 12
 
@@ -1229,17 +1231,17 @@ ex Kapitel 2
 
 1602
 
-Fleisch und geniessbare SchlachtnebenAlle ausser Froschschenkel
-produkte
+Alle ausser Froschschenkel
+Fleisch und geniessbare Schlachtnebenprodukte
 Milch und Molkereiprodukte
 Alle
 Därme, Blasen und Mägen von anderen
 Alle
 Tieren als Fischen
+Schweinefett, einschliesslich SchweineAlle
+schmalz, und Geflügelfett
 Alle
-Schweinefett, einschliesslich Schweineschmalz, und Geflügelfett
 Fette von Tieren der Rinder-, Schaf- oder
-Alle
 Ziegengattung
 Alle
 Schmalzstearin, Schmalzöl, Oleostearin,
@@ -1247,12 +1249,12 @@ Oleomargarin und Talgöl
 Andere tierische Fette und Öle und ihre
 Alle
 Fraktionen
-Würste und ähnliche Erzeugnisse aus
 Alle
+Würste und ähnliche Erzeugnisse aus
 Fleisch, Schlachtnebenprodukten oder Blut;
 Nahrungsmittelzubereitungen auf der Grundlage dieser Erzeugnisse
-Alle
 Andere Zubereitungen und Konserven aus
+Alle
 Fleisch, Schlachtnebenprodukten oder Blut
 Lactose und Lactosesirup
 Alle
@@ -1269,13 +1271,14 @@ Alle
 
 Geltungsbereich
 
-Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
-Zubereitungen
-Teigwaren wie Spaghetti, Makkaroni, NuNur Fleisch, Fleischerzeugdeln, Lasagne, Gnocchi, Ravioli oder Cannel- nisse, Milch oder Milchloni; Couscous
-produkte enthaltende
-Zubereitungen
 Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
 Malzextrakt
+
+Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
+Zubereitungen
+Nur Fleisch, FleischerzeugTeigwaren wie Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi, Ravioli oder Cannel- nisse, Milch oder Milchprodukte enthaltende
+loni; Couscous
+Zubereitungen
 
 Fassung gemäss Ziff. I der V des BVET vom 9. Mai 2017, in Kraft seit 1. Juni 2017
 (AS 2017 3215).
@@ -1294,23 +1297,23 @@ Bezeichnung
 Brot und andere gewöhnliche Backwaren,
 Nur Fleisch, FleischerzeugKuchen, Biscuits und andere Backwaren;
 nisse, Milch oder MilchHostien, leere Oblatenkapseln der für Arznei- produkte enthaltende
-waren verwendeten Art, SiegelZubereitungen
-oblaten, getrocknete Teigblätter aus Mehl
+Zubereitungen
+waren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl
 oder Stärke und ähnliche Waren
 Gemüse, in anderer Weise als mit Essig
-Nur Fleisch, Fleischerzeugoder Essigsäure zubereitet oder haltbar genisse, Milch oder Milchmacht
-produkte enthaltende
+Nur Fleisch, Fleischerzeugoder Essigsäure zubereitet oder haltbar genisse, Milch oder Milchprodukte enthaltende
+macht
 Zubereitungen
-Zubereitungen zum Herstellen von Gewürz- Nur Fleisch, Fleischerzeugsaucen und zubereitete Gewürzsaucen; zunisse, Milch oder Milchsammengesetzte Würzmittel
-produkte enthaltende
+Zubereitungen zum Herstellen von Gewürz- Nur Fleisch, Fleischerzeugsaucen und zubereitete Gewürzsaucen; zunisse, Milch oder Milchprodukte enthaltende
+sammengesetzte Würzmittel
 Zubereitungen
-Zubereitungen zum Herstellen von Suppen
-Nur Fleisch, Fleischerzeugoder Brühen; zubereitete Suppen oder Brünisse, Milch oder Milchhen; zusammengesetzte homogenisierte
-produkte enthaltende
+Nur Fleisch, FleischerzeugZubereitungen zum Herstellen von Suppen
+nisse, Milch oder Milchoder Brühen; zubereitete Suppen oder Brüprodukte enthaltende
+hen; zusammengesetzte homogenisierte
 Nahrungsmittelzubereitungen
 Zubereitungen
-Nur Fleisch, FleischerzeugSpeiseeis
-nisse, Milch oder Milchprodukte enthaltende
+Speiseeis
+Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
 Zubereitungen
 Nahrungsmittelzubereitungen, anderweit
 Nur Fleisch, Fleischerzeugweder genannt noch inbegriffen
