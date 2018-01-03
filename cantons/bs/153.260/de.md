@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/3813/show_as_json"
+version: "2018-01-04"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/4779/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Information und den Datenschutz
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 9. Juni 2010 (Stand 1. Juli 2016)
+Vom 9. Juni 2010 (Stand 4. Januar 2018)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -188,6 +188,16 @@ beschliesst:
 
 <sup>3</sup> Bei der Beschaffung von besonderen Personendaten ist das öffentliche Organ verpflichtet, die betroffene Person über den Zweck der Bearbeitung zu informieren, soweit dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
 
+###### § 15a \* Personenidentifikationsnummer (Personen-ID)
+
+<sup>1</sup> Die Personen-ID ist eine nicht sprechende und unveränderliche Nummer, die eine Person eindeutig identifiziert.
+
+<sup>2</sup> Sie ist für den Austausch und die Verknüpfung von Personendaten zwischen und innerhalb von öffentlichen Organen gemäss § 3 Abs. 1 lit. a und b in systematischer Weise und ausschliesslich intern zu verwenden.
+
+<sup>3</sup> Eine Personen-ID wird einer natürlichen oder juristischen Person zugewiesen, die im Kanton Basel-Stadt Wohnsitz bzw. Sitz hat oder wenn dies für den Verkehr mit den öffentlichen Organen erforderlich ist. Die Zuweisung erfolgt durch eine zentrale Stelle.
+
+<sup>4</sup> Die zuständige Stelle legt Vorgaben für die korrekte Verwendung der Personen-ID fest und kontrolliert deren Einhaltung.
+
 ###### § 16 Vernichtung
 
 <sup>1</sup> Nicht mehr benötigte Personendaten, die von der gemäss Archivgesetz zuständigen Stelle als nicht archivwürdig beurteilt werden, sind vom öffentlichen Organ zu vernichten.
@@ -348,9 +358,12 @@ beschliesst:
 
 ###### § 30 Anonymisierung von Personendaten
 
-<sup>1</sup> Ist der Zugang zu den bei einem öffentlichen Organ vorhandenen Personendaten über Drittpersonen nicht schon nach § 29 ganz oder teilweise zu verweigern, so sind diese Personendaten vor der Zugangsgewährung zu anonymisieren.
+<sup>1</sup> Ist der Zugang zu den bei einem öffentlichen Organ vorhandenen Personendaten nicht schon nach § 29 ganz oder teilweise zu verweigern, so sind diese Personendaten vor der Zugangsgewährung zu anonymisieren. \*
 
-<sup>2</sup> Der Zugang zu nicht anonymisierten Personendaten über Drittpersonen richtet sich nach den Bestimmungen für die Bekanntgabe von Personendaten.
+<sup>2</sup> Ist eine Anonymisierung nicht bzw. nicht vollständig möglich, so darf das öffentliche Organ Zugang zu nicht anonymisierten Personendaten gewähren, wenn: \*
+
+- a) \* ein überwiegendes öffentliches Interesse am Zugang zu diesen Personendaten besteht oder
+- b) \* die Voraussetzungen für die Bekanntgabe von Personendaten nach diesem Gesetz (§§ 20 ff.) erfüllt sind.
 
 # VII. Verfahren auf Zugang zu Informationen
 
@@ -449,7 +462,7 @@ beschliesst:
 
 <sup>2</sup> Die oder der Beauftragte ist im Rahmen des vom Grossen Rat genehmigten Budgets für die Personalgeschäfte der weiteren Mitarbeitenden der Aufsichtsstelle und für personalrechtliche Massnahmen zuständig. Das Rechtsmittelverfahren richtet sich nach §§ 40ff. Personalgesetz.
 
-<sup>3</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung.
+<sup>3</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes[^3]. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung.
 
 <sup>4</sup> Verfügungen, welche Einreihungen betreffen, sowie die Ablehnung, ein Verfahren betr. Einreihung durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache beim Büro des Grossen Rates angefochten werden. Dieses entscheidet nach Anhörung der Begutachtungskommission.
 
@@ -533,33 +546,33 @@ beschliesst:
 
 # X. Änderung und Aufhebung bisherigen Rechts
 
-###### § 52 Änderung bisherigen Rechts[^3]
+###### § 52 Änderung bisherigen Rechts[^4]
 
 <sup>1</sup>
 
 1. Aufenthaltsgesetz
 
-Das Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz) vom 16. September 1998[^4] wird wie folgt geändert:
+Das Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz) vom 16. September 1998[^5] wird wie folgt geändert:
 
 2. Organisationsgesetz
 
-Das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976[^5] wird wie folgt geändert:
+Das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976[^6] wird wie folgt geändert:
 
 3. Archivgesetz
 
-Das Gesetz über das Archivwesen (Archivgesetz) vom 11. September 1996[^6] wird wie folgt geändert:
+Das Gesetz über das Archivwesen (Archivgesetz) vom 11. September 1996[^7] wird wie folgt geändert:
 
 4. Personalgesetz
 
-Das Personalgesetz vom 17. November 1999[^7] wird wie folgt geändert:
+Das Personalgesetz vom 17. November 1999[^8] wird wie folgt geändert:
 
 5. Steuergesetz
 
-Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000[^8] wird wie folgt geändert:
+Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000[^9] wird wie folgt geändert:
 
 6. Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt
 
-Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994[^9] wird wie folgt geändert:
+Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994[^10] wird wie folgt geändert:
 
 ###### § 53 Aufhebung bisherigen Rechts
 
@@ -575,7 +588,7 @@ Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für ein
 
 ###### § 55 Wirksamkeit
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^10]
+<sup>1</sup> Dieses Gesetz ist zu publizieren. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^11]
 
 KB 12.06.2010
 
@@ -591,6 +604,11 @@ KB 12.06.2010
 | 21.05.2014 | 01.07.2015 | § 10 Abs. 2 | aufgehoben | - |
 | 21.05.2014 | 01.07.2015 | § 22 Abs. 3 | aufgehoben | - |
 | 03.06.2015 | 01.07.2016 | § 18 Abs. 2, lit. c) | geändert | KB 06.06.2015 |
+| 08.11.2017 | 04.01.2018 | § 15a | eingefügt | KB 11.11.2017 |
+| 08.11.2017 | 04.01.2018 | § 30 Abs. 1 | geändert | KB 11.11.2017 |
+| 08.11.2017 | 04.01.2018 | § 30 Abs. 2 | geändert | KB 11.11.2017 |
+| 08.11.2017 | 04.01.2018 | § 30 Abs. 2, lit. a) | eingefügt | KB 11.11.2017 |
+| 08.11.2017 | 04.01.2018 | § 30 Abs. 2, lit. b) | eingefügt | KB 11.11.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -599,19 +617,25 @@ KB 12.06.2010
 | Erlass | 09.06.2010 | 01.01.2012 | Erstfassung | KB 12.06.2010 |
 | § 9a | 13.11.2013 | 29.12.2013 | eingefügt | - |
 | § 10 Abs. 2 | 21.05.2014 | 01.07.2015 | aufgehoben | - |
+| § 15a | 08.11.2017 | 04.01.2018 | eingefügt | KB 11.11.2017 |
 | § 18 Abs. 2, lit. c) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 22 Abs. 3 | 21.05.2014 | 01.07.2015 | aufgehoben | - |
+| § 30 Abs. 1 | 08.11.2017 | 04.01.2018 | geändert | KB 11.11.2017 |
+| § 30 Abs. 2 | 08.11.2017 | 04.01.2018 | geändert | KB 11.11.2017 |
+| § 30 Abs. 2, lit. a) | 08.11.2017 | 04.01.2018 | eingefügt | KB 11.11.2017 |
+| § 30 Abs. 2, lit. b) | 08.11.2017 | 04.01.2018 | eingefügt | KB 11.11.2017 |
 | § 41 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 42 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 45 Abs. 3 | 13.03.2013 | 28.04.2013 | eingefügt | - |
 
 [^1]: SR 935.61.
 [^2]: § 28 Abs. 4: Verweis redaktionell berichtigt.
-[^3]: § 52: Die Änderungen werden hier nicht abgedruckt.
-[^4]: SG 122.200.
-[^5]: SG 153.100.
-[^6]: SG 153.600.
-[^7]: SG 162.100.
-[^8]: SG 640.100.
-[^9]: SG 832.500.
-[^10]: Wirksam seit 1. 1. 2012.
+[^3]: § 41 Abs. 3: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
+[^4]: § 52: Die Änderungen werden hier nicht abgedruckt.
+[^5]: SG 122.200.
+[^6]: SG 153.100.
+[^7]: SG 153.600.
+[^8]: SG 162.100.
+[^9]: SG 640.100.
+[^10]: SG 832.500.
+[^11]: Wirksam seit 1. 1. 2012.
