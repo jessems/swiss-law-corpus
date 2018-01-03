@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171201-fr-pdf-a.pdf"
+version: "2018-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er décembre 2017)
+du 18 novembre 2015 (Etat le 4 janvier 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -268,7 +268,8 @@ du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 du 24 mars 2017 (RO 2017 1679), du 29 mai 2017 (RO 2017 3265), du 30 mai 2017
 (RO 2017 3269), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
 16 août 2017 (RO 2017 4039), du 17 oct. 2017 (RO 2017 5247), du 28 nov. 2017
-(RO 2017 6511) et du 27 nov. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 6507).
+(RO 2017 6511), du 27 nov. 2017 (RO 2017 6507) et du 29 déc. 2017, en vigueur depuis
+le 4 janv. 2018 (RO 2018 1).
 
 4
 
@@ -551,7 +552,7 @@ no 2073/2005
 Règlement (CE) no 2073/2005 de la Commission du 15 novembre
 2005 concernant les critères microbiologiques applicables aux denrées
 alimentaires, JO L 338 du 22.12.2005, p. 1; modifié en dernier lieu par
-le règlement (UE) 2015/2285, JO L 323 du 9.12.2015, p. 2.
+le règlement (UE) 2017/1495, JO L 218 du 24.8.2017, p. 1.
 
 34. Règlement (CE)
 no 2074/2005
@@ -637,7 +638,7 @@ Décision 2007/25/CE de la Commission du 22 décembre 2006 relative
 hautement pathogène et l’introduction dans la Communauté d’oiseaux
 de compagnie accompagnant leur propriétaire, JO L 8 du 13.1.2007,
 p. 29; modifiée en dernier lieu par la décision d’exécution (UE)
-2015/2225, JO L 316 du 2.12.2015, p. 14.
+2017/2410, JO L 342 du 21.12.2017, p. 13.
 
 42. Décision
 2007/82/CE
@@ -939,8 +940,9 @@ no 743/2013
 
 Règlement d’exécution (UE) no 743/2013 de la Commission du
 31 juillet 2013 concernant des mesures de protection sur les importations de mollusques bivalves de Turquie destinés à la consommation
-humaine, JO L 205 du 1.8.2013, p. 1; modifié en dernier lieu par le
-règlement d’exécution (UE) 2017/129, JO L 21 du 25.1.2017, p. 99
+humaine, JO L 205 du 1.8.2013, p. 1; modifié en dernier lieu par
+le règlement d’exécution (UE) 2017/2369, JO L 337 du 19.12.2017,
+p. 26.
 
 12
 
@@ -1235,6 +1237,11 @@ Viandes et abats comestibles
 0401–0406
 0504
 
+Tous, sauf les cuisses
+de grenouilles
+Tous
+Tous
+
 4.
 
 1501
@@ -1263,23 +1270,24 @@ Lait et produits de la laiterie
 Boyaux, vessies et estomacs d’animaux,
 sauf de poissons
 Graisses de porc (y compris le saindoux) et
+Tous
 graisses de volailles
+Tous
 Graisses des animaux des espèces bovine,
 ovine ou caprine
-Stéarine solaire, huile de saindoux, oléo-stéarine,
+Stéarine solaire, huile de saindoux, oléo-stéarine, Tous
 oléo-margarine et huile de suif
 Autres graisses et huiles animales et
+Tous
 leurs fractions
 Saucisses, saucissons et produits similaires,
+Tous
 de viande, d’abats ou de sang; préparations
 alimentaires à base de ces produits
+Tous
 Autres préparations et conserves de viande,
 d’abats ou de sang
 Lactose et sirop de lactose
-
-Tous, sauf les cuisses
-de grenouilles
-Tous
 Tous
 
 10. 1702.1100
@@ -1299,13 +1307,6 @@ Pâtes alimentaires, telles que spaghetti,
 macaroni, nouilles, lasagnes, gnocchi,
 ravioli ou cannelloni; couscous
 
-Tous
-Tous
-Tous
-Tous
-Tous
-Tous
-Tous
 Uniquement les préparations contenant de la
 viande, des produits à
 base de viande, du lait
@@ -1466,15 +1467,15 @@ sous le ch. I, let. b, et sous-produits
 animaux destinés à l’alimentation
 des animaux de compagnie.
 
-Iles Féroé, Groenland
-autres pays tiers
-
 20
 
 autres pays tiers
 
 Iles Féroé
 tous les pays tiers
+
+Iles Féroé, Groenland
+autres pays tiers
 
 Iles Féroé, Groenland
 
