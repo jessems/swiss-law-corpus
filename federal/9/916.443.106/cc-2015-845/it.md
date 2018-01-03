@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171201-it-pdf-a.pdf"
+version: "2018-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° dicembre 2017)
+del 18 novembre 2015 (Stato 4 gennaio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -39,7 +39,6 @@ Ulteriori garanzie sanitarie
 1 Per l’importazione devono essere fornite le seguenti garanzie sanitarie supplemen-
 
 tari:
-
 a.
 
 per gli animali della specie bovina, una garanzia attestante che gli animali
@@ -190,8 +189,8 @@ Produzione agricola
 Allegato 15
 (art. 1)
 
-Atti normativi determinanti dell’UE sulle condizioni di
-importazione e transito armonizzate
+Atti normativi determinanti dell’UE sulle condizioni
+di importazione e transito armonizzate
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
@@ -260,8 +259,8 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del 30 mag. 2017 (RU 2017 3269),
 del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017
-(RU 2017 4039), del 17 ott. 2017 (RU 2017 5247), del 28 nov. 2017 (RU 2017 6511) e
-del 27 nov. 2017, in vigore dal 1° dic. 2017 (RU 2017 6507).
+(RU 2017 4039), del 17 ott. 2017 (RU 2017 5247), del 28 nov. 2017 (RU 2017 6511), del
+27 nov. 2017 (RU 2017 6507) e del 29 dic. 2017, in vigore dal 4 gen. 2018 (RU 2018 1).
 
 4
 
@@ -523,7 +522,7 @@ GU L 247 del 24.9.2011, pag. 32.
 33. Regolamento (CE) Regolamento (CE) n. 2073/2005 della Commissione, del 15 novembre
 n. 2073/2005
 2005, sui criteri microbiologici applicabili ai prodotti alimentari,
-GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2015/2285, GU L 323 del 9.12.2015, pag. 2.
+GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2017/1495, GU L 218 del 24.8.2017, pag. 1.
 34. Regolamento (CE) Regolamento (CE) n. 2074/2005 della Commissione, del
 n. 2074/2005
 5 dicembre 2005, recante modalità di attuazione relative a taluni
@@ -605,8 +604,9 @@ pag. 53; modificata da ultimo dalla decisione di esecuzione (UE)
 
 Decisione 2007/25/CE della Commissione, del 22 dicembre 2006,
 relativa a talune misure di protezione contro l’influenza aviaria ad alta
-patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29; modificata da ultimo dalla decisione di esecuzione (UE) 2015/2225,
-GU L 316 del 2.12.2015, pag. 14.
+patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29;
+modificata da ultimo dalla decisione di esecuzione (UE) 2017/2410,
+GU L 342 del 21.12.2017, pag. 13.
 
 42. Decisione
 2007/82/CE
@@ -885,11 +885,11 @@ n. 576/2013 del Parlamento europeo e del Consiglio, GU L 178 del
 esecuzione (UE)
 n. 743/2013
 
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del
-31 luglio 2013, recante misure di protezione sulle importazioni di
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione,
+del 31 luglio 2013, recante misure di protezione sulle importazioni di
 molluschi bivalvi originari della Turchia destinati al consumo umano,
 GU L 205 dell’1.8.2013, pag. 1; modificato da ultimo dal regolamento
-di esecuzione (UE) 2017/129, GU L 21 del 25.01.2017, pag. 99.
+di esecuzione (UE) 2017/2369, GU L 337 del 19.12.2017, pag. 26.
 
 72. Decisione di
 esecuzione
