@@ -4,8 +4,8 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Convention du 10 décembre 1976 sur l'interdiction d'utiliser des techniques de modification de l'environnement à des fins militaires ou toutes autres fins hostiles (avec annexe et ac. interprétatifs)"
 lang: "fr"
-version: "2013-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20130326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20130326-fr-pdf-a.pdf"
+version: "2018-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20180110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20180110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,42 +15,42 @@ Texte original
 
 Convention
 sur l’interdiction d’utiliser des techniques
-de modification de l’environnement à des
-fins militaires ou toutes autres fins hostiles
+de modification de l’environnement à des fins militaires
+ou toutes autres fins hostiles
 Conclue à New York le 10 décembre 1976
 Approuvée par l’Assemblée fédérale le 18 mars 19881
 Instrument d’adhésion déposé par la Suisse le 5 août 1988
 Entrée en vigueur pour la Suisse le 5 août 1988
 
-(Etat le 26
+(Etat le 10
 
-mars 2013)
+janvier 2018)
 
 Les Etats parties à la présente Convention,
-Guidés par les intérêts du renforcement de la paix et désireux de contribuer à arrêter
+guidés par les intérêts du renforcement de la paix et désireux de contribuer à arrêter
 la course aux armements, à réaliser un désarmement général et complet sous un
 contrôle international strict et efficace, ainsi qu’à préserver l’humanité du danger de
 voir utiliser de nouveaux moyens de guerre,
-Résolus à poursuivre des négociations en vue de réaliser des progrès effectifs vers de
+résolus à poursuivre des négociations en vue de réaliser des progrès effectifs vers de
 nouvelles mesures dans le domaine du désarmement,
-Reconnaissant que les progrès de la science et de la technique peuvent ouvrir de
+reconnaissant que les progrès de la science et de la technique peuvent ouvrir de
 nouvelles possibilités en ce qui concerne la modification de l’environnement,
-Rappelant la Déclaration de la Conférence des Nations Unies sur l’environnement,
+rappelant la Déclaration de la Conférence des Nations Unies sur l’environnement,
 adoptée à Stockholm le 16 juin 1972,
-Conscients du fait que l’utilisation des techniques de modification de l’environnement à des fins pacifiques pourrait améliorer les relations entre l’homme et la
+conscients du fait que l’utilisation des techniques de modification de l’environnement à des fins pacifiques pourrait améliorer les relations entre l’homme et la
 nature et contribuer à protéger et à améliorer l’environnement pour le bien des
 générations actuelles et à venir,
-Reconnaissant, toutefois, que l’utilisation de ces techniques à des fins militaires ou
+reconnaissant, toutefois, que l’utilisation de ces techniques à des fins militaires ou
 toutes autres fins hostiles pourrait avoir des effets extrêmement préjudiciables au
 bien-être de l’homme,
-Désireux d’interdire efficacement l’utilisation des techniques de modification de
+désireux d’interdire efficacement l’utilisation des techniques de modification de
 l’environnement à des fins militaires ou toutes autres fins hostiles, afin d’éliminer
 les dangers que cette utilisation présente pour l’humanité, et affirmant leur volonté
 d’œuvrer à la réalisation de cet objectif,
-Désireux également de contribuer au renforcement de la confiance entre les nations
+désireux également de contribuer au renforcement de la confiance entre les nations
 et à une nouvelle amélioration de la situation internationale, conformément aux buts
 et principes de la Charte des Nations Unies2.
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 RO 1988 1888; FF 1987 III 765
 1
@@ -98,8 +98,8 @@ et à coopérer entre eux pour résoudre tous problèmes qui pourraient se poser
 Les activités de consultation et de coopération visées au présent article peuvent également être entreprises grâce à des procédures internationales appropriées dans le
 cadre de l’Organisation des Nations Unies et conformément à sa Charte. Ces procé2
 
-Interdiction des techniques de modification de l’environnement
-à des fins militaires
+Interdiction d’utiliser des techniques de modification de l’environnement
+à des fins militaires ou toutes autres fins hostiles. Conv.
 
 0.515.06
 
@@ -133,18 +133,17 @@ d’acceptation par une majorité des Etats parties. Par la suite, il entrera en
 l’égard de tout autre Etat partie à la date du dépôt de son instrument d’acceptation.
 Art. VII
 La présente Convention a une durée illimitée.
-
+Art. VIII
+1. Cinq ans après l’entrée en vigueur de la présente Convention, le Dépositaire
+convoquera une conférence des Etats parties à la Convention, à Genève (Suisse).
+Cette conférence examinera le fonctionnement de la Convention en vue de s’assurer
+que ses objectifs et ses dispositions sont en voie de réalisation; elle examinera en
 3
 
 0.515.06
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Art. VIII
-1. Cinq ans après l’entrée en vigueur de la présente Convention, le Dépositaire
-convoquera une conférence des Etats parties à la Convention, à Genève (Suisse).
-Cette conférence examinera le fonctionnement de la Convention en vue de s’assurer
-que ses objectifs et ses dispositions sont en voie de réalisation; elle examinera en
 particulier l’efficacité des dispositions du paragraphe 1 de l’article premier pour éliminer les dangers d’une utilisation des techniques de modification de l’environnement à des fins militaires ou toutes autres fins hostiles.
 2. Par la suite, à des intervalles non inférieurs à cinq ans, une majorité des Etats
 parties à la présente Convention pourra, en soumettant une proposition à cet effet au
@@ -178,10 +177,11 @@ La présente Convention, dont les textes français, anglais, arabe, chinois, esp
 russe font également foi, sera déposée auprès du Secrétaire général de l’Organisation
 des Nations Unies, qui en adressera des copies dûment certifiées conformes aux
 gouvernements des Etats qui auront signé la Convention ou y auront adhéré.
+
 4
 
-Interdiction des techniques de modification de l’environnement
-à des fins militaires
+Interdiction d’utiliser des techniques de modification de l’environnement
+à des fins militaires ou toutes autres fins hostiles. Conv.
 
 0.515.06
 
@@ -214,15 +214,16 @@ jugera souhaitables pour permettre au Comité de s’acquitter de sa tâche.
 
 6
 
-Interdiction des techniques de modification de l’environnement
-à des fins militaires
+Interdiction d’utiliser des techniques de modification de l’environnement
+à des fins militaires ou toutes autres fins hostiles. Conv.
 
 0.515.06
 
-Accords interprétatifs de la Conférence du Comité du
-désarmement relatifs au projet de Convention sur l’interdiction
-d’utiliser des techniques de modification de l’environnement
-à des fins militaires ou toutes autres fins hostiles
+Accords interprétatifs
+de la Conférence du Comité du désarmement relatifs au projet de
+Convention sur l’interdiction d’utiliser des techniques de modification
+de l’environnement à des fins militaires ou toutes autres fins hostiles
+
 Accord relatif à l’art. I
 Le Comité est convenu que, aux fins de la présente Convention, les termes «étendus», «durables» et «graves» seront interprétés comme suit:
 a)
@@ -256,14 +257,16 @@ tenus pour susceptibles d’avoir pour résultat probable des dommages, des dest
 l’environnement telles qu’elles sont définies à l’art. II, de manière à provoquer ces
 phénomènes en tant que moyens de causer des dommages, des destructions ou des
 préjudices à un autre Etat Partie.
-Il est convenu, en outre, que la liste d’exemples figurant ci-dessus n’est pas exhaustive. D’autres phénomènes qui pourraient être provoqués par l’utilisation de techniques de modification de l’environnement telles qu’elles sont définies à l’art. II
-pourraient y être ajoutés, le cas échéant. Le fait que de tels phénomènes ne figurent
+Il est convenu, en outre, que la liste d’exemples figurant ci-dessus n’est pas exhaustive. D’autres phénomènes qui pourraient être provoqués par l’utilisation de techni-
+
 7
 
 0.515.06
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+ques de modification de l’environnement telles qu’elles sont définies à l’art. II
+pourraient y être ajoutés, le cas échéant. Le fait que de tels phénomènes ne figurent
 pas sur la liste ne signifie en aucune façon que l’engagement pris aux termes de
 l’article premier ne serait pas applicable à ces phénomènes, à condition qu’ils répondent aux critères énoncés dans cet article.
 
@@ -282,12 +285,12 @@ avant le début de la conférence.
 
 8
 
-Interdiction des techniques de modification de l’environnement
-à des fins militaires
+Interdiction d’utiliser des techniques de modification de l’environnement
+à des fins militaires ou toutes autres fins hostiles. Conv.
 
 0.515.06
 
-Champ d’application le 26 mars 20133
+Champ d’application le 10 janvier 20183
 Etats parties
 
 Ratification
@@ -489,7 +492,7 @@ Entrée en vigueur
 1988
 2010
 
-RO 1988 1896, 1990 1304, 2004 2989, 2005 4995, 2010 2263, 2013 1077.
+RO 1988 1896, 1990 1304, 2004 2989, 2005 4995, 2010 2263, 2013 1077, 2018 301.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -497,9 +500,11 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.515.06
 
-Etats parties
-
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
+Entrée en vigueur
+
+Etats parties
 
 Ratification
 Adhésion (A)
@@ -507,91 +512,76 @@ Déclaration de
 succession (S)
 
 Hongrie
-19 avril
 Inde
-15 décembre
 Irlande
-16 décembre
 Italie
-27 novembre
 Japon
-9 juin
 Kazakhstan
-25 avril
+Kirghizistan
 Koweït*
-2 janvier
 Laos
-5 octobre
 Lituanie
-16 avril
 Malawi
-5 octobre
 Maurice
-9 décembre
 Mongolie
-19 mai
 Nicaragua
-6 septembre
 Niger
-17 février
 Norvège
-15 février
 Nouvelle-Zélande*
-7 septembre
 Iles Cook
-7 septembre
 Nioué
-7 septembre
 Ouzbékistan
-26 mai
 Pakistan
-27 février
 Panama
-13 mai
 Papouasie-Nouvelle-Guinée
-28 octobre
 Pays-Bas* a
-15 avril
 Aruba
-15 avril
 Curaçao
-15 avril
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
-15 avril
 Sint Maarten
-15 avril
 Pologne
-8 juin
 République tchèque
-22 février
 Roumanie
-6 mai
 Royaume-Uni
-16 mai
 Akrotiri et Dhekelia
-16 mai
 Anguilla
-16 mai
-Saint-Christophe-et-Nevis (SaintKitts et Nevis)
-16 mai
+Saint-Christophe-et-Nevis
+(Saint-Kitts et Nevis)
 Territoires sous la souveraineté
-territoriale du Royaume-Uni 16 mai
+territoriale du Royaume-Uni
 Russie
-30 mai
 Sainte-Lucie
-27 mai
 Saint-Vincent-et-les Grenadines
-27 avril
 Salomon, Iles
-19 juin
 Sao Tomé-et-Principe
-5 octobre
-Slovaquie
-28 mai
-10
 
-Entrée en vigueur
+19 avril
+15 décembre
+16 décembre
+27 novembre
+9 juin
+25 avril
+15 juin
+2 janvier
+5 octobre
+16 avril
+5 octobre
+9 décembre
+19 mai
+6 septembre
+17 février
+15 février
+7 septembre
+7 septembre
+7 septembre
+26 mai
+27 février
+13 mai
+28 octobre
+15 avril
+15 avril
+15 avril
 
 1978
 1978
@@ -599,6 +589,7 @@ Entrée en vigueur
 1981
 1982 A
 2005 A
+2015 A
 1980 A
 1978
 2002 A
@@ -625,6 +616,7 @@ Entrée en vigueur
 27 novembre
 9 juin
 25 avril
+15 juin
 2 janvier
 5 octobre
 16 avril
@@ -651,6 +643,7 @@ Entrée en vigueur
 1981
 1982
 2005
+2015
 1980
 1978
 2002
@@ -670,6 +663,15 @@ Entrée en vigueur
 1983
 1983
 1983
+
+15 avril
+15 avril
+8 juin
+22 février
+6 mai
+16 mai
+16 mai
+16 mai
 
 1983
 1983
@@ -698,11 +700,20 @@ Entrée en vigueur
 1978
 1978
 
+16 mai
+
 1978 A
 
 5 octobre
 
 1978
+
+16 mai
+30 mai
+27 mai
+27 avril
+19 juin
+5 octobre
 
 1978 A
 1978
@@ -710,7 +721,6 @@ Entrée en vigueur
 1999 S
 1981 S
 1979 A
-1993 S
 
 5 octobre
 5 octobre
@@ -718,7 +728,6 @@ Entrée en vigueur
 27 octobre
 7 juillet
 5 octobre
-1er janvier
 
 1978
 1978
@@ -726,10 +735,11 @@ Entrée en vigueur
 1979
 1978
 1979
-1993
 
-Interdiction des techniques de modification de l’environnement
-à des fins militaires
+10
+
+Interdiction d’utiliser des techniques de modification de l’environnement
+à des fins militaires ou toutes autres fins hostiles. Conv.
 
 Etats parties
 
@@ -738,6 +748,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovaquie
 Slovénie
 Sri Lanka
 Suède
@@ -749,6 +760,7 @@ Uruguay
 Vietnam
 Yémen
 
+28 mai
 20 avril
 25 avril
 27 avril
@@ -760,13 +772,11 @@ Yémen
 26 août
 12 juin
 
-*
-a
-
 0.515.06
 
 Entrée en vigueur
 
+1993 S
 2005 A
 1978
 1984 A
@@ -778,6 +788,7 @@ Entrée en vigueur
 1980 A
 1979 A
 
+1er janvier
 20 avril
 5 octobre
 27 avril
@@ -789,6 +800,7 @@ Entrée en vigueur
 26 août
 12 juin
 
+1993
 2005
 1978
 1984
@@ -800,57 +812,23 @@ Entrée en vigueur
 1980
 1979
 
-Réserves et déclarations, voir ci-après.
-Pour le Royaume en Europe
+* Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe
 
 Réserves et déclarations
-Argentine
-La République d’Argentine interprète l’expression «effets étendus, durables ou graves» figurant au par. 1 de l’art. 1 de la convention selon les définitions convenues
-dans la disposition interprétative concernant ledit article. De même, la République
-d’Argentine interprète les art. II, III et VIII selon les dispositions interprétatives
-concernant lesdits articles.
-Le Gouvernement argentin a précisé que la déclaration interprétative figurant dans
-son instrument se réfère aux Accords interprétatifs adoptés dans le rapport de la
-Conférence du Comité du désarmement à la trente et unième session de l’Assemblée
-générale, publié sous la cote A/31/27.
-Autriche
-En raison des obligations résultant de son statut d’Etat perpétuellement neutre, la
-République d’Autriche fait une réserve en ce sens que sa collaboration dans le cadre
-de cette convention ne peut aller au-delà des limites déterminées par le statut de
-neutralité permanente et par la qualité de membre des Nations Unies.
-Corée (Sud)
-Le Gouvernement de la République de Corée comprend que toute technique visant à
-modifier délibérément l’état naturel des voies d’eau est comprise dans l’expression
-«techniques de modification de l’environnement», telle qu’elle est définie à l’art. II
-de la convention.
-Il comprend en outre que l’utilisation de ces techniques à des fins militaires ou à
-d’autres fins hostiles, pouvant entraîner des inondations, un abaissement du niveau
-11
-
-0.515.06
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
-d’eau, l’assèchement du cours, la destruction des installations hydrauliques ou causer d’autres dommages, entre dans le champ d’application de la convention, si ladite
-utilisation répond aux critères énoncés à l’art. 1 de cette dernière.
-Guatemala
-Le Guatemala accepte le texte de l’art. III sous réserve que l’utilisation des techniques de modification de l’environnement à des fins pacifiques n’ait pas pour effet
-de porter préjudice à son territoire ou à l’utilisation de ses ressources naturelles.
-Koweït
-La présente convention ne lie l’Etat du Koweït qu’à l’égard des Etats qui y sont parties. Son caractère obligatoire cessera ipso facto à l’égard de tout Etat hostile qui ne
-respecte pas l’interdiction qu’elle contient.
-Nouvelle-Zélande
-Le Gouvernement de la Nouvelle-Zélande déclare par les présentes qu’il considère
-qu’aucune disposition de la convention ne porte atteinte ou ne limite les obligations
-des Etats de s’abstenir d’utiliser, à des fins militaires ou à d’autres fins hostiles, des
-techniques de modification de l’environnement contraires au droit international.
-Pays-Bas
-Le Royaume des Pays-Bas accepte les obligations énoncées à l’art. 1 de la convention comme s’appliquant également aux Etats qui ne sont pas parties à la convention
-et qui agissent conformément à l’art. 1 de la convention.
 Suisse
 En raison des obligations qui lui incombent en vertu de son statut de neutralité perpétuelle, la Suisse se doit de faire une réserve générale précisant que sa coopération
 dans le cadre de la présente convention ne saurait aller au-delà des limites imparties
 par ce statut. Cette réserve se rapporte en particulier à l’art. V, par. 5, de la convention, ainsi qu’à toute clause analogue qui pourrait remplacer ou compléter cette
 disposition dans la convention (ou dans un autre arrangement).
 
+11
+
+0.515.06
+
 12
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité

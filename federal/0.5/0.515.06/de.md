@@ -4,12 +4,12 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Übereinkommen vom 10. Dezember 1976 über das Verbot der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken (mit Anhang und Absprachen)"
 lang: "de"
-version: "2013-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20130326/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20130326-de-pdf-a.pdf"
+version: "2018-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20180110/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20180110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.515.06
 
@@ -17,11 +17,11 @@ format: "pdf"
 über das Verbot der militärischen oder einer sonstigen
 feindseligen Nutzung umweltverändernder Techniken
 Abgeschlossen in New York am 10. Dezember 1976
-Von der Bundesversammlung genehmigt am 18. März 19882
+Von der Bundesversammlung genehmigt am 18. März 19881
 Schweizerische Beitrittsurkunde hinterlegt am 5. August 1988
 In Kraft getreten für die Schweiz am 5. August 1988
 
-(Stand am 26. März 2013)
+(Stand am 10. Januar 2018)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bestreben, den Frieden zu festigen, und vom Wunsch geleitet, einen Beitrag zur
@@ -40,24 +40,21 @@ in der Erkenntnis jedoch, dass die militärische oder eine sonstige feindselige 
 Menschen haben kann,
 in dem Wunsch, die militärische oder eine sonstige feindselige Nutzung umweltverändernder Techniken wirksam zu verbieten, um die der Menschheit von einer solchen Nutzung drohenden Gefahren zu beseitigen, und in Bekräftigung ihrer Bereitschaft, auf die Erreichung dieses Zieles hinzuwirken,
 sowie in dem Wunsch, im Einklang mit den Zielen und Grundsätzen der Charta der
-Vereinten Nationen3 zur Festigung des Vertrauens zwischen den Völkern und zur
+Vereinten Nationen2 zur Festigung des Vertrauens zwischen den Völkern und zur
 weiteren Verbesserung der internationalen Lage beizutragen,
-
+sind wie folgt übereingekommen:
 AS 1988 1888; BBl 1987 III 797
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1988 1887
-3
+2
 SR 0.120
 
 1
 
 0.515.06
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-sind wie folgt übereingekommen:
 Art. I
 1. Jeder Vertragsstaat verpflichtet sich, umweltverändernde Techniken, die weiträumige, lange andauernde oder schwerwiegende Auswirkungen haben, nicht zu
 militärischen Zwecken oder in sonstiger feindlicher Absicht als Mittel zur Zerstörung, Schädigung oder Verletzung eines anderen Vertragsstaats zu nutzen.
@@ -81,20 +78,20 @@ Art. IV
 Jeder Vertragsstaat verpflichtet sich, alle ihm erforderlich erscheinenden Massnahmen nach Massgabe seiner verfassungsmässigen Verfahren zu treffen, um an jedem
 seiner Hoheitsgewalt oder Kontrolle unterstehenden Ort jede Tätigkeit zu verbieten
 und zu verhindern, welche die Bestimmungen dieses Übereinkommens verletzt.
-
-2
-
-Verbot der militärischen oder einer sonstigen
-feindseligen Nutzung umweltverändernder Techniken
-
-0.515.06
-
 Art. V
 1. Die Vertragsstaaten verpflichten sich zu gegenseitiger Konsultation und Zusammenarbeit bei der Lösung aller Probleme, die sich in Bezug auf die Ziele des
 Übereinkommens oder bei der Anwendung seiner Bestimmungen ergeben können.
 Konsultation und Zusammenarbeit aufgrund dieses Artikels können auch durch
 geeignete internationale Verfahren im Rahmen der Vereinten Nationen und im
 Einklang mit ihrer Charta erfolgen. Zu diesen internationalen Verfahren kann die
+
+2
+
+Verbot der militärischen oder einer sonstigen feindseligen
+Nutzung umweltverändernder Techniken. Übereink.
+
+0.515.06
+
 Inanspruchnahme entsprechender internationaler Organisationen sowie eines in Absatz 2 vorgesehenen Beratenden Sachverständigenausschusses gehören.
 2. Für die in Absatz 1 genannten Zwecke beruft der Depositar innerhalb eines
 Monats nach Eingang des Ersuchens eines Vertragsstaats einen Beratenden Sachverständigenausschuss ein. Jeder Vertragsstaat kann einen Sachverständigen für diesen
@@ -118,19 +115,18 @@ Wortlaut jedes Änderungsvorschlags wird dem Depositar übermittelt, der ihn umg
 2. Eine Änderung tritt für alle Vertragsstaaten, die sie angenommen haben, in Kraft,
 sobald die Mehrheit der Vertragsstaaten Annahmeurkunden beim Depositar hinterlegt hat. Danach tritt sie für jeden weiteren Vertragsstaat am Tag der Hinterlegung
 seiner Annahmeurkunde in Kraft.
-
-3
-
-0.515.06
-
-Kriegsverhütung
-
 Art. VII
 Dieses Übereinkommen wird auf unbegrenzte Zeit geschlossen.
 Art. VIII
 1. Fünf Jahre nach Inkrafttreten dieses Übereinkommens beruft der Depositar eine
 Konferenz der Vertragsstaaten in Genf, Schweiz, ein. Die Konferenz überprüft die
 Wirkungsweise des Übereinkommens, um sicherzustellen, dass seine Ziele und
+3
+
+0.515.06
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Bestimmungen verwirklicht werden; sie prüft insbesondere die Wirksamkeit des
 Artikels I Absatz 1 hinsichtlich der Beseitigung der Gefahren der militärischen oder
 einer sonstigen feindseligen Nutzung umweltverändernder Techniken.
@@ -159,18 +155,18 @@ dieses Übereinkommens und aller seiner Änderungen sowie vom Eingang sonstiger
 Mitteilungen.
 6. Dieses Übereinkommen wird vom Depositar nach Artikel 102 der Charta der
 Vereinten Nationen registriert.
-
-4
-
-Verbot der militärischen oder einer sonstigen
-feindseligen Nutzung umweltverändernder Techniken
-
-0.515.06
-
 Art. X
 Dieses Übereinkommen, dessen arabischer, chinesischer, englischer, französischer,
 russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt den Regierungen
 der Unterzeichnerstaaten und der beitretenden Staaten gehörig beglaubigte Abschriften.
+
+4
+
+Verbot der militärischen oder einer sonstigen feindseligen
+Nutzung umweltverändernder Techniken. Übereink.
+
+0.515.06
+
 Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben, das am 18. Mai 1977 in Genf zur
 Unterzeichnung aufgelegt worden ist.
 (Es folgen die Unterschriften)
@@ -179,7 +175,7 @@ Unterzeichnung aufgelegt worden ist.
 
 0.515.06
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Anhang zum Übereinkommen
 
@@ -224,16 +220,16 @@ internationalen Übereinkunft verwendet werden.
 
 6
 
-Verbot der militärischen oder einer sonstigen
-feindseligen Nutzung umweltverändernder Techniken
+Verbot der militärischen oder einer sonstigen feindseligen
+Nutzung umweltverändernder Techniken. Übereink.
 
 0.515.06
 
 Absprache zu Art. II
 Der Ausschuss geht davon aus, dass die folgenden Beispiele Erscheinungen veranschaulichen, die durch Nutzung der in Artikel II des Übereinkommens definierten
 umweltverändernden Techniken verursacht werden könnten: Erdbeben; Flutwellen,
-Störung des ökologischen Gleichgewichts einer Region; Änderungen von Wetterstrukturen (Wolken, Niederschläge, Wirbelstürme verschiedener Art und Tornados);
-Änderungen von Klimastrukturen; Änderungen von Meeresströmungen; Änderungen des Zustands der Ozonschicht sowie Änderungen des Zustands der Ionosphäre.
+Störung des ökologischen Gleichgewichts einer Region; Änderungen von Wetterstrukturen (Wolken, Niederschläge, Wirbelstürme verschiedener Art und Tornados); Änderungen von Klimastrukturen; Änderungen von Meeresströmungen; Änderungen des Zustands der Ozonschicht sowie Änderungen des Zustands der
+Ionosphäre.
 Es wird ferner davon ausgegangen, dass alle vorstehend aufgeführten Erscheinungen, sobald sie durch die militärische oder eine sonstige feindselige Nutzung umweltverändernder Techniken hervorgerufen werden, zu weiträumigen, lange andauernden oder schwerwiegenden Zerstörungen, Schäden oder Verletzungen führen
 würden oder aller Voraussicht nach führen können. Die in Artikel II definierte
 militärische oder eine sonstige feindselige Nutzung umweltverändernder Techniken
@@ -243,9 +239,11 @@ Darüber hinaus wird festgestellt, dass die obige Liste von Beispielen nicht ers
 aufnehmen. Das Fehlen derartiger Erscheinungen in der Liste bedeutet nicht, dass
 die in Artikel I enthaltene Verpflichtung auf sie nicht anwendbar wäre, sobald die in
 jenem Artikel genannten Voraussetzungen erfüllt sind.
+
 Absprache zu Art. III
 Der Ausschuss geht davon aus, dass dieses Übereinkommen nicht die Frage behandelt, ob eine bestimmte Art der Nutzung umweltverändernder Techniken für friedliche Zwecke mit den allgemein anerkannten Grundsätzen und geltenden Vorschriften
 des Völkerrechts in Einklang steht oder nicht.
+
 Absprache zu Art. VIII
 Der Ausschuss geht davon aus, dass ein Vorschlag zur Änderung des Übereinkommens auch auf jeder nach Artikel VIII abgehaltenen Konferenz der Vertragsparteien
 geprüft werden kann. Es wird ferner davon ausgegangen, dass jeder für eine derartige Prüfung bestimmte Änderungsvorschlag dem Depositar nach Möglichkeit spätestens 90 Tage vor Beginn der Konferenz vorgelegt werden sollte.
@@ -254,9 +252,9 @@ geprüft werden kann. Es wird ferner davon ausgegangen, dass jeder für eine der
 
 0.515.06
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich am 26. März 20134
+Geltungsbereich am 10. Januar 20183
 Vertragsstaaten
 
 Ratifikation
@@ -301,8 +299,8 @@ Kamerun
 Kanada
 Kap Verde
 Kasachstan
+Kirgisistan
 Korea (Nord-)
-Korea (Süd-)*
 
 22. Oktober
 1985 B
@@ -370,8 +368,9 @@ Korea (Süd-)*
 1979 B
 25. April
 2005 B
+15. Juni
+2015 B
 8. November 1984 B
-2. Dezember 1986 B
 
 22. Oktober
 1985
@@ -438,21 +437,22 @@ Korea (Süd-)*
 1979
 25. April
 2005
+15. Juni
+2015
 8. November 1984
-2. Dezember 1986
 
-4
+3
 
 8
 
-AS 1988 1888, 1990 1304, 2004 2989, 2005 4995, 2010 2263 und 2013 1077.
+AS 1988 1888, 1990 1304, 2004 2989, 2005 4995, 2010 2263, 2013 1077 und 2018 301.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.515.06
 
-Verbot der militärischen oder einer sonstigen
-feindseligen Nutzung umweltverändernder Techniken
+Verbot der militärischen oder einer sonstigen feindseligen
+Nutzung umweltverändernder Techniken. Übereink.
 
 Vertragsstaaten
 
@@ -462,6 +462,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Süd-)*
 Kuba
 Kuwait*
 Laos
@@ -504,8 +505,8 @@ Tunesien
 Ukraine
 Ungarn
 Uruguay
-Usbekistan
 
+2. Dezember 1986 B
 10. April
 1978
 2. Januar
@@ -530,6 +531,7 @@ Usbekistan
 15. April
 1983
 
+2. Dezember 1986
 5. Oktober
 1978
 2. Januar
@@ -607,8 +609,6 @@ Usbekistan
 19. April
 1978
 16. September 1993 B
-26. Mai
-1993 B
 
 15. April
 1983
@@ -663,13 +663,13 @@ Usbekistan
 5. Oktober
 1978
 16. September 1993
-26. Mai
-1993
 9
 
 0.515.06
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Inkrafttreten
 
 Vertragsstaaten
 
@@ -677,6 +677,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Usbekistan
 Vereinigte Staaten
 Vereinigtes Königreich
 Akrotiri und Dhekelia
@@ -684,37 +685,31 @@ Anguilla
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
-St. Christoph und Nevis
-(St. Kitts und Nevis)
 Vietnam
 Zypern
 
+26. Mai
 17. Januar
 16. Mai
 16. Mai
 16. Mai
 
+1993 B
 1980
 1978
 1978 B
 1978 B
 
+26. Mai
 17. Januar
 5. Oktober
 5. Oktober
 5. Oktober
 
+1993
 1980
 1978
 1978
-1978
-
-16. Mai
-
-1978 B
-
-5. Oktober
-
 1978
 
 16. Mai
@@ -734,56 +729,17 @@ Zypern
 1978
 
 *
+
 a
 
-Inkrafttreten
-
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
-Argentinien
-Die Argentinische Republik legt den Begriff «weiträumige, lange andauernde oder
-schwerwiegende Auswirkungen» in Artikel 1 Absatz 1 des Übereinkommens im
-Einklang mit den in den Auslegungsbestimmung zu dem genannten Artikel vereinbarten Begriffsbestimmungen aus. Ebenso legt die Argentinische Republik die
-Artikel II, III und VIII im Einklang mit den Auslegungsbestimmungen zu den genannten Artikeln aus.
-Die argentinische Regierung hat näher ausgeführt, dass sich die Auslegungserklärung in ihrer Urkunde auf die Auslegungsvereinbarungen bezieht, die in dem unter
-dem Aktenzeichen A/31/27 veröffentlichten Bericht der Konferenz des Abrüstungsausschusses an die einunddreissigste Tagung der Generalversammlung angenommen
-wurden.
-Guatemala
-Guatemala nimmt den Wortlaut des Artikels III an, sofern die Auswirkungen der
-Nutzung umweltverändernder Techniken für friedliche Zwecke es weder in Bezug
-auf sein Hoheitsgebiet noch bei der Nutzung seiner natürlichen Ressourcen beeinträchtigen.
-Korea (Süd-)
-Die Regierung der Republik Korea geht davon aus, dass jede Technik zur bewussten
-Änderung des natürlichen Zustands von Flüssen unter den Begriff «umweltverändernde Techniken» im Sinne des Artikels II des Übereinkommens fällt.
-
-10
-
-Verbot der militärischen oder einer sonstigen
-feindseligen Nutzung umweltverändernder Techniken
-
-0.515.06
-
-Ferner wird davon ausgegangen, dass die militärische oder eine sonstige feindselige
-Nutzung derartiger Techniken, die eine Überflutung, Überschwemmung, Senkung
-des Wasserstands, Austrocknung, Zerstörung hydrotechnischer Anlagen oder andere
-schädliche Auswirkungen verursachen könnte, in den Geltungsbereich des Übereinkommens fällt, sofern sie die in Artikel I genannten Kriterien erfüllt.
-Kuwait
-Dieses Übereinkommen bindet den Staat Kuwait nur gegenüber den Vertragsstaaten
-des Übereinkommens. Seine Verbindlichkeit endet ohne weiteres in Bezug auf jeden
-feindseligen Staat, der das in dem Übereinkommen enthaltene Verbot nicht beachtet.
-Neuseeland
-Die Regierung von Neuseeland erklärt hiermit, dass sie das Übereinkommen dahingehend auslegt, dass das Übereinkommen nicht die Verpflichtungen der Staaten
-beeinträchtigt oder einschränkt, sich der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken, die dem Völkerrecht widersprechen,
-zu enthalten.
-Niederlande
-Das Königreich der Niederlande nimmt die in Artikel I des Übereinkommens niedergelegten Verpflichtungen mit der Massgabe an, dass sie sich auf Staaten erstrecken, die nicht Vertragsparteien des Übereinkommens sind und die im Einklang mit
-Artikel I des Übereinkommens handeln.
-Österreich
-Infolge der sich aus ihrem Statut als dauernd neutraler Staat ergebenden Verpflichtungen bringt die Republik Österreich den Vorbehalt an, dass ihre Zusammenarbeit
-im Rahmen dieses Übereinkommens nicht über die vom Statut dauernder Neutralität
-und von der Mitgliedschaft bei den Vereinten Nationen gesetzten Grenzen hinausgehen kann.
 Schweiz
 Im Hinblick auf die ihr aus dem Status eines immerwährenden neutralen Staates
 erwachsenden Pflichten ist die Schweiz gehalten, den allgemeinen Vorbehalt zu
@@ -793,10 +749,4 @@ sich insbesondere auf Artikel V Absatz 5 des Übereinkommens sowie auf jede
 analoge Klausel, welche diese Bestimmung im Übereinkommen (oder in einer
 anderen Vereinbarung) ersetzen oder ergänzen könnte.
 
-11
-
-0.515.06
-
-12
-
-Kriegsverhütung
+10
