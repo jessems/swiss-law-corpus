@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2015-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20150219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20150219-fr-pdf-a.pdf"
+version: "2018-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20180110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20180110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 mars 19651
 Instrument de ratification déposé par la Suisse le 1er juin 1965
 Entrée en vigueur pour la Suisse le 30 août 1965
 
-(Etat le 19 février 2015)
+(Etat le 10 janvier 2018)
 
 Art. I
 1. La présente Convention s’applique à la reconnaissance et à l’exécution des sentences arbitrales rendues sur le territoire d’un Etat autre que celui où la reconnaissance et l’exécution des sentences sont demandées, et issues de différends entre personnes physiques ou morales. Elle s’applique également aux sentences arbitrales qui
@@ -41,7 +41,7 @@ droit déterminé, contractuel ou non contractuel, portant sur une question susc
 d’être réglée par voie d’arbitrage.
 2. On entend par «convention écrite» une clause compromissoire insérée dans un
 contrat, ou un compromis, signés par les parties ou contenus dans un échange de lettres ou de télégrammes.
-
+3. Le tribunal d’un Etat contractant, saisi d’un litige sur une question au sujet de laquelle les parties ont conclu une convention au sens du présent article, renverra les
 RO 1965 799; FF 1964 II 625
 1
 RO 1965 797
@@ -52,7 +52,6 @@ RO 1965 797
 
 Sentences arbitrales
 
-3. Le tribunal d’un Etat contractant, saisi d’un litige sur une question au sujet de laquelle les parties ont conclu une convention au sens du présent article, renverra les
 parties à l’arbitrage, à la demande de l’une d’elles, à moins qu’il ne constate que ladite convention est caduque, inopérante ou non susceptible d’être appliquée.
 Art. III
 Chacun des Etats contractants reconnaîtra l’autorité d’une sentence arbitrale et accordera l’exécution de cette sentence conformément aux règles de procédure suivies
@@ -67,11 +66,11 @@ qui demande la reconnaissance et l’exécution doit fournir, en même temps que
 demande:
 a.
 
-L’original dûment authentifié de la sentence ou une copie de cet original réunissant les conditions requises pour son authenticité;
+l’original dûment authentifié de la sentence ou une copie de cet original réunissant les conditions requises pour son authenticité;
 
 b.
 
-L’original de la convention visée à l’article II, ou une copie réunissant les
+l’original de la convention visée à l’article II, ou une copie réunissant les
 conditions requises pour son authenticité.
 
 2. Si ladite sentence ou ladite convention n’est pas rédigée dans une langue officielle
@@ -87,7 +86,7 @@ la partie contre laquelle elle est invoquée, que si cette partie fournit à l�
 
 a.
 
-Que les parties à la convention visée à l’article II étaient, en vertu de la loi à
+que les parties à la convention visée à l’article II étaient, en vertu de la loi à
 elles applicable, frappées d’une incapacité, ou que ladite convention n’est
 pas valable en vertu de la loi à laquelle les parties l’ont subordonnée ou, à
 défaut d’une indication à cet égard, en vertu de la loi du pays où la sentence
@@ -95,43 +94,42 @@ a été rendue; ou
 
 b.
 
-Que la partie contre laquelle la sentence est invoquée n’a pas été dûment informée de la désignation de l’arbitre ou de la procédure d’arbitrage, ou qu’il
+que la partie contre laquelle la sentence est invoquée n’a pas été dûment informée de la désignation de l’arbitre ou de la procédure d’arbitrage, ou qu’il
 lui a été impossible, pour une autre raison, de faire valoir ses moyens; ou
 
 c.
 
-Que la sentence porte sur un différend non visé dans le compromis ou n’entrant pas dans les prévisions de la clause compromissoire, ou qu’elle contient
-des décisions qui dépassent les termes du compromis ou de la clause com-
+que la sentence porte sur un différend non visé dans le compromis ou n’entrant pas dans les prévisions de la clause compromissoire, ou qu’elle contient
+des décisions qui dépassent les termes du compromis ou de la clause compromissoire; toutefois, si les dispositions de la sentence qui ont trait à des
+questions soumises à l’arbitrage peuvent être dissociées de celles qui ont
 
 Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 
 0.277.12
 
-promissoire; toutefois, si les dispositions de la sentence qui ont trait à des
-questions soumises à l’arbitrage peuvent être dissociées de celles qui ont
 trait à des questions non soumises à l’arbitrage, les premières pourront être
 reconnues et exécutées; ou
 d.
 
-Que la constitution du tribunal arbitral ou la procédure d’arbitrage n’a pas
-été conforme à la convention des parties, ou, à défaut de convention, qu’elle
-n’a pas été conforme à la loi du pays où l’arbitrage a eu lieu; ou
+que la constitution du tribunal arbitral ou la procédure d’arbitrage n’a pas été
+conforme à la convention des parties, ou, à défaut de convention, qu’elle n’a
+pas été conforme à la loi du pays où l’arbitrage a eu lieu; ou
 
 e.
 
-Que la sentence n’est pas encore devenue obligatoire pour les parties ou a été
+que la sentence n’est pas encore devenue obligatoire pour les parties ou a été
 annulée ou suspendue par une autorité compétente du pays dans lequel, ou
 d’après la loi duquel, la sentence a été rendue.
 
 2. La reconnaissance et l’exécution d’une sentence arbitrale pourront aussi être refusées si l’autorité compétente du pays où la reconnaissance et l’exécution sont requises constate:
 a.
 
-Que, d’après la loi de ces pays, l’objet du différend n’est pas susceptible
+que, d’après la loi de ces pays, l’objet du différend n’est pas susceptible
 d’être réglé par voie d’arbitrage; ou
 
 b.
 
-Que la reconnaissance ou l’exécution de la sentence serait contraire à l’ordre
+que la reconnaissance ou l’exécution de la sentence serait contraire à l’ordre
 public de ce pays.
 
 Art. VI
@@ -152,7 +150,9 @@ de Genève de 19273 pour l’exécution des sentences arbitrales étrangères ce
 produire leurs effets entre les Etats contractants du jour, et dans la mesure, où ceuxci deviendront liés par la présente Convention.
 Art. VIII
 1. La présente Convention est ouverte jusqu’au 31 décembre 1958 à la signature de
-tout Etat Membre des Nations Unies, ainsi que de tout autre Etat qui est, ou devien2
+tout Etat Membre des Nations Unies, ainsi que de tout autre Etat qui est, ou deviendra par la suite, membre d’une ou plusieurs institutions spécialisées des Nations
+
+2
 3
 
 RS 0.277.11
@@ -164,7 +164,6 @@ RS 0.277.11
 
 Sentences arbitrales
 
-dra par la suite, membre d’une ou plusieurs institutions spécialisées des Nations
 Unies ou partie au Statut de la Cour internationale de Justice4, ou qui aura été invité
 par l’Assemblée générale des Nations Unies.
 2. La présente Convention doit être ratifiée et les instruments de ratification déposés
@@ -195,14 +194,14 @@ Les dispositions ci-après s’appliqueront aux Etats fédératifs ou non unitai
 
 a.
 
-En ce qui concerne les articles de la présente Convention qui relèvent de la
+en ce qui concerne les articles de la présente Convention qui relèvent de la
 compétence législative du pouvoir fédéral, les obligations du gouvernement
 fédéral seront les mêmes que celles des Etats contractants qui ne sont pas des
 Etats fédératifs;
 
 b.
 
-En ce qui concerne les articles de la présente Convention qui relèvent de la
+en ce qui concerne les articles de la présente Convention qui relèvent de la
 compétence législative de chacun des Etats ou provinces constituants, qui ne
 sont pas, en vertu du système constitutionnel de la fédération, tenus de prendre des mesures législatives, le gouvernement fédéral portera le plus tôt possible, et avec son avis favorable, lesdits articles à la connaissance des autorités compétentes des Etats ou provinces constituants;
 
@@ -214,7 +213,7 @@ c.
 
 0.277.12
 
-Un Etat fédératif partie à la présente Convention communiquera, à la demande de tout autre Etat contractant qui lui aura été transmise par l’intermédiaire du Secrétaire général de l’Organisation des Nations Unies, un exposé
+un Etat fédératif partie à la présente Convention communiquera, à la demande de tout autre Etat contractant qui lui aura été transmise par l’intermédiaire du Secrétaire général de l’Organisation des Nations Unies, un exposé
 de la législation et des pratiques en vigueur dans la fédération et ses unités
 constituantes, en ce qui concerne telle ou telle disposition de la Convention,
 indiquant la mesure dans laquelle effet a été donné, par une action législative
@@ -244,15 +243,15 @@ Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous
 visés à l’article VIII:
 a.
 
-Les signatures et ratifications visées à l’article VIII;
+les signatures et ratifications visées à l’article VIII;
 
 b.
 
-Les adhésions visées à l’article IX;
+les adhésions visées à l’article IX;
 
 c.
 
-Les déclarations et notifications visées aux articles premier, X et XI;
+les déclarations et notifications visées aux articles premier, X et XI;
 
 5
 
@@ -262,11 +261,11 @@ Sentences arbitrales
 
 d.
 
-La date où la présente Convention entrera en vigueur, en application de l’article XII;
+la date où la présente Convention entrera en vigueur, en application de l’article XII;
 
 e.
 
-Les dénonciations et notifications visées à l’article XIII.
+les dénonciations et notifications visées à l’article XIII.
 
 Art. XVI
 1. La présente Convention, dont les textes anglais, chinois, espagnol, français et
@@ -280,7 +279,7 @@ Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 
 0.277.12
 
-Champ d’application le 19 février 20155
+Champ d’application le 10 janvier 20185
 Etats parties
 
 Ratification
@@ -293,6 +292,8 @@ Afrique du Sud
 Albanie
 Algérie*
 Allemagne* **
+Andorre
+Angola
 Antigua-et-Barbuda*
 Arabie Saoudite*
 Argentine*
@@ -320,15 +321,14 @@ Cambodge
 Cameroun
 Canada*
 Chili
-Chine*
-Hong Kong
-Macao
 
 30 novembre
 3 mai
 27 juin
 7 février
 30 juin
+19 juin
+6 mars
 2 février
 19 avril
 14 mars
@@ -356,9 +356,6 @@ Macao
 19 février
 12 mai
 4 septembre
-22 janvier
-6 juin
-19 juillet
 
 5
 
@@ -369,6 +366,8 @@ Entrée en vigueur
 2001 A
 1989 A
 1961
+2015 A
+2017 A
 1989 A
 1994 A
 1989
@@ -396,15 +395,14 @@ Entrée en vigueur
 1988 A
 1986 A
 1975 A
-1987 A
-1997
-2005
 
 28 février
 1er août
 25 septembre
 8 mai
 28 septembre
+17 septembre
+4 juin
 3 mai
 18 juillet
 12 juin
@@ -432,15 +430,14 @@ Entrée en vigueur
 19 mai
 10 août
 3 décembre
-22 avril
-1er juillet
-19 juillet
 
 2005
 1976
 2001
 1989
 1961
+2015
+2017
 1989
 1994
 1989
@@ -468,14 +465,10 @@ Entrée en vigueur
 1988
 1986
 1975
-1987
-1997
-2005
 
-La présente publication complète celles qui figurent au RO 1976 617, 1977 151, 1978 71,
-1979 720, 1980 377, 1982 258 1940, 1983 1192, 1984 309, 1985 173, 1986 337,
-1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889, 2007 13, 2008 4053, 2011 875,
-2013 1479, 2015 751.
+RO 1976 617, 1977 151, 1978 71, 1979 720, 1980 377, 1982 258 1940, 1983 1192,
+1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889,
+2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751, RO 2018 287.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -487,15 +480,18 @@ Etats parties
 
 Sentences arbitrales
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Chine*
+22 janvier
+Hong Kong
+6 juin
+Macao
+19 juillet
 Chypre*
 29 décembre
 Colombie
 25 septembre
+Comores
+28 avril
 Congo (Kinshasa)
 5 novembre
 Corée (Sud)*
@@ -569,20 +565,21 @@ Hongrie*
 5 mars
 Iles Marshall
 21 décembre
-Inde*
-13 juillet
-Indonésie*
-7 octobre
-Iran*
-15 octobre
-Irlande*
-12 mai
 8
 
 Entrée en vigueur
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+1987 A
+1997
+2005
 1980 A
 1979 A
+2015 A
 2014 A
 1973 A
 1987
@@ -602,8 +599,12 @@ Entrée en vigueur
 1993 A
 1970 A
 
+22 avril
+1er juillet
+19 juillet
 29 mars
 24 décembre
+27 juillet
 3 février
 9 mai
 24 janvier
@@ -623,8 +624,12 @@ Entrée en vigueur
 28 novembre
 29 décembre
 
+1987
+1997
+2005
 1981
 1979
+2015
 2015
 1973
 1988
@@ -674,10 +679,6 @@ Entrée en vigueur
 2000 A
 1962 A
 2006 A
-1960
-1981 A
-2001 A
-1981 A
 
 24 septembre
 15 mars
@@ -691,10 +692,6 @@ Entrée en vigueur
 1er janvier
 3 juin
 21 mars
-11 octobre
-5 janvier
-13 janvier
-10 août
 
 1959
 2007
@@ -708,10 +705,6 @@ Entrée en vigueur
 2001
 1962
 2007
-1960
-1982
-2002
-1981
 
 Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 
@@ -722,6 +715,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Inde*
+Indonésie*
+Iran*
+Irlande*
 Islande
 Israël*
 Italie
@@ -762,11 +759,11 @@ Nigéria*
 Norvège*
 Nouvelle-Zélande*
 Oman
-Ouganda*
-Ouzbékistan
-Pakistan*
-Palestine
 
+13 juillet
+7 octobre
+15 octobre
+12 mai
 24 janvier
 5 janvier
 31 janvier
@@ -807,15 +804,15 @@ Palestine
 14 mars
 6 janvier
 25 février
-12 février
-7 février
-14 juillet
-2 janvier
 
 0.277.12
 
 Entrée en vigueur
 
+1960
+1981 A
+2001 A
+1981 A
 2002 A
 1959
 1969 A
@@ -856,11 +853,11 @@ Entrée en vigueur
 1961 A
 1983 A
 1999 A
-1992 A
-1996 A
-2005
-2015 A
 
+11 octobre
+5 janvier
+13 janvier
+10 août
 24 avril
 7 juin
 1er mai
@@ -901,11 +898,11 @@ Entrée en vigueur
 12 juin
 6 avril
 26 mai
-12 mai
-7 mai
-12 octobre
-2 avril
 
+1960
+1982
+2002
+1981
 2002
 1959
 1969
@@ -946,15 +943,13 @@ Entrée en vigueur
 1961
 1983
 1999
-1992
-1996
-2005
-2015
 9
 
 0.277.12
 
 Sentences arbitrales
+
+Entrée en vigueur
 
 Etats parties
 
@@ -963,6 +958,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Ouganda*
+Ouzbékistan
+Pakistan*
+Palestine
 Panama
 Paraguay
 Pays-Bas*
@@ -1003,26 +1002,38 @@ Suède
 Suisse
 Syrie
 Tadjikistan*
-Tanzanie*
-Thaïlande
-Trinité-et-Tobago*
-Tunisie*
 
+12 février
+7 février
+14 juillet
+2 janvier
 10 octobre
 8 octobre
 24 avril
 24 avril
 
+1992 A
+1996 A
+2005
+2015 A
 1984 A
 1997 A
 1964
 1964
 
+12 mai
+7 mai
+12 octobre
+2 avril
 8 janvier
 6 janvier
 23 juillet
 23 juillet
 
+1992
+1996
+2005
+2015
 1985
 1998
 1964
@@ -1063,10 +1074,6 @@ Tunisie*
 1er juin
 9 mars
 14 août
-13 octobre
-21 décembre
-14 février
-17 juillet
 
 1964
 1964
@@ -1103,10 +1110,6 @@ Tunisie*
 1965
 1959 A
 2012 A
-1964 A
-1959 A
-1966 A
-1967 A
 
 23 juillet
 23 juillet
@@ -1143,10 +1146,6 @@ Tunisie*
 30 août
 7 juin
 12 novembre
-11 janvier
-20 mars
-15 mai
-15 octobre
 
 1964
 1964
@@ -1183,14 +1182,8 @@ Tunisie*
 1965
 1959
 2012
-1965
-1960
-1966
-1967
 
 10
-
-Entrée en vigueur
 
 Reconnaissance et exécution des sentences arbitrales étrangères. Conv.
 
@@ -1201,6 +1194,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tanzanie*
+Thaïlande
+Trinité-et-Tobago*
+Tunisie*
 Turquie*
 Ukraine*
 Uruguay
@@ -1209,6 +1206,10 @@ Vietnam*
 Zambie
 Zimbabwe
 
+13 octobre
+21 décembre
+14 février
+17 juillet
 2 juillet
 10 octobre
 30 mars
@@ -1221,6 +1222,10 @@ Zimbabwe
 
 Entrée en vigueur
 
+1964 A
+1959 A
+1966 A
+1967 A
 1992 A
 1960
 1983 A
@@ -1229,6 +1234,10 @@ Entrée en vigueur
 2002 A
 1994 A
 
+11 janvier
+20 mars
+15 mai
+15 octobre
 30 septembre
 8 janvier
 28 juin
@@ -1237,6 +1246,10 @@ Entrée en vigueur
 12 juin
 28 décembre
 
+1965
+1960
+1966
+1967
 1992
 1961
 1983
@@ -1247,10 +1260,10 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections, à l’exception des objections de la Suisse, ne sont
+pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse
+du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 11
 

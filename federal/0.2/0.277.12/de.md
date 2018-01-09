@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2015-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20150219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20150219-de-pdf-a.pdf"
+version: "2018-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20180110/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20180110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. März 19652
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965
 In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 19. Februar 2015)
+(Stand am 10. Januar 2018)
 
 Art. I
 1. Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Schiedssprüchen anzuwenden, die in Rechtsstreitigkeiten zwischen natürlichen oder juristischen Personen in dem Hoheitsgebiet eines anderen Staates als desjenigen ergangen
@@ -290,7 +290,7 @@ Vereinten Nationen hinterlegt.
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereink.
 
-Geltungsbereich am 19. Februar 20156
+Geltungsbereich am 10. Januar 20186
 Vertragsstaaten
 
 Ratifikation
@@ -303,6 +303,8 @@ Afghanistan*
 Ägypten
 Albanien
 Algerien*
+Andorra
+Angola
 Antigua und Barbuda*
 Argentinien*
 Armenien*
@@ -333,8 +335,6 @@ Costa Rica
 Côte d’Ivoire
 Dänemark*
 Färöer
-Grönland
-Deutschland* **
 
 30. November 2004 B
 9. März
@@ -343,6 +343,10 @@ Deutschland* **
 2001 B
 7. Februar
 1989 B
+19. Juni
+2015 B
+6. März
+2017 B
 2. Februar
 1989 B
 14. März
@@ -394,9 +398,6 @@ Deutschland* **
 1991 B
 22. Dezember 1972 B
 12. November 1975 B
-12. November 1975 B
-30. Juni
-1961
 
 28. Februar
 2005
@@ -405,6 +406,9 @@ Deutschland* **
 25. September 2001
 8. Mai
 1989
+17. September 2015
+4. Juni
+2017
 3. Mai
 1989
 12. Juni
@@ -460,15 +464,12 @@ Deutschland* **
 1973
 10. Februar
 1976
-10. Februar
-1976
-28. September 1961
 
 6
 
 AS 1965 795, 1976 617, 1977 152, 1978 72, 1979 720, 1980 377, 1982 258 1940,
 1983 1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439,
-2004 3889, 2007 13, 2008 4053, 2011 875, 2013 1479 und 2015 751.
+2004 3889, 2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751 und 2018 287.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -486,6 +487,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Grönland
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -525,12 +528,13 @@ Katar
 Kenia*
 Kirgisistan
 Kolumbien
+Komoren
 Kongo (Kinshasa)
 Korea (Süd-)*
-Kroatien
-Kuba*
-Kuwait*
 
+12. November 1975 B
+30. Juni
+1961
 28. Oktober
 1988 B
 11. April
@@ -549,6 +553,9 @@ Kuwait*
 26. Juni
 1959
 
+10. Februar
+1976
+28. September 1961
 26. Januar
 1989
 10. Juli
@@ -615,14 +622,11 @@ Kuwait*
 1989 B
 18. Dezember 1996 B
 25. September 1979 B
+28. April
+2015 B
 5. November 2014 B
 8. Februar
 1973 B
-26. Juli
-1993 N
-30. Dezember 1974 B
-28. April
-1978 B
 
 24. September 1959
 15. März
@@ -678,16 +682,12 @@ Kuwait*
 18. März
 1997
 24. Dezember 1979
+27. Juli
+2015
 3. Februar
 2015
 9. Mai
 1973
-8. Oktober
-1991
-30. März
-1975
-27. Juli
-1978
 
 8
 
@@ -704,6 +704,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba*
+Kuwait*
 Laos
 Lesotho
 Lettland
@@ -744,10 +747,12 @@ Oman
 Pakistan*
 Palästina
 Panama
-Paraguay
-Peru
-Philippinen*
 
+26. Juli
+1993 N
+30. Dezember 1974 B
+28. April
+1978 B
 17. Juni
 1998 B
 13. Juni
@@ -800,6 +805,12 @@ Philippinen*
 24. April
 1964
 
+8. Oktober
+1991
+30. März
+1975
+27. Juli
+1978
 15. September 1998
 11. September 1989
 13. Juli
@@ -857,9 +868,6 @@ Philippinen*
 14. Juli
 2. Januar
 10. Oktober
-8. Oktober
-7. Juli
-6. Juli
 
 23. Juli
 23. Juli
@@ -871,9 +879,6 @@ Philippinen*
 12. Oktober
 2. April
 8. Januar
-6. Januar
-5. Oktober
-4. Oktober
 
 1964
 1964
@@ -885,9 +890,6 @@ Philippinen*
 2005
 2015 B
 1984 B
-1997 B
-1988 B
-1967
 
 1964
 1964
@@ -899,9 +901,6 @@ Philippinen*
 2005
 2015
 1985
-1998
-1988
-1967
 9
 
 0.277.12
@@ -914,6 +913,15 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Paraguay
+8. Oktober
+1997 B
+Peru
+7. Juli
+1988 B
+Philippinen*
+6. Juli
+1967
 Polen*
 3. Oktober
 1961
@@ -1023,17 +1031,16 @@ Beziehungen von den Vereinigten
 Staaten wahrgenommen werden 3. November 1970 B
 Vereinigtes Königreich*
 24. September 1975 B
-Bermudas*
-14. November 1979 B
-Britische Jungferninseln
-24. Februar
-2014
-Gibraltar*
-24. September 1975 B
 10
 
 Inkrafttreten
 
+6. Januar
+1998
+5. Oktober
+1988
+4. Oktober
+1967
 1. Januar
 1962
 16. Januar
@@ -1102,11 +1109,6 @@ Inkrafttreten
 1. Februar
 1971
 23. Dezember 1975
-12. Februar
-1980
-25. Mai
-2014
-23. Dezember 1975
 
 0.277.12
 
@@ -1121,6 +1123,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Bermudas*
+Britische Jungferninseln
+Gibraltar*
 Guernsey*
 Insel Man*
 Jersey
@@ -1129,6 +1134,10 @@ Vietnam*
 Zentralafrikanische Republik*
 Zypern*
 
+14. November 1979 B
+24. Februar
+2014
+24. September 1975 B
 19. April
 1985 B
 22. Februar
@@ -1141,6 +1150,11 @@ Zypern*
 1962 B
 29. Dezember 1980 B
 
+12. Februar
+1980
+25. Mai
+2014
+23. Dezember 1975
 18. Juli
 1985
 23. Mai
@@ -1157,8 +1171,8 @@ Zypern*
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 11

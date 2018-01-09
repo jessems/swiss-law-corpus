@@ -4,12 +4,12 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2015-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20150219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20150219-it-pdf-a.pdf"
+version: "2018-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20180110/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20180110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.277.12
 
@@ -17,11 +17,11 @@ Convenzione
 concernente il riconoscimento e l’esecuzione
 delle sentenze arbitrali estere
 Conchiusa a Nuova York il l0 giugno 1958
-Approvata dall’Assemblea federale il 2 marzo 19652
+Approvata dall’Assemblea federale il 2 marzo 19651
 Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965
 Entrata in vigore per la Svizzera il 30 agosto 1965
 
-(Stato 19 febbraio 2015)
+(Stato 10 gennaio 2018)
 
 Art. I
 1. La presente Convenzione si applica al riconoscimento e all’esecuzione delle sentenze arbitrali emesse, sul territorio di uno Stato diverso da quello dove sono domandati il riconoscimento e l’esecuzione, in controversie tra persone fisiche e giuridiche. Essa è parimente applicabile alle sentenze arbitrali non considerate nazionali
@@ -40,15 +40,14 @@ sorte o possano sorgere tra loro circa un determinato rapporto giuridico contrat
 o non contrattuale, concernente una questione suscettiva d’essere regolata in via
 arbitrale.
 2. Per «convenzione scritta» s’intende una clausola compromissoria inserita in un
-contratto, o un compromesso3, firmati dalle parti oppure contenuti in uno scambio di
+contratto, o un compromesso2, firmati dalle parti oppure contenuti in uno scambio di
 lettere o di telegrammi.
-
+3. Il tribunale di uno Stato contraente, cui sia sottoposta una controversia su una
+questione, per la quale le parti hanno conchiuso una convenzione secondo il presente
 RU 1965 793; FF 1964 II 1741
 1
-Dal testo originale francese.
-2
 RU 1965 791
-3
+2
 RU 1982 1496
 
 1
@@ -57,8 +56,6 @@ RU 1982 1496
 
 Sentenze arbitrali
 
-3. Il tribunale di uno Stato contraente, cui sia sottoposta una controversia su una
-questione, per la quale le parti hanno conchiuso una convenzione secondo il presente
 articolo, rinvierà le medesime, a domanda d’una di esse, a un arbitrato, sempreché
 non riscontri che la detta convenzione sia caduca, inoperante o non sia suscettiva
 d’essere applicata.
@@ -105,19 +102,19 @@ b.
 la parte contro la quale è invocata la sentenza non è stata debitamente informata della designazione dell’arbitro o della procedura d’arbitrato, oppure
 non sia stata in grado per altro motivo, di far valere i suoi mezzi; o
 
-Riconoscimento ed esecuzione delle sentenze arbitrali estere.
-Conv.
-
-0.277.12
-
 c.
 
 la sentenza concerne una controversia non contemplata nel compromesso o
 non prevista nella clausola compromissoria, oppure contiene delle decisioni
 che superano i limiti del compromesso o della clausola compromissoria; tuttavia, ove le disposizioni della sentenza concernenti questioni sottoposte
+
+Riconoscimento ed esecuzione delle sentenze arbitrali estere.
+Conv.
+
+0.277.12
+
 all’arbitrato possano essere disgiunte da quelle concernenti questioni non
 sottoposte all’arbitrato, le prime possono essere riconosciute ed eseguite; o
-
 d.
 
 la costituzione del tribunale arbitrale o la procedura d’arbitrato non è stata
@@ -149,11 +146,15 @@ Art. VII
 bilaterali, conchiusi dagli Stati contraenti, sul riconoscimento e l’esecuzione di sentenze arbitrali, ne privano alcuna parte del diritto di valersi di una sentenza arbitrale
 nella maniera e nella misura ammesse dalla legislazione o dai trattati del paese dove
 la sentenza è invocata.
-2. Il Protocollo di Ginevra del 19234, relativo alle clausole d’arbitrato e la Convenzione di Ginevra del 19275 per l’esecuzione delle sentenze arbitrali estere cessano
+2. Il Protocollo di Ginevra del 19233, relativo alle clausole d’arbitrato e la Convenzione di Ginevra del 19274 per l’esecuzione delle sentenze arbitrali estere cessano
 d’avere effetti tra gli Stati contraenti, nel momento e nella misura in cui saranno vincolati dalla presente Convenzione.
+Art. VIII
+1. La presente Convenzione è aperta, sino al 31 dicembre 1958, alla firma di
+ciascuno Stato Membro delle Nazioni Unite e di ogni altro Stato che è o diverrà
+membro di una o più istituzioni specializzate delle Nazioni Unite, oppure parte allo
 
+3
 4
-5
 
 RS 0.277.11
 [CS 12 370; RU 2005 1513. RU 2009 4239]
@@ -164,11 +165,7 @@ RS 0.277.11
 
 Sentenze arbitrali
 
-Art. VIII
-1. La presente Convenzione è aperta, sino al 31 dicembre 1958, alla firma di
-ciascuno Stato Membro delle Nazioni Unite e di ogni altro Stato che è o diverrà
-membro di una o più istituzioni specializzate delle Nazioni Unite, oppure parte allo
-Statuto della Corte internazionale di Giustizia6, o che sarà invitato dall’Assemblea
+Statuto della Corte internazionale di Giustizia5, o che sarà invitato dall’Assemblea
 generale delle Nazioni Unite.
 2. La presente Convenzione dev’essere ratificata e gli strumenti di ratificazione
 depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
@@ -192,7 +189,7 @@ con riserva del consenso dei loro governi, ove sia necessario per ragioni costit
 Art. XI
 Le disposizioni seguenti si applicano agli Stati federativi o non unitari:
 
-6
+5
 
 4
 
@@ -208,22 +205,21 @@ riguardo agli articoli della presente Convenzione che disciplinano la
 competenza legislativa di ciascuno degli Stati o di ciascuna delle provincie
 costituenti, che, in virtù del sistema costituzionale della federazione, non
 siano tenuti a prendere delle misure legislative, il governo federale indicherà
+il più presto e con il suo parere favorevole, tali articoli alle autorità competenti degli Stati o delle provincie costituenti;
 
-RS 0.193.501
+c.
+
+uno Stato federativo partecipe alla presente Convenzione comunicherà, a
+domanda di qualsiasi altro Stato contraente, trasmessagli dal Segretario
+generale dell’Organizzazione delle Nazioni Unite, una relazione sulla legiRS 0.193.501
 
 Riconoscimento ed esecuzione delle sentenze arbitrali estere.
 Conv.
 
 0.277.12
 
-il più presto e con il suo parere favorevole, tali articoli alle autorità competenti degli Stati o delle provincie costituenti;
-c.
-
-uno Stato federativo partecipe alla presente Convenzione comunicherà, a
-domanda di qualsiasi altro Stato contraente, trasmessagli dal Segretario
-generale dell’Organizzazione delle Nazioni Unite, una relazione sulla legislazione e sulle pratiche vigenti nella federazione e nelle unità che la costituiscono, circa una o un’altra disposizione della Convenzione, indicando la
+slazione e sulle pratiche vigenti nella federazione e nelle unità che la costituiscono, circa una o un’altra disposizione della Convenzione, indicando la
 misura, legislativa o altra, che ha dato effetto a tale disposizione.
-
 Art. XII
 1. La presente Convenzione entrerà in vigore il novantesimo giorno da quello del
 deposito del terzo strumento di ratificazione o d’adesione.
@@ -257,11 +253,6 @@ le adesioni, di cui all’articolo IX;
 c.
 
 le dichiarazioni e le notificazioni, di cui agli articoli I, X e XI;
-5
-
-0.277.12
-
-Sentenze arbitrali
 
 d.
 
@@ -271,6 +262,12 @@ all’articolo XII;
 e.
 
 le disdette e le notificazioni, di cui all’articolo XIII.
+
+5
+
+0.277.12
+
+Sentenze arbitrali
 
 Art. XVI
 1. La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo
@@ -286,7 +283,7 @@ Stati, di cui all’articolo VIII, una copia, certificata conforme, della presen
 Riconoscimento ed esecuzione delle sentenze arbitrali estere.
 Conv.
 
-Campo d’applicazione il 19 febbraio 20157
+Campo d’applicazione il 10 gennaio 20186
 Stati partecipanti
 
 Ratifica
@@ -297,6 +294,8 @@ successione (S)
 Afghanistan*
 Albania
 Algeria*
+Andorra
+Angola
 Antigua e Barbuda*
 Arabia Saudita*
 Argentina*
@@ -328,12 +327,12 @@ Cile
 Cina*
 Hong Kong
 Macao
-Cipro*
-Colombia
 
 30 novembre
 27 giugno
 7 febbraio
+19 giugno
+6 marzo
 2 febbraio
 19 aprile
 14 marzo
@@ -365,16 +364,16 @@ Colombia
 22 gennaio
 6 giugno
 19 luglio
-29 dicembre
-25 settembre
 
-7
+6
 
 Entrata in vigore
 
 2004 A
 2001 A
 1989 A
+2015 A
+2017 A
 1989 A
 1994 A
 1989
@@ -406,12 +405,12 @@ Entrata in vigore
 1987 A
 1997
 2005
-1980 A
-1979 A
 
 28 febbraio
 25 settembre
 8 maggio
+17 settembre
+4 giugno
 3 maggio
 18 luglio
 12 giugno
@@ -443,12 +442,12 @@ Entrata in vigore
 22 aprile
 1° luglio
 19 luglio
-29 marzo
-24 dicembre
 
 2005
 2001
 1989
+2015
+2017
 1989
 1994
 1989
@@ -480,12 +479,10 @@ Entrata in vigore
 1987
 1997
 2005
-1981
-1979
 
-Completa quelli in RU 1965 793, 1976 617, 1977 152, 1978 71, 1979 720, 1980 377,
-1982 258 1940, 1983 1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072,
-1990 716, 1993 2439, 2004 3889, 2007 13, 2008 4053, 2011 875, 2013 1479 e 2015 751.
+RU 1965 793, 1976 617, 1977 152, 1978 71, 1979 720, 1980 377, 1982 258 1940, 1983
+1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004
+3889, 2007 13, 2008 4053, 2011 875, 2013 1479, 2015 751 e 2018 287.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -495,6 +492,8 @@ DFAE (www.dfae.admin.ch/trattati).
 
 Sentenze arbitrali
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -502,6 +501,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro*
+Colombia
+Comore
 Congo (Kinshasa)
 Cook, Isole
 Corea (Sud)*
@@ -543,10 +545,10 @@ India*
 Indonesia*
 Iran*
 Irlanda*
-Islanda
-Isole Marshall
-Israele*
 
+29 dicembre
+25 settembre
+28 aprile
 5 novembre
 12 gennaio
 8 febbraio
@@ -569,6 +571,9 @@ Israele*
 19 gennaio
 26 giugno
 
+1980 A
+1979 A
+2015 A
 2014 A
 2009 A
 1973 A
@@ -591,6 +596,9 @@ Israele*
 1962
 1959
 
+29 marzo
+24 dicembre
+27 luglio
 3 febbraio
 12 aprile
 9 maggio
@@ -613,6 +621,9 @@ Israele*
 19 aprile
 24 settembre
 
+1981
+1979
+2015
 2015
 2009
 1973
@@ -654,9 +665,6 @@ Israele*
 7 ottobre
 15 ottobre
 12 maggio
-24 gennaio
-21 dicembre
-5 gennaio
 
 1959
 2006 A
@@ -677,9 +685,6 @@ Israele*
 1981 A
 2001 A
 1981 A
-2002 A
-2006 A
-1959
 
 24 settembre
 15 marzo
@@ -700,9 +705,6 @@ Israele*
 5 gennaio
 13 gennaio
 10 agosto
-24 aprile
-21 marzo
-7 giugno
 
 1959
 2007
@@ -723,18 +725,15 @@ Israele*
 1982
 2002
 1981
-2002
-2007
-1959
 
 8
-
-Entrata in vigore
 
 0.277.12
 
 Riconoscimento ed esecuzione delle sentenze arbitrali estere.
 Conv.
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -743,8 +742,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Islanda
+Isole Marshall
+Israele*
 Italia
 Kazakstan
 Kenya*
@@ -785,10 +785,10 @@ Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
-Pakistan*
-Palestina
-Panama
 
+24 gennaio
+21 dicembre
+5 gennaio
 31 gennaio
 20 novembre
 10 febbraio
@@ -827,6 +827,9 @@ Panama
 24 aprile
 24 aprile
 
+2002 A
+2006 A
+1959
 1969 A
 1995 A
 1989 A
@@ -865,6 +868,9 @@ Panama
 1964
 1964
 
+24 aprile
+21 marzo
+7 giugno
 1° maggio
 18 febbraio
 11 maggio
@@ -903,6 +909,9 @@ Panama
 23 luglio
 23 luglio
 
+2002
+2007
+1959
 1969
 1996
 1989
@@ -943,32 +952,22 @@ Panama
 
 24 aprile
 24 aprile
-14 luglio
-2 gennaio
-10 ottobre
 
 1964
 1964
-2005
-2015 A
-1984 A
 
 23 luglio
 23 luglio
-12 ottobre
-2 aprile
-8 gennaio
 
 1964
 1964
-2005
-2015
-1985
 9
 
 0.277.12
 
 Sentenze arbitrali
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -977,6 +976,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Pakistan*
+Palestina
+Panama
 Paraguay
 Perù
 Polonia*
@@ -1018,10 +1020,10 @@ Tanzania*
 Thailandia
 Trinidad e Tobago*
 Tunisia*
-Turchia*
-Ucraina*
-Uganda*
 
+14 luglio
+2 gennaio
+10 ottobre
 8 ottobre
 7 luglio
 3 ottobre
@@ -1053,6 +1055,9 @@ Uganda*
 9 aprile
 30 settembre
 
+2005
+2015 A
+1984 A
 1997 A
 1988 A
 1961
@@ -1084,6 +1089,9 @@ Uganda*
 1962
 1970 A
 
+12 ottobre
+2 aprile
+8 gennaio
 6 gennaio
 5 ottobre
 1° gennaio
@@ -1115,6 +1123,9 @@ Uganda*
 8 luglio
 29 dicembre
 
+2005
+2015
+1985
 1998
 1988
 1962
@@ -1155,9 +1166,6 @@ Uganda*
 21 dicembre
 14 febbraio
 17 luglio
-2 luglio
-10 ottobre
-12 febbraio
 
 1970 A
 1976 A
@@ -1168,9 +1176,6 @@ Uganda*
 1959 A
 1966 A
 1967 A
-1992 A
-1960
-1992 A
 
 1° febbraio
 1° agosto
@@ -1181,9 +1186,6 @@ Uganda*
 20 marzo
 15 maggio
 15 ottobre
-30 settembre
-8 gennaio
-12 maggio
 
 1971
 1976
@@ -1194,13 +1196,8 @@ Uganda*
 1960
 1966
 1967
-1992
-1961
-1992
 
 10
-
-Entrata in vigore
 
 0.277.12
 
@@ -1214,6 +1211,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia*
+Ucraina*
+Uganda*
 Ungheria*
 Uruguay
 Uzbekistan
@@ -1222,6 +1222,9 @@ Vietnam*
 Zambia
 Zimbabwe
 
+2 luglio
+10 ottobre
+12 febbraio
 5 marzo
 30 marzo
 7 febbraio
@@ -1230,11 +1233,11 @@ Zimbabwe
 14 marzo
 29 settembre
 
-*
-**
-
 Entrata in vigore
 
+1992 A
+1960
+1992 A
 1962 A
 1983 A
 1996 A
@@ -1243,6 +1246,9 @@ Entrata in vigore
 2002 A
 1994 A
 
+30 settembre
+8 gennaio
+12 maggio
 3 giugno
 28 giugno
 7 maggio
@@ -1251,6 +1257,9 @@ Entrata in vigore
 12 giugno
 28 dicembre
 
+1992
+1961
+1992
 1962
 1983
 1996
@@ -1259,11 +1268,12 @@ Entrata in vigore
 2002
 1994
 
-Riserve e dichiarazioni.
-Obiezioni.
+* Riserve e dichiarazioni.
+** Obiezioni.
 Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in francese e
 inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 11
 
